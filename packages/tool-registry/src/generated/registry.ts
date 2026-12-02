@@ -38900,6 +38900,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["cidr-parser", "cidrs-merger-excluder"],
   },
   {
+    slug: "ipa-keyboard",
+    category: "text",
+    icon: "keyboard",
+    tags: [
+      "international phonetic alphabet",
+      "ipa symbols",
+      "phonetics",
+      "phonetic transcription",
+      "phonetic keyboard",
+      "diacritics",
+      "unicode",
+    ],
+    locales: {
+      ar: {
+        name: "لوحة مفاتيح IPA",
+        description:
+          "اكتب رموز الأبجدية الصوتية الدولية (IPA) وانسخها عبر الإنترنت. أنشئ تدوينًا صوتيًا بالصوامت والصوائت وعلامات التمييز والنبر والنغمات.",
+      },
+      de: {
+        name: "IPA-Tastatur",
+        description:
+          "Zeichen des Internationalen Phonetischen Alphabets (IPA) online eingeben und kopieren. Lautschrift mit Konsonanten, Vokalen, Diakritika, Betonungszeichen und Tonzeichen erstellen.",
+      },
+      en: {
+        name: "IPA Keyboard",
+        description:
+          "Type and copy International Phonetic Alphabet (IPA) symbols online. Build a phonetic transcription with consonants, vowels, diacritics, stress marks, and tones.",
+      },
+      es: {
+        name: "Teclado AFI",
+        description:
+          "Escribe y copia en línea símbolos del Alfabeto Fonético Internacional (AFI o IPA). Crea transcripciones con vocales, consonantes, diacríticos, marcas de acento y tonos.",
+      },
+      fr: {
+        name: "Clavier API",
+        description:
+          "Saisissez et copiez en ligne les symboles de l’alphabet phonétique international (API, IPA en anglais). Transcrivez les sons avec des voyelles, des consonnes, des diacritiques, des accents et des tons.",
+      },
+      he: {
+        name: "מקלדת IPA",
+        description:
+          "הקלידו והעתיקו סימנים מהאלפבית הפונטי הבין־לאומי (IPA) בדפדפן. צרו תעתיק פונטי בעזרת עיצורים, תנועות, סימנים מבחינים, סימני הטעמה וטונים.",
+      },
+      hi: {
+        name: "IPA कीबोर्ड",
+        description:
+          "अंतरराष्ट्रीय ध्वन्यात्मक वर्णमाला (IPA) के चिह्न ऑनलाइन टाइप और कॉपी करें। व्यंजन, स्वर, विशेषक चिह्न, बलाघात और तान की मदद से ध्वन्यात्मक लिप्यंतरण तैयार करें।",
+      },
+      id: {
+        name: "Papan Ketik IPA",
+        description:
+          "Ketik dan salin simbol Alfabet Fonetik Internasional (IPA) secara daring. Buat transkripsi fonetik dengan konsonan, vokal, tanda diakritik, penanda tekanan, dan nada.",
+      },
+      it: {
+        name: "Tastiera IPA",
+        description:
+          "Digita e copia online i simboli dell’alfabeto fonetico internazionale (IPA). Crea trascrizioni fonetiche con consonanti, vocali, diacritici, accenti e toni.",
+      },
+      ja: {
+        name: "IPA音声記号キーボード",
+        description:
+          "国際音声記号（IPA）をオンラインで入力・コピー。子音、母音、補助記号、アクセント記号、声調記号を使って音声を表記できます。",
+      },
+      ko: {
+        name: "IPA 음성 기호 키보드",
+        description:
+          "국제 음성 기호(IPA)를 온라인에서 입력하고 복사하세요. 자음, 모음, 보조 기호, 강세 기호와 성조를 사용해 발음을 표기할 수 있습니다.",
+      },
+      ms: {
+        name: "Papan Kekunci IPA",
+        description:
+          "Taip dan salin simbol Abjad Fonetik Antarabangsa (IPA) dalam talian. Buat transkripsi fonetik dengan konsonan, vokal, tanda diakritik, tekanan dan nada.",
+      },
+      nl: {
+        name: "IPA-toetsenbord",
+        description:
+          "Typ en kopieer online tekens uit het Internationaal Fonetisch Alfabet (IPA). Maak fonetische transcripties met medeklinkers, klinkers, diakritische tekens, klemtoon en tonen.",
+      },
+      no: {
+        name: "IPA-tastatur",
+        description:
+          "Skriv og kopier tegn fra det internasjonale fonetiske alfabetet (IPA) på nett. Lag lydskrift med konsonanter, vokaler, diakritiske tegn, trykk og toner.",
+      },
+      pl: {
+        name: "Klawiatura IPA",
+        description:
+          "Wpisuj i kopiuj online znaki międzynarodowego alfabetu fonetycznego (IPA). Twórz transkrypcje ze spółgłoskami, samogłoskami, znakami diakrytycznymi, akcentem i tonami.",
+      },
+      pt: {
+        name: "Teclado IPA",
+        description:
+          "Digite e copie símbolos do Alfabeto Fonético Internacional (IPA) online. Faça transcrições com consoantes, vogais, diacríticos, marcas de acento e tons.",
+      },
+      ru: {
+        name: "Клавиатура МФА",
+        description:
+          "Вводите и копируйте онлайн символы Международного фонетического алфавита (МФА, IPA). Набирайте транскрипцию с согласными, гласными, диакритическими знаками, ударением и тонами.",
+      },
+      sv: {
+        name: "IPA-tangentbord",
+        description:
+          "Skriv och kopiera tecken från det internationella fonetiska alfabetet (IPA) online. Gör fonetiska transkriptioner med konsonanter, vokaler, diakritiska tecken, betoning och toner.",
+      },
+      th: {
+        name: "แป้นพิมพ์ IPA",
+        description:
+          "พิมพ์และคัดลอกสัทอักษรสากล (IPA) ออนไลน์ ถอดเสียงด้วยสัญลักษณ์เสียงพยัญชนะ เสียงสระ เครื่องหมายเสริม เครื่องหมายเน้นเสียง และวรรณยุกต์",
+      },
+      tr: {
+        name: "IPA Klavyesi",
+        description:
+          "Uluslararası Fonetik Alfabe (IPA) simgelerini çevrimiçi yazın ve kopyalayın. Ünsüzler, ünlüler, diakritik işaretler, vurgu işaretleri ve tonlarla fonetik çevriyazı oluşturun.",
+      },
+      vi: {
+        name: "Bàn phím IPA",
+        description:
+          "Nhập và sao chép ký hiệu trong Bảng phiên âm quốc tế (IPA) ngay trên trình duyệt. Tạo bản phiên âm với phụ âm, nguyên âm, dấu phụ, trọng âm và thanh điệu.",
+      },
+      "zh-CN": {
+        name: "国际音标键盘",
+        description:
+          "在线输入并复制国际音标（IPA）。使用辅音、元音、附加符号、重音符号和声调标记编写语音转写。",
+      },
+      "zh-TW": {
+        name: "國際音標鍵盤",
+        description:
+          "線上輸入並複製國際音標（IPA）。使用子音、母音、附加符號、重音符號和聲調標記編寫語音轉寫。",
+      },
+    },
+    relatedGroups: ["unicode-text"],
+    relatedTools: ["unicode-normalizer"],
+  },
+  {
     slug: "ipa-metadata-viewer",
     category: "developer",
     icon: "archive",
@@ -124613,6 +124746,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["ip-subnetting"],
     relatedTools: ["cidr-parser", "cidrs-merger-excluder"],
+  },
+  "ipa-keyboard": {
+    slug: "ipa-keyboard",
+    category: "text",
+    icon: "keyboard",
+    tags: [
+      "international phonetic alphabet",
+      "ipa symbols",
+      "phonetics",
+      "phonetic transcription",
+      "phonetic keyboard",
+      "diacritics",
+      "unicode",
+    ],
+    locales: {
+      ar: {
+        name: "لوحة مفاتيح IPA",
+        description:
+          "اكتب رموز الأبجدية الصوتية الدولية (IPA) وانسخها عبر الإنترنت. أنشئ تدوينًا صوتيًا بالصوامت والصوائت وعلامات التمييز والنبر والنغمات.",
+      },
+      de: {
+        name: "IPA-Tastatur",
+        description:
+          "Zeichen des Internationalen Phonetischen Alphabets (IPA) online eingeben und kopieren. Lautschrift mit Konsonanten, Vokalen, Diakritika, Betonungszeichen und Tonzeichen erstellen.",
+      },
+      en: {
+        name: "IPA Keyboard",
+        description:
+          "Type and copy International Phonetic Alphabet (IPA) symbols online. Build a phonetic transcription with consonants, vowels, diacritics, stress marks, and tones.",
+      },
+      es: {
+        name: "Teclado AFI",
+        description:
+          "Escribe y copia en línea símbolos del Alfabeto Fonético Internacional (AFI o IPA). Crea transcripciones con vocales, consonantes, diacríticos, marcas de acento y tonos.",
+      },
+      fr: {
+        name: "Clavier API",
+        description:
+          "Saisissez et copiez en ligne les symboles de l’alphabet phonétique international (API, IPA en anglais). Transcrivez les sons avec des voyelles, des consonnes, des diacritiques, des accents et des tons.",
+      },
+      he: {
+        name: "מקלדת IPA",
+        description:
+          "הקלידו והעתיקו סימנים מהאלפבית הפונטי הבין־לאומי (IPA) בדפדפן. צרו תעתיק פונטי בעזרת עיצורים, תנועות, סימנים מבחינים, סימני הטעמה וטונים.",
+      },
+      hi: {
+        name: "IPA कीबोर्ड",
+        description:
+          "अंतरराष्ट्रीय ध्वन्यात्मक वर्णमाला (IPA) के चिह्न ऑनलाइन टाइप और कॉपी करें। व्यंजन, स्वर, विशेषक चिह्न, बलाघात और तान की मदद से ध्वन्यात्मक लिप्यंतरण तैयार करें।",
+      },
+      id: {
+        name: "Papan Ketik IPA",
+        description:
+          "Ketik dan salin simbol Alfabet Fonetik Internasional (IPA) secara daring. Buat transkripsi fonetik dengan konsonan, vokal, tanda diakritik, penanda tekanan, dan nada.",
+      },
+      it: {
+        name: "Tastiera IPA",
+        description:
+          "Digita e copia online i simboli dell’alfabeto fonetico internazionale (IPA). Crea trascrizioni fonetiche con consonanti, vocali, diacritici, accenti e toni.",
+      },
+      ja: {
+        name: "IPA音声記号キーボード",
+        description:
+          "国際音声記号（IPA）をオンラインで入力・コピー。子音、母音、補助記号、アクセント記号、声調記号を使って音声を表記できます。",
+      },
+      ko: {
+        name: "IPA 음성 기호 키보드",
+        description:
+          "국제 음성 기호(IPA)를 온라인에서 입력하고 복사하세요. 자음, 모음, 보조 기호, 강세 기호와 성조를 사용해 발음을 표기할 수 있습니다.",
+      },
+      ms: {
+        name: "Papan Kekunci IPA",
+        description:
+          "Taip dan salin simbol Abjad Fonetik Antarabangsa (IPA) dalam talian. Buat transkripsi fonetik dengan konsonan, vokal, tanda diakritik, tekanan dan nada.",
+      },
+      nl: {
+        name: "IPA-toetsenbord",
+        description:
+          "Typ en kopieer online tekens uit het Internationaal Fonetisch Alfabet (IPA). Maak fonetische transcripties met medeklinkers, klinkers, diakritische tekens, klemtoon en tonen.",
+      },
+      no: {
+        name: "IPA-tastatur",
+        description:
+          "Skriv og kopier tegn fra det internasjonale fonetiske alfabetet (IPA) på nett. Lag lydskrift med konsonanter, vokaler, diakritiske tegn, trykk og toner.",
+      },
+      pl: {
+        name: "Klawiatura IPA",
+        description:
+          "Wpisuj i kopiuj online znaki międzynarodowego alfabetu fonetycznego (IPA). Twórz transkrypcje ze spółgłoskami, samogłoskami, znakami diakrytycznymi, akcentem i tonami.",
+      },
+      pt: {
+        name: "Teclado IPA",
+        description:
+          "Digite e copie símbolos do Alfabeto Fonético Internacional (IPA) online. Faça transcrições com consoantes, vogais, diacríticos, marcas de acento e tons.",
+      },
+      ru: {
+        name: "Клавиатура МФА",
+        description:
+          "Вводите и копируйте онлайн символы Международного фонетического алфавита (МФА, IPA). Набирайте транскрипцию с согласными, гласными, диакритическими знаками, ударением и тонами.",
+      },
+      sv: {
+        name: "IPA-tangentbord",
+        description:
+          "Skriv och kopiera tecken från det internationella fonetiska alfabetet (IPA) online. Gör fonetiska transkriptioner med konsonanter, vokaler, diakritiska tecken, betoning och toner.",
+      },
+      th: {
+        name: "แป้นพิมพ์ IPA",
+        description:
+          "พิมพ์และคัดลอกสัทอักษรสากล (IPA) ออนไลน์ ถอดเสียงด้วยสัญลักษณ์เสียงพยัญชนะ เสียงสระ เครื่องหมายเสริม เครื่องหมายเน้นเสียง และวรรณยุกต์",
+      },
+      tr: {
+        name: "IPA Klavyesi",
+        description:
+          "Uluslararası Fonetik Alfabe (IPA) simgelerini çevrimiçi yazın ve kopyalayın. Ünsüzler, ünlüler, diakritik işaretler, vurgu işaretleri ve tonlarla fonetik çevriyazı oluşturun.",
+      },
+      vi: {
+        name: "Bàn phím IPA",
+        description:
+          "Nhập và sao chép ký hiệu trong Bảng phiên âm quốc tế (IPA) ngay trên trình duyệt. Tạo bản phiên âm với phụ âm, nguyên âm, dấu phụ, trọng âm và thanh điệu.",
+      },
+      "zh-CN": {
+        name: "国际音标键盘",
+        description:
+          "在线输入并复制国际音标（IPA）。使用辅音、元音、附加符号、重音符号和声调标记编写语音转写。",
+      },
+      "zh-TW": {
+        name: "國際音標鍵盤",
+        description:
+          "線上輸入並複製國際音標（IPA）。使用子音、母音、附加符號、重音符號和聲調標記編寫語音轉寫。",
+      },
+    },
+    relatedGroups: ["unicode-text"],
+    relatedTools: ["unicode-normalizer"],
   },
   "ipa-metadata-viewer": {
     slug: "ipa-metadata-viewer",

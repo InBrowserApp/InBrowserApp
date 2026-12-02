@@ -1,0 +1,20 @@
+{
+  "transcription": "語音轉寫",
+  "placeholder": "在此輸入或選擇下方符號",
+  "example": "試用範例",
+  "clear": "清除文字",
+  "copy": "複製轉寫",
+  "copied": "已複製",
+  "copyFailed": "請手動選取並複製文字",
+  "keyboard": "IPA 符號分類",
+  "common": "常用符號",
+  "vowels": "母音",
+  "consonants": "子音",
+  "pulmonic": "肺部氣流子音",
+  "nonPulmonic": "非肺部氣流子音",
+  "otherConsonants": "其他子音",
+  "diacritics": "附加符號",
+  "stress": "重音與音長",
+  "tones": "聲調",
+  "insertSymbol": "插入 {symbol}"
+}

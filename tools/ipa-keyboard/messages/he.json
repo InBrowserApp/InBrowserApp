@@ -1,0 +1,20 @@
+{
+  "transcription": "תעתיק פונטי",
+  "placeholder": "הקלידו כאן או בחרו סימנים למטה",
+  "example": "נסו דוגמה",
+  "clear": "מחיקת הטקסט",
+  "copy": "העתקת התעתיק",
+  "copied": "הועתק",
+  "copyFailed": "סמנו את הטקסט והעתיקו אותו ידנית",
+  "keyboard": "קבוצות סימני IPA",
+  "common": "סימנים נפוצים",
+  "vowels": "תנועות",
+  "consonants": "עיצורים",
+  "pulmonic": "עיצורים ריאתיים",
+  "nonPulmonic": "עיצורים לא־ריאתיים",
+  "otherConsonants": "עיצורים נוספים",
+  "diacritics": "סימנים מבחינים",
+  "stress": "הטעמה ואורך",
+  "tones": "טונים",
+  "insertSymbol": "הוספת {symbol}"
+}

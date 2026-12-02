@@ -1,0 +1,20 @@
+{
+  "transcription": "Fonetische transcriptie",
+  "placeholder": "Typ hier of kies tekens hieronder",
+  "example": "Probeer een voorbeeld",
+  "clear": "Tekst wissen",
+  "copy": "Transcriptie kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Selecteer en kopieer de tekst handmatig",
+  "keyboard": "Categorieën IPA-tekens",
+  "common": "Veelgebruikte tekens",
+  "vowels": "Klinkers",
+  "consonants": "Medeklinkers",
+  "pulmonic": "Pulmonische medeklinkers",
+  "nonPulmonic": "Niet-pulmonische medeklinkers",
+  "otherConsonants": "Overige medeklinkers",
+  "diacritics": "Diakritische tekens",
+  "stress": "Klemtoon en lengte",
+  "tones": "Tonen",
+  "insertSymbol": "Voeg {symbol} in"
+}

@@ -27326,6 +27326,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ipa-keyboard",
+    language: "ar",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "de",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "en",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "es",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "fr",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "he",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "hi",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "id",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "it",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "ja",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "ko",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "ms",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "nl",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "no",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "pl",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "pt",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "ru",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "sv",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "th",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "tr",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "vi",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "zh-CN",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "zh-TW",
+  },
+  {
     slug: "ipa-metadata-viewer",
     language: "ar",
   },

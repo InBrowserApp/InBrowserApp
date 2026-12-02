@@ -369,6 +369,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "ip-info-lookup": () => import("@tool/ip-info-lookup/page"),
   "ip-range-to-cidr-converter": () =>
     import("@tool/ip-range-to-cidr-converter/page"),
+  "ipa-keyboard": () => import("@tool/ipa-keyboard/page"),
   "ipa-metadata-viewer": () => import("@tool/ipa-metadata-viewer/page"),
   "ipfs-car-builder": () => import("@tool/ipfs-car-builder/page"),
   "ipfs-car-extractor": () => import("@tool/ipfs-car-extractor/page"),

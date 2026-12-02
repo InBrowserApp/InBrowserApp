@@ -1488,6 +1488,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ip-range-to-cidr-converter",
   },
   {
+    category: "text",
+    name: "Клавиатура МФА",
+    slug: "ipa-keyboard",
+  },
+  {
     category: "developer",
     name: "Просмотр метаданных IPA",
     slug: "ipa-metadata-viewer",
