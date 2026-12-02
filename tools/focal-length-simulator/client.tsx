@@ -37,11 +37,12 @@ export default function FocalLengthSimulator({
   const framing = getFraming(sensor, focalLength)
   const display = new Intl.NumberFormat(lang, { maximumFractionDigits: 1 })
   const lens = `${display.format(focalLength)} mm`
-  const angles = [
-    { name: m.horizontal, value: framing.horizontal },
-    { name: m.vertical, value: framing.vertical },
-    { name: m.diagonal, value: framing.diagonal },
-  ]
+  const readings = [
+    ["horizontal", framing.horizontal, "°"],
+    ["vertical", framing.vertical, "°"],
+    ["diagonal", framing.diagonal, "°"],
+    ["equivalent", framing.equivalent, " mm"],
+  ] as const
 
   return (
     <div className="grid items-start gap-4 lg:grid-cols-[minmax(0,1fr)_19rem] lg:gap-5">
@@ -141,26 +142,18 @@ export default function FocalLengthSimulator({
         <div>
           <h2 className="mb-3 text-sm font-semibold">{m.angles}</h2>
           <dl className="grid grid-cols-2 gap-x-3 gap-y-3 sm:grid-cols-4 lg:grid-cols-2">
-            {angles.map(({ name, value }) => (
-              <div key={name} className="min-w-0">
-                <dt className="text-xs text-muted-foreground">{name}</dt>
+            {readings.map(([label, value, unit]) => (
+              <div key={label} className="min-w-0">
+                <dt className="text-xs text-muted-foreground">{m[label]}</dt>
                 <dd
                   dir="ltr"
                   className="w-fit text-base font-medium tabular-nums"
                 >
-                  {display.format(value)}°
+                  {display.format(value)}
+                  {unit}
                 </dd>
               </div>
             ))}
-            <div className="min-w-0">
-              <dt className="text-xs text-muted-foreground">{m.equivalent}</dt>
-              <dd
-                dir="ltr"
-                className="w-fit text-base font-medium tabular-nums"
-              >
-                {display.format(framing.equivalent)} mm
-              </dd>
-            </div>
           </dl>
         </div>
         <figure className="flex items-center gap-3 border-t pt-3">
