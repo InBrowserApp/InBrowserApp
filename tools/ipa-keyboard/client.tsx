@@ -97,7 +97,7 @@ export default function IpaKeyboard({
               <TabsTrigger
                 key={tab}
                 value={tab}
-                className="min-h-10 flex-none px-2 after:bottom-0!"
+                className="h-10 flex-none px-2 after:bottom-0!"
               >
                 {messages[tab]}
               </TabsTrigger>
