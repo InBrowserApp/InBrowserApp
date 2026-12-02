@@ -48,10 +48,11 @@ export function inScript(kana: string, script: KanaScript) {
   return script === "katakana" ? toKatakana(kana) : kana
 }
 
-export function cardsFor(set: KanaSet, script: KanaScript): Flashcard[] {
-  return sets[set].split(" ").map((kana) => ({
+export function cardsFor(selection: KanaSet, script: KanaScript): Flashcard[] {
+  return sets[selection].split(" ").map((kana) => ({
     kana: inScript(kana, script),
-    romaji: toRomaji(kana),
+    // Use the modern pronunciation of を and ヲ on the cards.
+    romaji: kana === "を" ? "o" : toRomaji(kana),
   }))
 }
 

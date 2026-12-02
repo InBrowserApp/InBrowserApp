@@ -32,14 +32,17 @@ export default function KanaFlashcardGenerator({
 }) {
   const scriptName = useId()
   const [script, setScript] = useState<KanaScript>("hiragana")
-  const [set, setSet] = useState<KanaSet>("basic")
+  const [selection, setSelection] = useState<KanaSet>("basic")
   const [showRomaji, setShowRomaji] = useState(true)
   const [paper, setPaper] = useState<Paper>("a4")
   const [page, setPage] = useState(0)
   const [mounted, setMounted] = useState(false)
   useEffect(() => setMounted(true), [])
 
-  const sheets = useMemo(() => cardSheets(cardsFor(set, script)), [set, script])
+  const sheets = useMemo(
+    () => cardSheets(cardsFor(selection, script)),
+    [selection, script]
+  )
   const number = new Intl.NumberFormat(lang)
 
   return (
@@ -59,7 +62,7 @@ export default function KanaFlashcardGenerator({
                     className="peer sr-only"
                     onChange={() => setScript(value)}
                   />
-                  <span className="flex min-h-11 items-center justify-center rounded-lg border px-2 py-1 text-center text-sm font-medium peer-checked:border-primary peer-checked:bg-primary peer-checked:text-primary-foreground peer-focus-visible:ring-3 peer-focus-visible:ring-ring/50 hover:bg-muted">
+                  <span className="flex min-h-11 items-center justify-center rounded-lg border px-2 py-1 text-center text-sm font-medium peer-checked:border-primary peer-checked:bg-primary peer-checked:text-primary-foreground peer-focus-visible:ring-3 peer-focus-visible:ring-ring/50 peer-not-checked:hover:bg-muted">
                     {m[value]}
                   </span>
                 </label>
@@ -70,10 +73,10 @@ export default function KanaFlashcardGenerator({
           <label className="grid min-w-0 gap-1.5 text-sm font-medium">
             {m.include}
             <select
-              value={set}
+              value={selection}
               className={selectStyle}
               onChange={(event) => {
-                setSet(event.currentTarget.value as KanaSet)
+                setSelection(event.currentTarget.value as KanaSet)
                 setPage(0)
               }}
             >

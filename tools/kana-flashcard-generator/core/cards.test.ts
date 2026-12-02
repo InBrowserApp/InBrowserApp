@@ -10,7 +10,7 @@ describe("kana flashcards", () => {
     )
     expect(cards.slice(-3)).toEqual([
       { kana: "わ", romaji: "wa" },
-      { kana: "を", romaji: "wo" },
+      { kana: "を", romaji: "o" },
       { kana: "ん", romaji: "n" },
     ])
   })
@@ -23,6 +23,11 @@ describe("kana flashcards", () => {
       { kana: "ツ", romaji: "tsu" },
       { kana: "テ", romaji: "te" },
       { kana: "ト", romaji: "to" },
+    ])
+    expect(cardsFor("w", "katakana")).toEqual([
+      { kana: "ワ", romaji: "wa" },
+      { kana: "ヲ", romaji: "o" },
+      { kana: "ン", romaji: "n" },
     ])
   })
 
