@@ -2524,6 +2524,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "PowerPoint 轉 Word 講義",
+    slug: "pptx-to-word-handouts",
+  },
+  {
+    category: "document",
     name: "PPTX 檢視器",
     slug: "pptx-viewer",
   },

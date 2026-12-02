@@ -2524,6 +2524,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Tạo bản phân phát Word từ PowerPoint",
+    slug: "pptx-to-word-handouts",
+  },
+  {
+    category: "document",
     name: "Trình xem PPTX",
     slug: "pptx-viewer",
   },

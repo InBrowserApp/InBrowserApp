@@ -2524,6 +2524,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Раздаточные материалы PowerPoint в Word",
+    slug: "pptx-to-word-handouts",
+  },
+  {
+    category: "document",
     name: "Просмотр PPTX",
     slug: "pptx-viewer",
   },

@@ -2524,6 +2524,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "PowerPoint를 Word 유인물로 변환",
+    slug: "pptx-to-word-handouts",
+  },
+  {
+    category: "document",
     name: "PPTX 뷰어",
     slug: "pptx-viewer",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Converter PowerPoint em folheto do Word",
+  "description": "Converta uma apresentação PPTX em um folheto do Word (DOCX). Cada slide visível começa em uma nova página, com anotações editáveis do apresentador ou espaço para escrever. Sem enviar arquivos."
+}

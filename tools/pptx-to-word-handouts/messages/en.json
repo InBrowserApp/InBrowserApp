@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Choose a PowerPoint file",
+  "changeFile": "Change file",
+  "dropHint": "Or drop it here",
+  "includeNotes": "Include speaker notes",
+  "create": "Create Word handout",
+  "download": "Download Word handout",
+  "opening": "Opening presentation…",
+  "rendering": "Preparing slide {done} of {total}",
+  "writing": "Creating Word document…",
+  "cancel": "Cancel",
+  "slide": "Slide {number}",
+  "notes": "Notes",
+  "noSlides": "This presentation has no visible slides.",
+  "invalid": "Could not open this presentation. Choose a PowerPoint .pptx file.",
+  "protected": "This presentation is password-protected. Save an unencrypted copy first.",
+  "unsupported": "Could not render all the slides. Save any linked media inside the presentation and try again.",
+  "resource": "This presentation needs more resources to render. Try a smaller presentation.",
+  "failed": "Could not create the Word handout. Try saving the PowerPoint file again."
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Scegli un file PowerPoint",
+  "changeFile": "Cambia file",
+  "dropHint": "Oppure trascinalo qui",
+  "includeNotes": "Includi le note del relatore",
+  "create": "Crea stampato Word",
+  "download": "Scarica lo stampato Word",
+  "opening": "Apertura della presentazione…",
+  "rendering": "Preparazione della diapositiva {done} di {total}",
+  "writing": "Creazione del documento Word…",
+  "cancel": "Annulla",
+  "slide": "Diapositiva {number}",
+  "notes": "Note",
+  "noSlides": "Questa presentazione non contiene diapositive visibili.",
+  "invalid": "Impossibile aprire la presentazione. Scegli un file PowerPoint in formato .pptx.",
+  "protected": "La presentazione è protetta da password. Salva prima una copia non crittografata.",
+  "unsupported": "Impossibile generare tutte le diapositive. Incorpora nella presentazione i file multimediali collegati e riprova.",
+  "resource": "Servono più risorse per preparare le diapositive. Prova con una presentazione più piccola.",
+  "failed": "Impossibile creare lo stampato Word. Prova a salvare di nuovo il file PowerPoint."
+}

@@ -2524,6 +2524,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "PowerPoint-Handzettel als Word-Datei",
+    slug: "pptx-to-word-handouts",
+  },
+  {
+    category: "document",
     name: "PPTX-Betrachter",
     slug: "pptx-viewer",
   },

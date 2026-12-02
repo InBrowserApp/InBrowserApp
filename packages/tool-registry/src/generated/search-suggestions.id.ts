@@ -2524,6 +2524,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Buat Handout Word dari PowerPoint",
+    slug: "pptx-to-word-handouts",
+  },
+  {
+    category: "document",
     name: "Penampil PPTX",
     slug: "pptx-viewer",
   },

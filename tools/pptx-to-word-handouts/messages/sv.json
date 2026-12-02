@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Välj en PowerPoint-fil",
+  "changeFile": "Byt fil",
+  "dropHint": "Eller släpp filen här",
+  "includeNotes": "Ta med talaranteckningar",
+  "create": "Skapa åhörarkopia",
+  "download": "Ladda ner åhörarkopian",
+  "opening": "Öppnar presentationen…",
+  "rendering": "Förbereder bild {done} av {total}",
+  "writing": "Skapar Word-dokument…",
+  "cancel": "Avbryt",
+  "slide": "Bild {number}",
+  "notes": "Anteckningar",
+  "noSlides": "Presentationen har inga synliga bilder.",
+  "invalid": "Det gick inte att öppna presentationen. Välj en PowerPoint-fil i .pptx-format.",
+  "protected": "Presentationen är lösenordsskyddad. Spara en okrypterad kopia först.",
+  "unsupported": "Det gick inte att återge alla bilder. Bädda in eventuella länkade medier i presentationen och försök igen.",
+  "resource": "Det behövs mer resurser för att återge presentationen. Prova en mindre presentation.",
+  "failed": "Det gick inte att skapa åhörarkopian i Word-format. Spara PowerPoint-filen på nytt och försök igen."
+}

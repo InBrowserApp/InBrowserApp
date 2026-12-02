@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Escolher arquivo do PowerPoint",
+  "changeFile": "Trocar arquivo",
+  "dropHint": "Ou arraste o arquivo até aqui",
+  "includeNotes": "Incluir anotações do apresentador",
+  "create": "Criar folheto do Word",
+  "download": "Baixar folheto do Word",
+  "opening": "Abrindo a apresentação…",
+  "rendering": "Preparando o slide {done} de {total}",
+  "writing": "Criando o documento do Word…",
+  "cancel": "Cancelar",
+  "slide": "Slide {number}",
+  "notes": "Anotações",
+  "noSlides": "Esta apresentação não tem slides visíveis.",
+  "invalid": "Não foi possível abrir a apresentação. Escolha um arquivo .pptx do PowerPoint.",
+  "protected": "Esta apresentação está protegida por senha. Salve primeiro uma cópia sem criptografia.",
+  "unsupported": "Não foi possível preparar todos os slides. Incorpore os arquivos de mídia vinculados à apresentação e tente novamente.",
+  "resource": "Esta apresentação precisa de mais recursos para preparar os slides. Tente com uma apresentação menor.",
+  "failed": "Não foi possível criar o folheto do Word. Tente salvar o arquivo novamente no PowerPoint."
+}

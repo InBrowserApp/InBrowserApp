@@ -2524,6 +2524,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "המרת PowerPoint לדפי מידע ב־Word",
+    slug: "pptx-to-word-handouts",
+  },
+  {
+    category: "document",
     name: "מציג PPTX",
     slug: "pptx-viewer",
   },

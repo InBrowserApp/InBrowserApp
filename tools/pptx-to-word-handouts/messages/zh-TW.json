@@ -1,0 +1,20 @@
+{
+  "chooseFile": "選擇 PowerPoint 檔案",
+  "changeFile": "更換檔案",
+  "dropHint": "或將檔案拖曳至此",
+  "includeNotes": "包含演講者備忘稿",
+  "create": "建立 Word 講義",
+  "download": "下載 Word 講義",
+  "opening": "正在開啟簡報…",
+  "rendering": "正在準備第 {done} 張投影片，共 {total} 張",
+  "writing": "正在建立 Word 文件…",
+  "cancel": "取消",
+  "slide": "投影片 {number}",
+  "notes": "備忘稿",
+  "noSlides": "此簡報沒有可見的投影片。",
+  "invalid": "無法開啟此簡報。請選擇 PowerPoint .pptx 檔案。",
+  "protected": "此簡報受密碼保護。請先儲存未加密的副本。",
+  "unsupported": "無法轉繪所有投影片。請將連結的媒體儲存至簡報中，然後再試一次。",
+  "resource": "轉繪此簡報需要更多資源。請嘗試較小的簡報。",
+  "failed": "無法建立 Word 講義。請嘗試重新儲存 PowerPoint 檔案。"
+}

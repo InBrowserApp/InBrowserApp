@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Choisir un fichier PowerPoint",
+  "changeFile": "Changer de fichier",
+  "dropHint": "Ou déposez-le ici",
+  "includeNotes": "Inclure les notes du présentateur",
+  "create": "Créer un document Word",
+  "download": "Télécharger le document Word",
+  "opening": "Ouverture de la présentation…",
+  "rendering": "Préparation de la diapositive {done} sur {total}",
+  "writing": "Création du document Word…",
+  "cancel": "Annuler",
+  "slide": "Diapositive {number}",
+  "notes": "Notes",
+  "noSlides": "Cette présentation ne contient aucune diapositive visible.",
+  "invalid": "Impossible d’ouvrir cette présentation. Choisissez un fichier PowerPoint au format .pptx.",
+  "protected": "Cette présentation est protégée par un mot de passe. Enregistrez d’abord une copie non chiffrée.",
+  "unsupported": "Impossible de générer toutes les diapositives. Intégrez les fichiers multimédias liés à la présentation, puis réessayez.",
+  "resource": "Cette présentation demande plus de ressources pour générer les diapositives. Essayez avec une présentation plus petite.",
+  "failed": "Impossible de créer le document Word. Essayez d’enregistrer de nouveau le fichier dans PowerPoint."
+}

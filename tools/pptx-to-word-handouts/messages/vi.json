@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Chọn tệp PowerPoint",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Hoặc thả tệp vào đây",
+  "includeNotes": "Kèm ghi chú diễn giả",
+  "create": "Tạo bản phân phát Word",
+  "download": "Tải bản phân phát Word xuống",
+  "opening": "Đang mở bản trình bày…",
+  "rendering": "Đang chuẩn bị trang chiếu {done}/{total}",
+  "writing": "Đang tạo tài liệu Word…",
+  "cancel": "Hủy",
+  "slide": "Trang chiếu {number}",
+  "notes": "Ghi chú",
+  "noSlides": "Bản trình bày này không có trang chiếu nào hiển thị.",
+  "invalid": "Không mở được bản trình bày này. Hãy chọn tệp PowerPoint .pptx.",
+  "protected": "Bản trình bày này được bảo vệ bằng mật khẩu. Hãy lưu một bản sao không mã hóa trước.",
+  "unsupported": "Không kết xuất được tất cả trang chiếu. Hãy lưu các tệp đa phương tiện được liên kết vào trong bản trình bày rồi thử lại.",
+  "resource": "Trình duyệt cần thêm tài nguyên để kết xuất bản trình bày này. Hãy thử một bản trình bày nhỏ hơn.",
+  "failed": "Không tạo được bản phân phát Word. Hãy thử lưu lại tệp PowerPoint."
+}

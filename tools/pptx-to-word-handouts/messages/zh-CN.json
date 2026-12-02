@@ -1,0 +1,20 @@
+{
+  "chooseFile": "选择 PowerPoint 文件",
+  "changeFile": "更换文件",
+  "dropHint": "或将文件拖放到此处",
+  "includeNotes": "包含演讲者备注",
+  "create": "创建 Word 讲义",
+  "download": "下载 Word 讲义",
+  "opening": "正在打开演示文稿…",
+  "rendering": "正在准备第 {done} 张幻灯片，共 {total} 张",
+  "writing": "正在创建 Word 文档…",
+  "cancel": "取消",
+  "slide": "幻灯片 {number}",
+  "notes": "备注",
+  "noSlides": "此演示文稿没有可见的幻灯片。",
+  "invalid": "无法打开此演示文稿。请选择 PowerPoint .pptx 文件。",
+  "protected": "此演示文稿受密码保护。请先保存一份未加密的副本。",
+  "unsupported": "无法渲染所有幻灯片。请将链接的媒体保存到演示文稿中，然后重试。",
+  "resource": "渲染此演示文稿需要更多资源。请尝试较小的演示文稿。",
+  "failed": "无法创建 Word 讲义。请尝试重新保存 PowerPoint 文件。"
+}

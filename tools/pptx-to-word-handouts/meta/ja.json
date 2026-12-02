@@ -1,0 +1,4 @@
+{
+  "name": "PowerPointからWordの配布資料を作成",
+  "description": "PowerPointのPPTXスライドをWordのDOCX配布資料に変換します。表示対象のスライドを1ページずつ配置し、編集可能な発表者ノートや書き込み欄を付けられます。アップロードは不要です。"
+}

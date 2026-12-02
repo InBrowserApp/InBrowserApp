@@ -64610,6 +64610,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pptx-to-word-handouts",
+    category: "document",
+    icon: "file-text",
+    tags: [
+      "powerpoint",
+      "pptx",
+      "word",
+      "docx",
+      "handout",
+      "speaker notes",
+      "print",
+      "slides",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل PowerPoint إلى نشرات Word",
+        description:
+          "حوّل شرائح PowerPoint بصيغة PPTX إلى نشرة Word بصيغة DOCX. ضع كل شريحة ظاهرة في صفحة مستقلة مع ملاحظات متحدث قابلة للتحرير أو مساحة للكتابة. لا حاجة إلى رفع الملف.",
+      },
+      de: {
+        name: "PowerPoint-Handzettel als Word-Datei",
+        description:
+          "Erstelle aus einer PowerPoint-Präsentation (PPTX) ein Handout für Word (DOCX). Jede sichtbare Folie erhält eine eigene Seite mit bearbeitbaren Referentennotizen oder Platz zum Schreiben. Kein Upload nötig.",
+      },
+      en: {
+        name: "PowerPoint to Word Handouts",
+        description:
+          "Convert PowerPoint PPTX slides to a Word DOCX handout. Put each visible slide on its own page with editable speaker notes or space to write. No upload required.",
+      },
+      es: {
+        name: "Convertir PowerPoint a Word",
+        description:
+          "Convierte una presentación PPTX en un documento de Word (DOCX) para repartir. Cada diapositiva visible empieza en una página nueva, con notas del orador editables o espacio para escribir. Sin subir archivos.",
+      },
+      fr: {
+        name: "Convertir PowerPoint en document Word",
+        description:
+          "Convertissez une présentation PowerPoint (PPTX) en document Word (DOCX) à distribuer. Chaque diapositive visible commence sur une nouvelle page, avec des notes modifiables ou de la place pour écrire. Aucun envoi à un serveur.",
+      },
+      he: {
+        name: "המרת PowerPoint לדפי מידע ב־Word",
+        description:
+          "המירו שקופיות PowerPoint ‏(PPTX) לדפי מידע ב־Word ‏(DOCX). כל שקופית גלויה מקבלת עמוד משלה, עם הערות דובר שאפשר לערוך או מקום לכתיבה. אין צורך בהעלאה.",
+      },
+      hi: {
+        name: "PowerPoint से Word हैंडआउट",
+        description:
+          "PowerPoint (PPTX) की स्लाइड को Word (DOCX) हैंडआउट में बदलें। हर दिखने वाली स्लाइड के लिए अलग पेज रखें, साथ में संपादन योग्य वक्ता के नोट्स या लिखने की जगह। फ़ाइल अपलोड करने की ज़रूरत नहीं है।",
+      },
+      id: {
+        name: "Buat Handout Word dari PowerPoint",
+        description:
+          "Ubah slide PowerPoint PPTX menjadi handout Word DOCX. Setiap slide yang ditampilkan dimulai di halaman baru, dengan catatan pembicara yang dapat diedit atau ruang untuk menulis. Diproses langsung di browser.",
+      },
+      it: {
+        name: "Crea stampati Word da PowerPoint",
+        description:
+          "Trasforma una presentazione PowerPoint (PPTX) in uno stampato Word (DOCX). Ogni diapositiva visibile inizia su una nuova pagina, con note del relatore modificabili o spazio per scrivere. Nessun caricamento su server.",
+      },
+      ja: {
+        name: "PowerPointからWordの配布資料を作成",
+        description:
+          "PowerPointのPPTXスライドをWordのDOCX配布資料に変換します。表示対象のスライドを1ページずつ配置し、編集可能な発表者ノートや書き込み欄を付けられます。アップロードは不要です。",
+      },
+      ko: {
+        name: "PowerPoint를 Word 유인물로 변환",
+        description:
+          "PowerPoint PPTX 슬라이드를 Word DOCX 유인물로 변환하세요. 표시되는 슬라이드를 한 페이지에 하나씩 배치하고 편집 가능한 발표자 노트나 필기 공간을 넣을 수 있습니다. 업로드가 필요 없습니다.",
+      },
+      ms: {
+        name: "Buat Bahan Edaran Word daripada PowerPoint",
+        description:
+          "Tukar slaid PowerPoint PPTX kepada bahan edaran Word DOCX. Setiap slaid yang dipaparkan bermula pada halaman baharu, dengan nota pembentang yang boleh disunting atau ruang untuk menulis. Fail tidak perlu dimuat naik.",
+      },
+      nl: {
+        name: "PowerPoint-hand-outs voor Word maken",
+        description:
+          "Zet PowerPoint-dia’s (PPTX) om naar een Word-hand-out (DOCX). Elke zichtbare dia krijgt een eigen pagina met bewerkbare sprekersnotities of schrijfruimte. Uploaden is niet nodig.",
+      },
+      no: {
+        name: "Lag Word-støtteark fra PowerPoint",
+        description:
+          "Gjør PowerPoint-lysbilder (PPTX) om til et støtteark i Word-format (DOCX). Hvert synlige lysbilde får en egen side med redigerbare foredragsnotater eller plass til å skrive. Ingen opplasting trengs.",
+      },
+      pl: {
+        name: "Materiały z PowerPointa do Worda",
+        description:
+          "Utwórz z prezentacji PowerPoint (PPTX) materiały informacyjne w formacie Word (DOCX). Każdy widoczny slajd otrzyma osobną stronę z edytowalnymi notatkami prelegenta lub miejscem do pisania. Bez przesyłania plików.",
+      },
+      pt: {
+        name: "Converter PowerPoint em folheto do Word",
+        description:
+          "Converta uma apresentação PPTX em um folheto do Word (DOCX). Cada slide visível começa em uma nova página, com anotações editáveis do apresentador ou espaço para escrever. Sem enviar arquivos.",
+      },
+      ru: {
+        name: "Раздаточные материалы PowerPoint в Word",
+        description:
+          "Преобразуйте слайды PowerPoint PPTX в раздаточный материал Word DOCX. Каждый отображаемый слайд начинается с новой страницы с редактируемыми заметками докладчика или местом для записей. Обработка в браузере.",
+      },
+      sv: {
+        name: "Skapa åhörarkopior i Word från PowerPoint",
+        description:
+          "Gör en åhörarkopia i Word-format (DOCX) av en PowerPoint-presentation (PPTX). Varje synlig presentationsbild får en egen sida med redigerbara talaranteckningar eller plats att skriva. Ingen uppladdning behövs.",
+      },
+      th: {
+        name: "แปลง PowerPoint เป็นเอกสารประกอบใน Word",
+        description:
+          "แปลงสไลด์ PowerPoint PPTX เป็นเอกสารประกอบคำบรรยาย Word DOCX ให้แต่ละสไลด์ที่แสดงเริ่มในหน้าใหม่ พร้อมบันทึกย่อผู้บรรยายที่แก้ไขได้หรือพื้นที่จดบันทึก โดยไม่ต้องอัปโหลด",
+      },
+      tr: {
+        name: "PowerPoint’ten Word Dinleyici Notu Oluşturma",
+        description:
+          "PowerPoint (PPTX) slaytlarını Word (DOCX) dinleyici notuna dönüştürün. Görünür her slaytı düzenlenebilir konuşmacı notlarıyla veya yazı alanıyla ayrı bir sayfaya yerleştirin. Dosya yüklemeniz gerekmez.",
+      },
+      vi: {
+        name: "Tạo bản phân phát Word từ PowerPoint",
+        description:
+          "Chuyển trang chiếu PowerPoint PPTX thành bản phân phát Word DOCX. Mỗi trang chiếu hiển thị bắt đầu trên một trang riêng, kèm ghi chú diễn giả có thể chỉnh sửa hoặc dòng trống để viết. Không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "PowerPoint 转 Word 讲义",
+        description:
+          "将 PowerPoint PPTX 幻灯片转换为 Word DOCX 讲义。每张可见幻灯片单独占一页，可附带可编辑的演讲者备注或留出书写空间。无需上传。",
+      },
+      "zh-TW": {
+        name: "PowerPoint 轉 Word 講義",
+        description:
+          "將 PowerPoint PPTX 投影片轉換為 Word DOCX 講義。每張可見投影片各佔一頁，可附上可編輯的演講者備忘稿或留出書寫空間。無須上傳。",
+      },
+    },
+  },
+  {
     slug: "pptx-viewer",
     category: "document",
     icon: "file-text",

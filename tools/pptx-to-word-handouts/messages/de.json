@@ -1,0 +1,20 @@
+{
+  "chooseFile": "PowerPoint-Datei auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "Oder ziehe die Datei hierher",
+  "includeNotes": "Referentennotizen übernehmen",
+  "create": "Word-Handzettel erstellen",
+  "download": "Word-Handzettel herunterladen",
+  "opening": "Präsentation wird geöffnet …",
+  "rendering": "Folie {done} von {total} wird vorbereitet",
+  "writing": "Word-Dokument wird erstellt …",
+  "cancel": "Abbrechen",
+  "slide": "Folie {number}",
+  "notes": "Notizen",
+  "noSlides": "Die Präsentation enthält keine sichtbaren Folien.",
+  "invalid": "Die Präsentation konnte nicht geöffnet werden. Wähle eine PowerPoint-Datei im .pptx-Format.",
+  "protected": "Die Präsentation ist passwortgeschützt. Speichere zuerst eine unverschlüsselte Kopie.",
+  "unsupported": "Einige Folien konnten nicht dargestellt werden. Bette verknüpfte Medien in die Präsentation ein und versuche es erneut.",
+  "resource": "Für die Darstellung dieser Präsentation sind mehr Ressourcen nötig. Versuche es mit einer kleineren Präsentation.",
+  "failed": "Der Word-Handzettel konnte nicht erstellt werden. Speichere die PowerPoint-Datei erneut und versuche es noch einmal."
+}

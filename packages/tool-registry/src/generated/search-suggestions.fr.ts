@@ -2524,6 +2524,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Convertir PowerPoint en document Word",
+    slug: "pptx-to-word-handouts",
+  },
+  {
+    category: "document",
     name: "Visionneuse PPTX",
     slug: "pptx-viewer",
   },

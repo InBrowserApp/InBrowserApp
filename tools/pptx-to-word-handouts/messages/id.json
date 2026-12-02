@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Pilih berkas PowerPoint",
+  "changeFile": "Ganti berkas",
+  "dropHint": "Atau seret berkas ke sini",
+  "includeNotes": "Sertakan catatan pembicara",
+  "create": "Buat handout Word",
+  "download": "Unduh handout Word",
+  "opening": "Membuka presentasi…",
+  "rendering": "Menyiapkan slide ke-{done} dari {total}",
+  "writing": "Membuat dokumen Word…",
+  "cancel": "Batal",
+  "slide": "Slide {number}",
+  "notes": "Catatan",
+  "noSlides": "Presentasi ini tidak memiliki slide yang ditampilkan.",
+  "invalid": "Presentasi ini tidak dapat dibuka. Pilih berkas PowerPoint .pptx.",
+  "protected": "Presentasi ini dilindungi kata sandi. Simpan salinan yang tidak dienkripsi terlebih dahulu.",
+  "unsupported": "Tidak semua slide dapat dirender. Simpan media tertaut di dalam presentasi, lalu coba lagi.",
+  "resource": "Presentasi ini memerlukan lebih banyak sumber daya untuk dirender. Coba gunakan presentasi yang lebih kecil.",
+  "failed": "Handout Word tidak dapat dibuat. Coba simpan kembali berkas PowerPoint."
+}

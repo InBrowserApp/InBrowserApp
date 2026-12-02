@@ -2524,6 +2524,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Materiały z PowerPointa do Worda",
+    slug: "pptx-to-word-handouts",
+  },
+  {
+    category: "document",
     name: "Przeglądarka PPTX",
     slug: "pptx-viewer",
   },
