@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Open PLY file",
+  "changeFile": "Change PLY file",
+  "dropHint": "or drop a PLY file here",
+  "privacy": "Your file stays on this device.",
+  "example": "Try an example",
+  "format": "Output format",
+  "converting": "Converting PLY file…",
+  "failed": "Could not read this PLY file. Try another copy or export the model as PLY again.",
+  "pointCloud": "This PLY is a point cloud. Choose OBJ to keep its points. STL needs a surface mesh with faces.",
+  "stlRange": "Some coordinates are outside the range STL can store. Choose OBJ to keep the original positions.",
+  "useObj": "Convert to OBJ",
+  "ready": "Converted file",
+  "previous": "Previous conversion",
+  "download": "Download {format}"
+}

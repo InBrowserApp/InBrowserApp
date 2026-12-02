@@ -2319,6 +2319,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "PLY 轉 STL 或 OBJ 轉換器",
+    slug: "ply-to-stl-obj-converter",
+  },
+  {
+    category: "3d-cad",
     name: "PLY 檢視器",
     slug: "ply-viewer",
   },

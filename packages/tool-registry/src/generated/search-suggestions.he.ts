@@ -2319,6 +2319,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "ממיר PLY ל־STL או ל־OBJ",
+    slug: "ply-to-stl-obj-converter",
+  },
+  {
+    category: "3d-cad",
     name: "מציג PLY",
     slug: "ply-viewer",
   },

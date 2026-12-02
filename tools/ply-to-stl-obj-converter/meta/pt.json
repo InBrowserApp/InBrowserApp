@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de PLY para STL ou OBJ",
+  "description": "Converta arquivos PLY ASCII ou binários para STL ou OBJ no navegador. Exporte uma malha de superfície para fatiamento ou modelagem, ou preserve uma nuvem de pontos no formato OBJ."
+}

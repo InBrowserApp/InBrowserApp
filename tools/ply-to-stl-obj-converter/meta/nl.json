@@ -1,0 +1,4 @@
+{
+  "name": "PLY naar STL- of OBJ-converter",
+  "description": "Converteer ASCII- of binaire PLY-bestanden naar STL of OBJ in je browser. Exporteer een polygoonnet voor een slicer of 3D-modelleersoftware, of behoud een puntenwolk als OBJ-punten."
+}

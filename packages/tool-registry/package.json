@@ -470,6 +470,7 @@
     "@tool/photo-contact-sheet-generator": "workspace:*",
     "@tool/photo-gps-map": "workspace:*",
     "@tool/placeholder-image-generator": "workspace:*",
+    "@tool/ply-to-stl-obj-converter": "workspace:*",
     "@tool/ply-viewer": "workspace:*",
     "@tool/pmtiles-viewer": "workspace:*",
     "@tool/png-optimizer": "workspace:*",

@@ -576,6 +576,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "photo-gps-map": () => import("@tool/photo-gps-map/page"),
   "placeholder-image-generator": () =>
     import("@tool/placeholder-image-generator/page"),
+  "ply-to-stl-obj-converter": () =>
+    import("@tool/ply-to-stl-obj-converter/page"),
   "ply-viewer": () => import("@tool/ply-viewer/page"),
   "pmtiles-viewer": () => import("@tool/pmtiles-viewer/page"),
   "png-optimizer": () => import("@tool/png-optimizer/page"),

@@ -1,0 +1,4 @@
+{
+  "name": "PLY 轉 STL 或 OBJ 轉換器",
+  "description": "在瀏覽器中將 ASCII 或二進位 PLY 檔案轉換為 STL 或 OBJ。匯出曲面網格以供切片或建模，或將點雲保留為 OBJ 點。"
+}

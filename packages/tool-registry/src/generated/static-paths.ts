@@ -42598,6 +42598,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ply-to-stl-obj-converter",
+    language: "ar",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "de",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "en",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "es",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "fr",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "he",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "hi",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "id",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "it",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "ja",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "ko",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "ms",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "nl",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "no",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "pl",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "pt",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "ru",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "sv",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "th",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "tr",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "vi",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "ply-viewer",
     language: "ar",
   },

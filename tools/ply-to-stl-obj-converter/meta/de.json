@@ -1,0 +1,4 @@
+{
+  "name": "PLY-Konverter für STL und OBJ",
+  "description": "Wandle ASCII- oder binäre PLY-Dateien im Browser in STL oder OBJ um. Exportiere ein Oberflächennetz für den Slicer oder die 3D-Modellierung oder speichere eine Punktwolke als OBJ-Punkte."
+}

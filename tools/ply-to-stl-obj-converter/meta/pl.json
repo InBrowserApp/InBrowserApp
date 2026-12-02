@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter PLY na STL lub OBJ",
+  "description": "Konwertuj pliki PLY w formacie ASCII lub binarnym na STL albo OBJ w przeglądarce. Eksportuj siatkę powierzchni do druku 3D lub modelowania albo zapisz chmurę punktów w pliku OBJ."
+}
