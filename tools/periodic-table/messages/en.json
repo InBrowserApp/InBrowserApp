@@ -1,0 +1,38 @@
+{
+  "search": "Find an element",
+  "searchPlaceholder": "Name, symbol, or atomic number",
+  "clearSearch": "Clear search",
+  "table": "Table",
+  "list": "List",
+  "view": "Element view",
+  "board": "Periodic table of the elements",
+  "legend": "Element families",
+  "noResults": "No elements match your search.",
+  "atomicNumber": "Atomic number",
+  "atomicMass": "Atomic mass",
+  "electronConfiguration": "Electron configuration",
+  "period": "Period",
+  "group": "Group",
+  "predicted": "Predicted",
+  "families": {
+    "alkali": "Alkali metals",
+    "alkalineEarth": "Alkaline earth metals",
+    "transition": "Transition metals",
+    "postTransition": "Post-transition metals",
+    "metalloid": "Metalloids",
+    "nonmetal": "Other nonmetals",
+    "halogen": "Halogens",
+    "nobleGas": "Noble gases",
+    "lanthanoid": "Lanthanoids",
+    "actinoid": "Actinoids"
+  },
+  "article": {
+    "findTitle": "Look up any of the 118 elements",
+    "findBody": "Search by element name, chemical symbol, or atomic number. For example, enter Fe or 26 to find iron. Select an element to see its atomic mass, group, period, and electron configuration. The list view is useful on narrow screens and for browsing search results.",
+    "readTitle": "Read groups, periods, and element families",
+    "readBody": "Columns are groups and rows are periods. The two rows below the main table show the lanthanoids and actinoids from periods 6 and 7. The color key identifies chemical families such as alkali metals, halogens, and noble gases. Use the arrow keys to move between elements in the table.",
+    "dataTitle": "About the element data",
+    "dataBody": "Atomic masses are shown in unified atomic mass units (u). For an element without a standard atomic weight, the value shown is the mass of a selected isotope. Electron configurations describe the neutral atom. Predicted configurations are labeled.",
+    "sources": "Data sources"
+  }
+}

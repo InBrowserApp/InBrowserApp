@@ -1,0 +1,38 @@
+{
+  "search": "Element bul",
+  "searchPlaceholder": "Ad, simge veya atom numarası",
+  "clearSearch": "Aramayı temizle",
+  "table": "Tablo",
+  "list": "Liste",
+  "view": "Element görünümü",
+  "board": "Elementlerin periyodik tablosu",
+  "legend": "Element aileleri",
+  "noResults": "Aramanıza uyan element bulunamadı.",
+  "atomicNumber": "Atom numarası",
+  "atomicMass": "Atom kütlesi",
+  "electronConfiguration": "Elektron dizilimi",
+  "period": "Periyot",
+  "group": "Grup",
+  "predicted": "Tahmini",
+  "families": {
+    "alkali": "Alkali metaller",
+    "alkalineEarth": "Toprak alkali metaller",
+    "transition": "Geçiş metalleri",
+    "postTransition": "Geçiş sonrası metaller",
+    "metalloid": "Yarı metaller",
+    "nonmetal": "Diğer ametaller",
+    "halogen": "Halojenler",
+    "nobleGas": "Soy gazlar",
+    "lanthanoid": "Lantanitler",
+    "actinoid": "Aktinitler"
+  },
+  "article": {
+    "findTitle": "118 elementten dilediğinizi bulun",
+    "findBody": "Elementin adı, kimyasal simgesi veya atom numarasıyla arama yapın. Örneğin demiri bulmak için Fe ya da 26 yazın. Bir elementin atom kütlesini, grubunu, periyodunu ve elektron dizilimini görmek için elementi seçin. Dar ekranlarda veya arama sonuçlarına göz atarken Liste görünümünü kullanabilirsiniz.",
+    "readTitle": "Grupları, periyotları ve element ailelerini okuyun",
+    "readBody": "Sütunlar grupları, satırlar periyotları gösterir. Ana tablonun altındaki iki satırda 6. ve 7. periyotların lantanitleri ve aktinitleri yer alır. Renk anahtarı alkali metaller, halojenler ve soy gazlar gibi element ailelerini gösterir. Tabloda elementler arasında gezinmek için ok tuşlarını kullanın.",
+    "dataTitle": "Element verileri hakkında",
+    "dataBody": "Atom kütleleri birleşik atomik kütle birimi (u) cinsinden gösterilir. Standart atom ağırlığı bulunmayan elementlerde, seçilen bir izotopun kütlesi verilir. Elektron dizilimleri nötr atomlara aittir. Tahmini dizilimler etiketle belirtilir.",
+    "sources": "Veri kaynakları"
+  }
+}

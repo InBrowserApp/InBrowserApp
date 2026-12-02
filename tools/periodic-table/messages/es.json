@@ -1,0 +1,38 @@
+{
+  "search": "Buscar un elemento",
+  "searchPlaceholder": "Nombre, símbolo o número atómico",
+  "clearSearch": "Borrar búsqueda",
+  "table": "Tabla",
+  "list": "Lista",
+  "view": "Vista de los elementos",
+  "board": "Tabla periódica de los elementos",
+  "legend": "Familias de elementos",
+  "noResults": "Ningún elemento coincide con tu búsqueda.",
+  "atomicNumber": "Número atómico",
+  "atomicMass": "Masa atómica",
+  "electronConfiguration": "Configuración electrónica",
+  "period": "Período",
+  "group": "Grupo",
+  "predicted": "Predicha",
+  "families": {
+    "alkali": "Metales alcalinos",
+    "alkalineEarth": "Metales alcalinotérreos",
+    "transition": "Metales de transición",
+    "postTransition": "Metales postransicionales",
+    "metalloid": "Metaloides",
+    "nonmetal": "Otros no metales",
+    "halogen": "Halógenos",
+    "nobleGas": "Gases nobles",
+    "lanthanoid": "Lantánidos",
+    "actinoid": "Actínidos"
+  },
+  "article": {
+    "findTitle": "Encuentra cualquiera de los 118 elementos",
+    "findBody": "Busca por nombre, símbolo químico o número atómico. Por ejemplo, escribe Fe o 26 para encontrar el hierro. Selecciona un elemento para ver su masa atómica, grupo, período y configuración electrónica. La vista de lista facilita la consulta en pantallas estrechas y la revisión de los resultados.",
+    "readTitle": "Identifica los grupos, períodos y familias de elementos",
+    "readBody": "Las columnas corresponden a los grupos y las filas a los períodos. Las dos filas bajo la tabla principal contienen los lantánidos y los actínidos, que pertenecen a los períodos 6 y 7, respectivamente. La leyenda de colores identifica familias como los metales alcalinos, los halógenos y los gases nobles. Usa las teclas de flecha para desplazarte por la tabla.",
+    "dataTitle": "Sobre los datos de los elementos",
+    "dataBody": "La masa atómica se expresa en la unidad de masa atómica unificada (u). Si un elemento carece de peso atómico estándar, se muestra la masa de uno de sus isótopos. La configuración electrónica corresponde al átomo neutro. Las configuraciones predichas se indican como tales.",
+    "sources": "Fuentes de datos"
+  }
+}

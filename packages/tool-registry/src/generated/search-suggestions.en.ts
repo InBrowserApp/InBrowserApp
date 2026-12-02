@@ -2413,6 +2413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "percentage-change-calculator",
   },
   {
+    category: "misc",
+    name: "Interactive Periodic Table",
+    slug: "periodic-table",
+  },
+  {
     category: "network",
     name: "PGP Key Generator",
     slug: "pgp-key-generator",

@@ -1,0 +1,38 @@
+{
+  "search": "Cerca un elemento",
+  "searchPlaceholder": "Nome, simbolo o numero atomico",
+  "clearSearch": "Cancella la ricerca",
+  "table": "Tavola",
+  "list": "Elenco",
+  "view": "Visualizzazione degli elementi",
+  "board": "Tavola periodica degli elementi",
+  "legend": "Famiglie di elementi",
+  "noResults": "Nessun elemento corrisponde alla ricerca.",
+  "atomicNumber": "Numero atomico",
+  "atomicMass": "Massa atomica",
+  "electronConfiguration": "Configurazione elettronica",
+  "period": "Periodo",
+  "group": "Gruppo",
+  "predicted": "Prevista",
+  "families": {
+    "alkali": "Metalli alcalini",
+    "alkalineEarth": "Metalli alcalino-terrosi",
+    "transition": "Metalli di transizione",
+    "postTransition": "Metalli di post-transizione",
+    "metalloid": "Metalloidi",
+    "nonmetal": "Altri non metalli",
+    "halogen": "Alogeni",
+    "nobleGas": "Gas nobili",
+    "lanthanoid": "Lantanidi",
+    "actinoid": "Attinidi"
+  },
+  "article": {
+    "findTitle": "Cercare uno dei 118 elementi",
+    "findBody": "Cerca per nome, simbolo chimico o numero atomico. Per trovare il ferro, ad esempio, digita Fe o 26. Seleziona un elemento per consultarne la massa atomica, il gruppo, il periodo e la configurazione elettronica. La vista Elenco è utile sugli schermi piccoli e per scorrere i risultati della ricerca.",
+    "readTitle": "Leggere gruppi, periodi e famiglie di elementi",
+    "readBody": "Le colonne rappresentano i gruppi e le righe i periodi. Le due righe sotto la tavola principale mostrano i lantanidi e gli attinidi dei periodi 6 e 7. La legenda dei colori distingue famiglie come i metalli alcalini, gli alogeni e i gas nobili. Usa i tasti freccia per spostarti tra gli elementi della tavola.",
+    "dataTitle": "Come leggere i dati degli elementi",
+    "dataBody": "Le masse atomiche sono espresse in unità di massa atomica unificata (u). Per gli elementi privi di un peso atomico standard è riportata la massa di un isotopo selezionato. Le configurazioni elettroniche si riferiscono all’atomo neutro. Le configurazioni previste teoricamente sono segnalate.",
+    "sources": "Fonti dei dati"
+  }
+}

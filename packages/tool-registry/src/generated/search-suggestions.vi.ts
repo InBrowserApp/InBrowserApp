@@ -2413,6 +2413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "percentage-change-calculator",
   },
   {
+    category: "misc",
+    name: "Bảng tuần hoàn tương tác",
+    slug: "periodic-table",
+  },
+  {
     category: "network",
     name: "Trình tạo khóa PGP",
     slug: "pgp-key-generator",

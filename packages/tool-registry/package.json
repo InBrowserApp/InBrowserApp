@@ -489,6 +489,7 @@
     "@tool/pdf-viewer": "workspace:*",
     "@tool/pdf-watermark": "workspace:*",
     "@tool/percentage-change-calculator": "workspace:*",
+    "@tool/periodic-table": "workspace:*",
     "@tool/pgp-key-generator": "workspace:*",
     "@tool/photo-contact-sheet-generator": "workspace:*",
     "@tool/photo-gps-map": "workspace:*",

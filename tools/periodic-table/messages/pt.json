@@ -1,0 +1,38 @@
+{
+  "search": "Buscar um elemento",
+  "searchPlaceholder": "Nome, símbolo ou número atômico",
+  "clearSearch": "Limpar busca",
+  "table": "Tabela",
+  "list": "Lista",
+  "view": "Modo de exibição dos elementos",
+  "board": "Tabela periódica dos elementos",
+  "legend": "Famílias de elementos",
+  "noResults": "Nenhum elemento corresponde à sua busca.",
+  "atomicNumber": "Número atômico",
+  "atomicMass": "Massa atômica",
+  "electronConfiguration": "Configuração eletrônica",
+  "period": "Período",
+  "group": "Grupo",
+  "predicted": "Prevista",
+  "families": {
+    "alkali": "Metais alcalinos",
+    "alkalineEarth": "Metais alcalino-terrosos",
+    "transition": "Metais de transição",
+    "postTransition": "Metais pós-transição",
+    "metalloid": "Semimetais",
+    "nonmetal": "Outros ametais",
+    "halogen": "Halogênios",
+    "nobleGas": "Gases nobres",
+    "lanthanoid": "Lantanídeos",
+    "actinoid": "Actinídeos"
+  },
+  "article": {
+    "findTitle": "Consulte qualquer um dos 118 elementos",
+    "findBody": "Busque pelo nome do elemento, pelo símbolo químico ou pelo número atômico. Por exemplo, digite Fe ou 26 para encontrar o ferro. Selecione um elemento para ver a massa atômica, o grupo, o período e a configuração eletrônica. A lista facilita a consulta em telas estreitas e a navegação pelos resultados da busca.",
+    "readTitle": "Como ler grupos, períodos e famílias de elementos",
+    "readBody": "As colunas correspondem aos grupos e as linhas, aos períodos. As duas linhas abaixo da tabela principal mostram os lantanídeos e os actinídeos dos períodos 6 e 7. A legenda de cores identifica famílias como os metais alcalinos, os halogênios e os gases nobres. Use as teclas de seta para navegar entre os elementos da tabela.",
+    "dataTitle": "Sobre os dados dos elementos",
+    "dataBody": "As massas são expressas na unidade de massa atômica unificada (u). Para elementos sem peso atômico padrão, o valor exibido é a massa de um isótopo selecionado. As configurações eletrônicas descrevem o átomo neutro. As configurações previstas estão identificadas.",
+    "sources": "Fontes dos dados"
+  }
+}

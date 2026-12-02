@@ -44346,6 +44346,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "periodic-table",
+    language: "ar",
+  },
+  {
+    slug: "periodic-table",
+    language: "de",
+  },
+  {
+    slug: "periodic-table",
+    language: "en",
+  },
+  {
+    slug: "periodic-table",
+    language: "es",
+  },
+  {
+    slug: "periodic-table",
+    language: "fr",
+  },
+  {
+    slug: "periodic-table",
+    language: "he",
+  },
+  {
+    slug: "periodic-table",
+    language: "hi",
+  },
+  {
+    slug: "periodic-table",
+    language: "id",
+  },
+  {
+    slug: "periodic-table",
+    language: "it",
+  },
+  {
+    slug: "periodic-table",
+    language: "ja",
+  },
+  {
+    slug: "periodic-table",
+    language: "ko",
+  },
+  {
+    slug: "periodic-table",
+    language: "ms",
+  },
+  {
+    slug: "periodic-table",
+    language: "nl",
+  },
+  {
+    slug: "periodic-table",
+    language: "no",
+  },
+  {
+    slug: "periodic-table",
+    language: "pl",
+  },
+  {
+    slug: "periodic-table",
+    language: "pt",
+  },
+  {
+    slug: "periodic-table",
+    language: "ru",
+  },
+  {
+    slug: "periodic-table",
+    language: "sv",
+  },
+  {
+    slug: "periodic-table",
+    language: "th",
+  },
+  {
+    slug: "periodic-table",
+    language: "tr",
+  },
+  {
+    slug: "periodic-table",
+    language: "vi",
+  },
+  {
+    slug: "periodic-table",
+    language: "zh-CN",
+  },
+  {
+    slug: "periodic-table",
+    language: "zh-TW",
+  },
+  {
     slug: "pgp-key-generator",
     language: "ar",
   },

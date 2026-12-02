@@ -1,0 +1,38 @@
+{
+  "search": "Rechercher un élément",
+  "searchPlaceholder": "Nom, symbole ou numéro atomique",
+  "clearSearch": "Effacer la recherche",
+  "table": "Tableau",
+  "list": "Liste",
+  "view": "Mode d’affichage des éléments",
+  "board": "Tableau périodique des éléments",
+  "legend": "Familles d’éléments",
+  "noResults": "Aucun élément ne correspond à votre recherche.",
+  "atomicNumber": "Numéro atomique",
+  "atomicMass": "Masse atomique",
+  "electronConfiguration": "Configuration électronique",
+  "period": "Période",
+  "group": "Groupe",
+  "predicted": "Prédite",
+  "families": {
+    "alkali": "Métaux alcalins",
+    "alkalineEarth": "Métaux alcalino-terreux",
+    "transition": "Métaux de transition",
+    "postTransition": "Métaux post-transition",
+    "metalloid": "Métalloïdes",
+    "nonmetal": "Autres non-métaux",
+    "halogen": "Halogènes",
+    "nobleGas": "Gaz nobles",
+    "lanthanoid": "Lanthanides",
+    "actinoid": "Actinides"
+  },
+  "article": {
+    "findTitle": "Rechercher un élément parmi les 118",
+    "findBody": "Faites une recherche par nom, symbole chimique ou numéro atomique. Par exemple, saisissez Fe ou 26 pour trouver le fer. Sélectionnez un élément pour consulter sa masse atomique, son groupe, sa période et sa configuration électronique. Le mode Liste facilite la lecture sur un écran étroit et la consultation des résultats de recherche.",
+    "readTitle": "Comprendre les groupes, les périodes et les familles",
+    "readBody": "Les colonnes représentent les groupes et les lignes, les périodes. Les deux lignes sous le tableau principal présentent les lanthanides et les actinides des périodes 6 et 7. La légende des couleurs distingue les familles chimiques, comme les métaux alcalins, les halogènes et les gaz nobles. Utilisez les touches fléchées pour passer d’un élément à l’autre dans le tableau.",
+    "dataTitle": "À propos des données sur les éléments",
+    "dataBody": "Les masses atomiques sont exprimées en unités de masse atomique unifiées (u). Pour un élément sans masse atomique standard, la valeur affichée est celle d’un isotope choisi. Les configurations électroniques correspondent aux atomes neutres. Les configurations prédites sont signalées.",
+    "sources": "Sources des données"
+  }
+}

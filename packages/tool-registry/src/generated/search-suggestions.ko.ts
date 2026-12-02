@@ -2413,6 +2413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "percentage-change-calculator",
   },
   {
+    category: "misc",
+    name: "대화형 원소 주기율표",
+    slug: "periodic-table",
+  },
+  {
     category: "network",
     name: "PGP 키 생성기",
     slug: "pgp-key-generator",

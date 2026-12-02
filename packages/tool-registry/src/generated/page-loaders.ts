@@ -598,6 +598,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pdf-watermark": () => import("@tool/pdf-watermark/page"),
   "percentage-change-calculator": () =>
     import("@tool/percentage-change-calculator/page"),
+  "periodic-table": () => import("@tool/periodic-table/page"),
   "pgp-key-generator": () => import("@tool/pgp-key-generator/page"),
   "photo-contact-sheet-generator": () =>
     import("@tool/photo-contact-sheet-generator/page"),

@@ -2413,6 +2413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "percentage-change-calculator",
   },
   {
+    category: "misc",
+    name: "Интерактивная таблица Менделеева",
+    slug: "periodic-table",
+  },
+  {
     category: "network",
     name: "Генератор ключей PGP",
     slug: "pgp-key-generator",
