@@ -2898,6 +2898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sheet-music-editor",
   },
   {
+    category: "video",
+    name: "Redigerare för bildlistor",
+    slug: "shot-list-editor",
+  },
+  {
     category: "pdf",
     name: "Signera PDF",
     slug: "sign-pdf",

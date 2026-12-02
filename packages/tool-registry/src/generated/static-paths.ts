@@ -53270,6 +53270,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "shot-list-editor",
+    language: "ar",
+  },
+  {
+    slug: "shot-list-editor",
+    language: "de",
+  },
+  {
+    slug: "shot-list-editor",
+    language: "en",
+  },
+  {
+    slug: "shot-list-editor",
+    language: "es",
+  },
+  {
+    slug: "shot-list-editor",
+    language: "fr",
+  },
+  {
+    slug: "shot-list-editor",
+    language: "he",
+  },
+  {
+    slug: "shot-list-editor",
+    language: "hi",
+  },
+  {
+    slug: "shot-list-editor",
+    language: "id",
+  },
+  {
+    slug: "shot-list-editor",
+    language: "it",
+  },
+  {
+    slug: "shot-list-editor",
+    language: "ja",
+  },
+  {
+    slug: "shot-list-editor",
+    language: "ko",
+  },
+  {
+    slug: "shot-list-editor",
+    language: "ms",
+  },
+  {
+    slug: "shot-list-editor",
+    language: "nl",
+  },
+  {
+    slug: "shot-list-editor",
+    language: "no",
+  },
+  {
+    slug: "shot-list-editor",
+    language: "pl",
+  },
+  {
+    slug: "shot-list-editor",
+    language: "pt",
+  },
+  {
+    slug: "shot-list-editor",
+    language: "ru",
+  },
+  {
+    slug: "shot-list-editor",
+    language: "sv",
+  },
+  {
+    slug: "shot-list-editor",
+    language: "th",
+  },
+  {
+    slug: "shot-list-editor",
+    language: "tr",
+  },
+  {
+    slug: "shot-list-editor",
+    language: "vi",
+  },
+  {
+    slug: "shot-list-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "shot-list-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "sign-pdf",
     language: "ar",
   },
