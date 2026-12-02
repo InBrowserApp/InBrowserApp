@@ -8,6 +8,7 @@
     "./fonts": "./src/font-assets.ts",
     "./inspect-ppt": "./src/inspect-ppt.ts",
     "./load-assets": "./src/load-assets.ts",
+    "./rtf": "./src/rtf/preflight.ts",
     "./scripts": "./src/scripts.ts"
   },
   "dependencies": {

@@ -2834,6 +2834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "ממיר RTF ל־DOCX",
+    slug: "rtf-to-docx-converter",
+  },
+  {
+    category: "document",
     name: "ממיר RTF ל־PDF",
     slug: "rtf-to-pdf-converter",
   },

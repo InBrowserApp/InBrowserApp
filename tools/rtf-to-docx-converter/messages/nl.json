@@ -1,0 +1,16 @@
+{
+  "chooseFile": "RTF-bestand kiezen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "Of sleep het bestand hierheen",
+  "convert": "Omzetten naar DOCX",
+  "download": "DOCX downloaden",
+  "cancel": "Annuleren",
+  "opening": "Document openen…",
+  "engineLoading": "Converter laden…",
+  "converting": "Omzetten naar DOCX…",
+  "invalid": "Dit document kon niet worden omgezet. Kies een geldig .rtf-bestand.",
+  "protected": "Kies een leesbare kopie van het document als .rtf-bestand.",
+  "unsupported": "Dit document bevat niet-ondersteunde inhoud. Sla een RTF-bestand op met alle benodigde inhoud en afbeeldingen in PNG- of JPEG-formaat. Probeer het daarna opnieuw.",
+  "resource": "Je browser had tijdens het omzetten te weinig geheugen. Probeer een kleiner document.",
+  "engineUnavailable": "De converter kon niet worden geladen. Probeer de pagina opnieuw te laden in een recente browser."
+}

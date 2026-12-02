@@ -2,7 +2,7 @@ import { useEffect, useState } from "react"
 import type { RefObject } from "react"
 import type { Reader, ReaderState } from "@workspace/pdf-reader"
 import type { Result } from "./core/convert"
-import { failure } from "./core/errors"
+import { failure } from "@workspace/libreoffice/rtf"
 import type { Messages } from "./types"
 
 const initial: ReaderState = {

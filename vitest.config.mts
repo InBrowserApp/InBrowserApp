@@ -41,6 +41,7 @@ export default getViteConfig({
         "packages/tool-sdk/src/**/*.ts",
         "packages/lib/midi-notation/src/**/*.ts",
         "packages/lib/midi-audio/src/render.ts",
+        "packages/lib/libreoffice/src/rtf/**/*.ts",
         "packages/lib/score-export/src/abc-source.ts",
         "tools/**/*.{ts,tsx}",
       ],
@@ -65,6 +66,12 @@ export default getViteConfig({
           statements: 100,
         },
         "packages/lib/midi-audio/src/render.ts": {
+          lines: 100,
+          functions: 100,
+          branches: 100,
+          statements: 100,
+        },
+        "packages/lib/libreoffice/src/rtf/**": {
           lines: 100,
           functions: 100,
           branches: 100,

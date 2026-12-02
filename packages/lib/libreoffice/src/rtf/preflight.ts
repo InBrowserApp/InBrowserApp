@@ -137,3 +137,6 @@ export function preflight(input: ArrayBuffer) {
     throw failure(error)
   }
 }
+
+export { checkImages } from "./images"
+export { ConversionError, failure } from "./errors"

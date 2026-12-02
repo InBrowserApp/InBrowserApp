@@ -1,0 +1,16 @@
+{
+  "chooseFile": "RTF dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Ya da buraya sürükleyip bırakın",
+  "convert": "DOCX’e dönüştür",
+  "download": "DOCX indir",
+  "cancel": "İptal",
+  "opening": "Belge açılıyor…",
+  "engineLoading": "Dönüştürme motoru yükleniyor…",
+  "converting": "DOCX’e dönüştürülüyor…",
+  "invalid": "Belge dönüştürülemedi. Geçerli bir .rtf dosyası seçin.",
+  "protected": "Belgenin okunabilir bir .rtf kopyasını seçin.",
+  "unsupported": "Belgede desteklenmeyen içerik var. Gerekli içeriği ve PNG ya da JPEG görselleri RTF dosyasının içine kaydedip tekrar deneyin.",
+  "resource": "Bu dosya dönüştürülürken tarayıcınızın belleği yetersiz kaldı. Daha küçük bir belge deneyin.",
+  "engineUnavailable": "Dönüştürücü yüklenemedi. Sayfayı güncel bir tarayıcıda yeniden yüklemeyi deneyin."
+}

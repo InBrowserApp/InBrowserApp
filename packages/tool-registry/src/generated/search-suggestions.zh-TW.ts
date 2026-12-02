@@ -2834,6 +2834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "RTF 轉 DOCX 轉換器",
+    slug: "rtf-to-docx-converter",
+  },
+  {
+    category: "document",
     name: "RTF 轉 PDF 轉換器",
     slug: "rtf-to-pdf-converter",
   },

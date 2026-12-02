@@ -1,9 +1,7 @@
 import { bootstrap, guard } from "@workspace/libreoffice/scripts"
 import { loadAssets } from "@workspace/libreoffice/load-assets"
-import { checkImages } from "../core/images"
-import { preflight } from "../core/preflight"
+import { checkImages, failure, preflight } from "@workspace/libreoffice/rtf"
 import { validatePdf } from "../core/validate-pdf"
-import { failure } from "../core/errors"
 import type { Reply } from "./types"
 
 self.onmessage = async ({ data: input }: MessageEvent<ArrayBuffer>) => {

@@ -1,12 +1,14 @@
 import { afterEach, beforeEach, expect, test, vi } from "vitest"
 import { loadAssets } from "@workspace/libreoffice/load-assets"
-import { preflight } from "../core/preflight"
+import { ConversionError, preflight } from "@workspace/libreoffice/rtf"
 import { validatePdf } from "../core/validate-pdf"
-import { ConversionError } from "../core/errors"
 import "./office-worker"
 
 vi.mock("@workspace/libreoffice/load-assets", () => ({ loadAssets: vi.fn() }))
-vi.mock("../core/preflight", () => ({ preflight: vi.fn() }))
+vi.mock("@workspace/libreoffice/rtf", async (original) => ({
+  ...(await original<typeof import("@workspace/libreoffice/rtf")>()),
+  preflight: vi.fn(),
+}))
 vi.mock("../core/validate-pdf", () => ({ validatePdf: vi.fn() }))
 let worker: FakeWorker
 class FakeWorker {

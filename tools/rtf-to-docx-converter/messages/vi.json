@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Chọn tệp RTF",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Hoặc thả tệp vào đây",
+  "convert": "Chuyển sang DOCX",
+  "download": "Tải DOCX xuống",
+  "cancel": "Hủy",
+  "opening": "Đang mở tài liệu…",
+  "engineLoading": "Đang tải bộ chuyển đổi…",
+  "converting": "Đang chuyển sang DOCX…",
+  "invalid": "Không chuyển đổi được tài liệu này. Hãy chọn tệp .rtf hợp lệ.",
+  "protected": "Hãy chọn bản sao tài liệu ở định dạng .rtf có thể mở được.",
+  "unsupported": "Tài liệu này có nội dung chưa được hỗ trợ. Hãy lưu tệp RTF chứa đầy đủ nội dung, với ảnh PNG hoặc JPEG, rồi thử lại.",
+  "resource": "Trình duyệt đã hết bộ nhớ trong khi chuyển đổi tệp. Hãy thử tài liệu nhỏ hơn.",
+  "engineUnavailable": "Không tải được bộ chuyển đổi. Hãy thử tải lại trang bằng trình duyệt phiên bản mới."
+}

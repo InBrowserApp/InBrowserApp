@@ -2834,6 +2834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "RTF-zu-DOCX-Konverter",
+    slug: "rtf-to-docx-converter",
+  },
+  {
+    category: "document",
     name: "RTF-zu-PDF-Konverter",
     slug: "rtf-to-pdf-converter",
   },

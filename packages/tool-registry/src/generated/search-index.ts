@@ -72596,6 +72596,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "rtf-to-docx-converter",
+    category: "document",
+    icon: "file-pen-line",
+    tags: ["rtf", "rich-text", "docx", "word", "document", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل RTF إلى DOCX",
+        description:
+          "حوّل ملفات تنسيق النص الغني (RTF) إلى مستندات Word قابلة للتحرير بصيغة DOCX. نزّل نسخة تحتفظ بتنسيق النص والجداول والصور المدعومة دون رفع الأصل.",
+      },
+      de: {
+        name: "RTF-zu-DOCX-Konverter",
+        description:
+          "Wandle Rich-Text-Dateien (RTF) in bearbeitbare Word-Dokumente (DOCX) um. Lade eine Kopie mit unterstützten Formatierungen, Tabellen und Bildern herunter, ohne das Original hochzuladen.",
+      },
+      en: {
+        name: "RTF to DOCX Converter",
+        description:
+          "Convert Rich Text Format files to editable Word DOCX. Download a copy with supported text formatting, tables and pictures without uploading the original.",
+      },
+      es: {
+        name: "Conversor de RTF a DOCX",
+        description:
+          "Convierte archivos de texto con formato RTF a DOCX editable de Word. Descarga una copia que conserva el formato de texto, las tablas y las imágenes compatibles sin subir el original.",
+      },
+      fr: {
+        name: "Convertisseur RTF en DOCX",
+        description:
+          "Convertissez vos fichiers RTF en documents Word DOCX modifiables. Téléchargez une copie qui conserve la mise en forme, les tableaux et les images pris en charge sans envoyer l’original à un serveur.",
+      },
+      he: {
+        name: "ממיר RTF ל־DOCX",
+        description:
+          "המירו קובצי טקסט עשיר (RTF) למסמכי Word מסוג DOCX שאפשר לערוך. הורידו עותק עם עיצוב הטקסט, הטבלאות והתמונות הנתמכים, בלי להעלות את המקור.",
+      },
+      hi: {
+        name: "RTF से DOCX कन्वर्टर",
+        description:
+          "रिच टेक्स्ट फ़ॉर्मैट की फ़ाइलों को संपादन योग्य Word DOCX में बदलें। मूल फ़ाइल अपलोड किए बिना, समर्थित टेक्स्ट फ़ॉर्मैटिंग, टेबल और इमेज वाली कॉपी डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter RTF ke DOCX",
+        description:
+          "Konversi berkas Rich Text Format menjadi DOCX yang dapat diedit di Word. Unduh salinan dengan format teks, tabel, dan gambar yang didukung tanpa mengunggah berkas asli.",
+      },
+      it: {
+        name: "Convertitore da RTF a DOCX",
+        description:
+          "Converti i file RTF in documenti Word DOCX modificabili. Scarica una copia con la formattazione del testo, le tabelle e le immagini supportate senza caricare l’originale.",
+      },
+      ja: {
+        name: "RTFからDOCXへの変換ツール",
+        description:
+          "リッチテキスト形式のファイルを編集可能なWord DOCXに変換します。元のファイルをアップロードせずに、対応するテキストの書式、表、画像を含むコピーをダウンロードできます。",
+      },
+      ko: {
+        name: "RTF → DOCX 변환기",
+        description:
+          "서식 있는 텍스트 형식 파일을 편집 가능한 Word DOCX로 변환하세요. 원본을 업로드하지 않고 지원되는 텍스트 서식, 표와 그림이 담긴 사본을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar RTF kepada DOCX",
+        description:
+          "Tukar fail Rich Text Format kepada DOCX yang boleh disunting dalam Word. Muat turun salinan yang mengandungi pemformatan teks, jadual dan imej yang disokong tanpa memuat naik fail asal.",
+      },
+      nl: {
+        name: "RTF-naar-DOCX-converter",
+        description:
+          "Zet RTF-bestanden om naar bewerkbare Word-documenten in DOCX-formaat. Download een kopie met ondersteunde tekstopmaak, tabellen en afbeeldingen zonder het origineel te uploaden.",
+      },
+      no: {
+        name: "Konverter RTF til DOCX",
+        description:
+          "Konverter Rich Text Format-filer til redigerbare Word-dokumenter i DOCX-format. Last ned en kopi med støttet tekstformatering, tabeller og bilder uten å laste opp originalen.",
+      },
+      pl: {
+        name: "Konwerter RTF na DOCX",
+        description:
+          "Konwertuj pliki Rich Text Format na edytowalne pliki Word DOCX. Pobierz kopię z obsługiwanym formatowaniem tekstu, tabelami i obrazami, bez wysyłania oryginału.",
+      },
+      pt: {
+        name: "Conversor de RTF para DOCX",
+        description:
+          "Converta arquivos de texto formatado RTF em documentos DOCX editáveis do Word. Baixe uma cópia com a formatação de texto, as tabelas e as imagens compatíveis sem enviar o original.",
+      },
+      ru: {
+        name: "Конвертер RTF в DOCX",
+        description:
+          "Преобразуйте файлы Rich Text Format в редактируемый DOCX. Скачайте копию с поддерживаемым форматированием текста, таблицами и изображениями без отправки исходного файла на сервер.",
+      },
+      sv: {
+        name: "Konvertera RTF till DOCX",
+        description:
+          "Konvertera filer i Rich Text Format till redigerbara Word-dokument i DOCX-format. Ladda ner en kopia med textformatering, tabeller och bilder som stöds, utan att ladda upp originalet.",
+      },
+      th: {
+        name: "โปรแกรมแปลง RTF เป็น DOCX",
+        description:
+          "แปลงไฟล์ Rich Text Format เป็น DOCX สำหรับแก้ไขใน Word ดาวน์โหลดสำเนาที่คงรูปแบบข้อความ ตาราง และรูปภาพที่รองรับ โดยไม่ต้องอัปโหลดไฟล์ต้นฉบับ",
+      },
+      tr: {
+        name: "RTF’den DOCX’e Dönüştürücü",
+        description:
+          "Zengin metin biçimindeki dosyaları düzenlenebilir Word DOCX belgelerine dönüştürün. Orijinali yüklemeden desteklenen metin biçimlendirmesini, tabloları ve görselleri içeren bir kopya indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi RTF sang DOCX",
+        description:
+          "Chuyển tệp Rich Text Format sang DOCX có thể chỉnh sửa trong Word. Tải bản sao giữ lại định dạng văn bản, bảng và ảnh được hỗ trợ mà không cần tải tệp gốc lên.",
+      },
+      "zh-CN": {
+        name: "RTF 转 DOCX 转换器",
+        description:
+          "将富文本格式文件转换为可编辑的 Word DOCX。无需上传原文件，即可下载保留受支持文本格式、表格和图片的副本。",
+      },
+      "zh-TW": {
+        name: "RTF 轉 DOCX 轉換器",
+        description:
+          "將 RTF 格式檔案轉換為可編輯的 Word DOCX。無須上傳原始檔案，即可下載保留支援的文字格式、表格和圖片的副本。",
+      },
+    },
+  },
+  {
     slug: "rtf-to-pdf-converter",
     category: "document",
     secondaryCategories: ["pdf"],
