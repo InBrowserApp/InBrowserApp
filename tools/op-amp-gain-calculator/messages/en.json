@@ -1,0 +1,39 @@
+{
+  "circuit": "Amplifier circuit",
+  "topology": "Circuit",
+  "topologies": {
+    "inverting": "Inverting amplifier",
+    "nonInverting": "Non-inverting amplifier",
+    "follower": "Voltage follower"
+  },
+  "reset": "Reset",
+  "mode": "Calculate",
+  "modes": {
+    "gain": "Closed-loop gain",
+    "feedback": "Feedback resistance"
+  },
+  "inputResistor": "Input resistor",
+  "groundResistor": "Reference resistor",
+  "feedbackResistor": "Feedback resistor",
+  "unit": "Unit for {quantity}",
+  "targetGain": "Target gain",
+  "inputVoltage": "Input voltage",
+  "referenceVoltage": "Reference voltage",
+  "swing": "Output swing limits",
+  "low": "Lower limit",
+  "high": "Upper limit",
+  "invalidResistors": "Enter a positive input or reference resistance and a nonnegative feedback resistance.",
+  "invalidInvertingGain": "Enter an inverting gain of 0 or less.",
+  "invalidNonInvertingGain": "Enter a non-inverting gain of at least 1.",
+  "invalidVoltages": "Enter a number for each voltage.",
+  "invalidLimits": "The lower output limit must be below the upper limit.",
+  "calculationRange": "The values are outside the calculation range.",
+  "results": "Gain and output",
+  "gain": "Closed-loop gain",
+  "idealOutput": "Ideal output",
+  "limitedOutput": "Output with limits",
+  "withinLimits": "Within output swing limits",
+  "clipsLow": "Clips at the lower limit",
+  "clipsHigh": "Clips at the upper limit",
+  "exactFeedback": "Required feedback resistance"
+}

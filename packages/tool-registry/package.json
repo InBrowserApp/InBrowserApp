@@ -468,6 +468,7 @@
     "@tool/ofd-viewer": "workspace:*",
     "@tool/office-media-extractor": "workspace:*",
     "@tool/online-piano": "workspace:*",
+    "@tool/op-amp-gain-calculator": "workspace:*",
     "@tool/openapi-diff": "workspace:*",
     "@tool/openapi-to-typescript-converter": "workspace:*",
     "@tool/openapi-viewer": "workspace:*",

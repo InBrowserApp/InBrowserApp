@@ -1,0 +1,4 @@
+{
+  "name": "Beregn forsterkning for operasjonsforsterkere",
+  "description": "Beregn forsterkningen til inverterende og ikke-inverterende operasjonsforsterkere. Finn tilbakekoblingsmotstanden for ønsket forsterkning og sjekk utgangsspenningen mot grenseverdiene."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "İşlemsel Yükselteç Kazanç Hesaplayıcısı",
+  "description": "Eviren ve evirmeyen işlemsel yükselteçlerin kazancını hesaplayın, hedef kazanca uygun geri besleme direncini bulun ve çıkış geriliminin salınım sınırlarına uyup uymadığını kontrol edin."
+}

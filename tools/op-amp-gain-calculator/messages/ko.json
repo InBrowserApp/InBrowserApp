@@ -1,0 +1,39 @@
+{
+  "circuit": "증폭기 회로",
+  "topology": "회로 방식",
+  "topologies": {
+    "inverting": "반전 증폭기",
+    "nonInverting": "비반전 증폭기",
+    "follower": "전압 팔로워"
+  },
+  "reset": "초기화",
+  "mode": "계산 항목",
+  "modes": {
+    "gain": "폐루프 이득",
+    "feedback": "피드백 저항값"
+  },
+  "inputResistor": "입력 저항",
+  "groundResistor": "기준 저항",
+  "feedbackResistor": "피드백 저항",
+  "unit": "{quantity} 단위",
+  "targetGain": "목표 이득",
+  "inputVoltage": "입력 전압",
+  "referenceVoltage": "기준 전압",
+  "swing": "출력 스윙 한계",
+  "low": "하한",
+  "high": "상한",
+  "invalidResistors": "입력 저항 또는 기준 저항은 0보다 큰 값으로, 피드백 저항은 0 이상의 값으로 입력하세요.",
+  "invalidInvertingGain": "반전 이득은 0 이하로 입력하세요.",
+  "invalidNonInvertingGain": "비반전 이득은 1 이상으로 입력하세요.",
+  "invalidVoltages": "모든 전압 입력란에 숫자를 입력하세요.",
+  "invalidLimits": "출력 하한은 상한보다 낮아야 합니다.",
+  "calculationRange": "입력값이 계산 범위를 벗어났습니다.",
+  "results": "이득과 출력",
+  "gain": "폐루프 이득",
+  "idealOutput": "이상적 출력",
+  "limitedOutput": "한계를 적용한 출력",
+  "withinLimits": "출력 스윙 범위 내",
+  "clipsLow": "하한에서 클리핑",
+  "clipsHigh": "상한에서 클리핑",
+  "exactFeedback": "필요한 피드백 저항값"
+}

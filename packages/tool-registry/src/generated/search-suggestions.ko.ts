@@ -2309,6 +2309,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "연산 증폭기 이득 계산기",
+    slug: "op-amp-gain-calculator",
+  },
+  {
+    category: "developer",
     name: "OpenAPI 변경 사항 비교",
     slug: "openapi-diff",
   },

@@ -2309,6 +2309,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Calculadora de ganancia de amplificadores operacionales",
+    slug: "op-amp-gain-calculator",
+  },
+  {
+    category: "developer",
     name: "Comparador de especificaciones OpenAPI",
     slug: "openapi-diff",
   },

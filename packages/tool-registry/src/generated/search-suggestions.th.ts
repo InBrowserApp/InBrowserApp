@@ -2309,6 +2309,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "เครื่องมือคำนวณอัตราขยายออปแอมป์",
+    slug: "op-amp-gain-calculator",
+  },
+  {
+    category: "developer",
     name: "เครื่องมือเปรียบเทียบ OpenAPI",
     slug: "openapi-diff",
   },

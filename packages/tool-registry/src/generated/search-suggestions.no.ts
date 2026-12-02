@@ -2309,6 +2309,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Beregn forsterkning for operasjonsforsterkere",
+    slug: "op-amp-gain-calculator",
+  },
+  {
+    category: "developer",
     name: "Sammenligning av OpenAPI-spesifikasjoner",
     slug: "openapi-diff",
   },

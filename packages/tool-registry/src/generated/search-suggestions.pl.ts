@@ -2309,6 +2309,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Kalkulator wzmocnienia wzmacniacza operacyjnego",
+    slug: "op-amp-gain-calculator",
+  },
+  {
+    category: "developer",
     name: "Porównanie specyfikacji OpenAPI",
     slug: "openapi-diff",
   },

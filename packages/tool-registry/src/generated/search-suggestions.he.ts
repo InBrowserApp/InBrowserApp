@@ -2309,6 +2309,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "מחשבון הגבר למגבר שרת",
+    slug: "op-amp-gain-calculator",
+  },
+  {
+    category: "developer",
     name: "השוואת מפרטי OpenAPI",
     slug: "openapi-diff",
   },

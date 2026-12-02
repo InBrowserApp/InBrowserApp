@@ -60341,6 +60341,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "op-amp-gain-calculator",
+    category: "developer",
+    icon: "calculator",
+    tags: [
+      "op amp",
+      "operational amplifier",
+      "inverting amplifier",
+      "non-inverting amplifier",
+      "voltage follower",
+      "feedback resistor",
+      "output clipping",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كسب المضخّم التشغيلي",
+        description:
+          "احسب كسب المضخّم التشغيلي العاكس أو غير العاكس، وأوجد مقاومة التغذية الراجعة للكسب المطلوب، وتحقّق من جهد الخرج ضمن حدود التأرجح.",
+      },
+      de: {
+        name: "Verstärkungsrechner für Operationsverstärker",
+        description:
+          "Berechnen Sie die Verstärkung invertierender und nichtinvertierender Operationsverstärker. Finden Sie den Rückkopplungswiderstand für eine Zielverstärkung und prüfen Sie den Ausgangsspannungsbereich.",
+      },
+      en: {
+        name: "Op-Amp Gain Calculator",
+        description:
+          "Calculate inverting and non-inverting op-amp gain, find a feedback resistor for a target gain, and check the output voltage against swing limits.",
+      },
+      es: {
+        name: "Calculadora de ganancia de amplificadores operacionales",
+        description:
+          "Calcula la ganancia inversora y no inversora, encuentra la resistencia de realimentación para la ganancia que necesitas y comprueba los límites de la tensión de salida.",
+      },
+      fr: {
+        name: "Calculateur de gain pour amplificateur opérationnel",
+        description:
+          "Calculez le gain d’un amplificateur inverseur ou non inverseur, trouvez la résistance de contre-réaction adaptée au gain voulu et vérifiez les limites de la tension de sortie.",
+      },
+      he: {
+        name: "מחשבון הגבר למגבר שרת",
+        description:
+          "חשבו הגבר של מגבר שרת מהפך או לא־מהפך, מצאו את נגד המשוב הדרוש להגבר הרצוי ובדקו אם מתח המוצא נמצא בטווח שקבעתם.",
+      },
+      hi: {
+        name: "ऑप-एम्प गेन कैलकुलेटर",
+        description:
+          "इनवर्टिंग और नॉन-इनवर्टिंग ऑप-एम्प का गेन निकालें, मनचाहे गेन के लिए फ़ीडबैक प्रतिरोधक चुनें और आउटपुट वोल्टेज को स्विंग की सीमाओं से मिलाएँ।",
+      },
+      id: {
+        name: "Kalkulator Penguatan Op-Amp",
+        description:
+          "Hitung penguatan op-amp pembalik atau nonpembalik, cari nilai resistor umpan balik untuk penguatan target, dan periksa tegangan keluaran terhadap batas ayunannya.",
+      },
+      it: {
+        name: "Calcolatore di guadagno per amplificatori operazionali",
+        description:
+          "Calcola il guadagno invertente e non invertente, trova la resistenza di retroazione per il guadagno desiderato e verifica l’escursione della tensione di uscita.",
+      },
+      ja: {
+        name: "オペアンプ利得計算ツール",
+        description:
+          "オペアンプの反転・非反転利得を計算し、目標利得に必要な帰還抵抗を求めます。出力電圧がスイング範囲内に収まるかも確認できます。",
+      },
+      ko: {
+        name: "연산 증폭기 이득 계산기",
+        description:
+          "연산 증폭기의 반전·비반전 이득을 계산하고, 목표 이득에 필요한 피드백 저항을 구하세요. 출력 전압이 출력 스윙 범위 안에 드는지도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Gandaan Penguat Kendalian",
+        description:
+          "Kira gandaan penguat kendalian (op-amp) songsang atau tak songsang, cari perintang suap balik bagi gandaan sasaran dan semak voltan keluaran terhadap had ayunannya.",
+      },
+      nl: {
+        name: "Versterking van een opamp berekenen",
+        description:
+          "Bereken de versterking van inverterende en niet-inverterende opamps. Vind de terugkoppelweerstand voor de gewenste versterking en controleer of de uitgangsspanning binnen het bereik blijft.",
+      },
+      no: {
+        name: "Beregn forsterkning for operasjonsforsterkere",
+        description:
+          "Beregn forsterkningen til inverterende og ikke-inverterende operasjonsforsterkere. Finn tilbakekoblingsmotstanden for ønsket forsterkning og sjekk utgangsspenningen mot grenseverdiene.",
+      },
+      pl: {
+        name: "Kalkulator wzmocnienia wzmacniacza operacyjnego",
+        description:
+          "Oblicz wzmocnienie układu odwracającego lub nieodwracającego, dobierz rezystor sprzężenia zwrotnego i sprawdź zakres napięcia wyjściowego.",
+      },
+      pt: {
+        name: "Calculadora de ganho de amplificadores operacionais",
+        description:
+          "Calcule o ganho inversor e não inversor, encontre o resistor de realimentação para o ganho desejado e confira os limites da tensão de saída.",
+      },
+      ru: {
+        name: "Калькулятор усиления ОУ",
+        description:
+          "Рассчитайте коэффициент усиления инвертирующей или неинвертирующей схемы на операционном усилителе. Подберите резистор обратной связи и проверьте, укладывается ли выходное напряжение в заданные пределы.",
+      },
+      sv: {
+        name: "Beräkna förstärkning för operationsförstärkare",
+        description:
+          "Beräkna förstärkningen i inverterande och icke-inverterande op-förstärkarkretsar. Hitta återkopplingsresistansen för önskad förstärkning och kontrollera utspänningen mot gränsvärdena.",
+      },
+      th: {
+        name: "เครื่องมือคำนวณอัตราขยายออปแอมป์",
+        description:
+          "คำนวณอัตราขยายของออปแอมป์แบบกลับเฟสและไม่กลับเฟส หาค่าตัวต้านทานป้อนกลับสำหรับอัตราขยายเป้าหมาย และตรวจสอบว่าแรงดันเอาต์พุตอยู่ในช่วงที่กำหนดหรือไม่",
+      },
+      tr: {
+        name: "İşlemsel Yükselteç Kazanç Hesaplayıcısı",
+        description:
+          "Eviren ve evirmeyen işlemsel yükselteçlerin kazancını hesaplayın, hedef kazanca uygun geri besleme direncini bulun ve çıkış geriliminin salınım sınırlarına uyup uymadığını kontrol edin.",
+      },
+      vi: {
+        name: "Công cụ tính độ lợi op-amp",
+        description:
+          "Tính độ lợi của mạch khuếch đại đảo và không đảo dùng op-amp, tìm điện trở hồi tiếp cho độ lợi mục tiêu và kiểm tra giới hạn điện áp đầu ra.",
+      },
+      "zh-CN": {
+        name: "运放增益计算器",
+        description:
+          "计算运算放大器反相、同相和跟随电路的闭环增益。按目标增益反推反馈电阻，并根据输出摆幅检查电压是否削顶。",
+      },
+      "zh-TW": {
+        name: "運算放大器增益計算器",
+        description:
+          "計算運算放大器的反相與非反相增益，依目標增益求出回授電阻值，並檢查輸出電壓是否超出擺幅限制。",
+      },
+    },
+    relatedGroups: ["electronics-design"],
+  },
+  {
     slug: "openapi-diff",
     category: "developer",
     icon: "split",
@@ -152162,6 +152294,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "midi-monitor",
       "metronome",
     ],
+  },
+  "op-amp-gain-calculator": {
+    slug: "op-amp-gain-calculator",
+    category: "developer",
+    icon: "calculator",
+    tags: [
+      "op amp",
+      "operational amplifier",
+      "inverting amplifier",
+      "non-inverting amplifier",
+      "voltage follower",
+      "feedback resistor",
+      "output clipping",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كسب المضخّم التشغيلي",
+        description:
+          "احسب كسب المضخّم التشغيلي العاكس أو غير العاكس، وأوجد مقاومة التغذية الراجعة للكسب المطلوب، وتحقّق من جهد الخرج ضمن حدود التأرجح.",
+      },
+      de: {
+        name: "Verstärkungsrechner für Operationsverstärker",
+        description:
+          "Berechnen Sie die Verstärkung invertierender und nichtinvertierender Operationsverstärker. Finden Sie den Rückkopplungswiderstand für eine Zielverstärkung und prüfen Sie den Ausgangsspannungsbereich.",
+      },
+      en: {
+        name: "Op-Amp Gain Calculator",
+        description:
+          "Calculate inverting and non-inverting op-amp gain, find a feedback resistor for a target gain, and check the output voltage against swing limits.",
+      },
+      es: {
+        name: "Calculadora de ganancia de amplificadores operacionales",
+        description:
+          "Calcula la ganancia inversora y no inversora, encuentra la resistencia de realimentación para la ganancia que necesitas y comprueba los límites de la tensión de salida.",
+      },
+      fr: {
+        name: "Calculateur de gain pour amplificateur opérationnel",
+        description:
+          "Calculez le gain d’un amplificateur inverseur ou non inverseur, trouvez la résistance de contre-réaction adaptée au gain voulu et vérifiez les limites de la tension de sortie.",
+      },
+      he: {
+        name: "מחשבון הגבר למגבר שרת",
+        description:
+          "חשבו הגבר של מגבר שרת מהפך או לא־מהפך, מצאו את נגד המשוב הדרוש להגבר הרצוי ובדקו אם מתח המוצא נמצא בטווח שקבעתם.",
+      },
+      hi: {
+        name: "ऑप-एम्प गेन कैलकुलेटर",
+        description:
+          "इनवर्टिंग और नॉन-इनवर्टिंग ऑप-एम्प का गेन निकालें, मनचाहे गेन के लिए फ़ीडबैक प्रतिरोधक चुनें और आउटपुट वोल्टेज को स्विंग की सीमाओं से मिलाएँ।",
+      },
+      id: {
+        name: "Kalkulator Penguatan Op-Amp",
+        description:
+          "Hitung penguatan op-amp pembalik atau nonpembalik, cari nilai resistor umpan balik untuk penguatan target, dan periksa tegangan keluaran terhadap batas ayunannya.",
+      },
+      it: {
+        name: "Calcolatore di guadagno per amplificatori operazionali",
+        description:
+          "Calcola il guadagno invertente e non invertente, trova la resistenza di retroazione per il guadagno desiderato e verifica l’escursione della tensione di uscita.",
+      },
+      ja: {
+        name: "オペアンプ利得計算ツール",
+        description:
+          "オペアンプの反転・非反転利得を計算し、目標利得に必要な帰還抵抗を求めます。出力電圧がスイング範囲内に収まるかも確認できます。",
+      },
+      ko: {
+        name: "연산 증폭기 이득 계산기",
+        description:
+          "연산 증폭기의 반전·비반전 이득을 계산하고, 목표 이득에 필요한 피드백 저항을 구하세요. 출력 전압이 출력 스윙 범위 안에 드는지도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Gandaan Penguat Kendalian",
+        description:
+          "Kira gandaan penguat kendalian (op-amp) songsang atau tak songsang, cari perintang suap balik bagi gandaan sasaran dan semak voltan keluaran terhadap had ayunannya.",
+      },
+      nl: {
+        name: "Versterking van een opamp berekenen",
+        description:
+          "Bereken de versterking van inverterende en niet-inverterende opamps. Vind de terugkoppelweerstand voor de gewenste versterking en controleer of de uitgangsspanning binnen het bereik blijft.",
+      },
+      no: {
+        name: "Beregn forsterkning for operasjonsforsterkere",
+        description:
+          "Beregn forsterkningen til inverterende og ikke-inverterende operasjonsforsterkere. Finn tilbakekoblingsmotstanden for ønsket forsterkning og sjekk utgangsspenningen mot grenseverdiene.",
+      },
+      pl: {
+        name: "Kalkulator wzmocnienia wzmacniacza operacyjnego",
+        description:
+          "Oblicz wzmocnienie układu odwracającego lub nieodwracającego, dobierz rezystor sprzężenia zwrotnego i sprawdź zakres napięcia wyjściowego.",
+      },
+      pt: {
+        name: "Calculadora de ganho de amplificadores operacionais",
+        description:
+          "Calcule o ganho inversor e não inversor, encontre o resistor de realimentação para o ganho desejado e confira os limites da tensão de saída.",
+      },
+      ru: {
+        name: "Калькулятор усиления ОУ",
+        description:
+          "Рассчитайте коэффициент усиления инвертирующей или неинвертирующей схемы на операционном усилителе. Подберите резистор обратной связи и проверьте, укладывается ли выходное напряжение в заданные пределы.",
+      },
+      sv: {
+        name: "Beräkna förstärkning för operationsförstärkare",
+        description:
+          "Beräkna förstärkningen i inverterande och icke-inverterande op-förstärkarkretsar. Hitta återkopplingsresistansen för önskad förstärkning och kontrollera utspänningen mot gränsvärdena.",
+      },
+      th: {
+        name: "เครื่องมือคำนวณอัตราขยายออปแอมป์",
+        description:
+          "คำนวณอัตราขยายของออปแอมป์แบบกลับเฟสและไม่กลับเฟส หาค่าตัวต้านทานป้อนกลับสำหรับอัตราขยายเป้าหมาย และตรวจสอบว่าแรงดันเอาต์พุตอยู่ในช่วงที่กำหนดหรือไม่",
+      },
+      tr: {
+        name: "İşlemsel Yükselteç Kazanç Hesaplayıcısı",
+        description:
+          "Eviren ve evirmeyen işlemsel yükselteçlerin kazancını hesaplayın, hedef kazanca uygun geri besleme direncini bulun ve çıkış geriliminin salınım sınırlarına uyup uymadığını kontrol edin.",
+      },
+      vi: {
+        name: "Công cụ tính độ lợi op-amp",
+        description:
+          "Tính độ lợi của mạch khuếch đại đảo và không đảo dùng op-amp, tìm điện trở hồi tiếp cho độ lợi mục tiêu và kiểm tra giới hạn điện áp đầu ra.",
+      },
+      "zh-CN": {
+        name: "运放增益计算器",
+        description:
+          "计算运算放大器反相、同相和跟随电路的闭环增益。按目标增益反推反馈电阻，并根据输出摆幅检查电压是否削顶。",
+      },
+      "zh-TW": {
+        name: "運算放大器增益計算器",
+        description:
+          "計算運算放大器的反相與非反相增益，依目標增益求出回授電阻值，並檢查輸出電壓是否超出擺幅限制。",
+      },
+    },
+    relatedGroups: ["electronics-design"],
   },
   "openapi-diff": {
     slug: "openapi-diff",

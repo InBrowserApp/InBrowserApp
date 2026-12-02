@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de ganancia de amplificadores operacionales",
+  "description": "Calcula la ganancia inversora y no inversora, encuentra la resistencia de realimentación para la ganancia que necesitas y comprueba los límites de la tensión de salida."
+}

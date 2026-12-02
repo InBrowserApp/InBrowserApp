@@ -2309,6 +2309,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "حاسبة كسب المضخّم التشغيلي",
+    slug: "op-amp-gain-calculator",
+  },
+  {
+    category: "developer",
     name: "مقارنة مواصفات OpenAPI",
     slug: "openapi-diff",
   },

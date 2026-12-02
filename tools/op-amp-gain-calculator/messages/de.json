@@ -1,0 +1,39 @@
+{
+  "circuit": "Verstärkerschaltung",
+  "topology": "Schaltung",
+  "topologies": {
+    "inverting": "Invertierender Verstärker",
+    "nonInverting": "Nichtinvertierender Verstärker",
+    "follower": "Spannungsfolger"
+  },
+  "reset": "Zurücksetzen",
+  "mode": "Berechnen",
+  "modes": {
+    "gain": "Verstärkung mit Gegenkopplung",
+    "feedback": "Rückkopplungswiderstand"
+  },
+  "inputResistor": "Eingangswiderstand",
+  "groundResistor": "Referenzwiderstand",
+  "feedbackResistor": "Rückkopplungswiderstand",
+  "unit": "Einheit für {quantity}",
+  "targetGain": "Zielverstärkung",
+  "inputVoltage": "Eingangsspannung",
+  "referenceVoltage": "Referenzspannung",
+  "swing": "Ausgangsspannungsbereich",
+  "low": "Untere Grenze",
+  "high": "Obere Grenze",
+  "invalidResistors": "Geben Sie einen positiven Eingangs- oder Referenzwiderstand und einen Rückkopplungswiderstand von null oder größer ein.",
+  "invalidInvertingGain": "Geben Sie für die invertierende Schaltung eine Verstärkung von null oder kleiner ein.",
+  "invalidNonInvertingGain": "Geben Sie für die nichtinvertierende Schaltung eine Verstärkung von mindestens 1 ein.",
+  "invalidVoltages": "Geben Sie für jede Spannung einen Zahlenwert ein.",
+  "invalidLimits": "Die untere Ausgangsgrenze muss kleiner als die obere sein.",
+  "calculationRange": "Die Werte liegen außerhalb des Berechnungsbereichs.",
+  "results": "Verstärkung und Ausgang",
+  "gain": "Verstärkung mit Gegenkopplung",
+  "idealOutput": "Ideale Ausgangsspannung",
+  "limitedOutput": "Begrenzte Ausgangsspannung",
+  "withinLimits": "Im Ausgangsspannungsbereich",
+  "clipsLow": "Begrenzung an der unteren Grenze",
+  "clipsHigh": "Begrenzung an der oberen Grenze",
+  "exactFeedback": "Benötigter Rückkopplungswiderstand"
+}

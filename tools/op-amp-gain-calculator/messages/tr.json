@@ -1,0 +1,39 @@
+{
+  "circuit": "Yükselteç devresi",
+  "topology": "Devre",
+  "topologies": {
+    "inverting": "Eviren yükselteç",
+    "nonInverting": "Evirmeyen yükselteç",
+    "follower": "Gerilim izleyici"
+  },
+  "reset": "Sıfırla",
+  "mode": "Hesaplanacak değer",
+  "modes": {
+    "gain": "Kapalı çevrim kazancı",
+    "feedback": "Geri besleme direnci"
+  },
+  "inputResistor": "Giriş direnci",
+  "groundResistor": "Referans direnci",
+  "feedbackResistor": "Geri besleme direnci",
+  "unit": "{quantity} birimi",
+  "targetGain": "Hedef kazanç",
+  "inputVoltage": "Giriş gerilimi",
+  "referenceVoltage": "Referans gerilimi",
+  "swing": "Çıkış salınım sınırları",
+  "low": "Alt sınır",
+  "high": "Üst sınır",
+  "invalidResistors": "Giriş veya referans direnci için pozitif, geri besleme direnci için sıfır veya pozitif bir değer girin.",
+  "invalidInvertingGain": "Eviren yükselteç için 0 veya daha küçük bir kazanç girin.",
+  "invalidNonInvertingGain": "Evirmeyen yükselteç için en az 1 kazanç girin.",
+  "invalidVoltages": "Her gerilim için sayısal bir değer girin.",
+  "invalidLimits": "Alt çıkış sınırı üst sınırdan küçük olmalıdır.",
+  "calculationRange": "Değerler hesaplama aralığının dışında.",
+  "results": "Kazanç ve çıkış",
+  "gain": "Kapalı çevrim kazancı",
+  "idealOutput": "İdeal çıkış gerilimi",
+  "limitedOutput": "Sınırlanmış çıkış gerilimi",
+  "withinLimits": "Çıkış salınım sınırları içinde",
+  "clipsLow": "Alt sınırda kırpılıyor",
+  "clipsHigh": "Üst sınırda kırpılıyor",
+  "exactFeedback": "Gerekli geri besleme direnci"
+}
