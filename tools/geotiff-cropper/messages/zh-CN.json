@@ -25,7 +25,7 @@
   "north": "北（最大 Y）",
   "reset": "重置为完整范围",
   "cropSize": "输出尺寸",
-  "pixels": "{width} × {height} 像素",
+  "pixels": "{dimensions} 像素",
   "outputBounds": "输出边界（西、南、东、北）",
   "invalidBounds": "请输入与栅格相交的矩形。西边界必须小于东边界，南边界必须小于北边界。",
   "download": "下载裁剪后的 GeoTIFF",

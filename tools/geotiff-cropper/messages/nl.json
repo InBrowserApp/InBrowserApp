@@ -25,7 +25,7 @@
   "north": "Noord (max. Y)",
   "reset": "Volledig bereik herstellen",
   "cropSize": "Uitvoerafmetingen",
-  "pixels": "{width} × {height} pixels",
+  "pixels": "{dimensions} pixels",
   "outputBounds": "Uitvoerbereik (west, zuid, oost, noord)",
   "invalidBounds": "Voer een rechthoek in die het raster overlapt. De westwaarde moet kleiner zijn dan de oostwaarde en de zuidwaarde kleiner dan de noordwaarde.",
   "download": "Uitgesneden GeoTIFF downloaden",

@@ -25,7 +25,7 @@
   "north": "North (max Y)",
   "reset": "Reset to full extent",
   "cropSize": "Output size",
-  "pixels": "{width} × {height} pixels",
+  "pixels": "{dimensions} pixels",
   "outputBounds": "Output bounds (west, south, east, north)",
   "invalidBounds": "Enter a rectangle that overlaps the raster. West must be less than east, and south less than north.",
   "download": "Download cropped GeoTIFF",

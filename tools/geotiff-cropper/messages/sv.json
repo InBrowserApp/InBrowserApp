@@ -25,7 +25,7 @@
   "north": "Nord (max. Y)",
   "reset": "Återställ hela utbredningen",
   "cropSize": "Resultatets mått",
-  "pixels": "{width} × {height} pixlar",
+  "pixels": "{dimensions} pixlar",
   "outputBounds": "Resultatets utbredning (väst, syd, öst, nord)",
   "invalidBounds": "Ange en rektangel som överlappar rastret. Västvärdet måste vara mindre än östvärdet och sydvärdet mindre än nordvärdet.",
   "download": "Ladda ned beskuren GeoTIFF",

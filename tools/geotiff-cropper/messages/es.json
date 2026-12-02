@@ -25,7 +25,7 @@
   "north": "Norte (Y máx.)",
   "reset": "Restaurar extensión completa",
   "cropSize": "Dimensiones de salida",
-  "pixels": "{width} × {height} píxeles",
+  "pixels": "{dimensions} píxeles",
   "outputBounds": "Extensión de salida (oeste, sur, este, norte)",
   "invalidBounds": "Introduce un rectángulo que se solape con el ráster. El valor oeste debe ser menor que el este y el sur menor que el norte.",
   "download": "Descargar GeoTIFF recortado",

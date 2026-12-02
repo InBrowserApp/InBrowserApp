@@ -5,7 +5,7 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { Spinner } from "@workspace/ui/components/ui/spinner"
 import { Download, RotateCcw } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { cropWindow, worldBounds } from "./crop"
+import { cropWindow, formatBounds, worldBounds } from "./crop"
 import { CropPreview } from "./preview"
 import type { Messages } from "./client"
 import type { Bounds } from "./crop"
@@ -13,7 +13,6 @@ import type { CropReply, Request } from "./crop.worker"
 import type { Inspection } from "./inspect.worker"
 
 const fields = ["west", "south", "east", "north"] as const
-const coordinate = (value: number) => String(Number(value.toPrecision(15)))
 
 export function CropPanel({
   inspection,
@@ -26,8 +25,9 @@ export function CropPanel({
 }) {
   const { file, grid, crs, preview } = inspection
   const id = useId()
-  const full = worldBounds(grid, [0, 0, grid.width, grid.height]).map(
-    coordinate
+  const full = formatBounds(
+    grid,
+    worldBounds(grid, [0, 0, grid.width, grid.height])
   )
   const [values, setValues] = useState(full)
   const [status, setStatus] = useState<"cropping" | "error" | "downloaded">()
@@ -38,14 +38,10 @@ export function CropPanel({
     values.map((value) => (value.trim() ? Number(value) : NaN)) as Bounds
   )
   const bounds = selected
-    ? worldBounds(grid, selected).map(coordinate).join(", ")
+    ? formatBounds(grid, worldBounds(grid, selected)).join(", ")
     : undefined
   const number = new Intl.NumberFormat(lang)
-  const size =
-    selected &&
-    m.pixels
-      .replace("{width}", number.format(selected[2]))
-      .replace("{height}", number.format(selected[3]))
+  const [sizePrefix, sizeSuffix] = m.pixels.split("{dimensions}")
 
   function update(values: string[]) {
     if (worker.current) return
@@ -94,7 +90,7 @@ export function CropPanel({
               selected={selected}
               label={m.preview}
               busy={status === "cropping"}
-              onBounds={(next) => update(next.map(coordinate))}
+              onBounds={(next) => update(formatBounds(grid, next))}
             />
           </>
         ) : (
@@ -162,7 +158,11 @@ export function CropPanel({
             <div className="flex flex-wrap items-baseline justify-between gap-x-2">
               <dt className="text-muted-foreground">{m.cropSize}</dt>
               <dd className="font-medium">
-                <bdi>{size}</bdi>
+                {sizePrefix}
+                <bdi dir="ltr">
+                  {number.format(selected[2])} × {number.format(selected[3])}
+                </bdi>
+                {sizeSuffix}
               </dd>
             </div>
             <div>

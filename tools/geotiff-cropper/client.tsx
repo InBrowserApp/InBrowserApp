@@ -16,7 +16,6 @@ import type { Reply } from "./inspect.worker"
 import type English from "./messages/en.json"
 
 export type Messages = typeof English
-type InspectRequest = { source: File | "example" }
 
 export default function Client({
   messages: m,
@@ -25,37 +24,43 @@ export default function Client({
   messages: Messages
   lang: string
 }) {
-  const [request, setRequest] = useState<InspectRequest>()
-  const activeRequest = useRef<InspectRequest>(undefined)
+  const [source, setSource] = useState<File | "example" | null>(null)
+  const worker = useRef<Worker>(null)
   const [reply, setReply] = useState<Reply>()
-  const source = request?.source
   const inspection = reply && typeof reply !== "string" ? reply : undefined
   const file = source === "example" ? inspection?.file : source
 
-  function open(next: File | "example" | null) {
-    const pending = next ? { source: next } : undefined
-    activeRequest.current = pending
-    setReply(undefined)
-    setRequest(pending)
-  }
+  useEffect(
+    () => () => {
+      worker.current?.terminate()
+      worker.current = null
+    },
+    []
+  )
 
-  useEffect(() => {
-    if (!request) return
+  function open(next: File | "example" | null) {
+    worker.current?.terminate()
+    worker.current = null
+    setReply(undefined)
+    setSource(next)
+    if (!next) return
     const task = new Worker(new URL("./inspect.worker.ts", import.meta.url), {
       type: "module",
     })
-    task.onmessage = ({ data }: MessageEvent<Reply>) => {
+    worker.current = task
+    function finish(data: Reply) {
+      if (worker.current !== task) return
       task.terminate()
-      if (activeRequest.current === request) setReply(data)
+      worker.current = null
+      setReply(data)
     }
+    task.onmessage = ({ data }: MessageEvent<Reply>) => finish(data)
     task.onerror = (event) => {
       event.preventDefault()
-      task.terminate()
-      if (activeRequest.current === request) setReply("invalid")
+      finish("invalid")
     }
-    task.postMessage(request.source)
-    return () => task.terminate()
-  }, [request])
+    task.postMessage(next)
+  }
 
   return (
     <DocumentWorkspace

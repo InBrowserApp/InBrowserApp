@@ -25,7 +25,7 @@
   "north": "Utara (Y maks.)",
   "reset": "Kembalikan ke cakupan penuh",
   "cropSize": "Ukuran keluaran",
-  "pixels": "{width} × {height} piksel",
+  "pixels": "{dimensions} piksel",
   "outputBounds": "Batas keluaran (barat, selatan, timur, utara)",
   "invalidBounds": "Masukkan batas persegi panjang yang bertumpang tindih dengan raster. Koordinat barat harus lebih kecil daripada timur, dan selatan lebih kecil daripada utara.",
   "download": "Unduh GeoTIFF hasil pemotongan",

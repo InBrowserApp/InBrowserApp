@@ -25,7 +25,7 @@
   "north": "Norte (Y máx.)",
   "reset": "Restaurar extensão completa",
   "cropSize": "Dimensões de saída",
-  "pixels": "{width} × {height} pixels",
+  "pixels": "{dimensions} pixels",
   "outputBounds": "Extensão de saída (oeste, sul, leste, norte)",
   "invalidBounds": "Insira um retângulo que se sobreponha ao raster. O valor oeste deve ser menor que o leste, e o valor sul menor que o norte.",
   "download": "Baixar GeoTIFF recortado",

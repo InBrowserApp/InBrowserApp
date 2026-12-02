@@ -25,7 +25,7 @@
   "north": "Bắc (Y lớn nhất)",
   "reset": "Đặt lại về toàn bộ phạm vi",
   "cropSize": "Kích thước đầu ra",
-  "pixels": "{width} × {height} pixel",
+  "pixels": "{dimensions} pixel",
   "outputBounds": "Phạm vi đầu ra (tây, nam, đông, bắc)",
   "invalidBounds": "Nhập phạm vi hình chữ nhật chồng lấn với raster. Tọa độ phía tây phải nhỏ hơn phía đông và tọa độ phía nam phải nhỏ hơn phía bắc.",
   "download": "Tải GeoTIFF đã cắt",

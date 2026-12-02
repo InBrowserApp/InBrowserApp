@@ -40,7 +40,7 @@ self.onmessage = async ({ data }: MessageEvent<Request>) => {
     try {
       // GDAL drops band units when cropping. Restore them in its virtual
       // crop before the unchanged pixels are written to GeoTIFF.
-      const { bands, size } = source.info as {
+      const { bands, size } = (source.info ?? {}) as {
         bands?: { band: number; unit?: string }[]
         size?: [number, number]
       }

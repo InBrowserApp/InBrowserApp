@@ -25,7 +25,7 @@
   "north": "Nord (maks. Y)",
   "reset": "Tilbakestill til full utstrekning",
   "cropSize": "Utsnittets mål",
-  "pixels": "{width} × {height} piksler",
+  "pixels": "{dimensions} piksler",
   "outputBounds": "Utsnittets utstrekning (vest, sør, øst, nord)",
   "invalidBounds": "Angi et rektangel som overlapper rasteret. Vestverdien må være mindre enn østverdien, og sørverdien mindre enn nordverdien.",
   "download": "Last ned beskåret GeoTIFF",

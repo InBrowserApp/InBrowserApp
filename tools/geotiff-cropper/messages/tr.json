@@ -25,7 +25,7 @@
   "north": "Kuzey (en büyük Y)",
   "reset": "Rasterın tamamını seç",
   "cropSize": "Çıktı boyutu",
-  "pixels": "{width} × {height} piksel",
+  "pixels": "{dimensions} piksel",
   "outputBounds": "Çıktı sınırları (batı, güney, doğu, kuzey)",
   "invalidBounds": "Rasterla kesişen bir dikdörtgenin sınırlarını girin. Batı değeri doğudan, güney değeri kuzeyden küçük olmalıdır.",
   "download": "Kırpılmış GeoTIFF’i indir",

@@ -25,7 +25,7 @@
   "north": "Norden (max. Y)",
   "reset": "Auf die volle Ausdehnung zurücksetzen",
   "cropSize": "Ausgabegröße",
-  "pixels": "{width} × {height} Pixel",
+  "pixels": "{dimensions} Pixel",
   "outputBounds": "Ausdehnung der Ausgabe (Westen, Süden, Osten, Norden)",
   "invalidBounds": "Gib ein Rechteck ein, das sich mit dem Raster überschneidet. Der Westwert muss kleiner als der Ostwert sein, der Südwert kleiner als der Nordwert.",
   "download": "Zugeschnittenes GeoTIFF herunterladen",

@@ -25,7 +25,7 @@
   "north": "Nord (Y max.)",
   "reset": "Rétablir l’emprise complète",
   "cropSize": "Dimensions de sortie",
-  "pixels": "{width} × {height} pixels",
+  "pixels": "{dimensions} pixels",
   "outputBounds": "Emprise de sortie (ouest, sud, est, nord)",
   "invalidBounds": "Saisissez les limites d’un rectangle qui recoupe le raster. La valeur ouest doit être inférieure à celle de l’est, et la valeur sud à celle du nord.",
   "download": "Télécharger le GeoTIFF découpé",

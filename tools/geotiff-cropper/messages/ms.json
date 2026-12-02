@@ -25,7 +25,7 @@
   "north": "Utara (Y maks.)",
   "reset": "Tetapkan semula kepada liputan penuh",
   "cropSize": "Saiz output",
-  "pixels": "{width} × {height} piksel",
+  "pixels": "{dimensions} piksel",
   "outputBounds": "Sempadan output (barat, selatan, timur, utara)",
   "invalidBounds": "Masukkan sempadan segi empat tepat yang bertindih dengan raster. Koordinat barat mestilah kurang daripada timur dan koordinat selatan kurang daripada utara.",
   "download": "Muat turun GeoTIFF yang dipangkas",

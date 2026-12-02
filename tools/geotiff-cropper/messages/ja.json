@@ -25,7 +25,7 @@
   "north": "北（最大 Y）",
   "reset": "全範囲に戻す",
   "cropSize": "出力サイズ",
-  "pixels": "{width} × {height} ピクセル",
+  "pixels": "{dimensions} ピクセル",
   "outputBounds": "出力範囲（西、南、東、北）",
   "invalidBounds": "ラスターと重なる矩形を入力してください。西は東より小さく、南は北より小さくする必要があります。",
   "download": "切り抜いた GeoTIFF をダウンロード",

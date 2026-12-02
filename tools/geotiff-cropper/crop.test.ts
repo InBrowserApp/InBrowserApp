@@ -1,5 +1,6 @@
 import { expect, test } from "vitest"
-import { cropWindow, worldBounds } from "./crop"
+import { cropWindow, formatBounds, worldBounds } from "./crop"
+import type { Bounds, PixelWindow } from "./crop"
 
 const sample = {
   west: -122.58,
@@ -36,4 +37,37 @@ test("snaps overlapping projected bounds outward and intersects the raster", () 
   ])
   expect(cropWindow(projected, [500090, 5199949, 500110, 5200025])).toBeNull()
   expect(cropWindow(projected, [500040, 5199949, 500030, 5200025])).toBeNull()
+})
+
+test("the reported bounds round-trip at survey-scale resolution", () => {
+  for (const grid of [
+    {
+      ...sample,
+      west: Number("500000.12345678935"),
+      north: 5200000.987654321,
+      pixelWidth: 0.05,
+      pixelHeight: 0.05,
+    },
+    {
+      ...sample,
+      west: 500000.123456789,
+      north: 5200000.123456789,
+      pixelWidth: 0.001,
+      pixelHeight: 0.001,
+    },
+    {
+      ...sample,
+      west: -122.5800000000003,
+      north: 47.7100000000003,
+      pixelWidth: 0.000001,
+      pixelHeight: 0.000001,
+    },
+  ]) {
+    const window: PixelWindow = [25, 16, 130, 100]
+    const bounds = worldBounds(grid, window)
+    expect(cropWindow(grid, bounds)).toEqual(window)
+    expect(
+      cropWindow(grid, formatBounds(grid, bounds).map(Number) as Bounds)
+    ).toEqual(window)
+  }
 })

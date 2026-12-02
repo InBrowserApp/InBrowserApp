@@ -25,7 +25,7 @@
   "north": "Nord (Y max)",
   "reset": "Ripristina l’estensione completa",
   "cropSize": "Dimensioni del risultato",
-  "pixels": "{width} × {height} pixel",
+  "pixels": "{dimensions} pixel",
   "outputBounds": "Estensione del risultato (ovest, sud, est, nord)",
   "invalidBounds": "Inserisci un rettangolo che si sovrapponga al raster. Il valore ovest deve essere minore di quello est e il valore sud minore di quello nord.",
   "download": "Scarica il GeoTIFF ritagliato",

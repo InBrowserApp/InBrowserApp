@@ -25,7 +25,7 @@
   "north": "북쪽 (최대 Y)",
   "reset": "전체 범위로 초기화",
   "cropSize": "출력 크기",
-  "pixels": "{width} × {height} 픽셀",
+  "pixels": "{dimensions} 픽셀",
   "outputBounds": "출력 경계 (서쪽, 남쪽, 동쪽, 북쪽)",
   "invalidBounds": "래스터와 겹치는 사각형을 입력하세요. 서쪽은 동쪽보다, 남쪽은 북쪽보다 작아야 합니다.",
   "download": "잘린 GeoTIFF 다운로드",

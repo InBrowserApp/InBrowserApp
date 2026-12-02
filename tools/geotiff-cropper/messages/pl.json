@@ -25,7 +25,7 @@
   "north": "Północ (maks. Y)",
   "reset": "Przywróć pełny zasięg",
   "cropSize": "Wymiary wyniku",
-  "pixels": "{width} × {height} pikseli",
+  "pixels": "{dimensions} pikseli",
   "outputBounds": "Granice wyniku (zachód, południe, wschód, północ)",
   "invalidBounds": "Podaj granice prostokąta, który pokrywa się przynajmniej z częścią rastra. Współrzędna zachodnia musi być mniejsza od wschodniej, a południowa od północnej.",
   "download": "Pobierz przycięty GeoTIFF",
