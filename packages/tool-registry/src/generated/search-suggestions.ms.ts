@@ -2663,6 +2663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reverse-ip-lookup",
   },
   {
+    category: "music",
+    name: "Latihan Dengar dan Catat Ritma",
+    slug: "rhythm-dictation",
+  },
+  {
     category: "text",
     name: "Pembersih Format Teks yang Ditampal",
     slug: "rich-text-cleaner",

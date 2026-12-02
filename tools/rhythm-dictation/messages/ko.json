@@ -1,0 +1,21 @@
+{
+  "listen": "리듬 듣기",
+  "stop": "정지",
+  "tempo": "템포(BPM)",
+  "newRhythm": "새 리듬",
+  "listenHint": "4박 카운트가 끝나면 리듬을 들으세요. 소리가 날 때마다 그 위치를 표시하세요.",
+  "answer": "내 답안",
+  "beat": "{beat}박의 시작",
+  "offbeat": "{beat}박의 뒷부분",
+  "check": "답안 확인",
+  "show": "정답 보기",
+  "hide": "정답 숨기기",
+  "solution": "정답 리듬",
+  "allCorrect": "네 박을 모두 맞혔습니다.",
+  "result": "네 박 중 {correct}박을 맞혔습니다.",
+  "beatCorrect": "정답",
+  "beatIncorrect": "다시 시도",
+  "hit": "소리 있음",
+  "rest": "소리 없음",
+  "audioError": "리듬을 재생하지 못했습니다. 리듬 듣기를 눌러 다시 시도하세요."
+}

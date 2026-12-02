@@ -1,0 +1,21 @@
+{
+  "listen": "Écouter",
+  "stop": "Arrêter",
+  "tempo": "Tempo (BPM)",
+  "newRhythm": "Nouveau rythme",
+  "listenHint": "Quatre clics donnent le départ. Repérez ensuite chaque endroit où vous entendez un coup.",
+  "answer": "Votre réponse",
+  "beat": "Temps {beat}",
+  "offbeat": "Milieu du temps {beat}",
+  "check": "Vérifier la réponse",
+  "show": "Afficher la réponse",
+  "hide": "Masquer la réponse",
+  "solution": "Rythme correct",
+  "allCorrect": "Les quatre temps sont corrects.",
+  "result": "Vous avez bien reproduit {correct} temps sur 4.",
+  "beatCorrect": "Correct",
+  "beatIncorrect": "À réessayer",
+  "hit": "Coup",
+  "rest": "Silence",
+  "audioError": "Impossible de jouer le rythme. Sélectionnez Écouter pour réessayer."
+}

@@ -2663,6 +2663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reverse-ip-lookup",
   },
   {
+    category: "music",
+    name: "Luyện nghe chép tiết tấu",
+    slug: "rhythm-dictation",
+  },
+  {
     category: "text",
     name: "Công cụ làm sạch định dạng khi dán văn bản",
     slug: "rich-text-cleaner",

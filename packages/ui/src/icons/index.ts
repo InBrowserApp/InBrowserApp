@@ -67,6 +67,7 @@ export {
   Disc3,
   Download,
   Drum,
+  Ear,
   Eraser,
   Eye,
   EyeOff,
