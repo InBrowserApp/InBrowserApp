@@ -64,8 +64,13 @@ function EmojiGrid({
     >
       {items.map((item) => {
         const copied = item.glyph === copiedGlyph
-        const tones = SKIN_MODIFIERS.flatMap((modifier, index) =>
-          modifier && item.glyph.includes(modifier) ? toneLabels[index] : []
+        const modifiers = new Set(item.glyph.match(/\p{Emoji_Modifier}/gu))
+        const tones = Array.from(
+          modifiers,
+          (modifier) =>
+            toneLabels[
+              SKIN_MODIFIERS.findIndex((candidate) => candidate === modifier)
+            ]
         )
         const name = tones.length
           ? `${item.name} (${tones.join(" · ")})`
@@ -89,7 +94,7 @@ function EmojiGrid({
           >
             <span
               aria-hidden="true"
-              className="max-w-full overflow-hidden [font-family:emoji]"
+              className="emoji-picker-glyph max-w-full overflow-hidden"
             >
               {item.glyph}
             </span>

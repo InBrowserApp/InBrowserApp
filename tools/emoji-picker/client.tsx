@@ -242,13 +242,13 @@ function EmojiPicker({ language, catalog, messages }: Props) {
           ) : (
             <Copy aria-hidden="true" className="size-4 shrink-0" />
           )}
-          <span>{statusText}</span>
+          <span className="emoji-picker-glyph">{statusText}</span>
         </div>
         {copyStatus && !copyStatus.success && (
           <Input
             readOnly
             value={copyStatus.glyph}
-            className="w-24 text-center [font-family:emoji] text-lg"
+            className="emoji-picker-glyph w-24 text-center text-lg"
             aria-label={messages.copyFailed}
             onFocus={(event) => event.currentTarget.select()}
           />

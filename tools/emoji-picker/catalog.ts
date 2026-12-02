@@ -30,6 +30,14 @@ const emojibaseLoaders: Partial<Record<string, EmojibaseLoader>> = {
 
 type Annotation = { tts: readonly string[]; default?: readonly string[] }
 type Annotations = Partial<Record<string, Annotation>>
+
+const localAliases: Partial<
+  Record<string, Readonly<Record<string, readonly string[]>>>
+> = {
+  "zh-CN": { "❤️": ["爱心"] },
+  "zh-TW": { "❤️": ["紅心"] },
+}
+
 type CldrLoaders = readonly [
   () => Promise<{ default: { annotations: { annotations: Annotations } } }>,
   () => Promise<{
@@ -64,6 +72,7 @@ const cldrLoaders: Partial<Record<string, CldrLoaders>> = {
 async function loadEmojiCatalog(language: string): Promise<CatalogEmoji[]> {
   const loadEmojibase = emojibaseLoaders[language]
   const source = loadEmojibase ? (await loadEmojibase()).default : unicodeEmoji
+  const aliases = localAliases[language]
 
   const loaders = cldrLoaders[language]
   let annotations: Annotations | undefined
@@ -87,7 +96,10 @@ async function loadEmojiCatalog(language: string): Promise<CatalogEmoji[]> {
         glyph,
         group,
         name: annotation?.tts[0] ?? entry.label,
-        keywords: annotation?.default ?? entry.tags ?? [],
+        keywords: [
+          ...(annotation?.default ?? entry.tags ?? []),
+          ...(aliases?.[glyph] ?? []),
+        ],
         variants: entry.skins?.map((skin) => skin.unicode),
       },
     ]

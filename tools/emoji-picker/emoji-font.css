@@ -1,0 +1,12 @@
+@font-face {
+  font-family: "Emoji Picker Symbols";
+  src: url("./emoji-18.woff") format("woff");
+  font-display: swap;
+  unicode-range:
+    U+1F3FB-1F3FF, U+1F6D9, U+1FA8B-1FA8D, U+1FACC, U+1FADD, U+1FAEB,
+    U+1FAF9-1FAFA;
+}
+
+.emoji-picker-glyph {
+  font-family: "Emoji Picker Symbols", var(--font-sans), system-ui, sans-serif;
+}

@@ -4,6 +4,7 @@ import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
 import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
 import { loadEmojiCatalog } from "./catalog"
 import EmojiPicker from "./client"
+import "./emoji-font.css"
 
 import type { AstroComponentFactory } from "astro/runtime/server/index.js"
 import type { ToolMeta } from "@workspace/tool-sdk"
@@ -34,7 +35,7 @@ const catalog = await loadEmojiCatalog(lang)
   <ToolArticle>
     <Intro />
     <p class="text-xs text-muted-foreground">
-      <a href="/licenses/emoji-picker.txt">Emojibase · Unicode CLDR</a>
+      <a href="/licenses/emoji-picker.txt">Emojibase · Unicode CLDR · Noto Emoji</a>
     </p>
   </ToolArticle>
 </ToolPageShell>
