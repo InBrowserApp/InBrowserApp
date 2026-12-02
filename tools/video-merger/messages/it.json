@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Scegli i video",
+  "changeFile": "Aggiungi video",
+  "dropHint": "oppure trascina qui le clip",
+  "privacy": "I video rimangono su questo dispositivo.",
+  "selected": "Video selezionati",
+  "order": "Ordine di riproduzione",
+  "orderHint": "Sposta le clip in alto o in basso per ordinarle. La prima clip determina le proporzioni del video MP4.",
+  "moveUp": "Sposta {file} in alto",
+  "moveDown": "Sposta {file} in basso",
+  "remove": "Rimuovi {file}",
+  "addAnother": "Aggiungi un altro video per unirli.",
+  "merge": "Unisci video",
+  "working": "Unione dei video in corso…",
+  "progress": "Elaborazione della clip {current} di {total}…",
+  "cancel": "Annulla",
+  "ready": "MP4 pronto",
+  "preview": "Anteprima del video unito",
+  "download": "Scarica MP4",
+  "clipError": "Impossibile elaborare {file}. Rimuovi la clip o scegli un altro file.",
+  "failed": "Impossibile completare il file MP4. Prova a unire meno clip o a usare clip più brevi."
+}

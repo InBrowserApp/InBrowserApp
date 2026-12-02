@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Pilih video",
+  "changeFile": "Tambah video",
+  "dropHint": "atau seret dan lepaskan klip di sini",
+  "privacy": "Video anda kekal pada peranti ini.",
+  "selected": "Video yang dipilih",
+  "order": "Susunan main balik",
+  "orderHint": "Alihkan klip ke atas atau ke bawah untuk menyusunnya. Klip pertama menentukan nisbah aspek MP4.",
+  "moveUp": "Alihkan {file} ke atas",
+  "moveDown": "Alihkan {file} ke bawah",
+  "remove": "Alih keluar {file}",
+  "addAnother": "Tambah satu lagi video untuk digabungkan.",
+  "merge": "Gabungkan video",
+  "working": "Menggabungkan video…",
+  "progress": "Memproses klip {current} daripada {total}…",
+  "cancel": "Batal",
+  "ready": "MP4 gabungan sedia dimuat turun",
+  "preview": "Pratonton video yang digabungkan",
+  "download": "Muat turun MP4",
+  "clipError": "Tidak dapat memproses {file}. Alih keluar klip itu atau pilih fail lain.",
+  "failed": "Tidak dapat menyiapkan MP4. Cuba gabungkan bilangan klip yang lebih sedikit atau gunakan klip yang lebih pendek."
+}

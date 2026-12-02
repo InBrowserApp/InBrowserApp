@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Velg videoer",
+  "changeFile": "Legg til videoer",
+  "dropHint": "eller slipp klipp her",
+  "privacy": "Videoene blir på denne enheten.",
+  "selected": "Valgte videoer",
+  "order": "Avspillingsrekkefølge",
+  "orderHint": "Flytt klipp opp eller ned for å endre rekkefølgen. Det første klippet bestemmer sideforholdet til MP4-filen.",
+  "moveUp": "Flytt {file} opp",
+  "moveDown": "Flytt {file} ned",
+  "remove": "Fjern {file}",
+  "addAnother": "Legg til en video til for å slå sammen klippene.",
+  "merge": "Slå sammen videoer",
+  "working": "Slår sammen videoer…",
+  "progress": "Behandler klipp {current} av {total}…",
+  "cancel": "Avbryt",
+  "ready": "Den sammenslåtte MP4-filen er klar",
+  "preview": "Forhåndsvisning av den sammenslåtte videoen",
+  "download": "Last ned MP4",
+  "clipError": "Kunne ikke behandle {file}. Fjern klippet eller velg en annen fil.",
+  "failed": "Kunne ikke fullføre MP4-filen. Prøv å slå sammen færre eller kortere klipp."
+}

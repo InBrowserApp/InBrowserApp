@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Choisir des vidéos",
+  "changeFile": "Ajouter des vidéos",
+  "dropHint": "ou déposez des clips ici",
+  "privacy": "Vos vidéos restent sur cet appareil.",
+  "selected": "Vidéos sélectionnées",
+  "order": "Ordre de lecture",
+  "orderHint": "Déplacez les clips vers le haut ou le bas pour les réorganiser. Le premier clip définit les proportions du MP4.",
+  "moveUp": "Monter {file}",
+  "moveDown": "Descendre {file}",
+  "remove": "Retirer {file}",
+  "addAnother": "Ajoutez une autre vidéo pour lancer la fusion.",
+  "merge": "Fusionner les vidéos",
+  "working": "Fusion des vidéos…",
+  "progress": "Traitement du clip {current} sur {total}…",
+  "cancel": "Annuler",
+  "ready": "MP4 prêt",
+  "preview": "Aperçu de la vidéo fusionnée",
+  "download": "Télécharger le MP4",
+  "clipError": "Impossible de traiter {file}. Retirez ce clip ou choisissez un autre fichier.",
+  "failed": "Impossible de finaliser le MP4. Essayez avec moins de clips ou avec des clips plus courts."
+}

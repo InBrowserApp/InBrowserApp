@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Video’s kiezen",
+  "changeFile": "Video’s toevoegen",
+  "dropHint": "of sleep hier videofragmenten naartoe",
+  "privacy": "Je video’s blijven op dit apparaat.",
+  "selected": "Geselecteerde video’s",
+  "order": "Afspeelvolgorde",
+  "orderHint": "Verplaats fragmenten omhoog of omlaag om de volgorde te bepalen. Het eerste fragment bepaalt de beeldverhouding van de MP4.",
+  "moveUp": "{file} omhoog verplaatsen",
+  "moveDown": "{file} omlaag verplaatsen",
+  "remove": "{file} verwijderen",
+  "addAnother": "Voeg nog een video toe om de fragmenten samen te voegen.",
+  "merge": "Video’s samenvoegen",
+  "working": "Video’s worden samengevoegd…",
+  "progress": "Fragment {current} van {total} wordt verwerkt…",
+  "cancel": "Annuleren",
+  "ready": "Het samengevoegde MP4-bestand is klaar",
+  "preview": "Voorvertoning van de samengevoegde video",
+  "download": "MP4 downloaden",
+  "clipError": "{file} kon niet worden verwerkt. Verwijder dat fragment of kies een ander bestand.",
+  "failed": "Het MP4-bestand kon niet worden voltooid. Probeer het met minder of kortere fragmenten."
+}

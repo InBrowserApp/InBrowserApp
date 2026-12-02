@@ -1,0 +1,22 @@
+{
+  "chooseFile": "选择视频",
+  "changeFile": "添加视频",
+  "dropHint": "或将视频片段拖到这里",
+  "privacy": "视频始终保留在当前设备上。",
+  "selected": "已选视频",
+  "order": "播放顺序",
+  "orderHint": "上下移动片段可调整顺序。第一个片段决定 MP4 的画面比例。",
+  "moveUp": "上移 {file}",
+  "moveDown": "下移 {file}",
+  "remove": "移除 {file}",
+  "addAnother": "再添加一个视频即可拼接。",
+  "merge": "拼接视频",
+  "working": "正在拼接视频…",
+  "progress": "正在处理第 {current} 个片段，共 {total} 个…",
+  "cancel": "取消",
+  "ready": "拼接后的 MP4 已就绪",
+  "preview": "预览拼接后的视频",
+  "download": "下载 MP4",
+  "clipError": "无法处理 {file}。请移除此片段或换一个文件。",
+  "failed": "无法生成 MP4。请试试减少片段数量，或使用更短的片段。"
+}

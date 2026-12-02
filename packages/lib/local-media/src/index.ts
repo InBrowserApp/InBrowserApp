@@ -3,7 +3,10 @@ import classWorkerURL from "@ffmpeg/ffmpeg/worker?worker&url"
 import coreURL from "@ffmpeg/core?url"
 import compressedWasmURL from "@ffmpeg/core/wasm?gzip-url"
 
-export async function openLocalMedia(file: File, signal: AbortSignal) {
+export async function openLocalMedia(
+  files: File | File[],
+  signal: AbortSignal
+) {
   if (import.meta.env.SSR)
     throw new Error("Media processing requires a browser")
   const { FFmpeg, FFFSType } = await import("@ffmpeg/ffmpeg")
@@ -28,15 +31,17 @@ export async function openLocalMedia(file: File, signal: AbortSignal) {
     signal.throwIfAborted()
     await ffmpeg.load({ classWorkerURL, coreURL, wasmURL })
     const directory = "/input"
-    const name = "source"
-    await ffmpeg.createDir(directory)
-    const mounted = await ffmpeg.mount(
-      FFFSType.WORKERFS,
-      { blobs: [{ name, data: file }] },
-      directory
+    const blobs = (Array.isArray(files) ? files : [files]).map(
+      (data, index) => ({
+        name: index === 0 ? "source" : `source-${index}`,
+        data,
+      })
     )
+    await ffmpeg.createDir(directory)
+    const mounted = await ffmpeg.mount(FFFSType.WORKERFS, { blobs }, directory)
     if (!mounted) throw new Error("Could not open media")
-    return { ffmpeg, input: `${directory}/${name}`, close }
+    const inputs = blobs.map(({ name }) => `${directory}/${name}`)
+    return { ffmpeg, input: `${directory}/source`, inputs, close }
   } catch (error) {
     close()
     throw error

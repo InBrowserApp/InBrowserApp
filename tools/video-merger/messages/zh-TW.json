@@ -1,0 +1,22 @@
+{
+  "chooseFile": "選擇影片",
+  "changeFile": "新增影片",
+  "dropHint": "或將影片片段拖放至此",
+  "privacy": "影片會留在這部裝置上。",
+  "selected": "已選取的影片",
+  "order": "播放順序",
+  "orderHint": "上下移動片段以調整順序。第一個片段會決定 MP4 的畫面比例。",
+  "moveUp": "將 {file} 上移",
+  "moveDown": "將 {file} 下移",
+  "remove": "移除 {file}",
+  "addAnother": "再新增一部影片即可合併。",
+  "merge": "合併影片",
+  "working": "正在合併影片…",
+  "progress": "正在處理第 {current} 個片段，共 {total} 個…",
+  "cancel": "取消",
+  "ready": "合併後的 MP4 已準備好",
+  "preview": "預覽合併後的影片",
+  "download": "下載 MP4",
+  "clipError": "無法處理 {file}。請移除此片段或選擇其他檔案。",
+  "failed": "無法產生 MP4。請試試減少片段數量，或改用較短的片段。"
+}

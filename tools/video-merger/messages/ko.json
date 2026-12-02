@@ -1,0 +1,22 @@
+{
+  "chooseFile": "동영상 선택",
+  "changeFile": "동영상 추가",
+  "dropHint": "또는 클립을 여기에 놓으세요",
+  "privacy": "동영상은 이 기기에서 처리됩니다.",
+  "selected": "선택한 동영상",
+  "order": "재생 순서",
+  "orderHint": "클립을 위아래로 이동해 순서를 정하세요. 첫 번째 클립이 MP4 화면 비율을 결정합니다.",
+  "moveUp": "{file} 위로 이동",
+  "moveDown": "{file} 아래로 이동",
+  "remove": "{file} 제거",
+  "addAnother": "합칠 동영상을 하나 더 추가하세요.",
+  "merge": "동영상 합치기",
+  "working": "동영상 합치는 중…",
+  "progress": "클립 {total}개 중 {current}번째 처리 중…",
+  "cancel": "취소",
+  "ready": "합친 MP4가 준비되었습니다",
+  "preview": "합친 동영상 미리보기",
+  "download": "MP4 다운로드",
+  "clipError": "{file} 파일을 처리할 수 없습니다. 이 클립을 제거하거나 다른 파일을 선택하세요.",
+  "failed": "MP4를 만들 수 없습니다. 클립 수를 줄이거나 더 짧은 클립을 사용해 보세요."
+}

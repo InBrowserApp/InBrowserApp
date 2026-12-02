@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Escolher vídeos",
+  "changeFile": "Adicionar vídeos",
+  "dropHint": "ou arraste os clipes até aqui",
+  "privacy": "Seus vídeos permanecem neste dispositivo.",
+  "selected": "Vídeos selecionados",
+  "order": "Ordem de reprodução",
+  "orderHint": "Mova os clipes para cima ou para baixo para definir a sequência. O primeiro clipe define a proporção do MP4.",
+  "moveUp": "Mover {file} para cima",
+  "moveDown": "Mover {file} para baixo",
+  "remove": "Remover {file}",
+  "addAnother": "Adicione mais um vídeo para juntá-los.",
+  "merge": "Juntar vídeos",
+  "working": "Juntando vídeos…",
+  "progress": "Processando o clipe {current} de {total}…",
+  "cancel": "Cancelar",
+  "ready": "MP4 pronto",
+  "preview": "Prévia do vídeo combinado",
+  "download": "Baixar MP4",
+  "clipError": "Não foi possível processar {file}. Remova o clipe ou escolha outro arquivo.",
+  "failed": "Não foi possível finalizar o MP4. Tente juntar menos clipes ou usar clipes mais curtos."
+}

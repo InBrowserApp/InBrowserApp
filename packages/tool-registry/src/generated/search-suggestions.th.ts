@@ -3299,6 +3299,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "รวมวิดีโอ",
+    slug: "video-merger",
+  },
+  {
+    category: "video",
     name: "เครื่องมือสร้างคำบรรยายวิดีโอ",
     slug: "video-subtitle-generator",
   },

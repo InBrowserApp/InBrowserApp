@@ -3299,6 +3299,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Slå ihop videor",
+    slug: "video-merger",
+  },
+  {
+    category: "video",
     name: "Skapa undertexter till video",
     slug: "video-subtitle-generator",
   },

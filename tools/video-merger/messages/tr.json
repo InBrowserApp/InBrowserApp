@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Video seç",
+  "changeFile": "Video ekle",
+  "dropHint": "veya klipleri buraya bırakın",
+  "privacy": "Videolarınız bu cihazda kalır.",
+  "selected": "Seçili videolar",
+  "order": "Oynatma sırası",
+  "orderHint": "Sırayı ayarlamak için klipleri yukarı veya aşağı taşıyın. İlk klip, MP4'ün en boy oranını belirler.",
+  "moveUp": "{file} dosyasını yukarı taşı",
+  "moveDown": "{file} dosyasını aşağı taşı",
+  "remove": "{file} dosyasını kaldır",
+  "addAnother": "Birleştirmek için bir video daha ekleyin.",
+  "merge": "Videoları birleştir",
+  "working": "Videolar birleştiriliyor…",
+  "progress": "{total} klipten {current}. klip işleniyor…",
+  "cancel": "İptal",
+  "ready": "Birleştirilmiş MP4 hazır",
+  "preview": "Birleştirilmiş videoyu önizle",
+  "download": "MP4 indir",
+  "clipError": "{file} işlenemedi. Bu klibi kaldırın veya başka bir dosya seçin.",
+  "failed": "MP4 hazırlanamadı. Daha az sayıda veya daha kısa klip birleştirmeyi deneyin."
+}

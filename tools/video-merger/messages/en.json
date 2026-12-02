@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Choose videos",
+  "changeFile": "Add videos",
+  "dropHint": "or drop clips here",
+  "privacy": "Your videos stay on this device.",
+  "selected": "Selected videos",
+  "order": "Playback order",
+  "orderHint": "Move clips up or down to set the order. The first clip sets the shape of the MP4.",
+  "moveUp": "Move {file} up",
+  "moveDown": "Move {file} down",
+  "remove": "Remove {file}",
+  "addAnother": "Add one more video to merge.",
+  "merge": "Merge videos",
+  "working": "Merging videos…",
+  "progress": "Processing clip {current} of {total}…",
+  "cancel": "Cancel",
+  "ready": "Merged MP4 ready",
+  "preview": "Preview merged video",
+  "download": "Download MP4",
+  "clipError": "Could not process {file}. Remove that clip or choose another file.",
+  "failed": "Could not finish the MP4. Try merging fewer or shorter clips."
+}

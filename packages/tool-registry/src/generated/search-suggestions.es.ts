@@ -3299,6 +3299,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Unir videos",
+    slug: "video-merger",
+  },
+  {
+    category: "video",
     name: "Generador de subtítulos para vídeos",
     slug: "video-subtitle-generator",
   },
