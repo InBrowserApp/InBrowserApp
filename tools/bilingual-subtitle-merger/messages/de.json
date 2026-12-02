@@ -1,0 +1,20 @@
+{
+  "top": "Obere Untertitel",
+  "bottom": "Untere Untertitel",
+  "chooseTop": "Obere Datei auswählen",
+  "chooseBottom": "Untere Datei auswählen",
+  "changeTop": "Obere Datei wechseln",
+  "changeBottom": "Untere Datei wechseln",
+  "dropHint": "oder eine Untertiteldatei hierher ziehen",
+  "privacy": "Deine Untertitel bleiben auf diesem Gerät.",
+  "reading": "Untertitel werden gelesen …",
+  "invalid": "Die Datei konnte nicht gelesen werden. Wähle eine gültige SRT- oder WebVTT-Datei.",
+  "encoding": "Wähle eine UTF-8-Untertiteldatei oder eine UTF-16-Datei mit Byte-Reihenfolge-Markierung (BOM).",
+  "swap": "Reihenfolge tauschen",
+  "preview": "Vorschau der zweisprachigen Untertitel",
+  "download": "SRT herunterladen",
+  "ready": "Zweisprachige SRT-Datei fertig",
+  "cues": "Untertitelblöcke",
+  "previewLimit": "Die Vorschau zeigt die ersten 40 Untertitelblöcke. Der Download enthält alle Blöcke.",
+  "noOverlap": "Die Untertitelzeiten überschneiden sich nicht. Prüfe, ob beide Dateien zum selben Video gehören."
+}

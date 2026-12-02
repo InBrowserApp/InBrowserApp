@@ -1,9 +1,13 @@
 import { SubtitleError, type InputFormat, type Format } from "./formats"
-import { parseAss, parseBlocks } from "./blocks"
+import {
+  normalizeSubtitleInput,
+  parseAss,
+  parseBlocks,
+  validateCues,
+} from "@workspace/subtitles"
 import { parseFrameLines, parseLrc, parseQt } from "./lines"
 import { parseSami, parseXml } from "./xml"
 import { parseData } from "./data"
-import { plainText } from "./text"
 
 export function detectFormat(text: string): Exclude<Format, "txt"> {
   if (/^WEBVTT(?:\s|$)/.test(text)) return "vtt"
@@ -29,11 +33,7 @@ export function detectFormat(text: string): Exclude<Format, "txt"> {
 }
 
 export function parseSubtitle(input: string, source: InputFormat, fps: number) {
-  const text = input
-    .replace(/^\uFEFF/, "")
-    .replace(/\r\n?/g, "\n")
-    .trim()
-  if (!text) throw new SubtitleError("empty")
+  const text = normalizeSubtitleInput(input)
   const format = source === "auto" ? detectFormat(text) : source
   let cues
   switch (format) {
@@ -73,18 +73,6 @@ export function parseSubtitle(input: string, source: InputFormat, fps: number) {
       cues = parseData(text, format)
       break
   }
-  if (!cues.length) throw new SubtitleError("noCues")
-  if (
-    cues.some(
-      (cue) =>
-        !Number.isFinite(cue.start) ||
-        !Number.isFinite(cue.end) ||
-        cue.start < 0 ||
-        cue.end <= cue.start
-    )
-  )
-    throw new SubtitleError("timing")
-  if (cues.some((cue) => !plainText(cue.text).trim()))
-    throw new SubtitleError("invalid")
+  validateCues(cues)
   return { format, cues }
 }

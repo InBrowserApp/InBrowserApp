@@ -1,0 +1,20 @@
+{
+  "top": "Sous-titres du haut",
+  "bottom": "Sous-titres du bas",
+  "chooseTop": "Choisir le fichier du haut",
+  "chooseBottom": "Choisir le fichier du bas",
+  "changeTop": "Changer le fichier du haut",
+  "changeBottom": "Changer le fichier du bas",
+  "dropHint": "ou déposez un fichier de sous-titres ici",
+  "privacy": "Vos sous-titres restent sur cet appareil.",
+  "reading": "Lecture des sous-titres…",
+  "invalid": "Impossible de lire ce fichier. Choisissez un fichier SRT ou WebVTT valide.",
+  "encoding": "Choisissez un fichier de sous-titres en UTF-8 ou un fichier UTF-16 avec une marque d’ordre des octets (BOM).",
+  "swap": "Inverser l’ordre",
+  "preview": "Aperçu des sous-titres bilingues",
+  "download": "Télécharger le SRT",
+  "ready": "SRT bilingue prêt",
+  "cues": "Sous-titres",
+  "previewLimit": "L’aperçu montre les 40 premiers sous-titres. Le téléchargement les contient tous.",
+  "noOverlap": "Aucun chevauchement entre les sous-titres. Vérifiez que les deux fichiers correspondent à la même vidéo."
+}

@@ -348,6 +348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bic-swift-validator",
   },
   {
+    category: "video",
+    name: "İki Dilli Altyazı Birleştirme",
+    slug: "bilingual-subtitle-merger",
+  },
+  {
     category: "misc",
     name: "Hesap Bölüştürme Aracı",
     slug: "bill-splitter",

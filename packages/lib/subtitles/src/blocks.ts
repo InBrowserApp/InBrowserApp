@@ -1,4 +1,4 @@
-import { SubtitleError, type Cue } from "./formats"
+import { SubtitleError, type Cue } from "./model"
 import { assText, cleanMarkup, escapeXml, plainText } from "./text"
 import { parseTime } from "./time"
 

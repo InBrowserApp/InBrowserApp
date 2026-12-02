@@ -1,6 +1,5 @@
 import { SubtitleError, type Cue } from "./formats"
-import { cleanMarkup, escapeXml } from "./text"
-import { parseTime } from "./time"
+import { cleanMarkup, escapeXml, parseTime } from "@workspace/subtitles"
 
 export function parseFrameLines(
   text: string,

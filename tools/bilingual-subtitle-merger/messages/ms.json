@@ -1,0 +1,20 @@
+{
+  "top": "Sari kata atas",
+  "bottom": "Sari kata bawah",
+  "chooseTop": "Pilih fail sari kata atas",
+  "chooseBottom": "Pilih fail sari kata bawah",
+  "changeTop": "Tukar fail sari kata atas",
+  "changeBottom": "Tukar fail sari kata bawah",
+  "dropHint": "atau seret dan lepaskan fail sari kata di sini",
+  "privacy": "Sari kata anda kekal pada peranti ini.",
+  "reading": "Membaca sari kata…",
+  "invalid": "Fail ini tidak dapat dibaca. Pilih fail SRT atau WebVTT yang sah.",
+  "encoding": "Pilih fail sari kata UTF-8 atau fail UTF-16 dengan tanda tertib bait (BOM).",
+  "swap": "Tukar kedudukan sari kata",
+  "preview": "Pratonton sari kata dwibahasa",
+  "download": "Muat turun SRT",
+  "ready": "SRT dwibahasa sedia dimuat turun",
+  "cues": "segmen sari kata",
+  "previewLimit": "Pratonton memaparkan 40 segmen pertama. Fail yang dimuat turun mengandungi semua segmen.",
+  "noOverlap": "Masa paparan sari kata tidak bertindih. Pastikan kedua-dua fail sepadan dengan video yang sama."
+}

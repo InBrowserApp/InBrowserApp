@@ -1,0 +1,4 @@
+{
+  "name": "Slå sammen undertekster på to språk",
+  "description": "Slå sammen to SRT- eller WebVTT-filer etter tidspunktene i undertekstene. Velg hvilket språk som vises øverst, forhåndsvis overlappende tekster og last ned én tospråklig SRT-fil."
+}

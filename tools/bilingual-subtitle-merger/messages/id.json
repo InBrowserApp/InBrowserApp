@@ -1,0 +1,20 @@
+{
+  "top": "Subtitle atas",
+  "bottom": "Subtitle bawah",
+  "chooseTop": "Pilih file subtitle atas",
+  "chooseBottom": "Pilih file subtitle bawah",
+  "changeTop": "Ganti file subtitle atas",
+  "changeBottom": "Ganti file subtitle bawah",
+  "dropHint": "atau seret dan lepaskan file subtitle di sini",
+  "privacy": "Subtitle Anda tetap di perangkat ini.",
+  "reading": "Membaca subtitle…",
+  "invalid": "File ini tidak dapat dibaca. Pilih file SRT atau WebVTT yang valid.",
+  "encoding": "Pilih file subtitle UTF-8 atau file UTF-16 dengan penanda urutan byte (BOM).",
+  "swap": "Tukar posisi subtitle",
+  "preview": "Pratinjau subtitle dua bahasa",
+  "download": "Unduh SRT",
+  "ready": "SRT dua bahasa siap diunduh",
+  "cues": "segmen subtitle",
+  "previewLimit": "Pratinjau menampilkan 40 segmen pertama. File unduhan mencakup semua segmen.",
+  "noOverlap": "Waktu tampil kedua subtitle tidak bertumpang tindih. Pastikan kedua file sesuai dengan video yang sama."
+}

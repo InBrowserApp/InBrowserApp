@@ -1,0 +1,4 @@
+{
+  "name": "Slå ihop undertexter på två språk",
+  "description": "Slå ihop två SRT- eller WebVTT-filer utifrån undertexternas tider. Välj språket som visas överst, förhandsgranska överlappande texter och ladda ned en tvåspråkig SRT-fil."
+}

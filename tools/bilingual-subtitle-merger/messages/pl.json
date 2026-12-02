@@ -1,0 +1,20 @@
+{
+  "top": "Napisy u góry",
+  "bottom": "Napisy u dołu",
+  "chooseTop": "Wybierz górne napisy",
+  "chooseBottom": "Wybierz dolne napisy",
+  "changeTop": "Zmień górne napisy",
+  "changeBottom": "Zmień dolne napisy",
+  "dropHint": "lub przeciągnij tutaj plik z napisami",
+  "privacy": "Pliki z napisami pozostają na Twoim urządzeniu.",
+  "reading": "Wczytywanie napisów…",
+  "invalid": "Nie udało się odczytać pliku. Wybierz poprawny plik SRT lub WebVTT.",
+  "encoding": "Wybierz plik napisów w kodowaniu UTF-8 lub plik UTF-16 ze znacznikiem kolejności bajtów.",
+  "swap": "Zamień kolejność napisów",
+  "preview": "Podgląd napisów dwujęzycznych",
+  "download": "Pobierz SRT",
+  "ready": "Dwujęzyczny plik SRT jest gotowy",
+  "cues": "Fragmenty napisów",
+  "previewLimit": "Podgląd pokazuje pierwsze 40 fragmentów napisów. Pobrany plik zawiera wszystkie fragmenty.",
+  "noOverlap": "Fragmenty napisów z obu plików nie pokrywają się w czasie. Sprawdź, czy oba pliki pasują do tego samego filmu."
+}

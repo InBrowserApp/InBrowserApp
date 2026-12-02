@@ -1,0 +1,20 @@
+{
+  "top": "Top subtitles",
+  "bottom": "Bottom subtitles",
+  "chooseTop": "Choose top file",
+  "chooseBottom": "Choose bottom file",
+  "changeTop": "Change top file",
+  "changeBottom": "Change bottom file",
+  "dropHint": "or drop a subtitle file here",
+  "privacy": "Your subtitles stay on this device.",
+  "reading": "Reading subtitles…",
+  "invalid": "Could not read this file. Choose a valid SRT or WebVTT file.",
+  "encoding": "Choose a UTF-8 subtitle file or a UTF-16 file with a byte-order mark.",
+  "swap": "Swap subtitle order",
+  "preview": "Bilingual subtitle preview",
+  "download": "Download SRT",
+  "ready": "Bilingual SRT ready",
+  "cues": "Cues",
+  "previewLimit": "Preview shows the first 40 cues. The download includes every cue.",
+  "noOverlap": "No overlapping subtitle times. Check that both files match the same video."
+}

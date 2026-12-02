@@ -1,0 +1,20 @@
+{
+  "top": "Üst altyazı",
+  "bottom": "Alt altyazı",
+  "chooseTop": "Üst dosyayı seç",
+  "chooseBottom": "Alt dosyayı seç",
+  "changeTop": "Üst dosyayı değiştir",
+  "changeBottom": "Alt dosyayı değiştir",
+  "dropHint": "veya bir altyazı dosyasını buraya bırakın",
+  "privacy": "Altyazı dosyalarınız bu cihazda kalır.",
+  "reading": "Altyazılar okunuyor…",
+  "invalid": "Bu dosya okunamadı. Geçerli bir SRT veya WebVTT dosyası seçin.",
+  "encoding": "UTF-8 kodlu bir altyazı dosyası veya BOM işaretli bir UTF-16 dosyası seçin.",
+  "swap": "Altyazı sırasını değiştir",
+  "preview": "İki dilli altyazı önizlemesi",
+  "download": "SRT indir",
+  "ready": "İki dilli SRT hazır",
+  "cues": "Altyazı bölümleri",
+  "previewLimit": "Önizleme ilk 40 altyazı bölümünü gösterir. İndirilen dosya tüm bölümleri içerir.",
+  "noOverlap": "Altyazı zamanları örtüşmüyor. İki dosyanın da aynı videoya ait olduğunu kontrol edin."
+}

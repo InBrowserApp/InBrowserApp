@@ -1,0 +1,20 @@
+{
+  "top": "Phụ đề ở trên",
+  "bottom": "Phụ đề ở dưới",
+  "chooseTop": "Chọn tệp phụ đề trên",
+  "chooseBottom": "Chọn tệp phụ đề dưới",
+  "changeTop": "Đổi tệp phụ đề trên",
+  "changeBottom": "Đổi tệp phụ đề dưới",
+  "dropHint": "hoặc kéo thả tệp phụ đề vào đây",
+  "privacy": "Phụ đề vẫn nằm trên thiết bị của bạn.",
+  "reading": "Đang đọc phụ đề…",
+  "invalid": "Không đọc được tệp này. Hãy chọn tệp SRT hoặc WebVTT hợp lệ.",
+  "encoding": "Hãy chọn tệp phụ đề UTF-8 hoặc tệp UTF-16 có dấu thứ tự byte.",
+  "swap": "Đổi thứ tự phụ đề",
+  "preview": "Xem trước phụ đề song ngữ",
+  "download": "Tải SRT",
+  "ready": "Tệp SRT song ngữ đã sẵn sàng",
+  "cues": "Đoạn phụ đề",
+  "previewLimit": "Bản xem trước hiển thị 40 đoạn phụ đề đầu tiên. Tệp tải xuống chứa tất cả các đoạn.",
+  "noOverlap": "Hai tệp không có đoạn phụ đề nào hiển thị cùng lúc. Hãy kiểm tra để chắc chắn cả hai tệp đều khớp với cùng một video."
+}

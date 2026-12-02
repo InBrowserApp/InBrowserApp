@@ -27,24 +27,12 @@ export const FORMATS = [
 
 export type Format = (typeof FORMATS)[number]["id"]
 export type InputFormat = Exclude<Format, "txt"> | "auto"
-export type Cue = { start: number; end: number; text: string }
 export type Options = {
   source: InputFormat
   target: Format
   fps: number
   offset: number
 }
-type ErrorCode =
-  | "empty"
-  | "unsupported"
-  | "invalid"
-  | "timing"
-  | "invalidOptions"
-  | "encodingError"
-  | "noCues"
 
-export class SubtitleError extends Error {
-  constructor(public code: ErrorCode) {
-    super(code)
-  }
-}
+export { SubtitleError } from "@workspace/subtitles"
+export type { Cue } from "@workspace/subtitles"

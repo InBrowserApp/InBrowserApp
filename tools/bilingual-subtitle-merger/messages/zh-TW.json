@@ -1,0 +1,20 @@
+{
+  "top": "上方字幕",
+  "bottom": "下方字幕",
+  "chooseTop": "選擇上方字幕",
+  "chooseBottom": "選擇下方字幕",
+  "changeTop": "更換上方字幕",
+  "changeBottom": "更換下方字幕",
+  "dropHint": "或將字幕檔案拖曳到這裡",
+  "privacy": "字幕檔案會留在這部裝置上。",
+  "reading": "正在讀取字幕…",
+  "invalid": "無法讀取這個檔案。請選擇有效的 SRT 或 WebVTT 字幕。",
+  "encoding": "請選擇 UTF-8 檔案，或帶有位元組順序標記（BOM）的 UTF-16 檔案。",
+  "swap": "交換字幕順序",
+  "preview": "雙語字幕預覽",
+  "download": "下載 SRT",
+  "ready": "雙語 SRT 已產生",
+  "cues": "字幕段數",
+  "previewLimit": "預覽顯示前 40 段字幕，下載的檔案包含所有字幕。",
+  "noOverlap": "兩份字幕的時間沒有重疊。請確認兩份檔案都對應同一版本的影片。"
+}

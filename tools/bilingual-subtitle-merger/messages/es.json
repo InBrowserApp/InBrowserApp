@@ -1,0 +1,20 @@
+{
+  "top": "Subtítulos de arriba",
+  "bottom": "Subtítulos de abajo",
+  "chooseTop": "Elegir archivo de arriba",
+  "chooseBottom": "Elegir archivo de abajo",
+  "changeTop": "Cambiar archivo de arriba",
+  "changeBottom": "Cambiar archivo de abajo",
+  "dropHint": "o arrastra un archivo de subtítulos aquí",
+  "privacy": "Tus subtítulos permanecen en este dispositivo.",
+  "reading": "Leyendo subtítulos…",
+  "invalid": "No se pudo leer este archivo. Elige un archivo SRT o WebVTT válido.",
+  "encoding": "Elige un archivo de subtítulos en UTF-8 o un archivo UTF-16 con marca de orden de bytes (BOM).",
+  "swap": "Invertir el orden de los subtítulos",
+  "preview": "Vista previa de los subtítulos bilingües",
+  "download": "Descargar SRT",
+  "ready": "SRT bilingüe listo",
+  "cues": "Entradas",
+  "previewLimit": "La vista previa muestra las primeras 40 entradas. La descarga incluye todas.",
+  "noOverlap": "Las marcas de tiempo de los subtítulos no se superponen. Comprueba que ambos archivos correspondan al mismo video."
+}
