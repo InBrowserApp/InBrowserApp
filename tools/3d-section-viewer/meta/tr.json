@@ -1,0 +1,4 @@
+{
+  "name": "3B Kesit Görüntüleyici",
+  "description": "Ayarlanabilir kesit düzlemiyle 3B modelin içini görün. Düzlemi X, Y veya Z ekseninde kaydırın ve görünen tarafı değiştirin. STEP, STL, OBJ, PLY veya GLB dosyalarını cihazınızda açın."
+}

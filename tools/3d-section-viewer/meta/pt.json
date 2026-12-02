@@ -1,0 +1,4 @@
+{
+  "name": "Visualizador de seções 3D",
+  "description": "Veja o interior de um modelo 3D com um plano de corte ajustável. Mova o corte nos eixos X, Y ou Z e inverta o lado visível. Abra arquivos STEP, STL, OBJ, PLY ou GLB no seu dispositivo."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Snittvisare för 3D-modeller",
+  "description": "Titta inuti en 3D-modell med ett justerbart snittplan. Flytta planet längs X, Y eller Z och växla vilken sida som visas. Öppna STEP, STL, OBJ, PLY eller GLB lokalt."
+}

@@ -1,0 +1,19 @@
+{
+  "reader": "Schnittansicht für 3D-Modelle",
+  "open": "3D-Modell öffnen",
+  "replace": "Anderes 3D-Modell öffnen",
+  "clear": "Modell schließen",
+  "releaseFile": "Loslassen, um das Modell zu öffnen",
+  "drop": "3D-Modell hier ablegen",
+  "privacy": "Dein Modell bleibt auf deinem Gerät.",
+  "example": "Beispiel ausprobieren",
+  "loading": "3D-Modell wird geöffnet …",
+  "invalid": "Das Modell ließ sich nicht öffnen. Wähle eine STEP-, STP-, STL-, OBJ-, PLY- oder GLB-Datei mit 3D-Geometrie.",
+  "renderError": "Die 3D-Ansicht ließ sich nicht starten. Versuche es mit einem Browser, in dem WebGL 2 verfügbar ist.",
+  "viewport": "3D-Schnittansicht",
+  "section": "Schnittansicht",
+  "axis": "Schnittachse",
+  "position": "Schnittposition",
+  "flip": "Seite wechseln",
+  "keyboardControls": "Drehe das Modell mit den Pfeiltasten und zoome mit + oder −. Halte die Umschalttaste gedrückt und verwende die Pfeiltasten, um die Ansicht zu verschieben."
+}

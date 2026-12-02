@@ -24,6 +24,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "โปรแกรมดูหน้าตัดโมเดล 3 มิติ",
+    slug: "3d-section-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "รวมและแยกชิ้นส่วน 3MF",
     slug: "3mf-part-merge-split",
   },

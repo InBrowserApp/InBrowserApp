@@ -24,6 +24,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "3D सेक्शन व्यूअर",
+    slug: "3d-section-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "3MF पुर्ज़े जोड़ें और अलग करें",
     slug: "3mf-part-merge-split",
   },

@@ -1,0 +1,19 @@
+{
+  "reader": "3D 단면 뷰어",
+  "open": "3D 모델 열기",
+  "replace": "다른 3D 모델 열기",
+  "clear": "모델 닫기",
+  "releaseFile": "놓아서 모델 열기",
+  "drop": "여기에 3D 모델을 놓으세요",
+  "privacy": "모델은 이 기기에 보관됩니다.",
+  "example": "예제 사용하기",
+  "loading": "3D 모델을 여는 중…",
+  "invalid": "이 모델을 열 수 없습니다. 3D 형상이 포함된 STEP, STP, STL, OBJ, PLY 또는 GLB 파일을 선택하세요.",
+  "renderError": "3D 뷰를 시작할 수 없습니다. WebGL 2를 사용할 수 있는 브라우저를 사용해 보세요.",
+  "viewport": "3D 단면 뷰",
+  "section": "단면 뷰",
+  "axis": "단면 축",
+  "position": "단면 위치",
+  "flip": "보이는 쪽 반전",
+  "keyboardControls": "방향 키로 회전하고, Shift와 방향 키로 이동하고, + 또는 −로 확대·축소합니다."
+}

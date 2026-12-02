@@ -1,0 +1,19 @@
+{
+  "reader": "3D 剖面檢視器",
+  "open": "開啟 3D 模型",
+  "replace": "開啟其他 3D 模型",
+  "clear": "關閉模型",
+  "releaseFile": "放開以開啟模型",
+  "drop": "將 3D 模型拖放到這裡",
+  "privacy": "模型會保留在此裝置上。",
+  "example": "試用範例",
+  "loading": "正在開啟 3D 模型…",
+  "invalid": "無法開啟此模型。請選擇包含 3D 幾何圖形的 STEP、STP、STL、OBJ、PLY 或 GLB 檔案。",
+  "renderError": "無法啟動 3D 視圖。請嘗試使用支援 WebGL 2 的瀏覽器。",
+  "viewport": "3D 剖面視圖",
+  "section": "剖面視圖",
+  "axis": "剖面軸",
+  "position": "剖面位置",
+  "flip": "翻轉顯示側",
+  "keyboardControls": "使用方向鍵旋轉，按住 Shift 並使用方向鍵平移，使用 + 或 − 縮放。"
+}

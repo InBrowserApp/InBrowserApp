@@ -537,6 +537,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "3d-section-viewer",
+    category: "3d-cad",
+    icon: "scan-line",
+    tags: [
+      "3d",
+      "model",
+      "section",
+      "cross section",
+      "clipping plane",
+      "stl",
+      "obj",
+      "step",
+    ],
+    locales: {
+      ar: {
+        name: "عارض مقاطع النماذج ثلاثية الأبعاد",
+        description:
+          "افحص داخل نموذج ثلاثي الأبعاد بمستوى مقطع قابل للتحريك. حرّك المقطع على محور X أو Y أو Z وبدّل الجانب الظاهر. افتح ملفات STEP أو STL أو OBJ أو PLY أو GLB على جهازك.",
+      },
+      de: {
+        name: "Schnittansicht für 3D-Modelle",
+        description:
+          "Sieh mit einer verschiebbaren Schnittebene ins Innere eines 3D-Modells. Verschiebe den Schnitt entlang X, Y oder Z und wechsle die sichtbare Seite. Öffne STEP, STL, OBJ, PLY oder GLB lokal.",
+      },
+      en: {
+        name: "3D Section Viewer",
+        description:
+          "Look inside a 3D model with an adjustable section plane. Move the cut along X, Y, or Z and flip the visible side. Open STEP, STL, OBJ, PLY, or GLB locally.",
+      },
+      es: {
+        name: "Visor de secciones 3D",
+        description:
+          "Mira el interior de un modelo 3D con un plano de corte ajustable. Desplaza el corte en X, Y o Z e invierte el lado visible. Abre archivos STEP, STL, OBJ, PLY o GLB en tu dispositivo.",
+      },
+      fr: {
+        name: "Visionneuse de coupes 3D",
+        description:
+          "Explorez l’intérieur d’un modèle 3D à l’aide d’un plan de coupe réglable. Déplacez la coupe selon X, Y ou Z et inversez le côté visible. Ouvrez vos fichiers STEP, STL, OBJ, PLY ou GLB localement.",
+      },
+      he: {
+        name: "מציג חתכים בתלת־ממד",
+        description:
+          "בדקו את פנים המודל התלת־ממדי בעזרת מישור חתך מתכוונן. הזיזו את החתך לאורך ציר X,‏ Y או Z והחליפו את הצד המוצג. פתחו קובצי STEP,‏ STL,‏ OBJ,‏ PLY או GLB ישירות מהמכשיר.",
+      },
+      hi: {
+        name: "3D सेक्शन व्यूअर",
+        description:
+          "सेक्शन प्लेन से 3D मॉडल के अंदर देखें। प्लेन को X, Y या Z अक्ष पर खिसकाएँ और दिखने वाला हिस्सा बदलें। STEP, STL, OBJ, PLY या GLB फ़ाइल अपने डिवाइस पर खोलें।",
+      },
+      id: {
+        name: "Penampil Penampang Model 3D",
+        description:
+          "Lihat bagian dalam model 3D dengan bidang potong yang dapat diatur. Geser bidang di sepanjang sumbu X, Y, atau Z dan ganti sisi yang terlihat. Buka STEP, STL, OBJ, PLY, atau GLB di perangkat Anda.",
+      },
+      it: {
+        name: "Visualizzatore di sezioni 3D",
+        description:
+          "Esamina l’interno di un modello 3D con un piano di sezione regolabile. Sposta la sezione lungo X, Y o Z e inverti il lato visibile. Apri file STEP, STL, OBJ, PLY o GLB in locale.",
+      },
+      ja: {
+        name: "3D 断面ビューアー",
+        description:
+          "調整可能な断面平面で 3D モデルの内部を表示します。X、Y、Z 軸に沿って切断位置を移動し、表示する側を反転できます。STEP、STL、OBJ、PLY、GLB をローカルで開けます。",
+      },
+      ko: {
+        name: "3D 단면 뷰어",
+        description:
+          "조절 가능한 절단 평면으로 3D 모델 내부를 살펴보세요. X, Y 또는 Z축을 따라 절단 위치를 이동하고 보이는 쪽을 반전합니다. STEP, STL, OBJ, PLY 또는 GLB를 로컬에서 엽니다.",
+      },
+      ms: {
+        name: "Pemapar Keratan Rentas Model 3D",
+        description:
+          "Lihat bahagian dalam model 3D dengan satah keratan yang boleh dilaraskan. Gerakkan satah sepanjang paksi X, Y atau Z dan tukar sisi yang dipaparkan. Buka STEP, STL, OBJ, PLY atau GLB pada peranti anda.",
+      },
+      nl: {
+        name: "Doorsnedeviewer voor 3D-modellen",
+        description:
+          "Bekijk de binnenkant van een 3D-model met een verstelbaar snijvlak. Verplaats het vlak langs X, Y of Z en wissel van zichtbare zijde. Open STEP, STL, OBJ, PLY of GLB lokaal.",
+      },
+      no: {
+        name: "Snittviser for 3D-modeller",
+        description:
+          "Se innsiden av en 3D-modell med et justerbart snittplan. Flytt snittet langs X, Y eller Z og bytt synlig side. Åpne STEP, STL, OBJ, PLY eller GLB lokalt.",
+      },
+      pl: {
+        name: "Przeglądarka przekrojów 3D",
+        description:
+          "Zajrzyj do wnętrza modelu 3D za pomocą ruchomej płaszczyzny przekroju. Przesuwaj ją wzdłuż osi X, Y lub Z i zmieniaj widoczną stronę. Otwieraj pliki STEP, STL, OBJ, PLY i GLB lokalnie.",
+      },
+      pt: {
+        name: "Visualizador de seções 3D",
+        description:
+          "Veja o interior de um modelo 3D com um plano de corte ajustável. Mova o corte nos eixos X, Y ou Z e inverta o lado visível. Abra arquivos STEP, STL, OBJ, PLY ou GLB no seu dispositivo.",
+      },
+      ru: {
+        name: "Просмотр сечений 3D-модели",
+        description:
+          "Загляните внутрь 3D-модели с помощью секущей плоскости. Перемещайте её по оси X, Y или Z и меняйте видимую сторону. Открывайте STEP, STL, OBJ, PLY и GLB локально.",
+      },
+      sv: {
+        name: "Snittvisare för 3D-modeller",
+        description:
+          "Titta inuti en 3D-modell med ett justerbart snittplan. Flytta planet längs X, Y eller Z och växla vilken sida som visas. Öppna STEP, STL, OBJ, PLY eller GLB lokalt.",
+      },
+      th: {
+        name: "โปรแกรมดูหน้าตัดโมเดล 3 มิติ",
+        description:
+          "ดูภายในโมเดล 3 มิติด้วยระนาบตัดที่ปรับได้ เลื่อนระนาบตามแกน X, Y หรือ Z แล้วสลับด้านที่แสดง เปิดไฟล์ STEP, STL, OBJ, PLY หรือ GLB บนอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "3B Kesit Görüntüleyici",
+        description:
+          "Ayarlanabilir kesit düzlemiyle 3B modelin içini görün. Düzlemi X, Y veya Z ekseninde kaydırın ve görünen tarafı değiştirin. STEP, STL, OBJ, PLY veya GLB dosyalarını cihazınızda açın.",
+      },
+      vi: {
+        name: "Trình xem mặt cắt mô hình 3D",
+        description:
+          "Xem bên trong mô hình 3D bằng mặt phẳng cắt có thể điều chỉnh. Di chuyển mặt phẳng theo trục X, Y hoặc Z và đổi phía hiển thị. Mở tệp STEP, STL, OBJ, PLY hoặc GLB ngay trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "3D 剖面查看器",
+        description:
+          "使用可调节的剖切平面查看 3D 模型内部。沿 X、Y 或 Z 轴移动剖切位置并翻转可见侧。在本地打开 STEP、STL、OBJ、PLY 或 GLB。",
+      },
+      "zh-TW": {
+        name: "3D 剖面檢視器",
+        description:
+          "使用可調整的剖面平面查看 3D 模型內部。沿 X、Y 或 Z 軸移動剖切位置並翻轉可見側。在本機開啟 STEP、STL、OBJ、PLY 或 GLB。",
+      },
+    },
+  },
+  {
     slug: "3mf-part-merge-split",
     category: "3d-cad",
     icon: "layers",

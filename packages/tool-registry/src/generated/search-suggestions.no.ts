@@ -24,6 +24,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Snittviser for 3D-modeller",
+    slug: "3d-section-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "Slå sammen og del 3MF-deler",
     slug: "3mf-part-merge-split",
   },

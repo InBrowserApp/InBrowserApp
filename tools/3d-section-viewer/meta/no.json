@@ -1,0 +1,4 @@
+{
+  "name": "Snittviser for 3D-modeller",
+  "description": "Se innsiden av en 3D-modell med et justerbart snittplan. Flytt snittet langs X, Y eller Z og bytt synlig side. Åpne STEP, STL, OBJ, PLY eller GLB lokalt."
+}

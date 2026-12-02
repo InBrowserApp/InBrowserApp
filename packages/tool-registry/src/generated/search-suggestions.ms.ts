@@ -24,6 +24,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Pemapar Keratan Rentas Model 3D",
+    slug: "3d-section-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "Penggabung dan Pemisah Bahagian 3MF",
     slug: "3mf-part-merge-split",
   },

@@ -370,6 +370,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "3d-section-viewer",
+    language: "ar",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "de",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "en",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "es",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "fr",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "he",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "hi",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "id",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "it",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "ja",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "ko",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "ms",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "nl",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "no",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "pl",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "pt",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "ru",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "sv",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "th",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "tr",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "vi",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "3mf-part-merge-split",
     language: "ar",
   },

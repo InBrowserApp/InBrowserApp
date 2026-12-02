@@ -1,0 +1,19 @@
+{
+  "reader": "3B Kesit Görüntüleyici",
+  "open": "3B model aç",
+  "replace": "Başka bir 3B model aç",
+  "clear": "Modeli kapat",
+  "releaseFile": "Modeli açmak için bırakın",
+  "drop": "3B modeli buraya bırakın",
+  "privacy": "Modeliniz cihazınızda kalır.",
+  "example": "Örnek dene",
+  "loading": "3B model açılıyor…",
+  "invalid": "Bu model açılamadı. 3B geometri içeren bir STEP, STP, STL, OBJ, PLY veya GLB dosyası seçin.",
+  "renderError": "3B görünüm açılamadı. WebGL 2 destekleyen bir tarayıcı deneyin.",
+  "viewport": "3B modelin kesit görünümü",
+  "section": "Kesit görünümü",
+  "axis": "Kesit ekseni",
+  "position": "Kesit konumu",
+  "flip": "Tarafı değiştir",
+  "keyboardControls": "Döndürmek için ok tuşlarını, görünümü kaydırmak için Shift ile birlikte ok tuşlarını, yakınlaştırıp uzaklaştırmak için + ve − tuşlarını kullanın."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "3D Section Viewer",
+  "description": "Look inside a 3D model with an adjustable section plane. Move the cut along X, Y, or Z and flip the visible side. Open STEP, STL, OBJ, PLY, or GLB locally."
+}

@@ -1,0 +1,19 @@
+{
+  "reader": "Doorsnedeviewer voor 3D-modellen",
+  "open": "3D-model openen",
+  "replace": "Ander 3D-model openen",
+  "clear": "Model sluiten",
+  "releaseFile": "Laat los om het model te openen",
+  "drop": "Sleep hier een 3D-model naartoe",
+  "privacy": "Je model blijft op dit apparaat.",
+  "example": "Voorbeeld proberen",
+  "loading": "3D-model wordt geopend…",
+  "invalid": "Het model kon niet worden geopend. Kies een STEP-, STP-, STL-, OBJ-, PLY- of GLB-bestand met 3D-geometrie.",
+  "renderError": "De 3D-weergave kon niet worden gestart. Probeer een browser waarin WebGL 2 beschikbaar is.",
+  "viewport": "3D-doorsnede",
+  "section": "Doorsnede",
+  "axis": "Snij-as",
+  "position": "Snijpositie",
+  "flip": "Andere zijde tonen",
+  "keyboardControls": "Gebruik de pijltoetsen om te draaien en + of − om te zoomen. Houd Shift ingedrukt en gebruik de pijltoetsen om de weergave te verschuiven."
+}
