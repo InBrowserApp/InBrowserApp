@@ -880,6 +880,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "video-audio-editor": () => import("@tool/video-audio-editor/page"),
   "video-audio-extractor": () => import("@tool/video-audio-extractor/page"),
   "video-compressor": () => import("@tool/video-compressor/page"),
+  "video-contact-sheet": () => import("@tool/video-contact-sheet/page"),
   "video-cropper": () => import("@tool/video-cropper/page"),
   "video-frame-extractor": () => import("@tool/video-frame-extractor/page"),
   "video-merger": () => import("@tool/video-merger/page"),

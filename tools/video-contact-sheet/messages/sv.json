@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Välj video",
+  "changeFile": "Byt video",
+  "dropHint": "eller släpp en video här",
+  "privacy": "Videon och kontaktkartan stannar på den här enheten.",
+  "grid": "Rutnät (kolumner × rader)",
+  "timestamps": "Visa tidskoder",
+  "working": "Skapar kontaktkarta…",
+  "preview": "Förhandsvisning av kontaktkartan",
+  "image": "Rutnät med bildrutor från videon",
+  "ready": "Kontaktkartan är klar",
+  "download": "Ladda ned PNG",
+  "failed": "Det gick inte att skapa kontaktkartan. Välj en MP4-, WebM- eller annan videofil som kan spelas upp i webbläsaren."
+}

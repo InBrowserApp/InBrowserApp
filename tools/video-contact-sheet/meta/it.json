@@ -1,0 +1,4 @@
+{
+  "name": "Provino a contatto da video",
+  "description": "Crea un provino a contatto con fotogrammi presi a intervalli regolari da un video. Controlla l’anteprima della griglia 3 × 3, 4 × 3 o 4 × 4, con codici temporali facoltativi, e salvala in PNG."
+}

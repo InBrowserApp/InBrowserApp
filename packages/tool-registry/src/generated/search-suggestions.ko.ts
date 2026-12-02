@@ -3509,6 +3509,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "동영상 썸네일 모아보기",
+    slug: "video-contact-sheet",
+  },
+  {
+    category: "video",
     name: "동영상 화면 자르기 및 회전",
     slug: "video-cropper",
   },

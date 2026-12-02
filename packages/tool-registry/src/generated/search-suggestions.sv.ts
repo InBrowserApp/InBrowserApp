@@ -3509,6 +3509,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Skapa en kontaktkarta från en video",
+    slug: "video-contact-sheet",
+  },
+  {
+    category: "video",
     name: "Beskär och rotera video",
     slug: "video-cropper",
   },

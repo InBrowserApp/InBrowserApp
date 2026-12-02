@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Wybierz plik wideo",
+  "changeFile": "Zmień plik wideo",
+  "dropHint": "lub przeciągnij tutaj plik wideo",
+  "privacy": "Plik wideo i siatka klatek pozostają na tym urządzeniu.",
+  "grid": "Siatka (kolumny × wiersze)",
+  "timestamps": "Pokaż znaczniki czasu",
+  "working": "Tworzenie siatki klatek…",
+  "preview": "Podgląd siatki klatek",
+  "image": "Siatka klatek z różnych fragmentów filmu",
+  "ready": "Siatka klatek jest gotowa",
+  "download": "Pobierz PNG",
+  "failed": "Nie udało się utworzyć siatki klatek. Wybierz plik MP4, WebM lub inny plik wideo, który można odtworzyć w przeglądarce."
+}

@@ -3509,6 +3509,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "شبكة صور مصغّرة من الفيديو",
+    slug: "video-contact-sheet",
+  },
+  {
+    category: "video",
     name: "اقتصاص إطار الفيديو وتدويره",
     slug: "video-cropper",
   },

@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Pilih video",
+  "changeFile": "Ganti video",
+  "dropHint": "atau seret dan lepaskan video di sini",
+  "privacy": "Video dan kisi thumbnail Anda tetap di perangkat ini.",
+  "grid": "Kisi (kolom × baris)",
+  "timestamps": "Tampilkan penanda waktu",
+  "working": "Membuat kisi thumbnail…",
+  "preview": "Pratinjau kisi thumbnail",
+  "image": "Kisi bingkai yang diambil dari video",
+  "ready": "Kisi thumbnail siap diunduh",
+  "download": "Unduh PNG",
+  "failed": "Kisi thumbnail tidak dapat dibuat. Pilih MP4, WebM, atau video lain yang bisa diputar di browser Anda."
+}

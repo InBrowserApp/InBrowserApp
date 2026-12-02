@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Video seçin",
+  "changeFile": "Videoyu değiştir",
+  "dropHint": "veya bir videoyu buraya bırakın",
+  "privacy": "Videonuz ve küçük resim ızgarası bu cihazda kalır.",
+  "grid": "Izgara (sütun × satır)",
+  "timestamps": "Zaman damgalarını göster",
+  "working": "Küçük resim ızgarası oluşturuluyor…",
+  "preview": "Küçük resim ızgarası önizlemesi",
+  "image": "Videodan eşit aralıklarla alınan karelerin ızgarası",
+  "ready": "Küçük resim ızgarası hazır",
+  "download": "PNG indir",
+  "failed": "Küçük resim ızgarası oluşturulamadı. Tarayıcınızın oynatabildiği bir MP4, WebM veya başka bir video seçin."
+}

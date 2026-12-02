@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Choose video",
+  "changeFile": "Change video",
+  "dropHint": "or drop a video here",
+  "privacy": "Your video and contact sheet stay on this device.",
+  "grid": "Grid (columns × rows)",
+  "timestamps": "Show timestamps",
+  "working": "Creating contact sheet…",
+  "preview": "Contact sheet preview",
+  "image": "Grid of sampled video frames",
+  "ready": "Contact sheet ready",
+  "download": "Download PNG",
+  "failed": "Could not make a contact sheet. Choose a playable MP4, WebM, or another video your browser supports."
+}

@@ -3509,6 +3509,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Provino a contatto da video",
+    slug: "video-contact-sheet",
+  },
+  {
+    category: "video",
     name: "Ritaglia e ruota video",
     slug: "video-cropper",
   },

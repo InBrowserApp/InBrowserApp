@@ -3509,6 +3509,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Video Küçük Resim Izgarası",
+    slug: "video-contact-sheet",
+  },
+  {
+    category: "video",
     name: "Video Kadrajını Kırpma ve Döndürme",
     slug: "video-cropper",
   },

@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Scegli un video",
+  "changeFile": "Cambia video",
+  "dropHint": "oppure trascina qui un video",
+  "privacy": "Il video e il provino a contatto rimangono su questo dispositivo.",
+  "grid": "Griglia (colonne × righe)",
+  "timestamps": "Mostra i codici temporali",
+  "working": "Creazione del provino a contatto…",
+  "preview": "Anteprima del provino a contatto",
+  "image": "Griglia di fotogrammi estratti dal video",
+  "ready": "Provino a contatto pronto",
+  "download": "Scarica PNG",
+  "failed": "Impossibile creare il provino a contatto. Scegli un video MP4, WebM o un altro video che il tuo browser può riprodurre."
+}

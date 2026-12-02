@@ -3509,6 +3509,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Video Contact Sheet",
+    slug: "video-contact-sheet",
+  },
+  {
+    category: "video",
     name: "Video Crop and Rotate",
     slug: "video-cropper",
   },

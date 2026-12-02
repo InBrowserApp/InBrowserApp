@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Video auswählen",
+  "changeFile": "Video wechseln",
+  "dropHint": "oder ein Video hierher ziehen",
+  "privacy": "Dein Video und der Kontaktabzug bleiben auf diesem Gerät.",
+  "grid": "Raster (Spalten × Zeilen)",
+  "timestamps": "Zeitstempel anzeigen",
+  "working": "Kontaktabzug wird erstellt …",
+  "preview": "Vorschau des Kontaktabzugs",
+  "image": "Raster mit Einzelbildern aus dem Video",
+  "ready": "Kontaktabzug fertig",
+  "download": "PNG herunterladen",
+  "failed": "Der Kontaktabzug konnte nicht erstellt werden. Wähle eine MP4-, WebM- oder andere Videodatei, die dein Browser abspielen kann."
+}

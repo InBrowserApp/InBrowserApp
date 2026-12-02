@@ -3509,6 +3509,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "動画コンタクトシート作成",
+    slug: "video-contact-sheet",
+  },
+  {
+    category: "video",
     name: "動画の画面切り抜き・回転",
     slug: "video-cropper",
   },

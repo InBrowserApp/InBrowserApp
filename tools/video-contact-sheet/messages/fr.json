@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Choisir une vidéo",
+  "changeFile": "Changer de vidéo",
+  "dropHint": "ou déposer une vidéo ici",
+  "privacy": "Votre vidéo et la planche contact restent sur cet appareil.",
+  "grid": "Grille (colonnes × lignes)",
+  "timestamps": "Afficher les horodatages",
+  "working": "Création de la planche contact…",
+  "preview": "Aperçu de la planche contact",
+  "image": "Grille d’images extraites de la vidéo",
+  "ready": "Planche contact prête",
+  "download": "Télécharger le PNG",
+  "failed": "Impossible de créer la planche contact. Choisissez une vidéo MP4, WebM ou une autre vidéo que votre navigateur peut lire."
+}

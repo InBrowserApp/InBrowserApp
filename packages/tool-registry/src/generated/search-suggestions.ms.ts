@@ -3509,6 +3509,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Helaian Indeks Video",
+    slug: "video-contact-sheet",
+  },
+  {
+    category: "video",
     name: "Pangkas Bingkai dan Putar Video",
     slug: "video-cropper",
   },
