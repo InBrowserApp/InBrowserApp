@@ -23,6 +23,16 @@ function mutate(change: (container: CFB.CFB$Container) => void) {
 test("accepts the original binary presentation and all legacy aliases by content", () => {
   expect(() => preflight(source)).not.toThrow()
 })
+test("leaves native vector pictures out of the browser bitmap checks", () => {
+  const input = mutate((cfb) => {
+    const entry = CFB.find(cfb, "Pictures")!
+    const bytes = Uint8Array.from(entry.content)
+    // The header selects the native EMF path instead of the PNG decoder.
+    new DataView(bytes.buffer).setUint16(2, 0xf01a, true)
+    entry.content = bytes
+  })
+  expect(preflight(input)).toEqual({ pages: 3, images: [] })
+})
 test.each([new ArrayBuffer(0), new ArrayBuffer(512), source.slice(0, 513)])(
   "rejects unrelated and truncated input",
   (bytes) => {
