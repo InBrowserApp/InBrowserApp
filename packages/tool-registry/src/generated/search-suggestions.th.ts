@@ -559,6 +559,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "โปรแกรมจัดลำดับคอร์ด",
+    slug: "chord-progression-builder",
+  },
+  {
+    category: "music",
     name: "จูนเนอร์โครมาติกออนไลน์",
     slug: "chromatic-tuner",
   },

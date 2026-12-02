@@ -559,6 +559,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Lag akkordrekker",
+    slug: "chord-progression-builder",
+  },
+  {
+    category: "music",
     name: "Kromatisk stemmeapparat på nett",
     slug: "chromatic-tuner",
   },

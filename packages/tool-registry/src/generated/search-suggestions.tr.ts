@@ -559,6 +559,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Akor Dizisi Oluşturucu",
+    slug: "chord-progression-builder",
+  },
+  {
+    category: "music",
     name: "Çevrimiçi Kromatik Akort Aleti",
     slug: "chromatic-tuner",
   },

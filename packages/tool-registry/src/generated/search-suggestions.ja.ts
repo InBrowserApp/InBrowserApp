@@ -559,6 +559,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "コード進行エディター",
+    slug: "chord-progression-builder",
+  },
+  {
+    category: "music",
     name: "オンラインクロマチックチューナー",
     slug: "chromatic-tuner",
   },

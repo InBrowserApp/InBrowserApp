@@ -559,6 +559,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "和弦進行編輯器",
+    slug: "chord-progression-builder",
+  },
+  {
+    category: "music",
     name: "線上半音階調音器",
     slug: "chromatic-tuner",
   },

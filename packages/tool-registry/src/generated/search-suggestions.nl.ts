@@ -559,6 +559,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Akkoordprogressies maken",
+    slug: "chord-progression-builder",
+  },
+  {
+    category: "music",
     name: "Online chromatisch stemapparaat",
     slug: "chromatic-tuner",
   },

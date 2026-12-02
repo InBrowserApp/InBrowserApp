@@ -14637,6 +14637,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["tldr"],
   },
   {
+    slug: "chord-progression-builder",
+    category: "music",
+    icon: "list-music",
+    tags: [
+      "chord progression",
+      "songwriting",
+      "chords",
+      "harmony",
+      "transposition",
+      "midi",
+      "roman numerals",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ تتابعات الكوردات",
+        description:
+          "رتّب الكوردات على أيّ سلّم كبير أو صغير طبيعي. انقل التتابع إلى طبقة أخرى واستمع إليه بتكرار، ثم صدّره كملف MIDI أو انسخ أسماء الكوردات.",
+      },
+      de: {
+        name: "Akkordfolgen-Editor",
+        description:
+          "Stelle Akkordfolgen in jeder Durtonart oder in natürlichem Moll zusammen. Transponiere sie, höre sie in einer Schleife und lade eine MIDI-Datei herunter oder kopiere die Akkordnamen.",
+      },
+      en: {
+        name: "Chord Progression Builder",
+        description:
+          "Arrange chords in any major or natural minor key, transpose the progression, hear it on a loop, and export a MIDI file or copy the chord names.",
+      },
+      es: {
+        name: "Editor de progresiones de acordes",
+        description:
+          "Crea progresiones de acordes en cualquier tonalidad mayor o menor natural. Transpón la progresión, escúchala en bucle y exporta un archivo MIDI o copia los nombres de los acordes.",
+      },
+      fr: {
+        name: "Créateur de progressions d’accords",
+        description:
+          "Enchaînez des accords dans toute tonalité majeure ou mineure naturelle. Transposez la progression, écoutez-la en boucle et exportez un fichier MIDI ou copiez les noms des accords.",
+      },
+      he: {
+        name: "בונה מהלכי אקורדים",
+        description:
+          "סדרו אקורדים בכל סולם מז׳ורי או מינורי טבעי, העבירו את המהלך לסולם אחר, האזינו לו בלולאה וייצאו MIDI או העתיקו את שמות האקורדים.",
+      },
+      hi: {
+        name: "कॉर्ड प्रोग्रेशन बिल्डर",
+        description:
+          "किसी भी मेजर या नेचुरल माइनर की में कॉर्ड का क्रम बनाएँ, उसे दूसरी की में बदलें और लूप में सुनें। कॉर्ड के नाम कॉपी करें या MIDI फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Penyusun Progresi Akor",
+        description:
+          "Susun akor dalam nada dasar mayor atau minor natural, transposisikan progresi, lalu dengarkan berulang kali. Unduh file MIDI atau salin nama akor.",
+      },
+      it: {
+        name: "Editor di progressioni di accordi",
+        description:
+          "Crea progressioni di accordi in qualsiasi tonalità maggiore o minore naturale. Trasponi la progressione, ascoltala in loop ed esportala in MIDI o copia i nomi degli accordi.",
+      },
+      ja: {
+        name: "コード進行エディター",
+        description:
+          "好きなメジャーキーやナチュラルマイナーキーでコード進行を作成。移調やループ再生のほか、MIDIのダウンロードやコード名のコピーができます。",
+      },
+      ko: {
+        name: "코드 진행 편집기",
+        description:
+          "원하는 장음계나 자연단음계로 코드 진행을 만들고 조를 바꾸거나 반복 재생으로 들어보세요. MIDI 파일을 받거나 코드 이름을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyusun Urutan Kord",
+        description:
+          "Susun kord dalam nada major atau minor semula jadi, alih nada urutan kord dan dengar secara berulang. Muat turun fail MIDI atau salin nama kord.",
+      },
+      nl: {
+        name: "Akkoordprogressies maken",
+        description:
+          "Zet akkoorden in elke majeur- of natuurlijke mineurtoonsoort achter elkaar. Transponeer de reeks, speel deze in een lus af en download MIDI of kopieer de akkoordnamen.",
+      },
+      no: {
+        name: "Lag akkordrekker",
+        description:
+          "Sett sammen akkorder i valgfri toneart i dur eller naturlig moll. Transponer akkordrekken, lytt i sløyfe, og last ned en MIDI-fil eller kopier akkordnavnene.",
+      },
+      pl: {
+        name: "Kreator progresji akordów",
+        description:
+          "Układaj akordy w dowolnej tonacji durowej lub molowej naturalnej. Transponuj progresję, odsłuchuj ją w pętli oraz pobierz plik MIDI lub skopiuj nazwy akordów.",
+      },
+      pt: {
+        name: "Editor de progressões de acordes",
+        description:
+          "Crie progressões de acordes em qualquer tonalidade maior ou menor natural. Transponha a sequência, ouça em loop e baixe um arquivo MIDI ou copie os nomes dos acordes.",
+      },
+      ru: {
+        name: "Редактор последовательностей аккордов",
+        description:
+          "Составляйте последовательности аккордов в любой мажорной или натуральной минорной тональности, транспонируйте их, слушайте по кругу и скачивайте MIDI либо копируйте названия аккордов.",
+      },
+      sv: {
+        name: "Skapa ackordföljder",
+        description:
+          "Bygg en ackordföljd i valfri tonart i dur eller naturlig moll. Transponera följden, spela upp den i loop och ladda ner en MIDI-fil eller kopiera ackordnamnen.",
+      },
+      th: {
+        name: "โปรแกรมจัดลำดับคอร์ด",
+        description:
+          "จัดลำดับคอร์ดในคีย์เมเจอร์หรือไมเนอร์ธรรมชาติ ย้ายคีย์และฟังวนซ้ำ แล้วส่งออกไฟล์ MIDI หรือคัดลอกชื่อคอร์ด",
+      },
+      tr: {
+        name: "Akor Dizisi Oluşturucu",
+        description:
+          "Herhangi bir majör veya doğal minör tonda akorları sıralayın, diziyi başka bir tona aktarın ve döngüde dinleyin. Akor adlarını kopyalayın veya MIDI dosyası olarak indirin.",
+      },
+      vi: {
+        name: "Trình tạo vòng hợp âm",
+        description:
+          "Sắp xếp hợp âm theo bất kỳ giọng trưởng hoặc thứ tự nhiên nào, chuyển giọng và nghe lặp lại. Tải tệp MIDI hoặc sao chép tên hợp âm.",
+      },
+      "zh-CN": {
+        name: "和弦进行编辑器",
+        description:
+          "在任意大调或自然小调中编排和弦进行，移调并循环试听，还可以下载 MIDI 文件或复制和弦名称。",
+      },
+      "zh-TW": {
+        name: "和弦進行編輯器",
+        description:
+          "在任意大調或自然小調編排和弦進行，可移調與循環試聽，也可以下載 MIDI 檔或複製和弦名稱。",
+      },
+    },
+    relatedGroups: ["music-practice", "music-notation"],
+    relatedTools: [
+      "guitar-chord-finder",
+      "online-piano",
+      "midi-player",
+      "sheet-music-editor",
+    ],
+  },
+  {
     slug: "chromatic-tuner",
     category: "music",
     icon: "audio-lines",
@@ -103651,6 +103789,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["file-permissions"],
     relatedTools: ["tldr"],
+  },
+  "chord-progression-builder": {
+    slug: "chord-progression-builder",
+    category: "music",
+    icon: "list-music",
+    tags: [
+      "chord progression",
+      "songwriting",
+      "chords",
+      "harmony",
+      "transposition",
+      "midi",
+      "roman numerals",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ تتابعات الكوردات",
+        description:
+          "رتّب الكوردات على أيّ سلّم كبير أو صغير طبيعي. انقل التتابع إلى طبقة أخرى واستمع إليه بتكرار، ثم صدّره كملف MIDI أو انسخ أسماء الكوردات.",
+      },
+      de: {
+        name: "Akkordfolgen-Editor",
+        description:
+          "Stelle Akkordfolgen in jeder Durtonart oder in natürlichem Moll zusammen. Transponiere sie, höre sie in einer Schleife und lade eine MIDI-Datei herunter oder kopiere die Akkordnamen.",
+      },
+      en: {
+        name: "Chord Progression Builder",
+        description:
+          "Arrange chords in any major or natural minor key, transpose the progression, hear it on a loop, and export a MIDI file or copy the chord names.",
+      },
+      es: {
+        name: "Editor de progresiones de acordes",
+        description:
+          "Crea progresiones de acordes en cualquier tonalidad mayor o menor natural. Transpón la progresión, escúchala en bucle y exporta un archivo MIDI o copia los nombres de los acordes.",
+      },
+      fr: {
+        name: "Créateur de progressions d’accords",
+        description:
+          "Enchaînez des accords dans toute tonalité majeure ou mineure naturelle. Transposez la progression, écoutez-la en boucle et exportez un fichier MIDI ou copiez les noms des accords.",
+      },
+      he: {
+        name: "בונה מהלכי אקורדים",
+        description:
+          "סדרו אקורדים בכל סולם מז׳ורי או מינורי טבעי, העבירו את המהלך לסולם אחר, האזינו לו בלולאה וייצאו MIDI או העתיקו את שמות האקורדים.",
+      },
+      hi: {
+        name: "कॉर्ड प्रोग्रेशन बिल्डर",
+        description:
+          "किसी भी मेजर या नेचुरल माइनर की में कॉर्ड का क्रम बनाएँ, उसे दूसरी की में बदलें और लूप में सुनें। कॉर्ड के नाम कॉपी करें या MIDI फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Penyusun Progresi Akor",
+        description:
+          "Susun akor dalam nada dasar mayor atau minor natural, transposisikan progresi, lalu dengarkan berulang kali. Unduh file MIDI atau salin nama akor.",
+      },
+      it: {
+        name: "Editor di progressioni di accordi",
+        description:
+          "Crea progressioni di accordi in qualsiasi tonalità maggiore o minore naturale. Trasponi la progressione, ascoltala in loop ed esportala in MIDI o copia i nomi degli accordi.",
+      },
+      ja: {
+        name: "コード進行エディター",
+        description:
+          "好きなメジャーキーやナチュラルマイナーキーでコード進行を作成。移調やループ再生のほか、MIDIのダウンロードやコード名のコピーができます。",
+      },
+      ko: {
+        name: "코드 진행 편집기",
+        description:
+          "원하는 장음계나 자연단음계로 코드 진행을 만들고 조를 바꾸거나 반복 재생으로 들어보세요. MIDI 파일을 받거나 코드 이름을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyusun Urutan Kord",
+        description:
+          "Susun kord dalam nada major atau minor semula jadi, alih nada urutan kord dan dengar secara berulang. Muat turun fail MIDI atau salin nama kord.",
+      },
+      nl: {
+        name: "Akkoordprogressies maken",
+        description:
+          "Zet akkoorden in elke majeur- of natuurlijke mineurtoonsoort achter elkaar. Transponeer de reeks, speel deze in een lus af en download MIDI of kopieer de akkoordnamen.",
+      },
+      no: {
+        name: "Lag akkordrekker",
+        description:
+          "Sett sammen akkorder i valgfri toneart i dur eller naturlig moll. Transponer akkordrekken, lytt i sløyfe, og last ned en MIDI-fil eller kopier akkordnavnene.",
+      },
+      pl: {
+        name: "Kreator progresji akordów",
+        description:
+          "Układaj akordy w dowolnej tonacji durowej lub molowej naturalnej. Transponuj progresję, odsłuchuj ją w pętli oraz pobierz plik MIDI lub skopiuj nazwy akordów.",
+      },
+      pt: {
+        name: "Editor de progressões de acordes",
+        description:
+          "Crie progressões de acordes em qualquer tonalidade maior ou menor natural. Transponha a sequência, ouça em loop e baixe um arquivo MIDI ou copie os nomes dos acordes.",
+      },
+      ru: {
+        name: "Редактор последовательностей аккордов",
+        description:
+          "Составляйте последовательности аккордов в любой мажорной или натуральной минорной тональности, транспонируйте их, слушайте по кругу и скачивайте MIDI либо копируйте названия аккордов.",
+      },
+      sv: {
+        name: "Skapa ackordföljder",
+        description:
+          "Bygg en ackordföljd i valfri tonart i dur eller naturlig moll. Transponera följden, spela upp den i loop och ladda ner en MIDI-fil eller kopiera ackordnamnen.",
+      },
+      th: {
+        name: "โปรแกรมจัดลำดับคอร์ด",
+        description:
+          "จัดลำดับคอร์ดในคีย์เมเจอร์หรือไมเนอร์ธรรมชาติ ย้ายคีย์และฟังวนซ้ำ แล้วส่งออกไฟล์ MIDI หรือคัดลอกชื่อคอร์ด",
+      },
+      tr: {
+        name: "Akor Dizisi Oluşturucu",
+        description:
+          "Herhangi bir majör veya doğal minör tonda akorları sıralayın, diziyi başka bir tona aktarın ve döngüde dinleyin. Akor adlarını kopyalayın veya MIDI dosyası olarak indirin.",
+      },
+      vi: {
+        name: "Trình tạo vòng hợp âm",
+        description:
+          "Sắp xếp hợp âm theo bất kỳ giọng trưởng hoặc thứ tự nhiên nào, chuyển giọng và nghe lặp lại. Tải tệp MIDI hoặc sao chép tên hợp âm.",
+      },
+      "zh-CN": {
+        name: "和弦进行编辑器",
+        description:
+          "在任意大调或自然小调中编排和弦进行，移调并循环试听，还可以下载 MIDI 文件或复制和弦名称。",
+      },
+      "zh-TW": {
+        name: "和弦進行編輯器",
+        description:
+          "在任意大調或自然小調編排和弦進行，可移調與循環試聽，也可以下載 MIDI 檔或複製和弦名稱。",
+      },
+    },
+    relatedGroups: ["music-practice", "music-notation"],
+    relatedTools: [
+      "guitar-chord-finder",
+      "online-piano",
+      "midi-player",
+      "sheet-music-editor",
+    ],
   },
   "chromatic-tuner": {
     slug: "chromatic-tuner",

@@ -559,6 +559,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "בונה מהלכי אקורדים",
+    slug: "chord-progression-builder",
+  },
+  {
+    category: "music",
     name: "טיונר כרומטי מקוון",
     slug: "chromatic-tuner",
   },

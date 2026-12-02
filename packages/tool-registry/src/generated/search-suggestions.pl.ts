@@ -559,6 +559,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Kreator progresji akordów",
+    slug: "chord-progression-builder",
+  },
+  {
+    category: "music",
     name: "Tuner chromatyczny online",
     slug: "chromatic-tuner",
   },

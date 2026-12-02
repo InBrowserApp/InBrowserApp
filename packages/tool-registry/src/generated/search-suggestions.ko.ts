@@ -559,6 +559,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "코드 진행 편집기",
+    slug: "chord-progression-builder",
+  },
+  {
+    category: "music",
     name: "온라인 크로매틱 튜너",
     slug: "chromatic-tuner",
   },
