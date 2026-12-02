@@ -1,0 +1,21 @@
+{
+  "chooseFile": "동영상 선택",
+  "changeFile": "동영상 바꾸기",
+  "dropHint": "또는 동영상을 여기에 놓으세요",
+  "privacy": "동영상은 이 기기에서 처리됩니다.",
+  "target": "목표 파일 크기",
+  "megabytes": "MB",
+  "targetHint": "내보낸 MP4는 이 크기를 넘지 않습니다.",
+  "original": "원본 크기",
+  "output": "내보낸 파일 크기",
+  "compress": "동영상 압축",
+  "processing": "동영상 압축 중…",
+  "cancel": "취소",
+  "ready": "MP4가 준비되었습니다",
+  "unchanged": "이 MP4는 이미 목표 크기 이하입니다.",
+  "preview": "내보낸 동영상 미리보기",
+  "download": "MP4 다운로드",
+  "invalidTarget": "0보다 큰 파일 크기를 입력하세요.",
+  "tooSmall": "동영상을 이 크기까지 줄일 수 없습니다. 목표 크기를 높이거나 동영상을 먼저 자르세요.",
+  "failed": "이 동영상을 압축할 수 없습니다. 다른 MP4, MOV, WebM, MKV 또는 AVI 파일을 사용해 보세요."
+}

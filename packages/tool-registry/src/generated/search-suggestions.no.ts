@@ -3134,6 +3134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Komprimer video",
+    slug: "video-compressor",
+  },
+  {
+    category: "video",
     name: "Stillbilder fra video",
     slug: "video-frame-extractor",
   },

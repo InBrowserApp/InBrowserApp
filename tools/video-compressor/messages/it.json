@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Scegli un video",
+  "changeFile": "Cambia video",
+  "dropHint": "oppure trascina qui un video",
+  "privacy": "Il video rimane su questo dispositivo.",
+  "target": "Peso massimo del file",
+  "megabytes": "MB",
+  "targetHint": "Il file MP4 esportato rientrerà in questo limite.",
+  "original": "Peso originale",
+  "output": "Peso finale",
+  "compress": "Comprimi video",
+  "processing": "Compressione in corso…",
+  "cancel": "Annulla",
+  "ready": "MP4 pronto",
+  "unchanged": "Questo MP4 rientra già nel limite di peso.",
+  "preview": "Anteprima del video esportato",
+  "download": "Scarica MP4",
+  "invalidTarget": "Inserisci un limite di peso maggiore di zero.",
+  "tooSmall": "Il video non rientra nel limite indicato. Aumenta il limite o accorcia il video prima di riprovare.",
+  "failed": "Impossibile comprimere il video. Prova con un altro file MP4, MOV, WebM, MKV o AVI."
+}

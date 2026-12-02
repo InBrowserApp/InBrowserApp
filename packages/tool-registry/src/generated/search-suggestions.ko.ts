@@ -3134,6 +3134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "동영상 압축",
+    slug: "video-compressor",
+  },
+  {
+    category: "video",
     name: "동영상 프레임 추출기",
     slug: "video-frame-extractor",
   },

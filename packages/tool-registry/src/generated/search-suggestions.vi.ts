@@ -3134,6 +3134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Nén video",
+    slug: "video-compressor",
+  },
+  {
+    category: "video",
     name: "Trình trích xuất khung hình từ video",
     slug: "video-frame-extractor",
   },

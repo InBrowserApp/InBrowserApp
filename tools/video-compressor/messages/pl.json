@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Wybierz film",
+  "changeFile": "Zmień film",
+  "dropHint": "lub przeciągnij tutaj plik wideo",
+  "privacy": "Film pozostaje na Twoim urządzeniu.",
+  "target": "Docelowy rozmiar pliku",
+  "megabytes": "MB",
+  "targetHint": "Gotowy plik MP4 zmieści się w tym limicie.",
+  "original": "Rozmiar oryginału",
+  "output": "Rozmiar po eksporcie",
+  "compress": "Kompresuj wideo",
+  "processing": "Kompresowanie wideo…",
+  "cancel": "Anuluj",
+  "ready": "Plik MP4 jest gotowy",
+  "unchanged": "Ten plik MP4 już mieści się w podanym limicie.",
+  "preview": "Podgląd gotowego filmu",
+  "download": "Pobierz MP4",
+  "invalidTarget": "Wpisz rozmiar pliku większy od zera.",
+  "tooSmall": "Nie udało się skompresować filmu do podanego rozmiaru. Zwiększ limit lub najpierw przytnij film.",
+  "failed": "Nie udało się skompresować filmu. Spróbuj z innym plikiem MP4, MOV, WebM, MKV lub AVI."
+}
