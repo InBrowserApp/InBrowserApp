@@ -3528,6 +3528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vlsm-calculator",
   },
   {
+    category: "misc",
+    name: "مخطّط الدوران في الكرة الطائرة",
+    slug: "volleyball-rotation-diagram",
+  },
+  {
     category: "document",
     name: "عارض WARC",
     slug: "warc-viewer",

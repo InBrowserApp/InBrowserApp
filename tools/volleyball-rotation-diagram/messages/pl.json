@@ -1,0 +1,16 @@
+{
+  "lineup": "Ustawienie początkowe",
+  "lineupHint": "Wpisz nazwiska lub numery zawodników według kolejności ich pozycji początkowych.",
+  "position": "Pozycja {position}",
+  "rotation": "Rotacja {rotation}",
+  "rotations": "Wybierz rotację",
+  "next": "Następna rotacja",
+  "net": "Siatka",
+  "front": "Linia ataku",
+  "back": "Linia obrony",
+  "server": "Zagrywający",
+  "clear": "Wyczyść nazwiska",
+  "currentPng": "Pobierz bieżący schemat PNG",
+  "allPng": "Pobierz wszystkie sześć w PNG",
+  "exportError": "Nie udało się utworzyć obrazu. Spróbuj pobrać go ponownie."
+}

@@ -712,6 +712,7 @@
     "@tool/video-waveform-vectorscope": "workspace:*",
     "@tool/vin-validator": "workspace:*",
     "@tool/vlsm-calculator": "workspace:*",
+    "@tool/volleyball-rotation-diagram": "workspace:*",
     "@tool/warc-viewer": "workspace:*",
     "@tool/webarchive-to-html-converter": "workspace:*",
     "@tool/webcam-test": "workspace:*",

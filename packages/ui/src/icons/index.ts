@@ -176,6 +176,7 @@ export {
   Trash2,
   TriangleAlert,
   Video,
+  Volleyball,
   Volume2,
   VolumeX,
   Wrench,

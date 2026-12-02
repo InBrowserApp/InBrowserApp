@@ -1,0 +1,16 @@
+{
+  "lineup": "先發陣容",
+  "lineupHint": "依照起始號位輸入球員姓名或背號。",
+  "position": "{position} 號位",
+  "rotation": "第 {rotation} 輪",
+  "rotations": "選擇輪次",
+  "next": "下一輪",
+  "net": "球網",
+  "front": "前排",
+  "back": "後排",
+  "server": "發球員",
+  "clear": "清空名單",
+  "currentPng": "下載目前站位圖（PNG）",
+  "allPng": "下載六輪總圖（PNG）",
+  "exportError": "無法產生圖片。請再試一次下載。"
+}

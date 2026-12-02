@@ -3528,6 +3528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vlsm-calculator",
   },
   {
+    category: "misc",
+    name: "Diagram Rotasi Bola Voli",
+    slug: "volleyball-rotation-diagram",
+  },
+  {
     category: "document",
     name: "Penampil WARC",
     slug: "warc-viewer",

@@ -92369,6 +92369,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["cidr-parser", "ip-range-to-cidr-converter"],
   },
   {
+    slug: "volleyball-rotation-diagram",
+    category: "misc",
+    icon: "volleyball",
+    tags: [
+      "volleyball rotation diagram",
+      "volleyball rotation chart",
+      "volleyball positions",
+      "starting lineup",
+      "serve order",
+      "six player indoor volleyball",
+      "rotation sheet",
+    ],
+    locales: {
+      ar: {
+        name: "مخطّط الدوران في الكرة الطائرة",
+        description:
+          "أدخل تشكيلة من ستة لاعبين للكرة الطائرة داخل الصالات، وتتبّع حالات الدوران الست مع عقارب الساعة. تعرّف على المُرسِل والصفّين الأمامي والخلفي في كل خطوة، ونزّل مخطّطًا واحدًا أو ورقة تضمّ المخطّطات الستة بصيغة PNG.",
+      },
+      de: {
+        name: "Volleyball-Rotationsplan",
+        description:
+          "Gib eine Hallenvolleyball-Aufstellung mit sechs Spielern ein und verfolge alle sechs Rotationen im Uhrzeigersinn. Sieh, wer aufschlägt und wer vorne oder hinten steht. Lade ein einzelnes Diagramm oder alle sechs als PNG herunter.",
+      },
+      en: {
+        name: "Volleyball Rotation Diagram",
+        description:
+          "Enter a six-player indoor volleyball lineup and see all six clockwise rotations. Find the server and front or back row at each step, then download a diagram or a PNG sheet.",
+      },
+      es: {
+        name: "Diagrama de rotación de voleibol",
+        description:
+          "Introduce una alineación de seis jugadores de voleibol de pista y consulta las seis rotaciones en sentido horario. Identifica al sacador, los delanteros y los zagueros en cada paso y descarga un diagrama o una lámina en PNG.",
+      },
+      fr: {
+        name: "Schéma des rotations au volley-ball",
+        description:
+          "Saisissez la composition de votre équipe de volley-ball en salle et suivez les six rotations dans le sens des aiguilles d’une montre. Repérez qui sert et qui joue à l’avant ou à l’arrière, puis téléchargez un schéma ou une planche PNG.",
+      },
+      he: {
+        name: "תרשים רוטציה בכדורעף",
+        description:
+          "הזינו מערך של שישה שחקנים לכדורעף באולמות ועברו על כל שש הרוטציות בכיוון השעון. ראו מי מבצע את מכת הפתיחה ומי בקו הקדמי או האחורי בכל שלב, והורידו תרשים או דף PNG.",
+      },
+      hi: {
+        name: "वॉलीबॉल रोटेशन चार्ट",
+        description:
+          "इनडोर वॉलीबॉल की छह खिलाड़ियों वाली लाइनअप डालें और घड़ी की दिशा में सभी छह रोटेशन देखें। हर रोटेशन में सर्व करने वाले खिलाड़ी और आगे-पीछे की पंक्तियाँ पहचानें। एक चार्ट या सभी छह का PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Diagram Rotasi Bola Voli",
+        description:
+          "Masukkan susunan enam pemain voli indoor dan lihat keenam rotasi searah jarum jam. Temukan pelaku servis serta baris depan dan belakang di setiap rotasi, lalu unduh satu diagram atau satu lembar PNG.",
+      },
+      it: {
+        name: "Schema delle rotazioni di pallavolo",
+        description:
+          "Inserisci una formazione di sei giocatori di pallavolo indoor e segui tutte le rotazioni in senso orario. Individua chi serve e chi è in prima o seconda linea, poi scarica uno schema o la scheda completa in PNG.",
+      },
+      ja: {
+        name: "バレーボールローテーション表",
+        description:
+          "6 人制バレーボールの先発ラインアップを入力し、時計回りの全 6 ローテーションを確認できます。各ローテーションのサーバー、前衛、後衛を確認し、配置図を 1 枚または一覧表の PNG として保存できます。",
+      },
+      ko: {
+        name: "배구 로테이션 표",
+        description:
+          "6인제 실내 배구의 선발 라인업을 입력하고 시계 방향 로테이션 여섯 단계를 확인하세요. 각 단계의 서브 선수와 전위·후위 선수를 보고 한 장 또는 전체 표를 PNG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Rajah Putaran Bola Tampar",
+        description:
+          "Masukkan susunan enam pemain bola tampar dalam dewan dan lihat keenam-enam putaran mengikut arah jam. Kenal pasti pemain servis serta barisan hadapan dan belakang, kemudian muat turun rajah atau helaian PNG.",
+      },
+      nl: {
+        name: "Rotatieschema voor volleybal",
+        description:
+          "Voer een zaalvolleybalopstelling met zes spelers in en bekijk alle zes rotaties met de klok mee. Zie wie serveert en wie voor- of achterspeler is. Download één diagram of een PNG met alle zes.",
+      },
+      no: {
+        name: "Rotasjonsskjema for volleyball",
+        description:
+          "Skriv inn en oppstilling med seks spillere for innendørs volleyball og se alle seks rotasjoner med klokka. Finn serveren og spillerne foran og bak i hver rotasjon. Last ned ett diagram eller et ark som PNG.",
+      },
+      pl: {
+        name: "Schemat rotacji w siatkówce",
+        description:
+          "Wprowadź sześcioosobowe ustawienie do siatkówki halowej i prześledź wszystkie sześć ustawień zgodnie z ruchem wskazówek zegara. Sprawdź, kto zagrywa i kto jest w linii ataku lub obrony. Pobierz schemat albo arkusz PNG.",
+      },
+      pt: {
+        name: "Diagrama de rodízio de vôlei",
+        description:
+          "Monte uma formação de seis jogadores de vôlei de quadra e acompanhe as seis rotações no sentido horário. Veja quem saca e quem fica na linha de frente ou de trás e baixe um diagrama ou uma folha em PNG.",
+      },
+      ru: {
+        name: "Схема переходов в волейболе",
+        description:
+          "Введите состав из шести игроков для классического волейбола и просмотрите все шесть расстановок при переходах по часовой стрелке. Проверьте, кто подаёт и кто стоит на передней и задней линии. Скачайте одну схему или лист со всеми шестью в формате PNG.",
+      },
+      sv: {
+        name: "Rotationsdiagram för volleyboll",
+        description:
+          "Ange en laguppställning med sex spelare för inomhusvolleyboll. Följ alla sex rotationer medsols och se vem som servar och vilka som står fram eller bak. Ladda ned ett diagram eller ett blad i PNG-format.",
+      },
+      th: {
+        name: "แผนผังการหมุนตำแหน่งวอลเลย์บอล",
+        description:
+          "ใส่รายชื่อผู้เล่นวอลเลย์บอลในร่ม 6 คนเพื่อดูการหมุนตามเข็มนาฬิกาครบทั้ง 6 รอบ ดูว่าใครเสิร์ฟ ใครอยู่แถวหน้าหรือแถวหลัง แล้วดาวน์โหลดภาพ PNG แผนผังรอบเดียวหรือรวมทั้ง 6 รอบ",
+      },
+      tr: {
+        name: "Voleybol Rotasyon Şeması",
+        description:
+          "Salon voleybolu için altı kişilik bir diziliş girin ve saat yönündeki altı rotasyonu görün. Her adımda servis atanı, ön ve arka hattı bulun. Tek bir şemayı veya tüm dizilişleri bir PNG sayfası olarak indirin.",
+      },
+      vi: {
+        name: "Sơ đồ xoay vòng bóng chuyền",
+        description:
+          "Nhập đội hình xuất phát bóng chuyền trong nhà 6 người và xem sáu lượt xoay theo chiều kim đồng hồ. Xem người phát bóng và các vị trí hàng trước, hàng sau rồi tải một sơ đồ hoặc cả bảng PNG.",
+      },
+      "zh-CN": {
+        name: "排球轮转站位图",
+        description:
+          "输入室内六人制排球的首发阵容，查看顺时针轮转的六轮站位，找出每轮的发球队员和前后排球员，并下载单轮或六轮 PNG 站位图。",
+      },
+      "zh-TW": {
+        name: "排球輪轉站位圖",
+        description:
+          "輸入室內六人制排球的先發陣容，查看順時針輪轉的六輪站位，找出每輪的發球員和前後排球員，並下載單輪或六輪 PNG 站位圖。",
+      },
+    },
+    relatedGroups: ["sports-diagrams"],
+  },
+  {
     slug: "warc-viewer",
     category: "document",
     icon: "globe",
@@ -188030,6 +188162,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["ip-subnetting"],
     relatedTools: ["cidr-parser", "ip-range-to-cidr-converter"],
+  },
+  "volleyball-rotation-diagram": {
+    slug: "volleyball-rotation-diagram",
+    category: "misc",
+    icon: "volleyball",
+    tags: [
+      "volleyball rotation diagram",
+      "volleyball rotation chart",
+      "volleyball positions",
+      "starting lineup",
+      "serve order",
+      "six player indoor volleyball",
+      "rotation sheet",
+    ],
+    locales: {
+      ar: {
+        name: "مخطّط الدوران في الكرة الطائرة",
+        description:
+          "أدخل تشكيلة من ستة لاعبين للكرة الطائرة داخل الصالات، وتتبّع حالات الدوران الست مع عقارب الساعة. تعرّف على المُرسِل والصفّين الأمامي والخلفي في كل خطوة، ونزّل مخطّطًا واحدًا أو ورقة تضمّ المخطّطات الستة بصيغة PNG.",
+      },
+      de: {
+        name: "Volleyball-Rotationsplan",
+        description:
+          "Gib eine Hallenvolleyball-Aufstellung mit sechs Spielern ein und verfolge alle sechs Rotationen im Uhrzeigersinn. Sieh, wer aufschlägt und wer vorne oder hinten steht. Lade ein einzelnes Diagramm oder alle sechs als PNG herunter.",
+      },
+      en: {
+        name: "Volleyball Rotation Diagram",
+        description:
+          "Enter a six-player indoor volleyball lineup and see all six clockwise rotations. Find the server and front or back row at each step, then download a diagram or a PNG sheet.",
+      },
+      es: {
+        name: "Diagrama de rotación de voleibol",
+        description:
+          "Introduce una alineación de seis jugadores de voleibol de pista y consulta las seis rotaciones en sentido horario. Identifica al sacador, los delanteros y los zagueros en cada paso y descarga un diagrama o una lámina en PNG.",
+      },
+      fr: {
+        name: "Schéma des rotations au volley-ball",
+        description:
+          "Saisissez la composition de votre équipe de volley-ball en salle et suivez les six rotations dans le sens des aiguilles d’une montre. Repérez qui sert et qui joue à l’avant ou à l’arrière, puis téléchargez un schéma ou une planche PNG.",
+      },
+      he: {
+        name: "תרשים רוטציה בכדורעף",
+        description:
+          "הזינו מערך של שישה שחקנים לכדורעף באולמות ועברו על כל שש הרוטציות בכיוון השעון. ראו מי מבצע את מכת הפתיחה ומי בקו הקדמי או האחורי בכל שלב, והורידו תרשים או דף PNG.",
+      },
+      hi: {
+        name: "वॉलीबॉल रोटेशन चार्ट",
+        description:
+          "इनडोर वॉलीबॉल की छह खिलाड़ियों वाली लाइनअप डालें और घड़ी की दिशा में सभी छह रोटेशन देखें। हर रोटेशन में सर्व करने वाले खिलाड़ी और आगे-पीछे की पंक्तियाँ पहचानें। एक चार्ट या सभी छह का PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Diagram Rotasi Bola Voli",
+        description:
+          "Masukkan susunan enam pemain voli indoor dan lihat keenam rotasi searah jarum jam. Temukan pelaku servis serta baris depan dan belakang di setiap rotasi, lalu unduh satu diagram atau satu lembar PNG.",
+      },
+      it: {
+        name: "Schema delle rotazioni di pallavolo",
+        description:
+          "Inserisci una formazione di sei giocatori di pallavolo indoor e segui tutte le rotazioni in senso orario. Individua chi serve e chi è in prima o seconda linea, poi scarica uno schema o la scheda completa in PNG.",
+      },
+      ja: {
+        name: "バレーボールローテーション表",
+        description:
+          "6 人制バレーボールの先発ラインアップを入力し、時計回りの全 6 ローテーションを確認できます。各ローテーションのサーバー、前衛、後衛を確認し、配置図を 1 枚または一覧表の PNG として保存できます。",
+      },
+      ko: {
+        name: "배구 로테이션 표",
+        description:
+          "6인제 실내 배구의 선발 라인업을 입력하고 시계 방향 로테이션 여섯 단계를 확인하세요. 각 단계의 서브 선수와 전위·후위 선수를 보고 한 장 또는 전체 표를 PNG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Rajah Putaran Bola Tampar",
+        description:
+          "Masukkan susunan enam pemain bola tampar dalam dewan dan lihat keenam-enam putaran mengikut arah jam. Kenal pasti pemain servis serta barisan hadapan dan belakang, kemudian muat turun rajah atau helaian PNG.",
+      },
+      nl: {
+        name: "Rotatieschema voor volleybal",
+        description:
+          "Voer een zaalvolleybalopstelling met zes spelers in en bekijk alle zes rotaties met de klok mee. Zie wie serveert en wie voor- of achterspeler is. Download één diagram of een PNG met alle zes.",
+      },
+      no: {
+        name: "Rotasjonsskjema for volleyball",
+        description:
+          "Skriv inn en oppstilling med seks spillere for innendørs volleyball og se alle seks rotasjoner med klokka. Finn serveren og spillerne foran og bak i hver rotasjon. Last ned ett diagram eller et ark som PNG.",
+      },
+      pl: {
+        name: "Schemat rotacji w siatkówce",
+        description:
+          "Wprowadź sześcioosobowe ustawienie do siatkówki halowej i prześledź wszystkie sześć ustawień zgodnie z ruchem wskazówek zegara. Sprawdź, kto zagrywa i kto jest w linii ataku lub obrony. Pobierz schemat albo arkusz PNG.",
+      },
+      pt: {
+        name: "Diagrama de rodízio de vôlei",
+        description:
+          "Monte uma formação de seis jogadores de vôlei de quadra e acompanhe as seis rotações no sentido horário. Veja quem saca e quem fica na linha de frente ou de trás e baixe um diagrama ou uma folha em PNG.",
+      },
+      ru: {
+        name: "Схема переходов в волейболе",
+        description:
+          "Введите состав из шести игроков для классического волейбола и просмотрите все шесть расстановок при переходах по часовой стрелке. Проверьте, кто подаёт и кто стоит на передней и задней линии. Скачайте одну схему или лист со всеми шестью в формате PNG.",
+      },
+      sv: {
+        name: "Rotationsdiagram för volleyboll",
+        description:
+          "Ange en laguppställning med sex spelare för inomhusvolleyboll. Följ alla sex rotationer medsols och se vem som servar och vilka som står fram eller bak. Ladda ned ett diagram eller ett blad i PNG-format.",
+      },
+      th: {
+        name: "แผนผังการหมุนตำแหน่งวอลเลย์บอล",
+        description:
+          "ใส่รายชื่อผู้เล่นวอลเลย์บอลในร่ม 6 คนเพื่อดูการหมุนตามเข็มนาฬิกาครบทั้ง 6 รอบ ดูว่าใครเสิร์ฟ ใครอยู่แถวหน้าหรือแถวหลัง แล้วดาวน์โหลดภาพ PNG แผนผังรอบเดียวหรือรวมทั้ง 6 รอบ",
+      },
+      tr: {
+        name: "Voleybol Rotasyon Şeması",
+        description:
+          "Salon voleybolu için altı kişilik bir diziliş girin ve saat yönündeki altı rotasyonu görün. Her adımda servis atanı, ön ve arka hattı bulun. Tek bir şemayı veya tüm dizilişleri bir PNG sayfası olarak indirin.",
+      },
+      vi: {
+        name: "Sơ đồ xoay vòng bóng chuyền",
+        description:
+          "Nhập đội hình xuất phát bóng chuyền trong nhà 6 người và xem sáu lượt xoay theo chiều kim đồng hồ. Xem người phát bóng và các vị trí hàng trước, hàng sau rồi tải một sơ đồ hoặc cả bảng PNG.",
+      },
+      "zh-CN": {
+        name: "排球轮转站位图",
+        description:
+          "输入室内六人制排球的首发阵容，查看顺时针轮转的六轮站位，找出每轮的发球队员和前后排球员，并下载单轮或六轮 PNG 站位图。",
+      },
+      "zh-TW": {
+        name: "排球輪轉站位圖",
+        description:
+          "輸入室內六人制排球的先發陣容，查看順時針輪轉的六輪站位，找出每輪的發球員和前後排球員，並下載單輪或六輪 PNG 站位圖。",
+      },
+    },
+    relatedGroups: ["sports-diagrams"],
   },
   "warc-viewer": {
     slug: "warc-viewer",

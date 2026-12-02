@@ -1,0 +1,16 @@
+{
+  "lineup": "首发阵容",
+  "lineupHint": "按起始号位填写球员姓名或球衣号码。",
+  "position": "{position} 号位",
+  "rotation": "第 {rotation} 轮",
+  "rotations": "选择轮次",
+  "next": "下一轮",
+  "net": "球网",
+  "front": "前排",
+  "back": "后排",
+  "server": "发球队员",
+  "clear": "清空名单",
+  "currentPng": "下载当前站位图（PNG）",
+  "allPng": "下载六轮总图（PNG）",
+  "exportError": "无法生成图片。请重试下载。"
+}

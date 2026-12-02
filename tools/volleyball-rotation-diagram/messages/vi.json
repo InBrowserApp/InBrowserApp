@@ -1,0 +1,16 @@
+{
+  "lineup": "Đội hình xuất phát",
+  "lineupHint": "Nhập tên hoặc số áo theo thứ tự vị trí xuất phát.",
+  "position": "Vị trí {position}",
+  "rotation": "Lượt xoay {rotation}",
+  "rotations": "Chọn lượt xoay",
+  "next": "Lượt xoay tiếp theo",
+  "net": "Lưới",
+  "front": "Hàng trước",
+  "back": "Hàng sau",
+  "server": "Người phát bóng",
+  "clear": "Xóa danh sách",
+  "currentPng": "Tải sơ đồ hiện tại (PNG)",
+  "allPng": "Tải bảng sáu lượt xoay (PNG)",
+  "exportError": "Không tạo được ảnh. Hãy thử tải lại."
+}
