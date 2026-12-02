@@ -1,0 +1,21 @@
+{
+  "play": "播放",
+  "stop": "停止",
+  "tempo": "速度（BPM）",
+  "tuning": "調弦",
+  "standard": "標準調弦",
+  "dropD": "Drop D",
+  "undo": "復原",
+  "newTab": "新增六線譜",
+  "addBar": "新增小節",
+  "removeBar": "刪除最後一小節",
+  "copy": "複製六線譜",
+  "copied": "已複製六線譜",
+  "copyError": "無法複製六線譜，可以改為下載文字檔。",
+  "download": "下載 .txt",
+  "bar": "第 {bar} 小節",
+  "cell": "第 {bar} 小節，第 {step} 格，第 {string} 弦",
+  "editHint": "點選譜上的格子，輸入 0 到 24 的琴格編號。用方向鍵移動，按 Delete 刪除音符。",
+  "rhythm": "4/4 拍 · 八分音符格線",
+  "audioError": "無法播放聲音，請按「播放」再試一次。"
+}

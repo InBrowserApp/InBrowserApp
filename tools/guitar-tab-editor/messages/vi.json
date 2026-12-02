@@ -1,0 +1,21 @@
+{
+  "play": "Nghe thử",
+  "stop": "Dừng",
+  "tempo": "Nhịp độ (BPM)",
+  "tuning": "Cách lên dây",
+  "standard": "Chuẩn",
+  "dropD": "Drop D",
+  "undo": "Hoàn tác",
+  "newTab": "Tạo tab mới",
+  "addBar": "Thêm ô nhịp",
+  "removeBar": "Xóa ô nhịp cuối",
+  "copy": "Sao chép tab",
+  "copied": "Đã sao chép tab",
+  "copyError": "Không sao chép được tab. Bạn có thể tải tệp văn bản xuống.",
+  "download": "Tải tệp .txt",
+  "bar": "Ô nhịp {bar}",
+  "cell": "Ô nhịp {bar}, vị trí {step}, dây {string}",
+  "editHint": "Chọn một ô rồi nhập số ngăn phím từ 0 đến 24. Dùng phím mũi tên để di chuyển hoặc phím Delete để xóa nốt.",
+  "rhythm": "4/4 · Nửa phách mỗi cột",
+  "audioError": "Không phát được âm thanh. Hãy bấm Nghe thử lần nữa."
+}

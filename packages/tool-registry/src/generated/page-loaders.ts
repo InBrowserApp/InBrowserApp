@@ -307,6 +307,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gross-margin-markup-calculator": () =>
     import("@tool/gross-margin-markup-calculator/page"),
   "guitar-chord-finder": () => import("@tool/guitar-chord-finder/page"),
+  "guitar-tab-editor": () => import("@tool/guitar-tab-editor/page"),
   "har-analyzer": () => import("@tool/har-analyzer/page"),
   "har-sanitizer": () => import("@tool/har-sanitizer/page"),
   "hex-editor": () => import("@tool/hex-editor/page"),

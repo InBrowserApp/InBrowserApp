@@ -1,0 +1,21 @@
+{
+  "play": "Écouter",
+  "stop": "Arrêter",
+  "tempo": "Tempo (BPM)",
+  "tuning": "Accordage",
+  "standard": "Standard",
+  "dropD": "Drop D",
+  "undo": "Annuler",
+  "newTab": "Nouvelle tablature",
+  "addBar": "Ajouter une mesure",
+  "removeBar": "Supprimer la dernière mesure",
+  "copy": "Copier la tablature",
+  "copied": "Tablature copiée",
+  "copyError": "Impossible de copier la tablature. Téléchargez le fichier texte.",
+  "download": "Télécharger en .txt",
+  "bar": "Mesure {bar}",
+  "cell": "Mesure {bar}, position {step}, corde {string}",
+  "editHint": "Sélectionnez une cellule et saisissez un numéro de case de 0 à 24. Utilisez les flèches pour vous déplacer et la touche Suppr pour effacer une note.",
+  "rhythm": "4/4 · Grille à la croche",
+  "audioError": "Impossible de lancer l’audio. Appuyez sur Écouter pour réessayer."
+}

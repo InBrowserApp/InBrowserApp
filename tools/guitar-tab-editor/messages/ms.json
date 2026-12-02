@@ -1,0 +1,21 @@
+{
+  "play": "Mainkan",
+  "stop": "Henti",
+  "tempo": "Tempo (BPM)",
+  "tuning": "Talaan",
+  "standard": "Standard",
+  "dropD": "Drop D",
+  "undo": "Buat asal",
+  "newTab": "Cipta tab baharu",
+  "addBar": "Tambah bar",
+  "removeBar": "Padam bar akhir",
+  "copy": "Salin tab",
+  "copied": "Tab disalin",
+  "copyError": "Tab tidak dapat disalin. Muat turun fail teks sebagai ganti.",
+  "download": "Muat turun .txt",
+  "bar": "Bar {bar}",
+  "cell": "Bar {bar}, kedudukan {step}, tali {string}",
+  "editHint": "Ketik petak dan masukkan nombor fret dari 0 hingga 24. Gunakan kekunci anak panah untuk bergerak atau Delete untuk memadam not.",
+  "rhythm": "4/4 · Setengah rentak setiap lajur",
+  "audioError": "Bunyi tidak dapat dimainkan. Tekan Mainkan untuk mencuba lagi."
+}
