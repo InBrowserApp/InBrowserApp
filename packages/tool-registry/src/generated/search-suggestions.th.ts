@@ -2744,6 +2744,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "โปรแกรมแปลง STEP เป็น OBJ",
+    slug: "step-to-obj-converter",
+  },
+  {
+    category: "3d-cad",
     name: "โปรแกรมแปลง STEP เป็น STL",
     slug: "step-to-stl-converter",
   },

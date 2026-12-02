@@ -1,0 +1,4 @@
+{
+  "failed": "Kunne ikke konvertere filen. Åpne en STEP- eller STP-modell med 3D-flater.",
+  "unitHint": "Velg millimeter når du importerer OBJ-filen. Koordinatene er oppgitt i millimeter. OBJ-filer lagrer ingen måleenhet."
+}

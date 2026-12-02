@@ -1,0 +1,4 @@
+{
+  "failed": "Không chuyển đổi được tệp này. Hãy mở mô hình STEP hoặc STP có bề mặt 3D.",
+  "unitHint": "Khi nhập tệp OBJ, hãy chọn milimét. Tọa độ được tính theo milimét và tệp OBJ không lưu thông tin đơn vị."
+}

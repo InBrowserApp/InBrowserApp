@@ -1,0 +1,4 @@
+{
+  "name": "STEP to OBJ Converter",
+  "description": "Convert STEP or STP CAD parts and assemblies to Wavefront OBJ in your browser. Export a triangle mesh with part names and placement for 3D modeling tools."
+}

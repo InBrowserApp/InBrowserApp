@@ -1,0 +1,4 @@
+{
+  "name": "STEP till OBJ-konverterare",
+  "description": "Konvertera CAD-delar och sammanställningar från STEP eller STP till Wavefront OBJ i webbläsaren. Exportera ett triangelnät med delarnas namn och placering till 3D-modelleringsprogram."
+}

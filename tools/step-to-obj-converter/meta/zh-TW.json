@@ -1,0 +1,4 @@
+{
+  "name": "STEP 轉 OBJ 轉換器",
+  "description": "在瀏覽器中將 STEP 或 STP CAD 零件及組合件轉換為 Wavefront OBJ。匯出保留零件名稱與位置的三角形網格，供 3D 建模工具使用。"
+}

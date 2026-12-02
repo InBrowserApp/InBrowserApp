@@ -1,0 +1,4 @@
+{
+  "name": "STEP → OBJ 変換",
+  "description": "STEP または STP の CAD 部品やアセンブリをブラウザーで Wavefront OBJ に変換します。部品名と配置を保持した三角形メッシュを出力し、3D モデリングツールで使用できます。"
+}

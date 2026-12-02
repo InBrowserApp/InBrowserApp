@@ -1,0 +1,4 @@
+{
+  "failed": "Fail ini tidak dapat ditukar. Buka model STEP atau STP yang mempunyai permukaan 3D.",
+  "unitHint": "Pilih milimeter semasa mengimport OBJ. Koordinatnya menggunakan milimeter dan fail OBJ tidak menyimpan maklumat unit."
+}

@@ -2744,6 +2744,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "STEP naar OBJ-converter",
+    slug: "step-to-obj-converter",
+  },
+  {
+    category: "3d-cad",
     name: "STEP naar STL-converter",
     slug: "step-to-stl-converter",
   },

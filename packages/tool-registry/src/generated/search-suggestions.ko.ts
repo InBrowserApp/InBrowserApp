@@ -2744,6 +2744,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "STEP → OBJ 변환기",
+    slug: "step-to-obj-converter",
+  },
+  {
+    category: "3d-cad",
     name: "STEP → STL 변환기",
     slug: "step-to-stl-converter",
   },

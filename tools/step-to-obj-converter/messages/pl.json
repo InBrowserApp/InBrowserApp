@@ -1,0 +1,4 @@
+{
+  "failed": "Nie udało się przekonwertować pliku. Otwórz model STEP lub STP zawierający powierzchnie 3D.",
+  "unitHint": "Podczas importowania pliku OBJ wybierz milimetry. Współrzędne są podane w milimetrach, a sam format OBJ nie zapisuje jednostki."
+}

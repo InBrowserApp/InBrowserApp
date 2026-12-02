@@ -1,0 +1,4 @@
+{
+  "failed": "Dosya dönüştürülemedi. 3B yüzeyler içeren bir STEP veya STP modeli açın.",
+  "unitHint": "OBJ dosyasını içe aktarırken milimetreyi seçin. Koordinatlar milimetre cinsindendir ve OBJ dosyalarının birim ayarı yoktur."
+}

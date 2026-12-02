@@ -28,7 +28,7 @@ export default function MeshConverter({
   units,
 }: {
   format: MeshConversionInput
-  output?: "glb"
+  output?: "glb" | "obj"
   messages: MeshConverterMessages & { unitHint?: string }
   units?: { label: string; options: { value: ThreeMfUnit; label: string }[] }
 }) {
@@ -47,7 +47,7 @@ export default function MeshConverter({
       file,
       format,
       options:
-        target === "glb"
+        target === "glb" || target === "obj"
           ? { target }
           : target === "3mf"
             ? { target, unit }

@@ -71761,6 +71761,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["step-viewer", "gltf-viewer"],
   },
   {
+    slug: "step-to-obj-converter",
+    category: "3d-cad",
+    icon: "arrow-left-right",
+    tags: [
+      "step",
+      "stp",
+      "obj",
+      "wavefront",
+      "cad",
+      "mesh",
+      "assembly",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل STEP إلى OBJ",
+        description:
+          "حوّل قطع CAD وتجميعاتها بصيغة STEP أو STP إلى Wavefront OBJ في متصفحك. صدّر شبكة مثلثات تحتفظ بأسماء القطع ومواضعها لاستخدامها في برامج النمذجة ثلاثية الأبعاد.",
+      },
+      de: {
+        name: "STEP-zu-OBJ-Konverter",
+        description:
+          "Wandle CAD-Bauteile und -Baugruppen aus STEP oder STP im Browser in Wavefront OBJ um. Exportiere ein Dreiecksnetz mit den Namen und Positionen der Bauteile für 3D-Modellierungsprogramme.",
+      },
+      en: {
+        name: "STEP to OBJ Converter",
+        description:
+          "Convert STEP or STP CAD parts and assemblies to Wavefront OBJ in your browser. Export a triangle mesh with part names and placement for 3D modeling tools.",
+      },
+      es: {
+        name: "Conversor de STEP a OBJ",
+        description:
+          "Convierte piezas y ensamblajes CAD en formato STEP o STP a Wavefront OBJ en tu navegador. Exporta una malla triangular con los nombres y las posiciones de las piezas para usarla en herramientas de modelado 3D.",
+      },
+      fr: {
+        name: "Convertisseur STEP en OBJ",
+        description:
+          "Convertissez des pièces et assemblages CAO STEP ou STP en Wavefront OBJ dans votre navigateur. Exportez un maillage triangulaire qui conserve le nom et la position des pièces pour vos outils de modélisation 3D.",
+      },
+      he: {
+        name: "ממיר STEP ל־OBJ",
+        description:
+          "המירו חלקים ומכלולי CAD בפורמט STEP או STP ל־Wavefront OBJ בדפדפן. ייצאו רשת משולשים עם שמות החלקים והמיקום שלהם לשימוש בתוכנות מידול בתלת־ממד.",
+      },
+      hi: {
+        name: "STEP से OBJ कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में STEP या STP फ़ॉर्मैट के CAD पुर्ज़ों और असेंबली को Wavefront OBJ में बदलें। 3D मॉडलिंग टूल के लिए पुर्ज़ों के नाम और उनकी जगह के साथ त्रिभुजों वाला मेश निर्यात करें।",
+      },
+      id: {
+        name: "Konverter STEP ke OBJ",
+        description:
+          "Konversi komponen dan rakitan CAD dari STEP atau STP ke Wavefront OBJ di browser. Ekspor mesh segitiga dengan nama dan posisi komponen untuk digunakan dalam aplikasi pemodelan 3D.",
+      },
+      it: {
+        name: "Convertitore da STEP a OBJ",
+        description:
+          "Converti parti e assiemi CAD in formato STEP o STP in Wavefront OBJ nel browser. Esporta una mesh triangolare con i nomi e le posizioni delle parti per i programmi di modellazione 3D.",
+      },
+      ja: {
+        name: "STEP → OBJ 変換",
+        description:
+          "STEP または STP の CAD 部品やアセンブリをブラウザーで Wavefront OBJ に変換します。部品名と配置を保持した三角形メッシュを出力し、3D モデリングツールで使用できます。",
+      },
+      ko: {
+        name: "STEP → OBJ 변환기",
+        description:
+          "브라우저에서 STEP 또는 STP CAD 부품과 조립품을 Wavefront OBJ로 변환합니다. 부품 이름과 배치를 유지한 삼각형 메시를 내보내 3D 모델링 도구에서 사용하세요.",
+      },
+      ms: {
+        name: "Penukar STEP kepada OBJ",
+        description:
+          "Tukar komponen dan pemasangan CAD daripada STEP atau STP kepada Wavefront OBJ dalam pelayar. Eksport jejaring segi tiga bersama nama dan kedudukan komponen untuk digunakan dalam perisian pemodelan 3D.",
+      },
+      nl: {
+        name: "STEP naar OBJ-converter",
+        description:
+          "Converteer CAD-onderdelen en -samenstellingen van STEP of STP naar Wavefront OBJ in je browser. Exporteer een driehoeksnet met de namen en posities van onderdelen voor 3D-modelleersoftware.",
+      },
+      no: {
+        name: "STEP til OBJ-konverterer",
+        description:
+          "Konverter CAD-deler og sammenstillinger fra STEP eller STP til Wavefront OBJ i nettleseren. Eksporter et trekantnett med navn og plassering for hver del til 3D-modelleringsprogrammer.",
+      },
+      pl: {
+        name: "Konwerter STEP na OBJ",
+        description:
+          "Konwertuj części i zespoły CAD z formatu STEP lub STP na Wavefront OBJ w przeglądarce. Eksportuj siatkę trójkątów z nazwami i położeniem części do programów do modelowania 3D.",
+      },
+      pt: {
+        name: "Conversor de STEP para OBJ",
+        description:
+          "Converta peças e montagens CAD em formato STEP ou STP para Wavefront OBJ no navegador. Exporte uma malha triangular com os nomes e as posições das peças para usar em ferramentas de modelagem 3D.",
+      },
+      ru: {
+        name: "Конвертер STEP в OBJ",
+        description:
+          "Преобразуйте детали и сборки САПР из STEP или STP в Wavefront OBJ прямо в браузере. Экспортируйте треугольную сетку с именами и расположением деталей для программ 3D-моделирования.",
+      },
+      sv: {
+        name: "STEP till OBJ-konverterare",
+        description:
+          "Konvertera CAD-delar och sammanställningar från STEP eller STP till Wavefront OBJ i webbläsaren. Exportera ett triangelnät med delarnas namn och placering till 3D-modelleringsprogram.",
+      },
+      th: {
+        name: "โปรแกรมแปลง STEP เป็น OBJ",
+        description:
+          "แปลงชิ้นส่วนและชุดประกอบ CAD จาก STEP หรือ STP เป็น Wavefront OBJ ในเบราว์เซอร์ ส่งออกเมชสามเหลี่ยมพร้อมชื่อและตำแหน่งชิ้นส่วนสำหรับใช้ในโปรแกรมสร้างโมเดล 3 มิติ",
+      },
+      tr: {
+        name: "STEP’ten OBJ’ye Dönüştürücü",
+        description:
+          "STEP veya STP biçimindeki CAD parçalarını ve montajlarını tarayıcınızda Wavefront OBJ’ye dönüştürün. Parça adlarını ve konumlarını içeren üçgen ağı 3B modelleme yazılımları için dışa aktarın.",
+      },
+      vi: {
+        name: "Trình chuyển đổi STEP sang OBJ",
+        description:
+          "Chuyển chi tiết và cụm lắp ráp CAD từ STEP hoặc STP sang Wavefront OBJ ngay trong trình duyệt. Xuất lưới tam giác, giữ tên và vị trí của các chi tiết để dùng trong phần mềm dựng mô hình 3D.",
+      },
+      "zh-CN": {
+        name: "STEP 转 OBJ 转换器",
+        description:
+          "在浏览器中将 STEP 或 STP CAD 零件和装配体转换为 Wavefront OBJ。导出保留零件名称和位置的三角网格，供 3D 建模工具使用。",
+      },
+      "zh-TW": {
+        name: "STEP 轉 OBJ 轉換器",
+        description:
+          "在瀏覽器中將 STEP 或 STP CAD 零件及組合件轉換為 Wavefront OBJ。匯出保留零件名稱與位置的三角形網格，供 3D 建模工具使用。",
+      },
+    },
+    relatedGroups: ["3d-model-conversion"],
+    relatedTools: ["step-viewer", "obj-viewer", "step-to-glb-converter"],
+  },
+  {
     slug: "step-to-stl-converter",
     category: "3d-cad",
     icon: "arrow-left-right",
@@ -156437,6 +156571,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["gltf-conversion"],
     relatedTools: ["step-viewer", "gltf-viewer"],
+  },
+  "step-to-obj-converter": {
+    slug: "step-to-obj-converter",
+    category: "3d-cad",
+    icon: "arrow-left-right",
+    tags: [
+      "step",
+      "stp",
+      "obj",
+      "wavefront",
+      "cad",
+      "mesh",
+      "assembly",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل STEP إلى OBJ",
+        description:
+          "حوّل قطع CAD وتجميعاتها بصيغة STEP أو STP إلى Wavefront OBJ في متصفحك. صدّر شبكة مثلثات تحتفظ بأسماء القطع ومواضعها لاستخدامها في برامج النمذجة ثلاثية الأبعاد.",
+      },
+      de: {
+        name: "STEP-zu-OBJ-Konverter",
+        description:
+          "Wandle CAD-Bauteile und -Baugruppen aus STEP oder STP im Browser in Wavefront OBJ um. Exportiere ein Dreiecksnetz mit den Namen und Positionen der Bauteile für 3D-Modellierungsprogramme.",
+      },
+      en: {
+        name: "STEP to OBJ Converter",
+        description:
+          "Convert STEP or STP CAD parts and assemblies to Wavefront OBJ in your browser. Export a triangle mesh with part names and placement for 3D modeling tools.",
+      },
+      es: {
+        name: "Conversor de STEP a OBJ",
+        description:
+          "Convierte piezas y ensamblajes CAD en formato STEP o STP a Wavefront OBJ en tu navegador. Exporta una malla triangular con los nombres y las posiciones de las piezas para usarla en herramientas de modelado 3D.",
+      },
+      fr: {
+        name: "Convertisseur STEP en OBJ",
+        description:
+          "Convertissez des pièces et assemblages CAO STEP ou STP en Wavefront OBJ dans votre navigateur. Exportez un maillage triangulaire qui conserve le nom et la position des pièces pour vos outils de modélisation 3D.",
+      },
+      he: {
+        name: "ממיר STEP ל־OBJ",
+        description:
+          "המירו חלקים ומכלולי CAD בפורמט STEP או STP ל־Wavefront OBJ בדפדפן. ייצאו רשת משולשים עם שמות החלקים והמיקום שלהם לשימוש בתוכנות מידול בתלת־ממד.",
+      },
+      hi: {
+        name: "STEP से OBJ कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में STEP या STP फ़ॉर्मैट के CAD पुर्ज़ों और असेंबली को Wavefront OBJ में बदलें। 3D मॉडलिंग टूल के लिए पुर्ज़ों के नाम और उनकी जगह के साथ त्रिभुजों वाला मेश निर्यात करें।",
+      },
+      id: {
+        name: "Konverter STEP ke OBJ",
+        description:
+          "Konversi komponen dan rakitan CAD dari STEP atau STP ke Wavefront OBJ di browser. Ekspor mesh segitiga dengan nama dan posisi komponen untuk digunakan dalam aplikasi pemodelan 3D.",
+      },
+      it: {
+        name: "Convertitore da STEP a OBJ",
+        description:
+          "Converti parti e assiemi CAD in formato STEP o STP in Wavefront OBJ nel browser. Esporta una mesh triangolare con i nomi e le posizioni delle parti per i programmi di modellazione 3D.",
+      },
+      ja: {
+        name: "STEP → OBJ 変換",
+        description:
+          "STEP または STP の CAD 部品やアセンブリをブラウザーで Wavefront OBJ に変換します。部品名と配置を保持した三角形メッシュを出力し、3D モデリングツールで使用できます。",
+      },
+      ko: {
+        name: "STEP → OBJ 변환기",
+        description:
+          "브라우저에서 STEP 또는 STP CAD 부품과 조립품을 Wavefront OBJ로 변환합니다. 부품 이름과 배치를 유지한 삼각형 메시를 내보내 3D 모델링 도구에서 사용하세요.",
+      },
+      ms: {
+        name: "Penukar STEP kepada OBJ",
+        description:
+          "Tukar komponen dan pemasangan CAD daripada STEP atau STP kepada Wavefront OBJ dalam pelayar. Eksport jejaring segi tiga bersama nama dan kedudukan komponen untuk digunakan dalam perisian pemodelan 3D.",
+      },
+      nl: {
+        name: "STEP naar OBJ-converter",
+        description:
+          "Converteer CAD-onderdelen en -samenstellingen van STEP of STP naar Wavefront OBJ in je browser. Exporteer een driehoeksnet met de namen en posities van onderdelen voor 3D-modelleersoftware.",
+      },
+      no: {
+        name: "STEP til OBJ-konverterer",
+        description:
+          "Konverter CAD-deler og sammenstillinger fra STEP eller STP til Wavefront OBJ i nettleseren. Eksporter et trekantnett med navn og plassering for hver del til 3D-modelleringsprogrammer.",
+      },
+      pl: {
+        name: "Konwerter STEP na OBJ",
+        description:
+          "Konwertuj części i zespoły CAD z formatu STEP lub STP na Wavefront OBJ w przeglądarce. Eksportuj siatkę trójkątów z nazwami i położeniem części do programów do modelowania 3D.",
+      },
+      pt: {
+        name: "Conversor de STEP para OBJ",
+        description:
+          "Converta peças e montagens CAD em formato STEP ou STP para Wavefront OBJ no navegador. Exporte uma malha triangular com os nomes e as posições das peças para usar em ferramentas de modelagem 3D.",
+      },
+      ru: {
+        name: "Конвертер STEP в OBJ",
+        description:
+          "Преобразуйте детали и сборки САПР из STEP или STP в Wavefront OBJ прямо в браузере. Экспортируйте треугольную сетку с именами и расположением деталей для программ 3D-моделирования.",
+      },
+      sv: {
+        name: "STEP till OBJ-konverterare",
+        description:
+          "Konvertera CAD-delar och sammanställningar från STEP eller STP till Wavefront OBJ i webbläsaren. Exportera ett triangelnät med delarnas namn och placering till 3D-modelleringsprogram.",
+      },
+      th: {
+        name: "โปรแกรมแปลง STEP เป็น OBJ",
+        description:
+          "แปลงชิ้นส่วนและชุดประกอบ CAD จาก STEP หรือ STP เป็น Wavefront OBJ ในเบราว์เซอร์ ส่งออกเมชสามเหลี่ยมพร้อมชื่อและตำแหน่งชิ้นส่วนสำหรับใช้ในโปรแกรมสร้างโมเดล 3 มิติ",
+      },
+      tr: {
+        name: "STEP’ten OBJ’ye Dönüştürücü",
+        description:
+          "STEP veya STP biçimindeki CAD parçalarını ve montajlarını tarayıcınızda Wavefront OBJ’ye dönüştürün. Parça adlarını ve konumlarını içeren üçgen ağı 3B modelleme yazılımları için dışa aktarın.",
+      },
+      vi: {
+        name: "Trình chuyển đổi STEP sang OBJ",
+        description:
+          "Chuyển chi tiết và cụm lắp ráp CAD từ STEP hoặc STP sang Wavefront OBJ ngay trong trình duyệt. Xuất lưới tam giác, giữ tên và vị trí của các chi tiết để dùng trong phần mềm dựng mô hình 3D.",
+      },
+      "zh-CN": {
+        name: "STEP 转 OBJ 转换器",
+        description:
+          "在浏览器中将 STEP 或 STP CAD 零件和装配体转换为 Wavefront OBJ。导出保留零件名称和位置的三角网格，供 3D 建模工具使用。",
+      },
+      "zh-TW": {
+        name: "STEP 轉 OBJ 轉換器",
+        description:
+          "在瀏覽器中將 STEP 或 STP CAD 零件及組合件轉換為 Wavefront OBJ。匯出保留零件名稱與位置的三角形網格，供 3D 建模工具使用。",
+      },
+    },
+    relatedGroups: ["3d-model-conversion"],
+    relatedTools: ["step-viewer", "obj-viewer", "step-to-glb-converter"],
   },
   "step-to-stl-converter": {
     slug: "step-to-stl-converter",
