@@ -11,5 +11,11 @@
   "example": "Last inn eksempel",
   "clear": "Tøm rytmen",
   "download": "Last ned MIDI",
-  "soundError": "Kunne ikke starte lyden. Prøv å spille av sløyfen på nytt."
+  "soundError": "Kunne ikke starte lyden. Prøv å spille av sløyfen på nytt.",
+  "notation": "Trommenoter",
+  "scoreLegend": "Ovenfra og ned står notehodene for hi-hat, klapp, skarptromme og basstromme.",
+  "downloadScore": "Last ned notearket",
+  "downloadBusy": "Klargjør notearket…",
+  "downloadError": "Kunne ikke laste ned notearket. Prøv igjen.",
+  "notationError": "Kunne ikke vise trommenotene. Du kan fortsatt bruke rutenettet."
 }

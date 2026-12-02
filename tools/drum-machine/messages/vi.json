@@ -11,5 +11,11 @@
   "example": "Nạp mẫu",
   "clear": "Xóa mẫu nhịp",
   "download": "Tải MIDI xuống",
-  "soundError": "Không phát được âm thanh. Hãy thử phát mẫu nhịp lần nữa."
+  "soundError": "Không phát được âm thanh. Hãy thử phát mẫu nhịp lần nữa.",
+  "notation": "Bản nhạc trống",
+  "scoreLegend": "Từ trên xuống dưới, các đầu nốt lần lượt chỉ hi-hat, tiếng vỗ tay, trống snare và trống kick.",
+  "downloadScore": "Tải bản nhạc xuống",
+  "downloadBusy": "Đang chuẩn bị bản nhạc…",
+  "downloadError": "Không tải được bản nhạc. Hãy thử lại.",
+  "notationError": "Không hiển thị được bản nhạc. Bạn vẫn có thể dùng lưới trống."
 }

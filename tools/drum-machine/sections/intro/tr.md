@@ -9,3 +9,9 @@ Sıfırdan başlamak için **Deseni temizle** seçeneğini kullanın. İkinci ve
 ## Davul desenini MIDI olarak dışa aktarın
 
 Seçtiğiniz tempoda bir 4/4 ölçüsü kaydetmek için **MIDI indir** düğmesine basın. Dosya davul vuruşlarını General MIDI'nin 10. kanalına yazar. Bir MIDI çalarda açın veya müzik prodüksiyon uygulamanıza sürükleyin. Uygulama dosyayı melodik bir çalgıyla açarsa davul seti veya vurmalı çalgı izi atayın. MIDI dosyası desen ve zamanlamayı saklar. Davulun nasıl duyulacağı seçtiğiniz çalgıya bağlıdır.
+
+## Davul notalarını okuyun veya yazdırın
+
+Izgarayı düzenledikçe davul notaları güncellenir. Hi-hat porte üzerinde X işaretiyle, alkış ise üçgenle gösterilir. Trampet ortaya, bas davul ise alta yakın durur. Aynı sütunda üst üste duran notalar, birlikte çalınan sesleri gösterir.
+
+**Notaları indir** düğmesine basın. Yazdırmak için PDF, resim olarak paylaşmak için PNG, sayfa düzeninde kullanmak için SVG seçin. Notalar davul deseniyle aynı ölçüyü ve tempoyu içerir.

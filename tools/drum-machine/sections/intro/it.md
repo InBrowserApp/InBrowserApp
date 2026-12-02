@@ -9,3 +9,9 @@ Seleziona **Svuota pattern** per partire da zero. Per un ritmo semplice, metti l
 ## Esportare il pattern di batteria come MIDI
 
 Seleziona **Scarica MIDI** per salvare una battuta in 4/4 al tempo scelto. Il file registra i colpi di batteria sul canale 10 di General MIDI. Aprilo in un lettore MIDI o trascinalo nel tuo programma di produzione musicale. Se il programma lo riproduce con uno strumento melodico, assegna un kit di batteria o uno strumento di percussioni alla traccia. Il MIDI conserva il pattern e il momento di ciascun colpo. Il suono dipende dallo strumento scelto.
+
+## Leggere o stampare lo spartito per batteria
+
+Lo spartito si aggiorna man mano che modifichi la griglia. L’hi-hat è indicato da una X sopra il pentagramma e il clap da un triangolo. Il rullante si trova verso il centro, la cassa verso il basso. Le note allineate in verticale indicano suoni da suonare insieme.
+
+Seleziona **Scarica spartito** e scegli PDF per stampare, PNG per condividere un’immagine o SVG per rielaborare l’impaginazione. Lo spartito riporta la stessa battuta e lo stesso tempo del pattern di batteria.

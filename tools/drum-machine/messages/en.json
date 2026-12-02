@@ -11,5 +11,11 @@
   "example": "Load example",
   "clear": "Clear pattern",
   "download": "Download MIDI",
-  "soundError": "Could not start audio. Try playing the loop again."
+  "soundError": "Could not start audio. Try playing the loop again.",
+  "notation": "Drum notation",
+  "scoreLegend": "From top to bottom, the noteheads represent hi-hat, clap, snare and kick.",
+  "downloadScore": "Download sheet music",
+  "downloadBusy": "Preparing the score…",
+  "downloadError": "Could not download the score. Try again.",
+  "notationError": "Could not draw the score. The drum grid is still available."
 }

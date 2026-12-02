@@ -11,5 +11,11 @@
   "example": "加载示例",
   "clear": "清空节奏型",
   "download": "下载 MIDI",
-  "soundError": "无法启动音频，请尝试重新播放循环。"
+  "soundError": "无法启动音频，请尝试重新播放循环。",
+  "notation": "鼓谱",
+  "scoreLegend": "符头从上到下分别代表踩镲、拍手、军鼓和底鼓。",
+  "downloadScore": "下载鼓谱",
+  "downloadBusy": "正在准备鼓谱…",
+  "downloadError": "无法下载鼓谱，请重试。",
+  "notationError": "无法绘制鼓谱。仍可使用鼓点网格。"
 }

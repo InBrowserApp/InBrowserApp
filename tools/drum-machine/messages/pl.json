@@ -11,5 +11,11 @@
   "example": "Wczytaj przykład",
   "clear": "Wyczyść rytm",
   "download": "Pobierz MIDI",
-  "soundError": "Nie udało się uruchomić dźwięku. Spróbuj ponownie odtworzyć pętlę."
+  "soundError": "Nie udało się uruchomić dźwięku. Spróbuj ponownie odtworzyć pętlę.",
+  "notation": "Zapis nutowy perkusji",
+  "scoreLegend": "Główki nut oznaczają od góry hi-hat, klaśnięcie, werbel i stopę.",
+  "downloadScore": "Pobierz nuty",
+  "downloadBusy": "Przygotowywanie nut…",
+  "downloadError": "Nie udało się pobrać nut. Spróbuj ponownie.",
+  "notationError": "Nie udało się wyświetlić nut. Nadal możesz korzystać z siatki rytmicznej."
 }

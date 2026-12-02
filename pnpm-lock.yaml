@@ -9516,12 +9516,18 @@ importers:
 
   tools/drum-machine:
     dependencies:
+      '@workspace/score-export':
+        specifier: workspace:*
+        version: link:../../packages/lib/score-export
       '@workspace/tool-sdk':
         specifier: workspace:*
         version: link:../../packages/tool-sdk
       '@workspace/ui':
         specifier: workspace:*
         version: link:../../packages/ui
+      abcjs:
+        specifier: 'catalog:'
+        version: 6.7.3(patch_hash=b8770b78130deae366d775c3c9db023770a0a25ff30eda06b5a54256f1023683)
       astro:
         specifier: 'catalog:'
         version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)

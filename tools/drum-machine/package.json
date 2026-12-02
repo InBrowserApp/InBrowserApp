@@ -8,9 +8,11 @@
     "./page": "./index.astro"
   },
   "dependencies": {
+    "@workspace/score-export": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
-    "midi-file": "catalog:"
+    "midi-file": "catalog:",
+    "abcjs": "catalog:"
   },
   "peerDependencies": {
     "astro": "catalog:",

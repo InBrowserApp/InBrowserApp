@@ -11,5 +11,11 @@
   "example": "Cargar ejemplo",
   "clear": "Borrar patrón",
   "download": "Descargar MIDI",
-  "soundError": "No se pudo iniciar el audio. Vuelve a reproducir el bucle."
+  "soundError": "No se pudo iniciar el audio. Vuelve a reproducir el bucle.",
+  "notation": "Partitura de batería",
+  "scoreLegend": "De arriba abajo, las cabezas de las notas representan el hi-hat, las palmas, la caja y el bombo.",
+  "downloadScore": "Descargar partitura",
+  "downloadBusy": "Preparando la partitura…",
+  "downloadError": "No se pudo descargar la partitura. Inténtalo de nuevo.",
+  "notationError": "No se pudo mostrar la partitura. La cuadrícula de batería sigue disponible."
 }

@@ -9,3 +9,9 @@ Pilih **Kosongkan pola** untuk mulai dari awal. Untuk backbeat sederhana, tempat
 ## Ekspor pola drum sebagai MIDI
 
 Pilih **Unduh MIDI** untuk menyimpan satu birama 4/4 pada tempo yang dipilih. File mencatat pukulan drum pada kanal 10 General MIDI. Buka di pemutar MIDI atau seret ke aplikasi produksi musik. Jika aplikasi memainkannya dengan instrumen bernada, pilih kit drum atau trek perkusi. MIDI menyimpan pola dan waktu pukulan. Bunyi drum bergantung pada instrumen yang Anda pilih.
+
+## Baca atau cetak partitur drum
+
+Notasi drum diperbarui saat Anda menyunting grid. Hi-hat menggunakan kepala not berbentuk X di atas paranada, tepuk tangan berbentuk segitiga, snare berada di dekat tengah, dan kick di dekat bagian bawah. Not yang bertumpuk dalam satu kolom menandakan suara yang dimainkan bersamaan.
+
+Pilih **Unduh partitur**, lalu pilih PDF untuk mencetak, PNG untuk membagikan gambar, atau SVG untuk mengatur tata letaknya lebih lanjut. Partitur memuat birama dan tempo yang sama dengan pola drum.

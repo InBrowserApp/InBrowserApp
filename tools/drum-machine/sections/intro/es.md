@@ -9,3 +9,9 @@ Selecciona **Borrar patrón** para empezar de cero. Para un ritmo sencillo, pon 
 ## Exporta el patrón de batería como MIDI
 
 Selecciona **Descargar MIDI** para guardar un compás de 4/4 al tempo elegido. El archivo guarda los golpes de batería en el canal 10 de General MIDI. Ábrelo en un reproductor MIDI o arrástralo a tu programa de producción musical. Si el programa lo abre con un instrumento melódico, asigna un kit de batería o percusión a la pista. El MIDI conserva el patrón y los tiempos de los golpes. El sonido final depende del instrumento que elijas.
+
+## Lee o imprime la partitura de batería
+
+La partitura se actualiza al editar la cuadrícula. El hi-hat aparece como una X por encima del pentagrama y las palmas se representan con un triángulo. La caja queda cerca del centro y el bombo, en la parte inferior. Las notas de una misma columna indican sonidos que se tocan juntos.
+
+Selecciona **Descargar partitura** y elige PDF para imprimir, PNG para compartirla como imagen o SVG para retocar la maquetación. La partitura conserva el mismo compás y el mismo tempo que el patrón de batería.

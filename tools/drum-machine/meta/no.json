@@ -1,4 +1,4 @@
 {
   "name": "Trommemaskin på nett",
-  "description": "Lag en trommerytme med 16 trinn, basstromme, skarptromme, klapp og hi-hat. Still inn tempoet, spill rytmen i sløyfe og last ned en MIDI-fil med trommepartiet."
+  "description": "Lag en trommerytme i et rutenett med 16 trinn, spill den i sløyfe og les trommenotene mens du redigerer. Last ned notearket eller en MIDI-fil med trommepartiet."
 }

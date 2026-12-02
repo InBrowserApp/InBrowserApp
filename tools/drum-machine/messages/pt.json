@@ -11,5 +11,11 @@
   "example": "Carregar exemplo",
   "clear": "Limpar padrão",
   "download": "Baixar MIDI",
-  "soundError": "Não foi possível iniciar o áudio. Tente tocar o loop novamente."
+  "soundError": "Não foi possível iniciar o áudio. Tente tocar o loop novamente.",
+  "notation": "Partitura de bateria",
+  "scoreLegend": "De cima para baixo, as cabeças das notas representam o chimbal, as palmas, a caixa e o bumbo.",
+  "downloadScore": "Baixar partitura",
+  "downloadBusy": "Preparando a partitura…",
+  "downloadError": "Não foi possível baixar a partitura. Tente de novo.",
+  "notationError": "Não foi possível exibir a partitura. A grade de bateria continua disponível."
 }

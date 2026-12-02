@@ -11,5 +11,11 @@
   "example": "Beispiel laden",
   "clear": "Muster leeren",
   "download": "MIDI herunterladen",
-  "soundError": "Der Ton konnte nicht gestartet werden. Spiele den Loop erneut ab."
+  "soundError": "Der Ton konnte nicht gestartet werden. Spiele den Loop erneut ab.",
+  "notation": "Schlagzeugnoten",
+  "scoreLegend": "Von oben nach unten stehen die Notenköpfe für Hi-Hat, Clap, Snare und Kick.",
+  "downloadScore": "Noten herunterladen",
+  "downloadBusy": "Notenblatt wird vorbereitet…",
+  "downloadError": "Das Notenblatt konnte nicht heruntergeladen werden. Versuche es erneut.",
+  "notationError": "Die Noten konnten nicht angezeigt werden. Das Drum-Raster ist weiterhin verfügbar."
 }

@@ -11,5 +11,11 @@
   "example": "Ladda exempel",
   "clear": "Rensa mönstret",
   "download": "Ladda ner MIDI",
-  "soundError": "Det gick inte att starta ljudet. Prova att spela upp loopen igen."
+  "soundError": "Det gick inte att starta ljudet. Prova att spela upp loopen igen.",
+  "notation": "Trumnoter",
+  "scoreLegend": "Nothuvudena står uppifrån och ner för hi-hat, klapp, virvel och bastrumma.",
+  "downloadScore": "Ladda ner noter",
+  "downloadBusy": "Förbereder notbladet…",
+  "downloadError": "Det gick inte att ladda ner notbladet. Försök igen.",
+  "notationError": "Det gick inte att visa trumnoterna. Rytmrutnätet går fortfarande att använda."
 }

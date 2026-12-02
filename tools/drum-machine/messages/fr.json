@@ -11,5 +11,11 @@
   "example": "Charger l’exemple",
   "clear": "Effacer le motif",
   "download": "Télécharger le MIDI",
-  "soundError": "Impossible de lancer le son. Relancez la boucle."
+  "soundError": "Impossible de lancer le son. Relancez la boucle.",
+  "notation": "Partition de batterie",
+  "scoreLegend": "De haut en bas, les têtes de notes représentent le charleston, le clap, la caisse claire et la grosse caisse.",
+  "downloadScore": "Télécharger la partition",
+  "downloadBusy": "Préparation de la partition…",
+  "downloadError": "Impossible de télécharger la partition. Réessayez.",
+  "notationError": "Impossible d’afficher la partition. La grille de batterie reste disponible."
 }

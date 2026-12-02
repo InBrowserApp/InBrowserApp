@@ -22014,6 +22014,8 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       "drum sequencer",
       "step sequencer",
       "drums",
+      "drum notation",
+      "drum sheet music",
       "midi",
       "rhythm",
     ],
@@ -22021,117 +22023,117 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       ar: {
         name: "آلة طبول على الإنترنت",
         description:
-          "أنشئ إيقاع طبول على شبكة من 16 خطوة بأصوات الكيك والسنير والتصفيق والهاي هات. اضبط سرعة العزف وشغّل إيقاعك بتكرار ثم نزّله كملف MIDI للطبول.",
+          "أنشئ إيقاع طبول على شبكة من 16 خطوة، وشغّله بتكرار، واقرأ نوتة الطبول التي تتحدّث أثناء التعديل. نزّل النوتة أو ملف MIDI للطبول.",
       },
       de: {
         name: "Online-Drumcomputer",
         description:
-          "Baue einen Beat aus Kick, Snare, Clap und Hi-Hat auf einem Raster mit 16 Schritten. Stelle das Tempo ein, spiele den Beat als Loop ab und lade ihn als MIDI-Datei herunter.",
+          "Baue einen Beat auf einem Raster mit 16 Schritten, spiele ihn als Loop ab und verfolge die Schlagzeugnoten beim Bearbeiten. Lade das Notenblatt oder eine Schlagzeug-MIDI-Datei herunter.",
       },
       en: {
         name: "Online Drum Machine",
         description:
-          "Make a drum beat on a 16-step grid with kick, snare, clap, and hi-hat. Set the tempo, play your beat on a loop, and download a drum MIDI file.",
+          "Build a drum beat on a 16-step grid, play it on a loop, and read the live drum score. Download sheet music or a drum MIDI file.",
       },
       es: {
         name: "Caja de ritmos en línea",
         description:
-          "Crea un ritmo con bombo, caja, palmas y hi-hat en una cuadrícula de 16 pasos. Ajusta el tempo, reproduce el ritmo en bucle y descárgalo como MIDI.",
+          "Crea un ritmo de batería en una cuadrícula de 16 pasos, reprodúcelo en bucle y consulta la partitura que se actualiza al editar. Descarga la partitura o un archivo MIDI de batería.",
       },
       fr: {
         name: "Boîte à rythmes en ligne",
         description:
-          "Créez un rythme sur une grille de 16 pas avec grosse caisse, caisse claire, claquement de mains et charleston. Réglez le tempo, écoutez le rythme en boucle et exportez-le en MIDI.",
+          "Créez un rythme de batterie sur une grille de 16 pas, écoutez-le en boucle et suivez la partition qui se met à jour. Téléchargez la partition ou un fichier MIDI de batterie.",
       },
       he: {
         name: "מכונת תופים מקוונת",
         description:
-          "צרו מקצב תופים על רשת של 16 צעדים עם קיק, סנר, קלאפ והיי־האט. בחרו טמפו, נגנו את המקצב בלולאה והורידו קובץ MIDI לתופים.",
+          "בנו מקצב תופים על רשת של 16 צעדים, נגנו אותו בלולאה וקראו את התווים שמתעדכנים תוך כדי עריכה. הורידו את התווים או קובץ MIDI לתופים.",
       },
       hi: {
         name: "ऑनलाइन ड्रम मशीन",
         description:
-          "16 स्टेप के ग्रिड पर किक, स्नेयर, क्लैप और हाई-हैट से ड्रम बीट बनाएँ। टेम्पो चुनें, बीट को लूप में बजाएँ और ड्रम MIDI फ़ाइल डाउनलोड करें।",
+          "16 स्टेप के ग्रिड पर ड्रम बीट बनाएँ, उसे लूप में बजाएँ और बदलाव के साथ अपडेट होने वाला ड्रम स्कोर देखें। शीट म्यूज़िक या ड्रम MIDI फ़ाइल डाउनलोड करें।",
       },
       id: {
         name: "Mesin Drum Online",
         description:
-          "Buat beat drum di grid 16 langkah dengan kick, snare, tepuk tangan, dan hi-hat. Atur tempo, putar beat berulang, lalu unduh file MIDI drum.",
+          "Buat beat drum di grid 16 langkah, putar berulang, dan baca notasi drum yang diperbarui langsung. Unduh partitur atau file MIDI drum.",
       },
       it: {
         name: "Drum machine online",
         description:
-          "Crea un ritmo con cassa, rullante, clap e hi-hat su una griglia a 16 passi. Imposta il tempo, ascolta il ritmo in loop e scaricalo come file MIDI.",
+          "Crea un ritmo su una griglia a 16 passi, ascoltalo in loop e leggi lo spartito per batteria mentre si aggiorna. Scarica lo spartito o il file MIDI della batteria.",
       },
       ja: {
         name: "オンラインドラムマシン",
         description:
-          "16ステップのグリッドでキック、スネア、クラップ、ハイハットを組み合わせてドラムビートを作ります。テンポを設定してループ再生し、ドラムパターンを MIDI でダウンロードできます。",
+          "16ステップのグリッドでドラムビートを作り、ループ再生しながら、編集内容が反映されたドラム譜を確認できます。ドラム譜やドラム用 MIDI ファイルをダウンロードできます。",
       },
       ko: {
         name: "온라인 드럼 머신",
         description:
-          "16스텝 격자에서 킥, 스네어, 클랩, 하이햇으로 드럼 비트를 만드세요. 템포를 정하고 반복해서 들어 본 뒤 드럼 MIDI 파일을 다운로드할 수 있습니다.",
+          "16스텝 격자에서 드럼 비트를 만들고 반복 재생으로 들어보세요. 편집 내용을 악보에서 바로 확인하고 드럼 악보나 MIDI 파일을 다운로드할 수 있습니다.",
       },
       ms: {
         name: "Mesin Dram Dalam Talian",
         description:
-          "Cipta rentak dram pada grid 16 langkah dengan dram bes, dram jerat, tepukan dan hi-hat. Tetapkan tempo, ulang main rentak dan muat turun fail MIDI dram.",
+          "Cipta rentak dram pada grid 16 langkah, mainkan secara berulang dan baca skor dram yang dikemas kini terus. Muat turun skor muzik atau fail MIDI dram.",
       },
       nl: {
         name: "Online drummachine",
         description:
-          "Maak een drumbeat op een raster met 16 stappen met kick, snare, clap en hi-hat. Stel het tempo in, speel de beat in een loop af en download een drum-MIDI-bestand.",
+          "Maak een drumbeat op een raster met 16 stappen, speel hem in een loop af en bekijk meteen de bijbehorende drumnotatie. Download de bladmuziek of een MIDI-bestand met de drumpartij.",
       },
       no: {
         name: "Trommemaskin på nett",
         description:
-          "Lag en trommerytme med 16 trinn, basstromme, skarptromme, klapp og hi-hat. Still inn tempoet, spill rytmen i sløyfe og last ned en MIDI-fil med trommepartiet.",
+          "Lag en trommerytme i et rutenett med 16 trinn, spill den i sløyfe og les trommenotene mens du redigerer. Last ned notearket eller en MIDI-fil med trommepartiet.",
       },
       pl: {
         name: "Automat perkusyjny online",
         description:
-          "Ułóż rytm na 16-krokowej siatce ze stopą, werblem, klaśnięciem i hi-hatem. Ustaw tempo, odtwórz rytm w pętli i pobierz partię perkusji w MIDI.",
+          "Ułóż rytm perkusyjny na 16-krokowej siatce, odtwarzaj go w pętli i śledź zapis nutowy aktualizowany na bieżąco. Pobierz nuty lub partię perkusji w pliku MIDI.",
       },
       pt: {
         name: "Máquina de ritmos online",
         description:
-          "Crie uma batida com bumbo, caixa, palmas e chimbal em uma grade de 16 passos. Ajuste o andamento, ouça a batida em loop e baixe um arquivo MIDI de bateria.",
+          "Crie uma batida em uma grade de 16 passos, ouça em loop e acompanhe a partitura de bateria enquanto ela se atualiza. Baixe a partitura ou um arquivo MIDI de bateria.",
       },
       ru: {
         name: "Драм-машина онлайн",
         description:
-          "Создайте ритм на сетке из 16 шагов с бочкой, малым барабаном, хлопком и хай-хэтом. Задайте темп, зациклите ритм и скачайте партию ударных в MIDI.",
+          "Соберите ритм на сетке из 16 шагов, слушайте его по кругу и следите за нотной записью, которая обновляется при правках. Скачайте ноты или MIDI-файл с партией ударных.",
       },
       sv: {
         name: "Trummaskin online",
         description:
-          "Skapa ett trumkomp med 16 steg och ljud för bastrumma, virvel, klapp och hi-hat. Ställ in tempot, spela upp kompet i loop och ladda ner en MIDI-fil med trummorna.",
+          "Bygg ett trumkomp i ett rutnät med 16 steg, spela upp det i loop och följ trumnoterna medan du redigerar. Ladda ner notbladet eller en MIDI-fil med trummorna.",
       },
       th: {
         name: "ดรัมแมชชีนออนไลน์",
         description:
-          "สร้างจังหวะกลองบนกริด 16 สเต็ปด้วยเสียงกระเดื่อง สแนร์ ตบมือ และไฮแฮต ตั้งเทมโป เล่นวนซ้ำ แล้วดาวน์โหลดไฟล์ MIDI สำหรับกลอง",
+          "สร้างจังหวะกลองบนกริด 16 สเต็ป เล่นวนซ้ำ และดูโน้ตกลองที่อัปเดตทันที ดาวน์โหลดได้ทั้งโน้ตเพลงและไฟล์ MIDI สำหรับกลอง",
       },
       tr: {
         name: "Çevrimiçi Davul Makinesi",
         description:
-          "Bas davul, trampet, alkış ve hi-hat ile 16 adımlı ızgarada bir davul ritmi oluşturun. Tempoyu ayarlayın, ritmi döngüde çalın ve davul MIDI dosyasını indirin.",
+          "16 adımlı ızgarada bir davul ritmi oluşturun, ritmi döngüde çalın ve anında güncellenen davul notalarını okuyun. Notaları veya davul MIDI dosyasını indirin.",
       },
       vi: {
         name: "Máy tạo nhịp trống trực tuyến",
         description:
-          "Tạo nhịp trống trên lưới 16 bước với tiếng trống kick, snare, vỗ tay và hi-hat. Đặt nhịp độ, phát lặp và tải tệp MIDI trống.",
+          "Tạo nhịp trống trên lưới 16 bước, phát lặp và xem bản nhạc trống cập nhật theo từng chỉnh sửa. Tải bản nhạc hoặc tệp MIDI trống.",
       },
       "zh-CN": {
         name: "在线鼓机",
         description:
-          "在 16 步网格上用底鼓、军鼓、拍手和踩镲制作鼓点。设置速度、循环播放节奏，并下载鼓组 MIDI 文件。",
+          "在 16 步网格上编排鼓点并循环试听，边编辑边查看鼓谱。支持下载鼓谱或鼓组 MIDI 文件。",
       },
       "zh-TW": {
         name: "線上鼓機",
         description:
-          "在 16 步網格上用大鼓、小鼓、拍手和踩鈸製作鼓點。設定速度、循環播放節奏，並下載鼓組 MIDI 檔案。",
+          "在 16 步網格上編排鼓點並循環試聽，編輯時即可查看鼓譜。可下載鼓譜或鼓組 MIDI 檔案。",
       },
     },
   },
