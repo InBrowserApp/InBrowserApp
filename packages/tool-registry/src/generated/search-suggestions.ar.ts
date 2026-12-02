@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "abc-notation-to-pdf-converter",
   },
   {
+    category: "misc",
+    name: "محاكي منحنى معايرة الأحماض والقواعد",
+    slug: "acid-base-titration-curve",
+  },
+  {
     category: "crypto",
     name: "تجزئة Adler-32 للنص أو الملف",
     slug: "adler32-hash-text-or-file",

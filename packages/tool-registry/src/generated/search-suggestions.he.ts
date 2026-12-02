@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "abc-notation-to-pdf-converter",
   },
   {
+    category: "misc",
+    name: "סימולטור לעקומות טיטרציה של חומצה ובסיס",
+    slug: "acid-base-titration-curve",
+  },
+  {
     category: "crypto",
     name: "האש Adler-32 טקסט או קובץ",
     slug: "adler32-hash-text-or-file",

@@ -1,0 +1,33 @@
+{
+  "mode": "Tipo de titulación",
+  "presets": {
+    "strongAcid": "Ácido fuerte con base fuerte",
+    "weakAcid": "Ácido débil con base fuerte",
+    "weakBase": "Base débil con ácido fuerte"
+  },
+  "sampleVolume": "Volumen de la muestra",
+  "sampleConcentration": "Concentración de la muestra",
+  "titrantConcentration": "Concentración del titulante",
+  "acidPKa": "pKₐ del ácido",
+  "basePKb": "pKᵦ de la base",
+  "invalid": "Introduce un valor entre {min} y {max}.",
+  "addedVolume": "Volumen de titulante añadido",
+  "currentPh": "pH actual",
+  "equivalence": "Punto de equivalencia",
+  "halfEquivalence": "Punto de semiequivalencia",
+  "start": "Inicio",
+  "chart": "Curva de titulación que muestra el pH en función del volumen de titulante añadido",
+  "download": "Descargar CSV",
+  "reset": "Restablecer valores",
+  "article": {
+    "plotTitle": "Traza una curva de titulación ácido-base",
+    "plotBody": "Elige un tipo de titulación. La primera sustancia es la muestra y la segunda es el titulante. Cambia el volumen de la muestra, cualquiera de las concentraciones molares o el pKₐ o pKᵦ del ácido o la base débil para ver cómo varía la curva. Mueve el control deslizante o selecciona un punto de la curva para leer el pH a ese volumen. Descargar CSV guarda la curva en dos columnas de valores numéricos para usarla en una hoja de cálculo.",
+    "equivalenceTitle": "Identifica el punto de equivalencia y la región tampón",
+    "equivalenceBody": "En esta reacción 1:1, el punto de equivalencia se alcanza cuando los moles de titulante añadidos igualan los moles iniciales de la muestra. La titulación de un ácido fuerte con una base fuerte da un pH de 7 a 25 °C. La base conjugada de un ácido débil eleva el pH de equivalencia y el ácido conjugado de una base débil lo reduce. En una región tampón típica, el pH en la semiequivalencia se aproxima al pKₐ para un ácido débil y a 14 menos el pKᵦ para una base débil. El punto final con indicador corresponde al cambio de color observado y puede darse a un volumen distinto.",
+    "exampleTitle": "Prueba con ácido acético e hidróxido de sodio",
+    "exampleBody": "Elige Ácido débil con base fuerte y conserva los valores iniciales de 25 mL de muestra y 0,100 mol/L para ambas disoluciones. La curva pasa por un pH cercano a 4,75 a los 12,5 mL y alcanza la equivalencia a los 25 mL, con un pH cercano a 8,72. Cambia a Ácido fuerte con base fuerte para ver el mismo volumen de equivalencia a pH 7.",
+    "modelTitle": "Supuestos del cálculo",
+    "modelBody": "El simulador resuelve el balance de cargas y el equilibrio ácido-base en una disolución acuosa ideal a 25 °C. Incluye la dilución y la ionización del agua. Cada especie de la muestra puede ceder o aceptar un solo protón. La curva se calcula con concentraciones en lugar de actividades, por lo que las disoluciones concentradas y los efectos experimentales pueden dar lecturas distintas.",
+    "sources": "Referencias"
+  }
+}

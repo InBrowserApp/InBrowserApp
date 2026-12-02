@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "abc-notation-to-pdf-converter",
   },
   {
+    category: "misc",
+    name: "Mô phỏng đường cong chuẩn độ axit–bazơ",
+    slug: "acid-base-titration-curve",
+  },
+  {
     category: "crypto",
     name: "Hash Adler-32 văn bản hoặc tệp",
     slug: "adler32-hash-text-or-file",

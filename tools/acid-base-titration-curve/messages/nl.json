@@ -1,0 +1,33 @@
+{
+  "mode": "Titratiecombinatie",
+  "presets": {
+    "strongAcid": "Sterk zuur met sterke base",
+    "weakAcid": "Zwak zuur met sterke base",
+    "weakBase": "Zwakke base met sterk zuur"
+  },
+  "sampleVolume": "Volume van het monster",
+  "sampleConcentration": "Concentratie van het monster",
+  "titrantConcentration": "Concentratie van de titrant",
+  "acidPKa": "pKₐ van het zuur",
+  "basePKb": "pKᵦ van de base",
+  "invalid": "Voer een waarde tussen {min} en {max} in.",
+  "addedVolume": "Toegevoegd titrantvolume",
+  "currentPh": "Huidige pH",
+  "equivalence": "Equivalentiepunt",
+  "halfEquivalence": "Half-equivalentiepunt",
+  "start": "Begin",
+  "chart": "Titratiecurve van de pH tegen het toegevoegde titrantvolume",
+  "download": "CSV downloaden",
+  "reset": "Standaardwaarden herstellen",
+  "article": {
+    "plotTitle": "Teken een zuur-basetitratiecurve",
+    "plotBody": "Kies een titratiecombinatie. De eerste stof zit in het monster, de tweede is de titrant. Pas het volume van het monster, een van de molaire concentraties of de pKₐ of pKᵦ van het zwakke zuur of de zwakke base aan om te zien hoe de curve verandert. Gebruik de schuifregelaar of kies een punt op de curve om de pH bij dat volume af te lezen. Met CSV downloaden sla je de curve op als twee kolommen met getallen voor een spreadsheet.",
+    "equivalenceTitle": "Lees het equivalentiepunt en het buffergebied af",
+    "equivalenceBody": "Op het equivalentiepunt heb je bij deze 1-op-1-reactie evenveel mol titrant toegevoegd als er aanvankelijk mol zuur of base in het monster aanwezig was. Bij een sterk zuur met een sterke base is de pH op dat punt 7 bij 25 °C. De geconjugeerde base van een zwak zuur verhoogt de pH op het equivalentiepunt. Het geconjugeerde zuur van een zwakke base verlaagt die pH. In een typisch buffergebied ligt de pH op het half-equivalentiepunt bij een zwak zuur dicht bij pKₐ en bij een zwakke base dicht bij 14 min pKᵦ. Het gemeten eindpunt met een indicator herken je aan de kleuromslag. Dat kan bij een ander volume liggen.",
+    "exampleTitle": "Probeer azijnzuur met natriumhydroxide",
+    "exampleBody": "Kies Zwak zuur met sterke base en laat de standaardwaarden staan. Het monster heeft een volume van 25 mL en beide oplossingen hebben een concentratie van 0,100 mol/L. Bij 12,5 mL is de pH ongeveer 4,75. Bij 25 mL bereikt de curve het equivalentiepunt rond pH 8,72. Kies Sterk zuur met sterke base om te zien dat het equivalentiepunt bij hetzelfde volume op pH 7 ligt.",
+    "modelTitle": "Aannames van de berekening",
+    "modelBody": "De simulator berekent de ladingsbalans en het zuur-base-evenwicht in een ideale waterige oplossing bij 25 °C. De berekening houdt rekening met verdunning en de ionisatie van water. Een deeltje van de stof in het monster kan één proton afstaan of opnemen. De curve gebruikt concentraties in plaats van activiteiten. Bij geconcentreerde oplossingen en andere experimentele omstandigheden kunnen de gemeten waarden daardoor afwijken.",
+    "sources": "Bronnen"
+  }
+}

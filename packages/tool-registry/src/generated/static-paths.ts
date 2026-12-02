@@ -1198,6 +1198,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "acid-base-titration-curve",
+    language: "ar",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "de",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "en",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "es",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "fr",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "he",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "hi",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "id",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "it",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "ja",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "ko",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "ms",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "nl",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "no",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "pl",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "pt",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "ru",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "sv",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "th",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "tr",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "vi",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "zh-CN",
+  },
+  {
+    slug: "acid-base-titration-curve",
+    language: "zh-TW",
+  },
+  {
     slug: "adler32-hash-text-or-file",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Simulator för syra-bastitrering",
+  "description": "Rita titrerkurvor som visar pH mot tillsatt volym för starka och svaga syror eller baser. Ändra volymer och koncentrationer, hitta ekvivalenspunkten och ladda ner kurvan som CSV."
+}

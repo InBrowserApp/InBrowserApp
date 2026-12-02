@@ -1,0 +1,33 @@
+{
+  "mode": "Combinação de reagentes",
+  "presets": {
+    "strongAcid": "Ácido forte com base forte",
+    "weakAcid": "Ácido fraco com base forte",
+    "weakBase": "Base fraca com ácido forte"
+  },
+  "sampleVolume": "Volume da amostra",
+  "sampleConcentration": "Concentração da amostra",
+  "titrantConcentration": "Concentração do titulante",
+  "acidPKa": "pKₐ do ácido",
+  "basePKb": "pKᵦ da base",
+  "invalid": "Digite um valor de {min} a {max}.",
+  "addedVolume": "Titulante adicionado",
+  "currentPh": "pH atual",
+  "equivalence": "Ponto de equivalência",
+  "halfEquivalence": "Semiequivalência",
+  "start": "Início",
+  "chart": "Curva de titulação que mostra o pH em função do volume de titulante adicionado",
+  "download": "Baixar CSV",
+  "reset": "Restaurar valores iniciais",
+  "article": {
+    "plotTitle": "Trace uma curva de titulação ácido-base",
+    "plotBody": "Escolha uma combinação de reagentes. O primeiro é o soluto da amostra e o segundo é o titulante. Altere o volume da amostra, a concentração molar de uma das soluções ou o pKₐ ou pKᵦ do ácido ou da base fraca para ver como a curva muda. Mova o controle deslizante ou selecione um ponto na curva para consultar o pH naquele volume. Use Baixar CSV para salvar a curva em duas colunas numéricas e abrir os dados em uma planilha.",
+    "equivalenceTitle": "Identifique o ponto de equivalência e a região tampão",
+    "equivalenceBody": "No ponto de equivalência, a quantidade em mol de titulante adicionado é igual à quantidade inicial, em mol, de soluto na amostra, pois a reação ocorre na proporção de um para um. Um ácido forte e uma base forte resultam em pH 7 a 25 °C. A base conjugada de um ácido fraco eleva o pH no ponto de equivalência, e o ácido conjugado de uma base fraca o reduz. Em uma região tampão típica, na semiequivalência o pH fica próximo de pKₐ para um ácido fraco e de 14 menos pKᵦ para uma base fraca. O ponto final com um indicador corresponde à mudança de cor observada e pode ocorrer em outro volume.",
+    "exampleTitle": "Experimente ácido acético com hidróxido de sódio",
+    "exampleBody": "Selecione Ácido fraco com base forte e mantenha os valores iniciais de 25 mL para o volume da amostra e 0,100 mol/L para ambas as soluções. A curva indica pH próximo de 4,75 a 12,5 mL e atinge a equivalência a 25 mL, com pH em torno de 8,72. Selecione Ácido forte com base forte para ver o mesmo volume de equivalência com pH 7.",
+    "modelTitle": "Premissas do cálculo",
+    "modelBody": "O simulador calcula o balanço de cargas e o equilíbrio ácido-base em uma solução aquosa ideal a 25 °C. O cálculo inclui a diluição e a autoionização da água. Cada espécie da amostra pode doar ou aceitar um único próton. Como a curva usa concentrações no lugar de atividades, soluções concentradas e efeitos experimentais podem levar a leituras diferentes.",
+    "sources": "Referências"
+  }
+}

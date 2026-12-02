@@ -1,0 +1,4 @@
+{
+  "name": "Mô phỏng đường cong chuẩn độ axit–bazơ",
+  "description": "Vẽ đồ thị pH theo thể tích dung dịch chuẩn đã thêm khi chuẩn độ axit hoặc bazơ mạnh và yếu. Thay đổi thể tích và nồng độ, xác định điểm tương đương rồi tải đường cong dưới dạng CSV."
+}

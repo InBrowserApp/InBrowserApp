@@ -1,0 +1,4 @@
+{
+  "name": "Simulatore di curve di titolazione acido-base",
+  "description": "Traccia il pH in funzione del volume di titolante aggiunto per acidi e basi forti o deboli. Modifica volumi e concentrazioni, individua il punto di equivalenza e scarica la curva in formato CSV."
+}

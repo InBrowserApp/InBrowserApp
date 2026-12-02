@@ -1,0 +1,33 @@
+{
+  "mode": "Pasangan titrasi",
+  "presets": {
+    "strongAcid": "Asam kuat dengan basa kuat",
+    "weakAcid": "Asam lemah dengan basa kuat",
+    "weakBase": "Basa lemah dengan asam kuat"
+  },
+  "sampleVolume": "Volume sampel",
+  "sampleConcentration": "Konsentrasi sampel",
+  "titrantConcentration": "Konsentrasi titran",
+  "acidPKa": "pKₐ asam",
+  "basePKb": "pKᵦ basa",
+  "invalid": "Masukkan nilai antara {min} dan {max}.",
+  "addedVolume": "Volume titran yang ditambahkan",
+  "currentPh": "pH saat ini",
+  "equivalence": "Titik ekuivalen",
+  "halfEquivalence": "Titik setengah ekuivalen",
+  "start": "Awal",
+  "chart": "Kurva titrasi yang menunjukkan pH terhadap volume titran yang ditambahkan",
+  "download": "Unduh CSV",
+  "reset": "Pulihkan nilai awal",
+  "article": {
+    "plotTitle": "Membuat kurva titrasi asam-basa",
+    "plotBody": "Pilih pasangan titrasi. Zat pertama adalah sampel dan zat kedua adalah titran. Ubah volume sampel atau konsentrasi molar masing-masing larutan untuk melihat perubahan kurva. Jika sampel berupa asam lemah atau basa lemah, Anda juga dapat mengubah pKₐ atau pKᵦ. Gerakkan penggeser atau pilih titik pada kurva untuk membaca pH pada volume tersebut. Pilih Unduh CSV untuk menyimpan kurva sebagai dua kolom angka yang dapat dibuka di aplikasi lembar kerja.",
+    "equivalenceTitle": "Membaca titik ekuivalen dan daerah penyangga",
+    "equivalenceBody": "Pada titik ekuivalen, jumlah mol titran yang ditambahkan sama dengan jumlah mol awal sampel karena perbandingan reaksinya 1:1. Pasangan asam kuat dan basa kuat menghasilkan pH 7 pada 25 °C. Basa konjugat dari asam lemah menaikkan pH pada titik ekuivalen, sedangkan asam konjugat dari basa lemah menurunkannya. Pada daerah penyangga yang lazim, pH pada titik setengah ekuivalen mendekati pKₐ untuk asam lemah dan 14 dikurangi pKᵦ untuk basa lemah. Titik akhir titrasi ditandai oleh perubahan warna indikator. Perubahan ini dapat terjadi pada volume yang berbeda dari titik ekuivalen.",
+    "exampleTitle": "Mencoba asam asetat dengan natrium hidroksida",
+    "exampleBody": "Pilih Asam lemah dengan basa kuat dan gunakan nilai awal, yaitu volume sampel 25 mL dan konsentrasi kedua larutan 0,100 mol/L. Pada 12,5 mL, kurva menunjukkan pH sekitar 4,75. Titik ekuivalen tercapai pada 25 mL dengan pH sekitar 8,72. Beralihlah ke Asam kuat dengan basa kuat untuk melihat titik ekuivalen pada volume yang sama dengan pH 7.",
+    "modelTitle": "Asumsi perhitungan",
+    "modelBody": "Simulator menghitung pH menggunakan persamaan neraca muatan dan kesetimbangan asam-basa dalam larutan air ideal pada 25 °C. Perhitungan mencakup pengenceran dan ionisasi air. Setiap spesi dalam sampel memiliki satu situs yang dapat mendonorkan atau menerima proton. Kurva dihitung menggunakan konsentrasi sebagai pengganti aktivitas, sehingga larutan pekat dan kondisi percobaan dapat memberikan hasil yang berbeda.",
+    "sources": "Referensi"
+  }
+}
