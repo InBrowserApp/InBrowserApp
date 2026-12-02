@@ -19,7 +19,7 @@ import { textFields } from "./shot-list"
 import type { Shot } from "./shot-list"
 
 export const columns =
-  "min-[900px]:grid-cols-[minmax(6rem,0.75fr)_minmax(6rem,0.75fr)_minmax(7rem,0.9fr)_minmax(12rem,2.3fr)_minmax(4.5rem,0.65fr)_2rem]"
+  "min-[900px]:grid-cols-[minmax(6.75rem,0.75fr)_minmax(8.25rem,0.9fr)_minmax(8.25rem,1fr)_minmax(12rem,2.3fr)_minmax(4.5rem,0.65fr)_2rem]"
 
 export function ShotRow({
   shot,
@@ -81,7 +81,10 @@ export function ShotRow({
             key={field}
             className={`grid min-w-0 gap-1.5 min-[900px]:row-start-1 ${placement}`}
           >
-            <Label htmlFor={labelId} className="min-w-0 min-[900px]:sr-only">
+            <Label
+              htmlFor={labelId}
+              className="min-w-0 wrap-anywhere min-[900px]:sr-only"
+            >
               {m[field]}
             </Label>
             {description ? (

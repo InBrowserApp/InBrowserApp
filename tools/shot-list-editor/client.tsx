@@ -256,12 +256,16 @@ export default function ShotListEditor({
         <div className="grid gap-2">
           <div
             aria-hidden="true"
-            className={`hidden px-3 text-xs font-semibold text-muted-foreground min-[900px]:grid min-[900px]:gap-3 ${columns}`}
+            className={`hidden items-end px-3 text-xs font-semibold text-muted-foreground min-[900px]:grid min-[900px]:gap-3 ${columns}`}
           >
             {textFields.map((field) => (
-              <span key={field}>{m[field]}</span>
+              <span key={field} className="min-w-0 wrap-anywhere">
+                {m[field]}
+              </span>
             ))}
-            <span className="text-center">{m.captured}</span>
+            <span className="min-w-0 text-center wrap-anywhere">
+              {m.captured}
+            </span>
           </div>
           <ol ref={list} className="grid min-w-0 gap-2">
             {visible.map(({ shot, index }, visibleIndex) => (
