@@ -3519,6 +3519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "רשת תמונות ממוזערות מסרטון",
+    slug: "video-contact-sheet",
+  },
+  {
+    category: "video",
     name: "חיתוך המסגרת וסיבוב הווידאו",
     slug: "video-cropper",
   },

@@ -3519,6 +3519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Contactblad van een video maken",
+    slug: "video-contact-sheet",
+  },
+  {
+    category: "video",
     name: "Videobeeld bijsnijden en draaien",
     slug: "video-cropper",
   },

@@ -3519,6 +3519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "สร้างตารางภาพย่อจากวิดีโอ",
+    slug: "video-contact-sheet",
+  },
+  {
+    category: "video",
     name: "ครอบตัดและหมุนวิดีโอ",
     slug: "video-cropper",
   },

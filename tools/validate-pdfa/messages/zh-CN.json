@@ -15,6 +15,7 @@
   "sampleError": "无法加载示例 PDF。请重试或选择一份 PDF。",
   "openError": "无法检查此 PDF。请尝试使用未损坏且未加密的副本。",
   "protected": "打开此 PDF 需要密码。PDF/A 要求文件未加密。",
+  "incomplete": "浏览器中的验证引擎未能完成对这份 PDF 的检查。可以改用桌面版 veraPDF 验证。",
   "engineError": "无法启动验证引擎。请重试或使用最新版浏览器。",
   "compliant": "符合 {profile}",
   "noncompliant": "不符合 {profile}",

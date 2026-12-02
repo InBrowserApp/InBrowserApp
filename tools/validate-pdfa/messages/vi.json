@@ -15,6 +15,7 @@
   "sampleError": "Không tải được tệp PDF mẫu. Hãy thử lại hoặc chọn một tệp PDF.",
   "openError": "Không kiểm tra được tệp PDF này. Hãy thử bản không bị hỏng và không mã hóa.",
   "protected": "Tệp PDF này cần mật khẩu để mở. PDF/A yêu cầu tệp không được mã hóa.",
+  "incomplete": "Công cụ trên trình duyệt không thể hoàn tất việc kiểm tra tệp PDF này. Bạn có thể kiểm tra tệp bằng bản veraPDF dành cho máy tính.",
   "engineError": "Không khởi động được công cụ kiểm tra. Hãy thử lại hoặc dùng trình duyệt đã cập nhật.",
   "compliant": "Phù hợp với {profile}",
   "noncompliant": "Không phù hợp với {profile}",

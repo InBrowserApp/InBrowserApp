@@ -15,6 +15,7 @@
   "sampleError": "Contoh PDF tidak dapat dimuat. Coba lagi atau pilih PDF.",
   "openError": "PDF ini tidak dapat diperiksa. Coba salinan yang utuh dan tidak terenkripsi.",
   "protected": "PDF ini memerlukan kata sandi untuk dibuka. PDF/A mensyaratkan file tanpa enkripsi.",
+  "incomplete": "Pemeriksaan PDF ini tidak dapat diselesaikan di browser. Anda dapat memeriksanya dengan veraPDF versi desktop.",
   "engineError": "Mesin validasi tidak dapat dimulai. Coba lagi atau gunakan browser terbaru.",
   "compliant": "Sesuai dengan {profile}",
   "noncompliant": "Tidak sesuai dengan {profile}",

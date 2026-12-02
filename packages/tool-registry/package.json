@@ -710,6 +710,7 @@
     "@tool/video-audio-editor": "workspace:*",
     "@tool/video-audio-extractor": "workspace:*",
     "@tool/video-compressor": "workspace:*",
+    "@tool/video-contact-sheet": "workspace:*",
     "@tool/video-cropper": "workspace:*",
     "@tool/video-frame-extractor": "workspace:*",
     "@tool/video-merger": "workspace:*",

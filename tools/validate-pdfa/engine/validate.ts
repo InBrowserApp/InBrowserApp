@@ -20,9 +20,17 @@ export function validatePdfa(
 
 export function validationError(error: unknown): ValidationError {
   if (error instanceof VerapdfError && error.code === "VALIDATION") {
-    return error.message.includes("org.verapdf.core.EncryptedPdfException:")
-      ? "protected"
-      : "openError"
+    if (error.message.includes("org.verapdf.core.EncryptedPdfException:")) {
+      return "protected"
+    }
+    if (
+      /java\.lang\.(?:UnsatisfiedLinkError|NoClassDefFoundError):/.test(
+        error.message
+      )
+    ) {
+      return "incomplete"
+    }
+    return "openError"
   }
   return "engineError"
 }

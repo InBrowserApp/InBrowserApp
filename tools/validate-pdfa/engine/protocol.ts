@@ -34,7 +34,11 @@ export type Report = {
 }
 
 export type ValidationRequest = { file: File; selection: ProfileSelection }
-export type ValidationError = "openError" | "protected" | "engineError"
+export type ValidationError =
+  | "openError"
+  | "protected"
+  | "incomplete"
+  | "engineError"
 export type ValidationResponse =
   | { status: "checking" }
   | { status: "done"; report: Report }

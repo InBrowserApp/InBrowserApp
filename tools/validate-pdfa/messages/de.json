@@ -15,6 +15,7 @@
   "sampleError": "Die Beispiel-PDF konnte nicht geladen werden. Versuche es erneut oder wähle eine PDF.",
   "openError": "Diese PDF konnte nicht geprüft werden. Versuche es mit einer unbeschädigten, unverschlüsselten Kopie.",
   "protected": "Diese PDF benötigt zum Öffnen ein Passwort. PDF/A setzt eine unverschlüsselte Datei voraus.",
+  "incomplete": "Die Prüfung dieser PDF im Browser konnte nicht abgeschlossen werden. Prüfe sie mit der Desktop-Version von veraPDF.",
   "engineError": "Das Prüfmodul konnte nicht gestartet werden. Versuche es erneut oder verwende einen aktuellen Browser.",
   "compliant": "Konform mit {profile}",
   "noncompliant": "Nicht konform mit {profile}",

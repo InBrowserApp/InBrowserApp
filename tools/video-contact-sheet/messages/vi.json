@@ -1,0 +1,15 @@
+{
+  "chooseFile": "Chọn video",
+  "changeFile": "Đổi video",
+  "dropHint": "hoặc kéo thả video vào đây",
+  "privacy": "Video và ảnh ghép vẫn nằm trên thiết bị của bạn.",
+  "grid": "Lưới (cột × hàng)",
+  "timestamps": "Hiện mốc thời gian",
+  "working": "Đang tạo ảnh ghép…",
+  "preview": "Xem trước ảnh ghép",
+  "image": "Lưới các khung hình lấy từ nhiều đoạn của video",
+  "openPreview": "Mở bản xem trước ở kích thước đầy đủ",
+  "ready": "Ảnh ghép đã sẵn sàng",
+  "download": "Tải PNG",
+  "failed": "Không tạo được ảnh ghép. Hãy chọn tệp MP4, WebM hoặc video khác phát được trong trình duyệt."
+}

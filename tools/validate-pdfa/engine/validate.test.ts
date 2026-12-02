@@ -87,6 +87,7 @@ describe("veraPDF conformance validation", () => {
 
   it.each([
     ["fixtures/password.pdf", "protected"],
+    ["fixtures/vera-pdfa-1b-lzw.pdf", "incomplete"],
     [undefined, "openError"],
   ] as const)(
     "distinguishes an unreadable input %s from a failed check",

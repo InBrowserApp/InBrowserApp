@@ -15,6 +15,7 @@
   "sampleError": "Não foi possível carregar o PDF de exemplo. Tente novamente ou escolha um PDF.",
   "openError": "Não foi possível verificar este PDF. Tente uma cópia íntegra e sem criptografia.",
   "protected": "Este PDF precisa de senha para ser aberto. O formato PDF/A exige um arquivo sem criptografia.",
+  "incomplete": "Não foi possível concluir a validação deste PDF no navegador. Você pode usar a versão para desktop do veraPDF.",
   "engineError": "Não foi possível iniciar o mecanismo de validação. Tente novamente ou use um navegador atualizado.",
   "compliant": "Conforme com {profile}",
   "noncompliant": "Não conforme com {profile}",

@@ -171,67 +171,69 @@ export function ValidationReport({
 
   return (
     <ToolPanelCard>
-      <ToolPanelCardContent className="gap-4">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div role="status" className="flex min-w-0 grow items-center gap-3">
-            <span
-              className={cn(
-                "flex size-10 shrink-0 items-center justify-center rounded-lg",
-                iconStyle
-              )}
-            >
-              <Icon className="size-5" aria-hidden="true" />
-            </span>
-            <div className="min-w-0">
-              <h2
-                ref={headingRef}
-                tabIndex={-1}
-                className="text-lg font-semibold wrap-anywhere focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-              >
-                {status}
-              </h2>
-              {warnings && (
-                <p className="text-sm text-muted-foreground">{m.warningHint}</p>
-              )}
-            </div>
-          </div>
-          <Button
-            type="button"
-            onClick={download}
-            className="min-h-11 max-w-full gap-2 whitespace-normal sm:min-h-8"
+      <ToolPanelCardContent className="gap-4 sm:grid sm:grid-cols-[minmax(0,1fr)_auto]">
+        <div
+          role="status"
+          className="flex min-w-0 items-center gap-3 sm:col-start-1 sm:row-start-1"
+        >
+          <span
+            className={cn(
+              "flex size-10 shrink-0 items-center justify-center rounded-lg",
+              iconStyle
+            )}
           >
-            <Download className="size-4 shrink-0" aria-hidden="true" />
-            {m.report}
-          </Button>
-        </div>
-        <dl className="grid grid-cols-2 gap-3 rounded-lg bg-muted/40 p-3 text-sm sm:grid-cols-4">
+            <Icon className="size-5" aria-hidden="true" />
+          </span>
           <div className="min-w-0">
+            <h2
+              ref={headingRef}
+              tabIndex={-1}
+              className="text-lg font-semibold wrap-anywhere focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+            >
+              {status}
+            </h2>
+            {warnings && (
+              <p className="text-sm text-muted-foreground">{m.warningHint}</p>
+            )}
+          </div>
+        </div>
+        <dl className="grid grid-cols-2 gap-3 rounded-lg bg-muted/40 p-3 text-sm sm:col-span-2 sm:row-start-2 sm:grid-cols-4">
+          <div className="grid min-w-0 content-between gap-1">
             <dt className="text-xs text-muted-foreground">{m.declared}</dt>
-            <dd className="mt-1 font-medium wrap-anywhere">
+            <dd className="font-medium wrap-anywhere">
               {declared.length ? <bdi>{declared.join(", ")}</bdi> : m.none}
             </dd>
           </div>
-          <div className="min-w-0">
+          <div className="grid min-w-0 content-between gap-1">
             <dt className="text-xs text-muted-foreground">{m.validated}</dt>
-            <dd className="mt-1 font-medium">
+            <dd className="font-medium">
               <bdi>{tested}</bdi>
             </dd>
           </div>
-          <div>
+          <div className="grid min-w-0 content-between gap-1">
             <dt className="text-xs text-muted-foreground">{m.ruleCount}</dt>
-            <dd className="mt-1 font-medium tabular-nums">
+            <dd className="font-medium tabular-nums">
               {number(errors.length)}
             </dd>
           </div>
-          <div>
+          <div className="grid min-w-0 content-between gap-1">
             <dt className="text-xs text-muted-foreground">{m.checkCount}</dt>
-            <dd className="mt-1 font-medium tabular-nums">
-              {number(failedChecks)}
-            </dd>
+            <dd className="font-medium tabular-nums">{number(failedChecks)}</dd>
           </div>
         </dl>
+        <Button
+          type="button"
+          onClick={download}
+          className="min-h-11 w-fit max-w-full gap-2 whitespace-normal sm:col-start-2 sm:row-start-1 sm:min-h-8 sm:self-center"
+        >
+          <Download className="size-4 shrink-0" aria-hidden="true" />
+          {m.report}
+        </Button>
         {errors.length > 0 && (
-          <ul aria-label={m.ruleCount} className="grid min-w-0 gap-2">
+          <ul
+            aria-label={m.ruleCount}
+            className="grid min-w-0 gap-2 sm:col-span-2"
+          >
             {errors.map((rule) => (
               <Rule
                 key={`${rule.specification}/${rule.clause}/${rule.test}`}
@@ -243,7 +245,7 @@ export function ValidationReport({
           </ul>
         )}
         {logs.length > 0 && (
-          <details className="group min-w-0 rounded-lg border px-3">
+          <details className="group min-w-0 rounded-lg border px-3 sm:col-span-2">
             <summary className={detailsSummary}>
               {format(m.parserMessages, { count: number(logs.length) })}
               <DetailsArrow />

@@ -15,6 +15,7 @@
   "sampleError": "The sample PDF could not be loaded. Try again or choose a PDF.",
   "openError": "This PDF could not be checked. Try an undamaged, unencrypted copy.",
   "protected": "This PDF needs a password to open. PDF/A requires an unencrypted file.",
+  "incomplete": "The browser engine could not finish checking this PDF. You can check it with the desktop version of veraPDF.",
   "engineError": "The validation engine could not start. Try again or use an up-to-date browser.",
   "compliant": "Conforms to {profile}",
   "noncompliant": "Does not conform to {profile}",

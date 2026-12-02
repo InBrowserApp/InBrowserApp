@@ -3519,6 +3519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Сетка кадров из видео",
+    slug: "video-contact-sheet",
+  },
+  {
+    category: "video",
     name: "Кадрирование и поворот видео",
     slug: "video-cropper",
   },

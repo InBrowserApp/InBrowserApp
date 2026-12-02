@@ -3519,6 +3519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Video-Kontaktabzug erstellen",
+    slug: "video-contact-sheet",
+  },
+  {
+    category: "video",
     name: "Videobild zuschneiden und drehen",
     slug: "video-cropper",
   },

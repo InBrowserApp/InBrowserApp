@@ -15,6 +15,7 @@
   "sampleError": "No se pudo cargar el PDF de ejemplo. Vuelve a intentarlo o elige un PDF.",
   "openError": "No se pudo comprobar este PDF. Prueba con una copia sin daños ni cifrado.",
   "protected": "Este PDF requiere una contraseña para abrirse. PDF/A exige un archivo sin cifrar.",
+  "incomplete": "No se pudo completar la validación de este PDF en el navegador. Puedes comprobarlo con la versión de escritorio de veraPDF.",
   "engineError": "No se pudo iniciar el motor de validación. Vuelve a intentarlo o usa un navegador actualizado.",
   "compliant": "Conforme con {profile}",
   "noncompliant": "No conforme con {profile}",

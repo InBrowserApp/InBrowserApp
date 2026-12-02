@@ -1,0 +1,4 @@
+{
+  "name": "Cuadrícula de miniaturas de video",
+  "description": "Crea una hoja de contactos con fotogramas de un video a intervalos regulares. Previsualiza una cuadrícula de 3 × 3, 4 × 3 o 4 × 4, con marcas de tiempo opcionales, y guárdala en un PNG."
+}

@@ -90226,6 +90226,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "video-contact-sheet",
+    category: "video",
+    secondaryCategories: ["image"],
+    icon: "layout-grid",
+    tags: [
+      "video",
+      "contact-sheet",
+      "thumbnail",
+      "grid",
+      "frame",
+      "timestamp",
+      "mp4",
+      "webm",
+      "png",
+    ],
+    locales: {
+      ar: {
+        name: "شبكة صور مصغّرة من الفيديو",
+        description:
+          "أنشئ شبكة صور مصغّرة من إطارات موزّعة بالتساوي على مدة الفيديو. عاين شبكة بقياس ⁦3 × 3⁩ أو ⁦4 × 3⁩ أو ⁦4 × 4⁩ مع إمكانية إظهار توقيت اللقطات، واحفظها في صورة PNG واحدة.",
+      },
+      de: {
+        name: "Video-Kontaktabzug erstellen",
+        description:
+          "Erstelle ein Raster mit 3 × 3, 4 × 3 oder 4 × 4 Einzelbildern aus einem Video. Prüfe die zeitlich gleichmäßig verteilten Miniaturen mit optionalen Zeitstempeln und speichere das Raster als PNG.",
+      },
+      en: {
+        name: "Video Contact Sheet",
+        description:
+          "Create a video thumbnail grid from evenly spaced frames. Preview a 3 × 3, 4 × 3, or 4 × 4 contact sheet with optional timestamps and save it as one PNG.",
+      },
+      es: {
+        name: "Cuadrícula de miniaturas de video",
+        description:
+          "Crea una hoja de contactos con fotogramas de un video a intervalos regulares. Previsualiza una cuadrícula de 3 × 3, 4 × 3 o 4 × 4, con marcas de tiempo opcionales, y guárdala en un PNG.",
+      },
+      fr: {
+        name: "Créer une planche contact vidéo",
+        description:
+          "Créez une planche contact avec des vignettes prises à intervalles réguliers dans une vidéo. Vérifiez la grille de 3 × 3, 4 × 3 ou 4 × 4 avec ou sans horodatages, puis enregistrez-la en PNG.",
+      },
+      he: {
+        name: "רשת תמונות ממוזערות מסרטון",
+        description:
+          "צרו רשת תמונות ממוזערות מפריימים במרווחים שווים לאורך הסרטון. צפו ברשת בגודל ⁦3 × 3⁩, ⁦4 × 3⁩ או ⁦4 × 4⁩ עם חותמות זמן לפי בחירתכם, ושמרו אותה כקובץ PNG אחד.",
+      },
+      hi: {
+        name: "वीडियो थंबनेल ग्रिड",
+        description:
+          "वीडियो से बराबर अंतराल पर फ़्रेम लेकर थंबनेल ग्रिड बनाएँ। 3 × 3, 4 × 3 या 4 × 4 ग्रिड को टाइमस्टैम्प के साथ या बिना देखें और एक PNG फ़ाइल में सहेजें।",
+      },
+      id: {
+        name: "Kisi Thumbnail Video",
+        description:
+          "Buat kisi thumbnail dari bingkai video yang diambil dengan interval tetap. Pratinjau kisi 3 × 3, 4 × 3, atau 4 × 4 dengan penanda waktu opsional, lalu simpan sebagai satu file PNG.",
+      },
+      it: {
+        name: "Provino a contatto da video",
+        description:
+          "Crea un provino a contatto con fotogrammi presi a intervalli regolari da un video. Controlla l’anteprima della griglia 3 × 3, 4 × 3 o 4 × 4, con codici temporali facoltativi, e salvala in PNG.",
+      },
+      ja: {
+        name: "動画コンタクトシート作成",
+        description:
+          "動画から一定間隔でフレームを抽出し、サムネイル一覧を作成します。3 × 3、4 × 3、4 × 4 のレイアウトやタイムスタンプを選び、1 枚の PNG として保存できます。",
+      },
+      ko: {
+        name: "동영상 썸네일 모아보기",
+        description:
+          "동영상에서 일정한 간격으로 장면을 골라 3 × 3, 4 × 3 또는 4 × 4 썸네일 모음을 만듭니다. 타임스탬프 표시를 선택하고 한 장의 PNG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Helaian Indeks Video",
+        description:
+          "Cipta grid imej kecil daripada bingkai video yang diambil pada selang tetap. Pratonton grid 3 × 3, 4 × 3 atau 4 × 4, paparkan cap masa jika perlu dan simpan sebagai satu fail PNG.",
+      },
+      nl: {
+        name: "Contactblad van een video maken",
+        description:
+          "Maak een contactblad met videominiaturen die gelijkmatig over de video zijn verdeeld. Bekijk een raster van 3 × 3, 4 × 3 of 4 × 4 met optionele tijdcodes en sla het op als één PNG.",
+      },
+      no: {
+        name: "Lag kontaktark av en video",
+        description:
+          "Lag et rutenett av stillbilder tatt med jevne mellomrom i videoen. Forhåndsvis et kontaktark på 3 × 3, 4 × 3 eller 4 × 4 med valgfrie tidskoder, og lagre det som én PNG-fil.",
+      },
+      pl: {
+        name: "Siatka klatek wideo",
+        description:
+          "Utwórz siatkę miniatur z klatek wideo wybranych w równych odstępach czasu. Sprawdź układ 3 × 3, 4 × 3 lub 4 × 4 z opcjonalnymi znacznikami czasu i pobierz jeden plik PNG.",
+      },
+      pt: {
+        name: "Grade de miniaturas de vídeo",
+        description:
+          "Crie uma folha de contato com quadros de vídeo capturados em intervalos regulares. Confira a grade 3 × 3, 4 × 3 ou 4 × 4, com marcas de tempo opcionais, e salve tudo em um PNG.",
+      },
+      ru: {
+        name: "Сетка кадров из видео",
+        description:
+          "Создайте контактный лист из кадров видео, взятых через равные интервалы. Просмотрите сетку 3 × 3, 4 × 3 или 4 × 4 с отметками времени или без них и скачайте её одним файлом PNG.",
+      },
+      sv: {
+        name: "Skapa en kontaktkarta från en video",
+        description:
+          "Skapa ett rutnät med bildrutor som hämtas med jämna mellanrum ur en video. Förhandsgranska en kontaktkarta med 3 × 3, 4 × 3 eller 4 × 4 bilder och valfria tidskoder. Spara den som en enda PNG-fil.",
+      },
+      th: {
+        name: "สร้างตารางภาพย่อจากวิดีโอ",
+        description:
+          "ดึงเฟรมจากวิดีโอตามช่วงเวลาที่ห่างเท่า ๆ กัน แล้วจัดเป็นตารางภาพย่อ ดูตัวอย่างแบบ 3 × 3, 4 × 3 หรือ 4 × 4 เลือกแสดงเวลาของแต่ละภาพ แล้วบันทึกเป็น PNG ไฟล์เดียว",
+      },
+      tr: {
+        name: "Video Küçük Resim Izgarası",
+        description:
+          "Videodan eşit aralıklarla alınan karelerle küçük resim ızgarası oluşturun. 3 × 3, 4 × 3 veya 4 × 4 ızgarayı zaman damgalı ya da damgasız önizleyin ve tek bir PNG olarak kaydedin.",
+      },
+      vi: {
+        name: "Tạo ảnh ghép từ khung hình video",
+        description:
+          "Ghép các khung hình cách đều nhau trong video thành ảnh lưới. Xem trước bố cục 3 × 3, 4 × 3 hoặc 4 × 4, bật mốc thời gian nếu cần và lưu thành một tệp PNG.",
+      },
+      "zh-CN": {
+        name: "视频缩略图拼图",
+        description:
+          "从视频的不同时间点等间隔截帧，生成一张缩略图拼图。支持 3 × 3、4 × 3 或 4 × 4 排列，可显示时间戳，预览后下载整张 PNG。",
+      },
+      "zh-TW": {
+        name: "影片縮圖拼圖",
+        description:
+          "從影片等間隔擷取畫面，排列成 3 × 3、4 × 3 或 4 × 4 的縮圖拼圖。可加上時間戳記，預覽後將整張圖片下載為 PNG。",
+      },
+    },
+  },
+  {
     slug: "video-cropper",
     category: "video",
     icon: "crop",

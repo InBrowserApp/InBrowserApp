@@ -15,6 +15,7 @@
   "sampleError": "Örnek PDF yüklenemedi. Tekrar deneyin veya bir PDF seçin.",
   "openError": "Bu PDF doğrulanamadı. Hasarsız ve şifrelenmemiş bir kopya deneyin.",
   "protected": "Bu PDF’yi açmak için parola gerekiyor. PDF/A, dosyanın şifrelenmemiş olmasını gerektirir.",
+  "incomplete": "Bu PDF’nin tarayıcıdaki doğrulaması tamamlanamadı. Dosyayı veraPDF’nin masaüstü sürümüyle kontrol edebilirsiniz.",
   "engineError": "Doğrulama motoru başlatılamadı. Tekrar deneyin veya güncel bir tarayıcı kullanın.",
   "compliant": "{profile} profiline uygun",
   "noncompliant": "{profile} profiline uygun değil",

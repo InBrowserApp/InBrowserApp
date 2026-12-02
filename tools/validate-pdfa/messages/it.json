@@ -15,6 +15,7 @@
   "sampleError": "Impossibile caricare il PDF di esempio. Riprova o scegli un PDF.",
   "openError": "Impossibile verificare questo PDF. Prova con una copia integra e non crittografata.",
   "protected": "Per aprire questo PDF serve una password. Il formato PDF/A richiede un file non crittografato.",
+  "incomplete": "Impossibile completare la verifica di questo PDF nel browser. Puoi verificarlo con la versione desktop di veraPDF.",
   "engineError": "Impossibile avviare il motore di verifica. Riprova o usa un browser aggiornato.",
   "compliant": "Conforme a {profile}",
   "noncompliant": "Non conforme a {profile}",

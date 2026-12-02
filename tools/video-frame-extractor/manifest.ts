@@ -17,5 +17,9 @@ export const tool = defineTool({
     "zip",
   ],
   relatedGroups: ["video-track-extraction"],
-  relatedTools: ["video-audio-extractor", "video-to-gif"],
+  relatedTools: [
+    "video-contact-sheet",
+    "video-audio-extractor",
+    "video-to-gif",
+  ],
 })

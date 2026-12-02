@@ -15,6 +15,7 @@
   "sampleError": "Nie udało się wczytać przykładowego PDF-a. Spróbuj ponownie lub wybierz plik PDF.",
   "openError": "Nie udało się sprawdzić tego PDF-a. Wypróbuj nieuszkodzoną i niezaszyfrowaną kopię.",
   "protected": "Ten PDF wymaga hasła do otwarcia. Standard PDF/A wymaga pliku bez szyfrowania.",
+  "incomplete": "Nie udało się dokończyć sprawdzania tego PDF-a w przeglądarce. Możesz sprawdzić plik w aplikacji komputerowej veraPDF.",
   "engineError": "Nie udało się uruchomić silnika walidacji. Spróbuj ponownie lub użyj aktualnej przeglądarki.",
   "compliant": "Zgodny z {profile}",
   "noncompliant": "Niezgodny z {profile}",

@@ -15,6 +15,7 @@
   "sampleError": "Eksempelfilen kunne ikke lastes. Prøv igjen, eller velg en PDF.",
   "openError": "PDF-filen kunne ikke kontrolleres. Prøv en uskadet, ukryptert kopi.",
   "protected": "PDF-filen krever passord for å åpnes. PDF/A krever en ukryptert fil.",
+  "incomplete": "Kontrollen av denne PDF-filen kunne ikke fullføres i nettleseren. Du kan kontrollere den med skrivebordsversjonen av veraPDF.",
   "engineError": "Valideringsmotoren kunne ikke starte. Prøv igjen, eller bruk en oppdatert nettleser.",
   "compliant": "Oppfyller {profile}",
   "noncompliant": "Oppfyller ikke {profile}",

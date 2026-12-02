@@ -15,6 +15,7 @@
   "sampleError": "無法載入範例 PDF。請再試一次，或選擇一份 PDF。",
   "openError": "無法檢查這份 PDF。請改用未損毀且未加密的副本。",
   "protected": "開啟這份 PDF 需要密碼。PDF/A 要求檔案未加密。",
+  "incomplete": "瀏覽器中的驗證引擎未能完成這份 PDF 的檢查。可改用桌面版 veraPDF 驗證。",
   "engineError": "無法啟動驗證引擎。請再試一次，或使用最新版瀏覽器。",
   "compliant": "符合 {profile}",
   "noncompliant": "不符合 {profile}",

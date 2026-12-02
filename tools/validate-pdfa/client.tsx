@@ -7,7 +7,7 @@ import {
 } from "@workspace/ui/components/tool/tool-panel-card"
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
 import { Button } from "@workspace/ui/components/ui/button"
-import { BadgeCheck, ChevronDown, LoaderCircle } from "@workspace/ui/icons"
+import { ChevronDown, LoaderCircle, TriangleAlert } from "@workspace/ui/icons"
 import {
   isPdfaProfile,
   profileLabel,
@@ -24,8 +24,11 @@ import type { Messages } from "./types"
 
 type Input = File | "sample"
 type Job =
-  | { status: "loading" | "checking" | "cancelled" }
-  | { status: "failed"; error: ValidationError | "sampleError" }
+  | { status: "loading" | "checking" | "cancelled" | "incomplete" }
+  | {
+      status: "failed"
+      error: Exclude<ValidationError, "incomplete"> | "sampleError"
+    }
   | { status: "done"; report: Report }
 
 const sampleName = "sample-pdfa-2b.pdf"
@@ -43,11 +46,17 @@ export default function Client({
   const active = useRef<AbortController>(null)
   const worker = useRef<Worker>(null)
   const action = useRef<HTMLButtonElement>(null)
+  const desktopLink = useRef<HTMLAnchorElement>(null)
   const resultHeading = useRef<HTMLHeadingElement>(null)
   const profileId = useId()
   const hintId = useId()
   const filename = input === "sample" ? sampleName : (input?.name ?? "")
   const busy = job?.status === "loading" || job?.status === "checking"
+  const canRetry =
+    job?.status === "cancelled" ||
+    (job?.status === "failed" &&
+      (job.error === "engineError" || job.error === "sampleError"))
+  const [beforeVeraPdf, ...afterVeraPdf] = m.incomplete.split("veraPDF")
 
   function discardWorker() {
     worker.current?.terminate()
@@ -65,7 +74,11 @@ export default function Client({
   useEffect(() => {
     if (document.activeElement === document.body) {
       const target =
-        job?.status === "done" ? resultHeading.current : action.current
+        job?.status === "done"
+          ? resultHeading.current
+          : job?.status === "incomplete"
+            ? desktopLink.current
+            : action.current
       target?.focus({ preventScroll: true })
     }
   }, [job?.status])
@@ -81,8 +94,12 @@ export default function Client({
     const fail = (error: ValidationError | "sampleError") => {
       if (signal.aborted) return
       active.current = null
-      if (error === "engineError") discardWorker()
-      setJob({ status: "failed", error })
+      if (error === "engineError" || error === "incomplete") discardWorker()
+      setJob(
+        error === "incomplete"
+          ? { status: "incomplete" }
+          : { status: "failed", error }
+      )
     }
 
     let file: File
@@ -132,7 +149,6 @@ export default function Client({
       <FileDropPicker
         name={filename}
         compactName
-        icon={BadgeCheck}
         accept=".pdf,application/pdf"
         formats="PDF"
         labels={{
@@ -149,8 +165,8 @@ export default function Client({
       />
       <ToolPanelCard>
         <ToolPanelCardContent className="gap-3">
-          <div className="flex flex-wrap items-end justify-between gap-3">
-            <div className="min-w-0 grow basis-60">
+          <div className="grid min-w-0 items-end gap-3 sm:grid-cols-[minmax(0,1fr)_auto]">
+            <div className="min-w-0">
               <label
                 htmlFor={profileId}
                 className="mb-1.5 block text-sm font-medium"
@@ -183,35 +199,33 @@ export default function Client({
                 />
               </div>
             </div>
-            {input &&
-              job?.status !== "done" &&
-              !(
-                job?.status === "failed" &&
-                (job.error === "openError" || job.error === "protected")
-              ) && (
-                <Button
-                  ref={action}
-                  type="button"
-                  className="min-h-11 sm:min-h-8"
-                  variant={busy ? "outline" : "default"}
-                  onClick={() => {
-                    if (busy) {
-                      stop()
-                      setJob({ status: "cancelled" })
-                    } else {
-                      void validate(input, selection)
-                    }
-                  }}
-                >
-                  {busy ? m.cancel : m.retry}
-                </Button>
-              )}
+            {selection === "auto" && (
+              <p
+                id={hintId}
+                className="text-xs text-muted-foreground sm:col-start-1 sm:row-start-2"
+              >
+                {m.automaticHint}
+              </p>
+            )}
+            {input && (busy || canRetry) && (
+              <Button
+                ref={action}
+                type="button"
+                className="min-h-11 w-fit sm:col-start-2 sm:row-start-1 sm:min-h-8"
+                variant={busy ? "outline" : "default"}
+                onClick={() => {
+                  if (busy) {
+                    stop()
+                    setJob({ status: "cancelled" })
+                  } else {
+                    void validate(input, selection)
+                  }
+                }}
+              >
+                {busy ? m.cancel : m.retry}
+              </Button>
+            )}
           </div>
-          {selection === "auto" && (
-            <p id={hintId} className="text-xs text-muted-foreground">
-              {m.automaticHint}
-            </p>
-          )}
           {busy && (
             <p
               role="status"
@@ -236,6 +250,23 @@ export default function Client({
           )}
         </ToolPanelCardContent>
       </ToolPanelCard>
+      {job?.status === "incomplete" && (
+        <Alert role="status" className="text-start">
+          <TriangleAlert aria-hidden="true" />
+          <AlertDescription>
+            {beforeVeraPdf}
+            <a
+              ref={desktopLink}
+              href="https://verapdf.org/software/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <bdi>veraPDF</bdi>
+            </a>
+            {afterVeraPdf.join("veraPDF")}
+          </AlertDescription>
+        </Alert>
+      )}
       {job?.status === "done" && (
         <ValidationReport
           filename={filename}

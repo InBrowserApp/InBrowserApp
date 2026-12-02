@@ -2,13 +2,14 @@ import { createValidator, type Validator } from "@typfolio/verapdf-wasm"
 import wasmUrl from "@typfolio/verapdf-wasm/verapdf.wasm?gzip-url"
 import type { ValidationRequest, ValidationResponse } from "./protocol"
 import { validatePdfa, validationError } from "./validate"
+import { wasmStream } from "./wasm-stream"
 
 let engine: Promise<Validator> | undefined
 
 async function loadValidator() {
   const response = await fetch(wasmUrl)
   if (!response.ok || !response.body) throw new Error("veraPDF is unavailable")
-  const bytes = response.body.pipeThrough(new DecompressionStream("gzip"))
+  const bytes = await wasmStream(response.body)
   const wasm = await WebAssembly.compileStreaming(
     new Response(bytes, { headers: { "Content-Type": "application/wasm" } })
   )

@@ -15,6 +15,7 @@
   "sampleError": "Het PDF-voorbeeld kan niet worden geladen. Probeer het opnieuw of kies een PDF.",
   "openError": "Deze PDF kan niet worden gecontroleerd. Probeer een onbeschadigde, onversleutelde kopie.",
   "protected": "Deze PDF heeft een wachtwoord nodig. Voor PDF/A mag het bestand niet versleuteld zijn.",
+  "incomplete": "De controle van deze PDF kon niet worden voltooid in de browser. Gebruik de desktopversie van veraPDF om het bestand te controleren.",
   "engineError": "De validatie-engine kan niet worden gestart. Probeer het opnieuw of gebruik een bijgewerkte browser.",
   "compliant": "Voldoet aan {profile}",
   "noncompliant": "Voldoet niet aan {profile}",

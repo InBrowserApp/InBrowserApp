@@ -15,6 +15,7 @@
   "sampleError": "Contoh PDF tidak dapat dimuatkan. Cuba lagi atau pilih PDF.",
   "openError": "PDF ini tidak dapat disemak. Cuba salinan yang elok dan tidak disulitkan.",
   "protected": "PDF ini memerlukan kata laluan untuk dibuka. PDF/A memerlukan fail yang tidak disulitkan.",
+  "incomplete": "Semakan PDF ini tidak dapat diselesaikan dalam pelayar. Anda boleh menyemaknya dengan veraPDF versi desktop.",
   "engineError": "Enjin pengesahan tidak dapat dimulakan. Cuba lagi atau gunakan pelayar terkini.",
   "compliant": "Mematuhi {profile}",
   "noncompliant": "Tidak mematuhi {profile}",

@@ -3519,6 +3519,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Créer une planche contact vidéo",
+    slug: "video-contact-sheet",
+  },
+  {
+    category: "video",
     name: "Recadrer et faire pivoter une vidéo",
     slug: "video-cropper",
   },
