@@ -2314,6 +2314,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDFの冊子・集約印刷",
+    slug: "pdf-booklet-pages-per-sheet",
+  },
+  {
+    category: "pdf",
     name: "PDF のしおり編集ツール",
     slug: "pdf-bookmark-editor",
   },

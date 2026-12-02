@@ -2314,6 +2314,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF 소책자 및 모아 찍기",
+    slug: "pdf-booklet-pages-per-sheet",
+  },
+  {
+    category: "pdf",
     name: "PDF 책갈피 편집기",
     slug: "pdf-bookmark-editor",
   },

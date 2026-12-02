@@ -24,11 +24,15 @@ export async function openEditablePdf(file: File, signal: AbortSignal) {
 
 export async function renderEditablePage(
   page: PDFPageProxy,
-  signal: AbortSignal
+  signal: AbortSignal,
+  {
+    maxEdge = 1200,
+    intent = "display",
+  }: { maxEdge?: number; intent?: "display" | "print" } = {}
 ) {
   signal.throwIfAborted()
   const view = page.getViewport({ scale: 1 })
-  const scale = Math.min(2, 1200 / Math.max(view.width, view.height))
+  const scale = Math.min(2, maxEdge / Math.max(view.width, view.height))
   const canvas = document.createElement("canvas")
   canvas.width = Math.max(1, Math.round(view.width * scale))
   canvas.height = Math.max(1, Math.round(view.height * scale))
@@ -39,6 +43,7 @@ export async function renderEditablePage(
     viewport: view,
     transform: [1 / horizontal, 0, 0, 1 / vertical, 0, 0],
     background: "#fff",
+    intent,
   })
   const cancel = () => task.cancel()
   signal.addEventListener("abort", cancel, { once: true })

@@ -2314,6 +2314,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Buklet PDF dan Halaman per Lembar",
+    slug: "pdf-booklet-pages-per-sheet",
+  },
+  {
+    category: "pdf",
     name: "Editor Markah PDF",
     slug: "pdf-bookmark-editor",
   },

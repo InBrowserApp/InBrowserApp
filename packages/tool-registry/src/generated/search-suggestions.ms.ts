@@ -2314,6 +2314,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Buku Kecil PDF dan Halaman Setiap Helaian",
+    slug: "pdf-booklet-pages-per-sheet",
+  },
+  {
+    category: "pdf",
     name: "Penyunting Penanda Buku PDF",
     slug: "pdf-bookmark-editor",
   },

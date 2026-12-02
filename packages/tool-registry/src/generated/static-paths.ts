@@ -42506,6 +42506,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pdf-booklet-pages-per-sheet",
+    language: "ar",
+  },
+  {
+    slug: "pdf-booklet-pages-per-sheet",
+    language: "de",
+  },
+  {
+    slug: "pdf-booklet-pages-per-sheet",
+    language: "en",
+  },
+  {
+    slug: "pdf-booklet-pages-per-sheet",
+    language: "es",
+  },
+  {
+    slug: "pdf-booklet-pages-per-sheet",
+    language: "fr",
+  },
+  {
+    slug: "pdf-booklet-pages-per-sheet",
+    language: "he",
+  },
+  {
+    slug: "pdf-booklet-pages-per-sheet",
+    language: "hi",
+  },
+  {
+    slug: "pdf-booklet-pages-per-sheet",
+    language: "id",
+  },
+  {
+    slug: "pdf-booklet-pages-per-sheet",
+    language: "it",
+  },
+  {
+    slug: "pdf-booklet-pages-per-sheet",
+    language: "ja",
+  },
+  {
+    slug: "pdf-booklet-pages-per-sheet",
+    language: "ko",
+  },
+  {
+    slug: "pdf-booklet-pages-per-sheet",
+    language: "ms",
+  },
+  {
+    slug: "pdf-booklet-pages-per-sheet",
+    language: "nl",
+  },
+  {
+    slug: "pdf-booklet-pages-per-sheet",
+    language: "no",
+  },
+  {
+    slug: "pdf-booklet-pages-per-sheet",
+    language: "pl",
+  },
+  {
+    slug: "pdf-booklet-pages-per-sheet",
+    language: "pt",
+  },
+  {
+    slug: "pdf-booklet-pages-per-sheet",
+    language: "ru",
+  },
+  {
+    slug: "pdf-booklet-pages-per-sheet",
+    language: "sv",
+  },
+  {
+    slug: "pdf-booklet-pages-per-sheet",
+    language: "th",
+  },
+  {
+    slug: "pdf-booklet-pages-per-sheet",
+    language: "tr",
+  },
+  {
+    slug: "pdf-booklet-pages-per-sheet",
+    language: "vi",
+  },
+  {
+    slug: "pdf-booklet-pages-per-sheet",
+    language: "zh-CN",
+  },
+  {
+    slug: "pdf-booklet-pages-per-sheet",
+    language: "zh-TW",
+  },
+  {
     slug: "pdf-bookmark-editor",
     language: "ar",
   },

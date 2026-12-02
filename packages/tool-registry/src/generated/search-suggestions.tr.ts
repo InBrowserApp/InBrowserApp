@@ -2314,6 +2314,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF Kitapçık ve Yaprakta Çoklu Sayfa",
+    slug: "pdf-booklet-pages-per-sheet",
+  },
+  {
+    category: "pdf",
     name: "PDF Yer İmi Düzenleyici",
     slug: "pdf-bookmark-editor",
   },

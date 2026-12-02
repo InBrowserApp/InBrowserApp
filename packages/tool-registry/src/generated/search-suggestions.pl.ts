@@ -2314,6 +2314,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Broszura PDF i kilka stron na arkuszu",
+    slug: "pdf-booklet-pages-per-sheet",
+  },
+  {
+    category: "pdf",
     name: "Edytor zakładek PDF",
     slug: "pdf-bookmark-editor",
   },

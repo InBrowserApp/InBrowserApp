@@ -2314,6 +2314,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF-Broschüre und Seiten pro Blatt",
+    slug: "pdf-booklet-pages-per-sheet",
+  },
+  {
+    category: "pdf",
     name: "PDF-Lesezeichen bearbeiten",
     slug: "pdf-bookmark-editor",
   },
