@@ -11,7 +11,7 @@
   "subtitleTime": "Current subtitle time",
   "videoTime": "Correct video time",
   "timeHint": "Use two moments far apart in the same video. Enter a timestamp such as 00:02:15.500 or seconds such as 135.5.",
-  "addTimes": "Enter the correct video time for both sync points to preview the result.",
+  "addTimes": "Enter both times at each sync point to preview the result.",
   "invalidTimes": "Enter a valid timestamp or a nonnegative number of seconds.",
   "orderError": "Both times at the second sync point must be later than their first-point times.",
   "rangeError": "The corrected times are too large. Check the two time pairs.",

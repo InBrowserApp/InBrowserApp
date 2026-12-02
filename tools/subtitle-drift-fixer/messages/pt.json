@@ -11,7 +11,7 @@
   "subtitleTime": "Tempo atual da legenda",
   "videoTime": "Tempo correto no vídeo",
   "timeHint": "Use dois momentos distantes no mesmo vídeo. Insira uma marcação de tempo como 00:02:15.500 ou um número de segundos como 135.5.",
-  "addTimes": "Para ver a prévia, insira o tempo correto no vídeo nos dois pontos de sincronização.",
+  "addTimes": "Para ver a prévia, informe os dois tempos de cada ponto de sincronização.",
   "invalidTimes": "Insira uma marcação de tempo válida ou um número de segundos igual ou maior que zero.",
   "orderError": "Cada tempo do segundo ponto deve ser posterior ao tempo correspondente do primeiro.",
   "rangeError": "Os tempos corrigidos são grandes demais. Verifique os dois pares de tempos.",

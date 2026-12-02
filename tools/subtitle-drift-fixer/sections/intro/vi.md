@@ -1,7 +1,7 @@
 ## Cách đồng bộ phụ đề bị lệch dần
 
 1. Chọn tệp SRT hoặc tệp WebVTT độc lập. Công cụ điền sẵn thời điểm bắt đầu của hai đoạn phụ đề ở đầu và cuối tệp. Bạn có thể sửa các mốc này để dùng hai câu thoại dễ nhận ra.
-2. Với mỗi mốc đồng bộ, tìm đúng câu thoại đó trong video và nhập lúc câu thoại bắt đầu vào ô **Thời điểm đúng trong video**. Chọn hai thời điểm cách xa nhau trong cùng một bản dựng video.
+2. Với mỗi mốc đồng bộ, tìm khoảnh khắc tương ứng trong video rồi nhập thời điểm đó vào ô **Thời điểm đúng trong video**. Chọn hai thời điểm cách xa nhau trong cùng một bản dựng video.
 3. Đối chiếu thời gian trong bản xem trước, rồi tải tệp phụ đề đã chỉnh theo định dạng gốc. Tệp luôn ở trên thiết bị của bạn.
 
 ## Ví dụ chỉnh độ lệch tăng dần

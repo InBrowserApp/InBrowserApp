@@ -1,7 +1,7 @@
 ## So synchronisierst du Untertitel bei veränderlichem Zeitversatz
 
 1. Wähle eine SRT-Datei oder eine eigenständige WebVTT-Datei. Das Tool trägt zwei Untertitelzeiten ein, eine vom Anfang und eine vom Ende der Datei. Du kannst andere Zeiten eingeben, wenn du die zugehörigen Zeilen besser wiedererkennst.
-2. Suche für jeden Synchronisationspunkt dieselbe Zeile im Video. Gib unter **Korrekte Zeit im Video** ein, wann sie beginnen soll. Wähle zwei weit auseinanderliegende Stellen in derselben Schnittfassung.
+2. Suche für jeden Synchronisationspunkt die passende Stelle im Video und gib ihren Zeitpunkt unter **Korrekte Zeit im Video** ein. Wähle zwei weit auseinanderliegende Stellen in derselben Schnittfassung.
 3. Vergleiche die Zeiten in der Vorschau und lade die korrigierte Untertiteldatei im ursprünglichen Format herunter. Deine Datei bleibt auf deinem Gerät.
 
 ## Beispiel für einen veränderlichen Zeitversatz

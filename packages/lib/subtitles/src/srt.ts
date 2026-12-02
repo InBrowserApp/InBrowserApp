@@ -11,7 +11,7 @@ export function parseSrtOrVtt(input: string) {
   return cues.map((cue) => ({
     ...cue,
     ...srtTimes(cue),
-    text: cue.text.replace(/\n(?:[ \t]*\n)+/g, "\n"),
+    text: normalizeSrtCueText(cue.text),
   }))
 }
 
@@ -23,11 +23,15 @@ function srtTimes({ start, end }: Cue) {
   }
 }
 
+function normalizeSrtCueText(text: string) {
+  return text.replace(/\n(?:[^\S\n]*\n)+/g, "\n")
+}
+
 export function serializeSrt(cues: readonly Cue[]) {
   return cues
     .map((cue, index) => {
       const { start, end } = srtTimes(cue)
-      return `${index + 1}\n${clock(start, ",")} --> ${clock(end, ",")}\n${cue.text}\n`
+      return `${index + 1}\n${clock(start, ",")} --> ${clock(end, ",")}\n${normalizeSrtCueText(cue.text)}\n`
     })
     .join("\n")
 }

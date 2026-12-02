@@ -11,7 +11,7 @@
   "subtitleTime": "Masa sari kata semasa",
   "videoTime": "Masa video yang betul",
   "timeHint": "Gunakan dua detik yang berjauhan dalam video yang sama. Masukkan cap masa seperti 00:02:15.500 atau bilangan saat seperti 135.5.",
-  "addTimes": "Masukkan masa video yang betul bagi kedua-dua titik penyelarasan untuk melihat pratonton.",
+  "addTimes": "Masukkan kedua-dua masa bagi setiap titik penyelarasan untuk melihat pratonton.",
   "invalidTimes": "Masukkan cap masa yang sah atau bilangan saat dari 0 ke atas.",
   "orderError": "Kedua-dua masa pada titik kedua mesti lebih lewat daripada masa sepadannya pada titik pertama.",
   "rangeError": "Masa yang dibetulkan terlalu besar. Semak kedua-dua pasangan masa.",

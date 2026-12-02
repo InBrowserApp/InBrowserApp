@@ -1,7 +1,7 @@
 ## Como corrigir legendas que saem de sincronia
 
 1. Escolha um arquivo SRT ou WebVTT independente. A ferramenta preenche dois tempos atuais das legendas com base no início e no fim do arquivo. Você pode editar os tempos para usar duas falas que reconhece.
-2. Em cada ponto de sincronização, encontre a mesma fala no vídeo e informe quando ela deve começar em **Tempo correto no vídeo**. Escolha dois momentos bem distantes na mesma versão do vídeo.
+2. Em cada ponto de sincronização, encontre o momento correspondente no vídeo e informe-o em **Tempo correto no vídeo**. Escolha dois momentos bem distantes na mesma versão do vídeo.
 3. Compare os tempos na prévia e baixe as legendas corrigidas no formato original. Seu arquivo permanece no seu dispositivo.
 
 ## Exemplo de correção de um desajuste gradual

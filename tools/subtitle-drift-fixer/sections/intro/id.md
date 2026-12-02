@@ -1,7 +1,7 @@
 ## Cara memperbaiki subtitle yang makin tidak sinkron
 
 1. Pilih file SRT atau WebVTT mandiri. Alat ini mengisi dua waktu subtitle secara otomatis dari awal dan akhir file. Anda bisa mengubahnya untuk memakai dua baris yang Anda kenali.
-2. Untuk setiap titik sinkronisasi, temukan bagian video yang sesuai dengan baris subtitle itu, lalu masukkan waktu mulai yang seharusnya pada **Waktu yang benar di video**. Pilih dua momen yang berjauhan dalam versi video yang sama.
+2. Untuk setiap titik sinkronisasi, temukan momen yang sesuai di video dan masukkan waktunya pada **Waktu yang benar di video**. Pilih dua momen yang berjauhan dalam versi video yang sama.
 3. Bandingkan waktu pada pratinjau, lalu unduh subtitle hasil koreksi dalam format asli. File tetap di perangkat Anda.
 
 ## Contoh koreksi saat selisih waktu berubah

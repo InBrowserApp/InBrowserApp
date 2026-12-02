@@ -11,7 +11,7 @@
   "subtitleTime": "Altyazının mevcut zamanı",
   "videoTime": "Videodaki doğru zaman",
   "timeHint": "Aynı videodan aralarında uzun süre olan iki an seçin. 00:02:15.500 gibi bir zaman damgası veya saniye cinsinden 135.5 gibi bir değer girin.",
-  "addTimes": "Sonucu önizlemek için iki senkronizasyon noktasında da videodaki doğru zamanı girin.",
+  "addTimes": "Önizlemeyi görmek için her senkronizasyon noktasına iki zamanı da girin.",
   "invalidTimes": "Geçerli bir zaman damgası veya saniye cinsinden sıfır ya da daha büyük bir değer girin.",
   "orderError": "İkinci senkronizasyon noktasındaki iki zaman da ilk noktadaki karşılıklarından sonra olmalı.",
   "rangeError": "Düzeltilen zamanlar izin verilen aralığı aşıyor. İki zaman çiftini kontrol edin.",

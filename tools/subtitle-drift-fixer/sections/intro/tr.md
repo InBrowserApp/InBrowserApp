@@ -1,7 +1,7 @@
 ## Zamanla senkronu bozulan altyazılar nasıl düzeltilir?
 
 1. Bir SRT dosyası veya bağımsız bir WebVTT dosyası seçin. Araç, dosyanın başından ve sonundan iki altyazı zamanını otomatik olarak doldurur. Tanıdığınız iki altyazıyı kullanmak için başlangıç zamanlarını değiştirebilirsiniz.
-2. Her senkronizasyon noktası için videoda aynı satırı bulun ve ne zaman başlaması gerektiğini **Videodaki doğru zaman** alanına girin. Videonun aynı kurgusundan aralarında uzun süre olan iki an seçin.
+2. Her senkronizasyon noktası için videoda karşılık gelen anı bulun ve zamanını **Videodaki doğru zaman** alanına girin. Videonun aynı kurgusundan aralarında uzun süre olan iki an seçin.
 3. Önizlemede önceki ve sonraki zamanları karşılaştırın, ardından düzeltilen altyazıyı özgün biçiminde indirin. Dosyanız cihazınızda kalır.
 
 ## Artan zaman farkını düzeltme örneği

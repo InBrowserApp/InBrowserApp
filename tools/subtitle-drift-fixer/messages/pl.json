@@ -11,7 +11,7 @@
   "subtitleTime": "Obecny czas napisu",
   "videoTime": "Właściwy czas w filmie",
   "timeHint": "Wybierz dwa odległe od siebie momenty w tym samym filmie. Wpisz znacznik czasu, np. 00:02:15.500, lub liczbę sekund, np. 135.5.",
-  "addTimes": "Wpisz właściwy czas w filmie dla obu punktów synchronizacji, aby zobaczyć podgląd.",
+  "addTimes": "Wpisz oba czasy w każdym punkcie synchronizacji, aby zobaczyć podgląd.",
   "invalidTimes": "Wpisz poprawny znacznik czasu lub liczbę sekund od 0 wzwyż.",
   "orderError": "Oba czasy w drugim punkcie muszą być późniejsze niż odpowiadające im czasy w pierwszym.",
   "rangeError": "Skorygowane czasy są zbyt duże. Sprawdź obie pary czasów.",

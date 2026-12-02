@@ -1,7 +1,7 @@
 ## Jak zsynchronizować napisy z filmem?
 
 1. Wybierz plik SRT lub samodzielny plik WebVTT. Narzędzie wpisze czasy rozpoczęcia dwóch fragmentów napisów z początku i końca pliku. Możesz je zmienić, aby skorzystać z dwóch fragmentów, które łatwo odnajdziesz w filmie.
-2. W każdym punkcie znajdź w filmie tę samą kwestię i wpisz moment jej rozpoczęcia w polu **Właściwy czas w filmie**. Wybierz dwa odległe od siebie momenty w tej samej wersji filmu.
+2. Dla każdego punktu synchronizacji znajdź odpowiadający mu moment w filmie i wpisz go w polu **Właściwy czas w filmie**. Wybierz dwa odległe od siebie momenty w tej samej wersji filmu.
 3. Porównaj czasy w podglądzie, a następnie pobierz poprawiony plik napisów w formacie źródłowym. Plik pozostaje na Twoim urządzeniu.
 
 ## Przykład korekty narastającego przesunięcia

@@ -1,7 +1,7 @@
 ## Cara membetulkan sari kata yang semakin tersasar
 
 1. Pilih fail SRT atau WebVTT kendiri. Alat ini mengisi dua masa sari kata secara automatik daripada awal dan akhir fail. Anda boleh menukarnya kepada masa dua baris yang anda kenali.
-2. Bagi setiap titik penyelarasan, cari bahagian video yang sepadan dengan baris tersebut dan masukkan masa baris itu sepatutnya bermula dalam **Masa video yang betul**. Pilih dua detik yang berjauhan dalam suntingan video yang sama.
+2. Bagi setiap titik penyelarasan, cari detik yang sepadan dalam video dan isikan masanya dalam **Masa video yang betul**. Pilih dua detik yang berjauhan dalam suntingan video yang sama.
 3. Bandingkan masa dalam pratonton, kemudian muat turun sari kata yang dibetulkan dalam format asal. Fail anda kekal pada peranti anda.
 
 ## Contoh pelarasan apabila beza masa berubah

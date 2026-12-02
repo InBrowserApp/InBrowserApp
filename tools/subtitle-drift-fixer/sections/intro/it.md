@@ -1,7 +1,7 @@
 ## Come correggere i sottotitoli che perdono la sincronizzazione
 
 1. Scegli un file SRT o WebVTT autonomo. Lo strumento compila due tempi attuali dei sottotitoli ricavati dall’inizio e dalla fine del file. Puoi modificarli per usare due battute che riconosci.
-2. Per ciascun punto di sincronizzazione, trova la stessa battuta nel video e indica quando deve iniziare in **Tempo corretto nel video**. Scegli due momenti distanti nella stessa versione del video.
+2. Per ogni punto di sincronizzazione, trova il momento corrispondente nel video e inseriscilo in **Tempo corretto nel video**. Scegli due momenti distanti nella stessa versione del video.
 3. Confronta i tempi nell’anteprima e scarica il file dei sottotitoli corretti nel formato originale. Il file rimane sul tuo dispositivo.
 
 ## Esempio di correzione di uno sfasamento progressivo

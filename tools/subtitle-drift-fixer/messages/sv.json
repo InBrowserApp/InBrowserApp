@@ -11,7 +11,7 @@
   "subtitleTime": "Nuvarande tid i undertexten",
   "videoTime": "Rätt tid i videon",
   "timeHint": "Välj två ställen långt ifrån varandra i samma video. Ange en tidskod som 00:02:15.500 eller ett antal sekunder som 135.5.",
-  "addTimes": "Ange rätt tid i videon vid båda synkpunkterna för att förhandsgranska resultatet.",
+  "addTimes": "Ange båda tiderna för varje synkpunkt för att förhandsgranska resultatet.",
   "invalidTimes": "Ange en giltig tidskod eller ett antal sekunder som är noll eller större.",
   "orderError": "Båda tiderna vid den andra punkten måste ligga efter motsvarande tider vid den första punkten.",
   "rangeError": "De korrigerade tiderna är för stora. Kontrollera de två tidsparen.",

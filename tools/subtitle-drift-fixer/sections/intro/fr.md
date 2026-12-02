@@ -1,7 +1,7 @@
 ## Comment recaler des sous-titres qui se décalent
 
 1. Choisissez un fichier SRT ou WebVTT autonome. L’outil renseigne deux horodatages actuels à partir du début et de la fin du fichier. Vous pouvez les modifier pour utiliser deux répliques que vous reconnaissez.
-2. À chaque point de synchronisation, retrouvez la même réplique dans la vidéo et indiquez son début dans **Temps correct dans la vidéo**. Choisissez deux instants éloignés dans la même version de la vidéo.
+2. Pour chaque point de synchronisation, repérez le moment correspondant dans la vidéo et saisissez-le dans **Temps correct dans la vidéo**. Choisissez deux instants éloignés dans la même version de la vidéo.
 3. Comparez les temps dans l’aperçu, puis téléchargez les sous-titres corrigés dans leur format d’origine. Votre fichier reste sur votre appareil.
 
 ## Exemple de correction d’un décalage progressif

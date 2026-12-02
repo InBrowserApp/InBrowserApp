@@ -11,7 +11,7 @@
   "subtitleTime": "Opprinnelig underteksttid",
   "videoTime": "Riktig tid i videoen",
   "timeHint": "Velg to steder med god avstand i samme video. Angi en tidskode som 00:02:15.500 eller et antall sekunder som 135.5.",
-  "addTimes": "Angi riktig tid i videoen ved begge synkroniseringspunktene for å forhåndsvise resultatet.",
+  "addTimes": "Angi begge tidene ved hvert synkroniseringspunkt for å forhåndsvise resultatet.",
   "invalidTimes": "Angi en gyldig tidskode eller et antall sekunder fra null og oppover.",
   "orderError": "Begge tidspunktene ved det andre punktet må være senere enn de tilsvarende tidspunktene ved det første.",
   "rangeError": "De korrigerte tidspunktene er for store. Kontroller de to tidsparene.",

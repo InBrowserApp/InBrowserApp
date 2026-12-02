@@ -11,7 +11,7 @@
   "subtitleTime": "Waktu subtitle saat ini",
   "videoTime": "Waktu yang benar di video",
   "timeHint": "Gunakan dua momen yang berjauhan dalam video yang sama. Masukkan kode waktu seperti 00:02:15.500 atau jumlah detik seperti 135.5.",
-  "addTimes": "Masukkan waktu yang benar di video pada kedua titik sinkronisasi untuk melihat pratinjau.",
+  "addTimes": "Masukkan kedua waktu di setiap titik sinkronisasi untuk melihat pratinjau.",
   "invalidTimes": "Masukkan kode waktu yang valid atau jumlah detik dari nol ke atas.",
   "orderError": "Kedua waktu pada titik kedua harus lebih akhir daripada waktu pasangannya di titik pertama.",
   "rangeError": "Waktu hasil koreksi terlalu besar. Periksa kedua pasangan waktu.",

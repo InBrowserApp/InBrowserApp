@@ -1,7 +1,7 @@
 ## Slik synkroniserer du undertekster som gradvis kommer ut av synk
 
 1. Velg en SRT-fil eller en frittstående WebVTT-fil. Verktøyet fyller inn to tidspunkter fra undertekstene, ett fra begynnelsen og ett fra slutten av filen. Du kan endre dem for å bruke to linjer du kjenner igjen.
-2. Finn samme linje i videoen for hvert synkroniseringspunkt. Angi når den skal begynne under **Riktig tid i videoen**. Velg to tidspunkter med god avstand i samme klippversjon.
+2. Finn det tilsvarende tidspunktet i videoen for hvert synkroniseringspunkt og angi det under **Riktig tid i videoen**. Velg to tidspunkter med god avstand i samme klippversjon.
 3. Sammenlign tidspunktene i forhåndsvisningen og last ned den korrigerte undertekstfilen i det opprinnelige formatet. Filen blir værende på enheten din.
 
 ## Eksempel på en gradvis tidsjustering

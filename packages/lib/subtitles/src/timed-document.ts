@@ -1,20 +1,21 @@
 import { inlineVttTimestamp, readBlocks } from "./blocks"
-import { normalizeSubtitleInput, validateCues } from "./files"
+import { normalizeSubtitleLines, validateCueTiming } from "./files"
 import { SubtitleError } from "./model"
 import { clock, parseTime } from "./time"
 import type { Cue } from "./model"
 
 export function readTimedSubtitle(input: string) {
-  const text = normalizeSubtitleInput(input)
+  const text = normalizeSubtitleLines(input).trimStart().replace(/\n+$/, "")
+  if (!text) throw new SubtitleError("empty")
   const format = /^WEBVTT(?:\s|$)/.test(text) ? "vtt" : "srt"
-  const blocks = readBlocks(text, format)
+  const blocks = readBlocks(text, format, { preserveVttPayload: true })
   if (
     format === "vtt" &&
     blocks[0]!.lines.some((line) => /^X-TIMESTAMP-MAP\s*=/i.test(line))
   )
     throw new SubtitleError("unsupported")
   const cues = blocks.flatMap(({ cue }) => (cue ? [cue] : []))
-  validateCues(cues)
+  validateCueTiming(cues)
   return { format, blocks, cues }
 }
 
@@ -48,8 +49,12 @@ export function retimeSubtitle(
     lines.push(
       `${clock(start, separator)} --> ${clock(end, separator)}${block.settings}`
     )
-    const text = block.lines.slice(block.timingLine + 1).join("\n")
-    lines.push(vtt ? retimeInlineTimestamps(text, start, end, project) : text)
+    const body = block.lines.slice(block.timingLine + 1)
+    if (vtt && body.length) {
+      lines.push(retimeInlineTimestamps(body.join("\n"), start, end, project))
+    } else {
+      lines.push(...body)
+    }
     output.push(lines.join("\n"))
     cues.push({ source: cue, start, end })
   }

@@ -11,7 +11,7 @@
   "subtitleTime": "Thời điểm gốc trong phụ đề",
   "videoTime": "Thời điểm đúng trong video",
   "timeHint": "Chọn hai thời điểm cách xa nhau trong cùng một video. Nhập mốc thời gian như 00:02:15.500 hoặc số giây như 135.5.",
-  "addTimes": "Nhập thời điểm đúng trong video cho cả hai mốc đồng bộ để xem trước kết quả.",
+  "addTimes": "Nhập cả hai thời điểm cho mỗi mốc đồng bộ để xem trước kết quả.",
   "invalidTimes": "Nhập mốc thời gian hợp lệ hoặc số giây không âm.",
   "orderError": "Cả hai thời điểm ở mốc đồng bộ thứ hai phải muộn hơn thời điểm tương ứng ở mốc thứ nhất.",
   "rangeError": "Thời điểm sau khi chỉnh vượt quá giới hạn. Hãy kiểm tra lại hai cặp thời điểm.",

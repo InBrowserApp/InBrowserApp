@@ -11,7 +11,7 @@
   "subtitleTime": "Tempo attuale del sottotitolo",
   "videoTime": "Tempo corretto nel video",
   "timeHint": "Usa due momenti distanti nello stesso video. Inserisci un codice temporale come 00:02:15.500 o un numero di secondi come 135.5.",
-  "addTimes": "Per vedere l’anteprima, inserisci il tempo corretto nel video per ciascun punto di sincronizzazione.",
+  "addTimes": "Inserisci entrambi i tempi per ogni punto di sincronizzazione per vedere l’anteprima.",
   "invalidTimes": "Inserisci un codice temporale valido o un numero di secondi pari o superiore a zero.",
   "orderError": "Ciascun tempo del secondo punto deve essere successivo al tempo corrispondente del primo.",
   "rangeError": "I tempi corretti sono troppo grandi. Controlla le due coppie di tempi.",

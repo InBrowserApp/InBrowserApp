@@ -11,7 +11,7 @@
   "subtitleTime": "Aktuelle Untertitelzeit",
   "videoTime": "Korrekte Zeit im Video",
   "timeHint": "Wähle zwei Stellen im selben Video, die weit auseinanderliegen. Gib einen Zeitstempel wie 00:02:15.500 oder eine Sekundenangabe wie 135.5 ein.",
-  "addTimes": "Gib bei beiden Synchronisationspunkten die korrekte Zeit im Video ein, um die Vorschau zu sehen.",
+  "addTimes": "Gib bei jedem Synchronisationspunkt beide Zeiten ein, um die Vorschau zu sehen.",
   "invalidTimes": "Gib einen gültigen Zeitstempel oder eine Sekundenangabe von null oder mehr ein.",
   "orderError": "Beide Zeiten am zweiten Punkt müssen jeweils später liegen als die entsprechende Zeit am ersten Punkt.",
   "rangeError": "Die korrigierten Zeiten sind zu groß. Prüfe die beiden Zeitpaare.",

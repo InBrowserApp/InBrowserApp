@@ -11,7 +11,8 @@ export const inlineVttTimestamp = /<(?:\d{2,}:)?\d{2}:\d{2}\.\d{3}>/g
 
 export function readBlocks(
   content: string,
-  format: "srt" | "vtt" | "sbv" | "subviewer"
+  format: "srt" | "vtt" | "sbv" | "subviewer",
+  { preserveVttPayload = false } = {}
 ): SubtitleBlock[] {
   const text =
     format === "subviewer"
@@ -21,7 +22,9 @@ export function readBlocks(
           .replace(/\[END SUBTITLE\]/gi, "")
           .trim()
       : content
-  const blocks = text.split(/\n\s*\n/)
+  const blocks = text.split(
+    format === "vtt" && preserveVttPayload ? /\n{2,}/ : /\n\s*\n/
+  )
   return blocks.map((block, blockIndex) => {
     const lines = block.split("\n")
     if (format === "vtt") {

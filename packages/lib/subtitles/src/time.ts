@@ -34,9 +34,10 @@ export function parseTime(value: string, fps = 25, tickRate = 1): number {
 
 export function clock(ms: number, separator = ".", precision = 3) {
   const factor = 10 ** precision
-  const units = Math.round((ms * factor) / 1000)
-  const seconds = Math.floor(units / factor)
-  return `${String(Math.floor(seconds / 3600)).padStart(2, "0")}:${String(Math.floor(seconds / 60) % 60).padStart(2, "0")}:${String(seconds % 60).padStart(2, "0")}${separator}${String(units % factor).padStart(precision, "0")}`
+  const units = Math.round(ms / (1000 / factor))
+  const fraction = units % factor
+  const seconds = (units - fraction) / factor
+  return `${String(Math.floor(seconds / 3600)).padStart(2, "0")}:${String(Math.floor(seconds / 60) % 60).padStart(2, "0")}:${String(seconds % 60).padStart(2, "0")}${separator}${String(fraction).padStart(precision, "0")}`
 }
 
 export function frameClock(ms: number, fps: number) {

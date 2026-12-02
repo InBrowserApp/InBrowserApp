@@ -1,16 +1,17 @@
 import { SubtitleError, type Cue } from "./model"
 import { plainText } from "./text"
 
+export function normalizeSubtitleLines(input: string) {
+  return input.replace(/^\uFEFF/, "").replace(/\r\n?/g, "\n")
+}
+
 export function normalizeSubtitleInput(input: string) {
-  const text = input
-    .replace(/^\uFEFF/, "")
-    .replace(/\r\n?/g, "\n")
-    .trim()
+  const text = normalizeSubtitleLines(input).trim()
   if (!text) throw new SubtitleError("empty")
   return text
 }
 
-export function validateCues(cues: readonly Cue[]) {
+export function validateCueTiming(cues: readonly Cue[]) {
   if (!cues.length) throw new SubtitleError("noCues")
   if (
     cues.some(
@@ -22,6 +23,10 @@ export function validateCues(cues: readonly Cue[]) {
     )
   )
     throw new SubtitleError("timing")
+}
+
+export function validateCues(cues: readonly Cue[]) {
+  validateCueTiming(cues)
   if (cues.some((cue) => !plainText(cue.text).trim()))
     throw new SubtitleError("invalid")
 }

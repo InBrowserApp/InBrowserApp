@@ -1,6 +1,6 @@
-import { useId, useMemo, useRef, useState } from "react"
+import { useEffect, useId, useMemo, useRef, useState } from "react"
+import { flushSync } from "react-dom"
 import {
-  clock,
   decodeFile,
   plainText,
   readTimedSubtitle,
@@ -13,18 +13,16 @@ import {
   ToolPanelCardContent,
 } from "@workspace/ui/components/tool/tool-panel-card"
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
-import { Button } from "@workspace/ui/components/ui/button"
 import { Field, FieldLabel } from "@workspace/ui/components/ui/field"
 import { Input } from "@workspace/ui/components/ui/input"
-import { Captions, Clock3, Download } from "@workspace/ui/icons"
-import { downloadBlob } from "@workspace/ui/lib/download-blob"
+import { Captions, Clock3 } from "@workspace/ui/icons"
+import { TimingPreview } from "./preview"
 import { initialPoints, makeCorrection, referenceCue } from "./sync"
 import type { SyncPoints } from "./sync"
 import type englishMessages from "./messages/en.json"
 
 type Messages = typeof englishMessages
 type TimedDocument = ReturnType<typeof readTimedSubtitle>
-type Result = ReturnType<typeof retimeSubtitle>
 type Source = { id: number; file: File } & (
   | { status: "reading" }
   | { status: "error"; message: "invalid" | "encoding" }
@@ -116,9 +114,16 @@ function Editor({
   const [points, setPoints] = useState<SyncPoints>(() =>
     initialPoints(document.cues)
   )
+  const [settledPoints, setSettledPoints] = useState(points)
   const hint = useId()
-  const adjusted = useMemo(() => {
-    const correction = makeCorrection(points, language)
+
+  useEffect(() => {
+    const timer = window.setTimeout(() => setSettledPoints(points), 300)
+    return () => window.clearTimeout(timer)
+  }, [points])
+
+  const calculation = useMemo(() => {
+    const correction = makeCorrection(settledPoints, language)
     if ("problem" in correction) return correction
     try {
       const result = retimeSubtitle(document, correction.project)
@@ -126,7 +131,11 @@ function Editor({
     } catch {
       return { problem: "rangeError" as const }
     }
-  }, [document, language, points])
+  }, [document, language, settledPoints])
+  const adjusted = points === settledPoints ? calculation : undefined
+  const problem =
+    adjusted && "problem" in adjusted ? adjusted.problem : undefined
+  const result = adjusted && "output" in adjusted ? adjusted : undefined
 
   return (
     <>
@@ -155,7 +164,7 @@ function Editor({
                   {caption && (
                     <p
                       dir="auto"
-                      className="mb-2 truncate border-s-2 ps-2 text-xs text-muted-foreground"
+                      className="mb-2 line-clamp-2 border-s-2 ps-2 text-xs wrap-anywhere text-muted-foreground"
                       title={caption}
                     >
                       {caption}
@@ -181,6 +190,17 @@ function Editor({
                             aria-describedby={hint}
                             value={points[position][field]}
                             className="min-h-11 px-2 font-mono text-sm"
+                            onBlur={() => setSettledPoints(points)}
+                            onKeyDown={(event) => {
+                              if (
+                                event.key === "Tab" &&
+                                !event.shiftKey &&
+                                position === "second" &&
+                                field === "videoTime" &&
+                                points !== settledPoints
+                              )
+                                flushSync(() => setSettledPoints(points))
+                            }}
                             onChange={(event) => {
                               const value = event.currentTarget.value
                               setPoints((current) => ({
@@ -200,104 +220,22 @@ function Editor({
               )
             })}
           </div>
-          {"problem" in adjusted &&
-            (adjusted.problem === "addTimes" ? (
-              <p className="text-sm text-muted-foreground">{m.addTimes}</p>
-            ) : (
-              <Alert variant="destructive">
-                <AlertDescription>{m[adjusted.problem]}</AlertDescription>
-              </Alert>
-            ))}
+          <p
+            role="status"
+            className={problem ? "text-sm text-muted-foreground" : "sr-only"}
+          >
+            {problem ? m[problem] : result ? m.ready : ""}
+          </p>
         </ToolPanelCardContent>
       </ToolPanelCard>
-      <p role="status" className="sr-only">
-        {"output" in adjusted ? m.ready : ""}
-      </p>
-      {"output" in adjusted && (
-        <Preview
-          result={adjusted}
+      {result && (
+        <TimingPreview
+          result={result}
           format={document.format}
           name={name}
           messages={m}
         />
       )}
     </>
-  )
-}
-
-function Preview({
-  result,
-  format,
-  name,
-  messages: m,
-}: {
-  result: Result
-  format: TimedDocument["format"]
-  name: string
-  messages: Messages
-}) {
-  const { cues, output, clipped } = result
-  const omitted = cues.length > 4
-  const preview = omitted ? [...cues.slice(0, 2), ...cues.slice(-2)] : cues
-  function download() {
-    const mime =
-      format === "vtt" ? "text/vtt;charset=utf-8" : "text/plain;charset=utf-8"
-    const basename = name.replace(/\.[^.]+$/, "") || "subtitles"
-    downloadBlob(
-      new Blob([output], { type: mime }),
-      `${basename}-synced.${format}`
-    )
-  }
-
-  return (
-    <ToolPanelCard>
-      <ToolPanelCardContent className="gap-3">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <h2 className="font-heading font-medium">{m.preview}</h2>
-          <Button type="button" className="min-h-11" onClick={download}>
-            <Download data-icon="inline-start" aria-hidden="true" />
-            {m.download.replace(
-              "{format}",
-              format === "vtt" ? "WebVTT" : "SRT"
-            )}
-          </Button>
-        </div>
-        {clipped && (
-          <Alert>
-            <AlertDescription>{m.clipped}</AlertDescription>
-          </Alert>
-        )}
-        <ol className="divide-y rounded-lg border">
-          {preview.map(({ source, start, end }, index) => (
-            <li key={index} className="grid gap-2 px-3 py-2.5">
-              <p dir="auto" className="line-clamp-2 text-sm wrap-anywhere">
-                {plainText(source.text)}
-              </p>
-              <dl className="grid gap-2 text-xs sm:grid-cols-2">
-                <div>
-                  <dt className="text-muted-foreground">{m.before}</dt>
-                  <dd className="font-mono wrap-anywhere">
-                    <bdi dir="ltr">
-                      {clock(source.start)} – {clock(source.end)}
-                    </bdi>
-                  </dd>
-                </div>
-                <div>
-                  <dt className="text-muted-foreground">{m.after}</dt>
-                  <dd className="font-mono wrap-anywhere">
-                    <bdi dir="ltr">
-                      {clock(start)} – {clock(end)}
-                    </bdi>
-                  </dd>
-                </div>
-              </dl>
-            </li>
-          ))}
-        </ol>
-        {omitted && (
-          <p className="text-xs text-muted-foreground">{m.previewLimit}</p>
-        )}
-      </ToolPanelCardContent>
-    </ToolPanelCard>
   )
 }

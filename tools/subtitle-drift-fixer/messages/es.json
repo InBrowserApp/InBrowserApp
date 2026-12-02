@@ -11,7 +11,7 @@
   "subtitleTime": "Tiempo actual del subtítulo",
   "videoTime": "Tiempo correcto en el video",
   "timeHint": "Usa dos momentos bien separados del mismo video. Introduce una marca de tiempo como 00:02:15.500 o un número de segundos como 135.5.",
-  "addTimes": "Introduce el tiempo correcto del video para ambos puntos de sincronización y revisa la vista previa.",
+  "addTimes": "Introduce los dos tiempos de cada punto de sincronización para ver la vista previa.",
   "invalidTimes": "Introduce una marca de tiempo válida o un número de segundos igual o superior a cero.",
   "orderError": "Cada tiempo del segundo punto de sincronización debe ser posterior al tiempo correspondiente del primero.",
   "rangeError": "Los tiempos corregidos son demasiado grandes. Revisa los dos pares de tiempos.",

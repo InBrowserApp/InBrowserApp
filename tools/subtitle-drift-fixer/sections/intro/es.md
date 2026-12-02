@@ -1,7 +1,7 @@
 ## Cómo corregir subtítulos que se desincronizan
 
 1. Elige un archivo SRT o WebVTT independiente. La herramienta rellena dos tiempos de subtítulos a partir del principio y del final del archivo. Cámbialos si quieres usar dos líneas que reconozcas.
-2. Para cada punto de sincronización, busca la misma línea en el video e indica cuándo debe empezar en **Tiempo correcto en el video**. Elige dos momentos bien separados de la misma versión del video.
+2. Para cada punto de sincronización, busca el momento correspondiente en el video e introdúcelo en **Tiempo correcto en el video**. Elige dos momentos bien separados de la misma versión del video.
 3. Compara los tiempos en la vista previa y descarga los subtítulos corregidos en su formato original. Tu archivo permanece en tu dispositivo.
 
 ## Ejemplo de corrección de un desfase gradual

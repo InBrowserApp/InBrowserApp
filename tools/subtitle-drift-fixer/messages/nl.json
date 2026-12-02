@@ -11,7 +11,7 @@
   "subtitleTime": "Huidige ondertiteltijd",
   "videoTime": "Juiste tijd in de video",
   "timeHint": "Kies twee momenten die ver uit elkaar liggen in dezelfde video. Voer een tijdcode in, zoals 00:02:15.500, of een aantal seconden, zoals 135.5.",
-  "addTimes": "Voer bij beide synchronisatiepunten de juiste tijd in de video in om het resultaat te bekijken.",
+  "addTimes": "Vul bij elk synchronisatiepunt beide tijden in om het resultaat te bekijken.",
   "invalidTimes": "Voer een geldige tijdcode of een aantal seconden van nul of meer in.",
   "orderError": "Beide tijden bij het tweede punt moeten later zijn dan de bijbehorende tijden bij het eerste punt.",
   "rangeError": "De gecorrigeerde tijden zijn te groot. Controleer de twee tijdparen.",

@@ -1,7 +1,7 @@
 ## Zo corrigeer je ondertitels die steeds verder uit de pas lopen
 
 1. Kies een SRT-bestand of een zelfstandig WebVTT-bestand. De tool vult twee ondertiteltijden in, één aan het begin en één aan het einde van het bestand. Je kunt ze aanpassen om twee regels te gebruiken die je herkent.
-2. Zoek voor elk synchronisatiepunt dezelfde regel in de video. Vul bij **Juiste tijd in de video** in wanneer die moet beginnen. Kies twee momenten die ver uit elkaar liggen in dezelfde montage.
+2. Zoek voor elk synchronisatiepunt het bijbehorende moment in de video en vul het in bij **Juiste tijd in de video**. Kies twee momenten die ver uit elkaar liggen in dezelfde montage.
 3. Vergelijk de tijden in het voorbeeld en download het gecorrigeerde ondertitelbestand in het oorspronkelijke formaat. Je bestand blijft op je apparaat.
 
 ## Voorbeeld van een geleidelijke tijdcorrectie

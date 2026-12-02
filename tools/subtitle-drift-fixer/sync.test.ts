@@ -1,4 +1,11 @@
-import { readTimedSubtitle, retimeSubtitle } from "@workspace/subtitles"
+import {
+  clock,
+  parseSrtOrVtt,
+  parseTime,
+  readTimedSubtitle,
+  retimeSubtitle,
+  serializeSrt,
+} from "@workspace/subtitles"
 import { expect, it } from "vitest"
 import { initialPoints, makeCorrection, referenceCue } from "./sync"
 import type { SyncPoints } from "./sync"
@@ -24,10 +31,17 @@ it("corrects offset and drift from two exact time pairs", () => {
   expect(apply(7200000)).toBe(7344800)
   const offset = project(points("10", "11", "100", "101"))
   expect(offset(60000)).toBe(61000)
+  expect(project(points("0", "0", "50", "50.001"))(25000)).toBe(25001)
+  expect(project(points("0", "0", "226176.040", "208956.540"))(175286431)).toBe(
+    161941319
+  )
 })
 
 it("accepts localized digits and reports missing, invalid, or reversed pairs", () => {
   expect(project(points("١٠", "١١", "١:٥٠", "١١٣"), "ar")(60000)).toBe(62000)
+  expect(project(points("١٠", "١١.٥", "١١٠", "٠١:٥٣.٥٠٠"), "ar")(60000)).toBe(
+    62500
+  )
   expect(
     project(points("１０", "１１", "１：５０", "１１３"), "ja")(60000)
   ).toBe(62000)
@@ -107,6 +121,23 @@ it("keeps WebVTT metadata, IDs, settings, and moves inline markers", () => {
   expect(clipped.clipped).toBe(true)
 })
 
+it("keeps short positive cues and reports clipping before zero", () => {
+  const apply = project(points("1", "0", "11", "1"))
+  const positive = readTimedSubtitle(
+    "1\n00:00:01,001 --> 00:00:01,002\nKeep this cue"
+  )
+  const result = retimeSubtitle(positive, apply)
+  expect(result.clipped).toBe(false)
+  expect(result.cues.map(({ start, end }) => [start, end])).toEqual([[0, 1]])
+
+  const crossing = readTimedSubtitle(
+    "1\n00:00:00,999 --> 00:00:01,500\nClip the beginning"
+  )
+  const clipped = retimeSubtitle(crossing, apply)
+  expect(clipped.clipped).toBe(true)
+  expect(clipped.cues.map(({ start, end }) => [start, end])).toEqual([[0, 50]])
+})
+
 it("rejects transport-mapped segments and out-of-range corrected times", () => {
   const text =
     "WEBVTT\nX-TIMESTAMP-MAP=MPEGTS:900000,LOCAL:00:00:00.000\n\n" +
@@ -116,4 +147,55 @@ it("rejects transport-mapped segments and out-of-range corrected times", () => {
   expect(() =>
     retimeSubtitle(document, (time) => time * Number.MAX_SAFE_INTEGER)
   ).toThrow(RangeError)
+})
+
+it("preserves whitespace payload and empty WebVTT cues when retiming", () => {
+  const document = readTimedSubtitle(
+    "WEBVTT\n\n00:01.000 --> 00:03.000\nFirst\n  \nSecond\n\u00a0\nThird\n\n" +
+      "00:04.000 --> 00:05.000\n"
+  )
+  const result = retimeSubtitle(document, (time) => time + 500)
+  expect(result.output).toContain("First\n  \nSecond\n\u00a0\nThird")
+  expect(
+    readTimedSubtitle(result.output).cues.map(({ start, end }) => [start, end])
+  ).toEqual([
+    [1500, 3500],
+    [4500, 5500],
+  ])
+  expect(parseSrtOrVtt(serializeSrt(document.cues.slice(0, 1)))[0]?.text).toBe(
+    "First\nSecond\nThird"
+  )
+  expect(
+    parseSrtOrVtt(
+      "WEBVTT\n  \n00:01.000 --> 00:02.000\nFirst\n  \nsecond\n" +
+        "00:03.000 --> 00:04.000\nSecond"
+    ).map(({ text }) => text)
+  ).toEqual(["First", "Second"])
+  expect(
+    parseSrtOrVtt(
+      "WEBVTT\n\n00:01.000 --> 00:02.000\nFirst\n  \nNOTE comment\nMore comment\n\n" +
+        "00:03.000 --> 00:04.000\nSecond"
+    ).map(({ text }) => text)
+  ).toEqual(["First", "Second"])
+})
+
+it("writes distinct start and end stamps near the safe millisecond boundary", () => {
+  const document = readTimedSubtitle(
+    "1\n00:00:00,000 --> 00:00:00,001\nOne millisecond"
+  )
+  const apply = project(
+    points("0", "2501999792:58:56.021", "1", "2501999792:58:57.021")
+  )
+  const result = retimeSubtitle(document, apply)
+  expect(result.output).toContain(
+    "2501999792:58:56,021 --> 2501999792:58:56,022"
+  )
+  expect(readTimedSubtitle(result.output).cues[0]?.end).toBe(apply(0) + 1)
+  for (const delta of [0, 1, 2, 997]) {
+    const time = Number.MAX_SAFE_INTEGER - delta
+    expect(parseTime(clock(time))).toBe(time)
+  }
+  expect(
+    project(points("0", "9007199254740.892", "1", "9007199254740.991"))(0)
+  ).toBe(9007199254740892)
 })

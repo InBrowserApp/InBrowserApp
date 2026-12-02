@@ -1,7 +1,7 @@
 ## How to fix subtitles that drift out of sync
 
 1. Choose an SRT or standalone WebVTT file. The tool fills in two current subtitle times from the beginning and end of the file. You can edit them to use two lines you recognize.
-2. For each sync point, find the same line in the video and enter when it should begin in **Correct video time**. Choose two moments far apart in the same cut.
+2. For each sync point, find the corresponding moment in the video and enter it in **Correct video time**. Choose two moments far apart in the same cut.
 3. Compare the timing preview, then download the corrected subtitle file in the original format. Your file stays on your device.
 
 ## Example of a gradual timing correction

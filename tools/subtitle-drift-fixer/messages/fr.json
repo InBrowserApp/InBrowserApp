@@ -11,7 +11,7 @@
   "subtitleTime": "Horodatage actuel du sous-titre",
   "videoTime": "Temps correct dans la vidéo",
   "timeHint": "Choisissez deux instants éloignés dans la même vidéo. Saisissez un horodatage comme 00:02:15.500 ou un nombre de secondes comme 135.5.",
-  "addTimes": "Pour afficher l’aperçu, saisissez le temps correct dans la vidéo aux deux points de synchronisation.",
+  "addTimes": "Saisissez les deux temps à chaque point de synchronisation pour afficher l’aperçu.",
   "invalidTimes": "Saisissez un horodatage valide ou un nombre de secondes supérieur ou égal à zéro.",
   "orderError": "Les deux temps du second point doivent être postérieurs aux temps correspondants du premier.",
   "rangeError": "Les temps corrigés sont trop grands. Vérifiez les deux paires de temps.",
