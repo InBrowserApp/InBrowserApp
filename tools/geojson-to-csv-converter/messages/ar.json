@@ -18,5 +18,6 @@
   "rows": "الصفوف",
   "columns": "الأعمدة",
   "limited": "تعرض المعاينة الصفوف الأولى وعددها {count}. يحتوي ملف CSV على جميع الصفوف.",
-  "download": "تنزيل CSV"
+  "download": "تنزيل CSV",
+  "escapeFormulas": "تصدير الصيغ كنص"
 }

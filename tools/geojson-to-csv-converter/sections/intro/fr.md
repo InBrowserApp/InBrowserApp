@@ -9,3 +9,5 @@ Le convertisseur crée une colonne pour chaque propriété, même si elle n’ap
 ## Ouvrir le CSV dans un tableur ou un SIG
 
 Utilisez le CSV dans Excel, LibreOffice, QGIS ou un script de traitement des données. Dans un tableur, importez les colonnes d’identifiants en tant que texte pour conserver tous leurs chiffres. L’aperçu montre les premières lignes pour une vérification rapide. Le fichier est créé dans votre navigateur et contient toutes les lignes.
+
+Lorsqu’un nom de propriété ou une valeur textuelle ressemble à une formule de tableur, le CSV ajoute par défaut une apostrophe devant ce texte. Décochez **Traiter les formules comme du texte** pour exporter le texte d’origine.

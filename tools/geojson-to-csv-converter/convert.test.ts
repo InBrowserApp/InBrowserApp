@@ -50,7 +50,24 @@ describe("convertGeoJson", () => {
 
     expect(result.count).toBe(25)
     expect(result.preview).toHaveLength(20)
+    expect(result.originalOutput).toBeUndefined()
     expect(await csvText(result.output)).toMatch(/\r\n23\r\n24\r\n$/)
+  })
+
+  it("escapes formula-like text in spreadsheet exports and retains an exact alternative", async () => {
+    const result = convertGeoJson(`{
+      "type": "Feature", "properties": {
+        "=a": "=2+3", "'=a": "@B", "full-width": "＋some text", "measurement": -3.0e+21
+      }
+    }`)
+
+    expect(result.preview).toEqual([["=2+3", "@B", "＋some text", "-3.0e+21"]])
+    expect(await csvText(result.output)).toBe(
+      "'=a,''=a,full-width,measurement\r\n'=2+3,'@B,'＋some text,-3.0e+21\r\n"
+    )
+    expect(await csvText(result.originalOutput!)).toBe(
+      "=a,'=a,full-width,measurement\r\n=2+3,@B,＋some text,-3.0e+21\r\n"
+    )
   })
 
   it("accepts a single feature and distinguishes an empty table from invalid input", async () => {

@@ -9,3 +9,5 @@ Der Konverter legt eine Spalte auch dann an, wenn das Attribut nur in einigen Ob
 ## CSV in einer Tabellenkalkulation oder einem GIS öffnen
 
 Verwende die CSV in Excel, LibreOffice, QGIS oder einem Skript zur Datenverarbeitung. Importiere Spalten mit IDs als Text, wenn du in der Tabellenkalkulation jede Ziffer erhalten möchtest. Die Vorschau zeigt die ersten Zeilen zur schnellen Kontrolle. Die Datei enthält alle Zeilen und wird in deinem Browser erstellt.
+
+Wenn ein Eigenschaftsname oder Textwert wie eine Tabellenformel aussieht, stellt der CSV-Export standardmäßig einen Apostroph voran. Deaktiviere **Tabellenformeln als Text behandeln**, um den ursprünglichen Text zu exportieren.

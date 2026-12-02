@@ -9,3 +9,5 @@ Il convertitore crea una colonna per ogni proprietà, anche se compare solo in a
 ## Aprire il CSV in un foglio di calcolo o in un GIS
 
 Usa il CSV in Excel, LibreOffice, QGIS o in uno script di elaborazione dei dati. In un foglio di calcolo, importa le colonne degli identificativi come testo per conservare tutte le cifre. L’anteprima mostra le prime righe per un controllo rapido. Il file viene generato nel browser e contiene tutte le righe.
+
+Se il nome di una proprietà o un valore testuale assomiglia a una formula di un foglio di calcolo, nel CSV viene aggiunto un apostrofo all’inizio per impostazione predefinita. Deseleziona **Tratta le formule come testo** per esportare il testo originale.

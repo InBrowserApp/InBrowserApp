@@ -18,5 +18,6 @@
   "rows": "Rijen",
   "columns": "Kolommen",
   "limited": "De eerste {count} rijen zijn zichtbaar. Het downloadbestand bevat alle rijen.",
-  "download": "CSV downloaden"
+  "download": "CSV downloaden",
+  "escapeFormulas": "Formules als tekst behandelen"
 }

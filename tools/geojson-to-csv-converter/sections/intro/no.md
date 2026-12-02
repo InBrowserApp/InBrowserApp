@@ -9,3 +9,5 @@ Konvertereren tar med en kolonne selv om attributtet bare finnes i noen objekter
 ## Åpne CSV-filen i et regneark eller GIS
 
 Bruk CSV-filen i Excel, LibreOffice, QGIS eller et skript for databehandling. Importer kolonner med ID-er som tekst hvis du vil beholde hvert siffer i et regneark. Forhåndsvisningen viser de første radene, slik at du raskt kan sjekke tabellen. Filen genereres i nettleseren og inneholder alle radene.
+
+Hvis et egenskapsnavn eller en tekstverdi ser ut som en regnearkformel, setter CSV-eksporten som standard en apostrof foran teksten. Fjern avmerkingen for **Behandle formler som tekst** for å eksportere den opprinnelige teksten.

@@ -18,5 +18,6 @@
   "rows": "Wiersze",
   "columns": "Kolumny",
   "limited": "Podgląd pokazuje początek tabeli. Liczba widocznych wierszy to {count}. Pobierany plik zawiera wszystkie wiersze.",
-  "download": "Pobierz CSV"
+  "download": "Pobierz CSV",
+  "escapeFormulas": "Zapisuj formuły jako tekst"
 }

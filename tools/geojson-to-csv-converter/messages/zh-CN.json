@@ -18,5 +18,6 @@
   "rows": "行",
   "columns": "列",
   "limited": "显示前 {count} 行。下载文件包含所有行。",
-  "download": "下载 CSV"
+  "download": "下载 CSV",
+  "escapeFormulas": "转义电子表格公式"
 }

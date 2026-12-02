@@ -7,11 +7,13 @@ export type Reply =
 
 self.onmessage = async ({ data }: MessageEvent<File | string>) => {
   try {
-    self.postMessage(
-      convertGeoJson(
-        typeof data === "string" ? data : await data.text()
-      ) satisfies Reply
-    )
+    const text =
+      typeof data === "string"
+        ? data
+        : new TextDecoder("utf-8", { fatal: true }).decode(
+            await data.arrayBuffer()
+          )
+    self.postMessage(convertGeoJson(text) satisfies Reply)
   } catch (error) {
     self.postMessage(
       (error instanceof NoPropertiesError

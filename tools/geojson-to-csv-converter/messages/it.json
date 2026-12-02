@@ -18,5 +18,6 @@
   "rows": "Righe",
   "columns": "Colonne",
   "limited": "Sono visualizzate le prime {count} righe. Il file scaricato contiene tutte le righe.",
-  "download": "Scarica CSV"
+  "download": "Scarica CSV",
+  "escapeFormulas": "Tratta le formule come testo"
 }

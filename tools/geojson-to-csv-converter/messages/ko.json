@@ -18,5 +18,6 @@
   "rows": "행",
   "columns": "열",
   "limited": "처음 {count}개 행을 표시합니다. 다운로드에는 모든 행이 포함됩니다.",
-  "download": "CSV 다운로드"
+  "download": "CSV 다운로드",
+  "escapeFormulas": "스프레드시트 수식 이스케이프"
 }

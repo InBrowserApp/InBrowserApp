@@ -9,3 +9,5 @@ Konwerter uwzględnia kolumnę, nawet jeśli dany atrybut występuje tylko w nie
 ## Otwieranie pliku CSV w arkuszu kalkulacyjnym lub GIS
 
 Użyj pliku CSV w Excelu, LibreOffice, QGIS lub skrypcie przetwarzającym dane. Podczas importowania do arkusza kalkulacyjnego ustaw typ tekstowy dla kolumn z identyfikatorami, jeśli chcesz zachować każdą cyfrę. Podgląd pokazuje pierwsze wiersze do szybkiego sprawdzenia. Plik zawiera wszystkie wiersze i jest tworzony w przeglądarce.
+
+Jeśli nazwa atrybutu lub wartość tekstowa wygląda jak formuła arkusza, konwerter domyślnie dodaje na jej początku apostrof w pobieranym pliku. Wyłącz opcję **Zapisuj formuły jako tekst**, aby wyeksportować oryginalny tekst.

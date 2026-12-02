@@ -9,3 +9,5 @@ O conversor cria uma coluna para cada propriedade, mesmo que ela apareça em ape
 ## Abrir o CSV em uma planilha ou em um SIG
 
 Use o CSV no Excel, no LibreOffice, no QGIS ou em um script de processamento de dados. Ao abrir em uma planilha, importe as colunas de identificadores como texto para preservar todos os dígitos. A prévia mostra as primeiras linhas para uma conferência rápida. O arquivo é gerado no navegador e contém todas as linhas.
+
+Quando o nome de uma propriedade ou um valor de texto se parece com uma fórmula de planilha, o CSV acrescenta um apóstrofo no início por padrão. Desmarque **Tratar fórmulas como texto** para exportar o texto original.

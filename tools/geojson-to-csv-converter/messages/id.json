@@ -18,5 +18,6 @@
   "rows": "Jumlah baris",
   "columns": "Jumlah kolom",
   "limited": "Menampilkan {count} baris pertama. Berkas unduhan mencakup semua baris.",
-  "download": "Unduh CSV"
+  "download": "Unduh CSV",
+  "escapeFormulas": "Perlakukan rumus spreadsheet sebagai teks"
 }

@@ -1,5 +1,7 @@
-import { useId } from "react"
+import { useId, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
+import { Checkbox } from "@workspace/ui/components/ui/checkbox"
+import { Label } from "@workspace/ui/components/ui/label"
 import { Download } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import type { Messages } from "./client"
@@ -16,9 +18,11 @@ export function Preview({
   messages: Messages
   lang: string
 }) {
-  const { columns, preview, count, output } = result
+  const { columns, preview, count, output, originalOutput } = result
+  const [escapeFormulas, setEscapeFormulas] = useState(true)
   const number = new Intl.NumberFormat(lang)
   const heading = useId()
+  const escapeId = useId()
   return (
     <div
       data-suppress-language-suggestion
@@ -47,12 +51,27 @@ export function Preview({
         <Button
           type="button"
           className="w-full sm:w-auto"
-          onClick={() => downloadBlob(output, filename)}
+          onClick={() =>
+            downloadBlob(
+              escapeFormulas ? output : (originalOutput ?? output),
+              filename
+            )
+          }
         >
           <Download aria-hidden="true" data-icon="inline-start" />
           {m.download}
         </Button>
       </div>
+      {originalOutput && (
+        <div className="flex items-center gap-2">
+          <Checkbox
+            id={escapeId}
+            checked={escapeFormulas}
+            onCheckedChange={(value) => setEscapeFormulas(value === true)}
+          />
+          <Label htmlFor={escapeId}>{m.escapeFormulas}</Label>
+        </div>
+      )}
       <div
         role="region"
         aria-labelledby={heading}
@@ -69,7 +88,9 @@ export function Preview({
                   scope="col"
                   className="px-3 py-2 text-start font-medium"
                 >
-                  <bdi>{column}</bdi>
+                  <bdi className="block w-max max-w-52 wrap-anywhere whitespace-pre-wrap">
+                    {column}
+                  </bdi>
                 </th>
               ))}
             </tr>
@@ -80,9 +101,11 @@ export function Preview({
                 {row.map((value, column) => (
                   <td
                     key={column}
-                    className="max-w-60 min-w-24 px-3 py-2 font-mono text-xs wrap-anywhere whitespace-pre-wrap"
+                    className="min-w-24 px-3 py-2 font-mono text-xs"
                   >
-                    <bdi>{value}</bdi>
+                    <bdi className="block w-max max-w-52 wrap-anywhere whitespace-pre-wrap">
+                      {value}
+                    </bdi>
                   </td>
                 ))}
               </tr>

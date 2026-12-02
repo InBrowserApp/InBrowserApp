@@ -18,5 +18,6 @@
   "rows": "列",
   "columns": "欄",
   "limited": "顯示前 {count} 列。下載檔案包含所有列。",
-  "download": "下載 CSV"
+  "download": "下載 CSV",
+  "escapeFormulas": "跳脫試算表公式"
 }

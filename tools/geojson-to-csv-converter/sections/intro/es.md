@@ -9,3 +9,5 @@ El conversor crea una columna para cada propiedad, aunque solo aparezca en algun
 ## Abrir el CSV en una hoja de cálculo o un SIG
 
 Usa el CSV en Excel, LibreOffice, QGIS o un script de procesamiento de datos. En una hoja de cálculo, importa las columnas de identificadores como texto si necesitas conservar todos los dígitos. La vista previa muestra las primeras filas para facilitar la revisión. El archivo se genera en tu navegador e incluye todas las filas.
+
+Si el nombre de una propiedad o un valor de texto parece una fórmula de hoja de cálculo, el CSV añade un apóstrofo delante de forma predeterminada. Desmarca **Tratar las fórmulas como texto** para exportar el texto original.

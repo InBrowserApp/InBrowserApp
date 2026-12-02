@@ -18,5 +18,6 @@
   "rows": "Rader",
   "columns": "Kolonner",
   "limited": "Viser de første {count} radene. Den nedlastede filen inneholder alle radene.",
-  "download": "Last ned CSV"
+  "download": "Last ned CSV",
+  "escapeFormulas": "Behandle formler som tekst"
 }

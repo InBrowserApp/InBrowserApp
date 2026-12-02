@@ -18,5 +18,6 @@
   "rows": "Zeilen",
   "columns": "Spalten",
   "limited": "Die Vorschau zeigt die ersten {count} Zeilen. Die heruntergeladene Datei enthält alle Zeilen.",
-  "download": "CSV herunterladen"
+  "download": "CSV herunterladen",
+  "escapeFormulas": "Tabellenformeln als Text behandeln"
 }

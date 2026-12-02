@@ -1,17 +1,9 @@
-import { serializeCsv } from "@workspace/record-csv/table"
+import { serializeCsvRow } from "@workspace/record-csv/table"
 import { isLosslessNumber, parse, stringify } from "lossless-json"
-import type { CsvFormat } from "@workspace/record-csv/table"
 
 const previewRows = 20
-const csvFormat: CsvFormat = {
-  delimiter: ",",
-  linebreak: "\r\n",
-  finalLinebreak: true,
-  directive: "",
-  encoding: "utf-8",
-  bom: true,
-  extension: "csv",
-}
+const formulaPrefix = /^['=+@\t\r\n\uFF1D\uFF0B\uFF0D\uFF20-]/u
+const csvType = { type: "text/csv;charset=utf-8" }
 
 export class NoPropertiesError extends Error {}
 
@@ -53,17 +45,41 @@ export function convertGeoJson(text: string) {
     for (const key of Object.keys(record)) keys.add(key)
   const columns = [...keys]
   if (!columns.length) throw new NoPropertiesError("No feature properties")
-  const parts = ["\uFEFF", serializeCsv([columns], undefined, csvFormat)]
+  const parts = ["\uFEFF"]
+  const originalRows = new Map<number, string>()
   const preview: string[][] = []
+
+  function appendRow(values: unknown[]) {
+    const row = values.map(cell)
+    const escaped = row.map((text, index) =>
+      typeof values[index] === "string" && formulaPrefix.test(text)
+        ? "'" + text
+        : text
+    )
+    if (escaped.some((text, index) => text !== row[index])) {
+      originalRows.set(parts.length, serializeCsvRow(row, ",") + "\r\n")
+    }
+    parts.push(serializeCsvRow(escaped, ",") + "\r\n")
+    return row
+  }
+
+  appendRow(columns)
   for (const record of records) {
-    const row = columns.map((key) =>
-      Object.hasOwn(record, key) ? cell(record[key]) : ""
+    const row = appendRow(
+      columns.map((key) =>
+        Object.hasOwn(record, key) ? record[key] : undefined
+      )
     )
     if (preview.length < previewRows) preview.push(row)
-    parts.push(serializeCsv([row], undefined, csvFormat))
   }
   return {
-    output: new Blob(parts, { type: "text/csv;charset=utf-8" }),
+    output: new Blob(parts, csvType),
+    originalOutput: originalRows.size
+      ? new Blob(
+          parts.map((part, i) => originalRows.get(i) ?? part),
+          csvType
+        )
+      : undefined,
     columns,
     preview,
     count: records.length,

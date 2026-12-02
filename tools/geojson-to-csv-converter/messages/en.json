@@ -18,5 +18,6 @@
   "rows": "Rows",
   "columns": "Columns",
   "limited": "Showing the first {count} rows. The download includes every row.",
-  "download": "Download CSV"
+  "download": "Download CSV",
+  "escapeFormulas": "Escape spreadsheet formulas"
 }

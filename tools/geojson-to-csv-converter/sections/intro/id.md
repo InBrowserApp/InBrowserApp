@@ -9,3 +9,5 @@ Konverter tetap menyertakan kolom meski atributnya hanya ada pada beberapa fitur
 ## Buka CSV di spreadsheet atau aplikasi GIS
 
 Gunakan CSV di Excel, LibreOffice, QGIS, atau skrip pengolahan data. Saat mengimpor ke spreadsheet, atur kolom pengenal sebagai teks jika Anda perlu mempertahankan setiap digit. Pratinjau menampilkan beberapa baris pertama agar Anda dapat memeriksanya dengan cepat. Berkas yang dibuat di browser Anda mencakup semua baris.
+
+Jika nama atribut atau nilai teks menyerupai rumus spreadsheet, opsi **Perlakukan rumus spreadsheet sebagai teks** akan muncul dan sudah dicentang. Berkas unduhan menambahkan tanda petik tunggal di awal teks tersebut. Hapus centang untuk mengekspor teks asli.

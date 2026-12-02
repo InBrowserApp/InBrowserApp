@@ -18,5 +18,6 @@
   "rows": "Số hàng",
   "columns": "Số cột",
   "limited": "Đang hiển thị {count} hàng đầu tiên. Tệp tải xuống chứa tất cả các hàng.",
-  "download": "Tải CSV"
+  "download": "Tải CSV",
+  "escapeFormulas": "Ngăn bảng tính thực thi công thức"
 }

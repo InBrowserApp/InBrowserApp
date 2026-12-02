@@ -9,3 +9,5 @@ Konverteraren tar med en kolumn även om attributet bara finns i vissa objekt. V
 ## Öppna CSV-filen i ett kalkylprogram eller GIS
 
 Använd CSV-filen i Excel, LibreOffice, QGIS eller ett skript för databehandling. Importera kolumner med identifierare som text i kalkylprogrammet om du behöver bevara varje siffra. Förhandsvisningen visar de första raderna för en snabb kontroll. Filen skapas i din webbläsare och innehåller alla rader.
+
+Om ett attributnamn eller textvärde ser ut som en kalkylbladsformel lägger CSV-exporten som standard till en apostrof före texten. Avmarkera **Behandla formler som text** för att exportera den ursprungliga texten.

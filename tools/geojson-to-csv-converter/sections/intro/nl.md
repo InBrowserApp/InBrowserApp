@@ -9,3 +9,5 @@ De converter voegt ook een kolom toe als het attribuut maar bij een deel van de 
 ## Het CSV-bestand in een spreadsheet of GIS openen
 
 Gebruik de CSV in Excel, LibreOffice, QGIS of een script voor gegevensverwerking. Importeer kolommen met ID’s als tekst als je in een spreadsheet alle cijfers wilt behouden. Het tabelvoorbeeld toont de eerste rijen voor een snelle controle. Het bestand wordt in je browser gemaakt en bevat alle rijen.
+
+Als een eigenschapsnaam of tekstwaarde op een spreadsheetformule lijkt, zet de CSV-export er standaard een apostrof voor. Schakel **Formules als tekst behandelen** uit om de oorspronkelijke tekst te exporteren.

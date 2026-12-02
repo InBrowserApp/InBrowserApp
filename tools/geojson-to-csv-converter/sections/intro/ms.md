@@ -9,3 +9,5 @@ Penukar menyertakan lajur walaupun atribut itu hanya ada pada sesetengah ciri. N
 ## Buka CSV dalam hamparan atau perisian GIS
 
 Gunakan CSV dalam Excel, LibreOffice, QGIS atau skrip pemprosesan data. Apabila mengimport ke dalam hamparan, tetapkan lajur pengenal sebagai teks jika semua digit perlu dikekalkan. Pratonton memaparkan beberapa baris pertama untuk semakan ringkas. Fail dijana dalam pelayar anda dan mengandungi semua baris.
+
+Jika nama atribut atau nilai teks menyerupai formula hamparan, pilihan **Jadikan formula hamparan sebagai teks** akan muncul dan ditandakan secara lalai. Fail muat turun menambahkan tanda petik tunggal pada awal teks tersebut. Nyahtandakan pilihan ini untuk mengeksport teks asal.

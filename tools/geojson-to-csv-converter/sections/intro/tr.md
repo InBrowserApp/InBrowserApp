@@ -9,3 +9,5 @@ Dönüştürücü, bir öznitelik yalnızca bazı detaylarda bulunuyorsa bile on
 ## CSV’yi bir elektronik tabloda veya CBS uygulamasında açma
 
 CSV dosyasını Excel, LibreOffice, QGIS veya bir veri işleme betiğinde kullanın. Kimliklerin tüm basamaklarını korumak için elektronik tabloya içe aktarırken kimlik sütunlarını metin olarak ayarlayın. Önizleme, hızlı kontrol için ilk satırları gösterir. Dosya tarayıcınızda oluşturulur ve tüm satırları içerir.
+
+Bir öznitelik adı veya metin değeri e-tablo formülüne benziyorsa, indirilen dosyada varsayılan olarak başına kesme işareti eklenir. Özgün metni dışa aktarmak için **Formülleri metin olarak işle** seçeneğini kapatın.

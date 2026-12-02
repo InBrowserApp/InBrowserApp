@@ -18,5 +18,6 @@
   "rows": "Satırlar",
   "columns": "Sütunlar",
   "limited": "İlk {count} satır gösteriliyor. İndirilen dosya tüm satırları içerir.",
-  "download": "CSV indir"
+  "download": "CSV indir",
+  "escapeFormulas": "Formülleri metin olarak işle"
 }

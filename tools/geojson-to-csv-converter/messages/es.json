@@ -18,5 +18,6 @@
   "rows": "Filas",
   "columns": "Columnas",
   "limited": "Se muestran las primeras {count} filas. La descarga incluye todas las filas.",
-  "download": "Descargar CSV"
+  "download": "Descargar CSV",
+  "escapeFormulas": "Tratar las fórmulas como texto"
 }

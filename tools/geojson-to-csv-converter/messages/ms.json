@@ -18,5 +18,6 @@
   "rows": "Bilangan baris",
   "columns": "Bilangan lajur",
   "limited": "Memaparkan {count} baris pertama. Fail muat turun mengandungi semua baris.",
-  "download": "Muat turun CSV"
+  "download": "Muat turun CSV",
+  "escapeFormulas": "Jadikan formula hamparan sebagai teks"
 }

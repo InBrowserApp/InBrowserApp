@@ -9,3 +9,5 @@ The converter includes a column even when it appears in only some features. Miss
 ## Open the CSV in a spreadsheet or GIS
 
 Use the CSV in Excel, LibreOffice, QGIS, or a data-processing script. In a spreadsheet, import identifier columns as text if you need to keep every digit. The table preview shows the first rows for a quick check. The file includes all rows and is generated in your browser.
+
+When a property name or text value looks like a spreadsheet formula, the download prefixes it with an apostrophe by default. Clear **Escape spreadsheet formulas** to export the original text.

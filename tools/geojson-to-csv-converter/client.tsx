@@ -110,6 +110,8 @@ export default function Client({
               <Textarea
                 id={inputId}
                 dir="ltr"
+                spellCheck={false}
+                autoCapitalize="none"
                 value={text}
                 placeholder={m.paste}
                 className="h-44 min-h-24 resize-y font-mono text-sm"
