@@ -24,6 +24,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Trình xem mặt cắt mô hình 3D",
+    slug: "3d-section-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "Gộp và tách chi tiết 3MF",
     slug: "3mf-part-merge-split",
   },
@@ -973,6 +978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "diagram",
+    name: "Trình chỉnh sửa sơ đồ ER",
+    slug: "er-diagram-editor",
+  },
+  {
     category: "text",
     name: "Trình xác thực mã số thuế VAT EU",
     slug: "eu-vat-number-validator",
@@ -1743,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "image",
+    name: "Trình chỉnh sửa sơ đồ bố trí đèn chụp ảnh",
+    slug: "lighting-diagram-editor",
+  },
+  {
     category: "misc",
     name: "Máy tính hồi quy tuyến tính",
     slug: "linear-regression-calculator",
@@ -2046,6 +2061,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Công cụ kiểm tra chuột",
     slug: "mouse-tester",
+  },
+  {
+    category: "video",
+    name: "Trình chuyển đổi MOV sang MP4",
+    slug: "mov-to-mp4-converter",
   },
   {
     category: "audio",
@@ -3231,6 +3251,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Trình chuyển đổi WKT ↔ GeoJSON",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "Điền mẫu Word",
+    slug: "word-template-filler",
   },
   {
     category: "time",

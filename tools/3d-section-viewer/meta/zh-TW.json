@@ -1,0 +1,4 @@
+{
+  "name": "3D 剖面檢視器",
+  "description": "使用可調整的剖面平面查看 3D 模型內部。沿 X、Y 或 Z 軸移動剖切位置並翻轉可見側。在本機開啟 STEP、STL、OBJ、PLY 或 GLB。"
+}

@@ -1,0 +1,39 @@
+{
+  "setup": "Lysoppsett",
+  "presets": {
+    "threePoint": "Trepunktsbelysning",
+    "oneLight": "Portrett med én lampe",
+    "blank": "Tomt lysskjema"
+  },
+  "undo": "Angre",
+  "redo": "Gjør om",
+  "download": "Last ned PNG",
+  "downloadFailed": "Kunne ikke eksportere lysskjemaet. Prøv å laste det ned på nytt.",
+  "diagram": "Lysskjema sett ovenfra",
+  "addEquipment": "Legg til utstyr",
+  "equipment": {
+    "camera": "Kamera",
+    "subject": "Motiv",
+    "light": "Lampe",
+    "softbox": "Softboks",
+    "reflector": "Reflektor",
+    "backdrop": "Bakgrunn"
+  },
+  "roles": {
+    "key": "Hovedlys",
+    "fill": "Fylllys",
+    "rim": "Kantlys"
+  },
+  "label": "Etikett",
+  "angle": "Rotasjon",
+  "delete": "Fjern",
+  "dragHint": "Dra et element for å flytte det. Du kan også gå til elementet med Tab og bruke piltastene.",
+  "article": {
+    "planTitle": "Planlegg lyssettingen til en fotografering",
+    "planBody": "Et lysskjema viser opptaksstedet ovenfra. Plasser motivet og kameraet først, og legg så til lamper, lysformere og bakgrunn. Roter hver lampe for å vise hvilken vei lyset peker. Merk lampene slik at teamet raskt kan se hvilken lampe som skal brukes, eller hvilken effekt den skal stilles inn på.",
+    "threePointTitle": "Slik fungerer trepunktsbelysning",
+    "threePointBody": "Hovedlyset er den viktigste lyskilden og former motivet. Et mykere eller svakere fylllys letter opp skyggene på motsatt side. Kantlyset står bak motivet og lyser opp konturene, slik at motivet skiller seg fra bakgrunnen. Start med det ferdige oppsettet for trepunktsbelysning, eller prøv portrett med én lampe for å se hvordan du kan plassere en enkelt softboks.",
+    "shareTitle": "Del et lysskjema med teamet",
+    "shareBody": "Last ned lysskjemaet som PNG til dagsplanen, produksjonsnotatene eller en melding til teamet. Skjemaet viser hvor utstyret står i forhold til hverandre, og hvilken vei det er rettet. Sjekk avstander, lampehøyder og effekt når du setter opp utstyret på opptaksstedet. Redigering og eksport skjer i nettleseren."
+  }
+}

@@ -24,6 +24,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "3B Kesit Görüntüleyici",
+    slug: "3d-section-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "3MF Parça Birleştirme ve Ayırma",
     slug: "3mf-part-merge-split",
   },
@@ -973,6 +978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "diagram",
+    name: "ER Diyagramı Düzenleyici",
+    slug: "er-diagram-editor",
+  },
+  {
     category: "text",
     name: "AB KDV Numarası Doğrulayıcı",
     slug: "eu-vat-number-validator",
@@ -1743,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "image",
+    name: "Aydınlatma Şeması Düzenleyicisi",
+    slug: "lighting-diagram-editor",
+  },
+  {
     category: "misc",
     name: "Doğrusal Regresyon Hesaplayıcı",
     slug: "linear-regression-calculator",
@@ -2046,6 +2061,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Fare Testi",
     slug: "mouse-tester",
+  },
+  {
+    category: "video",
+    name: "MOV'dan MP4'e Dönüştürme",
+    slug: "mov-to-mp4-converter",
   },
   {
     category: "audio",
@@ -3231,6 +3251,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "WKT ↔ GeoJSON Dönüştürücü",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "Word Şablonu Doldur",
+    slug: "word-template-filler",
   },
   {
     category: "time",

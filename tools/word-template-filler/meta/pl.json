@@ -1,0 +1,4 @@
+{
+  "name": "Wypełnianie szablonów Word z pliku CSV",
+  "description": "Wypełnij szablon Word danymi z pliku CSV. Utwórz edytowalny plik DOCX dla każdego wiersza i pobierz wszystkie pliki w archiwum ZIP prosto z przeglądarki."
+}

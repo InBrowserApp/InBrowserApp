@@ -1,0 +1,4 @@
+{
+  "name": "Fyll ut en Word-mal med CSV",
+  "description": "Fyll ut en Word-mal med CSV-data. Opprett én redigerbar DOCX-fil per rad og last ned alle som en ZIP-fil direkte i nettleseren."
+}

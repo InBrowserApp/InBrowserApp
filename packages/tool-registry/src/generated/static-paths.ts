@@ -370,6 +370,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "3d-section-viewer",
+    language: "ar",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "de",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "en",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "es",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "fr",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "he",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "hi",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "id",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "it",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "ja",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "ko",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "ms",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "nl",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "no",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "pl",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "pt",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "ru",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "sv",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "th",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "tr",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "vi",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "3d-section-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "3mf-part-merge-split",
     language: "ar",
   },
@@ -17850,6 +17942,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "er-diagram-editor",
+    language: "ar",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "de",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "en",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "es",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "fr",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "he",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "hi",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "id",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "it",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "ja",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "ko",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "ms",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "nl",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "no",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "pl",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "pt",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "ru",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "sv",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "th",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "tr",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "vi",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "er-diagram-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "eu-vat-number-validator",
     language: "ar",
   },
@@ -32018,6 +32202,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "lighting-diagram-editor",
+    language: "ar",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "de",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "en",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "es",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "fr",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "he",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "hi",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "id",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "it",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "ja",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "ko",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "ms",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "nl",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "no",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "pl",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "pt",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "ru",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "sv",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "th",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "tr",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "vi",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "lighting-diagram-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "linear-regression-calculator",
     language: "ar",
   },
@@ -37627,6 +37903,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "mouse-tester",
+    language: "zh-TW",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "ar",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "de",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "en",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "es",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "fr",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "he",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "hi",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "id",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "it",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "ja",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "ko",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "ms",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "nl",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "no",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "pl",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "pt",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "ru",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "sv",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "th",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "tr",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "vi",
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "mov-to-mp4-converter",
     language: "zh-TW",
   },
   {
@@ -59431,6 +59799,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "wkt-geojson-converter",
+    language: "zh-TW",
+  },
+  {
+    slug: "word-template-filler",
+    language: "ar",
+  },
+  {
+    slug: "word-template-filler",
+    language: "de",
+  },
+  {
+    slug: "word-template-filler",
+    language: "en",
+  },
+  {
+    slug: "word-template-filler",
+    language: "es",
+  },
+  {
+    slug: "word-template-filler",
+    language: "fr",
+  },
+  {
+    slug: "word-template-filler",
+    language: "he",
+  },
+  {
+    slug: "word-template-filler",
+    language: "hi",
+  },
+  {
+    slug: "word-template-filler",
+    language: "id",
+  },
+  {
+    slug: "word-template-filler",
+    language: "it",
+  },
+  {
+    slug: "word-template-filler",
+    language: "ja",
+  },
+  {
+    slug: "word-template-filler",
+    language: "ko",
+  },
+  {
+    slug: "word-template-filler",
+    language: "ms",
+  },
+  {
+    slug: "word-template-filler",
+    language: "nl",
+  },
+  {
+    slug: "word-template-filler",
+    language: "no",
+  },
+  {
+    slug: "word-template-filler",
+    language: "pl",
+  },
+  {
+    slug: "word-template-filler",
+    language: "pt",
+  },
+  {
+    slug: "word-template-filler",
+    language: "ru",
+  },
+  {
+    slug: "word-template-filler",
+    language: "sv",
+  },
+  {
+    slug: "word-template-filler",
+    language: "th",
+  },
+  {
+    slug: "word-template-filler",
+    language: "tr",
+  },
+  {
+    slug: "word-template-filler",
+    language: "vi",
+  },
+  {
+    slug: "word-template-filler",
+    language: "zh-CN",
+  },
+  {
+    slug: "word-template-filler",
     language: "zh-TW",
   },
   {

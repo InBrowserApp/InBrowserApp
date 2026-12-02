@@ -24,6 +24,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "3D Section Viewer",
+    slug: "3d-section-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "3MF Part Merger and Splitter",
     slug: "3mf-part-merge-split",
   },
@@ -973,6 +978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "diagram",
+    name: "ER Diagram Editor",
+    slug: "er-diagram-editor",
+  },
+  {
     category: "text",
     name: "EU VAT Number Validator",
     slug: "eu-vat-number-validator",
@@ -1743,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "image",
+    name: "Lighting Diagram Editor",
+    slug: "lighting-diagram-editor",
+  },
+  {
     category: "misc",
     name: "Linear Regression Calculator",
     slug: "linear-regression-calculator",
@@ -2046,6 +2061,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Mouse Tester",
     slug: "mouse-tester",
+  },
+  {
+    category: "video",
+    name: "MOV to MP4 Converter",
+    slug: "mov-to-mp4-converter",
   },
   {
     category: "audio",
@@ -3231,6 +3251,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "WKT ↔ GeoJSON Converter",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "Word Template Filler",
+    slug: "word-template-filler",
   },
   {
     category: "time",

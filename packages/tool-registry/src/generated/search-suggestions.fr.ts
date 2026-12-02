@@ -24,6 +24,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Visionneuse de coupes 3D",
+    slug: "3d-section-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "Fusion et séparation de pièces 3MF",
     slug: "3mf-part-merge-split",
   },
@@ -973,6 +978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "diagram",
+    name: "Éditeur de diagrammes entité-association",
+    slug: "er-diagram-editor",
+  },
+  {
     category: "text",
     name: "Validateur de numéro de TVA intracommunautaire",
     slug: "eu-vat-number-validator",
@@ -1743,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "image",
+    name: "Éditeur de schémas d’éclairage",
+    slug: "lighting-diagram-editor",
+  },
+  {
     category: "misc",
     name: "Calculateur de régression linéaire",
     slug: "linear-regression-calculator",
@@ -2046,6 +2061,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Testeur de souris",
     slug: "mouse-tester",
+  },
+  {
+    category: "video",
+    name: "Convertir MOV en MP4",
+    slug: "mov-to-mp4-converter",
   },
   {
     category: "audio",
@@ -3231,6 +3251,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Convertisseur WKT ↔ GeoJSON",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "Remplir un modèle Word",
+    slug: "word-template-filler",
   },
   {
     category: "time",

@@ -1,0 +1,19 @@
+{
+  "template": "Templat Word",
+  "data": "Data CSV",
+  "chooseTemplate": "Pilih templat Word",
+  "chooseData": "Pilih berkas CSV",
+  "changeFile": "Ganti berkas",
+  "dropHint": "Atau seret berkas ke sini",
+  "generate": "Buat berkas Word",
+  "working": "Sedang menyiapkan dokumen…",
+  "progress": "{done} dari {total} dokumen telah dibuat.",
+  "ready": "Berkas Word siap",
+  "download": "Unduh ZIP",
+  "invalidTemplate": "Templat tidak dapat dibaca. Pilih berkas DOCX yang tidak dienkripsi.",
+  "noPlaceholders": "Tambahkan penanda teks seperti {{Name}} ke templat Word.",
+  "unsupportedPlaceholders": "Tempatkan penanda teks di paragraf, tabel, header, atau footer.",
+  "invalidCsv": "CSV tidak dapat dibaca. Gunakan CSV berpengodean UTF-8 dengan nama kolom unik dan jumlah sel yang sama di setiap baris.",
+  "missingFields": "Tambahkan kolom yang belum ada di CSV ({fields}).",
+  "failed": "Berkas Word tidak dapat dibuat. Periksa berkas yang dipilih atau coba gunakan lebih sedikit baris."
+}

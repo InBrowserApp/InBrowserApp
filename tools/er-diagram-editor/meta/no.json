@@ -1,0 +1,4 @@
+{
+  "name": "ER-diagramredigering",
+  "description": "Lag et entitetsrelasjonsdiagram (ER-diagram) for databasen din i nettleseren. Legg til tabeller og kolonner, merk primærnøkler, opprett relasjoner med fremmednøkler og eksporter diagrammet som SVG."
+}

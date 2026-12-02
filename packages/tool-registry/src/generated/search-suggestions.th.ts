@@ -24,6 +24,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "โปรแกรมดูหน้าตัดโมเดล 3 มิติ",
+    slug: "3d-section-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "รวมและแยกชิ้นส่วน 3MF",
     slug: "3mf-part-merge-split",
   },
@@ -973,6 +978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "diagram",
+    name: "โปรแกรมแก้ไขแผนภาพ ER",
+    slug: "er-diagram-editor",
+  },
+  {
     category: "text",
     name: "ตัวตรวจสอบหมายเลข VAT ของสหภาพยุโรป",
     slug: "eu-vat-number-validator",
@@ -1743,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "image",
+    name: "เครื่องมือแก้ไขผังจัดไฟถ่ายภาพ",
+    slug: "lighting-diagram-editor",
+  },
+  {
     category: "misc",
     name: "เครื่องคำนวณการถดถอยเชิงเส้น",
     slug: "linear-regression-calculator",
@@ -2046,6 +2061,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "เครื่องมือทดสอบเมาส์",
     slug: "mouse-tester",
+  },
+  {
+    category: "video",
+    name: "แปลง MOV เป็น MP4",
+    slug: "mov-to-mp4-converter",
   },
   {
     category: "audio",
@@ -3231,6 +3251,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "เครื่องมือแปลง WKT ↔ GeoJSON",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "กรอกข้อมูลลงในเทมเพลต Word",
+    slug: "word-template-filler",
   },
   {
     category: "time",

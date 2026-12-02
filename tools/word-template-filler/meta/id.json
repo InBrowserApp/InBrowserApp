@@ -1,0 +1,4 @@
+{
+  "name": "Pengisi Templat Word",
+  "description": "Isi templat Word dengan data CSV. Buat satu DOCX yang dapat diedit untuk setiap baris data dan unduh semuanya sebagai ZIP, langsung di browser."
+}

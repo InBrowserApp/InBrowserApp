@@ -24,6 +24,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Pemapar Keratan Rentas Model 3D",
+    slug: "3d-section-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "Penggabung dan Pemisah Bahagian 3MF",
     slug: "3mf-part-merge-split",
   },
@@ -973,6 +978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "diagram",
+    name: "Penyunting Rajah ER",
+    slug: "er-diagram-editor",
+  },
+  {
     category: "text",
     name: "Pengesah Nombor VAT EU",
     slug: "eu-vat-number-validator",
@@ -1743,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "image",
+    name: "Penyunting Rajah Pencahayaan",
+    slug: "lighting-diagram-editor",
+  },
+  {
     category: "misc",
     name: "Kalkulator Regresi Linear",
     slug: "linear-regression-calculator",
@@ -2046,6 +2061,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Penguji tetikus",
     slug: "mouse-tester",
+  },
+  {
+    category: "video",
+    name: "Penukar MOV ke MP4",
+    slug: "mov-to-mp4-converter",
   },
   {
     category: "audio",
@@ -3231,6 +3251,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Penukar WKT ↔ GeoJSON",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "Pengisi Templat Word",
+    slug: "word-template-filler",
   },
   {
     category: "time",

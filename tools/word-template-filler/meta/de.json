@@ -1,0 +1,4 @@
+{
+  "name": "Word-Vorlage mit CSV ausfüllen",
+  "description": "Fülle eine Word-Vorlage mit CSV-Daten. Erstelle pro Zeile eine bearbeitbare DOCX-Datei und lade alle Dateien direkt im Browser als ZIP herunter."
+}

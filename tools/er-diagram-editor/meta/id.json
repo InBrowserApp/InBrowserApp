@@ -1,0 +1,4 @@
+{
+  "name": "Editor Diagram ER",
+  "description": "Rancang diagram entitas-relasi (ERD) untuk basis data di browser. Tambahkan tabel dan kolom, tandai kunci primer, hubungkan kunci asing, dan ekspor diagram sebagai SVG."
+}

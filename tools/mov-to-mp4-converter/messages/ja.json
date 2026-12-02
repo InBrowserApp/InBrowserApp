@@ -1,0 +1,15 @@
+{
+  "chooseFile": "MOVファイルを選択",
+  "changeFile": "動画を変更",
+  "dropHint": "またはMOV動画をここにドロップ",
+  "privacy": "動画はこの端末内で処理されます。",
+  "convert": "MP4に変換",
+  "converting": "MP4に変換しています…",
+  "cancel": "キャンセル",
+  "ready": "MP4の準備ができました",
+  "videoCopied": "元の画質が保たれています。",
+  "preview": "変換後の動画をプレビュー",
+  "previewUnavailable": "このブラウザーではプレビューを再生できません。MP4はダウンロードできます。",
+  "download": "MP4をダウンロード",
+  "failed": "このファイルを変換できませんでした。別のQuickTime MOV動画をお試しください。"
+}

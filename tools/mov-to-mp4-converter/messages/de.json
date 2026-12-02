@@ -1,0 +1,15 @@
+{
+  "chooseFile": "MOV-Datei auswählen",
+  "changeFile": "Video wechseln",
+  "dropHint": "oder ein MOV-Video hierher ziehen",
+  "privacy": "Dein Video bleibt auf diesem Gerät.",
+  "convert": "In MP4 umwandeln",
+  "converting": "Wird in MP4 umgewandelt…",
+  "cancel": "Abbrechen",
+  "ready": "MP4-Datei ist fertig",
+  "videoCopied": "Originale Bildqualität bleibt erhalten.",
+  "preview": "Vorschau des umgewandelten Videos",
+  "previewUnavailable": "Dieser Browser kann die Vorschau nicht abspielen. Du kannst die MP4-Datei trotzdem herunterladen.",
+  "download": "MP4 herunterladen",
+  "failed": "Die Datei konnte nicht umgewandelt werden. Versuche es mit einem anderen QuickTime-Video im MOV-Format."
+}

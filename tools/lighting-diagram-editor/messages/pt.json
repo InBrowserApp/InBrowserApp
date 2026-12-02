@@ -1,0 +1,39 @@
+{
+  "setup": "Esquema de iluminação",
+  "presets": {
+    "threePoint": "Iluminação de três pontos",
+    "oneLight": "Retrato com uma luz",
+    "blank": "Esquema em branco"
+  },
+  "undo": "Desfazer",
+  "redo": "Refazer",
+  "download": "Baixar PNG",
+  "downloadFailed": "Não foi possível exportar o esquema. Tente baixar de novo.",
+  "diagram": "Vista de cima do esquema de iluminação",
+  "addEquipment": "Adicionar equipamento",
+  "equipment": {
+    "camera": "Câmera",
+    "subject": "Assunto",
+    "light": "Luz",
+    "softbox": "Softbox",
+    "reflector": "Rebatedor",
+    "backdrop": "Fundo"
+  },
+  "roles": {
+    "key": "Luz principal",
+    "fill": "Luz de preenchimento",
+    "rim": "Luz de recorte"
+  },
+  "label": "Rótulo",
+  "angle": "Rotação",
+  "delete": "Remover",
+  "dragHint": "Arraste um elemento para movê-lo. Pelo teclado, vá até o elemento com Tab e mova-o com as setas.",
+  "article": {
+    "planTitle": "Planeje a iluminação de uma sessão de fotos",
+    "planBody": "Um esquema de iluminação mostra o set visto de cima. Posicione primeiro o assunto da foto e a câmera. Em seguida, adicione as luzes, os modificadores e o fundo. Gire cada luz para mostrar a direção em que ela aponta. Dê um nome a cada luz para a equipe identificar o equipamento ou conferir a potência de relance.",
+    "threePointTitle": "Como funciona a iluminação de três pontos",
+    "threePointBody": "A luz principal define o volume do assunto. Uma luz de preenchimento mais suave ou mais fraca clareia as sombras do lado oposto. A luz de recorte fica atrás do assunto e ilumina seu contorno, criando separação em relação ao fundo. Comece com o modelo de três pontos ou experimente o de retrato com uma luz para ver onde posicionar um único softbox.",
+    "shareTitle": "Compartilhe o esquema com a equipe",
+    "shareBody": "Baixe o esquema em PNG para incluir na ordem do dia, nas anotações de produção ou em uma mensagem para a equipe. O esquema mostra a posição relativa e a direção dos elementos. Durante a montagem, confira no set as distâncias, as alturas e a potência das luzes. A edição e a exportação em PNG funcionam no seu navegador."
+  }
+}

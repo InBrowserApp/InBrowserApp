@@ -24,6 +24,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "מציג חתכים בתלת־ממד",
+    slug: "3d-section-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "איחוד ופיצול חלקי 3MF",
     slug: "3mf-part-merge-split",
   },
@@ -973,6 +978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "diagram",
+    name: "עורך תרשימי ישויות וקשרים",
+    slug: "er-diagram-editor",
+  },
+  {
     category: "text",
     name: 'מאמת מספרי מע"מ של האיחוד האירופי',
     slug: "eu-vat-number-validator",
@@ -1743,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "image",
+    name: "עורך תרשימי תאורה",
+    slug: "lighting-diagram-editor",
+  },
+  {
     category: "misc",
     name: "מחשבון רגרסיה ליניארית",
     slug: "linear-regression-calculator",
@@ -2046,6 +2061,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "בודק עכבר",
     slug: "mouse-tester",
+  },
+  {
+    category: "video",
+    name: "ממיר MOV ל-MP4",
+    slug: "mov-to-mp4-converter",
   },
   {
     category: "audio",
@@ -3231,6 +3251,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "ממיר WKT ↔ GeoJSON",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "מילוי תבניות Word",
+    slug: "word-template-filler",
   },
   {
     category: "time",

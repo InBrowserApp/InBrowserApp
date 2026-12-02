@@ -25,6 +25,25 @@ type FormatOptions = {
   ) => Promise<ParsedModel>
 }
 
+async function parseCad(
+  file: File,
+  signal: AbortSignal,
+  format: "step" | "iges"
+) {
+  const [{ loadCadModel }, { makeCadMesh }, { Color, Group }] =
+    await Promise.all([
+      import("@workspace/model-mesh/cad-loader"),
+      import("@workspace/model-mesh/cad-scene"),
+      import("three"),
+    ])
+  const model = await loadCadModel(file, format, signal)
+  if (!model) throw new Error(`No ${format.toUpperCase()} surfaces`)
+  const object = new Group()
+  const color = new Color(0x659ce8)
+  for (const mesh of model.meshes) object.add(makeCadMesh(mesh, color))
+  return { object }
+}
+
 const formats = {
   stl: {
     extensions: [".stl"],
@@ -120,6 +139,17 @@ const formats = {
       return { object: await load3mf(await file.arrayBuffer()) }
     },
   },
+  step: {
+    extensions: [".step", ".stp"],
+    unit: "millimeter",
+    example: {
+      name: "mounting-bracket.step",
+      read: async () =>
+        (await import("@workspace/model-mesh/step-example")).exampleStepFile(),
+    },
+    zUp: true,
+    parse: (file, _files, signal) => parseCad(file, signal, "step"),
+  },
   iges: {
     extensions: [".igs", ".iges"],
     unit: "millimeter",
@@ -129,20 +159,7 @@ const formats = {
         (await import("@workspace/model-mesh/iges-example")).readIgesExample(),
     },
     zUp: true,
-    async parse(file, _files, signal) {
-      const [{ loadCadModel }, { makeCadMesh }, { Color, Group }] =
-        await Promise.all([
-          import("@workspace/model-mesh/cad-loader"),
-          import("@workspace/model-mesh/cad-scene"),
-          import("three"),
-        ])
-      const model = await loadCadModel(file, "iges", signal)
-      if (!model) throw new Error("No IGES surfaces")
-      const object = new Group()
-      const color = new Color(0x659ce8)
-      for (const mesh of model.meshes) object.add(makeCadMesh(mesh, color))
-      return { object }
-    },
+    parse: (file, _files, signal) => parseCad(file, signal, "iges"),
   },
 } satisfies Record<string, FormatOptions>
 
@@ -174,7 +191,8 @@ export async function exampleFile(format: ModelFormat) {
 export async function loadModel(
   files: File[],
   format: ModelFormat,
-  signal: AbortSignal
+  signal: AbortSignal,
+  { preciseBounds = false } = {}
 ): Promise<OpenModel> {
   signal.throwIfAborted()
   const options = getModelFormat(format)
@@ -193,7 +211,7 @@ export async function loadModel(
     import("three"),
     import("@workspace/model-mesh/dispose"),
   ])
-  const bounds = new Box3().setFromObject(object)
+  const bounds = new Box3().setFromObject(object, preciseBounds)
   const size = bounds.getSize(new Vector3())
   const center = bounds.getCenter(new Vector3())
   if (

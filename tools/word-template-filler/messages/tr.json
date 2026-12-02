@@ -1,0 +1,19 @@
+{
+  "template": "Word şablonu",
+  "data": "CSV verileri",
+  "chooseTemplate": "Word şablonu seç",
+  "chooseData": "CSV dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Ya da buraya sürükleyip bırakın",
+  "generate": "Word dosyalarını oluştur",
+  "working": "Belgeler hazırlanıyor…",
+  "progress": "Toplam {total} belgenin {done} tanesi oluşturuldu.",
+  "ready": "Word dosyaları hazır",
+  "download": "ZIP indir",
+  "invalidTemplate": "Şablon okunamadı. Şifrelenmemiş bir DOCX dosyası seçin.",
+  "noPlaceholders": "Word şablonuna {{Name}} gibi bir metin yer tutucusu ekleyin.",
+  "unsupportedPlaceholders": "Metin yer tutucularını paragraflara, tablolara, üstbilgilere veya altbilgilere ekleyin.",
+  "invalidCsv": "CSV dosyası okunamadı. UTF-8 kodlamalı, sütun adları benzersiz ve her satırdaki hücre sayısı aynı olan bir CSV dosyası kullanın.",
+  "missingFields": "Eksik CSV sütunlarını ekleyin ({fields}).",
+  "failed": "Word dosyaları oluşturulamadı. Şablonu ve verileri kontrol edin veya daha az satırla tekrar deneyin."
+}

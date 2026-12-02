@@ -1,0 +1,39 @@
+{
+  "setup": "Işık düzeni",
+  "presets": {
+    "threePoint": "Üç noktalı aydınlatma",
+    "oneLight": "Tek ışıkla portre",
+    "blank": "Boş şema"
+  },
+  "undo": "Geri al",
+  "redo": "Yinele",
+  "download": "PNG indir",
+  "downloadFailed": "Şema dışa aktarılamadı. Yeniden indirmeyi deneyin.",
+  "diagram": "Üstten görünüşlü aydınlatma şeması",
+  "addEquipment": "Ekipman ekle",
+  "equipment": {
+    "camera": "Fotoğraf makinesi",
+    "subject": "Çekim konusu",
+    "light": "Işık",
+    "softbox": "Softbox",
+    "reflector": "Yansıtıcı",
+    "backdrop": "Fon"
+  },
+  "roles": {
+    "key": "Ana ışık",
+    "fill": "Dolgu ışığı",
+    "rim": "Kontur ışığı"
+  },
+  "label": "Etiket",
+  "angle": "Dönüş açısı",
+  "delete": "Kaldır",
+  "dragHint": "Bir öğeyi taşımak için sürükleyin. Klavyeyle öğeye odaklandıktan sonra ok tuşlarını kullanabilirsiniz.",
+  "article": {
+    "planTitle": "Fotoğraf çekimi için ışık düzeni planlayın",
+    "planBody": "Aydınlatma şeması çekim alanını kuş bakışı gösterir. Önce çekim konusunu ve fotoğraf makinesini yerleştirin, ardından ışıkları, ışık şekillendiricileri ve fonu ekleyin. Işıkların hangi yöne baktığını göstermek için her birini döndürün. Ekibin ekipmanı veya güç ayarını bir bakışta görebilmesi için ışıklara etiket ekleyin.",
+    "threePointTitle": "Üç noktalı aydınlatma nasıl çalışır?",
+    "threePointBody": "Ana ışık temel ışık kaynağıdır ve çekim konusunun biçimini ortaya çıkarır. Daha yumuşak veya daha düşük güçlü bir dolgu ışığı karşı taraftaki gölgeleri hafifletir. Konunun arkasına yerleştirilen kontur ışığı kenarları aydınlatarak konunun fondan ayrılmasını sağlar. Üç noktalı aydınlatma şablonuyla başlayın veya tek bir softbox'ın nereye yerleştirileceğini görmek için tek ışıkla portre şablonunu deneyin.",
+    "shareTitle": "Şemayı çekim ekibinizle paylaşın",
+    "shareBody": "Şemayı PNG olarak indirip çekim programına veya prodüksiyon notlarına ekleyin ya da ekibinize mesajla gönderin. Şema, ekipmanın birbirine göre konumunu ve yönünü gösterir. Kurulum sırasında gerçek mesafeleri, ışıkların yüksekliğini ve güç ayarlarını çekim yerinde kontrol edin. Düzenleme ve PNG dışa aktarma işlemleri tarayıcınızda gerçekleşir."
+  }
+}

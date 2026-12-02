@@ -24,6 +24,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "3D 断面ビューアー",
+    slug: "3d-section-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "3MF パーツの結合・分割",
     slug: "3mf-part-merge-split",
   },
@@ -973,6 +978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "diagram",
+    name: "ER図エディター",
+    slug: "er-diagram-editor",
+  },
+  {
     category: "text",
     name: "EU VAT番号バリデーター",
     slug: "eu-vat-number-validator",
@@ -1743,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "image",
+    name: "ライティング図エディター",
+    slug: "lighting-diagram-editor",
+  },
+  {
     category: "misc",
     name: "線形回帰計算機",
     slug: "linear-regression-calculator",
@@ -2046,6 +2061,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "マウステスター",
     slug: "mouse-tester",
+  },
+  {
+    category: "video",
+    name: "MOVをMP4に変換",
+    slug: "mov-to-mp4-converter",
   },
   {
     category: "audio",
@@ -3231,6 +3251,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "WKT ↔ GeoJSON 変換",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "Wordテンプレート差し込みツール",
+    slug: "word-template-filler",
   },
   {
     category: "time",

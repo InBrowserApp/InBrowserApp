@@ -1,0 +1,15 @@
+{
+  "chooseFile": "MOV dosyası seç",
+  "changeFile": "Videoyu değiştir",
+  "dropHint": "veya MOV videosunu buraya bırakın",
+  "privacy": "Videonuz bu cihazda kalır.",
+  "convert": "MP4'e dönüştür",
+  "converting": "MP4'e dönüştürülüyor…",
+  "cancel": "İptal",
+  "ready": "MP4 hazır",
+  "videoCopied": "Orijinal görüntü kalitesi korundu.",
+  "preview": "Dönüştürülen videoyu önizle",
+  "previewUnavailable": "Bu tarayıcı önizlemeyi oynatamıyor. MP4 dosyasını yine de indirebilirsiniz.",
+  "download": "MP4 indir",
+  "failed": "Dosya dönüştürülemedi. QuickTime MOV biçiminde başka bir video deneyin."
+}

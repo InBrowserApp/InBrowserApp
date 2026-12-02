@@ -1,0 +1,4 @@
+{
+  "name": "ER Diyagramı Düzenleyici",
+  "description": "Tarayıcınızda veritabanı için bir varlık-ilişki diyagramı (ERD) tasarlayın. Tablo ve sütun ekleyin, birincil anahtarları belirleyin, yabancı anahtarlarla ilişki kurun ve diyagramı SVG olarak dışa aktarın."
+}

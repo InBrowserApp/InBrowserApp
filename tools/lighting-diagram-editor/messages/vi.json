@@ -1,0 +1,39 @@
+{
+  "setup": "Bố trí đèn",
+  "presets": {
+    "threePoint": "Chiếu sáng ba điểm",
+    "oneLight": "Chân dung với một đèn",
+    "blank": "Sơ đồ trống"
+  },
+  "undo": "Hoàn tác",
+  "redo": "Làm lại",
+  "download": "Tải PNG",
+  "downloadFailed": "Không thể xuất sơ đồ. Hãy thử tải xuống lại.",
+  "diagram": "Sơ đồ bố trí đèn nhìn từ trên xuống",
+  "addEquipment": "Thêm thiết bị",
+  "equipment": {
+    "camera": "Máy ảnh",
+    "subject": "Chủ thể",
+    "light": "Đèn",
+    "softbox": "Softbox",
+    "reflector": "Tấm hắt sáng",
+    "backdrop": "Phông nền"
+  },
+  "roles": {
+    "key": "Đèn chính",
+    "fill": "Đèn phụ",
+    "rim": "Đèn viền"
+  },
+  "label": "Nhãn",
+  "angle": "Góc xoay",
+  "delete": "Xóa",
+  "dragHint": "Kéo một mục để di chuyển. Nếu đã chọn mục bằng bàn phím, hãy dùng các phím mũi tên.",
+  "article": {
+    "planTitle": "Lên sơ đồ bố trí đèn cho buổi chụp",
+    "planBody": "Sơ đồ bố trí đèn thể hiện toàn cảnh nơi chụp khi nhìn từ trên xuống. Đặt chủ thể và máy ảnh trước, sau đó thêm đèn, phụ kiện điều chỉnh ánh sáng và phông nền. Xoay từng đèn để thể hiện hướng chiếu. Đặt nhãn để ê-kíp nhận ra ngay đèn nào cần dùng hoặc đọc được mức công suất.",
+    "threePointTitle": "Chiếu sáng ba điểm hoạt động thế nào?",
+    "threePointBody": "Đèn chính là nguồn sáng chủ đạo, tạo khối cho chủ thể. Đèn phụ ở phía đối diện có ánh sáng dịu hơn hoặc yếu hơn để làm sáng vùng tối. Đèn viền chiếu từ phía sau, tạo viền sáng giúp chủ thể nổi bật trên nền. Bắt đầu với mẫu chiếu sáng ba điểm hoặc thử mẫu chân dung với một đèn để xem cách đặt một softbox.",
+    "shareTitle": "Chia sẻ sơ đồ với ê-kíp",
+    "shareBody": "Tải sơ đồ xuống dưới dạng PNG để đính kèm lịch chụp, ghi chú sản xuất hoặc gửi qua tin nhắn cho ê-kíp. Sơ đồ thể hiện vị trí tương đối và hướng chiếu. Khi lắp đặt, hãy kiểm tra khoảng cách thực tế, độ cao và công suất đèn tại nơi chụp. Bạn có thể chỉnh sửa sơ đồ và xuất PNG ngay trong trình duyệt."
+  }
+}

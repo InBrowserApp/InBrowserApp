@@ -1,0 +1,4 @@
+{
+  "name": "Editor de diagramas entidad-relación",
+  "description": "Diseña diagramas entidad-relación (ERD) para bases de datos en tu navegador. Añade tablas y columnas, marca claves primarias, conecta claves foráneas y exporta el diagrama como SVG."
+}

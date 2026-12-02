@@ -1,0 +1,19 @@
+{
+  "template": "Mẫu Word",
+  "data": "Dữ liệu CSV",
+  "chooseTemplate": "Chọn mẫu Word",
+  "chooseData": "Chọn tệp CSV",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Hoặc thả tệp vào đây",
+  "generate": "Tạo tệp Word",
+  "working": "Đang chuẩn bị tài liệu…",
+  "progress": "Đã tạo {done}/{total} tài liệu.",
+  "ready": "Tệp Word đã sẵn sàng",
+  "download": "Tải ZIP xuống",
+  "invalidTemplate": "Không đọc được mẫu. Hãy chọn tệp DOCX không mã hóa.",
+  "noPlaceholders": "Thêm dấu giữ chỗ dạng văn bản như {{Name}} vào mẫu Word.",
+  "unsupportedPlaceholders": "Đặt dấu giữ chỗ dạng văn bản trong đoạn văn, bảng, đầu trang hoặc chân trang.",
+  "invalidCsv": "Không đọc được tệp CSV. Hãy dùng CSV mã hóa UTF-8, có tên cột không trùng lặp và cùng số ô trên mỗi dòng.",
+  "missingFields": "Thêm các cột còn thiếu vào CSV ({fields}).",
+  "failed": "Không tạo được tệp Word. Hãy kiểm tra tệp đầu vào hoặc thử giảm số dòng."
+}

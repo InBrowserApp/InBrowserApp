@@ -24,6 +24,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "3D 단면 뷰어",
+    slug: "3d-section-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "3MF 부품 병합 및 분리",
     slug: "3mf-part-merge-split",
   },
@@ -973,6 +978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "diagram",
+    name: "ER 다이어그램 편집기",
+    slug: "er-diagram-editor",
+  },
+  {
     category: "text",
     name: "EU 부가가치세 번호 검증기",
     slug: "eu-vat-number-validator",
@@ -1743,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "image",
+    name: "촬영 조명 배치도 편집기",
+    slug: "lighting-diagram-editor",
+  },
+  {
     category: "misc",
     name: "선형 회귀 계산기",
     slug: "linear-regression-calculator",
@@ -2046,6 +2061,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "마우스 테스터",
     slug: "mouse-tester",
+  },
+  {
+    category: "video",
+    name: "MOV를 MP4로 변환",
+    slug: "mov-to-mp4-converter",
   },
   {
     category: "audio",
@@ -3231,6 +3251,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "WKT ↔ GeoJSON 변환기",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "Word 서식 파일 채우기",
+    slug: "word-template-filler",
   },
   {
     category: "time",

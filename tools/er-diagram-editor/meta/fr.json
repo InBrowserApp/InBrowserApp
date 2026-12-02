@@ -1,0 +1,4 @@
+{
+  "name": "Éditeur de diagrammes entité-association",
+  "description": "Créez un diagramme entité-association (ERD) pour votre base de données dans le navigateur. Ajoutez des tables et des colonnes, définissez les clés primaires et étrangères, puis exportez le diagramme en SVG."
+}

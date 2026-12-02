@@ -24,6 +24,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "3D सेक्शन व्यूअर",
+    slug: "3d-section-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "3MF पुर्ज़े जोड़ें और अलग करें",
     slug: "3mf-part-merge-split",
   },
@@ -973,6 +978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "diagram",
+    name: "ER डायग्राम एडिटर",
+    slug: "er-diagram-editor",
+  },
+  {
     category: "text",
     name: "EU VAT नंबर सत्यापनकर्ता",
     slug: "eu-vat-number-validator",
@@ -1743,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "image",
+    name: "लाइटिंग डायग्राम एडिटर",
+    slug: "lighting-diagram-editor",
+  },
+  {
     category: "misc",
     name: "रैखिक प्रतिगमन कैलकुलेटर",
     slug: "linear-regression-calculator",
@@ -2046,6 +2061,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "माउस टेस्टर",
     slug: "mouse-tester",
+  },
+  {
+    category: "video",
+    name: "MOV से MP4 कन्वर्टर",
+    slug: "mov-to-mp4-converter",
   },
   {
     category: "audio",
@@ -3231,6 +3251,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "WKT ↔ GeoJSON कन्वर्टर",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "Word टेम्पलेट भरें",
+    slug: "word-template-filler",
   },
   {
     category: "time",

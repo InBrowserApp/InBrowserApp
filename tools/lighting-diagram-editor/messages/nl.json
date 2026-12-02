@@ -1,0 +1,39 @@
+{
+  "setup": "Lichtopstelling",
+  "presets": {
+    "threePoint": "Driepuntsbelichting",
+    "oneLight": "Portret met één lamp",
+    "blank": "Leeg lichtschema"
+  },
+  "undo": "Ongedaan maken",
+  "redo": "Opnieuw uitvoeren",
+  "download": "PNG downloaden",
+  "downloadFailed": "Het lichtschema kon niet worden geëxporteerd. Probeer het opnieuw te downloaden.",
+  "diagram": "Bovenaanzicht van de lichtopstelling",
+  "addEquipment": "Materiaal toevoegen",
+  "equipment": {
+    "camera": "Camera",
+    "subject": "Onderwerp",
+    "light": "Lamp",
+    "softbox": "Softbox",
+    "reflector": "Reflectiescherm",
+    "backdrop": "Achtergrond"
+  },
+  "roles": {
+    "key": "Hoofdlicht",
+    "fill": "Invullicht",
+    "rim": "Randlicht"
+  },
+  "label": "Label",
+  "angle": "Draaihoek",
+  "delete": "Verwijderen",
+  "dragHint": "Sleep een onderdeel om het te verplaatsen. Je kunt er ook met Tab naartoe gaan en de pijltoetsen gebruiken.",
+  "article": {
+    "planTitle": "Een lichtopstelling voor fotografie plannen",
+    "planBody": "Een lichtschema laat de set van bovenaf zien. Plaats eerst het onderwerp en de camera en voeg daarna je lampen, lichtvormers en achtergrond toe. Draai elke lamp om de lichtrichting aan te geven. Met een label ziet je team direct om welke lamp het gaat of op welk vermogen die moet staan.",
+    "threePointTitle": "Hoe werkt driepuntsbelichting?",
+    "threePointBody": "Het hoofdlicht is de belangrijkste lichtbron en geeft het onderwerp vorm. Zachter of zwakker invullicht maakt de schaduwen aan de andere kant lichter. Randlicht komt van achter het onderwerp en licht de contouren op, zodat het onderwerp loskomt van de achtergrond. Begin met de voorinstelling voor driepuntsbelichting of kies het portret met één lamp om te zien waar je één softbox neerzet.",
+    "shareTitle": "Een lichtschema delen met je team",
+    "shareBody": "Download het lichtschema als PNG voor het opnameschema, je productienotities of een bericht aan je team. Het schema toont de onderlinge posities en de lichtrichting. Controleer bij het opbouwen de werkelijke afstanden, de hoogte van de lampen en het vermogen op de set. Je bewerkt en exporteert het schema in je browser."
+  }
+}

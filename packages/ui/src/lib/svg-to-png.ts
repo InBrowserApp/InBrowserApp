@@ -1,12 +1,11 @@
-export async function exportPng(src: string) {
+export async function exportPng(src: string, scale = 2) {
   const image = new Image()
   image.src = src
   await image.decode()
 
   const canvas = document.createElement("canvas")
-  // Use twice the SVG dimensions for a sharp, transparent image.
-  canvas.width = image.naturalWidth * 2
-  canvas.height = image.naturalHeight * 2
+  canvas.width = image.naturalWidth * scale
+  canvas.height = image.naturalHeight * scale
   try {
     const context = canvas.getContext("2d")
     if (!context) throw new Error("Canvas unavailable")

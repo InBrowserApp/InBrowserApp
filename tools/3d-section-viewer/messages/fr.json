@@ -1,0 +1,19 @@
+{
+  "reader": "Visionneuse de coupes 3D",
+  "open": "Ouvrir un modèle 3D",
+  "replace": "Ouvrir un autre modèle 3D",
+  "clear": "Fermer le modèle",
+  "releaseFile": "Relâchez pour ouvrir le modèle",
+  "drop": "Déposez un modèle 3D ici",
+  "privacy": "Votre modèle reste sur votre appareil.",
+  "example": "Essayer un exemple",
+  "loading": "Ouverture du modèle 3D…",
+  "invalid": "Impossible d’ouvrir ce modèle. Choisissez un fichier STEP, STP, STL, OBJ, PLY ou GLB contenant une géométrie 3D.",
+  "renderError": "Impossible d’afficher la vue 3D. Essayez un navigateur compatible avec WebGL 2.",
+  "viewport": "Vue en coupe 3D",
+  "section": "Vue en coupe",
+  "axis": "Axe de coupe",
+  "position": "Position de coupe",
+  "flip": "Inverser le côté",
+  "keyboardControls": "Utilisez les flèches pour faire pivoter le modèle, Maj et les flèches pour déplacer la vue, et + ou − pour zoomer."
+}

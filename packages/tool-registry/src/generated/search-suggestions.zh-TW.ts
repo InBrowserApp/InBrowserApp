@@ -24,6 +24,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "3D 剖面檢視器",
+    slug: "3d-section-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "3MF 零件合併與拆分",
     slug: "3mf-part-merge-split",
   },
@@ -973,6 +978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "diagram",
+    name: "實體關係圖編輯器",
+    slug: "er-diagram-editor",
+  },
+  {
     category: "text",
     name: "歐盟 VAT 號碼驗證器",
     slug: "eu-vat-number-validator",
@@ -1743,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "image",
+    name: "攝影佈光圖編輯器",
+    slug: "lighting-diagram-editor",
+  },
+  {
     category: "misc",
     name: "線性迴歸計算機",
     slug: "linear-regression-calculator",
@@ -2046,6 +2061,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "滑鼠測試器",
     slug: "mouse-tester",
+  },
+  {
+    category: "video",
+    name: "MOV 轉 MP4",
+    slug: "mov-to-mp4-converter",
   },
   {
     category: "audio",
@@ -3231,6 +3251,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "WKT ↔ GeoJSON 轉換器",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "Word 範本填寫工具",
+    slug: "word-template-filler",
   },
   {
     category: "time",

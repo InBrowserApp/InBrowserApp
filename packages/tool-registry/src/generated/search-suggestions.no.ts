@@ -24,6 +24,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Snittviser for 3D-modeller",
+    slug: "3d-section-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "Slå sammen og del 3MF-deler",
     slug: "3mf-part-merge-split",
   },
@@ -973,6 +978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "diagram",
+    name: "ER-diagramredigering",
+    slug: "er-diagram-editor",
+  },
+  {
     category: "text",
     name: "EU MVA-nummervalidator",
     slug: "eu-vat-number-validator",
@@ -1743,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "image",
+    name: "Rediger lysskjema",
+    slug: "lighting-diagram-editor",
+  },
+  {
     category: "misc",
     name: "Kalkulator for lineær regresjon",
     slug: "linear-regression-calculator",
@@ -2046,6 +2061,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "misc",
     name: "Mustester",
     slug: "mouse-tester",
+  },
+  {
+    category: "video",
+    name: "Konverter MOV til MP4",
+    slug: "mov-to-mp4-converter",
   },
   {
     category: "audio",
@@ -3231,6 +3251,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "WKT ↔ GeoJSON-omformer",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "Fyll ut en Word-mal med CSV",
+    slug: "word-template-filler",
   },
   {
     category: "time",

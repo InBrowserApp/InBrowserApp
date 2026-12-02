@@ -1,0 +1,4 @@
+{
+  "name": "ER-diagramredigerare",
+  "description": "Skapa ett ER-diagram för din databas i webbläsaren. Lägg till tabeller och kolumner, markera primärnycklar, skapa relationer med främmande nycklar och exportera diagrammet som SVG."
+}

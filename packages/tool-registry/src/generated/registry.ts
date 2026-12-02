@@ -544,6 +544,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["gcode-viewer", "stl-viewer"],
   },
   {
+    slug: "3d-section-viewer",
+    category: "3d-cad",
+    icon: "scan-line",
+    tags: [
+      "3d",
+      "model",
+      "section",
+      "cross section",
+      "clipping plane",
+      "stl",
+      "obj",
+      "step",
+    ],
+    locales: {
+      ar: {
+        name: "عارض مقاطع النماذج ثلاثية الأبعاد",
+        description:
+          "افحص داخل نموذج ثلاثي الأبعاد بمستوى مقطع قابل للتحريك. حرّك المقطع على محور X أو Y أو Z وبدّل الجانب الظاهر. افتح ملفات STEP أو STL أو OBJ أو PLY أو GLB على جهازك.",
+      },
+      de: {
+        name: "Schnittansicht für 3D-Modelle",
+        description:
+          "Sieh mit einer verschiebbaren Schnittebene ins Innere eines 3D-Modells. Verschiebe den Schnitt entlang X, Y oder Z und wechsle die sichtbare Seite. Öffne STEP, STL, OBJ, PLY oder GLB lokal.",
+      },
+      en: {
+        name: "3D Section Viewer",
+        description:
+          "Look inside a 3D model with an adjustable section plane. Move the cut along X, Y, or Z and flip the visible side. Open STEP, STL, OBJ, PLY, or GLB locally.",
+      },
+      es: {
+        name: "Visor de secciones 3D",
+        description:
+          "Mira el interior de un modelo 3D con un plano de corte ajustable. Desplaza el corte en X, Y o Z e invierte el lado visible. Abre archivos STEP, STL, OBJ, PLY o GLB en tu dispositivo.",
+      },
+      fr: {
+        name: "Visionneuse de coupes 3D",
+        description:
+          "Explorez l’intérieur d’un modèle 3D à l’aide d’un plan de coupe réglable. Déplacez la coupe selon X, Y ou Z et inversez le côté visible. Ouvrez vos fichiers STEP, STL, OBJ, PLY ou GLB localement.",
+      },
+      he: {
+        name: "מציג חתכים בתלת־ממד",
+        description:
+          "בדקו את פנים המודל התלת־ממדי בעזרת מישור חתך מתכוונן. הזיזו את החתך לאורך ציר X,‏ Y או Z והחליפו את הצד המוצג. פתחו קובצי STEP,‏ STL,‏ OBJ,‏ PLY או GLB ישירות מהמכשיר.",
+      },
+      hi: {
+        name: "3D सेक्शन व्यूअर",
+        description:
+          "सेक्शन प्लेन से 3D मॉडल के अंदर देखें। प्लेन को X, Y या Z अक्ष पर खिसकाएँ और दिखने वाला हिस्सा बदलें। STEP, STL, OBJ, PLY या GLB फ़ाइल अपने डिवाइस पर खोलें।",
+      },
+      id: {
+        name: "Penampil Penampang Model 3D",
+        description:
+          "Lihat bagian dalam model 3D dengan bidang potong yang dapat diatur. Geser bidang di sepanjang sumbu X, Y, atau Z dan ganti sisi yang terlihat. Buka STEP, STL, OBJ, PLY, atau GLB di perangkat Anda.",
+      },
+      it: {
+        name: "Visualizzatore di sezioni 3D",
+        description:
+          "Esamina l’interno di un modello 3D con un piano di sezione regolabile. Sposta la sezione lungo X, Y o Z e inverti il lato visibile. Apri file STEP, STL, OBJ, PLY o GLB in locale.",
+      },
+      ja: {
+        name: "3D 断面ビューアー",
+        description:
+          "調整可能な断面平面で 3D モデルの内部を表示します。X、Y、Z 軸に沿って切断位置を移動し、表示する側を反転できます。STEP、STL、OBJ、PLY、GLB をローカルで開けます。",
+      },
+      ko: {
+        name: "3D 단면 뷰어",
+        description:
+          "조절 가능한 절단 평면으로 3D 모델 내부를 살펴보세요. X, Y 또는 Z축을 따라 절단 위치를 이동하고 보이는 쪽을 반전합니다. STEP, STL, OBJ, PLY 또는 GLB를 로컬에서 엽니다.",
+      },
+      ms: {
+        name: "Pemapar Keratan Rentas Model 3D",
+        description:
+          "Lihat bahagian dalam model 3D dengan satah keratan yang boleh dilaraskan. Gerakkan satah sepanjang paksi X, Y atau Z dan tukar sisi yang dipaparkan. Buka STEP, STL, OBJ, PLY atau GLB pada peranti anda.",
+      },
+      nl: {
+        name: "Doorsnedeviewer voor 3D-modellen",
+        description:
+          "Bekijk de binnenkant van een 3D-model met een verstelbaar snijvlak. Verplaats het vlak langs X, Y of Z en wissel van zichtbare zijde. Open STEP, STL, OBJ, PLY of GLB lokaal.",
+      },
+      no: {
+        name: "Snittviser for 3D-modeller",
+        description:
+          "Se innsiden av en 3D-modell med et justerbart snittplan. Flytt snittet langs X, Y eller Z og bytt synlig side. Åpne STEP, STL, OBJ, PLY eller GLB lokalt.",
+      },
+      pl: {
+        name: "Przeglądarka przekrojów 3D",
+        description:
+          "Zajrzyj do wnętrza modelu 3D za pomocą ruchomej płaszczyzny przekroju. Przesuwaj ją wzdłuż osi X, Y lub Z i zmieniaj widoczną stronę. Otwieraj pliki STEP, STL, OBJ, PLY i GLB lokalnie.",
+      },
+      pt: {
+        name: "Visualizador de seções 3D",
+        description:
+          "Veja o interior de um modelo 3D com um plano de corte ajustável. Mova o corte nos eixos X, Y ou Z e inverta o lado visível. Abra arquivos STEP, STL, OBJ, PLY ou GLB no seu dispositivo.",
+      },
+      ru: {
+        name: "Просмотр сечений 3D-модели",
+        description:
+          "Загляните внутрь 3D-модели с помощью секущей плоскости. Перемещайте её по оси X, Y или Z и меняйте видимую сторону. Открывайте STEP, STL, OBJ, PLY и GLB локально.",
+      },
+      sv: {
+        name: "Snittvisare för 3D-modeller",
+        description:
+          "Titta inuti en 3D-modell med ett justerbart snittplan. Flytta planet längs X, Y eller Z och växla vilken sida som visas. Öppna STEP, STL, OBJ, PLY eller GLB lokalt.",
+      },
+      th: {
+        name: "โปรแกรมดูหน้าตัดโมเดล 3 มิติ",
+        description:
+          "ดูภายในโมเดล 3 มิติด้วยระนาบตัดที่ปรับได้ เลื่อนระนาบตามแกน X, Y หรือ Z แล้วสลับด้านที่แสดง เปิดไฟล์ STEP, STL, OBJ, PLY หรือ GLB บนอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "3B Kesit Görüntüleyici",
+        description:
+          "Ayarlanabilir kesit düzlemiyle 3B modelin içini görün. Düzlemi X, Y veya Z ekseninde kaydırın ve görünen tarafı değiştirin. STEP, STL, OBJ, PLY veya GLB dosyalarını cihazınızda açın.",
+      },
+      vi: {
+        name: "Trình xem mặt cắt mô hình 3D",
+        description:
+          "Xem bên trong mô hình 3D bằng mặt phẳng cắt có thể điều chỉnh. Di chuyển mặt phẳng theo trục X, Y hoặc Z và đổi phía hiển thị. Mở tệp STEP, STL, OBJ, PLY hoặc GLB ngay trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "3D 剖面查看器",
+        description:
+          "使用可调节的剖切平面查看 3D 模型内部。沿 X、Y 或 Z 轴移动剖切位置并翻转可见侧。在本地打开 STEP、STL、OBJ、PLY 或 GLB。",
+      },
+      "zh-TW": {
+        name: "3D 剖面檢視器",
+        description:
+          "使用可調整的剖面平面查看 3D 模型內部。沿 X、Y 或 Z 軸移動剖切位置並翻轉可見側。在本機開啟 STEP、STL、OBJ、PLY 或 GLB。",
+      },
+    },
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["step-viewer", "mesh-inspector", "stl-cut-and-scale"],
+  },
+  {
     slug: "3mf-part-merge-split",
     category: "3d-cad",
     icon: "layers",
@@ -25477,6 +25611,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["latex-to-mathml-converter", "latex-previewer"],
   },
   {
+    slug: "er-diagram-editor",
+    category: "diagram",
+    secondaryCategories: ["developer"],
+    icon: "database",
+    tags: [
+      "erd",
+      "er diagram",
+      "entity relationship",
+      "database schema",
+      "data model",
+      "foreign key",
+    ],
+    locales: {
+      ar: {
+        name: "محرر مخططات الكيانات والعلاقات",
+        description:
+          "صمّم مخطط الكيانات والعلاقات (ERD) لقاعدة بياناتك في المتصفح. أضف الجداول والأعمدة، وحدّد المفاتيح الأساسية، واربط المفاتيح الخارجية، وصدّر المخطط بصيغة SVG.",
+      },
+      de: {
+        name: "ER-Diagramm-Editor",
+        description:
+          "Entwirf im Browser ein Entity-Relationship-Diagramm (ERD) für deine Datenbank. Füge Tabellen und Spalten hinzu, lege Primärschlüssel fest, verknüpfe Fremdschlüssel und exportiere das Diagramm als SVG.",
+      },
+      en: {
+        name: "ER Diagram Editor",
+        description:
+          "Design a database entity-relationship diagram (ERD) in your browser. Add tables and columns, mark primary keys, connect foreign keys, and export your diagram as SVG.",
+      },
+      es: {
+        name: "Editor de diagramas entidad-relación",
+        description:
+          "Diseña diagramas entidad-relación (ERD) para bases de datos en tu navegador. Añade tablas y columnas, marca claves primarias, conecta claves foráneas y exporta el diagrama como SVG.",
+      },
+      fr: {
+        name: "Éditeur de diagrammes entité-association",
+        description:
+          "Créez un diagramme entité-association (ERD) pour votre base de données dans le navigateur. Ajoutez des tables et des colonnes, définissez les clés primaires et étrangères, puis exportez le diagramme en SVG.",
+      },
+      he: {
+        name: "עורך תרשימי ישויות וקשרים",
+        description:
+          "צרו תרשים ישויות וקשרים (ERD) למסד נתונים ישירות בדפדפן. הוסיפו טבלאות ועמודות, סמנו מפתחות ראשיים, הגדירו קשרים באמצעות מפתחות זרים וייצאו את התרשים ל־SVG.",
+      },
+      hi: {
+        name: "ER डायग्राम एडिटर",
+        description:
+          "ब्राउज़र में डेटाबेस का एंटिटी-रिलेशनशिप डायग्राम (ERD) बनाएँ। टेबल और कॉलम जोड़ें, प्राइमरी की चिह्नित करें, फ़ॉरेन की से संबंध बनाएँ और डायग्राम SVG में निर्यात करें।",
+      },
+      id: {
+        name: "Editor Diagram ER",
+        description:
+          "Rancang diagram entitas-relasi (ERD) untuk basis data di browser. Tambahkan tabel dan kolom, tandai kunci primer, hubungkan kunci asing, dan ekspor diagram sebagai SVG.",
+      },
+      it: {
+        name: "Editor di diagrammi entità-relazione",
+        description:
+          "Progetta diagrammi entità-relazione (ER) per database nel browser. Aggiungi tabelle e colonne, indica le chiavi primarie, collega le chiavi esterne ed esporta il diagramma in SVG.",
+      },
+      ja: {
+        name: "ER図エディター",
+        description:
+          "ブラウザーでデータベースのER図（実体関連図）を作成できます。テーブルと列を追加し、主キーを設定して外部キーで関連付け、図を SVG 形式で書き出せます。",
+      },
+      ko: {
+        name: "ER 다이어그램 편집기",
+        description:
+          "브라우저에서 데이터베이스의 개체 관계 다이어그램(ERD)을 설계하세요. 테이블과 열을 추가하고, 기본 키를 지정하고, 외래 키 관계를 연결한 뒤 SVG로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Rajah ER",
+        description:
+          "Reka bentuk rajah hubungan entiti (ERD) untuk pangkalan data dalam pelayar. Tambah jadual dan lajur, tandakan kunci primer, hubungkan kunci asing dan eksport rajah sebagai SVG.",
+      },
+      nl: {
+        name: "ER-diagrameditor",
+        description:
+          "Ontwerp een entiteit-relatiediagram (ERD) voor je database in de browser. Voeg tabellen en kolommen toe, stel primaire sleutels in, leg relaties met vreemde sleutels en exporteer je diagram als SVG.",
+      },
+      no: {
+        name: "ER-diagramredigering",
+        description:
+          "Lag et entitetsrelasjonsdiagram (ER-diagram) for databasen din i nettleseren. Legg til tabeller og kolonner, merk primærnøkler, opprett relasjoner med fremmednøkler og eksporter diagrammet som SVG.",
+      },
+      pl: {
+        name: "Edytor diagramów ER",
+        description:
+          "Zaprojektuj diagram encji i związków (ERD) dla bazy danych w przeglądarce. Dodawaj tabele i kolumny, oznaczaj klucze główne, twórz powiązania przez klucze obce i eksportuj diagram do SVG.",
+      },
+      pt: {
+        name: "Editor de diagramas entidade-relacionamento",
+        description:
+          "Crie diagramas entidade-relacionamento (DER) para bancos de dados no navegador. Adicione tabelas e colunas, marque chaves primárias, conecte chaves estrangeiras e exporte o diagrama em SVG.",
+      },
+      ru: {
+        name: "Редактор ER-диаграмм",
+        description:
+          "Создавайте ER-диаграммы баз данных в браузере. Добавляйте таблицы и столбцы, отмечайте первичные ключи, задавайте связи по внешним ключам и экспортируйте диаграмму в SVG.",
+      },
+      sv: {
+        name: "ER-diagramredigerare",
+        description:
+          "Skapa ett ER-diagram för din databas i webbläsaren. Lägg till tabeller och kolumner, markera primärnycklar, skapa relationer med främmande nycklar och exportera diagrammet som SVG.",
+      },
+      th: {
+        name: "โปรแกรมแก้ไขแผนภาพ ER",
+        description:
+          "ออกแบบแผนภาพความสัมพันธ์ระหว่างเอนทิตี (ERD) ของฐานข้อมูลในเบราว์เซอร์ เพิ่มตารางและคอลัมน์ ระบุคีย์หลัก เชื่อมโยงคีย์นอก และส่งออกแผนภาพเป็น SVG",
+      },
+      tr: {
+        name: "ER Diyagramı Düzenleyici",
+        description:
+          "Tarayıcınızda veritabanı için bir varlık-ilişki diyagramı (ERD) tasarlayın. Tablo ve sütun ekleyin, birincil anahtarları belirleyin, yabancı anahtarlarla ilişki kurun ve diyagramı SVG olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa sơ đồ ER",
+        description:
+          "Thiết kế sơ đồ thực thể–mối quan hệ (ERD) cho cơ sở dữ liệu ngay trong trình duyệt. Thêm bảng và cột, đánh dấu khóa chính, nối các khóa ngoại và xuất sơ đồ dưới dạng SVG.",
+      },
+      "zh-CN": {
+        name: "实体关系图编辑器",
+        description:
+          "在浏览器中设计数据库实体关系图（ER 图）。添加表和列、标记主键、连接外键，并将关系图导出为 SVG。",
+      },
+      "zh-TW": {
+        name: "實體關係圖編輯器",
+        description:
+          "在瀏覽器中繪製資料庫實體關係圖（ERD）。新增資料表和欄位、標記主鍵、建立外鍵關係，並將圖表匯出為 SVG。",
+      },
+    },
+    relatedTools: [
+      "mermaid-previewer",
+      "graphql-schema-explorer",
+      "sqlite-viewer",
+    ],
+  },
+  {
     slug: "eu-vat-number-validator",
     category: "text",
     icon: "file-text",
@@ -45485,6 +45755,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["hex-editor"],
   },
   {
+    slug: "lighting-diagram-editor",
+    category: "image",
+    secondaryCategories: ["diagram"],
+    icon: "camera",
+    tags: [
+      "photography",
+      "lighting",
+      "lighting diagram",
+      "studio",
+      "three-point lighting",
+      "portrait",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر مخططات إضاءة التصوير",
+        description:
+          "أنشئ عبر الإنترنت مخطط إضاءة لجلسة تصوير فوتوغرافي. حدّد مواقع الكاميرات والعناصر المصوَّرة ومصادر الضوء، وجرّب الإضاءة ثلاثية النقاط، ثم نزّل المخطط بصيغة PNG.",
+      },
+      de: {
+        name: "Lichtplan-Editor",
+        description:
+          "Erstelle online einen Lichtplan fürs Fotoshooting. Platziere Kamera, Motiv und Leuchten, teste die Dreipunktbeleuchtung und lade den Plan als PNG herunter.",
+      },
+      en: {
+        name: "Lighting Diagram Editor",
+        description:
+          "Create a photography lighting diagram online. Place cameras, subjects, and lights, try a three-point lighting setup, and download your plan as a PNG.",
+      },
+      es: {
+        name: "Editor de esquemas de iluminación",
+        description:
+          "Crea un esquema de iluminación fotográfica en línea. Coloca cámaras, sujetos y luces, prueba la iluminación de tres puntos y descarga el plano en PNG.",
+      },
+      fr: {
+        name: "Éditeur de schémas d’éclairage",
+        description:
+          "Créez un schéma d’éclairage photo en ligne. Placez appareils photo, sujets et lumières, essayez l’éclairage à trois points et exportez le schéma en PNG.",
+      },
+      he: {
+        name: "עורך תרשימי תאורה",
+        description:
+          "צרו באינטרנט תרשים תאורה לצילום. מקמו מצלמות, נושאי צילום וגופי תאורה, נסו תאורה בשלוש נקודות והורידו את התרשים בפורמט PNG.",
+      },
+      hi: {
+        name: "लाइटिंग डायग्राम एडिटर",
+        description:
+          "फ़ोटोग्राफ़ी के लिए ऑनलाइन लाइटिंग डायग्राम बनाएँ। कैमरे, सब्जेक्ट और लाइटों की जगह तय करें, थ्री-पॉइंट लाइटिंग आज़माएँ और अपना प्लान PNG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Editor Denah Pencahayaan",
+        description:
+          "Buat denah pencahayaan untuk fotografi secara online. Atur posisi kamera, subjek, dan lampu, coba pencahayaan tiga titik, lalu unduh denah dalam format PNG.",
+      },
+      it: {
+        name: "Editor di schemi di illuminazione",
+        description:
+          "Crea uno schema di illuminazione fotografica online. Posiziona fotocamere, soggetti e luci, prova uno schema a tre punti e scaricalo in PNG.",
+      },
+      ja: {
+        name: "ライティング図エディター",
+        description:
+          "撮影用のライティング図をブラウザーで作成。カメラ、被写体、照明を配置し、3点ライティングを試せます。作成した配置図はPNGで保存できます。",
+      },
+      ko: {
+        name: "촬영 조명 배치도 편집기",
+        description:
+          "온라인에서 사진 촬영용 조명 배치도를 만드세요. 카메라, 피사체, 조명을 배치하고 3점 조명을 적용한 뒤 배치도를 PNG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Rajah Pencahayaan",
+        description:
+          "Cipta rajah pencahayaan fotografi dalam talian. Susun kamera, subjek dan lampu, cuba pencahayaan tiga titik dan muat turun pelan dalam format PNG.",
+      },
+      nl: {
+        name: "Lichtschema-editor",
+        description:
+          "Maak online een lichtschema voor fotografie. Plaats camera’s, onderwerpen en lampen, probeer driepuntsbelichting en download je lichtschema als PNG.",
+      },
+      no: {
+        name: "Rediger lysskjema",
+        description:
+          "Lag et lysskjema for fotografering på nett. Plasser kameraer, motiver og lamper, prøv trepunktsbelysning og last ned skjemaet som PNG.",
+      },
+      pl: {
+        name: "Edytor schematów oświetlenia",
+        description:
+          "Twórz schematy oświetlenia fotograficznego online. Rozmieść aparaty, obiekty i lampy, wypróbuj oświetlenie trzypunktowe i pobierz schemat w formacie PNG.",
+      },
+      pt: {
+        name: "Editor de esquemas de iluminação",
+        description:
+          "Crie um esquema de iluminação fotográfica online. Posicione câmeras, luzes e o assunto da foto, teste a iluminação de três pontos e baixe o esquema em PNG.",
+      },
+      ru: {
+        name: "Редактор схем света",
+        description:
+          "Создайте схему освещения для фотосъёмки онлайн. Расставьте камеры, объекты и источники света, попробуйте трёхточечное освещение и скачайте схему в PNG.",
+      },
+      sv: {
+        name: "Redigerare för ljussättningsdiagram",
+        description:
+          "Skapa ett ljussättningsdiagram för fotografering online. Placera ut kameror, motiv och lampor, prova trepunktsbelysning och ladda ner diagrammet som PNG.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขผังจัดไฟถ่ายภาพ",
+        description:
+          "สร้างผังจัดไฟถ่ายภาพออนไลน์ วางกล้อง ตัวแบบ และไฟ ลองจัดแสงสามจุด แล้วดาวน์โหลดผังเป็นไฟล์ PNG",
+      },
+      tr: {
+        name: "Aydınlatma Şeması Düzenleyicisi",
+        description:
+          "Fotoğraf çekimleri için çevrimiçi aydınlatma şeması hazırlayın. Fotoğraf makinelerini, konuları ve ışıkları yerleştirin, üç noktalı aydınlatmayı deneyin ve planınızı PNG olarak indirin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa sơ đồ bố trí đèn chụp ảnh",
+        description:
+          "Tạo sơ đồ bố trí đèn chụp ảnh trực tuyến. Đặt máy ảnh, chủ thể và các đèn, thử cách bố trí đèn ba điểm rồi tải sơ đồ xuống dưới dạng PNG.",
+      },
+      "zh-CN": {
+        name: "摄影布光图编辑器",
+        description:
+          "在线绘制摄影布光图，自由摆放相机、拍摄主体和灯具，试用三点布光预设，并将布光方案下载为 PNG 图片。",
+      },
+      "zh-TW": {
+        name: "攝影佈光圖編輯器",
+        description:
+          "線上繪製攝影佈光圖。安排相機、拍攝主體與燈具的位置，試用三點佈光配置，再將你的佈光圖下載為 PNG。",
+      },
+    },
+    relatedGroups: ["photography-planning"],
+  },
+  {
     slug: "linear-regression-calculator",
     category: "misc",
     icon: "activity",
@@ -53444,6 +53846,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["input-device-tests"],
     relatedTools: ["keyboard-tester", "gamepad-tester", "multitouch-test"],
+  },
+  {
+    slug: "mov-to-mp4-converter",
+    category: "video",
+    icon: "arrow-left-right",
+    tags: [
+      "mov",
+      "mp4",
+      "quicktime",
+      "iphone",
+      "video",
+      "convert",
+      "h264",
+      "hevc",
+      "remux",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل MOV إلى MP4",
+        description:
+          "حوّل فيديوهات MOV من QuickTime وiPhone إلى MP4 في متصفحك. احتفظ بجودة مسارات الفيديو والصوت المتوافقة، ثم عاين ملف MP4 ونزّله.",
+      },
+      de: {
+        name: "MOV in MP4 umwandeln",
+        description:
+          "Wandle QuickTime- und iPhone-Videos im MOV-Format direkt im Browser in MP4 um. Kompatible Spuren behalten ihre Originalqualität. Spiele die Vorschau ab und lade die MP4-Datei herunter.",
+      },
+      en: {
+        name: "MOV to MP4 Converter",
+        description:
+          "Convert QuickTime and iPhone MOV videos to MP4 in your browser. Keep compatible video and audio tracks at their original quality, then preview and download the MP4.",
+      },
+      es: {
+        name: "Convertir MOV a MP4",
+        description:
+          "Convierte videos MOV de QuickTime o iPhone a MP4 en tu navegador. Conserva la calidad original de las pistas compatibles, previsualiza el resultado y descarga el MP4.",
+      },
+      fr: {
+        name: "Convertir MOV en MP4",
+        description:
+          "Convertissez vos vidéos MOV QuickTime ou iPhone en MP4 dans votre navigateur. Conservez la qualité d’origine des pistes compatibles, regardez l’aperçu et téléchargez le MP4.",
+      },
+      he: {
+        name: "ממיר MOV ל-MP4",
+        description:
+          "המירו סרטוני MOV מ-QuickTime או מ-iPhone ל-MP4 בדפדפן. שמרו על האיכות המקורית של רצועות וידאו ושמע תואמות, צפו בתוצאה והורידו את הקובץ.",
+      },
+      hi: {
+        name: "MOV से MP4 कन्वर्टर",
+        description:
+          "QuickTime और iPhone के MOV वीडियो को ब्राउज़र में MP4 में बदलें। संगत वीडियो और ऑडियो ट्रैक की मूल क्वालिटी बनाए रखें, फिर MP4 का पूर्वावलोकन करें और उसे डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter MOV ke MP4",
+        description:
+          "Konversi video MOV dari QuickTime dan iPhone ke MP4 di browser. Pertahankan kualitas asli trek video dan audio yang kompatibel, lalu lihat pratinjau dan unduh MP4.",
+      },
+      it: {
+        name: "Converti MOV in MP4",
+        description:
+          "Converti video MOV di QuickTime o iPhone in MP4 nel browser. Mantieni la qualità originale delle tracce compatibili, guarda l’anteprima e scarica il file MP4.",
+      },
+      ja: {
+        name: "MOVをMP4に変換",
+        description:
+          "QuickTimeやiPhoneのMOV動画をブラウザーでMP4に変換します。互換性のある映像・音声は元の品質を保ったまま移し替え、変換後のMP4をプレビューしてダウンロードできます。",
+      },
+      ko: {
+        name: "MOV를 MP4로 변환",
+        description:
+          "QuickTime 또는 iPhone의 MOV 동영상을 브라우저에서 MP4로 변환하세요. 호환되는 비디오와 오디오 트랙의 원본 화질과 음질을 유지하며 변환 후 MP4를 미리 보고 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar MOV ke MP4",
+        description:
+          "Tukar video MOV daripada QuickTime dan iPhone kepada MP4 dalam pelayar. Kekalkan kualiti asal trek video dan audio yang serasi, kemudian pratonton dan muat turun MP4.",
+      },
+      nl: {
+        name: "MOV naar MP4 converteren",
+        description:
+          "Zet QuickTime- en iPhone-video’s in MOV-formaat om naar MP4 in je browser. Behoud de kwaliteit van compatibele beeld- en geluidssporen, bekijk het resultaat en download de MP4.",
+      },
+      no: {
+        name: "Konverter MOV til MP4",
+        description:
+          "Konverter MOV-videoer fra QuickTime og iPhone til MP4 i nettleseren. Behold kvaliteten på kompatible video- og lydspor, forhåndsvis resultatet og last ned MP4-filen.",
+      },
+      pl: {
+        name: "Konwerter MOV na MP4",
+        description:
+          "Konwertuj pliki MOV z QuickTime i iPhone’a na MP4 w przeglądarce. Zachowaj oryginalną jakość zgodnych ścieżek obrazu i dźwięku, obejrzyj podgląd i pobierz MP4.",
+      },
+      pt: {
+        name: "Converter MOV para MP4",
+        description:
+          "Converta vídeos MOV do QuickTime ou do iPhone para MP4 no navegador. Mantenha a qualidade original das faixas compatíveis, confira a prévia e baixe o MP4.",
+      },
+      ru: {
+        name: "Конвертер MOV в MP4",
+        description:
+          "Конвертируйте видео QuickTime и iPhone из MOV в MP4 в браузере. Сохраните исходное качество совместимых дорожек, просмотрите результат и скачайте MP4.",
+      },
+      sv: {
+        name: "MOV till MP4-konverterare",
+        description:
+          "Konvertera MOV-videor från QuickTime och iPhone till MP4 i webbläsaren. Behåll kvaliteten på kompatibla video- och ljudspår, förhandsvisa resultatet och ladda ned MP4-filen.",
+      },
+      th: {
+        name: "แปลง MOV เป็น MP4",
+        description:
+          "แปลงวิดีโอ MOV จาก QuickTime และ iPhone เป็น MP4 ในเบราว์เซอร์ คงคุณภาพเดิมของแทร็กวิดีโอและเสียงที่เข้ากันได้ แล้วดูตัวอย่างและดาวน์โหลด MP4",
+      },
+      tr: {
+        name: "MOV'dan MP4'e Dönüştürme",
+        description:
+          "QuickTime ve iPhone MOV videolarını tarayıcınızda MP4'e dönüştürün. Uyumlu görüntü ve ses izlerinin orijinal kalitesini koruyun, MP4'ü önizleyin ve indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi MOV sang MP4",
+        description:
+          "Chuyển video MOV từ QuickTime hoặc iPhone sang MP4 ngay trong trình duyệt. Giữ chất lượng gốc của các luồng tương thích, xem trước rồi tải tệp MP4.",
+      },
+      "zh-CN": {
+        name: "MOV 转 MP4",
+        description:
+          "在浏览器中将 QuickTime MOV 视频转为 MP4，包括 iPhone 拍摄的 MOV。兼容的视频和音频轨道可保留原有画质和音质，转换后可直接预览和下载。",
+      },
+      "zh-TW": {
+        name: "MOV 轉 MP4",
+        description:
+          "在瀏覽器中將 QuickTime MOV 影片轉成 MP4，包含 iPhone 拍攝的 MOV。相容的視訊和音軌可保留原始畫質與音質，轉檔後可直接預覽並下載。",
+      },
+    },
+    relatedGroups: ["video-format-conversion"],
+    relatedTools: [
+      "video-compressor",
+      "media-info-viewer",
+      "browser-media-codec-test",
+    ],
   },
   {
     slug: "mp3-tag-editor",
@@ -84505,6 +85046,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["geojson-viewer", "geojson-validator"],
   },
   {
+    slug: "word-template-filler",
+    category: "document",
+    icon: "file-pen-line",
+    tags: [
+      "word",
+      "docx",
+      "template",
+      "csv",
+      "batch",
+      "mail merge",
+      "documents",
+    ],
+    locales: {
+      ar: {
+        name: "تعبئة قوالب Word",
+        description:
+          "املأ قالب Word ببيانات CSV وأنشئ ملف DOCX قابلًا للتحرير لكل صف. نزّل الملفات كلها في أرشيف ZIP مباشرةً من متصفحك.",
+      },
+      de: {
+        name: "Word-Vorlage mit CSV ausfüllen",
+        description:
+          "Fülle eine Word-Vorlage mit CSV-Daten. Erstelle pro Zeile eine bearbeitbare DOCX-Datei und lade alle Dateien direkt im Browser als ZIP herunter.",
+      },
+      en: {
+        name: "Word Template Filler",
+        description:
+          "Fill a Word template from CSV data. Create one editable DOCX per row and download the batch as a ZIP, right in your browser.",
+      },
+      es: {
+        name: "Rellenar plantillas de Word",
+        description:
+          "Rellena una plantilla de Word con datos de un CSV. Genera un DOCX editable por fila y descarga todos los documentos en un ZIP desde tu navegador.",
+      },
+      fr: {
+        name: "Remplir un modèle Word",
+        description:
+          "Remplissez un modèle Word avec les données d’un CSV. Créez un DOCX modifiable par ligne et téléchargez tous les documents dans un ZIP depuis votre navigateur.",
+      },
+      he: {
+        name: "מילוי תבניות Word",
+        description:
+          "מלאו תבנית Word מנתוני CSV. צרו קובץ DOCX שאפשר לערוך לכל שורה והורידו את כל הקבצים כ־ZIP ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "Word टेम्पलेट भरें",
+        description:
+          "CSV डेटा से Word टेम्पलेट भरें। हर पंक्ति के लिए एक संपादन योग्य DOCX बनाएँ और सभी फ़ाइलें ZIP में डाउनलोड करें। यह काम आपके ब्राउज़र में होता है।",
+      },
+      id: {
+        name: "Pengisi Templat Word",
+        description:
+          "Isi templat Word dengan data CSV. Buat satu DOCX yang dapat diedit untuk setiap baris data dan unduh semuanya sebagai ZIP, langsung di browser.",
+      },
+      it: {
+        name: "Compila modelli Word",
+        description:
+          "Compila un modello Word con i dati di un CSV. Crea un DOCX modificabile per ogni riga e scarica tutti i documenti in uno ZIP dal browser.",
+      },
+      ja: {
+        name: "Wordテンプレート差し込みツール",
+        description:
+          "CSVデータをWordテンプレートに差し込み、行ごとに編集可能なDOCXを作成してZIPでまとめてダウンロードできます。すべてブラウザー内で行えます。",
+      },
+      ko: {
+        name: "Word 서식 파일 채우기",
+        description:
+          "CSV 데이터로 Word 서식 파일을 채워 각 행마다 편집 가능한 DOCX를 만들고 ZIP으로 한꺼번에 다운로드하세요. 모든 작업은 브라우저에서 이루어집니다.",
+      },
+      ms: {
+        name: "Pengisi Templat Word",
+        description:
+          "Isi templat Word dengan data CSV. Hasilkan satu DOCX yang boleh disunting bagi setiap baris data dan muat turun semuanya dalam fail ZIP, terus dalam pelayar.",
+      },
+      nl: {
+        name: "Word-sjabloon invullen met CSV",
+        description:
+          "Vul een Word-sjabloon in met CSV-gegevens. Maak per rij een bewerkbaar DOCX-bestand en download alle bestanden als ZIP, rechtstreeks in je browser.",
+      },
+      no: {
+        name: "Fyll ut en Word-mal med CSV",
+        description:
+          "Fyll ut en Word-mal med CSV-data. Opprett én redigerbar DOCX-fil per rad og last ned alle som en ZIP-fil direkte i nettleseren.",
+      },
+      pl: {
+        name: "Wypełnianie szablonów Word z pliku CSV",
+        description:
+          "Wypełnij szablon Word danymi z pliku CSV. Utwórz edytowalny plik DOCX dla każdego wiersza i pobierz wszystkie pliki w archiwum ZIP prosto z przeglądarki.",
+      },
+      pt: {
+        name: "Preencher modelos do Word",
+        description:
+          "Preencha um modelo do Word com dados de um CSV. Crie um DOCX editável por linha e baixe todos os documentos em um ZIP pelo navegador.",
+      },
+      ru: {
+        name: "Заполнение шаблонов Word",
+        description:
+          "Заполните шаблон Word данными из CSV. Создайте редактируемый DOCX для каждой строки данных и скачайте все документы в ZIP прямо в браузере.",
+      },
+      sv: {
+        name: "Fyll i en Word-mall med CSV",
+        description:
+          "Fyll i en Word-mall med CSV-data. Skapa ett redigerbart DOCX-dokument per rad och ladda ner alla som en ZIP-fil direkt i webbläsaren.",
+      },
+      th: {
+        name: "กรอกข้อมูลลงในเทมเพลต Word",
+        description:
+          "ใช้ข้อมูล CSV กรอกเทมเพลต Word สร้างไฟล์ DOCX ที่แก้ไขได้หนึ่งไฟล์ต่อแถว แล้วดาวน์โหลดทั้งหมดเป็น ZIP ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Word Şablonu Doldur",
+        description:
+          "Word şablonunu CSV verileriyle doldurun. Her satır için düzenlenebilir bir DOCX oluşturun ve tüm dosyaları tarayıcınızdan tek bir ZIP olarak indirin.",
+      },
+      vi: {
+        name: "Điền mẫu Word",
+        description:
+          "Điền dữ liệu từ CSV vào mẫu Word. Tạo một tệp DOCX có thể chỉnh sửa cho mỗi dòng dữ liệu và tải cả loạt dưới dạng ZIP ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Word 模板填充工具",
+        description:
+          "用 CSV 数据填充 Word 模板，为每行生成一份可编辑的 DOCX，并打包下载为 ZIP。整个过程在浏览器中完成。",
+      },
+      "zh-TW": {
+        name: "Word 範本填寫工具",
+        description:
+          "用 CSV 資料填入 Word 範本，為每列產生一份可編輯的 DOCX，並將整批檔案打包下載為 ZIP。全程在瀏覽器中完成。",
+      },
+    },
+    relatedGroups: ["word-document"],
+    relatedTools: [
+      "microsoft-word-viewer",
+      "compare-word-documents",
+      "csv-to-xlsx-converter",
+    ],
+  },
+  {
     slug: "work-hours-calculator",
     category: "time",
     icon: "calendar-days",
@@ -87288,6 +87966,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["stl-printing"],
     relatedTools: ["gcode-viewer", "stl-viewer"],
+  },
+  "3d-section-viewer": {
+    slug: "3d-section-viewer",
+    category: "3d-cad",
+    icon: "scan-line",
+    tags: [
+      "3d",
+      "model",
+      "section",
+      "cross section",
+      "clipping plane",
+      "stl",
+      "obj",
+      "step",
+    ],
+    locales: {
+      ar: {
+        name: "عارض مقاطع النماذج ثلاثية الأبعاد",
+        description:
+          "افحص داخل نموذج ثلاثي الأبعاد بمستوى مقطع قابل للتحريك. حرّك المقطع على محور X أو Y أو Z وبدّل الجانب الظاهر. افتح ملفات STEP أو STL أو OBJ أو PLY أو GLB على جهازك.",
+      },
+      de: {
+        name: "Schnittansicht für 3D-Modelle",
+        description:
+          "Sieh mit einer verschiebbaren Schnittebene ins Innere eines 3D-Modells. Verschiebe den Schnitt entlang X, Y oder Z und wechsle die sichtbare Seite. Öffne STEP, STL, OBJ, PLY oder GLB lokal.",
+      },
+      en: {
+        name: "3D Section Viewer",
+        description:
+          "Look inside a 3D model with an adjustable section plane. Move the cut along X, Y, or Z and flip the visible side. Open STEP, STL, OBJ, PLY, or GLB locally.",
+      },
+      es: {
+        name: "Visor de secciones 3D",
+        description:
+          "Mira el interior de un modelo 3D con un plano de corte ajustable. Desplaza el corte en X, Y o Z e invierte el lado visible. Abre archivos STEP, STL, OBJ, PLY o GLB en tu dispositivo.",
+      },
+      fr: {
+        name: "Visionneuse de coupes 3D",
+        description:
+          "Explorez l’intérieur d’un modèle 3D à l’aide d’un plan de coupe réglable. Déplacez la coupe selon X, Y ou Z et inversez le côté visible. Ouvrez vos fichiers STEP, STL, OBJ, PLY ou GLB localement.",
+      },
+      he: {
+        name: "מציג חתכים בתלת־ממד",
+        description:
+          "בדקו את פנים המודל התלת־ממדי בעזרת מישור חתך מתכוונן. הזיזו את החתך לאורך ציר X,‏ Y או Z והחליפו את הצד המוצג. פתחו קובצי STEP,‏ STL,‏ OBJ,‏ PLY או GLB ישירות מהמכשיר.",
+      },
+      hi: {
+        name: "3D सेक्शन व्यूअर",
+        description:
+          "सेक्शन प्लेन से 3D मॉडल के अंदर देखें। प्लेन को X, Y या Z अक्ष पर खिसकाएँ और दिखने वाला हिस्सा बदलें। STEP, STL, OBJ, PLY या GLB फ़ाइल अपने डिवाइस पर खोलें।",
+      },
+      id: {
+        name: "Penampil Penampang Model 3D",
+        description:
+          "Lihat bagian dalam model 3D dengan bidang potong yang dapat diatur. Geser bidang di sepanjang sumbu X, Y, atau Z dan ganti sisi yang terlihat. Buka STEP, STL, OBJ, PLY, atau GLB di perangkat Anda.",
+      },
+      it: {
+        name: "Visualizzatore di sezioni 3D",
+        description:
+          "Esamina l’interno di un modello 3D con un piano di sezione regolabile. Sposta la sezione lungo X, Y o Z e inverti il lato visibile. Apri file STEP, STL, OBJ, PLY o GLB in locale.",
+      },
+      ja: {
+        name: "3D 断面ビューアー",
+        description:
+          "調整可能な断面平面で 3D モデルの内部を表示します。X、Y、Z 軸に沿って切断位置を移動し、表示する側を反転できます。STEP、STL、OBJ、PLY、GLB をローカルで開けます。",
+      },
+      ko: {
+        name: "3D 단면 뷰어",
+        description:
+          "조절 가능한 절단 평면으로 3D 모델 내부를 살펴보세요. X, Y 또는 Z축을 따라 절단 위치를 이동하고 보이는 쪽을 반전합니다. STEP, STL, OBJ, PLY 또는 GLB를 로컬에서 엽니다.",
+      },
+      ms: {
+        name: "Pemapar Keratan Rentas Model 3D",
+        description:
+          "Lihat bahagian dalam model 3D dengan satah keratan yang boleh dilaraskan. Gerakkan satah sepanjang paksi X, Y atau Z dan tukar sisi yang dipaparkan. Buka STEP, STL, OBJ, PLY atau GLB pada peranti anda.",
+      },
+      nl: {
+        name: "Doorsnedeviewer voor 3D-modellen",
+        description:
+          "Bekijk de binnenkant van een 3D-model met een verstelbaar snijvlak. Verplaats het vlak langs X, Y of Z en wissel van zichtbare zijde. Open STEP, STL, OBJ, PLY of GLB lokaal.",
+      },
+      no: {
+        name: "Snittviser for 3D-modeller",
+        description:
+          "Se innsiden av en 3D-modell med et justerbart snittplan. Flytt snittet langs X, Y eller Z og bytt synlig side. Åpne STEP, STL, OBJ, PLY eller GLB lokalt.",
+      },
+      pl: {
+        name: "Przeglądarka przekrojów 3D",
+        description:
+          "Zajrzyj do wnętrza modelu 3D za pomocą ruchomej płaszczyzny przekroju. Przesuwaj ją wzdłuż osi X, Y lub Z i zmieniaj widoczną stronę. Otwieraj pliki STEP, STL, OBJ, PLY i GLB lokalnie.",
+      },
+      pt: {
+        name: "Visualizador de seções 3D",
+        description:
+          "Veja o interior de um modelo 3D com um plano de corte ajustável. Mova o corte nos eixos X, Y ou Z e inverta o lado visível. Abra arquivos STEP, STL, OBJ, PLY ou GLB no seu dispositivo.",
+      },
+      ru: {
+        name: "Просмотр сечений 3D-модели",
+        description:
+          "Загляните внутрь 3D-модели с помощью секущей плоскости. Перемещайте её по оси X, Y или Z и меняйте видимую сторону. Открывайте STEP, STL, OBJ, PLY и GLB локально.",
+      },
+      sv: {
+        name: "Snittvisare för 3D-modeller",
+        description:
+          "Titta inuti en 3D-modell med ett justerbart snittplan. Flytta planet längs X, Y eller Z och växla vilken sida som visas. Öppna STEP, STL, OBJ, PLY eller GLB lokalt.",
+      },
+      th: {
+        name: "โปรแกรมดูหน้าตัดโมเดล 3 มิติ",
+        description:
+          "ดูภายในโมเดล 3 มิติด้วยระนาบตัดที่ปรับได้ เลื่อนระนาบตามแกน X, Y หรือ Z แล้วสลับด้านที่แสดง เปิดไฟล์ STEP, STL, OBJ, PLY หรือ GLB บนอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "3B Kesit Görüntüleyici",
+        description:
+          "Ayarlanabilir kesit düzlemiyle 3B modelin içini görün. Düzlemi X, Y veya Z ekseninde kaydırın ve görünen tarafı değiştirin. STEP, STL, OBJ, PLY veya GLB dosyalarını cihazınızda açın.",
+      },
+      vi: {
+        name: "Trình xem mặt cắt mô hình 3D",
+        description:
+          "Xem bên trong mô hình 3D bằng mặt phẳng cắt có thể điều chỉnh. Di chuyển mặt phẳng theo trục X, Y hoặc Z và đổi phía hiển thị. Mở tệp STEP, STL, OBJ, PLY hoặc GLB ngay trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "3D 剖面查看器",
+        description:
+          "使用可调节的剖切平面查看 3D 模型内部。沿 X、Y 或 Z 轴移动剖切位置并翻转可见侧。在本地打开 STEP、STL、OBJ、PLY 或 GLB。",
+      },
+      "zh-TW": {
+        name: "3D 剖面檢視器",
+        description:
+          "使用可調整的剖面平面查看 3D 模型內部。沿 X、Y 或 Z 軸移動剖切位置並翻轉可見側。在本機開啟 STEP、STL、OBJ、PLY 或 GLB。",
+      },
+    },
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["step-viewer", "mesh-inspector", "stl-cut-and-scale"],
   },
   "3mf-part-merge-split": {
     slug: "3mf-part-merge-split",
@@ -112222,6 +113034,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["math-notation"],
     relatedTools: ["latex-to-mathml-converter", "latex-previewer"],
   },
+  "er-diagram-editor": {
+    slug: "er-diagram-editor",
+    category: "diagram",
+    secondaryCategories: ["developer"],
+    icon: "database",
+    tags: [
+      "erd",
+      "er diagram",
+      "entity relationship",
+      "database schema",
+      "data model",
+      "foreign key",
+    ],
+    locales: {
+      ar: {
+        name: "محرر مخططات الكيانات والعلاقات",
+        description:
+          "صمّم مخطط الكيانات والعلاقات (ERD) لقاعدة بياناتك في المتصفح. أضف الجداول والأعمدة، وحدّد المفاتيح الأساسية، واربط المفاتيح الخارجية، وصدّر المخطط بصيغة SVG.",
+      },
+      de: {
+        name: "ER-Diagramm-Editor",
+        description:
+          "Entwirf im Browser ein Entity-Relationship-Diagramm (ERD) für deine Datenbank. Füge Tabellen und Spalten hinzu, lege Primärschlüssel fest, verknüpfe Fremdschlüssel und exportiere das Diagramm als SVG.",
+      },
+      en: {
+        name: "ER Diagram Editor",
+        description:
+          "Design a database entity-relationship diagram (ERD) in your browser. Add tables and columns, mark primary keys, connect foreign keys, and export your diagram as SVG.",
+      },
+      es: {
+        name: "Editor de diagramas entidad-relación",
+        description:
+          "Diseña diagramas entidad-relación (ERD) para bases de datos en tu navegador. Añade tablas y columnas, marca claves primarias, conecta claves foráneas y exporta el diagrama como SVG.",
+      },
+      fr: {
+        name: "Éditeur de diagrammes entité-association",
+        description:
+          "Créez un diagramme entité-association (ERD) pour votre base de données dans le navigateur. Ajoutez des tables et des colonnes, définissez les clés primaires et étrangères, puis exportez le diagramme en SVG.",
+      },
+      he: {
+        name: "עורך תרשימי ישויות וקשרים",
+        description:
+          "צרו תרשים ישויות וקשרים (ERD) למסד נתונים ישירות בדפדפן. הוסיפו טבלאות ועמודות, סמנו מפתחות ראשיים, הגדירו קשרים באמצעות מפתחות זרים וייצאו את התרשים ל־SVG.",
+      },
+      hi: {
+        name: "ER डायग्राम एडिटर",
+        description:
+          "ब्राउज़र में डेटाबेस का एंटिटी-रिलेशनशिप डायग्राम (ERD) बनाएँ। टेबल और कॉलम जोड़ें, प्राइमरी की चिह्नित करें, फ़ॉरेन की से संबंध बनाएँ और डायग्राम SVG में निर्यात करें।",
+      },
+      id: {
+        name: "Editor Diagram ER",
+        description:
+          "Rancang diagram entitas-relasi (ERD) untuk basis data di browser. Tambahkan tabel dan kolom, tandai kunci primer, hubungkan kunci asing, dan ekspor diagram sebagai SVG.",
+      },
+      it: {
+        name: "Editor di diagrammi entità-relazione",
+        description:
+          "Progetta diagrammi entità-relazione (ER) per database nel browser. Aggiungi tabelle e colonne, indica le chiavi primarie, collega le chiavi esterne ed esporta il diagramma in SVG.",
+      },
+      ja: {
+        name: "ER図エディター",
+        description:
+          "ブラウザーでデータベースのER図（実体関連図）を作成できます。テーブルと列を追加し、主キーを設定して外部キーで関連付け、図を SVG 形式で書き出せます。",
+      },
+      ko: {
+        name: "ER 다이어그램 편집기",
+        description:
+          "브라우저에서 데이터베이스의 개체 관계 다이어그램(ERD)을 설계하세요. 테이블과 열을 추가하고, 기본 키를 지정하고, 외래 키 관계를 연결한 뒤 SVG로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Rajah ER",
+        description:
+          "Reka bentuk rajah hubungan entiti (ERD) untuk pangkalan data dalam pelayar. Tambah jadual dan lajur, tandakan kunci primer, hubungkan kunci asing dan eksport rajah sebagai SVG.",
+      },
+      nl: {
+        name: "ER-diagrameditor",
+        description:
+          "Ontwerp een entiteit-relatiediagram (ERD) voor je database in de browser. Voeg tabellen en kolommen toe, stel primaire sleutels in, leg relaties met vreemde sleutels en exporteer je diagram als SVG.",
+      },
+      no: {
+        name: "ER-diagramredigering",
+        description:
+          "Lag et entitetsrelasjonsdiagram (ER-diagram) for databasen din i nettleseren. Legg til tabeller og kolonner, merk primærnøkler, opprett relasjoner med fremmednøkler og eksporter diagrammet som SVG.",
+      },
+      pl: {
+        name: "Edytor diagramów ER",
+        description:
+          "Zaprojektuj diagram encji i związków (ERD) dla bazy danych w przeglądarce. Dodawaj tabele i kolumny, oznaczaj klucze główne, twórz powiązania przez klucze obce i eksportuj diagram do SVG.",
+      },
+      pt: {
+        name: "Editor de diagramas entidade-relacionamento",
+        description:
+          "Crie diagramas entidade-relacionamento (DER) para bancos de dados no navegador. Adicione tabelas e colunas, marque chaves primárias, conecte chaves estrangeiras e exporte o diagrama em SVG.",
+      },
+      ru: {
+        name: "Редактор ER-диаграмм",
+        description:
+          "Создавайте ER-диаграммы баз данных в браузере. Добавляйте таблицы и столбцы, отмечайте первичные ключи, задавайте связи по внешним ключам и экспортируйте диаграмму в SVG.",
+      },
+      sv: {
+        name: "ER-diagramredigerare",
+        description:
+          "Skapa ett ER-diagram för din databas i webbläsaren. Lägg till tabeller och kolumner, markera primärnycklar, skapa relationer med främmande nycklar och exportera diagrammet som SVG.",
+      },
+      th: {
+        name: "โปรแกรมแก้ไขแผนภาพ ER",
+        description:
+          "ออกแบบแผนภาพความสัมพันธ์ระหว่างเอนทิตี (ERD) ของฐานข้อมูลในเบราว์เซอร์ เพิ่มตารางและคอลัมน์ ระบุคีย์หลัก เชื่อมโยงคีย์นอก และส่งออกแผนภาพเป็น SVG",
+      },
+      tr: {
+        name: "ER Diyagramı Düzenleyici",
+        description:
+          "Tarayıcınızda veritabanı için bir varlık-ilişki diyagramı (ERD) tasarlayın. Tablo ve sütun ekleyin, birincil anahtarları belirleyin, yabancı anahtarlarla ilişki kurun ve diyagramı SVG olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa sơ đồ ER",
+        description:
+          "Thiết kế sơ đồ thực thể–mối quan hệ (ERD) cho cơ sở dữ liệu ngay trong trình duyệt. Thêm bảng và cột, đánh dấu khóa chính, nối các khóa ngoại và xuất sơ đồ dưới dạng SVG.",
+      },
+      "zh-CN": {
+        name: "实体关系图编辑器",
+        description:
+          "在浏览器中设计数据库实体关系图（ER 图）。添加表和列、标记主键、连接外键，并将关系图导出为 SVG。",
+      },
+      "zh-TW": {
+        name: "實體關係圖編輯器",
+        description:
+          "在瀏覽器中繪製資料庫實體關係圖（ERD）。新增資料表和欄位、標記主鍵、建立外鍵關係，並將圖表匯出為 SVG。",
+      },
+    },
+    relatedTools: [
+      "mermaid-previewer",
+      "graphql-schema-explorer",
+      "sqlite-viewer",
+    ],
+  },
   "eu-vat-number-validator": {
     slug: "eu-vat-number-validator",
     category: "text",
@@ -132230,6 +133178,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["legacy-radio-system-keys"],
     relatedTools: ["hex-editor"],
   },
+  "lighting-diagram-editor": {
+    slug: "lighting-diagram-editor",
+    category: "image",
+    secondaryCategories: ["diagram"],
+    icon: "camera",
+    tags: [
+      "photography",
+      "lighting",
+      "lighting diagram",
+      "studio",
+      "three-point lighting",
+      "portrait",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر مخططات إضاءة التصوير",
+        description:
+          "أنشئ عبر الإنترنت مخطط إضاءة لجلسة تصوير فوتوغرافي. حدّد مواقع الكاميرات والعناصر المصوَّرة ومصادر الضوء، وجرّب الإضاءة ثلاثية النقاط، ثم نزّل المخطط بصيغة PNG.",
+      },
+      de: {
+        name: "Lichtplan-Editor",
+        description:
+          "Erstelle online einen Lichtplan fürs Fotoshooting. Platziere Kamera, Motiv und Leuchten, teste die Dreipunktbeleuchtung und lade den Plan als PNG herunter.",
+      },
+      en: {
+        name: "Lighting Diagram Editor",
+        description:
+          "Create a photography lighting diagram online. Place cameras, subjects, and lights, try a three-point lighting setup, and download your plan as a PNG.",
+      },
+      es: {
+        name: "Editor de esquemas de iluminación",
+        description:
+          "Crea un esquema de iluminación fotográfica en línea. Coloca cámaras, sujetos y luces, prueba la iluminación de tres puntos y descarga el plano en PNG.",
+      },
+      fr: {
+        name: "Éditeur de schémas d’éclairage",
+        description:
+          "Créez un schéma d’éclairage photo en ligne. Placez appareils photo, sujets et lumières, essayez l’éclairage à trois points et exportez le schéma en PNG.",
+      },
+      he: {
+        name: "עורך תרשימי תאורה",
+        description:
+          "צרו באינטרנט תרשים תאורה לצילום. מקמו מצלמות, נושאי צילום וגופי תאורה, נסו תאורה בשלוש נקודות והורידו את התרשים בפורמט PNG.",
+      },
+      hi: {
+        name: "लाइटिंग डायग्राम एडिटर",
+        description:
+          "फ़ोटोग्राफ़ी के लिए ऑनलाइन लाइटिंग डायग्राम बनाएँ। कैमरे, सब्जेक्ट और लाइटों की जगह तय करें, थ्री-पॉइंट लाइटिंग आज़माएँ और अपना प्लान PNG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Editor Denah Pencahayaan",
+        description:
+          "Buat denah pencahayaan untuk fotografi secara online. Atur posisi kamera, subjek, dan lampu, coba pencahayaan tiga titik, lalu unduh denah dalam format PNG.",
+      },
+      it: {
+        name: "Editor di schemi di illuminazione",
+        description:
+          "Crea uno schema di illuminazione fotografica online. Posiziona fotocamere, soggetti e luci, prova uno schema a tre punti e scaricalo in PNG.",
+      },
+      ja: {
+        name: "ライティング図エディター",
+        description:
+          "撮影用のライティング図をブラウザーで作成。カメラ、被写体、照明を配置し、3点ライティングを試せます。作成した配置図はPNGで保存できます。",
+      },
+      ko: {
+        name: "촬영 조명 배치도 편집기",
+        description:
+          "온라인에서 사진 촬영용 조명 배치도를 만드세요. 카메라, 피사체, 조명을 배치하고 3점 조명을 적용한 뒤 배치도를 PNG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Rajah Pencahayaan",
+        description:
+          "Cipta rajah pencahayaan fotografi dalam talian. Susun kamera, subjek dan lampu, cuba pencahayaan tiga titik dan muat turun pelan dalam format PNG.",
+      },
+      nl: {
+        name: "Lichtschema-editor",
+        description:
+          "Maak online een lichtschema voor fotografie. Plaats camera’s, onderwerpen en lampen, probeer driepuntsbelichting en download je lichtschema als PNG.",
+      },
+      no: {
+        name: "Rediger lysskjema",
+        description:
+          "Lag et lysskjema for fotografering på nett. Plasser kameraer, motiver og lamper, prøv trepunktsbelysning og last ned skjemaet som PNG.",
+      },
+      pl: {
+        name: "Edytor schematów oświetlenia",
+        description:
+          "Twórz schematy oświetlenia fotograficznego online. Rozmieść aparaty, obiekty i lampy, wypróbuj oświetlenie trzypunktowe i pobierz schemat w formacie PNG.",
+      },
+      pt: {
+        name: "Editor de esquemas de iluminação",
+        description:
+          "Crie um esquema de iluminação fotográfica online. Posicione câmeras, luzes e o assunto da foto, teste a iluminação de três pontos e baixe o esquema em PNG.",
+      },
+      ru: {
+        name: "Редактор схем света",
+        description:
+          "Создайте схему освещения для фотосъёмки онлайн. Расставьте камеры, объекты и источники света, попробуйте трёхточечное освещение и скачайте схему в PNG.",
+      },
+      sv: {
+        name: "Redigerare för ljussättningsdiagram",
+        description:
+          "Skapa ett ljussättningsdiagram för fotografering online. Placera ut kameror, motiv och lampor, prova trepunktsbelysning och ladda ner diagrammet som PNG.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขผังจัดไฟถ่ายภาพ",
+        description:
+          "สร้างผังจัดไฟถ่ายภาพออนไลน์ วางกล้อง ตัวแบบ และไฟ ลองจัดแสงสามจุด แล้วดาวน์โหลดผังเป็นไฟล์ PNG",
+      },
+      tr: {
+        name: "Aydınlatma Şeması Düzenleyicisi",
+        description:
+          "Fotoğraf çekimleri için çevrimiçi aydınlatma şeması hazırlayın. Fotoğraf makinelerini, konuları ve ışıkları yerleştirin, üç noktalı aydınlatmayı deneyin ve planınızı PNG olarak indirin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa sơ đồ bố trí đèn chụp ảnh",
+        description:
+          "Tạo sơ đồ bố trí đèn chụp ảnh trực tuyến. Đặt máy ảnh, chủ thể và các đèn, thử cách bố trí đèn ba điểm rồi tải sơ đồ xuống dưới dạng PNG.",
+      },
+      "zh-CN": {
+        name: "摄影布光图编辑器",
+        description:
+          "在线绘制摄影布光图，自由摆放相机、拍摄主体和灯具，试用三点布光预设，并将布光方案下载为 PNG 图片。",
+      },
+      "zh-TW": {
+        name: "攝影佈光圖編輯器",
+        description:
+          "線上繪製攝影佈光圖。安排相機、拍攝主體與燈具的位置，試用三點佈光配置，再將你的佈光圖下載為 PNG。",
+      },
+    },
+    relatedGroups: ["photography-planning"],
+  },
   "linear-regression-calculator": {
     slug: "linear-regression-calculator",
     category: "misc",
@@ -140190,6 +141270,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["input-device-tests"],
     relatedTools: ["keyboard-tester", "gamepad-tester", "multitouch-test"],
+  },
+  "mov-to-mp4-converter": {
+    slug: "mov-to-mp4-converter",
+    category: "video",
+    icon: "arrow-left-right",
+    tags: [
+      "mov",
+      "mp4",
+      "quicktime",
+      "iphone",
+      "video",
+      "convert",
+      "h264",
+      "hevc",
+      "remux",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل MOV إلى MP4",
+        description:
+          "حوّل فيديوهات MOV من QuickTime وiPhone إلى MP4 في متصفحك. احتفظ بجودة مسارات الفيديو والصوت المتوافقة، ثم عاين ملف MP4 ونزّله.",
+      },
+      de: {
+        name: "MOV in MP4 umwandeln",
+        description:
+          "Wandle QuickTime- und iPhone-Videos im MOV-Format direkt im Browser in MP4 um. Kompatible Spuren behalten ihre Originalqualität. Spiele die Vorschau ab und lade die MP4-Datei herunter.",
+      },
+      en: {
+        name: "MOV to MP4 Converter",
+        description:
+          "Convert QuickTime and iPhone MOV videos to MP4 in your browser. Keep compatible video and audio tracks at their original quality, then preview and download the MP4.",
+      },
+      es: {
+        name: "Convertir MOV a MP4",
+        description:
+          "Convierte videos MOV de QuickTime o iPhone a MP4 en tu navegador. Conserva la calidad original de las pistas compatibles, previsualiza el resultado y descarga el MP4.",
+      },
+      fr: {
+        name: "Convertir MOV en MP4",
+        description:
+          "Convertissez vos vidéos MOV QuickTime ou iPhone en MP4 dans votre navigateur. Conservez la qualité d’origine des pistes compatibles, regardez l’aperçu et téléchargez le MP4.",
+      },
+      he: {
+        name: "ממיר MOV ל-MP4",
+        description:
+          "המירו סרטוני MOV מ-QuickTime או מ-iPhone ל-MP4 בדפדפן. שמרו על האיכות המקורית של רצועות וידאו ושמע תואמות, צפו בתוצאה והורידו את הקובץ.",
+      },
+      hi: {
+        name: "MOV से MP4 कन्वर्टर",
+        description:
+          "QuickTime और iPhone के MOV वीडियो को ब्राउज़र में MP4 में बदलें। संगत वीडियो और ऑडियो ट्रैक की मूल क्वालिटी बनाए रखें, फिर MP4 का पूर्वावलोकन करें और उसे डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter MOV ke MP4",
+        description:
+          "Konversi video MOV dari QuickTime dan iPhone ke MP4 di browser. Pertahankan kualitas asli trek video dan audio yang kompatibel, lalu lihat pratinjau dan unduh MP4.",
+      },
+      it: {
+        name: "Converti MOV in MP4",
+        description:
+          "Converti video MOV di QuickTime o iPhone in MP4 nel browser. Mantieni la qualità originale delle tracce compatibili, guarda l’anteprima e scarica il file MP4.",
+      },
+      ja: {
+        name: "MOVをMP4に変換",
+        description:
+          "QuickTimeやiPhoneのMOV動画をブラウザーでMP4に変換します。互換性のある映像・音声は元の品質を保ったまま移し替え、変換後のMP4をプレビューしてダウンロードできます。",
+      },
+      ko: {
+        name: "MOV를 MP4로 변환",
+        description:
+          "QuickTime 또는 iPhone의 MOV 동영상을 브라우저에서 MP4로 변환하세요. 호환되는 비디오와 오디오 트랙의 원본 화질과 음질을 유지하며 변환 후 MP4를 미리 보고 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar MOV ke MP4",
+        description:
+          "Tukar video MOV daripada QuickTime dan iPhone kepada MP4 dalam pelayar. Kekalkan kualiti asal trek video dan audio yang serasi, kemudian pratonton dan muat turun MP4.",
+      },
+      nl: {
+        name: "MOV naar MP4 converteren",
+        description:
+          "Zet QuickTime- en iPhone-video’s in MOV-formaat om naar MP4 in je browser. Behoud de kwaliteit van compatibele beeld- en geluidssporen, bekijk het resultaat en download de MP4.",
+      },
+      no: {
+        name: "Konverter MOV til MP4",
+        description:
+          "Konverter MOV-videoer fra QuickTime og iPhone til MP4 i nettleseren. Behold kvaliteten på kompatible video- og lydspor, forhåndsvis resultatet og last ned MP4-filen.",
+      },
+      pl: {
+        name: "Konwerter MOV na MP4",
+        description:
+          "Konwertuj pliki MOV z QuickTime i iPhone’a na MP4 w przeglądarce. Zachowaj oryginalną jakość zgodnych ścieżek obrazu i dźwięku, obejrzyj podgląd i pobierz MP4.",
+      },
+      pt: {
+        name: "Converter MOV para MP4",
+        description:
+          "Converta vídeos MOV do QuickTime ou do iPhone para MP4 no navegador. Mantenha a qualidade original das faixas compatíveis, confira a prévia e baixe o MP4.",
+      },
+      ru: {
+        name: "Конвертер MOV в MP4",
+        description:
+          "Конвертируйте видео QuickTime и iPhone из MOV в MP4 в браузере. Сохраните исходное качество совместимых дорожек, просмотрите результат и скачайте MP4.",
+      },
+      sv: {
+        name: "MOV till MP4-konverterare",
+        description:
+          "Konvertera MOV-videor från QuickTime och iPhone till MP4 i webbläsaren. Behåll kvaliteten på kompatibla video- och ljudspår, förhandsvisa resultatet och ladda ned MP4-filen.",
+      },
+      th: {
+        name: "แปลง MOV เป็น MP4",
+        description:
+          "แปลงวิดีโอ MOV จาก QuickTime และ iPhone เป็น MP4 ในเบราว์เซอร์ คงคุณภาพเดิมของแทร็กวิดีโอและเสียงที่เข้ากันได้ แล้วดูตัวอย่างและดาวน์โหลด MP4",
+      },
+      tr: {
+        name: "MOV'dan MP4'e Dönüştürme",
+        description:
+          "QuickTime ve iPhone MOV videolarını tarayıcınızda MP4'e dönüştürün. Uyumlu görüntü ve ses izlerinin orijinal kalitesini koruyun, MP4'ü önizleyin ve indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi MOV sang MP4",
+        description:
+          "Chuyển video MOV từ QuickTime hoặc iPhone sang MP4 ngay trong trình duyệt. Giữ chất lượng gốc của các luồng tương thích, xem trước rồi tải tệp MP4.",
+      },
+      "zh-CN": {
+        name: "MOV 转 MP4",
+        description:
+          "在浏览器中将 QuickTime MOV 视频转为 MP4，包括 iPhone 拍摄的 MOV。兼容的视频和音频轨道可保留原有画质和音质，转换后可直接预览和下载。",
+      },
+      "zh-TW": {
+        name: "MOV 轉 MP4",
+        description:
+          "在瀏覽器中將 QuickTime MOV 影片轉成 MP4，包含 iPhone 拍攝的 MOV。相容的視訊和音軌可保留原始畫質與音質，轉檔後可直接預覽並下載。",
+      },
+    },
+    relatedGroups: ["video-format-conversion"],
+    relatedTools: [
+      "video-compressor",
+      "media-info-viewer",
+      "browser-media-codec-test",
+    ],
   },
   "mp3-tag-editor": {
     slug: "mp3-tag-editor",
@@ -171249,6 +172468,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["geojson-data"],
     relatedTools: ["geojson-viewer", "geojson-validator"],
+  },
+  "word-template-filler": {
+    slug: "word-template-filler",
+    category: "document",
+    icon: "file-pen-line",
+    tags: [
+      "word",
+      "docx",
+      "template",
+      "csv",
+      "batch",
+      "mail merge",
+      "documents",
+    ],
+    locales: {
+      ar: {
+        name: "تعبئة قوالب Word",
+        description:
+          "املأ قالب Word ببيانات CSV وأنشئ ملف DOCX قابلًا للتحرير لكل صف. نزّل الملفات كلها في أرشيف ZIP مباشرةً من متصفحك.",
+      },
+      de: {
+        name: "Word-Vorlage mit CSV ausfüllen",
+        description:
+          "Fülle eine Word-Vorlage mit CSV-Daten. Erstelle pro Zeile eine bearbeitbare DOCX-Datei und lade alle Dateien direkt im Browser als ZIP herunter.",
+      },
+      en: {
+        name: "Word Template Filler",
+        description:
+          "Fill a Word template from CSV data. Create one editable DOCX per row and download the batch as a ZIP, right in your browser.",
+      },
+      es: {
+        name: "Rellenar plantillas de Word",
+        description:
+          "Rellena una plantilla de Word con datos de un CSV. Genera un DOCX editable por fila y descarga todos los documentos en un ZIP desde tu navegador.",
+      },
+      fr: {
+        name: "Remplir un modèle Word",
+        description:
+          "Remplissez un modèle Word avec les données d’un CSV. Créez un DOCX modifiable par ligne et téléchargez tous les documents dans un ZIP depuis votre navigateur.",
+      },
+      he: {
+        name: "מילוי תבניות Word",
+        description:
+          "מלאו תבנית Word מנתוני CSV. צרו קובץ DOCX שאפשר לערוך לכל שורה והורידו את כל הקבצים כ־ZIP ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "Word टेम्पलेट भरें",
+        description:
+          "CSV डेटा से Word टेम्पलेट भरें। हर पंक्ति के लिए एक संपादन योग्य DOCX बनाएँ और सभी फ़ाइलें ZIP में डाउनलोड करें। यह काम आपके ब्राउज़र में होता है।",
+      },
+      id: {
+        name: "Pengisi Templat Word",
+        description:
+          "Isi templat Word dengan data CSV. Buat satu DOCX yang dapat diedit untuk setiap baris data dan unduh semuanya sebagai ZIP, langsung di browser.",
+      },
+      it: {
+        name: "Compila modelli Word",
+        description:
+          "Compila un modello Word con i dati di un CSV. Crea un DOCX modificabile per ogni riga e scarica tutti i documenti in uno ZIP dal browser.",
+      },
+      ja: {
+        name: "Wordテンプレート差し込みツール",
+        description:
+          "CSVデータをWordテンプレートに差し込み、行ごとに編集可能なDOCXを作成してZIPでまとめてダウンロードできます。すべてブラウザー内で行えます。",
+      },
+      ko: {
+        name: "Word 서식 파일 채우기",
+        description:
+          "CSV 데이터로 Word 서식 파일을 채워 각 행마다 편집 가능한 DOCX를 만들고 ZIP으로 한꺼번에 다운로드하세요. 모든 작업은 브라우저에서 이루어집니다.",
+      },
+      ms: {
+        name: "Pengisi Templat Word",
+        description:
+          "Isi templat Word dengan data CSV. Hasilkan satu DOCX yang boleh disunting bagi setiap baris data dan muat turun semuanya dalam fail ZIP, terus dalam pelayar.",
+      },
+      nl: {
+        name: "Word-sjabloon invullen met CSV",
+        description:
+          "Vul een Word-sjabloon in met CSV-gegevens. Maak per rij een bewerkbaar DOCX-bestand en download alle bestanden als ZIP, rechtstreeks in je browser.",
+      },
+      no: {
+        name: "Fyll ut en Word-mal med CSV",
+        description:
+          "Fyll ut en Word-mal med CSV-data. Opprett én redigerbar DOCX-fil per rad og last ned alle som en ZIP-fil direkte i nettleseren.",
+      },
+      pl: {
+        name: "Wypełnianie szablonów Word z pliku CSV",
+        description:
+          "Wypełnij szablon Word danymi z pliku CSV. Utwórz edytowalny plik DOCX dla każdego wiersza i pobierz wszystkie pliki w archiwum ZIP prosto z przeglądarki.",
+      },
+      pt: {
+        name: "Preencher modelos do Word",
+        description:
+          "Preencha um modelo do Word com dados de um CSV. Crie um DOCX editável por linha e baixe todos os documentos em um ZIP pelo navegador.",
+      },
+      ru: {
+        name: "Заполнение шаблонов Word",
+        description:
+          "Заполните шаблон Word данными из CSV. Создайте редактируемый DOCX для каждой строки данных и скачайте все документы в ZIP прямо в браузере.",
+      },
+      sv: {
+        name: "Fyll i en Word-mall med CSV",
+        description:
+          "Fyll i en Word-mall med CSV-data. Skapa ett redigerbart DOCX-dokument per rad och ladda ner alla som en ZIP-fil direkt i webbläsaren.",
+      },
+      th: {
+        name: "กรอกข้อมูลลงในเทมเพลต Word",
+        description:
+          "ใช้ข้อมูล CSV กรอกเทมเพลต Word สร้างไฟล์ DOCX ที่แก้ไขได้หนึ่งไฟล์ต่อแถว แล้วดาวน์โหลดทั้งหมดเป็น ZIP ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Word Şablonu Doldur",
+        description:
+          "Word şablonunu CSV verileriyle doldurun. Her satır için düzenlenebilir bir DOCX oluşturun ve tüm dosyaları tarayıcınızdan tek bir ZIP olarak indirin.",
+      },
+      vi: {
+        name: "Điền mẫu Word",
+        description:
+          "Điền dữ liệu từ CSV vào mẫu Word. Tạo một tệp DOCX có thể chỉnh sửa cho mỗi dòng dữ liệu và tải cả loạt dưới dạng ZIP ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Word 模板填充工具",
+        description:
+          "用 CSV 数据填充 Word 模板，为每行生成一份可编辑的 DOCX，并打包下载为 ZIP。整个过程在浏览器中完成。",
+      },
+      "zh-TW": {
+        name: "Word 範本填寫工具",
+        description:
+          "用 CSV 資料填入 Word 範本，為每列產生一份可編輯的 DOCX，並將整批檔案打包下載為 ZIP。全程在瀏覽器中完成。",
+      },
+    },
+    relatedGroups: ["word-document"],
+    relatedTools: [
+      "microsoft-word-viewer",
+      "compare-word-documents",
+      "csv-to-xlsx-converter",
+    ],
   },
   "work-hours-calculator": {
     slug: "work-hours-calculator",

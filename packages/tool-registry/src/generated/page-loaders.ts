@@ -10,6 +10,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/3d-model-turntable-video/page"),
   "3d-printing-cost-calculator": () =>
     import("@tool/3d-printing-cost-calculator/page"),
+  "3d-section-viewer": () => import("@tool/3d-section-viewer/page"),
   "3mf-part-merge-split": () => import("@tool/3mf-part-merge-split/page"),
   "3mf-to-stl-converter": () => import("@tool/3mf-to-stl-converter/page"),
   "3mf-viewer": () => import("@tool/3mf-viewer/page"),
@@ -249,6 +250,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "epub-to-word-converter": () => import("@tool/epub-to-word-converter/page"),
   "epub-validator": () => import("@tool/epub-validator/page"),
   "equation-editor": () => import("@tool/equation-editor/page"),
+  "er-diagram-editor": () => import("@tool/er-diagram-editor/page"),
   "eu-vat-number-validator": () => import("@tool/eu-vat-number-validator/page"),
   "exif-viewer": () => import("@tool/exif-viewer/page"),
   "extract-pdf-tables": () => import("@tool/extract-pdf-tables/page"),
@@ -429,6 +431,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/latex-to-mathml-converter/page"),
   "legacy-motorola-system-key-generator": () =>
     import("@tool/legacy-motorola-system-key-generator/page"),
+  "lighting-diagram-editor": () => import("@tool/lighting-diagram-editor/page"),
   "linear-regression-calculator": () =>
     import("@tool/linear-regression-calculator/page"),
   "list-comparer": () => import("@tool/list-comparer/page"),
@@ -508,6 +511,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "monitor-gradient-test": () => import("@tool/monitor-gradient-test/page"),
   "morse-code-converter": () => import("@tool/morse-code-converter/page"),
   "mouse-tester": () => import("@tool/mouse-tester/page"),
+  "mov-to-mp4-converter": () => import("@tool/mov-to-mp4-converter/page"),
   "mp3-tag-editor": () => import("@tool/mp3-tag-editor/page"),
   "msg-emlx-to-eml-converter": () =>
     import("@tool/msg-emlx-to-eml-converter/page"),
@@ -809,6 +813,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "whirlpool-hash-text-or-file": () =>
     import("@tool/whirlpool-hash-text-or-file/page"),
   "wkt-geojson-converter": () => import("@tool/wkt-geojson-converter/page"),
+  "word-template-filler": () => import("@tool/word-template-filler/page"),
   "work-hours-calculator": () => import("@tool/work-hours-calculator/page"),
   "wps-to-pdf-converter": () => import("@tool/wps-to-pdf-converter/page"),
   "wps-viewer": () => import("@tool/wps-viewer/page"),

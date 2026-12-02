@@ -1,0 +1,39 @@
+{
+  "setup": "Esquema de iluminación",
+  "presets": {
+    "threePoint": "Iluminación de tres puntos",
+    "oneLight": "Retrato con una luz",
+    "blank": "Esquema en blanco"
+  },
+  "undo": "Deshacer",
+  "redo": "Rehacer",
+  "download": "Descargar PNG",
+  "downloadFailed": "No se pudo exportar el esquema. Vuelve a intentar la descarga.",
+  "diagram": "Vista cenital del esquema de iluminación",
+  "addEquipment": "Añadir equipo",
+  "equipment": {
+    "camera": "Cámara",
+    "subject": "Sujeto",
+    "light": "Luz",
+    "softbox": "Softbox",
+    "reflector": "Reflector",
+    "backdrop": "Fondo"
+  },
+  "roles": {
+    "key": "Luz principal",
+    "fill": "Luz de relleno",
+    "rim": "Luz de contorno"
+  },
+  "label": "Etiqueta",
+  "angle": "Rotación",
+  "delete": "Eliminar",
+  "dragHint": "Arrastra un elemento para moverlo. Con el teclado, ve al elemento con Tab y muévelo con las flechas.",
+  "article": {
+    "planTitle": "Planifica la iluminación de una sesión fotográfica",
+    "planBody": "Un esquema de iluminación muestra el set desde arriba. Coloca primero al sujeto y la cámara. A continuación, añade las luces, los modificadores y el fondo. Gira cada luz para indicar hacia dónde apunta. Añade etiquetas para que el equipo pueda identificar cada foco o consultar su potencia de un vistazo.",
+    "threePointTitle": "Cómo funciona la iluminación de tres puntos",
+    "threePointBody": "La luz principal define el volumen del sujeto. Una luz de relleno más suave o menos intensa aclara las sombras del lado opuesto. La luz de contorno se sitúa detrás del sujeto e ilumina su silueta para separarlo del fondo. Empieza con la plantilla de tres puntos o prueba la de retrato con una luz para ver cómo se coloca un solo softbox.",
+    "shareTitle": "Comparte el esquema con tu equipo",
+    "shareBody": "Descarga el esquema en PNG para incluirlo en la orden de rodaje, en las notas de producción o en un mensaje al equipo. El plano muestra la posición relativa y la orientación de los elementos. Durante el montaje, comprueba en el set la distancia, la altura y la potencia de cada luz. Tanto el editor como la exportación a PNG funcionan en tu navegador."
+  }
+}

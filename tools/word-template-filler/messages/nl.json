@@ -1,0 +1,19 @@
+{
+  "template": "Word-sjabloon",
+  "data": "CSV-gegevens",
+  "chooseTemplate": "Word-sjabloon kiezen",
+  "chooseData": "CSV-bestand kiezen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "Of sleep het bestand hierheen",
+  "generate": "Word-bestanden maken",
+  "working": "Documenten voorbereiden…",
+  "progress": "{done} van {total} documenten gemaakt.",
+  "ready": "De Word-bestanden zijn klaar.",
+  "download": "ZIP downloaden",
+  "invalidTemplate": "Het sjabloon kon niet worden gelezen. Kies een onversleuteld DOCX-bestand.",
+  "noPlaceholders": "Voeg een tijdelijke aanduiding zoals {{Name}} toe aan het Word-sjabloon.",
+  "unsupportedPlaceholders": "Gebruik tijdelijke aanduidingen voor tekst in alinea’s, tabellen, kopteksten of voetteksten.",
+  "invalidCsv": "Het CSV-bestand kon niet worden gelezen. Gebruik een CSV-bestand in UTF-8 met unieke kolomnamen en evenveel cellen op elke rij.",
+  "missingFields": "Voeg de ontbrekende CSV-kolommen toe ({fields}).",
+  "failed": "De Word-bestanden konden niet worden gemaakt. Controleer de invoer of probeer het met minder rijen."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Word-sjabloon invullen met CSV",
+  "description": "Vul een Word-sjabloon in met CSV-gegevens. Maak per rij een bewerkbaar DOCX-bestand en download alle bestanden als ZIP, rechtstreeks in je browser."
+}

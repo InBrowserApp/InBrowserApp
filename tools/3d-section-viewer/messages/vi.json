@@ -1,0 +1,19 @@
+{
+  "reader": "Trình xem mặt cắt mô hình 3D",
+  "open": "Mở mô hình 3D",
+  "replace": "Mở mô hình 3D khác",
+  "clear": "Đóng mô hình",
+  "releaseFile": "Thả để mở mô hình",
+  "drop": "Thả mô hình 3D vào đây",
+  "privacy": "Mô hình được giữ trên thiết bị của bạn.",
+  "example": "Thử ví dụ",
+  "loading": "Đang mở mô hình 3D…",
+  "invalid": "Không mở được mô hình này. Hãy chọn tệp STEP, STP, STL, OBJ, PLY hoặc GLB có hình học 3D.",
+  "renderError": "Không mở được khung xem 3D. Hãy thử trình duyệt có hỗ trợ WebGL 2.",
+  "viewport": "Khung xem mặt cắt 3D",
+  "section": "Xem mặt cắt",
+  "axis": "Trục cắt",
+  "position": "Vị trí mặt phẳng cắt",
+  "flip": "Đổi phía hiển thị",
+  "keyboardControls": "Dùng các phím mũi tên để xoay, giữ Shift và nhấn phím mũi tên để di chuyển góc nhìn, dùng + hoặc − để thu phóng."
+}

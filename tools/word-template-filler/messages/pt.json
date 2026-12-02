@@ -1,0 +1,19 @@
+{
+  "template": "Modelo do Word",
+  "data": "Dados do CSV",
+  "chooseTemplate": "Escolher modelo do Word",
+  "chooseData": "Escolher arquivo CSV",
+  "changeFile": "Trocar arquivo",
+  "dropHint": "Ou arraste o arquivo até aqui",
+  "generate": "Gerar arquivos do Word",
+  "working": "Preparando documentos…",
+  "progress": "{done} de {total} documentos criados.",
+  "ready": "Arquivos do Word prontos",
+  "download": "Baixar ZIP",
+  "invalidTemplate": "Não foi possível ler o modelo. Escolha um arquivo DOCX sem criptografia.",
+  "noPlaceholders": "Adicione ao modelo do Word um marcador de posição de texto, como {{Name}}.",
+  "unsupportedPlaceholders": "Insira os marcadores de posição de texto em parágrafos, tabelas, cabeçalhos ou rodapés.",
+  "invalidCsv": "Não foi possível ler o CSV. Use um CSV em UTF-8 com nomes de colunas únicos e o mesmo número de células em cada linha.",
+  "missingFields": "Adicione ao CSV as colunas que faltam ({fields}).",
+  "failed": "Não foi possível criar os arquivos do Word. Confira os arquivos de entrada ou tente com menos linhas."
+}
