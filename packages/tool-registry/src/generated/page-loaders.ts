@@ -546,6 +546,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "midi-to-wav-converter": () => import("@tool/midi-to-wav-converter/page"),
   "midi-transposer": () => import("@tool/midi-transposer/page"),
   "mime-type-lookup": () => import("@tool/mime-type-lookup/page"),
+  "mkv-to-mp4-converter": () => import("@tool/mkv-to-mp4-converter/page"),
   "mobi-reader": () => import("@tool/mobi-reader/page"),
   "mobi-to-epub-converter": () => import("@tool/mobi-to-epub-converter/page"),
   "mobi-to-pdf-converter": () => import("@tool/mobi-to-pdf-converter/page"),
