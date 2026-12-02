@@ -1,0 +1,28 @@
+{
+  "sensor": "Formato do sensor",
+  "formats": {
+    "fullFrame": "Full frame",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro Quatro Terços"
+  },
+  "focalLength": "Distância focal",
+  "framing": "Enquadramento simulado",
+  "reference": "Referência de 12 mm em full frame",
+  "sceneAlt": "Lago alpino com um abrigo para barcos na margem oposta",
+  "angles": "Ângulo de visão",
+  "horizontal": "Horizontal",
+  "vertical": "Vertical",
+  "diagonal": "Diagonal",
+  "equivalent": "Equivalente em 35 mm",
+  "article": {
+    "compareTitle": "Compare distâncias focais sem mudar a posição da câmera",
+    "compareBody": "Escolha o formato do sensor e mova o controle de distância focal ou selecione uma das distâncias predefinidas. O enquadramento simulado mostra o que cabe na foto. O contorno na imagem de referência de 12 mm delimita a parte da cena original que continua no quadro. Experimente 24 mm para incluir a margem e as montanhas, depois 85 mm para fechar o enquadramento no abrigo para barcos ao longe.",
+    "angleTitle": "Como a distância focal e o tamanho do sensor afetam o ângulo de visão",
+    "angleBody": "Uma distância focal menor captura um ângulo mais amplo. Com a mesma lente, um sensor menor captura um ângulo mais estreito porque registra uma parte menor da imagem. Os valores horizontal, vertical e diagonal indicam os ângulos cobertos pelo sensor em cada direção. Para uma lente retilínea, o ângulo em cada eixo é duas vezes a arcotangente da razão entre a dimensão correspondente do sensor e o dobro da distância focal.",
+    "equivalentTitle": "O que significa distância focal equivalente em 35 mm",
+    "equivalentBody": "A equivalência em 35 mm compara o enquadramento ao de um sensor full frame de 36 × 24 mm. Por exemplo, uma lente de 35 mm em uma câmera APS-C com fator de corte de 1,5× oferece aproximadamente o mesmo ângulo de visão diagonal que uma lente de 53 mm em full frame. A distância focal real da lente continua sendo 35 mm. Se as proporções da imagem forem diferentes, a cobertura horizontal e vertical pode variar mesmo que os ângulos diagonais coincidam.",
+    "perspectiveTitle": "Enquadramento e perspectiva",
+    "perspectiveBody": "Mudar a distância focal mantendo a câmera no mesmo lugar altera a parte da cena que cabe no quadro. Mover a câmera altera a perspectiva, inclusive o tamanho aparente dos objetos próximos em relação aos distantes. A simulação usa um recorte central da mesma cena para que você possa comparar os enquadramentos diretamente. Em distâncias focais longas, a prévia mostra uma parte menor da imagem e pode parecer menos nítida."
+  }
+}

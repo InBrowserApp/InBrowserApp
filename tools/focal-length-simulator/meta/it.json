@@ -1,0 +1,4 @@
+{
+  "name": "Simulatore di lunghezza focale e angolo di campo",
+  "description": "Confronta l’inquadratura con focali e sensori diversi. Visualizza il ritaglio e calcola l’angolo di campo e la lunghezza focale equivalente nel formato 35 mm."
+}

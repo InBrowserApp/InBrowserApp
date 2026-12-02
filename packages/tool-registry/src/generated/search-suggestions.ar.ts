@@ -1078,6 +1078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floor-plan-measurement",
   },
   {
+    category: "image",
+    name: "محاكي البعد البؤري وزاوية الرؤية",
+    slug: "focal-length-simulator",
+  },
+  {
     category: "web",
     name: "مولّد مجموعات الخطوط الفرعية",
     slug: "font-subset-generator",

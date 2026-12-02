@@ -1078,6 +1078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floor-plan-measurement",
   },
   {
+    category: "image",
+    name: "Simulator für Brennweite und Bildwinkel",
+    slug: "focal-length-simulator",
+  },
+  {
     category: "web",
     name: "Generator für Schrift-Teilmengen",
     slug: "font-subset-generator",

@@ -1,0 +1,28 @@
+{
+  "sensor": "Format du capteur",
+  "formats": {
+    "fullFrame": "Plein format",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro 4/3"
+  },
+  "focalLength": "Distance focale",
+  "framing": "Cadrage simulé",
+  "reference": "Référence à 12 mm en plein format",
+  "sceneAlt": "Lac alpin avec un abri à bateaux sur la rive opposée",
+  "angles": "Angle de champ",
+  "horizontal": "Horizontal",
+  "vertical": "Vertical",
+  "diagonal": "Diagonal",
+  "equivalent": "Équivalent 35 mm",
+  "article": {
+    "compareTitle": "Comparer des focales sans déplacer l’appareil",
+    "compareBody": "Choisissez le format du capteur, puis réglez le curseur de focale ou sélectionnez une focale prédéfinie. Le cadrage simulé montre ce qui entre dans l’image. Le rectangle sur l’image de référence à 12 mm délimite la portion de la scène qui reste dans le cadre. Essayez 24 mm pour inclure les rives et les montagnes, puis 85 mm pour resserrer le cadre sur l’abri à bateaux au loin.",
+    "angleTitle": "Comment la focale et la taille du capteur influencent l’angle de champ",
+    "angleBody": "Une focale plus courte couvre un angle plus large. Avec le même objectif, un capteur plus petit couvre un angle plus étroit, car il enregistre une portion plus réduite de l’image. Les valeurs horizontale, verticale et diagonale indiquent le champ couvert dans chaque direction. Pour un objectif rectilinéaire, l’angle selon chaque axe vaut deux fois l’arctangente du rapport entre la dimension correspondante du capteur et le double de la distance focale.",
+    "equivalentTitle": "Que signifie la focale équivalente en 35 mm ?",
+    "equivalentBody": "L’équivalence en 35 mm permet de comparer le cadrage à celui obtenu avec un capteur plein format de 36 × 24 mm. Par exemple, un 35 mm sur un appareil APS-C avec un facteur de recadrage de 1,5× donne à peu près le même angle de champ diagonal qu’un 53 mm en plein format. La distance focale réelle de l’objectif reste de 35 mm. Si les proportions de l’image diffèrent, les angles horizontal et vertical peuvent varier même lorsque l’angle diagonal est identique.",
+    "perspectiveTitle": "Cadrage et perspective",
+    "perspectiveBody": "À position fixe, changer de focale modifie la portion de la scène qui entre dans le cadre. Déplacer l’appareil modifie la perspective et, notamment, la taille apparente des objets proches par rapport aux objets éloignés. La simulation recadre une seule scène autour de son centre pour comparer directement les cadrages. Aux longues focales, l’aperçu utilise une partie plus petite de l’image et peut sembler moins net."
+  }
+}

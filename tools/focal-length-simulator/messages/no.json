@@ -1,0 +1,28 @@
+{
+  "sensor": "Sensorformat",
+  "formats": {
+    "fullFrame": "Fullformat",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro Four Thirds"
+  },
+  "focalLength": "Brennvidde",
+  "framing": "Simulert bildeutsnitt",
+  "reference": "Referansebilde med 12 mm på fullformat",
+  "sceneAlt": "Innsjø i Alpene med et naust på motsatt bredd",
+  "angles": "Bildevinkel",
+  "horizontal": "Horisontal",
+  "vertical": "Vertikal",
+  "diagonal": "Diagonal",
+  "equivalent": "35 mm-ekvivalent",
+  "article": {
+    "compareTitle": "Sammenlign brennvidder fra samme kameraposisjon",
+    "compareBody": "Velg sensorformat og still inn brennvidden med glidebryteren eller et av de forhåndsvalgte objektivene. Det simulerte utsnittet viser hva som får plass i bildet. Rammen på referansebildet med 12 mm viser hvilken del av den opprinnelige scenen som er med i utsnittet. Prøv 24 mm for å få med innsjøbredden og fjellene, og bytt deretter til 85 mm for et tettere utsnitt rundt naustet i det fjerne.",
+    "angleTitle": "Slik påvirker brennvidde og sensorstørrelse bildevinkelen",
+    "angleBody": "En kortere brennvidde gir en videre bildevinkel. Med samme objektiv gir en mindre sensor en smalere bildevinkel fordi den fanger opp en mindre del av bildet. De horisontale, vertikale og diagonale verdiene viser bildevinkelen i hver sin retning over sensoren. Beregningen tar utgangspunkt i et objektiv med rettlinjet projeksjon. I hver retning er bildevinkelen to ganger arkustangens av forholdet mellom sensormålet i den retningen og det dobbelte av brennvidden.",
+    "equivalentTitle": "Hva betyr 35 mm-ekvivalent brennvidde?",
+    "equivalentBody": "35 mm-ekvivalenten sammenligner bildeutsnittet med det fra en fullformatsensor på 36 × 24 mm. For eksempel gir 35 mm på et APS-C-kamera med beskjæringsfaktor 1,5 omtrent samme diagonale bildevinkel som 53 mm på fullformat. Den faktiske brennvidden er fortsatt 35 mm. Ulike sideforhold kan gi forskjellig horisontal og vertikal bildevinkel selv om diagonalvinkelen er den samme.",
+    "perspectiveTitle": "Bildeutsnitt og perspektiv",
+    "perspectiveBody": "Når kameraet står på samme sted, bestemmer brennvidden hvor mye av scenen som kommer med i bildet. Flytter du kameraet, endrer du perspektivet, blant annet hvor store nære objekter ser ut i forhold til objekter lenger unna. Utsnittene tas fra midten av det samme bildet, slik at du kan sammenligne dem direkte. Ved lange brennvidder brukes en mindre del av bildet, så forhåndsvisningen kan se mindre skarp ut."
+  }
+}

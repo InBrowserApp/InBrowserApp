@@ -1,0 +1,28 @@
+{
+  "sensor": "Định dạng cảm biến",
+  "formats": {
+    "fullFrame": "Full-frame",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro Four Thirds"
+  },
+  "focalLength": "Tiêu cự",
+  "framing": "Khung hình mô phỏng",
+  "reference": "Ảnh tham chiếu full-frame 12 mm",
+  "sceneAlt": "Hồ trên núi cao có nhà chứa thuyền ở bờ đối diện",
+  "angles": "Góc nhìn",
+  "horizontal": "Ngang",
+  "vertical": "Dọc",
+  "diagonal": "Chéo",
+  "equivalent": "Tương đương 35 mm",
+  "article": {
+    "compareTitle": "So sánh tiêu cự từ cùng một vị trí đặt máy",
+    "compareBody": "Chọn định dạng cảm biến rồi kéo thanh trượt tiêu cự hoặc chọn một mức có sẵn. Khung hình mô phỏng cho biết phần cảnh lọt vào ảnh. Đường viền trên ảnh tham chiếu 12 mm đánh dấu phần cảnh được giữ lại. Hãy thử 24 mm để lấy cả bờ hồ và núi, sau đó chọn 85 mm để lấy khung hình chặt hơn quanh nhà chứa thuyền ở xa.",
+    "angleTitle": "Tiêu cự và kích thước cảm biến ảnh hưởng thế nào đến góc nhìn?",
+    "angleBody": "Tiêu cự càng ngắn thì góc nhìn càng rộng. Với cùng một ống kính, cảm biến nhỏ hơn chỉ thu được một phần ảnh nhỏ hơn nên có góc nhìn hẹp hơn. Các giá trị ngang, dọc và chéo cho biết góc nhìn theo từng hướng trên cảm biến. Công cụ dùng mô hình ống kính giữ cho các đường thẳng trong cảnh vẫn thẳng trên ảnh. Với mỗi hướng, chia kích thước cảm biến theo hướng đó cho hai lần tiêu cự, lấy arctan của kết quả rồi nhân 2.",
+    "equivalentTitle": "Tiêu cự tương đương 35 mm có nghĩa là gì?",
+    "equivalentBody": "Tiêu cự tương đương 35 mm dùng cảm biến full-frame 36 × 24 mm làm mốc để so sánh khung hình. Ví dụ, ống kính 35 mm trên máy APS-C có hệ số crop 1,5× cho góc nhìn chéo gần bằng ống kính 53 mm trên máy full-frame. Tiêu cự thực vẫn là 35 mm. Nếu tỷ lệ khung hình khác nhau, phạm vi thu ảnh theo chiều ngang và chiều dọc vẫn có thể khác dù góc nhìn chéo giống nhau.",
+    "perspectiveTitle": "Khung hình và phối cảnh",
+    "perspectiveBody": "Khi máy ảnh đứng yên, thay đổi tiêu cự sẽ thay đổi phần cảnh lọt vào khung hình. Di chuyển máy ảnh sẽ thay đổi phối cảnh, chẳng hạn vật ở gần trông to đến mức nào so với vật ở xa. Bản mô phỏng lấy phần chính giữa của cùng một cảnh để bạn dễ so sánh khung hình. Ở tiêu cự dài, ảnh xem trước có thể kém sắc nét hơn vì chỉ lấy một vùng nhỏ hơn từ ảnh gốc."
+  }
+}

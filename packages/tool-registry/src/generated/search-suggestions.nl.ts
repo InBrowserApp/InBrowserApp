@@ -1078,6 +1078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floor-plan-measurement",
   },
   {
+    category: "image",
+    name: "Simulator voor brandpuntsafstand en beeldhoek",
+    slug: "focal-length-simulator",
+  },
+  {
     category: "web",
     name: "Generator voor lettertypesubsets",
     slug: "font-subset-generator",

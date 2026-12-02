@@ -1078,6 +1078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floor-plan-measurement",
   },
   {
+    category: "image",
+    name: "סימולטור אורך מוקד וזווית ראייה",
+    slug: "focal-length-simulator",
+  },
+  {
     category: "web",
     name: "מחולל תת־קבוצות גופנים",
     slug: "font-subset-generator",

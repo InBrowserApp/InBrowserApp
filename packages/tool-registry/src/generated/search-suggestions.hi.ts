@@ -1078,6 +1078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floor-plan-measurement",
   },
   {
+    category: "image",
+    name: "फ़ोकल लेंथ और फ़ील्ड ऑफ़ व्यू सिम्युलेटर",
+    slug: "focal-length-simulator",
+  },
+  {
     category: "web",
     name: "फ़ॉन्ट सबसेट जनरेटर",
     slug: "font-subset-generator",

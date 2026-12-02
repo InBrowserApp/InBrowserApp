@@ -1,0 +1,28 @@
+{
+  "sensor": "Sensorformaat",
+  "formats": {
+    "fullFrame": "Fullframe",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro Four Thirds"
+  },
+  "focalLength": "Brandpuntsafstand",
+  "framing": "Gesimuleerde uitsnede",
+  "reference": "Referentiebeeld op 12 mm, fullframe",
+  "sceneAlt": "Alpenmeer met een botenhuis aan de overkant",
+  "angles": "Beeldhoek",
+  "horizontal": "Horizontaal",
+  "vertical": "Verticaal",
+  "diagonal": "Diagonaal",
+  "equivalent": "35mm-equivalent",
+  "article": {
+    "compareTitle": "Vergelijk brandpuntsafstanden vanuit hetzelfde camerastandpunt",
+    "compareBody": "Kies je sensorformaat en stel de brandpuntsafstand in met de schuifregelaar of een lenspreset. De gesimuleerde uitsnede laat zien wat er in beeld komt. Het kader op het referentiebeeld van 12 mm toont welk deel van de oorspronkelijke scène in beeld blijft. Probeer 24 mm om de oever en de bergen in beeld te brengen en schakel daarna over op 85 mm om het botenhuis in de verte krapper te kadreren.",
+    "angleTitle": "Hoe brandpuntsafstand en sensorgrootte de beeldhoek bepalen",
+    "angleBody": "Bij een kortere brandpuntsafstand is de beeldhoek groter. Met dezelfde lens levert een kleinere sensor een kleinere beeldhoek op, omdat de sensor een kleiner deel van het beeld registreert. De horizontale, verticale en diagonale waarden geven de beeldhoek langs de bijbehorende as van de sensor. De berekening gaat uit van een rectilineaire lens. Per as is de beeldhoek tweemaal de arctangens van de verhouding tussen de sensormaat langs die as en tweemaal de brandpuntsafstand.",
+    "equivalentTitle": "Wat is de 35mm-equivalente brandpuntsafstand?",
+    "equivalentBody": "Het 35mm-equivalent vergelijkt de kadrering met die van een fullframesensor van 36 × 24 mm. Zo geeft 35 mm op een APS-C-camera met cropfactor 1,5 ongeveer dezelfde diagonale beeldhoek als 53 mm op fullframe. De werkelijke brandpuntsafstand blijft 35 mm. Bij verschillende beeldverhoudingen kunnen de horizontale en verticale beeldhoek verschillen, ook als de diagonale beeldhoek gelijk is.",
+    "perspectiveTitle": "Kadrering en perspectief",
+    "perspectiveBody": "Als de camera op dezelfde plek blijft staan, bepaalt de brandpuntsafstand hoeveel er in beeld past. Door de camera te verplaatsen verander je het perspectief, bijvoorbeeld hoe groot voorwerpen dichtbij lijken ten opzichte van voorwerpen verder weg. Elke uitsnede komt uit het midden van dezelfde foto, zodat je de kadrering direct kunt vergelijken. Bij lange brandpuntsafstanden gebruikt de voorvertoning een kleiner deel van de foto, waardoor die minder scherp kan ogen."
+  }
+}

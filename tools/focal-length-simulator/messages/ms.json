@@ -1,0 +1,28 @@
+{
+  "sensor": "Format sensor",
+  "formats": {
+    "fullFrame": "Bingkai penuh",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro Four Thirds"
+  },
+  "focalLength": "Panjang fokus",
+  "framing": "Simulasi pembingkaian",
+  "reference": "Rujukan bingkai penuh 12 mm",
+  "sceneAlt": "Tasik di pergunungan Alps dengan rumah bot di seberang",
+  "angles": "Sudut pandangan",
+  "horizontal": "Mendatar",
+  "vertical": "Menegak",
+  "diagonal": "Pepenjuru",
+  "equivalent": "Setara 35 mm",
+  "article": {
+    "compareTitle": "Bandingkan panjang fokus dari kedudukan kamera yang sama",
+    "compareBody": "Pilih format sensor, kemudian gerakkan peluncur panjang fokus atau pilih pratetap lensa. Simulasi pembingkaian menunjukkan apa yang muat dalam tangkapan. Garis pada imej rujukan 12 mm menandakan bahagian pemandangan asal yang kekal dalam bingkai. Cuba 24 mm untuk memasukkan tebing tasik dan pergunungan, kemudian pilih 85 mm supaya rumah bot di kejauhan kelihatan lebih besar dalam bingkai.",
+    "angleTitle": "Kesan panjang fokus dan saiz sensor pada sudut pandangan",
+    "angleBody": "Panjang fokus yang lebih pendek merakam sudut yang lebih luas. Dengan lensa yang sama, sensor yang lebih kecil merakam sudut yang lebih sempit kerana ia hanya menangkap bahagian imej yang lebih kecil. Bacaan mendatar, menegak dan pepenjuru menunjukkan sudut yang diliputi sensor dalam setiap arah. Simulator ini menggunakan geometri lensa rektilinear. Untuk mendapatkan sudut dalam setiap arah, bahagikan dimensi sensor pada arah itu dengan dua kali panjang fokus, kemudian gandakan nilai arctangen hasil bahagi itu.",
+    "equivalentTitle": "Maksud panjang fokus setara 35 mm",
+    "equivalentBody": "Nilai setara 35 mm membandingkan pembingkaian dengan sensor bingkai penuh berukuran 36 × 24 mm. Contohnya, lensa 35 mm pada kamera APS-C dengan faktor pangkasan 1.5× menghasilkan sudut pandangan pepenjuru yang hampir sama dengan lensa 53 mm pada kamera bingkai penuh. Panjang fokus sebenar lensa kekal 35 mm. Nisbah bidang yang berbeza boleh menghasilkan liputan mendatar dan menegak yang berbeza walaupun sudut pepenjuru sama.",
+    "perspectiveTitle": "Pembingkaian dan perspektif",
+    "perspectiveBody": "Mengubah panjang fokus tanpa mengalihkan kamera menentukan berapa banyak pemandangan yang masuk dalam bingkai. Mengalihkan kamera mengubah perspektif, termasuk saiz objek dekat berbanding objek jauh. Simulasi menggunakan bahagian tengah daripada satu imej untuk memudahkan perbandingan pembingkaian. Pada panjang fokus yang lebih panjang, pratonton menggunakan bahagian imej yang lebih kecil dan mungkin kelihatan kurang tajam."
+  }
+}

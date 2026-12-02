@@ -1078,6 +1078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floor-plan-measurement",
   },
   {
+    category: "image",
+    name: "Simulatore di lunghezza focale e angolo di campo",
+    slug: "focal-length-simulator",
+  },
+  {
     category: "web",
     name: "Generatore di sottoinsiemi di font",
     slug: "font-subset-generator",

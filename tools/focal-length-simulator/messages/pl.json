@@ -1,0 +1,28 @@
+{
+  "sensor": "Format matrycy",
+  "formats": {
+    "fullFrame": "Pełna klatka",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Mikro Cztery Trzecie"
+  },
+  "focalLength": "Ogniskowa",
+  "framing": "Symulowany kadr",
+  "reference": "Kadr odniesienia przy 12 mm na pełnej klatce",
+  "sceneAlt": "Jezioro w Alpach z hangarem na łodzie po drugiej stronie",
+  "angles": "Kąt widzenia",
+  "horizontal": "Poziomy",
+  "vertical": "Pionowy",
+  "diagonal": "Po przekątnej",
+  "equivalent": "Ekwiwalent dla 35 mm",
+  "article": {
+    "compareTitle": "Porównaj ogniskowe bez zmiany położenia aparatu",
+    "compareBody": "Wybierz format matrycy i ustaw ogniskową suwakiem lub wybierz jedno z gotowych ustawień obiektywu. Symulacja pokazuje, co zmieści się w kadrze. Ramka na zdjęciu odniesienia przy 12 mm wskazuje, która część sceny pozostaje w kadrze. Ustaw 24 mm, aby objąć brzeg i góry, a następnie przejdź na 85 mm, by ciaśniej wykadrować odległy hangar na łodzie.",
+    "angleTitle": "Jak ogniskowa i wielkość matrycy wpływają na kąt widzenia",
+    "angleBody": "Krótsza ogniskowa daje szerszy kąt widzenia. Z tym samym obiektywem mniejsza matryca daje węższy kąt, ponieważ rejestruje mniejszy fragment obrazu. Wyniki pokazują kąt widzenia w poziomie, w pionie i po przekątnej matrycy. Obliczenia zakładają, że obiektyw odwzorowuje linie proste bez ich zakrzywiania. Dla każdego kierunku kąt widzenia jest równy dwukrotności arcus tangensa stosunku odpowiedniego wymiaru matrycy do dwukrotności ogniskowej.",
+    "equivalentTitle": "Co oznacza ekwiwalent ogniskowej dla formatu 35 mm",
+    "equivalentBody": "Ekwiwalent ogniskowej pozwala porównać kadr z kadrem uzyskanym na matrycy pełnoklatkowej o wymiarach 36 × 24 mm. Na przykład ogniskowa 35 mm w aparacie APS-C o mnożniku ogniskowej 1,5 daje w przybliżeniu taki sam kąt widzenia po przekątnej jak 53 mm na pełnej klatce. Rzeczywista ogniskowa nadal wynosi 35 mm. Jeśli proporcje matryc są różne, kąty widzenia w poziomie i pionie mogą się różnić mimo identycznego kąta po przekątnej.",
+    "perspectiveTitle": "Kadrowanie i perspektywa",
+    "perspectiveBody": "Zmiana ogniskowej przy nieruchomym aparacie wpływa na to, ile sceny mieści się w kadrze. Przesunięcie aparatu zmienia perspektywę, w tym pozorną wielkość bliskich obiektów w stosunku do odległych. Ujęcia to centralne wycinki tego samego zdjęcia, więc możesz bezpośrednio porównać kadry. Przy długiej ogniskowej podgląd wykorzystuje mniejszy fragment zdjęcia i może wyglądać na mniej ostry."
+  }
+}

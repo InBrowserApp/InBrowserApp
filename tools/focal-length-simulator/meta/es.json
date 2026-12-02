@@ -1,0 +1,4 @@
+{
+  "name": "Simulador de distancia focal y ángulo de visión",
+  "description": "Compara el encuadre con distintas distancias focales y tamaños de sensor. Previsualiza el recorte y calcula el ángulo de visión y la distancia focal equivalente a 35 mm."
+}

@@ -1,0 +1,28 @@
+{
+  "sensor": "Sensor format",
+  "formats": {
+    "fullFrame": "Full frame",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro Four Thirds"
+  },
+  "focalLength": "Focal length",
+  "framing": "Simulated framing",
+  "reference": "12 mm full-frame reference",
+  "sceneAlt": "Alpine lake with a boathouse across the water",
+  "angles": "Field of view",
+  "horizontal": "Horizontal",
+  "vertical": "Vertical",
+  "diagonal": "Diagonal",
+  "equivalent": "35 mm equivalent",
+  "article": {
+    "compareTitle": "Compare focal lengths from the same camera position",
+    "compareBody": "Choose your sensor format and move the focal length slider or select a lens preset. The simulated framing shows what fits in the shot. The outline on the 12 mm reference shows the part of the original scene that stays in the frame. Try 24 mm to include the shoreline and mountains, then 85 mm to frame the distant boathouse more tightly.",
+    "angleTitle": "How focal length and sensor size affect field of view",
+    "angleBody": "A shorter focal length captures a wider angle. A smaller sensor captures a narrower angle with the same lens because it records a smaller part of the image. The horizontal, vertical, and diagonal readings describe the angles covered across the sensor. The tool uses the geometry of a rectilinear lens, where the angle along each axis is twice the arctangent of the sensor dimension divided by twice the focal length.",
+    "equivalentTitle": "What 35 mm equivalent focal length means",
+    "equivalentBody": "The 35 mm equivalent compares framing to a 36 × 24 mm full-frame sensor. For example, 35 mm on a 1.5× APS-C camera gives approximately the same diagonal field of view as 53 mm on full frame. The physical focal length stays 35 mm. Different aspect ratios can give different horizontal and vertical coverage even when the diagonal angles match.",
+    "perspectiveTitle": "Framing and perspective",
+    "perspectiveBody": "Changing focal length from a fixed camera position changes how much of the scene fits. Moving the camera changes perspective, including how large near objects appear relative to far objects. The sample is a center crop of one scene, so you can compare framing directly. At long focal lengths the preview uses a smaller area of the sample and may look softer."
+  }
+}

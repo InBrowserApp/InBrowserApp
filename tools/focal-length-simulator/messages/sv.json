@@ -1,0 +1,28 @@
+{
+  "sensor": "Sensorformat",
+  "formats": {
+    "fullFrame": "Fullformat",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro Four Thirds"
+  },
+  "focalLength": "Brännvidd",
+  "framing": "Simulerat bildutsnitt",
+  "reference": "Referensbild med 12 mm på fullformat",
+  "sceneAlt": "Alpsjö med ett båthus på andra sidan vattnet",
+  "angles": "Bildvinkel",
+  "horizontal": "Horisontell",
+  "vertical": "Vertikal",
+  "diagonal": "Diagonal",
+  "equivalent": "35 mm-ekvivalent",
+  "article": {
+    "compareTitle": "Jämför brännvidder från samma kameraposition",
+    "compareBody": "Välj sensorformat och ställ in brännvidden med reglaget eller något av de förvalda objektiven. Det simulerade bildutsnittet visar vad som ryms i bilden. Ramen på referensbilden med 12 mm visar vilken del av originalscenen som finns kvar i utsnittet. Prova 24 mm för att få med stranden och bergen och välj sedan 85 mm för ett tajtare utsnitt kring båthuset på andra sidan sjön.",
+    "angleTitle": "Så påverkar brännvidd och sensorstorlek bildvinkeln",
+    "angleBody": "En kortare brännvidd ger en vidare bildvinkel. En mindre sensor ger en snävare bildvinkel med samma objektiv eftersom sensorn fångar en mindre del av bilden. De horisontella, vertikala och diagonala värdena visar bildvinkeln i respektive riktning över sensorn. Beräkningen utgår från ett raktecknande objektiv. För varje riktning divideras sensorns mått i den riktningen med dubbla brännvidden. Bildvinkeln är två gånger arcustangens av den kvoten.",
+    "equivalentTitle": "Vad betyder 35 mm-ekvivalent brännvidd?",
+    "equivalentBody": "35 mm-ekvivalenten jämför bildutsnittet med det från en fullformatssensor på 36 × 24 mm. Till exempel ger 35 mm på en APS-C-kamera med beskärningsfaktor 1,5 ungefär samma diagonala bildvinkel som 53 mm på fullformat. Objektivets faktiska brännvidd är fortfarande 35 mm. Olika bildförhållanden kan ge olika horisontella och vertikala bildvinklar även om den diagonala bildvinkeln är densamma.",
+    "perspectiveTitle": "Bildutsnitt och perspektiv",
+    "perspectiveBody": "När kameran står kvar på samma plats avgör brännvidden hur mycket av scenen som ryms i bilden. Genom att flytta kameran ändrar du perspektivet, till exempel hur stora närliggande föremål ser ut jämfört med föremål längre bort. Utsnitten tas från mitten av samma foto, så att du kan jämföra dem direkt. Vid långa brännvidder används en mindre del av fotot och förhandsgranskningen kan se mindre skarp ut."
+  }
+}

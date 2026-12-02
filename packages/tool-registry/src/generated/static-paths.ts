@@ -19782,6 +19782,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "focal-length-simulator",
+    language: "ar",
+  },
+  {
+    slug: "focal-length-simulator",
+    language: "de",
+  },
+  {
+    slug: "focal-length-simulator",
+    language: "en",
+  },
+  {
+    slug: "focal-length-simulator",
+    language: "es",
+  },
+  {
+    slug: "focal-length-simulator",
+    language: "fr",
+  },
+  {
+    slug: "focal-length-simulator",
+    language: "he",
+  },
+  {
+    slug: "focal-length-simulator",
+    language: "hi",
+  },
+  {
+    slug: "focal-length-simulator",
+    language: "id",
+  },
+  {
+    slug: "focal-length-simulator",
+    language: "it",
+  },
+  {
+    slug: "focal-length-simulator",
+    language: "ja",
+  },
+  {
+    slug: "focal-length-simulator",
+    language: "ko",
+  },
+  {
+    slug: "focal-length-simulator",
+    language: "ms",
+  },
+  {
+    slug: "focal-length-simulator",
+    language: "nl",
+  },
+  {
+    slug: "focal-length-simulator",
+    language: "no",
+  },
+  {
+    slug: "focal-length-simulator",
+    language: "pl",
+  },
+  {
+    slug: "focal-length-simulator",
+    language: "pt",
+  },
+  {
+    slug: "focal-length-simulator",
+    language: "ru",
+  },
+  {
+    slug: "focal-length-simulator",
+    language: "sv",
+  },
+  {
+    slug: "focal-length-simulator",
+    language: "th",
+  },
+  {
+    slug: "focal-length-simulator",
+    language: "tr",
+  },
+  {
+    slug: "focal-length-simulator",
+    language: "vi",
+  },
+  {
+    slug: "focal-length-simulator",
+    language: "zh-CN",
+  },
+  {
+    slug: "focal-length-simulator",
+    language: "zh-TW",
+  },
+  {
     slug: "font-subset-generator",
     language: "ar",
   },
