@@ -131,47 +131,49 @@ export default function VideoAudioEditor({
                 onFile={(file) => update({ replacement: file })}
               />
             )}
-            <div className="flex flex-wrap items-center gap-2 border-t pt-4">
-              {output ? (
-                <Button asChild className="min-h-11 w-full sm:w-auto">
-                  <a href={output} download={outputName(video.name, mode)}>
-                    <Download data-icon="inline-start" aria-hidden="true" />
-                    {m.download}
-                  </a>
-                </Button>
-              ) : (
-                <Button
-                  type="button"
-                  className="min-h-11 w-full whitespace-normal sm:w-auto"
-                  onClick={() => void run()}
-                  disabled={!canExport || working || result?.status === "ready"}
-                >
-                  {working && (
-                    <LoaderCircle
-                      data-icon="inline-start"
-                      className="motion-safe:animate-spin"
-                      aria-hidden="true"
-                    />
-                  )}
-                  {working ? m.working : m.export}
-                </Button>
-              )}
-              {working && (
-                <>
-                  <span role="status" className="sr-only">
-                    {m.working}
-                  </span>
+            {canExport && (
+              <div className="flex flex-wrap items-center gap-2 border-t pt-4">
+                {output ? (
+                  <Button asChild className="min-h-11 w-full sm:w-auto">
+                    <a href={output} download={outputName(video.name, mode)}>
+                      <Download data-icon="inline-start" aria-hidden="true" />
+                      {m.download}
+                    </a>
+                  </Button>
+                ) : (
                   <Button
                     type="button"
-                    variant="outline"
-                    className="min-h-11 w-full sm:w-auto"
-                    onClick={() => update({})}
+                    className="min-h-11 w-full whitespace-normal sm:w-auto"
+                    onClick={() => void run()}
+                    disabled={working || result?.status === "ready"}
                   >
-                    {m.cancel}
+                    {working && (
+                      <LoaderCircle
+                        data-icon="inline-start"
+                        className="motion-safe:animate-spin"
+                        aria-hidden="true"
+                      />
+                    )}
+                    {working ? m.working : m.export}
                   </Button>
-                </>
-              )}
-            </div>
+                )}
+                {working && (
+                  <>
+                    <span role="status" className="sr-only">
+                      {m.working}
+                    </span>
+                    <Button
+                      type="button"
+                      variant="outline"
+                      className="min-h-11 w-full sm:w-auto"
+                      onClick={() => update({})}
+                    >
+                      {m.cancel}
+                    </Button>
+                  </>
+                )}
+              </div>
+            )}
             {error && (
               <Alert variant="destructive" className="text-start">
                 <AlertDescription>{error}</AlertDescription>

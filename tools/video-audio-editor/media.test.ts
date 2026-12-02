@@ -3,7 +3,12 @@ import { openLocalMedia } from "@workspace/local-media"
 import { editAudio } from "./media"
 
 const worker = vi.hoisted(() => ({
-  ffmpeg: { ffprobe: vi.fn(), exec: vi.fn(), readFile: vi.fn() },
+  ffmpeg: {
+    ffprobe: vi.fn(),
+    exec: vi.fn(),
+    readFile: vi.fn(),
+    deleteFile: vi.fn(),
+  },
   close: vi.fn(),
 }))
 vi.mock("@workspace/local-media", () => ({
@@ -27,8 +32,11 @@ const h264 = {
   duration: "3.000000",
 }
 
-function probe(tracks: object[], start_time?: string) {
-  return JSON.stringify({ streams: tracks, format: { start_time } })
+function probe(tracks: object[], start_time?: string, format_name?: string) {
+  return JSON.stringify({
+    streams: tracks,
+    format: { start_time, format_name },
+  })
 }
 
 beforeEach(() => {
@@ -42,7 +50,9 @@ beforeEach(() => {
         ? probe([h264], "1.500000")
         : name === "a.json"
           ? probe([{ index: 0, codec_name: "pcm_s16le" }])
-          : Uint8Array.of(1, 2, 3)
+          : name === "video-packets.csv"
+            ? "0.000000,N/A\n0.042000,N/A\n"
+            : Uint8Array.of(1, 2, 3)
     )
 })
 
@@ -116,6 +126,40 @@ it("uses the actual video end when container track duration is unavailable", asy
     ])
   )
 })
+
+it.each([
+  ["-0.007000", "4.007000"],
+  [undefined, "3.000000"],
+] as const)(
+  "uses presentation packet order to time replacement in Matroska %#",
+  async (origin, end) => {
+    worker.ffmpeg.readFile
+      .mockResolvedValueOnce(
+        probe(
+          [{ ...h264, start_time: "1.000000", duration: "6.008000" }],
+          origin,
+          "matroska,webm"
+        )
+      )
+      .mockResolvedValueOnce(probe([{ index: 0, codec_name: "pcm_s16le" }]))
+      .mockResolvedValueOnce(
+        "1.000000,1.000000\n3.000000,1.000000\nN/A,N/A\n2.000000,1.000000\n"
+      )
+    await editAudio(video, audio, signal)
+    expect(worker.ffmpeg.ffprobe).toHaveBeenLastCalledWith(
+      expect.arrayContaining([
+        "-select_streams",
+        "1",
+        "packet=pts_time,duration_time",
+        "video-packets.csv",
+      ])
+    )
+    expect(worker.ffmpeg.exec).toHaveBeenCalledWith(
+      expect.arrayContaining([`asetpts=PTS-STARTPTS,apad,atrim=end=${end}`])
+    )
+    expect(worker.ffmpeg.deleteFile).toHaveBeenCalledWith("video-packets.csv")
+  }
+)
 
 it("identifies missing or unreadable input tracks before encoding", async () => {
   worker.ffmpeg.readFile.mockResolvedValueOnce(probe([]))

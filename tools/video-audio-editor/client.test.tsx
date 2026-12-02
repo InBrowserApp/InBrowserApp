@@ -56,7 +56,7 @@ it("uses the chosen soundtrack, and invalidates the download on a mode change", 
   const pick = setup()
   pick(source)
   click(messages.replace)
-  expect(button(messages.export).hasAttribute("disabled")).toBe(true)
+  expect(screen.queryByRole("button", { name: messages.export })).toBeNull()
   expect(button(messages.chooseAudio)).toBeTruthy()
   expect(screen.getByText(messages.replaceHint)).toBeTruthy()
   pick(sound, 1)

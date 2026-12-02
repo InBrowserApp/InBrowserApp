@@ -10,7 +10,8 @@ type Track = {
   disposition?: { default?: number }
 }
 
-type Probe = { streams: Track[]; format?: { start_time?: string } }
+type Format = { format_name?: string; start_time?: string }
+type Probe = { streams: Track[]; format?: Format }
 
 export type AudioEditResult =
   | { status: "ready"; blob: Blob }
@@ -24,7 +25,7 @@ async function inspect(ffmpeg: Engine, input: string, kind: "V" | "a") {
     "-select_streams",
     kind,
     "-show_entries",
-    "format=start_time:stream=index,codec_name,pix_fmt,start_time,duration:stream_disposition=default",
+    "format=format_name,start_time:stream=index,codec_name,pix_fmt,start_time,duration:stream_disposition=default",
     "-of",
     "json",
     input,
@@ -36,6 +37,57 @@ async function inspect(ffmpeg: Engine, input: string, kind: "V" | "a") {
   ) as Probe
   const track = streams.find((item) => item.disposition?.default) ?? streams[0]
   return track?.codec_name ? { track, format } : undefined
+}
+
+async function videoEnd(
+  ffmpeg: Engine,
+  input: string,
+  { track, format }: { track: Track; format?: Format }
+) {
+  const origin = Number(format?.start_time)
+  const duration = Number(track.duration)
+  const container = format?.format_name?.split(",") ?? []
+  // Matroska can report the entire container's duration for a selected track.
+  if (
+    Number.isFinite(duration) &&
+    duration > 0 &&
+    !container.includes("matroska") &&
+    !container.includes("webm")
+  ) {
+    const offset = Number(track.start_time) - origin
+    return Math.max(0, Number.isFinite(offset) ? offset : 0) + duration
+  }
+
+  const report = "video-packets.csv"
+  await ffmpeg.ffprobe([
+    "-v",
+    "error",
+    "-select_streams",
+    String(track.index),
+    "-show_entries",
+    "packet=pts_time,duration_time",
+    "-of",
+    "csv=p=0",
+    input,
+    "-o",
+    report,
+  ])
+  const packets = (await ffmpeg.readFile(report, "utf8")) as string
+  await ffmpeg.deleteFile(report)
+  let first = Infinity
+  let last = -Infinity
+  let end = -Infinity
+  for (const packet of packets.split("\n")) {
+    const [timestamp, length] = packet.split(",")
+    const pts = Number.parseFloat(timestamp ?? "")
+    const span = Number.parseFloat(length ?? "")
+    if (!Number.isFinite(pts)) continue
+    first = Math.min(first, pts)
+    last = Math.max(last, pts)
+    if (Number.isFinite(span) && span > 0) end = Math.max(end, pts + span)
+  }
+  const start = Number.isFinite(origin) ? origin : first
+  return end > last && end > start ? end - start : undefined
 }
 
 export async function editAudio(
@@ -83,19 +135,10 @@ export async function editAudio(
       signal.throwIfAborted()
       if (!sound) return { status: "invalidAudio" }
 
-      // Measure the visible track's end relative to the source timeline.
-      const start = Number(track.start_time)
-      const origin = Number(source.format?.start_time)
-      const offset = Number.isFinite(start - origin)
-        ? Math.max(0, start - origin)
-        : 0
-      const duration = Number(track.duration)
-      const end =
-        Number.isFinite(duration) && duration > 0
-          ? (offset + duration).toFixed(6)
-          : undefined
+      const end = await videoEnd(ffmpeg, input, source).catch(() => undefined)
+      signal.throwIfAborted()
       const filter = end
-        ? `asetpts=PTS-STARTPTS,apad,atrim=end=${end}`
+        ? `asetpts=PTS-STARTPTS,apad,atrim=end=${end.toFixed(6)}`
         : "asetpts=PTS-STARTPTS,apad"
       audioArgs.push(
         "-map",
