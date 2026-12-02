@@ -44946,6 +44946,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "logic-circuit-simulator",
+    category: "developer",
+    icon: "network",
+    tags: [
+      "digital logic",
+      "logic gates",
+      "combinational circuit",
+      "half adder",
+      "full adder",
+      "simulation",
+    ],
+    locales: {
+      ar: {
+        name: "محاكي الدوائر المنطقية",
+        description:
+          "ركّب الدوائر المنطقية الرقمية وحاكِها عبر الإنترنت. صِل البوابات المنطقية وبدّل قيم المداخل الثنائية لترى المخارج تتغيّر فورًا. ابدأ بمثال الجامع النصفي أو الجامع الكامل.",
+      },
+      de: {
+        name: "Simulator für Logikschaltungen",
+        description:
+          "Bauen und simulieren Sie digitale Logikschaltungen online. Verdrahten Sie Logikgatter und sehen Sie beim Umschalten der Eingänge sofort die Ausgänge. Testen Sie einen Halbaddierer oder Volladdierer.",
+      },
+      en: {
+        name: "Logic Circuit Simulator",
+        description:
+          "Build and simulate digital logic circuits online. Wire logic gates, toggle binary inputs, and see outputs update instantly. Start with a half adder or full adder.",
+      },
+      es: {
+        name: "Simulador de circuitos lógicos",
+        description:
+          "Construye y simula circuitos lógicos digitales en línea. Conecta puertas lógicas, cambia las entradas binarias y comprueba las salidas al instante. Prueba el semisumador o el sumador completo.",
+      },
+      fr: {
+        name: "Simulateur de circuits logiques",
+        description:
+          "Créez et simulez des circuits logiques numériques en ligne. Reliez les portes, changez les entrées binaires et observez les sorties en direct. Essayez un demi-additionneur ou un additionneur complet.",
+      },
+      he: {
+        name: "סימולטור מעגלים לוגיים",
+        description:
+          "בנו והדמו מעגלים לוגיים ספרתיים בדפדפן. חברו שערים לוגיים, שנו ערכי כניסה בינאריים וראו איך היציאות מתעדכנות מיד. התחילו עם מסכם למחצה או מסכם מלא.",
+      },
+      hi: {
+        name: "लॉजिक सर्किट सिमुलेटर",
+        description:
+          "ऑनलाइन डिजिटल लॉजिक सर्किट बनाएँ और चलाकर देखें। लॉजिक गेट जोड़ें, बाइनरी इनपुट बदलें और आउटपुट तुरंत देखें। शुरुआत के लिए हाफ ऐडर या फुल ऐडर का उदाहरण खोलें।",
+      },
+      id: {
+        name: "Simulator Rangkaian Logika",
+        description:
+          "Rakit dan simulasikan rangkaian logika digital secara online. Hubungkan gerbang logika, ubah masukan biner, dan lihat keluaran secara langsung. Mulai dengan contoh penjumlah setengah (half adder) atau penjumlah penuh (full adder).",
+      },
+      it: {
+        name: "Simulatore di circuiti logici",
+        description:
+          "Costruisci e simula circuiti logici digitali online. Collega le porte logiche, commuta gli ingressi binari e osserva subito le uscite. Prova il semisommatore o il sommatore completo.",
+      },
+      ja: {
+        name: "論理回路シミュレーター",
+        description:
+          "ブラウザー上でデジタル論理回路を組み立ててシミュレーション。論理ゲートを配線し、入力を 0 と 1 で切り替えると、出力がすぐに更新されます。半加算器や全加算器のサンプルも試せます。",
+      },
+      ko: {
+        name: "논리 회로 시뮬레이터",
+        description:
+          "브라우저에서 디지털 논리 회로를 구성하고 시뮬레이션하세요. 논리 게이트를 연결하고 입력을 0과 1로 바꾸면 출력이 즉시 갱신됩니다. 반가산기와 전가산기 예제를 바로 실행해 보세요.",
+      },
+      ms: {
+        name: "Simulator Litar Logik",
+        description:
+          "Bina dan simulasikan litar logik digital dalam talian. Sambungkan get logik, tukar masukan perduaan dan lihat perubahan keluaran serta-merta. Mulakan dengan contoh penambah separuh atau penambah penuh.",
+      },
+      nl: {
+        name: "Simulator voor logische schakelingen",
+        description:
+          "Bouw en simuleer digitale schakelingen online. Verbind logische poorten, schakel binaire ingangen om en zie meteen wat er op de uitgangen verandert. Begin met een halve of volledige opteller.",
+      },
+      no: {
+        name: "Simulator for logiske kretser",
+        description:
+          "Bygg og simuler digitale kretser på nett. Koble sammen logiske porter, veksle mellom binære inngangsverdier og se utgangene endre seg med én gang. Start med en halvadder eller fulladder.",
+      },
+      pl: {
+        name: "Symulator układów logicznych",
+        description:
+          "Buduj i symuluj cyfrowe układy logiczne online. Łącz bramki, przełączaj wejścia binarne i obserwuj natychmiastowe zmiany wyjść. Zacznij od półsumatora lub sumatora pełnego.",
+      },
+      pt: {
+        name: "Simulador de circuitos lógicos",
+        description:
+          "Monte e simule circuitos lógicos digitais online. Conecte portas lógicas, alterne as entradas binárias e acompanhe as saídas em tempo real. Experimente um meio somador ou um somador completo.",
+      },
+      ru: {
+        name: "Симулятор логических схем",
+        description:
+          "Собирайте и моделируйте цифровые логические схемы онлайн. Соединяйте логические элементы, переключайте двоичные входы и сразу наблюдайте изменения на выходах. Начните с полусумматора или полного сумматора.",
+      },
+      sv: {
+        name: "Simulator för logiska kretsar",
+        description:
+          "Bygg och simulera digitala kretsar online. Koppla logikgrindar, växla binära ingångar och se hur utgångarna ändras direkt. Börja med en halvadderare eller heladderare.",
+      },
+      th: {
+        name: "โปรแกรมจำลองวงจรลอจิก",
+        description:
+          "ประกอบและจำลองวงจรลอจิกดิจิทัลออนไลน์ ต่อสายระหว่างลอจิกเกต สลับอินพุตระหว่าง 0 กับ 1 แล้วดูเอาต์พุตที่เปลี่ยนทันที เริ่มลองได้จากวงจรบวกครึ่งหรือวงจรบวกเต็ม",
+      },
+      tr: {
+        name: "Mantık Devresi Simülatörü",
+        description:
+          "Dijital mantık devrelerini çevrimiçi kurun ve simüle edin. Mantık kapılarını bağlayın, ikili girişleri değiştirin ve çıkışları anında görün. Yarım toplayıcı veya tam toplayıcı örneğiyle başlayın.",
+      },
+      vi: {
+        name: "Trình mô phỏng mạch logic",
+        description:
+          "Lắp và mô phỏng mạch logic số ngay trong trình duyệt. Nối các cổng logic, chuyển đầu vào giữa 0 và 1 rồi xem đầu ra thay đổi tức thì. Có sẵn ví dụ bộ cộng bán phần và toàn phần.",
+      },
+      "zh-CN": {
+        name: "逻辑电路模拟器",
+        description:
+          "在线搭建和模拟数字逻辑电路。连接逻辑门，切换二进制输入，即时查看输出变化。可从半加器或全加器示例开始。",
+      },
+      "zh-TW": {
+        name: "邏輯電路模擬器",
+        description:
+          "在線上組裝與模擬數位邏輯電路。連接邏輯閘、切換二進位輸入，即時查看輸出變化。可從半加器或全加器範例開始。",
+      },
+    },
+  },
+  {
     slug: "lorem-ipsum-generator",
     category: "text",
     icon: "file-text",

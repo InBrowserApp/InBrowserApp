@@ -1,0 +1,38 @@
+{
+  "parts": {
+    "input": "입력 스위치",
+    "output": "출력 표시기",
+    "and": "AND 게이트",
+    "or": "OR 게이트",
+    "xor": "XOR 게이트",
+    "not": "NOT 게이트",
+    "nand": "NAND 게이트",
+    "nor": "NOR 게이트",
+    "xnor": "XNOR 게이트"
+  },
+  "examples": {
+    "half": "반가산기",
+    "full": "전가산기",
+    "blank": "빈 회로"
+  },
+  "component": "부품",
+  "add": "추가",
+  "example": "예제",
+  "undo": "실행 취소",
+  "board": "회로 작업 영역",
+  "empty": "입력 스위치, 논리 게이트, 출력 표시기를 추가해 회로를 만들어 보세요.",
+  "hint": "스위치를 바꿔 회로를 시험하세요. 배선하려면 출력 핀을 선택한 다음 입력 핀을 선택하세요.",
+  "from": "{node}의 출력 핀을 선택했습니다. 연결할 입력 핀을 선택하세요.",
+  "wire": "{source}에서 {target}(으)로 연결되는 배선",
+  "disconnect": "연결 해제",
+  "cancel": "취소",
+  "cycle": "이 배선은 피드백 루프를 만듭니다. 다른 입력 핀을 선택하세요.",
+  "inputPin": "{node}의 입력 핀 {pin}",
+  "outputPin": "{node}의 출력 핀",
+  "connectedPin": "{pin} ({source}에 연결됨)",
+  "toggle": "입력 {node} 전환",
+  "remove": "{node} 삭제",
+  "outputValue": "{node}의 출력값",
+  "unknown": "알 수 없음",
+  "scroll": "작업 영역을 스크롤하면 회로의 나머지 부분을 볼 수 있습니다."
+}

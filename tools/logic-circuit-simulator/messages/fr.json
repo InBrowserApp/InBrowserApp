@@ -1,0 +1,38 @@
+{
+  "parts": {
+    "input": "Interrupteur d’entrée",
+    "output": "Indicateur de sortie",
+    "and": "Porte ET",
+    "or": "Porte OU",
+    "xor": "Porte XOR",
+    "not": "Porte NON",
+    "nand": "Porte NAND",
+    "nor": "Porte NOR",
+    "xnor": "Porte XNOR"
+  },
+  "examples": {
+    "half": "Demi-additionneur",
+    "full": "Additionneur complet",
+    "blank": "Circuit vide"
+  },
+  "component": "Composant",
+  "add": "Ajouter",
+  "example": "Exemples",
+  "undo": "Annuler la modification",
+  "board": "Plan de travail du circuit",
+  "empty": "Ajoutez un interrupteur d’entrée, une porte et un indicateur de sortie pour construire votre premier circuit.",
+  "hint": "Actionnez un interrupteur pour tester le circuit. Pour tracer un fil, sélectionnez une broche de sortie, puis une broche d’entrée.",
+  "from": "Fil depuis {node}. Sélectionnez une broche d’entrée.",
+  "wire": "Fil de {source} à {target}.",
+  "disconnect": "Déconnecter",
+  "cancel": "Annuler",
+  "cycle": "Ce fil créerait une boucle de rétroaction. Sélectionnez une autre broche d’entrée.",
+  "inputPin": "Entrée {pin} de {node}",
+  "outputPin": "Broche de sortie de {node}",
+  "connectedPin": "{pin}, reliée à {source}",
+  "toggle": "Basculer l’entrée {node}",
+  "remove": "Supprimer {node}",
+  "outputValue": "Valeur de sortie de {node}",
+  "unknown": "Inconnue",
+  "scroll": "Faites défiler le plan de travail pour voir le reste du circuit."
+}

@@ -1758,6 +1758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "local-network-file-transfer",
   },
   {
+    category: "developer",
+    name: "Simulator Litar Logik",
+    slug: "logic-circuit-simulator",
+  },
+  {
     category: "text",
     name: "Penjana Lorem Ipsum",
     slug: "lorem-ipsum-generator",

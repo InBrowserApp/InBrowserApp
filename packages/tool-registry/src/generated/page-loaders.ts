@@ -435,6 +435,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "local-font-book": () => import("@tool/local-font-book/page"),
   "local-network-file-transfer": () =>
     import("@tool/local-network-file-transfer/page"),
+  "logic-circuit-simulator": () => import("@tool/logic-circuit-simulator/page"),
   "lorem-ipsum-generator": () => import("@tool/lorem-ipsum-generator/page"),
   "lossless-audio-converter": () =>
     import("@tool/lossless-audio-converter/page"),

@@ -1758,6 +1758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "local-network-file-transfer",
   },
   {
+    category: "developer",
+    name: "โปรแกรมจำลองวงจรลอจิก",
+    slug: "logic-circuit-simulator",
+  },
+  {
     category: "text",
     name: "ตัวสร้าง Lorem Ipsum",
     slug: "lorem-ipsum-generator",

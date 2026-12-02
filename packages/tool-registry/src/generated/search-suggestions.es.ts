@@ -1758,6 +1758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "local-network-file-transfer",
   },
   {
+    category: "developer",
+    name: "Simulador de circuitos lógicos",
+    slug: "logic-circuit-simulator",
+  },
+  {
     category: "text",
     name: "Generador de Lorem Ipsum",
     slug: "lorem-ipsum-generator",

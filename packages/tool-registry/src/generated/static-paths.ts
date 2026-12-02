@@ -32294,6 +32294,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "logic-circuit-simulator",
+    language: "ar",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "de",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "en",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "es",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "fr",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "he",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "hi",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "id",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "it",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "ja",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "ko",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "ms",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "nl",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "no",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "pl",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "pt",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "ru",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "sv",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "th",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "tr",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "vi",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "zh-CN",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "zh-TW",
+  },
+  {
     slug: "lorem-ipsum-generator",
     language: "ar",
   },

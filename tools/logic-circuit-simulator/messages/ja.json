@@ -1,0 +1,38 @@
+{
+  "parts": {
+    "input": "入力スイッチ",
+    "output": "出力インジケーター",
+    "and": "AND ゲート",
+    "or": "OR ゲート",
+    "xor": "XOR ゲート",
+    "not": "NOT ゲート",
+    "nand": "NAND ゲート",
+    "nor": "NOR ゲート",
+    "xnor": "XNOR ゲート"
+  },
+  "examples": {
+    "half": "半加算器",
+    "full": "全加算器",
+    "blank": "空の回路"
+  },
+  "component": "部品",
+  "add": "追加",
+  "example": "サンプル",
+  "undo": "元に戻す",
+  "board": "回路エリア",
+  "empty": "入力スイッチ、論理ゲート、出力インジケーターを追加して、最初の回路を組み立ててみましょう。",
+  "hint": "スイッチを切り替えて回路の動作を確認できます。配線するときは、出力端子、入力端子の順に選択してください。",
+  "from": "{node} の出力端子を選択しました。接続先の入力端子を選択してください。",
+  "wire": "{source} から {target} への配線",
+  "disconnect": "接続を解除",
+  "cancel": "キャンセル",
+  "cycle": "この配線はフィードバックループを作ります。別の入力端子を選択してください。",
+  "inputPin": "{node} の入力端子 {pin}",
+  "outputPin": "{node} の出力端子",
+  "connectedPin": "{pin}、{source} に接続済み",
+  "toggle": "入力 {node} を切り替える",
+  "remove": "{node} を削除",
+  "outputValue": "{node} の出力値",
+  "unknown": "不明",
+  "scroll": "回路エリアをスクロールすると、回路の続きが表示されます。"
+}

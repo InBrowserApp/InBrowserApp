@@ -1,0 +1,38 @@
+{
+  "parts": {
+    "input": "Input switch",
+    "output": "Output indicator",
+    "and": "AND gate",
+    "or": "OR gate",
+    "xor": "XOR gate",
+    "not": "NOT gate",
+    "nand": "NAND gate",
+    "nor": "NOR gate",
+    "xnor": "XNOR gate"
+  },
+  "examples": {
+    "half": "Half adder",
+    "full": "Full adder",
+    "blank": "Blank circuit"
+  },
+  "component": "Component",
+  "add": "Add",
+  "example": "Examples",
+  "undo": "Undo",
+  "board": "Circuit board",
+  "empty": "Add an input switch, a gate, and an output indicator to build your first circuit.",
+  "hint": "Toggle a switch to test the circuit. To wire it, select an output pin, then an input pin.",
+  "from": "Wiring from {node}. Select an input pin.",
+  "wire": "Wire from {source} to {target}.",
+  "disconnect": "Disconnect",
+  "cancel": "Cancel",
+  "cycle": "That wire would create a feedback loop. Select another input pin.",
+  "inputPin": "{node} input {pin}",
+  "outputPin": "{node} output pin",
+  "connectedPin": "{pin}, connected to {source}",
+  "toggle": "Toggle input {node}",
+  "remove": "Remove {node}",
+  "outputValue": "{node} output value",
+  "unknown": "Unknown",
+  "scroll": "Scroll the board to see more of the circuit."
+}

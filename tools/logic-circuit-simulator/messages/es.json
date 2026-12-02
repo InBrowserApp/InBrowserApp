@@ -1,0 +1,38 @@
+{
+  "parts": {
+    "input": "Interruptor de entrada",
+    "output": "Indicador de salida",
+    "and": "Puerta AND",
+    "or": "Puerta OR",
+    "xor": "Puerta XOR",
+    "not": "Puerta NOT",
+    "nand": "Puerta NAND",
+    "nor": "Puerta NOR",
+    "xnor": "Puerta XNOR"
+  },
+  "examples": {
+    "half": "Semisumador",
+    "full": "Sumador completo",
+    "blank": "Circuito en blanco"
+  },
+  "component": "Componente",
+  "add": "Añadir",
+  "example": "Ejemplos",
+  "undo": "Deshacer",
+  "board": "Tablero del circuito",
+  "empty": "Añade un interruptor de entrada, una puerta lógica y un indicador de salida para construir tu primer circuito.",
+  "hint": "Cambia el estado de un interruptor para probar el circuito. Para conectar dos componentes, selecciona primero un pin de salida y luego uno de entrada.",
+  "from": "Conectando desde {node}. Selecciona un pin de entrada.",
+  "wire": "Cable de {source} a {target}.",
+  "disconnect": "Desconectar",
+  "cancel": "Cancelar",
+  "cycle": "Ese cable crearía un bucle de realimentación. Selecciona otro pin de entrada.",
+  "inputPin": "Entrada {pin} de {node}",
+  "outputPin": "Pin de salida de {node}",
+  "connectedPin": "{pin}, conectado a {source}",
+  "toggle": "Cambiar el estado de la entrada {node}",
+  "remove": "Eliminar {node}",
+  "outputValue": "Valor de salida de {node}",
+  "unknown": "Desconocido",
+  "scroll": "Desplaza el tablero para ver el resto del circuito."
+}

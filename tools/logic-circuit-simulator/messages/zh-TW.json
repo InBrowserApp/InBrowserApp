@@ -1,0 +1,38 @@
+{
+  "parts": {
+    "input": "輸入開關",
+    "output": "輸出指示器",
+    "and": "AND 閘",
+    "or": "OR 閘",
+    "xor": "XOR 閘",
+    "not": "NOT 閘",
+    "nand": "NAND 閘",
+    "nor": "NOR 閘",
+    "xnor": "XNOR 閘"
+  },
+  "examples": {
+    "half": "半加器",
+    "full": "全加器",
+    "blank": "空白電路"
+  },
+  "component": "元件",
+  "add": "新增",
+  "example": "範例",
+  "undo": "復原",
+  "board": "電路工作區",
+  "empty": "新增輸入開關、邏輯閘及輸出指示器，即可組裝第一個電路。",
+  "hint": "切換開關可測試電路。接線時，請先選取輸出腳位，再選取輸入腳位。",
+  "from": "已選取 {node} 的輸出腳位，請選取要連接的輸入腳位。",
+  "wire": "從 {source} 接到 {target} 的線路。",
+  "disconnect": "中斷連線",
+  "cancel": "取消",
+  "cycle": "這條線會形成回授迴路，請選取其他輸入腳位。",
+  "inputPin": "{node} 的輸入腳位 {pin}",
+  "outputPin": "{node} 的輸出腳位",
+  "connectedPin": "{pin}，已連接至 {source}",
+  "toggle": "切換輸入 {node}",
+  "remove": "移除 {node}",
+  "outputValue": "{node} 的輸出值",
+  "unknown": "未知",
+  "scroll": "捲動工作區可查看電路的其他部分。"
+}
