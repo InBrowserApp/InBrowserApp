@@ -1,0 +1,31 @@
+{
+  "photo": "Foto",
+  "choosePhoto": "Pilih foto",
+  "photoFormats": "JPEG, PNG, WebP",
+  "lut": "LUT 3D",
+  "chooseLut": "Pilih LUT .cube",
+  "lutFormats": "Satu fail .cube 3D",
+  "example": "Cuba contoh",
+  "strength": "Keamatan",
+  "preview": "Perbandingan foto",
+  "empty": "Pilih foto dan LUT .cube untuk membandingkan hasilnya.",
+  "needLut": "Pilih LUT .cube untuk melihat hasil penggredan warna.",
+  "original": "Asal",
+  "graded": "Dengan LUT",
+  "split": "Kedudukan garis pemisah",
+  "loading": "Menyediakan pratonton…",
+  "photoError": "Foto ini tidak dapat dibaca. Pilih imej pegun dalam format JPEG, PNG atau WebP.",
+  "invalidLut": "Fail .cube ini tidak dapat dibaca. Semak pengepala dan jadual warnanya.",
+  "unsupportedLut": "Pilih satu LUT 3D .cube dengan 2–65 titik bagi setiap saluran warna.",
+  "previewError": "Pratonton tidak dapat disediakan. Cuba foto atau LUT lain.",
+  "article": {
+    "startTitle": "Pratonton LUT 3D pada foto",
+    "startBody": "Pilih foto JPEG, PNG atau WebP dan buka LUT 3D .cube. Seret garis pemisah merentasi kawasan berbayang, tona kulit atau bahagian terang untuk membandingkan imej asal dengan hasil penggredan warna. Tetapkan Keamatan kepada 100% untuk melihat kesan penuh atau kurangkannya untuk mengadun hasil penggredan dengan imej asal. Cuba contoh untuk melihat cara kawalan berfungsi.",
+    "modelTitle": "Cara LUT 3D mengubah warna",
+    "modelBody": "Jadual carian tiga dimensi memetakan setiap gabungan nilai merah, hijau dan biru kepada warna baharu. Pratonton mengadun nilai bersebelahan dalam jadual agar peralihan warna di antara titik sampel kelihatan lancar. LUT boleh mengubah kontras, ketepuan dan keseimbangan warna individu serentak.",
+    "colorSpaceTitle": "Pilih LUT yang sesuai dengan ruang warna input",
+    "colorSpaceBody": "Foto dinyahkod kepada SDR sRGB untuk pratonton ini. Pilih LUT yang direka untuk input tersebut. LUT log kamera memerlukan profil log dan gamut warna yang sepadan. Pada foto biasa, kesannya mungkin terlalu gelap, terlalu cerah atau terlalu tepu. Bandingkan beberapa bahagian imej sebelum memilih rupa akhir.",
+    "formatTitle": "Fail .cube yang disokong",
+    "formatBody": "Buka fail .cube yang mengandungi satu jadual 3D dengan 2–65 titik bagi setiap saluran warna. Penyunting membaca julat input yang dinyatakan dalam fail atau menggunakan julat standard 0–1 jika julat tidak dinyatakan. Foto dan LUT diproses dalam pelayar anda."
+  }
+}

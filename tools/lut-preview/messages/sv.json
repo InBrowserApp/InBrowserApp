@@ -1,0 +1,31 @@
+{
+  "photo": "Foto",
+  "choosePhoto": "Välj foto",
+  "photoFormats": "JPEG, PNG, WebP",
+  "lut": "3D-LUT",
+  "chooseLut": "Välj .cube-LUT",
+  "lutFormats": "En 3D-LUT i .cube-format",
+  "example": "Prova ett exempel",
+  "strength": "Intensitet",
+  "preview": "Bildjämförelse",
+  "empty": "Välj ett foto och en .cube-LUT för att jämföra.",
+  "needLut": "Välj en .cube-LUT för att se färggraderingen.",
+  "original": "Original",
+  "graded": "Med LUT",
+  "split": "Skiljelinjens läge",
+  "loading": "Förbereder förhandsvisningen…",
+  "photoError": "Det gick inte att läsa fotot. Välj en stillbild i JPEG-, PNG- eller WebP-format.",
+  "invalidLut": "Det gick inte att läsa .cube-filen. Kontrollera filhuvudet och färgtabellen.",
+  "unsupportedLut": "Välj en 3D-LUT i .cube-format med 2–65 punkter per färgkanal.",
+  "previewError": "Det gick inte att skapa förhandsvisningen. Prova ett annat foto eller en annan LUT.",
+  "article": {
+    "startTitle": "Förhandsgranska en 3D-LUT på ett foto",
+    "startBody": "Välj ett foto i JPEG-, PNG- eller WebP-format och öppna en 3D-LUT i .cube-format. Dra skiljelinjen över skuggor, hudtoner eller högdagrar för att jämföra originalet med den färggraderade bilden. Sätt Intensitet till 100% för full effekt eller sänk värdet för att blanda färggraderingen med originalet. Prova exemplet för att se hur reglagen fungerar.",
+    "modelTitle": "Så ändrar en 3D-LUT färger",
+    "modelBody": "En uppslagstabell i 3D tilldelar varje kombination av rött, grönt och blått en ny färg. Förhandsvisningen beräknar mellanvärden från intilliggande tabellvärden, så att färgerna mellan dem ändras mjukt. En LUT kan ändra kontrasten, mättnaden och balansen mellan enskilda färger samtidigt.",
+    "colorSpaceTitle": "Välj en LUT för rätt färgrymd",
+    "colorSpaceBody": "För förhandsvisningen avkodas foton till SDR i färgrymden sRGB. Välj en LUT avsedd för den indatan. LUT:ar för kameralogg förutsätter rätt loggprofil och färgomfång. På ett vanligt foto kan resultatet därför bli för mörkt, för ljust eller för mättat. Jämför flera delar av bilden innan du väljer en färggradering.",
+    "formatTitle": "Stödda .cube-filer",
+    "formatBody": "Öppna en enskild 3D-tabell i .cube-format med 2–65 punkter per färgkanal. Verktyget läser de angivna intervallen för indata. Om de saknas används standardintervallet 0–1. Foton och LUT:ar bearbetas i din webbläsare."
+  }
+}

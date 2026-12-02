@@ -1,0 +1,31 @@
+{
+  "photo": "사진",
+  "choosePhoto": "사진 선택",
+  "photoFormats": "JPEG, PNG, WebP",
+  "lut": "3D LUT",
+  "chooseLut": ".cube LUT 선택",
+  "lutFormats": "3D LUT 하나를 담은 .cube 파일",
+  "example": "예시 사용해 보기",
+  "strength": "적용 강도",
+  "preview": "사진 비교",
+  "empty": "비교할 사진과 .cube LUT를 선택하세요.",
+  "needLut": "보정 결과를 보려면 .cube LUT를 선택하세요.",
+  "original": "원본",
+  "graded": "LUT 적용",
+  "split": "비교선 위치",
+  "loading": "미리보기 준비 중…",
+  "photoError": "사진을 읽지 못했습니다. JPEG, PNG 또는 WebP 정지 이미지를 선택하세요.",
+  "invalidLut": ".cube 파일을 읽지 못했습니다. 헤더와 색상 테이블을 확인하세요.",
+  "unsupportedLut": "채널당 샘플 지점이 2–65개인 3D LUT 하나를 담은 .cube 파일을 선택하세요.",
+  "previewError": "미리보기를 준비하지 못했습니다. 다른 사진이나 LUT로 시도해 보세요.",
+  "article": {
+    "startTitle": "사진에 3D LUT를 적용해 미리 보기",
+    "startBody": "JPEG, PNG 또는 WebP 사진을 고르고 3D .cube LUT를 여세요. 그림자, 피부 톤, 하이라이트처럼 확인할 부분으로 비교선을 끌어 원본과 보정 결과를 비교하세요. 적용 강도를 100%로 설정하면 LUT가 그대로 적용됩니다. 강도를 낮추면 원본 색과 보정 결과가 섞입니다. 예시를 열어 각 조작 방법을 확인할 수 있습니다.",
+    "modelTitle": "3D LUT가 색을 바꾸는 방식",
+    "modelBody": "3D 룩업 테이블은 입력의 빨강, 초록, 파랑 값 조합을 각각 새로운 색으로 바꿉니다. 미리보기는 테이블의 인접한 값들을 보간하므로 샘플 사이의 색도 부드럽게 바뀝니다. LUT 하나로 대비, 채도, 개별 색상의 균형을 함께 바꿀 수 있습니다.",
+    "colorSpaceTitle": "입력 색 공간에 맞는 LUT 선택하기",
+    "colorSpaceBody": "이 미리보기는 사진을 SDR sRGB로 디코딩합니다. 이 입력에 맞는 LUT를 고르세요. 카메라 로그용 LUT에는 호환되는 로그 프로파일과 색역이 필요합니다. 일반 사진에 적용하면 너무 어둡거나 밝게 보이거나 채도가 지나치게 높아질 수 있습니다. 원하는 보정 스타일을 고르기 전에 이미지의 여러 부분을 비교해 보세요.",
+    "formatTitle": "지원하는 .cube 파일",
+    "formatBody": "색상 채널당 샘플 지점이 2–65개인 3D 테이블 하나가 들어 있는 .cube 파일을 열 수 있습니다. 입력 범위가 명시돼 있으면 그 값을 읽고, 생략된 경우에는 표준 범위인 0–1을 적용합니다. 사진과 LUT는 브라우저에서 처리됩니다."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "photo": "Foto",
+  "choosePhoto": "Scegli foto",
+  "photoFormats": "JPEG, PNG, WebP",
+  "lut": "LUT 3D",
+  "chooseLut": "Scegli LUT .cube",
+  "lutFormats": "Un solo file LUT 3D .cube",
+  "example": "Prova un esempio",
+  "strength": "Intensità",
+  "preview": "Confronto della foto",
+  "empty": "Scegli una foto e una LUT .cube per confrontare il risultato.",
+  "needLut": "Scegli una LUT .cube per vedere l’effetto sul colore.",
+  "original": "Originale",
+  "graded": "Con LUT",
+  "split": "Posizione del divisore",
+  "loading": "Preparazione dell’anteprima…",
+  "photoError": "Impossibile leggere la foto. Scegli un’immagine statica JPEG, PNG o WebP.",
+  "invalidLut": "Impossibile leggere il file .cube. Controlla l’intestazione e la tabella dei colori.",
+  "unsupportedLut": "Scegli un solo file LUT 3D .cube con 2–65 punti per canale.",
+  "previewError": "Impossibile preparare l’anteprima. Prova con un’altra foto o LUT.",
+  "article": {
+    "startTitle": "Prova una LUT 3D su una foto",
+    "startBody": "Scegli una foto JPEG, PNG o WebP e apri una LUT 3D .cube. Trascina il divisore su dettagli come le ombre, i toni della pelle o le alte luci per confrontare la foto originale con quella elaborata. Imposta l’intensità al 100% per vedere l’effetto completo o riducila per miscelarlo con l’originale. Prova l’esempio per vedere come funzionano i controlli.",
+    "modelTitle": "Come una LUT 3D cambia i colori",
+    "modelBody": "Una tabella di corrispondenza 3D associa un nuovo colore a ogni combinazione di rosso, verde e blu in ingresso. L’anteprima interpola i valori vicini nella tabella per ottenere transizioni graduali tra i colori campionati. Una LUT può modificare insieme contrasto, saturazione ed equilibrio dei singoli colori.",
+    "colorSpaceTitle": "Scegli una LUT adatta allo spazio colore in ingresso",
+    "colorSpaceBody": "Per questa anteprima, le foto vengono decodificate in sRGB a gamma dinamica standard (SDR). Scegli una LUT pensata per questo segnale. Le LUT per il log di una videocamera richiedono il profilo log e il gamut corrispondenti. Su una foto normale, il risultato può quindi apparire troppo scuro, chiaro o saturo. Confronta diverse aree dell’immagine prima di scegliere la resa.",
+    "formatTitle": "File .cube supportati",
+    "formatBody": "Apri un file .cube con una sola tabella 3D e 2–65 punti per canale di colore. Lo strumento legge gli intervalli di ingresso dichiarati o usa l’intervallo standard 0–1 quando non sono specificati. Le foto e le LUT vengono elaborate nel browser."
+  }
+}

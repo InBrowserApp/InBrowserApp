@@ -1,0 +1,31 @@
+{
+  "photo": "Foto",
+  "choosePhoto": "Foto auswählen",
+  "photoFormats": "JPEG, PNG, WebP",
+  "lut": "3D-LUT",
+  "chooseLut": ".cube-LUT auswählen",
+  "lutFormats": "Einzelne 3D-LUT im .cube-Format",
+  "example": "Beispiel ausprobieren",
+  "strength": "Stärke",
+  "preview": "Fotovergleich",
+  "empty": "Wähle ein Foto und eine .cube-LUT zum Vergleichen aus.",
+  "needLut": "Wähle eine .cube-LUT aus, um den Farblook zu sehen.",
+  "original": "Original",
+  "graded": "Mit LUT",
+  "split": "Position der Trennlinie",
+  "loading": "Vorschau wird vorbereitet…",
+  "photoError": "Das Foto lässt sich nicht lesen. Wähle ein Standbild im Format JPEG, PNG oder WebP.",
+  "invalidLut": "Die .cube-Datei lässt sich nicht lesen. Prüfe die Kopfzeilen und die Farbtabelle.",
+  "unsupportedLut": "Wähle eine einzelne 3D-LUT im .cube-Format mit 2–65 Stützpunkten pro Farbkanal.",
+  "previewError": "Die Vorschau ließ sich nicht erstellen. Probiere ein anderes Foto oder eine andere LUT.",
+  "article": {
+    "startTitle": "Eine 3D-LUT auf einem Foto ausprobieren",
+    "startBody": "Wähle ein Foto im Format JPEG, PNG oder WebP und öffne eine 3D-LUT im .cube-Format. Ziehe die Trennlinie über Schatten, Hauttöne oder Lichter, um Original und bearbeitetes Bild zu vergleichen. Stelle die Stärke auf 100%, um den vollen Farblook zu sehen, oder verringere sie, um ihn mit dem Original zu mischen. Am Beispiel kannst du die Regler ausprobieren.",
+    "modelTitle": "Wie eine 3D-LUT Farben verändert",
+    "modelBody": "Eine 3D-Nachschlagetabelle ordnet jeder Kombination aus Rot, Grün und Blau eine neue Farbe zu. Die Vorschau berechnet Zwischenwerte aus benachbarten Tabelleneinträgen, damit sich auch Farben zwischen den Stützpunkten gleichmäßig ändern. Eine LUT kann Kontrast, Sättigung und das Verhältnis einzelner Farben gleichzeitig verändern.",
+    "colorSpaceTitle": "Eine LUT für den Eingangsfarbraum wählen",
+    "colorSpaceBody": "Für die Vorschau werden Fotos als SDR-Bilder in sRGB decodiert. Wähle eine LUT für dieses Eingangsformat. Kamera-Log-LUTs erwarten das passende Log-Profil und den zugehörigen Farbumfang. Bei einem normalen Foto können sie deshalb zu dunkel, zu hell oder zu gesättigt wirken. Vergleiche mehrere Bildbereiche, bevor du einen Farblook auswählst.",
+    "formatTitle": "Unterstützte .cube-Dateien",
+    "formatBody": "Öffne einzelne 3D-Tabellen im .cube-Format mit 2–65 Stützpunkten pro Farbkanal. Das Werkzeug liest die angegebenen Eingangsbereiche. Fehlen sie, verwendet es den Standardbereich 0–1. Fotos und LUTs werden direkt im Browser verarbeitet."
+  }
+}

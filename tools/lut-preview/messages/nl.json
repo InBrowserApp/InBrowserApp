@@ -1,0 +1,31 @@
+{
+  "photo": "Foto",
+  "choosePhoto": "Foto kiezen",
+  "photoFormats": "JPEG, PNG, WebP",
+  "lut": "3D-LUT",
+  "chooseLut": ".cube-LUT kiezen",
+  "lutFormats": "Eén 3D-LUT in .cube-formaat",
+  "example": "Probeer een voorbeeld",
+  "strength": "Sterkte",
+  "preview": "Fotovergelijking",
+  "empty": "Kies een foto en een .cube-LUT om het resultaat te vergelijken.",
+  "needLut": "Kies een .cube-LUT om de kleurbewerking te zien.",
+  "original": "Origineel",
+  "graded": "Met LUT",
+  "split": "Positie van de scheidslijn",
+  "loading": "Voorvertoning voorbereiden…",
+  "photoError": "Deze foto kon niet worden gelezen. Kies een stilstaand beeld in JPEG-, PNG- of WebP-formaat.",
+  "invalidLut": "Dit .cube-bestand kon niet worden gelezen. Controleer de bestandskop en de kleurentabel.",
+  "unsupportedLut": "Kies één 3D-LUT in .cube-formaat met 2–65 punten per kleurkanaal.",
+  "previewError": "De voorvertoning kon niet worden gemaakt. Probeer een andere foto of LUT.",
+  "article": {
+    "startTitle": "Bekijk het effect van een 3D-LUT op een foto",
+    "startBody": "Kies een foto in JPEG-, PNG- of WebP-formaat en open een 3D-LUT in .cube-formaat. Sleep de scheidslijn over details zoals schaduwen, huidtinten of hooglichten om de originele en bewerkte foto te vergelijken. Zet Sterkte op 100% voor het volledige effect of verlaag de waarde om de bewerking met het origineel te mengen. Probeer het voorbeeld om te zien hoe de bediening werkt.",
+    "modelTitle": "Hoe een 3D-LUT kleuren aanpast",
+    "modelBody": "Een 3D-opzoektabel wijst aan elke combinatie van rood, groen en blauw een nieuwe kleur toe. De voorvertoning mengt naburige waarden uit de tabel, zodat kleuren tussen de roosterpunten vloeiend veranderen. Een LUT kan tegelijk het contrast, de verzadiging en de balans van afzonderlijke kleuren aanpassen.",
+    "colorSpaceTitle": "Kies een LUT voor de juiste invoerkleurruimte",
+    "colorSpaceBody": "Voor deze voorvertoning worden foto’s als SDR-beelden in sRGB gedecodeerd. Kies een LUT die voor die invoer is bedoeld. LUT’s voor camera-log verwachten het bijbehorende logprofiel en kleurbereik. Op een gewone foto kan het resultaat daardoor te donker, te licht of te verzadigd zijn. Vergelijk meerdere delen van de foto voordat je een bewerking kiest.",
+    "formatTitle": "Ondersteunde .cube-bestanden",
+    "formatBody": "Open één 3D-tabel in .cube-formaat met 2–65 punten per kleurkanaal. Het hulpmiddel leest de opgegeven invoerbereiken of gebruikt het standaardbereik 0–1 als die ontbreken. Foto’s en LUT’s worden in je browser verwerkt."
+  }
+}

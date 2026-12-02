@@ -1,0 +1,31 @@
+{
+  "photo": "Foto",
+  "choosePhoto": "Elegir foto",
+  "photoFormats": "JPEG, PNG, WebP",
+  "lut": "LUT 3D",
+  "chooseLut": "Elegir LUT .cube",
+  "lutFormats": "Un solo archivo LUT 3D .cube",
+  "example": "Probar un ejemplo",
+  "strength": "Intensidad",
+  "preview": "Comparación de la foto",
+  "empty": "Elige una foto y una LUT .cube para comparar.",
+  "needLut": "Elige una LUT .cube para ver el efecto de color.",
+  "original": "Original",
+  "graded": "Con LUT",
+  "split": "Posición del divisor",
+  "loading": "Preparando la vista previa…",
+  "photoError": "No se pudo leer esta foto. Elige una imagen fija JPEG, PNG o WebP.",
+  "invalidLut": "No se pudo leer este archivo .cube. Revisa su encabezado y su tabla de colores.",
+  "unsupportedLut": "Elige un solo archivo LUT 3D .cube con 2–65 puntos por canal.",
+  "previewError": "No se pudo preparar la vista previa. Prueba con otra foto o LUT.",
+  "article": {
+    "startTitle": "Prueba una LUT 3D en una foto",
+    "startBody": "Elige una foto JPEG, PNG o WebP y abre una LUT 3D .cube. Arrastra el divisor por zonas como las sombras, los tonos de piel o las luces para comparar el original con la imagen ajustada. Pon la Intensidad al 100% para ver el efecto completo o bájala para mezclarlo con el original. Prueba el ejemplo para ver cómo funcionan los controles.",
+    "modelTitle": "Cómo cambia el color una LUT 3D",
+    "modelBody": "Una tabla de consulta 3D asigna un nuevo color a cada combinación de rojo, verde y azul de entrada. La vista previa interpola los valores vecinos de la tabla para que la transición entre muestras sea suave. Una LUT puede cambiar a la vez el contraste, la saturación y el equilibrio entre los colores.",
+    "colorSpaceTitle": "Elige una LUT para el espacio de color de entrada",
+    "colorSpaceBody": "La vista previa decodifica las fotos en sRGB con rango dinámico estándar (SDR). Elige una LUT diseñada para esa entrada. Las LUT para perfiles log de cámara esperan su perfil log y su gama de colores correspondientes. Por eso pueden dar un resultado demasiado oscuro, claro o saturado en una foto normal. Compara varias zonas de la imagen antes de elegir el acabado.",
+    "formatTitle": "Archivos .cube compatibles",
+    "formatBody": "Abre un archivo .cube con una sola tabla 3D de 2–65 puntos por canal de color. El visor lee los intervalos de entrada declarados o usa el intervalo estándar 0–1 si no están definidos. Tanto la foto como la LUT se procesan en el navegador."
+  }
+}

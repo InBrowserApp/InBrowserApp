@@ -1,0 +1,31 @@
+{
+  "photo": "Foto",
+  "choosePhoto": "Velg foto",
+  "photoFormats": "JPEG, PNG, WebP",
+  "lut": "3D-LUT",
+  "chooseLut": "Velg .cube-LUT",
+  "lutFormats": "Én 3D-LUT i .cube-format",
+  "example": "Prøv et eksempel",
+  "strength": "Intensitet",
+  "preview": "Sammenlign bilder",
+  "empty": "Velg et foto og en .cube-LUT for å sammenligne.",
+  "needLut": "Velg en .cube-LUT for å se fargegraderingen.",
+  "original": "Original",
+  "graded": "Med LUT",
+  "split": "Skillelinjens posisjon",
+  "loading": "Klargjør forhåndsvisning…",
+  "photoError": "Kunne ikke lese bildet. Velg et stillbilde i JPEG-, PNG- eller WebP-format.",
+  "invalidLut": "Kunne ikke lese .cube-filen. Sjekk filhodet og fargetabellen.",
+  "unsupportedLut": "Velg én 3D-LUT i .cube-format med 2–65 punkter per fargekanal.",
+  "previewError": "Kunne ikke klargjøre forhåndsvisningen. Prøv et annet bilde eller en annen LUT.",
+  "article": {
+    "startTitle": "Forhåndsvis en 3D-LUT på et foto",
+    "startBody": "Velg et foto i JPEG-, PNG- eller WebP-format og åpne en 3D-LUT i .cube-format. Dra skillelinjen over skygger, hudtoner eller høylys for å sammenligne originalen med det fargegraderte bildet. Sett Intensitet til 100% for full effekt, eller reduser verdien for å blande graderingen med originalen. Prøv eksempelet for å se hvordan kontrollene fungerer.",
+    "modelTitle": "Slik endrer en 3D-LUT farger",
+    "modelBody": "En 3D-oppslagstabell gir hver kombinasjon av rødt, grønt og blått en ny farge. Forhåndsvisningen beregner mellomverdier fra naboverdiene i tabellen, slik at fargene endrer seg jevnt mellom punktene. En LUT kan endre kontrasten, metningen og balansen mellom enkeltfarger samtidig.",
+    "colorSpaceTitle": "Velg en LUT for riktig fargerom",
+    "colorSpaceBody": "For denne forhåndsvisningen dekodes bilder til SDR i fargerommet sRGB. Velg en LUT som passer til dette. LUT-er for kameralogg forventer riktig loggprofil og fargespekter. På et vanlig foto kan resultatet derfor bli for mørkt, for lyst eller for mettet. Sammenlign flere områder i bildet før du velger en fargegradering.",
+    "formatTitle": "Støttede .cube-filer",
+    "formatBody": "Åpne én 3D-tabell i .cube-format med 2–65 punkter per fargekanal. Verktøyet leser de angitte områdene for inndata. Hvis de mangler, brukes standardområdet 0–1. Bilder og LUT-er behandles i nettleseren."
+  }
+}

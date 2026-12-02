@@ -1,0 +1,31 @@
+{
+  "photo": "Zdjęcie",
+  "choosePhoto": "Wybierz zdjęcie",
+  "photoFormats": "JPEG, PNG, WebP",
+  "lut": "Tablica 3D LUT",
+  "chooseLut": "Wybierz LUT w formacie .cube",
+  "lutFormats": "Pojedyncza tablica 3D LUT w formacie .cube",
+  "example": "Wypróbuj przykład",
+  "strength": "Intensywność",
+  "preview": "Porównanie zdjęć",
+  "empty": "Wybierz zdjęcie i tablicę LUT w formacie .cube, aby porównać efekt.",
+  "needLut": "Wybierz tablicę LUT w formacie .cube, aby zobaczyć efekt obróbki kolorów.",
+  "original": "Oryginał",
+  "graded": "Z LUT",
+  "split": "Położenie linii podziału",
+  "loading": "Przygotowywanie podglądu…",
+  "photoError": "Nie udało się odczytać zdjęcia. Wybierz statyczny obraz w formacie JPEG, PNG lub WebP.",
+  "invalidLut": "Nie udało się odczytać pliku .cube. Sprawdź nagłówek i tablicę kolorów.",
+  "unsupportedLut": "Wybierz pojedynczą tablicę 3D LUT w formacie .cube z 2–65 punktami na kanał koloru.",
+  "previewError": "Nie udało się przygotować podglądu. Wypróbuj inne zdjęcie lub inną tablicę LUT.",
+  "article": {
+    "startTitle": "Sprawdź efekt tablicy 3D LUT na zdjęciu",
+    "startBody": "Wybierz zdjęcie w formacie JPEG, PNG lub WebP i otwórz tablicę 3D LUT w formacie .cube. Przeciągnij linię podziału po zdjęciu, aby porównać cały obraz lub konkretne fragmenty, takie jak cienie, odcienie skóry czy światła. Ustaw intensywność na 100%, aby zobaczyć pełny efekt, lub zmniejsz ją, aby połączyć efekt z oryginałem. Wypróbuj przykład, aby zobaczyć, jak działają elementy sterujące.",
+    "modelTitle": "Jak tablica 3D LUT zmienia kolory",
+    "modelBody": "Trójwymiarowa tablica LUT przypisuje nowy kolor każdej kombinacji czerwieni, zieleni i błękitu. Podgląd wyznacza wartości pośrednie na podstawie sąsiednich wpisów w tablicy, dzięki czemu kolory pomiędzy punktami zmieniają się płynnie. Tablica LUT może jednocześnie zmieniać kontrast, nasycenie i równowagę poszczególnych kolorów.",
+    "colorSpaceTitle": "Wybierz LUT zgodną z wejściową przestrzenią barw",
+    "colorSpaceBody": "Na potrzeby podglądu zdjęcia są dekodowane jako SDR w przestrzeni sRGB. Wybierz tablicę LUT przeznaczoną do takiego sygnału wejściowego. Tablice LUT do materiału z kamery w trybie log wymagają odpowiedniego profilu log i gamutu, więc zwykłe zdjęcie może wyglądać zbyt ciemno, zbyt jasno lub mieć zbyt nasycone kolory. Przed wyborem efektu porównaj kilka fragmentów obrazu.",
+    "formatTitle": "Obsługiwane pliki .cube",
+    "formatBody": "Otwórz pojedynczą tablicę 3D w formacie .cube z 2–65 punktami na kanał koloru. Narzędzie odczytuje zadeklarowane zakresy wejściowe lub używa domyślnego zakresu 0–1, jeśli ich brakuje. Zdjęcia i tablice LUT są przetwarzane w przeglądarce."
+  }
+}

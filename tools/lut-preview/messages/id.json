@@ -1,0 +1,31 @@
+{
+  "photo": "Foto",
+  "choosePhoto": "Pilih foto",
+  "photoFormats": "JPEG, PNG, WebP",
+  "lut": "LUT 3D",
+  "chooseLut": "Pilih LUT .cube",
+  "lutFormats": "Satu file .cube 3D",
+  "example": "Coba contoh",
+  "strength": "Intensitas",
+  "preview": "Perbandingan foto",
+  "empty": "Pilih foto dan LUT .cube untuk membandingkan hasilnya.",
+  "needLut": "Pilih LUT .cube untuk melihat hasil grading warna.",
+  "original": "Asli",
+  "graded": "Dengan LUT",
+  "split": "Posisi garis pemisah",
+  "loading": "Menyiapkan pratinjau…",
+  "photoError": "Foto ini tidak dapat dibaca. Pilih gambar diam berformat JPEG, PNG, atau WebP.",
+  "invalidLut": "File .cube ini tidak dapat dibaca. Periksa header dan tabel warnanya.",
+  "unsupportedLut": "Pilih satu LUT 3D .cube dengan 2–65 titik per kanal warna.",
+  "previewError": "Pratinjau tidak dapat disiapkan. Coba foto atau LUT lain.",
+  "article": {
+    "startTitle": "Lihat pratinjau LUT 3D pada foto",
+    "startBody": "Pilih foto JPEG, PNG, atau WebP, lalu buka LUT 3D .cube. Geser garis pemisah melintasi area bayangan, warna kulit, atau bagian terang untuk membandingkan gambar asli dengan hasil grading. Atur Intensitas ke 100% untuk melihat efek penuh atau kurangi nilainya untuk memadukan hasil grading dengan gambar asli. Gunakan contoh untuk melihat cara kerja kontrolnya.",
+    "modelTitle": "Cara LUT 3D mengubah warna",
+    "modelBody": "Tabel pemetaan tiga dimensi mengubah setiap kombinasi nilai merah, hijau, dan biru pada masukan menjadi warna baru. Pratinjau memadukan nilai yang berdekatan dalam tabel agar warna di antara titik sampel berubah dengan mulus. LUT dapat mengubah kontras, saturasi, dan keseimbangan masing-masing warna sekaligus.",
+    "colorSpaceTitle": "Pilih LUT yang sesuai dengan ruang warna masukan",
+    "colorSpaceBody": "Untuk pratinjau ini, foto didekode ke SDR sRGB. Pilih LUT yang dibuat untuk masukan tersebut. LUT log kamera memerlukan profil log dan gamut warna yang sesuai. Hasilnya bisa terlalu gelap, terang, atau jenuh pada foto biasa. Bandingkan beberapa bagian gambar sebelum memilih tampilan warna.",
+    "formatTitle": "File .cube yang didukung",
+    "formatBody": "Buka file .cube yang berisi satu tabel 3D dengan 2–65 titik per kanal warna. Editor membaca rentang masukan yang ditentukan dalam file atau menggunakan rentang standar 0–1 jika tidak ditentukan. Foto dan LUT diproses di browser Anda."
+  }
+}

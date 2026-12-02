@@ -1,0 +1,31 @@
+{
+  "photo": "Ảnh",
+  "choosePhoto": "Chọn ảnh",
+  "photoFormats": "JPEG, PNG, WebP",
+  "lut": "LUT 3D",
+  "chooseLut": "Chọn LUT .cube",
+  "lutFormats": "Tệp .cube chỉ chứa một LUT 3D",
+  "example": "Thử ví dụ",
+  "strength": "Mức áp dụng",
+  "preview": "So sánh ảnh",
+  "empty": "Chọn ảnh và LUT .cube để so sánh.",
+  "needLut": "Chọn LUT .cube để xem hiệu ứng chỉnh màu.",
+  "original": "Ảnh gốc",
+  "graded": "Có LUT",
+  "split": "Vị trí đường chia",
+  "loading": "Đang chuẩn bị bản xem trước…",
+  "photoError": "Không thể đọc ảnh này. Hãy chọn ảnh tĩnh JPEG, PNG hoặc WebP.",
+  "invalidLut": "Không thể đọc tệp .cube này. Hãy kiểm tra phần đầu tệp và bảng màu.",
+  "unsupportedLut": "Hãy chọn tệp .cube chỉ chứa một LUT 3D với 2–65 điểm lấy mẫu trên mỗi kênh.",
+  "previewError": "Không thể tạo bản xem trước. Hãy thử dùng ảnh hoặc LUT khác.",
+  "article": {
+    "startTitle": "Xem trước hiệu ứng của LUT 3D trên ảnh",
+    "startBody": "Chọn ảnh JPEG, PNG hoặc WebP rồi mở LUT 3D .cube. Kéo đường chia qua các chi tiết như vùng tối, tông da hoặc vùng sáng để so sánh ảnh gốc và ảnh đã chỉnh màu. Đặt Mức áp dụng ở 100% để xem trọn hiệu ứng hoặc giảm mức này để pha màu đã chỉnh với màu gốc. Thử ví dụ để xem cách dùng các nút điều khiển.",
+    "modelTitle": "LUT 3D thay đổi màu như thế nào?",
+    "modelBody": "Bảng tra cứu 3D chuyển mỗi tổ hợp đỏ, lục và lam đầu vào thành một màu mới. Bản xem trước nội suy giữa các giá trị liền kề trong bảng để màu chuyển mượt giữa các điểm lấy mẫu. Một LUT có thể đồng thời thay đổi độ tương phản, độ bão hòa và cân bằng từng màu.",
+    "colorSpaceTitle": "Chọn LUT phù hợp với không gian màu đầu vào",
+    "colorSpaceBody": "Công cụ giải mã ảnh thành SDR sRGB để xem trước. Hãy chọn LUT dành cho đầu vào này. LUT cho cảnh quay log cần đúng cấu hình log và dải màu tương ứng. Trên ảnh thông thường, hiệu ứng có thể trông quá tối, quá sáng hoặc quá bão hòa. Hãy so sánh nhiều vùng ảnh trước khi chọn tông màu.",
+    "formatTitle": "Các tệp .cube được hỗ trợ",
+    "formatBody": "Có thể mở tệp .cube chỉ chứa một bảng 3D với 2–65 điểm lấy mẫu trên mỗi kênh màu. Công cụ đọc các khoảng giá trị đầu vào khai báo trong tệp và dùng khoảng chuẩn 0–1 nếu tệp chưa khai báo. Ảnh và LUT được xử lý trong trình duyệt của bạn."
+  }
+}

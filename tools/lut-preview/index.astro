@@ -1,0 +1,37 @@
+---
+import { resolveLocale } from "@workspace/tool-sdk"
+import type { ToolMeta } from "@workspace/tool-sdk"
+import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
+import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
+import LutPreview from "./client"
+import sample from "./assets/sample.webp"
+import type English from "./messages/en.json"
+
+interface Props {
+  lang: string
+}
+
+const { lang } = Astro.props
+const meta = resolveLocale<ToolMeta>(
+  import.meta.glob("./meta/*.json", { eager: true, import: "default" }),
+  lang
+)!
+const { article, ...messages } = resolveLocale<typeof English>(
+  import.meta.glob("./messages/*.json", { eager: true, import: "default" }),
+  lang
+)!
+---
+
+<ToolPageShell title={meta.name} description={meta.description}>
+  <LutPreview client:load lang={lang} messages={messages} sampleUrl={sample.src} />
+  <ToolArticle>
+    <h2>{article.startTitle}</h2>
+    <p>{article.startBody}</p>
+    <h2>{article.modelTitle}</h2>
+    <p>{article.modelBody}</p>
+    <h2>{article.colorSpaceTitle}</h2>
+    <p>{article.colorSpaceBody}</p>
+    <h2>{article.formatTitle}</h2>
+    <p>{article.formatBody}</p>
+  </ToolArticle>
+</ToolPageShell>

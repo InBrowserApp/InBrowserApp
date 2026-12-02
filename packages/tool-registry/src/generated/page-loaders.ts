@@ -479,6 +479,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "lorem-ipsum-generator": () => import("@tool/lorem-ipsum-generator/page"),
   "lossless-audio-converter": () =>
     import("@tool/lossless-audio-converter/page"),
+  "lut-preview": () => import("@tool/lut-preview/page"),
   "mac-address-block-lookup": () =>
     import("@tool/mac-address-block-lookup/page"),
   "mac-address-lookup": () => import("@tool/mac-address-lookup/page"),
