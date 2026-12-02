@@ -84,7 +84,9 @@ it("previews, scrubs, moves the crop, rotates it, and exports with the selected 
   expect(
     await screen.findByRole("img", { name: messages.preview })
   ).toBeTruthy()
-  expect(drawing.drawImage).toHaveBeenCalledWith(video, -320, -180, 640, 360)
+  await waitFor(() =>
+    expect(drawing.drawImage).toHaveBeenCalledWith(video, -320, -180, 640, 360)
+  )
   const time = screen.getByRole("slider", { name: messages.frame })
   fireEvent.change(time, { target: { value: "2" } })
   expect(video.currentTime).toBe(2)
