@@ -1,0 +1,38 @@
+{
+  "search": "Tìm nguyên tố",
+  "searchPlaceholder": "Tên, ký hiệu hoặc số hiệu nguyên tử",
+  "clearSearch": "Xóa nội dung tìm kiếm",
+  "table": "Bảng",
+  "list": "Danh sách",
+  "view": "Chế độ xem nguyên tố",
+  "board": "Bảng tuần hoàn các nguyên tố hóa học",
+  "legend": "Họ nguyên tố",
+  "noResults": "Không tìm thấy nguyên tố phù hợp.",
+  "atomicNumber": "Số hiệu nguyên tử",
+  "atomicMass": "Khối lượng nguyên tử",
+  "electronConfiguration": "Cấu hình electron",
+  "period": "Chu kỳ",
+  "group": "Nhóm",
+  "predicted": "Dự đoán",
+  "families": {
+    "alkali": "Kim loại kiềm",
+    "alkalineEarth": "Kim loại kiềm thổ",
+    "transition": "Kim loại chuyển tiếp",
+    "postTransition": "Kim loại sau chuyển tiếp",
+    "metalloid": "Á kim",
+    "nonmetal": "Phi kim khác",
+    "halogen": "Halogen",
+    "nobleGas": "Khí hiếm",
+    "lanthanoid": "Họ lantan",
+    "actinoid": "Họ actini"
+  },
+  "article": {
+    "findTitle": "Tra cứu 118 nguyên tố hóa học",
+    "findBody": "Tìm theo tên nguyên tố, ký hiệu hóa học hoặc số hiệu nguyên tử. Ví dụ, nhập Fe hoặc 26 để tìm sắt. Chọn một nguyên tố để xem khối lượng nguyên tử, nhóm, chu kỳ và cấu hình electron. Chế độ Danh sách tiện cho việc xem kết quả tìm kiếm và sử dụng trên màn hình hẹp.",
+    "readTitle": "Cách đọc nhóm, chu kỳ và họ nguyên tố",
+    "readBody": "Mỗi cột là một nhóm, mỗi hàng là một chu kỳ. Hai hàng dưới bảng chính lần lượt là họ lantan thuộc chu kỳ 6 và họ actini thuộc chu kỳ 7. Màu sắc trong phần chú giải giúp phân biệt các họ như kim loại kiềm, halogen và khí hiếm. Dùng các phím mũi tên để di chuyển giữa các nguyên tố trong bảng.",
+    "dataTitle": "Về dữ liệu nguyên tố",
+    "dataBody": "Khối lượng nguyên tử được biểu thị bằng đơn vị khối lượng nguyên tử thống nhất (u). Nếu một nguyên tố chưa có nguyên tử khối chuẩn, giá trị hiển thị là khối lượng của một đồng vị được chọn. Cấu hình electron mô tả nguyên tử trung hòa. Các cấu hình dự đoán có nhãn riêng.",
+    "sources": "Nguồn dữ liệu"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "search": "Sök grundämne",
+  "searchPlaceholder": "Namn, symbol eller atomnummer",
+  "clearSearch": "Rensa sökningen",
+  "table": "Tabell",
+  "list": "Lista",
+  "view": "Visningsläge för grundämnen",
+  "board": "Grundämnenas periodiska system",
+  "legend": "Grundämnesfamiljer",
+  "noResults": "Inga grundämnen matchar din sökning.",
+  "atomicNumber": "Atomnummer",
+  "atomicMass": "Atommassa",
+  "electronConfiguration": "Elektronkonfiguration",
+  "period": "Period",
+  "group": "Grupp",
+  "predicted": "Förutsagd",
+  "families": {
+    "alkali": "Alkalimetaller",
+    "alkalineEarth": "Alkaliska jordartsmetaller",
+    "transition": "Övergångsmetaller",
+    "postTransition": "Övriga metaller",
+    "metalloid": "Halvmetaller",
+    "nonmetal": "Övriga icke-metaller",
+    "halogen": "Halogener",
+    "nobleGas": "Ädelgaser",
+    "lanthanoid": "Lantanoider",
+    "actinoid": "Aktinoider"
+  },
+  "article": {
+    "findTitle": "Hitta alla 118 grundämnen",
+    "findBody": "Sök på grundämnets namn, kemiska symbol eller atomnummer. Skriv till exempel Fe eller 26 för att hitta järn. Välj ett grundämne för att se dess atommassa, grupp, period och elektronkonfiguration. Listvyn passar på mindre skärmar och när du vill gå igenom sökresultaten.",
+    "readTitle": "Hitta grupper, perioder och grundämnesfamiljer",
+    "readBody": "Tabellens kolumner visar grupperna och raderna visar perioderna. De två raderna längst ner visar lantanoiderna och aktinoiderna från period 6 och 7. Färgförklaringen visar vilka grundämnen som hör till samma familj, till exempel alkalimetaller, halogener och ädelgaser. Använd piltangenterna för att förflytta dig mellan grundämnena i tabellen.",
+    "dataTitle": "Om uppgifterna för grundämnena",
+    "dataBody": "Atommassor anges i atommassenheter (u). För grundämnen som saknar en standardatomvikt visas massan för en vald isotop. Elektronkonfigurationerna gäller neutrala atomer. Förutsagda konfigurationer är markerade.",
+    "sources": "Datakällor"
+  }
+}

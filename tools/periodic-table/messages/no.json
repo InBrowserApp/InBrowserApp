@@ -1,0 +1,38 @@
+{
+  "search": "Finn et grunnstoff",
+  "searchPlaceholder": "Navn, symbol eller atomnummer",
+  "clearSearch": "Tøm søket",
+  "table": "Tabell",
+  "list": "Liste",
+  "view": "Visning av grunnstoffer",
+  "board": "Grunnstoffenes periodesystem",
+  "legend": "Grunnstoffamilier",
+  "noResults": "Ingen grunnstoffer samsvarer med søket.",
+  "atomicNumber": "Atomnummer",
+  "atomicMass": "Atommasse",
+  "electronConfiguration": "Elektronkonfigurasjon",
+  "period": "Periode",
+  "group": "Gruppe",
+  "predicted": "Forutsagt",
+  "families": {
+    "alkali": "Alkalimetaller",
+    "alkalineEarth": "Jordalkalimetaller",
+    "transition": "Overgangsmetaller",
+    "postTransition": "Posttransisjonsmetaller",
+    "metalloid": "Halvmetaller",
+    "nonmetal": "Andre ikke-metaller",
+    "halogen": "Halogener",
+    "nobleGas": "Edelgasser",
+    "lanthanoid": "Lantanoider",
+    "actinoid": "Aktinoider"
+  },
+  "article": {
+    "findTitle": "Slå opp et av de 118 grunnstoffene",
+    "findBody": "Søk etter navn, grunnstoffsymbol eller atomnummer. Skriv for eksempel Fe eller 26 for å finne jern. Velg et grunnstoff for å se atommassen, gruppen, perioden og elektronkonfigurasjonen. Listevisningen egner seg på smale skjermer og når du vil bla gjennom søkeresultatene.",
+    "readTitle": "Les av grupper, perioder og grunnstoffamilier",
+    "readBody": "Kolonnene viser gruppene, og radene viser periodene. De to radene under hovedtabellen viser lantanoidene og aktinoidene fra periode 6 og 7. Fargeforklaringen viser hvilke farger som tilhører familier som alkalimetaller, halogener og edelgasser. Bruk piltastene for å gå mellom grunnstoffene i tabellen.",
+    "dataTitle": "Om grunnstoffdataene",
+    "dataBody": "Atommasser oppgis i atommasseenheten u. For grunnstoffer uten en standard atomvekt oppgis massen til en utvalgt isotop. Elektronkonfigurasjonene gjelder nøytrale atomer. Forutsagte konfigurasjoner er merket.",
+    "sources": "Datakilder"
+  }
+}

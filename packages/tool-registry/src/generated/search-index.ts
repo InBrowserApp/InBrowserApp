@@ -61995,6 +61995,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "periodic-table",
+    category: "misc",
+    icon: "table-2",
+    tags: [
+      "periodic table",
+      "chemical elements",
+      "atomic number",
+      "atomic mass",
+      "electron configuration",
+      "chemistry",
+    ],
+    locales: {
+      ar: {
+        name: "الجدول الدوري التفاعلي",
+        description:
+          "تصفّح العناصر الكيميائية الـ118. ابحث عن عنصر باسمه أو رمزه أو عدده الذري، ثم اطّلع على مجموعته ودورته وكتلته الذرية وتوزيعه الإلكتروني.",
+      },
+      de: {
+        name: "Interaktives Periodensystem",
+        description:
+          "Entdecke alle 118 chemischen Elemente. Suche nach Name, Symbol oder Ordnungszahl und sieh dir Gruppe, Periode, Atommasse und Elektronenkonfiguration an.",
+      },
+      en: {
+        name: "Interactive Periodic Table",
+        description:
+          "Explore all 118 chemical elements. Find an element by name, symbol, or atomic number, then see its group, period, atomic mass, and electron configuration.",
+      },
+      es: {
+        name: "Tabla periódica interactiva",
+        description:
+          "Explora los 118 elementos químicos. Busca por nombre, símbolo o número atómico y consulta el grupo, el período, la masa atómica y la configuración electrónica de cada elemento.",
+      },
+      fr: {
+        name: "Tableau périodique interactif",
+        description:
+          "Explorez les 118 éléments chimiques. Recherchez un élément par son nom, son symbole ou son numéro atomique, puis consultez son groupe, sa période, sa masse atomique et sa configuration électronique.",
+      },
+      he: {
+        name: "הטבלה המחזורית האינטראקטיבית",
+        description:
+          "הכירו את כל 118 היסודות הכימיים. חפשו יסוד לפי שם, סמל או מספר אטומי וגלו לאיזו קבוצה ומחזור הוא שייך ומהן המסה האטומית והתצורה האלקטרונית שלו.",
+      },
+      hi: {
+        name: "इंटरैक्टिव आवर्त सारणी",
+        description:
+          "सभी 118 रासायनिक तत्वों के बारे में जानें। नाम, प्रतीक या परमाणु क्रमांक से कोई तत्व खोजें और उसका वर्ग, आवर्त, परमाणु द्रव्यमान और इलेक्ट्रॉनिक विन्यास देखें।",
+      },
+      id: {
+        name: "Tabel Periodik Unsur Interaktif",
+        description:
+          "Jelajahi 118 unsur kimia. Cari unsur berdasarkan nama, lambang, atau nomor atom, lalu lihat golongan, periode, massa atom, dan konfigurasi elektronnya.",
+      },
+      it: {
+        name: "Tavola periodica interattiva",
+        description:
+          "Esplora tutti i 118 elementi chimici. Cerca un elemento per nome, simbolo o numero atomico e consulta gruppo, periodo, massa atomica e configurazione elettronica.",
+      },
+      ja: {
+        name: "インタラクティブ元素周期表",
+        description:
+          "118種類すべての元素を収録した周期表です。元素名・元素記号・原子番号で検索し、族、周期、原子質量、電子配置を確認できます。",
+      },
+      ko: {
+        name: "대화형 원소 주기율표",
+        description:
+          "118개 화학 원소를 한눈에 살펴보세요. 원소 이름, 기호, 원자 번호로 검색하고 각 원소의 족, 주기, 원자 질량, 전자 배치를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Jadual Berkala Unsur Interaktif",
+        description:
+          "Terokai kesemua 118 unsur kimia. Cari unsur mengikut nama, simbol atau nombor atom untuk melihat kumpulan, kala, jisim atom dan konfigurasi elektronnya.",
+      },
+      nl: {
+        name: "Interactief periodiek systeem",
+        description:
+          "Verken alle 118 chemische elementen. Zoek op naam, symbool of atoomnummer en bekijk per element de groep, periode, atoommassa en elektronenconfiguratie.",
+      },
+      no: {
+        name: "Interaktivt periodesystem",
+        description:
+          "Utforsk alle de 118 grunnstoffene. Søk etter navn, symbol eller atomnummer, og se gruppe, periode, atommasse og elektronkonfigurasjon for hvert grunnstoff.",
+      },
+      pl: {
+        name: "Interaktywny układ okresowy pierwiastków",
+        description:
+          "Poznaj wszystkie 118 pierwiastków chemicznych. Wyszukaj pierwiastek według nazwy, symbolu lub liczby atomowej i sprawdź jego grupę, okres, masę atomową oraz konfigurację elektronową.",
+      },
+      pt: {
+        name: "Tabela periódica interativa",
+        description:
+          "Explore os 118 elementos químicos. Busque por nome, símbolo ou número atômico e consulte o grupo, o período, a massa atômica e a configuração eletrônica.",
+      },
+      ru: {
+        name: "Интерактивная таблица Менделеева",
+        description:
+          "Изучите все 118 химических элементов. Найдите элемент по названию, символу или атомному номеру и узнайте его группу, период, атомную массу и электронную конфигурацию.",
+      },
+      sv: {
+        name: "Interaktivt periodiskt system",
+        description:
+          "Utforska alla 118 grundämnen. Sök efter namn, kemisk symbol eller atomnummer och se grundämnets grupp, period, atommassa och elektronkonfiguration.",
+      },
+      th: {
+        name: "ตารางธาตุแบบโต้ตอบ",
+        description:
+          "สำรวจธาตุเคมีทั้ง 118 ธาตุ ค้นหาด้วยชื่อธาตุ สัญลักษณ์ หรือเลขอะตอม แล้วดูหมู่ คาบ มวลอะตอม และการจัดเรียงอิเล็กตรอน",
+      },
+      tr: {
+        name: "Etkileşimli Periyodik Tablo",
+        description:
+          "118 kimyasal elementin tamamını keşfedin. Elementi adı, simgesi veya atom numarasıyla bulun. Grubunu, periyodunu, atom kütlesini ve elektron dizilimini inceleyin.",
+      },
+      vi: {
+        name: "Bảng tuần hoàn tương tác",
+        description:
+          "Khám phá 118 nguyên tố hóa học. Tìm theo tên, ký hiệu hoặc số hiệu nguyên tử để xem nhóm, chu kỳ, khối lượng nguyên tử và cấu hình electron.",
+      },
+      "zh-CN": {
+        name: "交互式元素周期表",
+        description:
+          "探索全部 118 种化学元素。按名称、符号或原子序数查找元素，查看其族、周期、原子质量和电子排布。",
+      },
+      "zh-TW": {
+        name: "互動式元素週期表",
+        description:
+          "查詢全部 118 種化學元素。輸入元素名稱、符號或原子序，查看所屬的族與週期、原子質量及電子組態。",
+      },
+    },
+  },
+  {
     slug: "pgp-key-generator",
     category: "network",
     icon: "lock",
