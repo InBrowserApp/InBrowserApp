@@ -648,6 +648,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cron-expression-parser",
   },
   {
+    category: "pdf",
+    name: "Cortar PDF",
+    slug: "crop-pdf",
+  },
+  {
     category: "image",
     name: "Criador de gráficos de ponto de cruz",
     slug: "cross-stitch-pattern-maker",

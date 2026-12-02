@@ -16632,6 +16632,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "crop-pdf",
+    category: "pdf",
+    icon: "crop",
+    tags: ["pdf", "crop", "trim", "white margins", "page edges", "scan"],
+    locales: {
+      ar: {
+        name: "قص هوامش PDF",
+        description:
+          "أزل الهوامش البيضاء من صفحات PDF تلقائيًا أو حدّد مقدار القص يدويًا. عاين النتيجة ونزّل ملف PDF جديدًا من متصفحك.",
+      },
+      de: {
+        name: "PDF beschneiden",
+        description:
+          "Entferne weiße Ränder von PDF-Seiten automatisch oder lege den Beschnitt genau fest. Prüfe das Ergebnis in der Vorschau und lade die zugeschnittene PDF direkt im Browser herunter.",
+      },
+      en: {
+        name: "Crop PDF",
+        description:
+          "Remove white margins from PDF pages automatically or set exact margins by hand. Preview the crop and download a new PDF in your browser.",
+      },
+      es: {
+        name: "Recortar PDF",
+        description:
+          "Elimina los márgenes blancos de las páginas de un PDF de forma automática o indica cuánto recortar de cada borde. Revisa la vista previa y descarga el PDF recortado desde tu navegador.",
+      },
+      fr: {
+        name: "Recadrer un PDF",
+        description:
+          "Supprimez automatiquement les marges blanches d’un PDF ou réglez le recadrage bord par bord. Vérifiez l’aperçu et téléchargez le PDF recadré depuis votre navigateur.",
+      },
+      he: {
+        name: "חיתוך PDF",
+        description:
+          "הסירו שוליים לבנים מעמודי PDF באופן אוטומטי או קבעו ידנית בדיוק כמה לחתוך. בדקו את התוצאה בתצוגה מקדימה והורידו קובץ PDF חדש מהדפדפן.",
+      },
+      hi: {
+        name: "PDF क्रॉप करें",
+        description:
+          "PDF पेजों के सफ़ेद मार्जिन अपने आप हटाएँ या तय करें कि हर किनारे से कितना काटना है। प्रीव्यू देखें और अपने ब्राउज़र में नई PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Pangkas PDF",
+        description:
+          "Hilangkan margin putih halaman PDF secara otomatis atau tentukan sendiri bagian yang ingin dipangkas. Lihat pratinjau dan unduh PDF baru dari browser.",
+      },
+      it: {
+        name: "Ritaglia PDF",
+        description:
+          "Rimuovi automaticamente i margini bianchi dalle pagine di un PDF o scegli quanto ritagliare da ogni lato. Controlla l’anteprima e scarica il PDF ritagliato dal browser.",
+      },
+      ja: {
+        name: "PDFをトリミング",
+        description:
+          "PDFの白い余白を自動で取り除くか、各辺の切り取り量を指定できます。スキャンした書類などの仕上がりをブラウザーで確認し、トリミング済みのPDFをダウンロードできます。",
+      },
+      ko: {
+        name: "PDF 자르기",
+        description:
+          "PDF 페이지의 흰 여백을 자동으로 제거하거나 각 가장자리에서 잘라낼 양을 지정하세요. 스캔 문서 등의 자르기 결과를 브라우저에서 미리 보고 새 PDF를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pangkas PDF",
+        description:
+          "Buang jidar putih daripada halaman PDF secara automatik atau tetapkan sendiri jumlah yang hendak dipangkas. Pratonton hasilnya dan muat turun PDF baharu dalam pelayar.",
+      },
+      nl: {
+        name: "PDF bijsnijden",
+        description:
+          "Verwijder witte marges van PDF-pagina’s automatisch of stel nauwkeurig in hoeveel eraf gaat. Bekijk het resultaat en download de bijgesneden PDF in je browser.",
+      },
+      no: {
+        name: "Beskjær PDF",
+        description:
+          "Fjern hvite marger fra PDF-sider automatisk, eller angi nøyaktig hvor mye du vil beskjære. Forhåndsvis resultatet og last ned en ny PDF i nettleseren.",
+      },
+      pl: {
+        name: "Przytnij PDF",
+        description:
+          "Usuń białe marginesy ze stron PDF automatycznie lub ustaw przycięcie ręcznie. Sprawdź podgląd i pobierz nowy PDF bezpośrednio w przeglądarce.",
+      },
+      pt: {
+        name: "Cortar PDF",
+        description:
+          "Remova automaticamente as margens brancas das páginas de um PDF ou defina quanto cortar de cada borda. Confira a prévia e baixe o PDF cortado no navegador.",
+      },
+      ru: {
+        name: "Обрезать PDF",
+        description:
+          "Уберите белые поля со страниц PDF автоматически или укажите точную обрезку вручную. Проверьте результат и скачайте новый PDF прямо в браузере.",
+      },
+      sv: {
+        name: "Beskär PDF",
+        description:
+          "Ta bort vita marginaler från PDF-sidor automatiskt eller ställ in beskärningen exakt. Förhandsgranska resultatet och ladda ner en ny PDF i webbläsaren.",
+      },
+      th: {
+        name: "ครอบตัด PDF",
+        description:
+          "ตัดขอบขาวของหน้า PDF อัตโนมัติหรือกำหนดระยะตัดขอบเอง ดูตัวอย่างผลลัพธ์แล้วดาวน์โหลด PDF ใหม่ได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "PDF Kırp",
+        description:
+          "PDF sayfalarındaki beyaz kenar boşluklarını otomatik kırpın veya kenarlardan ne kadar kesileceğini elle ayarlayın. Sonucu önizleyin ve yeni PDF’yi tarayıcınızda indirin.",
+      },
+      vi: {
+        name: "Cắt lề PDF",
+        description:
+          "Xóa lề trắng trên trang PDF, kể cả tài liệu quét. Tự động cắt hoặc nhập kích thước cần cắt ở từng cạnh, rồi xem trước và tải bản PDF mới ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "裁剪 PDF",
+        description:
+          "自动去除 PDF 页面白边，或手动设置各边的裁剪量。适用于扫描件等 PDF 文档，可直接在浏览器中预览并下载裁剪后的文件。",
+      },
+      "zh-TW": {
+        name: "裁切 PDF",
+        description:
+          "自動去除 PDF 頁面的白邊，也可手動設定每一邊的裁切量。適用於掃描檔等 PDF 文件，在瀏覽器中即可預覽並下載裁切後的檔案。",
+      },
+    },
+  },
+  {
     slug: "cross-stitch-pattern-maker",
     category: "image",
     icon: "layout-grid",

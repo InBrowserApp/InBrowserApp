@@ -648,6 +648,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cron-expression-parser",
   },
   {
+    category: "pdf",
+    name: "Przytnij PDF",
+    slug: "crop-pdf",
+  },
+  {
     category: "image",
     name: "Kreator wzorów haftu krzyżykowego",
     slug: "cross-stitch-pattern-maker",

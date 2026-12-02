@@ -11870,6 +11870,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "crop-pdf",
+    language: "ar",
+  },
+  {
+    slug: "crop-pdf",
+    language: "de",
+  },
+  {
+    slug: "crop-pdf",
+    language: "en",
+  },
+  {
+    slug: "crop-pdf",
+    language: "es",
+  },
+  {
+    slug: "crop-pdf",
+    language: "fr",
+  },
+  {
+    slug: "crop-pdf",
+    language: "he",
+  },
+  {
+    slug: "crop-pdf",
+    language: "hi",
+  },
+  {
+    slug: "crop-pdf",
+    language: "id",
+  },
+  {
+    slug: "crop-pdf",
+    language: "it",
+  },
+  {
+    slug: "crop-pdf",
+    language: "ja",
+  },
+  {
+    slug: "crop-pdf",
+    language: "ko",
+  },
+  {
+    slug: "crop-pdf",
+    language: "ms",
+  },
+  {
+    slug: "crop-pdf",
+    language: "nl",
+  },
+  {
+    slug: "crop-pdf",
+    language: "no",
+  },
+  {
+    slug: "crop-pdf",
+    language: "pl",
+  },
+  {
+    slug: "crop-pdf",
+    language: "pt",
+  },
+  {
+    slug: "crop-pdf",
+    language: "ru",
+  },
+  {
+    slug: "crop-pdf",
+    language: "sv",
+  },
+  {
+    slug: "crop-pdf",
+    language: "th",
+  },
+  {
+    slug: "crop-pdf",
+    language: "tr",
+  },
+  {
+    slug: "crop-pdf",
+    language: "vi",
+  },
+  {
+    slug: "crop-pdf",
+    language: "zh-CN",
+  },
+  {
+    slug: "crop-pdf",
+    language: "zh-TW",
+  },
+  {
     slug: "cross-stitch-pattern-maker",
     language: "ar",
   },

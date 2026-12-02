@@ -1,0 +1,4 @@
+{
+  "name": "PDF beschneiden",
+  "description": "Entferne weiße Ränder von PDF-Seiten automatisch oder lege den Beschnitt genau fest. Prüfe das Ergebnis in der Vorschau und lade die zugeschnittene PDF direkt im Browser herunter."
+}
