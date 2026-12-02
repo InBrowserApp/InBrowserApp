@@ -1,0 +1,31 @@
+{
+  "photo": "照片",
+  "choosePhoto": "选择照片",
+  "photoFormats": "JPEG、PNG、WebP",
+  "lut": "3D LUT",
+  "chooseLut": "选择 .cube LUT",
+  "lutFormats": "仅含一张 3D 表的 .cube 文件",
+  "example": "试用示例",
+  "strength": "强度",
+  "preview": "调色前后对比",
+  "empty": "选择一张照片和一个 .cube LUT，开始对比。",
+  "needLut": "选择 .cube LUT 后即可预览调色效果。",
+  "original": "原图",
+  "graded": "应用 LUT 后",
+  "split": "对比分隔线位置",
+  "loading": "正在准备预览…",
+  "photoError": "无法读取这张照片。请选择 JPEG、PNG 或 WebP 格式的静态图片。",
+  "invalidLut": "无法读取此 .cube 文件。请检查文件头和颜色表。",
+  "unsupportedLut": "请选择只包含一张 3D 表的 .cube LUT，每个颜色通道需有 2–65 个采样点。",
+  "previewError": "无法生成预览。请试试其他照片或 LUT。",
+  "article": {
+    "startTitle": "在照片上预览 3D LUT",
+    "startBody": "选择一张 JPEG、PNG 或 WebP 照片，打开一个 3D .cube LUT。把分隔线拖到阴影、肤色或高光等区域，对比原图和调色后图像。将强度设为 100% 可查看完整效果，降低强度则会将调色效果与原图混合。也可以加载示例，熟悉这些控件。",
+    "modelTitle": "3D LUT 如何改变颜色",
+    "modelBody": "3D 查找表将每一组输入的红、绿、蓝值映射为一种新颜色。预览会在表中相邻的采样值之间插值，因此采样点之间的颜色也能平滑过渡。一个 LUT 可以同时改变对比度、饱和度和不同颜色之间的平衡。",
+    "colorSpaceTitle": "选择适合输入色彩空间的 LUT",
+    "colorSpaceBody": "此预览会将照片解码为 SDR sRGB 图像。请选择为这种输入设计的 LUT。相机 Log LUT 需要匹配的 Log 曲线和色域，直接用在普通照片上，画面可能过暗、过亮或过于饱和。确定调色方案前，可以多对比几个区域。",
+    "formatTitle": "支持的 .cube 文件",
+    "formatBody": "支持仅含一张 3D 表的 .cube 文件，每个颜色通道可有 2–65 个采样点。编辑器会读取文件中声明的输入范围。如果文件没有声明，则使用标准的 0–1 范围。照片和 LUT 都在浏览器中处理。"
+  }
+}

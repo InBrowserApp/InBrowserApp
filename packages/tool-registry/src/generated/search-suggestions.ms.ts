@@ -1903,6 +1903,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lossless-audio-converter",
   },
   {
+    category: "image",
+    name: "Pratonton LUT",
+    slug: "lut-preview",
+  },
+  {
     category: "network",
     name: "Carian Blok Alamat MAC",
     slug: "mac-address-block-lookup",

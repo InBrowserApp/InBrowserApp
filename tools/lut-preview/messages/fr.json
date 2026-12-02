@@ -1,0 +1,31 @@
+{
+  "photo": "Photo",
+  "choosePhoto": "Choisir une photo",
+  "photoFormats": "JPEG, PNG, WebP",
+  "lut": "LUT 3D",
+  "chooseLut": "Choisir une LUT .cube",
+  "lutFormats": "Un fichier LUT 3D .cube",
+  "example": "Essayer un exemple",
+  "strength": "Intensité",
+  "preview": "Comparaison de la photo",
+  "empty": "Choisissez une photo et une LUT .cube pour voir l’avant/après.",
+  "needLut": "Choisissez une LUT .cube pour voir l’étalonnage.",
+  "original": "Original",
+  "graded": "Avec LUT",
+  "split": "Position du séparateur",
+  "loading": "Préparation de l’aperçu…",
+  "photoError": "Impossible de lire cette photo. Choisissez une image fixe JPEG, PNG ou WebP.",
+  "invalidLut": "Impossible de lire ce fichier .cube. Vérifiez son en-tête et sa table de couleurs.",
+  "unsupportedLut": "Choisissez un seul fichier LUT 3D .cube avec 2–65 points par canal.",
+  "previewError": "Impossible de préparer l’aperçu. Essayez une autre photo ou LUT.",
+  "article": {
+    "startTitle": "Prévisualiser une LUT 3D sur une photo",
+    "startBody": "Choisissez une photo JPEG, PNG ou WebP et ouvrez une LUT 3D .cube. Faites glisser le séparateur sur les ombres, les tons chair ou les hautes lumières pour comparer l’original à l’image étalonnée. Réglez l’intensité à 100% pour voir l’effet complet ou réduisez-la pour le mélanger à l’original. Essayez l’exemple pour découvrir les réglages.",
+    "modelTitle": "Comment une LUT 3D modifie les couleurs",
+    "modelBody": "Une table de correspondance 3D associe une nouvelle couleur à chaque combinaison de rouge, de vert et de bleu en entrée. L’aperçu interpole les valeurs voisines de la table, ce qui assure une transition progressive entre les couleurs échantillonnées. Une LUT peut modifier en même temps le contraste, la saturation et l’équilibre des couleurs.",
+    "colorSpaceTitle": "Choisir une LUT adaptée à l’espace colorimétrique d’entrée",
+    "colorSpaceBody": "Pour cet aperçu, les photos sont décodées en sRGB à plage dynamique standard (SDR). Choisissez une LUT conçue pour cette entrée. Les LUT destinées aux profils log de caméra attendent le profil log et le gamut correspondants. Le résultat peut donc être trop sombre, trop clair ou trop saturé sur une photo ordinaire. Comparez plusieurs zones de l’image avant de choisir un rendu.",
+    "formatTitle": "Fichiers .cube pris en charge",
+    "formatBody": "Ouvrez un fichier .cube contenant une seule table 3D avec 2–65 points par canal de couleur. L’outil lit les plages d’entrée déclarées ou utilise la plage standard 0–1 en l’absence de valeurs déclarées. Les photos et les LUT sont traitées dans votre navigateur."
+  }
+}

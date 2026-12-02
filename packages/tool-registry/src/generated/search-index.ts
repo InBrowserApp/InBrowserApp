@@ -48710,6 +48710,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "lut-preview",
+    category: "image",
+    icon: "split",
+    tags: [
+      "lut",
+      "cube lut",
+      "3d lut",
+      "color grading",
+      "before and after",
+      "photo color",
+    ],
+    locales: {
+      ar: {
+        name: "معاينة تأثير LUT",
+        description:
+          "عاين تأثير جدول LUT ثلاثي الأبعاد بامتداد ‎.cube على صورة. اضبط شدّة معالجة الألوان واسحب الفاصل لمقارنة الصورة الأصلية بالصورة بعد تطبيق التأثير.",
+      },
+      de: {
+        name: "LUT-Vorschau",
+        description:
+          "Teste eine 3D-LUT im .cube-Format auf einem Foto. Passe die Stärke an und verschiebe die Trennlinie, um Original und Farblook direkt zu vergleichen.",
+      },
+      en: {
+        name: "LUT Preview",
+        description:
+          "Preview a 3D .cube LUT on a photo. Adjust the color grade strength and drag a before-and-after split to compare your original and graded image.",
+      },
+      es: {
+        name: "Vista previa de LUT",
+        description:
+          "Prueba una LUT 3D .cube en una foto. Ajusta la intensidad de la gradación de color y arrastra el divisor para comparar la imagen original con la ajustada.",
+      },
+      fr: {
+        name: "Aperçu LUT",
+        description:
+          "Prévisualisez une LUT 3D .cube sur une photo. Réglez l’intensité de l’étalonnage et déplacez le séparateur pour comparer la photo d’origine et l’image étalonnée.",
+      },
+      he: {
+        name: "תצוגה מקדימה של LUT",
+        description:
+          "החילו על תמונה LUT תלת־ממדי מקובץ ‎.cube בתצוגה מקדימה. שנו את עוצמת דירוג הצבעים וגררו את קו ההפרדה כדי להשוות בין המקור לתוצאה.",
+      },
+      hi: {
+        name: "LUT प्रीव्यू",
+        description:
+          "फ़ोटो पर 3D .cube LUT का असर देखें। कलर ग्रेडिंग की मात्रा बदलें और तुलना की रेखा खिसकाकर मूल फ़ोटो और LUT का नतीजा साथ देखें।",
+      },
+      id: {
+        name: "Pratinjau LUT",
+        description:
+          "Lihat hasil penerapan LUT 3D .cube pada foto. Atur intensitas grading warna dan geser garis pemisah untuk membandingkan foto asli dengan hasilnya.",
+      },
+      it: {
+        name: "Anteprima LUT",
+        description:
+          "Prova una LUT 3D .cube su una foto. Regola l’intensità della correzione colore e trascina il divisore per confrontare l’immagine originale con quella elaborata.",
+      },
+      ja: {
+        name: "LUTプレビュー",
+        description:
+          "写真に3D .cube LUTを適用して色味をプレビュー。LUTの強さを調整し、境界線をドラッグして元画像と適用後の画像を比較できます。",
+      },
+      ko: {
+        name: "LUT 미리보기",
+        description:
+          "사진에 3D .cube LUT를 적용해 미리 보세요. 색 보정 강도를 조절하고 비교선을 끌어 원본과 보정 결과를 나란히 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pratonton LUT",
+        description:
+          "Pratonton LUT 3D .cube pada foto. Laraskan keamatan penggredan warna dan seret garis pemisah untuk membandingkan foto asal dengan hasilnya.",
+      },
+      nl: {
+        name: "LUT-voorvertoner",
+        description:
+          "Bekijk een 3D-LUT in .cube-formaat op een foto. Pas de sterkte aan en verschuif de scheidslijn tussen de originele en bewerkte foto.",
+      },
+      no: {
+        name: "Forhåndsvis LUT",
+        description:
+          "Prøv en 3D-LUT i .cube-format på et foto. Juster intensiteten og dra skillelinjen for å sammenligne originalen med det fargegraderte bildet.",
+      },
+      pl: {
+        name: "Podgląd LUT",
+        description:
+          "Sprawdź na zdjęciu efekt tablicy 3D LUT w formacie .cube. Dostosuj intensywność i przesuń linię podziału, aby porównać oryginał ze zdjęciem po obróbce kolorystycznej.",
+      },
+      pt: {
+        name: "Prévia de LUT",
+        description:
+          "Teste uma LUT 3D .cube em uma foto. Ajuste a intensidade da gradação de cores e arraste o divisor para comparar a imagem original com o resultado.",
+      },
+      ru: {
+        name: "Предпросмотр LUT",
+        description:
+          "Примените 3D LUT в формате .cube к фотографии. Настройте интенсивность и перемещайте разделитель, чтобы сравнить оригинал с результатом цветокоррекции.",
+      },
+      sv: {
+        name: "Förhandsgranska LUT",
+        description:
+          "Testa en 3D-LUT i .cube-format på ett foto. Justera intensiteten och dra skiljelinjen för att jämföra originalet med den färggraderade bilden.",
+      },
+      th: {
+        name: "ดูตัวอย่าง LUT",
+        description:
+          "ดูตัวอย่าง 3D LUT จากไฟล์ .cube บนภาพถ่าย ปรับระดับการเกรดสีแล้วลากเส้นแบ่งเพื่อเปรียบเทียบภาพต้นฉบับกับภาพที่ปรับสีแล้ว",
+      },
+      tr: {
+        name: "LUT Önizlemesi",
+        description:
+          "3B .cube LUT'un bir fotoğraftaki etkisini görün. Renk derecelendirme yoğunluğunu ayarlayın ve ayırıcıyı sürükleyerek orijinal görüntüyü LUT uygulanmış hâliyle karşılaştırın.",
+      },
+      vi: {
+        name: "Xem trước LUT",
+        description:
+          "Xem trước hiệu ứng của LUT 3D .cube trên ảnh. Chỉnh mức áp dụng rồi kéo đường chia để so sánh ảnh gốc với ảnh đã chỉnh màu.",
+      },
+      "zh-CN": {
+        name: "LUT 调色预览",
+        description:
+          "在照片上预览 3D .cube LUT 的调色效果。调节强度，拖动对比分隔线，查看原图与调色后图像的差异。",
+      },
+      "zh-TW": {
+        name: "LUT 調色預覽",
+        description:
+          "在照片上預覽 3D .cube LUT 的調色效果。調整強度並拖曳分隔線，比較原圖和套用 LUT 後的影像。",
+      },
+    },
+  },
+  {
     slug: "mac-address-block-lookup",
     category: "network",
     icon: "blocks",

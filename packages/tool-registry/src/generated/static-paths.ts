@@ -34962,6 +34962,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "lut-preview",
+    language: "ar",
+  },
+  {
+    slug: "lut-preview",
+    language: "de",
+  },
+  {
+    slug: "lut-preview",
+    language: "en",
+  },
+  {
+    slug: "lut-preview",
+    language: "es",
+  },
+  {
+    slug: "lut-preview",
+    language: "fr",
+  },
+  {
+    slug: "lut-preview",
+    language: "he",
+  },
+  {
+    slug: "lut-preview",
+    language: "hi",
+  },
+  {
+    slug: "lut-preview",
+    language: "id",
+  },
+  {
+    slug: "lut-preview",
+    language: "it",
+  },
+  {
+    slug: "lut-preview",
+    language: "ja",
+  },
+  {
+    slug: "lut-preview",
+    language: "ko",
+  },
+  {
+    slug: "lut-preview",
+    language: "ms",
+  },
+  {
+    slug: "lut-preview",
+    language: "nl",
+  },
+  {
+    slug: "lut-preview",
+    language: "no",
+  },
+  {
+    slug: "lut-preview",
+    language: "pl",
+  },
+  {
+    slug: "lut-preview",
+    language: "pt",
+  },
+  {
+    slug: "lut-preview",
+    language: "ru",
+  },
+  {
+    slug: "lut-preview",
+    language: "sv",
+  },
+  {
+    slug: "lut-preview",
+    language: "th",
+  },
+  {
+    slug: "lut-preview",
+    language: "tr",
+  },
+  {
+    slug: "lut-preview",
+    language: "vi",
+  },
+  {
+    slug: "lut-preview",
+    language: "zh-CN",
+  },
+  {
+    slug: "lut-preview",
+    language: "zh-TW",
+  },
+  {
     slug: "mac-address-block-lookup",
     language: "ar",
   },

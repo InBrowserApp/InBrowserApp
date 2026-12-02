@@ -1903,6 +1903,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lossless-audio-converter",
   },
   {
+    category: "image",
+    name: "תצוגה מקדימה של LUT",
+    slug: "lut-preview",
+  },
+  {
     category: "network",
     name: "חיפוש בלוקים של כתובות MAC",
     slug: "mac-address-block-lookup",

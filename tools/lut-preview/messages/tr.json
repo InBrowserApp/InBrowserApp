@@ -1,0 +1,31 @@
+{
+  "photo": "Fotoğraf",
+  "choosePhoto": "Fotoğraf seç",
+  "photoFormats": "JPEG, PNG, WebP",
+  "lut": "3B LUT",
+  "chooseLut": ".cube LUT seç",
+  "lutFormats": "Tek bir 3B .cube dosyası",
+  "example": "Örneği dene",
+  "strength": "Yoğunluk",
+  "preview": "Fotoğraf karşılaştırması",
+  "empty": "Karşılaştırmak için bir fotoğraf ve .cube LUT seçin.",
+  "needLut": "Renk derecelendirmesini görmek için bir .cube LUT seçin.",
+  "original": "Orijinal",
+  "graded": "LUT uygulanmış",
+  "split": "Ayırıcının konumu",
+  "loading": "Önizleme hazırlanıyor…",
+  "photoError": "Fotoğraf okunamadı. JPEG, PNG veya WebP biçiminde bir durağan görüntü seçin.",
+  "invalidLut": "Bu .cube dosyası okunamadı. Dosya başlığını ve renk tablosunu kontrol edin.",
+  "unsupportedLut": "Renk kanalı başına 2–65 nokta içeren tek bir 3B .cube LUT seçin.",
+  "previewError": "Önizleme hazırlanamadı. Başka bir fotoğraf veya LUT deneyin.",
+  "article": {
+    "startTitle": "Bir fotoğrafta 3B LUT önizlemesi yapın",
+    "startBody": "JPEG, PNG veya WebP biçiminde bir fotoğraf seçin ve 3B .cube LUT açın. Orijinal fotoğraf ile LUT uygulanmış hâlini karşılaştırmak için ayırıcıyı gölgeler, ten tonları veya parlak alanlar üzerinde sürükleyin. Etkiyi tam uygulamak için “Yoğunluk” değerini %100 yapın. Görünümü orijinal fotoğrafla harmanlamak için yoğunluğu azaltın. Kontrolleri tanımak için örneği deneyin.",
+    "modelTitle": "3B LUT renkleri nasıl değiştirir?",
+    "modelBody": "3B renk arama tablosu, girişteki her kırmızı, yeşil ve mavi değer bileşimini yeni bir renkle eşleştirir. Önizleme, tablodaki komşu değerleri harmanlar. Böylece tablodaki örneklerin arasında kalan renkler yumuşak bir geçişle değişir. Bir LUT kontrastı, doygunluğu ve tek tek renklerin dengesini bir arada değiştirebilir.",
+    "colorSpaceTitle": "Giriş renk uzayına uygun bir LUT seçin",
+    "colorSpaceBody": "Önizleme için fotoğrafların kodu SDR sRGB olarak çözülür. Bu girişe uygun bir LUT seçin. Kameranın Log çekimleri için hazırlanan LUT'lar, kendilerine uygun Log profili ve renk gamını bekler. Bu LUT'lar normal bir fotoğrafa uygulandığında görüntü fazla karanlık, parlak veya doygun görünebilir. Bir görünüme karar vermeden önce görüntünün birkaç bölgesini karşılaştırın.",
+    "formatTitle": "Desteklenen .cube dosyaları",
+    "formatBody": "Renk kanalı başına 2–65 nokta içeren tek bir 3B .cube tablosu açın. Düzenleyici, belirtildiyse dosyadaki giriş aralıklarını okur, aksi durumda standart 0–1 aralığını kullanır. Fotoğraflar ve LUT'lar tarayıcınızda işlenir."
+  }
+}

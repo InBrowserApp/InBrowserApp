@@ -1,0 +1,31 @@
+{
+  "photo": "Photo",
+  "choosePhoto": "Choose photo",
+  "photoFormats": "JPEG, PNG, WebP",
+  "lut": "3D LUT",
+  "chooseLut": "Choose .cube LUT",
+  "lutFormats": "Single 3D .cube file",
+  "example": "Try an example",
+  "strength": "Strength",
+  "preview": "Photo comparison",
+  "empty": "Choose a photo and a .cube LUT to compare.",
+  "needLut": "Choose a .cube LUT to see the color grade.",
+  "original": "Original",
+  "graded": "With LUT",
+  "split": "Split position",
+  "loading": "Preparing preview…",
+  "photoError": "Could not read this photo. Choose a JPEG, PNG, or WebP still image.",
+  "invalidLut": "Could not read this .cube file. Check its header and color table.",
+  "unsupportedLut": "Choose a single 3D .cube LUT with 2–65 points per channel.",
+  "previewError": "Could not prepare the preview. Try another photo or LUT.",
+  "article": {
+    "startTitle": "Preview a 3D LUT on a photo",
+    "startBody": "Choose a JPEG, PNG, or WebP photo and open a 3D .cube LUT. Drag the divider over details such as shadows, skin tones, or highlights to compare the original and graded image. Set Strength to 100% for the full look or reduce it to blend the grade with the original. Try the example to see how the controls work.",
+    "modelTitle": "How a 3D LUT changes color",
+    "modelBody": "A 3D lookup table maps each input red, green, and blue combination to a new color. The preview blends between neighboring values in the table, so colors between its samples change smoothly. A LUT can change contrast, saturation, and the balance of individual colors together.",
+    "colorSpaceTitle": "Choose a LUT for your input color space",
+    "colorSpaceBody": "Photos are decoded to SDR sRGB for this preview. Choose a LUT intended for that input. Camera log LUTs expect their matching log profile and gamut, so they may look too dark, bright, or saturated on a regular photo. Compare several parts of the image before choosing a look.",
+    "formatTitle": "Supported .cube files",
+    "formatBody": "Open single 3D .cube tables with 2–65 points per color channel. The editor reads the declared input ranges, or uses the standard 0–1 range when none are present. Photos and LUTs are processed in your browser."
+  }
+}
