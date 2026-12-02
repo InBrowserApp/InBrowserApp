@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Video kiezen",
+  "changeFile": "Andere video kiezen",
+  "dropHint": "of sleep hier een video naartoe",
+  "privacy": "Je video blijft op dit apparaat.",
+  "target": "Gewenste bestandsgrootte",
+  "megabytes": "MB",
+  "targetHint": "Het geëxporteerde MP4-bestand blijft binnen deze limiet.",
+  "original": "Oorspronkelijke grootte",
+  "output": "Grootte na export",
+  "compress": "Video comprimeren",
+  "processing": "Video wordt gecomprimeerd…",
+  "cancel": "Annuleren",
+  "ready": "MP4-bestand is klaar",
+  "unchanged": "Dit MP4-bestand is al klein genoeg.",
+  "preview": "Voorvertoning van de geëxporteerde video",
+  "download": "MP4 downloaden",
+  "invalidTarget": "Voer een bestandsgrootte groter dan nul in.",
+  "tooSmall": "Deze video kan niet tot die grootte worden gecomprimeerd. Verhoog de limiet of kort de video eerst in.",
+  "failed": "De video kon niet worden gecomprimeerd. Probeer een ander MP4-, MOV-, WebM-, MKV- of AVI-bestand."
+}

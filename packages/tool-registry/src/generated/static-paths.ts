@@ -9110,6 +9110,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "chess-board-editor",
+    language: "ar",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "de",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "en",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "es",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "fr",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "he",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "hi",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "id",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "it",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "ja",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "ko",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "ms",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "nl",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "no",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "pl",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "pt",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "ru",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "sv",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "th",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "tr",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "vi",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "chinese-lunar-calendar-converter",
     language: "ar",
   },
@@ -11591,6 +11683,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "cron-expression-parser",
+    language: "zh-TW",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "ar",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "de",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "en",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "es",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "fr",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "he",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "hi",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "id",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "it",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "ja",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "ko",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "ms",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "nl",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "no",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "pl",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "pt",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "ru",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "sv",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "th",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "tr",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "vi",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
     language: "zh-TW",
   },
   {
@@ -22450,6 +22634,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "guitar-tab-editor",
+    language: "ar",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "de",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "en",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "es",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "fr",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "he",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "hi",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "id",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "it",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "ja",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "ko",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "ms",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "nl",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "no",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "pl",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "pt",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "ru",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "sv",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "th",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "tr",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "vi",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "har-analyzer",
     language: "ar",
   },
@@ -27418,6 +27694,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ipa-keyboard",
+    language: "ar",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "de",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "en",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "es",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "fr",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "he",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "hi",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "id",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "it",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "ja",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "ko",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "ms",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "nl",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "no",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "pl",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "pt",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "ru",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "sv",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "th",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "tr",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "vi",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "zh-CN",
+  },
+  {
+    slug: "ipa-keyboard",
+    language: "zh-TW",
+  },
+  {
     slug: "ipa-metadata-viewer",
     language: "ar",
   },
@@ -32015,6 +32383,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "local-network-file-transfer",
+    language: "zh-TW",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "ar",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "de",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "en",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "es",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "fr",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "he",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "hi",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "id",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "it",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "ja",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "ko",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "ms",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "nl",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "no",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "pl",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "pt",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "ru",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "sv",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "th",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "tr",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "vi",
+  },
+  {
+    slug: "logic-circuit-simulator",
+    language: "zh-CN",
+  },
+  {
+    slug: "logic-circuit-simulator",
     language: "zh-TW",
   },
   {
@@ -42687,6 +43147,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "placeholder-image-generator",
+    language: "zh-TW",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "ar",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "de",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "en",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "es",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "fr",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "he",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "hi",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "id",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "it",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "ja",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "ko",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "ms",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "nl",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "no",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "pl",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "pt",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "ru",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "sv",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "th",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "tr",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "vi",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
     language: "zh-TW",
   },
   {
@@ -57683,6 +58235,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "video-audio-extractor",
+    language: "zh-TW",
+  },
+  {
+    slug: "video-compressor",
+    language: "ar",
+  },
+  {
+    slug: "video-compressor",
+    language: "de",
+  },
+  {
+    slug: "video-compressor",
+    language: "en",
+  },
+  {
+    slug: "video-compressor",
+    language: "es",
+  },
+  {
+    slug: "video-compressor",
+    language: "fr",
+  },
+  {
+    slug: "video-compressor",
+    language: "he",
+  },
+  {
+    slug: "video-compressor",
+    language: "hi",
+  },
+  {
+    slug: "video-compressor",
+    language: "id",
+  },
+  {
+    slug: "video-compressor",
+    language: "it",
+  },
+  {
+    slug: "video-compressor",
+    language: "ja",
+  },
+  {
+    slug: "video-compressor",
+    language: "ko",
+  },
+  {
+    slug: "video-compressor",
+    language: "ms",
+  },
+  {
+    slug: "video-compressor",
+    language: "nl",
+  },
+  {
+    slug: "video-compressor",
+    language: "no",
+  },
+  {
+    slug: "video-compressor",
+    language: "pl",
+  },
+  {
+    slug: "video-compressor",
+    language: "pt",
+  },
+  {
+    slug: "video-compressor",
+    language: "ru",
+  },
+  {
+    slug: "video-compressor",
+    language: "sv",
+  },
+  {
+    slug: "video-compressor",
+    language: "th",
+  },
+  {
+    slug: "video-compressor",
+    language: "tr",
+  },
+  {
+    slug: "video-compressor",
+    language: "vi",
+  },
+  {
+    slug: "video-compressor",
+    language: "zh-CN",
+  },
+  {
+    slug: "video-compressor",
     language: "zh-TW",
   },
   {

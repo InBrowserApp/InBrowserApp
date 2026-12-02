@@ -1,0 +1,21 @@
+{
+  "play": "Abspielen",
+  "stop": "Stopp",
+  "tempo": "Tempo (BPM)",
+  "tuning": "Stimmung",
+  "standard": "Standard",
+  "dropD": "Drop D",
+  "undo": "Rückgängig",
+  "newTab": "Neue Tabulatur",
+  "addBar": "Takt hinzufügen",
+  "removeBar": "Letzten Takt entfernen",
+  "copy": "Tabulatur kopieren",
+  "copied": "Tabulatur kopiert",
+  "copyError": "Die Tabulatur konnte nicht kopiert werden. Lade sie als Textdatei herunter.",
+  "download": ".txt herunterladen",
+  "bar": "Takt {bar}",
+  "cell": "Takt {bar}, Position {step}, Saite {string}",
+  "editHint": "Wähle ein Feld und gib eine Bundnummer von 0 bis 24 ein. Mit den Pfeiltasten wechselst du das Feld, mit Entf löschst du eine Note.",
+  "rhythm": "4/4-Takt · Achtelraster",
+  "audioError": "Die Wiedergabe konnte nicht starten. Wähle erneut „Abspielen“."
+}

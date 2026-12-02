@@ -1,0 +1,38 @@
+{
+  "parts": {
+    "input": "Suis masukan",
+    "output": "Penunjuk keluaran",
+    "and": "Get DAN (AND)",
+    "or": "Get ATAU (OR)",
+    "xor": "Get XOR",
+    "not": "Get TAK (NOT)",
+    "nand": "Get TAK DAN (NAND)",
+    "nor": "Get TAK ATAU (NOR)",
+    "xnor": "Get XNOR"
+  },
+  "examples": {
+    "half": "Penambah separuh",
+    "full": "Penambah penuh",
+    "blank": "Litar kosong"
+  },
+  "component": "Komponen",
+  "add": "Tambah",
+  "example": "Contoh",
+  "undo": "Buat asal",
+  "board": "Papan litar",
+  "empty": "Tambah suis masukan, get logik dan penunjuk keluaran untuk membina litar pertama anda.",
+  "hint": "Tukar kedudukan suis untuk menguji litar. Untuk menyambungkan wayar, pilih pin keluaran, kemudian pin masukan.",
+  "from": "Menyambungkan wayar dari {node}. Pilih pin masukan.",
+  "wire": "Wayar dari {source} ke {target}.",
+  "disconnect": "Putuskan sambungan",
+  "cancel": "Batal",
+  "cycle": "Wayar ini akan membentuk gelung suap balik. Pilih pin masukan lain.",
+  "inputPin": "Pin masukan {pin} pada {node}",
+  "outputPin": "Pin keluaran pada {node}",
+  "connectedPin": "{pin}, disambungkan ke {source}",
+  "toggle": "Tukar masukan {node}",
+  "remove": "Buang {node}",
+  "outputValue": "Nilai keluaran {node}",
+  "unknown": "Tidak diketahui",
+  "scroll": "Tatal papan untuk melihat bahagian litar yang lain."
+}

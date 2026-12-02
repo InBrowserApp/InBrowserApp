@@ -498,6 +498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "misc",
+    name: "Trình chỉnh sửa bàn cờ vua (FEN / PGN)",
+    slug: "chess-board-editor",
+  },
+  {
     category: "time",
     name: "Đổi ngày dương lịch và âm lịch Trung Quốc",
     slug: "chinese-lunar-calendar-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Trình phân tích biểu thức cron",
     slug: "cron-expression-parser",
+  },
+  {
+    category: "image",
+    name: "Công cụ tạo mẫu thêu chữ thập",
+    slug: "cross-stitch-pattern-maker",
   },
   {
     category: "network",
@@ -1223,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "guitar-chord-finder",
   },
   {
+    category: "music",
+    name: "Trình soạn tab guitar",
+    slug: "guitar-tab-editor",
+  },
+  {
     category: "network",
     name: "Trình phân tích mạng HAR",
     slug: "har-analyzer",
@@ -1493,6 +1508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ip-range-to-cidr-converter",
   },
   {
+    category: "text",
+    name: "Bàn phím IPA",
+    slug: "ipa-keyboard",
+  },
+  {
     category: "developer",
     name: "Trình xem siêu dữ liệu IPA",
     slug: "ipa-metadata-viewer",
@@ -1741,6 +1761,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Truyền tệp qua mạng nội bộ",
     slug: "local-network-file-transfer",
+  },
+  {
+    category: "developer",
+    name: "Trình mô phỏng mạch logic",
+    slug: "logic-circuit-simulator",
   },
   {
     category: "text",
@@ -2321,6 +2346,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Trình tạo ảnh giữ chỗ",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "Trình chuyển đổi PLY sang STL hoặc OBJ",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",
@@ -3136,6 +3166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Trình trích xuất âm thanh từ video",
     slug: "video-audio-extractor",
+  },
+  {
+    category: "video",
+    name: "Nén video",
+    slug: "video-compressor",
   },
   {
     category: "video",

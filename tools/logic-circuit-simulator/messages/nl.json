@@ -1,0 +1,38 @@
+{
+  "parts": {
+    "input": "Ingangsschakelaar",
+    "output": "Uitgangsindicator",
+    "and": "AND-poort",
+    "or": "OR-poort",
+    "xor": "XOR-poort",
+    "not": "NOT-poort",
+    "nand": "NAND-poort",
+    "nor": "NOR-poort",
+    "xnor": "XNOR-poort"
+  },
+  "examples": {
+    "half": "Halve opteller",
+    "full": "Volledige opteller",
+    "blank": "Lege schakeling"
+  },
+  "component": "Onderdeel",
+  "add": "Toevoegen",
+  "example": "Voorbeelden",
+  "undo": "Ongedaan maken",
+  "board": "Werkvlak",
+  "empty": "Voeg een ingangsschakelaar, een logische poort en een uitgangsindicator toe om je eerste schakeling te bouwen.",
+  "hint": "Zet een schakelaar om om de schakeling te testen. Kies eerst een uitgangspin en dan een ingangspin om een verbinding te maken.",
+  "from": "Uitgang van {node} geselecteerd. Kies een ingangspin.",
+  "wire": "Verbinding van {source} naar {target}.",
+  "disconnect": "Loskoppelen",
+  "cancel": "Annuleren",
+  "cycle": "Met deze verbinding zou een terugkoppellus ontstaan. Kies een andere ingangspin.",
+  "inputPin": "Ingang {pin} van {node}",
+  "outputPin": "Uitgangspin van {node}",
+  "connectedPin": "{pin}, verbonden met {source}",
+  "toggle": "Ingang {node} omschakelen",
+  "remove": "{node} verwijderen",
+  "outputValue": "Uitgangswaarde van {node}",
+  "unknown": "Onbekend",
+  "scroll": "Scrol in het werkvlak om meer van de schakeling te zien."
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih video",
+  "changeFile": "Gantikan video",
+  "dropHint": "atau seret dan lepaskan video di sini",
+  "privacy": "Video anda kekal pada peranti ini.",
+  "target": "Saiz fail sasaran",
+  "megabytes": "MB",
+  "targetHint": "Saiz MP4 yang dieksport tidak akan melebihi had ini.",
+  "original": "Saiz asal",
+  "output": "Saiz fail eksport",
+  "compress": "Mampatkan video",
+  "processing": "Memampatkan video…",
+  "cancel": "Batal",
+  "ready": "MP4 sedia dimuat turun",
+  "unchanged": "MP4 ini sudah memenuhi had saiz sasaran.",
+  "preview": "Pratonton video yang dieksport",
+  "download": "Muat turun MP4",
+  "invalidTarget": "Masukkan saiz fail yang lebih besar daripada sifar.",
+  "tooSmall": "Video ini tidak dapat dimampatkan kepada saiz tersebut. Naikkan saiz sasaran atau pangkas video dahulu.",
+  "failed": "Video ini tidak dapat dimampatkan. Cuba fail MP4, MOV, WebM, MKV atau AVI yang lain."
+}

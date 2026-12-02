@@ -498,6 +498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "misc",
+    name: "Schaakbordeditor (FEN en PGN)",
+    slug: "chess-board-editor",
+  },
+  {
     category: "time",
     name: "Datumomrekenaar voor de Chinese maankalender",
     slug: "chinese-lunar-calendar-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Cron-expressieparser",
     slug: "cron-expression-parser",
+  },
+  {
+    category: "image",
+    name: "Kruissteekpatroon maken",
+    slug: "cross-stitch-pattern-maker",
   },
   {
     category: "network",
@@ -1223,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "guitar-chord-finder",
   },
   {
+    category: "music",
+    name: "Editor voor gitaartabulatuur",
+    slug: "guitar-tab-editor",
+  },
+  {
     category: "network",
     name: "HAR-netwerkanalysator",
     slug: "har-analyzer",
@@ -1493,6 +1508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ip-range-to-cidr-converter",
   },
   {
+    category: "text",
+    name: "IPA-toetsenbord",
+    slug: "ipa-keyboard",
+  },
+  {
     category: "developer",
     name: "Viewer voor IPA-metagegevens",
     slug: "ipa-metadata-viewer",
@@ -1741,6 +1761,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Bestandsoverdracht via lokaal netwerk",
     slug: "local-network-file-transfer",
+  },
+  {
+    category: "developer",
+    name: "Simulator voor logische schakelingen",
+    slug: "logic-circuit-simulator",
   },
   {
     category: "text",
@@ -2321,6 +2346,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Plaatshouder Afbeelding Generator",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "PLY naar STL- of OBJ-converter",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",
@@ -3136,6 +3166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Audio uit video halen",
     slug: "video-audio-extractor",
+  },
+  {
+    category: "video",
+    name: "Video comprimeren",
+    slug: "video-compressor",
   },
   {
     category: "video",

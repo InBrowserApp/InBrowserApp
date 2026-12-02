@@ -1,0 +1,4 @@
+{
+  "name": "Penyunting Papan Catur (FEN dan PGN)",
+  "description": "Susun kedudukan catur, import atau salin FEN, serta ulang tayang atau catat permainan. Sunting teks PGN dan muat turun rekod permainan sebagai fail PGN."
+}

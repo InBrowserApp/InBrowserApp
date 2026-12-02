@@ -1,0 +1,4 @@
+{
+  "name": "Trình mô phỏng mạch logic",
+  "description": "Lắp và mô phỏng mạch logic số ngay trong trình duyệt. Nối các cổng logic, chuyển đầu vào giữa 0 và 1 rồi xem đầu ra thay đổi tức thì. Có sẵn ví dụ bộ cộng bán phần và toàn phần."
+}

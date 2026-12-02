@@ -1,0 +1,21 @@
+{
+  "play": "Çal",
+  "stop": "Durdur",
+  "tempo": "Tempo (BPM)",
+  "tuning": "Akort",
+  "standard": "Standart",
+  "dropD": "Drop D",
+  "undo": "Geri al",
+  "newTab": "Yeni tab",
+  "addBar": "Ölçü ekle",
+  "removeBar": "Son ölçüyü sil",
+  "copy": "Tabı kopyala",
+  "copied": "Tab kopyalandı",
+  "copyError": "Tab kopyalanamadı. Bunun yerine metin dosyasını indirin.",
+  "download": ".txt indir",
+  "bar": "{bar}. ölçü",
+  "cell": "{bar}. ölçü, {step}. konum, {string}. tel",
+  "editHint": "Bir hücreye dokunup 0 ile 24 arasında bir perde numarası girin. Ok tuşlarıyla ilerleyin, Delete tuşuyla notayı silin.",
+  "rhythm": "4/4 · Sekizlik bölümler",
+  "audioError": "Ses başlatılamadı. Tekrar denemek için Çal düğmesine basın."
+}

@@ -1,0 +1,21 @@
+{
+  "play": "Spill av",
+  "stop": "Stopp",
+  "tempo": "Tempo (BPM)",
+  "tuning": "Stemming",
+  "standard": "Standard",
+  "dropD": "Drop D",
+  "undo": "Angre",
+  "newTab": "Ny tabulatur",
+  "addBar": "Legg til takt",
+  "removeBar": "Fjern siste takt",
+  "copy": "Kopier tabulaturen",
+  "copied": "Tabulaturen er kopiert",
+  "copyError": "Kunne ikke kopiere tabulaturen. Last ned tekstfilen.",
+  "download": "Last ned .txt",
+  "bar": "Takt {bar}",
+  "cell": "Takt {bar}, posisjon {step}, streng {string}",
+  "editHint": "Trykk på en rute og skriv inn et båndnummer fra 0 til 24. Bruk piltastene til å flytte og Delete til å slette en tone.",
+  "rhythm": "4/4 · Rutenett for åttedeler",
+  "audioError": "Kunne ikke starte lyden. Velg Spill av for å prøve igjen."
+}

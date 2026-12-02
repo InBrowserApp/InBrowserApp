@@ -498,6 +498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "misc",
+    name: "Editor Papan Catur (FEN & PGN)",
+    slug: "chess-board-editor",
+  },
+  {
     category: "time",
     name: "Konverter Kalender Imlek",
     slug: "chinese-lunar-calendar-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Pengurai Ekspresi Cron",
     slug: "cron-expression-parser",
+  },
+  {
+    category: "image",
+    name: "Pembuat Pola Tusuk Silang (Kristik)",
+    slug: "cross-stitch-pattern-maker",
   },
   {
     category: "network",
@@ -1223,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "guitar-chord-finder",
   },
   {
+    category: "music",
+    name: "Editor Tab Gitar",
+    slug: "guitar-tab-editor",
+  },
+  {
     category: "network",
     name: "Penganalisis Jaringan HAR",
     slug: "har-analyzer",
@@ -1493,6 +1508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ip-range-to-cidr-converter",
   },
   {
+    category: "text",
+    name: "Papan Ketik IPA",
+    slug: "ipa-keyboard",
+  },
+  {
     category: "developer",
     name: "Penampil Metadata IPA",
     slug: "ipa-metadata-viewer",
@@ -1741,6 +1761,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Transfer File di Jaringan Lokal",
     slug: "local-network-file-transfer",
+  },
+  {
+    category: "developer",
+    name: "Simulator Rangkaian Logika",
+    slug: "logic-circuit-simulator",
   },
   {
     category: "text",
@@ -2321,6 +2346,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Generator Gambar Placeholder",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "Konverter PLY ke STL atau OBJ",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",
@@ -3136,6 +3166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Pengekstrak Audio dari Video",
     slug: "video-audio-extractor",
+  },
+  {
+    category: "video",
+    name: "Kompres Video",
+    slug: "video-compressor",
   },
   {
     category: "video",

@@ -498,6 +498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "misc",
+    name: "Satranç Tahtası Düzenleyicisi (FEN ve PGN)",
+    slug: "chess-board-editor",
+  },
+  {
     category: "time",
     name: "Çin Ay Takvimi Dönüştürücüsü",
     slug: "chinese-lunar-calendar-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Cron İfadesi Ayrıştırıcı",
     slug: "cron-expression-parser",
+  },
+  {
+    category: "image",
+    name: "Kanaviçe Desen Oluşturucu",
+    slug: "cross-stitch-pattern-maker",
   },
   {
     category: "network",
@@ -1223,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "guitar-chord-finder",
   },
   {
+    category: "music",
+    name: "Gitar Tab Düzenleyici",
+    slug: "guitar-tab-editor",
+  },
+  {
     category: "network",
     name: "HAR Ağ Analizörü",
     slug: "har-analyzer",
@@ -1493,6 +1508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ip-range-to-cidr-converter",
   },
   {
+    category: "text",
+    name: "IPA Klavyesi",
+    slug: "ipa-keyboard",
+  },
+  {
     category: "developer",
     name: "IPA Meta Veri Görüntüleyici",
     slug: "ipa-metadata-viewer",
@@ -1741,6 +1761,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Yerel Ağda Dosya Aktarımı",
     slug: "local-network-file-transfer",
+  },
+  {
+    category: "developer",
+    name: "Mantık Devresi Simülatörü",
+    slug: "logic-circuit-simulator",
   },
   {
     category: "text",
@@ -2321,6 +2346,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Yer Tutucu Görüntü Oluşturucu",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "PLY’den STL veya OBJ’ye Dönüştürücü",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",
@@ -3136,6 +3166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Videodan Ses Çıkarma",
     slug: "video-audio-extractor",
+  },
+  {
+    category: "video",
+    name: "Video Sıkıştırıcı",
+    slug: "video-compressor",
   },
   {
     category: "video",

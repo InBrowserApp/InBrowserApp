@@ -1,0 +1,20 @@
+{
+  "transcription": "Transkripsi fonetik",
+  "placeholder": "Taip di sini atau pilih simbol di bawah",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan teks",
+  "copy": "Salin transkripsi",
+  "copied": "Disalin",
+  "copyFailed": "Pilih dan salin teks secara manual",
+  "keyboard": "Kumpulan simbol IPA",
+  "common": "Simbol lazim",
+  "vowels": "Vokal",
+  "consonants": "Konsonan",
+  "pulmonic": "Konsonan dengan aliran udara dari paru-paru",
+  "nonPulmonic": "Konsonan tanpa aliran udara dari paru-paru",
+  "otherConsonants": "Konsonan lain",
+  "diacritics": "Tanda diakritik",
+  "stress": "Tekanan dan panjang bunyi",
+  "tones": "Nada",
+  "insertSymbol": "Sisipkan {symbol}"
+}

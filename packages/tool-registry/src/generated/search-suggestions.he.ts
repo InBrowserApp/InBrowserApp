@@ -498,6 +498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "misc",
+    name: "עורך לוח שחמט (FEN ו־PGN)",
+    slug: "chess-board-editor",
+  },
+  {
     category: "time",
     name: "ממיר תאריכים ללוח הסיני הירחי",
     slug: "chinese-lunar-calendar-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "מנתח ביטויי Cron",
     slug: "cron-expression-parser",
+  },
+  {
+    category: "image",
+    name: "יצירת דוגמאות לרקמת צלבים",
+    slug: "cross-stitch-pattern-maker",
   },
   {
     category: "network",
@@ -1223,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "guitar-chord-finder",
   },
   {
+    category: "music",
+    name: "עורך טאבים לגיטרה",
+    slug: "guitar-tab-editor",
+  },
+  {
     category: "network",
     name: "מנתח תעבורת רשת HAR",
     slug: "har-analyzer",
@@ -1493,6 +1508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ip-range-to-cidr-converter",
   },
   {
+    category: "text",
+    name: "מקלדת IPA",
+    slug: "ipa-keyboard",
+  },
+  {
     category: "developer",
     name: "מציג מטא־נתוני IPA",
     slug: "ipa-metadata-viewer",
@@ -1741,6 +1761,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "העברת קבצים ברשת המקומית",
     slug: "local-network-file-transfer",
+  },
+  {
+    category: "developer",
+    name: "סימולטור מעגלים לוגיים",
+    slug: "logic-circuit-simulator",
   },
   {
     category: "text",
@@ -2321,6 +2346,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "מחולל תמונות שומר מקום",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "ממיר PLY ל־STL או ל־OBJ",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",
@@ -3136,6 +3166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "חילוץ שמע מווידאו",
     slug: "video-audio-extractor",
+  },
+  {
+    category: "video",
+    name: "דחיסת וידאו",
+    slug: "video-compressor",
   },
   {
     category: "video",

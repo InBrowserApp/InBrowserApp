@@ -498,6 +498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "misc",
+    name: "محرّر رقعة الشطرنج (FEN وPGN)",
+    slug: "chess-board-editor",
+  },
+  {
     category: "time",
     name: "محوّل التقويم القمري الصيني",
     slug: "chinese-lunar-calendar-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "محلل تعبيرات Cron",
     slug: "cron-expression-parser",
+  },
+  {
+    category: "image",
+    name: "مصمّم أنماط التطريز بغرزة الصليب",
+    slug: "cross-stitch-pattern-maker",
   },
   {
     category: "network",
@@ -1223,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "guitar-chord-finder",
   },
   {
+    category: "music",
+    name: "محرّر تابات الغيتار",
+    slug: "guitar-tab-editor",
+  },
+  {
     category: "network",
     name: "محلل شبكة HAR",
     slug: "har-analyzer",
@@ -1493,6 +1508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ip-range-to-cidr-converter",
   },
   {
+    category: "text",
+    name: "لوحة مفاتيح IPA",
+    slug: "ipa-keyboard",
+  },
+  {
     category: "developer",
     name: "عارض بيانات IPA الوصفية",
     slug: "ipa-metadata-viewer",
@@ -1741,6 +1761,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "نقل الملفات عبر الشبكة المحلية",
     slug: "local-network-file-transfer",
+  },
+  {
+    category: "developer",
+    name: "محاكي الدوائر المنطقية",
+    slug: "logic-circuit-simulator",
   },
   {
     category: "text",
@@ -2321,6 +2346,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "مولد الصور النائبة",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "محوّل PLY إلى STL أو OBJ",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",
@@ -3136,6 +3166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "استخراج الصوت من الفيديو",
     slug: "video-audio-extractor",
+  },
+  {
+    category: "video",
+    name: "ضغط الفيديو",
+    slug: "video-compressor",
   },
   {
     category: "video",

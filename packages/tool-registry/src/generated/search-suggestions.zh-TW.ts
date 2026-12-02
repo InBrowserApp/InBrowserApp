@@ -498,6 +498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "misc",
+    name: "西洋棋棋盤編輯器（FEN / PGN）",
+    slug: "chess-board-editor",
+  },
+  {
     category: "time",
     name: "農曆國曆轉換器",
     slug: "chinese-lunar-calendar-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Cron 表達式解析器",
     slug: "cron-expression-parser",
+  },
+  {
+    category: "image",
+    name: "十字繡圖案設計器",
+    slug: "cross-stitch-pattern-maker",
   },
   {
     category: "network",
@@ -1223,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "guitar-chord-finder",
   },
   {
+    category: "music",
+    name: "吉他六線譜編輯器",
+    slug: "guitar-tab-editor",
+  },
+  {
     category: "network",
     name: "HAR 網路分析器",
     slug: "har-analyzer",
@@ -1493,6 +1508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ip-range-to-cidr-converter",
   },
   {
+    category: "text",
+    name: "國際音標鍵盤",
+    slug: "ipa-keyboard",
+  },
+  {
     category: "developer",
     name: "IPA 中繼資料檢視器",
     slug: "ipa-metadata-viewer",
@@ -1741,6 +1761,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "區域網路檔案傳輸",
     slug: "local-network-file-transfer",
+  },
+  {
+    category: "developer",
+    name: "邏輯電路模擬器",
+    slug: "logic-circuit-simulator",
   },
   {
     category: "text",
@@ -2321,6 +2346,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "佔位圖產生器",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "PLY 轉 STL 或 OBJ 轉換器",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",
@@ -3136,6 +3166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "影片音訊擷取器",
     slug: "video-audio-extractor",
+  },
+  {
+    category: "video",
+    name: "影片壓縮",
+    slug: "video-compressor",
   },
   {
     category: "video",

@@ -498,6 +498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "misc",
+    name: "Edytor szachownicy (FEN i PGN)",
+    slug: "chess-board-editor",
+  },
+  {
     category: "time",
     name: "Konwerter chińskiego kalendarza księżycowego",
     slug: "chinese-lunar-calendar-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Parser wyrażeń cron",
     slug: "cron-expression-parser",
+  },
+  {
+    category: "image",
+    name: "Kreator wzorów haftu krzyżykowego",
+    slug: "cross-stitch-pattern-maker",
   },
   {
     category: "network",
@@ -1223,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "guitar-chord-finder",
   },
   {
+    category: "music",
+    name: "Edytor tabulatur gitarowych",
+    slug: "guitar-tab-editor",
+  },
+  {
     category: "network",
     name: "Analizator ruchu sieciowego HAR",
     slug: "har-analyzer",
@@ -1493,6 +1508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ip-range-to-cidr-converter",
   },
   {
+    category: "text",
+    name: "Klawiatura IPA",
+    slug: "ipa-keyboard",
+  },
+  {
     category: "developer",
     name: "Przeglądarka metadanych IPA",
     slug: "ipa-metadata-viewer",
@@ -1741,6 +1761,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Przesyłanie plików w sieci lokalnej",
     slug: "local-network-file-transfer",
+  },
+  {
+    category: "developer",
+    name: "Symulator układów logicznych",
+    slug: "logic-circuit-simulator",
   },
   {
     category: "text",
@@ -2321,6 +2346,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Generator obrazów zastępczych",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "Konwerter PLY na STL lub OBJ",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",
@@ -3136,6 +3166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Wyodrębnianie audio z wideo",
     slug: "video-audio-extractor",
+  },
+  {
+    category: "video",
+    name: "Kompresja wideo",
+    slug: "video-compressor",
   },
   {
     category: "video",

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Välj video",
+  "changeFile": "Byt video",
+  "dropHint": "eller släpp en video här",
+  "privacy": "Videon stannar på den här enheten.",
+  "target": "Önskad filstorlek",
+  "megabytes": "MB",
+  "targetHint": "Den exporterade MP4-filen ryms inom gränsen.",
+  "original": "Ursprunglig storlek",
+  "output": "Storlek efter export",
+  "compress": "Komprimera video",
+  "processing": "Komprimerar video…",
+  "cancel": "Avbryt",
+  "ready": "MP4-filen är klar",
+  "unchanged": "MP4-filen är redan tillräckligt liten.",
+  "preview": "Förhandsvisning av exporterad video",
+  "download": "Ladda ned MP4",
+  "invalidTarget": "Ange en filstorlek som är större än noll.",
+  "tooSmall": "Videon gick inte att komprimera till den storleken. Höj gränsen eller korta ned videon först.",
+  "failed": "Det gick inte att komprimera videon. Prova med en annan MP4-, MOV-, WebM-, MKV- eller AVI-fil."
+}

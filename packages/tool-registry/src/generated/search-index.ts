@@ -12792,6 +12792,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "chess-board-editor",
+    category: "misc",
+    icon: "chess-knight",
+    tags: ["chess", "chessboard", "position", "game record", "FEN", "PGN"],
+    locales: {
+      ar: {
+        name: "محرّر رقعة الشطرنج (FEN وPGN)",
+        description:
+          "رتّب القطع على رقعة الشطرنج، وحمّل وضعية بصيغة FEN أو انسخها، واستعرض مباراة أو سجّل نقلاتها. حرّر نص PGN ونزّل المباراة كملف.",
+      },
+      de: {
+        name: "Schachbrett-Editor (FEN und PGN)",
+        description:
+          "Baue Schachstellungen auf und importiere oder kopiere ihre FEN. Spiele Partien nach, zeichne Züge auf, bearbeite PGN-Text und lade Partien als PGN-Datei herunter.",
+      },
+      en: {
+        name: "Chess Board Editor (FEN & PGN)",
+        description:
+          "Set up a chess position, import or copy FEN, and replay or record a game. Edit PGN as text and download the game as a PGN file.",
+      },
+      es: {
+        name: "Editor de tablero de ajedrez (FEN y PGN)",
+        description:
+          "Prepara una posición de ajedrez, importa o copia su FEN y reproduce o registra una partida. Edita la notación PGN y descarga la partida como archivo PGN.",
+      },
+      fr: {
+        name: "Éditeur d’échiquier (FEN et PGN)",
+        description:
+          "Composez une position, importez ou copiez sa notation FEN et rejouez ou notez une partie d’échecs. Modifiez le texte PGN et téléchargez la partie au format PGN.",
+      },
+      he: {
+        name: "עורך לוח שחמט (FEN ו־PGN)",
+        description:
+          "ערכו עמדת שחמט, טענו או העתיקו FEN, ושחזרו או תעדו משחק. ערכו את הטקסט של PGN והורידו את המשחק כקובץ.",
+      },
+      hi: {
+        name: "शतरंज बोर्ड एडिटर (FEN और PGN)",
+        description:
+          "शतरंज की स्थिति बनाएँ, FEN आयात या कॉपी करें और बाज़ी दोबारा देखें या दर्ज करें। PGN टेक्स्ट संपादित करें और बाज़ी की PGN फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Editor Papan Catur (FEN & PGN)",
+        description:
+          "Atur posisi catur, impor atau salin FEN, serta putar ulang atau catat partai. Edit teks PGN dan unduh catatan partai sebagai file PGN.",
+      },
+      it: {
+        name: "Editor della scacchiera (FEN e PGN)",
+        description:
+          "Imposta una posizione di scacchi, importa o copia la FEN e ripercorri o annota una partita. Modifica il testo PGN e scarica la partita come file PGN.",
+      },
+      ja: {
+        name: "チェス盤面エディター（FEN / PGN）",
+        description:
+          "チェスの局面を作成し、FEN の読み込みやコピー、対局の再生や記録ができます。PGN をテキストで編集し、棋譜を PGN ファイルとして保存できます。",
+      },
+      ko: {
+        name: "체스 보드 편집기 (FEN / PGN)",
+        description:
+          "체스 포지션을 설정하고 FEN을 불러오거나 복사하세요. 대국을 재생하거나 기록하고, PGN 텍스트를 편집해 기보를 PGN 파일로 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Papan Catur (FEN dan PGN)",
+        description:
+          "Susun kedudukan catur, import atau salin FEN, serta ulang tayang atau catat permainan. Sunting teks PGN dan muat turun rekod permainan sebagai fail PGN.",
+      },
+      nl: {
+        name: "Schaakbordeditor (FEN en PGN)",
+        description:
+          "Zet een schaakstelling op en importeer of kopieer de FEN. Speel een partij na, leg zetten vast en bewerk of download de PGN.",
+      },
+      no: {
+        name: "Rediger sjakkbrett (FEN og PGN)",
+        description:
+          "Sett opp en sjakkstilling og importer eller kopier FEN. Spill gjennom et parti eller registrer trekk, rediger PGN-teksten og last ned partiet som en PGN-fil.",
+      },
+      pl: {
+        name: "Edytor szachownicy (FEN i PGN)",
+        description:
+          "Ustaw pozycję na szachownicy, wczytaj lub skopiuj FEN, odtwórz albo zapisz partię. Edytuj zapis PGN jako tekst i pobierz plik z partią.",
+      },
+      pt: {
+        name: "Editor de tabuleiro de xadrez (FEN e PGN)",
+        description:
+          "Monte uma posição de xadrez, importe ou copie a FEN e reveja ou registre uma partida. Edite o texto PGN e baixe a partida como arquivo PGN.",
+      },
+      ru: {
+        name: "Редактор шахматной доски (FEN и PGN)",
+        description:
+          "Расставляйте фигуры, загружайте и копируйте позиции в формате FEN, записывайте и просматривайте шахматные партии. Редактируйте текст PGN и скачивайте партию в файл.",
+      },
+      sv: {
+        name: "Schackbrädeditor (FEN och PGN)",
+        description:
+          "Ställ in schackbrädet och importera eller kopiera FEN. Spela igenom eller spela in ett parti, redigera PGN-texten och ladda ned partiet som PGN-fil.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขกระดานหมากรุกสากล (FEN และ PGN)",
+        description:
+          "จัดตำแหน่งหมากรุกสากล นำเข้าหรือคัดลอก FEN และดูตาเดินย้อนหลังหรือบันทึกเกม แก้ไขข้อความ PGN แล้วดาวน์โหลดเกมเป็นไฟล์ PGN",
+      },
+      tr: {
+        name: "Satranç Tahtası Düzenleyicisi (FEN ve PGN)",
+        description:
+          "Satranç konumu oluşturun, FEN yükleyin veya kopyalayın, partileri izleyin ya da kaydedin. PGN metnini düzenleyin ve partiyi dosya olarak indirin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa bàn cờ vua (FEN / PGN)",
+        description:
+          "Thiết lập thế cờ, nhập hoặc sao chép FEN, phát lại hoặc ghi ván cờ. Chỉnh sửa nội dung PGN và tải biên bản ván cờ dưới dạng tệp PGN.",
+      },
+      "zh-CN": {
+        name: "国际象棋棋盘编辑器（FEN / PGN）",
+        description:
+          "摆设国际象棋局面，导入或复制 FEN，回放或记录对局。支持编辑 PGN 文本，并将棋谱下载为 PGN 文件。",
+      },
+      "zh-TW": {
+        name: "西洋棋棋盤編輯器（FEN / PGN）",
+        description:
+          "擺設西洋棋局面、匯入或複製 FEN，並重播或記錄對局。可直接編輯 PGN 文字，並將棋譜下載為 PGN 檔案。",
+      },
+    },
+  },
+  {
     slug: "chinese-lunar-calendar-converter",
     category: "time",
     icon: "calendar-days",
@@ -16250,6 +16373,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "Cron 表達式解析器",
         description:
           "解析、驗證並說明 cron 排程，包含欄位細節與即將執行的時間。",
+      },
+    },
+  },
+  {
+    slug: "cross-stitch-pattern-maker",
+    category: "image",
+    icon: "layout-grid",
+    tags: ["cross stitch", "embroidery", "floss", "chart", "pattern", "print"],
+    locales: {
+      ar: {
+        name: "مصمّم أنماط التطريز بغرزة الصليب",
+        description:
+          "صمّم أنماط التطريز بغرزة الصليب في متصفحك. ارسم على شبكة الغرز، واحسب عدد الغرز بكل لون، واطبع مخططًا بالرموز مع دليل لألوان الخيوط.",
+      },
+      de: {
+        name: "Kreuzstichmuster erstellen",
+        description:
+          "Entwirf Kreuzstichmuster online. Zeichne im Stickraster, zähle die Stiche je Garnfarbe und drucke eine Stickvorlage mit Symbolen und Garnlegende.",
+      },
+      en: {
+        name: "Cross Stitch Pattern Maker",
+        description:
+          "Design cross stitch patterns online. Draw on a stitch grid, count stitches by floss color, and print a symbol chart with a thread key.",
+      },
+      es: {
+        name: "Creador de patrones de punto de cruz",
+        description:
+          "Diseña patrones de punto de cruz en línea. Dibuja en una cuadrícula, cuenta las puntadas por color de hilo e imprime un esquema con símbolos y su leyenda.",
+      },
+      fr: {
+        name: "Générateur de grilles de point de croix",
+        description:
+          "Créez vos grilles de point de croix en ligne. Dessinez votre motif, comptez les points par couleur de fil et imprimez la grille avec ses symboles et sa légende.",
+      },
+      he: {
+        name: "יצירת דוגמאות לרקמת צלבים",
+        description:
+          "עצבו דוגמאות לרקמת צלבים בדפדפן. ציירו על רשת משבצות, ספרו תכים לפי צבע החוט והדפיסו תרשים סמלים עם מקרא חוטים.",
+      },
+      hi: {
+        name: "क्रॉस स्टिच पैटर्न बनाएँ",
+        description:
+          "ऑनलाइन क्रॉस स्टिच पैटर्न बनाएँ। ग्रिड पर टाँके बनाएँ, हर रंग के टाँके गिनें और धागों की संकेत-सूची के साथ चार्ट प्रिंट करें।",
+      },
+      id: {
+        name: "Pembuat Pola Tusuk Silang (Kristik)",
+        description:
+          "Rancang pola tusuk silang secara online. Gambar pada kisi, hitung tusukan per warna benang, dan cetak bagan simbol beserta legenda benang.",
+      },
+      it: {
+        name: "Crea schemi a punto croce",
+        description:
+          "Crea schemi a punto croce online. Disegna sulla griglia, conta i punti per colore del filato e stampa lo schema con i simboli e la legenda dei colori.",
+      },
+      ja: {
+        name: "クロスステッチ図案メーカー",
+        description:
+          "クロスステッチの図案をオンラインで作成。マス目に描いて刺繍糸の色ごとの目数を数え、糸色の凡例が付いた記号図案を印刷できます。",
+      },
+      ko: {
+        name: "십자수 도안 만들기",
+        description:
+          "온라인에서 십자수 도안을 만들어 보세요. 격자에 도안을 그리고 자수실 색상별 땀 수를 확인한 뒤, 기호와 실 색상표가 포함된 도안을 인쇄할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Corak Sulaman Silang Pangkah",
+        description:
+          "Reka corak sulaman silang pangkah dalam talian. Lukis pada grid, kira jahitan mengikut warna benang dan cetak carta simbol bersama petunjuk benang.",
+      },
+      nl: {
+        name: "Kruissteekpatroon maken",
+        description:
+          "Ontwerp online een kruissteekpatroon. Teken op een raster, tel de steken per garenkleur en print een telpatroon met symbolen en een garenlegenda.",
+      },
+      no: {
+        name: "Lag mønstre til korssting",
+        description:
+          "Lag korsstingmønstre på nett. Tegn i et rutenett, tell sting per garnfarge og skriv ut et symboldiagram med tegnforklaring for garnfargene.",
+      },
+      pl: {
+        name: "Kreator wzorów haftu krzyżykowego",
+        description:
+          "Projektuj wzory haftu krzyżykowego online. Rysuj na siatce, licz krzyżyki w każdym kolorze muliny i drukuj schemat z symbolami i legendą kolorów.",
+      },
+      pt: {
+        name: "Criador de gráficos de ponto de cruz",
+        description:
+          "Crie gráficos de ponto de cruz online. Desenhe numa grelha, conte os pontos por cor de linha e imprima o gráfico com símbolos e legenda de cores.",
+      },
+      ru: {
+        name: "Редактор схем вышивки крестом",
+        description:
+          "Создавайте схемы для вышивки крестом онлайн. Рисуйте по клеткам, считайте крестики по цветам мулине и печатайте схемы с условными обозначениями.",
+      },
+      sv: {
+        name: "Skapa korsstygnsmönster",
+        description:
+          "Skapa korsstygnsmönster online. Rita på ett rutnät, räkna stygn per garnfärg och skriv ut mönstret med symboler och en färgnyckel.",
+      },
+      th: {
+        name: "เครื่องมือออกแบบลายปักครอสติช",
+        description:
+          "ออกแบบลายปักครอสติชออนไลน์ วาดบนตาราง นับจำนวนฝีเข็มแยกตามสีไหมปัก และพิมพ์ผังสัญลักษณ์พร้อมตารางเทียบสีไหม",
+      },
+      tr: {
+        name: "Kanaviçe Desen Oluşturucu",
+        description:
+          "Çevrimiçi kanaviçe deseni tasarlayın. Izgara üzerinde çizin, ilmekleri iplik rengine göre sayın ve renk anahtarıyla birlikte sembollü şemanızı yazdırın.",
+      },
+      vi: {
+        name: "Công cụ tạo mẫu thêu chữ thập",
+        description:
+          "Thiết kế mẫu thêu chữ thập trực tuyến. Vẽ trên lưới ô thêu, đếm số mũi theo màu chỉ và in sơ đồ ký hiệu kèm bảng chú giải màu chỉ.",
+      },
+      "zh-CN": {
+        name: "十字绣图案制作器",
+        description:
+          "在线制作十字绣图案。逐格绘制绣图，按颜色统计针数，并打印带绣线图例的符号图纸。",
+      },
+      "zh-TW": {
+        name: "十字繡圖案設計器",
+        description:
+          "在線上設計專屬的十字繡圖案。在格線上繪圖、統計各色繡線的針數，並列印附繡線對照表的符號圖稿。",
       },
     },
   },
@@ -31414,6 +31660,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "guitar-tab-editor",
+    category: "music",
+    icon: "guitar",
+    tags: [
+      "guitar tab",
+      "tablature",
+      "riff",
+      "fret",
+      "songwriting",
+      "six strings",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر تابات الغيتار",
+        description:
+          "دوّن ريفات الغيتار وكورداته على تابات من ستة أسطر، واستمع إليها بالسرعة التي تختارها، ثم انسخ التاب أو نزّله كملف نصي.",
+      },
+      de: {
+        name: "Gitarrentabulatur-Editor",
+        description:
+          "Schreibe Gitarrenriffs und Akkorde in einer sechslinigen Tabulatur, höre sie in deinem Tempo an und kopiere die Tabs oder lade sie als Textdatei herunter.",
+      },
+      en: {
+        name: "Guitar Tab Editor",
+        description:
+          "Write guitar riffs and chords on six-line tablature, hear them at your own tempo, and copy or download the tab as plain text.",
+      },
+      es: {
+        name: "Editor de tablaturas de guitarra",
+        description:
+          "Escribe riffs y acordes de guitarra en una tablatura de seis líneas, escúchalos al tempo que elijas y copia o descarga la tablatura como texto.",
+      },
+      fr: {
+        name: "Éditeur de tablatures de guitare",
+        description:
+          "Écrivez des riffs et des accords de guitare sur une tablature à six lignes, écoutez-les à votre tempo et copiez ou téléchargez la tablature au format texte.",
+      },
+      he: {
+        name: "עורך טאבים לגיטרה",
+        description:
+          "כתבו ריפים ואקורדים לגיטרה בטבלטורה בת שישה קווים. האזינו להם בקצב שבחרתם, ואז העתיקו או הורידו את הטאב כטקסט פשוט.",
+      },
+      hi: {
+        name: "गिटार टैब एडिटर",
+        description:
+          "छह लाइनों वाले गिटार टैब पर रिफ़ और कॉर्ड लिखें, अपनी पसंद के टेम्पो पर सुनें और टैब को सादे टेक्स्ट में कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Editor Tab Gitar",
+        description:
+          "Tulis riff dan akor pada tab gitar enam senar, dengarkan dengan tempo pilihan Anda, lalu salin atau unduh tab sebagai teks biasa.",
+      },
+      it: {
+        name: "Editor di tablature per chitarra",
+        description:
+          "Scrivi riff e accordi per chitarra su una tablatura a sei righe, ascoltali al tempo che preferisci e copia o scarica la tablatura in formato testo.",
+      },
+      ja: {
+        name: "ギタータブ譜エディター",
+        description:
+          "ギターのリフやコードを6線のTAB譜に書き込み、好きなテンポで試聴できます。タブ譜はテキストとしてコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "기타 타브 악보 편집기",
+        description:
+          "기타 리프와 코드를 6줄 타브 악보에 적고 원하는 템포로 들어보세요. 악보를 일반 텍스트로 복사하거나 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Tab Gitar",
+        description:
+          "Tulis rif dan kord pada tab gitar enam tali, dengar pada tempo pilihan anda, kemudian salin atau muat turun tab sebagai teks biasa.",
+      },
+      nl: {
+        name: "Editor voor gitaartabulatuur",
+        description:
+          "Schrijf gitaarriffs en akkoorden op zes lijnen, beluister ze op je eigen tempo en kopieer of download de tabulatuur als platte tekst.",
+      },
+      no: {
+        name: "Redigeringsverktøy for gitartabulatur",
+        description:
+          "Skriv gitarriff og akkorder på seks linjer, lytt i valgfritt tempo og kopier eller last ned tabulaturen som ren tekst.",
+      },
+      pl: {
+        name: "Edytor tabulatur gitarowych",
+        description:
+          "Zapisuj riffy i akordy na sześciu liniach tabulatury, odsłuchuj je w wybranym tempie i kopiuj lub pobieraj zapis jako zwykły tekst.",
+      },
+      pt: {
+        name: "Editor de tablaturas para violão e guitarra",
+        description:
+          "Escreva riffs e acordes em tablaturas de seis linhas para violão ou guitarra, ouça no andamento que preferir e copie ou baixe a tablatura como texto.",
+      },
+      ru: {
+        name: "Редактор гитарных табулатур",
+        description:
+          "Записывайте гитарные риффы и аккорды на шести линиях, слушайте их в выбранном темпе и копируйте или скачивайте табулатуру в виде обычного текста.",
+      },
+      sv: {
+        name: "Tabulaturredigerare för gitarr",
+        description:
+          "Skriv gitarriff och ackord på sex rader, lyssna i valfritt tempo och kopiera eller ladda ner tabulaturen som ren text.",
+      },
+      th: {
+        name: "โปรแกรมเขียนแท็บกีตาร์",
+        description:
+          "เขียนริฟฟ์และคอร์ดบนแท็บกีตาร์ 6 สาย ฟังในเทมโปที่ต้องการ แล้วคัดลอกหรือดาวน์โหลดแท็บเป็นไฟล์ข้อความ",
+      },
+      tr: {
+        name: "Gitar Tab Düzenleyici",
+        description:
+          "Gitar rifflerini ve akorlarını altı çizgili tablatüre yazın, istediğiniz tempoda dinleyin ve tabı düz metin olarak kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Trình soạn tab guitar",
+        description:
+          "Viết riff và hợp âm trên bản tab guitar sáu dây, nghe thử theo nhịp độ bạn chọn, rồi sao chép hoặc tải tab dưới dạng văn bản.",
+      },
+      "zh-CN": {
+        name: "吉他六线谱编辑器",
+        description:
+          "在线编写吉他六线谱，记录连复段（riff）和和弦，按自定速度试听，并复制或下载纯文本谱。",
+      },
+      "zh-TW": {
+        name: "吉他六線譜編輯器",
+        description:
+          "在線上編寫吉他六線譜，記下吉他樂句（riff）與和弦。自行調整速度試聽，並複製或下載純文字譜。",
+      },
+    },
+  },
+  {
     slug: "har-analyzer",
     category: "network",
     icon: "network",
@@ -38239,6 +38615,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "ipa-keyboard",
+    category: "text",
+    icon: "keyboard",
+    tags: [
+      "international phonetic alphabet",
+      "ipa symbols",
+      "phonetics",
+      "phonetic transcription",
+      "phonetic keyboard",
+      "diacritics",
+      "unicode",
+    ],
+    locales: {
+      ar: {
+        name: "لوحة مفاتيح IPA",
+        description:
+          "اكتب رموز الأبجدية الصوتية الدولية (IPA) وانسخها عبر الإنترنت. أنشئ تدوينًا صوتيًا بالصوامت والصوائت وعلامات التمييز والنبر والنغمات.",
+      },
+      de: {
+        name: "IPA-Tastatur",
+        description:
+          "Zeichen des Internationalen Phonetischen Alphabets (IPA) online eingeben und kopieren. Lautschrift mit Konsonanten, Vokalen, Diakritika, Betonungszeichen und Tonzeichen erstellen.",
+      },
+      en: {
+        name: "IPA Keyboard",
+        description:
+          "Type and copy International Phonetic Alphabet (IPA) symbols online. Build a phonetic transcription with consonants, vowels, diacritics, stress marks, and tones.",
+      },
+      es: {
+        name: "Teclado AFI",
+        description:
+          "Escribe y copia en línea símbolos del Alfabeto Fonético Internacional (AFI o IPA). Crea transcripciones con vocales, consonantes, diacríticos, marcas de acento y tonos.",
+      },
+      fr: {
+        name: "Clavier API",
+        description:
+          "Saisissez et copiez en ligne les symboles de l’alphabet phonétique international (API, IPA en anglais). Transcrivez les sons avec des voyelles, des consonnes, des diacritiques, des accents et des tons.",
+      },
+      he: {
+        name: "מקלדת IPA",
+        description:
+          "הקלידו והעתיקו סימנים מהאלפבית הפונטי הבין־לאומי (IPA) בדפדפן. צרו תעתיק פונטי בעזרת עיצורים, תנועות, סימנים מבחינים, סימני הטעמה וטונים.",
+      },
+      hi: {
+        name: "IPA कीबोर्ड",
+        description:
+          "अंतरराष्ट्रीय ध्वन्यात्मक वर्णमाला (IPA) के चिह्न ऑनलाइन टाइप और कॉपी करें। व्यंजन, स्वर, विशेषक चिह्न, बलाघात और तान की मदद से ध्वन्यात्मक लिप्यंतरण तैयार करें।",
+      },
+      id: {
+        name: "Papan Ketik IPA",
+        description:
+          "Ketik dan salin simbol Alfabet Fonetik Internasional (IPA) secara daring. Buat transkripsi fonetik dengan konsonan, vokal, tanda diakritik, penanda tekanan, dan nada.",
+      },
+      it: {
+        name: "Tastiera IPA",
+        description:
+          "Digita e copia online i simboli dell’alfabeto fonetico internazionale (IPA). Crea trascrizioni fonetiche con consonanti, vocali, diacritici, accenti e toni.",
+      },
+      ja: {
+        name: "IPA音声記号キーボード",
+        description:
+          "国際音声記号（IPA）をオンラインで入力・コピー。子音、母音、補助記号、アクセント記号、声調記号を使って音声を表記できます。",
+      },
+      ko: {
+        name: "IPA 음성 기호 키보드",
+        description:
+          "국제 음성 기호(IPA)를 온라인에서 입력하고 복사하세요. 자음, 모음, 보조 기호, 강세 기호와 성조를 사용해 발음을 표기할 수 있습니다.",
+      },
+      ms: {
+        name: "Papan Kekunci IPA",
+        description:
+          "Taip dan salin simbol Abjad Fonetik Antarabangsa (IPA) dalam talian. Buat transkripsi fonetik dengan konsonan, vokal, tanda diakritik, tekanan dan nada.",
+      },
+      nl: {
+        name: "IPA-toetsenbord",
+        description:
+          "Typ en kopieer online tekens uit het Internationaal Fonetisch Alfabet (IPA). Maak fonetische transcripties met medeklinkers, klinkers, diakritische tekens, klemtoon en tonen.",
+      },
+      no: {
+        name: "IPA-tastatur",
+        description:
+          "Skriv og kopier tegn fra det internasjonale fonetiske alfabetet (IPA) på nett. Lag lydskrift med konsonanter, vokaler, diakritiske tegn, trykk og toner.",
+      },
+      pl: {
+        name: "Klawiatura IPA",
+        description:
+          "Wpisuj i kopiuj online znaki międzynarodowego alfabetu fonetycznego (IPA). Twórz transkrypcje ze spółgłoskami, samogłoskami, znakami diakrytycznymi, akcentem i tonami.",
+      },
+      pt: {
+        name: "Teclado IPA",
+        description:
+          "Digite e copie símbolos do Alfabeto Fonético Internacional (IPA) online. Faça transcrições com consoantes, vogais, diacríticos, marcas de acento e tons.",
+      },
+      ru: {
+        name: "Клавиатура МФА",
+        description:
+          "Вводите и копируйте онлайн символы Международного фонетического алфавита (МФА, IPA). Набирайте транскрипцию с согласными, гласными, диакритическими знаками, ударением и тонами.",
+      },
+      sv: {
+        name: "IPA-tangentbord",
+        description:
+          "Skriv och kopiera tecken från det internationella fonetiska alfabetet (IPA) online. Gör fonetiska transkriptioner med konsonanter, vokaler, diakritiska tecken, betoning och toner.",
+      },
+      th: {
+        name: "แป้นพิมพ์ IPA",
+        description:
+          "พิมพ์และคัดลอกสัทอักษรสากล (IPA) ออนไลน์ ถอดเสียงด้วยสัญลักษณ์เสียงพยัญชนะ เสียงสระ เครื่องหมายเสริม เครื่องหมายเน้นเสียง และวรรณยุกต์",
+      },
+      tr: {
+        name: "IPA Klavyesi",
+        description:
+          "Uluslararası Fonetik Alfabe (IPA) simgelerini çevrimiçi yazın ve kopyalayın. Ünsüzler, ünlüler, diakritik işaretler, vurgu işaretleri ve tonlarla fonetik çevriyazı oluşturun.",
+      },
+      vi: {
+        name: "Bàn phím IPA",
+        description:
+          "Nhập và sao chép ký hiệu trong Bảng phiên âm quốc tế (IPA) ngay trên trình duyệt. Tạo bản phiên âm với phụ âm, nguyên âm, dấu phụ, trọng âm và thanh điệu.",
+      },
+      "zh-CN": {
+        name: "国际音标键盘",
+        description:
+          "在线输入并复制国际音标（IPA）。使用辅音、元音、附加符号、重音符号和声调标记编写语音转写。",
+      },
+      "zh-TW": {
+        name: "國際音標鍵盤",
+        description:
+          "線上輸入並複製國際音標（IPA）。使用子音、母音、附加符號、重音符號和聲調標記編寫語音轉寫。",
+      },
+    },
+  },
+  {
     slug: "ipa-metadata-viewer",
     category: "developer",
     icon: "archive",
@@ -44567,6 +45074,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "區域網路檔案傳輸",
         description:
           "在同一個 Wi-Fi 或有線網路的裝置之間傳送檔案和文字。透過 QR 碼配對，直接在瀏覽器之間傳輸，無須上傳至伺服器。",
+      },
+    },
+  },
+  {
+    slug: "logic-circuit-simulator",
+    category: "developer",
+    icon: "network",
+    tags: [
+      "digital logic",
+      "logic gates",
+      "combinational circuit",
+      "half adder",
+      "full adder",
+      "simulation",
+    ],
+    locales: {
+      ar: {
+        name: "محاكي الدوائر المنطقية",
+        description:
+          "ركّب الدوائر المنطقية الرقمية وحاكِها عبر الإنترنت. صِل البوابات المنطقية وبدّل قيم المداخل الثنائية لترى المخارج تتغيّر فورًا. ابدأ بمثال الجامع النصفي أو الجامع الكامل.",
+      },
+      de: {
+        name: "Simulator für Logikschaltungen",
+        description:
+          "Bauen und simulieren Sie digitale Logikschaltungen online. Verdrahten Sie Logikgatter und sehen Sie beim Umschalten der Eingänge sofort die Ausgänge. Testen Sie einen Halbaddierer oder Volladdierer.",
+      },
+      en: {
+        name: "Logic Circuit Simulator",
+        description:
+          "Build and simulate digital logic circuits online. Wire logic gates, toggle binary inputs, and see outputs update instantly. Start with a half adder or full adder.",
+      },
+      es: {
+        name: "Simulador de circuitos lógicos",
+        description:
+          "Construye y simula circuitos lógicos digitales en línea. Conecta puertas lógicas, cambia las entradas binarias y comprueba las salidas al instante. Prueba el semisumador o el sumador completo.",
+      },
+      fr: {
+        name: "Simulateur de circuits logiques",
+        description:
+          "Créez et simulez des circuits logiques numériques en ligne. Reliez les portes, changez les entrées binaires et observez les sorties en direct. Essayez un demi-additionneur ou un additionneur complet.",
+      },
+      he: {
+        name: "סימולטור מעגלים לוגיים",
+        description:
+          "בנו והדמו מעגלים לוגיים ספרתיים בדפדפן. חברו שערים לוגיים, שנו ערכי כניסה בינאריים וראו איך היציאות מתעדכנות מיד. התחילו עם מסכם למחצה או מסכם מלא.",
+      },
+      hi: {
+        name: "लॉजिक सर्किट सिमुलेटर",
+        description:
+          "ऑनलाइन डिजिटल लॉजिक सर्किट बनाएँ और चलाकर देखें। लॉजिक गेट जोड़ें, बाइनरी इनपुट बदलें और आउटपुट तुरंत देखें। शुरुआत के लिए हाफ ऐडर या फुल ऐडर का उदाहरण खोलें।",
+      },
+      id: {
+        name: "Simulator Rangkaian Logika",
+        description:
+          "Rakit dan simulasikan rangkaian logika digital secara online. Hubungkan gerbang logika, ubah masukan biner, dan lihat keluaran secara langsung. Mulai dengan contoh penjumlah setengah (half adder) atau penjumlah penuh (full adder).",
+      },
+      it: {
+        name: "Simulatore di circuiti logici",
+        description:
+          "Costruisci e simula circuiti logici digitali online. Collega le porte logiche, commuta gli ingressi binari e osserva subito le uscite. Prova il semisommatore o il sommatore completo.",
+      },
+      ja: {
+        name: "論理回路シミュレーター",
+        description:
+          "ブラウザー上でデジタル論理回路を組み立ててシミュレーション。論理ゲートを配線し、入力を 0 と 1 で切り替えると、出力がすぐに更新されます。半加算器や全加算器のサンプルも試せます。",
+      },
+      ko: {
+        name: "논리 회로 시뮬레이터",
+        description:
+          "브라우저에서 디지털 논리 회로를 구성하고 시뮬레이션하세요. 논리 게이트를 연결하고 입력을 0과 1로 바꾸면 출력이 즉시 갱신됩니다. 반가산기와 전가산기 예제를 바로 실행해 보세요.",
+      },
+      ms: {
+        name: "Simulator Litar Logik",
+        description:
+          "Bina dan simulasikan litar logik digital dalam talian. Sambungkan get logik, tukar masukan perduaan dan lihat perubahan keluaran serta-merta. Mulakan dengan contoh penambah separuh atau penambah penuh.",
+      },
+      nl: {
+        name: "Simulator voor logische schakelingen",
+        description:
+          "Bouw en simuleer digitale schakelingen online. Verbind logische poorten, schakel binaire ingangen om en zie meteen wat er op de uitgangen verandert. Begin met een halve of volledige opteller.",
+      },
+      no: {
+        name: "Simulator for logiske kretser",
+        description:
+          "Bygg og simuler digitale kretser på nett. Koble sammen logiske porter, veksle mellom binære inngangsverdier og se utgangene endre seg med én gang. Start med en halvadder eller fulladder.",
+      },
+      pl: {
+        name: "Symulator układów logicznych",
+        description:
+          "Buduj i symuluj cyfrowe układy logiczne online. Łącz bramki, przełączaj wejścia binarne i obserwuj natychmiastowe zmiany wyjść. Zacznij od półsumatora lub sumatora pełnego.",
+      },
+      pt: {
+        name: "Simulador de circuitos lógicos",
+        description:
+          "Monte e simule circuitos lógicos digitais online. Conecte portas lógicas, alterne as entradas binárias e acompanhe as saídas em tempo real. Experimente um meio somador ou um somador completo.",
+      },
+      ru: {
+        name: "Симулятор логических схем",
+        description:
+          "Собирайте и моделируйте цифровые логические схемы онлайн. Соединяйте логические элементы, переключайте двоичные входы и сразу наблюдайте изменения на выходах. Начните с полусумматора или полного сумматора.",
+      },
+      sv: {
+        name: "Simulator för logiska kretsar",
+        description:
+          "Bygg och simulera digitala kretsar online. Koppla logikgrindar, växla binära ingångar och se hur utgångarna ändras direkt. Börja med en halvadderare eller heladderare.",
+      },
+      th: {
+        name: "โปรแกรมจำลองวงจรลอจิก",
+        description:
+          "ประกอบและจำลองวงจรลอจิกดิจิทัลออนไลน์ ต่อสายระหว่างลอจิกเกต สลับอินพุตระหว่าง 0 กับ 1 แล้วดูเอาต์พุตที่เปลี่ยนทันที เริ่มลองได้จากวงจรบวกครึ่งหรือวงจรบวกเต็ม",
+      },
+      tr: {
+        name: "Mantık Devresi Simülatörü",
+        description:
+          "Dijital mantık devrelerini çevrimiçi kurun ve simüle edin. Mantık kapılarını bağlayın, ikili girişleri değiştirin ve çıkışları anında görün. Yarım toplayıcı veya tam toplayıcı örneğiyle başlayın.",
+      },
+      vi: {
+        name: "Trình mô phỏng mạch logic",
+        description:
+          "Lắp và mô phỏng mạch logic số ngay trong trình duyệt. Nối các cổng logic, chuyển đầu vào giữa 0 và 1 rồi xem đầu ra thay đổi tức thì. Có sẵn ví dụ bộ cộng bán phần và toàn phần.",
+      },
+      "zh-CN": {
+        name: "逻辑电路模拟器",
+        description:
+          "在线搭建和模拟数字逻辑电路。连接逻辑门，切换二进制输入，即时查看输出变化。可从半加器或全加器示例开始。",
+      },
+      "zh-TW": {
+        name: "邏輯電路模擬器",
+        description:
+          "在線上組裝與模擬數位邏輯電路。連接邏輯閘、切換二進位輸入，即時查看輸出變化。可從半加器或全加器範例開始。",
       },
     },
   },
@@ -59418,6 +60055,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "佔位圖產生器",
         description:
           "產生自訂尺寸、顏色、漸層和文字的佔位圖。支援 PNG、JPG、SVG、WebP 格式及 Retina 高清輸出。",
+      },
+    },
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    category: "3d-cad",
+    icon: "arrow-left-right",
+    tags: [
+      "ply",
+      "stl",
+      "obj",
+      "ply to stl",
+      "ply to obj",
+      "mesh",
+      "point cloud",
+      "convert",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل PLY إلى STL أو OBJ",
+        description:
+          "حوّل ملفات PLY النصية (ASCII) أو الثنائية إلى STL أو OBJ في متصفحك. صدّر شبكة سطحية لبرامج التقطيع أو النمذجة، أو احتفظ بسحابة النقاط في ملف OBJ.",
+      },
+      de: {
+        name: "PLY-Konverter für STL und OBJ",
+        description:
+          "Wandle ASCII- oder binäre PLY-Dateien im Browser in STL oder OBJ um. Exportiere ein Oberflächennetz für den Slicer oder die 3D-Modellierung oder speichere eine Punktwolke als OBJ-Punkte.",
+      },
+      en: {
+        name: "PLY to STL or OBJ Converter",
+        description:
+          "Convert ASCII or binary PLY files to STL or OBJ in your browser. Export a surface mesh for slicing or modeling, or keep a point cloud as OBJ points.",
+      },
+      es: {
+        name: "Conversor de PLY a STL u OBJ",
+        description:
+          "Convierte archivos PLY ASCII o binarios a STL u OBJ en tu navegador. Exporta una malla de superficie para impresión 3D o modelado, o conserva la nube de puntos en un archivo OBJ.",
+      },
+      fr: {
+        name: "Convertisseur PLY en STL ou OBJ",
+        description:
+          "Convertissez des fichiers PLY ASCII ou binaires en STL ou OBJ dans votre navigateur. Exportez un maillage de surface pour le tranchage ou la modélisation, ou conservez un nuage de points au format OBJ.",
+      },
+      he: {
+        name: "ממיר PLY ל־STL או ל־OBJ",
+        description:
+          "המירו בדפדפן קובצי PLY בקידוד ASCII או בפורמט בינארי ל־STL או ל־OBJ. ייצאו רשת משטח לתוכנות חיתוך או מידול, או שמרו ענן נקודות כנקודות בקובץ OBJ.",
+      },
+      hi: {
+        name: "PLY से STL या OBJ कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में ASCII या बाइनरी PLY फ़ाइलों को STL या OBJ में बदलें। स्लाइसिंग या मॉडलिंग के लिए सतह का मेश निर्यात करें या पॉइंट क्लाउड को OBJ पॉइंट के रूप में रखें।",
+      },
+      id: {
+        name: "Konverter PLY ke STL atau OBJ",
+        description:
+          "Konversi file PLY ASCII atau biner ke STL atau OBJ di browser. Ekspor mesh permukaan untuk pemodelan atau aplikasi slicer, atau simpan awan titik sebagai titik OBJ.",
+      },
+      it: {
+        name: "Convertitore da PLY a STL o OBJ",
+        description:
+          "Converti file PLY ASCII o binari in STL o OBJ nel browser. Esporta una mesh di superficie per lo slicing o la modellazione, oppure conserva una nuvola di punti in formato OBJ.",
+      },
+      ja: {
+        name: "PLY → STL・OBJ 変換",
+        description:
+          "ASCII またはバイナリの PLY ファイルをブラウザーで STL または OBJ に変換します。スライスやモデリング用にサーフェスメッシュを出力したり、点群を OBJ の点として保持したりできます。",
+      },
+      ko: {
+        name: "PLY → STL 또는 OBJ 변환기",
+        description:
+          "브라우저에서 ASCII 또는 바이너리 PLY 파일을 STL 또는 OBJ로 변환합니다. 슬라이싱이나 모델링을 위한 표면 메시를 내보내거나 점 구름을 OBJ 점으로 유지하세요.",
+      },
+      ms: {
+        name: "Penukar PLY kepada STL atau OBJ",
+        description:
+          "Tukar fail PLY ASCII atau binari kepada STL atau OBJ dalam pelayar. Eksport jejaring permukaan untuk penghirisan atau pemodelan, atau simpan awan titik sebagai titik OBJ.",
+      },
+      nl: {
+        name: "PLY naar STL- of OBJ-converter",
+        description:
+          "Converteer ASCII- of binaire PLY-bestanden naar STL of OBJ in je browser. Exporteer een polygoonnet voor een slicer of 3D-modelleersoftware, of behoud een puntenwolk als OBJ-punten.",
+      },
+      no: {
+        name: "PLY til STL- eller OBJ-konverterer",
+        description:
+          "Konverter PLY-filer i ASCII- eller binærformat til STL eller OBJ i nettleseren. Eksporter et overflatenett til et slicerprogram eller til 3D-modellering, eller behold en punktsky som OBJ-punkter.",
+      },
+      pl: {
+        name: "Konwerter PLY na STL lub OBJ",
+        description:
+          "Konwertuj pliki PLY w formacie ASCII lub binarnym na STL albo OBJ w przeglądarce. Eksportuj siatkę powierzchni do druku 3D lub modelowania albo zapisz chmurę punktów w pliku OBJ.",
+      },
+      pt: {
+        name: "Conversor de PLY para STL ou OBJ",
+        description:
+          "Converta arquivos PLY ASCII ou binários para STL ou OBJ no navegador. Exporte uma malha de superfície para fatiamento ou modelagem, ou preserve uma nuvem de pontos no formato OBJ.",
+      },
+      ru: {
+        name: "Конвертер PLY в STL или OBJ",
+        description:
+          "Преобразуйте текстовые файлы PLY в кодировке ASCII и двоичные файлы PLY в STL или OBJ прямо в браузере. Экспортируйте сетку поверхности для слайсера или 3D-редактора либо сохраните облако точек в OBJ.",
+      },
+      sv: {
+        name: "PLY till STL- eller OBJ-konverterare",
+        description:
+          "Konvertera PLY-filer i ASCII- eller binärformat till STL eller OBJ i webbläsaren. Exportera ett ytnät för slicerprogram eller 3D-modellering, eller behåll ett punktmoln som OBJ-punkter.",
+      },
+      th: {
+        name: "โปรแกรมแปลง PLY เป็น STL หรือ OBJ",
+        description:
+          "แปลงไฟล์ PLY แบบ ASCII หรือไบนารีเป็น STL หรือ OBJ ในเบราว์เซอร์ ส่งออกเมชพื้นผิวเพื่อตัดชั้นหรือสร้างโมเดล หรือเก็บกลุ่มจุดเป็นข้อมูลจุดใน OBJ",
+      },
+      tr: {
+        name: "PLY’den STL veya OBJ’ye Dönüştürücü",
+        description:
+          "ASCII veya ikili PLY dosyalarını tarayıcınızda STL ya da OBJ’ye dönüştürün. Dilimleme veya modelleme için yüzey ağını dışa aktarın ya da nokta bulutunu OBJ noktaları olarak saklayın.",
+      },
+      vi: {
+        name: "Trình chuyển đổi PLY sang STL hoặc OBJ",
+        description:
+          "Chuyển tệp PLY dạng ASCII hoặc nhị phân sang STL hay OBJ ngay trong trình duyệt. Xuất lưới bề mặt để cắt lớp hoặc dựng mô hình, hoặc lưu đám mây điểm dưới dạng các điểm OBJ.",
+      },
+      "zh-CN": {
+        name: "PLY 转 STL 或 OBJ 转换器",
+        description:
+          "在浏览器中将 ASCII 或二进制 PLY 文件转换为 STL 或 OBJ。导出曲面网格用于切片或建模，或将点云保留为 OBJ 点。",
+      },
+      "zh-TW": {
+        name: "PLY 轉 STL 或 OBJ 轉換器",
+        description:
+          "在瀏覽器中將 ASCII 或二進位 PLY 檔案轉換為 STL 或 OBJ。匯出曲面網格以供切片或建模，或將點雲保留為 OBJ 點。",
       },
     },
   },
@@ -80336,6 +81105,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "影片音訊擷取器",
         description:
           "在瀏覽器中從 MP4 或 WebM 影片擷取音訊。選擇音軌並試聽後，可將 MP4 的 AAC 音軌下載為 M4A，或下載純音訊 WebM，無需重新編碼。",
+      },
+    },
+  },
+  {
+    slug: "video-compressor",
+    category: "video",
+    icon: "minimize-2",
+    tags: [
+      "video",
+      "compress",
+      "target file size",
+      "smaller",
+      "mb",
+      "mp4",
+      "mov",
+      "webm",
+      "mkv",
+      "avi",
+    ],
+    locales: {
+      ar: {
+        name: "ضغط الفيديو",
+        description:
+          "اضغط ملفات الفيديو بصيغ MP4 وMOV وWebM وMKV وAVI إلى حجم تحدده بالميغابايت. عاين ملف MP4 الناتج ونزّله مباشرةً من متصفحك.",
+      },
+      de: {
+        name: "Video komprimieren",
+        description:
+          "Komprimiere MP4-, MOV-, WebM-, MKV- und AVI-Videos auf eine gewünschte Dateigröße in MB. Sieh dir die Vorschau an und lade die MP4-Datei direkt im Browser herunter.",
+      },
+      en: {
+        name: "Video Compressor",
+        description:
+          "Compress MP4, MOV, WebM, MKV, and AVI videos to a target file size in MB. Preview and download an MP4 directly from your browser.",
+      },
+      es: {
+        name: "Comprimir video",
+        description:
+          "Comprime videos MP4, MOV, WebM, MKV y AVI al tamaño que elijas en MB. Previsualiza y descarga el MP4 directamente desde tu navegador.",
+      },
+      fr: {
+        name: "Compresser une vidéo",
+        description:
+          "Compressez vos vidéos MP4, MOV, WebM, MKV et AVI à la taille souhaitée en Mo. Prévisualisez et téléchargez le MP4 directement dans votre navigateur.",
+      },
+      he: {
+        name: "דחיסת וידאו",
+        description:
+          "דחסו סרטוני MP4, MOV, WebM, MKV ו-AVI לגודל שתבחרו ב-MB. צפו בתוצאה והורידו קובץ MP4 ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "वीडियो कंप्रेसर",
+        description:
+          "MP4, MOV, WebM, MKV और AVI वीडियो को MB में तय फ़ाइल साइज़ तक कंप्रेस करें। अपने ब्राउज़र में MP4 का पूर्वावलोकन करें और उसे डाउनलोड करें।",
+      },
+      id: {
+        name: "Kompres Video",
+        description:
+          "Kompres video MP4, MOV, WebM, MKV, dan AVI hingga batas ukuran file dalam MB. Lihat pratinjau dan unduh hasilnya sebagai MP4 langsung dari browser.",
+      },
+      it: {
+        name: "Comprimi video",
+        description:
+          "Comprimi video MP4, MOV, WebM, MKV e AVI entro il limite di peso che scegli in MB. Guarda l’anteprima e scarica il file MP4 direttamente dal browser.",
+      },
+      ja: {
+        name: "動画圧縮",
+        description:
+          "MP4、MOV、WebM、MKV、AVIの動画を指定したファイルサイズ（MB）以下に圧縮できます。ブラウザーでプレビューし、MP4をダウンロードできます。",
+      },
+      ko: {
+        name: "동영상 압축",
+        description:
+          "MP4, MOV, WebM, MKV, AVI 동영상을 원하는 파일 크기(MB) 이하로 압축하세요. 브라우저에서 미리 보고 MP4로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Mampatkan Video",
+        description:
+          "Mampatkan video MP4, MOV, WebM, MKV dan AVI mengikut had saiz fail dalam MB. Pratonton dan muat turun hasilnya sebagai MP4 terus daripada pelayar.",
+      },
+      nl: {
+        name: "Video comprimeren",
+        description:
+          "Comprimeer MP4-, MOV-, WebM-, MKV- en AVI-video’s tot een zelfgekozen bestandsgrootte in MB. Bekijk het resultaat en download het als MP4 vanuit je browser.",
+      },
+      no: {
+        name: "Komprimer video",
+        description:
+          "Komprimer MP4-, MOV-, WebM-, MKV- og AVI-videoer til en valgt filstørrelse i MB. Forhåndsvis resultatet og last ned en MP4-fil direkte i nettleseren.",
+      },
+      pl: {
+        name: "Kompresja wideo",
+        description:
+          "Kompresuj filmy MP4, MOV, WebM, MKV i AVI do wybranego rozmiaru w MB. Obejrzyj wynik i pobierz plik MP4 bezpośrednio z przeglądarki.",
+      },
+      pt: {
+        name: "Comprimir vídeo",
+        description:
+          "Comprima vídeos MP4, MOV, WebM, MKV e AVI para o tamanho desejado em MB. Pré-visualize e baixe o MP4 diretamente no navegador.",
+      },
+      ru: {
+        name: "Сжатие видео",
+        description:
+          "Сожмите видео MP4, MOV, WebM, MKV или AVI до заданного размера в МБ. Просмотрите результат и скачайте MP4 прямо из браузера.",
+      },
+      sv: {
+        name: "Videokomprimering",
+        description:
+          "Komprimera MP4-, MOV-, WebM-, MKV- och AVI-videor till valfri filstorlek i MB. Förhandsvisa resultatet och ladda ned en MP4-fil direkt i webbläsaren.",
+      },
+      th: {
+        name: "บีบอัดวิดีโอ",
+        description:
+          "ลดขนาดไฟล์วิดีโอ MP4, MOV, WebM, MKV และ AVI ให้ไม่เกินขนาดที่กำหนดเป็น MB ดูตัวอย่างและดาวน์โหลดเป็น MP4 ได้จากเบราว์เซอร์โดยตรง",
+      },
+      tr: {
+        name: "Video Sıkıştırıcı",
+        description:
+          "MP4, MOV, WebM, MKV ve AVI videolarını MB cinsinden belirlediğiniz boyuta sıkıştırın. MP4 çıktısını doğrudan tarayıcınızda önizleyin ve indirin.",
+      },
+      vi: {
+        name: "Nén video",
+        description:
+          "Nén video MP4, MOV, WebM, MKV và AVI theo dung lượng mong muốn tính bằng MB. Xem trước kết quả và tải tệp MP4 ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "视频压缩",
+        description:
+          "将 MP4、MOV、WebM、MKV 或 AVI 视频压缩到指定大小（MB），直接在浏览器中预览并下载 MP4。",
+      },
+      "zh-TW": {
+        name: "影片壓縮",
+        description:
+          "將 MP4、MOV、WebM、MKV 或 AVI 影片壓縮到指定大小（MB），直接在瀏覽器中預覽並下載 MP4。",
       },
     },
   },

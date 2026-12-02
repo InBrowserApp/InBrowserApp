@@ -498,6 +498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "misc",
+    name: "Penyunting Papan Catur (FEN dan PGN)",
+    slug: "chess-board-editor",
+  },
+  {
     category: "time",
     name: "Penukar Kalendar Lunar Cina",
     slug: "chinese-lunar-calendar-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Penghurai Ungkapan Cron",
     slug: "cron-expression-parser",
+  },
+  {
+    category: "image",
+    name: "Pembuat Corak Sulaman Silang Pangkah",
+    slug: "cross-stitch-pattern-maker",
   },
   {
     category: "network",
@@ -1223,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "guitar-chord-finder",
   },
   {
+    category: "music",
+    name: "Penyunting Tab Gitar",
+    slug: "guitar-tab-editor",
+  },
+  {
     category: "network",
     name: "Penganalisis Rangkaian HAR",
     slug: "har-analyzer",
@@ -1493,6 +1508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ip-range-to-cidr-converter",
   },
   {
+    category: "text",
+    name: "Papan Kekunci IPA",
+    slug: "ipa-keyboard",
+  },
+  {
     category: "developer",
     name: "Pemapar Metadata IPA",
     slug: "ipa-metadata-viewer",
@@ -1741,6 +1761,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Pindahan Fail melalui Rangkaian Setempat",
     slug: "local-network-file-transfer",
+  },
+  {
+    category: "developer",
+    name: "Simulator Litar Logik",
+    slug: "logic-circuit-simulator",
   },
   {
     category: "text",
@@ -2321,6 +2346,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Penjana Imej Pemegang Tempat",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "Penukar PLY kepada STL atau OBJ",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",
@@ -3136,6 +3166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Pengekstrak Audio daripada Video",
     slug: "video-audio-extractor",
+  },
+  {
+    category: "video",
+    name: "Mampatkan Video",
+    slug: "video-compressor",
   },
   {
     category: "video",

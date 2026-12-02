@@ -1,0 +1,38 @@
+{
+  "parts": {
+    "input": "Interruttore di ingresso",
+    "output": "Indicatore di uscita",
+    "and": "Porta AND",
+    "or": "Porta OR",
+    "xor": "Porta XOR",
+    "not": "Porta NOT",
+    "nand": "Porta NAND",
+    "nor": "Porta NOR",
+    "xnor": "Porta XNOR"
+  },
+  "examples": {
+    "half": "Semisommatore",
+    "full": "Sommatore completo",
+    "blank": "Circuito vuoto"
+  },
+  "component": "Componente",
+  "add": "Aggiungi",
+  "example": "Esempi",
+  "undo": "Annulla modifica",
+  "board": "Area del circuito",
+  "empty": "Aggiungi un interruttore di ingresso, una porta logica e un indicatore di uscita per costruire il tuo primo circuito.",
+  "hint": "Aziona un interruttore per provare il circuito. Per collegare due componenti, seleziona un pin di uscita, poi uno di ingresso.",
+  "from": "Collegamento da {node}. Seleziona un pin di ingresso.",
+  "wire": "Collegamento da {source} a {target}.",
+  "disconnect": "Scollega",
+  "cancel": "Annulla",
+  "cycle": "Questo collegamento creerebbe un anello di retroazione. Seleziona un altro pin di ingresso.",
+  "inputPin": "Ingresso {pin} di {node}",
+  "outputPin": "Pin di uscita di {node}",
+  "connectedPin": "{pin}, collegato a {source}",
+  "toggle": "Commuta l’ingresso {node}",
+  "remove": "Rimuovi {node}",
+  "outputValue": "Valore di uscita di {node}",
+  "unknown": "Sconosciuto",
+  "scroll": "Scorri l’area di lavoro per vedere il resto del circuito."
+}

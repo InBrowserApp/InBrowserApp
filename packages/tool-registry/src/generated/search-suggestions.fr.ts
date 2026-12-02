@@ -498,6 +498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "misc",
+    name: "Éditeur d’échiquier (FEN et PGN)",
+    slug: "chess-board-editor",
+  },
+  {
     category: "time",
     name: "Convertisseur de calendrier lunaire chinois",
     slug: "chinese-lunar-calendar-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Analyseur d’expressions cron",
     slug: "cron-expression-parser",
+  },
+  {
+    category: "image",
+    name: "Générateur de grilles de point de croix",
+    slug: "cross-stitch-pattern-maker",
   },
   {
     category: "network",
@@ -1223,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "guitar-chord-finder",
   },
   {
+    category: "music",
+    name: "Éditeur de tablatures de guitare",
+    slug: "guitar-tab-editor",
+  },
+  {
     category: "network",
     name: "Analyseur réseau HAR",
     slug: "har-analyzer",
@@ -1493,6 +1508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ip-range-to-cidr-converter",
   },
   {
+    category: "text",
+    name: "Clavier API",
+    slug: "ipa-keyboard",
+  },
+  {
     category: "developer",
     name: "Visionneuse de métadonnées IPA",
     slug: "ipa-metadata-viewer",
@@ -1741,6 +1761,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Transfert de fichiers sur le réseau local",
     slug: "local-network-file-transfer",
+  },
+  {
+    category: "developer",
+    name: "Simulateur de circuits logiques",
+    slug: "logic-circuit-simulator",
   },
   {
     category: "text",
@@ -2321,6 +2346,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Générateur d'Images Placeholder",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "Convertisseur PLY en STL ou OBJ",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",
@@ -3136,6 +3166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Extracteur audio de vidéos",
     slug: "video-audio-extractor",
+  },
+  {
+    category: "video",
+    name: "Compresser une vidéo",
+    slug: "video-compressor",
   },
   {
     category: "video",

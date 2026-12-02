@@ -498,6 +498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "misc",
+    name: "Редактор шахматной доски (FEN и PGN)",
+    slug: "chess-board-editor",
+  },
+  {
     category: "time",
     name: "Конвертер китайского лунного календаря",
     slug: "chinese-lunar-calendar-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Парсер cron-выражений",
     slug: "cron-expression-parser",
+  },
+  {
+    category: "image",
+    name: "Редактор схем вышивки крестом",
+    slug: "cross-stitch-pattern-maker",
   },
   {
     category: "network",
@@ -1223,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "guitar-chord-finder",
   },
   {
+    category: "music",
+    name: "Редактор гитарных табулатур",
+    slug: "guitar-tab-editor",
+  },
+  {
     category: "network",
     name: "Анализатор сетевых журналов HAR",
     slug: "har-analyzer",
@@ -1493,6 +1508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ip-range-to-cidr-converter",
   },
   {
+    category: "text",
+    name: "Клавиатура МФА",
+    slug: "ipa-keyboard",
+  },
+  {
     category: "developer",
     name: "Просмотр метаданных IPA",
     slug: "ipa-metadata-viewer",
@@ -1741,6 +1761,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Передача файлов по локальной сети",
     slug: "local-network-file-transfer",
+  },
+  {
+    category: "developer",
+    name: "Симулятор логических схем",
+    slug: "logic-circuit-simulator",
   },
   {
     category: "text",
@@ -2321,6 +2346,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Генератор изображений-заполнителей",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "Конвертер PLY в STL или OBJ",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",
@@ -3136,6 +3166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Извлечение звука из видео",
     slug: "video-audio-extractor",
+  },
+  {
+    category: "video",
+    name: "Сжатие видео",
+    slug: "video-compressor",
   },
   {
     category: "video",

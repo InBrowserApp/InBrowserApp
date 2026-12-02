@@ -1,0 +1,20 @@
+{
+  "transcription": "التدوين الصوتي",
+  "placeholder": "اكتب هنا أو اختر من الرموز أدناه",
+  "example": "جرّب مثالًا",
+  "clear": "مسح النص",
+  "copy": "نسخ التدوين",
+  "copied": "تم النسخ",
+  "copyFailed": "حدّد النص وانسخه يدويًا",
+  "keyboard": "مجموعات رموز IPA",
+  "common": "رموز شائعة",
+  "vowels": "الصوائت",
+  "consonants": "الصوامت",
+  "pulmonic": "الصوامت الرئوية",
+  "nonPulmonic": "الصوامت غير الرئوية",
+  "otherConsonants": "صوامت أخرى",
+  "diacritics": "علامات التمييز",
+  "stress": "النبر والطول",
+  "tones": "النغمات",
+  "insertSymbol": "إدراج {symbol}"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Schachbrett-Editor (FEN und PGN)",
+  "description": "Baue Schachstellungen auf und importiere oder kopiere ihre FEN. Spiele Partien nach, zeichne Züge auf, bearbeite PGN-Text und lade Partien als PGN-Datei herunter."
+}

@@ -1,0 +1,20 @@
+{
+  "transcription": "Fonetik çevriyazı",
+  "placeholder": "Buraya yazın veya aşağıdan simge seçin",
+  "example": "Örnek dene",
+  "clear": "Metni temizle",
+  "copy": "Çevriyazıyı kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Metni seçip elle kopyalayın",
+  "keyboard": "IPA simge grupları",
+  "common": "Yaygın simgeler",
+  "vowels": "Ünlüler",
+  "consonants": "Ünsüzler",
+  "pulmonic": "Akciğersi ünsüzler",
+  "nonPulmonic": "Akciğer dışı ünsüzler",
+  "otherConsonants": "Diğer ünsüzler",
+  "diacritics": "Diakritik işaretler",
+  "stress": "Vurgu ve uzunluk",
+  "tones": "Tonlar",
+  "insertSymbol": "{symbol} simgesini ekle"
+}

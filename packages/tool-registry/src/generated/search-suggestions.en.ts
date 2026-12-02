@@ -498,6 +498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "misc",
+    name: "Chess Board Editor (FEN & PGN)",
+    slug: "chess-board-editor",
+  },
+  {
     category: "time",
     name: "Chinese Lunar Calendar Converter",
     slug: "chinese-lunar-calendar-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Cron Expression Parser",
     slug: "cron-expression-parser",
+  },
+  {
+    category: "image",
+    name: "Cross Stitch Pattern Maker",
+    slug: "cross-stitch-pattern-maker",
   },
   {
     category: "network",
@@ -1223,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "guitar-chord-finder",
   },
   {
+    category: "music",
+    name: "Guitar Tab Editor",
+    slug: "guitar-tab-editor",
+  },
+  {
     category: "network",
     name: "HAR Network Analyzer",
     slug: "har-analyzer",
@@ -1493,6 +1508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ip-range-to-cidr-converter",
   },
   {
+    category: "text",
+    name: "IPA Keyboard",
+    slug: "ipa-keyboard",
+  },
+  {
     category: "developer",
     name: "IPA Metadata Viewer",
     slug: "ipa-metadata-viewer",
@@ -1741,6 +1761,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Local Network File Transfer",
     slug: "local-network-file-transfer",
+  },
+  {
+    category: "developer",
+    name: "Logic Circuit Simulator",
+    slug: "logic-circuit-simulator",
   },
   {
     category: "text",
@@ -2321,6 +2346,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Placeholder Image Generator",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "PLY to STL or OBJ Converter",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",
@@ -3136,6 +3166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Video Audio Extractor",
     slug: "video-audio-extractor",
+  },
+  {
+    category: "video",
+    name: "Video Compressor",
+    slug: "video-compressor",
   },
   {
     category: "video",

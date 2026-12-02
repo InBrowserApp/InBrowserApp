@@ -1,0 +1,21 @@
+{
+  "play": "Play",
+  "stop": "Stop",
+  "tempo": "Tempo (BPM)",
+  "tuning": "Tuning",
+  "standard": "Standard",
+  "dropD": "Drop D",
+  "undo": "Undo",
+  "newTab": "New tab",
+  "addBar": "Add bar",
+  "removeBar": "Remove last bar",
+  "copy": "Copy tab",
+  "copied": "Tab copied",
+  "copyError": "Couldn't copy the tab. Download the text file instead.",
+  "download": "Download .txt",
+  "bar": "Bar {bar}",
+  "cell": "Bar {bar}, position {step}, string {string}",
+  "editHint": "Tap a cell and enter a fret from 0 to 24. Use the arrow keys to move or Delete to clear a note.",
+  "rhythm": "4/4 · Eighth-note grid",
+  "audioError": "Couldn't start audio. Press Play to try again."
+}

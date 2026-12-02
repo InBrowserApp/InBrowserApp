@@ -1,0 +1,38 @@
+{
+  "parts": {
+    "input": "Sakelar masukan",
+    "output": "Indikator keluaran",
+    "and": "Gerbang AND",
+    "or": "Gerbang OR",
+    "xor": "Gerbang XOR",
+    "not": "Gerbang NOT",
+    "nand": "Gerbang NAND",
+    "nor": "Gerbang NOR",
+    "xnor": "Gerbang XNOR"
+  },
+  "examples": {
+    "half": "Penjumlah setengah",
+    "full": "Penjumlah penuh",
+    "blank": "Rangkaian kosong"
+  },
+  "component": "Komponen",
+  "add": "Tambahkan",
+  "example": "Contoh",
+  "undo": "Urungkan",
+  "board": "Papan rangkaian",
+  "empty": "Tambahkan sakelar masukan, gerbang, dan indikator keluaran untuk merakit rangkaian pertama Anda.",
+  "hint": "Ubah posisi sakelar untuk menguji rangkaian. Untuk memasang kabel, pilih pin keluaran, lalu pin masukan.",
+  "from": "Memasang kabel dari {node}. Pilih pin masukan.",
+  "wire": "Kabel dari {source} ke {target}.",
+  "disconnect": "Putuskan sambungan",
+  "cancel": "Batal",
+  "cycle": "Kabel ini akan membentuk loop umpan balik. Pilih pin masukan lain.",
+  "inputPin": "Pin masukan {pin} pada {node}",
+  "outputPin": "Pin keluaran pada {node}",
+  "connectedPin": "{pin}, terhubung ke {source}",
+  "toggle": "Ubah masukan {node}",
+  "remove": "Hapus {node}",
+  "outputValue": "Nilai keluaran {node}",
+  "unknown": "Tidak diketahui",
+  "scroll": "Gulir papan untuk melihat bagian rangkaian lainnya."
+}

@@ -498,6 +498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "misc",
+    name: "शतरंज बोर्ड एडिटर (FEN और PGN)",
+    slug: "chess-board-editor",
+  },
+  {
     category: "time",
     name: "चीनी चंद्र कैलेंडर कन्वर्टर",
     slug: "chinese-lunar-calendar-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Cron एक्सप्रेशन पार्सर",
     slug: "cron-expression-parser",
+  },
+  {
+    category: "image",
+    name: "क्रॉस स्टिच पैटर्न बनाएँ",
+    slug: "cross-stitch-pattern-maker",
   },
   {
     category: "network",
@@ -1223,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "guitar-chord-finder",
   },
   {
+    category: "music",
+    name: "गिटार टैब एडिटर",
+    slug: "guitar-tab-editor",
+  },
+  {
     category: "network",
     name: "HAR नेटवर्क विश्लेषक",
     slug: "har-analyzer",
@@ -1493,6 +1508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ip-range-to-cidr-converter",
   },
   {
+    category: "text",
+    name: "IPA कीबोर्ड",
+    slug: "ipa-keyboard",
+  },
+  {
     category: "developer",
     name: "IPA मेटाडेटा व्यूअर",
     slug: "ipa-metadata-viewer",
@@ -1741,6 +1761,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "लोकल नेटवर्क पर फ़ाइल ट्रांसफ़र",
     slug: "local-network-file-transfer",
+  },
+  {
+    category: "developer",
+    name: "लॉजिक सर्किट सिमुलेटर",
+    slug: "logic-circuit-simulator",
   },
   {
     category: "text",
@@ -2321,6 +2346,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "प्लेसहोल्डर छवि जनरेटर",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "PLY से STL या OBJ कन्वर्टर",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",
@@ -3136,6 +3166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "वीडियो ऑडियो एक्सट्रैक्टर",
     slug: "video-audio-extractor",
+  },
+  {
+    category: "video",
+    name: "वीडियो कंप्रेसर",
+    slug: "video-compressor",
   },
   {
     category: "video",

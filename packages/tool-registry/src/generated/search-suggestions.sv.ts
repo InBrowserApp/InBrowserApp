@@ -498,6 +498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "misc",
+    name: "Schackbrädeditor (FEN och PGN)",
+    slug: "chess-board-editor",
+  },
+  {
     category: "time",
     name: "Datumomvandlare för den kinesiska månkalendern",
     slug: "chinese-lunar-calendar-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Tolk för cron-uttryck",
     slug: "cron-expression-parser",
+  },
+  {
+    category: "image",
+    name: "Skapa korsstygnsmönster",
+    slug: "cross-stitch-pattern-maker",
   },
   {
     category: "network",
@@ -1223,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "guitar-chord-finder",
   },
   {
+    category: "music",
+    name: "Tabulaturredigerare för gitarr",
+    slug: "guitar-tab-editor",
+  },
+  {
     category: "network",
     name: "HAR-nätverksanalysator",
     slug: "har-analyzer",
@@ -1493,6 +1508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ip-range-to-cidr-converter",
   },
   {
+    category: "text",
+    name: "IPA-tangentbord",
+    slug: "ipa-keyboard",
+  },
+  {
     category: "developer",
     name: "Visare för IPA-metadata",
     slug: "ipa-metadata-viewer",
@@ -1741,6 +1761,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Filöverföring i lokalt nätverk",
     slug: "local-network-file-transfer",
+  },
+  {
+    category: "developer",
+    name: "Simulator för logiska kretsar",
+    slug: "logic-circuit-simulator",
   },
   {
     category: "text",
@@ -2321,6 +2346,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Platshållarbildgenerator",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "PLY till STL- eller OBJ-konverterare",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",
@@ -3136,6 +3166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Extrahera ljud från video",
     slug: "video-audio-extractor",
+  },
+  {
+    category: "video",
+    name: "Videokomprimering",
+    slug: "video-compressor",
   },
   {
     category: "video",

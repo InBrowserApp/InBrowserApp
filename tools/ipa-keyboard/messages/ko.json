@@ -1,0 +1,20 @@
+{
+  "transcription": "발음 표기",
+  "placeholder": "여기에 입력하거나 아래에서 기호를 선택하세요",
+  "example": "예시 사용",
+  "clear": "텍스트 지우기",
+  "copy": "발음 표기 복사",
+  "copied": "복사됨",
+  "copyFailed": "텍스트를 선택해 직접 복사하세요",
+  "keyboard": "IPA 기호 분류",
+  "common": "자주 쓰는 기호",
+  "vowels": "모음",
+  "consonants": "자음",
+  "pulmonic": "폐기류 자음",
+  "nonPulmonic": "비폐기류 자음",
+  "otherConsonants": "기타 자음",
+  "diacritics": "보조 기호",
+  "stress": "강세와 길이",
+  "tones": "성조",
+  "insertSymbol": "{symbol} 삽입"
+}

@@ -498,6 +498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "misc",
+    name: "เครื่องมือแก้ไขกระดานหมากรุกสากล (FEN และ PGN)",
+    slug: "chess-board-editor",
+  },
+  {
     category: "time",
     name: "แปลงวันที่ปฏิทินจันทรคติจีน",
     slug: "chinese-lunar-calendar-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "ตัวแยกวิเคราะห์นิพจน์ cron",
     slug: "cron-expression-parser",
+  },
+  {
+    category: "image",
+    name: "เครื่องมือออกแบบลายปักครอสติช",
+    slug: "cross-stitch-pattern-maker",
   },
   {
     category: "network",
@@ -1223,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "guitar-chord-finder",
   },
   {
+    category: "music",
+    name: "โปรแกรมเขียนแท็บกีตาร์",
+    slug: "guitar-tab-editor",
+  },
+  {
     category: "network",
     name: "เครื่องมือวิเคราะห์เครือข่าย HAR",
     slug: "har-analyzer",
@@ -1493,6 +1508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ip-range-to-cidr-converter",
   },
   {
+    category: "text",
+    name: "แป้นพิมพ์ IPA",
+    slug: "ipa-keyboard",
+  },
+  {
     category: "developer",
     name: "โปรแกรมดูข้อมูลเมตา IPA",
     slug: "ipa-metadata-viewer",
@@ -1741,6 +1761,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "ส่งไฟล์ผ่านเครือข่ายภายใน",
     slug: "local-network-file-transfer",
+  },
+  {
+    category: "developer",
+    name: "โปรแกรมจำลองวงจรลอจิก",
+    slug: "logic-circuit-simulator",
   },
   {
     category: "text",
@@ -2321,6 +2346,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "ตัวสร้างภาพตัวยึดตำแหน่ง",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "โปรแกรมแปลง PLY เป็น STL หรือ OBJ",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",
@@ -3136,6 +3166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "เครื่องมือแยกเสียงจากวิดีโอ",
     slug: "video-audio-extractor",
+  },
+  {
+    category: "video",
+    name: "บีบอัดวิดีโอ",
+    slug: "video-compressor",
   },
   {
     category: "video",

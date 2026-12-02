@@ -498,6 +498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "misc",
+    name: "체스 보드 편집기 (FEN / PGN)",
+    slug: "chess-board-editor",
+  },
+  {
     category: "time",
     name: "중국 음력·양력 변환기",
     slug: "chinese-lunar-calendar-converter",
@@ -631,6 +636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "time",
     name: "Cron 표현식 파서",
     slug: "cron-expression-parser",
+  },
+  {
+    category: "image",
+    name: "십자수 도안 만들기",
+    slug: "cross-stitch-pattern-maker",
   },
   {
     category: "network",
@@ -1223,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "guitar-chord-finder",
   },
   {
+    category: "music",
+    name: "기타 타브 악보 편집기",
+    slug: "guitar-tab-editor",
+  },
+  {
     category: "network",
     name: "HAR 네트워크 분석기",
     slug: "har-analyzer",
@@ -1493,6 +1508,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ip-range-to-cidr-converter",
   },
   {
+    category: "text",
+    name: "IPA 음성 기호 키보드",
+    slug: "ipa-keyboard",
+  },
+  {
     category: "developer",
     name: "IPA 메타데이터 뷰어",
     slug: "ipa-metadata-viewer",
@@ -1741,6 +1761,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "로컬 네트워크 파일 전송",
     slug: "local-network-file-transfer",
+  },
+  {
+    category: "developer",
+    name: "논리 회로 시뮬레이터",
+    slug: "logic-circuit-simulator",
   },
   {
     category: "text",
@@ -2321,6 +2346,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "플레이스홀더 이미지 생성기",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "3d-cad",
+    name: "PLY → STL 또는 OBJ 변환기",
+    slug: "ply-to-stl-obj-converter",
   },
   {
     category: "3d-cad",
@@ -3136,6 +3166,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "동영상 오디오 추출기",
     slug: "video-audio-extractor",
+  },
+  {
+    category: "video",
+    name: "동영상 압축",
+    slug: "video-compressor",
   },
   {
     category: "video",

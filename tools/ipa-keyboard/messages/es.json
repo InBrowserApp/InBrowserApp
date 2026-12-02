@@ -1,0 +1,20 @@
+{
+  "transcription": "Transcripción fonética",
+  "placeholder": "Escribe aquí o elige los símbolos de abajo",
+  "example": "Probar un ejemplo",
+  "clear": "Borrar texto",
+  "copy": "Copiar transcripción",
+  "copied": "Copiado",
+  "copyFailed": "Selecciona y copia el texto manualmente",
+  "keyboard": "Grupos de símbolos del AFI",
+  "common": "Símbolos frecuentes",
+  "vowels": "Vocales",
+  "consonants": "Consonantes",
+  "pulmonic": "Consonantes pulmonares",
+  "nonPulmonic": "Consonantes no pulmonares",
+  "otherConsonants": "Otras consonantes",
+  "diacritics": "Diacríticos",
+  "stress": "Acento y duración",
+  "tones": "Tonos",
+  "insertSymbol": "Insertar {symbol}"
+}

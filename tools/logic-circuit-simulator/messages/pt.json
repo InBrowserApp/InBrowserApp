@@ -1,0 +1,38 @@
+{
+  "parts": {
+    "input": "Chave de entrada",
+    "output": "Indicador de saída",
+    "and": "Porta AND",
+    "or": "Porta OR",
+    "xor": "Porta XOR",
+    "not": "Porta NOT",
+    "nand": "Porta NAND",
+    "nor": "Porta NOR",
+    "xnor": "Porta XNOR"
+  },
+  "examples": {
+    "half": "Meio somador",
+    "full": "Somador completo",
+    "blank": "Circuito em branco"
+  },
+  "component": "Componente",
+  "add": "Adicionar",
+  "example": "Exemplos",
+  "undo": "Desfazer",
+  "board": "Área de montagem",
+  "empty": "Adicione uma chave de entrada, uma porta lógica e um indicador de saída para montar seu primeiro circuito.",
+  "hint": "Acione uma chave para testar o circuito. Para fazer uma ligação, selecione um pino de saída e depois um pino de entrada.",
+  "from": "Ligação a partir de {node}. Selecione um pino de entrada.",
+  "wire": "Ligação de {source} a {target}.",
+  "disconnect": "Desconectar",
+  "cancel": "Cancelar",
+  "cycle": "Essa ligação criaria um laço de realimentação. Selecione outro pino de entrada.",
+  "inputPin": "Entrada {pin} de {node}",
+  "outputPin": "Pino de saída de {node}",
+  "connectedPin": "{pin}, com ligação a {source}",
+  "toggle": "Alternar a entrada {node}",
+  "remove": "Remover {node}",
+  "outputValue": "Valor de saída de {node}",
+  "unknown": "Desconhecido",
+  "scroll": "Role a área de montagem para ver o restante do circuito."
+}

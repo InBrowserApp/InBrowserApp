@@ -133,6 +133,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/chemical-equation-editor/page"),
   "chemical-structure-editor": () =>
     import("@tool/chemical-structure-editor/page"),
+  "chess-board-editor": () => import("@tool/chess-board-editor/page"),
   "chinese-lunar-calendar-converter": () =>
     import("@tool/chinese-lunar-calendar-converter/page"),
   "chinese-text-converter": () => import("@tool/chinese-text-converter/page"),
@@ -167,6 +168,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "cron-expression-generator": () =>
     import("@tool/cron-expression-generator/page"),
   "cron-expression-parser": () => import("@tool/cron-expression-parser/page"),
+  "cross-stitch-pattern-maker": () =>
+    import("@tool/cross-stitch-pattern-maker/page"),
   "csr-generator": () => import("@tool/csr-generator/page"),
   "css-box-shadow-generator": () =>
     import("@tool/css-box-shadow-generator/page"),
@@ -309,6 +312,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gross-margin-markup-calculator": () =>
     import("@tool/gross-margin-markup-calculator/page"),
   "guitar-chord-finder": () => import("@tool/guitar-chord-finder/page"),
+  "guitar-tab-editor": () => import("@tool/guitar-tab-editor/page"),
   "har-analyzer": () => import("@tool/har-analyzer/page"),
   "har-sanitizer": () => import("@tool/har-sanitizer/page"),
   "hex-editor": () => import("@tool/hex-editor/page"),
@@ -371,6 +375,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "ip-info-lookup": () => import("@tool/ip-info-lookup/page"),
   "ip-range-to-cidr-converter": () =>
     import("@tool/ip-range-to-cidr-converter/page"),
+  "ipa-keyboard": () => import("@tool/ipa-keyboard/page"),
   "ipa-metadata-viewer": () => import("@tool/ipa-metadata-viewer/page"),
   "ipfs-car-builder": () => import("@tool/ipfs-car-builder/page"),
   "ipfs-car-extractor": () => import("@tool/ipfs-car-extractor/page"),
@@ -432,6 +437,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "local-font-book": () => import("@tool/local-font-book/page"),
   "local-network-file-transfer": () =>
     import("@tool/local-network-file-transfer/page"),
+  "logic-circuit-simulator": () => import("@tool/logic-circuit-simulator/page"),
   "lorem-ipsum-generator": () => import("@tool/lorem-ipsum-generator/page"),
   "lossless-audio-converter": () =>
     import("@tool/lossless-audio-converter/page"),
@@ -578,6 +584,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "photo-gps-map": () => import("@tool/photo-gps-map/page"),
   "placeholder-image-generator": () =>
     import("@tool/placeholder-image-generator/page"),
+  "ply-to-stl-obj-converter": () =>
+    import("@tool/ply-to-stl-obj-converter/page"),
   "ply-viewer": () => import("@tool/ply-viewer/page"),
   "pmtiles-viewer": () => import("@tool/pmtiles-viewer/page"),
   "png-optimizer": () => import("@tool/png-optimizer/page"),
@@ -786,6 +794,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "vcard-generator": () => import("@tool/vcard-generator/page"),
   "vcf-merger": () => import("@tool/vcf-merger/page"),
   "video-audio-extractor": () => import("@tool/video-audio-extractor/page"),
+  "video-compressor": () => import("@tool/video-compressor/page"),
   "video-frame-extractor": () => import("@tool/video-frame-extractor/page"),
   "video-subtitle-generator": () =>
     import("@tool/video-subtitle-generator/page"),

@@ -1,0 +1,4 @@
+{
+  "name": "视频压缩",
+  "description": "将 MP4、MOV、WebM、MKV 或 AVI 视频压缩到指定大小（MB），直接在浏览器中预览并下载 MP4。"
+}

@@ -1,0 +1,38 @@
+{
+  "parts": {
+    "input": "Inngangsbryter",
+    "output": "Utgangsindikator",
+    "and": "AND-port",
+    "or": "OR-port",
+    "xor": "XOR-port",
+    "not": "NOT-port",
+    "nand": "NAND-port",
+    "nor": "NOR-port",
+    "xnor": "XNOR-port"
+  },
+  "examples": {
+    "half": "Halvadder",
+    "full": "Fulladder",
+    "blank": "Tom krets"
+  },
+  "component": "Komponent",
+  "add": "Legg til",
+  "example": "Eksempler",
+  "undo": "Angre",
+  "board": "Arbeidsflate",
+  "empty": "Legg til en inngangsbryter, en logisk port og en utgangsindikator for å bygge din første krets.",
+  "hint": "Slå om en bryter for å teste kretsen. Velg først en utgang og deretter en inngang for å koble dem sammen.",
+  "from": "Utgangen på {node} er valgt. Velg en inngang.",
+  "wire": "Ledning fra {source} til {target}.",
+  "disconnect": "Koble fra",
+  "cancel": "Avbryt",
+  "cycle": "Denne koblingen ville skapt en tilbakekobling. Velg en annen inngang.",
+  "inputPin": "{node}, inngang {pin}",
+  "outputPin": "{node}, utgang",
+  "connectedPin": "{pin}, koblet til {source}",
+  "toggle": "Bytt verdi på inngang {node}",
+  "remove": "Fjern {node}",
+  "outputValue": "Utgangsverdi for {node}",
+  "unknown": "Ukjent",
+  "scroll": "Rull på arbeidsflaten for å se mer av kretsen."
+}
