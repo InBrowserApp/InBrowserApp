@@ -3484,6 +3484,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Pikselkan Video",
+    slug: "video-pixelation",
+  },
+  {
+    category: "video",
     name: "Ubah Kelajuan Video",
     slug: "video-speed-changer",
   },

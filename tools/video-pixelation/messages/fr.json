@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choisir une vidéo",
+  "changeFile": "Changer de vidéo",
+  "dropHint": "ou déposez une vidéo ici",
+  "privacy": "Votre vidéo reste sur cet appareil.",
+  "loading": "Préparation d’une image de la vidéo…",
+  "sourceError": "Impossible de lire une image de la vidéo. Essayez une autre vidéo.",
+  "frame": "Aperçu de l’image",
+  "time": "Moment de l’aperçu",
+  "area": "Zone à pixelliser",
+  "resize": "Redimensionner la zone à pixelliser",
+  "blockSize": "Taille des blocs",
+  "fixed": "La zone pixellisée reste au même endroit tout au long de la vidéo.",
+  "export": "Exporter en MP4",
+  "working": "Pixellisation en cours…",
+  "cancel": "Annuler",
+  "failed": "Impossible d’exporter le MP4. Réessayez ou choisissez une autre vidéo.",
+  "ready": "MP4 prêt",
+  "preview": "Aperçu de la vidéo pixellisée",
+  "download": "Télécharger le MP4"
+}

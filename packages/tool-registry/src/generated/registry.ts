@@ -91195,6 +91195,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["video-trimmer", "video-compressor", "mov-to-mp4-converter"],
   },
   {
+    slug: "video-pixelation",
+    category: "video",
+    icon: "layout-grid",
+    tags: ["video", "mosaic", "pixelate", "privacy", "censor", "mask", "mp4"],
+    locales: {
+      ar: {
+        name: "تمويه الفيديو بالبكسلة",
+        description:
+          "أضف بكسلة فوق منطقة ثابتة من فيديو MP4 أو MOV أو WebM أو MKV. حرّك المنطقة وغيّر أبعادها، واضبط حجم مربعات البكسلة، ثم صدّر ملف MP4 من متصفحك.",
+      },
+      de: {
+        name: "Video verpixeln",
+        description:
+          "Verpixle einen festen Bereich in MP4-, MOV-, WebM- und MKV-Videos. Platziere den Rahmen, passe seine Größe und die Blockgröße an und exportiere eine MP4 im Browser.",
+      },
+      en: {
+        name: "Pixelate Video",
+        description:
+          "Add a mosaic over a fixed area of an MP4, MOV, WebM, or MKV video. Move and resize the box, adjust the block size, and export an MP4 in your browser.",
+      },
+      es: {
+        name: "Pixelar video",
+        description:
+          "Aplica un mosaico a una zona fija de un video MP4, MOV, WebM o MKV. Mueve y ajusta el recuadro, elige el tamaño de los bloques y exporta un MP4 en tu navegador.",
+      },
+      fr: {
+        name: "Pixelliser une vidéo",
+        description:
+          "Appliquez une mosaïque sur une zone fixe d’une vidéo MP4, MOV, WebM ou MKV. Déplacez et redimensionnez la zone, ajustez la taille des blocs et exportez un MP4 dans votre navigateur.",
+      },
+      he: {
+        name: "פיקסול וידאו",
+        description:
+          "הוסיפו פסיפס לאזור קבוע בסרטון MP4, MOV, WebM או MKV. הזיזו את התיבה, שנו את גודלה ואת גודל ריבועי הפסיפס, וייצאו MP4 בדפדפן.",
+      },
+      hi: {
+        name: "वीडियो पिक्सेलेट करें",
+        description:
+          "MP4, MOV, WebM या MKV वीडियो के किसी तय हिस्से पर मोज़ेक लगाएँ। बॉक्स की जगह और आकार बदलें, ब्लॉक का आकार चुनें और ब्राउज़र में MP4 एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Sensor Video dengan Mosaik",
+        description:
+          "Tambahkan mosaik pada area tetap di video MP4, MOV, WebM, atau MKV. Pindahkan dan ubah ukuran kotak, atur ukuran blok, lalu ekspor MP4 di browser.",
+      },
+      it: {
+        name: "Pixelizza video",
+        description:
+          "Applica un mosaico a un’area fissa di un video MP4, MOV, WebM o MKV. Sposta e ridimensiona il riquadro, regola la dimensione dei blocchi ed esporta un MP4 nel browser.",
+      },
+      ja: {
+        name: "動画にモザイク",
+        description:
+          "MP4、MOV、WebM、MKV動画の決まった範囲にモザイクをかけます。枠の位置や大きさ、ブロックの大きさを調整し、ブラウザーでMP4を書き出せます。",
+      },
+      ko: {
+        name: "동영상 모자이크",
+        description:
+          "MP4, MOV, WebM, MKV 동영상의 고정된 영역에 모자이크를 넣으세요. 상자의 위치와 크기, 블록 크기를 조절한 뒤 브라우저에서 MP4로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Pikselkan Video",
+        description:
+          "Letakkan mozek pada kawasan tetap dalam video MP4, MOV, WebM atau MKV. Alih dan ubah saiz kotak, laraskan saiz blok, kemudian eksport MP4 dalam pelayar.",
+      },
+      nl: {
+        name: "Video pixeleren",
+        description:
+          "Pixeleer een vast deel van een MP4-, MOV-, WebM- of MKV-video. Verplaats het mozaïekvak, pas het formaat en de blokgrootte aan en exporteer een MP4 in je browser.",
+      },
+      no: {
+        name: "Pikseler video",
+        description:
+          "Pikseler et fast område i en MP4-, MOV-, WebM- eller MKV-video. Flytt mosaikkruten, juster rutens størrelse og blokkstørrelsen, og eksporter en MP4 i nettleseren.",
+      },
+      pl: {
+        name: "Pikselizacja wideo",
+        description:
+          "Zakryj stały obszar filmu MP4, MOV, WebM lub MKV mozaiką. Przesuń i dopasuj ramkę, zmień rozmiar bloków i wyeksportuj MP4 w przeglądarce.",
+      },
+      pt: {
+        name: "Pixelizar vídeo",
+        description:
+          "Aplique um mosaico a uma área fixa de um vídeo MP4, MOV, WebM ou MKV. Mova e redimensione a área, ajuste o tamanho dos blocos e exporte um MP4 no navegador.",
+      },
+      ru: {
+        name: "Пикселизация видео",
+        description:
+          "Закройте выбранную часть кадра в видео MP4, MOV, WebM или MKV неподвижной мозаикой. Настройте рамку и размер блоков, затем сохраните MP4 в браузере.",
+      },
+      sv: {
+        name: "Pixelera video",
+        description:
+          "Lägg en mosaik över ett fast område i en MP4-, MOV-, WebM- eller MKV-video. Flytta rutan, ändra rutans storlek och blockstorleken och exportera en MP4 i webbläsaren.",
+      },
+      th: {
+        name: "เซ็นเซอร์วิดีโอด้วยโมเสก",
+        description:
+          "ใส่โมเสกในตำแหน่งเดิมตลอดคลิป MP4, MOV, WebM หรือ MKV ย้ายหรือปรับขนาดกรอบ ตั้งขนาดบล็อก แล้วส่งออก MP4 ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Video Pikselleştirme",
+        description:
+          "MP4, MOV, WebM veya MKV biçimindeki videonun sabit bir alanına mozaik ekleyin. Kutuyu taşıyıp boyutlandırın, mozaik karelerinin boyutunu ayarlayın ve tarayıcınızda MP4 olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Che vùng trong video bằng hiệu ứng pixel",
+        description:
+          "Dùng hiệu ứng pixel để che một vùng cố định trong video MP4, MOV, WebM hoặc MKV. Di chuyển và chỉnh kích thước khung che, đổi kích thước ô rồi xuất MP4 trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "视频局部打码",
+        description:
+          "为 MP4、MOV、WebM 或 MKV 视频的固定区域添加马赛克。移动遮挡框并调整区域和方块大小，再直接从浏览器导出 MP4。",
+      },
+      "zh-TW": {
+        name: "影片局部馬賽克",
+        description:
+          "在 MP4、MOV、WebM 或 MKV 影片的固定區域加上馬賽克。移動遮蔽框並調整範圍和方塊大小，再直接從瀏覽器匯出 MP4。",
+      },
+    },
+    relatedGroups: ["video-editing"],
+    relatedTools: ["image-redactor", "video-cropper", "video-trimmer"],
+  },
+  {
     slug: "video-speed-changer",
     category: "video",
     icon: "gauge",
@@ -186597,6 +186722,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["video-editing"],
     relatedTools: ["video-trimmer", "video-compressor", "mov-to-mp4-converter"],
+  },
+  "video-pixelation": {
+    slug: "video-pixelation",
+    category: "video",
+    icon: "layout-grid",
+    tags: ["video", "mosaic", "pixelate", "privacy", "censor", "mask", "mp4"],
+    locales: {
+      ar: {
+        name: "تمويه الفيديو بالبكسلة",
+        description:
+          "أضف بكسلة فوق منطقة ثابتة من فيديو MP4 أو MOV أو WebM أو MKV. حرّك المنطقة وغيّر أبعادها، واضبط حجم مربعات البكسلة، ثم صدّر ملف MP4 من متصفحك.",
+      },
+      de: {
+        name: "Video verpixeln",
+        description:
+          "Verpixle einen festen Bereich in MP4-, MOV-, WebM- und MKV-Videos. Platziere den Rahmen, passe seine Größe und die Blockgröße an und exportiere eine MP4 im Browser.",
+      },
+      en: {
+        name: "Pixelate Video",
+        description:
+          "Add a mosaic over a fixed area of an MP4, MOV, WebM, or MKV video. Move and resize the box, adjust the block size, and export an MP4 in your browser.",
+      },
+      es: {
+        name: "Pixelar video",
+        description:
+          "Aplica un mosaico a una zona fija de un video MP4, MOV, WebM o MKV. Mueve y ajusta el recuadro, elige el tamaño de los bloques y exporta un MP4 en tu navegador.",
+      },
+      fr: {
+        name: "Pixelliser une vidéo",
+        description:
+          "Appliquez une mosaïque sur une zone fixe d’une vidéo MP4, MOV, WebM ou MKV. Déplacez et redimensionnez la zone, ajustez la taille des blocs et exportez un MP4 dans votre navigateur.",
+      },
+      he: {
+        name: "פיקסול וידאו",
+        description:
+          "הוסיפו פסיפס לאזור קבוע בסרטון MP4, MOV, WebM או MKV. הזיזו את התיבה, שנו את גודלה ואת גודל ריבועי הפסיפס, וייצאו MP4 בדפדפן.",
+      },
+      hi: {
+        name: "वीडियो पिक्सेलेट करें",
+        description:
+          "MP4, MOV, WebM या MKV वीडियो के किसी तय हिस्से पर मोज़ेक लगाएँ। बॉक्स की जगह और आकार बदलें, ब्लॉक का आकार चुनें और ब्राउज़र में MP4 एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Sensor Video dengan Mosaik",
+        description:
+          "Tambahkan mosaik pada area tetap di video MP4, MOV, WebM, atau MKV. Pindahkan dan ubah ukuran kotak, atur ukuran blok, lalu ekspor MP4 di browser.",
+      },
+      it: {
+        name: "Pixelizza video",
+        description:
+          "Applica un mosaico a un’area fissa di un video MP4, MOV, WebM o MKV. Sposta e ridimensiona il riquadro, regola la dimensione dei blocchi ed esporta un MP4 nel browser.",
+      },
+      ja: {
+        name: "動画にモザイク",
+        description:
+          "MP4、MOV、WebM、MKV動画の決まった範囲にモザイクをかけます。枠の位置や大きさ、ブロックの大きさを調整し、ブラウザーでMP4を書き出せます。",
+      },
+      ko: {
+        name: "동영상 모자이크",
+        description:
+          "MP4, MOV, WebM, MKV 동영상의 고정된 영역에 모자이크를 넣으세요. 상자의 위치와 크기, 블록 크기를 조절한 뒤 브라우저에서 MP4로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Pikselkan Video",
+        description:
+          "Letakkan mozek pada kawasan tetap dalam video MP4, MOV, WebM atau MKV. Alih dan ubah saiz kotak, laraskan saiz blok, kemudian eksport MP4 dalam pelayar.",
+      },
+      nl: {
+        name: "Video pixeleren",
+        description:
+          "Pixeleer een vast deel van een MP4-, MOV-, WebM- of MKV-video. Verplaats het mozaïekvak, pas het formaat en de blokgrootte aan en exporteer een MP4 in je browser.",
+      },
+      no: {
+        name: "Pikseler video",
+        description:
+          "Pikseler et fast område i en MP4-, MOV-, WebM- eller MKV-video. Flytt mosaikkruten, juster rutens størrelse og blokkstørrelsen, og eksporter en MP4 i nettleseren.",
+      },
+      pl: {
+        name: "Pikselizacja wideo",
+        description:
+          "Zakryj stały obszar filmu MP4, MOV, WebM lub MKV mozaiką. Przesuń i dopasuj ramkę, zmień rozmiar bloków i wyeksportuj MP4 w przeglądarce.",
+      },
+      pt: {
+        name: "Pixelizar vídeo",
+        description:
+          "Aplique um mosaico a uma área fixa de um vídeo MP4, MOV, WebM ou MKV. Mova e redimensione a área, ajuste o tamanho dos blocos e exporte um MP4 no navegador.",
+      },
+      ru: {
+        name: "Пикселизация видео",
+        description:
+          "Закройте выбранную часть кадра в видео MP4, MOV, WebM или MKV неподвижной мозаикой. Настройте рамку и размер блоков, затем сохраните MP4 в браузере.",
+      },
+      sv: {
+        name: "Pixelera video",
+        description:
+          "Lägg en mosaik över ett fast område i en MP4-, MOV-, WebM- eller MKV-video. Flytta rutan, ändra rutans storlek och blockstorleken och exportera en MP4 i webbläsaren.",
+      },
+      th: {
+        name: "เซ็นเซอร์วิดีโอด้วยโมเสก",
+        description:
+          "ใส่โมเสกในตำแหน่งเดิมตลอดคลิป MP4, MOV, WebM หรือ MKV ย้ายหรือปรับขนาดกรอบ ตั้งขนาดบล็อก แล้วส่งออก MP4 ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Video Pikselleştirme",
+        description:
+          "MP4, MOV, WebM veya MKV biçimindeki videonun sabit bir alanına mozaik ekleyin. Kutuyu taşıyıp boyutlandırın, mozaik karelerinin boyutunu ayarlayın ve tarayıcınızda MP4 olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Che vùng trong video bằng hiệu ứng pixel",
+        description:
+          "Dùng hiệu ứng pixel để che một vùng cố định trong video MP4, MOV, WebM hoặc MKV. Di chuyển và chỉnh kích thước khung che, đổi kích thước ô rồi xuất MP4 trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "视频局部打码",
+        description:
+          "为 MP4、MOV、WebM 或 MKV 视频的固定区域添加马赛克。移动遮挡框并调整区域和方块大小，再直接从浏览器导出 MP4。",
+      },
+      "zh-TW": {
+        name: "影片局部馬賽克",
+        description:
+          "在 MP4、MOV、WebM 或 MKV 影片的固定區域加上馬賽克。移動遮蔽框並調整範圍和方塊大小，再直接從瀏覽器匯出 MP4。",
+      },
+    },
+    relatedGroups: ["video-editing"],
+    relatedTools: ["image-redactor", "video-cropper", "video-trimmer"],
   },
   "video-speed-changer": {
     slug: "video-speed-changer",

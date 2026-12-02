@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih video",
+  "changeFile": "Gantikan video",
+  "dropHint": "atau seret dan lepaskan video di sini",
+  "privacy": "Video anda kekal pada peranti ini.",
+  "loading": "Menyediakan bingkai video…",
+  "sourceError": "Bingkai video tidak dapat dibaca. Cuba video lain.",
+  "frame": "Pratonton bingkai",
+  "time": "Masa pratonton",
+  "area": "Kawasan mozek",
+  "resize": "Ubah saiz kawasan mozek",
+  "blockSize": "Saiz blok",
+  "fixed": "Mozek kekal di kedudukan yang sama sepanjang video.",
+  "export": "Eksport MP4",
+  "working": "Menambah mozek…",
+  "cancel": "Batal",
+  "failed": "MP4 tidak dapat dieksport. Cuba lagi atau pilih video lain.",
+  "ready": "MP4 sedia dimuat turun",
+  "preview": "Pratonton video dengan mozek",
+  "download": "Muat turun MP4"
+}

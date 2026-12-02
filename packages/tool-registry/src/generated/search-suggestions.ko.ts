@@ -3484,6 +3484,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "동영상 모자이크",
+    slug: "video-pixelation",
+  },
+  {
+    category: "video",
     name: "동영상 속도 조절",
     slug: "video-speed-changer",
   },

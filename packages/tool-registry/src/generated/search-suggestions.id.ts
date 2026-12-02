@@ -3484,6 +3484,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Sensor Video dengan Mosaik",
+    slug: "video-pixelation",
+  },
+  {
+    category: "video",
     name: "Ubah Kecepatan Video",
     slug: "video-speed-changer",
   },

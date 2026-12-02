@@ -3484,6 +3484,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Video pixeleren",
+    slug: "video-pixelation",
+  },
+  {
+    category: "video",
     name: "Videosnelheid aanpassen",
     slug: "video-speed-changer",
   },

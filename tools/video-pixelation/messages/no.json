@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Velg video",
+  "changeFile": "Bytt video",
+  "dropHint": "eller slipp en video her",
+  "privacy": "Videoen blir på denne enheten.",
+  "loading": "Forbereder et bilde fra videoen…",
+  "sourceError": "Kunne ikke lese et bilde fra videoen. Prøv en annen video.",
+  "frame": "Forhåndsvisning av bildet",
+  "time": "Tidspunkt i videoen",
+  "area": "Mosaikkområde",
+  "resize": "Endre størrelsen på mosaikkområdet",
+  "blockSize": "Blokkstørrelse",
+  "fixed": "Mosaikken blir på samme sted gjennom hele videoen.",
+  "export": "Eksporter MP4",
+  "working": "Legger på mosaikk…",
+  "cancel": "Avbryt",
+  "failed": "Kunne ikke eksportere MP4-filen. Prøv på nytt eller velg en annen video.",
+  "ready": "MP4-filen er klar",
+  "preview": "Forhåndsvis den pikselerte videoen",
+  "download": "Last ned MP4"
+}

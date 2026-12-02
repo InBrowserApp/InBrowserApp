@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Välj video",
+  "changeFile": "Byt video",
+  "dropHint": "eller släpp en video här",
+  "privacy": "Videon stannar på den här enheten.",
+  "loading": "Förbereder en bildruta…",
+  "sourceError": "Det gick inte att läsa en bildruta. Prova med en annan video.",
+  "frame": "Förhandsvisning av bildruta",
+  "time": "Tidpunkt i videon",
+  "area": "Mosaikområde",
+  "resize": "Ändra storlek på mosaikområdet",
+  "blockSize": "Blockstorlek",
+  "fixed": "Mosaiken ligger kvar på samma ställe genom hela videon.",
+  "export": "Exportera MP4",
+  "working": "Lägger till mosaiken…",
+  "cancel": "Avbryt",
+  "failed": "Det gick inte att exportera MP4-filen. Försök igen eller välj en annan video.",
+  "ready": "MP4-filen är klar",
+  "preview": "Förhandsvisning av pixelerad video",
+  "download": "Ladda ned MP4"
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Video seç",
+  "changeFile": "Videoyu değiştir",
+  "dropHint": "veya videoyu buraya bırakın",
+  "privacy": "Videonuz bu cihazda kalır.",
+  "loading": "Bir video karesi hazırlanıyor…",
+  "sourceError": "Videodan bir kare okunamadı. Başka bir video deneyin.",
+  "frame": "Kare önizlemesi",
+  "time": "Önizleme zamanı",
+  "area": "Mozaik alanı",
+  "resize": "Mozaik alanını boyutlandır",
+  "blockSize": "Mozaik karelerinin boyutu",
+  "fixed": "Mozaik video boyunca aynı yerde kalır.",
+  "export": "MP4 olarak dışa aktar",
+  "working": "Mozaik uygulanıyor…",
+  "cancel": "İptal",
+  "failed": "MP4 dışa aktarılamadı. Tekrar deneyin veya başka bir video seçin.",
+  "ready": "MP4 hazır",
+  "preview": "Pikselleştirilmiş videoyu önizle",
+  "download": "MP4 indir"
+}
