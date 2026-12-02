@@ -40,6 +40,7 @@ it("explains a missing track and downloads the next video's MP3", async () => {
   select(new File([], "silent.mp4"))
   run()
   expect((await screen.findByRole("alert")).textContent).toBe(messages.noAudio)
+  expect(screen.queryByRole("button", { name: messages.convert })).toBeNull()
 
   const source = new File([], "lesson.v1.M4V")
   select(source)

@@ -56,6 +56,8 @@ export async function convertMp4ToMp3(
           ]
     const output = "audio.mp3"
     const result = await ffmpeg.exec([
+      "-abort_on",
+      "empty_output",
       "-i",
       input,
       "-map",

@@ -37,6 +37,8 @@ it("encodes the marked default audio track at 192 kbps", async () => {
     expect(result.blob.size).toBe(3)
   }
   expect(fake.ffmpeg.exec).toHaveBeenCalledWith([
+    "-abort_on",
+    "empty_output",
     "-i",
     "/input/source",
     "-map",
@@ -65,6 +67,8 @@ it("copies an existing MP3 track", async () => {
   probe([{ ...original, codec_name: "mp3" }])
   await convertMp4ToMp3(file, signal)
   expect(fake.ffmpeg.exec).toHaveBeenCalledWith([
+    "-abort_on",
+    "empty_output",
     "-i",
     "/input/source",
     "-map",

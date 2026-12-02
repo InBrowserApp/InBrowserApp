@@ -69,13 +69,14 @@ export default function Mp4ToMp3Converter({
       {selection && (
         <ToolPanelCard>
           <ToolPanelCardContent className="gap-4">
-            {selection.result?.status === "ready" ? (
+            {selection.result?.status === "ready" && (
               <AudioOutput
                 blob={selection.result.blob}
                 sourceName={selection.file.name}
                 messages={m}
               />
-            ) : (
+            )}
+            {status !== "ready" && status !== "noAudio" && (
               <div className="flex flex-wrap items-center gap-2">
                 <Button
                   type="button"
