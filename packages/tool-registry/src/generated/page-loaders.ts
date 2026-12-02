@@ -304,6 +304,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "glb-to-gltf-converter": () => import("@tool/glb-to-gltf-converter/page"),
   "gltf-to-glb-converter": () => import("@tool/gltf-to-glb-converter/page"),
   "gltf-viewer": () => import("@tool/gltf-viewer/page"),
+  "go-sgf-editor": () => import("@tool/go-sgf-editor/page"),
   "gpu-information": () => import("@tool/gpu-information/page"),
   "gpx-kml-converter": () => import("@tool/gpx-kml-converter/page"),
   "gpx-time-shifter": () => import("@tool/gpx-time-shifter/page"),

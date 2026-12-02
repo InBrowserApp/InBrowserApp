@@ -1,0 +1,4 @@
+{
+  "name": "Editor de partidas de go (SGF)",
+  "description": "Abre y reproduce partidas de go en SGF. Registra jugadas y pases, explora variantes, edita comentarios y copia o descarga el archivo SGF actualizado."
+}

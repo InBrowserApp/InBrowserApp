@@ -1,0 +1,4 @@
+{
+  "name": "Editor di partite di Go (SGF)",
+  "description": "Apri e ripercorri una partita di Go in formato SGF. Registra mosse e passi, esplora le varianti, modifica i commenti e copia o scarica il file SGF aggiornato."
+}

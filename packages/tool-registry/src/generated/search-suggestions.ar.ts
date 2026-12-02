@@ -1203,6 +1203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gltf-viewer",
   },
   {
+    category: "misc",
+    name: "محرّر سجلات لعبة غو (SGF)",
+    slug: "go-sgf-editor",
+  },
+  {
     category: "web",
     name: "معلومات GPU",
     slug: "gpu-information",

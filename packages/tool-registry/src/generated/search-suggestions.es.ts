@@ -1203,6 +1203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gltf-viewer",
   },
   {
+    category: "misc",
+    name: "Editor de partidas de go (SGF)",
+    slug: "go-sgf-editor",
+  },
+  {
     category: "web",
     name: "Información de GPU",
     slug: "gpu-information",
