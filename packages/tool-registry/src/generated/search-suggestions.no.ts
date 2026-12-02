@@ -3298,6 +3298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "misc",
+    name: "Turneringsplanlegger med cupskjema",
+    slug: "tournament-bracket-scheduler",
+  },
+  {
     category: "image",
     name: "Beskjær gjennomsiktige kanter",
     slug: "transparent-image-trimmer",

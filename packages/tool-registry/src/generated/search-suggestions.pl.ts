@@ -3298,6 +3298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "misc",
+    name: "Generator drabinki i terminarza turnieju",
+    slug: "tournament-bracket-scheduler",
+  },
+  {
     category: "image",
     name: "Przycinanie przezroczystych krawędzi",
     slug: "transparent-image-trimmer",

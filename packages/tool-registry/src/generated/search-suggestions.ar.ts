@@ -3298,6 +3298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "misc",
+    name: "منشئ مخطّط البطولة وجدول المباريات",
+    slug: "tournament-bracket-scheduler",
+  },
+  {
     category: "image",
     name: "قصّ الحواف الشفافة",
     slug: "transparent-image-trimmer",

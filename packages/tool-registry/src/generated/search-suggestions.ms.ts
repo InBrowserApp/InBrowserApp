@@ -3298,6 +3298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "misc",
+    name: "Pembuat Carta dan Jadual Kejohanan",
+    slug: "tournament-bracket-scheduler",
+  },
+  {
     category: "image",
     name: "Pangkas Tepi Lutsinar",
     slug: "transparent-image-trimmer",

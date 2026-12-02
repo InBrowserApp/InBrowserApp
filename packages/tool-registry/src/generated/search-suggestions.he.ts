@@ -3298,6 +3298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "misc",
+    name: "מחולל עץ טורניר ולוח משחקים",
+    slug: "tournament-bracket-scheduler",
+  },
+  {
     category: "image",
     name: "חיתוך שוליים שקופים",
     slug: "transparent-image-trimmer",

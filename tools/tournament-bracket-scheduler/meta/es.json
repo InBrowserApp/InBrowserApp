@@ -1,0 +1,4 @@
+{
+  "name": "Generador de cuadros y calendarios de torneos",
+  "description": "Crea un cuadro de eliminación directa con cabezas de serie o un calendario de todos contra todos a una vuelta para 2–32 equipos o jugadores. Asigna horarios y espacios de juego, contempla pases directos y descansos y descarga todos los partidos en CSV."
+}

@@ -3298,6 +3298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "misc",
+    name: "Trình tạo sơ đồ và lịch thi đấu",
+    slug: "tournament-bracket-scheduler",
+  },
+  {
     category: "image",
     name: "Cắt viền trong suốt",
     slug: "transparent-image-trimmer",

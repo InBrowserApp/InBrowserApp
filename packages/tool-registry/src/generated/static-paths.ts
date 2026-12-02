@@ -60630,6 +60630,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "tournament-bracket-scheduler",
+    language: "ar",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "de",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "en",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "es",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "fr",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "he",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "hi",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "id",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "it",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "ja",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "ko",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "ms",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "nl",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "no",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "pl",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "pt",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "ru",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "sv",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "th",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "tr",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "vi",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "zh-CN",
+  },
+  {
+    slug: "tournament-bracket-scheduler",
+    language: "zh-TW",
+  },
+  {
     slug: "transparent-image-trimmer",
     language: "ar",
   },

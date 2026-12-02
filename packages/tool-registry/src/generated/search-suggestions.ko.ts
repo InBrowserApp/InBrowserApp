@@ -3298,6 +3298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "misc",
+    name: "대진표·경기 일정 만들기",
+    slug: "tournament-bracket-scheduler",
+  },
+  {
     category: "image",
     name: "투명 여백 자동 자르기",
     slug: "transparent-image-trimmer",

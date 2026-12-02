@@ -3298,6 +3298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "misc",
+    name: "Tournament Bracket & Schedule Maker",
+    slug: "tournament-bracket-scheduler",
+  },
+  {
     category: "image",
     name: "Trim Transparent Edges",
     slug: "transparent-image-trimmer",

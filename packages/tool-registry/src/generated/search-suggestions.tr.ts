@@ -3298,6 +3298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "misc",
+    name: "Turnuva Ağacı ve Fikstür Oluşturucu",
+    slug: "tournament-bracket-scheduler",
+  },
+  {
     category: "image",
     name: "Saydam Kenarları Kırpma",
     slug: "transparent-image-trimmer",

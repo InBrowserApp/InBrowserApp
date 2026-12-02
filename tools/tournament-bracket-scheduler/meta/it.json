@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di tabelloni e calendari per tornei",
+  "description": "Crea un tabellone a eliminazione diretta con teste di serie o un girone all’italiana di sola andata per 2–32 squadre o giocatori. Assegna orari e postazioni di gioco, gestisci qualificazioni dirette e riposi e scarica il calendario completo in CSV."
+}
