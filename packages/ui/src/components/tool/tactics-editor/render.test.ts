@@ -1,12 +1,17 @@
 import { expect, test } from "vitest"
-import { EMPTY, MIN_ARROW_LENGTH, placeMarker } from "./core/board"
-import type { MarkerKind, Point } from "./core/board"
+import {
+  EMPTY,
+  MIN_ARROW_LENGTH,
+  placeMarker,
+} from "@workspace/ui/lib/tactics-board"
+import type { MarkerKind, Point } from "@workspace/ui/lib/tactics-board"
 import { visibleArrowEnd } from "./render"
 
 const radius = 2.4
 const point = (x: number, y: number) => ({ x, y })
 const markers = (kind: MarkerKind, center: Point) =>
-  placeMarker(EMPTY, 1, kind, center).markers
+  placeMarker(EMPTY, 1, kind, center, { width: 105, height: 68, padding: 4 })
+    .markers
 
 test("clears an off-center home marker along the path direction", () => {
   const center = point(30, 21.5)

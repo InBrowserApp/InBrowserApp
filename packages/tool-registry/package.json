@@ -69,6 +69,7 @@
     "@tool/base85-encoder": "workspace:*",
     "@tool/basic-auth-decoder": "workspace:*",
     "@tool/basic-auth-generator": "workspace:*",
+    "@tool/basketball-tactics-board": "workspace:*",
     "@tool/batch-file-renamer": "workspace:*",
     "@tool/batch-image-converter": "workspace:*",
     "@tool/bcrypt-hash-password": "workspace:*",

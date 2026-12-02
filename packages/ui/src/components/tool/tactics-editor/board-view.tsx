@@ -1,16 +1,14 @@
 import { useEffect, useId, useRef, useState } from "react"
 import type { KeyboardEvent, PointerEvent } from "react"
 import {
-  BOARD_HEIGHT,
-  BOARD_WIDTH,
   MIN_ARROW_LENGTH,
-  PADDING,
+  boardSize,
   boardPoint,
   clampPoint,
   hitArrow,
   isArrowMode,
   moveMarker,
-} from "./core/board"
+} from "@workspace/ui/lib/tactics-board"
 import type {
   Arrow,
   ArrowKind,
@@ -19,10 +17,10 @@ import type {
   MarkerKind,
   Mode,
   Point,
-} from "./core/board"
-import type { Messages } from "./messages"
+} from "@workspace/ui/lib/tactics-board"
+import type { TacticsMessages } from "./types"
 import { EXPORT_SCALE, drawBoard } from "./render"
-import type { Path } from "./render"
+import type { Path, TacticsSurface } from "./render"
 
 const KEYS: Record<string, Point> = {
   ArrowLeft: { x: -1, y: 0 },
@@ -31,7 +29,7 @@ const KEYS: Record<string, Point> = {
   ArrowDown: { x: 0, y: 1 },
 }
 const TARGET =
-  "absolute grid size-6 -translate-x-1/2 -translate-y-1/2 cursor-grab touch-none place-items-center rounded-full outline-offset-1 active:cursor-grabbing focus-visible:outline-2 focus-visible:outline-white sm:size-8"
+  "absolute grid size-6 -translate-x-1/2 -translate-y-1/2 cursor-grab touch-none place-items-center rounded-full outline-offset-1 active:cursor-grabbing focus-visible:outline-2 sm:size-8"
 
 type Gesture = { pointer: number; preview: Point | null } & (
   | { type: "move"; marker: Marker; offset: Point }
@@ -39,17 +37,23 @@ type Gesture = { pointer: number; preview: Point | null } & (
   | { type: "draw"; kind: ArrowKind; from: Point }
 )
 
-function coordinates({ x, y }: Point) {
+function coordinates({ x, y }: Point, surface: TacticsSurface) {
+  const { width, height } = boardSize(surface)
   return {
-    left: `${((x + PADDING) / BOARD_WIDTH) * 100}%`,
-    top: `${((y + PADDING) / BOARD_HEIGHT) * 100}%`,
+    left: `${((x + surface.padding) / width) * 100}%`,
+    top: `${((y + surface.padding) / height) * 100}%`,
+    outlineColor: surface.focusColor,
   }
 }
 
-function pointerPosition(event: PointerEvent<HTMLDivElement>) {
+function pointerPosition(
+  event: PointerEvent<HTMLDivElement>,
+  surface: TacticsSurface
+) {
   return boardPoint(
     { x: event.clientX, y: event.clientY },
-    event.currentTarget.getBoundingClientRect()
+    event.currentTarget.getBoundingClientRect(),
+    surface
   )
 }
 
@@ -57,7 +61,7 @@ function withOffset(point: Point, offset: Point): Point {
   return { x: point.x + offset.x, y: point.y + offset.y }
 }
 
-function markerName(marker: Marker, messages: Messages) {
+function markerName(marker: Marker, messages: TacticsMessages) {
   if (marker.kind === "ball") return messages.ball
   return messages.playerName
     .replace("{team}", messages[marker.kind])
@@ -66,6 +70,7 @@ function markerName(marker: Marker, messages: Messages) {
 
 export function BoardView({
   board,
+  surface,
   selected,
   mode,
   messages: m,
@@ -76,9 +81,10 @@ export function BoardView({
   onRemove,
 }: {
   board: Board
+  surface: TacticsSurface
   selected: number | null
   mode: Mode
-  messages: Messages
+  messages: TacticsMessages
   select: (id: number | null) => void
   onMove: (id: number, point: Point) => void
   onPlace: (kind: MarkerKind, point: Point) => void
@@ -91,10 +97,11 @@ export function BoardView({
   const [gesture, setGesture] = useState<Gesture | null>(null)
   const [anchor, setAnchor] = useState<Point | null>(null)
   const hintId = useId()
-  const radius = Math.max(2.4, (8.5 * BOARD_WIDTH) / width)
+  const size = boardSize(surface)
+  const radius = Math.max(2.4, (8.5 * size.width) / width)
   const visual =
     gesture?.type === "move" && gesture.preview
-      ? moveMarker(board, gesture.marker.id, gesture.preview)
+      ? moveMarker(board, gesture.marker.id, gesture.preview, surface)
       : board
 
   useEffect(() => {
@@ -118,12 +125,12 @@ export function BoardView({
       gesture?.type === "draw" && gesture.preview
         ? { kind: gesture.kind, from: gesture.from, to: gesture.preview }
         : null
-    drawBoard(context, visual, { radius, selected, preview, anchor })
-  }, [visual, gesture, radius, selected, anchor])
+    drawBoard(context, visual, surface, { radius, selected, preview, anchor })
+  }, [visual, gesture, radius, selected, anchor, surface])
 
   function pointerDown(event: PointerEvent<HTMLDivElement>) {
     if (event.button !== 0 || gesture) return
-    const point = pointerPosition(event)
+    const point = pointerPosition(event, surface)
     const basis = { pointer: event.pointerId, preview: null }
     if (mode === "move") {
       const target = (event.target as Element).closest<HTMLButtonElement>(
@@ -134,7 +141,7 @@ export function BoardView({
       )
       if (!marker) {
         select(
-          hitArrow(board.arrows, point, (9 * BOARD_WIDTH) / width)?.id ?? null
+          hitArrow(board.arrows, point, (9 * size.width) / width)?.id ?? null
         )
         return
       }
@@ -151,7 +158,7 @@ export function BoardView({
         ...basis,
         type: "draw",
         kind: mode,
-        from: anchor ?? clampPoint(point),
+        from: anchor ?? clampPoint(point, surface),
       })
     } else {
       setGesture({ ...basis, type: "place", kind: mode })
@@ -161,28 +168,28 @@ export function BoardView({
 
   function pointerMove(event: PointerEvent<HTMLDivElement>) {
     if (gesture?.pointer !== event.pointerId || gesture.type === "place") return
-    const point = pointerPosition(event)
+    const point = pointerPosition(event, surface)
     setGesture({
       ...gesture,
       preview:
         gesture.type === "move"
           ? withOffset(point, gesture.offset)
-          : clampPoint(point),
+          : clampPoint(point, surface),
     })
   }
 
   function pointerUp(event: PointerEvent<HTMLDivElement>) {
     if (gesture?.pointer !== event.pointerId) return
-    const point = pointerPosition(event)
+    const point = pointerPosition(event, surface)
     if (gesture.type === "move") {
-      const next = clampPoint(withOffset(point, gesture.offset))
+      const next = clampPoint(withOffset(point, gesture.offset), surface)
       const { x, y } = gesture.marker.point
       if (Math.hypot(next.x - x, next.y - y) >= 0.5)
         onMove(gesture.marker.id, next)
     } else if (gesture.type === "place") {
       onPlace(gesture.kind, point)
     } else {
-      const to = clampPoint(point)
+      const to = clampPoint(point, surface)
       const { from, kind } = gesture
       if (Math.hypot(to.x - from.x, to.y - from.y) < MIN_ARROW_LENGTH)
         setAnchor(from)
@@ -239,8 +246,11 @@ export function BoardView({
         role="group"
         aria-label={m.pitch}
         aria-describedby={hintId}
-        className={`relative w-full overflow-hidden rounded-xl bg-[#104a35] ${mode === "move" ? "touch-pan-y" : "touch-none"}`}
-        style={{ aspectRatio: `${BOARD_WIDTH} / ${BOARD_HEIGHT}` }}
+        className={`relative w-full overflow-hidden rounded-xl ${mode === "move" ? "touch-pan-y" : "touch-none"}`}
+        style={{
+          aspectRatio: `${size.width} / ${size.height}`,
+          backgroundColor: surface.background,
+        }}
         onPointerDown={pointerDown}
         onPointerMove={pointerMove}
         onPointerUp={pointerUp}
@@ -256,8 +266,8 @@ export function BoardView({
         <canvas
           ref={canvas}
           aria-hidden="true"
-          width={BOARD_WIDTH * EXPORT_SCALE}
-          height={BOARD_HEIGHT * EXPORT_SCALE}
+          width={size.width * EXPORT_SCALE}
+          height={size.height * EXPORT_SCALE}
           className="pointer-events-none size-full"
         />
         {visual.markers.map((marker) => (
@@ -268,7 +278,7 @@ export function BoardView({
             aria-label={markerName(marker, m)}
             aria-pressed={selected === marker.id}
             className={TARGET}
-            style={coordinates(marker.point)}
+            style={coordinates(marker.point, surface)}
             tabIndex={mode === "move" ? 0 : -1}
             onClick={() => {
               if (mode === "move") select(marker.id)
@@ -285,10 +295,13 @@ export function BoardView({
               .replace("{number}", String(index + 1))}
             aria-pressed={selected === arrow.id}
             className={`${TARGET} pointer-events-none`}
-            style={coordinates({
-              x: (arrow.from.x + arrow.to.x) / 2,
-              y: (arrow.from.y + arrow.to.y) / 2,
-            })}
+            style={coordinates(
+              {
+                x: (arrow.from.x + arrow.to.x) / 2,
+                y: (arrow.from.y + arrow.to.y) / 2,
+              },
+              surface
+            )}
             tabIndex={mode === "move" ? 0 : -1}
             onClick={() => select(arrow.id)}
             onKeyDown={(event) => itemKey(event, arrow)}

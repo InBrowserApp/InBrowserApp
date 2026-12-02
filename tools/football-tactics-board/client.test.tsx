@@ -8,7 +8,10 @@ import {
 import { afterEach, beforeEach, expect, test, vi } from "vitest"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import FootballTacticsBoard from "./client"
-import { BOARD_HEIGHT, BOARD_WIDTH } from "./core/board"
+import { boardSize } from "@workspace/ui/lib/tactics-board"
+import { footballPitch } from "./pitch"
+
+const { width: BOARD_WIDTH, height: BOARD_HEIGHT } = boardSize(footballPitch)
 import m from "./messages/en.json"
 
 vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
