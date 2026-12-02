@@ -83,7 +83,7 @@ test("prints a PDF 1.7 text highlight without a stored appearance", async () => 
   const result = await PDFDocument.load(await output.arrayBuffer())
   const resources = result.getPage(0).node.Resources()!
   const forms = resources.lookup(PDFName.of("XObject"), PDFDict)
-  const embedded = forms.lookup(forms.keys()[0]!, PDFRawStream)
+  const embedded = forms.lookup(forms.keys()[0]!) as PDFRawStream
   const contents = new TextDecoder().decode(
     decodePDFRawStream(embedded).decode()
   )
@@ -135,11 +135,11 @@ test("copies the generated form appearance into an otherwise blank sheet", async
   const result = await PDFDocument.load(await output.arrayBuffer())
   const resources = result.getPage(0).node.Resources()!
   const forms = resources.lookup(PDFName.of("XObject"), PDFDict)
-  const form = forms.lookup(forms.keys()[0]!, PDFRawStream)
+  const form = forms.lookup(forms.keys()[0]!) as PDFRawStream
   const images = form.dict
     .lookup(PDFName.of("Resources"), PDFDict)
     .lookup(PDFName.of("XObject"), PDFDict)
-  const image = images.lookup(images.keys()[0]!, PDFRawStream)
+  const image = images.lookup(images.keys()[0]!) as PDFRawStream
   expect(image.dict.get(PDFName.of("Subtype"))).toBe(PDFName.of("Image"))
-  expect(image.dict.lookup(PDFName.of("SMask"), PDFRawStream)).toBeDefined()
+  expect(image.dict.lookup(PDFName.of("SMask"))).toBeInstanceOf(PDFRawStream)
 })
