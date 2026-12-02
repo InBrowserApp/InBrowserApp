@@ -10,7 +10,7 @@ Choose a 9×9, 13×13, or 19×19 board for a new record. Select an intersection 
 
 SGF is a text format for board-game records. A Go record stores moves, setup positions, comments, and alternative lines in a tree. For example, this 9×9 record shows Black at the center and White choosing between two continuations:
 
-```sgf
+```text
 (;FF[4]GM[1]CA[UTF-8]SZ[9];B[ee](;W[ge])(;W[eg]))
 ```
 

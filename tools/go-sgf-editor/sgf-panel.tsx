@@ -13,6 +13,7 @@ export function SgfPanel({
   draft,
   error,
   onEdit,
+  onDiscard,
   onLoad,
   onOpen,
   onExample,
@@ -22,6 +23,7 @@ export function SgfPanel({
   draft: string | null
   error: string | null
   onEdit: (draft: string) => void
+  onDiscard: () => void
   onLoad: (draft: string) => void
   onOpen: (file: File) => void
   onExample: () => void
@@ -91,6 +93,11 @@ export function SgfPanel({
         >
           {messages.loadSgf}
         </Button>
+        {pending && (
+          <Button type="button" size="sm" variant="ghost" onClick={onDiscard}>
+            {messages.discardDraft}
+          </Button>
+        )}
         <ToolCopyButton
           value={source}
           copyLabel={messages.copySgf}

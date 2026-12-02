@@ -18,6 +18,7 @@
   "playHint": "Pilih persilangan garisan untuk meletakkan batu. Mainkan langkah lain dari kedudukan sebelumnya untuk mencipta variasi.",
   "sgfHint": "Tampal atau sunting rekod satu permainan Go, kemudian muatkan SGF untuk mengemas kini papan.",
   "loadSgf": "Muatkan SGF",
+  "discardDraft": "Buang perubahan teks",
   "openSgf": "Buka fail",
   "example": "Cuba contoh",
   "copySgf": "Salin SGF",

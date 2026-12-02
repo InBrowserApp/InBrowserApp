@@ -10,7 +10,7 @@ Yeni kayıt için 9×9, 13×13 veya 19×19 tahta seçin. Sırası gelen renkte b
 
 SGF, masa oyunlarının kayıtları için kullanılan bir metin biçimidir. Bir Go kaydında hamleler, tahta dizilimleri, yorumlar ve alternatif devam yolları ağaç yapısında saklanır. Aşağıdaki 9×9 tahta örneğinde siyah merkeze oynar ve beyazın önünde iki devam yolu vardır.
 
-```sgf
+```text
 (;FF[4]GM[1]CA[UTF-8]SZ[9];B[ee](;W[ge])(;W[eg]))
 ```
 

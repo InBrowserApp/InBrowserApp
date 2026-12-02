@@ -18,6 +18,7 @@
   "playHint": "Kies een snijpunt om een steen te plaatsen. Speel vanuit een eerdere stelling om een variant te maken.",
   "sgfHint": "Plak of bewerk één go-partij en laad de SGF om het bord bij te werken.",
   "loadSgf": "SGF laden",
+  "discardDraft": "Tekstwijzigingen verwerpen",
   "openSgf": "Bestand openen",
   "example": "Probeer een voorbeeld",
   "copySgf": "SGF kopiëren",

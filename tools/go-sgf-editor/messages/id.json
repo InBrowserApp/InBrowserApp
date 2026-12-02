@@ -18,6 +18,7 @@
   "playHint": "Pilih titik perpotongan garis untuk menaruh batu. Mainkan langkah lain dari posisi sebelumnya untuk membuat variasi.",
   "sgfHint": "Tempel atau edit satu partai Go, lalu muat SGF untuk memperbarui papan.",
   "loadSgf": "Muat SGF",
+  "discardDraft": "Buang perubahan teks",
   "openSgf": "Buka file",
   "example": "Coba contoh",
   "copySgf": "Salin SGF",

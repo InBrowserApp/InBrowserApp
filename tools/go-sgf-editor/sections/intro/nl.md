@@ -10,7 +10,7 @@ Kies een bord van 9×9, 13×13 of 19×19 voor een nieuwe partij. Kies een snijpu
 
 SGF is een tekstformaat voor bordspelpartijen. Bij go worden zetten, opgezette stellingen, opmerkingen en alternatieve zetreeksen in een boomstructuur vastgelegd. In dit voorbeeld op een 9×9-bord speelt zwart in het midden en heeft wit twee mogelijke voortzettingen.
 
-```sgf
+```text
 (;FF[4]GM[1]CA[UTF-8]SZ[9];B[ee](;W[ge])(;W[eg]))
 ```
 

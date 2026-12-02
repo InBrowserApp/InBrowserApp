@@ -10,7 +10,7 @@ Escolha um tabuleiro de 9×9, 13×13 ou 19×19 para uma nova partida. Selecione 
 
 SGF é um formato de texto para registrar partidas de jogos de tabuleiro. Uma partida de Go reúne em uma árvore os lances, as posições montadas, os comentários e as variantes. No exemplo em um tabuleiro de 9×9, as pretas jogam no centro e as brancas têm duas continuações possíveis.
 
-```sgf
+```text
 (;FF[4]GM[1]CA[UTF-8]SZ[9];B[ee](;W[ge])(;W[eg]))
 ```
 

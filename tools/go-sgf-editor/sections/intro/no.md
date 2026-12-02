@@ -10,7 +10,7 @@ Velg et brett på 9×9, 13×13 eller 19×19 for å begynne på et nytt parti. Ve
 
 SGF er et tekstformat for partier i brettspill. For Go lagres trekk, oppsatte stillinger, kommentarer og alternative trekkfølger i en trestruktur. I dette eksemplet på et 9×9-brett spiller svart i midten, og hvit har to mulige fortsettelser.
 
-```sgf
+```text
 (;FF[4]GM[1]CA[UTF-8]SZ[9];B[ee](;W[ge])(;W[eg]))
 ```
 

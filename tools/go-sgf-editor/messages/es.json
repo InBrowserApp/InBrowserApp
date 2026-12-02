@@ -18,6 +18,7 @@
   "playHint": "Elige una intersección para colocar una piedra. Juega desde una posición anterior para crear una variante.",
   "sgfHint": "Pega o edita una partida de go y carga el SGF para actualizar el tablero.",
   "loadSgf": "Cargar SGF",
+  "discardDraft": "Descartar cambios del texto",
   "openSgf": "Abrir archivo",
   "example": "Probar ejemplo",
   "copySgf": "Copiar SGF",

@@ -10,7 +10,7 @@ Scegli un goban da 9×9, 13×13 o 19×19 per una nuova partita. Seleziona un’i
 
 L’SGF è un formato di testo per registrare partite di giochi da tavolo. Una partita di Go raccoglie in un albero le mosse, le posizioni impostate, i commenti e le varianti. In questo esempio su un goban da 9×9, il Nero gioca al centro e il Bianco ha due continuazioni possibili.
 
-```sgf
+```text
 (;FF[4]GM[1]CA[UTF-8]SZ[9];B[ee](;W[ge])(;W[eg]))
 ```
 

@@ -10,7 +10,7 @@ Pilih papan 9×9, 13×13 atau 19×19 untuk rekod baharu. Pilih persilangan garis
 
 SGF ialah format teks untuk rekod permainan papan. Rekod Go menyimpan langkah, susunan batu, ulasan dan variasi dalam struktur bercabang. Dalam contoh pada papan 9×9 ini, Hitam meletakkan batu di tengah dan Putih mempunyai dua pilihan langkah susulan.
 
-```sgf
+```text
 (;FF[4]GM[1]CA[UTF-8]SZ[9];B[ee](;W[ge])(;W[eg]))
 ```
 

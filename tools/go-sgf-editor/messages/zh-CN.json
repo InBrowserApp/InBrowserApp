@@ -18,6 +18,7 @@
   "playHint": "选择棋盘交叉点落子。回到之前的局面，可以另下一手来创建变化。",
   "sgfHint": "粘贴或编辑一盘围棋的棋谱，再载入 SGF 更新棋盘。",
   "loadSgf": "载入 SGF",
+  "discardDraft": "放弃文本修改",
   "openSgf": "打开文件",
   "example": "试用示例",
   "copySgf": "复制 SGF",

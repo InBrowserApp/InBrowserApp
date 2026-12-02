@@ -18,6 +18,7 @@
   "playHint": "Select an intersection to play a stone. Play from an earlier position to create a variation.",
   "sgfHint": "Paste or edit one Go game, then load the SGF to update the board.",
   "loadSgf": "Load SGF",
+  "discardDraft": "Discard text edits",
   "openSgf": "Open file",
   "example": "Try example",
   "copySgf": "Copy SGF",

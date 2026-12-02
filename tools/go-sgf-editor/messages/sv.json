@@ -18,6 +18,7 @@
   "playHint": "Välj en skärningspunkt för att lägga en sten. Spela från en tidigare ställning för att skapa en variant.",
   "sgfHint": "Klistra in eller redigera ett goparti. Läs in SGF för att uppdatera brädet.",
   "loadSgf": "Läs in SGF",
+  "discardDraft": "Ignorera textändringar",
   "openSgf": "Öppna fil",
   "example": "Prova ett exempel",
   "copySgf": "Kopiera SGF",

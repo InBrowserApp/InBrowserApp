@@ -1,14 +1,14 @@
 import type { Sign, Vertex } from "@sabaki/go-board"
-import sgf from "@sabaki/sgf"
-import { Buffer } from "buffer"
+import { decodeFile, decodeProperties, parseSgf, stringifySgf } from "./sgf"
+import type { Properties } from "./sgf"
 
-type Properties = Record<string, string[]>
 export type Color = Exclude<Sign, 0>
 export type Move = { color: Color; point: Vertex | null }
 export type RecordNode = {
   parent: number | null
   children: number[]
   data: Properties
+  raw?: Properties
   move?: Move
   setup: [Vertex, Sign][]
   nextColor?: Color
@@ -91,80 +91,41 @@ function readNode(
   return { parent, children, data, move, setup, nextColor }
 }
 
-function singleTree(tokens: ReturnType<typeof sgf.tokenize>) {
-  let depth = 0
-  return (
-    tokens.every((token, index) => {
-      const next = tokens[index + 1]
-      if (token.type === "parenthesis" && token.value === "(") {
-        depth++
-        return next?.type === "semicolon"
-      }
-      if (!depth || token.type === "invalid") return false
-      if (token.type === "parenthesis") {
-        depth--
-        return (depth === 0) === (next === undefined)
-      }
-      return token.type !== "prop_ident" || next?.type === "c_value_type"
-    }) &&
-    depth === 0 &&
-    tokens.length > 0
-  )
-}
-
 export function readRecord(input: string | ArrayBuffer): GoRecord | null {
+  let source: string
   try {
-    const tokens =
-      typeof input === "string"
-        ? sgf.tokenize(input)
-        : sgf.tokenizeBuffer(Buffer.from(input))
-    if (!singleTree(tokens)) return null
-    const [root] = sgf.parseTokens(tokens)
-    if (!root || (root.data.GM?.[0] ?? "1").trim() !== "1") return null
-    const dimensions = (root.data.SZ?.[0] ?? "19").split(":")
-    const size = Number(dimensions[0])
-    if (
-      !Number.isInteger(size) ||
-      size < 2 ||
-      size > 25 ||
-      dimensions.length > 2 ||
-      dimensions.some((value) => Number(value) !== size)
-    )
-      return null
-
-    const nodes: RecordNode[] = []
-    const stack = [root]
-    while (stack.length) {
-      const node = stack.pop()!
-      const item = readNode(
-        node.data,
-        node.parentId,
-        node.children.map((child) => child.id),
-        size
-      )
-      if (!item) return null
-      nodes[node.id] = item
-      for (const child of node.children) stack.push(child)
-    }
-    return { size, nodes }
+    source = typeof input === "string" ? input : decodeFile(input)
   } catch {
     return null
   }
+
+  const parsed = parseSgf(source)
+  if (!parsed) return null
+  const data = parsed.map((node) => decodeProperties(node.raw))
+  const root = data[0]!
+  if ((root.GM?.[0] ?? "1").trim() !== "1") return null
+  const dimensions = (root.SZ?.[0] ?? "19").split(":")
+  const size = Number(dimensions[0])
+  if (
+    !Number.isInteger(size) ||
+    size < 2 ||
+    size > 25 ||
+    dimensions.length > 2 ||
+    dimensions.some((value) => Number(value) !== size)
+  )
+    return null
+
+  const nodes: RecordNode[] = []
+  for (const [index, node] of parsed.entries()) {
+    const item = readNode(data[index]!, node.parent, node.children, size)
+    if (!item) return null
+    nodes.push({ ...item, raw: node.raw })
+  }
+  return { size, nodes }
 }
 
 export function writeRecord(record: GoRecord) {
-  const serialize = (
-    id: number
-  ): Parameters<typeof sgf.stringify>[0][number] => {
-    const node = record.nodes[id]!
-    return {
-      id,
-      parentId: node.parent,
-      data: id === 0 ? { ...node.data, CA: ["UTF-8"] } : node.data,
-      children: node.children.map(serialize),
-    }
-  }
-  return sgf.stringify([serialize(0)]).trim()
+  return stringifySgf(record.nodes)
 }
 
 export function updateComment(
@@ -172,12 +133,15 @@ export function updateComment(
   cursor: number,
   comment: string
 ): GoRecord {
+  const node = record.nodes[cursor]!
+  if (comment === (node.data.C?.[0] ?? "")) return record
   const nodes = record.nodes.slice()
-  const node = nodes[cursor]!
   const data = { ...node.data }
+  const raw = { ...node.raw }
+  delete raw.C
   if (comment) data.C = [comment]
   else delete data.C
-  nodes[cursor] = { ...node, data }
+  nodes[cursor] = { ...node, data, raw }
   return { ...record, nodes }
 }
 
@@ -210,12 +174,16 @@ export function appendMove(record: GoRecord, cursor: number, move: Move) {
   return { record: { ...record, nodes }, cursor: id }
 }
 
-export function lastPosition(record: GoRecord, id: number) {
+export function lastPosition(
+  record: GoRecord,
+  id: number,
+  preferred: Readonly<Record<number, number>> = {}
+) {
   let cursor = id
-  let child = record.nodes[cursor]!.children[0]
+  let child = preferred[cursor] ?? record.nodes[cursor]!.children[0]
   while (child !== undefined) {
     cursor = child
-    child = record.nodes[cursor]!.children[0]
+    child = preferred[cursor] ?? record.nodes[cursor]!.children[0]
   }
   return cursor
 }

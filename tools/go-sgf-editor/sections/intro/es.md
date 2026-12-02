@@ -10,7 +10,7 @@ Elige un tablero de 9×9, 13×13 o 19×19 para una nueva partida. Selecciona una
 
 SGF es un formato de texto para registrar partidas de juegos de mesa. Una partida de go guarda en un árbol las jugadas, las posiciones configuradas, los comentarios y las variantes. En este ejemplo de 9×9, las negras juegan en el centro y las blancas tienen dos continuaciones posibles.
 
-```sgf
+```text
 (;FF[4]GM[1]CA[UTF-8]SZ[9];B[ee](;W[ge])(;W[eg]))
 ```
 

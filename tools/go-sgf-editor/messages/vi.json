@@ -18,6 +18,7 @@
   "playHint": "Chọn giao điểm để đặt quân. Quay lại một thế cờ trước đó rồi đi nước khác để tạo một biến.",
   "sgfHint": "Dán hoặc chỉnh sửa nội dung SGF của một ván cờ vây rồi nạp SGF để cập nhật bàn cờ.",
   "loadSgf": "Nạp SGF",
+  "discardDraft": "Bỏ thay đổi văn bản",
   "openSgf": "Mở tệp",
   "example": "Thử ví dụ",
   "copySgf": "Sao chép SGF",

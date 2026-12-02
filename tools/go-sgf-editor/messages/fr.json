@@ -18,6 +18,7 @@
   "playHint": "Sélectionnez une intersection pour poser une pierre. Reprenez une position précédente pour créer une variante.",
   "sgfHint": "Collez ou modifiez une partie de go, puis chargez le SGF pour actualiser le goban.",
   "loadSgf": "Charger le SGF",
+  "discardDraft": "Annuler les modifications du texte",
   "openSgf": "Ouvrir un fichier",
   "example": "Essayer un exemple",
   "copySgf": "Copier le SGF",

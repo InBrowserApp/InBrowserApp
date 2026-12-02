@@ -18,6 +18,7 @@
   "playHint": "點選棋盤交叉點落子。回到先前的局面，另下一手即可建立變化。",
   "sgfHint": "貼上或編輯一盤圍棋的棋譜，再載入 SGF 以更新棋盤。",
   "loadSgf": "載入 SGF",
+  "discardDraft": "捨棄文字修改",
   "openSgf": "開啟檔案",
   "example": "試用範例",
   "copySgf": "複製 SGF",

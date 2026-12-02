@@ -344,9 +344,6 @@ catalogs:
     '@sabaki/go-board':
       specifier: 1.4.3
       version: 1.4.3
-    '@sabaki/sgf':
-      specifier: 3.5.0
-      version: 3.5.0
     '@sherpaw/asr':
       specifier: 0.3.0
       version: 0.3.0
@@ -11197,9 +11194,6 @@ importers:
       '@sabaki/go-board':
         specifier: 'catalog:'
         version: 1.4.3
-      '@sabaki/sgf':
-        specifier: 'catalog:'
-        version: 3.5.0
       '@workspace/tool-sdk':
         specifier: workspace:*
         version: link:../../packages/tool-sdk
@@ -11209,9 +11203,6 @@ importers:
       astro:
         specifier: 'catalog:'
         version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
-      buffer:
-        specifier: 'catalog:'
-        version: 6.0.3
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -27109,9 +27100,6 @@ packages:
   '@sabaki/go-board@1.4.3':
     resolution: {integrity: sha512-tXonP7vw7bYcXKSVrN1bhkb/QQi5EfTbDSflBffSp2iabbFbz4JyhEyw0ekbuwR0ntBq6iHky6BfCGF69Z4ttg==}
 
-  '@sabaki/sgf@3.5.0':
-    resolution: {integrity: sha512-KAkgUFe/A7jc4xZtUBAhDeH6IqPYMHoKts6nXhYHNCvBud4DChJ9EpKLDCeWuVijb960FCXvhBfAy6OkdZZpfA==}
-
   '@scure/base@2.4.0':
     resolution: {integrity: sha512-thZ1TuJwFwBblOhgsjDKvvGirBxNp+wSvY/DR6tJBJOTDhdAAcHJ8Vbr2eFnqaxeca4+t0i9KBf+uHYGWwZORg==}
 
@@ -29547,9 +29535,6 @@ packages:
     resolution: {integrity: sha512-fvAuqxV0705bEQ9OGPLt6onJqufGJTMS+b7PtRxNktea+iPWYgc1zO+OQBMW9ZmRLj9THTnOeiAoxTDz2ub0Fw==}
     engines: {node: '>=16'}
 
-  doken@1.0.2:
-    resolution: {integrity: sha512-JSVsMxaB5yikb6wBDQTGIcyNyUytrYQE7WGyGAC0EoFunUTV7Wag4p5JC2bXKuTfD7t847dy7TWcwyETUbYAiw==}
-
   dom-accessibility-api@0.5.16:
     resolution: {integrity: sha512-X7BJ2yElsnOJ30pZF4uIIDfBEVgF4XEBxL9Bxhy6dnrm5hkzqmsWHGTiHqRiITNhMyFLyAiWndIJP7Z1NTteDg==}
 
@@ -30718,10 +30703,6 @@ packages:
 
   jsbn@1.1.0:
     resolution: {integrity: sha512-4bYVV3aAMtDTTu4+xsDYa6sy9GyJ69/amsu9sYF2zqjiEoZA5xJi3BrfX3uY+/IekIu7MwdObdbDWpoZdBv3/A==}
-
-  jschardet@2.3.0:
-    resolution: {integrity: sha512-6I6xT7XN/7sBB7q8ObzKbmv5vN+blzLcboDE1BNEsEfmRXJValMxO6OIRT69ylPBRemS3rw6US+CMCar0OBc9g==}
-    engines: {node: '>=0.1.90'}
 
   jsdom@31.0.1:
     resolution: {integrity: sha512-CbhJL8ZQg3eKswxSZth4QO9tW0jPIhmR0vtSXQSbKSfWbwIT6hoRc17wdHIVTQ43KI0mdV5iTJr3281IDgVZ5g==}
@@ -37273,13 +37254,6 @@ snapshots:
 
   '@sabaki/go-board@1.4.3': {}
 
-  '@sabaki/sgf@3.5.0':
-    dependencies:
-      doken: 1.0.2
-    optionalDependencies:
-      iconv-lite: 0.4.24
-      jschardet: 2.3.0
-
   '@scure/base@2.4.0': {}
 
   '@sec-ant/readable-stream@0.4.1': {}
@@ -39857,8 +39831,6 @@ snapshots:
       fflate: 0.8.3
       nanoid: 6.0.2
 
-  doken@1.0.2: {}
-
   dom-accessibility-api@0.5.16: {}
 
   dom-serializer@2.0.0:
@@ -41130,9 +41102,6 @@ snapshots:
   jsbarcode@3.12.3: {}
 
   jsbn@1.1.0: {}
-
-  jschardet@2.3.0:
-    optional: true
 
   jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0):
     dependencies:

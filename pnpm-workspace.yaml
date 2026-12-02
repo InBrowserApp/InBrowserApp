@@ -211,7 +211,6 @@ catalog:
   cborg: 7.0.0
   chess.js: 1.4.0
   "@sabaki/go-board": 1.4.3
-  "@sabaki/sgf": 3.5.0
   lossless-json: 4.3.3
   sql.js: 1.16.0
   spessasynth_core: 4.4.12

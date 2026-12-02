@@ -1,5 +1,4 @@
-import sgf from "@sabaki/sgf"
-import { expect, test, vi } from "vitest"
+import { expect, test } from "vitest"
 import {
   EXAMPLE_SGF,
   appendMove,
@@ -28,6 +27,26 @@ test("keeps both continuations, comments, and SGF properties on export", () => {
   ).toBeUndefined()
   expect(lastPosition(game, 0)).toBe(2)
   expect(lastPosition(game, 3)).toBe(3)
+  expect(lastPosition(game, 0, { 1: 3 })).toBe(3)
+})
+
+test("preserves the source spelling of untouched Compose values and comments", () => {
+  const compose = String.raw`AP[Client\:Go:1.0]LB[dd:Label\: part 2][ee:One\] two]XX[private\: value]`
+  const rawComment = "C[first\rsecond\\\r\n continues\n\rthird]"
+  const game = readRecord(`(;FF[4]SZ[9]${compose}${rawComment};B[aa])`)!
+  const comment = "first\nsecond continues\nthird"
+  expect(game.nodes[0]!.data.C).toEqual([comment])
+  const unchanged = writeRecord(updateComment(game, 0, comment))
+  expect(unchanged).toContain(compose)
+  expect(unchanged).toContain(rawComment)
+
+  const changed = updateComment(game, 0, "A new note: ] \\ shape")
+  const saved = writeRecord(changed)
+  expect(saved).toContain(compose)
+  expect(saved).not.toContain(rawComment)
+  expect(readRecord(saved)?.nodes[0]?.data.C).toEqual([
+    "A new note: ] \\ shape",
+  ])
 })
 
 test("loads byte-encoded files and rewrites their charset for UTF-8 downloads", () => {
@@ -39,6 +58,19 @@ test("loads byte-encoded files and rewrites their charset for UTF-8 downloads", 
   expect(opened.nodes[0]!.data.C).toEqual(["囲碁"])
   expect(writeRecord(opened)).toContain("CA[UTF-8]")
   expect(writeRecord(opened)).toContain("C[囲碁]")
+})
+
+test("reads UTF-8 and Latin-1 files without a charset property", () => {
+  const utf8 = new TextEncoder().encode("(;C[围棋];B[dd])").buffer
+  expect(readRecord(utf8)?.nodes[0]?.data.C).toEqual(["围棋"])
+  const latin = new Uint8Array([
+    ...new TextEncoder().encode("(;C[caf"),
+    0xe9,
+    0x5d,
+    0x29,
+  ]).buffer
+  expect(readRecord(latin)?.nodes[0]?.data.C).toEqual(["café"])
+  expect(readRecord(new TextEncoder().encode("(;CA)").buffer)).toBeNull()
 })
 
 test("handles passes, compressed setup, turn overrides, and an empty new record", () => {
@@ -76,6 +108,12 @@ test.each([
   "(;SZ[9:13])",
   "(;C)",
   "(;C[missing bracket)",
+  "()",
+  "(C[missing node])",
+  "(;[missing property])",
+  "(;C[first]C[second])",
+  "(;SZ[9](;B[aa]);W[bb])",
+  "(;SZ[9](;B[aa])C[late property])",
   "(;SZ[9];B[aa]W[ab])",
   "(;B[aa][bb])",
   "(;SZ[9];W[ij])",
@@ -89,16 +127,9 @@ test.each([
   expect(readRecord(source)).toBeNull()
 })
 
-test("contains parser failures at the import boundary", () => {
-  const parse = vi.spyOn(sgf, "parseTokens")
-  try {
-    parse.mockImplementationOnce(() => {
-      throw new Error("invalid record")
-    })
-    expect(readRecord("(;GM[1])")).toBeNull()
-    parse.mockReturnValueOnce([])
-    expect(readRecord("(;GM[1])")).toBeNull()
-  } finally {
-    parse.mockRestore()
-  }
+test("handles file decoding at the import boundary", () => {
+  const encode = (source: string) => new TextEncoder().encode(source).buffer
+  expect(readRecord(encode("(;C[broken"))).toBeNull()
+  expect(readRecord(encode("(;CA[unsupported-charset])"))).toBeNull()
+  expect(readRecord(encode("(;(;B[aa])(;B[ab]))"))?.nodes).toHaveLength(3)
 })

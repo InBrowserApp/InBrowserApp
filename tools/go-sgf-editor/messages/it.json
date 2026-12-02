@@ -18,6 +18,7 @@
   "playHint": "Seleziona un’intersezione per posare una pietra. Gioca da una posizione precedente per creare una variante.",
   "sgfHint": "Incolla o modifica una partita di Go, poi carica il file SGF per aggiornare il goban.",
   "loadSgf": "Carica SGF",
+  "discardDraft": "Scarta le modifiche al testo",
   "openSgf": "Apri file",
   "example": "Prova un esempio",
   "copySgf": "Copia SGF",

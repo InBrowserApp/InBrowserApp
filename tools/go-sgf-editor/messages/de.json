@@ -18,6 +18,7 @@
   "playHint": "Wähle einen Schnittpunkt, um einen Stein zu setzen. Spiele in einer früheren Stellung einen anderen Zug, um eine Variante anzulegen.",
   "sgfHint": "Füge eine Go-Partie ein oder bearbeite sie. Lade die SGF, um das Brett zu aktualisieren.",
   "loadSgf": "SGF laden",
+  "discardDraft": "Textänderungen verwerfen",
   "openSgf": "Datei öffnen",
   "example": "Beispiel testen",
   "copySgf": "SGF kopieren",

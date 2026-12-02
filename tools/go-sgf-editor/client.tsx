@@ -28,7 +28,8 @@ import { SgfPanel } from "./sgf-panel"
 export default function GoSgfEditor({ messages }: { messages: Messages }) {
   const [record, setRecord] = useState(() => newRecord(19))
   const [cursor, setCursor] = useState(0)
-  const [size, setSize] = useState(19)
+  const [newSize, setNewSize] = useState<number | null>(null)
+  const [preferred, setPreferred] = useState<Record<number, number>>({})
   const [draft, setDraft] = useState<string | null>(null)
   const [fileError, setFileError] = useState<string | null>(null)
   const [moveError, setMoveError] = useState(false)
@@ -38,9 +39,15 @@ export default function GoSgfEditor({ messages }: { messages: Messages }) {
   const position = useMemo(() => getPosition(record, cursor), [record, cursor])
   const source = useMemo(() => writeRecord(record), [record])
   const node = record.nodes[cursor]!
-  const next = node.children[0]
+  const next = preferred[cursor] ?? node.children[0]
+  const boardSizes = Array.from(new Set([9, 13, 19, record.size])).sort(
+    (a, b) => a - b
+  )
 
-  function navigate(id: number) {
+  function navigate(id: number, tree = record) {
+    const parent = tree.nodes[id]!.parent
+    if (parent !== null)
+      setPreferred((choices) => ({ ...choices, [parent]: id }))
     setCursor(id)
     setMoveError(false)
   }
@@ -51,7 +58,9 @@ export default function GoSgfEditor({ messages }: { messages: Messages }) {
       return
     }
     setRecord(next)
-    navigate(0)
+    navigate(0, next)
+    setPreferred({})
+    setNewSize(null)
     setDraft(null)
     setFileError(null)
   }
@@ -63,7 +72,7 @@ export default function GoSgfEditor({ messages }: { messages: Messages }) {
     }
     const updated = appendMove(record, cursor, { color: position.turn, point })
     setRecord(updated.record)
-    navigate(updated.cursor)
+    navigate(updated.cursor, updated.record)
   }
 
   async function open(file: File) {
@@ -89,7 +98,10 @@ export default function GoSgfEditor({ messages }: { messages: Messages }) {
     {
       Icon: ChevronsRight,
       title: messages.end,
-      step: next === undefined ? undefined : lastPosition(record, cursor),
+      step:
+        next === undefined
+          ? undefined
+          : lastPosition(record, cursor, preferred),
     },
   ]
 
@@ -101,10 +113,10 @@ export default function GoSgfEditor({ messages }: { messages: Messages }) {
           <select
             id={sizeId}
             className="h-9 rounded-md border bg-background px-2 text-sm outline-offset-2"
-            value={size}
-            onChange={(event) => setSize(Number(event.target.value))}
+            value={newSize ?? record.size}
+            onChange={(event) => setNewSize(Number(event.target.value))}
           >
-            {[9, 13, 19].map((dimension) => (
+            {boardSizes.map((dimension) => (
               <option key={dimension} value={dimension}>
                 {dimension} × {dimension}
               </option>
@@ -114,7 +126,7 @@ export default function GoSgfEditor({ messages }: { messages: Messages }) {
             type="button"
             variant="outline"
             size="sm"
-            onClick={() => load(newRecord(size))}
+            onClick={() => load(newRecord(newSize ?? record.size))}
           >
             <RotateCcw aria-hidden="true" />
             {messages.newGame}
@@ -193,8 +205,9 @@ export default function GoSgfEditor({ messages }: { messages: Messages }) {
                     <Button
                       key={child}
                       type="button"
-                      variant="outline"
+                      variant={next === child ? "secondary" : "outline"}
                       size="sm"
+                      aria-pressed={next === child}
                       onClick={() => navigate(child)}
                     >
                       {messages.branch.replace("{branch}", String(index + 1))}
@@ -234,6 +247,10 @@ export default function GoSgfEditor({ messages }: { messages: Messages }) {
             error={fileError}
             onEdit={(value) => {
               setDraft(value)
+              setFileError(null)
+            }}
+            onDiscard={() => {
+              setDraft(null)
               setFileError(null)
             }}
             onLoad={(value) => load(readRecord(value))}

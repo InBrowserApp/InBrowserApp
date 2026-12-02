@@ -9,10 +9,8 @@
   },
   "dependencies": {
     "@sabaki/go-board": "catalog:",
-    "@sabaki/sgf": "catalog:",
     "@workspace/tool-sdk": "workspace:*",
-    "@workspace/ui": "workspace:*",
-    "buffer": "catalog:"
+    "@workspace/ui": "workspace:*"
   },
   "peerDependencies": {
     "astro": "catalog:",

@@ -32,6 +32,9 @@ test("navigates example variations and keeps comments when branching", () => {
   expect(point("E5").getAttribute("aria-label")).toContain(messages.black)
   click("Variation 2 · E3")
   expect(point("E3").getAttribute("aria-label")).toContain(messages.white)
+  click(messages.previous)
+  click(messages.next)
+  expect(point("E3").getAttribute("aria-label")).toContain(messages.white)
   fireEvent.change(screen.getByLabelText(messages.comment), {
     target: { value: "Try the lower side" },
   })
@@ -52,7 +55,7 @@ test("navigates example variations and keeps comments when branching", () => {
   expect(downloadBlob).toHaveBeenCalledWith(expect.any(Blob), "game.sgf")
   click(messages.first)
   click(messages.end)
-  expect(point("G5").getAttribute("aria-label")).toContain(messages.white)
+  expect(point("F6").getAttribute("aria-label")).toContain(messages.white)
 })
 
 test("preserves the record after an illegal move or unsuccessful SGF edit", () => {
@@ -77,6 +80,8 @@ test("preserves the record after an illegal move or unsuccessful SGF edit", () =
       }) as HTMLButtonElement
     ).disabled
   ).toBe(true)
+  click(messages.discardDraft)
+  expect(source.value).toContain("B[ce]")
   fireEvent.change(source, { target: { value: "(;SZ[9];B[dd])" } })
   click(messages.loadSgf)
   click(messages.next)

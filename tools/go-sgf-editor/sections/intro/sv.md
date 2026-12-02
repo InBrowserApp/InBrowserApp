@@ -10,7 +10,7 @@ Välj ett bräde på 9×9, 13×13 eller 19×19 för ett nytt parti. Välj en sk�
 
 SGF är ett textformat för brädspelspartier. För go lagras drag, uppställda ställningar, kommentarer och alternativa dragföljder i ett träd. I det här exemplet på ett 9×9-bräde spelar svart i mitten och vit har två möjliga fortsättningar.
 
-```sgf
+```text
 (;FF[4]GM[1]CA[UTF-8]SZ[9];B[ee](;W[ge])(;W[eg]))
 ```
 

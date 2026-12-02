@@ -18,6 +18,7 @@
   "playHint": "Velg et skjæringspunkt for å plassere en stein. Spill fra en tidligere stilling for å lage en variant.",
   "sgfHint": "Lim inn eller rediger ett Go-parti. Last inn SGF for å oppdatere brettet.",
   "loadSgf": "Last inn SGF",
+  "discardDraft": "Forkast tekstendringer",
   "openSgf": "Åpne fil",
   "example": "Prøv et eksempel",
   "copySgf": "Kopier SGF",

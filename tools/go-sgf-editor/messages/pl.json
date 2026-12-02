@@ -18,6 +18,7 @@
   "playHint": "Wybierz punkt przecięcia, aby położyć kamień. Zagraj z wcześniejszej pozycji, aby utworzyć wariant.",
   "sgfHint": "Wklej lub edytuj zapis jednej partii go, a następnie wczytaj SGF, aby odświeżyć planszę.",
   "loadSgf": "Wczytaj SGF",
+  "discardDraft": "Odrzuć zmiany tekstu",
   "openSgf": "Otwórz plik",
   "example": "Wypróbuj przykład",
   "copySgf": "Skopiuj SGF",

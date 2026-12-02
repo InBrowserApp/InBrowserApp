@@ -10,7 +10,7 @@ Wähle für eine neue Aufzeichnung ein Brett mit 9×9, 13×13 oder 19×19 Linien
 
 SGF ist ein Textformat für Brettspielaufzeichnungen. Bei Go speichert es Züge, aufgebaute Stellungen, Kommentare und alternative Zugfolgen in einem Baum. Im Beispiel setzt Schwarz auf einem Brett mit 9×9 Linien in die Mitte. Für Weiß sind zwei Fortsetzungen aufgezeichnet.
 
-```sgf
+```text
 (;FF[4]GM[1]CA[UTF-8]SZ[9];B[ee](;W[ge])(;W[eg]))
 ```
 

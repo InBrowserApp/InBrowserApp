@@ -10,7 +10,7 @@ Pilih papan 9×9, 13×13, atau 19×19 untuk rekaman baru. Pilih titik perpotonga
 
 SGF adalah format teks untuk merekam permainan papan. Rekaman Go menyimpan langkah, susunan batu, komentar, dan variasi dalam struktur bercabang. Dalam contoh papan 9×9 ini, Hitam menaruh batu di tengah dan Putih memiliki dua pilihan langkah lanjutan.
 
-```sgf
+```text
 (;FF[4]GM[1]CA[UTF-8]SZ[9];B[ee](;W[ge])(;W[eg]))
 ```
 

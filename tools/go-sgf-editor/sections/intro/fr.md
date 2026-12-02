@@ -10,7 +10,7 @@ Choisissez un goban de 9×9, 13×13 ou 19×19 pour une nouvelle partie. Sélecti
 
 Le SGF est un format texte qui sert à enregistrer des parties de jeux de plateau. Une partie de go regroupe dans un arbre les coups, les positions construites, les commentaires et les variantes. Dans cet exemple sur un goban de 9×9, Noir joue au centre et Blanc a deux suites possibles.
 
-```sgf
+```text
 (;FF[4]GM[1]CA[UTF-8]SZ[9];B[ee](;W[ge])(;W[eg]))
 ```
 

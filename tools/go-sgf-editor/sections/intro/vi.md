@@ -10,7 +10,7 @@ Chọn bàn cờ 9×9, 13×13 hoặc 19×19 để tạo kỳ phổ mới. Chọn
 
 SGF (Smart Game Format) là định dạng văn bản lưu biên bản các trò chơi trên bàn cờ. Kỳ phổ cờ vây lưu nước đi, thế cờ đặt sẵn, chú thích và các biến dưới dạng cây. Ví dụ dưới đây là một kỳ phổ trên bàn 9×9. Đen đặt quân ở chính giữa bàn, còn Trắng có hai nước đi tiếp theo.
 
-```sgf
+```text
 (;FF[4]GM[1]CA[UTF-8]SZ[9];B[ee](;W[ge])(;W[eg]))
 ```
 

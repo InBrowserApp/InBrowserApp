@@ -10,7 +10,7 @@ Do nowego zapisu wybierz planszę 9×9, 13×13 lub 19×19. Wybierz punkt przeci�
 
 SGF to tekstowy format zapisu gier planszowych. W zapisie partii go ruchy, ustawienia planszy, komentarze i alternatywne kontynuacje tworzą drzewo. W poniższym przykładzie na planszy 9×9 czarne zaczynają na środku, a białe mają dwie możliwe kontynuacje.
 
-```sgf
+```text
 (;FF[4]GM[1]CA[UTF-8]SZ[9];B[ee](;W[ge])(;W[eg]))
 ```
 
