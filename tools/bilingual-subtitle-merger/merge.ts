@@ -44,7 +44,12 @@ export function bilingualSrt(cues: readonly BilingualCue[]) {
     cues.map(({ start, end, top, bottom }) => ({
       start,
       end,
-      text: [top, bottom].filter(Boolean).join("\n"),
+      text: [top, bottom]
+        .filter(Boolean)
+        .join("\n")
+        .replace(/&quot;/g, '"')
+        // Many SRT players display plain ampersands literally.
+        .replace(/&amp;(?!#(?:\d+|x[0-9a-f]+);|[a-z][a-z\d]*;)/gi, "&"),
     }))
   )
 }

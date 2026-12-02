@@ -62,6 +62,7 @@ it("writes a readable SRT with multiline SRT and WebVTT in either order", () => 
     "WEBVTT\n\nNOTE Example\n\ntranslation\n00:04.000 --> 00:08.000 align:start\n<v Guide><b>سافر الآن.</b>\n"
   )
   const exported = bilingualSrt(mergeSubtitles(webvtt, srt))
+  expect(exported).toContain("<i>Train & bus</i>")
   expect(parseSrtOrVtt(exported)).toEqual([
     { start: 2000, end: 4000, text: "<i>Train &amp; bus</i>\nGo now." },
     {
@@ -71,4 +72,33 @@ it("writes a readable SRT with multiline SRT and WebVTT in either order", () => 
     },
     { start: 6000, end: 8000, text: "<b>سافر الآن.</b>" },
   ])
+})
+
+it("writes ordinary punctuation literally for players that skip entity decoding", () => {
+  const input = parseSrtOrVtt(
+    '1\n00:00:01,000 --> 00:00:02,000\n"Salt & pepper" &amp;lt; &lt;tag&gt;\n'
+  )
+  const output = bilingualSrt(mergeSubtitles(input, []))
+  expect(output).toContain('"Salt & pepper" &amp;lt; &lt;tag&gt;')
+  expect(parseSrtOrVtt(output)).toEqual(input)
+})
+
+it("keeps WebVTT cue identifiers distinct from metadata and decodes direction marks", () => {
+  const vtt = [
+    "WEBVTT",
+    "STYLE\n::cue { color: yellow }",
+    "REGION\nid:bottom",
+    "WEBVTT-opening\n00:01.000 --> 00:02.000\nOpening",
+    "STYLE\n00:02.000 --> 00:03.000\n<i>&rlm;يمين &lrm;Left</i>",
+    "REGION\n00:03.000 --> 00:04.000\nChannel",
+    "WEBVTT\n00:04.000 --> 00:05.000\nClosing",
+  ].join("\n\n")
+  const cues = parseSrtOrVtt(vtt)
+  expect(cues.map(({ text }) => text)).toEqual([
+    "Opening",
+    "<i>\u200fيمين \u200eLeft</i>",
+    "Channel",
+    "Closing",
+  ])
+  expect(parseSrtOrVtt(bilingualSrt(mergeSubtitles(cues, [])))).toEqual(cues)
 })

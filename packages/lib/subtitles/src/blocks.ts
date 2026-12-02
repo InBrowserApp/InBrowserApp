@@ -16,13 +16,19 @@ export function parseBlocks(
       : content
   const blocks = text.split(/\n\s*\n/)
   const cues: Cue[] = []
-  for (const block of blocks) {
-    if (
-      format === "vtt" &&
-      /^(?:WEBVTT|NOTE(?:\s|$)|STYLE(?:\s|$)|REGION(?:\s|$))/.test(block)
-    )
-      continue
+  for (const [blockIndex, block] of blocks.entries()) {
     const lines = block.split("\n")
+    if (format === "vtt") {
+      const firstLine = lines[0]!
+      if (blockIndex === 0 && /^WEBVTT(?:[ \t]|$)/.test(firstLine)) continue
+      if (/^NOTE(?:[ \t]|$)/.test(firstLine)) continue
+      // STYLE and REGION can also be IDs on an ordinary timed cue.
+      if (
+        /^(?:STYLE|REGION)(?:[ \t]|$)/.test(firstLine) &&
+        !lines[1]?.includes("-->")
+      )
+        continue
+    }
     const index = lines.findIndex((line) =>
       format === "srt" || format === "vtt"
         ? line.includes("-->")
