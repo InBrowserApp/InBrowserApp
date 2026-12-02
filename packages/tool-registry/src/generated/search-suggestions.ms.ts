@@ -493,6 +493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-equation-editor",
   },
   {
+    category: "misc",
+    name: "Editor Struktur Kimia",
+    slug: "chemical-structure-editor",
+  },
+  {
     category: "time",
     name: "Penukar Kalendar Lunar Cina",
     slug: "chinese-lunar-calendar-converter",

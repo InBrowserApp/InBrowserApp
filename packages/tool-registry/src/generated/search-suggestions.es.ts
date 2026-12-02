@@ -493,6 +493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-equation-editor",
   },
   {
+    category: "misc",
+    name: "Editor de estructuras químicas",
+    slug: "chemical-structure-editor",
+  },
+  {
     category: "time",
     name: "Conversor del calendario lunar chino",
     slug: "chinese-lunar-calendar-converter",

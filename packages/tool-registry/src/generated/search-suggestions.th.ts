@@ -493,6 +493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-equation-editor",
   },
   {
+    category: "misc",
+    name: "เครื่องมือวาดและแก้ไขโครงสร้างเคมี",
+    slug: "chemical-structure-editor",
+  },
+  {
     category: "time",
     name: "แปลงวันที่ปฏิทินจันทรคติจีน",
     slug: "chinese-lunar-calendar-converter",

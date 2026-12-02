@@ -1,0 +1,4 @@
+{
+  "name": "Editor di strutture chimiche",
+  "description": "Disegna strutture chimiche 2D online. Inserisci gli atomi, uniscili con legami singoli, doppi o tripli e scarica la struttura molecolare in formato SVG o Molfile."
+}

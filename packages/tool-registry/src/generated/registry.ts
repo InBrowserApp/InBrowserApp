@@ -12918,6 +12918,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["latex-previewer", "svg-to-image-converter"],
   },
   {
+    slug: "chemical-structure-editor",
+    category: "misc",
+    icon: "atom",
+    tags: [
+      "chemistry",
+      "2D molecule",
+      "draw chemical structure",
+      "molecular diagram",
+      "atoms",
+      "bonds",
+      "Molfile",
+      "SVG",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر البنى الكيميائية",
+        description:
+          "ارسم البنى الكيميائية ثنائية الأبعاد عبر الإنترنت. ضع الذرات وصِل بينها بروابط أحادية أو ثنائية أو ثلاثية، ثم نزّل الرسم الجزيئي بصيغة SVG أو Molfile.",
+      },
+      de: {
+        name: "Editor für chemische Strukturformeln",
+        description:
+          "Zeichne chemische Strukturformeln online. Platziere Atome, verbinde sie durch Einfach-, Doppel- und Dreifachbindungen und lade deine 2D-Zeichnung als SVG oder Molfile herunter.",
+      },
+      en: {
+        name: "Chemical Structure Editor",
+        description:
+          "Draw 2D chemical structures online. Place atoms, connect them with single, double, and triple bonds, and download your molecular drawing as SVG or Molfile.",
+      },
+      es: {
+        name: "Editor de estructuras químicas",
+        description:
+          "Dibuja estructuras químicas 2D en línea. Coloca átomos, conéctalos con enlaces simples, dobles o triples y descarga el dibujo molecular en formato SVG o Molfile.",
+      },
+      fr: {
+        name: "Éditeur de structures chimiques",
+        description:
+          "Dessinez des structures chimiques en 2D en ligne. Placez les atomes, reliez-les par des liaisons simples, doubles ou triples, puis téléchargez le schéma moléculaire au format SVG ou Molfile.",
+      },
+      he: {
+        name: "עורך מבנים כימיים",
+        description:
+          "שרטטו מבנים כימיים דו־ממדיים באינטרנט. הוסיפו אטומים, חברו אותם בקשרים יחידים, כפולים ומשולשים והורידו את השרטוט המולקולרי כתמונת SVG או כקובץ Molfile.",
+      },
+      hi: {
+        name: "रासायनिक संरचना संपादक",
+        description:
+          "ऑनलाइन 2D रासायनिक संरचनाएँ बनाएँ। परमाणु रखें, उन्हें एकल बंध, द्विबंध या त्रिबंध से जोड़ें और आणविक आरेख SVG या Molfile के रूप में डाउनलोड करें।",
+      },
+      id: {
+        name: "Editor Struktur Kimia",
+        description:
+          "Gambar struktur kimia 2D secara online. Letakkan atom, hubungkan dengan ikatan tunggal, rangkap dua, atau rangkap tiga, lalu unduh diagram molekul sebagai SVG atau Molfile.",
+      },
+      it: {
+        name: "Editor di strutture chimiche",
+        description:
+          "Disegna strutture chimiche 2D online. Inserisci gli atomi, uniscili con legami singoli, doppi o tripli e scarica la struttura molecolare in formato SVG o Molfile.",
+      },
+      ja: {
+        name: "化学構造式エディター",
+        description:
+          "二次元の化学構造式をオンラインで作成できます。原子を配置して単結合・二重結合・三重結合でつなぎ、分子構造図をSVGまたはMolfileでダウンロードできます。",
+      },
+      ko: {
+        name: "화학 구조식 편집기",
+        description:
+          "2D 화학 구조식을 온라인에서 그려 보세요. 원자를 배치하고 단일 결합, 이중 결합, 삼중 결합으로 연결한 뒤 분자 구조도를 SVG 또는 Molfile로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Editor Struktur Kimia",
+        description:
+          "Lukis struktur kimia 2D dalam talian. Letakkan atom, sambungkannya dengan ikatan tunggal, ganda dua atau ganda tiga, kemudian muat turun lukisan molekul sebagai SVG atau Molfile.",
+      },
+      nl: {
+        name: "Structuurformule-editor",
+        description:
+          "Teken online chemische structuurformules in 2D. Plaats atomen, verbind ze met enkele, dubbele of drievoudige bindingen en download de molecuultekening als SVG of Molfile.",
+      },
+      no: {
+        name: "Redigering av kjemiske strukturer",
+        description:
+          "Tegn kjemiske strukturer i 2D på nettet. Plasser atomer, koble dem sammen med enkelt-, dobbelt- og trippelbindinger, og last ned molekyltegningen som SVG eller i Molfile-format.",
+      },
+      pl: {
+        name: "Edytor struktur chemicznych",
+        description:
+          "Rysuj struktury chemiczne 2D online. Dodawaj atomy, łącz je wiązaniami pojedynczymi, podwójnymi i potrójnymi, a gotowy rysunek pobierz w formacie SVG lub Molfile.",
+      },
+      pt: {
+        name: "Editor de estruturas químicas",
+        description:
+          "Desenhe estruturas químicas 2D online. Posicione átomos, una-os por ligações simples, duplas ou triplas e baixe o desenho molecular em SVG ou Molfile.",
+      },
+      ru: {
+        name: "Редактор химических структур",
+        description:
+          "Рисуйте двумерные химические структуры онлайн. Размещайте атомы, соединяйте их одинарными, двойными и тройными связями и скачивайте схемы молекул в формате SVG или Molfile.",
+      },
+      sv: {
+        name: "Redigerare för kemiska strukturformler",
+        description:
+          "Rita kemiska strukturformler i 2D direkt i webbläsaren. Placera atomer, koppla samman dem med enkel-, dubbel- och trippelbindningar och ladda ner strukturen som SVG eller Molfile.",
+      },
+      th: {
+        name: "เครื่องมือวาดและแก้ไขโครงสร้างเคมี",
+        description:
+          "วาดโครงสร้างเคมี 2 มิติออนไลน์ วางอะตอมแล้วเชื่อมด้วยพันธะเดี่ยว พันธะคู่ หรือพันธะสาม จากนั้นดาวน์โหลดแผนภาพโมเลกุลเป็น SVG หรือ Molfile",
+      },
+      tr: {
+        name: "Kimyasal Yapı Editörü",
+        description:
+          "Çevrimiçi 2B kimyasal yapı çizin. Atomları yerleştirin, tekli, ikili ve üçlü bağlarla birbirine bağlayın, molekül çiziminizi SVG veya Molfile biçiminde indirin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa cấu trúc hóa học",
+        description:
+          "Vẽ cấu trúc hóa học 2D trực tuyến. Đặt các nguyên tử, nối chúng bằng liên kết đơn, đôi hoặc ba, rồi tải hình phân tử ở định dạng SVG hoặc Molfile.",
+      },
+      "zh-CN": {
+        name: "化学结构式编辑器",
+        description:
+          "在线绘制二维化学结构式。放置原子，用单键、双键和三键连接，并将分子结构图下载为 SVG 或 Molfile 文件。",
+      },
+      "zh-TW": {
+        name: "化學結構式編輯器",
+        description:
+          "線上繪製二維化學結構式。放置原子，以單鍵、雙鍵或三鍵連接，再將分子結構圖下載為 SVG 或 Molfile。",
+      },
+    },
+    relatedGroups: ["chemistry"],
+    relatedTools: ["molecular-structure-viewer", "chemical-equation-editor"],
+  },
+  {
     slug: "chinese-lunar-calendar-converter",
     category: "time",
     icon: "calendar-days",
@@ -98497,6 +98631,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["math-notation", "chemistry"],
     relatedTools: ["latex-previewer", "svg-to-image-converter"],
+  },
+  "chemical-structure-editor": {
+    slug: "chemical-structure-editor",
+    category: "misc",
+    icon: "atom",
+    tags: [
+      "chemistry",
+      "2D molecule",
+      "draw chemical structure",
+      "molecular diagram",
+      "atoms",
+      "bonds",
+      "Molfile",
+      "SVG",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر البنى الكيميائية",
+        description:
+          "ارسم البنى الكيميائية ثنائية الأبعاد عبر الإنترنت. ضع الذرات وصِل بينها بروابط أحادية أو ثنائية أو ثلاثية، ثم نزّل الرسم الجزيئي بصيغة SVG أو Molfile.",
+      },
+      de: {
+        name: "Editor für chemische Strukturformeln",
+        description:
+          "Zeichne chemische Strukturformeln online. Platziere Atome, verbinde sie durch Einfach-, Doppel- und Dreifachbindungen und lade deine 2D-Zeichnung als SVG oder Molfile herunter.",
+      },
+      en: {
+        name: "Chemical Structure Editor",
+        description:
+          "Draw 2D chemical structures online. Place atoms, connect them with single, double, and triple bonds, and download your molecular drawing as SVG or Molfile.",
+      },
+      es: {
+        name: "Editor de estructuras químicas",
+        description:
+          "Dibuja estructuras químicas 2D en línea. Coloca átomos, conéctalos con enlaces simples, dobles o triples y descarga el dibujo molecular en formato SVG o Molfile.",
+      },
+      fr: {
+        name: "Éditeur de structures chimiques",
+        description:
+          "Dessinez des structures chimiques en 2D en ligne. Placez les atomes, reliez-les par des liaisons simples, doubles ou triples, puis téléchargez le schéma moléculaire au format SVG ou Molfile.",
+      },
+      he: {
+        name: "עורך מבנים כימיים",
+        description:
+          "שרטטו מבנים כימיים דו־ממדיים באינטרנט. הוסיפו אטומים, חברו אותם בקשרים יחידים, כפולים ומשולשים והורידו את השרטוט המולקולרי כתמונת SVG או כקובץ Molfile.",
+      },
+      hi: {
+        name: "रासायनिक संरचना संपादक",
+        description:
+          "ऑनलाइन 2D रासायनिक संरचनाएँ बनाएँ। परमाणु रखें, उन्हें एकल बंध, द्विबंध या त्रिबंध से जोड़ें और आणविक आरेख SVG या Molfile के रूप में डाउनलोड करें।",
+      },
+      id: {
+        name: "Editor Struktur Kimia",
+        description:
+          "Gambar struktur kimia 2D secara online. Letakkan atom, hubungkan dengan ikatan tunggal, rangkap dua, atau rangkap tiga, lalu unduh diagram molekul sebagai SVG atau Molfile.",
+      },
+      it: {
+        name: "Editor di strutture chimiche",
+        description:
+          "Disegna strutture chimiche 2D online. Inserisci gli atomi, uniscili con legami singoli, doppi o tripli e scarica la struttura molecolare in formato SVG o Molfile.",
+      },
+      ja: {
+        name: "化学構造式エディター",
+        description:
+          "二次元の化学構造式をオンラインで作成できます。原子を配置して単結合・二重結合・三重結合でつなぎ、分子構造図をSVGまたはMolfileでダウンロードできます。",
+      },
+      ko: {
+        name: "화학 구조식 편집기",
+        description:
+          "2D 화학 구조식을 온라인에서 그려 보세요. 원자를 배치하고 단일 결합, 이중 결합, 삼중 결합으로 연결한 뒤 분자 구조도를 SVG 또는 Molfile로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Editor Struktur Kimia",
+        description:
+          "Lukis struktur kimia 2D dalam talian. Letakkan atom, sambungkannya dengan ikatan tunggal, ganda dua atau ganda tiga, kemudian muat turun lukisan molekul sebagai SVG atau Molfile.",
+      },
+      nl: {
+        name: "Structuurformule-editor",
+        description:
+          "Teken online chemische structuurformules in 2D. Plaats atomen, verbind ze met enkele, dubbele of drievoudige bindingen en download de molecuultekening als SVG of Molfile.",
+      },
+      no: {
+        name: "Redigering av kjemiske strukturer",
+        description:
+          "Tegn kjemiske strukturer i 2D på nettet. Plasser atomer, koble dem sammen med enkelt-, dobbelt- og trippelbindinger, og last ned molekyltegningen som SVG eller i Molfile-format.",
+      },
+      pl: {
+        name: "Edytor struktur chemicznych",
+        description:
+          "Rysuj struktury chemiczne 2D online. Dodawaj atomy, łącz je wiązaniami pojedynczymi, podwójnymi i potrójnymi, a gotowy rysunek pobierz w formacie SVG lub Molfile.",
+      },
+      pt: {
+        name: "Editor de estruturas químicas",
+        description:
+          "Desenhe estruturas químicas 2D online. Posicione átomos, una-os por ligações simples, duplas ou triplas e baixe o desenho molecular em SVG ou Molfile.",
+      },
+      ru: {
+        name: "Редактор химических структур",
+        description:
+          "Рисуйте двумерные химические структуры онлайн. Размещайте атомы, соединяйте их одинарными, двойными и тройными связями и скачивайте схемы молекул в формате SVG или Molfile.",
+      },
+      sv: {
+        name: "Redigerare för kemiska strukturformler",
+        description:
+          "Rita kemiska strukturformler i 2D direkt i webbläsaren. Placera atomer, koppla samman dem med enkel-, dubbel- och trippelbindningar och ladda ner strukturen som SVG eller Molfile.",
+      },
+      th: {
+        name: "เครื่องมือวาดและแก้ไขโครงสร้างเคมี",
+        description:
+          "วาดโครงสร้างเคมี 2 มิติออนไลน์ วางอะตอมแล้วเชื่อมด้วยพันธะเดี่ยว พันธะคู่ หรือพันธะสาม จากนั้นดาวน์โหลดแผนภาพโมเลกุลเป็น SVG หรือ Molfile",
+      },
+      tr: {
+        name: "Kimyasal Yapı Editörü",
+        description:
+          "Çevrimiçi 2B kimyasal yapı çizin. Atomları yerleştirin, tekli, ikili ve üçlü bağlarla birbirine bağlayın, molekül çiziminizi SVG veya Molfile biçiminde indirin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa cấu trúc hóa học",
+        description:
+          "Vẽ cấu trúc hóa học 2D trực tuyến. Đặt các nguyên tử, nối chúng bằng liên kết đơn, đôi hoặc ba, rồi tải hình phân tử ở định dạng SVG hoặc Molfile.",
+      },
+      "zh-CN": {
+        name: "化学结构式编辑器",
+        description:
+          "在线绘制二维化学结构式。放置原子，用单键、双键和三键连接，并将分子结构图下载为 SVG 或 Molfile 文件。",
+      },
+      "zh-TW": {
+        name: "化學結構式編輯器",
+        description:
+          "線上繪製二維化學結構式。放置原子，以單鍵、雙鍵或三鍵連接，再將分子結構圖下載為 SVG 或 Molfile。",
+      },
+    },
+    relatedGroups: ["chemistry"],
+    relatedTools: ["molecular-structure-viewer", "chemical-equation-editor"],
   },
   "chinese-lunar-calendar-converter": {
     slug: "chinese-lunar-calendar-converter",

@@ -9018,6 +9018,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "chemical-structure-editor",
+    language: "ar",
+  },
+  {
+    slug: "chemical-structure-editor",
+    language: "de",
+  },
+  {
+    slug: "chemical-structure-editor",
+    language: "en",
+  },
+  {
+    slug: "chemical-structure-editor",
+    language: "es",
+  },
+  {
+    slug: "chemical-structure-editor",
+    language: "fr",
+  },
+  {
+    slug: "chemical-structure-editor",
+    language: "he",
+  },
+  {
+    slug: "chemical-structure-editor",
+    language: "hi",
+  },
+  {
+    slug: "chemical-structure-editor",
+    language: "id",
+  },
+  {
+    slug: "chemical-structure-editor",
+    language: "it",
+  },
+  {
+    slug: "chemical-structure-editor",
+    language: "ja",
+  },
+  {
+    slug: "chemical-structure-editor",
+    language: "ko",
+  },
+  {
+    slug: "chemical-structure-editor",
+    language: "ms",
+  },
+  {
+    slug: "chemical-structure-editor",
+    language: "nl",
+  },
+  {
+    slug: "chemical-structure-editor",
+    language: "no",
+  },
+  {
+    slug: "chemical-structure-editor",
+    language: "pl",
+  },
+  {
+    slug: "chemical-structure-editor",
+    language: "pt",
+  },
+  {
+    slug: "chemical-structure-editor",
+    language: "ru",
+  },
+  {
+    slug: "chemical-structure-editor",
+    language: "sv",
+  },
+  {
+    slug: "chemical-structure-editor",
+    language: "th",
+  },
+  {
+    slug: "chemical-structure-editor",
+    language: "tr",
+  },
+  {
+    slug: "chemical-structure-editor",
+    language: "vi",
+  },
+  {
+    slug: "chemical-structure-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "chemical-structure-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "chinese-lunar-calendar-converter",
     language: "ar",
   },

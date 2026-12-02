@@ -493,6 +493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-equation-editor",
   },
   {
+    category: "misc",
+    name: "Redigering av kjemiske strukturer",
+    slug: "chemical-structure-editor",
+  },
+  {
     category: "time",
     name: "Datoomregner for den kinesiske månekalenderen",
     slug: "chinese-lunar-calendar-converter",

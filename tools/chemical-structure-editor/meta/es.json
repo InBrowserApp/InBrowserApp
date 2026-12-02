@@ -1,0 +1,4 @@
+{
+  "name": "Editor de estructuras químicas",
+  "description": "Dibuja estructuras químicas 2D en línea. Coloca átomos, conéctalos con enlaces simples, dobles o triples y descarga el dibujo molecular en formato SVG o Molfile."
+}

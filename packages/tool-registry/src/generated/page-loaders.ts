@@ -131,6 +131,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/chemical-equation-balancer/page"),
   "chemical-equation-editor": () =>
     import("@tool/chemical-equation-editor/page"),
+  "chemical-structure-editor": () =>
+    import("@tool/chemical-structure-editor/page"),
   "chinese-lunar-calendar-converter": () =>
     import("@tool/chinese-lunar-calendar-converter/page"),
   "chinese-text-converter": () => import("@tool/chinese-text-converter/page"),
