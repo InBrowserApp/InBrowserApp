@@ -2608,6 +2608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shapefile-viewer",
   },
   {
+    category: "pdf",
+    name: "Signera PDF",
+    slug: "sign-pdf",
+  },
+  {
     category: "misc",
     name: "Kalkylator för värdesiffror",
     slug: "significant-figures-calculator",

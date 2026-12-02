@@ -2608,6 +2608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shapefile-viewer",
   },
   {
+    category: "pdf",
+    name: "PDF ondertekenen",
+    slug: "sign-pdf",
+  },
+  {
     category: "misc",
     name: "Calculator voor significante cijfers",
     slug: "significant-figures-calculator",

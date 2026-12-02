@@ -2608,6 +2608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shapefile-viewer",
   },
   {
+    category: "pdf",
+    name: "Ký PDF",
+    slug: "sign-pdf",
+  },
+  {
     category: "misc",
     name: "Máy tính chữ số có nghĩa",
     slug: "significant-figures-calculator",

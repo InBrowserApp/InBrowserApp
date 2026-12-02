@@ -66780,6 +66780,135 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "sign-pdf",
+    category: "pdf",
+    icon: "signature",
+    tags: [
+      "pdf",
+      "sign",
+      "signature",
+      "handwritten signature",
+      "fill and sign",
+    ],
+    locales: {
+      ar: {
+        name: "توقيع PDF",
+        description:
+          "وقّع ملف PDF في متصفحك. ارسم توقيعك أو اكتب اسمك أو اختر صورة لتوقيعك. حدّد موضعه وحجمه على أي صفحة، ثم نزّل ملف PDF الموقّع.",
+      },
+      de: {
+        name: "PDF unterschreiben",
+        description:
+          "Unterschreibe eine PDF direkt im Browser. Zeichne deine Unterschrift, tippe deinen Namen ein oder verwende ein Bild deiner Unterschrift. Passe Position und Größe auf einer beliebigen Seite an und lade die unterschriebene PDF herunter.",
+      },
+      en: {
+        name: "Sign PDF",
+        description:
+          "Sign a PDF in your browser. Draw your signature, type your name, or use a signature image. Position and resize it on any page, then download the signed PDF.",
+      },
+      es: {
+        name: "Firmar PDF",
+        description:
+          "Firma un PDF en tu navegador. Dibuja tu firma, escribe tu nombre o elige una imagen de tu firma. Colócala y ajusta su tamaño en cualquier página, y descarga el PDF firmado.",
+      },
+      fr: {
+        name: "Signer un PDF",
+        description:
+          "Signez un PDF dans votre navigateur. Dessinez votre signature, saisissez votre nom ou choisissez une image de votre signature. Placez-la sur la page de votre choix, ajustez sa taille, puis téléchargez le PDF signé.",
+      },
+      he: {
+        name: "חתימה על PDF",
+        description:
+          "חתמו על PDF בדפדפן. ציירו חתימה, הקלידו את שמכם או בחרו תמונה של החתימה. מקמו אותה בעמוד הרצוי, שנו את גודלה והורידו PDF חתום.",
+      },
+      hi: {
+        name: "PDF पर हस्ताक्षर करें",
+        description:
+          "अपने ब्राउज़र में PDF पर हस्ताक्षर करें। हस्ताक्षर बनाएँ, अपना नाम टाइप करें या हस्ताक्षर की इमेज चुनें। इसे किसी भी पेज पर रखें, आकार बदलें और हस्ताक्षरित PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Tanda Tangani PDF",
+        description:
+          "Tanda tangani PDF di browser. Gambar tanda tangan, ketik nama, atau pilih gambar tanda tangan. Atur posisi dan ukurannya di halaman mana pun, lalu unduh PDF yang sudah ditandatangani.",
+      },
+      it: {
+        name: "Firma PDF",
+        description:
+          "Firma un PDF nel browser. Disegna la tua firma, digita il tuo nome o scegli un’immagine della firma. Posizionala e ridimensionala su qualsiasi pagina, poi scarica il PDF firmato.",
+      },
+      ja: {
+        name: "PDFに署名",
+        description:
+          "ブラウザーでPDFに署名できます。手書き、名前の入力、画像から署名を作成。任意のページに配置して位置や大きさを調整し、署名済みのPDFをダウンロードできます。",
+      },
+      ko: {
+        name: "PDF에 서명",
+        description:
+          "브라우저에서 PDF에 서명하세요. 손으로 서명하거나 이름을 입력하거나 서명 이미지를 선택하세요. 원하는 페이지에 서명을 배치하고 크기를 조정한 뒤 서명한 PDF를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Tandatangani PDF",
+        description:
+          "Tandatangani PDF dalam pelayar anda. Lukis tandatangan, taip nama atau pilih imej tandatangan. Laraskan kedudukan dan saiznya pada mana-mana halaman, kemudian muat turun PDF yang telah ditandatangani.",
+      },
+      nl: {
+        name: "PDF ondertekenen",
+        description:
+          "Onderteken een PDF in je browser. Teken je handtekening, typ je naam of kies een afbeelding van je handtekening. Plaats de handtekening op een pagina, pas het formaat aan en download de ondertekende PDF.",
+      },
+      no: {
+        name: "Signer PDF",
+        description:
+          "Signer en PDF i nettleseren. Tegn signaturen din, skriv navnet ditt eller bruk et bilde av signaturen. Plasser den på ønsket side, juster størrelsen og last ned den signerte PDF-filen.",
+      },
+      pl: {
+        name: "Podpisz PDF",
+        description:
+          "Podpisz PDF w przeglądarce. Narysuj podpis, wpisz swoje imię i nazwisko lub wybierz obraz podpisu. Umieść go na wybranej stronie, dopasuj rozmiar i pobierz podpisany PDF.",
+      },
+      pt: {
+        name: "Assinar PDF",
+        description:
+          "Assine um PDF no navegador. Desenhe sua assinatura, digite seu nome ou escolha uma imagem da assinatura. Posicione e redimensione a assinatura em qualquer página e baixe o PDF assinado.",
+      },
+      ru: {
+        name: "Подписать PDF",
+        description:
+          "Подпишите PDF прямо в браузере. Нарисуйте подпись, введите своё имя или выберите изображение подписи. Разместите подпись на нужной странице, настройте её размер и скачайте подписанный PDF.",
+      },
+      sv: {
+        name: "Signera PDF",
+        description:
+          "Signera en PDF i webbläsaren. Rita din signatur, skriv ditt namn eller använd en bild av din signatur. Placera den på valfri sida, ändra storleken och ladda ner den signerade PDF-filen.",
+      },
+      th: {
+        name: "เซ็นไฟล์ PDF",
+        description:
+          "เซ็น PDF ในเบราว์เซอร์ด้วยการวาดลายเซ็น พิมพ์ชื่อ หรือเลือกภาพลายเซ็น จัดตำแหน่งและปรับขนาดบนหน้าใดก็ได้ แล้วดาวน์โหลด PDF ที่เซ็นแล้ว",
+      },
+      tr: {
+        name: "PDF İmzala",
+        description:
+          "PDF dosyanızı tarayıcınızda imzalayın. İmzanızı çizin, adınızı yazın veya bir imza görseli seçin. İmzayı istediğiniz sayfaya yerleştirin, boyutunu ayarlayın ve imzalı PDF’yi indirin.",
+      },
+      vi: {
+        name: "Ký PDF",
+        description:
+          "Ký tệp PDF ngay trong trình duyệt. Vẽ chữ ký, nhập tên hoặc dùng ảnh chữ ký. Đặt chữ ký ở bất kỳ trang nào, chỉnh kích thước rồi tải xuống bản PDF đã ký.",
+      },
+      "zh-CN": {
+        name: "签署 PDF",
+        description:
+          "在浏览器中签署 PDF。手写签名、输入姓名或使用签名图片，在任意页面放置签名并调整大小，完成后下载已签署的 PDF。",
+      },
+      "zh-TW": {
+        name: "簽署 PDF",
+        description:
+          "在瀏覽器中簽署 PDF。手寫簽名、輸入姓名或使用簽名圖片，將簽名放在任一頁並調整大小，完成後下載已簽署的 PDF。",
+      },
+    },
+  },
+  {
     slug: "significant-figures-calculator",
     category: "misc",
     icon: "hash",

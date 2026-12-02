@@ -660,6 +660,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/shapefile-geojson-converter/page"),
   "shapefile-reprojector": () => import("@tool/shapefile-reprojector/page"),
   "shapefile-viewer": () => import("@tool/shapefile-viewer/page"),
+  "sign-pdf": () => import("@tool/sign-pdf/page"),
   "significant-figures-calculator": () =>
     import("@tool/significant-figures-calculator/page"),
   "siphash-128-2-4-hash-text-or-file": () =>

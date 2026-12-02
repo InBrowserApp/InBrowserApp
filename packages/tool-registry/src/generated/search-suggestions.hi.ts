@@ -2608,6 +2608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shapefile-viewer",
   },
   {
+    category: "pdf",
+    name: "PDF पर हस्ताक्षर करें",
+    slug: "sign-pdf",
+  },
+  {
     category: "misc",
     name: "सार्थक अंक कैलकुलेटर",
     slug: "significant-figures-calculator",

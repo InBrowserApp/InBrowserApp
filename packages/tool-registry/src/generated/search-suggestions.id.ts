@@ -2608,6 +2608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shapefile-viewer",
   },
   {
+    category: "pdf",
+    name: "Tanda Tangani PDF",
+    slug: "sign-pdf",
+  },
+  {
     category: "misc",
     name: "Kalkulator Angka Penting",
     slug: "significant-figures-calculator",

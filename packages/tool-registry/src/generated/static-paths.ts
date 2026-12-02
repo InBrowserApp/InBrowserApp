@@ -47934,6 +47934,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sign-pdf",
+    language: "ar",
+  },
+  {
+    slug: "sign-pdf",
+    language: "de",
+  },
+  {
+    slug: "sign-pdf",
+    language: "en",
+  },
+  {
+    slug: "sign-pdf",
+    language: "es",
+  },
+  {
+    slug: "sign-pdf",
+    language: "fr",
+  },
+  {
+    slug: "sign-pdf",
+    language: "he",
+  },
+  {
+    slug: "sign-pdf",
+    language: "hi",
+  },
+  {
+    slug: "sign-pdf",
+    language: "id",
+  },
+  {
+    slug: "sign-pdf",
+    language: "it",
+  },
+  {
+    slug: "sign-pdf",
+    language: "ja",
+  },
+  {
+    slug: "sign-pdf",
+    language: "ko",
+  },
+  {
+    slug: "sign-pdf",
+    language: "ms",
+  },
+  {
+    slug: "sign-pdf",
+    language: "nl",
+  },
+  {
+    slug: "sign-pdf",
+    language: "no",
+  },
+  {
+    slug: "sign-pdf",
+    language: "pl",
+  },
+  {
+    slug: "sign-pdf",
+    language: "pt",
+  },
+  {
+    slug: "sign-pdf",
+    language: "ru",
+  },
+  {
+    slug: "sign-pdf",
+    language: "sv",
+  },
+  {
+    slug: "sign-pdf",
+    language: "th",
+  },
+  {
+    slug: "sign-pdf",
+    language: "tr",
+  },
+  {
+    slug: "sign-pdf",
+    language: "vi",
+  },
+  {
+    slug: "sign-pdf",
+    language: "zh-CN",
+  },
+  {
+    slug: "sign-pdf",
+    language: "zh-TW",
+  },
+  {
     slug: "significant-figures-calculator",
     language: "ar",
   },
