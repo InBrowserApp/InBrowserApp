@@ -2733,6 +2733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shapefile-viewer",
   },
   {
+    category: "music",
+    name: "עורך תווים",
+    slug: "sheet-music-editor",
+  },
+  {
     category: "pdf",
     name: "חתימה על PDF",
     slug: "sign-pdf",

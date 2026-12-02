@@ -196,7 +196,8 @@ export default function AbcNotationPreviewer({
                 onScore={
                   ready
                     ? async (format) => {
-                        const { exportAbc } = await import("./export-score")
+                        const { exportAbc } =
+                          await import("@workspace/score-export/abc")
                         return exportAbc(source, format, name, language)
                       }
                     : undefined

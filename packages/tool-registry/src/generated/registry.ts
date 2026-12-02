@@ -71465,6 +71465,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["geojson-viewer", "epsg-coordinate-transformer"],
   },
   {
+    slug: "sheet-music-editor",
+    category: "music",
+    icon: "file-music",
+    tags: [
+      "sheet music",
+      "music notation",
+      "staff",
+      "melody",
+      "treble clef",
+      "bass clef",
+      "ABC",
+      "score",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر النوتة الموسيقية",
+        description:
+          "اكتب لحنًا بمفتاح صول أو فا. أضف النغمات والسكتات وعدّل مددها، واستمع إلى اللحن، ثم نزّل النوتة أو احفظها بتنسيق ABC القابل للتحرير.",
+      },
+      de: {
+        name: "Noteneditor",
+        description:
+          "Schreibe eine Melodie im Violin- oder Bassschlüssel. Setze Noten und Pausen, ändere ihre Dauer, höre die Melodie an und lade die Noten oder den bearbeitbaren ABC-Text herunter.",
+      },
+      en: {
+        name: "Sheet Music Editor",
+        description:
+          "Write a melody in treble or bass clef. Add notes and rests, edit their durations, hear the score, and download sheet music or editable ABC notation.",
+      },
+      es: {
+        name: "Editor de partituras",
+        description:
+          "Escribe una melodía en clave de sol o de fa. Añade notas y silencios, ajusta su duración, escucha la partitura y descárgala o expórtala como notación ABC editable.",
+      },
+      fr: {
+        name: "Éditeur de partitions",
+        description:
+          "Écrivez une mélodie en clé de sol ou de fa. Ajoutez des notes et des silences, réglez leur durée, écoutez la partition et téléchargez-la ou exportez-la en notation ABC modifiable.",
+      },
+      he: {
+        name: "עורך תווים",
+        description:
+          "כתבו מנגינה במפתח סול או פה. הוסיפו תווים והפסקות, שנו את משכם, האזינו למנגינה והורידו את התווים או תיווי ABC לעריכה.",
+      },
+      hi: {
+        name: "शीट म्यूज़िक एडिटर",
+        description:
+          "ट्रेबल या बास क्लेफ़ में धुन लिखें। नोट और विराम जोड़ें, उनकी अवधि बदलें, धुन सुनें और शीट म्यूज़िक या संपादन योग्य ABC नोटेशन डाउनलोड करें।",
+      },
+      id: {
+        name: "Editor Partitur",
+        description:
+          "Tulis melodi dengan kunci G atau F. Tambahkan not dan tanda istirahat, ubah durasinya, dengarkan hasilnya, lalu unduh partitur atau notasi ABC yang bisa disunting.",
+      },
+      it: {
+        name: "Editor di spartiti",
+        description:
+          "Scrivi una melodia in chiave di violino o di basso. Aggiungi note e pause, modificane la durata, ascolta lo spartito e scaricalo oppure esportalo come notazione ABC modificabile.",
+      },
+      ja: {
+        name: "楽譜エディター",
+        description:
+          "ト音記号やヘ音記号の五線譜にメロディーを書けます。音符や休符を入力して長さを調整し、再生したり、楽譜や編集可能なABC記譜をダウンロードしたりできます。",
+      },
+      ko: {
+        name: "오선 악보 편집기",
+        description:
+          "높은음자리표나 낮은음자리표로 멜로디를 쓰세요. 음표와 쉼표를 추가하고 길이를 조정해 재생한 뒤, 악보나 편집 가능한 ABC 기보 파일을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Skor Muzik",
+        description:
+          "Tulis melodi dalam klef trebel atau bes. Tambah not dan tanda rehat, ubah tempohnya, dengar hasilnya dan muat turun skor atau notasi ABC untuk disunting.",
+      },
+      nl: {
+        name: "Editor voor bladmuziek",
+        description:
+          "Schrijf een melodie in de viool- of bassleutel. Voeg noten en rusten toe, pas hun lengte aan, beluister de melodie en download de bladmuziek of bewerkbare ABC-notatie.",
+      },
+      no: {
+        name: "Noteredigerer",
+        description:
+          "Skriv en melodi i diskant- eller bassnøkkel. Legg til noter og pauser, juster lengden, lytt til melodien og last ned notearket eller redigerbar ABC-notasjon.",
+      },
+      pl: {
+        name: "Edytor nut",
+        description:
+          "Zapisz melodię w kluczu wiolinowym lub basowym. Dodawaj nuty i pauzy, zmieniaj ich długość, odsłuchaj zapis i pobierz nuty lub edytowalny plik w notacji ABC.",
+      },
+      pt: {
+        name: "Editor de partituras",
+        description:
+          "Escreva uma melodia em clave de sol ou de fá. Adicione notas e pausas, ajuste a duração, ouça a partitura e baixe-a ou exporte-a como notação ABC editável.",
+      },
+      ru: {
+        name: "Нотный редактор",
+        description:
+          "Запишите мелодию в скрипичном или басовом ключе. Добавляйте ноты и паузы, меняйте их длительность, слушайте мелодию и скачивайте ноты или редактируемый файл в нотации ABC.",
+      },
+      sv: {
+        name: "Notredigerare",
+        description:
+          "Skriv en melodi i diskant- eller basklav. Lägg till noter och pauser, ändra deras längd, lyssna på melodin och ladda ner notbladet eller den redigerbara ABC-notationen.",
+      },
+      th: {
+        name: "โปรแกรมเขียนโน้ตเพลง",
+        description:
+          "เขียนทำนองบนบรรทัดห้าเส้นด้วยกุญแจซอลหรือกุญแจฟา เพิ่มโน้ตและตัวหยุด กำหนดค่าความยาว ฟังทำนอง แล้วดาวน์โหลดโน้ตเพลงหรือไฟล์ ABC ไว้แก้ไขต่อ",
+      },
+      tr: {
+        name: "Nota Düzenleyici",
+        description:
+          "Sol veya fa anahtarında melodi yazın. Notalar ve sus işaretleri ekleyin, sürelerini değiştirin, melodiyi dinleyin ve partisyonu ya da düzenlenebilir ABC metnini indirin.",
+      },
+      vi: {
+        name: "Trình soạn bản nhạc",
+        description:
+          "Viết giai điệu trên khuông nhạc với khóa Sol hoặc Fa. Thêm nốt và dấu lặng, chỉnh trường độ, nghe thử rồi tải bản nhạc hoặc ký âm ABC để sửa tiếp.",
+      },
+      "zh-CN": {
+        name: "五线谱编辑器",
+        description:
+          "用高音或低音谱号编写旋律。添加音符和休止符、修改时值、试听乐谱，并下载乐谱或可编辑的 ABC 记谱文件。",
+      },
+      "zh-TW": {
+        name: "五線譜編輯器",
+        description:
+          "用高音或低音譜號編寫旋律。加入音符與休止符、調整音值、試聽樂譜，並下載樂譜或可編輯的 ABC 記譜檔。",
+      },
+    },
+    relatedGroups: ["music-notation", "abc-notation"],
+    relatedTools: [
+      "abc-notation-previewer",
+      "abc-notation-to-midi-converter",
+      "guitar-tab-editor",
+    ],
+  },
+  {
     slug: "sign-pdf",
     category: "pdf",
     icon: "signature",
@@ -158762,6 +158900,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["geospatial-file-viewing"],
     relatedTools: ["geojson-viewer", "epsg-coordinate-transformer"],
+  },
+  "sheet-music-editor": {
+    slug: "sheet-music-editor",
+    category: "music",
+    icon: "file-music",
+    tags: [
+      "sheet music",
+      "music notation",
+      "staff",
+      "melody",
+      "treble clef",
+      "bass clef",
+      "ABC",
+      "score",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر النوتة الموسيقية",
+        description:
+          "اكتب لحنًا بمفتاح صول أو فا. أضف النغمات والسكتات وعدّل مددها، واستمع إلى اللحن، ثم نزّل النوتة أو احفظها بتنسيق ABC القابل للتحرير.",
+      },
+      de: {
+        name: "Noteneditor",
+        description:
+          "Schreibe eine Melodie im Violin- oder Bassschlüssel. Setze Noten und Pausen, ändere ihre Dauer, höre die Melodie an und lade die Noten oder den bearbeitbaren ABC-Text herunter.",
+      },
+      en: {
+        name: "Sheet Music Editor",
+        description:
+          "Write a melody in treble or bass clef. Add notes and rests, edit their durations, hear the score, and download sheet music or editable ABC notation.",
+      },
+      es: {
+        name: "Editor de partituras",
+        description:
+          "Escribe una melodía en clave de sol o de fa. Añade notas y silencios, ajusta su duración, escucha la partitura y descárgala o expórtala como notación ABC editable.",
+      },
+      fr: {
+        name: "Éditeur de partitions",
+        description:
+          "Écrivez une mélodie en clé de sol ou de fa. Ajoutez des notes et des silences, réglez leur durée, écoutez la partition et téléchargez-la ou exportez-la en notation ABC modifiable.",
+      },
+      he: {
+        name: "עורך תווים",
+        description:
+          "כתבו מנגינה במפתח סול או פה. הוסיפו תווים והפסקות, שנו את משכם, האזינו למנגינה והורידו את התווים או תיווי ABC לעריכה.",
+      },
+      hi: {
+        name: "शीट म्यूज़िक एडिटर",
+        description:
+          "ट्रेबल या बास क्लेफ़ में धुन लिखें। नोट और विराम जोड़ें, उनकी अवधि बदलें, धुन सुनें और शीट म्यूज़िक या संपादन योग्य ABC नोटेशन डाउनलोड करें।",
+      },
+      id: {
+        name: "Editor Partitur",
+        description:
+          "Tulis melodi dengan kunci G atau F. Tambahkan not dan tanda istirahat, ubah durasinya, dengarkan hasilnya, lalu unduh partitur atau notasi ABC yang bisa disunting.",
+      },
+      it: {
+        name: "Editor di spartiti",
+        description:
+          "Scrivi una melodia in chiave di violino o di basso. Aggiungi note e pause, modificane la durata, ascolta lo spartito e scaricalo oppure esportalo come notazione ABC modificabile.",
+      },
+      ja: {
+        name: "楽譜エディター",
+        description:
+          "ト音記号やヘ音記号の五線譜にメロディーを書けます。音符や休符を入力して長さを調整し、再生したり、楽譜や編集可能なABC記譜をダウンロードしたりできます。",
+      },
+      ko: {
+        name: "오선 악보 편집기",
+        description:
+          "높은음자리표나 낮은음자리표로 멜로디를 쓰세요. 음표와 쉼표를 추가하고 길이를 조정해 재생한 뒤, 악보나 편집 가능한 ABC 기보 파일을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Skor Muzik",
+        description:
+          "Tulis melodi dalam klef trebel atau bes. Tambah not dan tanda rehat, ubah tempohnya, dengar hasilnya dan muat turun skor atau notasi ABC untuk disunting.",
+      },
+      nl: {
+        name: "Editor voor bladmuziek",
+        description:
+          "Schrijf een melodie in de viool- of bassleutel. Voeg noten en rusten toe, pas hun lengte aan, beluister de melodie en download de bladmuziek of bewerkbare ABC-notatie.",
+      },
+      no: {
+        name: "Noteredigerer",
+        description:
+          "Skriv en melodi i diskant- eller bassnøkkel. Legg til noter og pauser, juster lengden, lytt til melodien og last ned notearket eller redigerbar ABC-notasjon.",
+      },
+      pl: {
+        name: "Edytor nut",
+        description:
+          "Zapisz melodię w kluczu wiolinowym lub basowym. Dodawaj nuty i pauzy, zmieniaj ich długość, odsłuchaj zapis i pobierz nuty lub edytowalny plik w notacji ABC.",
+      },
+      pt: {
+        name: "Editor de partituras",
+        description:
+          "Escreva uma melodia em clave de sol ou de fá. Adicione notas e pausas, ajuste a duração, ouça a partitura e baixe-a ou exporte-a como notação ABC editável.",
+      },
+      ru: {
+        name: "Нотный редактор",
+        description:
+          "Запишите мелодию в скрипичном или басовом ключе. Добавляйте ноты и паузы, меняйте их длительность, слушайте мелодию и скачивайте ноты или редактируемый файл в нотации ABC.",
+      },
+      sv: {
+        name: "Notredigerare",
+        description:
+          "Skriv en melodi i diskant- eller basklav. Lägg till noter och pauser, ändra deras längd, lyssna på melodin och ladda ner notbladet eller den redigerbara ABC-notationen.",
+      },
+      th: {
+        name: "โปรแกรมเขียนโน้ตเพลง",
+        description:
+          "เขียนทำนองบนบรรทัดห้าเส้นด้วยกุญแจซอลหรือกุญแจฟา เพิ่มโน้ตและตัวหยุด กำหนดค่าความยาว ฟังทำนอง แล้วดาวน์โหลดโน้ตเพลงหรือไฟล์ ABC ไว้แก้ไขต่อ",
+      },
+      tr: {
+        name: "Nota Düzenleyici",
+        description:
+          "Sol veya fa anahtarında melodi yazın. Notalar ve sus işaretleri ekleyin, sürelerini değiştirin, melodiyi dinleyin ve partisyonu ya da düzenlenebilir ABC metnini indirin.",
+      },
+      vi: {
+        name: "Trình soạn bản nhạc",
+        description:
+          "Viết giai điệu trên khuông nhạc với khóa Sol hoặc Fa. Thêm nốt và dấu lặng, chỉnh trường độ, nghe thử rồi tải bản nhạc hoặc ký âm ABC để sửa tiếp.",
+      },
+      "zh-CN": {
+        name: "五线谱编辑器",
+        description:
+          "用高音或低音谱号编写旋律。添加音符和休止符、修改时值、试听乐谱，并下载乐谱或可编辑的 ABC 记谱文件。",
+      },
+      "zh-TW": {
+        name: "五線譜編輯器",
+        description:
+          "用高音或低音譜號編寫旋律。加入音符與休止符、調整音值、試聽樂譜，並下載樂譜或可編輯的 ABC 記譜檔。",
+      },
+    },
+    relatedGroups: ["music-notation", "abc-notation"],
+    relatedTools: [
+      "abc-notation-previewer",
+      "abc-notation-to-midi-converter",
+      "guitar-tab-editor",
+    ],
   },
   "sign-pdf": {
     slug: "sign-pdf",
