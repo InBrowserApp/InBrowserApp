@@ -4,8 +4,8 @@ export const MAX_ENTRANTS = 32
 export type Format = "elimination" | "roundRobin"
 export type Entrant = { name: string; seed: number }
 export type Slot = Entrant | { winnerOf: number }
-export type Fixture = { number: number; first: Slot; second: Slot }
-export type Pairing = Fixture | { number: null; first: Slot; second: null }
+type Fixture = { number: number; first: Slot; second: Slot }
+type Pairing = Fixture | { number: null; first: Slot; second: null }
 
 export type Timing = {
   start: number | null
@@ -15,12 +15,12 @@ export type Timing = {
 }
 
 type DrawRound = { pairings: Pairing[]; resting: Entrant | null }
-export type ScheduledMatch = Fixture & {
+type ScheduledMatch = Fixture & {
   area: number
   startMinute: number
   endMinute: number
 }
-export type Round = DrawRound & { number: number; matches: ScheduledMatch[] }
+type Round = DrawRound & { number: number; matches: ScheduledMatch[] }
 export type Plan = { format: Format; rounds: Round[]; start: number | null }
 
 export function readEntrants(text: string) {

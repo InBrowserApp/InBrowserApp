@@ -2,7 +2,7 @@ import type { CSSProperties } from "react"
 import { Label } from "@workspace/ui/components/ui/label"
 import { cn } from "@workspace/ui/lib/utils"
 import type { Plan, Slot } from "./core/plan"
-import { dateAt, slotLabel, timeFromStart } from "./export"
+import { changesClockOffset, dateAt, slotLabel, timeFromStart } from "./export"
 import type { Messages } from "./messages"
 
 function roundLabel(plan: Plan, round: number, m: Messages) {
@@ -29,7 +29,7 @@ function BracketSlot({
           #{slot.seed}
         </span>
       )}
-      <bdi title={label} className="truncate font-medium">
+      <bdi title={label} className="font-medium wrap-anywhere md:truncate">
         {label}
       </bdi>
     </div>
@@ -90,19 +90,19 @@ export function Bracket({
                   {column > 0 && (
                     <span
                       aria-hidden="true"
-                      className="absolute end-full top-1/2 hidden h-px w-3.5 bg-muted-foreground/50 md:block"
+                      className="absolute end-full top-1/2 hidden h-px w-3.5 bg-muted-foreground/75 md:block"
                     />
                   )}
                   {column + 1 < plan.rounds.length && (
                     <>
                       <span
                         aria-hidden="true"
-                        className="absolute start-full top-1/2 hidden h-px w-3 bg-muted-foreground/50 md:block"
+                        className="absolute start-full top-1/2 hidden h-px w-3 bg-muted-foreground/75 md:block"
                       />
                       <span
                         aria-hidden="true"
                         className={cn(
-                          "absolute start-[calc(100%+0.75rem)] hidden w-px bg-muted-foreground/50 md:block",
+                          "absolute start-[calc(100%+0.75rem)] hidden w-px bg-muted-foreground/75 md:block",
                           index % 2 === 0
                             ? "top-1/2 -bottom-px"
                             : "top-0 bottom-1/2"
@@ -136,11 +136,13 @@ export function Schedule({
   id: string
 }) {
   const round = plan.rounds[roundIndex]!
+  const [beforeResting, afterResting] = m.rests.split("{entrant}")
   const formatter = new Intl.DateTimeFormat(lang, {
     month: "short",
     day: "numeric",
     hour: "numeric",
     minute: "2-digit",
+    timeZoneName: changesClockOffset(plan) ? "shortOffset" : undefined,
   })
   const time = (minutes: number) =>
     plan.start === null
@@ -204,10 +206,10 @@ export function Schedule({
         ))}
       </ol>
       {round.resting && (
-        <p className="text-sm text-muted-foreground">
-          {m.rests.split("{entrant}")[0]}
+        <p className="min-w-0 text-sm wrap-anywhere text-muted-foreground">
+          {beforeResting}
           <bdi>{round.resting.name}</bdi>
-          {m.rests.split("{entrant}")[1]}
+          {afterResting}
         </p>
       )}
     </section>

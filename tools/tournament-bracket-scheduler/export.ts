@@ -21,6 +21,33 @@ function localTime(date: Date) {
   return `${day} ${pad(date.getHours())}:${pad(date.getMinutes())}`
 }
 
+export function parseStart(value: string) {
+  const date = new Date(value)
+  return localTime(date).replace(" ", "T") === value ? date.valueOf() : null
+}
+
+export function changesClockOffset(plan: Plan) {
+  const { start } = plan
+  if (start === null) return false
+  const initialOffset = new Date(start).getTimezoneOffset()
+  return plan.rounds.some((round) =>
+    round.matches.some(({ startMinute, endMinute }) =>
+      [startMinute, endMinute].some(
+        (minute) => dateAt(start, minute).getTimezoneOffset() !== initialOffset
+      )
+    )
+  )
+}
+
+function csvTime(date: Date, includeOffset: boolean) {
+  const clock = localTime(date)
+  if (!includeOffset) return clock
+  const offset = -date.getTimezoneOffset()
+  const minutes = Math.abs(offset)
+  const sign = offset < 0 ? "-" : "+"
+  return `${clock} ${sign}${pad(Math.floor(minutes / 60))}:${pad(minutes % 60)}`
+}
+
 export function slotLabel(slot: Slot, m: Messages) {
   return "name" in slot
     ? slot.name
@@ -29,6 +56,7 @@ export function slotLabel(slot: Slot, m: Messages) {
 
 export function scheduleCsv(plan: Plan, m: Messages) {
   const { start } = plan
+  const includeOffset = changesClockOffset(plan)
   const headings = [
     m.roundColumn,
     m.matchColumn,
@@ -49,8 +77,8 @@ export function scheduleCsv(plan: Plan, m: Messages) {
       ...(start === null
         ? [match.startMinute, match.endMinute - match.startMinute]
         : [
-            localTime(dateAt(start, match.startMinute)),
-            localTime(dateAt(start, match.endMinute)),
+            csvTime(dateAt(start, match.startMinute), includeOffset),
+            csvTime(dateAt(start, match.endMinute), includeOffset),
           ]),
     ])
   )

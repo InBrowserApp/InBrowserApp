@@ -1,7 +1,6 @@
 import { useId, useRef, useState } from "react"
 import type { FormEvent } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
-import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import {
@@ -12,25 +11,15 @@ import {
 } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { MAX_ENTRANTS, MIN_ENTRANTS, makePlan, readEntrants } from "./core/plan"
-import type { Format, Plan, Timing } from "./core/plan"
-import { scheduleCsv } from "./export"
+import type { Format, Plan } from "./core/plan"
+import { parseStart, scheduleCsv } from "./export"
 import type { Messages } from "./messages"
 import { Bracket, Schedule } from "./results"
+import { DEFAULT_TIMING, TimingFields } from "./timing-fields"
 
-const DEFAULT_TIMING: Timing = {
-  start: null,
-  matchLength: 30,
-  changeover: 5,
-  areas: 2,
-}
 const FORMATS = [
   { value: "elimination", label: "singleElimination" },
   { value: "roundRobin", label: "roundRobin" },
-] as const
-const TIMING_FIELDS = [
-  { name: "matchLength", min: 1, max: 1440 },
-  { name: "changeover", min: 0, max: 1440 },
-  { name: "areas", label: "venues", min: 1, max: MAX_ENTRANTS / 2 },
 ] as const
 
 export default function TournamentBracketScheduler({
@@ -42,6 +31,7 @@ export default function TournamentBracketScheduler({
 }) {
   const id = useId()
   const entrantsInput = useRef<HTMLTextAreaElement>(null)
+  const startInput = useRef<HTMLInputElement>(null)
   const resultsHeading = useRef<HTMLHeadingElement>(null)
   const example = Array.from({ length: 6 }, (_, index) =>
     m.entrant.replace("{number}", String(index + 1))
@@ -51,7 +41,10 @@ export default function TournamentBracketScheduler({
   )
   const [view, setView] = useState<"bracket" | "schedule">("bracket")
   const [roundIndex, setRoundIndex] = useState(0)
-  const [entrantError, setEntrantError] = useState(false)
+  const [error, setError] = useState<"entrants" | "start" | null>(null)
+  const [pending, setPending] = useState(false)
+  const entrantError = error === "entrants"
+  const startError = error === "start"
   const matchCount = plan.rounds.reduce(
     (total, round) => total + round.matches.length,
     0
@@ -62,35 +55,67 @@ export default function TournamentBracketScheduler({
     setPlan(next)
     setView(next.format === "elimination" ? "bracket" : "schedule")
     setRoundIndex(0)
-    setEntrantError(false)
+    setError(null)
+    setPending(false)
+  }
+
+  function download(next: Plan) {
+    downloadBlob(
+      new Blob(["\uFEFF", scheduleCsv(next, m)], {
+        type: "text/csv;charset=utf-8",
+      }),
+      "tournament-schedule.csv"
+    )
+  }
+
+  function markPending(event: FormEvent<HTMLFormElement>) {
+    setPending(true)
+    const invalidInput =
+      error === "start" ? startInput.current : entrantsInput.current
+    if (error && event.target === invalidInput) setError(null)
   }
 
   function generate(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
+    const downloading =
+      (event.nativeEvent as SubmitEvent).submitter?.getAttribute("name") ===
+      "download"
+    if (downloading && !pending) {
+      download(plan)
+      return
+    }
     const data = new FormData(event.currentTarget)
     const names = readEntrants(String(data.get("entrants")))
     if (names.length < MIN_ENTRANTS || names.length > MAX_ENTRANTS) {
-      setEntrantError(true)
+      setError("entrants")
       entrantsInput.current?.focus()
       return
     }
-    const start = data.get("start")
+    const startValue = String(data.get("start"))
+    const start = startValue ? parseStart(startValue) : null
+    if (startValue && start === null) {
+      setError("start")
+      startInput.current?.focus()
+      return
+    }
     const format = data.get("format") as Format
-    showPlan(
-      makePlan(names, format, {
-        start: start ? Date.parse(String(start)) : null,
-        matchLength: Number(data.get("matchLength")),
-        changeover: Number(data.get("changeover")),
-        areas: Number(data.get("areas")),
-      })
-    )
+    const next = makePlan(names, format, {
+      start,
+      matchLength: Number(data.get("matchLength")),
+      changeover: Number(data.get("changeover")),
+      areas: Number(data.get("areas")),
+    })
+    showPlan(next)
+    if (downloading) download(next)
     resultsHeading.current?.focus()
   }
 
   return (
     <div className="grid min-w-0 gap-5">
       <form
+        id={`${id}-form`}
         className="grid min-w-0 gap-5 rounded-2xl border bg-card p-3 shadow-sm sm:p-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-x-6"
+        onChange={markPending}
         onSubmit={generate}
       >
         <div className="grid min-w-0 content-start gap-4">
@@ -125,7 +150,6 @@ export default function TournamentBracketScheduler({
               defaultValue={example.join("\n")}
               aria-describedby={`${id}-entrants-hint${entrantError ? ` ${id}-entrants-error` : ""}`}
               aria-invalid={entrantError}
-              onChange={() => setEntrantError(false)}
             />
             <p
               id={`${id}-entrants-hint`}
@@ -144,44 +168,12 @@ export default function TournamentBracketScheduler({
             )}
           </div>
         </div>
-        <fieldset className="grid min-w-0 content-start gap-3">
-          <legend className="mb-2 text-sm font-semibold">{m.timing}</legend>
-          <div className="grid min-w-0 gap-2">
-            <Label htmlFor={`${id}-start`}>{m.startDate}</Label>
-            <Input
-              id={`${id}-start`}
-              type="datetime-local"
-              name="start"
-              aria-describedby={`${id}-start-hint`}
-              className="h-9 min-w-0 dark:scheme-dark"
-            />
-            <p
-              id={`${id}-start-hint`}
-              className="text-sm text-muted-foreground"
-            >
-              {m.startHint}
-            </p>
-          </div>
-          <div className="grid grid-cols-2 gap-3 min-[390px]:grid-cols-3">
-            {TIMING_FIELDS.map((field) => (
-              <div key={field.name} className="grid min-w-0 content-end gap-2">
-                <Label htmlFor={`${id}-${field.name}`}>
-                  {m["label" in field ? field.label : field.name]}
-                </Label>
-                <Input
-                  id={`${id}-${field.name}`}
-                  type="number"
-                  name={field.name}
-                  min={field.min}
-                  max={field.max}
-                  defaultValue={DEFAULT_TIMING[field.name]}
-                  required
-                  className="h-9 min-w-0"
-                />
-              </div>
-            ))}
-          </div>
-        </fieldset>
+        <TimingFields
+          id={id}
+          startInput={startInput}
+          startError={startError}
+          messages={m}
+        />
         <div className="flex min-w-0 flex-wrap gap-2 lg:col-span-2">
           <Button type="submit" className="h-9">
             <CalendarDays aria-hidden="true" />
@@ -221,22 +213,21 @@ export default function TournamentBracketScheduler({
             </p>
           </div>
           <Button
-            type="button"
+            type="submit"
+            form={`${id}-form`}
+            name="download"
             variant="outline"
             className="h-auto min-h-9 max-w-full py-2 whitespace-normal"
-            onClick={() =>
-              downloadBlob(
-                new Blob(["\uFEFF", scheduleCsv(plan, m)], {
-                  type: "text/csv;charset=utf-8",
-                }),
-                "tournament-schedule.csv"
-              )
-            }
           >
             <Download aria-hidden="true" />
             {m.exportCsv}
           </Button>
         </div>
+        {pending && (
+          <p role="status" className="text-sm text-muted-foreground">
+            {m.pending}
+          </p>
+        )}
         {isBracket && (
           <div
             role="group"

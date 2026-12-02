@@ -80,3 +80,30 @@ test("recovers from a short list and generates a dated round robin", () => {
   expect(names.value).toBe("Team 1\nTeam 2\nTeam 3\nTeam 4\nTeam 5\nTeam 6")
   expect(screen.getByRole("region", { name: m.bracket })).toBeTruthy()
 })
+
+test("applies valid draft edits directly from the download action", async () => {
+  render(<TournamentBracketScheduler messages={m} lang="en" />)
+  const names = screen.getByLabelText<HTMLTextAreaElement>(m.entrants)
+  fireEvent.change(names, { target: { value: "East" } })
+  expect(screen.getByRole("status").textContent).toBe(m.pending)
+  fireEvent.click(button(m.exportCsv))
+  expect(screen.getByRole("alert").textContent).toBe(m.entrantLimit)
+  expect(downloadBlob).not.toHaveBeenCalled()
+
+  fireEvent.change(names, { target: { value: "East\nWest" } })
+  fireEvent.click(button(m.exportCsv))
+  expect(screen.queryByRole("status")).toBeNull()
+  expect(screen.getByRole("region", { name: m.bracket }).textContent).toContain(
+    "East"
+  )
+  const [blob] = vi.mocked(downloadBlob).mock.calls[0]!
+  expect(readCsvRows(await blob.text())[1]).toEqual([
+    "1",
+    "1",
+    "East",
+    "West",
+    "1",
+    "0",
+    "30",
+  ])
+})
