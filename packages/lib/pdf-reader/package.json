@@ -10,6 +10,7 @@
     "./editing": "./src/editing.ts",
     "./appearance": "./src/appearance.ts",
     "./conversion": "./src/conversion.ts",
+    "./viewer-styles": "./src/viewer-styles.ts",
     "./text-layout": "./src/text-layout.ts",
     "./original-images": "./src/original-images.ts"
   },

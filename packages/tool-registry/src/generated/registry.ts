@@ -64947,6 +64947,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       "pdf",
       "redact",
       "black out",
+      "redact text",
+      "find keywords",
       "privacy",
       "sensitive information",
       "offline",
@@ -64955,117 +64957,117 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       ar: {
         name: "حجب محتوى PDF",
         description:
-          "احجب المعلومات الحساسة في ملفات PDF عبر الإنترنت. ارسم مستطيلات سوداء فوق الأسماء أو العناوين أو مبالغ العقود أو التوقيعات، ونزّل نسخة أُزيل منها المحتوى المحدد نهائيًا. تتم المعالجة بالكامل في متصفحك.",
+          "احجب نصوص PDF في متصفحك. ابحث عن الكلمات المفتاحية والعبارات في جميع الصفحات أو ارسم مستطيلات فوق التفاصيل الأخرى، ثم نزّل ملف PDF أُزيل منه المحتوى المحدّد نهائيًا.",
       },
       de: {
         name: "PDF schwärzen",
         description:
-          "Schwärze PDF-Dateien online. Ziehe schwarze Rechtecke über Namen, Adressen, Vertragsbeträge oder Unterschriften und lade eine PDF-Datei herunter, aus der die markierten Inhalte dauerhaft entfernt wurden. Die Verarbeitung erfolgt in deinem Browser.",
+          "Schwärze PDF-Text direkt im Browser. Finde Wörter und Wortgruppen auf allen Seiten oder zeichne Rechtecke über andere Angaben. Lade eine PDF herunter, aus der die markierten Inhalte dauerhaft entfernt wurden.",
       },
       en: {
         name: "PDF Redactor",
         description:
-          "Redact PDFs online. Draw black boxes over names, addresses, contract amounts, or signatures and download a PDF with the selected content permanently removed. All processing stays in your browser.",
+          "Redact PDF text in your browser. Find keywords and phrases across all pages or draw boxes over other details, then download a PDF with the marked content permanently removed.",
       },
       es: {
         name: "Censurar PDF",
         description:
-          "Censura un PDF en línea. Traza recuadros negros sobre nombres, direcciones, importes de contratos o firmas y descarga una copia con esos datos eliminados de forma permanente. Todo se procesa en tu navegador.",
+          "Censura texto en PDF desde tu navegador. Busca palabras o frases en todas las páginas o dibuja recuadros sobre otros datos. Descarga una copia con el contenido marcado eliminado de forma permanente.",
       },
       fr: {
         name: "Noircir un PDF",
         description:
-          "Noircissez un PDF en ligne. Tracez des rectangles sur les noms, adresses, montants des contrats ou signatures à supprimer définitivement, puis téléchargez une copie. Le fichier est traité dans votre navigateur.",
+          "Noircissez un PDF dans votre navigateur. Recherchez des mots ou des expressions sur toutes les pages, ou tracez des rectangles. Téléchargez une copie où le contenu marqué est supprimé définitivement.",
       },
       he: {
         name: "השחרת PDF",
         description:
-          "השחירו מידע רגיש בקובצי PDF באופן מקוון. סמנו שמות, כתובות, סכומים בחוזים או חתימות במלבנים שחורים והורידו עותק שממנו הוסר המידע שסימנתם לצמיתות. כל העיבוד נעשה בדפדפן שלכם.",
+          "השחירו טקסט ב־PDF בדפדפן. חפשו מילות מפתח וביטויים בכל העמודים או סמנו פרטים אחרים במלבנים, והורידו PDF שממנו הוסר התוכן המסומן לצמיתות.",
       },
       hi: {
         name: "PDF से संवेदनशील जानकारी हटाएँ",
         description:
-          "PDF से संवेदनशील जानकारी ऑनलाइन हटाएँ। नाम, पते, अनुबंध की रकम या हस्ताक्षर पर काले बॉक्स बनाएँ। चुनी हुई जानकारी हमेशा के लिए हटाकर PDF डाउनलोड करें। पूरी प्रोसेसिंग आपके ब्राउज़र में होती है।",
+          "अपने ब्राउज़र में PDF से संवेदनशील जानकारी हटाएँ। सभी पेजों पर कीवर्ड और वाक्यांश खोजें या दूसरी जानकारी पर बॉक्स बनाएँ। चिह्नित जानकारी हमेशा के लिए हटाकर PDF डाउनलोड करें।",
       },
       id: {
         name: "Hitamkan PDF",
         description:
-          "Hitamkan bagian sensitif PDF secara online. Tandai nama, alamat, nilai kontrak, atau tanda tangan dengan kotak hitam, lalu unduh PDF dengan konten yang ditandai terhapus secara permanen. Semua proses berlangsung di browser Anda.",
+          "Hitamkan teks PDF di browser. Cari kata kunci dan frasa di seluruh halaman atau buat kotak di atas bagian lain, lalu unduh PDF dengan konten yang ditandai terhapus secara permanen.",
       },
       it: {
         name: "Oscurare PDF",
         description:
-          "Oscura un PDF online. Traccia rettangoli neri su nomi, indirizzi, importi contrattuali o firme e scarica un PDF da cui i contenuti selezionati sono stati rimossi definitivamente. Tutto avviene nel browser.",
+          "Oscura il testo di un PDF nel browser. Cerca parole o frasi in tutte le pagine oppure traccia rettangoli sugli altri elementi. Scarica una copia da cui i contenuti contrassegnati sono rimossi definitivamente.",
       },
       ja: {
         name: "PDFの墨消し",
         description:
-          "PDFをオンラインで墨消し。氏名、住所、契約金額、署名などをドラッグで囲み、黒く塗りつぶした範囲の情報を完全に削除したPDFをダウンロードできます。処理はすべてブラウザー内で行われます。",
+          "ブラウザー内でPDFを墨消し。全ページからキーワードやフレーズを探したり、枠を描いて対象を指定したりできます。指定した内容を完全に削除したPDFをダウンロードできます。",
       },
       ko: {
         name: "PDF 민감 정보 가리기",
         description:
-          "온라인에서 PDF의 민감 정보를 가리세요. 이름, 주소, 계약 금액, 서명 등에 검은 상자를 그려 선택한 내용을 영구 삭제한 PDF를 다운로드합니다. 모든 처리는 브라우저에서 이루어집니다.",
+          "브라우저에서 PDF의 민감 정보를 가리세요. 모든 페이지에서 키워드와 문구를 찾거나 서명, 이미지 등 다른 내용 위에 상자를 그린 뒤 표시한 내용을 영구 삭제한 PDF를 다운로드할 수 있습니다.",
       },
       ms: {
         name: "Hitamkan PDF",
         description:
-          "Hitamkan maklumat dalam PDF secara dalam talian. Lukis kotak hitam pada nama, alamat, jumlah kontrak atau tandatangan dan muat turun PDF dengan kandungan yang dipilih dibuang secara kekal. Semua pemprosesan dilakukan dalam pelayar anda.",
+          "Hitamkan teks PDF dalam pelayar. Cari kata kunci dan frasa pada semua halaman atau lukis kotak pada butiran lain, kemudian muat turun PDF dengan kandungan yang ditandakan dibuang secara kekal.",
       },
       nl: {
         name: "PDF zwartlakken",
         description:
-          "Lak online gegevens in PDF-bestanden zwart. Teken zwarte vlakken over namen, adressen, contractbedragen of handtekeningen en download een PDF waarin de geselecteerde inhoud definitief is verwijderd. De verwerking gebeurt volledig in uw browser.",
+          "Lak tekst in PDF-bestanden zwart in uw browser. Zoek woorden en woordgroepen op alle pagina’s of teken vlakken over andere gegevens. Download een PDF waarin de gemarkeerde inhoud definitief is verwijderd.",
       },
       no: {
         name: "Sladd PDF",
         description:
-          "Sladd PDF-filer på nett. Tegn svarte bokser over navn, adresser, kontraktsbeløp eller signaturer, og last ned en PDF der det markerte innholdet er fjernet permanent. Alt behandles i nettleseren din.",
+          "Sladd tekst i en PDF i nettleseren. Finn ord og uttrykk på alle sider, eller tegn bokser over andre opplysninger. Last ned en PDF der det markerte innholdet er fjernet permanent.",
       },
       pl: {
         name: "Zaczernianie PDF",
         description:
-          "Zaczerniaj pliki PDF online. Zakryj imiona i nazwiska, adresy, kwoty z umów lub podpisy czarnymi prostokątami i pobierz PDF z trwale usuniętymi danymi. Całe przetwarzanie odbywa się w przeglądarce.",
+          "Zaczernij tekst w PDF w przeglądarce. Wyszukaj słowa i frazy na wszystkich stronach lub zaznacz inne szczegóły prostokątami. Pobierz PDF z trwale usuniętymi danymi.",
       },
       pt: {
         name: "Censurar PDF",
         description:
-          "Censure PDFs online. Desenhe retângulos pretos sobre nomes, endereços, valores de contratos ou assinaturas e baixe um PDF com o conteúdo selecionado removido de forma permanente. Todo o processamento ocorre no navegador.",
+          "Censure texto em PDF no navegador. Encontre palavras ou frases em todas as páginas ou desenhe retângulos sobre outros detalhes. Baixe um PDF com o conteúdo marcado removido de forma permanente.",
       },
       ru: {
         name: "Зачернение данных в PDF",
         description:
-          "Зачерните данные в PDF онлайн. Отметьте имена, адреса, суммы по договорам или подписи чёрными прямоугольниками и скачайте PDF, из которого эти данные удалены безвозвратно. Файл обрабатывается в вашем браузере.",
+          "Зачерните данные в PDF прямо в браузере. Ищите ключевые слова и фразы на всех страницах или отмечайте другие данные прямоугольниками. Скачайте PDF с безвозвратно удалёнными данными.",
       },
       sv: {
         name: "Maskera PDF",
         description:
-          "Maskera PDF-filer online. Rita svarta rutor över namn, adresser, avtalsbelopp eller underskrifter och ladda ner en PDF där det markerade innehållet har tagits bort permanent. All bearbetning sker i din webbläsare.",
+          "Maskera PDF-text i webbläsaren. Hitta ord och fraser på alla sidor eller rita rutor över andra uppgifter. Ladda ner en PDF där det markerade innehållet har tagits bort permanent.",
       },
       th: {
         name: "ปกปิดข้อมูลใน PDF",
         description:
-          "ปกปิดข้อมูลใน PDF ออนไลน์ ลากกรอบดำทับชื่อ ที่อยู่ ยอดเงินในสัญญา หรือลายเซ็น แล้วดาวน์โหลด PDF ที่ลบเนื้อหาที่เลือกออกอย่างถาวร ไฟล์จะประมวลผลในเบราว์เซอร์ของคุณตลอดทั้งขั้นตอน",
+          "ปกปิดข้อความใน PDF ผ่านเบราว์เซอร์ ค้นหาคำสำคัญและวลีในทุกหน้า หรือลากกรอบทับข้อมูลอื่น แล้วดาวน์โหลด PDF ที่ลบเนื้อหาที่ทำเครื่องหมายไว้อย่างถาวร",
       },
       tr: {
         name: "PDF Karartma",
         description:
-          "PDF dosyalarını çevrimiçi karartın. Adların, adreslerin, sözleşme tutarlarının veya imzaların üzerine siyah kutular çizin. Seçili bilgilerin kalıcı olarak silindiği PDF kopyasını indirin. Tüm işlemler tarayıcınızda gerçekleşir.",
+          "PDF’deki hassas metni tarayıcınızda karartın. Tüm sayfalarda anahtar kelimeleri ve ifadeleri bulun veya diğer bilgilerin üzerine kutular çizin. İşaretlenen içeriğin kalıcı olarak silindiği PDF’yi indirin.",
       },
       vi: {
         name: "Che thông tin trong PDF",
         description:
-          "Che thông tin trong PDF trực tuyến. Vẽ khung đen lên tên, địa chỉ, số tiền trong hợp đồng hoặc chữ ký rồi tải bản PDF đã xóa vĩnh viễn các nội dung đã chọn. Tệp được xử lý ngay trong trình duyệt.",
+          "Che thông tin trong PDF ngay trong trình duyệt. Tìm từ khóa và cụm từ trên mọi trang hoặc vẽ khung quanh chi tiết khác, rồi tải bản PDF đã xóa vĩnh viễn nội dung đánh dấu.",
       },
       "zh-CN": {
         name: "PDF 脱敏",
         description:
-          "在线为 PDF 脱敏。框选并涂黑姓名、地址、合同金额或签名，下载永久移除了所选内容的 PDF。文件全程在浏览器本地处理。",
+          "在浏览器中为 PDF 脱敏。在所有页面查找关键词和短语，或框选签名、图片等其他内容，再下载永久移除已标记内容的 PDF。",
       },
       "zh-TW": {
         name: "PDF 內容遮蔽",
         description:
-          "線上遮蔽 PDF 內容。框選姓名、地址、合約金額或簽名，下載永久移除所選內容的 PDF。檔案全程在瀏覽器中處理。",
+          "在瀏覽器中遮蔽 PDF 內容。搜尋所有頁面的關鍵字和片語，或手動框選簽名、圖片等內容，再下載永久移除所標記內容的 PDF。",
       },
     },
     relatedGroups: ["pdf-protection"],
@@ -161133,6 +161135,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "pdf",
       "redact",
       "black out",
+      "redact text",
+      "find keywords",
       "privacy",
       "sensitive information",
       "offline",
@@ -161141,117 +161145,117 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       ar: {
         name: "حجب محتوى PDF",
         description:
-          "احجب المعلومات الحساسة في ملفات PDF عبر الإنترنت. ارسم مستطيلات سوداء فوق الأسماء أو العناوين أو مبالغ العقود أو التوقيعات، ونزّل نسخة أُزيل منها المحتوى المحدد نهائيًا. تتم المعالجة بالكامل في متصفحك.",
+          "احجب نصوص PDF في متصفحك. ابحث عن الكلمات المفتاحية والعبارات في جميع الصفحات أو ارسم مستطيلات فوق التفاصيل الأخرى، ثم نزّل ملف PDF أُزيل منه المحتوى المحدّد نهائيًا.",
       },
       de: {
         name: "PDF schwärzen",
         description:
-          "Schwärze PDF-Dateien online. Ziehe schwarze Rechtecke über Namen, Adressen, Vertragsbeträge oder Unterschriften und lade eine PDF-Datei herunter, aus der die markierten Inhalte dauerhaft entfernt wurden. Die Verarbeitung erfolgt in deinem Browser.",
+          "Schwärze PDF-Text direkt im Browser. Finde Wörter und Wortgruppen auf allen Seiten oder zeichne Rechtecke über andere Angaben. Lade eine PDF herunter, aus der die markierten Inhalte dauerhaft entfernt wurden.",
       },
       en: {
         name: "PDF Redactor",
         description:
-          "Redact PDFs online. Draw black boxes over names, addresses, contract amounts, or signatures and download a PDF with the selected content permanently removed. All processing stays in your browser.",
+          "Redact PDF text in your browser. Find keywords and phrases across all pages or draw boxes over other details, then download a PDF with the marked content permanently removed.",
       },
       es: {
         name: "Censurar PDF",
         description:
-          "Censura un PDF en línea. Traza recuadros negros sobre nombres, direcciones, importes de contratos o firmas y descarga una copia con esos datos eliminados de forma permanente. Todo se procesa en tu navegador.",
+          "Censura texto en PDF desde tu navegador. Busca palabras o frases en todas las páginas o dibuja recuadros sobre otros datos. Descarga una copia con el contenido marcado eliminado de forma permanente.",
       },
       fr: {
         name: "Noircir un PDF",
         description:
-          "Noircissez un PDF en ligne. Tracez des rectangles sur les noms, adresses, montants des contrats ou signatures à supprimer définitivement, puis téléchargez une copie. Le fichier est traité dans votre navigateur.",
+          "Noircissez un PDF dans votre navigateur. Recherchez des mots ou des expressions sur toutes les pages, ou tracez des rectangles. Téléchargez une copie où le contenu marqué est supprimé définitivement.",
       },
       he: {
         name: "השחרת PDF",
         description:
-          "השחירו מידע רגיש בקובצי PDF באופן מקוון. סמנו שמות, כתובות, סכומים בחוזים או חתימות במלבנים שחורים והורידו עותק שממנו הוסר המידע שסימנתם לצמיתות. כל העיבוד נעשה בדפדפן שלכם.",
+          "השחירו טקסט ב־PDF בדפדפן. חפשו מילות מפתח וביטויים בכל העמודים או סמנו פרטים אחרים במלבנים, והורידו PDF שממנו הוסר התוכן המסומן לצמיתות.",
       },
       hi: {
         name: "PDF से संवेदनशील जानकारी हटाएँ",
         description:
-          "PDF से संवेदनशील जानकारी ऑनलाइन हटाएँ। नाम, पते, अनुबंध की रकम या हस्ताक्षर पर काले बॉक्स बनाएँ। चुनी हुई जानकारी हमेशा के लिए हटाकर PDF डाउनलोड करें। पूरी प्रोसेसिंग आपके ब्राउज़र में होती है।",
+          "अपने ब्राउज़र में PDF से संवेदनशील जानकारी हटाएँ। सभी पेजों पर कीवर्ड और वाक्यांश खोजें या दूसरी जानकारी पर बॉक्स बनाएँ। चिह्नित जानकारी हमेशा के लिए हटाकर PDF डाउनलोड करें।",
       },
       id: {
         name: "Hitamkan PDF",
         description:
-          "Hitamkan bagian sensitif PDF secara online. Tandai nama, alamat, nilai kontrak, atau tanda tangan dengan kotak hitam, lalu unduh PDF dengan konten yang ditandai terhapus secara permanen. Semua proses berlangsung di browser Anda.",
+          "Hitamkan teks PDF di browser. Cari kata kunci dan frasa di seluruh halaman atau buat kotak di atas bagian lain, lalu unduh PDF dengan konten yang ditandai terhapus secara permanen.",
       },
       it: {
         name: "Oscurare PDF",
         description:
-          "Oscura un PDF online. Traccia rettangoli neri su nomi, indirizzi, importi contrattuali o firme e scarica un PDF da cui i contenuti selezionati sono stati rimossi definitivamente. Tutto avviene nel browser.",
+          "Oscura il testo di un PDF nel browser. Cerca parole o frasi in tutte le pagine oppure traccia rettangoli sugli altri elementi. Scarica una copia da cui i contenuti contrassegnati sono rimossi definitivamente.",
       },
       ja: {
         name: "PDFの墨消し",
         description:
-          "PDFをオンラインで墨消し。氏名、住所、契約金額、署名などをドラッグで囲み、黒く塗りつぶした範囲の情報を完全に削除したPDFをダウンロードできます。処理はすべてブラウザー内で行われます。",
+          "ブラウザー内でPDFを墨消し。全ページからキーワードやフレーズを探したり、枠を描いて対象を指定したりできます。指定した内容を完全に削除したPDFをダウンロードできます。",
       },
       ko: {
         name: "PDF 민감 정보 가리기",
         description:
-          "온라인에서 PDF의 민감 정보를 가리세요. 이름, 주소, 계약 금액, 서명 등에 검은 상자를 그려 선택한 내용을 영구 삭제한 PDF를 다운로드합니다. 모든 처리는 브라우저에서 이루어집니다.",
+          "브라우저에서 PDF의 민감 정보를 가리세요. 모든 페이지에서 키워드와 문구를 찾거나 서명, 이미지 등 다른 내용 위에 상자를 그린 뒤 표시한 내용을 영구 삭제한 PDF를 다운로드할 수 있습니다.",
       },
       ms: {
         name: "Hitamkan PDF",
         description:
-          "Hitamkan maklumat dalam PDF secara dalam talian. Lukis kotak hitam pada nama, alamat, jumlah kontrak atau tandatangan dan muat turun PDF dengan kandungan yang dipilih dibuang secara kekal. Semua pemprosesan dilakukan dalam pelayar anda.",
+          "Hitamkan teks PDF dalam pelayar. Cari kata kunci dan frasa pada semua halaman atau lukis kotak pada butiran lain, kemudian muat turun PDF dengan kandungan yang ditandakan dibuang secara kekal.",
       },
       nl: {
         name: "PDF zwartlakken",
         description:
-          "Lak online gegevens in PDF-bestanden zwart. Teken zwarte vlakken over namen, adressen, contractbedragen of handtekeningen en download een PDF waarin de geselecteerde inhoud definitief is verwijderd. De verwerking gebeurt volledig in uw browser.",
+          "Lak tekst in PDF-bestanden zwart in uw browser. Zoek woorden en woordgroepen op alle pagina’s of teken vlakken over andere gegevens. Download een PDF waarin de gemarkeerde inhoud definitief is verwijderd.",
       },
       no: {
         name: "Sladd PDF",
         description:
-          "Sladd PDF-filer på nett. Tegn svarte bokser over navn, adresser, kontraktsbeløp eller signaturer, og last ned en PDF der det markerte innholdet er fjernet permanent. Alt behandles i nettleseren din.",
+          "Sladd tekst i en PDF i nettleseren. Finn ord og uttrykk på alle sider, eller tegn bokser over andre opplysninger. Last ned en PDF der det markerte innholdet er fjernet permanent.",
       },
       pl: {
         name: "Zaczernianie PDF",
         description:
-          "Zaczerniaj pliki PDF online. Zakryj imiona i nazwiska, adresy, kwoty z umów lub podpisy czarnymi prostokątami i pobierz PDF z trwale usuniętymi danymi. Całe przetwarzanie odbywa się w przeglądarce.",
+          "Zaczernij tekst w PDF w przeglądarce. Wyszukaj słowa i frazy na wszystkich stronach lub zaznacz inne szczegóły prostokątami. Pobierz PDF z trwale usuniętymi danymi.",
       },
       pt: {
         name: "Censurar PDF",
         description:
-          "Censure PDFs online. Desenhe retângulos pretos sobre nomes, endereços, valores de contratos ou assinaturas e baixe um PDF com o conteúdo selecionado removido de forma permanente. Todo o processamento ocorre no navegador.",
+          "Censure texto em PDF no navegador. Encontre palavras ou frases em todas as páginas ou desenhe retângulos sobre outros detalhes. Baixe um PDF com o conteúdo marcado removido de forma permanente.",
       },
       ru: {
         name: "Зачернение данных в PDF",
         description:
-          "Зачерните данные в PDF онлайн. Отметьте имена, адреса, суммы по договорам или подписи чёрными прямоугольниками и скачайте PDF, из которого эти данные удалены безвозвратно. Файл обрабатывается в вашем браузере.",
+          "Зачерните данные в PDF прямо в браузере. Ищите ключевые слова и фразы на всех страницах или отмечайте другие данные прямоугольниками. Скачайте PDF с безвозвратно удалёнными данными.",
       },
       sv: {
         name: "Maskera PDF",
         description:
-          "Maskera PDF-filer online. Rita svarta rutor över namn, adresser, avtalsbelopp eller underskrifter och ladda ner en PDF där det markerade innehållet har tagits bort permanent. All bearbetning sker i din webbläsare.",
+          "Maskera PDF-text i webbläsaren. Hitta ord och fraser på alla sidor eller rita rutor över andra uppgifter. Ladda ner en PDF där det markerade innehållet har tagits bort permanent.",
       },
       th: {
         name: "ปกปิดข้อมูลใน PDF",
         description:
-          "ปกปิดข้อมูลใน PDF ออนไลน์ ลากกรอบดำทับชื่อ ที่อยู่ ยอดเงินในสัญญา หรือลายเซ็น แล้วดาวน์โหลด PDF ที่ลบเนื้อหาที่เลือกออกอย่างถาวร ไฟล์จะประมวลผลในเบราว์เซอร์ของคุณตลอดทั้งขั้นตอน",
+          "ปกปิดข้อความใน PDF ผ่านเบราว์เซอร์ ค้นหาคำสำคัญและวลีในทุกหน้า หรือลากกรอบทับข้อมูลอื่น แล้วดาวน์โหลด PDF ที่ลบเนื้อหาที่ทำเครื่องหมายไว้อย่างถาวร",
       },
       tr: {
         name: "PDF Karartma",
         description:
-          "PDF dosyalarını çevrimiçi karartın. Adların, adreslerin, sözleşme tutarlarının veya imzaların üzerine siyah kutular çizin. Seçili bilgilerin kalıcı olarak silindiği PDF kopyasını indirin. Tüm işlemler tarayıcınızda gerçekleşir.",
+          "PDF’deki hassas metni tarayıcınızda karartın. Tüm sayfalarda anahtar kelimeleri ve ifadeleri bulun veya diğer bilgilerin üzerine kutular çizin. İşaretlenen içeriğin kalıcı olarak silindiği PDF’yi indirin.",
       },
       vi: {
         name: "Che thông tin trong PDF",
         description:
-          "Che thông tin trong PDF trực tuyến. Vẽ khung đen lên tên, địa chỉ, số tiền trong hợp đồng hoặc chữ ký rồi tải bản PDF đã xóa vĩnh viễn các nội dung đã chọn. Tệp được xử lý ngay trong trình duyệt.",
+          "Che thông tin trong PDF ngay trong trình duyệt. Tìm từ khóa và cụm từ trên mọi trang hoặc vẽ khung quanh chi tiết khác, rồi tải bản PDF đã xóa vĩnh viễn nội dung đánh dấu.",
       },
       "zh-CN": {
         name: "PDF 脱敏",
         description:
-          "在线为 PDF 脱敏。框选并涂黑姓名、地址、合同金额或签名，下载永久移除了所选内容的 PDF。文件全程在浏览器本地处理。",
+          "在浏览器中为 PDF 脱敏。在所有页面查找关键词和短语，或框选签名、图片等其他内容，再下载永久移除已标记内容的 PDF。",
       },
       "zh-TW": {
         name: "PDF 內容遮蔽",
         description:
-          "線上遮蔽 PDF 內容。框選姓名、地址、合約金額或簽名，下載永久移除所選內容的 PDF。檔案全程在瀏覽器中處理。",
+          "在瀏覽器中遮蔽 PDF 內容。搜尋所有頁面的關鍵字和片語，或手動框選簽名、圖片等內容，再下載永久移除所標記內容的 PDF。",
       },
     },
     relatedGroups: ["pdf-protection"],

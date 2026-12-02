@@ -1,4 +1,4 @@
 {
   "name": "Oscurare PDF",
-  "description": "Oscura un PDF online. Traccia rettangoli neri su nomi, indirizzi, importi contrattuali o firme e scarica un PDF da cui i contenuti selezionati sono stati rimossi definitivamente. Tutto avviene nel browser."
+  "description": "Oscura il testo di un PDF nel browser. Cerca parole o frasi in tutte le pagine oppure traccia rettangoli sugli altri elementi. Scarica una copia da cui i contenuti contrassegnati sono rimossi definitivamente."
 }

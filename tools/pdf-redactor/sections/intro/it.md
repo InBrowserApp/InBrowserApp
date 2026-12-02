@@ -1,15 +1,15 @@
 ## Come oscurare un PDF online
 
 1. Scegli un PDF o trascinalo nello strumento. Il file si apre direttamente nel browser.
-2. Traccia un rettangolo su ogni nome, indirizzo, importo contrattuale, firma o altro dato da rimuovere. Ingrandisci per vedere meglio i dettagli e usa Sposta vista per muoverti nella pagina ingrandita.
-3. Usa i controlli di navigazione per verificare il resto del documento. Con Annulla puoi rimuovere l’ultimo rettangolo tracciato sulla pagina corrente.
-4. Seleziona **Scarica PDF oscurato** per salvare una copia separata. Aprila e verifica che ogni rettangolo copra per intero il dato da rimuovere.
+2. In **Cerca parole chiave**, inserisci una parola o una frase per riga. Seleziona **Cerca corrispondenze** per contrassegnare i risultati in tutto il PDF. Attiva **Distingui maiuscole e minuscole** se vuoi trattare `ID` e `id` come termini diversi, ad esempio.
+3. Apri la pagina di un risultato per verificarne la posizione. Deseleziona la relativa casella per conservare quell’occorrenza. Traccia rettangoli su firme, immagini o altri dati da rimuovere. Ingrandisci la pagina per vedere i dettagli, usa **Sposta vista** per spostarti e **Annulla** per rimuovere l’ultimo rettangolo tracciato sulla pagina corrente.
+4. Seleziona **Scarica PDF oscurato** per salvare una copia separata. Aprila e verifica che i dati siano coperti prima di condividerla.
 
 ## Come funziona l’oscuramento permanente
 
 Lo strumento applica ogni rettangolo all’immagine della pagina e crea un nuovo PDF con le immagini risultanti. I pixel all’interno del rettangolo diventano neri. Gli oggetti di testo e immagine originali, i livelli di testo nascosti, gli allegati e i metadati vengono esclusi dall’esportazione. Non è possibile recuperare le informazioni oscurate cercando o selezionando il testo, estraendo gli oggetti PDF o rimuovendo un elemento sovrapposto.
 
-Lo stesso rettangolo permette di oscurare testo digitale, documenti scansionati con un livello OCR, firme e illustrazioni. Se un dato sensibile compare più volte, contrassegna ogni occorrenza visibile.
+La ricerca delle parole chiave usa il livello di testo del PDF, che può includere il testo riconosciuto tramite OCR. Ad esempio, inserisci un indirizzo e-mail ricorrente e il nome di un cliente su righe separate, controlla le occorrenze contrassegnate e usa lo strumento rettangolo per oscurare una firma. Se la scansione contiene solo immagini, traccia rettangoli intorno al testo visibile.
 
 ## Cosa contiene il PDF esportato
 

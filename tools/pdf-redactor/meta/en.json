@@ -1,4 +1,4 @@
 {
   "name": "PDF Redactor",
-  "description": "Redact PDFs online. Draw black boxes over names, addresses, contract amounts, or signatures and download a PDF with the selected content permanently removed. All processing stays in your browser."
+  "description": "Redact PDF text in your browser. Find keywords and phrases across all pages or draw boxes over other details, then download a PDF with the marked content permanently removed."
 }

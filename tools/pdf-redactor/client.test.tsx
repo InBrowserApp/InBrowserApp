@@ -4,9 +4,14 @@ import { afterEach, expect, test, vi } from "vitest"
 import PdfRedactor from "./client"
 import messages from "./messages/en.json"
 
-const mocks = vi.hoisted(() => ({ openPdf: vi.fn(), exportPdf: vi.fn() }))
+const mocks = vi.hoisted(() => ({
+  openPdf: vi.fn(),
+  exportPdf: vi.fn(),
+  searchPdf: vi.fn(),
+}))
 vi.mock("./pdfjs", () => ({ openPdf: mocks.openPdf }))
 vi.mock("./export-pdf", () => ({ exportPdf: mocks.exportPdf }))
+vi.mock("./search-pdf", () => ({ searchPdf: mocks.searchPdf }))
 
 afterEach(() => {
   cleanup()
@@ -126,4 +131,38 @@ test("passes the selected page and coordinates to export and can retry a failing
     expect.any(Function)
   )
   expect(click).toHaveBeenCalledOnce()
+})
+
+test("exports included matches together with drawn areas", async () => {
+  const { pdf } = reader()
+  const region = { left: 0.1, top: 0.2, right: 0.3, bottom: 0.25 }
+  mocks.searchPdf.mockResolvedValue([
+    { page: 1, text: "CASE-8842", regions: [region] },
+    { page: 2, text: "Shenzhen", regions: [region] },
+  ])
+  mocks.exportPdf.mockResolvedValue(new Uint8Array([1]))
+  vi.spyOn(HTMLAnchorElement.prototype, "click").mockImplementation(() => {})
+  vi.spyOn(URL, "createObjectURL").mockReturnValue("blob:result")
+  render(<PdfRedactor messages={messages} />)
+  choose(new File(["valid"], "record.pdf"))
+
+  const preview = await screen.findByRole("application", {
+    name: messages.pagePreview,
+  })
+  fireEvent.keyDown(preview, { key: "Enter" })
+  fireEvent.keyDown(preview, { key: "ArrowRight", shiftKey: true })
+  fireEvent.keyDown(preview, { key: "ArrowDown", shiftKey: true })
+  fireEvent.keyDown(preview, { key: "Enter" })
+  fireEvent.change(screen.getByRole("textbox", { name: messages.keywords }), {
+    target: { value: "CASE-8842\nShenzhen" },
+  })
+  fireEvent.click(screen.getByRole("button", { name: messages.findMatches }))
+  fireEvent.click(await screen.findByRole("checkbox", { name: "Shenzhen" }))
+  fireEvent.click(downloadButton())
+  await screen.findByText(messages.downloaded)
+  expect(mocks.exportPdf).toHaveBeenCalledWith(
+    pdf,
+    { 1: [{ left: 0.5, top: 0.5, right: 0.55, bottom: 0.55 }, region] },
+    expect.any(Function)
+  )
 })
