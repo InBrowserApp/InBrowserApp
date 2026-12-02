@@ -1,6 +1,8 @@
 import type { Storyboard } from "./storyboard"
 import { readStoryboard } from "./storyboard"
 
+type SavedDraft = { revision: string; board: Storyboard }
+
 const store = "draft"
 const key = "current"
 
@@ -19,25 +21,41 @@ function openDraft() {
 
 export async function loadDraft() {
   const database = await openDraft()
-  return new Promise<Storyboard | null>((resolve, reject) => {
-    const request = database.transaction(store).objectStore(store).get(key)
-    request.onsuccess = () => {
-      try {
-        resolve(request.result ? readStoryboard(request.result) : null)
-      } catch (error) {
-        reject(error)
-      }
+  const stored = await new Promise<SavedDraft | undefined>(
+    (resolve, reject) => {
+      const request = database.transaction(store).objectStore(store).get(key)
+      request.onsuccess = () => resolve(request.result)
+      request.onerror = () => reject(request.error)
     }
-    request.onerror = () => reject(request.error)
-  })
+  )
+  if (!stored) return null
+
+  return { revision: stored.revision, board: readStoryboard(stored.board) }
 }
 
-export async function saveDraft(board: Storyboard) {
+export async function saveDraft(
+  board: Storyboard,
+  previousRevision: string | null
+) {
   const database = await openDraft()
-  return new Promise<void>((resolve, reject) => {
+  const revision = crypto.randomUUID()
+  return new Promise<string>((resolve, reject) => {
     const transaction = database.transaction(store, "readwrite")
-    transaction.objectStore(store).put(board, key)
-    transaction.oncomplete = () => resolve()
-    transaction.onabort = () => reject(transaction.error)
+    const drafts = transaction.objectStore(store)
+    const request = drafts.get(key)
+    request.onsuccess = () => {
+      const stored: SavedDraft | undefined = request.result
+      if ((stored?.revision ?? null) === previousRevision) {
+        drafts.put({ revision, board } satisfies SavedDraft, key)
+      } else {
+        transaction.abort()
+      }
+    }
+    transaction.oncomplete = () => resolve(revision)
+    transaction.onabort = () =>
+      reject(
+        transaction.error ??
+          new Error("A newer storyboard draft already exists")
+      )
   })
 }

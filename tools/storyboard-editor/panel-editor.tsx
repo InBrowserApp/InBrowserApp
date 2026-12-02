@@ -7,15 +7,14 @@ import { ArrowDown, ArrowUp, ImageUp, Trash2, X } from "@workspace/ui/icons"
 
 import type English from "./messages/en.json"
 import { imageAccept, preparePanelImage } from "./panel-image"
-import type { Storyboard } from "./storyboard"
-
-type Panel = Storyboard["panels"][number]
+import type { Panel } from "./storyboard"
 
 export function PanelEditor({
   panel,
   number,
   messages: m,
   ready,
+  dir,
   focus,
   canMoveEarlier,
   canMoveLater,
@@ -27,6 +26,7 @@ export function PanelEditor({
   number: string
   messages: Omit<typeof English, "article">
   ready: boolean
+  dir: "ltr" | "rtl"
   focus: boolean
   canMoveEarlier: boolean
   canMoveLater: boolean
@@ -37,20 +37,47 @@ export function PanelEditor({
   const id = useId()
   const fileInput = useRef<HTMLInputElement>(null)
   const addImageButton = useRef<HTMLButtonElement>(null)
+  const replaceImageButton = useRef<HTMLButtonElement>(null)
+  const restoreImageFocus = useRef(false)
   const [imageState, setImageState] = useState<"idle" | "busy" | "error">(
     "idle"
   )
   const busy = imageState === "busy"
+  const moves = [
+    {
+      direction: -1,
+      label: m.moveEarlier,
+      Icon: ArrowUp,
+      enabled: canMoveEarlier,
+    },
+    {
+      direction: 1,
+      label: m.moveLater,
+      Icon: ArrowDown,
+      enabled: canMoveLater,
+    },
+  ] as const
 
   useEffect(() => {
     if (focus) addImageButton.current?.focus()
   }, [focus])
 
+  useEffect(() => {
+    if (restoreImageFocus.current) {
+      const button = panel.image ? replaceImageButton : addImageButton
+      button.current?.focus()
+      restoreImageFocus.current = false
+    }
+  }, [panel.image])
+
   async function selectImage(file: File) {
     if (busy) return
     setImageState("busy")
     try {
-      onChange({ image: await preparePanelImage(file) })
+      const image = await preparePanelImage(file)
+      restoreImageFocus.current =
+        document.activeElement === addImageButton.current
+      onChange({ image })
       setImageState("idle")
     } catch {
       setImageState("error")
@@ -68,36 +95,24 @@ export function PanelEditor({
             {m.panel.replace("{number}", number)}
           </h2>
           <div className="flex items-center">
-            <Button
-              type="button"
-              variant="ghost"
-              size="icon"
-              title={m.moveEarlier}
-              aria-label={m.moveEarlier}
-              aria-disabled={!canMoveEarlier}
-              disabled={!ready}
-              className="aria-disabled:opacity-35"
-              onClick={() => {
-                if (canMoveEarlier) onMove(-1)
-              }}
-            >
-              <ArrowUp aria-hidden="true" />
-            </Button>
-            <Button
-              type="button"
-              variant="ghost"
-              size="icon"
-              title={m.moveLater}
-              aria-label={m.moveLater}
-              aria-disabled={!canMoveLater}
-              disabled={!ready}
-              className="aria-disabled:opacity-35"
-              onClick={() => {
-                if (canMoveLater) onMove(1)
-              }}
-            >
-              <ArrowDown aria-hidden="true" />
-            </Button>
+            {moves.map(({ direction, label, Icon, enabled }) => (
+              <Button
+                key={direction}
+                type="button"
+                variant="ghost"
+                size="icon"
+                title={label}
+                aria-label={label}
+                aria-disabled={!enabled}
+                disabled={!ready}
+                className="aria-disabled:opacity-35"
+                onClick={() => {
+                  if (enabled) onMove(direction)
+                }}
+              >
+                <Icon aria-hidden="true" />
+              </Button>
+            ))}
             <Button
               type="button"
               variant="ghost"
@@ -137,8 +152,11 @@ export function PanelEditor({
             <button
               ref={addImageButton}
               type="button"
-              disabled={!ready || busy}
-              onClick={() => fileInput.current?.click()}
+              disabled={!ready}
+              aria-disabled={busy}
+              onClick={() => {
+                if (!busy) fileInput.current?.click()
+              }}
               className="flex size-full min-w-0 cursor-pointer flex-col items-center justify-center gap-2 p-3 text-center text-sm font-medium text-muted-foreground outline-none hover:bg-muted focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset disabled:cursor-default"
             >
               <ImageUp className="size-6 shrink-0" aria-hidden="true" />
@@ -161,12 +179,15 @@ export function PanelEditor({
         {panel.image && (
           <div className="-my-1 flex items-center justify-between gap-1">
             <Button
+              ref={replaceImageButton}
               type="button"
               variant="ghost"
               size="sm"
               className="h-auto min-h-8 whitespace-normal"
-              disabled={busy}
-              onClick={() => fileInput.current?.click()}
+              aria-disabled={busy}
+              onClick={() => {
+                if (!busy) fileInput.current?.click()
+              }}
             >
               <ImageUp data-icon="inline-start" aria-hidden="true" />
               {m.replaceImage}
@@ -178,7 +199,9 @@ export function PanelEditor({
               title={m.removeImage}
               aria-label={m.removeImage}
               disabled={busy}
-              onClick={() => {
+              onClick={(event) => {
+                restoreImageFocus.current =
+                  document.activeElement === event.currentTarget
                 setImageState("idle")
                 onChange({ image: null })
               }}
@@ -204,7 +227,7 @@ export function PanelEditor({
           <Label htmlFor={id + "-notes"}>{m.notes}</Label>
           <Textarea
             id={id + "-notes"}
-            dir="auto"
+            dir={panel.notes ? "auto" : dir}
             disabled={!ready}
             value={panel.notes}
             placeholder={m.notesPlaceholder}

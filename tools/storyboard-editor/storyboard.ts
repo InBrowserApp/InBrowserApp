@@ -1,4 +1,4 @@
-type Panel = {
+export type Panel = {
   id: string
   image: string | null
   notes: string

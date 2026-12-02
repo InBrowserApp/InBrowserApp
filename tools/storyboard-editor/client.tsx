@@ -30,11 +30,10 @@ import {
   projectFileName,
   readStoryboard,
 } from "./storyboard"
-import type { Storyboard } from "./storyboard"
+import type { Panel } from "./storyboard"
 import { useStoryboard } from "./use-storyboard"
 
 type Messages = Omit<typeof English, "article">
-type Panel = Storyboard["panels"][number]
 
 export default function StoryboardEditor({
   messages: m,
@@ -43,7 +42,7 @@ export default function StoryboardEditor({
   messages: Messages
   lang: string
 }) {
-  const { draft, ready, saveState, change } = useStoryboard()
+  const { draft, ready, saveState, change, getDraft } = useStoryboard()
   const [removed, setRemoved] = useState<{
     panel: Panel
     index: number
@@ -54,8 +53,6 @@ export default function StoryboardEditor({
   const titleId = useId()
   const addButton = useRef<HTMLButtonElement>(null)
   const projectInput = useRef<HTMLInputElement>(null)
-  const current = useRef(draft)
-  current.current = draft
   const numbers = new Intl.NumberFormat(lang, { useGrouping: false })
   const dir = lang === "ar" || lang === "he" ? "rtl" : "ltr"
 
@@ -69,7 +66,7 @@ export default function StoryboardEditor({
     id: string,
     patch: Partial<Pick<Panel, "image" | "notes">>
   ) {
-    if (!current.current.panels.some((panel) => panel.id === id)) return
+    if (!getDraft().panels.some((panel) => panel.id === id)) return
     change((previous) => ({
       ...previous,
       panels: previous.panels.map((panel) =>
@@ -114,7 +111,7 @@ export default function StoryboardEditor({
           }
         })
       )
-      if (hasDraft(current.current) && !window.confirm(m.replaceDraft)) return
+      if (hasDraft(getDraft()) && !window.confirm(m.replaceDraft)) return
 
       setRemoved(null)
       setFocusPanelId(null)
@@ -144,7 +141,7 @@ export default function StoryboardEditor({
           <Label htmlFor={titleId}>{m.title}</Label>
           <Input
             id={titleId}
-            dir="auto"
+            dir={draft.title ? "auto" : dir}
             disabled={!ready}
             value={draft.title}
             placeholder={m.untitled}
@@ -257,6 +254,7 @@ export default function StoryboardEditor({
               number={numbers.format(index + 1)}
               messages={m}
               ready={ready}
+              dir={dir}
               focus={focusPanelId === panel.id}
               canMoveEarlier={index > 0}
               canMoveLater={index < draft.panels.length - 1}

@@ -28,6 +28,7 @@
   .storyboard-print h1 {
     margin-block-end: 5mm;
     overflow-wrap: anywhere;
+    break-after: avoid-page;
     font-size: 19pt;
     font-weight: 700;
   }

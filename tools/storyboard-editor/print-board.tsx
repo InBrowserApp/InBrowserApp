@@ -1,10 +1,9 @@
 import { createPortal } from "react-dom"
 
 import type English from "./messages/en.json"
-import type { Storyboard } from "./storyboard"
+import type { Panel } from "./storyboard"
 
 type Messages = Omit<typeof English, "article">
-type Panel = Storyboard["panels"][number]
 
 export function PrintBoard({
   title,
