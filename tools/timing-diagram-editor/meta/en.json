@@ -1,0 +1,4 @@
+{
+  "name": "Digital Timing Diagram Editor",
+  "description": "Edit digital signal waveforms online, preview their timing on a shared axis, and download an SVG diagram or WaveJSON for design notes and documentation."
+}

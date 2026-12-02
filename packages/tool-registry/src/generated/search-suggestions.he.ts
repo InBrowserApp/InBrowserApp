@@ -3104,6 +3104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "עורך תרשימי תזמון לאותות ספרתיים",
+    slug: "timing-diagram-editor",
+  },
+  {
+    category: "developer",
     name: "חיפוש פקודות tldr",
     slug: "tldr",
   },

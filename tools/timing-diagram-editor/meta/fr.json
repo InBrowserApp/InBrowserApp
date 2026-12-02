@@ -1,0 +1,4 @@
+{
+  "name": "Éditeur de chronogrammes numériques",
+  "description": "Modifiez la forme d’onde de signaux numériques, comparez leurs transitions sur un axe commun et téléchargez le chronogramme en SVG ou WaveJSON pour votre documentation."
+}

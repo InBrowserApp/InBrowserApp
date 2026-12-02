@@ -3104,6 +3104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "เครื่องมือแก้ไขไทมิ่งไดอะแกรมดิจิทัล",
+    slug: "timing-diagram-editor",
+  },
+  {
+    category: "developer",
     name: "ค้นหาคำสั่ง tldr",
     slug: "tldr",
   },

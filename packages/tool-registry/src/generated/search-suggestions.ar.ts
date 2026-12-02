@@ -3104,6 +3104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "محرّر مخططات توقيت الإشارات الرقمية",
+    slug: "timing-diagram-editor",
+  },
+  {
+    category: "developer",
     name: "البحث عن الأوامر في tldr",
     slug: "tldr",
   },

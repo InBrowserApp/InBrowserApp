@@ -3104,6 +3104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Dijital Zamanlama Diyagramı Düzenleyicisi",
+    slug: "timing-diagram-editor",
+  },
+  {
+    category: "developer",
     name: "tldr Komut Arama",
     slug: "tldr",
   },

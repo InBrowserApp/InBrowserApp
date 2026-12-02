@@ -3104,6 +3104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Trình chỉnh sửa giản đồ thời gian tín hiệu số",
+    slug: "timing-diagram-editor",
+  },
+  {
+    category: "developer",
     name: "Tra cứu lệnh tldr",
     slug: "tldr",
   },

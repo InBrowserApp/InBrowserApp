@@ -81164,6 +81164,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["stopwatch", "duration-calculator"],
   },
   {
+    slug: "timing-diagram-editor",
+    category: "developer",
+    icon: "audio-lines",
+    tags: [
+      "digital timing",
+      "waveform",
+      "clock",
+      "logic signal",
+      "WaveJSON",
+      "SVG",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر مخططات توقيت الإشارات الرقمية",
+        description:
+          "حرّر أشكال موجات الإشارات الرقمية عبر الإنترنت وعاين توقيتها على محور زمني موحّد. نزّل المخطط بصيغة SVG أو WaveJSON لاستخدامه في ملاحظات التصميم والتوثيق.",
+      },
+      de: {
+        name: "Editor für digitale Zeitdiagramme",
+        description:
+          "Bearbeiten Sie digitale Signalverläufe online und vergleichen Sie sie auf einer gemeinsamen Zeitachse. Laden Sie das Zeitdiagramm als SVG oder WaveJSON für Schaltungsentwürfe und Dokumentation herunter.",
+      },
+      en: {
+        name: "Digital Timing Diagram Editor",
+        description:
+          "Edit digital signal waveforms online, preview their timing on a shared axis, and download an SVG diagram or WaveJSON for design notes and documentation.",
+      },
+      es: {
+        name: "Editor de diagramas de tiempos",
+        description:
+          "Edita las formas de onda de señales digitales, compara sus cambios en un eje común y descarga el diagrama en SVG o WaveJSON para documentar tus diseños.",
+      },
+      fr: {
+        name: "Éditeur de chronogrammes numériques",
+        description:
+          "Modifiez la forme d’onde de signaux numériques, comparez leurs transitions sur un axe commun et téléchargez le chronogramme en SVG ou WaveJSON pour votre documentation.",
+      },
+      he: {
+        name: "עורך תרשימי תזמון לאותות ספרתיים",
+        description:
+          "ערכו צורות גל של אותות ספרתיים בדפדפן וצפו בתזמון שלהם על ציר זמן משותף. הורידו תרשים SVG או קובץ WaveJSON לתיעוד ולמסמכי תכנון.",
+      },
+      hi: {
+        name: "डिजिटल टाइमिंग डायग्राम एडिटर",
+        description:
+          "डिजिटल सिग्नल के वेवफ़ॉर्म ऑनलाइन संपादित करें और एक ही समय अक्ष पर उनकी टाइमिंग देखें। डिज़ाइन नोट्स और दस्तावेज़ों के लिए SVG डायग्राम या WaveJSON डाउनलोड करें।",
+      },
+      id: {
+        name: "Editor Diagram Pewaktuan Digital",
+        description:
+          "Edit bentuk gelombang sinyal digital secara online dan lihat pewaktuannya pada satu sumbu waktu. Unduh diagram SVG atau WaveJSON untuk catatan desain dan dokumentasi.",
+      },
+      it: {
+        name: "Editor di diagrammi temporali digitali",
+        description:
+          "Modifica le forme d’onda di segnali digitali, confronta le transizioni su un asse comune e scarica il diagramma in SVG o WaveJSON per documentare i tuoi progetti.",
+      },
+      ja: {
+        name: "デジタルタイミングチャートエディター",
+        description:
+          "ブラウザーでデジタル信号の波形を編集し、共通の時間軸でタイミングを確認できます。設計メモや技術文書用に SVG または WaveJSON をダウンロードできます。",
+      },
+      ko: {
+        name: "디지털 타이밍 다이어그램 편집기",
+        description:
+          "브라우저에서 디지털 신호 파형을 편집하고 하나의 시간축에서 타이밍을 확인하세요. 설계 노트나 기술 문서에 쓸 SVG 또는 WaveJSON을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Rajah Pemasaan Digital",
+        description:
+          "Edit bentuk gelombang isyarat digital dalam talian dan bandingkan pemasaannya pada paksi masa yang sama. Muat turun rajah SVG atau WaveJSON untuk nota reka bentuk dan dokumentasi.",
+      },
+      nl: {
+        name: "Editor voor digitale timingdiagrammen",
+        description:
+          "Bewerk digitale signaalverlopen online, vergelijk ze op één tijdas en download het timingdiagram als SVG of WaveJSON voor ontwerpnotities en documentatie.",
+      },
+      no: {
+        name: "Rediger digitale tidsdiagrammer",
+        description:
+          "Rediger digitale signalforløp på nett, sammenlign dem på en felles tidsakse og last ned et tidsdiagram som SVG eller WaveJSON til designnotater og dokumentasjon.",
+      },
+      pl: {
+        name: "Edytor cyfrowych diagramów czasowych",
+        description:
+          "Edytuj przebiegi sygnałów cyfrowych online, podglądaj ich czas na wspólnej osi i pobierz diagram SVG lub WaveJSON do notatek projektowych i dokumentacji.",
+      },
+      pt: {
+        name: "Editor de diagramas de temporização",
+        description:
+          "Edite as formas de onda de sinais digitais, compare as transições em um eixo comum e baixe o diagrama em SVG ou WaveJSON para documentar seus projetos.",
+      },
+      ru: {
+        name: "Редактор цифровых временных диаграмм",
+        description:
+          "Редактируйте цифровые сигналы онлайн и сравнивайте их изменения на общей оси времени. Скачайте диаграмму в SVG или WaveJSON для документации и проектных заметок.",
+      },
+      sv: {
+        name: "Redigerare för digitala tidsdiagram",
+        description:
+          "Redigera digitala signalformer online och jämför dem längs en gemensam tidsaxel. Ladda ned ett tidsdiagram som SVG eller WaveJSON för konstruktionsanteckningar och dokumentation.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขไทมิ่งไดอะแกรมดิจิทัล",
+        description:
+          "แก้ไขรูปคลื่นของสัญญาณดิจิทัลออนไลน์ ดูจังหวะการเปลี่ยนสัญญาณบนแกนเวลาร่วมกัน แล้วดาวน์โหลดไดอะแกรมเป็น SVG หรือ WaveJSON สำหรับบันทึกการออกแบบและเอกสาร",
+      },
+      tr: {
+        name: "Dijital Zamanlama Diyagramı Düzenleyicisi",
+        description:
+          "Dijital sinyallerin dalga biçimlerini çevrimiçi düzenleyin ve zamanlamalarını ortak bir eksende karşılaştırın. Tasarım notları veya belgeler için SVG diyagramı ya da WaveJSON dosyası indirin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa giản đồ thời gian tín hiệu số",
+        description:
+          "Chỉnh sửa dạng sóng tín hiệu số trực tuyến, xem trước thời điểm chuyển trạng thái trên cùng một trục thời gian và tải xuống giản đồ SVG hoặc WaveJSON để đưa vào ghi chú thiết kế và tài liệu kỹ thuật.",
+      },
+      "zh-CN": {
+        name: "数字时序图编辑器",
+        description:
+          "在线编辑数字信号波形，在共同时间轴上预览时序，并下载 SVG 图或 WaveJSON，用于设计笔记和文档。",
+      },
+      "zh-TW": {
+        name: "數位時序圖編輯器",
+        description:
+          "在線上編輯數位訊號波形，在同一條時間軸上預覽訊號的變化，並下載 SVG 圖檔或 WaveJSON，用於設計筆記和技術文件。",
+      },
+    },
+    relatedGroups: ["electronics-design"],
+    relatedTools: ["logic-circuit-simulator"],
+  },
+  {
     slug: "tldr",
     category: "developer",
     icon: "book-open",
@@ -171654,6 +171786,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["timers"],
     relatedTools: ["stopwatch", "duration-calculator"],
+  },
+  "timing-diagram-editor": {
+    slug: "timing-diagram-editor",
+    category: "developer",
+    icon: "audio-lines",
+    tags: [
+      "digital timing",
+      "waveform",
+      "clock",
+      "logic signal",
+      "WaveJSON",
+      "SVG",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر مخططات توقيت الإشارات الرقمية",
+        description:
+          "حرّر أشكال موجات الإشارات الرقمية عبر الإنترنت وعاين توقيتها على محور زمني موحّد. نزّل المخطط بصيغة SVG أو WaveJSON لاستخدامه في ملاحظات التصميم والتوثيق.",
+      },
+      de: {
+        name: "Editor für digitale Zeitdiagramme",
+        description:
+          "Bearbeiten Sie digitale Signalverläufe online und vergleichen Sie sie auf einer gemeinsamen Zeitachse. Laden Sie das Zeitdiagramm als SVG oder WaveJSON für Schaltungsentwürfe und Dokumentation herunter.",
+      },
+      en: {
+        name: "Digital Timing Diagram Editor",
+        description:
+          "Edit digital signal waveforms online, preview their timing on a shared axis, and download an SVG diagram or WaveJSON for design notes and documentation.",
+      },
+      es: {
+        name: "Editor de diagramas de tiempos",
+        description:
+          "Edita las formas de onda de señales digitales, compara sus cambios en un eje común y descarga el diagrama en SVG o WaveJSON para documentar tus diseños.",
+      },
+      fr: {
+        name: "Éditeur de chronogrammes numériques",
+        description:
+          "Modifiez la forme d’onde de signaux numériques, comparez leurs transitions sur un axe commun et téléchargez le chronogramme en SVG ou WaveJSON pour votre documentation.",
+      },
+      he: {
+        name: "עורך תרשימי תזמון לאותות ספרתיים",
+        description:
+          "ערכו צורות גל של אותות ספרתיים בדפדפן וצפו בתזמון שלהם על ציר זמן משותף. הורידו תרשים SVG או קובץ WaveJSON לתיעוד ולמסמכי תכנון.",
+      },
+      hi: {
+        name: "डिजिटल टाइमिंग डायग्राम एडिटर",
+        description:
+          "डिजिटल सिग्नल के वेवफ़ॉर्म ऑनलाइन संपादित करें और एक ही समय अक्ष पर उनकी टाइमिंग देखें। डिज़ाइन नोट्स और दस्तावेज़ों के लिए SVG डायग्राम या WaveJSON डाउनलोड करें।",
+      },
+      id: {
+        name: "Editor Diagram Pewaktuan Digital",
+        description:
+          "Edit bentuk gelombang sinyal digital secara online dan lihat pewaktuannya pada satu sumbu waktu. Unduh diagram SVG atau WaveJSON untuk catatan desain dan dokumentasi.",
+      },
+      it: {
+        name: "Editor di diagrammi temporali digitali",
+        description:
+          "Modifica le forme d’onda di segnali digitali, confronta le transizioni su un asse comune e scarica il diagramma in SVG o WaveJSON per documentare i tuoi progetti.",
+      },
+      ja: {
+        name: "デジタルタイミングチャートエディター",
+        description:
+          "ブラウザーでデジタル信号の波形を編集し、共通の時間軸でタイミングを確認できます。設計メモや技術文書用に SVG または WaveJSON をダウンロードできます。",
+      },
+      ko: {
+        name: "디지털 타이밍 다이어그램 편집기",
+        description:
+          "브라우저에서 디지털 신호 파형을 편집하고 하나의 시간축에서 타이밍을 확인하세요. 설계 노트나 기술 문서에 쓸 SVG 또는 WaveJSON을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Rajah Pemasaan Digital",
+        description:
+          "Edit bentuk gelombang isyarat digital dalam talian dan bandingkan pemasaannya pada paksi masa yang sama. Muat turun rajah SVG atau WaveJSON untuk nota reka bentuk dan dokumentasi.",
+      },
+      nl: {
+        name: "Editor voor digitale timingdiagrammen",
+        description:
+          "Bewerk digitale signaalverlopen online, vergelijk ze op één tijdas en download het timingdiagram als SVG of WaveJSON voor ontwerpnotities en documentatie.",
+      },
+      no: {
+        name: "Rediger digitale tidsdiagrammer",
+        description:
+          "Rediger digitale signalforløp på nett, sammenlign dem på en felles tidsakse og last ned et tidsdiagram som SVG eller WaveJSON til designnotater og dokumentasjon.",
+      },
+      pl: {
+        name: "Edytor cyfrowych diagramów czasowych",
+        description:
+          "Edytuj przebiegi sygnałów cyfrowych online, podglądaj ich czas na wspólnej osi i pobierz diagram SVG lub WaveJSON do notatek projektowych i dokumentacji.",
+      },
+      pt: {
+        name: "Editor de diagramas de temporização",
+        description:
+          "Edite as formas de onda de sinais digitais, compare as transições em um eixo comum e baixe o diagrama em SVG ou WaveJSON para documentar seus projetos.",
+      },
+      ru: {
+        name: "Редактор цифровых временных диаграмм",
+        description:
+          "Редактируйте цифровые сигналы онлайн и сравнивайте их изменения на общей оси времени. Скачайте диаграмму в SVG или WaveJSON для документации и проектных заметок.",
+      },
+      sv: {
+        name: "Redigerare för digitala tidsdiagram",
+        description:
+          "Redigera digitala signalformer online och jämför dem längs en gemensam tidsaxel. Ladda ned ett tidsdiagram som SVG eller WaveJSON för konstruktionsanteckningar och dokumentation.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขไทมิ่งไดอะแกรมดิจิทัล",
+        description:
+          "แก้ไขรูปคลื่นของสัญญาณดิจิทัลออนไลน์ ดูจังหวะการเปลี่ยนสัญญาณบนแกนเวลาร่วมกัน แล้วดาวน์โหลดไดอะแกรมเป็น SVG หรือ WaveJSON สำหรับบันทึกการออกแบบและเอกสาร",
+      },
+      tr: {
+        name: "Dijital Zamanlama Diyagramı Düzenleyicisi",
+        description:
+          "Dijital sinyallerin dalga biçimlerini çevrimiçi düzenleyin ve zamanlamalarını ortak bir eksende karşılaştırın. Tasarım notları veya belgeler için SVG diyagramı ya da WaveJSON dosyası indirin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa giản đồ thời gian tín hiệu số",
+        description:
+          "Chỉnh sửa dạng sóng tín hiệu số trực tuyến, xem trước thời điểm chuyển trạng thái trên cùng một trục thời gian và tải xuống giản đồ SVG hoặc WaveJSON để đưa vào ghi chú thiết kế và tài liệu kỹ thuật.",
+      },
+      "zh-CN": {
+        name: "数字时序图编辑器",
+        description:
+          "在线编辑数字信号波形，在共同时间轴上预览时序，并下载 SVG 图或 WaveJSON，用于设计笔记和文档。",
+      },
+      "zh-TW": {
+        name: "數位時序圖編輯器",
+        description:
+          "在線上編輯數位訊號波形，在同一條時間軸上預覽訊號的變化，並下載 SVG 圖檔或 WaveJSON，用於設計筆記和技術文件。",
+      },
+    },
+    relatedGroups: ["electronics-design"],
+    relatedTools: ["logic-circuit-simulator"],
   },
   tldr: {
     slug: "tldr",

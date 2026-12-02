@@ -3104,6 +3104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Editor di diagrammi temporali digitali",
+    slug: "timing-diagram-editor",
+  },
+  {
+    category: "developer",
     name: "Ricerca di comandi tldr",
     slug: "tldr",
   },

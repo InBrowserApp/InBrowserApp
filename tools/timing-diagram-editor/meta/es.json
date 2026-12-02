@@ -1,0 +1,4 @@
+{
+  "name": "Editor de diagramas de tiempos",
+  "description": "Edita las formas de onda de señales digitales, compara sus cambios en un eje común y descarga el diagrama en SVG o WaveJSON para documentar tus diseños."
+}

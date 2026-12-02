@@ -57042,6 +57042,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "timing-diagram-editor",
+    language: "ar",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "de",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "en",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "es",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "fr",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "he",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "hi",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "id",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "it",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "ja",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "ko",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "ms",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "nl",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "no",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "pl",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "pt",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "ru",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "sv",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "th",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "tr",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "vi",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "timing-diagram-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "tldr",
     language: "ar",
   },
