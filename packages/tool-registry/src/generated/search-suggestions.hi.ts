@@ -2313,6 +2313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "opml-editor",
   },
   {
+    category: "misc",
+    name: "कक्षक आरेख बनाने का अभ्यास",
+    slug: "orbital-diagram-practice",
+  },
+  {
     category: "geo",
     name: "OSM PBF का पूर्वावलोकन",
     slug: "osm-pbf-preview",

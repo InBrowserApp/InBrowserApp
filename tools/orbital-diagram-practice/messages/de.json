@@ -1,0 +1,25 @@
+{
+  "element": "Element",
+  "newChallenge": "Neue Aufgabe",
+  "placed": "Eingetragene Elektronen",
+  "hint": "Tippe auf ein Orbitalkästchen, um ein Elektron einzusetzen, ein Paar zu bilden oder das Kästchen wieder zu leeren.",
+  "orbitalLabel": "Orbital {index} der Unterschale {subshell}, Elektronenzahl {count}",
+  "clear": "Kästchen leeren",
+  "check": "Besetzung prüfen",
+  "showAnswer": "Lösung anzeigen",
+  "back": "Zurück zur Übung",
+  "configuration": "Elektronenkonfiguration",
+  "correct": "Die Orbitalbesetzung im Grundzustand ist richtig.",
+  "countHint": "Verwende {count} Elektronen für dieses neutrale Atom.",
+  "subshellHint": "Prüfe die Elektronenzahl in der Unterschale {subshell}.",
+  "pairingHint": "Besetze die Orbitale der Unterschale {subshell} erst einzeln und bilde dann Elektronenpaare.",
+  "article": {
+    "practiceTitle": "Orbitalbesetzung im Kästchenschema üben",
+    "practiceBody": "Wähle ein neutrales Atom von Wasserstoff bis Krypton. Jedes Kästchen steht für ein Orbital, jeder Pfeil für ein Elektron. Beim ersten Tippen auf ein Kästchen fügst du ein Elektron hinzu, beim zweiten ein weiteres. Beim dritten Tippen leerst du das Kästchen. Mit Besetzung prüfen erfährst du, was du noch einmal überprüfen solltest. Lösung anzeigen zeigt das Kästchenschema und die vollständige Elektronenkonfiguration im Grundzustand. Mit Zurück zur Übung gelangst du zu deinem Versuch zurück.",
+    "rulesTitle": "Aufbauprinzip und Hund’sche Regel anwenden",
+    "rulesBody": "Besetze die energieärmeren Unterschalen zuerst. Innerhalb einer Unterschale besetzt du jedes Orbital zunächst mit einem Elektron, bevor du Elektronenpaare bildest. Die beiden Elektronen eines Paars haben entgegengesetzten Spin. Das zeigen die Pfeile nach oben und unten. Sauerstoff hat zum Beispiel vier Elektronen in 2p. Seine drei 2p-Orbitale enthalten deshalb ein Elektronenpaar und zwei einzelne Elektronen.",
+    "exceptionsTitle": "Chrom und Kupfer vergleichen",
+    "exceptionsBody": "Chrom und Kupfer weichen von der einfachen Besetzungsreihenfolge ab. Im Grundzustand haben beide jeweils ein Elektron in der 4s-Unterschale. Chrom hat fünf Elektronen in 3d, Kupfer zehn. Probiere diese Elemente aus, nachdem du mit Stickstoff oder Neon geübt hast.",
+    "sources": "Quellen"
+  }
+}

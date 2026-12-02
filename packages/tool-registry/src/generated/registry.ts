@@ -60476,6 +60476,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["xml-to-json-converter", "json-to-xml-converter"],
   },
   {
+    slug: "orbital-diagram-practice",
+    category: "misc",
+    icon: "atom",
+    tags: [
+      "electron configuration",
+      "orbital diagram",
+      "orbital filling",
+      "Hund's rule",
+      "Aufbau principle",
+      "chemistry practice",
+    ],
+    locales: {
+      ar: {
+        name: "تمارين ملء المدارات الذرية",
+        description:
+          "تدرّب على التوزيع الإلكتروني للعناصر من الهيدروجين إلى الكريبتون. املأ مربعات المدارات، وتحقّق من توزيع الإلكترونات في الحالة الأرضية، ثم قارنه بالإجابة.",
+      },
+      de: {
+        name: "Orbitalbesetzung üben",
+        description:
+          "Übe Elektronenkonfigurationen von Wasserstoff bis Krypton. Besetze Orbitale im Kästchenschema, prüfe deine Verteilung im Grundzustand und vergleiche sie mit der Lösung.",
+      },
+      en: {
+        name: "Orbital Diagram Practice",
+        description:
+          "Practice electron configurations from hydrogen to krypton. Fill orbital boxes, check your ground-state arrangement, and compare it with the answer.",
+      },
+      es: {
+        name: "Ejercicios de diagramas de orbitales",
+        description:
+          "Practica la configuración electrónica del hidrógeno al kriptón. Llena las casillas de los orbitales, comprueba tu diagrama del estado fundamental y compáralo con la solución.",
+      },
+      fr: {
+        name: "Exercice de remplissage des cases quantiques",
+        description:
+          "Entraînez-vous à déterminer les configurations électroniques de l’hydrogène au krypton. Remplissez les cases quantiques, vérifiez votre répartition des électrons à l’état fondamental et comparez-la au corrigé.",
+      },
+      he: {
+        name: "תרגול אכלוס אורביטלים",
+        description:
+          "תרגלו תצורות אלקטרוניות של יסודות ממימן ועד קריפטון. מלאו את משבצות האורביטלים, בדקו את סידור האלקטרונים במצב היסוד והשוו לפתרון.",
+      },
+      hi: {
+        name: "कक्षक आरेख बनाने का अभ्यास",
+        description:
+          "हाइड्रोजन से क्रिप्टॉन तक के तत्वों के इलेक्ट्रॉनिक विन्यास का अभ्यास करें। कक्षकों के खाने भरें, मूल अवस्था के लिए अपनी व्यवस्था जाँचें और उत्तर से उसकी तुलना करें।",
+      },
+      id: {
+        name: "Latihan Diagram Orbital",
+        description:
+          "Latih konfigurasi elektron dari hidrogen hingga kripton. Isi kotak orbital, periksa susunan elektron pada keadaan dasar, lalu bandingkan dengan jawaban.",
+      },
+      it: {
+        name: "Esercizi sui diagrammi orbitali",
+        description:
+          "Esercitati con le configurazioni elettroniche dall’idrogeno al kripton. Riempi le caselle degli orbitali, verifica la disposizione degli elettroni nello stato fondamentale e confrontala con la soluzione.",
+      },
+      ja: {
+        name: "電子配置の練習（軌道図）",
+        description:
+          "水素からクリプトンまでの元素で電子配置を練習できます。軌道を表す箱に電子を入れて基底状態の配置を確認し、解答と見比べられます。",
+      },
+      ko: {
+        name: "오비탈 전자 배치 연습",
+        description:
+          "수소부터 크립톤까지 원자의 전자 배치를 연습하세요. 오비탈 상자를 채운 뒤 바닥상태 전자 배치가 맞는지 확인하고 정답과 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Latihan Rajah Orbital",
+        description:
+          "Berlatih menyusun elektron bagi unsur daripada hidrogen hingga kripton. Isi kotak orbital, semak susunan elektron dalam keadaan asas dan bandingkannya dengan jawapan.",
+      },
+      nl: {
+        name: "Orbitaaldiagrammen oefenen",
+        description:
+          "Oefen elektronenconfiguraties van waterstof tot krypton. Vul de orbitaalvakjes in, controleer je verdeling voor de grondtoestand en vergelijk die met het antwoord.",
+      },
+      no: {
+        name: "Øv på orbitaldiagrammer",
+        description:
+          "Øv på elektronkonfigurasjoner fra hydrogen til krypton. Fyll orbitalboksene, sjekk om diagrammet viser grunntilstanden, og sammenlign med fasiten.",
+      },
+      pl: {
+        name: "Obsadzanie orbitali – ćwiczenia",
+        description:
+          "Ćwicz zapis konfiguracji elektronowej pierwiastków od wodoru do kryptonu. Uzupełnij schemat klatkowy, sprawdź go i porównaj z poprawnym zapisem stanu podstawowego.",
+      },
+      pt: {
+        name: "Exercícios de preenchimento de orbitais",
+        description:
+          "Pratique a configuração eletrônica dos elementos do hidrogênio ao criptônio. Preencha os orbitais, confira a distribuição no estado fundamental e compare com a resposta.",
+      },
+      ru: {
+        name: "Тренажёр по орбитальным диаграммам",
+        description:
+          "Тренируйтесь составлять электронные конфигурации элементов от водорода до криптона. Заполняйте орбитальные ячейки, проверяйте распределение электронов в основном состоянии и сверяйтесь с ответом.",
+      },
+      sv: {
+        name: "Öva på orbitaldiagram",
+        description:
+          "Öva på elektronkonfigurationer från väte till krypton. Fyll orbitalrutorna, kontrollera elektronernas fördelning i grundtillståndet och jämför med facit.",
+      },
+      th: {
+        name: "แบบฝึกจัดเรียงอิเล็กตรอนในออร์บิทัล",
+        description:
+          "ฝึกจัดเรียงอิเล็กตรอนของธาตุตั้งแต่ไฮโดรเจนถึงคริปทอน เติมอิเล็กตรอนลงในช่องออร์บิทัล ตรวจการจัดเรียงที่สถานะพื้น แล้วเปรียบเทียบกับเฉลย",
+      },
+      tr: {
+        name: "Orbital Şeması Alıştırması",
+        description:
+          "Hidrojenden kriptona kadar elementlerin elektron dizilimiyle alıştırma yapın. Orbital kutularına elektron yerleştirin, temel hâl diziliminizi kontrol edin ve doğru yanıtla karşılaştırın.",
+      },
+      vi: {
+        name: "Luyện tập điền electron vào ô orbital",
+        description:
+          "Luyện viết cấu hình electron cho các nguyên tố từ hydro đến krypton. Điền electron vào các ô orbital, kiểm tra cách phân bố ở trạng thái cơ bản và đối chiếu với đáp án.",
+      },
+      "zh-CN": {
+        name: "轨道方框图练习",
+        description:
+          "练习从氢到氪的元素电子排布。填写轨道方框，检查基态排布，并与答案对照。",
+      },
+      "zh-TW": {
+        name: "電子軌域圖練習",
+        description:
+          "練習從氫到氪的電子組態。在軌域方框內填入電子，檢查基態排列，再與答案比對。",
+      },
+    },
+    relatedGroups: ["chemistry"],
+    relatedTools: ["periodic-table"],
+  },
+  {
     slug: "osm-pbf-preview",
     category: "geo",
     icon: "map",
@@ -150696,6 +150828,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["opml"],
     relatedTools: ["xml-to-json-converter", "json-to-xml-converter"],
+  },
+  "orbital-diagram-practice": {
+    slug: "orbital-diagram-practice",
+    category: "misc",
+    icon: "atom",
+    tags: [
+      "electron configuration",
+      "orbital diagram",
+      "orbital filling",
+      "Hund's rule",
+      "Aufbau principle",
+      "chemistry practice",
+    ],
+    locales: {
+      ar: {
+        name: "تمارين ملء المدارات الذرية",
+        description:
+          "تدرّب على التوزيع الإلكتروني للعناصر من الهيدروجين إلى الكريبتون. املأ مربعات المدارات، وتحقّق من توزيع الإلكترونات في الحالة الأرضية، ثم قارنه بالإجابة.",
+      },
+      de: {
+        name: "Orbitalbesetzung üben",
+        description:
+          "Übe Elektronenkonfigurationen von Wasserstoff bis Krypton. Besetze Orbitale im Kästchenschema, prüfe deine Verteilung im Grundzustand und vergleiche sie mit der Lösung.",
+      },
+      en: {
+        name: "Orbital Diagram Practice",
+        description:
+          "Practice electron configurations from hydrogen to krypton. Fill orbital boxes, check your ground-state arrangement, and compare it with the answer.",
+      },
+      es: {
+        name: "Ejercicios de diagramas de orbitales",
+        description:
+          "Practica la configuración electrónica del hidrógeno al kriptón. Llena las casillas de los orbitales, comprueba tu diagrama del estado fundamental y compáralo con la solución.",
+      },
+      fr: {
+        name: "Exercice de remplissage des cases quantiques",
+        description:
+          "Entraînez-vous à déterminer les configurations électroniques de l’hydrogène au krypton. Remplissez les cases quantiques, vérifiez votre répartition des électrons à l’état fondamental et comparez-la au corrigé.",
+      },
+      he: {
+        name: "תרגול אכלוס אורביטלים",
+        description:
+          "תרגלו תצורות אלקטרוניות של יסודות ממימן ועד קריפטון. מלאו את משבצות האורביטלים, בדקו את סידור האלקטרונים במצב היסוד והשוו לפתרון.",
+      },
+      hi: {
+        name: "कक्षक आरेख बनाने का अभ्यास",
+        description:
+          "हाइड्रोजन से क्रिप्टॉन तक के तत्वों के इलेक्ट्रॉनिक विन्यास का अभ्यास करें। कक्षकों के खाने भरें, मूल अवस्था के लिए अपनी व्यवस्था जाँचें और उत्तर से उसकी तुलना करें।",
+      },
+      id: {
+        name: "Latihan Diagram Orbital",
+        description:
+          "Latih konfigurasi elektron dari hidrogen hingga kripton. Isi kotak orbital, periksa susunan elektron pada keadaan dasar, lalu bandingkan dengan jawaban.",
+      },
+      it: {
+        name: "Esercizi sui diagrammi orbitali",
+        description:
+          "Esercitati con le configurazioni elettroniche dall’idrogeno al kripton. Riempi le caselle degli orbitali, verifica la disposizione degli elettroni nello stato fondamentale e confrontala con la soluzione.",
+      },
+      ja: {
+        name: "電子配置の練習（軌道図）",
+        description:
+          "水素からクリプトンまでの元素で電子配置を練習できます。軌道を表す箱に電子を入れて基底状態の配置を確認し、解答と見比べられます。",
+      },
+      ko: {
+        name: "오비탈 전자 배치 연습",
+        description:
+          "수소부터 크립톤까지 원자의 전자 배치를 연습하세요. 오비탈 상자를 채운 뒤 바닥상태 전자 배치가 맞는지 확인하고 정답과 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Latihan Rajah Orbital",
+        description:
+          "Berlatih menyusun elektron bagi unsur daripada hidrogen hingga kripton. Isi kotak orbital, semak susunan elektron dalam keadaan asas dan bandingkannya dengan jawapan.",
+      },
+      nl: {
+        name: "Orbitaaldiagrammen oefenen",
+        description:
+          "Oefen elektronenconfiguraties van waterstof tot krypton. Vul de orbitaalvakjes in, controleer je verdeling voor de grondtoestand en vergelijk die met het antwoord.",
+      },
+      no: {
+        name: "Øv på orbitaldiagrammer",
+        description:
+          "Øv på elektronkonfigurasjoner fra hydrogen til krypton. Fyll orbitalboksene, sjekk om diagrammet viser grunntilstanden, og sammenlign med fasiten.",
+      },
+      pl: {
+        name: "Obsadzanie orbitali – ćwiczenia",
+        description:
+          "Ćwicz zapis konfiguracji elektronowej pierwiastków od wodoru do kryptonu. Uzupełnij schemat klatkowy, sprawdź go i porównaj z poprawnym zapisem stanu podstawowego.",
+      },
+      pt: {
+        name: "Exercícios de preenchimento de orbitais",
+        description:
+          "Pratique a configuração eletrônica dos elementos do hidrogênio ao criptônio. Preencha os orbitais, confira a distribuição no estado fundamental e compare com a resposta.",
+      },
+      ru: {
+        name: "Тренажёр по орбитальным диаграммам",
+        description:
+          "Тренируйтесь составлять электронные конфигурации элементов от водорода до криптона. Заполняйте орбитальные ячейки, проверяйте распределение электронов в основном состоянии и сверяйтесь с ответом.",
+      },
+      sv: {
+        name: "Öva på orbitaldiagram",
+        description:
+          "Öva på elektronkonfigurationer från väte till krypton. Fyll orbitalrutorna, kontrollera elektronernas fördelning i grundtillståndet och jämför med facit.",
+      },
+      th: {
+        name: "แบบฝึกจัดเรียงอิเล็กตรอนในออร์บิทัล",
+        description:
+          "ฝึกจัดเรียงอิเล็กตรอนของธาตุตั้งแต่ไฮโดรเจนถึงคริปทอน เติมอิเล็กตรอนลงในช่องออร์บิทัล ตรวจการจัดเรียงที่สถานะพื้น แล้วเปรียบเทียบกับเฉลย",
+      },
+      tr: {
+        name: "Orbital Şeması Alıştırması",
+        description:
+          "Hidrojenden kriptona kadar elementlerin elektron dizilimiyle alıştırma yapın. Orbital kutularına elektron yerleştirin, temel hâl diziliminizi kontrol edin ve doğru yanıtla karşılaştırın.",
+      },
+      vi: {
+        name: "Luyện tập điền electron vào ô orbital",
+        description:
+          "Luyện viết cấu hình electron cho các nguyên tố từ hydro đến krypton. Điền electron vào các ô orbital, kiểm tra cách phân bố ở trạng thái cơ bản và đối chiếu với đáp án.",
+      },
+      "zh-CN": {
+        name: "轨道方框图练习",
+        description:
+          "练习从氢到氪的元素电子排布。填写轨道方框，检查基态排布，并与答案对照。",
+      },
+      "zh-TW": {
+        name: "電子軌域圖練習",
+        description:
+          "練習從氫到氪的電子組態。在軌域方框內填入電子，檢查基態排列，再與答案比對。",
+      },
+    },
+    relatedGroups: ["chemistry"],
+    relatedTools: ["periodic-table"],
   },
   "osm-pbf-preview": {
     slug: "osm-pbf-preview",

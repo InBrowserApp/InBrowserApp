@@ -2313,6 +2313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "opml-editor",
   },
   {
+    category: "misc",
+    name: "Latihan Diagram Orbital",
+    slug: "orbital-diagram-practice",
+  },
+  {
     category: "geo",
     name: "Pratinjau OSM PBF",
     slug: "osm-pbf-preview",

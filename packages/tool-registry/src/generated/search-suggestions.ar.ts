@@ -2313,6 +2313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "opml-editor",
   },
   {
+    category: "misc",
+    name: "تمارين ملء المدارات الذرية",
+    slug: "orbital-diagram-practice",
+  },
+  {
     category: "geo",
     name: "معاينة OSM PBF",
     slug: "osm-pbf-preview",

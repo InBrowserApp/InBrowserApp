@@ -1,0 +1,25 @@
+{
+  "element": "Element",
+  "newChallenge": "New challenge",
+  "placed": "Electrons placed",
+  "hint": "Tap an orbital box to cycle through empty, one electron, and a pair.",
+  "orbitalLabel": "{subshell} orbital {index} with electron count {count}",
+  "clear": "Clear boxes",
+  "check": "Check diagram",
+  "showAnswer": "Show answer",
+  "back": "Back to practice",
+  "configuration": "Electron configuration",
+  "correct": "Correct ground-state diagram.",
+  "countHint": "Use {count} electrons for this neutral atom.",
+  "subshellHint": "Recheck the number of electrons in {subshell}.",
+  "pairingHint": "Fill the {subshell} orbitals singly before pairing electrons.",
+  "article": {
+    "practiceTitle": "Practice filling electron orbitals",
+    "practiceBody": "Choose a neutral atom from hydrogen through krypton. Each box represents one orbital and each arrow represents one electron. Tap a box to add one electron, tap again to pair it, and tap a third time to empty the box. Select Check diagram to see what to review. Show answer gives the ground-state orbital diagram and full electron configuration, and Back to practice restores your attempt.",
+    "rulesTitle": "Apply the Aufbau principle and Hund’s rule",
+    "rulesBody": "Fill the lower-energy subshells first. Within one subshell, put one electron in each orbital before pairing them. A pair has opposite spins, shown by one up arrow and one down arrow. For example, oxygen has four electrons in 2p, so its three 2p orbitals contain one pair and two single electrons.",
+    "exceptionsTitle": "Compare chromium and copper",
+    "exceptionsBody": "Chromium and copper depart from the simple filling order. Their ground-state 4s subshell has one electron. Chromium has five electrons in 3d, and copper has ten. Try them after practicing an element such as nitrogen or neon.",
+    "sources": "References"
+  }
+}

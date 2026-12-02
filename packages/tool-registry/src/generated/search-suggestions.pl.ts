@@ -2313,6 +2313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "opml-editor",
   },
   {
+    category: "misc",
+    name: "Obsadzanie orbitali – ćwiczenia",
+    slug: "orbital-diagram-practice",
+  },
+  {
     category: "geo",
     name: "Podgląd OSM PBF",
     slug: "osm-pbf-preview",

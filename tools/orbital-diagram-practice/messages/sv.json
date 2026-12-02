@@ -1,0 +1,25 @@
+{
+  "element": "Grundämne",
+  "newChallenge": "Ny uppgift",
+  "placed": "Placerade elektroner",
+  "hint": "Tryck på en orbitalruta för att växla mellan tom ruta, en elektron och ett elektronpar.",
+  "orbitalLabel": "{subshell}, orbital {index}, antal elektroner {count}",
+  "clear": "Töm rutorna",
+  "check": "Kontrollera diagrammet",
+  "showAnswer": "Visa facit",
+  "back": "Tillbaka till övningen",
+  "configuration": "Elektronkonfiguration",
+  "correct": "Diagrammet för grundtillståndet stämmer.",
+  "countHint": "Använd {count} elektroner för den här neutrala atomen.",
+  "subshellHint": "Kontrollera antalet elektroner i underskalet {subshell}.",
+  "pairingHint": "Placera en elektron i varje orbital i {subshell} innan du bildar elektronpar.",
+  "article": {
+    "practiceTitle": "Öva på att fylla elektronorbitaler",
+    "practiceBody": "Välj en neutral atom från väte till krypton. Varje ruta motsvarar en orbital och varje pil en elektron. Tryck på en ruta en gång för att lägga till en elektron, en gång till för att bilda ett elektronpar och en tredje gång för att tömma rutan. Välj Kontrollera diagrammet för att se vad du behöver gå igenom. Visa facit visar orbitaldiagrammet för grundtillståndet och den fullständiga elektronkonfigurationen. Med Tillbaka till övningen kan du fortsätta med ditt försök.",
+    "rulesTitle": "Använd aufbauprincipen och Hunds regel",
+    "rulesBody": "Fyll underskalen med lägst energi först. Inom ett underskal placerar du en elektron i varje orbital innan du börjar bilda par. Elektronerna i ett par har motsatt spinn. Det visas med en pil upp och en pil ner. Syre har till exempel fyra elektroner i 2p. De tre 2p-orbitalerna innehåller därför ett elektronpar och två oparade elektroner.",
+    "exceptionsTitle": "Jämför krom och koppar",
+    "exceptionsBody": "Krom och koppar avviker från den enkla fyllnadsordningen. I grundtillståndet har båda en elektron i underskalet 4s. Krom har fem elektroner i 3d och koppar har tio. Prova dem efter att du har övat på till exempel kväve eller neon.",
+    "sources": "Källor"
+  }
+}

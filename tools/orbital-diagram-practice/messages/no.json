@@ -1,0 +1,25 @@
+{
+  "element": "Grunnstoff",
+  "newChallenge": "Ny oppgave",
+  "placed": "Plasserte elektroner",
+  "hint": "Trykk på en orbitalboks for å veksle mellom tom boks, ett elektron og et elektronpar.",
+  "orbitalLabel": "Orbital {index} i {subshell}, elektronantall {count}",
+  "clear": "Tøm boksene",
+  "check": "Sjekk diagrammet",
+  "showAnswer": "Vis fasit",
+  "back": "Tilbake til øvingen",
+  "configuration": "Elektronkonfigurasjon",
+  "correct": "Riktig orbitaldiagram for grunntilstanden.",
+  "countHint": "Bruk {count} elektroner for dette nøytrale atomet.",
+  "subshellHint": "Sjekk antall elektroner i {subshell} på nytt.",
+  "pairingHint": "Plasser ett elektron i hver orbital i {subshell} før du danner elektronpar.",
+  "article": {
+    "practiceTitle": "Øv på å fylle elektronorbitaler",
+    "practiceBody": "Velg et nøytralt atom fra hydrogen til krypton. Hver boks står for én orbital, og hver pil står for ett elektron. Trykk én gang for å legge til ett elektron, en gang til for å danne et elektronpar, og en tredje gang for å tømme boksen. Velg Sjekk diagrammet for å få tilbakemelding. Med Vis fasit ser du orbitaldiagrammet for grunntilstanden og den fullstendige elektronkonfigurasjonen. Velg Tilbake til øvingen for å fortsette der du slapp.",
+    "rulesTitle": "Bruk Aufbau-prinsippet og Hunds regel",
+    "rulesBody": "Fyll underskallene med lavest energi først. I hvert underskall plasserer du ett elektron i hver orbital før du danner elektronpar. De to elektronene i et par har motsatt spinn, vist med en pil opp og en pil ned. Oksygen har for eksempel fire elektroner i 2p, så de tre 2p-orbitalene inneholder ett par og to uparede elektroner.",
+    "exceptionsTitle": "Sammenlign krom og kobber",
+    "exceptionsBody": "Krom og kobber avviker fra den vanlige fyllingsrekkefølgen. Begge har ett elektron i 4s-underskallet i grunntilstanden. Krom har fem elektroner i 3d, mens kobber har ti. Prøv dem etter at du har øvd med et grunnstoff som nitrogen eller neon.",
+    "sources": "Kilder"
+  }
+}

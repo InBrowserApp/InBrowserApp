@@ -1,0 +1,25 @@
+{
+  "element": "Element",
+  "newChallenge": "Yeni soru",
+  "placed": "Yerleştirilen elektronlar",
+  "hint": "Bir orbital kutusuna dokunarak boş, tek elektronlu ve iki elektronlu durumlar arasında geçiş yapın.",
+  "orbitalLabel": "{subshell} alt kabuğu, {index}. orbital, elektron sayısı {count}",
+  "clear": "Kutuları temizle",
+  "check": "Şemayı kontrol et",
+  "showAnswer": "Yanıtı göster",
+  "back": "Alıştırmaya dön",
+  "configuration": "Elektron dizilimi",
+  "correct": "Temel hâl orbital şeması doğru.",
+  "countHint": "Bu nötr atom için {count} elektron kullanın.",
+  "subshellHint": "{subshell} alt kabuğundaki elektron sayısını yeniden kontrol edin.",
+  "pairingHint": "Elektronları eşleştirmeden önce {subshell} alt kabuğundaki her orbitale bir elektron yerleştirin.",
+  "article": {
+    "practiceTitle": "Orbitallere elektron yerleştirme alıştırması yapın",
+    "practiceBody": "Hidrojen ile kripton arasından nötr bir atom seçin. Her kutu bir orbitali, her ok bir elektronu temsil eder. İlk dokunuşta kutuya bir elektron eklenir, ikinci dokunuşta elektronlar eşleşir, üçüncü dokunuşta kutu boşalır. Neyi gözden geçirmeniz gerektiğini görmek için Şemayı kontrol et seçeneğini kullanın. Yanıtı göster seçeneği temel hâl orbital şemasını ve tam elektron dizilimini gösterir. Alıştırmaya dön seçeneğiyle kendi şemanıza geri dönebilirsiniz.",
+    "rulesTitle": "Aufbau ilkesini ve Hund kuralını uygulayın",
+    "rulesBody": "Önce daha düşük enerjili alt kabukları doldurun. Aynı alt kabuktaki elektronları eşleştirmeden önce her orbitale birer elektron yerleştirin. Aynı orbitaldeki iki elektronun spinleri zıttır ve biri yukarı, diğeri aşağı yönlü okla gösterilir. Örneğin oksijenin 2p alt kabuğunda dört elektron bulunur. Üç 2p orbitalinden birinde iki, diğer ikisinde birer elektron vardır.",
+    "exceptionsTitle": "Krom ve bakırın dizilimlerini karşılaştırın",
+    "exceptionsBody": "Krom ve bakır, basit dolum sırasının istisnalarıdır. Temel hâlde her ikisinin 4s alt kabuğunda bir elektron bulunur. Kromun 3d alt kabuğunda beş, bakırınkinde on elektron vardır. Azot veya neon gibi bir elementle alıştırma yaptıktan sonra bu ikisini deneyin.",
+    "sources": "Kaynaklar"
+  }
+}

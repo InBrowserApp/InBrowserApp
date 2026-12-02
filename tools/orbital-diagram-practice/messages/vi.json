@@ -1,0 +1,25 @@
+{
+  "element": "Nguyên tố",
+  "newChallenge": "Bài mới",
+  "placed": "Số electron đã điền",
+  "hint": "Chạm vào ô orbital để lần lượt chuyển giữa ô trống, một electron và một cặp electron.",
+  "orbitalLabel": "Orbital {index} của phân lớp {subshell} có {count} electron",
+  "clear": "Xóa hết các ô",
+  "check": "Kiểm tra sơ đồ",
+  "showAnswer": "Xem đáp án",
+  "back": "Quay lại bài tập",
+  "configuration": "Cấu hình electron",
+  "correct": "Sơ đồ orbital ở trạng thái cơ bản đã đúng.",
+  "countHint": "Nguyên tử trung hòa này có {count} electron.",
+  "subshellHint": "Kiểm tra lại số electron trong phân lớp {subshell}.",
+  "pairingHint": "Điền một electron vào mỗi orbital của phân lớp {subshell} trước khi ghép đôi.",
+  "article": {
+    "practiceTitle": "Luyện điền electron vào orbital",
+    "practiceBody": "Chọn một nguyên tử trung hòa của nguyên tố bất kỳ từ hydro đến krypton. Mỗi ô biểu diễn một orbital và mỗi mũi tên biểu diễn một electron. Chạm vào một ô để thêm electron thứ nhất, chạm lần hai để ghép đôi và chạm lần ba để làm trống ô. Chọn Kiểm tra sơ đồ để biết phần nào cần xem lại. Dùng Xem đáp án để đối chiếu sơ đồ orbital ở trạng thái cơ bản và cấu hình electron đầy đủ. Chọn Quay lại bài tập để tiếp tục với sơ đồ đã điền.",
+    "rulesTitle": "Áp dụng nguyên lý vững bền và quy tắc Hund",
+    "rulesBody": "Điền electron vào các phân lớp có năng lượng thấp hơn trước. Trong cùng một phân lớp, điền một electron vào mỗi orbital trước khi ghép đôi. Hai electron trong một cặp có spin ngược chiều, biểu diễn bằng một mũi tên hướng lên và một mũi tên hướng xuống. Ví dụ, oxy có bốn electron ở phân lớp 2p, nên ba orbital 2p chứa một cặp electron và hai electron độc thân.",
+    "exceptionsTitle": "So sánh chromi và đồng",
+    "exceptionsBody": "Cấu hình electron của chromi và đồng có ngoại lệ so với thứ tự điền thông thường. Ở trạng thái cơ bản, phân lớp 4s của cả hai nguyên tử chỉ có một electron. Phân lớp 3d của chromi có năm electron, còn của đồng có mười electron. Hãy thử hai nguyên tố này sau khi luyện với nitơ hoặc neon.",
+    "sources": "Tài liệu tham khảo"
+  }
+}

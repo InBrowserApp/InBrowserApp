@@ -2313,6 +2313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "opml-editor",
   },
   {
+    category: "misc",
+    name: "Exercice de remplissage des cases quantiques",
+    slug: "orbital-diagram-practice",
+  },
+  {
     category: "geo",
     name: "Aperçu OSM PBF",
     slug: "osm-pbf-preview",

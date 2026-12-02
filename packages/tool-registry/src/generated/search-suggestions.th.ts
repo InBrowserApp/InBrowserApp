@@ -2313,6 +2313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "opml-editor",
   },
   {
+    category: "misc",
+    name: "แบบฝึกจัดเรียงอิเล็กตรอนในออร์บิทัล",
+    slug: "orbital-diagram-practice",
+  },
+  {
     category: "geo",
     name: "โปรแกรมดูตัวอย่าง OSM PBF",
     slug: "osm-pbf-preview",

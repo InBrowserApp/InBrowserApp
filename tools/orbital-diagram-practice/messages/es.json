@@ -1,0 +1,25 @@
+{
+  "element": "Elemento",
+  "newChallenge": "Nuevo ejercicio",
+  "placed": "Electrones colocados",
+  "hint": "Pulsa una casilla de orbital para alternar entre vacía, con un electrón y con un par.",
+  "orbitalLabel": "Orbital {index} del subnivel {subshell}. Electrones presentes, {count}",
+  "clear": "Vaciar casillas",
+  "check": "Comprobar diagrama",
+  "showAnswer": "Ver solución",
+  "back": "Volver al ejercicio",
+  "configuration": "Configuración electrónica",
+  "correct": "El diagrama del estado fundamental es correcto.",
+  "countHint": "Este átomo neutro tiene {count} electrones.",
+  "subshellHint": "Revisa cuántos electrones hay en el subnivel {subshell}.",
+  "pairingHint": "Coloca un electrón en cada orbital de {subshell} antes de formar pares.",
+  "article": {
+    "practiceTitle": "Practica el llenado de orbitales electrónicos",
+    "practiceBody": "Elige un átomo neutro, del hidrógeno al kriptón. Cada casilla representa un orbital y cada flecha, un electrón. Pulsa una casilla para colocar un electrón, púlsala de nuevo para formar un par y una tercera vez para vaciarla. Selecciona Comprobar diagrama para saber qué debes revisar. Ver solución muestra el diagrama de orbitales del estado fundamental y la configuración electrónica completa. Con Volver al ejercicio, recuperas tu intento.",
+    "rulesTitle": "Aplica el principio de Aufbau y la regla de Hund",
+    "rulesBody": "Llena primero los subniveles de menor energía. Dentro de un mismo subnivel, coloca un electrón en cada orbital antes de formar pares. Los electrones de un par tienen espines opuestos, representados por una flecha hacia arriba y otra hacia abajo. Por ejemplo, el oxígeno tiene cuatro electrones en 2p, así que sus tres orbitales 2p contienen un par y dos electrones desapareados.",
+    "exceptionsTitle": "Compara el cromo y el cobre",
+    "exceptionsBody": "El cromo y el cobre se apartan del orden de llenado habitual. En el estado fundamental, ambos tienen un solo electrón en el subnivel 4s. El cromo tiene cinco electrones en 3d y el cobre tiene diez. Pruébalos después de practicar con un elemento como el nitrógeno o el neón.",
+    "sources": "Referencias"
+  }
+}
