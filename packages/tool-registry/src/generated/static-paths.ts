@@ -50439,6 +50439,10 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "rubiks-cube-algorithm-animator",
+    language: "he",
+  },
+  {
+    slug: "rubiks-cube-algorithm-animator",
     language: "hi",
   },
   {

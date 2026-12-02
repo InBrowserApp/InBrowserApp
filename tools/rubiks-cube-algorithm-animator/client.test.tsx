@@ -150,6 +150,18 @@ test("plays, pauses, steps, seeks, and restarts the cube example", async () => {
   expect(progress.value).toBe("0")
 })
 
+test("seeks directly between moves when reduced motion is enabled", async () => {
+  vi.spyOn(window, "matchMedia").mockReturnValue({
+    matches: true,
+  } as MediaQueryList)
+  const { progress } = await setup()
+  click(m.next)
+  await waitFor(() => expect(progress.value).toBe("1"))
+  expect(button(m.play)).toBeTruthy()
+  click(m.previous)
+  expect(progress.value).toBe("0")
+})
+
 test("applies a separate setup, preserves invalid text, and restores the example", async () => {
   const { main, initial, progress } = await setup()
   fireEvent.change(main, { target: { value: "(U R′)2" } })

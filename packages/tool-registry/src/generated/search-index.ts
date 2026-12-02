@@ -70289,6 +70289,11 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         description:
           "Collez un algorithme de Rubik’s Cube 3×3 et observez les rotations sur un cube 3D orientable. Lancez la lecture, mettez-la en pause, avancez pas à pas ou définissez une position de départ.",
       },
+      he: {
+        name: "הדמיית אלגוריתמים לקובייה הונגרית",
+        description:
+          "הדביקו אלגוריתם לקובייה הונגרית 3×3 וצפו בכל סיבוב על מודל תלת־ממדי שאפשר לסובב. הפעילו, השהו או עברו מהלך אחר מהלך. הזינו מהלכי הכנה כדי להתחיל ממצב מסוים.",
+      },
       hi: {
         name: "रूबिक क्यूब एल्गोरिदम ऐनिमेटर",
         description:

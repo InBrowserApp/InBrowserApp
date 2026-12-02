@@ -11,7 +11,7 @@ import {
 } from "@workspace/ui/icons"
 import type { Messages } from "./messages"
 
-type Sequence = { moves: string[]; setup: string[] }
+export type Sequence = { moves: string[]; setup: string[] }
 type Viewer = { player: TwistyPlayer; threeD: boolean }
 const SPEEDS = [0.25, 0.5, 1, 1.5, 2]
 
@@ -113,6 +113,10 @@ export function CubeViewport({
   }
 
   function animateMove(direction: 1 | -1) {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      void seek(step + direction)
+      return
+    }
     player?.controller.animationController.play({
       direction,
       untilBoundary: "move",
@@ -186,7 +190,7 @@ export function CubeViewport({
               className="size-10"
               aria-label={m.restart}
               title={m.restart}
-              disabled={!player || (!playing && step === 0)}
+              disabled={!player || total === 0}
               onClick={() => player?.jumpToStart({ flash: false })}
             >
               <RotateCcw aria-hidden="true" />

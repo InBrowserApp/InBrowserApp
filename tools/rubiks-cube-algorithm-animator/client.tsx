@@ -7,49 +7,73 @@ import { EXAMPLE, readAlgorithm } from "./core/algorithm"
 import type { Result } from "./core/algorithm"
 import type { Messages } from "./messages"
 import { CubeViewport } from "./viewport"
+import type { Sequence } from "./viewport"
 
-const EXAMPLE_TEXT = EXAMPLE.join(" ")
-const EXAMPLE_SEQUENCE = { moves: EXAMPLE, setup: [] }
+const EXAMPLE_DRAFT = { algorithm: EXAMPLE.join(" "), setup: "" }
+const EXAMPLE_SEQUENCE: Sequence = { moves: EXAMPLE, setup: [] }
+type Field = keyof typeof EXAMPLE_DRAFT
 
 export default function RubiksCubeAlgorithmAnimator({
   messages: m,
 }: {
   messages: Messages
 }) {
-  const [algorithm, setAlgorithm] = useState(EXAMPLE_TEXT)
-  const [setup, setSetup] = useState("")
+  const [draft, setDraft] = useState(EXAMPLE_DRAFT)
   const [sequence, setSequence] = useState(EXAMPLE_SEQUENCE)
-  const [error, setError] = useState<{
-    field: "algorithm" | "setup"
-    text: string
-  } | null>(null)
-  const algorithmInput = useRef<HTMLTextAreaElement>(null)
-  const setupInput = useRef<HTMLTextAreaElement>(null)
+  const [error, setError] = useState<{ field: Field; text: string } | null>(
+    null
+  )
+  const inputs = {
+    algorithm: useRef<HTMLTextAreaElement>(null),
+    setup: useRef<HTMLTextAreaElement>(null),
+  }
   const validationRequest = useRef(0)
   const id = useId()
+  const fields = [
+    {
+      name: "algorithm",
+      label: m.algorithm,
+      rows: 4,
+      height: "min-h-24",
+      hint: null,
+    },
+    {
+      name: "setup",
+      label: m.setup,
+      rows: 2,
+      height: "min-h-16",
+      hint: m.setupHint,
+    },
+  ] as const
 
-  function describe(result: Exclude<Result, { type: "ready" }>) {
+  function report(field: Field, result: Exclude<Result, { type: "ready" }>) {
+    let text = m.invalid
     if (result.type === "unsupported")
-      return m.unsupported.replace("{move}", result.move)
-    return result.type === "long" ? m.tooLong : m.invalid
+      text = m.unsupported.replace("{move}", result.move)
+    else if (result.type === "long") text = m.tooLong
+    setError({ field, text })
+    inputs[field].current?.focus()
+  }
+
+  function clearValidation() {
+    validationRequest.current++
+    setError(null)
   }
 
   async function apply() {
     const request = ++validationRequest.current
     try {
       const [main, initial] = await Promise.all([
-        readAlgorithm(algorithm),
-        readAlgorithm(setup),
+        readAlgorithm(draft.algorithm),
+        readAlgorithm(draft.setup),
       ])
       if (request !== validationRequest.current) return
       if (main.type !== "ready") {
-        setError({ field: "algorithm", text: describe(main) })
-        algorithmInput.current?.focus()
+        report("algorithm", main)
         return
       }
       if (initial.type !== "ready") {
-        setError({ field: "setup", text: describe(initial) })
-        setupInput.current?.focus()
+        report("setup", initial)
         return
       }
       setSequence({ moves: main.moves, setup: initial.moves })
@@ -70,71 +94,50 @@ export default function RubiksCubeAlgorithmAnimator({
           void apply()
         }}
       >
-        <div className="grid gap-2">
-          <Label htmlFor={`${id}-algorithm`}>{m.algorithm}</Label>
-          <Textarea
-            ref={algorithmInput}
-            id={`${id}-algorithm`}
-            dir="ltr"
-            rows={4}
-            spellCheck={false}
-            autoCapitalize="off"
-            autoCorrect="off"
-            aria-invalid={error?.field === "algorithm"}
-            aria-describedby={
-              error?.field === "algorithm" ? `${id}-error` : undefined
-            }
-            className="field-sizing-fixed min-h-24 resize-y font-mono text-sm"
-            value={algorithm}
-            onChange={(event) => {
-              validationRequest.current++
-              setAlgorithm(event.target.value)
-              setError(null)
-            }}
-          />
-          {error?.field === "algorithm" && (
-            <p
-              id={`${id}-error`}
-              role="alert"
-              className="text-sm text-destructive"
-            >
-              {error.text}
-            </p>
-          )}
-        </div>
-        <div className="grid gap-2">
-          <Label htmlFor={`${id}-setup`}>{m.setup}</Label>
-          <Textarea
-            ref={setupInput}
-            id={`${id}-setup`}
-            dir="ltr"
-            rows={2}
-            spellCheck={false}
-            autoCapitalize="off"
-            autoCorrect="off"
-            aria-invalid={error?.field === "setup"}
-            aria-describedby={`${id}-setup-hint${error?.field === "setup" ? ` ${id}-error` : ""}`}
-            className="field-sizing-fixed min-h-16 resize-y font-mono text-sm"
-            value={setup}
-            onChange={(event) => {
-              validationRequest.current++
-              setSetup(event.target.value)
-              setError(null)
-            }}
-          />
-          <p id={`${id}-setup-hint`} className="text-xs text-muted-foreground">
-            {m.setupHint}
-          </p>
-          {error?.field === "setup" && (
-            <p
-              id={`${id}-error`}
-              role="alert"
-              className="text-sm text-destructive"
-            >
-              {error.text}
-            </p>
-          )}
-        </div>
+        {fields.map(({ name, label, rows, height, hint }) => {
+          const fieldId = `${id}-${name}`
+          const issue = error?.field === name ? error.text : null
+          const hintId = hint ? `${fieldId}-hint` : undefined
+          const errorId = issue ? `${fieldId}-error` : undefined
+          const description = [hintId, errorId].filter(Boolean).join(" ")
+          return (
+            <div key={name} className="grid gap-2">
+              <Label htmlFor={fieldId}>{label}</Label>
+              <Textarea
+                ref={inputs[name]}
+                id={fieldId}
+                dir="ltr"
+                rows={rows}
+                spellCheck={false}
+                autoCapitalize="off"
+                autoCorrect="off"
+                aria-invalid={issue !== null}
+                aria-describedby={description || undefined}
+                className={`field-sizing-fixed ${height} resize-y font-mono text-sm`}
+                value={draft[name]}
+                onChange={(event) => {
+                  const value = event.currentTarget.value
+                  clearValidation()
+                  setDraft((previous) => ({ ...previous, [name]: value }))
+                }}
+              />
+              {hintId && (
+                <p id={hintId} className="text-xs text-muted-foreground">
+                  {hint}
+                </p>
+              )}
+              {errorId && (
+                <p
+                  id={errorId}
+                  role="alert"
+                  className="text-sm text-destructive"
+                >
+                  {issue}
+                </p>
+              )}
+            </div>
+          )
+        })}
         <div className="flex flex-wrap gap-2">
           <Button type="submit">
             <Check aria-hidden="true" />
@@ -144,11 +147,9 @@ export default function RubiksCubeAlgorithmAnimator({
             type="button"
             variant="outline"
             onClick={() => {
-              validationRequest.current++
-              setAlgorithm(EXAMPLE_TEXT)
-              setSetup("")
+              clearValidation()
+              setDraft(EXAMPLE_DRAFT)
               setSequence({ ...EXAMPLE_SEQUENCE })
-              setError(null)
             }}
           >
             <Box aria-hidden="true" />

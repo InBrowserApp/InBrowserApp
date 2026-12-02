@@ -2744,7 +2744,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "misc",
-    name: "Rubik’s Cube Algorithm Animator",
+    name: "הדמיית אלגוריתמים לקובייה הונגרית",
     slug: "rubiks-cube-algorithm-animator",
   },
   {
