@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Videos auswählen",
+  "changeFile": "Videos hinzufügen",
+  "dropHint": "oder Clips hierher ziehen",
+  "privacy": "Deine Videos bleiben auf diesem Gerät.",
+  "selected": "Ausgewählte Videos",
+  "order": "Wiedergabereihenfolge",
+  "orderHint": "Verschiebe die Clips nach oben oder unten. Der erste Clip bestimmt das Seitenverhältnis der MP4-Datei.",
+  "moveUp": "{file} nach oben verschieben",
+  "moveDown": "{file} nach unten verschieben",
+  "remove": "{file} entfernen",
+  "addAnother": "Füge ein weiteres Video hinzu, um die Clips zusammenzufügen.",
+  "merge": "Videos zusammenfügen",
+  "working": "Videos werden zusammengefügt…",
+  "progress": "Clip {current} von {total} wird verarbeitet…",
+  "cancel": "Abbrechen",
+  "ready": "Die zusammengefügte MP4-Datei ist fertig",
+  "preview": "Vorschau des zusammengefügten Videos",
+  "download": "MP4 herunterladen",
+  "clipError": "{file} konnte nicht verarbeitet werden. Entferne diesen Clip oder wähle eine andere Datei.",
+  "failed": "Die MP4-Datei konnte nicht fertiggestellt werden. Versuche es mit weniger oder kürzeren Clips."
+}

@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Wybierz filmy",
+  "changeFile": "Dodaj filmy",
+  "dropHint": "lub przeciągnij tutaj klipy",
+  "privacy": "Filmy pozostają na Twoim urządzeniu.",
+  "selected": "Wybrane filmy",
+  "order": "Kolejność odtwarzania",
+  "orderHint": "Przesuwaj klipy w górę lub w dół. Pierwszy klip wyznacza proporcje obrazu w MP4.",
+  "moveUp": "Przesuń {file} w górę",
+  "moveDown": "Przesuń {file} w dół",
+  "remove": "Usuń {file}",
+  "addAnother": "Dodaj jeszcze jeden film do połączenia.",
+  "merge": "Połącz filmy",
+  "working": "Łączenie filmów…",
+  "progress": "Przetwarzanie klipu {current} z {total}…",
+  "cancel": "Anuluj",
+  "ready": "Połączony plik MP4 jest gotowy",
+  "preview": "Podgląd połączonego filmu",
+  "download": "Pobierz MP4",
+  "clipError": "Nie udało się przetworzyć pliku {file}. Usuń ten klip lub wybierz inny plik.",
+  "failed": "Nie udało się zapisać pliku MP4. Spróbuj połączyć mniej klipów lub użyć krótszych nagrań."
+}

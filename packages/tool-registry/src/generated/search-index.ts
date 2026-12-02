@@ -85287,6 +85287,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "video-merger",
+    category: "video",
+    icon: "merge",
+    tags: [
+      "video",
+      "merge",
+      "join",
+      "combine",
+      "concatenate",
+      "clips",
+      "mp4",
+      "mov",
+      "webm",
+      "mkv",
+    ],
+    locales: {
+      ar: {
+        name: "دمج الفيديوهات",
+        description:
+          "ادمج مقاطع MP4 وMOV وWebM وMKV في ملف MP4 واحد داخل متصفحك. حدّد ترتيب التشغيل، ثم عاين الفيديو المدمج ونزّله.",
+      },
+      de: {
+        name: "Videos zusammenfügen",
+        description:
+          "Füge MP4-, MOV-, WebM- und MKV-Clips im Browser zu einer MP4-Datei zusammen. Lege die Reihenfolge fest, spiele die Vorschau ab und lade das Video herunter.",
+      },
+      en: {
+        name: "Video Merger",
+        description:
+          "Merge MP4, MOV, WebM, and MKV clips into one MP4 in your browser. Set the playback order, preview the joined video, and download it.",
+      },
+      es: {
+        name: "Unir videos",
+        description:
+          "Une clips MP4, MOV, WebM y MKV en un solo MP4 desde tu navegador. Elige el orden de reproducción, previsualiza el video y descárgalo.",
+      },
+      fr: {
+        name: "Fusionner des vidéos",
+        description:
+          "Fusionnez des clips MP4, MOV, WebM et MKV en un seul MP4 dans votre navigateur. Choisissez l’ordre de lecture, regardez l’aperçu et téléchargez la vidéo.",
+      },
+      he: {
+        name: "מיזוג סרטונים",
+        description:
+          "מזגו קטעי MP4, MOV, WebM ו-MKV לקובץ MP4 אחד בדפדפן. קבעו את סדר ההפעלה, צפו בתוצאה והורידו את הסרטון המאוחד.",
+      },
+      hi: {
+        name: "वीडियो मर्जर",
+        description:
+          "ब्राउज़र में MP4, MOV, WebM और MKV क्लिप को जोड़कर एक MP4 बनाएँ। क्लिप का क्रम तय करें, तैयार वीडियो का पूर्वावलोकन करें और उसे डाउनलोड करें।",
+      },
+      id: {
+        name: "Penggabung Video",
+        description:
+          "Gabungkan klip MP4, MOV, WebM, dan MKV menjadi satu MP4 di browser. Atur urutan pemutaran, lihat pratinjau video gabungan, lalu unduh hasilnya.",
+      },
+      it: {
+        name: "Unisci video",
+        description:
+          "Unisci clip MP4, MOV, WebM e MKV in un unico MP4 nel browser. Scegli l’ordine di riproduzione, guarda l’anteprima e scarica il video.",
+      },
+      ja: {
+        name: "動画結合",
+        description:
+          "MP4、MOV、WebM、MKVの動画をブラウザーで1本のMP4に結合できます。再生順を指定し、結合した動画をプレビューしてダウンロードできます。",
+      },
+      ko: {
+        name: "동영상 합치기",
+        description:
+          "MP4, MOV, WebM, MKV 클립을 브라우저에서 하나의 MP4로 합치세요. 재생 순서를 정하고, 합친 동영상을 미리 본 뒤 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penggabung Video",
+        description:
+          "Gabungkan klip MP4, MOV, WebM dan MKV menjadi satu MP4 dalam pelayar. Tetapkan susunan main balik, pratonton video yang digabungkan, kemudian muat turun hasilnya.",
+      },
+      nl: {
+        name: "Video’s samenvoegen",
+        description:
+          "Voeg MP4-, MOV-, WebM- en MKV-fragmenten samen tot één MP4-bestand in je browser. Bepaal de afspeelvolgorde, bekijk het resultaat en download de video.",
+      },
+      no: {
+        name: "Slå sammen videoer",
+        description:
+          "Slå sammen MP4-, MOV-, WebM- og MKV-klipp til én MP4-fil i nettleseren. Velg avspillingsrekkefølge, forhåndsvis resultatet og last ned videoen.",
+      },
+      pl: {
+        name: "Łączenie wideo",
+        description:
+          "Połącz klipy MP4, MOV, WebM i MKV w jeden plik MP4 w przeglądarce. Ustaw kolejność, obejrzyj podgląd połączonego filmu i pobierz plik.",
+      },
+      pt: {
+        name: "Juntar vídeos",
+        description:
+          "Junte clipes MP4, MOV, WebM e MKV em um só MP4 no navegador. Defina a ordem de reprodução, assista à prévia e baixe o vídeo.",
+      },
+      ru: {
+        name: "Объединение видео",
+        description:
+          "Объединяйте видео MP4, MOV, WebM и MKV в один MP4 в браузере. Расставьте ролики по порядку, просмотрите результат и скачайте файл.",
+      },
+      sv: {
+        name: "Slå ihop videor",
+        description:
+          "Slå ihop MP4-, MOV-, WebM- och MKV-klipp till en MP4-fil i webbläsaren. Bestäm uppspelningsordningen, förhandsvisa resultatet och ladda ned videon.",
+      },
+      th: {
+        name: "รวมวิดีโอ",
+        description:
+          "ต่อคลิป MP4, MOV, WebM และ MKV เป็นไฟล์ MP4 เดียวในเบราว์เซอร์ จัดลำดับการเล่น ดูตัวอย่าง แล้วดาวน์โหลดวิดีโอที่รวมแล้ว",
+      },
+      tr: {
+        name: "Video Birleştirici",
+        description:
+          "MP4, MOV, WebM ve MKV kliplerini tarayıcınızda tek bir MP4 dosyasında birleştirin. Oynatma sırasını belirleyin, sonucu önizleyin ve indirin.",
+      },
+      vi: {
+        name: "Ghép video",
+        description:
+          "Ghép các đoạn video MP4, MOV, WebM và MKV thành một tệp MP4 ngay trong trình duyệt. Sắp xếp thứ tự phát, xem trước kết quả rồi tải xuống.",
+      },
+      "zh-CN": {
+        name: "视频拼接",
+        description:
+          "在浏览器中将 MP4、MOV、WebM 或 MKV 片段按指定顺序拼接成一个 MP4。预览合并效果，再下载完整视频。",
+      },
+      "zh-TW": {
+        name: "影片合併",
+        description:
+          "在瀏覽器中將 MP4、MOV、WebM 或 MKV 片段按指定順序合併成一部 MP4。預覽合併結果後，即可下載完整影片。",
+      },
+    },
+  },
+  {
     slug: "video-subtitle-generator",
     category: "video",
     secondaryCategories: ["text"],

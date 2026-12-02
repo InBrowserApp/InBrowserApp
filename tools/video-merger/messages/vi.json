@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Chọn video",
+  "changeFile": "Thêm video",
+  "dropHint": "hoặc thả các đoạn video vào đây",
+  "privacy": "Video luôn ở trên thiết bị của bạn.",
+  "selected": "Video đã chọn",
+  "order": "Thứ tự phát",
+  "orderHint": "Di chuyển các đoạn lên hoặc xuống để sắp xếp. Đoạn đầu tiên quyết định tỷ lệ khung hình của MP4.",
+  "moveUp": "Đưa {file} lên",
+  "moveDown": "Đưa {file} xuống",
+  "remove": "Xóa {file}",
+  "addAnother": "Thêm một video nữa để ghép.",
+  "merge": "Ghép video",
+  "working": "Đang ghép video…",
+  "progress": "Đang xử lý đoạn {current} trên {total}…",
+  "cancel": "Hủy",
+  "ready": "Đã ghép xong tệp MP4",
+  "preview": "Xem trước video đã ghép",
+  "download": "Tải MP4",
+  "clipError": "Không thể xử lý {file}. Hãy xóa đoạn này hoặc chọn tệp khác.",
+  "failed": "Không thể hoàn tất tệp MP4. Hãy thử ghép ít đoạn hơn hoặc chọn các đoạn ngắn hơn."
+}

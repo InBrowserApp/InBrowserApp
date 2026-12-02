@@ -61182,6 +61182,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "video-merger",
+    language: "ar",
+  },
+  {
+    slug: "video-merger",
+    language: "de",
+  },
+  {
+    slug: "video-merger",
+    language: "en",
+  },
+  {
+    slug: "video-merger",
+    language: "es",
+  },
+  {
+    slug: "video-merger",
+    language: "fr",
+  },
+  {
+    slug: "video-merger",
+    language: "he",
+  },
+  {
+    slug: "video-merger",
+    language: "hi",
+  },
+  {
+    slug: "video-merger",
+    language: "id",
+  },
+  {
+    slug: "video-merger",
+    language: "it",
+  },
+  {
+    slug: "video-merger",
+    language: "ja",
+  },
+  {
+    slug: "video-merger",
+    language: "ko",
+  },
+  {
+    slug: "video-merger",
+    language: "ms",
+  },
+  {
+    slug: "video-merger",
+    language: "nl",
+  },
+  {
+    slug: "video-merger",
+    language: "no",
+  },
+  {
+    slug: "video-merger",
+    language: "pl",
+  },
+  {
+    slug: "video-merger",
+    language: "pt",
+  },
+  {
+    slug: "video-merger",
+    language: "ru",
+  },
+  {
+    slug: "video-merger",
+    language: "sv",
+  },
+  {
+    slug: "video-merger",
+    language: "th",
+  },
+  {
+    slug: "video-merger",
+    language: "tr",
+  },
+  {
+    slug: "video-merger",
+    language: "vi",
+  },
+  {
+    slug: "video-merger",
+    language: "zh-CN",
+  },
+  {
+    slug: "video-merger",
+    language: "zh-TW",
+  },
+  {
     slug: "video-subtitle-generator",
     language: "ar",
   },

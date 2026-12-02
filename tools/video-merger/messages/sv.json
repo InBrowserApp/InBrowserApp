@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Välj videor",
+  "changeFile": "Lägg till videor",
+  "dropHint": "eller släpp klipp här",
+  "privacy": "Videorna stannar på den här enheten.",
+  "selected": "Valda videor",
+  "order": "Uppspelningsordning",
+  "orderHint": "Flytta klippen uppåt eller nedåt för att ändra ordningen. Det första klippet bestämmer MP4-filens bildförhållande.",
+  "moveUp": "Flytta upp {file}",
+  "moveDown": "Flytta ned {file}",
+  "remove": "Ta bort {file}",
+  "addAnother": "Lägg till ytterligare en video för att slå ihop klippen.",
+  "merge": "Slå ihop videor",
+  "working": "Slår ihop videor…",
+  "progress": "Bearbetar klipp {current} av {total}…",
+  "cancel": "Avbryt",
+  "ready": "Den sammanslagna MP4-filen är klar",
+  "preview": "Förhandsvisning av sammanslagen video",
+  "download": "Ladda ned MP4",
+  "clipError": "Det gick inte att bearbeta {file}. Ta bort klippet eller välj en annan fil.",
+  "failed": "Det gick inte att slutföra MP4-filen. Prova att slå ihop färre eller kortare klipp."
+}
