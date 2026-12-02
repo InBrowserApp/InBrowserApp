@@ -3308,6 +3308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "x509-certificate-chain-analyzer",
   },
   {
+    category: "misc",
+    name: "中国象棋棋盘编辑器",
+    slug: "xiangqi-board-editor",
+  },
+  {
     category: "spreadsheet",
     name: "XLS 转 XLSX 转换器",
     slug: "xls-to-xlsx-converter",

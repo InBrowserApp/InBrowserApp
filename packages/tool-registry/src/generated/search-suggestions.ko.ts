@@ -3308,6 +3308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "x509-certificate-chain-analyzer",
   },
   {
+    category: "misc",
+    name: "샹치(중국 장기) 판 편집기",
+    slug: "xiangqi-board-editor",
+  },
+  {
     category: "spreadsheet",
     name: "XLS → XLSX 변환기",
     slug: "xls-to-xlsx-converter",

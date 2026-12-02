@@ -3308,6 +3308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "x509-certificate-chain-analyzer",
   },
   {
+    category: "misc",
+    name: "Editor Papan Catur Cina (Xiangqi)",
+    slug: "xiangqi-board-editor",
+  },
+  {
     category: "spreadsheet",
     name: "Konverter XLS ke XLSX",
     slug: "xls-to-xlsx-converter",

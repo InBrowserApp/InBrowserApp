@@ -1,0 +1,4 @@
+{
+  "name": "Editor della scacchiera di xiangqi",
+  "description": "Componi una posizione di scacchi cinesi, importa o copia la FEN di xiangqi ed esporta il diagramma in PNG nell’orientamento che preferisci."
+}

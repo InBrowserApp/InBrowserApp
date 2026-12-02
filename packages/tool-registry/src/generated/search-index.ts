@@ -84709,6 +84709,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "xiangqi-board-editor",
+    category: "misc",
+    icon: "chess-rook",
+    tags: [
+      "xiangqi",
+      "chinese chess",
+      "cờ tướng",
+      "position",
+      "diagram",
+      "FEN",
+      "PNG",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر رقعة الشطرنج الصيني",
+        description:
+          "رتّب القطع في الشطرنج الصيني (شيانغ تشي)، واستورد وضعية بصيغة FEN أو انسخها، ثم صدّر الرقعة كصورة PNG من جهة الأحمر أو الأسود.",
+      },
+      de: {
+        name: "Xiangqi-Bretteditor",
+        description:
+          "Baue eine Stellung im chinesischen Schach auf, lade oder kopiere Xiangqi-FEN und speichere ein PNG-Diagramm mit Rot oder Schwarz unten.",
+      },
+      en: {
+        name: "Xiangqi Board Editor",
+        description:
+          "Arrange a Chinese chess position, import or copy Xiangqi FEN, and export the flipped or upright board as a PNG diagram.",
+      },
+      es: {
+        name: "Editor de tablero de ajedrez chino (xiangqi)",
+        description:
+          "Prepara una posición de ajedrez chino, importa o copia su FEN de xiangqi y exporta el diagrama del tablero en PNG con la orientación que elijas.",
+      },
+      fr: {
+        name: "Éditeur de positions de xiangqi",
+        description:
+          "Composez une position d’échecs chinois, importez ou copiez sa notation FEN de xiangqi et exportez un diagramme PNG dans l’orientation de votre choix.",
+      },
+      he: {
+        name: "עורך לוח שחמט סיני (שיאנג־צ׳י)",
+        description:
+          "סדרו עמדה בשחמט סיני, ייבאו או העתיקו FEN ושמרו תרשים PNG של הלוח כשהאדום או השחור בתחתית.",
+      },
+      hi: {
+        name: "चीनी शतरंज बोर्ड एडिटर (Xiangqi)",
+        description:
+          "चीनी शतरंज की स्थिति बनाएँ, Xiangqi FEN आयात या कॉपी करें और बोर्ड को सामान्य या पलटे हुए रूप में PNG चित्र के तौर पर सहेजें।",
+      },
+      id: {
+        name: "Editor Papan Catur Cina (Xiangqi)",
+        description:
+          "Atur posisi catur Cina, impor atau salin FEN Xiangqi, lalu ekspor diagram papan sebagai PNG dari sisi merah atau hitam.",
+      },
+      it: {
+        name: "Editor della scacchiera di xiangqi",
+        description:
+          "Componi una posizione di scacchi cinesi, importa o copia la FEN di xiangqi ed esporta il diagramma in PNG nell’orientamento che preferisci.",
+      },
+      ja: {
+        name: "シャンチー（中国将棋）盤面エディター",
+        description:
+          "シャンチーの局面を作成し、FEN の読み込みやコピーができます。盤の向きを選んで、局面図を PNG 画像として書き出せます。",
+      },
+      ko: {
+        name: "샹치(중국 장기) 판 편집기",
+        description:
+          "샹치의 기물을 배치하고 샹치 FEN을 불러오거나 복사하세요. 원하는 방향으로 판을 놓고 국면을 PNG 이미지로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Papan Catur Cina (Xiangqi)",
+        description:
+          "Susun kedudukan catur Cina, import atau salin FEN Xiangqi, dan eksport gambar rajah papan sebagai PNG dari sisi merah atau hitam.",
+      },
+      nl: {
+        name: "Xiangqi-bordeditor",
+        description:
+          "Zet een stelling voor Chinees schaken op, importeer of kopieer Xiangqi-FEN en sla een PNG-diagram op met rood of zwart onderaan.",
+      },
+      no: {
+        name: "Rediger Xiangqi-brett",
+        description:
+          "Sett opp en stilling i kinesisk sjakk, importer eller kopier Xiangqi-FEN og lagre et PNG-diagram med rød eller svart side nederst.",
+      },
+      pl: {
+        name: "Edytor planszy do szachów chińskich",
+        description:
+          "Ustaw pozycję w szachach chińskich (xiangqi), wczytaj lub skopiuj zapis FEN i zapisz diagram PNG z wybraną stroną u dołu.",
+      },
+      pt: {
+        name: "Editor de tabuleiro de xadrez chinês (xiangqi)",
+        description:
+          "Monte uma posição de xadrez chinês, importe ou copie a FEN de xiangqi e exporte o diagrama do tabuleiro em PNG com a orientação que preferir.",
+      },
+      ru: {
+        name: "Редактор доски сянци",
+        description:
+          "Расставьте фигуры для китайских шахмат, загрузите или скопируйте позицию в формате FEN и сохраните диаграмму PNG с красными или чёрными внизу.",
+      },
+      sv: {
+        name: "Brädeditor för Xiangqi",
+        description:
+          "Skapa en ställning i kinesiskt schack, läs in eller kopiera Xiangqi-FEN och spara ett PNG-diagram med röd eller svart sida nedtill.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขกระดานหมากรุกจีน (Xiangqi)",
+        description:
+          "จัดตำแหน่งหมากรุกจีน นำเข้าหรือคัดลอก FEN ของ Xiangqi และส่งออกภาพกระดานเป็น PNG โดยเลือกให้ฝ่ายแดงหรือฝ่ายดำอยู่ด้านล่างได้",
+      },
+      tr: {
+        name: "Xiangqi Tahtası Düzenleyicisi",
+        description:
+          "Çin satrancı konumu oluşturun, Xiangqi FEN kodu yükleyin veya kopyalayın ve tahtayı istediğiniz yönde PNG diyagramı olarak kaydedin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa bàn cờ tướng",
+        description:
+          "Sắp xếp thế cờ tướng, nhập hoặc sao chép FEN và xuất sơ đồ bàn cờ dưới dạng PNG theo hướng ban đầu hoặc sau khi lật bàn.",
+      },
+      "zh-CN": {
+        name: "中国象棋棋盘编辑器",
+        description:
+          "摆设中国象棋局面，导入或复制象棋 FEN，并将正向或翻转后的棋盘导出为 PNG 棋图。",
+      },
+      "zh-TW": {
+        name: "中國象棋棋盤編輯器",
+        description:
+          "擺設中國象棋局面，匯入或複製象棋 FEN，並將原方向或翻轉後的棋盤匯出為 PNG 棋圖。",
+      },
+    },
+  },
+  {
     slug: "xls-to-xlsx-converter",
     category: "spreadsheet",
     icon: "file-text",

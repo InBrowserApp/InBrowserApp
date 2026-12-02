@@ -1,0 +1,4 @@
+{
+  "name": "Xiangqi Board Editor",
+  "description": "Arrange a Chinese chess position, import or copy Xiangqi FEN, and export the flipped or upright board as a PNG diagram."
+}

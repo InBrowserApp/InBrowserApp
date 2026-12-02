@@ -1,0 +1,4 @@
+{
+  "name": "Editor de tablero de ajedrez chino (xiangqi)",
+  "description": "Prepara una posición de ajedrez chino, importa o copia su FEN de xiangqi y exporta el diagrama del tablero en PNG con la orientación que elijas."
+}
