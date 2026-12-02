@@ -1,3 +1,6 @@
+# Serve the current sitemap index at the legacy sitemap URL as well.
+/sitemap.xml /sitemap-index.xml 200
+
 /tools/doc-viewer/ /tools/microsoft-word-viewer/ 301
 /tools/docx-viewer/ /tools/microsoft-word-viewer/ 301
 /tools/doc-to-pdf-converter/ /tools/microsoft-word-to-pdf-converter/ 301
