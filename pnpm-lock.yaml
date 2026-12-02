@@ -1450,6 +1450,7 @@ patchedDependencies:
   pst-extractor@1.12.0: ee34e8a5a1d302df017bcf193c98d8fc0315ecae3f0781bb5118ac2dcda4fe52
   rork-plist@0.7.0: 17092b8fe40b359a5cad6d863d254640c53b55418ef6d218b1685272ec20099c
   rtf-viewer@1.3.1: 734830adc8d033bcf48cd7b360822e1850f1818ebbd2c2582a7a52637a3d7f3d
+  seek-bzip@2.0.0: e149d5e104a14f51c4209522fe195226c18b17f09e022561462929042e04b4e9
   svg-to-pdfkit@0.1.8: fde2592c0a5c95d5aabe64c24348330175141cca29e89ca97e5368967e34000d
   xlsx@0.20.3: d9677d06ef4ec9a0741c152b150cf16ab54f41d20e2cd5ebe11efc1ce8827e79
 
@@ -1655,7 +1656,7 @@ importers:
     dependencies:
       seek-bzip:
         specifier: 'catalog:'
-        version: 2.0.0
+        version: 2.0.0(patch_hash=e149d5e104a14f51c4209522fe195226c18b17f09e022561462929042e04b4e9)
     devDependencies:
       vitest:
         specifier: 'catalog:'
@@ -42261,7 +42262,7 @@ snapshots:
 
   scheduler@0.28.0: {}
 
-  seek-bzip@2.0.0:
+  seek-bzip@2.0.0(patch_hash=e149d5e104a14f51c4209522fe195226c18b17f09e022561462929042e04b4e9):
     dependencies:
       commander: 6.2.1
 
