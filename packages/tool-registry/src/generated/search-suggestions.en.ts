@@ -3379,6 +3379,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Video Crop and Rotate",
+    slug: "video-cropper",
+  },
+  {
+    category: "video",
     name: "Video Frame Extractor",
     slug: "video-frame-extractor",
   },

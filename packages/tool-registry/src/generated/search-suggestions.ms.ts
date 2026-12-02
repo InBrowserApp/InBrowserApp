@@ -3379,6 +3379,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Pangkas Bingkai dan Putar Video",
+    slug: "video-cropper",
+  },
+  {
+    category: "video",
     name: "Pengekstrak Bingkai Video",
     slug: "video-frame-extractor",
   },

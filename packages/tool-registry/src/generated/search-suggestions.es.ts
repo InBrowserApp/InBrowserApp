@@ -3379,6 +3379,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Recortar encuadre y girar video",
+    slug: "video-cropper",
+  },
+  {
+    category: "video",
     name: "Extractor de fotogramas de video",
     slug: "video-frame-extractor",
   },

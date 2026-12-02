@@ -88416,6 +88416,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["video-trimmer", "media-info-viewer"],
   },
   {
+    slug: "video-cropper",
+    category: "video",
+    icon: "crop",
+    tags: [
+      "video",
+      "crop",
+      "rotate",
+      "frame",
+      "aspect ratio",
+      "mp4",
+      "portrait",
+      "landscape",
+    ],
+    locales: {
+      ar: {
+        name: "اقتصاص إطار الفيديو وتدويره",
+        description:
+          "اقتصص الصورة الظاهرة في فيديو MP4 أو MOV أو WebM، ودوّرها بزاوية 90° في كل مرة، ثم نزّل ملف MP4. اختر اقتصاصًا مربعًا أو عموديًا أو أفقيًا أو حرًا في متصفحك.",
+      },
+      de: {
+        name: "Videobild zuschneiden und drehen",
+        description:
+          "Schneide den sichtbaren Bildausschnitt eines MP4-, MOV- oder WebM-Videos zu, drehe das Bild in 90°-Schritten und lade es als MP4 herunter. Wähle direkt im Browser Hochformat, Querformat, Quadrat oder einen freien Ausschnitt.",
+      },
+      en: {
+        name: "Video Crop and Rotate",
+        description:
+          "Crop the visible frame of an MP4, MOV, or WebM video, rotate it in 90° steps, and download an MP4. Choose a square, portrait, landscape, or free crop in your browser.",
+      },
+      es: {
+        name: "Recortar encuadre y girar video",
+        description:
+          "Recorta el encuadre de un video MP4, MOV o WebM, gíralo en pasos de 90° y descarga el MP4. Elige un encuadre cuadrado, vertical, horizontal o libre desde tu navegador.",
+      },
+      fr: {
+        name: "Recadrer et faire pivoter une vidéo",
+        description:
+          "Recadrez une vidéo MP4, MOV ou WebM, faites-la pivoter par quarts de tour et téléchargez le MP4. Choisissez un cadrage carré, vertical, horizontal ou libre dans votre navigateur.",
+      },
+      he: {
+        name: "חיתוך המסגרת וסיבוב הווידאו",
+        description:
+          "חתכו את התמונה בתוך סרטון MP4, MOV או WebM, סובבו אותה בקפיצות של 90° והורידו MP4. בחרו חיתוך ריבועי, אנכי, אופקי או חופשי בדפדפן.",
+      },
+      hi: {
+        name: "वीडियो क्रॉप और रोटेट करें",
+        description:
+          "MP4, MOV या WebM वीडियो के दिखने वाले हिस्से को क्रॉप करें, उसे 90° के चरणों में घुमाएँ और MP4 डाउनलोड करें। ब्राउज़र में वर्गाकार, पोर्ट्रेट, लैंडस्केप या मनचाहा क्रॉप चुनें।",
+      },
+      id: {
+        name: "Potong Bingkai dan Putar Video",
+        description:
+          "Potong area gambar video MP4, MOV, atau WebM, putar dalam kelipatan 90°, lalu unduh MP4. Pilih potongan persegi, vertikal, horizontal, atau bebas di browser.",
+      },
+      it: {
+        name: "Ritaglia e ruota video",
+        description:
+          "Ritaglia l’inquadratura di un video MP4, MOV o WebM, ruotalo di 90° alla volta e scarica un MP4. Nel browser puoi scegliere un ritaglio quadrato, verticale, orizzontale o libero.",
+      },
+      ja: {
+        name: "動画の画面切り抜き・回転",
+        description:
+          "MP4、MOV、WebM動画の画面を切り抜き、90°ずつ回転してMP4でダウンロードできます。正方形、縦長、横長、自由な範囲をブラウザーで選べます。",
+      },
+      ko: {
+        name: "동영상 화면 자르기 및 회전",
+        description:
+          "브라우저에서 MP4, MOV, WebM 동영상의 화면을 자르고 90°씩 회전한 뒤 MP4로 다운로드하세요. 정사각형, 세로, 가로 또는 자유 비율로 자를 수 있습니다.",
+      },
+      ms: {
+        name: "Pangkas Bingkai dan Putar Video",
+        description:
+          "Pangkas bahagian gambar video MP4, MOV atau WebM, putar dalam langkah 90°, kemudian muat turun MP4. Pilih pangkasan segi empat sama, menegak, mendatar atau bebas dalam pelayar.",
+      },
+      nl: {
+        name: "Videobeeld bijsnijden en draaien",
+        description:
+          "Snijd het beeld van een MP4-, MOV- of WebM-video bij, draai het in stappen van 90° en download een MP4. Kies een vierkante, staande, liggende of vrije uitsnede in je browser.",
+      },
+      no: {
+        name: "Beskjær og roter video",
+        description:
+          "Beskjær bildet i en MP4-, MOV- eller WebM-video, roter det i trinn på 90°, og last ned en MP4-fil. Velg kvadratisk, stående, liggende eller fri beskjæring i nettleseren.",
+      },
+      pl: {
+        name: "Kadrowanie i obracanie wideo",
+        description:
+          "Kadruj i obracaj obraz w plikach MP4, MOV lub WebM w przeglądarce. Wybierz obrót co 90° oraz kadr kwadratowy, pionowy, poziomy lub o dowolnych proporcjach i pobierz MP4.",
+      },
+      pt: {
+        name: "Recortar o enquadramento e girar vídeo",
+        description:
+          "Recorte o enquadramento de um vídeo MP4, MOV ou WebM, gire a imagem em passos de 90° e baixe um MP4. Escolha um recorte quadrado, vertical, horizontal ou livre no navegador.",
+      },
+      ru: {
+        name: "Кадрирование и поворот видео",
+        description:
+          "Кадрируйте видео MP4, MOV или WebM, поворачивайте его на 90° и скачивайте MP4. Выберите квадратный, вертикальный, горизонтальный кадр или свои пропорции прямо в браузере.",
+      },
+      sv: {
+        name: "Beskär och rotera video",
+        description:
+          "Beskär bilden i en MP4-, MOV- eller WebM-video, rotera den i steg om 90° och ladda ned en MP4-fil. Välj kvadratisk, stående, liggande eller fri beskärning i webbläsaren.",
+      },
+      th: {
+        name: "ครอบตัดและหมุนวิดีโอ",
+        description:
+          "ครอบตัดภาพในวิดีโอ MP4, MOV หรือ WebM หมุนครั้งละ 90° แล้วดาวน์โหลด MP4 เลือกพื้นที่ครอบตัดแบบสี่เหลี่ยมจัตุรัส แนวตั้ง แนวนอน หรืออิสระในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Video Kadrajını Kırpma ve Döndürme",
+        description:
+          "MP4, MOV veya WebM videonuzun görünen alanını kırpın, 90° adımlarla döndürün ve MP4 olarak indirin. Tarayıcınızda kare, dikey, yatay veya serbest kırpma seçin.",
+      },
+      vi: {
+        name: "Cắt khung hình và xoay video",
+        description:
+          "Cắt khung hình của video MP4, MOV hoặc WebM, xoay từng góc 90° rồi tải tệp MP4. Chọn khung vuông, dọc, ngang hoặc tự do ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "视频画面裁剪与旋转",
+        description:
+          "在浏览器中裁剪 MP4、MOV 或 WebM 的画面，按 90° 旋转并下载 MP4。可选正方形、竖屏、横屏或自由裁剪。",
+      },
+      "zh-TW": {
+        name: "影片畫面裁剪與旋轉",
+        description:
+          "在瀏覽器中裁剪 MP4、MOV 或 WebM 的畫面，每次旋轉 90°，再下載 MP4。可選擇正方形、直式、橫式或自由裁剪。",
+      },
+    },
+    relatedGroups: ["video-editing"],
+    relatedTools: ["video-trimmer", "image-cropper", "video-merger"],
+  },
+  {
     slug: "video-frame-extractor",
     category: "video",
     secondaryCategories: ["image"],
@@ -180910,6 +181044,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["video-editing"],
     relatedTools: ["video-trimmer", "media-info-viewer"],
+  },
+  "video-cropper": {
+    slug: "video-cropper",
+    category: "video",
+    icon: "crop",
+    tags: [
+      "video",
+      "crop",
+      "rotate",
+      "frame",
+      "aspect ratio",
+      "mp4",
+      "portrait",
+      "landscape",
+    ],
+    locales: {
+      ar: {
+        name: "اقتصاص إطار الفيديو وتدويره",
+        description:
+          "اقتصص الصورة الظاهرة في فيديو MP4 أو MOV أو WebM، ودوّرها بزاوية 90° في كل مرة، ثم نزّل ملف MP4. اختر اقتصاصًا مربعًا أو عموديًا أو أفقيًا أو حرًا في متصفحك.",
+      },
+      de: {
+        name: "Videobild zuschneiden und drehen",
+        description:
+          "Schneide den sichtbaren Bildausschnitt eines MP4-, MOV- oder WebM-Videos zu, drehe das Bild in 90°-Schritten und lade es als MP4 herunter. Wähle direkt im Browser Hochformat, Querformat, Quadrat oder einen freien Ausschnitt.",
+      },
+      en: {
+        name: "Video Crop and Rotate",
+        description:
+          "Crop the visible frame of an MP4, MOV, or WebM video, rotate it in 90° steps, and download an MP4. Choose a square, portrait, landscape, or free crop in your browser.",
+      },
+      es: {
+        name: "Recortar encuadre y girar video",
+        description:
+          "Recorta el encuadre de un video MP4, MOV o WebM, gíralo en pasos de 90° y descarga el MP4. Elige un encuadre cuadrado, vertical, horizontal o libre desde tu navegador.",
+      },
+      fr: {
+        name: "Recadrer et faire pivoter une vidéo",
+        description:
+          "Recadrez une vidéo MP4, MOV ou WebM, faites-la pivoter par quarts de tour et téléchargez le MP4. Choisissez un cadrage carré, vertical, horizontal ou libre dans votre navigateur.",
+      },
+      he: {
+        name: "חיתוך המסגרת וסיבוב הווידאו",
+        description:
+          "חתכו את התמונה בתוך סרטון MP4, MOV או WebM, סובבו אותה בקפיצות של 90° והורידו MP4. בחרו חיתוך ריבועי, אנכי, אופקי או חופשי בדפדפן.",
+      },
+      hi: {
+        name: "वीडियो क्रॉप और रोटेट करें",
+        description:
+          "MP4, MOV या WebM वीडियो के दिखने वाले हिस्से को क्रॉप करें, उसे 90° के चरणों में घुमाएँ और MP4 डाउनलोड करें। ब्राउज़र में वर्गाकार, पोर्ट्रेट, लैंडस्केप या मनचाहा क्रॉप चुनें।",
+      },
+      id: {
+        name: "Potong Bingkai dan Putar Video",
+        description:
+          "Potong area gambar video MP4, MOV, atau WebM, putar dalam kelipatan 90°, lalu unduh MP4. Pilih potongan persegi, vertikal, horizontal, atau bebas di browser.",
+      },
+      it: {
+        name: "Ritaglia e ruota video",
+        description:
+          "Ritaglia l’inquadratura di un video MP4, MOV o WebM, ruotalo di 90° alla volta e scarica un MP4. Nel browser puoi scegliere un ritaglio quadrato, verticale, orizzontale o libero.",
+      },
+      ja: {
+        name: "動画の画面切り抜き・回転",
+        description:
+          "MP4、MOV、WebM動画の画面を切り抜き、90°ずつ回転してMP4でダウンロードできます。正方形、縦長、横長、自由な範囲をブラウザーで選べます。",
+      },
+      ko: {
+        name: "동영상 화면 자르기 및 회전",
+        description:
+          "브라우저에서 MP4, MOV, WebM 동영상의 화면을 자르고 90°씩 회전한 뒤 MP4로 다운로드하세요. 정사각형, 세로, 가로 또는 자유 비율로 자를 수 있습니다.",
+      },
+      ms: {
+        name: "Pangkas Bingkai dan Putar Video",
+        description:
+          "Pangkas bahagian gambar video MP4, MOV atau WebM, putar dalam langkah 90°, kemudian muat turun MP4. Pilih pangkasan segi empat sama, menegak, mendatar atau bebas dalam pelayar.",
+      },
+      nl: {
+        name: "Videobeeld bijsnijden en draaien",
+        description:
+          "Snijd het beeld van een MP4-, MOV- of WebM-video bij, draai het in stappen van 90° en download een MP4. Kies een vierkante, staande, liggende of vrije uitsnede in je browser.",
+      },
+      no: {
+        name: "Beskjær og roter video",
+        description:
+          "Beskjær bildet i en MP4-, MOV- eller WebM-video, roter det i trinn på 90°, og last ned en MP4-fil. Velg kvadratisk, stående, liggende eller fri beskjæring i nettleseren.",
+      },
+      pl: {
+        name: "Kadrowanie i obracanie wideo",
+        description:
+          "Kadruj i obracaj obraz w plikach MP4, MOV lub WebM w przeglądarce. Wybierz obrót co 90° oraz kadr kwadratowy, pionowy, poziomy lub o dowolnych proporcjach i pobierz MP4.",
+      },
+      pt: {
+        name: "Recortar o enquadramento e girar vídeo",
+        description:
+          "Recorte o enquadramento de um vídeo MP4, MOV ou WebM, gire a imagem em passos de 90° e baixe um MP4. Escolha um recorte quadrado, vertical, horizontal ou livre no navegador.",
+      },
+      ru: {
+        name: "Кадрирование и поворот видео",
+        description:
+          "Кадрируйте видео MP4, MOV или WebM, поворачивайте его на 90° и скачивайте MP4. Выберите квадратный, вертикальный, горизонтальный кадр или свои пропорции прямо в браузере.",
+      },
+      sv: {
+        name: "Beskär och rotera video",
+        description:
+          "Beskär bilden i en MP4-, MOV- eller WebM-video, rotera den i steg om 90° och ladda ned en MP4-fil. Välj kvadratisk, stående, liggande eller fri beskärning i webbläsaren.",
+      },
+      th: {
+        name: "ครอบตัดและหมุนวิดีโอ",
+        description:
+          "ครอบตัดภาพในวิดีโอ MP4, MOV หรือ WebM หมุนครั้งละ 90° แล้วดาวน์โหลด MP4 เลือกพื้นที่ครอบตัดแบบสี่เหลี่ยมจัตุรัส แนวตั้ง แนวนอน หรืออิสระในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Video Kadrajını Kırpma ve Döndürme",
+        description:
+          "MP4, MOV veya WebM videonuzun görünen alanını kırpın, 90° adımlarla döndürün ve MP4 olarak indirin. Tarayıcınızda kare, dikey, yatay veya serbest kırpma seçin.",
+      },
+      vi: {
+        name: "Cắt khung hình và xoay video",
+        description:
+          "Cắt khung hình của video MP4, MOV hoặc WebM, xoay từng góc 90° rồi tải tệp MP4. Chọn khung vuông, dọc, ngang hoặc tự do ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "视频画面裁剪与旋转",
+        description:
+          "在浏览器中裁剪 MP4、MOV 或 WebM 的画面，按 90° 旋转并下载 MP4。可选正方形、竖屏、横屏或自由裁剪。",
+      },
+      "zh-TW": {
+        name: "影片畫面裁剪與旋轉",
+        description:
+          "在瀏覽器中裁剪 MP4、MOV 或 WebM 的畫面，每次旋轉 90°，再下載 MP4。可選擇正方形、直式、橫式或自由裁剪。",
+      },
+    },
+    relatedGroups: ["video-editing"],
+    relatedTools: ["video-trimmer", "image-cropper", "video-merger"],
   },
   "video-frame-extractor": {
     slug: "video-frame-extractor",

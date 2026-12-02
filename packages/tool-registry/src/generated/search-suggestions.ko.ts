@@ -3379,6 +3379,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "동영상 화면 자르기 및 회전",
+    slug: "video-cropper",
+  },
+  {
+    category: "video",
     name: "동영상 프레임 추출기",
     slug: "video-frame-extractor",
   },

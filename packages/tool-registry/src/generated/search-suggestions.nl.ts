@@ -3379,6 +3379,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Videobeeld bijsnijden en draaien",
+    slug: "video-cropper",
+  },
+  {
+    category: "video",
     name: "Videoframes extraheren",
     slug: "video-frame-extractor",
   },

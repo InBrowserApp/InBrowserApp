@@ -3379,6 +3379,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Cắt khung hình và xoay video",
+    slug: "video-cropper",
+  },
+  {
+    category: "video",
     name: "Trình trích xuất khung hình từ video",
     slug: "video-frame-extractor",
   },

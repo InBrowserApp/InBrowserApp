@@ -3379,6 +3379,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "影片畫面裁剪與旋轉",
+    slug: "video-cropper",
+  },
+  {
+    category: "video",
     name: "影片影格擷取器",
     slug: "video-frame-extractor",
   },

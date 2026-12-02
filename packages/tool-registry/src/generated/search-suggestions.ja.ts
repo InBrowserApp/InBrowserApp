@@ -3379,6 +3379,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "動画の画面切り抜き・回転",
+    slug: "video-cropper",
+  },
+  {
+    category: "video",
     name: "動画フレーム抽出",
     slug: "video-frame-extractor",
   },

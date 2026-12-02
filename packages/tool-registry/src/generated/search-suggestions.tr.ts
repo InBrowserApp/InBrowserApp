@@ -3379,6 +3379,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Video Kadrajını Kırpma ve Döndürme",
+    slug: "video-cropper",
+  },
+  {
+    category: "video",
     name: "Videodan Kare Çıkarma",
     slug: "video-frame-extractor",
   },
