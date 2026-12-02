@@ -91,6 +91,19 @@ export default function Client({
     style: "percent",
     maximumFractionDigits: 1,
   })
+  const metrics =
+    ready &&
+    ([
+      [m.originalSize, sizes(ready.file.size)],
+      [m.compressedSize, sizes(ready.output.size)],
+      [
+        m.sizeSaved,
+        percentage.format(
+          (ready.file.size - ready.output.size) / ready.file.size
+        ),
+        true,
+      ],
+    ] as const)
 
   return (
     <div className="min-w-0 space-y-4">
@@ -134,29 +147,21 @@ export default function Client({
       </fieldset>
       {ready ? (
         <div className="space-y-3 rounded-xl border bg-card p-4">
-          <dl className="grid grid-cols-3 gap-3 text-sm">
-            <div className="min-w-0 space-y-1">
-              <dt className="text-muted-foreground">{m.originalSize}</dt>
-              <dd>
-                <bdi>{sizes(ready.file.size)}</bdi>
-              </dd>
-            </div>
-            <div className="min-w-0 space-y-1">
-              <dt className="text-muted-foreground">{m.compressedSize}</dt>
-              <dd>
-                <bdi>{sizes(ready.output.size)}</bdi>
-              </dd>
-            </div>
-            <div className="min-w-0 space-y-1">
-              <dt className="text-muted-foreground">{m.sizeSaved}</dt>
-              <dd className="font-semibold">
-                <bdi>
-                  {percentage.format(
-                    (ready.file.size - ready.output.size) / ready.file.size
-                  )}
-                </bdi>
-              </dd>
-            </div>
+          <dl className="grid gap-3 text-sm min-[361px]:grid-cols-3">
+            {metrics?.map(([label, value, emphasis]) => (
+              <div
+                key={label}
+                className="flex min-w-0 items-baseline justify-between gap-2 min-[361px]:flex-col min-[361px]:items-start min-[361px]:gap-1"
+              >
+                <dt className="wrap-anywhere text-muted-foreground">{label}</dt>
+                <dd
+                  data-emphasis={emphasis}
+                  className="shrink-0 whitespace-nowrap data-[emphasis=true]:font-semibold min-[361px]:mt-auto"
+                >
+                  <bdi>{value}</bdi>
+                </dd>
+              </div>
+            ))}
           </dl>
           <div className="[&_a]:min-h-11 [&_a]:max-w-full [&_a]:whitespace-normal">
             <DocumentDownload
