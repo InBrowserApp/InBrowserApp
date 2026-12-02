@@ -3399,6 +3399,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Eliminar o reemplazar el audio de un video",
+    slug: "video-audio-editor",
+  },
+  {
+    category: "video",
     name: "Extractor de audio de video",
     slug: "video-audio-extractor",
   },

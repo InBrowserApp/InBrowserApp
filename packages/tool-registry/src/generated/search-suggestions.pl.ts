@@ -3399,6 +3399,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Usuń lub zastąp dźwięk w filmie",
+    slug: "video-audio-editor",
+  },
+  {
+    category: "video",
     name: "Wyodrębnianie audio z wideo",
     slug: "video-audio-extractor",
   },

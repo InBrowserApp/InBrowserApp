@@ -3399,6 +3399,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Fjern eller bytt ut lyd i video",
+    slug: "video-audio-editor",
+  },
+  {
+    category: "video",
     name: "Hent ut lyd fra video",
     slug: "video-audio-extractor",
   },

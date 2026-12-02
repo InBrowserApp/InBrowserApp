@@ -3399,6 +3399,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "ลบหรือเปลี่ยนเสียงวิดีโอ",
+    slug: "video-audio-editor",
+  },
+  {
+    category: "video",
     name: "เครื่องมือแยกเสียงจากวิดีโอ",
     slug: "video-audio-extractor",
   },

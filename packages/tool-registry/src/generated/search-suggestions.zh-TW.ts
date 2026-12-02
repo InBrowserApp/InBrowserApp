@@ -3399,6 +3399,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "移除或替換影片音訊",
+    slug: "video-audio-editor",
+  },
+  {
+    category: "video",
     name: "影片音訊擷取器",
     slug: "video-audio-extractor",
   },

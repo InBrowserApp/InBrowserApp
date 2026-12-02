@@ -3399,6 +3399,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Videogeluid verwijderen of vervangen",
+    slug: "video-audio-editor",
+  },
+  {
+    category: "video",
     name: "Audio uit video halen",
     slug: "video-audio-extractor",
   },

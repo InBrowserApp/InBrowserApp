@@ -3399,6 +3399,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "إزالة صوت الفيديو أو استبداله",
+    slug: "video-audio-editor",
+  },
+  {
+    category: "video",
     name: "استخراج الصوت من الفيديو",
     slug: "video-audio-extractor",
   },

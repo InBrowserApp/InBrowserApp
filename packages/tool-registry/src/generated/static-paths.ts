@@ -62470,6 +62470,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "video-audio-editor",
+    language: "ar",
+  },
+  {
+    slug: "video-audio-editor",
+    language: "de",
+  },
+  {
+    slug: "video-audio-editor",
+    language: "en",
+  },
+  {
+    slug: "video-audio-editor",
+    language: "es",
+  },
+  {
+    slug: "video-audio-editor",
+    language: "fr",
+  },
+  {
+    slug: "video-audio-editor",
+    language: "he",
+  },
+  {
+    slug: "video-audio-editor",
+    language: "hi",
+  },
+  {
+    slug: "video-audio-editor",
+    language: "id",
+  },
+  {
+    slug: "video-audio-editor",
+    language: "it",
+  },
+  {
+    slug: "video-audio-editor",
+    language: "ja",
+  },
+  {
+    slug: "video-audio-editor",
+    language: "ko",
+  },
+  {
+    slug: "video-audio-editor",
+    language: "ms",
+  },
+  {
+    slug: "video-audio-editor",
+    language: "nl",
+  },
+  {
+    slug: "video-audio-editor",
+    language: "no",
+  },
+  {
+    slug: "video-audio-editor",
+    language: "pl",
+  },
+  {
+    slug: "video-audio-editor",
+    language: "pt",
+  },
+  {
+    slug: "video-audio-editor",
+    language: "ru",
+  },
+  {
+    slug: "video-audio-editor",
+    language: "sv",
+  },
+  {
+    slug: "video-audio-editor",
+    language: "th",
+  },
+  {
+    slug: "video-audio-editor",
+    language: "tr",
+  },
+  {
+    slug: "video-audio-editor",
+    language: "vi",
+  },
+  {
+    slug: "video-audio-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "video-audio-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "video-audio-extractor",
     language: "ar",
   },

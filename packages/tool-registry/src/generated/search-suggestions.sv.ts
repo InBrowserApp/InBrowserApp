@@ -3399,6 +3399,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Ta bort eller byt ljud i en video",
+    slug: "video-audio-editor",
+  },
+  {
+    category: "video",
     name: "Extrahera ljud från video",
     slug: "video-audio-extractor",
   },
