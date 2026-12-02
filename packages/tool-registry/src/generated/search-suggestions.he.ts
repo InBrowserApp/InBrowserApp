@@ -493,6 +493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-equation-editor",
   },
   {
+    category: "misc",
+    name: "עורך לוח שחמט (FEN ו־PGN)",
+    slug: "chess-board-editor",
+  },
+  {
     category: "time",
     name: "ממיר תאריכים ללוח הסיני הירחי",
     slug: "chinese-lunar-calendar-converter",

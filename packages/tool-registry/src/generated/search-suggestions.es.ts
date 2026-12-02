@@ -493,6 +493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-equation-editor",
   },
   {
+    category: "misc",
+    name: "Editor de tablero de ajedrez (FEN y PGN)",
+    slug: "chess-board-editor",
+  },
+  {
     category: "time",
     name: "Conversor del calendario lunar chino",
     slug: "chinese-lunar-calendar-converter",

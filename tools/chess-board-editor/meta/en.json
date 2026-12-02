@@ -1,0 +1,4 @@
+{
+  "name": "Chess Board Editor (FEN & PGN)",
+  "description": "Set up a chess position, import or copy FEN, and replay or record a game. Edit PGN as text and download the game as a PGN file."
+}

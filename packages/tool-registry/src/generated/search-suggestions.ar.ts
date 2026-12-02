@@ -493,6 +493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-equation-editor",
   },
   {
+    category: "misc",
+    name: "محرّر رقعة الشطرنج (FEN وPGN)",
+    slug: "chess-board-editor",
+  },
+  {
     category: "time",
     name: "محوّل التقويم القمري الصيني",
     slug: "chinese-lunar-calendar-converter",

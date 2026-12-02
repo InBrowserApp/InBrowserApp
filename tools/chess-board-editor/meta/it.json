@@ -1,0 +1,4 @@
+{
+  "name": "Editor della scacchiera (FEN e PGN)",
+  "description": "Imposta una posizione di scacchi, importa o copia la FEN e ripercorri o annota una partita. Modifica il testo PGN e scarica la partita come file PGN."
+}

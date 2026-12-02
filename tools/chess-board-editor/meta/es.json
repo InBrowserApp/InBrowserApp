@@ -1,0 +1,4 @@
+{
+  "name": "Editor de tablero de ajedrez (FEN y PGN)",
+  "description": "Prepara una posición de ajedrez, importa o copia su FEN y reproduce o registra una partida. Edita la notación PGN y descarga la partida como archivo PGN."
+}

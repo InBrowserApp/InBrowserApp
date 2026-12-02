@@ -493,6 +493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-equation-editor",
   },
   {
+    category: "misc",
+    name: "Editor Papan Catur (FEN & PGN)",
+    slug: "chess-board-editor",
+  },
+  {
     category: "time",
     name: "Konverter Kalender Imlek",
     slug: "chinese-lunar-calendar-converter",

@@ -9018,6 +9018,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "chess-board-editor",
+    language: "ar",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "de",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "en",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "es",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "fr",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "he",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "hi",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "id",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "it",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "ja",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "ko",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "ms",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "nl",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "no",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "pl",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "pt",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "ru",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "sv",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "th",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "tr",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "vi",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "chess-board-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "chinese-lunar-calendar-converter",
     language: "ar",
   },
