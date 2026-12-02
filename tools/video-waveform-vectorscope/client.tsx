@@ -3,6 +3,8 @@ import { useEffect, useRef, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Film, FolderInput, Video } from "@workspace/ui/icons"
 
+// A local media URL lets the sample seek on hosts without HTTP range support.
+import sampleUrl from "./assets/scope-sample.mp4?inline"
 import type English from "./messages/en.json"
 import { VectorscopePlot, WaveformPlot } from "./plots"
 import { useVideoScopes } from "./use-video-scopes"
@@ -22,11 +24,9 @@ function formatPosition(seconds: number, locale: string) {
 export default function VideoScopes({
   lang,
   messages: m,
-  sampleUrl,
 }: {
   lang: string
   messages: Omit<typeof English, "article">
-  sampleUrl: string
 }) {
   const [ready, setReady] = useState(false)
   const [source, setSource] = useState<VideoSource | null>(null)

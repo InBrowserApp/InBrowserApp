@@ -4,7 +4,6 @@ import type { ToolMeta } from "@workspace/tool-sdk"
 import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
 import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
 import VideoScopes from "./client"
-import sampleUrl from "./assets/scope-sample.mp4?url"
 import type English from "./messages/en.json"
 
 interface Props {
@@ -23,7 +22,7 @@ const { article, ...messages } = resolveLocale<typeof English>(
 ---
 
 <ToolPageShell title={meta.name} description={meta.description}>
-  <VideoScopes client:load lang={lang} messages={messages} sampleUrl={sampleUrl} />
+  <VideoScopes client:load lang={lang} messages={messages} />
   <ToolArticle>
     <h2>{article.useTitle}</h2>
     <p>{article.useBody}</p>
