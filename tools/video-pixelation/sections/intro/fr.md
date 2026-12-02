@@ -10,4 +10,4 @@ Un cadre fixe convient à un nom de compte, à une barre d’outils ou au coin d
 
 ## Que conserve la vidéo exportée ?
 
-La vidéo entière est enregistrée en MP4 avec le codec H.264. La mosaïque couvre la zone choisie et laisse l’image visible tout autour. La première piste audio, si elle existe, est enregistrée en AAC. Pour une image fixe, utilisez l’outil **Masquage d’images**.
+La vidéo entière est enregistrée en MP4 avec le codec H.264. La mosaïque couvre la zone choisie et laisse l’image visible tout autour. La piste audio principale, si elle existe, est enregistrée en AAC. Pour une image fixe, utilisez l’outil **Masquage d’images**.

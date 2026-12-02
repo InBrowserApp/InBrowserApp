@@ -10,4 +10,4 @@ Ramka sprawdza się przy zakrywaniu nazwy konta, paska narzędzi lub rogu nagran
 
 ## Co zawiera wyeksportowany film?
 
-Cały film jest zapisywany jako plik MP4 z obrazem H.264. Mozaika pokrywa wybrany obszar, a reszta obrazu pozostaje widoczna. Pierwsza ścieżka audio, jeśli jest dostępna, zostaje zapisana w AAC. Do zdjęcia lub zrzutu ekranu użyj narzędzia **Anonimizator obrazów**.
+Cały film jest zapisywany jako plik MP4 z obrazem H.264. Mozaika pokrywa wybrany obszar, a reszta obrazu pozostaje widoczna. Główna ścieżka audio, jeśli jest dostępna, zostaje zapisana w AAC. Do zdjęcia lub zrzutu ekranu użyj narzędzia **Anonimizator obrazów**.

@@ -19,16 +19,22 @@ beforeEach(() => {
   vi.resetAllMocks()
   worker.ffmpeg.ffprobe.mockResolvedValue(-1)
   worker.ffmpeg.exec.mockResolvedValue(0)
-  worker.ffmpeg.readFile.mockImplementation(async (name: string) =>
-    name === "source.json"
-      ? JSON.stringify({
-          streams: [
-            { index: 0, ...size },
-            { index: 2, ...size, disposition: { default: 1 } },
-          ],
-        })
-      : Uint8Array.of(1, 2, 3)
-  )
+  worker.ffmpeg.readFile.mockImplementation(async (name: string) => {
+    if (name === "source.json") {
+      return JSON.stringify({
+        streams: [
+          { index: 0, ...size },
+          { index: 2, ...size, disposition: { default: 1 } },
+        ],
+      })
+    }
+    if (name === "audio.json") {
+      return JSON.stringify({
+        streams: [{ index: 1 }, { index: 3, disposition: { default: 1 } }],
+      })
+    }
+    return Uint8Array.of(1, 2, 3)
+  })
 })
 
 it("covers the full box when the chosen boundary intersects the chroma grid", () => {
@@ -48,22 +54,42 @@ it("covers the full box when the chosen boundary intersects the chroma grid", ()
   ).toEqual({ x: 638, y: 358, width: 2, height: 2, columns: 1, rows: 1 })
 })
 
-it("preserves displayed size, overlays only the rectangle and keeps first audio", async () => {
+it("preserves displayed size, overlays the rectangle and keeps default audio", async () => {
   const blob = await pixelateVideo(file, size, initialBox, 32, signal)
   expect(blob.type).toBe("video/mp4")
   expect(worker.ffmpeg.exec).toHaveBeenCalledWith(
     expect.arrayContaining([
       "[0:2]scale=640:360,setsar=1,split[base][area];[area]crop=320:144:160:108:exact=1,scale=10:5:flags=area,scale=320:144:flags=neighbor[tiles];[base][tiles]overlay=160:108:shortest=1[out]",
       "[out]",
-      "0:a:0?",
+      "0:3",
       "libx264",
       "aac",
       "vfr",
       "mosaic.mp4",
     ])
   )
+  expect(worker.ffmpeg.exec.mock.calls[0]![0]).toEqual(
+    expect.arrayContaining(["-bf", "0"])
+  )
   expect(worker.close).toHaveBeenCalledOnce()
 })
+
+it.each([
+  [{ streams: [{ index: 1 }, { index: 3 }] }, "0:1"],
+  [{ streams: [] }, undefined],
+])(
+  "selects first audio when present without a default %#",
+  async (report, expected) => {
+    worker.ffmpeg.readFile.mockImplementationOnce(async () =>
+      JSON.stringify({ streams: [{ index: 0, ...size }] })
+    )
+    worker.ffmpeg.readFile.mockResolvedValueOnce(JSON.stringify(report))
+    await pixelateVideo(file, size, initialBox, 32, signal)
+    const args = worker.ffmpeg.exec.mock.calls[0]![0]
+    if (expected) expect(args).toContain(expected)
+    else expect(args).not.toContain("-c:a")
+  }
+)
 
 it("reads an oriented still using the same primary video selection", async () => {
   worker.ffmpeg.readFile.mockResolvedValueOnce(

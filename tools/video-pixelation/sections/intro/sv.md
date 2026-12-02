@@ -10,4 +10,4 @@ En fast ruta passar till exempel för ett kontonamn, ett verktygsfält eller ett
 
 ## Vad finns kvar i den exporterade videon?
 
-Hela klippet sparas som MP4 med H.264. Mosaiken täcker det valda området och bilden runt omkring förblir synlig. Om det finns ljudspår sparas det första som AAC. Använd **Bildmaskering** för en stillbild.
+Hela klippet sparas som MP4 med H.264. Mosaiken täcker det valda området och bilden runt omkring förblir synlig. Om klippet har ljud sparas huvudljudspåret som AAC. Använd **Bildmaskering** för en stillbild.

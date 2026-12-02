@@ -10,4 +10,4 @@ Vùng che cố định phù hợp để che tên tài khoản, thanh công cụ 
 
 ## Tệp xuất giữ lại những gì?
 
-Toàn bộ video được lưu thành tệp MP4 với hình ảnh mã hóa H.264. Hiệu ứng pixel che vùng đã chọn và vẫn để bạn nhìn thấy phần hình ảnh xung quanh. Luồng âm thanh đầu tiên, nếu có, được lưu ở định dạng AAC. Với ảnh tĩnh, hãy dùng **Công cụ che thông tin trong ảnh**.
+Toàn bộ video được lưu thành tệp MP4 với hình ảnh mã hóa H.264. Hiệu ứng pixel che vùng đã chọn và vẫn để bạn nhìn thấy phần hình ảnh xung quanh. Luồng âm thanh chính, nếu có, được lưu ở định dạng AAC. Với ảnh tĩnh, hãy dùng **Công cụ che thông tin trong ảnh**.

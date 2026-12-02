@@ -10,4 +10,4 @@ Sabit bir kutu hesap adını, araç çubuğunu veya ekran kaydının bir köşes
 
 ## Dışa aktarılan videoda neler kalır?
 
-Klibin tamamı H.264 kodlamalı MP4 olarak kaydedilir. Mozaik seçilen alanı kaplar, çevresindeki görüntü görünür kalır. Varsa ilk ses izi AAC olarak kaydedilir. Sabit bir görsel için **Görselde Bilgi Gizleme** aracını kullanın.
+Klibin tamamı H.264 kodlamalı MP4 olarak kaydedilir. Mozaik seçilen alanı kaplar, çevresindeki görüntü görünür kalır. Varsa ana ses izi AAC olarak kaydedilir. Sabit bir görsel için **Görselde Bilgi Gizleme** aracını kullanın.

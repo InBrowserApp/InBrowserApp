@@ -10,4 +10,4 @@ Een vast vak is handig voor een accountnaam, een werkbalk of een hoek van een sc
 
 ## Wat blijft behouden in de geëxporteerde video?
 
-Het hele fragment wordt opgeslagen als MP4 met H.264. Het mozaïek ligt over het geselecteerde deel en het beeld eromheen blijft zichtbaar. Als er audiosporen zijn, wordt het eerste als AAC opgeslagen. Gebruik **Afbeeldingen afschermen** voor een stilstaand beeld.
+Het hele fragment wordt opgeslagen als MP4 met H.264. Het mozaïek ligt over het geselecteerde deel en het beeld eromheen blijft zichtbaar. Als er audio is, wordt het hoofdaudiospoor als AAC opgeslagen. Gebruik **Afbeeldingen afschermen** voor een stilstaand beeld.

@@ -10,4 +10,4 @@ Un recuadro fijo sirve para cubrir un nombre de usuario, una barra de herramient
 
 ## ¿Qué se conserva en el video exportado?
 
-El video completo se guarda en MP4 con H.264. El mosaico cubre la zona seleccionada y el resto de la imagen sigue visible. La primera pista de audio, si existe, se guarda en AAC. Para una imagen fija, usa **Ocultador de información en imágenes**.
+El video completo se guarda en MP4 con H.264. El mosaico cubre la zona seleccionada y el resto de la imagen sigue visible. La pista de audio principal, si existe, se guarda en AAC. Para una imagen fija, usa **Ocultador de información en imágenes**.

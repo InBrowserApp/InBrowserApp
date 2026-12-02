@@ -10,4 +10,4 @@ Uma caixa fixa é útil para cobrir um nome de usuário, uma barra de ferramenta
 
 ## O que é preservado no vídeo exportado?
 
-O vídeo completo é salvo em MP4 com H.264. O mosaico cobre a área selecionada e o restante da imagem continua visível. A primeira faixa de áudio, quando presente, é salva em AAC. Para uma imagem estática, use o **Ocultador de informações em imagens**.
+O vídeo completo é salvo em MP4 com H.264. O mosaico cobre a área selecionada e o restante da imagem continua visível. A faixa de áudio principal, quando presente, é salva em AAC. Para uma imagem estática, use o **Ocultador de informações em imagens**.

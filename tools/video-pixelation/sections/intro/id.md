@@ -10,4 +10,4 @@ Kotak mosaik cocok untuk menyamarkan nama akun, bilah alat, atau sudut rekaman l
 
 ## Apa saja yang dipertahankan dalam video hasil ekspor?
 
-Seluruh klip disimpan sebagai MP4 H.264. Mosaik menutupi area terpilih dan bagian gambar di sekitarnya tetap terlihat. Jika ada trek audio, trek pertama disimpan sebagai AAC. Untuk menyamarkan bagian dari gambar diam, gunakan **Penyensor Gambar**.
+Seluruh klip disimpan sebagai MP4 H.264. Mosaik menutupi area terpilih dan bagian gambar di sekitarnya tetap terlihat. Jika ada trek audio, trek utama disimpan sebagai AAC. Untuk menyamarkan bagian dari gambar diam, gunakan **Penyensor Gambar**.

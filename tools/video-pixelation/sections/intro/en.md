@@ -10,4 +10,4 @@ A fixed box works well on an account name, a toolbar, or a corner of a screen re
 
 ## What stays in the exported video?
 
-The full clip is saved as H.264 MP4. The mosaic covers the selected area and the surrounding picture stays visible. The first audio track is saved as AAC when present. For a still picture, use the related **Image Redactor**.
+The full clip is saved as H.264 MP4. The mosaic covers the selected area and the surrounding picture stays visible. The main audio track is saved as AAC when present. For a still picture, use the related **Image Redactor**.

@@ -130,6 +130,13 @@ function Editor({
   }
 
   function changeBox(next: Box) {
+    if (
+      next.x === box.x &&
+      next.y === box.y &&
+      next.width === box.width &&
+      next.height === box.height
+    )
+      return
     setBox(next)
     setResult(undefined)
   }

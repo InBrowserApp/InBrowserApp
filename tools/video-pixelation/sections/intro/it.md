@@ -10,4 +10,4 @@ Il riquadro fisso è adatto per coprire un nome utente, una barra degli strument
 
 ## Cosa rimane nel video esportato?
 
-Il video intero viene salvato in MP4 con H.264. Il mosaico copre l’area scelta e il resto dell’immagine rimane visibile. La prima traccia audio, se presente, viene salvata in AAC. Per un’immagine statica, usa **Oscuratore di immagini**.
+Il video intero viene salvato in MP4 con H.264. Il mosaico copre l’area scelta e il resto dell’immagine rimane visibile. La traccia audio principale, se presente, viene salvata in AAC. Per un’immagine statica, usa **Oscuratore di immagini**.

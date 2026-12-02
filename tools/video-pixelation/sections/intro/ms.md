@@ -10,4 +10,4 @@ Kotak mozek tetap sesuai untuk menyamarkan nama akaun, bar alat atau sudut rakam
 
 ## Apakah yang dikekalkan dalam video yang dieksport?
 
-Seluruh klip disimpan sebagai MP4 H.264. Mozek menutup kawasan yang dipilih dan bahagian gambar di sekelilingnya masih kelihatan. Trek audio pertama disimpan sebagai AAC jika ada. Untuk menyamarkan bahagian dalam gambar pegun, gunakan **Penutup Maklumat Imej**.
+Seluruh klip disimpan sebagai MP4 H.264. Mozek menutup kawasan yang dipilih dan bahagian gambar di sekelilingnya masih kelihatan. Trek audio utama disimpan sebagai AAC jika ada. Untuk menyamarkan bahagian dalam gambar pegun, gunakan **Penutup Maklumat Imej**.

@@ -10,4 +10,4 @@ En fast rute passer for eksempel til et kontonavn, en verktøylinje eller et hj�
 
 ## Hva blir med i den eksporterte videoen?
 
-Hele klippet lagres som en MP4-fil med H.264. Mosaikken dekker det valgte området, og bildet rundt er fortsatt synlig. Hvis videoen har lydspor, lagres det første som AAC. Bruk **Bildesladding** for et stillbilde.
+Hele klippet lagres som en MP4-fil med H.264. Mosaikken dekker det valgte området, og bildet rundt er fortsatt synlig. Hvis videoen har lyd, lagres hovedlydsporet som AAC. Bruk **Bildesladding** for et stillbilde.

@@ -10,4 +10,4 @@ Ein fester Bereich eignet sich etwa für einen Kontonamen, eine Symbolleiste ode
 
 ## Was bleibt beim Export erhalten?
 
-Der gesamte Clip wird als MP4 mit H.264 gespeichert. Das Mosaik liegt über dem gewählten Bereich und das Bild darum herum bleibt sichtbar. Wenn Tonspuren vorhanden sind, wird die erste als AAC gespeichert. Für ein Einzelbild verwende **Bilder schwärzen**.
+Der gesamte Clip wird als MP4 mit H.264 gespeichert. Das Mosaik liegt über dem gewählten Bereich und das Bild darum herum bleibt sichtbar. Wenn eine Haupttonspur vorhanden ist, wird sie als AAC gespeichert. Für ein Einzelbild verwende **Bilder schwärzen**.
