@@ -1,0 +1,4 @@
+{
+  "name": "Tabellen aus PDF extrahieren",
+  "description": "Extrahiere eine Tabelle aus einer PDF als Excel-Datei (.xlsx) oder CSV. Wähle den Tabellenbereich aus, prüfe Zeilen und Spalten in der Vorschau und lade die Daten direkt im Browser herunter."
+}

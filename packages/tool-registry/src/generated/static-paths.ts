@@ -17298,6 +17298,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "extract-pdf-tables",
+    language: "ar",
+  },
+  {
+    slug: "extract-pdf-tables",
+    language: "de",
+  },
+  {
+    slug: "extract-pdf-tables",
+    language: "en",
+  },
+  {
+    slug: "extract-pdf-tables",
+    language: "es",
+  },
+  {
+    slug: "extract-pdf-tables",
+    language: "fr",
+  },
+  {
+    slug: "extract-pdf-tables",
+    language: "he",
+  },
+  {
+    slug: "extract-pdf-tables",
+    language: "hi",
+  },
+  {
+    slug: "extract-pdf-tables",
+    language: "id",
+  },
+  {
+    slug: "extract-pdf-tables",
+    language: "it",
+  },
+  {
+    slug: "extract-pdf-tables",
+    language: "ja",
+  },
+  {
+    slug: "extract-pdf-tables",
+    language: "ko",
+  },
+  {
+    slug: "extract-pdf-tables",
+    language: "ms",
+  },
+  {
+    slug: "extract-pdf-tables",
+    language: "nl",
+  },
+  {
+    slug: "extract-pdf-tables",
+    language: "no",
+  },
+  {
+    slug: "extract-pdf-tables",
+    language: "pl",
+  },
+  {
+    slug: "extract-pdf-tables",
+    language: "pt",
+  },
+  {
+    slug: "extract-pdf-tables",
+    language: "ru",
+  },
+  {
+    slug: "extract-pdf-tables",
+    language: "sv",
+  },
+  {
+    slug: "extract-pdf-tables",
+    language: "th",
+  },
+  {
+    slug: "extract-pdf-tables",
+    language: "tr",
+  },
+  {
+    slug: "extract-pdf-tables",
+    language: "vi",
+  },
+  {
+    slug: "extract-pdf-tables",
+    language: "zh-CN",
+  },
+  {
+    slug: "extract-pdf-tables",
+    language: "zh-TW",
+  },
+  {
     slug: "favicon-assets-generator",
     language: "ar",
   },

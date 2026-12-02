@@ -1,0 +1,4 @@
+{
+  "name": "Estrai tabelle da PDF",
+  "description": "Estrai una tabella da un PDF in formato Excel (.xlsx) o CSV. Seleziona l’area della tabella, controlla righe e colonne nell’anteprima e scarica i dati dal browser."
+}

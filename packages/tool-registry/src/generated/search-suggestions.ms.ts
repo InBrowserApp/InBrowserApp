@@ -943,6 +943,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "pdf",
+    name: "Ekstrak Jadual daripada PDF",
+    slug: "extract-pdf-tables",
+  },
+  {
     category: "image",
     name: "Penjana Aset Favicon",
     slug: "favicon-assets-generator",

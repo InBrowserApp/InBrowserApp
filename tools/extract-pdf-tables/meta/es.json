@@ -1,0 +1,4 @@
+{
+  "name": "Extraer tablas de PDF",
+  "description": "Extrae una tabla de un PDF y guárdala en Excel (.xlsx) o CSV. Selecciona el área de la tabla, revisa las filas y columnas y descarga los datos desde tu navegador."
+}

@@ -943,6 +943,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "pdf",
+    name: "Tabellen aus PDF extrahieren",
+    slug: "extract-pdf-tables",
+  },
+  {
     category: "image",
     name: "Favicon-Assets-Generator",
     slug: "favicon-assets-generator",

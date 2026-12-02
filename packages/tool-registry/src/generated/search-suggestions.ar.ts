@@ -943,6 +943,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "pdf",
+    name: "استخراج الجداول من PDF",
+    slug: "extract-pdf-tables",
+  },
+  {
     category: "image",
     name: "مولّد أصول الأيقونة المفضّلة (Favicon)",
     slug: "favicon-assets-generator",

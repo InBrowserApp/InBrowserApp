@@ -241,6 +241,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "equation-editor": () => import("@tool/equation-editor/page"),
   "eu-vat-number-validator": () => import("@tool/eu-vat-number-validator/page"),
   "exif-viewer": () => import("@tool/exif-viewer/page"),
+  "extract-pdf-tables": () => import("@tool/extract-pdf-tables/page"),
   "favicon-assets-generator": () =>
     import("@tool/favicon-assets-generator/page"),
   "fb2-reader": () => import("@tool/fb2-reader/page"),

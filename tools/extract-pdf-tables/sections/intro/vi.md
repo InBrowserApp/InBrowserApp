@@ -1,0 +1,11 @@
+## Cách trích xuất bảng từ PDF
+
+Mở hóa đơn, sao kê ngân hàng hoặc báo cáo ở định dạng PDF. Chuyển đến trang có bảng rồi khoanh vùng hàng tiêu đề và các hàng dữ liệu. Chọn **Dùng cả trang** nếu trên trang chỉ có bảng đó.
+
+Trong phần **Xem trước bảng**, hãy kiểm tra dữ liệu sẽ hiển thị thế nào trong bảng tính. Nếu hai cột bị gộp hoặc một giá trị nằm sai cột, hãy mở **Điều chỉnh vạch phân cách cột** rồi đưa vạch vào khoảng trống giữa các cột. Chọn **Tải xuống Excel** để nhận sổ làm việc XLSX có thể chỉnh sửa, hoặc **Tải xuống CSV** để nhận tệp UTF-8 có thể nhập vào ứng dụng khác.
+
+## Loại PDF nào dễ trích xuất bảng
+
+Công cụ đọc phần văn bản có thể chọn trong vùng đã khoanh rồi sắp xếp thành các hàng và cột. Bảng có đường kẻ rõ hoặc văn bản căn đều thường cho kết quả tốt nhất. Với bản quét PDF, hãy chạy OCR trước để có thể chọn văn bản. Kiểm tra tổng số và mã định danh trong bản xem trước rồi mới dùng dữ liệu trong bảng tính.
+
+Bạn có thể chọn bảng khác và xuất riêng mà không cần mở lại tệp PDF. Tệp PDF và dữ liệu trích xuất được xử lý trong trình duyệt.

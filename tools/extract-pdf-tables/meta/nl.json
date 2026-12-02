@@ -1,0 +1,4 @@
+{
+  "name": "Tabellen uit PDF halen",
+  "description": "Haal een tabel uit een PDF en sla die op als Excel-bestand (.xlsx) of CSV. Selecteer het tabelgebied, controleer de rijen en kolommen en download de gegevens rechtstreeks in je browser."
+}

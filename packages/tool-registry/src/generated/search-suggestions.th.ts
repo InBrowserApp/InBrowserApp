@@ -943,6 +943,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "pdf",
+    name: "ดึงตารางจาก PDF",
+    slug: "extract-pdf-tables",
+  },
+  {
     category: "image",
     name: "เครื่องสร้างชุดไฟล์ Favicon",
     slug: "favicon-assets-generator",
