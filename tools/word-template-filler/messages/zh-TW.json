@@ -1,0 +1,19 @@
+{
+  "template": "Word 範本",
+  "data": "CSV 資料",
+  "chooseTemplate": "選擇 Word 範本",
+  "chooseData": "選擇 CSV 檔案",
+  "changeFile": "更換檔案",
+  "dropHint": "或將檔案拖曳至此",
+  "generate": "產生 Word 檔案",
+  "working": "正在準備文件…",
+  "progress": "已產生 {total} 份文件中的 {done} 份。",
+  "ready": "Word 檔案已準備完成",
+  "download": "下載 ZIP",
+  "invalidTemplate": "無法讀取範本。請選擇未加密的 DOCX 檔案。",
+  "noPlaceholders": "請在 Word 範本中新增文字佔位符，例如 {{Name}}。",
+  "unsupportedPlaceholders": "請在段落、表格、頁首或頁尾中使用文字佔位符。",
+  "invalidCsv": "無法讀取 CSV。請使用 UTF-8 編碼的 CSV，確保欄名不重複，且每列的儲存格數量相同。",
+  "missingFields": "請新增缺少的 CSV 欄位（{fields}）。",
+  "failed": "無法產生 Word 檔案。請檢查輸入內容或減少列數後再試一次。"
+}

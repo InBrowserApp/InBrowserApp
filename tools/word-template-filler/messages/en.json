@@ -1,0 +1,19 @@
+{
+  "template": "Word template",
+  "data": "CSV data",
+  "chooseTemplate": "Choose a Word template",
+  "chooseData": "Choose a CSV file",
+  "changeFile": "Change file",
+  "dropHint": "Or drop it here",
+  "generate": "Generate Word files",
+  "working": "Preparing documents…",
+  "progress": "Created {done} of {total} documents.",
+  "ready": "Word files ready",
+  "download": "Download ZIP",
+  "invalidTemplate": "Couldn’t read the template. Choose an unencrypted DOCX file.",
+  "noPlaceholders": "Add a text placeholder such as {{Name}} to the Word template.",
+  "unsupportedPlaceholders": "Use text placeholders in paragraphs, tables, headers, or footers.",
+  "invalidCsv": "Couldn’t read the CSV. Use a UTF-8 CSV with unique column names and the same number of cells in each row.",
+  "missingFields": "Add the missing CSV columns ({fields}).",
+  "failed": "Couldn’t create the Word files. Check the inputs or try fewer rows."
+}

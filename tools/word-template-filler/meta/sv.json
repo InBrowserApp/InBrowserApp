@@ -1,0 +1,4 @@
+{
+  "name": "Fyll i en Word-mall med CSV",
+  "description": "Fyll i en Word-mall med CSV-data. Skapa ett redigerbart DOCX-dokument per rad och ladda ner alla som en ZIP-fil direkt i webbläsaren."
+}

@@ -1,0 +1,19 @@
+{
+  "template": "قالب Word",
+  "data": "بيانات CSV",
+  "chooseTemplate": "اختيار قالب Word",
+  "chooseData": "اختيار ملف CSV",
+  "changeFile": "تغيير الملف",
+  "dropHint": "أو اسحبه وأفلته هنا",
+  "generate": "إنشاء ملفات Word",
+  "working": "يجري تجهيز المستندات…",
+  "progress": "أُنشئ {done} من أصل {total} مستندًا.",
+  "ready": "ملفات Word جاهزة",
+  "download": "تنزيل ZIP",
+  "invalidTemplate": "تعذّرت قراءة القالب. اختر ملف DOCX غير مشفّر.",
+  "noPlaceholders": "أضف إلى قالب Word عنصرًا نائبًا نصيًا مثل {{Name}}.",
+  "unsupportedPlaceholders": "ضع العناصر النائبة النصية في الفقرات أو الجداول أو رؤوس الصفحات أو تذييلاتها.",
+  "invalidCsv": "تعذّرت قراءة ملف CSV. استخدم ملفًا بترميز UTF-8 وأسماء أعمدة فريدة، وبعدد الخلايا نفسه في كل صف.",
+  "missingFields": "أضف أعمدة CSV الناقصة ({fields}).",
+  "failed": "تعذّر إنشاء ملفات Word. تحقّق من القالب والبيانات أو جرّب عددًا أقل من الصفوف."
+}

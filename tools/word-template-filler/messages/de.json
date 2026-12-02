@@ -1,0 +1,19 @@
+{
+  "template": "Word-Vorlage",
+  "data": "CSV-Daten",
+  "chooseTemplate": "Word-Vorlage auswählen",
+  "chooseData": "CSV-Datei auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "Oder ziehe die Datei hierher",
+  "generate": "Word-Dateien erstellen",
+  "working": "Dokumente werden vorbereitet …",
+  "progress": "{done} von {total} Dokumenten erstellt.",
+  "ready": "Die Word-Dateien sind fertig.",
+  "download": "ZIP herunterladen",
+  "invalidTemplate": "Die Vorlage konnte nicht gelesen werden. Wähle eine unverschlüsselte DOCX-Datei.",
+  "noPlaceholders": "Füge in der Word-Vorlage einen Textplatzhalter wie {{Name}} ein.",
+  "unsupportedPlaceholders": "Verwende Textplatzhalter in Absätzen, Tabellen, Kopf- oder Fußzeilen.",
+  "invalidCsv": "Die CSV-Datei konnte nicht gelesen werden. Wähle eine UTF-8-CSV-Datei mit eindeutigen Spaltennamen und gleich vielen Feldern pro Zeile.",
+  "missingFields": "Füge die fehlenden CSV-Spalten hinzu ({fields}).",
+  "failed": "Die Word-Dateien konnten nicht erstellt werden. Prüfe die Eingaben oder versuche es mit weniger Zeilen."
+}

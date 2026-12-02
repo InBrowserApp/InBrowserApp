@@ -3188,6 +3188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wkt-geojson-converter",
   },
   {
+    category: "document",
+    name: "Remplir un modèle Word",
+    slug: "word-template-filler",
+  },
+  {
     category: "time",
     name: "Calculateur d’heures de travail",
     slug: "work-hours-calculator",

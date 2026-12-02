@@ -1,0 +1,19 @@
+{
+  "template": "Modello Word",
+  "data": "Dati CSV",
+  "chooseTemplate": "Scegli un modello Word",
+  "chooseData": "Scegli un file CSV",
+  "changeFile": "Cambia file",
+  "dropHint": "Oppure trascinalo qui",
+  "generate": "Genera file Word",
+  "working": "Preparazione dei documenti…",
+  "progress": "{done} di {total} documenti creati.",
+  "ready": "File Word pronti",
+  "download": "Scarica ZIP",
+  "invalidTemplate": "Impossibile leggere il modello. Scegli un file DOCX non crittografato.",
+  "noPlaceholders": "Aggiungi al modello Word un segnaposto di testo come {{Name}}.",
+  "unsupportedPlaceholders": "Inserisci i segnaposto di testo in paragrafi, tabelle, intestazioni o piè di pagina.",
+  "invalidCsv": "Impossibile leggere il CSV. Usa un file CSV con codifica UTF-8, nomi di colonna univoci e lo stesso numero di celle in ogni riga.",
+  "missingFields": "Aggiungi al CSV le colonne mancanti ({fields}).",
+  "failed": "Impossibile creare i file Word. Controlla i file di partenza o prova con meno righe."
+}

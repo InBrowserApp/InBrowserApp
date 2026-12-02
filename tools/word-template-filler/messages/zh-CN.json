@@ -1,0 +1,19 @@
+{
+  "template": "Word 模板",
+  "data": "CSV 数据",
+  "chooseTemplate": "选择 Word 模板",
+  "chooseData": "选择 CSV 文件",
+  "changeFile": "更换文件",
+  "dropHint": "或将文件拖放到此处",
+  "generate": "生成 Word 文件",
+  "working": "正在准备文档…",
+  "progress": "已生成 {total} 份文档中的 {done} 份。",
+  "ready": "Word 文件已准备好",
+  "download": "下载 ZIP",
+  "invalidTemplate": "无法读取模板。请选择未加密的 DOCX 文件。",
+  "noPlaceholders": "请在 Word 模板中添加文本占位符，例如 {{Name}}。",
+  "unsupportedPlaceholders": "请在段落、表格、页眉或页脚中使用文本占位符。",
+  "invalidCsv": "无法读取 CSV。请使用 UTF-8 编码的 CSV，确保列名唯一且每行的单元格数量相同。",
+  "missingFields": "请添加缺少的 CSV 列（{fields}）。",
+  "failed": "无法生成 Word 文件。请检查输入内容或减少行数后重试。"
+}

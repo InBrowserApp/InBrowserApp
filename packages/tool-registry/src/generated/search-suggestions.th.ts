@@ -3188,6 +3188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wkt-geojson-converter",
   },
   {
+    category: "document",
+    name: "กรอกข้อมูลลงในเทมเพลต Word",
+    slug: "word-template-filler",
+  },
+  {
     category: "time",
     name: "เครื่องคำนวณชั่วโมงทำงาน",
     slug: "work-hours-calculator",

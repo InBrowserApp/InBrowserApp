@@ -81620,6 +81620,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "word-template-filler",
+    category: "document",
+    icon: "file-pen-line",
+    tags: [
+      "word",
+      "docx",
+      "template",
+      "csv",
+      "batch",
+      "mail merge",
+      "documents",
+    ],
+    locales: {
+      ar: {
+        name: "تعبئة قوالب Word",
+        description:
+          "املأ قالب Word ببيانات CSV وأنشئ ملف DOCX قابلًا للتحرير لكل صف. نزّل الملفات كلها في أرشيف ZIP مباشرةً من متصفحك.",
+      },
+      de: {
+        name: "Word-Vorlage mit CSV ausfüllen",
+        description:
+          "Fülle eine Word-Vorlage mit CSV-Daten. Erstelle pro Zeile eine bearbeitbare DOCX-Datei und lade alle Dateien direkt im Browser als ZIP herunter.",
+      },
+      en: {
+        name: "Word Template Filler",
+        description:
+          "Fill a Word template from CSV data. Create one editable DOCX per row and download the batch as a ZIP, right in your browser.",
+      },
+      es: {
+        name: "Rellenar plantillas de Word",
+        description:
+          "Rellena una plantilla de Word con datos de un CSV. Genera un DOCX editable por fila y descarga todos los documentos en un ZIP desde tu navegador.",
+      },
+      fr: {
+        name: "Remplir un modèle Word",
+        description:
+          "Remplissez un modèle Word avec les données d’un CSV. Créez un DOCX modifiable par ligne et téléchargez tous les documents dans un ZIP depuis votre navigateur.",
+      },
+      he: {
+        name: "מילוי תבניות Word",
+        description:
+          "מלאו תבנית Word מנתוני CSV. צרו קובץ DOCX שאפשר לערוך לכל שורה והורידו את כל הקבצים כ־ZIP ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "Word टेम्पलेट भरें",
+        description:
+          "CSV डेटा से Word टेम्पलेट भरें। हर पंक्ति के लिए एक संपादन योग्य DOCX बनाएँ और सभी फ़ाइलें ZIP में डाउनलोड करें। यह काम आपके ब्राउज़र में होता है।",
+      },
+      id: {
+        name: "Pengisi Templat Word",
+        description:
+          "Isi templat Word dengan data CSV. Buat satu DOCX yang dapat diedit untuk setiap baris data dan unduh semuanya sebagai ZIP, langsung di browser.",
+      },
+      it: {
+        name: "Compila modelli Word",
+        description:
+          "Compila un modello Word con i dati di un CSV. Crea un DOCX modificabile per ogni riga e scarica tutti i documenti in uno ZIP dal browser.",
+      },
+      ja: {
+        name: "Wordテンプレート差し込みツール",
+        description:
+          "CSVデータをWordテンプレートに差し込み、行ごとに編集可能なDOCXを作成してZIPでまとめてダウンロードできます。すべてブラウザー内で行えます。",
+      },
+      ko: {
+        name: "Word 서식 파일 채우기",
+        description:
+          "CSV 데이터로 Word 서식 파일을 채워 각 행마다 편집 가능한 DOCX를 만들고 ZIP으로 한꺼번에 다운로드하세요. 모든 작업은 브라우저에서 이루어집니다.",
+      },
+      ms: {
+        name: "Pengisi Templat Word",
+        description:
+          "Isi templat Word dengan data CSV. Hasilkan satu DOCX yang boleh disunting bagi setiap baris data dan muat turun semuanya dalam fail ZIP, terus dalam pelayar.",
+      },
+      nl: {
+        name: "Word-sjabloon invullen met CSV",
+        description:
+          "Vul een Word-sjabloon in met CSV-gegevens. Maak per rij een bewerkbaar DOCX-bestand en download alle bestanden als ZIP, rechtstreeks in je browser.",
+      },
+      no: {
+        name: "Fyll ut en Word-mal med CSV",
+        description:
+          "Fyll ut en Word-mal med CSV-data. Opprett én redigerbar DOCX-fil per rad og last ned alle som en ZIP-fil direkte i nettleseren.",
+      },
+      pl: {
+        name: "Wypełnianie szablonów Word z pliku CSV",
+        description:
+          "Wypełnij szablon Word danymi z pliku CSV. Utwórz edytowalny plik DOCX dla każdego wiersza i pobierz wszystkie pliki w archiwum ZIP prosto z przeglądarki.",
+      },
+      pt: {
+        name: "Preencher modelos do Word",
+        description:
+          "Preencha um modelo do Word com dados de um CSV. Crie um DOCX editável por linha e baixe todos os documentos em um ZIP pelo navegador.",
+      },
+      ru: {
+        name: "Заполнение шаблонов Word",
+        description:
+          "Заполните шаблон Word данными из CSV. Создайте редактируемый DOCX для каждой строки данных и скачайте все документы в ZIP прямо в браузере.",
+      },
+      sv: {
+        name: "Fyll i en Word-mall med CSV",
+        description:
+          "Fyll i en Word-mall med CSV-data. Skapa ett redigerbart DOCX-dokument per rad och ladda ner alla som en ZIP-fil direkt i webbläsaren.",
+      },
+      th: {
+        name: "กรอกข้อมูลลงในเทมเพลต Word",
+        description:
+          "ใช้ข้อมูล CSV กรอกเทมเพลต Word สร้างไฟล์ DOCX ที่แก้ไขได้หนึ่งไฟล์ต่อแถว แล้วดาวน์โหลดทั้งหมดเป็น ZIP ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Word Şablonu Doldur",
+        description:
+          "Word şablonunu CSV verileriyle doldurun. Her satır için düzenlenebilir bir DOCX oluşturun ve tüm dosyaları tarayıcınızdan tek bir ZIP olarak indirin.",
+      },
+      vi: {
+        name: "Điền mẫu Word",
+        description:
+          "Điền dữ liệu từ CSV vào mẫu Word. Tạo một tệp DOCX có thể chỉnh sửa cho mỗi dòng dữ liệu và tải cả loạt dưới dạng ZIP ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Word 模板填充工具",
+        description:
+          "用 CSV 数据填充 Word 模板，为每行生成一份可编辑的 DOCX，并打包下载为 ZIP。整个过程在浏览器中完成。",
+      },
+      "zh-TW": {
+        name: "Word 範本填寫工具",
+        description:
+          "用 CSV 資料填入 Word 範本，為每列產生一份可編輯的 DOCX，並將整批檔案打包下載為 ZIP。全程在瀏覽器中完成。",
+      },
+    },
+  },
+  {
     slug: "work-hours-calculator",
     category: "time",
     icon: "calendar-days",
