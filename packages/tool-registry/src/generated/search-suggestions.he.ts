@@ -3344,6 +3344,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "חיתוך המסגרת וסיבוב הווידאו",
+    slug: "video-cropper",
+  },
+  {
+    category: "video",
     name: "חילוץ פריימים מווידאו",
     slug: "video-frame-extractor",
   },

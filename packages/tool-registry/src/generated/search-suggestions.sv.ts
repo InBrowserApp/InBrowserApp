@@ -3344,6 +3344,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Beskär och rotera video",
+    slug: "video-cropper",
+  },
+  {
+    category: "video",
     name: "Extrahera bildrutor från video",
     slug: "video-frame-extractor",
   },

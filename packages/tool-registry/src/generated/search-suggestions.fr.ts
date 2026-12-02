@@ -3344,6 +3344,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Recadrer et faire pivoter une vidéo",
+    slug: "video-cropper",
+  },
+  {
+    category: "video",
     name: "Extracteur d’images vidéo",
     slug: "video-frame-extractor",
   },

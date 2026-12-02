@@ -3344,6 +3344,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Кадрирование и поворот видео",
+    slug: "video-cropper",
+  },
+  {
+    category: "video",
     name: "Извлечение кадров из видео",
     slug: "video-frame-extractor",
   },

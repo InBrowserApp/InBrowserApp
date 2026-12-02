@@ -1,0 +1,116 @@
+import { beforeEach, expect, it, vi } from "vitest"
+import { centeredCrop, cropPixels, rotateCrop } from "./geometry"
+import { exportCrop, readFallbackFrame } from "./media"
+
+const fake = vi.hoisted(() => ({
+  input: "/input/source",
+  ffmpeg: { ffprobe: vi.fn(), exec: vi.fn(), readFile: vi.fn() },
+  close: vi.fn(),
+}))
+vi.mock("@workspace/local-media", () => ({ openLocalMedia: async () => fake }))
+
+const file = new File([], "clip.mov")
+const signal = new AbortController().signal
+const size = { width: 640, height: 360 }
+
+beforeEach(() => {
+  vi.resetAllMocks()
+  fake.ffmpeg.ffprobe.mockResolvedValue(-1)
+  fake.ffmpeg.exec.mockResolvedValue(0)
+  fake.ffmpeg.readFile.mockResolvedValue(Uint8Array.of(1, 2, 3))
+})
+
+it("rotates an off-center crop and keeps tiny edge selections in bounds", () => {
+  const crop = { x: 10, y: 20, width: 40, height: 30, unit: "%" } as const
+  const turned = rotateCrop(crop, 90)
+  expect(turned).toEqual({ x: 50, y: 10, width: 30, height: 40, unit: "%" })
+  expect(rotateCrop(turned, 270)).toEqual(crop)
+  expect(
+    cropPixels({ ...crop, x: 100, y: 100, width: 1, height: 1 }, size)
+  ).toEqual({
+    x: 638,
+    y: 358,
+    width: 2,
+    height: 2,
+  })
+})
+
+it.each([
+  [
+    {
+      width: 720,
+      height: 480,
+      sample_aspect_ratio: "8:9",
+      side_data_list: [{ rotation: 90 }],
+    },
+    { width: 480, height: 640 },
+    "scale=480:640,setsar=1",
+  ],
+  [
+    { width: 1920, height: 1080, sample_aspect_ratio: "0:1" },
+    { width: 1920, height: 1080 },
+    "scale=1280:720,setsar=1",
+  ],
+  [{ width: 641, height: 361 }, size, "scale=640:360,setsar=1"],
+])("reads an oriented fallback frame %#", async (stream, display, filter) => {
+  fake.ffmpeg.readFile.mockResolvedValueOnce(
+    JSON.stringify({ streams: [stream] })
+  )
+  const frame = await readFallbackFrame(file, signal)
+  expect(frame.size).toEqual(display)
+  expect(frame.blob.type).toBe("image/png")
+  expect(fake.ffmpeg.exec).toHaveBeenCalledWith(
+    expect.arrayContaining(["0:V:0", filter, "frame.png"])
+  )
+  expect(fake.close).toHaveBeenCalledOnce()
+})
+
+it("closes the worker when the source has no decodable frame", async () => {
+  fake.ffmpeg.readFile.mockResolvedValueOnce('{"streams":[]}')
+  await expect(readFallbackFrame(file, signal)).rejects.toThrow(
+    "Missing video track"
+  )
+  fake.ffmpeg.readFile.mockResolvedValueOnce(
+    JSON.stringify({ streams: [size] })
+  )
+  fake.ffmpeg.exec.mockResolvedValueOnce(1)
+  await expect(readFallbackFrame(file, signal)).rejects.toThrow(
+    "Could not read a video frame"
+  )
+  expect(fake.close).toHaveBeenCalledTimes(2)
+})
+
+it.each([
+  [0, "crop=202:360:219:0:exact=1"],
+  [90, "transpose=clock,crop=202:640:79:0:exact=1"],
+  [180, "hflip,vflip,crop=202:360:219:0:exact=1"],
+  [270, "transpose=cclock,crop=202:640:79:0:exact=1"],
+] as const)(
+  "exports a spatial crop with rotation %s and optional audio",
+  async (rotation, tail) => {
+    const oriented = rotation % 180 === 0 ? size : { width: 360, height: 640 }
+    const crop = centeredCrop(oriented, 202 / oriented.height)
+    const blob = await exportCrop(file, size, rotation, crop, signal)
+    expect(blob.type).toBe("video/mp4")
+    expect(fake.ffmpeg.exec).toHaveBeenCalledWith(
+      expect.arrayContaining([
+        `scale=640:360,setsar=1,${tail}`,
+        "0:V:0",
+        "0:a:0?",
+        "vfr",
+        "aac",
+        "cropped.mp4",
+      ])
+    )
+    expect(fake.close).toHaveBeenCalledOnce()
+  }
+)
+
+it("rejects a failed MP4 export and closes the worker", async () => {
+  fake.ffmpeg.exec.mockResolvedValueOnce(1)
+  await expect(
+    exportCrop(file, size, 0, centeredCrop(size), signal)
+  ).rejects.toThrow("Could not export the video")
+  expect(fake.ffmpeg.readFile).not.toHaveBeenCalled()
+  expect(fake.close).toHaveBeenCalledOnce()
+})

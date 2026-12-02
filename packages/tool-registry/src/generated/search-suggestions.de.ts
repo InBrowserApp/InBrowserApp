@@ -3344,6 +3344,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Videobild zuschneiden und drehen",
+    slug: "video-cropper",
+  },
+  {
+    category: "video",
     name: "Video-Einzelbilder extrahieren",
     slug: "video-frame-extractor",
   },

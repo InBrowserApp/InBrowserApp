@@ -3344,6 +3344,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Kadrowanie i obracanie wideo",
+    slug: "video-cropper",
+  },
+  {
+    category: "video",
     name: "Wyodrębnianie klatek wideo",
     slug: "video-frame-extractor",
   },

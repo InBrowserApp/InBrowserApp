@@ -3344,6 +3344,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Beskjær og roter video",
+    slug: "video-cropper",
+  },
+  {
+    category: "video",
     name: "Stillbilder fra video",
     slug: "video-frame-extractor",
   },

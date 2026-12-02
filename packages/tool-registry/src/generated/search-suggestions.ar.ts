@@ -3344,6 +3344,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "اقتصاص إطار الفيديو وتدويره",
+    slug: "video-cropper",
+  },
+  {
+    category: "video",
     name: "أداة استخراج إطارات الفيديو",
     slug: "video-frame-extractor",
   },

@@ -61458,6 +61458,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "video-cropper",
+    language: "ar",
+  },
+  {
+    slug: "video-cropper",
+    language: "de",
+  },
+  {
+    slug: "video-cropper",
+    language: "en",
+  },
+  {
+    slug: "video-cropper",
+    language: "es",
+  },
+  {
+    slug: "video-cropper",
+    language: "fr",
+  },
+  {
+    slug: "video-cropper",
+    language: "he",
+  },
+  {
+    slug: "video-cropper",
+    language: "hi",
+  },
+  {
+    slug: "video-cropper",
+    language: "id",
+  },
+  {
+    slug: "video-cropper",
+    language: "it",
+  },
+  {
+    slug: "video-cropper",
+    language: "ja",
+  },
+  {
+    slug: "video-cropper",
+    language: "ko",
+  },
+  {
+    slug: "video-cropper",
+    language: "ms",
+  },
+  {
+    slug: "video-cropper",
+    language: "nl",
+  },
+  {
+    slug: "video-cropper",
+    language: "no",
+  },
+  {
+    slug: "video-cropper",
+    language: "pl",
+  },
+  {
+    slug: "video-cropper",
+    language: "pt",
+  },
+  {
+    slug: "video-cropper",
+    language: "ru",
+  },
+  {
+    slug: "video-cropper",
+    language: "sv",
+  },
+  {
+    slug: "video-cropper",
+    language: "th",
+  },
+  {
+    slug: "video-cropper",
+    language: "tr",
+  },
+  {
+    slug: "video-cropper",
+    language: "vi",
+  },
+  {
+    slug: "video-cropper",
+    language: "zh-CN",
+  },
+  {
+    slug: "video-cropper",
+    language: "zh-TW",
+  },
+  {
     slug: "video-frame-extractor",
     language: "ar",
   },

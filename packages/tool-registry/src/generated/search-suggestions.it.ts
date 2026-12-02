@@ -3344,6 +3344,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Ritaglia e ruota video",
+    slug: "video-cropper",
+  },
+  {
+    category: "video",
     name: "Estrattore di fotogrammi video",
     slug: "video-frame-extractor",
   },
