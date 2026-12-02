@@ -63942,6 +63942,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "validate-pdfa",
+    language: "ar",
+  },
+  {
+    slug: "validate-pdfa",
+    language: "de",
+  },
+  {
+    slug: "validate-pdfa",
+    language: "en",
+  },
+  {
+    slug: "validate-pdfa",
+    language: "es",
+  },
+  {
+    slug: "validate-pdfa",
+    language: "fr",
+  },
+  {
+    slug: "validate-pdfa",
+    language: "he",
+  },
+  {
+    slug: "validate-pdfa",
+    language: "hi",
+  },
+  {
+    slug: "validate-pdfa",
+    language: "id",
+  },
+  {
+    slug: "validate-pdfa",
+    language: "it",
+  },
+  {
+    slug: "validate-pdfa",
+    language: "ja",
+  },
+  {
+    slug: "validate-pdfa",
+    language: "ko",
+  },
+  {
+    slug: "validate-pdfa",
+    language: "ms",
+  },
+  {
+    slug: "validate-pdfa",
+    language: "nl",
+  },
+  {
+    slug: "validate-pdfa",
+    language: "no",
+  },
+  {
+    slug: "validate-pdfa",
+    language: "pl",
+  },
+  {
+    slug: "validate-pdfa",
+    language: "pt",
+  },
+  {
+    slug: "validate-pdfa",
+    language: "ru",
+  },
+  {
+    slug: "validate-pdfa",
+    language: "sv",
+  },
+  {
+    slug: "validate-pdfa",
+    language: "th",
+  },
+  {
+    slug: "validate-pdfa",
+    language: "tr",
+  },
+  {
+    slug: "validate-pdfa",
+    language: "vi",
+  },
+  {
+    slug: "validate-pdfa",
+    language: "zh-CN",
+  },
+  {
+    slug: "validate-pdfa",
+    language: "zh-TW",
+  },
+  {
     slug: "vcard-csv-converter",
     language: "ar",
   },

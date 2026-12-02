@@ -1,0 +1,4 @@
+{
+  "name": "驗證 PDF/A 合規性",
+  "description": "使用 veraPDF 線上驗證 PDF/A 合規性。直接在瀏覽器中檢查 PDF/A-1 到 PDF/A-4、查看未通過的 ISO 19005 規則並下載詳細報告。"
+}

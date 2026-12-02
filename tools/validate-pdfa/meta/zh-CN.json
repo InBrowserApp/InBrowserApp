@@ -1,0 +1,4 @@
+{
+  "name": "验证 PDF/A 合规性",
+  "description": "使用 veraPDF 在线验证 PDF/A 合规性。直接在浏览器中检查 PDF/A-1 至 PDF/A-4，查看未通过的 ISO 19005 规则并下载详细报告。"
+}

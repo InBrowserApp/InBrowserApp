@@ -3478,6 +3478,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "uuid-validator",
   },
   {
+    category: "pdf",
+    name: "Sprawdź zgodność z PDF/A",
+    slug: "validate-pdfa",
+  },
+  {
     category: "document",
     name: "Konwerter vCard i CSV",
     slug: "vcard-csv-converter",
