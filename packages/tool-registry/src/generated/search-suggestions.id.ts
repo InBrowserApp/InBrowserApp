@@ -2963,6 +2963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "diagram",
+    name: "Pembuat Diagram Pohon Sintaksis",
+    slug: "syntax-tree-generator",
+  },
+  {
     category: "geo",
     name: "Penampil TCX dan Konverter ke GPX",
     slug: "tcx-viewer",

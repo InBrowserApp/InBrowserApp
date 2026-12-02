@@ -2963,6 +2963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "diagram",
+    name: "เครื่องมือวาดแผนภูมิต้นไม้ทางวากยสัมพันธ์",
+    slug: "syntax-tree-generator",
+  },
+  {
     category: "geo",
     name: "โปรแกรมดู TCX และแปลงเป็น GPX",
     slug: "tcx-viewer",

@@ -2963,6 +2963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "diagram",
+    name: "מחולל עצים תחביריים",
+    slug: "syntax-tree-generator",
+  },
+  {
     category: "geo",
     name: "מציג TCX וממיר ל־GPX",
     slug: "tcx-viewer",

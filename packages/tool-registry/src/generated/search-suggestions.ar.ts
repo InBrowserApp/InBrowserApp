@@ -2963,6 +2963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "diagram",
+    name: "مولّد أشجار التركيب النحوي",
+    slug: "syntax-tree-generator",
+  },
+  {
     category: "geo",
     name: "عارض TCX ومحوّل إلى GPX",
     slug: "tcx-viewer",

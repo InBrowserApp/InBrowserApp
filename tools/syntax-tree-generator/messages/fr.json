@@ -1,0 +1,17 @@
+{
+  "notation": "Notation entre crochets",
+  "placeholder": "[S [NP [Det The] [N cat]] [VP [V slept]]]",
+  "example": "Charger un exemple",
+  "clear": "Effacer le texte",
+  "preview": "Arbre syntaxique",
+  "empty": "Saisissez un arbre avec ses étiquettes pour afficher le diagramme ici.",
+  "download": "Télécharger le SVG",
+  "location": "Ligne {line}, colonne {column}",
+  "errors": {
+    "missingLabel": "Ajoutez une étiquette après le crochet ou la parenthèse d’ouverture.",
+    "unclosed": "Fermez le groupe qui commence ici.",
+    "wrongClose": "Fermez ce groupe avec le crochet ou la parenthèse qui lui correspond.",
+    "unexpectedClose": "Retirez ce signe de fermeture ou ajoutez le signe d’ouverture correspondant.",
+    "extraContent": "Placez tout l’arbre entre une seule paire de crochets ou de parenthèses."
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Generator for syntakstrær",
+  "description": "Tegn et syntakstre med etiketter i hakeparenteser eller vanlige parenteser. Rediger frasestrukturen, se treet og last det ned som en skalerbar SVG-fil."
+}

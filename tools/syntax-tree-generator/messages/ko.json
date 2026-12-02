@@ -1,0 +1,17 @@
+{
+  "notation": "괄호 표기",
+  "placeholder": "[S [NP [Det The] [N cat]] [VP [V slept]]]",
+  "example": "예시 불러오기",
+  "clear": "텍스트 지우기",
+  "preview": "통사 수형도",
+  "empty": "라벨이 있는 트리 구조를 입력하면 여기에 그림이 표시됩니다.",
+  "download": "SVG 다운로드",
+  "location": "{line}행, {column}열",
+  "errors": {
+    "missingLabel": "여는 괄호 뒤에 라벨을 추가하세요.",
+    "unclosed": "여기서 시작한 그룹의 괄호를 닫으세요.",
+    "wrongClose": "이 그룹의 여는 괄호와 짝이 맞는 닫는 괄호를 사용하세요.",
+    "unexpectedClose": "이 닫는 괄호를 지우거나 짝이 되는 여는 괄호를 추가하세요.",
+    "extraContent": "전체 트리를 맨 바깥쪽 괄호 한 쌍 안에 넣으세요."
+  }
+}

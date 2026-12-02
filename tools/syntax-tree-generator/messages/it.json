@@ -1,0 +1,17 @@
+{
+  "notation": "Notazione tra parentesi",
+  "placeholder": "[S [NP [Det The] [N cat]] [VP [V slept]]]",
+  "example": "Carica un esempio",
+  "clear": "Cancella il testo",
+  "preview": "Albero sintattico",
+  "empty": "Inserisci un albero con etichette per visualizzare qui il diagramma.",
+  "download": "Scarica SVG",
+  "location": "Riga {line}, colonna {column}",
+  "errors": {
+    "missingLabel": "Aggiungi un’etichetta dopo la parentesi di apertura.",
+    "unclosed": "Chiudi il gruppo che inizia qui.",
+    "wrongClose": "Usa la parentesi di chiusura corrispondente a questo gruppo.",
+    "unexpectedClose": "Rimuovi questa parentesi di chiusura o aggiungi la parentesi di apertura corrispondente.",
+    "extraContent": "Racchiudi l’intero albero in un’unica coppia di parentesi."
+  }
+}

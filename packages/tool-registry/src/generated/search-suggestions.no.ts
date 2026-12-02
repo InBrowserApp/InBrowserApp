@@ -2963,6 +2963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "diagram",
+    name: "Generator for syntakstrær",
+    slug: "syntax-tree-generator",
+  },
+  {
     category: "geo",
     name: "TCX-viser med GPX-eksport",
     slug: "tcx-viewer",

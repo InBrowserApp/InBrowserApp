@@ -1,0 +1,17 @@
+{
+  "notation": "Notação com colchetes",
+  "placeholder": "[S [NP [Det The] [N cat]] [VP [V slept]]]",
+  "example": "Carregar exemplo",
+  "clear": "Limpar texto",
+  "preview": "Árvore sintática",
+  "empty": "Insira uma árvore com rótulos para ver o diagrama aqui.",
+  "download": "Baixar SVG",
+  "location": "Linha {line}, coluna {column}",
+  "errors": {
+    "missingLabel": "Adicione um rótulo depois do colchete ou parêntese de abertura.",
+    "unclosed": "Feche o grupo que começa aqui.",
+    "wrongClose": "Use o colchete ou parêntese de fechamento correspondente a este grupo.",
+    "unexpectedClose": "Remova este sinal de fechamento ou adicione o sinal de abertura correspondente.",
+    "extraContent": "Coloque a árvore inteira dentro de um único par de colchetes ou parênteses."
+  }
+}

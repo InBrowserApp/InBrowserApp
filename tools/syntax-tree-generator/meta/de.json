@@ -1,0 +1,4 @@
+{
+  "name": "Syntaxbaum-Generator",
+  "description": "Erstelle einen Syntaxbaum aus beschrifteten eckigen oder runden Klammern. Bearbeite die Phrasenstruktur, prüfe den Konstituentenbaum in der Vorschau und lade ihn als SVG herunter."
+}

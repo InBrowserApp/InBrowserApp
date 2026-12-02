@@ -1,0 +1,17 @@
+{
+  "notation": "Notacja nawiasowa",
+  "placeholder": "[S [NP [Det The] [N cat]] [VP [V slept]]]",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść tekst",
+  "preview": "Drzewo składniowe",
+  "empty": "Wpisz strukturę drzewa z etykietami, aby zobaczyć tutaj diagram.",
+  "download": "Pobierz SVG",
+  "location": "Wiersz {line}, kolumna {column}",
+  "errors": {
+    "missingLabel": "Dodaj etykietę po nawiasie otwierającym.",
+    "unclosed": "Zamknij grupę, która zaczyna się w tym miejscu.",
+    "wrongClose": "Użyj nawiasu zamykającego pasującego do nawiasu otwierającego grupę.",
+    "unexpectedClose": "Usuń ten nawias zamykający lub dodaj pasujący nawias otwierający.",
+    "extraContent": "Umieść całe drzewo w jednej parze zewnętrznych nawiasów."
+  }
+}

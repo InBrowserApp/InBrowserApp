@@ -2963,6 +2963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "diagram",
+    name: "통사 수형도 생성기",
+    slug: "syntax-tree-generator",
+  },
+  {
     category: "geo",
     name: "TCX 뷰어 및 GPX 변환기",
     slug: "tcx-viewer",
