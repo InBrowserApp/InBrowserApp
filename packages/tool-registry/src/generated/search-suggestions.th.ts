@@ -2549,6 +2549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "แปลง PowerPoint เป็นเอกสารประกอบใน Word",
+    slug: "pptx-to-word-handouts",
+  },
+  {
+    category: "document",
     name: "โปรแกรมดู PPTX",
     slug: "pptx-viewer",
   },

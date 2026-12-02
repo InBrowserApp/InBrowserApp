@@ -2549,6 +2549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Lag Word-støtteark fra PowerPoint",
+    slug: "pptx-to-word-handouts",
+  },
+  {
+    category: "document",
     name: "PPTX-viser",
     slug: "pptx-viewer",
   },

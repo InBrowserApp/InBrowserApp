@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Wybierz plik PowerPoint",
+  "changeFile": "Zmień plik",
+  "dropHint": "Lub upuść plik tutaj",
+  "includeNotes": "Uwzględnij notatki prelegenta",
+  "create": "Utwórz materiały DOCX",
+  "download": "Pobierz materiały DOCX",
+  "opening": "Otwieranie prezentacji…",
+  "rendering": "Przygotowywanie slajdu ({done} z {total})",
+  "writing": "Tworzenie dokumentu Word…",
+  "cancel": "Anuluj",
+  "slide": "Slajd {number}",
+  "notes": "Notatki",
+  "noSlides": "Prezentacja nie zawiera widocznych slajdów.",
+  "invalid": "Nie udało się otworzyć prezentacji. Wybierz plik PowerPoint w formacie .pptx.",
+  "protected": "Prezentacja jest chroniona hasłem. Najpierw zapisz jej niezaszyfrowaną kopię.",
+  "unsupported": "Nie udało się odtworzyć wyglądu wszystkich slajdów. Osadź połączone multimedia w prezentacji i spróbuj ponownie.",
+  "resource": "Odtworzenie wyglądu prezentacji wymaga więcej zasobów. Spróbuj użyć mniejszej prezentacji.",
+  "failed": "Nie udało się utworzyć materiałów w formacie Word. Spróbuj ponownie zapisać plik w PowerPoint."
+}

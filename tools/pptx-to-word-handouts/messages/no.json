@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Velg en PowerPoint-fil",
+  "changeFile": "Bytt fil",
+  "dropHint": "Eller slipp filen her",
+  "includeNotes": "Ta med foredragsnotater",
+  "create": "Opprett Word-støtteark",
+  "download": "Last ned Word-støtteark",
+  "opening": "Åpner presentasjonen …",
+  "rendering": "Klargjør lysbilde {done} av {total}",
+  "writing": "Oppretter Word-dokument …",
+  "cancel": "Avbryt",
+  "slide": "Lysbilde {number}",
+  "notes": "Notater",
+  "noSlides": "Presentasjonen har ingen synlige lysbilder.",
+  "invalid": "Kunne ikke åpne presentasjonen. Velg en PowerPoint-fil i .pptx-format.",
+  "protected": "Presentasjonen er passordbeskyttet. Lagre en ukryptert kopi først.",
+  "unsupported": "Kunne ikke gjengi alle lysbildene. Bygg eventuelle koblede mediefiler inn i presentasjonen og prøv på nytt.",
+  "resource": "Det trengs mer ressurser for å gjengi presentasjonen. Prøv en mindre presentasjon.",
+  "failed": "Kunne ikke opprette Word-støttearket. Prøv å lagre PowerPoint-filen på nytt."
+}

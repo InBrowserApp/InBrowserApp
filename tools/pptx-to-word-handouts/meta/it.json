@@ -1,0 +1,4 @@
+{
+  "name": "Crea stampati Word da PowerPoint",
+  "description": "Trasforma una presentazione PowerPoint (PPTX) in uno stampato Word (DOCX). Ogni diapositiva visibile inizia su una nuova pagina, con note del relatore modificabili o spazio per scrivere. Nessun caricamento su server."
+}

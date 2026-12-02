@@ -2549,6 +2549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Converter PowerPoint em folheto do Word",
+    slug: "pptx-to-word-handouts",
+  },
+  {
+    category: "document",
     name: "Visualizador de PPTX",
     slug: "pptx-viewer",
   },

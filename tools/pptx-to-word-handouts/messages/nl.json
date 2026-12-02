@@ -1,0 +1,20 @@
+{
+  "chooseFile": "PowerPoint-bestand kiezen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "Of sleep het bestand hierheen",
+  "includeNotes": "Sprekersnotities opnemen",
+  "create": "Word-hand-out maken",
+  "download": "Word-hand-out downloaden",
+  "opening": "Presentatie openen…",
+  "rendering": "Dia {done} van {total} voorbereiden",
+  "writing": "Word-document maken…",
+  "cancel": "Annuleren",
+  "slide": "Dia {number}",
+  "notes": "Notities",
+  "noSlides": "Deze presentatie heeft geen zichtbare dia’s.",
+  "invalid": "Deze presentatie kon niet worden geopend. Kies een PowerPoint-bestand in .pptx-formaat.",
+  "protected": "Deze presentatie is beveiligd met een wachtwoord. Sla eerst een onversleutelde kopie op.",
+  "unsupported": "Sommige dia’s konden niet worden weergegeven. Sluit gekoppelde media in de presentatie in en probeer het opnieuw.",
+  "resource": "Deze presentatie vraagt meer van je apparaat om de dia’s weer te geven. Probeer een kleinere presentatie.",
+  "failed": "De Word-hand-out kon niet worden gemaakt. Sla het PowerPoint-bestand opnieuw op en probeer het nog eens."
+}

@@ -2549,6 +2549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Skapa åhörarkopior i Word från PowerPoint",
+    slug: "pptx-to-word-handouts",
+  },
+  {
+    category: "document",
     name: "PPTX-visare",
     slug: "pptx-viewer",
   },

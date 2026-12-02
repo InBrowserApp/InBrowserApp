@@ -2549,6 +2549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Crea stampati Word da PowerPoint",
+    slug: "pptx-to-word-handouts",
+  },
+  {
+    category: "document",
     name: "Visualizzatore PPTX",
     slug: "pptx-viewer",
   },

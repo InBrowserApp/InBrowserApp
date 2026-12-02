@@ -1,6 +1,6 @@
-import { openArchive, resolvePath } from "./archive"
+import { openArchive, slidePaths } from "./archive"
 import type { Part, Archive } from "./archive"
-import { attr, child, children, descendants, is, P, R } from "./xml"
+import { attr, child, children, descendants, is, P } from "./xml"
 import type { Element } from "./xml"
 import { placeholder, shapeStyle } from "./styles"
 import { escapeText, paragraphs } from "./text"
@@ -116,19 +116,8 @@ function slideContent(
 export function formatPresentation(bytes: Uint8Array, labels: Labels): string {
   const archive = openArchive(bytes)
   const { main } = archive
-  if (!is(main.root, "presentation", P)) throw new Error("invalid")
-  const list = child(main.root, "sldIdLst", P)
-  const slides = children(list)
-    .filter((node) => is(node, "sldId", P))
-    .map((node) => {
-      const id = attr(node, "id", R)
-      const rel = id && main.relationships.get(id)
-      if (!rel || rel.type !== "slide" || rel.external)
-        throw new Error("invalid")
-      return resolvePath(main.path, rel.target)
-    })
+  const slides = slidePaths(archive)
   if (!slides.length) throw new Error("noText")
-  if (new Set(slides).size !== slides.length) throw new Error("invalid")
   const context: Context = {
     labels,
     hasText: false,

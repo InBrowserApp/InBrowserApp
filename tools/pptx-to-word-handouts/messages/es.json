@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Elegir archivo de PowerPoint",
+  "changeFile": "Cambiar archivo",
+  "dropHint": "O arrástralo aquí",
+  "includeNotes": "Incluir notas del orador",
+  "create": "Crear documento de Word",
+  "download": "Descargar documento de Word",
+  "opening": "Abriendo la presentación…",
+  "rendering": "Preparando la diapositiva {done} de {total}",
+  "writing": "Creando el documento de Word…",
+  "cancel": "Cancelar",
+  "slide": "Diapositiva {number}",
+  "notes": "Notas",
+  "noSlides": "Esta presentación no tiene diapositivas visibles.",
+  "invalid": "No se pudo abrir la presentación. Elige un archivo .pptx de PowerPoint.",
+  "protected": "La presentación está protegida con contraseña. Guarda primero una copia sin cifrar.",
+  "unsupported": "No se pudieron preparar todas las diapositivas. Guarda los archivos multimedia vinculados dentro de la presentación y vuelve a intentarlo.",
+  "resource": "Esta presentación requiere más recursos para preparar las diapositivas. Prueba con una presentación más pequeña.",
+  "failed": "No se pudo crear el documento de Word. Prueba a guardar de nuevo el archivo de PowerPoint."
+}

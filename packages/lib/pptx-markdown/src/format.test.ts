@@ -3,6 +3,7 @@ import { strFromU8, strToU8, unzipSync, zipSync } from "fflate"
 import { marked } from "marked"
 import { expect, test } from "vitest"
 import { formatPresentation } from "./format"
+import { readSpeakerNotes } from "./speaker-notes"
 import { convert } from "./convert"
 import { parseXml, children, attr, P, A, R, REL } from "./xml"
 import { resolvePath } from "./archive"
@@ -73,6 +74,19 @@ test("exports a real PowerPoint package in presentation order with notes and hid
   expect(output.indexOf("Speaker notes 中文")).toBeLessThan(
     output.indexOf("Slide 2")
   )
+})
+
+test("reads plain speaker notes with soft breaks and ignores the notes-page footer", () => {
+  const body =
+    "<a:p><a:r><a:t>First line</a:t></a:r><a:br/><a:r><a:t>Next line</a:t></a:r></a:p>" +
+    paragraph("New paragraph")
+  const notes = `<p:notes ${namespaces}><p:cSld><p:spTree>${shape(body, '<p:ph idx="3"/>')}${shape(paragraph("Template footer"), '<p:ph type="ftr"/>')}</p:spTree></p:cSld></p:notes>`
+  expect(
+    readSpeakerNotes(
+      modified({ "ppt/notesSlides/notesSlide1.xml": notes }),
+      [1, 0]
+    )
+  ).toEqual(["Notes for slide two", "First line\nNext line\nNew paragraph"])
 })
 
 test("uses the slide ID list, not archive or filename order; resolves internal links", () => {

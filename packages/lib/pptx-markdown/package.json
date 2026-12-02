@@ -5,6 +5,7 @@
   "type": "module",
   "exports": {
     ".": "./src/export-document.ts",
+    "./notes": "./src/speaker-notes.ts",
     "./types": "./src/types.ts",
     "./errors": "./src/errors.ts"
   },

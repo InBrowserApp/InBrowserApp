@@ -2549,6 +2549,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "تحويل PowerPoint إلى نشرات Word",
+    slug: "pptx-to-word-handouts",
+  },
+  {
+    category: "document",
     name: "عارض PPTX",
     slug: "pptx-viewer",
   },

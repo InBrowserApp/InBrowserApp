@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Pilih fail PowerPoint",
+  "changeFile": "Tukar fail",
+  "dropHint": "Atau lepaskan fail di sini",
+  "includeNotes": "Sertakan nota pembentang",
+  "create": "Buat bahan edaran Word",
+  "download": "Muat turun bahan edaran Word",
+  "opening": "Sedang membuka persembahan…",
+  "rendering": "Sedang menyediakan slaid {done} daripada {total}",
+  "writing": "Sedang mencipta dokumen Word…",
+  "cancel": "Batal",
+  "slide": "Slaid {number}",
+  "notes": "Nota",
+  "noSlides": "Persembahan ini tiada slaid untuk dipaparkan.",
+  "invalid": "Persembahan ini tidak dapat dibuka. Pilih fail PowerPoint .pptx.",
+  "protected": "Persembahan ini dilindungi kata laluan. Simpan salinan yang tidak disulitkan dahulu.",
+  "unsupported": "Sesetengah slaid tidak dapat dipaparkan. Simpan media yang dipautkan dalam fail persembahan dan cuba lagi.",
+  "resource": "Lebih banyak sumber diperlukan untuk memaparkan persembahan ini. Cuba persembahan yang lebih kecil.",
+  "failed": "Bahan edaran Word tidak dapat dihasilkan. Cuba simpan semula fail PowerPoint."
+}

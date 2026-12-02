@@ -46830,6 +46830,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pptx-to-word-handouts",
+    language: "ar",
+  },
+  {
+    slug: "pptx-to-word-handouts",
+    language: "de",
+  },
+  {
+    slug: "pptx-to-word-handouts",
+    language: "en",
+  },
+  {
+    slug: "pptx-to-word-handouts",
+    language: "es",
+  },
+  {
+    slug: "pptx-to-word-handouts",
+    language: "fr",
+  },
+  {
+    slug: "pptx-to-word-handouts",
+    language: "he",
+  },
+  {
+    slug: "pptx-to-word-handouts",
+    language: "hi",
+  },
+  {
+    slug: "pptx-to-word-handouts",
+    language: "id",
+  },
+  {
+    slug: "pptx-to-word-handouts",
+    language: "it",
+  },
+  {
+    slug: "pptx-to-word-handouts",
+    language: "ja",
+  },
+  {
+    slug: "pptx-to-word-handouts",
+    language: "ko",
+  },
+  {
+    slug: "pptx-to-word-handouts",
+    language: "ms",
+  },
+  {
+    slug: "pptx-to-word-handouts",
+    language: "nl",
+  },
+  {
+    slug: "pptx-to-word-handouts",
+    language: "no",
+  },
+  {
+    slug: "pptx-to-word-handouts",
+    language: "pl",
+  },
+  {
+    slug: "pptx-to-word-handouts",
+    language: "pt",
+  },
+  {
+    slug: "pptx-to-word-handouts",
+    language: "ru",
+  },
+  {
+    slug: "pptx-to-word-handouts",
+    language: "sv",
+  },
+  {
+    slug: "pptx-to-word-handouts",
+    language: "th",
+  },
+  {
+    slug: "pptx-to-word-handouts",
+    language: "tr",
+  },
+  {
+    slug: "pptx-to-word-handouts",
+    language: "vi",
+  },
+  {
+    slug: "pptx-to-word-handouts",
+    language: "zh-CN",
+  },
+  {
+    slug: "pptx-to-word-handouts",
+    language: "zh-TW",
+  },
+  {
     slug: "pptx-viewer",
     language: "ar",
   },

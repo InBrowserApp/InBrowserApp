@@ -1,0 +1,20 @@
+{
+  "chooseFile": "PowerPoint dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Ya da buraya sürükleyip bırakın",
+  "includeNotes": "Konuşmacı notlarını ekle",
+  "create": "Dinleyici notu oluştur",
+  "download": "Word dinleyici notunu indir",
+  "opening": "Sunu açılıyor…",
+  "rendering": "Slayt hazırlanıyor ({done}/{total})",
+  "writing": "Word belgesi oluşturuluyor…",
+  "cancel": "İptal",
+  "slide": "Slayt {number}",
+  "notes": "Notlar",
+  "noSlides": "Bu sunuda görünür slayt yok.",
+  "invalid": "Sunu açılamadı. .pptx uzantılı bir PowerPoint dosyası seçin.",
+  "protected": "Bu sunu parolayla korunuyor. Önce şifrelenmemiş bir kopya kaydedin.",
+  "unsupported": "Tüm slaytlar görüntülenemedi. Bağlantılı medyayı sununun içine kaydedip tekrar deneyin.",
+  "resource": "Bu sunuyu görüntülemek için daha fazla kaynak gerekiyor. Daha küçük bir sunu deneyin.",
+  "failed": "Word dinleyici notu oluşturulamadı. PowerPoint dosyasını yeniden kaydetmeyi deneyin."
+}

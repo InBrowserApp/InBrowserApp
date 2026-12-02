@@ -1,0 +1,26 @@
+{
+  "name": "@tool/pptx-to-word-handouts",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./manifest": "./manifest.ts",
+    "./page": "./index.astro"
+  },
+  "dependencies": {
+    "@tool/pptx-to-pdf-converter": "workspace:*",
+    "@workspace/pptx-markdown": "workspace:*",
+    "@workspace/tool-sdk": "workspace:*",
+    "@workspace/ui": "workspace:*",
+    "docx": "catalog:"
+  },
+  "peerDependencies": {
+    "astro": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:"
+  },
+  "devDependencies": {
+    "fflate": "catalog:",
+    "vitest": "catalog:"
+  }
+}
