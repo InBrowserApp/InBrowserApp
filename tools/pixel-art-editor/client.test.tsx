@@ -93,6 +93,13 @@ it("duplicates, moves, inserts and deletes frames while preserving the project",
   })
   fireEvent.click(button(english.resize))
   expect(saved().frames.every(({ cells }) => cells.length === 160)).toBe(true)
+  fireEvent.click(button(english.undo))
+  expect(
+    screen.getByRole<HTMLInputElement>("spinbutton", { name: english.width })
+      .value
+  ).toBe("16")
+  expect(button(english.resize).hasAttribute("disabled")).toBe(true)
+  fireEvent.click(button(english.redo))
   fireEvent.change(screen.getByRole("combobox", { name: english.fps }), {
     target: { value: "12" },
   })
@@ -115,9 +122,13 @@ it("loops at the selected speed, pauses on the visible frame and stops when ther
   fireEvent.click(button(english.pause))
   act(() => vi.advanceTimersByTime(500))
   expect(previewFrame()).toBe("2")
+  fireEvent.click(button("Frame 2"))
+  fireEvent.click(button("Frame 1"))
+  expect(previewFrame()).toBe("1")
   fireEvent.click(button(english.play))
   pick(english.project, english.newProject)
   expect(button(english.play).hasAttribute("disabled")).toBe(true)
+  expect(screen.getAllByRole("combobox", { name: english.fps })).toHaveLength(1)
   fireEvent.click(button(english.addFrame))
   expect(button(english.play).hasAttribute("disabled")).toBe(false)
 })

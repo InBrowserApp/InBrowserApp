@@ -45,19 +45,19 @@ export function ProjectActions({
 }) {
   const source = useRef<HTMLInputElement>(null)
   const [scale, setScale] = useState<number>(1)
-  const [busy, setBusy] = useState(false)
-  const [exportFailed, setExportFailed] = useState(false)
+  const [exportStatus, setExportStatus] = useState<
+    "idle" | "exporting" | "failed"
+  >("idle")
+  const busy = exportStatus === "exporting"
 
   async function saveImage(kind: ExportKind) {
-    setBusy(true)
-    setExportFailed(false)
+    setExportStatus("exporting")
     try {
       const { blob, name } = await exportDrawing(project, scale, index, kind)
       downloadBlob(blob, name)
+      setExportStatus("idle")
     } catch {
-      setExportFailed(true)
-    } finally {
-      setBusy(false)
+      setExportStatus("failed")
     }
   }
 
@@ -167,7 +167,7 @@ export function ProjectActions({
           </select>
         </label>
       </div>
-      {(error || exportFailed) && (
+      {(error || exportStatus === "failed") && (
         <p role="alert" className="text-sm text-destructive">
           {error || m.exportError}
         </p>

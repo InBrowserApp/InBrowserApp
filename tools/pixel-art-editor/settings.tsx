@@ -1,4 +1,4 @@
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Plus } from "@workspace/ui/icons"
@@ -21,25 +21,23 @@ export function Palette({
   const [custom, setCustom] = useState("#6fcbd1")
   return (
     <div
-      className="flex min-w-0 flex-wrap items-center gap-2 border-t px-3 py-2.5"
+      className="flex min-w-0 flex-wrap items-center gap-x-1 gap-y-1.5 border-t px-3 py-2.5"
       role="group"
       aria-label={m.palette}
     >
-      <div className="flex min-w-0 flex-wrap items-center gap-1">
-        {palette.map((hex, index) => (
-          <button
-            key={index}
-            type="button"
-            style={{ background: hex }}
-            aria-label={m.color.replace("{hex}", hex)}
-            title={hex}
-            className="size-7 shrink-0 rounded-md border border-black/15 ring-offset-1 ring-offset-background focus-visible:outline-2 aria-pressed:ring-2 aria-pressed:ring-foreground sm:size-8"
-            aria-pressed={index + 1 === color}
-            onClick={() => onColor(index + 1)}
-          />
-        ))}
-      </div>
-      <div className="ms-auto flex shrink-0 items-center gap-1.5">
+      {palette.map((hex, index) => (
+        <button
+          key={index}
+          type="button"
+          style={{ background: hex }}
+          aria-label={m.color.replace("{hex}", hex)}
+          title={hex}
+          className="size-7 shrink-0 rounded-md border border-black/15 ring-offset-1 ring-offset-background focus-visible:outline-2 aria-pressed:ring-2 aria-pressed:ring-foreground sm:size-8 dark:border-white/20"
+          aria-pressed={index + 1 === color}
+          onClick={() => onColor(index + 1)}
+        />
+      ))}
+      <div className="ms-auto flex shrink-0 items-center gap-1.5 ps-1">
         <input
           type="color"
           value={custom}
@@ -76,12 +74,15 @@ export function CanvasSize({
   messages: Messages
   onResize: (width: number, height: number) => void
 }) {
-  const original = `${width}x${height}`
-  const current = { original, width: String(width), height: String(height) }
-  const [draft, setDraft] = useState(current)
-  const values = draft.original === original ? draft : current
-  const w = Number(values.width)
-  const h = Number(values.height)
+  const [draft, setDraft] = useState({
+    width: String(width),
+    height: String(height),
+  })
+  useEffect(() => {
+    setDraft({ width: String(width), height: String(height) })
+  }, [width, height])
+  const w = Number(draft.width)
+  const h = Number(draft.height)
   const valid = [w, h].every(
     (value) => Number.isInteger(value) && value >= 1 && value <= MAX_SIZE
   )
@@ -108,9 +109,9 @@ export function CanvasSize({
               max={MAX_SIZE}
               step={1}
               inputMode="numeric"
-              value={values[dimension]}
+              value={draft[dimension]}
               onChange={(event) =>
-                setDraft({ ...values, [dimension]: event.currentTarget.value })
+                setDraft({ ...draft, [dimension]: event.currentTarget.value })
               }
               className="min-w-0 tabular-nums"
             />

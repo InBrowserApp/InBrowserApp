@@ -6,7 +6,7 @@ export const MAX_COLORS = 24
 export const MAX_FPS = 24
 export const STORAGE_KEY = "inbrowser:pixel-art"
 
-export type Frame = { id: number; cells: number[] }
+type Frame = { id: number; cells: number[] }
 export type Project = {
   format: "inbrowser-pixel-art"
   version: 1
@@ -153,16 +153,31 @@ export type FrameAction =
   | "later"
   | "deleteFrame"
 
+export function availableFrameActions(
+  count: number,
+  index: number
+): Record<FrameAction, boolean> {
+  const canInsert = count < MAX_FRAMES
+  return {
+    addFrame: canInsert,
+    duplicate: canInsert,
+    earlier: index > 0,
+    later: index < count - 1,
+    deleteFrame: count > 1,
+  }
+}
+
 export function changeFrames(
   project: Project,
   index: number,
   action: FrameAction
 ) {
+  const active = project.frames[index]!
+  if (!availableFrameActions(project.frames.length, index)[action])
+    return { project, selected: active.id }
   const frames = [...project.frames]
-  const active = frames[index]!
   let selected = active.id
   if (action === "addFrame" || action === "duplicate") {
-    if (frames.length === MAX_FRAMES) return { project, selected }
     const used = new Set(frames.map(({ id }) => id))
     selected = 1
     while (used.has(selected)) selected++
@@ -174,12 +189,10 @@ export function changeFrames(
           : Array<number>(project.width * project.height).fill(0),
     })
   } else if (action === "deleteFrame") {
-    if (frames.length === 1) return { project, selected }
     frames.splice(index, 1)
     selected = frames[Math.min(index, frames.length - 1)]!.id
   } else {
     const target = index + (action === "earlier" ? -1 : 1)
-    if (target < 0 || target >= frames.length) return { project, selected }
     frames[index] = frames[target]!
     frames[target] = active
   }

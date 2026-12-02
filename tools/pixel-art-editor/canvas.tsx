@@ -17,6 +17,7 @@ const ZOOM = [1, 1.5, 2, 3, 4, 6]
 
 export function PixelCanvas({
   project,
+  revision,
   index,
   tool,
   color,
@@ -33,6 +34,7 @@ export function PixelCanvas({
   onPaint,
 }: {
   project: Project
+  revision: number
   index: number
   tool: DrawingTool
   color: number
@@ -121,6 +123,7 @@ export function PixelCanvas({
         onAdd={onAdd}
       />
       <GridDrawingViewport
+        key={revision}
         width={width}
         height={height}
         label={m.canvas}

@@ -6,21 +6,19 @@ export type ExportKind = "framePng" | "spriteSheet" | "gif" | "apng"
 export function framePixels(project: Project, cells: number[], scale: number) {
   const width = project.width * scale
   const rgba = new Uint8ClampedArray(width * project.height * scale * 4)
-  const colors = project.palette.map((hex) => Number.parseInt(hex.slice(1), 16))
-  for (let y = 0; y < project.height; y++) {
-    for (let x = 0; x < project.width; x++) {
-      const color = cells[y * project.width + x]!
-      if (color === 0) continue
-      const rgb = colors[color - 1]!
-      for (let sy = 0; sy < scale; sy++) {
-        for (let sx = 0; sx < scale; sx++) {
-          const offset = ((y * scale + sy) * width + x * scale + sx) * 4
-          rgba[offset] = rgb >> 16
-          rgba[offset + 1] = (rgb >> 8) & 255
-          rgba[offset + 2] = rgb & 255
-          rgba[offset + 3] = 255
-        }
-      }
+  const rows = project.palette.map((hex) => {
+    const rgb = Number.parseInt(hex.slice(1), 16)
+    const pixel = [rgb >> 16, (rgb >> 8) & 255, rgb & 255, 255]
+    const row = new Uint8ClampedArray(scale * 4)
+    for (let x = 0; x < scale; x++) row.set(pixel, x * 4)
+    return row
+  })
+  for (const [index, color] of cells.entries()) {
+    if (color === 0) continue
+    const x = (index % project.width) * scale
+    const y = Math.floor(index / project.width) * scale
+    for (let dy = 0; dy < scale; dy++) {
+      rgba.set(rows[color - 1]!, ((y + dy) * width + x) * 4)
     }
   }
   return rgba

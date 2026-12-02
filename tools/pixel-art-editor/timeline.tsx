@@ -11,7 +11,12 @@ import {
   Trash2,
 } from "@workspace/ui/icons"
 import { checkerboard, SpriteThumbnail } from "./artwork"
-import { MAX_FPS, MAX_FRAMES, type FrameAction, type Project } from "./project"
+import {
+  availableFrameActions,
+  MAX_FPS,
+  type FrameAction,
+  type Project,
+} from "./project"
 import type { Messages } from "./messages"
 
 const ACTIONS = [
@@ -39,12 +44,7 @@ export function Timeline({
   const rail = useRef<HTMLDivElement>(null)
   const selected = useRef<HTMLButtonElement>(null)
   const { frames, palette, width, height } = project
-  const disabled = {
-    duplicate: frames.length === MAX_FRAMES,
-    earlier: index === 0,
-    later: index === frames.length - 1,
-    deleteFrame: frames.length === 1,
-  }
+  const available = availableFrameActions(frames.length, index)
 
   useEffect(() => {
     const list = rail.current!
@@ -68,7 +68,7 @@ export function Timeline({
             size="sm"
             className="min-h-9"
             onClick={() => onAction("addFrame")}
-            disabled={frames.length === MAX_FRAMES}
+            disabled={!available.addFrame}
           >
             <Plus aria-hidden="true" /> {m.addFrame}
           </Button>
@@ -81,7 +81,7 @@ export function Timeline({
               aria-label={m[action]}
               title={m[action]}
               onClick={() => onAction(action)}
-              disabled={disabled[action]}
+              disabled={!available[action]}
             >
               <Icon
                 aria-hidden="true"
@@ -130,26 +130,27 @@ export function Timeline({
 export function AnimationPreview({
   project,
   activeIndex,
+  selectionKey,
   numbers,
   messages: m,
   onFps,
 }: {
   project: Project
   activeIndex: number
+  selectionKey: string
   numbers: Intl.NumberFormat
   messages: Messages
   onFps: (fps: number) => void
 }) {
   const { width, height, palette, fps, frames } = project
-  const active = frames[activeIndex]!
   const [playing, setPlaying] = useState(false)
   const [position, setPosition] = useState({
     index: activeIndex,
-    anchor: active.id,
+    anchor: selectionKey,
   })
   const running = playing && frames.length > 1
   const index =
-    running || position.anchor === active.id
+    running || position.anchor === selectionKey
       ? position.index % frames.length
       : activeIndex
   const frame = frames[index]!
@@ -198,7 +199,7 @@ export function AnimationPreview({
           title={running ? m.pause : m.play}
           aria-label={running ? m.pause : m.play}
           onClick={() => {
-            setPosition({ index, anchor: active.id })
+            setPosition({ index, anchor: selectionKey })
             setPlaying(!running)
           }}
         >

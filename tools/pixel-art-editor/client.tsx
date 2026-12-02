@@ -40,16 +40,17 @@ export default function PixelArtEditor({
   )
   const project = history.present
   const { width, height, frames, palette } = project
-  const [requested, setRequested] = useState(1)
+  const [selection, setSelection] = useState({ id: 1, version: 0 })
   const activeIndex = Math.max(
     0,
-    frames.findIndex(({ id }) => id === requested)
+    frames.findIndex(({ id }) => id === selection.id)
   )
   const active = frames[activeIndex]!
   const [tool, setTool] = useState<DrawingTool>("pencil")
   const [selectedColor, setColor] = useState(4)
   const color = Math.min(selectedColor, palette.length)
   const [zoom, setZoom] = useState(0)
+  const [revision, setRevision] = useState(0)
   const [error, setError] = useState("")
   const [ready, setReady] = useState(false)
   const pending = useRef<File | null>(null)
@@ -89,11 +90,17 @@ export default function PixelArtEditor({
     dispatch({ type: "update", pattern: next })
   }
 
+  function selectFrame(id: number) {
+    stroke.current = null
+    setSelection(({ version }) => ({ id, version: version + 1 }))
+  }
+
   function openProject(next: Project) {
     edit(next)
-    setRequested(next.frames[0]!.id)
+    selectFrame(next.frames[0]!.id)
     setZoom(0)
     setTool("pencil")
+    setRevision((value) => value + 1)
   }
 
   async function readProject(file: File) {
@@ -144,7 +151,7 @@ export default function PixelArtEditor({
   function frameAction(action: FrameAction) {
     const result = changeFrames(project, activeIndex, action)
     edit(result.project)
-    setRequested(result.selected)
+    selectFrame(result.selected)
   }
 
   function travel(direction: "undo" | "redo") {
@@ -183,6 +190,7 @@ export default function PixelArtEditor({
         <div className="grid min-w-0 gap-3">
           <PixelCanvas
             project={project}
+            revision={revision}
             index={activeIndex}
             tool={tool}
             color={color}
@@ -206,22 +214,22 @@ export default function PixelArtEditor({
             index={activeIndex}
             messages={m}
             numbers={numbers}
-            onSelect={(id) => {
-              stroke.current = null
-              setRequested(id)
-            }}
+            onSelect={selectFrame}
             onAction={frameAction}
           />
         </div>
         <div className="grid min-w-0 gap-3 sm:grid-cols-2 lg:grid-cols-1">
           <AnimationPreview
+            key={`preview-${revision}`}
             project={project}
             activeIndex={activeIndex}
+            selectionKey={`${selection.version}:${active.id}:${activeIndex}`}
             messages={m}
             numbers={numbers}
             onFps={(fps) => edit({ ...project, fps })}
           />
           <CanvasSize
+            key={`size-${revision}`}
             width={width}
             height={height}
             messages={m}
