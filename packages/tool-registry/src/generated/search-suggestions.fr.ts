@@ -1058,6 +1058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "image",
+    name: "Créateur de modèles de perles à repasser",
+    slug: "fuse-bead-pattern-maker",
+  },
+  {
     category: "misc",
     name: "Test de manette",
     slug: "gamepad-tester",

@@ -27146,6 +27146,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "fuse-bead-pattern-maker",
+    category: "image",
+    icon: "layout-grid",
+    tags: ["fuse beads", "perler", "hama", "pegboard", "pixel art", "pattern"],
+    locales: {
+      ar: {
+        name: "منشئ أنماط خرز الكي",
+        description:
+          "حوّل صورة إلى نمط خرز كي أو ارسم على ألواح تثبيت مربعة. احسب عدد الخرزات حسب اللون واطبع نمطك على شبكة بفواصل 5 مم.",
+      },
+      de: {
+        name: "Bügelperlen-Vorlagen erstellen",
+        description:
+          "Wandle ein Bild in eine Bügelperlen-Vorlage um oder zeichne auf quadratischen Steckplatten. Zähle die Perlen pro Farbe und drucke das Muster im 5-mm-Raster.",
+      },
+      en: {
+        name: "Fuse Bead Pattern Maker",
+        description:
+          "Turn a picture into a fuse bead pattern or draw on square pegboards. Count beads by color and print a 5 mm grid for your design.",
+      },
+      es: {
+        name: "Creador de patrones de cuentas termofusibles",
+        description:
+          "Convierte una imagen en un patrón de cuentas termofusibles o dibuja sobre placas cuadradas. Cuenta las piezas por color e imprime el diseño en una cuadrícula de 5 mm.",
+      },
+      fr: {
+        name: "Créateur de modèles de perles à repasser",
+        description:
+          "Transformez une image en modèle de perles à repasser ou dessinez sur des plaques carrées. Comptez les perles par couleur et imprimez votre motif sur une grille de 5 mm.",
+      },
+      he: {
+        name: "יוצר דגמים לחרוזי גיהוץ",
+        description:
+          "הפכו תמונה לדגם חרוזי גיהוץ או ציירו על לוחות גיהוץ מרובעים. ספרו את החרוזים לפי צבע והדפיסו את הדגם על רשת במרווחים של 5 מ״מ.",
+      },
+      hi: {
+        name: "फ़्यूज़ बीड्स के पैटर्न बनाएँ",
+        description:
+          "तस्वीर को इस्त्री से जुड़ने वाले मोतियों के पैटर्न में बदलें या चौकोर पेगबोर्ड पर खुद डिज़ाइन बनाएँ। रंग के हिसाब से मोती गिनें और 5 मिमी के अंतर वाला ग्रिड प्रिंट करें।",
+      },
+      id: {
+        name: "Pembuat Pola Manik-Manik Setrika",
+        description:
+          "Ubah gambar menjadi pola manik-manik setrika (fuse beads) atau gambar pola di papan pasak persegi. Hitung manik-manik per warna dan cetak pola dengan kisi 5 mm.",
+      },
+      it: {
+        name: "Crea schemi per perline da stirare",
+        description:
+          "Trasforma un’immagine in uno schema per perline da stirare o disegna su basi quadrate. Conta le perline per colore e stampa il motivo su una griglia da 5 mm.",
+      },
+      ja: {
+        name: "アイロンビーズ図案メーカー",
+        description:
+          "画像からアイロンビーズの図案を作成したり、四角いプレートに自由に描いたりできます。色別のビーズ数を数え、5 mm間隔の図案を印刷できます。",
+      },
+      ko: {
+        name: "퓨즈비즈 도안 만들기",
+        description:
+          "이미지를 퓨즈비즈 도안으로 바꾸거나 사각 비즈판에 직접 그리세요. 색상별 비즈 개수를 확인하고 5 mm 간격의 도안을 인쇄할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Corak Manik Seterika",
+        description:
+          "Tukar gambar menjadi corak manik seterika (fuse beads) atau lukis pada papan pin segi empat sama. Kira manik mengikut warna dan cetak corak pada grid 5 mm.",
+      },
+      nl: {
+        name: "Strijkkralenpatroon maken",
+        description:
+          "Zet een afbeelding om in een strijkkralenpatroon of teken op vierkante grondplaten. Tel de kralen per kleur en print je patroon op een raster van 5 mm.",
+      },
+      no: {
+        name: "Lag mønster til perlebrett",
+        description:
+          "Gjør et bilde om til et mønster for rørperler, eller tegn på firkantede perlebrett. Tell perlene etter farge og skriv ut et rutenett med 5 mm mellom perlene.",
+      },
+      pl: {
+        name: "Kreator wzorów z koralików do prasowania",
+        description:
+          "Zamień obraz w schemat z koralików do prasowania lub narysuj wzór na kwadratowych podkładkach. Policz koraliki według koloru i wydrukuj wzór na siatce o rozstawie 5 mm.",
+      },
+      pt: {
+        name: "Criador de padrões de contas de engomar",
+        description:
+          "Transforme uma imagem num padrão de contas de engomar ou desenhe em placas de pinos quadradas. Conte as contas por cor e imprima o padrão numa grelha de 5 mm.",
+      },
+      ru: {
+        name: "Редактор схем для термомозаики",
+        description:
+          "Создайте схему для термомозаики из картинки или нарисуйте её на квадратных планшетах. Посчитайте бусины по цветам и распечатайте схему с шагом 5 мм.",
+      },
+      sv: {
+        name: "Skapa mönster för rörpärlor",
+        description:
+          "Gör ett pärlplattemönster av en bild eller rita på fyrkantiga pärlplattor. Räkna pärlor per färg och skriv ut ett rutnät med 5 mm mellan pärlorna.",
+      },
+      th: {
+        name: "เครื่องมือสร้างลายลูกปัดรีดร้อน",
+        description:
+          "แปลงรูปเป็นลายลูกปัดรีดร้อนหรือวาดลายบนแผ่นเรียงลูกปัดทรงสี่เหลี่ยมจัตุรัส นับจำนวนลูกปัดแยกตามสีและพิมพ์ลายบนตารางช่องละ 5 มม.",
+      },
+      tr: {
+        name: "Ütü Boncuğu Deseni Oluştur",
+        description:
+          "Bir resmi ütü boncuğu desenine dönüştürün veya kare boncuk tablalarına çizim yapın. Her renkten kaç boncuk gerektiğini görün ve deseninizi 5 mm aralıklı ızgarada yazdırın.",
+      },
+      vi: {
+        name: "Công cụ tạo mẫu hạt nhựa ủi",
+        description:
+          "Chuyển ảnh thành mẫu hạt nhựa ủi hoặc vẽ trên bảng ghim vuông. Đếm số hạt theo màu và in mẫu trên lưới 5 mm.",
+      },
+      "zh-CN": {
+        name: "拼豆图纸生成器",
+        description:
+          "把图片转成拼豆图案，也可以在方形拼豆板上自己画。按颜色统计用量，打印间距为 5 毫米的拼豆图纸。",
+      },
+      "zh-TW": {
+        name: "拼豆圖紙產生器",
+        description:
+          "把圖片轉成拼豆圖案，也可以在方形拼豆板上自行繪製。依顏色統計用量，並列印格距為 5 公釐的拼豆圖紙。",
+      },
+    },
+  },
+  {
     slug: "gamepad-tester",
     category: "misc",
     icon: "gamepad-2",

@@ -8,7 +8,7 @@ import {
   parsePattern,
   resizePattern,
 } from "./pattern"
-import { makeHistory, reduceHistory } from "./history"
+import { makeHistory, reduceHistory } from "@workspace/grid-drawing"
 
 it("creates a chart with a complete grid and counts the threads", () => {
   const example = examplePattern()

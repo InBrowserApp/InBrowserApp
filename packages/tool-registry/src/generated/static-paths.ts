@@ -19414,6 +19414,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "fuse-bead-pattern-maker",
+    language: "ar",
+  },
+  {
+    slug: "fuse-bead-pattern-maker",
+    language: "de",
+  },
+  {
+    slug: "fuse-bead-pattern-maker",
+    language: "en",
+  },
+  {
+    slug: "fuse-bead-pattern-maker",
+    language: "es",
+  },
+  {
+    slug: "fuse-bead-pattern-maker",
+    language: "fr",
+  },
+  {
+    slug: "fuse-bead-pattern-maker",
+    language: "he",
+  },
+  {
+    slug: "fuse-bead-pattern-maker",
+    language: "hi",
+  },
+  {
+    slug: "fuse-bead-pattern-maker",
+    language: "id",
+  },
+  {
+    slug: "fuse-bead-pattern-maker",
+    language: "it",
+  },
+  {
+    slug: "fuse-bead-pattern-maker",
+    language: "ja",
+  },
+  {
+    slug: "fuse-bead-pattern-maker",
+    language: "ko",
+  },
+  {
+    slug: "fuse-bead-pattern-maker",
+    language: "ms",
+  },
+  {
+    slug: "fuse-bead-pattern-maker",
+    language: "nl",
+  },
+  {
+    slug: "fuse-bead-pattern-maker",
+    language: "no",
+  },
+  {
+    slug: "fuse-bead-pattern-maker",
+    language: "pl",
+  },
+  {
+    slug: "fuse-bead-pattern-maker",
+    language: "pt",
+  },
+  {
+    slug: "fuse-bead-pattern-maker",
+    language: "ru",
+  },
+  {
+    slug: "fuse-bead-pattern-maker",
+    language: "sv",
+  },
+  {
+    slug: "fuse-bead-pattern-maker",
+    language: "th",
+  },
+  {
+    slug: "fuse-bead-pattern-maker",
+    language: "tr",
+  },
+  {
+    slug: "fuse-bead-pattern-maker",
+    language: "vi",
+  },
+  {
+    slug: "fuse-bead-pattern-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "fuse-bead-pattern-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "gamepad-tester",
     language: "ar",
   },

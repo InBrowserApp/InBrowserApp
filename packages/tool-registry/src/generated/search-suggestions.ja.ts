@@ -1058,6 +1058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "image",
+    name: "アイロンビーズ図案メーカー",
+    slug: "fuse-bead-pattern-maker",
+  },
+  {
     category: "misc",
     name: "ゲームパッドテスター",
     slug: "gamepad-tester",

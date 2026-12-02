@@ -271,6 +271,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "font-subset-generator": () => import("@tool/font-subset-generator/page"),
   "font-to-woff2": () => import("@tool/font-to-woff2/page"),
   "fraction-calculator": () => import("@tool/fraction-calculator/page"),
+  "fuse-bead-pattern-maker": () => import("@tool/fuse-bead-pattern-maker/page"),
   "gamepad-tester": () => import("@tool/gamepad-tester/page"),
   "gcode-viewer": () => import("@tool/gcode-viewer/page"),
   "geojson-geometry-editor": () => import("@tool/geojson-geometry-editor/page"),

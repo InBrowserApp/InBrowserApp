@@ -1058,6 +1058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "image",
+    name: "Редактор схем для термомозаики",
+    slug: "fuse-bead-pattern-maker",
+  },
+  {
     category: "misc",
     name: "Тест геймпада",
     slug: "gamepad-tester",

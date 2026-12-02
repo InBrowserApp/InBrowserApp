@@ -1,4 +1,9 @@
 import {
+  DrawingHistory,
+  DrawingTools,
+  type DrawingTool,
+} from "@workspace/ui/components/tool/grid-drawing-tools"
+import {
   useEffect,
   useReducer,
   useRef,
@@ -6,19 +11,9 @@ import {
   type KeyboardEvent,
 } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
-import {
-  Eraser,
-  Hand,
-  LayoutGrid,
-  PaintBucket,
-  Pencil,
-  Redo2,
-  Undo2,
-  ZoomIn,
-  ZoomOut,
-} from "@workspace/ui/icons"
+import { LayoutGrid, ZoomIn, ZoomOut } from "@workspace/ui/icons"
 import { Chart } from "./chart"
-import { makeHistory, reduceHistory } from "./history"
+import { makeHistory, reduceHistory } from "@workspace/grid-drawing"
 import { Palette, PatternSettings, ThreadKey } from "./pattern-controls"
 import { ProjectActions } from "./project-actions"
 import {
@@ -33,12 +28,6 @@ import {
 import type { Messages } from "./messages"
 
 const STORAGE_KEY = "inbrowser:cross-stitch-pattern"
-const TOOLS = [
-  ["pencil", Pencil],
-  ["eraser", Eraser],
-  ["fill", PaintBucket],
-  ["pan", Hand],
-] as const
 const ZOOM = [1, 1.5, 2, 3, 4, 6]
 
 function loadPattern() {
@@ -59,13 +48,14 @@ export default function CrossStitchPatternMaker({
   lang: string
   title: string
 }) {
-  const [history, dispatch] = useReducer(reduceHistory, undefined, () =>
-    makeHistory(examplePattern())
+  const [history, dispatch] = useReducer(
+    reduceHistory<Pattern>,
+    undefined,
+    () => makeHistory(examplePattern())
   )
   const pattern = history.present
   const [ready, setReady] = useState(false)
-  const [activeTool, setActiveTool] =
-    useState<(typeof TOOLS)[number][0]>("pencil")
+  const [activeTool, setActiveTool] = useState<DrawingTool>("pencil")
   const [selected, setSelected] = useState(3)
   const [symbols, setSymbols] = useState(false)
   const [zoom, setZoom] = useState(0)
@@ -167,47 +157,18 @@ export default function CrossStitchPatternMaker({
             </bdi>
           </div>
           <div className="flex flex-wrap items-center justify-between gap-1.5 border-t px-2 py-2 sm:px-3">
-            <div className="flex min-w-0 flex-wrap items-center gap-1">
-              {TOOLS.map(([key, Icon]) => (
-                <Button
-                  key={key}
-                  type="button"
-                  variant={key === activeTool ? "secondary" : "ghost"}
-                  size="sm"
-                  className="h-9"
-                  aria-pressed={key === activeTool}
-                  onClick={() => setActiveTool(key)}
-                >
-                  <Icon aria-hidden="true" />
-                  {messages[key]}
-                </Button>
-              ))}
-            </div>
+            <DrawingTools
+              selected={activeTool}
+              messages={messages}
+              onSelect={setActiveTool}
+            />
             <div className="flex min-w-0 flex-wrap items-center gap-2">
-              <div className="inline-flex shrink-0 gap-1">
-                <Button
-                  type="button"
-                  size="icon"
-                  variant="ghost"
-                  disabled={!history.past.length}
-                  title={messages.undo}
-                  aria-label={messages.undo}
-                  onClick={() => dispatch({ type: "undo" })}
-                >
-                  <Undo2 aria-hidden="true" />
-                </Button>
-                <Button
-                  type="button"
-                  size="icon"
-                  variant="ghost"
-                  disabled={!history.future.length}
-                  title={messages.redo}
-                  aria-label={messages.redo}
-                  onClick={() => dispatch({ type: "redo" })}
-                >
-                  <Redo2 aria-hidden="true" />
-                </Button>
-              </div>
+              <DrawingHistory
+                messages={messages}
+                canUndo={history.past.length > 0}
+                canRedo={history.future.length > 0}
+                onTravel={(type) => dispatch({ type })}
+              />
               <div className="flex flex-wrap gap-1 rounded-md border p-0.5">
                 <Button
                   type="button"

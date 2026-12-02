@@ -1058,6 +1058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "image",
+    name: "Kreator wzorów z koralików do prasowania",
+    slug: "fuse-bead-pattern-maker",
+  },
+  {
     category: "misc",
     name: "Tester pada",
     slug: "gamepad-tester",

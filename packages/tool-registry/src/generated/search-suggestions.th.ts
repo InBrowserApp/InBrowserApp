@@ -1058,6 +1058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "image",
+    name: "เครื่องมือสร้างลายลูกปัดรีดร้อน",
+    slug: "fuse-bead-pattern-maker",
+  },
+  {
     category: "misc",
     name: "ทดสอบจอยเกม",
     slug: "gamepad-tester",

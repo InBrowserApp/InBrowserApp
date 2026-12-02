@@ -1058,6 +1058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "image",
+    name: "Công cụ tạo mẫu hạt nhựa ủi",
+    slug: "fuse-bead-pattern-maker",
+  },
+  {
     category: "misc",
     name: "Kiểm tra tay cầm chơi game",
     slug: "gamepad-tester",
