@@ -1,0 +1,21 @@
+{
+  "signals": "Signaler",
+  "name": "Navn",
+  "waveform": "Signalforløp",
+  "nameLabel": "Navn på signal {number}",
+  "waveLabel": "Signalforløp for {name}",
+  "defaultName": "Signal {number}",
+  "hint": "Bruk 0, 1, x eller z. Et punktum forlenger forrige tilstand. Hvert tegn tilsvarer ett tidsintervall.",
+  "invalid": "Bruk 0, 1, x, z og punktum i dette signalforløpet.",
+  "add": "Legg til signal",
+  "example": "Last inn eksempel",
+  "undo": "Angre",
+  "remove": "Fjern {name}",
+  "diagram": "Tidsdiagram",
+  "time": "Tidsintervaller",
+  "unknown": "Ukjent",
+  "impedance": "Høy impedans",
+  "empty": "Legg til et signal og skriv inn signalforløpet for å lage et diagram.",
+  "svg": "Last ned SVG",
+  "wavejson": "Last ned WaveJSON"
+}

@@ -1,0 +1,21 @@
+{
+  "signals": "신호",
+  "name": "이름",
+  "waveform": "파형",
+  "nameLabel": "신호 {number}의 이름",
+  "waveLabel": "{name}의 파형",
+  "defaultName": "신호 {number}",
+  "hint": "상태는 0, 1, x, z로 입력하고, 이전 상태를 이어가려면 .을 사용하세요. 문자 하나가 시간 한 칸을 나타냅니다.",
+  "invalid": "파형에 0, 1, x, z와 마침표(.)를 사용하세요.",
+  "add": "신호 추가",
+  "example": "예제 불러오기",
+  "undo": "실행 취소",
+  "remove": "{name} 삭제",
+  "diagram": "타이밍 다이어그램",
+  "time": "시간 칸",
+  "unknown": "미정",
+  "impedance": "고임피던스",
+  "empty": "신호를 추가하고 파형을 입력하면 다이어그램이 표시됩니다.",
+  "svg": "SVG 다운로드",
+  "wavejson": "WaveJSON 다운로드"
+}

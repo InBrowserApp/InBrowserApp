@@ -3064,6 +3064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "数字时序图编辑器",
+    slug: "timing-diagram-editor",
+  },
+  {
+    category: "developer",
     name: "tldr 命令查询",
     slug: "tldr",
   },

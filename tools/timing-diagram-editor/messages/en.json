@@ -1,0 +1,21 @@
+{
+  "signals": "Signals",
+  "name": "Name",
+  "waveform": "Waveform",
+  "nameLabel": "Name of signal {number}",
+  "waveLabel": "Waveform for {name}",
+  "defaultName": "Signal {number}",
+  "hint": "Each character is one time slot. Use 0, 1, x, or z for states. A period (.) extends the previous state.",
+  "invalid": "Use 0, 1, x, z, and periods for this waveform.",
+  "add": "Add signal",
+  "example": "Load example",
+  "undo": "Undo",
+  "remove": "Remove {name}",
+  "diagram": "Timing diagram",
+  "time": "Time slots",
+  "unknown": "Unknown",
+  "impedance": "High impedance",
+  "empty": "Add a signal and enter its waveform to start a diagram.",
+  "svg": "Download SVG",
+  "wavejson": "Download WaveJSON"
+}

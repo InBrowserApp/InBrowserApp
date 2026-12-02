@@ -1,0 +1,21 @@
+{
+  "signals": "Signalen",
+  "name": "Naam",
+  "waveform": "Signaalverloop",
+  "nameLabel": "Naam van signaal {number}",
+  "waveLabel": "Signaalverloop van {name}",
+  "defaultName": "Signaal {number}",
+  "hint": "Gebruik 0, 1, x of z. Een punt verlengt de vorige toestand. Elk teken staat voor één tijdsinterval.",
+  "invalid": "Gebruik 0, 1, x, z en punten voor dit signaalverloop.",
+  "add": "Signaal toevoegen",
+  "example": "Voorbeeld laden",
+  "undo": "Ongedaan maken",
+  "remove": "{name} verwijderen",
+  "diagram": "Timingdiagram",
+  "time": "Tijdsintervallen",
+  "unknown": "Onbekend",
+  "impedance": "Hoge impedantie",
+  "empty": "Voeg een signaal toe en voer het verloop in om een diagram te maken.",
+  "svg": "SVG downloaden",
+  "wavejson": "WaveJSON downloaden"
+}

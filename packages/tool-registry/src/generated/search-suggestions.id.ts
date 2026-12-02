@@ -3064,6 +3064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Editor Diagram Pewaktuan Digital",
+    slug: "timing-diagram-editor",
+  },
+  {
+    category: "developer",
     name: "Pencarian Perintah tldr",
     slug: "tldr",
   },

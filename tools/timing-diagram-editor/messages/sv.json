@@ -1,0 +1,21 @@
+{
+  "signals": "Signaler",
+  "name": "Namn",
+  "waveform": "Signalform",
+  "nameLabel": "Namn på signal {number}",
+  "waveLabel": "Signalform för {name}",
+  "defaultName": "Signal {number}",
+  "hint": "Använd 0, 1, x eller z. En punkt förlänger föregående tillstånd. Varje tecken motsvarar ett tidsintervall.",
+  "invalid": "Använd 0, 1, x, z och punkter för den här signalformen.",
+  "add": "Lägg till signal",
+  "example": "Ladda exempel",
+  "undo": "Ångra",
+  "remove": "Ta bort {name}",
+  "diagram": "Tidsdiagram",
+  "time": "Tidsintervall",
+  "unknown": "Okänt",
+  "impedance": "Hög impedans",
+  "empty": "Lägg till en signal och ange dess signalform för att skapa ett diagram.",
+  "svg": "Ladda ned SVG",
+  "wavejson": "Ladda ned WaveJSON"
+}

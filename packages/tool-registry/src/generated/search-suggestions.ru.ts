@@ -3064,6 +3064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Редактор цифровых временных диаграмм",
+    slug: "timing-diagram-editor",
+  },
+  {
+    category: "developer",
     name: "Поиск команд tldr",
     slug: "tldr",
   },

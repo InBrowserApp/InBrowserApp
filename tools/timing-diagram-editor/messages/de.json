@@ -1,0 +1,21 @@
+{
+  "signals": "Signale",
+  "name": "Name",
+  "waveform": "Signalverlauf",
+  "nameLabel": "Name von Signal {number}",
+  "waveLabel": "Signalverlauf für {name}",
+  "defaultName": "Signal {number}",
+  "hint": "Verwenden Sie 0, 1, x oder z. Ein Punkt verlängert den vorherigen Zustand. Jedes Zeichen steht für ein Zeitintervall.",
+  "invalid": "Verwenden Sie für diesen Signalverlauf 0, 1, x, z und Punkte.",
+  "add": "Signal hinzufügen",
+  "example": "Beispiel laden",
+  "undo": "Rückgängig",
+  "remove": "{name} entfernen",
+  "diagram": "Zeitdiagramm",
+  "time": "Zeitintervalle",
+  "unknown": "Unbekannt",
+  "impedance": "Hochohmig",
+  "empty": "Fügen Sie ein Signal hinzu und geben Sie seinen Verlauf ein, um ein Zeitdiagramm zu erstellen.",
+  "svg": "SVG herunterladen",
+  "wavejson": "WaveJSON herunterladen"
+}

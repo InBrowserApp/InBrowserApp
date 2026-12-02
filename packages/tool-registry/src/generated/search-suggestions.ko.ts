@@ -3064,6 +3064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "디지털 타이밍 다이어그램 편집기",
+    slug: "timing-diagram-editor",
+  },
+  {
+    category: "developer",
     name: "tldr 명령어 조회",
     slug: "tldr",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Editor de diagramas de temporização",
+  "description": "Edite as formas de onda de sinais digitais, compare as transições em um eixo comum e baixe o diagrama em SVG ou WaveJSON para documentar seus projetos."
+}

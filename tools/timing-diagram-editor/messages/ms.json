@@ -1,0 +1,21 @@
+{
+  "signals": "Isyarat",
+  "name": "Nama",
+  "waveform": "Bentuk gelombang",
+  "nameLabel": "Nama bagi isyarat {number}",
+  "waveLabel": "Bentuk gelombang bagi {name}",
+  "defaultName": "Isyarat {number}",
+  "hint": "Gunakan 0, 1, x dan z. Titik (.) meneruskan keadaan sebelumnya. Setiap aksara mewakili satu selang masa.",
+  "invalid": "Gunakan 0, 1, x, z dan tanda titik untuk bentuk gelombang ini.",
+  "add": "Tambah isyarat",
+  "example": "Muatkan contoh",
+  "undo": "Buat asal",
+  "remove": "Buang {name}",
+  "diagram": "Rajah pemasaan",
+  "time": "Selang masa",
+  "unknown": "Keadaan tidak diketahui",
+  "impedance": "Impedans tinggi",
+  "empty": "Tambah isyarat dan masukkan bentuk gelombangnya untuk membina rajah.",
+  "svg": "Muat turun SVG",
+  "wavejson": "Muat turun WaveJSON"
+}

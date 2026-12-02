@@ -1,0 +1,21 @@
+{
+  "signals": "Segnali",
+  "name": "Nome",
+  "waveform": "Forma d’onda",
+  "nameLabel": "Nome del segnale {number}",
+  "waveLabel": "Forma d’onda di {name}",
+  "defaultName": "Segnale {number}",
+  "hint": "Usa 0, 1, x o z e un punto per prolungare lo stato precedente. Ogni carattere occupa un intervallo.",
+  "invalid": "Usa 0, 1, x, z e punti per questa forma d’onda.",
+  "add": "Aggiungi segnale",
+  "example": "Carica esempio",
+  "undo": "Annulla modifica",
+  "remove": "Rimuovi {name}",
+  "diagram": "Diagramma temporale",
+  "time": "Intervalli di tempo",
+  "unknown": "Sconosciuto",
+  "impedance": "Alta impedenza",
+  "empty": "Aggiungi un segnale e inserisci la sua forma d’onda per creare un diagramma.",
+  "svg": "Scarica SVG",
+  "wavejson": "Scarica WaveJSON"
+}
