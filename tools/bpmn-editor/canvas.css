@@ -12,3 +12,23 @@
   --bio-surface-medium: #e4e9f0;
   --bio-border: #acb8c9;
 }
+
+.bpmn-editor-canvas .djs-popup {
+  max-width: min(300px, calc(100vw - 12px));
+}
+
+.bpmn-editor-canvas .djs-popup-results {
+  max-height: min(280px, calc(100dvh - 120px));
+}
+
+@media (pointer: coarse) {
+  .bpmn-editor-canvas .djs-context-pad {
+    width: 114px;
+  }
+
+  .bpmn-editor-canvas .djs-context-pad .entry {
+    width: 36px;
+    height: 36px;
+    line-height: 36px;
+  }
+}

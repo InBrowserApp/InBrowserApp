@@ -50,7 +50,7 @@ export async function createModeler(
       },
     ],
   })
-  keepContextPadVisible(modeler, container)
+  keepModelerControlsVisible(modeler, container)
   return {
     modeler,
     canvas: modeler.get<Canvas>("canvas"),
@@ -83,7 +83,7 @@ export async function exportXml(modeler: Pick<Modeler, "saveXML">) {
   return xml
 }
 
-function keepContextPadVisible(modeler: Modeler, container: HTMLElement) {
+function keepModelerControlsVisible(modeler: Modeler, container: HTMLElement) {
   const scheduler = modeler.get<{
     schedule(task: () => void, id: string): Promise<unknown>
   }>("scheduler")
@@ -92,12 +92,8 @@ function keepContextPadVisible(modeler: Modeler, container: HTMLElement) {
     void scheduler.schedule(() => {
       const pad = container.querySelector<HTMLElement>(".djs-context-pad.open")
       if (!pad) return
-      const x = padOffset(
-        pad.offsetLeft,
-        pad.offsetWidth,
-        container.clientWidth
-      )
-      const y = padOffset(
+      const x = fitContextPadX(pad, container)
+      const y = fitOffset(
         pad.offsetTop,
         pad.offsetHeight,
         container.clientHeight
@@ -105,9 +101,32 @@ function keepContextPadVisible(modeler: Modeler, container: HTMLElement) {
       pad.style.translate = `${x}px ${y}px`
     }, "bpmnEditor.contextPad")
   })
+  modeler.on("popupMenu.opened", () => {
+    void scheduler.schedule(() => {
+      const popup = container.querySelector<HTMLElement>(".djs-popup")
+      if (!popup) return
+      const { left, top, width, height } = popup.getBoundingClientRect()
+      const x = fitOffset(left, width, window.innerWidth)
+      const y = fitOffset(top, height, window.innerHeight)
+      popup.style.translate = `${x}px ${y}px`
+    }, "bpmnEditor.popup")
+  })
 }
 
-function padOffset(position: number, size: number, available: number) {
+function fitContextPadX(pad: HTMLElement, container: HTMLElement) {
+  const x = fitOffset(pad.offsetLeft, pad.offsetWidth, container.clientWidth)
+  if (x >= 0) return x
+  const selected = container.querySelector(".djs-element.selected")
+  if (!selected) return x
+  const left =
+    selected.getBoundingClientRect().left -
+    container.getBoundingClientRect().left -
+    pad.offsetWidth -
+    6
+  return left >= 6 ? left - pad.offsetLeft : x
+}
+
+function fitOffset(position: number, size: number, available: number) {
   const inset = 6
   const closest = Math.max(inset, Math.min(available - size - inset, position))
   return closest - position
