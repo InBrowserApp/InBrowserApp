@@ -129,10 +129,10 @@ export default function SectionPanel({
           {m.section}
         </Button>
       </div>
-      <div className="flex shrink-0 flex-wrap items-center gap-x-5 gap-y-2 border-b px-3 py-2">
+      <div className="flex shrink-0 flex-wrap items-center gap-x-2 gap-y-2 border-b px-3 py-2 sm:gap-x-5">
         <fieldset
           disabled={controlsDisabled}
-          className="flex flex-wrap items-center gap-2 text-sm disabled:opacity-60"
+          className="flex flex-wrap items-center gap-1 text-sm disabled:opacity-60 sm:gap-2"
         >
           <legend className="sr-only">{m.axis}</legend>
           <span aria-hidden="true" className="font-medium">
@@ -141,7 +141,7 @@ export default function SectionPanel({
           {axes.map((value) => (
             <label
               key={value}
-              className="flex min-h-8 items-center gap-1.5 rounded-md border px-2 has-checked:border-primary has-checked:bg-muted"
+              className="flex min-h-8 items-center gap-1.5 rounded-md border px-1.5 has-checked:border-primary has-checked:bg-muted sm:px-2"
             >
               <input
                 type="radio"

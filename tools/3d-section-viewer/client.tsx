@@ -25,6 +25,7 @@ const formats = {
   ".ply": "ply",
   ".glb": "gltf",
 } as const satisfies Record<string, ModelFormat>
+const extensions = Object.keys(formats)
 
 export type Messages = typeof English &
   Pick<
@@ -43,7 +44,7 @@ async function openFile(file: File, signal: AbortSignal) {
   const format = formats[extension as keyof typeof formats]
   if (!format) throw new Error("Unknown model format")
   const { loadModel } = await import("@workspace/ui/model-viewer-loader")
-  return loadModel([file], format, signal)
+  return loadModel([file], format, signal, { preciseBounds: format === "gltf" })
 }
 
 function Loading({ label }: { label: string }) {
@@ -123,7 +124,7 @@ export default function Client({
       tool="3d-section-viewer"
       file={selection.file}
       onFile={open}
-      accept={Object.keys(formats).join(",")}
+      accept={extensions.join(",")}
       active={Boolean(selection.file)}
       fitContent
       lang={lang}
@@ -136,7 +137,11 @@ export default function Client({
             </EmptyMedia>
             <EmptyTitle>{m.drop}</EmptyTitle>
             <EmptyDescription>
-              <bdi>STEP, STP, STL, OBJ, PLY, GLB</bdi>
+              <bdi>
+                {extensions
+                  .map((extension) => extension.slice(1).toUpperCase())
+                  .join(", ")}
+              </bdi>
               <br />
               {m.privacy}
             </EmptyDescription>

@@ -50,17 +50,14 @@ export function createModelViewport(
     object.traverse((node) => {
       const { material } = node as Mesh
       if (!material) return
-      for (const surface of Array.isArray(material) ? material : [material])
-        unclipped.set(surface, surface.clippingPlanes)
+      for (const surface of Array.isArray(material) ? material : [material]) {
+        if (unclipped.has(surface)) continue
+        const original = surface.clippingPlanes
+        unclipped.set(surface, original)
+        surface.clippingPlanes = [...(original ?? []), section]
+      }
     })
   }
-  function applySection(enabled: boolean) {
-    for (const [material, original] of unclipped) {
-      material.clippingPlanes =
-        enabled && section ? [...(original ?? []), section] : original
-    }
-  }
-  applySection(true)
   const grid = new GridHelper(radius * 7, 24)
   if (zUp) grid.rotation.x = Math.PI / 2
   grid.position[zUp ? "z" : "y"] = -(zUp ? size.z : size.y) / 2 - radius * 0.03
@@ -145,7 +142,8 @@ export function createModelViewport(
     canMeasure: measurement.canMeasure,
     refresh: render,
     setSectionEnabled(enabled: boolean) {
-      applySection(enabled)
+      if (!section || renderer.localClippingEnabled === enabled) return
+      renderer.localClippingEnabled = enabled
       render()
     },
     fit() {
@@ -234,7 +232,8 @@ export function createModelViewport(
       })
     },
     dispose() {
-      applySection(false)
+      for (const [material, original] of unclipped)
+        material.clippingPlanes = original
       renderer.setAnimationLoop(null)
       mixer?.stopAllAction()
       mixer?.uncacheRoot(object)
