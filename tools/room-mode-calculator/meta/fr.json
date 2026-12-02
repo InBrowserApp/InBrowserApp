@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur des modes propres d’une pièce",
+  "description": "Calculez les fréquences de résonance les plus basses d’une pièce rectangulaire. Explorez les modes axiaux, tangentiels et obliques sur une carte interactive de pression des ondes stationnaires."
+}

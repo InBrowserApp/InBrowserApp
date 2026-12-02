@@ -2763,6 +2763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roman-numeral-converter",
   },
   {
+    category: "audio",
+    name: "Kalkulator Mod Akustik Bilik",
+    slug: "room-mode-calculator",
+  },
+  {
     category: "web",
     name: "Sifer ROT Sulitkan & Nyahsulit",
     slug: "rot-cipher",

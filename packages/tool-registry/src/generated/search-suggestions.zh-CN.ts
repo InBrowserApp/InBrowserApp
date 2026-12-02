@@ -2763,6 +2763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roman-numeral-converter",
   },
   {
+    category: "audio",
+    name: "房间驻波计算器",
+    slug: "room-mode-calculator",
+  },
+  {
     category: "web",
     name: "ROT 密码加密 & 解密",
     slug: "rot-cipher",

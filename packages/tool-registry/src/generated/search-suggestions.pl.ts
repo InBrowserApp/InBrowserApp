@@ -2763,6 +2763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roman-numeral-converter",
   },
   {
+    category: "audio",
+    name: "Kalkulator modów pomieszczenia",
+    slug: "room-mode-calculator",
+  },
+  {
     category: "web",
     name: "Szyfr ROT Szyfrowanie i Deszyfrowanie",
     slug: "rot-cipher",
