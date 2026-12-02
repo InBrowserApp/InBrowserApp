@@ -1,6 +1,6 @@
 import { TABLE_WIDTH } from "./model"
 
-type Endpoint = { table: { x: number }; y: number }
+type Endpoint = { x: number; y: number }
 
 export function RelationshipEdge({
   source,
@@ -11,11 +11,12 @@ export function RelationshipEdge({
   target: Endpoint
   many: boolean
 }) {
-  const sameSide = Math.abs(source.table.x - target.table.x) < TABLE_WIDTH + 52
-  const sourceSide = sameSide || source.table.x < target.table.x ? 1 : -1
+  const sameSide = Math.abs(source.x - target.x) < TABLE_WIDTH
+  const sourceSide = sameSide || source.x < target.x ? 1 : -1
   const targetSide = sameSide ? 1 : -sourceSide
-  const fromX = source.table.x + (sourceSide === 1 ? TABLE_WIDTH : 0)
-  const toX = target.table.x + (targetSide === 1 ? TABLE_WIDTH : 0)
+  const fromX = source.x + (sourceSide === 1 ? TABLE_WIDTH : 0)
+  const toX = target.x + (targetSide === 1 ? TABLE_WIDTH : 0)
+  const narrowGap = !sameSide && Math.abs(fromX - toX) < 34
   const separation = sameSide ? 42 : Math.abs(fromX - toX) / 2
   const endpoints = [
     { x: fromX, y: source.y, side: sourceSide, label: many ? "N" : "1" },
@@ -35,7 +36,7 @@ export function RelationshipEdge({
           <circle cx={x} cy={y} r={3} />
           <text
             x={x + 10 * side}
-            y={y - 5}
+            y={y + (narrowGap && index === 1 ? 13 : -5)}
             textAnchor={side === 1 ? "start" : "end"}
             fontSize={11}
             fontWeight="bold"

@@ -11,6 +11,7 @@ interface Props {
 }
 
 const { lang } = Astro.props
+const direction = lang === "ar" || lang === "he" ? "rtl" : "ltr"
 const meta = resolveLocale<ToolMeta>(
   import.meta.glob("./meta/*.json", { eager: true, import: "default" }),
   lang
@@ -24,7 +25,7 @@ const { aboutHeading, aboutBody, stepsHeading, step1, step2, step3,
 ---
 
 <ToolPageShell title={meta.name} description={meta.description}>
-  <Editor client:load messages={editorMessages} />
+  <Editor client:load messages={editorMessages} direction={direction} />
   <ToolArticle>
     <h2>{aboutHeading}</h2>
     <p>{aboutBody}</p>

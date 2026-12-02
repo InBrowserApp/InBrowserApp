@@ -7,11 +7,11 @@ import type { EditorMessages } from "./messages"
 import type { Column, Project, Relationship, Table } from "./model"
 
 const selectClass =
-  "h-9 w-full min-w-0 rounded-md border border-input bg-background px-2 text-sm"
+  "h-9 w-full min-w-0 rounded-md border border-input bg-background px-2 text-sm text-foreground"
 
 function Field({ label, children }: PropsWithChildren<{ label: string }>) {
   return (
-    <label className="grid min-w-0 gap-1 text-xs font-medium text-muted-foreground">
+    <label className="grid min-w-0 gap-1 text-xs font-medium text-muted-foreground [&_input]:text-foreground">
       {label}
       {children}
     </label>
@@ -49,6 +49,7 @@ export function TableEditor({
       <Field label={m.table}>
         <select
           className={selectClass}
+          aria-label={m.table}
           value={table.id}
           onChange={(event) => select(event.target.value)}
         >
@@ -204,6 +205,7 @@ export function RelationshipEditor({
         <select
           dir="ltr"
           className={selectClass}
+          aria-label={m.from}
           value={from}
           onChange={(event) => setFrom(event.target.value)}
         >
@@ -219,6 +221,7 @@ export function RelationshipEditor({
         <select
           dir="ltr"
           className={selectClass}
+          aria-label={m.to}
           value={to}
           onChange={(event) => setTo(event.target.value)}
         >
@@ -233,6 +236,7 @@ export function RelationshipEditor({
       <Field label={m.cardinality}>
         <select
           className={selectClass}
+          aria-label={m.cardinality}
           value={cardinality}
           onChange={(event) =>
             setCardinality(

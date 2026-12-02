@@ -19,7 +19,7 @@ afterEach(() => {
 })
 
 const click = (name: string, role = "button") => {
-  const target = screen.getByRole(role, { name, exact: true })
+  const target = screen.getByRole(role, { name })
   if (role === "tab") fireEvent.mouseDown(target, { button: 0 })
   else fireEvent.click(target)
 }
@@ -72,6 +72,9 @@ test("builds a schema from scratch, attaches a foreign key and restores removed 
   expect(screen.getByText("orders.product_id → products.id")).toBeTruthy()
   click(m.removeRelationship)
   expect(screen.queryByText("orders.product_id → products.id")).toBeNull()
+  click(m.undoReplace)
+  click(m.relationships, "tab")
+  expect(screen.getByText("orders.product_id → products.id")).toBeTruthy()
   click(m.tables, "tab")
   click(m.removeTable)
   expect(screen.queryByRole("button", { name: "products" })).toBeNull()
@@ -126,4 +129,34 @@ test("selects and positions a table with the keyboard and resets positions with 
   )
   click(m.example)
   expect(screen.getByRole("button", { name: "order_items" })).toBeTruthy()
+})
+
+test("drags a header with pointer capture and keeps wide names out of the type column", () => {
+  render(<Editor messages={m} />)
+  const table = screen.getByRole("button", { name: "customers" })
+  const handle = table.querySelector("path")!
+  const initialPosition = table.getAttribute("transform")
+  const capture = vi.fn()
+  Object.defineProperty(handle, "setPointerCapture", { value: capture })
+  fireEvent.pointerDown(handle, { pointerId: 1, button: 2 })
+  expect(capture).not.toHaveBeenCalled()
+  fireEvent.pointerDown(handle, {
+    pointerId: 1,
+    button: 0,
+    clientX: 40,
+    clientY: 50,
+  })
+  fireEvent.pointerMove(handle, { pointerId: 2, clientX: 80, clientY: 60 })
+  expect(table.getAttribute("transform")).toBe(initialPosition)
+  fireEvent.pointerMove(handle, { pointerId: 1, clientX: 80, clientY: 60 })
+  expect(table.getAttribute("transform")).toBe("translate(76 44)")
+  fireEvent.lostPointerCapture(handle, { pointerId: 1 })
+  fireEvent.pointerMove(handle, { pointerId: 1, clientX: 85, clientY: 65 })
+  expect(table.getAttribute("transform")).toBe("translate(76 44)")
+  const longName = "用户订阅付款请求创建时间"
+  fireEvent.change(screen.getAllByLabelText(m.columnName)[0]!, {
+    target: { value: longName },
+  })
+  expect(screen.getByText("用户订阅付款…")).toBeTruthy()
+  expect(table.textContent).toContain(longName)
 })

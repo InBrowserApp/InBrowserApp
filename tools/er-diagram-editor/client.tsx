@@ -32,7 +32,13 @@ import {
 import type { Project, Table } from "./model"
 import { RelationshipEditor, TableEditor } from "./editors"
 
-export default function Editor({ messages: m }: { messages: EditorMessages }) {
+export default function Editor({
+  messages: m,
+  direction = "ltr",
+}: {
+  messages: EditorMessages
+  direction?: "ltr" | "rtl"
+}) {
   const [project, setProject] = useState(EXAMPLE_PROJECT)
   const [selected, setSelected] = useState("")
   const [reveal, setReveal] = useState<Table>()
@@ -109,9 +115,14 @@ export default function Editor({ messages: m }: { messages: EditorMessages }) {
     if (!svg.current) return
     const exportSvg = svg.current.cloneNode(true) as SVGSVGElement
     exportSvg.removeAttribute("style")
-    for (const element of exportSvg.querySelectorAll("[class], [tabindex]")) {
+    exportSvg.removeAttribute("class")
+    for (const element of exportSvg.querySelectorAll(
+      "[class], [tabindex], [role]"
+    )) {
       element.removeAttribute("class")
       element.removeAttribute("tabindex")
+      element.removeAttribute("role")
+      element.removeAttribute("aria-keyshortcuts")
     }
     const xml = new XMLSerializer().serializeToString(exportSvg)
     downloadBlob(new Blob([xml], { type: "image/svg+xml" }), "er-diagram.svg")
@@ -242,6 +253,7 @@ export default function Editor({ messages: m }: { messages: EditorMessages }) {
         />
         <Tabs
           value={panel}
+          dir={direction}
           onValueChange={setPanel}
           className="min-w-0 gap-0 rounded-xl border bg-card p-3"
         >
@@ -281,9 +293,10 @@ export default function Editor({ messages: m }: { messages: EditorMessages }) {
           <TabsContent value="relationships" className="pt-4">
             <RelationshipEditor
               project={project}
-              update={(relationships) =>
+              update={(relationships) => {
+                setPrevious(project)
                 setProject({ ...project, relationships })
-              }
+              }}
               messages={m}
             />
           </TabsContent>

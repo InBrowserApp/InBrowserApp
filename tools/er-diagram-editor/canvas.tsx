@@ -40,6 +40,7 @@ export function Canvas({
   const viewport = useRef<HTMLDivElement>(null)
   const drag = useRef<Drag>(null)
   const revealed = useRef<Table>(null)
+  const fitted = useRef(false)
   const [zoom, setZoom] = useState(1)
   const { tables, relationships } = project
   const width = Math.max(360, ...tables.map(({ x }) => x + TABLE_WIDTH + 48))
@@ -54,7 +55,7 @@ export function Canvas({
           [
             id,
             {
-              table,
+              x: table.x,
               y: table.y + HEADER_HEIGHT + (row + 0.5) * COLUMN_HEIGHT,
             },
           ] as const
@@ -62,6 +63,13 @@ export function Canvas({
     )
   )
   const foreign = new Set(relationships.map(({ from }) => from))
+
+  useEffect(() => {
+    const panel = viewport.current
+    if (fitted.current || !panel?.clientWidth) return
+    fitted.current = true
+    setZoom(Math.min(1, panel.clientWidth / width, panel.clientHeight / height))
+  }, [width, height])
 
   useEffect(() => {
     if (!reveal || !viewport.current || revealed.current === reveal) return
@@ -164,7 +172,7 @@ export function Canvas({
       <div
         ref={viewport}
         dir="ltr"
-        className="relative h-[390px] overflow-auto bg-muted/30 [background-image:radial-gradient(var(--border)_1px,transparent_1px)] [background-size:20px_20px] lg:h-[430px]"
+        className="relative h-[min(390px,68vw)] overflow-auto bg-muted/30 [background-image:radial-gradient(var(--border)_1px,transparent_1px)] [background-size:20px_20px] sm:h-[390px] lg:h-[430px]"
       >
         {tables.length === 0 && (
           <p
