@@ -100,3 +100,13 @@ it("records a drag as one undo step and drops redo after a new edit", () => {
     makeHistory(first)
   )
 })
+
+it("keeps a project's saved color when a digital floss swatch changes", () => {
+  const example = examplePattern()
+  const palette = example.palette.map((thread) =>
+    thread.code === "321" ? { ...thread, hex: "#c72b3c" } : thread
+  )
+  expect(parsePattern(JSON.stringify({ ...example, palette })).palette).toEqual(
+    palette
+  )
+})

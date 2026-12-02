@@ -8,6 +8,7 @@
   "redo": "Opnieuw uitvoeren",
   "symbols": "Symbolen",
   "stitches": "Kruisjes",
+  "pan": "Verschuiven",
   "fit": "Passend maken",
   "zoomIn": "Inzoomen",
   "zoomOut": "Uitzoomen",
@@ -32,6 +33,7 @@
   "print": "Printen of opslaan als PDF",
   "invalidProject": "Dit bestand is geen geldig kruissteekproject.",
   "printUnavailable": "Het printvenster kon niet worden geopend. Sta pop-ups toe en probeer het opnieuw.",
+  "emptyCell": "Leeg vakje",
   "position": "Kolom {column}, rij {row}",
   "projectActions": "Projectacties"
 }

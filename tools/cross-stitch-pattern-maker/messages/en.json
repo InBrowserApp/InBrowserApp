@@ -8,6 +8,7 @@
   "redo": "Redo",
   "symbols": "Symbols",
   "stitches": "Stitches",
+  "pan": "Pan",
   "fit": "Fit",
   "zoomIn": "Zoom in",
   "zoomOut": "Zoom out",
@@ -32,6 +33,7 @@
   "print": "Print / Save as PDF",
   "invalidProject": "This file is not a valid cross stitch project.",
   "printUnavailable": "The print window could not open. Allow pop-ups and try again.",
+  "emptyCell": "Empty stitch",
   "position": "Column {column}, row {row}",
   "projectActions": "Project actions"
 }

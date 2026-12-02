@@ -8,6 +8,7 @@
   "redo": "重做",
   "symbols": "符號",
   "stitches": "針跡",
+  "pan": "平移",
   "fit": "符合視窗",
   "zoomIn": "放大",
   "zoomOut": "縮小",
@@ -32,6 +33,7 @@
   "print": "列印或另存 PDF",
   "invalidProject": "這個檔案不是有效的十字繡專案。",
   "printUnavailable": "無法開啟列印視窗。請允許彈出式視窗後再試一次。",
+  "emptyCell": "空白格",
   "position": "第 {column} 欄，第 {row} 列",
   "projectActions": "專案操作"
 }

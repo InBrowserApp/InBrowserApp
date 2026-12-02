@@ -8,6 +8,7 @@
   "redo": "Làm lại",
   "symbols": "Ký hiệu",
   "stitches": "Mũi thêu",
+  "pan": "Di chuyển",
   "fit": "Vừa khung",
   "zoomIn": "Phóng to",
   "zoomOut": "Thu nhỏ",
@@ -32,6 +33,7 @@
   "print": "In / Lưu dưới dạng PDF",
   "invalidProject": "Tệp này không phải là dự án thêu chữ thập hợp lệ.",
   "printUnavailable": "Không mở được cửa sổ in. Hãy cho phép cửa sổ bật lên rồi thử lại.",
+  "emptyCell": "Ô trống",
   "position": "Cột {column}, hàng {row}",
   "projectActions": "Thao tác với dự án"
 }

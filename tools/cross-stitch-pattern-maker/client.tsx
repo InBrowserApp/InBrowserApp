@@ -8,6 +8,7 @@ import {
 import { Button } from "@workspace/ui/components/ui/button"
 import {
   Eraser,
+  Hand,
   LayoutGrid,
   PaintBucket,
   Pencil,
@@ -21,7 +22,6 @@ import { makeHistory, reduceHistory } from "./history"
 import { Palette, PatternSettings, ThreadKey } from "./pattern-controls"
 import { ProjectActions } from "./project-actions"
 import {
-  countThreads,
   examplePattern,
   fillArea,
   paintLine,
@@ -37,6 +37,7 @@ const TOOLS = [
   ["pencil", Pencil],
   ["eraser", Eraser],
   ["fill", PaintBucket],
+  ["pan", Hand],
 ] as const
 const ZOOM = [1, 1.5, 2, 3, 4, 6]
 
@@ -72,7 +73,6 @@ export default function CrossStitchPatternMaker({
 
   const numbers = new Intl.NumberFormat(lang)
   const thread = Math.min(selected, pattern.palette.length)
-  const total = pattern.cells.length - countThreads(pattern)[0]!
 
   useEffect(() => {
     const saved = loadPattern()
@@ -94,6 +94,7 @@ export default function CrossStitchPatternMaker({
   }
 
   function paint(from: Point, to: Point, start: boolean) {
+    if (activeTool === "pan") return
     if (start) stroke.current = { pattern, edited: false }
     const drag = stroke.current
     if (!drag) return
@@ -161,16 +162,9 @@ export default function CrossStitchPatternMaker({
               />
               {messages.chart}
             </h2>
-            <span className="text-xs text-muted-foreground tabular-nums">
-              <bdi>
-                {numbers.format(pattern.width)} ×{" "}
-                {numbers.format(pattern.height)}
-              </bdi>
-              <span aria-hidden="true"> · </span>
-              <bdi>
-                {numbers.format(total)} {messages.count.toLocaleLowerCase(lang)}
-              </bdi>
-            </span>
+            <bdi className="text-xs text-muted-foreground tabular-nums">
+              {numbers.format(pattern.width)} × {numbers.format(pattern.height)}
+            </bdi>
           </div>
           <div className="flex flex-wrap items-center justify-between gap-1.5 border-t px-2 py-2 sm:px-3">
             <div className="flex min-w-0 flex-wrap items-center gap-1">
@@ -188,48 +182,52 @@ export default function CrossStitchPatternMaker({
                   {messages[key]}
                 </Button>
               ))}
-              <Button
-                type="button"
-                size="icon"
-                variant="ghost"
-                disabled={!history.past.length}
-                title={messages.undo}
-                aria-label={messages.undo}
-                onClick={() => dispatch({ type: "undo" })}
-              >
-                <Undo2 aria-hidden="true" />
-              </Button>
-              <Button
-                type="button"
-                size="icon"
-                variant="ghost"
-                disabled={!history.future.length}
-                title={messages.redo}
-                aria-label={messages.redo}
-                onClick={() => dispatch({ type: "redo" })}
-              >
-                <Redo2 aria-hidden="true" />
-              </Button>
             </div>
-            <div className="flex flex-wrap gap-1 rounded-md border p-0.5">
-              <Button
-                type="button"
-                size="sm"
-                variant={symbols ? "ghost" : "secondary"}
-                aria-pressed={!symbols}
-                onClick={() => setSymbols(false)}
-              >
-                {messages.stitches}
-              </Button>
-              <Button
-                type="button"
-                size="sm"
-                variant={symbols ? "secondary" : "ghost"}
-                aria-pressed={symbols}
-                onClick={() => setSymbols(true)}
-              >
-                {messages.symbols}
-              </Button>
+            <div className="flex min-w-0 flex-wrap items-center gap-2">
+              <div className="inline-flex shrink-0 gap-1">
+                <Button
+                  type="button"
+                  size="icon"
+                  variant="ghost"
+                  disabled={!history.past.length}
+                  title={messages.undo}
+                  aria-label={messages.undo}
+                  onClick={() => dispatch({ type: "undo" })}
+                >
+                  <Undo2 aria-hidden="true" />
+                </Button>
+                <Button
+                  type="button"
+                  size="icon"
+                  variant="ghost"
+                  disabled={!history.future.length}
+                  title={messages.redo}
+                  aria-label={messages.redo}
+                  onClick={() => dispatch({ type: "redo" })}
+                >
+                  <Redo2 aria-hidden="true" />
+                </Button>
+              </div>
+              <div className="flex flex-wrap gap-1 rounded-md border p-0.5">
+                <Button
+                  type="button"
+                  size="sm"
+                  variant={symbols ? "ghost" : "secondary"}
+                  aria-pressed={!symbols}
+                  onClick={() => setSymbols(false)}
+                >
+                  {messages.stitches}
+                </Button>
+                <Button
+                  type="button"
+                  size="sm"
+                  variant={symbols ? "secondary" : "ghost"}
+                  aria-pressed={symbols}
+                  onClick={() => setSymbols(true)}
+                >
+                  {messages.symbols}
+                </Button>
+              </div>
             </div>
           </div>
           <Palette
@@ -247,6 +245,7 @@ export default function CrossStitchPatternMaker({
             messages={messages}
             numbers={numbers}
             symbols={symbols}
+            panning={activeTool === "pan"}
             zoom={ZOOM[zoom]!}
             onPaint={paint}
           />

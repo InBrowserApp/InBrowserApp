@@ -8,6 +8,7 @@
   "redo": "Ulangi",
   "symbols": "Simbol",
   "stitches": "Tusukan",
+  "pan": "Geser",
   "fit": "Paskan",
   "zoomIn": "Perbesar",
   "zoomOut": "Perkecil",
@@ -32,6 +33,7 @@
   "print": "Cetak / Simpan sebagai PDF",
   "invalidProject": "File ini bukan proyek tusuk silang yang valid.",
   "printUnavailable": "Jendela cetak tidak dapat dibuka. Izinkan pop-up dan coba lagi.",
+  "emptyCell": "Kotak kosong",
   "position": "Kolom {column}, baris {row}",
   "projectActions": "Tindakan proyek"
 }

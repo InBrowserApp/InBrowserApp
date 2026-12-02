@@ -8,6 +8,7 @@
   "redo": "Refazer",
   "symbols": "Símbolos",
   "stitches": "Pontos",
+  "pan": "Deslocar",
   "fit": "Ajustar",
   "zoomIn": "Ampliar",
   "zoomOut": "Reduzir",
@@ -32,6 +33,7 @@
   "print": "Imprimir / Guardar como PDF",
   "invalidProject": "Este ficheiro não é um projeto de ponto de cruz válido.",
   "printUnavailable": "Não foi possível abrir a janela de impressão. Permita janelas pop-up e tente novamente.",
+  "emptyCell": "Quadrícula vazia",
   "position": "Coluna {column}, linha {row}",
   "projectActions": "Ações do projeto"
 }

@@ -8,6 +8,7 @@
   "redo": "重做",
   "symbols": "符号",
   "stitches": "绣线预览",
+  "pan": "平移",
   "fit": "适合窗口",
   "zoomIn": "放大",
   "zoomOut": "缩小",
@@ -32,6 +33,7 @@
   "print": "打印或另存为 PDF",
   "invalidProject": "此文件不是有效的十字绣项目。",
   "printUnavailable": "无法打开打印窗口。请允许弹出窗口后重试。",
+  "emptyCell": "空白格",
   "position": "第 {column} 列，第 {row} 行",
   "projectActions": "项目操作"
 }

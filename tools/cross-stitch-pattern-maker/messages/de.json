@@ -8,6 +8,7 @@
   "redo": "Wiederholen",
   "symbols": "Symbole",
   "stitches": "Stiche",
+  "pan": "Verschieben",
   "fit": "Einpassen",
   "zoomIn": "Vergrößern",
   "zoomOut": "Verkleinern",
@@ -32,6 +33,7 @@
   "print": "Drucken / Als PDF speichern",
   "invalidProject": "Die Datei enthält kein gültiges Kreuzstichprojekt.",
   "printUnavailable": "Das Druckfenster konnte nicht geöffnet werden. Erlaube Pop-ups und versuche es erneut.",
+  "emptyCell": "Leeres Feld",
   "position": "Spalte {column}, Zeile {row}",
   "projectActions": "Projektaktionen"
 }

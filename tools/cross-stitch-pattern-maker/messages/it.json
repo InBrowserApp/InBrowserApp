@@ -8,6 +8,7 @@
   "redo": "Ripeti",
   "symbols": "Simboli",
   "stitches": "Punti",
+  "pan": "Sposta",
   "fit": "Adatta",
   "zoomIn": "Ingrandisci",
   "zoomOut": "Riduci",
@@ -32,6 +33,7 @@
   "print": "Stampa / Salva come PDF",
   "invalidProject": "Il file non contiene un progetto a punto croce valido.",
   "printUnavailable": "Impossibile aprire la finestra di stampa. Consenti i popup e riprova.",
+  "emptyCell": "Casella vuota",
   "position": "Colonna {column}, riga {row}",
   "projectActions": "Azioni del progetto"
 }

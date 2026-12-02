@@ -8,6 +8,7 @@
   "redo": "Yinele",
   "symbols": "Semboller",
   "stitches": "İlmekler",
+  "pan": "Kaydır",
   "fit": "Sığdır",
   "zoomIn": "Yakınlaştır",
   "zoomOut": "Uzaklaştır",
@@ -32,6 +33,7 @@
   "print": "Yazdır veya PDF olarak kaydet",
   "invalidProject": "Bu dosya geçerli bir kanaviçe projesi değil.",
   "printUnavailable": "Yazdırma penceresi açılamadı. Açılır pencerelere izin verip yeniden deneyin.",
+  "emptyCell": "Boş kare",
   "position": "Sütun {column}, satır {row}",
   "projectActions": "Proje işlemleri"
 }

@@ -152,6 +152,20 @@ export function countThreads(pattern: Pattern) {
   return counts
 }
 
+export function gridPath(
+  width: number,
+  height: number,
+  step = 1,
+  origin: Point = { x: 0, y: 0 }
+) {
+  const lines: string[] = []
+  for (let x = step - (origin.x % step); x < width; x += step)
+    lines.push(`M${x} 0v${height}`)
+  for (let y = step - (origin.y % step); y < height; y += step)
+    lines.push(`M0 ${y}h${width}`)
+  return lines.join("")
+}
+
 function inRange(value: unknown, min: number, max: number): value is number {
   return (
     typeof value === "number" &&
@@ -169,9 +183,7 @@ function isThread(value: unknown): value is Thread {
     typeof value.hex === "string" &&
     /^#[a-f\d]{6}$/i.test(value.hex) &&
     (!("code" in value) ||
-      STARTER.some(
-        (thread) => thread.code === value.code && thread.hex === value.hex
-      ))
+      (typeof value.code === "string" && /^[A-Z]?\d{1,4}$/.test(value.code)))
   )
 }
 

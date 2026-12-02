@@ -1,6 +1,6 @@
 import { useRef, useState } from "react"
 import type { KeyboardEvent, PointerEvent } from "react"
-import { SYMBOLS, type Pattern, type Point } from "./pattern"
+import { gridPath, SYMBOLS, type Pattern, type Point } from "./pattern"
 import type { Messages } from "./messages"
 
 type ChartProps = {
@@ -8,31 +8,32 @@ type ChartProps = {
   messages: Messages
   numbers: Intl.NumberFormat
   symbols: boolean
+  panning: boolean
   zoom: number
   onPaint: (from: Point, to: Point, start: boolean) => void
 }
 
-export function gridPath(width: number, height: number, major = false) {
-  const step = major ? 10 : 1
-  const lines: string[] = []
-  for (let x = step; x < width; x += step) lines.push(`M${x} 0v${height}`)
-  for (let y = step; y < height; y += step) lines.push(`M0 ${y}h${width}`)
-  return lines.join("")
-}
+type Drag =
+  | { id: number; kind: "paint"; point: Point }
+  | { id: number; kind: "pan"; origin: Point; scroll: Point }
 
 export function Chart({
   pattern,
   messages,
   numbers,
   symbols,
+  panning,
   zoom,
   onPaint,
 }: ChartProps) {
   const { width, height, palette, cells } = pattern
-  const pointer = useRef<{ id: number; point: Point } | null>(null)
+  const viewport = useRef<HTMLDivElement>(null)
+  const pointer = useRef<Drag | null>(null)
   const [cursor, setCursor] = useState<Point>({ x: 0, y: 0 })
   const x = Math.min(cursor.x, width - 1)
   const y = Math.min(cursor.y, height - 1)
+  const current = cells[y * width + x]!
+  const currentThread = palette[current - 1]
   const strokes = palette.map(() => "")
   const marks = symbols
     ? cells.map((thread, index) =>
@@ -67,10 +68,22 @@ export function Chart({
 
   function pointerDown(event: PointerEvent<SVGSVGElement>) {
     if (!event.isPrimary || event.button !== 0) return
+    if (panning) {
+      if (event.pointerType !== "mouse") return
+      const scroller = viewport.current!
+      event.currentTarget.setPointerCapture(event.pointerId)
+      pointer.current = {
+        id: event.pointerId,
+        kind: "pan",
+        origin: { x: event.clientX, y: event.clientY },
+        scroll: { x: scroller.scrollLeft, y: scroller.scrollTop },
+      }
+      return
+    }
     const point = pointAt(event)
     if (!point) return
     event.currentTarget.setPointerCapture(event.pointerId)
-    pointer.current = { id: event.pointerId, point }
+    pointer.current = { id: event.pointerId, kind: "paint", point }
     setCursor(point)
     onPaint(point, point, true)
   }
@@ -78,26 +91,46 @@ export function Chart({
   function pointerMove(event: PointerEvent<SVGSVGElement>) {
     const drag = pointer.current
     if (drag?.id !== event.pointerId) return
+    if (drag.kind === "pan") {
+      const scroller = viewport.current!
+      scroller.scrollLeft = drag.scroll.x + drag.origin.x - event.clientX
+      scroller.scrollTop = drag.scroll.y + drag.origin.y - event.clientY
+      return
+    }
     const point = pointAt(event)
     if (!point || (point.x === drag.point.x && point.y === drag.point.y)) return
     onPaint(drag.point, point, false)
-    pointer.current = { id: drag.id, point }
+    pointer.current = { ...drag, point }
     setCursor(point)
+  }
+
+  function moveCursor(board: HTMLDivElement, next: Point) {
+    setCursor(next)
+    const scroller = viewport.current!
+    const area = scroller.getBoundingClientRect()
+    const chart = board.getBoundingClientRect()
+    const cellX = chart.left + ((next.x + 0.5) * chart.width) / width
+    const cellY = chart.top + ((next.y + 0.5) * chart.height) / height
+    const inset = 12
+    scroller.scrollLeft +=
+      cellX - Math.max(area.left + inset, Math.min(area.right - inset, cellX))
+    scroller.scrollTop +=
+      cellY - Math.max(area.top + inset, Math.min(area.bottom - inset, cellY))
   }
 
   function keyDown(event: KeyboardEvent<HTMLDivElement>) {
     switch (event.key) {
       case "ArrowLeft":
-        setCursor({ x: Math.max(0, x - 1), y })
+        moveCursor(event.currentTarget, { x: Math.max(0, x - 1), y })
         break
       case "ArrowRight":
-        setCursor({ x: Math.min(width - 1, x + 1), y })
+        moveCursor(event.currentTarget, { x: Math.min(width - 1, x + 1), y })
         break
       case "ArrowUp":
-        setCursor({ x, y: Math.max(0, y - 1) })
+        moveCursor(event.currentTarget, { x, y: Math.max(0, y - 1) })
         break
       case "ArrowDown":
-        setCursor({ x, y: Math.min(height - 1, y + 1) })
+        moveCursor(event.currentTarget, { x, y: Math.min(height - 1, y + 1) })
         break
       case " ":
       case "Enter":
@@ -111,6 +144,7 @@ export function Chart({
 
   return (
     <div
+      ref={viewport}
       className="max-h-[68vh] overflow-auto border-y bg-muted/60 p-3 sm:p-6"
       dir="ltr"
     >
@@ -129,7 +163,11 @@ export function Chart({
         <svg
           aria-hidden="true"
           viewBox={`0 0 ${width} ${height}`}
-          className="block w-full cursor-crosshair touch-none bg-[#faf4e8] ring-1 ring-stone-400"
+          className={`block w-full bg-[#faf4e8] ring-1 ring-stone-400 ${
+            panning
+              ? "cursor-grab touch-auto active:cursor-grabbing"
+              : "cursor-crosshair touch-none"
+          }`}
           onPointerDown={pointerDown}
           onPointerMove={pointerMove}
           onLostPointerCapture={() => {
@@ -142,7 +180,7 @@ export function Chart({
             strokeWidth="0.045"
           />
           <path
-            d={gridPath(width, height, true)}
+            d={gridPath(width, height, 10)}
             stroke="#9f8e77"
             strokeWidth="0.08"
           />
@@ -188,10 +226,21 @@ export function Chart({
             className="invisible group-focus-visible/chart:visible"
           />
         </svg>
-        <span aria-live="polite" className="sr-only">
+        <span aria-live="polite" aria-atomic="true" className="sr-only">
           {messages.position
             .replace("{column}", numbers.format(x + 1))
             .replace("{row}", numbers.format(y + 1))}
+          {". "}
+          {currentThread ? (
+            <bdi>
+              {currentThread.code
+                ? `DMC ${currentThread.code}`
+                : currentThread.hex}{" "}
+              · {SYMBOLS[current - 1]}
+            </bdi>
+          ) : (
+            messages.emptyCell
+          )}
         </span>
       </div>
     </div>

@@ -8,6 +8,7 @@
   "redo": "Gör om",
   "symbols": "Symboler",
   "stitches": "Korsstygn",
+  "pan": "Panorera",
   "fit": "Anpassa",
   "zoomIn": "Zooma in",
   "zoomOut": "Zooma ut",
@@ -32,6 +33,7 @@
   "print": "Skriv ut eller spara som PDF",
   "invalidProject": "Filen är inget giltigt korsstygnsprojekt.",
   "printUnavailable": "Utskriftsfönstret gick inte att öppna. Tillåt popupfönster och försök igen.",
+  "emptyCell": "Tom ruta",
   "position": "Kolumn {column}, rad {row}",
   "projectActions": "Projektåtgärder"
 }

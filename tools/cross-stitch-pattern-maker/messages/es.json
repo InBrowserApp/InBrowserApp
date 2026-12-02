@@ -8,6 +8,7 @@
   "redo": "Rehacer",
   "symbols": "Símbolos",
   "stitches": "Puntadas",
+  "pan": "Desplazar",
   "fit": "Ajustar a la vista",
   "zoomIn": "Acercar",
   "zoomOut": "Alejar",
@@ -32,6 +33,7 @@
   "print": "Imprimir o guardar como PDF",
   "invalidProject": "El archivo no es un proyecto válido de punto de cruz.",
   "printUnavailable": "No se pudo abrir la ventana de impresión. Permite las ventanas emergentes y vuelve a intentarlo.",
+  "emptyCell": "Casilla vacía",
   "position": "Columna {column}, fila {row}",
   "projectActions": "Acciones del proyecto"
 }

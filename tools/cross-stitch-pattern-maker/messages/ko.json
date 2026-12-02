@@ -8,6 +8,7 @@
   "redo": "다시 실행",
   "symbols": "기호",
   "stitches": "십자수",
+  "pan": "이동",
   "fit": "화면에 맞춤",
   "zoomIn": "확대",
   "zoomOut": "축소",
@@ -32,6 +33,7 @@
   "print": "인쇄 / PDF로 저장",
   "invalidProject": "올바른 십자수 프로젝트 파일이 아닙니다.",
   "printUnavailable": "인쇄 창을 열 수 없습니다. 팝업을 허용하고 다시 시도하세요.",
+  "emptyCell": "빈 칸",
   "position": "{column}열, {row}행",
   "projectActions": "프로젝트 작업"
 }

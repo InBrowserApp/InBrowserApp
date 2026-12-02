@@ -8,6 +8,7 @@
   "redo": "やり直す",
   "symbols": "記号",
   "stitches": "ステッチ",
+  "pan": "移動",
   "fit": "全体表示",
   "zoomIn": "拡大",
   "zoomOut": "縮小",
@@ -32,6 +33,7 @@
   "print": "印刷／PDF保存",
   "invalidProject": "有効なクロスステッチのプロジェクトファイルではありません。",
   "printUnavailable": "印刷ウィンドウを開けませんでした。ポップアップを許可してから、もう一度お試しください。",
+  "emptyCell": "空白のマス",
   "position": "{column} 列目、{row} 行目",
   "projectActions": "プロジェクトの操作"
 }

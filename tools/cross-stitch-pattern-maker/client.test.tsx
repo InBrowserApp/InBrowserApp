@@ -30,7 +30,7 @@ function setup() {
 }
 
 function button(name: string) {
-  return screen.getByRole("button", { name, exact: true })
+  return screen.getByRole("button", { name })
 }
 
 function project() {
@@ -212,4 +212,47 @@ it("selects a thread from the palette and lets the next stroke draw again", () =
   fireEvent.keyDown(chart, { key: "ArrowUp" })
   fireEvent.keyDown(chart, { key: "Enter" })
   expect(stored().cells[0]).toBe(8)
+})
+
+it("pans a zoomed chart with a mouse drag without changing stitches", () => {
+  setup()
+  const chart = screen.getByRole("application", { name: messages.chart })
+  const viewport = chart.parentElement!
+  const svg = chart.querySelector("svg")!
+  Object.defineProperty(svg, "setPointerCapture", { value: vi.fn() })
+  fireEvent.click(button(messages.zoomIn))
+  fireEvent.click(button(messages.pan))
+  const original = stored().cells
+
+  fireEvent.pointerDown(svg, {
+    isPrimary: true,
+    pointerType: "touch",
+    pointerId: 1,
+    clientX: 60,
+    clientY: 70,
+  })
+  fireEvent.pointerMove(svg, { pointerId: 1, clientX: 10, clientY: 10 })
+  expect(viewport.scrollLeft).toBe(0)
+
+  fireEvent.pointerDown(svg, {
+    isPrimary: true,
+    pointerType: "mouse",
+    pointerId: 2,
+    clientX: 60,
+    clientY: 70,
+  })
+  fireEvent.pointerMove(svg, { pointerId: 2, clientX: 10, clientY: 10 })
+  expect(viewport.scrollLeft).toBe(50)
+  expect(viewport.scrollTop).toBe(60)
+  fireEvent.keyDown(chart, { key: " " })
+  expect(stored().cells).toEqual(original)
+})
+
+it("announces where the cursor is and the symbol and color of the current stitch", () => {
+  setup()
+  const chart = screen.getByRole("application", { name: messages.chart })
+  const status = chart.querySelector('[aria-live="polite"]')!
+  expect(status.textContent).toContain("Column 1, row 1. Empty stitch")
+  fireEvent.keyDown(chart, { key: " " })
+  expect(status.textContent).toContain("Column 1, row 1. DMC 321 · C")
 })

@@ -8,6 +8,7 @@
   "redo": "Ponów",
   "symbols": "Symbole",
   "stitches": "Krzyżyki",
+  "pan": "Przesuń",
   "fit": "Dopasuj",
   "zoomIn": "Powiększ",
   "zoomOut": "Pomniejsz",
@@ -32,6 +33,7 @@
   "print": "Drukuj / Zapisz jako PDF",
   "invalidProject": "Nie można odczytać z tego pliku projektu haftu krzyżykowego.",
   "printUnavailable": "Nie udało się otworzyć okna drukowania. Zezwól na wyskakujące okna i spróbuj ponownie.",
+  "emptyCell": "Puste pole",
   "position": "Kolumna {column}, wiersz {row}",
   "projectActions": "Opcje projektu"
 }

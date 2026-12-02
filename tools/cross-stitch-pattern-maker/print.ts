@@ -1,13 +1,19 @@
-import { gridPath } from "./chart"
-import { SYMBOLS, countThreads, type Pattern } from "./pattern"
+import { SYMBOLS, countThreads, gridPath, type Pattern } from "./pattern"
 import type { Messages } from "./messages"
 
 type PrintOptions = { messages: Messages; title: string; lang: string }
 
-function printChart(pattern: Pattern, startX: number, startY: number) {
-  // A 5 mm cell remains easy to read on A4 and US Letter.
-  const width = Math.min(34, pattern.width - startX)
-  const height = Math.min(40, pattern.height - startY)
+// These page dimensions accommodate 5 mm cells on A4 and US Letter.
+const PAGE_COLUMNS = 34
+const PAGE_ROWS = 40
+
+function printChart(
+  pattern: Pattern,
+  startX: number,
+  startY: number,
+  width: number,
+  height: number
+) {
   let labels = ""
   let marks = ""
   for (let y = 0; y < height; y++) {
@@ -29,7 +35,7 @@ function printChart(pattern: Pattern, startX: number, startY: number) {
   return `<svg viewBox="-1.1 -1 ${width + 1.2} ${height + 1.1}" width="${(width + 1.2) * 5}mm"
     xmlns="http://www.w3.org/2000/svg" direction="ltr" style="display:block;max-width:100%">
     <path d="${gridPath(width, height)}" stroke="#555" stroke-width=".045"/>
-    <path d="${gridPath(width, height, true)}" stroke="#222" stroke-width=".09"/>
+    <path d="${gridPath(width, height, 10, { x: startX, y: startY })}" stroke="#222" stroke-width=".09"/>
     <rect width="${width}" height="${height}" fill="none" stroke="#000" stroke-width=".075"/>
     <g text-anchor="middle" dominant-baseline="central" font-family="sans-serif">
       <g font-size=".4">${labels}</g><g font-size=".68" font-weight="bold">${marks}</g>
@@ -60,29 +66,28 @@ export function buildPrintDocument(
   `
   doc.head.append(style)
   const numbers = new Intl.NumberFormat(lang)
-  for (let y = 0; y < pattern.height; y += 40) {
-    for (let x = 0; x < pattern.width; x += 34) {
+  for (let y = 0; y < pattern.height; y += PAGE_ROWS) {
+    const endY = Math.min(y + PAGE_ROWS, pattern.height)
+    for (let x = 0; x < pattern.width; x += PAGE_COLUMNS) {
+      const endX = Math.min(x + PAGE_COLUMNS, pattern.width)
       const section = doc.createElement("section")
       const heading = doc.createElement("h1")
       heading.textContent = title
       const range = doc.createElement("p")
       range.textContent = messages.position
-        .replace(
-          "{column}",
-          `${numbers.format(x + 1)}–${numbers.format(Math.min(x + 34, pattern.width))}`
-        )
-        .replace(
-          "{row}",
-          `${numbers.format(y + 1)}–${numbers.format(Math.min(y + 40, pattern.height))}`
-        )
+        .replace("{column}", `${numbers.format(x + 1)}–${numbers.format(endX)}`)
+        .replace("{row}", `${numbers.format(y + 1)}–${numbers.format(endY)}`)
       section.append(heading, range)
-      section.insertAdjacentHTML("beforeend", printChart(pattern, x, y))
+      section.insertAdjacentHTML(
+        "beforeend",
+        printChart(pattern, x, y, endX - x, endY - y)
+      )
       doc.body.append(section)
     }
   }
   const counts = countThreads(pattern)
   const legend = doc.createElement(
-    pattern.width <= 34 && pattern.height <= 30 ? "div" : "section"
+    pattern.width <= PAGE_COLUMNS && pattern.height <= 30 ? "div" : "section"
   )
   const label = doc.createElement("h2")
   label.textContent = messages.legend

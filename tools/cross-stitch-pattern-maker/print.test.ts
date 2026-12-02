@@ -33,6 +33,22 @@ it("splits large charts and keeps the row and column ranges readable in RTL", ()
   expect(doc.querySelectorAll("table tr")).toHaveLength(2)
 })
 
+it("keeps the bold grid lines aligned across printed panels", () => {
+  const doc = document.implementation.createHTMLDocument()
+  buildPrintDocument(doc, blankPattern(68, 12), {
+    messages,
+    title: "Pattern",
+    lang: "en",
+  })
+  const majorLines = [...doc.querySelectorAll("section svg")].map((panel) =>
+    panel.querySelectorAll("path")[1]?.getAttribute("d")
+  )
+  expect(majorLines).toEqual([
+    "M10 0v12M20 0v12M30 0v12M0 10h34",
+    "M6 0v12M16 0v12M26 0v12M0 10h34",
+  ])
+})
+
 it("opens a print document and reports a blocked pop-up", () => {
   const options = { messages, title: "Pattern", lang: "en" }
   const popup = {

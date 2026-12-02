@@ -8,6 +8,7 @@
   "redo": "Gjør om",
   "symbols": "Symboler",
   "stitches": "Sting",
+  "pan": "Panorer",
   "fit": "Tilpass",
   "zoomIn": "Zoom inn",
   "zoomOut": "Zoom ut",
@@ -32,6 +33,7 @@
   "print": "Skriv ut / Lagre som PDF",
   "invalidProject": "Denne filen er ikke et gyldig korsstingprosjekt.",
   "printUnavailable": "Utskriftsvinduet kunne ikke åpnes. Tillat sprettoppvinduer og prøv igjen.",
+  "emptyCell": "Tom rute",
   "position": "Kolonne {column}, rad {row}",
   "projectActions": "Prosjekthandlinger"
 }

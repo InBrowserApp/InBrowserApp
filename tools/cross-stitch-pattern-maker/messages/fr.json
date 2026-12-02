@@ -8,6 +8,7 @@
   "redo": "Rétablir",
   "symbols": "Symboles",
   "stitches": "Points",
+  "pan": "Déplacer",
   "fit": "Ajuster",
   "zoomIn": "Agrandir",
   "zoomOut": "Réduire",
@@ -32,6 +33,7 @@
   "print": "Imprimer ou enregistrer en PDF",
   "invalidProject": "Ce fichier ne contient pas de projet de point de croix valide.",
   "printUnavailable": "La fenêtre d’impression n’a pas pu s’ouvrir. Autorisez les fenêtres contextuelles, puis réessayez.",
+  "emptyCell": "Case vide",
   "position": "Colonne {column}, ligne {row}",
   "projectActions": "Actions du projet"
 }
