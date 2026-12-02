@@ -59,7 +59,11 @@ describe("layoutSyntaxTree", () => {
         { label: "終", children: [] },
       ],
     })
-    const [root, first, middle, last] = layout.nodes
+    expect(layout.nodes).toHaveLength(4)
+    const root = layout.nodes[0]!
+    const first = layout.nodes[1]!
+    const middle = layout.nodes[2]!
+    const last = layout.nodes[3]!
 
     expect(root.x).toBe(layout.width / 2)
     expect(first.x).toBeLessThan(middle.x)

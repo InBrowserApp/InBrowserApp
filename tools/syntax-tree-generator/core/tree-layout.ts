@@ -24,7 +24,7 @@ export function layoutSyntaxTree(
     { width: number; childrenWidth: number }
   >()
   for (let index = levels.length - 1; index >= 0; index -= 1) {
-    const { node } = levels[index]
+    const { node } = levels[index]!
     const children = node.children
     const childrenWidth =
       children.reduce((sum, child) => sum + metrics.get(child)!.width, 0) +

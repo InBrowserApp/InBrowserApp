@@ -55,9 +55,10 @@ export function parseSyntaxTree(input: string): ParseResult {
     if (current.node) {
       current.node.children.push({ label: text, children: [] })
     } else {
-      const [, label, terminal] = /^(\S+)(?: (.*))?$/u.exec(text)!
+      const parts = /^(\S+)(?: (.*))?$/u.exec(text)!
+      const terminal = parts[2]
       current.node = {
-        label,
+        label: parts[1]!,
         children: terminal ? [{ label: terminal, children: [] }] : [],
       }
       const parent = stack.at(-2)?.node

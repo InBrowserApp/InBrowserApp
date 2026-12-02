@@ -32,7 +32,7 @@ describe("Syntax Tree Generator", () => {
     expect(screen.queryByRole("status")).toBeNull()
     expect(download.disabled).toBe(false)
     fireEvent.click(download)
-    const [blob, filename] = vi.mocked(downloadBlob).mock.calls[0]
+    const [blob, filename] = vi.mocked(downloadBlob).mock.calls[0]!
     expect(filename).toBe("syntax-tree.svg")
     expect(blob.type).toBe("image/svg+xml;charset=utf-8")
     expect(await blob.text()).toContain("cats &amp; dogs")
@@ -44,7 +44,7 @@ describe("Syntax Tree Generator", () => {
       target: { value: "[S [NP The cat] [VP نام اليوم!]]" },
     })
     fireEvent.click(screen.getByRole("button", { name: messages.download }))
-    const [blob] = vi.mocked(downloadBlob).mock.calls[0]
+    const [blob] = vi.mocked(downloadBlob).mock.calls[0]!
     const svg = new DOMParser().parseFromString(
       await blob.text(),
       "image/svg+xml"
@@ -82,7 +82,7 @@ describe("Syntax Tree Generator", () => {
       target: { value: "[S cats\u0001 & 🐈 <dogs> \ufffe]" },
     })
     fireEvent.click(screen.getByRole("button", { name: messages.download }))
-    const [blob] = vi.mocked(downloadBlob).mock.calls[0]
+    const [blob] = vi.mocked(downloadBlob).mock.calls[0]!
     const svg = new DOMParser().parseFromString(
       await blob.text(),
       "image/svg+xml"
