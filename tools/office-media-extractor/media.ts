@@ -9,7 +9,7 @@ import {
   type FileEntry,
 } from "@zip.js/zip.js"
 
-export type MediaKind = "image" | "audio" | "video"
+type MediaKind = "image" | "audio" | "video"
 export type MediaFile = { kind: MediaKind; file: File }
 
 const contentTypesNamespace =
