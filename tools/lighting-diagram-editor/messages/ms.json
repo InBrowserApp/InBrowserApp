@@ -1,0 +1,39 @@
+{
+  "setup": "Susun atur pencahayaan",
+  "presets": {
+    "threePoint": "Pencahayaan tiga titik",
+    "oneLight": "Potret satu lampu",
+    "blank": "Rajah kosong"
+  },
+  "undo": "Buat asal",
+  "redo": "Buat semula",
+  "download": "Muat turun PNG",
+  "downloadFailed": "Rajah gagal dieksport. Cuba muat turun semula.",
+  "diagram": "Rajah pencahayaan pandangan atas",
+  "addEquipment": "Tambah peralatan",
+  "equipment": {
+    "camera": "Kamera",
+    "subject": "Subjek",
+    "light": "Lampu",
+    "softbox": "Softbox",
+    "reflector": "Pemantul cahaya",
+    "backdrop": "Latar"
+  },
+  "roles": {
+    "key": "Lampu utama",
+    "fill": "Lampu pengisi",
+    "rim": "Lampu belakang"
+  },
+  "label": "Label",
+  "angle": "Putaran",
+  "delete": "Buang",
+  "dragHint": "Seret item untuk mengalihkannya. Gunakan kekunci anak panah apabila item mendapat fokus papan kekunci.",
+  "article": {
+    "planTitle": "Rancang pencahayaan untuk sesi fotografi",
+    "planBody": "Rajah pencahayaan menunjukkan set dari atas. Letakkan subjek dan kamera dahulu, kemudian tambah lampu, alat pembentuk cahaya seperti softbox dan latar. Putar setiap lampu untuk menunjukkan arah pancarannya. Letakkan label supaya kru boleh mengenal pasti lampu atau membaca tetapan kuasanya dengan sekali pandang.",
+    "threePointTitle": "Cara pencahayaan tiga titik berfungsi",
+    "threePointBody": "Lampu utama membekalkan cahaya paling banyak dan menyerlahkan bentuk subjek. Lampu pengisi yang lebih lembut atau malap mencerahkan bayang-bayang di sebelah bertentangan. Lampu belakang menyinari pinggir subjek supaya subjek lebih terserlah daripada latar. Mulakan dengan pratetap pencahayaan tiga titik atau cuba potret satu lampu untuk melihat kedudukan sebuah softbox.",
+    "shareTitle": "Kongsi rajah dengan kru",
+    "shareBody": "Muat turun rajah dalam format PNG untuk disertakan dalam jadual penggambaran, nota produksi atau mesej kepada kru. Rajah menunjukkan kedudukan relatif dan arah setiap peralatan. Semasa menyediakan set, semak jarak sebenar, ketinggian lampu dan tetapan kuasa di lokasi. Penyunting dan eksport PNG berjalan dalam pelayar anda."
+  }
+}

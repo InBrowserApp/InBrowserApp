@@ -1,0 +1,39 @@
+{
+  "setup": "Schema di illuminazione",
+  "presets": {
+    "threePoint": "Illuminazione a tre punti",
+    "oneLight": "Ritratto con una luce",
+    "blank": "Schema vuoto"
+  },
+  "undo": "Annulla",
+  "redo": "Ripeti",
+  "download": "Scarica PNG",
+  "downloadFailed": "Non è stato possibile esportare lo schema. Riprova a scaricarlo.",
+  "diagram": "Schema di illuminazione visto dall'alto",
+  "addEquipment": "Aggiungi attrezzatura",
+  "equipment": {
+    "camera": "Fotocamera",
+    "subject": "Soggetto",
+    "light": "Luce",
+    "softbox": "Softbox",
+    "reflector": "Pannello riflettente",
+    "backdrop": "Fondale"
+  },
+  "roles": {
+    "key": "Luce principale",
+    "fill": "Luce di riempimento",
+    "rim": "Luce di contorno"
+  },
+  "label": "Etichetta",
+  "angle": "Rotazione",
+  "delete": "Rimuovi",
+  "dragHint": "Trascina un elemento per spostarlo. Da tastiera, raggiungilo con Tab e usa i tasti freccia.",
+  "article": {
+    "planTitle": "Progetta l'illuminazione di un servizio fotografico",
+    "planBody": "Uno schema di illuminazione mostra il set dall'alto. Posiziona prima il soggetto e la fotocamera, poi aggiungi luci, modificatori e fondale. Ruota ogni luce per indicare dove punta. Etichettala per consentire alla troupe di riconoscere la sorgente o leggerne l'impostazione di potenza a colpo d'occhio.",
+    "threePointTitle": "Come funziona l'illuminazione a tre punti",
+    "threePointBody": "La luce principale dà forma al soggetto. Una luce di riempimento più morbida o meno intensa schiarisce le ombre sul lato opposto. La luce di contorno, posta dietro al soggetto, ne illumina la sagoma e lo stacca dal fondale. Parti dal modello a tre punti o prova quello per il ritratto con una luce per vedere come posizionare un singolo softbox.",
+    "shareTitle": "Condividi lo schema con la troupe",
+    "shareBody": "Scarica lo schema in PNG per inserirlo nel foglio di convocazione, nelle note di produzione o in un messaggio alla troupe. Lo schema mostra la posizione relativa e l'orientamento degli elementi. Durante l'allestimento, verifica sul set le distanze, le altezze e la potenza delle luci. L'editor e l'esportazione in PNG funzionano nel browser."
+  }
+}

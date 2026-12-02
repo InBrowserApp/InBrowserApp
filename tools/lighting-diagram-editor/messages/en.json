@@ -1,0 +1,39 @@
+{
+  "setup": "Lighting setup",
+  "presets": {
+    "threePoint": "Three-point lighting",
+    "oneLight": "One-light portrait",
+    "blank": "Blank diagram"
+  },
+  "undo": "Undo",
+  "redo": "Redo",
+  "download": "Download PNG",
+  "downloadFailed": "Could not export the diagram. Try downloading it again.",
+  "diagram": "Top-down lighting diagram",
+  "addEquipment": "Add equipment",
+  "equipment": {
+    "camera": "Camera",
+    "subject": "Subject",
+    "light": "Light",
+    "softbox": "Softbox",
+    "reflector": "Reflector",
+    "backdrop": "Backdrop"
+  },
+  "roles": {
+    "key": "Key light",
+    "fill": "Fill light",
+    "rim": "Rim light"
+  },
+  "label": "Label",
+  "angle": "Rotation",
+  "delete": "Remove",
+  "dragHint": "Drag an item to move it. Use the arrow keys when it has keyboard focus.",
+  "article": {
+    "planTitle": "Plan a photography lighting setup",
+    "planBody": "A lighting diagram is a bird’s-eye view of the set. Place the subject and camera first, then add your lights, modifiers, and backdrop. Rotate each light to show where it points. Give it a label so the crew can identify the fixture or read a power setting at a glance.",
+    "threePointTitle": "How three-point lighting works",
+    "threePointBody": "The key light is the main source and shapes the subject. A softer or dimmer fill light lifts the shadows on the opposite side. A rim light sits behind the subject and lights the edge, which helps separate the subject from the background. Start with the three-point preset or try the one-light portrait to see how a single softbox is positioned.",
+    "shareTitle": "Share a diagram with your crew",
+    "shareBody": "Download the diagram as a PNG for a call sheet, production notes, or a message to your crew. The layout shows relative placement and direction. During setup, check the actual distances, light heights, and power on set. The editor and PNG export run in your browser."
+  }
+}

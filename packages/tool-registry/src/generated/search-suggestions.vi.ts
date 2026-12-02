@@ -1713,6 +1713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "image",
+    name: "Trình chỉnh sửa sơ đồ bố trí đèn chụp ảnh",
+    slug: "lighting-diagram-editor",
+  },
+  {
     category: "misc",
     name: "Máy tính hồi quy tuyến tính",
     slug: "linear-regression-calculator",

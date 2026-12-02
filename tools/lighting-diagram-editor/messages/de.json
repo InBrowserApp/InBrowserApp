@@ -1,0 +1,39 @@
+{
+  "setup": "Lichtaufbau",
+  "presets": {
+    "threePoint": "Dreipunktbeleuchtung",
+    "oneLight": "Porträt mit einer Leuchte",
+    "blank": "Leerer Lichtplan"
+  },
+  "undo": "Rückgängig",
+  "redo": "Wiederholen",
+  "download": "PNG herunterladen",
+  "downloadFailed": "Der Lichtplan konnte nicht exportiert werden. Versuche es erneut.",
+  "diagram": "Lichtplan in der Draufsicht",
+  "addEquipment": "Ausrüstung hinzufügen",
+  "equipment": {
+    "camera": "Kamera",
+    "subject": "Motiv",
+    "light": "Leuchte",
+    "softbox": "Softbox",
+    "reflector": "Reflektor",
+    "backdrop": "Hintergrund"
+  },
+  "roles": {
+    "key": "Hauptlicht",
+    "fill": "Aufhelllicht",
+    "rim": "Kantenlicht"
+  },
+  "label": "Beschriftung",
+  "angle": "Drehwinkel",
+  "delete": "Entfernen",
+  "dragHint": "Ziehe ein Element an die gewünschte Stelle. Wenn es den Tastaturfokus hat, kannst du es auch mit den Pfeiltasten verschieben.",
+  "article": {
+    "planTitle": "Die Beleuchtung für ein Fotoshooting planen",
+    "planBody": "Ein Lichtplan zeigt das Set von oben. Platziere zuerst das Motiv und die Kamera. Füge dann Leuchten, Lichtformer und einen Hintergrund hinzu. Drehe die Leuchten, um ihre Ausrichtung zu zeigen. Mit einer Beschriftung erkennt das Team auf einen Blick, welche Leuchte gemeint ist oder welche Leistung eingestellt werden soll.",
+    "threePointTitle": "So funktioniert die Dreipunktbeleuchtung",
+    "threePointBody": "Das Hauptlicht ist die wichtigste Lichtquelle und modelliert das Motiv. Ein weicheres oder schwächeres Aufhelllicht mildert die Schatten auf der gegenüberliegenden Seite. Das Kantenlicht steht hinter dem Motiv und beleuchtet dessen Kontur. So hebt sich das Motiv besser vom Hintergrund ab. Nutze die Vorlage für die Dreipunktbeleuchtung oder sieh dir beim Porträt mit einer Leuchte an, wie du eine einzelne Softbox platzieren kannst.",
+    "shareTitle": "Einen Lichtplan mit deinem Team teilen",
+    "shareBody": "Lade den Lichtplan als PNG herunter, um ihn in die Tagesdisposition oder die Produktionsnotizen aufzunehmen oder ihn direkt an dein Team zu schicken. Der Plan zeigt, wo die Elemente zueinander stehen und wie sie ausgerichtet sind. Prüfe beim Aufbau vor Ort die tatsächlichen Abstände, Leuchtenhöhen und Leistungseinstellungen. Der Editor und der PNG-Export laufen im Browser."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "setup": "Układ oświetlenia",
+  "presets": {
+    "threePoint": "Oświetlenie trzypunktowe",
+    "oneLight": "Portret z jedną lampą",
+    "blank": "Pusty schemat"
+  },
+  "undo": "Cofnij",
+  "redo": "Ponów",
+  "download": "Pobierz PNG",
+  "downloadFailed": "Nie udało się wyeksportować schematu. Spróbuj pobrać go ponownie.",
+  "diagram": "Schemat oświetlenia z góry",
+  "addEquipment": "Dodaj sprzęt",
+  "equipment": {
+    "camera": "Aparat",
+    "subject": "Obiekt",
+    "light": "Lampa",
+    "softbox": "Softbox",
+    "reflector": "Blenda",
+    "backdrop": "Tło"
+  },
+  "roles": {
+    "key": "Światło główne",
+    "fill": "Światło wypełniające",
+    "rim": "Światło konturowe"
+  },
+  "label": "Etykieta",
+  "angle": "Kąt obrotu",
+  "delete": "Usuń",
+  "dragHint": "Przeciągnij element, aby go przesunąć. Możesz też przejść do niego klawiszem Tab i użyć strzałek.",
+  "article": {
+    "planTitle": "Zaplanuj oświetlenie sesji zdjęciowej",
+    "planBody": "Schemat oświetlenia przedstawia plan zdjęciowy z góry. Najpierw umieść fotografowany obiekt i aparat, a następnie dodaj lampy, modyfikatory światła i tło. Obróć każdą lampę, by pokazać kierunek padania światła. Dodaj etykiety, aby ekipa mogła szybko rozpoznać lampę lub odczytać jej ustawienie mocy.",
+    "threePointTitle": "Jak działa oświetlenie trzypunktowe",
+    "threePointBody": "Światło główne to podstawowe źródło światła, które uwydatnia kształt fotografowanego obiektu. Bardziej miękkie lub słabsze światło wypełniające rozjaśnia cienie po przeciwnej stronie. Światło konturowe pada zza obiektu i podkreśla jego krawędzie, dzięki czemu obiekt wyraźniej odcina się od tła. Zacznij od gotowego schematu oświetlenia trzypunktowego lub wybierz portret z jedną lampą, aby sprawdzić ustawienie pojedynczego softboxu.",
+    "shareTitle": "Udostępnij schemat ekipie",
+    "shareBody": "Pobierz schemat jako PNG, by dołączyć go do harmonogramu dnia zdjęciowego, notatek produkcyjnych lub wiadomości do ekipy. Schemat pokazuje wzajemne rozmieszczenie sprzętu i kierunki jego ustawienia. Przy rozstawianiu sprzętu sprawdź na planie rzeczywiste odległości, wysokości lamp i ich moc. Edycja i eksport odbywają się w przeglądarce."
+  }
+}
