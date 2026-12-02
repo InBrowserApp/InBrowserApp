@@ -55,6 +55,9 @@ export async function openAnnotator({
     signal,
     onChange: onView,
     onError: onRenderError,
+    onPassword: () => {
+      throw new Error("Expected an unlocked PDF")
+    },
     editor: {
       modes: Object.values(modes),
       onChange({ mode, ...state }) {

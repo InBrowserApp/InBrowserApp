@@ -313,7 +313,6 @@ test("mounts an already opened PDF while leaving the document owned by its calle
     ...options,
     pdf,
     file: undefined,
-    onPassword: undefined,
   })
   expect(mock.getDocument).not.toHaveBeenCalled()
   expect(mock.setDocument).toHaveBeenCalledWith(pdf)

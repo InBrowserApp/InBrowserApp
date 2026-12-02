@@ -10,19 +10,13 @@ import type { AnnotationEditorUIManager, PDFDocumentProxy } from "pdfjs-dist"
 import type { Reader, ReaderAnnotationState, ReaderState } from "./types"
 
 type Options = (
-  | {
-      file: Blob
-      pdf?: never
-      onPassword: (
-        submit: (password: string) => void,
-        incorrect: boolean
-      ) => void
-    }
-  | { file?: never; pdf: PDFDocumentProxy; onPassword?: never }
+  | { file: Blob; pdf?: never }
+  | { file?: never; pdf: PDFDocumentProxy }
 ) & {
   container: HTMLDivElement
   signal: AbortSignal
   onChange: (state: Partial<ReaderState>) => void
+  onPassword: (submit: (password: string) => void, incorrect: boolean) => void
   onError: () => void
   prepareForm?: (document: PDFDocumentProxy) => Promise<void>
   editor?: {
@@ -205,7 +199,7 @@ export async function openReader({
       }
     )
   }
-  if (onPassword) {
+  if (!preloaded) {
     task.onPassword = (submit: (password: string) => void, reason: number) =>
       onPassword(submit, reason === PasswordResponses.INCORRECT_PASSWORD)
   }
