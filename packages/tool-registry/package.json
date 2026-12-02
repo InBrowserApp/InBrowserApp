@@ -30,6 +30,7 @@
     "@tool/animated-webp-to-apng-converter": "workspace:*",
     "@tool/animated-webp-to-gif-converter": "workspace:*",
     "@tool/animation-frame-extractor": "workspace:*",
+    "@tool/annotate-pdf": "workspace:*",
     "@tool/apk-manifest-viewer": "workspace:*",
     "@tool/apk-permission-comparison": "workspace:*",
     "@tool/apng-maker": "workspace:*",

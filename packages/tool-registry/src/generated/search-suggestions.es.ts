@@ -118,6 +118,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "animation-frame-extractor",
   },
   {
+    category: "pdf",
+    name: "Anotar PDF",
+    slug: "annotate-pdf",
+  },
+  {
     category: "developer",
     name: "Visor de manifiestos APK",
     slug: "apk-manifest-viewer",

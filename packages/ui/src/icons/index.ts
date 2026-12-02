@@ -41,6 +41,7 @@ export {
   Check,
   ChevronDown,
   HardDrive,
+  Highlighter,
   Hash,
   ChevronLeft,
   ChevronRight,

@@ -118,6 +118,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "animation-frame-extractor",
   },
   {
+    category: "pdf",
+    name: "Anotasi PDF",
+    slug: "annotate-pdf",
+  },
+  {
     category: "developer",
     name: "Pemapar Manifes APK",
     slug: "apk-manifest-viewer",

@@ -3056,6 +3056,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-to-png-converter", "gif-compressor", "gif-maker"],
   },
   {
+    slug: "annotate-pdf",
+    category: "pdf",
+    icon: "highlighter",
+    tags: ["pdf", "annotate", "markup", "highlight", "draw", "text", "offline"],
+    locales: {
+      ar: {
+        name: "إضافة تعليقات توضيحية إلى PDF",
+        description:
+          "ميّز نصوص PDF، واكتب ملاحظات مباشرةً على الصفحة، وارسم بخط اليد. راجع تعديلاتك ونزّل ملف PDF بعد إضافة التعليقات إليه، وكل ذلك في متصفحك.",
+      },
+      de: {
+        name: "PDF kommentieren",
+        description:
+          "Markiere Text in PDFs, schreibe Anmerkungen direkt auf die Seite und zeichne frei. Prüfe deine Änderungen und lade die kommentierte PDF direkt im Browser herunter.",
+      },
+      en: {
+        name: "Annotate PDF",
+        description:
+          "Highlight PDF text, write notes on the page, and draw freehand. Review your changes and download an annotated PDF locally in your browser.",
+      },
+      es: {
+        name: "Anotar PDF",
+        description:
+          "Resalta texto en un PDF, escribe notas sobre la página y dibuja a mano alzada. Revisa tus cambios y descarga el PDF anotado desde tu navegador.",
+      },
+      fr: {
+        name: "Annoter un PDF",
+        description:
+          "Surlignez du texte dans un PDF, écrivez des notes sur la page et dessinez à main levée. Vérifiez vos modifications et téléchargez le PDF annoté depuis votre navigateur.",
+      },
+      he: {
+        name: "הוספת הערות ל־PDF",
+        description:
+          "הדגישו טקסט ב־PDF, כתבו הערות ישירות על העמוד וציירו ביד חופשית. בדקו את השינויים והורידו מהדפדפן קובץ PDF עם ההערות.",
+      },
+      hi: {
+        name: "PDF पर टिप्पणी करें",
+        description:
+          "PDF में टेक्स्ट हाइलाइट करें, पेज पर नोट लिखें और हाथ से ड्रॉ करें। अपने बदलाव जाँचें और टिप्पणियों वाली PDF सीधे ब्राउज़र में डाउनलोड करें।",
+      },
+      id: {
+        name: "Anotasi PDF",
+        description:
+          "Sorot teks PDF, tulis catatan langsung di halaman, dan gambar dengan bebas. Periksa perubahan dan unduh PDF beranotasi langsung dari browser.",
+      },
+      it: {
+        name: "Annotare PDF",
+        description:
+          "Evidenzia il testo di un PDF, scrivi note sulla pagina e disegna a mano libera. Controlla le modifiche e scarica il PDF annotato direttamente dal browser.",
+      },
+      ja: {
+        name: "PDFに注釈を追加",
+        description:
+          "PDFの文字をハイライトし、ページにメモを入力したり、手描きで印を付けたりできます。ブラウザー内で変更を確認し、注釈付きPDFをダウンロードできます。",
+      },
+      ko: {
+        name: "PDF에 주석 달기",
+        description:
+          "PDF 텍스트를 강조 표시하고 페이지에 메모를 입력하거나 손으로 표시를 그리세요. 브라우저에서 변경 내용을 확인하고 주석을 단 PDF를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Anotasi PDF",
+        description:
+          "Serlahkan teks PDF, tulis nota terus pada halaman dan lukis secara bebas. Semak perubahan dan muat turun PDF beranotasi terus dari pelayar.",
+      },
+      nl: {
+        name: "PDF annoteren",
+        description:
+          "Markeer PDF-tekst, schrijf opmerkingen rechtstreeks op de pagina en teken uit de vrije hand. Controleer de wijzigingen en download de geannoteerde PDF in je browser.",
+      },
+      no: {
+        name: "Annoter PDF",
+        description:
+          "Marker tekst i en PDF, skriv merknader direkte på siden og tegn på frihånd. Se over endringene og last ned PDF-filen med merknader i nettleseren.",
+      },
+      pl: {
+        name: "Dodaj adnotacje do PDF",
+        description:
+          "Podświetlaj tekst w PDF, wpisuj notatki na stronach i rysuj odręcznie. Sprawdź zmiany i pobierz PDF z adnotacjami bezpośrednio w przeglądarce.",
+      },
+      pt: {
+        name: "Anotar PDF",
+        description:
+          "Realce o texto de um PDF, escreva notas na página e desenhe à mão livre. Confira suas alterações e baixe o PDF anotado pelo navegador.",
+      },
+      ru: {
+        name: "Аннотировать PDF",
+        description:
+          "Выделяйте текст в PDF, пишите заметки на странице и рисуйте от руки. Проверьте изменения и скачайте PDF с пометками прямо в браузере.",
+      },
+      sv: {
+        name: "Kommentera PDF",
+        description:
+          "Markera PDF-text, skriv anteckningar direkt på sidan och rita på fri hand. Granska ändringarna och ladda ner den kommenterade PDF-filen i webbläsaren.",
+      },
+      th: {
+        name: "ใส่คำอธิบายประกอบ PDF",
+        description:
+          "ไฮไลต์ข้อความใน PDF พิมพ์โน้ตบนหน้าเอกสาร และวาดเส้นอิสระ ตรวจการแก้ไขแล้วดาวน์โหลด PDF พร้อมคำอธิบายประกอบได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "PDF’ye Not Ekle",
+        description:
+          "PDF’de metni vurgulayın, sayfaya not yazın ve serbestçe çizim yapın. Değişiklikleri kontrol edip not eklediğiniz PDF’yi tarayıcınızda indirin.",
+      },
+      vi: {
+        name: "Chú thích PDF",
+        description:
+          "Tô sáng chữ trong PDF, viết ghi chú trên trang và vẽ tay. Kiểm tra các thay đổi rồi tải bản PDF có chú thích ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "PDF 批注",
+        description:
+          "高亮 PDF 文字，在页面上添加文字批注或手绘标记。在浏览器中查看改动并下载带批注的 PDF，文件在本地处理。",
+      },
+      "zh-TW": {
+        name: "標註 PDF",
+        description:
+          "在 PDF 上螢光標示文字、直接加入文字或手繪標記。在瀏覽器中查看修改並下載已標註的 PDF，檔案全程在本機處理。",
+      },
+    },
+    relatedGroups: ["pdf-page-editing"],
+    relatedTools: ["pdf-viewer", "sign-pdf", "pdf-ocr"],
+  },
+  {
     slug: "apk-manifest-viewer",
     category: "developer",
     icon: "file-cog",
@@ -95148,6 +95273,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["animated-image-conversion"],
     relatedTools: ["image-to-png-converter", "gif-compressor", "gif-maker"],
+  },
+  "annotate-pdf": {
+    slug: "annotate-pdf",
+    category: "pdf",
+    icon: "highlighter",
+    tags: ["pdf", "annotate", "markup", "highlight", "draw", "text", "offline"],
+    locales: {
+      ar: {
+        name: "إضافة تعليقات توضيحية إلى PDF",
+        description:
+          "ميّز نصوص PDF، واكتب ملاحظات مباشرةً على الصفحة، وارسم بخط اليد. راجع تعديلاتك ونزّل ملف PDF بعد إضافة التعليقات إليه، وكل ذلك في متصفحك.",
+      },
+      de: {
+        name: "PDF kommentieren",
+        description:
+          "Markiere Text in PDFs, schreibe Anmerkungen direkt auf die Seite und zeichne frei. Prüfe deine Änderungen und lade die kommentierte PDF direkt im Browser herunter.",
+      },
+      en: {
+        name: "Annotate PDF",
+        description:
+          "Highlight PDF text, write notes on the page, and draw freehand. Review your changes and download an annotated PDF locally in your browser.",
+      },
+      es: {
+        name: "Anotar PDF",
+        description:
+          "Resalta texto en un PDF, escribe notas sobre la página y dibuja a mano alzada. Revisa tus cambios y descarga el PDF anotado desde tu navegador.",
+      },
+      fr: {
+        name: "Annoter un PDF",
+        description:
+          "Surlignez du texte dans un PDF, écrivez des notes sur la page et dessinez à main levée. Vérifiez vos modifications et téléchargez le PDF annoté depuis votre navigateur.",
+      },
+      he: {
+        name: "הוספת הערות ל־PDF",
+        description:
+          "הדגישו טקסט ב־PDF, כתבו הערות ישירות על העמוד וציירו ביד חופשית. בדקו את השינויים והורידו מהדפדפן קובץ PDF עם ההערות.",
+      },
+      hi: {
+        name: "PDF पर टिप्पणी करें",
+        description:
+          "PDF में टेक्स्ट हाइलाइट करें, पेज पर नोट लिखें और हाथ से ड्रॉ करें। अपने बदलाव जाँचें और टिप्पणियों वाली PDF सीधे ब्राउज़र में डाउनलोड करें।",
+      },
+      id: {
+        name: "Anotasi PDF",
+        description:
+          "Sorot teks PDF, tulis catatan langsung di halaman, dan gambar dengan bebas. Periksa perubahan dan unduh PDF beranotasi langsung dari browser.",
+      },
+      it: {
+        name: "Annotare PDF",
+        description:
+          "Evidenzia il testo di un PDF, scrivi note sulla pagina e disegna a mano libera. Controlla le modifiche e scarica il PDF annotato direttamente dal browser.",
+      },
+      ja: {
+        name: "PDFに注釈を追加",
+        description:
+          "PDFの文字をハイライトし、ページにメモを入力したり、手描きで印を付けたりできます。ブラウザー内で変更を確認し、注釈付きPDFをダウンロードできます。",
+      },
+      ko: {
+        name: "PDF에 주석 달기",
+        description:
+          "PDF 텍스트를 강조 표시하고 페이지에 메모를 입력하거나 손으로 표시를 그리세요. 브라우저에서 변경 내용을 확인하고 주석을 단 PDF를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Anotasi PDF",
+        description:
+          "Serlahkan teks PDF, tulis nota terus pada halaman dan lukis secara bebas. Semak perubahan dan muat turun PDF beranotasi terus dari pelayar.",
+      },
+      nl: {
+        name: "PDF annoteren",
+        description:
+          "Markeer PDF-tekst, schrijf opmerkingen rechtstreeks op de pagina en teken uit de vrije hand. Controleer de wijzigingen en download de geannoteerde PDF in je browser.",
+      },
+      no: {
+        name: "Annoter PDF",
+        description:
+          "Marker tekst i en PDF, skriv merknader direkte på siden og tegn på frihånd. Se over endringene og last ned PDF-filen med merknader i nettleseren.",
+      },
+      pl: {
+        name: "Dodaj adnotacje do PDF",
+        description:
+          "Podświetlaj tekst w PDF, wpisuj notatki na stronach i rysuj odręcznie. Sprawdź zmiany i pobierz PDF z adnotacjami bezpośrednio w przeglądarce.",
+      },
+      pt: {
+        name: "Anotar PDF",
+        description:
+          "Realce o texto de um PDF, escreva notas na página e desenhe à mão livre. Confira suas alterações e baixe o PDF anotado pelo navegador.",
+      },
+      ru: {
+        name: "Аннотировать PDF",
+        description:
+          "Выделяйте текст в PDF, пишите заметки на странице и рисуйте от руки. Проверьте изменения и скачайте PDF с пометками прямо в браузере.",
+      },
+      sv: {
+        name: "Kommentera PDF",
+        description:
+          "Markera PDF-text, skriv anteckningar direkt på sidan och rita på fri hand. Granska ändringarna och ladda ner den kommenterade PDF-filen i webbläsaren.",
+      },
+      th: {
+        name: "ใส่คำอธิบายประกอบ PDF",
+        description:
+          "ไฮไลต์ข้อความใน PDF พิมพ์โน้ตบนหน้าเอกสาร และวาดเส้นอิสระ ตรวจการแก้ไขแล้วดาวน์โหลด PDF พร้อมคำอธิบายประกอบได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "PDF’ye Not Ekle",
+        description:
+          "PDF’de metni vurgulayın, sayfaya not yazın ve serbestçe çizim yapın. Değişiklikleri kontrol edip not eklediğiniz PDF’yi tarayıcınızda indirin.",
+      },
+      vi: {
+        name: "Chú thích PDF",
+        description:
+          "Tô sáng chữ trong PDF, viết ghi chú trên trang và vẽ tay. Kiểm tra các thay đổi rồi tải bản PDF có chú thích ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "PDF 批注",
+        description:
+          "高亮 PDF 文字，在页面上添加文字批注或手绘标记。在浏览器中查看改动并下载带批注的 PDF，文件在本地处理。",
+      },
+      "zh-TW": {
+        name: "標註 PDF",
+        description:
+          "在 PDF 上螢光標示文字、直接加入文字或手繪標記。在瀏覽器中查看修改並下載已標註的 PDF，檔案全程在本機處理。",
+      },
+    },
+    relatedGroups: ["pdf-page-editing"],
+    relatedTools: ["pdf-viewer", "sign-pdf", "pdf-ocr"],
   },
   "apk-manifest-viewer": {
     slug: "apk-manifest-viewer",

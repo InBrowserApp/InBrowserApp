@@ -61,12 +61,15 @@ export async function renderAnnotationPng(
   page: PDFPageProxy,
   ids: ReadonlySet<string>,
   signal: AbortSignal,
-  options: Pick<
+  {
+    region,
+    ...options
+  }: Pick<
     Parameters<PDFPageProxy["render"]>[0],
     "intent" | "annotationMode"
-  >
+  > & { region?: [number, number, number, number] }
 ) {
-  const { OPS } = await import("pdfjs-dist")
+  const { OPS, Util } = await import("pdfjs-dist")
   signal.throwIfAborted()
   const size = page.getViewport({ scale: 1, rotation: 0 })
   const scale = Math.min(
@@ -75,11 +78,23 @@ export async function renderAnnotationPng(
     Math.sqrt(16_000_000 / (size.width * size.height))
   )
   const viewport = page.getViewport({ scale, rotation: 0 })
+  const area: [number, number, number, number] = region
+    ? [...region]
+    : [0, 0, viewport.width, viewport.height]
+  if (region) {
+    Util.applyTransform(area, viewport.transform)
+    Util.applyTransform(area, viewport.transform, 2)
+  }
+  const [x1, y1, x2, y2] = area
+  const width = Math.abs(x2 - x1)
+  const height = Math.abs(y2 - y1)
   const canvas = document.createElement("canvas")
-  canvas.width = Math.ceil(viewport.width)
-  canvas.height = Math.ceil(viewport.height)
+  canvas.width = Math.ceil(width)
+  canvas.height = Math.ceil(height)
   const canvasContext = canvas.getContext("2d", { alpha: true })
   if (!canvasContext) throw new Error("Could not create an annotation layer")
+  const sx = canvas.width / width
+  const sy = canvas.height / height
   let insideAnnotation = false
   try {
     const task = page.render({
@@ -87,14 +102,7 @@ export async function renderAnnotationPng(
       canvas: null,
       canvasContext,
       viewport,
-      transform: [
-        canvas.width / viewport.width,
-        0,
-        0,
-        canvas.height / viewport.height,
-        0,
-        0,
-      ],
+      transform: [sx, 0, 0, sy, -Math.min(x1, x2) * sx, -Math.min(y1, y2) * sy],
       background: "transparent",
       operationsFilter: (index, { fnArray, argsArray }) => {
         if (fnArray[index] === OPS.beginAnnotation) {

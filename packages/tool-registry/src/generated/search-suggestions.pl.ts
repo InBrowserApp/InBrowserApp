@@ -118,6 +118,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "animation-frame-extractor",
   },
   {
+    category: "pdf",
+    name: "Dodaj adnotacje do PDF",
+    slug: "annotate-pdf",
+  },
+  {
     category: "developer",
     name: "Przeglądarka manifestu APK",
     slug: "apk-manifest-viewer",

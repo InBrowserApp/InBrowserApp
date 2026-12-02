@@ -36,6 +36,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/animated-webp-to-gif-converter/page"),
   "animation-frame-extractor": () =>
     import("@tool/animation-frame-extractor/page"),
+  "annotate-pdf": () => import("@tool/annotate-pdf/page"),
   "apk-manifest-viewer": () => import("@tool/apk-manifest-viewer/page"),
   "apk-permission-comparison": () =>
     import("@tool/apk-permission-comparison/page"),

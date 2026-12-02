@@ -6,8 +6,8 @@ import {
 import { openPdfDocument } from "./document"
 import { readOutline, renderThumbnail } from "./navigation"
 import { loadViewerStyles } from "./viewer-styles"
-import type { PDFDocumentProxy } from "pdfjs-dist"
-import type { Reader, ReaderState } from "./types"
+import type { AnnotationEditorUIManager, PDFDocumentProxy } from "pdfjs-dist"
+import type { Reader, ReaderAnnotationState, ReaderState } from "./types"
 
 type Options = {
   file: Blob
@@ -17,6 +17,12 @@ type Options = {
   onPassword: (submit: (password: string) => void, incorrect: boolean) => void
   onError: () => void
   prepareForm?: (document: PDFDocumentProxy) => Promise<void>
+  editor?: {
+    prepare: (document: PDFDocumentProxy) => Promise<void>
+    modes: readonly number[]
+    onChange: (state: Partial<ReaderAnnotationState>) => void
+    onParams: (parameters: [number, unknown][]) => void
+  }
 }
 
 export async function openReader({
@@ -27,6 +33,7 @@ export async function openReader({
   onPassword,
   onError,
   prepareForm,
+  editor,
 }: Options): Promise<Reader> {
   callerSignal.throwIfAborted()
   const lifetime = new AbortController()
@@ -57,7 +64,13 @@ export async function openReader({
       : AnnotationMode.ENABLE,
     ...(prepareForm
       ? { annotationEditorMode: AnnotationEditorType.DISABLE }
-      : {}),
+      : editor
+        ? {
+            annotationEditorMode: AnnotationEditorType.NONE,
+            annotationEditorHighlightColors:
+              "yellow=#fff066,green=#b2ef9f,blue=#a4d6ff,pink=#ffc8df,red=#ff9797",
+          }
+        : {}),
     maxCanvasPixels: 16_000_000,
     maxCanvasDim: 8192,
     enableAutoLinking: false,
@@ -94,7 +107,7 @@ export async function openReader({
   }
   signal.addEventListener("abort", dispose, { once: true })
   bus.on("pagesinit", () => {
-    viewer.currentScaleValue = "page-width"
+    viewer.currentScaleValue = editor ? "page-fit" : "page-width"
   })
   bus.on("pagechanging", ({ pageNumber }: { pageNumber: number }) =>
     onChange({ page: pageNumber })
@@ -123,6 +136,52 @@ export async function openReader({
   bus.on("pagerendered", ({ error }: { error?: unknown }) => {
     if (error && !signal.aborted) onError()
   })
+  let annotationManager: AnnotationEditorUIManager | undefined
+  if (editor) {
+    bus.on(
+      "annotationeditoruimanager",
+      ({ uiManager }: { uiManager: AnnotationEditorUIManager }) => {
+        annotationManager = uiManager
+      }
+    )
+    bus.on(
+      "switchannotationeditormode",
+      (event: {
+        mode: number
+        editId?: string
+        mustEnterInEditMode?: boolean
+      }) => {
+        if (editor.modes.includes(event.mode))
+          viewer.annotationEditorMode = event
+      }
+    )
+    bus.on("annotationeditormodechanged", ({ mode }: { mode: number }) =>
+      editor.onChange({ mode })
+    )
+    bus.on(
+      "editingstateschanged",
+      ({
+        details,
+      }: {
+        details: {
+          hasSomethingToUndo: boolean
+          hasSomethingToRedo: boolean
+          hasSelectedEditor: boolean
+        }
+      }) => {
+        editor.onChange({
+          canUndo: details.hasSomethingToUndo,
+          canRedo: details.hasSomethingToRedo,
+          hasSelection: details.hasSelectedEditor,
+        })
+      }
+    )
+    bus.on(
+      "annotationeditorparamschanged",
+      ({ details }: { details: [number, unknown][] }) =>
+        editor.onParams(details)
+    )
+  }
   if (prepareForm) {
     bus.on(
       "annotationlayerrendered",
@@ -148,10 +207,16 @@ export async function openReader({
       await prepareForm(document)
       signal.throwIfAborted()
     }
+    if (editor) {
+      await editor.prepare(document)
+      signal.throwIfAborted()
+    }
     links.setDocument(document)
     viewer.setDocument(document)
     await viewer.firstPagePromise
     signal.throwIfAborted()
+    if (editor && !annotationManager)
+      throw new Error("PDF annotation editor unavailable")
     onChange({ total: document.numPages, page: 1 })
   } catch (error) {
     dispose()
@@ -200,6 +265,19 @@ export async function openReader({
         canvas,
         AbortSignal.any([signal, thumbnailSignal])
       ),
+    editor: annotationManager && {
+      setMode: (mode, isFromKeyboard) => {
+        viewer.annotationEditorMode = { mode, isFromKeyboard }
+      },
+      setParameter: (type, value) =>
+        bus.dispatch("switchannotationeditorparams", {
+          source: viewer,
+          type,
+          value,
+        }),
+      act: (name) => bus.dispatch("editingaction", { source: viewer, name }),
+      commit: () => annotationManager!.commitOrRemove(),
+    },
     dispose,
   }
 }
