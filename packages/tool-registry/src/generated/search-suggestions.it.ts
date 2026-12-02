@@ -3018,6 +3018,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stopwatch",
   },
   {
+    category: "video",
+    name: "Editor di storyboard",
+    slug: "storyboard-editor",
+  },
+  {
     category: "text",
     name: "Convertitore di sottotitoli",
     slug: "subtitle-converter",

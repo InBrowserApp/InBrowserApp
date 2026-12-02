@@ -762,6 +762,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "stl-to-obj-converter": () => import("@tool/stl-to-obj-converter/page"),
   "stl-viewer": () => import("@tool/stl-viewer/page"),
   stopwatch: () => import("@tool/stopwatch/page"),
+  "storyboard-editor": () => import("@tool/storyboard-editor/page"),
   "subtitle-converter": () => import("@tool/subtitle-converter/page"),
   "survey-sample-size-calculator": () =>
     import("@tool/survey-sample-size-calculator/page"),

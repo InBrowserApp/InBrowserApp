@@ -79000,6 +79000,137 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["timer", "duration-calculator"],
   },
   {
+    slug: "storyboard-editor",
+    category: "video",
+    icon: "film",
+    tags: [
+      "storyboard",
+      "storyboard template",
+      "film production",
+      "video planning",
+      "preproduction",
+      "shot planning",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر لوحات القصة المصوّرة",
+        description:
+          "أنشئ لوحة قصة مصوّرة لفيلم أو فيديو. رتّب الرسومات والصور المرجعية، وأضف ملاحظات عن الأحداث والتصوير، ثم اطبع اللوحة أو احفظها بصيغة PDF.",
+      },
+      de: {
+        name: "Storyboard-Editor",
+        description:
+          "Erstelle ein Storyboard für Film oder Video. Ordne Skizzen und Referenzfotos an, notiere Handlung und Kameraführung und drucke das Storyboard oder speichere es als PDF.",
+      },
+      en: {
+        name: "Storyboard Editor",
+        description:
+          "Create a storyboard for film or video. Arrange sketches and reference photos, add action and camera notes, then print or save the board as a PDF.",
+      },
+      es: {
+        name: "Editor de guiones gráficos",
+        description:
+          "Crea un guion gráfico o storyboard para cine y video. Ordena bocetos y fotos de referencia, añade notas de acción y cámara, e imprime o guarda el resultado en PDF.",
+      },
+      fr: {
+        name: "Éditeur de storyboard",
+        description:
+          "Créez un storyboard pour un film ou une vidéo. Organisez croquis et photos de référence, notez l’action et les mouvements de caméra, puis imprimez ou enregistrez en PDF.",
+      },
+      he: {
+        name: "עורך סטוריבורד",
+        description:
+          "צרו סטוריבורד לסרט או לווידאו. סדרו סקיצות ותמונות ייחוס, הוסיפו הערות על ההתרחשות והצילום, והדפיסו את הסטוריבורד או שמרו אותו כ־PDF.",
+      },
+      hi: {
+        name: "स्टोरीबोर्ड एडिटर",
+        description:
+          "फ़िल्म या वीडियो के लिए स्टोरीबोर्ड बनाएँ। स्केच और संदर्भ फ़ोटो क्रम में रखें, ऐक्शन और कैमरे के नोट जोड़ें, फिर स्टोरीबोर्ड प्रिंट करें या PDF में सहेजें।",
+      },
+      id: {
+        name: "Editor Papan Cerita",
+        description:
+          "Buat papan cerita (storyboard) untuk film atau video. Susun sketsa dan foto referensi, tambahkan catatan aksi dan kamera, lalu cetak atau simpan dalam format PDF.",
+      },
+      it: {
+        name: "Editor di storyboard",
+        description:
+          "Crea uno storyboard per un film o un video. Disponi bozzetti e foto di riferimento, annota azione e riprese, poi stampa lo storyboard o salvalo in PDF.",
+      },
+      ja: {
+        name: "絵コンテエディター",
+        description:
+          "映画や動画の絵コンテを作成。スケッチや参考写真を並べ、動きや撮影のメモを添えて、印刷またはPDFに保存できます。",
+      },
+      ko: {
+        name: "스토리보드 편집기",
+        description:
+          "영화나 영상 촬영용 스토리보드를 만드세요. 스케치와 참고 사진을 배치하고 동작과 카메라 메모를 적은 뒤 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Papan Cerita",
+        description:
+          "Cipta papan cerita (storyboard) untuk filem atau video. Susun lakaran dan foto rujukan, tambah nota aksi dan kamera, kemudian cetak atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Storyboardeditor",
+        description:
+          "Maak een storyboard voor film of video. Orden schetsen en referentiefoto’s, voeg notities over actie en camera toe en druk het storyboard af of sla het op als PDF.",
+      },
+      no: {
+        name: "Rediger storyboard",
+        description:
+          "Lag et storyboard for film eller video. Ordne skisser og referansebilder, legg til notater om handling og kamera, og skriv ut eller lagre storyboardet som PDF.",
+      },
+      pl: {
+        name: "Edytor storyboardów",
+        description:
+          "Stwórz storyboard do filmu lub wideo. Ułóż szkice i zdjęcia referencyjne, dodaj notatki o akcji i pracy kamery, a potem wydrukuj storyboard lub zapisz go jako PDF.",
+      },
+      pt: {
+        name: "Editor de storyboard",
+        description:
+          "Crie um storyboard para filme ou vídeo. Organize esboços e fotos de referência, anote ações e instruções de câmera e imprima ou salve em PDF.",
+      },
+      ru: {
+        name: "Редактор раскадровки",
+        description:
+          "Создайте раскадровку для фильма или видео. Расставьте эскизы и референсы, добавьте заметки о действии и камере, затем распечатайте или сохраните в PDF.",
+      },
+      sv: {
+        name: "Redigerare för storyboard",
+        description:
+          "Skapa ett storyboard för film eller video. Ordna skisser och referensfoton, lägg till anteckningar om handling och kamera och skriv ut eller spara som PDF.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขสตอรี่บอร์ด",
+        description:
+          "สร้างสตอรี่บอร์ดสำหรับภาพยนตร์หรือวิดีโอ เรียงภาพร่างและภาพอ้างอิง จดสิ่งที่เกิดขึ้นในภาพและวิธีถ่าย แล้วพิมพ์หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Görsel Senaryo Taslağı Düzenleyicisi",
+        description:
+          "Film veya video için görsel senaryo taslağı hazırlayın. Eskizleri ve referans fotoğraflarını sıralayın, aksiyon ve kamera notları ekleyin, ardından taslağı yazdırın veya PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa bảng phân cảnh",
+        description:
+          "Tạo bảng phân cảnh cho phim hoặc video. Sắp xếp bản phác thảo và ảnh tham chiếu, ghi chú hành động và cách quay, rồi in hoặc lưu bảng dưới dạng PDF.",
+      },
+      "zh-CN": {
+        name: "分镜图编辑器",
+        description:
+          "为电影或视频制作分镜图。排列草图和参考照片，添加动作与拍摄备注，然后打印或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "分鏡圖編輯器",
+        description:
+          "為電影或影片製作分鏡圖。排列草圖和參考照片，加入動作與拍攝備註，再列印或儲存為 PDF。",
+      },
+    },
+    relatedGroups: ["photography-planning"],
+  },
+  {
     slug: "subtitle-converter",
     category: "text",
     secondaryCategories: ["video"],
@@ -170417,6 +170548,137 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["timers"],
     relatedTools: ["timer", "duration-calculator"],
+  },
+  "storyboard-editor": {
+    slug: "storyboard-editor",
+    category: "video",
+    icon: "film",
+    tags: [
+      "storyboard",
+      "storyboard template",
+      "film production",
+      "video planning",
+      "preproduction",
+      "shot planning",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر لوحات القصة المصوّرة",
+        description:
+          "أنشئ لوحة قصة مصوّرة لفيلم أو فيديو. رتّب الرسومات والصور المرجعية، وأضف ملاحظات عن الأحداث والتصوير، ثم اطبع اللوحة أو احفظها بصيغة PDF.",
+      },
+      de: {
+        name: "Storyboard-Editor",
+        description:
+          "Erstelle ein Storyboard für Film oder Video. Ordne Skizzen und Referenzfotos an, notiere Handlung und Kameraführung und drucke das Storyboard oder speichere es als PDF.",
+      },
+      en: {
+        name: "Storyboard Editor",
+        description:
+          "Create a storyboard for film or video. Arrange sketches and reference photos, add action and camera notes, then print or save the board as a PDF.",
+      },
+      es: {
+        name: "Editor de guiones gráficos",
+        description:
+          "Crea un guion gráfico o storyboard para cine y video. Ordena bocetos y fotos de referencia, añade notas de acción y cámara, e imprime o guarda el resultado en PDF.",
+      },
+      fr: {
+        name: "Éditeur de storyboard",
+        description:
+          "Créez un storyboard pour un film ou une vidéo. Organisez croquis et photos de référence, notez l’action et les mouvements de caméra, puis imprimez ou enregistrez en PDF.",
+      },
+      he: {
+        name: "עורך סטוריבורד",
+        description:
+          "צרו סטוריבורד לסרט או לווידאו. סדרו סקיצות ותמונות ייחוס, הוסיפו הערות על ההתרחשות והצילום, והדפיסו את הסטוריבורד או שמרו אותו כ־PDF.",
+      },
+      hi: {
+        name: "स्टोरीबोर्ड एडिटर",
+        description:
+          "फ़िल्म या वीडियो के लिए स्टोरीबोर्ड बनाएँ। स्केच और संदर्भ फ़ोटो क्रम में रखें, ऐक्शन और कैमरे के नोट जोड़ें, फिर स्टोरीबोर्ड प्रिंट करें या PDF में सहेजें।",
+      },
+      id: {
+        name: "Editor Papan Cerita",
+        description:
+          "Buat papan cerita (storyboard) untuk film atau video. Susun sketsa dan foto referensi, tambahkan catatan aksi dan kamera, lalu cetak atau simpan dalam format PDF.",
+      },
+      it: {
+        name: "Editor di storyboard",
+        description:
+          "Crea uno storyboard per un film o un video. Disponi bozzetti e foto di riferimento, annota azione e riprese, poi stampa lo storyboard o salvalo in PDF.",
+      },
+      ja: {
+        name: "絵コンテエディター",
+        description:
+          "映画や動画の絵コンテを作成。スケッチや参考写真を並べ、動きや撮影のメモを添えて、印刷またはPDFに保存できます。",
+      },
+      ko: {
+        name: "스토리보드 편집기",
+        description:
+          "영화나 영상 촬영용 스토리보드를 만드세요. 스케치와 참고 사진을 배치하고 동작과 카메라 메모를 적은 뒤 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Papan Cerita",
+        description:
+          "Cipta papan cerita (storyboard) untuk filem atau video. Susun lakaran dan foto rujukan, tambah nota aksi dan kamera, kemudian cetak atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Storyboardeditor",
+        description:
+          "Maak een storyboard voor film of video. Orden schetsen en referentiefoto’s, voeg notities over actie en camera toe en druk het storyboard af of sla het op als PDF.",
+      },
+      no: {
+        name: "Rediger storyboard",
+        description:
+          "Lag et storyboard for film eller video. Ordne skisser og referansebilder, legg til notater om handling og kamera, og skriv ut eller lagre storyboardet som PDF.",
+      },
+      pl: {
+        name: "Edytor storyboardów",
+        description:
+          "Stwórz storyboard do filmu lub wideo. Ułóż szkice i zdjęcia referencyjne, dodaj notatki o akcji i pracy kamery, a potem wydrukuj storyboard lub zapisz go jako PDF.",
+      },
+      pt: {
+        name: "Editor de storyboard",
+        description:
+          "Crie um storyboard para filme ou vídeo. Organize esboços e fotos de referência, anote ações e instruções de câmera e imprima ou salve em PDF.",
+      },
+      ru: {
+        name: "Редактор раскадровки",
+        description:
+          "Создайте раскадровку для фильма или видео. Расставьте эскизы и референсы, добавьте заметки о действии и камере, затем распечатайте или сохраните в PDF.",
+      },
+      sv: {
+        name: "Redigerare för storyboard",
+        description:
+          "Skapa ett storyboard för film eller video. Ordna skisser och referensfoton, lägg till anteckningar om handling och kamera och skriv ut eller spara som PDF.",
+      },
+      th: {
+        name: "เครื่องมือแก้ไขสตอรี่บอร์ด",
+        description:
+          "สร้างสตอรี่บอร์ดสำหรับภาพยนตร์หรือวิดีโอ เรียงภาพร่างและภาพอ้างอิง จดสิ่งที่เกิดขึ้นในภาพและวิธีถ่าย แล้วพิมพ์หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Görsel Senaryo Taslağı Düzenleyicisi",
+        description:
+          "Film veya video için görsel senaryo taslağı hazırlayın. Eskizleri ve referans fotoğraflarını sıralayın, aksiyon ve kamera notları ekleyin, ardından taslağı yazdırın veya PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Trình chỉnh sửa bảng phân cảnh",
+        description:
+          "Tạo bảng phân cảnh cho phim hoặc video. Sắp xếp bản phác thảo và ảnh tham chiếu, ghi chú hành động và cách quay, rồi in hoặc lưu bảng dưới dạng PDF.",
+      },
+      "zh-CN": {
+        name: "分镜图编辑器",
+        description:
+          "为电影或视频制作分镜图。排列草图和参考照片，添加动作与拍摄备注，然后打印或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "分鏡圖編輯器",
+        description:
+          "為電影或影片製作分鏡圖。排列草圖和參考照片，加入動作與拍攝備註，再列印或儲存為 PDF。",
+      },
+    },
+    relatedGroups: ["photography-planning"],
   },
   "subtitle-converter": {
     slug: "subtitle-converter",
