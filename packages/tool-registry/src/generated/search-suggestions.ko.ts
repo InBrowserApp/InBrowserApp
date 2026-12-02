@@ -958,6 +958,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "pdf",
+    name: "PDF에서 표 추출",
+    slug: "extract-pdf-tables",
+  },
+  {
     category: "image",
     name: "파비콘 에셋 생성기",
     slug: "favicon-assets-generator",

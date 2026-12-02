@@ -1,0 +1,4 @@
+{
+  "name": "Extract PDF Tables",
+  "description": "Extract a table from a PDF to Excel (.xlsx) or CSV. Select the table area, preview its rows and columns, and download the data directly in your browser."
+}

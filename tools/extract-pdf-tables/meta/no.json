@@ -1,0 +1,4 @@
+{
+  "name": "Hent ut tabeller fra PDF",
+  "description": "Hent ut en tabell fra en PDF til Excel (.xlsx) eller CSV. Velg tabellområdet, forhåndsvis radene og kolonnene og last ned dataene direkte i nettleseren."
+}

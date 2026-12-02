@@ -958,6 +958,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "pdf",
+    name: "PDF’den Tablo Çıkar",
+    slug: "extract-pdf-tables",
+  },
+  {
     category: "image",
     name: "Favicon Varlık Oluşturucu",
     slug: "favicon-assets-generator",

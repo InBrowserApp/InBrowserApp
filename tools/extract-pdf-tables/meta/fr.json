@@ -1,0 +1,4 @@
+{
+  "name": "Extraire les tableaux d’un PDF",
+  "description": "Extrayez un tableau d’un PDF au format Excel (.xlsx) ou CSV. Sélectionnez le tableau, vérifiez les lignes et les colonnes, puis téléchargez les données depuis votre navigateur."
+}

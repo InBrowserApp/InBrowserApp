@@ -958,6 +958,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "pdf",
+    name: "Trích xuất bảng từ PDF",
+    slug: "extract-pdf-tables",
+  },
+  {
     category: "image",
     name: "Trình tạo bộ favicon",
     slug: "favicon-assets-generator",

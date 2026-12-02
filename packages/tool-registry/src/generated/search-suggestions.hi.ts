@@ -958,6 +958,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "pdf",
+    name: "PDF से टेबल निकालें",
+    slug: "extract-pdf-tables",
+  },
+  {
     category: "image",
     name: "फ़ेविकॉन एसेट जनरेटर",
     slug: "favicon-assets-generator",

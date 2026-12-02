@@ -1,0 +1,4 @@
+{
+  "name": "从 PDF 提取表格",
+  "description": "从 PDF 提取表格并导出为 Excel（.xlsx）或 CSV。在浏览器中框选表格区域、预览行列并下载数据。"
+}

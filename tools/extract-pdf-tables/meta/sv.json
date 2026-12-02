@@ -1,0 +1,4 @@
+{
+  "name": "Extrahera tabeller från PDF",
+  "description": "Extrahera en tabell från en PDF till Excel (.xlsx) eller CSV. Markera tabellområdet, förhandsgranska raderna och kolumnerna och ladda ner data direkt i webbläsaren."
+}
