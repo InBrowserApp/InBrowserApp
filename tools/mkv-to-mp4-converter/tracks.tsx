@@ -1,5 +1,6 @@
+import { matroskaTrackDetail } from "@workspace/local-media/matroska"
 import { AudioLines, Captions, File, Film } from "@workspace/ui/icons"
-import type { Track } from "./media"
+import type { MatroskaTrack } from "@workspace/local-media/matroska"
 import type englishMessages from "./messages/en.json"
 
 const icons = {
@@ -8,19 +9,6 @@ const icons = {
   subtitle: Captions,
   other: File,
 }
-const names = new Map([
-  ["h264", "H.264"],
-  ["hevc", "HEVC"],
-  ["eac3", "E-AC-3"],
-  ["ac3", "AC-3"],
-  ["opus", "Opus"],
-  ["vorbis", "Vorbis"],
-  ["subrip", "SRT"],
-  ["webvtt", "WebVTT"],
-  ["hdmv_pgs_subtitle", "PGS"],
-  ["dvd_subtitle", "VobSub"],
-])
-
 export function TrackList({
   title,
   tracks,
@@ -28,7 +16,7 @@ export function TrackList({
   messages: m,
 }: {
   title: string
-  tracks: Track[]
+  tracks: MatroskaTrack[]
   language: string
   messages: typeof englishMessages
 }) {
@@ -42,19 +30,7 @@ export function TrackList({
       <ul className="divide-y">
         {tracks.map((track) => {
           const Icon = icons[track.kind]
-          const codec =
-            track.codec &&
-            (names.get(track.codec) ??
-              track.codec.replaceAll("_", " ").toUpperCase())
-          const code = track.language === "und" ? undefined : track.language
-          const localized =
-            code &&
-            /^[a-z]{2,3}(?:-[a-z]{4})?(?:-(?:[a-z]{2}|\d{3}))?$/i.test(code)
-              ? (languages.of(code) ?? code)
-              : code
-          const detail = [codec, localized, track.title]
-            .filter(Boolean)
-            .join(" · ")
+          const detail = matroskaTrackDetail(track, languages)
           return (
             <li
               key={track.index}

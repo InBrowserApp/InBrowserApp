@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Choose MKV",
+  "changeFile": "Change MKV",
+  "dropHint": "or drop an MKV video here",
+  "privacy": "Your MKV and extracted tracks stay on this device.",
+  "loading": "Reading MKV tracks…",
+  "sourceError": "Could not read this file. Try an MKV video.",
+  "audio": "Audio tracks",
+  "subtitle": "Subtitle tracks",
+  "track": "Track {number}",
+  "empty": "No audio or subtitle tracks found.",
+  "extract": "Extract {format}",
+  "download": "Download {format}",
+  "working": "Extracting track…",
+  "ready": "Track ready to download",
+  "cancel": "Cancel",
+  "failed": "Could not extract this track. Try again or choose another track.",
+  "unsupported": "A separate download is unavailable for this format.",
+  "imageSubtitle": "Image-based subtitle"
+}

@@ -442,6 +442,7 @@
     "@tool/midi-transposer": "workspace:*",
     "@tool/mime-type-lookup": "workspace:*",
     "@tool/mkv-to-mp4-converter": "workspace:*",
+    "@tool/mkv-track-extractor": "workspace:*",
     "@tool/mobi-reader": "workspace:*",
     "@tool/mobi-to-epub-converter": "workspace:*",
     "@tool/mobi-to-pdf-converter": "workspace:*",

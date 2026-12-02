@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Pilih file MKV",
+  "changeFile": "Ganti file MKV",
+  "dropHint": "atau seret video MKV ke sini",
+  "privacy": "File MKV dan trek hasil ekstraksi tetap di perangkat Anda.",
+  "loading": "Membaca trek dalam MKV…",
+  "sourceError": "File ini tidak dapat dibaca. Coba gunakan video MKV.",
+  "audio": "Trek audio",
+  "subtitle": "Trek subtitle",
+  "track": "Trek {number}",
+  "empty": "Tidak ditemukan trek audio atau subtitle.",
+  "extract": "Ekstrak {format}",
+  "download": "Unduh {format}",
+  "working": "Mengekstrak trek…",
+  "ready": "Trek siap diunduh",
+  "cancel": "Batal",
+  "failed": "Trek ini tidak dapat diekstrak. Coba lagi atau pilih trek lain.",
+  "unsupported": "Format ini tidak bisa diunduh sebagai file terpisah.",
+  "imageSubtitle": "Subtitle berbasis gambar"
+}

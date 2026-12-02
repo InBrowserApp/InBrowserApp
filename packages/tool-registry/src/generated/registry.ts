@@ -56911,9 +56911,149 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["video-format-conversion"],
     relatedTools: [
+      "mkv-track-extractor",
       "mov-to-mp4-converter",
       "video-metadata-cleaner",
       "video-audio-editor",
+    ],
+  },
+  {
+    slug: "mkv-track-extractor",
+    category: "video",
+    icon: "audio-lines",
+    tags: [
+      "mkv",
+      "matroska",
+      "extract",
+      "audio",
+      "subtitles",
+      "soundtrack",
+      "srt",
+      "ass",
+      "webvtt",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج الصوت والترجمة من MKV",
+        description:
+          "استخرج الصوت والترجمة من MKV في متصفحك. اختر المسار حسب اللغة أو الاسم أو الترميز واحفظه في ملف صوتي مستقل أو ملف ترجمة بصيغة SRT أو ASS أو WebVTT.",
+      },
+      de: {
+        name: "Audio und Untertitel aus MKV extrahieren",
+        description:
+          "Wähle Audiospuren und Untertitel in einer MKV-Datei nach Sprache, Titel und Codec. Speichere sie im Browser als Audiodatei, SRT, ASS oder WebVTT.",
+      },
+      en: {
+        name: "MKV Track Extractor",
+        description:
+          "Extract audio and subtitles from MKV. Choose tracks by language, name, and codec, then save separate audio, SRT, ASS, or WebVTT files in your browser.",
+      },
+      es: {
+        name: "Extraer audio y subtítulos de MKV",
+        description:
+          "Extrae audio y subtítulos de MKV en tu navegador. Identifica las pistas por idioma, nombre y códec, y guarda el audio o un archivo SRT, ASS o WebVTT.",
+      },
+      fr: {
+        name: "Extraire l’audio et les sous-titres d’un MKV",
+        description:
+          "Extrayez l’audio et les sous-titres d’un MKV dans votre navigateur. Repérez la piste par sa langue, son nom et son codec, puis enregistrez l’audio ou un fichier SRT, ASS ou WebVTT.",
+      },
+      he: {
+        name: "חילוץ שמע וכתוביות מ-MKV",
+        description:
+          "חלצו שמע וכתוביות מקובצי MKV בדפדפן. בחרו רצועה לפי שפה, שם וקודק ושמרו אותה כקובץ שמע נפרד או כקובץ כתוביות בפורמט SRT, ASS או WebVTT.",
+      },
+      hi: {
+        name: "MKV से ऑडियो और सबटाइटल निकालें",
+        description:
+          "ब्राउज़र में MKV से ऑडियो और सबटाइटल निकालें। भाषा, नाम या कोडेक देखकर ट्रैक चुनें और अलग ऑडियो फ़ाइल या SRT, ASS या WebVTT सबटाइटल फ़ाइल सहेजें।",
+      },
+      id: {
+        name: "Ekstrak Audio dan Subtitle dari MKV",
+        description:
+          "Ekstrak audio dan subtitle dari MKV di browser. Lihat bahasa, nama, dan kodek trek, lalu unduh audio atau subtitle SRT, ASS, atau WebVTT sebagai file terpisah.",
+      },
+      it: {
+        name: "Estrai audio e sottotitoli da MKV",
+        description:
+          "Estrai audio e sottotitoli da MKV nel browser. Individua la traccia per lingua, nome e codec, poi salvala come file audio, SRT, ASS o WebVTT.",
+      },
+      ja: {
+        name: "MKVから音声・字幕を抽出",
+        description:
+          "ブラウザーでMKVから音声や字幕を抽出します。言語、名前、コーデックを見てトラックを選び、音声ファイルやSRT、ASS、WebVTTの字幕ファイルとして個別に保存できます。",
+      },
+      ko: {
+        name: "MKV 오디오 및 자막 추출",
+        description:
+          "브라우저에서 MKV의 오디오와 자막을 추출하세요. 언어, 이름, 코덱을 보고 원하는 트랙을 골라 별도의 오디오 파일이나 SRT, ASS, WebVTT 자막 파일로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Ekstrak Audio dan Sari Kata daripada MKV",
+        description:
+          "Ekstrak audio dan sari kata daripada MKV dalam pelayar. Semak bahasa, nama dan kodek trek, kemudian muat turun fail audio, SRT, ASS atau WebVTT secara berasingan.",
+      },
+      nl: {
+        name: "Audio en ondertitels uit MKV halen",
+        description:
+          "Kies audio- en ondertitelsporen uit MKV op taal, titel en codec. Sla ze in je browser op als apart audiobestand, SRT, ASS of WebVTT.",
+      },
+      no: {
+        name: "Hent ut lyd og undertekster fra MKV",
+        description:
+          "Velg lydspor og undertekstspor i MKV etter språk, tittel og kodek. Lagre dem i nettleseren som egne lydfiler eller som SRT, ASS eller WebVTT.",
+      },
+      pl: {
+        name: "Wyodrębnianie dźwięku i napisów z MKV",
+        description:
+          "Wyodrębnij dźwięk i napisy z MKV w przeglądarce. Wybierz ścieżkę według języka, nazwy i kodeka, a następnie zapisz osobny plik audio lub napisy SRT, ASS albo WebVTT.",
+      },
+      pt: {
+        name: "Extrair áudio e legendas de MKV",
+        description:
+          "Extraia áudio e legendas de MKV no navegador. Identifique as faixas pelo idioma, nome e codec e salve o áudio ou um arquivo SRT, ASS ou WebVTT.",
+      },
+      ru: {
+        name: "Извлечение звука и субтитров из MKV",
+        description:
+          "Извлекайте звук и субтитры из MKV в браузере. Выберите дорожку по языку, названию и кодеку и скачайте отдельный аудиофайл или субтитры SRT, ASS или WebVTT.",
+      },
+      sv: {
+        name: "Extrahera ljud och undertexter från MKV",
+        description:
+          "Välj ljud- och undertextspår i MKV efter språk, titel och kodek. Spara dem i webbläsaren som separata ljudfiler eller som SRT, ASS eller WebVTT.",
+      },
+      th: {
+        name: "แยกเสียงและซับไตเติลจาก MKV",
+        description:
+          "แยกเสียงและซับไตเติลจากไฟล์ MKV ในเบราว์เซอร์ ดูภาษา ชื่อ และโคเดกของแต่ละแทร็ก แล้วดาวน์โหลดไฟล์เสียงหรือซับไตเติล SRT, ASS หรือ WebVTT แยกต่างหาก",
+      },
+      tr: {
+        name: "MKV'den Ses ve Altyazı Çıkarma",
+        description:
+          "MKV dosyasından ses ve altyazıları tarayıcınızda çıkarın. Dil, ad ve kodek bilgisine göre bir iz seçin. Ayrı bir ses dosyası ya da SRT, ASS veya WebVTT altyazısı olarak kaydedin.",
+      },
+      vi: {
+        name: "Trích xuất âm thanh và phụ đề từ MKV",
+        description:
+          "Trích xuất âm thanh và phụ đề từ MKV trong trình duyệt. Chọn luồng theo ngôn ngữ, tên và codec, rồi lưu riêng tệp âm thanh hoặc phụ đề SRT, ASS hay WebVTT.",
+      },
+      "zh-CN": {
+        name: "MKV 音轨与字幕提取",
+        description:
+          "在浏览器中从 MKV 提取音轨和字幕。查看语言、名称和编解码器，选择所需轨道，再单独保存为音频文件或 SRT、ASS、WebVTT 字幕文件。",
+      },
+      "zh-TW": {
+        name: "MKV 音軌與字幕擷取",
+        description:
+          "在瀏覽器中從 MKV 擷取音軌和字幕。查看語言、名稱和編解碼器，選擇所需軌道，再分別儲存為音訊檔案或 SRT、ASS、WebVTT 字幕檔。",
+      },
+    },
+    relatedGroups: ["video-track-extraction"],
+    relatedTools: [
+      "mkv-to-mp4-converter",
+      "video-audio-extractor",
+      "subtitle-converter",
     ],
   },
   {
@@ -153641,9 +153781,149 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["video-format-conversion"],
     relatedTools: [
+      "mkv-track-extractor",
       "mov-to-mp4-converter",
       "video-metadata-cleaner",
       "video-audio-editor",
+    ],
+  },
+  "mkv-track-extractor": {
+    slug: "mkv-track-extractor",
+    category: "video",
+    icon: "audio-lines",
+    tags: [
+      "mkv",
+      "matroska",
+      "extract",
+      "audio",
+      "subtitles",
+      "soundtrack",
+      "srt",
+      "ass",
+      "webvtt",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج الصوت والترجمة من MKV",
+        description:
+          "استخرج الصوت والترجمة من MKV في متصفحك. اختر المسار حسب اللغة أو الاسم أو الترميز واحفظه في ملف صوتي مستقل أو ملف ترجمة بصيغة SRT أو ASS أو WebVTT.",
+      },
+      de: {
+        name: "Audio und Untertitel aus MKV extrahieren",
+        description:
+          "Wähle Audiospuren und Untertitel in einer MKV-Datei nach Sprache, Titel und Codec. Speichere sie im Browser als Audiodatei, SRT, ASS oder WebVTT.",
+      },
+      en: {
+        name: "MKV Track Extractor",
+        description:
+          "Extract audio and subtitles from MKV. Choose tracks by language, name, and codec, then save separate audio, SRT, ASS, or WebVTT files in your browser.",
+      },
+      es: {
+        name: "Extraer audio y subtítulos de MKV",
+        description:
+          "Extrae audio y subtítulos de MKV en tu navegador. Identifica las pistas por idioma, nombre y códec, y guarda el audio o un archivo SRT, ASS o WebVTT.",
+      },
+      fr: {
+        name: "Extraire l’audio et les sous-titres d’un MKV",
+        description:
+          "Extrayez l’audio et les sous-titres d’un MKV dans votre navigateur. Repérez la piste par sa langue, son nom et son codec, puis enregistrez l’audio ou un fichier SRT, ASS ou WebVTT.",
+      },
+      he: {
+        name: "חילוץ שמע וכתוביות מ-MKV",
+        description:
+          "חלצו שמע וכתוביות מקובצי MKV בדפדפן. בחרו רצועה לפי שפה, שם וקודק ושמרו אותה כקובץ שמע נפרד או כקובץ כתוביות בפורמט SRT, ASS או WebVTT.",
+      },
+      hi: {
+        name: "MKV से ऑडियो और सबटाइटल निकालें",
+        description:
+          "ब्राउज़र में MKV से ऑडियो और सबटाइटल निकालें। भाषा, नाम या कोडेक देखकर ट्रैक चुनें और अलग ऑडियो फ़ाइल या SRT, ASS या WebVTT सबटाइटल फ़ाइल सहेजें।",
+      },
+      id: {
+        name: "Ekstrak Audio dan Subtitle dari MKV",
+        description:
+          "Ekstrak audio dan subtitle dari MKV di browser. Lihat bahasa, nama, dan kodek trek, lalu unduh audio atau subtitle SRT, ASS, atau WebVTT sebagai file terpisah.",
+      },
+      it: {
+        name: "Estrai audio e sottotitoli da MKV",
+        description:
+          "Estrai audio e sottotitoli da MKV nel browser. Individua la traccia per lingua, nome e codec, poi salvala come file audio, SRT, ASS o WebVTT.",
+      },
+      ja: {
+        name: "MKVから音声・字幕を抽出",
+        description:
+          "ブラウザーでMKVから音声や字幕を抽出します。言語、名前、コーデックを見てトラックを選び、音声ファイルやSRT、ASS、WebVTTの字幕ファイルとして個別に保存できます。",
+      },
+      ko: {
+        name: "MKV 오디오 및 자막 추출",
+        description:
+          "브라우저에서 MKV의 오디오와 자막을 추출하세요. 언어, 이름, 코덱을 보고 원하는 트랙을 골라 별도의 오디오 파일이나 SRT, ASS, WebVTT 자막 파일로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Ekstrak Audio dan Sari Kata daripada MKV",
+        description:
+          "Ekstrak audio dan sari kata daripada MKV dalam pelayar. Semak bahasa, nama dan kodek trek, kemudian muat turun fail audio, SRT, ASS atau WebVTT secara berasingan.",
+      },
+      nl: {
+        name: "Audio en ondertitels uit MKV halen",
+        description:
+          "Kies audio- en ondertitelsporen uit MKV op taal, titel en codec. Sla ze in je browser op als apart audiobestand, SRT, ASS of WebVTT.",
+      },
+      no: {
+        name: "Hent ut lyd og undertekster fra MKV",
+        description:
+          "Velg lydspor og undertekstspor i MKV etter språk, tittel og kodek. Lagre dem i nettleseren som egne lydfiler eller som SRT, ASS eller WebVTT.",
+      },
+      pl: {
+        name: "Wyodrębnianie dźwięku i napisów z MKV",
+        description:
+          "Wyodrębnij dźwięk i napisy z MKV w przeglądarce. Wybierz ścieżkę według języka, nazwy i kodeka, a następnie zapisz osobny plik audio lub napisy SRT, ASS albo WebVTT.",
+      },
+      pt: {
+        name: "Extrair áudio e legendas de MKV",
+        description:
+          "Extraia áudio e legendas de MKV no navegador. Identifique as faixas pelo idioma, nome e codec e salve o áudio ou um arquivo SRT, ASS ou WebVTT.",
+      },
+      ru: {
+        name: "Извлечение звука и субтитров из MKV",
+        description:
+          "Извлекайте звук и субтитры из MKV в браузере. Выберите дорожку по языку, названию и кодеку и скачайте отдельный аудиофайл или субтитры SRT, ASS или WebVTT.",
+      },
+      sv: {
+        name: "Extrahera ljud och undertexter från MKV",
+        description:
+          "Välj ljud- och undertextspår i MKV efter språk, titel och kodek. Spara dem i webbläsaren som separata ljudfiler eller som SRT, ASS eller WebVTT.",
+      },
+      th: {
+        name: "แยกเสียงและซับไตเติลจาก MKV",
+        description:
+          "แยกเสียงและซับไตเติลจากไฟล์ MKV ในเบราว์เซอร์ ดูภาษา ชื่อ และโคเดกของแต่ละแทร็ก แล้วดาวน์โหลดไฟล์เสียงหรือซับไตเติล SRT, ASS หรือ WebVTT แยกต่างหาก",
+      },
+      tr: {
+        name: "MKV'den Ses ve Altyazı Çıkarma",
+        description:
+          "MKV dosyasından ses ve altyazıları tarayıcınızda çıkarın. Dil, ad ve kodek bilgisine göre bir iz seçin. Ayrı bir ses dosyası ya da SRT, ASS veya WebVTT altyazısı olarak kaydedin.",
+      },
+      vi: {
+        name: "Trích xuất âm thanh và phụ đề từ MKV",
+        description:
+          "Trích xuất âm thanh và phụ đề từ MKV trong trình duyệt. Chọn luồng theo ngôn ngữ, tên và codec, rồi lưu riêng tệp âm thanh hoặc phụ đề SRT, ASS hay WebVTT.",
+      },
+      "zh-CN": {
+        name: "MKV 音轨与字幕提取",
+        description:
+          "在浏览器中从 MKV 提取音轨和字幕。查看语言、名称和编解码器，选择所需轨道，再单独保存为音频文件或 SRT、ASS、WebVTT 字幕文件。",
+      },
+      "zh-TW": {
+        name: "MKV 音軌與字幕擷取",
+        description:
+          "在瀏覽器中從 MKV 擷取音軌和字幕。查看語言、名稱和編解碼器，選擇所需軌道，再分別儲存為音訊檔案或 SRT、ASS、WebVTT 字幕檔。",
+      },
+    },
+    relatedGroups: ["video-track-extraction"],
+    relatedTools: [
+      "mkv-to-mp4-converter",
+      "video-audio-extractor",
+      "subtitle-converter",
     ],
   },
   "mobi-reader": {

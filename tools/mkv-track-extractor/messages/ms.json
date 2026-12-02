@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Pilih fail MKV",
+  "changeFile": "Gantikan fail MKV",
+  "dropHint": "atau seret dan lepaskan video MKV di sini",
+  "privacy": "Fail MKV dan trek yang diekstrak kekal pada peranti anda.",
+  "loading": "Membaca trek dalam MKV…",
+  "sourceError": "Fail ini tidak dapat dibaca. Cuba gunakan video MKV.",
+  "audio": "Trek audio",
+  "subtitle": "Trek sari kata",
+  "track": "Trek {number}",
+  "empty": "Tiada trek audio atau sari kata ditemui.",
+  "extract": "Ekstrak {format}",
+  "download": "Muat turun {format}",
+  "working": "Mengekstrak trek…",
+  "ready": "Trek sedia dimuat turun",
+  "cancel": "Batal",
+  "failed": "Trek ini tidak dapat diekstrak. Cuba lagi atau pilih trek lain.",
+  "unsupported": "Format ini tidak boleh dimuat turun sebagai fail berasingan.",
+  "imageSubtitle": "Sari kata berasaskan imej"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Audio en ondertitels uit MKV halen",
+  "description": "Kies audio- en ondertitelsporen uit MKV op taal, titel en codec. Sla ze in je browser op als apart audiobestand, SRT, ASS of WebVTT."
+}

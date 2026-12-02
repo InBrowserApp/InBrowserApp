@@ -1,0 +1,4 @@
+{
+  "name": "Audio und Untertitel aus MKV extrahieren",
+  "description": "Wähle Audiospuren und Untertitel in einer MKV-Datei nach Sprache, Titel und Codec. Speichere sie im Browser als Audiodatei, SRT, ASS oder WebVTT."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Extrair áudio e legendas de MKV",
+  "description": "Extraia áudio e legendas de MKV no navegador. Identifique as faixas pelo idioma, nome e codec e salve o áudio ou um arquivo SRT, ASS ou WebVTT."
+}

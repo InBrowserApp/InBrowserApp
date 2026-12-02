@@ -1,0 +1,4 @@
+{
+  "name": "Extraer audio y subtítulos de MKV",
+  "description": "Extrae audio y subtítulos de MKV en tu navegador. Identifica las pistas por idioma, nombre y códec, y guarda el audio o un archivo SRT, ASS o WebVTT."
+}

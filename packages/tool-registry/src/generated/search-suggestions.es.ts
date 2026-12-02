@@ -2178,6 +2178,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mkv-to-mp4-converter",
   },
   {
+    category: "video",
+    name: "Extraer audio y subtítulos de MKV",
+    slug: "mkv-track-extractor",
+  },
+  {
     category: "ebook",
     name: "Lector de MOBI y AZW3",
     slug: "mobi-reader",

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Scegli un file MKV",
+  "changeFile": "Cambia video",
+  "dropHint": "oppure trascina qui un video MKV",
+  "privacy": "Il file MKV e le tracce estratte rimangono su questo dispositivo.",
+  "loading": "Lettura delle tracce MKV…",
+  "sourceError": "Impossibile leggere questo file. Prova con un video MKV.",
+  "audio": "Tracce audio",
+  "subtitle": "Tracce di sottotitoli",
+  "track": "Traccia {number}",
+  "empty": "Nessuna traccia audio o di sottotitoli trovata.",
+  "extract": "Estrai {format}",
+  "download": "Scarica {format}",
+  "working": "Estrazione della traccia…",
+  "ready": "Traccia pronta da scaricare",
+  "cancel": "Annulla",
+  "failed": "Impossibile estrarre questa traccia. Riprova o scegli un’altra traccia.",
+  "unsupported": "Questo formato non è scaricabile come file separato.",
+  "imageSubtitle": "Sottotitoli grafici"
+}

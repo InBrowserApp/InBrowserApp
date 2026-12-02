@@ -1,0 +1,4 @@
+{
+  "name": "Extrahera ljud och undertexter från MKV",
+  "description": "Välj ljud- och undertextspår i MKV efter språk, titel och kodek. Spara dem i webbläsaren som separata ljudfiler eller som SRT, ASS eller WebVTT."
+}
