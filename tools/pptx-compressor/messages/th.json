@@ -1,0 +1,20 @@
+{
+  "chooseFile": "เลือกไฟล์ PowerPoint",
+  "changeFile": "เปลี่ยนไฟล์",
+  "dropHint": "หรือลากไฟล์มาวางที่นี่",
+  "imageQuality": "คุณภาพรูปภาพ",
+  "high": "คุณภาพสูง",
+  "balanced": "สมดุล",
+  "small": "ไฟล์เล็กลง",
+  "compress": "บีบอัด PPTX",
+  "working": "กำลังบีบอัดรูปภาพ…",
+  "progress": "กำลังตรวจสอบรูปภาพที่ {done} จาก {total}",
+  "download": "ดาวน์โหลด PPTX ที่บีบอัดแล้ว",
+  "originalSize": "ขนาดไฟล์เดิม",
+  "compressedSize": "ขนาดหลังบีบอัด",
+  "sizeSaved": "ลดขนาดได้",
+  "noPictures": "งานนำเสนอนี้ไม่มีรูปภาพ JPEG หรือ PNG ให้บีบอัด",
+  "noSavings": "การตั้งค่านี้ไม่ช่วยให้ไฟล์ PPTX เล็กลง",
+  "invalid": "เลือกงานนำเสนอ PowerPoint รูปแบบ .pptx ที่ไม่ได้เข้ารหัส",
+  "failed": "บีบอัดงานนำเสนอนี้ไม่ได้ ลองเปิดไฟล์ใน PowerPoint แล้วบันทึกอีกครั้ง"
+}

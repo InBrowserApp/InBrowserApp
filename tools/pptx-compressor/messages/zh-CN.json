@@ -1,0 +1,20 @@
+{
+  "chooseFile": "选择 PowerPoint 文件",
+  "changeFile": "更换文件",
+  "dropHint": "或将文件拖放到此处",
+  "imageQuality": "图片质量",
+  "high": "高画质",
+  "balanced": "均衡",
+  "small": "更小的文件",
+  "compress": "压缩 PPTX",
+  "working": "正在压缩图片…",
+  "progress": "正在检查第 {done} 张图片，共 {total} 张",
+  "download": "下载压缩后的 PPTX",
+  "originalSize": "原始大小",
+  "compressedSize": "压缩后大小",
+  "sizeSaved": "节省空间",
+  "noPictures": "此演示文稿中没有可压缩的 JPEG 或 PNG 图片。",
+  "noSavings": "此设置未能减小 PPTX 文件大小。",
+  "invalid": "请选择未加密的 .pptx 格式 PowerPoint 演示文稿。",
+  "failed": "无法压缩此演示文稿。请尝试在 PowerPoint 中重新打开并保存。"
+}

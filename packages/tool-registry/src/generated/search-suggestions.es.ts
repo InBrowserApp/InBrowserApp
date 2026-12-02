@@ -2458,6 +2458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ppt-viewer",
   },
   {
+    category: "document",
+    name: "Comprimir PowerPoint (PPTX)",
+    slug: "pptx-compressor",
+  },
+  {
     category: "image",
     name: "Convertidor de PPTX a imagen",
     slug: "pptx-to-image-converter",

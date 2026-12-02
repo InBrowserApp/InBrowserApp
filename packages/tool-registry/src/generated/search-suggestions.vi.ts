@@ -2458,6 +2458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ppt-viewer",
   },
   {
+    category: "document",
+    name: "Nén PowerPoint (PPTX)",
+    slug: "pptx-compressor",
+  },
+  {
     category: "image",
     name: "Chuyển PPTX sang ảnh",
     slug: "pptx-to-image-converter",

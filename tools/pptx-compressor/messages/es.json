@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Elegir archivo de PowerPoint",
+  "changeFile": "Cambiar archivo",
+  "dropHint": "O arrástralo aquí",
+  "imageQuality": "Calidad de imagen",
+  "high": "Alta calidad",
+  "balanced": "Equilibrada",
+  "small": "Archivo más pequeño",
+  "compress": "Comprimir PPTX",
+  "working": "Comprimiendo imágenes…",
+  "progress": "Comprobando la imagen {done} de {total}",
+  "download": "Descargar PPTX comprimido",
+  "originalSize": "Tamaño original",
+  "compressedSize": "Tamaño tras comprimir",
+  "sizeSaved": "Ahorro de espacio",
+  "noPictures": "Esta presentación no tiene imágenes JPEG ni PNG que se puedan comprimir.",
+  "noSavings": "Este ajuste no redujo el tamaño del PPTX.",
+  "invalid": "Elige una presentación de PowerPoint sin cifrar en formato .pptx.",
+  "failed": "No se pudo comprimir la presentación. Prueba a abrirla y guardarla de nuevo en PowerPoint."
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "اختيار ملف PowerPoint",
+  "changeFile": "تغيير الملف",
+  "dropHint": "أو اسحبه وأفلته هنا",
+  "imageQuality": "جودة الصور",
+  "high": "جودة عالية",
+  "balanced": "متوازنة",
+  "small": "ملف أصغر",
+  "compress": "ضغط PPTX",
+  "working": "يجري ضغط الصور…",
+  "progress": "يجري فحص الصورة {done} من أصل {total}",
+  "download": "تنزيل ملف PPTX المضغوط",
+  "originalSize": "الحجم الأصلي",
+  "compressedSize": "الحجم بعد الضغط",
+  "sizeSaved": "المساحة الموفّرة",
+  "noPictures": "لا يحتوي هذا العرض التقديمي على صور JPEG أو PNG يمكن ضغطها.",
+  "noSavings": "لم ينخفض حجم ملف PPTX بهذا الإعداد.",
+  "invalid": "اختر عرض PowerPoint غير مشفّر بصيغة PPTX.",
+  "failed": "تعذّر ضغط هذا العرض التقديمي. جرّب فتحه في PowerPoint وحفظه من جديد."
+}

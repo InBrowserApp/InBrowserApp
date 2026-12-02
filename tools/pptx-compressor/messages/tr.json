@@ -1,0 +1,20 @@
+{
+  "chooseFile": "PowerPoint dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Ya da buraya sürükleyip bırakın",
+  "imageQuality": "Görsel kalitesi",
+  "high": "Yüksek kalite",
+  "balanced": "Dengeli",
+  "small": "Daha küçük dosya",
+  "compress": "PPTX’i sıkıştır",
+  "working": "Görseller sıkıştırılıyor…",
+  "progress": "{done}/{total} görsel kontrol ediliyor",
+  "download": "Sıkıştırılmış PPTX dosyasını indir",
+  "originalSize": "Orijinal boyut",
+  "compressedSize": "Sıkıştırılmış boyut",
+  "sizeSaved": "Kazanılan alan",
+  "noPictures": "Bu sunuda sıkıştırılabilecek JPEG veya PNG görseli yok.",
+  "noSavings": "Bu ayar PPTX dosyasının boyutunu küçültmedi.",
+  "invalid": "PPTX biçiminde, şifrelenmemiş bir PowerPoint sunusu seçin.",
+  "failed": "Sunu sıkıştırılamadı. PowerPoint’te açıp yeniden kaydetmeyi deneyin."
+}

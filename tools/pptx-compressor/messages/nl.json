@@ -1,0 +1,20 @@
+{
+  "chooseFile": "PowerPoint-bestand kiezen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "Of sleep het bestand hierheen",
+  "imageQuality": "Beeldkwaliteit",
+  "high": "Hoge kwaliteit",
+  "balanced": "Gebalanceerd",
+  "small": "Kleiner bestand",
+  "compress": "PPTX comprimeren",
+  "working": "Afbeeldingen comprimeren…",
+  "progress": "Afbeelding {done} van {total} controleren",
+  "download": "Gecomprimeerde PPTX downloaden",
+  "originalSize": "Oorspronkelijke grootte",
+  "compressedSize": "Gecomprimeerde grootte",
+  "sizeSaved": "Bespaarde ruimte",
+  "noPictures": "Deze presentatie bevat geen JPEG- of PNG-afbeeldingen om te comprimeren.",
+  "noSavings": "Met deze instelling wordt het PPTX-bestand niet kleiner.",
+  "invalid": "Kies een onversleutelde PowerPoint-presentatie in .pptx-formaat.",
+  "failed": "Deze presentatie kon niet worden gecomprimeerd. Open het bestand in PowerPoint en sla het opnieuw op."
+}

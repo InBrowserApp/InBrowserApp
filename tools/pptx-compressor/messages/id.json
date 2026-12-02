@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Pilih berkas PowerPoint",
+  "changeFile": "Ganti berkas",
+  "dropHint": "Atau seret berkas ke sini",
+  "imageQuality": "Kualitas gambar",
+  "high": "Kualitas tinggi",
+  "balanced": "Seimbang",
+  "small": "Berkas lebih kecil",
+  "compress": "Kompres PPTX",
+  "working": "Sedang mengompres gambar…",
+  "progress": "Memeriksa gambar ke-{done} dari {total}",
+  "download": "Unduh PPTX terkompresi",
+  "originalSize": "Ukuran awal",
+  "compressedSize": "Ukuran setelah kompresi",
+  "sizeSaved": "Pengurangan ukuran",
+  "noPictures": "Presentasi ini tidak berisi gambar JPEG atau PNG yang dapat dikompres.",
+  "noSavings": "Pengaturan ini tidak memperkecil ukuran PPTX.",
+  "invalid": "Pilih presentasi PowerPoint berformat .pptx yang tidak dienkripsi.",
+  "failed": "Presentasi ini tidak dapat dikompres. Coba buka dan simpan kembali di PowerPoint."
+}
