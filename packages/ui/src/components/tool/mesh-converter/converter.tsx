@@ -46,12 +46,11 @@ export default function MeshConverter({
     (file, unit) => ({
       file,
       format,
-      options:
-        target === "glb" || target === "obj"
-          ? { target }
-          : target === "3mf"
-            ? { target, unit }
-            : undefined,
+      options: output
+        ? { target: output }
+        : units
+          ? { target: "3mf", unit }
+          : undefined,
     })
   )
   const outputName = `${result?.file.name.replace(/\.[^.]*$/, "") || "model"}.${target}`

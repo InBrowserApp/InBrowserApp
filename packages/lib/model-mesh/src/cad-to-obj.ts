@@ -8,7 +8,12 @@ export function exportCadObj(input: ImportedMesh[]) {
   let vertexOffset = 1
   let normalOffset = 1
   for (const [part, mesh] of parts.entries()) {
-    const name = mesh.name?.replace(/\s+/g, " ").trim() || `Part ${part + 1}`
+    // A trailing backslash starts an OBJ line continuation.
+    const name =
+      mesh.name
+        ?.replace(/\s+/g, " ")
+        .trim()
+        .replace(/[\\ ]+$/, "") || `Part ${part + 1}`
     const positions = mesh.attributes.position.array
     const normals = mesh.attributes.normal?.array ?? []
     const indices = mesh.index.array

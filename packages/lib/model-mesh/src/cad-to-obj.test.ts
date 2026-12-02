@@ -1,5 +1,7 @@
 import { expect, test } from "vitest"
+import { OBJLoader } from "three/addons/loaders/OBJLoader.js"
 import { exportCadObj } from "./cad-to-obj"
+import type { Mesh } from "three"
 import type { ImportedMesh } from "./cad"
 
 function part(x: number, name?: string, withNormals?: boolean): ImportedMesh {
@@ -43,4 +45,13 @@ test("skips parts without faces and declines an empty model", async () => {
   const obj = await exportCadObj([empty, part(10)]).text()
   expect(obj.match(/^o .+$/gm)).toEqual(["o Part 1"])
   expect(obj).toContain("f 1 2 3")
+})
+
+test("keeps the first vertex when the source object name ends in backslashes", async () => {
+  const obj = await exportCadObj([part(10, "Rack\\Corner\\ \\ ")]).text()
+  const first = new OBJLoader().parse(obj).children[0] as Mesh
+  expect(first.name).toBe("Rack\\Corner")
+  expect(Array.from(first.geometry.getAttribute("position").array)).toEqual([
+    10, 20, 30, 70, 20, 30, 10, 20, 70,
+  ])
 })
