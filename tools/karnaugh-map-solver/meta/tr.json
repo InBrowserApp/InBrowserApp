@@ -1,0 +1,4 @@
+{
+  "name": "Karnaugh Haritasıyla Sadeleştirme",
+  "description": "İki, üç veya dört değişkenli doğruluk tablosunu ya da Karnaugh haritasını düzenleyin. Sıfırları, birleri ve değeri fark etmeyen hücreleri gruplayarak en sade SOP veya POS biçimindeki Boole ifadesini bulun ve kopyalayın."
+}

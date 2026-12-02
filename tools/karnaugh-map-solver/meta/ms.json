@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Peta Karnaugh",
+  "description": "Edit jadual kebenaran atau peta Karnaugh untuk dua hingga empat pemboleh ubah. Kumpulkan sel 0, 1 dan X untuk mendapatkan dan menyalin ungkapan Boolean SOP atau POS yang paling ringkas."
+}

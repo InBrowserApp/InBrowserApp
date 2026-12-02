@@ -1,0 +1,22 @@
+{
+  "variables": "変数",
+  "form": "論理式の形式",
+  "sop": "積和形",
+  "pos": "和積形",
+  "example": "例を読み込む",
+  "clear": "クリア",
+  "undo": "元に戻す",
+  "result": "簡単化した論理式",
+  "map": "カルノー図",
+  "table": "真理値表",
+  "cycle": "出力を選ぶと、0、1、X（ドントケア）の順に切り替わります。",
+  "groups": "グループ",
+  "groupRows": "強調表示した行番号",
+  "group": "グループ {term} を強調表示",
+  "output": "出力",
+  "cell": "行 {index}、出力 {value}",
+  "dontCare": "X（ドントケア）",
+  "copy": "論理式をコピー",
+  "copied": "コピーしました",
+  "copyFailed": "コピーできませんでした"
+}

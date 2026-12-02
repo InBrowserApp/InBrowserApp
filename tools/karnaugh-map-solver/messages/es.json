@@ -1,0 +1,22 @@
+{
+  "variables": "Variables",
+  "form": "Forma de la expresión",
+  "sop": "Suma de productos",
+  "pos": "Producto de sumas",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "undo": "Deshacer",
+  "result": "Expresión simplificada",
+  "map": "Mapa de Karnaugh",
+  "table": "Tabla de verdad",
+  "cycle": "Selecciona una salida para alternar entre 0, 1 y X (valor indiferente).",
+  "groups": "Grupos",
+  "groupRows": "Filas resaltadas",
+  "group": "Resaltar el grupo {term}",
+  "output": "Salida",
+  "cell": "Fila {index}, salida {value}",
+  "dontCare": "X (valor indiferente)",
+  "copy": "Copiar expresión",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar"
+}

@@ -45494,6 +45494,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["unicode-normalizer"],
   },
   {
+    slug: "karnaugh-map-solver",
+    category: "developer",
+    icon: "layout-grid",
+    tags: [
+      "Karnaugh map",
+      "K-map",
+      "truth table",
+      "Boolean algebra",
+      "logic minimization",
+      "SOP",
+      "POS",
+    ],
+    locales: {
+      ar: {
+        name: "أداة تبسيط خرائط كارنوف",
+        description:
+          "حرّر جدول الحقيقة أو خريطة كارنوف لدالة من متغيرين إلى أربعة. جمّع خلايا الصفر والواحد والقيم غير المقيّدة لتحصل على أبسط تعبير بولياني بصيغة SOP أو POS وتنسخه.",
+      },
+      de: {
+        name: "Karnaugh-Diagramm-Rechner",
+        description:
+          "Bearbeiten Sie eine Wahrheitstabelle oder ein Karnaugh-Diagramm für zwei bis vier Variablen. Gruppieren Sie Nullen, Einsen und Don't-Care-Werte, um einen minimalen booleschen Ausdruck in SOP- oder POS-Form zu finden und zu kopieren.",
+      },
+      en: {
+        name: "Karnaugh Map Solver",
+        description:
+          "Edit a truth table or Karnaugh map for two to four variables. Group 0s, 1s, and don't-cares to find and copy the minimal SOP or POS Boolean expression.",
+      },
+      es: {
+        name: "Simplificador de mapas de Karnaugh",
+        description:
+          "Edita una tabla de verdad o un mapa de Karnaugh de dos a cuatro variables. Agrupa ceros, unos y valores indiferentes para obtener y copiar la expresión booleana mínima en forma SOP o POS.",
+      },
+      fr: {
+        name: "Simplificateur de tables de Karnaugh",
+        description:
+          "Modifiez une table de vérité ou une table de Karnaugh à deux, trois ou quatre variables. Regroupez les 0, les 1 et les valeurs indifférentes pour obtenir et copier une expression booléenne minimale en forme SOP ou POS.",
+      },
+      he: {
+        name: "מחשבון מפות קרנו",
+        description:
+          "ערכו טבלת אמת או מפת קרנו עם שניים עד ארבעה משתנים. קבצו תאים עם 0, 1 או מצב ״לא אכפת״ כדי למצוא ולהעתיק ביטוי בוליאני מינימלי בצורת SOP או POS.",
+      },
+      hi: {
+        name: "कार्नो मैप सॉल्वर",
+        description:
+          "दो से चार चरों की सत्य सारणी या कार्नो मैप में मान बदलें। 0, 1 और X वाले खानों के समूह बनाकर सबसे सरल SOP या POS बूलियन व्यंजक पाएँ और कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Peta Karnaugh",
+        description:
+          "Edit tabel kebenaran atau peta Karnaugh untuk dua hingga empat variabel. Kelompokkan sel 0, 1, dan X untuk menemukan dan menyalin ekspresi Boolean SOP atau POS minimal.",
+      },
+      it: {
+        name: "Semplificatore di mappe di Karnaugh",
+        description:
+          "Modifica una tabella di verità o una mappa di Karnaugh da due a quattro variabili. Raggruppa 0, 1 e valori indifferenti, poi copia l’espressione booleana minima in forma SOP o POS.",
+      },
+      ja: {
+        name: "カルノー図簡単化ツール",
+        description:
+          "2～4 変数の真理値表やカルノー図を編集できます。0、1、ドントケアをグループ化し、最小の積和形（SOP）または和積形（POS）の論理式を求めてコピーできます。",
+      },
+      ko: {
+        name: "카르노 맵 간소화 도구",
+        description:
+          "변수가 2~4개인 진리표나 카르노 맵을 편집하세요. 0, 1, 무관항을 묶어 최소 SOP 또는 POS 형태의 부울식을 구하고 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Peta Karnaugh",
+        description:
+          "Edit jadual kebenaran atau peta Karnaugh untuk dua hingga empat pemboleh ubah. Kumpulkan sel 0, 1 dan X untuk mendapatkan dan menyalin ungkapan Boolean SOP atau POS yang paling ringkas.",
+      },
+      nl: {
+        name: "Karnaughkaart berekenen",
+        description:
+          "Bewerk een waarheidstabel of Karnaughkaart voor twee tot vier variabelen. Groepeer nullen, enen en vrije waarden om de minimale booleaanse uitdrukking in SOP- of POS-vorm te vinden en te kopiëren.",
+      },
+      no: {
+        name: "Forenkling med Karnaugh-diagram",
+        description:
+          "Rediger en sannhetstabell eller et Karnaugh-diagram for to til fire variabler. Grupper nuller, enere og valgfrie verdier for å finne og kopiere et minimalt boolsk uttrykk på SOP- eller POS-form.",
+      },
+      pl: {
+        name: "Kalkulator map Karnaugha",
+        description:
+          "Edytuj tablicę prawdy lub mapę Karnaugha dla dwóch do czterech zmiennych. Grupuj wartości 0, 1 i stany obojętne, aby wyznaczyć i skopiować minimalne wyrażenie boolowskie SOP lub POS.",
+      },
+      pt: {
+        name: "Simplificador de mapas de Karnaugh",
+        description:
+          "Edite uma tabela-verdade ou um mapa de Karnaugh de duas a quatro variáveis. Agrupe zeros, uns e valores indiferentes para obter e copiar a expressão booleana mínima na forma SOP ou POS.",
+      },
+      ru: {
+        name: "Минимизация по карте Карно",
+        description:
+          "Редактируйте таблицу истинности или карту Карно для двух, трёх или четырёх переменных. Группируйте нули, единицы и безразличные значения, чтобы найти и скопировать минимальное булево выражение в форме SOP или POS.",
+      },
+      sv: {
+        name: "Förenkla logik med Karnaughdiagram",
+        description:
+          "Redigera en sanningstabell eller ett Karnaughdiagram för två till fyra variabler. Gruppera nollor, ettor och valfria värden för att hitta och kopiera ett minimalt booleskt uttryck i SOP- eller POS-form.",
+      },
+      th: {
+        name: "ลดรูปสมการด้วยแผนผังคาร์โนห์",
+        description:
+          "แก้ไขตารางความจริงหรือแผนผังคาร์โนห์สำหรับ 2 ถึง 4 ตัวแปร จัดกลุ่มช่อง 0, 1 และช่องที่ใช้ค่าใดก็ได้ เพื่อหาและคัดลอกนิพจน์บูลีนรูป SOP หรือ POS ที่ลดรูปแล้ว",
+      },
+      tr: {
+        name: "Karnaugh Haritasıyla Sadeleştirme",
+        description:
+          "İki, üç veya dört değişkenli doğruluk tablosunu ya da Karnaugh haritasını düzenleyin. Sıfırları, birleri ve değeri fark etmeyen hücreleri gruplayarak en sade SOP veya POS biçimindeki Boole ifadesini bulun ve kopyalayın.",
+      },
+      vi: {
+        name: "Rút gọn biểu thức bằng bìa Karnaugh",
+        description:
+          "Chỉnh sửa bảng chân trị hoặc bìa Karnaugh cho hai đến bốn biến. Gom nhóm các ô 0, 1 và ô không quan tâm để tìm và sao chép biểu thức Boole tối giản dạng SOP hoặc POS.",
+      },
+      "zh-CN": {
+        name: "卡诺图化简工具",
+        description:
+          "编辑二至四变量的真值表或卡诺图。利用 0、1 和无关项分组，求出并复制最简积之和或和之积布尔表达式。",
+      },
+      "zh-TW": {
+        name: "卡諾圖化簡工具",
+        description:
+          "編輯二至四個變數的真值表或卡諾圖，將 0、1 和無關項分組，找出並複製最簡的 SOP 或 POS 布林表示式。",
+      },
+    },
+    relatedGroups: ["electronics-design"],
+    relatedTools: ["logic-circuit-simulator"],
+  },
+  {
     slug: "keccak-hash-text-or-file",
     category: "crypto",
     icon: "lock",
@@ -134646,6 +134779,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["japanese-text-tools"],
     relatedTools: ["unicode-normalizer"],
+  },
+  "karnaugh-map-solver": {
+    slug: "karnaugh-map-solver",
+    category: "developer",
+    icon: "layout-grid",
+    tags: [
+      "Karnaugh map",
+      "K-map",
+      "truth table",
+      "Boolean algebra",
+      "logic minimization",
+      "SOP",
+      "POS",
+    ],
+    locales: {
+      ar: {
+        name: "أداة تبسيط خرائط كارنوف",
+        description:
+          "حرّر جدول الحقيقة أو خريطة كارنوف لدالة من متغيرين إلى أربعة. جمّع خلايا الصفر والواحد والقيم غير المقيّدة لتحصل على أبسط تعبير بولياني بصيغة SOP أو POS وتنسخه.",
+      },
+      de: {
+        name: "Karnaugh-Diagramm-Rechner",
+        description:
+          "Bearbeiten Sie eine Wahrheitstabelle oder ein Karnaugh-Diagramm für zwei bis vier Variablen. Gruppieren Sie Nullen, Einsen und Don't-Care-Werte, um einen minimalen booleschen Ausdruck in SOP- oder POS-Form zu finden und zu kopieren.",
+      },
+      en: {
+        name: "Karnaugh Map Solver",
+        description:
+          "Edit a truth table or Karnaugh map for two to four variables. Group 0s, 1s, and don't-cares to find and copy the minimal SOP or POS Boolean expression.",
+      },
+      es: {
+        name: "Simplificador de mapas de Karnaugh",
+        description:
+          "Edita una tabla de verdad o un mapa de Karnaugh de dos a cuatro variables. Agrupa ceros, unos y valores indiferentes para obtener y copiar la expresión booleana mínima en forma SOP o POS.",
+      },
+      fr: {
+        name: "Simplificateur de tables de Karnaugh",
+        description:
+          "Modifiez une table de vérité ou une table de Karnaugh à deux, trois ou quatre variables. Regroupez les 0, les 1 et les valeurs indifférentes pour obtenir et copier une expression booléenne minimale en forme SOP ou POS.",
+      },
+      he: {
+        name: "מחשבון מפות קרנו",
+        description:
+          "ערכו טבלת אמת או מפת קרנו עם שניים עד ארבעה משתנים. קבצו תאים עם 0, 1 או מצב ״לא אכפת״ כדי למצוא ולהעתיק ביטוי בוליאני מינימלי בצורת SOP או POS.",
+      },
+      hi: {
+        name: "कार्नो मैप सॉल्वर",
+        description:
+          "दो से चार चरों की सत्य सारणी या कार्नो मैप में मान बदलें। 0, 1 और X वाले खानों के समूह बनाकर सबसे सरल SOP या POS बूलियन व्यंजक पाएँ और कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Peta Karnaugh",
+        description:
+          "Edit tabel kebenaran atau peta Karnaugh untuk dua hingga empat variabel. Kelompokkan sel 0, 1, dan X untuk menemukan dan menyalin ekspresi Boolean SOP atau POS minimal.",
+      },
+      it: {
+        name: "Semplificatore di mappe di Karnaugh",
+        description:
+          "Modifica una tabella di verità o una mappa di Karnaugh da due a quattro variabili. Raggruppa 0, 1 e valori indifferenti, poi copia l’espressione booleana minima in forma SOP o POS.",
+      },
+      ja: {
+        name: "カルノー図簡単化ツール",
+        description:
+          "2～4 変数の真理値表やカルノー図を編集できます。0、1、ドントケアをグループ化し、最小の積和形（SOP）または和積形（POS）の論理式を求めてコピーできます。",
+      },
+      ko: {
+        name: "카르노 맵 간소화 도구",
+        description:
+          "변수가 2~4개인 진리표나 카르노 맵을 편집하세요. 0, 1, 무관항을 묶어 최소 SOP 또는 POS 형태의 부울식을 구하고 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Peta Karnaugh",
+        description:
+          "Edit jadual kebenaran atau peta Karnaugh untuk dua hingga empat pemboleh ubah. Kumpulkan sel 0, 1 dan X untuk mendapatkan dan menyalin ungkapan Boolean SOP atau POS yang paling ringkas.",
+      },
+      nl: {
+        name: "Karnaughkaart berekenen",
+        description:
+          "Bewerk een waarheidstabel of Karnaughkaart voor twee tot vier variabelen. Groepeer nullen, enen en vrije waarden om de minimale booleaanse uitdrukking in SOP- of POS-vorm te vinden en te kopiëren.",
+      },
+      no: {
+        name: "Forenkling med Karnaugh-diagram",
+        description:
+          "Rediger en sannhetstabell eller et Karnaugh-diagram for to til fire variabler. Grupper nuller, enere og valgfrie verdier for å finne og kopiere et minimalt boolsk uttrykk på SOP- eller POS-form.",
+      },
+      pl: {
+        name: "Kalkulator map Karnaugha",
+        description:
+          "Edytuj tablicę prawdy lub mapę Karnaugha dla dwóch do czterech zmiennych. Grupuj wartości 0, 1 i stany obojętne, aby wyznaczyć i skopiować minimalne wyrażenie boolowskie SOP lub POS.",
+      },
+      pt: {
+        name: "Simplificador de mapas de Karnaugh",
+        description:
+          "Edite uma tabela-verdade ou um mapa de Karnaugh de duas a quatro variáveis. Agrupe zeros, uns e valores indiferentes para obter e copiar a expressão booleana mínima na forma SOP ou POS.",
+      },
+      ru: {
+        name: "Минимизация по карте Карно",
+        description:
+          "Редактируйте таблицу истинности или карту Карно для двух, трёх или четырёх переменных. Группируйте нули, единицы и безразличные значения, чтобы найти и скопировать минимальное булево выражение в форме SOP или POS.",
+      },
+      sv: {
+        name: "Förenkla logik med Karnaughdiagram",
+        description:
+          "Redigera en sanningstabell eller ett Karnaughdiagram för två till fyra variabler. Gruppera nollor, ettor och valfria värden för att hitta och kopiera ett minimalt booleskt uttryck i SOP- eller POS-form.",
+      },
+      th: {
+        name: "ลดรูปสมการด้วยแผนผังคาร์โนห์",
+        description:
+          "แก้ไขตารางความจริงหรือแผนผังคาร์โนห์สำหรับ 2 ถึง 4 ตัวแปร จัดกลุ่มช่อง 0, 1 และช่องที่ใช้ค่าใดก็ได้ เพื่อหาและคัดลอกนิพจน์บูลีนรูป SOP หรือ POS ที่ลดรูปแล้ว",
+      },
+      tr: {
+        name: "Karnaugh Haritasıyla Sadeleştirme",
+        description:
+          "İki, üç veya dört değişkenli doğruluk tablosunu ya da Karnaugh haritasını düzenleyin. Sıfırları, birleri ve değeri fark etmeyen hücreleri gruplayarak en sade SOP veya POS biçimindeki Boole ifadesini bulun ve kopyalayın.",
+      },
+      vi: {
+        name: "Rút gọn biểu thức bằng bìa Karnaugh",
+        description:
+          "Chỉnh sửa bảng chân trị hoặc bìa Karnaugh cho hai đến bốn biến. Gom nhóm các ô 0, 1 và ô không quan tâm để tìm và sao chép biểu thức Boole tối giản dạng SOP hoặc POS.",
+      },
+      "zh-CN": {
+        name: "卡诺图化简工具",
+        description:
+          "编辑二至四变量的真值表或卡诺图。利用 0、1 和无关项分组，求出并复制最简积之和或和之积布尔表达式。",
+      },
+      "zh-TW": {
+        name: "卡諾圖化簡工具",
+        description:
+          "編輯二至四個變數的真值表或卡諾圖，將 0、1 和無關項分組，找出並複製最簡的 SOP 或 POS 布林表示式。",
+      },
+    },
+    relatedGroups: ["electronics-design"],
+    relatedTools: ["logic-circuit-simulator"],
   },
   "keccak-hash-text-or-file": {
     slug: "keccak-hash-text-or-file",

@@ -1,0 +1,22 @@
+{
+  "variables": "Variabili",
+  "form": "Forma dell’espressione",
+  "sop": "Somma di prodotti",
+  "pos": "Prodotto di somme",
+  "example": "Carica esempio",
+  "clear": "Azzera",
+  "undo": "Annulla modifica",
+  "result": "Espressione semplificata",
+  "map": "Mappa di Karnaugh",
+  "table": "Tabella di verità",
+  "cycle": "Seleziona un’uscita per passare da 0 a 1 e poi a X (valore indifferente).",
+  "groups": "Gruppi",
+  "groupRows": "Righe evidenziate",
+  "group": "Evidenzia il gruppo {term}",
+  "output": "Uscita",
+  "cell": "Riga {index}, uscita {value}",
+  "dontCare": "X (valore indifferente)",
+  "copy": "Copia espressione",
+  "copied": "Copiata",
+  "copyFailed": "Impossibile copiare l’espressione"
+}

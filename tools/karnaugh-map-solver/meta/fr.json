@@ -1,0 +1,4 @@
+{
+  "name": "Simplificateur de tables de Karnaugh",
+  "description": "Modifiez une table de vérité ou une table de Karnaugh à deux, trois ou quatre variables. Regroupez les 0, les 1 et les valeurs indifférentes pour obtenir et copier une expression booléenne minimale en forme SOP ou POS."
+}

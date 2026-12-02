@@ -1,0 +1,4 @@
+{
+  "name": "Förenkla logik med Karnaughdiagram",
+  "description": "Redigera en sanningstabell eller ett Karnaughdiagram för två till fyra variabler. Gruppera nollor, ettor och valfria värden för att hitta och kopiera ett minimalt booleskt uttryck i SOP- eller POS-form."
+}

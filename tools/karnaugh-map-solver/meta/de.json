@@ -1,0 +1,4 @@
+{
+  "name": "Karnaugh-Diagramm-Rechner",
+  "description": "Bearbeiten Sie eine Wahrheitstabelle oder ein Karnaugh-Diagramm für zwei bis vier Variablen. Gruppieren Sie Nullen, Einsen und Don't-Care-Werte, um einen minimalen booleschen Ausdruck in SOP- oder POS-Form zu finden und zu kopieren."
+}

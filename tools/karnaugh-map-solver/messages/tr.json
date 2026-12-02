@@ -1,0 +1,22 @@
+{
+  "variables": "Değişkenler",
+  "form": "İfade biçimi",
+  "sop": "Çarpımların toplamı",
+  "pos": "Toplamların çarpımı",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "undo": "Geri al",
+  "result": "Sadeleştirilmiş ifade",
+  "map": "Karnaugh haritası",
+  "table": "Doğruluk tablosu",
+  "cycle": "Çıkış değerini sırasıyla 0, 1 ve X (fark etmez) yapmak için çıkışa basın.",
+  "groups": "Gruplar",
+  "groupRows": "Vurgulanan satırlar",
+  "group": "{term} grubunu vurgula",
+  "output": "Çıkış",
+  "cell": "Satır {index}, çıkış {value}",
+  "dontCare": "X (fark etmez)",
+  "copy": "İfadeyi kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı"
+}

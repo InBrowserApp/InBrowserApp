@@ -427,6 +427,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "jwt-decoder-verifier": () => import("@tool/jwt-decoder-verifier/page"),
   "jwt-signer": () => import("@tool/jwt-signer/page"),
   "kana-romaji-converter": () => import("@tool/kana-romaji-converter/page"),
+  "karnaugh-map-solver": () => import("@tool/karnaugh-map-solver/page"),
   "keccak-hash-text-or-file": () =>
     import("@tool/keccak-hash-text-or-file/page"),
   "keyboard-tester": () => import("@tool/keyboard-tester/page"),

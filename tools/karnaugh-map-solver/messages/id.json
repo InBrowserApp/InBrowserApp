@@ -1,0 +1,22 @@
+{
+  "variables": "Variabel",
+  "form": "Bentuk ekspresi",
+  "sop": "Jumlah hasil kali",
+  "pos": "Hasil kali jumlah",
+  "example": "Muat contoh",
+  "clear": "Kosongkan",
+  "undo": "Urungkan",
+  "result": "Ekspresi yang disederhanakan",
+  "map": "Peta Karnaugh",
+  "table": "Tabel kebenaran",
+  "cycle": "Pilih keluaran untuk menggilir nilainya antara 0, 1, dan X (nilai bebas).",
+  "groups": "Kelompok",
+  "groupRows": "Baris yang disorot",
+  "group": "Sorot kelompok {term}",
+  "output": "Keluaran",
+  "cell": "Baris {index}, keluaran {value}",
+  "dontCare": "X (nilai bebas)",
+  "copy": "Salin ekspresi",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin"
+}

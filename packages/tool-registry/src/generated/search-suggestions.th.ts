@@ -1743,6 +1743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kana-romaji-converter",
   },
   {
+    category: "developer",
+    name: "ลดรูปสมการด้วยแผนผังคาร์โนห์",
+    slug: "karnaugh-map-solver",
+  },
+  {
     category: "crypto",
     name: "แฮช Keccak ข้อความหรือไฟล์",
     slug: "keccak-hash-text-or-file",
