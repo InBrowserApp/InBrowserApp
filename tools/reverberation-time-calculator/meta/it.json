@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del tempo di riverberazione",
+  "description": "Stima il tempo di riverberazione (RT60) di una stanza con le formule di Sabine ed Eyring. Modifica le dimensioni e l’assorbimento delle superfici per confrontare le curve di decadimento sonoro."
+}

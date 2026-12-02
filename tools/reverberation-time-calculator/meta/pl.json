@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator czasu pogłosu",
+  "description": "Oszacuj czas pogłosu (RT60) w pomieszczeniu ze wzorów Sabine’a i Eyringa. Zmieniaj wymiary pomieszczenia i pochłanianie dźwięku przez powierzchnie, aby porównać krzywe zaniku."
+}

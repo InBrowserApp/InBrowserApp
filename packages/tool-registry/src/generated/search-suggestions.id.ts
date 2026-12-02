@@ -2758,6 +2758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "audio",
+    name: "Kalkulator Waktu Dengung (RT60)",
+    slug: "reverberation-time-calculator",
+  },
+  {
     category: "network",
     name: "Pencarian IP Terbalik",
     slug: "reverse-ip-lookup",

@@ -1,0 +1,4 @@
+{
+  "name": "Beregn etterklangstid",
+  "description": "Beregn et anslag for rommets etterklangstid (RT60) med Sabines og Eyrings formler. Endre rommål og overflatenes lydabsorpsjon for å sammenligne avklingingskurvene."
+}

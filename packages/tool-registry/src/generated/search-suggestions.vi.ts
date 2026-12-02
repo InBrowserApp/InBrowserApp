@@ -2758,6 +2758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "audio",
+    name: "Tính thời gian âm vang (RT60)",
+    slug: "reverberation-time-calculator",
+  },
+  {
     category: "network",
     name: "Tra cứu IP ngược",
     slug: "reverse-ip-lookup",

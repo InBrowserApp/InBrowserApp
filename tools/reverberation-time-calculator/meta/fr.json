@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur du temps de réverbération",
+  "description": "Estimez le temps de réverbération (RT60) d’une pièce avec les formules de Sabine et d’Eyring. Modifiez les dimensions et l’absorption des surfaces pour comparer les courbes de décroissance sonore."
+}

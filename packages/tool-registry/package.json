@@ -558,6 +558,7 @@
     "@tool/regex-tester-replacer": "workspace:*",
     "@tool/remove-pdf-owner-password": "workspace:*",
     "@tool/resize-pdf-pages": "workspace:*",
+    "@tool/reverberation-time-calculator": "workspace:*",
     "@tool/reverse-ip-lookup": "workspace:*",
     "@tool/rhythm-dictation": "workspace:*",
     "@tool/rich-text-cleaner": "workspace:*",

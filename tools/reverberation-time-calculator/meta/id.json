@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Waktu Dengung (RT60)",
+  "description": "Perkirakan waktu dengung (RT60) ruangan dengan rumus Sabine dan Eyring. Ubah dimensi ruangan dan penyerapan bunyi pada permukaan untuk membandingkan kurva peluruhan bunyi."
+}

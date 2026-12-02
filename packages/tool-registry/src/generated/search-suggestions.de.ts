@@ -2758,6 +2758,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "audio",
+    name: "Nachhallzeit-Rechner",
+    slug: "reverberation-time-calculator",
+  },
+  {
     category: "network",
     name: "Reverse-IP-Lookup",
     slug: "reverse-ip-lookup",

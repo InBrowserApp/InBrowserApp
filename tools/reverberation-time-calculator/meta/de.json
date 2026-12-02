@@ -1,0 +1,4 @@
+{
+  "name": "Nachhallzeit-Rechner",
+  "description": "Schätze die Nachhallzeit RT60 eines Raums mit den Formeln von Sabine und Eyring. Ändere die Raummaße und die Schallabsorption der Oberflächen, um die Abklingkurven zu vergleichen."
+}
