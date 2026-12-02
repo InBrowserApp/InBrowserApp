@@ -1,4 +1,9 @@
 const ticks = [-3, -2, -1, 0, 1, 2, 3] as const
+export const meterLimit = 3
+
+function toPercent(ev: number) {
+  return `${((ev + meterLimit) / (2 * meterLimit)) * 100}%`
+}
 
 export function ExposureMeter({
   label,
@@ -11,16 +16,13 @@ export function ExposureMeter({
   valueText: string
   formatTick: (tick: number) => string
 }) {
-  const value = Math.max(-3, Math.min(3, offset))
-  const position = ((value + 3) / 6) * 100
-
   return (
     <div
       role="meter"
       aria-label={label}
-      aria-valuemin={-3}
-      aria-valuemax={3}
-      aria-valuenow={value}
+      aria-valuemin={-meterLimit}
+      aria-valuemax={meterLimit}
+      aria-valuenow={offset}
       aria-valuetext={valueText}
       dir="ltr"
       className="mx-3 h-14"
@@ -30,7 +32,7 @@ export function ExposureMeter({
         {ticks.map((tick) => (
           <span
             key={tick}
-            style={{ left: `${((tick + 3) / 6) * 100}%` }}
+            style={{ left: toPercent(tick) }}
             className="absolute top-3 flex -translate-x-1/2 flex-col items-center gap-1.5"
           >
             <span
@@ -45,7 +47,7 @@ export function ExposureMeter({
         ))}
         <span
           className="absolute top-0 -translate-x-1/2 border-x-[5px] border-t-8 border-x-transparent border-t-[#83e1ef]"
-          style={{ left: `${position}%` }}
+          style={{ left: toPercent(offset) }}
         />
       </div>
     </div>

@@ -19,7 +19,7 @@ import {
   shutterOptions,
 } from "./exposure"
 import type { Scene, Settings } from "./exposure"
-import { ExposureMeter } from "./meter"
+import { ExposureMeter, meterLimit } from "./meter"
 import type English from "./messages/en.json"
 
 type Messages = Omit<typeof English, "article">
@@ -78,14 +78,23 @@ export default function ExposureTrianglePractice({
   const [checked, setChecked] = useState(false)
   const exercise = m.exercises[scene]
   const result = evaluateExposure(scene, settings)
-  const passed = result.meter === "matched" && result.goalMet
+  const feedback =
+    result.meter !== "matched"
+      ? m.adjustExposure
+      : result.goalMet
+        ? m.success
+        : m.adjustTechnique
   const number = new Intl.NumberFormat(lang, { useGrouping: false })
   const signed = new Intl.NumberFormat(lang, {
     maximumFractionDigits: 1,
     signDisplay: "exceptZero",
   })
   const offsetText = `${signed.format(result.offset)} EV`
-  const brightness = 2 ** (Math.max(-3, Math.min(3, result.offset)) / 2.2)
+  const visualOffset = Math.max(
+    -meterLimit,
+    Math.min(meterLimit, result.offset)
+  )
+  const brightness = 2 ** (visualOffset / 2.2)
   const dir = lang === "ar" || lang === "he" ? "rtl" : "ltr"
   const controls = [
     {
@@ -137,7 +146,7 @@ export default function ExposureTrianglePractice({
             {exercise.goal}
           </p>
         </div>
-        <div className="grid grid-cols-1 gap-2.5 border-t pt-4 min-[375px]:grid-cols-3 lg:grid-cols-1">
+        <div className="grid grid-cols-2 gap-2.5 border-t pt-4 min-[375px]:grid-cols-3 lg:grid-cols-1">
           {controls.map(({ key, options, label }) => (
             <Setting
               key={key}
@@ -171,14 +180,10 @@ export default function ExposureTrianglePractice({
               {m.reset}
             </Button>
           </div>
-          <div aria-live="polite">
+          <div role="status">
             {checked && (
               <p className="mt-3 rounded-lg border bg-muted p-3 text-sm">
-                {passed
-                  ? m.success
-                  : result.meter === "matched"
-                    ? m.adjustTechnique
-                    : m.adjustExposure}
+                {feedback}
               </p>
             )}
           </div>
@@ -195,7 +200,11 @@ export default function ExposureTrianglePractice({
             <span className="text-xs font-medium text-[#c5d4e4]">
               {m.meter}
             </span>
-            <span className="flex flex-wrap items-baseline gap-2 text-sm">
+            <span
+              aria-live="polite"
+              aria-atomic="true"
+              className="flex flex-wrap items-baseline gap-2 text-sm"
+            >
               {m.meterStates[result.meter]}
               <bdi dir="ltr" className="font-mono text-[#83e1ef]">
                 {offsetText}
@@ -204,7 +213,7 @@ export default function ExposureTrianglePractice({
           </div>
           <ExposureMeter
             label={m.meter}
-            offset={result.offset}
+            offset={visualOffset}
             valueText={offsetText}
             formatTick={(tick) => signed.format(tick)}
           />
