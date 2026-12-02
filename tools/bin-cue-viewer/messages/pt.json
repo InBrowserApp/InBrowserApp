@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "Selecionar arquivos",
+  "dropFiles": "Solte os arquivos aqui",
+  "replaceFiles": "Abrir outra imagem",
+  "addFiles": "Adicionar arquivos",
+  "working": "Lendo o arquivo…",
+  "discContents": "Conteúdo do disco",
+  "root": "Pasta raiz",
+  "empty": "Esta pasta está vazia.",
+  "download": "Baixar",
+  "unsupportedFile": "Selecione um arquivo em um dos formatos indicados.",
+  "missingBin": "Adicione os arquivos de dados indicados no arquivo CUE:",
+  "ambiguousInput": "Selecione uma imagem de disco por vez.",
+  "unsupportedFilesystem": "Essa faixa de dados não contém um sistema de arquivos ISO 9660 ou UDF compatível.",
+  "invalidImage": "Não foi possível ler este arquivo como imagem de disco. Tente outra imagem ou adicione o arquivo associado.",
+  "operationFailed": "Não foi possível concluir a operação. Tente novamente."
+}

@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "Dateien auswählen",
+  "dropFiles": "Dateien hier ablegen",
+  "replaceFiles": "Anderes Abbild öffnen",
+  "addFiles": "Dateien hinzufügen",
+  "working": "Datei wird gelesen…",
+  "discContents": "Inhalt des Datenträgers",
+  "root": "Stammordner",
+  "empty": "Dieser Ordner ist leer.",
+  "download": "Herunterladen",
+  "unsupportedFile": "Wähle eine Datei in einem der angegebenen Formate aus.",
+  "missingBin": "Füge die in der CUE-Datei genannten Datendateien hinzu:",
+  "ambiguousInput": "Wähle jeweils nur ein Datenträgerabbild aus.",
+  "unsupportedFilesystem": "Diese Datenspur enthält kein unterstütztes ISO-9660- oder UDF-Dateisystem.",
+  "invalidImage": "Diese Datei konnte nicht als Datenträgerabbild gelesen werden. Versuche es mit einem anderen Abbild oder füge die zugehörige Datei hinzu.",
+  "operationFailed": "Der Vorgang konnte nicht abgeschlossen werden. Versuche es erneut."
+}

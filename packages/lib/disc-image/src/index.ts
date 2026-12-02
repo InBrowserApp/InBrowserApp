@@ -8,6 +8,7 @@ export async function openDiscImage(file: Blob) {
   return openDiscVolume(signature === "IsZ!" ? await openIsz(source) : source)
 }
 
+export { MissingCueFiles, openCueImage } from "./cue"
 export { openMdfImage } from "./mdf"
 export { DiscError } from "./source"
 export type {

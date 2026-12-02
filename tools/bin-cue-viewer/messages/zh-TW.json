@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "選擇檔案",
+  "dropFiles": "將檔案拖放至此",
+  "replaceFiles": "開啟其他映像檔",
+  "addFiles": "加入檔案",
+  "working": "正在讀取檔案…",
+  "discContents": "光碟內容",
+  "root": "根資料夾",
+  "empty": "此資料夾是空的。",
+  "download": "下載",
+  "unsupportedFile": "請選擇所列格式的檔案。",
+  "missingBin": "請加入 CUE 檔案中指定的資料檔案：",
+  "ambiguousInput": "請一次選擇一個光碟映像檔。",
+  "unsupportedFilesystem": "此資料軌不含受支援的 ISO 9660 或 UDF 檔案系統。",
+  "invalidImage": "無法將此檔案讀取為光碟映像檔。請嘗試其他映像檔或加入配套檔案。",
+  "operationFailed": "操作未能完成，請重試。"
+}

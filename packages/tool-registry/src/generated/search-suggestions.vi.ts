@@ -334,6 +334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Trình xem BIN và CUE",
+    slug: "bin-cue-viewer",
+  },
+  {
+    category: "developer",
     name: "So sánh tệp nhị phân",
     slug: "binary-file-comparison",
   },

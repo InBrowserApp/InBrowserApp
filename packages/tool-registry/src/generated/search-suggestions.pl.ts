@@ -334,6 +334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Przeglądarka obrazów BIN i CUE",
+    slug: "bin-cue-viewer",
+  },
+  {
+    category: "developer",
     name: "Porównywanie plików binarnych",
     slug: "binary-file-comparison",
   },

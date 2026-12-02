@@ -6074,6 +6074,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bin-cue-viewer",
+    language: "ar",
+  },
+  {
+    slug: "bin-cue-viewer",
+    language: "de",
+  },
+  {
+    slug: "bin-cue-viewer",
+    language: "en",
+  },
+  {
+    slug: "bin-cue-viewer",
+    language: "es",
+  },
+  {
+    slug: "bin-cue-viewer",
+    language: "fr",
+  },
+  {
+    slug: "bin-cue-viewer",
+    language: "he",
+  },
+  {
+    slug: "bin-cue-viewer",
+    language: "hi",
+  },
+  {
+    slug: "bin-cue-viewer",
+    language: "id",
+  },
+  {
+    slug: "bin-cue-viewer",
+    language: "it",
+  },
+  {
+    slug: "bin-cue-viewer",
+    language: "ja",
+  },
+  {
+    slug: "bin-cue-viewer",
+    language: "ko",
+  },
+  {
+    slug: "bin-cue-viewer",
+    language: "ms",
+  },
+  {
+    slug: "bin-cue-viewer",
+    language: "nl",
+  },
+  {
+    slug: "bin-cue-viewer",
+    language: "no",
+  },
+  {
+    slug: "bin-cue-viewer",
+    language: "pl",
+  },
+  {
+    slug: "bin-cue-viewer",
+    language: "pt",
+  },
+  {
+    slug: "bin-cue-viewer",
+    language: "ru",
+  },
+  {
+    slug: "bin-cue-viewer",
+    language: "sv",
+  },
+  {
+    slug: "bin-cue-viewer",
+    language: "th",
+  },
+  {
+    slug: "bin-cue-viewer",
+    language: "tr",
+  },
+  {
+    slug: "bin-cue-viewer",
+    language: "vi",
+  },
+  {
+    slug: "bin-cue-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "bin-cue-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "binary-file-comparison",
     language: "ar",
   },

@@ -1,5 +1,6 @@
 import {
   cookedSector,
+  inferLayouts,
   mode1Raw,
   mode2Raw,
   mode2StripSync,
@@ -14,10 +15,10 @@ import {
   SECTOR_SIZE,
   utf8,
 } from "./source"
-import { openDiscVolume } from "./volume"
+import { openDiscVolume, volumeIfReadable } from "./volume"
 
 import type { SectorLayout } from "./cd-track"
-import type { DiscSource, DiscVolume } from "./source"
+import type { DiscSource } from "./source"
 
 type MdfTrack = {
   start: number
@@ -81,34 +82,6 @@ function absoluteTrackSource(
       return source.blob(offset - start, length)
     },
   }
-}
-
-async function volumeIfReadable(open: () => Promise<DiscVolume | undefined>) {
-  try {
-    const volume = await open()
-    if (!volume) return undefined
-    // Test the root so a bad candidate or an older unavailable session can be skipped.
-    const root = await volume.root.list()
-    return { ...volume, root: { ...volume.root, list: async () => root } }
-  } catch (error) {
-    if (!(error instanceof DiscError) && !(error instanceof RangeError))
-      throw error
-    return undefined
-  }
-}
-
-async function inferLayouts(image: DiscSource) {
-  if (image.size < 16) return []
-  const header = await image.read(0, 16)
-  const rawSync =
-    header[0] === 0 &&
-    header[11] === 0 &&
-    header.subarray(1, 11).every((byte) => byte === 255)
-  if (rawSync && (header[15] === 1 || header[15] === 2)) {
-    const layout = header[15] === 1 ? mode1Raw : mode2Raw
-    return [layout, { ...layout, stride: 2448 }]
-  }
-  return [cookedSector, mode2StripSync]
 }
 
 async function readMds(file: Blob, payloadSize: number) {

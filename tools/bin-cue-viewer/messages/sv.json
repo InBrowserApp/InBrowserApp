@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "Välj filer",
+  "dropFiles": "Släpp filerna här",
+  "replaceFiles": "Öppna en annan avbild",
+  "addFiles": "Lägg till filer",
+  "working": "Läser filen…",
+  "discContents": "Skivans innehåll",
+  "root": "Rotmapp",
+  "empty": "Mappen är tom.",
+  "download": "Ladda ner",
+  "unsupportedFile": "Välj en fil i något av formaten som anges.",
+  "missingBin": "Lägg till datafilerna som anges i CUE-filen:",
+  "ambiguousInput": "Välj en skivavbild i taget.",
+  "unsupportedFilesystem": "Dataspåret innehåller inget ISO 9660- eller UDF-filsystem som stöds.",
+  "invalidImage": "Filen kunde inte läsas som en skivavbild. Prova en annan avbild eller lägg till den tillhörande filen.",
+  "operationFailed": "Åtgärden kunde inte slutföras. Försök igen."
+}

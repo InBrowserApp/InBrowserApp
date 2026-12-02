@@ -112,11 +112,10 @@ export function DiscImageViewer({
         (file) => !formats.some((ext) => file.name.toLowerCase().endsWith(ext))
       )
     ) {
-      setBrowser((current) => ({
+      return setBrowser((current) => ({
         ...current,
         issue: { ...current.issue, message: messages.unsupportedFile },
       }))
-      return
     }
     activeImage.current = { read: 0 }
     setDownloading(undefined)
@@ -156,6 +155,7 @@ export function DiscImageViewer({
     <div className="flex flex-col gap-4">
       <FileDropPicker
         name={files.map(({ name }) => name).join(" · ")}
+        compactName
         accept={accept}
         formats={formats.join(", ")}
         icon={Disc3}
@@ -180,7 +180,9 @@ export function DiscImageViewer({
       )}
       {error && (
         <Alert variant={issue?.addFiles ? "default" : "destructive"}>
-          <AlertDescription>{error}</AlertDescription>
+          <AlertDescription className="min-w-0 text-start wrap-anywhere">
+            {error}
+          </AlertDescription>
         </Alert>
       )}
       {location && (
@@ -208,11 +210,7 @@ export function DiscImageViewer({
                   const path = location.path.slice(0, index + 1)
                   return (
                     <li key={index} className="flex min-w-0 items-center gap-1">
-                      {index > 0 && (
-                        <span aria-hidden className="opacity-60">
-                          /
-                        </span>
-                      )}
+                      {index > 0 && <span aria-hidden>/</span>}
                       {index === location.path.length - 1 ? (
                         <span
                           aria-current="location"
