@@ -2359,6 +2359,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF Booklet & Pages per Sheet",
+    slug: "pdf-booklet-pages-per-sheet",
+  },
+  {
+    category: "pdf",
     name: "PDF Bookmark Editor",
     slug: "pdf-bookmark-editor",
   },

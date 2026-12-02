@@ -2359,6 +2359,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Livreto PDF e páginas por folha",
+    slug: "pdf-booklet-pages-per-sheet",
+  },
+  {
+    category: "pdf",
     name: "Editor de marcadores de PDF",
     slug: "pdf-bookmark-editor",
   },

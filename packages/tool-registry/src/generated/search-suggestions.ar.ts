@@ -2359,6 +2359,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "كتيّب PDF وصفحات متعددة في ورقة واحدة",
+    slug: "pdf-booklet-pages-per-sheet",
+  },
+  {
+    category: "pdf",
     name: "محرر الإشارات المرجعية لملفات PDF",
     slug: "pdf-bookmark-editor",
   },

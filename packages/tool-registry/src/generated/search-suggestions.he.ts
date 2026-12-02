@@ -2359,6 +2359,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "חוברת PDF וכמה עמודים בגיליון",
+    slug: "pdf-booklet-pages-per-sheet",
+  },
+  {
+    category: "pdf",
     name: "עורך סימניות PDF",
     slug: "pdf-bookmark-editor",
   },

@@ -61666,6 +61666,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["scrypt-key-derivation"],
   },
   {
+    slug: "pdf-booklet-pages-per-sheet",
+    category: "pdf",
+    icon: "book-open",
+    tags: [
+      "pdf",
+      "booklet",
+      "pages per sheet",
+      "n-up",
+      "imposition",
+      "printing",
+      "handouts",
+    ],
+    locales: {
+      ar: {
+        name: "كتيّب PDF وصفحات متعددة في ورقة واحدة",
+        description:
+          "رتّب صفحات PDF على هيئة كتيّب يُطوى بعد الطباعة، أو ضع 2 أو 4 أو 6 أو 9 صفحات في كل ورقة. عاين النتيجة ونزّل ملف PDF جاهزًا للطباعة من متصفحك.",
+      },
+      de: {
+        name: "PDF-Broschüre und Seiten pro Blatt",
+        description:
+          "Ordne PDF-Seiten für eine gefaltete Broschüre an oder platziere 2, 4, 6 oder 9 Seiten pro Blatt. Prüfe das Layout in der Vorschau und lade die druckfertige PDF im Browser herunter.",
+      },
+      en: {
+        name: "PDF Booklet & Pages per Sheet",
+        description:
+          "Arrange PDF pages in booklet order for folding, or fit 2, 4, 6, or 9 pages per sheet. Preview and download the print-ready PDF in your browser.",
+      },
+      es: {
+        name: "Folleto PDF y páginas por hoja",
+        description:
+          "Ordena las páginas de un PDF para plegar un folleto o coloca 2, 4, 6 o 9 páginas por hoja. Revisa la vista previa y descarga el PDF listo para imprimir desde tu navegador.",
+      },
+      fr: {
+        name: "Livret PDF et pages par feuille",
+        description:
+          "Disposez les pages d’un PDF dans l’ordre d’un livret à plier ou placez 2, 4, 6 ou 9 pages par feuille. Vérifiez l’aperçu et téléchargez le PDF prêt à imprimer depuis votre navigateur.",
+      },
+      he: {
+        name: "חוברת PDF וכמה עמודים בגיליון",
+        description:
+          "סדרו עמודי PDF להדפסת חוברת מתקפלת, או מקמו 2, 4, 6 או 9 עמודים בגיליון אחד. בדקו את התצוגה המקדימה והורידו מהדפדפן PDF מוכן להדפסה.",
+      },
+      hi: {
+        name: "PDF बुकलेट और एक शीट पर कई पेज",
+        description:
+          "PDF पेजों को मोड़कर बुकलेट बनाने के क्रम में रखें या हर शीट पर 2, 4, 6 या 9 पेज रखें। प्रीव्यू देखें और प्रिंट के लिए तैयार PDF ब्राउज़र में डाउनलोड करें।",
+      },
+      id: {
+        name: "Buklet PDF dan Halaman per Lembar",
+        description:
+          "Susun halaman PDF menjadi buklet lipat, atau tempatkan 2, 4, 6, atau 9 halaman per lembar. Lihat pratinjau dan unduh PDF siap cetak dari browser.",
+      },
+      it: {
+        name: "Opuscolo PDF e più pagine per foglio",
+        description:
+          "Disponi le pagine di un PDF nell’ordine di un opuscolo da piegare oppure inserisci 2, 4, 6 o 9 pagine per foglio. Controlla l’anteprima e scarica il PDF pronto per la stampa dal browser.",
+      },
+      ja: {
+        name: "PDFの冊子・集約印刷",
+        description:
+          "折って冊子にできる順番にPDFのページを並べたり、用紙1枚に2、4、6、9ページを割り付けたりできます。プレビューを確認し、印刷用PDFをブラウザーからダウンロードできます。",
+      },
+      ko: {
+        name: "PDF 소책자 및 모아 찍기",
+        description:
+          "접어서 소책자를 만들 수 있게 PDF 페이지를 배치하거나 용지 한 장에 2, 4, 6, 9페이지를 모아 넣으세요. 브라우저에서 미리 보고 인쇄용 PDF를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Buku Kecil PDF dan Halaman Setiap Helaian",
+        description:
+          "Susun halaman PDF menjadi buku kecil lipat atau letakkan 2, 4, 6 atau 9 halaman pada setiap helaian. Pratonton dan muat turun PDF sedia cetak dalam pelayar.",
+      },
+      nl: {
+        name: "PDF-boekje en pagina’s per vel",
+        description:
+          "Zet PDF-pagina’s in de juiste volgorde voor een vouwboekje of plaats 2, 4, 6 of 9 pagina’s per vel. Bekijk de indeling en download de drukklare PDF in je browser.",
+      },
+      no: {
+        name: "PDF-hefte og sider per ark",
+        description:
+          "Ordne PDF-sider til et brettet hefte, eller plasser 2, 4, 6 eller 9 sider per ark. Forhåndsvis oppsettet og last ned en utskriftsklar PDF i nettleseren.",
+      },
+      pl: {
+        name: "Broszura PDF i kilka stron na arkuszu",
+        description:
+          "Ułóż strony PDF do wydruku i złożenia broszury lub rozmieść 2, 4, 6 albo 9 stron na arkuszu. Sprawdź podgląd i pobierz PDF gotowy do druku w przeglądarce.",
+      },
+      pt: {
+        name: "Livreto PDF e páginas por folha",
+        description:
+          "Organize as páginas de um PDF para montar um livreto dobrável ou coloque 2, 4, 6 ou 9 páginas por folha. Confira a prévia e baixe o PDF pronto para impressão no navegador.",
+      },
+      ru: {
+        name: "Брошюра PDF и несколько страниц на листе",
+        description:
+          "Расположите страницы PDF для печати и сгиба брошюры или разместите 2, 4, 6 или 9 страниц на листе. Проверьте макет и скачайте готовый к печати PDF прямо в браузере.",
+      },
+      sv: {
+        name: "PDF-häfte och sidor per ark",
+        description:
+          "Ordna PDF-sidor för ett vikt häfte eller placera 2, 4, 6 eller 9 sidor per ark. Förhandsgranska utskriftslayouten och ladda ner den utskriftsklara PDF-filen i webbläsaren.",
+      },
+      th: {
+        name: "ทำ PDF เป็นหนังสือเล่มเล็กและจัดหลายหน้าต่อแผ่น",
+        description:
+          "จัดหน้าจาก PDF สำหรับพับเป็นหนังสือเล่มเล็ก หรือวาง 2, 4, 6 หรือ 9 หน้าต่อแผ่น ดูตัวอย่างและดาวน์โหลด PDF พร้อมพิมพ์ได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "PDF Kitapçık ve Yaprakta Çoklu Sayfa",
+        description:
+          "PDF sayfalarını katlanabilir kitapçık düzeninde sıralayın veya bir yaprağa 2, 4, 6 ya da 9 sayfa yerleştirin. Baskıya hazır PDF’yi tarayıcınızda önizleyip indirin.",
+      },
+      vi: {
+        name: "Dàn trang PDF để in tập sách hoặc nhiều trang mỗi tờ",
+        description:
+          "Xếp các trang PDF theo thứ tự để gấp thành tập sách, hoặc đặt 2, 4, 6 hay 9 trang trên mỗi tờ giấy. Xem trước và tải PDF để in ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "PDF 小册子与多页拼版",
+        description:
+          "把 PDF 排成可折叠的小册子，或在每张纸上排入 2、4、6 或 9 页。在浏览器中预览排版并下载打印用的 PDF。",
+      },
+      "zh-TW": {
+        name: "PDF 小冊子與多頁拼版",
+        description:
+          "將 PDF 排成可對折的小冊子，或在每張紙排入 2、4、6 或 9 頁。在瀏覽器中預覽版面並下載供列印的 PDF。",
+      },
+    },
+    relatedGroups: ["pdf-page-editing"],
+    relatedTools: ["resize-pdf-pages", "crop-pdf", "pdf-page-organizer"],
+  },
+  {
     slug: "pdf-bookmark-editor",
     category: "pdf",
     icon: "bookmark",
@@ -153625,6 +153758,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["password-key-derivation"],
     relatedTools: ["scrypt-key-derivation"],
+  },
+  "pdf-booklet-pages-per-sheet": {
+    slug: "pdf-booklet-pages-per-sheet",
+    category: "pdf",
+    icon: "book-open",
+    tags: [
+      "pdf",
+      "booklet",
+      "pages per sheet",
+      "n-up",
+      "imposition",
+      "printing",
+      "handouts",
+    ],
+    locales: {
+      ar: {
+        name: "كتيّب PDF وصفحات متعددة في ورقة واحدة",
+        description:
+          "رتّب صفحات PDF على هيئة كتيّب يُطوى بعد الطباعة، أو ضع 2 أو 4 أو 6 أو 9 صفحات في كل ورقة. عاين النتيجة ونزّل ملف PDF جاهزًا للطباعة من متصفحك.",
+      },
+      de: {
+        name: "PDF-Broschüre und Seiten pro Blatt",
+        description:
+          "Ordne PDF-Seiten für eine gefaltete Broschüre an oder platziere 2, 4, 6 oder 9 Seiten pro Blatt. Prüfe das Layout in der Vorschau und lade die druckfertige PDF im Browser herunter.",
+      },
+      en: {
+        name: "PDF Booklet & Pages per Sheet",
+        description:
+          "Arrange PDF pages in booklet order for folding, or fit 2, 4, 6, or 9 pages per sheet. Preview and download the print-ready PDF in your browser.",
+      },
+      es: {
+        name: "Folleto PDF y páginas por hoja",
+        description:
+          "Ordena las páginas de un PDF para plegar un folleto o coloca 2, 4, 6 o 9 páginas por hoja. Revisa la vista previa y descarga el PDF listo para imprimir desde tu navegador.",
+      },
+      fr: {
+        name: "Livret PDF et pages par feuille",
+        description:
+          "Disposez les pages d’un PDF dans l’ordre d’un livret à plier ou placez 2, 4, 6 ou 9 pages par feuille. Vérifiez l’aperçu et téléchargez le PDF prêt à imprimer depuis votre navigateur.",
+      },
+      he: {
+        name: "חוברת PDF וכמה עמודים בגיליון",
+        description:
+          "סדרו עמודי PDF להדפסת חוברת מתקפלת, או מקמו 2, 4, 6 או 9 עמודים בגיליון אחד. בדקו את התצוגה המקדימה והורידו מהדפדפן PDF מוכן להדפסה.",
+      },
+      hi: {
+        name: "PDF बुकलेट और एक शीट पर कई पेज",
+        description:
+          "PDF पेजों को मोड़कर बुकलेट बनाने के क्रम में रखें या हर शीट पर 2, 4, 6 या 9 पेज रखें। प्रीव्यू देखें और प्रिंट के लिए तैयार PDF ब्राउज़र में डाउनलोड करें।",
+      },
+      id: {
+        name: "Buklet PDF dan Halaman per Lembar",
+        description:
+          "Susun halaman PDF menjadi buklet lipat, atau tempatkan 2, 4, 6, atau 9 halaman per lembar. Lihat pratinjau dan unduh PDF siap cetak dari browser.",
+      },
+      it: {
+        name: "Opuscolo PDF e più pagine per foglio",
+        description:
+          "Disponi le pagine di un PDF nell’ordine di un opuscolo da piegare oppure inserisci 2, 4, 6 o 9 pagine per foglio. Controlla l’anteprima e scarica il PDF pronto per la stampa dal browser.",
+      },
+      ja: {
+        name: "PDFの冊子・集約印刷",
+        description:
+          "折って冊子にできる順番にPDFのページを並べたり、用紙1枚に2、4、6、9ページを割り付けたりできます。プレビューを確認し、印刷用PDFをブラウザーからダウンロードできます。",
+      },
+      ko: {
+        name: "PDF 소책자 및 모아 찍기",
+        description:
+          "접어서 소책자를 만들 수 있게 PDF 페이지를 배치하거나 용지 한 장에 2, 4, 6, 9페이지를 모아 넣으세요. 브라우저에서 미리 보고 인쇄용 PDF를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Buku Kecil PDF dan Halaman Setiap Helaian",
+        description:
+          "Susun halaman PDF menjadi buku kecil lipat atau letakkan 2, 4, 6 atau 9 halaman pada setiap helaian. Pratonton dan muat turun PDF sedia cetak dalam pelayar.",
+      },
+      nl: {
+        name: "PDF-boekje en pagina’s per vel",
+        description:
+          "Zet PDF-pagina’s in de juiste volgorde voor een vouwboekje of plaats 2, 4, 6 of 9 pagina’s per vel. Bekijk de indeling en download de drukklare PDF in je browser.",
+      },
+      no: {
+        name: "PDF-hefte og sider per ark",
+        description:
+          "Ordne PDF-sider til et brettet hefte, eller plasser 2, 4, 6 eller 9 sider per ark. Forhåndsvis oppsettet og last ned en utskriftsklar PDF i nettleseren.",
+      },
+      pl: {
+        name: "Broszura PDF i kilka stron na arkuszu",
+        description:
+          "Ułóż strony PDF do wydruku i złożenia broszury lub rozmieść 2, 4, 6 albo 9 stron na arkuszu. Sprawdź podgląd i pobierz PDF gotowy do druku w przeglądarce.",
+      },
+      pt: {
+        name: "Livreto PDF e páginas por folha",
+        description:
+          "Organize as páginas de um PDF para montar um livreto dobrável ou coloque 2, 4, 6 ou 9 páginas por folha. Confira a prévia e baixe o PDF pronto para impressão no navegador.",
+      },
+      ru: {
+        name: "Брошюра PDF и несколько страниц на листе",
+        description:
+          "Расположите страницы PDF для печати и сгиба брошюры или разместите 2, 4, 6 или 9 страниц на листе. Проверьте макет и скачайте готовый к печати PDF прямо в браузере.",
+      },
+      sv: {
+        name: "PDF-häfte och sidor per ark",
+        description:
+          "Ordna PDF-sidor för ett vikt häfte eller placera 2, 4, 6 eller 9 sidor per ark. Förhandsgranska utskriftslayouten och ladda ner den utskriftsklara PDF-filen i webbläsaren.",
+      },
+      th: {
+        name: "ทำ PDF เป็นหนังสือเล่มเล็กและจัดหลายหน้าต่อแผ่น",
+        description:
+          "จัดหน้าจาก PDF สำหรับพับเป็นหนังสือเล่มเล็ก หรือวาง 2, 4, 6 หรือ 9 หน้าต่อแผ่น ดูตัวอย่างและดาวน์โหลด PDF พร้อมพิมพ์ได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "PDF Kitapçık ve Yaprakta Çoklu Sayfa",
+        description:
+          "PDF sayfalarını katlanabilir kitapçık düzeninde sıralayın veya bir yaprağa 2, 4, 6 ya da 9 sayfa yerleştirin. Baskıya hazır PDF’yi tarayıcınızda önizleyip indirin.",
+      },
+      vi: {
+        name: "Dàn trang PDF để in tập sách hoặc nhiều trang mỗi tờ",
+        description:
+          "Xếp các trang PDF theo thứ tự để gấp thành tập sách, hoặc đặt 2, 4, 6 hay 9 trang trên mỗi tờ giấy. Xem trước và tải PDF để in ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "PDF 小册子与多页拼版",
+        description:
+          "把 PDF 排成可折叠的小册子，或在每张纸上排入 2、4、6 或 9 页。在浏览器中预览排版并下载打印用的 PDF。",
+      },
+      "zh-TW": {
+        name: "PDF 小冊子與多頁拼版",
+        description:
+          "將 PDF 排成可對折的小冊子，或在每張紙排入 2、4、6 或 9 頁。在瀏覽器中預覽版面並下載供列印的 PDF。",
+      },
+    },
+    relatedGroups: ["pdf-page-editing"],
+    relatedTools: ["resize-pdf-pages", "crop-pdf", "pdf-page-organizer"],
   },
   "pdf-bookmark-editor": {
     slug: "pdf-bookmark-editor",

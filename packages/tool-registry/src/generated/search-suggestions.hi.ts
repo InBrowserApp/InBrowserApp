@@ -2359,6 +2359,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF बुकलेट और एक शीट पर कई पेज",
+    slug: "pdf-booklet-pages-per-sheet",
+  },
+  {
+    category: "pdf",
     name: "PDF बुकमार्क एडिटर",
     slug: "pdf-bookmark-editor",
   },

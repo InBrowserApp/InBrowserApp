@@ -1,3 +1,4 @@
+import { appearanceTransform } from "@workspace/pdf-reader/appearance"
 import type { PDFContext, PDFObject, PDFPage } from "pdf-lib"
 import { intersectBoxes, orderedBox, type Rectangle } from "./core/layout"
 import type { PdfEngine } from "./types"
@@ -9,46 +10,18 @@ function clipAppearance(
   visible: Rectangle,
   engine: PdfEngine
 ) {
-  const {
-    PDFArray,
-    PDFName,
-    PDFNumber,
-    PDFStream,
-    concatTransformationMatrix,
-    drawObject,
-  } = engine
+  const { PDFName, PDFStream, concatTransformationMatrix, drawObject } = engine
   const stream = context.lookup(object)
   if (!(stream instanceof PDFStream)) return object
-  const box = stream.dict.lookupMaybe(PDFName.of("BBox"), PDFArray)
-  if (!box) return object
-  const { x, y, width, height } = orderedBox(box.asRectangle())
-  const matrix = stream.dict.lookupMaybe(PDFName.of("Matrix"), PDFArray)
-  const [a = 1, b = 0, c = 0, d = 1, e = 0, f = 0] =
-    matrix
-      ?.asArray()
-      .map((value) => context.lookup(value, PDFNumber).asNumber()) ?? []
-  const transformedWidth = Math.abs(a * width) + Math.abs(c * height)
-  const transformedHeight = Math.abs(b * width) + Math.abs(d * height)
-  if (!transformedWidth || !transformedHeight) return object
-  const left =
-    a * x + c * y + e + Math.min(0, a * width) + Math.min(0, c * height)
-  const bottom =
-    b * x + d * y + f + Math.min(0, b * width) + Math.min(0, d * height)
-  const sx = original.width / transformedWidth
-  const sy = original.height / transformedHeight
+  const transform = appearanceTransform(context, stream, original, engine)
+  if (!transform) return object
+  const { sx, sy, tx, ty } = transform
   // Map the original appearance into page coordinates, then use the
   // replacement form's bounding box to keep only the visible portion.
   const source = context.getObjectRef(stream) ?? context.register(stream)
   const wrapper = context.formXObject(
     [
-      concatTransformationMatrix(
-        sx,
-        0,
-        0,
-        sy,
-        original.x - visible.x - sx * left,
-        original.y - visible.y - sy * bottom
-      ),
+      concatTransformationMatrix(sx, 0, 0, sy, tx - visible.x, ty - visible.y),
       drawObject(PDFName.of("Source")),
     ],
     {

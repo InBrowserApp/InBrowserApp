@@ -2359,6 +2359,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Opuscolo PDF e più pagine per foglio",
+    slug: "pdf-booklet-pages-per-sheet",
+  },
+  {
+    category: "pdf",
     name: "Editor di segnalibri PDF",
     slug: "pdf-bookmark-editor",
   },

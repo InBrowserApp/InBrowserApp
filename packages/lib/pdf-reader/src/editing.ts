@@ -24,11 +24,15 @@ export async function openEditablePdf(file: File, signal: AbortSignal) {
 
 export async function renderEditablePage(
   page: PDFPageProxy,
-  signal: AbortSignal
+  signal: AbortSignal,
+  {
+    maxEdge = 1200,
+    intent = "display",
+  }: { maxEdge?: number; intent?: "display" | "print" } = {}
 ) {
   signal.throwIfAborted()
   const view = page.getViewport({ scale: 1 })
-  const scale = Math.min(2, 1200 / Math.max(view.width, view.height))
+  const scale = Math.min(2, maxEdge / Math.max(view.width, view.height))
   const canvas = document.createElement("canvas")
   canvas.width = Math.max(1, Math.round(view.width * scale))
   canvas.height = Math.max(1, Math.round(view.height * scale))
@@ -39,6 +43,7 @@ export async function renderEditablePage(
     viewport: view,
     transform: [1 / horizontal, 0, 0, 1 / vertical, 0, 0],
     background: "#fff",
+    intent,
   })
   const cancel = () => task.cancel()
   signal.addEventListener("abort", cancel, { once: true })
@@ -49,5 +54,73 @@ export async function renderEditablePage(
   } finally {
     signal.removeEventListener("abort", cancel)
     page.cleanup()
+  }
+}
+
+export async function renderAnnotationPng(
+  page: PDFPageProxy,
+  ids: ReadonlySet<string>,
+  signal: AbortSignal,
+  options: Pick<
+    Parameters<PDFPageProxy["render"]>[0],
+    "intent" | "annotationMode"
+  >
+) {
+  const { OPS } = await import("pdfjs-dist")
+  signal.throwIfAborted()
+  const size = page.getViewport({ scale: 1, rotation: 0 })
+  const scale = Math.min(
+    3,
+    8192 / Math.max(size.width, size.height),
+    Math.sqrt(16_000_000 / (size.width * size.height))
+  )
+  const viewport = page.getViewport({ scale, rotation: 0 })
+  const canvas = document.createElement("canvas")
+  canvas.width = Math.ceil(viewport.width)
+  canvas.height = Math.ceil(viewport.height)
+  const canvasContext = canvas.getContext("2d", { alpha: true })
+  if (!canvasContext) throw new Error("Could not create an annotation layer")
+  let insideAnnotation = false
+  try {
+    const task = page.render({
+      ...options,
+      canvas: null,
+      canvasContext,
+      viewport,
+      transform: [
+        canvas.width / viewport.width,
+        0,
+        0,
+        canvas.height / viewport.height,
+        0,
+        0,
+      ],
+      background: "transparent",
+      operationsFilter: (index, { fnArray, argsArray }) => {
+        if (fnArray[index] === OPS.beginAnnotation) {
+          insideAnnotation = ids.has(argsArray[index][0])
+        }
+        const include = insideAnnotation
+        if (fnArray[index] === OPS.endAnnotation) insideAnnotation = false
+        return include
+      },
+    })
+    const cancel = () => task.cancel()
+    signal.addEventListener("abort", cancel, { once: true })
+    try {
+      await task.promise
+      signal.throwIfAborted()
+    } finally {
+      signal.removeEventListener("abort", cancel)
+    }
+    const png = await new Promise<Blob>((resolve, reject) => {
+      canvas.toBlob((blob) => {
+        if (blob) resolve(blob)
+        else reject(new Error("Could not render annotations"))
+      }, "image/png")
+    })
+    return png.arrayBuffer()
+  } finally {
+    canvas.width = canvas.height = 0
   }
 }

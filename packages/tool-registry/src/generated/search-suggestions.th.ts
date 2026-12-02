@@ -2359,6 +2359,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "ทำ PDF เป็นหนังสือเล่มเล็กและจัดหลายหน้าต่อแผ่น",
+    slug: "pdf-booklet-pages-per-sheet",
+  },
+  {
+    category: "pdf",
     name: "เครื่องมือแก้ไขบุ๊กมาร์ก PDF",
     slug: "pdf-bookmark-editor",
   },

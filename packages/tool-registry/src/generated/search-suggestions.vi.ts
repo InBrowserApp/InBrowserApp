@@ -2359,6 +2359,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Dàn trang PDF để in tập sách hoặc nhiều trang mỗi tờ",
+    slug: "pdf-booklet-pages-per-sheet",
+  },
+  {
+    category: "pdf",
     name: "Trình chỉnh sửa dấu trang PDF",
     slug: "pdf-bookmark-editor",
   },
