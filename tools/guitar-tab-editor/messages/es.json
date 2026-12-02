@@ -1,0 +1,21 @@
+{
+  "play": "Reproducir",
+  "stop": "Detener",
+  "tempo": "Tempo (BPM)",
+  "tuning": "Afinación",
+  "standard": "Estándar",
+  "dropD": "Drop D",
+  "undo": "Deshacer",
+  "newTab": "Nueva tablatura",
+  "addBar": "Añadir compás",
+  "removeBar": "Eliminar último compás",
+  "copy": "Copiar tablatura",
+  "copied": "Tablatura copiada",
+  "copyError": "No se pudo copiar la tablatura. Descarga el archivo de texto.",
+  "download": "Descargar .txt",
+  "bar": "Compás {bar}",
+  "cell": "Compás {bar}, posición {step}, cuerda {string}",
+  "editHint": "Selecciona una celda e introduce un traste del 0 al 24. Usa las flechas para moverte y la tecla Supr para borrar una nota.",
+  "rhythm": "4/4 · Cuadrícula de corcheas",
+  "audioError": "No se pudo iniciar el audio. Pulsa Reproducir para volver a intentarlo."
+}

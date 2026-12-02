@@ -1,0 +1,21 @@
+{
+  "play": "Riproduci",
+  "stop": "Ferma",
+  "tempo": "Tempo (BPM)",
+  "tuning": "Accordatura",
+  "standard": "Standard",
+  "dropD": "Drop D",
+  "undo": "Annulla",
+  "newTab": "Nuova tablatura",
+  "addBar": "Aggiungi battuta",
+  "removeBar": "Elimina l’ultima battuta",
+  "copy": "Copia tablatura",
+  "copied": "Tablatura copiata",
+  "copyError": "Impossibile copiare la tablatura. Scarica il file di testo.",
+  "download": "Scarica .txt",
+  "bar": "Battuta {bar}",
+  "cell": "Battuta {bar}, posizione {step}, corda {string}",
+  "editHint": "Seleziona una cella e inserisci il numero del tasto da 0 a 24. Usa le frecce per spostarti o Canc per eliminare una nota.",
+  "rhythm": "4/4 · Griglia a ottavi",
+  "audioError": "Impossibile avviare l’audio. Premi Riproduci per riprovare."
+}

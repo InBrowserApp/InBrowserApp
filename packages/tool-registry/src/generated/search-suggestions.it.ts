@@ -1218,6 +1218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "guitar-chord-finder",
   },
   {
+    category: "music",
+    name: "Editor di tablature per chitarra",
+    slug: "guitar-tab-editor",
+  },
+  {
     category: "network",
     name: "Analizzatore di rete HAR",
     slug: "har-analyzer",

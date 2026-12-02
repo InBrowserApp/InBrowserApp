@@ -1,0 +1,21 @@
+{
+  "play": "Tocar",
+  "stop": "Parar",
+  "tempo": "Andamento (BPM)",
+  "tuning": "Afinação",
+  "standard": "Padrão",
+  "dropD": "Drop D",
+  "undo": "Desfazer",
+  "newTab": "Nova tablatura",
+  "addBar": "Adicionar compasso",
+  "removeBar": "Excluir último compasso",
+  "copy": "Copiar tablatura",
+  "copied": "Tablatura copiada",
+  "copyError": "Não foi possível copiar a tablatura. Baixe o arquivo de texto.",
+  "download": "Baixar .txt",
+  "bar": "Compasso {bar}",
+  "cell": "Compasso {bar}, posição {step}, corda {string}",
+  "editHint": "Selecione uma célula e digite um número de casa de 0 a 24. Use as setas para se mover ou Delete para apagar uma nota.",
+  "rhythm": "4/4 · Grade de colcheias",
+  "audioError": "Não foi possível iniciar o áudio. Pressione Tocar para tentar de novo."
+}

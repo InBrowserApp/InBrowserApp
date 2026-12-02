@@ -250,6 +250,7 @@
     "@tool/graphviz-dot-previewer": "workspace:*",
     "@tool/gross-margin-markup-calculator": "workspace:*",
     "@tool/guitar-chord-finder": "workspace:*",
+    "@tool/guitar-tab-editor": "workspace:*",
     "@tool/har-analyzer": "workspace:*",
     "@tool/har-sanitizer": "workspace:*",
     "@tool/hex-editor": "workspace:*",

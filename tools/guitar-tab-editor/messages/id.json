@@ -1,0 +1,21 @@
+{
+  "play": "Putar",
+  "stop": "Berhenti",
+  "tempo": "Tempo (BPM)",
+  "tuning": "Penyeteman",
+  "standard": "Standar",
+  "dropD": "Drop D",
+  "undo": "Urungkan",
+  "newTab": "Buat tab baru",
+  "addBar": "Tambah birama",
+  "removeBar": "Hapus birama terakhir",
+  "copy": "Salin tab",
+  "copied": "Tab disalin",
+  "copyError": "Tab gagal disalin. Unduh berkas teks sebagai gantinya.",
+  "download": "Unduh .txt",
+  "bar": "Birama {bar}",
+  "cell": "Birama {bar}, posisi {step}, senar {string}",
+  "editHint": "Ketuk sel dan masukkan nomor fret dari 0 hingga 24. Gunakan tombol panah untuk berpindah atau Delete untuk menghapus not.",
+  "rhythm": "4/4 · Setengah ketukan per kolom",
+  "audioError": "Suara tidak dapat diputar. Tekan Putar untuk mencoba lagi."
+}

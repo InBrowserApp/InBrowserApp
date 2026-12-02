@@ -1,0 +1,21 @@
+{
+  "play": "Afspelen",
+  "stop": "Stoppen",
+  "tempo": "Tempo (BPM)",
+  "tuning": "Stemming",
+  "standard": "Standaard",
+  "dropD": "Drop D",
+  "undo": "Ongedaan maken",
+  "newTab": "Nieuwe tabulatuur",
+  "addBar": "Maat toevoegen",
+  "removeBar": "Laatste maat verwijderen",
+  "copy": "Tabulatuur kopiëren",
+  "copied": "Tabulatuur gekopieerd",
+  "copyError": "Kopiëren is niet gelukt. Download het tekstbestand.",
+  "download": ".txt downloaden",
+  "bar": "Maat {bar}",
+  "cell": "Maat {bar}, positie {step}, snaar {string}",
+  "editHint": "Tik op een vakje en vul een fretnummer van 0 tot 24 in. Gebruik de pijltjestoetsen om te bewegen of Delete om een noot te wissen.",
+  "rhythm": "4/4 · Raster van achtste noten",
+  "audioError": "Het afspelen is niet gestart. Kies Afspelen om het opnieuw te proberen."
+}

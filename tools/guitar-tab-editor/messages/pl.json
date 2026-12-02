@@ -1,0 +1,21 @@
+{
+  "play": "Odtwórz",
+  "stop": "Zatrzymaj",
+  "tempo": "Tempo (BPM)",
+  "tuning": "Strój",
+  "standard": "Standardowy",
+  "dropD": "Drop D",
+  "undo": "Cofnij",
+  "newTab": "Nowa tabulatura",
+  "addBar": "Dodaj takt",
+  "removeBar": "Usuń ostatni takt",
+  "copy": "Skopiuj tabulaturę",
+  "copied": "Tabulatura skopiowana",
+  "copyError": "Nie udało się skopiować tabulatury. Pobierz plik tekstowy.",
+  "download": "Pobierz .txt",
+  "bar": "Takt {bar}",
+  "cell": "Takt {bar}, pozycja {step}, struna {string}",
+  "editHint": "Wybierz pole i wpisz numer progu od 0 do 24. Przechodź między polami strzałkami. Aby usunąć dźwięk, naciśnij Delete.",
+  "rhythm": "4/4 · Siatka ósemkowa",
+  "audioError": "Nie udało się uruchomić dźwięku. Wybierz Odtwórz, aby spróbować ponownie."
+}

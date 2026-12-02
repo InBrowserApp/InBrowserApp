@@ -1,0 +1,21 @@
+{
+  "play": "播放",
+  "stop": "停止",
+  "tempo": "速度（BPM）",
+  "tuning": "调弦",
+  "standard": "标准调弦",
+  "dropD": "Drop D",
+  "undo": "撤销",
+  "newTab": "新建六线谱",
+  "addBar": "添加小节",
+  "removeBar": "删除最后一小节",
+  "copy": "复制六线谱",
+  "copied": "已复制六线谱",
+  "copyError": "无法复制六线谱，可以改为下载文本文件。",
+  "download": "下载 .txt",
+  "bar": "第 {bar} 小节",
+  "cell": "第 {bar} 小节，第 {step} 格，第 {string} 弦",
+  "editHint": "点选格子并输入 0 到 24 的品位。用方向键移动，按 Delete 清除音符。",
+  "rhythm": "4/4 拍 · 八分音符网格",
+  "audioError": "无法播放声音，请点击「播放」重试。"
+}

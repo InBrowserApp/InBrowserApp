@@ -22358,6 +22358,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "guitar-tab-editor",
+    language: "ar",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "de",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "en",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "es",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "fr",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "he",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "hi",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "id",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "it",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "ja",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "ko",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "ms",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "nl",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "no",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "pl",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "pt",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "ru",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "sv",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "th",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "tr",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "vi",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "guitar-tab-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "har-analyzer",
     language: "ar",
   },

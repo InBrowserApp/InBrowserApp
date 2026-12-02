@@ -1,0 +1,21 @@
+{
+  "play": "Spela upp",
+  "stop": "Stoppa",
+  "tempo": "Tempo (BPM)",
+  "tuning": "Stämning",
+  "standard": "Standard",
+  "dropD": "Drop D",
+  "undo": "Ångra",
+  "newTab": "Ny tabulatur",
+  "addBar": "Lägg till takt",
+  "removeBar": "Ta bort sista takten",
+  "copy": "Kopiera tabulaturen",
+  "copied": "Tabulaturen har kopierats",
+  "copyError": "Det gick inte att kopiera tabulaturen. Ladda ner textfilen.",
+  "download": "Ladda ner .txt",
+  "bar": "Takt {bar}",
+  "cell": "Takt {bar}, position {step}, sträng {string}",
+  "editHint": "Tryck på en ruta och skriv ett bandnummer från 0 till 24. Flytta med piltangenterna och radera en ton med Delete.",
+  "rhythm": "4/4 · Rutnät för åttondelar",
+  "audioError": "Det gick inte att starta ljudet. Välj Spela upp för att försöka igen."
+}

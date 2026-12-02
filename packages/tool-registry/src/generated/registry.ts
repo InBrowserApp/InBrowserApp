@@ -31960,6 +31960,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["chromatic-tuner", "metronome"],
   },
   {
+    slug: "guitar-tab-editor",
+    category: "music",
+    icon: "guitar",
+    tags: [
+      "guitar tab",
+      "tablature",
+      "riff",
+      "fret",
+      "songwriting",
+      "six strings",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر تابات الغيتار",
+        description:
+          "دوّن ريفات الغيتار وكورداته على تابات من ستة أسطر، واستمع إليها بالسرعة التي تختارها، ثم انسخ التاب أو نزّله كملف نصي.",
+      },
+      de: {
+        name: "Gitarrentabulatur-Editor",
+        description:
+          "Schreibe Gitarrenriffs und Akkorde in einer sechslinigen Tabulatur, höre sie in deinem Tempo an und kopiere die Tabs oder lade sie als Textdatei herunter.",
+      },
+      en: {
+        name: "Guitar Tab Editor",
+        description:
+          "Write guitar riffs and chords on six-line tablature, hear them at your own tempo, and copy or download the tab as plain text.",
+      },
+      es: {
+        name: "Editor de tablaturas de guitarra",
+        description:
+          "Escribe riffs y acordes de guitarra en una tablatura de seis líneas, escúchalos al tempo que elijas y copia o descarga la tablatura como texto.",
+      },
+      fr: {
+        name: "Éditeur de tablatures de guitare",
+        description:
+          "Écrivez des riffs et des accords de guitare sur une tablature à six lignes, écoutez-les à votre tempo et copiez ou téléchargez la tablature au format texte.",
+      },
+      he: {
+        name: "עורך טאבים לגיטרה",
+        description:
+          "כתבו ריפים ואקורדים לגיטרה בטבלטורה בת שישה קווים. האזינו להם בקצב שבחרתם, ואז העתיקו או הורידו את הטאב כטקסט פשוט.",
+      },
+      hi: {
+        name: "गिटार टैब एडिटर",
+        description:
+          "छह लाइनों वाले गिटार टैब पर रिफ़ और कॉर्ड लिखें, अपनी पसंद के टेम्पो पर सुनें और टैब को सादे टेक्स्ट में कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Editor Tab Gitar",
+        description:
+          "Tulis riff dan akor pada tab gitar enam senar, dengarkan dengan tempo pilihan Anda, lalu salin atau unduh tab sebagai teks biasa.",
+      },
+      it: {
+        name: "Editor di tablature per chitarra",
+        description:
+          "Scrivi riff e accordi per chitarra su una tablatura a sei righe, ascoltali al tempo che preferisci e copia o scarica la tablatura in formato testo.",
+      },
+      ja: {
+        name: "ギタータブ譜エディター",
+        description:
+          "ギターのリフやコードを6線のTAB譜に書き込み、好きなテンポで試聴できます。タブ譜はテキストとしてコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "기타 타브 악보 편집기",
+        description:
+          "기타 리프와 코드를 6줄 타브 악보에 적고 원하는 템포로 들어보세요. 악보를 일반 텍스트로 복사하거나 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Tab Gitar",
+        description:
+          "Tulis rif dan kord pada tab gitar enam tali, dengar pada tempo pilihan anda, kemudian salin atau muat turun tab sebagai teks biasa.",
+      },
+      nl: {
+        name: "Editor voor gitaartabulatuur",
+        description:
+          "Schrijf gitaarriffs en akkoorden op zes lijnen, beluister ze op je eigen tempo en kopieer of download de tabulatuur als platte tekst.",
+      },
+      no: {
+        name: "Redigeringsverktøy for gitartabulatur",
+        description:
+          "Skriv gitarriff og akkorder på seks linjer, lytt i valgfritt tempo og kopier eller last ned tabulaturen som ren tekst.",
+      },
+      pl: {
+        name: "Edytor tabulatur gitarowych",
+        description:
+          "Zapisuj riffy i akordy na sześciu liniach tabulatury, odsłuchuj je w wybranym tempie i kopiuj lub pobieraj zapis jako zwykły tekst.",
+      },
+      pt: {
+        name: "Editor de tablaturas para violão e guitarra",
+        description:
+          "Escreva riffs e acordes em tablaturas de seis linhas para violão ou guitarra, ouça no andamento que preferir e copie ou baixe a tablatura como texto.",
+      },
+      ru: {
+        name: "Редактор гитарных табулатур",
+        description:
+          "Записывайте гитарные риффы и аккорды на шести линиях, слушайте их в выбранном темпе и копируйте или скачивайте табулатуру в виде обычного текста.",
+      },
+      sv: {
+        name: "Tabulaturredigerare för gitarr",
+        description:
+          "Skriv gitarriff och ackord på sex rader, lyssna i valfritt tempo och kopiera eller ladda ner tabulaturen som ren text.",
+      },
+      th: {
+        name: "โปรแกรมเขียนแท็บกีตาร์",
+        description:
+          "เขียนริฟฟ์และคอร์ดบนแท็บกีตาร์ 6 สาย ฟังในเทมโปที่ต้องการ แล้วคัดลอกหรือดาวน์โหลดแท็บเป็นไฟล์ข้อความ",
+      },
+      tr: {
+        name: "Gitar Tab Düzenleyici",
+        description:
+          "Gitar rifflerini ve akorlarını altı çizgili tablatüre yazın, istediğiniz tempoda dinleyin ve tabı düz metin olarak kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Trình soạn tab guitar",
+        description:
+          "Viết riff và hợp âm trên bản tab guitar sáu dây, nghe thử theo nhịp độ bạn chọn, rồi sao chép hoặc tải tab dưới dạng văn bản.",
+      },
+      "zh-CN": {
+        name: "吉他六线谱编辑器",
+        description:
+          "在线编写吉他六线谱，记录连复段（riff）和和弦，按自定速度试听，并复制或下载纯文本谱。",
+      },
+      "zh-TW": {
+        name: "吉他六線譜編輯器",
+        description:
+          "在線上編寫吉他六線譜，記下吉他樂句（riff）與和弦。自行調整速度試聽，並複製或下載純文字譜。",
+      },
+    },
+    relatedGroups: ["music-practice", "music-notation"],
+    relatedTools: ["guitar-chord-finder", "chromatic-tuner", "metronome"],
+  },
+  {
     slug: "har-analyzer",
     category: "network",
     icon: "network",
@@ -117809,6 +117941,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["music-practice"],
     relatedTools: ["chromatic-tuner", "metronome"],
+  },
+  "guitar-tab-editor": {
+    slug: "guitar-tab-editor",
+    category: "music",
+    icon: "guitar",
+    tags: [
+      "guitar tab",
+      "tablature",
+      "riff",
+      "fret",
+      "songwriting",
+      "six strings",
+    ],
+    locales: {
+      ar: {
+        name: "محرّر تابات الغيتار",
+        description:
+          "دوّن ريفات الغيتار وكورداته على تابات من ستة أسطر، واستمع إليها بالسرعة التي تختارها، ثم انسخ التاب أو نزّله كملف نصي.",
+      },
+      de: {
+        name: "Gitarrentabulatur-Editor",
+        description:
+          "Schreibe Gitarrenriffs und Akkorde in einer sechslinigen Tabulatur, höre sie in deinem Tempo an und kopiere die Tabs oder lade sie als Textdatei herunter.",
+      },
+      en: {
+        name: "Guitar Tab Editor",
+        description:
+          "Write guitar riffs and chords on six-line tablature, hear them at your own tempo, and copy or download the tab as plain text.",
+      },
+      es: {
+        name: "Editor de tablaturas de guitarra",
+        description:
+          "Escribe riffs y acordes de guitarra en una tablatura de seis líneas, escúchalos al tempo que elijas y copia o descarga la tablatura como texto.",
+      },
+      fr: {
+        name: "Éditeur de tablatures de guitare",
+        description:
+          "Écrivez des riffs et des accords de guitare sur une tablature à six lignes, écoutez-les à votre tempo et copiez ou téléchargez la tablature au format texte.",
+      },
+      he: {
+        name: "עורך טאבים לגיטרה",
+        description:
+          "כתבו ריפים ואקורדים לגיטרה בטבלטורה בת שישה קווים. האזינו להם בקצב שבחרתם, ואז העתיקו או הורידו את הטאב כטקסט פשוט.",
+      },
+      hi: {
+        name: "गिटार टैब एडिटर",
+        description:
+          "छह लाइनों वाले गिटार टैब पर रिफ़ और कॉर्ड लिखें, अपनी पसंद के टेम्पो पर सुनें और टैब को सादे टेक्स्ट में कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Editor Tab Gitar",
+        description:
+          "Tulis riff dan akor pada tab gitar enam senar, dengarkan dengan tempo pilihan Anda, lalu salin atau unduh tab sebagai teks biasa.",
+      },
+      it: {
+        name: "Editor di tablature per chitarra",
+        description:
+          "Scrivi riff e accordi per chitarra su una tablatura a sei righe, ascoltali al tempo che preferisci e copia o scarica la tablatura in formato testo.",
+      },
+      ja: {
+        name: "ギタータブ譜エディター",
+        description:
+          "ギターのリフやコードを6線のTAB譜に書き込み、好きなテンポで試聴できます。タブ譜はテキストとしてコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "기타 타브 악보 편집기",
+        description:
+          "기타 리프와 코드를 6줄 타브 악보에 적고 원하는 템포로 들어보세요. 악보를 일반 텍스트로 복사하거나 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Tab Gitar",
+        description:
+          "Tulis rif dan kord pada tab gitar enam tali, dengar pada tempo pilihan anda, kemudian salin atau muat turun tab sebagai teks biasa.",
+      },
+      nl: {
+        name: "Editor voor gitaartabulatuur",
+        description:
+          "Schrijf gitaarriffs en akkoorden op zes lijnen, beluister ze op je eigen tempo en kopieer of download de tabulatuur als platte tekst.",
+      },
+      no: {
+        name: "Redigeringsverktøy for gitartabulatur",
+        description:
+          "Skriv gitarriff og akkorder på seks linjer, lytt i valgfritt tempo og kopier eller last ned tabulaturen som ren tekst.",
+      },
+      pl: {
+        name: "Edytor tabulatur gitarowych",
+        description:
+          "Zapisuj riffy i akordy na sześciu liniach tabulatury, odsłuchuj je w wybranym tempie i kopiuj lub pobieraj zapis jako zwykły tekst.",
+      },
+      pt: {
+        name: "Editor de tablaturas para violão e guitarra",
+        description:
+          "Escreva riffs e acordes em tablaturas de seis linhas para violão ou guitarra, ouça no andamento que preferir e copie ou baixe a tablatura como texto.",
+      },
+      ru: {
+        name: "Редактор гитарных табулатур",
+        description:
+          "Записывайте гитарные риффы и аккорды на шести линиях, слушайте их в выбранном темпе и копируйте или скачивайте табулатуру в виде обычного текста.",
+      },
+      sv: {
+        name: "Tabulaturredigerare för gitarr",
+        description:
+          "Skriv gitarriff och ackord på sex rader, lyssna i valfritt tempo och kopiera eller ladda ner tabulaturen som ren text.",
+      },
+      th: {
+        name: "โปรแกรมเขียนแท็บกีตาร์",
+        description:
+          "เขียนริฟฟ์และคอร์ดบนแท็บกีตาร์ 6 สาย ฟังในเทมโปที่ต้องการ แล้วคัดลอกหรือดาวน์โหลดแท็บเป็นไฟล์ข้อความ",
+      },
+      tr: {
+        name: "Gitar Tab Düzenleyici",
+        description:
+          "Gitar rifflerini ve akorlarını altı çizgili tablatüre yazın, istediğiniz tempoda dinleyin ve tabı düz metin olarak kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Trình soạn tab guitar",
+        description:
+          "Viết riff và hợp âm trên bản tab guitar sáu dây, nghe thử theo nhịp độ bạn chọn, rồi sao chép hoặc tải tab dưới dạng văn bản.",
+      },
+      "zh-CN": {
+        name: "吉他六线谱编辑器",
+        description:
+          "在线编写吉他六线谱，记录连复段（riff）和和弦，按自定速度试听，并复制或下载纯文本谱。",
+      },
+      "zh-TW": {
+        name: "吉他六線譜編輯器",
+        description:
+          "在線上編寫吉他六線譜，記下吉他樂句（riff）與和弦。自行調整速度試聽，並複製或下載純文字譜。",
+      },
+    },
+    relatedGroups: ["music-practice", "music-notation"],
+    relatedTools: ["guitar-chord-finder", "chromatic-tuner", "metronome"],
   },
   "har-analyzer": {
     slug: "har-analyzer",
