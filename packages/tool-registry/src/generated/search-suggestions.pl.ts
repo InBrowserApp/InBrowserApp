@@ -1058,6 +1058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floor-plan-measurement",
   },
   {
+    category: "image",
+    name: "Symulator ogniskowej i kąta widzenia",
+    slug: "focal-length-simulator",
+  },
+  {
     category: "web",
     name: "Generator podzbiorów fontów",
     slug: "font-subset-generator",

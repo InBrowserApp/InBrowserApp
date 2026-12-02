@@ -27709,6 +27709,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["cad-measurement", "dxf-viewer", "dwg-to-pdf-converter"],
   },
   {
+    slug: "focal-length-simulator",
+    category: "image",
+    icon: "camera",
+    tags: [
+      "photography",
+      "focal length",
+      "field of view",
+      "angle of view",
+      "lens",
+      "crop factor",
+      "sensor",
+    ],
+    locales: {
+      ar: {
+        name: "محاكي البعد البؤري وزاوية الرؤية",
+        description:
+          "قارن تأطير الصورة عند استخدام أبعاد بؤرية وأحجام مستشعرات مختلفة. عاين الجزء الذي يظهر في الإطار واحسب زاوية الرؤية والبعد البؤري المكافئ على إطار 35 مم.",
+      },
+      de: {
+        name: "Simulator für Brennweite und Bildwinkel",
+        description:
+          "Vergleiche Bildausschnitte bei verschiedenen Brennweiten und Sensorformaten. Sieh dir den Ausschnitt an und berechne Bildwinkel und Kleinbildäquivalent.",
+      },
+      en: {
+        name: "Focal Length & Field of View Simulator",
+        description:
+          "Compare camera framing at different focal lengths and sensor sizes. Preview the crop and calculate the field of view and 35 mm equivalent focal length.",
+      },
+      es: {
+        name: "Simulador de distancia focal y ángulo de visión",
+        description:
+          "Compara el encuadre con distintas distancias focales y tamaños de sensor. Previsualiza el recorte y calcula el ángulo de visión y la distancia focal equivalente a 35 mm.",
+      },
+      fr: {
+        name: "Simulateur de focale et d’angle de champ",
+        description:
+          "Comparez le cadrage selon la focale et la taille du capteur. Visualisez le recadrage et calculez l’angle de champ et la focale équivalente en 35 mm.",
+      },
+      he: {
+        name: "סימולטור אורך מוקד וזווית ראייה",
+        description:
+          "השוו את המסגור באורכי מוקד ובגדלי חיישן שונים. ראו איזה חלק מהתמונה נכנס לפריים וחשבו את זווית הראייה ואת אורך המוקד השקול ל־35 מ״מ.",
+      },
+      hi: {
+        name: "फ़ोकल लेंथ और फ़ील्ड ऑफ़ व्यू सिम्युलेटर",
+        description:
+          "अलग-अलग फ़ोकल लेंथ और सेंसर आकारों पर कैमरे की फ़्रेमिंग की तुलना करें। क्रॉप का प्रीव्यू देखें और फ़ील्ड ऑफ़ व्यू व 35 मिमी के समतुल्य फ़ोकल लेंथ की गणना करें।",
+      },
+      id: {
+        name: "Simulator Panjang Fokus dan Sudut Pandang",
+        description:
+          "Bandingkan pembingkaian kamera dengan berbagai panjang fokus dan ukuran sensor. Lihat bagian gambar yang masuk bingkai, lalu hitung sudut pandang dan panjang fokus setara 35 mm.",
+      },
+      it: {
+        name: "Simulatore di lunghezza focale e angolo di campo",
+        description:
+          "Confronta l’inquadratura con focali e sensori diversi. Visualizza il ritaglio e calcola l’angolo di campo e la lunghezza focale equivalente nel formato 35 mm.",
+      },
+      ja: {
+        name: "焦点距離・画角シミュレーター",
+        description:
+          "焦点距離とセンサーサイズを変えて撮影範囲を比較。画面に収まる範囲をプレビューし、画角と35mm判換算焦点距離を確認できます。",
+      },
+      ko: {
+        name: "초점 거리와 화각 시뮬레이터",
+        description:
+          "렌즈 초점 거리와 센서 크기에 따라 사진에 담기는 범위를 비교하세요. 잘리는 영역을 미리 보고 화각과 35 mm 환산 초점 거리를 계산할 수 있습니다.",
+      },
+      ms: {
+        name: "Simulator Panjang Fokus dan Sudut Pandangan",
+        description:
+          "Bandingkan pembingkaian kamera pada pelbagai panjang fokus dan saiz sensor. Lihat bahagian imej yang kekal dalam bingkai, kemudian kira sudut pandangan dan panjang fokus setara 35 mm.",
+      },
+      nl: {
+        name: "Simulator voor brandpuntsafstand en beeldhoek",
+        description:
+          "Vergelijk de kadrering bij verschillende brandpuntsafstanden en sensorformaten. Bekijk de uitsnede en bereken de beeldhoek en de 35mm-equivalente brandpuntsafstand.",
+      },
+      no: {
+        name: "Simulator for brennvidde og bildevinkel",
+        description:
+          "Sammenlign bildeutsnitt ved ulike brennvidder og sensorformater. Forhåndsvis utsnittet og beregn bildevinkel og 35 mm-ekvivalent brennvidde.",
+      },
+      pl: {
+        name: "Symulator ogniskowej i kąta widzenia",
+        description:
+          "Porównaj kadry przy różnych ogniskowych i formatach matrycy. Zobacz podgląd kadru i oblicz kąt widzenia oraz ekwiwalent ogniskowej dla pełnej klatki.",
+      },
+      pt: {
+        name: "Simulador de distância focal e ângulo de visão",
+        description:
+          "Compare o enquadramento com diferentes distâncias focais e tamanhos de sensor. Veja o recorte e calcule o ângulo de visão e a distância focal equivalente em 35 mm.",
+      },
+      ru: {
+        name: "Симулятор фокусного расстояния и угла обзора",
+        description:
+          "Сравнивайте кадрирование при разных фокусных расстояниях и размерах матрицы. Оцените границы кадра и рассчитайте угол обзора и эквивалентное фокусное расстояние.",
+      },
+      sv: {
+        name: "Simulator för brännvidd och bildvinkel",
+        description:
+          "Jämför bildutsnitt vid olika brännvidder och sensorformat. Förhandsgranska utsnittet och beräkna bildvinkeln och den 35 mm-ekvivalenta brännvidden.",
+      },
+      th: {
+        name: "เครื่องมือจำลองทางยาวโฟกัสและมุมรับภาพ",
+        description:
+          "เปรียบเทียบกรอบภาพจากทางยาวโฟกัสและขนาดเซ็นเซอร์ต่าง ๆ ดูตัวอย่างส่วนที่อยู่ในกรอบ พร้อมคำนวณมุมรับภาพและทางยาวโฟกัสเทียบเท่า 35 มม.",
+      },
+      tr: {
+        name: "Odak Uzaklığı ve Görüş Açısı Simülatörü",
+        description:
+          "Farklı odak uzaklıkları ve sensör boyutlarıyla oluşan kadrajları karşılaştırın. Kadraja giren alanı görün, görüş açısını ve 35 mm eşdeğeri odak uzaklığını hesaplayın.",
+      },
+      vi: {
+        name: "Mô phỏng tiêu cự và góc nhìn",
+        description:
+          "So sánh khung hình ở các tiêu cự và kích thước cảm biến khác nhau. Xem trước vùng ảnh được giữ lại, tính góc nhìn và tiêu cự tương đương 35 mm.",
+      },
+      "zh-CN": {
+        name: "焦距与视角模拟器",
+        description:
+          "对比不同镜头焦距和传感器尺寸下的取景范围，预览画面裁切效果，并计算视角和 35 mm 等效焦距。",
+      },
+      "zh-TW": {
+        name: "焦距與視角模擬器",
+        description:
+          "比較不同鏡頭焦距與感光元件尺寸下的取景範圍，預覽畫面裁切效果，並計算視角和 35 mm 等效焦距。",
+      },
+    },
+    relatedGroups: ["photography-planning"],
+  },
+  {
     slug: "font-subset-generator",
     category: "web",
     icon: "case-sensitive",
@@ -114596,6 +114728,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["cad-drawings"],
     relatedTools: ["cad-measurement", "dxf-viewer", "dwg-to-pdf-converter"],
+  },
+  "focal-length-simulator": {
+    slug: "focal-length-simulator",
+    category: "image",
+    icon: "camera",
+    tags: [
+      "photography",
+      "focal length",
+      "field of view",
+      "angle of view",
+      "lens",
+      "crop factor",
+      "sensor",
+    ],
+    locales: {
+      ar: {
+        name: "محاكي البعد البؤري وزاوية الرؤية",
+        description:
+          "قارن تأطير الصورة عند استخدام أبعاد بؤرية وأحجام مستشعرات مختلفة. عاين الجزء الذي يظهر في الإطار واحسب زاوية الرؤية والبعد البؤري المكافئ على إطار 35 مم.",
+      },
+      de: {
+        name: "Simulator für Brennweite und Bildwinkel",
+        description:
+          "Vergleiche Bildausschnitte bei verschiedenen Brennweiten und Sensorformaten. Sieh dir den Ausschnitt an und berechne Bildwinkel und Kleinbildäquivalent.",
+      },
+      en: {
+        name: "Focal Length & Field of View Simulator",
+        description:
+          "Compare camera framing at different focal lengths and sensor sizes. Preview the crop and calculate the field of view and 35 mm equivalent focal length.",
+      },
+      es: {
+        name: "Simulador de distancia focal y ángulo de visión",
+        description:
+          "Compara el encuadre con distintas distancias focales y tamaños de sensor. Previsualiza el recorte y calcula el ángulo de visión y la distancia focal equivalente a 35 mm.",
+      },
+      fr: {
+        name: "Simulateur de focale et d’angle de champ",
+        description:
+          "Comparez le cadrage selon la focale et la taille du capteur. Visualisez le recadrage et calculez l’angle de champ et la focale équivalente en 35 mm.",
+      },
+      he: {
+        name: "סימולטור אורך מוקד וזווית ראייה",
+        description:
+          "השוו את המסגור באורכי מוקד ובגדלי חיישן שונים. ראו איזה חלק מהתמונה נכנס לפריים וחשבו את זווית הראייה ואת אורך המוקד השקול ל־35 מ״מ.",
+      },
+      hi: {
+        name: "फ़ोकल लेंथ और फ़ील्ड ऑफ़ व्यू सिम्युलेटर",
+        description:
+          "अलग-अलग फ़ोकल लेंथ और सेंसर आकारों पर कैमरे की फ़्रेमिंग की तुलना करें। क्रॉप का प्रीव्यू देखें और फ़ील्ड ऑफ़ व्यू व 35 मिमी के समतुल्य फ़ोकल लेंथ की गणना करें।",
+      },
+      id: {
+        name: "Simulator Panjang Fokus dan Sudut Pandang",
+        description:
+          "Bandingkan pembingkaian kamera dengan berbagai panjang fokus dan ukuran sensor. Lihat bagian gambar yang masuk bingkai, lalu hitung sudut pandang dan panjang fokus setara 35 mm.",
+      },
+      it: {
+        name: "Simulatore di lunghezza focale e angolo di campo",
+        description:
+          "Confronta l’inquadratura con focali e sensori diversi. Visualizza il ritaglio e calcola l’angolo di campo e la lunghezza focale equivalente nel formato 35 mm.",
+      },
+      ja: {
+        name: "焦点距離・画角シミュレーター",
+        description:
+          "焦点距離とセンサーサイズを変えて撮影範囲を比較。画面に収まる範囲をプレビューし、画角と35mm判換算焦点距離を確認できます。",
+      },
+      ko: {
+        name: "초점 거리와 화각 시뮬레이터",
+        description:
+          "렌즈 초점 거리와 센서 크기에 따라 사진에 담기는 범위를 비교하세요. 잘리는 영역을 미리 보고 화각과 35 mm 환산 초점 거리를 계산할 수 있습니다.",
+      },
+      ms: {
+        name: "Simulator Panjang Fokus dan Sudut Pandangan",
+        description:
+          "Bandingkan pembingkaian kamera pada pelbagai panjang fokus dan saiz sensor. Lihat bahagian imej yang kekal dalam bingkai, kemudian kira sudut pandangan dan panjang fokus setara 35 mm.",
+      },
+      nl: {
+        name: "Simulator voor brandpuntsafstand en beeldhoek",
+        description:
+          "Vergelijk de kadrering bij verschillende brandpuntsafstanden en sensorformaten. Bekijk de uitsnede en bereken de beeldhoek en de 35mm-equivalente brandpuntsafstand.",
+      },
+      no: {
+        name: "Simulator for brennvidde og bildevinkel",
+        description:
+          "Sammenlign bildeutsnitt ved ulike brennvidder og sensorformater. Forhåndsvis utsnittet og beregn bildevinkel og 35 mm-ekvivalent brennvidde.",
+      },
+      pl: {
+        name: "Symulator ogniskowej i kąta widzenia",
+        description:
+          "Porównaj kadry przy różnych ogniskowych i formatach matrycy. Zobacz podgląd kadru i oblicz kąt widzenia oraz ekwiwalent ogniskowej dla pełnej klatki.",
+      },
+      pt: {
+        name: "Simulador de distância focal e ângulo de visão",
+        description:
+          "Compare o enquadramento com diferentes distâncias focais e tamanhos de sensor. Veja o recorte e calcule o ângulo de visão e a distância focal equivalente em 35 mm.",
+      },
+      ru: {
+        name: "Симулятор фокусного расстояния и угла обзора",
+        description:
+          "Сравнивайте кадрирование при разных фокусных расстояниях и размерах матрицы. Оцените границы кадра и рассчитайте угол обзора и эквивалентное фокусное расстояние.",
+      },
+      sv: {
+        name: "Simulator för brännvidd och bildvinkel",
+        description:
+          "Jämför bildutsnitt vid olika brännvidder och sensorformat. Förhandsgranska utsnittet och beräkna bildvinkeln och den 35 mm-ekvivalenta brännvidden.",
+      },
+      th: {
+        name: "เครื่องมือจำลองทางยาวโฟกัสและมุมรับภาพ",
+        description:
+          "เปรียบเทียบกรอบภาพจากทางยาวโฟกัสและขนาดเซ็นเซอร์ต่าง ๆ ดูตัวอย่างส่วนที่อยู่ในกรอบ พร้อมคำนวณมุมรับภาพและทางยาวโฟกัสเทียบเท่า 35 มม.",
+      },
+      tr: {
+        name: "Odak Uzaklığı ve Görüş Açısı Simülatörü",
+        description:
+          "Farklı odak uzaklıkları ve sensör boyutlarıyla oluşan kadrajları karşılaştırın. Kadraja giren alanı görün, görüş açısını ve 35 mm eşdeğeri odak uzaklığını hesaplayın.",
+      },
+      vi: {
+        name: "Mô phỏng tiêu cự và góc nhìn",
+        description:
+          "So sánh khung hình ở các tiêu cự và kích thước cảm biến khác nhau. Xem trước vùng ảnh được giữ lại, tính góc nhìn và tiêu cự tương đương 35 mm.",
+      },
+      "zh-CN": {
+        name: "焦距与视角模拟器",
+        description:
+          "对比不同镜头焦距和传感器尺寸下的取景范围，预览画面裁切效果，并计算视角和 35 mm 等效焦距。",
+      },
+      "zh-TW": {
+        name: "焦距與視角模擬器",
+        description:
+          "比較不同鏡頭焦距與感光元件尺寸下的取景範圍，預覽畫面裁切效果，並計算視角和 35 mm 等效焦距。",
+      },
+    },
+    relatedGroups: ["photography-planning"],
   },
   "font-subset-generator": {
     slug: "font-subset-generator",

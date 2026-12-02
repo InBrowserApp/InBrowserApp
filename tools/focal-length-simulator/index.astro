@@ -1,0 +1,38 @@
+---
+import { resolveLocale } from "@workspace/tool-sdk"
+import type { ToolMeta } from "@workspace/tool-sdk"
+import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
+import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
+import FocalLengthSimulator from "./client"
+import landscape from "./landscape.webp"
+import type English from "./messages/en.json"
+
+interface Props {
+  lang: string
+}
+
+const { lang } = Astro.props
+const meta = resolveLocale<ToolMeta>(
+  import.meta.glob("./meta/*.json", { eager: true, import: "default" }),
+  lang
+)!
+const { article, ...messages } = resolveLocale<typeof English>(
+  import.meta.glob("./messages/*.json", { eager: true, import: "default" }),
+  lang
+)!
+---
+
+<ToolPageShell title={meta.name} description={meta.description}>
+  <FocalLengthSimulator client:load messages={messages} lang={lang} scene={landscape.src} />
+
+  <ToolArticle>
+    <h2>{article.compareTitle}</h2>
+    <p>{article.compareBody}</p>
+    <h2>{article.angleTitle}</h2>
+    <p>{article.angleBody}</p>
+    <h2>{article.equivalentTitle}</h2>
+    <p>{article.equivalentBody}</p>
+    <h2>{article.perspectiveTitle}</h2>
+    <p>{article.perspectiveBody}</p>
+  </ToolArticle>
+</ToolPageShell>

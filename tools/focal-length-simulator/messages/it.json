@@ -1,0 +1,28 @@
+{
+  "sensor": "Formato del sensore",
+  "formats": {
+    "fullFrame": "Full frame",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro Quattro Terzi"
+  },
+  "focalLength": "Lunghezza focale",
+  "framing": "Inquadratura simulata",
+  "reference": "Riferimento a 12 mm su full frame",
+  "sceneAlt": "Lago alpino con una rimessa per barche sulla riva opposta",
+  "angles": "Angolo di campo",
+  "horizontal": "Orizzontale",
+  "vertical": "Verticale",
+  "diagonal": "Diagonale",
+  "equivalent": "Equivalente 35 mm",
+  "article": {
+    "compareTitle": "Confronta le focali dalla stessa posizione di ripresa",
+    "compareBody": "Scegli il formato del sensore, poi regola il cursore della focale o seleziona una focale preimpostata. L’inquadratura simulata mostra cosa entra nello scatto. Il riquadro sull’immagine di riferimento a 12 mm delimita la parte della scena originale che resta visibile. Prova 24 mm per includere la riva e le montagne, poi 85 mm per stringere l’inquadratura sulla rimessa per barche in lontananza.",
+    "angleTitle": "Come la focale e le dimensioni del sensore influiscono sull’angolo di campo",
+    "angleBody": "Una focale più corta inquadra un angolo più ampio. A parità di obiettivo, un sensore più piccolo inquadra un angolo più stretto perché registra una porzione minore dell’immagine. I valori orizzontale, verticale e diagonale indicano gli angoli coperti dal sensore nelle rispettive direzioni. Con un obiettivo rettilineare, l’angolo lungo ciascun asse è pari a due volte l’arcotangente del rapporto fra la dimensione del sensore lungo quell’asse e il doppio della lunghezza focale.",
+    "equivalentTitle": "Che cosa significa lunghezza focale equivalente nel formato 35 mm",
+    "equivalentBody": "La focale equivalente nel formato 35 mm consente di confrontare l’inquadratura con quella di un sensore full frame da 36 × 24 mm. Per esempio, un obiettivo da 35 mm su una fotocamera APS-C con fattore di ritaglio di 1,5× dà all’incirca lo stesso angolo di campo diagonale di un 53 mm su full frame. La lunghezza focale effettiva dell’obiettivo rimane 35 mm. Se i rapporti d’aspetto sono diversi, la copertura orizzontale e verticale può cambiare anche a parità di angolo diagonale.",
+    "perspectiveTitle": "Inquadratura e prospettiva",
+    "perspectiveBody": "Se cambi focale mantenendo la fotocamera nella stessa posizione, cambia la porzione di scena che entra nell’inquadratura. Se sposti la fotocamera, cambia la prospettiva, comprese le dimensioni apparenti degli elementi vicini rispetto a quelli lontani. La simulazione ritaglia al centro un’unica immagine per confrontare direttamente le inquadrature. Con le focali più lunghe si usa una porzione più piccola dell’immagine e l’anteprima può risultare meno nitida."
+  }
+}

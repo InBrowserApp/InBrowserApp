@@ -1058,6 +1058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floor-plan-measurement",
   },
   {
+    category: "image",
+    name: "焦点距離・画角シミュレーター",
+    slug: "focal-length-simulator",
+  },
+  {
     category: "web",
     name: "フォントサブセット生成ツール",
     slug: "font-subset-generator",

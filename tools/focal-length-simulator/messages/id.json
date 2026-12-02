@@ -1,0 +1,28 @@
+{
+  "sensor": "Format sensor",
+  "formats": {
+    "fullFrame": "Full frame",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro Four Thirds"
+  },
+  "focalLength": "Panjang fokus",
+  "framing": "Simulasi pembingkaian",
+  "reference": "Acuan full frame 12 mm",
+  "sceneAlt": "Danau di Pegunungan Alpen dengan rumah perahu di seberang",
+  "angles": "Sudut pandang",
+  "horizontal": "Horizontal",
+  "vertical": "Vertikal",
+  "diagonal": "Diagonal",
+  "equivalent": "Setara 35 mm",
+  "article": {
+    "compareTitle": "Bandingkan panjang fokus dari posisi kamera yang sama",
+    "compareBody": "Pilih format sensor, lalu geser pengatur panjang fokus atau pilih preset lensa. Simulasi pembingkaian menunjukkan apa saja yang masuk dalam bidikan. Garis pada gambar acuan 12 mm menandai bagian pemandangan asli yang tetap masuk dalam bingkai. Coba 24 mm agar tepi danau dan pegunungan terlihat, lalu pilih 85 mm untuk membingkai rumah perahu di kejauhan dengan lebih rapat.",
+    "angleTitle": "Pengaruh panjang fokus dan ukuran sensor terhadap sudut pandang",
+    "angleBody": "Panjang fokus yang lebih pendek menghasilkan sudut pandang yang lebih lebar. Dengan lensa yang sama, sensor yang lebih kecil menangkap sudut yang lebih sempit karena hanya merekam sebagian kecil gambar. Nilai horizontal, vertikal, dan diagonal menunjukkan cakupan sudut sensor pada masing-masing arah. Simulator ini menggunakan geometri lensa rektilinear. Sudut di tiap arah adalah dua kali arctangen dari dimensi sensor pada arah tersebut dibagi dua kali panjang fokus.",
+    "equivalentTitle": "Arti panjang fokus setara 35 mm",
+    "equivalentBody": "Nilai setara 35 mm membandingkan pembingkaian dengan sensor full frame berukuran 36 × 24 mm. Misalnya, lensa 35 mm pada kamera APS-C dengan faktor crop 1,5× memberikan sudut pandang diagonal yang kira-kira sama dengan lensa 53 mm pada kamera full frame. Panjang fokus fisik lensa tetap 35 mm. Rasio aspek yang berbeda dapat menghasilkan cakupan horizontal dan vertikal yang berbeda meskipun sudut diagonalnya sama.",
+    "perspectiveTitle": "Pembingkaian dan perspektif",
+    "perspectiveBody": "Mengubah panjang fokus tanpa memindahkan kamera mengubah seberapa banyak pemandangan yang masuk ke dalam bingkai. Memindahkan kamera mengubah perspektif, termasuk seberapa besar objek dekat terlihat dibandingkan objek jauh. Simulasi mengambil potongan dari tengah satu gambar agar pembingkaian dapat dibandingkan secara langsung. Pada panjang fokus yang lebih panjang, pratinjau memakai area gambar yang lebih kecil sehingga dapat terlihat kurang tajam."
+  }
+}

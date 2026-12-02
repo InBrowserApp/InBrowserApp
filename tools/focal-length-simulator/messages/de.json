@@ -1,0 +1,28 @@
+{
+  "sensor": "Sensorformat",
+  "formats": {
+    "fullFrame": "Vollformat",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro Four Thirds"
+  },
+  "focalLength": "Brennweite",
+  "framing": "Simulierter Bildausschnitt",
+  "reference": "Referenz bei 12 mm im Vollformat",
+  "sceneAlt": "Alpensee mit einem Bootshaus am gegenüberliegenden Ufer",
+  "angles": "Bildwinkel",
+  "horizontal": "Horizontal",
+  "vertical": "Vertikal",
+  "diagonal": "Diagonal",
+  "equivalent": "Kleinbildäquivalent",
+  "article": {
+    "compareTitle": "Brennweiten vom selben Kamerastandpunkt vergleichen",
+    "compareBody": "Wähle das Sensorformat und stelle die Brennweite mit dem Schieberegler oder einer Objektivvorgabe ein. Der simulierte Bildausschnitt zeigt, was auf die Aufnahme passt. Die Umrandung im 12-mm-Referenzbild markiert, welcher Teil der ursprünglichen Szene im Bild bleibt. Wähle 24 mm, um Ufer und Berge einzubeziehen, und danach 85 mm für einen engeren Ausschnitt um das entfernte Bootshaus.",
+    "angleTitle": "Wie Brennweite und Sensorgröße den Bildwinkel beeinflussen",
+    "angleBody": "Eine kürzere Brennweite erfasst einen größeren Winkel. Ein kleinerer Sensor erfasst mit demselben Objektiv einen kleineren Bildwinkel, weil er nur einen kleineren Teil des Bildes aufzeichnet. Die horizontalen, vertikalen und diagonalen Werte geben den Bildwinkel in der jeweiligen Richtung auf dem Sensor an. Die Berechnung basiert auf einem rektilinearen Objektiv. Für jede Richtung ist der Bildwinkel das Doppelte des Arkustangens aus dem Verhältnis des jeweiligen Sensormaßes zur doppelten Brennweite.",
+    "equivalentTitle": "Was das Kleinbildäquivalent der Brennweite bedeutet",
+    "equivalentBody": "Das Kleinbildäquivalent bezieht den Bildausschnitt auf einen Vollformatsensor mit 36 × 24 mm. So ergeben 35 mm an einer APS-C-Kamera mit Cropfaktor 1,5 etwa denselben diagonalen Bildwinkel wie 53 mm im Vollformat. Die tatsächliche Brennweite beträgt weiterhin 35 mm. Bei unterschiedlichen Seitenverhältnissen können sich die horizontalen und vertikalen Bildwinkel trotz gleicher Diagonale unterscheiden.",
+    "perspectiveTitle": "Bildausschnitt und Perspektive",
+    "perspectiveBody": "Wenn du die Brennweite änderst und die Kamera am selben Ort lässt, ändert sich der Bildausschnitt. Bewegst du die Kamera, ändert sich die Perspektive. Dadurch können nahe Gegenstände im Verhältnis zu entfernten größer oder kleiner wirken. Die Vorschau zeigt jeweils die Mitte desselben Fotos, sodass du die Ausschnitte direkt vergleichen kannst. Bei langen Brennweiten verwendet sie einen kleineren Bereich des Fotos, der weniger scharf wirken kann."
+  }
+}

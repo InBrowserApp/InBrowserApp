@@ -1,0 +1,28 @@
+{
+  "sensor": "Sensör formatı",
+  "formats": {
+    "fullFrame": "Tam kare",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro Four Thirds"
+  },
+  "focalLength": "Odak uzaklığı",
+  "framing": "Kadraj önizlemesi",
+  "reference": "12 mm tam kare referansı",
+  "sceneAlt": "Karşı kıyısında kayıkhane bulunan bir Alp gölü",
+  "angles": "Görüş açısı",
+  "horizontal": "Yatay",
+  "vertical": "Dikey",
+  "diagonal": "Köşegen",
+  "equivalent": "35 mm eşdeğeri",
+  "article": {
+    "compareTitle": "Aynı çekim noktasından farklı odak uzaklıklarını karşılaştırın",
+    "compareBody": "Sensör formatını seçin. Ardından odak uzaklığı kaydırıcısını hareket ettirin veya hazır bir lens ayarı seçin. Önizleme, kadraja sığan alanı gösterir. 12 mm referans görüntüsündeki çerçeve, asıl sahnenin kadrajda kalan bölümünü belirtir. Göl kıyısını ve dağları kadraja almak için 24 mm'yi, uzaktaki kayıkhaneyi kadrajda daha büyük görmek için 85 mm'yi deneyin.",
+    "angleTitle": "Odak uzaklığı ve sensör boyutu görüş açısını nasıl etkiler?",
+    "angleBody": "Daha kısa bir odak uzaklığı daha geniş bir görüş açısı sağlar. Aynı lenste daha küçük sensör, görüntünün daha küçük bir bölümünü kaydettiği için görüş açısı daralır. Yatay, dikey ve köşegen değerler sensörün ilgili yönde kapsadığı açıyı gösterir. Araç, düz çizgileri koruyan bir lensin geometrisini kullanır. Her eksende sensörün o yöndeki boyutu odak uzaklığının iki katına bölünür ve elde edilen değerin arktanjantı ikiyle çarpılır.",
+    "equivalentTitle": "35 mm eşdeğeri odak uzaklığı ne anlama gelir?",
+    "equivalentBody": "35 mm eşdeğeri, elde edilen kadrajı 36 × 24 mm boyutlarında tam kare sensörle karşılaştırır. Örneğin 1,5× kırpma katsayısına sahip bir APS-C makinede 35 mm lens, tam karede 53 mm lensle yaklaşık aynı köşegen görüş açısını verir. Lensin gerçek odak uzaklığı 35 mm olarak kalır. Köşegen açıları aynı olsa bile en-boy oranı farklı olan sensörlerin yatay ve dikey kapsama alanı değişebilir.",
+    "perspectiveTitle": "Kadraj ve perspektif",
+    "perspectiveBody": "Fotoğraf makinesi aynı yerde dururken odak uzaklığını değiştirmek, sahnenin ne kadarının kadraja sığacağını belirler. Makinenin konumunu değiştirmek ise perspektifi, dolayısıyla yakındaki nesnelerin uzaktakilere göre ne kadar büyük göründüğünü değiştirir. Kadrajları doğrudan karşılaştırabilmeniz için önizlemede aynı görüntünün ortasından alınan bir kesit kullanılır. Uzun odak uzaklıklarında görüntünün daha küçük bir bölümü kullanıldığından önizleme daha az keskin görünebilir."
+  }
+}

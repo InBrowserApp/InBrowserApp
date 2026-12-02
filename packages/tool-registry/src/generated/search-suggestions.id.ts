@@ -1058,6 +1058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floor-plan-measurement",
   },
   {
+    category: "image",
+    name: "Simulator Panjang Fokus dan Sudut Pandang",
+    slug: "focal-length-simulator",
+  },
+  {
     category: "web",
     name: "Pembuat Subset Font",
     slug: "font-subset-generator",

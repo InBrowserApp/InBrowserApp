@@ -1,0 +1,28 @@
+{
+  "sensor": "Formato del sensor",
+  "formats": {
+    "fullFrame": "Formato completo",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro Cuatro Tercios"
+  },
+  "focalLength": "Distancia focal",
+  "framing": "Encuadre simulado",
+  "reference": "Referencia a 12 mm en formato completo",
+  "sceneAlt": "Lago alpino con un cobertizo para embarcaciones en la orilla opuesta",
+  "angles": "Ángulo de visión",
+  "horizontal": "Horizontal",
+  "vertical": "Vertical",
+  "diagonal": "Diagonal",
+  "equivalent": "Equivalente a 35 mm",
+  "article": {
+    "compareTitle": "Compara distancias focales sin mover la cámara",
+    "compareBody": "Elige el formato del sensor y ajusta el control de distancia focal o selecciona una de las focales predefinidas. El encuadre simulado muestra qué entra en la toma. El recuadro de la imagen de referencia a 12 mm delimita la parte de la escena original que queda dentro del encuadre. Prueba 24 mm para incluir la orilla y las montañas, y después 85 mm para encuadrar más de cerca el cobertizo de la otra orilla.",
+    "angleTitle": "Cómo influyen la distancia focal y el tamaño del sensor en el ángulo de visión",
+    "angleBody": "Una distancia focal más corta abarca un ángulo más amplio. Con el mismo objetivo, un sensor más pequeño abarca un ángulo más estrecho porque registra una porción menor de la imagen. Los valores horizontal, vertical y diagonal indican los ángulos que cubre el sensor en cada dirección. Para un objetivo rectilíneo, el ángulo en cada eje es el doble de la arcotangente del cociente entre la dimensión correspondiente del sensor y el doble de la distancia focal.",
+    "equivalentTitle": "Qué significa la distancia focal equivalente a 35 mm",
+    "equivalentBody": "La equivalencia a 35 mm permite comparar el encuadre con el de un sensor de formato completo de 36 × 24 mm. Por ejemplo, un objetivo de 35 mm en una cámara APS-C con factor de recorte de 1,5× da un ángulo de visión diagonal parecido al de un objetivo de 53 mm en formato completo. La distancia focal del objetivo sigue siendo 35 mm. Con distintas relaciones de aspecto, los ángulos horizontal y vertical pueden variar aunque coincida el diagonal.",
+    "perspectiveTitle": "Encuadre y perspectiva",
+    "perspectiveBody": "Si cambias la distancia focal desde una posición fija, cambia la parte de la escena que cabe en el encuadre. Si mueves la cámara, cambia la perspectiva, incluida la proporción entre el tamaño aparente de los objetos cercanos y el de los lejanos. La simulación usa un recorte central de una misma escena para que puedas comparar los encuadres directamente. Con distancias focales largas se usa una porción menor de la imagen y la vista previa puede perder nitidez."
+  }
+}
