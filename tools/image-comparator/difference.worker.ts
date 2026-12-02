@@ -1,4 +1,4 @@
-import { comparePixels } from "./core/compare-pixels"
+import { comparePixels } from "@workspace/raster-image/compare-pixels"
 
 type Sources = { before: ImageBitmap; after: ImageBitmap }
 export type DifferenceRequest = Sources | number

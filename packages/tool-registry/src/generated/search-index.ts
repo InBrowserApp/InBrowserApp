@@ -15245,6 +15245,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "compare-pdf",
+    category: "pdf",
+    icon: "file-diff",
+    tags: ["pdf", "compare", "diff", "changes", "revision", "side by side"],
+    locales: {
+      ar: {
+        name: "مقارنة ملفات PDF",
+        description:
+          "قارن ملفي PDF في متصفحك. اعثر على الصفحات المعدّلة والمضافة والمحذوفة، وراجعها جنبًا إلى جنب لرؤية الفروق البصرية والتعديلات في النص القابل للتحديد.",
+      },
+      de: {
+        name: "PDFs vergleichen",
+        description:
+          "Vergleiche zwei PDF-Dateien direkt im Browser. Finde geänderte, hinzugefügte und entfernte Seiten, stelle sie nebeneinander und prüfe sichtbare Unterschiede und Änderungen am markierbaren Text.",
+      },
+      en: {
+        name: "Compare PDFs",
+        description:
+          "Compare two PDF files in your browser. Find changed, added, and removed pages, review them side by side, and inspect visual differences and edits to selectable text.",
+      },
+      es: {
+        name: "Comparar PDF",
+        description:
+          "Compara dos archivos PDF en tu navegador. Localiza las páginas modificadas, añadidas y eliminadas, revísalas en paralelo y comprueba las diferencias visuales y los cambios en el texto seleccionable.",
+      },
+      fr: {
+        name: "Comparer des PDF",
+        description:
+          "Comparez deux PDF dans votre navigateur. Repérez les pages modifiées, ajoutées et supprimées, consultez-les côte à côte et examinez les différences visuelles et les modifications du texte sélectionnable.",
+      },
+      he: {
+        name: "השוואת קובצי PDF",
+        description:
+          "השוו שני קובצי PDF בדפדפן. מצאו עמודים שהשתנו, נוספו או הוסרו, עיינו בהם זה לצד זה ובדקו הבדלים חזותיים ושינויים בטקסט שאפשר לבחור.",
+      },
+      hi: {
+        name: "PDF फ़ाइलों की तुलना करें",
+        description:
+          "ब्राउज़र में दो PDF फ़ाइलों की तुलना करें। बदले, जोड़े और हटाए गए पेज ढूँढें। उन्हें साथ-साथ देखें और पेजों की दिखावट और चुने जा सकने वाले टेक्स्ट में अंतर जाँचें।",
+      },
+      id: {
+        name: "Bandingkan PDF",
+        description:
+          "Bandingkan dua file PDF di browser. Temukan halaman yang berubah, ditambahkan, atau dihapus. Tinjau keduanya berdampingan untuk melihat perbedaan visual dan perubahan pada teks yang dapat dipilih.",
+      },
+      it: {
+        name: "Confronta PDF",
+        description:
+          "Confronta due file PDF nel browser. Individua le pagine modificate, aggiunte e rimosse, osservale affiancate e verifica le differenze visive e le modifiche al testo selezionabile.",
+      },
+      ja: {
+        name: "PDFを比較",
+        description:
+          "2つのPDFをブラウザーで比較できます。追加・削除・変更されたページを見つけて並べて表示し、見た目の違いや選択可能なテキストの差分を確認できます。",
+      },
+      ko: {
+        name: "PDF 비교",
+        description:
+          "브라우저에서 PDF 파일 두 개를 비교하세요. 변경, 추가, 삭제된 페이지를 찾아 나란히 보고, 시각적 차이와 선택 가능한 텍스트의 변경 사항을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Bandingkan PDF",
+        description:
+          "Bandingkan dua fail PDF dalam pelayar. Cari halaman yang berubah, ditambah atau dibuang. Semak halaman sebelah-menyebelah untuk melihat perbezaan visual dan perubahan pada teks yang boleh dipilih.",
+      },
+      nl: {
+        name: "PDF’s vergelijken",
+        description:
+          "Vergelijk twee PDF-bestanden in je browser. Vind gewijzigde, toegevoegde en verwijderde pagina’s, bekijk ze naast elkaar en controleer verschillen in de weergave en selecteerbare tekst.",
+      },
+      no: {
+        name: "Sammenlign PDF-filer",
+        description:
+          "Sammenlign to PDF-filer i nettleseren. Se hvilke sider som er endret, lagt til eller fjernet. Se versjonene side ved side og undersøk forskjeller i utseende og tekst.",
+      },
+      pl: {
+        name: "Porównaj pliki PDF",
+        description:
+          "Porównaj dwa pliki PDF w przeglądarce. Znajdź zmienione, dodane i usunięte strony, wyświetl je obok siebie i sprawdź różnice w wyglądzie oraz w tekście, który można zaznaczyć.",
+      },
+      pt: {
+        name: "Comparar PDFs",
+        description:
+          "Compare dois arquivos PDF no navegador. Encontre páginas alteradas, adicionadas e removidas, veja as versões lado a lado e confira diferenças visuais e alterações no texto selecionável.",
+      },
+      ru: {
+        name: "Сравнить PDF-файлы",
+        description:
+          "Сравните два PDF прямо в браузере. Найдите изменённые, добавленные и удалённые страницы, просмотрите обе версии рядом и проверьте различия в оформлении и выделяемом тексте.",
+      },
+      sv: {
+        name: "Jämför PDF-filer",
+        description:
+          "Jämför två PDF-filer i webbläsaren. Hitta ändrade, tillagda och borttagna sidor, granska dem sida vid sida och se skillnader i utseende och markerbar text.",
+      },
+      th: {
+        name: "เปรียบเทียบไฟล์ PDF",
+        description:
+          "เปรียบเทียบ PDF สองไฟล์ในเบราว์เซอร์ ค้นหาหน้าที่เปลี่ยน เพิ่ม หรือลบ ดูหน้าเอกสารคู่กันเพื่อตรวจความต่างของภาพและข้อความที่เลือกได้",
+      },
+      tr: {
+        name: "PDF’leri Karşılaştır",
+        description:
+          "İki PDF dosyasını tarayıcınızda karşılaştırın. Değişen, eklenen ve kaldırılan sayfaları bulun, iki sürümü yan yana açın ve görsel farkları ve seçilebilir metindeki değişiklikleri inceleyin.",
+      },
+      vi: {
+        name: "So sánh PDF",
+        description:
+          "So sánh hai tệp PDF ngay trong trình duyệt. Tìm các trang đã sửa, thêm hoặc xóa, xem hai bản cạnh nhau và kiểm tra khác biệt về hình ảnh lẫn phần văn bản có thể chọn.",
+      },
+      "zh-CN": {
+        name: "比较 PDF",
+        description:
+          "在浏览器中比较两个 PDF。找出修改、新增或删除的页面，并排查看两份文档，检查页面外观的差异和可选中的文字有哪些改动。",
+      },
+      "zh-TW": {
+        name: "比較 PDF",
+        description:
+          "在瀏覽器中比較兩份 PDF。找出變更、新增或刪除的頁面，並排檢視兩個版本，確認外觀差異和可選取文字的變更。",
+      },
+    },
+  },
+  {
     slug: "compound-interest-calculator",
     category: "misc",
     icon: "chart-no-axes-column-increasing",

@@ -593,6 +593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "comic-image-extractor",
   },
   {
+    category: "pdf",
+    name: "PDF फ़ाइलों की तुलना करें",
+    slug: "compare-pdf",
+  },
+  {
     category: "misc",
     name: "चक्रवृद्धि ब्याज कैलकुलेटर",
     slug: "compound-interest-calculator",

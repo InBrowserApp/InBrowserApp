@@ -593,6 +593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "comic-image-extractor",
   },
   {
+    category: "pdf",
+    name: "比較 PDF",
+    slug: "compare-pdf",
+  },
+  {
     category: "misc",
     name: "複利計算機",
     slug: "compound-interest-calculator",

@@ -593,6 +593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "comic-image-extractor",
   },
   {
+    category: "pdf",
+    name: "Bandingkan PDF",
+    slug: "compare-pdf",
+  },
+  {
     category: "misc",
     name: "Kalkulator faedah kompaun",
     slug: "compound-interest-calculator",
