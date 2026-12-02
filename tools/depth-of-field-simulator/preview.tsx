@@ -35,15 +35,15 @@ export function FocusPreview({
   messages: m,
   near,
   far,
-  display,
-  onFocus,
+  formatDistance,
+  onSelectDistance,
 }: {
   settings: LensSettings
   messages: Messages
   near: number
   far: number
-  display: Intl.NumberFormat
-  onFocus: (distance: number) => void
+  formatDistance: (distance: number) => string
+  onSelectDistance: (distance: number) => void
 }) {
   return (
     <section
@@ -71,7 +71,7 @@ export function FocusPreview({
               type="button"
               aria-pressed={settings.focusDistance === distance}
               className="flex min-w-0 cursor-pointer flex-col items-center rounded-xl border border-white/10 bg-white/5 text-center transition-colors hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-cyan-200 focus-visible:outline-none aria-pressed:border-cyan-200/80 aria-pressed:bg-white/10"
-              onClick={() => onFocus(distance)}
+              onClick={() => onSelectDistance(distance)}
             >
               <div
                 className="flex min-h-24 w-full items-center justify-center overflow-hidden rounded-t-xl bg-[#1c2a3b] sm:min-h-40"
@@ -93,7 +93,7 @@ export function FocusPreview({
                   {m.targets[key]}
                 </span>
                 <span dir="ltr" className="text-xs text-[#b8c6d9] tabular-nums">
-                  {display.format(distance)} m
+                  {formatDistance(distance)}
                 </span>
                 <span className="max-w-full text-xs leading-tight wrap-anywhere text-[#dbe5f1]">
                   {inside ? m.withinRange : m.outsideRange}

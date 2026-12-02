@@ -40,3 +40,25 @@ test("focuses on a selected target and shows unbounded depth of field", () => {
   expect(focus.getAttribute("aria-valuenow")).toBe("30")
   expect(screen.getAllByText(messages.infinity)).toHaveLength(2)
 })
+
+test("shows distinct limits and nonzero depth at close focus distances", () => {
+  render(<DepthOfFieldSimulator messages={messages} lang="en" />)
+  fireEvent.keyDown(
+    screen.getByRole("slider", { name: messages.focalLength }),
+    { key: "End" }
+  )
+  fireEvent.keyDown(
+    screen.getByRole("slider", { name: messages.focusDistance }),
+    { key: "Home" }
+  )
+  fireEvent.keyDown(screen.getByRole("combobox", { name: messages.aperture }), {
+    key: "Enter",
+  })
+  fireEvent.keyDown(screen.getByRole("option", { name: "f/1.4" }), {
+    key: "Enter",
+  })
+
+  expect(screen.getByText("299.97 mm")).toBeTruthy()
+  expect(screen.getByText("300.03 mm")).toBeTruthy()
+  expect(screen.getByText("0.06 mm")).toBeTruthy()
+})

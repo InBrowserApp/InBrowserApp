@@ -113,6 +113,11 @@ export default function DepthOfFieldSimulator({
   const values = measureDepth(settings)
   const display = new Intl.NumberFormat(lang, { maximumFractionDigits: 2 })
   const dir = lang === "ar" || lang === "he" ? "rtl" : "ltr"
+  const shallowRange = values.total < 0.01
+
+  function formatDistance(meters: number, unit: "m" | "mm" = "m") {
+    return `${display.format(unit === "mm" ? meters * 1000 : meters)} ${unit}`
+  }
 
   function update(patch: Partial<LensSettings>) {
     setSettings((previous) => ({ ...previous, ...patch }))
@@ -155,7 +160,7 @@ export default function DepthOfFieldSimulator({
         <RangeSetting
           label={m.focusDistance}
           value={settings.focusDistance}
-          formatted={`${display.format(settings.focusDistance)} m`}
+          formatted={formatDistance(settings.focusDistance)}
           min={0.3}
           max={30}
           step={0.1}
@@ -169,8 +174,8 @@ export default function DepthOfFieldSimulator({
           messages={m}
           near={values.near}
           far={values.far}
-          display={display}
-          onFocus={(focusDistance) => update({ focusDistance })}
+          formatDistance={formatDistance}
+          onSelectDistance={(focusDistance) => update({ focusDistance })}
         />
         <div className="rounded-xl border bg-card p-4 sm:p-5">
           <h2 className="mb-3 text-sm font-semibold">{m.range}</h2>
@@ -180,7 +185,12 @@ export default function DepthOfFieldSimulator({
                 <dt className="text-xs text-muted-foreground">{m[key]}</dt>
                 <dd className="text-lg font-medium tabular-nums">
                   {Number.isFinite(values[key]) ? (
-                    <bdi dir="ltr">{display.format(values[key])} m</bdi>
+                    <bdi dir="ltr">
+                      {formatDistance(
+                        values[key],
+                        shallowRange && key !== "hyperfocal" ? "mm" : "m"
+                      )}
+                    </bdi>
                   ) : (
                     m.infinity
                   )}
