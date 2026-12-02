@@ -673,6 +673,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crc-checksum-calculator",
   },
   {
+    category: "pdf",
+    name: "Buat Formulir PDF yang Dapat Diisi",
+    slug: "create-fillable-pdf",
+  },
+  {
     category: "text",
     name: "Validator Kartu Kredit",
     slug: "credit-card-validator",

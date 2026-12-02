@@ -150,13 +150,15 @@ export default function Client({
     setStatus(mode)
     try {
       const { pdf } = form
-      let bytes = await (pdf.annotationStorage.size
-        ? pdf.saveDocument()
-        : pdf.getData())
-      if (mode === "flattened") {
-        const { flattenForm } = await import("./flatten-form")
+      const edited = pdf.annotationStorage.size > 0
+      let bytes = await (edited ? pdf.saveDocument() : pdf.getData())
+      if (mode === "flattened" || edited) {
+        const { flattenForm, ensureEditableAppearances } =
+          await import("./flatten-form")
         signal.throwIfAborted()
-        bytes = await flattenForm(bytes, pdf, signal)
+        bytes = await (mode === "flattened"
+          ? flattenForm(bytes, pdf, signal)
+          : ensureEditableAppearances(bytes, pdf, signal))
       }
       signal.throwIfAborted()
       const suffix = mode === "editable" ? "filled" : "flattened"

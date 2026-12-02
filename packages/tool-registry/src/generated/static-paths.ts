@@ -12330,6 +12330,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "create-fillable-pdf",
+    language: "ar",
+  },
+  {
+    slug: "create-fillable-pdf",
+    language: "de",
+  },
+  {
+    slug: "create-fillable-pdf",
+    language: "en",
+  },
+  {
+    slug: "create-fillable-pdf",
+    language: "es",
+  },
+  {
+    slug: "create-fillable-pdf",
+    language: "fr",
+  },
+  {
+    slug: "create-fillable-pdf",
+    language: "he",
+  },
+  {
+    slug: "create-fillable-pdf",
+    language: "hi",
+  },
+  {
+    slug: "create-fillable-pdf",
+    language: "id",
+  },
+  {
+    slug: "create-fillable-pdf",
+    language: "it",
+  },
+  {
+    slug: "create-fillable-pdf",
+    language: "ja",
+  },
+  {
+    slug: "create-fillable-pdf",
+    language: "ko",
+  },
+  {
+    slug: "create-fillable-pdf",
+    language: "ms",
+  },
+  {
+    slug: "create-fillable-pdf",
+    language: "nl",
+  },
+  {
+    slug: "create-fillable-pdf",
+    language: "no",
+  },
+  {
+    slug: "create-fillable-pdf",
+    language: "pl",
+  },
+  {
+    slug: "create-fillable-pdf",
+    language: "pt",
+  },
+  {
+    slug: "create-fillable-pdf",
+    language: "ru",
+  },
+  {
+    slug: "create-fillable-pdf",
+    language: "sv",
+  },
+  {
+    slug: "create-fillable-pdf",
+    language: "th",
+  },
+  {
+    slug: "create-fillable-pdf",
+    language: "tr",
+  },
+  {
+    slug: "create-fillable-pdf",
+    language: "vi",
+  },
+  {
+    slug: "create-fillable-pdf",
+    language: "zh-CN",
+  },
+  {
+    slug: "create-fillable-pdf",
+    language: "zh-TW",
+  },
+  {
     slug: "credit-card-validator",
     language: "ar",
   },

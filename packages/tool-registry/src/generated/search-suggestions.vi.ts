@@ -673,6 +673,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crc-checksum-calculator",
   },
   {
+    category: "pdf",
+    name: "Tạo biểu mẫu PDF có thể điền",
+    slug: "create-fillable-pdf",
+  },
+  {
     category: "text",
     name: "Trình Xác Thực Thẻ Tín Dụng",
     slug: "credit-card-validator",

@@ -12,6 +12,7 @@ import messages from "./messages/en.json"
 const mocks = vi.hoisted(() => ({
   openForm: vi.fn(),
   flattenForm: vi.fn(),
+  ensureEditableAppearances: vi.fn(),
   FormOpenError: class extends Error {
     constructor(readonly problem: string) {
       super(problem)
@@ -30,7 +31,10 @@ vi.mock("./open-form", () => ({
   FormOpenError: mocks.FormOpenError,
 }))
 
-vi.mock("./flatten-form", () => ({ flattenForm: mocks.flattenForm }))
+vi.mock("./flatten-form", () => ({
+  flattenForm: mocks.flattenForm,
+  ensureEditableAppearances: mocks.ensureEditableAppearances,
+}))
 
 beforeEach(() => {
   vi.resetAllMocks()
@@ -38,6 +42,7 @@ beforeEach(() => {
   mocks.pdf.saveDocument.mockResolvedValue(new Uint8Array([1, 2, 3]))
   mocks.pdf.getData.mockResolvedValue(new Uint8Array([4, 5, 6]))
   mocks.flattenForm.mockResolvedValue(new Uint8Array([7, 8, 9]))
+  mocks.ensureEditableAppearances.mockImplementation(async (bytes) => bytes)
   mocks.openForm.mockImplementation(
     async (_file, _container, _signal, change) => {
       change({ page: 1, total: 2, zoom: 100 })
@@ -85,6 +90,11 @@ test("navigates a loaded form and downloads editable and flattened copies", asyn
   await screen.findByText(messages.downloadReady)
   expect(mocks.pdf.saveDocument).toHaveBeenCalledOnce()
   expect(mocks.flattenForm).not.toHaveBeenCalled()
+  expect(mocks.ensureEditableAppearances).toHaveBeenCalledWith(
+    new Uint8Array([1, 2, 3]),
+    mocks.pdf,
+    expect.anything()
+  )
 
   fireEvent.click(
     screen.getByRole("button", { name: messages.downloadFlattened })
@@ -135,6 +145,7 @@ test("keeps the form available after a failed flatten and can export it without 
   )
   await screen.findByText(messages.downloadReady)
   expect(mocks.pdf.getData).toHaveBeenCalledTimes(2)
+  expect(mocks.ensureEditableAppearances).not.toHaveBeenCalled()
   expect(download).toHaveBeenCalledOnce()
 })
 

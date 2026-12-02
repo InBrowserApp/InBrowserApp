@@ -179,6 +179,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/compound-interest-calculator/page"),
   "cookie-parser": () => import("@tool/cookie-parser/page"),
   "crc-checksum-calculator": () => import("@tool/crc-checksum-calculator/page"),
+  "create-fillable-pdf": () => import("@tool/create-fillable-pdf/page"),
   "credit-card-validator": () => import("@tool/credit-card-validator/page"),
   "cron-expression-generator": () =>
     import("@tool/cron-expression-generator/page"),

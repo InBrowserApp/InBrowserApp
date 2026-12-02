@@ -17666,6 +17666,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "create-fillable-pdf",
+    category: "pdf",
+    icon: "form-input",
+    tags: [
+      "pdf",
+      "fillable",
+      "form",
+      "create",
+      "form designer",
+      "fields",
+      "acroform",
+      "offline",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء نموذج PDF قابل للتعبئة",
+        description:
+          "أضف حقول نص ومربّعات اختيار وقوائم منسدلة وأزرار اختيار إلى ملف PDF موجود. ضع الحقول على الصفحة ونزّل نموذج PDF تفاعليًا من متصفحك.",
+      },
+      de: {
+        name: "Ausfüllbares PDF-Formular erstellen",
+        description:
+          "Füge einer vorhandenen PDF Textfelder, Kontrollkästchen, Auswahllisten und Optionsfelder hinzu. Platziere die Felder auf der Seite und lade das interaktive PDF-Formular direkt im Browser herunter.",
+      },
+      en: {
+        name: "Create Fillable PDF",
+        description:
+          "Add text fields, checkboxes, dropdowns, and radio buttons to an existing PDF. Position the fields on the page and download an interactive PDF form locally.",
+      },
+      es: {
+        name: "Crear PDF rellenable",
+        description:
+          "Añade campos de texto, casillas, listas desplegables y botones de opción a un PDF existente. Colócalos en la página y descarga el formulario PDF interactivo desde tu navegador.",
+      },
+      fr: {
+        name: "Créer un formulaire PDF remplissable",
+        description:
+          "Ajoutez des champs de texte, des cases à cocher, des listes déroulantes et des boutons radio à un PDF existant. Placez les champs et téléchargez le formulaire interactif depuis votre navigateur.",
+      },
+      he: {
+        name: "יצירת טופס PDF למילוי",
+        description:
+          "הוסיפו שדות טקסט, תיבות סימון, רשימות נפתחות ולחצני בחירה לקובץ PDF קיים. מקמו את השדות בעמוד והורידו טופס PDF אינטראקטיבי מהדפדפן.",
+      },
+      hi: {
+        name: "भरने योग्य PDF फ़ॉर्म बनाएँ",
+        description:
+          "मौजूदा PDF में टेक्स्ट फ़ील्ड, चेकबॉक्स, ड्रॉपडाउन और रेडियो बटन जोड़ें। फ़ील्ड को पेज पर रखें और ब्राउज़र में इंटरैक्टिव PDF फ़ॉर्म डाउनलोड करें।",
+      },
+      id: {
+        name: "Buat Formulir PDF yang Dapat Diisi",
+        description:
+          "Tambahkan bidang teks, kotak centang, menu dropdown, dan tombol radio ke PDF yang sudah ada. Atur posisi bidang di halaman, lalu unduh formulir PDF interaktif dari browser.",
+      },
+      it: {
+        name: "Crea un modulo PDF compilabile",
+        description:
+          "Aggiungi campi di testo, caselle di controllo, elenchi a discesa e pulsanti di opzione a un PDF esistente. Posiziona i campi e scarica il modulo PDF interattivo dal browser.",
+      },
+      ja: {
+        name: "入力可能なPDFフォームを作成",
+        description:
+          "既存のPDFにテキストフィールド、チェックボックス、ドロップダウン、ラジオボタンを追加できます。ページ上に配置して、入力可能なPDFフォームをブラウザーからダウンロードできます。",
+      },
+      ko: {
+        name: "입력 가능한 PDF 양식 만들기",
+        description:
+          "기존 PDF에 텍스트 필드, 확인란, 드롭다운, 라디오 버튼을 추가하세요. 페이지에 필드를 배치한 뒤 입력 가능한 PDF 양식을 브라우저에서 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Cipta Borang PDF yang Boleh Diisi",
+        description:
+          "Tambah medan teks, kotak semak, senarai juntai bawah dan butang radio pada PDF sedia ada. Letakkan medan pada halaman dan muat turun borang PDF interaktif terus dari pelayar.",
+      },
+      nl: {
+        name: "Invulbaar PDF-formulier maken",
+        description:
+          "Voeg tekstvelden, selectievakjes, vervolgkeuzelijsten en keuzerondjes toe aan een bestaande PDF. Plaats de velden op de pagina en download het interactieve formulier in je browser.",
+      },
+      no: {
+        name: "Lag utfyllbart PDF-skjema",
+        description:
+          "Legg til tekstfelt, avmerkingsbokser, rullegardinlister og alternativknapper i en eksisterende PDF. Plasser feltene på siden og last ned et interaktivt PDF-skjema direkte i nettleseren.",
+      },
+      pl: {
+        name: "Utwórz wypełnialny formularz PDF",
+        description:
+          "Dodaj do istniejącego PDF pola tekstowe, pola wyboru, listy rozwijane i przyciski opcji. Rozmieść je na stronach i pobierz interaktywny formularz PDF w przeglądarce.",
+      },
+      pt: {
+        name: "Criar formulário PDF preenchível",
+        description:
+          "Adicione campos de texto, caixas de seleção, listas suspensas e botões de opção a um PDF existente. Posicione os campos e baixe o formulário PDF interativo pelo navegador.",
+      },
+      ru: {
+        name: "Создать заполняемую PDF-форму",
+        description:
+          "Добавьте в существующий PDF текстовые поля, флажки, раскрывающиеся списки и переключатели. Разместите их на страницах и скачайте интерактивную PDF-форму прямо в браузере.",
+      },
+      sv: {
+        name: "Skapa ifyllningsbart PDF-formulär",
+        description:
+          "Lägg till textfält, kryssrutor, rullgardinsmenyer och alternativknappar i en befintlig PDF. Placera fälten på sidan och ladda ner ett interaktivt PDF-formulär direkt i webbläsaren.",
+      },
+      th: {
+        name: "สร้างแบบฟอร์ม PDF ที่กรอกได้",
+        description:
+          "เพิ่มช่องข้อความ ช่องทำเครื่องหมาย รายการแบบเลื่อนลง และปุ่มตัวเลือกใน PDF เดิม จัดตำแหน่งช่องบนหน้าแล้วดาวน์โหลดแบบฟอร์ม PDF ที่กรอกได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Doldurulabilir PDF formu oluştur",
+        description:
+          "Mevcut bir PDF’ye metin alanları, onay kutuları, açılır listeler ve radyo düğmeleri ekleyin. Alanları sayfalara yerleştirip etkileşimli PDF formunu tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Tạo biểu mẫu PDF có thể điền",
+        description:
+          "Thêm trường văn bản, hộp kiểm, danh sách thả xuống và nút chọn một vào PDF có sẵn. Đặt các trường trên trang rồi tải biểu mẫu PDF tương tác ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "创建可填写的 PDF 表单",
+        description:
+          "在现有 PDF 上添加文本字段、复选框、下拉菜单和单选按钮。在页面上摆放字段，并在浏览器中下载可直接填写的 PDF 表单。",
+      },
+      "zh-TW": {
+        name: "建立可填寫的 PDF 表單",
+        description:
+          "在現有 PDF 中加入文字欄位、核取方塊、下拉式選單和選項按鈕。將欄位放在頁面上的適當位置，即可在瀏覽器中下載能直接填寫的 PDF 表單。",
+      },
+    },
+    relatedGroups: ["pdf-form-editing"],
+    relatedTools: ["pdf-form-filler", "pdf-viewer", "sign-pdf"],
+  },
+  {
     slug: "credit-card-validator",
     category: "text",
     icon: "credit-card",
@@ -113193,6 +113327,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "adler32-hash-text-or-file",
       "xxhash-xxh32-hash-text-or-file",
     ],
+  },
+  "create-fillable-pdf": {
+    slug: "create-fillable-pdf",
+    category: "pdf",
+    icon: "form-input",
+    tags: [
+      "pdf",
+      "fillable",
+      "form",
+      "create",
+      "form designer",
+      "fields",
+      "acroform",
+      "offline",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء نموذج PDF قابل للتعبئة",
+        description:
+          "أضف حقول نص ومربّعات اختيار وقوائم منسدلة وأزرار اختيار إلى ملف PDF موجود. ضع الحقول على الصفحة ونزّل نموذج PDF تفاعليًا من متصفحك.",
+      },
+      de: {
+        name: "Ausfüllbares PDF-Formular erstellen",
+        description:
+          "Füge einer vorhandenen PDF Textfelder, Kontrollkästchen, Auswahllisten und Optionsfelder hinzu. Platziere die Felder auf der Seite und lade das interaktive PDF-Formular direkt im Browser herunter.",
+      },
+      en: {
+        name: "Create Fillable PDF",
+        description:
+          "Add text fields, checkboxes, dropdowns, and radio buttons to an existing PDF. Position the fields on the page and download an interactive PDF form locally.",
+      },
+      es: {
+        name: "Crear PDF rellenable",
+        description:
+          "Añade campos de texto, casillas, listas desplegables y botones de opción a un PDF existente. Colócalos en la página y descarga el formulario PDF interactivo desde tu navegador.",
+      },
+      fr: {
+        name: "Créer un formulaire PDF remplissable",
+        description:
+          "Ajoutez des champs de texte, des cases à cocher, des listes déroulantes et des boutons radio à un PDF existant. Placez les champs et téléchargez le formulaire interactif depuis votre navigateur.",
+      },
+      he: {
+        name: "יצירת טופס PDF למילוי",
+        description:
+          "הוסיפו שדות טקסט, תיבות סימון, רשימות נפתחות ולחצני בחירה לקובץ PDF קיים. מקמו את השדות בעמוד והורידו טופס PDF אינטראקטיבי מהדפדפן.",
+      },
+      hi: {
+        name: "भरने योग्य PDF फ़ॉर्म बनाएँ",
+        description:
+          "मौजूदा PDF में टेक्स्ट फ़ील्ड, चेकबॉक्स, ड्रॉपडाउन और रेडियो बटन जोड़ें। फ़ील्ड को पेज पर रखें और ब्राउज़र में इंटरैक्टिव PDF फ़ॉर्म डाउनलोड करें।",
+      },
+      id: {
+        name: "Buat Formulir PDF yang Dapat Diisi",
+        description:
+          "Tambahkan bidang teks, kotak centang, menu dropdown, dan tombol radio ke PDF yang sudah ada. Atur posisi bidang di halaman, lalu unduh formulir PDF interaktif dari browser.",
+      },
+      it: {
+        name: "Crea un modulo PDF compilabile",
+        description:
+          "Aggiungi campi di testo, caselle di controllo, elenchi a discesa e pulsanti di opzione a un PDF esistente. Posiziona i campi e scarica il modulo PDF interattivo dal browser.",
+      },
+      ja: {
+        name: "入力可能なPDFフォームを作成",
+        description:
+          "既存のPDFにテキストフィールド、チェックボックス、ドロップダウン、ラジオボタンを追加できます。ページ上に配置して、入力可能なPDFフォームをブラウザーからダウンロードできます。",
+      },
+      ko: {
+        name: "입력 가능한 PDF 양식 만들기",
+        description:
+          "기존 PDF에 텍스트 필드, 확인란, 드롭다운, 라디오 버튼을 추가하세요. 페이지에 필드를 배치한 뒤 입력 가능한 PDF 양식을 브라우저에서 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Cipta Borang PDF yang Boleh Diisi",
+        description:
+          "Tambah medan teks, kotak semak, senarai juntai bawah dan butang radio pada PDF sedia ada. Letakkan medan pada halaman dan muat turun borang PDF interaktif terus dari pelayar.",
+      },
+      nl: {
+        name: "Invulbaar PDF-formulier maken",
+        description:
+          "Voeg tekstvelden, selectievakjes, vervolgkeuzelijsten en keuzerondjes toe aan een bestaande PDF. Plaats de velden op de pagina en download het interactieve formulier in je browser.",
+      },
+      no: {
+        name: "Lag utfyllbart PDF-skjema",
+        description:
+          "Legg til tekstfelt, avmerkingsbokser, rullegardinlister og alternativknapper i en eksisterende PDF. Plasser feltene på siden og last ned et interaktivt PDF-skjema direkte i nettleseren.",
+      },
+      pl: {
+        name: "Utwórz wypełnialny formularz PDF",
+        description:
+          "Dodaj do istniejącego PDF pola tekstowe, pola wyboru, listy rozwijane i przyciski opcji. Rozmieść je na stronach i pobierz interaktywny formularz PDF w przeglądarce.",
+      },
+      pt: {
+        name: "Criar formulário PDF preenchível",
+        description:
+          "Adicione campos de texto, caixas de seleção, listas suspensas e botões de opção a um PDF existente. Posicione os campos e baixe o formulário PDF interativo pelo navegador.",
+      },
+      ru: {
+        name: "Создать заполняемую PDF-форму",
+        description:
+          "Добавьте в существующий PDF текстовые поля, флажки, раскрывающиеся списки и переключатели. Разместите их на страницах и скачайте интерактивную PDF-форму прямо в браузере.",
+      },
+      sv: {
+        name: "Skapa ifyllningsbart PDF-formulär",
+        description:
+          "Lägg till textfält, kryssrutor, rullgardinsmenyer och alternativknappar i en befintlig PDF. Placera fälten på sidan och ladda ner ett interaktivt PDF-formulär direkt i webbläsaren.",
+      },
+      th: {
+        name: "สร้างแบบฟอร์ม PDF ที่กรอกได้",
+        description:
+          "เพิ่มช่องข้อความ ช่องทำเครื่องหมาย รายการแบบเลื่อนลง และปุ่มตัวเลือกใน PDF เดิม จัดตำแหน่งช่องบนหน้าแล้วดาวน์โหลดแบบฟอร์ม PDF ที่กรอกได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Doldurulabilir PDF formu oluştur",
+        description:
+          "Mevcut bir PDF’ye metin alanları, onay kutuları, açılır listeler ve radyo düğmeleri ekleyin. Alanları sayfalara yerleştirip etkileşimli PDF formunu tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Tạo biểu mẫu PDF có thể điền",
+        description:
+          "Thêm trường văn bản, hộp kiểm, danh sách thả xuống và nút chọn một vào PDF có sẵn. Đặt các trường trên trang rồi tải biểu mẫu PDF tương tác ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "创建可填写的 PDF 表单",
+        description:
+          "在现有 PDF 上添加文本字段、复选框、下拉菜单和单选按钮。在页面上摆放字段，并在浏览器中下载可直接填写的 PDF 表单。",
+      },
+      "zh-TW": {
+        name: "建立可填寫的 PDF 表單",
+        description:
+          "在現有 PDF 中加入文字欄位、核取方塊、下拉式選單和選項按鈕。將欄位放在頁面上的適當位置，即可在瀏覽器中下載能直接填寫的 PDF 表單。",
+      },
+    },
+    relatedGroups: ["pdf-form-editing"],
+    relatedTools: ["pdf-form-filler", "pdf-viewer", "sign-pdf"],
   },
   "credit-card-validator": {
     slug: "credit-card-validator",
