@@ -9,6 +9,7 @@ vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
 
 afterEach(() => {
   cleanup()
+  vi.restoreAllMocks()
   vi.clearAllMocks()
 })
 
@@ -35,6 +36,60 @@ describe("Syntax Tree Generator", () => {
     expect(filename).toBe("syntax-tree.svg")
     expect(blob.type).toBe("image/svg+xml;charset=utf-8")
     expect(await blob.text()).toContain("cats &amp; dogs")
+  })
+
+  it("preserves the base direction of each mixed-script label in the SVG", async () => {
+    render(<SyntaxTreeGenerator messages={messages} language="ar" />)
+    fireEvent.change(screen.getByRole("textbox", { name: messages.notation }), {
+      target: { value: "[S [NP The cat] [VP نام اليوم!]]" },
+    })
+    fireEvent.click(screen.getByRole("button", { name: messages.download }))
+    const [blob] = vi.mocked(downloadBlob).mock.calls[0]
+    const svg = new DOMParser().parseFromString(
+      await blob.text(),
+      "image/svg+xml"
+    )
+    const labels = Array.from(svg.querySelectorAll("text"))
+    for (const label of ["The cat", "نام اليوم!"]) {
+      expect(
+        labels
+          .find((text) => text.textContent === label)
+          ?.getAttribute("style") ?? ""
+      ).toContain("unicode-bidi: plaintext")
+    }
+  })
+
+  it("allows enough preview width for a wide single-code-point label", () => {
+    const context = {
+      measureText: () => ({
+        width: 122,
+        actualBoundingBoxLeft: 60,
+        actualBoundingBoxRight: 64,
+      }),
+    } as unknown as CanvasRenderingContext2D
+    vi.spyOn(HTMLCanvasElement.prototype, "getContext").mockReturnValue(context)
+    render(<SyntaxTreeGenerator messages={messages} language="en" />)
+    fireEvent.change(screen.getByRole("textbox", { name: messages.notation }), {
+      target: { value: "[S ﷽]" },
+    })
+    const svg = screen.getByRole("img", { name: messages.preview })
+    expect(Number(svg.getAttribute("width"))).toBeGreaterThan(128)
+  })
+
+  it("replaces forbidden XML characters while preserving Unicode and markup in labels", async () => {
+    render(<SyntaxTreeGenerator messages={messages} language="en" />)
+    fireEvent.change(screen.getByRole("textbox", { name: messages.notation }), {
+      target: { value: "[S cats\u0001 & 🐈 <dogs> \ufffe]" },
+    })
+    fireEvent.click(screen.getByRole("button", { name: messages.download }))
+    const [blob] = vi.mocked(downloadBlob).mock.calls[0]
+    const svg = new DOMParser().parseFromString(
+      await blob.text(),
+      "image/svg+xml"
+    )
+    expect(svg.querySelector("text:last-child")?.textContent).toBe(
+      "cats� & 🐈 <dogs> �"
+    )
   })
 
   it("can clear the example and restore it without leaving the editor", () => {

@@ -1,4 +1,4 @@
-import { useId, useMemo, useRef, useState } from "react"
+import { useEffect, useId, useMemo, useRef, useState } from "react"
 
 import { Button } from "@workspace/ui/components/ui/button"
 import { Card, CardContent } from "@workspace/ui/components/ui/card"
@@ -7,11 +7,12 @@ import { Download, Trash2 } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 
 import { parseSyntaxTree } from "./core/syntax-tree"
-import { layoutSyntaxTree } from "./core/tree-layout"
+import { labelFontSize, layoutSyntaxTree } from "./core/tree-layout"
 
 import type Messages from "./messages/en.json"
 
 const example = "[S\n  [NP [Det The] [N cat]]\n  [VP [V slept]]\n]"
+const labelFontFamily = "system-ui, sans-serif"
 
 export default function SyntaxTreeGenerator({
   messages,
@@ -21,14 +22,39 @@ export default function SyntaxTreeGenerator({
   const input = useRef<HTMLTextAreaElement>(null)
   const svg = useRef<SVGSVGElement>(null)
   const [source, setSource] = useState(example)
+  const [measureLabel, setMeasureLabel] = useState<(label: string) => number>()
   const result = useMemo(() => parseSyntaxTree(source), [source])
   const diagram = useMemo(
-    () => (result.kind === "tree" ? layoutSyntaxTree(result.tree) : null),
-    [result]
+    () =>
+      result.kind === "tree"
+        ? layoutSyntaxTree(result.tree, measureLabel)
+        : null,
+    [result, measureLabel]
   )
 
+  useEffect(() => {
+    const context = document.createElement("canvas").getContext("2d")
+    if (!context) return
+
+    context.font = `${labelFontSize}px ${labelFontFamily}`
+    context.textAlign = "center"
+    setMeasureLabel(() => (label: string) => {
+      const { width, actualBoundingBoxLeft, actualBoundingBoxRight } =
+        context.measureText(label)
+      return Math.max(
+        width,
+        2 * actualBoundingBoxLeft,
+        2 * actualBoundingBoxRight
+      )
+    })
+  }, [])
+
   function download() {
-    const xml = new XMLSerializer().serializeToString(svg.current!)
+    const xml = new XMLSerializer().serializeToString(svg.current!).replace(
+      // oxlint-disable-next-line no-control-regex -- XML 1.0 forbids these code points.
+      /[\u0000-\u0008\u000b\u000c\u000e-\u001f\ud800-\udfff\ufffe\uffff]/gu,
+      "\ufffd"
+    )
     downloadBlob(
       new Blob([xml], { type: "image/svg+xml;charset=utf-8" }),
       "syntax-tree.svg"
@@ -80,7 +106,7 @@ export default function SyntaxTreeGenerator({
           <Textarea
             ref={input}
             id={id}
-            dir="ltr"
+            dir="auto"
             rows={9}
             spellCheck={false}
             autoCapitalize="off"
@@ -144,12 +170,16 @@ export default function SyntaxTreeGenerator({
                   fill="currentColor"
                   textAnchor="middle"
                   dominantBaseline="central"
-                  fontFamily="system-ui, sans-serif"
-                  fontSize={17}
-                  style={{ unicodeBidi: "plaintext" }}
+                  fontFamily={labelFontFamily}
+                  fontSize={labelFontSize}
                 >
                   {diagram.nodes.map(({ x, y, label }) => (
-                    <text key={`${x},${y}`} x={x} y={y}>
+                    <text
+                      key={`${x},${y}`}
+                      x={x}
+                      y={y}
+                      style={{ unicodeBidi: "plaintext" }}
+                    >
                       {label}
                     </text>
                   ))}
