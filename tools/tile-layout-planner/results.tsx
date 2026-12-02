@@ -24,7 +24,7 @@ export function useLayoutFormat(lang: string, unit: Unit, messages: Messages) {
 type Format = ReturnType<typeof useLayoutFormat>
 
 export function LayoutPreview({
-  layout,
+  layout: result,
   messages: m,
   format,
   elementRef,
@@ -34,10 +34,15 @@ export function LayoutPreview({
   format: Format
   elementRef: Ref<HTMLElement>
 }) {
-  const paths = useMemo(
-    () => (typeof layout === "string" ? null : tilePaths(layout)),
-    [layout]
+  const layout = useMemo(
+    () =>
+      typeof result === "string"
+        ? result
+        : { ...result, paths: tilePaths(result) },
+    [result]
   )
+  const size =
+    typeof layout === "string" ? "" : format.size(layout.width, layout.height)
 
   return (
     <figure
@@ -56,30 +61,37 @@ export function LayoutPreview({
         {typeof layout !== "string" && (
           <strong className="flex items-center gap-1.5 text-xs font-medium text-muted-foreground">
             <Ruler className="size-4 shrink-0" aria-hidden="true" />
-            <bdi>{format.size(layout.width, layout.height)}</bdi>
+            <bdi>{size}</bdi>
           </strong>
         )}
       </figcaption>
       <div className="flex h-[clamp(13rem,45vw,28rem)] items-center justify-center overflow-hidden bg-muted/45 p-4 sm:p-6">
-        {typeof layout !== "string" && paths ? (
+        {typeof layout === "string" ? (
+          <p
+            role="status"
+            className="max-w-64 text-center text-sm text-muted-foreground"
+          >
+            {m[layout]}
+          </p>
+        ) : (
           <svg
             className="size-full min-w-0 overflow-visible"
             viewBox={`0 0 ${layout.width} ${layout.height}`}
             width={layout.width}
             height={layout.height}
             role="img"
-            aria-label={`${m.preview} · ${format.size(layout.width, layout.height)}`}
+            aria-label={`${m.preview} · ${size}`}
           >
             <rect width={layout.width} height={layout.height} fill="#fbfafa" />
             <path
-              d={paths.full}
+              d={layout.paths.full}
               fill={FULL_COLOR}
               stroke="#55716b"
               strokeWidth={0.36}
               vectorEffect="non-scaling-stroke"
             />
             <path
-              d={paths.cut}
+              d={layout.paths.cut}
               fill={CUT_COLOR}
               stroke="#8e653d"
               strokeWidth={0.36}
@@ -94,15 +106,6 @@ export function LayoutPreview({
               vectorEffect="non-scaling-stroke"
             />
           </svg>
-        ) : (
-          typeof layout === "string" && (
-            <p
-              role="status"
-              className="max-w-64 text-center text-sm text-muted-foreground"
-            >
-              {m[layout]}
-            </p>
-          )
         )}
       </div>
       {typeof layout !== "string" && (

@@ -14,7 +14,7 @@ const title = "Tile Layout Planner"
 const key = "inbrowser:tile-layout"
 const button = (name: string) => screen.getByRole("button", { name })
 const field = (name: string) =>
-  screen.getByRole<HTMLInputElement>("spinbutton", { name, exact: true })
+  screen.getByRole<HTMLInputElement>("spinbutton", { name })
 const fieldChange = (name: string, value: string) =>
   fireEvent.change(field(name), { target: { value } })
 

@@ -45,6 +45,35 @@ export function LayoutSettings({
     </label>
   )
 
+  function choices<Key extends "pattern" | "alignment">(
+    key: Key,
+    options: readonly Draft[Key][]
+  ) {
+    return (
+      <fieldset className="min-w-0 space-y-2 border-t pt-2">
+        <legend className="pe-2 text-sm font-semibold">{m[key]}</legend>
+        <div className="flex flex-wrap gap-1.5">
+          {options.map((option) => {
+            const selected = draft[key] === option
+            return (
+              <Button
+                type="button"
+                size="sm"
+                key={option}
+                variant={selected ? "default" : "outline"}
+                aria-pressed={selected}
+                onClick={() => onChange({ ...draft, [key]: option })}
+                className="min-h-9"
+              >
+                {m[option]}
+              </Button>
+            )
+          })}
+        </div>
+      </fieldset>
+    )
+  }
+
   return (
     <section
       className="min-w-0 space-y-4 rounded-xl border p-4 lg:row-span-2"
@@ -109,42 +138,8 @@ export function LayoutSettings({
           </Button>
         </div>
       </fieldset>
-      <fieldset className="min-w-0 space-y-2 border-t pt-2">
-        <legend className="pe-2 text-sm font-semibold">{m.pattern}</legend>
-        <div className="flex flex-wrap gap-1.5">
-          {(Object.keys(PATTERN_ROWS) as Pattern[]).map((pattern) => (
-            <Button
-              type="button"
-              size="sm"
-              key={pattern}
-              variant={draft.pattern === pattern ? "default" : "outline"}
-              aria-pressed={draft.pattern === pattern}
-              onClick={() => onChange({ ...draft, pattern })}
-              className="min-h-9"
-            >
-              {m[pattern]}
-            </Button>
-          ))}
-        </div>
-      </fieldset>
-      <fieldset className="min-w-0 space-y-2 border-t pt-2">
-        <legend className="pe-2 text-sm font-semibold">{m.alignment}</legend>
-        <div className="flex flex-wrap gap-1.5">
-          {ALIGNMENTS.map((alignment) => (
-            <Button
-              type="button"
-              size="sm"
-              key={alignment}
-              variant={draft.alignment === alignment ? "default" : "outline"}
-              aria-pressed={draft.alignment === alignment}
-              onClick={() => onChange({ ...draft, alignment })}
-              className="min-h-9"
-            >
-              {m[alignment]}
-            </Button>
-          ))}
-        </div>
-      </fieldset>
+      {choices("pattern", Object.keys(PATTERN_ROWS) as Pattern[])}
+      {choices("alignment", ALIGNMENTS)}
     </section>
   )
 }

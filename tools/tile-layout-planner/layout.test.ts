@@ -59,6 +59,35 @@ it("chooses wider symmetrical cuts or exact joint centering when full tiles fit"
   ])
 })
 
+it("covers the perimeter in a centered layout when a wider tile would leave a gap", () => {
+  const result = layout({
+    width: "3030",
+    height: "300",
+    tileWidth: "600",
+    tileHeight: "300",
+    grout: "5",
+    alignment: "center",
+  })
+  expect(result.pieces[0]).toMatchObject({ x: 0, width: 302.5 })
+  expect(result.pieces.at(-1)).toMatchObject({ x: 2727.5, width: 302.5 })
+})
+
+it("shifts a centered staggered pattern when a narrow strip falls wholly in a joint", () => {
+  const result = layout({
+    width: "2",
+    height: "1000",
+    tileWidth: "600",
+    tileHeight: "300",
+    grout: "5",
+    alignment: "center",
+    pattern: "half",
+  })
+  expect(result.pieces).toHaveLength(4)
+  for (const piece of result.pieces) {
+    expect(piece).toMatchObject({ x: 0, width: 2, cut: true })
+  }
+})
+
 it("uses the repeating tile pitch, including grout, for half and third offsets", () => {
   expect(
     layout({ pattern: "half" }).pieces.filter(({ y }) => y === 11)[0]

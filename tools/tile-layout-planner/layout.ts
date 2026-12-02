@@ -50,6 +50,19 @@ function clipStrips(
   return strips
 }
 
+function courseQuality(span: number, courses: Strip[][]) {
+  let gap = 0
+  let edge = span
+  for (const course of courses) {
+    const first = course[0]
+    const last = course.at(-1)
+    if (!first || !last) return { gap: span, edge: 0 }
+    gap = Math.max(gap, first.start + span - (last.start + last.size))
+    edge = Math.min(edge, first.size, last.size)
+  }
+  return { gap, edge }
+}
+
 function getCourses(
   span: number,
   tile: number,
@@ -58,23 +71,33 @@ function getCourses(
   rowCount: number,
   centered: boolean
 ) {
+  const offset = (tile + grout) / cycle
   const courses = (origin: number) =>
     Array.from({ length: Math.min(cycle, rowCount) }, (_, index) =>
-      clipStrips(span, tile, grout, origin - (index * (tile + grout)) / cycle)
+      clipStrips(span, tile, grout, origin - index * offset)
     )
   if (!centered) return courses(0)
-  const tileCenter = courses((span - tile) / 2)
-  const jointCenter = courses((span + grout) / 2)
-  function smallest(rows: Strip[][]) {
-    return Math.min(
-      ...rows.map((row) =>
-        row.length === 0 ? 0 : Math.min(row[0]!.size, row[row.length - 1]!.size)
-      )
-    )
+  const tileCenter = (span - tile) / 2
+  let best = courses(tileCenter)
+  let quality = courseQuality(span, best)
+
+  function compare(origin: number) {
+    const candidate = courses(origin)
+    const next = courseQuality(span, candidate)
+    if (
+      next.gap < quality.gap - EPSILON ||
+      (Math.abs(next.gap - quality.gap) <= EPSILON &&
+        next.edge > quality.edge + EPSILON)
+    ) {
+      best = candidate
+      quality = next
+    }
   }
-  return smallest(jointCenter) > smallest(tileCenter) + EPSILON
-    ? jointCenter
-    : tileCenter
+
+  compare((span + grout) / 2)
+  // A narrow strip can fall wholly in a joint on a staggered row.
+  if (quality.gap >= span - EPSILON) compare(tileCenter + offset / 2)
+  return best
 }
 
 export function planLayout(draft: Draft): Layout | "invalid" | "tooMany" {
@@ -158,9 +181,10 @@ export function planLayout(draft: Draft): Layout | "invalid" | "tooMany" {
 export function tilePaths({ pieces }: Layout) {
   const paths = { full: "", cut: "" }
   for (const piece of pieces) {
-    const { x, y, width, height, cut } = piece
+    const { x, y, height, cut } = piece
+    const width = roundMillimeters(piece.width)
     paths[cut ? "cut" : "full"] +=
-      `M${roundMillimeters(x)} ${roundMillimeters(y)}h${roundMillimeters(width)}v${roundMillimeters(height)}h${-roundMillimeters(width)}z`
+      `M${roundMillimeters(x)} ${roundMillimeters(y)}h${width}v${roundMillimeters(height)}h${-width}z`
   }
   return paths
 }
