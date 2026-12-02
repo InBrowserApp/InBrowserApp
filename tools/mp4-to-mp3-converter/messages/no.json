@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Velg MP4-video",
+  "changeFile": "Bytt video",
+  "dropHint": "eller slipp en video her",
+  "privacy": "Videoen blir på denne enheten.",
+  "convert": "Konverter til MP3",
+  "converting": "Konverterer til MP3…",
+  "cancel": "Avbryt",
+  "ready": "MP3-filen er klar",
+  "preview": "Lytt til lyden fra videoen",
+  "download": "Last ned MP3",
+  "noAudio": "Denne videoen har ikke noe lydspor. Velg en video med lyd.",
+  "failed": "Videoen kunne ikke konverteres. Prøv en annen MP4- eller M4V-fil."
+}

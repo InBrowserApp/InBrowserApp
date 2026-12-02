@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Pilih video MP4",
+  "changeFile": "Ganti video",
+  "dropHint": "atau seret video ke sini",
+  "privacy": "Video Anda tetap di perangkat ini.",
+  "convert": "Konversi ke MP3",
+  "converting": "Mengonversi ke MP3…",
+  "cancel": "Batal",
+  "ready": "MP3 siap diunduh",
+  "preview": "Pratinjau audio hasil ekstraksi",
+  "download": "Unduh MP3",
+  "noAudio": "Video ini tidak memiliki trek audio. Pilih video yang memiliki suara.",
+  "failed": "Video ini tidak dapat dikonversi. Coba file MP4 atau M4V lain."
+}

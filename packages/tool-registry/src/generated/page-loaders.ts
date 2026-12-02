@@ -514,6 +514,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "mouse-tester": () => import("@tool/mouse-tester/page"),
   "mov-to-mp4-converter": () => import("@tool/mov-to-mp4-converter/page"),
   "mp3-tag-editor": () => import("@tool/mp3-tag-editor/page"),
+  "mp4-to-mp3-converter": () => import("@tool/mp4-to-mp3-converter/page"),
   "msg-emlx-to-eml-converter": () =>
     import("@tool/msg-emlx-to-eml-converter/page"),
   "multitouch-test": () => import("@tool/multitouch-test/page"),

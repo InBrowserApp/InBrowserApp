@@ -2073,6 +2073,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mp3-tag-editor",
   },
   {
+    category: "audio",
+    name: "MP4をMP3に変換",
+    slug: "mp4-to-mp3-converter",
+  },
+  {
     category: "document",
     name: "MSG・EMLX を EML に変換",
     slug: "msg-emlx-to-eml-converter",

@@ -421,6 +421,7 @@
     "@tool/mouse-tester": "workspace:*",
     "@tool/mov-to-mp4-converter": "workspace:*",
     "@tool/mp3-tag-editor": "workspace:*",
+    "@tool/mp4-to-mp3-converter": "workspace:*",
     "@tool/msg-emlx-to-eml-converter": "workspace:*",
     "@tool/multitouch-test": "workspace:*",
     "@tool/murmurhash3-x64-128-hash-text-or-file": "workspace:*",

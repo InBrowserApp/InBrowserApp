@@ -1,0 +1,14 @@
+{
+  "chooseFile": "MP4-Video auswählen",
+  "changeFile": "Video wechseln",
+  "dropHint": "oder ein Video hierher ziehen",
+  "privacy": "Dein Video bleibt auf diesem Gerät.",
+  "convert": "In MP3 umwandeln",
+  "converting": "Wird in MP3 umgewandelt…",
+  "cancel": "Abbrechen",
+  "ready": "MP3-Datei ist fertig",
+  "preview": "Extrahierte Tonspur anhören",
+  "download": "MP3 herunterladen",
+  "noAudio": "Dieses Video enthält keine Tonspur. Wähle ein Video mit Ton.",
+  "failed": "Das Video konnte nicht umgewandelt werden. Versuche es mit einer anderen MP4- oder M4V-Datei."
+}

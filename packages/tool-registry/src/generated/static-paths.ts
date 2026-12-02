@@ -38090,6 +38090,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mp4-to-mp3-converter",
+    language: "ar",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "de",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "en",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "es",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "fr",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "he",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "hi",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "id",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "it",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "ja",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "ko",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "ms",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "nl",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "no",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "pl",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "pt",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "ru",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "sv",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "th",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "tr",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "vi",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "mp4-to-mp3-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "msg-emlx-to-eml-converter",
     language: "ar",
   },
