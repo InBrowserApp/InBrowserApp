@@ -1,0 +1,24 @@
+{
+  "settings": "Parametri del circuito",
+  "topology": "Collegamento",
+  "topologies": {
+    "series": "In serie",
+    "parallel": "In parallelo",
+    "mixed": "Serie-parallelo"
+  },
+  "source": "Tensione della sorgente",
+  "resistorLabel": "Resistenza di R{number}",
+  "resistorUnit": "Unità di misura di R{number}",
+  "reset": "Ripristina",
+  "diagram": "Schema del circuito ({topology})",
+  "equivalent": "Resistenza equivalente",
+  "totalCurrent": "Corrente totale",
+  "totalPower": "Potenza totale",
+  "details": "Misure per resistore",
+  "resistor": "Resistore",
+  "voltageDrop": "Caduta di tensione",
+  "current": "Corrente",
+  "power": "Potenza",
+  "invalid": "Inserisci la tensione della sorgente e una resistenza maggiore di zero per ciascun resistore.",
+  "range": "I valori calcolati superano l’intervallo numerico. Prova a usare valori più piccoli."
+}

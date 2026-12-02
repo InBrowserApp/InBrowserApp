@@ -1,0 +1,24 @@
+{
+  "settings": "Thông số mạch",
+  "topology": "Cách mắc",
+  "topologies": {
+    "series": "Nối tiếp",
+    "parallel": "Song song",
+    "mixed": "Hỗn hợp"
+  },
+  "source": "Điện áp nguồn",
+  "resistorLabel": "Giá trị điện trở R{number}",
+  "resistorUnit": "Đơn vị của R{number}",
+  "reset": "Đặt lại",
+  "diagram": "Sơ đồ mạch kiểu {topology}",
+  "equivalent": "Điện trở tương đương",
+  "totalCurrent": "Dòng điện tổng",
+  "totalPower": "Tổng công suất",
+  "details": "Kết quả đo từng điện trở",
+  "resistor": "Điện trở",
+  "voltageDrop": "Độ sụt áp",
+  "current": "Dòng điện",
+  "power": "Công suất",
+  "invalid": "Hãy nhập điện áp nguồn và giá trị lớn hơn 0 cho mỗi điện trở.",
+  "range": "Kết quả tính toán vượt phạm vi biểu diễn. Hãy thử các giá trị nhỏ hơn."
+}

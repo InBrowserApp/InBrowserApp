@@ -733,6 +733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "date-age-calculator",
   },
   {
+    category: "developer",
+    name: "Lab Rangkaian DC",
+    slug: "dc-circuit-lab",
+  },
+  {
     category: "misc",
     name: "Tes Piksel Mati",
     slug: "dead-pixel-test",

@@ -1,0 +1,4 @@
+{
+  "name": "DC Circuit Lab",
+  "description": "Compare series, parallel, and mixed DC resistor circuits. Adjust the source voltage and see equivalent resistance, current, voltage drops, and power."
+}

@@ -733,6 +733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "date-age-calculator",
   },
   {
+    category: "developer",
+    name: "مختبر دوائر التيار المستمر",
+    slug: "dc-circuit-lab",
+  },
+  {
     category: "misc",
     name: "اختبار البكسلات الميتة",
     slug: "dead-pixel-test",

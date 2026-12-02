@@ -1,0 +1,24 @@
+{
+  "settings": "电路输入",
+  "topology": "连接方式",
+  "topologies": {
+    "series": "串联",
+    "parallel": "并联",
+    "mixed": "串并联"
+  },
+  "source": "电源电压",
+  "resistorLabel": "R{number} 的阻值",
+  "resistorUnit": "R{number} 的单位",
+  "reset": "重置",
+  "diagram": "{topology}电路图",
+  "equivalent": "等效电阻",
+  "totalCurrent": "总电流",
+  "totalPower": "总功率",
+  "details": "电阻测量值",
+  "resistor": "电阻",
+  "voltageDrop": "电压降",
+  "current": "电流",
+  "power": "功率",
+  "invalid": "请输入电源电压，并为每个电阻输入大于零的阻值。",
+  "range": "计算值超出了数值范围。请尝试更小的数值。"
+}

@@ -1,0 +1,24 @@
+{
+  "settings": "Devre ayarları",
+  "topology": "Bağlantı",
+  "topologies": {
+    "series": "Seri",
+    "parallel": "Paralel",
+    "mixed": "Seri-paralel"
+  },
+  "source": "Kaynak gerilimi",
+  "resistorLabel": "R{number} direnç değeri",
+  "resistorUnit": "R{number} birimi",
+  "reset": "Sıfırla",
+  "diagram": "{topology} devre şeması",
+  "equivalent": "Eşdeğer direnç",
+  "totalCurrent": "Toplam akım",
+  "totalPower": "Toplam güç",
+  "details": "Direnç ölçümleri",
+  "resistor": "Direnç",
+  "voltageDrop": "Gerilim düşümü",
+  "current": "Akım",
+  "power": "Güç",
+  "invalid": "Kaynak gerilimini ve her direnç için sıfırdan büyük bir değer girin.",
+  "range": "Hesaplanan değerler sayısal aralığı aşıyor. Daha küçük değerler deneyin."
+}

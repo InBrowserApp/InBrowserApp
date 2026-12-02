@@ -1,0 +1,24 @@
+{
+  "settings": "Paramètres du circuit",
+  "topology": "Montage",
+  "topologies": {
+    "series": "En série",
+    "parallel": "En parallèle",
+    "mixed": "Série-parallèle"
+  },
+  "source": "Tension de la source",
+  "resistorLabel": "Résistance de R{number}",
+  "resistorUnit": "Unité de R{number}",
+  "reset": "Réinitialiser",
+  "diagram": "Schéma du circuit ({topology})",
+  "equivalent": "Résistance équivalente",
+  "totalCurrent": "Courant total",
+  "totalPower": "Puissance totale",
+  "details": "Mesures par résistance",
+  "resistor": "Résistance",
+  "voltageDrop": "Chute de tension",
+  "current": "Courant",
+  "power": "Puissance",
+  "invalid": "Saisissez la tension de la source et une valeur strictement positive pour chaque résistance.",
+  "range": "Les résultats dépassent la plage numérique. Essayez des valeurs plus petites."
+}

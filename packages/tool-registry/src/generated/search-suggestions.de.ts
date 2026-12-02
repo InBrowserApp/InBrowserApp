@@ -733,6 +733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "date-age-calculator",
   },
   {
+    category: "developer",
+    name: "Labor für Gleichstromschaltungen",
+    slug: "dc-circuit-lab",
+  },
+  {
     category: "misc",
     name: "Pixelfehler-Test",
     slug: "dead-pixel-test",

@@ -1,0 +1,24 @@
+{
+  "settings": "Tetapan litar",
+  "topology": "Sambungan",
+  "topologies": {
+    "series": "Siri",
+    "parallel": "Selari",
+    "mixed": "Siri-selari"
+  },
+  "source": "Voltan sumber",
+  "resistorLabel": "Rintangan R{number}",
+  "resistorUnit": "Unit bagi R{number}",
+  "reset": "Tetapkan semula",
+  "diagram": "Rajah litar {topology}",
+  "equivalent": "Rintangan setara",
+  "totalCurrent": "Arus keseluruhan",
+  "totalPower": "Jumlah kuasa",
+  "details": "Ukuran setiap perintang",
+  "resistor": "Perintang",
+  "voltageDrop": "Susutan voltan",
+  "current": "Arus",
+  "power": "Kuasa",
+  "invalid": "Masukkan voltan sumber dan nilai rintangan lebih besar daripada sifar untuk setiap perintang.",
+  "range": "Hasil pengiraan melebihi julat nombor yang disokong. Cuba nilai yang lebih kecil."
+}

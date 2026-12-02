@@ -733,6 +733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "date-age-calculator",
   },
   {
+    category: "developer",
+    name: "Phòng thí nghiệm mạch điện một chiều",
+    slug: "dc-circuit-lab",
+  },
+  {
     category: "misc",
     name: "Kiểm tra điểm chết màn hình",
     slug: "dead-pixel-test",

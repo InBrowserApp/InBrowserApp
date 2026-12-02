@@ -1,0 +1,4 @@
+{
+  "name": "Labb för likströmskretsar",
+  "description": "Jämför serie-, parallell- och blandkopplade likströmskretsar med resistorer. Ändra källspänningen och se ersättningsresistans, ström, spänningsfall och effekt."
+}

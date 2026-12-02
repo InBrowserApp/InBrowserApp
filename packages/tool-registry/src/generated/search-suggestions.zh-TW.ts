@@ -733,6 +733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "date-age-calculator",
   },
   {
+    category: "developer",
+    name: "直流電路實驗室",
+    slug: "dc-circuit-lab",
+  },
+  {
     category: "misc",
     name: "螢幕壞點測試",
     slug: "dead-pixel-test",

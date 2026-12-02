@@ -733,6 +733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "date-age-calculator",
   },
   {
+    category: "developer",
+    name: "Лаборатория цепей постоянного тока",
+    slug: "dc-circuit-lab",
+  },
+  {
     category: "misc",
     name: "Проверка экрана на битые пиксели",
     slug: "dead-pixel-test",
