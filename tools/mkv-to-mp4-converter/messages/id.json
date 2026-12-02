@@ -14,6 +14,7 @@
   "unsupported": "Tidak ada trek video dalam MKV ini yang dapat disalin ke MP4. Coba file dengan video H.264, HEVC, AV1, atau VP9.",
   "copyNote": "Video dan audio disalin tanpa pengodean ulang.",
   "excludedNote": "Sebagian trek tetap di MKV asli.",
+  "subtitlesNote": "Trek subtitle tetap di MKV asli.",
   "silentNote": "MP4 hanya akan berisi video.",
   "export": "Ekspor MP4",
   "exportVideoOnly": "Ekspor video saja",

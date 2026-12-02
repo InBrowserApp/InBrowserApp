@@ -14,6 +14,7 @@
   "unsupported": "Ce MKV ne contient aucune piste vidéo que l’outil puisse copier en MP4. Essayez un fichier avec une piste vidéo H.264, HEVC, AV1 ou VP9.",
   "copyNote": "Les pistes vidéo et audio sont copiées sans réencodage.",
   "excludedNote": "Certaines pistes restent dans le MKV d’origine.",
+  "subtitlesNote": "Les pistes de sous-titres restent dans le MKV d’origine.",
   "silentNote": "Le MP4 contiendra uniquement la vidéo.",
   "export": "Exporter en MP4",
   "exportVideoOnly": "Exporter sans audio",

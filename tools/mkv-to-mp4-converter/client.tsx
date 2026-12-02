@@ -146,7 +146,9 @@ function Converter({
                   </p>
                   {!videoOnly && tracks.excluded.length > 0 && (
                     <p className="text-sm text-muted-foreground">
-                      {m.excludedNote}
+                      {tracks.excluded.some(({ kind }) => kind === "subtitle")
+                        ? m.subtitlesNote
+                        : m.excludedNote}
                     </p>
                   )}
                   {resultURL ? (

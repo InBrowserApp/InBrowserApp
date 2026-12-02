@@ -14,6 +14,7 @@
   "unsupported": "Fail MKV ini tiada trek video yang boleh disalin ke MP4. Cuba fail dengan video H.264, HEVC, AV1 atau VP9.",
   "copyNote": "Video dan audio disalin tanpa pengekodan semula.",
   "excludedNote": "Sesetengah trek kekal dalam MKV asal.",
+  "subtitlesNote": "Trek sari kata kekal dalam MKV asal.",
   "silentNote": "MP4 hanya akan mengandungi video.",
   "export": "Eksport MP4",
   "exportVideoOnly": "Eksport video sahaja",

@@ -14,6 +14,7 @@
   "unsupported": "這個 MKV 沒有可複製到 MP4 的視訊軌道。請試試採用 H.264、HEVC、AV1 或 VP9 編碼的 MKV 影片。",
   "copyNote": "直接複製視訊和音訊軌道，無需重新編碼。",
   "excludedNote": "部分軌道會留在原始 MKV 檔案中。",
+  "subtitlesNote": "字幕軌道會留在原始 MKV 檔案中。",
   "silentNote": "匯出的 MP4 只包含畫面。",
   "export": "匯出 MP4",
   "exportVideoOnly": "只匯出畫面",

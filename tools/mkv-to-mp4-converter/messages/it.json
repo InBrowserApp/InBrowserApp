@@ -14,6 +14,7 @@
   "unsupported": "Questo MKV non contiene tracce video che lo strumento possa copiare in MP4. Prova un file con una traccia video H.264, HEVC, AV1 o VP9.",
   "copyNote": "Le tracce video e audio vengono copiate senza ricodifica.",
   "excludedNote": "Alcune tracce restano nel file MKV originale.",
+  "subtitlesNote": "Le tracce dei sottotitoli restano nel file MKV originale.",
   "silentNote": "Il file MP4 conterrà solo il video.",
   "export": "Esporta MP4",
   "exportVideoOnly": "Esporta solo il video",

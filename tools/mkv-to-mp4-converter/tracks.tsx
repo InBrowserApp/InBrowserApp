@@ -48,7 +48,8 @@ export function TrackList({
               track.codec.replaceAll("_", " ").toUpperCase())
           const code = track.language === "und" ? undefined : track.language
           const localized =
-            code && /^[a-z]{2,3}$/i.test(code)
+            code &&
+            /^[a-z]{2,3}(?:-[a-z]{4})?(?:-(?:[a-z]{2}|\d{3}))?$/i.test(code)
               ? (languages.of(code) ?? code)
               : code
           const detail = [codec, localized, track.title]

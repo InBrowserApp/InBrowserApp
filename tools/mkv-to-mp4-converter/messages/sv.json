@@ -14,6 +14,7 @@
   "unsupported": "Verktyget kan inte kopiera något videospår från den här MKV-filen till MP4. Välj en fil med H.264-, HEVC-, AV1- eller VP9-video.",
   "copyNote": "Video- och ljudspår kopieras utan omkodning.",
   "excludedNote": "Vissa spår stannar kvar i den ursprungliga MKV-filen.",
+  "subtitlesNote": "Undertextspåren finns kvar i den ursprungliga MKV-filen.",
   "silentNote": "MP4-filen innehåller bara bild.",
   "export": "Exportera MP4",
   "exportVideoOnly": "Exportera bara video",

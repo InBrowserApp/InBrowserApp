@@ -14,6 +14,7 @@
   "unsupported": "This MKV has no video track the tool can copy to MP4. Try a file with H.264, HEVC, AV1, or VP9 video.",
   "copyNote": "Video and audio are copied without re-encoding.",
   "excludedNote": "Some tracks stay in the original MKV.",
+  "subtitlesNote": "Subtitle tracks stay in the original MKV.",
   "silentNote": "The MP4 will contain video only.",
   "export": "Export MP4",
   "exportVideoOnly": "Export video only",

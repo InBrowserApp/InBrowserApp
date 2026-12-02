@@ -20,7 +20,7 @@ const source = {
       index: 1,
       codec_type: "audio",
       codec_name: "aac",
-      tags: { language: "eng", title: "Desktop audio" },
+      tags: { language: "ENG", title: "Desktop audio" },
     },
     {
       index: 2,
@@ -32,7 +32,7 @@ const source = {
       index: 3,
       codec_type: "audio",
       codec_name: "opus",
-      tags: { title: "Mic" },
+      tags: { title: "Mic", language: "pt-BR" },
     },
     { index: 4, codec_type: "audio", codec_name: "flac" },
     { index: 5, codec_type: "attachment", codec_name: "ttf" },
@@ -49,9 +49,11 @@ beforeEach(() => {
   vi.resetAllMocks()
   worker.ffmpeg.ffprobe.mockResolvedValue(-1)
   worker.ffmpeg.exec.mockResolvedValue(0)
-  worker.ffmpeg.readFile.mockImplementation(async (name: string) =>
-    name === "tracks.json" ? JSON.stringify(source) : Uint8Array.of(1, 2, 3)
-  )
+  worker.ffmpeg.readFile.mockImplementation(async (name: string) => {
+    if (name === "tracks.json") return JSON.stringify(source)
+    if (name === "output-picture.csv") return "150\n"
+    return Uint8Array.of(1, 2, 3)
+  })
 })
 
 it("lists every copied track and keeps captions, cover art and unsupported audio separate", async () => {
@@ -61,7 +63,7 @@ it("lists every copied track and keeps captions, cover art and unsupported audio
     index: 1,
     kind: "audio",
     codec: "aac",
-    language: "eng",
+    language: "ENG",
     title: "Desktop audio",
   })
   expect(plan.excluded.map(({ index, kind }) => [index, kind])).toEqual([
@@ -99,7 +101,7 @@ it("writes only the advertised tracks using stream copy and closes after a failu
   expect(result.type).toBe("video/mp4")
   expect(worker.ffmpeg.exec).toHaveBeenCalledWith([
     "-abort_on",
-    "empty_output_stream",
+    "empty_output",
     "-i",
     "/input/source",
     "-map",
@@ -112,6 +114,12 @@ it("writes only the advertised tracks using stream copy and closes after a failu
     "copy",
     "-copytb",
     "1",
+    "-metadata:s:1",
+    "handler_name=Desktop audio",
+    "-metadata:s:1",
+    "language=eng",
+    "-metadata:s:2",
+    "handler_name=Mic · pt-BR",
     "-movflags",
     "+faststart",
     "video.mp4",
@@ -121,4 +129,14 @@ it("writes only the advertised tracks using stream copy and closes after a failu
     "Could not remux the video to MP4"
   )
   expect(worker.close).toHaveBeenCalledTimes(3)
+})
+
+it("rejects an audio-only result when the input picture track is empty", async () => {
+  const plan = await readTrackPlan(file, signal)
+  worker.ffmpeg.readFile.mockResolvedValueOnce("")
+  await expect(remuxMkv(file, plan, signal)).rejects.toThrow(
+    "No video frames in the MP4"
+  )
+  expect(worker.ffmpeg.readFile).not.toHaveBeenCalledWith("video.mp4", "binary")
+  expect(worker.close).toHaveBeenCalledTimes(2)
 })

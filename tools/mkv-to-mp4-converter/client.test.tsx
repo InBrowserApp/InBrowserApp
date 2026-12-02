@@ -59,9 +59,9 @@ it("shows included and excluded tracks before copying and downloading MP4", asyn
   await screen.findByRole("heading", { name: messages.included })
   expect(screen.getByRole("heading", { name: messages.excluded })).toBeTruthy()
   expect(screen.getByText("AAC · English · Desktop audio")).toBeTruthy()
-  expect(screen.getByText("Opus · pt-BR")).toBeTruthy()
+  expect(screen.getByText("Opus · Brazilian Portuguese")).toBeTruthy()
   expect(screen.getByText("SRT")).toBeTruthy()
-  expect(screen.getByText(messages.excludedNote)).toBeTruthy()
+  expect(screen.getByText(messages.subtitlesNote)).toBeTruthy()
   click(messages.export)
   expect(
     await screen.findByRole("link", { name: messages.download })

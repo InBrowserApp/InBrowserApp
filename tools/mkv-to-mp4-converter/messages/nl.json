@@ -14,6 +14,7 @@
   "unsupported": "Dit MKV-bestand heeft geen videospoor dat naar MP4 kan worden gekopieerd. Kies een bestand met H.264-, HEVC-, AV1- of VP9-video.",
   "copyNote": "Video- en audiosporen worden gekopieerd zonder opnieuw te coderen.",
   "excludedNote": "Sommige sporen blijven in het oorspronkelijke MKV-bestand.",
+  "subtitlesNote": "Ondertitels blijven in het oorspronkelijke MKV-bestand.",
   "silentNote": "De MP4 bevat alleen beeld.",
   "export": "MP4 exporteren",
   "exportVideoOnly": "Alleen video exporteren",

@@ -14,6 +14,7 @@
   "unsupported": "このMKVにはMP4にコピーできる映像トラックがありません。H.264、HEVC、AV1、VP9のいずれかでエンコードされたMKV動画をお試しください。",
   "copyNote": "映像と音声は再エンコードせずにコピーします。",
   "excludedNote": "一部のトラックは元のMKVに残ります。",
+  "subtitlesNote": "字幕トラックは元のMKVに残ります。",
   "silentNote": "書き出すMP4には映像のみが含まれます。",
   "export": "MP4を書き出す",
   "exportVideoOnly": "映像のみを書き出す",

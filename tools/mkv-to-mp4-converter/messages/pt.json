@@ -14,6 +14,7 @@
   "unsupported": "Este MKV não tem uma faixa de vídeo que possa ser copiada para MP4. Tente um arquivo com vídeo H.264, HEVC, AV1 ou VP9.",
   "copyNote": "As faixas de vídeo e áudio são copiadas sem recodificação.",
   "excludedNote": "Algumas faixas ficam no MKV original.",
+  "subtitlesNote": "As faixas de legenda ficam no MKV original.",
   "silentNote": "O MP4 vai conter apenas vídeo.",
   "export": "Exportar MP4",
   "exportVideoOnly": "Exportar apenas o vídeo",
