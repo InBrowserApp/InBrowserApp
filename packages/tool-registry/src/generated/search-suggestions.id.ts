@@ -3308,6 +3308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "misc",
+    name: "Pembuat Bagan dan Jadwal Turnamen",
+    slug: "tournament-bracket-scheduler",
+  },
+  {
     category: "image",
     name: "Pangkas Tepi Transparan",
     slug: "transparent-image-trimmer",

@@ -84769,6 +84769,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "tournament-bracket-scheduler",
+    category: "misc",
+    icon: "list-tree",
+    tags: [
+      "tournament bracket generator",
+      "tournament schedule maker",
+      "single elimination bracket",
+      "round robin schedule generator",
+      "knockout bracket",
+      "fixture generator",
+      "match schedule csv",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ مخطّط البطولة وجدول المباريات",
+        description:
+          "أنشئ مخطّط خروج المغلوب حسب التصنيف أو جدول دوري من دور واحد لعدد من 2 إلى 32 فريقًا أو لاعبًا. حدّد مواعيد المباريات ومساحات اللعب، وراعِ التأهّل المباشر والراحة، ثم نزّل الجدول الكامل بصيغة CSV.",
+      },
+      de: {
+        name: "Turnierbaum- und Spielplan-Generator",
+        description:
+          "Erstelle für 2–32 Teams oder Spieler einen K.-o.-Turnierbaum mit Setzliste oder einen Spielplan nach dem Modus Jeder gegen jeden. Plane Spielzeiten, Spielflächen und Freilose und lade alle Begegnungen als CSV herunter.",
+      },
+      en: {
+        name: "Tournament Bracket & Schedule Maker",
+        description:
+          "Generate a seeded single-elimination bracket or a round-robin schedule for 2–32 teams or players. Assign match times and playing areas, account for byes, and download the full fixture list as a CSV.",
+      },
+      es: {
+        name: "Generador de cuadros y calendarios de torneos",
+        description:
+          "Crea un cuadro de eliminación directa con cabezas de serie o un calendario de todos contra todos a una vuelta para 2–32 equipos o jugadores. Asigna horarios y espacios de juego, contempla pases directos y descansos y descarga todos los partidos en CSV.",
+      },
+      fr: {
+        name: "Générateur de tableau et de calendrier de tournoi",
+        description:
+          "Créez un tableau à élimination directe avec têtes de série ou un calendrier toutes rondes en aller simple pour 2 à 32 équipes ou joueurs. Attribuez les horaires et les aires de jeu, prévoyez les exemptions et téléchargez tous les matchs en CSV.",
+      },
+      he: {
+        name: "מחולל עץ טורניר ולוח משחקים",
+        description:
+          "צרו עץ נוקאאוט לפי דירוג או לוח משחקים לליגה בסיבוב אחד ל־2 עד 32 קבוצות או שחקנים. קבעו זמני משחק ועמדות משחק, הביאו בחשבון מנוחה והעפלה אוטומטית והורידו את הלוח המלא כ־CSV.",
+      },
+      hi: {
+        name: "टूर्नामेंट ब्रैकेट और मैच शेड्यूल मेकर",
+        description:
+          "2–32 टीमों या खिलाड़ियों के लिए वरीयता वाला नॉकआउट ब्रैकेट या राउंड रॉबिन शेड्यूल बनाएँ। मैचों के समय और खेलने की जगहें तय करें, बाई का ध्यान रखें और पूरी मैच सूची CSV में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Bagan dan Jadwal Turnamen",
+        description:
+          "Buat bagan gugur tunggal berunggulan atau jadwal setengah kompetisi untuk 2–32 tim atau pemain. Atur waktu dan tempat bermain, perhitungkan bye, lalu unduh daftar pertandingan lengkap sebagai CSV.",
+      },
+      it: {
+        name: "Generatore di tabelloni e calendari per tornei",
+        description:
+          "Crea un tabellone a eliminazione diretta con teste di serie o un girone all’italiana di sola andata per 2–32 squadre o giocatori. Assegna orari e postazioni di gioco, gestisci qualificazioni dirette e riposi e scarica il calendario completo in CSV.",
+      },
+      ja: {
+        name: "トーナメント表・対戦日程作成",
+        description:
+          "2〜32 件のチーム名や選手名を入力し、シード付きの勝ち抜き戦の組み合わせや総当たり戦の日程を作れます。試合時間や会場を指定し、対戦のない枠を含めて組み合わせを作り、全試合の日程を CSV で保存できます。",
+      },
+      ko: {
+        name: "대진표·경기 일정 만들기",
+        description:
+          "팀 또는 선수 이름을 2~32개 입력해 시드를 배정한 싱글 엘리미네이션 대진표나 풀리그 일정을 만드세요. 경기 시간과 장소를 배정하고 부전승이나 휴식을 반영한 전체 일정을 CSV로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Carta dan Jadual Kejohanan",
+        description:
+          "Jana carta kalah mati dengan peserta pilihan atau jadual liga satu pusingan untuk 2–32 pasukan atau pemain. Tetapkan masa dan ruang permainan, ambil kira bye dan muat turun jadual lengkap sebagai CSV.",
+      },
+      nl: {
+        name: "Toernooischema en wedstrijdplanner",
+        description:
+          "Maak een knock-outschema met plaatsing of een schema waarin iedereen één keer tegen elkaar speelt, voor 2–32 teams of spelers. Plan speeltijden en speelplekken, verwerk vrije rondes en download alle wedstrijden als CSV.",
+      },
+      no: {
+        name: "Turneringsplanlegger med cupskjema",
+        description:
+          "Lag et seedet cupskjema eller kampoppsett der alle møter alle, for 2–32 lag eller spillere. Fordel kamptider og spilleområder, håndter frirunder og last ned hele kampoppsettet som CSV.",
+      },
+      pl: {
+        name: "Generator drabinki i terminarza turnieju",
+        description:
+          "Utwórz drabinkę pucharową z rozstawieniem lub terminarz każdy z każdym dla 2–32 drużyn albo graczy. Przydziel godziny i stanowiska, uwzględnij wolne losy i pobierz pełny terminarz w formacie CSV.",
+      },
+      pt: {
+        name: "Gerador de chaveamento e calendário de torneios",
+        description:
+          "Crie chaves de mata-mata com cabeças de chave ou um calendário de todos contra todos em turno único para 2 a 32 times ou jogadores. Defina horários e áreas de jogo, organize avanços diretos e folgas e baixe a tabela completa em CSV.",
+      },
+      ru: {
+        name: "Генератор турнирной сетки и расписания",
+        description:
+          "Составьте турнирную сетку с посевом или расписание кругового турнира для 2–32 команд или игроков. Назначьте время и площадки, учтите проходы без игры и скачайте полное расписание в CSV.",
+      },
+      sv: {
+        name: "Turneringsträd och spelschema",
+        description:
+          "Skapa ett seedat turneringsträd med direkt utslagning eller ett schema där alla möter alla, för 2–32 lag eller spelare. Fördela matchtider och spelplatser, hantera frironder och ladda ned hela spelschemat som CSV.",
+      },
+      th: {
+        name: "เครื่องมือสร้างสายและตารางการแข่งขัน",
+        description:
+          "สร้างสายแข่งแบบแพ้คัดออกตามอันดับมือวาง หรือตารางแบบพบกันหมดสำหรับ 2–32 ทีมหรือผู้เล่น จัดเวลาและพื้นที่แข่ง คำนวณรอบบาย แล้วดาวน์โหลดตารางการแข่งขันฉบับเต็มเป็น CSV",
+      },
+      tr: {
+        name: "Turnuva Ağacı ve Fikstür Oluşturucu",
+        description:
+          "2–32 takım veya oyuncu için seri başlı tek eleme ağacı ya da tek devreli lig fikstürü hazırlayın. Maç saatlerini ve oyun alanlarını belirleyin, bay geçilen turları hesaba katın ve tüm fikstürü CSV olarak indirin.",
+      },
+      vi: {
+        name: "Trình tạo sơ đồ và lịch thi đấu",
+        description:
+          "Tạo sơ đồ loại trực tiếp có hạt giống hoặc lịch vòng tròn một lượt cho 2–32 đội hay người chơi. Xếp giờ và khu thi đấu, tính lượt miễn đấu hoặc nghỉ, rồi tải toàn bộ lịch dạng CSV.",
+      },
+      "zh-CN": {
+        name: "比赛对阵表与赛程生成器",
+        description:
+          "输入 2–32 个队名或选手姓名，生成按种子顺序编排的单败淘汰对阵表或单循环赛程。设置比赛时间和场地，自动安排轮空，并下载完整赛程 CSV。",
+      },
+      "zh-TW": {
+        name: "比賽對戰表與賽程產生器",
+        description:
+          "輸入 2–32 個隊名或選手姓名，依種子順序建立單敗淘汰對戰表，或安排單循環賽程。排定比賽時間與場地、自動安排輪空，並下載完整賽程 CSV。",
+      },
+    },
+  },
+  {
     slug: "transparent-image-trimmer",
     category: "image",
     icon: "scissors",

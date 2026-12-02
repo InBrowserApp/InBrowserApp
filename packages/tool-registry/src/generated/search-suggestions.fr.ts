@@ -3308,6 +3308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "misc",
+    name: "Générateur de tableau et de calendrier de tournoi",
+    slug: "tournament-bracket-scheduler",
+  },
+  {
     category: "image",
     name: "Rogner les bords transparents",
     slug: "transparent-image-trimmer",

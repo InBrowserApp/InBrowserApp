@@ -3308,6 +3308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "misc",
+    name: "Генератор турнирной сетки и расписания",
+    slug: "tournament-bracket-scheduler",
+  },
+  {
     category: "image",
     name: "Обрезка прозрачных краёв",
     slug: "transparent-image-trimmer",
