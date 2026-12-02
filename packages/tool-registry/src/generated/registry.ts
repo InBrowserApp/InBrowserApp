@@ -46289,6 +46289,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["geojson-viewer", "geojson-validator"],
   },
   {
+    slug: "kml-kmz-converter",
+    category: "geo",
+    icon: "archive",
+    tags: [
+      "kml",
+      "kmz",
+      "google earth",
+      "map",
+      "zip",
+      "compress",
+      "extract",
+      "convert",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل بين KML وKMZ",
+        description:
+          "حوّل KML إلى KMZ مع إمكانية إرفاق ملفات إضافية، أو استخرج مستند KML من أرشيف KMZ. تعامل مع ملفات Google Earth مباشرةً في متصفحك.",
+      },
+      de: {
+        name: "KML- und KMZ-Konverter",
+        description:
+          "Packe KML mit optionalen Begleitdateien in ein KMZ-Archiv oder extrahiere KML aus einer KMZ-Datei. Verarbeite Google-Earth-Dateien direkt im Browser.",
+      },
+      en: {
+        name: "KML and KMZ Converter",
+        description:
+          "Convert KML to KMZ with optional supporting files, or extract a KML document from a KMZ archive. Work with Google Earth files directly in your browser.",
+      },
+      es: {
+        name: "Convertidor KML ↔ KMZ",
+        description:
+          "Convierte KML a KMZ con archivos asociados opcionales o extrae un documento KML de un archivo KMZ. Trabaja con archivos de Google Earth directamente en tu navegador.",
+      },
+      fr: {
+        name: "Convertisseur KML ↔ KMZ",
+        description:
+          "Convertissez un fichier KML en KMZ avec ses éventuels fichiers associés ou extrayez un document KML d’une archive KMZ. Traitez vos fichiers Google Earth directement dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר בין KML ל־KMZ",
+        description:
+          "המירו KML ל־KMZ עם אפשרות לצרף קבצים נלווים, או חלצו מסמך KML מארכיון KMZ. עבדו עם קובצי Google Earth ישירות בדפדפן.",
+      },
+      hi: {
+        name: "KML ↔ KMZ कन्वर्टर",
+        description:
+          "चाहें तो सहायक फ़ाइलों के साथ KML को KMZ में बदलें या KMZ आर्काइव से KML दस्तावेज़ निकालें। Google Earth की फ़ाइलों पर सीधे अपने ब्राउज़र में काम करें।",
+      },
+      id: {
+        name: "Konverter KML dan KMZ",
+        description:
+          "Konversi KML ke KMZ dengan berkas pendukung jika diperlukan, atau ekstrak dokumen KML dari arsip KMZ. Olah berkas Google Earth langsung di browser.",
+      },
+      it: {
+        name: "Convertitore KML ↔ KMZ",
+        description:
+          "Converti KML in KMZ con eventuali file di supporto oppure estrai un documento KML da un archivio KMZ. Lavora con i file di Google Earth direttamente nel browser.",
+      },
+      ja: {
+        name: "KML・KMZ 変換",
+        description:
+          "KML を関連ファイルとともに KMZ に変換したり、KMZ アーカイブから KML 文書を取り出したりできます。Google Earth のファイルをブラウザーで直接処理します。",
+      },
+      ko: {
+        name: "KML 및 KMZ 변환기",
+        description:
+          "KML을 선택한 지원 파일과 함께 KMZ로 변환하거나 KMZ 아카이브에서 KML 문서를 추출합니다. 브라우저에서 Google 어스 파일을 직접 처리하세요.",
+      },
+      ms: {
+        name: "Penukar KML dan KMZ",
+        description:
+          "Tukar KML kepada KMZ dengan pilihan menyertakan fail sokongan, atau ekstrak dokumen KML daripada arkib KMZ. Urus fail Google Earth terus dalam pelayar anda.",
+      },
+      nl: {
+        name: "KML- en KMZ-converter",
+        description:
+          "Zet KML om naar KMZ met optionele bijbehorende bestanden, of haal een KML-document uit een KMZ-archief. Verwerk Google Earth-bestanden in je browser.",
+      },
+      no: {
+        name: "KML- og KMZ-konverterer",
+        description:
+          "Konverter KML til KMZ med eventuelle tilhørende filer, eller hent ut et KML-dokument fra et KMZ-arkiv. Behandle Google Earth-filer direkte i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter KML ↔ KMZ",
+        description:
+          "Konwertuj KML na KMZ z opcjonalnymi plikami dodatkowymi lub wyodrębnij dokument KML z archiwum KMZ. Pracuj z plikami Google Earth bezpośrednio w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor KML ↔ KMZ",
+        description:
+          "Converta KML para KMZ com arquivos de apoio opcionais ou extraia um documento KML de um arquivo KMZ. Trabalhe com arquivos do Google Earth diretamente no navegador.",
+      },
+      ru: {
+        name: "Конвертер KML ↔ KMZ",
+        description:
+          "Упакуйте KML в KMZ, при необходимости добавив связанные файлы, или извлеките документ KML из архива KMZ. Работайте с файлами Google Earth прямо в браузере.",
+      },
+      sv: {
+        name: "KML- och KMZ-konverterare",
+        description:
+          "Konvertera KML till KMZ med valfria tillhörande filer, eller extrahera ett KML-dokument ur ett KMZ-arkiv. Hantera Google Earth-filer direkt i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือแปลง KML และ KMZ",
+        description:
+          "แปลง KML เป็น KMZ โดยเลือกแนบไฟล์ประกอบได้ หรือแยกเอกสาร KML ออกจากไฟล์ KMZ จัดการไฟล์ Google Earth ได้โดยตรงในเบราว์เซอร์",
+      },
+      tr: {
+        name: "KML ↔ KMZ Dönüştürücü",
+        description:
+          "KML dosyasını isteğe bağlı ek dosyalarla birlikte KMZ’ye dönüştürün veya bir KMZ arşivinden KML belgesi çıkarın. Google Earth dosyalarıyla doğrudan tarayıcınızda çalışın.",
+      },
+      vi: {
+        name: "Trình chuyển đổi KML và KMZ",
+        description:
+          "Chuyển KML sang KMZ, có thể kèm các tệp phụ trợ, hoặc trích xuất tài liệu KML từ tệp lưu trữ KMZ. Xử lý tệp Google Earth ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "KML 和 KMZ 转换器",
+        description:
+          "将 KML 与可选的支持文件打包为 KMZ，或从 KMZ 归档中提取 KML 文档。直接在浏览器中处理 Google 地球文件。",
+      },
+      "zh-TW": {
+        name: "KML 和 KMZ 轉換器",
+        description:
+          "將 KML 與選用的支援檔案封裝為 KMZ，或從 KMZ 封存檔擷取 KML 文件。直接在瀏覽器中處理 Google 地球檔案。",
+      },
+    },
+    relatedGroups: ["geospatial-conversion"],
+    relatedTools: [
+      "kml-geojson-converter",
+      "archive-viewer",
+      "gpx-kml-converter",
+    ],
+  },
+  {
     slug: "knitting-crochet-chart-maker",
     category: "image",
     icon: "layout-grid",
@@ -136509,6 +136647,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["geojson-data"],
     relatedTools: ["geojson-viewer", "geojson-validator"],
+  },
+  "kml-kmz-converter": {
+    slug: "kml-kmz-converter",
+    category: "geo",
+    icon: "archive",
+    tags: [
+      "kml",
+      "kmz",
+      "google earth",
+      "map",
+      "zip",
+      "compress",
+      "extract",
+      "convert",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل بين KML وKMZ",
+        description:
+          "حوّل KML إلى KMZ مع إمكانية إرفاق ملفات إضافية، أو استخرج مستند KML من أرشيف KMZ. تعامل مع ملفات Google Earth مباشرةً في متصفحك.",
+      },
+      de: {
+        name: "KML- und KMZ-Konverter",
+        description:
+          "Packe KML mit optionalen Begleitdateien in ein KMZ-Archiv oder extrahiere KML aus einer KMZ-Datei. Verarbeite Google-Earth-Dateien direkt im Browser.",
+      },
+      en: {
+        name: "KML and KMZ Converter",
+        description:
+          "Convert KML to KMZ with optional supporting files, or extract a KML document from a KMZ archive. Work with Google Earth files directly in your browser.",
+      },
+      es: {
+        name: "Convertidor KML ↔ KMZ",
+        description:
+          "Convierte KML a KMZ con archivos asociados opcionales o extrae un documento KML de un archivo KMZ. Trabaja con archivos de Google Earth directamente en tu navegador.",
+      },
+      fr: {
+        name: "Convertisseur KML ↔ KMZ",
+        description:
+          "Convertissez un fichier KML en KMZ avec ses éventuels fichiers associés ou extrayez un document KML d’une archive KMZ. Traitez vos fichiers Google Earth directement dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר בין KML ל־KMZ",
+        description:
+          "המירו KML ל־KMZ עם אפשרות לצרף קבצים נלווים, או חלצו מסמך KML מארכיון KMZ. עבדו עם קובצי Google Earth ישירות בדפדפן.",
+      },
+      hi: {
+        name: "KML ↔ KMZ कन्वर्टर",
+        description:
+          "चाहें तो सहायक फ़ाइलों के साथ KML को KMZ में बदलें या KMZ आर्काइव से KML दस्तावेज़ निकालें। Google Earth की फ़ाइलों पर सीधे अपने ब्राउज़र में काम करें।",
+      },
+      id: {
+        name: "Konverter KML dan KMZ",
+        description:
+          "Konversi KML ke KMZ dengan berkas pendukung jika diperlukan, atau ekstrak dokumen KML dari arsip KMZ. Olah berkas Google Earth langsung di browser.",
+      },
+      it: {
+        name: "Convertitore KML ↔ KMZ",
+        description:
+          "Converti KML in KMZ con eventuali file di supporto oppure estrai un documento KML da un archivio KMZ. Lavora con i file di Google Earth direttamente nel browser.",
+      },
+      ja: {
+        name: "KML・KMZ 変換",
+        description:
+          "KML を関連ファイルとともに KMZ に変換したり、KMZ アーカイブから KML 文書を取り出したりできます。Google Earth のファイルをブラウザーで直接処理します。",
+      },
+      ko: {
+        name: "KML 및 KMZ 변환기",
+        description:
+          "KML을 선택한 지원 파일과 함께 KMZ로 변환하거나 KMZ 아카이브에서 KML 문서를 추출합니다. 브라우저에서 Google 어스 파일을 직접 처리하세요.",
+      },
+      ms: {
+        name: "Penukar KML dan KMZ",
+        description:
+          "Tukar KML kepada KMZ dengan pilihan menyertakan fail sokongan, atau ekstrak dokumen KML daripada arkib KMZ. Urus fail Google Earth terus dalam pelayar anda.",
+      },
+      nl: {
+        name: "KML- en KMZ-converter",
+        description:
+          "Zet KML om naar KMZ met optionele bijbehorende bestanden, of haal een KML-document uit een KMZ-archief. Verwerk Google Earth-bestanden in je browser.",
+      },
+      no: {
+        name: "KML- og KMZ-konverterer",
+        description:
+          "Konverter KML til KMZ med eventuelle tilhørende filer, eller hent ut et KML-dokument fra et KMZ-arkiv. Behandle Google Earth-filer direkte i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter KML ↔ KMZ",
+        description:
+          "Konwertuj KML na KMZ z opcjonalnymi plikami dodatkowymi lub wyodrębnij dokument KML z archiwum KMZ. Pracuj z plikami Google Earth bezpośrednio w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor KML ↔ KMZ",
+        description:
+          "Converta KML para KMZ com arquivos de apoio opcionais ou extraia um documento KML de um arquivo KMZ. Trabalhe com arquivos do Google Earth diretamente no navegador.",
+      },
+      ru: {
+        name: "Конвертер KML ↔ KMZ",
+        description:
+          "Упакуйте KML в KMZ, при необходимости добавив связанные файлы, или извлеките документ KML из архива KMZ. Работайте с файлами Google Earth прямо в браузере.",
+      },
+      sv: {
+        name: "KML- och KMZ-konverterare",
+        description:
+          "Konvertera KML till KMZ med valfria tillhörande filer, eller extrahera ett KML-dokument ur ett KMZ-arkiv. Hantera Google Earth-filer direkt i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือแปลง KML และ KMZ",
+        description:
+          "แปลง KML เป็น KMZ โดยเลือกแนบไฟล์ประกอบได้ หรือแยกเอกสาร KML ออกจากไฟล์ KMZ จัดการไฟล์ Google Earth ได้โดยตรงในเบราว์เซอร์",
+      },
+      tr: {
+        name: "KML ↔ KMZ Dönüştürücü",
+        description:
+          "KML dosyasını isteğe bağlı ek dosyalarla birlikte KMZ’ye dönüştürün veya bir KMZ arşivinden KML belgesi çıkarın. Google Earth dosyalarıyla doğrudan tarayıcınızda çalışın.",
+      },
+      vi: {
+        name: "Trình chuyển đổi KML và KMZ",
+        description:
+          "Chuyển KML sang KMZ, có thể kèm các tệp phụ trợ, hoặc trích xuất tài liệu KML từ tệp lưu trữ KMZ. Xử lý tệp Google Earth ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "KML 和 KMZ 转换器",
+        description:
+          "将 KML 与可选的支持文件打包为 KMZ，或从 KMZ 归档中提取 KML 文档。直接在浏览器中处理 Google 地球文件。",
+      },
+      "zh-TW": {
+        name: "KML 和 KMZ 轉換器",
+        description:
+          "將 KML 與選用的支援檔案封裝為 KMZ，或從 KMZ 封存檔擷取 KML 文件。直接在瀏覽器中處理 Google 地球檔案。",
+      },
+    },
+    relatedGroups: ["geospatial-conversion"],
+    relatedTools: [
+      "kml-geojson-converter",
+      "archive-viewer",
+      "gpx-kml-converter",
+    ],
   },
   "knitting-crochet-chart-maker": {
     slug: "knitting-crochet-chart-maker",

@@ -1,0 +1,4 @@
+{
+  "name": "KML- og KMZ-konverterer",
+  "description": "Konverter KML til KMZ med eventuelle tilhørende filer, eller hent ut et KML-dokument fra et KMZ-arkiv. Behandle Google Earth-filer direkte i nettleseren."
+}

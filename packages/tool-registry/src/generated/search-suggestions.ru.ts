@@ -1773,6 +1773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-geojson-converter",
   },
   {
+    category: "geo",
+    name: "Конвертер KML ↔ KMZ",
+    slug: "kml-kmz-converter",
+  },
+  {
     category: "image",
     name: "Редактор схем для спиц и филейного вязания",
     slug: "knitting-crochet-chart-maker",

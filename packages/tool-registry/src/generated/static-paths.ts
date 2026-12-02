@@ -32570,6 +32570,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "kml-kmz-converter",
+    language: "ar",
+  },
+  {
+    slug: "kml-kmz-converter",
+    language: "de",
+  },
+  {
+    slug: "kml-kmz-converter",
+    language: "en",
+  },
+  {
+    slug: "kml-kmz-converter",
+    language: "es",
+  },
+  {
+    slug: "kml-kmz-converter",
+    language: "fr",
+  },
+  {
+    slug: "kml-kmz-converter",
+    language: "he",
+  },
+  {
+    slug: "kml-kmz-converter",
+    language: "hi",
+  },
+  {
+    slug: "kml-kmz-converter",
+    language: "id",
+  },
+  {
+    slug: "kml-kmz-converter",
+    language: "it",
+  },
+  {
+    slug: "kml-kmz-converter",
+    language: "ja",
+  },
+  {
+    slug: "kml-kmz-converter",
+    language: "ko",
+  },
+  {
+    slug: "kml-kmz-converter",
+    language: "ms",
+  },
+  {
+    slug: "kml-kmz-converter",
+    language: "nl",
+  },
+  {
+    slug: "kml-kmz-converter",
+    language: "no",
+  },
+  {
+    slug: "kml-kmz-converter",
+    language: "pl",
+  },
+  {
+    slug: "kml-kmz-converter",
+    language: "pt",
+  },
+  {
+    slug: "kml-kmz-converter",
+    language: "ru",
+  },
+  {
+    slug: "kml-kmz-converter",
+    language: "sv",
+  },
+  {
+    slug: "kml-kmz-converter",
+    language: "th",
+  },
+  {
+    slug: "kml-kmz-converter",
+    language: "tr",
+  },
+  {
+    slug: "kml-kmz-converter",
+    language: "vi",
+  },
+  {
+    slug: "kml-kmz-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "kml-kmz-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "knitting-crochet-chart-maker",
     language: "ar",
   },

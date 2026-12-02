@@ -1,0 +1,4 @@
+{
+  "name": "Trình chuyển đổi KML và KMZ",
+  "description": "Chuyển KML sang KMZ, có thể kèm các tệp phụ trợ, hoặc trích xuất tài liệu KML từ tệp lưu trữ KMZ. Xử lý tệp Google Earth ngay trong trình duyệt."
+}

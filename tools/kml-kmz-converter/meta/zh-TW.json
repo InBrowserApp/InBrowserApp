@@ -1,0 +1,4 @@
+{
+  "name": "KML 和 KMZ 轉換器",
+  "description": "將 KML 與選用的支援檔案封裝為 KMZ，或從 KMZ 封存檔擷取 KML 文件。直接在瀏覽器中處理 Google 地球檔案。"
+}

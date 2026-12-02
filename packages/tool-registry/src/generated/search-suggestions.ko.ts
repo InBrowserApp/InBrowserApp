@@ -1773,6 +1773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-geojson-converter",
   },
   {
+    category: "geo",
+    name: "KML 및 KMZ 변환기",
+    slug: "kml-kmz-converter",
+  },
+  {
     category: "image",
     name: "대바늘뜨기·코바늘 방안뜨기 도안 만들기",
     slug: "knitting-crochet-chart-maker",
