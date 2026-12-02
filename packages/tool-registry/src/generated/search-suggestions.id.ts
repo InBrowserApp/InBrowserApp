@@ -638,6 +638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cron-expression-parser",
   },
   {
+    category: "pdf",
+    name: "Pangkas PDF",
+    slug: "crop-pdf",
+  },
+  {
     category: "image",
     name: "Pembuat Pola Tusuk Silang (Kristik)",
     slug: "cross-stitch-pattern-maker",

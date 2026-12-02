@@ -638,6 +638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cron-expression-parser",
   },
   {
+    category: "pdf",
+    name: "قص هوامش PDF",
+    slug: "crop-pdf",
+  },
+  {
     category: "image",
     name: "مصمّم أنماط التطريز بغرزة الصليب",
     slug: "cross-stitch-pattern-maker",

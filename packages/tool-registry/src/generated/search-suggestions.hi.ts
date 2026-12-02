@@ -638,6 +638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cron-expression-parser",
   },
   {
+    category: "pdf",
+    name: "PDF क्रॉप करें",
+    slug: "crop-pdf",
+  },
+  {
     category: "image",
     name: "क्रॉस स्टिच पैटर्न बनाएँ",
     slug: "cross-stitch-pattern-maker",
