@@ -81,7 +81,7 @@ export function noteText(
   size: number,
   color: [number, number, number]
 ) {
-  const lines = value.split(/\r\n?|\n/).map((line) => [...line])
+  const lines = value.split(/\r\n?|\n/).map((line) => [...(line || " ")])
   const characters = [...new Set(lines.flat())]
   const fonts: Record<string, PDFRef> = {}
   const encoding = new Map<string, { name: PDFName; byte: string }>()

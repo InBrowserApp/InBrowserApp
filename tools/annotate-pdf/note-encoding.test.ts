@@ -6,7 +6,7 @@ import { expect, test } from "vitest"
 import { noteText } from "./note-encoding"
 
 test("reopens mixed-direction text in its original logical order", async () => {
-  const value = "修订入口编号 · مدخل المشروع 42\nملاحظة ثانية · 次の行"
+  const value = "修订入口编号 · مدخل المشروع 42\n\nملاحظة ثانية · 次の行"
   const document = await PDFDocument.create()
   const page = document.addPage([400, 500])
   const { context } = document

@@ -1,9 +1,9 @@
 import { openReader, type ReaderState } from "@workspace/pdf-reader"
+import { openEditablePdf } from "@workspace/pdf-reader/editing"
 import {
   AnnotationEditorParamsType as Params,
   AnnotationEditorType as Mode,
 } from "pdfjs-dist"
-import type { PDFDocumentProxy } from "pdfjs-dist"
 import type { MarkSettings, MarkState, MarkTool } from "./types"
 
 const modes: Record<MarkTool, number> = {
@@ -29,6 +29,7 @@ export async function openAnnotator({
   file,
   container,
   signal,
+  beforeMount,
   onView,
   onMarks,
   onSettings,
@@ -37,29 +38,24 @@ export async function openAnnotator({
   file: File
   container: HTMLDivElement
   signal: AbortSignal
+  beforeMount: () => void
   onView: (state: Partial<ReaderState>) => void
   onMarks: (state: Partial<Omit<MarkState, "settings">>) => void
   onSettings: (settings: Partial<MarkSettings>) => void
   onRenderError: () => void
 }) {
-  let pdf!: PDFDocumentProxy
+  const pdf = await openEditablePdf(file, signal)
+  signal.throwIfAborted()
+  if (pdf.isPureXfa) throw new Error("Expected an editable PDF")
+  beforeMount()
   let usedText = false
   const reader = await openReader({
-    file,
+    pdf,
     container,
     signal,
     onChange: onView,
     onError: onRenderError,
-    onPassword: () => {
-      throw new Error("Expected an unlocked PDF")
-    },
     editor: {
-      async prepare(document) {
-        if (document.isPureXfa || (await document.getPermissions()) !== null) {
-          throw new Error("Expected an editable PDF")
-        }
-        pdf = document
-      },
       modes: Object.values(modes),
       onChange({ mode, ...state }) {
         const tool = (Object.keys(modes) as MarkTool[]).find(

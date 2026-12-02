@@ -41,25 +41,25 @@ export function MarkToolbar({
     <fieldset
       aria-label={m.tools}
       disabled={disabled}
-      className="grid min-w-0 shrink-0 gap-1.5 border-b px-3 py-2"
+      className="grid min-w-0 shrink-0 gap-1.5 border-b px-2 py-2 sm:px-3"
     >
       <div className="flex flex-wrap items-center justify-between gap-1">
-        <div className="flex min-w-0 flex-wrap items-center gap-1">
+        <div className="flex w-full min-w-0 gap-0.5 sm:w-auto sm:flex-wrap sm:items-center sm:gap-1">
           {tools.map(([name, Icon]) => (
             <Button
               key={name}
               type="button"
               variant={name === tool ? "secondary" : "ghost"}
               aria-pressed={name === tool}
-              className="min-h-10 px-2 whitespace-normal"
+              className="h-auto min-h-12 min-w-10 flex-[1_1_min-content] flex-col gap-0.5 px-0.5 py-1 text-xs leading-tight whitespace-normal sm:min-h-10 sm:flex-none sm:flex-row sm:gap-1.5 sm:px-2 sm:text-sm"
               onClick={(event) => editor.select(name, event.detail === 0)}
             >
               <Icon aria-hidden="true" />
-              {m[name]}
+              <span className="min-w-0 wrap-break-word">{m[name]}</span>
             </Button>
           ))}
         </div>
-        <div className="flex flex-wrap items-center gap-0.5">
+        <div className="ms-auto flex items-center gap-0.5">
           <DocumentIconButton
             label={m.undo}
             disabled={!state.canUndo}

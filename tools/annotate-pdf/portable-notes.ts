@@ -14,7 +14,6 @@ import {
   popGraphicsState,
   pushGraphicsState,
   StandardFontEmbedder,
-  StandardFonts,
 } from "pdf-lib"
 import { noteText } from "./note-encoding"
 
@@ -30,7 +29,9 @@ export async function makeNotesPortable(
 ) {
   const document = await PDFDocument.load(bytes, { updateMetadata: false })
   const { context } = document
-  const { encoding } = StandardFontEmbedder.for(StandardFonts.Helvetica)
+  const { encoding } = StandardFontEmbedder.for(
+    "Helvetica" as Parameters<typeof StandardFontEmbedder.for>[0]
+  )
   let cleared = false
   const pages = document.getPages().flatMap((page, index) => {
     const notes = (page.node.Annots()?.asArray() ?? []).flatMap((ref) => {

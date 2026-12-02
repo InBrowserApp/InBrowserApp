@@ -50,6 +50,7 @@ export default function Client({
   messages: Messages
 }) {
   const container = useRef<HTMLDivElement>(null)
+  const pending = useRef<AbortController | null>(null)
   const session = useRef<AbortController | null>(null)
   const exporting = useRef<AbortSignal | null>(null)
   const [file, setFile] = useState<File | null>(null)
@@ -58,11 +59,11 @@ export default function Client({
   const [marks, setMarks] = useState(initialMarks)
   const [problem, setProblem] = useState<"openError" | "renderError">()
   const [save, setSave] = useState<"saving" | "saved" | "saveError">()
-  const opening = Boolean(file && !editor && !problem)
+  const [waiting, setWaiting] = useState(false)
+  const opening = waiting && !editor
   const saving = save === "saving"
 
-  function select(file: File | null) {
-    session.current?.abort()
+  function showFile(file: File | null) {
     setFile(file)
     setEditor(null)
     setView(firstPage)
@@ -71,51 +72,80 @@ export default function Client({
     setSave(undefined)
   }
 
-  useEffect(() => {
-    if (!file || !container.current) return
+  async function open(source: File, element: HTMLDivElement) {
     const request = new AbortController()
     const { signal } = request
-    const element = container.current
-    const stopLabels = localizeEditor(element, m)
-    session.current = request
-    async function load(source: File) {
-      try {
-        const { openAnnotator } = await import("./annotator")
-        signal.throwIfAborted()
-        const next = await openAnnotator({
-          file: source,
-          container: element,
-          signal,
-          onView: (next) => {
-            if (signal.aborted) return
-            setView((view) => ({ ...view, ...next }))
-            if (next.page !== undefined) setProblem(undefined)
-          },
-          onMarks: (next) => {
-            if (!signal.aborted) setMarks((marks) => ({ ...marks, ...next }))
-          },
-          onSettings: (settings) => {
-            if (!signal.aborted)
-              setMarks((marks) => ({
-                ...marks,
-                settings: { ...marks.settings, ...settings },
-              }))
-          },
-          onRenderError: () => {
-            if (!signal.aborted) setProblem("renderError")
-          },
-        })
-        if (!signal.aborted) setEditor(next)
-      } catch {
-        if (!signal.aborted) setProblem("openError")
+    pending.current = request
+    setWaiting(true)
+    setProblem(undefined)
+    try {
+      const { openAnnotator } = await import("./annotator")
+      signal.throwIfAborted()
+      const next = await openAnnotator({
+        file: source,
+        container: element,
+        signal,
+        beforeMount: () => {
+          session.current?.abort()
+          session.current = request
+          showFile(source)
+        },
+        onView: (next) => {
+          if (signal.aborted) return
+          setView((view) => ({ ...view, ...next }))
+          if (next.page !== undefined) setProblem(undefined)
+        },
+        onMarks: (next) => {
+          if (!signal.aborted) setMarks((marks) => ({ ...marks, ...next }))
+        },
+        onSettings: (settings) => {
+          if (!signal.aborted)
+            setMarks((marks) => ({
+              ...marks,
+              settings: { ...marks.settings, ...settings },
+            }))
+        },
+        onRenderError: () => {
+          if (!signal.aborted) setProblem("renderError")
+        },
+      })
+      if (!signal.aborted) setEditor(next)
+    } catch {
+      if (!signal.aborted) {
+        request.abort()
+        setProblem("openError")
+      }
+    } finally {
+      if (pending.current === request) {
+        pending.current = null
+        setWaiting(false)
       }
     }
-    void load(file)
-    return () => {
-      stopLabels()
-      request.abort()
+  }
+
+  function select(file: File | null) {
+    pending.current?.abort()
+    if (file && container.current) {
+      void open(file, container.current)
+    } else {
+      session.current?.abort()
+      showFile(null)
+      setWaiting(false)
     }
-  }, [file, m])
+  }
+
+  useEffect(() => {
+    const element = container.current
+    return element ? localizeEditor(element, m) : undefined
+  }, [m])
+
+  useEffect(
+    () => () => {
+      pending.current?.abort()
+      session.current?.abort()
+    },
+    []
+  )
 
   async function download() {
     const signal = session.current?.signal
@@ -168,7 +198,8 @@ export default function Client({
             actions={
               <Button
                 type="button"
-                className="ms-1 min-h-10 whitespace-normal"
+                className="ms-1 min-h-10 whitespace-normal max-sm:size-10 max-sm:p-0"
+                title={m.download}
                 disabled={saving}
                 onClick={() => void download()}
               >
@@ -177,7 +208,7 @@ export default function Client({
                 ) : (
                   <Download aria-hidden="true" />
                 )}
-                {m.download}
+                <span className="max-sm:sr-only">{m.download}</span>
               </Button>
             }
           />
@@ -189,7 +220,7 @@ export default function Client({
           />
         </>
       )}
-      {!file && (
+      {!file && !opening && (
         <Empty className="min-h-52 border-none p-6 sm:p-8">
           <EmptyHeader>
             <EmptyMedia variant="icon">

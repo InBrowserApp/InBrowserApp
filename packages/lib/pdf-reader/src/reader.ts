@@ -9,16 +9,23 @@ import { loadViewerStyles } from "./viewer-styles"
 import type { AnnotationEditorUIManager, PDFDocumentProxy } from "pdfjs-dist"
 import type { Reader, ReaderAnnotationState, ReaderState } from "./types"
 
-type Options = {
-  file: Blob
+type Options = (
+  | {
+      file: Blob
+      pdf?: never
+      onPassword: (
+        submit: (password: string) => void,
+        incorrect: boolean
+      ) => void
+    }
+  | { file?: never; pdf: PDFDocumentProxy; onPassword?: never }
+) & {
   container: HTMLDivElement
   signal: AbortSignal
   onChange: (state: Partial<ReaderState>) => void
-  onPassword: (submit: (password: string) => void, incorrect: boolean) => void
   onError: () => void
   prepareForm?: (document: PDFDocumentProxy) => Promise<void>
   editor?: {
-    prepare: (document: PDFDocumentProxy) => Promise<void>
     modes: readonly number[]
     onChange: (state: Partial<ReaderAnnotationState>) => void
     onParams: (parameters: [number, unknown][]) => void
@@ -27,6 +34,7 @@ type Options = {
 
 export async function openReader({
   file,
+  pdf: preloaded,
   container,
   signal: callerSignal,
   onChange,
@@ -45,7 +53,7 @@ export async function openReader({
       loadViewerStyles(),
     ])
   signal.throwIfAborted()
-  const data = new Uint8Array(await file.arrayBuffer())
+  const data = file && new Uint8Array(await file.arrayBuffer())
   signal.throwIfAborted()
   const bus = new EventBus()
   const links = new PDFLinkService({
@@ -92,7 +100,7 @@ export async function openReader({
   })
   resize.observe(container)
   links.setViewer(viewer)
-  const task = openPdfDocument(data)
+  const task = preloaded?.loadingTask ?? openPdfDocument(data!)
   let disposed = false
   const dispose = () => {
     if (disposed) return
@@ -103,7 +111,7 @@ export async function openReader({
     resize.disconnect()
     lifetime.abort()
     void viewer.l10n?.destroy().catch(() => {})
-    void task.destroy().catch(() => {})
+    if (!preloaded) void task.destroy().catch(() => {})
   }
   signal.addEventListener("abort", dispose, { once: true })
   bus.on("pagesinit", () => {
@@ -197,18 +205,16 @@ export async function openReader({
       }
     )
   }
-  task.onPassword = (submit: (password: string) => void, reason: number) =>
-    onPassword(submit, reason === PasswordResponses.INCORRECT_PASSWORD)
+  if (onPassword) {
+    task.onPassword = (submit: (password: string) => void, reason: number) =>
+      onPassword(submit, reason === PasswordResponses.INCORRECT_PASSWORD)
+  }
   let document: PDFDocumentProxy
   try {
     document = await task.promise
     signal.throwIfAborted()
     if (prepareForm) {
       await prepareForm(document)
-      signal.throwIfAborted()
-    }
-    if (editor) {
-      await editor.prepare(document)
       signal.throwIfAborted()
     }
     links.setDocument(document)
