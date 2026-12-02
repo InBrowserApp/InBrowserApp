@@ -334,6 +334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Viser for BIN- og CUE-filer",
+    slug: "bin-cue-viewer",
+  },
+  {
+    category: "developer",
     name: "Sammenlign binærfiler",
     slug: "binary-file-comparison",
   },

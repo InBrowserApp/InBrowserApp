@@ -8561,6 +8561,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "bin-cue-viewer",
+    category: "developer",
+    icon: "disc",
+    tags: ["bin", "cue", "cdrwin", "cd image", "disc image", "open", "extract"],
+    locales: {
+      ar: {
+        name: "عارض ملفات BIN وCUE",
+        description:
+          "افتح صور الأقراص المدمجة بصيغة BIN/CUE عبر الإنترنت. تصفّح مسار البيانات وافتح مجلداته واستخرج الملفات التي تحتاجها مباشرةً في متصفحك.",
+      },
+      de: {
+        name: "BIN- und CUE-Betrachter",
+        description:
+          "Öffne BIN/CUE-CD-Abbilder online. Durchsuche die Ordner einer Datenspur und extrahiere einzelne Dateien direkt im Browser.",
+      },
+      en: {
+        name: "BIN and CUE Viewer",
+        description:
+          "Open BIN/CUE CD images online. Browse a data track, open its folders, and extract individual files directly in your browser.",
+      },
+      es: {
+        name: "Visor de imágenes BIN y CUE",
+        description:
+          "Abre imágenes de CD BIN/CUE en línea. Explora las carpetas de una pista de datos y extrae archivos directamente en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse d’images BIN et CUE",
+        description:
+          "Ouvrez en ligne des images de CD au format BIN/CUE. Parcourez les dossiers d’une piste de données et extrayez les fichiers individuellement dans votre navigateur.",
+      },
+      he: {
+        name: "מציג קובצי BIN ו־CUE",
+        description:
+          "פתחו דימויי תקליטור מסוג BIN/CUE באינטרנט. עיינו ברצועת הנתונים, פתחו את התיקיות וחלצו קבצים בודדים ישירות בדפדפן.",
+      },
+      hi: {
+        name: "BIN और CUE फ़ाइल व्यूअर",
+        description:
+          "BIN/CUE सीडी इमेज ऑनलाइन खोलें। डेटा ट्रैक देखें, उसके फ़ोल्डर खोलें और अपने ब्राउज़र से अलग-अलग फ़ाइलें निकालें।",
+      },
+      id: {
+        name: "Penampil BIN dan CUE",
+        description:
+          "Buka citra CD BIN/CUE secara online. Jelajahi folder dalam trek data dan ekstrak berkas satu per satu langsung di browser.",
+      },
+      it: {
+        name: "Visualizzatore di immagini BIN e CUE",
+        description:
+          "Apri immagini di CD BIN/CUE online. Esplora le cartelle di una traccia dati ed estrai singoli file direttamente nel browser.",
+      },
+      ja: {
+        name: "BIN・CUEビューアー",
+        description:
+          "BIN/CUE形式のCDイメージをオンラインで開けます。データトラックのフォルダーを閲覧し、必要なファイルだけをブラウザーで取り出せます。",
+      },
+      ko: {
+        name: "BIN 및 CUE 뷰어",
+        description:
+          "BIN/CUE CD 이미지를 온라인으로 여세요. 브라우저에서 데이터 트랙의 폴더를 살펴보고 개별 파일을 추출할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Fail BIN dan CUE",
+        description:
+          "Buka imej CD BIN/CUE dalam talian. Semak imbas runut data, buka foldernya dan ekstrak fail satu demi satu terus dalam penyemak imbas.",
+      },
+      nl: {
+        name: "BIN- en CUE-viewer",
+        description:
+          "Open BIN/CUE-cd-schijfkopieën online. Blader door de mappen van een gegevensspoor en pak afzonderlijke bestanden rechtstreeks in je browser uit.",
+      },
+      no: {
+        name: "Viser for BIN- og CUE-filer",
+        description:
+          "Åpne BIN/CUE-avbildninger av CD-er på nett. Bla i mappene på et dataspor og pakk ut enkeltfiler direkte i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka obrazów BIN i CUE",
+        description:
+          "Otwieraj obrazy płyt CD w formacie BIN/CUE online. Przeglądaj foldery na ścieżce danych i wypakowuj pojedyncze pliki bezpośrednio w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de imagens BIN e CUE",
+        description:
+          "Abra imagens de CD BIN/CUE online. Navegue pelas pastas de uma faixa de dados e extraia arquivos individuais diretamente no navegador.",
+      },
+      ru: {
+        name: "Просмотр образов BIN и CUE",
+        description:
+          "Открывайте образы компакт-дисков BIN/CUE онлайн. Просматривайте папки на дорожке данных и извлекайте отдельные файлы прямо в браузере.",
+      },
+      sv: {
+        name: "Visare för BIN- och CUE-filer",
+        description:
+          "Öppna CD-avbilder i BIN/CUE-format online. Bläddra bland mapparna i ett dataspår och extrahera enskilda filer direkt i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดูไฟล์ BIN และ CUE",
+        description:
+          "เปิดอิมเมจแผ่น CD แบบ BIN/CUE ออนไลน์ ดูโฟลเดอร์ในแทร็กข้อมูลและแตกไฟล์ที่ต้องการได้จากเบราว์เซอร์โดยตรง",
+      },
+      tr: {
+        name: "BIN ve CUE Dosya Görüntüleyici",
+        description:
+          "BIN/CUE CD kalıplarını çevrimiçi açın. Veri izine göz atın, klasörleri açın ve dosyaları doğrudan tarayıcınızda tek tek çıkarın.",
+      },
+      vi: {
+        name: "Trình xem BIN và CUE",
+        description:
+          "Mở ảnh đĩa CD dạng BIN/CUE trực tuyến. Mở thư mục trên rãnh dữ liệu và trích xuất từng tệp ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "BIN 和 CUE 查看器",
+        description:
+          "在线打开 BIN/CUE 光盘镜像。在浏览器中浏览数据轨道和文件夹，并提取单个文件。",
+      },
+      "zh-TW": {
+        name: "BIN 和 CUE 檢視器",
+        description:
+          "線上開啟 BIN/CUE 光碟映像檔。在瀏覽器中瀏覽資料軌和資料夾，並擷取個別檔案。",
+      },
+    },
+  },
+  {
     slug: "binary-file-comparison",
     category: "developer",
     icon: "arrow-left-right",

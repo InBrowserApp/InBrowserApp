@@ -87,6 +87,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "bibliography-converter": () => import("@tool/bibliography-converter/page"),
   "bic-swift-validator": () => import("@tool/bic-swift-validator/page"),
   "bill-splitter": () => import("@tool/bill-splitter/page"),
+  "bin-cue-viewer": () => import("@tool/bin-cue-viewer/page"),
   "binary-file-comparison": () => import("@tool/binary-file-comparison/page"),
   "binary-plist-json-converter": () =>
     import("@tool/binary-plist-json-converter/page"),

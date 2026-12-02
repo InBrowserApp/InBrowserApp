@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "Velg filer",
+  "dropFiles": "Slipp filene her",
+  "replaceFiles": "Åpne en annen avbildning",
+  "addFiles": "Legg til filer",
+  "working": "Leser filen …",
+  "discContents": "Innhold på platen",
+  "root": "Rotmappe",
+  "empty": "Denne mappen er tom.",
+  "download": "Last ned",
+  "unsupportedFile": "Velg en fil i et av formatene som er oppført.",
+  "missingBin": "Legg til datafilene som er angitt i CUE-filen:",
+  "ambiguousInput": "Velg én diskavbildning om gangen.",
+  "unsupportedFilesystem": "Dette datasporet inneholder ikke et ISO 9660- eller UDF-filsystem som støttes.",
+  "invalidImage": "Filen kunne ikke leses som en diskavbildning. Prøv en annen avbildning eller legg til den tilhørende filen.",
+  "operationFailed": "Handlingen kunne ikke fullføres. Prøv igjen."
+}

@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "选择文件",
+  "dropFiles": "将文件拖到此处",
+  "replaceFiles": "打开其他镜像",
+  "addFiles": "添加文件",
+  "working": "正在读取文件…",
+  "discContents": "光盘内容",
+  "root": "根文件夹",
+  "empty": "此文件夹为空。",
+  "download": "下载",
+  "unsupportedFile": "请选择所列格式的文件。",
+  "missingBin": "请添加 CUE 文件中指定的数据文件：",
+  "ambiguousInput": "请一次选择一个光盘镜像。",
+  "unsupportedFilesystem": "此数据轨道不包含受支持的 ISO 9660 或 UDF 文件系统。",
+  "invalidImage": "无法将此文件读取为光盘镜像。请尝试其他镜像或添加配套文件。",
+  "operationFailed": "操作未能完成，请重试。"
+}

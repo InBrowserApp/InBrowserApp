@@ -85,3 +85,17 @@ export function trackSource(
     },
   }
 }
+
+export async function inferLayouts(image: DiscSource) {
+  if (image.size < 16) return []
+  const header = await image.read(0, 16)
+  const rawSync =
+    header[0] === 0 &&
+    header[11] === 0 &&
+    header.subarray(1, 11).every((byte) => byte === 255)
+  if (rawSync && (header[15] === 1 || header[15] === 2)) {
+    const layout = header[15] === 1 ? mode1Raw : mode2Raw
+    return [layout, { ...layout, stride: 2448 }]
+  }
+  return [cookedSector, mode2StripSync]
+}

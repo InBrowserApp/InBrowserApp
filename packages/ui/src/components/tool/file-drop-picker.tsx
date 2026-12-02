@@ -20,6 +20,7 @@ type FileSelection =
 
 export function FileDropPicker({
   name,
+  compactName,
   accept,
   formats,
   icon: Icon = File,
@@ -29,6 +30,7 @@ export function FileDropPicker({
   onFiles,
 }: {
   name: string
+  compactName?: boolean
   accept: string
   formats: string
   icon?: typeof File
@@ -87,7 +89,13 @@ export function FileDropPicker({
                   className="size-5 shrink-0 text-muted-foreground"
                   aria-hidden="true"
                 />
-                <p className="min-w-0 flex-1 basis-24 font-medium wrap-anywhere">
+                <p
+                  className={cn(
+                    "min-w-0 flex-1 basis-24 font-medium wrap-anywhere",
+                    compactName && "line-clamp-2"
+                  )}
+                  title={compactName ? name : undefined}
+                >
                   <bdi>{name}</bdi>
                 </p>
               </>
