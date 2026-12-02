@@ -1,10 +1,10 @@
 ## Convert KML to KMZ
 
-Open a `.kml` file and download it as a `.kmz` archive. The converter puts the document at `doc.kml` inside the archive and keeps the KML content unchanged. KMZ is useful when sharing Google Earth placemarks, routes, or overlays as a smaller file.
+Open a `.kml` file and download it as a `.kmz` archive. The converter places the KML first in the archive and keeps its original filename and content. KMZ is useful when sharing Google Earth placemarks, routes, or overlays as a smaller file.
 
 ## Extract KML from a KMZ archive
 
-Open a `.kmz` file and download the KML document. The converter selects `doc.kml` when present. If the archive contains more than one KML document, choose the one you need. Download the full archive as ZIP to unpack its contents and use their original directory structure.
+Open a `.kmz` file and download the KML document. The converter initially selects the first KML document in the archive, as Google Earth does. This file is often named `doc.kml`. If the archive contains more than one KML document, choose the one you need. Download the full archive as ZIP to unpack its contents and use their original directory structure.
 
 ## Keep images, icons, and other supporting files
 

@@ -14,7 +14,7 @@
   "packTitle": "將 KML 封裝為 KMZ",
   "extractTitle": "從 KMZ 擷取 KML",
   "folder": "新增支援檔案資料夾",
-  "folderHint": "選擇包含 KML 及其檔案的資料夾，以保留它們的相對路徑。",
+  "folderHint": "選擇直接包含 KML 及其支援檔案的資料夾，以保留它們的相對路徑。",
   "clearFolder": "移除支援檔案",
   "supporting": "支援檔案",
   "entry": "KML 文件",

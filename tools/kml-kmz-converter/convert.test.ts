@@ -25,15 +25,22 @@ test("packs KML verbatim and keeps supporting paths relative to the chosen folde
     new File([new Uint8Array([1, 2, 3])], "pin.png"),
     "harbor/icons/pin.png"
   )
-  const supporting = supportItems(source, [originalInFolder, icon])
-  expect(supporting.map(({ path }) => path)).toEqual(["icons/pin.png"])
+  const linked = folderFile(
+    new File(["<kml><Document/></kml>"], "doc.kml"),
+    "harbor/doc.kml"
+  )
+  const supporting = supportItems(source, [originalInFolder, icon, linked])
+  expect(supporting.map(({ path }) => path)).toEqual([
+    "icons/pin.png",
+    "doc.kml",
+  ])
   const blob = await makeKmz(source, supporting, signal)
   const { archive, main, documents } = await openKmz(
     new File([blob], "harbor.kmz")
   )
   try {
-    expect(main).toBe("doc.kml")
-    expect(documents).toEqual(["doc.kml"])
+    expect(main).toBe("harbor.kml")
+    expect(documents).toEqual(["harbor.kml", "doc.kml"])
     expect(await (await archive.readEntry(main)).arrayBuffer()).toEqual(
       await source.arrayBuffer()
     )
@@ -42,14 +49,18 @@ test("packs KML verbatim and keeps supporting paths relative to the chosen folde
         await (await archive.readEntry("icons/pin.png")).arrayBuffer()
       )
     ).toEqual(new Uint8Array([1, 2, 3]))
+    expect(await (await archive.readEntry("doc.kml")).text()).toBe(
+      await linked.text()
+    )
   } finally {
     await archive.dispose()
   }
 })
 
-test("prefers doc.kml while exposing other documents and rejects an archive with no KML", async () => {
+test("selects the first KML in archive order and rejects an archive with no KML", async () => {
   const withDocuments = await createZip(
     [
+      { path: "main.kml", file: source },
       { path: "a/other.kml", file: source },
       { path: "doc.kml", file: source },
     ],
@@ -61,8 +72,8 @@ test("prefers doc.kml while exposing other documents and rejects an archive with
     new File([withDocuments], "multi.kmz")
   )
   try {
-    expect(main).toBe("doc.kml")
-    expect(documents).toContain("a/other.kml")
+    expect(main).toBe("main.kml")
+    expect(documents).toEqual(["main.kml", "a/other.kml", "doc.kml"])
   } finally {
     await archive.dispose()
   }

@@ -14,7 +14,7 @@
   "packTitle": "Packa KML som KMZ",
   "extractTitle": "Extrahera KML ur KMZ",
   "folder": "Lägg till mapp med tillhörande filer",
-  "folderHint": "Välj mappen med KML-filen och dess tillhörande filer för att behålla deras relativa sökvägar.",
+  "folderHint": "Välj mappen där KML-filen ligger direkt och som innehåller de tillhörande filerna för att behålla de relativa sökvägarna.",
   "clearFolder": "Ta bort tillhörande filer",
   "supporting": "Tillhörande filer",
   "entry": "KML-dokument",

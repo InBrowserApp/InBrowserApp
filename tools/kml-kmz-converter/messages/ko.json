@@ -14,7 +14,7 @@
   "packTitle": "KML을 KMZ로 묶기",
   "extractTitle": "KMZ에서 KML 추출",
   "folder": "지원 파일 폴더 추가",
-  "folderHint": "상대 경로를 유지하려면 KML과 관련 파일이 포함된 폴더를 선택하세요.",
+  "folderHint": "상대 경로를 유지하려면 KML과 지원 파일이 바로 들어 있는 폴더를 선택하세요.",
   "clearFolder": "지원 파일 제거",
   "supporting": "지원 파일",
   "entry": "KML 문서",

@@ -14,7 +14,7 @@
   "packTitle": "Pakk KML som KMZ",
   "extractTitle": "Hent ut KML fra KMZ",
   "folder": "Legg til mappe med tilhørende filer",
-  "folderHint": "Velg mappen med KML-filen og de tilhørende filene for å beholde de relative filstiene.",
+  "folderHint": "Velg mappen der selve KML-filen ligger, med tilhørende filer. Da beholdes de relative filstiene.",
   "clearFolder": "Fjern tilhørende filer",
   "supporting": "Tilhørende filer",
   "entry": "KML-dokument",

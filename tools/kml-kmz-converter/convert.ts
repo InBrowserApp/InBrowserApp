@@ -1,5 +1,5 @@
-import { openArchive } from "@workspace/archive/archive"
 import { createZip } from "@workspace/archive/write-zip"
+import { openZipArchive } from "@workspace/archive/zip"
 import { SaxesParser } from "saxes"
 
 export const kmlMime = "application/vnd.google-earth.kml+xml"
@@ -43,24 +43,25 @@ export async function validateKml(blob: Blob, signal?: AbortSignal) {
 }
 
 export async function openKmz(file: File, signal?: AbortSignal) {
-  const archive = await openArchive(file, signal)
-  const files = archive.entries.filter((entry) => entry.kind === "file")
-  const documents = [
-    ...new Set(
-      files
-        .filter((entry) => entry.extension === "kml")
-        .map((entry) => entry.path)
-    ),
-  ]
-  if (archive.format !== "zip" || !documents.length || signal?.aborted) {
-    await archive.dispose()
+  signal?.throwIfAborted()
+  const archive = await openZipArchive(file, "archive")
+  try {
     signal?.throwIfAborted()
-    if (archive.format !== "zip") throw new Error("Invalid KMZ container")
-    throw new MissingKmlError("Missing KML document")
+    const files = archive.entries.filter((entry) => entry.kind === "file")
+    const documents = [
+      ...new Set(
+        files
+          .filter((entry) => entry.extension === "kml")
+          .map((entry) => entry.path)
+      ),
+    ]
+    const [main] = documents
+    if (!main) throw new MissingKmlError("Missing KML document")
+    return { archive, documents, main, supporting: files.length - 1 }
+  } catch (error) {
+    await archive.dispose()
+    throw error
   }
-  const main =
-    documents.find((path) => path.toLowerCase() === "doc.kml") ?? documents[0]!
-  return { archive, documents, main, supporting: files.length - 1 }
 }
 
 export function supportItems(kml: File, files: readonly File[]) {
@@ -76,8 +77,7 @@ export function supportItems(kml: File, files: readonly File[]) {
         (segment) => !segment || segment === "." || segment === ".."
       ) ||
       path.includes("\\") ||
-      (segments.length === 1 &&
-        ["doc.kml", kml.name.toLowerCase()].includes(path.toLowerCase()))
+      path === kml.name
     )
       continue
     items.set(path, file)
@@ -91,7 +91,7 @@ export async function makeKmz(
   signal: AbortSignal
 ) {
   const archive = await createZip(
-    [{ path: "doc.kml", file: kml }, ...supporting],
+    [{ path: kml.name, file: kml }, ...supporting],
     6,
     signal,
     () => {}

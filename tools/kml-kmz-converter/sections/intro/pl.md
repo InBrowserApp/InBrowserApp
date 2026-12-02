@@ -1,10 +1,10 @@
 ## Konwertowanie KML na KMZ
 
-Otwórz plik `.kml` i pobierz go jako archiwum `.kmz`. Konwerter zapisuje dokument w archiwum jako `doc.kml` bez zmiany jego zawartości. Format KMZ pozwala udostępniać oznaczenia miejsc, trasy i nakładki z Google Earth w mniejszym pliku.
+Otwórz plik `.kml` i pobierz go jako archiwum `.kmz`. Konwerter umieszcza dokument KML jako pierwszy plik w archiwum, zachowując jego pierwotną nazwę i zawartość. Format KMZ pozwala udostępniać oznaczenia miejsc, trasy i nakładki z Google Earth w mniejszym pliku.
 
 ## Wyodrębnianie KML z archiwum KMZ
 
-Otwórz plik `.kmz` i pobierz dokument KML. Jeśli archiwum zawiera `doc.kml`, konwerter wybierze ten plik. Jeśli jest w nim kilka dokumentów KML, wybierz potrzebny dokument. Pobierz całe archiwum jako ZIP, aby rozpakować pliki z zachowaniem pierwotnej struktury folderów.
+Otwórz plik `.kmz` i pobierz dokument KML. Konwerter domyślnie wybiera pierwszy dokument KML w archiwum, podobnie jak Google Earth. Ten plik często nosi nazwę `doc.kml`. Jeśli jest w nim kilka dokumentów KML, wybierz potrzebny dokument. Pobierz całe archiwum jako ZIP, aby rozpakować pliki z zachowaniem pierwotnej struktury folderów.
 
 ## Zachowanie obrazów, ikon i innych plików dodatkowych
 

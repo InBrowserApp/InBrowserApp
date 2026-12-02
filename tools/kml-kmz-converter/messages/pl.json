@@ -14,7 +14,7 @@
   "packTitle": "Spakuj KML do KMZ",
   "extractTitle": "Wyodrębnij KML z KMZ",
   "folder": "Dodaj folder z plikami",
-  "folderHint": "Wybierz folder z dokumentem KML i powiązanymi plikami, aby zachować ich ścieżki względne.",
+  "folderHint": "Aby zachować ścieżki względne, wybierz folder, który zawiera dokument KML na najwyższym poziomie oraz powiązane z nim pliki.",
   "clearFolder": "Usuń pliki dodatkowe",
   "supporting": "Pliki dodatkowe",
   "entry": "Dokument KML",

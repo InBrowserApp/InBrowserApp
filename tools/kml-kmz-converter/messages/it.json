@@ -14,7 +14,7 @@
   "packTitle": "Crea un archivio KMZ dal KML",
   "extractTitle": "Estrai il KML dall’archivio KMZ",
   "folder": "Aggiungi cartella delle risorse",
-  "folderHint": "Scegli la cartella che contiene il KML e i suoi file di supporto per mantenere i percorsi relativi.",
+  "folderHint": "Scegli la cartella in cui si trova direttamente il KML, insieme ai suoi file di supporto, per mantenere i percorsi relativi.",
   "clearFolder": "Rimuovi i file di supporto",
   "supporting": "File di supporto",
   "entry": "Documento KML",

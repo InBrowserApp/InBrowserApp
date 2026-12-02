@@ -14,7 +14,7 @@
   "packTitle": "Đóng gói KML thành KMZ",
   "extractTitle": "Trích xuất KML từ KMZ",
   "folder": "Thêm thư mục chứa tệp phụ trợ",
-  "folderHint": "Chọn thư mục chứa tệp KML và các tệp đi kèm để giữ nguyên đường dẫn tương đối.",
+  "folderHint": "Chọn đúng thư mục chứa trực tiếp tệp KML cùng các tệp đi kèm để giữ nguyên đường dẫn tương đối.",
   "clearFolder": "Bỏ các tệp phụ trợ",
   "supporting": "Tệp phụ trợ",
   "entry": "Tài liệu KML",

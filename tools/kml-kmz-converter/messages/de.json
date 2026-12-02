@@ -14,7 +14,7 @@
   "packTitle": "KML als KMZ packen",
   "extractTitle": "KML aus KMZ extrahieren",
   "folder": "Ordner mit Begleitdateien hinzufügen",
-  "folderHint": "Wähle den Ordner mit der KML-Datei und ihren Begleitdateien, damit ihre relativen Pfade erhalten bleiben.",
+  "folderHint": "Wähle den Ordner, in dem die KML-Datei direkt liegt und der ihre Begleitdateien enthält, damit die relativen Pfade erhalten bleiben.",
   "clearFolder": "Begleitdateien entfernen",
   "supporting": "Begleitdateien",
   "entry": "KML-Dokument",

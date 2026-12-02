@@ -14,7 +14,7 @@
   "packTitle": "Bungkus KML sebagai KMZ",
   "extractTitle": "Ekstrak KML daripada KMZ",
   "folder": "Tambah folder fail sokongan",
-  "folderHint": "Pilih folder yang mengandungi fail KML dan fail sokongannya untuk mengekalkan laluan relatifnya.",
+  "folderHint": "Pilih folder yang secara langsung mengandungi fail KML bersama fail sokongannya untuk mengekalkan laluan relatifnya.",
   "clearFolder": "Alih keluar fail sokongan",
   "supporting": "Fail sokongan",
   "entry": "Dokumen KML",

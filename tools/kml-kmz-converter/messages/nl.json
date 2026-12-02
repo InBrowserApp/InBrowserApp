@@ -14,7 +14,7 @@
   "packTitle": "KML inpakken als KMZ",
   "extractTitle": "KML uit KMZ halen",
   "folder": "Map met bijbehorende bestanden toevoegen",
-  "folderHint": "Kies de map met het KML-bestand en de bijbehorende bestanden om hun relatieve paden te behouden.",
+  "folderHint": "Kies de map waarin het KML-bestand zelf staat en die ook de bijbehorende bestanden bevat. Zo blijven de relatieve paden behouden.",
   "clearFolder": "Bijbehorende bestanden verwijderen",
   "supporting": "Bijbehorende bestanden",
   "entry": "KML-document",

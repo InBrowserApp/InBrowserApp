@@ -14,7 +14,7 @@
   "packTitle": "Package KML as KMZ",
   "extractTitle": "Extract KML from KMZ",
   "folder": "Add supporting folder",
-  "folderHint": "Choose the folder containing the KML and its files to keep their relative paths.",
+  "folderHint": "Choose the folder that directly contains the KML and its supporting files to keep their relative paths.",
   "clearFolder": "Remove supporting files",
   "supporting": "Supporting files",
   "entry": "KML document",

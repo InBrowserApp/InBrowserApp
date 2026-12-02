@@ -1,10 +1,10 @@
 ## Konversi KML ke KMZ
 
-Buka berkas `.kml` dan unduh sebagai arsip `.kmz`. Konverter menyimpan dokumen sebagai `doc.kml` di dalam arsip dan mempertahankan isi KML. KMZ berguna untuk berbagi penanda tempat, rute, atau lapisan tumpang susun Google Earth dalam berkas yang lebih kecil.
+Buka berkas `.kml` dan unduh sebagai arsip `.kmz`. Konverter menempatkan KML sebagai berkas pertama dalam arsip dan mempertahankan nama serta isinya. KMZ berguna untuk berbagi penanda tempat, rute, atau lapisan tumpang susun Google Earth dalam berkas yang lebih kecil.
 
 ## Ekstrak KML dari arsip KMZ
 
-Buka berkas `.kmz` dan unduh dokumen KML. Konverter memilih `doc.kml` jika tersedia. Jika arsip berisi lebih dari satu dokumen KML, pilih dokumen yang diperlukan. Unduh seluruh arsip sebagai ZIP untuk mengekstrak isinya dengan struktur folder asli.
+Buka berkas `.kmz` dan unduh dokumen KML. Seperti Google Earth, konverter memilih dokumen KML pertama dalam arsip secara otomatis. Berkas ini biasanya bernama `doc.kml`. Jika arsip berisi lebih dari satu dokumen KML, pilih dokumen yang diperlukan. Unduh seluruh arsip sebagai ZIP untuk mengekstrak isinya dengan struktur folder asli.
 
 ## Pertahankan gambar, ikon, dan berkas pendukung lain
 

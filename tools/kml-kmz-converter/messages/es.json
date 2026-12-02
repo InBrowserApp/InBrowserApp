@@ -14,7 +14,7 @@
   "packTitle": "Empaquetar KML como KMZ",
   "extractTitle": "Extraer KML de un KMZ",
   "folder": "Añadir carpeta de recursos",
-  "folderHint": "Elige la carpeta que contiene el KML y sus archivos asociados para conservar las rutas relativas.",
+  "folderHint": "Elige la carpeta en la que está directamente el KML, junto con sus archivos asociados, para conservar las rutas relativas.",
   "clearFolder": "Quitar archivos asociados",
   "supporting": "Archivos asociados",
   "entry": "Documento KML",

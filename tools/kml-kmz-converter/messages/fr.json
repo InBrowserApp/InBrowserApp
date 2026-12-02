@@ -14,7 +14,7 @@
   "packTitle": "Créer une archive KMZ à partir du KML",
   "extractTitle": "Extraire le KML de l’archive KMZ",
   "folder": "Ajouter le dossier des ressources",
-  "folderHint": "Choisissez le dossier contenant le KML et ses fichiers associés pour conserver leurs chemins relatifs.",
+  "folderHint": "Choisissez le dossier qui contient directement le KML ainsi que ses fichiers associés pour conserver leurs chemins relatifs.",
   "clearFolder": "Retirer les fichiers associés",
   "supporting": "Fichiers associés",
   "entry": "Document KML",

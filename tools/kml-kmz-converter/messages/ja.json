@@ -14,7 +14,7 @@
   "packTitle": "KML を KMZ にまとめる",
   "extractTitle": "KMZ から KML を取り出す",
   "folder": "関連ファイルのフォルダーを追加",
-  "folderHint": "KML とその関連ファイルを含むフォルダーを選ぶと、相対パスを保持できます。",
+  "folderHint": "KML とその関連ファイルを直接含むフォルダーを選ぶと、相対パスを保持できます。",
   "clearFolder": "関連ファイルを削除",
   "supporting": "関連ファイル",
   "entry": "KML 文書",

@@ -47,6 +47,8 @@ function OpenFile({
             setOpened({ kind: "kmz", data })
           }
         } else {
+          if (!file.name.toLowerCase().endsWith(".kml"))
+            throw new Error("Expected a KML file")
           await validateKml(file, signal)
           if (!signal.aborted) setOpened({ kind: "kml" })
         }

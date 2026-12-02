@@ -14,7 +14,7 @@
   "packTitle": "Kemas KML sebagai KMZ",
   "extractTitle": "Ekstrak KML dari KMZ",
   "folder": "Tambahkan folder berkas pendukung",
-  "folderHint": "Pilih folder yang berisi KML dan berkas pendukungnya agar jalur relatifnya tetap sama.",
+  "folderHint": "Pilih folder yang langsung berisi berkas KML beserta berkas pendukungnya agar jalur relatifnya tetap sama.",
   "clearFolder": "Hapus berkas pendukung",
   "supporting": "Berkas pendukung",
   "entry": "Dokumen KML",

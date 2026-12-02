@@ -24,8 +24,8 @@ export function ResultPanel({
   const [supporting, setSupporting] = useState<ReturnType<typeof supportItems>>(
     []
   )
-  const [working, setWorking] = useState(false)
-  const [error, setError] = useState(false)
+  const [status, setStatus] = useState<"working" | "error">()
+  const working = status === "working"
   const task = useRef<AbortController>(null)
   const folder = useRef<HTMLInputElement>(null)
   const selectId = useId()
@@ -33,11 +33,7 @@ export function ResultPanel({
   useEffect(() => () => task.current?.abort(), [])
 
   const stem = file.name.replace(/\.[^.]*$/, "") || "map"
-  const name = archive
-    ? selected.toLowerCase() === "doc.kml"
-      ? `${stem}.kml`
-      : safeDownloadName(selected)
-    : `${stem}.kmz`
+  const name = archive ? safeDownloadName(selected) : `${stem}.kmz`
   const count = new Intl.NumberFormat(lang).format(
     archive?.supporting ?? supporting.length
   )
@@ -47,8 +43,7 @@ export function ResultPanel({
     const controller = new AbortController()
     task.current = controller
     const { signal } = controller
-    setWorking(true)
-    setError(false)
+    setStatus("working")
     try {
       let output: Blob
       if (archive) {
@@ -56,12 +51,14 @@ export function ResultPanel({
         await validateKml(entry, signal)
         output = entry.slice(0, entry.size, kmlMime)
       } else output = await makeKmz(file, supporting, signal)
-      if (!signal.aborted) downloadBlob(output, name)
+      if (!signal.aborted) {
+        downloadBlob(output, name)
+        setStatus(undefined)
+      }
     } catch {
-      if (!signal.aborted) setError(true)
+      if (!signal.aborted) setStatus("error")
     } finally {
       task.current = null
-      if (!signal.aborted) setWorking(false)
     }
   }
 
@@ -95,7 +92,7 @@ export function ResultPanel({
                   disabled={working}
                   onChange={(event) => {
                     setSelected(event.target.value)
-                    setError(false)
+                    setStatus(undefined)
                   }}
                 >
                   {archive.documents.map((path) => (
@@ -128,7 +125,7 @@ export function ResultPanel({
               const files = Array.from(event.target.files ?? [])
               if (files.length) {
                 setSupporting(supportItems(file, files))
-                setError(false)
+                setStatus(undefined)
               }
               event.target.value = ""
             }}
@@ -152,7 +149,10 @@ export function ResultPanel({
                 <Button
                   variant="ghost"
                   disabled={working}
-                  onClick={() => setSupporting([])}
+                  onClick={() => {
+                    setSupporting([])
+                    setStatus(undefined)
+                  }}
                 >
                   {m.clearFolder}
                 </Button>
@@ -161,7 +161,7 @@ export function ResultPanel({
           </div>
         </div>
       )}
-      {error && (
+      {status === "error" && (
         <Alert variant="destructive" role="alert">
           <AlertDescription>{m.exportError}</AlertDescription>
         </Alert>

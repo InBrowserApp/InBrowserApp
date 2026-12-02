@@ -14,7 +14,7 @@
   "packTitle": "KML’yi KMZ olarak paketle",
   "extractTitle": "KMZ’den KML çıkar",
   "folder": "Ek dosya klasörü ekle",
-  "folderHint": "Göreli yolları korumak için KML belgesinin ve ilgili dosyaların bulunduğu klasörü seçin.",
+  "folderHint": "Göreli yolları korumak için KML belgesinin doğrudan bulunduğu ve ek dosyalarını içeren klasörü seçin.",
   "clearFolder": "Ek dosyaları kaldır",
   "supporting": "Ek dosyalar",
   "entry": "KML belgesi",
