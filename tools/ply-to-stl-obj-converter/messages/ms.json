@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Buka fail PLY",
+  "changeFile": "Ganti fail PLY",
+  "dropHint": "atau lepaskan fail PLY di sini",
+  "privacy": "Fail kekal pada peranti anda.",
+  "example": "Cuba contoh",
+  "format": "Format output",
+  "converting": "Menukar fail PLY…",
+  "failed": "Fail PLY ini tidak dapat dibaca. Cuba salinan lain atau eksport semula model sebagai PLY.",
+  "pointCloud": "Fail PLY ini ialah awan titik. Pilih OBJ untuk mengekalkan titiknya. STL memerlukan jejaring permukaan yang mempunyai muka poligon.",
+  "stlRange": "Sesetengah koordinat berada di luar julat yang boleh disimpan oleh STL. Pilih OBJ untuk mengekalkan kedudukan asal.",
+  "useObj": "Tukar kepada OBJ",
+  "ready": "Fail yang ditukar",
+  "previous": "Hasil penukaran terdahulu",
+  "download": "Muat turun {format}"
+}

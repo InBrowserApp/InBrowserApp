@@ -2324,6 +2324,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Konverter PLY ke STL atau OBJ",
+    slug: "ply-to-stl-obj-converter",
+  },
+  {
+    category: "3d-cad",
     name: "Penampil PLY",
     slug: "ply-viewer",
   },
@@ -3136,6 +3141,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Pengekstrak Audio dari Video",
     slug: "video-audio-extractor",
+  },
+  {
+    category: "video",
+    name: "Kompres Video",
+    slug: "video-compressor",
   },
   {
     category: "video",

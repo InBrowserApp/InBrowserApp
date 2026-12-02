@@ -2324,6 +2324,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "โปรแกรมแปลง PLY เป็น STL หรือ OBJ",
+    slug: "ply-to-stl-obj-converter",
+  },
+  {
+    category: "3d-cad",
     name: "โปรแกรมดู PLY",
     slug: "ply-viewer",
   },
@@ -3136,6 +3141,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "เครื่องมือแยกเสียงจากวิดีโอ",
     slug: "video-audio-extractor",
+  },
+  {
+    category: "video",
+    name: "บีบอัดวิดีโอ",
+    slug: "video-compressor",
   },
   {
     category: "video",

@@ -1,0 +1,4 @@
+{
+  "name": "PLY to STL or OBJ Converter",
+  "description": "Convert ASCII or binary PLY files to STL or OBJ in your browser. Export a surface mesh for slicing or modeling, or keep a point cloud as OBJ points."
+}

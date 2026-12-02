@@ -2324,6 +2324,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "PLY naar STL- of OBJ-converter",
+    slug: "ply-to-stl-obj-converter",
+  },
+  {
+    category: "3d-cad",
     name: "PLY-viewer",
     slug: "ply-viewer",
   },
@@ -3136,6 +3141,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Audio uit video halen",
     slug: "video-audio-extractor",
+  },
+  {
+    category: "video",
+    name: "Video comprimeren",
+    slug: "video-compressor",
   },
   {
     category: "video",

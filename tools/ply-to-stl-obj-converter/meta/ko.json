@@ -1,0 +1,4 @@
+{
+  "name": "PLY → STL 또는 OBJ 변환기",
+  "description": "브라우저에서 ASCII 또는 바이너리 PLY 파일을 STL 또는 OBJ로 변환합니다. 슬라이싱이나 모델링을 위한 표면 메시를 내보내거나 점 구름을 OBJ 점으로 유지하세요."
+}

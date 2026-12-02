@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Escolher vídeo",
+  "changeFile": "Trocar vídeo",
+  "dropHint": "ou arraste um vídeo até aqui",
+  "privacy": "Seu vídeo permanece neste dispositivo.",
+  "target": "Tamanho desejado",
+  "megabytes": "MB",
+  "targetHint": "O MP4 exportado ficará dentro desse limite.",
+  "original": "Tamanho original",
+  "output": "Tamanho final",
+  "compress": "Comprimir vídeo",
+  "processing": "Comprimindo vídeo…",
+  "cancel": "Cancelar",
+  "ready": "MP4 pronto",
+  "unchanged": "Este MP4 já está dentro do limite de tamanho.",
+  "preview": "Prévia do vídeo exportado",
+  "download": "Baixar MP4",
+  "invalidTarget": "Digite um tamanho de arquivo maior que zero.",
+  "tooSmall": "Não foi possível comprimir o vídeo a esse tamanho. Aumente o limite ou corte o vídeo primeiro.",
+  "failed": "Não foi possível comprimir este vídeo. Tente outro arquivo MP4, MOV, WebM, MKV ou AVI."
+}

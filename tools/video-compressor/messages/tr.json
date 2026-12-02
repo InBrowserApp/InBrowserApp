@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Video seç",
+  "changeFile": "Videoyu değiştir",
+  "dropHint": "veya videoyu buraya bırakın",
+  "privacy": "Videonuz bu cihazda kalır.",
+  "target": "Hedef dosya boyutu",
+  "megabytes": "MB",
+  "targetHint": "MP4 çıktısı bu boyut sınırını aşmaz.",
+  "original": "Orijinal boyut",
+  "output": "Çıktı boyutu",
+  "compress": "Videoyu sıkıştır",
+  "processing": "Video sıkıştırılıyor…",
+  "cancel": "İptal",
+  "ready": "MP4 hazır",
+  "unchanged": "Bu MP4 zaten hedef boyut sınırına uyuyor.",
+  "preview": "Dışa aktarılan videoyu önizle",
+  "download": "MP4 indir",
+  "invalidTarget": "Sıfırdan büyük bir dosya boyutu girin.",
+  "tooSmall": "Video bu boyuta sıkıştırılamadı. Hedef boyutu artırın veya önce videoyu kırpın.",
+  "failed": "Bu video sıkıştırılamadı. Başka bir MP4, MOV, WebM, MKV veya AVI dosyası deneyin."
+}

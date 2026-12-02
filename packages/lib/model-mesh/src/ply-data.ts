@@ -52,15 +52,16 @@ function colorDenominator(type: Scalar) {
 
 function appendPolygon(
   polygon: number[],
-  positions: Float32Array,
+  positions: Float32Array | Float64Array,
   indices: number[]
 ) {
   if (polygon.length === 3) {
     indices.push(polygon[0]!, polygon[1]!, polygon[2]!)
     return
   }
+  const origin = new Vector3().fromArray(positions, polygon[0]! * 3)
   const points = polygon.map((index) =>
-    new Vector3().fromArray(positions, index * 3)
+    new Vector3().fromArray(positions, index * 3).sub(origin)
   )
   for (const triangle of triangulatePolygon(points)) {
     indices.push(
@@ -71,14 +72,25 @@ function appendPolygon(
   }
 }
 
-export type PlyData = {
-  positions: Float32Array<ArrayBuffer>
+type PlyAttributes = {
   normals?: Float32Array<ArrayBuffer>
   colors?: Float32Array<ArrayBuffer>
   indices?: Uint32Array<ArrayBuffer>
 }
+export type PlyData = PlyAttributes & { positions: Float32Array<ArrayBuffer> }
+type PlySourceData = PlyAttributes & { positions: Float64Array<ArrayBuffer> }
 
-export function parsePly(buffer: ArrayBuffer): PlyData {
+export function parsePly(buffer: ArrayBuffer): PlyData
+export function parsePly(
+  buffer: ArrayBuffer,
+  coordinates: "source"
+): PlySourceData
+export function parsePly(
+  buffer: ArrayBuffer,
+  coordinates?: "source"
+): PlyAttributes & {
+  positions: PlyData["positions"] | PlySourceData["positions"]
+} {
   const bytes = new Uint8Array(buffer)
   const { encoding, elements, start } = readPlyHeader(bytes)
   const body = bytes.subarray(start)
@@ -99,8 +111,8 @@ export function parsePly(buffer: ArrayBuffer): PlyData {
   if (minimum > body.length) throw new Error("Truncated PLY data")
   const vertex = elements.find(({ name }) => name === "vertex")
   if (!vertex?.count) throw new Error("Missing PLY vertices")
-  const coordinates = propertyIndexes(vertex, [["x"], ["y"], ["z"]])
-  if (!coordinates) throw new Error("Missing PLY coordinates")
+  const coordinateChannels = propertyIndexes(vertex, [["x"], ["y"], ["z"]])
+  if (!coordinateChannels) throw new Error("Missing PLY coordinates")
   const normalChannels = propertyIndexes(vertex, [["nx"], ["ny"], ["nz"]])
   const colorChannels = propertyIndexes(vertex, [
     ["red", "r", "diffuse_red"],
@@ -110,7 +122,10 @@ export function parsePly(buffer: ArrayBuffer): PlyData {
   const colorScales = colorChannels?.map((index) =>
     colorDenominator(vertex.properties[index]!.type)
   )
-  const positions = new Float32Array(vertex.count * 3)
+  const positions =
+    coordinates === "source"
+      ? new Float64Array(vertex.count * 3)
+      : new Float32Array(vertex.count * 3)
   const normals = normalChannels && new Float32Array(positions.length)
   const colors = colorChannels && new Float32Array(positions.length)
   const origin = new Float64Array(3)
@@ -127,10 +142,11 @@ export function parsePly(buffer: ArrayBuffer): PlyData {
 
   function writeVertex(values: Float64Array, row: number) {
     const offset = row * 3
-    for (const [axis, channel] of coordinates!.entries()) {
+    for (const [axis, channel] of coordinateChannels!.entries()) {
       const value = values[channel]!
       if (row === 0) origin[axis] = value
-      positions[offset + axis] = value - origin[axis]!
+      positions[offset + axis] =
+        coordinates === "source" ? value : value - origin[axis]!
       if (!Number.isFinite(positions[offset + axis]))
         throw new Error("Invalid PLY position")
     }

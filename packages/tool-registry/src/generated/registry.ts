@@ -60669,6 +60669,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-resizer", "color-picker"],
   },
   {
+    slug: "ply-to-stl-obj-converter",
+    category: "3d-cad",
+    icon: "arrow-left-right",
+    tags: [
+      "ply",
+      "stl",
+      "obj",
+      "ply to stl",
+      "ply to obj",
+      "mesh",
+      "point cloud",
+      "convert",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل PLY إلى STL أو OBJ",
+        description:
+          "حوّل ملفات PLY النصية (ASCII) أو الثنائية إلى STL أو OBJ في متصفحك. صدّر شبكة سطحية لبرامج التقطيع أو النمذجة، أو احتفظ بسحابة النقاط في ملف OBJ.",
+      },
+      de: {
+        name: "PLY-Konverter für STL und OBJ",
+        description:
+          "Wandle ASCII- oder binäre PLY-Dateien im Browser in STL oder OBJ um. Exportiere ein Oberflächennetz für den Slicer oder die 3D-Modellierung oder speichere eine Punktwolke als OBJ-Punkte.",
+      },
+      en: {
+        name: "PLY to STL or OBJ Converter",
+        description:
+          "Convert ASCII or binary PLY files to STL or OBJ in your browser. Export a surface mesh for slicing or modeling, or keep a point cloud as OBJ points.",
+      },
+      es: {
+        name: "Conversor de PLY a STL u OBJ",
+        description:
+          "Convierte archivos PLY ASCII o binarios a STL u OBJ en tu navegador. Exporta una malla de superficie para impresión 3D o modelado, o conserva la nube de puntos en un archivo OBJ.",
+      },
+      fr: {
+        name: "Convertisseur PLY en STL ou OBJ",
+        description:
+          "Convertissez des fichiers PLY ASCII ou binaires en STL ou OBJ dans votre navigateur. Exportez un maillage de surface pour le tranchage ou la modélisation, ou conservez un nuage de points au format OBJ.",
+      },
+      he: {
+        name: "ממיר PLY ל־STL או ל־OBJ",
+        description:
+          "המירו בדפדפן קובצי PLY בקידוד ASCII או בפורמט בינארי ל־STL או ל־OBJ. ייצאו רשת משטח לתוכנות חיתוך או מידול, או שמרו ענן נקודות כנקודות בקובץ OBJ.",
+      },
+      hi: {
+        name: "PLY से STL या OBJ कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में ASCII या बाइनरी PLY फ़ाइलों को STL या OBJ में बदलें। स्लाइसिंग या मॉडलिंग के लिए सतह का मेश निर्यात करें या पॉइंट क्लाउड को OBJ पॉइंट के रूप में रखें।",
+      },
+      id: {
+        name: "Konverter PLY ke STL atau OBJ",
+        description:
+          "Konversi file PLY ASCII atau biner ke STL atau OBJ di browser. Ekspor mesh permukaan untuk pemodelan atau aplikasi slicer, atau simpan awan titik sebagai titik OBJ.",
+      },
+      it: {
+        name: "Convertitore da PLY a STL o OBJ",
+        description:
+          "Converti file PLY ASCII o binari in STL o OBJ nel browser. Esporta una mesh di superficie per lo slicing o la modellazione, oppure conserva una nuvola di punti in formato OBJ.",
+      },
+      ja: {
+        name: "PLY → STL・OBJ 変換",
+        description:
+          "ASCII またはバイナリの PLY ファイルをブラウザーで STL または OBJ に変換します。スライスやモデリング用にサーフェスメッシュを出力したり、点群を OBJ の点として保持したりできます。",
+      },
+      ko: {
+        name: "PLY → STL 또는 OBJ 변환기",
+        description:
+          "브라우저에서 ASCII 또는 바이너리 PLY 파일을 STL 또는 OBJ로 변환합니다. 슬라이싱이나 모델링을 위한 표면 메시를 내보내거나 점 구름을 OBJ 점으로 유지하세요.",
+      },
+      ms: {
+        name: "Penukar PLY kepada STL atau OBJ",
+        description:
+          "Tukar fail PLY ASCII atau binari kepada STL atau OBJ dalam pelayar. Eksport jejaring permukaan untuk penghirisan atau pemodelan, atau simpan awan titik sebagai titik OBJ.",
+      },
+      nl: {
+        name: "PLY naar STL- of OBJ-converter",
+        description:
+          "Converteer ASCII- of binaire PLY-bestanden naar STL of OBJ in je browser. Exporteer een polygoonnet voor een slicer of 3D-modelleersoftware, of behoud een puntenwolk als OBJ-punten.",
+      },
+      no: {
+        name: "PLY til STL- eller OBJ-konverterer",
+        description:
+          "Konverter PLY-filer i ASCII- eller binærformat til STL eller OBJ i nettleseren. Eksporter et overflatenett til et slicerprogram eller til 3D-modellering, eller behold en punktsky som OBJ-punkter.",
+      },
+      pl: {
+        name: "Konwerter PLY na STL lub OBJ",
+        description:
+          "Konwertuj pliki PLY w formacie ASCII lub binarnym na STL albo OBJ w przeglądarce. Eksportuj siatkę powierzchni do druku 3D lub modelowania albo zapisz chmurę punktów w pliku OBJ.",
+      },
+      pt: {
+        name: "Conversor de PLY para STL ou OBJ",
+        description:
+          "Converta arquivos PLY ASCII ou binários para STL ou OBJ no navegador. Exporte uma malha de superfície para fatiamento ou modelagem, ou preserve uma nuvem de pontos no formato OBJ.",
+      },
+      ru: {
+        name: "Конвертер PLY в STL или OBJ",
+        description:
+          "Преобразуйте текстовые файлы PLY в кодировке ASCII и двоичные файлы PLY в STL или OBJ прямо в браузере. Экспортируйте сетку поверхности для слайсера или 3D-редактора либо сохраните облако точек в OBJ.",
+      },
+      sv: {
+        name: "PLY till STL- eller OBJ-konverterare",
+        description:
+          "Konvertera PLY-filer i ASCII- eller binärformat till STL eller OBJ i webbläsaren. Exportera ett ytnät för slicerprogram eller 3D-modellering, eller behåll ett punktmoln som OBJ-punkter.",
+      },
+      th: {
+        name: "โปรแกรมแปลง PLY เป็น STL หรือ OBJ",
+        description:
+          "แปลงไฟล์ PLY แบบ ASCII หรือไบนารีเป็น STL หรือ OBJ ในเบราว์เซอร์ ส่งออกเมชพื้นผิวเพื่อตัดชั้นหรือสร้างโมเดล หรือเก็บกลุ่มจุดเป็นข้อมูลจุดใน OBJ",
+      },
+      tr: {
+        name: "PLY’den STL veya OBJ’ye Dönüştürücü",
+        description:
+          "ASCII veya ikili PLY dosyalarını tarayıcınızda STL ya da OBJ’ye dönüştürün. Dilimleme veya modelleme için yüzey ağını dışa aktarın ya da nokta bulutunu OBJ noktaları olarak saklayın.",
+      },
+      vi: {
+        name: "Trình chuyển đổi PLY sang STL hoặc OBJ",
+        description:
+          "Chuyển tệp PLY dạng ASCII hoặc nhị phân sang STL hay OBJ ngay trong trình duyệt. Xuất lưới bề mặt để cắt lớp hoặc dựng mô hình, hoặc lưu đám mây điểm dưới dạng các điểm OBJ.",
+      },
+      "zh-CN": {
+        name: "PLY 转 STL 或 OBJ 转换器",
+        description:
+          "在浏览器中将 ASCII 或二进制 PLY 文件转换为 STL 或 OBJ。导出曲面网格用于切片或建模，或将点云保留为 OBJ 点。",
+      },
+      "zh-TW": {
+        name: "PLY 轉 STL 或 OBJ 轉換器",
+        description:
+          "在瀏覽器中將 ASCII 或二進位 PLY 檔案轉換為 STL 或 OBJ。匯出曲面網格以供切片或建模，或將點雲保留為 OBJ 點。",
+      },
+    },
+    relatedGroups: ["3d-model-conversion"],
+    relatedTools: ["ply-viewer", "stl-viewer", "obj-viewer"],
+  },
+  {
     slug: "ply-viewer",
     category: "3d-cad",
     icon: "box",
@@ -82040,6 +82174,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["video-track-extraction"],
     relatedTools: ["video-frame-extractor", "audio-trimmer-merger"],
+  },
+  {
+    slug: "video-compressor",
+    category: "video",
+    icon: "minimize-2",
+    tags: [
+      "video",
+      "compress",
+      "target file size",
+      "smaller",
+      "mb",
+      "mp4",
+      "mov",
+      "webm",
+      "mkv",
+      "avi",
+    ],
+    locales: {
+      ar: {
+        name: "ضغط الفيديو",
+        description:
+          "اضغط ملفات الفيديو بصيغ MP4 وMOV وWebM وMKV وAVI إلى حجم تحدده بالميغابايت. عاين ملف MP4 الناتج ونزّله مباشرةً من متصفحك.",
+      },
+      de: {
+        name: "Video komprimieren",
+        description:
+          "Komprimiere MP4-, MOV-, WebM-, MKV- und AVI-Videos auf eine gewünschte Dateigröße in MB. Sieh dir die Vorschau an und lade die MP4-Datei direkt im Browser herunter.",
+      },
+      en: {
+        name: "Video Compressor",
+        description:
+          "Compress MP4, MOV, WebM, MKV, and AVI videos to a target file size in MB. Preview and download an MP4 directly from your browser.",
+      },
+      es: {
+        name: "Comprimir video",
+        description:
+          "Comprime videos MP4, MOV, WebM, MKV y AVI al tamaño que elijas en MB. Previsualiza y descarga el MP4 directamente desde tu navegador.",
+      },
+      fr: {
+        name: "Compresser une vidéo",
+        description:
+          "Compressez vos vidéos MP4, MOV, WebM, MKV et AVI à la taille souhaitée en Mo. Prévisualisez et téléchargez le MP4 directement dans votre navigateur.",
+      },
+      he: {
+        name: "דחיסת וידאו",
+        description:
+          "דחסו סרטוני MP4, MOV, WebM, MKV ו-AVI לגודל שתבחרו ב-MB. צפו בתוצאה והורידו קובץ MP4 ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "वीडियो कंप्रेसर",
+        description:
+          "MP4, MOV, WebM, MKV और AVI वीडियो को MB में तय फ़ाइल साइज़ तक कंप्रेस करें। अपने ब्राउज़र में MP4 का पूर्वावलोकन करें और उसे डाउनलोड करें।",
+      },
+      id: {
+        name: "Kompres Video",
+        description:
+          "Kompres video MP4, MOV, WebM, MKV, dan AVI hingga batas ukuran file dalam MB. Lihat pratinjau dan unduh hasilnya sebagai MP4 langsung dari browser.",
+      },
+      it: {
+        name: "Comprimi video",
+        description:
+          "Comprimi video MP4, MOV, WebM, MKV e AVI entro il limite di peso che scegli in MB. Guarda l’anteprima e scarica il file MP4 direttamente dal browser.",
+      },
+      ja: {
+        name: "動画圧縮",
+        description:
+          "MP4、MOV、WebM、MKV、AVIの動画を指定したファイルサイズ（MB）以下に圧縮できます。ブラウザーでプレビューし、MP4をダウンロードできます。",
+      },
+      ko: {
+        name: "동영상 압축",
+        description:
+          "MP4, MOV, WebM, MKV, AVI 동영상을 원하는 파일 크기(MB) 이하로 압축하세요. 브라우저에서 미리 보고 MP4로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Mampatkan Video",
+        description:
+          "Mampatkan video MP4, MOV, WebM, MKV dan AVI mengikut had saiz fail dalam MB. Pratonton dan muat turun hasilnya sebagai MP4 terus daripada pelayar.",
+      },
+      nl: {
+        name: "Video comprimeren",
+        description:
+          "Comprimeer MP4-, MOV-, WebM-, MKV- en AVI-video’s tot een zelfgekozen bestandsgrootte in MB. Bekijk het resultaat en download het als MP4 vanuit je browser.",
+      },
+      no: {
+        name: "Komprimer video",
+        description:
+          "Komprimer MP4-, MOV-, WebM-, MKV- og AVI-videoer til en valgt filstørrelse i MB. Forhåndsvis resultatet og last ned en MP4-fil direkte i nettleseren.",
+      },
+      pl: {
+        name: "Kompresja wideo",
+        description:
+          "Kompresuj filmy MP4, MOV, WebM, MKV i AVI do wybranego rozmiaru w MB. Obejrzyj wynik i pobierz plik MP4 bezpośrednio z przeglądarki.",
+      },
+      pt: {
+        name: "Comprimir vídeo",
+        description:
+          "Comprima vídeos MP4, MOV, WebM, MKV e AVI para o tamanho desejado em MB. Pré-visualize e baixe o MP4 diretamente no navegador.",
+      },
+      ru: {
+        name: "Сжатие видео",
+        description:
+          "Сожмите видео MP4, MOV, WebM, MKV или AVI до заданного размера в МБ. Просмотрите результат и скачайте MP4 прямо из браузера.",
+      },
+      sv: {
+        name: "Videokomprimering",
+        description:
+          "Komprimera MP4-, MOV-, WebM-, MKV- och AVI-videor till valfri filstorlek i MB. Förhandsvisa resultatet och ladda ned en MP4-fil direkt i webbläsaren.",
+      },
+      th: {
+        name: "บีบอัดวิดีโอ",
+        description:
+          "ลดขนาดไฟล์วิดีโอ MP4, MOV, WebM, MKV และ AVI ให้ไม่เกินขนาดที่กำหนดเป็น MB ดูตัวอย่างและดาวน์โหลดเป็น MP4 ได้จากเบราว์เซอร์โดยตรง",
+      },
+      tr: {
+        name: "Video Sıkıştırıcı",
+        description:
+          "MP4, MOV, WebM, MKV ve AVI videolarını MB cinsinden belirlediğiniz boyuta sıkıştırın. MP4 çıktısını doğrudan tarayıcınızda önizleyin ve indirin.",
+      },
+      vi: {
+        name: "Nén video",
+        description:
+          "Nén video MP4, MOV, WebM, MKV và AVI theo dung lượng mong muốn tính bằng MB. Xem trước kết quả và tải tệp MP4 ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "视频压缩",
+        description:
+          "将 MP4、MOV、WebM、MKV 或 AVI 视频压缩到指定大小（MB），直接在浏览器中预览并下载 MP4。",
+      },
+      "zh-TW": {
+        name: "影片壓縮",
+        description:
+          "將 MP4、MOV、WebM、MKV 或 AVI 影片壓縮到指定大小（MB），直接在瀏覽器中預覽並下載 MP4。",
+      },
+    },
+    relatedGroups: ["video-editing"],
+    relatedTools: ["video-trimmer", "media-info-viewer"],
   },
   {
     slug: "video-frame-extractor",
@@ -146385,6 +146655,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["image-dimensions"],
     relatedTools: ["image-resizer", "color-picker"],
   },
+  "ply-to-stl-obj-converter": {
+    slug: "ply-to-stl-obj-converter",
+    category: "3d-cad",
+    icon: "arrow-left-right",
+    tags: [
+      "ply",
+      "stl",
+      "obj",
+      "ply to stl",
+      "ply to obj",
+      "mesh",
+      "point cloud",
+      "convert",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل PLY إلى STL أو OBJ",
+        description:
+          "حوّل ملفات PLY النصية (ASCII) أو الثنائية إلى STL أو OBJ في متصفحك. صدّر شبكة سطحية لبرامج التقطيع أو النمذجة، أو احتفظ بسحابة النقاط في ملف OBJ.",
+      },
+      de: {
+        name: "PLY-Konverter für STL und OBJ",
+        description:
+          "Wandle ASCII- oder binäre PLY-Dateien im Browser in STL oder OBJ um. Exportiere ein Oberflächennetz für den Slicer oder die 3D-Modellierung oder speichere eine Punktwolke als OBJ-Punkte.",
+      },
+      en: {
+        name: "PLY to STL or OBJ Converter",
+        description:
+          "Convert ASCII or binary PLY files to STL or OBJ in your browser. Export a surface mesh for slicing or modeling, or keep a point cloud as OBJ points.",
+      },
+      es: {
+        name: "Conversor de PLY a STL u OBJ",
+        description:
+          "Convierte archivos PLY ASCII o binarios a STL u OBJ en tu navegador. Exporta una malla de superficie para impresión 3D o modelado, o conserva la nube de puntos en un archivo OBJ.",
+      },
+      fr: {
+        name: "Convertisseur PLY en STL ou OBJ",
+        description:
+          "Convertissez des fichiers PLY ASCII ou binaires en STL ou OBJ dans votre navigateur. Exportez un maillage de surface pour le tranchage ou la modélisation, ou conservez un nuage de points au format OBJ.",
+      },
+      he: {
+        name: "ממיר PLY ל־STL או ל־OBJ",
+        description:
+          "המירו בדפדפן קובצי PLY בקידוד ASCII או בפורמט בינארי ל־STL או ל־OBJ. ייצאו רשת משטח לתוכנות חיתוך או מידול, או שמרו ענן נקודות כנקודות בקובץ OBJ.",
+      },
+      hi: {
+        name: "PLY से STL या OBJ कन्वर्टर",
+        description:
+          "अपने ब्राउज़र में ASCII या बाइनरी PLY फ़ाइलों को STL या OBJ में बदलें। स्लाइसिंग या मॉडलिंग के लिए सतह का मेश निर्यात करें या पॉइंट क्लाउड को OBJ पॉइंट के रूप में रखें।",
+      },
+      id: {
+        name: "Konverter PLY ke STL atau OBJ",
+        description:
+          "Konversi file PLY ASCII atau biner ke STL atau OBJ di browser. Ekspor mesh permukaan untuk pemodelan atau aplikasi slicer, atau simpan awan titik sebagai titik OBJ.",
+      },
+      it: {
+        name: "Convertitore da PLY a STL o OBJ",
+        description:
+          "Converti file PLY ASCII o binari in STL o OBJ nel browser. Esporta una mesh di superficie per lo slicing o la modellazione, oppure conserva una nuvola di punti in formato OBJ.",
+      },
+      ja: {
+        name: "PLY → STL・OBJ 変換",
+        description:
+          "ASCII またはバイナリの PLY ファイルをブラウザーで STL または OBJ に変換します。スライスやモデリング用にサーフェスメッシュを出力したり、点群を OBJ の点として保持したりできます。",
+      },
+      ko: {
+        name: "PLY → STL 또는 OBJ 변환기",
+        description:
+          "브라우저에서 ASCII 또는 바이너리 PLY 파일을 STL 또는 OBJ로 변환합니다. 슬라이싱이나 모델링을 위한 표면 메시를 내보내거나 점 구름을 OBJ 점으로 유지하세요.",
+      },
+      ms: {
+        name: "Penukar PLY kepada STL atau OBJ",
+        description:
+          "Tukar fail PLY ASCII atau binari kepada STL atau OBJ dalam pelayar. Eksport jejaring permukaan untuk penghirisan atau pemodelan, atau simpan awan titik sebagai titik OBJ.",
+      },
+      nl: {
+        name: "PLY naar STL- of OBJ-converter",
+        description:
+          "Converteer ASCII- of binaire PLY-bestanden naar STL of OBJ in je browser. Exporteer een polygoonnet voor een slicer of 3D-modelleersoftware, of behoud een puntenwolk als OBJ-punten.",
+      },
+      no: {
+        name: "PLY til STL- eller OBJ-konverterer",
+        description:
+          "Konverter PLY-filer i ASCII- eller binærformat til STL eller OBJ i nettleseren. Eksporter et overflatenett til et slicerprogram eller til 3D-modellering, eller behold en punktsky som OBJ-punkter.",
+      },
+      pl: {
+        name: "Konwerter PLY na STL lub OBJ",
+        description:
+          "Konwertuj pliki PLY w formacie ASCII lub binarnym na STL albo OBJ w przeglądarce. Eksportuj siatkę powierzchni do druku 3D lub modelowania albo zapisz chmurę punktów w pliku OBJ.",
+      },
+      pt: {
+        name: "Conversor de PLY para STL ou OBJ",
+        description:
+          "Converta arquivos PLY ASCII ou binários para STL ou OBJ no navegador. Exporte uma malha de superfície para fatiamento ou modelagem, ou preserve uma nuvem de pontos no formato OBJ.",
+      },
+      ru: {
+        name: "Конвертер PLY в STL или OBJ",
+        description:
+          "Преобразуйте текстовые файлы PLY в кодировке ASCII и двоичные файлы PLY в STL или OBJ прямо в браузере. Экспортируйте сетку поверхности для слайсера или 3D-редактора либо сохраните облако точек в OBJ.",
+      },
+      sv: {
+        name: "PLY till STL- eller OBJ-konverterare",
+        description:
+          "Konvertera PLY-filer i ASCII- eller binärformat till STL eller OBJ i webbläsaren. Exportera ett ytnät för slicerprogram eller 3D-modellering, eller behåll ett punktmoln som OBJ-punkter.",
+      },
+      th: {
+        name: "โปรแกรมแปลง PLY เป็น STL หรือ OBJ",
+        description:
+          "แปลงไฟล์ PLY แบบ ASCII หรือไบนารีเป็น STL หรือ OBJ ในเบราว์เซอร์ ส่งออกเมชพื้นผิวเพื่อตัดชั้นหรือสร้างโมเดล หรือเก็บกลุ่มจุดเป็นข้อมูลจุดใน OBJ",
+      },
+      tr: {
+        name: "PLY’den STL veya OBJ’ye Dönüştürücü",
+        description:
+          "ASCII veya ikili PLY dosyalarını tarayıcınızda STL ya da OBJ’ye dönüştürün. Dilimleme veya modelleme için yüzey ağını dışa aktarın ya da nokta bulutunu OBJ noktaları olarak saklayın.",
+      },
+      vi: {
+        name: "Trình chuyển đổi PLY sang STL hoặc OBJ",
+        description:
+          "Chuyển tệp PLY dạng ASCII hoặc nhị phân sang STL hay OBJ ngay trong trình duyệt. Xuất lưới bề mặt để cắt lớp hoặc dựng mô hình, hoặc lưu đám mây điểm dưới dạng các điểm OBJ.",
+      },
+      "zh-CN": {
+        name: "PLY 转 STL 或 OBJ 转换器",
+        description:
+          "在浏览器中将 ASCII 或二进制 PLY 文件转换为 STL 或 OBJ。导出曲面网格用于切片或建模，或将点云保留为 OBJ 点。",
+      },
+      "zh-TW": {
+        name: "PLY 轉 STL 或 OBJ 轉換器",
+        description:
+          "在瀏覽器中將 ASCII 或二進位 PLY 檔案轉換為 STL 或 OBJ。匯出曲面網格以供切片或建模，或將點雲保留為 OBJ 點。",
+      },
+    },
+    relatedGroups: ["3d-model-conversion"],
+    relatedTools: ["ply-viewer", "stl-viewer", "obj-viewer"],
+  },
   "ply-viewer": {
     slug: "ply-viewer",
     category: "3d-cad",
@@ -167757,6 +168161,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["video-track-extraction"],
     relatedTools: ["video-frame-extractor", "audio-trimmer-merger"],
+  },
+  "video-compressor": {
+    slug: "video-compressor",
+    category: "video",
+    icon: "minimize-2",
+    tags: [
+      "video",
+      "compress",
+      "target file size",
+      "smaller",
+      "mb",
+      "mp4",
+      "mov",
+      "webm",
+      "mkv",
+      "avi",
+    ],
+    locales: {
+      ar: {
+        name: "ضغط الفيديو",
+        description:
+          "اضغط ملفات الفيديو بصيغ MP4 وMOV وWebM وMKV وAVI إلى حجم تحدده بالميغابايت. عاين ملف MP4 الناتج ونزّله مباشرةً من متصفحك.",
+      },
+      de: {
+        name: "Video komprimieren",
+        description:
+          "Komprimiere MP4-, MOV-, WebM-, MKV- und AVI-Videos auf eine gewünschte Dateigröße in MB. Sieh dir die Vorschau an und lade die MP4-Datei direkt im Browser herunter.",
+      },
+      en: {
+        name: "Video Compressor",
+        description:
+          "Compress MP4, MOV, WebM, MKV, and AVI videos to a target file size in MB. Preview and download an MP4 directly from your browser.",
+      },
+      es: {
+        name: "Comprimir video",
+        description:
+          "Comprime videos MP4, MOV, WebM, MKV y AVI al tamaño que elijas en MB. Previsualiza y descarga el MP4 directamente desde tu navegador.",
+      },
+      fr: {
+        name: "Compresser une vidéo",
+        description:
+          "Compressez vos vidéos MP4, MOV, WebM, MKV et AVI à la taille souhaitée en Mo. Prévisualisez et téléchargez le MP4 directement dans votre navigateur.",
+      },
+      he: {
+        name: "דחיסת וידאו",
+        description:
+          "דחסו סרטוני MP4, MOV, WebM, MKV ו-AVI לגודל שתבחרו ב-MB. צפו בתוצאה והורידו קובץ MP4 ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "वीडियो कंप्रेसर",
+        description:
+          "MP4, MOV, WebM, MKV और AVI वीडियो को MB में तय फ़ाइल साइज़ तक कंप्रेस करें। अपने ब्राउज़र में MP4 का पूर्वावलोकन करें और उसे डाउनलोड करें।",
+      },
+      id: {
+        name: "Kompres Video",
+        description:
+          "Kompres video MP4, MOV, WebM, MKV, dan AVI hingga batas ukuran file dalam MB. Lihat pratinjau dan unduh hasilnya sebagai MP4 langsung dari browser.",
+      },
+      it: {
+        name: "Comprimi video",
+        description:
+          "Comprimi video MP4, MOV, WebM, MKV e AVI entro il limite di peso che scegli in MB. Guarda l’anteprima e scarica il file MP4 direttamente dal browser.",
+      },
+      ja: {
+        name: "動画圧縮",
+        description:
+          "MP4、MOV、WebM、MKV、AVIの動画を指定したファイルサイズ（MB）以下に圧縮できます。ブラウザーでプレビューし、MP4をダウンロードできます。",
+      },
+      ko: {
+        name: "동영상 압축",
+        description:
+          "MP4, MOV, WebM, MKV, AVI 동영상을 원하는 파일 크기(MB) 이하로 압축하세요. 브라우저에서 미리 보고 MP4로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Mampatkan Video",
+        description:
+          "Mampatkan video MP4, MOV, WebM, MKV dan AVI mengikut had saiz fail dalam MB. Pratonton dan muat turun hasilnya sebagai MP4 terus daripada pelayar.",
+      },
+      nl: {
+        name: "Video comprimeren",
+        description:
+          "Comprimeer MP4-, MOV-, WebM-, MKV- en AVI-video’s tot een zelfgekozen bestandsgrootte in MB. Bekijk het resultaat en download het als MP4 vanuit je browser.",
+      },
+      no: {
+        name: "Komprimer video",
+        description:
+          "Komprimer MP4-, MOV-, WebM-, MKV- og AVI-videoer til en valgt filstørrelse i MB. Forhåndsvis resultatet og last ned en MP4-fil direkte i nettleseren.",
+      },
+      pl: {
+        name: "Kompresja wideo",
+        description:
+          "Kompresuj filmy MP4, MOV, WebM, MKV i AVI do wybranego rozmiaru w MB. Obejrzyj wynik i pobierz plik MP4 bezpośrednio z przeglądarki.",
+      },
+      pt: {
+        name: "Comprimir vídeo",
+        description:
+          "Comprima vídeos MP4, MOV, WebM, MKV e AVI para o tamanho desejado em MB. Pré-visualize e baixe o MP4 diretamente no navegador.",
+      },
+      ru: {
+        name: "Сжатие видео",
+        description:
+          "Сожмите видео MP4, MOV, WebM, MKV или AVI до заданного размера в МБ. Просмотрите результат и скачайте MP4 прямо из браузера.",
+      },
+      sv: {
+        name: "Videokomprimering",
+        description:
+          "Komprimera MP4-, MOV-, WebM-, MKV- och AVI-videor till valfri filstorlek i MB. Förhandsvisa resultatet och ladda ned en MP4-fil direkt i webbläsaren.",
+      },
+      th: {
+        name: "บีบอัดวิดีโอ",
+        description:
+          "ลดขนาดไฟล์วิดีโอ MP4, MOV, WebM, MKV และ AVI ให้ไม่เกินขนาดที่กำหนดเป็น MB ดูตัวอย่างและดาวน์โหลดเป็น MP4 ได้จากเบราว์เซอร์โดยตรง",
+      },
+      tr: {
+        name: "Video Sıkıştırıcı",
+        description:
+          "MP4, MOV, WebM, MKV ve AVI videolarını MB cinsinden belirlediğiniz boyuta sıkıştırın. MP4 çıktısını doğrudan tarayıcınızda önizleyin ve indirin.",
+      },
+      vi: {
+        name: "Nén video",
+        description:
+          "Nén video MP4, MOV, WebM, MKV và AVI theo dung lượng mong muốn tính bằng MB. Xem trước kết quả và tải tệp MP4 ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "视频压缩",
+        description:
+          "将 MP4、MOV、WebM、MKV 或 AVI 视频压缩到指定大小（MB），直接在浏览器中预览并下载 MP4。",
+      },
+      "zh-TW": {
+        name: "影片壓縮",
+        description:
+          "將 MP4、MOV、WebM、MKV 或 AVI 影片壓縮到指定大小（MB），直接在瀏覽器中預覽並下載 MP4。",
+      },
+    },
+    relatedGroups: ["video-editing"],
+    relatedTools: ["video-trimmer", "media-info-viewer"],
   },
   "video-frame-extractor": {
     slug: "video-frame-extractor",

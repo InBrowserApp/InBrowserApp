@@ -42690,6 +42690,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ply-to-stl-obj-converter",
+    language: "ar",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "de",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "en",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "es",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "fr",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "he",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "hi",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "id",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "it",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "ja",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "ko",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "ms",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "nl",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "no",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "pl",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "pt",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "ru",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "sv",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "th",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "tr",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "vi",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "ply-to-stl-obj-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "ply-viewer",
     language: "ar",
   },
@@ -57683,6 +57775,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "video-audio-extractor",
+    language: "zh-TW",
+  },
+  {
+    slug: "video-compressor",
+    language: "ar",
+  },
+  {
+    slug: "video-compressor",
+    language: "de",
+  },
+  {
+    slug: "video-compressor",
+    language: "en",
+  },
+  {
+    slug: "video-compressor",
+    language: "es",
+  },
+  {
+    slug: "video-compressor",
+    language: "fr",
+  },
+  {
+    slug: "video-compressor",
+    language: "he",
+  },
+  {
+    slug: "video-compressor",
+    language: "hi",
+  },
+  {
+    slug: "video-compressor",
+    language: "id",
+  },
+  {
+    slug: "video-compressor",
+    language: "it",
+  },
+  {
+    slug: "video-compressor",
+    language: "ja",
+  },
+  {
+    slug: "video-compressor",
+    language: "ko",
+  },
+  {
+    slug: "video-compressor",
+    language: "ms",
+  },
+  {
+    slug: "video-compressor",
+    language: "nl",
+  },
+  {
+    slug: "video-compressor",
+    language: "no",
+  },
+  {
+    slug: "video-compressor",
+    language: "pl",
+  },
+  {
+    slug: "video-compressor",
+    language: "pt",
+  },
+  {
+    slug: "video-compressor",
+    language: "ru",
+  },
+  {
+    slug: "video-compressor",
+    language: "sv",
+  },
+  {
+    slug: "video-compressor",
+    language: "th",
+  },
+  {
+    slug: "video-compressor",
+    language: "tr",
+  },
+  {
+    slug: "video-compressor",
+    language: "vi",
+  },
+  {
+    slug: "video-compressor",
+    language: "zh-CN",
+  },
+  {
+    slug: "video-compressor",
     language: "zh-TW",
   },
   {
