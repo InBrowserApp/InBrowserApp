@@ -838,6 +838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dxf-viewer",
   },
   {
+    category: "misc",
+    name: "Geometry Sketchpad",
+    slug: "dynamic-geometry",
+  },
+  {
     category: "ebook",
     name: "Ebook to TXT / HTML Converter",
     slug: "ebook-text-html-export",

@@ -21975,6 +21975,136 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["dxf-to-svg-converter", "dxf-to-pdf-converter"],
   },
   {
+    slug: "dynamic-geometry",
+    category: "misc",
+    icon: "drafting-compass",
+    tags: ["geometry", "math", "sketchpad", "compass", "construction"],
+    locales: {
+      ar: {
+        name: "لوحة الرسم الهندسي",
+        description:
+          "ارسم أشكالًا هندسية ديناميكية وقِسها، ومثّل الدوال بيانيًا، واستورد رسومات GSP4 المدعومة. اسحب النقاط لتحديث الإنشاءات وصدّرها كملفات متجهية بصيغة PDF أو SVG.",
+      },
+      de: {
+        name: "Geometrie-Zeichenbrett",
+        description:
+          "Konstruiere und vermesse dynamische Geometrie, zeichne Funktionsgraphen und importiere unterstützte GSP4-Zeichnungen. Ziehe Punkte, um Konstruktionen anzupassen, und exportiere Vektorgrafiken als PDF oder SVG.",
+      },
+      en: {
+        name: "Geometry Sketchpad",
+        description:
+          "Draw and measure dynamic geometry, plot functions, and import supported GSP4 sketches. Drag points to update constructions and export vector PDF or SVG.",
+      },
+      es: {
+        name: "Pizarra de geometría",
+        description:
+          "Dibuja y mide figuras dinámicas, representa funciones e importa dibujos GSP4 compatibles. Arrastra puntos para actualizar las construcciones y exporta en PDF o SVG vectorial.",
+      },
+      fr: {
+        name: "Atelier de géométrie",
+        description:
+          "Construisez et mesurez des figures dynamiques, tracez des fonctions et importez les figures GSP4 compatibles. Déplacez les points et exportez en PDF ou SVG vectoriel.",
+      },
+      he: {
+        name: "לוח שרטוט גאומטרי",
+        description:
+          "שרטטו ומדדו צורות בגאומטריה דינמית, שרטטו גרפים של פונקציות וייבאו שרטוטי GSP4 נתמכים. גררו נקודות לעדכון הבניות וייצאו קובץ PDF או SVG וקטורי.",
+      },
+      hi: {
+        name: "ज्यामिति चित्रपट",
+        description:
+          "गतिशील ज्यामिति की आकृतियाँ बनाएँ और मापें, फलनों के ग्राफ़ बनाएँ और समर्थित GSP4 स्केच आयात करें। रचनाएँ अपडेट करने के लिए बिंदुओं को खींचें और वेक्टर PDF या SVG निर्यात करें।",
+      },
+      id: {
+        name: "Papan Geometri",
+        description:
+          "Buat konstruksi geometri dinamis dan ukur bangun, gambar grafik fungsi, serta impor sketsa GSP4 yang didukung. Seret titik untuk memperbarui konstruksi dan ekspor PDF atau SVG vektor.",
+      },
+      it: {
+        name: "Lavagna di geometria",
+        description:
+          "Costruisci e misura figure dinamiche, traccia funzioni e importa file GSP4 compatibili. Trascina i punti per aggiornare le costruzioni ed esporta in PDF o SVG vettoriale.",
+      },
+      ja: {
+        name: "幾何作図ツール",
+        description:
+          "オンラインで図形を作図し、距離や角度を測定できます。関数のグラフを描いたり、対応する GSP4 ファイルを読み込んだりできます。点をドラッグして関連する図形を更新し、ベクター形式の PDF や SVG で書き出せます。",
+      },
+      ko: {
+        name: "기하 작도 도구",
+        description:
+          "온라인에서 동적 기하 도형을 작도하고 측정하거나 함수 그래프를 그릴 수 있습니다. 지원되는 GSP4 작도 파일을 불러오고, 점을 끌어 연결된 도형을 바꿔 보세요. 벡터 PDF 또는 SVG로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Papan Lakaran Geometri",
+        description:
+          "Bina dan ukur geometri dinamik, plot graf fungsi dan import lakaran GSP4 yang disokong. Seret titik untuk mengemas kini binaan dan eksport PDF atau SVG vektor.",
+      },
+      nl: {
+        name: "Meetkundig tekenbord",
+        description:
+          "Maak dynamische meetkundige constructies, meet, teken functiegrafieken en importeer ondersteunde GSP4-tekeningen. Versleep punten om constructies aan te passen en exporteer vectorfiguren als PDF of SVG.",
+      },
+      no: {
+        name: "Geometrisk tegnebrett",
+        description:
+          "Tegn og mål dynamisk geometri, tegn funksjonsgrafer og importer GSP4-tegninger som støttes. Dra punkter for å oppdatere konstruksjoner, og eksporter vektorfigurer som PDF eller SVG.",
+      },
+      pl: {
+        name: "Tablica do geometrii",
+        description:
+          "Twórz dynamiczne konstrukcje geometryczne i wykonuj pomiary, rysuj wykresy funkcji oraz importuj obsługiwane rysunki GSP4. Przeciągaj punkty, aby aktualizować konstrukcje, i eksportuj je jako wektorowy PDF lub SVG.",
+      },
+      pt: {
+        name: "Prancheta de geometria",
+        description:
+          "Construa e meça figuras dinâmicas, trace gráficos de funções e importe arquivos GSP4 compatíveis. Arraste pontos para atualizar as construções e exporte em PDF ou SVG vetorial.",
+      },
+      ru: {
+        name: "Геометрическая доска",
+        description:
+          "Выполняйте динамические геометрические построения и измерения, стройте графики функций и импортируйте поддерживаемые чертежи GSP4. Перетаскивайте точки, чтобы обновлять построения, и экспортируйте их в векторный PDF или SVG.",
+      },
+      sv: {
+        name: "Geometriverktyg",
+        description:
+          "Rita och mät i dynamisk geometri, rita funktionsgrafer och importera GSP4-ritningar som stöds. Dra punkter för att uppdatera konstruktioner och exportera vektorgrafik som PDF eller SVG.",
+      },
+      th: {
+        name: "กระดานเรขาคณิต",
+        description:
+          "สร้างและวัดรูปเรขาคณิตแบบไดนามิก วาดกราฟฟังก์ชัน และนำเข้าภาพร่าง GSP4 ที่รองรับ ลากจุดเพื่ออัปเดตรูปที่สร้างไว้และส่งออกเป็นไฟล์เวกเตอร์ PDF หรือ SVG",
+      },
+      tr: {
+        name: "Geometri Çizim Tahtası",
+        description:
+          "Dinamik geometri çizimleri yapın ve ölçü alın, fonksiyon grafikleri çizin ve desteklenen GSP4 çizimlerini içe aktarın. Çizimleri güncellemek için noktaları sürükleyin ve vektör PDF veya SVG olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Bảng vẽ hình học",
+        description:
+          "Dựng và đo hình học động, vẽ đồ thị hàm số và nhập bản vẽ GSP4 được hỗ trợ. Kéo các điểm để cập nhật hình dựng và xuất tệp vectơ PDF hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "几何画板",
+        description:
+          "在线进行动态几何作图和测量，绘制函数图像，导入受支持的 GSP4 绘图。拖动点即可更新关联图形，并可导出 PDF 或 SVG 矢量图。",
+      },
+      "zh-TW": {
+        name: "幾何畫板",
+        description:
+          "在線上進行動態幾何作圖與測量、繪製函數圖形，並匯入支援的 GSP4 圖稿。拖曳點即可更新相關圖形，圖稿可匯出為向量 PDF 或 SVG。",
+      },
+    },
+    relatedGroups: ["geometry-construction"],
+    relatedTools: [
+      "svg-to-pdf-converter",
+      "svg-viewer",
+      "svg-optimizer",
+      "svg-to-image-converter",
+    ],
+  },
+  {
     slug: "ebook-text-html-export",
     category: "ebook",
     icon: "book-open",
@@ -105220,6 +105350,136 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["cad-drawings"],
     relatedTools: ["dxf-to-svg-converter", "dxf-to-pdf-converter"],
+  },
+  "dynamic-geometry": {
+    slug: "dynamic-geometry",
+    category: "misc",
+    icon: "drafting-compass",
+    tags: ["geometry", "math", "sketchpad", "compass", "construction"],
+    locales: {
+      ar: {
+        name: "لوحة الرسم الهندسي",
+        description:
+          "ارسم أشكالًا هندسية ديناميكية وقِسها، ومثّل الدوال بيانيًا، واستورد رسومات GSP4 المدعومة. اسحب النقاط لتحديث الإنشاءات وصدّرها كملفات متجهية بصيغة PDF أو SVG.",
+      },
+      de: {
+        name: "Geometrie-Zeichenbrett",
+        description:
+          "Konstruiere und vermesse dynamische Geometrie, zeichne Funktionsgraphen und importiere unterstützte GSP4-Zeichnungen. Ziehe Punkte, um Konstruktionen anzupassen, und exportiere Vektorgrafiken als PDF oder SVG.",
+      },
+      en: {
+        name: "Geometry Sketchpad",
+        description:
+          "Draw and measure dynamic geometry, plot functions, and import supported GSP4 sketches. Drag points to update constructions and export vector PDF or SVG.",
+      },
+      es: {
+        name: "Pizarra de geometría",
+        description:
+          "Dibuja y mide figuras dinámicas, representa funciones e importa dibujos GSP4 compatibles. Arrastra puntos para actualizar las construcciones y exporta en PDF o SVG vectorial.",
+      },
+      fr: {
+        name: "Atelier de géométrie",
+        description:
+          "Construisez et mesurez des figures dynamiques, tracez des fonctions et importez les figures GSP4 compatibles. Déplacez les points et exportez en PDF ou SVG vectoriel.",
+      },
+      he: {
+        name: "לוח שרטוט גאומטרי",
+        description:
+          "שרטטו ומדדו צורות בגאומטריה דינמית, שרטטו גרפים של פונקציות וייבאו שרטוטי GSP4 נתמכים. גררו נקודות לעדכון הבניות וייצאו קובץ PDF או SVG וקטורי.",
+      },
+      hi: {
+        name: "ज्यामिति चित्रपट",
+        description:
+          "गतिशील ज्यामिति की आकृतियाँ बनाएँ और मापें, फलनों के ग्राफ़ बनाएँ और समर्थित GSP4 स्केच आयात करें। रचनाएँ अपडेट करने के लिए बिंदुओं को खींचें और वेक्टर PDF या SVG निर्यात करें।",
+      },
+      id: {
+        name: "Papan Geometri",
+        description:
+          "Buat konstruksi geometri dinamis dan ukur bangun, gambar grafik fungsi, serta impor sketsa GSP4 yang didukung. Seret titik untuk memperbarui konstruksi dan ekspor PDF atau SVG vektor.",
+      },
+      it: {
+        name: "Lavagna di geometria",
+        description:
+          "Costruisci e misura figure dinamiche, traccia funzioni e importa file GSP4 compatibili. Trascina i punti per aggiornare le costruzioni ed esporta in PDF o SVG vettoriale.",
+      },
+      ja: {
+        name: "幾何作図ツール",
+        description:
+          "オンラインで図形を作図し、距離や角度を測定できます。関数のグラフを描いたり、対応する GSP4 ファイルを読み込んだりできます。点をドラッグして関連する図形を更新し、ベクター形式の PDF や SVG で書き出せます。",
+      },
+      ko: {
+        name: "기하 작도 도구",
+        description:
+          "온라인에서 동적 기하 도형을 작도하고 측정하거나 함수 그래프를 그릴 수 있습니다. 지원되는 GSP4 작도 파일을 불러오고, 점을 끌어 연결된 도형을 바꿔 보세요. 벡터 PDF 또는 SVG로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Papan Lakaran Geometri",
+        description:
+          "Bina dan ukur geometri dinamik, plot graf fungsi dan import lakaran GSP4 yang disokong. Seret titik untuk mengemas kini binaan dan eksport PDF atau SVG vektor.",
+      },
+      nl: {
+        name: "Meetkundig tekenbord",
+        description:
+          "Maak dynamische meetkundige constructies, meet, teken functiegrafieken en importeer ondersteunde GSP4-tekeningen. Versleep punten om constructies aan te passen en exporteer vectorfiguren als PDF of SVG.",
+      },
+      no: {
+        name: "Geometrisk tegnebrett",
+        description:
+          "Tegn og mål dynamisk geometri, tegn funksjonsgrafer og importer GSP4-tegninger som støttes. Dra punkter for å oppdatere konstruksjoner, og eksporter vektorfigurer som PDF eller SVG.",
+      },
+      pl: {
+        name: "Tablica do geometrii",
+        description:
+          "Twórz dynamiczne konstrukcje geometryczne i wykonuj pomiary, rysuj wykresy funkcji oraz importuj obsługiwane rysunki GSP4. Przeciągaj punkty, aby aktualizować konstrukcje, i eksportuj je jako wektorowy PDF lub SVG.",
+      },
+      pt: {
+        name: "Prancheta de geometria",
+        description:
+          "Construa e meça figuras dinâmicas, trace gráficos de funções e importe arquivos GSP4 compatíveis. Arraste pontos para atualizar as construções e exporte em PDF ou SVG vetorial.",
+      },
+      ru: {
+        name: "Геометрическая доска",
+        description:
+          "Выполняйте динамические геометрические построения и измерения, стройте графики функций и импортируйте поддерживаемые чертежи GSP4. Перетаскивайте точки, чтобы обновлять построения, и экспортируйте их в векторный PDF или SVG.",
+      },
+      sv: {
+        name: "Geometriverktyg",
+        description:
+          "Rita och mät i dynamisk geometri, rita funktionsgrafer och importera GSP4-ritningar som stöds. Dra punkter för att uppdatera konstruktioner och exportera vektorgrafik som PDF eller SVG.",
+      },
+      th: {
+        name: "กระดานเรขาคณิต",
+        description:
+          "สร้างและวัดรูปเรขาคณิตแบบไดนามิก วาดกราฟฟังก์ชัน และนำเข้าภาพร่าง GSP4 ที่รองรับ ลากจุดเพื่ออัปเดตรูปที่สร้างไว้และส่งออกเป็นไฟล์เวกเตอร์ PDF หรือ SVG",
+      },
+      tr: {
+        name: "Geometri Çizim Tahtası",
+        description:
+          "Dinamik geometri çizimleri yapın ve ölçü alın, fonksiyon grafikleri çizin ve desteklenen GSP4 çizimlerini içe aktarın. Çizimleri güncellemek için noktaları sürükleyin ve vektör PDF veya SVG olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Bảng vẽ hình học",
+        description:
+          "Dựng và đo hình học động, vẽ đồ thị hàm số và nhập bản vẽ GSP4 được hỗ trợ. Kéo các điểm để cập nhật hình dựng và xuất tệp vectơ PDF hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "几何画板",
+        description:
+          "在线进行动态几何作图和测量，绘制函数图像，导入受支持的 GSP4 绘图。拖动点即可更新关联图形，并可导出 PDF 或 SVG 矢量图。",
+      },
+      "zh-TW": {
+        name: "幾何畫板",
+        description:
+          "在線上進行動態幾何作圖與測量、繪製函數圖形，並匯入支援的 GSP4 圖稿。拖曳點即可更新相關圖形，圖稿可匯出為向量 PDF 或 SVG。",
+      },
+    },
+    relatedGroups: ["geometry-construction"],
+    relatedTools: [
+      "svg-to-pdf-converter",
+      "svg-viewer",
+      "svg-optimizer",
+      "svg-to-image-converter",
+    ],
   },
   "ebook-text-html-export": {
     slug: "ebook-text-html-export",

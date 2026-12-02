@@ -838,6 +838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dxf-viewer",
   },
   {
+    category: "misc",
+    name: "Papan Lakaran Geometri",
+    slug: "dynamic-geometry",
+  },
+  {
     category: "ebook",
     name: "Penukar E-buku kepada TXT / HTML",
     slug: "ebook-text-html-export",

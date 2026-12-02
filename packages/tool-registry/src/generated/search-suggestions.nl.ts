@@ -838,6 +838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dxf-viewer",
   },
   {
+    category: "misc",
+    name: "Meetkundig tekenbord",
+    slug: "dynamic-geometry",
+  },
+  {
     category: "ebook",
     name: "E-book naar TXT / HTML-converter",
     slug: "ebook-text-html-export",
