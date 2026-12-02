@@ -1088,6 +1088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "image",
+    name: "Fuse Bead Pattern Maker",
+    slug: "fuse-bead-pattern-maker",
+  },
+  {
     category: "misc",
     name: "Gamepad Tester",
     slug: "gamepad-tester",

@@ -1088,6 +1088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "image",
+    name: "Pembuat Corak Manik Seterika",
+    slug: "fuse-bead-pattern-maker",
+  },
+  {
     category: "misc",
     name: "Penguji Alat Kawalan Permainan",
     slug: "gamepad-tester",

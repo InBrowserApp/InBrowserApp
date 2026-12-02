@@ -1088,6 +1088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "image",
+    name: "Pembuat Pola Manik-Manik Setrika",
+    slug: "fuse-bead-pattern-maker",
+  },
+  {
     category: "misc",
     name: "Penguji Gamepad",
     slug: "gamepad-tester",

@@ -1,15 +1,16 @@
-import type { Pattern } from "./pattern"
-
-export type History = { past: Pattern[]; present: Pattern; future: Pattern[] }
-export type HistoryAction =
-  | { type: "replace" | "update" | "continue"; pattern: Pattern }
+type History<T> = { past: T[]; present: T; future: T[] }
+type HistoryAction<T> =
+  | { type: "replace" | "update" | "continue"; pattern: T }
   | { type: "undo" | "redo" }
 
-export function makeHistory(present: Pattern): History {
+export function makeHistory<T>(present: T): History<T> {
   return { past: [], present, future: [] }
 }
 
-export function reduceHistory(state: History, action: HistoryAction): History {
+export function reduceHistory<T>(
+  state: History<T>,
+  action: HistoryAction<T>
+): History<T> {
   const { past, present, future } = state
   switch (action.type) {
     case "replace":

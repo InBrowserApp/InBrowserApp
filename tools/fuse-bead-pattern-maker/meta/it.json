@@ -1,0 +1,4 @@
+{
+  "name": "Crea schemi per perline da stirare",
+  "description": "Trasforma un’immagine in uno schema per perline da stirare o disegna su basi quadrate. Conta le perline per colore e stampa il motivo su una griglia da 5 mm."
+}

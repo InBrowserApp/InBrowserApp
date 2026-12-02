@@ -1,3 +1,11 @@
+import {
+  fillArea as fillGridArea,
+  paintLine as paintGridLine,
+  type Point,
+} from "@workspace/grid-drawing"
+export { gridPath } from "@workspace/grid-drawing"
+export type { Point } from "@workspace/grid-drawing"
+
 export type Thread = { hex: string; code?: string }
 export type Pattern = {
   version: 1
@@ -7,7 +15,6 @@ export type Pattern = {
   palette: Thread[]
   cells: number[]
 }
-export type Point = { x: number; y: number }
 
 export const MIN_SIZE = 4
 export const MAX_SIZE = 96
@@ -91,79 +98,25 @@ export function paintLine(
   end: Point,
   thread: number
 ) {
-  let { x, y } = start
-  const dx = Math.abs(end.x - x)
-  const dy = -Math.abs(end.y - y)
-  const stepX = x < end.x ? 1 : -1
-  const stepY = y < end.y ? 1 : -1
-  let error = dx + dy
-  let cells = pattern.cells
-  while (true) {
-    const index = y * pattern.width + x
-    if (cells[index] !== thread) {
-      if (cells === pattern.cells) cells = cells.slice()
-      cells[index] = thread
-    }
-    if (x === end.x && y === end.y) break
-    const doubled = 2 * error
-    if (doubled >= dy) {
-      error += dy
-      x += stepX
-    }
-    if (doubled <= dx) {
-      error += dx
-      y += stepY
-    }
-  }
-
+  const cells = paintGridLine(pattern.cells, pattern.width, start, end, thread)
   return cells === pattern.cells ? pattern : { ...pattern, cells }
 }
 
 export function fillArea(pattern: Pattern, point: Point, thread: number) {
-  const { width, height } = pattern
-  const first = point.y * width + point.x
-  const previous = pattern.cells[first]!
-  if (previous === thread) return pattern
-
-  const cells = pattern.cells.slice()
-  const stack = [first]
-  cells[first] = thread
-  function visit(index: number) {
-    if (cells[index] === previous) {
-      cells[index] = thread
-      stack.push(index)
-    }
-  }
-
-  while (stack.length > 0) {
-    const index = stack.pop()!
-    const x = index % width
-    if (x > 0) visit(index - 1)
-    if (x < width - 1) visit(index + 1)
-    if (index >= width) visit(index - width)
-    if (index < (height - 1) * width) visit(index + width)
-  }
-  return { ...pattern, cells }
+  const cells = fillGridArea(
+    pattern.cells,
+    pattern.width,
+    pattern.height,
+    point,
+    thread
+  )
+  return cells === pattern.cells ? pattern : { ...pattern, cells }
 }
 
 export function countThreads(pattern: Pattern) {
   const counts = Array<number>(pattern.palette.length + 1).fill(0)
   for (const thread of pattern.cells) counts[thread]! += 1
   return counts
-}
-
-export function gridPath(
-  width: number,
-  height: number,
-  step = 1,
-  origin: Point = { x: 0, y: 0 }
-) {
-  const lines: string[] = []
-  for (let x = step - (origin.x % step); x < width; x += step)
-    lines.push(`M${x} 0v${height}`)
-  for (let y = step - (origin.y % step); y < height; y += step)
-    lines.push(`M0 ${y}h${width}`)
-  return lines.join("")
 }
 
 function inRange(value: unknown, min: number, max: number): value is number {

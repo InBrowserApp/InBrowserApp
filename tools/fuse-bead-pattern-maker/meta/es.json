@@ -1,0 +1,4 @@
+{
+  "name": "Creador de patrones de cuentas termofusibles",
+  "description": "Convierte una imagen en un patrón de cuentas termofusibles o dibuja sobre placas cuadradas. Cuenta las piezas por color e imprime el diseño en una cuadrícula de 5 mm."
+}

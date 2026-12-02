@@ -1088,6 +1088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "image",
+    name: "Creador de patrones de cuentas termofusibles",
+    slug: "fuse-bead-pattern-maker",
+  },
+  {
     category: "misc",
     name: "Prueba de mandos",
     slug: "gamepad-tester",

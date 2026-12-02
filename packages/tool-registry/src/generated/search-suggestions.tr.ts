@@ -1088,6 +1088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "image",
+    name: "Ütü Boncuğu Deseni Oluştur",
+    slug: "fuse-bead-pattern-maker",
+  },
+  {
     category: "misc",
     name: "Oyun Kumandası Testi",
     slug: "gamepad-tester",

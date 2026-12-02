@@ -1088,6 +1088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "image",
+    name: "منشئ أنماط خرز الكي",
+    slug: "fuse-bead-pattern-maker",
+  },
+  {
     category: "misc",
     name: "اختبار يد التحكم",
     slug: "gamepad-tester",

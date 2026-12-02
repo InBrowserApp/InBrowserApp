@@ -1088,6 +1088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "image",
+    name: "퓨즈비즈 도안 만들기",
+    slug: "fuse-bead-pattern-maker",
+  },
+  {
     category: "misc",
     name: "게임패드 테스터",
     slug: "gamepad-tester",
