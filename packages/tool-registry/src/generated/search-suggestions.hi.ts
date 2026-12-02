@@ -3474,6 +3474,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "वीडियो पिक्सेलेट करें",
+    slug: "video-pixelation",
+  },
+  {
+    category: "video",
     name: "वीडियो की स्पीड बदलें",
     slug: "video-speed-changer",
   },

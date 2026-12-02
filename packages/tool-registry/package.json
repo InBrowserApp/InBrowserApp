@@ -701,6 +701,7 @@
     "@tool/video-cropper": "workspace:*",
     "@tool/video-frame-extractor": "workspace:*",
     "@tool/video-merger": "workspace:*",
+    "@tool/video-pixelation": "workspace:*",
     "@tool/video-speed-changer": "workspace:*",
     "@tool/video-subtitle-generator": "workspace:*",
     "@tool/video-to-gif": "workspace:*",

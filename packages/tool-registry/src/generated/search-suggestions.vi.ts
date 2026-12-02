@@ -3474,6 +3474,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "Che vùng trong video bằng hiệu ứng pixel",
+    slug: "video-pixelation",
+  },
+  {
+    category: "video",
     name: "Thay đổi tốc độ video",
     slug: "video-speed-changer",
   },

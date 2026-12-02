@@ -1,0 +1,21 @@
+{
+  "chooseFile": "选择视频",
+  "changeFile": "更换视频",
+  "dropHint": "或将视频拖到这里",
+  "privacy": "视频始终保留在当前设备上。",
+  "loading": "正在准备画面预览…",
+  "sourceError": "无法读取视频画面。请换一个视频试试。",
+  "frame": "画面预览",
+  "time": "预览时间点",
+  "area": "马赛克区域",
+  "resize": "调整马赛克区域大小",
+  "blockSize": "方块大小",
+  "fixed": "马赛克在整段视频中始终位于同一位置。",
+  "export": "导出 MP4",
+  "working": "正在添加马赛克…",
+  "cancel": "取消",
+  "failed": "无法导出 MP4。请重试或换一个视频。",
+  "ready": "MP4 已就绪",
+  "preview": "预览打码后的视频",
+  "download": "下载 MP4"
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choose video",
+  "changeFile": "Change video",
+  "dropHint": "or drop a video here",
+  "privacy": "Your video stays on this device.",
+  "loading": "Preparing a video frame…",
+  "sourceError": "Could not read a video frame. Try another video.",
+  "frame": "Frame preview",
+  "time": "Preview time",
+  "area": "Mosaic area",
+  "resize": "Resize mosaic area",
+  "blockSize": "Block size",
+  "fixed": "The mosaic stays in the same place throughout the video.",
+  "export": "Export MP4",
+  "working": "Applying mosaic…",
+  "cancel": "Cancel",
+  "failed": "Could not export the MP4. Try again or choose another video.",
+  "ready": "MP4 ready",
+  "preview": "Preview pixelated video",
+  "download": "Download MP4"
+}

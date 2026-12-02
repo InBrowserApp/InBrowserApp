@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Scegli un video",
+  "changeFile": "Cambia video",
+  "dropHint": "oppure trascina qui un video",
+  "privacy": "Il video rimane su questo dispositivo.",
+  "loading": "Preparazione di un fotogramma…",
+  "sourceError": "Impossibile leggere un fotogramma. Prova con un altro video.",
+  "frame": "Anteprima del fotogramma",
+  "time": "Momento dell’anteprima",
+  "area": "Area da pixelizzare",
+  "resize": "Ridimensiona l’area da pixelizzare",
+  "blockSize": "Dimensione dei blocchi",
+  "fixed": "Il mosaico resta nella stessa posizione per tutto il video.",
+  "export": "Esporta MP4",
+  "working": "Pixelizzazione in corso…",
+  "cancel": "Annulla",
+  "failed": "Impossibile esportare il file MP4. Riprova o scegli un altro video.",
+  "ready": "MP4 pronto",
+  "preview": "Anteprima del video pixelizzato",
+  "download": "Scarica MP4"
+}

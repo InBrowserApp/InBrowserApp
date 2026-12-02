@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Video kiezen",
+  "changeFile": "Andere video kiezen",
+  "dropHint": "of sleep hier een video naartoe",
+  "privacy": "Je video blijft op dit apparaat.",
+  "loading": "Videobeeld wordt voorbereid…",
+  "sourceError": "Het videobeeld kon niet worden geladen. Probeer een andere video.",
+  "frame": "Beeldvoorbeeld",
+  "time": "Tijdstip in de video",
+  "area": "Mozaïekvak",
+  "resize": "Mozaïekvak vergroten of verkleinen",
+  "blockSize": "Blokgrootte",
+  "fixed": "Het mozaïek blijft de hele video op dezelfde plek staan.",
+  "export": "MP4 exporteren",
+  "working": "Mozaïek wordt toegepast…",
+  "cancel": "Annuleren",
+  "failed": "Het MP4-bestand kon niet worden geëxporteerd. Probeer het opnieuw of kies een andere video.",
+  "ready": "MP4-bestand is klaar",
+  "preview": "Voorvertoning van de gepixeleerde video",
+  "download": "MP4 downloaden"
+}

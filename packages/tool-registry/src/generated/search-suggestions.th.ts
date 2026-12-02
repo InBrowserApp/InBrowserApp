@@ -3474,6 +3474,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "เซ็นเซอร์วิดีโอด้วยโมเสก",
+    slug: "video-pixelation",
+  },
+  {
+    category: "video",
     name: "ปรับความเร็ววิดีโอ",
     slug: "video-speed-changer",
   },

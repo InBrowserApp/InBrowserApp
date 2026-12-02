@@ -63850,6 +63850,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "video-pixelation",
+    language: "ar",
+  },
+  {
+    slug: "video-pixelation",
+    language: "de",
+  },
+  {
+    slug: "video-pixelation",
+    language: "en",
+  },
+  {
+    slug: "video-pixelation",
+    language: "es",
+  },
+  {
+    slug: "video-pixelation",
+    language: "fr",
+  },
+  {
+    slug: "video-pixelation",
+    language: "he",
+  },
+  {
+    slug: "video-pixelation",
+    language: "hi",
+  },
+  {
+    slug: "video-pixelation",
+    language: "id",
+  },
+  {
+    slug: "video-pixelation",
+    language: "it",
+  },
+  {
+    slug: "video-pixelation",
+    language: "ja",
+  },
+  {
+    slug: "video-pixelation",
+    language: "ko",
+  },
+  {
+    slug: "video-pixelation",
+    language: "ms",
+  },
+  {
+    slug: "video-pixelation",
+    language: "nl",
+  },
+  {
+    slug: "video-pixelation",
+    language: "no",
+  },
+  {
+    slug: "video-pixelation",
+    language: "pl",
+  },
+  {
+    slug: "video-pixelation",
+    language: "pt",
+  },
+  {
+    slug: "video-pixelation",
+    language: "ru",
+  },
+  {
+    slug: "video-pixelation",
+    language: "sv",
+  },
+  {
+    slug: "video-pixelation",
+    language: "th",
+  },
+  {
+    slug: "video-pixelation",
+    language: "tr",
+  },
+  {
+    slug: "video-pixelation",
+    language: "vi",
+  },
+  {
+    slug: "video-pixelation",
+    language: "zh-CN",
+  },
+  {
+    slug: "video-pixelation",
+    language: "zh-TW",
+  },
+  {
     slug: "video-speed-changer",
     language: "ar",
   },

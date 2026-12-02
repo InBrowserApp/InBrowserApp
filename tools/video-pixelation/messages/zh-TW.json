@@ -1,0 +1,21 @@
+{
+  "chooseFile": "選擇影片",
+  "changeFile": "更換影片",
+  "dropHint": "或將影片拖放至此",
+  "privacy": "影片會留在這部裝置上。",
+  "loading": "正在準備畫面預覽…",
+  "sourceError": "無法讀取影片畫面。請試試其他影片。",
+  "frame": "畫面預覽",
+  "time": "預覽時間點",
+  "area": "馬賽克範圍",
+  "resize": "調整馬賽克範圍大小",
+  "blockSize": "方塊大小",
+  "fixed": "馬賽克在整部影片中都會維持在同一個位置。",
+  "export": "匯出 MP4",
+  "working": "正在加上馬賽克…",
+  "cancel": "取消",
+  "failed": "無法匯出 MP4。請重試或選擇其他影片。",
+  "ready": "MP4 已準備好",
+  "preview": "預覽加上馬賽克的影片",
+  "download": "下載 MP4"
+}

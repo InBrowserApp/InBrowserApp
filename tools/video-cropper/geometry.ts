@@ -1,4 +1,7 @@
+import { evenFrameSize } from "@workspace/local-media/frame"
+
 export type Size = { width: number; height: number }
+export { evenFrameSize as evenSize }
 export type Crop = Size & { x: number; y: number; unit: "%" }
 export type Rotation = 0 | 90 | 180 | 270
 
@@ -13,13 +16,6 @@ export const ratios = [
 export function cropAspect(ratio: string, size: Size) {
   if (ratio === "original") return size.width / size.height
   return ratios.find(([value]) => value === ratio)?.[1]
-}
-
-export function evenSize({ width, height }: Size): Size {
-  return {
-    width: Math.max(2, Math.floor(width / 2) * 2),
-    height: Math.max(2, Math.floor(height / 2) * 2),
-  }
 }
 
 export function rotatedSize(size: Size, rotation: number): Size {
@@ -63,7 +59,7 @@ export function cropPixels(crop: Crop, size: Size) {
   return {
     x,
     y,
-    ...evenSize({
+    ...evenFrameSize({
       width: Math.min(
         size.width - x,
         Math.round((crop.width * size.width) / 100)

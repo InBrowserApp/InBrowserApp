@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Wybierz film",
+  "changeFile": "Zmień film",
+  "dropHint": "lub przeciągnij tutaj plik wideo",
+  "privacy": "Film pozostaje na Twoim urządzeniu.",
+  "loading": "Przygotowywanie klatki filmu…",
+  "sourceError": "Nie udało się odczytać klatki. Spróbuj z innym plikiem wideo.",
+  "frame": "Podgląd klatki",
+  "time": "Pozycja podglądu",
+  "area": "Obszar mozaiki",
+  "resize": "Zmień rozmiar obszaru mozaiki",
+  "blockSize": "Rozmiar bloków",
+  "fixed": "Mozaika pozostaje w tym samym miejscu przez cały film.",
+  "export": "Eksportuj MP4",
+  "working": "Nakładanie mozaiki…",
+  "cancel": "Anuluj",
+  "failed": "Nie udało się wyeksportować pliku MP4. Spróbuj ponownie lub wybierz inny film.",
+  "ready": "Plik MP4 jest gotowy",
+  "preview": "Podgląd filmu z mozaiką",
+  "download": "Pobierz MP4"
+}

@@ -3474,6 +3474,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "video",
+    name: "视频局部打码",
+    slug: "video-pixelation",
+  },
+  {
+    category: "video",
     name: "调整视频速度",
     slug: "video-speed-changer",
   },

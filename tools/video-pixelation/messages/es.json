@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Elegir video",
+  "changeFile": "Cambiar video",
+  "dropHint": "o arrastra un video aquí",
+  "privacy": "Tu video se queda en este dispositivo.",
+  "loading": "Preparando un fotograma…",
+  "sourceError": "No se pudo leer un fotograma. Prueba con otro video.",
+  "frame": "Vista previa del fotograma",
+  "time": "Momento de la vista previa",
+  "area": "Zona del mosaico",
+  "resize": "Cambiar el tamaño de la zona del mosaico",
+  "blockSize": "Tamaño de los bloques",
+  "fixed": "El mosaico se mantiene en el mismo lugar durante todo el video.",
+  "export": "Exportar MP4",
+  "working": "Aplicando el mosaico…",
+  "cancel": "Cancelar",
+  "failed": "No se pudo exportar el MP4. Inténtalo de nuevo o elige otro video.",
+  "ready": "MP4 listo",
+  "preview": "Vista previa del video pixelado",
+  "download": "Descargar MP4"
+}

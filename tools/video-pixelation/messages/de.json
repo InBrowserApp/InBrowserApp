@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Video auswählen",
+  "changeFile": "Video wechseln",
+  "dropHint": "oder ein Video hierher ziehen",
+  "privacy": "Dein Video bleibt auf diesem Gerät.",
+  "loading": "Einzelbild wird vorbereitet…",
+  "sourceError": "Es konnte kein Einzelbild geladen werden. Versuche es mit einem anderen Video.",
+  "frame": "Bildvorschau",
+  "time": "Vorschauzeitpunkt",
+  "area": "Mosaikbereich",
+  "resize": "Größe des Mosaikbereichs ändern",
+  "blockSize": "Blockgröße",
+  "fixed": "Das Mosaik bleibt im gesamten Video an derselben Stelle.",
+  "export": "MP4 exportieren",
+  "working": "Mosaik wird angewendet…",
+  "cancel": "Abbrechen",
+  "failed": "Die MP4-Datei konnte nicht exportiert werden. Versuche es erneut oder wähle ein anderes Video.",
+  "ready": "MP4-Datei ist fertig",
+  "preview": "Vorschau des verpixelten Videos",
+  "download": "MP4 herunterladen"
+}

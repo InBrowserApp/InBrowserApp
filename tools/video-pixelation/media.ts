@@ -1,0 +1,78 @@
+import { openLocalMedia } from "@workspace/local-media"
+import {
+  extractVideoFrame,
+  inspectVideoTrack,
+} from "@workspace/local-media/frame"
+import { mosaicRegion } from "./geometry"
+import type { FrameSize } from "@workspace/local-media/frame"
+import type { Box } from "./geometry"
+
+export async function readFrame(file: File, signal: AbortSignal) {
+  const { ffmpeg, input, close } = await openLocalMedia(file, signal)
+  try {
+    return await extractVideoFrame(ffmpeg, input)
+  } finally {
+    close()
+  }
+}
+
+export async function pixelateVideo(
+  file: File,
+  size: FrameSize,
+  box: Box,
+  blockSize: number,
+  signal: AbortSignal
+) {
+  const { ffmpeg, input, close } = await openLocalMedia(file, signal)
+  try {
+    const video = await inspectVideoTrack(ffmpeg, input)
+    const { x, y, width, height, columns, rows } = mosaicRegion(
+      box,
+      size,
+      blockSize
+    )
+    const graph = [
+      `[0:${video.index}]scale=${size.width}:${size.height},setsar=1,split[base][area]`,
+      `[area]crop=${width}:${height}:${x}:${y}:exact=1,scale=${columns}:${rows}:flags=area,scale=${width}:${height}:flags=neighbor[tiles]`,
+      `[base][tiles]overlay=${x}:${y}:shortest=1[out]`,
+    ].join(";")
+    const output = "mosaic.mp4"
+    const code = await ffmpeg.exec([
+      "-abort_on",
+      "empty_output_stream",
+      "-i",
+      input,
+      "-filter_complex",
+      graph,
+      "-map",
+      "[out]",
+      "-map",
+      "0:a:0?",
+      "-c:v",
+      "libx264",
+      "-preset",
+      "veryfast",
+      "-crf",
+      "19",
+      "-pix_fmt",
+      "yuv420p",
+      "-fps_mode",
+      "vfr",
+      "-c:a",
+      "aac",
+      "-b:a",
+      "160k",
+      "-movflags",
+      "+faststart",
+      output,
+    ])
+    if (code !== 0) throw new Error("Could not export the mosaic")
+    const bytes = (await ffmpeg.readFile(
+      output,
+      "binary"
+    )) as Uint8Array<ArrayBuffer>
+    return new Blob([bytes], { type: "video/mp4" })
+  } finally {
+    close()
+  }
+}
