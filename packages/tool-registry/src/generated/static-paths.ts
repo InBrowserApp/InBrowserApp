@@ -49406,6 +49406,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sheet-music-editor",
+    language: "ar",
+  },
+  {
+    slug: "sheet-music-editor",
+    language: "de",
+  },
+  {
+    slug: "sheet-music-editor",
+    language: "en",
+  },
+  {
+    slug: "sheet-music-editor",
+    language: "es",
+  },
+  {
+    slug: "sheet-music-editor",
+    language: "fr",
+  },
+  {
+    slug: "sheet-music-editor",
+    language: "he",
+  },
+  {
+    slug: "sheet-music-editor",
+    language: "hi",
+  },
+  {
+    slug: "sheet-music-editor",
+    language: "id",
+  },
+  {
+    slug: "sheet-music-editor",
+    language: "it",
+  },
+  {
+    slug: "sheet-music-editor",
+    language: "ja",
+  },
+  {
+    slug: "sheet-music-editor",
+    language: "ko",
+  },
+  {
+    slug: "sheet-music-editor",
+    language: "ms",
+  },
+  {
+    slug: "sheet-music-editor",
+    language: "nl",
+  },
+  {
+    slug: "sheet-music-editor",
+    language: "no",
+  },
+  {
+    slug: "sheet-music-editor",
+    language: "pl",
+  },
+  {
+    slug: "sheet-music-editor",
+    language: "pt",
+  },
+  {
+    slug: "sheet-music-editor",
+    language: "ru",
+  },
+  {
+    slug: "sheet-music-editor",
+    language: "sv",
+  },
+  {
+    slug: "sheet-music-editor",
+    language: "th",
+  },
+  {
+    slug: "sheet-music-editor",
+    language: "tr",
+  },
+  {
+    slug: "sheet-music-editor",
+    language: "vi",
+  },
+  {
+    slug: "sheet-music-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "sheet-music-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "sign-pdf",
     language: "ar",
   },

@@ -1,5 +1,5 @@
 import { expect, test, vi } from "vitest"
-import { exportAbc } from "./export-score"
+import { exportAbc } from "@workspace/score-export/abc"
 
 const { render } = vi.hoisted(() => ({ render: vi.fn() }))
 vi.mock("abcjs", () => ({

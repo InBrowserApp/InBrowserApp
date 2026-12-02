@@ -2688,6 +2688,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shapefile-viewer",
   },
   {
+    category: "music",
+    name: "Editor Partitur",
+    slug: "sheet-music-editor",
+  },
+  {
     category: "pdf",
     name: "Tanda Tangani PDF",
     slug: "sign-pdf",

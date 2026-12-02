@@ -7,7 +7,7 @@ import {
   scoreContentWidth,
 } from "./pages"
 import type { AbcVisualParams } from "abcjs"
-import type { ScoreImage } from "./export"
+import type { ScoreFormat, ScoreImage } from "./export"
 import type { ScorePaper } from "./pages"
 
 export type AbcTune = TuneBook["tunes"][number]
@@ -70,4 +70,15 @@ export function renderAbcImages(tunes: readonly AbcTune[]) {
       return svg ? [{ page: cropScorePage(svg), name: tune.title, tune }] : []
     })
   )
+}
+
+export async function exportAbc(
+  source: string,
+  format: ScoreFormat,
+  name: string,
+  language: string
+) {
+  const { exportScore } = await import("./export")
+  const pages = await renderAbcPages(readAbcTunes(source))
+  return exportScore(pages, format, name, language)
 }
