@@ -124,13 +124,14 @@ type Syllable = {
 }
 
 function splitSyllable(char: string): Syllable {
+  // The caller only passes characters in the modern Hangul syllable block.
   const offset = char.charCodeAt(0) - 0xac00
-  const final = FINALS[offset % FINALS.length]
+  const final = FINALS[offset % FINALS.length]!
   const initialAndVowel = Math.floor(offset / FINALS.length)
   return {
     char,
-    initial: INITIALS[Math.floor(initialAndVowel / VOWELS.length)],
-    vowel: VOWELS[initialAndVowel % VOWELS.length],
+    initial: INITIALS[Math.floor(initialAndVowel / VOWELS.length)]!,
+    vowel: VOWELS[initialAndVowel % VOWELS.length]!,
     final,
     finalSound: char === "밟" ? "ㅂ" : (FINAL_SOUNDS[final] ?? final),
   }
