@@ -924,6 +924,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "線上數學公式編輯器",
+    slug: "equation-editor",
+  },
+  {
+    category: "text",
     name: "歐盟 VAT 號碼驗證器",
     slug: "eu-vat-number-validator",
   },

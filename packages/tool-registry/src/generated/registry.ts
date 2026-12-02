@@ -24212,6 +24212,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["epub-reader", "epub-metadata-editor"],
   },
   {
+    slug: "equation-editor",
+    category: "text",
+    icon: "calculator",
+    tags: ["equation", "formula", "latex", "math", "png", "svg", "pdf"],
+    locales: {
+      ar: {
+        name: "محرر المعادلات عبر الإنترنت",
+        description:
+          "أنشئ المعادلات الرياضية بصريًا أو الصق LaTeX. أدرج الكسور والجذور والتكاملات والمصفوفات. انسخ LaTeX أو صورة، أو نزّل بصيغة PNG أو SVG أو PDF.",
+      },
+      de: {
+        name: "Online-Formeleditor",
+        description:
+          "Erstelle mathematische Formeln direkt im Editor oder füge LaTeX ein. Setze Brüche, Wurzeln, Integrale und Matrizen. Kopiere LaTeX oder ein Bild oder lade die Formel als PNG, SVG oder PDF herunter.",
+      },
+      en: {
+        name: "Online Equation Editor",
+        description:
+          "Build math equations visually or paste LaTeX. Insert fractions, roots, integrals, and matrices. Copy LaTeX or an image, or download PNG, SVG, and PDF.",
+      },
+      es: {
+        name: "Editor de ecuaciones en línea",
+        description:
+          "Escribe ecuaciones matemáticas con el editor visual o pega código LaTeX. Inserta fracciones, raíces, integrales y matrices. Copia la ecuación como código LaTeX o como imagen, o descárgala en PNG, SVG o PDF.",
+      },
+      fr: {
+        name: "Éditeur d’équations en ligne",
+        description:
+          "Saisissez des équations à l’aide de l’éditeur visuel ou collez du code LaTeX. Insérez des fractions, des racines, des intégrales et des matrices. Copiez le code LaTeX ou l’image, ou téléchargez un fichier PNG, SVG ou PDF.",
+      },
+      he: {
+        name: "עורך משוואות מקוון",
+        description:
+          "צרו משוואות מתמטיות באופן חזותי או הדביקו LaTeX. הוסיפו שברים, שורשים, אינטגרלים ומטריצות. העתיקו LaTeX או תמונה, או הורידו קובץ PNG, SVG או PDF.",
+      },
+      hi: {
+        name: "ऑनलाइन समीकरण संपादक",
+        description:
+          "गणितीय समीकरण सीधे बनाएँ या LaTeX पेस्ट करें। भिन्न, वर्गमूल, समाकल और मैट्रिक्स जोड़ें। LaTeX या चित्र कॉपी करें, या PNG, SVG और PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Editor Persamaan Matematika Online",
+        description:
+          "Buat persamaan matematika secara visual atau tempel kode LaTeX. Sisipkan pecahan, akar, integral, dan matriks. Salin LaTeX atau gambar, atau unduh dalam format PNG, SVG, atau PDF.",
+      },
+      it: {
+        name: "Editor di equazioni online",
+        description:
+          "Scrivi formule matematiche con l’editor visuale o incolla codice LaTeX. Inserisci frazioni, radici, integrali e matrici. Copia il codice LaTeX o l’immagine, oppure scarica il risultato in formato PNG, SVG o PDF.",
+      },
+      ja: {
+        name: "オンライン数式エディター",
+        description:
+          "数式を視覚的に作成したり、LaTeX を貼り付けたりできます。分数、根号、積分、行列を挿入し、LaTeX や画像をコピーするか、PNG、SVG、PDF でダウンロードできます。",
+      },
+      ko: {
+        name: "온라인 수식 편집기",
+        description:
+          "수식을 화면에서 직접 편집하거나 LaTeX를 붙여넣으세요. 분수, 제곱근, 적분, 행렬을 삽입하고 LaTeX나 이미지로 복사하거나 PNG, SVG, PDF로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Persamaan Dalam Talian",
+        description:
+          "Bina persamaan matematik secara visual atau tampal kod LaTeX. Masukkan pecahan, punca, kamiran dan matriks. Salin LaTeX atau imej, atau muat turun dalam format PNG, SVG atau PDF.",
+      },
+      nl: {
+        name: "Online formule-editor",
+        description:
+          "Maak wiskundige formules in de visuele editor of plak LaTeX-code. Voeg breuken, wortels, integralen en matrices toe. Kopieer LaTeX of een afbeelding, of download als PNG, SVG of PDF.",
+      },
+      no: {
+        name: "Formelredigering på nett",
+        description:
+          "Skriv matematiske formler i den visuelle editoren, eller lim inn LaTeX-kode. Sett inn brøker, røtter, integraler og matriser. Kopier LaTeX-koden eller bildet, eller last ned som PNG, SVG eller PDF.",
+      },
+      pl: {
+        name: "Edytor równań online",
+        description:
+          "Twórz równania w edytorze wizualnym lub wklej kod LaTeX. Wstawiaj ułamki, pierwiastki, całki i macierze. Skopiuj kod LaTeX lub obraz albo pobierz plik PNG, SVG lub PDF.",
+      },
+      pt: {
+        name: "Editor de equações online",
+        description:
+          "Monte equações matemáticas no editor visual ou cole código LaTeX. Insira frações, raízes, integrais e matrizes. Copie o LaTeX ou a imagem, ou baixe em PNG, SVG ou PDF.",
+      },
+      ru: {
+        name: "Онлайн-редактор формул",
+        description:
+          "Набирайте формулы в визуальном редакторе или вставляйте код LaTeX. Добавляйте дроби, корни, интегралы и матрицы. Копируйте код LaTeX или изображение либо скачивайте формулы в PNG, SVG и PDF.",
+      },
+      sv: {
+        name: "Ekvationsredigerare online",
+        description:
+          "Skriv matematiska ekvationer i den visuella redigeraren eller klistra in LaTeX. Infoga bråk, rötter, integraler och matriser. Kopiera LaTeX-koden eller bilden, eller ladda ner som PNG, SVG eller PDF.",
+      },
+      th: {
+        name: "ตัวแก้ไขสมการออนไลน์",
+        description:
+          "สร้างสมการคณิตศาสตร์ในตัวแก้ไขแบบเห็นผลทันที หรือวางโค้ด LaTeX แทรกเศษส่วน ราก อินทิกรัล และเมทริกซ์ แล้วคัดลอก LaTeX หรือรูปภาพ หรือดาวน์โหลดเป็น PNG, SVG หรือ PDF",
+      },
+      tr: {
+        name: "Çevrimiçi Denklem Düzenleyicisi",
+        description:
+          "Matematiksel denklemleri görsel olarak oluşturun veya LaTeX kodunu yapıştırın. Kesir, kök, integral ve matris ekleyin. LaTeX kodunu veya görseli kopyalayın ya da PNG, SVG veya PDF olarak indirin.",
+      },
+      vi: {
+        name: "Trình soạn thảo công thức toán trực tuyến",
+        description:
+          "Soạn công thức toán trực quan hoặc dán mã LaTeX. Chèn phân số, căn, tích phân và ma trận. Sao chép mã LaTeX hay hình ảnh, hoặc tải xuống tệp PNG, SVG và PDF.",
+      },
+      "zh-CN": {
+        name: "在线公式编辑器",
+        description:
+          "可视化编辑数学公式或粘贴 LaTeX，插入分数、根式、积分和矩阵。复制 LaTeX 或图片，或下载 PNG、SVG 和 PDF。",
+      },
+      "zh-TW": {
+        name: "線上數學公式編輯器",
+        description:
+          "直接編輯數學公式或貼上 LaTeX，輕鬆插入分數、根號、積分和矩陣。複製 LaTeX 或圖片，也可下載 PNG、SVG 和 PDF。",
+      },
+    },
+    relatedGroups: ["math-notation"],
+    relatedTools: ["latex-to-mathml-converter", "latex-previewer"],
+  },
+  {
     slug: "eu-vat-number-validator",
     category: "text",
     icon: "file-text",
@@ -107720,6 +107845,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["epub-reading"],
     relatedTools: ["epub-reader", "epub-metadata-editor"],
+  },
+  "equation-editor": {
+    slug: "equation-editor",
+    category: "text",
+    icon: "calculator",
+    tags: ["equation", "formula", "latex", "math", "png", "svg", "pdf"],
+    locales: {
+      ar: {
+        name: "محرر المعادلات عبر الإنترنت",
+        description:
+          "أنشئ المعادلات الرياضية بصريًا أو الصق LaTeX. أدرج الكسور والجذور والتكاملات والمصفوفات. انسخ LaTeX أو صورة، أو نزّل بصيغة PNG أو SVG أو PDF.",
+      },
+      de: {
+        name: "Online-Formeleditor",
+        description:
+          "Erstelle mathematische Formeln direkt im Editor oder füge LaTeX ein. Setze Brüche, Wurzeln, Integrale und Matrizen. Kopiere LaTeX oder ein Bild oder lade die Formel als PNG, SVG oder PDF herunter.",
+      },
+      en: {
+        name: "Online Equation Editor",
+        description:
+          "Build math equations visually or paste LaTeX. Insert fractions, roots, integrals, and matrices. Copy LaTeX or an image, or download PNG, SVG, and PDF.",
+      },
+      es: {
+        name: "Editor de ecuaciones en línea",
+        description:
+          "Escribe ecuaciones matemáticas con el editor visual o pega código LaTeX. Inserta fracciones, raíces, integrales y matrices. Copia la ecuación como código LaTeX o como imagen, o descárgala en PNG, SVG o PDF.",
+      },
+      fr: {
+        name: "Éditeur d’équations en ligne",
+        description:
+          "Saisissez des équations à l’aide de l’éditeur visuel ou collez du code LaTeX. Insérez des fractions, des racines, des intégrales et des matrices. Copiez le code LaTeX ou l’image, ou téléchargez un fichier PNG, SVG ou PDF.",
+      },
+      he: {
+        name: "עורך משוואות מקוון",
+        description:
+          "צרו משוואות מתמטיות באופן חזותי או הדביקו LaTeX. הוסיפו שברים, שורשים, אינטגרלים ומטריצות. העתיקו LaTeX או תמונה, או הורידו קובץ PNG, SVG או PDF.",
+      },
+      hi: {
+        name: "ऑनलाइन समीकरण संपादक",
+        description:
+          "गणितीय समीकरण सीधे बनाएँ या LaTeX पेस्ट करें। भिन्न, वर्गमूल, समाकल और मैट्रिक्स जोड़ें। LaTeX या चित्र कॉपी करें, या PNG, SVG और PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Editor Persamaan Matematika Online",
+        description:
+          "Buat persamaan matematika secara visual atau tempel kode LaTeX. Sisipkan pecahan, akar, integral, dan matriks. Salin LaTeX atau gambar, atau unduh dalam format PNG, SVG, atau PDF.",
+      },
+      it: {
+        name: "Editor di equazioni online",
+        description:
+          "Scrivi formule matematiche con l’editor visuale o incolla codice LaTeX. Inserisci frazioni, radici, integrali e matrici. Copia il codice LaTeX o l’immagine, oppure scarica il risultato in formato PNG, SVG o PDF.",
+      },
+      ja: {
+        name: "オンライン数式エディター",
+        description:
+          "数式を視覚的に作成したり、LaTeX を貼り付けたりできます。分数、根号、積分、行列を挿入し、LaTeX や画像をコピーするか、PNG、SVG、PDF でダウンロードできます。",
+      },
+      ko: {
+        name: "온라인 수식 편집기",
+        description:
+          "수식을 화면에서 직접 편집하거나 LaTeX를 붙여넣으세요. 분수, 제곱근, 적분, 행렬을 삽입하고 LaTeX나 이미지로 복사하거나 PNG, SVG, PDF로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyunting Persamaan Dalam Talian",
+        description:
+          "Bina persamaan matematik secara visual atau tampal kod LaTeX. Masukkan pecahan, punca, kamiran dan matriks. Salin LaTeX atau imej, atau muat turun dalam format PNG, SVG atau PDF.",
+      },
+      nl: {
+        name: "Online formule-editor",
+        description:
+          "Maak wiskundige formules in de visuele editor of plak LaTeX-code. Voeg breuken, wortels, integralen en matrices toe. Kopieer LaTeX of een afbeelding, of download als PNG, SVG of PDF.",
+      },
+      no: {
+        name: "Formelredigering på nett",
+        description:
+          "Skriv matematiske formler i den visuelle editoren, eller lim inn LaTeX-kode. Sett inn brøker, røtter, integraler og matriser. Kopier LaTeX-koden eller bildet, eller last ned som PNG, SVG eller PDF.",
+      },
+      pl: {
+        name: "Edytor równań online",
+        description:
+          "Twórz równania w edytorze wizualnym lub wklej kod LaTeX. Wstawiaj ułamki, pierwiastki, całki i macierze. Skopiuj kod LaTeX lub obraz albo pobierz plik PNG, SVG lub PDF.",
+      },
+      pt: {
+        name: "Editor de equações online",
+        description:
+          "Monte equações matemáticas no editor visual ou cole código LaTeX. Insira frações, raízes, integrais e matrizes. Copie o LaTeX ou a imagem, ou baixe em PNG, SVG ou PDF.",
+      },
+      ru: {
+        name: "Онлайн-редактор формул",
+        description:
+          "Набирайте формулы в визуальном редакторе или вставляйте код LaTeX. Добавляйте дроби, корни, интегралы и матрицы. Копируйте код LaTeX или изображение либо скачивайте формулы в PNG, SVG и PDF.",
+      },
+      sv: {
+        name: "Ekvationsredigerare online",
+        description:
+          "Skriv matematiska ekvationer i den visuella redigeraren eller klistra in LaTeX. Infoga bråk, rötter, integraler och matriser. Kopiera LaTeX-koden eller bilden, eller ladda ner som PNG, SVG eller PDF.",
+      },
+      th: {
+        name: "ตัวแก้ไขสมการออนไลน์",
+        description:
+          "สร้างสมการคณิตศาสตร์ในตัวแก้ไขแบบเห็นผลทันที หรือวางโค้ด LaTeX แทรกเศษส่วน ราก อินทิกรัล และเมทริกซ์ แล้วคัดลอก LaTeX หรือรูปภาพ หรือดาวน์โหลดเป็น PNG, SVG หรือ PDF",
+      },
+      tr: {
+        name: "Çevrimiçi Denklem Düzenleyicisi",
+        description:
+          "Matematiksel denklemleri görsel olarak oluşturun veya LaTeX kodunu yapıştırın. Kesir, kök, integral ve matris ekleyin. LaTeX kodunu veya görseli kopyalayın ya da PNG, SVG veya PDF olarak indirin.",
+      },
+      vi: {
+        name: "Trình soạn thảo công thức toán trực tuyến",
+        description:
+          "Soạn công thức toán trực quan hoặc dán mã LaTeX. Chèn phân số, căn, tích phân và ma trận. Sao chép mã LaTeX hay hình ảnh, hoặc tải xuống tệp PNG, SVG và PDF.",
+      },
+      "zh-CN": {
+        name: "在线公式编辑器",
+        description:
+          "可视化编辑数学公式或粘贴 LaTeX，插入分数、根式、积分和矩阵。复制 LaTeX 或图片，或下载 PNG、SVG 和 PDF。",
+      },
+      "zh-TW": {
+        name: "線上數學公式編輯器",
+        description:
+          "直接編輯數學公式或貼上 LaTeX，輕鬆插入分數、根號、積分和矩陣。複製 LaTeX 或圖片，也可下載 PNG、SVG 和 PDF。",
+      },
+    },
+    relatedGroups: ["math-notation"],
+    relatedTools: ["latex-to-mathml-converter", "latex-previewer"],
   },
   "eu-vat-number-validator": {
     slug: "eu-vat-number-validator",

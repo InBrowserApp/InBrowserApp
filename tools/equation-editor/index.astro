@@ -1,0 +1,50 @@
+---
+import { resolveLocale } from "@workspace/tool-sdk"
+import type { ToolMeta } from "@workspace/tool-sdk"
+import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
+import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
+import Client from "./client"
+import { examples, type Messages } from "./notation"
+
+interface Props { lang: string }
+
+const { lang } = Astro.props
+const meta = resolveLocale<ToolMeta>(
+  import.meta.glob("./meta/*.json", { eager: true, import: "default" }),
+  lang
+)!
+const { guide, ...messages } = resolveLocale<Messages>(
+  import.meta.glob("./messages/*.json", { eager: true, import: "default" }),
+  lang
+)!
+---
+
+<ToolPageShell title={meta.name} description={meta.description}>
+  <Client client:load messages={messages} lang={lang} />
+  <ToolArticle>
+    <h2>{guide.editingTitle}</h2>
+    <p>{guide.editing}</p>
+    <pre dir="ltr"><code>{examples[1][1]}</code></pre>
+    <h2>{guide.exportTitle}</h2>
+    <p>{guide.exportFormats}</p>
+    <h2>{guide.scopeTitle}</h2>
+    <p>{guide.scope}</p>
+  </ToolArticle>
+</ToolPageShell>
+
+<style is:global>
+  .equation-field math-field {
+    display: block;
+    width: 100%;
+    min-height: 9rem;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    padding: 1.35rem 1rem;
+    outline: 0;
+    font-size: clamp(1.45rem, 3.5vw, 2.1rem);
+    --caret-color: var(--primary);
+    --selection-background-color: color-mix(in srgb, var(--primary) 18%, transparent);
+  }
+
+</style>

@@ -191,6 +191,7 @@
     "@tool/epub-to-pdf-converter": "workspace:*",
     "@tool/epub-to-word-converter": "workspace:*",
     "@tool/epub-validator": "workspace:*",
+    "@tool/equation-editor": "workspace:*",
     "@tool/eu-vat-number-validator": "workspace:*",
     "@tool/exif-viewer": "workspace:*",
     "@tool/favicon-assets-generator": "workspace:*",

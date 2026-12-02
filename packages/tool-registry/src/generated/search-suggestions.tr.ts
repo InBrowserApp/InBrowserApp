@@ -924,6 +924,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Çevrimiçi Denklem Düzenleyicisi",
+    slug: "equation-editor",
+  },
+  {
+    category: "text",
     name: "AB KDV Numarası Doğrulayıcı",
     slug: "eu-vat-number-validator",
   },

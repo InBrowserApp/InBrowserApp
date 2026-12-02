@@ -924,6 +924,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Penyunting Persamaan Dalam Talian",
+    slug: "equation-editor",
+  },
+  {
+    category: "text",
     name: "Pengesah Nombor VAT EU",
     slug: "eu-vat-number-validator",
   },

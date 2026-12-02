@@ -237,6 +237,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "epub-to-pdf-converter": () => import("@tool/epub-to-pdf-converter/page"),
   "epub-to-word-converter": () => import("@tool/epub-to-word-converter/page"),
   "epub-validator": () => import("@tool/epub-validator/page"),
+  "equation-editor": () => import("@tool/equation-editor/page"),
   "eu-vat-number-validator": () => import("@tool/eu-vat-number-validator/page"),
   "exif-viewer": () => import("@tool/exif-viewer/page"),
   "favicon-assets-generator": () =>

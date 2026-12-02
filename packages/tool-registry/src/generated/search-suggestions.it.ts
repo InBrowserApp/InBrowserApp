@@ -924,6 +924,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Editor di equazioni online",
+    slug: "equation-editor",
+  },
+  {
+    category: "text",
     name: "Validatore di partite IVA UE",
     slug: "eu-vat-number-validator",
   },
