@@ -17,8 +17,8 @@ describe("sheet music", () => {
     const [parsed] = parseOnly(source)
     const notes = parsed!.lines
       .flatMap((line) => line.staff ?? [])
-      .flatMap((staff) => staff.voices.flat())
-      .filter((item) => item.el_type === "note")
+      .flatMap((staff) => staff.voices?.flat() ?? [])
+      .filter((item) => item?.el_type === "note")
     expect(
       notes.map(
         (item) =>
