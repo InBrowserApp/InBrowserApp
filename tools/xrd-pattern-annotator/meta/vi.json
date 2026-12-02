@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ chú thích giản đồ XRD",
+  "description": "Vẽ giản đồ nhiễu xạ tia X từ dữ liệu CSV, XY hoặc XYE. Chọn điểm đo theo góc 2θ, gắn nhãn các đỉnh nhiễu xạ rồi tải giản đồ đã chú thích dưới dạng SVG."
+}

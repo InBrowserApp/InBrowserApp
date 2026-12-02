@@ -3573,6 +3573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xpath-tester",
   },
   {
+    category: "misc",
+    name: "Công cụ chú thích giản đồ XRD",
+    slug: "xrd-pattern-annotator",
+  },
+  {
     category: "crypto",
     name: "Hash xxHash (XXH3 128) văn bản hoặc tệp",
     slug: "xxhash-xxh3-128-hash-text-or-file",

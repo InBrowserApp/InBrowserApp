@@ -1,0 +1,32 @@
+{
+  "open": "Veri dosyası aç",
+  "paste": "Veri yapıştır",
+  "example": "Örnek yükle",
+  "exampleName": "Yapay verilerden örnek kırınım deseni",
+  "pastedName": "Yapıştırılan kırınım deseni",
+  "pasteHint": "Açı ve şiddet sütunlarını yapıştırın. Başlık satırı isteğe bağlıdır.",
+  "pastePlaceholder": "2theta,intensity\n20,120\n20.05,133\n20.10,155",
+  "plotData": "Grafiği çiz",
+  "invalidData": "En az iki farklı 2θ açısı girin. İkinci sütuna sayısal şiddet değerlerini yazın.",
+  "invalidRow": "{line}. satırdaki açı ve şiddet değerlerini kontrol edin.",
+  "tooLarge": "En fazla 200.000 veri noktası içeren, 8 MB’tan küçük bir dosya kullanın.",
+  "readFailed": "Dosya okunamadı. Verileri yapıştırmayı deneyin.",
+  "chart": "2θ açısına göre X ışını kırınım şiddeti",
+  "angle": "Açı",
+  "intensity": "Şiddet",
+  "angleHint": "Eğride bir nokta seçin veya noktanın 2θ açısını girin.",
+  "add": "Etiket ekle",
+  "labels": "Pik etiketleri",
+  "label": "{angle} açısındaki etiket",
+  "remove": "{angle} açısındaki etiketi kaldır",
+  "download": "SVG indir",
+  "article": {
+    "importTitle": "Toz X ışını kırınım desenini çizin",
+    "importBody": "CSV, XY, XYE veya düz metin dosyasını açın ya da sütunları yapıştırın. İlk sütuna derece cinsinden 2θ açısını, ikinci sütuna şiddeti girin. Açı ve şiddet adlarını içeren bir başlık satırı isteğe bağlıdır. Üç sütunlu XYE verisinde üçüncü sütun ölçüm belirsizliğini gösterir. Grafik ilk iki sütunu kullanır. Yapay verilerden oluşturulan örnek kırınım deseni etiketlemeye hazırdır.",
+    "labelTitle": "Pikleri ölçülen açılarda etiketleyin",
+    "labelBody": "Bir ölçüm noktasını seçmek için grafikteki noktaya tıklayın veya 2θ açısını girin. Noktanın şiddetini okuyun ve Etiket ekle seçeneğini kullanın. Pik listesindeki etiketi düzenleyerek numune adını, ölçülen açıyı veya (111) gibi bilinen bir Miller indisini yazabilirsiniz. Etikete o nokta hakkında bildiklerinizi kaydedin. Faz tanımlama ve piklere eğri uydurma için ayrı analiz gerekir.",
+    "exportTitle": "Etiketli XRD grafiğini indirin",
+    "exportBody": "SVG indir seçeneği, çizgi grafiğini ve mevcut etiketlerini rapor veya slaytta kullanabileceğiniz bir vektör görseli olarak kaydeder. Etiket metinleri vektör düzenleyicilerde düzenlenebilir. Görseli kullanmadan önce eksenleri, 2θ birimlerini ve etiketleri kontrol edin.",
+    "sources": "Kaynaklar"
+  }
+}

@@ -3573,6 +3573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xpath-tester",
   },
   {
+    category: "misc",
+    name: "XRD Grafiği Etiketleme Aracı",
+    slug: "xrd-pattern-annotator",
+  },
+  {
     category: "crypto",
     name: "xxHash (XXH3 128) Hash Metin veya Dosya",
     slug: "xxhash-xxh3-128-hash-text-or-file",

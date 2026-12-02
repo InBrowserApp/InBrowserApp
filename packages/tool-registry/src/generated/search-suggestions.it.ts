@@ -3573,6 +3573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xpath-tester",
   },
   {
+    category: "misc",
+    name: "Annotatore di diffrattogrammi XRD",
+    slug: "xrd-pattern-annotator",
+  },
+  {
     category: "crypto",
     name: "Hash xxHash (XXH3 128) di Testo o File",
     slug: "xxhash-xxh3-128-hash-text-or-file",

@@ -1,0 +1,4 @@
+{
+  "name": "Anotador de difratogramas de raios X",
+  "description": "Trace um difratograma de raios X a partir de dados CSV, XY ou XYE. Selecione pontos medidos em 2θ, rotule picos de difração e baixe o gráfico anotado em SVG."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Anotasi Pola XRD",
+  "description": "Buat grafik pola difraksi sinar-X dari data CSV, XY, atau XYE. Pilih titik pengukuran 2θ, beri label pada puncak difraksi, lalu unduh grafik beranotasi sebagai SVG."
+}

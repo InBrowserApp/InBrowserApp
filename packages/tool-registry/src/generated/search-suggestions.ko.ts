@@ -3573,6 +3573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xpath-tester",
   },
   {
+    category: "misc",
+    name: "XRD 패턴 주석 도구",
+    slug: "xrd-pattern-annotator",
+  },
+  {
     category: "crypto",
     name: "xxHash (XXH3 128) 해시 텍스트 또는 파일",
     slug: "xxhash-xxh3-128-hash-text-or-file",

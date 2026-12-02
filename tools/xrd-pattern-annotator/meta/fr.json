@@ -1,0 +1,4 @@
+{
+  "name": "Annotateur de diffractogrammes (DRX)",
+  "description": "Tracez un diffractogramme de rayons X à partir de données CSV, XY ou XYE. Sélectionnez des points mesurés à des angles 2θ, annotez les pics de diffraction et téléchargez le graphique en SVG."
+}

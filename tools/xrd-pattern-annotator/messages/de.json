@@ -1,0 +1,32 @@
+{
+  "open": "Datei öffnen",
+  "paste": "Messdaten einfügen",
+  "example": "Beispiel laden",
+  "exampleName": "Synthetisches Beispieldiffraktogramm",
+  "pastedName": "Eingefügtes Diffraktogramm",
+  "pasteHint": "Füge die Spalten für Winkel und Intensität ein. Eine Kopfzeile ist optional.",
+  "pastePlaceholder": "2theta,intensity\n20,120\n20.05,133\n20.10,155",
+  "plotData": "Daten darstellen",
+  "invalidData": "Verwende mindestens zwei unterschiedliche 2θ-Winkel mit numerischen Intensitätswerten in der zweiten Spalte.",
+  "invalidRow": "Prüfe den Winkel und die Intensität in Zeile {line}.",
+  "tooLarge": "Verwende eine Datei unter 8 MB mit höchstens 200.000 Datenpunkten.",
+  "readFailed": "Die Datei konnte nicht gelesen werden. Versuche, die Messdaten direkt einzufügen.",
+  "chart": "Röntgenbeugungsintensität in Abhängigkeit vom Winkel 2θ",
+  "angle": "Winkel",
+  "intensity": "Intensität",
+  "angleHint": "Wähle einen Punkt auf der Kurve aus oder gib seinen 2θ-Winkel ein.",
+  "add": "Beschriftung hinzufügen",
+  "labels": "Reflexbeschriftungen",
+  "label": "Beschriftung bei {angle}",
+  "remove": "Beschriftung bei {angle} entfernen",
+  "download": "SVG herunterladen",
+  "article": {
+    "importTitle": "Ein Pulverdiffraktogramm zeichnen",
+    "importBody": "Öffne eine CSV-, XY-, XYE- oder Textdatei oder füge ihre Datenspalten ein. Die erste Spalte enthält den Winkel 2θ in Grad, die zweite die Intensität. Eine Kopfzeile mit den Spaltennamen ist optional. Bei XYE-Daten enthält die dritte Spalte die Messunsicherheit. Das Diagramm verwendet die ersten beiden Spalten. Du kannst das synthetische Beispieldiffraktogramm direkt beschriften.",
+    "labelTitle": "Reflexe bei gemessenen Winkeln beschriften",
+    "labelBody": "Wähle einen Punkt im Diagramm aus oder gib den 2θ-Winkel ein, um einen Messpunkt auszuwählen. Lies die zugehörige Intensität ab und wähle „Beschriftung hinzufügen“. In der Liste kannst du die Beschriftung bearbeiten und etwa den Probennamen, den gemessenen Winkel oder einen bekannten Miller-Index wie (111) eintragen. Eine Beschriftung hält fest, was über den Messpunkt bekannt ist. Phasenbestimmung und Anpassung von Reflexprofilen erfordern eine gesonderte Auswertung.",
+    "exportTitle": "Das beschriftete Röntgendiffraktogramm herunterladen",
+    "exportBody": "Mit „SVG herunterladen“ speicherst du das Liniendiagramm samt Beschriftungen als Vektorgrafik für einen Bericht oder eine Präsentation. Die Beschriftungen bleiben in Vektorgrafikprogrammen als Text bearbeitbar. Prüfe vor der Verwendung die Achsen, die Einheit von 2θ und deine Beschriftungen.",
+    "sources": "Quellen"
+  }
+}

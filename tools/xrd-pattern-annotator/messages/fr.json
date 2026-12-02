@@ -1,0 +1,32 @@
+{
+  "open": "Ouvrir un fichier de données",
+  "paste": "Coller les données",
+  "example": "Charger un exemple",
+  "exampleName": "Diffractogramme simulé",
+  "pastedName": "Diffractogramme issu des données collées",
+  "pasteHint": "Collez les colonnes d’angle et d’intensité. La ligne d’en-tête est facultative.",
+  "pastePlaceholder": "2theta,intensity\n20,120\n20.05,133\n20.10,155",
+  "plotData": "Tracer le diffractogramme",
+  "invalidData": "Saisissez au moins deux angles 2θ distincts et leurs intensités numériques dans la deuxième colonne.",
+  "invalidRow": "Vérifiez l’angle et l’intensité à la ligne {line}.",
+  "tooLarge": "Utilisez un fichier de moins de 8 Mo contenant au maximum 200 000 points.",
+  "readFailed": "Impossible de lire le fichier. Essayez de coller les données.",
+  "chart": "Intensité de diffraction des rayons X en fonction de l’angle 2θ",
+  "angle": "Angle",
+  "intensity": "Intensité",
+  "angleHint": "Sélectionnez un point sur la courbe ou saisissez son angle 2θ.",
+  "add": "Ajouter une annotation",
+  "labels": "Annotations des pics",
+  "label": "Annotation à {angle}",
+  "remove": "Supprimer l’annotation à {angle}",
+  "download": "Télécharger le SVG",
+  "article": {
+    "importTitle": "Tracer un diffractogramme de rayons X sur poudre",
+    "importBody": "Ouvrez un fichier CSV, XY, XYE ou texte brut, ou collez ses colonnes. Placez l’angle 2θ en degrés dans la première colonne et l’intensité dans la deuxième. L’en-tête des colonnes est facultatif. Dans un fichier XYE à trois colonnes, la troisième indique l’incertitude de mesure. Le graphique utilise les deux premières. Le diffractogramme d’exemple est généré à partir de données simulées et peut être annoté directement.",
+    "labelTitle": "Annoter les pics aux angles mesurés",
+    "labelBody": "Sélectionnez un point sur le graphique ou saisissez son angle 2θ pour choisir un point mesuré. Consultez son intensité et sélectionnez Ajouter une annotation. Dans la liste des pics, modifiez l’annotation pour y indiquer le nom d’un échantillon, un angle mesuré ou un indice de Miller connu, par exemple (111). Une annotation consigne les informations dont vous disposez sur le point. L’identification des phases et l’ajustement des pics nécessitent une analyse distincte.",
+    "exportTitle": "Télécharger le diffractogramme annoté",
+    "exportBody": "Le bouton Télécharger le SVG enregistre la courbe et ses annotations actuelles dans une image vectorielle à insérer dans un rapport ou une diapositive. Le texte des annotations reste modifiable dans un éditeur vectoriel. Vérifiez les axes, l’unité de l’angle 2θ et vos annotations avant d’utiliser le graphique.",
+    "sources": "Références"
+  }
+}

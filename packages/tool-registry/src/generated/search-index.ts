@@ -91600,6 +91600,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "xrd-pattern-annotator",
+    category: "misc",
+    icon: "activity",
+    tags: [
+      "XRD",
+      "X-ray diffraction",
+      "powder diffraction",
+      "peak annotation",
+      "intensity",
+      "2theta",
+      "XY",
+      "XYE",
+      "CSV",
+    ],
+    locales: {
+      ar: {
+        name: "أداة وسم قمم حيود الأشعة السينية (XRD)",
+        description:
+          "ارسم نمط حيود الأشعة السينية من بيانات CSV أو XY أو XYE. حدّد نقاط القياس عند زوايا 2θ، وضع تسميات على قمم الحيود، ثم نزّل المخطط بصيغة SVG.",
+      },
+      de: {
+        name: "Röntgendiffraktogramme beschriften",
+        description:
+          "Zeichne ein Röntgendiffraktogramm (XRD) aus CSV-, XY- oder XYE-Daten. Wähle gemessene 2θ-Werte aus, beschrifte Beugungsreflexe und lade das Diagramm als SVG herunter.",
+      },
+      en: {
+        name: "XRD Pattern Annotator",
+        description:
+          "Plot an X-ray diffraction pattern from CSV, XY, or XYE data. Select measured 2θ points, label diffraction peaks, and download the annotated chart as SVG.",
+      },
+      es: {
+        name: "Anotador de difractogramas (DRX)",
+        description:
+          "Traza un difractograma de rayos X a partir de datos CSV, XY o XYE. Selecciona puntos medidos en 2θ, etiqueta los picos de difracción y descarga la gráfica anotada en SVG.",
+      },
+      fr: {
+        name: "Annotateur de diffractogrammes (DRX)",
+        description:
+          "Tracez un diffractogramme de rayons X à partir de données CSV, XY ou XYE. Sélectionnez des points mesurés à des angles 2θ, annotez les pics de diffraction et téléchargez le graphique en SVG.",
+      },
+      he: {
+        name: "סימון שיאים בגרף XRD",
+        description:
+          "שרטטו גרף עקיפת קרני רנטגן מנתוני CSV,‏ XY או XYE. בחרו נקודות מדידה לפי זווית 2θ, הוסיפו תוויות לשיאי העקיפה והורידו את הגרף עם התוויות כקובץ SVG.",
+      },
+      hi: {
+        name: "XRD पैटर्न लेबलिंग टूल",
+        description:
+          "CSV, XY या XYE डेटा से एक्स-रे विवर्तन पैटर्न का ग्राफ़ बनाएँ। मापे गए 2θ बिंदु चुनें, विवर्तन पीक पर लेबल लगाएँ और लेबल वाला ग्राफ़ SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Anotasi Pola XRD",
+        description:
+          "Buat grafik pola difraksi sinar-X dari data CSV, XY, atau XYE. Pilih titik pengukuran 2θ, beri label pada puncak difraksi, lalu unduh grafik beranotasi sebagai SVG.",
+      },
+      it: {
+        name: "Annotatore di diffrattogrammi XRD",
+        description:
+          "Traccia un diffrattogramma a raggi X da dati CSV, XY o XYE. Seleziona i punti misurati a diversi angoli 2θ, etichetta i picchi di diffrazione e scarica il grafico annotato in formato SVG.",
+      },
+      ja: {
+        name: "X線回折（XRD）パターン注釈ツール",
+        description:
+          "CSV、XY、XYEのデータからX線回折パターンを描けます。測定した2θの点を選んで回折ピークにラベルを付け、注釈付きのグラフをSVGでダウンロードできます。",
+      },
+      ko: {
+        name: "XRD 패턴 주석 도구",
+        description:
+          "CSV, XY, XYE 데이터로 X선 회절 패턴을 그려 보세요. 측정된 2θ 지점을 선택해 회절 피크에 라벨을 붙이고, 주석을 추가한 그래프를 SVG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Alat Anotasi Corak XRD",
+        description:
+          "Plot corak pembelauan sinar-X daripada data CSV, XY atau XYE. Pilih titik ukuran 2θ, labelkan puncak pembelauan dan muat turun graf beranotasi sebagai SVG.",
+      },
+      nl: {
+        name: "XRD-diffractogram annoteren",
+        description:
+          "Maak een diffractogram van röntgendiffractiegegevens in CSV-, XY- of XYE-formaat. Selecteer gemeten 2θ-punten, label diffractiepieken en download de grafiek als SVG.",
+      },
+      no: {
+        name: "Merking av XRD-diffraktogrammer",
+        description:
+          "Tegn et røntgendiffraktogram fra data i CSV-, XY- eller XYE-format. Velg målte 2θ-punkter, merk diffraksjonstopper og last ned diagrammet som SVG.",
+      },
+      pl: {
+        name: "Oznaczanie pików na dyfraktogramie XRD",
+        description:
+          "Narysuj dyfraktogram rentgenowski z danych CSV, XY lub XYE. Wybierz punkty przy zmierzonych kątach 2θ, dodaj etykiety pików dyfrakcyjnych i pobierz wykres jako SVG.",
+      },
+      pt: {
+        name: "Anotador de difratogramas de raios X",
+        description:
+          "Trace um difratograma de raios X a partir de dados CSV, XY ou XYE. Selecione pontos medidos em 2θ, rotule picos de difração e baixe o gráfico anotado em SVG.",
+      },
+      ru: {
+        name: "Разметка рентгеновских дифрактограмм",
+        description:
+          "Постройте дифрактограмму (XRD) по данным CSV, XY или XYE. Выбирайте измеренные точки по углу 2θ, подписывайте пики дифракции и скачивайте график с подписями в SVG.",
+      },
+      sv: {
+        name: "Annotera röntgendiffraktogram (XRD)",
+        description:
+          "Rita ett röntgendiffraktogram från CSV-, XY- eller XYE-data. Välj uppmätta 2θ-punkter, märk ut diffraktionstoppar och ladda ner det kommenterade diagrammet som SVG.",
+      },
+      th: {
+        name: "เครื่องมือใส่ป้ายกำกับพีก XRD",
+        description:
+          "สร้างกราฟการเลี้ยวเบนรังสีเอกซ์จากข้อมูล CSV, XY หรือ XYE เลือกจุดที่มุม 2θ ตามข้อมูลที่วัด ใส่ป้ายกำกับพีก แล้วดาวน์โหลดกราฟเป็น SVG",
+      },
+      tr: {
+        name: "XRD Grafiği Etiketleme Aracı",
+        description:
+          "CSV, XY veya XYE verilerinden X ışını kırınım (XRD) grafiği çizin. Ölçülen 2θ noktalarını seçin, kırınım piklerini etiketleyin ve grafiği SVG olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ chú thích giản đồ XRD",
+        description:
+          "Vẽ giản đồ nhiễu xạ tia X từ dữ liệu CSV, XY hoặc XYE. Chọn điểm đo theo góc 2θ, gắn nhãn các đỉnh nhiễu xạ rồi tải giản đồ đã chú thích dưới dạng SVG.",
+      },
+      "zh-CN": {
+        name: "X 射线衍射图谱标注工具",
+        description:
+          "根据 CSV、XY 或 XYE 数据绘制 X 射线衍射（XRD）图谱。选择实测 2θ 数据点，标注衍射峰，并将图谱下载为 SVG。",
+      },
+      "zh-TW": {
+        name: "XRD 繞射圖譜標註工具",
+        description:
+          "從 CSV、XY 或 XYE 資料繪製 X 光繞射圖譜。選取實測的 2θ 資料點、標註繞射峰，再將圖譜下載為 SVG。",
+      },
+    },
+  },
+  {
     slug: "xxhash-xxh3-128-hash-text-or-file",
     category: "crypto",
     icon: "lock",

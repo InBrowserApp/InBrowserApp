@@ -1,0 +1,32 @@
+{
+  "open": "Mở tệp dữ liệu",
+  "paste": "Dán dữ liệu",
+  "example": "Tải ví dụ",
+  "exampleName": "Giản đồ mẫu từ dữ liệu giả lập",
+  "pastedName": "Giản đồ từ dữ liệu đã dán",
+  "pasteHint": "Dán cột góc và cột cường độ. Có thể thêm hàng tiêu đề.",
+  "pastePlaceholder": "2theta,intensity\n20,120\n20.05,133\n20.10,155",
+  "plotData": "Vẽ giản đồ",
+  "invalidData": "Nhập ít nhất hai góc 2θ khác nhau và nhập giá trị cường độ dạng số ở cột thứ hai.",
+  "invalidRow": "Kiểm tra góc và cường độ ở dòng {line}.",
+  "tooLarge": "Dùng tệp dữ liệu dưới 8 MB với tối đa 200.000 điểm.",
+  "readFailed": "Không thể đọc tệp. Hãy thử dán dữ liệu trực tiếp.",
+  "chart": "Cường độ nhiễu xạ tia X theo góc 2θ",
+  "angle": "Góc",
+  "intensity": "Cường độ",
+  "angleHint": "Chọn một điểm trên đường biểu diễn hoặc nhập góc 2θ của điểm đó.",
+  "add": "Thêm nhãn",
+  "labels": "Nhãn đỉnh",
+  "label": "Nhãn tại góc {angle}",
+  "remove": "Xóa nhãn tại góc {angle}",
+  "download": "Tải SVG",
+  "article": {
+    "importTitle": "Vẽ giản đồ nhiễu xạ tia X của mẫu bột",
+    "importBody": "Mở tệp CSV, XY, XYE hoặc tệp văn bản thuần, hoặc dán các cột dữ liệu. Nhập góc 2θ theo đơn vị độ ở cột thứ nhất và cường độ ở cột thứ hai. Có thể thêm hàng tiêu đề cho hai cột này. Với dữ liệu XYE có ba cột, cột thứ ba ghi độ không đảm bảo đo và giản đồ dùng hai cột đầu. Giản đồ ví dụ dùng dữ liệu giả lập và có thể chú thích ngay.",
+    "labelTitle": "Gắn nhãn đỉnh tại các góc đo được",
+    "labelBody": "Chọn một điểm trên giản đồ hoặc nhập góc 2θ để chọn một điểm đo. Xem cường độ của điểm đó rồi chọn Thêm nhãn. Sửa nhãn trong danh sách đỉnh để ghi tên mẫu, góc đo hoặc chỉ số Miller đã biết như (111). Nhãn giúp lưu thông tin bạn đã biết về điểm đo. Việc xác định pha và khớp dạng đỉnh cần phân tích riêng.",
+    "exportTitle": "Tải giản đồ XRD đã chú thích",
+    "exportBody": "Chọn Tải SVG để lưu giản đồ đường cùng các nhãn hiện có dưới dạng ảnh vectơ dùng trong báo cáo hoặc trang trình chiếu. Bạn có thể sửa nội dung nhãn trong phần mềm đồ họa vectơ. Kiểm tra các trục, đơn vị của góc 2θ và nội dung nhãn trước khi sử dụng hình.",
+    "sources": "Tài liệu tham khảo"
+  }
+}

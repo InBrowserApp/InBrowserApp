@@ -1,0 +1,32 @@
+{
+  "open": "Open data file",
+  "paste": "Paste data",
+  "example": "Load example",
+  "exampleName": "Synthetic example pattern",
+  "pastedName": "Pasted pattern",
+  "pasteHint": "Paste angle and intensity columns. A header row is optional.",
+  "pastePlaceholder": "2theta,intensity\n20,120\n20.05,133\n20.10,155",
+  "plotData": "Plot data",
+  "invalidData": "Use at least two different 2θ angles with numeric intensity values in the second column.",
+  "invalidRow": "Check the angle and intensity on line {line}.",
+  "tooLarge": "Use a data file under 8 MB with at most 200,000 points.",
+  "readFailed": "The file could not be read. Try pasting the data instead.",
+  "chart": "X-ray diffraction intensity versus 2θ angle",
+  "angle": "Angle",
+  "intensity": "Intensity",
+  "angleHint": "Select a point on the curve or enter its 2θ angle.",
+  "add": "Add label",
+  "labels": "Peak labels",
+  "label": "Label at {angle}",
+  "remove": "Remove label at {angle}",
+  "download": "Download SVG",
+  "article": {
+    "importTitle": "Plot a powder X-ray diffraction pattern",
+    "importBody": "Open a CSV, XY, XYE, or plain text file, or paste its columns. Use 2θ in degrees in the first column and intensity in the second. A header with angle and intensity names is optional. For three-column XYE data, the third column is measurement uncertainty and the chart uses the first two columns. The example pattern is synthetic and is ready to annotate.",
+    "labelTitle": "Label peaks at measured angles",
+    "labelBody": "Select a point on the chart or enter the 2θ angle to choose a measured point. Read its intensity and select Add label. Edit the label in the peak list to add a sample name, a measured angle, or a known Miller index such as (111). A label records what you know about the point. Phase identification and peak fitting require separate analysis.",
+    "exportTitle": "Download the annotated XRD plot",
+    "exportBody": "Download SVG saves the line plot and its current labels as a vector image for a report or slide. Label text stays editable in vector editors. Check the axes, 2θ units, and your labels before using the figure.",
+    "sources": "References"
+  }
+}

@@ -3573,6 +3573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xpath-tester",
   },
   {
+    category: "misc",
+    name: "Röntgendiffraktogramme beschriften",
+    slug: "xrd-pattern-annotator",
+  },
+  {
     category: "crypto",
     name: "xxHash (XXH3 128)-Hash für Text oder Datei",
     slug: "xxhash-xxh3-128-hash-text-or-file",

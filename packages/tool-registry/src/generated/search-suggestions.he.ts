@@ -3573,6 +3573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xpath-tester",
   },
   {
+    category: "misc",
+    name: "סימון שיאים בגרף XRD",
+    slug: "xrd-pattern-annotator",
+  },
+  {
     category: "crypto",
     name: "האש xxHash (XXH3 128) טקסט או קובץ",
     slug: "xxhash-xxh3-128-hash-text-or-file",

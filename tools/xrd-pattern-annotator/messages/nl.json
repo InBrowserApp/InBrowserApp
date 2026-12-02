@@ -1,0 +1,32 @@
+{
+  "open": "Gegevensbestand openen",
+  "paste": "Gegevens plakken",
+  "example": "Voorbeeld laden",
+  "exampleName": "Gesimuleerd voorbeelddiffractogram",
+  "pastedName": "Diffractogram uit geplakte gegevens",
+  "pasteHint": "Plak de kolommen met hoek en intensiteit. Een rij met kolomnamen is optioneel.",
+  "pastePlaceholder": "2theta,intensity\n20,120\n20.05,133\n20.10,155",
+  "plotData": "Grafiek maken",
+  "invalidData": "Gebruik minstens twee verschillende 2θ-hoeken met numerieke intensiteitswaarden in de tweede kolom.",
+  "invalidRow": "Controleer de hoek en intensiteit op regel {line}.",
+  "tooLarge": "Gebruik een gegevensbestand kleiner dan 8 MB met maximaal 200.000 meetpunten.",
+  "readFailed": "Het bestand kon niet worden gelezen. Probeer de gegevens te plakken.",
+  "chart": "Intensiteit van de röntgendiffractie als functie van de 2θ-hoek",
+  "angle": "Hoek",
+  "intensity": "Intensiteit",
+  "angleHint": "Selecteer een punt op de curve of voer de bijbehorende 2θ-hoek in.",
+  "add": "Label toevoegen",
+  "labels": "Pieklabels",
+  "label": "Label bij {angle}",
+  "remove": "Label bij {angle} verwijderen",
+  "download": "SVG downloaden",
+  "article": {
+    "importTitle": "Maak een poederdiffractogram",
+    "importBody": "Open een CSV-, XY-, XYE- of tekstbestand of plak de kolommen. Zet 2θ in graden in de eerste kolom en de intensiteit in de tweede. Een rij met kolomnamen voor hoek en intensiteit is optioneel. Bij XYE-gegevens met drie kolommen bevat de derde kolom de meetonzekerheid. De grafiek gebruikt de eerste twee kolommen. Het gesimuleerde voorbeeld staat klaar om te annoteren.",
+    "labelTitle": "Label pieken bij gemeten hoeken",
+    "labelBody": "Selecteer een punt in de grafiek of voer de 2θ-hoek in om een meetpunt te kiezen. Lees de intensiteit af en kies Label toevoegen. Bewerk het label in de piekenlijst en voeg bijvoorbeeld een monsternaam, gemeten hoek of bekende Miller-indices zoals (111) toe. In een label leg je vast wat je over het punt weet. Fase-identificatie en het fitten van pieken vereisen een aparte analyse.",
+    "exportTitle": "Download het XRD-diffractogram met labels",
+    "exportBody": "Met SVG downloaden sla je de lijngrafiek en bijbehorende labels op als vectorafbeelding voor een verslag of dia. In een vectorbewerkingsprogramma kun je de tekst van de labels nog aanpassen. Controleer de assen, de eenheid van 2θ en de labels voordat je de figuur gebruikt.",
+    "sources": "Bronnen"
+  }
+}

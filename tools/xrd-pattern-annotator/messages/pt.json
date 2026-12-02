@@ -1,0 +1,32 @@
+{
+  "open": "Abrir arquivo de dados",
+  "paste": "Colar dados",
+  "example": "Carregar exemplo",
+  "exampleName": "Difratograma de exemplo com dados sintéticos",
+  "pastedName": "Difratograma de dados colados",
+  "pasteHint": "Cole as colunas de ângulo e intensidade. O cabeçalho é opcional.",
+  "pastePlaceholder": "2theta,intensity\n20,120\n20.05,133\n20.10,155",
+  "plotData": "Gerar gráfico",
+  "invalidData": "Informe pelo menos dois ângulos 2θ diferentes, com valores numéricos de intensidade na segunda coluna.",
+  "invalidRow": "Verifique o ângulo e a intensidade na linha {line}.",
+  "tooLarge": "Use um arquivo com menos de 8 MB e até 200.000 pontos.",
+  "readFailed": "Não foi possível ler o arquivo. Tente colar os dados.",
+  "chart": "Intensidade da difração de raios X em função do ângulo 2θ",
+  "angle": "Ângulo",
+  "intensity": "Intensidade",
+  "angleHint": "Selecione um ponto na curva ou digite seu ângulo 2θ.",
+  "add": "Adicionar rótulo",
+  "labels": "Rótulos dos picos",
+  "label": "Rótulo em {angle}",
+  "remove": "Remover rótulo em {angle}",
+  "download": "Baixar SVG",
+  "article": {
+    "importTitle": "Trace um difratograma de raios X pelo método do pó",
+    "importBody": "Abra um arquivo CSV, XY, XYE ou de texto simples, ou cole suas colunas. Use 2θ em graus na primeira coluna e a intensidade na segunda. O cabeçalho com os nomes das colunas é opcional. Nos dados XYE com três colunas, a terceira indica a incerteza da medição. O gráfico usa as duas primeiras. O difratograma de exemplo usa dados sintéticos e está pronto para receber anotações.",
+    "labelTitle": "Rotule os picos nos ângulos medidos",
+    "labelBody": "Selecione um ponto no gráfico ou digite o ângulo 2θ para escolher um ponto medido. Confira a intensidade e selecione Adicionar rótulo. Edite o rótulo na lista de picos para incluir o nome de uma amostra, um ângulo medido ou um índice de Miller conhecido, como (111). O rótulo registra o que você sabe sobre o ponto. A identificação de fases e o ajuste de picos exigem análises separadas.",
+    "exportTitle": "Baixe o difratograma anotado",
+    "exportBody": "Use Baixar SVG para salvar a curva com os rótulos atuais como imagem vetorial para um relatório ou slide. O texto dos rótulos continua editável em editores vetoriais. Confira os eixos, as unidades de 2θ e os rótulos antes de usar a figura.",
+    "sources": "Referências"
+  }
+}

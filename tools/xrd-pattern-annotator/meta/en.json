@@ -1,0 +1,4 @@
+{
+  "name": "XRD Pattern Annotator",
+  "description": "Plot an X-ray diffraction pattern from CSV, XY, or XYE data. Select measured 2θ points, label diffraction peaks, and download the annotated chart as SVG."
+}
