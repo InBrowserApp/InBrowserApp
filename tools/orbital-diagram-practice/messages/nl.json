@@ -1,0 +1,25 @@
+{
+  "element": "Element",
+  "newChallenge": "Nieuwe opgave",
+  "placed": "Geplaatste elektronen",
+  "hint": "Tik op een orbitaalvakje om het te vullen met één elektron, met een paar of weer leeg te maken.",
+  "orbitalLabel": "Aantal elektronen in {subshell}-orbitaal {index} is {count}",
+  "clear": "Vakjes wissen",
+  "check": "Diagram controleren",
+  "showAnswer": "Antwoord tonen",
+  "back": "Terug naar de oefening",
+  "configuration": "Elektronenconfiguratie",
+  "correct": "Je orbitaaldiagram voor de grondtoestand klopt.",
+  "countHint": "Het aantal elektronen voor dit neutrale atoom is {count}.",
+  "subshellHint": "Controleer het aantal elektronen in de {subshell}-subschil.",
+  "pairingHint": "Plaats in elk orbitaal van de {subshell}-subschil eerst één elektron voordat je elektronenparen vormt.",
+  "article": {
+    "practiceTitle": "Oefen het vullen van orbitalen met elektronen",
+    "practiceBody": "Kies een neutraal atoom van waterstof tot en met krypton. Elk vakje stelt één orbitaal voor en elke pijl één elektron. Tik op een vakje om een elektron toe te voegen, tik nog eens om een paar te vormen en tik een derde keer om het vakje leeg te maken. Kies Diagram controleren om te zien wat je nog moet nakijken. Met Antwoord tonen zie je het orbitaaldiagram voor de grondtoestand en de volledige elektronenconfiguratie. Met Terug naar de oefening krijg je je eigen invulling terug.",
+    "rulesTitle": "Pas het opbouwprincipe en de regel van Hund toe",
+    "rulesBody": "Vul eerst de subschillen met de laagste energie. Plaats binnen een subschil één elektron in elk orbitaal voordat je elektronenparen vormt. De elektronen in een paar hebben tegengestelde spins. Dat zie je aan een pijl omhoog en een pijl omlaag. Zuurstof heeft bijvoorbeeld vier elektronen in de 2p-subschil. De drie 2p-orbitalen bevatten dan één paar en twee ongepaarde elektronen.",
+    "exceptionsTitle": "Vergelijk chroom en koper",
+    "exceptionsBody": "Chroom en koper wijken af van de eenvoudige volgorde waarin je subschillen vult. In de grondtoestand hebben ze allebei één elektron in de 4s-subschil. Chroom heeft vijf elektronen in de 3d-subschil en koper tien. Probeer deze elementen nadat je hebt geoefend met bijvoorbeeld stikstof of neon.",
+    "sources": "Bronnen"
+  }
+}

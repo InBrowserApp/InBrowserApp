@@ -1,0 +1,25 @@
+{
+  "element": "Elemento",
+  "newChallenge": "Nuovo esercizio",
+  "placed": "Elettroni inseriti",
+  "hint": "Tocca una casella per passare da vuota a un elettrone, poi a una coppia di elettroni.",
+  "orbitalLabel": "Orbitale {index} del sottolivello {subshell}. Numero di elettroni {count}.",
+  "clear": "Svuota le caselle",
+  "check": "Verifica il diagramma",
+  "showAnswer": "Mostra la soluzione",
+  "back": "Torna all’esercizio",
+  "configuration": "Configurazione elettronica",
+  "correct": "Il diagramma dello stato fondamentale è corretto.",
+  "countHint": "Usa {count} elettroni per questo atomo neutro.",
+  "subshellHint": "Ricontrolla il numero di elettroni nel sottolivello {subshell}.",
+  "pairingHint": "Inserisci un elettrone in ogni orbitale del sottolivello {subshell} prima di formare coppie.",
+  "article": {
+    "practiceTitle": "Esercitarsi a riempire gli orbitali elettronici",
+    "practiceBody": "Scegli un atomo neutro dall’idrogeno al kripton. Ogni casella rappresenta un orbitale e ogni freccia un elettrone. Tocca una casella una volta per aggiungere un elettrone, una seconda volta per formare una coppia e una terza per svuotarla. Seleziona Verifica il diagramma per capire cosa ricontrollare. Mostra la soluzione visualizza il diagramma orbitale dello stato fondamentale e la configurazione elettronica completa. Con Torna all’esercizio ritrovi il tuo tentativo.",
+    "rulesTitle": "Applicare il principio di Aufbau e la regola di Hund",
+    "rulesBody": "Riempi prima i sottolivelli a energia minore. All’interno dello stesso sottolivello, inserisci un elettrone in ciascun orbitale prima di formare coppie. Gli elettroni di una coppia hanno spin opposti, rappresentati da una freccia verso l’alto e una verso il basso. L’ossigeno, ad esempio, ha quattro elettroni nel sottolivello 2p. Dei tre orbitali 2p, uno contiene una coppia e gli altri due un elettrone ciascuno.",
+    "exceptionsTitle": "Confrontare il cromo e il rame",
+    "exceptionsBody": "Il cromo e il rame fanno eccezione all’ordine di riempimento semplificato. Nello stato fondamentale entrambi hanno un solo elettrone nel sottolivello 4s. Nel 3d il cromo ha cinque elettroni e il rame dieci. Provali dopo aver fatto pratica con un elemento come l’azoto o il neon.",
+    "sources": "Riferimenti"
+  }
+}

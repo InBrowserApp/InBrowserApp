@@ -2313,6 +2313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "opml-editor",
   },
   {
+    category: "misc",
+    name: "Luyện tập điền electron vào ô orbital",
+    slug: "orbital-diagram-practice",
+  },
+  {
     category: "geo",
     name: "Trình xem trước OSM PBF",
     slug: "osm-pbf-preview",

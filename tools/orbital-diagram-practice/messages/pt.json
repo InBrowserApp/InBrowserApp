@@ -1,0 +1,25 @@
+{
+  "element": "Elemento",
+  "newChallenge": "Novo desafio",
+  "placed": "Elétrons inseridos",
+  "hint": "Toque em uma caixa para alternar entre orbital vazio, um elétron e um par de elétrons.",
+  "orbitalLabel": "Orbital {index} do subnível {subshell}, total de elétrons {count}",
+  "clear": "Limpar caixas",
+  "check": "Verificar diagrama",
+  "showAnswer": "Ver resposta",
+  "back": "Voltar ao exercício",
+  "configuration": "Configuração eletrônica",
+  "correct": "O diagrama do estado fundamental está correto.",
+  "countHint": "Para este átomo neutro, o total de elétrons deve ser {count}.",
+  "subshellHint": "Confira o número de elétrons no subnível {subshell}.",
+  "pairingHint": "Coloque um elétron em cada orbital do subnível {subshell} antes de formar pares.",
+  "article": {
+    "practiceTitle": "Pratique o preenchimento dos orbitais",
+    "practiceBody": "Escolha um átomo neutro, do hidrogênio ao criptônio. Cada caixa representa um orbital e cada seta indica um elétron. Toque uma vez na caixa para adicionar um elétron, outra vez para formar um par e uma terceira vez para esvaziá-la. Selecione Verificar diagrama para saber o que revisar. Use Ver resposta para consultar o diagrama do estado fundamental e a configuração eletrônica completa. Escolha Voltar ao exercício para retomar sua tentativa.",
+    "rulesTitle": "Aplique o princípio de Aufbau e a regra de Hund",
+    "rulesBody": "Preencha primeiro os subníveis de menor energia. Em um mesmo subnível, coloque um elétron em cada orbital antes de formar pares. Os elétrons de um par têm spins opostos, representados por uma seta para cima e outra para baixo. O oxigênio, por exemplo, tem quatro elétrons no subnível 2p. Um dos três orbitais 2p contém um par, e cada um dos outros dois contém um elétron.",
+    "exceptionsTitle": "Compare o cromo e o cobre",
+    "exceptionsBody": "O cromo e o cobre são exceções à ordem usual de preenchimento. No estado fundamental, ambos têm um elétron no subnível 4s. O cromo tem cinco elétrons em 3d, e o cobre tem dez. Experimente esses elementos depois de praticar com o nitrogênio ou o neônio.",
+    "sources": "Referências"
+  }
+}

@@ -578,6 +578,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "openpgp-signature-verifier": () =>
     import("@tool/openpgp-signature-verifier/page"),
   "opml-editor": () => import("@tool/opml-editor/page"),
+  "orbital-diagram-practice": () =>
+    import("@tool/orbital-diagram-practice/page"),
   "osm-pbf-preview": () => import("@tool/osm-pbf-preview/page"),
   "parquet-viewer": () => import("@tool/parquet-viewer/page"),
   "password-strength-checker": () =>

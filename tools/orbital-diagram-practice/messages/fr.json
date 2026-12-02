@@ -1,0 +1,25 @@
+{
+  "element": "Élément",
+  "newChallenge": "Nouvel exercice",
+  "placed": "Électrons placés",
+  "hint": "Touchez une case pour passer de zéro à un électron, puis à deux et revenir à zéro.",
+  "orbitalLabel": "Orbitale {index} de la sous-couche {subshell}, nombre d’électrons : {count}",
+  "clear": "Vider les cases",
+  "check": "Vérifier le diagramme",
+  "showAnswer": "Afficher le corrigé",
+  "back": "Revenir à l’exercice",
+  "configuration": "Configuration électronique",
+  "correct": "Le diagramme de l’état fondamental est correct.",
+  "countHint": "Placez {count} électrons pour cet atome neutre.",
+  "subshellHint": "Vérifiez le nombre d’électrons dans la sous-couche {subshell}.",
+  "pairingHint": "Placez un électron dans chaque orbitale de la sous-couche {subshell} avant de former des paires.",
+  "article": {
+    "practiceTitle": "S’entraîner à remplir les cases quantiques",
+    "practiceBody": "Choisissez un atome neutre, de l’hydrogène au krypton. Chaque case représente une orbitale et chaque flèche, un électron. Touchez une case une première fois pour ajouter un électron, une deuxième fois pour former une paire, puis une troisième fois pour la vider. Sélectionnez Vérifier le diagramme pour savoir quoi revoir. Afficher le corrigé donne le diagramme de l’état fondamental et la configuration électronique complète. Revenir à l’exercice rétablit votre essai.",
+    "rulesTitle": "Appliquer le principe de construction et la règle de Hund",
+    "rulesBody": "Remplissez d’abord les sous-couches de plus basse énergie selon le principe de construction (Aufbau). Dans une même sous-couche, placez un électron dans chaque orbitale avant de former des paires. Les électrons d’une paire ont des spins opposés, représentés par une flèche vers le haut et une autre vers le bas. L’oxygène, par exemple, possède quatre électrons dans la sous-couche 2p. Parmi ses trois orbitales 2p, l’une contient donc une paire et les deux autres un électron chacune.",
+    "exceptionsTitle": "Comparer le chrome et le cuivre",
+    "exceptionsBody": "Le chrome et le cuivre dérogent à l’ordre de remplissage usuel. À l’état fondamental, leur sous-couche 4s contient un seul électron. La sous-couche 3d contient cinq électrons pour le chrome et dix pour le cuivre. Essayez ces deux éléments après vous être entraîné avec l’azote ou le néon, par exemple.",
+    "sources": "Références"
+  }
+}

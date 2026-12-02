@@ -2313,6 +2313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "opml-editor",
   },
   {
+    category: "misc",
+    name: "Öva på orbitaldiagram",
+    slug: "orbital-diagram-practice",
+  },
+  {
     category: "geo",
     name: "Förhandsgranskning av OSM PBF",
     slug: "osm-pbf-preview",

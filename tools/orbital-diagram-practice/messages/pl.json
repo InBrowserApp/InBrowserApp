@@ -1,0 +1,25 @@
+{
+  "element": "Pierwiastek",
+  "newChallenge": "Nowe zadanie",
+  "placed": "Dodane elektrony",
+  "hint": "Wybieraj klatkę orbitalu, aby kolejno wstawić jeden elektron, dodać drugi do pary i opróżnić klatkę.",
+  "orbitalLabel": "Orbital {subshell} nr {index}, liczba elektronów {count}",
+  "clear": "Wyczyść klatki",
+  "check": "Sprawdź schemat",
+  "showAnswer": "Pokaż odpowiedź",
+  "back": "Wróć do ćwiczenia",
+  "configuration": "Konfiguracja elektronowa",
+  "correct": "Schemat dla stanu podstawowego jest poprawny.",
+  "countHint": "W tym atomie obojętnym liczba elektronów wynosi {count}.",
+  "subshellHint": "Sprawdź liczbę elektronów na podpowłoce {subshell}.",
+  "pairingHint": "Obsadź orbitale podpowłoki {subshell} pojedynczo, a dopiero potem utwórz pary elektronów.",
+  "article": {
+    "practiceTitle": "Przećwicz obsadzanie orbitali elektronami",
+    "practiceBody": "Wybierz atom obojętny dowolnego pierwiastka od wodoru do kryptonu. Każda klatka odpowiada jednemu orbitalowi, a każda strzałka jednemu elektronowi. Pierwsze kliknięcie lub dotknięcie klatki dodaje jeden elektron, drugie tworzy parę, a trzecie opróżnia klatkę. Wybierz „Sprawdź schemat”, aby dowiedzieć się, co warto poprawić. Przycisk „Pokaż odpowiedź” wyświetla schemat klatkowy i pełną konfigurację elektronową w stanie podstawowym. Przycisk „Wróć do ćwiczenia” przywraca twój schemat.",
+    "rulesTitle": "Zastosuj zasadę rozbudowy powłok i regułę Hunda",
+    "rulesBody": "Najpierw zapełniaj podpowłoki o niższej energii. Na danej podpowłoce umieść po jednym elektronie na każdym orbitalu, zanim zaczniesz tworzyć pary. Elektrony w parze mają przeciwne spiny, co pokazują strzałki skierowane w górę i w dół. Na przykład atom tlenu ma cztery elektrony na podpowłoce 2p, więc na jej trzech orbitalach znajduje się jedna para i dwa niesparowane elektrony.",
+    "exceptionsTitle": "Porównaj chrom i miedź",
+    "exceptionsBody": "Chrom i miedź stanowią wyjątki od prostej kolejności obsadzania podpowłok. W stanie podstawowym oba pierwiastki mają po jednym elektronie na podpowłoce 4s. Chrom ma pięć elektronów na podpowłoce 3d, a miedź ma ich dziesięć. Spróbuj ułożyć ich konfiguracje po przećwiczeniu prostszego przykładu, takiego jak azot lub neon.",
+    "sources": "Materiały źródłowe"
+  }
+}

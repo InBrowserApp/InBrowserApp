@@ -469,6 +469,7 @@
     "@tool/openapi-viewer": "workspace:*",
     "@tool/openpgp-signature-verifier": "workspace:*",
     "@tool/opml-editor": "workspace:*",
+    "@tool/orbital-diagram-practice": "workspace:*",
     "@tool/osm-pbf-preview": "workspace:*",
     "@tool/parquet-viewer": "workspace:*",
     "@tool/password-strength-checker": "workspace:*",

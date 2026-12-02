@@ -1,0 +1,25 @@
+{
+  "element": "Unsur",
+  "newChallenge": "Soal baru",
+  "placed": "Elektron yang ditambahkan",
+  "hint": "Ketuk kotak orbital untuk beralih dari kosong ke satu elektron, lalu ke sepasang elektron.",
+  "orbitalLabel": "Orbital ke-{index} pada subkulit {subshell}, jumlah elektron {count}",
+  "clear": "Kosongkan kotak",
+  "check": "Periksa diagram",
+  "showAnswer": "Tampilkan jawaban",
+  "back": "Kembali ke latihan",
+  "configuration": "Konfigurasi elektron",
+  "correct": "Diagram orbital keadaan dasar sudah tepat.",
+  "countHint": "Untuk atom netral ini, gunakan {count} elektron.",
+  "subshellHint": "Periksa kembali jumlah elektron pada subkulit {subshell}.",
+  "pairingHint": "Isi setiap orbital pada subkulit {subshell} dengan satu elektron sebelum memasangkan elektron.",
+  "article": {
+    "practiceTitle": "Berlatih mengisi orbital elektron",
+    "practiceBody": "Pilih atom netral dari hidrogen hingga kripton. Setiap kotak mewakili satu orbital dan setiap panah mewakili satu elektron. Ketuk kotak untuk menambahkan satu elektron, ketuk lagi untuk membentuk pasangan, lalu ketuk untuk ketiga kalinya untuk mengosongkan kotak. Pilih Periksa diagram untuk melihat bagian yang perlu diperiksa. Pilih Tampilkan jawaban untuk melihat diagram orbital keadaan dasar dan konfigurasi elektron lengkap. Kembali ke latihan akan menampilkan lagi diagram yang Anda buat.",
+    "rulesTitle": "Terapkan prinsip Aufbau dan aturan Hund",
+    "rulesBody": "Isi subkulit berenergi lebih rendah terlebih dahulu. Dalam satu subkulit, isilah setiap orbital dengan satu elektron sebelum membentuk pasangan. Dua elektron dalam satu pasangan memiliki spin berlawanan, yang digambarkan dengan satu panah ke atas dan satu panah ke bawah. Contohnya, oksigen memiliki empat elektron pada subkulit 2p. Salah satu orbital 2p berisi sepasang elektron dan dua orbital lainnya masing-masing berisi satu elektron.",
+    "exceptionsTitle": "Bandingkan kromium dan tembaga",
+    "exceptionsBody": "Kromium dan tembaga menyimpang dari urutan pengisian sederhana. Pada keadaan dasar, subkulit 4s keduanya berisi satu elektron. Kromium memiliki lima elektron pada 3d, sedangkan tembaga memiliki sepuluh. Coba kedua unsur ini setelah berlatih dengan unsur seperti nitrogen atau neon.",
+    "sources": "Referensi"
+  }
+}

@@ -42506,6 +42506,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "orbital-diagram-practice",
+    language: "ar",
+  },
+  {
+    slug: "orbital-diagram-practice",
+    language: "de",
+  },
+  {
+    slug: "orbital-diagram-practice",
+    language: "en",
+  },
+  {
+    slug: "orbital-diagram-practice",
+    language: "es",
+  },
+  {
+    slug: "orbital-diagram-practice",
+    language: "fr",
+  },
+  {
+    slug: "orbital-diagram-practice",
+    language: "he",
+  },
+  {
+    slug: "orbital-diagram-practice",
+    language: "hi",
+  },
+  {
+    slug: "orbital-diagram-practice",
+    language: "id",
+  },
+  {
+    slug: "orbital-diagram-practice",
+    language: "it",
+  },
+  {
+    slug: "orbital-diagram-practice",
+    language: "ja",
+  },
+  {
+    slug: "orbital-diagram-practice",
+    language: "ko",
+  },
+  {
+    slug: "orbital-diagram-practice",
+    language: "ms",
+  },
+  {
+    slug: "orbital-diagram-practice",
+    language: "nl",
+  },
+  {
+    slug: "orbital-diagram-practice",
+    language: "no",
+  },
+  {
+    slug: "orbital-diagram-practice",
+    language: "pl",
+  },
+  {
+    slug: "orbital-diagram-practice",
+    language: "pt",
+  },
+  {
+    slug: "orbital-diagram-practice",
+    language: "ru",
+  },
+  {
+    slug: "orbital-diagram-practice",
+    language: "sv",
+  },
+  {
+    slug: "orbital-diagram-practice",
+    language: "th",
+  },
+  {
+    slug: "orbital-diagram-practice",
+    language: "tr",
+  },
+  {
+    slug: "orbital-diagram-practice",
+    language: "vi",
+  },
+  {
+    slug: "orbital-diagram-practice",
+    language: "zh-CN",
+  },
+  {
+    slug: "orbital-diagram-practice",
+    language: "zh-TW",
+  },
+  {
     slug: "osm-pbf-preview",
     language: "ar",
   },

@@ -1,0 +1,25 @@
+{
+  "element": "Unsur",
+  "newChallenge": "Cabaran baharu",
+  "placed": "Bilangan elektron yang diisi",
+  "hint": "Ketik kotak orbital untuk beralih mengikut turutan: kosong, satu elektron, sepasang elektron.",
+  "orbitalLabel": "Subpetala {subshell}, orbital {index}, {count} elektron",
+  "clear": "Kosongkan kotak",
+  "check": "Semak rajah",
+  "showAnswer": "Tunjukkan jawapan",
+  "back": "Kembali ke latihan",
+  "configuration": "Konfigurasi elektron",
+  "correct": "Rajah keadaan asas betul.",
+  "countHint": "Gunakan {count} elektron untuk atom neutral ini.",
+  "subshellHint": "Semak semula bilangan elektron dalam subpetala {subshell}.",
+  "pairingHint": "Isi setiap orbital dalam subpetala {subshell} dengan satu elektron sebelum memasangkan elektron.",
+  "article": {
+    "practiceTitle": "Berlatih mengisi orbital dengan elektron",
+    "practiceBody": "Pilih atom neutral bagi mana-mana unsur daripada hidrogen hingga kripton. Setiap kotak mewakili satu orbital, dan setiap anak panah mewakili satu elektron. Ketik kotak untuk menambah satu elektron, ketik sekali lagi untuk membentuk pasangan dan ketik kali ketiga untuk mengosongkannya. Pilih Semak rajah untuk mengetahui perkara yang perlu disemak semula. Tunjukkan jawapan memaparkan rajah orbital keadaan asas dan konfigurasi elektron penuh. Pilih Kembali ke latihan untuk menyambung percubaan anda.",
+    "rulesTitle": "Gunakan prinsip Aufbau dan aturan Hund",
+    "rulesBody": "Isi subpetala yang tenaganya lebih rendah terlebih dahulu. Dalam satu subpetala, isi setiap orbital dengan satu elektron sebelum memasangkan elektron. Dua elektron yang berpasangan mempunyai spin bertentangan, ditunjukkan dengan satu anak panah ke atas dan satu ke bawah. Sebagai contoh, oksigen mempunyai empat elektron dalam subpetala 2p. Oleh itu, tiga orbital 2p mengandungi satu pasangan elektron dan dua elektron tunggal.",
+    "exceptionsTitle": "Bandingkan kromium dan kuprum",
+    "exceptionsBody": "Kromium dan kuprum menyimpang daripada turutan pengisian asas. Dalam keadaan asas, subpetala 4s kedua-duanya mengandungi satu elektron. Kromium mempunyai lima elektron dalam subpetala 3d, manakala kuprum mempunyai sepuluh. Cuba kedua-dua unsur ini selepas berlatih dengan nitrogen atau neon.",
+    "sources": "Rujukan"
+  }
+}
