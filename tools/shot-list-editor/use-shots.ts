@@ -1,47 +1,70 @@
 import { useEffect, useRef, useState } from "react"
 
-import { initialShots, readDraft } from "./shot-list"
+import { loadDraft, saveDraft } from "./draft"
+import { initialShots } from "./shot-list"
 import type { Shot } from "./shot-list"
 
-const storageKey = "inbrowser:shot-list-editor:draft"
+function protectPendingSave(event: BeforeUnloadEvent) {
+  event.preventDefault()
+  event.returnValue = true
+}
 
 export function useShots() {
   const [shots, setShots] = useState(initialShots)
   const [ready, setReady] = useState(false)
   const [storageError, setStorageError] = useState(false)
   const current = useRef(initialShots)
-  const lastSaved = useRef<string | null>(null)
+  const revision = useRef<string | null>(null)
+  const pending = useRef<Shot[] | null>(null)
+  const saving = useRef(false)
 
   useEffect(() => {
-    try {
-      const saved = localStorage.getItem(storageKey)
-      lastSaved.current = saved
-      if (saved !== null) {
-        const restored = readDraft(saved)
-        current.current = restored
-        setShots(restored)
-      }
-    } catch {
-      setStorageError(true)
+    let active = true
+    void loadDraft()
+      .then((stored) => {
+        if (active && stored) {
+          revision.current = stored.revision
+          current.current = stored.shots
+          setShots(stored.shots)
+        }
+      })
+      .catch(() => {
+        if (active) setStorageError(true)
+      })
+      .finally(() => {
+        if (active) setReady(true)
+      })
+    return () => {
+      active = false
     }
-    setReady(true)
   }, [])
+
+  async function savePending() {
+    if (saving.current) return
+    saving.current = true
+    window.addEventListener("beforeunload", protectPendingSave)
+    try {
+      while (pending.current) {
+        const next = pending.current
+        pending.current = null
+        revision.current = await saveDraft(next, revision.current)
+      }
+      setStorageError(false)
+    } catch {
+      pending.current = null
+      setStorageError(true)
+    } finally {
+      saving.current = false
+      window.removeEventListener("beforeunload", protectPendingSave)
+    }
+  }
 
   function change(update: (previous: readonly Shot[]) => Shot[]) {
     const next = update(current.current)
     current.current = next
+    pending.current = next
     setShots(next)
-
-    try {
-      if (lastSaved.current !== localStorage.getItem(storageKey))
-        throw new Error("A newer shot list exists")
-      const serialized = JSON.stringify(next)
-      localStorage.setItem(storageKey, serialized)
-      lastSaved.current = serialized
-      setStorageError(false)
-    } catch {
-      setStorageError(true)
-    }
+    void savePending()
   }
 
   return { shots, ready, storageError, change, getShots: () => current.current }

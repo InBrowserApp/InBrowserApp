@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef } from "react"
+import type { ChangeEvent } from "react"
 
 import { Button } from "@workspace/ui/components/ui/button"
 import { Checkbox } from "@workspace/ui/components/ui/checkbox"
@@ -21,13 +22,21 @@ import type { Shot } from "./shot-list"
 export const columns =
   "min-[900px]:grid-cols-[minmax(6.75rem,0.75fr)_minmax(8.25rem,0.9fr)_minmax(8.25rem,1fr)_minmax(12rem,2.3fr)_minmax(4.5rem,0.65fr)_2rem]"
 
+const fieldPlacement = {
+  scene: "col-start-1 row-start-2 min-[900px]:col-start-1",
+  shot: "col-start-2 row-start-2 min-[900px]:col-start-2",
+  size: "col-start-1 row-start-3 min-[900px]:col-start-3",
+  description:
+    "col-span-2 row-start-4 min-[900px]:col-span-1 min-[900px]:col-start-4",
+}
+
 export function ShotRow({
   shot,
   number,
   messages: m,
   dir,
   ready,
-  focus,
+  onFocusRequested,
   canMoveEarlier,
   canMoveLater,
   onChange,
@@ -40,7 +49,7 @@ export function ShotRow({
   messages: Omit<typeof English, "article">
   dir: "ltr" | "rtl"
   ready: boolean
-  focus: boolean
+  onFocusRequested?: () => void
   canMoveEarlier: boolean
   canMoveLater: boolean
   onChange: (patch: Partial<Omit<Shot, "id">>) => void
@@ -53,8 +62,10 @@ export function ShotRow({
   const rowTitle = m.row.replace("{number}", number)
 
   useEffect(() => {
-    if (focus) firstField.current?.focus()
-  }, [focus])
+    if (!onFocusRequested) return
+    firstField.current?.focus()
+    onFocusRequested()
+  }, [onFocusRequested])
 
   return (
     <li
@@ -65,51 +76,38 @@ export function ShotRow({
         {rowTitle}
       </div>
       {textFields.map((field) => {
-        const labelId = id + "-" + field
         const value = shot[field]
-        const description = field === "description"
-        const direction = value ? "auto" : dir
-        const placement = {
-          scene: "col-start-1 row-start-2 min-[900px]:col-start-1",
-          shot: "col-start-2 row-start-2 min-[900px]:col-start-2",
-          size: "col-start-1 row-start-3 min-[900px]:col-start-3",
-          description:
-            "col-span-2 row-start-4 min-[900px]:col-span-1 min-[900px]:col-start-4",
-        }[field]
+        const props = {
+          id: id + "-" + field,
+          value,
+          dir: value ? "auto" : dir,
+          disabled: !ready,
+          onChange: (
+            event: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+          ) => onChange({ [field]: event.currentTarget.value }),
+        }
         return (
           <div
             key={field}
-            className={`grid min-w-0 gap-1.5 min-[900px]:row-start-1 ${placement}`}
+            className={`grid min-w-0 gap-1.5 min-[900px]:row-start-1 ${fieldPlacement[field]}`}
           >
             <Label
-              htmlFor={labelId}
+              htmlFor={props.id}
               className="min-w-0 wrap-anywhere min-[900px]:sr-only"
             >
               {m[field]}
             </Label>
-            {description ? (
+            {field === "description" ? (
               <Textarea
-                id={labelId}
-                value={value}
-                dir={direction}
+                {...props}
                 rows={1}
-                disabled={!ready}
                 className="min-h-16 min-[900px]:min-h-9"
-                onChange={(event) =>
-                  onChange({ description: event.currentTarget.value })
-                }
               />
             ) : (
               <Input
-                id={labelId}
+                {...props}
                 ref={field === "scene" ? firstField : undefined}
-                value={value}
-                dir={direction}
-                disabled={!ready}
                 className="h-9"
-                onChange={(event) =>
-                  onChange({ [field]: event.currentTarget.value })
-                }
               />
             )}
           </div>

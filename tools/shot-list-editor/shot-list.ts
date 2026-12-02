@@ -16,7 +16,7 @@ const aliases = {
   captured: ["captured", "filmed", "done"],
 } satisfies Record<(typeof headers)[number], string[]>
 
-const escapedField = /^(?:['=\t\r\n]|[+\-@](?![\d(). -]+$))/
+const escapedField = /^(?:['\t\r\n]| *[=+\-@＝＋－＠])/
 
 export function blankShot(id: string): Shot {
   return { id, scene: "", shot: "", size: "", description: "", captured: false }
@@ -67,15 +67,23 @@ function decodeField(value: string) {
 }
 
 export function importShots(bytes: Uint8Array, name: string): ShotDetails[] {
-  const [header = [], ...records] = readCsv(bytes, name).rows
+  const document = readCsv(bytes, name)
+  const firstRow = document.rows[0]
+  const singleHeader =
+    firstRow?.length === 1 ? normalizeHeader(firstRow[0]!) : ""
+  // A separator in a one-column description is part of its text.
+  const rows =
+    document.format.delimiter !== "," &&
+    !document.format.directive &&
+    [...aliases.shot, ...aliases.description].includes(singleHeader)
+      ? readCsv(bytes, name, ",").rows
+      : document.rows
+  const [header = [], ...records] = rows
   const keys = header.map(normalizeHeader)
-  const indices = headers.map(
-    (field) =>
-      aliases[field]
-        .map((key) => keys.indexOf(key))
-        .find((index) => index >= 0) ?? -1
+  const indices = headers.map((field) =>
+    aliases[field].map((key) => keys.indexOf(key)).filter((index) => index >= 0)
   )
-  if (indices[1] === -1 && indices[3] === -1)
+  if (!indices[1]?.length && !indices[3]?.length)
     throw new Error("Missing shot or description column")
 
   return records.flatMap((record) => {
@@ -84,7 +92,12 @@ export function importShots(bytes: Uint8Array, name: string): ShotDetails[] {
       throw new Error("Unexpected CSV columns")
 
     const [scene = "", shot = "", size = "", description = "", status = ""] =
-      indices.map((index) => decodeField(record[index] ?? ""))
+      indices.map((matches) => {
+        const values = matches.map((index) => record[index] ?? "")
+        return decodeField(
+          values.find((value) => value.trim()) ?? values[0] ?? ""
+        )
+      })
     const captured = status.trim().toLowerCase()
     if (!["", "false", "0", "no", "true", "1", "yes"].includes(captured))
       throw new Error("Invalid captured value")
@@ -113,8 +126,7 @@ export function exportShots(shots: readonly Shot[]) {
   return "\uFEFF" + writeCsv([...headers], records, escapedField)
 }
 
-export function readDraft(value: string): Shot[] {
-  const draft: unknown = JSON.parse(value)
+export function readDraft(draft: unknown): Shot[] {
   if (!Array.isArray(draft)) throw new Error("Invalid shot list")
   const ids = new Set<string>()
   return draft.map((entry: unknown) => {

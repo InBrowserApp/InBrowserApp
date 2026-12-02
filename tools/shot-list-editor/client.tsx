@@ -107,6 +107,10 @@ export default function ShotListEditor({
     change(() => next)
   }
 
+  function confirmReplacement(message: string) {
+    return !getShots().some(hasShotDetails) || window.confirm(message)
+  }
+
   async function openCsv(file: File) {
     setImporting(true)
     setCsvError(false)
@@ -115,8 +119,7 @@ export default function ShotListEditor({
         new Uint8Array(await file.arrayBuffer()),
         file.name
       )
-      if (getShots().some(hasShotDetails) && !window.confirm(m.replaceList))
-        return
+      if (!confirmReplacement(m.replaceList)) return
       replaceShots(next.map((shot) => ({ ...shot, id: crypto.randomUUID() })))
     } catch {
       setCsvError(true)
@@ -126,8 +129,7 @@ export default function ShotListEditor({
   }
 
   function startNewList() {
-    if (!getShots().some(hasShotDetails) || window.confirm(m.clearList))
-      replaceShots(initialShots)
+    if (confirmReplacement(m.clearList)) replaceShots(initialShots)
   }
 
   return (
@@ -276,7 +278,9 @@ export default function ShotListEditor({
                 messages={m}
                 ready={ready}
                 dir={dir}
-                focus={focusId === shot.id}
+                onFocusRequested={
+                  focusId === shot.id ? () => setFocusId(null) : undefined
+                }
                 canMoveEarlier={visibleIndex > 0}
                 canMoveLater={visibleIndex < visible.length - 1}
                 onChange={(patch) => editShot(shot.id, patch)}

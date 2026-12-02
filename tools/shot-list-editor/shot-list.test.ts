@@ -33,13 +33,14 @@ describe("shot list CSV", () => {
       ...blankShot("test"),
       scene: "=12+1",
       shot: "'03",
-      description: "@actor at the door",
+      description: "  @actor at the door",
       size: "-1",
     }
     const csv = exportShots([{ id, ...details }])
     expect(csv).toContain('"\'=12+1"')
     expect(csv).toContain("\"''03\"")
-    expect(csv).toContain('"\'@actor at the door"')
+    expect(csv).toContain('"\'  @actor at the door"')
+    expect(csv).toContain('"\'-1"')
     expect(importShots(bytes(csv), "list.csv")).toEqual([details])
   })
 
@@ -65,6 +66,26 @@ describe("shot list CSV", () => {
     expect(importShots(bytes(exportShots(initialShots)), "empty.csv")).toEqual(
       []
     )
+  })
+
+  it("reads semicolons as prose under a one-column description header", () => {
+    const csv = "description\nWide; actor enters\nClose up; hand on door"
+    expect(
+      importShots(bytes(csv), "list.csv").map((row) => row.description)
+    ).toEqual(["Wide; actor enters", "Close up; hand on door"])
+  })
+
+  it("uses populated alternate columns when a primary column is blank", () => {
+    const csv = "shot,description,notes,captured,filmed\n03,,Actor enters,,true"
+    expect(importShots(bytes(csv), "list.csv")).toEqual([
+      {
+        scene: "",
+        shot: "03",
+        size: "",
+        description: "Actor enters",
+        captured: true,
+      },
+    ])
   })
 
   it("rejects an unrelated table, malformed CSV and unknown capture state", () => {
@@ -97,10 +118,8 @@ describe("shot list draft", () => {
       second,
       first,
     ])
-    expect(readDraft(JSON.stringify(shots))).toEqual(shots)
-    expect(readDraft("[]")).toEqual([])
-    expect(() => readDraft(JSON.stringify([first, first]))).toThrow(
-      "Invalid shot"
-    )
+    expect(readDraft(shots)).toEqual(shots)
+    expect(readDraft([])).toEqual([])
+    expect(() => readDraft([first, first])).toThrow("Invalid shot")
   })
 })
