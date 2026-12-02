@@ -1,32 +1,20 @@
-import { DiscError, openMdfImage } from "@workspace/disc-image"
+import {
+  DiscError,
+  MissingMdfFile,
+  MultipleMdfImages,
+  openMdfImage,
+  selectMdfFiles,
+  resumeMdfSelection,
+} from "@workspace/disc-image"
 import { DiscImageViewer } from "@workspace/ui/components/tool/disc-image-viewer"
 
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
 
-class MissingMdf extends Error {}
-class MultipleImages extends Error {}
-
-function isMdf(file: File) {
-  return /\.mdf$/i.test(file.name)
-}
-
 async function loadFiles(files: File[]) {
-  const images = files.filter(isMdf)
-  if (images.length > 1 || files.length - images.length > 1)
-    throw new MultipleImages()
-  const [image] = images
-  if (!image) throw new MissingMdf()
-  const descriptor = files.find((file) => file !== image)
+  const { image, descriptor } = selectMdfFiles(files)
   return openMdfImage(image, descriptor)
-}
-
-function resumeSelection(current: File[], incoming: File[]) {
-  const [file, ...remaining] = incoming
-  if (!file || remaining.length) return incoming
-  const complement = current.find((selected) => isMdf(selected) !== isMdf(file))
-  return complement ? [complement, file] : incoming
 }
 
 export default function Client({
@@ -42,11 +30,11 @@ export default function Client({
       lang={lang}
       accept=".mdf,.mds"
       loadFiles={loadFiles}
-      resumeSelection={resumeSelection}
+      resumeSelection={resumeMdfSelection}
       errorMessage={(error, selection) => {
-        if (error instanceof MissingMdf)
+        if (error instanceof MissingMdfFile)
           return { message: messages.missingMdf, addFiles: true }
-        if (error instanceof MultipleImages)
+        if (error instanceof MultipleMdfImages)
           return { message: messages.ambiguousInput }
         if (error instanceof DiscError) {
           const addFiles = selection?.length === 1

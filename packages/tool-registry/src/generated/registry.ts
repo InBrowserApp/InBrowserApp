@@ -47303,6 +47303,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["md4-hash-text-or-file", "sha1-hash-text-or-file"],
   },
   {
+    slug: "mdf-to-iso-converter",
+    category: "developer",
+    icon: "arrow-left-right",
+    tags: ["mdf", "mds", "iso", "alcohol 120%", "disc image", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل MDF إلى ISO",
+        description:
+          "حوّل صورة قرص MDF من Alcohol 120% إلى ISO عبر الإنترنت. أضف ملف الوصف MDS إن كان متوفرًا واحفظ مسار البيانات بصيغة .iso.",
+      },
+      de: {
+        name: "MDF-zu-ISO-Konverter",
+        description:
+          "Konvertiere MDF-Datenträgerabbilder von Alcohol 120 % online in ISO. Füge die zugehörige MDS-Datei hinzu, wenn du sie hast, und speichere die Datenspur als .iso-Datei.",
+      },
+      en: {
+        name: "MDF to ISO Converter",
+        description:
+          "Convert an Alcohol 120% MDF disc image to ISO online. Add its MDS descriptor when available and save the data track as an .iso file.",
+      },
+      es: {
+        name: "Conversor de MDF a ISO",
+        description:
+          "Convierte una imagen de disco MDF de Alcohol 120% a ISO en línea. Añade su descriptor MDS si lo tienes y guarda la pista de datos como archivo .iso.",
+      },
+      fr: {
+        name: "Convertisseur MDF en ISO",
+        description:
+          "Convertissez une image disque MDF d’Alcohol 120% en ISO en ligne. Ajoutez son descripteur MDS si vous l’avez et enregistrez la piste de données au format .iso.",
+      },
+      he: {
+        name: "ממיר MDF ל־ISO",
+        description:
+          "המירו דימוי דיסק MDF של Alcohol 120% ל־ISO באינטרנט. צרפו את קובץ התיאור MDS אם הוא זמין ושמרו את רצועת הנתונים כקובץ ISO.",
+      },
+      hi: {
+        name: "MDF से ISO कन्वर्टर",
+        description:
+          "Alcohol 120% की MDF डिस्क इमेज को ऑनलाइन ISO में बदलें। MDS फ़ाइल उपलब्ध हो, तो उसे भी जोड़ें और डेटा ट्रैक को .iso फ़ाइल के रूप में सेव करें।",
+      },
+      id: {
+        name: "Konverter MDF ke ISO",
+        description:
+          "Konversi citra cakram MDF dari Alcohol 120% ke ISO secara online. Tambahkan berkas deskriptor MDS jika ada dan simpan trek data sebagai berkas .iso.",
+      },
+      it: {
+        name: "Convertitore da MDF a ISO",
+        description:
+          "Converti online un’immagine disco MDF di Alcohol 120% in ISO. Aggiungi il descrittore MDS se disponibile e salva la traccia dati come file .iso.",
+      },
+      ja: {
+        name: "MDF→ISO変換ツール",
+        description:
+          "Alcohol 120%のMDFディスクイメージをオンラインでISOに変換します。MDSファイルがあれば一緒に追加し、データトラックを.isoファイルとして保存できます。",
+      },
+      ko: {
+        name: "MDF에서 ISO로 변환",
+        description:
+          "Alcohol 120%의 MDF 디스크 이미지를 온라인에서 ISO로 변환하세요. MDS 파일도 있다면 함께 추가해 데이터 트랙을 .iso 파일로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar MDF ke ISO",
+        description:
+          "Tukar imej cakera MDF daripada Alcohol 120% kepada ISO dalam talian. Tambahkan fail penerang MDS jika ada dan simpan runut data sebagai fail .iso.",
+      },
+      nl: {
+        name: "MDF-naar-ISO-converter",
+        description:
+          "Converteer een MDF-schijfkopie van Alcohol 120% online naar ISO. Voeg het bijbehorende MDS-bestand toe als je het hebt en sla het gegevensspoor op als .iso-bestand.",
+      },
+      no: {
+        name: "MDF til ISO-konverterer",
+        description:
+          "Konverter en MDF-diskavbildning fra Alcohol 120% til ISO på nett. Legg til den tilhørende MDS-filen hvis du har den, og lagre datasporet som en .iso-fil.",
+      },
+      pl: {
+        name: "Konwerter MDF na ISO",
+        description:
+          "Konwertuj obrazy płyt MDF z programu Alcohol 120% na ISO online. Dodaj odpowiadający plik MDS, jeśli go masz, i zapisz ścieżkę danych jako plik .iso.",
+      },
+      pt: {
+        name: "Conversor de MDF para ISO",
+        description:
+          "Converta uma imagem de disco MDF do Alcohol 120% em ISO online. Adicione o descritor MDS se estiver disponível e salve a faixa de dados como arquivo .iso.",
+      },
+      ru: {
+        name: "Конвертер MDF в ISO",
+        description:
+          "Конвертируйте образы дисков MDF из Alcohol 120% в ISO онлайн. Добавьте соответствующий файл MDS, если он есть, и сохраните дорожку данных в файл .iso.",
+      },
+      sv: {
+        name: "MDF till ISO-konverterare",
+        description:
+          "Konvertera en MDF-skivavbild från Alcohol 120% till ISO online. Lägg till den tillhörande MDS-filen om du har den och spara dataspåret som en .iso-fil.",
+      },
+      th: {
+        name: "เครื่องมือแปลง MDF เป็น ISO",
+        description:
+          "แปลงอิมเมจดิสก์ MDF ของ Alcohol 120% เป็น ISO ออนไลน์ เพิ่มไฟล์ MDS ที่อธิบายโครงสร้างแทร็กหากมี แล้วบันทึกแทร็กข้อมูลเป็นไฟล์ .iso",
+      },
+      tr: {
+        name: "MDF'den ISO'ya Dönüştürücü",
+        description:
+          "Alcohol 120% MDF disk kalıbını çevrimiçi ISO'ya dönüştürün. Varsa MDS tanımlama dosyasını da ekleyip veri izini .iso olarak kaydedin.",
+      },
+      vi: {
+        name: "Trình chuyển MDF sang ISO",
+        description:
+          "Chuyển đổi ảnh đĩa MDF của Alcohol 120% sang ISO trực tuyến. Thêm tệp mô tả MDS nếu có, rồi lưu rãnh dữ liệu thành tệp .iso.",
+      },
+      "zh-CN": {
+        name: "MDF 转 ISO 转换器",
+        description:
+          "在线将 Alcohol 120% MDF 光盘镜像转换为 ISO。如有对应的 MDS 描述文件，请一并添加，然后将数据轨道保存为 .iso 文件。",
+      },
+      "zh-TW": {
+        name: "MDF 轉 ISO 轉換器",
+        description:
+          "線上將 Alcohol 120% MDF 光碟映像檔轉換為 ISO。如有對應的 MDS 描述檔，請一併加入，再將資料軌儲存為 .iso 檔案。",
+      },
+    },
+    relatedGroups: ["optical-disc-images"],
+    relatedTools: ["mdf-viewer", "iso-viewer"],
+  },
+  {
     slug: "mdf-viewer",
     category: "developer",
     icon: "disc",
@@ -131322,6 +131447,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["legacy-hashes"],
     relatedTools: ["md4-hash-text-or-file", "sha1-hash-text-or-file"],
+  },
+  "mdf-to-iso-converter": {
+    slug: "mdf-to-iso-converter",
+    category: "developer",
+    icon: "arrow-left-right",
+    tags: ["mdf", "mds", "iso", "alcohol 120%", "disc image", "converter"],
+    locales: {
+      ar: {
+        name: "محوّل MDF إلى ISO",
+        description:
+          "حوّل صورة قرص MDF من Alcohol 120% إلى ISO عبر الإنترنت. أضف ملف الوصف MDS إن كان متوفرًا واحفظ مسار البيانات بصيغة .iso.",
+      },
+      de: {
+        name: "MDF-zu-ISO-Konverter",
+        description:
+          "Konvertiere MDF-Datenträgerabbilder von Alcohol 120 % online in ISO. Füge die zugehörige MDS-Datei hinzu, wenn du sie hast, und speichere die Datenspur als .iso-Datei.",
+      },
+      en: {
+        name: "MDF to ISO Converter",
+        description:
+          "Convert an Alcohol 120% MDF disc image to ISO online. Add its MDS descriptor when available and save the data track as an .iso file.",
+      },
+      es: {
+        name: "Conversor de MDF a ISO",
+        description:
+          "Convierte una imagen de disco MDF de Alcohol 120% a ISO en línea. Añade su descriptor MDS si lo tienes y guarda la pista de datos como archivo .iso.",
+      },
+      fr: {
+        name: "Convertisseur MDF en ISO",
+        description:
+          "Convertissez une image disque MDF d’Alcohol 120% en ISO en ligne. Ajoutez son descripteur MDS si vous l’avez et enregistrez la piste de données au format .iso.",
+      },
+      he: {
+        name: "ממיר MDF ל־ISO",
+        description:
+          "המירו דימוי דיסק MDF של Alcohol 120% ל־ISO באינטרנט. צרפו את קובץ התיאור MDS אם הוא זמין ושמרו את רצועת הנתונים כקובץ ISO.",
+      },
+      hi: {
+        name: "MDF से ISO कन्वर्टर",
+        description:
+          "Alcohol 120% की MDF डिस्क इमेज को ऑनलाइन ISO में बदलें। MDS फ़ाइल उपलब्ध हो, तो उसे भी जोड़ें और डेटा ट्रैक को .iso फ़ाइल के रूप में सेव करें।",
+      },
+      id: {
+        name: "Konverter MDF ke ISO",
+        description:
+          "Konversi citra cakram MDF dari Alcohol 120% ke ISO secara online. Tambahkan berkas deskriptor MDS jika ada dan simpan trek data sebagai berkas .iso.",
+      },
+      it: {
+        name: "Convertitore da MDF a ISO",
+        description:
+          "Converti online un’immagine disco MDF di Alcohol 120% in ISO. Aggiungi il descrittore MDS se disponibile e salva la traccia dati come file .iso.",
+      },
+      ja: {
+        name: "MDF→ISO変換ツール",
+        description:
+          "Alcohol 120%のMDFディスクイメージをオンラインでISOに変換します。MDSファイルがあれば一緒に追加し、データトラックを.isoファイルとして保存できます。",
+      },
+      ko: {
+        name: "MDF에서 ISO로 변환",
+        description:
+          "Alcohol 120%의 MDF 디스크 이미지를 온라인에서 ISO로 변환하세요. MDS 파일도 있다면 함께 추가해 데이터 트랙을 .iso 파일로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar MDF ke ISO",
+        description:
+          "Tukar imej cakera MDF daripada Alcohol 120% kepada ISO dalam talian. Tambahkan fail penerang MDS jika ada dan simpan runut data sebagai fail .iso.",
+      },
+      nl: {
+        name: "MDF-naar-ISO-converter",
+        description:
+          "Converteer een MDF-schijfkopie van Alcohol 120% online naar ISO. Voeg het bijbehorende MDS-bestand toe als je het hebt en sla het gegevensspoor op als .iso-bestand.",
+      },
+      no: {
+        name: "MDF til ISO-konverterer",
+        description:
+          "Konverter en MDF-diskavbildning fra Alcohol 120% til ISO på nett. Legg til den tilhørende MDS-filen hvis du har den, og lagre datasporet som en .iso-fil.",
+      },
+      pl: {
+        name: "Konwerter MDF na ISO",
+        description:
+          "Konwertuj obrazy płyt MDF z programu Alcohol 120% na ISO online. Dodaj odpowiadający plik MDS, jeśli go masz, i zapisz ścieżkę danych jako plik .iso.",
+      },
+      pt: {
+        name: "Conversor de MDF para ISO",
+        description:
+          "Converta uma imagem de disco MDF do Alcohol 120% em ISO online. Adicione o descritor MDS se estiver disponível e salve a faixa de dados como arquivo .iso.",
+      },
+      ru: {
+        name: "Конвертер MDF в ISO",
+        description:
+          "Конвертируйте образы дисков MDF из Alcohol 120% в ISO онлайн. Добавьте соответствующий файл MDS, если он есть, и сохраните дорожку данных в файл .iso.",
+      },
+      sv: {
+        name: "MDF till ISO-konverterare",
+        description:
+          "Konvertera en MDF-skivavbild från Alcohol 120% till ISO online. Lägg till den tillhörande MDS-filen om du har den och spara dataspåret som en .iso-fil.",
+      },
+      th: {
+        name: "เครื่องมือแปลง MDF เป็น ISO",
+        description:
+          "แปลงอิมเมจดิสก์ MDF ของ Alcohol 120% เป็น ISO ออนไลน์ เพิ่มไฟล์ MDS ที่อธิบายโครงสร้างแทร็กหากมี แล้วบันทึกแทร็กข้อมูลเป็นไฟล์ .iso",
+      },
+      tr: {
+        name: "MDF'den ISO'ya Dönüştürücü",
+        description:
+          "Alcohol 120% MDF disk kalıbını çevrimiçi ISO'ya dönüştürün. Varsa MDS tanımlama dosyasını da ekleyip veri izini .iso olarak kaydedin.",
+      },
+      vi: {
+        name: "Trình chuyển MDF sang ISO",
+        description:
+          "Chuyển đổi ảnh đĩa MDF của Alcohol 120% sang ISO trực tuyến. Thêm tệp mô tả MDS nếu có, rồi lưu rãnh dữ liệu thành tệp .iso.",
+      },
+      "zh-CN": {
+        name: "MDF 转 ISO 转换器",
+        description:
+          "在线将 Alcohol 120% MDF 光盘镜像转换为 ISO。如有对应的 MDS 描述文件，请一并添加，然后将数据轨道保存为 .iso 文件。",
+      },
+      "zh-TW": {
+        name: "MDF 轉 ISO 轉換器",
+        description:
+          "線上將 Alcohol 120% MDF 光碟映像檔轉換為 ISO。如有對應的 MDS 描述檔，請一併加入，再將資料軌儲存為 .iso 檔案。",
+      },
+    },
+    relatedGroups: ["optical-disc-images"],
+    relatedTools: ["mdf-viewer", "iso-viewer"],
   },
   "mdf-viewer": {
     slug: "mdf-viewer",

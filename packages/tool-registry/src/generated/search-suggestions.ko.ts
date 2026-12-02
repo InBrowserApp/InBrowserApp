@@ -1814,6 +1814,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "MDF에서 ISO로 변환",
+    slug: "mdf-to-iso-converter",
+  },
+  {
+    category: "developer",
     name: "MDF 및 MDS 뷰어",
     slug: "mdf-viewer",
   },

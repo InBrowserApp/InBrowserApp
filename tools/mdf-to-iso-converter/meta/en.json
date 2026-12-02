@@ -1,0 +1,4 @@
+{
+  "name": "MDF to ISO Converter",
+  "description": "Convert an Alcohol 120% MDF disc image to ISO online. Add its MDS descriptor when available and save the data track as an .iso file."
+}

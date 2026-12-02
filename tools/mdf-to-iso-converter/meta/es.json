@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de MDF a ISO",
+  "description": "Convierte una imagen de disco MDF de Alcohol 120% a ISO en línea. Añade su descriptor MDS si lo tienes y guarda la pista de datos como archivo .iso."
+}

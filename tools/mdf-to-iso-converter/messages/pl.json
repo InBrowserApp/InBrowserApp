@@ -1,0 +1,19 @@
+{
+  "chooseFiles": "Wybierz pliki",
+  "dropFiles": "Upuść pliki tutaj",
+  "replaceFiles": "Otwórz inny obraz",
+  "addFiles": "Dodaj pliki",
+  "working": "Odczytywanie pliku…",
+  "convert": "Konwertuj na ISO",
+  "converting": "Konwertowanie…",
+  "saveIso": "Pobierz ISO",
+  "audioOmitted": "ISO będzie zawierać ścieżkę danych. Zachowaj obraz źródłowy, jeśli potrzebujesz pozostałych ścieżek.",
+  "unsupportedFile": "Wybierz plik w jednym z podanych formatów.",
+  "missingMdf": "Dodaj odpowiadający plik .mdf. Plik .mds opisuje ścieżki płyty.",
+  "ambiguousInput": "Wybierz tylko jeden obraz płyty naraz.",
+  "invalidImage": "Nie można odczytać tego pliku jako obrazu płyty. Wypróbuj inny obraz lub dodaj plik towarzyszący.",
+  "operationFailed": "Nie udało się zakończyć operacji. Spróbuj ponownie.",
+  "cancel": "Anuluj",
+  "written": "Plik zapisany.",
+  "incompatibleTrack": "Wybierz obraz MDF z jedną obsługiwaną ścieżką danych na początku płyty."
+}

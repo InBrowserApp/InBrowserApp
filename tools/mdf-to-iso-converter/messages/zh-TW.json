@@ -1,0 +1,19 @@
+{
+  "chooseFiles": "選擇檔案",
+  "dropFiles": "將檔案拖放至此",
+  "replaceFiles": "開啟其他映像檔",
+  "addFiles": "加入檔案",
+  "working": "正在讀取檔案…",
+  "convert": "轉換為 ISO",
+  "converting": "正在轉換…",
+  "saveIso": "下載 ISO",
+  "audioOmitted": "ISO 將包含資料軌。如需其他音軌，請保留來源映像檔。",
+  "unsupportedFile": "請選擇所列格式的檔案。",
+  "missingMdf": "請加入對應的 .mdf 檔案。.mds 檔案用來描述音軌。",
+  "ambiguousInput": "請一次選擇一個光碟映像檔。",
+  "invalidImage": "無法將此檔案讀取為光碟映像檔。請嘗試其他映像檔或加入配套檔案。",
+  "operationFailed": "操作未能完成，請重試。",
+  "cancel": "取消",
+  "written": "檔案已儲存。",
+  "incompatibleTrack": "請選擇只有一條受支援的資料軌，且該資料軌位於光碟開頭的 MDF 映像。"
+}

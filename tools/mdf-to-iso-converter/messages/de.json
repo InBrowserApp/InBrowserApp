@@ -1,0 +1,19 @@
+{
+  "chooseFiles": "Dateien auswählen",
+  "dropFiles": "Dateien hier ablegen",
+  "replaceFiles": "Anderes Abbild öffnen",
+  "addFiles": "Dateien hinzufügen",
+  "working": "Datei wird gelesen…",
+  "convert": "In ISO konvertieren",
+  "converting": "Wird konvertiert…",
+  "saveIso": "ISO herunterladen",
+  "audioOmitted": "Die ISO-Datei enthält die Datenspur. Bewahre das ursprüngliche Abbild auf, wenn du auch die anderen Spuren benötigst.",
+  "unsupportedFile": "Wähle eine Datei in einem der angegebenen Formate aus.",
+  "missingMdf": "Füge die passende .mdf-Datei hinzu. Die .mds-Datei beschreibt die Spuren.",
+  "ambiguousInput": "Wähle jeweils nur ein Datenträgerabbild aus.",
+  "invalidImage": "Diese Datei konnte nicht als Datenträgerabbild gelesen werden. Versuche es mit einem anderen Abbild oder füge die zugehörige Datei hinzu.",
+  "operationFailed": "Der Vorgang konnte nicht abgeschlossen werden. Versuche es erneut.",
+  "cancel": "Abbrechen",
+  "written": "Datei gespeichert.",
+  "incompatibleTrack": "Wähle ein MDF-Abbild mit genau einer unterstützten Datenspur am Anfang des Datenträgers."
+}

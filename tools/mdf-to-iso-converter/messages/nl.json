@@ -1,0 +1,19 @@
+{
+  "chooseFiles": "Bestanden kiezen",
+  "dropFiles": "Sleep bestanden hierheen",
+  "replaceFiles": "Andere schijfkopie openen",
+  "addFiles": "Bestanden toevoegen",
+  "working": "Bestand lezen…",
+  "convert": "Converteren naar ISO",
+  "converting": "Converteren…",
+  "saveIso": "ISO downloaden",
+  "audioOmitted": "De ISO bevat het gegevensspoor. Bewaar de oorspronkelijke schijfkopie voor de overige sporen.",
+  "unsupportedFile": "Kies een bestand in een van de vermelde formaten.",
+  "missingMdf": "Voeg het bijbehorende .mdf-bestand toe. In het .mds-bestand staat de indeling van de sporen.",
+  "ambiguousInput": "Kies één schijfkopie tegelijk.",
+  "invalidImage": "Dit bestand kan niet als schijfkopie worden gelezen. Probeer een andere schijfkopie of voeg het bijbehorende bestand toe.",
+  "operationFailed": "De bewerking kon niet worden voltooid. Probeer het opnieuw.",
+  "cancel": "Annuleren",
+  "written": "Bestand opgeslagen.",
+  "incompatibleTrack": "Kies een MDF-schijfkopie met één ondersteund dataspoor aan het begin van de schijf."
+}

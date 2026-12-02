@@ -453,6 +453,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "mbtiles-viewer": () => import("@tool/mbtiles-viewer/page"),
   "md4-hash-text-or-file": () => import("@tool/md4-hash-text-or-file/page"),
   "md5-hash-text-or-file": () => import("@tool/md5-hash-text-or-file/page"),
+  "mdf-to-iso-converter": () => import("@tool/mdf-to-iso-converter/page"),
   "mdf-viewer": () => import("@tool/mdf-viewer/page"),
   "media-info-viewer": () => import("@tool/media-info-viewer/page"),
   "meeting-time-planner": () => import("@tool/meeting-time-planner/page"),

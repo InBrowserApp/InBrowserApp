@@ -3,7 +3,7 @@ import { join } from "node:path"
 import { gunzipSync } from "node:zlib"
 import { expect, test } from "vitest"
 
-import { openMdfImage } from "./mdf"
+import { IncompatibleMdfTrack, openMdfImage, prepareMdfIso } from "./mdf"
 
 import type { DiscFile, DiscVolume } from "./source"
 
@@ -134,4 +134,71 @@ test("opens the latest ISO session using disc-absolute file extents", async () =
   expect(volume.label).toBe("SECOND")
   expect(entry?.name).toBe("SECOND.TXT")
   expect(await (await entry!.download()).text()).toBe("SECOND here")
+})
+
+test("converts a standalone raw data MDF to byte-identical ISO sectors", async () => {
+  const expected = await iso()
+  const image = new File([raw(expected, 2352, 0, 1)], "Archive.MDF")
+  const output = await prepareMdfIso(image)
+  expect(output).toMatchObject({
+    name: "Archive.iso",
+    size: expected.length,
+    hasOtherTracks: false,
+  })
+  expect(
+    new Uint8Array(await new Response(output.stream()).arrayBuffer())
+  ).toEqual(expected)
+})
+
+test("exports only the MDS data track and reports additional tracks", async () => {
+  const expected = await iso()
+  const image = new File([raw(expected, 2448, 10, 1)], "Disc.mdf")
+  const descriptors = new File(
+    [mds(expected.length / 2048, 10, 2448)],
+    "Disc.mds"
+  )
+  const output = await prepareMdfIso(image, descriptors)
+  expect(output.hasOtherTracks).toBe(true)
+  expect(
+    new Uint8Array(await new Response(output.stream()).arrayBuffer())
+  ).toEqual(expected)
+})
+
+test("refuses to send trailing audio sectors as ISO data without an MDS layout", async () => {
+  const expected = await iso()
+  const image = new File(
+    [raw(expected, 2352, 0, 1), new Uint8Array(2352)],
+    "Mixed.mdf"
+  )
+  const output = await prepareMdfIso(image)
+  await expect(output.stream().getReader().read()).rejects.toMatchObject({
+    code: "unsupportedFilesystem",
+  })
+})
+
+test("refuses to truncate a non-XA Mode 2 sector to Form 1", async () => {
+  const bytes = raw(await iso(), 2352, 0, 2)
+  bytes[16] = 0xaf
+  const output = await prepareMdfIso(new File([bytes], "Invalid XA.mdf"))
+  await expect(output.stream().getReader().read()).rejects.toMatchObject({
+    code: "unsupportedFilesystem",
+  })
+})
+
+test("rejects an MDS with multiple data tracks rather than silently choosing a session", async () => {
+  async function fixture(extension: string) {
+    const path = join(
+      __dirname,
+      "..",
+      "fixtures",
+      `multi-session.${extension}.gz`
+    )
+    return new File(
+      [new Uint8Array(gunzipSync(await readFile(path)))],
+      `Disc.${extension}`
+    )
+  }
+  await expect(
+    prepareMdfIso(await fixture("mdf"), await fixture("mds"))
+  ).rejects.toBeInstanceOf(IncompatibleMdfTrack)
 })

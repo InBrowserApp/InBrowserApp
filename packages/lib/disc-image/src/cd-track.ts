@@ -26,7 +26,8 @@ export function trackSource(
   image: DiscSource,
   start: number,
   sectors: number,
-  layout: SectorLayout
+  layout: SectorLayout,
+  verifySectors = false
 ): DiscSource {
   const { stride, payload, xaSubmode } = layout
   const size = sectors * SECTOR_SIZE
@@ -56,8 +57,22 @@ export function trackSource(
     let skip = offset % SECTOR_SIZE
     let cursor = 0
     for (let sector = 0; sector < raw.length; sector += stride) {
-      if (xaSubmode !== undefined && raw[sector + xaSubmode]! & 0x20) {
-        throw new DiscError("unsupportedFilesystem")
+      if (verifySectors && (payload === 16 || payload === 24)) {
+        const header = raw.subarray(sector, sector + 16)
+        if (!hasRawSync(header) || header[15] !== (payload === 16 ? 1 : 2)) {
+          throw new DiscError("unsupportedFilesystem")
+        }
+      }
+      if (xaSubmode !== undefined) {
+        const offset = sector + xaSubmode
+        const invalidSubheader =
+          verifySectors &&
+          !raw
+            .subarray(offset - 2, offset + 2)
+            .every((byte, index) => byte === raw[offset + 2 + index])
+        if (raw[offset]! & 0x20 || invalidSubheader) {
+          throw new DiscError("unsupportedFilesystem")
+        }
       }
       const count = Math.min(SECTOR_SIZE - skip, length - cursor)
       output.set(
@@ -89,13 +104,17 @@ export function trackSource(
 export async function inferLayouts(image: DiscSource) {
   if (image.size < 16) return []
   const header = await image.read(0, 16)
-  const rawSync =
-    header[0] === 0 &&
-    header[11] === 0 &&
-    header.subarray(1, 11).every((byte) => byte === 255)
-  if (rawSync && (header[15] === 1 || header[15] === 2)) {
+  if (hasRawSync(header) && (header[15] === 1 || header[15] === 2)) {
     const layout = header[15] === 1 ? mode1Raw : mode2Raw
     return [layout, { ...layout, stride: 2448 }]
   }
   return [cookedSector, mode2StripSync]
+}
+
+function hasRawSync(header: Uint8Array) {
+  return (
+    header[0] === 0 &&
+    header[11] === 0 &&
+    header.subarray(1, 11).every((byte) => byte === 255)
+  )
 }
