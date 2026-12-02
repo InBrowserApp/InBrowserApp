@@ -2,7 +2,6 @@ import type { Circuit, Reading } from "./circuit"
 
 const cardWidth = 128
 const cardHeight = 92
-const columnGap = 64
 const rowGap = 28
 const inset = 29
 const routeSpace = 12
@@ -11,7 +10,14 @@ function pinY(count: number, index: number) {
   return count === 1 ? cardHeight / 2 : 25 + index * 42
 }
 
-function layoutCircuit(circuit: Circuit, readings: Map<number, Reading>) {
+function layoutCircuit(
+  circuit: Circuit,
+  readings: Map<number, Reading>,
+  compact = false
+) {
+  const partWidth = compact ? 90 : cardWidth
+  const columnGap = compact ? 24 : 64
+  const horizontalInset = compact ? 14 : inset
   const gateDepth = Math.max(
     0,
     ...circuit
@@ -33,15 +39,15 @@ function layoutCircuit(circuit: Circuit, readings: Map<number, Reading>) {
     rowGap +
     inset * 2
   const width =
-    (Math.max(0, ...columns.keys()) + 1) * (cardWidth + columnGap) -
+    (Math.max(0, ...columns.keys()) + 1) * (partWidth + columnGap) -
     columnGap +
-    inset * 2
+    horizontalInset * 2
   const positions = new Map<number, { x: number; y: number }>()
   for (const [column, cards] of columns) {
     const top = (height - cards.length * (cardHeight + rowGap) + rowGap) / 2
     cards.forEach(({ id }, index) => {
       positions.set(id, {
-        x: inset + column * (cardWidth + columnGap),
+        x: horizontalInset + column * (partWidth + columnGap),
         y: top + index * (cardHeight + rowGap),
       })
     })
@@ -52,7 +58,7 @@ function layoutCircuit(circuit: Circuit, readings: Map<number, Reading>) {
     return pins.flatMap((source, index) => {
       if (source === null) return []
       const start = positions.get(source)!
-      const fromX = start.x + cardWidth
+      const fromX = start.x + partWidth
       return [
         {
           key: `${id}-${index}`,
@@ -83,21 +89,29 @@ function layoutCircuit(circuit: Circuit, readings: Map<number, Reading>) {
     return gap + (columnGap * sources.get(source)!) / (sources.size + 1)
   }
 
-  let routes = 0
+  const lanes = new Map<number, number>()
   const wires = connections.map(
     ({ key, source, fromX, fromY, toX, toY, bypass }) => {
       const bend = columnGap / 2
       let path = `M ${fromX} ${fromY} C ${fromX + bend} ${fromY}, ${toX - bend} ${toY}, ${toX} ${toY}`
       if (bypass) {
         // Route below unrelated components in the intermediate columns.
-        const lane = height - inset / 2 + routes++ * routeSpace
+        const track = lanes.get(source) ?? lanes.size
+        lanes.set(source, track)
+        const lane = height - inset / 2 + track * routeSpace
         path = `M ${fromX} ${fromY} H ${trackX(fromX, source)} V ${lane} H ${trackX(toX - columnGap, source)} V ${toY} H ${toX}`
       }
       return { key, path, signal: readings.get(source)!.signal }
     }
   )
 
-  return { width, height: height + routes * routeSpace, positions, wires }
+  return {
+    width,
+    height: height + lanes.size * routeSpace,
+    partWidth,
+    positions,
+    wires,
+  }
 }
 
-export { cardHeight, cardWidth, layoutCircuit, pinY }
+export { cardHeight, layoutCircuit, pinY }

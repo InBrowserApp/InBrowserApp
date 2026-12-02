@@ -1,6 +1,6 @@
 import { Lightbulb, Trash2 } from "@workspace/ui/icons"
 import { cn } from "@workspace/ui/lib/utils"
-import { useId } from "react"
+import { useEffect, useId, useRef, useState } from "react"
 
 import type { Messages } from "../client"
 import type {
@@ -10,7 +10,7 @@ import type {
   Reading,
   Signal,
 } from "../core/circuit"
-import { cardHeight, cardWidth, layoutCircuit, pinY } from "../core/layout"
+import { cardHeight, layoutCircuit, pinY } from "../core/layout"
 import { GateSymbol } from "./gate-symbol"
 import { interpolate, signalText, signalTone } from "./signals"
 
@@ -31,6 +31,7 @@ type PartCardProps = Omit<BoardProps, "circuit" | "readings"> & {
   parts: Map<number, Component>
   position: { x: number; y: number }
   signal: Signal
+  width: number
 }
 
 const portClass =
@@ -41,6 +42,7 @@ function PartCard({
   parts,
   position,
   signal,
+  width,
   source,
   connectedPin,
   messages,
@@ -63,7 +65,7 @@ function PartCard({
       style={{
         left: position.x,
         top: position.y,
-        width: cardWidth,
+        width,
         height: cardHeight,
       }}
     >
@@ -97,6 +99,7 @@ function PartCard({
             className={cn(
               portClass,
               "left-0 -translate-x-1/2 -translate-y-1/2",
+              width < 100 && "w-6",
               (source !== null || selected) && "text-primary"
             )}
             style={{ top: pinY(pins.length, index) }}
@@ -163,6 +166,7 @@ function PartCard({
           className={cn(
             portClass,
             "right-0 translate-x-1/2 -translate-y-1/2 hover:text-primary",
+            width < 100 && "w-6",
             active ? "text-primary" : signalTone(signal)
           )}
           style={{ top: cardHeight / 2 }}
@@ -186,11 +190,26 @@ function PartCard({
 function CircuitBoard({ circuit, readings, ...props }: BoardProps) {
   const { messages } = props
   const hintId = useId()
-  const { width, height, positions, wires } = layoutCircuit(circuit, readings)
+  const container = useRef<HTMLDivElement>(null)
+  const [availableWidth, setAvailableWidth] = useState<number | null>(null)
+  const { width, height, partWidth, positions, wires } = layoutCircuit(
+    circuit,
+    readings,
+    availableWidth !== null && availableWidth < 570
+  )
   const parts = new Map(circuit.map((part) => [part.id, part]))
+  const canScroll = availableWidth === null || width > availableWidth
+
+  useEffect(() => {
+    const observer = new ResizeObserver(([entry]) => {
+      setAvailableWidth(entry!.contentRect.width)
+    })
+    observer.observe(container.current!)
+    return () => observer.disconnect()
+  }, [])
 
   return (
-    <div className="min-w-0">
+    <div className="min-w-0" ref={container}>
       {circuit.length ? (
         <>
           <section
@@ -199,7 +218,7 @@ function CircuitBoard({ circuit, readings, ...props }: BoardProps) {
             // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling across the schematic.
             tabIndex={0}
             aria-label={messages.board}
-            aria-describedby={hintId}
+            aria-describedby={canScroll ? hintId : undefined}
             style={{
               backgroundImage:
                 "radial-gradient(circle, var(--border) 1px, transparent 1px)",
@@ -234,17 +253,20 @@ function CircuitBoard({ circuit, readings, ...props }: BoardProps) {
                     parts={parts}
                     position={positions.get(part.id)!}
                     signal={readings.get(part.id)!.signal}
+                    width={partWidth}
                   />
                 ))}
               </div>
             </div>
           </section>
-          <p
-            id={hintId}
-            className="border-t px-4 py-2 text-xs text-muted-foreground sm:sr-only"
-          >
-            {messages.scroll}
-          </p>
+          {canScroll && (
+            <p
+              id={hintId}
+              className="border-t px-4 py-2 text-xs text-muted-foreground"
+            >
+              {messages.scroll}
+            </p>
+          )}
         </>
       ) : (
         <div className="grid min-h-64 place-items-center bg-muted/25 p-6 text-center text-sm text-muted-foreground">

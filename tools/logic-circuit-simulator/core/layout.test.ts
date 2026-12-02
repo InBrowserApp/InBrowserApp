@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest"
 import { simulate } from "./circuit"
 import type { Circuit } from "./circuit"
 import { examples } from "./examples"
-import { cardWidth, layoutCircuit } from "./layout"
+import { layoutCircuit } from "./layout"
 
 describe("layoutCircuit", () => {
   it("leaves the blank example empty", () => {
@@ -25,6 +25,17 @@ describe("layoutCircuit", () => {
     expect(layout.wires[0]?.path).toMatch(/^M \d+ \d+ C /)
     expect(layout.wires[0]?.path.endsWith(`${xor.x} ${xor.y + 25}`)).toBe(true)
     expect(layout.wires[1]?.path.endsWith(`${xor.x} ${xor.y + 67}`)).toBe(true)
+  })
+
+  it("fits a half adder into a narrow board while keeping all pins visible", () => {
+    const layout = layoutCircuit(examples.half, simulate(examples.half), true)
+
+    expect(layout.width).toBeLessThanOrEqual(348)
+    expect(layout.positions.get(1)?.x).toBeGreaterThan(12)
+    expect(layout.positions.get(5)!.x + layout.partWidth).toBeLessThan(
+      layout.width
+    )
+    expect(layout.wires).toHaveLength(6)
   })
 
   it("takes independent long wires through distinct tracks in each gap", () => {
@@ -53,11 +64,18 @@ describe("layoutCircuit", () => {
     expect(tracks[0]).not.toContain(tracks[1]?.[0])
     expect(tracks[0]).not.toContain(tracks[1]?.[1])
     expect(tracks[0]).toEqual(tracks[2])
+    expect(bypasses[0]?.path.match(/V [\d.]+ H/)?.[0]).toBe(
+      bypasses[2]?.path.match(/V [\d.]+ H/)?.[0]
+    )
     const departure = tracks[0]![0]!
     const arrival = tracks[0]![1]!
-    expect(departure).toBeGreaterThan(layout.positions.get(1)!.x + cardWidth)
+    expect(departure).toBeGreaterThan(
+      layout.positions.get(1)!.x + layout.partWidth
+    )
     expect(departure).toBeLessThan(layout.positions.get(3)!.x)
-    expect(arrival).toBeGreaterThan(layout.positions.get(4)!.x + cardWidth)
+    expect(arrival).toBeGreaterThan(
+      layout.positions.get(4)!.x + layout.partWidth
+    )
     expect(arrival).toBeLessThan(layout.positions.get(5)!.x)
   })
 })
