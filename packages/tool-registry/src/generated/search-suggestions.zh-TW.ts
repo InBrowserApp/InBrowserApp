@@ -2898,6 +2898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "diagram",
+    name: "句法樹產生器",
+    slug: "syntax-tree-generator",
+  },
+  {
     category: "geo",
     name: "TCX 檢視器與 GPX 轉換器",
     slug: "tcx-viewer",

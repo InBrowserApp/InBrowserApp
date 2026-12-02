@@ -2898,6 +2898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "diagram",
+    name: "Công cụ vẽ cây cú pháp",
+    slug: "syntax-tree-generator",
+  },
+  {
     category: "geo",
     name: "Trình xem TCX và chuyển đổi sang GPX",
     slug: "tcx-viewer",

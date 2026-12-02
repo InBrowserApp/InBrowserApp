@@ -2898,6 +2898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "diagram",
+    name: "Penjana Rajah Pohon Sintaksis",
+    slug: "syntax-tree-generator",
+  },
+  {
     category: "geo",
     name: "Pemapar TCX dan Penukar GPX",
     slug: "tcx-viewer",

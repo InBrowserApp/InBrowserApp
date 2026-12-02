@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di alberi sintattici",
+  "description": "Disegna un albero sintattico a partire da parentesi quadre o tonde con etichette. Modifica la struttura dei costituenti, controlla l’anteprima e scarica il diagramma in SVG."
+}

@@ -2898,6 +2898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "diagram",
+    name: "Sözdizim Ağacı Oluşturucu",
+    slug: "syntax-tree-generator",
+  },
+  {
     category: "geo",
     name: "TCX Görüntüleyici ve GPX Dönüştürücü",
     slug: "tcx-viewer",

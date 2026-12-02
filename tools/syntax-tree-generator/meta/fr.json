@@ -1,0 +1,4 @@
+{
+  "name": "Générateur d’arbres syntaxiques",
+  "description": "Dessinez un arbre syntaxique à partir d’une notation étiquetée entre crochets ou parenthèses. Modifiez la structure en constituants, visualisez le résultat et téléchargez-le en SVG."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de árvores sintáticas",
+  "description": "Desenhe uma árvore sintática a partir de rótulos entre colchetes ou parênteses. Edite a estrutura dos constituintes, confira a prévia e baixe o diagrama em SVG."
+}

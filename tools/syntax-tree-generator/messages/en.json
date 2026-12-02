@@ -1,0 +1,17 @@
+{
+  "notation": "Bracket notation",
+  "placeholder": "[S [NP [Det The] [N cat]] [VP [V slept]]]",
+  "example": "Load example",
+  "clear": "Clear text",
+  "preview": "Syntax tree",
+  "empty": "Enter a labeled tree to see the diagram here.",
+  "download": "Download SVG",
+  "location": "Line {line}, column {column}",
+  "errors": {
+    "missingLabel": "Add a label after the opening bracket.",
+    "unclosed": "Close the group opened here.",
+    "wrongClose": "Use the closing bracket that matches this group.",
+    "unexpectedClose": "Remove this closing bracket or add its opening bracket.",
+    "extraContent": "Put the entire tree inside one outer pair of brackets."
+  }
+}

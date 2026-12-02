@@ -1,0 +1,17 @@
+{
+  "notation": "Parentesnotation",
+  "placeholder": "[S [NP [Det The] [N cat]] [VP [V slept]]]",
+  "example": "Ladda exempel",
+  "clear": "Rensa text",
+  "preview": "Syntaxträd",
+  "empty": "Ange ett träd med etiketter för att visa diagrammet här.",
+  "download": "Ladda ner SVG",
+  "location": "Rad {line}, kolumn {column}",
+  "errors": {
+    "missingLabel": "Lägg till en etikett efter den inledande parentesen.",
+    "unclosed": "Avsluta gruppen som börjar här med en parentes.",
+    "wrongClose": "Använd en avslutande parentes som matchar gruppens inledande parentes.",
+    "unexpectedClose": "Ta bort den avslutande parentesen eller lägg till motsvarande inledande parentes.",
+    "extraContent": "Sätt hela trädet inom ett enda yttre parentespar."
+  }
+}

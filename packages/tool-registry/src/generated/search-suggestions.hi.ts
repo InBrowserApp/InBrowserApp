@@ -2898,6 +2898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "diagram",
+    name: "वाक्यविन्यास वृक्ष जनरेटर",
+    slug: "syntax-tree-generator",
+  },
+  {
     category: "geo",
     name: "TCX व्यूअर और GPX कन्वर्टर",
     slug: "tcx-viewer",

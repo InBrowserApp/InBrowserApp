@@ -53270,6 +53270,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "syntax-tree-generator",
+    language: "ar",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "de",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "en",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "es",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "fr",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "he",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "hi",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "id",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "it",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "ja",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "ko",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "ms",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "nl",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "no",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "pl",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "pt",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "ru",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "sv",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "th",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "tr",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "vi",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "syntax-tree-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "tcx-viewer",
     language: "ar",
   },

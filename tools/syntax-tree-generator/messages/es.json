@@ -1,0 +1,17 @@
+{
+  "notation": "Notación con corchetes",
+  "placeholder": "[S [NP [Det The] [N cat]] [VP [V slept]]]",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar texto",
+  "preview": "Árbol sintáctico",
+  "empty": "Introduce un árbol con etiquetas para ver el diagrama aquí.",
+  "download": "Descargar SVG",
+  "location": "Línea {line}, columna {column}",
+  "errors": {
+    "missingLabel": "Añade una etiqueta después del corchete o paréntesis de apertura.",
+    "unclosed": "Cierra el grupo que empieza aquí.",
+    "wrongClose": "Usa el corchete o paréntesis de cierre que corresponda a este grupo.",
+    "unexpectedClose": "Elimina este signo de cierre o añade el signo de apertura correspondiente.",
+    "extraContent": "Encierra todo el árbol en un solo par de corchetes o paréntesis."
+  }
+}

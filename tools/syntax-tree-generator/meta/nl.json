@@ -1,0 +1,4 @@
+{
+  "name": "Generator voor syntactische bomen",
+  "description": "Teken een syntactische boom met labels tussen vierkante of ronde haakjes. Bewerk de zinsstructuur, bekijk de constituentenboom en download die als schaalbare SVG."
+}

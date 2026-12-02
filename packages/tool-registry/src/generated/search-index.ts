@@ -74189,6 +74189,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "syntax-tree-generator",
+    category: "diagram",
+    icon: "list-tree",
+    tags: [
+      "syntax tree",
+      "constituency tree",
+      "phrase structure",
+      "labeled brackets",
+      "linguistics",
+      "tree diagram",
+      "svg",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد أشجار التركيب النحوي",
+        description:
+          "ارسم شجرة تركيب نحوي من نص بتسميات بين أقواس مربّعة أو مستديرة. عدّل بنية المركّبات وعاين شجرة المكوّنات ونزّلها بصيغة SVG قابلة لتغيير الحجم.",
+      },
+      de: {
+        name: "Syntaxbaum-Generator",
+        description:
+          "Erstelle einen Syntaxbaum aus beschrifteten eckigen oder runden Klammern. Bearbeite die Phrasenstruktur, prüfe den Konstituentenbaum in der Vorschau und lade ihn als SVG herunter.",
+      },
+      en: {
+        name: "Syntax Tree Generator",
+        description:
+          "Draw a syntax tree from labeled brackets or parentheses. Edit your phrase structure, preview the constituency tree, and download it as a scalable SVG.",
+      },
+      es: {
+        name: "Generador de árboles sintácticos",
+        description:
+          "Dibuja un árbol sintáctico a partir de etiquetas entre corchetes o paréntesis. Edita la estructura de constituyentes, consulta la vista previa y descarga el árbol como SVG escalable.",
+      },
+      fr: {
+        name: "Générateur d’arbres syntaxiques",
+        description:
+          "Dessinez un arbre syntaxique à partir d’une notation étiquetée entre crochets ou parenthèses. Modifiez la structure en constituants, visualisez le résultat et téléchargez-le en SVG.",
+      },
+      he: {
+        name: "מחולל עצים תחביריים",
+        description:
+          "צרו עץ תחבירי מתוויות בסוגריים מרובעים או עגולים. ערכו את מבנה הצירופים, צפו בעץ הרכיבים והורידו אותו כקובץ SVG שאפשר לשנות את גודלו.",
+      },
+      hi: {
+        name: "वाक्यविन्यास वृक्ष जनरेटर",
+        description:
+          "वर्ग या गोल कोष्ठकों में लेबल देकर वाक्यविन्यास का वृक्ष आरेख बनाएँ। पदबंधों की संरचना संपादित करें, वाक्य के घटकों का आरेख देखें और उसे SVG वेक्टर फ़ाइल में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Diagram Pohon Sintaksis",
+        description:
+          "Gambar pohon sintaksis dari notasi kurung siku atau kurung biasa berlabel. Edit struktur frasa, lihat pratinjau pohon konstituen, lalu unduh gambar vektor SVG.",
+      },
+      it: {
+        name: "Generatore di alberi sintattici",
+        description:
+          "Disegna un albero sintattico a partire da parentesi quadre o tonde con etichette. Modifica la struttura dei costituenti, controlla l’anteprima e scarica il diagramma in SVG.",
+      },
+      ja: {
+        name: "構文木ジェネレーター",
+        description:
+          "ラベル付きの角括弧や丸括弧から構文木を作成。句構造を編集し、構成素の樹形図をプレビューして、拡大しても鮮明なSVGとしてダウンロードできます。",
+      },
+      ko: {
+        name: "통사 수형도 생성기",
+        description:
+          "라벨이 붙은 대괄호나 소괄호로 통사 수형도를 그립니다. 구 구조를 편집하고 구성소 수형도를 미리 본 뒤 크기를 조절할 수 있는 SVG로 다운로드하세요.",
+      },
+      ms: {
+        name: "Penjana Rajah Pohon Sintaksis",
+        description:
+          "Lukis rajah pohon sintaksis daripada notasi kurungan siku atau kurungan bulat berlabel. Sunting struktur frasa, pratonton pohon konstituen dan muat turun imej vektor SVG.",
+      },
+      nl: {
+        name: "Generator voor syntactische bomen",
+        description:
+          "Teken een syntactische boom met labels tussen vierkante of ronde haakjes. Bewerk de zinsstructuur, bekijk de constituentenboom en download die als schaalbare SVG.",
+      },
+      no: {
+        name: "Generator for syntakstrær",
+        description:
+          "Tegn et syntakstre med etiketter i hakeparenteser eller vanlige parenteser. Rediger frasestrukturen, se treet og last det ned som en skalerbar SVG-fil.",
+      },
+      pl: {
+        name: "Generator drzew składniowych",
+        description:
+          "Rysuj drzewa składniowe na podstawie zapisu z etykietami w nawiasach kwadratowych lub okrągłych. Edytuj strukturę fraz, sprawdź podgląd drzewa składników i pobierz skalowalny plik SVG.",
+      },
+      pt: {
+        name: "Gerador de árvores sintáticas",
+        description:
+          "Desenhe uma árvore sintática a partir de rótulos entre colchetes ou parênteses. Edite a estrutura dos constituintes, confira a prévia e baixe o diagrama em SVG.",
+      },
+      ru: {
+        name: "Генератор синтаксических деревьев",
+        description:
+          "Стройте синтаксические деревья по записи с метками в квадратных или круглых скобках. Редактируйте структуру фраз, просматривайте дерево составляющих и скачивайте его как масштабируемое изображение SVG.",
+      },
+      sv: {
+        name: "Generator för syntaxträd",
+        description:
+          "Rita ett syntaxträd med etiketter inom hakparenteser eller vanliga parenteser. Redigera frasstrukturen, granska trädet och ladda ner det som en skalbar SVG-bild.",
+      },
+      th: {
+        name: "เครื่องมือวาดแผนภูมิต้นไม้ทางวากยสัมพันธ์",
+        description:
+          "วาดแผนภูมิต้นไม้ทางวากยสัมพันธ์จากวงเล็บเหลี่ยมหรือวงเล็บกลมที่มีป้ายกำกับ แก้ไขโครงสร้างวลี ดูแผนภูมิองค์ประกอบของประโยค แล้วดาวน์โหลดเป็นภาพเวกเตอร์ SVG",
+      },
+      tr: {
+        name: "Sözdizim Ağacı Oluşturucu",
+        description:
+          "Köşeli veya yuvarlak parantezlerle etiketlenmiş metinden sözdizim ağacı çizin. Öbek yapısını düzenleyin, ağacı önizleyin ve ölçeklenebilir SVG olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ vẽ cây cú pháp",
+        description:
+          "Vẽ cây cú pháp từ ký pháp ngoặc vuông hoặc ngoặc tròn có nhãn. Chỉnh sửa cấu trúc cụm từ, xem trước cây cú pháp thành phần và tải ảnh vectơ SVG xuống.",
+      },
+      "zh-CN": {
+        name: "句法树生成器",
+        description:
+          "通过带标签的方括号或圆括号绘制句法树。编辑短语结构、预览成分句法树，并下载可缩放的 SVG 图片。",
+      },
+      "zh-TW": {
+        name: "句法樹產生器",
+        description:
+          "透過帶標籤的方括號或圓括號繪製句法樹。編輯詞組結構、預覽成分句法樹，並下載可縮放的 SVG 圖片。",
+      },
+    },
+  },
+  {
     slug: "tcx-viewer",
     category: "geo",
     icon: "route",

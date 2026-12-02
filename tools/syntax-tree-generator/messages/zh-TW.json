@@ -1,0 +1,17 @@
+{
+  "notation": "括號表示法",
+  "placeholder": "[S [NP [Det The] [N cat]] [VP [V slept]]]",
+  "example": "載入範例",
+  "clear": "清除文字",
+  "preview": "句法樹",
+  "empty": "輸入帶標籤的樹狀結構，即可在此查看圖示。",
+  "download": "下載 SVG",
+  "location": "第 {line} 行，第 {column} 欄",
+  "errors": {
+    "missingLabel": "請在左括號後新增標籤。",
+    "unclosed": "請閉合在此開始的括號群組。",
+    "wrongClose": "請使用與此群組相符的右括號。",
+    "unexpectedClose": "請移除這個右括號，或補上對應的左括號。",
+    "extraContent": "請將整棵樹放在一對最外層括號內。"
+  }
+}

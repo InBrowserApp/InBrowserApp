@@ -1,0 +1,17 @@
+{
+  "notation": "Parentesnotasjon",
+  "placeholder": "[S [NP [Det The] [N cat]] [VP [V slept]]]",
+  "example": "Last inn eksempel",
+  "clear": "Slett tekst",
+  "preview": "Syntakstre",
+  "empty": "Skriv inn et tre med etiketter for å se diagrammet her.",
+  "download": "Last ned SVG",
+  "location": "Linje {line}, kolonne {column}",
+  "errors": {
+    "missingLabel": "Legg til en etikett etter åpningsparentesen.",
+    "unclosed": "Avslutt gruppen som begynner her med en parentes.",
+    "wrongClose": "Bruk en sluttparentes som passer til gruppens åpningsparentes.",
+    "unexpectedClose": "Fjern denne sluttparentesen eller legg til den tilhørende åpningsparentesen.",
+    "extraContent": "Sett hele treet innenfor ett par ytre parenteser."
+  }
+}
