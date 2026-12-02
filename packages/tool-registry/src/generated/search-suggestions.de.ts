@@ -2618,6 +2618,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-pdf-owner-password",
   },
   {
+    category: "pdf",
+    name: "PDF-Seitengröße ändern",
+    slug: "resize-pdf-pages",
+  },
+  {
     category: "network",
     name: "Reverse-IP-Lookup",
     slug: "reverse-ip-lookup",

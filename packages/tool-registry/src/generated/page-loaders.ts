@@ -651,6 +651,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "regex-tester-replacer": () => import("@tool/regex-tester-replacer/page"),
   "remove-pdf-owner-password": () =>
     import("@tool/remove-pdf-owner-password/page"),
+  "resize-pdf-pages": () => import("@tool/resize-pdf-pages/page"),
   "reverse-ip-lookup": () => import("@tool/reverse-ip-lookup/page"),
   "rich-text-cleaner": () => import("@tool/rich-text-cleaner/page"),
   "ripemd128-hash-text-or-file": () =>

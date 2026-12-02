@@ -48118,6 +48118,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "resize-pdf-pages",
+    language: "ar",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "de",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "en",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "es",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "fr",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "he",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "hi",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "id",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "it",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "ja",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "ko",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "ms",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "nl",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "no",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "pl",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "pt",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "ru",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "sv",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "th",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "tr",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "vi",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "zh-CN",
+  },
+  {
+    slug: "resize-pdf-pages",
+    language: "zh-TW",
+  },
+  {
     slug: "reverse-ip-lookup",
     language: "ar",
   },

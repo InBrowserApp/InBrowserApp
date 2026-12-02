@@ -67012,6 +67012,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "resize-pdf-pages",
+    category: "pdf",
+    icon: "ruler",
+    tags: [
+      "pdf",
+      "resize",
+      "page size",
+      "paper size",
+      "a4",
+      "letter",
+      "printing",
+    ],
+    locales: {
+      ar: {
+        name: "تغيير مقاس صفحات PDF",
+        description:
+          "غيّر مقاس صفحات PDF إلى A4 أو Letter أو Legal أو مقاس مخصّص. عاين ملاءمة الصفحة دون تشويه نسبها، ثم غيّر مقاس صفحة واحدة أو كل الصفحات ونزّل الملف من متصفحك.",
+      },
+      de: {
+        name: "PDF-Seitengröße ändern",
+        description:
+          "Ändere das Seitenformat einer PDF auf A4, Letter, Legal oder eine eigene Größe. Prüfe die proportionale Skalierung, passe eine oder alle Seiten an und lade die PDF im Browser herunter.",
+      },
+      en: {
+        name: "Resize PDF Pages",
+        description:
+          "Change PDF page size to A4, Letter, Legal, or a custom size. Preview the proportional fit, resize one or all pages, and download the PDF in your browser.",
+      },
+      es: {
+        name: "Cambiar el tamaño de las páginas PDF",
+        description:
+          "Cambia el tamaño de las páginas de un PDF a A4, Carta, Legal o un formato personalizado. Comprueba el ajuste proporcional, cambia una página o todas y descarga el PDF desde tu navegador.",
+      },
+      fr: {
+        name: "Modifier la taille des pages d’un PDF",
+        description:
+          "Redimensionnez les pages d’un PDF au format A4, Letter, Legal ou selon vos dimensions. Vérifiez l’ajustement proportionnel, modifiez une ou plusieurs pages et téléchargez le PDF depuis votre navigateur.",
+      },
+      he: {
+        name: "שינוי גודל עמודי PDF",
+        description:
+          "התאימו את גודל עמודי ה־PDF ל־A4, ל־Letter, ל־Legal או למידות לפי בחירה. בדקו בתצוגה מקדימה איך העמוד משתלב תוך שמירה על יחס המידות, החילו את הגודל על עמוד אחד או על כולם והורידו את הקובץ מהדפדפן.",
+      },
+      hi: {
+        name: "PDF पेज का आकार बदलें",
+        description:
+          "PDF के पेजों का आकार A4, Letter, Legal या अपनी माप के अनुसार बदलें। देखें कि पेज नए आकार में अपने अनुपात के साथ कैसे फ़िट होगा। बदलाव एक या सभी पेजों पर लागू करें और ब्राउज़र में PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Ubah Ukuran Halaman PDF",
+        description:
+          "Ubah ukuran halaman PDF ke A4, Letter, Legal, atau ukuran sendiri. Lihat pratinjau yang mempertahankan proporsi halaman, ubah satu atau semua halaman, lalu unduh PDF dari browser.",
+      },
+      it: {
+        name: "Ridimensiona le pagine PDF",
+        description:
+          "Ridimensiona le pagine di un PDF in formato A4, Letter, Legal o personalizzato. Controlla l’adattamento proporzionale, ridimensiona una pagina o tutte e scarica il PDF dal browser.",
+      },
+      ja: {
+        name: "PDFのページサイズを変更",
+        description:
+          "PDFの用紙サイズをA4、レター、リーガル、または任意のサイズに変更できます。縦横比を保った仕上がりをプレビューし、1ページまたは全ページを変更して、ブラウザーでPDFをダウンロードできます。",
+      },
+      ko: {
+        name: "PDF 페이지 크기 변경",
+        description:
+          "PDF 페이지를 A4, Letter, Legal 또는 사용자 지정 크기로 변경하세요. 원본 비율을 유지한 배치를 미리 보고, 한 페이지나 모든 페이지에 적용한 뒤 브라우저에서 PDF를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Ubah Saiz Halaman PDF",
+        description:
+          "Ubah saiz halaman PDF kepada A4, Letter, Legal atau saiz tersuai. Pratonton halaman dengan nisbah asal dikekalkan, ubah satu atau semua halaman dan muat turun PDF dalam pelayar.",
+      },
+      nl: {
+        name: "PDF-paginaformaat wijzigen",
+        description:
+          "Wijzig het paginaformaat van je PDF naar A4, Letter, Legal of een aangepast formaat. Bekijk het resultaat van evenredig schalen, pas een of alle pagina’s aan en download de PDF in je browser.",
+      },
+      no: {
+        name: "Endre sidestørrelse i PDF",
+        description:
+          "Endre sidestørrelsen i en PDF til A4, Letter, Legal eller et eget format. Forhåndsvis den proporsjonale skaleringen, tilpass én eller alle sider og last ned PDF-filen i nettleseren.",
+      },
+      pl: {
+        name: "Zmień rozmiar stron PDF",
+        description:
+          "Zmień format stron PDF na A4, Letter, Legal lub własny. Sprawdź w podglądzie, jak strony zmieszczą się na papierze z zachowaniem proporcji. Zmień rozmiar jednej lub wszystkich stron i pobierz PDF w przeglądarce.",
+      },
+      pt: {
+        name: "Alterar tamanho das páginas do PDF",
+        description:
+          "Mude o tamanho das páginas do PDF para A4, Carta, Legal ou um formato personalizado. Confira o ajuste proporcional, altere uma página ou todas e baixe o PDF no navegador.",
+      },
+      ru: {
+        name: "Изменить размер страниц PDF",
+        description:
+          "Измените формат страниц PDF на A4, Letter, Legal или укажите свои размеры. Проверьте размещение содержимого с сохранением пропорций, примените размер к одной или всем страницам и скачайте PDF в браузере.",
+      },
+      sv: {
+        name: "Ändra sidstorlek i PDF",
+        description:
+          "Ändra sidstorleken i en PDF till A4, Letter, Legal eller ett eget format. Förhandsgranska den proportionella skalningen, ändra en eller alla sidor och ladda ner PDF-filen i webbläsaren.",
+      },
+      th: {
+        name: "ปรับขนาดหน้า PDF",
+        description:
+          "เปลี่ยนขนาดหน้า PDF เป็น A4, Letter, Legal หรือขนาดที่กำหนดเอง ดูตัวอย่างที่คงสัดส่วนเดิม ปรับขนาดทีละหน้าหรือทุกหน้า แล้วดาวน์โหลด PDF ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "PDF Sayfa Boyutunu Değiştir",
+        description:
+          "PDF sayfalarının boyutunu A4, Letter, Legal veya özel bir ölçüye ayarlayın. İçeriğin orantılı olarak nasıl sığdığını önizleyin, boyutu bir sayfaya veya tüm sayfalara uygulayın ve PDF’yi tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Đổi kích thước trang PDF",
+        description:
+          "Đổi kích thước trang PDF thành khổ A4, Letter, Legal hoặc kích thước tùy chỉnh. Xem trước bố cục giữ nguyên tỷ lệ, áp dụng cho một trang hoặc tất cả các trang rồi tải PDF ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "调整 PDF 页面大小",
+        description:
+          "将 PDF 页面调整为 A4、Letter、Legal 或自定义纸张尺寸。预览等比缩放的效果，调整单页或所有页面，再在浏览器中下载新的 PDF。",
+      },
+      "zh-TW": {
+        name: "調整 PDF 頁面大小",
+        description:
+          "將 PDF 頁面改為 A4、Letter、Legal 或自訂的紙張尺寸。在瀏覽器中預覽等比例縮放的效果，調整單頁或所有頁面，並下載新的 PDF。",
+      },
+    },
+  },
+  {
     slug: "reverse-ip-lookup",
     category: "network",
     icon: "network",
