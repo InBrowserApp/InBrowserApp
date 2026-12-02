@@ -3483,6 +3483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vcf-merger",
   },
   {
+    category: "pdf",
+    name: "Verifiera digitala PDF-signaturer",
+    slug: "verify-pdf-signatures",
+  },
+  {
     category: "video",
     name: "Ta bort eller byt ljud i en video",
     slug: "video-audio-editor",

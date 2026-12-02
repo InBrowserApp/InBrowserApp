@@ -89294,6 +89294,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "verify-pdf-signatures",
+    category: "pdf",
+    icon: "file-check",
+    tags: [
+      "pdf",
+      "digital signature",
+      "verify",
+      "validate",
+      "certificate",
+      "timestamp",
+      "pades",
+      "integrity",
+    ],
+    locales: {
+      ar: {
+        name: "التحقّق من التوقيعات الرقمية في PDF",
+        description:
+          "افحص التوقيعات الرقمية في ملفات PDF من متصفحك. تحقّق من سلامة المحتوى الموقّع، واطّلع على التغييرات بعد التوقيع وتفاصيل الشهادات المضمّنة.",
+      },
+      de: {
+        name: "Digitale PDF-Signaturen prüfen",
+        description:
+          "Prüfe digitale Signaturen in einer PDF direkt im Browser. Erkenne, ob der signierte Inhalt übereinstimmt und ob später Änderungen erfolgt sind. Sieh dir die eingebetteten Zertifikate an.",
+      },
+      en: {
+        name: "Verify PDF Digital Signatures",
+        description:
+          "Check PDF digital signatures in your browser. See whether the signed content matches, detect changes after signing, and inspect the embedded certificates.",
+      },
+      es: {
+        name: "Verificar firmas digitales en PDF",
+        description:
+          "Comprueba las firmas digitales de un PDF en tu navegador. Verifica la integridad del contenido firmado, detecta cambios posteriores a la firma y consulta los certificados incluidos.",
+      },
+      fr: {
+        name: "Vérifier les signatures numériques d’un PDF",
+        description:
+          "Vérifiez les signatures numériques d’un PDF dans votre navigateur. Contrôlez l’intégrité du contenu signé, repérez les modifications après signature et consultez les certificats intégrés.",
+      },
+      he: {
+        name: "אימות חתימות דיגיטליות בקובצי PDF",
+        description:
+          "בדקו חתימות דיגיטליות בקובצי PDF בדפדפן. ראו אם התוכן החתום תואם לחתימה, אם נוספו שינויים לאחר החתימה ומהם פרטי האישורים המוטמעים.",
+      },
+      hi: {
+        name: "PDF के डिजिटल हस्ताक्षर जाँचें",
+        description:
+          "अपने ब्राउज़र में PDF के डिजिटल हस्ताक्षर जाँचें। देखें कि हस्ताक्षर सामग्री से मेल खाता है या नहीं, हस्ताक्षर के बाद के बदलाव ढूँढें और फ़ाइल में मौजूद सर्टिफ़िकेट देखें।",
+      },
+      id: {
+        name: "Verifikasi Tanda Tangan Digital PDF",
+        description:
+          "Periksa tanda tangan digital PDF di browser. Lihat apakah konten yang ditandatangani masih cocok dengan tanda tangan, temukan perubahan setelah penandatanganan, dan lihat sertifikat yang tertanam.",
+      },
+      it: {
+        name: "Verifica firme digitali PDF",
+        description:
+          "Controlla le firme digitali di un PDF nel browser. Verifica l’integrità del contenuto firmato, individua le modifiche successive alla firma e consulta i certificati incorporati.",
+      },
+      ja: {
+        name: "PDFのデジタル署名を検証",
+        description:
+          "ブラウザーでPDFのデジタル署名を検証します。署名された内容が一致するか、署名後に変更があったかを確認し、埋め込まれた証明書を調べられます。",
+      },
+      ko: {
+        name: "PDF 디지털 서명 검증",
+        description:
+          "브라우저에서 PDF 디지털 서명을 검증하세요. 서명된 내용의 무결성과 서명 후 변경 사항을 확인하고 내장 인증서의 정보를 살펴볼 수 있습니다.",
+      },
+      ms: {
+        name: "Semak Tandatangan Digital PDF",
+        description:
+          "Semak tandatangan digital PDF dalam pelayar. Lihat sama ada kandungan sepadan dengan tandatangan, kesan perubahan selepas ditandatangani dan periksa sijil terbenam.",
+      },
+      nl: {
+        name: "Digitale PDF-handtekeningen verifiëren",
+        description:
+          "Controleer digitale handtekeningen in een PDF in je browser. Bekijk of de ondertekende inhoud overeenkomt, spoor wijzigingen na ondertekening op en bekijk de ingesloten certificaten.",
+      },
+      no: {
+        name: "Kontroller digitale PDF-signaturer",
+        description:
+          "Kontroller digitale signaturer i en PDF i nettleseren. Se om det signerte innholdet stemmer, finn endringer etter signering og undersøk de innebygde sertifikatene.",
+      },
+      pl: {
+        name: "Sprawdź podpisy cyfrowe w PDF",
+        description:
+          "Sprawdź podpisy cyfrowe w PDF bezpośrednio w przeglądarce. Zobacz, czy podpis odpowiada treści, wykryj zmiany po podpisaniu i przejrzyj osadzone certyfikaty.",
+      },
+      pt: {
+        name: "Verificar assinaturas digitais em PDF",
+        description:
+          "Confira as assinaturas digitais de um PDF no navegador. Verifique a integridade do conteúdo assinado, detecte alterações após a assinatura e consulte os certificados incorporados.",
+      },
+      ru: {
+        name: "Проверить цифровые подписи PDF",
+        description:
+          "Проверьте цифровые подписи PDF в браузере. Сверьте подписанное содержимое, найдите изменения после подписания и просмотрите встроенные сертификаты.",
+      },
+      sv: {
+        name: "Verifiera digitala PDF-signaturer",
+        description:
+          "Kontrollera digitala signaturer i en PDF i webbläsaren. Se om det signerade innehållet stämmer, upptäck ändringar efter signering och granska inbäddade certifikat.",
+      },
+      th: {
+        name: "ตรวจสอบลายเซ็นดิจิทัลใน PDF",
+        description:
+          "ตรวจสอบลายเซ็นดิจิทัลใน PDF ผ่านเบราว์เซอร์ ดูว่าเนื้อหาตรงกับลายเซ็นหรือไม่ ตรวจการเปลี่ยนแปลงหลังลงนาม และดูใบรับรองที่ฝังในไฟล์",
+      },
+      tr: {
+        name: "PDF Dijital İmzalarını Doğrula",
+        description:
+          "PDF dijital imzalarını tarayıcınızda doğrulayın. İmzalanan içeriğin imzayla eşleşip eşleşmediğini görün, imzadan sonraki değişiklikleri bulun ve gömülü sertifikaları inceleyin.",
+      },
+      vi: {
+        name: "Xác minh chữ ký số trong PDF",
+        description:
+          "Kiểm tra chữ ký số trong PDF ngay trong trình duyệt. Xem nội dung đã ký có khớp không, phát hiện thay đổi sau khi ký và kiểm tra chứng thư số nhúng trong tệp.",
+      },
+      "zh-CN": {
+        name: "验证 PDF 数字签名",
+        description:
+          "在浏览器中验证 PDF 数字签名。检查签名与已签署内容是否匹配、签署后是否有更改，并查看嵌入的证书。",
+      },
+      "zh-TW": {
+        name: "驗證 PDF 數位簽章",
+        description:
+          "在瀏覽器中驗證 PDF 數位簽章。確認簽章與已簽署內容是否相符、簽署後是否有變更，並查看內嵌的憑證。",
+      },
+    },
+  },
+  {
     slug: "video-audio-editor",
     category: "video",
     icon: "volume-x",

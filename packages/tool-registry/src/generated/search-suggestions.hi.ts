@@ -3483,6 +3483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vcf-merger",
   },
   {
+    category: "pdf",
+    name: "PDF के डिजिटल हस्ताक्षर जाँचें",
+    slug: "verify-pdf-signatures",
+  },
+  {
     category: "video",
     name: "वीडियो का ऑडियो हटाएँ या बदलें",
     slug: "video-audio-editor",

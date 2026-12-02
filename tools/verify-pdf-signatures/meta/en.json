@@ -1,0 +1,4 @@
+{
+  "name": "Verify PDF Digital Signatures",
+  "description": "Check PDF digital signatures in your browser. See whether the signed content matches, detect changes after signing, and inspect the embedded certificates."
+}

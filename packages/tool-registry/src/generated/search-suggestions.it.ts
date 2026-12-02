@@ -3483,6 +3483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vcf-merger",
   },
   {
+    category: "pdf",
+    name: "Verifica firme digitali PDF",
+    slug: "verify-pdf-signatures",
+  },
+  {
     category: "video",
     name: "Rimuovi o sostituisci l’audio di un video",
     slug: "video-audio-editor",

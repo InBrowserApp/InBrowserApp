@@ -3483,6 +3483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vcf-merger",
   },
   {
+    category: "pdf",
+    name: "PDF Dijital İmzalarını Doğrula",
+    slug: "verify-pdf-signatures",
+  },
+  {
     category: "video",
     name: "Video Sesini Kaldırma veya Değiştirme",
     slug: "video-audio-editor",

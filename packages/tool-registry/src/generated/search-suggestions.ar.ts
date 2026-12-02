@@ -3483,6 +3483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vcf-merger",
   },
   {
+    category: "pdf",
+    name: "التحقّق من التوقيعات الرقمية في PDF",
+    slug: "verify-pdf-signatures",
+  },
+  {
     category: "video",
     name: "إزالة صوت الفيديو أو استبداله",
     slug: "video-audio-editor",

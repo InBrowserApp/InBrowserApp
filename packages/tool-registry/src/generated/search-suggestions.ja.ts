@@ -3483,6 +3483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vcf-merger",
   },
   {
+    category: "pdf",
+    name: "PDFのデジタル署名を検証",
+    slug: "verify-pdf-signatures",
+  },
+  {
     category: "video",
     name: "動画の音声を削除・差し替え",
     slug: "video-audio-editor",

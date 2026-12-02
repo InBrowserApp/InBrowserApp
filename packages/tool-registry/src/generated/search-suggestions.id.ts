@@ -3483,6 +3483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vcf-merger",
   },
   {
+    category: "pdf",
+    name: "Verifikasi Tanda Tangan Digital PDF",
+    slug: "verify-pdf-signatures",
+  },
+  {
     category: "video",
     name: "Hapus atau Ganti Audio pada Video",
     slug: "video-audio-editor",

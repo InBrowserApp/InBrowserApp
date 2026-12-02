@@ -1,0 +1,4 @@
+{
+  "name": "Vérifier les signatures numériques d’un PDF",
+  "description": "Vérifiez les signatures numériques d’un PDF dans votre navigateur. Contrôlez l’intégrité du contenu signé, repérez les modifications après signature et consultez les certificats intégrés."
+}

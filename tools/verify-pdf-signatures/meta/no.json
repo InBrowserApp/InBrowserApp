@@ -1,0 +1,4 @@
+{
+  "name": "Kontroller digitale PDF-signaturer",
+  "description": "Kontroller digitale signaturer i en PDF i nettleseren. Se om det signerte innholdet stemmer, finn endringer etter signering og undersøk de innebygde sertifikatene."
+}
