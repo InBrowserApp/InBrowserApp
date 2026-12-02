@@ -38,7 +38,7 @@ function Differences({
           <span className={removedStyle}>{m.removed}</span>
         </div>
         <div
-          className="leading-relaxed wrap-anywhere whitespace-pre-wrap [unicode-bidi:plaintext]"
+          className="leading-relaxed wrap-anywhere whitespace-pre-wrap [unicode-bidi:plaintext] [&>del+ins]:ms-1 [&>ins+del]:ms-1"
           dir="auto"
         >
           {parts.map(({ added, removed, value }, index) => {
@@ -121,18 +121,20 @@ export default function Client({ messages: m }: { messages: Messages }) {
             <section
               key={side}
               aria-label={heading}
-              className="min-w-0 space-y-2"
+              className="flex min-w-0 flex-col gap-2"
             >
               <h2 className="text-sm font-medium">{heading}</h2>
-              <FileDropPicker
-                name={files[side]?.name ?? ""}
-                compactName
-                accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-                formats=".docx"
-                icon={FileText}
-                labels={m}
-                onFile={(file) => selectFile(side, file)}
-              />
+              <div className="flex-1">
+                <FileDropPicker
+                  name={files[side]?.name ?? ""}
+                  compactName
+                  accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+                  formats=".docx"
+                  icon={FileText}
+                  labels={m}
+                  onFile={(file) => selectFile(side, file)}
+                />
+              </div>
             </section>
           )
         })}
