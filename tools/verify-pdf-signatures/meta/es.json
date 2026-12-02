@@ -1,0 +1,4 @@
+{
+  "name": "Verificar firmas digitales en PDF",
+  "description": "Comprueba las firmas digitales de un PDF en tu navegador. Verifica la integridad del contenido firmado, detecta cambios posteriores a la firma y consulta los certificados incluidos."
+}

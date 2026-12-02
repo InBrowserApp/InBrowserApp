@@ -3478,6 +3478,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vcf-merger",
   },
   {
+    category: "pdf",
+    name: "驗證 PDF 數位簽章",
+    slug: "verify-pdf-signatures",
+  },
+  {
     category: "video",
     name: "移除或替換影片音訊",
     slug: "video-audio-editor",

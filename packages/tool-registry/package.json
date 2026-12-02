@@ -702,6 +702,7 @@
     "@tool/vcard-csv-converter": "workspace:*",
     "@tool/vcard-generator": "workspace:*",
     "@tool/vcf-merger": "workspace:*",
+    "@tool/verify-pdf-signatures": "workspace:*",
     "@tool/video-audio-editor": "workspace:*",
     "@tool/video-audio-extractor": "workspace:*",
     "@tool/video-compressor": "workspace:*",

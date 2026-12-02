@@ -1,0 +1,4 @@
+{
+  "name": "Digitale PDF-Signaturen prüfen",
+  "description": "Prüfe digitale Signaturen in einer PDF direkt im Browser. Erkenne, ob der signierte Inhalt übereinstimmt und ob später Änderungen erfolgt sind. Sieh dir die eingebetteten Zertifikate an."
+}

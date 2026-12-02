@@ -1,0 +1,4 @@
+{
+  "name": "Xác minh chữ ký số trong PDF",
+  "description": "Kiểm tra chữ ký số trong PDF ngay trong trình duyệt. Xem nội dung đã ký có khớp không, phát hiện thay đổi sau khi ký và kiểm tra chứng thư số nhúng trong tệp."
+}

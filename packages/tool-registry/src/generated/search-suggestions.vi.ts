@@ -3478,6 +3478,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vcf-merger",
   },
   {
+    category: "pdf",
+    name: "Xác minh chữ ký số trong PDF",
+    slug: "verify-pdf-signatures",
+  },
+  {
     category: "video",
     name: "Tắt tiếng hoặc thay âm thanh video",
     slug: "video-audio-editor",

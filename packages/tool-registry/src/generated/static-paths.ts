@@ -63942,6 +63942,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "verify-pdf-signatures",
+    language: "ar",
+  },
+  {
+    slug: "verify-pdf-signatures",
+    language: "de",
+  },
+  {
+    slug: "verify-pdf-signatures",
+    language: "en",
+  },
+  {
+    slug: "verify-pdf-signatures",
+    language: "es",
+  },
+  {
+    slug: "verify-pdf-signatures",
+    language: "fr",
+  },
+  {
+    slug: "verify-pdf-signatures",
+    language: "he",
+  },
+  {
+    slug: "verify-pdf-signatures",
+    language: "hi",
+  },
+  {
+    slug: "verify-pdf-signatures",
+    language: "id",
+  },
+  {
+    slug: "verify-pdf-signatures",
+    language: "it",
+  },
+  {
+    slug: "verify-pdf-signatures",
+    language: "ja",
+  },
+  {
+    slug: "verify-pdf-signatures",
+    language: "ko",
+  },
+  {
+    slug: "verify-pdf-signatures",
+    language: "ms",
+  },
+  {
+    slug: "verify-pdf-signatures",
+    language: "nl",
+  },
+  {
+    slug: "verify-pdf-signatures",
+    language: "no",
+  },
+  {
+    slug: "verify-pdf-signatures",
+    language: "pl",
+  },
+  {
+    slug: "verify-pdf-signatures",
+    language: "pt",
+  },
+  {
+    slug: "verify-pdf-signatures",
+    language: "ru",
+  },
+  {
+    slug: "verify-pdf-signatures",
+    language: "sv",
+  },
+  {
+    slug: "verify-pdf-signatures",
+    language: "th",
+  },
+  {
+    slug: "verify-pdf-signatures",
+    language: "tr",
+  },
+  {
+    slug: "verify-pdf-signatures",
+    language: "vi",
+  },
+  {
+    slug: "verify-pdf-signatures",
+    language: "zh-CN",
+  },
+  {
+    slug: "verify-pdf-signatures",
+    language: "zh-TW",
+  },
+  {
     slug: "video-audio-editor",
     language: "ar",
   },
