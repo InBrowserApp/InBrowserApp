@@ -2574,6 +2574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "PPT-naar-PPTX-converter",
+    slug: "ppt-to-pptx-converter",
+  },
+  {
+    category: "document",
     name: "PPT- en DPS-viewer",
     slug: "ppt-viewer",
   },

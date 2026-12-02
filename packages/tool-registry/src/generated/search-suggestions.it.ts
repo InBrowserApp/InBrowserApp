@@ -2574,6 +2574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Convertitore da PPT a PPTX",
+    slug: "ppt-to-pptx-converter",
+  },
+  {
+    category: "document",
     name: "Visualizzatore PPT e DPS",
     slug: "ppt-viewer",
   },

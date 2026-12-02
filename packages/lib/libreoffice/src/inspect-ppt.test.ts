@@ -1,5 +1,6 @@
 import { expect, test } from "vitest"
-import { inspect } from "./inspect"
+import { utils, write } from "cfb"
+import { inspectLegacyPresentation } from "./inspect-ppt"
 
 const join = (...parts: Uint8Array[]) => {
   const output = new Uint8Array(
@@ -108,7 +109,15 @@ function fixture(
   }
 }
 function run(source: ReturnType<typeof fixture>) {
-  return inspect(source.document, source.current, source.pictures)
+  const container = utils.cfb_new()
+  utils.cfb_add(container, "PowerPoint Document", source.document)
+  utils.cfb_add(container, "Current User", source.current)
+  if (source.pictures.length)
+    utils.cfb_add(container, "Pictures", source.pictures)
+  const input = Uint8Array.from(
+    write(container, { type: "array" }) as Uint8Array
+  ).buffer
+  return inspectLegacyPresentation(input)
 }
 function set(source: Uint8Array, offset: number, value: number) {
   new DataView(source.buffer).setUint32(offset, value, true)
@@ -151,9 +160,9 @@ test("rejects damaged record lengths and incomplete property lists", () => {
   // The property atom advertises two entries but contains only one.
   set(truncated.document, truncated.slideOffset + 16, (0xf00b << 16) | (2 << 4))
   expect(() => run(truncated)).toThrow("invalid")
-  expect(() =>
-    inspect(source.document, new Uint8Array(), source.pictures)
-  ).toThrow("invalid")
+  const partial = fixture()
+  partial.current = new Uint8Array()
+  expect(() => run(partial)).toThrow("invalid")
 })
 test("rejects invalid current edits, unsupported directories and missing live objects", () => {
   const wrongEdit = fixture()
@@ -189,5 +198,5 @@ test("resolves the latest saved persist map and rejects cyclic edit histories", 
 test("keeps native vector picture records for the office renderer", () => {
   const result = run(fixture({ imageType: 0xf01a, imageLength: 50 }))
   expect(result.pages).toBe(1)
-  expect(result.images).toEqual([])
+  expect(result.images).toMatchObject([{ type: 0xf01a }])
 })

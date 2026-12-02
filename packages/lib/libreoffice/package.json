@@ -6,12 +6,14 @@
   "exports": {
     "./convert-editable": "./src/convert-editable.ts",
     "./fonts": "./src/font-assets.ts",
+    "./inspect-ppt": "./src/inspect-ppt.ts",
     "./load-assets": "./src/load-assets.ts",
     "./scripts": "./src/scripts.ts"
   },
   "dependencies": {
     "@matbee/libreoffice-converter": "catalog:",
-    "@workspace/legacy-doc": "workspace:*"
+    "@workspace/legacy-doc": "workspace:*",
+    "cfb": "catalog:"
   },
   "devDependencies": {
     "vitest": "catalog:"

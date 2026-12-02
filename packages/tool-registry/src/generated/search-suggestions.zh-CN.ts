@@ -2574,6 +2574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "PPT 转 PPTX 转换器",
+    slug: "ppt-to-pptx-converter",
+  },
+  {
+    category: "document",
     name: "PPT 和 DPS 查看器",
     slug: "ppt-viewer",
   },

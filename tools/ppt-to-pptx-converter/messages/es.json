@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Elegir archivo PPT",
+  "changeFile": "Cambiar archivo",
+  "dropHint": "O arrástralo aquí",
+  "convert": "Convertir a PPTX",
+  "download": "Descargar PPTX",
+  "cancel": "Cancelar",
+  "opening": "Abriendo la presentación…",
+  "engineLoading": "Cargando el motor de conversión…",
+  "converting": "Convirtiendo a PPTX…",
+  "invalid": "No se pudo convertir la presentación. Elige un archivo .ppt válido de PowerPoint 97–2003.",
+  "protected": "Esta presentación requiere una contraseña para abrirse. Guarda primero una copia sin cifrar.",
+  "unsupported": "Este archivo usa un formato incompatible o incluye elementos vinculados. Guarda una copia local como .ppt de PowerPoint 97–2003 y vuelve a intentarlo.",
+  "resource": "El navegador se quedó sin memoria al convertir el archivo. Prueba con una presentación más pequeña.",
+  "engineUnavailable": "No se pudo cargar el conversor. Prueba a recargar la página en un navegador actualizado."
+}

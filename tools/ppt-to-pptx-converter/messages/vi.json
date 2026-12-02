@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Chọn tệp PPT",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Hoặc thả tệp vào đây",
+  "convert": "Chuyển sang PPTX",
+  "download": "Tải PPTX xuống",
+  "cancel": "Hủy",
+  "opening": "Đang mở bản trình bày…",
+  "engineLoading": "Đang tải bộ chuyển đổi…",
+  "converting": "Đang chuyển sang PPTX…",
+  "invalid": "Không chuyển đổi được bản trình bày này. Hãy chọn tệp .ppt hợp lệ của PowerPoint 97–2003.",
+  "protected": "Bản trình bày này cần mật khẩu để mở. Trước tiên, hãy lưu bản sao không mã hóa.",
+  "unsupported": "Tệp này dùng định dạng hoặc nội dung liên kết chưa được hỗ trợ. Hãy lưu bản sao .ppt ở định dạng PowerPoint 97–2003 trên thiết bị rồi thử lại.",
+  "resource": "Trình duyệt đã hết bộ nhớ trong khi chuyển đổi tệp. Hãy thử bản trình bày nhỏ hơn.",
+  "engineUnavailable": "Không tải được bộ chuyển đổi. Hãy thử tải lại trang bằng trình duyệt phiên bản mới."
+}

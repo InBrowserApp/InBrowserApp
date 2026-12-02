@@ -1,0 +1,16 @@
+{
+  "chooseFile": "PPT-bestand kiezen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "Of sleep het bestand hierheen",
+  "convert": "Omzetten naar PPTX",
+  "download": "PPTX downloaden",
+  "cancel": "Annuleren",
+  "opening": "Presentatie openen…",
+  "engineLoading": "Converter laden…",
+  "converting": "Omzetten naar PPTX…",
+  "invalid": "Deze presentatie kon niet worden omgezet. Kies een geldig .ppt-bestand van PowerPoint 97–2003.",
+  "protected": "Om deze presentatie te openen is een wachtwoord nodig. Sla eerst een onversleutelde kopie op.",
+  "unsupported": "Dit bestand gebruikt een niet-ondersteund formaat of gekoppelde inhoud. Sla een lokale .ppt-kopie op in PowerPoint 97–2003-formaat en probeer het opnieuw.",
+  "resource": "Je browser had tijdens het omzetten te weinig geheugen. Probeer een kleinere presentatie.",
+  "engineUnavailable": "De converter kon niet worden geladen. Probeer de pagina opnieuw te laden in een recente browser."
+}

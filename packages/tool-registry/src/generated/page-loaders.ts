@@ -644,6 +644,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/polygon-area-perimeter-calculator/page"),
   "port-number-lookup": () => import("@tool/port-number-lookup/page"),
   "ppt-to-pdf-converter": () => import("@tool/ppt-to-pdf-converter/page"),
+  "ppt-to-pptx-converter": () => import("@tool/ppt-to-pptx-converter/page"),
   "ppt-viewer": () => import("@tool/ppt-viewer/page"),
   "pptx-compressor": () => import("@tool/pptx-compressor/page"),
   "pptx-to-image-converter": () => import("@tool/pptx-to-image-converter/page"),

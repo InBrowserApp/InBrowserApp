@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Välj en PPT-fil",
+  "changeFile": "Byt fil",
+  "dropHint": "Eller släpp filen här",
+  "convert": "Konvertera till PPTX",
+  "download": "Ladda ner PPTX",
+  "cancel": "Avbryt",
+  "opening": "Öppnar presentationen…",
+  "engineLoading": "Laddar konverteraren…",
+  "converting": "Konverterar till PPTX…",
+  "invalid": "Det gick inte att konvertera presentationen. Välj en giltig .ppt-fil från PowerPoint 97–2003.",
+  "protected": "Presentationen kräver ett lösenord. Spara en okrypterad kopia först.",
+  "unsupported": "Filen använder ett format som inte stöds eller innehåller länkat innehåll. Spara en lokal .ppt-kopia i PowerPoint 97–2003-format och försök igen.",
+  "resource": "Webbläsaren hade inte tillräckligt med minne för att konvertera filen. Prova en mindre presentation.",
+  "engineUnavailable": "Det gick inte att ladda konverteraren. Prova att ladda om sidan i en aktuell webbläsare."
+}

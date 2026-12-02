@@ -1,0 +1,16 @@
+{
+  "chooseFile": "选择 PPT 文件",
+  "changeFile": "更换文件",
+  "dropHint": "或将文件拖放到此处",
+  "convert": "转换为 PPTX",
+  "download": "下载 PPTX",
+  "cancel": "取消",
+  "opening": "正在打开演示文稿…",
+  "engineLoading": "正在加载转换引擎…",
+  "converting": "正在转换为 PPTX…",
+  "invalid": "无法转换此演示文稿。请选择有效的 PowerPoint 97–2003 .ppt 文件。",
+  "protected": "此演示文稿需要密码才能打开。请先保存一份未加密的副本。",
+  "unsupported": "此文件使用了不受支持的格式或链接内容。请在本地保存一份 PowerPoint 97–2003 .ppt 副本，然后重试。",
+  "resource": "转换此文件时浏览器内存不足。请尝试较小的演示文稿。",
+  "engineUnavailable": "无法加载转换器。请使用最新版本的浏览器重新加载此页面。"
+}

@@ -8,7 +8,6 @@
     "./page": "./index.astro"
   },
   "dependencies": {
-    "@workspace/libreoffice": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*"
   },

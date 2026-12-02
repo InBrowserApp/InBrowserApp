@@ -1,0 +1,16 @@
+{
+  "chooseFile": "PPT dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Ya da buraya sürükleyip bırakın",
+  "convert": "PPTX’e dönüştür",
+  "download": "PPTX indir",
+  "cancel": "İptal",
+  "opening": "Sunu açılıyor…",
+  "engineLoading": "Dönüştürme motoru yükleniyor…",
+  "converting": "PPTX’e dönüştürülüyor…",
+  "invalid": "Sunu dönüştürülemedi. Geçerli bir PowerPoint 97–2003 .ppt dosyası seçin.",
+  "protected": "Bu sunuyu açmak için parola gerekiyor. Önce şifrelenmemiş bir kopya kaydedin.",
+  "unsupported": "Dosya desteklenmeyen bir biçimde veya bağlantılı içerik barındırıyor. PowerPoint 97–2003 .ppt biçiminde yerel bir kopya kaydedip tekrar deneyin.",
+  "resource": "Bu dosya dönüştürülürken tarayıcınızın belleği yetersiz kaldı. Daha küçük bir sunu deneyin.",
+  "engineUnavailable": "Dönüştürücü yüklenemedi. Sayfayı güncel bir tarayıcıda yeniden yüklemeyi deneyin."
+}

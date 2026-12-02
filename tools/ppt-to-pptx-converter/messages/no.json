@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Velg en PPT-fil",
+  "changeFile": "Bytt fil",
+  "dropHint": "Eller slipp filen her",
+  "convert": "Konverter til PPTX",
+  "download": "Last ned PPTX",
+  "cancel": "Avbryt",
+  "opening": "Åpner presentasjonen …",
+  "engineLoading": "Laster konvertereren …",
+  "converting": "Konverterer til PPTX …",
+  "invalid": "Kunne ikke konvertere presentasjonen. Velg en gyldig .ppt-fil fra PowerPoint 97–2003.",
+  "protected": "Presentasjonen krever et passord for å åpnes. Lagre en ukryptert kopi først.",
+  "unsupported": "Filen bruker et format som ikke støttes, eller inneholder koblet innhold. Lagre en lokal .ppt-kopi i PowerPoint 97–2003-format og prøv på nytt.",
+  "resource": "Nettleseren gikk tom for minne under konverteringen. Prøv en mindre presentasjon.",
+  "engineUnavailable": "Kunne ikke laste konvertereren. Prøv å laste siden på nytt i en oppdatert nettleser."
+}
