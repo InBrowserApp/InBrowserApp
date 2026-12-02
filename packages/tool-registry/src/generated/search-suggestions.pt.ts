@@ -2524,6 +2524,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Converter PDF em tons de cinza",
+    slug: "pdf-to-grayscale",
+  },
+  {
+    category: "pdf",
     name: "Conversor de PDF para imagens",
     slug: "pdf-to-image-converter",
   },

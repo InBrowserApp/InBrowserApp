@@ -2524,6 +2524,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "將 PDF 轉為灰階",
+    slug: "pdf-to-grayscale",
+  },
+  {
+    category: "pdf",
     name: "PDF 轉圖片轉換器",
     slug: "pdf-to-image-converter",
   },

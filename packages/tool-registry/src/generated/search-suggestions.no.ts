@@ -2524,6 +2524,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Konverter PDF til gråtoner",
+    slug: "pdf-to-grayscale",
+  },
+  {
+    category: "pdf",
     name: "PDF-til-bilde-konverter",
     slug: "pdf-to-image-converter",
   },

@@ -2524,6 +2524,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Convertir un PDF en niveaux de gris",
+    slug: "pdf-to-grayscale",
+  },
+  {
+    category: "pdf",
     name: "Convertisseur PDF en images",
     slug: "pdf-to-image-converter",
   },

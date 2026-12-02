@@ -2524,6 +2524,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Konwertuj PDF do skali szarości",
+    slug: "pdf-to-grayscale",
+  },
+  {
+    category: "pdf",
     name: "Konwerter PDF na obrazy",
     slug: "pdf-to-image-converter",
   },

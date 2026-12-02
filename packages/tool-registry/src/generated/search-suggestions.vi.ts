@@ -2524,6 +2524,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Chuyển PDF sang thang độ xám",
+    slug: "pdf-to-grayscale",
+  },
+  {
+    category: "pdf",
     name: "Trình chuyển đổi PDF sang hình ảnh",
     slug: "pdf-to-image-converter",
   },

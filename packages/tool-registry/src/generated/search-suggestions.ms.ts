@@ -2524,6 +2524,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Tukar PDF kepada Skala Kelabu",
+    slug: "pdf-to-grayscale",
+  },
+  {
+    category: "pdf",
     name: "Penukar PDF kepada Imej",
     slug: "pdf-to-image-converter",
   },

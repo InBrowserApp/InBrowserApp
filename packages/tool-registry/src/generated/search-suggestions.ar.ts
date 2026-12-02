@@ -2524,6 +2524,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "تحويل PDF إلى درجات الرمادي",
+    slug: "pdf-to-grayscale",
+  },
+  {
+    category: "pdf",
     name: "محول PDF إلى صور",
     slug: "pdf-to-image-converter",
   },
