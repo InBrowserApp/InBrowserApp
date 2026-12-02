@@ -71,7 +71,7 @@ test("encodes an identified raster tile without changing its bytes and rejects a
       "CREATE TABLE metadata(name TEXT, value TEXT); CREATE TABLE tiles(zoom_level INTEGER, tile_column INTEGER, tile_row INTEGER, tile_data BLOB)"
     )
     archive.run(
-      "INSERT INTO metadata VALUES ('attribution', 'Harbor research')"
+      "INSERT INTO metadata VALUES ('attribution', 'Harbor research'), ('format', 'pbf')"
     )
     const png = new Uint8Array(
       Buffer.from(
@@ -88,9 +88,39 @@ test("encodes an identified raster tile without changing its bytes and rejects a
     })
     expect(await result.getMetadata()).toMatchObject({
       attribution: "Harbor research",
+      format: "png",
     })
     expect(new Uint8Array((await result.getZxy(1, 1, 1))!.data)).toEqual(png)
     archive.run("INSERT INTO tiles VALUES(1, 0, 0, x'ffd8ff')")
+    await expect(convertMBTiles(archive)).rejects.toThrow("unsupported")
+  } finally {
+    archive.close()
+  }
+})
+
+test("keeps minimal layer catalogs and rejects unsupported declared vector formats", async () => {
+  const archive = new SQL.Database(example)
+  try {
+    archive.run("UPDATE metadata SET value = ? WHERE name = 'json'", [
+      JSON.stringify({
+        vector_layers: [{ id: "piers", description: "Harbor piers" }],
+      }),
+    ])
+    const result = reader((await convertMBTiles(archive)).output)
+    expect(await result.getMetadata()).toMatchObject({
+      vector_layers: [{ id: "piers", description: "Harbor piers", fields: {} }],
+    })
+    archive.run("UPDATE metadata SET value = ? WHERE name = 'json'", [
+      JSON.stringify({ vector_layers: [null] }),
+    ])
+    const sampled = reader((await convertMBTiles(archive)).output)
+    expect(await sampled.getMetadata()).toMatchObject({
+      vector_layers: expect.arrayContaining([
+        { id: "piers", fields: {} },
+        { id: "survey_areas", fields: {} },
+      ]),
+    })
+    archive.run("UPDATE metadata SET value = 'mlt' WHERE name = 'format'")
     await expect(convertMBTiles(archive)).rejects.toThrow("unsupported")
   } finally {
     archive.close()

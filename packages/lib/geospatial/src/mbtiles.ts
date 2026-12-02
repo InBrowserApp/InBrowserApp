@@ -24,6 +24,19 @@ function numberList(value: string | undefined) {
   )
 }
 
+export function metadataBounds(metadata: ReadonlyMap<string, string>) {
+  return tileBounds(numberList(metadata.get("bounds")))
+}
+
+export function isMvtFormat(format?: string) {
+  return [
+    "pbf",
+    "mvt",
+    "application/vnd.mapbox-vector-tile",
+    "application/x-protobuf",
+  ].includes(format?.trim().toLowerCase() ?? "")
+}
+
 function lowestZoomBounds(db: Database, zoom: number): TileBounds | undefined {
   const [left, right, bottom, top] =
     db.exec(
@@ -58,7 +71,9 @@ function vectorLayersOf(data: Uint8Array) {
   }
 }
 
-export function rasterFormat(data: Uint8Array): TileFormat | undefined {
+export function rasterFormat(
+  data: Uint8Array
+): Exclude<TileFormat, "MVT" | "MLT"> | undefined {
   if (
     data[0] === 0x89 &&
     data[1] === 0x50 &&
@@ -121,10 +136,7 @@ export function readMetadata(db: Database) {
   return metadata
 }
 
-export function readDetails(
-  db: Database,
-  metadata = readMetadata(db)
-): TileArchiveDetails {
+export function readDetails(db: Database, metadata = readMetadata(db)) {
   const first = db.exec(
     "SELECT tile_data FROM tiles ORDER BY zoom_level LIMIT 1"
   )[0]?.values[0]?.[0]
@@ -144,12 +156,7 @@ export function readDetails(
     throw new MBTilesError("invalid")
 
   const raster = rasterFormat(first)
-  const declaredVector = [
-    "pbf",
-    "mvt",
-    "application/vnd.mapbox-vector-tile",
-    "application/x-protobuf",
-  ].includes(metadata.get("format")?.trim().toLowerCase() ?? "")
+  const declaredVector = isMvtFormat(metadata.get("format"))
   const catalog = raster ? [] : metadataLayers(metadata.get("json"))
   const layers =
     raster || catalog.length ? catalog : sampledLayers(db, minZoom, maxZoom)
@@ -164,12 +171,10 @@ export function readDetails(
     format,
     minZoom,
     maxZoom,
-    bounds:
-      tileBounds(numberList(metadata.get("bounds"))) ??
-      lowestZoomBounds(db, minZoom),
+    bounds: metadataBounds(metadata) ?? lowestZoomBounds(db, minZoom),
     center: tileCenter(numberList(metadata.get("center"))),
     layers,
-  }
+  } satisfies TileArchiveDetails
 }
 
 export function readTile(db: Database, zoom: number, x: number, y: number) {

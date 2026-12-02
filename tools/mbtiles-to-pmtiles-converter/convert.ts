@@ -1,11 +1,12 @@
 import { encodePMTiles } from "@loaders.gl/tiles/pmtiles/api"
 import {
+  isMvtFormat,
   MBTilesError,
+  metadataBounds,
   rasterFormat,
   readDetails,
   readMetadata,
 } from "@workspace/geospatial/mbtiles"
-import { tileBounds } from "@workspace/geospatial/tile-archive"
 import { gzipSync } from "fflate"
 import type { Database } from "sql.js"
 import type {
@@ -51,23 +52,27 @@ export async function convertMBTiles(db: Database): Promise<Conversion> {
 
   const metadata = readMetadata(db)
   const { format, minZoom, maxZoom, layers, center } = readDetails(db, metadata)
-  if (format === "MLT" || maxZoom > 26) throw new MBTilesError("unsupported")
   const raster = format !== "MVT"
+  const declared = metadata.get("format")?.trim()
+  if (maxZoom > 26 || (!raster && declared && !isMvtFormat(declared)))
+    throw new MBTilesError("unsupported")
   const { json, ...plain } = Object.fromEntries(metadata)
-  const headers = { ...embeddedMetadata(json), ...plain }
+  const headers: Record<string, unknown> = {
+    ...embeddedMetadata(json),
+    ...plain,
+    format: raster ? supported[format] : "pbf",
+  }
   if (raster) delete headers.vector_layers
-  else if (
-    !Array.isArray(headers.vector_layers) ||
-    !headers.vector_layers.length
-  ) {
-    headers.vector_layers = layers.map((id) => ({ id, fields: {} }))
+  else {
+    const catalog = Array.isArray(headers.vector_layers)
+      ? headers.vector_layers
+      : []
+    headers.vector_layers = layers.map((id) => {
+      const layer = catalog.find((entry) => entry?.id === id)
+      return { ...layer, id, fields: layer?.fields ?? {} }
+    })
   }
 
-  const bounds = tileBounds(
-    plain.bounds
-      ?.split(",")
-      .map((value) => (value.trim() ? Number(value) : NaN)) ?? []
-  )
   const initial: TileCenter | undefined = center && [
     center[0],
     center[1],
@@ -110,7 +115,7 @@ export async function convertMBTiles(db: Database): Promise<Conversion> {
       tileCompression: raster ? "none" : "gzip",
       internalCompression: "gzip",
       metadata: headers,
-      bounds,
+      bounds: metadataBounds(metadata),
       center: initial,
       maxTiles: maximumTiles,
     })
