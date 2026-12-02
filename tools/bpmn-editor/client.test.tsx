@@ -8,7 +8,7 @@ import {
 } from "@testing-library/react"
 import { afterEach, beforeEach, expect, test, vi } from "vitest"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import example from "@tool/bpmn-viewer/example?raw"
+import example from "@tool/bpmn-viewer/example"
 import Editor from "./client"
 import { readBpmnFile } from "./document"
 import m from "./messages/en.json"

@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 
 import { expect, test } from "vitest"
-import example from "@tool/bpmn-viewer/example?raw"
+import example from "@tool/bpmn-viewer/example"
 import { readBpmnFile } from "./document"
 
 function file(contents: string) {

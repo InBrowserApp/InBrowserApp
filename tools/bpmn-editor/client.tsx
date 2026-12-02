@@ -16,7 +16,7 @@ import {
 } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { readBpmnFile } from "./document"
-import example from "@tool/bpmn-viewer/example?raw"
+import example from "@tool/bpmn-viewer/example"
 import { createModeler, exportXml, fitDiagram } from "./modeler"
 import type { EditorEngine } from "./modeler"
 import type Messages from "./messages/en.json"
