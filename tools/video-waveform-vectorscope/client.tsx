@@ -62,12 +62,16 @@ export default function VideoScopes({
   }
 
   function openExample() {
-    if (source?.url === sampleUrl && player.current && !player.current.error) {
-      player.current.pause()
-      player.current.currentTime = 0
-    } else {
-      setSource({ name: m.example, url: sampleUrl, local: false })
+    const video = player.current
+    if (source?.url === sampleUrl && video) {
+      if (!video.error) {
+        video.pause()
+        video.currentTime = 0
+        return
+      }
+      video.load()
     }
+    setSource({ name: m.example, url: sampleUrl, local: false })
   }
 
   return (

@@ -76,6 +76,7 @@ export function useVideoScopes(
           input.height = size.height
         }
         context.imageSmoothingEnabled = false
+        context.clearRect(0, 0, size.width, size.height)
         context.drawImage(video, 0, 0, size.width, size.height)
         const pixels = context.getImageData(0, 0, size.width, size.height).data
         const frame = analyzeFrame(pixels, size.width, size.height)
@@ -131,12 +132,14 @@ export function useVideoScopes(
       setAnalysis({ source: source, state: "videoError" })
     }
 
-    video.addEventListener("loadeddata", update)
-    video.addEventListener("seeked", update)
-    video.addEventListener("play", schedule)
-    video.addEventListener("pause", stopAndUpdate)
-    video.addEventListener("ended", stopAndUpdate)
-    video.addEventListener("error", onVideoError)
+    const listeners = new AbortController()
+    const options = { signal: listeners.signal }
+    video.addEventListener("loadeddata", update, options)
+    video.addEventListener("seeked", update, options)
+    video.addEventListener("play", schedule, options)
+    video.addEventListener("pause", stopAndUpdate, options)
+    video.addEventListener("ended", stopAndUpdate, options)
+    video.addEventListener("error", onVideoError, options)
     if (video.error) onVideoError()
     else {
       update()
@@ -145,12 +148,7 @@ export function useVideoScopes(
 
     return () => {
       stop()
-      video.removeEventListener("loadeddata", update)
-      video.removeEventListener("seeked", update)
-      video.removeEventListener("play", schedule)
-      video.removeEventListener("pause", stopAndUpdate)
-      video.removeEventListener("ended", stopAndUpdate)
-      video.removeEventListener("error", onVideoError)
+      listeners.abort()
     }
   }, [source, player, waveform, vectorscope])
 
