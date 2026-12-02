@@ -1,0 +1,37 @@
+{
+  "sensor": "Sensorformaat",
+  "formats": {
+    "fullFrame": "Fullframe",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro Four Thirds"
+  },
+  "aperture": "Diafragma",
+  "focalLength": "Brandpuntsafstand",
+  "focusDistance": "Scherpstelafstand",
+  "preview": "Voorbeeld van de scherpte",
+  "focusHint": "Kies een doel om op die afstand scherp te stellen.",
+  "targets": {
+    "foreground": "Voorgrond",
+    "subject": "Onderwerp",
+    "background": "Achtergrond"
+  },
+  "withinRange": "Binnen de scherptediepte",
+  "outsideRange": "Buiten de scherptediepte",
+  "range": "Scherptediepte",
+  "near": "Voorste grens",
+  "far": "Achterste grens",
+  "total": "Totale scherptediepte",
+  "hyperfocal": "Hyperfocale afstand",
+  "infinity": "Oneindig",
+  "article": {
+    "apertureTitle": "Vergelijk de scherptediepte bij verschillende diafragma’s",
+    "apertureBody": "Kies een sensorformaat, brandpuntsafstand en diafragma en stel daarna de scherpstelafstand in. Je kunt ook een van de drie doelen kiezen om daarop scherp te stellen. Met een 50mm-objectief op fullframe en een scherpstelafstand van 4 m loopt de geschatte scherptediepte bij f/2,8 van 3,53 m tot 4,61 m. Bij f/11 loopt die van ongeveer 2,63 m tot 8,36 m en valt ook het doel op de achtergrond binnen de scherptediepte.",
+    "limitsTitle": "Lees de voorste en de achterste scherptegrens af",
+    "limitsBody": "De voorste grens is de kleinste afstand waarop een onderwerp voldoende scherp lijkt. De achterste grens is de grootste. Een grotere diafragmaopening, aangegeven met een lager f-getal, geeft een kleinere scherptediepte. Bij verder gelijke instellingen verkleinen ook een langere brandpuntsafstand of een kortere scherpstelafstand de scherptediepte.",
+    "sharpnessTitle": "Wanneer iets voldoende scherp is",
+    "sharpnessBody": "Hoe verder een onderwerp van het scherpstelvlak ligt, hoe onscherper het wordt. De berekening gebruikt een dunne-lensmodel en een gangbare verstrooiingscirkel voor elk sensorformaat. Die geeft aan hoe groot een onscherp vlekje maximaal mag zijn om in de berekening nog als scherp te gelden. De testpatronen laten de relatieve onscherpte op drie afstanden zien. Ook de afdrukgrootte en kijkafstand beïnvloeden hoe scherp een foto oogt.",
+    "hyperfocalTitle": "Wanneer de achterste grens op oneindig ligt",
+    "hyperfocalBody": "De hyperfocale afstand is bij het gekozen diafragma, de brandpuntsafstand en het sensorformaat de kortste scherpstelafstand waarbij oneindig nog binnen de scherptediepte valt. Stel je scherp op die afstand, dan ligt de voorste grens ongeveer op de helft van de hyperfocale afstand. Gebruik deze waarde om in te schatten of zowel de voorgrond als de verte in een landschapsfoto scherp kunnen lijken."
+  }
+}

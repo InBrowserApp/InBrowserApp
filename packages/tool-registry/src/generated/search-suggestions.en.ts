@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "image",
+    name: "Depth of Field Simulator",
+    slug: "depth-of-field-simulator",
+  },
+  {
     category: "misc",
     name: "Device Information",
     slug: "device-information",

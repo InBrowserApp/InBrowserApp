@@ -1,0 +1,37 @@
+{
+  "sensor": "Format du capteur",
+  "formats": {
+    "fullFrame": "Plein format",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro 4/3"
+  },
+  "aperture": "Ouverture",
+  "focalLength": "Distance focale",
+  "focusDistance": "Distance de mise au point",
+  "preview": "Aperçu de la mise au point",
+  "focusHint": "Choisissez un élément pour faire la mise au point à sa distance.",
+  "targets": {
+    "foreground": "Premier plan",
+    "subject": "Sujet",
+    "background": "Arrière-plan"
+  },
+  "withinRange": "Dans la zone de netteté",
+  "outsideRange": "Hors de la zone de netteté",
+  "range": "Profondeur de champ",
+  "near": "Limite proche",
+  "far": "Limite lointaine",
+  "total": "Profondeur totale",
+  "hyperfocal": "Distance hyperfocale",
+  "infinity": "Infini",
+  "article": {
+    "apertureTitle": "Comparer la profondeur de champ à différentes ouvertures",
+    "apertureBody": "Choisissez le format du capteur, la focale et l’ouverture, puis réglez la distance de mise au point. Vous pouvez aussi sélectionner l’un des trois éléments pour faire la mise au point dessus. Avec un objectif de 50 mm sur un appareil plein format et une mise au point à 4 m, la zone de netteté s’étend environ de 3,53 m à 4,61 m à f/2,8. À f/11, elle s’étend de 2,63 m à 8,36 m environ et inclut l’élément d’arrière-plan.",
+    "limitsTitle": "Lire les limites proche et lointaine de netteté",
+    "limitsBody": "La limite proche correspond à la distance minimale à laquelle un objet paraît suffisamment net, la limite lointaine à la distance maximale. Une ouverture plus grande, indiquée par un nombre f plus petit, réduit la profondeur de champ. À réglages identiques, une focale plus longue ou une distance de mise au point plus courte réduit également cette zone.",
+    "sharpnessTitle": "Qu’est-ce qu’une netteté acceptable ?",
+    "sharpnessBody": "La netteté diminue progressivement à mesure que l’on s’éloigne de la distance de mise au point. Le calcul s’appuie sur un modèle de lentille mince et sur un cercle de confusion typique pour chaque format de capteur. Ce cercle fixe le diamètre maximal d’une tache de flou jugée suffisamment nette pour le calcul. Les motifs de l’aperçu illustrent le flou relatif à trois distances. La taille du tirage et la distance d’observation jouent aussi sur la netteté perçue de la photo.",
+    "hyperfocalTitle": "Quand la limite lointaine atteint l’infini",
+    "hyperfocalBody": "La distance hyperfocale est la plus courte distance de mise au point qui maintient l’infini dans la profondeur de champ pour l’ouverture, la focale et le capteur choisis. En faisant la mise au point à cette distance, la limite proche se situe à la moitié environ de la distance hyperfocale. Cette valeur aide à déterminer si le premier plan et le paysage lointain peuvent paraître nets sur la même photo."
+  }
+}

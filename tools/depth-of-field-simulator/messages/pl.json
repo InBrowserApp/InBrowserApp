@@ -1,0 +1,37 @@
+{
+  "sensor": "Format matrycy",
+  "formats": {
+    "fullFrame": "Pełna klatka",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Mikro Cztery Trzecie"
+  },
+  "aperture": "Przysłona",
+  "focalLength": "Ogniskowa",
+  "focusDistance": "Odległość ostrzenia",
+  "preview": "Podgląd ostrości",
+  "focusHint": "Wybierz obiekt, aby ustawić ostrość na jego odległość.",
+  "targets": {
+    "foreground": "Pierwszy plan",
+    "subject": "Główny obiekt",
+    "background": "Tło"
+  },
+  "withinRange": "W zakresie ostrości",
+  "outsideRange": "Poza zakresem ostrości",
+  "range": "Głębia ostrości",
+  "near": "Bliższa granica",
+  "far": "Dalsza granica",
+  "total": "Całkowita głębia ostrości",
+  "hyperfocal": "Odległość hiperfokalna",
+  "infinity": "Nieskończoność",
+  "article": {
+    "apertureTitle": "Porównaj głębię ostrości przy różnych przysłonach",
+    "apertureBody": "Wybierz format matrycy, ogniskową i przysłonę, a następnie ustaw odległość ostrzenia. Możesz też wybrać jeden z trzech obiektów, aby ustawić na niego ostrość. Na pełnej klatce z obiektywem 50 mm ostrzącym na 4 m szacowany zakres ostrości przy f/2,8 wynosi od 3,53 m do 4,61 m. Przy f/11 rozciąga się mniej więcej od 2,63 m do 8,36 m i obejmuje też obiekt w tle.",
+    "limitsTitle": "Odczytaj bliższą i dalszą granicę głębi ostrości",
+    "limitsBody": "Bliższa granica to najmniejsza odległość, przy której obiekt wydaje się wystarczająco ostry. Dalsza granica to największa taka odległość. Większy otwór przysłony, oznaczony mniejszą liczbą f, daje płytszą głębię ostrości. Przy niezmienionych pozostałych ustawieniach głębię ostrości zmniejsza też dłuższa ogniskowa lub mniejsza odległość ostrzenia.",
+    "sharpnessTitle": "Kiedy obiekt jest wystarczająco ostry?",
+    "sharpnessBody": "Ostrość maleje stopniowo wraz z oddalaniem się od płaszczyzny ostrości. Obliczenia wykorzystują model cienkiej soczewki i typowy dla danego formatu matrycy krążek rozproszenia. Określa on maksymalną średnicę rozmytego punktu, który w obliczeniach nadal uchodzi za wystarczająco ostry. Wzory testowe pokazują względne rozmycie w trzech odległościach. Na to, jak ostre wydaje się zdjęcie, wpływają też rozmiar wydruku i odległość oglądania.",
+    "hyperfocalTitle": "Kiedy dalsza granica sięga nieskończoności",
+    "hyperfocalBody": "Odległość hiperfokalna to najmniejsza odległość ostrzenia, przy której głębia ostrości sięga nieskończoności dla wybranej przysłony, ogniskowej i formatu matrycy. Gdy ustawisz ostrość na tę odległość, bliższa granica znajdzie się mniej więcej w połowie odległości hiperfokalnej. Ta wartość pomaga ocenić, czy na zdjęciu krajobrazowym zarówno pierwszy plan, jak i odległe elementy będą wyglądały na ostre."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "sensor": "Sensör formatı",
+  "formats": {
+    "fullFrame": "Tam kare",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro Four Thirds"
+  },
+  "aperture": "Diyafram",
+  "focalLength": "Odak uzaklığı",
+  "focusDistance": "Netleme mesafesi",
+  "preview": "Netlik önizlemesi",
+  "focusHint": "Bir hedef seçerek o mesafeye netleyin.",
+  "targets": {
+    "foreground": "Ön plan",
+    "subject": "Çekim konusu",
+    "background": "Arka plan"
+  },
+  "withinRange": "Netlik aralığında",
+  "outsideRange": "Netlik aralığı dışında",
+  "range": "Alan derinliği",
+  "near": "Yakın sınır",
+  "far": "Uzak sınır",
+  "total": "Toplam derinlik",
+  "hyperfocal": "Hiperfokal mesafe",
+  "infinity": "Sonsuz",
+  "article": {
+    "apertureTitle": "Farklı diyafram açıklıklarında alan derinliğini karşılaştırın",
+    "apertureBody": "Sensör formatını, odak uzaklığını ve diyaframı seçin, ardından netleme mesafesini ayarlayın. Üç hedeften birini seçerek doğrudan ona netleyebilirsiniz. Tam karede 50 mm lensle 4 m mesafeye netlediğinizde, f/2.8 için tahmini netlik aralığı 3,53 m ile 4,61 m arasındadır. f/11'de aralık yaklaşık 2,63 m ile 8,36 m arasına genişler ve arka plandaki hedef de yeterince net görünür.",
+    "limitsTitle": "Alan derinliğinin yakın ve uzak sınırlarını okuyun",
+    "limitsBody": "Yakın sınır, ayrıntıların yeterince net göründüğü en kısa mesafedir. Uzak sınır ise yeterli netliğin korunduğu en uzak mesafedir. Daha küçük bir f sayısıyla gösterilen daha geniş bir diyafram açıklığı netlik aralığını daraltır. Diğer ayarlar sabitken odak uzaklığını artırmak veya netleme mesafesini azaltmak da aralığı daraltır.",
+    "sharpnessTitle": "Yeterli netlik ne demek?",
+    "sharpnessBody": "Netleme mesafesinden uzaklaştıkça netlik kademeli olarak azalır. Hesaplayıcı, ince mercek modelini ve her sensör formatı için yaygın bir bulanıklık çemberi değeri kullanır. Bu değer, bir noktanın hesapta yeterince net sayılması için izin verilen en büyük bulanıklık çapıdır. Önizlemedeki desenler, üç farklı mesafedeki göreli bulanıklığı gösterir. Baskı boyutu ve izleme mesafesi de fotoğrafın ne kadar net göründüğünü etkiler.",
+    "hyperfocalTitle": "Uzak sınır ne zaman sonsuza ulaşır?",
+    "hyperfocalBody": "Hiperfokal mesafe, seçilen diyafram, odak uzaklığı ve sensör için sonsuzu alan derinliği içinde tutan en kısa netleme mesafesidir. Bu mesafeye netlediğinizde yakın sınır yaklaşık olarak hiperfokal mesafenin yarısıdır. Manzara fotoğrafında hem ön planın hem uzaktaki ayrıntıların yeterince net görünüp görünmeyeceğini bu değerle değerlendirebilirsiniz."
+  }
+}

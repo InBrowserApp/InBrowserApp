@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "image",
+    name: "Alan Derinliği Simülatörü",
+    slug: "depth-of-field-simulator",
+  },
+  {
     category: "misc",
     name: "Cihaz Bilgileri",
     slug: "device-information",

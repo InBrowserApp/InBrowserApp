@@ -1,0 +1,37 @@
+{
+  "sensor": "Sensorformat",
+  "formats": {
+    "fullFrame": "Fullformat",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro Four Thirds"
+  },
+  "aperture": "Blender",
+  "focalLength": "Brennvidde",
+  "focusDistance": "Fokusavstand",
+  "preview": "Forhåndsvisning av skarphet",
+  "focusHint": "Velg et objekt for å fokusere på den avstanden.",
+  "targets": {
+    "foreground": "Forgrunn",
+    "subject": "Motiv",
+    "background": "Bakgrunn"
+  },
+  "withinRange": "Innenfor dybdeskarpheten",
+  "outsideRange": "Utenfor dybdeskarpheten",
+  "range": "Dybdeskarphet",
+  "near": "Fremre grense",
+  "far": "Bakre grense",
+  "total": "Total dybdeskarphet",
+  "hyperfocal": "Hyperfokalavstand",
+  "infinity": "Uendelig",
+  "article": {
+    "apertureTitle": "Sammenlign dybdeskarpheten ved ulike blenderåpninger",
+    "apertureBody": "Velg sensorformat, brennvidde og blender, og still deretter inn fokusavstanden. Du kan også velge ett av de tre objektene å fokusere på. Med et 50 mm-objektiv på fullformat og fokus på 4 m strekker den beregnede dybdeskarpheten seg fra 3,53 m til 4,61 m ved f/2,8. Ved f/11 strekker den seg fra omtrent 2,63 m til 8,36 m, slik at også objektet i bakgrunnen kommer innenfor.",
+    "limitsTitle": "Les av fremre og bakre grense for dybdeskarpheten",
+    "limitsBody": "Den fremre grensen er den korteste avstanden der noe ser tilstrekkelig skarpt ut. Den bakre grensen er den lengste. En større blenderåpning, angitt med et lavere blendertall, gir mindre dybdeskarphet. Med de andre innstillingene uendret gir også lengre brennvidde eller kortere fokusavstand mindre dybdeskarphet.",
+    "sharpnessTitle": "Når er motivet skarpt nok?",
+    "sharpnessBody": "Skarpheten avtar gradvis jo lenger unna fokusplanet et objekt befinner seg. Beregningen bruker en modell med en tynn linse og en typisk uskarphetssirkel for hvert sensorformat. Denne angir hvor stor en uskarp flekk kan være og fortsatt regnes som skarp nok. Testmønstrene viser den relative uskarpheten ved tre avstander. Utskriftsstørrelse og betraktningsavstand påvirker også hvor skarpt et bilde ser ut.",
+    "hyperfocalTitle": "Når den bakre grensen når uendelig",
+    "hyperfocalBody": "Hyperfokalavstanden er den korteste fokusavstanden som gir dybdeskarphet helt til uendelig med den valgte blenderen, brennvidden og sensorstørrelsen. Fokuserer du på denne avstanden, ligger den fremre grensen omtrent halvveis dit. Bruk verdien til å vurdere om både forgrunnen og fjerne motiver kan se skarpe ut i et landskapsbilde."
+  }
+}

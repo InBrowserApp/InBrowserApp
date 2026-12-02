@@ -13986,6 +13986,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "depth-of-field-simulator",
+    language: "ar",
+  },
+  {
+    slug: "depth-of-field-simulator",
+    language: "de",
+  },
+  {
+    slug: "depth-of-field-simulator",
+    language: "en",
+  },
+  {
+    slug: "depth-of-field-simulator",
+    language: "es",
+  },
+  {
+    slug: "depth-of-field-simulator",
+    language: "fr",
+  },
+  {
+    slug: "depth-of-field-simulator",
+    language: "he",
+  },
+  {
+    slug: "depth-of-field-simulator",
+    language: "hi",
+  },
+  {
+    slug: "depth-of-field-simulator",
+    language: "id",
+  },
+  {
+    slug: "depth-of-field-simulator",
+    language: "it",
+  },
+  {
+    slug: "depth-of-field-simulator",
+    language: "ja",
+  },
+  {
+    slug: "depth-of-field-simulator",
+    language: "ko",
+  },
+  {
+    slug: "depth-of-field-simulator",
+    language: "ms",
+  },
+  {
+    slug: "depth-of-field-simulator",
+    language: "nl",
+  },
+  {
+    slug: "depth-of-field-simulator",
+    language: "no",
+  },
+  {
+    slug: "depth-of-field-simulator",
+    language: "pl",
+  },
+  {
+    slug: "depth-of-field-simulator",
+    language: "pt",
+  },
+  {
+    slug: "depth-of-field-simulator",
+    language: "ru",
+  },
+  {
+    slug: "depth-of-field-simulator",
+    language: "sv",
+  },
+  {
+    slug: "depth-of-field-simulator",
+    language: "th",
+  },
+  {
+    slug: "depth-of-field-simulator",
+    language: "tr",
+  },
+  {
+    slug: "depth-of-field-simulator",
+    language: "vi",
+  },
+  {
+    slug: "depth-of-field-simulator",
+    language: "zh-CN",
+  },
+  {
+    slug: "depth-of-field-simulator",
+    language: "zh-TW",
+  },
+  {
     slug: "device-information",
     language: "ar",
   },

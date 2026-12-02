@@ -1,0 +1,4 @@
+{
+  "name": "Simulador de profundidad de campo",
+  "description": "Previsualiza el desenfoque del primer plano y del fondo al cambiar la apertura, la distancia focal y la distancia de enfoque. Calcula los límites cercano y lejano de la profundidad de campo y la distancia hiperfocal."
+}

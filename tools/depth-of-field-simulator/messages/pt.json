@@ -1,0 +1,37 @@
+{
+  "sensor": "Formato do sensor",
+  "formats": {
+    "fullFrame": "Full frame",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro Quatro Terços"
+  },
+  "aperture": "Abertura",
+  "focalLength": "Distância focal",
+  "focusDistance": "Distância de foco",
+  "preview": "Prévia do foco",
+  "focusHint": "Escolha um elemento para ajustar o foco à distância dele.",
+  "targets": {
+    "foreground": "Primeiro plano",
+    "subject": "Assunto",
+    "background": "Fundo"
+  },
+  "withinRange": "Dentro da zona de nitidez",
+  "outsideRange": "Fora da zona de nitidez",
+  "range": "Profundidade de campo",
+  "near": "Limite próximo",
+  "far": "Limite distante",
+  "total": "Profundidade total",
+  "hyperfocal": "Distância hiperfocal",
+  "infinity": "Infinito",
+  "article": {
+    "apertureTitle": "Compare a profundidade de campo com diferentes aberturas",
+    "apertureBody": "Escolha o formato do sensor, a distância focal e a abertura. Depois, ajuste a distância de foco. Você também pode selecionar qualquer um dos três elementos para focar nele. Com uma lente de 50 mm em uma câmera full frame e foco a 4 m, a faixa de nitidez estimada em f/2,8 vai de 3,53 m a 4,61 m. Em f/11, ela se amplia para cerca de 2,63 m a 8,36 m e passa a incluir o elemento do fundo.",
+    "limitsTitle": "Como ler os limites próximo e distante",
+    "limitsBody": "O limite próximo é a menor distância em que um objeto parece suficientemente nítido. O limite distante é a maior. Uma abertura maior, indicada por um número f menor, reduz a profundidade de campo. Com as outras configurações fixas, uma distância focal maior ou uma distância de foco menor também reduz essa faixa.",
+    "sharpnessTitle": "O que conta como nitidez aceitável",
+    "sharpnessBody": "A nitidez diminui gradualmente em posições mais afastadas da distância de foco. O cálculo usa um modelo de lente fina e um círculo de confusão típico para cada formato de sensor. Esse círculo define o diâmetro máximo de um ponto desfocado que ainda conta como suficientemente nítido no cálculo. Os padrões na prévia ilustram o desfoque relativo em três distâncias. O tamanho da impressão e a distância de observação também influenciam a nitidez percebida na foto.",
+    "hyperfocalTitle": "Quando o limite distante chega ao infinito",
+    "hyperfocalBody": "A distância hiperfocal é a menor distância de foco que mantém o infinito dentro da profundidade de campo para a abertura, a distância focal e o sensor escolhidos. Ao focar a essa distância, o limite próximo fica a cerca de metade da distância hiperfocal. Use esse valor para estimar se o primeiro plano e a paisagem distante podem aparecer nítidos na mesma foto."
+  }
+}

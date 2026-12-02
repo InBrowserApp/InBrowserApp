@@ -1,0 +1,37 @@
+{
+  "sensor": "感光元件格式",
+  "formats": {
+    "fullFrame": "全片幅",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C（Canon）",
+    "microFourThirds": "Micro Four Thirds（M4/3）"
+  },
+  "aperture": "光圈",
+  "focalLength": "焦距",
+  "focusDistance": "對焦距離",
+  "preview": "對焦預覽",
+  "focusHint": "選擇一個目標，即可對焦在該目標上。",
+  "targets": {
+    "foreground": "前景",
+    "subject": "主體",
+    "background": "背景"
+  },
+  "withinRange": "在景深內",
+  "outsideRange": "在景深外",
+  "range": "景深",
+  "near": "景深近界",
+  "far": "景深遠界",
+  "total": "總景深",
+  "hyperfocal": "超焦距",
+  "infinity": "無限遠",
+  "article": {
+    "apertureTitle": "比較不同光圈下的景深",
+    "apertureBody": "先選擇感光元件格式、焦距和光圈，再設定對焦距離。也可以從三個目標中選一個來對焦。以全片幅相機搭配 50 mm 鏡頭為例，對焦於 4 m 時，f/2.8 的景深約為 3.53 m 到 4.61 m。將光圈縮至 f/11，景深會擴大到約 2.63 m 到 8.36 m，背景目標也會落在景深內。",
+    "limitsTitle": "如何判讀景深近界與遠界",
+    "limitsBody": "景深近界是畫面中看起來足夠清晰的最近距離，景深遠界則是最遠距離。光圈越大，f 值越小，景深也越淺。其他設定不變時，使用更長的焦距或縮短對焦距離，也會讓景深範圍變窄。",
+    "sharpnessTitle": "什麼程度才算足夠清晰",
+    "sharpnessBody": "離對焦距離越遠，影像會逐漸變模糊。計算器採用薄透鏡模型，並依感光元件格式採用常見的容許模糊圈直徑。這個直徑是計算時仍可視為足夠清晰的最大模糊光點直徑。預覽圖案呈現三個距離上的相對模糊程度。相片的列印尺寸和觀看距離也會影響清晰度的觀感。",
+    "hyperfocalTitle": "景深遠界何時會達到無限遠",
+    "hyperfocalBody": "在指定的光圈、焦距及感光元件格式下，能讓無限遠落在景深內的最短對焦距離就稱為超焦距。對焦在超焦距時，景深近界約為超焦距的一半。拍攝風景時，可用這個數值判斷前景和遠方的景物是否都能呈現得足夠清晰。"
+  }
+}

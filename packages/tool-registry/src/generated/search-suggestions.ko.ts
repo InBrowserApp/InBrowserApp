@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "image",
+    name: "피사계 심도 시뮬레이터",
+    slug: "depth-of-field-simulator",
+  },
+  {
     category: "misc",
     name: "기기 정보",
     slug: "device-information",

@@ -1,0 +1,4 @@
+{
+  "name": "Simulador de profundidade de campo",
+  "description": "Veja o desfoque no primeiro plano e no fundo ao mudar a abertura, a distância focal e a distância de foco. Calcule os limites de nitidez e a distância hiperfocal."
+}

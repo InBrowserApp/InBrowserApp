@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "image",
+    name: "Simulator Kedalaman Medan",
+    slug: "depth-of-field-simulator",
+  },
+  {
     category: "misc",
     name: "Maklumat Peranti",
     slug: "device-information",

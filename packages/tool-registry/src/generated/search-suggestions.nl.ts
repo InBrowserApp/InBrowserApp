@@ -763,6 +763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "image",
+    name: "Scherptedieptesimulator",
+    slug: "depth-of-field-simulator",
+  },
+  {
     category: "misc",
     name: "Apparaatinformatie",
     slug: "device-information",

@@ -1,0 +1,4 @@
+{
+  "name": "Simulateur de profondeur de champ",
+  "description": "Visualisez le flou du premier plan et de l’arrière-plan selon l’ouverture, la focale et la distance de mise au point. Calculez les limites de netteté et la distance hyperfocale."
+}

@@ -1,0 +1,37 @@
+{
+  "sensor": "Format sensor",
+  "formats": {
+    "fullFrame": "Full frame",
+    "apsC": "APS-C",
+    "canonApsC": "APS-C (Canon)",
+    "microFourThirds": "Micro Four Thirds"
+  },
+  "aperture": "Apertur",
+  "focalLength": "Panjang fokus",
+  "focusDistance": "Jarak fokus",
+  "preview": "Pratinjau fokus",
+  "focusHint": "Pilih target untuk mengatur fokus ke jarak target tersebut.",
+  "targets": {
+    "foreground": "Latar depan",
+    "subject": "Subjek",
+    "background": "Latar belakang"
+  },
+  "withinRange": "Dalam rentang tajam",
+  "outsideRange": "Di luar rentang tajam",
+  "range": "Kedalaman bidang",
+  "near": "Batas dekat",
+  "far": "Batas jauh",
+  "total": "Kedalaman total",
+  "hyperfocal": "Jarak hiperfokal",
+  "infinity": "Tak terhingga",
+  "article": {
+    "apertureTitle": "Bandingkan kedalaman bidang pada berbagai apertur",
+    "apertureBody": "Pilih format sensor, panjang fokus, dan apertur, lalu atur jarak fokus. Anda juga bisa memilih salah satu dari tiga target untuk memfokuskan lensa pada target itu. Dengan lensa 50 mm pada kamera full frame yang difokuskan pada jarak 4 m, rentang yang terlihat tajam pada f/2,8 diperkirakan dari 3,53 m hingga 4,61 m. Pada f/11, rentangnya melebar menjadi sekitar 2,63 m hingga 8,36 m sehingga target di latar belakang ikut terlihat tajam.",
+    "limitsTitle": "Membaca batas fokus dekat dan jauh",
+    "limitsBody": "Batas dekat adalah jarak terdekat yang masih terlihat cukup tajam, sedangkan batas jauh adalah jarak terjauhnya. Apertur yang lebih lebar, ditunjukkan oleh angka f yang lebih kecil, mempersempit rentang ini. Jika pengaturan lain tetap, panjang fokus yang lebih panjang atau jarak fokus yang lebih dekat juga mempersempit rentangnya.",
+    "sharpnessTitle": "Apa yang dianggap cukup tajam",
+    "sharpnessBody": "Ketajaman berkurang secara bertahap saat menjauhi jarak fokus. Perhitungan ini menggunakan model lensa tipis dan ukuran lingkaran kebingungan yang lazim untuk tiap format sensor. Ukuran tersebut menentukan titik buram terbesar yang masih dianggap cukup tajam. Pola dalam pratinjau memperlihatkan perbandingan keburaman pada tiga jarak. Ukuran cetak dan jarak pandang juga memengaruhi ketajaman foto yang terlihat.",
+    "hyperfocalTitle": "Saat batas jauh mencapai tak terhingga",
+    "hyperfocalBody": "Jarak hiperfokal adalah jarak fokus terdekat yang membuat objek pada jarak tak terhingga tetap berada dalam kedalaman bidang untuk apertur, panjang fokus, dan sensor yang dipilih. Saat Anda memfokuskan lensa pada jarak tersebut, batas dekatnya sekitar setengah jarak hiperfokal. Gunakan nilai ini untuk menilai apakah latar depan dan pemandangan di kejauhan bisa sama-sama terlihat tajam pada foto lanskap."
+  }
+}
