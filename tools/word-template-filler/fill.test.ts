@@ -105,6 +105,35 @@ it("reports missing fields without generating a partial batch", async () => {
   expect(report).not.toHaveBeenCalled()
 })
 
+it("fills document text and carries reviewer comments through byte for byte", async () => {
+  const template = await word(
+    new Document({
+      comments: {
+        children: [
+          {
+            id: 1,
+            author: "Reviewer",
+            children: [
+              new Paragraph("Check {{Unrelated}} before approving {{Name}}."),
+            ],
+          },
+        ],
+      },
+      sections: [{ children: [new Paragraph("For {{Name}}")] }],
+    })
+  )
+  const original = unzipSync(new Uint8Array(await template.arrayBuffer()))
+  const result = await fillBatch(template, csv("Name\nAlex"), vi.fn())
+  expect(result.kind).toBe("ready")
+  if (result.kind !== "ready") return
+  const batch = unzipSync(new Uint8Array(await result.archive.arrayBuffer()))
+  const filled = unzipSync(batch["document-001.docx"]!)
+  expect(strFromU8(filled["word/document.xml"]!)).toContain("Alex")
+  expect(filled["word/comments.xml"]).toEqual(original["word/comments.xml"])
+  expect(strFromU8(filled["word/comments.xml"]!)).toContain("{{Unrelated}}")
+  expect(strFromU8(filled["word/comments.xml"]!)).toContain("{{Name}}")
+})
+
 it("distinguishes invalid template and CSV and a template without placeholders", async () => {
   const data = csv("Name\nAlex")
   const report = vi.fn()
@@ -165,6 +194,16 @@ it("reads common Excel CSV dialects and preserves intentional blank cells", asyn
   await expect(readCsv(csv('Name\n""\n'))).resolves.toEqual({
     columns: ["Name"],
     rows: [[""]],
+  })
+
+  await expect(
+    readCsv(csv("Name;Amount\r\nMina;12,34\r\nOlivier;56,78\r\n"))
+  ).resolves.toEqual({
+    columns: ["Name", "Amount"],
+    rows: [
+      ["Mina", "12,34"],
+      ["Olivier", "56,78"],
+    ],
   })
 })
 

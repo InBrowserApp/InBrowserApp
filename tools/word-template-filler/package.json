@@ -10,6 +10,7 @@
   "dependencies": {
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
+    "@xmldom/xmldom": "catalog:",
     "docx": "catalog:",
     "fflate": "catalog:",
     "papaparse": "catalog:"

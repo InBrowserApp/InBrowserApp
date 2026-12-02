@@ -19,6 +19,7 @@ export async function readCsv(file: File) {
 
   const directive = /^sep=([,;])(?:\r\n|\r|\n)/i.exec(text)
   if (directive) text = text.slice(directive[0].length)
+  text = text.replace(/(?:\r\n|\r|\n)$/, "")
   const parsed = Papa.parse<string[]>(text, {
     delimiter: directive?.[1] ?? "",
     delimitersToGuess: [",", ";"],
@@ -26,12 +27,6 @@ export async function readCsv(file: File) {
   if (parsed.errors.some(({ type }) => type === "Quotes")) return null
 
   const [header, ...rows] = parsed.data
-  if (
-    /\r\n$|[\r\n]$/.test(text) &&
-    rows.at(-1)?.length === 1 &&
-    rows.at(-1)?.[0] === ""
-  )
-    rows.pop()
   if (!header || !rows.length) return null
 
   const columns = header.map((cell) => cell.trim())
