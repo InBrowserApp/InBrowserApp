@@ -1798,6 +1798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "md5-hash-text-or-file",
   },
   {
+    category: "developer",
+    name: "מציג קובצי MDF ו־MDS",
+    slug: "mdf-viewer",
+  },
+  {
     category: "video",
     name: "מציג פרטי מדיה",
     slug: "media-info-viewer",

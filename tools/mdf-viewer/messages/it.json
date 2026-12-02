@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "Scegli file",
+  "dropFiles": "Trascina qui i file",
+  "replaceFiles": "Apri un’altra immagine",
+  "addFiles": "Aggiungi file",
+  "working": "Lettura del file…",
+  "discContents": "Contenuto del disco",
+  "root": "Cartella principale",
+  "empty": "Questa cartella è vuota.",
+  "download": "Scarica",
+  "unsupportedFile": "Scegli un file in uno dei formati indicati.",
+  "missingMdf": "Aggiungi il file .mdf corrispondente. Il file .mds descrive le tracce.",
+  "ambiguousInput": "Scegli una sola immagine disco alla volta.",
+  "unsupportedFilesystem": "Questa traccia dati non contiene un file system ISO 9660 o UDF supportato.",
+  "invalidImage": "Impossibile leggere questo file come immagine disco. Prova con un’altra immagine o aggiungi il file associato.",
+  "operationFailed": "Impossibile completare l’operazione. Riprova."
+}

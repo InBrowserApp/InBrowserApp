@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "Pilih berkas",
+  "dropFiles": "Letakkan berkas di sini",
+  "replaceFiles": "Buka citra lain",
+  "addFiles": "Tambahkan berkas",
+  "working": "Membaca berkas…",
+  "discContents": "Isi cakram",
+  "root": "Folder akar",
+  "empty": "Folder ini kosong.",
+  "download": "Unduh",
+  "unsupportedFile": "Pilih berkas dalam salah satu format yang tercantum.",
+  "missingMdf": "Tambahkan berkas .mdf pasangannya. Berkas .mds menjelaskan susunan trek.",
+  "ambiguousInput": "Pilih satu citra cakram pada satu waktu.",
+  "unsupportedFilesystem": "Trek data ini tidak berisi sistem berkas ISO 9660 atau UDF yang didukung.",
+  "invalidImage": "Berkas ini tidak bisa dibaca sebagai citra cakram. Coba buka citra lain atau tambahkan berkas pendampingnya.",
+  "operationFailed": "Proses gagal diselesaikan. Coba lagi."
+}

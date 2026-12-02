@@ -10,13 +10,14 @@ type RecordLocation = {
 }
 
 export async function openIso9660(
-  source: DiscSource
+  source: DiscSource,
+  sessionSector = 0
 ): Promise<DiscVolume | undefined> {
   let primary: Uint8Array | undefined
   let joliet: Uint8Array | undefined
 
   for (
-    let offset = 16 * SECTOR_SIZE;
+    let offset = (sessionSector + 16) * SECTOR_SIZE;
     offset + SECTOR_SIZE <= source.size;
     offset += SECTOR_SIZE
   ) {

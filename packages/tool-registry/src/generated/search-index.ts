@@ -45953,6 +45953,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "mdf-viewer",
+    category: "developer",
+    icon: "disc",
+    tags: ["mdf", "mds", "alcohol 120%", "disc image", "open", "extract"],
+    locales: {
+      ar: {
+        name: "عارض ملفات MDF وMDS",
+        description:
+          "افتح صور أقراص Alcohol 120% بصيغتَي MDF وMDS عبر الإنترنت. تصفّح مسار البيانات واستخرج الملفات على جهازك دون تركيب صورة القرص.",
+      },
+      de: {
+        name: "MDF- und MDS-Betrachter",
+        description:
+          "Öffne MDF- und MDS-Datenträgerabbilder von Alcohol 120 % online. Durchsuche die Datenspur und extrahiere Dateien direkt auf deinem Gerät, ohne das Abbild einzubinden.",
+      },
+      en: {
+        name: "MDF and MDS Viewer",
+        description:
+          "Open Alcohol 120% MDF and MDS disc images online. Browse the data track and extract files locally without mounting the image.",
+      },
+      es: {
+        name: "Visor de imágenes MDF y MDS",
+        description:
+          "Abre imágenes de disco MDF y MDS de Alcohol 120% en línea. Explora la pista de datos y extrae archivos en tu dispositivo sin montar la imagen.",
+      },
+      fr: {
+        name: "Visionneuse d’images MDF et MDS",
+        description:
+          "Ouvrez en ligne des images disque MDF et MDS d’Alcohol 120%. Parcourez la piste de données et extrayez les fichiers localement sans monter l’image.",
+      },
+      he: {
+        name: "מציג קובצי MDF ו־MDS",
+        description:
+          "פתחו דימויי דיסק מסוג MDF ו־MDS של Alcohol 120% באינטרנט. עיינו ברצועת הנתונים וחלצו קבצים במכשיר בלי לטעון את הדימוי לכונן וירטואלי.",
+      },
+      hi: {
+        name: "MDF और MDS फ़ाइल व्यूअर",
+        description:
+          "Alcohol 120% की MDF और MDS डिस्क इमेज ऑनलाइन खोलें। इमेज माउंट किए बिना डेटा ट्रैक देखें और अपने डिवाइस पर फ़ाइलें निकालें।",
+      },
+      id: {
+        name: "Penampil MDF dan MDS",
+        description:
+          "Buka citra cakram MDF dan MDS dari Alcohol 120% secara online. Jelajahi trek data dan ekstrak berkas langsung di perangkat tanpa memasang citra.",
+      },
+      it: {
+        name: "Visualizzatore di immagini MDF e MDS",
+        description:
+          "Apri online le immagini disco MDF e MDS di Alcohol 120%. Esplora la traccia dati ed estrai i file in locale senza montare l’immagine.",
+      },
+      ja: {
+        name: "MDF・MDSビューアー",
+        description:
+          "Alcohol 120%のMDF・MDSディスクイメージをオンラインで開けます。マウントせずにデータトラックを閲覧し、端末内でファイルを取り出せます。",
+      },
+      ko: {
+        name: "MDF 및 MDS 뷰어",
+        description:
+          "Alcohol 120%의 MDF 및 MDS 디스크 이미지를 온라인으로 여세요. 이미지를 마운트하지 않고도 데이터 트랙의 폴더를 둘러보고 파일을 추출할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Fail MDF dan MDS",
+        description:
+          "Buka imej cakera MDF dan MDS daripada Alcohol 120% dalam talian. Semak imbas runut data dan ekstrak fail pada peranti anda tanpa melekapkan imej cakera.",
+      },
+      nl: {
+        name: "MDF- en MDS-viewer",
+        description:
+          "Open MDF- en MDS-schijfkopieën van Alcohol 120% online. Blader door het gegevensspoor en pak bestanden lokaal uit zonder de schijfkopie te koppelen.",
+      },
+      no: {
+        name: "Viser for MDF- og MDS-filer",
+        description:
+          "Åpne MDF- og MDS-diskavbildninger fra Alcohol 120% på nett. Bla i datasporet og pakk ut filer på enheten din uten å montere avbildningen.",
+      },
+      pl: {
+        name: "Przeglądarka obrazów MDF i MDS",
+        description:
+          "Otwieraj online obrazy płyt MDF i MDS z programu Alcohol 120%. Przeglądaj ścieżkę danych i wypakowuj pliki lokalnie, bez montowania obrazu.",
+      },
+      pt: {
+        name: "Visualizador de imagens MDF e MDS",
+        description:
+          "Abra imagens de disco MDF e MDS do Alcohol 120% online. Navegue pela faixa de dados e extraia os arquivos no seu dispositivo sem montar a imagem.",
+      },
+      ru: {
+        name: "Просмотр образов MDF и MDS",
+        description:
+          "Открывайте образы дисков MDF и MDS из Alcohol 120% онлайн. Просматривайте дорожку данных и извлекайте файлы на своём устройстве без монтирования образа.",
+      },
+      sv: {
+        name: "Visare för MDF- och MDS-filer",
+        description:
+          "Öppna skivavbilder i MDF och MDS från Alcohol 120% online. Bläddra i dataspåret och extrahera filer direkt på din enhet utan att montera avbilden.",
+      },
+      th: {
+        name: "โปรแกรมดูไฟล์ MDF และ MDS",
+        description:
+          "เปิดอิมเมจดิสก์ MDF และ MDS จาก Alcohol 120% ออนไลน์ ดูแทร็กข้อมูลและแตกไฟล์ได้บนอุปกรณ์โดยไม่ต้องเมานต์อิมเมจ",
+      },
+      tr: {
+        name: "MDF ve MDS Dosya Görüntüleyici",
+        description:
+          "Alcohol 120% ile oluşturulan MDF ve MDS disk kalıplarını çevrimiçi açın. Kalıbı sanal sürücüye bağlamadan veri izine göz atın ve dosyaları cihazınıza çıkarın.",
+      },
+      vi: {
+        name: "Trình xem MDF và MDS",
+        description:
+          "Mở ảnh đĩa MDF và MDS của Alcohol 120% trực tuyến. Duyệt rãnh dữ liệu và trích xuất tệp ngay trên thiết bị mà không cần gắn ảnh đĩa.",
+      },
+      "zh-CN": {
+        name: "MDF 和 MDS 查看器",
+        description:
+          "在线打开 Alcohol 120% MDF 和 MDS 光盘镜像。无需挂载镜像，即可在本地浏览数据轨道并提取文件。",
+      },
+      "zh-TW": {
+        name: "MDF 和 MDS 檢視器",
+        description:
+          "線上開啟 Alcohol 120% MDF 和 MDS 光碟映像檔。無須掛載映像檔，即可在本機瀏覽資料軌並擷取檔案。",
+      },
+    },
+  },
+  {
     slug: "media-info-viewer",
     category: "video",
     secondaryCategories: ["audio"],

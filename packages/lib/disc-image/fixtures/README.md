@@ -14,3 +14,5 @@ images were created with PyCdlib 1.22.0 and compressed for storage with gzip.
 - `joliet.isz.gz` contains the Joliet image in an independent ISZ 1.0 wrapper
   with zero, stored, zlib and bzip2 blocks. It uses the UltraISO bzip2 header
   convention documented by the libMirage ISZ reader.
+- `multi-session.mdf.gz` and `multi-session.mds.gz` encode two synthetic ISO
+  9660 sessions, with disc-absolute extents in the second session.

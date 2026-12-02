@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "Wybierz pliki",
+  "dropFiles": "Upuść pliki tutaj",
+  "replaceFiles": "Otwórz inny obraz",
+  "addFiles": "Dodaj pliki",
+  "working": "Odczytywanie pliku…",
+  "discContents": "Zawartość płyty",
+  "root": "Folder główny",
+  "empty": "Ten folder jest pusty.",
+  "download": "Pobierz",
+  "unsupportedFile": "Wybierz plik w jednym z podanych formatów.",
+  "missingMdf": "Dodaj odpowiadający plik .mdf. Plik .mds opisuje ścieżki płyty.",
+  "ambiguousInput": "Wybierz tylko jeden obraz płyty naraz.",
+  "unsupportedFilesystem": "Ta ścieżka danych nie zawiera obsługiwanego systemu plików ISO 9660 ani UDF.",
+  "invalidImage": "Nie można odczytać tego pliku jako obrazu płyty. Wypróbuj inny obraz lub dodaj plik towarzyszący.",
+  "operationFailed": "Nie udało się zakończyć operacji. Spróbuj ponownie."
+}
