@@ -1,0 +1,4 @@
+{
+  "name": "PDFs vergleichen",
+  "description": "Vergleiche zwei PDF-Dateien direkt im Browser. Finde geänderte, hinzugefügte und entfernte Seiten, stelle sie nebeneinander und prüfe sichtbare Unterschiede und Änderungen am markierbaren Text."
+}

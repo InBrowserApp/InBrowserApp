@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest"
-import { comparePixels } from "./compare-pixels"
+import { comparePixels } from "@workspace/raster-image/compare-pixels"
 
 const pixels = (...values: number[]) => new Uint8ClampedArray(values)
 

@@ -598,6 +598,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "comic-image-extractor",
   },
   {
+    category: "pdf",
+    name: "PDF 비교",
+    slug: "compare-pdf",
+  },
+  {
     category: "document",
     name: "Word 문서 비교",
     slug: "compare-word-documents",

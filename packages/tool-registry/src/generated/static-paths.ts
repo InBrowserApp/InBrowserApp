@@ -10950,6 +10950,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "compare-pdf",
+    language: "ar",
+  },
+  {
+    slug: "compare-pdf",
+    language: "de",
+  },
+  {
+    slug: "compare-pdf",
+    language: "en",
+  },
+  {
+    slug: "compare-pdf",
+    language: "es",
+  },
+  {
+    slug: "compare-pdf",
+    language: "fr",
+  },
+  {
+    slug: "compare-pdf",
+    language: "he",
+  },
+  {
+    slug: "compare-pdf",
+    language: "hi",
+  },
+  {
+    slug: "compare-pdf",
+    language: "id",
+  },
+  {
+    slug: "compare-pdf",
+    language: "it",
+  },
+  {
+    slug: "compare-pdf",
+    language: "ja",
+  },
+  {
+    slug: "compare-pdf",
+    language: "ko",
+  },
+  {
+    slug: "compare-pdf",
+    language: "ms",
+  },
+  {
+    slug: "compare-pdf",
+    language: "nl",
+  },
+  {
+    slug: "compare-pdf",
+    language: "no",
+  },
+  {
+    slug: "compare-pdf",
+    language: "pl",
+  },
+  {
+    slug: "compare-pdf",
+    language: "pt",
+  },
+  {
+    slug: "compare-pdf",
+    language: "ru",
+  },
+  {
+    slug: "compare-pdf",
+    language: "sv",
+  },
+  {
+    slug: "compare-pdf",
+    language: "th",
+  },
+  {
+    slug: "compare-pdf",
+    language: "tr",
+  },
+  {
+    slug: "compare-pdf",
+    language: "vi",
+  },
+  {
+    slug: "compare-pdf",
+    language: "zh-CN",
+  },
+  {
+    slug: "compare-pdf",
+    language: "zh-TW",
+  },
+  {
     slug: "compare-word-documents",
     language: "ar",
   },
