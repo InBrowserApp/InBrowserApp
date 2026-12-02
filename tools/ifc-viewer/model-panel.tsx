@@ -25,7 +25,7 @@ function PropertyRows({
   entries: { name: string; value?: string }[]
 }) {
   return (
-    <dl className="grid grid-cols-2 gap-x-3 gap-y-1 text-sm">
+    <dl className="grid grid-cols-[minmax(0,2fr)_minmax(0,3fr)] gap-x-3 gap-y-1 text-sm">
       {entries.map(
         ({ name, value }, index) =>
           value && (
@@ -222,7 +222,7 @@ export default function ModelPanel({
             // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- The 3D view has keyboard controls.
             tabIndex={0}
             dir="ltr"
-            className="group/view relative h-[clamp(17rem,47dvh,37rem)] min-h-56 flex-1 touch-none overflow-hidden bg-slate-100 focus-visible:z-10 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring dark:bg-slate-900"
+            className="group/view relative h-[clamp(17rem,47dvh,37rem)] min-h-56 flex-auto touch-none overflow-hidden bg-slate-100 focus-visible:z-10 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring dark:bg-slate-900"
             onPointerDown={(event) => {
               press.current =
                 event.isPrimary && event.button === 0
