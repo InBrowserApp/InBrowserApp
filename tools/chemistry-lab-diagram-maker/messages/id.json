@@ -1,0 +1,33 @@
+{
+  "equipment": "Alat laboratorium",
+  "beaker": "Gelas beker",
+  "flask": "Labu Erlenmeyer",
+  "testTube": "Tabung reaksi",
+  "funnel": "Corong penyaring",
+  "stand": "Statif",
+  "clamp": "Klem",
+  "burette": "Buret",
+  "burner": "Pembakar Bunsen",
+  "cylinder": "Gelas ukur",
+  "templates": "Templat",
+  "filtration": "Filtrasi gravitasi",
+  "titration": "Titrasi asam-basa",
+  "undo": "Urungkan",
+  "redo": "Ulangi",
+  "clear": "Kosongkan diagram",
+  "download": "Unduh SVG",
+  "board": "Area gambar alat laboratorium",
+  "hint": "Tambahkan alat, lalu seret ke posisi yang diinginkan. Pilih alat untuk memberi label atau memutarnya.",
+  "keyboardHint": "Saat fokus berada pada salah satu alat, gunakan tombol panah untuk menggesernya. Tekan Delete untuk menghapusnya.",
+  "label": "Label",
+  "rotate": "Putar 90°",
+  "remove": "Hapus",
+  "article": {
+    "drawTitle": "Menggambar rangkaian alat praktikum kimia",
+    "drawBody": "Tambahkan gelas beker, labu Erlenmeyer, buret, corong penyaring, statif, atau alat lain dari panel alat laboratorium. Geser setiap alat ke posisinya, lalu pilih alat untuk memutarnya atau menambahkan label. Gunakan label untuk menamai alat atau menandai bagian rangkaian. Pilih Urungkan untuk membatalkan satu perubahan terakhir.",
+    "templatesTitle": "Memulai dari diagram filtrasi atau titrasi",
+    "templatesBody": "Templat Filtrasi gravitasi menunjukkan corong penyaring yang dipasang di atas labu penampung. Templat Titrasi asam-basa menunjukkan buret yang dijepit dengan klem di atas labu Erlenmeyer. Pada kedua templat, Anda dapat menggeser alat, menghapusnya, dan mengganti label.",
+    "downloadTitle": "Mengunduh SVG untuk laporan praktikum atau lembar kerja",
+    "downloadBody": "Pilih Unduh SVG untuk menyisipkan diagram alat ke laporan, presentasi, atau lembar kerja. Garis dan teks SVG tetap tajam saat ukuran diubah, sementara latar belakangnya tetap transparan. Anda dapat menggambar dan mengekspor diagram langsung di peramban."
+  }
+}

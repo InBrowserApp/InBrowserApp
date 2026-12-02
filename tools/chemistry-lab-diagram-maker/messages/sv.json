@@ -1,0 +1,33 @@
+{
+  "equipment": "Utrustning",
+  "beaker": "Bägare",
+  "flask": "E-kolv",
+  "testTube": "Provrör",
+  "funnel": "Filtertratt",
+  "stand": "Stativ",
+  "clamp": "Stativklämma",
+  "burette": "Byrett",
+  "burner": "Bunsenbrännare",
+  "cylinder": "Mätcylinder",
+  "templates": "Mallar",
+  "filtration": "Gravitationsfiltrering",
+  "titration": "Syra-bastitrering",
+  "undo": "Ångra",
+  "redo": "Gör om",
+  "clear": "Rensa ritningen",
+  "download": "Ladda ner SVG",
+  "board": "Rityta för laborationsuppställning",
+  "hint": "Lägg till utrustning och dra den på plats. Markera en del för att sätta en etikett på den eller rotera den.",
+  "keyboardHint": "Använd piltangenterna för att flytta den del som har fokus. Tryck på Delete för att ta bort den.",
+  "label": "Etikett",
+  "rotate": "Rotera 90°",
+  "remove": "Ta bort",
+  "article": {
+    "drawTitle": "Rita en laborationsuppställning för kemi",
+    "drawBody": "Välj en bägare, E-kolv, byrett, filtertratt, ett stativ eller annan utrustning i utrustningspanelen. Dra delarna på plats. Markera en del för att rotera den eller lägga till en etikett. Etiketter kan namnge utrustningen eller visa vad de olika delarna av uppställningen är. Med Ångra kan du backa en ändring i taget.",
+    "templatesTitle": "Börja med en mall för filtrering eller titrering",
+    "templatesBody": "Mallen Gravitationsfiltrering visar en tratt ovanför en uppsamlingskolv. Mallen Syra-bastitrering visar en byrett som hålls fast med en stativklämma ovanför en E-kolv. I båda ritningarna kan du flytta delarna, ta bort utrustning och ändra etiketterna.",
+    "downloadTitle": "Exportera en SVG-bild till labbrapporten eller arbetsbladet",
+    "downloadBody": "Ladda ner en SVG-bild för att använda ritningen i en rapport, presentation eller ett arbetsblad. Med SVG förblir linjer och text skarpa när du ändrar bildens storlek och bakgrunden är genomskinlig. Ritningen skapas och exporteras i webbläsaren."
+  }
+}

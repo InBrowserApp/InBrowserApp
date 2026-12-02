@@ -1,0 +1,33 @@
+{
+  "equipment": "Material de laboratorio",
+  "beaker": "Vaso de precipitados",
+  "flask": "Matraz Erlenmeyer",
+  "testTube": "Tubo de ensayo",
+  "funnel": "Embudo de filtración",
+  "stand": "Soporte universal",
+  "clamp": "Pinza",
+  "burette": "Bureta",
+  "burner": "Mechero Bunsen",
+  "cylinder": "Probeta graduada",
+  "templates": "Plantillas",
+  "filtration": "Filtración por gravedad",
+  "titration": "Titulación ácido-base",
+  "undo": "Deshacer",
+  "redo": "Rehacer",
+  "clear": "Borrar esquema",
+  "download": "Descargar SVG",
+  "board": "Área de dibujo de montajes de laboratorio",
+  "hint": "Añade material y arrástralo hasta su posición. Selecciona una pieza para etiquetarla o girarla.",
+  "keyboardHint": "Usa las teclas de flecha para mover la pieza que tiene el foco. Pulsa Supr para eliminarla.",
+  "label": "Etiqueta",
+  "rotate": "Girar 90°",
+  "remove": "Eliminar",
+  "article": {
+    "drawTitle": "Dibuja un montaje de laboratorio de química",
+    "drawBody": "Añade un vaso de precipitados, un matraz Erlenmeyer, una bureta, un embudo de filtración, un soporte u otro instrumento desde la paleta de material. Coloca cada pieza en su sitio y selecciónala para girarla o añadirle una etiqueta. Usa las etiquetas para nombrar los instrumentos o identificar partes del montaje. Con Deshacer puedes revertir los cambios uno a uno.",
+    "templatesTitle": "Empieza con un esquema de filtración o titulación",
+    "templatesBody": "La plantilla de filtración por gravedad muestra un embudo sujeto sobre un matraz colector. La plantilla de titulación ácido-base muestra una bureta sujeta con una pinza sobre un matraz Erlenmeyer. En ambos esquemas puedes mover las piezas, quitar instrumentos y cambiar las etiquetas.",
+    "downloadTitle": "Exporta un SVG para un informe o una hoja de ejercicios",
+    "downloadBody": "Descarga un SVG para insertar el esquema del montaje en un informe, una presentación o una hoja de ejercicios. El formato SVG conserva la nitidez de las líneas y el texto al cambiar el tamaño y mantiene el fondo transparente. El dibujo y la exportación se realizan en tu navegador."
+  }
+}

@@ -503,6 +503,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chemical-structure-editor",
   },
   {
+    category: "diagram",
+    name: "Tegneverktøy for forsøksoppsett i kjemi",
+    slug: "chemistry-lab-diagram-maker",
+  },
+  {
     category: "misc",
     name: "Rediger sjakkbrett (FEN og PGN)",
     slug: "chess-board-editor",

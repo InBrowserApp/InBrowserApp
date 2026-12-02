@@ -1,0 +1,33 @@
+{
+  "equipment": "Radas",
+  "beaker": "Bikar",
+  "flask": "Kelalang kon",
+  "testTube": "Tabung uji",
+  "funnel": "Corong turas",
+  "stand": "Kaki retort",
+  "clamp": "Pengapit",
+  "burette": "Buret",
+  "burner": "Penunu Bunsen",
+  "cylinder": "Silinder penyukat",
+  "templates": "Templat",
+  "filtration": "Penurasan graviti",
+  "titration": "Pentitratan asid–bes",
+  "undo": "Buat asal",
+  "redo": "Buat semula",
+  "clear": "Kosongkan rajah",
+  "download": "Muat turun SVG",
+  "board": "Kawasan lukisan radas makmal",
+  "hint": "Tambah radas dan seret ke kedudukan yang dikehendaki. Pilih radas untuk melabel atau memutarkannya.",
+  "keyboardHint": "Gunakan kekunci anak panah untuk mengalihkan radas yang sedang difokuskan. Tekan Delete untuk membuangnya.",
+  "label": "Label",
+  "rotate": "Putar 90°",
+  "remove": "Buang",
+  "article": {
+    "drawTitle": "Lukis susunan radas makmal kimia",
+    "drawBody": "Tambah bikar, kelalang kon, buret, corong turas, kaki retort atau radas lain daripada palet Radas. Alihkan setiap radas ke kedudukannya, kemudian pilih radas untuk memutarkannya atau menambah label. Gunakan label untuk menamakan radas atau mengenal pasti bahagian dalam susunan itu. Gunakan Buat asal untuk membatalkan satu suntingan pada satu masa.",
+    "templatesTitle": "Mulakan dengan rajah penurasan atau pentitratan",
+    "templatesBody": "Templat Penurasan graviti menunjukkan corong turas yang disokong di atas kelalang penadah. Templat Pentitratan asid–bes menunjukkan buret yang diapit di atas kelalang kon. Anda boleh mengalihkan komponen, membuang radas dan menukar label dalam kedua-dua rajah.",
+    "downloadTitle": "Eksport SVG untuk laporan makmal atau lembaran kerja",
+    "downloadBody": "Muat turun SVG untuk memasukkan rajah radas ke dalam laporan, pembentangan atau lembaran kerja. Garisan dan teks SVG kekal jelas apabila saiz rajah diubah, dan latarnya lutsinar. Rajah dilukis dan dieksport dalam pelayar anda."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "equipment": "Equipment",
+  "beaker": "Beaker",
+  "flask": "Conical flask",
+  "testTube": "Test tube",
+  "funnel": "Filter funnel",
+  "stand": "Retort stand",
+  "clamp": "Clamp",
+  "burette": "Burette",
+  "burner": "Bunsen burner",
+  "cylinder": "Graduated cylinder",
+  "templates": "Templates",
+  "filtration": "Gravity filtration",
+  "titration": "Acid–base titration",
+  "undo": "Undo",
+  "redo": "Redo",
+  "clear": "Clear diagram",
+  "download": "Download SVG",
+  "board": "Lab apparatus drawing area",
+  "hint": "Add equipment and drag it into place. Select a piece to label or rotate it.",
+  "keyboardHint": "Use the arrow keys to move a focused piece of equipment. Press Delete to remove it.",
+  "label": "Label",
+  "rotate": "Rotate 90°",
+  "remove": "Remove",
+  "article": {
+    "drawTitle": "Draw a chemistry lab setup",
+    "drawBody": "Add a beaker, conical flask, burette, filter funnel, stand, or other apparatus from the equipment palette. Move each piece into position, then select it to rotate it or add a label. Labels can name the apparatus or identify parts of the setup. Undo lets you go back one edit at a time.",
+    "templatesTitle": "Start with a filtration or titration diagram",
+    "templatesBody": "The gravity filtration template shows a funnel held above a receiving flask. The acid–base titration template shows a burette clamped over a conical flask. You can reposition the parts, remove equipment, and change the labels in either diagram.",
+    "downloadTitle": "Export an SVG for a lab report or worksheet",
+    "downloadBody": "Download an SVG to put the apparatus diagram in a report, presentation, or worksheet. SVG keeps lines and text sharp when resized and leaves the background transparent. The diagram is drawn and exported in your browser."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "equipment": "Equipamentos",
+  "beaker": "Béquer",
+  "flask": "Erlenmeyer",
+  "testTube": "Tubo de ensaio",
+  "funnel": "Funil de filtração",
+  "stand": "Suporte universal",
+  "clamp": "Garra",
+  "burette": "Bureta",
+  "burner": "Bico de Bunsen",
+  "cylinder": "Proveta graduada",
+  "templates": "Modelos",
+  "filtration": "Filtração por gravidade",
+  "titration": "Titulação ácido-base",
+  "undo": "Desfazer",
+  "redo": "Refazer",
+  "clear": "Limpar diagrama",
+  "download": "Baixar SVG",
+  "board": "Área de desenho de montagens de laboratório",
+  "hint": "Adicione equipamentos e arraste-os até a posição desejada. Selecione um item para girá-lo ou adicionar um rótulo.",
+  "keyboardHint": "Use as setas para mover o item em foco. Pressione Delete para removê-lo.",
+  "label": "Rótulo",
+  "rotate": "Girar 90°",
+  "remove": "Remover",
+  "article": {
+    "drawTitle": "Desenhar uma montagem de laboratório de química",
+    "drawBody": "Escolha um béquer, um Erlenmeyer, uma bureta, um funil de filtração, um suporte universal ou outro item na paleta de equipamentos. Posicione cada item e selecione-o para girá-lo ou adicionar um rótulo. Use os rótulos para nomear os equipamentos ou identificar partes da montagem. Use Desfazer para voltar uma alteração por vez.",
+    "templatesTitle": "Começar com um diagrama de filtração ou de titulação",
+    "templatesBody": "O modelo de filtração por gravidade mostra um funil preso acima de um frasco coletor. O modelo de titulação ácido-base mostra uma bureta presa por uma garra acima de um Erlenmeyer. Em ambos os diagramas, você pode reposicionar as peças, remover equipamentos e alterar os rótulos.",
+    "downloadTitle": "Exportar um SVG para um relatório ou uma atividade",
+    "downloadBody": "Baixe um SVG para incluir o diagrama em um relatório de laboratório, uma apresentação ou uma atividade. O SVG preserva a nitidez das linhas e do texto ao redimensionar a imagem e mantém o fundo transparente. O desenho e a exportação são feitos no navegador."
+  }
+}

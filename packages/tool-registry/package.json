@@ -107,6 +107,7 @@
     "@tool/chemical-equation-balancer": "workspace:*",
     "@tool/chemical-equation-editor": "workspace:*",
     "@tool/chemical-structure-editor": "workspace:*",
+    "@tool/chemistry-lab-diagram-maker": "workspace:*",
     "@tool/chess-board-editor": "workspace:*",
     "@tool/chinese-lunar-calendar-converter": "workspace:*",
     "@tool/chinese-text-converter": "workspace:*",

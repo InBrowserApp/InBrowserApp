@@ -1,0 +1,33 @@
+{
+  "equipment": "Dụng cụ",
+  "beaker": "Cốc có mỏ",
+  "flask": "Bình tam giác",
+  "testTube": "Ống nghiệm",
+  "funnel": "Phễu lọc",
+  "stand": "Giá đỡ thí nghiệm",
+  "clamp": "Kẹp",
+  "burette": "Buret",
+  "burner": "Đèn Bunsen",
+  "cylinder": "Ống đong",
+  "templates": "Sơ đồ mẫu",
+  "filtration": "Lọc bằng trọng lực",
+  "titration": "Chuẩn độ axit–bazơ",
+  "undo": "Hoàn tác",
+  "redo": "Làm lại",
+  "clear": "Xóa hết sơ đồ",
+  "download": "Tải SVG",
+  "board": "Khung vẽ sơ đồ bố trí dụng cụ thí nghiệm",
+  "hint": "Thêm dụng cụ rồi kéo đến vị trí mong muốn. Chọn một dụng cụ để thêm nhãn hoặc xoay.",
+  "keyboardHint": "Khi đặt tiêu điểm vào một dụng cụ, dùng phím mũi tên để di chuyển hoặc nhấn Delete để xóa.",
+  "label": "Nhãn",
+  "rotate": "Xoay 90°",
+  "remove": "Xóa",
+  "article": {
+    "drawTitle": "Vẽ sơ đồ bố trí dụng cụ thí nghiệm hóa học",
+    "drawBody": "Chọn cốc có mỏ, bình tam giác, buret, phễu lọc, giá đỡ hoặc dụng cụ khác trong bảng dụng cụ. Đưa từng dụng cụ vào vị trí, rồi chọn dụng cụ cần xoay hoặc thêm nhãn. Dùng nhãn để ghi tên dụng cụ hoặc chú thích từng bộ phận của sơ đồ. Nút Hoàn tác cho phép quay lại từng bước chỉnh sửa.",
+    "templatesTitle": "Bắt đầu với sơ đồ lọc hoặc chuẩn độ",
+    "templatesBody": "Mẫu Lọc bằng trọng lực minh họa phễu lọc được giữ phía trên bình hứng. Mẫu Chuẩn độ axit–bazơ minh họa buret được kẹp phía trên bình tam giác. Trong cả hai sơ đồ, bạn có thể di chuyển hoặc xóa dụng cụ và sửa nhãn.",
+    "downloadTitle": "Xuất SVG để dùng trong báo cáo thí nghiệm hoặc phiếu bài tập",
+    "downloadBody": "Tải SVG để chèn sơ đồ dụng cụ vào báo cáo, bài thuyết trình hoặc phiếu bài tập. SVG giữ đường nét và chữ sắc nét khi đổi kích thước, đồng thời giữ nền trong suốt. Quá trình vẽ và xuất sơ đồ đều diễn ra trong trình duyệt."
+  }
+}
