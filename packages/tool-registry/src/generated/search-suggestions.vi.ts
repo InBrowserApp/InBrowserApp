@@ -2494,6 +2494,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Trình chỉnh sửa pixel art và ảnh động",
+    slug: "pixel-art-editor",
+  },
+  {
+    category: "image",
     name: "Trình tạo ảnh giữ chỗ",
     slug: "placeholder-image-generator",
   },

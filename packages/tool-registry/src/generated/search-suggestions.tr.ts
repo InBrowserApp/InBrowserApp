@@ -2494,6 +2494,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Piksel Sanatı ve Animasyon Düzenleyicisi",
+    slug: "pixel-art-editor",
+  },
+  {
+    category: "image",
     name: "Yer Tutucu Görüntü Oluşturucu",
     slug: "placeholder-image-generator",
   },

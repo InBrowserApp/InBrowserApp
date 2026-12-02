@@ -2494,6 +2494,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "עורך פיקסל ארט ואנימציה",
+    slug: "pixel-art-editor",
+  },
+  {
+    category: "image",
     name: "מחולל תמונות שומר מקום",
     slug: "placeholder-image-generator",
   },

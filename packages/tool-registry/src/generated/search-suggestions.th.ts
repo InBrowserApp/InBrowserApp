@@ -2494,6 +2494,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "เครื่องมือแก้ไขพิกเซลอาร์ตและแอนิเมชัน",
+    slug: "pixel-art-editor",
+  },
+  {
+    category: "image",
     name: "ตัวสร้างภาพตัวยึดตำแหน่ง",
     slug: "placeholder-image-generator",
   },

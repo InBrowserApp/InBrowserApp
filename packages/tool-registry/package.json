@@ -505,6 +505,7 @@
     "@tool/pgp-key-generator": "workspace:*",
     "@tool/photo-contact-sheet-generator": "workspace:*",
     "@tool/photo-gps-map": "workspace:*",
+    "@tool/pixel-art-editor": "workspace:*",
     "@tool/placeholder-image-generator": "workspace:*",
     "@tool/ply-to-stl-obj-converter": "workspace:*",
     "@tool/ply-viewer": "workspace:*",

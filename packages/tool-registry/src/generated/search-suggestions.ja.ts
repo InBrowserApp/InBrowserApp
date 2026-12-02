@@ -2494,6 +2494,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "ドット絵・アニメーションエディター",
+    slug: "pixel-art-editor",
+  },
+  {
+    category: "image",
     name: "プレースホルダー画像ジェネレーター",
     slug: "placeholder-image-generator",
   },

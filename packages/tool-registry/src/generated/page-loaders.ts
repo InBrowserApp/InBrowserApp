@@ -623,6 +623,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "photo-contact-sheet-generator": () =>
     import("@tool/photo-contact-sheet-generator/page"),
   "photo-gps-map": () => import("@tool/photo-gps-map/page"),
+  "pixel-art-editor": () => import("@tool/pixel-art-editor/page"),
   "placeholder-image-generator": () =>
     import("@tool/placeholder-image-generator/page"),
   "ply-to-stl-obj-converter": () =>

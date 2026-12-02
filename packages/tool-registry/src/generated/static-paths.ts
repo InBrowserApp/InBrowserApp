@@ -45818,6 +45818,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pixel-art-editor",
+    language: "ar",
+  },
+  {
+    slug: "pixel-art-editor",
+    language: "de",
+  },
+  {
+    slug: "pixel-art-editor",
+    language: "en",
+  },
+  {
+    slug: "pixel-art-editor",
+    language: "es",
+  },
+  {
+    slug: "pixel-art-editor",
+    language: "fr",
+  },
+  {
+    slug: "pixel-art-editor",
+    language: "he",
+  },
+  {
+    slug: "pixel-art-editor",
+    language: "hi",
+  },
+  {
+    slug: "pixel-art-editor",
+    language: "id",
+  },
+  {
+    slug: "pixel-art-editor",
+    language: "it",
+  },
+  {
+    slug: "pixel-art-editor",
+    language: "ja",
+  },
+  {
+    slug: "pixel-art-editor",
+    language: "ko",
+  },
+  {
+    slug: "pixel-art-editor",
+    language: "ms",
+  },
+  {
+    slug: "pixel-art-editor",
+    language: "nl",
+  },
+  {
+    slug: "pixel-art-editor",
+    language: "no",
+  },
+  {
+    slug: "pixel-art-editor",
+    language: "pl",
+  },
+  {
+    slug: "pixel-art-editor",
+    language: "pt",
+  },
+  {
+    slug: "pixel-art-editor",
+    language: "ru",
+  },
+  {
+    slug: "pixel-art-editor",
+    language: "sv",
+  },
+  {
+    slug: "pixel-art-editor",
+    language: "th",
+  },
+  {
+    slug: "pixel-art-editor",
+    language: "tr",
+  },
+  {
+    slug: "pixel-art-editor",
+    language: "vi",
+  },
+  {
+    slug: "pixel-art-editor",
+    language: "zh-CN",
+  },
+  {
+    slug: "pixel-art-editor",
+    language: "zh-TW",
+  },
+  {
     slug: "placeholder-image-generator",
     language: "ar",
   },

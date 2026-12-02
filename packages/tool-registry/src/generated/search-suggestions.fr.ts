@@ -2494,6 +2494,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Éditeur de pixel art et d’animation",
+    slug: "pixel-art-editor",
+  },
+  {
+    category: "image",
     name: "Générateur d'Images Placeholder",
     slug: "placeholder-image-generator",
   },

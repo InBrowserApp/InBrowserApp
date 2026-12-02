@@ -1,0 +1,4 @@
+{
+  "name": "Trình chỉnh sửa pixel art và ảnh động",
+  "description": "Vẽ pixel art và tạo ảnh động sprite theo từng khung hình. Dùng khung vẽ trong suốt, xem trước vòng lặp và xuất sprite sheet PNG, GIF động hoặc APNG."
+}
