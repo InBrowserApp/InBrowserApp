@@ -1074,6 +1074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF 첨부 파일 추출",
+    slug: "extract-pdf-attachments",
+  },
+  {
+    category: "pdf",
     name: "PDF에서 표 추출",
     slug: "extract-pdf-tables",
   },

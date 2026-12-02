@@ -1,0 +1,4 @@
+{
+  "name": "Extrahera PDF-bilagor",
+  "description": "Extrahera inbäddade filer och sidbilagor från en PDF, till exempel faktura-XML och tillhörande dokument. Ladda ner filerna var för sig eller samla dem i en ZIP-fil i webbläsaren."
+}

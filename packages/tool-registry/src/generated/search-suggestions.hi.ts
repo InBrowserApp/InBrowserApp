@@ -1074,6 +1074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF से अटैचमेंट निकालें",
+    slug: "extract-pdf-attachments",
+  },
+  {
+    category: "pdf",
     name: "PDF से टेबल निकालें",
     slug: "extract-pdf-tables",
   },

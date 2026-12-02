@@ -278,6 +278,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "exif-viewer": () => import("@tool/exif-viewer/page"),
   "exposure-triangle-practice": () =>
     import("@tool/exposure-triangle-practice/page"),
+  "extract-pdf-attachments": () => import("@tool/extract-pdf-attachments/page"),
   "extract-pdf-tables": () => import("@tool/extract-pdf-tables/page"),
   "favicon-assets-generator": () =>
     import("@tool/favicon-assets-generator/page"),

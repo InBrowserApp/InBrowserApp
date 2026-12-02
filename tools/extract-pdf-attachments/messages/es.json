@@ -1,0 +1,22 @@
+{
+  "open": "Abrir PDF",
+  "change": "Cambiar PDF",
+  "drop": "Suelta un PDF para buscar sus adjuntos",
+  "privacy": "Tu PDF y sus adjuntos se quedan en tu navegador.",
+  "sample": "Probar un ejemplo",
+  "reading": "Leyendo adjuntos…",
+  "attachments": "Adjuntos ({count})",
+  "document": "Adjunto del documento",
+  "page": "Página {page}",
+  "pages": "Páginas {pages}",
+  "download": "Descargar",
+  "downloadFile": "Descargar {name}",
+  "downloadAll": "Descargar todo (ZIP)",
+  "zipping": "Preparando ZIP…",
+  "noAttachments": "No se encontraron archivos adjuntos incrustados",
+  "noAttachmentsHint": "Prueba con un PDF que tenga archivos en su panel de adjuntos o vinculados a alguna página.",
+  "unreadable": "Adjuntos ilegibles ({count})",
+  "openError": "No se pudo leer este PDF. Prueba con otra copia.",
+  "protectedError": "Este PDF está cifrado. Abre una copia desbloqueada para extraer sus adjuntos.",
+  "zipError": "No se pudo crear el ZIP. Vuelve a intentarlo o descarga los archivos por separado."
+}

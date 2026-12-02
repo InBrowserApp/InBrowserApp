@@ -1,0 +1,22 @@
+{
+  "open": "打开 PDF",
+  "change": "更换 PDF",
+  "drop": "拖入 PDF 查看附件",
+  "privacy": "PDF 和附件仅在你的浏览器中处理。",
+  "sample": "试用示例",
+  "reading": "正在读取附件…",
+  "attachments": "附件（{count}）",
+  "document": "文档附件",
+  "page": "第 {page} 页",
+  "pages": "第 {pages} 页",
+  "download": "下载",
+  "downloadFile": "下载 {name}",
+  "downloadAll": "下载全部（ZIP）",
+  "zipping": "正在生成 ZIP…",
+  "noAttachments": "未找到嵌入的附件",
+  "noAttachmentsHint": "请打开附件面板中列有文件，或页面上带有附件标记的 PDF。",
+  "unreadable": "无法读取的附件（{count}）",
+  "openError": "无法读取此 PDF。请试试另一份副本。",
+  "protectedError": "此 PDF 已加密。请打开未加密的副本以提取附件。",
+  "zipError": "无法生成 ZIP。请重试或逐个下载文件。"
+}

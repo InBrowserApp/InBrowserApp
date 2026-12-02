@@ -1,0 +1,22 @@
+{
+  "open": "PDFを開く",
+  "change": "PDFを変更",
+  "drop": "PDFをドロップして添付ファイルを確認",
+  "privacy": "PDFと添付ファイルはブラウザー内で処理されます。",
+  "sample": "サンプルを試す",
+  "reading": "添付ファイルを読み込んでいます…",
+  "attachments": "添付ファイル（{count}件）",
+  "document": "文書の添付ファイル",
+  "page": "{page}ページ",
+  "pages": "{pages}ページ",
+  "download": "ダウンロード",
+  "downloadFile": "{name}をダウンロード",
+  "downloadAll": "まとめてダウンロード（ZIP）",
+  "zipping": "ZIPを準備しています…",
+  "noAttachments": "埋め込まれた添付ファイルが見つかりません",
+  "noAttachmentsHint": "添付ファイルパネルにファイルが表示されるPDFや、ページに添付アイコンがあるPDFをお試しください。",
+  "unreadable": "読み込めない添付ファイル（{count}件）",
+  "openError": "このPDFを読み込めませんでした。別のコピーをお試しください。",
+  "protectedError": "このPDFは暗号化されています。添付ファイルを抽出するには、ロックを解除したコピーを開いてください。",
+  "zipError": "ZIPを作成できませんでした。再試行するか、ファイルを個別にダウンロードしてください。"
+}

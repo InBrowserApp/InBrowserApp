@@ -27541,6 +27541,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "extract-pdf-attachments",
+    category: "pdf",
+    icon: "paperclip",
+    tags: [
+      "pdf",
+      "attachment",
+      "embedded file",
+      "extract",
+      "invoice",
+      "xml",
+      "zip",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج مرفقات PDF",
+        description:
+          "استخرج الملفات المضمّنة في PDF والمرفقات المثبّتة على صفحاته، بما فيها ملفات الفواتير بصيغة XML والمستندات الداعمة. نزّل كل ملف على حدة أو اجمعها في ملف ZIP من متصفحك.",
+      },
+      de: {
+        name: "PDF-Anhänge extrahieren",
+        description:
+          "Extrahiere eingebettete Dateien und Seitenanhänge aus PDFs, etwa Rechnungs-XML und Begleitdokumente. Lade einzelne Dateien oder alle zusammen als ZIP direkt im Browser herunter.",
+      },
+      en: {
+        name: "Extract PDF Attachments",
+        description:
+          "Extract embedded files and page attachments from a PDF, including invoice XML and supporting documents. Download each file or save them together in a ZIP in your browser.",
+      },
+      es: {
+        name: "Extraer archivos adjuntos de PDF",
+        description:
+          "Extrae archivos incrustados y adjuntos de las páginas de un PDF, como XML de facturas electrónicas o documentos de respaldo. Descárgalos por separado o en un ZIP desde tu navegador.",
+      },
+      fr: {
+        name: "Extraire les pièces jointes d’un PDF",
+        description:
+          "Extrayez les fichiers intégrés à un PDF ou joints à ses pages, comme le XML d’une facture et les justificatifs. Téléchargez-les séparément ou dans un ZIP depuis votre navigateur.",
+      },
+      he: {
+        name: "חילוץ קבצים מצורפים מ־PDF",
+        description:
+          "חלצו קבצים שמוטמעים במסמך PDF או מצורפים לעמודים, כולל קובצי XML של חשבוניות ומסמכים נלווים. הורידו כל קובץ בנפרד או את כולם כקובץ ZIP אחד בדפדפן.",
+      },
+      hi: {
+        name: "PDF से अटैचमेंट निकालें",
+        description:
+          "PDF में एम्बेड की गई फ़ाइलें और पेजों से जुड़े अटैचमेंट निकालें, जैसे ई-इनवॉइस की XML फ़ाइल और साथ के दस्तावेज़। अपने ब्राउज़र में फ़ाइलें अलग-अलग या एक ZIP में डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstrak Lampiran dari PDF",
+        description:
+          "Ekstrak file yang tertanam dalam PDF dan lampiran pada halaman, termasuk XML faktur dan dokumen pendukung. Unduh satu per satu atau simpan semuanya sebagai ZIP di browser.",
+      },
+      it: {
+        name: "Estrarre allegati da PDF",
+        description:
+          "Estrai i file incorporati in un PDF o allegati alle sue pagine, come file XML di fatture elettroniche o documenti di supporto. Scaricali singolarmente o in un file ZIP dal browser.",
+      },
+      ja: {
+        name: "PDFの添付ファイルを抽出",
+        description:
+          "PDFから、請求書のXMLや補足資料などの埋め込みファイルとページの添付ファイルを抽出します。個別に保存するか、ZIPにまとめてブラウザーからダウンロードできます。",
+      },
+      ko: {
+        name: "PDF 첨부 파일 추출",
+        description:
+          "송장 XML과 관련 문서 등 PDF에 내장된 파일이나 페이지에 첨부된 파일을 추출하세요. 브라우저에서 개별 파일을 다운로드하거나 ZIP으로 한꺼번에 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Ekstrak Lampiran daripada PDF",
+        description:
+          "Ekstrak fail terbenam dan lampiran pada halaman PDF, termasuk XML invois dan dokumen sokongan. Muat turun setiap fail atau simpan semuanya sebagai ZIP dalam pelayar.",
+      },
+      nl: {
+        name: "Bijlagen uit PDF halen",
+        description:
+          "Haal ingesloten bestanden en paginabijlagen uit een PDF, zoals factuur-XML en bijbehorende documenten. Download losse bestanden of sla alles samen op als ZIP in je browser.",
+      },
+      no: {
+        name: "Trekk ut PDF-vedlegg",
+        description:
+          "Trekk ut innebygde filer og sidevedlegg fra en PDF, for eksempel faktura-XML og tilhørende dokumenter. Last ned enkeltfiler eller samle dem i én ZIP-fil i nettleseren.",
+      },
+      pl: {
+        name: "Wyodrębnij załączniki z PDF",
+        description:
+          "Wyodrębnij pliki osadzone w PDF i załączniki przypięte do stron, w tym pliki XML faktur i dokumenty uzupełniające. Pobierz je pojedynczo lub razem jako ZIP w przeglądarce.",
+      },
+      pt: {
+        name: "Extrair anexos de PDF",
+        description:
+          "Extraia arquivos incorporados ao PDF ou anexados às páginas, como XML de notas fiscais eletrônicas e documentos de apoio. Baixe os arquivos separados ou em um ZIP no navegador.",
+      },
+      ru: {
+        name: "Извлечь вложения из PDF",
+        description:
+          "Извлеките встроенные и прикреплённые к страницам файлы из PDF, включая XML электронных счетов и сопроводительные документы. Скачайте их по отдельности или одним ZIP-архивом прямо в браузере.",
+      },
+      sv: {
+        name: "Extrahera PDF-bilagor",
+        description:
+          "Extrahera inbäddade filer och sidbilagor från en PDF, till exempel faktura-XML och tillhörande dokument. Ladda ner filerna var för sig eller samla dem i en ZIP-fil i webbläsaren.",
+      },
+      th: {
+        name: "ดึงไฟล์แนบจาก PDF",
+        description:
+          "ดึงไฟล์ที่ฝังใน PDF และไฟล์แนบตามหน้า เช่น ไฟล์ XML ของใบแจ้งหนี้และเอกสารประกอบ ดาวน์โหลดทีละไฟล์หรือรวมเป็น ZIP ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "PDF’den Ekleri Çıkar",
+        description:
+          "PDF’ye gömülü dosyaları ve sayfa eklerini çıkarın. E-fatura XML dosyalarını ve destekleyici belgeleri tarayıcınızdan tek tek veya topluca ZIP olarak indirin.",
+      },
+      vi: {
+        name: "Trích xuất tệp đính kèm từ PDF",
+        description:
+          "Trích xuất tệp nhúng và tệp đính kèm trên trang PDF, gồm tệp XML hóa đơn và tài liệu bổ sung. Tải từng tệp hoặc lưu tất cả dưới dạng ZIP ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "从 PDF 提取附件",
+        description:
+          "提取 PDF 内嵌的文件和页面附件，包括发票 XML 和补充材料。在浏览器中逐个下载附件，也可以打包成 ZIP 一起保存。",
+      },
+      "zh-TW": {
+        name: "從 PDF 擷取附件",
+        description:
+          "擷取 PDF 內嵌的檔案與頁面附件，包括發票 XML 和佐證文件。在瀏覽器中逐一下載檔案，或打包為 ZIP 一起儲存。",
+      },
+    },
+  },
+  {
     slug: "extract-pdf-tables",
     category: "pdf",
     secondaryCategories: ["spreadsheet"],

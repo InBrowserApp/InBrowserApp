@@ -1074,6 +1074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Bijlagen uit PDF halen",
+    slug: "extract-pdf-attachments",
+  },
+  {
+    category: "pdf",
     name: "Tabellen uit PDF halen",
     slug: "extract-pdf-tables",
   },

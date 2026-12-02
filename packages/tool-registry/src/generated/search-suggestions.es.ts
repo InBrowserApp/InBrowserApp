@@ -1074,6 +1074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Extraer archivos adjuntos de PDF",
+    slug: "extract-pdf-attachments",
+  },
+  {
+    category: "pdf",
     name: "Extraer tablas de PDF",
     slug: "extract-pdf-tables",
   },

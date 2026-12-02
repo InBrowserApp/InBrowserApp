@@ -1,0 +1,22 @@
+{
+  "open": "PDF 열기",
+  "change": "PDF 바꾸기",
+  "drop": "PDF를 놓아 첨부 파일 확인",
+  "privacy": "PDF와 첨부 파일은 브라우저 안에서만 처리됩니다.",
+  "sample": "샘플 사용해 보기",
+  "reading": "첨부 파일을 읽는 중…",
+  "attachments": "첨부 파일({count}개)",
+  "document": "문서 첨부",
+  "page": "{page}페이지",
+  "pages": "{pages}페이지",
+  "download": "다운로드",
+  "downloadFile": "{name} 다운로드",
+  "downloadAll": "모두 다운로드(ZIP)",
+  "zipping": "ZIP을 준비하는 중…",
+  "noAttachments": "포함된 첨부 파일이 없습니다",
+  "noAttachmentsHint": "첨부 파일 패널에 파일이 표시되거나 페이지에 첨부 아이콘이 있는 PDF를 열어 보세요.",
+  "unreadable": "읽을 수 없는 첨부 파일({count}개)",
+  "openError": "이 PDF를 읽을 수 없습니다. 다른 사본을 열어 보세요.",
+  "protectedError": "이 PDF는 암호화되어 있습니다. 첨부 파일을 추출하려면 잠금이 해제된 사본을 여세요.",
+  "zipError": "ZIP을 만들 수 없습니다. 다시 시도하거나 파일을 개별적으로 다운로드하세요."
+}

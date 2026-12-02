@@ -1,0 +1,22 @@
+{
+  "open": "Åpne PDF",
+  "change": "Bytt PDF",
+  "drop": "Slipp en PDF her for å se vedleggene",
+  "privacy": "PDF-filen og vedleggene blir i nettleseren.",
+  "sample": "Prøv et eksempel",
+  "reading": "Leser vedlegg…",
+  "attachments": "Vedlegg ({count})",
+  "document": "Dokumentvedlegg",
+  "page": "Side {page}",
+  "pages": "Sider {pages}",
+  "download": "Last ned",
+  "downloadFile": "Last ned {name}",
+  "downloadAll": "Last ned alle (ZIP)",
+  "zipping": "Klargjør ZIP-fil…",
+  "noAttachments": "Fant ingen innebygde vedlegg",
+  "noAttachmentsHint": "Prøv en PDF med filer i vedleggspanelet eller vedlegg som er festet til en side.",
+  "unreadable": "Uleselige vedlegg ({count})",
+  "openError": "PDF-filen kunne ikke leses. Prøv en annen kopi.",
+  "protectedError": "PDF-filen er kryptert. Åpne en ulåst kopi for å trekke ut vedleggene.",
+  "zipError": "ZIP-filen kunne ikke opprettes. Prøv igjen eller last ned filene enkeltvis."
+}

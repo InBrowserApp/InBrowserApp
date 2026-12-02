@@ -1,0 +1,22 @@
+{
+  "open": "Ouvrir un PDF",
+  "change": "Changer de PDF",
+  "drop": "Déposez un PDF pour trouver ses pièces jointes",
+  "privacy": "Votre PDF et ses pièces jointes restent dans votre navigateur.",
+  "sample": "Essayer un exemple",
+  "reading": "Lecture des pièces jointes…",
+  "attachments": "Pièces jointes ({count})",
+  "document": "Pièce jointe du document",
+  "page": "Page {page}",
+  "pages": "Pages {pages}",
+  "download": "Télécharger",
+  "downloadFile": "Télécharger {name}",
+  "downloadAll": "Tout télécharger (ZIP)",
+  "zipping": "Préparation du ZIP…",
+  "noAttachments": "Aucune pièce jointe intégrée trouvée",
+  "noAttachmentsHint": "Essayez avec un PDF dont le panneau des pièces jointes contient des fichiers ou dont une page comporte un fichier joint.",
+  "unreadable": "Pièces jointes illisibles ({count})",
+  "openError": "Impossible de lire ce PDF. Essayez une autre copie.",
+  "protectedError": "Ce PDF est chiffré. Ouvrez une copie déverrouillée pour en extraire les pièces jointes.",
+  "zipError": "Impossible de créer le ZIP. Réessayez ou téléchargez les fichiers séparément."
+}

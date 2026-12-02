@@ -1,0 +1,22 @@
+{
+  "open": "Buka PDF",
+  "change": "Ganti PDF",
+  "drop": "Letakkan PDF di sini untuk melihat lampirannya",
+  "privacy": "PDF dan lampirannya tetap di browser Anda.",
+  "sample": "Coba contoh",
+  "reading": "Membaca lampiran…",
+  "attachments": "Lampiran ({count})",
+  "document": "Lampiran dokumen",
+  "page": "Halaman {page}",
+  "pages": "Halaman {pages}",
+  "download": "Unduh",
+  "downloadFile": "Unduh {name}",
+  "downloadAll": "Unduh semua (ZIP)",
+  "zipping": "Menyiapkan ZIP…",
+  "noAttachments": "Tidak ditemukan lampiran tertanam",
+  "noAttachmentsHint": "Coba PDF yang memiliki file di panel lampiran atau lampiran yang disematkan pada halaman.",
+  "unreadable": "Lampiran tidak terbaca ({count})",
+  "openError": "PDF ini tidak dapat dibaca. Coba salinan lain.",
+  "protectedError": "PDF ini terenkripsi. Buka salinan yang tidak terkunci untuk mengekstrak lampirannya.",
+  "zipError": "ZIP tidak dapat dibuat. Coba lagi atau unduh file satu per satu."
+}

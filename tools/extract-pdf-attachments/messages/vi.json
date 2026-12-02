@@ -1,0 +1,22 @@
+{
+  "open": "Mở PDF",
+  "change": "Thay tệp PDF",
+  "drop": "Thả tệp PDF để xem tệp đính kèm",
+  "privacy": "Tệp PDF và tệp đính kèm chỉ được xử lý trong trình duyệt.",
+  "sample": "Thử với tệp mẫu",
+  "reading": "Đang đọc tệp đính kèm…",
+  "attachments": "Tệp đính kèm ({count})",
+  "document": "Tệp đính kèm tài liệu",
+  "page": "Trang {page}",
+  "pages": "Các trang {pages}",
+  "download": "Tải xuống",
+  "downloadFile": "Tải xuống {name}",
+  "downloadAll": "Tải tất cả (ZIP)",
+  "zipping": "Đang chuẩn bị ZIP…",
+  "noAttachments": "Không tìm thấy tệp đính kèm trong PDF",
+  "noAttachmentsHint": "Hãy thử PDF có tệp trong bảng tệp đính kèm hoặc có biểu tượng tệp đính kèm trên trang.",
+  "unreadable": "Tệp đính kèm không đọc được ({count})",
+  "openError": "Không đọc được tệp PDF này. Hãy thử một bản khác.",
+  "protectedError": "PDF này đã được mã hóa. Hãy dùng bản đã mở khóa để trích xuất tệp đính kèm.",
+  "zipError": "Không tạo được tệp ZIP. Hãy thử lại hoặc tải từng tệp."
+}

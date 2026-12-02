@@ -1,0 +1,22 @@
+{
+  "open": "Abrir PDF",
+  "change": "Trocar PDF",
+  "drop": "Solte um PDF para encontrar os anexos",
+  "privacy": "Seu PDF e os anexos ficam no navegador.",
+  "sample": "Testar um exemplo",
+  "reading": "Lendo anexos…",
+  "attachments": "Anexos ({count})",
+  "document": "Anexo do documento",
+  "page": "Página {page}",
+  "pages": "Páginas {pages}",
+  "download": "Baixar",
+  "downloadFile": "Baixar {name}",
+  "downloadAll": "Baixar tudo (ZIP)",
+  "zipping": "Preparando ZIP…",
+  "noAttachments": "Nenhum anexo incorporado encontrado",
+  "noAttachmentsHint": "Experimente um PDF com arquivos no painel de anexos ou anexados a uma página.",
+  "unreadable": "Anexos ilegíveis ({count})",
+  "openError": "Não foi possível ler este PDF. Tente outra cópia.",
+  "protectedError": "Este PDF está criptografado. Abra uma cópia desbloqueada para extrair os anexos.",
+  "zipError": "Não foi possível criar o ZIP. Tente novamente ou baixe os arquivos separadamente."
+}

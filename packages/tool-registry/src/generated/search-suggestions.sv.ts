@@ -1074,6 +1074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Extrahera PDF-bilagor",
+    slug: "extract-pdf-attachments",
+  },
+  {
+    category: "pdf",
     name: "Extrahera tabeller från PDF",
     slug: "extract-pdf-tables",
   },

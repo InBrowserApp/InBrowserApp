@@ -1,0 +1,4 @@
+{
+  "name": "Extract PDF Attachments",
+  "description": "Extract embedded files and page attachments from a PDF, including invoice XML and supporting documents. Download each file or save them together in a ZIP in your browser."
+}

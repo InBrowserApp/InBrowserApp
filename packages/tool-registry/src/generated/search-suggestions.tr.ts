@@ -1074,6 +1074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF’den Ekleri Çıkar",
+    slug: "extract-pdf-attachments",
+  },
+  {
+    category: "pdf",
     name: "PDF’den Tablo Çıkar",
     slug: "extract-pdf-tables",
   },

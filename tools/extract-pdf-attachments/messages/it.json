@@ -1,0 +1,22 @@
+{
+  "open": "Apri PDF",
+  "change": "Cambia PDF",
+  "drop": "Trascina un PDF per trovare gli allegati",
+  "privacy": "Il PDF e gli allegati restano nel tuo browser.",
+  "sample": "Prova un esempio",
+  "reading": "Lettura degli allegati…",
+  "attachments": "Allegati ({count})",
+  "document": "Allegato del documento",
+  "page": "Pagina {page}",
+  "pages": "Pagine {pages}",
+  "download": "Scarica",
+  "downloadFile": "Scarica {name}",
+  "downloadAll": "Scarica tutto (ZIP)",
+  "zipping": "Preparazione dello ZIP…",
+  "noAttachments": "Nessun allegato incorporato trovato",
+  "noAttachmentsHint": "Prova con un PDF che contenga file nel pannello degli allegati o allegati a una pagina.",
+  "unreadable": "Allegati illeggibili ({count})",
+  "openError": "Impossibile leggere questo PDF. Prova con un’altra copia.",
+  "protectedError": "Questo PDF è crittografato. Apri una copia sbloccata per estrarre gli allegati.",
+  "zipError": "Impossibile creare lo ZIP. Riprova o scarica i file singolarmente."
+}

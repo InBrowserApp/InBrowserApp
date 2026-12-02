@@ -1,0 +1,22 @@
+{
+  "open": "Buka PDF",
+  "change": "Ganti PDF",
+  "drop": "Lepaskan PDF di sini untuk melihat lampirannya",
+  "privacy": "PDF dan lampirannya kekal dalam pelayar anda.",
+  "sample": "Cuba contoh",
+  "reading": "Membaca lampiran…",
+  "attachments": "Lampiran ({count})",
+  "document": "Lampiran dokumen",
+  "page": "Halaman {page}",
+  "pages": "Halaman {pages}",
+  "download": "Muat turun",
+  "downloadFile": "Muat turun {name}",
+  "downloadAll": "Muat turun semua (ZIP)",
+  "zipping": "Menyediakan ZIP…",
+  "noAttachments": "Tiada lampiran terbenam ditemui",
+  "noAttachmentsHint": "Cuba PDF yang menyenaraikan fail dalam panel lampiran atau yang mempunyai fail yang disemat pada halaman.",
+  "unreadable": "Lampiran tidak dapat dibaca ({count})",
+  "openError": "PDF ini tidak dapat dibaca. Cuba salinan lain.",
+  "protectedError": "PDF ini disulitkan. Buka salinan yang tidak dikunci untuk mengekstrak lampirannya.",
+  "zipError": "ZIP tidak dapat dicipta. Cuba lagi atau muat turun fail satu demi satu."
+}

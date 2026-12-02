@@ -1074,6 +1074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDFの添付ファイルを抽出",
+    slug: "extract-pdf-attachments",
+  },
+  {
+    category: "pdf",
     name: "PDFから表を抽出",
     slug: "extract-pdf-tables",
   },

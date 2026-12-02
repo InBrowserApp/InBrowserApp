@@ -1,0 +1,22 @@
+{
+  "open": "PDF öffnen",
+  "change": "PDF wechseln",
+  "drop": "PDF hier ablegen, um die Anhänge anzuzeigen",
+  "privacy": "Deine PDF und ihre Anhänge bleiben in deinem Browser.",
+  "sample": "Beispiel ausprobieren",
+  "reading": "Anhänge werden gelesen…",
+  "attachments": "Anhänge ({count})",
+  "document": "Dokumentanhang",
+  "page": "Seite {page}",
+  "pages": "Seiten {pages}",
+  "download": "Herunterladen",
+  "downloadFile": "{name} herunterladen",
+  "downloadAll": "Alle herunterladen (ZIP)",
+  "zipping": "ZIP wird vorbereitet…",
+  "noAttachments": "Keine eingebetteten Anhänge gefunden",
+  "noAttachmentsHint": "Versuche es mit einer PDF, die Dateien in der Anhangsliste oder als Anhang auf einer Seite enthält.",
+  "unreadable": "Nicht lesbare Anhänge ({count})",
+  "openError": "Diese PDF ließ sich nicht lesen. Versuche es mit einer anderen Kopie.",
+  "protectedError": "Diese PDF ist verschlüsselt. Öffne eine entsperrte Kopie, um ihre Anhänge zu extrahieren.",
+  "zipError": "Die ZIP-Datei konnte nicht erstellt werden. Versuche es erneut oder lade die Dateien einzeln herunter."
+}
