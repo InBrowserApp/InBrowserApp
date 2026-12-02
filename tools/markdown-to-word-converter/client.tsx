@@ -15,12 +15,15 @@ import type EnglishMessages from "./messages/en.json"
 
 type Messages = typeof EnglishMessages
 type Feedback =
+  | "reading"
   | "working"
   | "ready"
   | "imagesOmitted"
   | "fileError"
   | "empty"
   | "failed"
+
+const defaultFilename = "document.docx"
 
 async function readMarkdown(file: File) {
   return new TextDecoder("utf-8", { fatal: true }).decode(
@@ -29,12 +32,19 @@ async function readMarkdown(file: File) {
 }
 
 export default function Client({ messages: m }: { messages: Messages }) {
-  const [source, setSource] = useState("")
-  const [filename, setFilename] = useState("document.docx")
+  const [{ source, filename }, setDraft] = useState({
+    source: "",
+    filename: defaultFilename,
+  })
   const [feedback, setFeedback] = useState<Feedback | null>(null)
   const revision = useRef(0)
   const editor = useRef<HTMLTextAreaElement>(null)
   const fileImport = useTextFileImport(readMarkdown)
+  const hasSource = Boolean(source.trim())
+  const busy = feedback === "reading" || feedback === "working"
+  const error =
+    feedback === "failed" || feedback === "empty" || feedback === "fileError"
+  const feedbackText = feedback && feedback !== "reading" ? m[feedback] : null
 
   useEffect(
     () => () => {
@@ -43,32 +53,32 @@ export default function Client({ messages: m }: { messages: Messages }) {
     []
   )
 
-  function resetResult() {
+  function resetResult(next: Feedback | null = null) {
     revision.current += 1
-    setFeedback(null)
+    setFeedback(next)
   }
 
-  function edit(text: string) {
+  function edit(source: string, nextFilename = filename) {
     fileImport.cancel()
     resetResult()
-    setSource(text)
+    setDraft({ source, filename: nextFilename })
   }
 
   function openFile(file: File) {
-    resetResult()
+    resetResult("reading")
     void fileImport.read(
       file,
-      (text) => {
-        setSource(text)
-        setFilename(`${file.name.replace(/\.[^.]*$/, "") || "document"}.docx`)
+      (source) => {
+        const stem = file.name.replace(/\.[^.]*$/, "")
+        setDraft({ source, filename: stem ? `${stem}.docx` : defaultFilename })
+        setFeedback(null)
       },
       () => setFeedback("fileError")
     )
   }
 
   async function download() {
-    if (!source.trim() || feedback === "working") return
-    fileImport.cancel()
+    if (!hasSource || busy) return
     const current = ++revision.current
     setFeedback("working")
     try {
@@ -85,10 +95,6 @@ export default function Client({ messages: m }: { messages: Messages }) {
       if (current === revision.current) setFeedback("failed")
     }
   }
-
-  const working = feedback === "working"
-  const error =
-    feedback === "failed" || feedback === "empty" || feedback === "fileError"
 
   return (
     <Card>
@@ -114,26 +120,25 @@ export default function Client({ messages: m }: { messages: Messages }) {
         <div className="flex flex-wrap items-center gap-2">
           <Button
             type="button"
-            className="min-h-11"
-            disabled={!source.trim()}
-            aria-disabled={working || undefined}
+            className="min-h-11 aria-disabled:opacity-50"
+            disabled={!hasSource}
+            aria-disabled={busy || undefined}
             onClick={() => void download()}
           >
-            {working ? (
+            {busy ? (
               <Spinner data-icon="inline-start" aria-hidden="true" />
             ) : (
               <Download data-icon="inline-start" aria-hidden="true" />
             )}
             {m.download}
           </Button>
-          {!source.trim() ? (
+          {!hasSource ? (
             <Button
               type="button"
               variant="ghost"
               className="min-h-11"
               onClick={() => {
-                edit(m.exampleSource)
-                setFilename("document.docx")
+                edit(m.exampleSource, defaultFilename)
                 editor.current?.focus()
               }}
             >
@@ -143,16 +148,15 @@ export default function Client({ messages: m }: { messages: Messages }) {
         </div>
         {error ? (
           <Alert variant="destructive">
-            <AlertTitle>{m[feedback]}</AlertTitle>
+            <AlertTitle>{feedbackText}</AlertTitle>
           </Alert>
-        ) : (
-          <div
-            role="status"
-            className="text-sm text-muted-foreground empty:hidden"
-          >
-            {feedback && m[feedback]}
-          </div>
-        )}
+        ) : null}
+        <div
+          role="status"
+          className="text-sm text-muted-foreground empty:sr-only"
+        >
+          {!error && feedbackText}
+        </div>
       </CardContent>
     </Card>
   )

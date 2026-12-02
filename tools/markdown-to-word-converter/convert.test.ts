@@ -46,7 +46,7 @@ it("keeps raw HTML literal and retains alt text for unavailable images", async (
     [
       `![Embedded pixel](data:image/png;base64,${png})`,
       "![Remote *diagram*](https://example.com/image.png)",
-      "![Relative & local](./image.png)",
+      "![Relative &amp; local &lt;ink&gt;](./image.png)",
       "![Damaged pixel](data:image/png;base64,iVBORbad)",
       '<img src="https://example.com/literal.png">',
       "A <b>literal</b> tag.",
@@ -57,7 +57,7 @@ it("keeps raw HTML literal and retains alt text for unavailable images", async (
   ).toHaveLength(1)
   expect(content).toContain('descr="Embedded pixel"')
   expect(content).toContain("Remote diagram")
-  expect(content).toContain("Relative &amp; local")
+  expect(content).toContain("Relative &amp; local &lt;ink&gt;")
   expect(content).toContain("Damaged pixel")
   expect(content).toContain("&lt;b&gt;literal&lt;/b&gt;")
   expect(content).toContain("&lt;img src=")
@@ -69,4 +69,27 @@ it("returns no document when Markdown contains only a link definition", async ()
   await expect(
     convertMarkdown("[ref]: https://example.com")
   ).resolves.toBeNull()
+})
+
+it("connects Markdown heading links to Word bookmarks, including duplicate headings", async () => {
+  const { content } = await convert(
+    "[First](#road-map_2026) [Second](#road-map_2026-1)\n\n## Road map_2026\n\n## Road map_2026"
+  )
+  const bookmarks = [
+    ...content.matchAll(/<w:bookmarkStart[^>]+w:name="([^"]+)"/g),
+  ]
+  expect(bookmarks).toHaveLength(2)
+  const anchors = [...content.matchAll(/<w:hyperlink[^>]+w:anchor="([^"]+)"/g)]
+  expect(anchors.map((match) => match[1])).toEqual(
+    bookmarks.map((match) => match[1])
+  )
+})
+
+it("marks Arabic and Hebrew paragraphs as right-to-left alongside English", async () => {
+  const { content } = await convert(
+    "# عنوان المستند\n\nעברית.\n\nEnglish paragraph."
+  )
+  expect(content.match(/<w:bidi(?: w:val="true")?\/>/g)).toHaveLength(2)
+  expect(content).toContain("<w:rtl")
+  expect(content).toContain("English paragraph.")
 })

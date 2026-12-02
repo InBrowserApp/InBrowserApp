@@ -14503,6 +14503,12 @@ importers:
       docx:
         specifier: 'catalog:'
         version: 9.16.0
+      entities:
+        specifier: 'catalog:'
+        version: 9.0.0
+      github-slugger:
+        specifier: 'catalog:'
+        version: 2.0.0
       marked:
         specifier: 'catalog:'
         version: 18.2.1

@@ -11,6 +11,8 @@
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
     "docx": "catalog:",
+    "entities": "catalog:",
+    "github-slugger": "catalog:",
     "marked": "catalog:"
   },
   "peerDependencies": {

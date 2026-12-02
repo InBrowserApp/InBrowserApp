@@ -55,6 +55,7 @@ it("offers a usable example and lets the user correct conversion failures", asyn
     .mockRejectedValueOnce(new Error("Write failed"))
     .mockResolvedValueOnce({ file: new Blob(), imagesOmitted: false })
   render(<Client messages={messages} />)
+  const status = screen.getByRole("status")
   const download = screen.getByRole<HTMLButtonElement>("button", {
     name: messages.download,
   })
@@ -68,11 +69,51 @@ it("offers a usable example and lets the user correct conversion failures", asyn
   fireEvent.click(download)
   expect((await screen.findByRole("alert")).textContent).toBe(messages.empty)
   expect(editor.value).toBe(messages.exampleSource)
+  expect(screen.getByRole("status")).toBe(status)
   fireEvent.click(download)
   expect((await screen.findByRole("alert")).textContent).toBe(messages.failed)
   fireEvent.click(download)
   await screen.findByText(messages.ready)
   expect(downloadBlob).toHaveBeenCalledWith(expect.any(Blob), "document.docx")
+})
+
+it("waits for a selected file before allowing another download", async () => {
+  const file = new File([], "Replacement.md")
+  let finish!: (contents: ArrayBuffer) => void
+  vi.spyOn(file, "arrayBuffer").mockReturnValueOnce(
+    new Promise((resolve) => {
+      finish = resolve
+    })
+  )
+  vi.mocked(convertMarkdown).mockResolvedValueOnce({
+    file: new Blob(),
+    imagesOmitted: false,
+  })
+  const { container } = render(<Client messages={messages} />)
+  const picker =
+    container.querySelector<HTMLInputElement>('input[type="file"]')!
+  const editor = screen.getByRole<HTMLTextAreaElement>("textbox")
+  const download = screen.getByRole("button", { name: messages.download })
+  fireEvent.change(editor, { target: { value: "# Previous draft" } })
+  fireEvent.change(picker, { target: { files: [file] } })
+  expect(editor.value).toBe("# Previous draft")
+  expect(editor.disabled).toBe(false)
+  expect(download.getAttribute("aria-disabled")).toBe("true")
+  fireEvent.click(download)
+  expect(convertMarkdown).not.toHaveBeenCalled()
+
+  await act(async () =>
+    finish(new TextEncoder().encode("# Replacement").buffer)
+  )
+  expect(editor.value).toBe("# Replacement")
+  expect(download.getAttribute("aria-disabled")).toBeNull()
+  fireEvent.click(download)
+  await screen.findByText(messages.ready)
+  expect(convertMarkdown).toHaveBeenCalledWith("# Replacement")
+  expect(downloadBlob).toHaveBeenCalledWith(
+    expect.any(Blob),
+    "Replacement.docx"
+  )
 })
 
 it("does not download an obsolete conversion after the source changes", async () => {
@@ -86,7 +127,10 @@ it("does not download an obsolete conversion after the source changes", async ()
   const editor = screen.getByRole("textbox")
   fireEvent.change(editor, { target: { value: "First draft" } })
   const download = screen.getByRole("button", { name: messages.download })
+  download.focus()
   fireEvent.click(download)
+  expect(document.activeElement).toBe(download)
+  expect(download.getAttribute("aria-disabled")).toBe("true")
   await waitFor(() => expect(convertMarkdown).toHaveBeenCalledTimes(1))
   fireEvent.click(download)
   fireEvent.change(editor, { target: { value: "Revised draft" } })
