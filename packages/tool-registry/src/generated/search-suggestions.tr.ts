@@ -24,6 +24,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "3B Kesit Görüntüleyici",
+    slug: "3d-section-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "3MF Parça Birleştirme ve Ayırma",
     slug: "3mf-part-merge-split",
   },

@@ -1,0 +1,19 @@
+{
+  "reader": "Snittvisare för 3D-modeller",
+  "open": "Öppna 3D-modell",
+  "replace": "Öppna en annan 3D-modell",
+  "clear": "Stäng modell",
+  "releaseFile": "Släpp för att öppna modellen",
+  "drop": "Släpp en 3D-modell här",
+  "privacy": "Din modell stannar på den här enheten.",
+  "example": "Prova ett exempel",
+  "loading": "Öppnar 3D-modellen…",
+  "invalid": "Det gick inte att öppna modellen. Välj en STEP-, STP-, STL-, OBJ-, PLY- eller GLB-fil med 3D-geometri.",
+  "renderError": "Det gick inte att starta 3D-vyn. Prova en webbläsare där WebGL 2 är tillgängligt.",
+  "viewport": "Snittvy i 3D",
+  "section": "Snittvy",
+  "axis": "Snittaxel",
+  "position": "Snittposition",
+  "flip": "Byt sida",
+  "keyboardControls": "Använd piltangenterna för att rotera och + eller − för att zooma. Håll ned Skift och använd piltangenterna för att panorera."
+}

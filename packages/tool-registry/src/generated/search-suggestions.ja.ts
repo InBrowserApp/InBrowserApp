@@ -24,6 +24,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "3D 断面ビューアー",
+    slug: "3d-section-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "3MF パーツの結合・分割",
     slug: "3mf-part-merge-split",
   },

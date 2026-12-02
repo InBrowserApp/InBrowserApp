@@ -1,0 +1,4 @@
+{
+  "name": "3D 剖面查看器",
+  "description": "使用可调节的剖切平面查看 3D 模型内部。沿 X、Y 或 Z 轴移动剖切位置并翻转可见侧。在本地打开 STEP、STL、OBJ、PLY 或 GLB。"
+}

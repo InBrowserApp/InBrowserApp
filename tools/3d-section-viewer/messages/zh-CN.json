@@ -1,0 +1,19 @@
+{
+  "reader": "3D 剖面查看器",
+  "open": "打开 3D 模型",
+  "replace": "打开其他 3D 模型",
+  "clear": "关闭模型",
+  "releaseFile": "松开以打开模型",
+  "drop": "将 3D 模型拖放到此处",
+  "privacy": "模型始终保留在此设备上。",
+  "example": "试用示例",
+  "loading": "正在打开 3D 模型…",
+  "invalid": "无法打开此模型。请选择包含三维几何体的 STEP、STP、STL、OBJ、PLY 或 GLB 文件。",
+  "renderError": "无法启动三维视图。请尝试使用支持 WebGL 2 的浏览器。",
+  "viewport": "3D 剖面视图",
+  "section": "剖面视图",
+  "axis": "剖切轴",
+  "position": "剖切位置",
+  "flip": "翻转显示侧",
+  "keyboardControls": "使用方向键旋转，按住 Shift 并使用方向键平移，使用 + 或 − 缩放。"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore di sezioni 3D",
+  "description": "Esamina l’interno di un modello 3D con un piano di sezione regolabile. Sposta la sezione lungo X, Y o Z e inverti il lato visibile. Apri file STEP, STL, OBJ, PLY o GLB in locale."
+}

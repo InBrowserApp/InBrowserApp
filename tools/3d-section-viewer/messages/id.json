@@ -1,0 +1,19 @@
+{
+  "reader": "Penampil Penampang Model 3D",
+  "open": "Buka model 3D",
+  "replace": "Buka model 3D lain",
+  "clear": "Tutup model",
+  "releaseFile": "Lepaskan untuk membuka model",
+  "drop": "Letakkan model 3D di sini",
+  "privacy": "Model tetap di perangkat Anda.",
+  "example": "Coba contoh",
+  "loading": "Membuka model 3D…",
+  "invalid": "Model ini tidak dapat dibuka. Pilih file STEP, STP, STL, OBJ, PLY, atau GLB yang berisi geometri 3D.",
+  "renderError": "Tampilan 3D tidak dapat dimuat. Coba browser yang mendukung WebGL 2.",
+  "viewport": "Tampilan penampang 3D",
+  "section": "Tampilkan penampang",
+  "axis": "Sumbu potong",
+  "position": "Posisi bidang potong",
+  "flip": "Ganti sisi yang terlihat",
+  "keyboardControls": "Gunakan tombol panah untuk memutar. Tahan Shift sambil menekan tombol panah untuk menggeser tampilan. Tekan + atau − untuk memperbesar atau memperkecil."
+}

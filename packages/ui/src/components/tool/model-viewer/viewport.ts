@@ -17,7 +17,7 @@ import {
 import { OrbitControls } from "three/addons/controls/OrbitControls.js"
 import { saveViewportPng } from "../../../lib/save-viewport-png"
 import { createModelMeasurement } from "../../../lib/model-measurement"
-import type { AnimationClip, Material, Mesh } from "three"
+import type { AnimationClip, Material, Mesh, Plane } from "three"
 import type { OpenModel } from "./load-model"
 
 export function createModelViewport(
@@ -28,7 +28,8 @@ export function createModelViewport(
     center,
     zUp,
     animations,
-  }: Pick<OpenModel, "object" | "size" | "center" | "zUp" | "animations">
+  }: Pick<OpenModel, "object" | "size" | "center" | "zUp" | "animations">,
+  section?: Plane
 ) {
   const initialRadius = size.length() / 2 || 1
   let radius = initialRadius
@@ -43,6 +44,20 @@ export function createModelViewport(
   origin.position.copy(center).negate()
   origin.add(object)
   scene.add(origin)
+  const unclipped = new Map<Material, Plane[] | null>()
+  if (section) {
+    renderer.localClippingEnabled = true
+    object.traverse((node) => {
+      const { material } = node as Mesh
+      if (!material) return
+      for (const surface of Array.isArray(material) ? material : [material]) {
+        if (unclipped.has(surface)) continue
+        const original = surface.clippingPlanes
+        unclipped.set(surface, original)
+        surface.clippingPlanes = [...(original ?? []), section]
+      }
+    })
+  }
   const grid = new GridHelper(radius * 7, 24)
   if (zUp) grid.rotation.x = Math.PI / 2
   grid.position[zUp ? "z" : "y"] = -(zUp ? size.z : size.y) / 2 - radius * 0.03
@@ -126,6 +141,11 @@ export function createModelViewport(
   return {
     canMeasure: measurement.canMeasure,
     refresh: render,
+    setSectionEnabled(enabled: boolean) {
+      if (!section || renderer.localClippingEnabled === enabled) return
+      renderer.localClippingEnabled = enabled
+      render()
+    },
     fit() {
       const direction = camera.position.clone().sub(controls.target)
       controls.target.set(0, 0, 0)
@@ -212,6 +232,8 @@ export function createModelViewport(
       })
     },
     dispose() {
+      for (const [material, original] of unclipped)
+        material.clippingPlanes = original
       renderer.setAnimationLoop(null)
       mixer?.stopAllAction()
       mixer?.uncacheRoot(object)

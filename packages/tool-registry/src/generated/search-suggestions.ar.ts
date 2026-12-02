@@ -24,6 +24,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "عارض مقاطع النماذج ثلاثية الأبعاد",
+    slug: "3d-section-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "دمج قطع 3MF وفصلها",
     slug: "3mf-part-merge-split",
   },

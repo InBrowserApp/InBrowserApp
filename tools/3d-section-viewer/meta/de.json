@@ -1,0 +1,4 @@
+{
+  "name": "Schnittansicht für 3D-Modelle",
+  "description": "Sieh mit einer verschiebbaren Schnittebene ins Innere eines 3D-Modells. Verschiebe den Schnitt entlang X, Y oder Z und wechsle die sichtbare Seite. Öffne STEP, STL, OBJ, PLY oder GLB lokal."
+}

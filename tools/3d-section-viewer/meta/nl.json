@@ -1,0 +1,4 @@
+{
+  "name": "Doorsnedeviewer voor 3D-modellen",
+  "description": "Bekijk de binnenkant van een 3D-model met een verstelbaar snijvlak. Verplaats het vlak langs X, Y of Z en wissel van zichtbare zijde. Open STEP, STL, OBJ, PLY of GLB lokaal."
+}

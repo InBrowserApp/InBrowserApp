@@ -1,0 +1,19 @@
+{
+  "reader": "Przeglądarka przekrojów 3D",
+  "open": "Otwórz model 3D",
+  "replace": "Otwórz inny model 3D",
+  "clear": "Zamknij model",
+  "releaseFile": "Upuść, aby otworzyć model",
+  "drop": "Upuść tutaj model 3D",
+  "privacy": "Model pozostaje na Twoim urządzeniu.",
+  "example": "Wypróbuj przykład",
+  "loading": "Otwieranie modelu 3D…",
+  "invalid": "Nie udało się otworzyć modelu. Wybierz plik STEP, STP, STL, OBJ, PLY lub GLB z geometrią 3D.",
+  "renderError": "Nie udało się uruchomić widoku 3D. Spróbuj w przeglądarce z obsługą WebGL 2.",
+  "viewport": "Widok przekroju modelu 3D",
+  "section": "Widok przekroju",
+  "axis": "Oś przekroju",
+  "position": "Położenie przekroju",
+  "flip": "Zmień stronę",
+  "keyboardControls": "Obracaj model klawiszami strzałek, przesuwaj widok za pomocą Shift i strzałek oraz zmieniaj powiększenie klawiszami + i −."
+}

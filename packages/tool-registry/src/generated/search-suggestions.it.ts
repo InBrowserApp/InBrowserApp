@@ -24,6 +24,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Visualizzatore di sezioni 3D",
+    slug: "3d-section-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "Unione e separazione di parti 3MF",
     slug: "3mf-part-merge-split",
   },

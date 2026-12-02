@@ -24,6 +24,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Doorsnedeviewer voor 3D-modellen",
+    slug: "3d-section-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "3MF-onderdelen samenvoegen en splitsen",
     slug: "3mf-part-merge-split",
   },

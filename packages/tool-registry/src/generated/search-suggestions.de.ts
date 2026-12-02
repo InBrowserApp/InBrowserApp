@@ -24,6 +24,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Schnittansicht für 3D-Modelle",
+    slug: "3d-section-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "3MF-Bauteile zusammenfügen und trennen",
     slug: "3mf-part-merge-split",
   },

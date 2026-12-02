@@ -1,0 +1,19 @@
+{
+  "reader": "3D Section Viewer",
+  "open": "Open 3D model",
+  "replace": "Open another 3D model",
+  "clear": "Close model",
+  "releaseFile": "Release to open the model",
+  "drop": "Drop a 3D model here",
+  "privacy": "Your model stays on this device.",
+  "example": "Try an example",
+  "loading": "Opening 3D model…",
+  "invalid": "Could not open this model. Choose a STEP, STP, STL, OBJ, PLY, or GLB file with 3D geometry.",
+  "renderError": "The 3D view could not start. Try a browser with WebGL 2 available.",
+  "viewport": "3D section view",
+  "section": "Section view",
+  "axis": "Section axis",
+  "position": "Section position",
+  "flip": "Flip side",
+  "keyboardControls": "Use the arrow keys to rotate, Shift with the arrow keys to pan, and + or − to zoom."
+}

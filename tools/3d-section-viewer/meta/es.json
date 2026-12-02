@@ -1,0 +1,4 @@
+{
+  "name": "Visor de secciones 3D",
+  "description": "Mira el interior de un modelo 3D con un plano de corte ajustable. Desplaza el corte en X, Y o Z e invierte el lado visible. Abre archivos STEP, STL, OBJ, PLY o GLB en tu dispositivo."
+}

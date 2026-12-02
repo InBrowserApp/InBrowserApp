@@ -1,0 +1,19 @@
+{
+  "reader": "Visualizzatore di sezioni 3D",
+  "open": "Apri modello 3D",
+  "replace": "Apri un altro modello 3D",
+  "clear": "Chiudi modello",
+  "releaseFile": "Rilascia per aprire il modello",
+  "drop": "Trascina qui un modello 3D",
+  "privacy": "Il modello resta sul tuo dispositivo.",
+  "example": "Prova un esempio",
+  "loading": "Apertura del modello 3D…",
+  "invalid": "Impossibile aprire questo modello. Scegli un file STEP, STP, STL, OBJ, PLY o GLB con geometria 3D.",
+  "renderError": "Impossibile avviare la vista 3D. Prova con un browser che supporta WebGL 2.",
+  "viewport": "Vista in sezione 3D",
+  "section": "Vista in sezione",
+  "axis": "Asse di sezione",
+  "position": "Posizione della sezione",
+  "flip": "Inverti lato",
+  "keyboardControls": "Usa le frecce per ruotare, Maiusc e le frecce per spostare la vista, e + o − per regolare lo zoom."
+}

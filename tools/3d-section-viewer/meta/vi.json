@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem mặt cắt mô hình 3D",
+  "description": "Xem bên trong mô hình 3D bằng mặt phẳng cắt có thể điều chỉnh. Di chuyển mặt phẳng theo trục X, Y hoặc Z và đổi phía hiển thị. Mở tệp STEP, STL, OBJ, PLY hoặc GLB ngay trên thiết bị."
+}

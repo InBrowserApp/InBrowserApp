@@ -1,0 +1,19 @@
+{
+  "reader": "Pemapar Keratan Rentas Model 3D",
+  "open": "Buka model 3D",
+  "replace": "Buka model 3D lain",
+  "clear": "Tutup model",
+  "releaseFile": "Lepaskan untuk membuka model",
+  "drop": "Lepaskan model 3D di sini",
+  "privacy": "Model kekal pada peranti anda.",
+  "example": "Cuba contoh",
+  "loading": "Membuka model 3D…",
+  "invalid": "Model ini tidak dapat dibuka. Pilih fail STEP, STP, STL, OBJ, PLY atau GLB yang mempunyai geometri 3D.",
+  "renderError": "Paparan 3D tidak dapat dimulakan. Cuba pelayar yang menyokong WebGL 2.",
+  "viewport": "Paparan keratan rentas 3D",
+  "section": "Papar keratan rentas",
+  "axis": "Paksi potongan",
+  "position": "Kedudukan satah keratan",
+  "flip": "Tukar sisi paparan",
+  "keyboardControls": "Gunakan kekunci anak panah untuk memutar, tahan Shift sambil menekan kekunci anak panah untuk mengalih pandangan, dan gunakan + atau − untuk zum."
+}

@@ -1,0 +1,19 @@
+{
+  "reader": "Visualizador de seções 3D",
+  "open": "Abrir modelo 3D",
+  "replace": "Abrir outro modelo 3D",
+  "clear": "Fechar modelo",
+  "releaseFile": "Solte para abrir o modelo",
+  "drop": "Solte um modelo 3D aqui",
+  "privacy": "Seu modelo fica neste dispositivo.",
+  "example": "Experimentar um exemplo",
+  "loading": "Abrindo modelo 3D…",
+  "invalid": "Não foi possível abrir este modelo. Escolha um arquivo STEP, STP, STL, OBJ, PLY ou GLB com geometria 3D.",
+  "renderError": "Não foi possível iniciar a visualização 3D. Experimente um navegador com suporte a WebGL 2.",
+  "viewport": "Vista em corte 3D",
+  "section": "Vista em corte",
+  "axis": "Eixo de corte",
+  "position": "Posição do corte",
+  "flip": "Inverter lado",
+  "keyboardControls": "Use as setas para girar, Shift com as setas para mover a vista e + ou − para ajustar o zoom."
+}

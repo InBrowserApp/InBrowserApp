@@ -11,6 +11,7 @@
     "@tool/3d-model-comparison": "workspace:*",
     "@tool/3d-model-turntable-video": "workspace:*",
     "@tool/3d-printing-cost-calculator": "workspace:*",
+    "@tool/3d-section-viewer": "workspace:*",
     "@tool/3mf-part-merge-split": "workspace:*",
     "@tool/3mf-to-stl-converter": "workspace:*",
     "@tool/3mf-viewer": "workspace:*",

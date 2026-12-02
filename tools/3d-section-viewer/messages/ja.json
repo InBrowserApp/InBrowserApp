@@ -1,0 +1,19 @@
+{
+  "reader": "3D 断面ビューアー",
+  "open": "3D モデルを開く",
+  "replace": "別の 3D モデルを開く",
+  "clear": "モデルを閉じる",
+  "releaseFile": "ドロップしてモデルを開く",
+  "drop": "3D モデルをここにドロップ",
+  "privacy": "モデルはこのデバイス内に保持されます。",
+  "example": "サンプルを試す",
+  "loading": "3D モデルを開いています…",
+  "invalid": "このモデルを開けませんでした。3D ジオメトリを含む STEP、STP、STL、OBJ、PLY、GLB ファイルを選択してください。",
+  "renderError": "3D ビューを開始できませんでした。WebGL 2 を使用できるブラウザーをお試しください。",
+  "viewport": "3D 断面ビュー",
+  "section": "断面ビュー",
+  "axis": "断面の軸",
+  "position": "断面の位置",
+  "flip": "表示側を反転",
+  "keyboardControls": "矢印キーで回転、Shift と矢印キーでパン、+ または − でズームします。"
+}
