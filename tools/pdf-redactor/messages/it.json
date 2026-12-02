@@ -30,6 +30,7 @@
   "clearMatches": "Rimuovi i segni della ricerca",
   "noMatches": "Nessuna corrispondenza trovata.",
   "searchError": "Impossibile completare la ricerca in questo PDF. Riprova oppure traccia rettangoli sui dati che vuoi rimuovere.",
+  "searchOutdated": "Cerca di nuovo le corrispondenze o rimuovi i segni della ricerca prima di scaricare.",
   "redactions": "Aree contrassegnate: {count}",
   "download": "Scarica PDF oscurato",
   "exportNote": "Nel PDF scaricato, ogni pagina è un’immagine. Non puoi selezionare o cercare testo né fare clic sui link.",

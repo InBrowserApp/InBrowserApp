@@ -30,6 +30,7 @@
   "clearMatches": "Suchmarkierungen löschen",
   "noMatches": "Keine Treffer gefunden.",
   "searchError": "Die Suche in dieser PDF konnte nicht abgeschlossen werden. Versuche es erneut oder markiere die Angaben von Hand.",
+  "searchOutdated": "Wähle erneut „Treffer finden“ oder lösche die Suchmarkierungen vor dem Download.",
   "redactions": "Markierte Bereiche: {count}",
   "download": "Geschwärzte PDF herunterladen",
   "exportNote": "Die PDF-Datei enthält die Seiten als Bilder. Text lässt sich darin weder markieren noch durchsuchen. Links sind nicht mehr anklickbar.",

@@ -30,6 +30,7 @@
   "clearMatches": "Rensa sökmarkeringar",
   "noMatches": "Inga träffar hittades.",
   "searchError": "Det gick inte att slutföra sökningen i PDF-filen. Försök igen eller markera uppgifterna manuellt.",
+  "searchOutdated": "Välj ”Hitta träffar” igen eller rensa sökmarkeringarna innan du laddar ner.",
   "redactions": "Markerade områden: {count}",
   "download": "Ladda ner maskerad PDF",
   "exportNote": "Den nedladdade PDF-filen består av sidbilder. Möjligheten att markera och söka i text samt klickbara länkar tas bort.",

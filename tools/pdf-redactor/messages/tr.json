@@ -30,6 +30,7 @@
   "clearMatches": "Arama işaretlerini temizle",
   "noMatches": "Eşleşme bulunamadı.",
   "searchError": "Bu PDF’de arama tamamlanamadı. Tekrar deneyin veya bilgileri elle işaretleyin.",
+  "searchOutdated": "İndirmeden önce eşleşmeleri yeniden bulun veya arama işaretlerini temizleyin.",
   "redactions": "İşaretlenen alan sayısı {count}",
   "download": "Karartılmış PDF’yi indir",
   "exportNote": "İndirilen PDF’nin sayfaları görsel olarak kaydedilir. Metin seçilemez veya aranamaz, bağlantılara tıklanamaz.",

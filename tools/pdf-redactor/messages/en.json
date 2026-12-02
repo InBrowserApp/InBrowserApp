@@ -30,6 +30,7 @@
   "clearMatches": "Clear search marks",
   "noMatches": "No matches found.",
   "searchError": "Could not finish searching this PDF. Try again or draw over the details manually.",
+  "searchOutdated": "Find matches again or clear the search marks before downloading.",
   "redactions": "Areas marked: {count}",
   "download": "Download redacted PDF",
   "exportNote": "The downloaded PDF uses page images. Text selection, search, and clickable links are removed.",

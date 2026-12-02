@@ -30,6 +30,7 @@
   "clearMatches": "Borrar marcas de búsqueda",
   "noMatches": "No se encontraron coincidencias.",
   "searchError": "No se pudo completar la búsqueda en este PDF. Vuelve a intentarlo o dibuja recuadros sobre los datos que quieras eliminar.",
+  "searchOutdated": "Vuelve a buscar coincidencias o borra las marcas de búsqueda antes de descargar.",
   "redactions": "Zonas marcadas: {count}",
   "download": "Descargar PDF censurado",
   "exportNote": "Las páginas del PDF descargado son imágenes. El texto no se puede seleccionar ni buscar y los enlaces dejan de funcionar.",

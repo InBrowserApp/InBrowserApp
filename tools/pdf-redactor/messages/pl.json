@@ -30,6 +30,7 @@
   "clearMatches": "Usuń zaznaczenia z wyszukiwania",
   "noMatches": "Brak dopasowań.",
   "searchError": "Nie udało się dokończyć wyszukiwania w tym PDF-ie. Spróbuj ponownie lub zaznacz informacje ręcznie.",
+  "searchOutdated": "Przed pobraniem ponownie znajdź dopasowania lub usuń zaznaczenia z wyszukiwania.",
   "redactions": "Zaznaczone obszary: {count}",
   "download": "Pobierz zaczerniony PDF",
   "exportNote": "Każda strona pobranego PDF jest obrazem. Zaznaczanie i wyszukiwanie tekstu oraz klikanie linków nie są dostępne.",

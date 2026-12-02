@@ -13,7 +13,7 @@ type Props = {
   document: PDFDocumentProxy
   page: number
   regions: readonly Region[]
-  focused?: Region
+  focused?: { region: Region }
   zoom: number
   pan: boolean
   busy: boolean
@@ -198,6 +198,7 @@ export function Preview({
   }
 
   const selection = draft ?? (anchor && cursor && rectangle(anchor, cursor))
+  const target = focused?.region
   const ready = preview && preview !== "error"
   const ratio = ready ? preview.width / preview.height : 1
 
@@ -265,9 +266,15 @@ export function Preview({
           aria-hidden="true"
         >
           {regions.map((region, index) => (
-            <Mark key={index} region={region} />
+            <Mark
+              key={index}
+              region={region}
+              focusRef={region === target ? focusMark : undefined}
+            />
           ))}
-          {focused && <Mark region={focused} focusRef={focusMark} />}
+          {target && !regions.includes(target) && (
+            <Mark region={target} focusRef={focusMark} revealOnly />
+          )}
           {selection && <Mark region={selection} draft />}
           {cursor && (
             <div
@@ -286,18 +293,20 @@ function Mark({
   region,
   draft,
   focusRef,
+  revealOnly,
 }: {
   region: Region
   draft?: boolean
   focusRef?: RefObject<HTMLDivElement | null>
+  revealOnly?: boolean
 }) {
   return (
     <div
       ref={focusRef}
       className={cn(
         "absolute",
-        focusRef ? "z-10 ring-2 ring-sky-500 ring-offset-1" : "bg-black",
-        draft && "bg-black/75 ring-1 ring-primary"
+        !revealOnly && (draft ? "bg-black/75 ring-1 ring-primary" : "bg-black"),
+        focusRef && !revealOnly && "z-10 ring-2 ring-sky-500 ring-offset-1"
       )}
       style={{
         left: `${region.left * 100}%`,

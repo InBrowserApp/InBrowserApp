@@ -30,6 +30,7 @@
   "clearMatches": "Zoekmarkeringen wissen",
   "noMatches": "Geen treffers gevonden.",
   "searchError": "De zoekopdracht in deze PDF kon niet worden voltooid. Probeer het opnieuw of teken zelf vlakken over de gegevens.",
+  "searchOutdated": "Kies opnieuw ‘Treffers zoeken’ of wis de zoekmarkeringen voordat u downloadt.",
   "redactions": "Gemarkeerde gebieden: {count}",
   "download": "Zwartgelakte PDF downloaden",
   "exportNote": "De gedownloade PDF bestaat uit pagina-afbeeldingen. Tekst selecteren en doorzoeken en op links klikken is niet meer mogelijk.",

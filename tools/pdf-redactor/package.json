@@ -8,6 +8,7 @@
     "./page": "./index.astro"
   },
   "dependencies": {
+    "@embedpdf/pdfium": "catalog:",
     "@workspace/pdf-reader": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
@@ -21,6 +22,7 @@
   },
   "devDependencies": {
     "@testing-library/react": "catalog:",
+    "@types/emscripten": "catalog:",
     "vitest": "catalog:"
   }
 }

@@ -30,6 +30,7 @@
   "clearMatches": "清除搜尋標記",
   "noMatches": "找不到相符項目。",
   "searchError": "無法完成搜尋這份 PDF。請再試一次，或手動框選要移除的內容。",
+  "searchOutdated": "下載前，請再次尋找相符項目，或清除搜尋標記。",
   "redactions": "已標記 {count} 處",
   "download": "下載已遮蔽的 PDF",
   "exportNote": "下載的 PDF 由頁面圖片組成，無法選取或搜尋文字，連結也無法點擊。",

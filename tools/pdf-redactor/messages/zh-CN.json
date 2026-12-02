@@ -30,6 +30,7 @@
   "clearMatches": "清除搜索标记",
   "noMatches": "未找到匹配项。",
   "searchError": "未能完成 PDF 搜索。请重试，或手动框选要移除的内容。",
+  "searchOutdated": "下载前，请再次查找匹配项，或清除搜索标记。",
   "redactions": "已标记 {count} 处",
   "download": "下载脱敏 PDF",
   "exportNote": "导出的 PDF 由页面图片组成，文字无法选中或搜索，链接也无法点击。",

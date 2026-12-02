@@ -8,7 +8,7 @@ import {
   TriangleAlert,
   Upload,
 } from "@workspace/ui/icons"
-import { KeywordPanel } from "./keyword-panel"
+import { KeywordPanel, type KeywordQuery } from "./keyword-panel"
 import { Preview } from "./preview"
 import { Toolbar } from "./toolbar"
 import type { ReactNode } from "react"
@@ -43,9 +43,22 @@ export default function Editor({
   const [pan, setPan] = useState(false)
   const [redactions, setRedactions] = useState<Redactions>({})
   const [searching, setSearching] = useState(0)
-  const [marks, setMarks] = useState<SearchMark[]>()
-  const [focused, setFocused] = useState<Region>()
+  const [query, setQuery] = useState<KeywordQuery>({
+    terms: "",
+    matchCase: false,
+  })
+  const [search, setSearch] = useState<{
+    query: KeywordQuery
+    marks: SearchMark[]
+  }>()
+  const [focused, setFocused] = useState<{ region: Region }>()
   const [result, setResult] = useState<"downloaded" | "exportError">()
+  const marks = search?.marks
+  const outdated = Boolean(
+    search &&
+    (search.query.terms.trim() !== query.terms.trim() ||
+      search.query.matchCase !== query.matchCase)
+  )
   const selected = useMemo(() => {
     const pages: Record<number, Region[]> = {}
     for (const [number, regions] of Object.entries(redactions)) {
@@ -91,11 +104,11 @@ export default function Editor({
   function viewMatch(match: KeywordMatch) {
     setPage(match.page)
     const region = match.regions[0]
-    setFocused(region && { ...region })
+    setFocused(region && { region })
   }
 
   async function download() {
-    if (busy || searching || !count) return
+    if (busy || searching || outdated || !count) return
     onProgress(1)
     setResult(undefined)
     try {
@@ -147,7 +160,7 @@ export default function Editor({
           </p>
           <Button
             type="button"
-            disabled={!count || busy || searching > 0}
+            disabled={!count || busy || searching > 0 || outdated}
             onClick={() => void download()}
           >
             {busy ? (
@@ -177,10 +190,23 @@ export default function Editor({
           lang={lang}
           exporting={busy}
           searching={searching}
+          query={query}
+          outdated={outdated}
           marks={marks}
           progress={setSearching}
+          onQuery={(next) => {
+            setQuery(next)
+            setResult(undefined)
+          }}
+          onFound={(next) => {
+            setSearch({ query, marks: next })
+            setResult(undefined)
+            setFocused(undefined)
+          }}
           onMarks={(next) => {
-            setMarks(next)
+            setSearch((current) =>
+              current && next ? { ...current, marks: next } : undefined
+            )
             setResult(undefined)
             if (!next?.length) setFocused(undefined)
           }}
@@ -190,6 +216,7 @@ export default function Editor({
         <div className="min-w-0">
           <Toolbar
             messages={messages}
+            lang={lang}
             page={page}
             total={document.numPages}
             zoom={zoom}

@@ -1,13 +1,21 @@
-type Run = { str: string; hasEOL: boolean }
-type Slice = { run: number; start: number; end: number }
+export type TextSpan = { start: number; end: number; label?: string }
 
 const graphemes = new Intl.Segmenter(undefined, { granularity: "grapheme" })
+const rtl = /[\p{Script=Arabic}\p{Script=Hebrew}]/u
+
+export function stripDiscretionaryHyphens(value: string) {
+  // PDFium represents an extracted line-end hyphen with U+0002 or U+FFFE.
+  return value
+    .replaceAll("\u0002", "")
+    .replaceAll("\ufffe", "")
+    .replaceAll("\u00ad", "")
+}
 
 function normalize(value: string, matchCase: boolean) {
-  const text = value
-    .normalize("NFKC")
-    .replace(/\u00ad/gu, "")
-    .replace(/\s+/gu, " ")
+  const text = stripDiscretionaryHyphens(value.normalize("NFKC")).replace(
+    /\s+/gu,
+    " "
+  )
   return matchCase ? text : text.toUpperCase()
 }
 
@@ -22,77 +30,93 @@ export function keywordQueries(input: string, matchCase: boolean) {
   ]
 }
 
-function indexText(runs: readonly Run[], matchCase: boolean) {
-  const text: string[] = []
-  const offsets: Slice[] = []
-  function append(value: string, offset: Slice) {
-    for (let index = 0; index < value.length; index++) {
-      const unit = value[index]!
-      if (unit === " " && text.at(-1) === " ") continue
-      text.push(unit)
-      offsets.push(offset)
-    }
-  }
-  for (const [run, { str, hasEOL }] of runs.entries()) {
-    for (const { segment, index } of graphemes.segment(str)) {
-      append(normalize(segment, matchCase), {
-        run,
-        start: index,
-        end: index + segment.length,
-      })
-    }
-    if (hasEOL) append(" ", { run, start: str.length, end: str.length })
-  }
-  return { text: text.join(""), offsets }
-}
-
-function intersections(text: string, queries: readonly string[]) {
-  const found: { start: number; end: number }[] = []
-  for (const query of queries) {
-    let index = text.indexOf(query)
-    while (index !== -1) {
-      found.push({ start: index, end: index + query.length })
-      index = text.indexOf(query, index + 1)
-    }
-  }
-  found.sort((a, b) => a.start - b.start || b.end - a.end)
-  const merged: typeof found = []
-  for (const match of found) {
-    const previous = merged.at(-1)
-    if (previous && match.start < previous.end) {
-      previous.end = Math.max(previous.end, match.end)
-    } else {
-      merged.push(match)
+export function mergeSpans(spans: TextSpan[]) {
+  const merged: TextSpan[] = []
+  spans.sort((a, b) => a.start - b.start || b.end - a.end)
+  for (const span of spans) {
+    const prior = merged.at(-1)
+    if (!prior || span.start >= prior.end) {
+      merged.push({ ...span })
+    } else if (span.end > prior.end) {
+      prior.end = span.end
+      delete prior.label
+    } else if (
+      span.start === prior.start &&
+      span.end === prior.end &&
+      span.label
+    ) {
+      prior.label = span.label
     }
   }
   return merged
 }
 
-export function matchRuns(
-  runs: readonly Run[],
+function indexText(value: string, matchCase: boolean) {
+  const text: string[] = []
+  const offsets: TextSpan[] = []
+  for (const { segment, index } of graphemes.segment(value)) {
+    const piece = normalize(segment, matchCase)
+    const offset = { start: index, end: index + segment.length }
+    for (let i = 0; i < piece.length; i++) {
+      const unit = piece[i]!
+      if (unit === " " && text.at(-1) === " ") continue
+      text.push(unit)
+      offsets.push(offset)
+    }
+  }
+  return { text: text.join(""), offsets }
+}
+
+function escape(value: string) {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+}
+
+function rtlPattern(query: string) {
+  const words = query.split(" ").map((word) => {
+    if (!rtl.test(word)) return escape(word)
+    const reversed = Array.from(
+      graphemes.segment(word),
+      ({ segment }) => segment
+    )
+      .reverse()
+      .join("")
+    return reversed === word
+      ? escape(word)
+      : `(?:${escape(word)}|${escape(reversed)})`
+  })
+  // Some producers store RTL words in visual order and preserve selected words
+  // in logical order. Keep LTR numbers in their authored order inside a word.
+  return new RegExp(
+    `(?=(${words.join(" ")}|${words.reverse().join(" ")}))`,
+    "gu"
+  )
+}
+
+export function textSpans(
+  value: string,
   queries: readonly string[],
   matchCase: boolean
 ) {
-  const { text, offsets } = indexText(runs, matchCase)
-  return intersections(text, queries).map(({ start, end }) => {
-    const parts: Slice[] = []
-    for (let index = start; index < end; index++) {
-      const offset = offsets[index]!
-      if (offset.start === offset.end) continue
-      const previous = parts.at(-1)
-      if (previous?.run === offset.run) previous.end = offset.end
-      else parts.push({ ...offset })
+  const { text, offsets } = indexText(value, matchCase)
+  const spans: TextSpan[] = []
+  function append(index: number, length: number, label?: string) {
+    spans.push({
+      start: offsets[index]!.start,
+      end: offsets[index + length - 1]!.end,
+      label,
+    })
+  }
+  for (const query of queries) {
+    if (rtl.test(query)) {
+      for (const match of text.matchAll(rtlPattern(query)))
+        append(match.index, match[1]!.length, query)
+      continue
     }
-    const label = parts
-      .map(({ run, start, end }, index) => {
-        const prior = parts[index - 1]
-        const lineBreak =
-          prior && runs.slice(prior.run, run).some(({ hasEOL }) => hasEOL)
-        return `${lineBreak ? " " : ""}${runs[run]!.str.slice(start, end)}`
-      })
-      .join("")
-      .replace(/\s+/gu, " ")
-      .trim()
-    return { parts, text: label }
-  })
+    let index = text.indexOf(query)
+    while (index >= 0) {
+      append(index, query.length)
+      index = text.indexOf(query, index + 1)
+    }
+  }
+  return mergeSpans(spans)
 }

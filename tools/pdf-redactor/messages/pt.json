@@ -30,6 +30,7 @@
   "clearMatches": "Remover marcações da busca",
   "noMatches": "Nenhuma ocorrência encontrada.",
   "searchError": "Não foi possível concluir a busca neste PDF. Tente novamente ou desenhe retângulos sobre os dados que deseja remover.",
+  "searchOutdated": "Busque as ocorrências novamente ou remova as marcações da busca antes de baixar.",
   "redactions": "Áreas marcadas: {count}",
   "download": "Baixar PDF censurado",
   "exportNote": "As páginas do PDF baixado são imagens. O arquivo perde a seleção e a pesquisa de texto e os links clicáveis.",

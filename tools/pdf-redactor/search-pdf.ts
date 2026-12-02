@@ -1,113 +1,86 @@
-import { loadViewerStyles } from "@workspace/pdf-reader/viewer-styles"
-import { TextLayer } from "pdfjs-dist"
-import type { PageViewport, PDFDocumentProxy, PDFPageProxy } from "pdfjs-dist"
-import { keywordQueries, matchRuns } from "./match-text"
+import type { PageViewport, PDFDocumentProxy } from "pdfjs-dist"
+import type {
+  NativeMatch,
+  NativeReply,
+  NativeRequest,
+  PdfBox,
+} from "./pdfium-search"
 import type { KeywordMatch, Region } from "./types"
 
 function unit(value: number) {
   return Math.max(0, Math.min(1, value))
 }
 
-function includeLineBox(boxes: DOMRect[], box: DOMRect) {
-  if (box.width <= 0 || box.height <= 0) return
-  const last = boxes.at(-1)
-  if (last) {
-    const height = Math.min(last.height, box.height)
-    const overlap =
-      Math.min(last.bottom, box.bottom) - Math.max(last.top, box.top)
-    const gap = Math.max(last.left, box.left) - Math.min(last.right, box.right)
-    if (overlap >= height * 0.65 && gap <= height * 0.75) {
-      const x = Math.min(last.left, box.left)
-      const y = Math.min(last.top, box.top)
-      boxes[boxes.length - 1] = DOMRect.fromRect({
-        x,
-        y,
-        width: Math.max(last.right, box.right) - x,
-        height: Math.max(last.bottom, box.bottom) - y,
-      })
-      return
+function lineBoxes(boxes: PdfBox[]) {
+  const lines: PdfBox[] = []
+  for (const box of boxes) {
+    if (box.right <= box.left || box.top <= box.bottom) continue
+    const last = lines.at(-1)
+    if (last) {
+      const height = Math.min(last.top - last.bottom, box.top - box.bottom)
+      const overlap =
+        Math.min(last.top, box.top) - Math.max(last.bottom, box.bottom)
+      const gap =
+        Math.max(last.left, box.left) - Math.min(last.right, box.right)
+      if (overlap >= height * 0.65 && gap <= height * 0.75) {
+        lines[lines.length - 1] = {
+          left: Math.min(last.left, box.left),
+          right: Math.max(last.right, box.right),
+          bottom: Math.min(last.bottom, box.bottom),
+          top: Math.max(last.top, box.top),
+        }
+        continue
+      }
     }
+    lines.push(box)
   }
-  boxes.push(box)
+  return lines
 }
 
-function project(
-  box: DOMRect,
-  origin: DOMRect,
-  source: PageViewport,
-  target: PageViewport
-): Region | undefined {
-  if (box.width <= 0 || box.height <= 0) return
-  const pad = Math.max(1, Math.min(box.width, box.height) * 0.1)
-  const first = source.convertToPdfPoint(
-    box.left - origin.left - pad,
-    box.top - origin.top - pad
+function project(box: PdfBox, view: PageViewport): Region | undefined {
+  // Keep a small margin for raster antialiasing at the actual glyph boundary.
+  const pad = Math.max(
+    1,
+    Math.min(box.right - box.left, box.top - box.bottom) * 0.08
   )
-  const last = source.convertToPdfPoint(
-    box.right - origin.left + pad,
-    box.bottom - origin.top + pad
+  const [x1, y1] = view.convertToViewportPoint(box.left - pad, box.top + pad)
+  const [x2, y2] = view.convertToViewportPoint(
+    box.right + pad,
+    box.bottom - pad
   )
-  const [x1, y1] = target.convertToViewportPoint(first[0]!, first[1]!)
-  const [x2, y2] = target.convertToViewportPoint(last[0]!, last[1]!)
-  const left = unit(Math.min(x1!, x2!) / target.width)
-  const top = unit(Math.min(y1!, y2!) / target.height)
-  const right = unit(Math.max(x1!, x2!) / target.width)
-  const bottom = unit(Math.max(y1!, y2!) / target.height)
+  const left = unit(Math.min(x1!, x2!) / view.width)
+  const top = unit(Math.min(y1!, y2!) / view.height)
+  const right = unit(Math.max(x1!, x2!) / view.width)
+  const bottom = unit(Math.max(y1!, y2!) / view.height)
   return right > left && bottom > top ? { left, top, right, bottom } : undefined
 }
 
-async function findOnPage(
-  page: PDFPageProxy,
-  queries: string[],
-  matchCase: boolean,
-  host: HTMLDivElement,
-  signal: AbortSignal
+async function searchInWorker(
+  request: NativeRequest,
+  signal: AbortSignal,
+  progress: (page: number) => void
 ) {
-  const content = await page.getTextContent({ disableNormalization: true })
-  signal.throwIfAborted()
-  const runs = content.items.filter((item) => "str" in item)
-  const matches = matchRuns(runs, queries, matchCase)
-  if (!matches.length) return []
-
-  // Lay out the selectable text in reading order at rotation zero, then
-  // project its client rectangles into the same viewport as the preview.
-  const source = page.getViewport({ scale: 1, rotation: 0 })
-  const target = page.getViewport({ scale: 1 })
-  host.style.width = `${source.width}px`
-  host.style.height = `${source.height}px`
-  host.style.setProperty("--total-scale-factor", String(page.userUnit))
-  const container = document.createElement("div")
-  container.className = "textLayer"
-  host.replaceChildren(container)
-  const layer = new TextLayer({
-    textContentSource: content,
-    container,
-    viewport: source,
+  const worker = new Worker(new URL("./search.worker.ts", import.meta.url), {
+    type: "module",
   })
-  const cancel = () => layer.cancel()
-  signal.addEventListener("abort", cancel, { once: true })
+  let cancel: (() => void) | undefined
   try {
-    await layer.render()
-    signal.throwIfAborted()
-    const origin = host.getBoundingClientRect()
-    const range = document.createRange()
-    return matches.flatMap(({ parts, text }) => {
-      const boxes: DOMRect[] = []
-      for (const { run, start, end } of parts) {
-        const node = layer.textDivs[run]?.firstChild
-        if (!(node instanceof Text)) continue
-        range.setStart(node, start)
-        range.setEnd(node, end)
-        includeLineBox(boxes, range.getBoundingClientRect())
+    return await new Promise<NativeMatch[]>((resolve, reject) => {
+      cancel = () => reject(signal.reason)
+      signal.addEventListener("abort", cancel, { once: true })
+      worker.onmessage = ({ data }: MessageEvent<NativeReply>) => {
+        if ("progress" in data) progress(data.progress)
+        else if ("matches" in data) resolve(data.matches)
+        else reject(new Error("Could not search the PDF"))
       }
-      const regions = boxes
-        .map((box) => project(box, origin, source, target))
-        .filter((region) => region !== undefined)
-      return regions.length ? [{ page: page.pageNumber, text, regions }] : []
+      worker.onerror = ({ message }) => reject(new Error(message))
+      worker.onmessageerror = () =>
+        reject(new Error("Could not read the search results"))
+      worker.postMessage(request, [request.bytes.buffer as ArrayBuffer])
     })
   } finally {
-    signal.removeEventListener("abort", cancel)
-    host.replaceChildren()
+    if (cancel) signal.removeEventListener("abort", cancel)
+    worker.terminate()
   }
 }
 
@@ -118,27 +91,26 @@ export async function searchPdf(
   signal: AbortSignal,
   progress: (page: number) => void
 ) {
-  const queries = keywordQueries(input, matchCase)
-  if (!queries.length) return []
-  await loadViewerStyles()
+  const bytes = (await pdf.getData()).slice()
   signal.throwIfAborted()
-  const host = document.createElement("div")
-  host.dir = "ltr"
-  host.setAttribute("aria-hidden", "true")
-  host.style.cssText =
-    "position:fixed;inset:0 auto auto 0;visibility:hidden;pointer-events:none;--scale-factor:1;"
-  document.body.append(host)
-  try {
-    const matches: KeywordMatch[] = []
-    for (let index = 1; index <= pdf.numPages; index++) {
-      signal.throwIfAborted()
-      progress(index)
-      const page = await pdf.getPage(index)
-      const found = await findOnPage(page, queries, matchCase, host, signal)
-      for (const match of found) matches.push(match)
+  const found = await searchInWorker(
+    { bytes, pages: pdf.numPages, input, matchCase },
+    signal,
+    progress
+  )
+  const matches: KeywordMatch[] = []
+  const views = new Map<number, PageViewport>()
+  for (const { page, text, boxes } of found) {
+    signal.throwIfAborted()
+    let view = views.get(page)
+    if (!view) {
+      view = (await pdf.getPage(page)).getViewport({ scale: 1 })
+      views.set(page, view)
     }
-    return matches
-  } finally {
-    host.remove()
+    const regions = lineBoxes(boxes)
+      .map((box) => project(box, view))
+      .filter((item) => item !== undefined)
+    if (regions.length) matches.push({ page, text, regions })
   }
+  return matches
 }

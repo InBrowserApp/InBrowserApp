@@ -30,6 +30,7 @@
   "clearMatches": "Effacer les marques de recherche",
   "noMatches": "Aucun résultat.",
   "searchError": "Impossible de terminer la recherche dans ce PDF. Réessayez ou tracez des rectangles sur les éléments à supprimer.",
+  "searchOutdated": "Relancez la recherche ou effacez les marques de recherche avant de télécharger.",
   "redactions": "Zones marquées : {count}",
   "download": "Télécharger le PDF noirci",
   "exportNote": "Les pages du PDF téléchargé sont des images. Le texte ne peut plus être sélectionné ni recherché, et les liens sont désactivés.",

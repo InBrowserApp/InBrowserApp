@@ -101,6 +101,33 @@ test("recovers from an unreadable document and releases the PDF reader", async (
   expect(next.destroy).toHaveBeenCalledOnce()
 })
 
+test("keeps the current marks when a replacement PDF fails to open", async () => {
+  const { destroy } = reader()
+  render(<PdfRedactor messages={messages} />)
+  choose(new File(["valid"], "current.pdf"))
+  const preview = await screen.findByRole("application", {
+    name: messages.pagePreview,
+  })
+  fireEvent.keyDown(preview, { key: "Enter" })
+  fireEvent.keyDown(preview, { key: "ArrowRight", shiftKey: true })
+  fireEvent.keyDown(preview, { key: "ArrowDown", shiftKey: true })
+  fireEvent.keyDown(preview, { key: "Enter" })
+  const failed = vi.fn(async () => undefined)
+  mocks.openPdf.mockReturnValueOnce({
+    promise: Promise.reject(new Error("Bad PDF")),
+    destroy: failed,
+  })
+  choose(new File(["broken"], "replacement.pdf"))
+  expect((await screen.findByRole("alert")).textContent).toContain(
+    "replacement.pdf"
+  )
+  expect(screen.getByText("current.pdf")).toBeTruthy()
+  expect(screen.getByText("Areas marked: 1")).toBeTruthy()
+  expect(downloadButton().disabled).toBe(false)
+  expect(destroy).not.toHaveBeenCalled()
+  expect(failed).toHaveBeenCalledOnce()
+})
+
 test("passes the selected page and coordinates to export and can retry a failing export", async () => {
   const { pdf } = reader()
   mocks.exportPdf.mockRejectedValueOnce(new Error("could not export"))

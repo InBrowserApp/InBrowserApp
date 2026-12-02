@@ -17,14 +17,14 @@ export default function PdfRedactor({ messages, lang = "en" }: Props) {
   const [dragging, setDragging] = useState(false)
   const [progress, setProgress] = useState(0)
   const busy = progress > 0
-  const pdf = usePdf(file)
+  const { source, loading, failed } = usePdf(file)
 
   return (
     <div
       className="space-y-3"
       onDragOver={(event) => {
         event.preventDefault()
-        if (!pdf || "error" in pdf) setDragging(true)
+        if (!source || failed) setDragging(true)
       }}
       onDragLeave={(event) => {
         if (!event.currentTarget.contains(event.relatedTarget as Node | null)) {
@@ -35,7 +35,7 @@ export default function PdfRedactor({ messages, lang = "en" }: Props) {
         event.preventDefault()
         setDragging(false)
         const next = event.dataTransfer.files[0]
-        if ((!pdf || "error" in pdf) && next) setFile(next)
+        if ((!source || failed) && next) setFile(next)
       }}
     >
       <input
@@ -57,10 +57,11 @@ export default function PdfRedactor({ messages, lang = "en" }: Props) {
           dragging && "ring-2 ring-ring"
         )}
       >
-        {pdf && "document" in pdf ? (
+        {source ? (
           <Editor
-            document={pdf.document}
-            name={pdf.file.name}
+            key={source.id}
+            document={source.document}
+            name={source.file.name}
             messages={messages}
             lang={lang}
             onChange={() => picker.current?.click()}
@@ -74,7 +75,7 @@ export default function PdfRedactor({ messages, lang = "en" }: Props) {
                 <FileText className="size-6" aria-hidden="true" />
               </span>
               <p className="text-base font-medium" role="status">
-                {file && !pdf ? messages.opening : messages.dropPdf}
+                {loading ? messages.opening : messages.dropPdf}
               </p>
               <Button type="button" onClick={() => picker.current?.click()}>
                 <Upload aria-hidden="true" />
@@ -88,7 +89,17 @@ export default function PdfRedactor({ messages, lang = "en" }: Props) {
           </div>
         )}
       </Card>
-      {pdf && "error" in pdf && <Problem>{messages.openError}</Problem>}
+      {source && loading && (
+        <p role="status" className="px-3 text-sm text-muted-foreground">
+          {messages.opening} <bdi>{file?.name}</bdi>
+        </p>
+      )}
+      {failed && (
+        <Problem>
+          <bdi className="block font-medium">{failed.name}</bdi>
+          {messages.openError}
+        </Problem>
+      )}
     </div>
   )
 }

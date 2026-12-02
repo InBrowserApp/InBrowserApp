@@ -30,6 +30,7 @@
   "clearMatches": "Buang tanda carian",
   "noMatches": "Tiada padanan ditemui.",
   "searchError": "Carian dalam PDF ini tidak dapat diselesaikan. Cuba lagi atau tandakan butiran secara manual.",
+  "searchOutdated": "Cari padanan semula atau buang tanda carian sebelum memuat turun.",
   "redactions": "Kawasan ditanda: {count}",
   "download": "Muat turun PDF yang dihitamkan",
   "exportNote": "PDF yang dimuat turun menggunakan imej halaman. Teks tidak lagi boleh dipilih atau dicari dan pautan tidak lagi boleh diklik.",

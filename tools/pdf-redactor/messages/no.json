@@ -30,6 +30,7 @@
   "clearMatches": "Fjern søkemarkeringer",
   "noMatches": "Ingen treff.",
   "searchError": "Søket i PDF-en kunne ikke fullføres. Prøv igjen, eller marker opplysningene manuelt.",
+  "searchOutdated": "Velg «Finn treff» på nytt eller fjern søkemarkeringene før du laster ned.",
   "redactions": "Markerte områder: {count}",
   "download": "Last ned sladdet PDF",
   "exportNote": "Sidene i den nedlastede PDF-en er bilder. Muligheten til å markere og søke etter tekst forsvinner, og lenker kan ikke lenger klikkes på.",

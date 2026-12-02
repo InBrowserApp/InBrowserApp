@@ -30,6 +30,7 @@
   "clearMatches": "Bỏ đánh dấu kết quả",
   "noMatches": "Không tìm thấy kết quả khớp.",
   "searchError": "Không thể hoàn tất việc tìm kiếm trong tệp PDF này. Hãy thử lại hoặc tự vẽ khung quanh nội dung cần xóa.",
+  "searchOutdated": "Trước khi tải xuống, hãy chọn lại “Tìm kết quả khớp” hoặc chọn “Bỏ đánh dấu kết quả”.",
   "redactions": "Số vùng đã đánh dấu: {count}",
   "download": "Tải PDF đã che thông tin",
   "exportNote": "Các trang trong PDF tải xuống là ảnh. Bạn không thể chọn hay tìm kiếm văn bản hoặc bấm vào liên kết.",

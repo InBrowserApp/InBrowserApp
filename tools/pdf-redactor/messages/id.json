@@ -30,6 +30,7 @@
   "clearMatches": "Hapus tanda pencarian",
   "noMatches": "Tidak ditemukan kecocokan.",
   "searchError": "Pencarian dalam PDF ini tidak dapat diselesaikan. Coba lagi atau tandai bagian yang ingin dihapus secara manual.",
+  "searchOutdated": "Cari kecocokan lagi atau hapus tanda pencarian sebelum mengunduh.",
   "redactions": "Area yang ditandai: {count}",
   "download": "Unduh PDF tersensor",
   "exportNote": "Setiap halaman PDF yang diunduh berupa gambar. Teks tidak dapat dipilih atau dicari, dan tautan tidak dapat diklik.",
