@@ -1,0 +1,4 @@
+{
+  "name": "EML to MBOX Converter",
+  "description": "Convert multiple EML files into one MBOX mailbox. Keep email headers, bodies, and attachments, and download the archive directly from your browser."
+}

@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Wybierz pliki EML",
+  "changeFile": "Wybierz inne pliki",
+  "dropHint": "lub upuść tutaj pliki EML",
+  "privacy": "Pliki poczty pozostają na tym urządzeniu.",
+  "example": "Wypróbuj przykładowe wiadomości",
+  "selected": "Wybrane pliki: {count}",
+  "convert": "Konwertuj na MBOX",
+  "working": "Odczytywanie wiadomości…",
+  "cancel": "Anuluj",
+  "download": "Pobierz MBOX",
+  "converted": "Wiadomości w archiwum: {count}",
+  "skipped": "Pominięte pliki: {count}",
+  "noMessages": "Nie udało się odczytać żadnego z tych plików jako EML. Wybierz pliki EML wyeksportowane z programu pocztowego.",
+  "failed": "Nie udało się utworzyć pliku do pobrania. Spróbuj ponownie."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera EML till MBOX",
+  "description": "Konvertera flera EML-filer till en MBOX-brevlåda. Behåll meddelandehuvuden, innehåll och bilagor och ladda ner arkivet direkt från webbläsaren."
+}

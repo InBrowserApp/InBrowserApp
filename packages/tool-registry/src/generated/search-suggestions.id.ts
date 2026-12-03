@@ -1043,6 +1043,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-viewer",
   },
   {
+    category: "document",
+    name: "Konverter EML ke MBOX",
+    slug: "eml-to-mbox-converter",
+  },
+  {
     category: "text",
     name: "Salin dan Tempel Emoji",
     slug: "emoji-picker",

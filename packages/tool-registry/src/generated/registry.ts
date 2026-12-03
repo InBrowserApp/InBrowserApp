@@ -27393,6 +27393,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "eml-to-mbox-converter",
+    category: "document",
+    icon: "mails",
+    tags: [
+      "eml",
+      "mbox",
+      "email",
+      "batch",
+      "mailbox",
+      "archive",
+      "thunderbird",
+      "apple mail",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل EML إلى MBOX",
+        description:
+          "حوّل عدة ملفات EML إلى صندوق بريد واحد بتنسيق MBOX. احتفظ بترويسات الرسائل ومحتواها ومرفقاتها، ونزّل الأرشيف مباشرة من متصفحك.",
+      },
+      de: {
+        name: "EML in MBOX umwandeln",
+        description:
+          "Fasse mehrere EML-Dateien zu einem MBOX-Postfach zusammen. Lade das Archiv mit Kopfzeilen, Nachrichteninhalten und Anhängen direkt aus dem Browser herunter.",
+      },
+      en: {
+        name: "EML to MBOX Converter",
+        description:
+          "Convert multiple EML files into one MBOX mailbox. Keep email headers, bodies, and attachments, and download the archive directly from your browser.",
+      },
+      es: {
+        name: "Convertidor de EML a MBOX",
+        description:
+          "Convierte varios archivos EML en un solo buzón MBOX. Conserva los encabezados, el cuerpo y los adjuntos de los mensajes, y descarga el archivo desde tu navegador.",
+      },
+      fr: {
+        name: "Convertisseur EML en MBOX",
+        description:
+          "Convertissez plusieurs fichiers EML en une seule boîte aux lettres MBOX. Conservez les en-têtes, le corps et les pièces jointes, puis téléchargez l’archive depuis votre navigateur.",
+      },
+      he: {
+        name: "ממיר EML ל־MBOX",
+        description:
+          "המירו כמה קובצי EML לתיבת דואר אחת בפורמט MBOX. שמרו על כותרות ההודעות, גופי ההודעות והקבצים המצורפים, והורידו את הארכיון ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "EML से MBOX कन्वर्टर",
+        description:
+          "कई EML फ़ाइलों को एक MBOX मेलबॉक्स में बदलें। ईमेल हेडर, संदेश की सामग्री और अटैचमेंट साथ रखें और आर्काइव सीधे ब्राउज़र से डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter EML ke MBOX",
+        description:
+          "Ubah beberapa file EML menjadi satu kotak surat MBOX. Pertahankan header, isi email, dan lampiran, lalu unduh arsip langsung dari browser.",
+      },
+      it: {
+        name: "Convertitore da EML a MBOX",
+        description:
+          "Converti più file EML in un’unica casella di posta MBOX. Conserva le intestazioni, il corpo e gli allegati dei messaggi e scarica l’archivio dal browser.",
+      },
+      ja: {
+        name: "EML を MBOX に変換",
+        description:
+          "複数の EML ファイルを 1 つの MBOX メールボックスにまとめます。メールのヘッダー、本文、添付ファイルを保持し、ブラウザーから直接ダウンロードできます。",
+      },
+      ko: {
+        name: "EML을 MBOX로 변환",
+        description:
+          "여러 EML 파일을 하나의 MBOX 메일함으로 변환하세요. 이메일의 헤더, 본문, 첨부 파일을 그대로 담아 브라우저에서 바로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar EML ke MBOX",
+        description:
+          "Tukar beberapa fail EML menjadi satu peti mel MBOX. Kekalkan pengepala, kandungan dan lampiran e-mel, kemudian muat turun arkib terus daripada pelayar.",
+      },
+      nl: {
+        name: "EML naar MBOX-converter",
+        description:
+          "Zet meerdere EML-bestanden om in één MBOX-postbus. Behoud berichtkoppen, inhoud en bijlagen en download het archief rechtstreeks vanuit je browser.",
+      },
+      no: {
+        name: "Konverter EML til MBOX",
+        description:
+          "Konverter flere EML-filer til én MBOX-postkasse. Behold meldingshoder, innhold og vedlegg, og last ned arkivet direkte fra nettleseren.",
+      },
+      pl: {
+        name: "Konwerter EML na MBOX",
+        description:
+          "Konwertuj wiele plików EML na jedną skrzynkę pocztową MBOX. Zachowaj nagłówki, treść i załączniki wiadomości oraz pobierz archiwum bezpośrednio z przeglądarki.",
+      },
+      pt: {
+        name: "Conversor de EML para MBOX",
+        description:
+          "Converta vários arquivos EML em uma única caixa de correio MBOX. Preserve os cabeçalhos, o corpo e os anexos das mensagens e baixe o arquivo pelo navegador.",
+      },
+      ru: {
+        name: "Конвертер EML в MBOX",
+        description:
+          "Преобразуйте несколько EML-файлов в один почтовый ящик MBOX. Скачайте архив с заголовками, содержимым писем и вложениями прямо из браузера.",
+      },
+      sv: {
+        name: "Konvertera EML till MBOX",
+        description:
+          "Konvertera flera EML-filer till en MBOX-brevlåda. Behåll meddelandehuvuden, innehåll och bilagor och ladda ner arkivet direkt från webbläsaren.",
+      },
+      th: {
+        name: "แปลง EML เป็น MBOX",
+        description:
+          "แปลงไฟล์ EML หลายไฟล์เป็นกล่องเมล MBOX เดียว เก็บส่วนหัว เนื้อหา และไฟล์แนบของอีเมล แล้วดาวน์โหลดไฟล์เก็บถาวรจากเบราว์เซอร์ได้โดยตรง",
+      },
+      tr: {
+        name: "EML’den MBOX’a Dönüştürücü",
+        description:
+          "Birden fazla EML dosyasını tek bir MBOX posta kutusunda birleştirin. İletilerin üstbilgilerini, içeriklerini ve eklerini koruyun, arşivi doğrudan tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Chuyển EML sang MBOX",
+        description:
+          "Gộp nhiều tệp EML thành một hộp thư MBOX. Giữ lại phần đầu thư, nội dung và tệp đính kèm, rồi tải tệp lưu trữ xuống ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "EML 转 MBOX 转换器",
+        description:
+          "将多个 EML 文件转换为一个 MBOX 邮箱，保留邮件头、正文和附件，并直接从浏览器下载归档文件。",
+      },
+      "zh-TW": {
+        name: "EML 轉 MBOX 轉換器",
+        description:
+          "將多個 EML 檔案轉換為一個 MBOX 信箱，保留郵件標頭、內文和附件，並直接從瀏覽器下載封存檔。",
+      },
+    },
+    relatedGroups: ["mailbox-files"],
+    relatedTools: ["mbox-viewer", "mbox-to-eml-converter", "email-viewer"],
+  },
+  {
     slug: "emoji-picker",
     category: "text",
     icon: "smile",
@@ -129459,6 +129593,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "email-content-export",
       "email-to-pdf-converter",
     ],
+  },
+  "eml-to-mbox-converter": {
+    slug: "eml-to-mbox-converter",
+    category: "document",
+    icon: "mails",
+    tags: [
+      "eml",
+      "mbox",
+      "email",
+      "batch",
+      "mailbox",
+      "archive",
+      "thunderbird",
+      "apple mail",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل EML إلى MBOX",
+        description:
+          "حوّل عدة ملفات EML إلى صندوق بريد واحد بتنسيق MBOX. احتفظ بترويسات الرسائل ومحتواها ومرفقاتها، ونزّل الأرشيف مباشرة من متصفحك.",
+      },
+      de: {
+        name: "EML in MBOX umwandeln",
+        description:
+          "Fasse mehrere EML-Dateien zu einem MBOX-Postfach zusammen. Lade das Archiv mit Kopfzeilen, Nachrichteninhalten und Anhängen direkt aus dem Browser herunter.",
+      },
+      en: {
+        name: "EML to MBOX Converter",
+        description:
+          "Convert multiple EML files into one MBOX mailbox. Keep email headers, bodies, and attachments, and download the archive directly from your browser.",
+      },
+      es: {
+        name: "Convertidor de EML a MBOX",
+        description:
+          "Convierte varios archivos EML en un solo buzón MBOX. Conserva los encabezados, el cuerpo y los adjuntos de los mensajes, y descarga el archivo desde tu navegador.",
+      },
+      fr: {
+        name: "Convertisseur EML en MBOX",
+        description:
+          "Convertissez plusieurs fichiers EML en une seule boîte aux lettres MBOX. Conservez les en-têtes, le corps et les pièces jointes, puis téléchargez l’archive depuis votre navigateur.",
+      },
+      he: {
+        name: "ממיר EML ל־MBOX",
+        description:
+          "המירו כמה קובצי EML לתיבת דואר אחת בפורמט MBOX. שמרו על כותרות ההודעות, גופי ההודעות והקבצים המצורפים, והורידו את הארכיון ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "EML से MBOX कन्वर्टर",
+        description:
+          "कई EML फ़ाइलों को एक MBOX मेलबॉक्स में बदलें। ईमेल हेडर, संदेश की सामग्री और अटैचमेंट साथ रखें और आर्काइव सीधे ब्राउज़र से डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter EML ke MBOX",
+        description:
+          "Ubah beberapa file EML menjadi satu kotak surat MBOX. Pertahankan header, isi email, dan lampiran, lalu unduh arsip langsung dari browser.",
+      },
+      it: {
+        name: "Convertitore da EML a MBOX",
+        description:
+          "Converti più file EML in un’unica casella di posta MBOX. Conserva le intestazioni, il corpo e gli allegati dei messaggi e scarica l’archivio dal browser.",
+      },
+      ja: {
+        name: "EML を MBOX に変換",
+        description:
+          "複数の EML ファイルを 1 つの MBOX メールボックスにまとめます。メールのヘッダー、本文、添付ファイルを保持し、ブラウザーから直接ダウンロードできます。",
+      },
+      ko: {
+        name: "EML을 MBOX로 변환",
+        description:
+          "여러 EML 파일을 하나의 MBOX 메일함으로 변환하세요. 이메일의 헤더, 본문, 첨부 파일을 그대로 담아 브라우저에서 바로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar EML ke MBOX",
+        description:
+          "Tukar beberapa fail EML menjadi satu peti mel MBOX. Kekalkan pengepala, kandungan dan lampiran e-mel, kemudian muat turun arkib terus daripada pelayar.",
+      },
+      nl: {
+        name: "EML naar MBOX-converter",
+        description:
+          "Zet meerdere EML-bestanden om in één MBOX-postbus. Behoud berichtkoppen, inhoud en bijlagen en download het archief rechtstreeks vanuit je browser.",
+      },
+      no: {
+        name: "Konverter EML til MBOX",
+        description:
+          "Konverter flere EML-filer til én MBOX-postkasse. Behold meldingshoder, innhold og vedlegg, og last ned arkivet direkte fra nettleseren.",
+      },
+      pl: {
+        name: "Konwerter EML na MBOX",
+        description:
+          "Konwertuj wiele plików EML na jedną skrzynkę pocztową MBOX. Zachowaj nagłówki, treść i załączniki wiadomości oraz pobierz archiwum bezpośrednio z przeglądarki.",
+      },
+      pt: {
+        name: "Conversor de EML para MBOX",
+        description:
+          "Converta vários arquivos EML em uma única caixa de correio MBOX. Preserve os cabeçalhos, o corpo e os anexos das mensagens e baixe o arquivo pelo navegador.",
+      },
+      ru: {
+        name: "Конвертер EML в MBOX",
+        description:
+          "Преобразуйте несколько EML-файлов в один почтовый ящик MBOX. Скачайте архив с заголовками, содержимым писем и вложениями прямо из браузера.",
+      },
+      sv: {
+        name: "Konvertera EML till MBOX",
+        description:
+          "Konvertera flera EML-filer till en MBOX-brevlåda. Behåll meddelandehuvuden, innehåll och bilagor och ladda ner arkivet direkt från webbläsaren.",
+      },
+      th: {
+        name: "แปลง EML เป็น MBOX",
+        description:
+          "แปลงไฟล์ EML หลายไฟล์เป็นกล่องเมล MBOX เดียว เก็บส่วนหัว เนื้อหา และไฟล์แนบของอีเมล แล้วดาวน์โหลดไฟล์เก็บถาวรจากเบราว์เซอร์ได้โดยตรง",
+      },
+      tr: {
+        name: "EML’den MBOX’a Dönüştürücü",
+        description:
+          "Birden fazla EML dosyasını tek bir MBOX posta kutusunda birleştirin. İletilerin üstbilgilerini, içeriklerini ve eklerini koruyun, arşivi doğrudan tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Chuyển EML sang MBOX",
+        description:
+          "Gộp nhiều tệp EML thành một hộp thư MBOX. Giữ lại phần đầu thư, nội dung và tệp đính kèm, rồi tải tệp lưu trữ xuống ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "EML 转 MBOX 转换器",
+        description:
+          "将多个 EML 文件转换为一个 MBOX 邮箱，保留邮件头、正文和附件，并直接从浏览器下载归档文件。",
+      },
+      "zh-TW": {
+        name: "EML 轉 MBOX 轉換器",
+        description:
+          "將多個 EML 檔案轉換為一個 MBOX 信箱，保留郵件標頭、內文和附件，並直接從瀏覽器下載封存檔。",
+      },
+    },
+    relatedGroups: ["mailbox-files"],
+    relatedTools: ["mbox-viewer", "mbox-to-eml-converter", "email-viewer"],
   },
   "emoji-picker": {
     slug: "emoji-picker",

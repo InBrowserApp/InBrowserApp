@@ -1,0 +1,16 @@
+{
+  "chooseFile": "選擇 EML 檔案",
+  "changeFile": "選擇其他檔案",
+  "dropHint": "或將 EML 檔案拖放至此處",
+  "privacy": "您的郵件檔案會留在此裝置上。",
+  "example": "試用範例郵件",
+  "selected": "已選擇檔案：{count}",
+  "convert": "轉換為 MBOX",
+  "working": "正在讀取郵件…",
+  "cancel": "取消",
+  "download": "下載 MBOX",
+  "converted": "封存檔中的郵件數：{count}",
+  "skipped": "已略過的檔案數：{count}",
+  "noMessages": "這些檔案均無法以 EML 格式讀取。請選擇從郵件應用程式匯出的 EML 檔案。",
+  "failed": "無法建立下載檔案，請再試一次。"
+}

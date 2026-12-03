@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Choose EML files",
+  "changeFile": "Choose different files",
+  "dropHint": "or drop EML files here",
+  "privacy": "Your email files stay on this device.",
+  "example": "Try example emails",
+  "selected": "Files selected: {count}",
+  "convert": "Convert to MBOX",
+  "working": "Reading emails…",
+  "cancel": "Cancel",
+  "download": "Download MBOX",
+  "converted": "Messages in the archive: {count}",
+  "skipped": "Files skipped: {count}",
+  "noMessages": "None of these files could be read as EML. Choose EML files exported from your email app.",
+  "failed": "Could not create the download. Try again."
+}

@@ -1043,6 +1043,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-viewer",
   },
   {
+    category: "document",
+    name: "แปลง EML เป็น MBOX",
+    slug: "eml-to-mbox-converter",
+  },
+  {
     category: "text",
     name: "คัดลอกและวางอีโมจิ",
     slug: "emoji-picker",

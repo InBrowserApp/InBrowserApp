@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Chọn tệp EML",
+  "changeFile": "Chọn tệp khác",
+  "dropHint": "hoặc thả các tệp EML vào đây",
+  "privacy": "Các tệp email vẫn nằm trên thiết bị này.",
+  "example": "Thử với thư mẫu",
+  "selected": "Số tệp đã chọn: {count}",
+  "convert": "Chuyển sang MBOX",
+  "working": "Đang đọc email…",
+  "cancel": "Hủy",
+  "download": "Tải MBOX xuống",
+  "converted": "Số thư trong tệp lưu trữ: {count}",
+  "skipped": "Số tệp bị bỏ qua: {count}",
+  "noMessages": "Không đọc được tệp nào trong số này dưới dạng EML. Hãy chọn các tệp EML đã xuất từ ứng dụng email của bạn.",
+  "failed": "Không tạo được tệp tải xuống. Hãy thử lại."
+}

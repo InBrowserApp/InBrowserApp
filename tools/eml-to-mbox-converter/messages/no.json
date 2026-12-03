@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Velg EML-filer",
+  "changeFile": "Velg andre filer",
+  "dropHint": "eller slipp EML-filer her",
+  "privacy": "E-postfilene dine blir på denne enheten.",
+  "example": "Prøv med eksempelmeldinger",
+  "selected": "Valgte filer: {count}",
+  "convert": "Konverter til MBOX",
+  "working": "Leser e-postmeldinger …",
+  "cancel": "Avbryt",
+  "download": "Last ned MBOX",
+  "converted": "Meldinger i arkivet: {count}",
+  "skipped": "Filer som ble hoppet over: {count}",
+  "noMessages": "Ingen av filene kunne leses som EML. Velg EML-filer som er eksportert fra e-postappen din.",
+  "failed": "Kunne ikke opprette filen for nedlasting. Prøv igjen."
+}

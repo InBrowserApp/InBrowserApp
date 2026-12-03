@@ -1,0 +1,16 @@
+{
+  "chooseFile": "EML-Dateien auswählen",
+  "changeFile": "Andere Dateien auswählen",
+  "dropHint": "oder EML-Dateien hier ablegen",
+  "privacy": "Deine E-Mail-Dateien bleiben auf diesem Gerät.",
+  "example": "Beispiel-E-Mails ausprobieren",
+  "selected": "Ausgewählte Dateien: {count}",
+  "convert": "In MBOX umwandeln",
+  "working": "E-Mails werden gelesen …",
+  "cancel": "Abbrechen",
+  "download": "MBOX herunterladen",
+  "converted": "Nachrichten im Archiv: {count}",
+  "skipped": "Übersprungene Dateien: {count}",
+  "noMessages": "Keine dieser Dateien konnte als EML gelesen werden. Wähle EML-Dateien aus, die du aus deiner E-Mail-App exportiert hast.",
+  "failed": "Die Datei konnte nicht erstellt werden. Versuch es noch einmal."
+}

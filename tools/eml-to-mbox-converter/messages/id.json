@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Pilih file EML",
+  "changeFile": "Pilih file lain",
+  "dropHint": "atau jatuhkan file EML di sini",
+  "privacy": "File email tetap berada di perangkat ini.",
+  "example": "Coba contoh email",
+  "selected": "File dipilih: {count}",
+  "convert": "Konversi ke MBOX",
+  "working": "Membaca email…",
+  "cancel": "Batal",
+  "download": "Unduh MBOX",
+  "converted": "Pesan dalam arsip: {count}",
+  "skipped": "File dilewati: {count}",
+  "noMessages": "Tidak satu pun file ini dapat dibaca sebagai EML. Pilih file EML yang diekspor dari aplikasi email Anda.",
+  "failed": "Unduhan tidak dapat dibuat. Coba lagi."
+}
