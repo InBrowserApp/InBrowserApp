@@ -1,4 +1,4 @@
 {
   "name": "Generator napisów do filmów",
-  "description": "Dodawaj automatyczne napisy do filmów w przeglądarce. Popraw tekst i czas wyświetlania, osadź ścieżkę napisów w MP4 lub MKV albo pobierz plik SRT."
+  "description": "Zamień mowę z filmu na tekst w przeglądarce. Twórz i edytuj napisy, pobierz transkrypcję w formacie TXT lub plik SRT albo osadź napisy w MP4 lub MKV."
 }

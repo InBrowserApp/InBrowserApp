@@ -37,5 +37,8 @@
   "exportHeading": "Incorporare sottotitoli in MP4 o MKV",
   "exportDetails": "Il video esportato contiene una traccia di sottotitoli che chi guarda può attivare o disattivare nei lettori compatibili. L’audio e il video vengono copiati senza ricodifica. Se i codec non sono compatibili con MP4, prova MKV. Scarica il file SRT per riusare i sottotitoli in un editor video o caricarli separatamente.",
   "privacyHeading": "Sottotitoli automatici con riconoscimento vocale locale",
-  "privacyDetails": "Alla prima trascrizione viene scaricato il modello di riconoscimento vocale Whisper. Il modello usa WebGPU quando disponibile e può usare la CPU come alternativa. Il video, l’audio e le modifiche ai sottotitoli restano nel browser. Controlla nomi, punteggiatura e sincronizzazione dei sottotitoli automatici prima di condividere il video."
+  "privacyDetails": "Alla prima trascrizione viene scaricato il modello di riconoscimento vocale Whisper. Il modello usa WebGPU quando disponibile e può usare la CPU come alternativa. Il video, l’audio e le modifiche ai sottotitoli restano nel browser. Controlla nomi, punteggiatura e sincronizzazione dei sottotitoli automatici prima di condividere il video.",
+  "downloadTxt": "Scarica trascrizione (TXT)",
+  "transcriptHeading": "Come convertire un video in testo",
+  "transcriptDetails": "Genera i sottotitoli di una riunione o di un’intervista registrata in video, ricontrolla il testo nell’editor e seleziona Scarica trascrizione (TXT). Il file raggruppa le righe consecutive in paragrafi, senza la numerazione dei sottotitoli né i timestamp. Usa il TXT per gli appunti o per estrarre citazioni e scarica l’SRT se ti servono sottotitoli sincronizzati."
 }

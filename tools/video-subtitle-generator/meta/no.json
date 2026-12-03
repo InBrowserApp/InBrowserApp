@@ -1,4 +1,4 @@
 {
   "name": "Lag undertekster til video",
-  "description": "Legg til undertekster automatisk i nettleseren. Rediger teksten og tidskodene, bygg inn et undertekstspor i MP4 eller MKV, eller last ned en SRT-fil."
+  "description": "Gjør tale i video om til tekst i nettleseren. Lag og rediger undertekster, last ned en transkripsjon som TXT eller en SRT-fil, eller bygg inn undertekster i MP4 eller MKV."
 }

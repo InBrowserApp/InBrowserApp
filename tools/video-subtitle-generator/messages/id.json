@@ -37,5 +37,8 @@
   "exportHeading": "Cara menyematkan subtitle ke MP4 atau MKV",
   "exportDetails": "Video hasil ekspor berisi trek subtitle yang dapat diaktifkan atau dinonaktifkan di pemutar yang mendukungnya. Video dan audio disalin tanpa enkode ulang. Jika codec video tidak kompatibel dengan MP4, coba gunakan MKV. Unduh SRT untuk menggunakan kembali subtitle di editor video atau mengunggahnya secara terpisah.",
   "privacyHeading": "Subtitle otomatis dengan pengenalan ucapan lokal",
-  "privacyDetails": "Saat transkripsi pertama, browser mengunduh model pengenalan ucapan Whisper. Model menggunakan WebGPU jika tersedia dan dapat beralih ke CPU. Video, audio, dan perubahan subtitle tetap di browser Anda. Periksa nama, tanda baca, dan waktu tampil pada subtitle otomatis sebelum membagikannya."
+  "privacyDetails": "Saat transkripsi pertama, browser mengunduh model pengenalan ucapan Whisper. Model menggunakan WebGPU jika tersedia dan dapat beralih ke CPU. Video, audio, dan perubahan subtitle tetap di browser Anda. Periksa nama, tanda baca, dan waktu tampil pada subtitle otomatis sebelum membagikannya.",
+  "downloadTxt": "Unduh transkrip (TXT)",
+  "transcriptHeading": "Cara mengubah video menjadi teks",
+  "transcriptDetails": "Buat subtitle dari video rapat atau wawancara, periksa teks di editor, lalu pilih Unduh transkrip (TXT). File ini menggabungkan baris subtitle yang berurutan menjadi paragraf yang mudah dibaca dan menghapus nomor urut serta penanda waktu. Gunakan TXT untuk catatan atau kutipan, dan unduh SRT jika memerlukan subtitle dengan penanda waktu."
 }

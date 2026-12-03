@@ -31,19 +31,18 @@ export function parseSrt(source: string): Segment[] {
 }
 
 export function readSubtitles(rows: SubtitleRow[]) {
-  const segments = rows
-    .flatMap(({ start, end, text }) =>
-      text.trim()
-        ? [
-            {
-              start: start === "" ? NaN : Math.round(Number(start) * 1000),
-              end: end === "" ? NaN : Math.round(Number(end) * 1000),
-              text: text.trim(),
-            },
-          ]
-        : []
-    )
-    .sort((a, b) => a.start - b.start)
+  const entered = rows.flatMap(({ start, end, text }) =>
+    text.trim()
+      ? [
+          {
+            start: start === "" ? NaN : Math.round(Number(start) * 1000),
+            end: end === "" ? NaN : Math.round(Number(end) * 1000),
+            text: text.trim(),
+          },
+        ]
+      : []
+  )
+  const segments = [...entered].sort((a, b) => a.start - b.start)
 
   const invalid = segments.some(
     ({ start, end }) =>
@@ -52,7 +51,7 @@ export function readSubtitles(rows: SubtitleRow[]) {
       start < 0 ||
       end <= start
   )
-  return { segments, invalid }
+  return { segments, invalid, entered }
 }
 
 export function subtitleFile(segments: Segment[], format: "srt" | "vtt") {

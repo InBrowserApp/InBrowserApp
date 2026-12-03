@@ -1,4 +1,4 @@
 {
   "name": "Video Subtitle Generator",
-  "description": "Automatically add subtitles to video in your browser. Edit text and timing, embed a subtitle track in MP4 or MKV, or download an SRT file."
+  "description": "Convert video speech to text in your browser. Generate and edit subtitles, download a plain TXT transcript or SRT file, or embed captions in MP4 or MKV."
 }

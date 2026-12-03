@@ -37,5 +37,8 @@
   "exportHeading": "Cara membenamkan sari kata dalam MP4 atau MKV",
   "exportDetails": "Video yang dieksport mengandungi trek sari kata yang boleh dihidupkan atau dimatikan pada pemain video yang serasi. Video dan audio disalin tanpa pengekodan semula. Jika kodek video tidak serasi dengan MP4, cuba gunakan MKV. Muat turun fail SRT untuk menggunakan semula sari kata dalam penyunting video atau memuat naiknya secara berasingan.",
   "privacyHeading": "Sari kata automatik dengan pengecaman pertuturan pada peranti",
-  "privacyDetails": "Semasa transkripsi pertama, pelayar memuat turun model pengecaman pertuturan Whisper. Model menggunakan WebGPU jika tersedia dan boleh beralih kepada CPU. Video, audio dan suntingan sari kata kekal dalam pelayar anda. Semak nama, tanda baca dan pemasaan sari kata automatik sebelum berkongsi."
+  "privacyDetails": "Semasa transkripsi pertama, pelayar memuat turun model pengecaman pertuturan Whisper. Model menggunakan WebGPU jika tersedia dan boleh beralih kepada CPU. Video, audio dan suntingan sari kata kekal dalam pelayar anda. Semak nama, tanda baca dan pemasaan sari kata automatik sebelum berkongsi.",
+  "downloadTxt": "Muat turun transkrip (TXT)",
+  "transcriptHeading": "Cara menukar video kepada teks",
+  "transcriptDetails": "Jana sari kata daripada video mesyuarat atau temu bual, semak perkataan dalam penyunting, kemudian pilih Muat turun transkrip (TXT). Fail ini menggabungkan baris sari kata berturutan menjadi perenggan yang mudah dibaca tanpa nombor turutan atau cap masa. Gunakan TXT untuk nota atau petikan, dan muat turun SRT jika anda perlukan sari kata dengan cap masa."
 }

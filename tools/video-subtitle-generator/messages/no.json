@@ -37,5 +37,8 @@
   "exportHeading": "Bygg inn undertekster i MP4 eller MKV",
   "exportDetails": "Den eksporterte videoen har et undertekstspor som seerne kan slå av eller på i kompatible avspillere. Bilde og lyd kopieres uten ny koding. Prøv MKV hvis kodekene i videoen ikke er kompatible med MP4. Last ned en SRT-fil hvis du vil bruke undertekstene i et videoredigeringsprogram eller laste dem opp separat.",
   "privacyHeading": "Automatiske undertekster med lokal talegjenkjenning",
-  "privacyDetails": "Første gang du transkriberer, lastes en Whisper-modell for talegjenkjenning ned. Talegjenkjenningen bruker WebGPU når det er tilgjengelig, og kan bruke prosessoren ved behov. Video, lyd og endringer i undertekstene blir i nettleseren. Kontroller navn, tegnsetting og tidskoder i de automatiske undertekstene før du deler dem."
+  "privacyDetails": "Første gang du transkriberer, lastes en Whisper-modell for talegjenkjenning ned. Talegjenkjenningen bruker WebGPU når det er tilgjengelig, og kan bruke prosessoren ved behov. Video, lyd og endringer i undertekstene blir i nettleseren. Kontroller navn, tegnsetting og tidskoder i de automatiske undertekstene før du deler dem.",
+  "downloadTxt": "Last ned transkripsjon (TXT)",
+  "transcriptHeading": "Slik gjør du video om til tekst",
+  "transcriptDetails": "Lag undertekster fra et opptak av et møte eller intervju, kontroller teksten i redigeringsfeltet, og velg Last ned transkripsjon (TXT). Filen samler påfølgende tekstlinjer i lesbare avsnitt og utelater tekstnummer og tidskoder. Bruk TXT-filen til notater eller sitater. Last ned SRT hvis du trenger undertekster med tidskoder."
 }

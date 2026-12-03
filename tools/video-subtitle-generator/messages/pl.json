@@ -37,5 +37,8 @@
   "exportHeading": "Osadzanie napisów w MP4 lub MKV",
   "exportDetails": "Wyeksportowany film zawiera ścieżkę napisów, którą można włączać i wyłączać w zgodnych odtwarzaczach. Obraz i dźwięk są kopiowane bez ponownego kodowania. Jeśli kodeki filmu nie są zgodne z MP4, wypróbuj MKV. Pobierz plik SRT, aby użyć napisów w edytorze wideo lub przesłać je osobno.",
   "privacyHeading": "Automatyczne napisy dzięki lokalnemu rozpoznawaniu mowy",
-  "privacyDetails": "Podczas pierwszej transkrypcji pobierany jest model rozpoznawania mowy Whisper. Jeśli to możliwe, model korzysta z WebGPU. W razie potrzeby obliczenia wykonuje procesor. Film, dźwięk i zmiany w napisach pozostają w przeglądarce. Przed udostępnieniem filmu sprawdź nazwy własne, interpunkcję i synchronizację automatycznych napisów."
+  "privacyDetails": "Podczas pierwszej transkrypcji pobierany jest model rozpoznawania mowy Whisper. Jeśli to możliwe, model korzysta z WebGPU. W razie potrzeby obliczenia wykonuje procesor. Film, dźwięk i zmiany w napisach pozostają w przeglądarce. Przed udostępnieniem filmu sprawdź nazwy własne, interpunkcję i synchronizację automatycznych napisów.",
+  "downloadTxt": "Pobierz transkrypcję (TXT)",
+  "transcriptHeading": "Jak zamienić wideo na tekst",
+  "transcriptDetails": "Wygeneruj napisy do nagrania spotkania lub wywiadu, sprawdź tekst w edytorze, a następnie wybierz Pobierz transkrypcję (TXT). Plik łączy kolejne wiersze w czytelne akapity i pomija numery napisów oraz znaczniki czasu. Użyj pliku TXT do notatek lub cytatów. Pobierz SRT, jeśli potrzebujesz napisów ze znacznikami czasu."
 }

@@ -37,5 +37,8 @@
   "exportHeading": "Ondertitels insluiten in MP4 of MKV",
   "exportDetails": "De geëxporteerde video bevat een ondertitelspoor dat kijkers in compatibele spelers aan en uit kunnen zetten. Beeld en geluid worden zonder hercodering gekopieerd. Als je codecs niet compatibel zijn met MP4, probeer dan MKV. Download een SRT-bestand als je de ondertitels in een video-editor wilt hergebruiken of apart wilt uploaden.",
   "privacyHeading": "Automatische ondertitels met lokale spraakherkenning",
-  "privacyDetails": "Bij de eerste transcriptie wordt een Whisper-model voor spraakherkenning gedownload. Spraakherkenning gebruikt WebGPU als dat beschikbaar is en kan zo nodig overschakelen op de processor. Video, audio en wijzigingen aan ondertitels blijven in je browser. Controleer automatisch gemaakte ondertitels op namen, leestekens en timing voordat je ze deelt."
+  "privacyDetails": "Bij de eerste transcriptie wordt een Whisper-model voor spraakherkenning gedownload. Spraakherkenning gebruikt WebGPU als dat beschikbaar is en kan zo nodig overschakelen op de processor. Video, audio en wijzigingen aan ondertitels blijven in je browser. Controleer automatisch gemaakte ondertitels op namen, leestekens en timing voordat je ze deelt.",
+  "downloadTxt": "Transcript downloaden (TXT)",
+  "transcriptHeading": "Zo zet je een video om naar tekst",
+  "transcriptDetails": "Maak ondertitels voor een opname van een vergadering of interview. Controleer de tekst in de editor en kies Transcript downloaden (TXT). Het bestand voegt opeenvolgende regels samen tot leesbare alinea’s en laat regelnummers en tijdcodes weg. Gebruik het TXT-bestand voor aantekeningen of citaten. Download SRT als je ondertitels met tijdcodes nodig hebt."
 }

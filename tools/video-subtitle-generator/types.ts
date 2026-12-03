@@ -5,6 +5,8 @@ export type Controls = Omit<
   Messages,
   | "aboutHeading"
   | "aboutSteps"
+  | "transcriptHeading"
+  | "transcriptDetails"
   | "exportHeading"
   | "exportDetails"
   | "privacyHeading"

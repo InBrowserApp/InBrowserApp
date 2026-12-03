@@ -1,4 +1,4 @@
 {
   "name": "Generador de subtítulos para vídeos",
-  "description": "Añade subtítulos automáticos a tus vídeos desde el navegador. Edita el texto y los tiempos, incorpora una pista de subtítulos a un archivo MP4 o MKV, o descarga un archivo SRT."
+  "description": "Transcribe lo que se dice en un vídeo desde tu navegador. Genera y edita subtítulos, descarga una transcripción en TXT o un archivo SRT, o incorpora una pista de subtítulos en MP4 o MKV."
 }
