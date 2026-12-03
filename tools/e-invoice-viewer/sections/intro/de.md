@@ -1,6 +1,6 @@
 ## So öffnen Sie eine XRechnung oder ZUGFeRD-Rechnung
 
-Wählen Sie die erhaltene Datei aus oder legen Sie sie im Feld ab. Der E-Rechnungsbetrachter liest die strukturierten Daten und zeigt, soweit vorhanden, Rechnungsnummer, Rechnungs- und Fälligkeitsdatum, Verkäufer und Käufer, Positionen, Umsatzsteuersätze, Summen und Zahlungsbedingungen an. Mit **Beispiel öffnen** können Sie das Werkzeug ohne eigene Datei ausprobieren. Ihre Rechnung bleibt auf Ihrem Gerät; ein Konto ist nicht erforderlich.
+Wählen Sie die erhaltene Datei aus oder legen Sie sie im Feld ab. Der E-Rechnungsbetrachter liest die strukturierten Daten und zeigt, soweit vorhanden, Rechnungsnummer, Rechnungs- und Fälligkeitsdatum, Verkäufer und Käufer, Positionen, Umsatzsteuersätze, Summen und Zahlungsbedingungen an. Mit **Beispiel öffnen** können Sie das Werkzeug ohne eigene Datei ausprobieren. Ihre Rechnung bleibt auf Ihrem Gerät. Sie brauchen kein Konto.
 
 ## Was ist der Unterschied zwischen XRechnung und ZUGFeRD?
 
