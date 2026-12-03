@@ -10,7 +10,7 @@
   "plot": "Bohrprofil erstellen",
   "depth": "Tiefe",
   "column": "Schichten",
-  "description": "Materialbeschreibung",
+  "description": "Beschreibung",
   "figure": "Bohrprofil",
   "empty": "Füge Schichtdaten hinzu oder lade das Beispiel, um das Bohrprofil anzuzeigen.",
   "download": "SVG herunterladen",
