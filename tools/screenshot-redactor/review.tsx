@@ -37,7 +37,11 @@ export function Review({
   onRemove: () => void
 }) {
   const [originalKey, setOriginalKey] = useState<number>()
-  const [highlighted, setHighlighted] = useState<number | null>(null)
+  const [highlight, setHighlight] = useState<{
+    stageKey: number
+    index: number
+  }>()
+  const highlighted = highlight?.stageKey === stageKey ? highlight.index : null
   const [zoomKey, setZoomKey] = useState<number>()
   const [panKey, setPanKey] = useState<number>()
   const original = originalKey === stageKey
@@ -129,15 +133,22 @@ export function Review({
               {covers.map(({ kind }, index) => (
                 <li
                   key={index}
-                  onPointerEnter={() => setHighlighted(index)}
-                  onPointerLeave={() => setHighlighted(null)}
-                  onFocus={() => setHighlighted(index)}
-                  onBlur={() => setHighlighted(null)}
-                  className="flex min-h-9 items-center gap-1.5 rounded-md border bg-muted/35 ps-2 text-sm"
+                  className="flex min-h-9 items-center rounded-md border bg-muted/35 text-sm"
                 >
-                  <span>
+                  <Button
+                    type="button"
+                    variant="ghost"
+                    size="sm"
+                    aria-pressed={highlighted === index}
+                    className="h-auto min-h-9 justify-start text-start font-normal whitespace-normal"
+                    onClick={() =>
+                      setHighlight(
+                        highlighted === index ? undefined : { stageKey, index }
+                      )
+                    }
+                  >
                     {number.format(index + 1)}. {m[kind]}
-                  </span>
+                  </Button>
                   <Button
                     type="button"
                     variant="ghost"
@@ -148,7 +159,7 @@ export function Review({
                       number.format(index + 1)
                     )}
                     onClick={() => {
-                      setHighlighted(null)
+                      setHighlight(undefined)
                       onEdit((items) => items.filter((_, i) => i !== index))
                     }}
                   >

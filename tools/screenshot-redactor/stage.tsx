@@ -118,6 +118,7 @@ export function Stage({
     <>
       <div
         ref={viewport}
+        dir="ltr"
         className={cn(
           "min-w-0 rounded-lg border bg-muted/40 p-2 sm:p-3",
           zoomed ? "max-h-[65vh] overflow-auto" : "flex justify-center"
@@ -131,7 +132,13 @@ export function Stage({
             aria-label={label}
             aria-describedby={hintId}
             tabIndex={panning ? undefined : 0}
-            className="relative max-w-full cursor-crosshair touch-none rounded-sm select-none focus-visible:outline-2 focus-visible:outline-ring"
+            className={cn(
+              "relative rounded-sm select-none focus-visible:outline-2 focus-visible:outline-ring",
+              zoomed ? "w-max max-w-none" : "max-w-full",
+              panning
+                ? "cursor-grab touch-auto active:cursor-grabbing"
+                : "cursor-crosshair touch-none"
+            )}
             onKeyDown={keyDown}
             onBlur={() => {
               setKeyboardStart(null)
@@ -177,7 +184,10 @@ export function Stage({
               src={url}
               alt={file.name}
               draggable={false}
-              className="pointer-events-none block max-h-[65vh] max-w-full"
+              className={cn(
+                "pointer-events-none block",
+                zoomed ? "max-w-none" : "max-h-[65vh] max-w-full"
+              )}
             />
             {covers.map(({ rect }, index) =>
               !original || index === highlighted ? (
