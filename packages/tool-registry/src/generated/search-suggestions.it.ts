@@ -1809,6 +1809,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Confrontare versioni di JSON Schema",
+    slug: "json-schema-diff",
+  },
+  {
+    category: "json",
     name: "Genera esempi JSON da un JSON Schema",
     slug: "json-schema-example-generator",
   },

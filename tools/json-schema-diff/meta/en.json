@@ -1,0 +1,4 @@
+{
+  "name": "JSON Schema Diff",
+  "description": "Compare two JSON Schema versions to find newly required properties, type changes, and added or removed enum values before an API release."
+}

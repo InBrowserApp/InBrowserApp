@@ -1,0 +1,4 @@
+{
+  "name": "Bandingkan JSON Schema",
+  "description": "Bandingkan dua versi JSON Schema untuk mengesan sifat yang baru diwajibkan, perubahan jenis, serta nilai enum yang ditambah atau dialih keluar sebelum API dilancarkan."
+}

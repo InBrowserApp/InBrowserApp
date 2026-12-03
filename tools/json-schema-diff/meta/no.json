@@ -1,0 +1,4 @@
+{
+  "name": "Sammenlign JSON Schema-versjoner",
+  "description": "Sammenlign to JSON Schema-versjoner for å finne nye obligatoriske egenskaper, endrede typer og enum-verdier som er lagt til eller fjernet før en API-lansering."
+}

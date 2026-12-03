@@ -450,6 +450,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "json-formatter": () => import("@tool/json-formatter/page"),
   "json-ld-generator": () => import("@tool/json-ld-generator/page"),
   "json-patch-applier": () => import("@tool/json-patch-applier/page"),
+  "json-schema-diff": () => import("@tool/json-schema-diff/page"),
   "json-schema-example-generator": () =>
     import("@tool/json-schema-example-generator/page"),
   "json-schema-generator": () => import("@tool/json-schema-generator/page"),

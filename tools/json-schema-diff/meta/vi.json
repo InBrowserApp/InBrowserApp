@@ -1,0 +1,4 @@
+{
+  "name": "So sánh JSON Schema",
+  "description": "So sánh hai phiên bản JSON Schema để tìm thuộc tính trở thành bắt buộc, thay đổi kiểu dữ liệu và giá trị enum được thêm hoặc xóa trước khi phát hành API."
+}

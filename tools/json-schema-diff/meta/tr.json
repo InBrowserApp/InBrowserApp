@@ -1,0 +1,4 @@
+{
+  "name": "JSON Schema Sürümlerini Karşılaştır",
+  "description": "API sürümünü yayımlamadan önce iki JSON Schema sürümünü karşılaştırın. Zorunlu hâle gelen özellikleri, tür değişikliklerini ve eklenen ya da kaldırılan enum değerlerini bulun."
+}

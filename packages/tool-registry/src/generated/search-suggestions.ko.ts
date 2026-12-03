@@ -1809,6 +1809,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON Schema 차이 비교",
+    slug: "json-schema-diff",
+  },
+  {
+    category: "json",
     name: "JSON Schema로 JSON 예제 생성",
     slug: "json-schema-example-generator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "JSON Schema 差异对比",
+  "description": "对比两个 JSON Schema 版本，在 API 发布前找出新增的必需属性、类型变化以及新增或移除的枚举值。"
+}
