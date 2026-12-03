@@ -53914,6 +53914,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "room-layout-planner",
+    language: "ar",
+  },
+  {
+    slug: "room-layout-planner",
+    language: "de",
+  },
+  {
+    slug: "room-layout-planner",
+    language: "en",
+  },
+  {
+    slug: "room-layout-planner",
+    language: "es",
+  },
+  {
+    slug: "room-layout-planner",
+    language: "fr",
+  },
+  {
+    slug: "room-layout-planner",
+    language: "he",
+  },
+  {
+    slug: "room-layout-planner",
+    language: "hi",
+  },
+  {
+    slug: "room-layout-planner",
+    language: "id",
+  },
+  {
+    slug: "room-layout-planner",
+    language: "it",
+  },
+  {
+    slug: "room-layout-planner",
+    language: "ja",
+  },
+  {
+    slug: "room-layout-planner",
+    language: "ko",
+  },
+  {
+    slug: "room-layout-planner",
+    language: "ms",
+  },
+  {
+    slug: "room-layout-planner",
+    language: "nl",
+  },
+  {
+    slug: "room-layout-planner",
+    language: "no",
+  },
+  {
+    slug: "room-layout-planner",
+    language: "pl",
+  },
+  {
+    slug: "room-layout-planner",
+    language: "pt",
+  },
+  {
+    slug: "room-layout-planner",
+    language: "ru",
+  },
+  {
+    slug: "room-layout-planner",
+    language: "sv",
+  },
+  {
+    slug: "room-layout-planner",
+    language: "th",
+  },
+  {
+    slug: "room-layout-planner",
+    language: "tr",
+  },
+  {
+    slug: "room-layout-planner",
+    language: "vi",
+  },
+  {
+    slug: "room-layout-planner",
+    language: "zh-CN",
+  },
+  {
+    slug: "room-layout-planner",
+    language: "zh-TW",
+  },
+  {
     slug: "room-mode-calculator",
     language: "ar",
   },

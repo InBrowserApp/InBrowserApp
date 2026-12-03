@@ -76875,6 +76875,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["number-notation"],
   },
   {
+    slug: "room-layout-planner",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "drafting-compass",
+    tags: [
+      "room layout",
+      "furniture layout",
+      "floor plan",
+      "door swing",
+      "walkway clearance",
+      "furniture dimensions",
+    ],
+    locales: {
+      ar: {
+        name: "مخطط توزيع الأثاث",
+        description:
+          "ارسم غرفتك بمقياس رسم ورتّب الأثاث حسب مقاساته الفعلية. تأكّد من إمكانية فتح الباب ووجود مساحة كافية للمرور، ثم نزّل مخططًا موضّحًا عليه الأبعاد.",
+      },
+      de: {
+        name: "Raumplaner",
+        description:
+          "Zeichne einen maßstabsgetreuen Grundriss, platziere Möbel anhand ihrer tatsächlichen Maße und prüfe, ob Tür und Laufwege frei bleiben. Lade den Grundriss mit Maßangaben herunter.",
+      },
+      en: {
+        name: "Room Layout Planner",
+        description:
+          "Draw a room to scale, arrange furniture using its real dimensions, and check door swings and walkway clearance. Download a dimensioned floor plan.",
+      },
+      es: {
+        name: "Planificador de distribución de muebles",
+        description:
+          "Dibuja una habitación a escala, coloca los muebles con sus medidas reales y comprueba que la puerta pueda abrirse y quede espacio para pasar. Descarga el plano con las medidas.",
+      },
+      fr: {
+        name: "Plan d’aménagement de pièce",
+        description:
+          "Dessinez une pièce à l’échelle, placez les meubles à leurs dimensions réelles et vérifiez l’ouverture de la porte et l’espace de circulation. Téléchargez un plan coté.",
+      },
+      he: {
+        name: "תכנון סידור רהיטים בחדר",
+        description:
+          "שרטטו חדר בקנה מידה, סדרו רהיטים לפי מידותיהם ובדקו שיש מקום לפתיחת הדלת ולמעבר. הורידו את תוכנית החדר עם סימוני המידות.",
+      },
+      hi: {
+        name: "कमरे का लेआउट प्लानर",
+        description:
+          "कमरे का सही अनुपात वाला नक्शा बनाएँ। फ़र्नीचर को उसके असली माप के हिसाब से रखें, दरवाज़ा खुलने और आने-जाने की जगह जाँचें, फिर माप सहित नक्शा डाउनलोड करें।",
+      },
+      id: {
+        name: "Perencana Tata Letak Ruangan",
+        description:
+          "Buat denah ruangan berskala, tata furnitur sesuai ukuran aslinya, lalu periksa area bukaan pintu dan ruang untuk berjalan. Unduh denah lengkap dengan ukurannya.",
+      },
+      it: {
+        name: "Planner per la disposizione dei mobili",
+        description:
+          "Disegna la stanza in scala, disponi i mobili con le loro misure reali e controlla lo spazio per aprire la porta e passare. Scarica la planimetria quotata.",
+      },
+      ja: {
+        name: "部屋のレイアウトプランナー",
+        description:
+          "部屋の間取り図を縮尺どおりに描き、実際の寸法に合わせて家具を配置。ドアの開閉範囲と通路の幅を確認し、寸法入りの間取り図をダウンロードできます。",
+      },
+      ko: {
+        name: "방 배치 플래너",
+        description:
+          "방을 축척에 맞게 그리고 실제 크기의 가구를 배치해 문이 열리는 범위와 통행 공간을 확인하세요. 치수가 표시된 평면도를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Perancang Susun Atur Bilik",
+        description:
+          "Lukis pelan bilik mengikut skala, susun perabot berdasarkan ukuran sebenar dan semak ruang bukaan pintu serta laluan. Muat turun pelan lantai dengan ukuran.",
+      },
+      nl: {
+        name: "Kamerindeling planner",
+        description:
+          "Teken een kamer op schaal, plaats meubels met hun werkelijke afmetingen en controleer de draaicirkel van de deur en de loopruimte. Download een plattegrond met maten.",
+      },
+      no: {
+        name: "Planlegger for rominnredning",
+        description:
+          "Tegn et rom i målestokk, plasser møbler med faktiske mål og sjekk dørens åpningsområde og plassen til ferdsel. Last ned en målsatt plantegning.",
+      },
+      pl: {
+        name: "Planer układu pokoju",
+        description:
+          "Narysuj pokój w skali, ustaw meble według rzeczywistych wymiarów i sprawdź, czy jest miejsce na otwarcie drzwi i swobodne przejście. Pobierz rzut z wymiarami.",
+      },
+      pt: {
+        name: "Planejador de layout de cômodos",
+        description:
+          "Desenhe um cômodo em escala, disponha móveis com suas dimensões reais e verifique a abertura da porta e o espaço de circulação. Baixe uma planta com as medidas.",
+      },
+      ru: {
+        name: "Планировщик комнаты и расстановки мебели",
+        description:
+          "Начертите комнату в масштабе, расставьте мебель по её фактическим размерам и проверьте, свободны ли проходы и есть ли место для открывания двери. Скачайте план комнаты с размерами.",
+      },
+      sv: {
+        name: "Planera rumsinredning",
+        description:
+          "Rita ett rum skalenligt, placera möbler med deras verkliga mått och kontrollera dörrens öppningsyta och utrymmet för passage. Ladda ner en måttsatt planritning.",
+      },
+      th: {
+        name: "เครื่องมือวางผังห้อง",
+        description:
+          "วาดแปลนห้องตามมาตราส่วน จัดวางเฟอร์นิเจอร์ตามขนาดจริง ตรวจว่าประตูเปิดได้เต็มที่และมีทางเดินเพียงพอ แล้วดาวน์โหลดแปลนพร้อมระบุขนาด",
+      },
+      tr: {
+        name: "Oda Yerleşim Planlayıcısı",
+        description:
+          "Odanızın ölçekli planını çizin, mobilyaları gerçek ölçülerine göre yerleştirin ve kapının açılacağı alanla geçişlerin boş kalıp kalmadığını kontrol edin. Ölçülü planı indirin.",
+      },
+      vi: {
+        name: "Công cụ bố trí nội thất phòng",
+        description:
+          "Vẽ mặt bằng phòng theo tỷ lệ, bố trí nội thất theo kích thước thực tế, kiểm tra khoảng mở cửa và độ rộng lối đi. Tải xuống mặt bằng có ghi kích thước.",
+      },
+      "zh-CN": {
+        name: "房间布局规划工具",
+        description:
+          "按比例绘制房间，使用实际尺寸摆放家具，并检查门扇开启范围和通道预留空间。下载标注尺寸的平面图。",
+      },
+      "zh-TW": {
+        name: "房間配置規劃工具",
+        description:
+          "按比例繪製房間平面圖，依實際尺寸擺放家具，檢查門片開啟範圍與走道淨寬，並下載標註尺寸的平面圖。",
+      },
+    },
+    relatedTools: ["floor-plan-measurement", "tile-layout-planner"],
+  },
+  {
     slug: "room-mode-calculator",
     category: "audio",
     secondaryCategories: ["science"],
@@ -177457,6 +177589,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["number-notation"],
+  },
+  "room-layout-planner": {
+    slug: "room-layout-planner",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "drafting-compass",
+    tags: [
+      "room layout",
+      "furniture layout",
+      "floor plan",
+      "door swing",
+      "walkway clearance",
+      "furniture dimensions",
+    ],
+    locales: {
+      ar: {
+        name: "مخطط توزيع الأثاث",
+        description:
+          "ارسم غرفتك بمقياس رسم ورتّب الأثاث حسب مقاساته الفعلية. تأكّد من إمكانية فتح الباب ووجود مساحة كافية للمرور، ثم نزّل مخططًا موضّحًا عليه الأبعاد.",
+      },
+      de: {
+        name: "Raumplaner",
+        description:
+          "Zeichne einen maßstabsgetreuen Grundriss, platziere Möbel anhand ihrer tatsächlichen Maße und prüfe, ob Tür und Laufwege frei bleiben. Lade den Grundriss mit Maßangaben herunter.",
+      },
+      en: {
+        name: "Room Layout Planner",
+        description:
+          "Draw a room to scale, arrange furniture using its real dimensions, and check door swings and walkway clearance. Download a dimensioned floor plan.",
+      },
+      es: {
+        name: "Planificador de distribución de muebles",
+        description:
+          "Dibuja una habitación a escala, coloca los muebles con sus medidas reales y comprueba que la puerta pueda abrirse y quede espacio para pasar. Descarga el plano con las medidas.",
+      },
+      fr: {
+        name: "Plan d’aménagement de pièce",
+        description:
+          "Dessinez une pièce à l’échelle, placez les meubles à leurs dimensions réelles et vérifiez l’ouverture de la porte et l’espace de circulation. Téléchargez un plan coté.",
+      },
+      he: {
+        name: "תכנון סידור רהיטים בחדר",
+        description:
+          "שרטטו חדר בקנה מידה, סדרו רהיטים לפי מידותיהם ובדקו שיש מקום לפתיחת הדלת ולמעבר. הורידו את תוכנית החדר עם סימוני המידות.",
+      },
+      hi: {
+        name: "कमरे का लेआउट प्लानर",
+        description:
+          "कमरे का सही अनुपात वाला नक्शा बनाएँ। फ़र्नीचर को उसके असली माप के हिसाब से रखें, दरवाज़ा खुलने और आने-जाने की जगह जाँचें, फिर माप सहित नक्शा डाउनलोड करें।",
+      },
+      id: {
+        name: "Perencana Tata Letak Ruangan",
+        description:
+          "Buat denah ruangan berskala, tata furnitur sesuai ukuran aslinya, lalu periksa area bukaan pintu dan ruang untuk berjalan. Unduh denah lengkap dengan ukurannya.",
+      },
+      it: {
+        name: "Planner per la disposizione dei mobili",
+        description:
+          "Disegna la stanza in scala, disponi i mobili con le loro misure reali e controlla lo spazio per aprire la porta e passare. Scarica la planimetria quotata.",
+      },
+      ja: {
+        name: "部屋のレイアウトプランナー",
+        description:
+          "部屋の間取り図を縮尺どおりに描き、実際の寸法に合わせて家具を配置。ドアの開閉範囲と通路の幅を確認し、寸法入りの間取り図をダウンロードできます。",
+      },
+      ko: {
+        name: "방 배치 플래너",
+        description:
+          "방을 축척에 맞게 그리고 실제 크기의 가구를 배치해 문이 열리는 범위와 통행 공간을 확인하세요. 치수가 표시된 평면도를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Perancang Susun Atur Bilik",
+        description:
+          "Lukis pelan bilik mengikut skala, susun perabot berdasarkan ukuran sebenar dan semak ruang bukaan pintu serta laluan. Muat turun pelan lantai dengan ukuran.",
+      },
+      nl: {
+        name: "Kamerindeling planner",
+        description:
+          "Teken een kamer op schaal, plaats meubels met hun werkelijke afmetingen en controleer de draaicirkel van de deur en de loopruimte. Download een plattegrond met maten.",
+      },
+      no: {
+        name: "Planlegger for rominnredning",
+        description:
+          "Tegn et rom i målestokk, plasser møbler med faktiske mål og sjekk dørens åpningsområde og plassen til ferdsel. Last ned en målsatt plantegning.",
+      },
+      pl: {
+        name: "Planer układu pokoju",
+        description:
+          "Narysuj pokój w skali, ustaw meble według rzeczywistych wymiarów i sprawdź, czy jest miejsce na otwarcie drzwi i swobodne przejście. Pobierz rzut z wymiarami.",
+      },
+      pt: {
+        name: "Planejador de layout de cômodos",
+        description:
+          "Desenhe um cômodo em escala, disponha móveis com suas dimensões reais e verifique a abertura da porta e o espaço de circulação. Baixe uma planta com as medidas.",
+      },
+      ru: {
+        name: "Планировщик комнаты и расстановки мебели",
+        description:
+          "Начертите комнату в масштабе, расставьте мебель по её фактическим размерам и проверьте, свободны ли проходы и есть ли место для открывания двери. Скачайте план комнаты с размерами.",
+      },
+      sv: {
+        name: "Planera rumsinredning",
+        description:
+          "Rita ett rum skalenligt, placera möbler med deras verkliga mått och kontrollera dörrens öppningsyta och utrymmet för passage. Ladda ner en måttsatt planritning.",
+      },
+      th: {
+        name: "เครื่องมือวางผังห้อง",
+        description:
+          "วาดแปลนห้องตามมาตราส่วน จัดวางเฟอร์นิเจอร์ตามขนาดจริง ตรวจว่าประตูเปิดได้เต็มที่และมีทางเดินเพียงพอ แล้วดาวน์โหลดแปลนพร้อมระบุขนาด",
+      },
+      tr: {
+        name: "Oda Yerleşim Planlayıcısı",
+        description:
+          "Odanızın ölçekli planını çizin, mobilyaları gerçek ölçülerine göre yerleştirin ve kapının açılacağı alanla geçişlerin boş kalıp kalmadığını kontrol edin. Ölçülü planı indirin.",
+      },
+      vi: {
+        name: "Công cụ bố trí nội thất phòng",
+        description:
+          "Vẽ mặt bằng phòng theo tỷ lệ, bố trí nội thất theo kích thước thực tế, kiểm tra khoảng mở cửa và độ rộng lối đi. Tải xuống mặt bằng có ghi kích thước.",
+      },
+      "zh-CN": {
+        name: "房间布局规划工具",
+        description:
+          "按比例绘制房间，使用实际尺寸摆放家具，并检查门扇开启范围和通道预留空间。下载标注尺寸的平面图。",
+      },
+      "zh-TW": {
+        name: "房間配置規劃工具",
+        description:
+          "按比例繪製房間平面圖，依實際尺寸擺放家具，檢查門片開啟範圍與走道淨寬，並下載標註尺寸的平面圖。",
+      },
+    },
+    relatedTools: ["floor-plan-measurement", "tile-layout-planner"],
   },
   "room-mode-calculator": {
     slug: "room-mode-calculator",
