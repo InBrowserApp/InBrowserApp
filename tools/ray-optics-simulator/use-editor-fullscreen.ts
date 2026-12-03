@@ -7,10 +7,9 @@ export function useEditorFullscreen() {
   const button = useRef<HTMLButtonElement>(null)
 
   useEffect(() => {
+    if (!fullscreen.active) return
     const toggle = button.current
-    if (fullscreen.active) {
-      return () => toggle?.focus({ preventScroll: true })
-    }
+    return () => toggle?.focus({ preventScroll: true })
   }, [fullscreen.active])
 
   function wrapTab(event: KeyboardEvent<HTMLDivElement>) {

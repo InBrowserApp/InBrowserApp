@@ -1,25 +1,42 @@
-import { useEffect, useRef, useState } from "react"
+import { useCallback, useEffect, useRef, useState } from "react"
+
+type FullscreenMode = "inline" | "viewport" | "native"
 
 export function useFullscreen() {
   const ref = useRef<HTMLDivElement>(null)
-  const [native, setNative] = useState(false)
-  const [fallback, setFallback] = useState(false)
+  const requested = useRef(false)
+  const [mode, setMode] = useState<FullscreenMode>("inline")
 
-  useEffect(() => {
-    function changed() {
-      setNative(
-        document.fullscreenElement === ref.current && ref.current !== null
-      )
+  const close = useCallback(() => {
+    requested.current = false
+    if (ref.current && document.fullscreenElement === ref.current) {
+      void document.exitFullscreen()
+    } else {
+      setMode("inline")
     }
-    document.addEventListener("fullscreenchange", changed)
-    return () => document.removeEventListener("fullscreenchange", changed)
   }, [])
 
   useEffect(() => {
-    if (!fallback) return
+    let wasNative = false
+    function changed() {
+      if (ref.current && document.fullscreenElement === ref.current) {
+        wasNative = true
+        if (requested.current) setMode("native")
+        else close()
+      } else if (wasNative) {
+        wasNative = false
+        close()
+      }
+    }
+    document.addEventListener("fullscreenchange", changed)
+    return () => document.removeEventListener("fullscreenchange", changed)
+  }, [close])
+
+  useEffect(() => {
+    if (mode !== "viewport") return
     const overflow = document.body.style.overflow
     const key = (event: KeyboardEvent) => {
-      if (event.key === "Escape" && !event.defaultPrevented) setFallback(false)
+      if (event.key === "Escape" && !event.defaultPrevented) close()
     }
     document.body.style.overflow = "hidden"
     document.addEventListener("keydown", key)
@@ -27,28 +44,23 @@ export function useFullscreen() {
       document.body.style.overflow = overflow
       document.removeEventListener("keydown", key)
     }
-  }, [fallback])
+  }, [close, mode])
 
-  async function toggle() {
-    if (native) {
-      await document.exitFullscreen()
+  function toggle() {
+    if (mode !== "inline") {
+      close()
       return
     }
-    if (fallback) {
-      setFallback(false)
-      return
-    }
-    const element = ref.current
-    if (element?.requestFullscreen) {
-      try {
-        await element.requestFullscreen()
-        return
-      } catch {
-        // Expand within the viewport when the browser declines fullscreen.
-      }
-    }
-    setFallback(true)
+    requested.current = true
+    setMode("viewport")
+    // Keep the viewport usable while the browser processes the native request.
+    void ref.current?.requestFullscreen?.().catch(() => {})
   }
 
-  return { ref, active: native || fallback, fallback, toggle }
+  return {
+    ref,
+    active: mode !== "inline",
+    fallback: mode === "viewport",
+    toggle,
+  }
 }

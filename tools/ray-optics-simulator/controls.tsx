@@ -93,7 +93,9 @@ export function Inspector({
       aria-label={messages.selection}
       className={cn(
         "min-w-0 border-t bg-muted/20 p-4",
-        expanded ? "sm:border-s sm:border-t-0" : "lg:border-s lg:border-t-0"
+        expanded
+          ? "sm:min-h-0 sm:overflow-y-auto sm:overscroll-contain sm:border-s sm:border-t-0"
+          : "lg:border-s lg:border-t-0"
       )}
     >
       <label className="grid gap-2.5">

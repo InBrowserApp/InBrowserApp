@@ -224,11 +224,16 @@ export default function Client({ messages: m }: { messages: typeof Messages }) {
         className={cn(
           "grid",
           fullscreen.active
-            ? "flex-1 sm:grid-cols-[minmax(0,1fr)_14rem]"
+            ? "flex-1 sm:min-h-0 sm:grid-cols-[minmax(0,1fr)_14rem] sm:grid-rows-[minmax(0,1fr)]"
             : "lg:grid-cols-[minmax(0,1fr)_15rem]"
         )}
       >
-        <div className={cn("min-w-0", fullscreen.active && "flex flex-col")}>
+        <div
+          className={cn(
+            "min-w-0",
+            fullscreen.active && "flex min-h-0 flex-col"
+          )}
+        >
           <div className="flex flex-wrap items-center justify-between gap-1 border-b px-3 py-1.5 sm:px-4">
             <p className="text-sm font-semibold">{m.diagram}</p>
             <div className="flex flex-wrap gap-1">
@@ -258,7 +263,7 @@ export default function Client({ messages: m }: { messages: typeof Messages }) {
             className={cn(
               "relative",
               fullscreen.active &&
-                "sm:min-h-40 sm:flex-1 sm:[&>svg]:absolute sm:[&>svg]:inset-0 sm:[&>svg]:size-full"
+                "sm:min-h-32 sm:flex-1 sm:[&>svg]:absolute sm:[&>svg]:inset-0 sm:[&>svg]:size-full"
             )}
           >
             <Board

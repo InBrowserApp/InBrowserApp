@@ -272,8 +272,9 @@ test("uses native fullscreen when supported and follows browser exits", async ()
     configurable: true,
     value: vi.fn(async () => change(null)),
   })
+  const requestFullscreen = vi.fn(async () => change(editor))
   Object.defineProperty(editor, "requestFullscreen", {
-    value: vi.fn(async () => change(editor)),
+    value: requestFullscreen,
   })
   try {
     await act(async () => button(m.fullscreen).click())
@@ -289,6 +290,26 @@ test("uses native fullscreen when supported and follows browser exits", async ()
     await act(async () => button(m.exitFullscreen).click())
     expect(document.exitFullscreen).toHaveBeenCalledOnce()
     expect(container.querySelector('[role="dialog"]')).toBeNull()
+
+    let finish!: () => void
+    requestFullscreen.mockImplementationOnce(
+      () =>
+        new Promise<void>((resolve) => {
+          finish = () => {
+            change(editor)
+            resolve()
+          }
+        })
+    )
+    click(m.fullscreen)
+    expect(document.fullscreenElement).toBeNull()
+    expect(button(m.exitFullscreen)).toBeDefined()
+    click(m.exitFullscreen)
+    expect(document.body.style.overflow).toBe("")
+    await act(async () => finish())
+    expect(document.fullscreenElement).toBeNull()
+    expect(document.exitFullscreen).toHaveBeenCalledTimes(2)
+    expect(button(m.fullscreen)).toBeDefined()
   } finally {
     Reflect.deleteProperty(document, "fullscreenElement")
     Reflect.deleteProperty(document, "exitFullscreen")

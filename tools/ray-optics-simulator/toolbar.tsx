@@ -45,7 +45,7 @@ export function Toolbar({
   expanded: boolean
   menuContainer: HTMLDivElement | undefined
   fullscreenButton: RefObject<HTMLButtonElement | null>
-  onFullscreen: () => Promise<void>
+  onFullscreen: () => void
   onUndo: () => void
   onRedo: () => void
   onDownload: (format: "png" | "svg") => Promise<void>
@@ -107,7 +107,7 @@ export function Toolbar({
           aria-label={label}
           onClick={(event) => {
             event.currentTarget.focus({ preventScroll: true })
-            void onFullscreen()
+            onFullscreen()
           }}
         >
           <FullscreenIcon aria-hidden="true" />
