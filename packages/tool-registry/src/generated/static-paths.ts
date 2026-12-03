@@ -58146,6 +58146,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sitemap-compare",
+    language: "ar",
+  },
+  {
+    slug: "sitemap-compare",
+    language: "de",
+  },
+  {
+    slug: "sitemap-compare",
+    language: "en",
+  },
+  {
+    slug: "sitemap-compare",
+    language: "es",
+  },
+  {
+    slug: "sitemap-compare",
+    language: "fr",
+  },
+  {
+    slug: "sitemap-compare",
+    language: "he",
+  },
+  {
+    slug: "sitemap-compare",
+    language: "hi",
+  },
+  {
+    slug: "sitemap-compare",
+    language: "id",
+  },
+  {
+    slug: "sitemap-compare",
+    language: "it",
+  },
+  {
+    slug: "sitemap-compare",
+    language: "ja",
+  },
+  {
+    slug: "sitemap-compare",
+    language: "ko",
+  },
+  {
+    slug: "sitemap-compare",
+    language: "ms",
+  },
+  {
+    slug: "sitemap-compare",
+    language: "nl",
+  },
+  {
+    slug: "sitemap-compare",
+    language: "no",
+  },
+  {
+    slug: "sitemap-compare",
+    language: "pl",
+  },
+  {
+    slug: "sitemap-compare",
+    language: "pt",
+  },
+  {
+    slug: "sitemap-compare",
+    language: "ru",
+  },
+  {
+    slug: "sitemap-compare",
+    language: "sv",
+  },
+  {
+    slug: "sitemap-compare",
+    language: "th",
+  },
+  {
+    slug: "sitemap-compare",
+    language: "tr",
+  },
+  {
+    slug: "sitemap-compare",
+    language: "vi",
+  },
+  {
+    slug: "sitemap-compare",
+    language: "zh-CN",
+  },
+  {
+    slug: "sitemap-compare",
+    language: "zh-TW",
+  },
+  {
     slug: "sitemap-xml-generator",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Sammenlign XML-nettstedskart",
+  "description": "Sammenlign to nettstedskart (sitemap.xml) for å finne nye, manglende og dupliserte URL-er etter et redesign eller migrering. Lim inn XML eller åpne filer i nettleseren."
+}

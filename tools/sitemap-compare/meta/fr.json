@@ -1,0 +1,4 @@
+{
+  "name": "Comparer des sitemaps XML",
+  "description": "Comparez deux sitemaps XML pour repérer les URL ajoutées, manquantes et en double après une refonte ou une migration. Collez le XML ou ouvrez vos fichiers dans le navigateur."
+}

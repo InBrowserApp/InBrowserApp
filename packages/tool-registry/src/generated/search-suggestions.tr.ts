@@ -3164,6 +3164,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "XML Site Haritalarını Karşılaştır",
+    slug: "sitemap-compare",
+  },
+  {
+    category: "web",
     name: "Sitemap XML Oluşturucu",
     slug: "sitemap-xml-generator",
   },

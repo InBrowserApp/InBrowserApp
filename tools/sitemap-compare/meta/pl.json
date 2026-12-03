@@ -1,0 +1,4 @@
+{
+  "name": "Porównaj mapy witryny XML",
+  "description": "Porównaj dwie mapy witryny XML (sitemap.xml) po przebudowie lub migracji serwisu i znajdź nowe, brakujące oraz powtarzające się adresy URL. Wklej XML albo otwórz pliki w przeglądarce."
+}

@@ -81200,6 +81200,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "sitemap-compare",
+    category: "web",
+    icon: "file-diff",
+    tags: [
+      "sitemap",
+      "xml",
+      "seo",
+      "compare",
+      "diff",
+      "duplicate",
+      "migration",
+    ],
+    locales: {
+      ar: {
+        name: "مقارنة خرائط الموقع بتنسيق XML",
+        description:
+          "قارن خريطتَي موقع بتنسيق XML للعثور على عناوين URL المضافة والمفقودة والمكرّرة بعد إعادة تصميم الموقع أو نقله. الصق نص XML أو افتح الملفات في متصفحك.",
+      },
+      de: {
+        name: "XML-Sitemaps vergleichen",
+        description:
+          "Vergleiche zwei XML-Sitemaps, um nach einem Relaunch oder einer Migration hinzugefügte, fehlende und doppelte URLs zu finden. Füge XML ein oder öffne Dateien im Browser.",
+      },
+      en: {
+        name: "Compare XML Sitemaps",
+        description:
+          "Compare two XML sitemaps to find added, missing, and duplicate URLs after a site redesign or migration. Paste XML or open files in your browser.",
+      },
+      es: {
+        name: "Comparar sitemaps XML",
+        description:
+          "Compara dos sitemaps XML para detectar URL añadidas, ausentes y duplicadas después de un rediseño o una migración. Pega el XML o abre los archivos en tu navegador.",
+      },
+      fr: {
+        name: "Comparer des sitemaps XML",
+        description:
+          "Comparez deux sitemaps XML pour repérer les URL ajoutées, manquantes et en double après une refonte ou une migration. Collez le XML ou ouvrez vos fichiers dans le navigateur.",
+      },
+      he: {
+        name: "השוואת קובצי Sitemap ב־XML",
+        description:
+          "השוו שני קובצי Sitemap ב־XML כדי למצוא כתובות URL שנוספו, הוסרו או מופיעות יותר מפעם אחת לאחר עיצוב מחדש או העברה של אתר. הדביקו XML או פתחו קבצים בדפדפן.",
+      },
+      hi: {
+        name: "XML साइटमैप की तुलना",
+        description:
+          "साइट के रीडिज़ाइन या माइग्रेशन के बाद जोड़े गए, गायब और दोहराए गए URL खोजने के लिए दो XML साइटमैप की तुलना करें। ब्राउज़र में XML पेस्ट करें या फ़ाइलें खोलें।",
+      },
+      id: {
+        name: "Bandingkan Sitemap XML",
+        description:
+          "Bandingkan dua sitemap XML untuk menemukan URL yang ditambahkan, hilang, atau tercantum lebih dari sekali setelah desain ulang atau migrasi situs. Tempel XML atau buka berkas di browser.",
+      },
+      it: {
+        name: "Confrontare sitemap XML",
+        description:
+          "Confronta due sitemap XML per trovare URL aggiunti, mancanti o duplicati dopo un rifacimento o una migrazione del sito. Incolla l’XML o apri i file nel browser.",
+      },
+      ja: {
+        name: "XMLサイトマップ比較",
+        description:
+          "2つのXMLサイトマップを比較し、サイトのリニューアルや移行後に追加、削除、重複したURLを確認します。ブラウザーでXMLを貼り付けるか、ファイルを開けます。",
+      },
+      ko: {
+        name: "XML 사이트맵 비교",
+        description:
+          "두 XML 사이트맵을 비교하여 사이트 개편이나 이전 후 추가되거나 누락된 URL과 중복 URL을 찾습니다. 브라우저에서 XML을 붙여넣거나 파일을 열 수 있습니다.",
+      },
+      ms: {
+        name: "Bandingkan Sitemap XML",
+        description:
+          "Bandingkan dua sitemap XML untuk mengesan URL yang ditambah, tiada atau berulang selepas reka bentuk semula atau migrasi laman web. Tampal XML atau buka fail dalam pelayar anda.",
+      },
+      nl: {
+        name: "XML-sitemaps vergelijken",
+        description:
+          "Vergelijk twee XML-sitemaps en vind toegevoegde, ontbrekende en dubbele URL’s na een herontwerp of migratie. Plak XML of open bestanden in je browser.",
+      },
+      no: {
+        name: "Sammenlign XML-nettstedskart",
+        description:
+          "Sammenlign to nettstedskart (sitemap.xml) for å finne nye, manglende og dupliserte URL-er etter et redesign eller migrering. Lim inn XML eller åpne filer i nettleseren.",
+      },
+      pl: {
+        name: "Porównaj mapy witryny XML",
+        description:
+          "Porównaj dwie mapy witryny XML (sitemap.xml) po przebudowie lub migracji serwisu i znajdź nowe, brakujące oraz powtarzające się adresy URL. Wklej XML albo otwórz pliki w przeglądarce.",
+      },
+      pt: {
+        name: "Comparar sitemaps XML",
+        description:
+          "Compare dois sitemaps XML para encontrar URLs adicionados, ausentes e duplicados depois de reformular ou migrar um site. Cole o XML ou abra os arquivos no navegador.",
+      },
+      ru: {
+        name: "Сравнение карт сайта XML",
+        description:
+          "Сравните два файла Sitemap XML, чтобы найти добавленные, пропавшие и повторяющиеся URL после редизайна или переноса сайта. Вставьте XML или откройте файлы в браузере.",
+      },
+      sv: {
+        name: "Jämför XML-sitemaps",
+        description:
+          "Jämför två XML-sitemaps för att hitta tillagda, saknade och duplicerade webbadresser efter en omarbetning eller webbplatsmigrering. Klistra in XML eller öppna filer i webbläsaren.",
+      },
+      th: {
+        name: "เปรียบเทียบ Sitemap XML",
+        description:
+          "เปรียบเทียบ Sitemap XML สองไฟล์เพื่อหา URL ที่เพิ่มเข้ามา หายไป หรือซ้ำกันหลังปรับโฉมเว็บไซต์หรือย้ายระบบ วาง XML หรือเปิดไฟล์ในเบราว์เซอร์ได้เลย",
+      },
+      tr: {
+        name: "XML Site Haritalarını Karşılaştır",
+        description:
+          "Site tasarımı değiştikten veya site taşındıktan sonra eklenen, eksik ve yinelenen URL’leri bulmak için iki XML site haritasını karşılaştırın. XML’i yapıştırın veya dosyaları tarayıcınızda açın.",
+      },
+      vi: {
+        name: "So sánh sitemap XML",
+        description:
+          "So sánh hai sitemap XML để tìm URL mới, URL bị thiếu và URL trùng lặp sau khi thiết kế lại hoặc di chuyển website. Dán XML hoặc mở tệp ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "XML 站点地图对比",
+        description:
+          "对比两个 XML 站点地图，找出网站改版或迁移后新增、缺失和重复的网址。可在浏览器中粘贴 XML 或打开文件。",
+      },
+      "zh-TW": {
+        name: "XML Sitemap 比較",
+        description:
+          "比較兩個 XML Sitemap，找出網站改版或遷移後新增、缺少和重複的網址。可在瀏覽器中貼上 XML 或開啟檔案。",
+      },
+    },
+  },
+  {
     slug: "sitemap-xml-generator",
     category: "web",
     icon: "globe",

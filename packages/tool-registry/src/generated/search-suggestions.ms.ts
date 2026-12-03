@@ -3164,6 +3164,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Bandingkan Sitemap XML",
+    slug: "sitemap-compare",
+  },
+  {
+    category: "web",
     name: "Penjana Sitemap XML",
     slug: "sitemap-xml-generator",
   },
