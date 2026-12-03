@@ -2574,6 +2574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF Bleed and Trim Checker",
+    slug: "pdf-bleed-checker",
+  },
+  {
+    category: "pdf",
     name: "PDF Booklet & Pages per Sheet",
     slug: "pdf-booklet-pages-per-sheet",
   },

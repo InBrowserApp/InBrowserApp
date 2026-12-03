@@ -1,12 +1,15 @@
 export type InputKind = "BOM" | "CPL"
-type FindingKind =
-  | "bomOnly"
-  | "cplOnly"
-  | "duplicate"
-  | "coordinate"
-  | "blankReference"
-  | "multipleReferences"
-export type Finding = {
+const findingOrder = [
+  "bomOnly",
+  "cplOnly",
+  "duplicate",
+  "coordinate",
+  "blankReference",
+  "multipleReferences",
+] as const
+type FindingKind = (typeof findingOrder)[number]
+const designatorOrder = new Intl.Collator("en", { numeric: true })
+type Finding = {
   kind: FindingKind
   file: InputKind
   ref: string
@@ -137,7 +140,11 @@ export function readAssembly(
       throw new Error("Invalid row width")
     const row = index + 1 + offset
     const source = cells[header.ref]?.trim() ?? ""
-    const parts = source.split(/[\s,;，；、]+/).filter(Boolean)
+    const refsText =
+      kind === "BOM"
+        ? source.replace(/([a-z_]+\d+)\s*([-–])\s*(?=[a-z_]*\d+\b)/gi, "$1$2")
+        : source
+    const parts = refsText.split(/[\s,;，；、]+/).filter(Boolean)
     if (!parts.length) {
       findings.push({
         kind: "blankReference",
@@ -198,18 +205,10 @@ export function compareAssembly(bom: AssemblyTable, cpl: AssemblyTable) {
     if (!bom.refs.has(key))
       findings.push({ kind: "cplOnly", file: "CPL", ...entry })
   }
-  const kinds: FindingKind[] = [
-    "bomOnly",
-    "cplOnly",
-    "duplicate",
-    "coordinate",
-    "blankReference",
-    "multipleReferences",
-  ]
   findings.sort(
     (left, right) =>
-      kinds.indexOf(left.kind) - kinds.indexOf(right.kind) ||
-      left.ref.localeCompare(right.ref, "en", { numeric: true })
+      findingOrder.indexOf(left.kind) - findingOrder.indexOf(right.kind) ||
+      designatorOrder.compare(left.ref, right.ref)
   )
   return { bom: bom.refs.size, cpl: cpl.refs.size, matched, findings }
 }

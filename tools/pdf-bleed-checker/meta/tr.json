@@ -1,0 +1,4 @@
+{
+  "name": "PDF Taşma Payı ve Kesim Boyutu Kontrolü",
+  "description": "PDF sayfalarının kesim boyutunu, TrimBox ve BleedBox kutularını, her kenardaki taşma payını kontrol edin. Baskı öncesi tutarsız sayfaları tarayıcınızda bulun."
+}

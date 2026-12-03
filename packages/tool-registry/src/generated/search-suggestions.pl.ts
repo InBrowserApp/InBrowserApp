@@ -2574,6 +2574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Sprawdzanie spadów i formatu netto PDF",
+    slug: "pdf-bleed-checker",
+  },
+  {
+    category: "pdf",
     name: "Broszura PDF i kilka stron na arkuszu",
     slug: "pdf-booklet-pages-per-sheet",
   },

@@ -1,7 +1,6 @@
 {
   "openBom": "BOM を開く",
   "openCpl": "CPL を開く",
-  "replace": "ファイルを置き換える",
   "bomHint": "PCB の部品表をドロップしてください。",
   "cplHint": "部品配置ファイルをドロップしてください。",
   "sample": "サンプルファイルを試す",

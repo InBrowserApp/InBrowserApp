@@ -2574,6 +2574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "فحص هوامش الطباعة الزائدة ومقاس القص في PDF",
+    slug: "pdf-bleed-checker",
+  },
+  {
+    category: "pdf",
     name: "كتيّب PDF وصفحات متعددة في ورقة واحدة",
     slug: "pdf-booklet-pages-per-sheet",
   },

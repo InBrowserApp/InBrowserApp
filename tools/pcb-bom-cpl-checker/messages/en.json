@@ -1,7 +1,6 @@
 {
   "openBom": "Open BOM",
   "openCpl": "Open CPL",
-  "replace": "Replace file",
   "bomHint": "Drop the PCB bill of materials.",
   "cplHint": "Drop the pick-and-place file.",
   "sample": "Try example files",

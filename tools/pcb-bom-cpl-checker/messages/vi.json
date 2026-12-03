@@ -1,7 +1,6 @@
 {
   "openBom": "Mở BOM",
   "openCpl": "Mở CPL",
-  "replace": "Thay tệp",
   "bomHint": "Thả tệp danh sách linh kiện PCB vào đây.",
   "cplHint": "Thả tệp tọa độ lắp ráp vào đây.",
   "sample": "Thử tệp mẫu",

@@ -2574,6 +2574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Afloop en netto formaat van PDF controleren",
+    slug: "pdf-bleed-checker",
+  },
+  {
+    category: "pdf",
     name: "PDF-boekje en pagina’s per vel",
     slug: "pdf-booklet-pages-per-sheet",
   },

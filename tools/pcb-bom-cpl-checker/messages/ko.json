@@ -1,7 +1,6 @@
 {
   "openBom": "BOM 열기",
   "openCpl": "CPL 열기",
-  "replace": "파일 바꾸기",
   "bomHint": "PCB 자재 명세서 파일을 놓으세요.",
   "cplHint": "부품 배치 파일을 놓으세요.",
   "sample": "예제 파일 사용해 보기",

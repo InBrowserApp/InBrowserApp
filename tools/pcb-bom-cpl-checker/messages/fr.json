@@ -1,7 +1,6 @@
 {
   "openBom": "Ouvrir la BOM",
   "openCpl": "Ouvrir la CPL",
-  "replace": "Remplacer le fichier",
   "bomHint": "Déposez la nomenclature du circuit imprimé.",
   "cplHint": "Déposez le fichier de placement des composants.",
   "sample": "Essayer les fichiers d’exemple",

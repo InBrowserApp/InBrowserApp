@@ -1,7 +1,6 @@
 {
   "openBom": "Apri BOM",
   "openCpl": "Apri CPL",
-  "replace": "Sostituisci file",
   "bomHint": "Trascina la distinta base del PCB.",
   "cplHint": "Trascina il file di posizionamento.",
   "sample": "Prova i file di esempio",

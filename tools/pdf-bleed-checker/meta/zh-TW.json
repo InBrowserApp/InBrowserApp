@@ -1,0 +1,4 @@
+{
+  "name": "PDF 出血與成品尺寸檢查",
+  "description": "檢查 PDF 每頁的成品尺寸、TrimBox、BleedBox 與各邊出血，在印刷前找出不一致的頁面。直接在瀏覽器中執行。"
+}

@@ -26,7 +26,7 @@ describe("PCB BOM and CPL", () => {
 
   it("matches grouped, zero-padded and mixed-case reference designators", () => {
     const bom = readAssembly(
-      [["Reference"], ["r01-R03; C1 C2"], ["R01"]],
+      [["Reference"], ["r01 - R03; C1 C2"], ["R01"]],
       "BOM"
     )!
     const cpl = readAssembly(
@@ -71,14 +71,39 @@ describe("PCB BOM and CPL", () => {
   })
 
   it("reads KiCad position rows by their columns and preserves line numbers", async () => {
+    const row = (
+      ref: string,
+      value: string,
+      footprint: string,
+      x: string,
+      y: string
+    ) =>
+      [
+        ref.padEnd(8),
+        value.padEnd(11),
+        footprint.padEnd(31),
+        x.padStart(9),
+        y.padStart(9),
+        "0.0000".padStart(8),
+        "top",
+      ].join("  ")
     const file = new File(
       [
-        "### Footprint positions\n## Units = mm, Angle = deg.\n# Ref Val Package PosX PosY Rot Side\nR1 10k sense     R_0603   1.0 -2.5 0 top\n## End\n",
+        [
+          "### Footprint positions",
+          "## Unit = mm, Angle = deg.",
+          "# Ref     Val          Package                               PosX       PosY       Rot  Side",
+          row("R1", "10k", "R_0603", "1.0", "-2.5"),
+          row("R2", "10k", "0603", "", "-2.5"),
+          "## End",
+        ].join("\n"),
       ],
       "board.pos"
     )
     const result = await readAssemblyFile(file, "CPL")
-    expect(result?.table.findings).toEqual([])
+    expect(result?.table.findings).toEqual([
+      { kind: "coordinate", file: "CPL", ref: "R2", rows: [5] },
+    ])
     expect(result?.table.refs.get("R1")).toEqual({ ref: "R1", rows: [4] })
   })
 
@@ -94,6 +119,7 @@ describe("PCB BOM and CPL", () => {
       utils.aoa_to_sheet([
         ["Designator", "Mid X", "Mid Y"],
         ["U1", 1200, 0],
+        ["U2", new Date("2026-01-02T00:00:00Z"), 0],
       ]),
       "Placement"
     )
@@ -106,7 +132,9 @@ describe("PCB BOM and CPL", () => {
       "CPL"
     )
     expect(result?.name).toBe("assembly.xlsx · Placement")
-    expect(result?.table.findings).toEqual([])
+    expect(result?.table.findings).toEqual([
+      { kind: "coordinate", file: "CPL", ref: "U2", rows: [3] },
+    ])
     expect(result?.table.refs.get("U1")).toEqual({ ref: "U1", rows: [2] })
   })
 })

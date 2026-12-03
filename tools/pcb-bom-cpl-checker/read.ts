@@ -4,14 +4,31 @@ import type { InputKind } from "./compare"
 
 function kiCadPositionRows(text: string) {
   const lines = text.split(/\r\n|\r|\n/)
-  const heading = /^\s*#\s+Ref\s+.+\bPosX\s+PosY\s+Rot\s+Side\s*$/i
-  if (!lines.some((line) => heading.test(line))) return null
-  return lines.map((line) => {
-    if (heading.test(line)) return ["Ref", "PosX", "PosY"]
+  const headerIndex = lines.findIndex((line) =>
+    /^\s*#\s+Ref\s+.+\bPosX\s+PosY\s+Rot\s+Side\s*$/i.test(line)
+  )
+  const heading = lines[headerIndex]
+  if (!heading) return null
+
+  // KiCad right-aligns PosX and PosY in fixed-width fields.
+  const xEnd = heading.search(/\bPosX\b/i) + 4
+  const yEnd = heading.search(/\bPosY\b/i) + 4
+  const sideStart = heading.search(/\bSide\s*$/i)
+  const width = yEnd - xEnd - 2
+  if (width < 9) return null
+
+  return lines.map((line, index) => {
+    if (index === headerIndex) return ["Ref", "PosX", "PosY"]
     const body = line.trim()
-    if (!body || body.startsWith("#")) return []
-    const fields = body.split(/\s+/)
-    return [fields[0] ?? "", fields.at(-4) ?? "", fields.at(-3) ?? ""]
+    if (!body || body.startsWith("#") || index < headerIndex) return []
+    const actualSide = /\b(?:top|bottom)\s*$/i.exec(line)?.index ?? sideStart
+    // The tail stays aligned even when a long footprint shifts earlier fields.
+    const shift = actualSide - sideStart
+    return [
+      body.split(/\s+/, 1)[0] ?? "",
+      line.slice(xEnd - width + shift, xEnd + shift),
+      line.slice(yEnd - width + shift, yEnd + shift),
+    ]
   })
 }
 
@@ -20,24 +37,19 @@ export async function readAssemblyFile(file: File, kind: InputKind) {
   if (/\.xlsx$/i.test(file.name)) {
     if (bytes[0] !== 0x50 || bytes[1] !== 0x4b)
       throw new Error("Invalid workbook")
-    const { read, utils } = await import("xlsx")
-    const workbook = read(bytes, { dense: true, cellHTML: false })
+    const { read } = await import("xlsx")
+    const workbook = read(bytes, {
+      dense: true,
+      cellHTML: false,
+      cellDates: true,
+    })
     for (const name of workbook.SheetNames) {
       const sheet = workbook.Sheets[name]
       if (!sheet || (sheet["!type"] && sheet["!type"] !== "sheet")) continue
-      const rows = (sheet["!data"] ?? []).map((row) =>
-        Array.from(row ?? [], (cell) =>
-          cell?.v == null
-            ? ""
-            : cell.t === "n"
-              ? String(cell.v)
-              : utils.format_cell(cell)
-        )
+      const rows = Array.from(sheet["!data"] ?? [], (row) =>
+        Array.from(row ?? [], (cell) => String(cell?.v ?? ""))
       )
-      const table = readAssembly(
-        Array.from(rows, (row) => row ?? []),
-        kind
-      )
+      const table = readAssembly(rows, kind)
       if (table) return { name: `${file.name} · ${name}`, table }
     }
     return null

@@ -2574,6 +2574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Kiểm tra vùng tràn lề và khổ thành phẩm PDF",
+    slug: "pdf-bleed-checker",
+  },
+  {
+    category: "pdf",
     name: "Dàn trang PDF để in tập sách hoặc nhiều trang mỗi tờ",
     slug: "pdf-booklet-pages-per-sheet",
   },

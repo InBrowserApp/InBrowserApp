@@ -1,7 +1,6 @@
 {
   "openBom": "BOM dosyasını aç",
   "openCpl": "CPL dosyasını aç",
-  "replace": "Dosyayı değiştir",
   "bomHint": "PCB malzeme listesi dosyasını sürükleyip bırakın.",
   "cplHint": "Bileşen yerleşim dosyasını sürükleyip bırakın.",
   "sample": "Örnek dosyaları dene",

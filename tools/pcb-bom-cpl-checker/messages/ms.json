@@ -1,7 +1,6 @@
 {
   "openBom": "Buka BOM",
   "openCpl": "Buka CPL",
-  "replace": "Ganti fail",
   "bomHint": "Lepaskan fail senarai komponen PCB di sini.",
   "cplHint": "Lepaskan fail penempatan komponen di sini.",
   "sample": "Cuba fail contoh",

@@ -1,0 +1,4 @@
+{
+  "name": "Vérifier le fond perdu et le format fini d’un PDF",
+  "description": "Vérifiez le format fini, la TrimBox, la BleedBox et le fond perdu sur chaque bord d’un PDF. Repérez les pages incohérentes avant impression. Fonctionne dans votre navigateur."
+}

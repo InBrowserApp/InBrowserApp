@@ -2574,6 +2574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Verificador de sangria e tamanho final do PDF",
+    slug: "pdf-bleed-checker",
+  },
+  {
+    category: "pdf",
     name: "Livreto PDF e páginas por folha",
     slug: "pdf-booklet-pages-per-sheet",
   },

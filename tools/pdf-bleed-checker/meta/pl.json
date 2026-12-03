@@ -1,0 +1,4 @@
+{
+  "name": "Sprawdzanie spadów i formatu netto PDF",
+  "description": "Sprawdź format netto stron PDF, pola TrimBox i BleedBox oraz spad przy każdej krawędzi. Znajdź strony z rozbieżnościami przed drukiem. Narzędzie działa w przeglądarce."
+}

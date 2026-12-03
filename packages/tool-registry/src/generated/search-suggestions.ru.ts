@@ -2574,6 +2574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Проверка вылетов и обрезного формата PDF",
+    slug: "pdf-bleed-checker",
+  },
+  {
+    category: "pdf",
     name: "Брошюра PDF и несколько страниц на листе",
     slug: "pdf-booklet-pages-per-sheet",
   },

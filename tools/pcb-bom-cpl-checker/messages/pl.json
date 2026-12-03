@@ -1,7 +1,6 @@
 {
   "openBom": "Otwórz BOM",
   "openCpl": "Otwórz CPL",
-  "replace": "Zastąp plik",
   "bomHint": "Upuść listę materiałową PCB.",
   "cplHint": "Upuść plik rozmieszczenia elementów.",
   "sample": "Wypróbuj przykładowe pliki",

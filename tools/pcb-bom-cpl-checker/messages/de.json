@@ -1,7 +1,6 @@
 {
   "openBom": "BOM öffnen",
   "openCpl": "CPL öffnen",
-  "replace": "Datei ersetzen",
   "bomHint": "Ziehe die Stückliste der Leiterplatte hierher.",
   "cplHint": "Ziehe die Bestückungsdatei hierher.",
   "sample": "Beispieldateien ausprobieren",

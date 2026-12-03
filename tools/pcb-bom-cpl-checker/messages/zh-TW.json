@@ -1,7 +1,6 @@
 {
   "openBom": "開啟 BOM",
   "openCpl": "開啟 CPL",
-  "replace": "替換檔案",
   "bomHint": "拖放 PCB 物料清單。",
   "cplHint": "拖放貼片座標檔。",
   "sample": "試用範例檔案",

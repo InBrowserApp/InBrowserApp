@@ -1,7 +1,6 @@
 {
   "openBom": "Buka BOM",
   "openCpl": "Buka CPL",
-  "replace": "Ganti file",
   "bomHint": "Jatuhkan file daftar komponen PCB di sini.",
   "cplHint": "Jatuhkan file pick-and-place di sini.",
   "sample": "Coba file contoh",

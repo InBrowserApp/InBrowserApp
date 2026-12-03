@@ -1,0 +1,4 @@
+{
+  "name": "Verificador de sangria e tamanho final do PDF",
+  "description": "Confira o tamanho final, as caixas TrimBox e BleedBox e a sangria em cada lado do PDF. Encontre páginas com diferenças antes de imprimir, no navegador."
+}

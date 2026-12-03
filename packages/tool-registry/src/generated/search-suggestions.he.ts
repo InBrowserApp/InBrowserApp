@@ -2574,6 +2574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "בדיקת בליד ומידות חיתוך ב־PDF",
+    slug: "pdf-bleed-checker",
+  },
+  {
+    category: "pdf",
     name: "חוברת PDF וכמה עמודים בגיליון",
     slug: "pdf-booklet-pages-per-sheet",
   },

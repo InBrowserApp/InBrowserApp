@@ -77,7 +77,7 @@ export default function Client({
                 icon={isBom ? Table2 : MapPin}
                 labels={{
                   chooseFile: isBom ? m.openBom : m.openCpl,
-                  changeFile: m.replace,
+                  changeFile: isBom ? m.openBom : m.openCpl,
                   dropHint: isBom ? m.bomHint : m.cplHint,
                 }}
                 onFile={(file) => void open(kind, file)}
@@ -108,7 +108,15 @@ export default function Client({
       {report && (
         <section className="min-w-0 rounded-xl border bg-card">
           <header className="border-b px-4 py-3">
-            <h2 className="font-heading text-base font-semibold">{m.report}</h2>
+            <h2 className="flex items-center gap-2 font-heading text-base font-semibold">
+              {report.findings.length > 0 && (
+                <TriangleAlert
+                  className="size-4 shrink-0 text-amber-600 dark:text-amber-400"
+                  aria-hidden="true"
+                />
+              )}
+              {m.report}
+            </h2>
           </header>
           <dl className="grid grid-cols-2 divide-y sm:grid-cols-4 sm:divide-x sm:divide-y-0">
             {(
@@ -128,31 +136,33 @@ export default function Client({
             ))}
           </dl>
           {!report.findings.length ? (
-            <p
-              role="status"
-              className="flex items-center gap-2 border-t p-4 text-sm"
-            >
-              <BadgeCheck
-                className="size-5 shrink-0 text-emerald-600 dark:text-emerald-400"
-                aria-hidden="true"
-              />
-              {m.clean}
-            </p>
+            report.matched > 0 && (
+              <p
+                role="status"
+                className="flex items-center gap-2 border-t p-4 text-sm"
+              >
+                <BadgeCheck
+                  className="size-5 shrink-0 text-emerald-600 dark:text-emerald-400"
+                  aria-hidden="true"
+                />
+                {m.clean}
+              </p>
+            )
           ) : (
             <div className="max-h-96 overflow-auto border-t">
               <table className="w-full min-w-0 text-start text-sm">
                 <thead className="sticky top-0 bg-muted text-xs text-muted-foreground">
                   <tr>
-                    <th className="px-3 py-2 text-start font-medium">
+                    <th className="px-2 py-2 text-start font-medium wrap-anywhere sm:px-3">
                       {m.reference}
                     </th>
-                    <th className="px-3 py-2 text-start font-medium">
+                    <th className="px-2 py-2 text-start font-medium wrap-anywhere sm:px-3">
                       {m.finding}
                     </th>
-                    <th className="px-3 py-2 text-start font-medium">
+                    <th className="px-2 py-2 text-start font-medium wrap-anywhere sm:px-3">
                       {m.source}
                     </th>
-                    <th className="px-3 py-2 text-start font-medium">
+                    <th className="px-2 py-2 text-start font-medium wrap-anywhere sm:px-3">
                       {m.rows}
                     </th>
                   </tr>
@@ -160,22 +170,16 @@ export default function Client({
                 <tbody className="divide-y">
                   {report.findings.map(({ kind, file, ref, rows }, index) => (
                     <tr key={index} className="align-top">
-                      <td className="px-3 py-2 font-mono wrap-anywhere">
+                      <td className="px-2 py-2 font-mono wrap-anywhere sm:px-3">
                         <bdi>{ref || "—"}</bdi>
                       </td>
-                      <td className="px-3 py-2">
-                        <span className="inline-flex items-start gap-1.5">
-                          <TriangleAlert
-                            className="mt-0.5 size-3.5 shrink-0 text-amber-600 dark:text-amber-400"
-                            aria-hidden="true"
-                          />
-                          {m[kind]}
-                        </span>
+                      <td className="px-2 py-2 wrap-anywhere sm:px-3">
+                        {m[kind]}
                       </td>
-                      <td className="px-3 py-2">
+                      <td className="px-2 py-2 sm:px-3">
                         <bdi>{file}</bdi>
                       </td>
-                      <td className="px-3 py-2 font-mono wrap-anywhere">
+                      <td className="px-2 py-2 font-mono wrap-anywhere sm:px-3">
                         <bdi>
                           {rows.map((row) => format.format(row)).join(", ")}
                         </bdi>

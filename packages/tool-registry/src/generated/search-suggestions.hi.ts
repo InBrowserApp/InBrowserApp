@@ -2574,6 +2574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF ब्लीड और ट्रिम साइज़ की जाँच",
+    slug: "pdf-bleed-checker",
+  },
+  {
+    category: "pdf",
     name: "PDF बुकलेट और एक शीट पर कई पेज",
     slug: "pdf-booklet-pages-per-sheet",
   },

@@ -1,7 +1,6 @@
 {
   "openBom": "Öppna BOM",
   "openCpl": "Öppna CPL",
-  "replace": "Byt fil",
   "bomHint": "Släpp kretskortets stycklista här.",
   "cplHint": "Släpp placeringsfilen här.",
   "sample": "Prova exempelfiler",
