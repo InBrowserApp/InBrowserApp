@@ -49,7 +49,8 @@ it("starts with an example and keeps a full CSV when a mixed upload exceeds the 
   expect(screen.getByText("bad.xml")).toBeTruthy()
   expect(screen.getByText(m.invalid)).toBeTruthy()
   fireEvent.click(screen.getByRole("button", { name: m.download }))
-  const [[csv, filename]] = vi.mocked(downloadBlob).mock.calls
+  expect(downloadBlob).toHaveBeenCalledTimes(1)
+  const [csv, filename] = vi.mocked(downloadBlob).mock.calls[0]!
   expect(filename).toBe("invoices.csv")
   expect(await csv.text()).toContain("batch-8.xml")
 })
