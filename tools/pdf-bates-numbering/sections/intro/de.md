@@ -6,7 +6,7 @@ Bei Präfix `CASE-`, mindestens sechs Ziffern und Startnummer 1 erhält ein zwei
 
 ## Nummerierte PDFs und CSV-Index herunterladen
 
-Lade das ZIP herunter, um separat nummerierte Kopien und `bates-index.csv` zu erhalten. Der Index enthält den ursprünglichen Dateinamen, die nummerierte Kopie, die Seitenzahl sowie die erste und letzte Bates-Nummer jeder Datei. Die Dateinamen im ZIP beginnen mit ihrer Position im Stapel, damit sich ähnlich benannte Dokumente zusammen entpacken lassen. Lade nur die CSV-Datei herunter, wenn du die Nummernbereiche für eine Tabelle oder ein Dokumentenverzeichnis benötigst.
+Lade das ZIP herunter, um separat nummerierte Kopien und `bates-index.csv` zu erhalten. Der Index enthält den ursprünglichen Dateinamen, die nummerierte Kopie, die Seitenzahl sowie die erste und letzte Bates-Nummer jeder Datei. Die Dateinamen im ZIP beginnen mit ihrer Position im Stapel, damit sich ähnlich benannte Dokumente zusammen entpacken lassen. Lade nur die CSV-Datei herunter, wenn du die Nummernbereiche für eine Tabelle oder ein Dokumentenverzeichnis benötigst. Wenn deine Bates-Nummern nur aus Ziffern bestehen, importiere die Spalten mit der ersten und letzten Bates-Nummer als Text, damit führende Nullen erhalten bleiben.
 
 ## Gut sichtbare Stempelposition wählen
 

@@ -6,7 +6,7 @@ Bij het voorvoegsel `CASE-`, minimaal zes cijfers en startnummer 1 krijgt een PD
 
 ## Download de genummerde PDF’s en de CSV-index
 
-Download de ZIP voor afzonderlijke genummerde kopieën en het bestand `bates-index.csv`. In de index staan de originele bestandsnaam, de naam van de genummerde kopie, het aantal pagina’s en het eerste en laatste Bates-nummer per bestand. Elke bestandsnaam in de ZIP begint met zijn positie in de reeks. Zo kun je documenten met dezelfde naam samen uitpakken. Download alleen de CSV als je de nummerbereiken nodig hebt voor een spreadsheet of documentenregister.
+Download de ZIP voor afzonderlijke genummerde kopieën en het bestand `bates-index.csv`. In de index staan de originele bestandsnaam, de naam van de genummerde kopie, het aantal pagina’s en het eerste en laatste Bates-nummer per bestand. Elke bestandsnaam in de ZIP begint met zijn positie in de reeks. Zo kun je documenten met dezelfde naam samen uitpakken. Download alleen de CSV als je de nummerbereiken nodig hebt voor een spreadsheet of documentenregister. Bestaan je Bates-nummers alleen uit cijfers? Importeer dan de kolommen met het eerste en laatste Bates-nummer als tekst om voorloopnullen te behouden.
 
 ## Kies een hoek met genoeg ruimte voor het nummer
 

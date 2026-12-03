@@ -6,7 +6,7 @@ Med prefikset `CASE-`, minst seks sifre og startnummer 1 får en PDF med to side
 
 ## Last ned de nummererte PDF-ene og CSV-indeksen
 
-Last ned ZIP-filen for å få separate nummererte kopier og `bates-index.csv`. For hver fil viser indeksen det opprinnelige filnavnet, navnet på den nummererte kopien, sidetallet og det første og siste Bates-nummeret. Filnavnene i ZIP-filen begynner med filens plass i rekkefølgen, slik at dokumenter med like navn kan pakkes ut sammen. Last ned bare CSV-filen hvis du trenger nummerintervallene til et regneark eller et dokumentregister.
+Last ned ZIP-filen for å få separate nummererte kopier og `bates-index.csv`. For hver fil viser indeksen det opprinnelige filnavnet, navnet på den nummererte kopien, sidetallet og det første og siste Bates-nummeret. Filnavnene i ZIP-filen begynner med filens plass i rekkefølgen, slik at dokumenter med like navn kan pakkes ut sammen. Last ned bare CSV-filen hvis du trenger nummerintervallene til et regneark eller et dokumentregister. Hvis Bates-numrene bare består av sifre, importerer du kolonnene med det første og siste Bates-nummeret som tekst for å beholde innledende nuller.
 
 ## Velg et hjørne med plass til nummeret
 

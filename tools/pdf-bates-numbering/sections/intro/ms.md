@@ -6,7 +6,7 @@ Dengan awalan `CASE-`, sekurang-kurangnya enam digit dan nombor mula 1, PDF dua 
 
 ## Muat turun PDF bernombor dan indeks CSV
 
-Muat turun ZIP untuk mendapatkan salinan bernombor setiap PDF dan `bates-index.csv`. Indeks menyenaraikan nama fail asal, nama salinan bernombor, bilangan halaman serta label Bates pertama dan terakhir. Nama fail PDF dalam ZIP bermula dengan kedudukannya dalam kumpulan, supaya dokumen yang mempunyai nama serupa boleh diekstrak sekali gus. Muat turun CSV sahaja jika anda memerlukan julat nombor untuk hamparan atau daftar dokumen.
+Muat turun ZIP untuk mendapatkan salinan bernombor setiap PDF dan `bates-index.csv`. Indeks menyenaraikan nama fail asal, nama salinan bernombor, bilangan halaman serta label Bates pertama dan terakhir. Nama fail PDF dalam ZIP bermula dengan kedudukannya dalam kumpulan, supaya dokumen yang mempunyai nama serupa boleh diekstrak sekali gus. Muat turun CSV sahaja jika anda memerlukan julat nombor untuk hamparan atau daftar dokumen. Jika label Bates hanya mengandungi digit, import lajur Bates pertama dan terakhir sebagai teks untuk mengekalkan sifar di hadapan.
 
 ## Pilih kedudukan nombor yang mudah dibaca
 

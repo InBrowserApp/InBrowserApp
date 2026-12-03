@@ -6,7 +6,7 @@ Với tiền tố `CASE-`, tối thiểu sáu chữ số và số bắt đầu l
 
 ## Tải các PDF đã đánh số và chỉ mục CSV
 
-Tải ZIP để nhận từng bản sao đã đánh số cùng tệp `bates-index.csv`. Chỉ mục liệt kê tên tệp gốc, tên bản sao đã đánh số, số trang, nhãn Bates đầu và nhãn Bates cuối. Tên các PDF trong ZIP bắt đầu bằng vị trí của tệp trong lô để bạn có thể giải nén cùng lúc cả những tệp trùng hoặc gần giống tên nhau. Chỉ tải CSV nếu bạn cần dải số cho bảng tính hoặc sổ theo dõi tài liệu.
+Tải ZIP để nhận từng bản sao đã đánh số cùng tệp `bates-index.csv`. Chỉ mục liệt kê tên tệp gốc, tên bản sao đã đánh số, số trang, nhãn Bates đầu và nhãn Bates cuối. Tên các PDF trong ZIP bắt đầu bằng vị trí của tệp trong lô để bạn có thể giải nén cùng lúc cả những tệp trùng hoặc gần giống tên nhau. Chỉ tải CSV nếu bạn cần dải số cho bảng tính hoặc sổ theo dõi tài liệu. Nếu nhãn Bates chỉ gồm chữ số, hãy nhập hai cột nhãn Bates đầu và cuối dưới dạng văn bản để giữ các số 0 ở đầu.
 
 ## Chọn vị trí đặt số dễ đọc
 

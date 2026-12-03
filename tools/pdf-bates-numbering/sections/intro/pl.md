@@ -6,7 +6,7 @@ Przy prefiksie `CASE-`, co najmniej sześciu cyfrach i numerze początkowym 1 dw
 
 ## Pobierz ponumerowane pliki PDF i indeks CSV
 
-Pobierz ZIP zawierający osobne ponumerowane kopie plików oraz `bates-index.csv`. Dla każdego pliku indeks podaje nazwę oryginału, nazwę ponumerowanej kopii, liczbę stron oraz pierwszy i ostatni numer Batesa. Nazwy plików w ZIP-ie zaczynają się od pozycji w zestawie, dzięki czemu pliki o podobnych nazwach można wypakować razem. Pobierz sam CSV, jeśli potrzebujesz zakresów numeracji do arkusza kalkulacyjnego lub rejestru dokumentów.
+Pobierz ZIP zawierający osobne ponumerowane kopie plików oraz `bates-index.csv`. Dla każdego pliku indeks podaje nazwę oryginału, nazwę ponumerowanej kopii, liczbę stron oraz pierwszy i ostatni numer Batesa. Nazwy plików w ZIP-ie zaczynają się od pozycji w zestawie, dzięki czemu pliki o podobnych nazwach można wypakować razem. Pobierz sam CSV, jeśli potrzebujesz zakresów numeracji do arkusza kalkulacyjnego lub rejestru dokumentów. Jeśli oznaczenia Batesa składają się wyłącznie z cyfr, zaimportuj kolumny z pierwszym i ostatnim numerem Batesa jako tekst, aby zachować zera wiodące.
 
 ## Wybierz miejsce na oznaczenie
 

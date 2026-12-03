@@ -52,6 +52,27 @@ export function batesLabel(value: number, format: NumberFormat) {
   return `${format.prefix}${String(value).padStart(format.digits, "0")}${format.suffix}`
 }
 
+function archiveFilename(name: string, order: string) {
+  const prefix = `${order}-`
+  const suffix = "-bates.pdf"
+  const encoder = new TextEncoder()
+  let availableBytes = 255 - prefix.length - suffix.length
+  let stem = ""
+  const sanitized = name
+    .replace(/\.pdf$/i, "")
+    .replace(/[\\/:*?"<>|]/g, "_")
+    .replace(/\p{Cc}/gu, "_")
+    .trim()
+
+  // Reserve room for the order and suffix within a 255-byte filename.
+  for (const character of sanitized) {
+    availableBytes -= encoder.encode(character).length
+    if (availableBytes < 0) break
+    stem += character
+  }
+  return `${prefix}${stem || "document"}${suffix}`
+}
+
 export function numberRanges(
   files: readonly SourcePdf[],
   format: NumberFormat
@@ -65,15 +86,10 @@ export function numberRanges(
   return files.map((file, index): NumberedRange => {
     const firstNumber = format.start + pagesBefore
     pagesBefore += file.pages
-    const stem = file.name
-      .replace(/\.pdf$/i, "")
-      .replace(/[\\/:*?"<>|]/g, "_")
-      .replace(/\p{Cc}/gu, "_")
-      .trim()
     const order = String(index + 1).padStart(padding, "0")
     return {
       ...file,
-      outputName: `${order}-${stem || "document"}-bates.pdf`,
+      outputName: archiveFilename(file.name, order),
       firstNumber,
       first: batesLabel(firstNumber, format),
       last: batesLabel(format.start + (pagesBefore - 1), format),

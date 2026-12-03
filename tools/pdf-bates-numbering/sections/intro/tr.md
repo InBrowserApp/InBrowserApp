@@ -6,7 +6,7 @@ Bates numaralandırması, bir belge grubundaki her sayfaya benzersiz bir kimlik 
 
 ## Numaralı PDF’leri ve CSV dizinini indirin
 
-Her PDF’nin ayrı bir numaralı kopyasını ve `bates-index.csv` dosyasını almak için ZIP’i indirin. Dizin, her özgün dosyanın adını, numaralı kopyasının adını, sayfa sayısını ve ilk ve son Bates numaralarını listeler. ZIP’teki dosya adları belgenin gruptaki sıra numarasıyla başlar. Böylece benzer adlı dosyaları aynı klasöre çıkarabilirsiniz. Aralıkları e-tabloya veya belge kayıt listesine ekleyecekseniz yalnızca CSV’yi indirebilirsiniz.
+Her PDF’nin ayrı bir numaralı kopyasını ve `bates-index.csv` dosyasını almak için ZIP’i indirin. Dizin, her özgün dosyanın adını, numaralı kopyasının adını, sayfa sayısını ve ilk ve son Bates numaralarını listeler. ZIP’teki dosya adları belgenin gruptaki sıra numarasıyla başlar. Böylece benzer adlı dosyaları aynı klasöre çıkarabilirsiniz. Aralıkları e-tabloya veya belge kayıt listesine ekleyecekseniz yalnızca CSV’yi indirebilirsiniz. Bates etiketleri yalnızca rakamlardan oluşuyorsa baştaki sıfırları korumak için ilk ve son Bates numarası sütunlarını metin olarak içe aktarın.
 
 ## Numaralandırma için boş bir köşe seçin
 

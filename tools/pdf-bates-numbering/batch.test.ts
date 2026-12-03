@@ -34,6 +34,21 @@ describe("continuous Bates numbering", () => {
     expect(isNumberFormat(format)).toBe(true)
   })
 
+  it("keeps both ASCII and multibyte filenames extractable", () => {
+    const names = [`${"a".repeat(251)}.pdf`, `${"漢".repeat(83)}.pdf`]
+    const ranges = numberRanges(
+      names.map((name) => ({ name, pages: 1 })),
+      format
+    )!
+    expect(ranges.map(({ name }) => name)).toEqual(names)
+    expect(ranges[0]?.outputName).toBe(`1-${"a".repeat(243)}-bates.pdf`)
+    expect(ranges[1]?.outputName).toBe(`2-${"漢".repeat(81)}-bates.pdf`)
+    expect(ranges.map(({ outputName }) => strToU8(outputName).length)).toEqual([
+      255, 255,
+    ])
+    expect(rangeIndex(ranges)).toContain(names[1])
+  })
+
   it("keeps Unicode and quoting in the index and escapes spreadsheet formulas", () => {
     const [range] = numberRanges([{ name: '=作業,"A".pdf', pages: 1 }], format)!
     const csv = rangeIndex([range!])

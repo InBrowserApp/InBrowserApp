@@ -6,7 +6,7 @@ Con il prefisso `CASE-`, un minimo di sei cifre e il numero iniziale 1, un PDF d
 
 ## Scarica i PDF numerati e l’indice CSV
 
-Scarica lo ZIP per ottenere le copie numerate separate e il file `bates-index.csv`. L’indice riporta il nome del file originale, quello della copia numerata, il numero di pagine e il primo e l’ultimo numero Bates. I nomi dei file nello ZIP iniziano con la posizione nel lotto, così puoi estrarre insieme anche documenti con nomi simili. Scarica solo il CSV se ti servono gli intervalli per un foglio di calcolo o un registro documentale.
+Scarica lo ZIP per ottenere le copie numerate separate e il file `bates-index.csv`. L’indice riporta il nome del file originale, quello della copia numerata, il numero di pagine e il primo e l’ultimo numero Bates. I nomi dei file nello ZIP iniziano con la posizione nel lotto, così puoi estrarre insieme anche documenti con nomi simili. Scarica solo il CSV se ti servono gli intervalli per un foglio di calcolo o un registro documentale. Se i numeri Bates contengono solo cifre, importa come testo le colonne del primo e dell’ultimo numero Bates per conservare gli zeri iniziali.
 
 ## Scegli un angolo libero per la numerazione
 

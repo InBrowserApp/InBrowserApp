@@ -6,7 +6,7 @@ Com o prefixo `CASE-`, um mínimo de seis dígitos e o número inicial 1, um PDF
 
 ## Baixe os PDFs numerados e o índice CSV
 
-Baixe o ZIP para obter uma cópia numerada de cada PDF e o arquivo `bates-index.csv`. O índice lista o nome do arquivo original, o da cópia numerada, a quantidade de páginas e o primeiro e o último número Bates. Os nomes dos arquivos no ZIP começam com a posição no lote. Assim, você pode extrair juntos documentos com nomes parecidos. Baixe só o CSV se precisar dos intervalos para uma planilha ou um registro de documentos.
+Baixe o ZIP para obter uma cópia numerada de cada PDF e o arquivo `bates-index.csv`. O índice lista o nome do arquivo original, o da cópia numerada, a quantidade de páginas e o primeiro e o último número Bates. Os nomes dos arquivos no ZIP começam com a posição no lote. Assim, você pode extrair juntos documentos com nomes parecidos. Baixe só o CSV se precisar dos intervalos para uma planilha ou um registro de documentos. Se os identificadores Bates tiverem apenas dígitos, importe como texto as colunas do primeiro e do último número Bates para manter os zeros à esquerda.
 
 ## Escolha um canto com espaço para a numeração
 

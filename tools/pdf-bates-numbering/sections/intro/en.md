@@ -6,7 +6,7 @@ With the prefix `CASE-`, six minimum digits, and a start of 1, a two-page PDF re
 
 ## Download the numbered PDFs and CSV index
 
-Download the ZIP to get separate numbered copies and `bates-index.csv`. The index lists each original filename, its numbered copy, its page count, and its first and last Bates labels. The ZIP filenames start with their position in the batch so similarly named documents can be extracted together. Download just the CSV when you need the ranges for a spreadsheet or document log.
+Download the ZIP to get separate numbered copies and `bates-index.csv`. The index lists each original filename, its numbered copy, its page count, and its first and last Bates labels. The ZIP filenames start with their position in the batch so similarly named documents can be extracted together. Download just the CSV when you need the ranges for a spreadsheet or document log. If your Bates labels contain only digits, import the first and last Bates columns as text to keep the leading zeros.
 
 ## Choose a clear stamp location
 
