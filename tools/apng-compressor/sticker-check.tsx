@@ -17,7 +17,7 @@ export function formatSize(bytes: number, lang: string) {
   return new Intl.NumberFormat(lang, {
     style: "unit",
     unit,
-    maximumFractionDigits: 6,
+    maximumFractionDigits: Math.abs(bytes - 1_000_000) < 5_000 ? 6 : 2,
   }).format(bytes / scale)
 }
 

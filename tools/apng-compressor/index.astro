@@ -31,7 +31,11 @@ const lineLocale =
 const guide = `https://creator.line.me/${lineLocale}/guideline/animationsticker/`
 ---
 
-<ToolPageShell title={meta.name} description={meta.description}>
+<ToolPageShell
+  title={meta.name}
+  description={meta.description}
+  className={lang === "ko" ? "[&_h1]:break-keep" : undefined}
+>
   <ApngCompressor client:load lang={lang} {messages} {guide} />
   <ToolArticle className="[&_code]:[direction:ltr] [&_code]:[unicode-bidi:isolate]">
     <Intro />
