@@ -191,3 +191,68 @@ it("prioritizes comparable first-layer settings over mixed warm-up targets", () 
   const two = compareGcode(parseGcode(file)!, parseGcode(file)!)
   expect(two.map((row) => row.key)).toEqual(["firstNozzle", "firstBed"])
 })
+
+it("reads Cura Griffin and UltiGCode filament volumes and first-layer temperatures", () => {
+  expect(
+    parseGcode(`;FLAVOR:Griffin
+;PRINT.TIME:600
+;EXTRUDER_TRAIN.2.INITIAL_TEMPERATURE:220
+;EXTRUDER_TRAIN.0.INITIAL_TEMPERATURE:210
+;EXTRUDER_TRAIN.0.MATERIAL.VOLUME_USED:1200
+;EXTRUDER_TRAIN.2.MATERIAL.VOLUME_USED:300
+;EXTRUDER_TRAIN.3.MATERIAL.VOLUME_USED:invalid
+;BUILD_PLATE.INITIAL_TEMPERATURE:60
+G90`)
+  ).toEqual({
+    time: { unit: "second", values: [600] },
+    volume: { unit: "cm³", values: [1.5] },
+    firstNozzle: { unit: "°C", values: [210, 220] },
+    firstBed: { unit: "°C", values: [60] },
+  })
+  expect(
+    parseGcode(";FLAVOR:UltiGCode\n;MATERIAL:1500\n;MATERIAL2:500")?.volume
+      ?.values
+  ).toEqual([2])
+  expect(
+    parseGcode(";FLAVOR:UltiGCode\n;MATERIAL:1500")?.volume?.values
+  ).toEqual([1.5])
+  expect(parseGcode(";FLAVOR:Marlin\n;MATERIAL:1700\nG90")).toEqual({})
+})
+
+it("reports Orca and Bambu temperatures for the selected build plate instead of inactive plate settings", () => {
+  const common = `; curr_bed_type = Textured PEI Plate
+; hot_plate_temp = 100
+; hot_plate_temp_initial_layer = 110
+; first_layer_bed_temperature = 20
+; textured_plate_temp_initial_layer = 60,65
+M140 S60`
+  const before = parseGcode(common + "\n; textured_plate_temp = 55")!
+  const after = parseGcode(common + "\n; textured_plate_temp = 65")!
+  expect(before.firstBed).toEqual({ unit: "°C", values: [60, 65] })
+  expect(compareGcode(before, after).filter((row) => row.changed)).toEqual([
+    {
+      key: "bed",
+      left: { unit: "°C", values: [55] },
+      right: { unit: "°C", values: [65] },
+      changed: true,
+      delta: 10,
+    },
+  ])
+  expect(
+    parseGcode(
+      "; curr_bed_type = Textured PEI Plate\n; textured_plate_temp_initial_layer = 50\nG90"
+    )?.bed
+  ).toBeUndefined()
+  expect(
+    parseGcode(
+      "; curr_bed_type = Textured PEI Plate\n; textured_plate_temp = 50\nG90"
+    )?.firstBed
+  ).toBeUndefined()
+  expect(
+    parseGcode(
+      "; curr_bed_type = Default Plate\n; hot_plate_temp = 80\nM140 S55"
+    )
+  ).toEqual({
+    bedTargets: { unit: "°C", values: [55] },
+  })
+})

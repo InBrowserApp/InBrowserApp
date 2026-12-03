@@ -1,3 +1,4 @@
+import { Fragment } from "react"
 import {
   ToolPanelCard,
   ToolPanelCardContent,
@@ -9,21 +10,31 @@ import type { Measurement, compareGcode } from "./core/compare"
 import type { Messages } from "./types"
 
 function duration(lang: string, value: number, delta: boolean) {
+  const magnitude = Math.abs(value)
+  const sign = delta ? (value < 0 ? "−" : "+") : ""
   const parts = [
-    ["hour", Math.floor(Math.abs(value) / 3600)],
-    ["minute", Math.floor((Math.abs(value) % 3600) / 60)],
-    ["second", Math.abs(value) % 60],
+    ["hour", Math.floor(magnitude / 3600)],
+    ["minute", Math.floor((magnitude % 3600) / 60)],
+    ["second", magnitude % 60],
   ] as const
-  const partsText = parts
+  return parts
     .filter(([unit, count]) => count || (unit === "second" && value === 0))
-    .map(([unit, count]) =>
-      new Intl.NumberFormat(lang, {
+    .map(([unit, count], index) => {
+      const number = new Intl.NumberFormat(lang, {
         style: "unit",
         unit,
         unitDisplay: "narrow",
       }).format(count)
-    )
-  return (delta ? (value < 0 ? "−" : "+") : "") + partsText.join(" ")
+      return (
+        <Fragment key={unit}>
+          {index > 0 && " "}
+          <span className="inline-block whitespace-nowrap">
+            {index === 0 && sign}
+            {number}
+          </span>
+        </Fragment>
+      )
+    })
 }
 
 function measurement(lang: string, entry: Measurement, delta?: number) {
@@ -80,7 +91,7 @@ export function Results({
         </div>
         {visible.length ? (
           <div className="overflow-hidden rounded-lg border">
-            <table className="w-full table-fixed text-sm">
+            <table className="w-full table-fixed text-sm [&_td]:align-top [&_th]:align-top">
               <thead className="bg-muted/50">
                 <tr className="border-b">
                   <th
@@ -132,7 +143,9 @@ export function Results({
                     </td>
                     <td className="px-2 py-2.5 text-end wrap-anywhere tabular-nums sm:px-3">
                       {right ? (
-                        <bdi>{measurement(lang, right)}</bdi>
+                        <bdi className={changed ? "font-medium" : undefined}>
+                          {measurement(lang, right)}
+                        </bdi>
                       ) : (
                         <span className="text-xs text-muted-foreground">
                           {m.missing}

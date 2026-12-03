@@ -44,6 +44,18 @@ it("compares the example, shows signed time deltas, and filters unchanged rows",
   ).toBeTruthy()
 })
 
+it("keeps each localized duration unit as one wrapping item", () => {
+  render(<Client messages={messages} lang="zh-CN" />)
+  fireEvent.click(screen.getByRole("button", { name: messages.example }))
+  const time = screen.getByRole("row", { name: /Estimated print time/ })
+  expect(
+    within(time).getByText("36分钟").classList.contains("whitespace-nowrap")
+  ).toBe(true)
+  expect(
+    within(time).getByText("−22分钟").classList.contains("whitespace-nowrap")
+  ).toBe(true)
+})
+
 it("keeps one-sided values in the differences and updates the comparison after replacement", async () => {
   read
     .mockResolvedValueOnce({ layerHeight: { unit: "mm", values: [0.2] } })

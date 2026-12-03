@@ -1,6 +1,7 @@
 import { useRef, useState } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Button } from "@workspace/ui/components/ui/button"
+import { cn } from "@workspace/ui/lib/utils"
 import { compareGcode, type Metadata } from "./core/compare"
 import { readGcode } from "./core/metadata"
 import { example } from "./example"
@@ -63,7 +64,14 @@ export default function Client({
             ["after", after],
           ] as const
         ).map(([side, state]) => (
-          <fieldset key={side} className="grid min-w-0 content-start gap-2">
+          <fieldset
+            key={side}
+            className={cn(
+              "grid min-w-0 content-start gap-2",
+              state.source &&
+                "[&_[data-slot=card-content]]:py-2 [&_button]:max-w-full [&_button]:whitespace-normal [&_button]:transition-colors"
+            )}
+          >
             <legend className="mb-2 text-sm font-semibold">{m[side]}</legend>
             <FileDropPicker
               compactName

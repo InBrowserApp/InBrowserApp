@@ -1,58 +1,8 @@
-import type { Measurement, Metadata, MetricKey, Unit } from "./compare"
+import type { Metadata, MetricKey, Unit } from "./compare"
+import { readSettings, settingKeys } from "./settings"
+import { parseNumber, parseNumbers } from "./values"
 
-const settings = {
-  layerHeight: ["mm", "layer_height", "layer height"],
-  firstNozzle: [
-    "°C",
-    "nozzle_temperature_initial_layer",
-    "first_layer_temperature",
-    "material_print_temperature_layer_0",
-  ],
-  nozzle: [
-    "°C",
-    "nozzle_temperature",
-    "temperature",
-    "material_print_temperature",
-  ],
-  firstBed: [
-    "°C",
-    "bed_temperature_initial_layer",
-    "first_layer_bed_temperature",
-    "material_bed_temperature_layer_0",
-  ],
-  bed: ["°C", "bed_temperature", "material_bed_temperature"],
-  firstSpeed: [
-    "mm/s",
-    "initial_layer_speed",
-    "first_layer_speed",
-    "speed_print_layer_0",
-    "speed_layer_0",
-  ],
-  printSpeed: ["mm/s", "print_speed", "speed_print"],
-  outerSpeed: [
-    "mm/s",
-    "outer_wall_speed",
-    "external_perimeter_speed",
-    "speed_wall_0",
-  ],
-  innerSpeed: ["mm/s", "inner_wall_speed", "perimeter_speed", "speed_wall_x"],
-  infillSpeed: ["mm/s", "sparse_infill_speed", "infill_speed", "speed_infill"],
-} as const
-const settingsKeys = new Set<string>(
-  Object.values(settings).flatMap(([, ...keys]) => keys)
-)
 const curaPrefix = ";SETTING_3 "
-
-function number(text: string) {
-  if (!/^\+?(?:\d+(?:\.\d*)?|\.\d+)$/.test(text)) return undefined
-  const value = Number(text)
-  return Number.isFinite(value) ? value : undefined
-}
-
-function numbers(text: string) {
-  const values = text.split(",").map((part) => number(part.trim()))
-  return values.every((value) => value !== undefined) ? values : undefined
-}
 
 function seconds(text: string) {
   if (!/^(?:\d+\s*[dhms]\s*)+$/i.test(text)) return undefined
@@ -69,50 +19,13 @@ function put(output: Metadata, key: MetricKey, unit: Unit, value?: number) {
     output[key] = { unit, values: [value] }
 }
 
-function getSetting(raw: string, unit: Unit): Measurement | undefined {
-  const rateUnit = unit === "mm/s" && raw.endsWith("%") ? "%" : unit
-  const values = numbers(rateUnit === "%" ? raw.slice(0, -1).trim() : raw)
-  return values ? { unit: rateUnit, values } : undefined
-}
-
-function parseCuraProfile(chunks: string[]) {
-  const parts: Record<string, string>[] = []
-  if (!chunks.length) return parts
-  try {
-    // Cura escapes the serialized JSON a second time before splitting long lines.
-    const data = JSON.parse(chunks.join("").replaceAll("\\\\", "\\")) as {
-      global_quality?: unknown
-      extruder_quality?: unknown
-    }
-    const extruders = Array.isArray(data?.extruder_quality)
-      ? data.extruder_quality
-      : []
-    for (const profile of [data?.global_quality, ...extruders]) {
-      const part: Record<string, string> = Object.create(null)
-      let inValues = false
-      if (typeof profile === "string") {
-        for (const line of profile.split(/\r?\n/)) {
-          if (line.startsWith("[")) inValues = line.trim() === "[values]"
-          if (!inValues) continue
-          const match = /^([a-z0-9_]+)\s*=\s*(.+)$/.exec(line.trim())
-          if (match && settingsKeys.has(match[1]!)) part[match[1]!] = match[2]!
-        }
-      }
-      parts.push(part)
-    }
-  } catch {
-    // The plain-text header remains usable if an embedded profile is incomplete.
-  }
-  return parts
-}
-
 function parseCuraFilament(text: string, output: Metadata) {
   let total = 0
   let kind: "length" | "volume" | undefined
   for (const term of text.split(",")) {
     const match = /^(.*?)\s*(mm3|cm3|mm|m)$/i.exec(term.trim())
     if (!match) return
-    const value = number(match[1]!)
+    const value = parseNumber(match[1]!)
     if (value === undefined) return
     const unit = match[2]!.toLowerCase()
     const next = unit.endsWith("3") ? "volume" : "length"
@@ -131,12 +44,16 @@ const filamentUnits = [
 ] as const
 
 const metadataKeys = new Set([
-  ...settingsKeys,
+  ...settingKeys,
   "model printing time",
   "estimated printing time (normal mode)",
   "total estimated time",
   "time",
   "print.time",
+  "flavor",
+  "material",
+  "material2",
+  "build_plate.initial_temperature",
   "filament used",
   "total filament volume [cm^3]",
   ...filamentUnits.flatMap(([token, , , , vendorKey]) => [
@@ -145,6 +62,50 @@ const metadataKeys = new Set([
     `filament used [${token}]`,
   ]),
 ])
+
+const curaExtruderKey =
+  /^extruder_train\.(\d+)\.(material\.volume_used|initial_temperature)$/
+
+function curaHeader(raw: Map<string, string>, output: Metadata) {
+  const extruderTemps = new Map<number, number>()
+  let volume = 0
+  let hasVolume = false
+  for (const [key, text] of raw) {
+    const extruder = curaExtruderKey.exec(key)
+    if (!extruder) continue
+    const value = parseNumber(text)
+    if (value === undefined) continue
+    if (extruder[2] === "initial_temperature") {
+      extruderTemps.set(Number(extruder[1]), value)
+    } else {
+      hasVolume = true
+      volume += value
+    }
+  }
+  if (raw.get("flavor")?.toLowerCase() === "ultigcode") {
+    const volumes = [raw.get("material"), raw.get("material2")].map((entry) =>
+      parseNumber(entry ?? "")
+    )
+    for (const amount of volumes) {
+      if (amount === undefined) continue
+      hasVolume = true
+      volume += amount
+    }
+  }
+  if (hasVolume) put(output, "volume", "cm³", volume / 1000)
+  put(
+    output,
+    "firstBed",
+    "°C",
+    parseNumber(raw.get("build_plate.initial_temperature") ?? "")
+  )
+  if (extruderTemps.size) {
+    const values = [...extruderTemps]
+      .sort(([left], [right]) => left - right)
+      .map(([, value]) => value)
+    output.firstNozzle = { unit: "°C", values }
+  }
+}
 
 function temperature(
   line: string,
@@ -159,7 +120,7 @@ function temperature(
   const target =
     /S\s*(\+?\d+(?:\.\d*)?)/i.exec(params) ??
     /R\s*(\+?\d+(?:\.\d*)?)/i.exec(params)
-  const value = target && number(target[1]!)
+  const value = target && parseNumber(target[1]!)
   if (value)
     (match[1] === "104" || match[1] === "109" ? nozzleTargets : bedTargets).add(
       value
@@ -197,7 +158,8 @@ function metadataReader() {
       const key = entry[1]!.toLowerCase()
       // OrcaSlicer writes LAYER_HEIGHT: for individual layers in the toolpath.
       if (key === "layer_height" && entry[2] === ":") return
-      if (metadataKeys.has(key)) raw.set(key, entry[3]!)
+      if (metadataKeys.has(key) || curaExtruderKey.test(key))
+        raw.set(key, entry[3]!)
     },
     finish(): Metadata | undefined {
       if (binary) return undefined
@@ -213,9 +175,10 @@ function metadataReader() {
         "second",
         time
           ? seconds(time)
-          : number(raw.get("time") ?? raw.get("print.time") ?? "")
+          : parseNumber(raw.get("time") ?? raw.get("print.time") ?? "")
       )
 
+      curaHeader(raw, output)
       const curaFilament = raw.get("filament used")
       if (curaFilament) parseCuraFilament(curaFilament, output)
       for (const [unitToken, key, unit, factor, vendorKey] of filamentUnits) {
@@ -223,7 +186,7 @@ function metadataReader() {
           raw.get(vendorKey) ??
           raw.get(`total filament used [${unitToken}]`) ??
           raw.get(`filament used [${unitToken}]`)
-        const values = list && numbers(list)
+        const values = list && parseNumbers(list)
         if (values)
           put(
             output,
@@ -234,7 +197,7 @@ function metadataReader() {
       }
       if (!output.volume) {
         const volume = raw.get("total filament volume [cm^3]")
-        const values = volume && numbers(volume)
+        const values = volume && parseNumbers(volume)
         // Bambu/Orca serialize raw cubic millimeters under this label.
         if (values)
           put(
@@ -245,38 +208,7 @@ function metadataReader() {
           )
       }
 
-      const [globalProfile, ...extruders] = parseCuraProfile(cura)
-      for (const [key, [unit, ...aliases]] of Object.entries(settings)) {
-        for (const alias of aliases) {
-          const value = raw.get(alias) ?? globalProfile?.[alias]
-          const global = value && getSetting(value, unit)
-          const overrides = extruders.map(
-            (profile) => profile[alias] && getSetting(profile[alias], unit)
-          )
-          const firstOverride = overrides.find(Boolean)
-          if (
-            firstOverride &&
-            firstOverride.unit === unit &&
-            overrides.every((entry) => !entry || entry.values.length === 1)
-          ) {
-            output[key as MetricKey] = {
-              unit,
-              values: overrides.map((entry) =>
-                entry && entry.unit === unit
-                  ? entry.values[0]!
-                  : global && global.unit === unit
-                    ? global.values[0]!
-                    : null
-              ),
-            }
-            break
-          }
-          if (global) {
-            output[key as MetricKey] = global
-            break
-          }
-        }
-      }
+      readSettings(raw, cura, output)
       if (nozzleTargets.size)
         output.nozzleTargets = {
           unit: "°C",
