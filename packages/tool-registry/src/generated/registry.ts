@@ -64573,6 +64573,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["nft-metadata-batch-checker", "ipfs-downloader"],
   },
   {
+    slug: "nmea-to-gpx-converter",
+    category: "geo",
+    icon: "route",
+    tags: [
+      "nmea",
+      "nmea 0183",
+      "gpx",
+      "gps",
+      "gnss",
+      "track",
+      "rmc",
+      "gga",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل NMEA إلى GPX",
+        description:
+          "حوّل سجل NMEA من جهاز استقبال GPS إلى مسار GPX مع أوقات UTC وبيانات الارتفاع المتاحة. اكتشف حالات تعذّر تحديد الموقع والفجوات الزمنية والطوابع الزمنية التي تتراجع.",
+      },
+      de: {
+        name: "NMEA-zu-GPX-Konverter",
+        description:
+          "Wandle das NMEA-Protokoll eines GPS-Empfängers in einen GPX-Track mit den verfügbaren UTC-Zeitstempeln und Höhenangaben um. Erkenne ungültige Positionen, Zeitlücken und Zeitsprünge rückwärts.",
+      },
+      en: {
+        name: "NMEA to GPX Converter",
+        description:
+          "Convert a GPS receiver’s NMEA log to a GPX track with available UTC timestamps and elevation. Find invalid fixes, time gaps, and timestamps that go backwards.",
+      },
+      es: {
+        name: "Conversor de NMEA a GPX",
+        description:
+          "Convierte el registro NMEA de un receptor GPS en un trayecto GPX con las marcas de tiempo UTC y la elevación disponibles. Detecta posiciones no válidas, intervalos sin datos y marcas de tiempo que retroceden.",
+      },
+      fr: {
+        name: "Convertisseur NMEA vers GPX",
+        description:
+          "Convertissez le journal NMEA d’un récepteur GPS en trace GPX avec les horodatages UTC et les altitudes disponibles. Repérez les positions invalides, les interruptions et les retours en arrière dans le temps.",
+      },
+      he: {
+        name: "ממיר NMEA ל־GPX",
+        description:
+          "המירו יומן NMEA ממקלט GPS למסלול GPX עם זמני UTC ונתוני גובה זמינים. אתרו דיווחי מיקום לא תקינים, פערי זמן וחותמות זמן שחוזרות אחורה.",
+      },
+      hi: {
+        name: "NMEA से GPX कन्वर्टर",
+        description:
+          "GPS रिसीवर के NMEA लॉग से GPX ट्रैक बनाएँ। उपलब्ध UTC टाइमस्टैम्प और ऊँचाई शामिल करें। अमान्य स्थान, समय के अंतराल और पीछे जाते टाइमस्टैम्प ढूँढें।",
+      },
+      id: {
+        name: "Konverter NMEA ke GPX",
+        description:
+          "Konversi log NMEA dari penerima GPS menjadi jalur GPX dengan stempel waktu UTC dan elevasi jika tersedia. Deteksi penentuan posisi yang tidak valid, jeda waktu, dan stempel waktu yang mundur.",
+      },
+      it: {
+        name: "Convertitore da NMEA a GPX",
+        description:
+          "Converti il registro NMEA di un ricevitore GPS in una traccia GPX con le quote e gli orari UTC disponibili. Individua posizioni non valide, interruzioni e orari che tornano indietro.",
+      },
+      ja: {
+        name: "NMEA から GPX への変換ツール",
+        description:
+          "GPS 受信機の NMEA ログを GPX トラックに変換し、取得できる UTC タイムスタンプと標高を保持します。測位の失敗、記録の空白、時刻の逆行も確認できます。",
+      },
+      ko: {
+        name: "NMEA를 GPX로 변환",
+        description:
+          "GPS 수신기의 NMEA 로그를 GPX 트랙으로 변환하고, 기록에 있는 UTC 타임스탬프와 고도를 유지합니다. 유효하지 않은 측위, 긴 기록 간격, 시간이 거꾸로 흐르는 구간을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar NMEA kepada GPX",
+        description:
+          "Tukar log NMEA daripada penerima GPS kepada jejak GPX dengan cap masa UTC dan ketinggian jika tersedia. Kesan kedudukan tidak sah, jurang masa dan cap masa yang berundur.",
+      },
+      nl: {
+        name: "NMEA-naar-GPX-converter",
+        description:
+          "Zet een NMEA-log van een gps-ontvanger om naar een GPX-track met beschikbare UTC-tijdstempels en hoogtegegevens. Spoor ongeldige posities, tijdsgaten en teruglopende tijdstempels op.",
+      },
+      no: {
+        name: "Konverter NMEA til GPX",
+        description:
+          "Gjør en NMEA-logg fra en GPS-mottaker om til et GPX-spor med tilgjengelige UTC-tidsstempler og høydedata. Finn ugyldige posisjoner, opphold og tidsstempler som går bakover.",
+      },
+      pl: {
+        name: "Konwerter NMEA na GPX",
+        description:
+          "Zamień log NMEA z odbiornika GPS na ślad GPX z dostępnymi znacznikami czasu UTC i danymi o wysokości. Wykryj nieprawidłowe pozycje, przerwy w zapisie i cofnięcia czasu.",
+      },
+      pt: {
+        name: "Conversor de NMEA para GPX",
+        description:
+          "Converta o registro NMEA de um receptor GPS em uma trilha GPX com os horários UTC e as altitudes disponíveis. Encontre posições inválidas, lacunas de tempo e horários que retrocedem.",
+      },
+      ru: {
+        name: "Конвертер NMEA в GPX",
+        description:
+          "Преобразуйте журнал NMEA GPS-приёмника в трек GPX с доступными отметками времени в UTC и данными о высоте. Найдите недостоверные позиции, пропуски и скачки времени назад.",
+      },
+      sv: {
+        name: "Konvertera NMEA till GPX",
+        description:
+          "Konvertera en NMEA-logg från en GPS-mottagare till ett GPX-spår med tillgängliga tidsstämplar i UTC och höjddata. Hitta ogiltiga positioner, tidsluckor och tidsstämplar som går bakåt.",
+      },
+      th: {
+        name: "ตัวแปลง NMEA เป็น GPX",
+        description:
+          "แปลงบันทึก NMEA จากเครื่องรับ GPS เป็นแทร็ก GPX พร้อมเวลาประทับ UTC และระดับความสูงเมื่อมีข้อมูล ตรวจหาตำแหน่งที่ไม่ถูกต้อง ช่วงเวลาที่ขาดหาย และเวลาประทับที่ย้อนกลับ",
+      },
+      tr: {
+        name: "NMEA'dan GPX'e Dönüştürücü",
+        description:
+          "GPS alıcısının NMEA günlüğünü, varsa UTC zaman damgaları ve yükseklik bilgisiyle GPX izine dönüştürün. Geçersiz konumları, zaman boşluklarını ve geriye giden zaman damgalarını bulun.",
+      },
+      vi: {
+        name: "Trình chuyển đổi NMEA sang GPX",
+        description:
+          "Chuyển nhật ký NMEA của thiết bị thu GPS thành hành trình GPX, giữ mốc thời gian UTC và độ cao khi có dữ liệu. Phát hiện điểm định vị không hợp lệ, khoảng trống thời gian và mốc thời gian lùi.",
+      },
+      "zh-CN": {
+        name: "NMEA 转 GPX 转换器",
+        description:
+          "将 GPS 接收机的 NMEA 日志转换为 GPX 轨迹，保留可用的 UTC 时间戳和海拔。检查无效定位、长时间间隔和时间倒退。",
+      },
+      "zh-TW": {
+        name: "NMEA 轉 GPX 轉換器",
+        description:
+          "將 GPS 接收器的 NMEA 紀錄轉成 GPX 軌跡，保留可用的 UTC 時間戳記和海拔。檢查無效定位、過長的時間間隔，以及時間倒退的情況。",
+      },
+    },
+    relatedGroups: ["gpx-track-editing", "geospatial-conversion"],
+    relatedTools: ["gpx-viewer", "gpx-to-csv-converter", "gpx-time-shifter"],
+  },
+  {
     slug: "notebook-export",
     category: "document",
     icon: "file-text",
@@ -169761,6 +169896,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["nft-metadata"],
     relatedTools: ["nft-metadata-batch-checker", "ipfs-downloader"],
+  },
+  "nmea-to-gpx-converter": {
+    slug: "nmea-to-gpx-converter",
+    category: "geo",
+    icon: "route",
+    tags: [
+      "nmea",
+      "nmea 0183",
+      "gpx",
+      "gps",
+      "gnss",
+      "track",
+      "rmc",
+      "gga",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل NMEA إلى GPX",
+        description:
+          "حوّل سجل NMEA من جهاز استقبال GPS إلى مسار GPX مع أوقات UTC وبيانات الارتفاع المتاحة. اكتشف حالات تعذّر تحديد الموقع والفجوات الزمنية والطوابع الزمنية التي تتراجع.",
+      },
+      de: {
+        name: "NMEA-zu-GPX-Konverter",
+        description:
+          "Wandle das NMEA-Protokoll eines GPS-Empfängers in einen GPX-Track mit den verfügbaren UTC-Zeitstempeln und Höhenangaben um. Erkenne ungültige Positionen, Zeitlücken und Zeitsprünge rückwärts.",
+      },
+      en: {
+        name: "NMEA to GPX Converter",
+        description:
+          "Convert a GPS receiver’s NMEA log to a GPX track with available UTC timestamps and elevation. Find invalid fixes, time gaps, and timestamps that go backwards.",
+      },
+      es: {
+        name: "Conversor de NMEA a GPX",
+        description:
+          "Convierte el registro NMEA de un receptor GPS en un trayecto GPX con las marcas de tiempo UTC y la elevación disponibles. Detecta posiciones no válidas, intervalos sin datos y marcas de tiempo que retroceden.",
+      },
+      fr: {
+        name: "Convertisseur NMEA vers GPX",
+        description:
+          "Convertissez le journal NMEA d’un récepteur GPS en trace GPX avec les horodatages UTC et les altitudes disponibles. Repérez les positions invalides, les interruptions et les retours en arrière dans le temps.",
+      },
+      he: {
+        name: "ממיר NMEA ל־GPX",
+        description:
+          "המירו יומן NMEA ממקלט GPS למסלול GPX עם זמני UTC ונתוני גובה זמינים. אתרו דיווחי מיקום לא תקינים, פערי זמן וחותמות זמן שחוזרות אחורה.",
+      },
+      hi: {
+        name: "NMEA से GPX कन्वर्टर",
+        description:
+          "GPS रिसीवर के NMEA लॉग से GPX ट्रैक बनाएँ। उपलब्ध UTC टाइमस्टैम्प और ऊँचाई शामिल करें। अमान्य स्थान, समय के अंतराल और पीछे जाते टाइमस्टैम्प ढूँढें।",
+      },
+      id: {
+        name: "Konverter NMEA ke GPX",
+        description:
+          "Konversi log NMEA dari penerima GPS menjadi jalur GPX dengan stempel waktu UTC dan elevasi jika tersedia. Deteksi penentuan posisi yang tidak valid, jeda waktu, dan stempel waktu yang mundur.",
+      },
+      it: {
+        name: "Convertitore da NMEA a GPX",
+        description:
+          "Converti il registro NMEA di un ricevitore GPS in una traccia GPX con le quote e gli orari UTC disponibili. Individua posizioni non valide, interruzioni e orari che tornano indietro.",
+      },
+      ja: {
+        name: "NMEA から GPX への変換ツール",
+        description:
+          "GPS 受信機の NMEA ログを GPX トラックに変換し、取得できる UTC タイムスタンプと標高を保持します。測位の失敗、記録の空白、時刻の逆行も確認できます。",
+      },
+      ko: {
+        name: "NMEA를 GPX로 변환",
+        description:
+          "GPS 수신기의 NMEA 로그를 GPX 트랙으로 변환하고, 기록에 있는 UTC 타임스탬프와 고도를 유지합니다. 유효하지 않은 측위, 긴 기록 간격, 시간이 거꾸로 흐르는 구간을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar NMEA kepada GPX",
+        description:
+          "Tukar log NMEA daripada penerima GPS kepada jejak GPX dengan cap masa UTC dan ketinggian jika tersedia. Kesan kedudukan tidak sah, jurang masa dan cap masa yang berundur.",
+      },
+      nl: {
+        name: "NMEA-naar-GPX-converter",
+        description:
+          "Zet een NMEA-log van een gps-ontvanger om naar een GPX-track met beschikbare UTC-tijdstempels en hoogtegegevens. Spoor ongeldige posities, tijdsgaten en teruglopende tijdstempels op.",
+      },
+      no: {
+        name: "Konverter NMEA til GPX",
+        description:
+          "Gjør en NMEA-logg fra en GPS-mottaker om til et GPX-spor med tilgjengelige UTC-tidsstempler og høydedata. Finn ugyldige posisjoner, opphold og tidsstempler som går bakover.",
+      },
+      pl: {
+        name: "Konwerter NMEA na GPX",
+        description:
+          "Zamień log NMEA z odbiornika GPS na ślad GPX z dostępnymi znacznikami czasu UTC i danymi o wysokości. Wykryj nieprawidłowe pozycje, przerwy w zapisie i cofnięcia czasu.",
+      },
+      pt: {
+        name: "Conversor de NMEA para GPX",
+        description:
+          "Converta o registro NMEA de um receptor GPS em uma trilha GPX com os horários UTC e as altitudes disponíveis. Encontre posições inválidas, lacunas de tempo e horários que retrocedem.",
+      },
+      ru: {
+        name: "Конвертер NMEA в GPX",
+        description:
+          "Преобразуйте журнал NMEA GPS-приёмника в трек GPX с доступными отметками времени в UTC и данными о высоте. Найдите недостоверные позиции, пропуски и скачки времени назад.",
+      },
+      sv: {
+        name: "Konvertera NMEA till GPX",
+        description:
+          "Konvertera en NMEA-logg från en GPS-mottagare till ett GPX-spår med tillgängliga tidsstämplar i UTC och höjddata. Hitta ogiltiga positioner, tidsluckor och tidsstämplar som går bakåt.",
+      },
+      th: {
+        name: "ตัวแปลง NMEA เป็น GPX",
+        description:
+          "แปลงบันทึก NMEA จากเครื่องรับ GPS เป็นแทร็ก GPX พร้อมเวลาประทับ UTC และระดับความสูงเมื่อมีข้อมูล ตรวจหาตำแหน่งที่ไม่ถูกต้อง ช่วงเวลาที่ขาดหาย และเวลาประทับที่ย้อนกลับ",
+      },
+      tr: {
+        name: "NMEA'dan GPX'e Dönüştürücü",
+        description:
+          "GPS alıcısının NMEA günlüğünü, varsa UTC zaman damgaları ve yükseklik bilgisiyle GPX izine dönüştürün. Geçersiz konumları, zaman boşluklarını ve geriye giden zaman damgalarını bulun.",
+      },
+      vi: {
+        name: "Trình chuyển đổi NMEA sang GPX",
+        description:
+          "Chuyển nhật ký NMEA của thiết bị thu GPS thành hành trình GPX, giữ mốc thời gian UTC và độ cao khi có dữ liệu. Phát hiện điểm định vị không hợp lệ, khoảng trống thời gian và mốc thời gian lùi.",
+      },
+      "zh-CN": {
+        name: "NMEA 转 GPX 转换器",
+        description:
+          "将 GPS 接收机的 NMEA 日志转换为 GPX 轨迹，保留可用的 UTC 时间戳和海拔。检查无效定位、长时间间隔和时间倒退。",
+      },
+      "zh-TW": {
+        name: "NMEA 轉 GPX 轉換器",
+        description:
+          "將 GPS 接收器的 NMEA 紀錄轉成 GPX 軌跡，保留可用的 UTC 時間戳記和海拔。檢查無效定位、過長的時間間隔，以及時間倒退的情況。",
+      },
+    },
+    relatedGroups: ["gpx-track-editing", "geospatial-conversion"],
+    relatedTools: ["gpx-viewer", "gpx-to-csv-converter", "gpx-time-shifter"],
   },
   "notebook-export": {
     slug: "notebook-export",

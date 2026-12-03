@@ -1,0 +1,4 @@
+{
+  "name": "Trình chuyển đổi NMEA sang GPX",
+  "description": "Chuyển nhật ký NMEA của thiết bị thu GPS thành hành trình GPX, giữ mốc thời gian UTC và độ cao khi có dữ liệu. Phát hiện điểm định vị không hợp lệ, khoảng trống thời gian và mốc thời gian lùi."
+}

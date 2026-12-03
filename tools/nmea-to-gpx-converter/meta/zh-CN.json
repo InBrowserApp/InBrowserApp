@@ -1,0 +1,4 @@
+{
+  "name": "NMEA 转 GPX 转换器",
+  "description": "将 GPS 接收机的 NMEA 日志转换为 GPX 轨迹，保留可用的 UTC 时间戳和海拔。检查无效定位、长时间间隔和时间倒退。"
+}

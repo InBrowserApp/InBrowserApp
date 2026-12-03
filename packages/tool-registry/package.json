@@ -499,6 +499,7 @@
     "@tool/nfo-viewer": "workspace:*",
     "@tool/nft-metadata-batch-checker": "workspace:*",
     "@tool/nft-metadata-viewer": "workspace:*",
+    "@tool/nmea-to-gpx-converter": "workspace:*",
     "@tool/notebook-export": "workspace:*",
     "@tool/notebook-viewer": "workspace:*",
     "@tool/number-base-converter": "workspace:*",

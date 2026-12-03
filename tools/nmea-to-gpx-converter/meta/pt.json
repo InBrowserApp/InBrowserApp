@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de NMEA para GPX",
+  "description": "Converta o registro NMEA de um receptor GPS em uma trilha GPX com os horários UTC e as altitudes disponíveis. Encontre posições inválidas, lacunas de tempo e horários que retrocedem."
+}
