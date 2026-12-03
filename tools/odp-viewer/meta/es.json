@@ -1,0 +1,4 @@
+{
+  "name": "Visor de ODP",
+  "description": "Abre archivos de presentación OpenDocument (.odp) de LibreOffice Impress, OpenOffice y otras aplicaciones ofimáticas. Recorre las diapositivas y haz zoom sin subir el archivo."
+}

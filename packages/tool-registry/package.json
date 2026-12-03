@@ -518,6 +518,7 @@
     "@tool/numbers-to-xlsx-converter": "workspace:*",
     "@tool/obj-to-stl-converter": "workspace:*",
     "@tool/obj-viewer": "workspace:*",
+    "@tool/odp-viewer": "workspace:*",
     "@tool/ods-to-xlsx-converter": "workspace:*",
     "@tool/odt-docx-converter": "workspace:*",
     "@tool/odt-to-pdf-converter": "workspace:*",

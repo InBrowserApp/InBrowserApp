@@ -3,7 +3,7 @@ import { failureCode } from "./editable-messages"
 import type { Reply, Request } from "./editable-messages"
 import { inspectLegacyPresentation } from "./inspect-ppt"
 import { inspectWriterPackage } from "./inspect-writer-package"
-import { createOdtEngineUrl } from "./odt-engine"
+import { createExpandedEngineUrl } from "./engine-pool"
 import { loadAssets } from "./load-assets"
 import { checkImages, preflight as preflightRtf } from "./rtf/preflight"
 import { bootstrap, guard } from "./scripts"
@@ -12,7 +12,7 @@ type EngineReply = Reply | { documentResourceBlocked: true }
 
 self.onmessage = async ({ data }: MessageEvent<Request>) => {
   let url: string | undefined
-  let odtEngineUrl: string | undefined
+  let expandedEngineUrl: string | undefined
   let engine: Worker | undefined
   let loading = false
   try {
@@ -31,9 +31,10 @@ self.onmessage = async ({ data }: MessageEvent<Request>) => {
     } satisfies Reply)
     loading = true
     const assets = await loadAssets()
-    if (data.output === "odt") {
-      odtEngineUrl = await createOdtEngineUrl(assets.engine)
-      assets.engine = odtEngineUrl
+    // The default pool can stall on ODT exports with images and on some ODP slides.
+    if (data.output === "odt" || data.format === "odp") {
+      expandedEngineUrl = await createExpandedEngineUrl(assets.engine)
+      assets.engine = expandedEngineUrl
     }
     url = URL.createObjectURL(
       new Blob([guard, "\n", bootstrap], { type: "text/javascript" })
@@ -74,6 +75,6 @@ self.onmessage = async ({ data }: MessageEvent<Request>) => {
   } finally {
     engine?.terminate()
     if (url) URL.revokeObjectURL(url)
-    if (odtEngineUrl) URL.revokeObjectURL(odtEngineUrl)
+    if (expandedEngineUrl) URL.revokeObjectURL(expandedEngineUrl)
   }
 }

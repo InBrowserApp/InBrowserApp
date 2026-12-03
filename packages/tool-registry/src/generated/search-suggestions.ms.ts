@@ -2558,6 +2558,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "obj-viewer",
   },
   {
+    category: "document",
+    name: "Pemapar ODP",
+    slug: "odp-viewer",
+  },
+  {
     category: "spreadsheet",
     name: "Penukar ODS ke XLSX",
     slug: "ods-to-xlsx-converter",
