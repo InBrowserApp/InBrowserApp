@@ -8,7 +8,7 @@ import {
   ToolPanelCardContent,
 } from "@workspace/ui/components/tool/tool-panel-card"
 import { Button } from "@workspace/ui/components/ui/button"
-import { Check, Download, Image, ScanText } from "@workspace/ui/icons"
+import { Check, Download, ImageUp, ScanText } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import type messagesEn from "./messages/en.json"
 import type { Cover } from "./regions"
@@ -167,7 +167,7 @@ export default function ScreenshotRedactor({
           name={entries.length ? m.files : ""}
           formats="PNG, JPEG, WebP"
           accept="image/png,image/jpeg,image/webp,.png,.jpg,.jpeg,.webp"
-          icon={Image}
+          icon={ImageUp}
           labels={m}
           onFiles={(files) => void addFiles(files)}
         />
