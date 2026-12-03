@@ -1,0 +1,24 @@
+{
+  "input": "Timestamp e titoli dei capitoli",
+  "hint": "Inserisci un capitolo per riga. Inizia con M:SS o H:MM:SS, poi aggiungi il titolo.",
+  "example": "Carica un esempio",
+  "generate": "Genera capitoli",
+  "showNotes": "Capitoli per la descrizione dell’episodio",
+  "count": "Capitoli pronti: {count}",
+  "copy": "Copia capitoli",
+  "copied": "Capitoli copiati",
+  "copyFailed": "Impossibile copiare i capitoli",
+  "download": "Scarica capitoli in JSON",
+  "notesRules": "Per le descrizioni degli episodi su Apple Podcasts e Spotify, inizia da 00:00:00 e includi almeno tre capitoli.",
+  "fixErrors": "Correggi queste righe per generare i capitoli.",
+  "lineError": "Riga {line} · {problem}",
+  "invalidTimestamp": "Inserisci un timestamp come 2:30 o 1:02:30.",
+  "missingTitle": "Inserisci il titolo del capitolo dopo il timestamp.",
+  "duplicate": "Un altro capitolo usa già questo timestamp.",
+  "exampleTitles": [
+    "Benvenuti",
+    "La storia dietro l’episodio",
+    "Cosa abbiamo imparato dall’intervista",
+    "Crediti e prossimo episodio"
+  ]
+}

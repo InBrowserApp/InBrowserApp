@@ -1,0 +1,24 @@
+{
+  "input": "Zaman damgaları ve bölüm başlıkları",
+  "hint": "Her satıra bir bölüm yazın. M:SS veya H:MM:SS biçiminde zamanı, ardından başlığı girin.",
+  "example": "Örneği yükle",
+  "generate": "Bölüm işaretleri oluştur",
+  "showNotes": "Yayın notları için bölümler",
+  "count": "Hazır bölüm sayısı: {count}",
+  "copy": "Bölümleri kopyala",
+  "copied": "Bölümler kopyalandı",
+  "copyFailed": "Kopyalanamadı",
+  "download": "Bölüm listesini JSON olarak indir",
+  "notesRules": "Apple Podcasts ve Spotify yayın açıklamaları için 00:00:00'dan başlayın ve en az üç bölüm ekleyin.",
+  "fixErrors": "Bölüm işaretlerini oluşturmak için bu satırları düzeltin.",
+  "lineError": "Satır {line} · {problem}",
+  "invalidTimestamp": "2:30 veya 1:02:30 gibi bir zaman damgası girin.",
+  "missingTitle": "Zaman damgasından sonra bölüm başlığını girin.",
+  "duplicate": "Başka bir bölümde bu zaman damgası zaten kullanılıyor.",
+  "exampleTitles": [
+    "Hoş geldiniz",
+    "Bu yayının arkasındaki hikâye",
+    "Röportajdan öğrendiklerimiz",
+    "Emeği geçenler ve bir sonraki yayın"
+  ]
+}

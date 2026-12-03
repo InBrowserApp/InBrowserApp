@@ -1,0 +1,19 @@
+{
+  "input": "時間戳記與章節標題",
+  "hint": "每行輸入一個章節，先填寫 M:SS 或 H:MM:SS 格式的時間戳記，再填寫標題。",
+  "example": "載入範例",
+  "generate": "產生章節",
+  "showNotes": "單集簡介用的章節清單",
+  "count": "已產生 {count} 個章節",
+  "copy": "複製章節",
+  "copied": "已複製章節",
+  "copyFailed": "無法複製章節",
+  "download": "下載章節 JSON",
+  "notesRules": "在 Apple Podcasts 和 Spotify 的單集簡介中加入章節時，請從 00:00:00 開始，並至少加入 3 個章節。",
+  "fixErrors": "請修正下列各行，再產生章節。",
+  "lineError": "第 {line} 行 · {problem}",
+  "invalidTimestamp": "請輸入時間戳記，例如 2:30 或 1:02:30。",
+  "missingTitle": "請在時間戳記後輸入章節標題。",
+  "duplicate": "另一個章節已使用這個時間戳記。",
+  "exampleTitles": ["開場", "這一集背後的故事", "訪談重點", "致謝與下集預告"]
+}

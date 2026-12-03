@@ -2788,6 +2788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-to-icns-converter",
   },
   {
+    category: "audio",
+    name: "Podcast-Kapitel erstellen",
+    slug: "podcast-chapter-generator",
+  },
+  {
     category: "geo",
     name: "Flächen- und Umfangsrechner für Polygone",
     slug: "polygon-area-perimeter-calculator",

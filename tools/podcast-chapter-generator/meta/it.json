@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di capitoli per podcast",
+  "description": "Trasforma timestamp e titoli in un elenco di capitoli per la descrizione dell’episodio oppure scarica un file JSON di capitoli nel formato Podcasting 2.0."
+}

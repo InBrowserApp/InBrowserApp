@@ -2788,6 +2788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-to-icns-converter",
   },
   {
+    category: "audio",
+    name: "Penjana Bab Podsiar",
+    slug: "podcast-chapter-generator",
+  },
+  {
     category: "geo",
     name: "Kalkulator Luas & Perimeter Poligon",
     slug: "polygon-area-perimeter-calculator",

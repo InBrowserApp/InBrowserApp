@@ -2788,6 +2788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-to-icns-converter",
   },
   {
+    category: "audio",
+    name: "เครื่องมือสร้างบทพอดแคสต์",
+    slug: "podcast-chapter-generator",
+  },
+  {
     category: "geo",
     name: "เครื่องคำนวณพื้นที่และเส้นรอบรูปหลายเหลี่ยม",
     slug: "polygon-area-perimeter-calculator",

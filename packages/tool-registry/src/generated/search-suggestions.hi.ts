@@ -2788,6 +2788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-to-icns-converter",
   },
   {
+    category: "audio",
+    name: "पॉडकास्ट चैप्टर जेनरेटर",
+    slug: "podcast-chapter-generator",
+  },
+  {
     category: "geo",
     name: "बहुभुज का क्षेत्रफल और परिमाप कैलकुलेटर",
     slug: "polygon-area-perimeter-calculator",

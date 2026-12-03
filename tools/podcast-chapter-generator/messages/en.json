@@ -1,0 +1,24 @@
+{
+  "input": "Timestamps and chapter titles",
+  "hint": "Enter one chapter per line. Start with M:SS or H:MM:SS, then its title.",
+  "example": "Load example",
+  "generate": "Generate chapters",
+  "showNotes": "Show notes chapters",
+  "count": "Chapters ready: {count}",
+  "copy": "Copy chapters",
+  "copied": "Chapters copied",
+  "copyFailed": "Could not copy",
+  "download": "Download chapters JSON",
+  "notesRules": "For Apple Podcasts and Spotify episode descriptions, start at 00:00:00 and include at least three chapters.",
+  "fixErrors": "Fix these lines to generate your chapters.",
+  "lineError": "Line {line} · {problem}",
+  "invalidTimestamp": "Enter a timestamp such as 2:30 or 1:02:30.",
+  "missingTitle": "Enter a chapter title after the timestamp.",
+  "duplicate": "Another chapter already uses this timestamp.",
+  "exampleTitles": [
+    "Welcome",
+    "The story behind the episode",
+    "Lessons from the interview",
+    "Credits and next episode"
+  ]
+}

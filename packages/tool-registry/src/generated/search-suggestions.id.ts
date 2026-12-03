@@ -2788,6 +2788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-to-icns-converter",
   },
   {
+    category: "audio",
+    name: "Pembuat Bab Podcast",
+    slug: "podcast-chapter-generator",
+  },
+  {
     category: "geo",
     name: "Kalkulator Luas & Keliling Poligon",
     slug: "polygon-area-perimeter-calculator",

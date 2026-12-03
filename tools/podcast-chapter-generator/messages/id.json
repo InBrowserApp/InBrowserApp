@@ -1,0 +1,24 @@
+{
+  "input": "Penanda waktu dan judul bab",
+  "hint": "Masukkan satu bab per baris. Awali dengan format M:SS atau H:MM:SS, lalu tulis judul bab.",
+  "example": "Muat contoh",
+  "generate": "Buat daftar bab",
+  "showNotes": "Daftar bab untuk deskripsi episode",
+  "count": "Bab siap digunakan: {count}",
+  "copy": "Salin daftar bab",
+  "copied": "Daftar bab disalin",
+  "copyFailed": "Tidak dapat menyalin",
+  "download": "Unduh JSON bab",
+  "notesRules": "Untuk deskripsi episode di Apple Podcasts dan Spotify, mulai dari 00:00:00 dan sertakan minimal tiga bab.",
+  "fixErrors": "Perbaiki baris-baris ini untuk membuat daftar bab.",
+  "lineError": "Baris {line} · {problem}",
+  "invalidTimestamp": "Masukkan penanda waktu seperti 2:30 atau 1:02:30.",
+  "missingTitle": "Masukkan judul bab setelah penanda waktu.",
+  "duplicate": "Penanda waktu ini sudah dipakai oleh bab lain.",
+  "exampleTitles": [
+    "Selamat datang",
+    "Kisah di balik episode ini",
+    "Pelajaran dari wawancara",
+    "Kredit dan episode berikutnya"
+  ]
+}

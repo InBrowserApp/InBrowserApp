@@ -1,0 +1,24 @@
+{
+  "input": "Codes temporels et titres des chapitres",
+  "hint": "Saisissez un chapitre par ligne. Commencez par M:SS ou H:MM:SS, puis ajoutez le titre.",
+  "example": "Charger un exemple",
+  "generate": "Générer les chapitres",
+  "showNotes": "Chapitres pour la description de l’épisode",
+  "count": "Chapitres prêts : {count}",
+  "copy": "Copier les chapitres",
+  "copied": "Chapitres copiés",
+  "copyFailed": "Impossible de copier les chapitres",
+  "download": "Télécharger les chapitres en JSON",
+  "notesRules": "Pour les descriptions d’épisodes sur Apple Podcasts et Spotify, commencez à 00:00:00 et prévoyez au moins trois chapitres.",
+  "fixErrors": "Corrigez ces lignes pour générer les chapitres.",
+  "lineError": "Ligne {line} · {problem}",
+  "invalidTimestamp": "Saisissez un code temporel comme 2:30 ou 1:02:30.",
+  "missingTitle": "Saisissez le titre du chapitre après le code temporel.",
+  "duplicate": "Un autre chapitre utilise déjà ce code temporel.",
+  "exampleTitles": [
+    "Bienvenue",
+    "Les coulisses de l’épisode",
+    "Ce que nous a appris l’entretien",
+    "Crédits et prochain épisode"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "input": "Tidsstempler og kapitteltitler",
+  "hint": "Skriv ett kapittel per linje. Start med M:SS eller H:MM:SS, og skriv tittelen etterpå.",
+  "example": "Last inn eksempel",
+  "generate": "Lag kapitler",
+  "showNotes": "Kapitler til episodebeskrivelsen",
+  "count": "Ferdige kapitler: {count}",
+  "copy": "Kopier kapitler",
+  "copied": "Kapitlene er kopiert",
+  "copyFailed": "Kunne ikke kopiere",
+  "download": "Last ned kapitler som JSON",
+  "notesRules": "Start på 00:00:00 i episodebeskrivelser for Apple Podcasts og Spotify, og ta med minst tre kapitler.",
+  "fixErrors": "Rett disse linjene for å lage kapitlene.",
+  "lineError": "Linje {line} · {problem}",
+  "invalidTimestamp": "Skriv inn et tidsstempel, for eksempel 2:30 eller 1:02:30.",
+  "missingTitle": "Skriv inn en kapitteltittel etter tidsstempelet.",
+  "duplicate": "Et annet kapittel bruker allerede dette tidsstempelet.",
+  "exampleTitles": [
+    "Velkommen",
+    "Historien bak episoden",
+    "Hva vi lærte av intervjuet",
+    "Medvirkende og neste episode"
+  ]
+}

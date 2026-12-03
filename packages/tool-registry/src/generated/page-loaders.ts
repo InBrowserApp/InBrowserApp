@@ -693,6 +693,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pmtiles-viewer": () => import("@tool/pmtiles-viewer/page"),
   "png-optimizer": () => import("@tool/png-optimizer/page"),
   "png-to-icns-converter": () => import("@tool/png-to-icns-converter/page"),
+  "podcast-chapter-generator": () =>
+    import("@tool/podcast-chapter-generator/page"),
   "polygon-area-perimeter-calculator": () =>
     import("@tool/polygon-area-perimeter-calculator/page"),
   "port-number-lookup": () => import("@tool/port-number-lookup/page"),

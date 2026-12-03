@@ -1,0 +1,24 @@
+{
+  "input": "Tidsstämplar och kapitelrubriker",
+  "hint": "Skriv ett kapitel per rad. Börja med M:SS eller H:MM:SS och skriv sedan rubriken.",
+  "example": "Ladda exempel",
+  "generate": "Skapa kapitel",
+  "showNotes": "Kapitel för avsnittsbeskrivningen",
+  "count": "Färdiga kapitel: {count}",
+  "copy": "Kopiera kapitel",
+  "copied": "Kapitlen kopierades",
+  "copyFailed": "Det gick inte att kopiera",
+  "download": "Ladda ned kapitlen som JSON",
+  "notesRules": "Börja vid 00:00:00 i avsnittsbeskrivningar för Apple Podcasts och Spotify och ta med minst tre kapitel.",
+  "fixErrors": "Rätta de här raderna för att skapa kapitlen.",
+  "lineError": "Rad {line} · {problem}",
+  "invalidTimestamp": "Ange en tidsstämpel, till exempel 2:30 eller 1:02:30.",
+  "missingTitle": "Skriv en kapitelrubrik efter tidsstämpeln.",
+  "duplicate": "Ett annat kapitel använder redan den här tidsstämpeln.",
+  "exampleTitles": [
+    "Välkommen",
+    "Berättelsen bakom avsnittet",
+    "Lärdomar från intervjun",
+    "Medverkande och nästa avsnitt"
+  ]
+}

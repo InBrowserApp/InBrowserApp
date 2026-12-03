@@ -1,0 +1,24 @@
+{
+  "input": "Cap masa dan tajuk bab",
+  "hint": "Masukkan satu bab bagi setiap baris. Mulakan dengan M:SS atau H:MM:SS, diikuti tajuk bab.",
+  "example": "Muatkan contoh",
+  "generate": "Jana senarai bab",
+  "showNotes": "Senarai bab untuk perihalan episod",
+  "count": "Bab sedia digunakan: {count}",
+  "copy": "Salin senarai bab",
+  "copied": "Senarai bab disalin",
+  "copyFailed": "Tidak dapat menyalin",
+  "download": "Muat turun JSON bab",
+  "notesRules": "Untuk perihalan episod di Apple Podcasts dan Spotify, mulakan pada 00:00:00 dan sertakan sekurang-kurangnya tiga bab.",
+  "fixErrors": "Betulkan baris ini untuk menjana senarai bab.",
+  "lineError": "Baris {line} · {problem}",
+  "invalidTimestamp": "Masukkan cap masa seperti 2:30 atau 1:02:30.",
+  "missingTitle": "Masukkan tajuk bab selepas cap masa.",
+  "duplicate": "Bab lain sudah menggunakan cap masa ini.",
+  "exampleTitles": [
+    "Selamat datang",
+    "Kisah di sebalik episod ini",
+    "Pengajaran daripada temu bual",
+    "Penghargaan dan episod seterusnya"
+  ]
+}

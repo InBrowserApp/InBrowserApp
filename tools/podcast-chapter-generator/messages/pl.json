@@ -1,0 +1,24 @@
+{
+  "input": "Znaczniki czasu i tytuły rozdziałów",
+  "hint": "Wpisz po jednym rozdziale w wierszu. Zacznij od znacznika w formacie M:SS lub H:MM:SS, po czym dopisz tytuł.",
+  "example": "Wczytaj przykład",
+  "generate": "Wygeneruj rozdziały",
+  "showNotes": "Rozdziały do opisu odcinka",
+  "count": "Gotowe rozdziały: {count}",
+  "copy": "Skopiuj rozdziały",
+  "copied": "Skopiowano rozdziały",
+  "copyFailed": "Nie udało się skopiować",
+  "download": "Pobierz rozdziały w JSON",
+  "notesRules": "W opisach odcinków w Apple Podcasts i Spotify podaj co najmniej trzy rozdziały, zaczynając od 00:00:00.",
+  "fixErrors": "Popraw te wiersze, aby wygenerować rozdziały.",
+  "lineError": "Wiersz {line} · {problem}",
+  "invalidTimestamp": "Wpisz znacznik czasu, np. 2:30 lub 1:02:30.",
+  "missingTitle": "Po znaczniku czasu wpisz tytuł rozdziału.",
+  "duplicate": "Inny rozdział ma już ten znacznik czasu.",
+  "exampleTitles": [
+    "Powitanie",
+    "Skąd wziął się pomysł na odcinek",
+    "Wnioski z rozmowy",
+    "Twórcy i zapowiedź kolejnego odcinka"
+  ]
+}

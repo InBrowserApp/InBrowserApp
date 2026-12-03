@@ -1,0 +1,24 @@
+{
+  "input": "Zeitstempel und Kapiteltitel",
+  "hint": "Gib ein Kapitel pro Zeile ein. Beginne mit M:SS oder H:MM:SS und schreibe danach den Titel.",
+  "example": "Beispiel laden",
+  "generate": "Kapitel erstellen",
+  "showNotes": "Kapitel für die Folgenbeschreibung",
+  "count": "Erstellte Kapitel: {count}",
+  "copy": "Kapitel kopieren",
+  "copied": "Kapitel kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "download": "Kapitel als JSON herunterladen",
+  "notesRules": "Setze in Folgenbeschreibungen für Apple Podcasts und Spotify das erste Kapitel auf 00:00:00 und gib mindestens drei Kapitel an.",
+  "fixErrors": "Korrigiere diese Zeilen, um die Kapitel zu erstellen.",
+  "lineError": "Zeile {line} · {problem}",
+  "invalidTimestamp": "Gib einen Zeitstempel ein, zum Beispiel 2:30 oder 1:02:30.",
+  "missingTitle": "Gib nach dem Zeitstempel einen Kapiteltitel ein.",
+  "duplicate": "Ein anderes Kapitel verwendet bereits diesen Zeitstempel.",
+  "exampleTitles": [
+    "Begrüßung",
+    "Die Geschichte hinter der Folge",
+    "Erkenntnisse aus dem Interview",
+    "Mitwirkende und Ausblick auf die nächste Folge"
+  ]
+}

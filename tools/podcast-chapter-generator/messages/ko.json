@@ -1,0 +1,24 @@
+{
+  "input": "타임스탬프와 챕터 제목",
+  "hint": "한 줄에 챕터 하나를 입력하세요. M:SS 또는 H:MM:SS 형식의 타임스탬프 뒤에 제목을 입력하세요.",
+  "example": "예제 불러오기",
+  "generate": "챕터 생성",
+  "showNotes": "에피소드 설명용 챕터",
+  "count": "생성된 챕터 {count}개",
+  "copy": "챕터 복사",
+  "copied": "챕터를 복사했습니다",
+  "copyFailed": "복사할 수 없습니다",
+  "download": "챕터 JSON 다운로드",
+  "notesRules": "Apple Podcasts와 Spotify의 에피소드 설명에 챕터를 추가할 때는 00:00:00부터 시작하고 챕터를 3개 이상 넣으세요.",
+  "fixErrors": "아래 줄을 수정한 뒤 챕터를 생성하세요.",
+  "lineError": "{line}번째 줄 · {problem}",
+  "invalidTimestamp": "2:30 또는 1:02:30과 같은 형식으로 타임스탬프를 입력하세요.",
+  "missingTitle": "타임스탬프 뒤에 챕터 제목을 입력하세요.",
+  "duplicate": "다른 챕터에서 이미 사용 중인 타임스탬프입니다.",
+  "exampleTitles": [
+    "오프닝",
+    "이번 에피소드의 뒷이야기",
+    "인터뷰 핵심 내용",
+    "제작진 소개와 다음 화 예고"
+  ]
+}

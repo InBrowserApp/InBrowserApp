@@ -1,0 +1,24 @@
+{
+  "input": "Marcações de tempo e títulos dos capítulos",
+  "hint": "Insira um capítulo por linha. Comece com M:SS ou H:MM:SS e acrescente o título.",
+  "example": "Carregar exemplo",
+  "generate": "Gerar capítulos",
+  "showNotes": "Capítulos para a descrição do episódio",
+  "count": "Capítulos prontos: {count}",
+  "copy": "Copiar capítulos",
+  "copied": "Capítulos copiados",
+  "copyFailed": "Não foi possível copiar os capítulos",
+  "download": "Baixar capítulos em JSON",
+  "notesRules": "Nas descrições de episódios do Apple Podcasts e do Spotify, comece em 00:00:00 e inclua pelo menos três capítulos.",
+  "fixErrors": "Corrija estas linhas para gerar os capítulos.",
+  "lineError": "Linha {line} · {problem}",
+  "invalidTimestamp": "Insira uma marcação de tempo como 2:30 ou 1:02:30.",
+  "missingTitle": "Insira o título do capítulo após a marcação de tempo.",
+  "duplicate": "Outro capítulo já usa essa marcação de tempo.",
+  "exampleTitles": [
+    "Boas-vindas",
+    "A história por trás do episódio",
+    "O que aprendemos na entrevista",
+    "Créditos e próximo episódio"
+  ]
+}

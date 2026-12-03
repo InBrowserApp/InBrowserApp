@@ -2788,6 +2788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-to-icns-converter",
   },
   {
+    category: "audio",
+    name: "Skapa kapitel för poddar",
+    slug: "podcast-chapter-generator",
+  },
+  {
     category: "geo",
     name: "Beräkna area och omkrets för polygoner",
     slug: "polygon-area-perimeter-calculator",
