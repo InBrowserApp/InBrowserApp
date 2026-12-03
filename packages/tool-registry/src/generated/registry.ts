@@ -12446,6 +12446,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["date-age-calculator", "random-date-generator"],
   },
   {
+    slug: "bvh-viewer",
+    category: "3d-cad",
+    icon: "activity",
+    tags: [
+      "bvh",
+      "biovision hierarchy",
+      "motion capture",
+      "mocap",
+      "skeleton",
+      "animation",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض BVH",
+        description:
+          "شغّل ملفات التقاط الحركة BVH في متصفحك. تنقّل بين الإطارات على الخط الزمني، وتحقّق من عددها ومعدلها، ودوّر الهيكل العظمي ثلاثي الأبعاد أو كبّره.",
+      },
+      de: {
+        name: "BVH-Betrachter",
+        description:
+          "Spiele Motion-Capture-Dateien im BVH-Format im Browser ab. Prüfe Bildzahl und Bildrate, springe zu einzelnen Bildern und drehe oder zoome die Ansicht des 3D-Skeletts.",
+      },
+      en: {
+        name: "BVH Viewer",
+        description:
+          "Play BVH motion capture files in your browser. Scrub the frame timeline, check the frame count and rate, and rotate or zoom the 3D skeleton.",
+      },
+      es: {
+        name: "Visor de BVH",
+        description:
+          "Reproduce archivos BVH de captura de movimiento en tu navegador. Recorre la línea de tiempo, consulta el número de fotogramas y la frecuencia de reproducción, y gira el esqueleto 3D o ajusta el zoom.",
+      },
+      fr: {
+        name: "Visionneuse BVH",
+        description:
+          "Lisez vos fichiers BVH de capture de mouvement dans le navigateur. Parcourez la timeline, vérifiez le nombre d’images et la cadence, puis faites pivoter le squelette 3D ou zoomez.",
+      },
+      he: {
+        name: "מציג BVH",
+        description:
+          "הפעילו קובצי לכידת תנועה מסוג BVH בדפדפן. עברו בין פריימים בציר הזמן, בדקו את מספר הפריימים ואת הקצב שלהם, וסובבו או הגדילו את תצוגת השלד התלת־ממדי.",
+      },
+      hi: {
+        name: "BVH व्यूअर",
+        description:
+          "अपने ब्राउज़र में BVH मोशन कैप्चर फ़ाइलें चलाएँ। टाइमलाइन पर फ़्रेम बदलें, उनकी संख्या और दर देखें और 3D कंकाल को घुमाएँ या ज़ूम करें।",
+      },
+      id: {
+        name: "Penampil BVH",
+        description:
+          "Putar file tangkapan gerak BVH di browser. Geser lini masa untuk melihat tiap bingkai, periksa jumlah dan laju bingkai, serta putar kerangka 3D atau sesuaikan pembesarannya.",
+      },
+      it: {
+        name: "Visualizzatore BVH",
+        description:
+          "Riproduci file BVH di acquisizione del movimento nel browser. Scorri la timeline, controlla il numero di fotogrammi e la frequenza, ruota lo scheletro 3D e usa lo zoom.",
+      },
+      ja: {
+        name: "BVH ビューアー",
+        description:
+          "BVH モーションキャプチャファイルをブラウザーで再生します。タイムラインでフレームを移動し、フレーム数とフレームレートを確認できます。3D スケルトンの回転や拡大・縮小もできます。",
+      },
+      ko: {
+        name: "BVH 뷰어",
+        description:
+          "브라우저에서 BVH 모션 캡처 파일을 재생하세요. 타임라인에서 프레임을 이동하고 프레임 수와 프레임 속도를 확인하며 3D 스켈레톤을 회전하거나 확대할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar BVH",
+        description:
+          "Mainkan fail tangkapan gerakan BVH dalam pelayar. Leret garis masa untuk melihat setiap bingkai, semak jumlah dan kadar bingkai, serta putar atau zum rangka 3D.",
+      },
+      nl: {
+        name: "BVH-viewer",
+        description:
+          "Speel BVH-bestanden met motion capture af in je browser. Blader door frames, bekijk het aantal frames en de framerate, en draai het 3D-skelet of zoom erop in.",
+      },
+      no: {
+        name: "BVH-viser",
+        description:
+          "Spill av bevegelsesopptak i BVH-format i nettleseren. Bla mellom bilderuter, sjekk antall bilderuter og bildefrekvens, og roter eller zoom inn på 3D-skjelettet.",
+      },
+      pl: {
+        name: "Przeglądarka BVH",
+        description:
+          "Odtwarzaj w przeglądarce pliki przechwytywania ruchu BVH. Przeglądaj klatki na osi czasu, sprawdzaj ich liczbę i częstotliwość oraz obracaj i powiększaj szkielet 3D.",
+      },
+      pt: {
+        name: "Visualizador de BVH",
+        description:
+          "Reproduza arquivos BVH de captura de movimento no navegador. Percorra a linha do tempo, confira a contagem e a taxa de quadros e gire ou ajuste o zoom do esqueleto em 3D.",
+      },
+      ru: {
+        name: "Просмотр BVH",
+        description:
+          "Воспроизводите файлы захвата движения BVH в браузере. Просматривайте отдельные кадры на шкале времени, проверяйте их число и частоту, вращайте и масштабируйте 3D-скелет.",
+      },
+      sv: {
+        name: "BVH-visare",
+        description:
+          "Spela upp rörelseinspelningar i BVH-format i webbläsaren. Dra reglaget på tidslinjen, kontrollera antal bildrutor och bildfrekvens och rotera eller zooma in på 3D-skelettet.",
+      },
+      th: {
+        name: "โปรแกรมดูไฟล์ BVH",
+        description:
+          "เล่นไฟล์บันทึกการเคลื่อนไหว BVH ในเบราว์เซอร์ เลื่อนไทม์ไลน์เพื่อดูแต่ละเฟรม ตรวจสอบจำนวนเฟรมและอัตราเฟรม แล้วหมุนหรือซูมโครงกระดูก 3 มิติ",
+      },
+      tr: {
+        name: "BVH Görüntüleyici",
+        description:
+          "BVH hareket yakalama dosyalarını tarayıcınızda oynatın. Zaman çizelgesinde kareleri inceleyin, kare sayısını ve hızını kontrol edin, 3B iskeleti döndürün veya yakınlaştırın.",
+      },
+      vi: {
+        name: "Trình xem BVH",
+        description:
+          "Phát tệp ghi chuyển động BVH ngay trong trình duyệt. Tua đến từng khung hình, xem tổng số khung hình và tốc độ khung hình, và xoay hoặc thu phóng bộ xương 3D.",
+      },
+      "zh-CN": {
+        name: "BVH 查看器",
+        description:
+          "在浏览器中播放 BVH 运动捕捉文件。拖动帧时间轴，查看帧数和帧率，并旋转或缩放 3D 骨架。",
+      },
+      "zh-TW": {
+        name: "BVH 檢視器",
+        description:
+          "在瀏覽器中播放 BVH 動作捕捉檔案。拖曳畫格時間軸、查看畫格數和影格率，並旋轉或縮放 3D 骨架。",
+      },
+    },
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["gltf-viewer"],
+  },
+  {
     slug: "cad-measurement",
     category: "3d-cad",
     secondaryCategories: ["diagram"],
@@ -121547,6 +121680,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["date-calculations"],
     relatedTools: ["date-age-calculator", "random-date-generator"],
+  },
+  "bvh-viewer": {
+    slug: "bvh-viewer",
+    category: "3d-cad",
+    icon: "activity",
+    tags: [
+      "bvh",
+      "biovision hierarchy",
+      "motion capture",
+      "mocap",
+      "skeleton",
+      "animation",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض BVH",
+        description:
+          "شغّل ملفات التقاط الحركة BVH في متصفحك. تنقّل بين الإطارات على الخط الزمني، وتحقّق من عددها ومعدلها، ودوّر الهيكل العظمي ثلاثي الأبعاد أو كبّره.",
+      },
+      de: {
+        name: "BVH-Betrachter",
+        description:
+          "Spiele Motion-Capture-Dateien im BVH-Format im Browser ab. Prüfe Bildzahl und Bildrate, springe zu einzelnen Bildern und drehe oder zoome die Ansicht des 3D-Skeletts.",
+      },
+      en: {
+        name: "BVH Viewer",
+        description:
+          "Play BVH motion capture files in your browser. Scrub the frame timeline, check the frame count and rate, and rotate or zoom the 3D skeleton.",
+      },
+      es: {
+        name: "Visor de BVH",
+        description:
+          "Reproduce archivos BVH de captura de movimiento en tu navegador. Recorre la línea de tiempo, consulta el número de fotogramas y la frecuencia de reproducción, y gira el esqueleto 3D o ajusta el zoom.",
+      },
+      fr: {
+        name: "Visionneuse BVH",
+        description:
+          "Lisez vos fichiers BVH de capture de mouvement dans le navigateur. Parcourez la timeline, vérifiez le nombre d’images et la cadence, puis faites pivoter le squelette 3D ou zoomez.",
+      },
+      he: {
+        name: "מציג BVH",
+        description:
+          "הפעילו קובצי לכידת תנועה מסוג BVH בדפדפן. עברו בין פריימים בציר הזמן, בדקו את מספר הפריימים ואת הקצב שלהם, וסובבו או הגדילו את תצוגת השלד התלת־ממדי.",
+      },
+      hi: {
+        name: "BVH व्यूअर",
+        description:
+          "अपने ब्राउज़र में BVH मोशन कैप्चर फ़ाइलें चलाएँ। टाइमलाइन पर फ़्रेम बदलें, उनकी संख्या और दर देखें और 3D कंकाल को घुमाएँ या ज़ूम करें।",
+      },
+      id: {
+        name: "Penampil BVH",
+        description:
+          "Putar file tangkapan gerak BVH di browser. Geser lini masa untuk melihat tiap bingkai, periksa jumlah dan laju bingkai, serta putar kerangka 3D atau sesuaikan pembesarannya.",
+      },
+      it: {
+        name: "Visualizzatore BVH",
+        description:
+          "Riproduci file BVH di acquisizione del movimento nel browser. Scorri la timeline, controlla il numero di fotogrammi e la frequenza, ruota lo scheletro 3D e usa lo zoom.",
+      },
+      ja: {
+        name: "BVH ビューアー",
+        description:
+          "BVH モーションキャプチャファイルをブラウザーで再生します。タイムラインでフレームを移動し、フレーム数とフレームレートを確認できます。3D スケルトンの回転や拡大・縮小もできます。",
+      },
+      ko: {
+        name: "BVH 뷰어",
+        description:
+          "브라우저에서 BVH 모션 캡처 파일을 재생하세요. 타임라인에서 프레임을 이동하고 프레임 수와 프레임 속도를 확인하며 3D 스켈레톤을 회전하거나 확대할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar BVH",
+        description:
+          "Mainkan fail tangkapan gerakan BVH dalam pelayar. Leret garis masa untuk melihat setiap bingkai, semak jumlah dan kadar bingkai, serta putar atau zum rangka 3D.",
+      },
+      nl: {
+        name: "BVH-viewer",
+        description:
+          "Speel BVH-bestanden met motion capture af in je browser. Blader door frames, bekijk het aantal frames en de framerate, en draai het 3D-skelet of zoom erop in.",
+      },
+      no: {
+        name: "BVH-viser",
+        description:
+          "Spill av bevegelsesopptak i BVH-format i nettleseren. Bla mellom bilderuter, sjekk antall bilderuter og bildefrekvens, og roter eller zoom inn på 3D-skjelettet.",
+      },
+      pl: {
+        name: "Przeglądarka BVH",
+        description:
+          "Odtwarzaj w przeglądarce pliki przechwytywania ruchu BVH. Przeglądaj klatki na osi czasu, sprawdzaj ich liczbę i częstotliwość oraz obracaj i powiększaj szkielet 3D.",
+      },
+      pt: {
+        name: "Visualizador de BVH",
+        description:
+          "Reproduza arquivos BVH de captura de movimento no navegador. Percorra a linha do tempo, confira a contagem e a taxa de quadros e gire ou ajuste o zoom do esqueleto em 3D.",
+      },
+      ru: {
+        name: "Просмотр BVH",
+        description:
+          "Воспроизводите файлы захвата движения BVH в браузере. Просматривайте отдельные кадры на шкале времени, проверяйте их число и частоту, вращайте и масштабируйте 3D-скелет.",
+      },
+      sv: {
+        name: "BVH-visare",
+        description:
+          "Spela upp rörelseinspelningar i BVH-format i webbläsaren. Dra reglaget på tidslinjen, kontrollera antal bildrutor och bildfrekvens och rotera eller zooma in på 3D-skelettet.",
+      },
+      th: {
+        name: "โปรแกรมดูไฟล์ BVH",
+        description:
+          "เล่นไฟล์บันทึกการเคลื่อนไหว BVH ในเบราว์เซอร์ เลื่อนไทม์ไลน์เพื่อดูแต่ละเฟรม ตรวจสอบจำนวนเฟรมและอัตราเฟรม แล้วหมุนหรือซูมโครงกระดูก 3 มิติ",
+      },
+      tr: {
+        name: "BVH Görüntüleyici",
+        description:
+          "BVH hareket yakalama dosyalarını tarayıcınızda oynatın. Zaman çizelgesinde kareleri inceleyin, kare sayısını ve hızını kontrol edin, 3B iskeleti döndürün veya yakınlaştırın.",
+      },
+      vi: {
+        name: "Trình xem BVH",
+        description:
+          "Phát tệp ghi chuyển động BVH ngay trong trình duyệt. Tua đến từng khung hình, xem tổng số khung hình và tốc độ khung hình, và xoay hoặc thu phóng bộ xương 3D.",
+      },
+      "zh-CN": {
+        name: "BVH 查看器",
+        description:
+          "在浏览器中播放 BVH 运动捕捉文件。拖动帧时间轴，查看帧数和帧率，并旋转或缩放 3D 骨架。",
+      },
+      "zh-TW": {
+        name: "BVH 檢視器",
+        description:
+          "在瀏覽器中播放 BVH 動作捕捉檔案。拖曳畫格時間軸、查看畫格數和影格率，並旋轉或縮放 3D 骨架。",
+      },
+    },
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["gltf-viewer"],
   },
   "cad-measurement": {
     slug: "cad-measurement",

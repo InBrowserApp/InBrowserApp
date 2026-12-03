@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem BVH",
+  "description": "Phát tệp ghi chuyển động BVH ngay trong trình duyệt. Tua đến từng khung hình, xem tổng số khung hình và tốc độ khung hình, và xoay hoặc thu phóng bộ xương 3D."
+}

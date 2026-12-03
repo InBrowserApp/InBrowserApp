@@ -1,0 +1,23 @@
+{
+  "open": "BVH-Datei öffnen",
+  "replace": "BVH-Datei ersetzen",
+  "clear": "BVH-Datei schließen",
+  "reader": "Vorschau der Bewegungsaufnahme",
+  "focus": "Vorschau vergrößern",
+  "exitFocus": "Vergrößerte Vorschau verlassen",
+  "releaseFile": "Loslassen, um die Bewegungsaufnahme zu öffnen",
+  "drop": "BVH-Datei (.bvh) mit Bewegungsdaten hier ablegen",
+  "privacy": "Deine Datei bleibt in diesem Browser.",
+  "example": "Beispiel ausprobieren",
+  "loading": "Bewegungsaufnahme wird geöffnet …",
+  "invalid": "Die Bewegungsaufnahme lässt sich nicht öffnen. Wähle eine lesbare .bvh-Datei mit Animationsbildern.",
+  "renderError": "Die 3D-Vorschau lässt sich nicht starten. Versuche es mit einem Browser, der WebGL unterstützt.",
+  "play": "Abspielen",
+  "pause": "Pausieren",
+  "timeline": "Animationszeitleiste",
+  "frame": "Bild {current} von {total}",
+  "frameRate": "{rate} Bilder/s",
+  "fit": "Modell einpassen",
+  "zoomIn": "Vergrößern",
+  "zoomOut": "Verkleinern"
+}

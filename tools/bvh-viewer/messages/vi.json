@@ -1,0 +1,23 @@
+{
+  "open": "Mở tệp BVH",
+  "replace": "Thay tệp BVH",
+  "clear": "Đóng tệp BVH",
+  "reader": "Bản xem trước chuyển động",
+  "focus": "Xem tập trung",
+  "exitFocus": "Thoát chế độ xem tập trung",
+  "releaseFile": "Thả để mở tệp ghi chuyển động",
+  "drop": "Thả tệp ghi chuyển động .bvh vào đây",
+  "privacy": "Tệp của bạn chỉ được xử lý trong trình duyệt này.",
+  "example": "Thử ví dụ",
+  "loading": "Đang mở tệp ghi chuyển động…",
+  "invalid": "Không mở được tệp ghi chuyển động này. Hãy chọn tệp .bvh có thể đọc được và có dữ liệu khung hình.",
+  "renderError": "Không mở được bản xem trước 3D. Hãy thử trình duyệt có hỗ trợ WebGL.",
+  "play": "Phát",
+  "pause": "Tạm dừng",
+  "timeline": "Dòng thời gian chuyển động",
+  "frame": "Khung hình {current} trên {total}",
+  "frameRate": "{rate} fps",
+  "fit": "Vừa khung xem",
+  "zoomIn": "Phóng to",
+  "zoomOut": "Thu nhỏ"
+}

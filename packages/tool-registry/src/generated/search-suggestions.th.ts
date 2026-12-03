@@ -474,6 +474,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "โปรแกรมดูไฟล์ BVH",
+    slug: "bvh-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "วัดแบบเขียน CAD 2 มิติ",
     slug: "cad-measurement",
   },

@@ -1,0 +1,23 @@
+{
+  "open": "Otwórz plik BVH",
+  "replace": "Zastąp plik BVH",
+  "clear": "Zamknij plik BVH",
+  "reader": "Podgląd przechwyconego ruchu",
+  "focus": "Rozwiń podgląd",
+  "exitFocus": "Zwiń podgląd",
+  "releaseFile": "Upuść, aby otworzyć nagranie ruchu",
+  "drop": "Upuść tutaj plik przechwytywania ruchu .bvh",
+  "privacy": "Plik pozostaje w przeglądarce.",
+  "example": "Wypróbuj przykład",
+  "loading": "Otwieranie nagrania ruchu…",
+  "invalid": "Nie udało się otworzyć nagrania ruchu. Wybierz poprawny plik .bvh zawierający klatki ruchu.",
+  "renderError": "Nie udało się uruchomić podglądu 3D. Spróbuj w przeglądarce z obsługą WebGL.",
+  "play": "Odtwórz",
+  "pause": "Wstrzymaj",
+  "timeline": "Oś czasu ruchu",
+  "frame": "Klatka {current} z {total}",
+  "frameRate": "{rate} kl./s",
+  "fit": "Pokaż cały model",
+  "zoomIn": "Powiększ",
+  "zoomOut": "Pomniejsz"
+}

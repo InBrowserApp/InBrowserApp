@@ -1,0 +1,23 @@
+{
+  "open": "Open BVH file",
+  "replace": "Replace BVH file",
+  "clear": "Close BVH file",
+  "reader": "Motion capture preview",
+  "focus": "Focus preview",
+  "exitFocus": "Exit focus preview",
+  "releaseFile": "Release to open the motion capture",
+  "drop": "Drop a .bvh motion capture file here",
+  "privacy": "Your file stays in this browser.",
+  "example": "Try an example",
+  "loading": "Opening motion capture…",
+  "invalid": "Could not open this motion capture. Choose a readable .bvh file with motion frames.",
+  "renderError": "Could not start the 3D preview. Try a browser with WebGL support.",
+  "play": "Play",
+  "pause": "Pause",
+  "timeline": "Motion timeline",
+  "frame": "Frame {current} of {total}",
+  "frameRate": "{rate} fps",
+  "fit": "Fit to view",
+  "zoomIn": "Zoom in",
+  "zoomOut": "Zoom out"
+}

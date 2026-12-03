@@ -1,0 +1,4 @@
+{
+  "name": "Visor de BVH",
+  "description": "Reproduce archivos BVH de captura de movimiento en tu navegador. Recorre la línea de tiempo, consulta el número de fotogramas y la frecuencia de reproducción, y gira el esqueleto 3D o ajusta el zoom."
+}

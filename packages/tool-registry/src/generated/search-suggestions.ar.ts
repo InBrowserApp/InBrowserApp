@@ -474,6 +474,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "عارض BVH",
+    slug: "bvh-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "القياس في رسومات CAD ثنائية الأبعاد",
     slug: "cad-measurement",
   },

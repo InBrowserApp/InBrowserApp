@@ -128,6 +128,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "bulk-barcode-scanner": () => import("@tool/bulk-barcode-scanner/page"),
   "business-days-calculator": () =>
     import("@tool/business-days-calculator/page"),
+  "bvh-viewer": () => import("@tool/bvh-viewer/page"),
   "cad-measurement": () => import("@tool/cad-measurement/page"),
   "caj-to-pdf-converter": () => import("@tool/caj-to-pdf-converter/page"),
   "caj-viewer": () => import("@tool/caj-viewer/page"),

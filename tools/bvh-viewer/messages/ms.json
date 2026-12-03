@@ -1,0 +1,23 @@
+{
+  "open": "Buka fail BVH",
+  "replace": "Gantikan fail BVH",
+  "clear": "Tutup fail BVH",
+  "reader": "Pratonton tangkapan gerakan",
+  "focus": "Luaskan pratonton",
+  "exitFocus": "Keluar daripada pratonton yang diluaskan",
+  "releaseFile": "Lepaskan untuk membuka fail tangkapan gerakan",
+  "drop": "Lepaskan fail tangkapan gerakan .bvh di sini",
+  "privacy": "Fail anda kekal dalam pelayar ini.",
+  "example": "Cuba contoh",
+  "loading": "Membuka fail tangkapan gerakan…",
+  "invalid": "Fail tangkapan gerakan ini tidak dapat dibuka. Pilih fail .bvh yang boleh dibaca dan mengandungi data bingkai.",
+  "renderError": "Pratonton 3D tidak dapat dimulakan. Cuba pelayar yang menyokong WebGL.",
+  "play": "Main",
+  "pause": "Jeda",
+  "timeline": "Garis masa gerakan",
+  "frame": "Bingkai {current} daripada {total}",
+  "frameRate": "{rate} fps",
+  "fit": "Papar seluruh model",
+  "zoomIn": "Zum masuk",
+  "zoomOut": "Zum keluar"
+}

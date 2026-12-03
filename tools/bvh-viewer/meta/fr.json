@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse BVH",
+  "description": "Lisez vos fichiers BVH de capture de mouvement dans le navigateur. Parcourez la timeline, vérifiez le nombre d’images et la cadence, puis faites pivoter le squelette 3D ou zoomez."
+}
