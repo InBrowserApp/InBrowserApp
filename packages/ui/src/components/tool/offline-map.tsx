@@ -62,6 +62,8 @@ function OfflineMap({
   preserveView = false,
   onPosition,
   vertices,
+  streetMap,
+  dashedLines,
 }: Readonly<{
   messages: MapMessages
   features: readonly Feature<Geometry | null>[]
@@ -72,6 +74,8 @@ function OfflineMap({
   preserveView?: boolean
   onPosition?: (position: MapPosition) => void
   vertices?: MapVertices
+  streetMap?: boolean
+  dashedLines?: boolean
 }>) {
   const container = useRef<HTMLDivElement>(null)
   const dataLayer = useRef<GeoJSON | null>(null)
@@ -139,7 +143,10 @@ function OfflineMap({
     })
     // Keep point markers clickable where a path crosses them.
     const layer = leaflet.geoJSON<{ index: number }>([...shapes, ...points], {
-      style: dataStyle,
+      style: (feature) =>
+        dashedLines && feature?.geometry.type === "LineString"
+          ? { ...dataStyle, dashArray: "7 6" }
+          : dataStyle,
       pointToLayer: (_, point) =>
         leaflet.circleMarker(point, {
           ...dataStyle,
@@ -163,7 +170,22 @@ function OfflineMap({
     return () => {
       layer.remove()
     }
-  }, [features, labels, onSelect, preserveView, state])
+  }, [dashedLines, features, labels, onSelect, preserveView, state])
+
+  useEffect(() => {
+    if (!state || !streetMap) return
+    const layer = state.leaflet
+      .tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        attribution:
+          '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+        maxNativeZoom: 19,
+        maxZoom: 20,
+      })
+      .addTo(state.map)
+    return () => {
+      layer.remove()
+    }
+  }, [state, streetMap])
 
   useEffect(() => {
     if (!state) return

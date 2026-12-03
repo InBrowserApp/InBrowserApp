@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse GTFS",
+  "description": "Ouvrez un fichier ZIP GTFS en ligne pour afficher les lignes et les arrêts sur une carte, filtrer les trajets par date et consulter les horaires. Le fichier ZIP reste sur votre appareil."
+}

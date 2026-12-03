@@ -1,0 +1,4 @@
+{
+  "name": "GTFS-viewer",
+  "description": "Open een GTFS-zipbestand online om ov-lijnen en haltes op de kaart te bekijken, ritten per rijdatum te vinden en aankomst- en vertrektijden te controleren. Het bestand blijft op je apparaat."
+}

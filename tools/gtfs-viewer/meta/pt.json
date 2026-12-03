@@ -1,0 +1,4 @@
+{
+  "name": "Visualizador GTFS",
+  "description": "Abra um ZIP GTFS online para ver linhas e paradas no mapa, consultar viagens por data de operação e conferir os horários de chegada e partida. O ZIP fica no seu dispositivo."
+}

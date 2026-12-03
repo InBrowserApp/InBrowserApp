@@ -1,0 +1,4 @@
+{
+  "name": "GTFS Görüntüleyici",
+  "description": "GTFS ZIP dosyasını çevrimiçi açarak toplu taşıma hatlarını ve duraklarını haritada görün, tarihe göre seferlere göz atın ve varış ile kalkış saatlerini inceleyin. ZIP dosyası cihazınızda kalır."
+}

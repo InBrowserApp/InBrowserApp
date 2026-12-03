@@ -25118,6 +25118,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gtfs-viewer",
+    language: "ar",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "de",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "en",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "es",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "fr",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "he",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "hi",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "id",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "it",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "ja",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "ko",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "ms",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "nl",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "no",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "pl",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "pt",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "ru",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "sv",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "th",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "tr",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "vi",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "guitar-chord-finder",
     language: "ar",
   },
