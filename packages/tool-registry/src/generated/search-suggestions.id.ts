@@ -1329,6 +1329,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Bandingkan Pengaturan Slicer dari G-code",
+    slug: "gcode-comparison",
+  },
+  {
+    category: "3d-cad",
     name: "Penampil G-code",
     slug: "gcode-viewer",
   },

@@ -1329,6 +1329,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Jämför slicerinställningar i G-code",
+    slug: "gcode-comparison",
+  },
+  {
+    category: "3d-cad",
     name: "G-kodsvisare",
     slug: "gcode-viewer",
   },

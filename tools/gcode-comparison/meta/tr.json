@@ -1,0 +1,4 @@
+{
+  "name": "G-code Dilimleyici Ayarlarını Karşılaştırma",
+  "description": "İki 3B baskı G-code dosyasını yan yana karşılaştırın. Cura, PrusaSlicer, OrcaSlicer ve Bambu Studio çıktılarındaki tahmini baskı süresi, filament kullanımı, sıcaklık, baskı hızı ve katman yüksekliği farklarını görün."
+}

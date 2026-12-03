@@ -1329,6 +1329,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "G-codeスライサー設定比較",
+    slug: "gcode-comparison",
+  },
+  {
+    category: "3d-cad",
     name: "G-code ビューアー",
     slug: "gcode-viewer",
   },

@@ -1329,6 +1329,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "G-code Dilimleyici Ayarlarını Karşılaştırma",
+    slug: "gcode-comparison",
+  },
+  {
+    category: "3d-cad",
     name: "G-code Görüntüleyici",
     slug: "gcode-viewer",
   },

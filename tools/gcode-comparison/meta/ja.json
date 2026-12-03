@@ -1,0 +1,4 @@
+{
+  "name": "G-codeスライサー設定比較",
+  "description": "2つの3Dプリント用G-codeファイルを並べて比較。Cura、PrusaSlicer、OrcaSlicer、Bambu Studioの推定プリント時間、フィラメント使用量、温度、速度、レイヤー高さの違いを確認できます。"
+}

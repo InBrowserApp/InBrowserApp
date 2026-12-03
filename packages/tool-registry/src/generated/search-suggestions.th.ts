@@ -1329,6 +1329,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "เปรียบเทียบการตั้งค่าสไลเซอร์จาก G-code",
+    slug: "gcode-comparison",
+  },
+  {
+    category: "3d-cad",
     name: "โปรแกรมดู G-code",
     slug: "gcode-viewer",
   },

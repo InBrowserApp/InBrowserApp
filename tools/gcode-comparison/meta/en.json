@@ -1,0 +1,4 @@
+{
+  "name": "G-code Slicer Settings Comparison",
+  "description": "Compare two 3D printing G-code files side by side. See differences in estimated print time, filament use, temperatures, print speeds, and layer height from Cura, PrusaSlicer, OrcaSlicer, and Bambu Studio."
+}

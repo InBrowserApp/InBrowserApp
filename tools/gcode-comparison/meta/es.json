@@ -1,0 +1,4 @@
+{
+  "name": "Comparador de ajustes de laminado en G-code",
+  "description": "Compara dos archivos G-code de impresión 3D. Revisa lado a lado el tiempo estimado, el consumo de filamento, las temperaturas, las velocidades y la altura de capa en archivos de Cura, PrusaSlicer, OrcaSlicer y Bambu Studio."
+}

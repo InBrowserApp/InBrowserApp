@@ -1,0 +1,4 @@
+{
+  "name": "Slicer-Einstellungen aus G-Code vergleichen",
+  "description": "Vergleiche zwei G-Code-Dateien für den 3D-Druck. Sieh Unterschiede bei geschätzter Druckzeit, Filamentverbrauch, Temperaturen, Druckgeschwindigkeiten und Schichthöhe in Exporten aus Cura, PrusaSlicer, OrcaSlicer und Bambu Studio."
+}

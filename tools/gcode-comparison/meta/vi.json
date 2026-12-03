@@ -1,0 +1,4 @@
+{
+  "name": "So sánh thiết lập cắt lớp trong G-code",
+  "description": "So sánh hai tệp G-code in 3D cạnh nhau. Xem chênh lệch về thời gian in dự kiến, lượng sợi in, nhiệt độ, tốc độ in và chiều cao lớp từ Cura, PrusaSlicer, OrcaSlicer và Bambu Studio."
+}
