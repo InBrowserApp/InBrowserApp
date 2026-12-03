@@ -2443,6 +2443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "office-media-extractor",
   },
   {
+    category: "spreadsheet",
+    name: "OFX en QFX naar Excel",
+    slug: "ofx-to-excel",
+  },
+  {
     category: "music",
     name: "Online piano",
     slug: "online-piano",

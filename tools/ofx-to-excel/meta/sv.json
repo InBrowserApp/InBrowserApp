@@ -1,0 +1,4 @@
+{
+  "name": "OFX och QFX till Excel",
+  "description": "Konvertera kontoutdrag och kreditkortsutdrag från OFX eller QFX till Excel (.xlsx) eller CSV. Granska datum, beskrivningar och belopp med tecken. Filerna stannar i webbläsaren."
+}

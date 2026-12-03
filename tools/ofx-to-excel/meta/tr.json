@@ -1,0 +1,4 @@
+{
+  "name": "OFX ve QFX Dosyalarını Excel’e Dönüştürme",
+  "description": "OFX veya QFX biçimindeki banka ve kredi kartı ekstrelerini Excel (.xlsx) ya da CSV’ye dönüştürün. İşlem tarihlerini, açıklamaları ve tutarları artı veya eksi işaretleriyle önizleyin. Dosyalarınız tarayıcınızda kalır."
+}

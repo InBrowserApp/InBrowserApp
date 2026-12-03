@@ -1,0 +1,4 @@
+{
+  "name": "OFX 和 QFX 转 Excel",
+  "description": "将 OFX 或 QFX 格式的银行流水、信用卡账单转成 Excel（.xlsx）或 CSV。预览入账日期、交易说明和带正负号的金额。文件全程在浏览器内处理。"
+}

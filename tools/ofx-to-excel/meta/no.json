@@ -1,0 +1,4 @@
+{
+  "name": "Konverter OFX og QFX til Excel",
+  "description": "Konverter kontoutskrifter og kredittkortutskrifter i OFX- eller QFX-format til Excel (.xlsx) eller CSV. Se datoer, beskrivelser og beløp med fortegn. Filene blir i nettleseren."
+}

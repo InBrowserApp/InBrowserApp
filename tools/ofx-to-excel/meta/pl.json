@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter OFX i QFX na Excel",
+  "description": "Konwertuj wyciągi bankowe i wyciągi z kart kredytowych z OFX lub QFX na Excel (.xlsx) lub CSV. Sprawdź daty księgowania, opisy i kwoty ze znakami. Pliki pozostają w przeglądarce."
+}

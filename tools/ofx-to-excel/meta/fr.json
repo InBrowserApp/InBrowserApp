@@ -1,0 +1,4 @@
+{
+  "name": "OFX et QFX vers Excel",
+  "description": "Convertissez des relevés de compte ou de carte au format OFX ou QFX en Excel (.xlsx) ou CSV. Vérifiez les dates, les libellés et le signe des montants. Vos fichiers restent dans votre navigateur."
+}

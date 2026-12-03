@@ -2443,6 +2443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "office-media-extractor",
   },
   {
+    category: "spreadsheet",
+    name: "แปลง OFX และ QFX เป็น Excel",
+    slug: "ofx-to-excel",
+  },
+  {
     category: "music",
     name: "เปียโนออนไลน์",
     slug: "online-piano",

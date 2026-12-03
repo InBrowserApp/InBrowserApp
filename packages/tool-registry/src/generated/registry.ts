@@ -63981,6 +63981,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "ofx-to-excel",
+    category: "spreadsheet",
+    secondaryCategories: ["finance"],
+    icon: "landmark",
+    tags: [
+      "ofx",
+      "qfx",
+      "excel",
+      "xlsx",
+      "csv",
+      "bank",
+      "statement",
+      "transactions",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل OFX وQFX إلى Excel",
+        description:
+          "حوّل كشوف الحسابات المصرفية وبطاقات الائتمان بصيغة OFX أو QFX إلى Excel ‏(.xlsx) أو CSV. عاين تواريخ المعاملات وأوصافها ومبالغها بإشاراتها الأصلية. تبقى ملفاتك في متصفحك.",
+      },
+      de: {
+        name: "OFX und QFX in Excel umwandeln",
+        description:
+          "Wandeln Sie OFX- oder QFX-Konto- und Kreditkartenabrechnungen in Excel (.xlsx) oder CSV um. Prüfen Sie Buchungsdaten, Beschreibungen und Beträge mit Vorzeichen in der Vorschau. Dateien bleiben in Ihrem Browser.",
+      },
+      en: {
+        name: "OFX & QFX to Excel",
+        description:
+          "Convert OFX or QFX bank and credit card statements to Excel (.xlsx) or CSV. Preview transaction dates, descriptions, and signed amounts. Files stay in your browser.",
+      },
+      es: {
+        name: "OFX y QFX a Excel",
+        description:
+          "Convierte extractos bancarios y de tarjetas de OFX o QFX a Excel (.xlsx) o CSV. Revisa fechas, descripciones e importes con su signo. Los archivos se quedan en tu navegador.",
+      },
+      fr: {
+        name: "OFX et QFX vers Excel",
+        description:
+          "Convertissez des relevés de compte ou de carte au format OFX ou QFX en Excel (.xlsx) ou CSV. Vérifiez les dates, les libellés et le signe des montants. Vos fichiers restent dans votre navigateur.",
+      },
+      he: {
+        name: "המרת OFX ו־QFX ל־Excel",
+        description:
+          "המירו דפי חשבון בנק ופירוט כרטיסי אשראי בפורמט OFX או QFX ל־Excel ‏(.xlsx) או ל־CSV. בדקו את תאריכי העסקאות, התיאורים והסכומים עם הסימן המקורי. הקבצים נשארים בדפדפן.",
+      },
+      hi: {
+        name: "OFX और QFX से Excel कन्वर्टर",
+        description:
+          "OFX या QFX बैंक और क्रेडिट कार्ड स्टेटमेंट को Excel (.xlsx) या CSV में बदलें। लेन-देन की तारीख, विवरण और धनात्मक या ऋणात्मक राशि का प्रीव्यू देखें। फ़ाइलें आपके ब्राउज़र में ही रहती हैं।",
+      },
+      id: {
+        name: "Konverter OFX dan QFX ke Excel",
+        description:
+          "Ubah rekening koran atau tagihan kartu kredit OFX atau QFX ke Excel (.xlsx) atau CSV. Pratinjau tanggal, deskripsi, dan nominal transaksi bertanda positif atau negatif. File tetap berada di browser Anda.",
+      },
+      it: {
+        name: "Da OFX e QFX a Excel",
+        description:
+          "Converti estratti conto bancari o della carta di credito OFX o QFX in Excel (.xlsx) o CSV. Visualizza in anteprima date, descrizioni e importi con segno dei movimenti. I file rimangono nel browser.",
+      },
+      ja: {
+        name: "OFX・QFXをExcelに変換",
+        description:
+          "OFXまたはQFXの銀行・クレジットカード明細をExcel（.xlsx）またはCSVに変換します。取引日、内容、符号付きの金額をプレビューで確認できます。ファイルはブラウザー内で処理されます。",
+      },
+      ko: {
+        name: "OFX 및 QFX를 Excel로 변환",
+        description:
+          "OFX 또는 QFX 은행 거래내역과 신용카드 명세서를 Excel(.xlsx) 또는 CSV로 변환하세요. 거래 날짜, 설명, 부호가 있는 금액을 미리 볼 수 있습니다. 파일은 브라우저에서 처리됩니다.",
+      },
+      ms: {
+        name: "Penukar OFX dan QFX ke Excel",
+        description:
+          "Tukar penyata bank atau kad kredit OFX atau QFX kepada Excel (.xlsx) atau CSV. Pratonton tarikh, keterangan dan amaun positif atau negatif. Fail kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "OFX en QFX naar Excel",
+        description:
+          "Zet OFX- of QFX-afschriften van je bank of creditcard om naar Excel (.xlsx) of CSV. Bekijk boekingsdatums, omschrijvingen en positieve of negatieve bedragen. Bestanden blijven in je browser.",
+      },
+      no: {
+        name: "Konverter OFX og QFX til Excel",
+        description:
+          "Konverter kontoutskrifter og kredittkortutskrifter i OFX- eller QFX-format til Excel (.xlsx) eller CSV. Se datoer, beskrivelser og beløp med fortegn. Filene blir i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter OFX i QFX na Excel",
+        description:
+          "Konwertuj wyciągi bankowe i wyciągi z kart kredytowych z OFX lub QFX na Excel (.xlsx) lub CSV. Sprawdź daty księgowania, opisy i kwoty ze znakami. Pliki pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "OFX e QFX para Excel",
+        description:
+          "Converta extratos bancários e faturas de cartão em OFX ou QFX para Excel (.xlsx) ou CSV. Confira datas, descrições e sinais dos valores. Os arquivos ficam no navegador.",
+      },
+      ru: {
+        name: "Конвертер OFX и QFX в Excel",
+        description:
+          "Преобразуйте банковские выписки и выписки по кредитным картам из OFX или QFX в Excel (.xlsx) или CSV. Проверьте даты, описания и суммы со знаком. Файлы остаются в браузере.",
+      },
+      sv: {
+        name: "OFX och QFX till Excel",
+        description:
+          "Konvertera kontoutdrag och kreditkortsutdrag från OFX eller QFX till Excel (.xlsx) eller CSV. Granska datum, beskrivningar och belopp med tecken. Filerna stannar i webbläsaren.",
+      },
+      th: {
+        name: "แปลง OFX และ QFX เป็น Excel",
+        description:
+          "แปลงรายการเดินบัญชีและใบแจ้งยอดบัตรเครดิต OFX หรือ QFX เป็น Excel (.xlsx) หรือ CSV ดูตัวอย่างวันที่ รายละเอียด และยอดเงินบวกหรือลบของรายการ ไฟล์จะอยู่ในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "OFX ve QFX Dosyalarını Excel’e Dönüştürme",
+        description:
+          "OFX veya QFX biçimindeki banka ve kredi kartı ekstrelerini Excel (.xlsx) ya da CSV’ye dönüştürün. İşlem tarihlerini, açıklamaları ve tutarları artı veya eksi işaretleriyle önizleyin. Dosyalarınız tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Chuyển OFX và QFX sang Excel",
+        description:
+          "Chuyển sao kê ngân hàng và thẻ tín dụng từ OFX hoặc QFX sang Excel (.xlsx) hoặc CSV. Xem trước ngày giao dịch, mô tả và số tiền âm hoặc dương. Tệp luôn ở trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "OFX 和 QFX 转 Excel",
+        description:
+          "将 OFX 或 QFX 格式的银行流水、信用卡账单转成 Excel（.xlsx）或 CSV。预览入账日期、交易说明和带正负号的金额。文件全程在浏览器内处理。",
+      },
+      "zh-TW": {
+        name: "OFX 和 QFX 轉 Excel",
+        description:
+          "將 OFX 或 QFX 格式的銀行對帳單、信用卡帳單轉成 Excel（.xlsx）或 CSV。預覽入帳日期、交易說明及帶正負號的金額。檔案全程在瀏覽器內處理。",
+      },
+    },
+    relatedGroups: ["bank-statement-conversion"],
+    relatedTools: [
+      "excel-to-ofx-converter",
+      "csv-to-ofx-converter",
+      "xlsx-viewer",
+    ],
+  },
+  {
     slug: "online-piano",
     category: "music",
     icon: "piano",
@@ -164421,6 +164560,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "pptx-viewer",
       "xlsx-viewer",
       "pdf-image-extractor",
+    ],
+  },
+  "ofx-to-excel": {
+    slug: "ofx-to-excel",
+    category: "spreadsheet",
+    secondaryCategories: ["finance"],
+    icon: "landmark",
+    tags: [
+      "ofx",
+      "qfx",
+      "excel",
+      "xlsx",
+      "csv",
+      "bank",
+      "statement",
+      "transactions",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل OFX وQFX إلى Excel",
+        description:
+          "حوّل كشوف الحسابات المصرفية وبطاقات الائتمان بصيغة OFX أو QFX إلى Excel ‏(.xlsx) أو CSV. عاين تواريخ المعاملات وأوصافها ومبالغها بإشاراتها الأصلية. تبقى ملفاتك في متصفحك.",
+      },
+      de: {
+        name: "OFX und QFX in Excel umwandeln",
+        description:
+          "Wandeln Sie OFX- oder QFX-Konto- und Kreditkartenabrechnungen in Excel (.xlsx) oder CSV um. Prüfen Sie Buchungsdaten, Beschreibungen und Beträge mit Vorzeichen in der Vorschau. Dateien bleiben in Ihrem Browser.",
+      },
+      en: {
+        name: "OFX & QFX to Excel",
+        description:
+          "Convert OFX or QFX bank and credit card statements to Excel (.xlsx) or CSV. Preview transaction dates, descriptions, and signed amounts. Files stay in your browser.",
+      },
+      es: {
+        name: "OFX y QFX a Excel",
+        description:
+          "Convierte extractos bancarios y de tarjetas de OFX o QFX a Excel (.xlsx) o CSV. Revisa fechas, descripciones e importes con su signo. Los archivos se quedan en tu navegador.",
+      },
+      fr: {
+        name: "OFX et QFX vers Excel",
+        description:
+          "Convertissez des relevés de compte ou de carte au format OFX ou QFX en Excel (.xlsx) ou CSV. Vérifiez les dates, les libellés et le signe des montants. Vos fichiers restent dans votre navigateur.",
+      },
+      he: {
+        name: "המרת OFX ו־QFX ל־Excel",
+        description:
+          "המירו דפי חשבון בנק ופירוט כרטיסי אשראי בפורמט OFX או QFX ל־Excel ‏(.xlsx) או ל־CSV. בדקו את תאריכי העסקאות, התיאורים והסכומים עם הסימן המקורי. הקבצים נשארים בדפדפן.",
+      },
+      hi: {
+        name: "OFX और QFX से Excel कन्वर्टर",
+        description:
+          "OFX या QFX बैंक और क्रेडिट कार्ड स्टेटमेंट को Excel (.xlsx) या CSV में बदलें। लेन-देन की तारीख, विवरण और धनात्मक या ऋणात्मक राशि का प्रीव्यू देखें। फ़ाइलें आपके ब्राउज़र में ही रहती हैं।",
+      },
+      id: {
+        name: "Konverter OFX dan QFX ke Excel",
+        description:
+          "Ubah rekening koran atau tagihan kartu kredit OFX atau QFX ke Excel (.xlsx) atau CSV. Pratinjau tanggal, deskripsi, dan nominal transaksi bertanda positif atau negatif. File tetap berada di browser Anda.",
+      },
+      it: {
+        name: "Da OFX e QFX a Excel",
+        description:
+          "Converti estratti conto bancari o della carta di credito OFX o QFX in Excel (.xlsx) o CSV. Visualizza in anteprima date, descrizioni e importi con segno dei movimenti. I file rimangono nel browser.",
+      },
+      ja: {
+        name: "OFX・QFXをExcelに変換",
+        description:
+          "OFXまたはQFXの銀行・クレジットカード明細をExcel（.xlsx）またはCSVに変換します。取引日、内容、符号付きの金額をプレビューで確認できます。ファイルはブラウザー内で処理されます。",
+      },
+      ko: {
+        name: "OFX 및 QFX를 Excel로 변환",
+        description:
+          "OFX 또는 QFX 은행 거래내역과 신용카드 명세서를 Excel(.xlsx) 또는 CSV로 변환하세요. 거래 날짜, 설명, 부호가 있는 금액을 미리 볼 수 있습니다. 파일은 브라우저에서 처리됩니다.",
+      },
+      ms: {
+        name: "Penukar OFX dan QFX ke Excel",
+        description:
+          "Tukar penyata bank atau kad kredit OFX atau QFX kepada Excel (.xlsx) atau CSV. Pratonton tarikh, keterangan dan amaun positif atau negatif. Fail kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "OFX en QFX naar Excel",
+        description:
+          "Zet OFX- of QFX-afschriften van je bank of creditcard om naar Excel (.xlsx) of CSV. Bekijk boekingsdatums, omschrijvingen en positieve of negatieve bedragen. Bestanden blijven in je browser.",
+      },
+      no: {
+        name: "Konverter OFX og QFX til Excel",
+        description:
+          "Konverter kontoutskrifter og kredittkortutskrifter i OFX- eller QFX-format til Excel (.xlsx) eller CSV. Se datoer, beskrivelser og beløp med fortegn. Filene blir i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter OFX i QFX na Excel",
+        description:
+          "Konwertuj wyciągi bankowe i wyciągi z kart kredytowych z OFX lub QFX na Excel (.xlsx) lub CSV. Sprawdź daty księgowania, opisy i kwoty ze znakami. Pliki pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "OFX e QFX para Excel",
+        description:
+          "Converta extratos bancários e faturas de cartão em OFX ou QFX para Excel (.xlsx) ou CSV. Confira datas, descrições e sinais dos valores. Os arquivos ficam no navegador.",
+      },
+      ru: {
+        name: "Конвертер OFX и QFX в Excel",
+        description:
+          "Преобразуйте банковские выписки и выписки по кредитным картам из OFX или QFX в Excel (.xlsx) или CSV. Проверьте даты, описания и суммы со знаком. Файлы остаются в браузере.",
+      },
+      sv: {
+        name: "OFX och QFX till Excel",
+        description:
+          "Konvertera kontoutdrag och kreditkortsutdrag från OFX eller QFX till Excel (.xlsx) eller CSV. Granska datum, beskrivningar och belopp med tecken. Filerna stannar i webbläsaren.",
+      },
+      th: {
+        name: "แปลง OFX และ QFX เป็น Excel",
+        description:
+          "แปลงรายการเดินบัญชีและใบแจ้งยอดบัตรเครดิต OFX หรือ QFX เป็น Excel (.xlsx) หรือ CSV ดูตัวอย่างวันที่ รายละเอียด และยอดเงินบวกหรือลบของรายการ ไฟล์จะอยู่ในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "OFX ve QFX Dosyalarını Excel’e Dönüştürme",
+        description:
+          "OFX veya QFX biçimindeki banka ve kredi kartı ekstrelerini Excel (.xlsx) ya da CSV’ye dönüştürün. İşlem tarihlerini, açıklamaları ve tutarları artı veya eksi işaretleriyle önizleyin. Dosyalarınız tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Chuyển OFX và QFX sang Excel",
+        description:
+          "Chuyển sao kê ngân hàng và thẻ tín dụng từ OFX hoặc QFX sang Excel (.xlsx) hoặc CSV. Xem trước ngày giao dịch, mô tả và số tiền âm hoặc dương. Tệp luôn ở trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "OFX 和 QFX 转 Excel",
+        description:
+          "将 OFX 或 QFX 格式的银行流水、信用卡账单转成 Excel（.xlsx）或 CSV。预览入账日期、交易说明和带正负号的金额。文件全程在浏览器内处理。",
+      },
+      "zh-TW": {
+        name: "OFX 和 QFX 轉 Excel",
+        description:
+          "將 OFX 或 QFX 格式的銀行對帳單、信用卡帳單轉成 Excel（.xlsx）或 CSV。預覽入帳日期、交易說明及帶正負號的金額。檔案全程在瀏覽器內處理。",
+      },
+    },
+    relatedGroups: ["bank-statement-conversion"],
+    relatedTools: [
+      "excel-to-ofx-converter",
+      "csv-to-ofx-converter",
+      "xlsx-viewer",
     ],
   },
   "online-piano": {

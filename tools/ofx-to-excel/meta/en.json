@@ -1,0 +1,4 @@
+{
+  "name": "OFX & QFX to Excel",
+  "description": "Convert OFX or QFX bank and credit card statements to Excel (.xlsx) or CSV. Preview transaction dates, descriptions, and signed amounts. Files stay in your browser."
+}

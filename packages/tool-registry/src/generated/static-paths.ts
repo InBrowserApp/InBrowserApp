@@ -44898,6 +44898,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ofx-to-excel",
+    language: "ar",
+  },
+  {
+    slug: "ofx-to-excel",
+    language: "de",
+  },
+  {
+    slug: "ofx-to-excel",
+    language: "en",
+  },
+  {
+    slug: "ofx-to-excel",
+    language: "es",
+  },
+  {
+    slug: "ofx-to-excel",
+    language: "fr",
+  },
+  {
+    slug: "ofx-to-excel",
+    language: "he",
+  },
+  {
+    slug: "ofx-to-excel",
+    language: "hi",
+  },
+  {
+    slug: "ofx-to-excel",
+    language: "id",
+  },
+  {
+    slug: "ofx-to-excel",
+    language: "it",
+  },
+  {
+    slug: "ofx-to-excel",
+    language: "ja",
+  },
+  {
+    slug: "ofx-to-excel",
+    language: "ko",
+  },
+  {
+    slug: "ofx-to-excel",
+    language: "ms",
+  },
+  {
+    slug: "ofx-to-excel",
+    language: "nl",
+  },
+  {
+    slug: "ofx-to-excel",
+    language: "no",
+  },
+  {
+    slug: "ofx-to-excel",
+    language: "pl",
+  },
+  {
+    slug: "ofx-to-excel",
+    language: "pt",
+  },
+  {
+    slug: "ofx-to-excel",
+    language: "ru",
+  },
+  {
+    slug: "ofx-to-excel",
+    language: "sv",
+  },
+  {
+    slug: "ofx-to-excel",
+    language: "th",
+  },
+  {
+    slug: "ofx-to-excel",
+    language: "tr",
+  },
+  {
+    slug: "ofx-to-excel",
+    language: "vi",
+  },
+  {
+    slug: "ofx-to-excel",
+    language: "zh-CN",
+  },
+  {
+    slug: "ofx-to-excel",
+    language: "zh-TW",
+  },
+  {
     slug: "online-piano",
     language: "ar",
   },
