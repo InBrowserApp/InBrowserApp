@@ -6,35 +6,43 @@ import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import type EnglishMessages from "./messages/en.json"
 import type { Request, Result } from "./worker"
 
-export function runTiffTask(request: Request) {
+function runTiffTask(request: Request) {
   const worker = new Worker(new URL("./worker.ts", import.meta.url), {
     type: "module",
   })
-  let finish!: (value: Result | null | undefined) => void
-  const result = new Promise<Result | null | undefined>((resolve) => {
+  let finish!: (value: Result | null) => void
+  const result = new Promise<Result | null>((resolve) => {
     finish = (value) => {
       worker.terminate()
       resolve(value)
     }
     worker.onmessage = ({ data }: MessageEvent<Result | null>) => finish(data)
-    worker.onerror = () => finish(null)
-    worker.postMessage(request)
+    worker.onerror = worker.onmessageerror = () => finish(null)
+    try {
+      worker.postMessage(request)
+    } catch {
+      finish(null)
+    }
   })
-  return { result, cancel: () => finish(undefined) }
+  return { result, cancel: () => finish(null) }
 }
 
 export function useTiffDownload() {
   const task = useRef<ReturnType<typeof runTiffTask> | null>(null)
-  const [busy, setBusy] = useState(false)
-  const [failed, setFailed] = useState(false)
+  const [status, setStatus] = useState<"idle" | "working" | "failed">("idle")
 
-  useEffect(() => () => task.current?.cancel(), [])
+  useEffect(
+    () => () => {
+      task.current?.cancel()
+      task.current = null
+    },
+    []
+  )
 
   function clear() {
     task.current?.cancel()
     task.current = null
-    setBusy(false)
-    setFailed(false)
+    setStatus("idle")
   }
 
   async function download(request: Request, filename: string) {
@@ -42,26 +50,40 @@ export function useTiffDownload() {
     try {
       const job = runTiffTask(request)
       task.current = job
-      setBusy(true)
+      setStatus("working")
       const value = await job.result
       if (task.current !== job) return
 
-      if (value instanceof Blob) downloadBlob(value, filename)
-      else setFailed(true)
+      if (value instanceof Blob) {
+        downloadBlob(value, filename)
+        setStatus("idle")
+      } else {
+        setStatus("failed")
+      }
     } catch {
-      setFailed(true)
+      setStatus("failed")
     }
     task.current = null
-    setBusy(false)
   }
 
-  return { busy, failed, clear, download }
+  return {
+    busy: status === "working",
+    failed: status === "failed",
+    clear,
+    download,
+  }
 }
 
-export async function pageCounts(files: File[]) {
+export async function pageCounts(files: File[], signal?: AbortSignal) {
   try {
-    const result = await runTiffTask({ kind: "inspect", files }).result
-    if (Array.isArray(result)) return result
+    const task = runTiffTask({ kind: "inspect", files })
+    signal?.addEventListener("abort", task.cancel, { once: true })
+    try {
+      const result = await task.result
+      if (Array.isArray(result)) return result
+    } finally {
+      signal?.removeEventListener("abort", task.cancel)
+    }
   } catch {
     // Allow a new selection if the worker failed to start.
   }

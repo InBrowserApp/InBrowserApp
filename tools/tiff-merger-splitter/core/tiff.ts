@@ -36,14 +36,30 @@ function writeTiff(images: IMagickImageCollection) {
   return images.write(MagickFormat.Tiff, (bytes) => Uint8Array.from(bytes))
 }
 
+function readPages<T>(
+  bytes: Uint8Array,
+  first: number,
+  count: number,
+  usePages: (images: IMagickImageCollection) => T
+): T {
+  const window = new MagickReadSettings({
+    format: MagickFormat.Tiff,
+    frameIndex: first,
+    frameCount: count,
+  })
+  return ImageMagick.readCollection(bytes, window, (images) => {
+    if (images.length !== count) throw new Error("invalid")
+    return usePages(images)
+  })
+}
+
 export async function mergeTiffs(files: File[]) {
   const output = MagickImageCollection.create()
   try {
     for (const file of files) {
       const bytes = new Uint8Array(await file.arrayBuffer())
       const count = inspectTiff(bytes)
-      ImageMagick.readCollection(bytes, settings, (images) => {
-        if (images.length !== count) throw new Error("invalid")
+      readPages(bytes, 0, count, (images) => {
         while (images.length) output.push(images.shift()!)
       })
     }
@@ -60,36 +76,32 @@ export async function exportPages(
 ) {
   const bytes = new Uint8Array(await file.arrayBuffer())
   const count = inspectTiff(bytes)
-  return ImageMagick.readCollection(bytes, settings, (images) => {
-    if (images.length !== count || indices.some((index) => index >= count))
-      throw new Error("invalid")
+  if (indices.some((index) => index >= count)) throw new Error("invalid")
 
-    const selected = MagickImageCollection.create()
-    try {
-      const keep = new Set(indices)
-      for (let index = 0; images.length; index++) {
-        const page = images.shift()!
-        if (keep.has(index)) selected.push(page)
-        else page.dispose()
-      }
-      if (!separate)
-        return new Blob([writeTiff(selected)], { type: "image/tiff" })
-      const parts: Record<string, Uint8Array> = {}
-      for (const [position, page] of selected.entries()) {
-        page.settings.compression = CompressionMethod.LZW
-        const number = String(indices[position]! + 1).padStart(
-          String(count).length,
-          "0"
-        )
-        parts[`page-${number}.tif`] = page.write(MagickFormat.Tiff, (data) =>
-          Uint8Array.from(data)
-        )
-      }
-      return new Blob([Uint8Array.from(zipSync(parts, { level: 0 }))], {
-        type: "application/zip",
-      })
-    } finally {
-      selected.dispose()
+  if (separate) {
+    const parts: Record<string, Uint8Array> = {}
+    for (const index of indices) {
+      const number = String(index + 1).padStart(String(count).length, "0")
+      parts[`page-${number}.tif`] = readPages(bytes, index, 1, writeTiff)
     }
-  })
+    return new Blob([Uint8Array.from(zipSync(parts, { level: 0 }))], {
+      type: "application/zip",
+    })
+  }
+
+  const output = MagickImageCollection.create()
+  try {
+    let start = 0
+    while (start < indices.length) {
+      let end = start + 1
+      while (indices[end] === indices[end - 1]! + 1) end++
+      readPages(bytes, indices[start]!, end - start, (images) => {
+        while (images.length) output.push(images.shift()!)
+      })
+      start = end
+    }
+    return new Blob([writeTiff(output)], { type: "image/tiff" })
+  } finally {
+    output.dispose()
+  }
 }

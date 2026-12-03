@@ -81,18 +81,21 @@ test("merges all pages in order and retains pixels, dimensions, and resolution",
 
 test("does not silently export a shortened TIFF after a decoded page disappears", async () => {
   const read = ImageMagick.readCollection
+  const reader: {
+    readCollection(
+      bytes: Uint8Array,
+      settings: MagickReadSettings,
+      callback: (images: IMagickImageCollection) => unknown
+    ): unknown
+  } = ImageMagick
   const override = vi
-    .spyOn(ImageMagick, "readCollection")
-    .mockImplementation(
-      (
-        _filename: string,
-        _settings: MagickReadSettings,
-        callback: (images: IMagickImageCollection) => Promise<unknown>
-      ) => read<Promise<unknown>>(fixture("front"), MagickFormat.Tiff, callback)
+    .spyOn(reader, "readCollection")
+    .mockImplementation((_bytes, _settings, callback) =>
+      read(fixture("front"), MagickFormat.Tiff, callback)
     )
   try {
     await expect(mergeTiffs([file("scan")])).rejects.toThrow("invalid")
-    await expect(exportPages(file("scan"), [0], false)).rejects.toThrow(
+    await expect(exportPages(file("scan"), [0, 1], false)).rejects.toThrow(
       "invalid"
     )
   } finally {
@@ -106,6 +109,8 @@ test("writes a selection as TIFF or ZIP with all remaining pages excluded", asyn
   expect(describe(new Uint8Array(await selected.arrayBuffer()))).toEqual([
     expected[1],
   ])
+  const both = await exportPages(file("scan"), [0, 1], false)
+  expect(describe(new Uint8Array(await both.arrayBuffer()))).toEqual(expected)
   const zip = await exportPages(file("scan"), [0, 1], true)
   expect(zip.type).toBe("application/zip")
   const parts = unzipSync(new Uint8Array(await zip.arrayBuffer()))
@@ -114,4 +119,31 @@ test("writes a selection as TIFF or ZIP with all remaining pages excluded", asyn
     ...expected,
   ])
   await expect(exportPages(file("scan"), [2], false)).rejects.toThrow("invalid")
+})
+
+test("extracts a readable page without decoding an unselected damaged page", async () => {
+  const input = Uint8Array.from(fixture("scan"))
+  const view = new DataView(input.buffer)
+  const first = view.getUint32(4, true)
+  const second = view.getUint32(
+    first + 2 + view.getUint16(first, true) * 12,
+    true
+  )
+  const entries = Array.from(
+    { length: view.getUint16(second, true) },
+    (_, index) => second + 2 + 12 * index
+  )
+  const stripOffset = entries.find(
+    (entry) => view.getUint16(entry, true) === 273
+  )!
+  view.setUint32(stripOffset + 8, input.length + 100_000, true)
+  const damaged = new File([input], "damaged.tif")
+
+  const recovered = await exportPages(damaged, [0], false)
+  expect(describe(new Uint8Array(await recovered.arrayBuffer()))).toEqual([
+    describe(fixture("scan"))[0],
+  ])
+  await expect(exportPages(damaged, [1], false)).rejects.toThrow(
+    /TIFF|strip|read/i
+  )
 })

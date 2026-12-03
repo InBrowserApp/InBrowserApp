@@ -1,4 +1,4 @@
-import { useId, useRef, useState } from "react"
+import { useEffect, useId, useRef, useState } from "react"
 
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { FileMergePanel } from "@workspace/ui/components/tool/file-merge-panel"
@@ -54,9 +54,10 @@ function MergeScans({ messages, lang }: Panel) {
       ])
     )
     setFiles((items) =>
-      items.map((item) =>
-        indexed.has(item.id) ? { ...item, count: indexed.get(item.id) } : item
-      )
+      items.map((item) => {
+        const count = indexed.get(item.id)
+        return count === undefined ? item : { ...item, count }
+      })
     )
   }
 
@@ -143,7 +144,7 @@ function MergeScans({ messages, lang }: Panel) {
 
 function SplitScan({ messages, lang }: Panel) {
   const input = useId()
-  const request = useRef(0)
+  const inspection = useRef<AbortController>(null)
   const [selection, setSelection] = useState<{ file: File; count?: number }>()
   const [range, setRange] = useState("")
   const job = useTiffDownload()
@@ -151,13 +152,20 @@ function SplitScan({ messages, lang }: Panel) {
   const pages = count ? selectedPages(range, count) : null
   const [rangeHelpStart, rangeHelpEnd] = messages.rangeHelp.split("{example}")
 
+  useEffect(() => () => inspection.current?.abort(), [])
+
   async function open(file: File) {
-    const id = ++request.current
+    inspection.current?.abort()
+    const controller = new AbortController()
+    inspection.current = controller
     job.clear()
     setSelection({ file })
     setRange("")
-    const [total] = await pageCounts([file])
-    if (request.current === id) setSelection({ file, count: total })
+    const [total] = await pageCounts([file], controller.signal)
+    if (!controller.signal.aborted) {
+      inspection.current = null
+      setSelection({ file, count: total })
+    }
   }
 
   function download(separate: boolean) {
@@ -193,7 +201,7 @@ function SplitScan({ messages, lang }: Panel) {
           {messages.unreadable}
         </p>
       )}
-      {Boolean(count) && (
+      {count ? (
         <ToolPanelCard>
           <ToolPanelCardContent className="gap-4">
             <div className="grid gap-2">
@@ -221,13 +229,13 @@ function SplitScan({ messages, lang }: Panel) {
                 {rangeHelpEnd}
               </p>
               <p className="text-sm text-muted-foreground">
-                {messages.fileItems} · {count!.toLocaleString(lang)}
+                {messages.fileItems} · {count.toLocaleString(lang)}
               </p>
               {!pages && (
                 <p id={`${input}-error`} className="text-sm text-destructive">
                   {messages.rangeError.replace(
                     "{count}",
-                    count!.toLocaleString(lang)
+                    count.toLocaleString(lang)
                   )}
                 </p>
               )}
@@ -256,7 +264,7 @@ function SplitScan({ messages, lang }: Panel) {
             <JobStatus messages={messages} job={job} />
           </ToolPanelCardContent>
         </ToolPanelCard>
-      )}
+      ) : null}
     </div>
   )
 }

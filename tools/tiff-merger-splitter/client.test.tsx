@@ -16,6 +16,7 @@ vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
 
 class WorkerMock {
   static requests: Request[] = []
+  static terminated = vi.fn()
   static pause = false
   static fail = false
   onmessage?: (event: MessageEvent<Result | null>) => void
@@ -36,7 +37,9 @@ class WorkerMock {
         )
     })
   }
-  terminate() {}
+  terminate() {
+    WorkerMock.terminated()
+  }
 }
 
 vi.stubGlobal("Worker", WorkerMock)
@@ -124,4 +127,23 @@ test("includes runnable scan examples for both modes", async () => {
   expect(
     await screen.findByRole("textbox", { name: messages.pages })
   ).toBeTruthy()
+})
+
+test("stops reading a superseded scan when another is selected", async () => {
+  const { container } = render(<Client lang="en" messages={messages} />)
+  fireEvent.mouseDown(screen.getByRole("tab", { name: messages.split }), {
+    button: 0,
+    ctrlKey: false,
+  })
+  const input = container.querySelectorAll('input[type="file"]')[1]!
+  WorkerMock.pause = true
+  fireEvent.change(input, { target: { files: [scan("first.tif")] } })
+  WorkerMock.pause = false
+  fireEvent.change(input, { target: { files: [scan("replacement.tif")] } })
+  expect(WorkerMock.terminated).toHaveBeenCalledOnce()
+  expect(
+    await screen.findByRole("textbox", { name: messages.pages })
+  ).toBeTruthy()
+  expect(screen.getByText("replacement.tif")).toBeTruthy()
+  expect(screen.queryByText("first.tif")).toBeNull()
 })
