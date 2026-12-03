@@ -1,0 +1,4 @@
+{
+  "name": "Konverter EDL dan FCPXML ke CSV",
+  "description": "Konversi CMX 3600 EDL atau Final Cut Pro FCPXML menjadi daftar klip CSV berisi nama media, titik masuk dan keluar pada sumber dan lini masa, serta durasi klip."
+}

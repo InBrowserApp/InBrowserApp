@@ -1,0 +1,4 @@
+{
+  "name": "EDL & FCPXML in CSV",
+  "description": "Erstelle aus einer CMX-3600-EDL oder einer FCPXML-Datei aus Final Cut Pro eine CSV-Clipliste mit Mediennamen, In- und Out-Punkten in Quelle und Timeline sowie der Dauer."
+}

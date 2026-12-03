@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển EDL và FCPXML sang CSV",
+  "description": "Chuyển tệp CMX 3600 EDL hoặc Final Cut Pro FCPXML thành danh sách clip dạng CSV, gồm tên tệp nguồn, điểm vào và ra trong nguồn và trên dòng thời gian, cùng thời lượng."
+}

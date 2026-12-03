@@ -1018,6 +1018,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ebook-text-html-export",
   },
   {
+    category: "video",
+    name: "EDL 與 FCPXML 轉 CSV",
+    slug: "edit-list-to-csv",
+  },
+  {
     category: "finance",
     name: "電費計算機",
     slug: "electricity-cost-calculator",

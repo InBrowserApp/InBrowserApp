@@ -210,6 +210,7 @@
     "@tool/dynamic-geometry": "workspace:*",
     "@tool/e-invoice-viewer": "workspace:*",
     "@tool/ebook-text-html-export": "workspace:*",
+    "@tool/edit-list-to-csv": "workspace:*",
     "@tool/electricity-cost-calculator": "workspace:*",
     "@tool/email-attachment-extractor": "workspace:*",
     "@tool/email-content-export": "workspace:*",

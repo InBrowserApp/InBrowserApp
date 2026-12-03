@@ -1018,6 +1018,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ebook-text-html-export",
   },
   {
+    category: "video",
+    name: "המרת EDL ו־FCPXML ל־CSV",
+    slug: "edit-list-to-csv",
+  },
+  {
     category: "finance",
     name: "מחשבון עלות חשמל",
     slug: "electricity-cost-calculator",

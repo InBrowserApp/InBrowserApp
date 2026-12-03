@@ -1018,6 +1018,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ebook-text-html-export",
   },
   {
+    category: "video",
+    name: "EDL और FCPXML से CSV",
+    slug: "edit-list-to-csv",
+  },
+  {
     category: "finance",
     name: "बिजली खर्च कैलकुलेटर",
     slug: "electricity-cost-calculator",

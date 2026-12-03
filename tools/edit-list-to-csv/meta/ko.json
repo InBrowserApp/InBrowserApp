@@ -1,0 +1,4 @@
+{
+  "name": "EDL·FCPXML CSV 변환기",
+  "description": "CMX 3600 EDL 또는 Final Cut Pro FCPXML을 CSV 클립 목록으로 변환하세요. 미디어 이름, 소스와 타임라인의 인·아웃 지점, 클립 길이를 확인할 수 있습니다."
+}

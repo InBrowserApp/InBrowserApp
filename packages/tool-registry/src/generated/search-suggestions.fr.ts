@@ -1018,6 +1018,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ebook-text-html-export",
   },
   {
+    category: "video",
+    name: "Convertir EDL et FCPXML en CSV",
+    slug: "edit-list-to-csv",
+  },
+  {
     category: "finance",
     name: "Calculateur du coût de l’électricité",
     slug: "electricity-cost-calculator",

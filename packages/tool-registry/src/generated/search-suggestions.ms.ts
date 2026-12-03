@@ -1018,6 +1018,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ebook-text-html-export",
   },
   {
+    category: "video",
+    name: "Penukar EDL dan FCPXML kepada CSV",
+    slug: "edit-list-to-csv",
+  },
+  {
     category: "finance",
     name: "Kalkulator Kos Elektrik",
     slug: "electricity-cost-calculator",

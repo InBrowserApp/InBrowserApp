@@ -18678,6 +18678,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "edit-list-to-csv",
+    language: "ar",
+  },
+  {
+    slug: "edit-list-to-csv",
+    language: "de",
+  },
+  {
+    slug: "edit-list-to-csv",
+    language: "en",
+  },
+  {
+    slug: "edit-list-to-csv",
+    language: "es",
+  },
+  {
+    slug: "edit-list-to-csv",
+    language: "fr",
+  },
+  {
+    slug: "edit-list-to-csv",
+    language: "he",
+  },
+  {
+    slug: "edit-list-to-csv",
+    language: "hi",
+  },
+  {
+    slug: "edit-list-to-csv",
+    language: "id",
+  },
+  {
+    slug: "edit-list-to-csv",
+    language: "it",
+  },
+  {
+    slug: "edit-list-to-csv",
+    language: "ja",
+  },
+  {
+    slug: "edit-list-to-csv",
+    language: "ko",
+  },
+  {
+    slug: "edit-list-to-csv",
+    language: "ms",
+  },
+  {
+    slug: "edit-list-to-csv",
+    language: "nl",
+  },
+  {
+    slug: "edit-list-to-csv",
+    language: "no",
+  },
+  {
+    slug: "edit-list-to-csv",
+    language: "pl",
+  },
+  {
+    slug: "edit-list-to-csv",
+    language: "pt",
+  },
+  {
+    slug: "edit-list-to-csv",
+    language: "ru",
+  },
+  {
+    slug: "edit-list-to-csv",
+    language: "sv",
+  },
+  {
+    slug: "edit-list-to-csv",
+    language: "th",
+  },
+  {
+    slug: "edit-list-to-csv",
+    language: "tr",
+  },
+  {
+    slug: "edit-list-to-csv",
+    language: "vi",
+  },
+  {
+    slug: "edit-list-to-csv",
+    language: "zh-CN",
+  },
+  {
+    slug: "edit-list-to-csv",
+    language: "zh-TW",
+  },
+  {
     slug: "electricity-cost-calculator",
     language: "ar",
   },
