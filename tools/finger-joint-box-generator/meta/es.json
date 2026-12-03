@@ -1,0 +1,4 @@
+{
+  "name": "Generador de cajas con uniones dentadas",
+  "description": "Crea una plantilla de caja con uniones dentadas para corte láser. Define las dimensiones, el grosor del material y el ancho de corte, y descarga las cinco piezas encajables en SVG o DXF."
+}

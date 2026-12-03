@@ -1,0 +1,4 @@
+{
+  "name": "Finger Joint Box Generator",
+  "description": "Create a finger joint box template for laser cutting. Set the box dimensions, material thickness, and kerf, then download five interlocking panels as SVG or DXF."
+}

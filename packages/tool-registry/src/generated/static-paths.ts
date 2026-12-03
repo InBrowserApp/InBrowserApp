@@ -22634,6 +22634,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "finger-joint-box-generator",
+    language: "ar",
+  },
+  {
+    slug: "finger-joint-box-generator",
+    language: "de",
+  },
+  {
+    slug: "finger-joint-box-generator",
+    language: "en",
+  },
+  {
+    slug: "finger-joint-box-generator",
+    language: "es",
+  },
+  {
+    slug: "finger-joint-box-generator",
+    language: "fr",
+  },
+  {
+    slug: "finger-joint-box-generator",
+    language: "he",
+  },
+  {
+    slug: "finger-joint-box-generator",
+    language: "hi",
+  },
+  {
+    slug: "finger-joint-box-generator",
+    language: "id",
+  },
+  {
+    slug: "finger-joint-box-generator",
+    language: "it",
+  },
+  {
+    slug: "finger-joint-box-generator",
+    language: "ja",
+  },
+  {
+    slug: "finger-joint-box-generator",
+    language: "ko",
+  },
+  {
+    slug: "finger-joint-box-generator",
+    language: "ms",
+  },
+  {
+    slug: "finger-joint-box-generator",
+    language: "nl",
+  },
+  {
+    slug: "finger-joint-box-generator",
+    language: "no",
+  },
+  {
+    slug: "finger-joint-box-generator",
+    language: "pl",
+  },
+  {
+    slug: "finger-joint-box-generator",
+    language: "pt",
+  },
+  {
+    slug: "finger-joint-box-generator",
+    language: "ru",
+  },
+  {
+    slug: "finger-joint-box-generator",
+    language: "sv",
+  },
+  {
+    slug: "finger-joint-box-generator",
+    language: "th",
+  },
+  {
+    slug: "finger-joint-box-generator",
+    language: "tr",
+  },
+  {
+    slug: "finger-joint-box-generator",
+    language: "vi",
+  },
+  {
+    slug: "finger-joint-box-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "finger-joint-box-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "fit-viewer",
     language: "ar",
   },

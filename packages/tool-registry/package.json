@@ -253,6 +253,7 @@
     "@tool/filecoin-deal-lookup": "workspace:*",
     "@tool/filecoin-piece-cid-calculator": "workspace:*",
     "@tool/filecoin-storage-cost-calculator": "workspace:*",
+    "@tool/finger-joint-box-generator": "workspace:*",
     "@tool/fit-viewer": "workspace:*",
     "@tool/floor-plan-measurement": "workspace:*",
     "@tool/focal-length-simulator": "workspace:*",
