@@ -1,0 +1,21 @@
+{
+  "chooseFiles": "Pilih gambar atau PDF",
+  "dropHint": "Atau seret dan lepas berkas di sini",
+  "scan": "Pindai berkas",
+  "clear": "Kosongkan daftar",
+  "cancel": "Hentikan",
+  "selected": "{count} berkas dipilih",
+  "progress": "Memindai berkas {current} dari {total}",
+  "stopped": "Pemindaian dihentikan. Hasil mencakup berkas dan halaman yang sudah dipindai.",
+  "results": "Hasil pemindaian",
+  "summary": "Kode ditemukan: {codes} · Perlu diperiksa: {issues}",
+  "issuesOnly": "Tampilkan hanya yang perlu diperiksa",
+  "filename": "Nama berkas",
+  "page": "Halaman PDF",
+  "format": "Format",
+  "value": "Nilai",
+  "missing": "Tidak ada kode yang ditemukan",
+  "failed": "Berkas atau halaman tidak dapat dibaca",
+  "download": "Unduh CSV",
+  "startupError": "Pemindai tidak dapat dijalankan. Coba pindai lagi."
+}

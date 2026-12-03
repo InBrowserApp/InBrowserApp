@@ -1,0 +1,4 @@
+{
+  "name": "Barcodes und QR-Codes in Serie scannen",
+  "description": "Scanne Barcodes und QR-Codes aus mehreren Bildern und PDFs. Prüfe die Ergebnisse nach Dateiname und PDF-Seite und exportiere sie samt Fehlversuchen als CSV."
+}

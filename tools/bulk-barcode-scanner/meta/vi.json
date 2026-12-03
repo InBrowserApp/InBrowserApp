@@ -1,0 +1,4 @@
+{
+  "name": "Quét mã vạch và mã QR hàng loạt",
+  "description": "Quét mã vạch và mã QR từ nhiều hình ảnh và tệp PDF. Xem kết quả theo tên tệp và trang PDF, rồi tải CSV gồm cả những lượt quét không nhận diện được mã."
+}

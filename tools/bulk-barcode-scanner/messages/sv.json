@@ -1,0 +1,21 @@
+{
+  "chooseFiles": "Välj bilder eller PDF-filer",
+  "dropHint": "Eller dra och släpp filer här",
+  "scan": "Skanna filer",
+  "clear": "Rensa urvalet",
+  "cancel": "Stoppa",
+  "selected": "{count} filer valda",
+  "progress": "Skannar fil {current} av {total}",
+  "stopped": "Skanningen stoppades. Resultaten omfattar de filer och sidor som hunnit skannas.",
+  "results": "Skanningsresultat",
+  "summary": "{codes} koder hittades · {issues} att kontrollera",
+  "issuesOnly": "Visa bara filer och sidor att kontrollera",
+  "filename": "Fil",
+  "page": "PDF-sida",
+  "format": "Format",
+  "value": "Värde",
+  "missing": "Ingen kod hittades",
+  "failed": "Kunde inte läsas",
+  "download": "Ladda ner CSV",
+  "startupError": "Skannern kunde inte startas. Försök skanna igen."
+}

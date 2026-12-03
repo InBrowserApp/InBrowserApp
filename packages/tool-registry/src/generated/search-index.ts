@@ -11400,6 +11400,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "bulk-barcode-scanner",
+    category: "image",
+    secondaryCategories: ["pdf"],
+    icon: "scan-line",
+    tags: [
+      "bulk QR code scanner",
+      "scan barcodes to CSV",
+      "extract barcodes from PDF",
+      "barcode reader",
+      "batch scan",
+      "inventory",
+      "ticket",
+    ],
+    locales: {
+      ar: {
+        name: "مسح الباركود ورموز QR دفعة واحدة",
+        description:
+          "امسح الباركود ورموز QR من عدة صور وملفات PDF. راجع النتائج حسب اسم الملف ورقم الصفحة، ثم نزّل ملف CSV يشمل الصور والصفحات التي لم تُقرأ منها رموز.",
+      },
+      de: {
+        name: "Barcodes und QR-Codes in Serie scannen",
+        description:
+          "Scanne Barcodes und QR-Codes aus mehreren Bildern und PDFs. Prüfe die Ergebnisse nach Dateiname und PDF-Seite und exportiere sie samt Fehlversuchen als CSV.",
+      },
+      en: {
+        name: "Bulk Barcode & QR Code Scanner",
+        description:
+          "Scan barcodes and QR codes from multiple images and PDFs. Review results by filename and PDF page, then download a CSV that includes missed scans.",
+      },
+      es: {
+        name: "Escáner de códigos de barras y QR por lotes",
+        description:
+          "Escanea códigos de barras y QR en varias imágenes y PDF. Revisa los resultados por archivo y página, y descarga un CSV que incluye las lecturas fallidas.",
+      },
+      fr: {
+        name: "Scanner de codes-barres et de codes QR par lots",
+        description:
+          "Scannez des codes-barres et des codes QR dans plusieurs images et PDF à la fois. Vérifiez les résultats par fichier et par page, puis téléchargez un CSV qui inclut les échecs de lecture.",
+      },
+      he: {
+        name: "סריקה מרוכזת של ברקודים וקודי QR",
+        description:
+          "סרקו ברקודים וקודי QR מכמה תמונות וקובצי PDF. בדקו את התוצאות לפי שם הקובץ ומספר העמוד והורידו קובץ CSV שכולל גם פריטים שלא נקראו.",
+      },
+      hi: {
+        name: "बैच बारकोड और QR कोड स्कैनर",
+        description:
+          "कई इमेज और PDF में मौजूद बारकोड और QR कोड एक साथ स्कैन करें। फ़ाइल नाम और PDF पेज के हिसाब से नतीजे देखें और छूटे स्कैन समेत CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Pindai Kode Batang dan QR Sekaligus",
+        description:
+          "Pindai kode batang dan kode QR dari banyak gambar dan PDF. Periksa hasil berdasarkan nama berkas dan halaman PDF, lalu unduh CSV yang juga mencatat pemindaian yang tidak berhasil.",
+      },
+      it: {
+        name: "Scansione in serie di codici a barre e QR",
+        description:
+          "Scansiona codici a barre e QR da più immagini e PDF. Controlla i risultati per file e pagina, poi scarica un CSV che include le letture mancate.",
+      },
+      ja: {
+        name: "バーコード・QRコード一括読み取り",
+        description:
+          "複数の画像やPDFからバーコードとQRコードをまとめて読み取ります。ファイル名とPDFのページ番号で結果を確認し、読み取れなかった箇所も含めてCSVでダウンロードできます。",
+      },
+      ko: {
+        name: "바코드·QR 코드 일괄 스캐너",
+        description:
+          "여러 이미지와 PDF에서 바코드와 QR 코드를 스캔합니다. 파일 이름과 PDF 페이지별로 결과를 확인하고 인식하지 못한 항목이 포함된 CSV를 다운로드하세요.",
+      },
+      ms: {
+        name: "Pengimbas Kod Bar dan Kod QR Pukal",
+        description:
+          "Imbas kod bar dan kod QR daripada beberapa imej dan fail PDF. Semak hasil mengikut nama fail dan halaman PDF, kemudian muat turun CSV yang turut menyenaraikan imbasan yang terlepas.",
+      },
+      nl: {
+        name: "Barcodes en QR-codes in bulk scannen",
+        description:
+          "Scan barcodes en QR-codes uit meerdere afbeeldingen en PDF-bestanden. Controleer de resultaten per bestand en PDF-pagina en download een CSV met alle resultaten, inclusief gemiste scans.",
+      },
+      no: {
+        name: "Skann strekkoder og QR-koder i flere filer",
+        description:
+          "Skann strekkoder og QR-koder fra flere bilder og PDF-filer. Sjekk resultatene etter filnavn og PDF-side, og last ned en CSV-fil som også viser hvor skanningen ikke ga treff.",
+      },
+      pl: {
+        name: "Seryjne skanowanie kodów kreskowych i QR",
+        description:
+          "Skanuj kody kreskowe i QR z wielu obrazów i plików PDF. Sprawdź wyniki według nazwy pliku i strony PDF, a następnie pobierz CSV z informacją o nieudanych odczytach.",
+      },
+      pt: {
+        name: "Leitor de códigos de barras e QR em lote",
+        description:
+          "Leia códigos de barras e QR em várias imagens e arquivos PDF. Confira os resultados por arquivo e página e baixe um CSV que inclui as falhas de leitura.",
+      },
+      ru: {
+        name: "Пакетное сканирование штрихкодов и QR-кодов",
+        description:
+          "Сканируйте штрихкоды и QR-коды на нескольких изображениях и в PDF. Сверьте результаты по файлам и страницам и скачайте CSV со всеми строками, в том числе без считанных кодов.",
+      },
+      sv: {
+        name: "Skanna streckkoder och QR-koder i bulk",
+        description:
+          "Skanna streckkoder och QR-koder från flera bilder och PDF-filer. Granska resultaten per fil och PDF-sida och ladda ner en CSV-fil som även visar missade skanningar.",
+      },
+      th: {
+        name: "สแกนบาร์โค้ดและ QR Code หลายไฟล์",
+        description:
+          "สแกนบาร์โค้ดและ QR Code จากรูปภาพและ PDF หลายไฟล์พร้อมกัน ตรวจผลตามชื่อไฟล์และเลขหน้า PDF แล้วดาวน์โหลด CSV ที่รวมรายการที่สแกนไม่สำเร็จ",
+      },
+      tr: {
+        name: "Toplu Barkod ve QR Kod Okuyucu",
+        description:
+          "Birden çok görsel ve PDF’deki barkodları ve QR kodları tarayın. Sonuçları dosya adına ve PDF sayfasına göre inceleyin, okunamayan öğeleri de içeren CSV dosyasını indirin.",
+      },
+      vi: {
+        name: "Quét mã vạch và mã QR hàng loạt",
+        description:
+          "Quét mã vạch và mã QR từ nhiều hình ảnh và tệp PDF. Xem kết quả theo tên tệp và trang PDF, rồi tải CSV gồm cả những lượt quét không nhận diện được mã.",
+      },
+      "zh-CN": {
+        name: "条形码和二维码批量扫描器",
+        description:
+          "扫描多张图片和 PDF 中的条形码及二维码，按文件名和 PDF 页码查看结果，并下载包含未识别记录的 CSV。",
+      },
+      "zh-TW": {
+        name: "條碼與 QR Code 批次掃描器",
+        description:
+          "批次掃描圖片和 PDF 裡的條碼與 QR Code，依檔名和 PDF 頁碼核對辨識結果，再下載含漏掃紀錄的 CSV。",
+      },
+    },
+  },
+  {
     slug: "business-days-calculator",
     category: "time",
     icon: "clock3",

@@ -1,0 +1,21 @@
+{
+  "chooseFiles": "Escolher imagens ou PDFs",
+  "dropHint": "Ou arraste e solte os arquivos aqui",
+  "scan": "Ler os arquivos",
+  "clear": "Limpar lote",
+  "cancel": "Parar",
+  "selected": "Arquivos selecionados: {count}",
+  "progress": "Analisando o arquivo {current} de {total}",
+  "stopped": "Leitura interrompida. Os resultados incluem os arquivos e as páginas analisados até agora.",
+  "results": "Resultados da leitura",
+  "summary": "Códigos encontrados: {codes} · Arquivos ou páginas a conferir: {issues}",
+  "issuesOnly": "Mostrar apenas o que precisa de revisão",
+  "filename": "Arquivo",
+  "page": "Página do PDF",
+  "format": "Formato",
+  "value": "Valor",
+  "missing": "Nenhum código encontrado",
+  "failed": "Falha na leitura",
+  "download": "Baixar CSV",
+  "startupError": "Não foi possível iniciar o leitor. Tente ler os arquivos novamente."
+}

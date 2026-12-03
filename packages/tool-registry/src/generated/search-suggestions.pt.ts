@@ -443,6 +443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-barcode-label-generator",
   },
   {
+    category: "image",
+    name: "Leitor de códigos de barras e QR em lote",
+    slug: "bulk-barcode-scanner",
+  },
+  {
     category: "time",
     name: "Calculadora de dias úteis",
     slug: "business-days-calculator",

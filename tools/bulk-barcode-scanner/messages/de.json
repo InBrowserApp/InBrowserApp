@@ -1,0 +1,21 @@
+{
+  "chooseFiles": "Bilder oder PDFs auswählen",
+  "dropHint": "Oder ziehe die Dateien hierher",
+  "scan": "Dateien scannen",
+  "clear": "Stapel leeren",
+  "cancel": "Stoppen",
+  "selected": "Ausgewählte Dateien: {count}",
+  "progress": "Datei {current} von {total} wird gescannt",
+  "stopped": "Scan gestoppt. Die Ergebnisse enthalten die bisher gescannten Dateien und Seiten.",
+  "results": "Scanergebnisse",
+  "summary": "Gefundene Codes: {codes} · Zu prüfen: {issues}",
+  "issuesOnly": "Nur Bilder und Seiten mit Fehlversuchen anzeigen",
+  "filename": "Datei",
+  "page": "PDF-Seite",
+  "format": "Format",
+  "value": "Wert",
+  "missing": "Kein Code gefunden",
+  "failed": "Bild oder PDF konnte nicht gelesen werden",
+  "download": "CSV herunterladen",
+  "startupError": "Der Barcode-Scanner konnte nicht gestartet werden. Starte den Scan erneut."
+}

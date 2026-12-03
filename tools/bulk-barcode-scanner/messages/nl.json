@@ -1,0 +1,21 @@
+{
+  "chooseFiles": "Afbeeldingen of PDF-bestanden kiezen",
+  "dropHint": "Of sleep bestanden hierheen",
+  "scan": "Bestanden scannen",
+  "clear": "Selectie wissen",
+  "cancel": "Stoppen",
+  "selected": "{count} bestanden geselecteerd",
+  "progress": "Bestand {current} van {total} wordt gescand",
+  "stopped": "Het scannen is gestopt. Je ziet de resultaten van de bestanden en pagina’s die al zijn gescand.",
+  "results": "Scanresultaten",
+  "summary": "{codes} codes gevonden · {issues} te controleren",
+  "issuesOnly": "Alleen te controleren bestanden en pagina’s tonen",
+  "filename": "Bestand",
+  "page": "PDF-pagina",
+  "format": "Formaat",
+  "value": "Waarde",
+  "missing": "Geen code gevonden",
+  "failed": "Kon niet worden gelezen",
+  "download": "CSV downloaden",
+  "startupError": "De barcodescanner kon niet worden gestart. Probeer opnieuw te scannen."
+}

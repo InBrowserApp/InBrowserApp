@@ -1,0 +1,21 @@
+{
+  "chooseFiles": "Pilih imej atau PDF",
+  "dropHint": "Atau seret dan lepaskan fail di sini",
+  "scan": "Imbas fail",
+  "clear": "Kosongkan senarai",
+  "cancel": "Hentikan",
+  "selected": "Fail dipilih: {count}",
+  "progress": "Mengimbas fail {current} daripada {total}",
+  "stopped": "Imbasan dihentikan. Hasil menunjukkan fail dan halaman yang telah diimbas setakat ini.",
+  "results": "Hasil imbasan",
+  "summary": "Kod ditemui: {codes} · Sumber untuk disemak: {issues}",
+  "issuesOnly": "Paparkan sumber yang perlu disemak sahaja",
+  "filename": "Fail",
+  "page": "Halaman PDF",
+  "format": "Format",
+  "value": "Nilai",
+  "missing": "Tiada kod ditemui",
+  "failed": "Sumber tidak dapat dibaca",
+  "download": "Muat turun CSV",
+  "startupError": "Pengimbas kod bar tidak dapat dimulakan. Cuba imbas semula."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "條碼與 QR Code 批次掃描器",
+  "description": "批次掃描圖片和 PDF 裡的條碼與 QR Code，依檔名和 PDF 頁碼核對辨識結果，再下載含漏掃紀錄的 CSV。"
+}

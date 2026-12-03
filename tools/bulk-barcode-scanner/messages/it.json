@@ -1,0 +1,21 @@
+{
+  "chooseFiles": "Scegli immagini o PDF",
+  "dropHint": "Oppure trascina qui i file",
+  "scan": "Scansiona i file",
+  "clear": "Svuota l’elenco",
+  "cancel": "Interrompi",
+  "selected": "File selezionati: {count}",
+  "progress": "Scansione del file {current} di {total}",
+  "stopped": "Scansione interrotta. I risultati comprendono i file e le pagine esaminati finora.",
+  "results": "Risultati della scansione",
+  "summary": "Codici trovati: {codes} · Origini da verificare: {issues}",
+  "issuesOnly": "Mostra solo le origini da verificare",
+  "filename": "File",
+  "page": "Pagina PDF",
+  "format": "Formato",
+  "value": "Valore",
+  "missing": "Nessun codice trovato",
+  "failed": "Lettura non riuscita",
+  "download": "Scarica CSV",
+  "startupError": "Impossibile avviare lo scanner. Riprova a scansionare i file."
+}

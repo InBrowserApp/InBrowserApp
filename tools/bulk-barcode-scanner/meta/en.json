@@ -1,0 +1,4 @@
+{
+  "name": "Bulk Barcode & QR Code Scanner",
+  "description": "Scan barcodes and QR codes from multiple images and PDFs. Review results by filename and PDF page, then download a CSV that includes missed scans."
+}

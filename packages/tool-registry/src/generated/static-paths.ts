@@ -8098,6 +8098,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bulk-barcode-scanner",
+    language: "ar",
+  },
+  {
+    slug: "bulk-barcode-scanner",
+    language: "de",
+  },
+  {
+    slug: "bulk-barcode-scanner",
+    language: "en",
+  },
+  {
+    slug: "bulk-barcode-scanner",
+    language: "es",
+  },
+  {
+    slug: "bulk-barcode-scanner",
+    language: "fr",
+  },
+  {
+    slug: "bulk-barcode-scanner",
+    language: "he",
+  },
+  {
+    slug: "bulk-barcode-scanner",
+    language: "hi",
+  },
+  {
+    slug: "bulk-barcode-scanner",
+    language: "id",
+  },
+  {
+    slug: "bulk-barcode-scanner",
+    language: "it",
+  },
+  {
+    slug: "bulk-barcode-scanner",
+    language: "ja",
+  },
+  {
+    slug: "bulk-barcode-scanner",
+    language: "ko",
+  },
+  {
+    slug: "bulk-barcode-scanner",
+    language: "ms",
+  },
+  {
+    slug: "bulk-barcode-scanner",
+    language: "nl",
+  },
+  {
+    slug: "bulk-barcode-scanner",
+    language: "no",
+  },
+  {
+    slug: "bulk-barcode-scanner",
+    language: "pl",
+  },
+  {
+    slug: "bulk-barcode-scanner",
+    language: "pt",
+  },
+  {
+    slug: "bulk-barcode-scanner",
+    language: "ru",
+  },
+  {
+    slug: "bulk-barcode-scanner",
+    language: "sv",
+  },
+  {
+    slug: "bulk-barcode-scanner",
+    language: "th",
+  },
+  {
+    slug: "bulk-barcode-scanner",
+    language: "tr",
+  },
+  {
+    slug: "bulk-barcode-scanner",
+    language: "vi",
+  },
+  {
+    slug: "bulk-barcode-scanner",
+    language: "zh-CN",
+  },
+  {
+    slug: "bulk-barcode-scanner",
+    language: "zh-TW",
+  },
+  {
     slug: "business-days-calculator",
     language: "ar",
   },

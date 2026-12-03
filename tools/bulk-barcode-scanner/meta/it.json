@@ -1,0 +1,4 @@
+{
+  "name": "Scansione in serie di codici a barre e QR",
+  "description": "Scansiona codici a barre e QR da più immagini e PDF. Controlla i risultati per file e pagina, poi scarica un CSV che include le letture mancate."
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFiles": "이미지 또는 PDF 선택",
+  "dropHint": "또는 파일을 여기에 끌어다 놓으세요",
+  "scan": "파일 스캔",
+  "clear": "선택 항목 지우기",
+  "cancel": "중지",
+  "selected": "선택한 파일: {count}개",
+  "progress": "파일 스캔 중: {current} / {total}",
+  "stopped": "스캔이 중지되었습니다. 결과에는 지금까지 스캔한 파일과 페이지가 포함됩니다.",
+  "results": "스캔 결과",
+  "summary": "찾은 코드: {codes}개 · 확인할 파일 또는 페이지: {issues}개",
+  "issuesOnly": "확인할 파일 또는 페이지만 표시",
+  "filename": "파일",
+  "page": "PDF 페이지",
+  "format": "형식",
+  "value": "값",
+  "missing": "코드를 찾지 못함",
+  "failed": "파일 또는 페이지를 읽을 수 없음",
+  "download": "CSV 다운로드",
+  "startupError": "바코드 스캐너를 시작할 수 없습니다. 다시 스캔해 보세요."
+}

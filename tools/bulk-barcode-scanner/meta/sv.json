@@ -1,0 +1,4 @@
+{
+  "name": "Skanna streckkoder och QR-koder i bulk",
+  "description": "Skanna streckkoder och QR-koder från flera bilder och PDF-filer. Granska resultaten per fil och PDF-sida och ladda ner en CSV-fil som även visar missade skanningar."
+}
