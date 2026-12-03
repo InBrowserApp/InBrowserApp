@@ -1,0 +1,4 @@
+{
+  "name": "SMPTE-tijdcodecalculator",
+  "description": "Reken voor videomontage frames om naar SMPTE-tijdcode of andersom. Ondersteunt drop-frame en non-drop-frame bij 29,97 en 59,94 fps."
+}

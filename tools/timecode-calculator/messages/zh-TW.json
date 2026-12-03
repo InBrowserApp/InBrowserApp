@@ -1,0 +1,19 @@
+{
+  "framesToTimecode": "影格轉時間碼",
+  "timecodeToFrames": "時間碼轉影格",
+  "frameRate": "影格率",
+  "dropFrame": "丟格",
+  "nonDropFrame": "非丟格",
+  "frameCount": "影格數",
+  "timecode": "SMPTE 時間碼",
+  "framesHint": "第一個影格為 0。",
+  "timecodeHint": "輸入 {format} 或八位數字。",
+  "example": "試用範例",
+  "invalidFrames": "請輸入 0 到 {max} 之間的整數影格數。",
+  "invalidTimecode": "請使用 {format}，小時範圍為 00–23，分鐘和秒為 00–59，影格為 00–{max}。",
+  "wrongSeparator": "請使用符合所選模式的分隔符號，格式為 {format}。",
+  "skippedTimecode": "丟格編號會跳過此時間碼。下一個有效時間碼為 {next}。",
+  "copy": "複製",
+  "copied": "已複製",
+  "copyFailed": "複製失敗，請手動選取並複製結果。"
+}

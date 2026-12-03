@@ -1,0 +1,19 @@
+{
+  "framesToTimecode": "Khung hình sang mã thời gian",
+  "timecodeToFrames": "Mã thời gian sang khung hình",
+  "frameRate": "Tốc độ khung hình",
+  "dropFrame": "Drop-frame",
+  "nonDropFrame": "Non-drop-frame",
+  "frameCount": "Số khung hình",
+  "timecode": "Mã thời gian SMPTE",
+  "framesHint": "Khung hình đầu tiên là 0.",
+  "timecodeHint": "Nhập {format} hoặc tám chữ số.",
+  "example": "Thử ví dụ",
+  "invalidFrames": "Nhập số khung hình nguyên từ 0 đến {max}.",
+  "invalidTimecode": "Dùng {format} với giờ từ 00–23, phút và giây từ 00–59, khung hình từ 00–{max}.",
+  "wrongSeparator": "Dùng dấu phân cách phù hợp với chế độ đã chọn. Định dạng là {format}.",
+  "skippedTimecode": "Cách đánh số drop-frame bỏ qua mã này. Mã thời gian hợp lệ tiếp theo là {next}.",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không thể sao chép. Hãy chọn và sao chép kết quả thủ công."
+}

@@ -1,0 +1,19 @@
+{
+  "framesToTimecode": "Klatki na kod czasowy",
+  "timecodeToFrames": "Kod czasowy na klatki",
+  "frameRate": "Liczba klatek na sekundę",
+  "dropFrame": "Drop-frame",
+  "nonDropFrame": "Non-drop-frame",
+  "frameCount": "Liczba klatek",
+  "timecode": "Kod czasowy SMPTE",
+  "framesHint": "Pierwsza klatka ma numer 0.",
+  "timecodeHint": "Wpisz {format} lub osiem cyfr.",
+  "example": "Wypróbuj przykład",
+  "invalidFrames": "Podaj całkowitą liczbę klatek od 0 do {max}.",
+  "invalidTimecode": "Użyj formatu {format}. Godziny od 00 do 23, minuty i sekundy od 00 do 59, klatki od 00 do {max}.",
+  "wrongSeparator": "Użyj separatora właściwego dla wybranego trybu. Format to {format}.",
+  "skippedTimecode": "Tryb drop-frame pomija ten numer. Następny prawidłowy kod czasowy to {next}.",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować. Zaznacz i skopiuj wynik ręcznie."
+}

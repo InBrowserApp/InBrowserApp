@@ -1,0 +1,4 @@
+{
+  "name": "Máy tính mã thời gian SMPTE",
+  "description": "Chuyển đổi giữa số khung hình và mã thời gian SMPTE để biên tập video. Hỗ trợ mã drop-frame và non-drop-frame ở 29.97 và 59.94 fps."
+}

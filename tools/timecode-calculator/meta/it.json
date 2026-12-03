@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di timecode SMPTE",
+  "description": "Converti i fotogrammi in timecode SMPTE e viceversa per il montaggio video. Supporta le modalità drop-frame e non-drop-frame a 29,97 e 59,94 fps."
+}

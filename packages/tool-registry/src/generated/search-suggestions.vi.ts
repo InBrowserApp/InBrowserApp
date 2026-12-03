@@ -3293,6 +3293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-zone-converter",
   },
   {
+    category: "video",
+    name: "Máy tính mã thời gian SMPTE",
+    slug: "timecode-calculator",
+  },
+  {
     category: "time",
     name: "Bộ hẹn giờ",
     slug: "timer",

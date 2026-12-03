@@ -1,0 +1,19 @@
+{
+  "framesToTimecode": "帧数转时间码",
+  "timecodeToFrames": "时间码转帧数",
+  "frameRate": "帧速率",
+  "dropFrame": "丢帧",
+  "nonDropFrame": "非丢帧",
+  "frameCount": "帧数",
+  "timecode": "SMPTE 时间码",
+  "framesHint": "第一帧为 0。",
+  "timecodeHint": "输入 {format} 或八位数字。",
+  "example": "试用示例",
+  "invalidFrames": "请输入 0 到 {max} 之间的整数帧数。",
+  "invalidTimecode": "请使用 {format}，小时范围为 00–23，分钟和秒钟为 00–59，帧为 00–{max}。",
+  "wrongSeparator": "请使用与所选模式匹配的分隔符，格式为 {format}。",
+  "skippedTimecode": "丢帧编号会跳过此时间码。下一个有效时间码为 {next}。",
+  "copy": "复制",
+  "copied": "已复制",
+  "copyFailed": "复制失败，请手动选择并复制结果。"
+}

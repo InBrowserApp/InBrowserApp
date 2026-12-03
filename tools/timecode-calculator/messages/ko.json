@@ -1,0 +1,19 @@
+{
+  "framesToTimecode": "프레임을 타임코드로",
+  "timecodeToFrames": "타임코드를 프레임으로",
+  "frameRate": "프레임 속도",
+  "dropFrame": "드롭 프레임",
+  "nonDropFrame": "비드롭 프레임",
+  "frameCount": "프레임 수",
+  "timecode": "SMPTE 타임코드",
+  "framesHint": "첫 번째 프레임은 0입니다.",
+  "timecodeHint": "{format} 또는 숫자 8자리를 입력하세요.",
+  "example": "예제 사용",
+  "invalidFrames": "0부터 {max}까지의 정수 프레임 수를 입력하세요.",
+  "invalidTimecode": "{format} 형식으로 시간을 00–23, 분과 초를 00–59, 프레임을 00–{max}로 입력하세요.",
+  "wrongSeparator": "선택한 모드에 맞는 구분 기호를 사용하세요. 형식은 {format}입니다.",
+  "skippedTimecode": "드롭 프레임 번호 지정에서는 이 값이 건너뛰어집니다. 다음 유효한 타임코드는 {next}입니다.",
+  "copy": "복사",
+  "copied": "복사됨",
+  "copyFailed": "복사하지 못했습니다. 결과를 직접 선택하여 복사하세요."
+}

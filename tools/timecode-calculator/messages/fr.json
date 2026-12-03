@@ -1,0 +1,19 @@
+{
+  "framesToTimecode": "Images vers code temporel",
+  "timecodeToFrames": "Code temporel vers images",
+  "frameRate": "Cadence d’images",
+  "dropFrame": "Compensé",
+  "nonDropFrame": "Non compensé",
+  "frameCount": "Nombre d’images",
+  "timecode": "Code temporel SMPTE",
+  "framesHint": "La première image porte le numéro 0.",
+  "timecodeHint": "Saisissez {format} ou huit chiffres.",
+  "example": "Essayer un exemple",
+  "invalidFrames": "Saisissez un nombre entier d’images compris entre 0 et {max}.",
+  "invalidTimecode": "Utilisez {format} avec des heures de 00 à 23, des minutes et des secondes de 00 à 59, et des images de 00 à {max}.",
+  "wrongSeparator": "Adaptez le séparateur au mode sélectionné. Utilisez le format {format}.",
+  "skippedTimecode": "Ce numéro est sauté en mode compensé. Le prochain code temporel valide est {next}.",
+  "copy": "Copier",
+  "copied": "Copié",
+  "copyFailed": "Échec de la copie. Sélectionnez le résultat et copiez-le manuellement."
+}

@@ -60538,6 +60538,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "timecode-calculator",
+    language: "ar",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "de",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "en",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "es",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "fr",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "he",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "hi",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "id",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "it",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "ja",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "ko",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "ms",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "nl",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "no",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "pl",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "pt",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "ru",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "sv",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "th",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "tr",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "vi",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "timer",
     language: "ar",
   },

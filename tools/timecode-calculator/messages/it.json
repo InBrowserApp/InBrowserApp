@@ -1,0 +1,19 @@
+{
+  "framesToTimecode": "Da fotogrammi a timecode",
+  "timecodeToFrames": "Da timecode a fotogrammi",
+  "frameRate": "Frequenza dei fotogrammi",
+  "dropFrame": "Con drop-frame",
+  "nonDropFrame": "Senza drop-frame",
+  "frameCount": "Numero di fotogrammi",
+  "timecode": "Timecode SMPTE",
+  "framesHint": "Il primo fotogramma ha numero 0.",
+  "timecodeHint": "Usa {format} o inserisci otto cifre.",
+  "example": "Prova un esempio",
+  "invalidFrames": "Inserisci un numero intero di fotogrammi da 0 a {max}.",
+  "invalidTimecode": "Usa {format} con ore da 00 a 23, minuti e secondi da 00 a 59 e fotogrammi da 00 a {max}.",
+  "wrongSeparator": "Usa il separatore della modalità selezionata. Il formato è {format}.",
+  "skippedTimecode": "La numerazione drop-frame salta questo valore. Il prossimo timecode valido è {next}.",
+  "copy": "Copia",
+  "copied": "Copiato",
+  "copyFailed": "Impossibile copiare. Seleziona e copia il risultato manualmente."
+}

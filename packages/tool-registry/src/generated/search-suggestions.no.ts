@@ -3293,6 +3293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-zone-converter",
   },
   {
+    category: "video",
+    name: "SMPTE-tidskodekalkulator",
+    slug: "timecode-calculator",
+  },
+  {
     category: "time",
     name: "Nedtelling",
     slug: "timer",
