@@ -1,0 +1,17 @@
+{
+  "from": "Coordinate di partenza",
+  "to": "Coordinate convertite",
+  "latitude": "Latitudine",
+  "longitude": "Longitudine",
+  "swap": "Scambia i sistemi di coordinate",
+  "example": "Carica l’esempio di Pechino",
+  "copy": "Copia latitudine e longitudine",
+  "copied": "Copiato",
+  "inputHelp": "Inserisci le coordinate di un punto nella Cina continentale in gradi decimali.",
+  "invalid": "Inserisci una latitudine tra −90 e 90 e una longitudine tra −180 e 180.",
+  "outside": "Questo punto si trova fuori dall’area approssimativa della Cina continentale coperta dal convertitore.",
+  "about": "Quando convertire le coordinate tra WGS84 e GCJ-02",
+  "workflow": "Usa WGS84 per i rilevamenti GPS e i dati GIS. Converti in GCJ-02 per posizionare il punto su una mappa della Cina continentale che usa quel sistema, come AMap. Converti nella direzione opposta per usare un punto GCJ-02 con dati WGS84. Controlla l’ordine delle coordinate quando le incolli in un’altra applicazione.",
+  "accuracy": "Copertura e precisione",
+  "accuracyDetails": "La trasformazione è approssimativa. Il convertitore usa il perimetro fornito da Natural Earth per verificare se un punto si trova nella Cina continentale. Vicino ai confini o alla costa, il risultato può differire da quello del fornitore della mappa. Le coordinate vengono elaborate nel browser."
+}

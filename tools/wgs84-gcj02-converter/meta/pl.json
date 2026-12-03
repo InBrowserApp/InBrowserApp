@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter współrzędnych WGS84 ↔ GCJ‑02",
+  "description": "Przelicz szerokość i długość geograficzną w stopniach dziesiętnych między współrzędnymi GPS w WGS84 a układem GCJ-02, którego AMap używa w Chinach kontynentalnych. Zmień kierunek i skopiuj wynik."
+}

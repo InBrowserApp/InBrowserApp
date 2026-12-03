@@ -1,0 +1,17 @@
+{
+  "from": "Coordonnées saisies",
+  "to": "Coordonnées converties",
+  "latitude": "Latitude",
+  "longitude": "Longitude",
+  "swap": "Inverser les systèmes de coordonnées",
+  "example": "Charger l’exemple de Pékin",
+  "copy": "Copier la latitude et la longitude",
+  "copied": "Copié",
+  "inputHelp": "Saisissez les coordonnées d’un point en Chine continentale en degrés décimaux.",
+  "invalid": "Saisissez une latitude comprise entre −90 et 90 et une longitude comprise entre −180 et 180.",
+  "outside": "Ce point se situe hors de la zone approximative de Chine continentale couverte par le convertisseur.",
+  "about": "Quand convertir des coordonnées entre WGS84 et GCJ-02",
+  "workflow": "Utilisez WGS84 pour les relevés GPS et les données SIG. Passez à GCJ-02 pour placer le point sur une carte de Chine continentale qui utilise ce système, comme AMap. Dans l’autre sens, la conversion permet d’utiliser un point GCJ-02 avec des données WGS84. Vérifiez l’ordre des coordonnées lorsque vous les collez dans une autre application.",
+  "accuracy": "Couverture et précision",
+  "accuracyDetails": "La transformation est approximative. Le convertisseur s’appuie sur le contour fourni par Natural Earth pour vérifier qu’un point se situe en Chine continentale. Près des frontières ou du littoral, le résultat peut différer de celui du fournisseur de la carte. Les coordonnées sont traitées dans votre navigateur."
+}

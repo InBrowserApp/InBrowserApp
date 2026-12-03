@@ -971,6 +971,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "webcam-test": () => import("@tool/webcam-test/page"),
   "wedding-seating-chart-maker": () =>
     import("@tool/wedding-seating-chart-maker/page"),
+  "wgs84-gcj02-converter": () => import("@tool/wgs84-gcj02-converter/page"),
   "whatsapp-chat-viewer": () => import("@tool/whatsapp-chat-viewer/page"),
   "whirlpool-hash-text-or-file": () =>
     import("@tool/whirlpool-hash-text-or-file/page"),

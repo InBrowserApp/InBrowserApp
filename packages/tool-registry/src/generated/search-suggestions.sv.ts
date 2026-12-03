@@ -3888,6 +3888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wedding-seating-chart-maker",
   },
   {
+    category: "geo",
+    name: "Koordinatomvandlare för WGS84 och GCJ‑02",
+    slug: "wgs84-gcj02-converter",
+  },
+  {
     category: "document",
     name: "Chattvisare för WhatsApp",
     slug: "whatsapp-chat-viewer",

@@ -1,0 +1,17 @@
+{
+  "from": "Input coordinates",
+  "to": "Converted coordinates",
+  "latitude": "Latitude",
+  "longitude": "Longitude",
+  "swap": "Swap coordinate systems",
+  "example": "Load Beijing example",
+  "copy": "Copy latitude, longitude",
+  "copied": "Copied",
+  "inputHelp": "Enter decimal degrees for a location in mainland China.",
+  "invalid": "Enter a latitude from −90 to 90 and a longitude from −180 to 180.",
+  "outside": "This location is outside the converter’s approximate mainland China coverage.",
+  "about": "When to convert WGS84 and GCJ-02 coordinates",
+  "workflow": "Use WGS84 for GPS readings and GIS data. Convert to GCJ-02 to place the point on a mainland China map that uses GCJ-02, such as AMap. Convert in the other direction to use a GCJ-02 point with WGS84 data. Check the coordinate order when pasting into another application.",
+  "accuracy": "Coverage and accuracy",
+  "accuracyDetails": "The converter uses an approximate transformation and the Natural Earth outline to check whether a point falls within mainland China. Results near the border or coast can differ from a map provider’s result. Your coordinates are processed in your browser."
+}

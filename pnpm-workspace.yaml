@@ -17,6 +17,7 @@ catalog:
   "@typfolio/verapdf-wasm": 0.1.0
   rork-plist: 0.7.0
   warcio: 2.4.12
+  gcoord: 1.0.8
   geotiff: 3.0.5
   gdal3.js: 2.8.1
   fit-file-parser: 6.2.10

@@ -1,0 +1,4 @@
+{
+  "name": "Koordinatenumrechner für WGS84 ↔ GCJ‑02",
+  "description": "Rechne Breiten- und Längengrade in Dezimalgrad zwischen WGS84-GPS-Koordinaten und GCJ-02 um. AMap verwendet GCJ-02 in Festlandchina. Wechsle die Umrechnungsrichtung und kopiere das Ergebnis."
+}

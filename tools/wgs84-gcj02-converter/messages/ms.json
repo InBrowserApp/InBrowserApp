@@ -1,0 +1,17 @@
+{
+  "from": "Koordinat input",
+  "to": "Koordinat yang ditukar",
+  "latitude": "Latitud",
+  "longitude": "Longitud",
+  "swap": "Tukar sistem koordinat",
+  "example": "Muatkan contoh Beijing",
+  "copy": "Salin latitud, longitud",
+  "copied": "Disalin",
+  "inputHelp": "Masukkan koordinat dalam darjah perpuluhan bagi lokasi di tanah besar China.",
+  "invalid": "Masukkan latitud dari −90 hingga 90 dan longitud dari −180 hingga 180.",
+  "outside": "Lokasi ini di luar anggaran kawasan liputan penukar di tanah besar China.",
+  "about": "Bila perlu menukar koordinat WGS84 dan GCJ-02",
+  "workflow": "Gunakan WGS84 untuk bacaan GPS dan data GIS. Tukar kepada GCJ-02 untuk meletakkan titik pada peta tanah besar China yang menggunakan sistem ini, seperti AMap. Tukar arah penukaran untuk menggunakan titik GCJ-02 dengan data WGS84. Semak susunan koordinat sebelum menampal hasil ke aplikasi lain.",
+  "accuracy": "Liputan dan ketepatan",
+  "accuracyDetails": "Penukar menggunakan transformasi anggaran dan garis sempadan daripada Natural Earth untuk menyemak sama ada titik itu berada di tanah besar China. Hasil berhampiran sempadan atau pesisir pantai mungkin berbeza daripada hasil penyedia peta. Koordinat anda diproses dalam pelayar."
+}

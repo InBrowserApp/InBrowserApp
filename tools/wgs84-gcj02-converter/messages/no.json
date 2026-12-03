@@ -1,0 +1,17 @@
+{
+  "from": "Inndata",
+  "to": "Omregnede koordinater",
+  "latitude": "Breddegrad",
+  "longitude": "Lengdegrad",
+  "swap": "Bytt om koordinatsystemene",
+  "example": "Last inn et eksempel fra Beijing",
+  "copy": "Kopier breddegrad, lengdegrad",
+  "copied": "Kopiert",
+  "inputHelp": "Oppgi koordinatene for et sted på det kinesiske fastlandet i desimalgrader.",
+  "invalid": "Oppgi en breddegrad fra −90 til 90 og en lengdegrad fra −180 til 180.",
+  "outside": "Stedet ligger utenfor det omtrentlige dekningsområdet på det kinesiske fastlandet.",
+  "about": "Når du bør regne om mellom WGS84 og GCJ-02",
+  "workflow": "Bruk WGS84 for GPS-avlesninger og GIS-data. Regn om til GCJ-02 for å plassere punktet på et kart over det kinesiske fastlandet som bruker GCJ-02, for eksempel AMap. Regn om den andre veien for å bruke et GCJ-02-punkt med WGS84-data. Sjekk rekkefølgen på koordinatene når du limer dem inn i en annen app.",
+  "accuracy": "Dekning og nøyaktighet",
+  "accuracyDetails": "Omregningen er omtrentlig. Grensene fra Natural Earth brukes til å avgjøre om et punkt ligger på det kinesiske fastlandet. Nær grensen eller kysten kan resultatet avvike fra kartleverandørens resultat. Koordinatene behandles i nettleseren din."
+}

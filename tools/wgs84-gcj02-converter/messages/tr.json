@@ -1,0 +1,17 @@
+{
+  "from": "Giriş koordinatları",
+  "to": "Dönüştürülen koordinatlar",
+  "latitude": "Enlem",
+  "longitude": "Boylam",
+  "swap": "Koordinat sistemlerinin yerini değiştir",
+  "example": "Pekin örneğini yükle",
+  "copy": "Önce enlemi, sonra boylamı kopyala",
+  "copied": "Kopyalandı",
+  "inputHelp": "Çin anakarasındaki bir konumun koordinatlarını ondalık derece cinsinden girin.",
+  "invalid": "−90 ile 90 arasında bir enlem ve −180 ile 180 arasında bir boylam girin.",
+  "outside": "Bu konum, dönüştürücünün Çin anakarasındaki yaklaşık kapsama alanının dışında.",
+  "about": "WGS84 ve GCJ-02 koordinatları ne zaman dönüştürülür?",
+  "workflow": "GPS ölçümleri ve CBS verileri için WGS84 kullanın. Bir noktayı AMap gibi GCJ-02 kullanan bir Çin anakarası haritasında göstermek için GCJ-02’ye dönüştürün. Bir GCJ-02 noktasını WGS84 verileriyle kullanmak için ters yönde dönüştürün. Başka bir uygulamaya yapıştırırken koordinat sırasını kontrol edin.",
+  "accuracy": "Kapsam ve doğruluk",
+  "accuracyDetails": "Dönüştürücü yaklaşık bir dönüşüm uygular ve noktanın Çin anakarası içinde kalıp kalmadığını Natural Earth sınır verileriyle kontrol eder. Sınıra veya kıyıya yakın noktalarda sonuç, harita sağlayıcısının verdiği değerden farklı olabilir. Koordinatlar tarayıcınızda işlenir."
+}
