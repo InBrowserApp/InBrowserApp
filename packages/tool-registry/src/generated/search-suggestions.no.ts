@@ -1304,6 +1304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Vis skriftfil",
+    slug: "font-file-viewer",
+  },
+  {
+    category: "web",
     name: "Sjekk tegndekningen i en skrift",
     slug: "font-glyph-checker",
   },

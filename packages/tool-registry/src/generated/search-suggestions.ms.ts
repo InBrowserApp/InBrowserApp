@@ -1304,6 +1304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Pemapar Fail Fon",
+    slug: "font-file-viewer",
+  },
+  {
+    category: "web",
     name: "Semak Liputan Aksara Fon",
     slug: "font-glyph-checker",
   },

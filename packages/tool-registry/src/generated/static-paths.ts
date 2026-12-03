@@ -23922,6 +23922,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "font-file-viewer",
+    language: "ar",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "de",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "en",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "es",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "fr",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "he",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "hi",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "id",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "it",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "ja",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "ko",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "ms",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "nl",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "no",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "pl",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "pt",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "ru",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "sv",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "th",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "tr",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "vi",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "font-glyph-checker",
     language: "ar",
   },

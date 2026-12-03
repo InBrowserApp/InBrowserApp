@@ -267,6 +267,7 @@
     "@tool/floppy-disk-image-viewer": "workspace:*",
     "@tool/focal-length-simulator": "workspace:*",
     "@tool/folder-compare": "workspace:*",
+    "@tool/font-file-viewer": "workspace:*",
     "@tool/font-glyph-checker": "workspace:*",
     "@tool/font-subset-generator": "workspace:*",
     "@tool/font-to-woff2": "workspace:*",

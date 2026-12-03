@@ -1304,6 +1304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Visionneuse de fichiers de police",
+    slug: "font-file-viewer",
+  },
+  {
+    category: "web",
     name: "Vérifier la couverture d’une police",
     slug: "font-glyph-checker",
   },

@@ -1304,6 +1304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Trình xem tệp phông chữ",
+    slug: "font-file-viewer",
+  },
+  {
+    category: "web",
     name: "Kiểm tra ký tự thiếu trong phông chữ",
     slug: "font-glyph-checker",
   },
