@@ -1,4 +1,4 @@
-import Papa from "papaparse"
+import Papa, { type ParseResult } from "papaparse"
 
 export const requiredFiles = [
   "routes.txt",
@@ -72,11 +72,13 @@ function rows(text = "") {
 }
 
 function readRows(text = "", addRow: (row: Row) => void) {
-  Papa.parse<Row>(text, {
+  // The string streamer also supports the chunk options used by file inputs.
+  const options = {
     ...csvOptions,
     chunkSize: 512 * 1024,
-    chunk: ({ data }) => data.forEach(addRow),
-  })
+    chunk: ({ data }: ParseResult<Row>) => data.forEach(addRow),
+  }
+  Papa.parse<Row>(text, options)
 }
 
 function coordinate(lon = "", lat = ""): Position | undefined {
