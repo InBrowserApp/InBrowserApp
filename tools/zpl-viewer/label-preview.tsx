@@ -67,7 +67,7 @@ export function LabelPreview({
           <img
             src={url}
             alt={messages.labelPreview}
-            className="max-h-112 max-w-full object-contain shadow-sm outline outline-border [image-rendering:pixelated]"
+            className="max-h-112 max-w-full object-contain shadow-sm outline outline-border"
           />
         ) : (
           <div className="grid justify-items-center gap-2 px-4 text-center text-sm text-muted-foreground">

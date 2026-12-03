@@ -179,8 +179,9 @@ export default function ZplViewer({
           <Textarea
             id={sourceId}
             dir="ltr"
+            wrap="off"
             spellCheck={false}
-            className="min-h-46 resize-y font-mono"
+            className="[field-sizing:fixed] h-40 min-h-32 resize-y font-mono sm:h-72"
             value={source}
             placeholder={messages.placeholder}
             disabled={busy !== null}
