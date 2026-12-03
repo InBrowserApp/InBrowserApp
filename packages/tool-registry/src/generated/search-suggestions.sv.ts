@@ -2534,6 +2534,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Exportera PDF-formulär till Excel",
+    slug: "pdf-form-to-excel",
+  },
+  {
+    category: "pdf",
     name: "Extrahera bilder från PDF",
     slug: "pdf-image-extractor",
   },

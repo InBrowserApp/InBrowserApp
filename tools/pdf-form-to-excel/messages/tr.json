@@ -1,0 +1,23 @@
+{
+  "choose": "PDF formlarını seç",
+  "add": "PDF ekle",
+  "drop": "Doldurulmuş PDF formlarını buraya sürükleyip bırakın",
+  "local": "PDF dosyalarınız tarayıcınızda kalır.",
+  "files": "Dosyalar ({count})",
+  "remove": "{name} dosyasını kaldır",
+  "read": "Okunuyor…",
+  "ready": "Hazır",
+  "noFields": "Desteklenen form alanı yok",
+  "xfa": "XFA formu",
+  "unreadable": "Bu PDF okunamadı. Dosyanın parola olmadan açılıp açılmadığını kontrol edin.",
+  "preview": "Çalışma kitabı önizlemesi",
+  "dimensions": "Satır sayısı {rows} · Form alanı sayısı {fields}",
+  "previewLimit": "Önizlemede ilk {rows} satır ve ilk {fields} form alanı gösterilir. İndirilen dosya tablonun tamamını içerir.",
+  "source": "Kaynak dosya",
+  "checked": "İşaretli",
+  "unchecked": "İşaretsiz",
+  "download": "Excel dosyasını indir (.xlsx)",
+  "exporting": "Çalışma kitabı oluşturuluyor…",
+  "exportError": "Çalışma kitabı oluşturulamadı. Yeniden indirmeyi deneyin.",
+  "excelLimit": "Bir yanıtın uzunluğu veya tablonun boyutu Excel sınırlarını aşıyor. Çok uzun alanları kontrol edin veya bir seferde daha az dosya aktarın."
+}

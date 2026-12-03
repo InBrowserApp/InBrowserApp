@@ -1,0 +1,4 @@
+{
+  "name": "Exporter des formulaires PDF vers Excel",
+  "description": "Exportez les données de plusieurs formulaires PDF remplis dans un seul classeur Excel (.xlsx). Vérifiez les réponses dans un aperçu, avec une ligne par PDF et une colonne par champ."
+}

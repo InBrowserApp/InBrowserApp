@@ -2534,6 +2534,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "將 PDF 表單資料匯出至 Excel",
+    slug: "pdf-form-to-excel",
+  },
+  {
+    category: "pdf",
     name: "從 PDF 擷取圖片",
     slug: "pdf-image-extractor",
   },

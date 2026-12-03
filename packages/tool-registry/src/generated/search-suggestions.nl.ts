@@ -2534,6 +2534,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF-formulieren naar Excel",
+    slug: "pdf-form-to-excel",
+  },
+  {
+    category: "pdf",
     name: "Afbeeldingen uit PDF halen",
     slug: "pdf-image-extractor",
   },

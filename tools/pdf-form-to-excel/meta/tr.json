@@ -1,0 +1,4 @@
+{
+  "name": "PDF Formlarını Excel’e Aktarma",
+  "description": "Birden çok doldurulmuş PDF formundaki verileri tek bir Excel çalışma kitabına (.xlsx) aktarın. Her PDF için bir satır, her alan için bir sütun olacak şekilde yanıtları yan yana inceleyin."
+}

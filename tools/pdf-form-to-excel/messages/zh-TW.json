@@ -1,0 +1,23 @@
+{
+  "choose": "選擇 PDF 表單",
+  "add": "新增 PDF",
+  "drop": "將已填寫的 PDF 表單拖放到這裡",
+  "local": "PDF 檔案會留在你的瀏覽器中。",
+  "files": "檔案（{count}）",
+  "remove": "移除 {name}",
+  "read": "讀取中…",
+  "ready": "已就緒",
+  "noFields": "沒有支援的表單欄位",
+  "xfa": "XFA 表單",
+  "unreadable": "無法讀取此 PDF。請確認檔案能否不輸入密碼直接開啟。",
+  "preview": "活頁簿預覽",
+  "dimensions": "列數：{rows} · 表單欄位：{fields}",
+  "previewLimit": "預覽顯示前 {rows} 列和前 {fields} 個表單欄位。下載的檔案包含完整表格。",
+  "source": "來源檔案",
+  "checked": "已勾選",
+  "unchecked": "未勾選",
+  "download": "下載 Excel（.xlsx）",
+  "exporting": "正在建立活頁簿…",
+  "exportError": "無法建立活頁簿。請再試一次下載。",
+  "excelLimit": "某筆回覆或整個表格超出 Excel 的限制。請檢查是否有過長的欄位，或減少一次處理的檔案數量。"
+}

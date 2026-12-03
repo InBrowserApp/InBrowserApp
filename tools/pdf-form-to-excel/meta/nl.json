@@ -1,0 +1,4 @@
+{
+  "name": "PDF-formulieren naar Excel",
+  "description": "Exporteer gegevens uit meerdere ingevulde PDF-formulieren naar één Excel-werkmap (.xlsx). Bekijk de antwoorden naast elkaar, met één rij per PDF en één kolom per veld."
+}

@@ -2534,6 +2534,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "ส่งออกข้อมูลแบบฟอร์ม PDF เป็น Excel",
+    slug: "pdf-form-to-excel",
+  },
+  {
+    category: "pdf",
     name: "แยกรูปภาพจาก PDF",
     slug: "pdf-image-extractor",
   },

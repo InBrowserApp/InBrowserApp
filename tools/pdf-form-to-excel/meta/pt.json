@@ -1,0 +1,4 @@
+{
+  "name": "Exportar formulários PDF para Excel",
+  "description": "Exporte os dados de vários formulários PDF preenchidos para uma única pasta de trabalho do Excel (.xlsx). Confira as respostas na prévia, com uma linha por PDF e uma coluna por campo."
+}

@@ -1,0 +1,23 @@
+{
+  "choose": "Elegir formularios PDF",
+  "add": "Añadir PDF",
+  "drop": "Arrastra y suelta aquí los formularios PDF rellenados",
+  "local": "Tus PDF permanecen en tu navegador.",
+  "files": "Archivos ({count})",
+  "remove": "Quitar {name}",
+  "read": "Leyendo…",
+  "ready": "Listo",
+  "noFields": "Sin campos de formulario compatibles",
+  "xfa": "Formulario XFA",
+  "unreadable": "No se pudo leer este PDF. Comprueba si se abre sin contraseña.",
+  "preview": "Vista previa del libro",
+  "dimensions": "Filas ({rows}) · Campos del formulario ({fields})",
+  "previewLimit": "La vista previa muestra las primeras {rows} filas y los primeros {fields} campos. La descarga incluye toda la tabla.",
+  "source": "Archivo de origen",
+  "checked": "Marcada",
+  "unchecked": "Sin marcar",
+  "download": "Descargar archivo de Excel (.xlsx)",
+  "exporting": "Creando el libro…",
+  "exportError": "No se pudo crear el libro. Intenta descargarlo de nuevo.",
+  "excelLimit": "Una respuesta o la tabla supera los límites de Excel. Comprueba si hay campos muy largos o exporta menos archivos a la vez."
+}

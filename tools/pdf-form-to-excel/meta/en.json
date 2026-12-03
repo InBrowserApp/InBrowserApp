@@ -1,0 +1,4 @@
+{
+  "name": "PDF Forms to Excel",
+  "description": "Export data from multiple filled PDF forms to one Excel workbook (.xlsx). Preview the responses side by side, with one row per PDF and one column per field."
+}

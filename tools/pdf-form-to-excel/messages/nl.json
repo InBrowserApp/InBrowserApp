@@ -1,0 +1,23 @@
+{
+  "choose": "PDF-formulieren kiezen",
+  "add": "PDF’s toevoegen",
+  "drop": "Sleep ingevulde PDF-formulieren hierheen",
+  "local": "Je PDF’s blijven in je browser.",
+  "files": "Bestanden ({count})",
+  "remove": "{name} verwijderen",
+  "read": "Bezig met lezen…",
+  "ready": "Gereed",
+  "noFields": "Geen ondersteunde formuliervelden",
+  "xfa": "XFA-formulier",
+  "unreadable": "Deze PDF kon niet worden gelezen. Controleer of je het bestand zonder wachtwoord kunt openen.",
+  "preview": "Voorbeeld van de werkmap",
+  "dimensions": "Rijen: {rows} · Formuliervelden: {fields}",
+  "previewLimit": "Het voorbeeld toont de eerste {rows} rijen en {fields} formuliervelden. De download bevat de volledige tabel.",
+  "source": "Bronbestand",
+  "checked": "Aangevinkt",
+  "unchecked": "Niet aangevinkt",
+  "download": "Excel-bestand downloaden (.xlsx)",
+  "exporting": "Werkmap maken…",
+  "exportError": "De werkmap kon niet worden gemaakt. Probeer opnieuw te downloaden.",
+  "excelLimit": "Een antwoord of de tabel overschrijdt de limieten van Excel. Controleer op erg lange veldwaarden of probeer minder bestanden tegelijk."
+}

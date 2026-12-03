@@ -1,0 +1,4 @@
+{
+  "name": "將 PDF 表單資料匯出至 Excel",
+  "description": "將多份已填寫 PDF 表單的資料匯出至同一個 Excel 活頁簿（.xlsx）。並排預覽各份回覆：每份 PDF 一列，每個欄位一欄。"
+}

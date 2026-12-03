@@ -1,0 +1,23 @@
+{
+  "choose": "Välj PDF-formulär",
+  "add": "Lägg till PDF-filer",
+  "drop": "Dra och släpp ifyllda PDF-formulär här",
+  "local": "PDF-filerna stannar i din webbläsare.",
+  "files": "Filer ({count})",
+  "remove": "Ta bort {name}",
+  "read": "Läser in …",
+  "ready": "Klar",
+  "noFields": "Inga formulärfält som stöds",
+  "xfa": "XFA-formulär",
+  "unreadable": "PDF-filen gick inte att läsa. Kontrollera att den går att öppna utan lösenord.",
+  "preview": "Förhandsgranskning av arbetsboken",
+  "dimensions": "Rader: {rows} · Formulärfält: {fields}",
+  "previewLimit": "Förhandsgranskningen visar de första {rows} raderna och {fields} formulärfälten. Den nedladdade filen innehåller hela tabellen.",
+  "source": "Källfil",
+  "checked": "Markerad",
+  "unchecked": "Avmarkerad",
+  "download": "Ladda ner Excel-fil (.xlsx)",
+  "exporting": "Skapar arbetsbok …",
+  "exportError": "Arbetsboken kunde inte skapas. Försök ladda ner den igen.",
+  "excelLimit": "Ett svar eller tabellen överskrider gränserna i Excel. Kontrollera om något fält innehåller ett mycket långt svar eller exportera färre filer åt gången."
+}

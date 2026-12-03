@@ -2534,6 +2534,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Eksporter PDF-skjemaer til Excel",
+    slug: "pdf-form-to-excel",
+  },
+  {
+    category: "pdf",
     name: "Trekk ut bilder fra PDF",
     slug: "pdf-image-extractor",
   },

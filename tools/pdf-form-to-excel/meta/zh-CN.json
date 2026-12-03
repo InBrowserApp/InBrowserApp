@@ -1,0 +1,4 @@
+{
+  "name": "PDF 表单数据导出到 Excel",
+  "description": "将多份已填写 PDF 表单的数据导出到一个 Excel 工作簿（.xlsx）。并排预览各份回复：每份 PDF 占一行，每个字段占一列。"
+}

@@ -1,0 +1,23 @@
+{
+  "choose": "Choisir des formulaires PDF",
+  "add": "Ajouter des PDF",
+  "drop": "Glissez-déposez ici vos formulaires PDF remplis",
+  "local": "Vos PDF restent dans votre navigateur.",
+  "files": "Fichiers ({count})",
+  "remove": "Retirer {name}",
+  "read": "Lecture en cours…",
+  "ready": "Prêt",
+  "noFields": "Aucun champ de formulaire pris en charge",
+  "xfa": "Formulaire XFA",
+  "unreadable": "Impossible de lire ce PDF. Vérifiez qu’il s’ouvre sans mot de passe.",
+  "preview": "Aperçu du classeur",
+  "dimensions": "Lignes ({rows}) · Champs du formulaire ({fields})",
+  "previewLimit": "L’aperçu affiche les premières lignes ({rows}) et les premiers champs ({fields}). Le fichier téléchargé contient tout le tableau.",
+  "source": "Fichier source",
+  "checked": "Cochée",
+  "unchecked": "Non cochée",
+  "download": "Télécharger le fichier Excel (.xlsx)",
+  "exporting": "Création du classeur…",
+  "exportError": "Impossible de créer le classeur. Réessayez de le télécharger.",
+  "excelLimit": "Une réponse ou le tableau dépasse les limites d’Excel. Repérez les champs très longs ou exportez moins de fichiers à la fois."
+}

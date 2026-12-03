@@ -2534,6 +2534,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "ייצוא טופסי PDF ל־Excel",
+    slug: "pdf-form-to-excel",
+  },
+  {
+    category: "pdf",
     name: "חילוץ תמונות מ־PDF",
     slug: "pdf-image-extractor",
   },

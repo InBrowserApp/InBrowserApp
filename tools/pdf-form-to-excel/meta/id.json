@@ -1,0 +1,4 @@
+{
+  "name": "Ekspor Data Formulir PDF ke Excel",
+  "description": "Ekspor data dari beberapa formulir PDF yang sudah diisi ke satu buku kerja Excel (.xlsx). Tinjau jawaban berdampingan, dengan satu baris per PDF dan satu kolom per bidang."
+}

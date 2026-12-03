@@ -1,0 +1,23 @@
+{
+  "choose": "Escolher formulários PDF",
+  "add": "Adicionar PDFs",
+  "drop": "Arraste e solte aqui os formulários PDF preenchidos",
+  "local": "Seus PDFs ficam no navegador.",
+  "files": "Arquivos ({count})",
+  "remove": "Remover {name}",
+  "read": "Lendo…",
+  "ready": "Pronto",
+  "noFields": "Nenhum campo de formulário compatível",
+  "xfa": "Formulário XFA",
+  "unreadable": "Não foi possível ler este PDF. Confira se ele abre sem senha.",
+  "preview": "Prévia da pasta de trabalho",
+  "dimensions": "Linhas ({rows}) · Campos do formulário ({fields})",
+  "previewLimit": "A prévia mostra as primeiras linhas ({rows}) e os primeiros campos ({fields}). O arquivo baixado contém a tabela completa.",
+  "source": "Arquivo de origem",
+  "checked": "Marcada",
+  "unchecked": "Desmarcada",
+  "download": "Baixar arquivo do Excel (.xlsx)",
+  "exporting": "Criando a pasta de trabalho…",
+  "exportError": "Não foi possível criar a pasta de trabalho. Tente baixá-la novamente.",
+  "excelLimit": "Uma resposta ou a tabela ultrapassa os limites do Excel. Confira se há campos muito longos ou exporte menos arquivos por vez."
+}

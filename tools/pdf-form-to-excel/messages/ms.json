@@ -1,0 +1,23 @@
+{
+  "choose": "Pilih borang PDF",
+  "add": "Tambah PDF",
+  "drop": "Seret dan lepaskan borang PDF yang telah diisi di sini",
+  "local": "Fail PDF anda kekal dalam pelayar.",
+  "files": "Fail ({count})",
+  "remove": "Buang {name}",
+  "read": "Sedang membaca…",
+  "ready": "Sedia",
+  "noFields": "Tiada medan borang yang disokong",
+  "xfa": "Borang XFA",
+  "unreadable": "PDF ini tidak dapat dibaca. Semak sama ada fail boleh dibuka tanpa kata laluan.",
+  "preview": "Pratonton buku kerja",
+  "dimensions": "{rows} baris · {fields} medan borang",
+  "previewLimit": "Pratonton menunjukkan {rows} baris dan {fields} medan borang yang pertama. Fail muat turun mengandungi seluruh jadual.",
+  "source": "Fail sumber",
+  "checked": "Ditandakan",
+  "unchecked": "Tidak ditandakan",
+  "download": "Muat turun Excel (.xlsx)",
+  "exporting": "Buku kerja sedang disediakan…",
+  "exportError": "Buku kerja tidak dapat dicipta. Cuba muat turun sekali lagi.",
+  "excelLimit": "Salah satu jawapan atau jadual melebihi had Excel. Semak medan yang sangat panjang atau cuba eksport lebih sedikit fail sekali gus."
+}

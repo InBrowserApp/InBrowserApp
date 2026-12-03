@@ -1,0 +1,23 @@
+{
+  "choose": "Seleziona moduli PDF",
+  "add": "Aggiungi PDF",
+  "drop": "Trascina qui i moduli PDF compilati",
+  "local": "I PDF restano nel browser.",
+  "files": "File ({count})",
+  "remove": "Rimuovi {name}",
+  "read": "Lettura in corso…",
+  "ready": "Pronto",
+  "noFields": "Nessun campo del modulo supportato",
+  "xfa": "Modulo XFA",
+  "unreadable": "Impossibile leggere il PDF. Verifica che si apra senza password.",
+  "preview": "Anteprima della cartella di lavoro",
+  "dimensions": "Righe ({rows}) · Campi del modulo ({fields})",
+  "previewLimit": "L’anteprima mostra le prime {rows} righe e i primi {fields} campi. Il file scaricato contiene l’intera tabella.",
+  "source": "File di origine",
+  "checked": "Selezionata",
+  "unchecked": "Non selezionata",
+  "download": "Scarica il file Excel (.xlsx)",
+  "exporting": "Creazione della cartella di lavoro…",
+  "exportError": "Impossibile creare la cartella di lavoro. Riprova a scaricarla.",
+  "excelLimit": "Una risposta o la tabella supera i limiti di Excel. Controlla se ci sono campi molto lunghi o esporta meno file alla volta."
+}

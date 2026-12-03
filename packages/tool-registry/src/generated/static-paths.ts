@@ -46554,6 +46554,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pdf-form-to-excel",
+    language: "ar",
+  },
+  {
+    slug: "pdf-form-to-excel",
+    language: "de",
+  },
+  {
+    slug: "pdf-form-to-excel",
+    language: "en",
+  },
+  {
+    slug: "pdf-form-to-excel",
+    language: "es",
+  },
+  {
+    slug: "pdf-form-to-excel",
+    language: "fr",
+  },
+  {
+    slug: "pdf-form-to-excel",
+    language: "he",
+  },
+  {
+    slug: "pdf-form-to-excel",
+    language: "hi",
+  },
+  {
+    slug: "pdf-form-to-excel",
+    language: "id",
+  },
+  {
+    slug: "pdf-form-to-excel",
+    language: "it",
+  },
+  {
+    slug: "pdf-form-to-excel",
+    language: "ja",
+  },
+  {
+    slug: "pdf-form-to-excel",
+    language: "ko",
+  },
+  {
+    slug: "pdf-form-to-excel",
+    language: "ms",
+  },
+  {
+    slug: "pdf-form-to-excel",
+    language: "nl",
+  },
+  {
+    slug: "pdf-form-to-excel",
+    language: "no",
+  },
+  {
+    slug: "pdf-form-to-excel",
+    language: "pl",
+  },
+  {
+    slug: "pdf-form-to-excel",
+    language: "pt",
+  },
+  {
+    slug: "pdf-form-to-excel",
+    language: "ru",
+  },
+  {
+    slug: "pdf-form-to-excel",
+    language: "sv",
+  },
+  {
+    slug: "pdf-form-to-excel",
+    language: "th",
+  },
+  {
+    slug: "pdf-form-to-excel",
+    language: "tr",
+  },
+  {
+    slug: "pdf-form-to-excel",
+    language: "vi",
+  },
+  {
+    slug: "pdf-form-to-excel",
+    language: "zh-CN",
+  },
+  {
+    slug: "pdf-form-to-excel",
+    language: "zh-TW",
+  },
+  {
     slug: "pdf-image-extractor",
     language: "ar",
   },

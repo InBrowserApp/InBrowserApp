@@ -1,0 +1,23 @@
+{
+  "choose": "Chọn biểu mẫu PDF",
+  "add": "Thêm tệp PDF",
+  "drop": "Kéo và thả các biểu mẫu PDF đã điền vào đây",
+  "local": "Tệp PDF của bạn chỉ được xử lý trong trình duyệt.",
+  "files": "Tệp ({count})",
+  "remove": "Bỏ {name} khỏi danh sách",
+  "read": "Đang đọc…",
+  "ready": "Sẵn sàng",
+  "noFields": "Không có trường biểu mẫu được hỗ trợ",
+  "xfa": "Biểu mẫu XFA",
+  "unreadable": "Không đọc được tệp PDF này. Hãy kiểm tra xem bạn có thể mở tệp mà không cần mật khẩu không.",
+  "preview": "Xem trước tệp Excel",
+  "dimensions": "{rows} hàng · {fields} trường biểu mẫu",
+  "previewLimit": "Bản xem trước hiển thị {rows} hàng và {fields} trường biểu mẫu đầu tiên. Tệp tải xuống chứa toàn bộ bảng.",
+  "source": "Tệp nguồn",
+  "checked": "Đã đánh dấu",
+  "unchecked": "Chưa đánh dấu",
+  "download": "Tải tệp Excel (.xlsx)",
+  "exporting": "Đang tạo tệp Excel…",
+  "exportError": "Không tạo được tệp Excel. Hãy thử tải xuống lại.",
+  "excelLimit": "Một câu trả lời hoặc cả bảng vượt quá giới hạn của Excel. Hãy kiểm tra các trường có nội dung quá dài hoặc thử xuất ít tệp hơn mỗi lần."
+}

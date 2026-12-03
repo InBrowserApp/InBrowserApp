@@ -2534,6 +2534,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Dane z formularzy PDF do Excela",
+    slug: "pdf-form-to-excel",
+  },
+  {
+    category: "pdf",
     name: "Wyodrębnianie obrazów z PDF",
     slug: "pdf-image-extractor",
   },

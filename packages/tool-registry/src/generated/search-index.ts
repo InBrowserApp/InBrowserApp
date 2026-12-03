@@ -64969,6 +64969,130 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pdf-form-to-excel",
+    category: "pdf",
+    secondaryCategories: ["spreadsheet"],
+    icon: "table-2",
+    tags: ["pdf", "forms", "acroform", "batch", "extract", "excel", "xlsx"],
+    locales: {
+      ar: {
+        name: "تصدير نماذج PDF إلى Excel",
+        description:
+          "صدّر بيانات عدة نماذج PDF معبأة إلى مصنف Excel واحد (.xlsx). عاين الإجابات جنبًا إلى جنب، في صف لكل ملف PDF وعمود لكل حقل.",
+      },
+      de: {
+        name: "PDF-Formulare nach Excel exportieren",
+        description:
+          "Exportiere Daten aus mehreren ausgefüllten PDF-Formularen in eine Excel-Arbeitsmappe (.xlsx). Vergleiche die Antworten in der Vorschau, mit einer Zeile pro PDF und einer Spalte pro Feld.",
+      },
+      en: {
+        name: "PDF Forms to Excel",
+        description:
+          "Export data from multiple filled PDF forms to one Excel workbook (.xlsx). Preview the responses side by side, with one row per PDF and one column per field.",
+      },
+      es: {
+        name: "Exportar formularios PDF a Excel",
+        description:
+          "Exporta los datos de varios formularios PDF rellenados a un único libro de Excel (.xlsx). Revisa las respuestas en una vista previa con una fila por PDF y una columna por campo.",
+      },
+      fr: {
+        name: "Exporter des formulaires PDF vers Excel",
+        description:
+          "Exportez les données de plusieurs formulaires PDF remplis dans un seul classeur Excel (.xlsx). Vérifiez les réponses dans un aperçu, avec une ligne par PDF et une colonne par champ.",
+      },
+      he: {
+        name: "ייצוא טופסי PDF ל־Excel",
+        description:
+          "ייצאו נתונים מכמה טופסי PDF שמולאו לחוברת עבודה אחת של Excel (.xlsx). בדקו את התשובות זו לצד זו בתצוגה מקדימה, עם שורה לכל קובץ PDF ועמודה לכל שדה.",
+      },
+      hi: {
+        name: "PDF फ़ॉर्म से Excel में डेटा",
+        description:
+          "कई भरे हुए PDF फ़ॉर्म का डेटा एक Excel वर्कबुक (.xlsx) में निर्यात करें। प्रीव्यू में हर PDF के लिए एक पंक्ति और हर फ़ील्ड के लिए एक कॉलम में जवाब देखें।",
+      },
+      id: {
+        name: "Ekspor Data Formulir PDF ke Excel",
+        description:
+          "Ekspor data dari beberapa formulir PDF yang sudah diisi ke satu buku kerja Excel (.xlsx). Tinjau jawaban berdampingan, dengan satu baris per PDF dan satu kolom per bidang.",
+      },
+      it: {
+        name: "Esporta moduli PDF in Excel",
+        description:
+          "Esporta i dati di più moduli PDF compilati in un’unica cartella di lavoro Excel (.xlsx). Controlla le risposte nell’anteprima, con una riga per PDF e una colonna per campo.",
+      },
+      ja: {
+        name: "PDFフォームをExcelに",
+        description:
+          "入力済みの複数のPDFフォームからデータを1つのExcelブック（.xlsx）に書き出します。PDFごとに1行、フィールドごとに1列として回答を並べて確認できます。",
+      },
+      ko: {
+        name: "PDF 양식 데이터를 Excel로",
+        description:
+          "작성된 여러 PDF 양식의 데이터를 하나의 Excel 통합 문서(.xlsx)로 내보냅니다. PDF마다 한 행, 필드마다 한 열로 응답을 나란히 미리 볼 수 있습니다.",
+      },
+      ms: {
+        name: "Eksport Data Borang PDF ke Excel",
+        description:
+          "Eksport data daripada beberapa borang PDF yang telah diisi ke satu buku kerja Excel (.xlsx). Pratonton jawapan dengan satu baris bagi setiap PDF dan satu lajur bagi setiap medan.",
+      },
+      nl: {
+        name: "PDF-formulieren naar Excel",
+        description:
+          "Exporteer gegevens uit meerdere ingevulde PDF-formulieren naar één Excel-werkmap (.xlsx). Bekijk de antwoorden naast elkaar, met één rij per PDF en één kolom per veld.",
+      },
+      no: {
+        name: "Eksporter PDF-skjemaer til Excel",
+        description:
+          "Eksporter data fra flere utfylte PDF-skjemaer til én Excel-arbeidsbok (.xlsx). Se svarene side om side, med én rad per PDF-fil og én kolonne per felt.",
+      },
+      pl: {
+        name: "Dane z formularzy PDF do Excela",
+        description:
+          "Wyeksportuj dane z wielu wypełnionych formularzy PDF do jednego skoroszytu Excela (.xlsx). Zobacz odpowiedzi obok siebie, po jednym wierszu na plik PDF i jednej kolumnie na pole.",
+      },
+      pt: {
+        name: "Exportar formulários PDF para Excel",
+        description:
+          "Exporte os dados de vários formulários PDF preenchidos para uma única pasta de trabalho do Excel (.xlsx). Confira as respostas na prévia, com uma linha por PDF e uma coluna por campo.",
+      },
+      ru: {
+        name: "Данные из PDF-форм в Excel",
+        description:
+          "Выгрузите данные из нескольких заполненных PDF-форм в одну книгу Excel (.xlsx). Сравните ответы в таблице, где каждому PDF соответствует строка, а каждому полю — столбец.",
+      },
+      sv: {
+        name: "Exportera PDF-formulär till Excel",
+        description:
+          "Exportera uppgifter från flera ifyllda PDF-formulär till en Excel-arbetsbok (.xlsx). Granska svaren sida vid sida, med en rad per PDF-fil och en kolumn per fält.",
+      },
+      th: {
+        name: "ส่งออกข้อมูลแบบฟอร์ม PDF เป็น Excel",
+        description:
+          "รวมข้อมูลจากแบบฟอร์ม PDF ที่กรอกแล้วหลายไฟล์ไว้ในไฟล์ Excel (.xlsx) ไฟล์เดียว ดูตัวอย่างคำตอบได้ โดยแต่ละ PDF อยู่หนึ่งแถวและแต่ละช่องกรอกอยู่หนึ่งคอลัมน์",
+      },
+      tr: {
+        name: "PDF Formlarını Excel’e Aktarma",
+        description:
+          "Birden çok doldurulmuş PDF formundaki verileri tek bir Excel çalışma kitabına (.xlsx) aktarın. Her PDF için bir satır, her alan için bir sütun olacak şekilde yanıtları yan yana inceleyin.",
+      },
+      vi: {
+        name: "Xuất dữ liệu biểu mẫu PDF sang Excel",
+        description:
+          "Xuất dữ liệu từ nhiều biểu mẫu PDF đã điền vào một tệp Excel (.xlsx). Xem trước các câu trả lời, với mỗi tệp PDF một hàng và mỗi trường một cột.",
+      },
+      "zh-CN": {
+        name: "PDF 表单数据导出到 Excel",
+        description:
+          "将多份已填写 PDF 表单的数据导出到一个 Excel 工作簿（.xlsx）。并排预览各份回复：每份 PDF 占一行，每个字段占一列。",
+      },
+      "zh-TW": {
+        name: "將 PDF 表單資料匯出至 Excel",
+        description:
+          "將多份已填寫 PDF 表單的資料匯出至同一個 Excel 活頁簿（.xlsx）。並排預覽各份回覆：每份 PDF 一列，每個欄位一欄。",
+      },
+    },
+  },
+  {
     slug: "pdf-image-extractor",
     category: "pdf",
     secondaryCategories: ["image"],

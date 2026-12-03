@@ -2534,6 +2534,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDFフォームをExcelに",
+    slug: "pdf-form-to-excel",
+  },
+  {
+    category: "pdf",
     name: "PDFから画像を抽出",
     slug: "pdf-image-extractor",
   },

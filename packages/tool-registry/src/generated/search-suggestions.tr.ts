@@ -2534,6 +2534,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF Formlarını Excel’e Aktarma",
+    slug: "pdf-form-to-excel",
+  },
+  {
+    category: "pdf",
     name: "PDF'den Görüntü Çıkarma",
     slug: "pdf-image-extractor",
   },
