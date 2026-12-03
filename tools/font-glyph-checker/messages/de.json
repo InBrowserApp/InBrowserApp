@@ -1,0 +1,22 @@
+{
+  "font": "Schriftdatei",
+  "choose": "Schriftdatei auswählen",
+  "replace": "Schrift ersetzen",
+  "drop": "oder hier ablegen",
+  "text": "Text zur Prüfung",
+  "paste": "Füge den Text ein, den du verwenden möchtest",
+  "sample": "Beispieltext einfügen",
+  "reading": "Schrift wird gelesen …",
+  "invalid": "Die Schrift konnte nicht gelesen werden. Probiere eine TTF-, OTF-, WOFF- oder WOFF2-Datei mit einer Unicode-Zeichentabelle.",
+  "results": "Zeichenabdeckung",
+  "checked": "Verschiedene Zeichen geprüft",
+  "covered": "Vorhandene Zeichen",
+  "missing": "Fehlende Zeichen",
+  "allCovered": "Die Schrift deckt alle geprüften Zeichen ab.",
+  "noCharacters": "Gib einen Text mit sichtbaren Zeichen ein.",
+  "occurrences": "Vorkommen",
+  "copy": "Fehlende Zeichen kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren nicht möglich",
+  "showMore": "Mehr anzeigen"
+}

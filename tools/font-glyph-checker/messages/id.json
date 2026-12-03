@@ -1,0 +1,22 @@
+{
+  "font": "File font",
+  "choose": "Pilih file font",
+  "replace": "Ganti font",
+  "drop": "atau letakkan di sini",
+  "text": "Teks yang diperiksa",
+  "paste": "Tempel teks yang akan Anda pakai",
+  "sample": "Sisipkan teks contoh",
+  "reading": "Membaca font…",
+  "invalid": "Font ini tidak dapat dibaca. Coba file TTF, OTF, WOFF, atau WOFF2 dengan peta karakter Unicode.",
+  "results": "Cakupan karakter",
+  "checked": "Karakter unik yang diperiksa",
+  "covered": "Tersedia",
+  "missing": "Karakter yang tidak tersedia",
+  "allCovered": "Font ini mendukung semua karakter yang diperiksa.",
+  "noCharacters": "Masukkan teks dengan karakter yang terlihat untuk diperiksa.",
+  "occurrences": "Jumlah kemunculan",
+  "copy": "Salin karakter yang tidak tersedia",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "showMore": "Tampilkan lagi"
+}

@@ -1,0 +1,22 @@
+{
+  "font": "字体文件",
+  "choose": "选择字体文件",
+  "replace": "替换字体",
+  "drop": "或将文件拖放到此处",
+  "text": "待检查文本",
+  "paste": "粘贴你计划使用的文本",
+  "sample": "插入示例文本",
+  "reading": "正在读取字体…",
+  "invalid": "无法读取此字体。请尝试包含 Unicode 字符映射的 TTF、OTF、WOFF 或 WOFF2 文件。",
+  "results": "字符覆盖情况",
+  "checked": "已检查的不重复字符",
+  "covered": "已覆盖",
+  "missing": "缺失字符",
+  "allCovered": "字体覆盖了所有已检查的字符。",
+  "noCharacters": "请输入包含可见字符的文本进行检查。",
+  "occurrences": "出现次数",
+  "copy": "复制缺失字符",
+  "copied": "已复制",
+  "copyFailed": "无法复制",
+  "showMore": "显示更多"
+}

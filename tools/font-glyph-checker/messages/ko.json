@@ -1,0 +1,22 @@
+{
+  "font": "글꼴 파일",
+  "choose": "글꼴 파일 선택",
+  "replace": "글꼴 바꾸기",
+  "drop": "또는 여기에 파일 놓기",
+  "text": "확인할 텍스트",
+  "paste": "사용할 텍스트를 붙여넣으세요",
+  "sample": "샘플 텍스트 삽입",
+  "reading": "글꼴을 읽는 중…",
+  "invalid": "이 글꼴을 읽을 수 없습니다. 유니코드 문자 맵이 있는 TTF, OTF, WOFF 또는 WOFF2 파일을 사용해 보세요.",
+  "results": "문자 지원 범위",
+  "checked": "확인한 고유 문자 수",
+  "covered": "지원됨",
+  "missing": "누락된 문자",
+  "allCovered": "글꼴이 확인한 모든 문자를 지원합니다.",
+  "noCharacters": "확인할 수 있는 표시 문자가 포함된 텍스트를 입력하세요.",
+  "occurrences": "출현 횟수",
+  "copy": "누락된 문자 복사",
+  "copied": "복사됨",
+  "copyFailed": "복사할 수 없음",
+  "showMore": "더 보기"
+}

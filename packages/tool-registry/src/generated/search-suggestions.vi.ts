@@ -1224,6 +1224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Kiểm tra ký tự thiếu trong phông chữ",
+    slug: "font-glyph-checker",
+  },
+  {
+    category: "web",
     name: "Trình tạo tập con phông chữ",
     slug: "font-subset-generator",
   },

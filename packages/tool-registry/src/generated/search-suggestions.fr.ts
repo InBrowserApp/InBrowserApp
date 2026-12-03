@@ -1224,6 +1224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Vérifier la couverture d’une police",
+    slug: "font-glyph-checker",
+  },
+  {
+    category: "web",
     name: "Générateur de sous-ensembles de polices",
     slug: "font-subset-generator",
   },

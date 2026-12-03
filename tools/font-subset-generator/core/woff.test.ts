@@ -1,7 +1,7 @@
 // @vitest-environment node
 import { readFileSync } from "node:fs"
 import { describe, expect, it } from "vitest"
-import { decodeWoff } from "./woff"
+import { decodeWoff } from "@workspace/font-data/decode"
 import { readFont } from "./font"
 
 const fixture = () =>

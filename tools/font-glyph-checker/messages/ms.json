@@ -1,0 +1,22 @@
+{
+  "font": "Fail fon",
+  "choose": "Pilih fail fon",
+  "replace": "Ganti fon",
+  "drop": "atau lepaskan di sini",
+  "text": "Teks untuk disemak",
+  "paste": "Tampal teks yang akan anda gunakan",
+  "sample": "Sisipkan teks contoh",
+  "reading": "Membaca fon…",
+  "invalid": "Fon ini tidak dapat dibaca. Cuba fail TTF, OTF, WOFF atau WOFF2 yang mempunyai peta aksara Unicode.",
+  "results": "Liputan aksara",
+  "checked": "Aksara unik yang disemak",
+  "covered": "Disokong",
+  "missing": "Aksara yang tiada",
+  "allCovered": "Fon ini menyokong semua aksara yang disemak.",
+  "noCharacters": "Masukkan teks yang mengandungi aksara yang boleh dilihat untuk disemak.",
+  "occurrences": "Bilangan kemunculan",
+  "copy": "Salin aksara yang tiada",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin",
+  "showMore": "Tunjukkan lagi"
+}

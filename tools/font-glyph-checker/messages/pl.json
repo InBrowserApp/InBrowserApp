@@ -1,0 +1,22 @@
+{
+  "font": "Plik fontu",
+  "choose": "Wybierz plik fontu",
+  "replace": "Zmień font",
+  "drop": "lub upuść go tutaj",
+  "text": "Tekst do sprawdzenia",
+  "paste": "Wklej tekst, którego chcesz użyć",
+  "sample": "Wstaw przykładowy tekst",
+  "reading": "Odczytywanie fontu…",
+  "invalid": "Nie udało się odczytać fontu. Wypróbuj plik TTF, OTF, WOFF lub WOFF2 z tablicą odwzorowania znaków Unicode.",
+  "results": "Obsługa znaków",
+  "checked": "Sprawdzone unikalne znaki",
+  "covered": "Obsługiwane",
+  "missing": "Brakujące znaki",
+  "allCovered": "Font obsługuje wszystkie sprawdzone znaki.",
+  "noCharacters": "Wpisz tekst zawierający widoczne znaki.",
+  "occurrences": "Wystąpienia",
+  "copy": "Kopiuj brakujące znaki",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować",
+  "showMore": "Pokaż więcej"
+}

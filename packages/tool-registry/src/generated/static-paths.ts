@@ -22450,6 +22450,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "font-glyph-checker",
+    language: "ar",
+  },
+  {
+    slug: "font-glyph-checker",
+    language: "de",
+  },
+  {
+    slug: "font-glyph-checker",
+    language: "en",
+  },
+  {
+    slug: "font-glyph-checker",
+    language: "es",
+  },
+  {
+    slug: "font-glyph-checker",
+    language: "fr",
+  },
+  {
+    slug: "font-glyph-checker",
+    language: "he",
+  },
+  {
+    slug: "font-glyph-checker",
+    language: "hi",
+  },
+  {
+    slug: "font-glyph-checker",
+    language: "id",
+  },
+  {
+    slug: "font-glyph-checker",
+    language: "it",
+  },
+  {
+    slug: "font-glyph-checker",
+    language: "ja",
+  },
+  {
+    slug: "font-glyph-checker",
+    language: "ko",
+  },
+  {
+    slug: "font-glyph-checker",
+    language: "ms",
+  },
+  {
+    slug: "font-glyph-checker",
+    language: "nl",
+  },
+  {
+    slug: "font-glyph-checker",
+    language: "no",
+  },
+  {
+    slug: "font-glyph-checker",
+    language: "pl",
+  },
+  {
+    slug: "font-glyph-checker",
+    language: "pt",
+  },
+  {
+    slug: "font-glyph-checker",
+    language: "ru",
+  },
+  {
+    slug: "font-glyph-checker",
+    language: "sv",
+  },
+  {
+    slug: "font-glyph-checker",
+    language: "th",
+  },
+  {
+    slug: "font-glyph-checker",
+    language: "tr",
+  },
+  {
+    slug: "font-glyph-checker",
+    language: "vi",
+  },
+  {
+    slug: "font-glyph-checker",
+    language: "zh-CN",
+  },
+  {
+    slug: "font-glyph-checker",
+    language: "zh-TW",
+  },
+  {
     slug: "font-subset-generator",
     language: "ar",
   },

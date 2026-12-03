@@ -1,0 +1,14 @@
+{
+  "name": "@workspace/font-data",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/font.ts",
+    "./decode": "./src/decode.ts"
+  },
+  "dependencies": {
+    "fflate": "catalog:",
+    "woff2-encoder": "catalog:"
+  }
+}

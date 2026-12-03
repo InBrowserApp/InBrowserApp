@@ -1224,6 +1224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Schrift auf fehlende Zeichen prüfen",
+    slug: "font-glyph-checker",
+  },
+  {
+    category: "web",
     name: "Generator für Schrift-Teilmengen",
     slug: "font-subset-generator",
   },

@@ -31438,6 +31438,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "font-glyph-checker",
+    category: "web",
+    icon: "scan-text",
+    tags: [
+      "font",
+      "glyph",
+      "coverage",
+      "missing",
+      "unicode",
+      "cjk",
+      "typography",
+    ],
+    locales: {
+      ar: {
+        name: "فحص المحارف الناقصة في الخط",
+        description:
+          "افحص الخط باستخدام نصك الفعلي للعثور على المحارف الصينية ومحارف كانا اليابانية والرموز الناقصة. يدعم صيغ TTF وOTF وWOFF وWOFF2.",
+      },
+      de: {
+        name: "Schrift auf fehlende Zeichen prüfen",
+        description:
+          "Prüfe mit deinem eigenen Text, welche chinesischen Schriftzeichen, japanischen Kana und Symbole in einer Schrift fehlen. Unterstützt TTF, OTF, WOFF und WOFF2.",
+      },
+      en: {
+        name: "Font Glyph Coverage Checker",
+        description:
+          "Check a font against your actual text to find missing Chinese characters, Japanese kana, and symbols. Supports TTF, OTF, WOFF, and WOFF2.",
+      },
+      es: {
+        name: "Detectar caracteres que faltan en una fuente",
+        description:
+          "Comprueba una fuente con tu texto final y detecta caracteres chinos, kanas japoneses y símbolos que falten. Admite TTF, OTF, WOFF y WOFF2.",
+      },
+      fr: {
+        name: "Vérifier la couverture d’une police",
+        description:
+          "Testez votre police avec le texte final pour repérer les caractères chinois, les kanas japonais et les symboles manquants. Formats TTF, OTF, WOFF et WOFF2.",
+      },
+      he: {
+        name: "בדיקת תווים חסרים בגופן",
+        description:
+          "בדקו את הגופן מול הטקסט שתשתמשו בו כדי למצוא תווים סיניים, תווי קאנה יפניים וסמלים שחסרים בו. תמיכה בפורמטים TTF, OTF, WOFF ו־WOFF2.",
+      },
+      hi: {
+        name: "फ़ॉन्ट में अनुपलब्ध वर्णों की जाँच",
+        description:
+          "अपने असली पाठ की मदद से पता लगाएँ कि फ़ॉन्ट में कौन-से चीनी वर्ण, जापानी काना या चिह्न उपलब्ध नहीं हैं। TTF, OTF, WOFF और WOFF2 समर्थित हैं।",
+      },
+      id: {
+        name: "Periksa Cakupan Karakter Font",
+        description:
+          "Periksa font dengan teks yang akan Anda pakai untuk menemukan aksara Tionghoa, kana Jepang, dan simbol yang tidak tersedia. Mendukung TTF, OTF, WOFF, dan WOFF2.",
+      },
+      it: {
+        name: "Trovare i caratteri mancanti in un font",
+        description:
+          "Verifica un font con il testo che intendi usare per trovare caratteri cinesi, kana giapponesi e simboli mancanti. Supporta TTF, OTF, WOFF e WOFF2.",
+      },
+      ja: {
+        name: "フォントの不足文字チェック",
+        description:
+          "実際に使うテキストでフォントを調べ、表示できない漢字、かな、記号を見つけます。TTF、OTF、WOFF、WOFF2に対応。",
+      },
+      ko: {
+        name: "글꼴 누락 문자 확인",
+        description:
+          "실제 사용할 텍스트로 글꼴을 확인해 누락된 한자, 일본어 가나, 기호를 찾습니다. TTF, OTF, WOFF, WOFF2를 지원합니다.",
+      },
+      ms: {
+        name: "Semak Liputan Aksara Fon",
+        description:
+          "Semak fon dengan teks yang akan anda gunakan untuk mencari aksara Cina, kana Jepun dan simbol yang tiada. Menyokong TTF, OTF, WOFF dan WOFF2.",
+      },
+      nl: {
+        name: "Lettertype controleren op ontbrekende tekens",
+        description:
+          "Controleer je lettertype met de tekst die je wilt gebruiken. Vind ontbrekende Chinese tekens, Japanse kana en symbolen. Ondersteunt TTF, OTF, WOFF en WOFF2.",
+      },
+      no: {
+        name: "Sjekk tegndekningen i en skrift",
+        description:
+          "Sjekk hvilke kinesiske tegn, japanske kana og symboler i teksten din som mangler i skriften. Støtter TTF, OTF, WOFF og WOFF2.",
+      },
+      pl: {
+        name: "Sprawdź, których znaków brakuje w foncie",
+        description:
+          "Sprawdź font na własnym tekście i znajdź brakujące znaki chińskie, japońską kanę lub symbole. Obsługiwane formaty to TTF, OTF, WOFF i WOFF2.",
+      },
+      pt: {
+        name: "Encontrar caracteres ausentes em uma fonte",
+        description:
+          "Teste uma fonte com seu texto final para encontrar caracteres chineses, kana japoneses e símbolos ausentes. Compatível com TTF, OTF, WOFF e WOFF2.",
+      },
+      ru: {
+        name: "Проверка недостающих символов в шрифте",
+        description:
+          "Проверьте, каких китайских иероглифов, знаков японской каны и других символов из вашего текста не хватает в шрифте. Поддерживаются TTF, OTF, WOFF и WOFF2.",
+      },
+      sv: {
+        name: "Hitta tecken som saknas i ett typsnitt",
+        description:
+          "Testa ett typsnitt med din slutliga text för att hitta kinesiska tecken, japanska kana och symboler som saknas. Stöder TTF, OTF, WOFF och WOFF2.",
+      },
+      th: {
+        name: "ตรวจสอบอักขระที่ฟอนต์รองรับ",
+        description:
+          "ตรวจสอบฟอนต์ด้วยข้อความที่จะใช้จริงเพื่อหาตัวอักษรจีน คานะญี่ปุ่น และสัญลักษณ์ที่ฟอนต์ไม่มี รองรับ TTF, OTF, WOFF และ WOFF2",
+      },
+      tr: {
+        name: "Yazı Tipinde Eksik Karakterleri Bul",
+        description:
+          "Metninizdeki Çince karakterlerden, Japonca kana işaretlerinden ve simgelerden hangilerinin yazı tipinde eksik olduğunu bulun. TTF, OTF, WOFF ve WOFF2 desteklenir.",
+      },
+      vi: {
+        name: "Kiểm tra ký tự thiếu trong phông chữ",
+        description:
+          "Dùng văn bản thực tế để tìm chữ Hán, kana tiếng Nhật và ký hiệu còn thiếu trong phông chữ. Hỗ trợ TTF, OTF, WOFF và WOFF2.",
+      },
+      "zh-CN": {
+        name: "字体缺字检测",
+        description:
+          "用实际文本检查字体，找出缺失的汉字、日文假名和符号。支持 TTF、OTF、WOFF 和 WOFF2。",
+      },
+      "zh-TW": {
+        name: "字型缺字檢查",
+        description:
+          "用實際文字檢查字型，找出缺少的漢字、日文假名和符號。支援 TTF、OTF、WOFF 和 WOFF2。",
+      },
+    },
+  },
+  {
     slug: "font-subset-generator",
     category: "web",
     icon: "case-sensitive",

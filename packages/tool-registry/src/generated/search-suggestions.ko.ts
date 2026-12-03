@@ -1224,6 +1224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "글꼴 누락 문자 확인",
+    slug: "font-glyph-checker",
+  },
+  {
+    category: "web",
     name: "글꼴 서브셋 생성기",
     slug: "font-subset-generator",
   },

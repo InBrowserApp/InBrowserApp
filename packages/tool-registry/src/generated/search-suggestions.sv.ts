@@ -1224,6 +1224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Hitta tecken som saknas i ett typsnitt",
+    slug: "font-glyph-checker",
+  },
+  {
+    category: "web",
     name: "Generator för teckensnittsdelmängder",
     slug: "font-subset-generator",
   },

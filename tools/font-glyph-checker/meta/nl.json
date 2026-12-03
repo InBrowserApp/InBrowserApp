@@ -1,0 +1,4 @@
+{
+  "name": "Lettertype controleren op ontbrekende tekens",
+  "description": "Controleer je lettertype met de tekst die je wilt gebruiken. Vind ontbrekende Chinese tekens, Japanse kana en symbolen. Ondersteunt TTF, OTF, WOFF en WOFF2."
+}

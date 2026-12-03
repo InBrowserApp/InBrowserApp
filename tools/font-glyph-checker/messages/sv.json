@@ -1,0 +1,22 @@
+{
+  "font": "Typsnittsfil",
+  "choose": "Välj typsnittsfil",
+  "replace": "Byt typsnitt",
+  "drop": "eller släpp den här",
+  "text": "Text att kontrollera",
+  "paste": "Klistra in texten du ska använda",
+  "sample": "Infoga exempeltext",
+  "reading": "Läser typsnitt…",
+  "invalid": "Det gick inte att läsa typsnittet. Prova en TTF-, OTF-, WOFF- eller WOFF2-fil med en Unicode-teckentabell.",
+  "results": "Teckentäckning",
+  "checked": "Unika tecken kontrollerade",
+  "covered": "Tecken som finns",
+  "missing": "Tecken som saknas",
+  "allCovered": "Typsnittet täcker alla kontrollerade tecken.",
+  "noCharacters": "Ange en text med synliga tecken.",
+  "occurrences": "Förekomster",
+  "copy": "Kopiera tecken som saknas",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera",
+  "showMore": "Visa fler"
+}

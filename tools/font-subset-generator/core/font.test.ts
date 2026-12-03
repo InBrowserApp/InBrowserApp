@@ -1,7 +1,8 @@
 // @vitest-environment node
 import { readFileSync } from "node:fs"
 import { describe, expect, it } from "vitest"
-import { fontKind, readFont } from "./font"
+import { fontKind } from "@workspace/font-data"
+import { readFont } from "./font"
 
 function font(name = "static.ttf") {
   return new Uint8Array(

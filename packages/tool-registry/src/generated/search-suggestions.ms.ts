@@ -1224,6 +1224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Semak Liputan Aksara Fon",
+    slug: "font-glyph-checker",
+  },
+  {
+    category: "web",
     name: "Penjana Subset Fon",
     slug: "font-subset-generator",
   },

@@ -1224,6 +1224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "फ़ॉन्ट में अनुपलब्ध वर्णों की जाँच",
+    slug: "font-glyph-checker",
+  },
+  {
+    category: "web",
     name: "फ़ॉन्ट सबसेट जनरेटर",
     slug: "font-subset-generator",
   },

@@ -1,0 +1,22 @@
+{
+  "font": "字型檔案",
+  "choose": "選擇字型檔案",
+  "replace": "更換字型",
+  "drop": "或將檔案拖放到這裡",
+  "text": "待檢查文字",
+  "paste": "貼上你打算使用的文字",
+  "sample": "插入範例文字",
+  "reading": "正在讀取字型…",
+  "invalid": "無法讀取此字型。請嘗試包含 Unicode 字元對應表的 TTF、OTF、WOFF 或 WOFF2 檔案。",
+  "results": "字元涵蓋情況",
+  "checked": "已檢查的不重複字元",
+  "covered": "已涵蓋",
+  "missing": "缺少的字元",
+  "allCovered": "字型涵蓋所有已檢查的字元。",
+  "noCharacters": "請輸入包含可見字元的文字進行檢查。",
+  "occurrences": "出現次數",
+  "copy": "複製缺少的字元",
+  "copied": "已複製",
+  "copyFailed": "無法複製",
+  "showMore": "顯示更多"
+}

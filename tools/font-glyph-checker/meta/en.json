@@ -1,0 +1,4 @@
+{
+  "name": "Font Glyph Coverage Checker",
+  "description": "Check a font against your actual text to find missing Chinese characters, Japanese kana, and symbols. Supports TTF, OTF, WOFF, and WOFF2."
+}

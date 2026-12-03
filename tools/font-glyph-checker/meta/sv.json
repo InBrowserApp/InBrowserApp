@@ -1,0 +1,4 @@
+{
+  "name": "Hitta tecken som saknas i ett typsnitt",
+  "description": "Testa ett typsnitt med din slutliga text för att hitta kinesiska tecken, japanska kana och symboler som saknas. Stöder TTF, OTF, WOFF och WOFF2."
+}

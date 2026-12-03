@@ -1224,6 +1224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "فحص المحارف الناقصة في الخط",
+    slug: "font-glyph-checker",
+  },
+  {
+    category: "web",
     name: "مولّد مجموعات الخطوط الفرعية",
     slug: "font-subset-generator",
   },

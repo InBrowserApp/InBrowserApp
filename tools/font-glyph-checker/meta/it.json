@@ -1,0 +1,4 @@
+{
+  "name": "Trovare i caratteri mancanti in un font",
+  "description": "Verifica un font con il testo che intendi usare per trovare caratteri cinesi, kana giapponesi e simboli mancanti. Supporta TTF, OTF, WOFF e WOFF2."
+}
