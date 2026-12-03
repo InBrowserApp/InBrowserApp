@@ -44,7 +44,8 @@ function attributes(element: Element | undefined, ...names: string[]) {
 function decodeXml(input: string) {
   if (input.startsWith("<")) return input
 
-  const form = new URLSearchParams(input)
+  // A value copied from decoded form data can contain literal Base64 plus signs.
+  const form = new URLSearchParams(input.replaceAll("+", "%2B"))
   const payload = form.get("SAMLResponse") ?? decodeURIComponent(input)
   const binary = atob(payload)
   return new TextDecoder("utf-8", { fatal: true }).decode(
@@ -54,12 +55,14 @@ function decodeXml(input: string) {
 
 function readAssertion(element: Element): Assertion {
   const conditions = child(element, assertion, "Conditions")
-  const audiences = children(
-    conditions,
-    assertion,
-    "AudienceRestriction"
-  ).flatMap((restriction) =>
-    children(restriction, assertion, "Audience").map(text)
+  const restrictions = children(conditions, assertion, "AudienceRestriction")
+  const audiences = restrictions.map((restriction, index) =>
+    field(
+      restrictions.length === 1
+        ? "Audience"
+        : `AudienceRestriction ${index + 1}`,
+      ...children(restriction, assertion, "Audience").map(text)
+    )
   )
   const subject = child(element, assertion, "Subject")
   const confirmations = children(subject, assertion, "SubjectConfirmation").map(
@@ -78,7 +81,7 @@ function readAssertion(element: Element): Assertion {
   return {
     fields: [
       field("Issuer", text(child(element, assertion, "Issuer"))),
-      field("Audience", ...audiences),
+      ...audiences,
       ...attributes(conditions, "NotBefore", "NotOnOrAfter"),
     ],
     confirmations,

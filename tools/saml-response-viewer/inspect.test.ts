@@ -11,6 +11,7 @@ const ASSERTION = "urn:oasis:names:tc:SAML:2.0:assertion"
 it("extracts the response, audience and both validity windows from real form data", () => {
   const xml = example.replace("alex@example.com", "智@example.com")
   const base64 = Buffer.from(xml).toString("base64")
+  expect(base64).toContain("+")
   const form = new URLSearchParams({ RelayState: "next", SAMLResponse: base64 })
   const report = inspectResponse(form.toString())
 
@@ -32,6 +33,41 @@ it("extracts the response, audience and both validity windows from real form dat
   })
   expect(inspectResponse(base64)).toEqual(report)
   expect(inspectResponse(encodeURIComponent(base64))).toEqual(report)
+  expect(inspectResponse(`RelayState=next&SAMLResponse=${base64}`)).toEqual(
+    report
+  )
+})
+
+it("retains the audiences belonging to each independent restriction", () => {
+  const xml = `<Response xmlns="${PROTOCOL}" xmlns:a="${ASSERTION}">
+    <a:Assertion>
+      <a:Conditions>
+        <a:AudienceRestriction>
+          <a:Audience>https://one.example.com</a:Audience>
+          <a:Audience>https://two.example.com</a:Audience>
+        </a:AudienceRestriction>
+        <a:AudienceRestriction>
+          <a:Audience>https://three.example.com</a:Audience>
+        </a:AudienceRestriction>
+      </a:Conditions>
+    </a:Assertion>
+  </Response>`
+  expect(inspectResponse(xml)).toMatchObject({
+    assertions: [
+      {
+        fields: expect.arrayContaining([
+          {
+            label: "AudienceRestriction 1",
+            values: ["https://one.example.com", "https://two.example.com"],
+          },
+          {
+            label: "AudienceRestriction 2",
+            values: ["https://three.example.com"],
+          },
+        ]),
+      },
+    ],
+  })
 })
 
 it("retains nested status codes and distinguishes an encrypted assertion from plaintext", () => {

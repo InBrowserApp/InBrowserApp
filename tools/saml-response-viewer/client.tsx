@@ -20,7 +20,7 @@ function Fields({ fields }: { fields: Field[] }) {
             key={label}
             className="grid gap-1 py-2.5 sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-3"
           >
-            <dt className="font-mono text-xs font-medium text-muted-foreground">
+            <dt className="font-mono text-xs font-medium wrap-anywhere text-muted-foreground">
               <bdi dir="ltr">{label}</bdi>
             </dt>
             <dd className="space-y-1 font-mono text-sm wrap-anywhere">
@@ -47,6 +47,7 @@ export default function Client({
   const id = useId()
   const [input, setInput] = useState("")
   const [result, setResult] = useState<Inspection>()
+  const canInspect = input.trim().length > 0
   const numberFormat = new Intl.NumberFormat(lang)
   const report = result && !("error" in result) ? result : undefined
   const error = result && "error" in result ? messages[result.error] : undefined
@@ -65,7 +66,7 @@ export default function Client({
               className="grid gap-3"
               onSubmit={(event) => {
                 event.preventDefault()
-                if (input.trim()) setResult(inspectResponse(input))
+                if (canInspect) setResult(inspectResponse(input))
               }}
             >
               <div className="flex flex-wrap items-center justify-between gap-x-2">
@@ -111,7 +112,7 @@ export default function Client({
                 </p>
               ) : null}
               <div className="flex flex-wrap gap-2">
-                <Button type="submit" disabled={!input.trim()}>
+                <Button type="submit" disabled={!canInspect}>
                   <ScanText aria-hidden="true" /> {messages.inspect}
                 </Button>
                 <Button
