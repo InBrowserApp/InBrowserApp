@@ -67,7 +67,11 @@ export async function loadImageSource(file: File): Promise<LoadedImageSource> {
 
 export async function loadStillPhotoSource(
   file: File,
-  formats: readonly ("JPEG" | "PNG" | "WEBP")[] = ["JPEG", "PNG", "WEBP"]
+  formats: readonly ("JPEG" | "PNG" | "WEBP" | "AVIF")[] = [
+    "JPEG",
+    "PNG",
+    "WEBP",
+  ]
 ): Promise<LoadedImageSource> {
   const data = await file.arrayBuffer()
   const bytes = new Uint8Array(data)
@@ -79,10 +83,7 @@ export async function loadStillPhotoSource(
     (bytes[20]! & 2) !== 0
 
   if (
-    (image.format !== "PNG" &&
-      image.format !== "JPEG" &&
-      image.format !== "WEBP") ||
-    !formats.includes(image.format) ||
+    !formats.some((format) => format === image.format) ||
     image.poster ||
     animatedWebp
   ) {

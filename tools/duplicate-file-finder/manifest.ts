@@ -12,5 +12,10 @@ export const tool = defineTool({
     "storage",
     "checksum",
   ],
-  relatedTools: ["file-checksum-verifier", "zip-creator", "archive-viewer"],
+  relatedTools: [
+    "similar-photo-finder",
+    "file-checksum-verifier",
+    "zip-creator",
+    "archive-viewer",
+  ],
 })

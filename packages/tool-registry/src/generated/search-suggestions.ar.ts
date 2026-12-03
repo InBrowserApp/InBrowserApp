@@ -3138,6 +3138,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "significant-figures-calculator",
   },
   {
+    category: "image",
+    name: "البحث عن الصور المتشابهة",
+    slug: "similar-photo-finder",
+  },
+  {
     category: "crypto",
     name: "حساب تجزئة SipHash-128-2-4 للنص أو الملف",
     slug: "siphash-128-2-4-hash-text-or-file",
