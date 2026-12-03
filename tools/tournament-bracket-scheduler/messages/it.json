@@ -1,4 +1,5 @@
 {
+  "printReport": "Stampa / Salva in PDF",
   "format": "Formato del torneo",
   "singleElimination": "Eliminazione diretta",
   "roundRobin": "Girone all’italiana",

@@ -1,4 +1,5 @@
 {
+  "printReport": "Yazdır / PDF olarak kaydet",
   "lineup": "Başlangıç dizilişi",
   "lineupHint": "Oyuncu adlarını veya forma numaralarını başlangıç pozisyonlarına göre girin.",
   "position": "Pozisyon {position}",

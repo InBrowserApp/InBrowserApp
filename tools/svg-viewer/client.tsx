@@ -111,6 +111,7 @@ export default function Client({ messages: m }: { messages: Messages }) {
       {ready && ready.file === file ? (
         <IllustrationView
           key={file.name + file.lastModified}
+          fileName={file.name}
           preview={ready.preview}
           messages={m}
         />

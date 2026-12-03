@@ -1,4 +1,5 @@
 {
+  "printReport": "Imprimir / Guardar como PDF",
   "format": "Formato del torneo",
   "singleElimination": "Eliminación directa",
   "roundRobin": "Todos contra todos",

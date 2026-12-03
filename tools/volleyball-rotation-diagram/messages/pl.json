@@ -1,4 +1,5 @@
 {
+  "printReport": "Drukuj / zapisz jako PDF",
   "lineup": "Ustawienie początkowe",
   "lineupHint": "Wpisz nazwiska lub numery zawodników według kolejności ich pozycji początkowych.",
   "position": "Pozycja {position}",

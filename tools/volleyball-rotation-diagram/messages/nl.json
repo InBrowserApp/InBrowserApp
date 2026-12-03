@@ -1,4 +1,5 @@
 {
+  "printReport": "Afdrukken / Opslaan als PDF",
   "lineup": "Beginopstelling",
   "lineupHint": "Voer namen of rugnummers in de volgorde van de beginposities in.",
   "position": "Positie {position}",

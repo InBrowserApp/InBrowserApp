@@ -1,4 +1,5 @@
 {
+  "printReport": "Drucken / Als PDF speichern",
   "lineup": "Startaufstellung",
   "lineupHint": "Gib Namen oder Rückennummern in der Reihenfolge der Startpositionen ein.",
   "position": "Position {position}",

@@ -1,4 +1,5 @@
 {
+  "printReport": "인쇄 / PDF로 저장",
   "lineup": "선발 라인업",
   "lineupHint": "시작 위치 순서대로 이름이나 등번호를 입력하세요.",
   "position": "{position}번 위치",

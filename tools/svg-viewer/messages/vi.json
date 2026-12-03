@@ -1,4 +1,6 @@
 {
+  "downloadPng": "Tải PNG",
+  "pngError": "Không thể tạo PNG. Hãy thử tải lại.",
   "open": "Mở SVG",
   "replace": "Thay tệp",
   "clear": "Đóng tệp",

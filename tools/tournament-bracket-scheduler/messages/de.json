@@ -1,4 +1,5 @@
 {
+  "printReport": "Drucken / Als PDF speichern",
   "format": "Turnierformat",
   "singleElimination": "Einfaches K.-o.-System",
   "roundRobin": "Jeder gegen jeden",

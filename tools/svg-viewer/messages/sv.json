@@ -1,4 +1,6 @@
 {
+  "downloadPng": "Ladda ned PNG",
+  "pngError": "Det gick inte att skapa PNG-filen. Försök ladda ned den igen.",
   "open": "Öppna SVG",
   "replace": "Byt fil",
   "clear": "Stäng fil",

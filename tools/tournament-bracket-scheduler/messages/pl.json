@@ -1,4 +1,5 @@
 {
+  "printReport": "Drukuj / zapisz jako PDF",
   "format": "Format turnieju",
   "singleElimination": "System pucharowy",
   "roundRobin": "Każdy z każdym",

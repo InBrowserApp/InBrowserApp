@@ -1,4 +1,5 @@
 {
+  "downloadSvg": "Download SVG",
   "mode": "Titration pair",
   "presets": {
     "strongAcid": "Strong acid with strong base",

@@ -1,4 +1,6 @@
 {
+  "downloadPng": "PNG 다운로드",
+  "pngError": "PNG를 만들 수 없습니다. 다시 다운로드해 보세요.",
   "open": "SVG 열기",
   "replace": "파일 바꾸기",
   "clear": "파일 닫기",

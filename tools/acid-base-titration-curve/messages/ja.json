@@ -1,4 +1,5 @@
 {
+  "downloadSvg": "SVG をダウンロード",
   "mode": "滴定の組み合わせ",
   "presets": {
     "strongAcid": "強酸を強塩基で滴定",

@@ -1,4 +1,5 @@
 {
+  "downloadSvg": "下载 SVG",
   "setup": "布光方案",
   "presets": {
     "threePoint": "三点布光",

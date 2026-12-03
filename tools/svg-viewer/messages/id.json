@@ -1,4 +1,6 @@
 {
+  "downloadPng": "Unduh PNG",
+  "pngError": "PNG tidak dapat dibuat. Coba unduh lagi.",
   "open": "Buka SVG",
   "replace": "Ganti file",
   "clear": "Tutup file",

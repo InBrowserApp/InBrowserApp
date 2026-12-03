@@ -1,3 +1,4 @@
+import { PrintReportButton } from "@workspace/ui/components/tool/print-report-button"
 import { useId, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -245,6 +246,19 @@ export default function VolleyballRotationDiagram({
             <LayoutGrid aria-hidden="true" />
             {m.allPng}
           </Button>
+          <PrintReportButton label={m.printReport}>
+            <h1 className="mb-3 text-xl font-semibold">{m.rotations}</h1>
+            <div className="grid grid-cols-2 gap-3 [print-color-adjust:exact] print:[&_li]:min-h-10 print:[&_li]:p-1 print:[&_strong]:overflow-visible print:[&_strong]:wrap-anywhere print:[&_strong]:whitespace-normal">
+              {rotations.map((item) => (
+                <section key={item.number} className="break-inside-avoid">
+                  <h2 className="mb-1 font-semibold">
+                    {m.rotation.replace("{rotation}", String(item.number))}
+                  </h2>
+                  <Court rotation={item} messages={m} />
+                </section>
+              ))}
+            </div>
+          </PrintReportButton>
         </div>
         {error && (
           <p role="alert" className="text-sm text-destructive">

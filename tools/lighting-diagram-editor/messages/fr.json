@@ -1,4 +1,5 @@
 {
+  "downloadSvg": "Télécharger le SVG",
   "setup": "Configuration d’éclairage",
   "presets": {
     "threePoint": "Éclairage à trois points",

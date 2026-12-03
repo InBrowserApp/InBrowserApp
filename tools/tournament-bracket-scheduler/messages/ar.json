@@ -1,4 +1,5 @@
 {
+  "printReport": "طباعة أو حفظ بصيغة PDF",
   "format": "نظام البطولة",
   "singleElimination": "خروج المغلوب",
   "roundRobin": "دوري من دور واحد",

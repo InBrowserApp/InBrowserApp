@@ -1,4 +1,6 @@
 {
+  "downloadPng": "Muat turun PNG",
+  "pngError": "PNG tidak dapat dicipta. Cuba muat turun semula.",
   "open": "Buka SVG",
   "replace": "Ganti fail",
   "clear": "Tutup fail",

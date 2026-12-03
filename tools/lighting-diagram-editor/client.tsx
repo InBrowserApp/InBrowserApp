@@ -117,10 +117,10 @@ export default function LightingDiagramEditor({
     editor.current = null
   }
 
-  async function download() {
+  async function download(format: "png" | "svg" = "png") {
     setExportFailed(false)
     try {
-      await downloadDiagram(boardRef.current!)
+      await downloadDiagram(boardRef.current!, format)
     } catch {
       setExportFailed(true)
     }
@@ -181,6 +181,14 @@ export default function LightingDiagramEditor({
           >
             <Download aria-hidden="true" data-icon="inline-start" />
             {m.download}
+          </Button>
+          <Button
+            type="button"
+            variant="outline"
+            onClick={() => void download("svg")}
+          >
+            <Download data-icon="inline-start" aria-hidden="true" />
+            {m.downloadSvg}
           </Button>
         </div>
       </div>

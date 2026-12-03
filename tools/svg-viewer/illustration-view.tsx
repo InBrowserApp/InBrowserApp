@@ -1,5 +1,6 @@
 import { useEffect, useId, useRef, useState } from "react"
 import { DocumentIconButton } from "@workspace/ui/components/tool/document-icon-button"
+import { SvgPngDownload } from "./png-download"
 import { ZoomInput } from "./zoom-input"
 import { Button } from "@workspace/ui/components/ui/button"
 import {
@@ -22,9 +23,11 @@ const grid = {
 }
 
 export function IllustrationView({
+  fileName,
   preview,
   messages: m,
 }: {
+  fileName: string
   preview: Illustration
   messages: Messages
 }) {
@@ -127,7 +130,13 @@ export function IllustrationView({
             1:1
           </Button>
         </div>
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          <SvgPngDownload
+            url={url}
+            fileName={fileName}
+            disabled={!url || failed || preview.empty}
+            messages={m}
+          />
           <DocumentIconButton
             label={m.reset}
             onClick={() => {

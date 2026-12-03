@@ -1,4 +1,6 @@
 {
+  "downloadPng": "Télécharger le PNG",
+  "pngError": "Impossible de créer le PNG. Réessayez de le télécharger.",
   "open": "Ouvrir un SVG",
   "replace": "Remplacer le fichier",
   "clear": "Fermer le fichier",

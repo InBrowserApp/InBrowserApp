@@ -1,0 +1,25 @@
+.tool-print-report {
+  display: none;
+}
+
+@media print {
+  body:has(> .tool-print-report) > :not(.tool-print-report) {
+    display: none !important;
+  }
+
+  .tool-print-report {
+    display: block;
+    background: white;
+    color: black;
+    color-scheme: light;
+    --background: white;
+    --foreground: #111;
+    --muted: #f4f4f4;
+    --muted-foreground: #444;
+    --border: #ccc;
+  }
+
+  .tool-print-report li {
+    break-inside: avoid;
+  }
+}

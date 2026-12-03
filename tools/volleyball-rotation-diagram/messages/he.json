@@ -1,4 +1,5 @@
 {
+  "printReport": "הדפסה או שמירה כ־PDF",
   "lineup": "מערך פותח",
   "lineupHint": "הזינו שמות או מספרי חולצה לפי סדר עמדות הפתיחה.",
   "position": "עמדה {position}",

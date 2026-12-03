@@ -1,4 +1,5 @@
 {
+  "printReport": "Imprimir / Guardar como PDF",
   "lineup": "Alineación inicial",
   "lineupHint": "Introduce los nombres o dorsales en el orden de las posiciones iniciales.",
   "position": "Posición {position}",

@@ -14,6 +14,7 @@ import { MAX_ENTRANTS, MIN_ENTRANTS, makePlan, readEntrants } from "./core/plan"
 import type { Format, Plan } from "./core/plan"
 import { parseStart, scheduleCsv } from "./export"
 import type { Messages } from "./messages"
+import { PrintPlan } from "./print-plan"
 import { Bracket, Schedule } from "./results"
 import { DEFAULT_TIMING, TimingFields } from "./timing-fields"
 
@@ -212,16 +213,26 @@ export default function TournamentBracketScheduler({
               </strong>
             </p>
           </div>
-          <Button
-            type="submit"
-            form={`${id}-form`}
-            name="download"
-            variant="outline"
-            className="h-auto min-h-9 max-w-full py-2 whitespace-normal"
-          >
-            <Download aria-hidden="true" />
-            {m.exportCsv}
-          </Button>
+          <div className="flex flex-wrap items-center gap-2">
+            <Button
+              type="submit"
+              form={`${id}-form`}
+              name="download"
+              variant="outline"
+              className="h-auto min-h-9 max-w-full py-2 whitespace-normal"
+            >
+              <Download aria-hidden="true" />
+              {m.exportCsv}
+            </Button>
+            <PrintPlan
+              disabled={pending}
+              id={id}
+              lang={lang}
+              messages={m}
+              plan={plan}
+              view={view}
+            />
+          </div>
         </div>
         {pending && (
           <p role="status" className="text-sm text-muted-foreground">
