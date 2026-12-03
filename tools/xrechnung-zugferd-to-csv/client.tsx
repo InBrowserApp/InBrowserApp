@@ -27,9 +27,11 @@ const mobileFields = columns.filter(
 
 function InvoicePreview({
   rows,
+  label,
   messages: m,
 }: {
   rows: Batch["rows"]
+  label: string
   messages: Messages
 }) {
   return (
@@ -67,7 +69,13 @@ function InvoicePreview({
           </div>
         ))}
       </div>
-      <div className="hidden min-w-0 overflow-x-auto rounded-md border lg:block">
+      <div
+        role="region"
+        aria-label={label}
+        // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling of the invoice table.
+        tabIndex={0}
+        className="hidden min-w-0 overflow-x-auto rounded-md border focus-visible:outline-2 focus-visible:outline-ring lg:block"
+      >
         <table className="w-full border-collapse text-sm">
           <thead className="bg-muted/50">
             <tr className="[&>th:first-child]:min-w-36">
@@ -215,6 +223,7 @@ export default function Client({
             {ready && (
               <InvoicePreview
                 rows={batch.rows.slice(0, previewLimit)}
+                label={ready}
                 messages={m}
               />
             )}
