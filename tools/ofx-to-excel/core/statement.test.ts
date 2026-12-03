@@ -82,3 +82,11 @@ it("rejects a malformed second account section rather than exporting only the fi
   )
   expect(() => parseStatement(mixed)).toThrow("Incomplete OFX statement")
 })
+
+it("rejects transactions misplaced outside a list instead of omitting them", () => {
+  const outside = example.replace(
+    "</OFX>",
+    "<CCSTMTRS><BANKTRANLIST></BANKTRANLIST><STMTTRN><TRNAMT>-1</STMTTRN></CCSTMTRS></OFX>"
+  )
+  expect(() => parseStatement(outside)).toThrow("Incomplete OFX statement")
+})

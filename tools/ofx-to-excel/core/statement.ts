@@ -74,6 +74,9 @@ export function parseStatement(input: string): Statement {
     const entries = elements(statement, "BANKTRANLIST").flatMap((list) =>
       elements(list, "STMTTRN")
     )
+    if (entries.length !== elements(statement, "STMTTRN").length) {
+      throw new Error("Incomplete OFX statement")
+    }
     for (const values of entries) {
       const rawDate = field(values, "DTPOSTED")
       const rawAmount = field(values, "TRNAMT")
