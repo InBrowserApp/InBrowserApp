@@ -1,0 +1,4 @@
+{
+  "name": "Google 쇼핑 제품 피드 검사기",
+  "description": "Google Merchant Center용 XML, TSV 또는 CSV 제품 피드에서 누락된 ID, 잘못된 가격이나 재고 및 제품과 이미지 URL 형식 오류를 항목별로 확인합니다."
+}

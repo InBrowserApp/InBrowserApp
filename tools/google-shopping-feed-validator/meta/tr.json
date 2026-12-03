@@ -1,0 +1,4 @@
+{
+  "name": "Google Alışveriş Ürün Feed’i Doğrulayıcısı",
+  "description": "Google Merchant Center için XML, TSV veya CSV ürün feed’ini kontrol edin. Her öğede eksik kimlikleri, geçersiz fiyat veya stok durumu değerlerini ve hatalı ürün ya da görsel URL’lerini bulun."
+}

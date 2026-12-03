@@ -26038,6 +26038,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "google-shopping-feed-validator",
+    language: "ar",
+  },
+  {
+    slug: "google-shopping-feed-validator",
+    language: "de",
+  },
+  {
+    slug: "google-shopping-feed-validator",
+    language: "en",
+  },
+  {
+    slug: "google-shopping-feed-validator",
+    language: "es",
+  },
+  {
+    slug: "google-shopping-feed-validator",
+    language: "fr",
+  },
+  {
+    slug: "google-shopping-feed-validator",
+    language: "he",
+  },
+  {
+    slug: "google-shopping-feed-validator",
+    language: "hi",
+  },
+  {
+    slug: "google-shopping-feed-validator",
+    language: "id",
+  },
+  {
+    slug: "google-shopping-feed-validator",
+    language: "it",
+  },
+  {
+    slug: "google-shopping-feed-validator",
+    language: "ja",
+  },
+  {
+    slug: "google-shopping-feed-validator",
+    language: "ko",
+  },
+  {
+    slug: "google-shopping-feed-validator",
+    language: "ms",
+  },
+  {
+    slug: "google-shopping-feed-validator",
+    language: "nl",
+  },
+  {
+    slug: "google-shopping-feed-validator",
+    language: "no",
+  },
+  {
+    slug: "google-shopping-feed-validator",
+    language: "pl",
+  },
+  {
+    slug: "google-shopping-feed-validator",
+    language: "pt",
+  },
+  {
+    slug: "google-shopping-feed-validator",
+    language: "ru",
+  },
+  {
+    slug: "google-shopping-feed-validator",
+    language: "sv",
+  },
+  {
+    slug: "google-shopping-feed-validator",
+    language: "th",
+  },
+  {
+    slug: "google-shopping-feed-validator",
+    language: "tr",
+  },
+  {
+    slug: "google-shopping-feed-validator",
+    language: "vi",
+  },
+  {
+    slug: "google-shopping-feed-validator",
+    language: "zh-CN",
+  },
+  {
+    slug: "google-shopping-feed-validator",
+    language: "zh-TW",
+  },
+  {
     slug: "gpu-information",
     language: "ar",
   },

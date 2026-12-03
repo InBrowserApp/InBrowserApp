@@ -1,0 +1,4 @@
+{
+  "name": "Google Shopping Feed Validator",
+  "description": "Check an XML, TSV, or CSV product feed for Google Merchant Center. Find missing IDs, invalid prices or availability, and malformed product and image URLs by item."
+}

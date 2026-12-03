@@ -1,0 +1,4 @@
+{
+  "name": "Validering av Google Shopping-feed",
+  "description": "Kontroller en produktfeed i XML, TSV eller CSV for Google Merchant Center. Finn manglende produkt-ID-er, ugyldige priser eller lagerstatuser og feilformaterte produkt- og bilde-URL-er per vare."
+}

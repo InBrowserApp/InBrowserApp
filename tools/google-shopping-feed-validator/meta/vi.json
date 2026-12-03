@@ -1,0 +1,4 @@
+{
+  "name": "Trình kiểm tra nguồn cấp dữ liệu Google Shopping",
+  "description": "Kiểm tra nguồn cấp dữ liệu sản phẩm dạng XML, TSV hoặc CSV dành cho Google Merchant Center. Xác định từng mặt hàng bị thiếu mã, có giá hay trạng thái còn hàng không hợp lệ hoặc có URL sản phẩm hay hình ảnh sai định dạng."
+}

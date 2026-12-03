@@ -37294,6 +37294,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["game-position-editors"],
   },
   {
+    slug: "google-shopping-feed-validator",
+    category: "web",
+    secondaryCategories: ["json"],
+    icon: "file-check",
+    tags: [
+      "Google Shopping feed validator",
+      "Google Merchant Center product data",
+      "product feed checker",
+      "XML feed",
+      "TSV feed",
+      "price and availability",
+    ],
+    locales: {
+      ar: {
+        name: "مدقّق خلاصة المنتجات لـ Google Shopping",
+        description:
+          "افحص خلاصة منتجات بتنسيق XML أو TSV أو CSV لـ Merchant Center من Google. حدّد المنتجات التي ينقصها المعرّف، أو لها أسعار أو حالات توفّر غير صالحة، أو روابط منتجات وصور بتنسيق غير صحيح.",
+      },
+      de: {
+        name: "Google Shopping Feed-Validator",
+        description:
+          "Prüfen Sie einen XML-, TSV- oder CSV-Produktfeed für Google Merchant Center auf fehlende IDs, ungültige Preise oder Verfügbarkeiten sowie fehlerhafte Produkt- und Bild-URLs je Artikel.",
+      },
+      en: {
+        name: "Google Shopping Feed Validator",
+        description:
+          "Check an XML, TSV, or CSV product feed for Google Merchant Center. Find missing IDs, invalid prices or availability, and malformed product and image URLs by item.",
+      },
+      es: {
+        name: "Validador de feeds de Google Shopping",
+        description:
+          "Comprueba un feed de productos XML, TSV o CSV para Google Merchant Center y detecta por artículo ID ausentes, precios o disponibilidades no válidos y URL de producto o imagen mal formadas.",
+      },
+      fr: {
+        name: "Validateur de flux Google Shopping",
+        description:
+          "Vérifiez un flux produit XML, TSV ou CSV pour Google Merchant Center et repérez, article par article, les ID manquants, les prix ou disponibilités incorrects et les URL de produit ou d’image mal formées.",
+      },
+      he: {
+        name: "בודק פידים של מוצרים ל‑Google Shopping",
+        description:
+          "בדקו פיד מוצרים בפורמט XML, TSV או CSV ל‑Google Merchant Center. הבדיקה מציגה לפי מוצר מזהים חסרים, מחירים או נתוני זמינות לא תקינים וקישורים שגויים למוצרים ולתמונות.",
+      },
+      hi: {
+        name: "Google Shopping फ़ीड जाँच टूल",
+        description:
+          "Google Merchant Center के लिए XML, TSV या CSV प्रॉडक्ट फ़ीड जाँचें। पता लगाएँ कि किस आइटम में आईडी नहीं है, कीमत या उपलब्धता गलत है, या प्रॉडक्ट और इमेज के यूआरएल का फ़ॉर्मैट गलत है।",
+      },
+      id: {
+        name: "Validator Feed Google Shopping",
+        description:
+          "Periksa feed produk XML, TSV, atau CSV untuk Google Merchant Center. Temukan ID yang belum diisi, harga atau ketersediaan yang tidak valid, serta URL produk dan gambar yang salah format pada setiap item.",
+      },
+      it: {
+        name: "Validatore di feed per Google Shopping",
+        description:
+          "Controlla un feed prodotto XML, TSV o CSV per Google Merchant Center. Individua per ogni articolo gli ID mancanti, i prezzi o la disponibilità non validi e gli URL di prodotti o immagini formattati male.",
+      },
+      ja: {
+        name: "Google ショッピング商品フィード検証ツール",
+        description:
+          "Google Merchant Center の XML、TSV、CSV 商品フィードをチェックし、ID の欠落、価格や在庫状況の誤り、商品と画像の URL の形式不備を商品ごとに確認します。",
+      },
+      ko: {
+        name: "Google 쇼핑 제품 피드 검사기",
+        description:
+          "Google Merchant Center용 XML, TSV 또는 CSV 제품 피드에서 누락된 ID, 잘못된 가격이나 재고 및 제품과 이미지 URL 형식 오류를 항목별로 확인합니다.",
+      },
+      ms: {
+        name: "Pengesah Suapan Google Shopping",
+        description:
+          "Semak suapan produk XML, TSV atau CSV untuk Google Merchant Center. Kenal pasti ID yang tiada, harga atau status stok yang tidak sah serta URL produk dan imej yang salah format bagi setiap item.",
+      },
+      nl: {
+        name: "Google Shopping-feedvalidator",
+        description:
+          "Controleer een XML-, TSV- of CSV-productfeed voor Google Merchant Center. Vind per artikel ontbrekende ID’s, ongeldige prijzen of beschikbaarheidswaarden en verkeerd opgemaakte product- en afbeeldings-URL’s.",
+      },
+      no: {
+        name: "Validering av Google Shopping-feed",
+        description:
+          "Kontroller en produktfeed i XML, TSV eller CSV for Google Merchant Center. Finn manglende produkt-ID-er, ugyldige priser eller lagerstatuser og feilformaterte produkt- og bilde-URL-er per vare.",
+      },
+      pl: {
+        name: "Walidator pliku produktowego Google Shopping",
+        description:
+          "Sprawdź plik produktowy XML, TSV lub CSV dla Google Merchant Center. Znajdź brakujące identyfikatory, nieprawidłowe ceny i wartości dostępności oraz błędne adresy URL produktów i zdjęć.",
+      },
+      pt: {
+        name: "Validador de feed do Google Shopping",
+        description:
+          "Verifique um feed de produtos XML, TSV ou CSV para o Google Merchant Center e encontre, por item, IDs ausentes, preços ou disponibilidade inválidos e URLs de produtos e imagens malformados.",
+      },
+      ru: {
+        name: "Проверка товарного фида Google Shopping",
+        description:
+          "Проверьте товарный фид XML, TSV или CSV для Google Merchant Center. Найдите товары без идентификаторов, с некорректными ценами, данными о наличии или ссылками на страницы и изображения.",
+      },
+      sv: {
+        name: "Flödeskontroll för Google Shopping",
+        description:
+          "Kontrollera ett produktflöde i XML, TSV eller CSV för Google Merchant Center. Hitta saknade ID:n, ogiltiga priser eller tillgänglighetsvärden och felformaterade produkt- och bildadresser för varje artikel.",
+      },
+      th: {
+        name: "เครื่องมือตรวจสอบฟีด Google Shopping",
+        description:
+          "ตรวจสอบฟีดสินค้า XML, TSV หรือ CSV สำหรับ Google Merchant Center ค้นหารหัสสินค้าที่ขาดหาย ราคาและสถานะสินค้าที่ไม่ถูกต้อง รวมถึง URL ของสินค้าและรูปภาพที่ผิดรูปแบบ โดยระบุรายการที่ต้องแก้ไข",
+      },
+      tr: {
+        name: "Google Alışveriş Ürün Feed’i Doğrulayıcısı",
+        description:
+          "Google Merchant Center için XML, TSV veya CSV ürün feed’ini kontrol edin. Her öğede eksik kimlikleri, geçersiz fiyat veya stok durumu değerlerini ve hatalı ürün ya da görsel URL’lerini bulun.",
+      },
+      vi: {
+        name: "Trình kiểm tra nguồn cấp dữ liệu Google Shopping",
+        description:
+          "Kiểm tra nguồn cấp dữ liệu sản phẩm dạng XML, TSV hoặc CSV dành cho Google Merchant Center. Xác định từng mặt hàng bị thiếu mã, có giá hay trạng thái còn hàng không hợp lệ hoặc có URL sản phẩm hay hình ảnh sai định dạng.",
+      },
+      "zh-CN": {
+        name: "Google Shopping 商品 Feed 验证工具",
+        description:
+          "检查 Google Merchant Center 的 XML、TSV 或 CSV 商品 Feed，逐项查找缺失的 ID、无效的价格或库存状况以及格式错误的商品和图片网址。",
+      },
+      "zh-TW": {
+        name: "Google Shopping 產品 Feed 驗證工具",
+        description:
+          "檢查 Google Merchant Center 的 XML、TSV 或 CSV 產品 Feed，逐項找出缺少的 ID、無效的價格或供應情形，以及格式錯誤的產品和圖片網址。",
+      },
+    },
+    relatedTools: [
+      "shopify-product-csv-validator",
+      "csv-editor",
+      "xml-schema-validator",
+    ],
+  },
+  {
     slug: "gpu-information",
     category: "device",
     icon: "cpu",
@@ -143421,6 +143557,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["game-position-editors"],
+  },
+  "google-shopping-feed-validator": {
+    slug: "google-shopping-feed-validator",
+    category: "web",
+    secondaryCategories: ["json"],
+    icon: "file-check",
+    tags: [
+      "Google Shopping feed validator",
+      "Google Merchant Center product data",
+      "product feed checker",
+      "XML feed",
+      "TSV feed",
+      "price and availability",
+    ],
+    locales: {
+      ar: {
+        name: "مدقّق خلاصة المنتجات لـ Google Shopping",
+        description:
+          "افحص خلاصة منتجات بتنسيق XML أو TSV أو CSV لـ Merchant Center من Google. حدّد المنتجات التي ينقصها المعرّف، أو لها أسعار أو حالات توفّر غير صالحة، أو روابط منتجات وصور بتنسيق غير صحيح.",
+      },
+      de: {
+        name: "Google Shopping Feed-Validator",
+        description:
+          "Prüfen Sie einen XML-, TSV- oder CSV-Produktfeed für Google Merchant Center auf fehlende IDs, ungültige Preise oder Verfügbarkeiten sowie fehlerhafte Produkt- und Bild-URLs je Artikel.",
+      },
+      en: {
+        name: "Google Shopping Feed Validator",
+        description:
+          "Check an XML, TSV, or CSV product feed for Google Merchant Center. Find missing IDs, invalid prices or availability, and malformed product and image URLs by item.",
+      },
+      es: {
+        name: "Validador de feeds de Google Shopping",
+        description:
+          "Comprueba un feed de productos XML, TSV o CSV para Google Merchant Center y detecta por artículo ID ausentes, precios o disponibilidades no válidos y URL de producto o imagen mal formadas.",
+      },
+      fr: {
+        name: "Validateur de flux Google Shopping",
+        description:
+          "Vérifiez un flux produit XML, TSV ou CSV pour Google Merchant Center et repérez, article par article, les ID manquants, les prix ou disponibilités incorrects et les URL de produit ou d’image mal formées.",
+      },
+      he: {
+        name: "בודק פידים של מוצרים ל‑Google Shopping",
+        description:
+          "בדקו פיד מוצרים בפורמט XML, TSV או CSV ל‑Google Merchant Center. הבדיקה מציגה לפי מוצר מזהים חסרים, מחירים או נתוני זמינות לא תקינים וקישורים שגויים למוצרים ולתמונות.",
+      },
+      hi: {
+        name: "Google Shopping फ़ीड जाँच टूल",
+        description:
+          "Google Merchant Center के लिए XML, TSV या CSV प्रॉडक्ट फ़ीड जाँचें। पता लगाएँ कि किस आइटम में आईडी नहीं है, कीमत या उपलब्धता गलत है, या प्रॉडक्ट और इमेज के यूआरएल का फ़ॉर्मैट गलत है।",
+      },
+      id: {
+        name: "Validator Feed Google Shopping",
+        description:
+          "Periksa feed produk XML, TSV, atau CSV untuk Google Merchant Center. Temukan ID yang belum diisi, harga atau ketersediaan yang tidak valid, serta URL produk dan gambar yang salah format pada setiap item.",
+      },
+      it: {
+        name: "Validatore di feed per Google Shopping",
+        description:
+          "Controlla un feed prodotto XML, TSV o CSV per Google Merchant Center. Individua per ogni articolo gli ID mancanti, i prezzi o la disponibilità non validi e gli URL di prodotti o immagini formattati male.",
+      },
+      ja: {
+        name: "Google ショッピング商品フィード検証ツール",
+        description:
+          "Google Merchant Center の XML、TSV、CSV 商品フィードをチェックし、ID の欠落、価格や在庫状況の誤り、商品と画像の URL の形式不備を商品ごとに確認します。",
+      },
+      ko: {
+        name: "Google 쇼핑 제품 피드 검사기",
+        description:
+          "Google Merchant Center용 XML, TSV 또는 CSV 제품 피드에서 누락된 ID, 잘못된 가격이나 재고 및 제품과 이미지 URL 형식 오류를 항목별로 확인합니다.",
+      },
+      ms: {
+        name: "Pengesah Suapan Google Shopping",
+        description:
+          "Semak suapan produk XML, TSV atau CSV untuk Google Merchant Center. Kenal pasti ID yang tiada, harga atau status stok yang tidak sah serta URL produk dan imej yang salah format bagi setiap item.",
+      },
+      nl: {
+        name: "Google Shopping-feedvalidator",
+        description:
+          "Controleer een XML-, TSV- of CSV-productfeed voor Google Merchant Center. Vind per artikel ontbrekende ID’s, ongeldige prijzen of beschikbaarheidswaarden en verkeerd opgemaakte product- en afbeeldings-URL’s.",
+      },
+      no: {
+        name: "Validering av Google Shopping-feed",
+        description:
+          "Kontroller en produktfeed i XML, TSV eller CSV for Google Merchant Center. Finn manglende produkt-ID-er, ugyldige priser eller lagerstatuser og feilformaterte produkt- og bilde-URL-er per vare.",
+      },
+      pl: {
+        name: "Walidator pliku produktowego Google Shopping",
+        description:
+          "Sprawdź plik produktowy XML, TSV lub CSV dla Google Merchant Center. Znajdź brakujące identyfikatory, nieprawidłowe ceny i wartości dostępności oraz błędne adresy URL produktów i zdjęć.",
+      },
+      pt: {
+        name: "Validador de feed do Google Shopping",
+        description:
+          "Verifique um feed de produtos XML, TSV ou CSV para o Google Merchant Center e encontre, por item, IDs ausentes, preços ou disponibilidade inválidos e URLs de produtos e imagens malformados.",
+      },
+      ru: {
+        name: "Проверка товарного фида Google Shopping",
+        description:
+          "Проверьте товарный фид XML, TSV или CSV для Google Merchant Center. Найдите товары без идентификаторов, с некорректными ценами, данными о наличии или ссылками на страницы и изображения.",
+      },
+      sv: {
+        name: "Flödeskontroll för Google Shopping",
+        description:
+          "Kontrollera ett produktflöde i XML, TSV eller CSV för Google Merchant Center. Hitta saknade ID:n, ogiltiga priser eller tillgänglighetsvärden och felformaterade produkt- och bildadresser för varje artikel.",
+      },
+      th: {
+        name: "เครื่องมือตรวจสอบฟีด Google Shopping",
+        description:
+          "ตรวจสอบฟีดสินค้า XML, TSV หรือ CSV สำหรับ Google Merchant Center ค้นหารหัสสินค้าที่ขาดหาย ราคาและสถานะสินค้าที่ไม่ถูกต้อง รวมถึง URL ของสินค้าและรูปภาพที่ผิดรูปแบบ โดยระบุรายการที่ต้องแก้ไข",
+      },
+      tr: {
+        name: "Google Alışveriş Ürün Feed’i Doğrulayıcısı",
+        description:
+          "Google Merchant Center için XML, TSV veya CSV ürün feed’ini kontrol edin. Her öğede eksik kimlikleri, geçersiz fiyat veya stok durumu değerlerini ve hatalı ürün ya da görsel URL’lerini bulun.",
+      },
+      vi: {
+        name: "Trình kiểm tra nguồn cấp dữ liệu Google Shopping",
+        description:
+          "Kiểm tra nguồn cấp dữ liệu sản phẩm dạng XML, TSV hoặc CSV dành cho Google Merchant Center. Xác định từng mặt hàng bị thiếu mã, có giá hay trạng thái còn hàng không hợp lệ hoặc có URL sản phẩm hay hình ảnh sai định dạng.",
+      },
+      "zh-CN": {
+        name: "Google Shopping 商品 Feed 验证工具",
+        description:
+          "检查 Google Merchant Center 的 XML、TSV 或 CSV 商品 Feed，逐项查找缺失的 ID、无效的价格或库存状况以及格式错误的商品和图片网址。",
+      },
+      "zh-TW": {
+        name: "Google Shopping 產品 Feed 驗證工具",
+        description:
+          "檢查 Google Merchant Center 的 XML、TSV 或 CSV 產品 Feed，逐項找出缺少的 ID、無效的價格或供應情形，以及格式錯誤的產品和圖片網址。",
+      },
+    },
+    relatedTools: [
+      "shopify-product-csv-validator",
+      "csv-editor",
+      "xml-schema-validator",
+    ],
   },
   "gpu-information": {
     slug: "gpu-information",

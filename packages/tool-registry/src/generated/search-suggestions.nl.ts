@@ -1418,6 +1418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "web",
+    name: "Google Shopping-feedvalidator",
+    slug: "google-shopping-feed-validator",
+  },
+  {
     category: "device",
     name: "GPU-informatie",
     slug: "gpu-information",
