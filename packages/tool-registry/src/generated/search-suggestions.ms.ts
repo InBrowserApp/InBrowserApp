@@ -888,6 +888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dcp-package-checker",
   },
   {
+    category: "image",
+    name: "Pemapar Tekstur DDS / KTX2",
+    slug: "dds-ktx2-viewer",
+  },
+  {
     category: "device",
     name: "Ujian Piksel Mati",
     slug: "dead-pixel-test",

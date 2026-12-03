@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse de textures DDS et KTX2",
+  "description": "Ouvrez des textures DDS et KTX2 dans votre navigateur. Vérifiez leurs dimensions en pixels, prévisualisez leurs couleurs sur un damier et inspectez le canal alpha sans envoyer votre fichier."
+}

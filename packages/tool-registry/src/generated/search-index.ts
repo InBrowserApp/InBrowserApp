@@ -22837,6 +22837,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "dds-ktx2-viewer",
+    category: "image",
+    icon: "image",
+    tags: [
+      "dds",
+      "ktx2",
+      "texture",
+      "viewer",
+      "alpha channel",
+      "basis universal",
+    ],
+    locales: {
+      ar: {
+        name: "عارض خامات DDS وKTX2",
+        description:
+          "افتح خامات DDS وKTX2 في متصفحك. تحقق من الأبعاد بالبكسل، وعاين الألوان على خلفية مربعات، وافحص قناة ألفا دون رفع ملفك.",
+      },
+      de: {
+        name: "DDS- und KTX2-Texturen anzeigen",
+        description:
+          "Öffne DDS- und KTX2-Texturen im Browser. Prüfe die Pixelmaße, betrachte Farben vor einem Schachbrettmuster und untersuche den Alphakanal, ohne die Datei hochzuladen.",
+      },
+      en: {
+        name: "DDS / KTX2 Texture Viewer",
+        description:
+          "Open DDS and KTX2 textures in your browser. Check pixel dimensions, preview color on a checkerboard, and inspect the alpha channel without uploading your file.",
+      },
+      es: {
+        name: "Visor de texturas DDS y KTX2",
+        description:
+          "Abre texturas DDS y KTX2 en el navegador. Consulta sus dimensiones en píxeles, previsualiza el color sobre un tablero de cuadros e inspecciona el canal alfa sin subir el archivo.",
+      },
+      fr: {
+        name: "Visionneuse de textures DDS et KTX2",
+        description:
+          "Ouvrez des textures DDS et KTX2 dans votre navigateur. Vérifiez leurs dimensions en pixels, prévisualisez leurs couleurs sur un damier et inspectez le canal alpha sans envoyer votre fichier.",
+      },
+      he: {
+        name: "מציג טקסטורות DDS ו-KTX2",
+        description:
+          "פתחו טקסטורות DDS ו-KTX2 בדפדפן. בדקו מידות בפיקסלים, הציגו צבע על רקע משובץ ובדקו את ערוץ האלפא בלי להעלות את הקובץ.",
+      },
+      hi: {
+        name: "DDS और KTX2 टेक्सचर व्यूअर",
+        description:
+          "अपने ब्राउज़र में DDS और KTX2 टेक्सचर खोलें। पिक्सल में आकार जाँचें, चेकबोर्ड पर रंग देखें और फ़ाइल अपलोड किए बिना अल्फ़ा चैनल जाँचें।",
+      },
+      id: {
+        name: "Penampil Tekstur DDS / KTX2",
+        description:
+          "Buka tekstur DDS dan KTX2 di browser. Periksa dimensi piksel, pratinjau warna pada pola papan catur, dan periksa saluran alfa tanpa mengunggah file.",
+      },
+      it: {
+        name: "Visualizzatore di texture DDS e KTX2",
+        description:
+          "Apri texture DDS e KTX2 nel browser. Controlla le dimensioni in pixel, visualizza il colore su una scacchiera e ispeziona il canale alfa senza caricare il file.",
+      },
+      ja: {
+        name: "DDS / KTX2 テクスチャビューアー",
+        description:
+          "ブラウザーで DDS と KTX2 のテクスチャを開きます。ファイルをアップロードせずに、ピクセル寸法、チェッカー模様上の色、アルファチャンネルを確認できます。",
+      },
+      ko: {
+        name: "DDS / KTX2 텍스처 뷰어",
+        description:
+          "브라우저에서 DDS 및 KTX2 텍스처를 열어 보세요. 파일을 업로드하지 않고 픽셀 크기를 확인하고, 바둑판 배경에서 색상을 미리 보며 알파 채널을 살펴볼 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Tekstur DDS / KTX2",
+        description:
+          "Buka tekstur DDS dan KTX2 dalam pelayar anda. Semak dimensi piksel, pratonton warna pada corak papan dam dan periksa saluran alfa tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "DDS- en KTX2-texturen bekijken",
+        description:
+          "Open DDS- en KTX2-texturen in je browser. Controleer de afmetingen in pixels, bekijk kleuren op een dambordpatroon en onderzoek het alfakanaal zonder je bestand te uploaden.",
+      },
+      no: {
+        name: "Vis DDS- og KTX2-teksturer",
+        description:
+          "Åpne DDS- og KTX2-teksturer i nettleseren. Kontroller pikselmål, forhåndsvis farger mot et sjakkbrettmønster og undersøk alfakanalen uten å laste opp filen.",
+      },
+      pl: {
+        name: "Przeglądarka tekstur DDS i KTX2",
+        description:
+          "Otwieraj tekstury DDS i KTX2 w przeglądarce. Sprawdzaj wymiary w pikselach, oglądaj kolory na tle szachownicy i analizuj kanał alfa bez przesyłania pliku na serwer.",
+      },
+      pt: {
+        name: "Visualizador de texturas DDS e KTX2",
+        description:
+          "Abra texturas DDS e KTX2 no navegador. Confira as dimensões em pixels, visualize as cores sobre um padrão quadriculado e inspecione o canal alfa sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Просмотр текстур DDS и KTX2",
+        description:
+          "Открывайте текстуры DDS и KTX2 в браузере. Проверяйте размеры в пикселях, просматривайте цвет на клетчатом фоне и изучайте альфа-канал без загрузки файла на сервер.",
+      },
+      sv: {
+        name: "Visa DDS- och KTX2-texturer",
+        description:
+          "Öppna DDS- och KTX2-texturer i webbläsaren. Kontrollera bildmått, förhandsvisa färger mot ett schackrutemönster och undersök alfakanalen utan att ladda upp filen.",
+      },
+      th: {
+        name: "โปรแกรมดูเท็กซ์เจอร์ DDS / KTX2",
+        description:
+          "เปิดเท็กซ์เจอร์ DDS และ KTX2 ในเบราว์เซอร์ ตรวจสอบขนาดพิกเซล ดูตัวอย่างสีบนพื้นลายตารางหมากรุก และตรวจสอบช่องอัลฟาโดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "DDS ve KTX2 Doku Görüntüleyici",
+        description:
+          "DDS ve KTX2 dokularını tarayıcınızda açın. Dosyanızı yüklemeden piksel boyutlarını kontrol edin, rengi dama tahtası üzerinde görüntüleyin ve alfa kanalını inceleyin.",
+      },
+      vi: {
+        name: "Trình xem kết cấu DDS / KTX2",
+        description:
+          "Mở kết cấu DDS và KTX2 trong trình duyệt. Kiểm tra kích thước pixel, xem trước màu trên nền bàn cờ và kiểm tra kênh alpha mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "DDS / KTX2 纹理查看器",
+        description:
+          "在浏览器中打开 DDS 和 KTX2 纹理。查看像素尺寸、在棋盘格上预览颜色，并检查 Alpha 通道，无需上传文件。",
+      },
+      "zh-TW": {
+        name: "DDS / KTX2 紋理檢視器",
+        description:
+          "在瀏覽器中開啟 DDS 和 KTX2 紋理。查看像素尺寸、在棋盤格上預覽色彩並檢查 Alpha 通道，不必上傳檔案。",
+      },
+    },
+  },
+  {
     slug: "dead-pixel-test",
     category: "device",
     icon: "monitor",

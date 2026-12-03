@@ -1,0 +1,23 @@
+{
+  "open": "開啟紋理",
+  "replace": "更換紋理",
+  "clear": "關閉紋理",
+  "reader": "紋理檢視器",
+  "focus": "聚焦預覽",
+  "exitFocus": "結束聚焦預覽",
+  "releaseFile": "放開以開啟紋理",
+  "drop": "將 .dds 或 .ktx2 紋理拖放到這裡",
+  "privacy": "檔案會留在此瀏覽器中。",
+  "example": "試用範例",
+  "loading": "正在開啟紋理…",
+  "invalid": "無法讀取此紋理檔案。請選擇有效的 DDS 或 KTX2 檔案。",
+  "unsupported": "不支援此紋理類型或編碼。請參閱下方支援的格式。",
+  "tooLarge": "此紋理超過瀏覽器支援的最大尺寸。",
+  "renderError": "無法算繪紋理。請試用支援 WebGL 2 和此紋理格式的瀏覽器。",
+  "color": "色彩",
+  "alpha": "Alpha",
+  "view": "預覽通道",
+  "dimensions": "{width} × {height} 像素",
+  "alphaLegend": "黑色代表透明，白色代表不透明。",
+  "colorLegend": "棋盤格表示透明區域。"
+}

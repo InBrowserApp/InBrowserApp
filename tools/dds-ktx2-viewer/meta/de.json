@@ -1,0 +1,4 @@
+{
+  "name": "DDS- und KTX2-Texturen anzeigen",
+  "description": "Öffne DDS- und KTX2-Texturen im Browser. Prüfe die Pixelmaße, betrachte Farben vor einem Schachbrettmuster und untersuche den Alphakanal, ohne die Datei hochzuladen."
+}

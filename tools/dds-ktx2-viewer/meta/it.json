@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore di texture DDS e KTX2",
+  "description": "Apri texture DDS e KTX2 nel browser. Controlla le dimensioni in pixel, visualizza il colore su una scacchiera e ispeziona il canale alfa senza caricare il file."
+}

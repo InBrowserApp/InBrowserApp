@@ -1,0 +1,23 @@
+{
+  "open": "Otwórz teksturę",
+  "replace": "Zmień teksturę",
+  "clear": "Zamknij teksturę",
+  "reader": "Przeglądarka tekstur",
+  "focus": "Powiększ podgląd",
+  "exitFocus": "Zamknij powiększony podgląd",
+  "releaseFile": "Upuść plik, aby otworzyć teksturę",
+  "drop": "Upuść tutaj teksturę .dds lub .ktx2",
+  "privacy": "Twój plik pozostaje w tej przeglądarce.",
+  "example": "Wypróbuj przykład",
+  "loading": "Otwieranie tekstury…",
+  "invalid": "Nie udało się odczytać pliku tekstury. Wybierz prawidłowy plik DDS lub KTX2.",
+  "unsupported": "Ten typ tekstury lub sposób kodowania nie jest obsługiwany. Obsługiwane formaty znajdziesz poniżej.",
+  "tooLarge": "Wymiary tekstury przekraczają maksimum obsługiwane przez przeglądarkę.",
+  "renderError": "Nie udało się wyświetlić tekstury. Wypróbuj przeglądarkę obsługującą WebGL 2 i ten format tekstury.",
+  "color": "Kolor",
+  "alpha": "Alfa",
+  "view": "Kanał podglądu",
+  "dimensions": "{width} × {height} px",
+  "alphaLegend": "Czarny oznacza przezroczystość, biały — pełne krycie.",
+  "colorLegend": "Szachownica wskazuje przezroczyste obszary."
+}

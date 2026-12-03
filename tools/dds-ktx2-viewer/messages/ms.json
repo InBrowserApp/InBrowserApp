@@ -1,0 +1,23 @@
+{
+  "open": "Buka tekstur",
+  "replace": "Gantikan tekstur",
+  "clear": "Tutup tekstur",
+  "reader": "Pemapar tekstur",
+  "focus": "Fokus pada pratonton",
+  "exitFocus": "Keluar daripada pratonton fokus",
+  "releaseFile": "Lepaskan untuk membuka tekstur",
+  "drop": "Lepaskan tekstur .dds atau .ktx2 di sini",
+  "privacy": "Fail anda kekal dalam pelayar ini.",
+  "example": "Cuba contoh",
+  "loading": "Membuka tekstur…",
+  "invalid": "Fail tekstur ini tidak dapat dibaca. Pilih fail DDS atau KTX2 yang sah.",
+  "unsupported": "Jenis atau pengekodan tekstur ini tidak disokong. Lihat format yang disokong di bawah.",
+  "tooLarge": "Tekstur ini melebihi dimensi maksimum yang disokong oleh pelayar anda.",
+  "renderError": "Tekstur tidak dapat dipaparkan. Cuba pelayar yang menyokong WebGL 2 dan format tekstur ini.",
+  "color": "Warna",
+  "alpha": "Alfa",
+  "view": "Saluran pratonton",
+  "dimensions": "{width} × {height} px",
+  "alphaLegend": "Hitam bermaksud telus. Putih bermaksud legap.",
+  "colorLegend": "Corak papan dam menunjukkan kawasan lutsinar."
+}

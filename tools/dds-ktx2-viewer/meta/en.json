@@ -1,0 +1,4 @@
+{
+  "name": "DDS / KTX2 Texture Viewer",
+  "description": "Open DDS and KTX2 textures in your browser. Check pixel dimensions, preview color on a checkerboard, and inspect the alpha channel without uploading your file."
+}

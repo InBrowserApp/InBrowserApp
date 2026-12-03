@@ -1,0 +1,23 @@
+{
+  "open": "Doku aç",
+  "replace": "Dokuyu değiştir",
+  "clear": "Dokuyu kapat",
+  "reader": "Doku görüntüleyici",
+  "focus": "Önizlemeyi büyüt",
+  "exitFocus": "Büyütülmüş önizlemeden çık",
+  "releaseFile": "Dokuyu açmak için bırakın",
+  "drop": "Bir .dds veya .ktx2 dokusunu buraya bırakın",
+  "privacy": "Dosyanız bu tarayıcıda kalır.",
+  "example": "Örneği dene",
+  "loading": "Doku açılıyor…",
+  "invalid": "Bu doku dosyası okunamadı. Geçerli bir DDS veya KTX2 dosyası seçin.",
+  "unsupported": "Bu doku türü veya kodlama desteklenmiyor. Desteklenen formatları aşağıda bulabilirsiniz.",
+  "tooLarge": "Bu dokunun boyutları tarayıcınızın desteklediği üst sınırı aşıyor.",
+  "renderError": "Doku görüntülenemedi. WebGL 2 ve bu doku formatını destekleyen bir tarayıcı deneyin.",
+  "color": "Renk",
+  "alpha": "Alfa",
+  "view": "Önizleme kanalı",
+  "dimensions": "{width} × {height} piksel",
+  "alphaLegend": "Siyah saydam, beyaz opaktır.",
+  "colorLegend": "Dama deseni saydam alanları gösterir."
+}
