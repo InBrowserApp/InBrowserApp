@@ -3,15 +3,21 @@
 Reduser størrelsen på skannede skjemaer, kvitteringer og rapporter før du sender dem på e-post eller laster dem opp i en portal. Verktøyet komprimerer innebygde bilder det kan behandle. Bildene tar ofte opp mesteparten av plassen i en skannet PDF.
 
 1. Velg en PDF-fil, eller dra den inn i verktøyet.
-2. Start med **Balansert** og velg **Komprimer PDF**.
-3. Se **Opprinnelig størrelse**, **Nedlastingsstørrelse** og **Størrelsesreduksjon**. Sjekk nedlastingsstørrelsen hvis det er en grense for hvor stort vedlegget kan være.
-4. Last ned og åpne filen for å sjekke liten skrift, stempler eller håndskrift. Du kan bytte nivå og komprimere originalfilen på nytt.
+2. Velg **Balansert** for vanlig komprimering, eller velg **Grense for filstørrelse** for å angi en maksimal størrelse. Velg deretter **Komprimer PDF**.
+3. Sammenlign **Opprinnelig størrelse**, **Nedlastingsstørrelse** og **Størrelsesreduksjon**. Hvis du valgte en grense, ser du om filen er innenfor den.
+4. I **Forhåndsvisning av PDF** kan du bla til sider med liten skrift, stempler eller håndskrift og zoome inn for å sjekke lesbarheten. Last ned PDF-filen når du er fornøyd. Du kan endre innstillingen og komprimere originalfilen på nytt.
+
+## Slik komprimerer du en PDF til 500 kB eller 1 MB
+
+Velg **Grense for filstørrelse** og deretter **500 kB**, **1 MB** eller en egendefinert grense. Hvis en portal for eksempel godtar filer på opptil 750 kB, velger du **Egendefinert grense** og skriver inn `750`. Verktøyet bruker desimalenheter. 1 kB er 1 000 byte, og 1 MB er 1 000 000 byte.
+
+Verktøyet prøver stadig sterkere bildekomprimering til PDF-filen er innenfor grensen. Hvis filen allerede er liten nok, kan du bruke originalen. Enkelte PDF-filer blir fortsatt for store, særlig skanninger med mange sider eller dokumenter med bilder som ikke kan komprimeres på nytt. Resultatet viser den faktiske filstørrelsen og om den er innenfor grensen. Hvis filen fortsatt er for stor, kan du laste ned den mindre kopien eller dele opp PDF-filen hvis mottakeren godtar flere filer.
 
 ## Velg et komprimeringsnivå
 
 - **Høyere kvalitet** bevarer flere detaljer i liten skrift, diagrammer og skannede dokumenter du skal skrive ut.
 - **Balansert** er et utgangspunkt for vanlige skannede dokumenter som skjemaer, fakturaer og rapporter.
-- **Minste fil** reduserer bildeoppløsningen og bildekvaliteten ytterligere. Hvis du velger dette nivået for å overholde en streng opplastingsgrense, sjekk viktige detaljer i PDF-filen etter nedlasting.
+- **Minste fil** reduserer bildeoppløsningen og bildekvaliteten ytterligere. Sjekk viktige detaljer i forhåndsvisningen før du laster ned filen.
 
 ## Kan jeg fortsatt søke i PDF-teksten?
 

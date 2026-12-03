@@ -64352,6 +64352,8 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       "pdf",
       "compress",
       "reduce file size",
+      "compress pdf to 500kb",
+      "compress pdf to 1mb",
       "scanned pdf",
       "ocr",
       "offline",
@@ -64360,117 +64362,117 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       ar: {
         name: "ضاغط ملفات PDF",
         description:
-          "اضغط ملفات PDF الممسوحة ضوئيًا والغنية بالصور في متصفحك. احتفظ بإمكانية تحديد النص الموجود وقارن أحجام الملفات قبل التنزيل.",
+          "اضغط ملفات PDF إلى حجم محدد مثل 500 كيلوبايت أو 1 ميغابايت. تحقّق من الحجم الفعلي وعاين النتيجة قبل التنزيل. يبقى ملف PDF في متصفحك.",
       },
       de: {
         name: "PDF-Kompressor",
         description:
-          "Komprimiere gescannte PDFs und PDFs mit vielen Bildern direkt im Browser. Text bleibt auswählbar. Vergleiche die Dateigrößen vor dem Download.",
+          "Komprimiere PDFs auf eine Zielgröße wie 500 KB oder 1 MB. Prüfe Dateigröße und Vorschau vor dem Download. Deine PDF bleibt im Browser.",
       },
       en: {
         name: "PDF Compressor",
         description:
-          "Compress scanned and image-heavy PDFs in your browser. Keep existing text selectable and compare file sizes before downloading.",
+          "Compress PDF files to a target size such as 500 KB or 1 MB. Check the actual size and preview the result before downloading. Your PDF stays in your browser.",
       },
       es: {
         name: "Compresor de PDF",
         description:
-          "Comprime PDF escaneados o con muchas imágenes en tu navegador. Conserva el texto seleccionable y compara el tamaño de los archivos antes de descargar.",
+          "Comprime archivos PDF a un tamaño objetivo, como 500 KB o 1 MB. Comprueba el tamaño real y revisa la vista previa antes de descargar. Tu PDF se queda en tu navegador.",
       },
       fr: {
         name: "Compresseur de PDF",
         description:
-          "Compressez vos PDF numérisés ou riches en images dans votre navigateur. Le texte reste sélectionnable et vous pouvez comparer la taille des fichiers avant le téléchargement.",
+          "Compressez un PDF pour viser 500 ko, 1 Mo ou une autre limite. Vérifiez sa taille réelle et sa lisibilité dans l’aperçu avant de le télécharger, directement dans votre navigateur.",
       },
       he: {
         name: "דחיסת PDF",
         description:
-          "דחסו קובצי PDF סרוקים וקבצים עם הרבה תמונות ישירות בדפדפן, תוך שמירה על האפשרות לבחור טקסט קיים. השוו את גודל הקבצים לפני ההורדה.",
+          "דחסו קובצי PDF לגודל יעד כמו 500 KB או 1 MB. ראו את הגודל בפועל ובדקו את התוצאה בתצוגה מקדימה לפני ההורדה. קובץ ה־PDF נשאר בדפדפן שלכם.",
       },
       hi: {
         name: "PDF कंप्रेसर",
         description:
-          "स्कैन की गई या कई इमेज वाली PDF को ब्राउज़र में छोटा करें। मौजूदा टेक्स्ट चुनने योग्य रहता है और डाउनलोड से पहले फ़ाइल साइज़ की तुलना कर सकते हैं।",
+          "PDF को 500 KB या 1 MB जैसी तय सीमा में कंप्रेस करें। डाउनलोड से पहले असली फ़ाइल साइज़ और प्रीव्यू देखें। आपकी PDF आपके ब्राउज़र में ही रहती है।",
       },
       id: {
         name: "Kompresor PDF",
         description:
-          "Kompres PDF hasil pindai dan PDF yang banyak berisi gambar di browser. Teks tetap dapat dipilih, dan ukuran file dapat dibandingkan sebelum diunduh.",
+          "Kompres PDF ke ukuran target seperti 500 KB atau 1 MB. Periksa ukuran hasil dan lihat pratinjau sebelum mengunduh. PDF tetap di browser.",
       },
       it: {
         name: "Comprimi PDF",
         description:
-          "Comprimi nel browser i PDF ottenuti da scansioni o ricchi di immagini. Mantieni il testo selezionabile e confronta le dimensioni prima del download.",
+          "Comprimi un PDF a 500 KB, 1 MB o un limite a tua scelta. Controlla la dimensione effettiva e l’anteprima prima di scaricarlo. Il PDF rimane nel browser.",
       },
       ja: {
         name: "PDF 圧縮ツール",
         description:
-          "スキャンした PDF や画像の多い PDF をブラウザ内で圧縮します。既存のテキストを選択できる状態で保ち、ダウンロード前にファイルサイズを比較できます。",
+          "500 KB や 1 MB などの目標サイズに合わせて PDF を圧縮。ダウンロード前に実際のファイルサイズとプレビューを確認できます。PDF はブラウザ内で処理されます。",
       },
       ko: {
         name: "PDF 압축 도구",
         description:
-          "스캔한 PDF나 이미지가 많은 PDF를 브라우저에서 압축하세요. 기존 텍스트는 계속 선택할 수 있으며, 다운로드 전에 파일 크기를 비교할 수 있습니다.",
+          "PDF를 500 KB, 1 MB 등 원하는 용량 한도에 맞춰 압축하세요. 다운로드 전에 실제 용량을 확인하고 결과를 미리 볼 수 있습니다. PDF는 브라우저에서만 처리됩니다.",
       },
       ms: {
         name: "Pemampat PDF",
         description:
-          "Mampatkan PDF imbasan dan PDF yang mengandungi banyak imej dalam pelayar. Teks sedia ada masih boleh dipilih. Bandingkan saiz fail sebelum memuat turun.",
+          "Mampatkan PDF mengikut had saiz seperti 500 KB atau 1 MB. Semak saiz sebenar dan pratonton hasil sebelum memuat turun. PDF anda kekal dalam pelayar.",
       },
       nl: {
         name: "PDF comprimeren",
         description:
-          "Verklein gescande PDF’s en PDF’s met veel afbeeldingen in je browser. Bestaande tekst blijft selecteerbaar. Vergelijk de bestandsgrootte vóór het downloaden.",
+          "Comprimeer een PDF tot bijvoorbeeld 500 KB of 1 MB. Controleer de bestandsgrootte en bekijk het resultaat vóór je het downloadt. Je PDF blijft in je browser.",
       },
       no: {
         name: "PDF-komprimering",
         description:
-          "Komprimer skannede PDF-filer og PDF-er med mange bilder i nettleseren. Teksten kan fortsatt markeres, og du kan sammenligne filstørrelsene før nedlasting.",
+          "Komprimer PDF-filer til en størrelsesgrense som 500 kB eller 1 MB. Sjekk filstørrelsen og forhåndsvis resultatet før nedlasting. Filen blir i nettleseren din.",
       },
       pl: {
         name: "Kompresor PDF",
         description:
-          "Kompresuj zeskanowane pliki PDF i dokumenty z wieloma obrazami w przeglądarce. Zachowaj możliwość zaznaczania tekstu i porównaj rozmiary przed pobraniem.",
+          "Kompresuj PDF do wybranego rozmiaru, np. 500 KB lub 1 MB. Sprawdź rzeczywisty rozmiar i podgląd przed pobraniem. Plik PDF pozostaje w przeglądarce.",
       },
       pt: {
         name: "Compressor de PDF",
         description:
-          "Comprima PDFs digitalizados ou com muitas imagens no navegador. Mantenha o texto selecionável e compare o tamanho dos arquivos antes de baixar.",
+          "Comprima PDFs para caber em limites como 500 KB ou 1 MB. Confira o tamanho final e a prévia antes de baixar. Seu PDF fica no navegador.",
       },
       ru: {
         name: "Сжатие PDF",
         description:
-          "Сжимайте сканы и PDF с большим количеством изображений в браузере. Текст по-прежнему можно выделять. Сравните размеры файлов перед скачиванием.",
+          "Сжимайте PDF до заданного размера, например до 500 КБ или 1 МБ. Проверьте фактический размер и читаемость перед скачиванием. Файл остаётся в браузере.",
       },
       sv: {
         name: "PDF-komprimering",
         description:
-          "Komprimera skannade och bildtunga PDF-filer i webbläsaren. Befintlig text går fortfarande att markera. Jämför filstorlekarna före nedladdning.",
+          "Komprimera PDF till en filstorlek som 500 kB eller 1 MB. Kontrollera filstorleken och förhandsvisa resultatet före nedladdning. Filen stannar i webbläsaren.",
       },
       th: {
         name: "บีบอัด PDF",
         description:
-          "ลดขนาด PDF ที่สแกนหรือมีรูปภาพจำนวนมากในเบราว์เซอร์ ข้อความเดิมยังเลือกได้ และเปรียบเทียบขนาดไฟล์ก่อนดาวน์โหลดได้",
+          "บีบอัด PDF ตามขนาดเป้าหมาย เช่น 500 KB หรือ 1 MB ตรวจขนาดจริงและเปิดดูตัวอย่างก่อนดาวน์โหลด ทุกขั้นตอนทำในเบราว์เซอร์",
       },
       tr: {
         name: "PDF Sıkıştırıcı",
         description:
-          "Taranmış ve bol görselli PDF'leri tarayıcınızda sıkıştırın. Mevcut metin seçilebilir kalır. İndirmeden önce dosya boyutlarını karşılaştırın.",
+          "PDF dosyalarını 500 KB veya 1 MB gibi bir hedef boyuta sıkıştırın. İndirmeden önce gerçek boyutu ve önizlemeyi kontrol edin. PDF'niz tarayıcınızda kalır.",
       },
       vi: {
         name: "Nén PDF",
         description:
-          "Nén bản quét và PDF có nhiều hình ảnh ngay trong trình duyệt. Giữ văn bản có thể chọn và so sánh dung lượng trước khi tải xuống.",
+          "Nén PDF theo giới hạn dung lượng như 500 KB hoặc 1 MB. Kiểm tra dung lượng thực tế và xem trước kết quả trước khi tải xuống, ngay trong trình duyệt.",
       },
       "zh-CN": {
         name: "PDF 压缩",
         description:
-          "在浏览器中压缩扫描件和图片较多的 PDF，保留可选文字，并在下载前查看体积变化。",
+          "尝试将 PDF 压缩到 500 KB、1 MB 等指定大小以内，下载前查看实际大小和预览效果。文件始终保留在你的浏览器中。",
       },
       "zh-TW": {
         name: "PDF 壓縮器",
         description:
-          "在瀏覽器中壓縮掃描版和含大量圖片的 PDF。保留原本可選取的文字，下載前可比較檔案大小。",
+          "以 500 KB、1 MB 等檔案大小為上限壓縮 PDF。下載前可確認實際大小，並預覽內容是否清晰。PDF 檔案全程留在瀏覽器中。",
       },
     },
   },

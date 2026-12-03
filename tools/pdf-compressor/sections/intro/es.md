@@ -3,15 +3,21 @@
 Reduce el tamaño de formularios, recibos e informes escaneados antes de enviarlos por correo o subirlos a un portal. El Compresor de PDF reduce el tamaño de las imágenes compatibles incrustadas en el archivo, que suelen ocupar la mayor parte del espacio en un documento escaneado.
 
 1. Elige un PDF o suéltalo en la herramienta.
-2. Empieza con **Equilibrado** y pulsa **Comprimir PDF**.
-3. Compara **Tamaño original**, **Tamaño de descarga** y **Reducción de tamaño**. Si necesitas respetar un límite de adjuntos, compáralo con el tamaño de descarga.
-4. Descarga y abre el archivo para comprobar la letra pequeña, los sellos o las anotaciones a mano. Puedes cambiar de nivel y volver a comprimir el original.
+2. Elige **Equilibrado** para una compresión general o **Límite de tamaño** para indicar un máximo. Pulsa **Comprimir PDF**.
+3. Compara **Tamaño original**, **Tamaño de descarga** y **Reducción de tamaño**. Si elegiste un límite, comprueba si el archivo resultante lo cumple.
+4. En **Vista previa del PDF**, ve a las páginas con letra pequeña, sellos o anotaciones a mano y amplíalas para comprobar que se leen bien. Descarga el PDF cuando te convenza el resultado. Puedes cambiar el ajuste y volver a comprimir el original.
+
+## Cómo comprimir un PDF a 500 KB o 1 MB
+
+En **Límite de tamaño**, elige **500 KB**, **1 MB** o un límite personalizado. Por ejemplo, si un portal admite archivos de hasta 750 KB, elige **Límite personalizado** e introduce `750`. La herramienta usa unidades decimales. Un KB equivale a 1000 bytes y un MB, a un millón de bytes.
+
+La herramienta aumenta la compresión de las imágenes hasta que el PDF entra en el límite. Si el original ya lo cumple, puedes usarlo tal cual. Algunos PDF siguen superando el límite tras la compresión, sobre todo los documentos largos escaneados o los que contienen imágenes que no admiten recompresión. El resultado indica el tamaño real y si cumple el límite. Si lo supera, aún puedes descargar la copia más pequeña o dividir el PDF si el destinatario acepta varios archivos.
 
 ## Elige un nivel de compresión
 
 - **Mayor calidad** conserva más detalles de la letra pequeña, los diagramas y los documentos que quieras imprimir.
 - **Equilibrado** es un buen punto de partida para formularios, facturas e informes escaneados.
-- **Menor tamaño** reduce aún más la resolución y la calidad de las imágenes. Si lo usas para cumplir un límite estricto de subida, revisa los detalles importantes en el PDF descargado.
+- **Menor tamaño** reduce aún más la resolución y la calidad de las imágenes. Revisa los detalles importantes en la vista previa antes de descargar.
 
 ## ¿Se podrá seguir buscando texto en el PDF?
 

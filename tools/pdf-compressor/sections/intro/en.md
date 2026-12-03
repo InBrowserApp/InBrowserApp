@@ -3,15 +3,21 @@
 Reduce the size of scanned forms, receipts, and reports before emailing them or uploading them to a portal. PDF Compressor works on compatible images embedded in a PDF, which often take up most of the space in a document from a scanner.
 
 1. Choose a PDF or drop it into the tool.
-2. Start with **Balanced** and select **Compress PDF**.
-3. Compare **Original size**, **Download size**, and **Size reduction**. If you have an attachment limit, check the download size against that limit.
-4. Download the file and open it to check small print, stamps, or handwriting. You can switch levels and compress the original again.
+2. Pick **Balanced** for general compression or **File size limit** to enter a maximum, then select **Compress PDF**.
+3. Compare **Original size**, **Download size**, and **Size reduction**. If you selected a limit, check whether the download fits.
+4. In **PDF preview**, turn to the pages with small print, stamps, or handwriting and zoom in to check they are readable. Download the PDF when you are happy with the result. You can change the setting and compress the original again.
+
+## How to compress a PDF to 500 KB or 1 MB
+
+Select **File size limit** and choose **500 KB**, **1 MB**, or a custom limit. For example, for a portal that accepts up to 750 KB, choose **Custom limit** and enter `750`. The tool uses decimal units: 1 KB is 1,000 bytes and 1 MB is 1,000,000 bytes.
+
+The tool tries stronger image compression until the actual PDF fits. If your file already fits, you can use the original. Some PDFs stay over the limit even after compression, especially long scans or documents whose images cannot be recompressed. The result shows the actual size and whether it fits. If it stays above the limit, you can still download the smaller copy or split the PDF if your recipient accepts multiple files.
 
 ## Choose a compression level
 
 - **Higher quality** keeps more detail in fine print, diagrams, and scans you plan to print.
 - **Balanced** is a starting point for everyday scans such as forms, invoices, and reports.
-- **Smallest file** reduces image resolution and quality further. Check important details in the downloaded PDF if you use it to meet a tight upload limit.
+- **Smallest file** reduces image resolution and quality further. Check important details in the preview before downloading.
 
 ## Will the PDF text stay searchable?
 

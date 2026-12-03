@@ -11,8 +11,9 @@ import {
 import type { PDFObject } from "pdf-lib"
 
 import { reencodeImage } from "./image-codec"
-import { presets } from "./protocol"
-import type { CompressionLevel, CompressionResult } from "./protocol"
+import type { JpegSettings } from "./image-codec"
+import { presets, targetPresets } from "./protocol"
+import type { CompressionResult, CompressionSetting } from "./protocol"
 
 const name = PDFName.of
 const imageKeys = new Set(
@@ -33,7 +34,7 @@ const maxFlatePixels = 24_000_000
 
 export async function compressPdf(
   file: File,
-  level: CompressionLevel
+  setting: CompressionSetting
 ): Promise<CompressionResult> {
   const bytes = await file.arrayBuffer()
   let pdf: PDFDocument
@@ -62,26 +63,42 @@ export async function compressPdf(
   )
     return { status: "noSavings" }
 
-  let changed = false
-  for (const [ref, object] of objects) {
-    if (!(object instanceof PDFRawStream) || masks.has(ref)) continue
-    const replacement = await compressImage(object, level, customGray)
-    if (replacement) {
-      pdf.context.assign(ref, replacement)
-      changed = true
+  const targetBytes =
+    typeof setting === "object" ? setting.targetBytes : undefined
+  if (targetBytes !== undefined && bytes.byteLength <= targetBytes) {
+    return { status: "alreadyFits" }
+  }
+
+  const passes =
+    typeof setting === "string" ? [presets[setting]] : targetPresets
+  let smallest: Uint8Array | undefined
+  for (const settings of passes) {
+    let changed = false
+    for (const [ref, object] of objects) {
+      if (!(object instanceof PDFRawStream) || masks.has(ref)) continue
+      // Start from the original stream for each pass to avoid cumulative loss.
+      const replacement = await compressImage(object, settings, customGray)
+      pdf.context.assign(ref, replacement ?? object)
+      changed ||= replacement !== undefined
+    }
+    if (!changed) continue
+
+    const output = await pdf.save({
+      addDefaultPage: false,
+      updateFieldAppearances: false,
+    })
+    if (output.byteLength < (smallest?.byteLength ?? bytes.byteLength)) {
+      smallest = output
+      if (targetBytes !== undefined && output.byteLength <= targetBytes) break
     }
   }
-  if (!changed) return { status: "noSavings" }
 
-  const output = await pdf.save({
-    addDefaultPage: false,
-    updateFieldAppearances: false,
-  })
-  if (output.byteLength >= bytes.byteLength) return { status: "noSavings" }
-  return {
-    status: "compressed",
-    blob: new Blob([new Uint8Array(output)], { type: "application/pdf" }),
-  }
+  return smallest
+    ? {
+        status: "compressed",
+        blob: new Blob([new Uint8Array(smallest)], { type: "application/pdf" }),
+      }
+    : { status: "noSavings" }
 }
 
 function hasMultipleRevisions(bytes: Uint8Array) {
@@ -167,7 +184,7 @@ function imageNumber(dict: PDFDict, key: string) {
 
 async function compressImage(
   stream: PDFRawStream,
-  level: CompressionLevel,
+  settings: JpegSettings,
   customGray: boolean
 ) {
   const { dict } = stream
@@ -202,7 +219,7 @@ async function compressImage(
     width,
     height,
     color === name("DeviceGray") ? 1 : 3,
-    presets[level]
+    settings
   )
   if (!jpeg || jpeg.bytes.byteLength >= stream.getContentsSize()) return
 

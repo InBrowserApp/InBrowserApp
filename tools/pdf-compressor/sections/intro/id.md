@@ -3,15 +3,21 @@
 Perkecil ukuran formulir, kuitansi, dan laporan hasil pindai sebelum mengirimnya melalui email atau mengunggahnya ke portal. Kompresor PDF mengompres gambar yang didukung di dalam PDF. Pada dokumen hasil pindai, gambar seperti ini sering menyumbang sebagian besar ukuran file.
 
 1. Pilih PDF atau seret dan lepas file ke alat ini.
-2. Mulai dengan **Seimbang**, lalu pilih **Kompres PDF**.
-3. Bandingkan **Ukuran asli**, **Ukuran unduhan**, dan **Pengurangan ukuran**. Jika ada batas ukuran lampiran, pastikan ukuran unduhan memenuhi batas tersebut.
-4. Unduh dan buka file hasil kompresi untuk memeriksa tulisan kecil, cap, atau tulisan tangan. Anda dapat mengganti tingkat kompresi dan mengompres ulang file asli.
+2. Pilih **Seimbang** untuk kompresi biasa atau **Batas ukuran file** untuk menetapkan ukuran maksimum, lalu pilih **Kompres PDF**.
+3. Bandingkan **Ukuran asli**, **Ukuran unduhan**, dan **Pengurangan ukuran**. Jika Anda menetapkan batas ukuran, periksa apakah hasilnya memenuhi batas tersebut.
+4. Di **Pratinjau PDF**, buka halaman yang berisi tulisan kecil, cap, atau tulisan tangan. Perbesar tampilan untuk memastikan semua detail masih terbaca. Unduh PDF jika hasilnya sesuai. Anda dapat mengubah pengaturan dan mengompres ulang file asli.
+
+## Cara mengompres PDF ke 500 KB atau 1 MB
+
+Pilih **Batas ukuran file**, lalu pilih **500 KB**, **1 MB**, atau tetapkan batas sendiri. Misalnya, jika portal menerima file hingga 750 KB, pilih **Batas khusus** dan masukkan `750`. Alat ini memakai satuan desimal. 1 KB sama dengan 1.000 byte dan 1 MB sama dengan 1.000.000 byte.
+
+Alat ini mencoba kompresi gambar yang lebih kuat hingga ukuran PDF memenuhi batas. Jika ukuran file asli sudah memenuhi batas, gunakan file tersebut. Beberapa PDF masih melebihi batas meski sudah dikompres, terutama hasil pindai dengan banyak halaman atau dokumen yang gambarnya tidak bisa dikompres ulang. Hasil menampilkan ukuran sebenarnya beserta statusnya. Jika ukuran hasil masih melebihi batas, unduh salinan yang lebih kecil atau pisahkan PDF jika penerima mengizinkan beberapa file.
 
 ## Memilih tingkat kompresi
 
 - **Kualitas lebih tinggi** mempertahankan lebih banyak detail pada tulisan kecil, diagram, dan dokumen yang akan dicetak.
 - **Seimbang** adalah pilihan awal untuk hasil pindai sehari-hari seperti formulir, faktur, dan laporan.
-- **File terkecil** menurunkan resolusi dan kualitas gambar lebih jauh. Jika Anda memilihnya karena batas ukuran unggahan yang ketat, periksa kembali detail penting pada PDF yang diunduh.
+- **File terkecil** menurunkan resolusi dan kualitas gambar lebih jauh. Periksa detail penting di pratinjau sebelum mengunduh.
 
 ## Apakah teks di PDF masih bisa dicari?
 

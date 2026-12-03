@@ -1,4 +1,4 @@
 {
   "name": "PDF-komprimering",
-  "description": "Komprimer skannede PDF-filer og PDF-er med mange bilder i nettleseren. Teksten kan fortsatt markeres, og du kan sammenligne filstørrelsene før nedlasting."
+  "description": "Komprimer PDF-filer til en størrelsesgrense som 500 kB eller 1 MB. Sjekk filstørrelsen og forhåndsvis resultatet før nedlasting. Filen blir i nettleseren din."
 }

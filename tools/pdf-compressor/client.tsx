@@ -1,17 +1,17 @@
-import { useEffect, useId, useRef, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 
+import { DocumentDownload } from "@workspace/ui/components/tool/document-download"
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Card, CardContent } from "@workspace/ui/components/ui/card"
-import { Download, FileText, LoaderCircle } from "@workspace/ui/icons"
+import { Check, FileText, LoaderCircle } from "@workspace/ui/icons"
 import { cn } from "@workspace/ui/lib/utils"
 
-import { presets } from "./protocol"
-import type {
-  CompressionLevel,
-  CompressionRequest,
-  CompressionResult,
-} from "./protocol"
+import { CompressionSettings, compressionSetting } from "./compression-options"
+import type { CompressionOptions } from "./compression-options"
+import { PdfPreview } from "./preview"
+import { formatReduction, formatSize } from "./sizes"
+import type { CompressionRequest, CompressionResult } from "./protocol"
 import type englishMessages from "./messages/en.json"
 
 export type Messages = typeof englishMessages
@@ -19,7 +19,7 @@ export type Messages = typeof englishMessages
 type Props = { lang: string; messages: Messages }
 type Result = Extract<
   CompressionResult,
-  { status: "compressed" | "noSavings" | "signed" }
+  { status: "compressed" | "noSavings" | "signed" | "alreadyFits" }
 >
 type ErrorMessage = "oneFile" | Exclude<CompressionResult, Result>["status"]
 type Activity = "idle" | "compressing" | "cancelled" | Result
@@ -27,17 +27,21 @@ type Activity = "idle" | "compressing" | "cancelled" | Result
 export default function PdfCompressor({ lang, messages }: Props) {
   const picker = useRef<HTMLInputElement>(null)
   const worker = useRef<Worker | null>(null)
-  const levelId = useId()
   const [file, setFile] = useState<File | null>(null)
-  const [level, setLevel] = useState<CompressionLevel>("balanced")
+  const [options, setOptions] = useState<CompressionOptions>({
+    level: "balanced",
+    limit: "500000",
+    customKb: "",
+  })
   const [dragging, setDragging] = useState(false)
   const [activity, setActivity] = useState<Activity>("idle")
   const [error, setError] = useState<ErrorMessage | null>(null)
-  const [url, setUrl] = useState("")
   const busy = activity === "compressing"
   const result = typeof activity === "object" ? activity : null
   const compressed = result?.status === "compressed"
   const download = compressed ? result.blob : result && file
+  const setting = compressionSetting(options)
+  const target = typeof setting === "object" ? setting.targetBytes : undefined
 
   useEffect(
     () => () => {
@@ -46,15 +50,6 @@ export default function PdfCompressor({ lang, messages }: Props) {
     },
     []
   )
-  useEffect(() => {
-    if (!download) {
-      setUrl("")
-      return
-    }
-    const nextUrl = URL.createObjectURL(download)
-    setUrl(nextUrl)
-    return () => URL.revokeObjectURL(nextUrl)
-  }, [download])
 
   function selectFile(files: FileList | null) {
     const nextFile = files?.[0]
@@ -84,7 +79,8 @@ export default function PdfCompressor({ lang, messages }: Props) {
     if (
       status === "compressed" ||
       status === "noSavings" ||
-      status === "signed"
+      status === "signed" ||
+      status === "alreadyFits"
     ) {
       setActivity(response)
     } else {
@@ -94,7 +90,7 @@ export default function PdfCompressor({ lang, messages }: Props) {
   }
 
   function compress() {
-    if (!file || worker.current) return
+    if (!file || worker.current || setting === undefined) return
     setError(null)
     setActivity("compressing")
     try {
@@ -114,7 +110,7 @@ export default function PdfCompressor({ lang, messages }: Props) {
       task.onerror = task.onmessageerror = () => {
         onResult({ status: "compressionFailed" })
       }
-      task.postMessage({ file, level } satisfies CompressionRequest)
+      task.postMessage({ file, setting } satisfies CompressionRequest)
     } catch {
       finish({ status: "compressionFailed" })
     }
@@ -175,37 +171,23 @@ export default function PdfCompressor({ lang, messages }: Props) {
 
         <Card>
           <CardContent className="flex flex-col gap-4">
-            <fieldset className="grid min-w-0 gap-2" disabled={busy}>
-              <legend className="mb-2 font-semibold">
-                {messages.compressionLevel}
-              </legend>
-              {(Object.keys(presets) as CompressionLevel[]).map((key) => (
-                <label
-                  key={key}
-                  className="flex cursor-pointer items-start gap-3 rounded-lg border p-3 has-checked:border-primary/60 has-checked:bg-primary/5"
-                >
-                  <input
-                    type="radio"
-                    className="mt-1 size-4 shrink-0 accent-primary"
-                    name={levelId}
-                    checked={level === key}
-                    onChange={() => {
-                      setLevel(key)
-                      clearAttempt()
-                    }}
-                  />
-                  <span className="min-w-0 text-sm text-muted-foreground">
-                    <span className="mb-0.5 block font-medium text-foreground">
-                      {messages.presets[key].label}
-                    </span>
-                    {messages.presets[key].description}
-                  </span>
-                </label>
-              ))}
-            </fieldset>
+            <CompressionSettings
+              options={options}
+              busy={busy}
+              lang={lang}
+              messages={messages}
+              onChange={(next) => {
+                setOptions(next)
+                clearAttempt()
+              }}
+            />
             <p className="text-sm text-muted-foreground">{messages.keepText}</p>
             <div className="flex flex-wrap gap-2">
-              <Button type="button" disabled={!file || busy} onClick={compress}>
+              <Button
+                type="button"
+                disabled={!file || busy || setting === undefined}
+                onClick={compress}
+              >
                 {busy && (
                   <LoaderCircle
                     className="animate-spin motion-reduce:animate-none"
@@ -271,48 +253,44 @@ export default function PdfCompressor({ lang, messages }: Props) {
                   {messages[result.status]}
                 </p>
               )}
-              {url && (
-                <Button asChild className="w-fit max-w-full">
-                  <a href={url} download={downloadName(file, compressed)}>
-                    <Download data-icon="inline-start" aria-hidden="true" />
-                    {compressed ? messages.download : messages.downloadOriginal}
-                  </a>
-                </Button>
+              {target !== undefined && (
+                <p className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                  <span className="inline-flex items-center gap-2 font-medium">
+                    {download.size <= target && (
+                      <Check
+                        className="size-4 shrink-0 text-emerald-700 dark:text-emerald-400"
+                        aria-hidden="true"
+                      />
+                    )}
+                    {(download.size <= target
+                      ? messages.targetMet
+                      : messages.targetMissed
+                    ).replace("{limit}", formatSize(target, lang, "limit"))}
+                  </span>
+                  <span className="text-xs text-muted-foreground tabular-nums">
+                    ({formatSize(download.size, lang, "bytes")})
+                  </span>
+                </p>
               )}
+              <div>
+                <DocumentDownload
+                  file={download}
+                  filename={downloadName(file, compressed)}
+                  label={
+                    compressed ? messages.download : messages.downloadOriginal
+                  }
+                />
+              </div>
             </CardContent>
           </Card>
         )}
       </div>
+      {download && <PdfPreview file={download} messages={messages.preview} />}
     </div>
   )
-}
-
-function formatSize(size: number, lang: string) {
-  const [unit, divisor]: [string, number] =
-    size >= 1_000_000
-      ? ["megabyte", 1_000_000]
-      : size >= 1000
-        ? ["kilobyte", 1000]
-        : ["byte", 1]
-  return new Intl.NumberFormat(lang, {
-    style: "unit",
-    unit,
-    maximumFractionDigits: 2,
-  }).format(size / divisor)
 }
 
 function downloadName(file: File, compressed: boolean) {
   if (!compressed) return file.name
   return `${file.name.replace(/\.pdf$/i, "")}-compressed.pdf`
-}
-
-function formatReduction(inputSize: number, outputSize: number, lang: string) {
-  const reduction = (inputSize - outputSize) / inputSize
-  return new Intl.NumberFormat(lang, {
-    style: "percent",
-    maximumFractionDigits: 2,
-    ...(reduction > 0 && reduction < 0.0001
-      ? { maximumSignificantDigits: 1 }
-      : {}),
-  }).format(reduction)
 }

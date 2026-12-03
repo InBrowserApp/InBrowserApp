@@ -1,4 +1,4 @@
 {
   "name": "PDF Compressor",
-  "description": "Compress scanned and image-heavy PDFs in your browser. Keep existing text selectable and compare file sizes before downloading."
+  "description": "Compress PDF files to a target size such as 500 KB or 1 MB. Check the actual size and preview the result before downloading. Your PDF stays in your browser."
 }

@@ -1,4 +1,4 @@
 {
   "name": "PDF-Kompressor",
-  "description": "Komprimiere gescannte PDFs und PDFs mit vielen Bildern direkt im Browser. Text bleibt auswählbar. Vergleiche die Dateigrößen vor dem Download."
+  "description": "Komprimiere PDFs auf eine Zielgröße wie 500 KB oder 1 MB. Prüfe Dateigröße und Vorschau vor dem Download. Deine PDF bleibt im Browser."
 }

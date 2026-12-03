@@ -4,14 +4,23 @@ export const presets = {
   small: { maxSide: 1100, jpegQuality: 0.6 },
 } as const
 
+export const targetPresets = [
+  presets.quality,
+  presets.balanced,
+  presets.small,
+  { maxSide: 800, jpegQuality: 0.5 },
+  { maxSide: 560, jpegQuality: 0.4 },
+] as const
+
 export type CompressionLevel = keyof typeof presets
+export type CompressionSetting = CompressionLevel | { targetBytes: number }
 
 export type CompressionRequest = {
   file: File
-  level: CompressionLevel
+  setting: CompressionSetting
 }
 
 export type CompressionResult =
   | { status: "compressed"; blob: Blob }
-  | { status: "noSavings" | "signed" }
+  | { status: "noSavings" | "signed" | "alreadyFits" }
   | { status: "invalidPdf" | "encryptedPdf" | "compressionFailed" }
