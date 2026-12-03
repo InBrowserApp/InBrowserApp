@@ -1574,6 +1574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Penampil HDF5",
+    slug: "hdf5-viewer",
+  },
+  {
+    category: "developer",
     name: "Editor Heksadesimal",
     slug: "hex-editor",
   },

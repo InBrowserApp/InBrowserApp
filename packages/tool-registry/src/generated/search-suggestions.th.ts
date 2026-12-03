@@ -1574,6 +1574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "ตัวดู HDF5",
+    slug: "hdf5-viewer",
+  },
+  {
+    category: "developer",
     name: "เครื่องมือแก้ไขไฟล์เลขฐานสิบหก",
     slug: "hex-editor",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Penampil HDF5",
+  "description": "Buka file .h5 dan .hdf5 di browser. Jelajahi grup dan set data, baca atribut, dan pratinjau irisan array multidimensi secara lokal."
+}

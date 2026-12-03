@@ -1,0 +1,4 @@
+{
+  "name": "Visor HDF5",
+  "description": "Abre archivos .h5 y .hdf5 en el navegador. Explora grupos y conjuntos de datos, lee atributos y previsualiza secciones de matrices multidimensionales localmente."
+}

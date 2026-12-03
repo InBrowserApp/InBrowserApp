@@ -1,0 +1,4 @@
+{
+  "name": "HDF5-viewer",
+  "description": "Open .h5- en .hdf5-bestanden in je browser. Verken groepen en datasets, lees attributen en bekijk lokaal uitsneden van multidimensionale arrays."
+}

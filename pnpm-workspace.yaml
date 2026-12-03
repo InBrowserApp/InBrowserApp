@@ -352,6 +352,7 @@ catalog:
   hyparquet-compressors: 1.1.3
   hyparquet-writer: 0.18.1
   apache-arrow: 21.2.0
+  h5wasm: 0.10.3
   flatbuffers: 25.9.23
   fzstd: 0.1.1
   lz4js: 0.2.0

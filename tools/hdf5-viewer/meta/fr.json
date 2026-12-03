@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse HDF5",
+  "description": "Ouvrez des fichiers .h5 et .hdf5 dans votre navigateur. Explorez les groupes et les jeux de données, consultez les attributs et prévisualisez localement des tranches de tableaux multidimensionnels."
+}
