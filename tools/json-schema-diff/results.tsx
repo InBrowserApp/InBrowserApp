@@ -8,7 +8,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { CardHeader, CardTitle } from "@workspace/ui/components/ui/card"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Search } from "@workspace/ui/icons"
-import type { Change } from "./core/schema"
+import { formatValue, type Change } from "./core/schema"
 import type { Messages } from "./messages"
 
 const filters = [
@@ -68,16 +68,10 @@ function Details({
     return (
       <dl className="grid gap-3 sm:grid-cols-2">
         {change.added.length > 0 && (
-          <Value
-            label={m.added}
-            values={change.added.map((item) => JSON.stringify(item))}
-          />
+          <Value label={m.added} values={change.added.map(formatValue)} />
         )}
         {change.removed.length > 0 && (
-          <Value
-            label={m.removed}
-            values={change.removed.map((item) => JSON.stringify(item))}
-          />
+          <Value label={m.removed} values={change.removed.map(formatValue)} />
         )}
       </dl>
     )
@@ -96,7 +90,7 @@ function Details({
           <Value
             key={side}
             label={m[side]}
-            values={translated ? [] : [JSON.stringify(value)]}
+            values={translated ? [] : [formatValue(value!)]}
             translated={translated}
           />
         )
@@ -131,6 +125,9 @@ export function Results({
     for (const change of changes) totals[groupOf(change)] += 1
     return totals
   }, [changes])
+  const visibleFilters = filters.filter(
+    (key) => (key !== "properties" && key !== "other") || counts[key] > 0
+  )
   const shown = useMemo(() => {
     const term = query.trim().toLowerCase()
     return changes.filter(
@@ -145,7 +142,7 @@ export function Results({
     <ToolPanelCard>
       <CardHeader className="pb-3">
         <CardTitle>
-          <h2 ref={heading} tabIndex={-1}>
+          <h2 ref={heading} tabIndex={-1} className="w-fit">
             {m.results}
           </h2>
         </CardTitle>
@@ -154,7 +151,7 @@ export function Results({
         {changes.length > 0 && (
           <>
             <div className="flex flex-wrap gap-2 px-3 pb-3 sm:px-4">
-              {filters.map((key) => (
+              {visibleFilters.map((key) => (
                 <Button
                   type="button"
                   key={key}

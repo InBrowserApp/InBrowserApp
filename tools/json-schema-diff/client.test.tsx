@@ -45,8 +45,7 @@ describe("JSON Schema Diff UI", () => {
       target: { value: "type" },
     })
     expect(screen.getByRole("status").textContent).toBe(m.noMatches)
-    fireEvent.click(screen.getByRole("button", { name: "Other changes 0" }))
-    expect(screen.getByRole("status").textContent).toBe(m.none)
+    expect(screen.queryByRole("button", { name: "Other changes 0" })).toBeNull()
   })
 
   it("preserves input and allows correction after invalid versions", () => {
@@ -66,6 +65,10 @@ describe("JSON Schema Diff UI", () => {
     compare()
     expect(screen.getByText(m.object)).toBeTruthy()
     expect(screen.getByText("false", { selector: "code" })).toBeTruthy()
+    fireEvent.click(screen.getByRole("button", { name: "Types 0" }))
+    expect(screen.getByRole("status").textContent).toBe(m.none)
+    fireEvent.click(screen.getByRole("button", { name: "Other changes 1" }))
+    expect(screen.getByText(m.object)).toBeTruthy()
   })
 
   it("imports local files and keeps a valid draft on read errors", async () => {

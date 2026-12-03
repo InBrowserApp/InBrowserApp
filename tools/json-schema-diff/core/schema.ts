@@ -1,4 +1,13 @@
-type Json = null | boolean | number | string | Json[] | JsonObject
+import { LosslessNumber, parse, splitNumber } from "lossless-json"
+
+type Json =
+  | null
+  | boolean
+  | number
+  | string
+  | LosslessNumber
+  | Json[]
+  | JsonObject
 type JsonObject = { [key: string]: Json }
 type Schema = boolean | JsonObject
 
@@ -25,7 +34,12 @@ type ParseResult =
   | { error: "invalidJson" | "invalidSchema" }
 
 function object(value: unknown): value is JsonObject {
-  return typeof value === "object" && value !== null && !Array.isArray(value)
+  return (
+    typeof value === "object" &&
+    value !== null &&
+    !Array.isArray(value) &&
+    !(value instanceof LosslessNumber)
+  )
 }
 
 function isSchema(value: unknown): value is Schema {
@@ -35,19 +49,37 @@ function isSchema(value: unknown): value is Schema {
 export function parseSchema(text: string): ParseResult {
   let data: unknown
   try {
-    data = JSON.parse(text.replace(/^\uFEFF/, ""))
+    data = parse(text.replace(/^\uFEFF/, ""))
   } catch {
     return { error: "invalidJson" }
   }
   return isSchema(data) ? { schema: data } : { error: "invalidSchema" }
 }
 
+export function formatValue(value: Json): string {
+  return encodeJson(value, false)
+}
+
 function keyOf(value: Json): string {
-  if (Array.isArray(value)) return `[${value.map(keyOf).join(",")}]`
+  return encodeJson(value, true)
+}
+
+function encodeJson(value: Json, canonical: boolean): string {
+  if (typeof value === "number" || value instanceof LosslessNumber) {
+    const raw = value.toString()
+    if (!canonical) return raw
+    const { sign, digits, exponent } = splitNumber(raw)
+    return Number.isSafeInteger(exponent) ? `${sign}${digits}e${exponent}` : raw
+  }
+  if (Array.isArray(value)) {
+    return `[${value.map((item) => encodeJson(item, canonical)).join(",")}]`
+  }
   if (object(value)) {
-    const entries = Object.keys(value)
-      .sort()
-      .map((key) => `${JSON.stringify(key)}:${keyOf(value[key]!)}`)
+    const keys = Object.keys(value)
+    if (canonical) keys.sort()
+    const entries = keys.map(
+      (key) => `${JSON.stringify(key)}:${encodeJson(value[key]!, canonical)}`
+    )
     return `{${entries.join(",")}}`
   }
   return JSON.stringify(value)
@@ -78,16 +110,72 @@ function pointerFor(parent: string, segment: string) {
   return `${parent}/${segment.replaceAll("~", "~0").replaceAll("/", "~1")}`
 }
 
-export function diffSchemas(earlier: Schema, later: Schema): Change[] {
-  const changes: Change[] = []
-  const pairs = [{ before: earlier, after: later, pointer: "" }]
-  for (const { before, after, pointer } of pairs) {
-    if (typeof before === "boolean" || typeof after === "boolean") {
-      if (before !== after)
-        changes.push({ kind: "value", key: "schema", pointer, before, after })
+function childSchemas(parent: JsonObject, pointer: string) {
+  const children = new Map<string, { schema: Schema; property: boolean }>()
+  for (const key of [
+    "properties",
+    "$defs",
+    "definitions",
+    "items",
+    "prefixItems",
+  ] as const) {
+    const value = parent[key]
+    const path = pointerFor(pointer, key)
+    if (key === "items" && isSchema(value)) {
+      children.set(path, { schema: value, property: false })
       continue
     }
+    const entries =
+      key === "items" || key === "prefixItems"
+        ? values(value)
+        : object(value)
+          ? value
+          : {}
+    for (const [name, schema] of Object.entries(entries)) {
+      if (isSchema(schema))
+        children.set(pointerFor(path, name), {
+          schema,
+          property: key === "properties",
+        })
+    }
+  }
+  return children
+}
 
+type Pair = {
+  before: Schema | undefined
+  after: Schema | undefined
+  pointer: string
+  presence: boolean
+}
+
+export function diffSchemas(earlier: Schema, later: Schema): Change[] {
+  const changes: Change[] = []
+  const pairs: Pair[] = [
+    { before: earlier, after: later, pointer: "", presence: false },
+  ]
+  for (const {
+    before: oldSchema,
+    after: newSchema,
+    pointer,
+    presence,
+  } of pairs) {
+    if (
+      oldSchema !== newSchema &&
+      (presence ||
+        typeof oldSchema === "boolean" ||
+        typeof newSchema === "boolean")
+    ) {
+      changes.push({
+        kind: "value",
+        key: "schema",
+        pointer,
+        before: oldSchema,
+        after: newSchema,
+      })
+    }
+    const before = object(oldSchema) ? oldSchema : {}
+    const after = object(newSchema) ? newSchema : {}
     const beforeNames = object(before.properties)
       ? Object.keys(before.properties)
       : []
@@ -139,50 +227,22 @@ export function diffSchemas(earlier: Schema, later: Schema): Change[] {
       })
     }
 
-    for (const key of [
-      "properties",
-      "$defs",
-      "definitions",
-      "items",
-      "prefixItems",
-    ] as const) {
-      const left = before[key]
-      const right = after[key]
-      const path = pointerFor(pointer, key)
-      if (key === "items" && isSchema(left) && isSchema(right)) {
-        pairs.push({ before: left, after: right, pointer: path })
-        continue
-      }
-      if (key === "items" || key === "prefixItems") {
-        if (Array.isArray(left) && Array.isArray(right)) {
-          for (const [index, oldItem] of left.entries()) {
-            const newItem = right[index]
-            if (isSchema(oldItem) && isSchema(newItem))
-              pairs.push({
-                before: oldItem,
-                after: newItem,
-                pointer: pointerFor(path, String(index)),
-              })
-          }
-        }
-        continue
-      }
-      if (object(left) && object(right)) {
-        for (const [name, oldChild] of Object.entries(left)) {
-          const newChild = right[name]
-          if (
-            Object.hasOwn(right, name) &&
-            isSchema(oldChild) &&
-            isSchema(newChild)
-          ) {
-            pairs.push({
-              before: oldChild,
-              after: newChild,
-              pointer: pointerFor(path, name),
-            })
-          }
-        }
-      }
+    const oldChildren = childSchemas(before, pointer)
+    const newChildren = childSchemas(after, pointer)
+    for (const path of new Set([
+      ...oldChildren.keys(),
+      ...newChildren.keys(),
+    ])) {
+      const oldChild = oldChildren.get(path)
+      const newChild = newChildren.get(path)
+      const presence = !oldChild || !newChild
+      if (presence && (oldChild?.property ?? newChild?.property)) continue
+      pairs.push({
+        before: oldChild?.schema,
+        after: newChild?.schema,
+        pointer: path,
+        presence,
+      })
     }
   }
   return changes

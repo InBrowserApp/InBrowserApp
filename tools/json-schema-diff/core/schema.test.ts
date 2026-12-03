@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest"
-import { diffSchemas, parseSchema } from "./schema"
+import { diffSchemas, formatValue, parseSchema } from "./schema"
 
 function parse(text: string) {
   const value = parseSchema(text)
@@ -108,6 +108,44 @@ describe("schema diff", () => {
     ])
   })
 
+  it("keeps precise enum numbers while treating equivalent numerical spellings alike", () => {
+    expect(
+      diffSchemas(
+        parse('{"enum":[1, -0, 1e309]}'),
+        parse('{"enum":[0, 1.0, 10e308]}')
+      )
+    ).toEqual([])
+    const [change] = diffSchemas(
+      parse('{"enum":[9007199254740992]}'),
+      parse('{"enum":[9007199254740993]}')
+    )
+    expect(change?.kind).toBe("set")
+    if (change?.kind === "set") {
+      expect(change.added.map(formatValue)).toEqual(["9007199254740993"])
+      expect(change.removed.map(formatValue)).toEqual(["9007199254740992"])
+    }
+    expect(
+      diffSchemas(
+        parse('{"enum":[1e999999999999999999999]}'),
+        parse('{"enum":[1e999999999999999999998]}')
+      )
+    ).toHaveLength(1)
+  })
+
+  it("formats arbitrary JSON enum objects without treating their fields as number metadata", () => {
+    const [change] = diffSchemas(
+      parse('{"enum":[0]}'),
+      parse(
+        '{"enum":[{"isLosslessNumber":true,"toString":null,"value":9007199254740993}]}'
+      )
+    )
+    if (change?.kind !== "set")
+      throw new Error("Expected an enum membership change")
+    expect(change.added.map(formatValue)).toEqual([
+      '{"isLosslessNumber":true,"toString":null,"value":9007199254740993}',
+    ])
+  })
+
   it("uses escaped pointers for properties, named definitions and tuple positions", () => {
     const before = parse(
       `{"properties":{"x/y~":false,"legacy":true,"skip":1,"__proto__":{"type":"object"}},"$defs":{"key":{"$ref":"#old"}},"definitions":{"old":{"type":"number"}},"items":[{},true,{}],"prefixItems":[{"type":"number"}]}`
@@ -118,6 +156,7 @@ describe("schema diff", () => {
     expect(diffSchemas(before, after)).toMatchObject([
       { key: "properties", pointer: "/properties", removed: ["legacy"] },
       { key: "schema", pointer: "/properties/x~1y~0", before: false },
+      { key: "type", pointer: "/properties/x~1y~0/type" },
       { key: "type", pointer: "/properties/__proto__/type" },
       {
         key: "reference",
@@ -127,6 +166,8 @@ describe("schema diff", () => {
       },
       { key: "type", pointer: "/definitions/old/type" },
       { key: "type", pointer: "/items/0/type" },
+      { key: "schema", pointer: "/items/1", before: true, after: undefined },
+      { key: "schema", pointer: "/items/2", before: {}, after: undefined },
       { key: "type", pointer: "/prefixItems/0/type" },
     ])
     expect(
@@ -140,7 +181,7 @@ describe("schema diff", () => {
     ).toBe("/prefixItems/0")
   })
 
-  it("compares boolean schemas and only descends into paired schemas", () => {
+  it("compares boolean schemas and descends into new or removed declarations", () => {
     expect(diffSchemas(true, true)).toEqual([])
     expect(diffSchemas(true, false)).toMatchObject([
       { key: "schema", pointer: "", before: true, after: false },
@@ -150,19 +191,44 @@ describe("schema diff", () => {
     ])
     expect(
       diffSchemas(
+        {},
+        { items: { type: "string" }, $defs: { record: { required: ["name"] } } }
+      )
+    ).toMatchObject([
+      { key: "schema", pointer: "/$defs/record", before: undefined },
+      { key: "required", pointer: "/$defs/record/required", added: ["name"] },
+      { key: "schema", pointer: "/items", before: undefined },
+      {
+        key: "type",
+        pointer: "/items/type",
+        before: undefined,
+        after: "string",
+      },
+    ])
+    expect(
+      diffSchemas(
         {
-          items: 42,
+          items: true,
           prefixItems: [null, { type: "array" }],
           $defs: { invalid: null },
         },
-        { items: {}, prefixItems: [true, null], $defs: { invalid: null } }
+        { items: [], prefixItems: [true] }
       )
-    ).toEqual([])
-    expect(
-      diffSchemas(
-        { items: true, properties: { changed: {} } },
-        { items: [], properties: { changed: 42 } }
-      )
-    ).toEqual([])
+    ).toMatchObject([
+      { key: "schema", pointer: "/items", before: true, after: undefined },
+      { key: "schema", pointer: "/prefixItems/1", after: undefined },
+      {
+        key: "type",
+        pointer: "/prefixItems/1/type",
+        before: "array",
+        after: undefined,
+      },
+      {
+        key: "schema",
+        pointer: "/prefixItems/0",
+        before: undefined,
+        after: true,
+      },
+    ])
   })
 })
