@@ -92,7 +92,7 @@ function stampPage(
   })
 }
 
-export async function stampPdf(
+async function stampPdf(
   file: File,
   range: NumberedRange,
   format: NumberFormat,
