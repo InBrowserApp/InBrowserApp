@@ -5,7 +5,7 @@
   "depth": "Tiefe",
   "height": "Höhe",
   "thickness": "Materialstärke",
-  "kerf": "Schnittfugenbreite",
+  "kerf": "Schnittbreite",
   "kerfHelp": "Gib die volle Breite des Laserschnitts ein. Wähle 0, wenn die Schneidesoftware oder der Fertigungsdienst die Schnittfuge bereits ausgleicht.",
   "preview": "Schnittlayout",
   "bottom": "Boden",

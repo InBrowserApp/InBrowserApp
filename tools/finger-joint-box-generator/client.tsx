@@ -219,7 +219,7 @@ export default function Client({
               {messages.updatePreview}
             </p>
           )}
-          <div className="grid grid-cols-2 gap-2 border-t pt-3">
+          <div className="grid gap-2 border-t pt-3 min-[360px]:grid-cols-2">
             <Button
               className="h-auto min-h-11 min-w-0 px-2 whitespace-normal"
               type="button"
