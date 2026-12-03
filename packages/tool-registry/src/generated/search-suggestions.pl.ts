@@ -2048,6 +2048,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "3d-cad",
+    name: "Generator litofanii ze zdjęcia",
+    slug: "lithophane-maker",
+  },
+  {
     category: "finance",
     name: "Kalkulator rat kredytu",
     slug: "loan-amortization-calculator",

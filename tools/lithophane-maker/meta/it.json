@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di litofanie",
+  "description": "Trasforma una foto in una litofania piatta da stampare in 3D. Imposta dimensioni e spessore, controlla l’anteprima retroilluminata e scarica un STL per lo slicer."
+}

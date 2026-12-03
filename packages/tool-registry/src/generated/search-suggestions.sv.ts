@@ -2048,6 +2048,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "3d-cad",
+    name: "Skapa en litofan av ett foto",
+    slug: "lithophane-maker",
+  },
+  {
     category: "finance",
     name: "Lånekalkylator med amorteringsplan",
     slug: "loan-amortization-calculator",

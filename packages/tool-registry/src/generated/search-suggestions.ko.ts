@@ -2048,6 +2048,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "3d-cad",
+    name: "리소페인 만들기",
+    slug: "lithophane-maker",
+  },
+  {
     category: "finance",
     name: "대출 상환 계산기",
     slug: "loan-amortization-calculator",

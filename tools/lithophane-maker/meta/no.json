@@ -1,0 +1,4 @@
+{
+  "name": "Lag en litofan fra et bilde",
+  "description": "Gjør et bilde om til en flat litofan for 3D-printing. Angi mål og tykkelse, se motivet med lys bakfra og last ned en STL-fil til sliceren."
+}

@@ -53634,6 +53634,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["text-diff", "text-line-sorter"],
   },
   {
+    slug: "lithophane-maker",
+    category: "3d-cad",
+    icon: "layers",
+    tags: [
+      "lithophane",
+      "photo",
+      "image",
+      "stl",
+      "3d printing",
+      "backlit",
+      "light panel",
+    ],
+    locales: {
+      ar: {
+        name: "صانع الليثوفان من الصور",
+        description:
+          "حوّل صورة إلى لوح ليثوفان مسطّح للطباعة ثلاثية الأبعاد. اضبط الأبعاد والسماكة، وعاين اللوح بإضاءة خلفية، ثم نزّل ملف STL جاهزًا لبرنامج التقطيع.",
+      },
+      de: {
+        name: "Lithophanie-Generator",
+        description:
+          "Verwandle ein Foto in eine flache Lithophanie für den 3D-Druck. Stelle Größe und Dicke ein, prüfe die Gegenlichtvorschau und lade eine STL für den Slicer herunter.",
+      },
+      en: {
+        name: "Lithophane Maker",
+        description:
+          "Turn a photo into a flat lithophane for 3D printing. Set its size and thickness, preview it backlit, and download a slicer-ready STL.",
+      },
+      es: {
+        name: "Generador de litofanías",
+        description:
+          "Convierte una foto en una litofanía plana para impresión 3D. Ajusta el tamaño y el grosor, previsualízala a contraluz y descarga un STL para tu laminador.",
+      },
+      fr: {
+        name: "Générateur de lithophanie",
+        description:
+          "Transformez une photo en lithophanie plate à imprimer en 3D. Réglez ses dimensions et son épaisseur, prévisualisez-la à contre-jour et téléchargez un STL pour votre slicer.",
+      },
+      he: {
+        name: "יצירת ליטופן מתמונה",
+        description:
+          "המרת תמונה לליטופן שטוח להדפסה בתלת־ממד. אפשר לקבוע מידות ועובי, לראות איך התמונה תיראה בתאורה אחורית ולהוריד קובץ STL לתוכנת חיתוך.",
+      },
+      hi: {
+        name: "फ़ोटो से लिथोफ़ेन बनाने का टूल",
+        description:
+          "फ़ोटो को 3D प्रिंटिंग के लिए सपाट लिथोफ़ेन में बदलें। आकार और मोटाई तय करें, पीछे से रोशनी में पूर्वावलोकन देखें और स्लाइसर के लिए STL डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Lithophane dari Foto",
+        description:
+          "Ubah foto menjadi panel lithophane datar untuk dicetak 3D. Atur ukuran dan ketebalan, lihat pratinjau dengan cahaya dari belakang, lalu unduh STL untuk aplikasi slicer.",
+      },
+      it: {
+        name: "Generatore di litofanie",
+        description:
+          "Trasforma una foto in una litofania piatta da stampare in 3D. Imposta dimensioni e spessore, controlla l’anteprima retroilluminata e scarica un STL per lo slicer.",
+      },
+      ja: {
+        name: "リトフェイン作成",
+        description:
+          "写真を3Dプリント用の平らなリトフェインに変換。サイズと厚さを設定し、背面から照らしたプレビューを確認して、スライサー用のSTLをダウンロードできます。",
+      },
+      ko: {
+        name: "리소페인 만들기",
+        description:
+          "사진을 3D 프린팅용 평면 리소페인으로 변환하세요. 크기와 두께를 설정하고 역광 미리보기를 확인한 뒤 슬라이서용 STL을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Lithophane daripada Foto",
+        description:
+          "Tukar foto kepada panel lithophane rata untuk cetakan 3D. Tetapkan saiz dan ketebalan, pratonton dengan cahaya dari belakang dan muat turun fail STL untuk perisian penghiris.",
+      },
+      nl: {
+        name: "Lithofaan maken",
+        description:
+          "Maak van een foto een vlakke lithofaan om te 3D-printen. Stel de afmetingen en dikte in, bekijk het effect van tegenlicht en download een STL voor je slicer.",
+      },
+      no: {
+        name: "Lag en litofan fra et bilde",
+        description:
+          "Gjør et bilde om til en flat litofan for 3D-printing. Angi mål og tykkelse, se motivet med lys bakfra og last ned en STL-fil til sliceren.",
+      },
+      pl: {
+        name: "Generator litofanii ze zdjęcia",
+        description:
+          "Zamień zdjęcie w płaską litofanię do druku 3D. Ustaw wymiary i grubość, zobacz efekt podświetlenia i pobierz plik STL gotowy do otwarcia w slicerze.",
+      },
+      pt: {
+        name: "Gerador de litofania",
+        description:
+          "Transforme uma foto em uma litofania plana para impressão 3D. Ajuste tamanho e espessura, veja a simulação de luz por trás e baixe um STL para o fatiador.",
+      },
+      ru: {
+        name: "Литофания из фото",
+        description:
+          "Превратите фото в плоскую литофанию для 3D-печати. Задайте размер и толщину, оцените изображение на просвет и скачайте STL для слайсера.",
+      },
+      sv: {
+        name: "Skapa en litofan av ett foto",
+        description:
+          "Gör ett foto till en platt litofan för 3D-utskrift. Ställ in mått och tjocklek, granska motivet med ljus bakifrån och ladda ner en STL-fil för din slicer.",
+      },
+      th: {
+        name: "สร้างลิโทเฟนจากรูปถ่าย",
+        description:
+          "เปลี่ยนรูปถ่ายเป็นแผ่นลิโทเฟนแบบแบนสำหรับพิมพ์ 3 มิติ กำหนดขนาดและความหนา ดูตัวอย่างเมื่อส่องไฟจากด้านหลัง แล้วดาวน์โหลด STL สำหรับโปรแกรมตัดชั้น",
+      },
+      tr: {
+        name: "Fotoğraftan Litofan Oluşturucu",
+        description:
+          "Fotoğrafınızı 3D baskıya uygun düz bir litofana dönüştürün. Boyut ve kalınlığı ayarlayın, arkadan aydınlatılmış önizlemeye bakın ve dilimleyici için STL indirin.",
+      },
+      vi: {
+        name: "Tạo lithophane từ ảnh",
+        description:
+          "Biến ảnh thành tấm lithophane phẳng để in 3D. Chỉnh kích thước và độ dày, xem trước khi chiếu sáng từ phía sau, rồi tải tệp STL cho phần mềm cắt lớp.",
+      },
+      "zh-CN": {
+        name: "透光浮雕生成器",
+        description:
+          "将照片转换为可供 3D 打印的平面透光浮雕。设置尺寸和厚度，查看背光预览，并下载供切片软件使用的 STL。",
+      },
+      "zh-TW": {
+        name: "透光浮雕產生器",
+        description:
+          "將照片轉換成可供 3D 列印的平面透光浮雕。設定尺寸和厚度、查看背光預覽，並下載供切片軟體使用的 STL。",
+      },
+    },
+    relatedGroups: ["stl-printing"],
+    relatedTools: ["stl-viewer", "stl-to-3mf-converter"],
+  },
+  {
     slug: "loan-amortization-calculator",
     category: "finance",
     icon: "calculator",
@@ -158420,6 +158553,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["text-comparison"],
     relatedTools: ["text-diff", "text-line-sorter"],
+  },
+  "lithophane-maker": {
+    slug: "lithophane-maker",
+    category: "3d-cad",
+    icon: "layers",
+    tags: [
+      "lithophane",
+      "photo",
+      "image",
+      "stl",
+      "3d printing",
+      "backlit",
+      "light panel",
+    ],
+    locales: {
+      ar: {
+        name: "صانع الليثوفان من الصور",
+        description:
+          "حوّل صورة إلى لوح ليثوفان مسطّح للطباعة ثلاثية الأبعاد. اضبط الأبعاد والسماكة، وعاين اللوح بإضاءة خلفية، ثم نزّل ملف STL جاهزًا لبرنامج التقطيع.",
+      },
+      de: {
+        name: "Lithophanie-Generator",
+        description:
+          "Verwandle ein Foto in eine flache Lithophanie für den 3D-Druck. Stelle Größe und Dicke ein, prüfe die Gegenlichtvorschau und lade eine STL für den Slicer herunter.",
+      },
+      en: {
+        name: "Lithophane Maker",
+        description:
+          "Turn a photo into a flat lithophane for 3D printing. Set its size and thickness, preview it backlit, and download a slicer-ready STL.",
+      },
+      es: {
+        name: "Generador de litofanías",
+        description:
+          "Convierte una foto en una litofanía plana para impresión 3D. Ajusta el tamaño y el grosor, previsualízala a contraluz y descarga un STL para tu laminador.",
+      },
+      fr: {
+        name: "Générateur de lithophanie",
+        description:
+          "Transformez une photo en lithophanie plate à imprimer en 3D. Réglez ses dimensions et son épaisseur, prévisualisez-la à contre-jour et téléchargez un STL pour votre slicer.",
+      },
+      he: {
+        name: "יצירת ליטופן מתמונה",
+        description:
+          "המרת תמונה לליטופן שטוח להדפסה בתלת־ממד. אפשר לקבוע מידות ועובי, לראות איך התמונה תיראה בתאורה אחורית ולהוריד קובץ STL לתוכנת חיתוך.",
+      },
+      hi: {
+        name: "फ़ोटो से लिथोफ़ेन बनाने का टूल",
+        description:
+          "फ़ोटो को 3D प्रिंटिंग के लिए सपाट लिथोफ़ेन में बदलें। आकार और मोटाई तय करें, पीछे से रोशनी में पूर्वावलोकन देखें और स्लाइसर के लिए STL डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Lithophane dari Foto",
+        description:
+          "Ubah foto menjadi panel lithophane datar untuk dicetak 3D. Atur ukuran dan ketebalan, lihat pratinjau dengan cahaya dari belakang, lalu unduh STL untuk aplikasi slicer.",
+      },
+      it: {
+        name: "Generatore di litofanie",
+        description:
+          "Trasforma una foto in una litofania piatta da stampare in 3D. Imposta dimensioni e spessore, controlla l’anteprima retroilluminata e scarica un STL per lo slicer.",
+      },
+      ja: {
+        name: "リトフェイン作成",
+        description:
+          "写真を3Dプリント用の平らなリトフェインに変換。サイズと厚さを設定し、背面から照らしたプレビューを確認して、スライサー用のSTLをダウンロードできます。",
+      },
+      ko: {
+        name: "리소페인 만들기",
+        description:
+          "사진을 3D 프린팅용 평면 리소페인으로 변환하세요. 크기와 두께를 설정하고 역광 미리보기를 확인한 뒤 슬라이서용 STL을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Lithophane daripada Foto",
+        description:
+          "Tukar foto kepada panel lithophane rata untuk cetakan 3D. Tetapkan saiz dan ketebalan, pratonton dengan cahaya dari belakang dan muat turun fail STL untuk perisian penghiris.",
+      },
+      nl: {
+        name: "Lithofaan maken",
+        description:
+          "Maak van een foto een vlakke lithofaan om te 3D-printen. Stel de afmetingen en dikte in, bekijk het effect van tegenlicht en download een STL voor je slicer.",
+      },
+      no: {
+        name: "Lag en litofan fra et bilde",
+        description:
+          "Gjør et bilde om til en flat litofan for 3D-printing. Angi mål og tykkelse, se motivet med lys bakfra og last ned en STL-fil til sliceren.",
+      },
+      pl: {
+        name: "Generator litofanii ze zdjęcia",
+        description:
+          "Zamień zdjęcie w płaską litofanię do druku 3D. Ustaw wymiary i grubość, zobacz efekt podświetlenia i pobierz plik STL gotowy do otwarcia w slicerze.",
+      },
+      pt: {
+        name: "Gerador de litofania",
+        description:
+          "Transforme uma foto em uma litofania plana para impressão 3D. Ajuste tamanho e espessura, veja a simulação de luz por trás e baixe um STL para o fatiador.",
+      },
+      ru: {
+        name: "Литофания из фото",
+        description:
+          "Превратите фото в плоскую литофанию для 3D-печати. Задайте размер и толщину, оцените изображение на просвет и скачайте STL для слайсера.",
+      },
+      sv: {
+        name: "Skapa en litofan av ett foto",
+        description:
+          "Gör ett foto till en platt litofan för 3D-utskrift. Ställ in mått och tjocklek, granska motivet med ljus bakifrån och ladda ner en STL-fil för din slicer.",
+      },
+      th: {
+        name: "สร้างลิโทเฟนจากรูปถ่าย",
+        description:
+          "เปลี่ยนรูปถ่ายเป็นแผ่นลิโทเฟนแบบแบนสำหรับพิมพ์ 3 มิติ กำหนดขนาดและความหนา ดูตัวอย่างเมื่อส่องไฟจากด้านหลัง แล้วดาวน์โหลด STL สำหรับโปรแกรมตัดชั้น",
+      },
+      tr: {
+        name: "Fotoğraftan Litofan Oluşturucu",
+        description:
+          "Fotoğrafınızı 3D baskıya uygun düz bir litofana dönüştürün. Boyut ve kalınlığı ayarlayın, arkadan aydınlatılmış önizlemeye bakın ve dilimleyici için STL indirin.",
+      },
+      vi: {
+        name: "Tạo lithophane từ ảnh",
+        description:
+          "Biến ảnh thành tấm lithophane phẳng để in 3D. Chỉnh kích thước và độ dày, xem trước khi chiếu sáng từ phía sau, rồi tải tệp STL cho phần mềm cắt lớp.",
+      },
+      "zh-CN": {
+        name: "透光浮雕生成器",
+        description:
+          "将照片转换为可供 3D 打印的平面透光浮雕。设置尺寸和厚度，查看背光预览，并下载供切片软件使用的 STL。",
+      },
+      "zh-TW": {
+        name: "透光浮雕產生器",
+        description:
+          "將照片轉換成可供 3D 列印的平面透光浮雕。設定尺寸和厚度、查看背光預覽，並下載供切片軟體使用的 STL。",
+      },
+    },
+    relatedGroups: ["stl-printing"],
+    relatedTools: ["stl-viewer", "stl-to-3mf-converter"],
   },
   "loan-amortization-calculator": {
     slug: "loan-amortization-calculator",

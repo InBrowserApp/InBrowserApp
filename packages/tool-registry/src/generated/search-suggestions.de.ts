@@ -2048,6 +2048,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "3d-cad",
+    name: "Lithophanie-Generator",
+    slug: "lithophane-maker",
+  },
+  {
     category: "finance",
     name: "Tilgungsrechner für Kredite",
     slug: "loan-amortization-calculator",
