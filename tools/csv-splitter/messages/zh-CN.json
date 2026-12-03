@@ -1,0 +1,18 @@
+{
+  "choose": "选择 CSV 文件",
+  "replace": "更换文件",
+  "drop": "将 CSV 文件拖到这里",
+  "rows": "每个文件的数据行数",
+  "hint": "每个拆分文件都会保留表头。表头不计入行数上限。",
+  "split": "拆分 CSV",
+  "splitting": "正在拆分 CSV…",
+  "cancel": "取消",
+  "ready": "ZIP 已就绪",
+  "totalRows": "数据行数",
+  "files": "CSV 文件数",
+  "download": "下载 ZIP",
+  "noRows": "请选择包含表头和至少一行数据的 CSV 文件。",
+  "invalidCsv": "无法读取此 CSV。请检查字段的引号，必要时将文件另存为 UTF-8 编码。",
+  "invalidLimit": "请输入大于 0 的整数作为数据行数。",
+  "failed": "无法拆分此 CSV，请重试。"
+}

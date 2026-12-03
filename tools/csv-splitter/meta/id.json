@@ -1,0 +1,4 @@
+{
+  "name": "Pisahkan CSV Berdasarkan Baris",
+  "description": "Pisahkan CSV berdasarkan jumlah baris data langsung di browser. Pertahankan header di setiap bagian dan baris baru di dalam sel, lalu unduh semua hasilnya sebagai ZIP."
+}

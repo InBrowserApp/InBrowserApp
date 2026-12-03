@@ -1,0 +1,4 @@
+{
+  "name": "CSV-bestand splitsen op aantal rijen",
+  "description": "Splits een CSV-bestand in je browser op het aantal gegevensrijen. Behoud meerregelige cellen, herhaal de koprij in elk deel en download alle delen als ZIP."
+}

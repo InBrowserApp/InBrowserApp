@@ -1,0 +1,18 @@
+{
+  "choose": "Chọn tệp CSV",
+  "replace": "Đổi tệp",
+  "drop": "Thả tệp CSV vào đây",
+  "rows": "Số hàng dữ liệu mỗi tệp",
+  "hint": "Mỗi phần đều lặp lại hàng tiêu đề. Hàng tiêu đề không tính vào giới hạn số hàng.",
+  "split": "Tách CSV",
+  "splitting": "Đang tách CSV…",
+  "cancel": "Hủy",
+  "ready": "ZIP đã sẵn sàng",
+  "totalRows": "Số hàng dữ liệu",
+  "files": "Số tệp CSV",
+  "download": "Tải ZIP xuống",
+  "noRows": "Hãy dùng CSV có hàng tiêu đề và ít nhất một hàng dữ liệu.",
+  "invalidCsv": "Không thể đọc CSV này. Hãy kiểm tra dấu ngoặc kép và lưu tệp dưới dạng UTF-8 nếu cần.",
+  "invalidLimit": "Nhập số nguyên lớn hơn 0 cho số hàng dữ liệu.",
+  "failed": "Không thể tách CSV. Hãy thử lại."
+}

@@ -1,0 +1,15 @@
+import { defineTool } from "@workspace/tool-sdk"
+
+export const tool = defineTool({
+  category: "spreadsheet",
+  icon: "split",
+  tags: [
+    "csv",
+    "split csv",
+    "split csv file by rows",
+    "row limit",
+    "header",
+    "zip",
+  ],
+  relatedTools: ["join-csv-files", "csv-editor", "csv-random-sampler"],
+})

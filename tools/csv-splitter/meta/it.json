@@ -1,0 +1,4 @@
+{
+  "name": "Dividi CSV per righe",
+  "description": "Dividi un file CSV per numero di righe nel browser. Il risultato ripete l’intestazione in ogni parte, mantiene intatte le celle su più righe e si scarica in uno ZIP."
+}

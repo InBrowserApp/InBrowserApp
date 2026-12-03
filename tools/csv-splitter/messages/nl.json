@@ -1,0 +1,18 @@
+{
+  "choose": "Kies een CSV-bestand",
+  "replace": "Bestand vervangen",
+  "drop": "Sleep een CSV-bestand hierheen",
+  "rows": "Gegevensrijen per bestand",
+  "hint": "Elk deel bevat de koprij. De koprij telt niet mee voor de rijlimiet.",
+  "split": "CSV splitsen",
+  "splitting": "CSV splitsen…",
+  "cancel": "Annuleren",
+  "ready": "ZIP-bestand staat klaar",
+  "totalRows": "Gegevensrijen",
+  "files": "CSV-bestanden",
+  "download": "ZIP downloaden",
+  "noRows": "Gebruik een CSV-bestand met een koprij en minstens één gegevensrij.",
+  "invalidCsv": "Kan dit CSV-bestand niet lezen. Controleer de aanhalingstekens en sla het bestand zo nodig op als UTF-8.",
+  "invalidLimit": "Voer voor het aantal gegevensrijen een geheel getal groter dan nul in.",
+  "failed": "Kan het CSV-bestand niet splitsen. Probeer het opnieuw."
+}

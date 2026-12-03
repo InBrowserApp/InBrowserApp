@@ -1,0 +1,18 @@
+{
+  "choose": "CSV 파일 선택",
+  "replace": "파일 바꾸기",
+  "drop": "CSV 파일을 여기에 놓으세요",
+  "rows": "파일당 데이터 행 수",
+  "hint": "각 파일에 머리글이 반복됩니다. 머리글은 행 수 제한에 포함되지 않습니다.",
+  "split": "CSV 분할",
+  "splitting": "CSV 분할 중…",
+  "cancel": "취소",
+  "ready": "ZIP 준비 완료",
+  "totalRows": "데이터 행 수",
+  "files": "CSV 파일 수",
+  "download": "ZIP 다운로드",
+  "noRows": "머리글과 하나 이상의 데이터 행이 있는 CSV를 사용하세요.",
+  "invalidCsv": "이 CSV를 읽을 수 없습니다. 따옴표를 확인하고 필요한 경우 파일을 UTF-8로 저장하세요.",
+  "invalidLimit": "0보다 큰 정수로 데이터 행 수를 입력하세요.",
+  "failed": "CSV를 분할하지 못했습니다. 다시 시도하세요."
+}

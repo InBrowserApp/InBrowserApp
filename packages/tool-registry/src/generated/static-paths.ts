@@ -14722,6 +14722,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "csv-splitter",
+    language: "ar",
+  },
+  {
+    slug: "csv-splitter",
+    language: "de",
+  },
+  {
+    slug: "csv-splitter",
+    language: "en",
+  },
+  {
+    slug: "csv-splitter",
+    language: "es",
+  },
+  {
+    slug: "csv-splitter",
+    language: "fr",
+  },
+  {
+    slug: "csv-splitter",
+    language: "he",
+  },
+  {
+    slug: "csv-splitter",
+    language: "hi",
+  },
+  {
+    slug: "csv-splitter",
+    language: "id",
+  },
+  {
+    slug: "csv-splitter",
+    language: "it",
+  },
+  {
+    slug: "csv-splitter",
+    language: "ja",
+  },
+  {
+    slug: "csv-splitter",
+    language: "ko",
+  },
+  {
+    slug: "csv-splitter",
+    language: "ms",
+  },
+  {
+    slug: "csv-splitter",
+    language: "nl",
+  },
+  {
+    slug: "csv-splitter",
+    language: "no",
+  },
+  {
+    slug: "csv-splitter",
+    language: "pl",
+  },
+  {
+    slug: "csv-splitter",
+    language: "pt",
+  },
+  {
+    slug: "csv-splitter",
+    language: "ru",
+  },
+  {
+    slug: "csv-splitter",
+    language: "sv",
+  },
+  {
+    slug: "csv-splitter",
+    language: "th",
+  },
+  {
+    slug: "csv-splitter",
+    language: "tr",
+  },
+  {
+    slug: "csv-splitter",
+    language: "vi",
+  },
+  {
+    slug: "csv-splitter",
+    language: "zh-CN",
+  },
+  {
+    slug: "csv-splitter",
+    language: "zh-TW",
+  },
+  {
     slug: "csv-to-json-converter",
     language: "ar",
   },

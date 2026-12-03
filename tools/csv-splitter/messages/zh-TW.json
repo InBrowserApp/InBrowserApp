@@ -1,0 +1,18 @@
+{
+  "choose": "選擇 CSV 檔案",
+  "replace": "更換檔案",
+  "drop": "將 CSV 檔案拖放至此",
+  "rows": "每個檔案的資料列數",
+  "hint": "每份檔案都會保留標題列。標題列不計入資料列上限。",
+  "split": "分割 CSV",
+  "splitting": "正在分割 CSV…",
+  "cancel": "取消",
+  "ready": "ZIP 已就緒",
+  "totalRows": "資料列數",
+  "files": "CSV 檔案數",
+  "download": "下載 ZIP",
+  "noRows": "請使用含有標題列和至少一列資料的 CSV 檔案。",
+  "invalidCsv": "無法讀取這個 CSV 檔案。請檢查引號，必要時將檔案另存為 UTF-8 編碼。",
+  "invalidLimit": "請輸入大於零的整數作為資料列數。",
+  "failed": "無法分割 CSV。請再試一次。"
+}

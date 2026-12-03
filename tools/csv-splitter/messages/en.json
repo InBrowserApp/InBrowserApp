@@ -1,0 +1,18 @@
+{
+  "choose": "Choose CSV file",
+  "replace": "Change file",
+  "drop": "Drop a CSV file here",
+  "rows": "Data rows per file",
+  "hint": "Every part repeats the header. The header does not count toward the row limit.",
+  "split": "Split CSV",
+  "splitting": "Splitting CSV…",
+  "cancel": "Cancel",
+  "ready": "ZIP ready",
+  "totalRows": "Data rows",
+  "files": "CSV files",
+  "download": "Download ZIP",
+  "noRows": "Use a CSV with a header and at least one data row.",
+  "invalidCsv": "This CSV could not be read. Check the quotation marks and save the file as UTF-8 if needed.",
+  "invalidLimit": "Enter a whole number of data rows greater than zero.",
+  "failed": "The CSV could not be split. Try again."
+}

@@ -1,0 +1,18 @@
+{
+  "choose": "Välj CSV-fil",
+  "replace": "Byt fil",
+  "drop": "Släpp en CSV-fil här",
+  "rows": "Datarader per fil",
+  "hint": "Varje delfil får samma rubrikrad. Rubrikraden räknas inte in i radgränsen.",
+  "split": "Dela upp CSV",
+  "splitting": "Delar upp CSV-filen…",
+  "cancel": "Avbryt",
+  "ready": "ZIP-filen är klar",
+  "totalRows": "Datarader",
+  "files": "CSV-filer",
+  "download": "Ladda ner ZIP",
+  "noRows": "Använd en CSV-fil med en rubrikrad och minst en datarad.",
+  "invalidCsv": "CSV-filen gick inte att läsa. Kontrollera citattecknen och spara vid behov filen som UTF-8.",
+  "invalidLimit": "Ange ett heltal större än noll för antalet datarader.",
+  "failed": "CSV-filen gick inte att dela upp. Försök igen."
+}

@@ -1,0 +1,18 @@
+{
+  "choose": "Pilih fail CSV",
+  "replace": "Gantikan fail",
+  "drop": "Lepaskan fail CSV di sini",
+  "rows": "Baris data setiap fail",
+  "hint": "Setiap bahagian mengandungi baris tajuk yang sama. Baris tajuk tidak dikira dalam had baris.",
+  "split": "Pisahkan CSV",
+  "splitting": "Memisahkan CSV…",
+  "cancel": "Batal",
+  "ready": "Fail ZIP sedia dimuat turun",
+  "totalRows": "Baris data",
+  "files": "Fail CSV",
+  "download": "Muat turun ZIP",
+  "noRows": "Gunakan fail CSV dengan baris tajuk dan sekurang-kurangnya satu baris data.",
+  "invalidCsv": "Fail CSV ini tidak dapat dibaca. Semak tanda petik dan simpan fail dalam UTF-8 jika perlu.",
+  "invalidLimit": "Masukkan bilangan baris data sebagai nombor bulat yang lebih besar daripada sifar.",
+  "failed": "Fail CSV tidak dapat dipisahkan. Cuba lagi."
+}

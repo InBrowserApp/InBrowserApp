@@ -21079,6 +21079,137 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["csv-editor", "random-number-generator"],
   },
   {
+    slug: "csv-splitter",
+    category: "spreadsheet",
+    icon: "split",
+    tags: [
+      "csv",
+      "split csv",
+      "split csv file by rows",
+      "row limit",
+      "header",
+      "zip",
+    ],
+    locales: {
+      ar: {
+        name: "تقسيم ملفات CSV حسب الصفوف",
+        description:
+          "قسّم ملف CSV حسب عدد صفوف البيانات في متصفحك. يتكرر صف العناوين في كل جزء وتبقى الخلايا متعددة الأسطر سليمة. نزّل جميع الأجزاء في ملف ZIP واحد.",
+      },
+      de: {
+        name: "CSV-Datei nach Zeilen aufteilen",
+        description:
+          "Teilen Sie eine CSV-Datei im Browser nach Datenzeilen auf. Jede Teildatei enthält die Kopfzeile und behält mehrzeilige Zellen bei. Laden Sie alle Teile als ZIP herunter.",
+      },
+      en: {
+        name: "CSV Splitter",
+        description:
+          "Split a CSV file by data rows in your browser. Repeat the header in every part, keep multiline cells intact, and download all parts as a ZIP.",
+      },
+      es: {
+        name: "Dividir CSV por filas",
+        description:
+          "Divide un archivo CSV por filas desde tu navegador. Conserva el encabezado en cada parte y los saltos de línea de las celdas, y descarga todo en un ZIP.",
+      },
+      fr: {
+        name: "Découper un fichier CSV",
+        description:
+          "Découpez un fichier CSV par nombre de lignes dans votre navigateur. Chaque partie conserve l’en-tête et les cellules multilignes. Téléchargez le tout en ZIP.",
+      },
+      he: {
+        name: "פיצול קובצי CSV לפי שורות",
+        description:
+          "פצלו קובץ CSV לפי מספר שורות הנתונים בדפדפן. שורת הכותרות חוזרת בכל חלק, תאים מרובי שורות נשמרים ואפשר להוריד את כל החלקים כ־ZIP.",
+      },
+      hi: {
+        name: "CSV को पंक्तियों के हिसाब से बाँटें",
+        description:
+          "ब्राउज़र में CSV को डेटा पंक्तियों की संख्या के हिसाब से बाँटें। हर हिस्से में हेडर दोहराया जाता है और सेल के अंदर की लाइनें बनी रहती हैं। सभी हिस्से ZIP में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pisahkan CSV Berdasarkan Baris",
+        description:
+          "Pisahkan CSV berdasarkan jumlah baris data langsung di browser. Pertahankan header di setiap bagian dan baris baru di dalam sel, lalu unduh semua hasilnya sebagai ZIP.",
+      },
+      it: {
+        name: "Dividi CSV per righe",
+        description:
+          "Dividi un file CSV per numero di righe nel browser. Il risultato ripete l’intestazione in ogni parte, mantiene intatte le celle su più righe e si scarica in uno ZIP.",
+      },
+      ja: {
+        name: "CSV分割ツール",
+        description:
+          "CSVファイルを指定したデータ行数で分割できます。各ファイルにヘッダーを付け、セル内の改行を保ったまま、結果をまとめてZIPでダウンロードできます。処理はブラウザー内で行います。",
+      },
+      ko: {
+        name: "CSV 파일 분할기",
+        description:
+          "브라우저에서 CSV 파일을 데이터 행 수에 따라 나누세요. 각 파일에 머리글을 반복하고 여러 줄로 된 셀을 유지하며, 결과를 ZIP으로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pisahkan Fail CSV Mengikut Bilangan Baris",
+        description:
+          "Pisahkan fail CSV mengikut bilangan baris data dalam pelayar. Kekalkan sel berbilang baris dan ulang baris tajuk dalam setiap fail. Muat turun semua bahagian sebagai ZIP.",
+      },
+      nl: {
+        name: "CSV-bestand splitsen op aantal rijen",
+        description:
+          "Splits een CSV-bestand in je browser op het aantal gegevensrijen. Behoud meerregelige cellen, herhaal de koprij in elk deel en download alle delen als ZIP.",
+      },
+      no: {
+        name: "Del CSV etter antall rader",
+        description:
+          "Del en CSV-fil etter antall datarader i nettleseren. Behold overskriftsraden i hver fil og linjeskift i cellene. Last ned alle delene som ett ZIP-arkiv.",
+      },
+      pl: {
+        name: "Dzielenie CSV według liczby wierszy",
+        description:
+          "Podziel plik CSV w przeglądarce według liczby wierszy danych. Zachowaj nagłówek w każdej części i treść komórek wielowierszowych. Pobierz wszystkie części w archiwum ZIP.",
+      },
+      pt: {
+        name: "Dividir CSV por linhas",
+        description:
+          "Divida um CSV por linhas de dados no navegador. Mantenha o cabeçalho em cada parte, preserve as quebras de linha dentro das células e baixe tudo em ZIP.",
+      },
+      ru: {
+        name: "Разделение CSV",
+        description:
+          "Разделите CSV-файл по строкам данных в браузере. Заголовок повторяется в каждой части, многострочные ячейки сохраняются целиком, а результат можно скачать в ZIP.",
+      },
+      sv: {
+        name: "Dela upp CSV-filer efter antal rader",
+        description:
+          "Dela upp en CSV-fil efter antal datarader i webbläsaren. Behåll flerradiga celler, upprepa rubrikraden i varje del och ladda ner alla delar som ZIP.",
+      },
+      th: {
+        name: "เครื่องมือแบ่งไฟล์ CSV",
+        description:
+          "แบ่งไฟล์ CSV ตามจำนวนแถวข้อมูลในเบราว์เซอร์ แต่ละไฟล์มีหัวตารางเดิม เก็บข้อความหลายบรรทัดในเซลล์ไว้ครบ และดาวน์โหลดทุกส่วนเป็นไฟล์ ZIP",
+      },
+      tr: {
+        name: "CSV Dosyası Bölme Aracı",
+        description:
+          "CSV dosyanızı tarayıcınızda veri satırı sayısına göre bölün. Başlık satırı her parçada yinelenir, çok satırlı hücreler korunur ve tüm parçalar ZIP olarak indirilir.",
+      },
+      vi: {
+        name: "Trình tách tệp CSV",
+        description:
+          "Tách tệp CSV theo số hàng dữ liệu ngay trong trình duyệt. Lặp lại hàng tiêu đề trong mỗi phần, giữ nguyên các ô nhiều dòng và tải tất cả các phần xuống dưới dạng ZIP.",
+      },
+      "zh-CN": {
+        name: "CSV 文件拆分工具",
+        description:
+          "在浏览器中按数据行数拆分 CSV 文件。每个拆分文件都保留表头，含换行的单元格保持完整，拆分结果可打包下载为 ZIP。",
+      },
+      "zh-TW": {
+        name: "CSV 檔案分割工具",
+        description:
+          "直接在瀏覽器中依資料列數分割 CSV。每份檔案都保留標題列和多行儲存格，結果可打包成 ZIP 一次下載。",
+      },
+    },
+    relatedTools: ["join-csv-files", "csv-editor", "csv-random-sampler"],
+  },
+  {
     slug: "csv-to-json-converter",
     category: "json",
     secondaryCategories: ["spreadsheet"],
@@ -128309,6 +128440,137 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["data-statistics"],
     relatedTools: ["csv-editor", "random-number-generator"],
+  },
+  "csv-splitter": {
+    slug: "csv-splitter",
+    category: "spreadsheet",
+    icon: "split",
+    tags: [
+      "csv",
+      "split csv",
+      "split csv file by rows",
+      "row limit",
+      "header",
+      "zip",
+    ],
+    locales: {
+      ar: {
+        name: "تقسيم ملفات CSV حسب الصفوف",
+        description:
+          "قسّم ملف CSV حسب عدد صفوف البيانات في متصفحك. يتكرر صف العناوين في كل جزء وتبقى الخلايا متعددة الأسطر سليمة. نزّل جميع الأجزاء في ملف ZIP واحد.",
+      },
+      de: {
+        name: "CSV-Datei nach Zeilen aufteilen",
+        description:
+          "Teilen Sie eine CSV-Datei im Browser nach Datenzeilen auf. Jede Teildatei enthält die Kopfzeile und behält mehrzeilige Zellen bei. Laden Sie alle Teile als ZIP herunter.",
+      },
+      en: {
+        name: "CSV Splitter",
+        description:
+          "Split a CSV file by data rows in your browser. Repeat the header in every part, keep multiline cells intact, and download all parts as a ZIP.",
+      },
+      es: {
+        name: "Dividir CSV por filas",
+        description:
+          "Divide un archivo CSV por filas desde tu navegador. Conserva el encabezado en cada parte y los saltos de línea de las celdas, y descarga todo en un ZIP.",
+      },
+      fr: {
+        name: "Découper un fichier CSV",
+        description:
+          "Découpez un fichier CSV par nombre de lignes dans votre navigateur. Chaque partie conserve l’en-tête et les cellules multilignes. Téléchargez le tout en ZIP.",
+      },
+      he: {
+        name: "פיצול קובצי CSV לפי שורות",
+        description:
+          "פצלו קובץ CSV לפי מספר שורות הנתונים בדפדפן. שורת הכותרות חוזרת בכל חלק, תאים מרובי שורות נשמרים ואפשר להוריד את כל החלקים כ־ZIP.",
+      },
+      hi: {
+        name: "CSV को पंक्तियों के हिसाब से बाँटें",
+        description:
+          "ब्राउज़र में CSV को डेटा पंक्तियों की संख्या के हिसाब से बाँटें। हर हिस्से में हेडर दोहराया जाता है और सेल के अंदर की लाइनें बनी रहती हैं। सभी हिस्से ZIP में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pisahkan CSV Berdasarkan Baris",
+        description:
+          "Pisahkan CSV berdasarkan jumlah baris data langsung di browser. Pertahankan header di setiap bagian dan baris baru di dalam sel, lalu unduh semua hasilnya sebagai ZIP.",
+      },
+      it: {
+        name: "Dividi CSV per righe",
+        description:
+          "Dividi un file CSV per numero di righe nel browser. Il risultato ripete l’intestazione in ogni parte, mantiene intatte le celle su più righe e si scarica in uno ZIP.",
+      },
+      ja: {
+        name: "CSV分割ツール",
+        description:
+          "CSVファイルを指定したデータ行数で分割できます。各ファイルにヘッダーを付け、セル内の改行を保ったまま、結果をまとめてZIPでダウンロードできます。処理はブラウザー内で行います。",
+      },
+      ko: {
+        name: "CSV 파일 분할기",
+        description:
+          "브라우저에서 CSV 파일을 데이터 행 수에 따라 나누세요. 각 파일에 머리글을 반복하고 여러 줄로 된 셀을 유지하며, 결과를 ZIP으로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pisahkan Fail CSV Mengikut Bilangan Baris",
+        description:
+          "Pisahkan fail CSV mengikut bilangan baris data dalam pelayar. Kekalkan sel berbilang baris dan ulang baris tajuk dalam setiap fail. Muat turun semua bahagian sebagai ZIP.",
+      },
+      nl: {
+        name: "CSV-bestand splitsen op aantal rijen",
+        description:
+          "Splits een CSV-bestand in je browser op het aantal gegevensrijen. Behoud meerregelige cellen, herhaal de koprij in elk deel en download alle delen als ZIP.",
+      },
+      no: {
+        name: "Del CSV etter antall rader",
+        description:
+          "Del en CSV-fil etter antall datarader i nettleseren. Behold overskriftsraden i hver fil og linjeskift i cellene. Last ned alle delene som ett ZIP-arkiv.",
+      },
+      pl: {
+        name: "Dzielenie CSV według liczby wierszy",
+        description:
+          "Podziel plik CSV w przeglądarce według liczby wierszy danych. Zachowaj nagłówek w każdej części i treść komórek wielowierszowych. Pobierz wszystkie części w archiwum ZIP.",
+      },
+      pt: {
+        name: "Dividir CSV por linhas",
+        description:
+          "Divida um CSV por linhas de dados no navegador. Mantenha o cabeçalho em cada parte, preserve as quebras de linha dentro das células e baixe tudo em ZIP.",
+      },
+      ru: {
+        name: "Разделение CSV",
+        description:
+          "Разделите CSV-файл по строкам данных в браузере. Заголовок повторяется в каждой части, многострочные ячейки сохраняются целиком, а результат можно скачать в ZIP.",
+      },
+      sv: {
+        name: "Dela upp CSV-filer efter antal rader",
+        description:
+          "Dela upp en CSV-fil efter antal datarader i webbläsaren. Behåll flerradiga celler, upprepa rubrikraden i varje del och ladda ner alla delar som ZIP.",
+      },
+      th: {
+        name: "เครื่องมือแบ่งไฟล์ CSV",
+        description:
+          "แบ่งไฟล์ CSV ตามจำนวนแถวข้อมูลในเบราว์เซอร์ แต่ละไฟล์มีหัวตารางเดิม เก็บข้อความหลายบรรทัดในเซลล์ไว้ครบ และดาวน์โหลดทุกส่วนเป็นไฟล์ ZIP",
+      },
+      tr: {
+        name: "CSV Dosyası Bölme Aracı",
+        description:
+          "CSV dosyanızı tarayıcınızda veri satırı sayısına göre bölün. Başlık satırı her parçada yinelenir, çok satırlı hücreler korunur ve tüm parçalar ZIP olarak indirilir.",
+      },
+      vi: {
+        name: "Trình tách tệp CSV",
+        description:
+          "Tách tệp CSV theo số hàng dữ liệu ngay trong trình duyệt. Lặp lại hàng tiêu đề trong mỗi phần, giữ nguyên các ô nhiều dòng và tải tất cả các phần xuống dưới dạng ZIP.",
+      },
+      "zh-CN": {
+        name: "CSV 文件拆分工具",
+        description:
+          "在浏览器中按数据行数拆分 CSV 文件。每个拆分文件都保留表头，含换行的单元格保持完整，拆分结果可打包下载为 ZIP。",
+      },
+      "zh-TW": {
+        name: "CSV 檔案分割工具",
+        description:
+          "直接在瀏覽器中依資料列數分割 CSV。每份檔案都保留標題列和多行儲存格，結果可打包成 ZIP 一次下載。",
+      },
+    },
+    relatedTools: ["join-csv-files", "csv-editor", "csv-random-sampler"],
   },
   "csv-to-json-converter": {
     slug: "csv-to-json-converter",
