@@ -42,5 +42,14 @@
   "invalidPdfError": "无法读取此 PDF。请尝试其他 PDF 文件。",
   "encryptedPdfError": "此 PDF 已加密。请先解锁，再整理其中的页面。",
   "noPagesError": "生成 PDF 前请至少保留一页。",
-  "exportFailedError": "无法生成 PDF。请重试或选择其他文件。"
+  "exportFailedError": "无法生成 PDF。请重试或选择其他文件。",
+  "blankPages": {
+    "review": "检查空白页",
+    "likelyBlank": "可能为空白",
+    "keepHint": "取消勾选需要保留的页面，然后一次移除选中的页面。",
+    "none": "未找到可能的空白页。",
+    "back": "返回所有页面",
+    "include": "移除源文件第 {page} 页",
+    "remove": "移除选中页面"
+  }
 }

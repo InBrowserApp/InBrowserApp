@@ -1,4 +1,5 @@
 import { GlobalWorkerOptions, getDocument } from "pdfjs-dist"
+import { looksBlank } from "../core/blank-page"
 
 import type { PDFPageProxy } from "pdfjs-dist"
 import type { PdfPagePreview } from "./types"
@@ -32,6 +33,27 @@ function getRenderScale(page: PDFPageProxy) {
   )
 }
 
+async function isLikelyBlank(
+  page: PDFPageProxy,
+  context: CanvasRenderingContext2D,
+  { width, height }: HTMLCanvasElement
+) {
+  try {
+    if (!looksBlank(context.getImageData(0, 0, width, height).data, width))
+      return false
+    const [text, annotations] = await Promise.all([
+      page.getTextContent(),
+      page.getAnnotations({ intent: "any" }),
+    ])
+    return (
+      !annotations.length &&
+      !text.items.some((item) => "str" in item && item.str.trim())
+    )
+  } catch {
+    return false
+  }
+}
+
 async function renderPagePreview(
   page: PDFPageProxy,
   pageNumber: number,
@@ -63,10 +85,14 @@ async function renderPagePreview(
   await renderTask.promise
   assertNotAborted(signal)
 
+  const likelyBlank = await isLikelyBlank(page, context, canvas)
+  assertNotAborted(signal)
+
   const displayViewport = page.getViewport({ scale, rotation: 0 })
   const preview = {
     dataUrl: canvas.toDataURL("image/jpeg", 0.84),
     height: Math.round(displayViewport.height),
+    likelyBlank,
     pageNumber,
     width: Math.round(displayViewport.width),
   }

@@ -42,5 +42,14 @@
   "invalidPdfError": "Diese PDF konnte nicht gelesen werden. Versuche es mit einer anderen PDF-Datei.",
   "encryptedPdfError": "Diese PDF ist verschlüsselt. Entsperre sie, bevor du ihre Seiten organisierst.",
   "noPagesError": "Behalte mindestens eine Seite, bevor du eine PDF erstellst.",
-  "exportFailedError": "Die PDF konnte nicht erstellt werden. Versuche es erneut oder wähle eine andere Datei."
+  "exportFailedError": "Die PDF konnte nicht erstellt werden. Versuche es erneut oder wähle eine andere Datei.",
+  "blankPages": {
+    "review": "Leere Seiten prüfen",
+    "likelyBlank": "Vermutlich leer",
+    "keepHint": "Entferne das Häkchen bei Seiten, die du behalten möchtest. Entferne dann die ausgewählten Seiten auf einmal.",
+    "none": "Es wurden keine vermutlich leeren Seiten gefunden.",
+    "back": "Zurück zu allen Seiten",
+    "include": "Quellseite {page} entfernen",
+    "remove": "Ausgewählte Seiten entfernen"
+  }
 }

@@ -11,6 +11,12 @@ Utilisez-le lorsque vous devez corriger des documents numérisés, supprimer des
 3. Utilisez **Annuler** pour annuler une modification récente, ou **Réinitialiser les pages** pour rétablir l’ordre et les rotations d’origine et restaurer les pages supprimées.
 4. Sélectionnez **Générer le PDF**, puis **Télécharger le PDF**. Les numéros des aperçus indiquent l’ordre de sortie ; les libellés de page source renvoient au document d’origine.
 
+## Comment détecter et supprimer les pages blanches d’un PDF
+
+À l’ouverture d’un PDF, l’organiseur repère les pages qui semblent blanches pendant la génération des aperçus. C’est utile pour les numérisations recto verso qui incluent le verso vide de certaines feuilles. Sélectionnez **Vérifier les pages blanches** pour afficher toutes les suggestions. Décochez les pages à conserver, puis sélectionnez **Supprimer les pages sélectionnées**. Vous pouvez restaurer le groupe entier avec **Annuler** ou sélectionner **Générer le PDF** pour télécharger une copie sans les pages supprimées.
+
+Les suggestions se fondent sur l’aspect de la page. Une page légèrement mouchetée peut être considérée comme blanche. Certaines marques peuvent être trop pâles pour être détectées. Vérifiez les vignettes avant de supprimer des pages et conservez les pages blanches qui servent de séparateurs. Les suggestions excluent les pages qui contiennent du texte ou des annotations dans le PDF.
+
 ## Confidentialité et limites
 
 Votre fichier est traité sur votre appareil et n’est jamais envoyé à un serveur. Les PDF protégés par mot de passe ou chiffrés doivent d’abord être déverrouillés. Conservez au moins une page pour l’exportation. L’aperçu ou l’enregistrement de documents volumineux peut prendre plus de temps ; vous pouvez continuer à organiser les pages pendant le chargement des aperçus. Si un aperçu est indisponible, les commandes de la page et l’exportation restent disponibles. Fermer ou recharger la page efface cette session.

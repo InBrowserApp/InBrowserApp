@@ -13,6 +13,9 @@ beforeEach(() => {
 afterEach(() => vi.restoreAllMocks())
 
 const file = () => new File(["pdf"], "document.pdf")
+const readablePixels = {
+  getImageData: () => ({ data: new Uint8ClampedArray([0, 0, 0, 255]) }),
+}
 
 test("renders a preview and releases its PDF.js loading task", async () => {
   const page = {
@@ -27,6 +30,7 @@ test("renders a preview and releases its PDF.js loading task", async () => {
   getDocument.mockReturnValue(task)
   vi.spyOn(HTMLCanvasElement.prototype, "getContext").mockReturnValue({
     fillRect: vi.fn(),
+    ...readablePixels,
   } as unknown as CanvasRenderingContext2D)
   vi.spyOn(HTMLCanvasElement.prototype, "toDataURL").mockReturnValue(
     "data:image/jpeg;base64,preview"
@@ -36,6 +40,7 @@ test("renders a preview and releases its PDF.js loading task", async () => {
     {
       dataUrl: "data:image/jpeg;base64,preview",
       height: 100,
+      likelyBlank: false,
       pageNumber: 1,
       width: 200,
     },
@@ -88,7 +93,7 @@ describe("renderPdfPagePreviews", () => {
         getPage: vi.fn().mockResolvedValue({ getViewport, cleanup, render }),
       }),
     })
-    const context = { fillStyle: "", fillRect: vi.fn() }
+    const context = { fillStyle: "", fillRect: vi.fn(), ...readablePixels }
     vi.spyOn(HTMLCanvasElement.prototype, "getContext").mockReturnValue(
       context as unknown as CanvasRenderingContext2D
     )
@@ -108,6 +113,7 @@ describe("renderPdfPagePreviews", () => {
         dataUrl: "data:image/jpeg;base64,test",
         width: 214,
         height: 300,
+        likelyBlank: false,
         pageNumber: 1,
       },
     ])
@@ -115,4 +121,52 @@ describe("renderPdfPagePreviews", () => {
     expect(cleanup).toHaveBeenCalledOnce()
     expect(destroy).toHaveBeenCalledOnce()
   })
+})
+
+test("only suggests white-looking pages when their text and annotation data is available and empty", async () => {
+  const canvas = vi.spyOn(HTMLCanvasElement.prototype, "getContext")
+  canvas.mockReturnValue({
+    fillRect: vi.fn(),
+    getImageData: () => ({ data: new Uint8ClampedArray([248, 249, 249, 255]) }),
+  } as unknown as CanvasRenderingContext2D)
+  vi.spyOn(HTMLCanvasElement.prototype, "toDataURL").mockReturnValue(
+    "data:image/jpeg;base64,preview"
+  )
+  const page = {
+    getViewport: () => ({ width: 200, height: 100 }),
+    render: () => ({ promise: Promise.resolve() }),
+    cleanup: vi.fn(),
+  }
+  const getAnnotations = vi
+    .fn()
+    .mockResolvedValueOnce([])
+    .mockResolvedValueOnce([])
+    .mockResolvedValueOnce([{ subtype: "Link" }])
+    .mockRejectedValueOnce(new Error("Read failed"))
+  const getTextContent = vi
+    .fn()
+    .mockResolvedValueOnce({
+      items: [{ type: "beginMarkedContent" }, { str: "   " }],
+    })
+    .mockResolvedValueOnce({ items: [{ str: "Faint page number" }] })
+    .mockResolvedValue({ items: [] })
+  const loading = {
+    promise: Promise.resolve({
+      numPages: 4,
+      getPage: async () => ({ ...page, getAnnotations, getTextContent }),
+    }),
+    destroy: vi.fn(),
+  }
+  getDocument.mockReturnValue(loading)
+
+  const previews = await renderPdfPagePreviews(file())
+  expect(previews.map((preview) => preview.likelyBlank)).toEqual([
+    true,
+    false,
+    false,
+    false,
+  ])
+  expect(getAnnotations).toHaveBeenCalledWith({ intent: "any" })
+  expect(page.cleanup).toHaveBeenCalledTimes(4)
+  expect(loading.destroy).toHaveBeenCalledOnce()
 })

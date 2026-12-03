@@ -178,6 +178,14 @@ function PageTile({
       <div className="flex min-w-0 flex-col gap-2">
         <div className="min-w-0 pe-1">
           <p className="truncate text-sm font-medium">{pageLabel}</p>
+          {preview?.likelyBlank && (
+            <Badge
+              variant="outline"
+              className="h-auto max-w-full whitespace-normal"
+            >
+              {messages.blankPages.likelyBlank}
+            </Badge>
+          )}
           <p className="mt-1 text-xs text-muted-foreground">
             {messages.pageSizeLabel}:{" "}
             <bdi>{formatPageSize(page.width, page.height)}</bdi>

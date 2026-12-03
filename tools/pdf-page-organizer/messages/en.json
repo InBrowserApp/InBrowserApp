@@ -42,5 +42,14 @@
   "invalidPdfError": "This PDF could not be read. Try another PDF file.",
   "encryptedPdfError": "This PDF is encrypted. Unlock it before organizing its pages.",
   "noPagesError": "Keep at least one page before generating a PDF.",
-  "exportFailedError": "The PDF could not be generated. Try again or choose another file."
+  "exportFailedError": "The PDF could not be generated. Try again or choose another file.",
+  "blankPages": {
+    "review": "Review blank pages",
+    "likelyBlank": "Likely blank",
+    "keepHint": "Uncheck any page you want to keep, then remove the selected pages together.",
+    "none": "No likely blank pages found.",
+    "back": "Back to all pages",
+    "include": "Remove source page {page}",
+    "remove": "Remove selected pages"
+  }
 }

@@ -42,5 +42,14 @@
   "invalidPdfError": "Deze PDF kon niet worden gelezen. Probeer een ander PDF-bestand.",
   "encryptedPdfError": "Deze PDF is versleuteld. Ontgrendel het bestand voordat je de pagina's ordent.",
   "noPagesError": "Houd minimaal een pagina over voordat je een PDF genereert.",
-  "exportFailedError": "De PDF kon niet worden gegenereerd. Probeer het opnieuw of kies een ander bestand."
+  "exportFailedError": "De PDF kon niet worden gegenereerd. Probeer het opnieuw of kies een ander bestand.",
+  "blankPages": {
+    "review": "Lege pagina's controleren",
+    "likelyBlank": "Waarschijnlijk leeg",
+    "keepHint": "Haal het vinkje weg bij pagina's die je wilt behouden. Verwijder daarna de geselecteerde pagina's in één keer.",
+    "none": "Geen waarschijnlijk lege pagina's gevonden.",
+    "back": "Terug naar alle pagina's",
+    "include": "Bronpagina {page} verwijderen",
+    "remove": "Geselecteerde pagina's verwijderen"
+  }
 }

@@ -1,4 +1,5 @@
 import type { ToolMeta } from "@workspace/tool-sdk"
+import type en from "../messages/en.json"
 import type { PdfPageEntry } from "../core/pdf-page-organizer"
 
 const PDF_PAGE_ORGANIZER_TOOL_ID = "pdf-page-organizer"
@@ -12,12 +13,14 @@ type OrganizerResult = Readonly<{
 type PdfPagePreview = Readonly<{
   dataUrl: string
   height: number
+  likelyBlank?: boolean
   pageNumber: number
   width: number
 }>
 
 type PdfPageOrganizerMessages = Readonly<{
   addPdfLabel: string
+  blankPages: typeof en.blankPages
   changePdfLabel: string
   dragPageLabel: string
   dragPagesHint: string

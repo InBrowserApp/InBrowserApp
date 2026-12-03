@@ -42,5 +42,14 @@
   "invalidPdfError": "Không thể đọc PDF này. Hãy thử một tệp PDF khác.",
   "encryptedPdfError": "PDF này được mã hóa. Hãy mở khóa trước khi sắp xếp các trang.",
   "noPagesError": "Giữ lại ít nhất một trang trước khi tạo PDF.",
-  "exportFailedError": "Không thể tạo PDF. Hãy thử lại hoặc chọn một tệp khác."
+  "exportFailedError": "Không thể tạo PDF. Hãy thử lại hoặc chọn một tệp khác.",
+  "blankPages": {
+    "review": "Kiểm tra trang trắng",
+    "likelyBlank": "Có thể là trang trắng",
+    "keepHint": "Bỏ chọn các trang bạn muốn giữ, rồi xóa cùng lúc các trang đã chọn.",
+    "none": "Không tìm thấy trang nào có vẻ trắng.",
+    "back": "Quay lại tất cả các trang",
+    "include": "Xóa trang nguồn {page}",
+    "remove": "Xóa các trang đã chọn"
+  }
 }

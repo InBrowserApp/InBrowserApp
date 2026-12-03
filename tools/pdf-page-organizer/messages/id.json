@@ -42,5 +42,14 @@
   "invalidPdfError": "PDF ini tidak dapat dibaca. Coba file PDF lain.",
   "encryptedPdfError": "PDF ini terenkripsi. Buka kuncinya sebelum mengatur halamannya.",
   "noPagesError": "Pertahankan setidaknya satu halaman sebelum membuat PDF.",
-  "exportFailedError": "PDF tidak dapat dibuat. Coba lagi atau pilih file lain."
+  "exportFailedError": "PDF tidak dapat dibuat. Coba lagi atau pilih file lain.",
+  "blankPages": {
+    "review": "Tinjau halaman kosong",
+    "likelyBlank": "Kemungkinan kosong",
+    "keepHint": "Hilangkan centang pada halaman yang ingin disimpan, lalu hapus semua halaman yang dipilih sekaligus.",
+    "none": "Tidak ditemukan halaman yang kemungkinan kosong.",
+    "back": "Kembali ke semua halaman",
+    "include": "Hapus halaman sumber {page}",
+    "remove": "Hapus halaman yang dipilih"
+  }
 }

@@ -11,6 +11,12 @@ El Organizador de páginas PDF te permite reordenar, girar y eliminar páginas d
 3. Usa **Deshacer** para revertir un cambio reciente o **Restablecer páginas** para restaurar el orden y las rotaciones originales y recuperar las páginas eliminadas.
 4. Selecciona **Generar PDF** y luego **Descargar PDF**. Los números de las vistas previas muestran el orden de salida; las etiquetas de página de origen se refieren al documento original.
 
+## Cómo detectar y eliminar páginas en blanco de un PDF
+
+Al abrir un PDF, el organizador detecta las páginas que parecen estar en blanco mientras genera las vistas previas. Esto resulta útil con los escaneos a doble cara que incluyen el reverso vacío de algunas hojas. Selecciona **Revisar páginas en blanco** para ver todas las sugerencias juntas. Desmarca las páginas que quieras conservar y elige **Eliminar páginas seleccionadas**. Puedes recuperar todo el grupo con **Deshacer** o elegir **Generar PDF** y descargar la copia sin las páginas eliminadas.
+
+La detección se basa en el aspecto de cada página. Una página con pequeñas motas puede considerarse en blanco. También puede haber marcas demasiado tenues para detectarlas. Revisa las miniaturas antes de eliminar páginas y conserva las que hayas dejado en blanco a propósito para separar secciones. Las páginas que contienen texto o anotaciones en el PDF quedan fuera de las sugerencias.
+
 ## Privacidad y límites
 
 Tu archivo se procesa en tu dispositivo y nunca se sube a un servidor. Primero debes desbloquear los PDF protegidos con contraseña o cifrados. Conserva al menos una página para exportar. Los documentos grandes pueden tardar más en mostrar las vistas previas o guardarse; puedes seguir organizando las páginas mientras se cargan las vistas previas. Si una vista previa no está disponible, los controles de página y la exportación siguen disponibles. Al cerrar o recargar la página se borra esta sesión.

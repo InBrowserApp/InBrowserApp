@@ -11,6 +11,12 @@ Använd den när du behöver rätta till skannade dokument, ta bort oavsiktliga 
 3. Använd **Ångra** för att ångra en nyligen gjord ändring eller **Återställ sidor** för att återställa den ursprungliga ordningen, rotationerna och de borttagna sidorna.
 4. Välj **Skapa PDF** och sedan **Ladda ned PDF**. Numren på förhandsvisningarna visar ordningen i den nya filen. Källsidornas etiketter hänvisar till originaldokumentet.
 
+## Så hittar och tar du bort tomma sidor i en PDF
+
+När du öppnar en PDF letar verktyget efter sidor som verkar tomma medan det skapar förhandsvisningarna. Det är praktiskt om tomma baksidor följt med i en dubbelsidig skanning. Välj **Granska tomma sidor** för att se de föreslagna sidorna samlade. Avmarkera sidorna du vill behålla och välj **Ta bort markerade sidor**. Med **Ångra** får du tillbaka alla sidor som togs bort samtidigt. Välj **Skapa PDF** för att ladda ned den rensade kopian.
+
+Förslagen bygger på hur sidorna ser ut. En sida med några små prickar från skanningen kan fortfarande räknas som tom. Mycket svaga märken kan missas. Titta därför på miniatyrerna och behåll de tomma avdelarsidor du behöver. Sidor med PDF-text eller anteckningar ingår inte bland förslagen.
+
 ## Sekretess och begränsningar
 
 Din fil bearbetas på din enhet och laddas aldrig upp till en server. Lösenordsskyddade eller krypterade PDF-filer måste först låsas upp. Behåll minst en sida för att kunna exportera. Stora dokument kan ta längre tid att förhandsvisa eller spara. Du kan fortsätta ordna sidor medan förhandsvisningarna läses in. Om en förhandsvisning inte är tillgänglig kan du fortfarande använda sidkontrollerna och exportera. Sessionen rensas om du stänger eller laddar om sidan.
