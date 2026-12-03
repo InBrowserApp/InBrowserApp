@@ -74215,6 +74215,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["archive-viewer", "7z-to-zip-converter"],
   },
   {
+    slug: "ray-optics-simulator",
+    category: "diagram",
+    icon: "scan-line",
+    tags: [
+      "ray optics",
+      "ray diagram maker",
+      "geometric optics",
+      "thin lens",
+      "reflection",
+      "light rays",
+      "physics",
+    ],
+    locales: {
+      ar: {
+        name: "محاكي البصريات الهندسية",
+        description:
+          "رتّب المرايا والعدسات ومصادر الضوء وتتبّع مسارات الأشعة. نزّل مخطط الأشعة بصيغة PNG أو SVG لاستخدامه في درس الفيزياء أو تقرير المختبر.",
+      },
+      de: {
+        name: "Simulator für Strahlenoptik",
+        description:
+          "Zeichne und prüfe Strahlengänge mit Spiegeln, Linsen und Lichtquellen. Lade die Zeichnung als PNG oder SVG für den Physikunterricht oder ein Versuchsprotokoll herunter.",
+      },
+      en: {
+        name: "Ray Optics Simulator",
+        description:
+          "Build and trace light paths with mirrors, lenses, and light sources. Download a ray diagram as PNG or SVG for a physics lesson or lab report.",
+      },
+      es: {
+        name: "Simulador de óptica geométrica",
+        description:
+          "Monta un experimento con espejos, lentes y fuentes de luz. Traza los rayos y descarga el diagrama en PNG o SVG para una clase de física o un informe de laboratorio.",
+      },
+      fr: {
+        name: "Simulateur d’optique géométrique",
+        description:
+          "Tracez le trajet de la lumière avec des miroirs, des lentilles et des sources lumineuses. Téléchargez le schéma en PNG ou SVG pour un cours de physique ou un compte rendu de TP.",
+      },
+      he: {
+        name: "סימולטור לאופטיקה גאומטרית",
+        description:
+          "מקמו מראות, עדשות ומקורות אור ועקבו אחר מסלולי הקרניים. הורידו תרשים קרניים בפורמט PNG או SVG לשיעור פיזיקה או לדוח מעבדה.",
+      },
+      hi: {
+        name: "ज्यामितीय प्रकाशिकी सिम्युलेटर",
+        description:
+          "दर्पण, लेंस और प्रकाश स्रोत लगाकर प्रकाश किरणों का पथ देखें। भौतिकी की कक्षा या प्रयोग रिपोर्ट के लिए किरण आरेख PNG या SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Simulator Optika Geometris",
+        description:
+          "Susun cermin, lensa, dan sumber cahaya untuk menelusuri lintasan cahaya. Unduh diagram sinar sebagai PNG atau SVG untuk pelajaran fisika atau laporan praktikum.",
+      },
+      it: {
+        name: "Simulatore di ottica geometrica",
+        description:
+          "Traccia il percorso della luce con specchi, lenti e sorgenti luminose. Scarica il diagramma dei raggi in PNG o SVG per una lezione di fisica o una relazione di laboratorio.",
+      },
+      ja: {
+        name: "光線・光学シミュレーター",
+        description:
+          "鏡、レンズ、光源を配置して光の進む道筋を追跡します。光線図を PNG または SVG でダウンロードし、物理の授業や実験レポートに使えます。",
+      },
+      ko: {
+        name: "기하광학 시뮬레이터",
+        description:
+          "거울, 렌즈, 광원을 배치하고 빛의 경로를 추적하세요. 광선도를 PNG 또는 SVG로 내려받아 물리 수업이나 실험 보고서에 활용할 수 있습니다.",
+      },
+      ms: {
+        name: "Simulator Optik Geometri",
+        description:
+          "Susun cermin, kanta dan sumber cahaya untuk menjejak laluan cahaya. Muat turun rajah sinar dalam format PNG atau SVG untuk pelajaran fizik atau laporan eksperimen.",
+      },
+      nl: {
+        name: "Simulator voor geometrische optica",
+        description:
+          "Teken en volg lichtstralen met spiegels, lenzen en lichtbronnen. Download het stralendiagram als PNG of SVG voor een natuurkundeles of practicumverslag.",
+      },
+      no: {
+        name: "Simulator for geometrisk optikk",
+        description:
+          "Tegn og følg lysstråler ved hjelp av speil, linser og lyskilder. Last ned strålediagrammet som PNG eller SVG til fysikktimen eller en forsøksrapport.",
+      },
+      pl: {
+        name: "Symulator optyki geometrycznej",
+        description:
+          "Zestaw zwierciadła, soczewki i źródła światła, aby prześledzić bieg promieni. Pobierz rysunek w formacie PNG lub SVG na lekcję fizyki lub do sprawozdania.",
+      },
+      pt: {
+        name: "Simulador de óptica geométrica",
+        description:
+          "Trace o caminho da luz com espelhos, lentes e fontes luminosas. Baixe o diagrama de raios em PNG ou SVG para uma aula de física ou um relatório de laboratório.",
+      },
+      ru: {
+        name: "Симулятор геометрической оптики",
+        description:
+          "Соберите оптическую схему из зеркал, линз и источников света. Проследите ход лучей и скачайте схему в PNG или SVG для урока физики или лабораторной работы.",
+      },
+      sv: {
+        name: "Simulator för geometrisk optik",
+        description:
+          "Rita och följ ljusets väg genom att placera speglar, linser och ljuskällor. Ladda ner stråldiagrammet som PNG eller SVG för fysiklektionen eller laborationsrapporten.",
+      },
+      th: {
+        name: "โปรแกรมจำลองทัศนศาสตร์เชิงเรขาคณิต",
+        description:
+          "จัดวางกระจก เลนส์ และแหล่งกำเนิดแสงเพื่อติดตามเส้นทางของแสง แล้วดาวน์โหลดแผนภาพรังสีเป็น PNG หรือ SVG สำหรับบทเรียนฟิสิกส์หรือรายงานการทดลอง",
+      },
+      tr: {
+        name: "Geometrik Optik Simülatörü",
+        description:
+          "Ayna, mercek ve ışık kaynaklarıyla ışınların izlediği yolu inceleyin. Fizik dersi veya deney raporu için ışın diyagramını PNG ya da SVG olarak indirin.",
+      },
+      vi: {
+        name: "Mô phỏng quang hình học",
+        description:
+          "Bố trí gương, thấu kính và nguồn sáng để theo dõi đường truyền ánh sáng. Tải sơ đồ tia sáng dưới dạng PNG hoặc SVG để dùng trong bài giảng vật lý hay báo cáo thí nghiệm.",
+      },
+      "zh-CN": {
+        name: "几何光学模拟器",
+        description:
+          "用反射镜、透镜和光源构建并追踪光路。将光路图下载为 PNG 或 SVG，用于物理教学或实验报告。",
+      },
+      "zh-TW": {
+        name: "幾何光學模擬器",
+        description:
+          "使用反射鏡、透鏡和光源建立並追蹤光路。將光路圖下載為 PNG 或 SVG，用於物理教學或實驗報告。",
+      },
+    },
+    relatedTools: ["chemistry-lab-diagram-maker", "dynamic-geometry"],
+  },
+  {
     slug: "rc-rlc-bode-plot",
     category: "developer",
     icon: "activity",
@@ -173960,6 +174092,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["archive-files"],
     relatedTools: ["archive-viewer", "7z-to-zip-converter"],
+  },
+  "ray-optics-simulator": {
+    slug: "ray-optics-simulator",
+    category: "diagram",
+    icon: "scan-line",
+    tags: [
+      "ray optics",
+      "ray diagram maker",
+      "geometric optics",
+      "thin lens",
+      "reflection",
+      "light rays",
+      "physics",
+    ],
+    locales: {
+      ar: {
+        name: "محاكي البصريات الهندسية",
+        description:
+          "رتّب المرايا والعدسات ومصادر الضوء وتتبّع مسارات الأشعة. نزّل مخطط الأشعة بصيغة PNG أو SVG لاستخدامه في درس الفيزياء أو تقرير المختبر.",
+      },
+      de: {
+        name: "Simulator für Strahlenoptik",
+        description:
+          "Zeichne und prüfe Strahlengänge mit Spiegeln, Linsen und Lichtquellen. Lade die Zeichnung als PNG oder SVG für den Physikunterricht oder ein Versuchsprotokoll herunter.",
+      },
+      en: {
+        name: "Ray Optics Simulator",
+        description:
+          "Build and trace light paths with mirrors, lenses, and light sources. Download a ray diagram as PNG or SVG for a physics lesson or lab report.",
+      },
+      es: {
+        name: "Simulador de óptica geométrica",
+        description:
+          "Monta un experimento con espejos, lentes y fuentes de luz. Traza los rayos y descarga el diagrama en PNG o SVG para una clase de física o un informe de laboratorio.",
+      },
+      fr: {
+        name: "Simulateur d’optique géométrique",
+        description:
+          "Tracez le trajet de la lumière avec des miroirs, des lentilles et des sources lumineuses. Téléchargez le schéma en PNG ou SVG pour un cours de physique ou un compte rendu de TP.",
+      },
+      he: {
+        name: "סימולטור לאופטיקה גאומטרית",
+        description:
+          "מקמו מראות, עדשות ומקורות אור ועקבו אחר מסלולי הקרניים. הורידו תרשים קרניים בפורמט PNG או SVG לשיעור פיזיקה או לדוח מעבדה.",
+      },
+      hi: {
+        name: "ज्यामितीय प्रकाशिकी सिम्युलेटर",
+        description:
+          "दर्पण, लेंस और प्रकाश स्रोत लगाकर प्रकाश किरणों का पथ देखें। भौतिकी की कक्षा या प्रयोग रिपोर्ट के लिए किरण आरेख PNG या SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Simulator Optika Geometris",
+        description:
+          "Susun cermin, lensa, dan sumber cahaya untuk menelusuri lintasan cahaya. Unduh diagram sinar sebagai PNG atau SVG untuk pelajaran fisika atau laporan praktikum.",
+      },
+      it: {
+        name: "Simulatore di ottica geometrica",
+        description:
+          "Traccia il percorso della luce con specchi, lenti e sorgenti luminose. Scarica il diagramma dei raggi in PNG o SVG per una lezione di fisica o una relazione di laboratorio.",
+      },
+      ja: {
+        name: "光線・光学シミュレーター",
+        description:
+          "鏡、レンズ、光源を配置して光の進む道筋を追跡します。光線図を PNG または SVG でダウンロードし、物理の授業や実験レポートに使えます。",
+      },
+      ko: {
+        name: "기하광학 시뮬레이터",
+        description:
+          "거울, 렌즈, 광원을 배치하고 빛의 경로를 추적하세요. 광선도를 PNG 또는 SVG로 내려받아 물리 수업이나 실험 보고서에 활용할 수 있습니다.",
+      },
+      ms: {
+        name: "Simulator Optik Geometri",
+        description:
+          "Susun cermin, kanta dan sumber cahaya untuk menjejak laluan cahaya. Muat turun rajah sinar dalam format PNG atau SVG untuk pelajaran fizik atau laporan eksperimen.",
+      },
+      nl: {
+        name: "Simulator voor geometrische optica",
+        description:
+          "Teken en volg lichtstralen met spiegels, lenzen en lichtbronnen. Download het stralendiagram als PNG of SVG voor een natuurkundeles of practicumverslag.",
+      },
+      no: {
+        name: "Simulator for geometrisk optikk",
+        description:
+          "Tegn og følg lysstråler ved hjelp av speil, linser og lyskilder. Last ned strålediagrammet som PNG eller SVG til fysikktimen eller en forsøksrapport.",
+      },
+      pl: {
+        name: "Symulator optyki geometrycznej",
+        description:
+          "Zestaw zwierciadła, soczewki i źródła światła, aby prześledzić bieg promieni. Pobierz rysunek w formacie PNG lub SVG na lekcję fizyki lub do sprawozdania.",
+      },
+      pt: {
+        name: "Simulador de óptica geométrica",
+        description:
+          "Trace o caminho da luz com espelhos, lentes e fontes luminosas. Baixe o diagrama de raios em PNG ou SVG para uma aula de física ou um relatório de laboratório.",
+      },
+      ru: {
+        name: "Симулятор геометрической оптики",
+        description:
+          "Соберите оптическую схему из зеркал, линз и источников света. Проследите ход лучей и скачайте схему в PNG или SVG для урока физики или лабораторной работы.",
+      },
+      sv: {
+        name: "Simulator för geometrisk optik",
+        description:
+          "Rita och följ ljusets väg genom att placera speglar, linser och ljuskällor. Ladda ner stråldiagrammet som PNG eller SVG för fysiklektionen eller laborationsrapporten.",
+      },
+      th: {
+        name: "โปรแกรมจำลองทัศนศาสตร์เชิงเรขาคณิต",
+        description:
+          "จัดวางกระจก เลนส์ และแหล่งกำเนิดแสงเพื่อติดตามเส้นทางของแสง แล้วดาวน์โหลดแผนภาพรังสีเป็น PNG หรือ SVG สำหรับบทเรียนฟิสิกส์หรือรายงานการทดลอง",
+      },
+      tr: {
+        name: "Geometrik Optik Simülatörü",
+        description:
+          "Ayna, mercek ve ışık kaynaklarıyla ışınların izlediği yolu inceleyin. Fizik dersi veya deney raporu için ışın diyagramını PNG ya da SVG olarak indirin.",
+      },
+      vi: {
+        name: "Mô phỏng quang hình học",
+        description:
+          "Bố trí gương, thấu kính và nguồn sáng để theo dõi đường truyền ánh sáng. Tải sơ đồ tia sáng dưới dạng PNG hoặc SVG để dùng trong bài giảng vật lý hay báo cáo thí nghiệm.",
+      },
+      "zh-CN": {
+        name: "几何光学模拟器",
+        description:
+          "用反射镜、透镜和光源构建并追踪光路。将光路图下载为 PNG 或 SVG，用于物理教学或实验报告。",
+      },
+      "zh-TW": {
+        name: "幾何光學模擬器",
+        description:
+          "使用反射鏡、透鏡和光源建立並追蹤光路。將光路圖下載為 PNG 或 SVG，用於物理教學或實驗報告。",
+      },
+    },
+    relatedTools: ["chemistry-lab-diagram-maker", "dynamic-geometry"],
   },
   "rc-rlc-bode-plot": {
     slug: "rc-rlc-bode-plot",
