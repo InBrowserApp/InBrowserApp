@@ -26,7 +26,13 @@ const Intro = resolveLocale<AstroComponentFactory>(
 )!
 ---
 
-<ToolPageShell title={meta.name} description={meta.description}>
+<ToolPageShell
+  title={meta.name}
+  description={meta.description}
+  className={lang.startsWith("zh-")
+    ? "max-sm:[&_h1]:text-[clamp(1.25rem,6vw,1.875rem)]"
+    : undefined}
+>
   <LabelMaker client:load lang={lang} messages={messages} />
   <ToolArticle>
     <Intro />

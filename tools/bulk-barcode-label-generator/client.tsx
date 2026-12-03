@@ -216,7 +216,7 @@ export default function LabelMaker({
             }}
           >
             <option value="CODE128">Code 128</option>
-            <option value="QR">QR Code</option>
+            <option value="QR">{messages.qrOption}</option>
           </SelectField>
           <SelectField
             label={messages.dataColumn}
@@ -239,6 +239,24 @@ export default function LabelMaker({
             <option value={-1}>{messages.noText}</option>
             {columns}
           </SelectField>
+          {labels[0] && (
+            <dl className="grid min-w-0 gap-1 rounded-lg bg-muted/55 px-3 py-2 text-sm">
+              <dt className="text-xs text-muted-foreground">
+                {messages.firstLabel}
+              </dt>
+              <dd className="truncate font-mono" title={labels[0].value}>
+                <bdi>{labels[0].value}</bdi>
+              </dd>
+              {labels[0].caption && (
+                <dd
+                  className="truncate text-muted-foreground"
+                  title={labels[0].caption}
+                >
+                  <bdi>{labels[0].caption}</bdi>
+                </dd>
+              )}
+            </dl>
+          )}
           <SelectField
             label={messages.layout}
             value={layout}

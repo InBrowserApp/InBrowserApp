@@ -25,6 +25,7 @@ function select(label: string, value: string) {
 test("imports a mapped CSV, pages its labels and prints the whole batch", async () => {
   render(<Client lang="en" messages={messages} />)
   expect(screen.getByText(messages.sampleName)).toBeTruthy()
+  expect(screen.getByText(messages.firstLabel)).toBeTruthy()
   expect(screen.getByText("Labels 12 · Sheets 1")).toBeTruthy()
   load(
     "Product,SKU\n" +

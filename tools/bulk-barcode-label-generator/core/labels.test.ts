@@ -70,3 +70,26 @@ test("reports an over-capacity QR payload without dropping the following record"
   expect(problems).toEqual([{ row: 2, reason: "invalidValue" }])
   expect(labels.map(({ value }) => value)).toEqual(["OK"])
 })
+
+test("uses the comma header when the same punctuation recurs inside payloads", () => {
+  const first = "https://example.test/a;b;c"
+  const second = "https://example.test/d;e;f"
+  expect(
+    readLabelsCsv(`URL;Source;Ref,Caption\n${first},A\n${second},B`)
+  ).toEqual({
+    headers: ["URL;Source;Ref", "Caption"],
+    rows: [
+      { row: 2, cells: [first, "A"] },
+      { row: 3, cells: [second, "B"] },
+    ],
+  })
+})
+
+test("keeps the detected delimiter when a comma parse does not fit", () => {
+  expect(readLabelsCsv('SKU;Title\n"0012";"Cup, blue"').rows[0]?.cells).toEqual(
+    ["0012", "Cup, blue"]
+  )
+  expect(
+    readLabelsCsv("SKU;Title,extra\n0012;Cup,blue,tall\n0013;Cup").headers
+  ).toEqual(["SKU", "Title,extra"])
+})
