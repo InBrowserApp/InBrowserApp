@@ -8,7 +8,7 @@ const officeRelationshipNamespaces = new Set([
 const packageOrigin = "https://docx.invalid"
 
 export type PartCategory = "comments" | "properties"
-export type Relationship = {
+type Relationship = {
   id: string | null
   name: string
   target: string | undefined

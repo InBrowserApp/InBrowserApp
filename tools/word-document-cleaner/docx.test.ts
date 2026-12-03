@@ -1,9 +1,11 @@
 // @vitest-environment jsdom
 import { strFromU8, strToU8, unzipSync, zipSync } from "fflate"
 import { expect, it } from "vitest"
-import { docxMime, inspectDocx } from "./docx"
+import { inspectDocx } from "./docx"
 
 const word = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+const docxMime =
+  "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
 const strict = "http://purl.oclc.org/ooxml/wordprocessingml/main"
 const typesNs = "http://schemas.openxmlformats.org/package/2006/content-types"
 const relsNs = "http://schemas.openxmlformats.org/package/2006/relationships"

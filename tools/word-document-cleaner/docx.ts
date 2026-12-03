@@ -11,7 +11,7 @@ import {
   type RelationshipPart,
 } from "./relationships"
 
-export const docxMime =
+const docxMime =
   "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
 const wordPartType =
   "application/vnd.openxmlformats-officedocument.wordprocessingml."
