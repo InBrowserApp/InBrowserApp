@@ -4050,6 +4050,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "audio-spectrogram",
+    language: "ar",
+  },
+  {
+    slug: "audio-spectrogram",
+    language: "de",
+  },
+  {
+    slug: "audio-spectrogram",
+    language: "en",
+  },
+  {
+    slug: "audio-spectrogram",
+    language: "es",
+  },
+  {
+    slug: "audio-spectrogram",
+    language: "fr",
+  },
+  {
+    slug: "audio-spectrogram",
+    language: "he",
+  },
+  {
+    slug: "audio-spectrogram",
+    language: "hi",
+  },
+  {
+    slug: "audio-spectrogram",
+    language: "id",
+  },
+  {
+    slug: "audio-spectrogram",
+    language: "it",
+  },
+  {
+    slug: "audio-spectrogram",
+    language: "ja",
+  },
+  {
+    slug: "audio-spectrogram",
+    language: "ko",
+  },
+  {
+    slug: "audio-spectrogram",
+    language: "ms",
+  },
+  {
+    slug: "audio-spectrogram",
+    language: "nl",
+  },
+  {
+    slug: "audio-spectrogram",
+    language: "no",
+  },
+  {
+    slug: "audio-spectrogram",
+    language: "pl",
+  },
+  {
+    slug: "audio-spectrogram",
+    language: "pt",
+  },
+  {
+    slug: "audio-spectrogram",
+    language: "ru",
+  },
+  {
+    slug: "audio-spectrogram",
+    language: "sv",
+  },
+  {
+    slug: "audio-spectrogram",
+    language: "th",
+  },
+  {
+    slug: "audio-spectrogram",
+    language: "tr",
+  },
+  {
+    slug: "audio-spectrogram",
+    language: "vi",
+  },
+  {
+    slug: "audio-spectrogram",
+    language: "zh-CN",
+  },
+  {
+    slug: "audio-spectrogram",
+    language: "zh-TW",
+  },
+  {
     slug: "audio-spectrum-analyzer",
     language: "ar",
   },

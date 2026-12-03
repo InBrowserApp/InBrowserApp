@@ -5656,6 +5656,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "audio-spectrogram",
+    category: "audio",
+    icon: "chart-no-axes-column-increasing",
+    tags: [
+      "audio",
+      "spectrogram",
+      "time-frequency",
+      "fft",
+      "noise",
+      "hum",
+      "whistle",
+      "dbfs",
+    ],
+    locales: {
+      ar: {
+        name: "المخطط الطيفي للصوت",
+        description:
+          "أنشئ مخططًا طيفيًا للصوت عبر الإنترنت. حدّد متى يظهر الطنين أو الهسيس أو الصفير على خريطة لونية للزمن والتردد، واقرأ المستويات بوحدة dBFS واستمع إلى المقطع عند اللحظة المحددة. يبقى الصوت على جهازك.",
+      },
+      de: {
+        name: "Audio-Spektrogramm",
+        description:
+          "Erstelle online ein Audio-Spektrogramm. Finde Brummen, Rauschen oder Pfeifen in einer Zeit-Frequenz-Karte, lies Pegel in dBFS ab und höre die ausgewählte Stelle an. Die Audiodatei bleibt auf deinem Gerät.",
+      },
+      en: {
+        name: "Audio Spectrogram",
+        description:
+          "Create an audio spectrogram online. Find when hum, hiss, or whistling occurs on a time–frequency heat map, read levels in dBFS, and listen to the selected moment. Your audio stays on your device.",
+      },
+      es: {
+        name: "Espectrograma de audio",
+        description:
+          "Crea un espectrograma de audio en línea. Localiza zumbidos, siseos o silbidos en una gráfica de tiempo y frecuencia, consulta su nivel en dBFS y escucha el momento elegido. El audio se queda en tu dispositivo.",
+      },
+      fr: {
+        name: "Spectrogramme audio",
+        description:
+          "Créez un spectrogramme audio en ligne. Repérez un ronflement, un souffle ou un sifflement sur un graphique temps-fréquence, lisez son niveau en dBFS et écoutez le passage. L’audio reste sur votre appareil.",
+      },
+      he: {
+        name: "ספקטרוגרמת אודיו",
+        description:
+          "צרו ספקטרוגרמת אודיו בדפדפן. מצאו מתי נשמעים זמזום, רחש או שריקה במפת חום של זמן ותדר, קראו את הרמות ב־dBFS והאזינו לנקודת הזמן שבחרתם. האודיו נשאר במכשיר שלכם.",
+      },
+      hi: {
+        name: "ऑडियो स्पेक्ट्रोग्राम",
+        description:
+          "ऑनलाइन ऑडियो स्पेक्ट्रोग्राम बनाएँ। समय और फ़्रीक्वेंसी के हीटमैप पर देखें कि गुनगुनाहट, सरसराहट या सीटी कब सुनाई देती है। dBFS में स्तर पढ़ें और चुने हुए समय पर ऑडियो सुनें। ऑडियो आपके डिवाइस पर रहता है।",
+      },
+      id: {
+        name: "Spektrogram Audio",
+        description:
+          "Buat spektrogram audio secara online. Temukan kapan dengung, desis, atau siulan muncul pada peta panas waktu–frekuensi, baca level dalam dBFS, dan dengarkan bagian yang dipilih. Audio tetap berada di perangkat Anda.",
+      },
+      it: {
+        name: "Spettrogramma audio",
+        description:
+          "Crea uno spettrogramma audio online. Individua ronzii, fruscii o fischi nel grafico tempo-frequenza, leggi il livello in dBFS e ascolta il punto selezionato. L’audio resta sul tuo dispositivo.",
+      },
+      ja: {
+        name: "音声スペクトログラム",
+        description:
+          "音声のスペクトログラムをオンラインで作成します。時間と周波数のヒートマップでハムノイズや「サー」というノイズ、口笛の発生位置を調べ、レベルをdBFSで確認し、その時点の音声を再生できます。音声は端末内に保たれます。",
+      },
+      ko: {
+        name: "오디오 스펙트로그램",
+        description:
+          "온라인에서 오디오 스펙트로그램을 만드세요. 시간·주파수 히트맵에서 웅웅거림, 치찰음, 휘파람 소리가 나는 구간을 찾고, 레벨을 dBFS로 확인한 뒤 해당 구간을 들어 보세요. 오디오는 기기에서만 처리됩니다.",
+      },
+      ms: {
+        name: "Spektrogram Audio",
+        description:
+          "Cipta spektrogram audio dalam talian. Cari waktu bunyi dengung, desis atau siulan muncul pada peta haba masa–frekuensi, baca aras dalam dBFS dan dengar bahagian yang dipilih. Audio kekal pada peranti anda.",
+      },
+      nl: {
+        name: "Audiospectrogram",
+        description:
+          "Maak online een audiospectrogram. Zie in de tijd-frequentiegrafiek wanneer brom, ruis of een fluittoon optreedt, lees het niveau in dBFS af en beluister het gekozen fragment. Je audio blijft op je apparaat.",
+      },
+      no: {
+        name: "Lydspektrogram",
+        description:
+          "Lag et lydspektrogram på nett. Finn ut når du hører brum, susing eller piping i et tids- og frekvensdiagram, les av nivået i dBFS og lytt fra valgt tidspunkt. Lyden blir på enheten din.",
+      },
+      pl: {
+        name: "Spektrogram audio",
+        description:
+          "Utwórz spektrogram audio online. Sprawdź na mapie czasu i częstotliwości, kiedy słychać przydźwięk, szum lub pisk, odczytaj poziom w dBFS i odsłuchaj wybrany moment. Plik audio pozostaje na Twoim urządzeniu.",
+      },
+      pt: {
+        name: "Espectrograma de áudio",
+        description:
+          "Crie um espectrograma de áudio online. Localize zumbidos, sopros ou assobios num gráfico de tempo e frequência, consulte o nível em dBFS e ouça o momento selecionado. O áudio fica no seu dispositivo.",
+      },
+      ru: {
+        name: "Спектрограмма аудио",
+        description:
+          "Создайте спектрограмму аудио онлайн. Найдите на графике, когда появляются гул, шипение или свист, измерьте уровень в dBFS и прослушайте выбранный фрагмент. Аудио остаётся на вашем устройстве.",
+      },
+      sv: {
+        name: "Spektrogram för ljud",
+        description:
+          "Skapa ett ljudspektrogram online. Se när brum, brus eller visseltoner uppstår i ett tids- och frekvensdiagram, läs av nivån i dBFS och lyssna från vald tidpunkt. Ljudet stannar på din enhet.",
+      },
+      th: {
+        name: "สเปกโตรแกรมเสียง",
+        description:
+          "สร้างสเปกโตรแกรมเสียงออนไลน์ ดูว่าเสียงฮัม เสียงซ่า หรือเสียงหวีดเกิดขึ้นตอนไหนบนแผนภาพสีตามเวลาและความถี่ อ่านระดับ dBFS แล้วฟังเสียงตรงจุดที่เลือก ไฟล์เสียงอยู่ในอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "Ses Spektrogramı",
+        description:
+          "Çevrimiçi ses spektrogramı oluşturun. Zaman ve frekans ısı haritasında uğultu, hışırtı veya ıslığın ne zaman duyulduğunu bulun, seviyeleri dBFS cinsinden okuyun ve seçtiğiniz anı dinleyin. Ses kaydınız cihazınızda kalır.",
+      },
+      vi: {
+        name: "Phổ đồ âm thanh",
+        description:
+          "Tạo phổ đồ âm thanh trực tuyến. Xem tiếng ù, tiếng xì hoặc tiếng rít xuất hiện lúc nào trên bản đồ nhiệt thời gian–tần số, đọc mức dBFS và nghe đoạn tương ứng. Âm thanh chỉ được xử lý trên thiết bị của bạn.",
+      },
+      "zh-CN": {
+        name: "音频声谱图",
+        description:
+          "在线生成音频声谱图。在时频热力图上查找嗡声、嘶声或哨声出现的时间，读取 dBFS 电平，并聆听所选位置。音频保留在您的设备上。",
+      },
+      "zh-TW": {
+        name: "音訊聲譜圖",
+        description:
+          "在線上產生音訊聲譜圖。在時頻熱圖上找出嗡聲、嘶聲或哨聲出現的時間，讀取 dBFS 電平，並聆聽所選位置。音訊會保留在您的裝置上。",
+      },
+    },
+  },
+  {
     slug: "audio-spectrum-analyzer",
     category: "audio",
     icon: "audio-lines",

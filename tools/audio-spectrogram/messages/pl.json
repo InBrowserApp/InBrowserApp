@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Wybierz plik audio",
+  "dropHint": "lub przeciągnij tutaj plik audio",
+  "changeFile": "Zmień plik",
+  "privacy": "Plik audio pozostaje na Twoim urządzeniu.",
+  "example": "Wypróbuj przykładowe nagranie",
+  "exampleFile": "Przykładowy spektrogram.wav",
+  "analyzing": "Tworzenie spektrogramu…",
+  "readError": "Nie udało się przeanalizować tego pliku audio. Spróbuj otworzyć plik WAV lub MP3.",
+  "ready": "Spektrogram audio jest gotowy.",
+  "chart": "Wykres czasu i częstotliwości",
+  "chartCursor": "Kursor spektrogramu",
+  "cursorHint": "Wskaż punkt na wykresie, aby odczytać wartości. Kliknij lub dotknij, aby przejść do tej chwili w odtwarzaczu. Na klawiaturze użyj strzałek i zatwierdź klawiszem Enter.",
+  "time": "Czas",
+  "frequency": "Częstotliwość",
+  "level": "Poziom",
+  "preview": "Odtwórz oryginalne nagranie"
+}

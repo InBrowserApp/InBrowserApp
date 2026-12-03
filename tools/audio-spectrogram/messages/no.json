@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Velg lydfil",
+  "dropHint": "eller slipp en lydfil her",
+  "changeFile": "Bytt fil",
+  "privacy": "Lyden blir på enheten din.",
+  "example": "Prøv et lydeksempel",
+  "exampleFile": "Spektrogrameksempel.wav",
+  "analyzing": "Lager spektrogrammet…",
+  "readError": "Kunne ikke analysere lydfilen. Prøv å åpne en WAV- eller MP3-fil.",
+  "ready": "Lydspektrogrammet er klart.",
+  "chart": "Tids- og frekvensdiagram",
+  "chartCursor": "Markør i spektrogrammet",
+  "cursorHint": "Pek i diagrammet for å lese av verdiene. Klikk eller trykk for å flytte avspillingen til tidspunktet. På tastaturet bruker du piltastene og trykker Enter.",
+  "time": "Tid",
+  "frequency": "Frekvens",
+  "level": "Nivå",
+  "preview": "Spill av originallyden"
+}

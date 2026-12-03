@@ -224,6 +224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Phổ đồ âm thanh",
+    slug: "audio-spectrogram",
+  },
+  {
+    category: "audio",
     name: "Phân tích phổ âm thanh",
     slug: "audio-spectrum-analyzer",
   },

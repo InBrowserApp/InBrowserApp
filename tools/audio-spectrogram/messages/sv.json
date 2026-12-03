@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Välj ljud",
+  "dropHint": "eller släpp en ljudfil här",
+  "changeFile": "Byt fil",
+  "privacy": "Ljudet stannar på din enhet.",
+  "example": "Prova exempelljudet",
+  "exampleFile": "Spektrogramexempel.wav",
+  "analyzing": "Skapar spektrogrammet…",
+  "readError": "Det gick inte att analysera ljudfilen. Prova att öppna en WAV- eller MP3-fil.",
+  "ready": "Spektrogrammet är klart.",
+  "chart": "Tids- och frekvensdiagram",
+  "chartCursor": "Spektrogrammets markör",
+  "cursorHint": "Peka på diagrammet för att läsa av värdena. Klicka eller tryck för att flytta spelaren till tidpunkten. Med tangentbordet använder du piltangenterna och trycker på Enter.",
+  "time": "Tid",
+  "frequency": "Frekvens",
+  "level": "Nivå",
+  "preview": "Spela upp originalljudet"
+}

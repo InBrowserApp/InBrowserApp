@@ -224,6 +224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "المخطط الطيفي للصوت",
+    slug: "audio-spectrogram",
+  },
+  {
+    category: "audio",
     name: "محلّل طيف الصوت",
     slug: "audio-spectrum-analyzer",
   },

@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Pilih file audio",
+  "dropHint": "atau letakkan file audio di sini",
+  "changeFile": "Ganti file",
+  "privacy": "Audio tetap berada di perangkat Anda.",
+  "example": "Coba audio contoh",
+  "exampleFile": "Contoh spektrogram.wav",
+  "analyzing": "Membuat spektrogram…",
+  "readError": "File audio ini tidak dapat dianalisis. Coba buka file WAV atau MP3.",
+  "ready": "Spektrogram audio siap ditampilkan.",
+  "chart": "Grafik waktu–frekuensi",
+  "chartCursor": "Kursor spektrogram",
+  "cursorHint": "Arahkan kursor ke grafik untuk membaca nilainya. Klik atau ketuk untuk menggeser posisi pemutaran. Dengan papan ketik, gunakan tombol panah lalu tekan Enter.",
+  "time": "Waktu",
+  "frequency": "Frekuensi",
+  "level": "Level",
+  "preview": "Putar audio asli"
+}

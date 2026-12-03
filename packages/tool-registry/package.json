@@ -51,6 +51,7 @@
     "@tool/audio-pitch-analyzer": "workspace:*",
     "@tool/audio-recorder": "workspace:*",
     "@tool/audio-silence-remover": "workspace:*",
+    "@tool/audio-spectrogram": "workspace:*",
     "@tool/audio-spectrum-analyzer": "workspace:*",
     "@tool/audio-test-signal-generator": "workspace:*",
     "@tool/audio-to-text": "workspace:*",
