@@ -27,7 +27,7 @@ describe("DEM sampling", () => {
     const mask = {
       readRasters: async ({ window }: { window: number[] }) =>
         Uint8Array.from(window[0] === 0 ? [0, 1] : [1, 1]),
-    } as Parameters<typeof sampleLine>[0]
+    } as unknown as Parameters<typeof sampleLine>[0]
     const grid = {
       west: 100,
       north: 250,
