@@ -1,0 +1,13 @@
+{
+  "chooseFile": "Diskettenabbild auswählen",
+  "dropFiles": "Oder ziehe eine IMG- oder IMA-Datei hierher",
+  "replaceFiles": "Anderes Abbild öffnen",
+  "working": "Diskettenabbild wird gelesen …",
+  "discContents": "Disketteninhalt",
+  "root": "Stammordner",
+  "empty": "Dieser Ordner ist leer.",
+  "download": "Herunterladen",
+  "unsupportedFile": "Wähle ein Diskettenabbild im IMG- oder IMA-Format aus.",
+  "invalidImage": "Dieser Teil des Diskettenabbilds konnte nicht gelesen werden. Versuche, eine andere Kopie des Abbilds zu öffnen.",
+  "unsupportedFilesystem": "Wähle ein Rohabbild einer FAT12- oder FAT16-Diskette aus."
+}

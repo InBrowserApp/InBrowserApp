@@ -1,0 +1,4 @@
+{
+  "name": "Viser for diskettavbildninger",
+  "description": "Åpne diskettavbildninger i IMG- og IMA-format med FAT12 eller FAT16. Bla i mapper og pakk ut enkeltfiler direkte i nettleseren uten å montere avbildningen."
+}

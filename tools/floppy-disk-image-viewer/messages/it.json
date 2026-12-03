@@ -1,0 +1,13 @@
+{
+  "chooseFile": "Scegli un’immagine floppy",
+  "dropFiles": "oppure trascina qui un file IMG o IMA",
+  "replaceFiles": "Apri un’altra immagine",
+  "working": "Lettura dell’immagine floppy…",
+  "discContents": "Contenuto del disco",
+  "root": "Cartella principale",
+  "empty": "Questa cartella è vuota.",
+  "download": "Scarica",
+  "unsupportedFile": "Scegli un’immagine floppy in formato IMG o IMA.",
+  "invalidImage": "Impossibile leggere questa parte dell’immagine floppy. Prova ad aprire un’altra copia dell’immagine.",
+  "unsupportedFilesystem": "Scegli un’immagine raw di un floppy formattato in FAT12 o FAT16."
+}

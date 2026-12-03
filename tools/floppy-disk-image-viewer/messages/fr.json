@@ -1,0 +1,13 @@
+{
+  "chooseFile": "Choisir une image de disquette",
+  "dropFiles": "ou déposez un fichier IMG ou IMA ici",
+  "replaceFiles": "Ouvrir une autre image",
+  "working": "Lecture de l’image de disquette…",
+  "discContents": "Contenu du disque",
+  "root": "Dossier racine",
+  "empty": "Ce dossier est vide.",
+  "download": "Télécharger",
+  "unsupportedFile": "Choisissez une image de disquette IMG ou IMA.",
+  "invalidImage": "Impossible de lire cette partie de l’image de disquette. Essayez d’ouvrir une autre copie de l’image.",
+  "unsupportedFilesystem": "Choisissez une image brute de disquette formatée en FAT12 ou FAT16."
+}

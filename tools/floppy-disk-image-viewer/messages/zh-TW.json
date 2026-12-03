@@ -1,0 +1,13 @@
+{
+  "chooseFile": "選擇軟碟映像檔",
+  "dropFiles": "或將 IMG 或 IMA 檔案拖放至此",
+  "replaceFiles": "開啟另一個映像檔",
+  "working": "正在讀取軟碟映像檔…",
+  "discContents": "軟碟內容",
+  "root": "根資料夾",
+  "empty": "這個資料夾是空的。",
+  "download": "下載",
+  "unsupportedFile": "請選擇 IMG 或 IMA 軟碟映像檔。",
+  "invalidImage": "無法讀取軟碟映像檔的這一部分。請試試另一份軟碟映像檔副本。",
+  "unsupportedFilesystem": "請選擇以 FAT12 或 FAT16 格式化的原始軟碟映像檔。"
+}

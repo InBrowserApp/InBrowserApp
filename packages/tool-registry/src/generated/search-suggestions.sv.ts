@@ -1273,6 +1273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floor-plan-measurement",
   },
   {
+    category: "developer",
+    name: "Visare för diskettavbilder",
+    slug: "floppy-disk-image-viewer",
+  },
+  {
     category: "image",
     name: "Simulator för brännvidd och bildvinkel",
     slug: "focal-length-simulator",

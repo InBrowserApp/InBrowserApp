@@ -1,0 +1,13 @@
+{
+  "chooseFile": "Wybierz obraz dyskietki",
+  "dropFiles": "lub upuść tutaj plik IMG lub IMA",
+  "replaceFiles": "Otwórz inny obraz",
+  "working": "Odczytywanie obrazu dyskietki…",
+  "discContents": "Zawartość dyskietki",
+  "root": "Folder główny",
+  "empty": "Ten folder jest pusty.",
+  "download": "Pobierz",
+  "unsupportedFile": "Wybierz obraz dyskietki w formacie IMG lub IMA.",
+  "invalidImage": "Nie udało się odczytać tej części obrazu dyskietki. Spróbuj otworzyć inną kopię obrazu.",
+  "unsupportedFilesystem": "Wybierz surowy obraz dyskietki z systemem plików FAT12 lub FAT16."
+}

@@ -1273,6 +1273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floor-plan-measurement",
   },
   {
+    category: "developer",
+    name: "Pemapar Imej Cakera Liut",
+    slug: "floppy-disk-image-viewer",
+  },
+  {
     category: "image",
     name: "Simulator Panjang Fokus dan Sudut Pandangan",
     slug: "focal-length-simulator",

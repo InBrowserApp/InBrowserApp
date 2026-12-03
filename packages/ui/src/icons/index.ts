@@ -158,6 +158,7 @@ export {
   RectangleHorizontal,
   Ruler,
   Rss,
+  Save,
   ReceiptText,
   Route,
   Rows2,

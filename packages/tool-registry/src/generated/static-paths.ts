@@ -23370,6 +23370,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "floppy-disk-image-viewer",
+    language: "ar",
+  },
+  {
+    slug: "floppy-disk-image-viewer",
+    language: "de",
+  },
+  {
+    slug: "floppy-disk-image-viewer",
+    language: "en",
+  },
+  {
+    slug: "floppy-disk-image-viewer",
+    language: "es",
+  },
+  {
+    slug: "floppy-disk-image-viewer",
+    language: "fr",
+  },
+  {
+    slug: "floppy-disk-image-viewer",
+    language: "he",
+  },
+  {
+    slug: "floppy-disk-image-viewer",
+    language: "hi",
+  },
+  {
+    slug: "floppy-disk-image-viewer",
+    language: "id",
+  },
+  {
+    slug: "floppy-disk-image-viewer",
+    language: "it",
+  },
+  {
+    slug: "floppy-disk-image-viewer",
+    language: "ja",
+  },
+  {
+    slug: "floppy-disk-image-viewer",
+    language: "ko",
+  },
+  {
+    slug: "floppy-disk-image-viewer",
+    language: "ms",
+  },
+  {
+    slug: "floppy-disk-image-viewer",
+    language: "nl",
+  },
+  {
+    slug: "floppy-disk-image-viewer",
+    language: "no",
+  },
+  {
+    slug: "floppy-disk-image-viewer",
+    language: "pl",
+  },
+  {
+    slug: "floppy-disk-image-viewer",
+    language: "pt",
+  },
+  {
+    slug: "floppy-disk-image-viewer",
+    language: "ru",
+  },
+  {
+    slug: "floppy-disk-image-viewer",
+    language: "sv",
+  },
+  {
+    slug: "floppy-disk-image-viewer",
+    language: "th",
+  },
+  {
+    slug: "floppy-disk-image-viewer",
+    language: "tr",
+  },
+  {
+    slug: "floppy-disk-image-viewer",
+    language: "vi",
+  },
+  {
+    slug: "floppy-disk-image-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "floppy-disk-image-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "focal-length-simulator",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Visualizador de imagens de disquete",
+  "description": "Abra imagens de disquete IMG e IMA com FAT12 ou FAT16. Navegue pelas pastas e extraia arquivos individuais no navegador, sem montar a imagem."
+}

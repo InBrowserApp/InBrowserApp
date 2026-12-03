@@ -1273,6 +1273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floor-plan-measurement",
   },
   {
+    category: "developer",
+    name: "Przeglądarka obrazów dyskietek",
+    slug: "floppy-disk-image-viewer",
+  },
+  {
     category: "image",
     name: "Symulator ogniskowej i kąta widzenia",
     slug: "focal-length-simulator",

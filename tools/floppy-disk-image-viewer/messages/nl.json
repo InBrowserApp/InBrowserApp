@@ -1,0 +1,13 @@
+{
+  "chooseFile": "Diskette-image kiezen",
+  "dropFiles": "of sleep een IMG- of IMA-bestand hierheen",
+  "replaceFiles": "Andere image openen",
+  "working": "Diskette-image lezen…",
+  "discContents": "Inhoud van de diskette",
+  "root": "Hoofdmap",
+  "empty": "Deze map is leeg.",
+  "download": "Downloaden",
+  "unsupportedFile": "Kies een IMG- of IMA-image van een diskette.",
+  "invalidImage": "Dit deel van de diskette-image kon niet worden gelezen. Probeer een andere kopie van de image te openen.",
+  "unsupportedFilesystem": "Kies een ruwe diskette-image met FAT12 of FAT16."
+}

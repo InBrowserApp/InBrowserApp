@@ -33485,6 +33485,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["cad-measurement", "dxf-viewer", "dwg-to-pdf-converter"],
   },
   {
+    slug: "floppy-disk-image-viewer",
+    category: "developer",
+    icon: "save",
+    tags: [
+      "img",
+      "ima",
+      "floppy disk",
+      "diskette",
+      "disk image",
+      "fat12",
+      "fat16",
+      "extract",
+    ],
+    locales: {
+      ar: {
+        name: "عارض صور الأقراص المرنة",
+        description:
+          "افتح صور الأقراص المرنة بصيغة IMG أو IMA وبنظام ملفات FAT12 أو FAT16. تصفّح المجلدات واستخرج الملفات التي تحتاجها في متصفحك دون تركيب صورة القرص.",
+      },
+      de: {
+        name: "Betrachter für Diskettenabbilder",
+        description:
+          "Öffne IMG- und IMA-Diskettenabbilder mit FAT12 oder FAT16. Durchsuche Ordner und extrahiere einzelne Dateien direkt im Browser, ohne das Abbild als Laufwerk einzubinden.",
+      },
+      en: {
+        name: "Floppy Disk Image Viewer",
+        description:
+          "Open IMG and IMA floppy disk images with FAT12 or FAT16. Browse folders and extract individual files in your browser without mounting the disk.",
+      },
+      es: {
+        name: "Visor de imágenes de disquete",
+        description:
+          "Abre imágenes de disquete IMG e IMA con FAT12 o FAT16. Explora carpetas y extrae archivos individuales en el navegador sin montar la imagen.",
+      },
+      fr: {
+        name: "Visionneuse d’images de disquettes",
+        description:
+          "Ouvrez des images de disquettes IMG et IMA au format FAT12 ou FAT16. Parcourez les dossiers et extrayez les fichiers individuellement dans votre navigateur, sans monter l’image.",
+      },
+      he: {
+        name: "מציג דימויי דיסקטים",
+        description:
+          "פתחו דימויי דיסקטים מסוג IMG ו־IMA עם מערכת קבצים FAT12 או FAT16. עיינו בתיקיות וחלצו קבצים בודדים ישירות בדפדפן, ללא צורך בחיבור הדימוי ככונן.",
+      },
+      hi: {
+        name: "फ़्लॉपी डिस्क इमेज व्यूअर",
+        description:
+          "FAT12 या FAT16 वाली IMG और IMA फ़्लॉपी डिस्क इमेज खोलें। डिस्क माउंट किए बिना अपने ब्राउज़र में फ़ोल्डर देखें और ज़रूरत की फ़ाइलें निकालें।",
+      },
+      id: {
+        name: "Penampil Citra Disket",
+        description:
+          "Buka citra disket IMG dan IMA dengan sistem berkas FAT12 atau FAT16. Jelajahi folder dan ekstrak berkas satu per satu langsung di browser tanpa memasang citra sebagai drive virtual.",
+      },
+      it: {
+        name: "Visualizzatore di immagini floppy",
+        description:
+          "Apri immagini di floppy disk in formato IMG o IMA con file system FAT12 o FAT16. Esplora le cartelle ed estrai singoli file nel browser, senza montare l’immagine.",
+      },
+      ja: {
+        name: "フロッピーディスクイメージビューアー",
+        description:
+          "FAT12・FAT16 のフロッピーディスクイメージ（IMG・IMA）を開けます。ディスクをマウントせずに、ブラウザーでフォルダーを閲覧し、必要なファイルだけを取り出せます。",
+      },
+      ko: {
+        name: "플로피 디스크 이미지 뷰어",
+        description:
+          "FAT12 또는 FAT16 형식의 IMG 및 IMA 플로피 디스크 이미지를 여세요. 디스크를 마운트하지 않고 브라우저에서 폴더를 둘러보고 개별 파일을 추출할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Imej Cakera Liut",
+        description:
+          "Buka imej cakera liut IMG dan IMA dengan sistem fail FAT12 atau FAT16. Semak imbas folder dan ekstrak fail satu demi satu dalam penyemak imbas tanpa melekapkan imej cakera.",
+      },
+      nl: {
+        name: "Viewer voor diskette-images",
+        description:
+          "Open IMG- en IMA-images van diskettes met FAT12 of FAT16. Blader door mappen en haal afzonderlijke bestanden uit de image in je browser, zonder de image als station te koppelen.",
+      },
+      no: {
+        name: "Viser for diskettavbildninger",
+        description:
+          "Åpne diskettavbildninger i IMG- og IMA-format med FAT12 eller FAT16. Bla i mapper og pakk ut enkeltfiler direkte i nettleseren uten å montere avbildningen.",
+      },
+      pl: {
+        name: "Przeglądarka obrazów dyskietek",
+        description:
+          "Otwieraj obrazy dyskietek IMG i IMA z systemem plików FAT12 lub FAT16. Przeglądaj foldery i wypakowuj pojedyncze pliki bezpośrednio w przeglądarce, bez montowania obrazu.",
+      },
+      pt: {
+        name: "Visualizador de imagens de disquete",
+        description:
+          "Abra imagens de disquete IMG e IMA com FAT12 ou FAT16. Navegue pelas pastas e extraia arquivos individuais no navegador, sem montar a imagem.",
+      },
+      ru: {
+        name: "Просмотр образов дискет",
+        description:
+          "Открывайте образы дискет IMG и IMA с файловой системой FAT12 или FAT16. Просматривайте папки и извлекайте отдельные файлы в браузере без монтирования диска.",
+      },
+      sv: {
+        name: "Visare för diskettavbilder",
+        description:
+          "Öppna IMG- och IMA-avbilder av disketter med FAT12 eller FAT16. Bläddra bland mappar och extrahera enskilda filer direkt i webbläsaren utan att montera avbilden.",
+      },
+      th: {
+        name: "โปรแกรมดูอิมเมจฟลอปปีดิสก์",
+        description:
+          "เปิดไฟล์อิมเมจฟลอปปีดิสก์ IMG และ IMA ที่ใช้ระบบไฟล์ FAT12 หรือ FAT16 เปิดดูโฟลเดอร์และแตกไฟล์ที่ต้องการได้ในเบราว์เซอร์โดยไม่ต้องเมานต์ดิสก์",
+      },
+      tr: {
+        name: "Disket Kalıbı Görüntüleyici",
+        description:
+          "FAT12 veya FAT16 biçimindeki IMG ve IMA disket kalıplarını açın. Kalıbı sanal sürücüye bağlamadan klasörlere göz atın ve istediğiniz dosyaları tarayıcınızda çıkarın.",
+      },
+      vi: {
+        name: "Trình xem ảnh đĩa mềm",
+        description:
+          "Mở ảnh đĩa mềm IMG và IMA dùng FAT12 hoặc FAT16. Duyệt thư mục và trích xuất từng tệp ngay trong trình duyệt mà không cần gắn ảnh đĩa vào hệ thống.",
+      },
+      "zh-CN": {
+        name: "软盘镜像查看器",
+        description:
+          "在浏览器中打开 FAT12 或 FAT16 格式的 IMG、IMA 软盘镜像。无需挂载镜像，即可浏览目录并提取单个文件。",
+      },
+      "zh-TW": {
+        name: "軟碟映像檔檢視器",
+        description:
+          "開啟 FAT12 或 FAT16 格式的 IMG 與 IMA 軟碟映像檔。無須掛載磁碟，即可直接在瀏覽器中瀏覽資料夾並擷取個別檔案。",
+      },
+    },
+    relatedTools: ["iso-viewer", "bin-cue-viewer", "archive-viewer"],
+  },
+  {
     slug: "focal-length-simulator",
     category: "image",
     icon: "camera",
@@ -49127,6 +49260,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["optical-disc-images"],
     relatedTools: [
       "isz-to-iso-converter",
+      "floppy-disk-image-viewer",
       "archive-viewer",
       "file-checksum-verifier",
     ],
@@ -141385,6 +141519,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["cad-drawings"],
     relatedTools: ["cad-measurement", "dxf-viewer", "dwg-to-pdf-converter"],
   },
+  "floppy-disk-image-viewer": {
+    slug: "floppy-disk-image-viewer",
+    category: "developer",
+    icon: "save",
+    tags: [
+      "img",
+      "ima",
+      "floppy disk",
+      "diskette",
+      "disk image",
+      "fat12",
+      "fat16",
+      "extract",
+    ],
+    locales: {
+      ar: {
+        name: "عارض صور الأقراص المرنة",
+        description:
+          "افتح صور الأقراص المرنة بصيغة IMG أو IMA وبنظام ملفات FAT12 أو FAT16. تصفّح المجلدات واستخرج الملفات التي تحتاجها في متصفحك دون تركيب صورة القرص.",
+      },
+      de: {
+        name: "Betrachter für Diskettenabbilder",
+        description:
+          "Öffne IMG- und IMA-Diskettenabbilder mit FAT12 oder FAT16. Durchsuche Ordner und extrahiere einzelne Dateien direkt im Browser, ohne das Abbild als Laufwerk einzubinden.",
+      },
+      en: {
+        name: "Floppy Disk Image Viewer",
+        description:
+          "Open IMG and IMA floppy disk images with FAT12 or FAT16. Browse folders and extract individual files in your browser without mounting the disk.",
+      },
+      es: {
+        name: "Visor de imágenes de disquete",
+        description:
+          "Abre imágenes de disquete IMG e IMA con FAT12 o FAT16. Explora carpetas y extrae archivos individuales en el navegador sin montar la imagen.",
+      },
+      fr: {
+        name: "Visionneuse d’images de disquettes",
+        description:
+          "Ouvrez des images de disquettes IMG et IMA au format FAT12 ou FAT16. Parcourez les dossiers et extrayez les fichiers individuellement dans votre navigateur, sans monter l’image.",
+      },
+      he: {
+        name: "מציג דימויי דיסקטים",
+        description:
+          "פתחו דימויי דיסקטים מסוג IMG ו־IMA עם מערכת קבצים FAT12 או FAT16. עיינו בתיקיות וחלצו קבצים בודדים ישירות בדפדפן, ללא צורך בחיבור הדימוי ככונן.",
+      },
+      hi: {
+        name: "फ़्लॉपी डिस्क इमेज व्यूअर",
+        description:
+          "FAT12 या FAT16 वाली IMG और IMA फ़्लॉपी डिस्क इमेज खोलें। डिस्क माउंट किए बिना अपने ब्राउज़र में फ़ोल्डर देखें और ज़रूरत की फ़ाइलें निकालें।",
+      },
+      id: {
+        name: "Penampil Citra Disket",
+        description:
+          "Buka citra disket IMG dan IMA dengan sistem berkas FAT12 atau FAT16. Jelajahi folder dan ekstrak berkas satu per satu langsung di browser tanpa memasang citra sebagai drive virtual.",
+      },
+      it: {
+        name: "Visualizzatore di immagini floppy",
+        description:
+          "Apri immagini di floppy disk in formato IMG o IMA con file system FAT12 o FAT16. Esplora le cartelle ed estrai singoli file nel browser, senza montare l’immagine.",
+      },
+      ja: {
+        name: "フロッピーディスクイメージビューアー",
+        description:
+          "FAT12・FAT16 のフロッピーディスクイメージ（IMG・IMA）を開けます。ディスクをマウントせずに、ブラウザーでフォルダーを閲覧し、必要なファイルだけを取り出せます。",
+      },
+      ko: {
+        name: "플로피 디스크 이미지 뷰어",
+        description:
+          "FAT12 또는 FAT16 형식의 IMG 및 IMA 플로피 디스크 이미지를 여세요. 디스크를 마운트하지 않고 브라우저에서 폴더를 둘러보고 개별 파일을 추출할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Imej Cakera Liut",
+        description:
+          "Buka imej cakera liut IMG dan IMA dengan sistem fail FAT12 atau FAT16. Semak imbas folder dan ekstrak fail satu demi satu dalam penyemak imbas tanpa melekapkan imej cakera.",
+      },
+      nl: {
+        name: "Viewer voor diskette-images",
+        description:
+          "Open IMG- en IMA-images van diskettes met FAT12 of FAT16. Blader door mappen en haal afzonderlijke bestanden uit de image in je browser, zonder de image als station te koppelen.",
+      },
+      no: {
+        name: "Viser for diskettavbildninger",
+        description:
+          "Åpne diskettavbildninger i IMG- og IMA-format med FAT12 eller FAT16. Bla i mapper og pakk ut enkeltfiler direkte i nettleseren uten å montere avbildningen.",
+      },
+      pl: {
+        name: "Przeglądarka obrazów dyskietek",
+        description:
+          "Otwieraj obrazy dyskietek IMG i IMA z systemem plików FAT12 lub FAT16. Przeglądaj foldery i wypakowuj pojedyncze pliki bezpośrednio w przeglądarce, bez montowania obrazu.",
+      },
+      pt: {
+        name: "Visualizador de imagens de disquete",
+        description:
+          "Abra imagens de disquete IMG e IMA com FAT12 ou FAT16. Navegue pelas pastas e extraia arquivos individuais no navegador, sem montar a imagem.",
+      },
+      ru: {
+        name: "Просмотр образов дискет",
+        description:
+          "Открывайте образы дискет IMG и IMA с файловой системой FAT12 или FAT16. Просматривайте папки и извлекайте отдельные файлы в браузере без монтирования диска.",
+      },
+      sv: {
+        name: "Visare för diskettavbilder",
+        description:
+          "Öppna IMG- och IMA-avbilder av disketter med FAT12 eller FAT16. Bläddra bland mappar och extrahera enskilda filer direkt i webbläsaren utan att montera avbilden.",
+      },
+      th: {
+        name: "โปรแกรมดูอิมเมจฟลอปปีดิสก์",
+        description:
+          "เปิดไฟล์อิมเมจฟลอปปีดิสก์ IMG และ IMA ที่ใช้ระบบไฟล์ FAT12 หรือ FAT16 เปิดดูโฟลเดอร์และแตกไฟล์ที่ต้องการได้ในเบราว์เซอร์โดยไม่ต้องเมานต์ดิสก์",
+      },
+      tr: {
+        name: "Disket Kalıbı Görüntüleyici",
+        description:
+          "FAT12 veya FAT16 biçimindeki IMG ve IMA disket kalıplarını açın. Kalıbı sanal sürücüye bağlamadan klasörlere göz atın ve istediğiniz dosyaları tarayıcınızda çıkarın.",
+      },
+      vi: {
+        name: "Trình xem ảnh đĩa mềm",
+        description:
+          "Mở ảnh đĩa mềm IMG và IMA dùng FAT12 hoặc FAT16. Duyệt thư mục và trích xuất từng tệp ngay trong trình duyệt mà không cần gắn ảnh đĩa vào hệ thống.",
+      },
+      "zh-CN": {
+        name: "软盘镜像查看器",
+        description:
+          "在浏览器中打开 FAT12 或 FAT16 格式的 IMG、IMA 软盘镜像。无需挂载镜像，即可浏览目录并提取单个文件。",
+      },
+      "zh-TW": {
+        name: "軟碟映像檔檢視器",
+        description:
+          "開啟 FAT12 或 FAT16 格式的 IMG 與 IMA 軟碟映像檔。無須掛載磁碟，即可直接在瀏覽器中瀏覽資料夾並擷取個別檔案。",
+      },
+    },
+    relatedTools: ["iso-viewer", "bin-cue-viewer", "archive-viewer"],
+  },
   "focal-length-simulator": {
     slug: "focal-length-simulator",
     category: "image",
@@ -157028,6 +157295,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["optical-disc-images"],
     relatedTools: [
       "isz-to-iso-converter",
+      "floppy-disk-image-viewer",
       "archive-viewer",
       "file-checksum-verifier",
     ],

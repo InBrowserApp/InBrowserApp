@@ -1,0 +1,13 @@
+{
+  "chooseFile": "Pilih imej cakera liut",
+  "dropFiles": "atau lepaskan fail IMG atau IMA di sini",
+  "replaceFiles": "Buka imej lain",
+  "working": "Membaca imej cakera liut…",
+  "discContents": "Kandungan cakera",
+  "root": "Folder akar",
+  "empty": "Folder ini kosong.",
+  "download": "Muat turun",
+  "unsupportedFile": "Pilih imej cakera liut dalam format IMG atau IMA.",
+  "invalidImage": "Bahagian imej cakera liut ini tidak dapat dibaca. Cuba buka salinan imej yang lain.",
+  "unsupportedFilesystem": "Pilih imej mentah cakera liut yang diformatkan sebagai FAT12 atau FAT16."
+}

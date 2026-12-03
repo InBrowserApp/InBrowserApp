@@ -49,6 +49,7 @@ export function DiscImageViewer({
   messages,
   lang,
   accept,
+  icon = Disc3,
   loadFiles,
   errorMessage,
   resumeSelection,
@@ -56,6 +57,7 @@ export function DiscImageViewer({
   messages: DiscViewerMessages
   lang: string
   accept: string
+  icon?: typeof Disc3
   loadFiles: (files: File[]) => Promise<DiscVolume>
   errorMessage: (error: unknown, selection?: readonly File[]) => InputIssue
   resumeSelection?: (current: File[], incoming: File[]) => File[]
@@ -74,13 +76,10 @@ export function DiscImageViewer({
 
   async function readLocation(volume: DiscVolume, path: DiscFolder[]) {
     const entries = await path.at(-1)!.list()
-    entries.sort((left, right) =>
-      left.kind === right.kind
-        ? collator.compare(left.name, right.name)
-        : left.kind === "folder"
-          ? -1
-          : 1
-    )
+    entries.sort((left, right) => {
+      if (left.kind !== right.kind) return left.kind === "folder" ? -1 : 1
+      return collator.compare(left.name, right.name)
+    })
     return { volume, path, entries }
   }
 
@@ -152,13 +151,16 @@ export function DiscImageViewer({
   }
 
   return (
-    <div className="flex flex-col gap-4">
+    <div
+      className="flex flex-col gap-4"
+      data-suppress-language-suggestion={files.length > 0 || undefined}
+    >
       <FileDropPicker
         name={files.map(({ name }) => name).join(" · ")}
         compactName
         accept={accept}
         formats={formats.join(", ")}
-        icon={Disc3}
+        icon={icon}
         labels={{
           chooseFile: messages.chooseFile,
           changeFile:
@@ -214,7 +216,7 @@ export function DiscImageViewer({
                       {index === location.path.length - 1 ? (
                         <span
                           aria-current="location"
-                          className="px-2 py-1 font-medium wrap-anywhere"
+                          className="min-w-0 px-2 py-1 font-medium wrap-anywhere"
                         >
                           <bdi>{name}</bdi>
                         </span>
@@ -222,7 +224,7 @@ export function DiscImageViewer({
                         <Button
                           variant="ghost"
                           size="sm"
-                          className="min-h-11 min-w-0 px-2 wrap-anywhere whitespace-normal sm:min-h-0"
+                          className="h-auto min-h-11 max-w-full min-w-0 shrink px-2 text-start wrap-anywhere whitespace-normal sm:min-h-7"
                           onClick={() => navigate(location, path)}
                         >
                           <bdi>{name}</bdi>

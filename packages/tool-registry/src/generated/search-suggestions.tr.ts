@@ -1273,6 +1273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floor-plan-measurement",
   },
   {
+    category: "developer",
+    name: "Disket Kalıbı Görüntüleyici",
+    slug: "floppy-disk-image-viewer",
+  },
+  {
     category: "image",
     name: "Odak Uzaklığı ve Görüş Açısı Simülatörü",
     slug: "focal-length-simulator",

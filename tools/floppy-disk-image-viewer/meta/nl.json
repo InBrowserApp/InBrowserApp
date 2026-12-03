@@ -1,0 +1,4 @@
+{
+  "name": "Viewer voor diskette-images",
+  "description": "Open IMG- en IMA-images van diskettes met FAT12 of FAT16. Blader door mappen en haal afzonderlijke bestanden uit de image in je browser, zonder de image als station te koppelen."
+}
