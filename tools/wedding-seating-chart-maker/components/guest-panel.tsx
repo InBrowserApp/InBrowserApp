@@ -102,7 +102,7 @@ export function GuestPanel({
         <div className="relative">
           <Search
             aria-hidden="true"
-            className="pointer-events-none absolute start-3 top-2.5 size-4 text-muted-foreground"
+            className="pointer-events-none absolute start-3 top-1/2 size-4 -translate-y-1/2 text-muted-foreground"
           />
           <Input
             ref={searchRef}
@@ -131,7 +131,7 @@ export function GuestPanel({
         </div>
       </div>
       {visible.length ? (
-        <ul className="max-h-[24rem] divide-y overflow-auto">
+        <ul className="max-h-52 divide-y overflow-auto sm:max-h-96">
           {visible.map((guest) => (
             <li key={guest.id}>
               <button

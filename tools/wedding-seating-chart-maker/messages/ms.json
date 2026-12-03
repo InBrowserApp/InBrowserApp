@@ -20,7 +20,7 @@
   "guestDetails": "Butiran tetamu",
   "removeGuest": "Alih keluar tetamu",
   "roomLayout": "Susun atur dewan",
-  "layoutHint": "Seret tetamu ke meja. Seret meja untuk mengubah susunan.",
+  "layoutHint": "Pilih tetamu untuk menetapkan meja. Seret tetamu atau meja untuk mengalihkannya.",
   "addTable": "Tambah meja",
   "tableNumber": "Meja {number}",
   "tableName": "Nama meja",

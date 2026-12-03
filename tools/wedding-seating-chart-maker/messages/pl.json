@@ -20,7 +20,7 @@
   "guestDetails": "Dane gościa",
   "removeGuest": "Usuń gościa",
   "roomLayout": "Plan sali",
-  "layoutHint": "Przeciągnij gości do stołów. Przeciągnij stoły, aby zmienić ich rozmieszczenie.",
+  "layoutHint": "Wybierz gościa, aby przydzielić mu stół. Przeciągaj gości lub stoły, aby ich przenieść.",
   "addTable": "Dodaj stół",
   "tableNumber": "Stół {number}",
   "tableName": "Nazwa stołu",

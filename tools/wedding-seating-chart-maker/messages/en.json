@@ -20,7 +20,7 @@
   "guestDetails": "Guest details",
   "removeGuest": "Remove guest",
   "roomLayout": "Room layout",
-  "layoutHint": "Drag guests to tables. Drag tables to rearrange the layout.",
+  "layoutHint": "Select a guest to assign a table. Drag guests or tables to move them.",
   "addTable": "Add table",
   "tableNumber": "Table {number}",
   "tableName": "Table name",

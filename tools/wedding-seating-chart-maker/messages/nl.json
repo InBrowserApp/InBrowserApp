@@ -20,7 +20,7 @@
   "guestDetails": "Gastgegevens",
   "removeGuest": "Gast verwijderen",
   "roomLayout": "Zaalplattegrond",
-  "layoutHint": "Sleep gasten naar een tafel. Sleep tafels om de zaal anders in te delen.",
+  "layoutHint": "Selecteer een gast om een tafel toe te wijzen. Versleep gasten of tafels om ze te verplaatsen.",
   "addTable": "Tafel toevoegen",
   "tableNumber": "Tafel {number}",
   "tableName": "Tafelnaam",

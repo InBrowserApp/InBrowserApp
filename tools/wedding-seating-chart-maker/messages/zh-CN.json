@@ -20,7 +20,7 @@
   "guestDetails": "宾客详情",
   "removeGuest": "移除宾客",
   "roomLayout": "场地布局",
-  "layoutHint": "将宾客拖到桌子上分桌，拖动桌子可调整布局。",
+  "layoutHint": "点选宾客可分桌，也可拖动宾客或桌子来调整安排。",
   "addTable": "添加桌子",
   "tableNumber": "第 {number} 桌",
   "tableName": "桌名",

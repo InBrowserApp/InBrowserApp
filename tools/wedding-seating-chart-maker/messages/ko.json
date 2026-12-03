@@ -20,7 +20,7 @@
   "guestDetails": "하객 정보",
   "removeGuest": "하객 삭제",
   "roomLayout": "행사장 배치도",
-  "layoutHint": "하객을 테이블로 끌어다 놓으세요. 테이블도 끌어서 위치를 바꿀 수 있습니다.",
+  "layoutHint": "하객을 선택해 테이블을 배정하세요. 하객이나 테이블은 드래그해서 옮길 수 있습니다.",
   "addTable": "테이블 추가",
   "tableNumber": "테이블 {number}",
   "tableName": "테이블 이름",

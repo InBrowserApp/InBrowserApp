@@ -20,7 +20,7 @@
   "guestDetails": "Dati dell’invitato",
   "removeGuest": "Rimuovi invitato",
   "roomLayout": "Piantina della sala",
-  "layoutHint": "Trascina gli invitati sui tavoli. Trascina i tavoli per riordinare la piantina.",
+  "layoutHint": "Seleziona un invitato per assegnargli un tavolo. Trascina invitati o tavoli per spostarli.",
   "addTable": "Aggiungi tavolo",
   "tableNumber": "Tavolo {number}",
   "tableName": "Nome del tavolo",

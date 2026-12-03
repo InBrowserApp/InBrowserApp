@@ -20,7 +20,7 @@
   "guestDetails": "Detail tamu",
   "removeGuest": "Hapus tamu",
   "roomLayout": "Denah ruangan",
-  "layoutHint": "Seret nama tamu ke meja. Seret meja untuk mengubah susunannya.",
+  "layoutHint": "Pilih tamu untuk menentukan mejanya. Seret tamu atau meja untuk memindahkannya.",
   "addTable": "Tambah meja",
   "tableNumber": "Meja {number}",
   "tableName": "Nama meja",

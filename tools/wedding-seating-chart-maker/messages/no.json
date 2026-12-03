@@ -20,7 +20,7 @@
   "guestDetails": "Gjesteopplysninger",
   "removeGuest": "Fjern gjest",
   "roomLayout": "Bordoppsett",
-  "layoutHint": "Dra gjestene til bordene. Dra bordene for å endre oppsettet.",
+  "layoutHint": "Velg en gjest for å tildele et bord. Dra gjester eller bord for å flytte dem.",
   "addTable": "Legg til bord",
   "tableNumber": "Bord {number}",
   "tableName": "Navn på bordet",

@@ -20,7 +20,7 @@
   "guestDetails": "Gästuppgifter",
   "removeGuest": "Ta bort gäst",
   "roomLayout": "Lokalens layout",
-  "layoutHint": "Dra gäster till bord. Dra borden för att ändra layouten.",
+  "layoutHint": "Välj en gäst för att placera gästen vid ett bord. Dra gäster eller bord för att flytta dem.",
   "addTable": "Lägg till bord",
   "tableNumber": "Bord {number}",
   "tableName": "Bordets namn",

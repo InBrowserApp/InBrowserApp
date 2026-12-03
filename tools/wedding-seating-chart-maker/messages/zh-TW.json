@@ -20,7 +20,7 @@
   "guestDetails": "賓客資料",
   "removeGuest": "移除賓客",
   "roomLayout": "桌位配置圖",
-  "layoutHint": "將賓客拖曳到桌位即可安排入座，也可拖曳桌位調整配置。",
+  "layoutHint": "點選賓客即可安排桌位，也可以拖曳賓客或桌子來調整。",
   "addTable": "新增桌位",
   "tableNumber": "第 {number} 桌",
   "tableName": "桌位名稱",

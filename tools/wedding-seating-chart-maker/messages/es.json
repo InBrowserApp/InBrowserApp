@@ -20,7 +20,7 @@
   "guestDetails": "Datos del invitado",
   "removeGuest": "Quitar invitado",
   "roomLayout": "Plano de la sala",
-  "layoutHint": "Arrastra los nombres a las mesas. Arrastra las mesas para cambiar la distribución.",
+  "layoutHint": "Selecciona a un invitado para asignarle mesa. Arrastra invitados o mesas para moverlos.",
   "addTable": "Añadir mesa",
   "tableNumber": "Mesa {number}",
   "tableName": "Nombre de la mesa",

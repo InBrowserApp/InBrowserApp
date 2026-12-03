@@ -20,7 +20,7 @@
   "guestDetails": "Dados do convidado",
   "removeGuest": "Remover convidado",
   "roomLayout": "Mapa do salão",
-  "layoutHint": "Arraste os convidados para as mesas. Arraste as mesas para reorganizar o mapa.",
+  "layoutHint": "Selecione um convidado para atribuir uma mesa. Arraste convidados ou mesas para movê-los.",
   "addTable": "Adicionar mesa",
   "tableNumber": "Mesa {number}",
   "tableName": "Nome da mesa",

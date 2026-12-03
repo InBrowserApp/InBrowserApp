@@ -20,7 +20,7 @@
   "guestDetails": "Gastdetails",
   "removeGuest": "Gast entfernen",
   "roomLayout": "Raumplan",
-  "layoutHint": "Ziehe Gäste an die Tische. Verschiebe die Tische per Drag-and-drop, um den Raumplan anzupassen.",
+  "layoutHint": "Wähle einen Gast aus, um ihn einem Tisch zuzuweisen. Ziehe Gäste oder Tische, um sie zu verschieben.",
   "addTable": "Tisch hinzufügen",
   "tableNumber": "Tisch {number}",
   "tableName": "Tischname",

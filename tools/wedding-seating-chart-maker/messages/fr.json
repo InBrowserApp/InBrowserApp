@@ -20,7 +20,7 @@
   "guestDetails": "Fiche de l’invité",
   "removeGuest": "Supprimer l’invité",
   "roomLayout": "Plan de salle",
-  "layoutHint": "Faites glisser les invités vers les tables. Déplacez les tables pour réorganiser la salle.",
+  "layoutHint": "Sélectionnez un invité pour lui attribuer une table. Faites glisser les invités ou les tables pour les déplacer.",
   "addTable": "Ajouter une table",
   "tableNumber": "Table {number}",
   "tableName": "Nom de la table",

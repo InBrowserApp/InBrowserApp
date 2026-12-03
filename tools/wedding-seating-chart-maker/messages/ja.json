@@ -20,7 +20,7 @@
   "guestDetails": "ゲストの詳細",
   "removeGuest": "ゲストを削除",
   "roomLayout": "会場レイアウト",
-  "layoutHint": "ゲストをテーブルにドラッグして配席します。テーブルをドラッグすると配置を変更できます。",
+  "layoutHint": "ゲストを選んでテーブルを割り当てます。ゲストやテーブルはドラッグで移動できます。",
   "addTable": "テーブルを追加",
   "tableNumber": "テーブル {number}",
   "tableName": "テーブル名",

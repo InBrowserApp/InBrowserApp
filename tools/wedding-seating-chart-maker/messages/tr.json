@@ -20,7 +20,7 @@
   "guestDetails": "Davetli bilgileri",
   "removeGuest": "Davetliyi kaldır",
   "roomLayout": "Salon planı",
-  "layoutHint": "Davetlileri masalara sürükleyin. Düzeni değiştirmek için masaları sürükleyin.",
+  "layoutHint": "Masa atamak için bir misafir seçin. Misafirleri veya masaları sürükleyerek taşıyın.",
   "addTable": "Masa ekle",
   "tableNumber": "Masa {number}",
   "tableName": "Masa adı",

@@ -20,7 +20,7 @@
   "guestDetails": "Thông tin khách mời",
   "removeGuest": "Xóa khách",
   "roomLayout": "Sơ đồ bàn tiệc",
-  "layoutHint": "Kéo tên khách vào bàn. Kéo các bàn để sắp xếp lại sơ đồ.",
+  "layoutHint": "Chọn khách để xếp bàn. Kéo thả khách hoặc bàn để đổi vị trí.",
   "addTable": "Thêm bàn",
   "tableNumber": "Bàn {number}",
   "tableName": "Tên bàn",
