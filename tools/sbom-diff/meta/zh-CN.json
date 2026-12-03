@@ -1,0 +1,4 @@
+{
+  "name": "SBOM 版本对比",
+  "description": "对比 CycloneDX 和 SPDX 软件物料清单，查找新增、移除和更新的依赖项。在浏览器中导出 CSV 报告。"
+}

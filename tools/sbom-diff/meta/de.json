@@ -1,0 +1,4 @@
+{
+  "name": "SBOM-Vergleich",
+  "description": "Vergleiche Software-Stücklisten im CycloneDX- oder SPDX-Format und finde hinzugefügte, entfernte und aktualisierte Abhängigkeiten. Exportiere einen CSV-Bericht im Browser."
+}

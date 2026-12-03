@@ -1,0 +1,4 @@
+{
+  "name": "SBOM-sammenligning",
+  "description": "Sammenlign komponentlister for programvare i CycloneDX eller SPDX og finn avhengigheter som er lagt til, fjernet eller oppdatert. Eksporter en CSV-rapport i nettleseren."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Porównywanie SBOM",
+  "description": "Porównaj wykazy komponentów oprogramowania w formacie CycloneDX lub SPDX, aby znaleźć dodane, usunięte i zaktualizowane zależności. Wyeksportuj raport CSV w przeglądarce."
+}

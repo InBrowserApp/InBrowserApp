@@ -1,0 +1,4 @@
+{
+  "name": "Confronto SBOM",
+  "description": "Confronta gli inventari dei componenti software CycloneDX e SPDX per trovare dipendenze aggiunte, rimosse o aggiornate. Esporta un report CSV dal browser."
+}

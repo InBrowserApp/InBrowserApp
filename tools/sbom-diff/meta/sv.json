@@ -1,0 +1,4 @@
+{
+  "name": "SBOM-jämförelse",
+  "description": "Jämför programvaruförteckningar i CycloneDX eller SPDX och hitta tillagda, borttagna och uppdaterade beroenden. Exportera en CSV-rapport i webbläsaren."
+}

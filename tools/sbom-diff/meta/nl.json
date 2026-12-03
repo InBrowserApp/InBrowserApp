@@ -1,0 +1,4 @@
+{
+  "name": "SBOM-vergelijker",
+  "description": "Vergelijk softwarestuklijsten in CycloneDX of SPDX en zie welke afhankelijkheden zijn toegevoegd, verwijderd of bijgewerkt. Exporteer een CSV-rapport in je browser."
+}
