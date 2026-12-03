@@ -28,7 +28,7 @@ const Intro = resolveLocale<AstroComponentFactory>(
 
 <ToolPageShell title={meta.name} description={meta.description}>
   <Gs1BarcodeParser client:load messages={messages} />
-  <ToolArticle>
+  <ToolArticle className="min-w-0 [&_code]:[direction:ltr] [&_code]:[overflow-wrap:anywhere] [&_code]:[unicode-bidi:isolate]">
     <Intro />
   </ToolArticle>
 </ToolPageShell>
