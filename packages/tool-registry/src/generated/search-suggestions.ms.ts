@@ -868,6 +868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dc-circuit-lab",
   },
   {
+    category: "video",
+    name: "Penyemak Pakej DCP",
+    slug: "dcp-package-checker",
+  },
+  {
     category: "device",
     name: "Ujian Piksel Mati",
     slug: "dead-pixel-test",

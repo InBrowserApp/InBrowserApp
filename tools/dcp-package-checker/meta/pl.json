@@ -1,0 +1,4 @@
+{
+  "name": "Sprawdzanie pakietu DCP",
+  "description": "Sprawdź folder pakietu kina cyfrowego (DCP) lub otwórz plik CPL w formacie XML. Zobacz tytuł materiału, czas trwania, rolki i podane języki ścieżek dźwiękowych. Sprawdź, czy w folderze brakuje plików lub czy ich rozmiary są zgodne z manifestem."
+}

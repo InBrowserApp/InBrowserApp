@@ -1,0 +1,4 @@
+{
+  "name": "Kiểm tra gói DCP",
+  "description": "Mở thư mục gói nội dung chiếu rạp (Digital Cinema Package, DCP) hoặc tệp CPL XML. Xem tên chương trình, thời lượng, số cuộn và ngôn ngữ âm thanh được khai báo. Kiểm tra thư mục để phát hiện tệp thiếu hoặc sai kích thước."
+}

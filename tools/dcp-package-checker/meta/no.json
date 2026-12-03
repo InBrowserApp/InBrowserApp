@@ -1,0 +1,4 @@
+{
+  "name": "Sjekk en DCP-pakke",
+  "description": "Åpne en mappe med en digital kinopakke (Digital Cinema Package, DCP) eller en CPL-fil i XML-format. Se programtittel, spilletid, filmsegmenter og oppgitte lydspråk, og sjekk mappen for manglende filer eller avvik i filstørrelse."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "DCP Paket Denetleyicisi",
+  "description": "Dijital Sinema Paketi (DCP) klasörünü inceleyin veya bir CPL XML dosyası açın. Program adını, süresini, makaraları ve belirtilen ses dillerini görün. Klasörde eksik dosya veya dosya boyutu uyuşmazlığı olup olmadığını kontrol edin."
+}

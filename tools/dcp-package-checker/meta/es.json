@@ -1,0 +1,4 @@
+{
+  "name": "Comprobador de paquetes DCP",
+  "description": "Revisa la carpeta de un paquete de cine digital (DCP) o abre un archivo CPL en XML. Consulta el título, la duración, los rollos y los idiomas de audio declarados, y comprueba si faltan archivos o si sus tamaños no coinciden."
+}

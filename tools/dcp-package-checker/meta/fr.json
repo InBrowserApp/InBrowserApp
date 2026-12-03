@@ -1,0 +1,4 @@
+{
+  "name": "Vérificateur de DCP",
+  "description": "Examinez le dossier d’un DCP (Digital Cinema Package) ou ouvrez un fichier CPL XML. Consultez le titre, la durée, les bobines et les langues audio déclarées. Repérez les fichiers manquants et les écarts de taille dans le dossier."
+}

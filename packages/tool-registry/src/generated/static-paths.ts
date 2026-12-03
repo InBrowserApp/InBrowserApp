@@ -15918,6 +15918,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dcp-package-checker",
+    language: "ar",
+  },
+  {
+    slug: "dcp-package-checker",
+    language: "de",
+  },
+  {
+    slug: "dcp-package-checker",
+    language: "en",
+  },
+  {
+    slug: "dcp-package-checker",
+    language: "es",
+  },
+  {
+    slug: "dcp-package-checker",
+    language: "fr",
+  },
+  {
+    slug: "dcp-package-checker",
+    language: "he",
+  },
+  {
+    slug: "dcp-package-checker",
+    language: "hi",
+  },
+  {
+    slug: "dcp-package-checker",
+    language: "id",
+  },
+  {
+    slug: "dcp-package-checker",
+    language: "it",
+  },
+  {
+    slug: "dcp-package-checker",
+    language: "ja",
+  },
+  {
+    slug: "dcp-package-checker",
+    language: "ko",
+  },
+  {
+    slug: "dcp-package-checker",
+    language: "ms",
+  },
+  {
+    slug: "dcp-package-checker",
+    language: "nl",
+  },
+  {
+    slug: "dcp-package-checker",
+    language: "no",
+  },
+  {
+    slug: "dcp-package-checker",
+    language: "pl",
+  },
+  {
+    slug: "dcp-package-checker",
+    language: "pt",
+  },
+  {
+    slug: "dcp-package-checker",
+    language: "ru",
+  },
+  {
+    slug: "dcp-package-checker",
+    language: "sv",
+  },
+  {
+    slug: "dcp-package-checker",
+    language: "th",
+  },
+  {
+    slug: "dcp-package-checker",
+    language: "tr",
+  },
+  {
+    slug: "dcp-package-checker",
+    language: "vi",
+  },
+  {
+    slug: "dcp-package-checker",
+    language: "zh-CN",
+  },
+  {
+    slug: "dcp-package-checker",
+    language: "zh-TW",
+  },
+  {
     slug: "dead-pixel-test",
     language: "ar",
   },

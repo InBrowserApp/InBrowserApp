@@ -1,0 +1,4 @@
+{
+  "name": "DCP Package Checker",
+  "description": "Inspect a Digital Cinema Package folder or open a CPL XML file. See the program title, runtime, reels, and declared audio languages, and check a folder for missing files or size mismatches."
+}

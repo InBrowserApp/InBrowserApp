@@ -22782,6 +22782,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["rc-rlc-bode-plot"],
   },
   {
+    slug: "dcp-package-checker",
+    category: "video",
+    icon: "file-check",
+    tags: [
+      "dcp",
+      "digital cinema",
+      "cpl viewer",
+      "pkl",
+      "assetmap",
+      "smpte",
+      "interop",
+    ],
+    locales: {
+      ar: {
+        name: "فاحص حزم السينما الرقمية (DCP)",
+        description:
+          "افحص مجلد حزمة السينما الرقمية (DCP) أو افتح ملف CPL بصيغة XML. اطّلع على عنوان العمل ومدة عرضه وبكراته ولغات الصوت المذكورة، وتحقّق من الملفات المفقودة أو الأحجام غير المطابقة في المجلد.",
+      },
+      de: {
+        name: "DCP-Paketprüfung",
+        description:
+          "Öffne einen Ordner mit einem Digital Cinema Package (DCP) oder eine CPL-XML-Datei. Sieh den Programmtitel, Laufzeit, Reels und angegebene Tonsprachen ein und prüfe den Ordner auf fehlende Dateien oder abweichende Dateigrößen.",
+      },
+      en: {
+        name: "DCP Package Checker",
+        description:
+          "Inspect a Digital Cinema Package folder or open a CPL XML file. See the program title, runtime, reels, and declared audio languages, and check a folder for missing files or size mismatches.",
+      },
+      es: {
+        name: "Comprobador de paquetes DCP",
+        description:
+          "Revisa la carpeta de un paquete de cine digital (DCP) o abre un archivo CPL en XML. Consulta el título, la duración, los rollos y los idiomas de audio declarados, y comprueba si faltan archivos o si sus tamaños no coinciden.",
+      },
+      fr: {
+        name: "Vérificateur de DCP",
+        description:
+          "Examinez le dossier d’un DCP (Digital Cinema Package) ou ouvrez un fichier CPL XML. Consultez le titre, la durée, les bobines et les langues audio déclarées. Repérez les fichiers manquants et les écarts de taille dans le dossier.",
+      },
+      he: {
+        name: "בדיקת חבילות DCP",
+        description:
+          "בדקו תיקייה של חבילת קולנוע דיגיטלי (DCP) או פתחו קובץ CPL בפורמט XML. הציגו את שם התוכנית, משך ההקרנה, הסלילים ושפות השמע שצוינו, ובדקו אם חסרים קבצים בתיקייה או אם הגדלים שלהם אינם תואמים.",
+      },
+      hi: {
+        name: "DCP पैकेज की जाँच",
+        description:
+          "डिजिटल सिनेमा पैकेज (DCP) का फ़ोल्डर या CPL XML फ़ाइल खोलें। कार्यक्रम का शीर्षक, अवधि, रीलें और ऑडियो ट्रैक की दर्ज भाषाएँ देखें। फ़ोल्डर में गुम फ़ाइलें और फ़ाइल आकार में अंतर जाँचें।",
+      },
+      id: {
+        name: "Pemeriksa Paket DCP",
+        description:
+          "Periksa folder Digital Cinema Package (DCP) atau buka file CPL XML. Lihat judul program, durasi, jumlah reel, dan bahasa audio yang tercantum. Periksa juga apakah ada file yang hilang atau ukurannya tidak sesuai.",
+      },
+      it: {
+        name: "Controllo pacchetto DCP",
+        description:
+          "Esamina una cartella DCP (Digital Cinema Package) o apri un file CPL XML. Consulta il titolo del programma, la durata, i rulli e le lingue audio dichiarate. Controlla se nella cartella mancano file o se le dimensioni non corrispondono.",
+      },
+      ja: {
+        name: "DCP チェッカー",
+        description:
+          "デジタルシネマパッケージ（DCP）のフォルダーや CPL の XML ファイルを開き、作品名、上映時間、リール、記載されている音声言語を確認できます。DCP フォルダーを選ぶと、不足しているファイルやサイズの不一致も確認できます。",
+      },
+      ko: {
+        name: "DCP 검사기",
+        description:
+          "디지털 시네마 패키지(DCP) 폴더를 검사하거나 CPL XML을 여세요. 작품 제목, 상영 시간, 릴 정보, 지정된 오디오 언어를 확인하고 폴더의 파일 누락이나 크기 불일치를 찾을 수 있습니다.",
+      },
+      ms: {
+        name: "Penyemak Pakej DCP",
+        description:
+          "Periksa folder pakej pawagam digital (DCP) atau buka fail XML CPL. Lihat tajuk program, tempoh tayangan, bilangan bahagian dan bahasa audio yang dinyatakan. Semak folder untuk mengesan fail yang tiada atau saiz yang tidak sepadan.",
+      },
+      nl: {
+        name: "DCP controleren",
+        description:
+          "Inspecteer de map van een Digital Cinema Package (DCP) of open een CPL-bestand in XML. Bekijk de titel, speelduur, reels en opgegeven audiotalen. Controleer of er in de map bestanden ontbreken of afwijkende groottes hebben.",
+      },
+      no: {
+        name: "Sjekk en DCP-pakke",
+        description:
+          "Åpne en mappe med en digital kinopakke (Digital Cinema Package, DCP) eller en CPL-fil i XML-format. Se programtittel, spilletid, filmsegmenter og oppgitte lydspråk, og sjekk mappen for manglende filer eller avvik i filstørrelse.",
+      },
+      pl: {
+        name: "Sprawdzanie pakietu DCP",
+        description:
+          "Sprawdź folder pakietu kina cyfrowego (DCP) lub otwórz plik CPL w formacie XML. Zobacz tytuł materiału, czas trwania, rolki i podane języki ścieżek dźwiękowych. Sprawdź, czy w folderze brakuje plików lub czy ich rozmiary są zgodne z manifestem.",
+      },
+      pt: {
+        name: "Verificador de DCP",
+        description:
+          "Inspecione uma pasta DCP (Digital Cinema Package) ou abra um ficheiro CPL em XML. Veja o título, a duração, as bobinas e os idiomas de áudio declarados. Verifique se há ficheiros em falta ou com tamanhos diferentes dos indicados.",
+      },
+      ru: {
+        name: "Проверка пакета DCP",
+        description:
+          "Проверьте папку пакета цифрового кино (DCP) или откройте XML-файл CPL. Узнайте название, хронометраж, число частей и указанные языки звуковых дорожек. Проверка папки покажет отсутствующие файлы и расхождения в размерах.",
+      },
+      sv: {
+        name: "Kontrollera DCP-paket",
+        description:
+          "Granska en mapp med ett Digital Cinema Package (DCP) eller öppna en CPL-fil i XML-format. Se titel, speltid, rullar och angivna ljudspråk. Kontrollera om filer saknas eller har fel storlek.",
+      },
+      th: {
+        name: "เครื่องมือตรวจสอบ DCP",
+        description:
+          "ตรวจสอบโฟลเดอร์แพ็กเกจภาพยนตร์ดิจิทัล (DCP) หรือเปิดไฟล์ CPL แบบ XML ดูชื่อรายการฉาย ระยะเวลา จำนวนรีล และภาษาของแทร็กเสียงที่ระบุ พร้อมตรวจหาไฟล์ที่ขาดหรือมีขนาดไม่ตรงกับข้อมูลในแพ็กเกจ",
+      },
+      tr: {
+        name: "DCP Paket Denetleyicisi",
+        description:
+          "Dijital Sinema Paketi (DCP) klasörünü inceleyin veya bir CPL XML dosyası açın. Program adını, süresini, makaraları ve belirtilen ses dillerini görün. Klasörde eksik dosya veya dosya boyutu uyuşmazlığı olup olmadığını kontrol edin.",
+      },
+      vi: {
+        name: "Kiểm tra gói DCP",
+        description:
+          "Mở thư mục gói nội dung chiếu rạp (Digital Cinema Package, DCP) hoặc tệp CPL XML. Xem tên chương trình, thời lượng, số cuộn và ngôn ngữ âm thanh được khai báo. Kiểm tra thư mục để phát hiện tệp thiếu hoặc sai kích thước.",
+      },
+      "zh-CN": {
+        name: "DCP 数字电影数据包检查器",
+        description:
+          "检查数字电影数据包（DCP）文件夹，或单独打开 CPL XML。查看节目名称、片长、卷数和清单注明的音轨语言，核对交付文件是否缺失或大小不符。",
+      },
+      "zh-TW": {
+        name: "DCP 交付套件檢查器",
+        description:
+          "開啟數位電影套件（DCP）資料夾或 CPL XML，查看節目名稱、片長、分卷數及清單標示的音軌語言，並檢查資料夾是否有檔案遺漏或大小不符。",
+      },
+    },
+    relatedGroups: ["media-inspection"],
+    relatedTools: ["media-info-viewer", "subtitle-checker"],
+  },
+  {
     slug: "dead-pixel-test",
     category: "device",
     icon: "monitor",
@@ -130012,6 +130145,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["analog-circuits"],
     relatedTools: ["rc-rlc-bode-plot"],
+  },
+  "dcp-package-checker": {
+    slug: "dcp-package-checker",
+    category: "video",
+    icon: "file-check",
+    tags: [
+      "dcp",
+      "digital cinema",
+      "cpl viewer",
+      "pkl",
+      "assetmap",
+      "smpte",
+      "interop",
+    ],
+    locales: {
+      ar: {
+        name: "فاحص حزم السينما الرقمية (DCP)",
+        description:
+          "افحص مجلد حزمة السينما الرقمية (DCP) أو افتح ملف CPL بصيغة XML. اطّلع على عنوان العمل ومدة عرضه وبكراته ولغات الصوت المذكورة، وتحقّق من الملفات المفقودة أو الأحجام غير المطابقة في المجلد.",
+      },
+      de: {
+        name: "DCP-Paketprüfung",
+        description:
+          "Öffne einen Ordner mit einem Digital Cinema Package (DCP) oder eine CPL-XML-Datei. Sieh den Programmtitel, Laufzeit, Reels und angegebene Tonsprachen ein und prüfe den Ordner auf fehlende Dateien oder abweichende Dateigrößen.",
+      },
+      en: {
+        name: "DCP Package Checker",
+        description:
+          "Inspect a Digital Cinema Package folder or open a CPL XML file. See the program title, runtime, reels, and declared audio languages, and check a folder for missing files or size mismatches.",
+      },
+      es: {
+        name: "Comprobador de paquetes DCP",
+        description:
+          "Revisa la carpeta de un paquete de cine digital (DCP) o abre un archivo CPL en XML. Consulta el título, la duración, los rollos y los idiomas de audio declarados, y comprueba si faltan archivos o si sus tamaños no coinciden.",
+      },
+      fr: {
+        name: "Vérificateur de DCP",
+        description:
+          "Examinez le dossier d’un DCP (Digital Cinema Package) ou ouvrez un fichier CPL XML. Consultez le titre, la durée, les bobines et les langues audio déclarées. Repérez les fichiers manquants et les écarts de taille dans le dossier.",
+      },
+      he: {
+        name: "בדיקת חבילות DCP",
+        description:
+          "בדקו תיקייה של חבילת קולנוע דיגיטלי (DCP) או פתחו קובץ CPL בפורמט XML. הציגו את שם התוכנית, משך ההקרנה, הסלילים ושפות השמע שצוינו, ובדקו אם חסרים קבצים בתיקייה או אם הגדלים שלהם אינם תואמים.",
+      },
+      hi: {
+        name: "DCP पैकेज की जाँच",
+        description:
+          "डिजिटल सिनेमा पैकेज (DCP) का फ़ोल्डर या CPL XML फ़ाइल खोलें। कार्यक्रम का शीर्षक, अवधि, रीलें और ऑडियो ट्रैक की दर्ज भाषाएँ देखें। फ़ोल्डर में गुम फ़ाइलें और फ़ाइल आकार में अंतर जाँचें।",
+      },
+      id: {
+        name: "Pemeriksa Paket DCP",
+        description:
+          "Periksa folder Digital Cinema Package (DCP) atau buka file CPL XML. Lihat judul program, durasi, jumlah reel, dan bahasa audio yang tercantum. Periksa juga apakah ada file yang hilang atau ukurannya tidak sesuai.",
+      },
+      it: {
+        name: "Controllo pacchetto DCP",
+        description:
+          "Esamina una cartella DCP (Digital Cinema Package) o apri un file CPL XML. Consulta il titolo del programma, la durata, i rulli e le lingue audio dichiarate. Controlla se nella cartella mancano file o se le dimensioni non corrispondono.",
+      },
+      ja: {
+        name: "DCP チェッカー",
+        description:
+          "デジタルシネマパッケージ（DCP）のフォルダーや CPL の XML ファイルを開き、作品名、上映時間、リール、記載されている音声言語を確認できます。DCP フォルダーを選ぶと、不足しているファイルやサイズの不一致も確認できます。",
+      },
+      ko: {
+        name: "DCP 검사기",
+        description:
+          "디지털 시네마 패키지(DCP) 폴더를 검사하거나 CPL XML을 여세요. 작품 제목, 상영 시간, 릴 정보, 지정된 오디오 언어를 확인하고 폴더의 파일 누락이나 크기 불일치를 찾을 수 있습니다.",
+      },
+      ms: {
+        name: "Penyemak Pakej DCP",
+        description:
+          "Periksa folder pakej pawagam digital (DCP) atau buka fail XML CPL. Lihat tajuk program, tempoh tayangan, bilangan bahagian dan bahasa audio yang dinyatakan. Semak folder untuk mengesan fail yang tiada atau saiz yang tidak sepadan.",
+      },
+      nl: {
+        name: "DCP controleren",
+        description:
+          "Inspecteer de map van een Digital Cinema Package (DCP) of open een CPL-bestand in XML. Bekijk de titel, speelduur, reels en opgegeven audiotalen. Controleer of er in de map bestanden ontbreken of afwijkende groottes hebben.",
+      },
+      no: {
+        name: "Sjekk en DCP-pakke",
+        description:
+          "Åpne en mappe med en digital kinopakke (Digital Cinema Package, DCP) eller en CPL-fil i XML-format. Se programtittel, spilletid, filmsegmenter og oppgitte lydspråk, og sjekk mappen for manglende filer eller avvik i filstørrelse.",
+      },
+      pl: {
+        name: "Sprawdzanie pakietu DCP",
+        description:
+          "Sprawdź folder pakietu kina cyfrowego (DCP) lub otwórz plik CPL w formacie XML. Zobacz tytuł materiału, czas trwania, rolki i podane języki ścieżek dźwiękowych. Sprawdź, czy w folderze brakuje plików lub czy ich rozmiary są zgodne z manifestem.",
+      },
+      pt: {
+        name: "Verificador de DCP",
+        description:
+          "Inspecione uma pasta DCP (Digital Cinema Package) ou abra um ficheiro CPL em XML. Veja o título, a duração, as bobinas e os idiomas de áudio declarados. Verifique se há ficheiros em falta ou com tamanhos diferentes dos indicados.",
+      },
+      ru: {
+        name: "Проверка пакета DCP",
+        description:
+          "Проверьте папку пакета цифрового кино (DCP) или откройте XML-файл CPL. Узнайте название, хронометраж, число частей и указанные языки звуковых дорожек. Проверка папки покажет отсутствующие файлы и расхождения в размерах.",
+      },
+      sv: {
+        name: "Kontrollera DCP-paket",
+        description:
+          "Granska en mapp med ett Digital Cinema Package (DCP) eller öppna en CPL-fil i XML-format. Se titel, speltid, rullar och angivna ljudspråk. Kontrollera om filer saknas eller har fel storlek.",
+      },
+      th: {
+        name: "เครื่องมือตรวจสอบ DCP",
+        description:
+          "ตรวจสอบโฟลเดอร์แพ็กเกจภาพยนตร์ดิจิทัล (DCP) หรือเปิดไฟล์ CPL แบบ XML ดูชื่อรายการฉาย ระยะเวลา จำนวนรีล และภาษาของแทร็กเสียงที่ระบุ พร้อมตรวจหาไฟล์ที่ขาดหรือมีขนาดไม่ตรงกับข้อมูลในแพ็กเกจ",
+      },
+      tr: {
+        name: "DCP Paket Denetleyicisi",
+        description:
+          "Dijital Sinema Paketi (DCP) klasörünü inceleyin veya bir CPL XML dosyası açın. Program adını, süresini, makaraları ve belirtilen ses dillerini görün. Klasörde eksik dosya veya dosya boyutu uyuşmazlığı olup olmadığını kontrol edin.",
+      },
+      vi: {
+        name: "Kiểm tra gói DCP",
+        description:
+          "Mở thư mục gói nội dung chiếu rạp (Digital Cinema Package, DCP) hoặc tệp CPL XML. Xem tên chương trình, thời lượng, số cuộn và ngôn ngữ âm thanh được khai báo. Kiểm tra thư mục để phát hiện tệp thiếu hoặc sai kích thước.",
+      },
+      "zh-CN": {
+        name: "DCP 数字电影数据包检查器",
+        description:
+          "检查数字电影数据包（DCP）文件夹，或单独打开 CPL XML。查看节目名称、片长、卷数和清单注明的音轨语言，核对交付文件是否缺失或大小不符。",
+      },
+      "zh-TW": {
+        name: "DCP 交付套件檢查器",
+        description:
+          "開啟數位電影套件（DCP）資料夾或 CPL XML，查看節目名稱、片長、分卷數及清單標示的音軌語言，並檢查資料夾是否有檔案遺漏或大小不符。",
+      },
+    },
+    relatedGroups: ["media-inspection"],
+    relatedTools: ["media-info-viewer", "subtitle-checker"],
   },
   "dead-pixel-test": {
     slug: "dead-pixel-test",
