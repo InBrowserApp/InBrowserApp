@@ -57318,6 +57318,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "rrule-tester",
+    language: "ar",
+  },
+  {
+    slug: "rrule-tester",
+    language: "de",
+  },
+  {
+    slug: "rrule-tester",
+    language: "en",
+  },
+  {
+    slug: "rrule-tester",
+    language: "es",
+  },
+  {
+    slug: "rrule-tester",
+    language: "fr",
+  },
+  {
+    slug: "rrule-tester",
+    language: "he",
+  },
+  {
+    slug: "rrule-tester",
+    language: "hi",
+  },
+  {
+    slug: "rrule-tester",
+    language: "id",
+  },
+  {
+    slug: "rrule-tester",
+    language: "it",
+  },
+  {
+    slug: "rrule-tester",
+    language: "ja",
+  },
+  {
+    slug: "rrule-tester",
+    language: "ko",
+  },
+  {
+    slug: "rrule-tester",
+    language: "ms",
+  },
+  {
+    slug: "rrule-tester",
+    language: "nl",
+  },
+  {
+    slug: "rrule-tester",
+    language: "no",
+  },
+  {
+    slug: "rrule-tester",
+    language: "pl",
+  },
+  {
+    slug: "rrule-tester",
+    language: "pt",
+  },
+  {
+    slug: "rrule-tester",
+    language: "ru",
+  },
+  {
+    slug: "rrule-tester",
+    language: "sv",
+  },
+  {
+    slug: "rrule-tester",
+    language: "th",
+  },
+  {
+    slug: "rrule-tester",
+    language: "tr",
+  },
+  {
+    slug: "rrule-tester",
+    language: "vi",
+  },
+  {
+    slug: "rrule-tester",
+    language: "zh-CN",
+  },
+  {
+    slug: "rrule-tester",
+    language: "zh-TW",
+  },
+  {
     slug: "rtf-to-docx-converter",
     language: "ar",
   },

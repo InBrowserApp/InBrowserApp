@@ -3118,6 +3118,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rotating-shift-schedule-generator",
   },
   {
+    category: "time",
+    name: "เครื่องมือทดสอบ RRULE",
+    slug: "rrule-tester",
+  },
+  {
     category: "document",
     name: "โปรแกรมแปลง RTF เป็น DOCX",
     slug: "rtf-to-docx-converter",

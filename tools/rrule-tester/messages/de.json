@@ -1,0 +1,32 @@
+{
+  "rule": "Wiederholungsregel",
+  "ruleHelp": "Füge eine RRULE ein. Du kannst eine iCalendar-DTSTART-Zeile hinzufügen.",
+  "start": "Startdatum und -zeit",
+  "zone": "Zeitzone für die Vorschau",
+  "zoneHelp": "Startzeiten ohne ausdrückliche Zeitzone verwenden diese Zeitzone.",
+  "monthExample": "Beispiel für Monatsende",
+  "dstExample": "Beispiel zur Sommerzeit",
+  "show": "Termine anzeigen",
+  "clear": "Löschen",
+  "results": "Termine",
+  "row": "Termin",
+  "offset": "UTC-Abweichung",
+  "ruleZone": "Zeitzone der Regel",
+  "empty": "Gib eine Regel ein oder probiere ein Beispiel aus, um die Termine anzuzeigen.",
+  "none": "Diese Regel ergab keine passenden Termine.",
+  "missingStart": "Lege ein Startdatum und eine Startzeit fest oder füge eine DTSTART-Zeile hinzu.",
+  "invalidZone": "Gib eine Zeitzone wie UTC oder America/New_York ein.",
+  "invalidRule": "Prüfe die RRULE-Syntax und das Startdatum. Verwende eine Regel mit einem FREQ-Wert.",
+  "copy": "Termine kopieren",
+  "copied": "Kopiert",
+  "guide": {
+    "startTitle": "Eine iCalendar-Wiederholungsregel testen",
+    "start": "Füge eine RRULE wie FREQ=MONTHLY;COUNT=6 ein und lege dann Startdatum und -zeit fest. Wenn du bereits eine DTSTART-Zeile hast, füge sie zusammen mit der Regel ein. Der Tester zeigt ab diesem Start bis zu 20 passende Termine an. Er behält UTC und TZID bei, wenn sie Teil von DTSTART sind, und zeigt Ergebnisse mit Uhrzeit in der gewählten Vorschau-Zeitzone an.",
+    "endTitle": "Wie wirken sich COUNT und UNTIL auf die Terminfolge aus?",
+    "end": "COUNT begrenzt die Anzahl der Termine. UNTIL schließt ein passendes Datum oder eine passende Uhrzeit genau an dieser Grenze ein. Eine monatliche Regel, die am 31. beginnt, überspringt Monate ohne 31. Diese Monate werden daher nicht für COUNT gezählt. Probiere das Monatsende-Beispiel aus, um die resultierenden Termine zu sehen.",
+    "dstTitle": "Was passiert bei der Zeitumstellung?",
+    "dst": "Kalenderregeln können dieselbe lokale Uhrzeit beibehalten, während sich die UTC-Abweichung ändert. Eine erzeugte Uhrzeit, die in die Zeitlücke bei der Umstellung im Frühjahr fällt, wird übersprungen. Kommt eine lokale Uhrzeit im Herbst zweimal vor, wird das erste Vorkommen verwendet. Prüfe die UTC-Abweichung neben jedem Ergebnis mit Uhrzeit. Ganztägige Daten behalten ihren Kalendertag."
+  },
+  "gapStart": "Diese Startzeit liegt in einer Zeitlücke bei der Sommerzeitumstellung. Wähle eine an diesem Datum existierende lokale Uhrzeit.",
+  "previewLimit": "Diese Regel hat das Suchlimit der Vorschau erreicht. Prüfe die Datumsfilter oder wähle ein anderes Startdatum."
+}

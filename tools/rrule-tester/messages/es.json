@@ -1,0 +1,32 @@
+{
+  "rule": "Regla de recurrencia",
+  "ruleHelp": "Pega una RRULE. Puedes incluir una línea DTSTART de iCalendar.",
+  "start": "Fecha y hora de inicio",
+  "zone": "Zona horaria de vista previa",
+  "zoneHelp": "Las horas de inicio sin zona horaria explícita usan esta zona.",
+  "monthExample": "Ejemplo de fin de mes",
+  "dstExample": "Ejemplo de horario de verano",
+  "show": "Mostrar ocurrencias",
+  "clear": "Borrar",
+  "results": "Ocurrencias",
+  "row": "Ocurrencia",
+  "offset": "Desfase UTC",
+  "ruleZone": "Zona horaria de la regla",
+  "empty": "Introduce una regla o prueba un ejemplo para ver sus fechas.",
+  "none": "Esta regla no produjo ninguna fecha coincidente.",
+  "missingStart": "Establece una fecha y hora de inicio o incluye una línea DTSTART.",
+  "invalidZone": "Introduce una zona horaria como UTC o America/New_York.",
+  "invalidRule": "Comprueba la sintaxis de la RRULE y la fecha de inicio. Usa una sola regla con un valor FREQ.",
+  "copy": "Copiar fechas",
+  "copied": "Copiado",
+  "guide": {
+    "startTitle": "Cómo probar una regla de recurrencia de iCalendar",
+    "start": "Pega una RRULE como FREQ=MONTHLY;COUNT=6 y establece la fecha y hora de inicio. Si ya tienes una línea DTSTART, pégala junto con la regla. El probador muestra hasta 20 fechas coincidentes a partir de ese inicio. Conserva UTC y TZID cuando forman parte de DTSTART y muestra los resultados con hora en la zona horaria de vista previa seleccionada.",
+    "endTitle": "¿Cómo afectan COUNT y UNTIL a la programación?",
+    "end": "COUNT limita el número de ocurrencias. UNTIL incluye la última fecha u hora coincidente en ese límite. Una regla mensual que comienza el día 31 omite los meses sin día 31, por lo que esos meses no cuentan para COUNT. Prueba el ejemplo de fin de mes para ver las fechas resultantes.",
+    "dstTitle": "¿Qué ocurre cuando cambia el horario de verano?",
+    "dst": "Las reglas de calendario pueden mantener la misma hora local mientras cambia el desfase UTC. Se omite una hora generada que cae en el intervalo inexistente del adelanto de primavera. Si una hora local se repite en otoño, se utiliza la primera ocurrencia. Comprueba el desfase UTC junto a cada resultado con hora. Las fechas de día completo conservan su día del calendario."
+  },
+  "gapStart": "Esta hora de inicio cae en un intervalo inexistente por el cambio de horario de verano. Elige una hora local existente en esa fecha.",
+  "previewLimit": "Esta regla alcanzó el límite de búsqueda de la vista previa. Comprueba los filtros de fecha o elige otra fecha de inicio."
+}

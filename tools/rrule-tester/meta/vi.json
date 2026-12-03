@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ kiểm tra RRULE",
+  "description": "Kiểm tra RRULE iCalendar trong trình duyệt. Xem trước các ngày tiếp theo và độ lệch UTC theo múi giờ đã chọn, đồng thời kiểm tra cuối tháng, thời điểm chuyển năm và giờ mùa hè."
+}

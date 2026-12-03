@@ -10,6 +10,7 @@ packages:
 # the catalog is the version registry, not just a "shared deps" list.
 catalog:
   ag-psd: 34.2.3
+  rrule-temporal: 2.3.0
   "@loaders.gl/tiles": 5.0.3
   "@tarikjabiri/dxf": 2.10.1
   "@xmldom/xmldom": 0.9.12

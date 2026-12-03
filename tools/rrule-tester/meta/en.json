@@ -1,0 +1,4 @@
+{
+  "name": "RRULE Tester",
+  "description": "Test an iCalendar RRULE in your browser. Preview the next dates and UTC offsets in a chosen time zone, and check month ends, year boundaries, and daylight saving time."
+}

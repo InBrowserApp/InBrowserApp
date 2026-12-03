@@ -1,0 +1,4 @@
+{
+  "name": "Testador de RRULE",
+  "description": "Teste uma RRULE do iCalendar no navegador. Veja as próximas datas e os deslocamentos UTC no fuso horário escolhido e confira finais de mês, mudanças de ano e horário de verão."
+}

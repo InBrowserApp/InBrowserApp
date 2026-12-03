@@ -1,0 +1,32 @@
+{
+  "rule": "Herhalingsregel",
+  "ruleHelp": "Plak één RRULE. Je kunt een iCalendar DTSTART-regel toevoegen.",
+  "start": "Begindatum en -tijd",
+  "zone": "Tijdzone voor voorbeeld",
+  "zoneHelp": "Begintijden zonder expliciete tijdzone gebruiken deze zone.",
+  "monthExample": "Voorbeeld maandeinde",
+  "dstExample": "Voorbeeld zomertijd",
+  "show": "Datums tonen",
+  "clear": "Wissen",
+  "results": "Datums",
+  "row": "Datum",
+  "offset": "UTC-verschuiving",
+  "ruleZone": "Tijdzone van regel",
+  "empty": "Voer een regel in of probeer een voorbeeld om de datums te bekijken.",
+  "none": "Deze regel leverde geen overeenkomende datums op.",
+  "missingStart": "Stel een begindatum en -tijd in of voeg een DTSTART-regel toe.",
+  "invalidZone": "Voer een tijdzone in, zoals UTC of America/New_York.",
+  "gapStart": "Deze begintijd valt in het overgeslagen uur bij de overgang naar zomertijd. Kies een bestaande lokale tijd op die datum.",
+  "previewLimit": "Deze regel heeft de zoeklimiet voor het voorbeeld bereikt. Controleer de datumfilters of kies een andere begindatum.",
+  "invalidRule": "Controleer de RRULE-syntaxis en de begindatum. Gebruik één regel met een FREQ-waarde.",
+  "copy": "Datums kopiëren",
+  "copied": "Gekopieerd",
+  "guide": {
+    "startTitle": "Hoe test ik een iCalendar-herhalingsregel?",
+    "start": "Plak een RRULE zoals FREQ=MONTHLY;COUNT=6 en stel de begindatum en -tijd in. Heb je al een DTSTART-regel, plak die dan samen met de regel. De tester toont vanaf dat begin maximaal 20 overeenkomende datums. Hij behoudt UTC en TZID als die deel uitmaken van DTSTART en toont resultaten met een tijd in de gekozen tijdzone voor het voorbeeld.",
+    "endTitle": "Hoe beïnvloeden COUNT en UNTIL het schema?",
+    "end": "COUNT beperkt het aantal voorkomens. UNTIL omvat de laatste overeenkomende datum of tijd op die grens. Een maandelijkse regel die op de 31e begint, slaat maanden zonder 31e over; die maanden tellen dus niet mee voor COUNT. Probeer het voorbeeld voor het maandeinde om de datums te zien.",
+    "dstTitle": "Wat gebeurt er bij de overgang naar zomer- of wintertijd?",
+    "dst": "Agendaregels kunnen dezelfde lokale tijd behouden terwijl de UTC-verschuiving verandert. Een gegenereerde tijd in het overgeslagen uur bij de overgang naar zomertijd wordt overgeslagen. Komt een lokale tijd in het najaar twee keer voor, dan wordt de eerste gebruikt. Controleer de UTC-verschuiving bij elk resultaat met een tijd. Datums voor de hele dag behouden hun kalenderdag."
+  }
+}

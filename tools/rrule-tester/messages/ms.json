@@ -1,0 +1,32 @@
+{
+  "rule": "Peraturan pengulangan",
+  "ruleHelp": "Tampal satu RRULE. Anda boleh menyertakan baris DTSTART iCalendar.",
+  "start": "Tarikh dan masa mula",
+  "zone": "Zon waktu pratonton",
+  "zoneHelp": "Masa mula tanpa zon waktu yang dinyatakan menggunakan zon ini.",
+  "monthExample": "Contoh hujung bulan",
+  "dstExample": "Contoh waktu jimat siang",
+  "show": "Tunjukkan kejadian",
+  "clear": "Kosongkan",
+  "results": "Kejadian",
+  "row": "Kejadian",
+  "offset": "Ofset UTC",
+  "ruleZone": "Zon waktu peraturan",
+  "empty": "Masukkan peraturan atau cuba contoh untuk mempratonton tarikhnya.",
+  "none": "Peraturan ini tidak menghasilkan tarikh yang sepadan.",
+  "missingStart": "Tetapkan tarikh dan masa mula atau sertakan baris DTSTART.",
+  "invalidZone": "Masukkan zon waktu seperti UTC atau America/New_York.",
+  "invalidRule": "Semak sintaks RRULE dan tarikh mula. Gunakan satu peraturan dengan nilai FREQ.",
+  "gapStart": "Masa mula ini jatuh dalam sela waktu jimat siang yang dilangkau. Pilih masa tempatan yang wujud pada tarikh tersebut.",
+  "previewLimit": "Peraturan ini mencapai had carian pratonton. Semak penapis tarikh atau pilih tarikh mula yang lain.",
+  "copy": "Salin tarikh",
+  "copied": "Disalin",
+  "guide": {
+    "startTitle": "Cara menguji peraturan pengulangan iCalendar",
+    "start": "Tampal RRULE seperti FREQ=MONTHLY;COUNT=6, kemudian tetapkan tarikh dan masa mula. Jika anda sudah mempunyai baris DTSTART, tampalkannya bersama peraturan. Penguji memaparkan sehingga 20 tarikh yang sepadan dari tarikh mula tersebut. UTC dan TZID dikekalkan apabila menjadi sebahagian daripada DTSTART, dan hasil yang mempunyai masa dipaparkan dalam zon waktu pratonton yang dipilih.",
+    "endTitle": "Bagaimanakah COUNT dan UNTIL mempengaruhi jadual?",
+    "end": "COUNT mengehadkan bilangan kejadian. UNTIL merangkumi tarikh atau masa terakhir yang sepadan pada had tersebut. Peraturan bulanan yang bermula pada hari ke-31 melangkau bulan yang tiada hari ke-31, jadi bulan tersebut tidak dikira dalam COUNT. Cuba contoh hujung bulan untuk melihat tarikh yang terhasil.",
+    "dstTitle": "Apakah yang berlaku apabila waktu jimat siang berubah?",
+    "dst": "Peraturan kalendar boleh mengekalkan masa jam tempatan yang sama apabila ofset UTC berubah. Masa yang dijana dalam sela yang dilangkau ketika jam diawalkan pada musim bunga akan dilangkau. Jika masa jam tempatan berlaku dua kali pada musim luruh, kejadian yang lebih awal digunakan. Semak ofset UTC di sebelah setiap hasil yang mempunyai masa. Tarikh sepanjang hari kekal pada hari kalendar yang sama."
+  }
+}

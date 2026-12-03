@@ -1,0 +1,32 @@
+{
+  "rule": "Regola di ricorrenza",
+  "ruleHelp": "Incolla una RRULE. Puoi includere una riga DTSTART iCalendar.",
+  "start": "Data e ora di inizio",
+  "zone": "Fuso orario di anteprima",
+  "zoneHelp": "Gli orari di inizio senza un fuso orario esplicito usano questo fuso.",
+  "monthExample": "Esempio di fine mese",
+  "dstExample": "Esempio di ora legale",
+  "show": "Mostra occorrenze",
+  "clear": "Cancella",
+  "results": "Occorrenze",
+  "row": "Occorrenza",
+  "offset": "Scostamento UTC",
+  "ruleZone": "Fuso orario della regola",
+  "empty": "Inserisci una regola o prova un esempio per visualizzare le date.",
+  "none": "Questa regola non ha prodotto date corrispondenti.",
+  "missingStart": "Imposta una data e un’ora di inizio oppure includi una riga DTSTART.",
+  "invalidZone": "Inserisci un fuso orario come UTC o America/New_York.",
+  "invalidRule": "Controlla la sintassi della RRULE e la data di inizio. Usa una sola regola con un valore FREQ.",
+  "copy": "Copia date",
+  "copied": "Copiato",
+  "guide": {
+    "startTitle": "Come provare una regola di ricorrenza iCalendar",
+    "start": "Incolla una RRULE come FREQ=MONTHLY;COUNT=6, quindi imposta la data e l’ora di inizio. Se hai già una riga DTSTART, incollala insieme alla regola. Il tester mostra fino a 20 date corrispondenti a partire da quell’inizio. Mantiene UTC e TZID quando fanno parte di DTSTART e mostra i risultati con orario nel fuso orario di anteprima selezionato.",
+    "endTitle": "In che modo COUNT e UNTIL influiscono sulla pianificazione?",
+    "end": "COUNT limita il numero di occorrenze. UNTIL include l’ultima data o ora corrispondente che coincide con tale limite. Una regola mensile che inizia il 31 salta i mesi senza il 31, quindi quei mesi non vengono conteggiati in COUNT. Prova l’esempio di fine mese per vedere le date risultanti.",
+    "dstTitle": "Che cosa succede quando cambia l’ora legale?",
+    "dst": "Le regole del calendario possono mantenere la stessa ora locale mentre cambia lo scostamento UTC. Un orario generato che cade nell’intervallo inesistente del cambio primaverile viene saltato. Se un’ora locale si ripete in autunno, viene usata la prima occorrenza. Controlla lo scostamento UTC accanto a ogni risultato con orario. Le date per l’intera giornata mantengono il proprio giorno di calendario."
+  },
+  "gapStart": "Questo orario di inizio cade in un intervallo inesistente dovuto al cambio dell’ora legale. Scegli un’ora locale esistente in quella data.",
+  "previewLimit": "Questa regola ha raggiunto il limite di ricerca dell’anteprima. Controlla i filtri sulle date o scegli un’altra data di inizio."
+}

@@ -81861,6 +81861,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "rrule-tester",
+    category: "time",
+    icon: "calendar-days",
+    tags: [
+      "rrule",
+      "recurrence rule",
+      "ical",
+      "icalendar",
+      "dtstart",
+      "daylight saving time",
+      "timezone",
+      "calendar",
+    ],
+    locales: {
+      ar: {
+        name: "اختبار RRULE",
+        description:
+          "اختبر قاعدة RRULE من iCalendar في متصفحك. عاين التواريخ القادمة وإزاحاتها عن UTC في منطقة زمنية تختارها، وتحقق من نهايات الأشهر وتغيّر السنة والتوقيت الصيفي.",
+      },
+      de: {
+        name: "RRULE-Tester",
+        description:
+          "Teste eine iCalendar-RRULE im Browser. Zeige die nächsten Termine und UTC-Abweichungen in einer gewählten Zeitzone an und prüfe Monatsenden, Jahreswechsel und Sommerzeit.",
+      },
+      en: {
+        name: "RRULE Tester",
+        description:
+          "Test an iCalendar RRULE in your browser. Preview the next dates and UTC offsets in a chosen time zone, and check month ends, year boundaries, and daylight saving time.",
+      },
+      es: {
+        name: "Probador de RRULE",
+        description:
+          "Prueba una RRULE de iCalendar en tu navegador. Consulta las próximas fechas y sus desfases UTC en la zona horaria elegida y comprueba los fines de mes, los cambios de año y el horario de verano.",
+      },
+      fr: {
+        name: "Testeur de RRULE",
+        description:
+          "Teste une RRULE iCalendar dans ton navigateur. Prévisualise les prochaines dates et leurs décalages UTC dans le fuseau horaire choisi, et vérifie les fins de mois, les changements d’année et d’heure.",
+      },
+      he: {
+        name: "בודק RRULE",
+        description:
+          "בדקו כלל RRULE של iCalendar בדפדפן. הציגו את התאריכים הבאים ואת ההיסטים מ־UTC באזור הזמן שנבחר, ובדקו סופי חודש, מעברי שנה ושעון קיץ.",
+      },
+      hi: {
+        name: "RRULE टेस्टर",
+        description:
+          "अपने ब्राउज़र में iCalendar RRULE जाँचें। चुने हुए समय क्षेत्र में अगली तारीखें और UTC ऑफ़सेट देखें और महीने के अंत, साल की सीमा तथा डेलाइट सेविंग टाइम जाँचें।",
+      },
+      id: {
+        name: "Penguji RRULE",
+        description:
+          "Uji RRULE iCalendar di browser. Pratinjau tanggal berikutnya dan offset UTC dalam zona waktu yang dipilih, serta periksa akhir bulan, pergantian tahun, dan waktu musim panas.",
+      },
+      it: {
+        name: "Tester RRULE",
+        description:
+          "Prova una RRULE iCalendar nel browser. Visualizza le prossime date e gli scostamenti UTC nel fuso orario scelto e controlla fine mese, cambio d’anno e ora legale.",
+      },
+      ja: {
+        name: "RRULE テスター",
+        description:
+          "iCalendar の RRULE をブラウザーでテストします。選択したタイムゾーンで今後の日付と UTC オフセットをプレビューし、月末、年の変わり目、夏時間を確認できます。",
+      },
+      ko: {
+        name: "RRULE 테스터",
+        description:
+          "브라우저에서 iCalendar RRULE을 테스트하세요. 선택한 시간대의 다음 날짜와 UTC 오프셋을 미리 보고 월말, 연말연시, 서머타임을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Penguji RRULE",
+        description:
+          "Uji RRULE iCalendar dalam pelayar anda. Pratonton tarikh seterusnya dan ofset UTC dalam zon waktu pilihan, serta semak hujung bulan, peralihan tahun dan waktu jimat siang.",
+      },
+      nl: {
+        name: "RRULE-tester",
+        description:
+          "Test een iCalendar-RRULE in je browser. Bekijk de volgende datums en UTC-verschuivingen in een gekozen tijdzone en controleer maand- en jaarovergangen en zomertijd.",
+      },
+      no: {
+        name: "RRULE-tester",
+        description:
+          "Test en iCalendar-RRULE i nettleseren. Forhåndsvis kommende datoer og UTC-forskyvninger i en valgt tidssone, og kontroller månedsslutt, årsskifter og sommertid.",
+      },
+      pl: {
+        name: "Tester RRULE",
+        description:
+          "Przetestuj regułę iCalendar RRULE w przeglądarce. Zobacz kolejne daty i przesunięcia UTC w wybranej strefie czasowej oraz sprawdź końce miesięcy, przełomy lat i zmiany czasu.",
+      },
+      pt: {
+        name: "Testador de RRULE",
+        description:
+          "Teste uma RRULE do iCalendar no navegador. Veja as próximas datas e os deslocamentos UTC no fuso horário escolhido e confira finais de mês, mudanças de ano e horário de verão.",
+      },
+      ru: {
+        name: "Проверка RRULE",
+        description:
+          "Проверьте правило iCalendar RRULE в браузере. Просмотрите ближайшие даты и смещения UTC в выбранном часовом поясе, проверьте концы месяцев, переходы между годами и переход на летнее время.",
+      },
+      sv: {
+        name: "RRULE-testare",
+        description:
+          "Testa en iCalendar-RRULE i webbläsaren. Förhandsgranska kommande datum och UTC-förskjutningar i en vald tidszon och kontrollera månadsslut, årsskiften och sommartid.",
+      },
+      th: {
+        name: "เครื่องมือทดสอบ RRULE",
+        description:
+          "ทดสอบ iCalendar RRULE ในเบราว์เซอร์ ดูวันที่ถัดไปและออฟเซ็ต UTC ในเขตเวลาที่เลือก พร้อมตรวจสอบช่วงสิ้นเดือน การเปลี่ยนปี และเวลาออมแสง",
+      },
+      tr: {
+        name: "RRULE Test Aracı",
+        description:
+          "Tarayıcınızda bir iCalendar RRULE kuralını test edin. Seçtiğiniz saat diliminde sonraki tarihleri ve UTC farklarını önizleyin; ay sonlarını, yıl geçişlerini ve yaz saati uygulamasını kontrol edin.",
+      },
+      vi: {
+        name: "Công cụ kiểm tra RRULE",
+        description:
+          "Kiểm tra RRULE iCalendar trong trình duyệt. Xem trước các ngày tiếp theo và độ lệch UTC theo múi giờ đã chọn, đồng thời kiểm tra cuối tháng, thời điểm chuyển năm và giờ mùa hè.",
+      },
+      "zh-CN": {
+        name: "RRULE 测试器",
+        description:
+          "在浏览器中测试 iCalendar RRULE。预览所选时区中的后续日期和 UTC 偏移，检查月末、年末和夏令时的情况。",
+      },
+      "zh-TW": {
+        name: "RRULE 測試器",
+        description:
+          "在瀏覽器中測試 iCalendar RRULE。預覽所選時區的後續日期與 UTC 時差，並檢查月底、跨年和日光節約時間的情況。",
+      },
+    },
+    relatedGroups: ["calendar-files"],
+    relatedTools: [
+      "ical-event-generator",
+      "ics-calendar-viewer",
+      "cron-expression-parser",
+    ],
+  },
+  {
     slug: "rtf-to-docx-converter",
     category: "document",
     icon: "file-pen-line",
@@ -189223,6 +189361,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "work-hours-calculator",
       "ical-event-generator",
       "iso-week-number-calculator",
+    ],
+  },
+  "rrule-tester": {
+    slug: "rrule-tester",
+    category: "time",
+    icon: "calendar-days",
+    tags: [
+      "rrule",
+      "recurrence rule",
+      "ical",
+      "icalendar",
+      "dtstart",
+      "daylight saving time",
+      "timezone",
+      "calendar",
+    ],
+    locales: {
+      ar: {
+        name: "اختبار RRULE",
+        description:
+          "اختبر قاعدة RRULE من iCalendar في متصفحك. عاين التواريخ القادمة وإزاحاتها عن UTC في منطقة زمنية تختارها، وتحقق من نهايات الأشهر وتغيّر السنة والتوقيت الصيفي.",
+      },
+      de: {
+        name: "RRULE-Tester",
+        description:
+          "Teste eine iCalendar-RRULE im Browser. Zeige die nächsten Termine und UTC-Abweichungen in einer gewählten Zeitzone an und prüfe Monatsenden, Jahreswechsel und Sommerzeit.",
+      },
+      en: {
+        name: "RRULE Tester",
+        description:
+          "Test an iCalendar RRULE in your browser. Preview the next dates and UTC offsets in a chosen time zone, and check month ends, year boundaries, and daylight saving time.",
+      },
+      es: {
+        name: "Probador de RRULE",
+        description:
+          "Prueba una RRULE de iCalendar en tu navegador. Consulta las próximas fechas y sus desfases UTC en la zona horaria elegida y comprueba los fines de mes, los cambios de año y el horario de verano.",
+      },
+      fr: {
+        name: "Testeur de RRULE",
+        description:
+          "Teste une RRULE iCalendar dans ton navigateur. Prévisualise les prochaines dates et leurs décalages UTC dans le fuseau horaire choisi, et vérifie les fins de mois, les changements d’année et d’heure.",
+      },
+      he: {
+        name: "בודק RRULE",
+        description:
+          "בדקו כלל RRULE של iCalendar בדפדפן. הציגו את התאריכים הבאים ואת ההיסטים מ־UTC באזור הזמן שנבחר, ובדקו סופי חודש, מעברי שנה ושעון קיץ.",
+      },
+      hi: {
+        name: "RRULE टेस्टर",
+        description:
+          "अपने ब्राउज़र में iCalendar RRULE जाँचें। चुने हुए समय क्षेत्र में अगली तारीखें और UTC ऑफ़सेट देखें और महीने के अंत, साल की सीमा तथा डेलाइट सेविंग टाइम जाँचें।",
+      },
+      id: {
+        name: "Penguji RRULE",
+        description:
+          "Uji RRULE iCalendar di browser. Pratinjau tanggal berikutnya dan offset UTC dalam zona waktu yang dipilih, serta periksa akhir bulan, pergantian tahun, dan waktu musim panas.",
+      },
+      it: {
+        name: "Tester RRULE",
+        description:
+          "Prova una RRULE iCalendar nel browser. Visualizza le prossime date e gli scostamenti UTC nel fuso orario scelto e controlla fine mese, cambio d’anno e ora legale.",
+      },
+      ja: {
+        name: "RRULE テスター",
+        description:
+          "iCalendar の RRULE をブラウザーでテストします。選択したタイムゾーンで今後の日付と UTC オフセットをプレビューし、月末、年の変わり目、夏時間を確認できます。",
+      },
+      ko: {
+        name: "RRULE 테스터",
+        description:
+          "브라우저에서 iCalendar RRULE을 테스트하세요. 선택한 시간대의 다음 날짜와 UTC 오프셋을 미리 보고 월말, 연말연시, 서머타임을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Penguji RRULE",
+        description:
+          "Uji RRULE iCalendar dalam pelayar anda. Pratonton tarikh seterusnya dan ofset UTC dalam zon waktu pilihan, serta semak hujung bulan, peralihan tahun dan waktu jimat siang.",
+      },
+      nl: {
+        name: "RRULE-tester",
+        description:
+          "Test een iCalendar-RRULE in je browser. Bekijk de volgende datums en UTC-verschuivingen in een gekozen tijdzone en controleer maand- en jaarovergangen en zomertijd.",
+      },
+      no: {
+        name: "RRULE-tester",
+        description:
+          "Test en iCalendar-RRULE i nettleseren. Forhåndsvis kommende datoer og UTC-forskyvninger i en valgt tidssone, og kontroller månedsslutt, årsskifter og sommertid.",
+      },
+      pl: {
+        name: "Tester RRULE",
+        description:
+          "Przetestuj regułę iCalendar RRULE w przeglądarce. Zobacz kolejne daty i przesunięcia UTC w wybranej strefie czasowej oraz sprawdź końce miesięcy, przełomy lat i zmiany czasu.",
+      },
+      pt: {
+        name: "Testador de RRULE",
+        description:
+          "Teste uma RRULE do iCalendar no navegador. Veja as próximas datas e os deslocamentos UTC no fuso horário escolhido e confira finais de mês, mudanças de ano e horário de verão.",
+      },
+      ru: {
+        name: "Проверка RRULE",
+        description:
+          "Проверьте правило iCalendar RRULE в браузере. Просмотрите ближайшие даты и смещения UTC в выбранном часовом поясе, проверьте концы месяцев, переходы между годами и переход на летнее время.",
+      },
+      sv: {
+        name: "RRULE-testare",
+        description:
+          "Testa en iCalendar-RRULE i webbläsaren. Förhandsgranska kommande datum och UTC-förskjutningar i en vald tidszon och kontrollera månadsslut, årsskiften och sommartid.",
+      },
+      th: {
+        name: "เครื่องมือทดสอบ RRULE",
+        description:
+          "ทดสอบ iCalendar RRULE ในเบราว์เซอร์ ดูวันที่ถัดไปและออฟเซ็ต UTC ในเขตเวลาที่เลือก พร้อมตรวจสอบช่วงสิ้นเดือน การเปลี่ยนปี และเวลาออมแสง",
+      },
+      tr: {
+        name: "RRULE Test Aracı",
+        description:
+          "Tarayıcınızda bir iCalendar RRULE kuralını test edin. Seçtiğiniz saat diliminde sonraki tarihleri ve UTC farklarını önizleyin; ay sonlarını, yıl geçişlerini ve yaz saati uygulamasını kontrol edin.",
+      },
+      vi: {
+        name: "Công cụ kiểm tra RRULE",
+        description:
+          "Kiểm tra RRULE iCalendar trong trình duyệt. Xem trước các ngày tiếp theo và độ lệch UTC theo múi giờ đã chọn, đồng thời kiểm tra cuối tháng, thời điểm chuyển năm và giờ mùa hè.",
+      },
+      "zh-CN": {
+        name: "RRULE 测试器",
+        description:
+          "在浏览器中测试 iCalendar RRULE。预览所选时区中的后续日期和 UTC 偏移，检查月末、年末和夏令时的情况。",
+      },
+      "zh-TW": {
+        name: "RRULE 測試器",
+        description:
+          "在瀏覽器中測試 iCalendar RRULE。預覽所選時區的後續日期與 UTC 時差，並檢查月底、跨年和日光節約時間的情況。",
+      },
+    },
+    relatedGroups: ["calendar-files"],
+    relatedTools: [
+      "ical-event-generator",
+      "ics-calendar-viewer",
+      "cron-expression-parser",
     ],
   },
   "rtf-to-docx-converter": {

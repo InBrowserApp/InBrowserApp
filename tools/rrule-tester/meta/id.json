@@ -1,0 +1,4 @@
+{
+  "name": "Penguji RRULE",
+  "description": "Uji RRULE iCalendar di browser. Pratinjau tanggal berikutnya dan offset UTC dalam zona waktu yang dipilih, serta periksa akhir bulan, pergantian tahun, dan waktu musim panas."
+}

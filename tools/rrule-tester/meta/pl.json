@@ -1,0 +1,4 @@
+{
+  "name": "Tester RRULE",
+  "description": "Przetestuj regułę iCalendar RRULE w przeglądarce. Zobacz kolejne daty i przesunięcia UTC w wybranej strefie czasowej oraz sprawdź końce miesięcy, przełomy lat i zmiany czasu."
+}
