@@ -271,8 +271,11 @@ export function GraphView({
                 >
                   <span
                     className={cn(
-                      "absolute left-1/2 -translate-x-1/2 rounded bg-slate-900 px-1 font-mono text-[10px] leading-4 font-semibold text-white",
-                      isY ? "bottom-3" : "top-3"
+                      "absolute rounded bg-slate-900 px-1 font-mono text-[10px] leading-4 font-semibold text-white",
+                      isY
+                        ? "bottom-3 left-1/2 -translate-x-1/2"
+                        : "top-1/2 -translate-y-1/2",
+                      !isY && (pixel.x > image.width / 2 ? "right-3" : "left-3")
                     )}
                   >
                     {tick}

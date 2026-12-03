@@ -120,7 +120,7 @@ export function calibrate(
 }
 
 export function coordinateText(value: number): string {
-  return String(Number(value.toPrecision(12)))
+  return String(Number(value.toPrecision(7)))
 }
 
 export function toCsv(points: readonly Point[]): string {

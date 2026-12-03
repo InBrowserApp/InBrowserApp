@@ -97,10 +97,16 @@ export function PointsPanel({
                   >
                     {index + 1}
                   </th>
-                  <td className="p-2 font-mono text-xs">
+                  <td
+                    className="p-2 font-mono text-xs"
+                    title={point ? String(point.x) : undefined}
+                  >
                     {point ? coordinateText(point.x) : "—"}
                   </td>
-                  <td className="p-2 font-mono text-xs">
+                  <td
+                    className="p-2 font-mono text-xs"
+                    title={point ? String(point.y) : undefined}
+                  >
                     {point ? coordinateText(point.y) : "—"}
                   </td>
                   <td className="pe-1">
