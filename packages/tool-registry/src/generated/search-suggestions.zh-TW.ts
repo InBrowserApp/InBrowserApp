@@ -668,6 +668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "comic-image-extractor",
   },
   {
+    category: "spreadsheet",
+    name: "比較 Excel 和 CSV 檔案",
+    slug: "compare-excel-csv",
+  },
+  {
     category: "pdf",
     name: "比較 PDF",
     slug: "compare-pdf",

@@ -1,0 +1,4 @@
+{
+  "name": "So sánh tệp Excel và CSV",
+  "description": "So sánh hai tệp Excel hoặc CSV theo SKU, mã đơn hàng hoặc cột khóa khác. Tìm các bản ghi được thêm, xóa hoặc sửa rồi tải báo cáo CSV. Tệp luôn ở trong trình duyệt."
+}

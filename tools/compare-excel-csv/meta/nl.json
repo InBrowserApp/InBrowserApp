@@ -1,0 +1,4 @@
+{
+  "name": "Excel- en CSV-bestanden vergelijken",
+  "description": "Vergelijk twee Excel- of CSV-bestanden op SKU, bestelnummer of een andere sleutelkolom. Vind toegevoegde, verwijderde en gewijzigde records en download een CSV-rapport. Je bestanden blijven in je browser."
+}

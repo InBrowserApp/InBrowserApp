@@ -1,0 +1,4 @@
+{
+  "name": "Comparer des fichiers Excel et CSV",
+  "description": "Comparez deux fichiers Excel ou CSV selon une référence produit (SKU), un numéro de commande ou une autre colonne clé. Repérez les ajouts, suppressions et modifications, puis téléchargez un rapport CSV. Vos fichiers restent dans votre navigateur."
+}

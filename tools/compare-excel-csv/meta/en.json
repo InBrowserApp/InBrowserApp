@@ -1,0 +1,4 @@
+{
+  "name": "Compare Excel & CSV Files",
+  "description": "Compare two Excel or CSV files by SKU, order number, or another key column. Find added, removed, and changed records and download a CSV report. Your files stay in your browser."
+}

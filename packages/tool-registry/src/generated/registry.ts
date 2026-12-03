@@ -17561,6 +17561,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["images-to-cbz-converter", "cbz-reader", "cbr-reader"],
   },
   {
+    slug: "compare-excel-csv",
+    category: "spreadsheet",
+    icon: "file-diff",
+    tags: ["excel", "xlsx", "xls", "csv", "compare", "diff", "key", "sku"],
+    locales: {
+      ar: {
+        name: "مقارنة ملفات Excel وCSV",
+        description:
+          "قارن ملفين من Excel أو CSV باستخدام رمز SKU أو رقم الطلب أو عمود مفتاح آخر. اعثر على السجلات المضافة والمحذوفة والمعدّلة ونزّل تقرير CSV. تبقى ملفاتك في متصفحك.",
+      },
+      de: {
+        name: "Excel- und CSV-Dateien vergleichen",
+        description:
+          "Vergleichen Sie zwei Excel- oder CSV-Dateien anhand von SKU, Bestellnummer oder einer anderen Schlüsselspalte. Finden Sie hinzugefügte, entfernte und geänderte Datensätze und laden Sie einen CSV-Bericht herunter. Ihre Dateien bleiben in Ihrem Browser.",
+      },
+      en: {
+        name: "Compare Excel & CSV Files",
+        description:
+          "Compare two Excel or CSV files by SKU, order number, or another key column. Find added, removed, and changed records and download a CSV report. Your files stay in your browser.",
+      },
+      es: {
+        name: "Comparar archivos de Excel y CSV",
+        description:
+          "Compara dos archivos de Excel o CSV por SKU, número de pedido u otra columna clave. Detecta altas, bajas y cambios y descarga un informe CSV. Tus archivos se quedan en el navegador.",
+      },
+      fr: {
+        name: "Comparer des fichiers Excel et CSV",
+        description:
+          "Comparez deux fichiers Excel ou CSV selon une référence produit (SKU), un numéro de commande ou une autre colonne clé. Repérez les ajouts, suppressions et modifications, puis téléchargez un rapport CSV. Vos fichiers restent dans votre navigateur.",
+      },
+      he: {
+        name: "השוואת קובצי Excel ו־CSV",
+        description:
+          "השוו שני קובצי Excel או CSV לפי מק״ט, מספר הזמנה או עמודת מפתח אחרת. מצאו רשומות שנוספו, הוסרו או השתנו והורידו דוח CSV. הקבצים נשארים בדפדפן.",
+      },
+      hi: {
+        name: "Excel और CSV फ़ाइलों की तुलना",
+        description:
+          "SKU, ऑर्डर नंबर या किसी अन्य कुंजी कॉलम के आधार पर दो Excel या CSV फ़ाइलों की तुलना करें। जोड़े गए, हटाए गए और बदले हुए रिकॉर्ड देखें और CSV रिपोर्ट डाउनलोड करें। फ़ाइलें आपके ब्राउज़र में ही रहती हैं।",
+      },
+      id: {
+        name: "Bandingkan File Excel dan CSV",
+        description:
+          "Bandingkan dua file Excel atau CSV berdasarkan SKU, nomor pesanan, atau kolom kunci lain. Temukan data yang ditambahkan, dihapus, atau diubah, lalu unduh laporan CSV. File tetap berada di browser Anda.",
+      },
+      it: {
+        name: "Confronta file Excel e CSV",
+        description:
+          "Confronta due file Excel o CSV in base a SKU, numero d’ordine o un’altra colonna chiave. Trova i record aggiunti, rimossi e modificati e scarica un report CSV. I file rimangono nel browser.",
+      },
+      ja: {
+        name: "Excel・CSVファイルを比較",
+        description:
+          "SKU、注文番号などのキー列を使って2つのExcel・CSVファイルを比較します。追加・削除・変更されたレコードを確認し、CSVレポートをダウンロードできます。ファイルはブラウザー内で処理されます。",
+      },
+      ko: {
+        name: "Excel 및 CSV 파일 비교",
+        description:
+          "SKU, 주문 번호 또는 다른 키 열을 기준으로 Excel이나 CSV 파일 두 개를 비교하세요. 추가, 삭제, 변경된 레코드를 확인하고 CSV 보고서를 다운로드할 수 있습니다. 파일은 브라우저에만 보관됩니다.",
+      },
+      ms: {
+        name: "Bandingkan Fail Excel dan CSV",
+        description:
+          "Bandingkan dua fail Excel atau CSV mengikut SKU, nombor pesanan atau lajur kunci lain. Cari rekod yang ditambah, dipadam atau diubah dan muat turun laporan CSV. Fail kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "Excel- en CSV-bestanden vergelijken",
+        description:
+          "Vergelijk twee Excel- of CSV-bestanden op SKU, bestelnummer of een andere sleutelkolom. Vind toegevoegde, verwijderde en gewijzigde records en download een CSV-rapport. Je bestanden blijven in je browser.",
+      },
+      no: {
+        name: "Sammenlign Excel- og CSV-filer",
+        description:
+          "Sammenlign to Excel- eller CSV-filer etter SKU, ordrenummer eller en annen nøkkelkolonne. Finn nye, fjernede og endrede oppføringer, og last ned en CSV-rapport. Filene blir i nettleseren.",
+      },
+      pl: {
+        name: "Porównywanie plików Excel i CSV",
+        description:
+          "Porównaj dwa pliki Excel lub CSV według SKU, numeru zamówienia lub innej kolumny z kluczem. Znajdź dodane, usunięte i zmienione rekordy i pobierz raport CSV. Pliki pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Comparar arquivos Excel e CSV",
+        description:
+          "Compare dois arquivos Excel ou CSV por SKU, número do pedido ou outra coluna-chave. Encontre registros adicionados, removidos e alterados e baixe um relatório CSV. Os arquivos ficam no navegador.",
+      },
+      ru: {
+        name: "Сравнение файлов Excel и CSV",
+        description:
+          "Сравните два файла Excel или CSV по артикулу (SKU), номеру заказа или другому ключевому столбцу. Найдите добавленные, удалённые и изменённые записи и скачайте отчёт CSV. Файлы остаются в браузере.",
+      },
+      sv: {
+        name: "Jämför Excel- och CSV-filer",
+        description:
+          "Jämför två Excel- eller CSV-filer efter artikelnummer (SKU), ordernummer eller en annan nyckelkolumn. Hitta tillagda, borttagna och ändrade poster och ladda ner en CSV-rapport. Filerna stannar i webbläsaren.",
+      },
+      th: {
+        name: "เปรียบเทียบไฟล์ Excel และ CSV",
+        description:
+          "เปรียบเทียบไฟล์ Excel หรือ CSV สองไฟล์ตาม SKU เลขที่คำสั่งซื้อ หรือคอลัมน์คีย์อื่น ดูรายการที่เพิ่ม ลบ หรือแก้ไข แล้วดาวน์โหลดรายงาน CSV ไฟล์จะอยู่ในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "Excel ve CSV Dosyalarını Karşılaştırma",
+        description:
+          "İki Excel veya CSV dosyasını SKU, sipariş numarası ya da başka bir anahtar sütuna göre karşılaştırın. Eklenen, silinen ve değişen kayıtları bulun, CSV raporunu indirin. Dosyalarınız tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "So sánh tệp Excel và CSV",
+        description:
+          "So sánh hai tệp Excel hoặc CSV theo SKU, mã đơn hàng hoặc cột khóa khác. Tìm các bản ghi được thêm, xóa hoặc sửa rồi tải báo cáo CSV. Tệp luôn ở trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "对比 Excel 和 CSV 文件",
+        description:
+          "按 SKU、订单号或其他键列对比两份 Excel 或 CSV 文件，找出新增、删除和改动的记录，下载 CSV 报告。文件全程在浏览器内处理。",
+      },
+      "zh-TW": {
+        name: "比較 Excel 和 CSV 檔案",
+        description:
+          "依 SKU、訂單編號或其他鍵值欄位比較兩份 Excel 或 CSV 檔案，找出新增、刪除與變更的資料，並下載 CSV 報表。檔案全程在瀏覽器內處理。",
+      },
+    },
+    relatedGroups: ["spreadsheet-comparison"],
+    relatedTools: ["csv-editor", "xlsx-viewer", "spreadsheet-data-export"],
+  },
+  {
     slug: "compare-pdf",
     category: "pdf",
     icon: "file-diff",
@@ -117877,6 +118002,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["comic-book"],
     relatedTools: ["images-to-cbz-converter", "cbz-reader", "cbr-reader"],
+  },
+  "compare-excel-csv": {
+    slug: "compare-excel-csv",
+    category: "spreadsheet",
+    icon: "file-diff",
+    tags: ["excel", "xlsx", "xls", "csv", "compare", "diff", "key", "sku"],
+    locales: {
+      ar: {
+        name: "مقارنة ملفات Excel وCSV",
+        description:
+          "قارن ملفين من Excel أو CSV باستخدام رمز SKU أو رقم الطلب أو عمود مفتاح آخر. اعثر على السجلات المضافة والمحذوفة والمعدّلة ونزّل تقرير CSV. تبقى ملفاتك في متصفحك.",
+      },
+      de: {
+        name: "Excel- und CSV-Dateien vergleichen",
+        description:
+          "Vergleichen Sie zwei Excel- oder CSV-Dateien anhand von SKU, Bestellnummer oder einer anderen Schlüsselspalte. Finden Sie hinzugefügte, entfernte und geänderte Datensätze und laden Sie einen CSV-Bericht herunter. Ihre Dateien bleiben in Ihrem Browser.",
+      },
+      en: {
+        name: "Compare Excel & CSV Files",
+        description:
+          "Compare two Excel or CSV files by SKU, order number, or another key column. Find added, removed, and changed records and download a CSV report. Your files stay in your browser.",
+      },
+      es: {
+        name: "Comparar archivos de Excel y CSV",
+        description:
+          "Compara dos archivos de Excel o CSV por SKU, número de pedido u otra columna clave. Detecta altas, bajas y cambios y descarga un informe CSV. Tus archivos se quedan en el navegador.",
+      },
+      fr: {
+        name: "Comparer des fichiers Excel et CSV",
+        description:
+          "Comparez deux fichiers Excel ou CSV selon une référence produit (SKU), un numéro de commande ou une autre colonne clé. Repérez les ajouts, suppressions et modifications, puis téléchargez un rapport CSV. Vos fichiers restent dans votre navigateur.",
+      },
+      he: {
+        name: "השוואת קובצי Excel ו־CSV",
+        description:
+          "השוו שני קובצי Excel או CSV לפי מק״ט, מספר הזמנה או עמודת מפתח אחרת. מצאו רשומות שנוספו, הוסרו או השתנו והורידו דוח CSV. הקבצים נשארים בדפדפן.",
+      },
+      hi: {
+        name: "Excel और CSV फ़ाइलों की तुलना",
+        description:
+          "SKU, ऑर्डर नंबर या किसी अन्य कुंजी कॉलम के आधार पर दो Excel या CSV फ़ाइलों की तुलना करें। जोड़े गए, हटाए गए और बदले हुए रिकॉर्ड देखें और CSV रिपोर्ट डाउनलोड करें। फ़ाइलें आपके ब्राउज़र में ही रहती हैं।",
+      },
+      id: {
+        name: "Bandingkan File Excel dan CSV",
+        description:
+          "Bandingkan dua file Excel atau CSV berdasarkan SKU, nomor pesanan, atau kolom kunci lain. Temukan data yang ditambahkan, dihapus, atau diubah, lalu unduh laporan CSV. File tetap berada di browser Anda.",
+      },
+      it: {
+        name: "Confronta file Excel e CSV",
+        description:
+          "Confronta due file Excel o CSV in base a SKU, numero d’ordine o un’altra colonna chiave. Trova i record aggiunti, rimossi e modificati e scarica un report CSV. I file rimangono nel browser.",
+      },
+      ja: {
+        name: "Excel・CSVファイルを比較",
+        description:
+          "SKU、注文番号などのキー列を使って2つのExcel・CSVファイルを比較します。追加・削除・変更されたレコードを確認し、CSVレポートをダウンロードできます。ファイルはブラウザー内で処理されます。",
+      },
+      ko: {
+        name: "Excel 및 CSV 파일 비교",
+        description:
+          "SKU, 주문 번호 또는 다른 키 열을 기준으로 Excel이나 CSV 파일 두 개를 비교하세요. 추가, 삭제, 변경된 레코드를 확인하고 CSV 보고서를 다운로드할 수 있습니다. 파일은 브라우저에만 보관됩니다.",
+      },
+      ms: {
+        name: "Bandingkan Fail Excel dan CSV",
+        description:
+          "Bandingkan dua fail Excel atau CSV mengikut SKU, nombor pesanan atau lajur kunci lain. Cari rekod yang ditambah, dipadam atau diubah dan muat turun laporan CSV. Fail kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "Excel- en CSV-bestanden vergelijken",
+        description:
+          "Vergelijk twee Excel- of CSV-bestanden op SKU, bestelnummer of een andere sleutelkolom. Vind toegevoegde, verwijderde en gewijzigde records en download een CSV-rapport. Je bestanden blijven in je browser.",
+      },
+      no: {
+        name: "Sammenlign Excel- og CSV-filer",
+        description:
+          "Sammenlign to Excel- eller CSV-filer etter SKU, ordrenummer eller en annen nøkkelkolonne. Finn nye, fjernede og endrede oppføringer, og last ned en CSV-rapport. Filene blir i nettleseren.",
+      },
+      pl: {
+        name: "Porównywanie plików Excel i CSV",
+        description:
+          "Porównaj dwa pliki Excel lub CSV według SKU, numeru zamówienia lub innej kolumny z kluczem. Znajdź dodane, usunięte i zmienione rekordy i pobierz raport CSV. Pliki pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Comparar arquivos Excel e CSV",
+        description:
+          "Compare dois arquivos Excel ou CSV por SKU, número do pedido ou outra coluna-chave. Encontre registros adicionados, removidos e alterados e baixe um relatório CSV. Os arquivos ficam no navegador.",
+      },
+      ru: {
+        name: "Сравнение файлов Excel и CSV",
+        description:
+          "Сравните два файла Excel или CSV по артикулу (SKU), номеру заказа или другому ключевому столбцу. Найдите добавленные, удалённые и изменённые записи и скачайте отчёт CSV. Файлы остаются в браузере.",
+      },
+      sv: {
+        name: "Jämför Excel- och CSV-filer",
+        description:
+          "Jämför två Excel- eller CSV-filer efter artikelnummer (SKU), ordernummer eller en annan nyckelkolumn. Hitta tillagda, borttagna och ändrade poster och ladda ner en CSV-rapport. Filerna stannar i webbläsaren.",
+      },
+      th: {
+        name: "เปรียบเทียบไฟล์ Excel และ CSV",
+        description:
+          "เปรียบเทียบไฟล์ Excel หรือ CSV สองไฟล์ตาม SKU เลขที่คำสั่งซื้อ หรือคอลัมน์คีย์อื่น ดูรายการที่เพิ่ม ลบ หรือแก้ไข แล้วดาวน์โหลดรายงาน CSV ไฟล์จะอยู่ในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "Excel ve CSV Dosyalarını Karşılaştırma",
+        description:
+          "İki Excel veya CSV dosyasını SKU, sipariş numarası ya da başka bir anahtar sütuna göre karşılaştırın. Eklenen, silinen ve değişen kayıtları bulun, CSV raporunu indirin. Dosyalarınız tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "So sánh tệp Excel và CSV",
+        description:
+          "So sánh hai tệp Excel hoặc CSV theo SKU, mã đơn hàng hoặc cột khóa khác. Tìm các bản ghi được thêm, xóa hoặc sửa rồi tải báo cáo CSV. Tệp luôn ở trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "对比 Excel 和 CSV 文件",
+        description:
+          "按 SKU、订单号或其他键列对比两份 Excel 或 CSV 文件，找出新增、删除和改动的记录，下载 CSV 报告。文件全程在浏览器内处理。",
+      },
+      "zh-TW": {
+        name: "比較 Excel 和 CSV 檔案",
+        description:
+          "依 SKU、訂單編號或其他鍵值欄位比較兩份 Excel 或 CSV 檔案，找出新增、刪除與變更的資料，並下載 CSV 報表。檔案全程在瀏覽器內處理。",
+      },
+    },
+    relatedGroups: ["spreadsheet-comparison"],
+    relatedTools: ["csv-editor", "xlsx-viewer", "spreadsheet-data-export"],
   },
   "compare-pdf": {
     slug: "compare-pdf",

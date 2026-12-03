@@ -179,6 +179,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "color-converter": () => import("@tool/color-converter/page"),
   "color-picker": () => import("@tool/color-picker/page"),
   "comic-image-extractor": () => import("@tool/comic-image-extractor/page"),
+  "compare-excel-csv": () => import("@tool/compare-excel-csv/page"),
   "compare-pdf": () => import("@tool/compare-pdf/page"),
   "compare-word-documents": () => import("@tool/compare-word-documents/page"),
   "compound-interest-calculator": () =>
