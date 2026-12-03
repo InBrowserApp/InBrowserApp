@@ -3193,6 +3193,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sheet-music-editor",
   },
   {
+    category: "json",
+    name: "Shopify Product CSV Validator",
+    slug: "shopify-product-csv-validator",
+  },
+  {
     category: "video",
     name: "Shot List Editor",
     slug: "shot-list-editor",

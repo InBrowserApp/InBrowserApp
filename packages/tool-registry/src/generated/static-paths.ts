@@ -58698,6 +58698,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "shopify-product-csv-validator",
+    language: "ar",
+  },
+  {
+    slug: "shopify-product-csv-validator",
+    language: "de",
+  },
+  {
+    slug: "shopify-product-csv-validator",
+    language: "en",
+  },
+  {
+    slug: "shopify-product-csv-validator",
+    language: "es",
+  },
+  {
+    slug: "shopify-product-csv-validator",
+    language: "fr",
+  },
+  {
+    slug: "shopify-product-csv-validator",
+    language: "he",
+  },
+  {
+    slug: "shopify-product-csv-validator",
+    language: "hi",
+  },
+  {
+    slug: "shopify-product-csv-validator",
+    language: "id",
+  },
+  {
+    slug: "shopify-product-csv-validator",
+    language: "it",
+  },
+  {
+    slug: "shopify-product-csv-validator",
+    language: "ja",
+  },
+  {
+    slug: "shopify-product-csv-validator",
+    language: "ko",
+  },
+  {
+    slug: "shopify-product-csv-validator",
+    language: "ms",
+  },
+  {
+    slug: "shopify-product-csv-validator",
+    language: "nl",
+  },
+  {
+    slug: "shopify-product-csv-validator",
+    language: "no",
+  },
+  {
+    slug: "shopify-product-csv-validator",
+    language: "pl",
+  },
+  {
+    slug: "shopify-product-csv-validator",
+    language: "pt",
+  },
+  {
+    slug: "shopify-product-csv-validator",
+    language: "ru",
+  },
+  {
+    slug: "shopify-product-csv-validator",
+    language: "sv",
+  },
+  {
+    slug: "shopify-product-csv-validator",
+    language: "th",
+  },
+  {
+    slug: "shopify-product-csv-validator",
+    language: "tr",
+  },
+  {
+    slug: "shopify-product-csv-validator",
+    language: "vi",
+  },
+  {
+    slug: "shopify-product-csv-validator",
+    language: "zh-CN",
+  },
+  {
+    slug: "shopify-product-csv-validator",
+    language: "zh-TW",
+  },
+  {
     slug: "shot-list-editor",
     language: "ar",
   },

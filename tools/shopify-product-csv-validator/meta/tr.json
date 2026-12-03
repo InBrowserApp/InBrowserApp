@@ -1,0 +1,4 @@
+{
+  "name": "Shopify Ürün CSV Doğrulayıcısı",
+  "description": "Shopify ürün CSV dosyanızı içe aktarmadan önce kontrol edin. Hatalı sütun başlıklarını, eksik alanları ve varyant gruplama sorunlarını bulun, her satırda neyi düzeltmeniz gerektiğini görün."
+}
