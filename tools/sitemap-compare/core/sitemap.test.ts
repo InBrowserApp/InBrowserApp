@@ -27,7 +27,7 @@ describe("Sitemap XML comparison", () => {
 
   it("reads index entries and rejects mixed comparisons", () => {
     const index = document(
-      "<sitemapindex><sitemap><loc>https://a.example/pages.xml</loc></sitemap><other/></sitemapindex>"
+      "<sitemapindex><sitemap><loc>https://a.example/pages.xml</loc></sitemap></sitemapindex>"
     )
     expect(index).toEqual({
       type: "indexes",
@@ -53,6 +53,33 @@ describe("Sitemap XML comparison", () => {
         error: "invalidLocation",
       })
     }
+  })
+
+  it("rejects unexpected sitemap entries and locations that are not plain single-line text", () => {
+    expect(
+      parseSitemap(
+        '<s:urlset xmlns:s="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://a.example/</loc></url></s:urlset>'
+      )
+    ).toEqual({ error: "invalidSitemap" })
+    expect(
+      parseSitemap(
+        "<urlset><sitemap><loc>https://a.example/child.xml</loc></sitemap></urlset>"
+      )
+    ).toEqual({ error: "invalidSitemap" })
+    expect(parseSitemap(wrapped(["/<child/>"]))).toEqual({
+      error: "invalidLocation",
+    })
+    expect(parseSitemap(wrapped(["/one\n/two"]))).toEqual({
+      error: "invalidLocation",
+    })
+  })
+
+  it("rejects Chromium parser errors embedded in a partially parsed root", () => {
+    expect(
+      parseSitemap(
+        '<urlset><url><loc>https://a.example/partial</loc></url><parsererror xmlns="http://www.w3.org/1999/xhtml">Malformed</parsererror></urlset>'
+      )
+    ).toEqual({ error: "invalidXml" })
   })
 
   it("compares exact locations with independent duplicate counts", () => {

@@ -23,9 +23,10 @@ export function SitemapResults({
   lang: string
 }) {
   const { groups } = comparison
-  const [group, setGroup] = useState<SitemapGroup>(
-    () => groupNames.find((key) => groups[key].length > 0) ?? "added"
+  const firstDifference = groupNames.find(
+    (key) => key !== "shared" && groups[key].length > 0
   )
+  const [group, setGroup] = useState<SitemapGroup>(firstDifference ?? "added")
   const [query, setQuery] = useState("")
   const [limit, setLimit] = useState(pageSize)
   const heading = useRef<HTMLHeadingElement>(null)
@@ -132,7 +133,11 @@ export function SitemapResults({
             role="status"
             className="px-4 py-8 text-center text-sm text-muted-foreground"
           >
-            {groups[group].length ? m.noMatches : m.none}
+            {groups[group].length
+              ? m.noMatches
+              : !firstDifference && group === "added"
+                ? m.same
+                : m.none}
           </p>
         )}
         {shown.length > limit && (

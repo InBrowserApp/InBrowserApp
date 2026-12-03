@@ -8,7 +8,7 @@
   "readError": "Berkas tidak dapat dibaca. Coba lagi atau tempel XML-nya.",
   "invalidXml": "Format XML ini tidak valid. Periksa tag atau buka berkas hasil ekspor baru.",
   "invalidSitemap": "Gunakan sitemap XML atau indeks sitemap.",
-  "invalidLocation": "Setiap entri harus memiliki tepat satu elemen <loc> yang berisi nilai.",
+  "invalidLocation": "Setiap entri harus memiliki satu elemen <loc> yang memuat URL dalam satu baris.",
   "mixedTypes": "Bandingkan dua sitemap berisi URL atau dua indeks sitemap. Pilih jenis yang sama untuk keduanya.",
   "results": "Perbandingan sitemap",
   "pages": "URL halaman",
@@ -21,6 +21,7 @@
   "copy": "Salin URL",
   "copied": "Disalin",
   "copyFailed": "Gagal menyalin",
+  "same": "Tidak ada URL yang ditambahkan, dihapus, atau muncul lebih dari sekali.",
   "none": "Tidak ada URL dalam grup ini.",
   "noMatches": "Tidak ada URL yang sesuai dengan filter.",
   "showMore": "Tampilkan lagi"

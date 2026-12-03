@@ -8,7 +8,7 @@
   "readError": "Nie udało się odczytać pliku. Spróbuj ponownie lub wklej XML.",
   "invalidXml": "Ten XML zawiera błędy składni. Sprawdź znaczniki lub otwórz nowy eksport.",
   "invalidSitemap": "Użyj mapy witryny XML lub indeksu map witryny.",
-  "invalidLocation": "Każdy wpis musi mieć jeden niepusty element <loc>.",
+  "invalidLocation": "Każdy wpis musi zawierać jeden element <loc> z adresem URL w jednym wierszu.",
   "mixedTypes": "Porównaj dwie mapy z adresami URL lub dwa indeksy map. Wybierz ten sam typ po obu stronach.",
   "results": "Porównanie map witryny",
   "pages": "Adresy URL stron",
@@ -21,6 +21,7 @@
   "copy": "Kopiuj adresy URL",
   "copied": "Skopiowano",
   "copyFailed": "Nie udało się skopiować",
+  "same": "Brak dodanych, usuniętych lub powtórzonych adresów URL.",
   "none": "W tej grupie nie ma adresów URL.",
   "noMatches": "Żaden adres URL nie pasuje do filtra.",
   "showMore": "Pokaż więcej"

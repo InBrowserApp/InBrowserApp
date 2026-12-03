@@ -1,5 +1,6 @@
 /* @vitest-environment jsdom */
 import {
+  act,
   cleanup,
   fireEvent,
   render,
@@ -70,7 +71,29 @@ describe("Sitemap comparison tool", () => {
     compare()
     expect(screen.queryByRole("alert")).toBeNull()
     expect(screen.getByText(m.indexes)).toBeTruthy()
-    expect(screen.getByRole("status").textContent).toBe(m.none)
+    expect(screen.getByRole("status").textContent).toBe(m.same)
+  })
+
+  it("pauses compare during reads and keeps newer edits when a read finishes", async () => {
+    const { container } = render(<SitemapCompare messages={m} lang="en" />)
+    let finish!: (text: string) => void
+    const read = new Promise<string>((resolve) => {
+      finish = resolve
+    })
+    const input =
+      container.querySelector<HTMLInputElement>('input[type="file"]')!
+    fireEvent.change(input, { target: { files: [{ text: () => read }] } })
+    expect(screen.queryByRole("button", { name: m.example })).toBeNull()
+    setXml("After", "<urlset/>")
+    expect(
+      (screen.getByRole("button", { name: m.compare }) as HTMLButtonElement)
+        .disabled
+    ).toBe(true)
+    setXml("Before", "<urlset/>")
+    await act(async () => finish("<sitemapindex/>"))
+    compare()
+    expect(screen.getByText(m.pages)).toBeTruthy()
+    expect(screen.getByText(m.same)).toBeTruthy()
   })
 
   it("preserves pasted input on read errors and accepts replacement files", async () => {

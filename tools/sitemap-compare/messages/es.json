@@ -8,7 +8,7 @@
   "readError": "No se pudo leer el archivo. Inténtalo de nuevo o pega el XML.",
   "invalidXml": "El XML no está bien formado. Revisa las etiquetas o abre una exportación nueva.",
   "invalidSitemap": "Usa un sitemap XML o un índice de sitemaps.",
-  "invalidLocation": "Cada entrada necesita un único elemento <loc> con contenido.",
+  "invalidLocation": "Cada entrada necesita un solo elemento <loc> con una URL en una única línea.",
   "mixedTypes": "Compara dos sitemaps de URL o dos índices de sitemaps. Usa el mismo tipo en ambas entradas.",
   "results": "Comparación de sitemaps",
   "pages": "URL de páginas",
@@ -21,6 +21,7 @@
   "copy": "Copiar URL",
   "copied": "Copiado",
   "copyFailed": "No se ha podido copiar",
+  "same": "No hay URL añadidas, eliminadas ni duplicadas.",
   "none": "No hay URL en este grupo.",
   "noMatches": "Ninguna URL coincide con el filtro.",
   "showMore": "Mostrar más"

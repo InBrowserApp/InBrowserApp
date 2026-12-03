@@ -8,7 +8,7 @@
   "readError": "Dosya okunamadı. Tekrar deneyin veya XML’i yapıştırın.",
   "invalidXml": "XML biçimi geçersiz. Etiketleri kontrol edin veya dosyayı yeniden dışa aktarıp açın.",
   "invalidSitemap": "Bir XML site haritası veya site haritası dizini kullanın.",
-  "invalidLocation": "Her kayıtta tam bir adet dolu <loc> öğesi bulunmalıdır.",
+  "invalidLocation": "Her kayıtta, tek satırda bir URL içeren bir <loc> öğesi olmalıdır.",
   "mixedTypes": "URL listesi içeren iki site haritasını veya iki site haritası dizinini karşılaştırın. Her iki giriş için aynı türü seçin.",
   "results": "Site haritası karşılaştırması",
   "pages": "Sayfa URL’leri",
@@ -21,6 +21,7 @@
   "copy": "URL’leri kopyala",
   "copied": "Kopyalandı",
   "copyFailed": "Kopyalanamadı",
+  "same": "Eklenen, kaldırılan veya yinelenen URL yok.",
   "none": "Bu grupta URL yok.",
   "noMatches": "Filtreyle eşleşen URL yok.",
   "showMore": "Daha fazla göster"

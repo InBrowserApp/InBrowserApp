@@ -20,14 +20,14 @@ export default function SitemapCompare({
 }) {
   const [inputs, setInputs] = useState<Inputs>({ before: "", after: "" })
   const [errors, setErrors] = useState<Partial<Record<Side, string>>>({})
-  const [comparison, setComparison] = useState<Comparison>()
-  const [mixed, setMixed] = useState(false)
+  const [outcome, setOutcome] = useState<Comparison | "mixedTypes">()
+  const [reading, setReading] = useState({ before: false, after: false })
+  const busy = reading.before || reading.after
 
   function update(side: Side, value: string) {
     setInputs((current) => ({ ...current, [side]: value }))
     setErrors((current) => ({ ...current, [side]: undefined }))
-    setMixed(false)
-    setComparison(undefined)
+    setOutcome(undefined)
   }
 
   function compare(next: Inputs) {
@@ -41,9 +41,7 @@ export default function SitemapCompare({
       return
     }
     setErrors({})
-    const result = compareSitemaps(before.sitemap, after.sitemap)
-    setMixed(!result)
-    setComparison(result)
+    setOutcome(compareSitemaps(before.sitemap, after.sitemap) ?? "mixedTypes")
   }
 
   return (
@@ -56,6 +54,10 @@ export default function SitemapCompare({
             xml={inputs[side]}
             error={errors[side]}
             messages={m}
+            reading={reading[side]}
+            onReadingChange={(value) =>
+              setReading((current) => ({ ...current, [side]: value }))
+            }
             onChange={(value) => update(side, value)}
           />
         ))}
@@ -64,13 +66,13 @@ export default function SitemapCompare({
         <Button
           type="button"
           className="min-h-11"
-          disabled={!inputs.before.trim() || !inputs.after.trim()}
+          disabled={busy || !inputs.before.trim() || !inputs.after.trim()}
           onClick={() => compare(inputs)}
         >
           <FileDiff data-icon="inline-start" aria-hidden="true" />
           {m.compare}
         </Button>
-        {!inputs.before && !inputs.after && (
+        {!busy && !inputs.before && !inputs.after && (
           <Button
             type="button"
             variant="outline"
@@ -85,13 +87,13 @@ export default function SitemapCompare({
           </Button>
         )}
       </div>
-      {mixed && (
+      {outcome === "mixedTypes" && (
         <p role="alert" className="text-sm text-destructive">
           {m.mixedTypes}
         </p>
       )}
-      {comparison && (
-        <SitemapResults comparison={comparison} messages={m} lang={lang} />
+      {outcome && outcome !== "mixedTypes" && (
+        <SitemapResults comparison={outcome} messages={m} lang={lang} />
       )}
     </div>
   )

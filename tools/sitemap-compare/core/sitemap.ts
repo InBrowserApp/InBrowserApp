@@ -8,7 +8,10 @@ export function parseSitemap(text: string): SitemapResult {
   const xml = new DOMParser().parseFromString(text, "application/xml")
   const root = xml.documentElement
   const name = root?.localName
-  if (!root || name === "parsererror") return { error: "invalidXml" }
+  // Browsers use different namespaces and can put errors inside the XML root.
+  if (xml.getElementsByTagNameNS("*", "parsererror").length) {
+    return { error: "invalidXml" }
+  }
   if (
     (name !== "urlset" && name !== "sitemapindex") ||
     (root.namespaceURI !== null && root.namespaceURI !== sitemapNamespace)
@@ -20,17 +23,29 @@ export function parseSitemap(text: string): SitemapResult {
   const urls = new Map<string, number>()
   const entryName = isIndex ? "sitemap" : "url"
   for (const entry of root.children) {
+    if (entry.namespaceURI !== null && entry.namespaceURI !== sitemapNamespace)
+      continue
     if (
       entry.localName !== entryName ||
       entry.namespaceURI !== root.namespaceURI
-    )
-      continue
+    ) {
+      return { error: "invalidSitemap" }
+    }
     const locations = Array.from(entry.children).filter(
       (child) =>
         child.localName === "loc" && child.namespaceURI === root.namespaceURI
     )
-    const location = locations[0]?.textContent?.trim()
-    if (locations.length !== 1 || !location) return { error: "invalidLocation" }
+    const [element] = locations
+    const location = element?.textContent?.trim()
+    if (
+      !element ||
+      locations.length !== 1 ||
+      !location ||
+      element.childElementCount ||
+      /[\r\n]/.test(location)
+    ) {
+      return { error: "invalidLocation" }
+    }
     urls.set(location, (urls.get(location) ?? 0) + 1)
   }
   return { sitemap: { type: isIndex ? "indexes" : "pages", urls } }

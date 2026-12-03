@@ -1,6 +1,7 @@
 import { useId, useRef, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { FieldLabel } from "@workspace/ui/components/ui/field"
+import { Spinner } from "@workspace/ui/components/ui/spinner"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { FileText } from "@workspace/ui/icons"
 import type { Messages } from "./messages"
@@ -10,10 +11,20 @@ type Props = {
   xml: string
   error?: string
   messages: Messages
+  reading: boolean
+  onReadingChange: (value: boolean) => void
   onChange: (value: string) => void
 }
 
-export function XmlInput({ label, xml, error, messages: m, onChange }: Props) {
+export function XmlInput({
+  label,
+  xml,
+  error,
+  messages: m,
+  reading,
+  onReadingChange,
+  onChange,
+}: Props) {
   const id = useId()
   const file = useRef<HTMLInputElement>(null)
   const revision = useRef(0)
@@ -23,16 +34,20 @@ export function XmlInput({ label, xml, error, messages: m, onChange }: Props) {
   async function read(selected: File) {
     const current = ++revision.current
     setReadError(false)
+    onReadingChange(true)
     try {
       const text = await selected.text()
       if (current === revision.current) onChange(text)
     } catch {
       if (current === revision.current) setReadError(true)
+    } finally {
+      if (current === revision.current) onReadingChange(false)
     }
   }
 
   return (
     <fieldset
+      aria-busy={reading}
       aria-labelledby={`${id}-label`}
       className="flex min-w-0 flex-col gap-2"
     >
@@ -47,7 +62,11 @@ export function XmlInput({ label, xml, error, messages: m, onChange }: Props) {
           className="min-h-10"
           onClick={() => file.current?.click()}
         >
-          <FileText data-icon="inline-start" aria-hidden="true" />
+          {reading ? (
+            <Spinner data-icon="inline-start" aria-hidden="true" />
+          ) : (
+            <FileText data-icon="inline-start" aria-hidden="true" />
+          )}
           {m.openFile}
         </Button>
         <input
@@ -65,7 +84,7 @@ export function XmlInput({ label, xml, error, messages: m, onChange }: Props) {
       <Textarea
         id={id}
         dir="ltr"
-        className="min-h-36 resize-y font-mono text-sm sm:min-h-52"
+        className="field-sizing-fixed min-h-36 resize-y font-mono text-sm sm:min-h-52"
         placeholder={m.paste}
         spellCheck={false}
         value={xml}
@@ -73,6 +92,7 @@ export function XmlInput({ label, xml, error, messages: m, onChange }: Props) {
         aria-describedby={message ? `${id}-error` : undefined}
         onChange={(event) => {
           revision.current += 1
+          if (reading) onReadingChange(false)
           setReadError(false)
           onChange(event.currentTarget.value)
         }}

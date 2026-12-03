@@ -8,7 +8,7 @@
   "readError": "無法讀取檔案。請重試或貼上 XML。",
   "invalidXml": "XML 格式有誤。請檢查標記或開啟新的匯出檔案。",
   "invalidSitemap": "請使用 XML Sitemap 或 Sitemap 索引。",
-  "invalidLocation": "每個項目都必須包含一個非空的 <loc> 元素。",
+  "invalidLocation": "每個項目都需要一個 <loc>，其中包含一行網址。",
   "mixedTypes": "請比較兩個網址 Sitemap 或兩個 Sitemap 索引。兩個輸入必須使用相同類型。",
   "results": "Sitemap 比較",
   "pages": "網頁網址",
@@ -21,6 +21,7 @@
   "copy": "複製網址",
   "copied": "已複製",
   "copyFailed": "無法複製",
+  "same": "沒有新增、移除或重複的網址。",
   "none": "此群組沒有網址。",
   "noMatches": "沒有符合篩選條件的網址。",
   "showMore": "顯示更多"

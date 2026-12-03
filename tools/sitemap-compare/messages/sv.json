@@ -8,7 +8,7 @@
   "readError": "Det gick inte att läsa filen. Försök igen eller klistra in XML-koden.",
   "invalidXml": "XML-koden är inte välformad. Kontrollera taggarna eller öppna en ny export.",
   "invalidSitemap": "Använd en XML-sitemap eller ett sitemapindex.",
-  "invalidLocation": "Varje post behöver exakt ett <loc>-element med innehåll.",
+  "invalidLocation": "Varje post behöver exakt ett <loc>-element som innehåller en webbadress på en enda rad.",
   "mixedTypes": "Jämför två sitemaps med webbadresser eller två sitemapindex. Välj samma typ för båda.",
   "results": "Jämförelse av sitemaps",
   "pages": "Sidornas webbadresser",
@@ -21,6 +21,7 @@
   "copy": "Kopiera webbadresser",
   "copied": "Kopierat",
   "copyFailed": "Det gick inte att kopiera",
+  "same": "Inga tillagda, borttagna eller dubbla webbadresser.",
   "none": "Inga webbadresser i den här gruppen.",
   "noMatches": "Inga webbadresser matchar filtret.",
   "showMore": "Visa fler"

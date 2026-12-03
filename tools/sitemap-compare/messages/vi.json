@@ -8,7 +8,7 @@
   "readError": "Không đọc được tệp. Hãy thử lại hoặc dán XML.",
   "invalidXml": "XML không đúng định dạng. Hãy kiểm tra các thẻ hoặc mở tệp xuất mới.",
   "invalidSitemap": "Dùng sitemap XML hoặc chỉ mục sitemap.",
-  "invalidLocation": "Mỗi mục phải có đúng một phần tử <loc> chứa giá trị.",
+  "invalidLocation": "Mỗi mục cần một phần tử <loc> chứa URL trên một dòng.",
   "mixedTypes": "Chọn hai sitemap chứa URL hoặc hai chỉ mục sitemap. Hai đầu vào phải cùng loại.",
   "results": "So sánh sitemap",
   "pages": "URL trang",
@@ -21,6 +21,7 @@
   "copy": "Sao chép URL",
   "copied": "Đã sao chép",
   "copyFailed": "Không sao chép được",
+  "same": "Không có URL mới, URL bị thiếu hoặc URL trùng lặp.",
   "none": "Nhóm này không có URL nào.",
   "noMatches": "Không có URL nào khớp với bộ lọc.",
   "showMore": "Hiện thêm"

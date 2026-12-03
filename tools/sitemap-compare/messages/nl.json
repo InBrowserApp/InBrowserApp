@@ -8,7 +8,7 @@
   "readError": "Het bestand kon niet worden gelezen. Probeer het opnieuw of plak de XML.",
   "invalidXml": "De XML is ongeldig. Controleer de tags of open een nieuwe export.",
   "invalidSitemap": "Gebruik een XML-sitemap of sitemapindex.",
-  "invalidLocation": "Elk item heeft precies één niet-leeg <loc>-element nodig.",
+  "invalidLocation": "Elk item heeft precies één <loc>-element nodig met een URL op één regel.",
   "mixedTypes": "Vergelijk twee sitemaps met URL’s of twee sitemapindexen. Kies voor beide invoeren hetzelfde type.",
   "results": "Sitemapvergelijking",
   "pages": "Pagina-URL’s",
@@ -21,6 +21,7 @@
   "copy": "URL’s kopiëren",
   "copied": "Gekopieerd",
   "copyFailed": "Kopiëren is mislukt",
+  "same": "Geen toegevoegde, verwijderde of dubbele URL’s.",
   "none": "Geen URL’s in deze groep.",
   "noMatches": "Geen URL’s komen overeen met het filter.",
   "showMore": "Meer tonen"

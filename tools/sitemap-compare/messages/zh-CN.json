@@ -8,7 +8,7 @@
   "readError": "无法读取文件。请重试或粘贴 XML。",
   "invalidXml": "XML 格式有误。请检查标签或打开新的导出文件。",
   "invalidSitemap": "请使用 XML 站点地图或站点地图索引。",
-  "invalidLocation": "每个条目都必须包含一个非空的 <loc> 元素。",
+  "invalidLocation": "每个条目都需要一个 <loc>，其中包含一行网址。",
   "mixedTypes": "请对比两个网址站点地图或两个站点地图索引。两个输入必须使用相同类型。",
   "results": "站点地图对比",
   "pages": "网页网址",
@@ -21,6 +21,7 @@
   "copy": "复制网址",
   "copied": "已复制",
   "copyFailed": "无法复制",
+  "same": "没有新增、移除或重复的网址。",
   "none": "此分组中没有网址。",
   "noMatches": "没有符合筛选条件的网址。",
   "showMore": "显示更多"
