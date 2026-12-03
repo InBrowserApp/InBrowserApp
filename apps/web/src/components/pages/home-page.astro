@@ -86,15 +86,16 @@ const features = [
   <div
     class:list={[
       "flex flex-col gap-12",
-      "portrait:min-h-[calc(100svh-6rem)] max-sm:portrait:gap-[clamp(1.5rem,5svh,3rem)] sm:portrait:justify-evenly",
+      "portrait:min-h-[calc(100svh-6rem)] max-sm:portrait:gap-[clamp(1.5rem,5svh,3rem)] sm:portrait:pb-4",
       "md:landscape:min-h-[calc(100svh-7rem)]",
     ]}
   >
     <section
       class:list={[
         "flex w-full max-w-[52rem] flex-col gap-4 pt-4 sm:gap-5 sm:pt-8 lg:gap-6",
-        "max-sm:portrait:flex-1 max-sm:portrait:justify-center max-sm:portrait:pt-[clamp(1rem,4svh,2rem)] sm:portrait:pt-4",
-        "md:mx-auto md:items-center md:text-center md:landscape:flex-1 md:landscape:justify-center md:landscape:pt-0",
+        "portrait:flex-1 portrait:justify-center max-sm:portrait:pt-[clamp(1rem,4svh,2rem)]",
+        "sm:portrait:mx-auto sm:portrait:items-center sm:portrait:pt-4 sm:portrait:text-center",
+        "md:landscape:mx-auto md:landscape:flex-1 md:landscape:items-center md:landscape:justify-center md:landscape:pt-0 md:landscape:text-center",
       ]}
     >
       <h1
@@ -113,7 +114,7 @@ const features = [
       >
         {catalog.home.description}
       </p>
-      <div class="mt-2 flex w-full flex-col gap-3 sm:flex-row sm:items-center sm:gap-4 md:justify-center">
+      <div class="mt-2 flex w-full flex-col gap-3 sm:flex-row sm:items-center sm:gap-4 sm:portrait:justify-center md:landscape:justify-center">
         <div class="w-full min-w-0 sm:max-w-[32.5rem]">
           <HomeSearch
             language={language}
