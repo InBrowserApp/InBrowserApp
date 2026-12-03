@@ -96,10 +96,7 @@ export function readXliff(text: string): Translation[] {
   if (
     root?.localName !== "xliff" ||
     !/^(?:1\.2|2\.\d+)$/.test(version) ||
-    document.getElementsByTagNameNS(
-      "http://www.mozilla.org/newlayout/xml/parsererror.xml",
-      "parsererror"
-    ).length
+    document.getElementsByTagNameNS("*", "parsererror").length
   ) {
     throw new Error("Invalid XLIFF")
   }
