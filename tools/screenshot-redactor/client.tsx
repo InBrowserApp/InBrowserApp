@@ -24,7 +24,7 @@ type Screenshot = {
   covers: Cover[]
 }
 
-export function format(message: string, values: Record<string, string>) {
+function format(message: string, values: Record<string, string>) {
   return message.replace(/\{(\w+)\}/g, (_, name: string) => values[name]!)
 }
 
@@ -179,19 +179,24 @@ export default function ScreenshotRedactor({
       )}
       {active && (
         <div className="grid min-w-0 items-start gap-4 lg:grid-cols-[17rem_minmax(0,1fr)]">
-          <ToolPanelCard>
+          <ToolPanelCard className="h-auto min-w-0">
             <ToolPanelCardContent className="gap-4">
               <div className="grid gap-2">
-                <h2 className="font-semibold">{m.files}</h2>
-                <p className="text-sm text-muted-foreground" role="status">
-                  {countLabel}
-                </p>
+                <div className="flex flex-wrap items-baseline justify-between gap-x-2">
+                  <h2 className="font-semibold">{m.files}</h2>
+                  <p className="text-sm text-muted-foreground" role="status">
+                    {countLabel}
+                  </p>
+                </div>
                 <ul
                   aria-label={m.files}
-                  className="max-h-56 space-y-1 overflow-y-auto"
+                  className="flex min-w-0 gap-1 overflow-x-auto p-0.5 lg:block lg:max-h-56 lg:space-y-1 lg:overflow-y-auto"
                 >
                   {entries.map((entry) => (
-                    <li key={entry.id}>
+                    <li
+                      key={entry.id}
+                      className="w-[min(9rem,70vw)] shrink-0 lg:w-auto"
+                    >
                       <Button
                         type="button"
                         variant={entry.id === active.id ? "secondary" : "ghost"}
@@ -223,25 +228,19 @@ export default function ScreenshotRedactor({
                   disabled={Boolean(scanning)}
                   messages={m}
                 />
-                {scanning ? (
-                  <Button
-                    type="button"
-                    variant="outline"
-                    onClick={() => job.current?.abort()}
-                  >
-                    {m.cancel}
-                  </Button>
-                ) : (
-                  <Button
-                    type="button"
-                    variant="outline"
-                    disabled={!needsScan.length || exporting}
-                    onClick={() => void scan()}
-                  >
+                <Button
+                  type="button"
+                  variant="outline"
+                  disabled={!scanning && (!needsScan.length || exporting)}
+                  onClick={
+                    scanning ? () => job.current?.abort() : () => void scan()
+                  }
+                >
+                  {!scanning && (
                     <ScanText aria-hidden="true" data-icon="inline-start" />
-                    {m.scan}
-                  </Button>
-                )}
+                  )}
+                  {scanning ? m.cancel : m.scan}
+                </Button>
                 {scanning && (
                   <p role="status" className="text-xs text-muted-foreground">
                     {format(m.scanning, {

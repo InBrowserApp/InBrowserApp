@@ -55,6 +55,7 @@ export function Review({
             <Button
               type="button"
               variant="outline"
+              className="min-h-10 sm:min-h-8"
               onClick={() => {
                 setZoomKey(zoomed ? undefined : stageKey)
                 setPanKey(zoomed ? undefined : stageKey)
@@ -72,6 +73,7 @@ export function Review({
                 type="button"
                 variant={panning ? "secondary" : "outline"}
                 aria-pressed={panning}
+                className="min-h-10 sm:min-h-8"
                 onClick={() => setPanKey(panning ? undefined : stageKey)}
               >
                 <Hand aria-hidden="true" data-icon="inline-start" />
@@ -82,6 +84,7 @@ export function Review({
               type="button"
               variant={original ? "secondary" : "outline"}
               aria-pressed={original}
+              className="min-h-10 sm:min-h-8"
               disabled={covers.length === 0}
               onClick={() => setOriginalKey(original ? undefined : stageKey)}
             >
@@ -92,6 +95,7 @@ export function Review({
               type="button"
               variant="ghost"
               size="icon"
+              className="size-10 sm:size-8"
               aria-label={m.removeScreenshot}
               title={m.removeScreenshot}
               disabled={locked}
@@ -159,7 +163,7 @@ export function Review({
         </div>
         <Button
           type="button"
-          className="self-start"
+          className="min-h-10 self-start sm:min-h-8"
           disabled={reviewed || locked}
           onClick={() => {
             setOriginalKey(undefined)

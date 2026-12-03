@@ -78301,7 +78301,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       "zh-CN": {
         name: "截图批量脱敏工具",
         description:
-          "在线批量遮盖截图中的隐私信息。识别可能的邮箱、电话号码和订单号，逐张检查不透明遮盖，并打包下载 PNG。",
+          "在线给多张截图打码。识别可能的邮箱、电话号码和订单号，逐张检查不透明遮盖，再打包下载 PNG。",
       },
       "zh-TW": {
         name: "截圖批次遮蔽工具",
@@ -178620,7 +178620,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "zh-CN": {
         name: "截图批量脱敏工具",
         description:
-          "在线批量遮盖截图中的隐私信息。识别可能的邮箱、电话号码和订单号，逐张检查不透明遮盖，并打包下载 PNG。",
+          "在线给多张截图打码。识别可能的邮箱、电话号码和订单号，逐张检查不透明遮盖，再打包下载 PNG。",
       },
       "zh-TW": {
         name: "截圖批次遮蔽工具",
