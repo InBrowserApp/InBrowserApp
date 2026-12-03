@@ -89,7 +89,7 @@ describe("invoice XML", () => {
       encode(`
       <CreditNote xmlns="urn:oasis:names:specification:ubl:schema:xsd:CreditNote-2">
         <ID>001-CR</ID><DocumentCurrencyCode>GBP</DocumentCurrencyCode>
-        <PaymentMeans><PaymentDueDate>2026-12-04</PaymentDueDate></PaymentMeans>
+        <PaymentMeans><PaymentID>REM-001</PaymentID><PaymentDueDate>2026-12-04</PaymentDueDate></PaymentMeans>
         <AccountingSupplierParty><Party><PartyName><Name>Seller Ltd</Name></PartyName>
           <PartyTaxScheme><CompanyID>domestic number</CompanyID><TaxScheme><ID>FC</ID></TaxScheme></PartyTaxScheme>
         </Party></AccountingSupplierParty>
@@ -100,6 +100,7 @@ describe("invoice XML", () => {
       </CreditNote>`)
     )
     expect(invoice).toMatchObject({
+      paymentReference: "REM-001",
       creditNote: true,
       number: "001-CR",
       dueDate: "2026-12-04",
@@ -140,7 +141,7 @@ describe("invoice XML", () => {
           </r:SellerTradeParty>
           <r:BuyerTradeParty><r:Name>Käufer GbR</r:Name></r:BuyerTradeParty>
         </r:ApplicableHeaderTradeAgreement>
-        <r:ApplicableHeaderTradeSettlement><r:InvoiceCurrencyCode>USD</r:InvoiceCurrencyCode>
+        <r:ApplicableHeaderTradeSettlement><r:PaymentReference>REM-002</r:PaymentReference><r:InvoiceCurrencyCode>USD</r:InvoiceCurrencyCode>
           <r:ApplicableTradeTax><r:CalculatedAmount>13.30</r:CalculatedAmount><r:BasisAmount>70.00</r:BasisAmount>
             <r:CategoryCode>S</r:CategoryCode><r:RateApplicablePercent>19</r:RateApplicablePercent>
           </r:ApplicableTradeTax>
@@ -158,6 +159,7 @@ describe("invoice XML", () => {
       </d:SupplyChainTradeTransaction>
     </d:CrossIndustryInvoice>`
     expect(parseInvoice(encode(xml))).toEqual({
+      paymentReference: "REM-002",
       syntax: "CII",
       creditNote: true,
       number: "GT-42",
