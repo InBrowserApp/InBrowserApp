@@ -99,6 +99,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "מציג Android App Bundle",
+    slug: "android-app-bundle-viewer",
+  },
+  {
+    category: "developer",
     name: "שחזור מעקב מחסנית ב‑Android עם R8",
     slug: "android-r8-retrace",
   },

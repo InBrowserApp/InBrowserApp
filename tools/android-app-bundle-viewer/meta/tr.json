@@ -1,0 +1,4 @@
+{
+  "name": "Android App Bundle Görüntüleyici",
+  "description": "Tarayıcınızda bir Android App Bundle (.aab) açın. Google Play sürümünden önce paket adını, sürüm kodunu, SDK gereksinimlerini, modülleri ve yerel ABI’leri kontrol edin."
+}

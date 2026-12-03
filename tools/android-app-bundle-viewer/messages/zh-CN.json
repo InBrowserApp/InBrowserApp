@@ -1,0 +1,33 @@
+{
+  "open": "打开 App Bundle",
+  "replace": "更换文件",
+  "clear": "关闭文件",
+  "reader": "Android App Bundle 查看器",
+  "privacy": "应用包留在你的浏览器中。",
+  "focus": "专注查看结果",
+  "exitFocus": "退出专注模式",
+  "releaseFile": "松开以打开文件",
+  "drop": "拖放 Android App Bundle（.aab）",
+  "example": "试用示例应用包",
+  "loading": "正在读取 App Bundle…",
+  "invalid": "无法读取此 App Bundle。请选择发布构建生成的原始 .aab 文件。",
+  "summary": "基本模块清单",
+  "packageName": "软件包名称",
+  "versionName": "版本名称",
+  "versionCode": "版本代码",
+  "minSdk": "最低 SDK",
+  "targetSdk": "目标 SDK",
+  "modules": "应用包模块",
+  "module": "模块",
+  "abis": "原生 ABI",
+  "noAbis": "没有原生库",
+  "unspecified": "未指定",
+  "guide": {
+    "bundleTitle": "如何查看 Android App Bundle",
+    "bundle": "打开由 Android Studio 或构建流水线导出的 .aab 文件。查看器会读取基本模块中编译后的 AndroidManifest.xml，并列出应用包中的模块。App Bundle 是 Google Play 用来生成针对不同设备的 APK 的发布格式。如果你有 .apk 文件，请使用 APK 清单查看器。",
+    "versionTitle": "应检查哪些软件包和版本信息？",
+    "version": "将软件包名称与 Play Console 中的应用 ID 进行比较。版本名称是发布版本的标识，而版本代码是 Android 用来确定更新顺序的数字。对照发布要求检查最低和目标 SDK 值。以 @ 开头的值是清单中的资源引用。",
+    "abiTitle": "原生 ABI 显示什么？",
+    "abi": "模块列表根据打包的原生库标识架构，例如 arm64-v8a 或 x86_64。没有原生库的模块仍可能包含 Kotlin 或 Java 代码、素材或资源。Google Play 根据应用包的配置为设备选择 APK。"
+  }
+}

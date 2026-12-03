@@ -1,0 +1,33 @@
+{
+  "open": "Öppna App Bundle",
+  "replace": "Byt fil",
+  "clear": "Stäng fil",
+  "reader": "Android App Bundle-visare",
+  "privacy": "Paketet stannar i din webbläsare.",
+  "focus": "Visa resultat i fokusläge",
+  "exitFocus": "Avsluta fokusläge",
+  "releaseFile": "Släpp filen för att öppna den",
+  "drop": "Släpp en Android App Bundle (.aab)",
+  "example": "Prova ett exempelpaket",
+  "loading": "Läser App Bundle …",
+  "invalid": "Det gick inte att läsa denna App Bundle. Välj den ursprungliga .aab-filen från ditt releasebygge.",
+  "summary": "Basmanifest",
+  "packageName": "Paketnamn",
+  "versionName": "Versionsnamn",
+  "versionCode": "Versionskod",
+  "minSdk": "Lägsta SDK-nivå",
+  "targetSdk": "Mål-SDK",
+  "modules": "Paketets moduler",
+  "module": "Modul",
+  "abis": "Inbyggda ABI:er",
+  "noAbis": "Inga inbyggda bibliotek",
+  "unspecified": "Inte angivet",
+  "guide": {
+    "bundleTitle": "Hur granskar jag en Android App Bundle?",
+    "bundle": "Öppna en .aab-fil som exporterats från Android Studio eller din byggpipeline. Visaren läser den kompilerade AndroidManifest.xml från basmodulen och listar modulerna i paketet. En app bundle är det publiceringsformat som Google Play använder för att generera enhetsspecifika APK-filer. Använd APK-manifestvisare när du har en .apk-fil.",
+    "versionTitle": "Vilket paket och vilken version ska jag kontrollera?",
+    "version": "Jämför paketnamnet med applikations-ID i Play Console. Versionsnamnet är releasens etikett, medan versionskoden är det nummer Android använder för att ordna uppdateringar. Kontrollera lägsta SDK-nivå och mål-SDK mot dina releasekrav. Ett värde som börjar med @ är en resursreferens i manifestet.",
+    "abiTitle": "Vad visar de inbyggda ABI:erna?",
+    "abi": "Modullistan identifierar arkitekturer utifrån de medföljande inbyggda biblioteken, till exempel arm64-v8a eller x86_64. En modul utan inbyggda bibliotek kan fortfarande innehålla Kotlin- eller Java-kod, tillgångar eller resurser. Google Play väljer APK-filer för en enhet utifrån paketets konfiguration."
+  }
+}

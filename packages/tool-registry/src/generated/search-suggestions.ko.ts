@@ -99,6 +99,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Android App Bundle 뷰어",
+    slug: "android-app-bundle-viewer",
+  },
+  {
+    category: "developer",
     name: "Android R8 스택 트레이스 복원 도구",
     slug: "android-r8-retrace",
   },

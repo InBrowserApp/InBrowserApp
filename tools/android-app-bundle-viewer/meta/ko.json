@@ -1,0 +1,4 @@
+{
+  "name": "Android App Bundle 뷰어",
+  "description": "브라우저에서 Android App Bundle(.aab)을 여세요. Google Play에 출시하기 전에 패키지 이름, 버전 코드, SDK 요구사항, 모듈 및 네이티브 ABI를 확인할 수 있습니다."
+}

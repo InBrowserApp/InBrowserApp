@@ -1,0 +1,4 @@
+{
+  "name": "Просмотр Android App Bundle",
+  "description": "Откройте Android App Bundle (.aab) в браузере. Проверьте имя пакета, код версии, требования к SDK, модули и нативные ABI перед публикацией в Google Play."
+}

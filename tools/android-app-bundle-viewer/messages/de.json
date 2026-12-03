@@ -1,0 +1,33 @@
+{
+  "open": "App Bundle öffnen",
+  "replace": "Datei ersetzen",
+  "clear": "Datei schließen",
+  "reader": "Android-App-Bundle-Betrachter",
+  "privacy": "Das Bundle bleibt in deinem Browser.",
+  "focus": "Ergebnisse fokussieren",
+  "exitFocus": "Fokusmodus beenden",
+  "releaseFile": "Loslassen, um die Datei zu öffnen",
+  "drop": "Android App Bundle (.aab) hier ablegen",
+  "example": "Beispiel-Bundle öffnen",
+  "loading": "App Bundle wird gelesen …",
+  "invalid": "Dieses App Bundle konnte nicht gelesen werden. Wähle die ursprüngliche .aab-Datei aus deinem Release-Build.",
+  "summary": "Basismanifest",
+  "packageName": "Paketname",
+  "versionName": "Versionsname",
+  "versionCode": "Versionscode",
+  "minSdk": "Mindest-SDK",
+  "targetSdk": "Ziel-SDK",
+  "modules": "Bundle-Module",
+  "module": "Modul",
+  "abis": "Native ABIs",
+  "noAbis": "Keine nativen Bibliotheken",
+  "unspecified": "Nicht angegeben",
+  "guide": {
+    "bundleTitle": "Android App Bundle untersuchen",
+    "bundle": "Öffne eine .aab-Datei, die von Android Studio oder deiner Build-Pipeline exportiert wurde. Der Betrachter liest die kompilierte AndroidManifest.xml aus dem Basismodul und listet die Module im Bundle auf. Ein App Bundle ist das Veröffentlichungsformat, mit dem Google Play gerätespezifische APKs generiert. Verwende den APK-Manifestbetrachter, wenn du eine .apk-Datei hast.",
+    "versionTitle": "Welches Paket und welche Version sollte ich prüfen?",
+    "version": "Vergleiche den Paketnamen mit der Anwendungs-ID in der Play Console. Der Versionsname ist die Bezeichnung der Veröffentlichung; der Versionscode ist die Zahl, mit der Android Updates sortiert. Prüfe die Werte für Mindest- und Ziel-SDK anhand deiner Release-Anforderungen. Ein Wert, der mit @ beginnt, ist ein Ressourcenverweis im Manifest.",
+    "abiTitle": "Was zeigen die nativen ABIs?",
+    "abi": "Die Modulliste zeigt die Architekturen der enthaltenen nativen Bibliotheken, etwa arm64-v8a oder x86_64. Ein Modul ohne native Bibliotheken kann trotzdem Kotlin- oder Java-Code, Assets oder Ressourcen enthalten. Google Play wählt APKs für ein Gerät anhand der Bundle-Konfiguration aus."
+  }
+}

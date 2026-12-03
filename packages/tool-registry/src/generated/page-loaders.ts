@@ -30,6 +30,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "aes-encryptor": () => import("@tool/aes-encryptor/page"),
   "age-file-encryption": () => import("@tool/age-file-encryption/page"),
   "ai-image-upscaler": () => import("@tool/ai-image-upscaler/page"),
+  "android-app-bundle-viewer": () =>
+    import("@tool/android-app-bundle-viewer/page"),
   "android-r8-retrace": () => import("@tool/android-r8-retrace/page"),
   "animated-avif-converter": () => import("@tool/animated-avif-converter/page"),
   "animated-webp-maker": () => import("@tool/animated-webp-maker/page"),

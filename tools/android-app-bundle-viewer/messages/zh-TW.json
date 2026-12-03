@@ -1,0 +1,33 @@
+{
+  "open": "開啟 App Bundle",
+  "replace": "更換檔案",
+  "clear": "關閉檔案",
+  "reader": "Android App Bundle 檢視器",
+  "privacy": "應用程式套件會留在你的瀏覽器中。",
+  "focus": "專注檢視結果",
+  "exitFocus": "離開專注模式",
+  "releaseFile": "放開以開啟檔案",
+  "drop": "拖放 Android App Bundle（.aab）",
+  "example": "試用範例套件",
+  "loading": "正在讀取 App Bundle…",
+  "invalid": "無法讀取此 App Bundle。請選取發布建構產生的原始 .aab 檔案。",
+  "summary": "基本模組資訊清單",
+  "packageName": "套件名稱",
+  "versionName": "版本名稱",
+  "versionCode": "版本代碼",
+  "minSdk": "最低 SDK",
+  "targetSdk": "目標 SDK",
+  "modules": "套件模組",
+  "module": "模組",
+  "abis": "原生 ABI",
+  "noAbis": "沒有原生程式庫",
+  "unspecified": "未指定",
+  "guide": {
+    "bundleTitle": "如何檢視 Android App Bundle",
+    "bundle": "開啟由 Android Studio 或建構流程匯出的 .aab 檔案。檢視器會讀取基本模組中編譯後的 AndroidManifest.xml，並列出套件中的模組。App Bundle 是 Google Play 用來產生適用於特定裝置之 APK 的發布格式。如果你有 .apk 檔案，請使用 APK 資訊清單檢視器。",
+    "versionTitle": "應檢查哪些套件和版本資訊？",
+    "version": "將套件名稱與 Play Console 中的應用程式 ID 比較。版本名稱是發布版本的標籤，版本代碼則是 Android 用來排列更新順序的數字。依照發布需求檢查最低和目標 SDK 值。以 @ 開頭的值是資訊清單中的資源參照。",
+    "abiTitle": "原生 ABI 顯示什麼？",
+    "abi": "模組清單會根據套件中的原生程式庫識別架構，例如 arm64-v8a 或 x86_64。沒有原生程式庫的模組仍可能包含 Kotlin 或 Java 程式碼、素材或資源。Google Play 會根據套件設定為裝置選取 APK。"
+  }
+}
