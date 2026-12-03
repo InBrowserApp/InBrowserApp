@@ -1,7 +1,7 @@
 import type messages from "./messages/en.json"
 
 export type Messages = typeof messages
-export type Kind = "group" | "dataset" | "link" | "datatype"
+type Kind = "group" | "dataset" | "link" | "datatype"
 
 export type Entry = { name: string; path: string; kind: Kind }
 export type Attribute = { name: string; type: string; value: string | null }
