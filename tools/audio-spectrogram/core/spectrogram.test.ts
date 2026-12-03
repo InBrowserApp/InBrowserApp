@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest"
 
+import { createExample } from "./example"
 import {
   analyzeSpectrogram,
   frequencyAtHeight,
@@ -76,6 +77,33 @@ describe("audio spectrogram", () => {
     expect(levelAt(plot, 0, 1500)).toBeGreaterThan(-80)
     expect(levelAt(plot, 0.5, 1500)).toBe(MIN_LEVEL)
     expect(levelAt(plot, 1, 1500)).toBeGreaterThan(-80)
+  })
+
+  it("renders a one-sample recording as a single finite column", () => {
+    const plot = analyzeSpectrogram([Float32Array.of(0.5)])
+    expect(plot.duration).toBe(1 / SAMPLE_RATE)
+    expect(plot.columns).toBe(1)
+    expect(plot.levels).toHaveLength(ROWS)
+    expect(plot.levels.every(Number.isFinite)).toBe(true)
+  })
+
+  it("generates an example WAV with the hum, rising whistle and noise burst", async () => {
+    const file = createExample("example.wav")
+    expect(file.name).toBe("example.wav")
+    expect(file.type).toBe("audio/wav")
+    const bytes = new DataView(await file.arrayBuffer())
+    expect(bytes.getUint32(0)).toBe(0x52494646) // RIFF
+    expect(bytes.getUint32(24, true)).toBe(SAMPLE_RATE)
+    const samples = Float32Array.from(
+      { length: bytes.getUint32(40, true) / 2 },
+      (_, index) => bytes.getInt16(44 + index * 2, true) / 32768
+    )
+    const plot = analyzeSpectrogram([samples])
+    expect(plot.duration).toBe(8)
+    expect(levelAt(plot, 1, 60)).toBeGreaterThan(-23)
+    expect(levelAt(plot, 1, 1060)).toBeLessThan(-55)
+    expect(levelAt(plot, 4, 1060)).toBeGreaterThan(-23)
+    expect(levelAt(plot, 6.5, 3000)).toBeGreaterThan(-55)
   })
 
   it("uses the same reversible logarithmic scale for ticks and readings", () => {
