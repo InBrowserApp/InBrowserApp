@@ -34,12 +34,12 @@
   "tooLong": "Beschränken Sie {field} auf {limit} Zeichen.",
   "invalidPrice": "Verwenden Sie eine Zahl gefolgt von einem dreibuchstabigen Währungscode, z. B. 19.99 USD.",
   "missingCurrency": "Geben Sie in {field} die Währung an, z. B. 19.99 USD.",
-  "pricePrecision": "Verwende höchstens zwei Nachkommastellen. Merchant Center rundet Preise mit mehr Nachkommastellen.",
+  "pricePrecision": "Verwenden Sie höchstens zwei Nachkommastellen. Merchant Center rundet Preise mit mehr Nachkommastellen.",
   "zeroPrice": "Prüfen Sie den Preis null. Google akzeptiert ihn nur in bestimmten Fällen.",
   "invalidAvailability": "Verwenden Sie in_stock, out_of_stock, preorder oder backorder.",
   "missingAvailabilityDate": "Fügen Sie für preorder oder backorder availability_date hinzu.",
   "invalidDate": "Verwenden Sie für availability_date ein ISO-Datum, z. B. 2026-11-30T09:00:00Z.",
-  "invalidUrl": "Gib eine vollständige HTTP- oder HTTPS-URL ein. Kodiere Leerzeichen und Nicht-ASCII-Zeichen per Prozentkodierung.",
+  "invalidUrl": "Geben Sie eine vollständige HTTP- oder HTTPS-URL ein. Verwenden Sie für Leerzeichen und Nicht-ASCII-Zeichen die Prozentkodierung.",
   "saleCurrency": "Verwenden Sie für sale_price und price dieselbe Währung.",
   "saleAmount": "Setzen Sie sale_price niedriger als price."
 }
