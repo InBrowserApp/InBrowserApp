@@ -1,0 +1,4 @@
+{
+  "name": "Bestandscontrole voor lasersnijden",
+  "description": "Controleer DXF- en SVG-snijbestanden in je browser. Vind open eindpunten en dubbele lijnsegmenten, controleer de afmetingen van de tekening en schat de totale snijlengte."
+}

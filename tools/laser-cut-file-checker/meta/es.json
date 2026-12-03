@@ -1,0 +1,4 @@
+{
+  "name": "Comprobador de archivos de corte láser",
+  "description": "Inspecciona archivos DXF y SVG para corte láser. Detecta extremos abiertos y segmentos duplicados, comprueba las dimensiones y estima la longitud total de corte en tu navegador."
+}

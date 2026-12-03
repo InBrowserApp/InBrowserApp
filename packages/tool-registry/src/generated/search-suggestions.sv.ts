@@ -2013,6 +2013,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "las-laz-viewer",
   },
   {
+    category: "3d-cad",
+    name: "Filkontroll för laserskärning",
+    slug: "laser-cut-file-checker",
+  },
+  {
     category: "document",
     name: "LaTeX-förhandsgranskare",
     slug: "latex-previewer",

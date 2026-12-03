@@ -1,0 +1,4 @@
+{
+  "name": "Verifica file per il taglio laser",
+  "description": "Controlla i disegni DXF e SVG per il taglio laser. Trova estremità libere e segmenti duplicati, verifica le dimensioni e stima la lunghezza totale di taglio nel browser."
+}

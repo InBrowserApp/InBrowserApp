@@ -1,0 +1,17 @@
+{
+  "name": "@workspace/svg-drawing",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./outlines": "./src/outlines.ts",
+    "./viewport": "./src/viewport.ts"
+  },
+  "dependencies": {
+    "@workspace/svg-pdf": "workspace:*",
+    "three": "catalog:"
+  },
+  "devDependencies": {
+    "@types/three": "catalog:"
+  }
+}

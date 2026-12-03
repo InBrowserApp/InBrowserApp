@@ -1,0 +1,4 @@
+{
+  "name": "Sprawdzanie plików do cięcia laserowego",
+  "description": "Sprawdź pliki DXF i SVG do cięcia laserowego w przeglądarce. Znajdź otwarte końce i powtórzone odcinki, sprawdź wymiary rysunku i oszacuj łączną długość cięcia."
+}

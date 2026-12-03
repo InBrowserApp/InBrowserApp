@@ -1,0 +1,4 @@
+{
+  "name": "Pemeriksa File Potong Laser",
+  "description": "Periksa file potong DXF dan SVG di browser. Temukan ujung terbuka serta segmen garis ganda, periksa ukuran gambar, dan perkirakan total panjang jalur potong."
+}

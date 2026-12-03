@@ -52721,6 +52721,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["las-laz-point-cloud-thinner", "ply-viewer"],
   },
   {
+    slug: "laser-cut-file-checker",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "scissors",
+    tags: [
+      "laser cutting",
+      "dxf",
+      "svg",
+      "file checker",
+      "cut length",
+      "open contour",
+      "duplicate lines",
+      "fabrication",
+    ],
+    locales: {
+      ar: {
+        name: "مدقّق ملفات القطع بالليزر",
+        description:
+          "افحص ملفات القطع بصيغتي DXF وSVG. اكتشف النهايات المفتوحة ومقاطع الخطوط المكرّرة، وتحقّق من أبعاد الرسم، واحسب طول القطع الإجمالي تقديريًا في متصفحك.",
+      },
+      de: {
+        name: "Dateiprüfung für den Laserschnitt",
+        description:
+          "Prüfe DXF- und SVG-Dateien für den Laserschnitt. Finde offene Endpunkte und doppelte Liniensegmente, kontrolliere die Zeichnungsmaße und ermittle die ungefähre Schnittlänge im Browser.",
+      },
+      en: {
+        name: "Laser Cut File Checker",
+        description:
+          "Inspect DXF and SVG cutting files. Find open ends and duplicate line segments, check drawing dimensions, and estimate the total cut length in your browser.",
+      },
+      es: {
+        name: "Comprobador de archivos de corte láser",
+        description:
+          "Inspecciona archivos DXF y SVG para corte láser. Detecta extremos abiertos y segmentos duplicados, comprueba las dimensiones y estima la longitud total de corte en tu navegador.",
+      },
+      fr: {
+        name: "Vérificateur de fichiers de découpe laser",
+        description:
+          "Inspectez vos fichiers DXF et SVG de découpe laser. Repérez les extrémités libres et les segments en double, vérifiez les dimensions et estimez la longueur totale de découpe dans votre navigateur.",
+      },
+      he: {
+        name: "בודק קבצים לחיתוך בלייזר",
+        description:
+          "בדקו קובצי DXF ו־SVG לחיתוך. אתרו קצוות פתוחים ומקטעי קו כפולים, בדקו את מידות השרטוט וקבלו אומדן של אורך החיתוך הכולל בדפדפן.",
+      },
+      hi: {
+        name: "लेज़र कटिंग फ़ाइल चेकर",
+        description:
+          "ब्राउज़र में DXF और SVG कटिंग फ़ाइलें जाँचें। खुले सिरे और दोहराए गए रेखाखंड ढूँढें, ड्रॉइंग के आयाम जाँचें और कटिंग पथ की कुल लंबाई का अनुमान लगाएँ।",
+      },
+      id: {
+        name: "Pemeriksa File Potong Laser",
+        description:
+          "Periksa file potong DXF dan SVG di browser. Temukan ujung terbuka serta segmen garis ganda, periksa ukuran gambar, dan perkirakan total panjang jalur potong.",
+      },
+      it: {
+        name: "Verifica file per il taglio laser",
+        description:
+          "Controlla i disegni DXF e SVG per il taglio laser. Trova estremità libere e segmenti duplicati, verifica le dimensioni e stima la lunghezza totale di taglio nel browser.",
+      },
+      ja: {
+        name: "レーザーカットデータチェッカー",
+        description:
+          "DXF と SVG の切断データを確認します。未接続の端点や重複線分を見つけ、図形の寸法と推定切断総延長をブラウザーで確認できます。",
+      },
+      ko: {
+        name: "레이저 커팅 파일 검사기",
+        description:
+          "DXF 및 SVG 절단 파일에서 열린 끝점과 중복 선분을 찾고, 도면 크기를 확인하며 브라우저에서 총 절단 길이를 추정합니다.",
+      },
+      ms: {
+        name: "Penyemak Fail Pemotongan Laser",
+        description:
+          "Semak fail potong DXF dan SVG dalam pelayar. Cari hujung terbuka dan segmen garis pendua, semak dimensi lukisan dan anggar jumlah panjang laluan potong.",
+      },
+      nl: {
+        name: "Bestandscontrole voor lasersnijden",
+        description:
+          "Controleer DXF- en SVG-snijbestanden in je browser. Vind open eindpunten en dubbele lijnsegmenten, controleer de afmetingen van de tekening en schat de totale snijlengte.",
+      },
+      no: {
+        name: "Filkontroll for laserskjæring",
+        description:
+          "Kontroller DXF- og SVG-filer for laserskjæring i nettleseren. Finn åpne endepunkter og doble linjesegmenter, sjekk tegningsmålene og beregn omtrentlig samlet skjærelengde.",
+      },
+      pl: {
+        name: "Sprawdzanie plików do cięcia laserowego",
+        description:
+          "Sprawdź pliki DXF i SVG do cięcia laserowego w przeglądarce. Znajdź otwarte końce i powtórzone odcinki, sprawdź wymiary rysunku i oszacuj łączną długość cięcia.",
+      },
+      pt: {
+        name: "Verificador de arquivos para corte a laser",
+        description:
+          "Inspecione arquivos DXF e SVG para corte a laser. Encontre extremidades abertas e segmentos duplicados, confira as dimensões e estime o comprimento total de corte no navegador.",
+      },
+      ru: {
+        name: "Проверка файлов для лазерной резки",
+        description:
+          "Проверьте файлы DXF и SVG для резки. Найдите несомкнутые концы и повторяющиеся отрезки, проверьте размеры чертежа и оцените суммарную длину реза в браузере.",
+      },
+      sv: {
+        name: "Filkontroll för laserskärning",
+        description:
+          "Granska DXF- och SVG-filer för laserskärning i webbläsaren. Hitta öppna ändpunkter och dubbla linjesegment, kontrollera ritningsmåtten och uppskatta den totala skärlängden.",
+      },
+      th: {
+        name: "เครื่องมือตรวจไฟล์ตัดเลเซอร์",
+        description:
+          "ตรวจไฟล์ตัด DXF และ SVG ในเบราว์เซอร์ ค้นหาปลายเส้นที่ไม่เชื่อมกันและช่วงเส้นซ้อน ตรวจขนาดแบบ และประมาณความยาวแนวตัดรวม",
+      },
+      tr: {
+        name: "Lazer Kesim Dosyası Denetleyici",
+        description:
+          "DXF ve SVG kesim dosyalarını inceleyin. Açık uçları ve yinelenen çizgi parçalarını bulun, çizim ölçülerini kontrol edin ve toplam kesim uzunluğunu tarayıcınızda yaklaşık olarak hesaplayın.",
+      },
+      vi: {
+        name: "Kiểm tra tệp cắt laser",
+        description:
+          "Kiểm tra tệp cắt DXF và SVG trong trình duyệt. Tìm đầu mút hở và đoạn thẳng trùng nhau, kiểm tra kích thước bản vẽ và ước tính tổng chiều dài đường cắt.",
+      },
+      "zh-CN": {
+        name: "激光切割文件检查器",
+        description:
+          "检查 DXF 和 SVG 切割文件，查找开放端点和重复线段、核对图形尺寸，并在浏览器中估算切割总长度。",
+      },
+      "zh-TW": {
+        name: "雷射切割檔案檢查器",
+        description:
+          "檢查 DXF 和 SVG 切割檔案，找出開放端點和重複線段、核對圖形尺寸，並在瀏覽器中估算切割總長度。",
+      },
+    },
+    relatedGroups: ["laser-cutting"],
+    relatedTools: ["dxf-viewer", "svg-viewer", "svg-to-dxf-converter"],
+  },
+  {
     slug: "latex-previewer",
     category: "document",
     secondaryCategories: ["math"],
@@ -157372,6 +157507,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["3d-model-viewing"],
     relatedTools: ["las-laz-point-cloud-thinner", "ply-viewer"],
+  },
+  "laser-cut-file-checker": {
+    slug: "laser-cut-file-checker",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "scissors",
+    tags: [
+      "laser cutting",
+      "dxf",
+      "svg",
+      "file checker",
+      "cut length",
+      "open contour",
+      "duplicate lines",
+      "fabrication",
+    ],
+    locales: {
+      ar: {
+        name: "مدقّق ملفات القطع بالليزر",
+        description:
+          "افحص ملفات القطع بصيغتي DXF وSVG. اكتشف النهايات المفتوحة ومقاطع الخطوط المكرّرة، وتحقّق من أبعاد الرسم، واحسب طول القطع الإجمالي تقديريًا في متصفحك.",
+      },
+      de: {
+        name: "Dateiprüfung für den Laserschnitt",
+        description:
+          "Prüfe DXF- und SVG-Dateien für den Laserschnitt. Finde offene Endpunkte und doppelte Liniensegmente, kontrolliere die Zeichnungsmaße und ermittle die ungefähre Schnittlänge im Browser.",
+      },
+      en: {
+        name: "Laser Cut File Checker",
+        description:
+          "Inspect DXF and SVG cutting files. Find open ends and duplicate line segments, check drawing dimensions, and estimate the total cut length in your browser.",
+      },
+      es: {
+        name: "Comprobador de archivos de corte láser",
+        description:
+          "Inspecciona archivos DXF y SVG para corte láser. Detecta extremos abiertos y segmentos duplicados, comprueba las dimensiones y estima la longitud total de corte en tu navegador.",
+      },
+      fr: {
+        name: "Vérificateur de fichiers de découpe laser",
+        description:
+          "Inspectez vos fichiers DXF et SVG de découpe laser. Repérez les extrémités libres et les segments en double, vérifiez les dimensions et estimez la longueur totale de découpe dans votre navigateur.",
+      },
+      he: {
+        name: "בודק קבצים לחיתוך בלייזר",
+        description:
+          "בדקו קובצי DXF ו־SVG לחיתוך. אתרו קצוות פתוחים ומקטעי קו כפולים, בדקו את מידות השרטוט וקבלו אומדן של אורך החיתוך הכולל בדפדפן.",
+      },
+      hi: {
+        name: "लेज़र कटिंग फ़ाइल चेकर",
+        description:
+          "ब्राउज़र में DXF और SVG कटिंग फ़ाइलें जाँचें। खुले सिरे और दोहराए गए रेखाखंड ढूँढें, ड्रॉइंग के आयाम जाँचें और कटिंग पथ की कुल लंबाई का अनुमान लगाएँ।",
+      },
+      id: {
+        name: "Pemeriksa File Potong Laser",
+        description:
+          "Periksa file potong DXF dan SVG di browser. Temukan ujung terbuka serta segmen garis ganda, periksa ukuran gambar, dan perkirakan total panjang jalur potong.",
+      },
+      it: {
+        name: "Verifica file per il taglio laser",
+        description:
+          "Controlla i disegni DXF e SVG per il taglio laser. Trova estremità libere e segmenti duplicati, verifica le dimensioni e stima la lunghezza totale di taglio nel browser.",
+      },
+      ja: {
+        name: "レーザーカットデータチェッカー",
+        description:
+          "DXF と SVG の切断データを確認します。未接続の端点や重複線分を見つけ、図形の寸法と推定切断総延長をブラウザーで確認できます。",
+      },
+      ko: {
+        name: "레이저 커팅 파일 검사기",
+        description:
+          "DXF 및 SVG 절단 파일에서 열린 끝점과 중복 선분을 찾고, 도면 크기를 확인하며 브라우저에서 총 절단 길이를 추정합니다.",
+      },
+      ms: {
+        name: "Penyemak Fail Pemotongan Laser",
+        description:
+          "Semak fail potong DXF dan SVG dalam pelayar. Cari hujung terbuka dan segmen garis pendua, semak dimensi lukisan dan anggar jumlah panjang laluan potong.",
+      },
+      nl: {
+        name: "Bestandscontrole voor lasersnijden",
+        description:
+          "Controleer DXF- en SVG-snijbestanden in je browser. Vind open eindpunten en dubbele lijnsegmenten, controleer de afmetingen van de tekening en schat de totale snijlengte.",
+      },
+      no: {
+        name: "Filkontroll for laserskjæring",
+        description:
+          "Kontroller DXF- og SVG-filer for laserskjæring i nettleseren. Finn åpne endepunkter og doble linjesegmenter, sjekk tegningsmålene og beregn omtrentlig samlet skjærelengde.",
+      },
+      pl: {
+        name: "Sprawdzanie plików do cięcia laserowego",
+        description:
+          "Sprawdź pliki DXF i SVG do cięcia laserowego w przeglądarce. Znajdź otwarte końce i powtórzone odcinki, sprawdź wymiary rysunku i oszacuj łączną długość cięcia.",
+      },
+      pt: {
+        name: "Verificador de arquivos para corte a laser",
+        description:
+          "Inspecione arquivos DXF e SVG para corte a laser. Encontre extremidades abertas e segmentos duplicados, confira as dimensões e estime o comprimento total de corte no navegador.",
+      },
+      ru: {
+        name: "Проверка файлов для лазерной резки",
+        description:
+          "Проверьте файлы DXF и SVG для резки. Найдите несомкнутые концы и повторяющиеся отрезки, проверьте размеры чертежа и оцените суммарную длину реза в браузере.",
+      },
+      sv: {
+        name: "Filkontroll för laserskärning",
+        description:
+          "Granska DXF- och SVG-filer för laserskärning i webbläsaren. Hitta öppna ändpunkter och dubbla linjesegment, kontrollera ritningsmåtten och uppskatta den totala skärlängden.",
+      },
+      th: {
+        name: "เครื่องมือตรวจไฟล์ตัดเลเซอร์",
+        description:
+          "ตรวจไฟล์ตัด DXF และ SVG ในเบราว์เซอร์ ค้นหาปลายเส้นที่ไม่เชื่อมกันและช่วงเส้นซ้อน ตรวจขนาดแบบ และประมาณความยาวแนวตัดรวม",
+      },
+      tr: {
+        name: "Lazer Kesim Dosyası Denetleyici",
+        description:
+          "DXF ve SVG kesim dosyalarını inceleyin. Açık uçları ve yinelenen çizgi parçalarını bulun, çizim ölçülerini kontrol edin ve toplam kesim uzunluğunu tarayıcınızda yaklaşık olarak hesaplayın.",
+      },
+      vi: {
+        name: "Kiểm tra tệp cắt laser",
+        description:
+          "Kiểm tra tệp cắt DXF và SVG trong trình duyệt. Tìm đầu mút hở và đoạn thẳng trùng nhau, kiểm tra kích thước bản vẽ và ước tính tổng chiều dài đường cắt.",
+      },
+      "zh-CN": {
+        name: "激光切割文件检查器",
+        description:
+          "检查 DXF 和 SVG 切割文件，查找开放端点和重复线段、核对图形尺寸，并在浏览器中估算切割总长度。",
+      },
+      "zh-TW": {
+        name: "雷射切割檔案檢查器",
+        description:
+          "檢查 DXF 和 SVG 切割檔案，找出開放端點和重複線段、核對圖形尺寸，並在瀏覽器中估算切割總長度。",
+      },
+    },
+    relatedGroups: ["laser-cutting"],
+    relatedTools: ["dxf-viewer", "svg-viewer", "svg-to-dxf-converter"],
   },
   "latex-previewer": {
     slug: "latex-previewer",

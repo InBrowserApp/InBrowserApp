@@ -1,0 +1,4 @@
+{
+  "name": "Verificador de arquivos para corte a laser",
+  "description": "Inspecione arquivos DXF e SVG para corte a laser. Encontre extremidades abertas e segmentos duplicados, confira as dimensões e estime o comprimento total de corte no navegador."
+}

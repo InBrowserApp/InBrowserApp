@@ -2013,6 +2013,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "las-laz-viewer",
   },
   {
+    category: "3d-cad",
+    name: "Pemeriksa File Potong Laser",
+    slug: "laser-cut-file-checker",
+  },
+  {
     category: "document",
     name: "Pratinjau LaTeX",
     slug: "latex-previewer",

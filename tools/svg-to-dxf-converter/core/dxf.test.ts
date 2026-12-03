@@ -1,6 +1,6 @@
 import { expect, test } from "vitest"
 import { encodeDxf } from "./dxf"
-import { readDrawing } from "./outlines"
+import { readDrawing } from "@workspace/svg-drawing/outlines"
 
 function svg(content: string, attributes = 'width="96" height="96"') {
   return `<svg xmlns="http://www.w3.org/2000/svg" ${attributes}>${content}</svg>`

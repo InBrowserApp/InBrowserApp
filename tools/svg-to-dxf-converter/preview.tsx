@@ -1,4 +1,4 @@
-import type { Drawing } from "./core/outlines"
+import type { Drawing } from "@workspace/svg-drawing/outlines"
 
 export function OutlinePreview({
   drawing,

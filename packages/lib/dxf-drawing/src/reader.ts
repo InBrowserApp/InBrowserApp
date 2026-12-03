@@ -1,4 +1,6 @@
 import { TransformColor } from "dxf-viewer/src/ColorTransform.js"
+import { DxfFetcher } from "dxf-viewer/src/DxfFetcher.js"
+import { DxfScene } from "dxf-viewer/src/DxfScene.js"
 import { DxfWorker } from "dxf-viewer/src/DxfWorker.js"
 import { SceneReader } from "dxf-viewer/src/SceneReader.js"
 import { dxfEncoding } from "./encoding"
@@ -64,31 +66,100 @@ export async function readDrawingGeometry(file: File, fonts: string[] = []) {
         arcTessellationAngle: Math.PI / 180,
       },
     })
-    const reader = new SceneReader(scene)
-    const layers = [...reader.GetLayers()]
-    const hiddenLayers = new Set(
-      layers
-        .filter((layer) => layer.visible === false)
-        .map((layer) => layer.name)
-    )
-    function* readPrimitives({ visibleOnly = false } = {}) {
-      for (const primitive of reader.ReadPrimitives()) {
+    return sceneGeometry(scene, dxf.header?.$INSUNITS)
+  } finally {
+    URL.revokeObjectURL(url)
+  }
+}
+
+function sceneGeometry(scene: unknown, units: unknown) {
+  const reader = new SceneReader(scene)
+  const layers = [...reader.GetLayers()]
+  const hiddenLayers = new Set(
+    layers.filter((layer) => layer.visible === false).map((layer) => layer.name)
+  )
+  function* readPrimitives({ visibleOnly = false } = {}) {
+    for (const primitive of reader.ReadPrimitives()) {
+      if (
+        primitive.vertices.length &&
+        primitive.vertices.every(
+          ([x, y]) => Number.isFinite(x) && Number.isFinite(y)
+        ) &&
+        (!visibleOnly || !hiddenLayers.has(primitive.layer ?? "0"))
+      )
+        yield primitive
+    }
+  }
+
+  return {
+    layers,
+    origin: reader.GetOrigin(),
+    readPrimitives,
+    millimetersPerUnit: millimetersByUnit[Number(units)],
+  }
+}
+
+const cutEntities = new Set([
+  "LINE",
+  "POLYLINE",
+  "LWPOLYLINE",
+  "ARC",
+  "CIRCLE",
+  "ELLIPSE",
+  "SPLINE",
+  "INSERT",
+])
+
+export async function readCuttingGeometry(file: File) {
+  const encoding = dxfEncoding(await file.slice(0, 65536).text())
+  const url = URL.createObjectURL(file)
+  try {
+    const dxf = await new DxfFetcher(url, encoding).Fetch()
+    let omitted = false
+    const visited = new Set<string>()
+    type Entity = (typeof dxf.entities)[number]
+
+    function keepOutlines(entities: Entity[]): Entity[] {
+      return entities.filter((entity) => {
+        if (entity.inPaperSpace) return false
+        if (!cutEntities.has(entity.type)) {
+          omitted = true
+          return false
+        }
         if (
-          primitive.vertices.length &&
-          primitive.vertices.every(
-            ([x, y]) => Number.isFinite(x) && Number.isFinite(y)
-          ) &&
-          (!visibleOnly || !hiddenLayers.has(primitive.layer ?? "0"))
-        )
-          yield primitive
-      }
+          entity.type === "INSERT" &&
+          entity.name &&
+          !visited.has(entity.name)
+        ) {
+          visited.add(entity.name)
+          const block = dxf.blocks?.[entity.name]
+          if (block?.entities) block.entities = keepOutlines(block.entities)
+        }
+        return true
+      })
     }
 
+    dxf.entities = keepOutlines(dxf.entities)
+    const rendering = new DxfScene({
+      sceneOptions: {
+        suppressPaperSpace: true,
+        arcTessellationAngle: Math.PI / 180,
+      },
+    })
+    await rendering.Build(dxf, [])
+    const { readPrimitives, millimetersPerUnit } = sceneGeometry(
+      rendering.scene,
+      dxf.header?.$INSUNITS
+    )
+    const paths = []
+    for (const primitive of readPrimitives({ visibleOnly: true })) {
+      if (primitive.type === "POLYLINE") paths.push(primitive.vertices)
+      else omitted = true
+    }
     return {
-      layers,
-      origin: reader.GetOrigin(),
-      readPrimitives,
-      millimetersPerUnit: millimetersByUnit[Number(dxf.header?.$INSUNITS)],
+      paths,
+      millimetersPerUnit,
+      omitted: omitted || rendering.numEntitiesSkipped > 0,
     }
   } finally {
     URL.revokeObjectURL(url)

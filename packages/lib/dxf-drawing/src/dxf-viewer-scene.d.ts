@@ -44,3 +44,33 @@ declare module "dxf-viewer/src/SceneReader.js" {
     vertices: [number, number][]
   }
 }
+
+declare module "dxf-viewer/src/DxfFetcher.js" {
+  export type Entity = { type: string; name?: string; inPaperSpace?: boolean }
+  export type DxfDocument = {
+    header?: Record<string, unknown>
+    entities: Entity[]
+    blocks?: Record<string, { entities?: Entity[] }>
+  }
+
+  export class DxfFetcher {
+    constructor(url: string, encoding: string)
+    Fetch(): Promise<DxfDocument>
+  }
+}
+
+declare module "dxf-viewer/src/DxfScene.js" {
+  import type { DxfDocument } from "dxf-viewer/src/DxfFetcher.js"
+
+  export class DxfScene {
+    constructor(options: {
+      sceneOptions: {
+        suppressPaperSpace: boolean
+        arcTessellationAngle: number
+      }
+    })
+    scene: unknown
+    numEntitiesSkipped: number
+    Build(dxf: DxfDocument, fonts: (() => Promise<unknown>)[]): Promise<void>
+  }
+}
