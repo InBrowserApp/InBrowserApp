@@ -17,10 +17,10 @@ const timestamps = {
 }
 const looksTimed = /^\s*\d+:\d.*-->|-->\s*\d+:\d/
 
-function readTimestamp(value: string, vtt: boolean) {
-  if (!timestamps[vtt ? "vtt" : "srt"].test(value)) return
+function readTimestamp(value: string, vtt: boolean): number | undefined {
+  if (!timestamps[vtt ? "vtt" : "srt"].test(value)) return undefined
   const milliseconds = Math.round(parseTime(value))
-  if (Number.isSafeInteger(milliseconds)) return milliseconds
+  return Number.isSafeInteger(milliseconds) ? milliseconds : undefined
 }
 
 function timingIndex(lines: string[]) {
