@@ -63942,6 +63942,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sup-to-srt-converter",
+    language: "ar",
+  },
+  {
+    slug: "sup-to-srt-converter",
+    language: "de",
+  },
+  {
+    slug: "sup-to-srt-converter",
+    language: "en",
+  },
+  {
+    slug: "sup-to-srt-converter",
+    language: "es",
+  },
+  {
+    slug: "sup-to-srt-converter",
+    language: "fr",
+  },
+  {
+    slug: "sup-to-srt-converter",
+    language: "he",
+  },
+  {
+    slug: "sup-to-srt-converter",
+    language: "hi",
+  },
+  {
+    slug: "sup-to-srt-converter",
+    language: "id",
+  },
+  {
+    slug: "sup-to-srt-converter",
+    language: "it",
+  },
+  {
+    slug: "sup-to-srt-converter",
+    language: "ja",
+  },
+  {
+    slug: "sup-to-srt-converter",
+    language: "ko",
+  },
+  {
+    slug: "sup-to-srt-converter",
+    language: "ms",
+  },
+  {
+    slug: "sup-to-srt-converter",
+    language: "nl",
+  },
+  {
+    slug: "sup-to-srt-converter",
+    language: "no",
+  },
+  {
+    slug: "sup-to-srt-converter",
+    language: "pl",
+  },
+  {
+    slug: "sup-to-srt-converter",
+    language: "pt",
+  },
+  {
+    slug: "sup-to-srt-converter",
+    language: "ru",
+  },
+  {
+    slug: "sup-to-srt-converter",
+    language: "sv",
+  },
+  {
+    slug: "sup-to-srt-converter",
+    language: "th",
+  },
+  {
+    slug: "sup-to-srt-converter",
+    language: "tr",
+  },
+  {
+    slug: "sup-to-srt-converter",
+    language: "vi",
+  },
+  {
+    slug: "sup-to-srt-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "sup-to-srt-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "survey-sample-size-calculator",
     language: "ar",
   },

@@ -3478,6 +3478,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "SUP'tan SRT'ye Altyazı Dönüştürücü",
+    slug: "sup-to-srt-converter",
+  },
+  {
     category: "math",
     name: "Anket Örneklem Büyüklüğü Hesaplayıcı",
     slug: "survey-sample-size-calculator",

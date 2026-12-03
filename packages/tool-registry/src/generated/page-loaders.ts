@@ -876,6 +876,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "subtitle-checker": () => import("@tool/subtitle-checker/page"),
   "subtitle-converter": () => import("@tool/subtitle-converter/page"),
   "subtitle-drift-fixer": () => import("@tool/subtitle-drift-fixer/page"),
+  "sup-to-srt-converter": () => import("@tool/sup-to-srt-converter/page"),
   "survey-sample-size-calculator": () =>
     import("@tool/survey-sample-size-calculator/page"),
   "svg-optimizer": () => import("@tool/svg-optimizer/page"),

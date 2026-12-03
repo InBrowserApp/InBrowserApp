@@ -3478,6 +3478,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "Chuyển SUP sang SRT",
+    slug: "sup-to-srt-converter",
+  },
+  {
     category: "math",
     name: "Máy tính cỡ mẫu khảo sát",
     slug: "survey-sample-size-calculator",

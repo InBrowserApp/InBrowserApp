@@ -3478,6 +3478,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "SUP → SRT 자막 변환기",
+    slug: "sup-to-srt-converter",
+  },
+  {
     category: "math",
     name: "설문 표본 크기 계산기",
     slug: "survey-sample-size-calculator",

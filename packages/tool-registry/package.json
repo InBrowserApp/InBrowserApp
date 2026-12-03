@@ -702,6 +702,7 @@
     "@tool/subtitle-checker": "workspace:*",
     "@tool/subtitle-converter": "workspace:*",
     "@tool/subtitle-drift-fixer": "workspace:*",
+    "@tool/sup-to-srt-converter": "workspace:*",
     "@tool/survey-sample-size-calculator": "workspace:*",
     "@tool/svg-optimizer": "workspace:*",
     "@tool/svg-sprite-generator": "workspace:*",

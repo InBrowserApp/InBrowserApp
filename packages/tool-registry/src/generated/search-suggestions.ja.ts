@@ -3478,6 +3478,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "SUP・PGS 字幕を SRT に変換",
+    slug: "sup-to-srt-converter",
+  },
+  {
     category: "math",
     name: "アンケートのサンプルサイズ計算機",
     slug: "survey-sample-size-calculator",
