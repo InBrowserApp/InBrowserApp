@@ -1,0 +1,4 @@
+{
+  "name": "Divisor de audio por CUE",
+  "description": "Divide un álbum FLAC o WAV en pistas sin pérdida con su archivo CUE. Revisa la lista de pistas, conserva sus títulos y números y descarga cada pista por separado o todas en un ZIP. Los archivos se procesan en tu navegador."
+}

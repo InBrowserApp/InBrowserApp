@@ -219,6 +219,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "csv-to-sql-insert-converter": () =>
     import("@tool/csv-to-sql-insert-converter/page"),
   "csv-to-xlsx-converter": () => import("@tool/csv-to-xlsx-converter/page"),
+  "cue-audio-splitter": () => import("@tool/cue-audio-splitter/page"),
   "cuid2-generator": () => import("@tool/cuid2-generator/page"),
   "curl-converter": () => import("@tool/curl-converter/page"),
   "current-network-time": () => import("@tool/current-network-time/page"),

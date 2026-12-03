@@ -823,6 +823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-xlsx-converter",
   },
   {
+    category: "audio",
+    name: "Tách album FLAC và WAV bằng CUE",
+    slug: "cue-audio-splitter",
+  },
+  {
     category: "developer",
     name: "Trình tạo CUID2",
     slug: "cuid2-generator",

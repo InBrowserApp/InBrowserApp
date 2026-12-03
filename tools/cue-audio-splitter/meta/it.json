@@ -1,0 +1,4 @@
+{
+  "name": "Dividi audio con file CUE",
+  "description": "Usa il file CUE per dividere in tracce lossless un album FLAC o WAV salvato in un unico file. Controlla l’elenco, conserva titoli e numeri di traccia e scarica i brani singolarmente o in uno ZIP. I file restano nel browser."
+}

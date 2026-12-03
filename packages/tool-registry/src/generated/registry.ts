@@ -21599,6 +21599,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["xlsx-viewer", "csv-editor"],
   },
   {
+    slug: "cue-audio-splitter",
+    category: "audio",
+    icon: "list-music",
+    tags: [
+      "cue",
+      "cue sheet",
+      "flac cue splitter",
+      "wav",
+      "album",
+      "tracks",
+      "lossless",
+    ],
+    locales: {
+      ar: {
+        name: "تقسيم الصوت بملف CUE",
+        description:
+          "قسّم ألبوم FLAC أو WAV محفوظًا في ملف واحد إلى مسارات صوتية دون فقدان، باستخدام ملف CUE المطابق. راجع قائمة المسارات واحتفظ بعناوينها وأرقامها، ثم نزّلها منفردة أو في ملف ZIP. تبقى الملفات في متصفحك.",
+      },
+      de: {
+        name: "CUE-Splitter für FLAC und WAV",
+        description:
+          "Teile ein FLAC- oder WAV-Album mit seiner CUE-Datei verlustfrei in einzelne Titel auf. Prüfe die Titelliste und lade die Dateien mit Titelnamen und Titelnummern einzeln oder als ZIP herunter. Die Verarbeitung läuft lokal im Browser.",
+      },
+      en: {
+        name: "CUE Audio Splitter",
+        description:
+          "Split a single FLAC or WAV album into lossless tracks with its CUE sheet. Preview the track list, keep titles and track numbers, and download tracks individually or as a ZIP. Files stay in your browser.",
+      },
+      es: {
+        name: "Divisor de audio por CUE",
+        description:
+          "Divide un álbum FLAC o WAV en pistas sin pérdida con su archivo CUE. Revisa la lista de pistas, conserva sus títulos y números y descarga cada pista por separado o todas en un ZIP. Los archivos se procesan en tu navegador.",
+      },
+      fr: {
+        name: "Découpage audio avec un fichier CUE",
+        description:
+          "Découpez sans perte un album stocké dans un seul fichier FLAC ou WAV à l’aide du fichier CUE associé. Vérifiez la liste des pistes et téléchargez-les séparément ou en ZIP, avec leurs titres et numéros. Vos fichiers restent dans votre navigateur.",
+      },
+      he: {
+        name: "פיצול אודיו לפי קובץ CUE",
+        description:
+          "פצלו אלבום שלם מקובץ FLAC או WAV אחד לרצועות ללא אובדן נתונים, בעזרת קובץ CUE תואם. עיינו ברשימת הרצועות, שמרו על שמותיהן ומספריהן והורידו אותן בנפרד או יחד בקובץ ZIP. הקבצים נשארים בדפדפן שלכם.",
+      },
+      hi: {
+        name: "CUE ऑडियो स्प्लिटर",
+        description:
+          "CUE शीट की मदद से एक FLAC या WAV एल्बम को अलग-अलग लॉसलेस ट्रैक में बाँटें। ट्रैक सूची पहले देखें, गानों के नाम और ट्रैक नंबर बनाए रखें और ट्रैक अलग-अलग या एक ZIP में डाउनलोड करें। फ़ाइलें आपके ब्राउज़र में ही रहती हैं।",
+      },
+      id: {
+        name: "Pemisah Trek Audio CUE",
+        description:
+          "Gunakan file CUE untuk memisahkan satu file album FLAC atau WAV menjadi trek lossless. Periksa daftar trek, pertahankan judul dan nomor trek, lalu unduh satu per satu atau sekaligus dalam ZIP. Semua file tetap di browser.",
+      },
+      it: {
+        name: "Dividi audio con file CUE",
+        description:
+          "Usa il file CUE per dividere in tracce lossless un album FLAC o WAV salvato in un unico file. Controlla l’elenco, conserva titoli e numeri di traccia e scarica i brani singolarmente o in uno ZIP. I file restano nel browser.",
+      },
+      ja: {
+        name: "CUEシートで音声分割",
+        description:
+          "1つのFLAC・WAVアルバムを、対応するCUEシートに沿って曲ごとにロスレスで分割します。トラック一覧で曲名や番号を確認してから、個別ファイルまたはZIPでダウンロードできます。ファイルの処理はブラウザー内で完結します。",
+      },
+      ko: {
+        name: "CUE 오디오 분할기",
+        description:
+          "CUE 시트로 FLAC 또는 WAV 앨범 파일 하나를 트랙별로 무손실 분할하세요. 트랙 목록을 미리 확인하고 곡 제목과 트랙 번호를 유지한 채 개별 파일이나 ZIP으로 다운로드할 수 있습니다. 파일은 브라우저 안에서 처리됩니다.",
+      },
+      ms: {
+        name: "Pemisah Audio Mengikut CUE",
+        description:
+          "Gunakan fail CUE untuk memisahkan satu fail album FLAC atau WAV kepada runut berasingan tanpa kehilangan data audio. Semak senarai runut dan kekalkan tajuk serta nombor runut. Muat turun satu demi satu atau sebagai ZIP. Fail diproses dalam pelayar anda.",
+      },
+      nl: {
+        name: "Audio splitsen met CUE",
+        description:
+          "Splits een FLAC- of WAV-album met het bijbehorende CUE-bestand in losse tracks zonder kwaliteitsverlies. Bekijk de tracklijst, behoud de titels en tracknummers en download de tracks afzonderlijk of als ZIP. Je bestanden blijven in je browser.",
+      },
+      no: {
+        name: "Del lyd i spor med CUE-fil",
+        description:
+          "Bruk CUE-filen til å dele opp et helt album som er lagret i én FLAC- eller WAV-fil. Se gjennom sporlisten, behold titler og spornumre og last ned tapsfrie spor hver for seg eller samlet som ZIP. Filene blir i nettleseren.",
+      },
+      pl: {
+        name: "Podział audio według pliku CUE",
+        description:
+          "Podziel album zapisany w jednym pliku FLAC lub WAV na osobne utwory bez utraty jakości, używając pliku CUE. Sprawdź listę utworów, zachowaj ich tytuły i numery, a następnie pobierz je pojedynczo lub w archiwum ZIP. Pliki pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Dividir áudio com CUE",
+        description:
+          "Divida um álbum guardado num único ficheiro FLAC ou WAV em faixas sem perdas com o ficheiro CUE correspondente. Confira a lista e transfira as faixas individualmente ou em ZIP, com os títulos e os números originais. Os ficheiros ficam no navegador.",
+      },
+      ru: {
+        name: "Разделение аудио на треки по CUE",
+        description:
+          "Разделите альбом в одном файле FLAC или WAV на отдельные треки без потерь с помощью файла CUE. Проверьте список треков и скачайте их с названиями и номерами по отдельности или одним ZIP-архивом. Файлы обрабатываются в браузере.",
+      },
+      sv: {
+        name: "Dela upp ljud med CUE-fil",
+        description:
+          "Använd CUE-filen för att dela upp ett helt album som är sparat i en FLAC- eller WAV-fil. Granska spårlistan, behåll titlar och spårnummer och ladda ner förlustfria spår var för sig eller som ZIP. Filerna stannar i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือแยกแทร็กเสียงด้วย CUE",
+        description:
+          "แยกอัลบั้มที่อยู่ในไฟล์ FLAC หรือ WAV ไฟล์เดียวเป็นแทร็กแบบไม่สูญเสียคุณภาพเสียงด้วยไฟล์ CUE ดูรายชื่อแทร็กก่อนแยก เก็บชื่อเพลงและหมายเลขแทร็ก แล้วดาวน์โหลดทีละแทร็กหรือรวมเป็น ZIP ประมวลผลไฟล์ในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "CUE ile Kayıpsız Ses Bölme",
+        description:
+          "Tek bir FLAC veya WAV albüm dosyasını CUE dosyasını kullanarak kayıpsız parçalara ayırın. Parça listesini önizleyin, adları ve sıra numaralarını koruyun, parçaları tek tek ya da ZIP olarak indirin. Dosyalar tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Tách album FLAC và WAV bằng CUE",
+        description:
+          "Dùng tệp CUE để tách album FLAC hoặc WAV thành từng bài mà vẫn giữ nguyên chất lượng âm thanh. Xem trước danh sách bài, giữ tên và số thứ tự, rồi tải từng bài hoặc toàn bộ dưới dạng ZIP. Tệp được xử lý ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "CUE 音频无损分轨",
+        description:
+          "用配套的 CUE 文件将 FLAC 或 WAV 整轨专辑无损拆分为单曲。可预览曲目列表，保留曲名和曲序，逐首下载或打包为 ZIP。文件全程在浏览器中处理。",
+      },
+      "zh-TW": {
+        name: "CUE 音軌分割器",
+        description:
+          "利用 CUE 檔將單一 FLAC 或 WAV 專輯檔無損分割成個別曲目。先預覽曲目清單，保留曲名與曲目編號，並逐首下載或打包成 ZIP。檔案在瀏覽器內處理。",
+      },
+    },
+    relatedGroups: ["audio-file-preparation"],
+    relatedTools: [
+      "lossless-audio-converter",
+      "audio-trimmer-merger",
+      "bin-cue-viewer",
+    ],
+  },
+  {
     slug: "cuid2-generator",
     category: "developer",
     icon: "lock",
@@ -127999,6 +128136,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["spreadsheet-conversion"],
     relatedTools: ["xlsx-viewer", "csv-editor"],
+  },
+  "cue-audio-splitter": {
+    slug: "cue-audio-splitter",
+    category: "audio",
+    icon: "list-music",
+    tags: [
+      "cue",
+      "cue sheet",
+      "flac cue splitter",
+      "wav",
+      "album",
+      "tracks",
+      "lossless",
+    ],
+    locales: {
+      ar: {
+        name: "تقسيم الصوت بملف CUE",
+        description:
+          "قسّم ألبوم FLAC أو WAV محفوظًا في ملف واحد إلى مسارات صوتية دون فقدان، باستخدام ملف CUE المطابق. راجع قائمة المسارات واحتفظ بعناوينها وأرقامها، ثم نزّلها منفردة أو في ملف ZIP. تبقى الملفات في متصفحك.",
+      },
+      de: {
+        name: "CUE-Splitter für FLAC und WAV",
+        description:
+          "Teile ein FLAC- oder WAV-Album mit seiner CUE-Datei verlustfrei in einzelne Titel auf. Prüfe die Titelliste und lade die Dateien mit Titelnamen und Titelnummern einzeln oder als ZIP herunter. Die Verarbeitung läuft lokal im Browser.",
+      },
+      en: {
+        name: "CUE Audio Splitter",
+        description:
+          "Split a single FLAC or WAV album into lossless tracks with its CUE sheet. Preview the track list, keep titles and track numbers, and download tracks individually or as a ZIP. Files stay in your browser.",
+      },
+      es: {
+        name: "Divisor de audio por CUE",
+        description:
+          "Divide un álbum FLAC o WAV en pistas sin pérdida con su archivo CUE. Revisa la lista de pistas, conserva sus títulos y números y descarga cada pista por separado o todas en un ZIP. Los archivos se procesan en tu navegador.",
+      },
+      fr: {
+        name: "Découpage audio avec un fichier CUE",
+        description:
+          "Découpez sans perte un album stocké dans un seul fichier FLAC ou WAV à l’aide du fichier CUE associé. Vérifiez la liste des pistes et téléchargez-les séparément ou en ZIP, avec leurs titres et numéros. Vos fichiers restent dans votre navigateur.",
+      },
+      he: {
+        name: "פיצול אודיו לפי קובץ CUE",
+        description:
+          "פצלו אלבום שלם מקובץ FLAC או WAV אחד לרצועות ללא אובדן נתונים, בעזרת קובץ CUE תואם. עיינו ברשימת הרצועות, שמרו על שמותיהן ומספריהן והורידו אותן בנפרד או יחד בקובץ ZIP. הקבצים נשארים בדפדפן שלכם.",
+      },
+      hi: {
+        name: "CUE ऑडियो स्प्लिटर",
+        description:
+          "CUE शीट की मदद से एक FLAC या WAV एल्बम को अलग-अलग लॉसलेस ट्रैक में बाँटें। ट्रैक सूची पहले देखें, गानों के नाम और ट्रैक नंबर बनाए रखें और ट्रैक अलग-अलग या एक ZIP में डाउनलोड करें। फ़ाइलें आपके ब्राउज़र में ही रहती हैं।",
+      },
+      id: {
+        name: "Pemisah Trek Audio CUE",
+        description:
+          "Gunakan file CUE untuk memisahkan satu file album FLAC atau WAV menjadi trek lossless. Periksa daftar trek, pertahankan judul dan nomor trek, lalu unduh satu per satu atau sekaligus dalam ZIP. Semua file tetap di browser.",
+      },
+      it: {
+        name: "Dividi audio con file CUE",
+        description:
+          "Usa il file CUE per dividere in tracce lossless un album FLAC o WAV salvato in un unico file. Controlla l’elenco, conserva titoli e numeri di traccia e scarica i brani singolarmente o in uno ZIP. I file restano nel browser.",
+      },
+      ja: {
+        name: "CUEシートで音声分割",
+        description:
+          "1つのFLAC・WAVアルバムを、対応するCUEシートに沿って曲ごとにロスレスで分割します。トラック一覧で曲名や番号を確認してから、個別ファイルまたはZIPでダウンロードできます。ファイルの処理はブラウザー内で完結します。",
+      },
+      ko: {
+        name: "CUE 오디오 분할기",
+        description:
+          "CUE 시트로 FLAC 또는 WAV 앨범 파일 하나를 트랙별로 무손실 분할하세요. 트랙 목록을 미리 확인하고 곡 제목과 트랙 번호를 유지한 채 개별 파일이나 ZIP으로 다운로드할 수 있습니다. 파일은 브라우저 안에서 처리됩니다.",
+      },
+      ms: {
+        name: "Pemisah Audio Mengikut CUE",
+        description:
+          "Gunakan fail CUE untuk memisahkan satu fail album FLAC atau WAV kepada runut berasingan tanpa kehilangan data audio. Semak senarai runut dan kekalkan tajuk serta nombor runut. Muat turun satu demi satu atau sebagai ZIP. Fail diproses dalam pelayar anda.",
+      },
+      nl: {
+        name: "Audio splitsen met CUE",
+        description:
+          "Splits een FLAC- of WAV-album met het bijbehorende CUE-bestand in losse tracks zonder kwaliteitsverlies. Bekijk de tracklijst, behoud de titels en tracknummers en download de tracks afzonderlijk of als ZIP. Je bestanden blijven in je browser.",
+      },
+      no: {
+        name: "Del lyd i spor med CUE-fil",
+        description:
+          "Bruk CUE-filen til å dele opp et helt album som er lagret i én FLAC- eller WAV-fil. Se gjennom sporlisten, behold titler og spornumre og last ned tapsfrie spor hver for seg eller samlet som ZIP. Filene blir i nettleseren.",
+      },
+      pl: {
+        name: "Podział audio według pliku CUE",
+        description:
+          "Podziel album zapisany w jednym pliku FLAC lub WAV na osobne utwory bez utraty jakości, używając pliku CUE. Sprawdź listę utworów, zachowaj ich tytuły i numery, a następnie pobierz je pojedynczo lub w archiwum ZIP. Pliki pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Dividir áudio com CUE",
+        description:
+          "Divida um álbum guardado num único ficheiro FLAC ou WAV em faixas sem perdas com o ficheiro CUE correspondente. Confira a lista e transfira as faixas individualmente ou em ZIP, com os títulos e os números originais. Os ficheiros ficam no navegador.",
+      },
+      ru: {
+        name: "Разделение аудио на треки по CUE",
+        description:
+          "Разделите альбом в одном файле FLAC или WAV на отдельные треки без потерь с помощью файла CUE. Проверьте список треков и скачайте их с названиями и номерами по отдельности или одним ZIP-архивом. Файлы обрабатываются в браузере.",
+      },
+      sv: {
+        name: "Dela upp ljud med CUE-fil",
+        description:
+          "Använd CUE-filen för att dela upp ett helt album som är sparat i en FLAC- eller WAV-fil. Granska spårlistan, behåll titlar och spårnummer och ladda ner förlustfria spår var för sig eller som ZIP. Filerna stannar i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือแยกแทร็กเสียงด้วย CUE",
+        description:
+          "แยกอัลบั้มที่อยู่ในไฟล์ FLAC หรือ WAV ไฟล์เดียวเป็นแทร็กแบบไม่สูญเสียคุณภาพเสียงด้วยไฟล์ CUE ดูรายชื่อแทร็กก่อนแยก เก็บชื่อเพลงและหมายเลขแทร็ก แล้วดาวน์โหลดทีละแทร็กหรือรวมเป็น ZIP ประมวลผลไฟล์ในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "CUE ile Kayıpsız Ses Bölme",
+        description:
+          "Tek bir FLAC veya WAV albüm dosyasını CUE dosyasını kullanarak kayıpsız parçalara ayırın. Parça listesini önizleyin, adları ve sıra numaralarını koruyun, parçaları tek tek ya da ZIP olarak indirin. Dosyalar tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Tách album FLAC và WAV bằng CUE",
+        description:
+          "Dùng tệp CUE để tách album FLAC hoặc WAV thành từng bài mà vẫn giữ nguyên chất lượng âm thanh. Xem trước danh sách bài, giữ tên và số thứ tự, rồi tải từng bài hoặc toàn bộ dưới dạng ZIP. Tệp được xử lý ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "CUE 音频无损分轨",
+        description:
+          "用配套的 CUE 文件将 FLAC 或 WAV 整轨专辑无损拆分为单曲。可预览曲目列表，保留曲名和曲序，逐首下载或打包为 ZIP。文件全程在浏览器中处理。",
+      },
+      "zh-TW": {
+        name: "CUE 音軌分割器",
+        description:
+          "利用 CUE 檔將單一 FLAC 或 WAV 專輯檔無損分割成個別曲目。先預覽曲目清單，保留曲名與曲目編號，並逐首下載或打包成 ZIP。檔案在瀏覽器內處理。",
+      },
+    },
+    relatedGroups: ["audio-file-preparation"],
+    relatedTools: [
+      "lossless-audio-converter",
+      "audio-trimmer-merger",
+      "bin-cue-viewer",
+    ],
   },
   "cuid2-generator": {
     slug: "cuid2-generator",
