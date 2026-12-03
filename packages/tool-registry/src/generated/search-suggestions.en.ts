@@ -1233,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "filecoin-storage-cost-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Finger Joint Box Generator",
+    slug: "finger-joint-box-generator",
+  },
+  {
     category: "geo",
     name: "FIT Viewer & GPX Converter",
     slug: "fit-viewer",

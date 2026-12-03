@@ -317,6 +317,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/filecoin-piece-cid-calculator/page"),
   "filecoin-storage-cost-calculator": () =>
     import("@tool/filecoin-storage-cost-calculator/page"),
+  "finger-joint-box-generator": () =>
+    import("@tool/finger-joint-box-generator/page"),
   "fit-viewer": () => import("@tool/fit-viewer/page"),
   "floor-plan-measurement": () => import("@tool/floor-plan-measurement/page"),
   "focal-length-simulator": () => import("@tool/focal-length-simulator/page"),

@@ -1233,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "filecoin-storage-cost-calculator",
   },
   {
+    category: "3d-cad",
+    name: "เครื่องมือสร้างแบบกล่องเดือยนิ้ว",
+    slug: "finger-joint-box-generator",
+  },
+  {
     category: "geo",
     name: "โปรแกรมดู FIT และแปลงเป็น GPX",
     slug: "fit-viewer",

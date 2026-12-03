@@ -1,0 +1,4 @@
+{
+  "name": "Generator pudełek na wczepy proste",
+  "description": "Utwórz szablon do laserowego wycięcia pudełka na wczepy proste. Podaj wymiary zewnętrzne, grubość materiału i szerokość szczeliny cięcia, a następnie pobierz SVG lub DXF z pięcioma pasującymi elementami."
+}

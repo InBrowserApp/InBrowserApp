@@ -31722,6 +31722,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "finger-joint-box-generator",
+    category: "3d-cad",
+    icon: "box",
+    tags: [
+      "finger joint",
+      "box maker",
+      "laser cutting",
+      "box template",
+      "kerf",
+      "svg",
+      "dxf",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد قوالب الصناديق بتعشيق الأصابع",
+        description:
+          "أنشئ قالب صندوق بتعشيق الأصابع للقطع بالليزر. حدّد أبعاد الصندوق وسُمك الخامة وعرض شقّ القطع، ثم نزّل الألواح الخمسة المتعاشقة بصيغة SVG أو DXF.",
+      },
+      de: {
+        name: "Vorlagengenerator für Boxen mit Fingerzinken",
+        description:
+          "Erstelle eine Laserschnittvorlage für eine Box mit Fingerzinken. Gib Außenmaße, Materialstärke und Schnittfugenbreite ein und lade fünf passgenaue Teile als SVG oder DXF herunter.",
+      },
+      en: {
+        name: "Finger Joint Box Generator",
+        description:
+          "Create a finger joint box template for laser cutting. Set the box dimensions, material thickness, and kerf, then download five interlocking panels as SVG or DXF.",
+      },
+      es: {
+        name: "Generador de cajas con uniones dentadas",
+        description:
+          "Crea una plantilla de caja con uniones dentadas para corte láser. Define las dimensiones, el grosor del material y el ancho de corte, y descarga las cinco piezas encajables en SVG o DXF.",
+      },
+      fr: {
+        name: "Générateur de boîtes à encoches",
+        description:
+          "Créez un plan de boîte à encoches pour la découpe laser. Réglez les dimensions, l’épaisseur du matériau et la largeur de coupe, puis téléchargez les cinq panneaux à emboîter en SVG ou DXF.",
+      },
+      he: {
+        name: "מחולל תבניות לקופסאות בחיבורי שיניים",
+        description:
+          "צרו תבנית לקופסה בחיבורי שיניים לחיתוך בלייזר. הגדירו את מידות הקופסה, עובי החומר ורוחב חריץ החיתוך, והורידו חמישה לוחות שמתחברים זה לזה כקובץ SVG או DXF.",
+      },
+      hi: {
+        name: "फ़िंगर जॉइंट बॉक्स जनरेटर",
+        description:
+          "लेज़र कटिंग के लिए फ़िंगर जॉइंट बॉक्स का टेम्पलेट बनाएँ। बॉक्स के आयाम, सामग्री की मोटाई और कट की चौड़ाई तय करें, फिर आपस में फ़िट होने वाले पाँच पैनल SVG या DXF में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Pola Kotak Sambungan Jari",
+        description:
+          "Buat pola kotak sambungan jari untuk potong laser. Atur dimensi kotak, ketebalan bahan, dan lebar celah potong, lalu unduh lima panel yang saling mengunci dalam format SVG atau DXF.",
+      },
+      it: {
+        name: "Generatore di scatole con incastri a pettine",
+        description:
+          "Crea un modello di scatola con incastri a pettine per il taglio laser. Imposta dimensioni, spessore del materiale e larghezza di taglio, poi scarica i cinque pannelli da incastrare in SVG o DXF.",
+      },
+      ja: {
+        name: "指組みボックス生成ツール",
+        description:
+          "レーザーカット用の指組みボックスのテンプレートを作成します。箱の寸法、材料の厚さ、切り幅を設定し、かみ合う 5 枚のパネルを SVG または DXF でダウンロードできます。",
+      },
+      ko: {
+        name: "핑거 조인트 상자 생성기",
+        description:
+          "레이저 커팅용 핑거 조인트 상자 도안을 만듭니다. 상자 크기, 재료 두께, 절단 폭을 설정하고 서로 맞물리는 다섯 개 패널을 SVG 또는 DXF로 다운로드하세요.",
+      },
+      ms: {
+        name: "Penjana Templat Kotak Sambungan Jari",
+        description:
+          "Jana templat kotak sambungan jari untuk pemotongan laser. Tetapkan dimensi kotak, ketebalan bahan dan lebar alur potongan, kemudian muat turun lima panel saling mengunci sebagai SVG atau DXF.",
+      },
+      nl: {
+        name: "Generator voor dozen met vingerverbindingen",
+        description:
+          "Maak een lasersnijsjabloon voor een doos met vingerverbindingen. Stel de buitenmaten, materiaaldikte en snedebreedte in en download vijf in elkaar passende panelen als SVG of DXF.",
+      },
+      no: {
+        name: "Malgenerator for kasser med fingerskjøter",
+        description:
+          "Lag en mal for laserskjæring av en kasse med fingerskjøter. Angi yttermål, materialtykkelse og snittbredde, og last ned fem deler som passer sammen, som SVG eller DXF.",
+      },
+      pl: {
+        name: "Generator pudełek na wczepy proste",
+        description:
+          "Utwórz szablon do laserowego wycięcia pudełka na wczepy proste. Podaj wymiary zewnętrzne, grubość materiału i szerokość szczeliny cięcia, a następnie pobierz SVG lub DXF z pięcioma pasującymi elementami.",
+      },
+      pt: {
+        name: "Gerador de caixas com encaixes dentados",
+        description:
+          "Crie um molde de caixa com encaixes dentados para corte a laser. Defina as dimensões, a espessura do material e a largura do corte e baixe os cinco painéis de encaixe em SVG ou DXF.",
+      },
+      ru: {
+        name: "Генератор шаблонов ящиков на прямых шипах",
+        description:
+          "Создайте шаблон для лазерной резки ящика с соединениями на прямых шипах. Задайте наружные размеры, толщину материала и ширину реза, затем скачайте SVG или DXF с пятью деталями для сборки.",
+      },
+      sv: {
+        name: "Mallgenerator för lådor med fingerfogar",
+        description:
+          "Skapa en mall för laserskärning av en låda med fingerfogar. Ange yttermått, materialtjocklek och skärbredd. Ladda ned fem delar som passar ihop som SVG eller DXF.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแบบกล่องเดือยนิ้ว",
+        description:
+          "สร้างแบบกล่องเดือยนิ้วสำหรับตัดเลเซอร์ กำหนดขนาดกล่อง ความหนาวัสดุ และความกว้างรอยตัด แล้วดาวน์โหลดแบบแผ่นประกอบเข้าล็อกกันห้าแผ่นเป็น SVG หรือ DXF",
+      },
+      tr: {
+        name: "Parmak Geçmeli Kutu Şablonu Oluşturucu",
+        description:
+          "Lazer kesim için parmak geçmeli kutu şablonu oluşturun. Dış ölçüleri, malzeme kalınlığını ve kesim izi genişliğini ayarlayıp birbirine geçen beş paneli SVG veya DXF olarak indirin.",
+      },
+      vi: {
+        name: "Trình tạo mẫu hộp mộng răng lược",
+        description:
+          "Tạo mẫu hộp mộng răng lược để cắt laser. Nhập kích thước hộp, độ dày vật liệu và bề rộng khe cắt, rồi tải năm tấm ghép ở định dạng SVG hoặc DXF.",
+      },
+      "zh-CN": {
+        name: "指接盒生成器",
+        description:
+          "生成激光切割指接盒模板。设置盒子尺寸、材料厚度和切缝宽度，下载可相互嵌合的五块面板，支持 SVG 或 DXF。",
+      },
+      "zh-TW": {
+        name: "指接盒產生器",
+        description:
+          "產生雷射切割指接盒範本。設定盒子尺寸、材料厚度與切縫寬度，下載可互相嵌合的五片板件，支援 SVG 或 DXF。",
+      },
+    },
+  },
+  {
     slug: "fit-viewer",
     category: "geo",
     icon: "activity",

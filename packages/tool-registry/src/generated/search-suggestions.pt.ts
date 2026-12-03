@@ -1233,6 +1233,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "filecoin-storage-cost-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Gerador de caixas com encaixes dentados",
+    slug: "finger-joint-box-generator",
+  },
+  {
     category: "geo",
     name: "Visualizador FIT e conversor para GPX",
     slug: "fit-viewer",
