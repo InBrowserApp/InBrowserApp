@@ -1,0 +1,22 @@
+{
+  "baseline": "Folder acuan",
+  "current": "Folder terkini",
+  "chooseFolder": "Pilih folder",
+  "changeFolder": "Ganti folder",
+  "fileCount": "Jumlah file: {count}",
+  "compare": "Bandingkan folder",
+  "comparing": "Membandingkan isi file…",
+  "readError": "Ada file yang tidak dapat dibaca. Pastikan kedua folder masih tersedia, lalu pilih kembali.",
+  "folderError": "Pilih folder yang berisi file.",
+  "results": "Perubahan file",
+  "all": "Semua perubahan",
+  "added": "Ditambahkan",
+  "removed": "Dihapus",
+  "modified": "Diubah",
+  "path": "Jalur relatif",
+  "change": "Perubahan",
+  "noChanges": "Kedua folder berisi file yang sama dengan isi yang identik.",
+  "noMatches": "Tidak ada file dengan jenis perubahan ini.",
+  "download": "Unduh semua perubahan sebagai CSV",
+  "showMore": "Tampilkan lebih banyak file"
+}

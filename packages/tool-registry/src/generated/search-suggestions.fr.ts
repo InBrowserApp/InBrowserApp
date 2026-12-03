@@ -1193,6 +1193,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "focal-length-simulator",
   },
   {
+    category: "document",
+    name: "Comparaison de dossiers",
+    slug: "folder-compare",
+  },
+  {
     category: "web",
     name: "Générateur de sous-ensembles de polices",
     slug: "font-subset-generator",

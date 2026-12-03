@@ -1,0 +1,22 @@
+{
+  "baseline": "Baseline folder",
+  "current": "Current folder",
+  "chooseFolder": "Choose folder",
+  "changeFolder": "Change folder",
+  "fileCount": "Files: {count}",
+  "compare": "Compare folders",
+  "comparing": "Comparing file contents…",
+  "readError": "A file couldn’t be read. Check that both folders are still available, then select them again.",
+  "folderError": "Choose a folder that contains files.",
+  "results": "File changes",
+  "all": "All changes",
+  "added": "Added",
+  "removed": "Removed",
+  "modified": "Modified",
+  "path": "Relative path",
+  "change": "Change",
+  "noChanges": "The folders contain the same files with identical contents.",
+  "noMatches": "There are no files with this change type.",
+  "download": "Download all changes as CSV",
+  "showMore": "Show more files"
+}

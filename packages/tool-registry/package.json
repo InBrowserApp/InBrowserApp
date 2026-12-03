@@ -245,6 +245,7 @@
     "@tool/fit-viewer": "workspace:*",
     "@tool/floor-plan-measurement": "workspace:*",
     "@tool/focal-length-simulator": "workspace:*",
+    "@tool/folder-compare": "workspace:*",
     "@tool/font-subset-generator": "workspace:*",
     "@tool/font-to-woff2": "workspace:*",
     "@tool/football-tactics-board": "workspace:*",

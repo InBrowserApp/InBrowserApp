@@ -1,0 +1,22 @@
+{
+  "baseline": "Thư mục tham chiếu",
+  "current": "Thư mục hiện tại",
+  "chooseFolder": "Chọn thư mục",
+  "changeFolder": "Đổi thư mục",
+  "fileCount": "Số tệp: {count}",
+  "compare": "So sánh thư mục",
+  "comparing": "Đang so sánh nội dung tệp…",
+  "readError": "Không thể đọc một tệp. Hãy kiểm tra xem cả hai thư mục còn truy cập được không, rồi chọn lại.",
+  "folderError": "Hãy chọn một thư mục có chứa tệp.",
+  "results": "Thay đổi về tệp",
+  "all": "Tất cả thay đổi",
+  "added": "Đã thêm",
+  "removed": "Đã xóa",
+  "modified": "Đã thay đổi",
+  "path": "Đường dẫn tương đối",
+  "change": "Thay đổi",
+  "noChanges": "Hai thư mục chứa cùng các tệp và nội dung của chúng giống hệt nhau.",
+  "noMatches": "Không có tệp nào thuộc loại thay đổi này.",
+  "download": "Tải tất cả thay đổi xuống dưới dạng CSV",
+  "showMore": "Hiện thêm tệp"
+}

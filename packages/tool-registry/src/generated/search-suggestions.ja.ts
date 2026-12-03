@@ -1193,6 +1193,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "focal-length-simulator",
   },
   {
+    category: "document",
+    name: "フォルダー比較",
+    slug: "folder-compare",
+  },
+  {
     category: "web",
     name: "フォントサブセット生成ツール",
     slug: "font-subset-generator",

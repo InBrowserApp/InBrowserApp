@@ -1193,6 +1193,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "focal-length-simulator",
   },
   {
+    category: "document",
+    name: "Pembanding Folder",
+    slug: "folder-compare",
+  },
+  {
     category: "web",
     name: "Pembuat Subset Font",
     slug: "font-subset-generator",

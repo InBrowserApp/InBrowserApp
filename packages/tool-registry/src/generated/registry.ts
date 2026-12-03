@@ -31313,6 +31313,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["photography-planning"],
   },
   {
+    slug: "folder-compare",
+    category: "document",
+    icon: "arrow-left-right",
+    tags: ["folder", "directory", "compare", "diff", "backup", "files", "csv"],
+    locales: {
+      ar: {
+        name: "مقارنة المجلدات",
+        description:
+          "قارن مجلدين عبر الإنترنت بحسب مسارات الملفات ومحتواها. اعرف الملفات التي أُضيفت أو أُزيلت أو تغيّر محتواها، ونزّل قائمة الفروق بصيغة CSV.",
+      },
+      de: {
+        name: "Ordnervergleich",
+        description:
+          "Vergleichen Sie zwei Ordner online anhand von Dateipfaden und Inhalten. Ermitteln Sie hinzugefügte, entfernte und geänderte Dateien und laden Sie die Unterschiede als CSV-Datei herunter.",
+      },
+      en: {
+        name: "Folder Compare",
+        description:
+          "Compare two folders online by file path and content. See which files were added, removed, or modified, and download the differences as a CSV.",
+      },
+      es: {
+        name: "Comparación de carpetas",
+        description:
+          "Compara dos carpetas en línea por la ruta y el contenido de sus archivos. Detecta cuáles se añadieron, eliminaron o modificaron y descarga las diferencias en CSV.",
+      },
+      fr: {
+        name: "Comparaison de dossiers",
+        description:
+          "Comparez deux dossiers en ligne selon le chemin et le contenu des fichiers. Repérez les fichiers ajoutés, supprimés ou modifiés et téléchargez les différences au format CSV.",
+      },
+      he: {
+        name: "השוואת תיקיות",
+        description:
+          "השוו שתי תיקיות באינטרנט לפי נתיבי הקבצים ותוכנם. גלו אילו קבצים נוספו, הוסרו או השתנו והורידו את רשימת ההבדלים כקובץ CSV.",
+      },
+      hi: {
+        name: "फ़ोल्डर तुलना",
+        description:
+          "फ़ाइलों के पाथ और सामग्री के आधार पर दो फ़ोल्डर की ऑनलाइन तुलना करें। देखें कि कौन-सी फ़ाइलें जोड़ी गईं, हटाई गईं या बदली गईं और अंतर की सूची CSV में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembanding Folder",
+        description:
+          "Bandingkan dua folder secara online berdasarkan jalur dan isi file. Lihat file yang ditambahkan, dihapus, atau diubah, lalu unduh daftar perbedaannya sebagai CSV.",
+      },
+      it: {
+        name: "Confronto di cartelle",
+        description:
+          "Confronta due cartelle online in base al percorso e al contenuto dei file. Scopri quali file sono stati aggiunti, rimossi o modificati e scarica le differenze in formato CSV.",
+      },
+      ja: {
+        name: "フォルダー比較",
+        description:
+          "2 つのフォルダーをオンラインで比較し、ファイルのパスと内容の違いを確認できます。追加・削除・変更されたファイルの一覧を CSV でダウンロードできます。",
+      },
+      ko: {
+        name: "폴더 비교",
+        description:
+          "파일 경로와 내용을 기준으로 두 폴더를 온라인에서 비교하세요. 추가되거나 삭제되거나 변경된 파일을 확인하고, 차이 목록을 CSV로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembanding Folder",
+        description:
+          "Bandingkan dua folder dalam talian mengikut laluan dan kandungan fail. Lihat fail yang ditambah, dibuang atau diubah, kemudian muat turun senarai perbezaan dalam format CSV.",
+      },
+      nl: {
+        name: "Mappen vergelijken",
+        description:
+          "Vergelijk twee mappen online op bestandspad en inhoud. Bekijk welke bestanden zijn toegevoegd, verwijderd of gewijzigd en download de verschillen als CSV.",
+      },
+      no: {
+        name: "Sammenlign mapper",
+        description:
+          "Sammenlign to mapper på nett etter filsti og innhold. Se hvilke filer som er lagt til, fjernet eller endret, og last ned forskjellene som CSV.",
+      },
+      pl: {
+        name: "Porównywanie folderów",
+        description:
+          "Porównaj dwa foldery online według ścieżek i zawartości plików. Sprawdź, które pliki dodano, usunięto lub zmieniono, i pobierz różnice w formacie CSV.",
+      },
+      pt: {
+        name: "Comparação de pastas",
+        description:
+          "Compare duas pastas online pelo caminho e pelo conteúdo dos arquivos. Veja quais arquivos foram adicionados, removidos ou modificados e baixe as diferenças em CSV.",
+      },
+      ru: {
+        name: "Сравнение папок",
+        description:
+          "Сравните две папки онлайн по путям и содержимому файлов. Узнайте, какие файлы добавлены, удалены или изменены, и скачайте список различий в формате CSV.",
+      },
+      sv: {
+        name: "Jämför mappar",
+        description:
+          "Jämför två mappar online utifrån filsökväg och innehåll. Se vilka filer som har lagts till, tagits bort eller ändrats och ladda ner skillnaderna som CSV.",
+      },
+      th: {
+        name: "เครื่องมือเปรียบเทียบโฟลเดอร์",
+        description:
+          "เปรียบเทียบสองโฟลเดอร์ออนไลน์จากพาธและเนื้อหาไฟล์ ดูว่าไฟล์ใดถูกเพิ่ม ลบ หรือแก้ไข แล้วดาวน์โหลดรายการความแตกต่างเป็น CSV",
+      },
+      tr: {
+        name: "Klasör Karşılaştırma",
+        description:
+          "İki klasörü dosya yollarına ve içeriklerine göre çevrim içi karşılaştırın. Eklenen, kaldırılan ve değişen dosyaları görün, fark listesini CSV olarak indirin.",
+      },
+      vi: {
+        name: "Trình so sánh thư mục",
+        description:
+          "So sánh hai thư mục trực tuyến theo đường dẫn và nội dung tệp. Xem tệp nào được thêm, xóa hoặc thay đổi và tải danh sách khác biệt xuống dưới dạng CSV.",
+      },
+      "zh-CN": {
+        name: "文件夹比较",
+        description:
+          "按文件路径和内容在线比较两个文件夹。查看新增、删除或修改的文件，并将差异下载为 CSV 文件。",
+      },
+      "zh-TW": {
+        name: "資料夾比較",
+        description:
+          "依檔案路徑和內容線上比較兩個資料夾。查看新增、刪除或修改的檔案，並將差異下載為 CSV 檔案。",
+      },
+    },
+    relatedGroups: ["archive-files"],
+    relatedTools: ["text-diff", "ipfs-folder-diff"],
+  },
+  {
     slug: "font-subset-generator",
     category: "web",
     icon: "case-sensitive",
@@ -131489,6 +131614,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["photography-planning"],
+  },
+  "folder-compare": {
+    slug: "folder-compare",
+    category: "document",
+    icon: "arrow-left-right",
+    tags: ["folder", "directory", "compare", "diff", "backup", "files", "csv"],
+    locales: {
+      ar: {
+        name: "مقارنة المجلدات",
+        description:
+          "قارن مجلدين عبر الإنترنت بحسب مسارات الملفات ومحتواها. اعرف الملفات التي أُضيفت أو أُزيلت أو تغيّر محتواها، ونزّل قائمة الفروق بصيغة CSV.",
+      },
+      de: {
+        name: "Ordnervergleich",
+        description:
+          "Vergleichen Sie zwei Ordner online anhand von Dateipfaden und Inhalten. Ermitteln Sie hinzugefügte, entfernte und geänderte Dateien und laden Sie die Unterschiede als CSV-Datei herunter.",
+      },
+      en: {
+        name: "Folder Compare",
+        description:
+          "Compare two folders online by file path and content. See which files were added, removed, or modified, and download the differences as a CSV.",
+      },
+      es: {
+        name: "Comparación de carpetas",
+        description:
+          "Compara dos carpetas en línea por la ruta y el contenido de sus archivos. Detecta cuáles se añadieron, eliminaron o modificaron y descarga las diferencias en CSV.",
+      },
+      fr: {
+        name: "Comparaison de dossiers",
+        description:
+          "Comparez deux dossiers en ligne selon le chemin et le contenu des fichiers. Repérez les fichiers ajoutés, supprimés ou modifiés et téléchargez les différences au format CSV.",
+      },
+      he: {
+        name: "השוואת תיקיות",
+        description:
+          "השוו שתי תיקיות באינטרנט לפי נתיבי הקבצים ותוכנם. גלו אילו קבצים נוספו, הוסרו או השתנו והורידו את רשימת ההבדלים כקובץ CSV.",
+      },
+      hi: {
+        name: "फ़ोल्डर तुलना",
+        description:
+          "फ़ाइलों के पाथ और सामग्री के आधार पर दो फ़ोल्डर की ऑनलाइन तुलना करें। देखें कि कौन-सी फ़ाइलें जोड़ी गईं, हटाई गईं या बदली गईं और अंतर की सूची CSV में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembanding Folder",
+        description:
+          "Bandingkan dua folder secara online berdasarkan jalur dan isi file. Lihat file yang ditambahkan, dihapus, atau diubah, lalu unduh daftar perbedaannya sebagai CSV.",
+      },
+      it: {
+        name: "Confronto di cartelle",
+        description:
+          "Confronta due cartelle online in base al percorso e al contenuto dei file. Scopri quali file sono stati aggiunti, rimossi o modificati e scarica le differenze in formato CSV.",
+      },
+      ja: {
+        name: "フォルダー比較",
+        description:
+          "2 つのフォルダーをオンラインで比較し、ファイルのパスと内容の違いを確認できます。追加・削除・変更されたファイルの一覧を CSV でダウンロードできます。",
+      },
+      ko: {
+        name: "폴더 비교",
+        description:
+          "파일 경로와 내용을 기준으로 두 폴더를 온라인에서 비교하세요. 추가되거나 삭제되거나 변경된 파일을 확인하고, 차이 목록을 CSV로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembanding Folder",
+        description:
+          "Bandingkan dua folder dalam talian mengikut laluan dan kandungan fail. Lihat fail yang ditambah, dibuang atau diubah, kemudian muat turun senarai perbezaan dalam format CSV.",
+      },
+      nl: {
+        name: "Mappen vergelijken",
+        description:
+          "Vergelijk twee mappen online op bestandspad en inhoud. Bekijk welke bestanden zijn toegevoegd, verwijderd of gewijzigd en download de verschillen als CSV.",
+      },
+      no: {
+        name: "Sammenlign mapper",
+        description:
+          "Sammenlign to mapper på nett etter filsti og innhold. Se hvilke filer som er lagt til, fjernet eller endret, og last ned forskjellene som CSV.",
+      },
+      pl: {
+        name: "Porównywanie folderów",
+        description:
+          "Porównaj dwa foldery online według ścieżek i zawartości plików. Sprawdź, które pliki dodano, usunięto lub zmieniono, i pobierz różnice w formacie CSV.",
+      },
+      pt: {
+        name: "Comparação de pastas",
+        description:
+          "Compare duas pastas online pelo caminho e pelo conteúdo dos arquivos. Veja quais arquivos foram adicionados, removidos ou modificados e baixe as diferenças em CSV.",
+      },
+      ru: {
+        name: "Сравнение папок",
+        description:
+          "Сравните две папки онлайн по путям и содержимому файлов. Узнайте, какие файлы добавлены, удалены или изменены, и скачайте список различий в формате CSV.",
+      },
+      sv: {
+        name: "Jämför mappar",
+        description:
+          "Jämför två mappar online utifrån filsökväg och innehåll. Se vilka filer som har lagts till, tagits bort eller ändrats och ladda ner skillnaderna som CSV.",
+      },
+      th: {
+        name: "เครื่องมือเปรียบเทียบโฟลเดอร์",
+        description:
+          "เปรียบเทียบสองโฟลเดอร์ออนไลน์จากพาธและเนื้อหาไฟล์ ดูว่าไฟล์ใดถูกเพิ่ม ลบ หรือแก้ไข แล้วดาวน์โหลดรายการความแตกต่างเป็น CSV",
+      },
+      tr: {
+        name: "Klasör Karşılaştırma",
+        description:
+          "İki klasörü dosya yollarına ve içeriklerine göre çevrim içi karşılaştırın. Eklenen, kaldırılan ve değişen dosyaları görün, fark listesini CSV olarak indirin.",
+      },
+      vi: {
+        name: "Trình so sánh thư mục",
+        description:
+          "So sánh hai thư mục trực tuyến theo đường dẫn và nội dung tệp. Xem tệp nào được thêm, xóa hoặc thay đổi và tải danh sách khác biệt xuống dưới dạng CSV.",
+      },
+      "zh-CN": {
+        name: "文件夹比较",
+        description:
+          "按文件路径和内容在线比较两个文件夹。查看新增、删除或修改的文件，并将差异下载为 CSV 文件。",
+      },
+      "zh-TW": {
+        name: "資料夾比較",
+        description:
+          "依檔案路徑和內容線上比較兩個資料夾。查看新增、刪除或修改的檔案，並將差異下載為 CSV 檔案。",
+      },
+    },
+    relatedGroups: ["archive-files"],
+    relatedTools: ["text-diff", "ipfs-folder-diff"],
   },
   "font-subset-generator": {
     slug: "font-subset-generator",

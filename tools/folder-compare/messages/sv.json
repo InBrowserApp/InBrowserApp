@@ -1,0 +1,22 @@
+{
+  "baseline": "Referensmapp",
+  "current": "Aktuell mapp",
+  "chooseFolder": "Välj mapp",
+  "changeFolder": "Byt mapp",
+  "fileCount": "Filer: {count}",
+  "compare": "Jämför mappar",
+  "comparing": "Jämför filinnehåll …",
+  "readError": "Det gick inte att läsa en fil. Kontrollera att båda mapparna fortfarande är tillgängliga och välj dem igen.",
+  "folderError": "Välj en mapp som innehåller filer.",
+  "results": "Filändringar",
+  "all": "Alla ändringar",
+  "added": "Tillagd",
+  "removed": "Borttagen",
+  "modified": "Ändrad",
+  "path": "Relativ sökväg",
+  "change": "Ändring",
+  "noChanges": "Mapparna innehåller samma filer med identiskt innehåll.",
+  "noMatches": "Det finns inga filer med den här typen av ändring.",
+  "download": "Ladda ner alla ändringar som CSV",
+  "showMore": "Visa fler filer"
+}

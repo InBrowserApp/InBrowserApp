@@ -1,0 +1,4 @@
+{
+  "name": "Comparaison de dossiers",
+  "description": "Comparez deux dossiers en ligne selon le chemin et le contenu des fichiers. Repérez les fichiers ajoutés, supprimés ou modifiés et téléchargez les différences au format CSV."
+}

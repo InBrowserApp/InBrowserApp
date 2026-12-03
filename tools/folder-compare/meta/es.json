@@ -1,0 +1,4 @@
+{
+  "name": "Comparación de carpetas",
+  "description": "Compara dos carpetas en línea por la ruta y el contenido de sus archivos. Detecta cuáles se añadieron, eliminaron o modificaron y descarga las diferencias en CSV."
+}

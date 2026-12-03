@@ -21898,6 +21898,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "folder-compare",
+    language: "ar",
+  },
+  {
+    slug: "folder-compare",
+    language: "de",
+  },
+  {
+    slug: "folder-compare",
+    language: "en",
+  },
+  {
+    slug: "folder-compare",
+    language: "es",
+  },
+  {
+    slug: "folder-compare",
+    language: "fr",
+  },
+  {
+    slug: "folder-compare",
+    language: "he",
+  },
+  {
+    slug: "folder-compare",
+    language: "hi",
+  },
+  {
+    slug: "folder-compare",
+    language: "id",
+  },
+  {
+    slug: "folder-compare",
+    language: "it",
+  },
+  {
+    slug: "folder-compare",
+    language: "ja",
+  },
+  {
+    slug: "folder-compare",
+    language: "ko",
+  },
+  {
+    slug: "folder-compare",
+    language: "ms",
+  },
+  {
+    slug: "folder-compare",
+    language: "nl",
+  },
+  {
+    slug: "folder-compare",
+    language: "no",
+  },
+  {
+    slug: "folder-compare",
+    language: "pl",
+  },
+  {
+    slug: "folder-compare",
+    language: "pt",
+  },
+  {
+    slug: "folder-compare",
+    language: "ru",
+  },
+  {
+    slug: "folder-compare",
+    language: "sv",
+  },
+  {
+    slug: "folder-compare",
+    language: "th",
+  },
+  {
+    slug: "folder-compare",
+    language: "tr",
+  },
+  {
+    slug: "folder-compare",
+    language: "vi",
+  },
+  {
+    slug: "folder-compare",
+    language: "zh-CN",
+  },
+  {
+    slug: "folder-compare",
+    language: "zh-TW",
+  },
+  {
     slug: "font-subset-generator",
     language: "ar",
   },

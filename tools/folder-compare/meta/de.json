@@ -1,0 +1,4 @@
+{
+  "name": "Ordnervergleich",
+  "description": "Vergleichen Sie zwei Ordner online anhand von Dateipfaden und Inhalten. Ermitteln Sie hinzugefügte, entfernte und geänderte Dateien und laden Sie die Unterschiede als CSV-Datei herunter."
+}
