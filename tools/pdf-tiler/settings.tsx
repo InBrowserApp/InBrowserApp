@@ -11,7 +11,7 @@ import type { Settings } from "./core/layout"
 import type { Messages } from "./messages"
 
 export const selectClass =
-  "h-9 w-full rounded-md border border-input bg-background px-2.5 text-sm shadow-xs focus-visible:border-ring focus-visible:ring-2 focus-visible:ring-ring/50 focus-visible:outline-none disabled:opacity-50"
+  "h-9 rounded-md border border-input bg-background px-2.5 text-sm shadow-xs focus-visible:border-ring focus-visible:ring-2 focus-visible:ring-ring/50 focus-visible:outline-none disabled:opacity-50"
 
 export function PrintSettings({
   messages,
@@ -47,7 +47,7 @@ export function PrintSettings({
             <Label htmlFor={`${id}-paper`}>{messages.paper}</Label>
             <select
               id={`${id}-paper`}
-              className={selectClass}
+              className={`${selectClass} w-full`}
               value={settings.paper}
               onChange={(event) =>
                 update("paper", event.currentTarget.value as Settings["paper"])
@@ -83,7 +83,7 @@ export function PrintSettings({
               </Label>
               <select
                 id={`${id}-orientation`}
-                className={selectClass}
+                className={`${selectClass} w-full`}
                 value={settings.orientation}
                 onChange={(event) =>
                   update(

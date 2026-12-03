@@ -47,10 +47,12 @@ export function AssemblyPreview({
         </h2>
         {pages.length > 1 && (
           <div className="flex items-center gap-2">
-            <Label htmlFor={id}>{messages.previewPage}</Label>
+            <Label htmlFor={id} className="shrink-0">
+              {messages.previewPage}
+            </Label>
             <select
               id={id}
-              className={`${selectClass} w-auto`}
+              className={`${selectClass} min-w-16`}
               value={pageIndex}
               onChange={(event) =>
                 onPageChange(Number(event.currentTarget.value))
