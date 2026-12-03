@@ -86,7 +86,7 @@ export default function PdfFormsToExcel({
         <ToolPanelCard>
           <ToolPanelCardContent className="gap-3">
             <ul
-              className="max-h-44 divide-y overflow-auto rounded-md border"
+              className="max-h-64 divide-y overflow-auto rounded-md border sm:max-h-56"
               aria-label={filesLabel}
             >
               {entries.map((entry) => (
@@ -102,7 +102,7 @@ export default function PdfFormsToExcel({
                     <span className="min-w-0 flex-1 basis-36 font-medium wrap-anywhere">
                       <bdi>{entry.name}</bdi>
                     </span>
-                    <span className="basis-36 text-muted-foreground">
+                    <span className="basis-36 text-muted-foreground sm:basis-52">
                       {m[entry.state]}
                     </span>
                   </div>
