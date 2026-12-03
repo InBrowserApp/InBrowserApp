@@ -1,6 +1,6 @@
 ## Afloop en netto PDF-formaat controleren vóór het drukken
 
-Open een PDF voor drukwerk en stel de minimale afloop in volgens de specificaties van je drukker. De tool controleert alle vier de zijden van elke pagina en vergelijkt de breedte en hoogte na het snijden met pagina 1. Kies **Toon te controleren pagina’s** om afwijkende formaten, ontbrekende drukvakken en zijden met te weinig afloop te vinden. Selecteer een pagina om de maten en een schema van de paginavakken te zien. De PDF blijft in je browser.
+Open een PDF voor drukwerk en stel de minimale afloop in volgens de specificaties van je drukker. De tool controleert alle vier de zijden van elke pagina en vergelijkt de breedte en hoogte na het snijden met die van de eerste pagina met meetbare paginavakken. Kies **Toon te controleren pagina’s** om afwijkende formaten, ontbrekende drukvakken en zijden met te weinig afloop te vinden. Selecteer een pagina om de maten en een schema van de paginavakken te zien. De PDF blijft in je browser.
 
 ## Wat betekenen de paginavakken in een PDF?
 

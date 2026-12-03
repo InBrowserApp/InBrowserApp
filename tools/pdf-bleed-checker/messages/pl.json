@@ -27,7 +27,7 @@
   "missingTrim": "Nie ustawiono pola TrimBox.",
   "missingBleed": "Nie ustawiono pola BleedBox.",
   "shortBleed": "Przy co najmniej jednej krawędzi spad jest mniejszy niż wymagane minimum.",
-  "differentSize": "Format netto różni się od formatu strony 1.",
+  "differentSize": "Format netto różni się od formatu strony {page}.",
   "outsideMedia": "Jedno z pól druku wykracza poza MediaBox.",
   "outsideBleed": "Pole BleedBox nie obejmuje całego pola TrimBox.",
   "invalidBox": "Co najmniej jedno pole strony lub skala strony jest nieprawidłowa.",

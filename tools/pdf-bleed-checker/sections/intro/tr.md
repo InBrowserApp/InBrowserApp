@@ -1,6 +1,6 @@
 ## Baskıdan önce PDF’nin taşma payını ve kesim boyutunu kontrol edin
 
-Baskıya göndereceğiniz PDF’yi açın ve matbaanızın istediği en az taşma payını girin. Araç her sayfanın dört kenarını kontrol eder ve kesim sonrası enini ve boyunu 1. sayfayla karşılaştırır. Boyut farklarını, tanımsız baskı kutularını ve taşma payı yetersiz kenarları bulmak için **İncelenecek sayfaları göster** seçeneğini açın. Bir sayfayı seçerek ölçülerini ve kutu şemasını görebilirsiniz. PDF tarayıcınızda kalır.
+Baskıya göndereceğiniz PDF’yi açın ve matbaanızın istediği en az taşma payını girin. Araç her sayfanın dört kenarını kontrol eder ve kesim sonrası enini ve boyunu kutuları ölçülebilen ilk sayfanın ölçüleriyle karşılaştırır. Boyut farklarını, tanımsız baskı kutularını ve taşma payı yetersiz kenarları bulmak için **İncelenecek sayfaları göster** seçeneğini açın. Bir sayfayı seçerek ölçülerini ve kutu şemasını görebilirsiniz. PDF tarayıcınızda kalır.
 
 ## PDF sayfa kutuları neyi gösterir?
 

@@ -27,7 +27,7 @@
   "missingTrim": "TrimBox er ikke angitt.",
   "missingBleed": "BleedBox er ikke angitt.",
   "shortBleed": "Utfallet er under minimum langs minst én kant.",
-  "differentSize": "Nettoformatet avviker fra side 1.",
+  "differentSize": "Nettoformatet avviker fra side {page}.",
   "outsideMedia": "En boks for trykk strekker seg utenfor MediaBox.",
   "outsideBleed": "TrimBox ligger delvis utenfor BleedBox.",
   "invalidBox": "En sideboks eller sideskala er ugyldig.",

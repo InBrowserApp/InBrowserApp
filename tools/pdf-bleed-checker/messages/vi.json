@@ -27,7 +27,7 @@
   "missingTrim": "Chưa thiết lập TrimBox.",
   "missingBleed": "Chưa thiết lập BleedBox.",
   "shortBleed": "Ít nhất một cạnh có độ tràn lề dưới mức tối thiểu.",
-  "differentSize": "Khổ thành phẩm khác với trang 1.",
+  "differentSize": "Khổ thành phẩm khác với trang {page}.",
   "outsideMedia": "Có khung in vượt ra ngoài MediaBox.",
   "outsideBleed": "BleedBox không bao hết TrimBox.",
   "invalidBox": "Có khung trang hoặc tỷ lệ trang không hợp lệ.",

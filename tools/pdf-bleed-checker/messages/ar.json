@@ -27,7 +27,7 @@
   "missingTrim": "إطار القص (TrimBox) غير محدد.",
   "missingBleed": "إطار الهامش الزائد (BleedBox) غير محدد.",
   "shortBleed": "الهامش الزائد أقل من الحد الأدنى على جانب واحد على الأقل.",
-  "differentSize": "المقاس بعد القص يختلف عن مقاس الصفحة الأولى.",
+  "differentSize": "المقاس بعد القص يختلف عن مقاس الصفحة {page}.",
   "outsideMedia": "يمتد أحد حدود الطباعة خارج MediaBox.",
   "outsideBleed": "إطار القص TrimBox غير محاط بالكامل بإطار BleedBox.",
   "invalidBox": "أحد حدود الصفحة أو مقياسها غير صالح.",

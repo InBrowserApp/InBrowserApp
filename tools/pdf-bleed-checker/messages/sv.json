@@ -27,7 +27,7 @@
   "missingTrim": "TrimBox saknas.",
   "missingBleed": "BleedBox saknas.",
   "shortBleed": "Utfallet är mindre än minimikravet längs minst en kant.",
-  "differentSize": "Slutformatet skiljer sig från sida 1.",
+  "differentSize": "Slutformatet skiljer sig från sida {page}.",
   "outsideMedia": "En ruta för tryck sträcker sig utanför MediaBox.",
   "outsideBleed": "TrimBox ryms inte i BleedBox.",
   "invalidBox": "En sidruta eller sidskala är ogiltig.",

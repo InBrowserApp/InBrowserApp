@@ -1,6 +1,6 @@
 ## Periksa bleed dan ukuran jadi PDF sebelum mencetak
 
-Buka PDF siap cetak dan tetapkan bleed minimum sesuai dengan spesifikasi percetakan. Alat ini memeriksa keempat sisi setiap halaman serta membandingkan lebar dan tinggi ukuran jadi dengan halaman 1. Aktifkan **Tampilkan halaman yang perlu diperiksa** untuk menemukan ukuran yang berbeda, kotak cetak yang belum ditentukan, atau sisi yang kurang dari batas minimum bleed. Pilih halaman untuk melihat hasil pengukuran dan diagram kotaknya. File PDF tetap berada di browser Anda.
+Buka PDF siap cetak dan tetapkan bleed minimum sesuai dengan spesifikasi percetakan. Alat ini memeriksa keempat sisi setiap halaman serta membandingkan lebar dan tinggi ukuran jadi dengan halaman pertama yang kotaknya dapat diukur. Aktifkan **Tampilkan halaman yang perlu diperiksa** untuk menemukan ukuran yang berbeda, kotak cetak yang belum ditentukan, atau sisi yang kurang dari batas minimum bleed. Pilih halaman untuk melihat hasil pengukuran dan diagram kotaknya. File PDF tetap berada di browser Anda.
 
 ## Arti kotak halaman PDF
 

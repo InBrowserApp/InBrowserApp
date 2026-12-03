@@ -27,7 +27,7 @@
   "missingTrim": "TrimBox is undefined.",
   "missingBleed": "BleedBox is undefined.",
   "shortBleed": "Bleed is below the minimum on at least one side.",
-  "differentSize": "Finished size differs from page 1.",
+  "differentSize": "Finished size differs from page {page}.",
   "outsideMedia": "A print box extends outside MediaBox.",
   "outsideBleed": "BleedBox does not contain TrimBox.",
   "invalidBox": "A page box or page scale is invalid.",

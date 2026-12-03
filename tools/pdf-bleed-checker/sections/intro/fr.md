@@ -1,6 +1,6 @@
 ## Vérifier le fond perdu et le format fini du PDF avant impression
 
-Ouvrez un PDF destiné à l’impression et définissez le fond perdu minimum selon les consignes de votre imprimeur. L’outil vérifie les quatre bords de chaque page et compare la largeur et la hauteur du format fini à celles de la page 1. Activez **Afficher les pages à vérifier** pour repérer les formats différents, les cadres d’impression non définis ou les bords dont le fond perdu est insuffisant. Sélectionnez une page pour voir ses mesures et le schéma des cadres. Le PDF reste dans votre navigateur.
+Ouvrez un PDF destiné à l’impression et définissez le fond perdu minimum selon les consignes de votre imprimeur. L’outil vérifie les quatre bords de chaque page et compare la largeur et la hauteur du format fini à celles de la première page dont les cadres sont mesurables. Activez **Afficher les pages à vérifier** pour repérer les formats différents, les cadres d’impression non définis ou les bords dont le fond perdu est insuffisant. Sélectionnez une page pour voir ses mesures et le schéma des cadres. Le PDF reste dans votre navigateur.
 
 ## Signification des cadres de page PDF
 

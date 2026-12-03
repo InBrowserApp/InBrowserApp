@@ -1,7 +1,7 @@
 import { PDFDocument, PDFName, PDFNumber } from "pdf-lib"
 import { describe, expect, it } from "vitest"
 
-import { mmPerInch, pageFindings } from "./measurements"
+import { EncryptedPrintPdfError, mmPerInch, pageFindings } from "./measurements"
 import { createExamplePdf, inspectPdf } from "./pdf"
 
 const mmPerPoint = mmPerInch / 72
@@ -18,6 +18,28 @@ describe("PDF bleed and trim measurements", () => {
       ["differentSize"],
     ])
     expect(pageFindings(pages[1]!, reference, 1)).toEqual([])
+  })
+
+  it("flags a bleed measurement just below the selected minimum", async () => {
+    const document = await PDFDocument.create()
+    const page = document.addPage([100, 100])
+    page.setTrimBox(10, 10, 80, 80)
+    page.setBleedBox(0, 0, 100, 90 + (2.992 * 72) / mmPerInch)
+
+    const [checkedPage] = await inspectPdf(await document.save())
+    expect(pageFindings(checkedPage!, undefined, 3)).toEqual(["shortBleed"])
+  })
+
+  it("identifies an encrypted file before inspecting its pages", async () => {
+    const document = await PDFDocument.create()
+    document.addPage()
+    document.context.trailerInfo.Encrypt = document.context.register(
+      document.context.obj({ Filter: "Standard" })
+    )
+
+    await expect(inspectPdf(await document.save())).rejects.toBeInstanceOf(
+      EncryptedPrintPdfError
+    )
   })
 
   it("assigns physical dimensions and edge names after clockwise rotation", async () => {

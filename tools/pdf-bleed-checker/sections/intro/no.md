@@ -1,6 +1,6 @@
 ## Sjekk utfall og nettoformat i PDF-en før trykk
 
-Åpne en PDF til trykk og angi minste utfall etter trykkeriets krav. Verktøyet kontrollerer alle fire kantene på hver side og sammenligner sidens ferdige bredde og høyde med side 1. Slå på **Vis sider som bør sjekkes** for å finne sider med avvikende format, manglende bokser for trykk eller kanter med for lite utfall. Velg en side for å se målene og en skisse av boksene. PDF-filen blir værende i nettleseren.
+Åpne en PDF til trykk og angi minste utfall etter trykkeriets krav. Verktøyet kontrollerer alle fire kantene på hver side og sammenligner sidens ferdige bredde og høyde med målene på den første siden med målbare sidebokser. Slå på **Vis sider som bør sjekkes** for å finne sider med avvikende format, manglende bokser for trykk eller kanter med for lite utfall. Velg en side for å se målene og en skisse av boksene. PDF-filen blir værende i nettleseren.
 
 ## Hva betyr sideboksene i en PDF?
 

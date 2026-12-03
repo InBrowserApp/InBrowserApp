@@ -27,7 +27,7 @@
   "missingTrim": "La TrimBox n’est pas définie.",
   "missingBleed": "La BleedBox n’est pas définie.",
   "shortBleed": "Le fond perdu est inférieur au minimum sur au moins un bord.",
-  "differentSize": "Le format fini diffère de celui de la page 1.",
+  "differentSize": "Le format fini diffère de celui de la page {page}.",
   "outsideMedia": "Un cadre d’impression dépasse la MediaBox.",
   "outsideBleed": "La BleedBox ne contient pas la TrimBox.",
   "invalidBox": "Un cadre de page ou l’échelle de page est invalide.",

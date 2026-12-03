@@ -1,6 +1,6 @@
 ## Kontrollera PDF-filens utfall och slutformat före tryck
 
-Öppna en PDF för tryck och ange minsta utfall enligt tryckeriets specifikationer. Verktyget mäter utfallet längs alla fyra kanter på varje sida och jämför slutformatets bredd och höjd med sida 1. Slå på **Visa sidor att granska** för att hitta avvikande format, sidor där rutor för tryck saknas och kanter med för litet utfall. Välj en sida för att se måtten och en skiss över rutorna. PDF-filen stannar i webbläsaren.
+Öppna en PDF för tryck och ange minsta utfall enligt tryckeriets specifikationer. Verktyget mäter utfallet längs alla fyra kanter på varje sida och jämför slutformatets bredd och höjd med måtten på den första sidan med mätbara sidrutor. Slå på **Visa sidor att granska** för att hitta avvikande format, sidor där rutor för tryck saknas och kanter med för litet utfall. Välj en sida för att se måtten och en skiss över rutorna. PDF-filen stannar i webbläsaren.
 
 ## Vad betyder sidrutorna i en PDF?
 

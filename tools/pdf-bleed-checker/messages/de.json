@@ -27,7 +27,7 @@
   "missingTrim": "TrimBox ist nicht definiert.",
   "missingBleed": "BleedBox ist nicht definiert.",
   "shortBleed": "Der Beschnitt liegt an mindestens einer Seite unter dem Mindestwert.",
-  "differentSize": "Das Endformat weicht von Seite 1 ab.",
+  "differentSize": "Das Endformat weicht von Seite {page} ab.",
   "outsideMedia": "Ein Druckrahmen reicht über die MediaBox hinaus.",
   "outsideBleed": "Die BleedBox enthält die TrimBox nicht vollständig.",
   "invalidBox": "Ein Seitenrahmen oder der Seitenmaßstab ist ungültig.",

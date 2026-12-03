@@ -27,7 +27,7 @@
   "missingTrim": "ไม่ได้กำหนด TrimBox",
   "missingBleed": "ไม่ได้กำหนด BleedBox",
   "shortBleed": "มีอย่างน้อยหนึ่งด้านที่ระยะตัดตกต่ำกว่าค่าขั้นต่ำ",
-  "differentSize": "ขนาดงานหลังตัดต่างจากหน้า 1",
+  "differentSize": "ขนาดงานหลังตัดต่างจากหน้า {page}",
   "outsideMedia": "กรอบสำหรับงานพิมพ์ยื่นออกนอก MediaBox",
   "outsideBleed": "BleedBox ครอบ TrimBox ไม่ครบ",
   "invalidBox": "กรอบหน้าหรือมาตราส่วนหน้าไม่ถูกต้อง",

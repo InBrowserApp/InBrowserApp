@@ -27,7 +27,7 @@
   "missingTrim": "TrimBoxが未定義です。",
   "missingBleed": "BleedBoxが未定義です。",
   "shortBleed": "少なくとも一辺の塗り足しが最小値を下回っています。",
-  "differentSize": "仕上がりサイズが1ページ目と異なります。",
+  "differentSize": "仕上がりサイズが{page}ページ目と異なります。",
   "outsideMedia": "印刷用ボックスがMediaBoxの外にはみ出しています。",
   "outsideBleed": "BleedBoxがTrimBoxを包含していません。",
   "invalidBox": "ページボックスまたはページ倍率が無効です。",

@@ -1,6 +1,6 @@
 ## Semak bleed dan saiz siap PDF sebelum mencetak
 
-Buka PDF untuk cetakan dan tetapkan bleed minimum mengikut spesifikasi kedai cetak. Alat ini menyemak keempat-empat sisi setiap halaman dan membandingkan lebar serta tinggi saiz siap dengan halaman 1. Hidupkan **Papar halaman yang perlu disemak** untuk mencari halaman dengan saiz berbeza, kotak cetak yang belum ditetapkan atau sisi yang kurang daripada bleed minimum. Pilih satu halaman untuk melihat ukuran dan rajah kotaknya. Fail PDF kekal dalam pelayar anda.
+Buka PDF untuk cetakan dan tetapkan bleed minimum mengikut spesifikasi kedai cetak. Alat ini menyemak keempat-empat sisi setiap halaman dan membandingkan lebar serta tinggi saiz siap dengan halaman pertama yang kotaknya boleh diukur. Hidupkan **Papar halaman yang perlu disemak** untuk mencari halaman dengan saiz berbeza, kotak cetak yang belum ditetapkan atau sisi yang kurang daripada bleed minimum. Pilih satu halaman untuk melihat ukuran dan rajah kotaknya. Fail PDF kekal dalam pelayar anda.
 
 ## Maksud kotak halaman PDF
 

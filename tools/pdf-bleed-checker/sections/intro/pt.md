@@ -1,6 +1,6 @@
 ## Confira a sangria e o tamanho final do PDF antes de imprimir
 
-Abra um PDF de impressão e informe a sangria mínima exigida pela gráfica. A ferramenta verifica os quatro lados de cada página e compara sua largura e altura finais com as da página 1. Ative **Mostrar páginas para revisar** para achar páginas com tamanhos diferentes, caixas de impressão sem definição ou sangria insuficiente em algum lado. Selecione uma página para ver as medidas e o esquema das caixas. O PDF é processado no navegador.
+Abra um PDF de impressão e informe a sangria mínima exigida pela gráfica. A ferramenta verifica os quatro lados de cada página e compara sua largura e altura finais com as da primeira página cujas caixas podem ser medidas. Ative **Mostrar páginas para revisar** para achar páginas com tamanhos diferentes, caixas de impressão sem definição ou sangria insuficiente em algum lado. Selecione uma página para ver as medidas e o esquema das caixas. O PDF é processado no navegador.
 
 ## O que significam as caixas de página do PDF
 

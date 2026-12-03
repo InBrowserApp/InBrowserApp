@@ -1,6 +1,6 @@
 ## Comprueba el sangrado y el tamaño final de un PDF antes de imprimir
 
-Abre un PDF de impresión y ajusta el sangrado mínimo según las especificaciones de tu imprenta. La herramienta comprueba los cuatro lados de cada página y compara su ancho y alto finales con los de la página 1. Activa **Mostrar páginas por revisar** para localizar tamaños distintos, cuadros de impresión sin definir o lados con sangrado insuficiente. Selecciona una página para ver sus medidas y el esquema de sus cuadros. El PDF se procesa en tu navegador.
+Abre un PDF de impresión y ajusta el sangrado mínimo según las especificaciones de tu imprenta. La herramienta comprueba los cuatro lados de cada página y compara su ancho y alto finales con los de la primera página cuyos cuadros se pueden medir. Activa **Mostrar páginas por revisar** para localizar tamaños distintos, cuadros de impresión sin definir o lados con sangrado insuficiente. Selecciona una página para ver sus medidas y el esquema de sus cuadros. El PDF se procesa en tu navegador.
 
 ## Qué significan los cuadros de página del PDF
 

@@ -27,7 +27,7 @@
   "missingTrim": "未定义 TrimBox。",
   "missingBleed": "未定义 BleedBox。",
   "shortBleed": "至少一边的出血小于最小值。",
-  "differentSize": "成品尺寸与第 1 页不同。",
+  "differentSize": "成品尺寸与第 {page} 页不同。",
   "outsideMedia": "印刷框超出 MediaBox。",
   "outsideBleed": "BleedBox 未包含 TrimBox。",
   "invalidBox": "页面框或页面缩放比例无效。",

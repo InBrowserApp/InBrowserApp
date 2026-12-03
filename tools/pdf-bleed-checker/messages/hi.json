@@ -27,7 +27,7 @@
   "missingTrim": "TrimBox तय नहीं है।",
   "missingBleed": "BleedBox तय नहीं है।",
   "shortBleed": "कम से कम एक किनारे पर ब्लीड न्यूनतम माप से कम है।",
-  "differentSize": "कटाई के बाद का आकार पहले पेज से अलग है।",
+  "differentSize": "कटाई के बाद का आकार पेज {page} से अलग है।",
   "outsideMedia": "एक प्रिंट बॉक्स MediaBox की सीमा से बाहर है।",
   "outsideBleed": "TrimBox पूरी तरह BleedBox के अंदर नहीं है।",
   "invalidBox": "कोई पेज बॉक्स या पेज का स्केल अमान्य है।",

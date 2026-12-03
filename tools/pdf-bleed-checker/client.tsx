@@ -9,7 +9,7 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { Check, FileText, TriangleAlert } from "@workspace/ui/icons"
 import { cn } from "@workspace/ui/lib/utils"
 
-import { mmPerInch, pageFindings } from "./measurements"
+import { EncryptedPrintPdfError, mmPerInch, pageFindings } from "./measurements"
 import { PagePreview } from "./preview"
 
 import type { CheckedPage, Rectangle } from "./measurements"
@@ -30,8 +30,8 @@ export default function PdfBleedChecker({
   messages: typeof Messages
   language: string
 }) {
-  const requestId = useRef(0)
   const id = useId()
+  const requestId = useRef(0)
   const [pdf, setPdf] = useState<LoadedPdf>()
   const [pending, setPending] = useState("")
   const [error, setError] = useState("")
@@ -40,16 +40,15 @@ export default function PdfBleedChecker({
   const [selectedPage, selectPage] = useState(1)
   const [reviewOnly, setReviewOnly] = useState(false)
 
-  async function read(
-    name: string,
-    bytes: () => Promise<ArrayBuffer | Uint8Array>
-  ) {
+  async function read(file?: File) {
     const run = ++requestId.current
+    const name = file?.name ?? messages.exampleFile
     setPending(name)
     setError("")
     try {
-      const { inspectPdf } = await import("./pdf")
-      const pages = await inspectPdf(await bytes())
+      const { createExamplePdf, inspectPdf } = await import("./pdf")
+      const bytes = file ? await file.arrayBuffer() : await createExamplePdf()
+      const pages = await inspectPdf(bytes)
       if (run !== requestId.current) return
       setPdf({ name, pages })
       selectPage(1)
@@ -57,7 +56,7 @@ export default function PdfBleedChecker({
     } catch (cause) {
       if (run !== requestId.current) return
       setError(
-        cause instanceof Error && cause.name === "EncryptedPDFError"
+        cause instanceof EncryptedPrintPdfError
           ? messages.encrypted
           : messages.invalid
       )
@@ -77,9 +76,17 @@ export default function PdfBleedChecker({
   const dimension = ({ width, height }: Rectangle) =>
     `${number.format(width / scale)} × ${measure(height)}`
 
-  const rows = (pdf?.pages ?? []).map((page) => ({
+  const pages = pdf?.pages ?? []
+  const reference = pages.find(({ boxes }) => boxes !== null)
+  const differentSize = messages.differentSize.replace(
+    "{page}",
+    wholeNumber.format(reference?.number ?? 1)
+  )
+  const rows = pages.map((page) => ({
     page,
-    findings: pageFindings(page, pdf?.pages[0]?.boxes?.TrimBox, minimum),
+    findings: pageFindings(page, reference?.boxes?.TrimBox, minimum).map(
+      (key) => (key === "differentSize" ? differentSize : messages[key])
+    ),
   }))
   const flaggedRows = rows.filter(({ findings }) => findings.length > 0)
   const visibleRows = reviewOnly && flaggedRows.length > 0 ? flaggedRows : rows
@@ -101,12 +108,9 @@ export default function PdfBleedChecker({
         }}
         example={{
           label: messages.example,
-          onClick: () =>
-            void read(messages.exampleFile, async () =>
-              (await import("./pdf")).createExamplePdf()
-            ),
+          onClick: () => void read(),
         }}
-        onFile={(file) => void read(file.name, () => file.arrayBuffer())}
+        onFile={(file) => void read(file)}
       />
       {pending && (
         <p role="status" className="px-1 text-sm text-muted-foreground">
@@ -126,14 +130,12 @@ export default function PdfBleedChecker({
         <ToolPanelCard>
           <ToolPanelCardContent className="gap-4">
             <div className="flex flex-wrap items-end gap-x-4 gap-y-3 border-b pb-4">
-              <label
-                htmlFor={`${id}-minimum`}
-                className="grid gap-1.5 text-sm font-medium"
-              >
-                {messages.minimum}
+              <div className="grid gap-1.5 text-sm font-medium">
+                <label htmlFor={`${id}-minimum`}>{messages.minimum}</label>
                 <div className="flex items-center gap-2">
                   <Input
                     id={`${id}-minimum`}
+                    aria-describedby={`${id}-minimum-unit`}
                     type="number"
                     inputMode="decimal"
                     min={0}
@@ -147,16 +149,16 @@ export default function PdfBleedChecker({
                       if (Number(minimumInput) < 0) setMinimumInput("0")
                     }}
                   />
-                  <bdi className="font-normal text-muted-foreground">
+                  <bdi
+                    id={`${id}-minimum-unit`}
+                    className="font-normal text-muted-foreground"
+                  >
                     {unit}
                   </bdi>
                 </div>
-              </label>
-              <label
-                htmlFor={`${id}-unit`}
-                className="grid gap-1.5 text-sm font-medium"
-              >
-                {messages.units}
+              </div>
+              <div className="grid gap-1.5 text-sm font-medium">
+                <label htmlFor={`${id}-unit`}>{messages.units}</label>
                 <select
                   id={`${id}-unit`}
                   className="h-9 min-w-0 rounded-md border border-input bg-background px-2 text-sm font-normal outline-none focus-visible:ring-2 focus-visible:ring-ring"
@@ -168,7 +170,7 @@ export default function PdfBleedChecker({
                     if (minimumInput !== "") {
                       const nextScale = nextUnit === "in" ? mmPerInch : 1
                       setMinimumInput(
-                        String(Number((minimum / nextScale).toFixed(6)))
+                        String(Number((minimum / nextScale).toFixed(10)))
                       )
                     }
                   }}
@@ -176,7 +178,7 @@ export default function PdfBleedChecker({
                   <option value="mm">{messages.millimeters}</option>
                   <option value="in">{messages.inches}</option>
                 </select>
-              </label>
+              </div>
             </div>
             <div className="grid min-w-0 gap-5 md:grid-cols-[minmax(12rem,1fr)_minmax(0,1.35fr)]">
               <div className="grid min-w-0 content-start gap-2">
@@ -229,9 +231,7 @@ export default function PdfBleedChecker({
                             <TriangleAlert
                               className="size-4 shrink-0 text-amber-700 dark:text-amber-400"
                               role="img"
-                              aria-label={findings
-                                .map((key) => messages[key])
-                                .join(" ")}
+                              aria-label={findings.join(" ")}
                             />
                           ) : (
                             <Check
@@ -270,6 +270,7 @@ export default function PdfBleedChecker({
                     messages={messages}
                     dimension={dimension}
                     measure={measure}
+                    minimum={minimum}
                   />
                 </section>
               )}

@@ -1,13 +1,8 @@
 import { TriangleAlert } from "@workspace/ui/icons"
 
-import { boxNames, sides } from "./measurements"
+import { boxNames, isBelowBleed, sides } from "./measurements"
 
-import type {
-  CheckedPage,
-  Finding,
-  PageMeasurement,
-  Rectangle,
-} from "./measurements"
+import type { CheckedPage, PageMeasurement, Rectangle } from "./measurements"
 import type Messages from "./messages/en.json"
 
 const boxStyles = {
@@ -25,7 +20,6 @@ function BoxDiagram({ boxes }: { boxes: PageMeasurement["boxes"] }) {
   const height =
     Math.max(...rectangles.map(({ y, height }) => y + height)) - minY
   const scale = Math.min(210 / width, 200 / height)
-  const percent = (value: number, total: number) => `${(100 * value) / total}%`
 
   return (
     <div
@@ -45,10 +39,10 @@ function BoxDiagram({ boxes }: { boxes: PageMeasurement["boxes"] }) {
               key={name}
               className={`absolute border-2 ${boxStyles[name]}`}
               style={{
-                left: percent(box.x - minX, width),
-                top: percent(box.y - minY, height),
-                width: percent(box.width, width),
-                height: percent(box.height, height),
+                left: (box.x - minX) * scale,
+                top: (box.y - minY) * scale,
+                width: box.width * scale,
+                height: box.height * scale,
               }}
             />
           )
@@ -64,36 +58,69 @@ export function PagePreview({
   messages,
   dimension,
   measure,
+  minimum,
 }: {
   page: CheckedPage
-  findings: Finding[]
+  findings: string[]
   messages: typeof Messages
   dimension: (box: Rectangle) => string
   measure: (value: number) => string
+  minimum: number
 }) {
+  const { boxes } = page
+  const definedBleed = boxes?.BleedBox.defined && boxes.TrimBox.defined
+
   return (
     <div className="grid min-w-0 content-start gap-4">
       {findings.length > 0 && (
         <ul className="grid gap-1.5 rounded-lg border bg-muted/25 px-3 py-2.5 text-sm">
-          {findings.map((key) => (
-            <li key={key} className="flex items-start gap-2">
+          {findings.map((finding) => (
+            <li key={finding} className="flex items-start gap-2">
               <TriangleAlert
                 aria-hidden="true"
                 className="mt-0.5 size-4 shrink-0 text-amber-700 dark:text-amber-400"
               />
-              {messages[key]}
+              {finding}
             </li>
           ))}
         </ul>
       )}
-      {page.boxes && (
+      {boxes && (
         <>
           <div>
+            <h3 className="mb-2 text-sm font-medium">{messages.bleed}</h3>
+            <dl className="grid grid-cols-2 divide-y overflow-hidden rounded-lg border text-sm sm:grid-cols-4 sm:divide-y-0">
+              {sides.map((side) => {
+                const margin = page.bleed[side]
+                const short = definedBleed && isBelowBleed(margin, minimum)
+                return (
+                  <div key={side} className="grid min-w-0 gap-1 px-3 py-2.5">
+                    <dt className="wrap-anywhere text-muted-foreground">
+                      {messages[side]}
+                    </dt>
+                    <dd
+                      className={
+                        short
+                          ? "font-semibold text-amber-700 tabular-nums dark:text-amber-400"
+                          : "font-medium tabular-nums"
+                      }
+                    >
+                      <bdi>{measure(margin)}</bdi>
+                    </dd>
+                  </div>
+                )
+              })}
+            </dl>
+            <p className="mt-2 text-xs text-muted-foreground">
+              {messages.bleedHint}
+            </p>
+          </div>
+          <div>
             <h3 className="mb-2 text-sm font-medium">{messages.pageBoxes}</h3>
-            <BoxDiagram boxes={page.boxes} />
+            <BoxDiagram boxes={boxes} />
             <dl className="mt-2 text-sm">
               {boxNames.map((name) => {
-                const box = page.boxes[name]
+                const box = boxes[name]
                 return (
                   <div
                     key={name}
@@ -118,24 +145,6 @@ export function PagePreview({
                 )
               })}
             </dl>
-          </div>
-          <div>
-            <h3 className="mb-2 text-sm font-medium">{messages.bleed}</h3>
-            <dl className="grid grid-cols-2 divide-y overflow-hidden rounded-lg border text-sm sm:grid-cols-4 sm:divide-y-0">
-              {sides.map((side) => (
-                <div key={side} className="grid min-w-0 gap-1 px-3 py-2.5">
-                  <dt className="wrap-anywhere text-muted-foreground">
-                    {messages[side]}
-                  </dt>
-                  <dd className="font-medium tabular-nums">
-                    <bdi>{measure(page.bleed[side])}</bdi>
-                  </dd>
-                </div>
-              ))}
-            </dl>
-            <p className="mt-2 text-xs text-muted-foreground">
-              {messages.bleedHint}
-            </p>
           </div>
         </>
       )}

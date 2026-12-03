@@ -1,6 +1,6 @@
 ## Verifica abbondanza e formato finito del PDF prima della stampa
 
-Apri un PDF di stampa e imposta l’abbondanza minima richiesta dalla tipografia. Lo strumento controlla tutti e quattro i lati di ogni pagina e ne confronta larghezza e altezza a rifilo con quelle della pagina 1. Attiva **Mostra le pagine da verificare** per trovare formati diversi, riquadri di stampa non definiti o lati con abbondanza insufficiente. Seleziona una pagina per vederne le misure e lo schema dei riquadri. Il PDF rimane nel browser.
+Apri un PDF di stampa e imposta l’abbondanza minima richiesta dalla tipografia. Lo strumento controlla tutti e quattro i lati di ogni pagina e ne confronta larghezza e altezza a rifilo con quelle della prima pagina con riquadri misurabili. Attiva **Mostra le pagine da verificare** per trovare formati diversi, riquadri di stampa non definiti o lati con abbondanza insufficiente. Seleziona una pagina per vederne le misure e lo schema dei riquadri. Il PDF rimane nel browser.
 
 ## Cosa indicano i riquadri di pagina del PDF
 

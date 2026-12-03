@@ -1,6 +1,6 @@
 ## Kiểm tra vùng tràn lề và khổ thành phẩm PDF trước khi in
 
-Mở PDF dùng để in rồi đặt độ tràn lề tối thiểu theo yêu cầu của nhà in. Công cụ kiểm tra cả bốn cạnh của từng trang, đồng thời đối chiếu chiều rộng và chiều cao thành phẩm với trang 1. Bật **Chỉ hiện trang cần kiểm tra** để tìm những trang khác khổ, thiếu khung in hoặc có cạnh không đủ tràn lề. Chọn một trang để xem số đo và sơ đồ các khung. Tệp PDF được xử lý ngay trong trình duyệt.
+Mở PDF dùng để in rồi đặt độ tràn lề tối thiểu theo yêu cầu của nhà in. Công cụ kiểm tra cả bốn cạnh của từng trang, đồng thời đối chiếu chiều rộng và chiều cao thành phẩm với trang đầu tiên có thể đo được các khung. Bật **Chỉ hiện trang cần kiểm tra** để tìm những trang khác khổ, thiếu khung in hoặc có cạnh không đủ tràn lề. Chọn một trang để xem số đo và sơ đồ các khung. Tệp PDF được xử lý ngay trong trình duyệt.
 
 ## Ý nghĩa của các khung trang PDF
 

@@ -27,7 +27,7 @@
   "missingTrim": "TrimBox tanımlanmamış.",
   "missingBleed": "BleedBox tanımlanmamış.",
   "shortBleed": "En az bir kenarda taşma payı yetersiz.",
-  "differentSize": "Kesim boyutu 1. sayfadan farklı.",
+  "differentSize": "Kesim boyutu {page}. sayfadan farklı.",
   "outsideMedia": "Bir baskı kutusu MediaBox sınırlarının dışına çıkıyor.",
   "outsideBleed": "BleedBox, TrimBox’ın tamamını kapsamıyor.",
   "invalidBox": "Bir sayfa kutusu veya sayfa ölçeği geçersiz.",

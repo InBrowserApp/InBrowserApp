@@ -27,7 +27,7 @@
   "missingTrim": "Рамка TrimBox не задана.",
   "missingBleed": "Рамка BleedBox не задана.",
   "shortBleed": "Как минимум с одной стороны вылет меньше заданного минимума.",
-  "differentSize": "Обрезной формат отличается от страницы 1.",
+  "differentSize": "Обрезной формат отличается от страницы {page}.",
   "outsideMedia": "Одна из печатных рамок выходит за границы MediaBox.",
   "outsideBleed": "Рамка BleedBox не охватывает TrimBox.",
   "invalidBox": "Некорректная рамка страницы или масштаб.",

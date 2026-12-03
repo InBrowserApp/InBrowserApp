@@ -1,6 +1,6 @@
 ## PDF-Beschnitt und Endformat vor dem Druck prüfen
 
-Öffne ein Druck-PDF und lege den Mindestbeschnitt nach den Vorgaben deiner Druckerei fest. Das Tool prüft alle vier Seiten jeder Seite und vergleicht Breite und Höhe des Endformats mit Seite 1. Aktiviere **Zu prüfende Seiten anzeigen**, um abweichende Formate, nicht definierte Druckrahmen oder Seitenränder unter dem Mindestwert zu finden. Wähle eine Seite aus, um ihre Maße und ein Rahmendiagramm zu sehen. Das PDF bleibt in deinem Browser.
+Öffne ein Druck-PDF und lege den Mindestbeschnitt nach den Vorgaben deiner Druckerei fest. Das Tool prüft alle vier Seiten jeder Seite und vergleicht Breite und Höhe des Endformats mit der ersten Seite, deren Rahmen messbar sind. Aktiviere **Zu prüfende Seiten anzeigen**, um abweichende Formate, nicht definierte Druckrahmen oder Seitenränder unter dem Mindestwert zu finden. Wähle eine Seite aus, um ihre Maße und ein Rahmendiagramm zu sehen. Das PDF bleibt in deinem Browser.
 
 ## Was die PDF-Seitenrahmen bedeuten
 

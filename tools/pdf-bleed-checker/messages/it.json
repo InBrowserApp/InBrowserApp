@@ -27,7 +27,7 @@
   "missingTrim": "TrimBox non definito.",
   "missingBleed": "BleedBox non definito.",
   "shortBleed": "L’abbondanza è inferiore al minimo su almeno un lato.",
-  "differentSize": "Il formato finito è diverso da quello della pagina 1.",
+  "differentSize": "Il formato finito è diverso da quello della pagina {page}.",
   "outsideMedia": "Un riquadro di stampa oltrepassa il MediaBox.",
   "outsideBleed": "Il BleedBox non contiene per intero il TrimBox.",
   "invalidBox": "La pagina contiene un riquadro o un valore di scala non valido.",

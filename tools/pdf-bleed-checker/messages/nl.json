@@ -27,7 +27,7 @@
   "missingTrim": "Er is geen TrimBox ingesteld.",
   "missingBleed": "Er is geen BleedBox ingesteld.",
   "shortBleed": "De afloop is aan minstens één zijde kleiner dan het minimum.",
-  "differentSize": "Het netto formaat wijkt af van pagina 1.",
+  "differentSize": "Het netto formaat wijkt af van pagina {page}.",
   "outsideMedia": "Een drukvak valt deels buiten de MediaBox.",
   "outsideBleed": "De TrimBox valt deels buiten de BleedBox.",
   "invalidBox": "Een paginavak of paginaschaal is ongeldig.",

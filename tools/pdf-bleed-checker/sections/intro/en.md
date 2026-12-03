@@ -1,6 +1,6 @@
 ## Check PDF bleed and finished size before printing
 
-Open a print PDF and set the minimum bleed from your printer's specifications. The tool checks all four sides of each page and compares its finished width and height with page 1. Turn on **Show pages to review** to find mismatched sizes, undefined print boxes, or sides that fall below the minimum. Select a page to see its measurements and box diagram. The PDF stays in your browser.
+Open a print PDF and set the minimum bleed from your printer's specifications. The tool checks all four sides of each page and compares its finished width and height with the first page whose boxes can be measured. Turn on **Show pages to review** to find mismatched sizes, undefined print boxes, or sides that fall below the minimum. Select a page to see its measurements and box diagram. The PDF stays in your browser.
 
 ## What the PDF page boxes mean
 

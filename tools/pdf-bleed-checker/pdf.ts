@@ -1,6 +1,6 @@
 import { PDFArray, PDFDocument, PDFName, PDFNumber } from "pdf-lib"
 
-import { getMargins, mmPerInch } from "./measurements"
+import { EncryptedPrintPdfError, getMargins, mmPerInch } from "./measurements"
 
 import type { PDFObject, PDFPage } from "pdf-lib"
 import type { CheckedPage, PageBox } from "./measurements"
@@ -37,12 +37,14 @@ function toPageBox(
 ): PageBox {
   const [l, b, r, t] = edges
   // Rotate into the view's coordinate system, where x grows right and y down.
-  const [x1, y1, x2, y2] = {
-    0: [l, -t, r, -b],
-    90: [b, l, t, r],
-    180: [-r, b, -l, t],
-    270: [-t, -r, -b, -l],
-  }[rotation as 0 | 90 | 180 | 270]
+  const [x1, y1, x2, y2] = (
+    {
+      0: [l, -t, r, -b],
+      90: [b, l, t, r],
+      180: [-r, b, -l, t],
+      270: [-t, -r, -b, -l],
+    } as const
+  )[rotation as 0 | 90 | 180 | 270]
   const box = {
     x: x1 * scale,
     y: y1 * scale,
@@ -102,7 +104,12 @@ function inspectPage(page: PDFPage, number: number): CheckedPage {
 }
 
 export async function inspectPdf(bytes: ArrayBuffer | Uint8Array) {
-  const document = await PDFDocument.load(bytes, { updateMetadata: false })
+  const document = await PDFDocument.load(bytes, {
+    ignoreEncryption: true,
+    updateMetadata: false,
+  })
+  // The load option lets us identify encryption without reading any pages.
+  if (document.isEncrypted) throw new EncryptedPrintPdfError()
   const pages = document.getPages()
   if (pages.length === 0) throw new Error("PDF has no pages")
   return pages.map((page, index) => inspectPage(page, index + 1))
@@ -114,7 +121,7 @@ export async function createExamplePdf() {
     [210, 3],
     [210, 1],
     [200, 3],
-  ]) {
+  ] as const) {
     const page = document.addPage([(width + 18) / mmPerPoint, 315 / mmPerPoint])
     page.setTrimBox(
       9 / mmPerPoint,

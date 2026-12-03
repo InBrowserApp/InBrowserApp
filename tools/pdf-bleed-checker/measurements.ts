@@ -1,5 +1,8 @@
 export const mmPerInch = 25.4
 const comparisonTolerance = 0.01
+const roundingTolerance = 1e-7
+
+export class EncryptedPrintPdfError extends Error {}
 
 export const boxNames = ["MediaBox", "CropBox", "BleedBox", "TrimBox"] as const
 export const sides = ["top", "right", "bottom", "left"] as const
@@ -40,6 +43,10 @@ export function getMargins(inner: Rectangle, outer: Rectangle) {
   }
 }
 
+export function isBelowBleed(bleed: number, minimum: number) {
+  return bleed + roundingTolerance < minimum
+}
+
 export function pageFindings(
   page: CheckedPage,
   reference: Rectangle | undefined,
@@ -67,7 +74,7 @@ export function pageFindings(
   if (TrimBox.defined && BleedBox.defined) {
     const minimumSide = Math.min(...Object.values(page.bleed))
     if (minimumSide < -comparisonTolerance) findings.push("outsideBleed")
-    else if (minimumSide + comparisonTolerance < minimum) {
+    else if (isBelowBleed(minimumSide, minimum)) {
       findings.push("shortBleed")
     }
   }

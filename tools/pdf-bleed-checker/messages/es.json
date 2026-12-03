@@ -27,7 +27,7 @@
   "missingTrim": "No se ha definido TrimBox.",
   "missingBleed": "No se ha definido BleedBox.",
   "shortBleed": "Al menos un lado tiene menos sangrado del requerido.",
-  "differentSize": "El tamaño final difiere del de la página 1.",
+  "differentSize": "El tamaño final difiere del de la página {page}.",
   "outsideMedia": "Un cuadro de impresión rebasa MediaBox.",
   "outsideBleed": "BleedBox no engloba por completo TrimBox.",
   "invalidBox": "Hay un cuadro de página o una escala con valores no válidos.",

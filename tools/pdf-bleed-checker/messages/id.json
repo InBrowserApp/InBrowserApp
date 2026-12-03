@@ -27,7 +27,7 @@
   "missingTrim": "TrimBox belum ditentukan.",
   "missingBleed": "BleedBox belum ditentukan.",
   "shortBleed": "Ada sisi dengan lebar bleed di bawah batas minimum.",
-  "differentSize": "Ukuran jadi berbeda dari halaman 1.",
+  "differentSize": "Ukuran jadi berbeda dari halaman {page}.",
   "outsideMedia": "Ada kotak cetak yang melampaui MediaBox.",
   "outsideBleed": "BleedBox tidak mencakup seluruh TrimBox.",
   "invalidBox": "Ada kotak halaman atau skala halaman yang tidak valid.",

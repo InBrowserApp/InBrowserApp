@@ -27,7 +27,7 @@
   "missingTrim": "TrimBox가 지정되지 않았습니다.",
   "missingBleed": "BleedBox가 지정되지 않았습니다.",
   "shortBleed": "한 변 이상의 도련이 최소 기준보다 작습니다.",
-  "differentSize": "1페이지와 재단 크기가 다릅니다.",
+  "differentSize": "{page}페이지와 재단 크기가 다릅니다.",
   "outsideMedia": "인쇄 영역을 지정하는 박스가 MediaBox 밖으로 벗어납니다.",
   "outsideBleed": "BleedBox가 TrimBox 전체를 감싸지 않습니다.",
   "invalidBox": "페이지 박스 또는 페이지 배율이 올바르지 않습니다.",

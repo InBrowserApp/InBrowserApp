@@ -27,7 +27,7 @@
   "missingTrim": "תיבת החיתוך (TrimBox) לא הוגדרה.",
   "missingBleed": "תיבת הבליד (BleedBox) לא הוגדרה.",
   "shortBleed": "הבליד קטן מהמינימום בצד אחד לפחות.",
-  "differentSize": "המידות לאחר חיתוך שונות מאלו של העמוד הראשון.",
+  "differentSize": "המידות לאחר חיתוך שונות מאלו של עמוד {page}.",
   "outsideMedia": "אחת מתיבות ההדפסה חורגת מגבולות MediaBox.",
   "outsideBleed": "תיבת החיתוך TrimBox אינה נמצאת כולה בתוך BleedBox.",
   "invalidBox": "אחת מתיבות העמוד או קנה המידה של העמוד אינם תקינים.",

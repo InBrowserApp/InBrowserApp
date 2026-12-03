@@ -1,6 +1,6 @@
 ## Sprawdź spady i format netto PDF przed drukiem
 
-Otwórz plik PDF do druku i ustaw minimalny spad zgodnie z wymaganiami drukarni. Narzędzie sprawdza spad przy każdej z czterech krawędzi strony i porównuje jej szerokość i wysokość po przycięciu ze stroną 1. Włącz **Pokaż strony do sprawdzenia**, aby znaleźć strony o innym formacie, brakujące pola druku i krawędzie ze zbyt małym spadem. Wybierz stronę, aby zobaczyć jej wymiary i schemat pól. PDF pozostaje w przeglądarce.
+Otwórz plik PDF do druku i ustaw minimalny spad zgodnie z wymaganiami drukarni. Narzędzie sprawdza spad przy każdej z czterech krawędzi strony i porównuje jej szerokość i wysokość po przycięciu z wymiarami pierwszej strony, której pola można zmierzyć. Włącz **Pokaż strony do sprawdzenia**, aby znaleźć strony o innym formacie, brakujące pola druku i krawędzie ze zbyt małym spadem. Wybierz stronę, aby zobaczyć jej wymiary i schemat pól. PDF pozostaje w przeglądarce.
 
 ## Co oznaczają pola stron PDF?
 
