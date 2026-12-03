@@ -863,6 +863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "web",
+    name: "Kalkulator różnicy barw Delta E 2000 dla wielu próbek",
+    slug: "delta-e-2000-calculator",
+  },
+  {
     category: "geo",
     name: "Profil wysokościowy z modelu DEM",
     slug: "dem-elevation-profile",

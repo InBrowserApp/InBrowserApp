@@ -1,0 +1,4 @@
+{
+  "name": "Delta E 2000 für mehrere Farbproben berechnen",
+  "description": "Vergleiche Soll- und gemessene Lab-Farben per CSV. Berechne CIEDE2000 (ΔE00) für jedes Paar, kennzeichne Proben über der Toleranz und lade die Ergebnisse herunter."
+}

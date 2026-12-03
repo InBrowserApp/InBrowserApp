@@ -863,6 +863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "web",
+    name: "Kalkulator Delta E 2000 untuk Banyak Sampel",
+    slug: "delta-e-2000-calculator",
+  },
+  {
     category: "geo",
     name: "Profil Ketinggian DEM",
     slug: "dem-elevation-profile",

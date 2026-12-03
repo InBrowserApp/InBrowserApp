@@ -863,6 +863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "web",
+    name: "Beräkna Delta E 2000 för flera färgprov",
+    slug: "delta-e-2000-calculator",
+  },
+  {
     category: "geo",
     name: "Höjdprofil från DEM",
     slug: "dem-elevation-profile",

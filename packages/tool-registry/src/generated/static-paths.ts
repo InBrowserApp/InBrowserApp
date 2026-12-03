@@ -15826,6 +15826,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "delta-e-2000-calculator",
+    language: "ar",
+  },
+  {
+    slug: "delta-e-2000-calculator",
+    language: "de",
+  },
+  {
+    slug: "delta-e-2000-calculator",
+    language: "en",
+  },
+  {
+    slug: "delta-e-2000-calculator",
+    language: "es",
+  },
+  {
+    slug: "delta-e-2000-calculator",
+    language: "fr",
+  },
+  {
+    slug: "delta-e-2000-calculator",
+    language: "he",
+  },
+  {
+    slug: "delta-e-2000-calculator",
+    language: "hi",
+  },
+  {
+    slug: "delta-e-2000-calculator",
+    language: "id",
+  },
+  {
+    slug: "delta-e-2000-calculator",
+    language: "it",
+  },
+  {
+    slug: "delta-e-2000-calculator",
+    language: "ja",
+  },
+  {
+    slug: "delta-e-2000-calculator",
+    language: "ko",
+  },
+  {
+    slug: "delta-e-2000-calculator",
+    language: "ms",
+  },
+  {
+    slug: "delta-e-2000-calculator",
+    language: "nl",
+  },
+  {
+    slug: "delta-e-2000-calculator",
+    language: "no",
+  },
+  {
+    slug: "delta-e-2000-calculator",
+    language: "pl",
+  },
+  {
+    slug: "delta-e-2000-calculator",
+    language: "pt",
+  },
+  {
+    slug: "delta-e-2000-calculator",
+    language: "ru",
+  },
+  {
+    slug: "delta-e-2000-calculator",
+    language: "sv",
+  },
+  {
+    slug: "delta-e-2000-calculator",
+    language: "th",
+  },
+  {
+    slug: "delta-e-2000-calculator",
+    language: "tr",
+  },
+  {
+    slug: "delta-e-2000-calculator",
+    language: "vi",
+  },
+  {
+    slug: "delta-e-2000-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "delta-e-2000-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "dem-elevation-profile",
     language: "ar",
   },

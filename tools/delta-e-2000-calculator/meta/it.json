@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore Delta E 2000 per più campioni",
+  "description": "Confronta i colori Lab di riferimento e misurati in un CSV. Calcola il CIEDE2000 (ΔE00) per ogni coppia, individua i campioni fuori tolleranza e scarica i risultati."
+}

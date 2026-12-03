@@ -863,6 +863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "web",
+    name: "Toplu Delta E 2000 Hesaplama",
+    slug: "delta-e-2000-calculator",
+  },
+  {
     category: "geo",
     name: "DEM Yükseklik Profili",
     slug: "dem-elevation-profile",

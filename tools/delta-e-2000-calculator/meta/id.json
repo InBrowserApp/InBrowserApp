@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Delta E 2000 untuk Banyak Sampel",
+  "description": "Bandingkan warna Lab target dan hasil pengukuran dari CSV. Hitung CIEDE2000 (ΔE00) untuk tiap pasangan, tandai sampel yang melebihi toleransi, dan unduh hasilnya."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Tính độ lệch màu Delta E 2000 hàng loạt",
+  "description": "So sánh màu Lab mục tiêu với giá trị đo từ CSV. Tính CIEDE2000 (ΔE00) cho từng cặp, đánh dấu mẫu vượt dung sai và tải kết quả."
+}

@@ -863,6 +863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "web",
+    name: "حاسبة فروق الألوان ΔE00 على دفعات",
+    slug: "delta-e-2000-calculator",
+  },
+  {
     category: "geo",
     name: "منحنى الارتفاع من نموذج DEM",
     slug: "dem-elevation-profile",

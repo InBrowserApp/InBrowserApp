@@ -863,6 +863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "web",
+    name: "คำนวณความต่างสี Delta E 2000 หลายตัวอย่าง",
+    slug: "delta-e-2000-calculator",
+  },
+  {
     category: "geo",
     name: "หน้าตัดระดับความสูงจาก DEM",
     slug: "dem-elevation-profile",

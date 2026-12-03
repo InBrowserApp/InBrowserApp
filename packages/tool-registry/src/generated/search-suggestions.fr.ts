@@ -863,6 +863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "web",
+    name: "Calculateur Delta E 2000 par lots",
+    slug: "delta-e-2000-calculator",
+  },
+  {
     category: "geo",
     name: "Profil d’altitude d’un MNT",
     slug: "dem-elevation-profile",

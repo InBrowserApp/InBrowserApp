@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur Delta E 2000 par lots",
+  "description": "Comparez les couleurs Lab cibles et mesurées par CSV. Calculez CIEDE2000 (ΔE00) pour chaque paire, repérez les échantillons hors tolérance et téléchargez les résultats."
+}

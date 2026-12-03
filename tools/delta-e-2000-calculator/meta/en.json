@@ -1,0 +1,4 @@
+{
+  "name": "Batch Delta E 2000 Calculator",
+  "description": "Compare target and measured Lab colors by CSV. Calculate CIEDE2000 (ΔE00) for each pair, flag samples above your tolerance, and download the results."
+}

@@ -228,6 +228,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "date-age-calculator": () => import("@tool/date-age-calculator/page"),
   "dc-circuit-lab": () => import("@tool/dc-circuit-lab/page"),
   "dead-pixel-test": () => import("@tool/dead-pixel-test/page"),
+  "delta-e-2000-calculator": () => import("@tool/delta-e-2000-calculator/page"),
   "dem-elevation-profile": () => import("@tool/dem-elevation-profile/page"),
   "dependency-tree-editor": () => import("@tool/dependency-tree-editor/page"),
   "depth-of-field-simulator": () =>

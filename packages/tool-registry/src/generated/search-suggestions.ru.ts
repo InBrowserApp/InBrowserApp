@@ -863,6 +863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "web",
+    name: "Пакетный расчёт цветового различия Delta E 2000",
+    slug: "delta-e-2000-calculator",
+  },
+  {
     category: "geo",
     name: "Профиль высот по ЦМР",
     slug: "dem-elevation-profile",
