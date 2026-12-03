@@ -798,6 +798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "3d-cad",
+    name: "Оптимизатор раскроя листов",
+    slug: "cut-list-optimizer",
+  },
+  {
     category: "web",
     name: "Конвертер Data URI в файл",
     slug: "data-uri-to-file-converter",

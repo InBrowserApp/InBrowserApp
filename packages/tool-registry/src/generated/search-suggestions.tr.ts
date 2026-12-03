@@ -798,6 +798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "3d-cad",
+    name: "Levha Kesim Optimizasyonu",
+    slug: "cut-list-optimizer",
+  },
+  {
     category: "web",
     name: "Data URI’den Dosyaya Dönüştürücü",
     slug: "data-uri-to-file-converter",

@@ -14630,6 +14630,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cut-list-optimizer",
+    language: "ar",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "de",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "en",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "es",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "fr",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "he",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "hi",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "id",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "it",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "ja",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "ko",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "ms",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "nl",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "no",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "pl",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "pt",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "ru",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "sv",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "th",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "tr",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "vi",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "zh-CN",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "zh-TW",
+  },
+  {
     slug: "data-uri-to-file-converter",
     language: "ar",
   },

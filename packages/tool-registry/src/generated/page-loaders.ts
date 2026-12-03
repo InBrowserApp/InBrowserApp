@@ -213,6 +213,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "cuid2-generator": () => import("@tool/cuid2-generator/page"),
   "curl-converter": () => import("@tool/curl-converter/page"),
   "current-network-time": () => import("@tool/current-network-time/page"),
+  "cut-list-optimizer": () => import("@tool/cut-list-optimizer/page"),
   "data-uri-to-file-converter": () =>
     import("@tool/data-uri-to-file-converter/page"),
   "date-age-calculator": () => import("@tool/date-age-calculator/page"),

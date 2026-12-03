@@ -166,6 +166,7 @@
     "@tool/cuid2-generator": "workspace:*",
     "@tool/curl-converter": "workspace:*",
     "@tool/current-network-time": "workspace:*",
+    "@tool/cut-list-optimizer": "workspace:*",
     "@tool/data-uri-to-file-converter": "workspace:*",
     "@tool/date-age-calculator": "workspace:*",
     "@tool/dc-circuit-lab": "workspace:*",

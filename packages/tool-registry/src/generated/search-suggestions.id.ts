@@ -798,6 +798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "3d-cad",
+    name: "Optimasi Pemotongan Panel Kayu",
+    slug: "cut-list-optimizer",
+  },
+  {
     category: "web",
     name: "Konverter Data URI ke file",
     slug: "data-uri-to-file-converter",
