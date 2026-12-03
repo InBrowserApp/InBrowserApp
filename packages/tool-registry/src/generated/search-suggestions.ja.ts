@@ -2533,6 +2533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "PDF分割印刷",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "PDFをCBZに変換",
     slug: "pdf-to-cbz-converter",

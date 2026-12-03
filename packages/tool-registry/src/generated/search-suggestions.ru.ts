@@ -2533,6 +2533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "Печать PDF на нескольких листах",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "Конвертер PDF в CBZ",
     slug: "pdf-to-cbz-converter",

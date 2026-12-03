@@ -2533,6 +2533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "הדפסת PDF על כמה דפים",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "ממיר PDF ל־CBZ",
     slug: "pdf-to-cbz-converter",

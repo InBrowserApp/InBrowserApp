@@ -2533,6 +2533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "PDF 분할 인쇄",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "PDF를 CBZ로 변환",
     slug: "pdf-to-cbz-converter",

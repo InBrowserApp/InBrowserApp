@@ -636,6 +636,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pdf-redactor": () => import("@tool/pdf-redactor/page"),
   "pdf-splitter": () => import("@tool/pdf-splitter/page"),
   "pdf-text-extractor": () => import("@tool/pdf-text-extractor/page"),
+  "pdf-tiler": () => import("@tool/pdf-tiler/page"),
   "pdf-to-cbz-converter": () => import("@tool/pdf-to-cbz-converter/page"),
   "pdf-to-epub-converter": () => import("@tool/pdf-to-epub-converter/page"),
   "pdf-to-grayscale": () => import("@tool/pdf-to-grayscale/page"),

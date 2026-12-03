@@ -2533,6 +2533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "Chia PDF để in",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "Trình chuyển đổi PDF sang CBZ",
     slug: "pdf-to-cbz-converter",

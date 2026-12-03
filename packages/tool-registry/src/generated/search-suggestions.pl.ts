@@ -2533,6 +2533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "Drukowanie PDF na wielu arkuszach",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "Konwerter PDF na CBZ",
     slug: "pdf-to-cbz-converter",

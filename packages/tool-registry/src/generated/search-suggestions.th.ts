@@ -2533,6 +2533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "แบ่ง PDF สำหรับพิมพ์",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "โปรแกรมแปลง PDF เป็น CBZ",
     slug: "pdf-to-cbz-converter",
