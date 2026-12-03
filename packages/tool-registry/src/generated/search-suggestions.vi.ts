@@ -2594,6 +2594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Đánh số Bates hàng loạt cho PDF",
+    slug: "pdf-bates-numbering",
+  },
+  {
+    category: "pdf",
     name: "Kiểm tra vùng tràn lề và khổ thành phẩm PDF",
     slug: "pdf-bleed-checker",
   },

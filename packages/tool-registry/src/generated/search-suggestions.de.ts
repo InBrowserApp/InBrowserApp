@@ -2594,6 +2594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Bates-Nummerierung für mehrere PDFs",
+    slug: "pdf-bates-numbering",
+  },
+  {
+    category: "pdf",
     name: "PDF-Beschnitt und Endformat prüfen",
     slug: "pdf-bleed-checker",
   },

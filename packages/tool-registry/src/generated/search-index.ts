@@ -66571,6 +66571,135 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pdf-bates-numbering",
+    category: "pdf",
+    icon: "hash",
+    tags: [
+      "bates numbering",
+      "bates stamping",
+      "batch pdf",
+      "pdf page numbers",
+      "document index",
+    ],
+    locales: {
+      ar: {
+        name: "ترقيم بيتس (Bates) المتسلسل لملفات PDF",
+        description:
+          "أضف ترقيم Bates متصلًا عبر مجموعة ملفات PDF بالترتيب الذي تختاره. نزّل النسخ المرقمة كملفات منفصلة مع فهرس CSV يبيّن نطاق أرقام كل ملف.",
+      },
+      de: {
+        name: "Bates-Nummerierung für mehrere PDFs",
+        description:
+          "Vergib eine fortlaufende Bates-Nummerierung über PDF-Dateien in der gewählten Reihenfolge. Lade separat nummerierte PDFs und einen CSV-Index mit dem Nummernbereich jeder Datei herunter.",
+      },
+      en: {
+        name: "Batch Bates Numbering for PDF",
+        description:
+          "Apply one continuous Bates sequence across PDF files in your chosen order. Download separate numbered PDFs and a CSV index of each file’s page range.",
+      },
+      es: {
+        name: "Numeración Bates de PDF por lotes",
+        description:
+          "Aplica una secuencia Bates continua a varios archivos PDF en el orden que elijas. Descarga los PDF numerados por separado y un índice CSV con el intervalo de cada archivo.",
+      },
+      fr: {
+        name: "Numérotation Bates de PDF par lots",
+        description:
+          "Appliquez une séquence Bates continue aux fichiers PDF dans l’ordre choisi. Téléchargez les PDF numérotés séparément et un index CSV des plages de numéros de chaque fichier.",
+      },
+      he: {
+        name: "מספור בייטס (Bates) לקובצי PDF מרובים",
+        description:
+          "הוסיפו מספור בייטס רציף לקובצי PDF בסדר שתבחרו. הורידו עותקים ממוספרים נפרדים וקובץ אינדקס CSV עם טווח המספור בכל קובץ.",
+      },
+      hi: {
+        name: "कई PDF की बेट्स नंबरिंग",
+        description:
+          "अपने चुने हुए क्रम में कई PDF फ़ाइलों पर लगातार बेट्स (Bates) नंबर लगाएँ। अलग-अलग नंबर लगी PDF और हर फ़ाइल की नंबर रेंज का CSV इंडेक्स डाउनलोड करें।",
+      },
+      id: {
+        name: "Penomoran Bates untuk Banyak PDF",
+        description:
+          "Beri nomor Bates pada beberapa PDF sesuai urutan yang Anda pilih. Unduh ZIP berisi salinan bernomor dari tiap PDF dan indeks CSV yang mencatat rentangnya.",
+      },
+      it: {
+        name: "Numerazione Bates per più PDF",
+        description:
+          "Applica una sequenza Bates continua a più file PDF nell’ordine che preferisci. Scarica i singoli PDF numerati e un indice CSV con gli intervalli di numerazione.",
+      },
+      ja: {
+        name: "PDFのベイツ番号を一括付与",
+        description:
+          "指定した順序で複数のPDFに連続したベイツ番号を付けます。番号付きPDFを個別にまとめたファイルと、各ファイルの番号範囲を示すCSV索引をダウンロードできます。",
+      },
+      ko: {
+        name: "PDF Bates 번호 일괄 매기기",
+        description:
+          "지정한 순서대로 여러 PDF에 연속된 Bates 번호를 매기세요. 번호를 매긴 개별 PDF와 파일별 번호 범위를 담은 CSV 색인을 ZIP으로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penomboran Bates Pukal untuk PDF",
+        description:
+          "Letakkan nombor Bates berterusan pada fail PDF mengikut susunan pilihan anda. Muat turun ZIP dengan setiap salinan PDF bernombor dan indeks CSV yang menyenaraikan julat nombor setiap fail.",
+      },
+      nl: {
+        name: "Bates-nummering voor meerdere PDF’s",
+        description:
+          "Nummer de pagina’s van meerdere PDF’s doorlopend in je eigen volgorde. Download afzonderlijke genummerde PDF’s en een CSV-index met het nummerbereik per bestand.",
+      },
+      no: {
+        name: "Bates-nummerering for flere PDF-er",
+        description:
+          "Bruk én sammenhengende Bates-nummerering på tvers av PDF-filer i ønsket rekkefølge. Last ned separate nummererte PDF-er og en CSV-indeks med nummerintervallet for hver fil.",
+      },
+      pl: {
+        name: "Numeracja Batesa w wielu plikach PDF",
+        description:
+          "Nadaj kolejne numery Batesa stronom wielu plików PDF w wybranej kolejności. Pobierz osobne ponumerowane PDF-y i indeks CSV z zakresem numerów dla każdego pliku.",
+      },
+      pt: {
+        name: "Numeração Bates de PDFs em lote",
+        description:
+          "Aplique uma sequência Bates contínua a vários PDFs na ordem desejada. Baixe os PDFs numerados como arquivos separados e um índice CSV com o intervalo de cada arquivo.",
+      },
+      ru: {
+        name: "Пакетная нумерация Бейтса для PDF",
+        description:
+          "Пронумеруйте страницы нескольких PDF по методу Бейтса в выбранном порядке. Скачайте отдельные PDF с номерами и реестр диапазонов для каждого файла в CSV.",
+      },
+      sv: {
+        name: "Bates-numrering för flera PDF-filer",
+        description:
+          "Bates-numrera sidorna löpande över flera PDF-filer i vald ordning. Ladda ner separata numrerade PDF-filer och ett CSV-index med varje fils nummerintervall.",
+      },
+      th: {
+        name: "ใส่เลข Bates ให้ PDF หลายไฟล์",
+        description:
+          "ใส่เลข Bates ต่อเนื่องในไฟล์ PDF ตามลำดับที่เลือก ดาวน์โหลด ZIP ที่มี PDF ที่ใส่เลขแล้วแยกเป็นรายไฟล์และดัชนี CSV ที่ระบุช่วงเลขของแต่ละไฟล์",
+      },
+      tr: {
+        name: "PDF’lere Toplu Bates Numarası Ekleme",
+        description:
+          "PDF dosyalarını seçtiğiniz sırada kesintisiz Bates numaralarıyla işaretleyin. Numaralı PDF’leri ayrı dosyalar olarak ve numara aralıklarını CSV dizini olarak indirin.",
+      },
+      vi: {
+        name: "Đánh số Bates hàng loạt cho PDF",
+        description:
+          "Đánh số Bates liên tục qua nhiều tệp PDF theo thứ tự bạn chọn. Tải ZIP chứa từng PDF đã đánh số và chỉ mục CSV ghi dải số của mỗi tệp.",
+      },
+      "zh-CN": {
+        name: "批量添加 PDF 贝茨编号",
+        description:
+          "按指定顺序为多个 PDF 添加连续的贝茨编号，下载分别编号的 PDF 和列出各文件编号范围的 CSV 索引。",
+      },
+      "zh-TW": {
+        name: "批次新增 PDF 貝茲編號",
+        description:
+          "依指定順序為多個 PDF 加上連續的貝茲編號，下載分別編號的 PDF 及列出各檔案編號範圍的 CSV 索引。",
+      },
+    },
+  },
+  {
     slug: "pdf-bleed-checker",
     category: "pdf",
     icon: "ruler",

@@ -2594,6 +2594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "ترقيم بيتس (Bates) المتسلسل لملفات PDF",
+    slug: "pdf-bates-numbering",
+  },
+  {
+    category: "pdf",
     name: "فحص هوامش الطباعة الزائدة ومقاس القص في PDF",
     slug: "pdf-bleed-checker",
   },

@@ -2594,6 +2594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Batch Bates Numbering for PDF",
+    slug: "pdf-bates-numbering",
+  },
+  {
+    category: "pdf",
     name: "PDF Bleed and Trim Checker",
     slug: "pdf-bleed-checker",
   },

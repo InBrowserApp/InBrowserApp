@@ -47658,6 +47658,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pdf-bates-numbering",
+    language: "ar",
+  },
+  {
+    slug: "pdf-bates-numbering",
+    language: "de",
+  },
+  {
+    slug: "pdf-bates-numbering",
+    language: "en",
+  },
+  {
+    slug: "pdf-bates-numbering",
+    language: "es",
+  },
+  {
+    slug: "pdf-bates-numbering",
+    language: "fr",
+  },
+  {
+    slug: "pdf-bates-numbering",
+    language: "he",
+  },
+  {
+    slug: "pdf-bates-numbering",
+    language: "hi",
+  },
+  {
+    slug: "pdf-bates-numbering",
+    language: "id",
+  },
+  {
+    slug: "pdf-bates-numbering",
+    language: "it",
+  },
+  {
+    slug: "pdf-bates-numbering",
+    language: "ja",
+  },
+  {
+    slug: "pdf-bates-numbering",
+    language: "ko",
+  },
+  {
+    slug: "pdf-bates-numbering",
+    language: "ms",
+  },
+  {
+    slug: "pdf-bates-numbering",
+    language: "nl",
+  },
+  {
+    slug: "pdf-bates-numbering",
+    language: "no",
+  },
+  {
+    slug: "pdf-bates-numbering",
+    language: "pl",
+  },
+  {
+    slug: "pdf-bates-numbering",
+    language: "pt",
+  },
+  {
+    slug: "pdf-bates-numbering",
+    language: "ru",
+  },
+  {
+    slug: "pdf-bates-numbering",
+    language: "sv",
+  },
+  {
+    slug: "pdf-bates-numbering",
+    language: "th",
+  },
+  {
+    slug: "pdf-bates-numbering",
+    language: "tr",
+  },
+  {
+    slug: "pdf-bates-numbering",
+    language: "vi",
+  },
+  {
+    slug: "pdf-bates-numbering",
+    language: "zh-CN",
+  },
+  {
+    slug: "pdf-bates-numbering",
+    language: "zh-TW",
+  },
+  {
     slug: "pdf-bleed-checker",
     language: "ar",
   },

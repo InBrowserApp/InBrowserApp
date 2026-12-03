@@ -2594,6 +2594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF’lere Toplu Bates Numarası Ekleme",
+    slug: "pdf-bates-numbering",
+  },
+  {
+    category: "pdf",
     name: "PDF Taşma Payı ve Kesim Boyutu Kontrolü",
     slug: "pdf-bleed-checker",
   },

@@ -2594,6 +2594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "批次新增 PDF 貝茲編號",
+    slug: "pdf-bates-numbering",
+  },
+  {
+    category: "pdf",
     name: "PDF 出血與成品尺寸檢查",
     slug: "pdf-bleed-checker",
   },

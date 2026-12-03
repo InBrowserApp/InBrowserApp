@@ -2594,6 +2594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Penomoran Bates untuk Banyak PDF",
+    slug: "pdf-bates-numbering",
+  },
+  {
+    category: "pdf",
     name: "Pemeriksa Bleed dan Ukuran Jadi PDF",
     slug: "pdf-bleed-checker",
   },

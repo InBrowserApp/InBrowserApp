@@ -2594,6 +2594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Numeracja Batesa w wielu plikach PDF",
+    slug: "pdf-bates-numbering",
+  },
+  {
+    category: "pdf",
     name: "Sprawdzanie spadów i formatu netto PDF",
     slug: "pdf-bleed-checker",
   },

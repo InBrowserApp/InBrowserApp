@@ -1,0 +1,4 @@
+{
+  "name": "Numeração Bates de PDFs em lote",
+  "description": "Aplique uma sequência Bates contínua a vários PDFs na ordem desejada. Baixe os PDFs numerados como arquivos separados e um índice CSV com o intervalo de cada arquivo."
+}

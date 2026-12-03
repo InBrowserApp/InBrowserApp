@@ -1,0 +1,4 @@
+{
+  "name": "Bates-Nummerierung für mehrere PDFs",
+  "description": "Vergib eine fortlaufende Bates-Nummerierung über PDF-Dateien in der gewählten Reihenfolge. Lade separat nummerierte PDFs und einen CSV-Index mit dem Nummernbereich jeder Datei herunter."
+}

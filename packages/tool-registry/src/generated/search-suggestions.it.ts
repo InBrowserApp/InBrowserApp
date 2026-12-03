@@ -2594,6 +2594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Numerazione Bates per più PDF",
+    slug: "pdf-bates-numbering",
+  },
+  {
+    category: "pdf",
     name: "Verifica abbondanza e formato finito del PDF",
     slug: "pdf-bleed-checker",
   },

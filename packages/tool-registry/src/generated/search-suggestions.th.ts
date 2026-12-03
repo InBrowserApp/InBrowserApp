@@ -2594,6 +2594,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "ใส่เลข Bates ให้ PDF หลายไฟล์",
+    slug: "pdf-bates-numbering",
+  },
+  {
+    category: "pdf",
     name: "ตรวจระยะตัดตกและขนาดงานพิมพ์ PDF",
     slug: "pdf-bleed-checker",
   },
