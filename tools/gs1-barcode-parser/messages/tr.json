@@ -1,0 +1,32 @@
+{
+  "input": "GS1 barkod verisi",
+  "hint": "Barkod okuyucunun çıktısını, parantezli GS1 metnini veya bir GS1 Digital Link URL’sini yapıştırın.",
+  "example": "Örneği dene",
+  "parse": "Barkodu çözümle",
+  "parsing": "Çözümleniyor…",
+  "results": "Çözümlenen alanlar",
+  "ai": "AI",
+  "field": "Alan",
+  "value": "Değer",
+  "copy": "Alanları kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı",
+  "invalid": "GS1 verisi çözümlenemedi. Tanımlayıcıları, değerleri ve ayraçları kontrol edin.",
+  "unavailable": "GS1 çözümleyicisi başlatılamadı. Tekrar deneyin.",
+  "other": "GS1 verisi",
+  "fields": {
+    "00": "Taşıma birimi seri kodu (SSCC)",
+    "01": "Ürün numarası (GTIN)",
+    "02": "Taşıma birimindeki ürünün GTIN’i",
+    "10": "Parti veya lot numarası",
+    "11": "Üretim tarihi",
+    "13": "Ambalajlama tarihi",
+    "15": "Tavsiye edilen tüketim tarihi",
+    "16": "Son satış tarihi",
+    "17": "Son kullanma tarihi",
+    "20": "Kurum içi ürün varyantı",
+    "21": "Seri numarası",
+    "30": "Değişken ürün adedi",
+    "37": "Taşıma birimindeki ürün adedi"
+  }
+}

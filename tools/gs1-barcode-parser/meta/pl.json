@@ -1,0 +1,4 @@
+{
+  "name": "Parser kodów kreskowych GS1",
+  "description": "Odczytaj identyfikatory zastosowania z danych kodu kreskowego GS1 lub adresu GS1 Digital Link i sprawdź GTIN, numer partii, datę ważności i numer seryjny."
+}

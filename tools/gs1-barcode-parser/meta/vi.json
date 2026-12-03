@@ -1,0 +1,4 @@
+{
+  "name": "Trình phân tích mã vạch GS1",
+  "description": "Giải mã văn bản mã vạch GS1 và URL Digital Link thành các trường ứng dụng như GTIN, số lô, ngày hết hạn và số sê-ri."
+}

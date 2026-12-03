@@ -1,0 +1,32 @@
+{
+  "input": "GS1-strekkodedata",
+  "hint": "Lim inn tekst fra skanneren, GS1-tekst med parenteser eller en GS1 Digital Link-adresse.",
+  "example": "Prøv et eksempel",
+  "parse": "Tolk strekkoden",
+  "parsing": "Tolker…",
+  "results": "Utleste felt",
+  "ai": "AI",
+  "field": "Felt",
+  "value": "Verdi",
+  "copy": "Kopier feltene",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere",
+  "invalid": "Kunne ikke tolke GS1-dataene. Sjekk identifikatorene, verdiene og skilletegnene.",
+  "unavailable": "Kunne ikke starte GS1-tolkingen. Prøv igjen.",
+  "other": "GS1-data",
+  "fields": {
+    "00": "Kollinummer (SSCC)",
+    "01": "Varenummer (GTIN)",
+    "02": "Varenummer for innholdet (GTIN)",
+    "10": "Parti- eller batchnummer",
+    "11": "Produksjonsdato",
+    "13": "Pakkedato",
+    "15": "Best før-dato",
+    "16": "Siste salgsdato",
+    "17": "Utløpsdato",
+    "20": "Intern varevariant",
+    "21": "Serienummer",
+    "30": "Variabelt antall varer",
+    "37": "Antall varer i enheten"
+  }
+}

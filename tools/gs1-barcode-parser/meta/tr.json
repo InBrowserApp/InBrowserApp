@@ -1,0 +1,4 @@
+{
+  "name": "GS1 Barkod Çözümleyicisi",
+  "description": "GS1 barkod metinlerini ve Digital Link bağlantılarını uygulama tanımlayıcılarına göre çözümleyin. GTIN, parti veya lot numarası, son kullanma tarihi ve seri numarası gibi alanları ayrı ayrı görün."
+}

@@ -1,0 +1,32 @@
+{
+  "input": "Dane kodu kreskowego GS1",
+  "hint": "Wklej dane ze skanera, tekst GS1 z nawiasami lub adres GS1 Digital Link.",
+  "example": "Wypróbuj przykład",
+  "parse": "Odczytaj pola",
+  "parsing": "Odczytywanie…",
+  "results": "Odczytane pola",
+  "ai": "IZ",
+  "field": "Pole",
+  "value": "Wartość",
+  "copy": "Kopiuj pola",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować",
+  "invalid": "Nie udało się odczytać danych GS1. Sprawdź identyfikatory, wartości i separatory.",
+  "unavailable": "Nie udało się uruchomić parsera GS1. Spróbuj ponownie.",
+  "other": "Dane GS1",
+  "fields": {
+    "00": "Seryjny numer jednostki wysyłkowej (SSCC)",
+    "01": "Identyfikator produktu (GTIN)",
+    "02": "Identyfikator produktu w jednostce logistycznej (GTIN)",
+    "10": "Numer partii",
+    "11": "Data produkcji",
+    "13": "Data pakowania",
+    "15": "Data minimalnej trwałości",
+    "16": "Ostateczna data sprzedaży",
+    "17": "Data ważności",
+    "20": "Wewnętrzny wariant produktu",
+    "21": "Numer seryjny",
+    "30": "Zmienna liczba sztuk",
+    "37": "Liczba sztuk w jednostce logistycznej"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Analizzatore di codici a barre GS1",
+  "description": "Decodifica il testo di un codice a barre GS1 o un URL GS1 Digital Link per estrarre il GTIN, il numero di lotto, la data di scadenza e il numero di serie."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Tolka GS1-streckkoder",
+  "description": "Läs av applikationsidentifierare i GS1-streckkodstext och Digital Link-URL:er. Se bland annat GTIN, parti- eller batchnummer, utgångsdatum och serienummer."
+}

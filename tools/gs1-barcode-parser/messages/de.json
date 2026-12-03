@@ -1,0 +1,32 @@
+{
+  "input": "GS1-Barcode-Daten",
+  "hint": "Füge die Scanner-Ausgabe, GS1-Text mit Klammern oder eine GS1-Digital-Link-URL ein.",
+  "example": "Beispiel ausprobieren",
+  "parse": "Barcode auswerten",
+  "parsing": "Wird ausgewertet…",
+  "results": "Ausgelesene Felder",
+  "ai": "AI",
+  "field": "Feld",
+  "value": "Wert",
+  "copy": "Felder kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "invalid": "Die GS1-Daten konnten nicht ausgewertet werden. Prüfe die Datenbezeichner, Werte und Trennzeichen.",
+  "unavailable": "Der GS1-Parser konnte nicht gestartet werden. Versuche es erneut.",
+  "other": "GS1-Daten",
+  "fields": {
+    "00": "Nummer der Versandeinheit (SSCC)",
+    "01": "Artikelnummer (GTIN)",
+    "02": "Artikelnummer des enthaltenen Produkts (GTIN)",
+    "10": "Chargennummer",
+    "11": "Herstellungsdatum",
+    "13": "Verpackungsdatum",
+    "15": "Mindesthaltbarkeitsdatum",
+    "16": "Letztes Verkaufsdatum",
+    "17": "Verfallsdatum",
+    "20": "Interne Produktvariante",
+    "21": "Seriennummer",
+    "30": "Variable Artikelanzahl",
+    "37": "Anzahl enthaltener Artikel"
+  }
+}

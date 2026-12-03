@@ -1,0 +1,32 @@
+{
+  "input": "GS1 barcode data",
+  "hint": "Paste scanner output, parenthesized GS1 text, or a GS1 Digital Link URL.",
+  "example": "Try an example",
+  "parse": "Parse barcode",
+  "parsing": "Parsing…",
+  "results": "Parsed fields",
+  "ai": "AI",
+  "field": "Field",
+  "value": "Value",
+  "copy": "Copy fields",
+  "copied": "Copied",
+  "copyFailed": "Copy failed",
+  "invalid": "Couldn't parse this GS1 data. Check the identifiers, values, and separators.",
+  "unavailable": "The GS1 parser couldn't start. Try again.",
+  "other": "GS1 data",
+  "fields": {
+    "00": "Shipping container code (SSCC)",
+    "01": "Product identifier (GTIN)",
+    "02": "Contained product identifier (GTIN)",
+    "10": "Batch or lot number",
+    "11": "Production date",
+    "13": "Packaging date",
+    "15": "Best-before date",
+    "16": "Sell-by date",
+    "17": "Expiration date",
+    "20": "Internal product variant",
+    "21": "Serial number",
+    "30": "Variable item count",
+    "37": "Contained item count"
+  }
+}

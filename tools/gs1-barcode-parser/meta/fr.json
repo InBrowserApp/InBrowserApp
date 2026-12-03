@@ -1,0 +1,4 @@
+{
+  "name": "Analyseur de codes-barres GS1",
+  "description": "Décodez le texte d’un code-barres GS1 ou une URL GS1 Digital Link pour retrouver le GTIN, le numéro de lot, la date limite de consommation et le numéro de série."
+}
