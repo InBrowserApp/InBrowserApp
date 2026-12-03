@@ -1,0 +1,4 @@
+{
+  "name": "Konverter NMEA ke GPX",
+  "description": "Konversi log NMEA dari penerima GPS menjadi jalur GPX dengan stempel waktu UTC dan elevasi jika tersedia. Deteksi penentuan posisi yang tidak valid, jeda waktu, dan stempel waktu yang mundur."
+}

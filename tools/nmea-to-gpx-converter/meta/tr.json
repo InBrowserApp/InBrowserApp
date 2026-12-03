@@ -1,0 +1,4 @@
+{
+  "name": "NMEA'dan GPX'e Dönüştürücü",
+  "description": "GPS alıcısının NMEA günlüğünü, varsa UTC zaman damgaları ve yükseklik bilgisiyle GPX izine dönüştürün. Geçersiz konumları, zaman boşluklarını ve geriye giden zaman damgalarını bulun."
+}

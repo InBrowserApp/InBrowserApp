@@ -616,6 +616,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "nft-metadata-batch-checker": () =>
     import("@tool/nft-metadata-batch-checker/page"),
   "nft-metadata-viewer": () => import("@tool/nft-metadata-viewer/page"),
+  "nmea-to-gpx-converter": () => import("@tool/nmea-to-gpx-converter/page"),
   "notebook-export": () => import("@tool/notebook-export/page"),
   "notebook-viewer": () => import("@tool/notebook-viewer/page"),
   "number-base-converter": () => import("@tool/number-base-converter/page"),

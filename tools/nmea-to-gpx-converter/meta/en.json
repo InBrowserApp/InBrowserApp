@@ -1,0 +1,4 @@
+{
+  "name": "NMEA to GPX Converter",
+  "description": "Convert a GPS receiver’s NMEA log to a GPX track with available UTC timestamps and elevation. Find invalid fixes, time gaps, and timestamps that go backwards."
+}

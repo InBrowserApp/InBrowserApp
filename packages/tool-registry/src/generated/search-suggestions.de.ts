@@ -2453,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nft-metadata-viewer",
   },
   {
+    category: "geo",
+    name: "NMEA-zu-GPX-Konverter",
+    slug: "nmea-to-gpx-converter",
+  },
+  {
     category: "document",
     name: "Jupyter-Notebook-Konverter",
     slug: "notebook-export",

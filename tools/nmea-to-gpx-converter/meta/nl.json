@@ -1,0 +1,4 @@
+{
+  "name": "NMEA-naar-GPX-converter",
+  "description": "Zet een NMEA-log van een gps-ontvanger om naar een GPX-track met beschikbare UTC-tijdstempels en hoogtegegevens. Spoor ongeldige posities, tijdsgaten en teruglopende tijdstempels op."
+}

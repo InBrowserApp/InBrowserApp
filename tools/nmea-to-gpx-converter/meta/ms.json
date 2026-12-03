@@ -1,0 +1,4 @@
+{
+  "name": "Penukar NMEA kepada GPX",
+  "description": "Tukar log NMEA daripada penerima GPS kepada jejak GPX dengan cap masa UTC dan ketinggian jika tersedia. Kesan kedudukan tidak sah, jurang masa dan cap masa yang berundur."
+}

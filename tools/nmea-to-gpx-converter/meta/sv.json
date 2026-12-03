@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera NMEA till GPX",
+  "description": "Konvertera en NMEA-logg från en GPS-mottagare till ett GPX-spår med tillgängliga tidsstämplar i UTC och höjddata. Hitta ogiltiga positioner, tidsluckor och tidsstämplar som går bakåt."
+}

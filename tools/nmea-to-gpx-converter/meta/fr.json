@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur NMEA vers GPX",
+  "description": "Convertissez le journal NMEA d’un récepteur GPS en trace GPX avec les horodatages UTC et les altitudes disponibles. Repérez les positions invalides, les interruptions et les retours en arrière dans le temps."
+}

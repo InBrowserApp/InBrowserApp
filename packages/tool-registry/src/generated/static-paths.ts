@@ -45082,6 +45082,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "nmea-to-gpx-converter",
+    language: "ar",
+  },
+  {
+    slug: "nmea-to-gpx-converter",
+    language: "de",
+  },
+  {
+    slug: "nmea-to-gpx-converter",
+    language: "en",
+  },
+  {
+    slug: "nmea-to-gpx-converter",
+    language: "es",
+  },
+  {
+    slug: "nmea-to-gpx-converter",
+    language: "fr",
+  },
+  {
+    slug: "nmea-to-gpx-converter",
+    language: "he",
+  },
+  {
+    slug: "nmea-to-gpx-converter",
+    language: "hi",
+  },
+  {
+    slug: "nmea-to-gpx-converter",
+    language: "id",
+  },
+  {
+    slug: "nmea-to-gpx-converter",
+    language: "it",
+  },
+  {
+    slug: "nmea-to-gpx-converter",
+    language: "ja",
+  },
+  {
+    slug: "nmea-to-gpx-converter",
+    language: "ko",
+  },
+  {
+    slug: "nmea-to-gpx-converter",
+    language: "ms",
+  },
+  {
+    slug: "nmea-to-gpx-converter",
+    language: "nl",
+  },
+  {
+    slug: "nmea-to-gpx-converter",
+    language: "no",
+  },
+  {
+    slug: "nmea-to-gpx-converter",
+    language: "pl",
+  },
+  {
+    slug: "nmea-to-gpx-converter",
+    language: "pt",
+  },
+  {
+    slug: "nmea-to-gpx-converter",
+    language: "ru",
+  },
+  {
+    slug: "nmea-to-gpx-converter",
+    language: "sv",
+  },
+  {
+    slug: "nmea-to-gpx-converter",
+    language: "th",
+  },
+  {
+    slug: "nmea-to-gpx-converter",
+    language: "tr",
+  },
+  {
+    slug: "nmea-to-gpx-converter",
+    language: "vi",
+  },
+  {
+    slug: "nmea-to-gpx-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "nmea-to-gpx-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "notebook-export",
     language: "ar",
   },

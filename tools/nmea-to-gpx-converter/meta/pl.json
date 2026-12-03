@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter NMEA na GPX",
+  "description": "Zamień log NMEA z odbiornika GPS na ślad GPX z dostępnymi znacznikami czasu UTC i danymi o wysokości. Wykryj nieprawidłowe pozycje, przerwy w zapisie i cofnięcia czasu."
+}

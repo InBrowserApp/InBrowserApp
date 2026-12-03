@@ -1,0 +1,4 @@
+{
+  "name": "NMEA-zu-GPX-Konverter",
+  "description": "Wandle das NMEA-Protokoll eines GPS-Empfängers in einen GPX-Track mit den verfügbaren UTC-Zeitstempeln und Höhenangaben um. Erkenne ungültige Positionen, Zeitlücken und Zeitsprünge rückwärts."
+}
