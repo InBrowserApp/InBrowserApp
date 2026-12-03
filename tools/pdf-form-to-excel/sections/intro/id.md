@@ -8,7 +8,7 @@ Misalnya, jika 40 pemasok mengirim kembali formulir pendaftaran yang sama, Anda 
 
 Gunakan formulir PDF interaktif dengan bidang yang dapat diklik atau diisi, yang juga disebut AcroForm. Alat ini membaca bidang teks, kotak centang, tombol pilihan tunggal, menu tarik-turun, dan kotak daftar. Bidang yang tidak diisi atau tidak ada akan menghasilkan sel kosong. Lihat daftar file untuk mengetahui PDF yang dilewati karena tidak dapat dibaca atau menggunakan formulir XFA.
 
-Jika seseorang mencetak atau meratakan formulir yang diisi, jawabannya menjadi bagian dari halaman. Mintalah salinan tersimpan yang masih memiliki bidang interaktif untuk disertakan dalam ekspor. Jika Anda memerlukan baris dan kolom dari tabel yang ada di halaman PDF, gunakan [Ekstrak Tabel dari PDF](/id/extract-pdf-tables/). Formulir diproses di browser Anda.
+Jika seseorang mencetak atau meratakan formulir yang diisi, jawabannya menjadi bagian dari halaman. Mintalah salinan tersimpan yang masih memiliki bidang interaktif untuk disertakan dalam ekspor. Jika Anda memerlukan baris dan kolom dari tabel yang ada di halaman PDF, gunakan [Ekstrak Tabel dari PDF](/id/tools/extract-pdf-tables/). Formulir diproses di browser Anda.
 
 ## Bagaimana bidang dicocokkan antarfile?
 

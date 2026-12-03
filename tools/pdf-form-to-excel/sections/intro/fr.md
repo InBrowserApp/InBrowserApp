@@ -8,7 +8,7 @@ Si 40 fournisseurs vous renvoient le même formulaire d’inscription, par exemp
 
 Utilisez des formulaires PDF interactifs, aussi appelés AcroForms, dont les champs peuvent être sélectionnés ou remplis. L’outil lit les champs de texte, les cases à cocher, les boutons radio, les menus déroulants et les zones de liste. Un champ manquant ou sans réponse donne une cellule vide. La liste des fichiers signale les PDF ignorés parce qu’ils sont illisibles ou qu’ils utilisent un formulaire XFA.
 
-Si un formulaire rempli a été imprimé ou aplati, les valeurs des champs sont intégrées à la page. Récupérez une copie interactive enregistrée pour l’ajouter au lot. Si vous souhaitez récupérer les lignes et les colonnes d’un tableau visible sur une page PDF, utilisez [Extraire les tableaux d’un PDF](/fr/extract-pdf-tables/). Vos formulaires sont traités dans votre navigateur.
+Si un formulaire rempli a été imprimé ou aplati, les valeurs des champs sont intégrées à la page. Récupérez une copie interactive enregistrée pour l’ajouter au lot. Si vous souhaitez récupérer les lignes et les colonnes d’un tableau visible sur une page PDF, utilisez [Extraire les tableaux d’un PDF](/fr/tools/extract-pdf-tables/). Vos formulaires sont traités dans votre navigateur.
 
 ## Comment les champs sont-ils rapprochés entre fichiers ?
 

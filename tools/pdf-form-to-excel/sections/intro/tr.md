@@ -8,7 +8,7 @@ Size gelen doldurulmuş PDF formlarını seçin. Çalışma kitabı önizlemesi 
 
 Tıklanabilen veya yazı yazılabilen alanlar içeren etkileşimli PDF formlarını kullanın. Bu formlara AcroForm da denir. Araç metin alanlarını, onay kutularını, seçenek düğmelerini, açılır menüleri ve liste kutularını okur. Alan eksikse veya yanıtlanmamışsa ilgili hücre boş kalır. Okunamadığı veya XFA formu içerdiği için atlanan PDF dosyalarını dosya listesinden kontrol edin.
 
-Biri doldurulmuş formu yazdırdıysa veya düzleştirdiyse alan değerleri sayfanın parçası hâline gelmiştir. Yanıtları toplu aktarıma katmak için formun kaydedilmiş etkileşimli kopyasını alın. PDF sayfasındaki bir tablonun satır ve sütunlarına ihtiyacınız varsa [PDF’den Tablo Çıkar](/tr/extract-pdf-tables/) aracını kullanın. Formlar tarayıcınızda işlenir.
+Biri doldurulmuş formu yazdırdıysa veya düzleştirdiyse alan değerleri sayfanın parçası hâline gelmiştir. Yanıtları toplu aktarıma katmak için formun kaydedilmiş etkileşimli kopyasını alın. PDF sayfasındaki bir tablonun satır ve sütunlarına ihtiyacınız varsa [PDF’den Tablo Çıkar](/tr/tools/extract-pdf-tables/) aracını kullanın. Formlar tarayıcınızda işlenir.
 
 ## Farklı dosyalardaki alanlar nasıl eşleştirilir?
 

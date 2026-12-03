@@ -8,7 +8,7 @@ Contohnya, jika 40 pembekal menghantar semula borang pendaftaran yang sama, anda
 
 Gunakan borang PDF interaktif dengan medan yang boleh diklik atau diisi, juga dikenali sebagai AcroForm. Alat ini membaca medan teks, kotak semak, butang pilihan tunggal, menu juntai bawah dan kotak senarai. Jika medan tidak dijawab atau tiada dalam borang, sel yang sepadan akan dibiarkan kosong. Semak senarai fail untuk mengenal pasti PDF yang dilangkau kerana tidak dapat dibaca atau menggunakan borang XFA.
 
-Jika pengisi mencetak atau meratakan borang yang telah diisi, jawapannya menjadi sebahagian daripada halaman. Minta salinan yang disimpan dengan medan interaktif agar fail itu boleh disertakan dalam eksport. Jika anda memerlukan baris dan lajur jadual yang tertera pada halaman PDF, gunakan [Ekstrak Jadual daripada PDF](/ms/extract-pdf-tables/). Borang anda diproses dalam pelayar anda.
+Jika pengisi mencetak atau meratakan borang yang telah diisi, jawapannya menjadi sebahagian daripada halaman. Minta salinan yang disimpan dengan medan interaktif agar fail itu boleh disertakan dalam eksport. Jika anda memerlukan baris dan lajur jadual yang tertera pada halaman PDF, gunakan [Ekstrak Jadual daripada PDF](/ms/tools/extract-pdf-tables/). Borang anda diproses dalam pelayar anda.
 
 ## Bagaimanakah medan dipadankan antara fail?
 

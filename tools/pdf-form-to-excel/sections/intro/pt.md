@@ -8,7 +8,7 @@ Por exemplo, se 40 fornecedores devolverem o mesmo formulário de cadastro, voc�
 
 Use formulários PDF interativos, também conhecidos como AcroForms, com campos em que você pode clicar ou digitar. A ferramenta lê campos de texto, caixas de seleção, botões de opção, menus suspensos e caixas de listagem. Campos ausentes ou sem resposta deixam a célula correspondente em branco. Na lista de arquivos, confira quais PDFs foram ignorados por não poderem ser lidos ou por conterem formulários XFA.
 
-Quando um formulário preenchido é impresso ou achatado, os valores dos campos passam a fazer parte da página. Consiga uma cópia interativa salva para incluí-la no lote. Se você precisa das linhas e colunas de uma tabela que aparece em uma página de PDF, use [Extrair tabelas de PDF](/pt/extract-pdf-tables/). Seus formulários são processados no navegador.
+Quando um formulário preenchido é impresso ou achatado, os valores dos campos passam a fazer parte da página. Consiga uma cópia interativa salva para incluí-la no lote. Se você precisa das linhas e colunas de uma tabela que aparece em uma página de PDF, use [Extrair tabelas de PDF](/pt/tools/extract-pdf-tables/). Seus formulários são processados no navegador.
 
 ## Como os campos são agrupados entre os arquivos?
 

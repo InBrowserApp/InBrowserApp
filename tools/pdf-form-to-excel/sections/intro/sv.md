@@ -8,7 +8,7 @@ Om exempelvis 40 leverantörer skickar tillbaka samma registreringsformulär kan
 
 Använd interaktiva PDF-formulär med fält som går att klicka på eller skriva i. De kallas även AcroForms. Verktyget läser textfält, kryssrutor, alternativknappar, rullgardinsmenyer och listrutor. Om ett fält är obesvarat eller saknas blir motsvarande cell tom. I fillistan ser du vilka PDF-filer som hoppades över för att de inte gick att läsa eller använder XFA-formulär.
 
-Om någon har skrivit ut eller plattat till sitt ifyllda formulär är svaren en fast del av sidan. Be om en sparad interaktiv kopia för att få med formuläret i exporten. Om du behöver rader och kolumner från en tabell på en PDF-sida använder du [Extrahera tabeller från PDF](/sv/extract-pdf-tables/). Formulären bearbetas i din webbläsare.
+Om någon har skrivit ut eller plattat till sitt ifyllda formulär är svaren en fast del av sidan. Be om en sparad interaktiv kopia för att få med formuläret i exporten. Om du behöver rader och kolumner från en tabell på en PDF-sida använder du [Extrahera tabeller från PDF](/sv/tools/extract-pdf-tables/). Formulären bearbetas i din webbläsare.
 
 ## Hur kopplas fält i olika filer ihop?
 

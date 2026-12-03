@@ -8,7 +8,7 @@ Ví dụ, nếu 40 nhà cung cấp gửi lại cùng một biểu mẫu đăng k
 
 Hãy dùng biểu mẫu PDF tương tác, còn gọi là AcroForm, có các trường bạn có thể bấm vào hoặc nhập nội dung. Công cụ đọc trường văn bản, ô đánh dấu, nút chọn một phương án, danh sách thả xuống và hộp danh sách. Trường chưa điền hoặc không có trong biểu mẫu sẽ để trống ô tương ứng. Hãy xem danh sách tệp để biết những tệp PDF bị bỏ qua vì không đọc được hoặc dùng biểu mẫu XFA.
 
-Nếu người gửi đã in hoặc làm phẳng biểu mẫu, các câu trả lời trở thành một phần của trang PDF. Hãy xin bản đã điền vẫn còn các trường tương tác để đưa vào đợt xuất. Nếu cần lấy các hàng và cột của bảng trên trang PDF, hãy dùng [Trích xuất bảng từ PDF](/vi/extract-pdf-tables/). Biểu mẫu được xử lý ngay trong trình duyệt của bạn.
+Nếu người gửi đã in hoặc làm phẳng biểu mẫu, các câu trả lời trở thành một phần của trang PDF. Hãy xin bản đã điền vẫn còn các trường tương tác để đưa vào đợt xuất. Nếu cần lấy các hàng và cột của bảng trên trang PDF, hãy dùng [Trích xuất bảng từ PDF](/vi/tools/extract-pdf-tables/). Biểu mẫu được xử lý ngay trong trình duyệt của bạn.
 
 ## Các trường được ghép giữa các tệp như thế nào?
 

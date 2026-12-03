@@ -8,7 +8,7 @@ For example, if 40 vendors return the same onboarding form, you can review their
 
 Use interactive PDF forms with fields you can click or type into, also known as AcroForms. The tool reads text fields, checkboxes, radio buttons, drop-down menus, and list boxes. Unanswered or missing fields leave the corresponding cell blank. Check the file list for PDFs skipped because they could not be read or use XFA forms.
 
-If someone printed or flattened their completed form, the field values are part of the page itself. Get a saved interactive copy to include it in a batch. If you need the rows and columns of a table printed on a PDF page, use [Extract PDF Tables](/extract-pdf-tables/). Your forms are processed in your browser.
+If someone printed or flattened their completed form, the field values are part of the page itself. Get a saved interactive copy to include it in a batch. If you need the rows and columns of a table printed on a PDF page, use [Extract PDF Tables](/tools/extract-pdf-tables/). Your forms are processed in your browser.
 
 ## How are fields matched across files?
 

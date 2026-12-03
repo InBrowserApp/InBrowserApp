@@ -8,7 +8,7 @@ Si 40 proveedores te devuelven el mismo formulario de alta, por ejemplo, puedes 
 
 Usa formularios PDF interactivos con campos que se pueden seleccionar o rellenar, también llamados AcroForms. La herramienta lee campos de texto, casillas de verificación, botones de opción, menús desplegables y cuadros de lista. Si un campo no existe o quedó sin responder, la celda correspondiente queda vacía. En la lista de archivos puedes ver qué PDF se omitieron porque no se pudieron leer o porque usan formularios XFA.
 
-Si alguien imprimió o aplanó el formulario rellenado, los valores de los campos se integraron en la página. Consigue una copia interactiva guardada para incluirla en el lote. Si necesitas las filas y columnas de una tabla que aparece en una página de un PDF, usa [Extraer tablas de PDF](/es/extract-pdf-tables/). Los formularios se procesan en tu navegador.
+Si alguien imprimió o aplanó el formulario rellenado, los valores de los campos se integraron en la página. Consigue una copia interactiva guardada para incluirla en el lote. Si necesitas las filas y columnas de una tabla que aparece en una página de un PDF, usa [Extraer tablas de PDF](/es/tools/extract-pdf-tables/). Los formularios se procesan en tu navegador.
 
 ## Cómo se relacionan los campos entre archivos
 

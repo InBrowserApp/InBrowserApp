@@ -8,7 +8,7 @@ Hvis for eksempel 40 leverandører sender tilbake det samme registreringsskjemae
 
 Bruk interaktive PDF-skjemaer med felt der du kan klikke eller skrive. Slike skjemaer kalles også AcroForms. Verktøyet leser tekstfelt, avmerkingsbokser, alternativknapper, rullegardinmenyer og listebokser. Ubesvarte eller manglende felt gir tomme celler. Fillisten viser PDF-filer som ble hoppet over fordi de ikke kunne leses eller bruker XFA-skjemaer.
 
-Hvis noen har skrevet ut eller flatet ut et utfylt skjema, er svarene blitt en fast del av siden. Be om en lagret, interaktiv kopi for å ta med skjemaet i eksporten. Hvis du trenger rader og kolonner fra en tabell på en PDF-side, bruker du [Hent ut tabeller fra PDF](/no/extract-pdf-tables/). Skjemaene behandles i nettleseren din.
+Hvis noen har skrevet ut eller flatet ut et utfylt skjema, er svarene blitt en fast del av siden. Be om en lagret, interaktiv kopi for å ta med skjemaet i eksporten. Hvis du trenger rader og kolonner fra en tabell på en PDF-side, bruker du [Hent ut tabeller fra PDF](/no/tools/extract-pdf-tables/). Skjemaene behandles i nettleseren din.
 
 ## Hvordan kobles felt i ulike filer sammen?
 

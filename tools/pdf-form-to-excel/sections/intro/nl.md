@@ -8,7 +8,7 @@ Als bijvoorbeeld 40 leveranciers hetzelfde registratieformulier terugsturen, kun
 
 Gebruik interactieve PDF-formulieren met velden waarop je kunt klikken of waarin je kunt typen. Deze formulieren heten ook wel AcroForms. De tool leest tekstvelden, selectievakjes, keuzerondjes, vervolgkeuzemenu’s en keuzelijsten. Bij onbeantwoorde of ontbrekende velden blijft de bijbehorende cel leeg. In de bestandslijst zie je welke PDF’s zijn overgeslagen omdat ze onleesbaar zijn of XFA-formulieren gebruiken.
 
-Als iemand een ingevuld formulier heeft afgedrukt of afgevlakt, staan de veldwaarden vast op de pagina. Vraag om een opgeslagen interactieve kopie om het formulier mee te nemen in de export. Heb je juist de rijen en kolommen van een tabel op een PDF-pagina nodig, gebruik dan [Tabellen uit PDF halen](/nl/extract-pdf-tables/). Je formulieren worden in je browser verwerkt.
+Als iemand een ingevuld formulier heeft afgedrukt of afgevlakt, staan de veldwaarden vast op de pagina. Vraag om een opgeslagen interactieve kopie om het formulier mee te nemen in de export. Heb je juist de rijen en kolommen van een tabel op een PDF-pagina nodig, gebruik dan [Tabellen uit PDF halen](/nl/tools/extract-pdf-tables/). Je formulieren worden in je browser verwerkt.
 
 ## Hoe worden velden uit verschillende bestanden gekoppeld?
 

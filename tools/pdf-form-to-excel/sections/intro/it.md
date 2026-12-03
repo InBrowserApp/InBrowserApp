@@ -8,7 +8,7 @@ Se 40 fornitori ti restituiscono lo stesso modulo di registrazione, per esempio,
 
 Usa moduli PDF interattivi, detti anche AcroForms, con campi che puoi selezionare o compilare. Lo strumento legge campi di testo, caselle di controllo, pulsanti di opzione, menu a discesa e caselle di riepilogo. La cella corrispondente resta vuota se il campo manca o non è stato compilato. L’elenco dei file indica i PDF ignorati perché non erano leggibili o perché usano moduli XFA.
 
-Se un modulo compilato è stato stampato o appiattito, i valori dei campi fanno parte della pagina. Procurati una copia interattiva salvata per includerla nel gruppo. Se ti servono le righe e le colonne di una tabella visibile su una pagina PDF, usa [Estrai tabelle da PDF](/it/extract-pdf-tables/). I moduli vengono elaborati nel browser.
+Se un modulo compilato è stato stampato o appiattito, i valori dei campi fanno parte della pagina. Procurati una copia interattiva salvata per includerla nel gruppo. Se ti servono le righe e le colonne di una tabella visibile su una pagina PDF, usa [Estrai tabelle da PDF](/it/tools/extract-pdf-tables/). I moduli vengono elaborati nel browser.
 
 ## Come vengono abbinati i campi tra i file?
 

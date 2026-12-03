@@ -8,7 +8,7 @@ Wenn beispielsweise 40 Lieferanten dasselbe Registrierungsformular zurücksenden
 
 Verwende interaktive PDF-Formulare mit Feldern, die sich anklicken oder ausfüllen lassen. Solche Formulare heißen auch AcroForms. Das Tool liest Textfelder, Kontrollkästchen, Optionsfelder, Dropdown-Menüs und Auswahllisten. Bei unbeantworteten oder fehlenden Feldern bleibt die jeweilige Zelle leer. PDFs, die sich nicht lesen lassen oder XFA-Formulare verwenden, sind in der Dateiliste gekennzeichnet.
 
-Wurde ein ausgefülltes Formular gedruckt oder wurden seine Felder fest mit der Seite verbunden, stehen die Feldwerte nur noch auf der Seite. Besorge dir für den gemeinsamen Export eine gespeicherte, interaktive Kopie. Wenn du Zeilen und Spalten einer Tabelle auf einer PDF-Seite brauchst, nutze [Tabellen aus PDF extrahieren](/de/extract-pdf-tables/). Die Verarbeitung findet in deinem Browser statt.
+Wurde ein ausgefülltes Formular gedruckt oder wurden seine Felder fest mit der Seite verbunden, stehen die Feldwerte nur noch auf der Seite. Besorge dir für den gemeinsamen Export eine gespeicherte, interaktive Kopie. Wenn du Zeilen und Spalten einer Tabelle auf einer PDF-Seite brauchst, nutze [Tabellen aus PDF extrahieren](/de/tools/extract-pdf-tables/). Die Verarbeitung findet in deinem Browser statt.
 
 ## Wie werden Felder aus verschiedenen Dateien zugeordnet?
 
