@@ -7,24 +7,9 @@ export type LayerKind =
   | "drill"
   | "other"
 
-export type Side = "top" | "bottom" | "inner"
+type Side = "top" | "bottom" | "inner"
 
 export type LayerType = { kind: LayerKind; side?: Side }
-
-const artwork =
-  /\.(?:gbr|ger|art|pho|gbl|gbo|gbp|gbs|gml|gko|gm\d+|gpb|gpt|gto|gtp|gts|gtl|g\d+)$/i
-const drill = /\.(?:drl|xnc|exc|drd|ncd|tap|xln)$/i
-const text = /\.txt$/i
-
-export const accept =
-  ".zip,.gbr,.ger,.art,.pho,.gbl,.gbo,.gbp,.gbs,.gml,.gko,.gm1,.gpt,.gpb,.gto,.gtp,.gts,.gtl,.drl,.xnc,.exc,.drd,.ncd,.tap,.xln,.txt"
-
-export function candidateName(name: string) {
-  return (
-    !/(?:^|\/)(?:__MACOSX\/|\.[^/]*$)/.test(name) &&
-    (artwork.test(name) || drill.test(name) || text.test(name))
-  )
-}
 
 const x2Kinds: Record<string, LayerKind> = {
   copper: "copper",
@@ -49,16 +34,53 @@ const extensionTypes: Record<string, LayerType> = {
   gml: { kind: "outline" },
 }
 
+const artworkExtensions = new Set([
+  "gbr",
+  "ger",
+  "art",
+  "pho",
+  ...Object.keys(extensionTypes),
+])
+const drillExtensions = new Set([
+  "drl",
+  "xnc",
+  "exc",
+  "drd",
+  "ncd",
+  "tap",
+  "xln",
+])
+const numberedArtwork = /^gm?\d+$/
+const gerberHeader = /%FS[^*]*X\d\dY\d\d\*/i
+
+function extensionOf(name: string) {
+  return /\.([^./]+)$/.exec(name.toLowerCase())?.[1] ?? ""
+}
+
+export function candidateName(name: string) {
+  if (/(?:^|\/)(?:__MACOSX\/|\.[^/]*$)/.test(name)) return false
+  const extension = extensionOf(name)
+  return (
+    artworkExtensions.has(extension) ||
+    numberedArtwork.test(extension) ||
+    drillExtensions.has(extension) ||
+    extension === "txt"
+  )
+}
+
 export function layerType(name: string, contents: string): LayerType | null {
-  const hasGerberHeader = /%FS[^*]*X\d\dY\d\d\*/i.test(contents)
+  const extension = extensionOf(name)
+  const hasGerberHeader = gerberHeader.test(contents)
   if (!hasGerberHeader) {
     if (
       /^\s*(?:M48\b|(?:METRIC|INCH)(?=,|\s|$))/im.test(contents) ||
-      drill.test(name)
+      drillExtensions.has(extension)
     ) {
       return { kind: "drill" }
     }
-    return artwork.test(name) ? { kind: "other" } : null
+    return artworkExtensions.has(extension) || numberedArtwork.test(extension)
+      ? { kind: "other" }
+      : null
   }
 
   const functionAttribute = /(?:%|#@!\s*)TF\.FileFunction,([^*\r\n]+)/i.exec(
@@ -66,7 +88,8 @@ export function layerType(name: string, contents: string): LayerType | null {
   )
   if (functionAttribute?.[1]) {
     const [kind, ...details] = functionAttribute[1].toLowerCase().split(",")
-    const type = x2Kinds[kind ?? ""]
+    const type =
+      kind && Object.hasOwn(x2Kinds, kind) ? x2Kinds[kind] : undefined
     if (type) {
       const side = details.includes("top")
         ? "top"
@@ -79,12 +102,29 @@ export function layerType(name: string, contents: string): LayerType | null {
     }
   }
 
-  const extension = name.toLowerCase().split(".").at(-1) ?? ""
-  const extensionType = extensionTypes[extension]
-  if (extensionType) return extensionType
+  if (Object.hasOwn(extensionTypes, extension))
+    return extensionTypes[extension]!
   if (/^g\d+$/.test(extension)) return { kind: "copper", side: "inner" }
 
   const filename = name.split("/").at(-1)!.toLowerCase()
+  const kicadLayer =
+    /(?:^|[_. -])(f|b|in\d+)[_.-](cu|mask|silks?|silkscreen|paste)\.[^.]+$/.exec(
+      filename
+    )
+  if (kicadLayer) {
+    const [, sideName, layerName] = kicadLayer
+    const side =
+      sideName === "f" ? "top" : sideName === "b" ? "bottom" : "inner"
+    const kind =
+      layerName === "cu"
+        ? "copper"
+        : layerName === "mask"
+          ? "solderMask"
+          : layerName === "paste"
+            ? "paste"
+            : "silkscreen"
+    return { kind, side }
+  }
   const side: Side | undefined = /(?:^|[_. -])(?:f|top)[_. -]/.test(filename)
     ? "top"
     : /(?:^|[_. -])(?:b|bot|bottom)[_. -]/.test(filename)
@@ -109,24 +149,30 @@ export function layerType(name: string, contents: string): LayerType | null {
 export function inputIssue(contents: string, kind: LayerKind) {
   if (kind === "drill") {
     const data = contents.replace(/^\s*;.*$/gm, "")
-    if (/^\s*(?:R\d+|G93\b)/im.test(data)) return "unsupported" as const
-    const hasIntegerPositions = /[XY][+-]?\d+(?![\d.])/i.test(data)
+    // Drill hits and G85 slots work in the renderer. Its modal routing and
+    // incremental coordinates may instead move or extend the wrong feature.
+    if (/^[ \t]*(?:R\d+|G(?:0[0-3]|9[13])(?!\d)|M1[56](?!\d))/im.test(data)) {
+      return "unsupported" as const
+    }
+    const hasIntegerPositions = /[XY][+-]?\d*[1-9]\d*(?![\d.])/i.test(data)
     const hasFormat =
-      /;\s*(?:FILE_FORMAT=\d:\d|FORMAT=\{\d:\d)|(?:METRIC|INCH),[^\r\n]*0+\.0+/i.test(
+      /;\s*(?:FILE_FORMAT=\d:\d|FORMAT=\{(?:\d:\d|[^}\r\n]*\bdecimal\b))|(?:METRIC|INCH),[^\r\n]*0+\.0+/i.test(
         contents
       )
     // LZ/TZ alone specifies zero handling, not the integer and decimal widths.
     if (hasIntegerPositions && !hasFormat) return "drillFormat" as const
   } else {
-    if (!/%FS[^*]*X\d\dY\d\d\*/i.test(contents)) return "badLayer" as const
     // This renderer cannot invert an entire film or transform/block apertures.
     if (
-      /%(?:AB|IPNEG|LM[XY]|LR(?!0(?:\.0+)?\*)|LS(?!1(?:\.0+)?\*))/i.test(
+      /%(?:AB|IPNEG|FS[LT]?I|LM[XY]|LR(?!0(?:\.0+)?\*)|LS(?!1(?:\.0+)?\*))/i.test(
         contents
-      )
+      ) ||
+      /(?:^|\*)\s*G91\*/i.test(contents)
     ) {
       return "unsupported" as const
     }
+    if (!gerberHeader.test(contents) || !/M02\*\s*$/i.test(contents))
+      return "badLayer" as const
   }
   return null
 }

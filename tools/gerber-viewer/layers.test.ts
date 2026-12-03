@@ -26,6 +26,18 @@ describe("PCB layer import", () => {
       side: "top",
     })
     expect(layerType("controller.GKO", header)).toEqual({ kind: "outline" })
+    expect(layerType("MaskBoard-F_Cu.gbr", header)).toEqual({
+      kind: "copper",
+      side: "top",
+    })
+    expect(layerType("OutlineTester-B_Mask.gbr", header)).toEqual({
+      kind: "solderMask",
+      side: "bottom",
+    })
+    expect(layerType("board.constructor", header)).toEqual({
+      kind: "other",
+      side: undefined,
+    })
     expect(layerType("controller.G2", header)).toEqual({
       kind: "copper",
       side: "inner",
@@ -48,7 +60,14 @@ describe("PCB layer import", () => {
       inputIssue(drill.replace("X1234Y5678", "X12.34Y56.78"), "drill")
     ).toBeNull()
     expect(inputIssue("M48\nR3X0.5Y0.5", "drill")).toBe("unsupported")
+    expect(inputIssue("M48\nG91\nX1.0Y2.0", "drill")).toBe("unsupported")
+    expect(inputIssue("M48\nG00X1.0Y1.0\nM15\nG01X3.0Y1.0", "drill")).toBe(
+      "unsupported"
+    )
+    expect(inputIssue("M48\nMETRIC\nX1.0Y1.0G85X3.0Y1.0", "drill")).toBeNull()
+    expect(inputIssue("%FSLIX36Y36*%", "copper")).toBe("unsupported")
     expect(inputIssue(header + "%LR90*%", "copper")).toBe("unsupported")
+    expect(inputIssue(header + "X1Y2D03*", "copper")).toBe("badLayer")
     expect(inputIssue("not a fabrication layer", "outline")).toBe("badLayer")
   })
 

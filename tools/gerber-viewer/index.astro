@@ -29,5 +29,6 @@ const Intro = resolveLocale<AstroComponentFactory>(
 
 <ToolPageShell title={meta.name} description={meta.description}>
   <Client client:load messages={messages} lang={lang} />
-  <ToolArticle><Intro /></ToolArticle>
+  <ToolArticle className="rtl:[&_ul]:ml-0 rtl:[&_ul]:ms-6"><Intro /></ToolArticle>
+  <p class="text-xs text-muted-foreground"><a href="/licenses/gerber-to-svg.txt">gerber-to-svg</a></p>
 </ToolPageShell>

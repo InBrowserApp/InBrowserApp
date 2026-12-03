@@ -1,4 +1,4 @@
-import { unzip, strFromU8 } from "fflate"
+import { openZipArchive } from "@workspace/archive/zip"
 import rendererUrl from "gerber-to-svg/dist/gerber-to-svg.min.js?url&no-inline"
 import workerUrl from "./workers/render.js?url&no-inline"
 import { candidateName, inputIssue, layerType, millimeterBox } from "./layers"
@@ -24,7 +24,6 @@ export type Board = {
 
 type Candidate = { name: string; contents: string }
 type Rendered = {
-  id: number
   svg: string
   viewBox?: number[]
   units: "in" | "mm"
@@ -51,45 +50,41 @@ const order: LayerKind[] = [
   "drill",
 ]
 
-function unzipLayers(bytes: Uint8Array) {
-  return new Promise<Candidate[]>((resolve, reject) => {
-    // Avoid expanding unrelated ZIP entries and cap the browser memory required
-    // for the selected layer data before inflating any of those entries.
-    let size = 0
-    unzip(
-      bytes,
-      {
-        filter: ({ name, originalSize }) => {
-          if (!candidateName(name)) return false
-          size += originalSize
-          if (size > 128 * 1024 * 1024)
-            throw new RangeError("ZIP artwork exceeds 128 MiB")
-          return true
-        },
-      },
-      (error, extracted) => {
-        if (error) reject(error)
-        else
-          resolve(
-            Object.entries(extracted).map(([name, data]) => ({
-              name,
-              contents: strFromU8(data),
-            }))
-          )
-      }
+async function unzipLayers(file: File, signal: AbortSignal) {
+  const archive = await openZipArchive(file, "archive")
+  try {
+    const entries = archive.entries.filter(
+      ({ kind, path }) => kind === "file" && candidateName(path)
     )
-  })
+    const size = entries.reduce((bytes, entry) => bytes + entry.size, 0)
+    if (size > 128 * 1024 * 1024)
+      throw new RangeError("ZIP artwork exceeds 128 MiB")
+    const candidates: Candidate[] = []
+    for (const { path } of entries) {
+      signal.throwIfAborted()
+      candidates.push({
+        name: path,
+        contents: await (await archive.readEntry(path)).text(),
+      })
+    }
+    return candidates
+  } finally {
+    await archive.dispose()
+  }
 }
 
-async function readCandidates(files: File[], issues: Issue[]) {
+async function readCandidates(
+  files: File[],
+  issues: Issue[],
+  signal: AbortSignal
+) {
   const candidates: Candidate[] = []
 
   for (const file of files) {
+    signal.throwIfAborted()
     if (/\.zip$/i.test(file.name)) {
       try {
-        candidates.push(
-          ...(await unzipLayers(new Uint8Array(await file.arrayBuffer())))
-        )
+        candidates.push(...(await unzipLayers(file, signal)))
       } catch {
         issues.push({ name: file.name, reason: "badArchive" })
       }
@@ -105,13 +100,12 @@ async function readCandidates(files: File[], issues: Issue[]) {
 }
 
 function plotLayers(
-  layers: Array<LayerType & Candidate & { id: number; color: string }>,
+  layers: Array<LayerType & Candidate & { color: string }>,
   signal: AbortSignal
 ) {
   return new Promise<Rendered[]>((resolve, reject) => {
     signal.throwIfAborted()
     const worker = new Worker(workerUrl)
-    const results: Rendered[] = []
     function stop() {
       worker.terminate()
       signal.removeEventListener("abort", abort)
@@ -122,12 +116,9 @@ function plotLayers(
     }
 
     signal.addEventListener("abort", abort, { once: true })
-    worker.onmessage = ({ data }: MessageEvent<Rendered | null>) => {
-      if (data) results.push(data)
-      else {
-        stop()
-        resolve(results)
-      }
+    worker.onmessage = ({ data }: MessageEvent<Rendered[]>) => {
+      stop()
+      resolve(data)
     }
     worker.onerror = (error) => {
       stop()
@@ -135,8 +126,7 @@ function plotLayers(
     }
     worker.postMessage({
       rendererUrl: new URL(rendererUrl, location.href).href,
-      layers: layers.map(({ id, contents, color, kind }) => ({
-        id,
+      layers: layers.map(({ contents, color, kind }) => ({
         contents,
         color,
         isDrill: kind === "drill",
@@ -151,7 +141,7 @@ export async function openBoard(
   signal: AbortSignal
 ): Promise<Board> {
   const issues: Issue[] = []
-  const candidates = await readCandidates(files, issues)
+  const candidates = await readCandidates(files, issues, signal)
   signal.throwIfAborted()
   const inputs = candidates.flatMap(({ name, contents }, id) => {
     const type = layerType(name, contents)
@@ -175,9 +165,8 @@ export async function openBoard(
   if (!inputs.length) return { layers: [], issues }
 
   const renders = await plotLayers(inputs, signal)
-  const byId = new Map(renders.map((render) => [render.id, render]))
-  const layers = inputs.flatMap(({ id, kind, side, name, color }) => {
-    const render = byId.get(id)
+  const layers = inputs.flatMap(({ id, kind, side, name, color }, index) => {
+    const render = renders[index]
     const box = render?.viewBox && millimeterBox(render.viewBox, render.units)
     if (!render?.svg || !box) {
       issues.push({ name, reason: "badLayer" })

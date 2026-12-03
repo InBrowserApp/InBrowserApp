@@ -2,18 +2,20 @@
 // script inside this worker. Its Node entry depends on Node streams.
 self.onmessage = async ({ data: { rendererUrl, layers } }) => {
   importScripts(rendererUrl)
+  const rendered = []
   for (const layer of layers) {
-    const result = await renderLayer(layer)
-    self.postMessage(result)
+    rendered.push(await renderLayer(layer))
   }
-  self.postMessage(null)
+  self.postMessage(rendered)
 }
 
-function renderLayer({ id, contents, color, isDrill, isOutline }) {
+function renderLayer({ contents, color, isDrill, isOutline }) {
   return new Promise((resolve) => {
     let incomplete = false
     const renderer = self.gerberToSvg(
-      isDrill ? contents : contents.replace(/%T[FADO][^%]*%/g, ""),
+      isDrill
+        ? contents.replace(/^[ \t]*;[ \t]+(?=(?:FILE_FORMAT|FORMAT)=)/gm, ";")
+        : contents.replace(/%T[FADO][^%]*%/g, ""),
       {
         filetype: isDrill ? "drill" : "gerber",
         attributes: { color },
@@ -22,7 +24,6 @@ function renderLayer({ id, contents, color, isDrill, isOutline }) {
       (error, svg) => {
         const viewBox = renderer.viewBox
         resolve({
-          id,
           svg: error ? "" : svg,
           viewBox,
           units: renderer.units,

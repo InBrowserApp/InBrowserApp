@@ -10,12 +10,15 @@
   "dependencies": {
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
-    "fflate": "catalog:",
+    "@workspace/archive": "workspace:*",
     "gerber-to-svg": "catalog:"
   },
   "peerDependencies": {
     "astro": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:"
+  },
+  "devDependencies": {
+    "vitest": "catalog:"
   }
 }

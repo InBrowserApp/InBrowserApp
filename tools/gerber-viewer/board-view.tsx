@@ -235,11 +235,13 @@ export function BoardView({
             {hidden.size ? m.showAll : m.hideAll}
           </Button>
         </div>
-        <ul className="min-h-0 divide-y overflow-y-auto md:max-h-92">
+        <ul className="min-h-0 divide-y overflow-y-auto md:max-h-112">
           {layers.map(({ id, kind, side, color, name }) => (
             <li key={id}>
               <label
-                aria-label={name}
+                aria-label={[m[kind], side && m[side], name]
+                  .filter(Boolean)
+                  .join(" · ")}
                 htmlFor={layerId + id}
                 className="flex cursor-pointer items-center gap-2.5 px-3 py-2.5 text-sm hover:bg-muted/60"
               >
