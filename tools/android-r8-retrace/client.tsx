@@ -68,7 +68,7 @@ export default function Client({ messages: m }: { messages: Messages }) {
   }
 
   function tryExample() {
-    const file = new File([example.mapping], "example.mapping.txt")
+    const file = new File([example.mapping], "demo.mapping.txt")
     setMapping(file)
     setTrace(example.trace)
     run(file, example.trace)

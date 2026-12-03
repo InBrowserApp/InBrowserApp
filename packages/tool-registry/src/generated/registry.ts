@@ -2658,12 +2658,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Khôi phục dấu vết ngăn xếp Java hoặc Kotlin trên Android bằng tệp mapping.txt tương ứng của R8 hoặc ProGuard. Xem tên lớp, tên phương thức và số dòng gốc ngay trong trình duyệt.",
       },
       "zh-CN": {
-        name: "Android R8 堆栈轨迹还原工具",
+        name: "Android R8 堆栈还原",
         description:
           "使用对应的 R8 或 ProGuard mapping.txt 对 Android Java 和 Kotlin 堆栈轨迹进行反混淆，在浏览器中还原类名、方法名和源码行号。",
       },
       "zh-TW": {
-        name: "Android R8 堆疊追蹤還原工具",
+        name: "Android R8 堆疊還原",
         description:
           "使用相符的 R8 或 ProGuard mapping.txt 解除 Android Java 和 Kotlin 堆疊追蹤的混淆，在瀏覽器中還原類別名稱、方法名稱和原始碼行號。",
       },
@@ -106906,12 +106906,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Khôi phục dấu vết ngăn xếp Java hoặc Kotlin trên Android bằng tệp mapping.txt tương ứng của R8 hoặc ProGuard. Xem tên lớp, tên phương thức và số dòng gốc ngay trong trình duyệt.",
       },
       "zh-CN": {
-        name: "Android R8 堆栈轨迹还原工具",
+        name: "Android R8 堆栈还原",
         description:
           "使用对应的 R8 或 ProGuard mapping.txt 对 Android Java 和 Kotlin 堆栈轨迹进行反混淆，在浏览器中还原类名、方法名和源码行号。",
       },
       "zh-TW": {
-        name: "Android R8 堆疊追蹤還原工具",
+        name: "Android R8 堆疊還原",
         description:
           "使用相符的 R8 或 ProGuard mapping.txt 解除 Android Java 和 Kotlin 堆疊追蹤的混淆，在瀏覽器中還原類別名稱、方法名稱和原始碼行號。",
       },

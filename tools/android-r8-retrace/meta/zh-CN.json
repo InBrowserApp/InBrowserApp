@@ -1,4 +1,4 @@
 {
-  "name": "Android R8 堆栈轨迹还原工具",
+  "name": "Android R8 堆栈还原",
   "description": "使用对应的 R8 或 ProGuard mapping.txt 对 Android Java 和 Kotlin 堆栈轨迹进行反混淆，在浏览器中还原类名、方法名和源码行号。"
 }

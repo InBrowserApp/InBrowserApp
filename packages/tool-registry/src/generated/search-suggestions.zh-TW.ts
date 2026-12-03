@@ -99,7 +99,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
-    name: "Android R8 堆疊追蹤還原工具",
+    name: "Android R8 堆疊還原",
     slug: "android-r8-retrace",
   },
   {
