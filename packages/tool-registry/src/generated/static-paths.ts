@@ -24382,6 +24382,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gerber-viewer",
+    language: "ar",
+  },
+  {
+    slug: "gerber-viewer",
+    language: "de",
+  },
+  {
+    slug: "gerber-viewer",
+    language: "en",
+  },
+  {
+    slug: "gerber-viewer",
+    language: "es",
+  },
+  {
+    slug: "gerber-viewer",
+    language: "fr",
+  },
+  {
+    slug: "gerber-viewer",
+    language: "he",
+  },
+  {
+    slug: "gerber-viewer",
+    language: "hi",
+  },
+  {
+    slug: "gerber-viewer",
+    language: "id",
+  },
+  {
+    slug: "gerber-viewer",
+    language: "it",
+  },
+  {
+    slug: "gerber-viewer",
+    language: "ja",
+  },
+  {
+    slug: "gerber-viewer",
+    language: "ko",
+  },
+  {
+    slug: "gerber-viewer",
+    language: "ms",
+  },
+  {
+    slug: "gerber-viewer",
+    language: "nl",
+  },
+  {
+    slug: "gerber-viewer",
+    language: "no",
+  },
+  {
+    slug: "gerber-viewer",
+    language: "pl",
+  },
+  {
+    slug: "gerber-viewer",
+    language: "pt",
+  },
+  {
+    slug: "gerber-viewer",
+    language: "ru",
+  },
+  {
+    slug: "gerber-viewer",
+    language: "sv",
+  },
+  {
+    slug: "gerber-viewer",
+    language: "th",
+  },
+  {
+    slug: "gerber-viewer",
+    language: "tr",
+  },
+  {
+    slug: "gerber-viewer",
+    language: "vi",
+  },
+  {
+    slug: "gerber-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "gerber-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "gif-compressor",
     language: "ar",
   },

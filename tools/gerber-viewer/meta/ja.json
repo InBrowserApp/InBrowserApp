@@ -1,0 +1,4 @@
+{
+  "name": "Gerber・Excellon ビューアー",
+  "description": "PCB 製造用 ZIP に含まれる Gerber レイヤーと Excellon ドリルファイルを開き、銅箔、ソルダーマスク、シルク、基板外形をブラウザーで重ねて確認できます。"
+}

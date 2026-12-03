@@ -1,0 +1,4 @@
+{
+  "name": "Visualizador de Gerber e Excellon",
+  "description": "Abra camadas Gerber e arquivos de furação Excellon de um ZIP de fabricação de PCB. Sobreponha cobre, máscara de solda, serigrafia e contorno da placa no navegador."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Gerber & Excellon Viewer",
+  "description": "Open Gerber layers and Excellon drill files from a PCB fabrication ZIP. Overlay copper, solder mask, silkscreen and the board outline in your browser."
+}

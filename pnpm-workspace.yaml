@@ -251,6 +251,7 @@ catalog:
   string_decoder: 1.3.0
   "@kenjiuno/msgreader": 1.29.0
   fflate: 0.8.3
+  gerber-to-svg: 4.2.8
   seek-bzip: 2.0.0
   odf-kit: 0.14.6
   saxes: 6.0.0

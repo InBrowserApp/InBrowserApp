@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse Gerber et Excellon",
+  "description": "Ouvrez les couches Gerber et les fichiers de perçage Excellon d’une archive ZIP de fabrication de PCB. Superposez le cuivre, le vernis épargne, la sérigraphie et le contour du circuit dans votre navigateur."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Gerber 및 Excellon 뷰어",
+  "description": "PCB 제작 ZIP의 Gerber 레이어와 Excellon 드릴 파일을 열고 브라우저에서 동박, 솔더 마스크, 실크스크린, 기판 외곽선을 겹쳐 확인합니다."
+}

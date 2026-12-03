@@ -1,0 +1,4 @@
+{
+  "name": "Visor de Gerber y Excellon",
+  "description": "Abre las capas Gerber y los archivos de taladrado Excellon de un ZIP de fabricación de PCB. Superpón el cobre, la máscara de soldadura, la serigrafía y el contorno de la placa en tu navegador."
+}

@@ -1328,6 +1328,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "geotiff-viewer",
   },
   {
+    category: "3d-cad",
+    name: "Gerber 및 Excellon 뷰어",
+    slug: "gerber-viewer",
+  },
+  {
     category: "image",
     name: "GIF 용량 줄이기",
     slug: "gif-compressor",

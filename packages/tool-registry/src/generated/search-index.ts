@@ -34204,6 +34204,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "gerber-viewer",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "layers",
+    tags: [
+      "gerber",
+      "excellon",
+      "pcb",
+      "gbr",
+      "drill",
+      "copper",
+      "solder mask",
+      "board outline",
+      "fabrication",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ملفات Gerber وExcellon",
+        description:
+          "افتح طبقات Gerber وملفات حفر Excellon من أرشيف ZIP لتصنيع لوحة دوائر مطبوعة (PCB). اعرض طبقات النحاس وقناع اللحام والطباعة الحريرية ومحيط اللوحة فوق بعضها في متصفحك.",
+      },
+      de: {
+        name: "Gerber- und Excellon-Betrachter",
+        description:
+          "Öffne Gerber-Lagen und Excellon-Bohrdateien aus einer ZIP-Datei für die Leiterplattenfertigung. Vergleiche Kupfer, Lötstoppmaske, Bestückungsdruck und Leiterplattenkontur direkt im Browser.",
+      },
+      en: {
+        name: "Gerber & Excellon Viewer",
+        description:
+          "Open Gerber layers and Excellon drill files from a PCB fabrication ZIP. Overlay copper, solder mask, silkscreen and the board outline in your browser.",
+      },
+      es: {
+        name: "Visor de Gerber y Excellon",
+        description:
+          "Abre las capas Gerber y los archivos de taladrado Excellon de un ZIP de fabricación de PCB. Superpón el cobre, la máscara de soldadura, la serigrafía y el contorno de la placa en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse Gerber et Excellon",
+        description:
+          "Ouvrez les couches Gerber et les fichiers de perçage Excellon d’une archive ZIP de fabrication de PCB. Superposez le cuivre, le vernis épargne, la sérigraphie et le contour du circuit dans votre navigateur.",
+      },
+      he: {
+        name: "מציג קובצי Gerber ו־Excellon",
+        description:
+          "פתחו שכבות Gerber וקובצי קידוח של Excellon מתוך ארכיון ZIP לייצור מעגל מודפס. הציגו בדפדפן את שכבות הנחושת, מסכת ההלחמה, הדפסת המשי ומתאר הלוח זו על גבי זו.",
+      },
+      hi: {
+        name: "Gerber और Excellon व्यूअर",
+        description:
+          "PCB फ़ैब्रिकेशन ZIP से Gerber लेयर और Excellon ड्रिल फ़ाइलें खोलें। कॉपर, सोल्डर मास्क, सिल्कस्क्रीन और बोर्ड की आउटलाइन को ब्राउज़र में एक साथ देखें।",
+      },
+      id: {
+        name: "Penampil Gerber dan Excellon",
+        description:
+          "Buka lapisan Gerber dan file bor Excellon dari paket ZIP fabrikasi PCB. Tumpuk lapisan tembaga, masker solder, silkscreen, dan garis tepi PCB langsung di browser.",
+      },
+      it: {
+        name: "Visualizzatore Gerber ed Excellon",
+        description:
+          "Apri gli strati Gerber e i file di foratura Excellon da uno ZIP di fabbricazione per PCB. Sovrapponi rame, maschera di saldatura, serigrafia e contorno della scheda nel browser.",
+      },
+      ja: {
+        name: "Gerber・Excellon ビューアー",
+        description:
+          "PCB 製造用 ZIP に含まれる Gerber レイヤーと Excellon ドリルファイルを開き、銅箔、ソルダーマスク、シルク、基板外形をブラウザーで重ねて確認できます。",
+      },
+      ko: {
+        name: "Gerber 및 Excellon 뷰어",
+        description:
+          "PCB 제작 ZIP의 Gerber 레이어와 Excellon 드릴 파일을 열고 브라우저에서 동박, 솔더 마스크, 실크스크린, 기판 외곽선을 겹쳐 확인합니다.",
+      },
+      ms: {
+        name: "Pemapar Gerber dan Excellon",
+        description:
+          "Buka lapisan Gerber dan fail gerudi Excellon daripada pakej ZIP fabrikasi PCB. Tindihkan lapisan kuprum, pelindung pateri, cetakan sutera dan garis luar papan dalam pelayar anda.",
+      },
+      nl: {
+        name: "Viewer voor Gerber en Excellon",
+        description:
+          "Open Gerber-lagen en Excellon-boorbestanden uit een ZIP voor de printplaatproductie. Leg koper, soldeermasker, opdruk en de printplaatcontour over elkaar in je browser.",
+      },
+      no: {
+        name: "Gerber- og Excellon-viser",
+        description:
+          "Åpne Gerber-lag og Excellon-borefiler fra en ZIP-fil for kretskortproduksjon. Legg kobber, loddemaske, komponenttrykk og kortkontur over hverandre i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka plików Gerber i Excellon",
+        description:
+          "Otwórz warstwy Gerber i pliki wierceń Excellon z archiwum ZIP do produkcji PCB. Nałóż na siebie miedź, maskę lutowniczą, nadruk i obrys płytki w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de Gerber e Excellon",
+        description:
+          "Abra camadas Gerber e arquivos de furação Excellon de um ZIP de fabricação de PCB. Sobreponha cobre, máscara de solda, serigrafia e contorno da placa no navegador.",
+      },
+      ru: {
+        name: "Просмотр Gerber и Excellon",
+        description:
+          "Откройте слои Gerber и файлы сверления Excellon из ZIP-архива для производства печатной платы. Наложите друг на друга слои меди, паяльной маски, шелкографии и контур платы прямо в браузере.",
+      },
+      sv: {
+        name: "Gerber- och Excellon-visare",
+        description:
+          "Öppna Gerber-lager och Excellon-borrfiler från en zip-fil för kretskortstillverkning. Lägg koppar, lödmask, märktryck och kortkontur ovanpå varandra i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดู Gerber และ Excellon",
+        description:
+          "เปิดเลเยอร์ Gerber และไฟล์เจาะ Excellon จาก ZIP สำหรับผลิต PCB ดูเลเยอร์ทองแดง โซลเดอร์มาสก์ ซิลค์สกรีน และเส้นขอบบอร์ดซ้อนกันได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Gerber ve Excellon Görüntüleyici",
+        description:
+          "PCB üretim ZIP arşivinden Gerber katmanlarını ve Excellon delik dosyalarını açın. Bakır, lehim maskesi, serigrafi ve kart konturunu tarayıcınızda üst üste görüntüleyin.",
+      },
+      vi: {
+        name: "Trình xem Gerber và Excellon",
+        description:
+          "Mở các lớp Gerber và tệp khoan Excellon từ gói ZIP sản xuất PCB. Chồng các lớp đồng, chống hàn, in ký hiệu và đường viền bo mạch ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Gerber 和 Excellon 查看器",
+        description:
+          "打开 PCB 制造 ZIP 中的 Gerber 图层和 Excellon 钻孔文件，在浏览器中叠加查看铜层、阻焊层、丝印层和板框。",
+      },
+      "zh-TW": {
+        name: "Gerber 與 Excellon 檢視器",
+        description:
+          "開啟 PCB 製造 ZIP 中的 Gerber 圖層和 Excellon 鑽孔檔，在瀏覽器中疊加檢視銅箔層、防焊層、絲印層和板框。",
+      },
+    },
+  },
+  {
     slug: "gif-compressor",
     category: "image",
     icon: "minimize-2",
