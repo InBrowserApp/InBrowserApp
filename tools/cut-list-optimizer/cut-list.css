@@ -32,10 +32,22 @@
   stroke: var(--cut-line);
   stroke-width: 0.65px;
 }
-.cut-list-part-id {
+.cut-list-diagram[data-kerf="true"] .cut-list-outline {
+  stroke-width: 0.3px;
+}
+
+.cut-list-part-id,
+.cut-list-part-size {
   fill: var(--cut-ink);
   font-family: ui-monospace, monospace;
+}
+
+.cut-list-part-id {
   font-weight: 650;
+}
+
+.cut-list-part-size {
+  font-size: 19px;
 }
 .cut-list-kerf-key {
   background: #b96f34;
@@ -52,6 +64,16 @@
   }
 }
 
+@media screen and (max-width: 479px) {
+  .cut-list-part-size {
+    display: none;
+  }
+
+  .cut-list-part-id[data-with-size="true"] {
+    translate: 0 10px;
+  }
+}
+
 @media print {
   body:has(.cut-list-print)
     :where(*):not(:has(.cut-list-print), .cut-list-print, .cut-list-print *) {
@@ -61,6 +83,7 @@
   body:has(.cut-list-print)
     :where(div, main, section, astro-island):has(.cut-list-print) {
     display: block !important;
+    position: static;
     margin: 0;
     padding: 0;
     min-height: 0;

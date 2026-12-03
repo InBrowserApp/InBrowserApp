@@ -127,6 +127,7 @@ function SheetDetails({
           <CuttingDiagram
             sheet={sheet}
             stock={stock}
+            format={format}
             label={interpolate(m.diagram, "number", formattedNumber)}
           />
         </div>

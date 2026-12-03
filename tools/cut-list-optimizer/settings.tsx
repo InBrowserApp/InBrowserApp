@@ -62,6 +62,7 @@ function SelectField<T extends string>({
       {label}
       <select
         className={selectClass}
+        aria-label={label}
         value={value}
         onChange={(event) => onChange(event.target.value as T)}
       >

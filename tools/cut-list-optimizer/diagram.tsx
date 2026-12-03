@@ -1,14 +1,17 @@
 import { useId } from "react"
 import type { Sheet, Stock } from "./core/pack"
+import type { PlanFormat } from "./messages"
 
 export function CuttingDiagram({
   sheet,
   stock,
   label,
+  format,
 }: {
   sheet: Sheet
   stock: Stock
   label: string
+  format: PlanFormat
 }) {
   const hatch = useId()
   const scale = 1000 / Math.max(stock.length, stock.width)
@@ -18,6 +21,7 @@ export function CuttingDiagram({
     <svg
       role="img"
       aria-label={label}
+      data-kerf={stock.kerf > 0}
       className="cut-list-diagram mx-auto block h-auto max-h-[28rem] w-full"
       viewBox={`0 0 ${length} ${width}`}
       width={length}
@@ -62,6 +66,8 @@ export function CuttingDiagram({
           (vertical ? h : w) / (0.7 * part.id.length),
           (vertical ? w : h) * 0.7
         )
+        const size = format.dimensions(part.length, part.width)
+        const showSize = !vertical && h >= 75 && w >= size.length * 12
         return (
           <g key={`${part.x}:${part.y}`}>
             <title>{part.name ? `${part.id} · ${part.name}` : part.id}</title>
@@ -75,7 +81,7 @@ export function CuttingDiagram({
             />
             <text
               x={centerX}
-              y={centerY}
+              y={showSize ? centerY - 10 : centerY}
               dominantBaseline="central"
               textAnchor="middle"
               fontSize={fontSize}
@@ -83,9 +89,21 @@ export function CuttingDiagram({
                 vertical ? `rotate(-90 ${centerX} ${centerY})` : undefined
               }
               className="cut-list-part-id"
+              data-with-size={showSize}
             >
               {part.id}
             </text>
+            {showSize && (
+              <text
+                x={centerX}
+                y={centerY + 19}
+                dominantBaseline="central"
+                textAnchor="middle"
+                className="cut-list-part-size"
+              >
+                {size}
+              </text>
+            )}
           </g>
         )
       })}

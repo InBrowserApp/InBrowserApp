@@ -20,12 +20,15 @@ export function formatPlan(lang: string, unit: Unit) {
   })
   const dimension = (value: number) =>
     measure.format(displayMeasure(value, unit))
+  const dimensions = (length: number, width: number) =>
+    `${dimension(length)} × ${dimension(width)}`
   return {
     count: count.format,
+    dimensions,
     percent: percent.format,
     distance: (value: number) => `${dimension(value)} ${unit}`,
     size: (length: number, width: number) =>
-      `${dimension(length)} × ${dimension(width)} ${unit}`,
+      `${dimensions(length, width)} ${unit}`,
   }
 }
 

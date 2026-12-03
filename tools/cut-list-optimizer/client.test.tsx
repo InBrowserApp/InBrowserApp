@@ -41,6 +41,8 @@ describe("Cut List Optimizer", () => {
       name: "Cutting diagram for sheet 2",
     })
     expect(first.closest("section")?.getAttribute("data-active")).toBe("true")
+    expect(first.textContent).toContain("564 × 560")
+    expect(first.textContent).toContain("560 × 564")
     action("Next sheet")
     expect(second.closest("section")?.getAttribute("data-active")).toBe("true")
     action("Previous sheet")
