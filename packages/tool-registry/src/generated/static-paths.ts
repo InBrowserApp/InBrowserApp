@@ -67898,6 +67898,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "wedding-seating-chart-maker",
+    language: "ar",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "de",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "en",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "es",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "fr",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "he",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "hi",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "id",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "it",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "ja",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "ko",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "ms",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "nl",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "no",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "pl",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "pt",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "ru",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "sv",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "th",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "tr",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "vi",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "whatsapp-chat-viewer",
     language: "ar",
   },

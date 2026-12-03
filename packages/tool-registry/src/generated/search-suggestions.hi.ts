@@ -3693,6 +3693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "webcam-test",
   },
   {
+    category: "misc",
+    name: "शादी का सीटिंग चार्ट बनाएं",
+    slug: "wedding-seating-chart-maker",
+  },
+  {
     category: "document",
     name: "WhatsApp चैट व्यूअर",
     slug: "whatsapp-chat-viewer",

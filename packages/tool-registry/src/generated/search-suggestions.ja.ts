@@ -3693,6 +3693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "webcam-test",
   },
   {
+    category: "misc",
+    name: "結婚式の席次表作成ツール",
+    slug: "wedding-seating-chart-maker",
+  },
+  {
     category: "document",
     name: "WhatsAppチャット履歴ビューアー",
     slug: "whatsapp-chat-viewer",

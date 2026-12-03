@@ -3693,6 +3693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "webcam-test",
   },
   {
+    category: "misc",
+    name: "Pelan Tempat Duduk Majlis Perkahwinan",
+    slug: "wedding-seating-chart-maker",
+  },
+  {
     category: "document",
     name: "Pemapar Sembang WhatsApp",
     slug: "whatsapp-chat-viewer",

@@ -3693,6 +3693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "webcam-test",
   },
   {
+    category: "misc",
+    name: "أداة تخطيط جلوس حفلات الزفاف",
+    slug: "wedding-seating-chart-maker",
+  },
+  {
     category: "document",
     name: "عارض محادثات واتساب",
     slug: "whatsapp-chat-viewer",
