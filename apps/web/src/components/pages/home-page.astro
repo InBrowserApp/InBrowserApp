@@ -83,25 +83,37 @@ const features = [
   current="home"
   pathname="/"
 >
-  <div class="flex flex-col gap-12 lg:landscape:min-h-[calc(100svh-7rem)]">
+  <div
+    class:list={[
+      "flex flex-col gap-12",
+      "portrait:min-h-[calc(100svh-6rem)] max-sm:portrait:gap-[clamp(1.5rem,5svh,3rem)] sm:portrait:justify-evenly",
+      "md:landscape:min-h-[calc(100svh-7rem)]",
+    ]}
+  >
     <section
       class:list={[
         "flex w-full max-w-[52rem] flex-col gap-4 pt-4 sm:gap-5 sm:pt-8 lg:gap-6",
-        "lg:mx-auto lg:items-center lg:text-center lg:landscape:flex-1 lg:landscape:justify-center lg:landscape:pt-0",
+        "max-sm:portrait:flex-1 max-sm:portrait:justify-center max-sm:portrait:pt-[clamp(1rem,4svh,2rem)] sm:portrait:pt-4",
+        "md:mx-auto md:items-center md:text-center md:landscape:flex-1 md:landscape:justify-center md:landscape:pt-0",
       ]}
     >
       <h1
         class:list={[
           "font-heading text-4xl leading-[1.16] font-semibold tracking-[var(--tracking-display)] text-balance sm:text-5xl sm:leading-[1.1] lg:text-6xl",
-          "max-sm:[&:lang(zh)]:break-keep max-sm:[&:lang(zh)]:wrap-anywhere",
+          "max-md:[&:lang(zh)]:break-keep max-md:[&:lang(zh)]:wrap-anywhere",
         ]}
       >
         {catalog.home.title}
       </h1>
-      <p class="max-w-2xl text-base leading-7 text-muted-foreground sm:text-lg">
+      <p
+        class:list={[
+          "max-w-2xl text-base leading-7 text-muted-foreground sm:text-lg",
+          "max-md:[&:lang(zh)]:break-keep max-md:[&:lang(zh)]:wrap-anywhere",
+        ]}
+      >
         {catalog.home.description}
       </p>
-      <div class="mt-2 flex w-full flex-col gap-3 sm:flex-row sm:items-center sm:gap-4 lg:justify-center">
+      <div class="mt-2 flex w-full flex-col gap-3 sm:flex-row sm:items-center sm:gap-4 md:justify-center">
         <div class="w-full min-w-0 sm:max-w-[32.5rem]">
           <HomeSearch
             language={language}
@@ -126,7 +138,7 @@ const features = [
         features.map(({ Icon, title, description }, index) => (
           <div
             class:list={[
-              "flex items-start gap-3 py-4 md:py-6 md:pe-6",
+              "flex items-start gap-3 py-4 max-md:portrait:py-[clamp(0.625rem,1.8svh,1rem)] md:py-6 md:pe-6",
               index > 0 && "md:border-s md:border-border md:ps-6",
             ]}
           >
