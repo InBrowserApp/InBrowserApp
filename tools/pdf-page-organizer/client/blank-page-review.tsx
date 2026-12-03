@@ -29,12 +29,11 @@ export function BlankPageReview({
 }) {
   const [kept, setKept] = useState<ReadonlySet<string>>(() => new Set())
   const { blankPages: m } = messages
-  const selected = new Set(
-    candidates.filter(({ id }) => !kept.has(id)).map(({ id }) => id)
-  )
-  const removesAll = selected.size === pageCount
-
   if (!candidates.length) return <p role="status">{m.none}</p>
+
+  const selected = new Set(candidates.map(({ id }) => id))
+  for (const id of kept) selected.delete(id)
+  const removesAll = selected.size === pageCount
 
   return (
     <section className="flex min-w-0 flex-col gap-3" aria-label={m.review}>
@@ -77,7 +76,7 @@ export function BlankPageReview({
                   "{page}",
                   String(page.sourcePageNumber)
                 )}
-                checked={!kept.has(page.id)}
+                checked={selected.has(page.id)}
                 disabled={disabled}
                 onCheckedChange={(checked) => {
                   setKept((current) => {
