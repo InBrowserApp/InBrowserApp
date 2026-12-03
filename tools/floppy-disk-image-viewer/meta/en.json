@@ -1,0 +1,4 @@
+{
+  "name": "Floppy Disk Image Viewer",
+  "description": "Open IMG and IMA floppy disk images with FAT12 or FAT16. Browse folders and extract individual files in your browser without mounting the disk."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Betrachter für Diskettenabbilder",
+  "description": "Öffne IMG- und IMA-Diskettenabbilder mit FAT12 oder FAT16. Durchsuche Ordner und extrahiere einzelne Dateien direkt im Browser, ohne das Abbild als Laufwerk einzubinden."
+}

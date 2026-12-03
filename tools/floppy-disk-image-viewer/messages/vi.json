@@ -1,0 +1,13 @@
+{
+  "chooseFile": "Chọn ảnh đĩa mềm",
+  "dropFiles": "Hoặc thả tệp IMG hay IMA vào đây",
+  "replaceFiles": "Mở ảnh đĩa khác",
+  "working": "Đang đọc ảnh đĩa mềm…",
+  "discContents": "Nội dung đĩa",
+  "root": "Thư mục gốc",
+  "empty": "Thư mục này trống.",
+  "download": "Tải xuống",
+  "unsupportedFile": "Chọn ảnh đĩa mềm ở định dạng IMG hoặc IMA.",
+  "invalidImage": "Không đọc được phần này của ảnh đĩa mềm. Hãy thử mở một bản sao khác của ảnh đĩa mềm.",
+  "unsupportedFilesystem": "Chọn ảnh thô của đĩa mềm được định dạng FAT12 hoặc FAT16."
+}

@@ -9,6 +9,7 @@ export async function openDiscImage(file: Blob) {
 }
 
 export { MissingCueFiles, openCueImage, prepareCueIso } from "./cue"
+export { openFloppyImage } from "./fat"
 export {
   isCueFile,
   listCueFilenames,

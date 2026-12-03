@@ -1273,6 +1273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floor-plan-measurement",
   },
   {
+    category: "developer",
+    name: "Penampil Citra Disket",
+    slug: "floppy-disk-image-viewer",
+  },
+  {
     category: "image",
     name: "Simulator Panjang Fokus dan Sudut Pandang",
     slug: "focal-length-simulator",

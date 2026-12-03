@@ -1,0 +1,13 @@
+{
+  "chooseFile": "Disket kalıbı seç",
+  "dropFiles": "veya bir IMG ya da IMA dosyasını buraya bırakın",
+  "replaceFiles": "Başka kalıp aç",
+  "working": "Disket kalıbı okunuyor…",
+  "discContents": "Disket içeriği",
+  "root": "Kök klasör",
+  "empty": "Bu klasör boş.",
+  "download": "İndir",
+  "unsupportedFile": "Bir IMG veya IMA disket kalıbı seçin.",
+  "invalidImage": "Disket kalıbının bu bölümü okunamadı. Disket kalıbının başka bir kopyasını deneyin.",
+  "unsupportedFilesystem": "FAT12 veya FAT16 biçiminde bir ham disket kalıbı seçin."
+}

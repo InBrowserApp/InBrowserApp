@@ -1,0 +1,13 @@
+{
+  "chooseFile": "בחירת דימוי דיסקט",
+  "dropFiles": "או גררו לכאן קובץ IMG או IMA",
+  "replaceFiles": "פתיחת דימוי אחר",
+  "working": "הדימוי נקרא…",
+  "discContents": "תוכן הדיסקט",
+  "root": "תיקיית השורש",
+  "empty": "התיקייה ריקה.",
+  "download": "הורדה",
+  "unsupportedFile": "בחרו דימוי דיסקט מסוג IMG או IMA.",
+  "invalidImage": "לא ניתן לקרוא את החלק הזה של דימוי הדיסקט. נסו לפתוח עותק אחר של הדימוי.",
+  "unsupportedFilesystem": "בחרו דימוי דיסקט גולמי עם מערכת קבצים FAT12 או FAT16."
+}

@@ -1,0 +1,13 @@
+{
+  "chooseFile": "Välj en diskettavbild",
+  "dropFiles": "eller släpp en IMG- eller IMA-fil här",
+  "replaceFiles": "Öppna en annan avbild",
+  "working": "Läser diskettavbilden…",
+  "discContents": "Diskettens innehåll",
+  "root": "Rotmapp",
+  "empty": "Mappen är tom.",
+  "download": "Ladda ner",
+  "unsupportedFile": "Välj en diskettavbild i IMG- eller IMA-format.",
+  "invalidImage": "Det gick inte att läsa den här delen av diskettavbilden. Prova att öppna en annan kopia.",
+  "unsupportedFilesystem": "Välj en råavbild av en diskett som är formaterad med FAT12 eller FAT16."
+}

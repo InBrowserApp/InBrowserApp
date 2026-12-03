@@ -1,0 +1,13 @@
+{
+  "chooseFile": "フロッピーディスクイメージを選択",
+  "dropFiles": "または IMG・IMA ファイルをここにドロップ",
+  "replaceFiles": "別のイメージを開く",
+  "working": "フロッピーディスクイメージを読み込み中…",
+  "discContents": "ディスクの内容",
+  "root": "ルートフォルダー",
+  "empty": "このフォルダーは空です。",
+  "download": "ダウンロード",
+  "unsupportedFile": "IMG または IMA 形式のフロッピーディスクイメージを選択してください。",
+  "invalidImage": "イメージのこの部分を読み込めませんでした。イメージの別のコピーを開いてください。",
+  "unsupportedFilesystem": "FAT12 または FAT16 でフォーマットされた RAW 形式のフロッピーディスクイメージを選択してください。"
+}

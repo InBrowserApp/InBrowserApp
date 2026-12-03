@@ -1,0 +1,13 @@
+{
+  "chooseFile": "选择软盘镜像",
+  "dropFiles": "也可以将 IMG 或 IMA 文件拖到这里",
+  "replaceFiles": "打开其他镜像",
+  "working": "正在读取软盘镜像…",
+  "discContents": "软盘内容",
+  "root": "根目录",
+  "empty": "此文件夹为空。",
+  "download": "下载",
+  "unsupportedFile": "请选择 IMG 或 IMA 软盘镜像。",
+  "invalidImage": "无法读取软盘镜像中的这部分内容。请尝试打开软盘镜像的另一份副本。",
+  "unsupportedFilesystem": "请选择采用 FAT12 或 FAT16 文件系统的原始软盘镜像。"
+}

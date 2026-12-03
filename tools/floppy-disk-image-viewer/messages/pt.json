@@ -1,0 +1,13 @@
+{
+  "chooseFile": "Selecionar imagem de disquete",
+  "dropFiles": "ou solte um arquivo IMG ou IMA aqui",
+  "replaceFiles": "Abrir outra imagem",
+  "working": "Lendo a imagem de disquete…",
+  "discContents": "Conteúdo do disco",
+  "root": "Pasta raiz",
+  "empty": "Esta pasta está vazia.",
+  "download": "Baixar",
+  "unsupportedFile": "Selecione uma imagem de disquete IMG ou IMA.",
+  "invalidImage": "Não foi possível ler esta parte da imagem de disquete. Tente usar outra cópia da imagem.",
+  "unsupportedFilesystem": "Selecione uma imagem bruta de disquete em FAT12 ou FAT16."
+}

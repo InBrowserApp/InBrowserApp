@@ -1,0 +1,13 @@
+{
+  "chooseFile": "Pilih citra disket",
+  "dropFiles": "atau seret berkas IMG atau IMA ke sini",
+  "replaceFiles": "Buka citra lain",
+  "working": "Membaca citra disket…",
+  "discContents": "Isi disket",
+  "root": "Folder akar",
+  "empty": "Folder ini kosong.",
+  "download": "Unduh",
+  "unsupportedFile": "Pilih citra disket IMG atau IMA.",
+  "invalidImage": "Bagian ini tidak dapat dibaca. Coba buka salinan lain dari citra disket.",
+  "unsupportedFilesystem": "Pilih citra mentah dari disket berformat FAT12 atau FAT16."
+}

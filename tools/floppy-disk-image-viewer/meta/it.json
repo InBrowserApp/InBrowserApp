@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore di immagini floppy",
+  "description": "Apri immagini di floppy disk in formato IMG o IMA con file system FAT12 o FAT16. Esplora le cartelle ed estrai singoli file nel browser, senza montare l’immagine."
+}
