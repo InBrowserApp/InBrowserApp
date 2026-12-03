@@ -54488,6 +54488,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "ltspice-raw-viewer",
+    category: "developer",
+    icon: "activity",
+    tags: [
+      "ltspice",
+      "raw",
+      "spice",
+      "waveform",
+      "simulation",
+      "csv",
+      "transient",
+      "voltage",
+      "current",
+    ],
+    locales: {
+      ar: {
+        name: "عارض أشكال الموجات لملفات ⁦LTspice RAW⁩",
+        description:
+          "افتح نتائج محاكاة LTspice بامتداد ⁦.raw⁩ واختر منحنى جهد أو تيار لعرض شكل موجته. صدّر نقاط العينة الأصلية بصيغة CSV من متصفحك.",
+      },
+      de: {
+        name: "LTspice-RAW-Betrachter für Signalverläufe",
+        description:
+          "Öffne LTspice-Simulationsergebnisse im .raw-Format, wähle einen Spannungs- oder Stromverlauf und exportiere die ursprünglichen Abtastwerte im Browser als CSV.",
+      },
+      en: {
+        name: "LTspice RAW Waveform Viewer",
+        description:
+          "Open LTspice .raw simulation results, select a voltage or current trace, view its waveform, and export the original samples to CSV in your browser.",
+      },
+      es: {
+        name: "Visor de formas de onda RAW de LTspice",
+        description:
+          "Abre resultados de simulación .raw de LTspice, selecciona una señal de tensión o corriente, visualiza su forma de onda y exporta las muestras originales a CSV desde el navegador.",
+      },
+      fr: {
+        name: "Visionneuse de formes d’onde LTspice RAW",
+        description:
+          "Ouvrez les résultats de simulation LTspice au format .raw, affichez une courbe de tension ou de courant et exportez les échantillons d’origine en CSV depuis votre navigateur.",
+      },
+      he: {
+        name: "מציג צורות גל לקובצי ⁦LTspice RAW⁩",
+        description:
+          "פותחים קובץ תוצאות סימולציה של LTspice בסיומת ⁦.raw⁩, בוחרים עקומת מתח או זרם, צופים בצורת הגל ומייצאים את הדגימות המקוריות ל־CSV בדפדפן.",
+      },
+      hi: {
+        name: "LTspice RAW वेवफ़ॉर्म व्यूअर",
+        description:
+          "LTspice के .raw सिम्युलेशन नतीजे खोलें, वोल्टेज या करंट ट्रेस चुनकर उसका वेवफ़ॉर्म देखें और मूल सैंपल ब्राउज़र में ही CSV में एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Penampil Bentuk Gelombang LTspice RAW",
+        description:
+          "Buka hasil simulasi LTspice .raw, pilih kurva tegangan atau arus, lihat bentuk gelombangnya, dan ekspor sampel asli ke CSV langsung di browser.",
+      },
+      it: {
+        name: "Visualizzatore di forme d’onda LTspice RAW",
+        description:
+          "Apri i risultati di simulazione LTspice .raw, seleziona una traccia di tensione o corrente, osserva la forma d’onda ed esporta i campioni originali in CSV dal browser.",
+      },
+      ja: {
+        name: "LTspice RAW 波形ビューアー",
+        description:
+          "LTspiceの.rawシミュレーション結果を開き、電圧や電流のトレースを選んで波形を表示。元のサンプル点をブラウザからCSVに出力できます。",
+      },
+      ko: {
+        name: "LTspice RAW 파형 뷰어",
+        description:
+          "LTspice .raw 시뮬레이션 결과를 열어 전압 또는 전류 트레이스의 파형을 보고 브라우저에서 원본 샘플을 CSV로 내보내세요.",
+      },
+      ms: {
+        name: "Pemapar Bentuk Gelombang LTspice RAW",
+        description:
+          "Buka hasil simulasi LTspice .raw, pilih lengkung voltan atau arus, lihat bentuk gelombangnya dan eksport sampel asal ke CSV dalam pelayar.",
+      },
+      nl: {
+        name: "LTspice RAW-viewer voor golfvormen",
+        description:
+          "Open LTspice-simulatieresultaten in .raw-formaat, kies een spannings- of stroomcurve, bekijk de golfvorm en exporteer de oorspronkelijke samples naar CSV in je browser.",
+      },
+      no: {
+        name: "Viser for bølgeformer i LTspice RAW-format",
+        description:
+          "Åpne simuleringsresultater fra LTspice i .raw-format. Vis en spennings- eller strømkurve og eksporter de opprinnelige datapunktene til CSV i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka przebiegów LTspice RAW",
+        description:
+          "Otwieraj wyniki symulacji LTspice w formacie .raw. Wybierz przebieg napięcia lub prądu, obejrzyj go i wyeksportuj oryginalne próbki do CSV w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de formas de onda LTspice RAW",
+        description:
+          "Abra resultados de simulação LTspice .raw, selecione uma curva de tensão ou corrente, veja a forma de onda e exporte as amostras originais para CSV no navegador.",
+      },
+      ru: {
+        name: "Просмотр осциллограмм LTspice RAW",
+        description:
+          "Открывайте результаты моделирования LTspice в формате .raw. Выбирайте график напряжения или тока и сохраняйте исходные отсчёты в CSV прямо в браузере.",
+      },
+      sv: {
+        name: "Visare för vågformer i LTspice RAW-format",
+        description:
+          "Öppna simuleringsresultat från LTspice i .raw-format. Visa en spännings- eller strömkurva och exportera de ursprungliga datapunkterna till CSV i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดูรูปคลื่นจากไฟล์ LTspice RAW",
+        description:
+          "เปิดผลการจำลอง LTspice .raw เลือกสัญญาณแรงดันหรือกระแส ดูรูปคลื่น และส่งออกข้อมูลตัวอย่างเดิมเป็น CSV ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "LTspice RAW Dalga Biçimi Görüntüleyici",
+        description:
+          "LTspice .raw simülasyon sonuçlarını açın, bir gerilim veya akım eğrisi seçip dalga biçimini inceleyin ve özgün örnekleri tarayıcınızda CSV olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Trình xem dạng sóng RAW của LTspice",
+        description:
+          "Mở kết quả mô phỏng .raw của LTspice, chọn tín hiệu điện áp hoặc dòng điện, xem dạng sóng và xuất các mẫu gốc sang CSV ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "LTspice RAW 波形查看器",
+        description:
+          "打开 LTspice .raw 仿真结果，选择电压或电流曲线、查看波形，并在浏览器中将原始采样点导出为 CSV。",
+      },
+      "zh-TW": {
+        name: "LTspice RAW 波形檢視器",
+        description:
+          "開啟 LTspice .raw 模擬結果，選擇電壓或電流曲線、檢視波形，並在瀏覽器中將原始取樣點匯出為 CSV。",
+      },
+    },
+  },
+  {
     slug: "lut-preview",
     category: "image",
     icon: "split",

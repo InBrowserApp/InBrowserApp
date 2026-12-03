@@ -2123,6 +2123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lossless-audio-converter",
   },
   {
+    category: "developer",
+    name: "Просмотр осциллограмм LTspice RAW",
+    slug: "ltspice-raw-viewer",
+  },
+  {
     category: "image",
     name: "Предпросмотр LUT",
     slug: "lut-preview",

@@ -1,0 +1,30 @@
+{
+  "open": "Buka file RAW",
+  "drop": "Lepaskan file hasil simulasi LTspice di sini",
+  "formats": "LTspice RAW (.raw)",
+  "example": "Coba contoh",
+  "clear": "Kosongkan",
+  "loading": "Membaca hasil simulasi…",
+  "readError": "File tidak dapat dibaca.",
+  "invalid": "File ini berisi data LTspice RAW yang tidak valid atau tidak lengkap.",
+  "unsupported": "Buka hasil simulasi yang disimpan oleh LTspice dan berisi data riil atau kompleks.",
+  "signal": "Sinyal",
+  "run": "Putaran simulasi",
+  "runNumber": "Putaran {number}",
+  "magnitude": "Magnitudo",
+  "phase": "Fase",
+  "time": "Waktu",
+  "frequency": "Frekuensi",
+  "sample": "Sampel",
+  "logFrequency": "Sumbu frekuensi logaritmik",
+  "download": "Unduh CSV",
+  "waveform": "Bentuk gelombang {signal}",
+  "guide": {
+    "openTitle": "Cara membuka file LTspice RAW",
+    "open": "Buka atau seret ke sini file .raw hasil simulasi yang disimpan oleh LTspice. Pilih sinyal, misalnya tegangan pada simpul atau arus pada komponen. Penampil dapat membuka hasil biner dan ASCII, termasuk file biner Fast Access. Jika file memuat beberapa plot, penampil membaca plot pertama. File Anda tetap berada di browser.",
+    "viewTitle": "Memeriksa bentuk gelombang analisis transien, AC, dan DC",
+    "view": "Sumbu horizontal mengikuti jenis analisis, misalnya waktu untuk analisis transien, frekuensi untuk analisis AC, atau variabel yang diubah pada sapuan DC. Untuk hasil AC kompleks, beralihlah antara magnitudo dan fase. Jika hasil memuat beberapa putaran simulasi dengan sumbu yang kembali ke awal, pilih putaran berdasarkan nomornya.",
+    "exportTitle": "Mengekspor kurva LTspice yang dipilih ke CSV",
+    "export": "Unduh CSV untuk menyimpan titik sampel asli dari sinyal dan putaran yang dipilih. Kolom pertama memuat nilai sumbu horizontal. Untuk sinyal kompleks, bagian riil dan imajiner juga disimpan pada kolom terpisah, sehingga Anda dapat menghitung magnitudo atau fase di spreadsheet atau skrip."
+  }
+}

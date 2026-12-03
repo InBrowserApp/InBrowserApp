@@ -1,0 +1,30 @@
+{
+  "open": "開啟 RAW 檔案",
+  "drop": "將 LTspice 模擬結果拖放至此",
+  "formats": "LTspice RAW（.raw）",
+  "example": "試用範例",
+  "clear": "清除",
+  "loading": "正在讀取模擬資料…",
+  "readError": "無法讀取檔案。",
+  "invalid": "檔案包含無效或不完整的 LTspice RAW 資料。",
+  "unsupported": "請開啟由 LTspice 儲存的實數或複數波形結果。",
+  "signal": "訊號",
+  "run": "模擬執行",
+  "runNumber": "第 {number} 次執行",
+  "magnitude": "幅值",
+  "phase": "相位",
+  "time": "時間",
+  "frequency": "頻率",
+  "sample": "取樣點",
+  "logFrequency": "對數頻率軸",
+  "download": "下載 CSV",
+  "waveform": "{signal} 的波形",
+  "guide": {
+    "openTitle": "如何開啟 LTspice RAW 檔案",
+    "open": "開啟或拖入 LTspice 儲存的 .raw 結果檔案。選擇節點電壓或元件電流等訊號。檢視器支援二進位和 ASCII 結果，包括 Fast Access 二進位檔案。如果檔案包含多個繪圖結果，會讀取第一個。檔案會保留在瀏覽器中。",
+    "viewTitle": "檢視暫態、交流及直流波形",
+    "view": "橫軸取決於模擬結果：暫態分析使用時間，交流分析使用頻率，直流掃描使用被掃描的變數。複數交流結果可切換檢視幅值和相位。若結果包含橫軸重設的多次執行，可依編號選擇。",
+    "exportTitle": "將選取的 LTspice 曲線匯出為 CSV",
+    "export": "下載 CSV，儲存所選訊號和執行的原始取樣點。第一欄為橫軸資料。複數訊號還會分別包含實部與虛部的欄位，方便在試算表或指令碼中計算幅值或相位。"
+  }
+}

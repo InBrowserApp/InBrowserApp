@@ -1,0 +1,4 @@
+{
+  "name": "LTspice RAW-viewer voor golfvormen",
+  "description": "Open LTspice-simulatieresultaten in .raw-formaat, kies een spannings- of stroomcurve, bekijk de golfvorm en exporteer de oorspronkelijke samples naar CSV in je browser."
+}

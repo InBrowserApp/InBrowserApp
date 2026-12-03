@@ -1,0 +1,4 @@
+{
+  "name": "Pemapar Bentuk Gelombang LTspice RAW",
+  "description": "Buka hasil simulasi LTspice .raw, pilih lengkung voltan atau arus, lihat bentuk gelombangnya dan eksport sampel asal ke CSV dalam pelayar."
+}

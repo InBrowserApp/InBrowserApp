@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem dạng sóng RAW của LTspice",
+  "description": "Mở kết quả mô phỏng .raw của LTspice, chọn tín hiệu điện áp hoặc dòng điện, xem dạng sóng và xuất các mẫu gốc sang CSV ngay trong trình duyệt."
+}

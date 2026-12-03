@@ -1,0 +1,30 @@
+{
+  "open": "RAW-Datei öffnen",
+  "drop": "LTspice-Simulationsergebnis hier ablegen",
+  "formats": "LTspice RAW (.raw)",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "loading": "Simulationsergebnis wird gelesen…",
+  "readError": "Die Datei konnte nicht gelesen werden.",
+  "invalid": "Diese Datei enthält ungültige oder unvollständige LTspice-RAW-Daten.",
+  "unsupported": "Öffne eine von LTspice gespeicherte RAW-Datei mit reellen oder komplexen Signaldaten.",
+  "signal": "Signal",
+  "run": "Simulationslauf",
+  "runNumber": "Lauf {number}",
+  "magnitude": "Betrag",
+  "phase": "Phase",
+  "time": "Zeit",
+  "frequency": "Frequenz",
+  "sample": "Abtastwert",
+  "logFrequency": "Logarithmische Frequenzachse",
+  "download": "CSV herunterladen",
+  "waveform": "Signalverlauf von {signal}",
+  "guide": {
+    "openTitle": "Eine LTspice-RAW-Datei öffnen",
+    "open": "Öffne die von LTspice gespeicherte .raw-Datei oder ziehe sie in den Browser. Wähle ein Signal, etwa eine Knotenspannung oder einen Bauteilstrom. Der Betrachter öffnet Ergebnisse im Binär- und ASCII-Format sowie binäre Fast-Access-Dateien. Enthält eine Datei mehrere Diagramme, liest der Betrachter das erste. Die Datei bleibt im Browser.",
+    "viewTitle": "Signalverläufe aus Transienten-, AC- und DC-Analysen untersuchen",
+    "view": "Die horizontale Achse richtet sich nach dem Simulationsergebnis. Bei einer Transientenanalyse zeigt sie die Zeit, bei einer AC-Analyse die Frequenz und bei einem DC-Sweep die durchlaufene Variable. Für komplexe AC-Ergebnisse kannst du zwischen Betrag und Phase wechseln. Beginnt die Achse bei wiederholten Simulationsläufen jeweils von vorn, wähle den Lauf anhand seiner Nummer.",
+    "exportTitle": "Den ausgewählten LTspice-Signalverlauf als CSV exportieren",
+    "export": "Lade die CSV-Datei herunter, um die ursprünglichen Abtastwerte für das ausgewählte Signal und den Simulationslauf zu speichern. Die erste Spalte enthält die Werte der horizontalen Achse. Bei komplexen Signalen stehen Real- und Imaginärteil in separaten Spalten. So kannst du Betrag oder Phase in einer Tabellenkalkulation oder mit einem Skript berechnen."
+  }
+}

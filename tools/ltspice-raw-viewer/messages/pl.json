@@ -1,0 +1,30 @@
+{
+  "open": "Otwórz plik RAW",
+  "drop": "Upuść tutaj plik z wynikami symulacji LTspice",
+  "formats": "LTspice RAW (.raw)",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "loading": "Odczytywanie wyników symulacji…",
+  "readError": "Nie udało się odczytać pliku.",
+  "invalid": "Plik zawiera nieprawidłowe lub niekompletne dane LTspice RAW.",
+  "unsupported": "Otwórz plik wyników zapisany przez LTspice, który zawiera przebiegi o wartościach rzeczywistych lub zespolonych.",
+  "signal": "Sygnał",
+  "run": "Uruchomienie symulacji",
+  "runNumber": "Uruchomienie {number}",
+  "magnitude": "Moduł",
+  "phase": "Faza",
+  "time": "Czas",
+  "frequency": "Częstotliwość",
+  "sample": "Próbka",
+  "logFrequency": "Logarytmiczna oś częstotliwości",
+  "download": "Pobierz CSV",
+  "waveform": "Przebieg sygnału {signal}",
+  "guide": {
+    "openTitle": "Jak otworzyć plik LTspice RAW?",
+    "open": "Otwórz lub przeciągnij plik .raw zapisany przez LTspice. Wybierz sygnał, na przykład napięcie węzła lub prąd przepływający przez element. Przeglądarka odczytuje wyniki binarne i ASCII, w tym pliki binarne Fast Access. Jeśli plik zawiera kilka wykresów, odczytuje pierwszy. Plik pozostaje w przeglądarce.",
+    "viewTitle": "Przeglądaj przebiegi z analiz stanów przejściowych, AC i DC",
+    "view": "Oś pozioma zależy od rodzaju analizy. W analizie stanów przejściowych przedstawia czas, w analizie AC częstotliwość, a przy przemiataniu DC wartości zmienianej wielkości. W przypadku zespolonych wyników AC możesz przełączać się między modułem a fazą. Jeśli plik zawiera kilka uruchomień i oś za każdym razem zaczyna się od wartości początkowej, wybierz numer uruchomienia.",
+    "exportTitle": "Wyeksportuj wybrany przebieg LTspice do CSV",
+    "export": "Pobierz plik CSV, aby zachować oryginalne próbki wybranego sygnału i uruchomienia. Pierwsza kolumna zawiera wartości osi poziomej. Dla sygnałów zespolonych plik zawiera też osobne kolumny z częścią rzeczywistą i urojoną. Możesz na ich podstawie obliczyć moduł lub fazę w arkuszu kalkulacyjnym albo skrypcie."
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "name": "LTspice-RAW-Betrachter für Signalverläufe",
+  "description": "Öffne LTspice-Simulationsergebnisse im .raw-Format, wähle einen Spannungs- oder Stromverlauf und exportiere die ursprünglichen Abtastwerte im Browser als CSV."
+}

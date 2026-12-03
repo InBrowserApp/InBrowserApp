@@ -1,0 +1,30 @@
+{
+  "open": "Abrir arquivo RAW",
+  "drop": "Solte um resultado de simulação LTspice aqui",
+  "formats": "LTspice RAW (.raw)",
+  "example": "Testar um exemplo",
+  "clear": "Limpar",
+  "loading": "Lendo a simulação…",
+  "readError": "Não foi possível ler o arquivo.",
+  "invalid": "Este arquivo contém dados LTspice RAW inválidos ou incompletos.",
+  "unsupported": "Abra um resultado de forma de onda salvo pelo LTspice com dados reais ou complexos.",
+  "signal": "Sinal",
+  "run": "Execução da simulação",
+  "runNumber": "Execução {number}",
+  "magnitude": "Módulo",
+  "phase": "Fase",
+  "time": "Tempo",
+  "frequency": "Frequência",
+  "sample": "Amostra",
+  "logFrequency": "Eixo de frequência logarítmico",
+  "download": "Baixar CSV",
+  "waveform": "Forma de onda de {signal}",
+  "guide": {
+    "openTitle": "Como abrir um arquivo LTspice RAW",
+    "open": "Abra ou arraste o resultado .raw salvo pelo LTspice. Escolha um sinal, como a tensão em um nó ou a corrente em um componente. O visualizador abre resultados binários e ASCII, incluindo arquivos binários Fast Access. Se houver vários gráficos no arquivo, o visualizador lê o primeiro. O arquivo permanece no navegador.",
+    "viewTitle": "Como examinar formas de onda de análises transientes, AC e DC",
+    "view": "O eixo horizontal depende do resultado. Ele representa o tempo na análise transiente, a frequência na análise AC ou a variável de uma varredura DC. Para resultados AC complexos, alterne entre módulo e fase. Se o resultado tiver várias execuções e o eixo voltar ao valor inicial a cada uma, selecione a execução pelo número.",
+    "exportTitle": "Como exportar a curva do LTspice para CSV",
+    "export": "Baixe o CSV para salvar as amostras originais do sinal e da execução selecionados. A primeira coluna contém os valores do eixo horizontal. Para sinais complexos, o arquivo também traz colunas separadas para as partes real e imaginária. Você pode calcular o módulo ou a fase em uma planilha ou em um script."
+  }
+}

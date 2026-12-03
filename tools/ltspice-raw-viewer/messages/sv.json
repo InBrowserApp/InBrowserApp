@@ -1,0 +1,30 @@
+{
+  "open": "Öppna RAW-fil",
+  "drop": "Släpp en fil med simuleringsresultat från LTspice här",
+  "formats": "LTspice RAW (.raw)",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "loading": "Läser in simuleringsresultatet …",
+  "readError": "Filen kunde inte läsas.",
+  "invalid": "Filen innehåller ogiltiga eller ofullständiga LTspice RAW-data.",
+  "unsupported": "Öppna en resultatfil från LTspice med vågformer som innehåller reella eller komplexa data.",
+  "signal": "Signal",
+  "run": "Simuleringskörning",
+  "runNumber": "Körning {number}",
+  "magnitude": "Amplitud",
+  "phase": "Fas",
+  "time": "Tid",
+  "frequency": "Frekvens",
+  "sample": "Datapunkt",
+  "logFrequency": "Logaritmisk frekvensaxel",
+  "download": "Ladda ned CSV",
+  "waveform": "Vågform för {signal}",
+  "guide": {
+    "openTitle": "Så öppnar du en LTspice RAW-fil",
+    "open": "Öppna eller släpp .raw-filen som sparats av LTspice. Välj en signal, till exempel spänningen i en nod eller strömmen genom en komponent. Visaren läser binära filer och ASCII-filer, inklusive binärfiler i Fast Access-format. Om filen innehåller flera diagram läses det första in. Filen stannar i webbläsaren.",
+    "viewTitle": "Granska vågformer från transient-, AC- och DC-analyser",
+    "view": "Den horisontella axeln följer resultatet och visar till exempel tid för transientanalys, frekvens för AC-analys eller den variabel som sveps vid ett DC-svep. För komplexa AC-resultat kan du växla mellan amplitud och fas. Om resultatet innehåller flera körningar där axeln börjar om vid varje körning kan du välja körning efter nummer.",
+    "exportTitle": "Exportera den valda LTspice-kurvan till CSV",
+    "export": "Ladda ned en CSV-fil för att spara de ursprungliga datapunkterna för vald signal och körning. Den första kolumnen innehåller värdena för den horisontella axeln. Komplexa signaler har även separata kolumner för real- och imaginärdelen, så att du kan beräkna amplitud eller fas i ett kalkylblad eller skript."
+  }
+}

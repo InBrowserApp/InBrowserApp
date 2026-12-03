@@ -2123,6 +2123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lossless-audio-converter",
   },
   {
+    category: "developer",
+    name: "LTspice RAW-viewer voor golfvormen",
+    slug: "ltspice-raw-viewer",
+  },
+  {
     category: "image",
     name: "LUT-voorvertoner",
     slug: "lut-preview",

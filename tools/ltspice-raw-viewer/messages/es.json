@@ -1,0 +1,30 @@
+{
+  "open": "Abrir archivo RAW",
+  "drop": "Suelta aquí un resultado de simulación de LTspice",
+  "formats": "LTspice RAW (.raw)",
+  "example": "Probar con un ejemplo",
+  "clear": "Borrar",
+  "loading": "Leyendo la simulación…",
+  "readError": "No se pudo leer el archivo.",
+  "invalid": "Este archivo contiene datos RAW de LTspice incompletos o no válidos.",
+  "unsupported": "Abre un resultado de formas de onda guardado por LTspice con datos reales o complejos.",
+  "signal": "Señal",
+  "run": "Ejecución de simulación",
+  "runNumber": "Ejecución {number}",
+  "magnitude": "Magnitud",
+  "phase": "Fase",
+  "time": "Tiempo",
+  "frequency": "Frecuencia",
+  "sample": "Muestra",
+  "logFrequency": "Eje de frecuencia logarítmico",
+  "download": "Descargar CSV",
+  "waveform": "Forma de onda de {signal}",
+  "guide": {
+    "openTitle": "Cómo abrir un archivo RAW de LTspice",
+    "open": "Abre o arrastra el archivo .raw que guardó LTspice. Elige una señal, como la tensión en un nodo o la corriente que atraviesa un componente. El visor admite resultados binarios y ASCII, incluidos los binarios en formato Fast Access. Si el archivo contiene varias gráficas, lee la primera. El archivo se procesa en el navegador.",
+    "viewTitle": "Cómo revisar formas de onda de análisis transitorio, AC y DC",
+    "view": "El eje horizontal depende del análisis. Muestra el tiempo en un análisis transitorio, la frecuencia en un análisis AC o la variable que se está barriendo en un análisis DC. Con resultados complejos de AC, puedes alternar entre magnitud y fase. Si el eje vuelve a su valor inicial entre ejecuciones, selecciona la ejecución por su número.",
+    "exportTitle": "Cómo exportar a CSV la traza de LTspice seleccionada",
+    "export": "Descarga el CSV para guardar las muestras originales de la señal y la ejecución seleccionadas. La primera columna contiene los valores del eje horizontal. Las señales complejas incluyen columnas separadas para las partes real e imaginaria, de modo que puedes calcular la magnitud o la fase en una hoja de cálculo o con un script."
+  }
+}

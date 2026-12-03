@@ -1,0 +1,30 @@
+{
+  "open": "Mở tệp RAW",
+  "drop": "Thả tệp kết quả mô phỏng LTspice vào đây",
+  "formats": "LTspice RAW (.raw)",
+  "example": "Thử với tệp mẫu",
+  "clear": "Xóa",
+  "loading": "Đang đọc dữ liệu mô phỏng…",
+  "readError": "Không đọc được tệp.",
+  "invalid": "Tệp này chứa dữ liệu RAW của LTspice không hợp lệ hoặc chưa đầy đủ.",
+  "unsupported": "Hãy mở tệp kết quả dạng sóng do LTspice lưu có dữ liệu số thực hoặc số phức.",
+  "signal": "Tín hiệu",
+  "run": "Lần chạy mô phỏng",
+  "runNumber": "Lần chạy {number}",
+  "magnitude": "Biên độ",
+  "phase": "Pha",
+  "time": "Thời gian",
+  "frequency": "Tần số",
+  "sample": "Mẫu",
+  "logFrequency": "Trục tần số logarit",
+  "download": "Tải CSV",
+  "waveform": "Dạng sóng của {signal}",
+  "guide": {
+    "openTitle": "Cách mở tệp RAW của LTspice",
+    "open": "Mở hoặc thả tệp kết quả .raw đã lưu từ LTspice. Chọn tín hiệu, chẳng hạn như điện áp tại một nút hoặc dòng điện qua một linh kiện. Trình xem hỗ trợ kết quả dạng nhị phân và ASCII, kể cả tệp nhị phân Fast Access. Nếu tệp chứa nhiều đồ thị, trình xem sẽ đọc đồ thị đầu tiên. Tệp được xử lý ngay trong trình duyệt.",
+    "viewTitle": "Xem dạng sóng quá độ, AC và DC",
+    "view": "Trục ngang phụ thuộc vào loại phân tích. Đó là thời gian trong phân tích quá độ, tần số trong phân tích AC hoặc biến được quét trong phép quét DC. Với kết quả AC dạng số phức, bạn có thể chuyển giữa biên độ và pha. Nếu trục ngang trở về giá trị ban đầu giữa các lần chạy, hãy chọn lần chạy theo số thứ tự.",
+    "exportTitle": "Xuất tín hiệu LTspice đã chọn sang CSV",
+    "export": "Tải tệp CSV để lưu các điểm lấy mẫu gốc của tín hiệu và lần chạy đã chọn. Cột đầu tiên chứa giá trị trên trục ngang. Tín hiệu số phức có riêng cột phần thực và phần ảo để bạn tính biên độ hoặc pha trong bảng tính hay bằng mã lệnh."
+  }
+}

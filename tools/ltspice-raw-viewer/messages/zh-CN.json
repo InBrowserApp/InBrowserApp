@@ -1,0 +1,30 @@
+{
+  "open": "打开 RAW 文件",
+  "drop": "将 LTspice 仿真结果拖放到此处",
+  "formats": "LTspice RAW（.raw）",
+  "example": "试用示例",
+  "clear": "清空",
+  "loading": "正在读取仿真数据…",
+  "readError": "无法读取文件。",
+  "invalid": "文件包含无效或不完整的 LTspice RAW 数据。",
+  "unsupported": "请打开由 LTspice 保存的实数或复数波形结果。",
+  "signal": "信号",
+  "run": "仿真运行",
+  "runNumber": "第 {number} 次运行",
+  "magnitude": "幅值",
+  "phase": "相位",
+  "time": "时间",
+  "frequency": "频率",
+  "sample": "采样点",
+  "logFrequency": "对数频率轴",
+  "download": "下载 CSV",
+  "waveform": "{signal} 的波形",
+  "guide": {
+    "openTitle": "如何打开 LTspice RAW 文件",
+    "open": "打开或拖入 LTspice 保存的 .raw 结果文件。选择节点电压或器件电流等信号。查看器支持二进制和 ASCII 结果，包括 Fast Access 二进制文件。如果文件包含多个绘图结果，将读取第一个。文件保留在浏览器中。",
+    "viewTitle": "查看瞬态、交流和直流波形",
+    "view": "横轴取决于仿真结果：瞬态分析使用时间，交流分析使用频率，直流扫描使用被扫描的变量。对于复数交流结果，可切换查看幅值和相位。如果结果包含横轴重置的多次运行，可按编号选择运行。",
+    "exportTitle": "将选定的 LTspice 曲线导出为 CSV",
+    "export": "下载 CSV，保存所选信号和运行的原始采样点。第一列为横轴数据。复数信号还包含分别存放实部和虚部的列，方便在电子表格或脚本中计算幅值或相位。"
+  }
+}

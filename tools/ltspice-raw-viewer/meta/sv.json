@@ -1,0 +1,4 @@
+{
+  "name": "Visare för vågformer i LTspice RAW-format",
+  "description": "Öppna simuleringsresultat från LTspice i .raw-format. Visa en spännings- eller strömkurva och exportera de ursprungliga datapunkterna till CSV i webbläsaren."
+}

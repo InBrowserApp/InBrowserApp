@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse de formes d’onde LTspice RAW",
+  "description": "Ouvrez les résultats de simulation LTspice au format .raw, affichez une courbe de tension ou de courant et exportez les échantillons d’origine en CSV depuis votre navigateur."
+}

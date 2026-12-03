@@ -1,0 +1,4 @@
+{
+  "name": "Visualizador de formas de onda LTspice RAW",
+  "description": "Abra resultados de simulação LTspice .raw, selecione uma curva de tensão ou corrente, veja a forma de onda e exporte as amostras originais para CSV no navegador."
+}

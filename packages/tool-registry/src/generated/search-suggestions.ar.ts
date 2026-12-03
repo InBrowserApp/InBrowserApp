@@ -2123,6 +2123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lossless-audio-converter",
   },
   {
+    category: "developer",
+    name: "عارض أشكال الموجات لملفات ⁦LTspice RAW⁩",
+    slug: "ltspice-raw-viewer",
+  },
+  {
     category: "image",
     name: "معاينة تأثير LUT",
     slug: "lut-preview",

@@ -1,0 +1,30 @@
+{
+  "open": "Buka fail RAW",
+  "drop": "Lepaskan fail hasil simulasi LTspice di sini",
+  "formats": "LTspice RAW (.raw)",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "loading": "Sedang membaca hasil simulasi…",
+  "readError": "Fail tidak dapat dibaca.",
+  "invalid": "Fail ini mengandungi data LTspice RAW yang tidak sah atau tidak lengkap.",
+  "unsupported": "Buka hasil simulasi yang disimpan oleh LTspice dan mengandungi data nyata atau kompleks.",
+  "signal": "Isyarat",
+  "run": "Pusingan simulasi",
+  "runNumber": "Pusingan {number}",
+  "magnitude": "Magnitud",
+  "phase": "Fasa",
+  "time": "Masa",
+  "frequency": "Frekuensi",
+  "sample": "Sampel",
+  "logFrequency": "Paksi frekuensi logaritma",
+  "download": "Muat turun CSV",
+  "waveform": "Bentuk gelombang {signal}",
+  "guide": {
+    "openTitle": "Cara membuka fail LTspice RAW",
+    "open": "Buka atau seret ke sini fail hasil .raw yang disimpan oleh LTspice. Pilih isyarat seperti voltan nod atau arus komponen. Pemapar boleh membuka hasil binari dan ASCII, termasuk fail binari Fast Access. Jika fail mengandungi beberapa plot, pemapar membaca plot pertama. Fail anda kekal dalam pelayar.",
+    "viewTitle": "Memeriksa bentuk gelombang fana, AC dan DC",
+    "view": "Paksi mendatar mengikut jenis analisis, seperti masa untuk analisis fana, frekuensi untuk analisis AC atau pemboleh ubah bagi sapuan DC. Untuk hasil AC kompleks, tukar antara magnitud dan fasa. Jika hasil mengandungi beberapa pusingan simulasi dengan paksi yang bermula semula setiap kali, pilih pusingan mengikut nombor.",
+    "exportTitle": "Mengeksport lengkung LTspice yang dipilih sebagai CSV",
+    "export": "Muat turun CSV untuk menyimpan titik sampel asal bagi isyarat dan pusingan yang dipilih. Lajur pertama mengandungi nilai pada paksi mendatar. Bagi isyarat kompleks, bahagian nyata dan maya disimpan dalam lajur berasingan supaya anda boleh mengira magnitud atau fasa dalam hamparan atau skrip."
+  }
+}

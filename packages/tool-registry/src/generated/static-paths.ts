@@ -39010,6 +39010,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ltspice-raw-viewer",
+    language: "ar",
+  },
+  {
+    slug: "ltspice-raw-viewer",
+    language: "de",
+  },
+  {
+    slug: "ltspice-raw-viewer",
+    language: "en",
+  },
+  {
+    slug: "ltspice-raw-viewer",
+    language: "es",
+  },
+  {
+    slug: "ltspice-raw-viewer",
+    language: "fr",
+  },
+  {
+    slug: "ltspice-raw-viewer",
+    language: "he",
+  },
+  {
+    slug: "ltspice-raw-viewer",
+    language: "hi",
+  },
+  {
+    slug: "ltspice-raw-viewer",
+    language: "id",
+  },
+  {
+    slug: "ltspice-raw-viewer",
+    language: "it",
+  },
+  {
+    slug: "ltspice-raw-viewer",
+    language: "ja",
+  },
+  {
+    slug: "ltspice-raw-viewer",
+    language: "ko",
+  },
+  {
+    slug: "ltspice-raw-viewer",
+    language: "ms",
+  },
+  {
+    slug: "ltspice-raw-viewer",
+    language: "nl",
+  },
+  {
+    slug: "ltspice-raw-viewer",
+    language: "no",
+  },
+  {
+    slug: "ltspice-raw-viewer",
+    language: "pl",
+  },
+  {
+    slug: "ltspice-raw-viewer",
+    language: "pt",
+  },
+  {
+    slug: "ltspice-raw-viewer",
+    language: "ru",
+  },
+  {
+    slug: "ltspice-raw-viewer",
+    language: "sv",
+  },
+  {
+    slug: "ltspice-raw-viewer",
+    language: "th",
+  },
+  {
+    slug: "ltspice-raw-viewer",
+    language: "tr",
+  },
+  {
+    slug: "ltspice-raw-viewer",
+    language: "vi",
+  },
+  {
+    slug: "ltspice-raw-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "ltspice-raw-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "lut-preview",
     language: "ar",
   },
