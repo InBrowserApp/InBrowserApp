@@ -1469,6 +1469,9 @@ catalogs:
     zod:
       specifier: ^4.6.7
       version: 4.6.7
+    zplr:
+      specifier: 0.3.0
+      version: 0.3.0
     zxing-wasm:
       specifier: ^3.1.8
       version: 3.1.8
@@ -5045,6 +5048,9 @@ importers:
       '@tool/zip-creator':
         specifier: workspace:*
         version: link:../../tools/zip-creator
+      '@tool/zpl-viewer':
+        specifier: workspace:*
+        version: link:../../tools/zpl-viewer
       '@workspace/tool-sdk':
         specifier: workspace:*
         version: link:../tool-sdk
@@ -27423,6 +27429,34 @@ importers:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
 
+  tools/zpl-viewer:
+    dependencies:
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      pdf-lib:
+        specifier: 'catalog:'
+        version: 1.17.1
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
+      zplr:
+        specifier: 'catalog:'
+        version: 0.3.0
+    devDependencies:
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+
 packages:
 
   '@anglinb/city-hash@1.1.0':
@@ -32672,6 +32706,10 @@ packages:
   but-unzip@0.1.10:
     resolution: {integrity: sha512-hLfQ9WlUimmv/okzsRl6AYG3Ew5HNWhWgUslSR93FsDdeL0MAoQvmC/BJfs35lqEAO5t/QD7Y4vCFcPJtijt3A==}
 
+  bwip-js@4.11.4:
+    resolution: {integrity: sha512-FOXnOQkinxog8FwxdnPB+8k2wRqwPnqXwxX37KcXOtMNW+9CinOkGv9MtIoRC4HX/UyogT0/9lIp6FDm2DcquQ==}
+    hasBin: true
+
   bytes@3.1.2:
     resolution: {integrity: sha512-/Nf7TyzTx6S3yRJObOAV7956r8cr2+Oj8AC5dt8wSP3BQAoeX58NoHyCU8P8zGkNXStjTSi6fzO6F0pBdcYbEg==}
     engines: {node: '>= 0.8'}
@@ -35635,6 +35673,10 @@ packages:
     engines: {node: '>= 8.0.0'}
     hasBin: true
 
+  opentype.js@2.0.0:
+    resolution: {integrity: sha512-kCyjv6xdDY1W/jLWZ/L3QhhTlKUqDZMQ5+Jdlw12b3dXkKNpYBqqlMMj0YDQPShWFTMwgZI1hG14kN3XUDSg/A==}
+    hasBin: true
+
   ora@5.4.1:
     resolution: {integrity: sha512-5b6Y85tPxZZ7QytO+BQzysW31HJku27cRIlkbAXaNx+BdcVi+LlRFmVXzeF6a7JCwJpyw5c4b+YSVImQIrBpuQ==}
     engines: {node: '>=10'}
@@ -37894,6 +37936,15 @@ packages:
 
   zod@4.6.7:
     resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
+
+  zplr@0.3.0:
+    resolution: {integrity: sha512-/CXrvD6dlqd9Z12qkAwMnb2T37hcX3oyG4J/eaFYg/LZ9YO1jskZEQvBClD0IqCRx9dm/P3otP77X92kPSbCfg==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      skia-canvas: ^3.0.8
+    peerDependenciesMeta:
+      skia-canvas:
+        optional: true
 
   zstddec@0.2.0:
     resolution: {integrity: sha512-oyPnDa1X5c13+Y7mA/FDMNJrn4S8UNBe0KCqtDmor40Re7ALrPN6npFwyYVRRh+PqozZQdeg23QtbcamZnG5rA==}
@@ -43176,6 +43227,8 @@ snapshots:
 
   but-unzip@0.1.10: {}
 
+  bwip-js@4.11.4: {}
+
   bytes@3.1.2: {}
 
   bytestreamjs@3.0.0: {}
@@ -46409,6 +46462,8 @@ snapshots:
       string.prototype.codepointat: 0.2.1
       tiny-inflate: 1.0.3
 
+  opentype.js@2.0.0: {}
+
   ora@5.4.1:
     dependencies:
       bl: 4.1.0
@@ -48923,6 +48978,13 @@ snapshots:
   zlibjs@0.3.1: {}
 
   zod@4.6.7: {}
+
+  zplr@0.3.0:
+    dependencies:
+      bwip-js: 4.11.4
+      fflate: 0.8.3
+      opentype.js: 2.0.0
+      qrcode: 1.5.4
 
   zstddec@0.2.0: {}
 

@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse ZPL et convertisseur PDF",
+  "description": "Ouvrez un fichier ZPL ou collez du code d’étiquette Zebra. Prévisualisez les étiquettes d’expédition selon leur taille et la résolution de l’imprimante, puis convertissez-les en PDF dans le navigateur."
+}

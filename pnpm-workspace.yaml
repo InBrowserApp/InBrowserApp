@@ -396,6 +396,7 @@ catalog:
   papaparse: ^5.7.1
   parse5: ^8.1.1
   pdf-lib: ^1.17.1
+  zplr: 0.3.0
   asn1js: 4.1.0
   pkijs: 4.0.1
   "@embedpdf/pdfium": 2.15.1

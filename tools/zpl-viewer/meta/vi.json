@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem ZPL và chuyển đổi sang PDF",
+  "description": "Mở tệp ZPL hoặc dán mã nhãn Zebra. Xem trước nhãn vận chuyển theo kích thước nhãn và DPI của máy in, rồi chuyển sang PDF ngay trong trình duyệt."
+}

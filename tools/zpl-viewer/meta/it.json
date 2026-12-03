@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore ZPL e convertitore PDF",
+  "description": "Apri un file ZPL o incolla il codice di un’etichetta Zebra. Controlla le etichette di spedizione con il formato e i DPI della stampante, poi salvale in PDF dal browser."
+}

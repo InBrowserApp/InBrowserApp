@@ -1,0 +1,4 @@
+{
+  "name": "ZPL-Viewer und PDF-Konverter",
+  "description": "Öffne eine ZPL-Datei oder füge Zebra-Etikettencode ein. Prüfe Versandetiketten mit Etikettengröße und Drucker-DPI und konvertiere sie im Browser in PDF."
+}

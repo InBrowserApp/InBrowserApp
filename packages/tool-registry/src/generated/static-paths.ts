@@ -72221,4 +72221,96 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     slug: "zip-creator",
     language: "zh-TW",
   },
+  {
+    slug: "zpl-viewer",
+    language: "ar",
+  },
+  {
+    slug: "zpl-viewer",
+    language: "de",
+  },
+  {
+    slug: "zpl-viewer",
+    language: "en",
+  },
+  {
+    slug: "zpl-viewer",
+    language: "es",
+  },
+  {
+    slug: "zpl-viewer",
+    language: "fr",
+  },
+  {
+    slug: "zpl-viewer",
+    language: "he",
+  },
+  {
+    slug: "zpl-viewer",
+    language: "hi",
+  },
+  {
+    slug: "zpl-viewer",
+    language: "id",
+  },
+  {
+    slug: "zpl-viewer",
+    language: "it",
+  },
+  {
+    slug: "zpl-viewer",
+    language: "ja",
+  },
+  {
+    slug: "zpl-viewer",
+    language: "ko",
+  },
+  {
+    slug: "zpl-viewer",
+    language: "ms",
+  },
+  {
+    slug: "zpl-viewer",
+    language: "nl",
+  },
+  {
+    slug: "zpl-viewer",
+    language: "no",
+  },
+  {
+    slug: "zpl-viewer",
+    language: "pl",
+  },
+  {
+    slug: "zpl-viewer",
+    language: "pt",
+  },
+  {
+    slug: "zpl-viewer",
+    language: "ru",
+  },
+  {
+    slug: "zpl-viewer",
+    language: "sv",
+  },
+  {
+    slug: "zpl-viewer",
+    language: "th",
+  },
+  {
+    slug: "zpl-viewer",
+    language: "tr",
+  },
+  {
+    slug: "zpl-viewer",
+    language: "vi",
+  },
+  {
+    slug: "zpl-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "zpl-viewer",
+    language: "zh-TW",
+  },
 ]
