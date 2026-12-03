@@ -18,9 +18,9 @@ import type { Outcome, PngOptimizerMessages } from "./types"
 
 function zipItems(outcomes: Outcome[]) {
   const used = new Set<string>()
-  return outcomes.flatMap((entry) => {
-    if (!("result" in entry)) return []
-    const { outputName, blob } = entry.result
+  return outcomes.flatMap(({ result }) => {
+    if (!result) return []
+    const { outputName, blob } = result
     const stem = outputName.slice(0, -4).normalize("NFC")
     let path = `${stem}.png`
     for (let copy = 2; used.has(path.toLowerCase()); copy++) {
@@ -75,7 +75,7 @@ export function BatchResults({
   const progress = m.batchProgress
     .replace("{done}", String(outcomes.length))
     .replace("{total}", String(files.length))
-  const canArchive = !busy && outcomes.some((entry) => "result" in entry)
+  const canArchive = !busy && outcomes.some(({ result }) => result)
 
   return (
     <ToolPanelCard>
@@ -103,11 +103,24 @@ export function BatchResults({
         )}
         <ul className="divide-y rounded-lg border" aria-label={m.batchResults}>
           {files.map((file, index) => {
-            const outcome = outcomes[index]
-            const result =
-              outcome && "result" in outcome ? outcome.result : null
-            const error = outcome && "error" in outcome ? outcome.error : ""
+            const { result, error } = outcomes[index] ?? {}
             const Icon = error ? TriangleAlert : ImageIcon
+            const keptOriginal = result?.blob === file
+            const metrics = [
+              { label: m.originalSizeLabel, value: formatBytes(file.size) },
+            ]
+            if (result) {
+              metrics.push({
+                label: m.optimizedSizeLabel,
+                value: formatBytes(result.optimizedBytes),
+              })
+              if (!keptOriginal) {
+                metrics.push({
+                  label: m.savedLabel,
+                  value: formatPercent(result.savedPercent),
+                })
+              }
+            }
             return (
               <li
                 key={index}
@@ -130,38 +143,19 @@ export function BatchResults({
                       {error}
                     </p>
                   ) : (
-                    <dl className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted-foreground">
-                      <div>
-                        <dt className="inline">{m.originalSizeLabel} </dt>
-                        <dd className="inline font-medium">
-                          <bdi>{formatBytes(file.size)}</bdi>
-                        </dd>
-                      </div>
-                      {result && (
-                        <>
-                          <div>
-                            <dt className="inline">{m.optimizedSizeLabel} </dt>
+                    <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted-foreground">
+                      <dl className="flex flex-wrap gap-x-4 gap-y-1">
+                        {metrics.map(({ label, value }) => (
+                          <div key={label}>
+                            <dt className="inline">{label} </dt>
                             <dd className="inline font-medium">
-                              <bdi>{formatBytes(result.optimizedBytes)}</bdi>
+                              <bdi>{value}</bdi>
                             </dd>
                           </div>
-                          <div>
-                            {result.blob === file ? (
-                              <dt>{m.keptOriginal}</dt>
-                            ) : (
-                              <>
-                                <dt className="inline">{m.savedLabel} </dt>
-                                <dd className="inline font-medium">
-                                  <bdi>
-                                    {formatPercent(result.savedPercent)}
-                                  </bdi>
-                                </dd>
-                              </>
-                            )}
-                          </div>
-                        </>
-                      )}
-                    </dl>
+                        ))}
+                      </dl>
+                      {keptOriginal && <p>{m.keptOriginal}</p>}
+                    </div>
                   )}
                 </div>
                 {result && (

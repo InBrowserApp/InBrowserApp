@@ -68,8 +68,10 @@ function UploadCard({
     setIsDraggingOver(true)
   }
 
-  function handleDragLeave() {
-    setIsDraggingOver(false)
+  function handleDragLeave(event: DragEvent<HTMLDivElement>) {
+    if (!event.currentTarget.contains(event.relatedTarget as Node | null)) {
+      setIsDraggingOver(false)
+    }
   }
 
   function handleDrop(event: DragEvent<HTMLDivElement>) {

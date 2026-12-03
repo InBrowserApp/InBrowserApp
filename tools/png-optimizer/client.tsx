@@ -89,19 +89,17 @@ function PngOptimizerClient({ messages }: PngOptimizerClientProps) {
     active.current = controller
     setIsOptimizing(true)
     setOutcomes([])
-    const completed: Outcome[] = []
 
     try {
       for (const file of files) {
+        let outcome: Outcome
         try {
-          const result = await optimizePngFile(file, options, signal)
-          if (signal.aborted) break
-          completed.push({ result })
+          outcome = { result: await optimizePngFile(file, options, signal) }
         } catch (error) {
-          if (signal.aborted) break
-          completed.push({ error: resolveErrorMessage(error, messages) })
+          outcome = { error: resolveErrorMessage(error, messages) }
         }
-        setOutcomes([...completed])
+        if (signal.aborted) break
+        setOutcomes((current) => [...current, outcome])
       }
     } finally {
       if (active.current === controller) {
@@ -112,8 +110,8 @@ function PngOptimizerClient({ messages }: PngOptimizerClientProps) {
   }
 
   const first = files.length === 1 ? outcomes[0] : undefined
-  const result = first && "result" in first ? first.result : null
-  const error = first && "error" in first ? first.error : selectionError
+  const result = first?.result ?? null
+  const error = first?.error ?? selectionError
 
   return (
     <div className="flex flex-col gap-6">

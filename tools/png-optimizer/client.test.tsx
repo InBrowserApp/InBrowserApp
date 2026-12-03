@@ -1,4 +1,5 @@
 import {
+  act,
   cleanup,
   fireEvent,
   render,
@@ -223,5 +224,41 @@ describe("PngOptimizerClient", () => {
     uploadFiles(createPngFile("12345678", "replacement.png"))
     expect(screen.queryByText(first.name)).toBeNull()
     expect(screen.getByText("replacement.png")).toBeTruthy()
+  })
+
+  it("cancels a pending ZIP download when settings change", async () => {
+    let finish!: (blob: Blob) => void
+    zip.mockImplementationOnce(
+      () => new Promise((resolve) => (finish = resolve))
+    )
+    optimizePngFileMock.mockImplementation(async (file: File) =>
+      createPngOptimizationResult(file, new Blob(["1234"]), {})
+    )
+    render(<PngOptimizerClient messages={messages} />)
+    uploadFiles(
+      createPngFile("12345678", "first.png"),
+      createPngFile("12345678", "second.png")
+    )
+    fireEvent.click(
+      screen.getByRole("button", { name: messages.optimizeButtonLabel })
+    )
+    await screen.findByText("Processed 2 of 2")
+    fireEvent.click(
+      screen.getByRole("button", { name: messages.batchDownload })
+    )
+    expect(zip).toHaveBeenCalledOnce()
+    const signal = zip.mock.calls[0]![2] as AbortSignal
+    fireEvent.change(
+      screen.getByRole("spinbutton", { name: messages.levelLabel }),
+      { target: { value: "3" } }
+    )
+    expect(signal.aborted).toBe(true)
+    await act(async () => finish(new Blob(["stale ZIP"])))
+    expect(download).not.toHaveBeenCalled()
+    expect(
+      screen.getByRole<HTMLButtonElement>("button", {
+        name: messages.batchDownload,
+      }).disabled
+    ).toBe(true)
   })
 })
