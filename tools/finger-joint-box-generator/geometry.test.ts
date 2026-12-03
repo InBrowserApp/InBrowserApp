@@ -121,4 +121,8 @@ test("rejects panels with no room for three fingers or a kerf as wide as the sto
   expect(validateDimensions({ ...box, width: 14.99 })).toBe("sizeError")
   expect(validateDimensions({ ...box, height: 11.99 })).toBe("sizeError")
   expect(validateDimensions({ ...box, kerf: 3 })).toBe("kerfError")
+  expect(validateDimensions({ ...box, kerf: 2.99999999 })).toBe("kerfError")
+  expect(
+    validateDimensions({ ...box, width: 15.6, thickness: 3.12, kerf: 0.2 })
+  ).toBeUndefined()
 })

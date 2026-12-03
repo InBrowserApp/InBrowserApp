@@ -34,6 +34,7 @@ export interface CuttingLayout {
 }
 
 const gap = 5
+const svgPrecision = 6
 const plain: Edge = { count: 1, startsWithTab: false }
 
 export function validateDimensions({
@@ -47,9 +48,19 @@ export function validateDimensions({
   if (sizes.some((size) => !Number.isFinite(size) || size <= 0))
     return "dimensionsError"
   if (sizes.some((size) => size < 0.01 || size > 10_000)) return "scaleError"
-  if (width < 5 * thickness || depth < 5 * thickness || height < 4 * thickness)
+  const rounding = thickness * 1e-12
+  if (
+    width + rounding < 5 * thickness ||
+    depth + rounding < 5 * thickness ||
+    height + rounding < 4 * thickness
+  )
     return "sizeError"
-  if (!Number.isFinite(kerf) || kerf < 0 || kerf >= thickness)
+  // Leave enough room for each compensated slot in the exported SVG.
+  if (
+    !Number.isFinite(kerf) ||
+    kerf < 0 ||
+    thickness - kerf <= 10 ** -svgPrecision
+  )
     return "kerfError"
 }
 
@@ -196,7 +207,7 @@ export function createCuttingLayout(dimensions: BoxDimensions): CuttingLayout {
 }
 
 function coordinate(value: number) {
-  return Number(value.toFixed(6))
+  return Number(value.toFixed(svgPrecision))
 }
 
 export function pathData(points: Point[]) {

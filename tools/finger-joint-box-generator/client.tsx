@@ -82,21 +82,21 @@ export default function Client({
   const [values, setValues] = useState(initial)
   const [pending, setPending] = useState(false)
   const [exportError, setExportError] = useState(false)
-  const dimensions = useMemo(
-    () => ({
+  const { dimensions, error, layout } = useMemo(() => {
+    const dimensions = {
       width: values.width ? Number(values.width) : NaN,
       depth: values.depth ? Number(values.depth) : NaN,
       height: values.height ? Number(values.height) : NaN,
       thickness: values.thickness ? Number(values.thickness) : NaN,
       kerf: values.kerf ? Number(values.kerf) : NaN,
-    }),
-    [values]
-  )
-  const error = validateDimensions(dimensions)
-  const layout = useMemo(
-    () => (error ? undefined : createCuttingLayout(dimensions)),
-    [error, dimensions]
-  )
+    }
+    const error = validateDimensions(dimensions)
+    return {
+      dimensions,
+      error,
+      layout: error ? undefined : createCuttingLayout(dimensions),
+    }
+  }, [values])
   const number = new Intl.NumberFormat(lang, { maximumFractionDigits: 3 })
   const formatSize = (...size: number[]) =>
     `${size.map((value) => number.format(value)).join(" × ")} mm`
@@ -105,7 +105,15 @@ export default function Client({
   function field(name: keyof typeof initial) {
     return (
       <label key={name} className="grid min-w-0 content-start gap-1.5 text-sm">
-        <span className="wrap-anywhere">{messages[name]}</span>
+        <span className="wrap-anywhere">
+          {messages[name]}
+          {(name === "thickness" || name === "kerf") && (
+            <>
+              {" "}
+              <bdi>(mm)</bdi>
+            </>
+          )}
+        </span>
         <Input
           type="number"
           inputMode="decimal"
@@ -148,7 +156,7 @@ export default function Client({
 
   return (
     <div className="grid min-w-0 items-start gap-4 md:grid-cols-[minmax(16rem,0.85fr)_minmax(0,1.55fr)]">
-      <ToolPanelCard>
+      <ToolPanelCard className="h-fit">
         <ToolPanelCardContent className="gap-4">
           <fieldset className="grid min-w-0 grid-cols-3 gap-2">
             <legend className="mb-1.5 text-sm font-semibold">
@@ -213,7 +221,7 @@ export default function Client({
           )}
           <div className="grid grid-cols-2 gap-2 border-t pt-3">
             <Button
-              className="h-auto min-h-10 min-w-0 px-2 whitespace-normal"
+              className="h-auto min-h-11 min-w-0 px-2 whitespace-normal"
               type="button"
               disabled={!layout || pending}
               onClick={() => void download("svg")}
@@ -222,7 +230,7 @@ export default function Client({
               {messages.downloadSvg}
             </Button>
             <Button
-              className="h-auto min-h-10 min-w-0 px-2 whitespace-normal"
+              className="h-auto min-h-11 min-w-0 px-2 whitespace-normal"
               variant="outline"
               type="button"
               disabled={!layout || pending}
