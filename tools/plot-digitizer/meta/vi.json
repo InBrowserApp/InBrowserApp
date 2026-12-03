@@ -1,0 +1,4 @@
+{
+  "name": "Số hóa biểu đồ",
+  "description": "Trích xuất dữ liệu từ ảnh biểu đồ. Hiệu chuẩn trục tuyến tính hoặc logarit, lấy điểm trên biểu đồ đường hoặc biểu đồ phân tán rồi tải tọa độ dưới dạng CSV."
+}

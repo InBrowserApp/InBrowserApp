@@ -1,0 +1,4 @@
+{
+  "name": "Pendigitalan Graf",
+  "description": "Ekstrak data daripada imej graf. Kalibrasi paksi linear atau logaritma, pilih titik pada graf garis atau plot serakan, kemudian muat turun koordinat sebagai CSV."
+}

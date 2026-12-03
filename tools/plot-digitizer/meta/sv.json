@@ -1,0 +1,4 @@
+{
+  "name": "Digitalisera diagram",
+  "description": "Extrahera data från en bild av ett diagram. Kalibrera linjära eller logaritmiska axlar, välj punkter i linje- eller punktdiagram och ladda ner koordinaterna som CSV."
+}

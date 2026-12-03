@@ -1,0 +1,4 @@
+{
+  "name": "Digitalizacja wykresów",
+  "description": "Odczytaj dane z obrazu wykresu. Skalibruj osie liniowe lub logarytmiczne, wybierz punkty z wykresu liniowego lub punktowego i pobierz współrzędne w pliku CSV."
+}

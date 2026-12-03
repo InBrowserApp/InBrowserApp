@@ -66581,6 +66581,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "plot-digitizer",
+    category: "image",
+    icon: "chart-spline",
+    tags: [
+      "plot digitizer",
+      "graph digitizer",
+      "extract data from graph image",
+      "chart to csv",
+      "line chart",
+      "scatter plot",
+      "axis calibration",
+      "log scale",
+    ],
+    locales: {
+      ar: {
+        name: "رقمنة الرسوم البيانية",
+        description:
+          "استخرج البيانات من صورة رسم بياني. عاير كل محور بمقياس خطي أو لوغاريتمي، وحدّد نقاطًا من المخططات الخطية أو مخططات التشتت، ثم نزّل إحداثياتها بصيغة CSV.",
+      },
+      de: {
+        name: "Diagramme digitalisieren",
+        description:
+          "Extrahiere Daten aus einem Diagrammbild. Kalibriere lineare oder logarithmische Achsen, wähle Punkte in Linien- oder Streudiagrammen aus und lade die Koordinaten als CSV herunter.",
+      },
+      en: {
+        name: "Plot Digitizer",
+        description:
+          "Extract data from a graph image. Calibrate linear or logarithmic axes, pick points from line charts or scatter plots, and download the coordinates as CSV.",
+      },
+      es: {
+        name: "Digitalizador de gráficos",
+        description:
+          "Extrae datos de la imagen de un gráfico. Calibra ejes lineales o logarítmicos, marca puntos en gráficos de líneas o de dispersión y descarga las coordenadas en CSV.",
+      },
+      fr: {
+        name: "Numérisation de graphiques",
+        description:
+          "Extrayez les données d’un graphique à partir de son image. Étalonnez les axes linéaires ou logarithmiques, relevez les points d’une courbe ou d’un nuage de points et téléchargez les coordonnées en CSV.",
+      },
+      he: {
+        name: "חילוץ נתונים מגרפים",
+        description:
+          "חלצו נתונים מתמונה של גרף. כיילו את הצירים בסולם ליניארי או לוגריתמי, בחרו נקודות בגרף קווי או בתרשים פיזור והורידו את הקואורדינטות כקובץ CSV.",
+      },
+      hi: {
+        name: "ग्राफ़ डिजिटाइज़र",
+        description:
+          "ग्राफ़ की इमेज से डेटा निकालें। रैखिक या लॉगरिथमिक अक्ष कैलिब्रेट करें, रेखा या स्कैटर प्लॉट पर बिंदु चुनें और निर्देशांक CSV में डाउनलोड करें।",
+      },
+      id: {
+        name: "Digitalisasi Grafik",
+        description:
+          "Ekstrak data dari gambar grafik. Kalibrasi sumbu linear atau logaritmik, pilih titik dari grafik garis atau diagram pencar, lalu unduh koordinatnya sebagai CSV.",
+      },
+      it: {
+        name: "Digitalizzatore di grafici",
+        description:
+          "Estrai i dati dall’immagine di un grafico. Calibra gli assi lineari o logaritmici, seleziona i punti di un grafico a linee o a dispersione e scarica le coordinate in CSV.",
+      },
+      ja: {
+        name: "グラフデータ抽出",
+        description:
+          "グラフ画像からデータを抽出します。線形軸または対数軸を校正し、折れ線グラフや散布図から点を選んで、座標を CSV でダウンロードできます。",
+      },
+      ko: {
+        name: "그래프 데이터 추출",
+        description:
+          "그래프 이미지에서 데이터를 추출합니다. 선형 또는 로그 축을 보정하고 꺾은선 그래프나 산점도에서 점을 선택한 뒤 좌표를 CSV로 다운로드합니다.",
+      },
+      ms: {
+        name: "Pendigitalan Graf",
+        description:
+          "Ekstrak data daripada imej graf. Kalibrasi paksi linear atau logaritma, pilih titik pada graf garis atau plot serakan, kemudian muat turun koordinat sebagai CSV.",
+      },
+      nl: {
+        name: "Grafieken digitaliseren",
+        description:
+          "Haal gegevens uit een afbeelding van een grafiek. Kalibreer lineaire of logaritmische assen, selecteer punten in lijn- of spreidingsdiagrammen en download de coördinaten als CSV.",
+      },
+      no: {
+        name: "Digitaliser diagrammer",
+        description:
+          "Hent ut data fra et bilde av et diagram. Kalibrer lineære eller logaritmiske akser, velg punkter i linje- eller spredningsdiagrammer, og last ned koordinatene som CSV.",
+      },
+      pl: {
+        name: "Digitalizacja wykresów",
+        description:
+          "Odczytaj dane z obrazu wykresu. Skalibruj osie liniowe lub logarytmiczne, wybierz punkty z wykresu liniowego lub punktowego i pobierz współrzędne w pliku CSV.",
+      },
+      pt: {
+        name: "Digitalizador de gráficos",
+        description:
+          "Extraia dados da imagem de um gráfico. Calibre eixos lineares ou logarítmicos, marque pontos em gráficos de linhas ou de dispersão e baixe as coordenadas em CSV.",
+      },
+      ru: {
+        name: "Оцифровка графиков",
+        description:
+          "Извлеките данные из изображения графика. Откалибруйте линейные или логарифмические оси, выберите точки на линейном графике или диаграмме рассеяния и скачайте координаты в CSV.",
+      },
+      sv: {
+        name: "Digitalisera diagram",
+        description:
+          "Extrahera data från en bild av ett diagram. Kalibrera linjära eller logaritmiska axlar, välj punkter i linje- eller punktdiagram och ladda ner koordinaterna som CSV.",
+      },
+      th: {
+        name: "แปลงกราฟเป็นข้อมูล",
+        description:
+          "ดึงข้อมูลจากภาพกราฟ ปรับเทียบแกนเชิงเส้นหรือแกนลอการิทึม เลือกจุดจากกราฟเส้นหรือแผนภาพการกระจาย แล้วดาวน์โหลดพิกัดเป็น CSV",
+      },
+      tr: {
+        name: "Grafikten Veri Çıkarma",
+        description:
+          "Grafik görselinden veri çıkarın. Doğrusal veya logaritmik eksenleri kalibre edin, çizgi ya da dağılım grafiğinde noktaları seçin ve koordinatları CSV olarak indirin.",
+      },
+      vi: {
+        name: "Số hóa biểu đồ",
+        description:
+          "Trích xuất dữ liệu từ ảnh biểu đồ. Hiệu chuẩn trục tuyến tính hoặc logarit, lấy điểm trên biểu đồ đường hoặc biểu đồ phân tán rồi tải tọa độ dưới dạng CSV.",
+      },
+      "zh-CN": {
+        name: "图表数据提取",
+        description:
+          "从图表图片中提取数据。校准线性或对数坐标轴，从折线图或散点图手动取点，并将坐标下载为 CSV。",
+      },
+      "zh-TW": {
+        name: "圖表資料擷取",
+        description:
+          "從圖表圖片擷取資料。校準線性或對數座標軸，從折線圖或散佈圖手動取點，並將座標下載為 CSV。",
+      },
+    },
+  },
+  {
     slug: "ply-to-stl-obj-converter",
     category: "3d-cad",
     icon: "arrow-left-right",

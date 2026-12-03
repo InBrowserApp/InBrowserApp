@@ -2598,6 +2598,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "image",
+    name: "Grafieken digitaliseren",
+    slug: "plot-digitizer",
+  },
+  {
     category: "3d-cad",
     name: "PLY naar STL- of OBJ-converter",
     slug: "ply-to-stl-obj-converter",
