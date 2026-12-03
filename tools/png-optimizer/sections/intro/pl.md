@@ -6,14 +6,18 @@ Optymalizator PNG kompresuje obrazy PNG za pomocą bezstratnej optymalizacji Oxi
 
 Użyj go przed publikacją zrzutów ekranu, zasobów UI, diagramów, ikon lub przezroczystych grafik, gdy PNG jest właściwym formatem wyjściowym. Przydaje się, gdy potrzebujesz mniejszego pliku, ale nie możesz zaakceptować utraty jakości, przesunięć kolorów ani konwersji na inny format obrazu.
 
+## Jak skompresować wiele plików PNG naraz
+
+Wybierz lub upuść jeden lub więcej plików, a następnie kliknij **Optymalizuj PNG**. Poziom kompresji i opcje są wspólne dla wszystkich obrazów. Przy każdym pliku zobaczysz jego pierwotny i końcowy rozmiar oraz ile miejsca udało się zaoszczędzić. Gotowe obrazy możesz pobrać pojedynczo lub wybrać **Pobierz pliki PNG w archiwum ZIP**, aby pobrać je razem. Jeśli przetwarzanie któregoś pliku się nie powiedzie, w jego wierszu pojawi się przyczyna. Pozostałe pliki będą nadal przetwarzane.
+
 ## Ważne opcje
 
 Poziom kompresji określa, ile pracy wykonuje Oxipng. Niższe poziomy zwracają wynik szybciej, a wyższe próbują więcej kombinacji i mogą trwać dłużej przy dużych obrazach. Przeplot PNG może pomóc starszym przeglądarkom pokazać przybliżony podgląd podczas ładowania, ale może też zwiększyć rozmiar. Optymalizację alfy zwykle warto zostawić włączoną, ponieważ stosuje tylko bezstratne ulepszenia przezroczystych pikseli.
 
 ## Prywatność i obsługa plików
 
-Obraz jest przetwarzany lokalnie w Twojej przeglądarce. Narzędzie tworzy tymczasowy adres URL obiektu w przeglądarce do podglądu i pobrania, i nie przesyła PNG na serwer.
+Pliki PNG i archiwa ZIP powstają lokalnie w przeglądarce. Narzędzie pobiera silnik kompresji. Twoje obrazy pozostają na urządzeniu.
 
 ## Uwagi praktyczne
 
-Bezstratna optymalizacja PNG nie gwarantuje zmniejszenia każdego pliku. Niektóre obrazy zostały już zoptymalizowane, a czasami inny układ PNG może mieć taki sam rozmiar lub być nieco większy. W takim przypadku zachowaj oryginalny plik albo spróbuj niższego poziomu kompresji.
+Niektóre pliki PNG są już mocno skompresowane. Jeśli optymalizacja zwiększyłaby rozmiar pliku, narzędzie zachowa oryginał bez zmian i wyświetli komunikat **Zachowano oryginał**. Na przykład zrzut ekranu, który zmniejszy się z 1,2 MB do 800 KB, zostanie zapisany jako zoptymalizowany PNG. Jeśli ikona o rozmiarze 12 KB miałaby po optymalizacji zająć więcej miejsca, do archiwum ZIP trafi oryginał. W zachowanym oryginale ustawienia takie jak przeplot pozostają bez zmian.

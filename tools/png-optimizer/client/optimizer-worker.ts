@@ -124,15 +124,15 @@ async function optimizePngArrayBuffer(
 
 async function optimizePngFile(
   file: File,
-  options: Partial<PngOptimizerOptions>
+  options: Partial<PngOptimizerOptions>,
+  signal?: AbortSignal
 ): Promise<PngOptimizationResult> {
   assertSupportedPngFile(file)
 
   const normalizedOptions = normalizePngOptimizerOptions(options)
-  const optimizedBuffer = await optimizePngArrayBuffer(
-    await file.arrayBuffer(),
-    normalizedOptions
-  )
+  const bytes = await file.arrayBuffer()
+  signal?.throwIfAborted()
+  const optimizedBuffer = await optimizePngArrayBuffer(bytes, normalizedOptions)
   const optimizedBlob = new Blob([optimizedBuffer], { type: PNG_MIME_TYPE })
 
   return createPngOptimizationResult(file, optimizedBlob, normalizedOptions)

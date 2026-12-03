@@ -1,4 +1,4 @@
 {
   "name": "PNG-optimerare",
-  "description": "Komprimera PNG-bilder i webbläsaren med förlustfri Oxipng-optimering utan att ändra den visuella kvaliteten."
+  "description": "Komprimera flera PNG-filer förlustfritt med Oxipng i webbläsaren. Jämför filstorlekar och ladda ner de färdiga PNG-filerna som ZIP."
 }

@@ -1,4 +1,4 @@
 {
   "name": "PNG 优化器",
-  "description": "在浏览器中使用无损 Oxipng 优化压缩 PNG 图像，同时保持视觉质量。"
+  "description": "在浏览器中用 Oxipng 批量无损压缩 PNG。逐张对比压缩前后的文件大小，并将结果打包成 ZIP 下载。"
 }

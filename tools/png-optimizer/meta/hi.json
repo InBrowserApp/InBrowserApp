@@ -1,4 +1,4 @@
 {
   "name": "PNG ऑप्टिमाइज़र",
-  "description": "दृश्य गुणवत्ता बनाए रखते हुए lossless Oxipng optimization के साथ अपने browser में PNG images compress करें।"
+  "description": "Oxipng से कई PNG इमेज एक साथ ब्राउज़र में कंप्रेस करें और उनकी क्वालिटी बनाए रखें। फ़ाइलों के आकार की तुलना करें और नतीजे ZIP में डाउनलोड करें।"
 }

@@ -1,4 +1,4 @@
 {
   "name": "PNG-optimalisator",
-  "description": "Komprimer PNG-bilder i nettleseren med tapsfri Oxipng-optimalisering, samtidig som visuell kvalitet bevares."
+  "description": "Komprimer flere PNG-filer tapsfritt i nettleseren med Oxipng. Sammenlign filstørrelsene, og last ned resultatene som ett ZIP-arkiv."
 }

@@ -108,15 +108,26 @@ function createPngOptimizationResult(
   blob: Blob,
   options: Partial<PngOptimizerOptions>
 ): PngOptimizationResult {
-  const { savedBytes, savedPercent } = calculatePngSavings(file.size, blob.size)
+  const keepOriginal = blob.size > file.size
+  const output = keepOriginal ? file : blob
+  const inputName = file.name.replace(/[/\\]+/g, "_").trim() || "original"
+  const outputName = keepOriginal
+    ? inputName.toLowerCase().endsWith(PNG_EXTENSION)
+      ? inputName
+      : inputName + PNG_EXTENSION
+    : resolvePngOutputName(file.name)
+  const { savedBytes, savedPercent } = calculatePngSavings(
+    file.size,
+    output.size
+  )
 
   return {
-    blob,
+    blob: output,
     file,
-    optimizedBytes: blob.size,
+    optimizedBytes: output.size,
     options: normalizePngOptimizerOptions(options),
     originalBytes: file.size,
-    outputName: resolvePngOutputName(file.name),
+    outputName,
     savedBytes,
     savedPercent,
   }

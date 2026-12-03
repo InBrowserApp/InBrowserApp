@@ -1,4 +1,4 @@
 {
   "name": "PNG Optimizer",
-  "description": "Compress PNG images in your browser with lossless Oxipng optimization while preserving visual quality."
+  "description": "Compress PNGs in bulk with lossless Oxipng optimization in your browser. Compare file sizes and download the resulting PNGs as a ZIP."
 }

@@ -6,14 +6,18 @@ PNG ऑप्टिमाइज़र PNG images को lossless Oxipng optimiza
 
 Screenshots, UI assets, diagrams, icons, या transparent graphics publish करने से पहले इसका उपयोग करें, जहां PNG सही output format है। यह तब उपयोगी है जब आपको छोटी file चाहिए, लेकिन quality loss, color shifts, या किसी अलग image format में conversion स्वीकार नहीं कर सकते।
 
+## एक साथ कई PNG फ़ाइलें कैसे कंप्रेस करें
+
+एक या अधिक PNG फ़ाइलें चुनें या खींचकर छोड़ें, फिर **PNG optimize करें** चुनें। टूल सभी इमेज पर कंप्रेशन का एक ही स्तर और वही सेटिंग लागू करता है। नतीजों में हर फ़ाइल का मूल आकार, आउटपुट का आकार और आकार में हुई बचत दिखती है। तैयार इमेज अलग-अलग डाउनलोड करें या सभी को एक साथ पाने के लिए **PNG फ़ाइलें ZIP में डाउनलोड करें** चुनें। किसी फ़ाइल को कंप्रेस करने में समस्या आए तो उसके नाम के पास वजह दिखती है और बाकी फ़ाइलों पर काम जारी रहता है।
+
 ## महत्वपूर्ण Options
 
 Compression level नियंत्रित करता है कि Oxipng कितना काम करता है। Lower levels तेजी से result देते हैं, जबकि higher levels अधिक combinations आजमाते हैं और बड़ी images पर अधिक समय ले सकते हैं। PNG interlacing पुराने viewers को loading के दौरान coarse preview दिखाने में मदद कर सकता है, लेकिन इससे size भी बढ़ सकता है। Alpha optimization आम तौर पर on रखना अच्छा है, क्योंकि यह केवल lossless transparent-pixel improvements लागू करता है।
 
 ## Privacy और File Handling
 
-Image आपके browser में locally process होती है। Tool preview और download के लिए temporary browser object URL बनाता है, और PNG को server पर upload नहीं करता।
+आउटपुट PNG फ़ाइलें और ZIP आपके ब्राउज़र में ही बनती हैं। टूल प्रोसेसिंग इंजन डाउनलोड करता है। आपकी इमेज आपके डिवाइस पर ही रहती हैं।
 
 ## व्यावहारिक सुझाव
 
-Lossless PNG optimization से हर file छोटी होगी, इसकी guarantee नहीं है। कुछ images पहले से optimized होती हैं, और कभी-कभी अलग PNG layout same size या थोड़ा बड़ा हो सकता है। ऐसे में original file रखें या lower compression level आजमाएं।
+कुछ PNG फ़ाइलें पहले से अच्छी तरह कंप्रेस होती हैं। अगर ऑप्टिमाइज़ेशन से आकार बढ़ता है, तो टूल मूल फ़ाइल ज्यों की त्यों रखता है और **मूल फ़ाइल रखी गई** दिखाता है। उदाहरण के लिए, 1.2 MB का स्क्रीनशॉट घटकर 800 KB रह जाए तो उसका नया PNG सहेजा जाता है। वहीं अगर 12 KB का आइकन बड़ा हो जाता है, तो मूल आइकन बिना बदलाव के ZIP में शामिल होता है। मूल फ़ाइल रखने पर इंटरलेसिंग जैसी सेटिंग भी वैसी ही रहती हैं।
