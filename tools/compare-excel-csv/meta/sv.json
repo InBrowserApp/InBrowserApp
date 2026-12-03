@@ -1,0 +1,4 @@
+{
+  "name": "Jämför Excel- och CSV-filer",
+  "description": "Jämför två Excel- eller CSV-filer efter artikelnummer (SKU), ordernummer eller en annan nyckelkolumn. Hitta tillagda, borttagna och ändrade poster och ladda ner en CSV-rapport. Filerna stannar i webbläsaren."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Bandingkan File Excel dan CSV",
+  "description": "Bandingkan dua file Excel atau CSV berdasarkan SKU, nomor pesanan, atau kolom kunci lain. Temukan data yang ditambahkan, dihapus, atau diubah, lalu unduh laporan CSV. File tetap berada di browser Anda."
+}

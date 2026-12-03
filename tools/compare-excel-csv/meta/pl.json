@@ -1,0 +1,4 @@
+{
+  "name": "Porównywanie plików Excel i CSV",
+  "description": "Porównaj dwa pliki Excel lub CSV według SKU, numeru zamówienia lub innej kolumny z kluczem. Znajdź dodane, usunięte i zmienione rekordy i pobierz raport CSV. Pliki pozostają w przeglądarce."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Excel ve CSV Dosyalarını Karşılaştırma",
+  "description": "İki Excel veya CSV dosyasını SKU, sipariş numarası ya da başka bir anahtar sütuna göre karşılaştırın. Eklenen, silinen ve değişen kayıtları bulun, CSV raporunu indirin. Dosyalarınız tarayıcınızda kalır."
+}

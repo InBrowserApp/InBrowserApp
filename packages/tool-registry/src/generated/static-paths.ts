@@ -12146,6 +12146,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "compare-excel-csv",
+    language: "ar",
+  },
+  {
+    slug: "compare-excel-csv",
+    language: "de",
+  },
+  {
+    slug: "compare-excel-csv",
+    language: "en",
+  },
+  {
+    slug: "compare-excel-csv",
+    language: "es",
+  },
+  {
+    slug: "compare-excel-csv",
+    language: "fr",
+  },
+  {
+    slug: "compare-excel-csv",
+    language: "he",
+  },
+  {
+    slug: "compare-excel-csv",
+    language: "hi",
+  },
+  {
+    slug: "compare-excel-csv",
+    language: "id",
+  },
+  {
+    slug: "compare-excel-csv",
+    language: "it",
+  },
+  {
+    slug: "compare-excel-csv",
+    language: "ja",
+  },
+  {
+    slug: "compare-excel-csv",
+    language: "ko",
+  },
+  {
+    slug: "compare-excel-csv",
+    language: "ms",
+  },
+  {
+    slug: "compare-excel-csv",
+    language: "nl",
+  },
+  {
+    slug: "compare-excel-csv",
+    language: "no",
+  },
+  {
+    slug: "compare-excel-csv",
+    language: "pl",
+  },
+  {
+    slug: "compare-excel-csv",
+    language: "pt",
+  },
+  {
+    slug: "compare-excel-csv",
+    language: "ru",
+  },
+  {
+    slug: "compare-excel-csv",
+    language: "sv",
+  },
+  {
+    slug: "compare-excel-csv",
+    language: "th",
+  },
+  {
+    slug: "compare-excel-csv",
+    language: "tr",
+  },
+  {
+    slug: "compare-excel-csv",
+    language: "vi",
+  },
+  {
+    slug: "compare-excel-csv",
+    language: "zh-CN",
+  },
+  {
+    slug: "compare-excel-csv",
+    language: "zh-TW",
+  },
+  {
     slug: "compare-pdf",
     language: "ar",
   },

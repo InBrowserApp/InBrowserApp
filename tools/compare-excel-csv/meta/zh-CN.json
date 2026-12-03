@@ -1,0 +1,4 @@
+{
+  "name": "对比 Excel 和 CSV 文件",
+  "description": "按 SKU、订单号或其他键列对比两份 Excel 或 CSV 文件，找出新增、删除和改动的记录，下载 CSV 报告。文件全程在浏览器内处理。"
+}

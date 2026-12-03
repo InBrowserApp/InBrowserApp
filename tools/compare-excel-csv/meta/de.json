@@ -1,0 +1,4 @@
+{
+  "name": "Excel- und CSV-Dateien vergleichen",
+  "description": "Vergleichen Sie zwei Excel- oder CSV-Dateien anhand von SKU, Bestellnummer oder einer anderen Schlüsselspalte. Finden Sie hinzugefügte, entfernte und geänderte Datensätze und laden Sie einen CSV-Bericht herunter. Ihre Dateien bleiben in Ihrem Browser."
+}

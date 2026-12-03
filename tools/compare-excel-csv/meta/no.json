@@ -1,0 +1,4 @@
+{
+  "name": "Sammenlign Excel- og CSV-filer",
+  "description": "Sammenlign to Excel- eller CSV-filer etter SKU, ordrenummer eller en annen nøkkelkolonne. Finn nye, fjernede og endrede oppføringer, og last ned en CSV-rapport. Filene blir i nettleseren."
+}

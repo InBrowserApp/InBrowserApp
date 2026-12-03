@@ -663,6 +663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "comic-image-extractor",
   },
   {
+    category: "spreadsheet",
+    name: "Confronta file Excel e CSV",
+    slug: "compare-excel-csv",
+  },
+  {
     category: "pdf",
     name: "Confronta PDF",
     slug: "compare-pdf",

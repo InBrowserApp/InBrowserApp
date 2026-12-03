@@ -663,6 +663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "comic-image-extractor",
   },
   {
+    category: "spreadsheet",
+    name: "Bandingkan File Excel dan CSV",
+    slug: "compare-excel-csv",
+  },
+  {
     category: "pdf",
     name: "Bandingkan PDF",
     slug: "compare-pdf",
