@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Word-Dokument auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "oder hierher ziehen",
+  "privacy": "Deine Datei bleibt auf diesem Gerät.",
+  "inspecting": "Dokument wird geprüft…",
+  "invalidFile": "Die Datei konnte nicht gelesen werden. Wähle ein .docx-Dokument oder speichere in Word eine Kopie ohne Sperre.",
+  "inspection": "Ergebnis der Prüfung",
+  "comments": "Kommentare",
+  "revisions": "Nachverfolgte Änderungen",
+  "properties": "Dokumenteigenschaften",
+  "acceptChanges": "Alle Änderungen werden angenommen, damit der endgültige Text erhalten bleibt.",
+  "propertyExamples": "Dazu gehören der Autor, die zuletzt bearbeitende Person und benutzerdefinierte Eigenschaften.",
+  "found": "Vorhanden",
+  "notFound": "Nicht gefunden",
+  "cleanCopy": "Bereinigte Kopie herunterladen",
+  "copy": "Kopie herunterladen",
+  "preparing": "Kopie wird erstellt…",
+  "downloadReady": "Deine Kopie ist bereit.",
+  "exportError": "Die Kopie konnte nicht erstellt werden. Versuche es erneut."
+}

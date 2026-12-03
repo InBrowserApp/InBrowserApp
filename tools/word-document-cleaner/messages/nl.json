@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Word-document kiezen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "of sleep het hierheen",
+  "privacy": "Je bestand blijft op dit apparaat.",
+  "inspecting": "Document controleren…",
+  "invalidFile": "Dit bestand kan niet worden gelezen. Kies een .docx-bestand of sla in Word een onbeveiligde kopie op.",
+  "inspection": "Controleresultaten",
+  "comments": "Opmerkingen",
+  "revisions": "Bijgehouden wijzigingen",
+  "properties": "Documenteigenschappen",
+  "acceptChanges": "Accepteert alle wijzigingen en behoudt de definitieve tekst.",
+  "propertyExamples": "Zoals de auteur, de laatste bewerker en aangepaste eigenschappen.",
+  "found": "Gevonden",
+  "notFound": "Niets gevonden",
+  "cleanCopy": "Schone kopie downloaden",
+  "copy": "Kopie downloaden",
+  "preparing": "Kopie voorbereiden…",
+  "downloadReady": "Je kopie is klaar.",
+  "exportError": "De kopie kon niet worden voorbereid. Probeer opnieuw te downloaden."
+}

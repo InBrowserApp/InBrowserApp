@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Escolher documento do Word",
+  "changeFile": "Trocar arquivo",
+  "dropHint": "ou solte o arquivo aqui",
+  "privacy": "Seu arquivo fica neste dispositivo.",
+  "inspecting": "Verificando o documento…",
+  "invalidFile": "Não foi possível ler o arquivo. Escolha um documento .docx ou salve uma cópia desbloqueada no Word.",
+  "inspection": "Resultados da inspeção",
+  "comments": "Comentários",
+  "revisions": "Alterações controladas",
+  "properties": "Propriedades do documento",
+  "acceptChanges": "Todas as alterações são aceitas para manter o texto final.",
+  "propertyExamples": "Inclui o autor, a última pessoa que editou o arquivo e propriedades personalizadas.",
+  "found": "Dados encontrados",
+  "notFound": "Nenhum dado encontrado",
+  "cleanCopy": "Baixar cópia limpa",
+  "copy": "Baixar cópia",
+  "preparing": "Preparando a cópia…",
+  "downloadReady": "Sua cópia está pronta.",
+  "exportError": "Não foi possível preparar a cópia. Tente baixar novamente."
+}

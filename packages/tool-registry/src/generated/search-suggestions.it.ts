@@ -3629,6 +3629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Pulisci documenti Word",
+    slug: "word-document-cleaner",
+  },
+  {
+    category: "document",
     name: "Compila modelli Word",
     slug: "word-template-filler",
   },

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "選擇 Word 文件",
+  "changeFile": "更換檔案",
+  "dropHint": "或將檔案拖放至此",
+  "privacy": "檔案只會留在您的裝置上。",
+  "inspecting": "正在檢查文件…",
+  "invalidFile": "無法讀取此檔案。請選擇 .docx 文件，或在 Word 中另存未鎖定的副本。",
+  "inspection": "檢查結果",
+  "comments": "註解",
+  "revisions": "追蹤修訂",
+  "properties": "文件內容",
+  "acceptChanges": "接受所有修訂，保留最終文字。",
+  "propertyExamples": "包括作者、最後編輯者和自訂內容。",
+  "found": "已發現",
+  "notFound": "未發現",
+  "cleanCopy": "下載清理後的副本",
+  "copy": "下載副本",
+  "preparing": "正在準備副本…",
+  "downloadReady": "副本已準備就緒。",
+  "exportError": "無法準備副本，請重新下載。"
+}

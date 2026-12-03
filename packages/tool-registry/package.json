@@ -732,6 +732,7 @@
     "@tool/webcam-test": "workspace:*",
     "@tool/whirlpool-hash-text-or-file": "workspace:*",
     "@tool/wkt-geojson-converter": "workspace:*",
+    "@tool/word-document-cleaner": "workspace:*",
     "@tool/word-template-filler": "workspace:*",
     "@tool/work-hours-calculator": "workspace:*",
     "@tool/wps-to-pdf-converter": "workspace:*",

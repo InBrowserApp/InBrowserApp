@@ -3629,6 +3629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Word Belgesi Temizleyici",
+    slug: "word-document-cleaner",
+  },
+  {
+    category: "document",
     name: "Word Şablonu Doldur",
     slug: "word-template-filler",
   },

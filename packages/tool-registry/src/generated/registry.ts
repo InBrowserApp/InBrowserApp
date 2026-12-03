@@ -95064,6 +95064,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["geojson-viewer", "geojson-validator"],
   },
   {
+    slug: "word-document-cleaner",
+    category: "document",
+    icon: "file-check",
+    tags: [
+      "word",
+      "docx",
+      "remove metadata from word",
+      "remove tracked changes word",
+      "comments",
+      "author",
+      "document inspector",
+      "privacy",
+    ],
+    locales: {
+      ar: {
+        name: "تنظيف مستندات Word",
+        description:
+          "أزل البيانات الوصفية ومعلومات المؤلف والتعليقات والتغييرات المتعقبة من ملفات Word بصيغة DOCX. افحص مستندك ونزّل نسخة نظيفة منه في متصفحك.",
+      },
+      de: {
+        name: "Word-Dokumente bereinigen",
+        description:
+          "Entferne Metadaten, Autorendaten, Kommentare und nachverfolgte Änderungen aus Word-Dokumenten im DOCX-Format. Prüfe die Datei im Browser und lade eine bereinigte Kopie herunter.",
+      },
+      en: {
+        name: "Word Document Cleaner",
+        description:
+          "Remove metadata, author information, comments, and tracked changes from Word DOCX files. Inspect your document and download a clean copy in your browser.",
+      },
+      es: {
+        name: "Limpiar documentos de Word",
+        description:
+          "Elimina metadatos, datos del autor, comentarios y marcas de control de cambios de archivos Word DOCX. Revisa el documento y descarga una copia limpia desde tu navegador.",
+      },
+      fr: {
+        name: "Nettoyer un document Word",
+        description:
+          "Supprimez les métadonnées, les noms d’auteurs, les commentaires et les marques de révision d’un fichier Word DOCX. Inspectez le document et téléchargez une copie nettoyée depuis votre navigateur.",
+      },
+      he: {
+        name: "ניקוי מסמכי Word",
+        description:
+          "הסירו מטא־נתונים, פרטי מחבר, הערות ושינויים מסומנים מקובצי Word מסוג DOCX. בדקו את המסמך והורידו עותק נקי דרך הדפדפן.",
+      },
+      hi: {
+        name: "Word दस्तावेज़ क्लीनर",
+        description:
+          "Word की DOCX फ़ाइलों से मेटाडेटा, लेखक की जानकारी, टिप्पणियाँ और ट्रैक किए गए बदलाव हटाएँ। अपने ब्राउज़र में दस्तावेज़ की जाँच करें और साफ़ कॉपी डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembersih Dokumen Word",
+        description:
+          "Hapus metadata, informasi penulis, komentar, dan perubahan terlacak dari file Word DOCX. Periksa dokumen dan unduh salinan yang sudah dibersihkan langsung di browser.",
+      },
+      it: {
+        name: "Pulisci documenti Word",
+        description:
+          "Rimuovi metadati, informazioni sull’autore, commenti e revisioni dai file Word DOCX. Controlla il documento e scarica una copia pulita direttamente dal browser.",
+      },
+      ja: {
+        name: "Word文書クリーナー",
+        description:
+          "WordのDOCXファイルからメタデータ、作成者情報、コメント、変更履歴を削除します。ブラウザーで文書を確認し、クリーンなコピーをダウンロードできます。",
+      },
+      ko: {
+        name: "Word 문서 정리",
+        description:
+          "Word DOCX 파일에서 메타데이터, 작성자 정보, 메모 및 변경 내용을 제거합니다. 브라우저에서 문서를 검사하고 정리된 사본을 다운로드하세요.",
+      },
+      ms: {
+        name: "Pembersih Dokumen Word",
+        description:
+          "Buang metadata, maklumat pengarang, komen dan perubahan yang dijejak daripada fail Word DOCX. Semak dokumen dan muat turun salinan yang dibersihkan terus dalam pelayar anda.",
+      },
+      nl: {
+        name: "Word-document opschonen",
+        description:
+          "Verwijder metagegevens, auteursinformatie, opmerkingen en bijgehouden wijzigingen uit Word-bestanden (.docx). Controleer je document en download een schone kopie in je browser.",
+      },
+      no: {
+        name: "Rens Word-dokument",
+        description:
+          "Fjern metadata, forfatteropplysninger, kommentarer og sporede endringer fra Word-filer (.docx). Kontroller dokumentet og last ned en renset kopi i nettleseren.",
+      },
+      pl: {
+        name: "Czyszczenie dokumentów Word",
+        description:
+          "Usuń metadane, dane autora, komentarze i prześledzone zmiany z dokumentów Word (.docx). Sprawdź zawartość pliku i pobierz oczyszczoną kopię w przeglądarce.",
+      },
+      pt: {
+        name: "Limpar documentos do Word",
+        description:
+          "Remova metadados, dados do autor, comentários e marcas de revisão de arquivos DOCX do Word. Inspecione o documento e baixe uma cópia limpa pelo navegador.",
+      },
+      ru: {
+        name: "Очистка документов Word",
+        description:
+          "Удалите метаданные, сведения об авторе, примечания и исправления из файлов Word (.docx). Проверьте документ и скачайте очищенную копию в браузере.",
+      },
+      sv: {
+        name: "Rensa Word-dokument",
+        description:
+          "Ta bort metadata, författaruppgifter, kommentarer och spårade ändringar från Word-filer (.docx). Granska dokumentet och ladda ned en rensad kopia i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือล้างข้อมูลในเอกสาร Word",
+        description:
+          "ลบข้อมูลเมตา ข้อมูลผู้เขียน ข้อคิดเห็น และการเปลี่ยนแปลงที่ติดตามออกจากไฟล์ Word DOCX ตรวจสอบเอกสารและดาวน์โหลดสำเนาที่ล้างข้อมูลแล้วในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Word Belgesi Temizleyici",
+        description:
+          "Word DOCX dosyalarından meta verileri, yazar bilgilerini, açıklamaları ve izlenen değişiklikleri kaldırın. Belgeyi inceleyin ve temiz kopyasını tarayıcınızda indirin.",
+      },
+      vi: {
+        name: "Công cụ dọn dẹp tài liệu Word",
+        description:
+          "Xóa siêu dữ liệu, thông tin tác giả, chú thích và thay đổi được theo dõi khỏi tệp Word DOCX. Kiểm tra tài liệu và tải bản đã dọn dẹp ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Word 文档清理",
+        description:
+          "清除 Word DOCX 文件中的元数据、作者信息、批注和修订。在浏览器中检查文档并下载清理后的副本。",
+      },
+      "zh-TW": {
+        name: "Word 文件清理",
+        description:
+          "清除 Word DOCX 檔案中的中繼資料、作者資訊、註解和追蹤修訂。在瀏覽器中檢查文件並下載清理後的副本。",
+      },
+    },
+    relatedGroups: ["word-document"],
+    relatedTools: [
+      "microsoft-word-viewer",
+      "compare-word-documents",
+      "image-metadata-cleaner",
+    ],
+  },
+  {
     slug: "word-template-filler",
     category: "document",
     icon: "file-pen-line",
@@ -192771,6 +192909,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["geojson-data"],
     relatedTools: ["geojson-viewer", "geojson-validator"],
+  },
+  "word-document-cleaner": {
+    slug: "word-document-cleaner",
+    category: "document",
+    icon: "file-check",
+    tags: [
+      "word",
+      "docx",
+      "remove metadata from word",
+      "remove tracked changes word",
+      "comments",
+      "author",
+      "document inspector",
+      "privacy",
+    ],
+    locales: {
+      ar: {
+        name: "تنظيف مستندات Word",
+        description:
+          "أزل البيانات الوصفية ومعلومات المؤلف والتعليقات والتغييرات المتعقبة من ملفات Word بصيغة DOCX. افحص مستندك ونزّل نسخة نظيفة منه في متصفحك.",
+      },
+      de: {
+        name: "Word-Dokumente bereinigen",
+        description:
+          "Entferne Metadaten, Autorendaten, Kommentare und nachverfolgte Änderungen aus Word-Dokumenten im DOCX-Format. Prüfe die Datei im Browser und lade eine bereinigte Kopie herunter.",
+      },
+      en: {
+        name: "Word Document Cleaner",
+        description:
+          "Remove metadata, author information, comments, and tracked changes from Word DOCX files. Inspect your document and download a clean copy in your browser.",
+      },
+      es: {
+        name: "Limpiar documentos de Word",
+        description:
+          "Elimina metadatos, datos del autor, comentarios y marcas de control de cambios de archivos Word DOCX. Revisa el documento y descarga una copia limpia desde tu navegador.",
+      },
+      fr: {
+        name: "Nettoyer un document Word",
+        description:
+          "Supprimez les métadonnées, les noms d’auteurs, les commentaires et les marques de révision d’un fichier Word DOCX. Inspectez le document et téléchargez une copie nettoyée depuis votre navigateur.",
+      },
+      he: {
+        name: "ניקוי מסמכי Word",
+        description:
+          "הסירו מטא־נתונים, פרטי מחבר, הערות ושינויים מסומנים מקובצי Word מסוג DOCX. בדקו את המסמך והורידו עותק נקי דרך הדפדפן.",
+      },
+      hi: {
+        name: "Word दस्तावेज़ क्लीनर",
+        description:
+          "Word की DOCX फ़ाइलों से मेटाडेटा, लेखक की जानकारी, टिप्पणियाँ और ट्रैक किए गए बदलाव हटाएँ। अपने ब्राउज़र में दस्तावेज़ की जाँच करें और साफ़ कॉपी डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembersih Dokumen Word",
+        description:
+          "Hapus metadata, informasi penulis, komentar, dan perubahan terlacak dari file Word DOCX. Periksa dokumen dan unduh salinan yang sudah dibersihkan langsung di browser.",
+      },
+      it: {
+        name: "Pulisci documenti Word",
+        description:
+          "Rimuovi metadati, informazioni sull’autore, commenti e revisioni dai file Word DOCX. Controlla il documento e scarica una copia pulita direttamente dal browser.",
+      },
+      ja: {
+        name: "Word文書クリーナー",
+        description:
+          "WordのDOCXファイルからメタデータ、作成者情報、コメント、変更履歴を削除します。ブラウザーで文書を確認し、クリーンなコピーをダウンロードできます。",
+      },
+      ko: {
+        name: "Word 문서 정리",
+        description:
+          "Word DOCX 파일에서 메타데이터, 작성자 정보, 메모 및 변경 내용을 제거합니다. 브라우저에서 문서를 검사하고 정리된 사본을 다운로드하세요.",
+      },
+      ms: {
+        name: "Pembersih Dokumen Word",
+        description:
+          "Buang metadata, maklumat pengarang, komen dan perubahan yang dijejak daripada fail Word DOCX. Semak dokumen dan muat turun salinan yang dibersihkan terus dalam pelayar anda.",
+      },
+      nl: {
+        name: "Word-document opschonen",
+        description:
+          "Verwijder metagegevens, auteursinformatie, opmerkingen en bijgehouden wijzigingen uit Word-bestanden (.docx). Controleer je document en download een schone kopie in je browser.",
+      },
+      no: {
+        name: "Rens Word-dokument",
+        description:
+          "Fjern metadata, forfatteropplysninger, kommentarer og sporede endringer fra Word-filer (.docx). Kontroller dokumentet og last ned en renset kopi i nettleseren.",
+      },
+      pl: {
+        name: "Czyszczenie dokumentów Word",
+        description:
+          "Usuń metadane, dane autora, komentarze i prześledzone zmiany z dokumentów Word (.docx). Sprawdź zawartość pliku i pobierz oczyszczoną kopię w przeglądarce.",
+      },
+      pt: {
+        name: "Limpar documentos do Word",
+        description:
+          "Remova metadados, dados do autor, comentários e marcas de revisão de arquivos DOCX do Word. Inspecione o documento e baixe uma cópia limpa pelo navegador.",
+      },
+      ru: {
+        name: "Очистка документов Word",
+        description:
+          "Удалите метаданные, сведения об авторе, примечания и исправления из файлов Word (.docx). Проверьте документ и скачайте очищенную копию в браузере.",
+      },
+      sv: {
+        name: "Rensa Word-dokument",
+        description:
+          "Ta bort metadata, författaruppgifter, kommentarer och spårade ändringar från Word-filer (.docx). Granska dokumentet och ladda ned en rensad kopia i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือล้างข้อมูลในเอกสาร Word",
+        description:
+          "ลบข้อมูลเมตา ข้อมูลผู้เขียน ข้อคิดเห็น และการเปลี่ยนแปลงที่ติดตามออกจากไฟล์ Word DOCX ตรวจสอบเอกสารและดาวน์โหลดสำเนาที่ล้างข้อมูลแล้วในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Word Belgesi Temizleyici",
+        description:
+          "Word DOCX dosyalarından meta verileri, yazar bilgilerini, açıklamaları ve izlenen değişiklikleri kaldırın. Belgeyi inceleyin ve temiz kopyasını tarayıcınızda indirin.",
+      },
+      vi: {
+        name: "Công cụ dọn dẹp tài liệu Word",
+        description:
+          "Xóa siêu dữ liệu, thông tin tác giả, chú thích và thay đổi được theo dõi khỏi tệp Word DOCX. Kiểm tra tài liệu và tải bản đã dọn dẹp ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Word 文档清理",
+        description:
+          "清除 Word DOCX 文件中的元数据、作者信息、批注和修订。在浏览器中检查文档并下载清理后的副本。",
+      },
+      "zh-TW": {
+        name: "Word 文件清理",
+        description:
+          "清除 Word DOCX 檔案中的中繼資料、作者資訊、註解和追蹤修訂。在瀏覽器中檢查文件並下載清理後的副本。",
+      },
+    },
+    relatedGroups: ["word-document"],
+    relatedTools: [
+      "microsoft-word-viewer",
+      "compare-word-documents",
+      "image-metadata-cleaner",
+    ],
   },
   "word-template-filler": {
     slug: "word-template-filler",

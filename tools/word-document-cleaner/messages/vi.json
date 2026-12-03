@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Chọn tài liệu Word",
+  "changeFile": "Đổi tệp",
+  "dropHint": "hoặc kéo thả tệp vào đây",
+  "privacy": "Tệp của bạn luôn ở trên thiết bị này.",
+  "inspecting": "Đang kiểm tra tài liệu…",
+  "invalidFile": "Không đọc được tệp này. Hãy chọn tài liệu .docx hoặc lưu một bản không khóa từ Word.",
+  "inspection": "Kết quả kiểm tra",
+  "comments": "Chú thích",
+  "revisions": "Thay đổi được theo dõi",
+  "properties": "Thuộc tính tài liệu",
+  "acceptChanges": "Chấp nhận tất cả thay đổi để giữ nội dung cuối cùng.",
+  "propertyExamples": "Gồm tác giả, người chỉnh sửa lần cuối và các thuộc tính tùy chỉnh.",
+  "found": "Có dữ liệu",
+  "notFound": "Không tìm thấy",
+  "cleanCopy": "Tải bản đã dọn dẹp",
+  "copy": "Tải bản sao",
+  "preparing": "Đang chuẩn bị bản sao…",
+  "downloadReady": "Bản sao của bạn đã sẵn sàng.",
+  "exportError": "Không tạo được bản sao. Hãy thử tải xuống lại."
+}

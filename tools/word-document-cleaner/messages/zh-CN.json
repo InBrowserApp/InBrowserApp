@@ -1,0 +1,21 @@
+{
+  "chooseFile": "选择 Word 文档",
+  "changeFile": "更换文件",
+  "dropHint": "或将文件拖放到此处",
+  "privacy": "文件始终留在您的设备上。",
+  "inspecting": "正在检查文档…",
+  "invalidFile": "无法读取此文件。请选择 .docx 文档，或在 Word 中另存未锁定的副本。",
+  "inspection": "检查结果",
+  "comments": "批注",
+  "revisions": "修订",
+  "properties": "文档属性",
+  "acceptChanges": "接受所有修订，保留最终文本。",
+  "propertyExamples": "包括作者、最后编辑者和自定义属性。",
+  "found": "已发现",
+  "notFound": "未发现",
+  "cleanCopy": "下载清理后的副本",
+  "copy": "下载副本",
+  "preparing": "正在准备副本…",
+  "downloadReady": "副本已准备就绪。",
+  "exportError": "无法准备副本，请重试下载。"
+}

@@ -3629,6 +3629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Công cụ dọn dẹp tài liệu Word",
+    slug: "word-document-cleaner",
+  },
+  {
+    category: "document",
     name: "Điền mẫu Word",
     slug: "word-template-filler",
   },

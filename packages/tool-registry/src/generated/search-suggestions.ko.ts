@@ -3629,6 +3629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Word 문서 정리",
+    slug: "word-document-cleaner",
+  },
+  {
+    category: "document",
     name: "Word 서식 파일 채우기",
     slug: "word-template-filler",
   },

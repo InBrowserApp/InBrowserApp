@@ -1,0 +1,4 @@
+{
+  "name": "Nettoyer un document Word",
+  "description": "Supprimez les métadonnées, les noms d’auteurs, les commentaires et les marques de révision d’un fichier Word DOCX. Inspectez le document et téléchargez une copie nettoyée depuis votre navigateur."
+}

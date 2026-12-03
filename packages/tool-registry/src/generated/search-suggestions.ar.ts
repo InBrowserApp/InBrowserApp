@@ -3629,6 +3629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "تنظيف مستندات Word",
+    slug: "word-document-cleaner",
+  },
+  {
+    category: "document",
     name: "تعبئة قوالب Word",
     slug: "word-template-filler",
   },

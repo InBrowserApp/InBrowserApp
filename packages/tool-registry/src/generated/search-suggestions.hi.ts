@@ -3629,6 +3629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Word दस्तावेज़ क्लीनर",
+    slug: "word-document-cleaner",
+  },
+  {
+    category: "document",
     name: "Word टेम्पलेट भरें",
     slug: "word-template-filler",
   },
