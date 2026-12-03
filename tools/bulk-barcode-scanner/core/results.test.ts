@@ -35,6 +35,7 @@ test("treats a formula-like filename or barcode value as spreadsheet text", () =
   const csv = resultsCsv(
     scanRows({ filename: "=1+1.png", page: null }, [
       { format: "QRCode", text: "@SUM(1,2)" },
+      { format: "Code128", text: "+123-456" },
     ])
   )
   expect(Papa.parse(csv, { skipEmptyLines: true }).data[1]).toEqual([
@@ -42,6 +43,13 @@ test("treats a formula-like filename or barcode value as spreadsheet text", () =
     "",
     "QRCode",
     "'@SUM(1,2)",
+    "found",
+  ])
+  expect(Papa.parse(csv, { skipEmptyLines: true }).data[2]).toEqual([
+    "'=1+1.png",
+    "",
+    "Code128",
+    "'+123-456",
     "found",
   ])
 })

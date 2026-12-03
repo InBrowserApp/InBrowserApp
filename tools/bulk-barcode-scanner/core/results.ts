@@ -25,7 +25,8 @@ export function resultsCsv(rows: Row[]) {
         code?.format ?? "",
         code?.text ?? "",
         status,
-      ])
+      ]),
+      /^[-=+@\t\r\n]/
     )
   )
 }

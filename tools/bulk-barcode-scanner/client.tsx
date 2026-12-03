@@ -70,9 +70,9 @@ export default function BulkBarcodeScanner({
       for (const [index, file] of files.entries()) {
         if (controller.signal.aborted) break
         setCurrent(index + 1)
-        for await (const sourceRows of scanFile(file, controller.signal)) {
+        await scanFile(file, controller.signal, (sourceRows) => {
           scanned.push(...sourceRows)
-        }
+        })
       }
       setRows(scanned)
       if (controller.signal.aborted) setNotice(messages.stopped)
@@ -169,7 +169,7 @@ export default function BulkBarcodeScanner({
             </Button>
           </CardHeader>
           <ToolPanelCardContent className="gap-3">
-            {issues.length > 0 && (
+            {issues.length > 0 && issues.length < rows.length && (
               <label className="flex min-h-8 w-fit items-center gap-2 text-sm">
                 <input
                   type="checkbox"
@@ -185,10 +185,10 @@ export default function BulkBarcodeScanner({
             <Table className="table-fixed whitespace-normal">
               <TableHeader>
                 <TableRow>
-                  <TableHead className="w-2/5 whitespace-normal">
+                  <TableHead className="w-2/5 text-start whitespace-normal">
                     {messages.filename}
                   </TableHead>
-                  <TableHead className="whitespace-normal">
+                  <TableHead className="text-start whitespace-normal">
                     {messages.value}
                   </TableHead>
                 </TableRow>

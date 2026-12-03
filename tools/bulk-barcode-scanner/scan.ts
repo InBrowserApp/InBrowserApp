@@ -1,4 +1,9 @@
-import { prepareZXingModule, readBarcodes } from "zxing-wasm/reader"
+import {
+  formatToLabel,
+  prepareZXingModule,
+  purgeZXingModule,
+  readBarcodes,
+} from "zxing-wasm/reader"
 // oxlint-disable-next-line import/default -- Vite supplies the URL export.
 import wasmUrl from "zxing-wasm/reader/zxing_reader.wasm?url"
 import { scanRows } from "./core/results"
@@ -7,14 +12,25 @@ import type { Code, Row } from "./core/results"
 const overrides = { locateFile: () => wasmUrl }
 
 export async function loadScanner() {
-  await prepareZXingModule({ overrides, fireImmediately: true })
+  try {
+    await prepareZXingModule({ overrides, fireImmediately: true })
+  } catch (error) {
+    purgeZXingModule()
+    throw error
+  }
 }
 
-async function decode(canvas: HTMLCanvasElement): Promise<Code[]> {
-  const context = canvas.getContext("2d")!
+async function decode(context: CanvasRenderingContext2D): Promise<Code[]> {
+  const { canvas } = context
   const pixels = context.getImageData(0, 0, canvas.width, canvas.height)
-  const results = await readBarcodes(pixels, { textMode: "Plain" })
-  return results.map(({ format, text }) => ({ format, text }))
+  const results = await readBarcodes(pixels, {
+    textMode: "Plain",
+    maxNumberOfSymbols: 0,
+  })
+  return results.map(({ format, text }) => ({
+    format: formatToLabel(format) ?? format,
+    text,
+  }))
 }
 
 // Bound canvas allocation on mobile while retaining detail in label photos.
@@ -38,73 +54,70 @@ async function scanImage(file: File) {
     context.fillStyle = "#fff"
     context.fillRect(0, 0, canvas.width, canvas.height)
     context.drawImage(bitmap, 0, 0, canvas.width, canvas.height)
-    return await decode(canvas)
+    return await decode(context)
   } finally {
     bitmap.close()
     canvas.width = 0
   }
 }
 
-async function* scanPdf(
+async function scanPdf(
   file: File,
-  signal: AbortSignal
-): AsyncGenerator<Row[]> {
-  const { openPdfDocument } = await import("@workspace/pdf-reader/document")
-  const bytes = await file.arrayBuffer()
+  signal: AbortSignal,
+  onRows: (rows: Row[]) => void
+) {
+  const [{ openPdfDocument }, { renderPdfScan, withLoadedPdf }, bytes] =
+    await Promise.all([
+      import("@workspace/pdf-reader/document"),
+      import("@workspace/pdf-reader/conversion"),
+      file.arrayBuffer(),
+    ])
   signal.throwIfAborted()
   const task = openPdfDocument(new Uint8Array(bytes))
-  let destroying: Promise<void> | undefined
-  const stop = () => {
-    destroying ??= task.destroy()
-    void destroying.catch(() => {})
-  }
-  signal.addEventListener("abort", stop, { once: true })
-  try {
-    const pdf = await task.promise
-    for (let page = 1; page <= pdf.numPages && !signal.aborted; page++) {
-      const source = { filename: file.name, page }
-      const canvas = document.createElement("canvas")
-      let rows: Row[]
-      try {
-        const pdfPage = await pdf.getPage(page)
-        const size = pdfPage.getViewport({ scale: 1 })
-        const viewport = pdfPage.getViewport({
-          scale: rasterScale(size.width, size.height, 3),
-        })
-        canvas.width = Math.max(1, Math.ceil(viewport.width))
-        canvas.height = Math.max(1, Math.ceil(viewport.height))
+  await withLoadedPdf(task, signal, async (pdf, waitForRead) => {
+    const canvas = document.createElement("canvas")
+    try {
+      for (let page = 1; page <= pdf.numPages; page++) {
+        signal.throwIfAborted()
+        const source = { filename: file.name, page }
+        let rows: Row[]
         try {
-          await pdfPage.render({ canvas, viewport }).promise
-          rows = scanRows(source, await decode(canvas))
-        } finally {
-          pdfPage.cleanup()
+          const pdfPage = await waitForRead(pdf.getPage(page))
+          try {
+            await renderPdfScan(pdfPage, canvas, signal, {
+              includeAnnotations: true,
+            })
+            rows = scanRows(source, await decode(canvas.getContext("2d")!))
+          } finally {
+            pdfPage.cleanup()
+          }
+        } catch {
+          signal.throwIfAborted()
+          rows = [{ ...source, status: "failed" }]
         }
-      } catch {
-        rows = [{ ...source, status: "failed" }]
-      } finally {
-        canvas.width = 0
+        signal.throwIfAborted()
+        onRows(rows)
       }
-      if (!signal.aborted) yield rows
+    } finally {
+      canvas.width = 0
     }
-  } finally {
-    signal.removeEventListener("abort", stop)
-    await (destroying ?? task.destroy())
-  }
+  })
 }
 
-export async function* scanFile(
+export async function scanFile(
   file: File,
-  signal: AbortSignal
-): AsyncGenerator<Row[]> {
+  signal: AbortSignal,
+  onRows: (rows: Row[]) => void
+) {
   const source = { filename: file.name, page: null }
   try {
     if (file.type === "application/pdf" || /\.pdf$/i.test(file.name)) {
-      yield* scanPdf(file, signal)
+      await scanPdf(file, signal, onRows)
     } else {
       const codes = await scanImage(file)
-      if (!signal.aborted) yield scanRows(source, codes)
+      if (!signal.aborted) onRows(scanRows(source, codes))
     }
   } catch {
-    if (!signal.aborted) yield [{ ...source, status: "failed" }]
+    if (!signal.aborted) onRows([{ ...source, status: "failed" }])
   }
 }
