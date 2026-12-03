@@ -3568,6 +3568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "pdf",
+    name: "Tạo khuôn bế hộp giấy nắp gài",
+    slug: "tuck-end-box-dieline-generator",
+  },
+  {
     category: "document",
     name: "Trình chuyển đổi Typst sang PDF",
     slug: "typst-to-pdf-converter",

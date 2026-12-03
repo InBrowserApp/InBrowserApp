@@ -1,0 +1,21 @@
+{
+  "width": "Chiều rộng",
+  "depth": "Chiều sâu",
+  "height": "Chiều cao",
+  "dimensions": "Kích thước các mặt hộp (mm)",
+  "paper": "Khổ giấy",
+  "custom": "Khổ tùy chỉnh",
+  "sheet": "Trang PDF",
+  "template": "Bản trải hộp",
+  "preview": "Xem trước khuôn bế",
+  "cut": "Đường cắt",
+  "fold": "Đường gấp",
+  "glue": "Mép dán",
+  "download": "Tải PDF tỷ lệ 1:1",
+  "preparing": "Đang tạo PDF…",
+  "printHint": "In ở kích thước thực (100%). Vạch chuẩn in ra phải dài 50 mm.",
+  "largerSheet": "Bản trải cần khổ giấy lớn hơn. PDF dùng khổ trang tùy chỉnh để giữ tỷ lệ 1:1.",
+  "invalidDimensions": "Nhập chiều rộng, chiều sâu và chiều cao lớn hơn 0.",
+  "tooLarge": "Bản trải quá lớn để vừa một trang PDF. Hãy giảm kích thước hộp.",
+  "exportError": "Không tạo được PDF. Hãy thử tải lại."
+}

@@ -3568,6 +3568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "pdf",
+    name: "מחולל דיילין לקופסת קרטון עם לשוניות סגירה",
+    slug: "tuck-end-box-dieline-generator",
+  },
+  {
     category: "document",
     name: "ממיר Typst ל-PDF",
     slug: "typst-to-pdf-converter",

@@ -3568,6 +3568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "pdf",
+    name: "Stansemal for kartongeske med innstikksklaffer",
+    slug: "tuck-end-box-dieline-generator",
+  },
+  {
     category: "document",
     name: "Konverterer fra Typst til PDF",
     slug: "typst-to-pdf-converter",

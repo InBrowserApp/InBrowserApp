@@ -1,0 +1,21 @@
+{
+  "width": "Larghezza",
+  "depth": "Profondità",
+  "height": "Altezza",
+  "dimensions": "Misure dei pannelli (mm)",
+  "paper": "Formato carta",
+  "custom": "Formato personalizzato",
+  "sheet": "Pagina PDF",
+  "template": "Sviluppo piano",
+  "preview": "Anteprima della fustella",
+  "cut": "Linea di taglio",
+  "fold": "Linea di piega",
+  "glue": "Linguetta di incollaggio",
+  "download": "Scarica PDF in scala 1:1",
+  "preparing": "Preparazione del PDF…",
+  "printHint": "Stampa a dimensioni effettive (100%). La barra di scala deve misurare 50 mm.",
+  "largerSheet": "La fustella richiede un foglio più grande. Il PDF usa un formato personalizzato per mantenere la scala 1:1.",
+  "invalidDimensions": "Inserisci larghezza, profondità e altezza maggiori di zero.",
+  "tooLarge": "La fustella non entra in una sola pagina PDF. Riduci le dimensioni dell’astuccio.",
+  "exportError": "Impossibile creare il PDF. Prova a scaricarlo di nuovo."
+}

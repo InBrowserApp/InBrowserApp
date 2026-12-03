@@ -1,0 +1,21 @@
+{
+  "width": "Genişlik",
+  "depth": "Derinlik",
+  "height": "Yükseklik",
+  "dimensions": "Kutu paneli ölçüleri (mm)",
+  "paper": "Kâğıt boyutu",
+  "custom": "Özel boyut",
+  "sheet": "PDF sayfası",
+  "template": "Kutu açınımı",
+  "preview": "Kutu açınımı önizlemesi",
+  "cut": "Kesim çizgisi",
+  "fold": "Kırım çizgisi",
+  "glue": "Yapıştırma kulakçığı",
+  "download": "1:1 ölçekli PDF indir",
+  "preparing": "PDF hazırlanıyor…",
+  "printHint": "Gerçek boyutta (%100) yazdırın. Ölçek çubuğu 50 mm olmalıdır.",
+  "largerSheet": "Bu açınım daha büyük bir kâğıt gerektiriyor. PDF, 1:1 ölçeği korumak için özel sayfa boyutu kullanır.",
+  "invalidDimensions": "Genişlik, derinlik ve yükseklik için sıfırdan büyük değerler girin.",
+  "tooLarge": "Açınım tek bir PDF sayfasına sığmıyor. Kutu ölçülerini küçültün.",
+  "exportError": "PDF oluşturulamadı. Yeniden indirmeyi deneyin."
+}

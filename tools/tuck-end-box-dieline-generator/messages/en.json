@@ -1,0 +1,21 @@
+{
+  "width": "Width",
+  "depth": "Depth",
+  "height": "Height",
+  "dimensions": "Box panel dimensions (mm)",
+  "paper": "Paper size",
+  "custom": "Custom size",
+  "sheet": "PDF page",
+  "template": "Flat template",
+  "preview": "Dieline preview",
+  "cut": "Cut line",
+  "fold": "Fold line",
+  "glue": "Glue tab",
+  "download": "Download 1:1 PDF",
+  "preparing": "Preparing PDF…",
+  "printHint": "Print at Actual size (100%). The scale bar should measure 50 mm.",
+  "largerSheet": "This layout needs a larger sheet. The PDF uses a custom page size to keep the template at 1:1.",
+  "invalidDimensions": "Enter a width, depth, and height greater than zero.",
+  "tooLarge": "This layout is too large for a single PDF page. Reduce the box dimensions.",
+  "exportError": "Could not create the PDF. Try downloading it again."
+}

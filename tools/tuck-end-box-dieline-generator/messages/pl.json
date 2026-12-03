@@ -1,0 +1,21 @@
+{
+  "width": "Szerokość",
+  "depth": "Głębokość",
+  "height": "Wysokość",
+  "dimensions": "Wymiary ścianek pudełka (mm)",
+  "paper": "Format papieru",
+  "custom": "Własny format",
+  "sheet": "Strona PDF",
+  "template": "Siatka pudełka",
+  "preview": "Podgląd siatki",
+  "cut": "Linia cięcia",
+  "fold": "Linia zgięcia",
+  "glue": "Zakładka do klejenia",
+  "download": "Pobierz PDF w skali 1:1",
+  "preparing": "Przygotowywanie PDF-a…",
+  "printHint": "Drukuj w rozmiarze rzeczywistym (100%). Odcinek kontrolny powinien mieć 50 mm.",
+  "largerSheet": "Siatka wymaga większego arkusza. PDF otrzyma niestandardowy format strony, aby zachować skalę 1:1.",
+  "invalidDimensions": "Wpisz szerokość, głębokość i wysokość większe od zera.",
+  "tooLarge": "Siatka jest za duża na jedną stronę PDF. Zmniejsz wymiary pudełka.",
+  "exportError": "Nie udało się utworzyć PDF-a. Spróbuj pobrać go ponownie."
+}

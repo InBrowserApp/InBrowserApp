@@ -3568,6 +3568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "pdf",
+    name: "Tuck End Box Dieline Generator",
+    slug: "tuck-end-box-dieline-generator",
+  },
+  {
     category: "document",
     name: "Typst to PDF Converter",
     slug: "typst-to-pdf-converter",

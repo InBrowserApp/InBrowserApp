@@ -3568,6 +3568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "pdf",
+    name: "Stanstekening voor een vouwdoos met insteekkleppen",
+    slug: "tuck-end-box-dieline-generator",
+  },
+  {
     category: "document",
     name: "Typst-naar-PDF-converter",
     slug: "typst-to-pdf-converter",

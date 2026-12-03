@@ -3568,6 +3568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "pdf",
+    name: "Generatore di fustelle per astucci a incastro",
+    slug: "tuck-end-box-dieline-generator",
+  },
+  {
     category: "document",
     name: "Convertitore da Typst a PDF",
     slug: "typst-to-pdf-converter",

@@ -894,6 +894,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/tournament-bracket-scheduler/page"),
   "transparent-image-trimmer": () =>
     import("@tool/transparent-image-trimmer/page"),
+  "tuck-end-box-dieline-generator": () =>
+    import("@tool/tuck-end-box-dieline-generator/page"),
   "typst-to-pdf-converter": () => import("@tool/typst-to-pdf-converter/page"),
   "typst-viewer": () => import("@tool/typst-viewer/page"),
   "ulid-generator": () => import("@tool/ulid-generator/page"),

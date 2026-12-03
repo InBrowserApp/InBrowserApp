@@ -1,0 +1,21 @@
+{
+  "width": "Largeur",
+  "depth": "Profondeur",
+  "height": "Hauteur",
+  "dimensions": "Dimensions des faces de la boîte (mm)",
+  "paper": "Format du papier",
+  "custom": "Format personnalisé",
+  "sheet": "Page PDF",
+  "template": "Gabarit à plat",
+  "preview": "Aperçu du tracé de découpe",
+  "cut": "Ligne de coupe",
+  "fold": "Ligne de pliage",
+  "glue": "Patte de collage",
+  "download": "Télécharger le PDF 1:1",
+  "preparing": "Création du PDF…",
+  "printHint": "Imprimez en taille réelle (100 %). La barre d’échelle doit mesurer 50 mm.",
+  "largerSheet": "Ce tracé nécessite une feuille plus grande. Le PDF utilise un format de page personnalisé pour conserver l’échelle 1:1.",
+  "invalidDimensions": "Saisissez une largeur, une profondeur et une hauteur supérieures à zéro.",
+  "tooLarge": "Ce tracé est trop grand pour une seule page PDF. Réduisez les dimensions de la boîte.",
+  "exportError": "Impossible de créer le PDF. Essayez de le télécharger à nouveau."
+}

@@ -3568,6 +3568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "pdf",
+    name: "Ters Kilitli Kutu Açınımı Oluşturucu",
+    slug: "tuck-end-box-dieline-generator",
+  },
+  {
     category: "document",
     name: "Typst’ten PDF’ye Dönüştürücü",
     slug: "typst-to-pdf-converter",

@@ -1,0 +1,21 @@
+{
+  "width": "Lebar",
+  "depth": "Kedalaman",
+  "height": "Tinggi",
+  "dimensions": "Dimensi panel kotak (mm)",
+  "paper": "Saiz kertas",
+  "custom": "Saiz tersuai",
+  "sheet": "Halaman PDF",
+  "template": "Templat bentangan",
+  "preview": "Pratonton pola potong",
+  "cut": "Garisan potong",
+  "fold": "Garisan lipatan",
+  "glue": "Lidah gam",
+  "download": "Muat turun PDF berskala 1:1",
+  "preparing": "Menyediakan PDF…",
+  "printHint": "Cetak pada saiz sebenar (100%). Palang skala sepatutnya berukuran 50 mm.",
+  "largerSheet": "Pola ini memerlukan kertas yang lebih besar. PDF menggunakan saiz halaman tersuai untuk mengekalkan skala 1:1.",
+  "invalidDimensions": "Masukkan lebar, kedalaman dan tinggi yang lebih besar daripada sifar.",
+  "tooLarge": "Pola ini terlalu besar untuk satu halaman PDF. Kecilkan dimensi kotak.",
+  "exportError": "PDF tidak dapat dibuat. Cuba muat turun sekali lagi."
+}

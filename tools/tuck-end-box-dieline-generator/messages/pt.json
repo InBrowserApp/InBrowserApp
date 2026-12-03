@@ -1,0 +1,21 @@
+{
+  "width": "Largura",
+  "depth": "Profundidade",
+  "height": "Altura",
+  "dimensions": "Medidas dos painéis (mm)",
+  "paper": "Tamanho do papel",
+  "custom": "Tamanho personalizado",
+  "sheet": "Página do PDF",
+  "template": "Molde aberto",
+  "preview": "Prévia da faca",
+  "cut": "Linha de corte",
+  "fold": "Linha de vinco",
+  "glue": "Aba de colagem",
+  "download": "Baixar PDF em escala 1:1",
+  "preparing": "Preparando o PDF…",
+  "printHint": "Imprima em tamanho real (100%). A barra de escala deve medir 50 mm.",
+  "largerSheet": "Este molde precisa de uma folha maior. O PDF usa um tamanho personalizado para manter a escala 1:1.",
+  "invalidDimensions": "Informe largura, profundidade e altura maiores que zero.",
+  "tooLarge": "O molde não cabe em uma única página do PDF. Reduza as medidas do cartucho.",
+  "exportError": "Não foi possível criar o PDF. Tente baixá-lo novamente."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Generador de troqueles para cajas con solapas opuestas",
+  "description": "Introduce el ancho, la profundidad y la altura de la caja. Previsualiza las líneas de corte y doblez y descarga una plantilla PDF a escala 1:1 para montar un prototipo."
+}
