@@ -3,7 +3,7 @@
   "ruleHelp": "Wklej jedną regułę RRULE. Możesz dołączyć wiersz DTSTART w formacie iCalendar.",
   "start": "Data i godzina rozpoczęcia",
   "zone": "Strefa czasowa podglądu",
-  "zoneHelp": "Daty bez jawnie określonej strefy czasowej używają tej strefy.",
+  "zoneHelp": "Godziny rozpoczęcia bez jawnie określonej strefy czasowej używają tej strefy.",
   "monthExample": "Przykład końca miesiąca",
   "dstExample": "Przykład zmiany czasu",
   "show": "Pokaż wystąpienia",
@@ -17,6 +17,8 @@
   "missingStart": "Ustaw datę i godzinę rozpoczęcia lub dołącz wiersz DTSTART.",
   "invalidZone": "Wprowadź strefę czasową, np. UTC lub America/New_York.",
   "invalidRule": "Sprawdź składnię RRULE i datę rozpoczęcia. Użyj jednej reguły z wartością FREQ.",
+  "gapStart": "Ta godzina rozpoczęcia przypada w przedziale pominiętym podczas zmiany czasu. Wybierz istniejącą godzinę lokalną tego dnia.",
+  "previewLimit": "Reguła osiągnęła limit wyszukiwania podglądu. Sprawdź filtry dat lub wybierz inną datę rozpoczęcia.",
   "copy": "Kopiuj daty",
   "copied": "Skopiowano",
   "guide": {

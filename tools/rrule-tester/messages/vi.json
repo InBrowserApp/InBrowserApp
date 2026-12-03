@@ -3,7 +3,7 @@
   "ruleHelp": "Dán một RRULE. Bạn có thể thêm dòng DTSTART của iCalendar.",
   "start": "Ngày và giờ bắt đầu",
   "zone": "Múi giờ xem trước",
-  "zoneHelp": "Các ngày không chỉ định múi giờ sẽ dùng múi giờ này.",
+  "zoneHelp": "Thời gian bắt đầu không chỉ định múi giờ sẽ dùng múi giờ này.",
   "monthExample": "Ví dụ cuối tháng",
   "dstExample": "Ví dụ giờ mùa hè",
   "show": "Hiện các lần lặp",
@@ -17,6 +17,8 @@
   "missingStart": "Đặt ngày giờ bắt đầu hoặc thêm dòng DTSTART.",
   "invalidZone": "Nhập múi giờ, chẳng hạn UTC hoặc America/New_York.",
   "invalidRule": "Kiểm tra cú pháp RRULE và ngày bắt đầu. Dùng một quy tắc có giá trị FREQ.",
+  "gapStart": "Giờ bắt đầu này nằm trong khoảng giờ bị bỏ qua khi chuyển sang giờ mùa hè. Hãy chọn một giờ địa phương tồn tại vào ngày đó.",
+  "previewLimit": "Quy tắc này đã đạt giới hạn tìm kiếm khi xem trước. Hãy kiểm tra bộ lọc ngày hoặc chọn ngày bắt đầu khác.",
   "copy": "Sao chép ngày",
   "copied": "Đã sao chép",
   "guide": {

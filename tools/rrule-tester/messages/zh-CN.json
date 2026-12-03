@@ -3,7 +3,7 @@
   "ruleHelp": "粘贴一条 RRULE，可以包含 iCalendar DTSTART 行。",
   "start": "开始日期和时间",
   "zone": "预览时区",
-  "zoneHelp": "未明确指定时区的日期使用此时区。",
+  "zoneHelp": "未明确指定时区的开始时间使用此时区。",
   "monthExample": "月末示例",
   "dstExample": "夏令时示例",
   "show": "显示发生时间",
@@ -17,6 +17,8 @@
   "missingStart": "请设置开始日期和时间，或加入 DTSTART 行。",
   "invalidZone": "请输入时区，例如 UTC 或 America/New_York。",
   "invalidRule": "请检查 RRULE 语法和开始日期，使用一条包含 FREQ 值的规则。",
+  "gapStart": "该开始时间位于夏令时切换时跳过的时段。请选择当天实际存在的本地时间。",
+  "previewLimit": "此规则已达到预览搜索上限。请检查日期筛选条件或选择其他开始日期。",
   "copy": "复制日期",
   "copied": "已复制",
   "guide": {

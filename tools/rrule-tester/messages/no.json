@@ -3,7 +3,7 @@
   "ruleHelp": "Lim inn én RRULE. Du kan ta med en DTSTART-linje fra iCalendar.",
   "start": "Startdato og -klokkeslett",
   "zone": "Tidssone for forhåndsvisning",
-  "zoneHelp": "Datoer uten en uttrykkelig angitt tidssone bruker denne tidssonen.",
+  "zoneHelp": "Starttidspunkter uten en uttrykkelig angitt tidssone bruker denne tidssonen.",
   "monthExample": "Eksempel med månedsslutt",
   "dstExample": "Eksempel med sommertid",
   "show": "Vis forekomster",
@@ -17,6 +17,8 @@
   "missingStart": "Angi startdato og -klokkeslett eller ta med en DTSTART-linje.",
   "invalidZone": "Angi en tidssone, for eksempel UTC eller America/New_York.",
   "invalidRule": "Kontroller RRULE-syntaksen og startdatoen. Bruk én regel med en FREQ-verdi.",
+  "gapStart": "Dette starttidspunktet faller i intervallet som hoppes over ved overgang til sommertid. Velg et lokalt klokkeslett som finnes på denne datoen.",
+  "previewLimit": "Denne regelen nådde søkegrensen for forhåndsvisningen. Kontroller datofiltrene eller velg en annen startdato.",
   "copy": "Kopier datoer",
   "copied": "Kopiert",
   "guide": {

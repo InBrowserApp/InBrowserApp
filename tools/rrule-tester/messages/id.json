@@ -3,7 +3,7 @@
   "ruleHelp": "Tempel satu RRULE. Anda dapat menyertakan baris DTSTART iCalendar.",
   "start": "Tanggal dan waktu mulai",
   "zone": "Zona waktu pratinjau",
-  "zoneHelp": "Tanggal tanpa zona waktu yang ditentukan menggunakan zona ini.",
+  "zoneHelp": "Waktu mulai tanpa zona waktu yang ditentukan menggunakan zona ini.",
   "monthExample": "Contoh akhir bulan",
   "dstExample": "Contoh waktu musim panas",
   "show": "Tampilkan kejadian",
@@ -17,6 +17,8 @@
   "missingStart": "Tentukan tanggal dan waktu mulai atau sertakan baris DTSTART.",
   "invalidZone": "Masukkan zona waktu seperti UTC atau America/New_York.",
   "invalidRule": "Periksa sintaks RRULE dan tanggal mulai. Gunakan satu aturan dengan nilai FREQ.",
+  "gapStart": "Waktu mulai ini berada dalam rentang yang dilewati saat perubahan waktu musim panas. Pilih waktu lokal yang ada pada tanggal tersebut.",
+  "previewLimit": "Aturan ini mencapai batas pencarian pratinjau. Periksa filter tanggal atau pilih tanggal mulai lain.",
   "copy": "Salin tanggal",
   "copied": "Disalin",
   "guide": {

@@ -3,7 +3,7 @@
   "ruleHelp": "Colle une RRULE. Tu peux inclure une ligne DTSTART iCalendar.",
   "start": "Date et heure de début",
   "zone": "Fuseau horaire d’aperçu",
-  "zoneHelp": "Les dates sans fuseau horaire explicite utilisent ce fuseau.",
+  "zoneHelp": "Les heures de début sans fuseau horaire explicite utilisent ce fuseau.",
   "monthExample": "Exemple de fin de mois",
   "dstExample": "Exemple de changement d’heure",
   "show": "Afficher les occurrences",
@@ -26,5 +26,7 @@
     "end": "COUNT limite le nombre d’occurrences. UNTIL inclut la dernière date ou heure correspondante située exactement à cette limite. Une règle mensuelle commençant le 31 ignore les mois sans 31 ; ces mois ne sont donc pas comptabilisés dans COUNT. Essaie l’exemple de fin de mois pour voir les dates obtenues.",
     "dstTitle": "Que se passe-t-il lors du changement d’heure ?",
     "dst": "Les règles de calendrier peuvent conserver la même heure locale alors que le décalage UTC change. Une heure générée qui tombe dans l’intervalle inexistant lors du passage à l’heure d’été est ignorée. Si une heure locale se produit deux fois en automne, la première occurrence est utilisée. Vérifie le décalage UTC à côté de chaque résultat avec heure. Les dates sur une journée entière conservent leur jour calendaire."
-  }
+  },
+  "gapStart": "Cette heure de début tombe dans un intervalle inexistant lors du changement d’heure. Choisis une heure locale qui existe à cette date.",
+  "previewLimit": "Cette règle a atteint la limite de recherche de l’aperçu. Vérifie les filtres de date ou choisis une autre date de début."
 }

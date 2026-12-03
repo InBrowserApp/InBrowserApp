@@ -60,7 +60,7 @@ export default function Client({
   }
 
   return (
-    <div className="grid min-w-0 items-start gap-5 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
+    <div className="grid min-w-0 items-start gap-5 lg:grid-cols-[minmax(0,3fr)_minmax(0,4fr)]">
       <Card>
         <CardContent>
           <form
@@ -158,7 +158,9 @@ export default function Client({
               <Button
                 type="button"
                 variant="ghost"
-                disabled={!input.rule && !input.start}
+                disabled={
+                  !input.rule && !input.start && input.zone === initial.zone
+                }
                 onClick={() => update(initial)}
               >
                 {m.clear}

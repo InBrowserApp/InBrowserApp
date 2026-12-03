@@ -3,7 +3,7 @@
   "ruleHelp": "Paste one RRULE. You can include an iCalendar DTSTART line.",
   "start": "Start date and time",
   "zone": "Preview time zone",
-  "zoneHelp": "Dates without an explicit time zone use this zone.",
+  "zoneHelp": "Start times without an explicit time zone use this zone.",
   "monthExample": "Month-end example",
   "dstExample": "Daylight-saving example",
   "show": "Show occurrences",
@@ -17,6 +17,8 @@
   "missingStart": "Set a start date and time or include a DTSTART line.",
   "invalidZone": "Enter a time zone such as UTC or America/New_York.",
   "invalidRule": "Check the RRULE syntax and start date. Use one rule with a FREQ value.",
+  "gapStart": "This start time falls in a daylight-saving gap. Choose an existing local time on that date.",
+  "previewLimit": "This rule reached the preview search limit. Check the date filters or choose another start date.",
   "copy": "Copy dates",
   "copied": "Copied",
   "guide": {

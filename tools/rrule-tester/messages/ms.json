@@ -3,7 +3,7 @@
   "ruleHelp": "Tampal satu RRULE. Anda boleh menyertakan baris DTSTART iCalendar.",
   "start": "Tarikh dan masa mula",
   "zone": "Zon waktu pratonton",
-  "zoneHelp": "Tarikh tanpa zon waktu yang dinyatakan menggunakan zon ini.",
+  "zoneHelp": "Masa mula tanpa zon waktu yang dinyatakan menggunakan zon ini.",
   "monthExample": "Contoh hujung bulan",
   "dstExample": "Contoh waktu jimat siang",
   "show": "Tunjukkan kejadian",
@@ -17,6 +17,8 @@
   "missingStart": "Tetapkan tarikh dan masa mula atau sertakan baris DTSTART.",
   "invalidZone": "Masukkan zon waktu seperti UTC atau America/New_York.",
   "invalidRule": "Semak sintaks RRULE dan tarikh mula. Gunakan satu peraturan dengan nilai FREQ.",
+  "gapStart": "Masa mula ini jatuh dalam sela waktu jimat siang yang dilangkau. Pilih masa tempatan yang wujud pada tarikh tersebut.",
+  "previewLimit": "Peraturan ini mencapai had carian pratonton. Semak penapis tarikh atau pilih tarikh mula yang lain.",
   "copy": "Salin tarikh",
   "copied": "Disalin",
   "guide": {

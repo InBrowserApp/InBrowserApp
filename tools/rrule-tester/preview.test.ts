@@ -9,7 +9,7 @@ function dates(rule: string, zone = "UTC", start = "") {
 
 it("skips short months without consuming COUNT", () => {
   expect(
-    dates("FREQ=MONTHLY;COUNT=4", "Asia/Shanghai", "2026-01-31T09:00")
+    dates("RRULE: FREQ=MONTHLY; COUNT=4", "Asia/Shanghai", "2026-01-31T09:00")
   ).toEqual([
     "2026-01-31T09:00:00+08:00",
     "2026-03-31T09:00:00+08:00",
@@ -70,6 +70,73 @@ it("preserves date-only events and stops after twenty unbounded occurrences", ()
     )
   ).toEqual(["2026-12-25", "2027-01-01", "2027-01-08"])
   expect(dates("DTSTART:20261231T090000Z\nRRULE:FREQ=DAILY")).toHaveLength(20)
+})
+
+it.each(["Pacific/Apia", "No/Zone"])(
+  "expands all-day dates without a local time zone (%s)",
+  (zone) => {
+    expect(
+      dates("DTSTART;VALUE=DATE:20111229\nRRULE:FREQ=DAILY;COUNT=3", zone)
+    ).toEqual(["2011-12-29", "2011-12-30", "2011-12-31"])
+  }
+)
+
+it.each([
+  [
+    "DTSTART;TZID=America/New_York:20260308T023000\nRRULE:FREQ=DAILY",
+    "",
+    "UTC",
+  ],
+  ["FREQ=DAILY", "2026-03-08T02:30", "America/New_York"],
+])("reports a start in a daylight-saving gap", (rule, start, zone) => {
+  expect(previewRule({ rule, start, zone }, "en")).toEqual({
+    error: "gapStart",
+  })
+})
+
+it("reports the search limit for sparse rules", () => {
+  expect(
+    previewRule(
+      {
+        rule: "FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=30",
+        start: "2026-01-01T09:00",
+        zone: "UTC",
+      },
+      "en"
+    )
+  ).toEqual({ error: "previewLimit" })
+})
+
+it("accepts signed ordinals and date positions", () => {
+  expect(
+    dates(
+      "FREQ=MONTHLY;BYDAY=+1MO,-1FR;BYSETPOS=-1;WKST=SU;COUNT=3",
+      "UTC",
+      "2026-01-01T09:00"
+    )
+  ).toEqual([
+    "2026-01-30T09:00:00+00:00",
+    "2026-02-27T09:00:00+00:00",
+    "2026-03-27T09:00:00+00:00",
+  ])
+})
+
+it.each([
+  "FREQ=DAILY;OTHER=1",
+  "FREQ=DAILY;FREQ=WEEKLY",
+  "FREQ=DAILY;COUNT=0",
+  "FREQ=DAILY;INTERVAL=2X",
+  "FREQ=DAILY;BYSECOND=60",
+  "FREQ=DAILY;BYHOUR=0,24",
+  "FREQ=DAILY;BYMONTH=13",
+  "FREQ=MONTHLY;BYMONTHDAY=0",
+  "FREQ=YEARLY;BYDAY=-54MO",
+  "FREQ=MONTHLY;BYDAY=0MO",
+  "FREQ=WEEKLY;WKST=NEVER",
+])("rejects invalid rule parts in %s", (rule) => {
+  expect(
+    previewRule({ rule, start: "2026-01-01T09:00", zone: "UTC" }, "en")
+  ).toEqual({ error: "invalidRule" })
 })
 
 it.each([

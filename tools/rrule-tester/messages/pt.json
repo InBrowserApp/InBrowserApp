@@ -3,7 +3,7 @@
   "ruleHelp": "Cole uma RRULE. Você pode incluir uma linha DTSTART do iCalendar.",
   "start": "Data e hora de início",
   "zone": "Fuso horário da prévia",
-  "zoneHelp": "Datas sem fuso horário explícito usam este fuso.",
+  "zoneHelp": "Horários de início sem fuso horário explícito usam este fuso.",
   "monthExample": "Exemplo de fim de mês",
   "dstExample": "Exemplo de horário de verão",
   "show": "Mostrar ocorrências",
@@ -17,6 +17,8 @@
   "missingStart": "Defina a data e a hora de início ou inclua uma linha DTSTART.",
   "invalidZone": "Informe um fuso horário, como UTC ou America/New_York.",
   "invalidRule": "Verifique a sintaxe da RRULE e a data de início. Use uma regra com um valor FREQ.",
+  "gapStart": "Esta hora de início está no intervalo que deixa de existir na mudança para o horário de verão. Escolha uma hora local existente nessa data.",
+  "previewLimit": "Esta regra atingiu o limite de busca da prévia. Verifique os filtros de data ou escolha outra data de início.",
   "copy": "Copiar datas",
   "copied": "Copiado",
   "guide": {

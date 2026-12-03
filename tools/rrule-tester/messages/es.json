@@ -3,7 +3,7 @@
   "ruleHelp": "Pega una RRULE. Puedes incluir una línea DTSTART de iCalendar.",
   "start": "Fecha y hora de inicio",
   "zone": "Zona horaria de vista previa",
-  "zoneHelp": "Las fechas sin zona horaria explícita usan esta zona.",
+  "zoneHelp": "Las horas de inicio sin zona horaria explícita usan esta zona.",
   "monthExample": "Ejemplo de fin de mes",
   "dstExample": "Ejemplo de horario de verano",
   "show": "Mostrar ocurrencias",
@@ -26,5 +26,7 @@
     "end": "COUNT limita el número de ocurrencias. UNTIL incluye la última fecha u hora coincidente en ese límite. Una regla mensual que comienza el día 31 omite los meses sin día 31, por lo que esos meses no cuentan para COUNT. Prueba el ejemplo de fin de mes para ver las fechas resultantes.",
     "dstTitle": "¿Qué ocurre cuando cambia el horario de verano?",
     "dst": "Las reglas de calendario pueden mantener la misma hora local mientras cambia el desfase UTC. Se omite una hora generada que cae en el intervalo inexistente del adelanto de primavera. Si una hora local se repite en otoño, se utiliza la primera ocurrencia. Comprueba el desfase UTC junto a cada resultado con hora. Las fechas de día completo conservan su día del calendario."
-  }
+  },
+  "gapStart": "Esta hora de inicio cae en un intervalo inexistente por el cambio de horario de verano. Elige una hora local existente en esa fecha.",
+  "previewLimit": "Esta regla alcanzó el límite de búsqueda de la vista previa. Comprueba los filtros de fecha o elige otra fecha de inicio."
 }
