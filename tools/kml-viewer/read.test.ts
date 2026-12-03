@@ -50,7 +50,7 @@ describe("KML viewer files", () => {
   })
 
   it("rejects broken files and reports empty vector documents", async () => {
-    expect(() => readFeatures("<kml>")).toThrow()
+    expect(() => readFeatures("<kml>")).toThrow("Invalid XML")
     expect(readFeatures("<kml><NetworkLink/></kml>")).toEqual([])
     await expect(openFile(await kmz([kml("readme.txt")]))).rejects.toThrow(
       "Missing KML document"
