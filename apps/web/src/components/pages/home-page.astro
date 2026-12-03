@@ -15,7 +15,6 @@ import { formatSiteMessage, loadSiteMessages } from "@/lib/site-messages"
 import { createPageSeo } from "@/lib/seo"
 import {
   FEATURED_TOOL_SLUGS,
-  POPULAR_TOOL_SLUGS,
   countToolsByCategory,
   findToolsBySlugs,
   getCategoryIcon,
@@ -40,7 +39,6 @@ const seo = createPageSeo({
 const toolCount = new Intl.NumberFormat(language).format(toolSearchIndex.length)
 const toolsPath = localizePath("/tools", language)
 const categories = countToolsByCategory(toolSearchIndex)
-const popularTools = findToolsBySlugs(toolSearchIndex, POPULAR_TOOL_SLUGS)
 const featuredTools = findToolsBySlugs(toolSearchIndex, FEATURED_TOOL_SLUGS)
 const searchMessages = {
   clearSearchLabel: catalog.tools.clearSearchLabel,
@@ -119,19 +117,6 @@ const features = [
           <ArrowRight className="size-4 rtl:rotate-180" />
         </a>
       </div>
-      <p class="flex flex-wrap items-baseline gap-x-3 gap-y-1 text-[13px] leading-5 text-muted-foreground lg:justify-center">
-        <span>{catalog.home.popularLabel}</span>
-        {
-          popularTools.map((entry) => (
-            <a
-              href={localizePath(`/tools/${entry.slug}`, language)}
-              class="min-w-0 wrap-break-word text-foreground underline decoration-border underline-offset-[3px] transition-colors hover:decoration-foreground/40"
-            >
-              {resolveEntryLocale(entry, language).name}
-            </a>
-          ))
-        }
-      </p>
     </section>
 
     <section

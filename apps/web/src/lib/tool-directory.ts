@@ -60,15 +60,6 @@ const FEATURED_TOOL_SLUGS = [
   "json-formatter",
 ] as const
 
-/** Curated slugs for the quick links under the home hero search. */
-const POPULAR_TOOL_SLUGS = [
-  "pdf-merger",
-  "video-trimmer",
-  "qr-code-generator",
-  "business-days-calculator",
-  "json-formatter",
-] as const
-
 function getToolCategories({ category, secondaryCategories }: CategorizedTool) {
   return [category, ...(secondaryCategories ?? [])]
 }
@@ -148,7 +139,6 @@ type SearchSuggestionEntry = ToolSearchSuggestionEntry
 
 export {
   FEATURED_TOOL_SLUGS,
-  POPULAR_TOOL_SLUGS,
   countToolsByCategory,
   findToolsBySlugs,
   getCategoryIcon,

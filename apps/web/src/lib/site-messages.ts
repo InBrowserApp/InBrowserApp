@@ -30,7 +30,6 @@ type SiteMessageCatalog = Readonly<{
     title: string
     description: string
     primaryAction: string
-    popularLabel: string
     featureLocalFilesTitle: string
     featureLocalFilesDescription: string
     featureFreeTitle: string
