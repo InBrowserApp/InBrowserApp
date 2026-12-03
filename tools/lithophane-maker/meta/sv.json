@@ -1,0 +1,4 @@
+{
+  "name": "Skapa en litofan av ett foto",
+  "description": "Gör ett foto till en platt litofan för 3D-utskrift. Ställ in mått och tjocklek, granska motivet med ljus bakifrån och ladda ner en STL-fil för din slicer."
+}

@@ -2033,6 +2033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "3d-cad",
+    name: "Pembuat Lithophane dari Foto",
+    slug: "lithophane-maker",
+  },
+  {
     category: "finance",
     name: "Kalkulator Angsuran Pinjaman",
     slug: "loan-amortization-calculator",

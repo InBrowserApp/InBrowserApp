@@ -2033,6 +2033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "3d-cad",
+    name: "Литофания из фото",
+    slug: "lithophane-maker",
+  },
+  {
     category: "finance",
     name: "Кредитный калькулятор с графиком платежей",
     slug: "loan-amortization-calculator",

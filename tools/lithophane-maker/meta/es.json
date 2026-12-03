@@ -1,0 +1,4 @@
+{
+  "name": "Generador de litofanías",
+  "description": "Convierte una foto en una litofanía plana para impresión 3D. Ajusta el tamaño y el grosor, previsualízala a contraluz y descarga un STL para tu laminador."
+}

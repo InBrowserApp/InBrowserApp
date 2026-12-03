@@ -413,6 +413,7 @@
     "@tool/line-animated-sticker-checker": "workspace:*",
     "@tool/linear-regression-calculator": "workspace:*",
     "@tool/list-comparer": "workspace:*",
+    "@tool/lithophane-maker": "workspace:*",
     "@tool/loan-amortization-calculator": "workspace:*",
     "@tool/local-font-book": "workspace:*",
     "@tool/local-network-file-transfer": "workspace:*",

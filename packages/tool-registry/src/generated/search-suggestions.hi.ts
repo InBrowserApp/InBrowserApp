@@ -2033,6 +2033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "3d-cad",
+    name: "फ़ोटो से लिथोफ़ेन बनाने का टूल",
+    slug: "lithophane-maker",
+  },
+  {
     category: "finance",
     name: "लोन चुकौती कैलकुलेटर",
     slug: "loan-amortization-calculator",

@@ -2033,6 +2033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "3d-cad",
+    name: "Générateur de lithophanie",
+    slug: "lithophane-maker",
+  },
+  {
     category: "finance",
     name: "Calculateur d’amortissement de prêt",
     slug: "loan-amortization-calculator",

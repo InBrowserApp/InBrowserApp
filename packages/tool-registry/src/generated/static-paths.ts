@@ -37354,6 +37354,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "lithophane-maker",
+    language: "ar",
+  },
+  {
+    slug: "lithophane-maker",
+    language: "de",
+  },
+  {
+    slug: "lithophane-maker",
+    language: "en",
+  },
+  {
+    slug: "lithophane-maker",
+    language: "es",
+  },
+  {
+    slug: "lithophane-maker",
+    language: "fr",
+  },
+  {
+    slug: "lithophane-maker",
+    language: "he",
+  },
+  {
+    slug: "lithophane-maker",
+    language: "hi",
+  },
+  {
+    slug: "lithophane-maker",
+    language: "id",
+  },
+  {
+    slug: "lithophane-maker",
+    language: "it",
+  },
+  {
+    slug: "lithophane-maker",
+    language: "ja",
+  },
+  {
+    slug: "lithophane-maker",
+    language: "ko",
+  },
+  {
+    slug: "lithophane-maker",
+    language: "ms",
+  },
+  {
+    slug: "lithophane-maker",
+    language: "nl",
+  },
+  {
+    slug: "lithophane-maker",
+    language: "no",
+  },
+  {
+    slug: "lithophane-maker",
+    language: "pl",
+  },
+  {
+    slug: "lithophane-maker",
+    language: "pt",
+  },
+  {
+    slug: "lithophane-maker",
+    language: "ru",
+  },
+  {
+    slug: "lithophane-maker",
+    language: "sv",
+  },
+  {
+    slug: "lithophane-maker",
+    language: "th",
+  },
+  {
+    slug: "lithophane-maker",
+    language: "tr",
+  },
+  {
+    slug: "lithophane-maker",
+    language: "vi",
+  },
+  {
+    slug: "lithophane-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "lithophane-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "loan-amortization-calculator",
     language: "ar",
   },

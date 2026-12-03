@@ -2033,6 +2033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "3d-cad",
+    name: "Tạo lithophane từ ảnh",
+    slug: "lithophane-maker",
+  },
+  {
     category: "finance",
     name: "Công cụ tính lịch trả nợ khoản vay",
     slug: "loan-amortization-calculator",
