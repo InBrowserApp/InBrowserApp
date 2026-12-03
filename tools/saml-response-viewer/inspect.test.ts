@@ -36,6 +36,8 @@ it("extracts the response, audience and both validity windows from real form dat
   expect(inspectResponse(`RelayState=next&SAMLResponse=${base64}`)).toEqual(
     report
   )
+  form.set("SAMLResponse", base64.slice(0, 64) + " " + base64.slice(64))
+  expect(inspectResponse(form.toString())).toEqual(report)
 })
 
 it("retains the audiences belonging to each independent restriction", () => {
@@ -93,6 +95,7 @@ it("retains nested status codes and distinguishes an encrypted assertion from pl
 it.each([
   ["bad % encoding", "invalidEncoding"],
   ["<Response", "invalidXml"],
+  [`<Response xmlns="${PROTOCOL}"><Status>`, "invalidXml"],
   ["<Response/>", "wrongRoot"],
   [`<a:Assertion xmlns:a="${ASSERTION}"/>`, "wrongRoot"],
 ])("distinguishes unusable input %s", (input, error) => {

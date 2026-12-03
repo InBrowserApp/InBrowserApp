@@ -44,8 +44,7 @@ function attributes(element: Element | undefined, ...names: string[]) {
 function decodeXml(input: string) {
   if (input.startsWith("<")) return input
 
-  // A value copied from decoded form data can contain literal Base64 plus signs.
-  const form = new URLSearchParams(input.replaceAll("+", "%2B"))
+  const form = new URLSearchParams(input)
   const payload = form.get("SAMLResponse") ?? decodeURIComponent(input)
   const binary = atob(payload)
   return new TextDecoder("utf-8", { fatal: true }).decode(
@@ -100,10 +99,10 @@ function readStatusCodes(status: Element | undefined) {
   return codes
 }
 
-function inspectResponse(input: string): Inspection {
+function inspectInput(input: string): Inspection {
   let xml: string
   try {
-    xml = decodeXml(input.trim())
+    xml = decodeXml(input)
   } catch {
     return { error: "invalidEncoding" }
   }
@@ -112,6 +111,10 @@ function inspectResponse(input: string): Inspection {
   if (
     document.getElementsByTagNameNS(
       "http://www.mozilla.org/newlayout/xml/parsererror.xml",
+      "parsererror"
+    ).length ||
+    document.getElementsByTagNameNS(
+      "http://www.w3.org/1999/xhtml",
       "parsererror"
     ).length
   ) {
@@ -144,6 +147,23 @@ function inspectResponse(input: string): Inspection {
     assertions: children(response, assertion, "Assertion").map(readAssertion),
     encrypted: children(response, assertion, "EncryptedAssertion").length > 0,
   }
+}
+
+function inspectResponse(input: string): Inspection {
+  const source = input.trim()
+  const result = inspectInput(source)
+  if (
+    !("error" in result) ||
+    source.startsWith("<") ||
+    !source.includes("+") ||
+    !new URLSearchParams(source).has("SAMLResponse")
+  ) {
+    return result
+  }
+
+  // DevTools can copy a decoded form field containing literal Base64 plus signs.
+  const literalPlus = inspectInput(source.replaceAll("+", "%2B"))
+  return "error" in literalPlus ? result : literalPlus
 }
 
 export { inspectResponse }

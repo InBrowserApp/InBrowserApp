@@ -91,7 +91,7 @@ export default function Client({
                 rows={8}
                 spellCheck={false}
                 autoComplete="off"
-                className="max-h-96 min-h-44 font-mono"
+                className="field-sizing-fixed max-h-96 min-h-44 resize-y font-mono"
                 aria-describedby={
                   error ? `${id}-hint ${id}-error` : `${id}-hint`
                 }
