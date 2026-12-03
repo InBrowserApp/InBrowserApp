@@ -1,0 +1,4 @@
+{
+  "name": "電子請求書ビューアー（XRechnung・ZUGFeRD）",
+  "description": "XRechnungのXMLやZUGFeRD・Factur-XのPDFをブラウザーで開けます。取引先、明細、付加価値税（VAT）、請求額を、ファイルをアップロードせずに確認できます。"
+}

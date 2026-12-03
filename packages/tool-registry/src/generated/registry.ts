@@ -25385,6 +25385,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "e-invoice-viewer",
+    category: "document",
+    icon: "receipt-text",
+    tags: [
+      "e-invoice",
+      "e-rechnung",
+      "xrechnung",
+      "zugferd",
+      "factur-x",
+      "xml",
+      "ubl",
+      "cii",
+      "vat",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض الفواتير الإلكترونية (XRechnung وZUGFeRD)",
+        description:
+          "افتح فواتير XRechnung بصيغة XML وفواتير ZUGFeRD أو Factur-X بصيغة PDF عبر الإنترنت. اطّلع على بيانات البائع والمشتري والبنود وضريبة القيمة المضافة والإجماليات في متصفحك دون رفع الملف.",
+      },
+      de: {
+        name: "E-Rechnung anzeigen (XRechnung & ZUGFeRD)",
+        description:
+          "XRechnung-XML sowie ZUGFeRD- und Factur-X-PDFs online öffnen. Käufer, Verkäufer, Positionen, Umsatzsteuer und Rechnungsbeträge lokal im Browser anzeigen.",
+      },
+      en: {
+        name: "E-Invoice Viewer (XRechnung & ZUGFeRD)",
+        description:
+          "Open XRechnung XML and ZUGFeRD or Factur-X PDFs online. View buyers, sellers, line items, VAT and invoice totals locally in your browser.",
+      },
+      es: {
+        name: "Visor de facturas electrónicas (XRechnung y ZUGFeRD)",
+        description:
+          "Abre archivos XML de XRechnung y PDF de ZUGFeRD o Factur-X en línea. Consulta el proveedor, el comprador, las líneas, el IVA y los totales de la factura sin subir el archivo.",
+      },
+      fr: {
+        name: "Visionneuse de factures électroniques (XRechnung et ZUGFeRD)",
+        description:
+          "Ouvrez les XML XRechnung et les PDF ZUGFeRD ou Factur-X. Consultez l’acheteur, le vendeur, les lignes, la TVA et les totaux en local dans votre navigateur.",
+      },
+      he: {
+        name: "מציג חשבוניות אלקטרוניות (XRechnung ו־ZUGFeRD)",
+        description:
+          "פתחו קובצי XML בפורמט XRechnung וקובצי PDF בפורמט ZUGFeRD או Factur-X. צפו בפרטי הקונה והמוכר, בשורות החשבונית, במע״מ ובסכומים ישירות בדפדפן.",
+      },
+      hi: {
+        name: "ई-इनवॉइस व्यूअर (XRechnung और ZUGFeRD)",
+        description:
+          "XRechnung XML और ZUGFeRD या Factur-X PDF ऑनलाइन खोलें। फ़ाइल अपलोड किए बिना ब्राउज़र में खरीदार, विक्रेता, मदें, VAT और कुल राशि देखें।",
+      },
+      id: {
+        name: "Penampil Faktur Elektronik (XRechnung dan ZUGFeRD)",
+        description:
+          "Buka XML XRechnung serta PDF ZUGFeRD atau Factur-X secara online. Lihat pembeli, penjual, rincian, PPN, dan total faktur langsung di browser.",
+      },
+      it: {
+        name: "Visualizzatore di fatture elettroniche (XRechnung e ZUGFeRD)",
+        description:
+          "Apri online file XML XRechnung e PDF ZUGFeRD o Factur-X. Consulta fornitore, cliente, voci, IVA e totali direttamente nel browser.",
+      },
+      ja: {
+        name: "電子請求書ビューアー（XRechnung・ZUGFeRD）",
+        description:
+          "XRechnungのXMLやZUGFeRD・Factur-XのPDFをブラウザーで開けます。取引先、明細、付加価値税（VAT）、請求額を、ファイルをアップロードせずに確認できます。",
+      },
+      ko: {
+        name: "독일 전자 청구서 뷰어(XRechnung 및 ZUGFeRD)",
+        description:
+          "XRechnung XML과 ZUGFeRD 또는 Factur-X PDF를 온라인에서 여세요. 파일을 업로드하지 않고 브라우저에서 판매자, 구매자, 품목 내역, 부가세 및 청구서 합계를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar e-Invois (XRechnung dan ZUGFeRD)",
+        description:
+          "Buka e-Invois Jerman dalam format XRechnung XML, ZUGFeRD PDF atau Factur-X PDF. Semak butiran pembeli, penjual, item, VAT dan jumlah invois dalam pelayar tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "E-factuurviewer (XRechnung en ZUGFeRD)",
+        description:
+          "Open XRechnung-XML en ZUGFeRD- of Factur-X-pdf's online. Bekijk de koper, verkoper, factuurregels, btw en totalen lokaal in je browser.",
+      },
+      no: {
+        name: "Viser for e-fakturaer (XRechnung og ZUGFeRD)",
+        description:
+          "Åpne XRechnung som XML og ZUGFeRD eller Factur-X som PDF på nett. Se kjøper, selger, fakturalinjer, merverdiavgift og totalbeløp i nettleseren uten å laste opp filen.",
+      },
+      pl: {
+        name: "Przeglądarka e-faktur (XRechnung i ZUGFeRD)",
+        description:
+          "Otwórz online niemieckie e-faktury XRechnung w XML oraz pliki PDF ZUGFeRD lub Factur-X. Sprawdź dane sprzedawcy i nabywcy, pozycje, VAT oraz sumy bez przesyłania pliku.",
+      },
+      pt: {
+        name: "Visualizador de faturas eletrônicas (XRechnung e ZUGFeRD)",
+        description:
+          "Abra arquivos XRechnung XML e PDFs ZUGFeRD ou Factur-X online. Consulte comprador, vendedor, itens, IVA e totais da fatura no navegador, sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Просмотр электронных счетов-фактур (XRechnung и ZUGFeRD)",
+        description:
+          "Открывайте XRechnung XML и PDF-файлы ZUGFeRD или Factur-X онлайн. Просматривайте данные продавца и покупателя, позиции, НДС и итоговые суммы прямо в браузере без отправки файлов на сервер.",
+      },
+      sv: {
+        name: "Visare för e-fakturor (XRechnung och ZUGFeRD)",
+        description:
+          "Öppna XRechnung i XML-format och PDF-filer i formaten ZUGFeRD och Factur-X online. Se köpare, säljare, fakturarader, moms och totalbelopp direkt i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดูใบแจ้งหนี้อิเล็กทรอนิกส์ (XRechnung และ ZUGFeRD)",
+        description:
+          "เปิดไฟล์ XRechnung XML และ PDF แบบ ZUGFeRD หรือ Factur-X ดูผู้ซื้อ ผู้ขาย รายการ ภาษีมูลค่าเพิ่ม และยอดรวมในเบราว์เซอร์โดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "E-Fatura Görüntüleyici (XRechnung ve ZUGFeRD)",
+        description:
+          "XRechnung XML dosyalarını ve ZUGFeRD veya Factur-X PDF’lerini çevrimiçi açın. Alıcı, satıcı, fatura kalemleri, KDV ve toplamları doğrudan tarayıcınızda görüntüleyin.",
+      },
+      vi: {
+        name: "Trình xem hóa đơn điện tử (XRechnung và ZUGFeRD)",
+        description:
+          "Mở trực tuyến tệp XML XRechnung và PDF ZUGFeRD hoặc Factur-X. Xem bên mua, bên bán, các dòng hàng, thuế GTGT và tổng tiền ngay trong trình duyệt mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "德国电子发票查看器（XRechnung 和 ZUGFeRD）",
+        description:
+          "在线打开 XRechnung XML 文件和 ZUGFeRD、Factur-X 格式的 PDF。在浏览器中查看购买方、销售方、发票明细、增值税和价税合计，无需上传文件。",
+      },
+      "zh-TW": {
+        name: "德國電子發票檢視器（XRechnung 與 ZUGFeRD）",
+        description:
+          "在線上開啟 XRechnung XML、ZUGFeRD 或 Factur-X PDF。直接在瀏覽器中檢視買賣雙方、發票明細、加值稅與合計金額，無須上傳檔案。",
+      },
+    },
+    relatedTools: [
+      "ofd-invoice-extractor",
+      "pdf-viewer",
+      "extract-pdf-attachments",
+    ],
+  },
+  {
     slug: "ebook-text-html-export",
     category: "ebook",
     icon: "book-open",
@@ -123091,6 +123230,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "svg-viewer",
       "svg-optimizer",
       "svg-to-image-converter",
+    ],
+  },
+  "e-invoice-viewer": {
+    slug: "e-invoice-viewer",
+    category: "document",
+    icon: "receipt-text",
+    tags: [
+      "e-invoice",
+      "e-rechnung",
+      "xrechnung",
+      "zugferd",
+      "factur-x",
+      "xml",
+      "ubl",
+      "cii",
+      "vat",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض الفواتير الإلكترونية (XRechnung وZUGFeRD)",
+        description:
+          "افتح فواتير XRechnung بصيغة XML وفواتير ZUGFeRD أو Factur-X بصيغة PDF عبر الإنترنت. اطّلع على بيانات البائع والمشتري والبنود وضريبة القيمة المضافة والإجماليات في متصفحك دون رفع الملف.",
+      },
+      de: {
+        name: "E-Rechnung anzeigen (XRechnung & ZUGFeRD)",
+        description:
+          "XRechnung-XML sowie ZUGFeRD- und Factur-X-PDFs online öffnen. Käufer, Verkäufer, Positionen, Umsatzsteuer und Rechnungsbeträge lokal im Browser anzeigen.",
+      },
+      en: {
+        name: "E-Invoice Viewer (XRechnung & ZUGFeRD)",
+        description:
+          "Open XRechnung XML and ZUGFeRD or Factur-X PDFs online. View buyers, sellers, line items, VAT and invoice totals locally in your browser.",
+      },
+      es: {
+        name: "Visor de facturas electrónicas (XRechnung y ZUGFeRD)",
+        description:
+          "Abre archivos XML de XRechnung y PDF de ZUGFeRD o Factur-X en línea. Consulta el proveedor, el comprador, las líneas, el IVA y los totales de la factura sin subir el archivo.",
+      },
+      fr: {
+        name: "Visionneuse de factures électroniques (XRechnung et ZUGFeRD)",
+        description:
+          "Ouvrez les XML XRechnung et les PDF ZUGFeRD ou Factur-X. Consultez l’acheteur, le vendeur, les lignes, la TVA et les totaux en local dans votre navigateur.",
+      },
+      he: {
+        name: "מציג חשבוניות אלקטרוניות (XRechnung ו־ZUGFeRD)",
+        description:
+          "פתחו קובצי XML בפורמט XRechnung וקובצי PDF בפורמט ZUGFeRD או Factur-X. צפו בפרטי הקונה והמוכר, בשורות החשבונית, במע״מ ובסכומים ישירות בדפדפן.",
+      },
+      hi: {
+        name: "ई-इनवॉइस व्यूअर (XRechnung और ZUGFeRD)",
+        description:
+          "XRechnung XML और ZUGFeRD या Factur-X PDF ऑनलाइन खोलें। फ़ाइल अपलोड किए बिना ब्राउज़र में खरीदार, विक्रेता, मदें, VAT और कुल राशि देखें।",
+      },
+      id: {
+        name: "Penampil Faktur Elektronik (XRechnung dan ZUGFeRD)",
+        description:
+          "Buka XML XRechnung serta PDF ZUGFeRD atau Factur-X secara online. Lihat pembeli, penjual, rincian, PPN, dan total faktur langsung di browser.",
+      },
+      it: {
+        name: "Visualizzatore di fatture elettroniche (XRechnung e ZUGFeRD)",
+        description:
+          "Apri online file XML XRechnung e PDF ZUGFeRD o Factur-X. Consulta fornitore, cliente, voci, IVA e totali direttamente nel browser.",
+      },
+      ja: {
+        name: "電子請求書ビューアー（XRechnung・ZUGFeRD）",
+        description:
+          "XRechnungのXMLやZUGFeRD・Factur-XのPDFをブラウザーで開けます。取引先、明細、付加価値税（VAT）、請求額を、ファイルをアップロードせずに確認できます。",
+      },
+      ko: {
+        name: "독일 전자 청구서 뷰어(XRechnung 및 ZUGFeRD)",
+        description:
+          "XRechnung XML과 ZUGFeRD 또는 Factur-X PDF를 온라인에서 여세요. 파일을 업로드하지 않고 브라우저에서 판매자, 구매자, 품목 내역, 부가세 및 청구서 합계를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar e-Invois (XRechnung dan ZUGFeRD)",
+        description:
+          "Buka e-Invois Jerman dalam format XRechnung XML, ZUGFeRD PDF atau Factur-X PDF. Semak butiran pembeli, penjual, item, VAT dan jumlah invois dalam pelayar tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "E-factuurviewer (XRechnung en ZUGFeRD)",
+        description:
+          "Open XRechnung-XML en ZUGFeRD- of Factur-X-pdf's online. Bekijk de koper, verkoper, factuurregels, btw en totalen lokaal in je browser.",
+      },
+      no: {
+        name: "Viser for e-fakturaer (XRechnung og ZUGFeRD)",
+        description:
+          "Åpne XRechnung som XML og ZUGFeRD eller Factur-X som PDF på nett. Se kjøper, selger, fakturalinjer, merverdiavgift og totalbeløp i nettleseren uten å laste opp filen.",
+      },
+      pl: {
+        name: "Przeglądarka e-faktur (XRechnung i ZUGFeRD)",
+        description:
+          "Otwórz online niemieckie e-faktury XRechnung w XML oraz pliki PDF ZUGFeRD lub Factur-X. Sprawdź dane sprzedawcy i nabywcy, pozycje, VAT oraz sumy bez przesyłania pliku.",
+      },
+      pt: {
+        name: "Visualizador de faturas eletrônicas (XRechnung e ZUGFeRD)",
+        description:
+          "Abra arquivos XRechnung XML e PDFs ZUGFeRD ou Factur-X online. Consulte comprador, vendedor, itens, IVA e totais da fatura no navegador, sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Просмотр электронных счетов-фактур (XRechnung и ZUGFeRD)",
+        description:
+          "Открывайте XRechnung XML и PDF-файлы ZUGFeRD или Factur-X онлайн. Просматривайте данные продавца и покупателя, позиции, НДС и итоговые суммы прямо в браузере без отправки файлов на сервер.",
+      },
+      sv: {
+        name: "Visare för e-fakturor (XRechnung och ZUGFeRD)",
+        description:
+          "Öppna XRechnung i XML-format och PDF-filer i formaten ZUGFeRD och Factur-X online. Se köpare, säljare, fakturarader, moms och totalbelopp direkt i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดูใบแจ้งหนี้อิเล็กทรอนิกส์ (XRechnung และ ZUGFeRD)",
+        description:
+          "เปิดไฟล์ XRechnung XML และ PDF แบบ ZUGFeRD หรือ Factur-X ดูผู้ซื้อ ผู้ขาย รายการ ภาษีมูลค่าเพิ่ม และยอดรวมในเบราว์เซอร์โดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "E-Fatura Görüntüleyici (XRechnung ve ZUGFeRD)",
+        description:
+          "XRechnung XML dosyalarını ve ZUGFeRD veya Factur-X PDF’lerini çevrimiçi açın. Alıcı, satıcı, fatura kalemleri, KDV ve toplamları doğrudan tarayıcınızda görüntüleyin.",
+      },
+      vi: {
+        name: "Trình xem hóa đơn điện tử (XRechnung và ZUGFeRD)",
+        description:
+          "Mở trực tuyến tệp XML XRechnung và PDF ZUGFeRD hoặc Factur-X. Xem bên mua, bên bán, các dòng hàng, thuế GTGT và tổng tiền ngay trong trình duyệt mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "德国电子发票查看器（XRechnung 和 ZUGFeRD）",
+        description:
+          "在线打开 XRechnung XML 文件和 ZUGFeRD、Factur-X 格式的 PDF。在浏览器中查看购买方、销售方、发票明细、增值税和价税合计，无需上传文件。",
+      },
+      "zh-TW": {
+        name: "德國電子發票檢視器（XRechnung 與 ZUGFeRD）",
+        description:
+          "在線上開啟 XRechnung XML、ZUGFeRD 或 Factur-X PDF。直接在瀏覽器中檢視買賣雙方、發票明細、加值稅與合計金額，無須上傳檔案。",
+      },
+    },
+    relatedTools: [
+      "ofd-invoice-extractor",
+      "pdf-viewer",
+      "extract-pdf-attachments",
     ],
   },
   "ebook-text-html-export": {

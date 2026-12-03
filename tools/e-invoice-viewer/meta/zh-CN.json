@@ -1,0 +1,4 @@
+{
+  "name": "德国电子发票查看器（XRechnung 和 ZUGFeRD）",
+  "description": "在线打开 XRechnung XML 文件和 ZUGFeRD、Factur-X 格式的 PDF。在浏览器中查看购买方、销售方、发票明细、增值税和价税合计，无需上传文件。"
+}

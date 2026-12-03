@@ -1,0 +1,4 @@
+{
+  "name": "E-Rechnung anzeigen (XRechnung & ZUGFeRD)",
+  "description": "XRechnung-XML sowie ZUGFeRD- und Factur-X-PDFs online öffnen. Käufer, Verkäufer, Positionen, Umsatzsteuer und Rechnungsbeträge lokal im Browser anzeigen."
+}

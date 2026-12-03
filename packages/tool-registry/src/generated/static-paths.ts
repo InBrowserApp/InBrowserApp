@@ -17758,6 +17758,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "e-invoice-viewer",
+    language: "ar",
+  },
+  {
+    slug: "e-invoice-viewer",
+    language: "de",
+  },
+  {
+    slug: "e-invoice-viewer",
+    language: "en",
+  },
+  {
+    slug: "e-invoice-viewer",
+    language: "es",
+  },
+  {
+    slug: "e-invoice-viewer",
+    language: "fr",
+  },
+  {
+    slug: "e-invoice-viewer",
+    language: "he",
+  },
+  {
+    slug: "e-invoice-viewer",
+    language: "hi",
+  },
+  {
+    slug: "e-invoice-viewer",
+    language: "id",
+  },
+  {
+    slug: "e-invoice-viewer",
+    language: "it",
+  },
+  {
+    slug: "e-invoice-viewer",
+    language: "ja",
+  },
+  {
+    slug: "e-invoice-viewer",
+    language: "ko",
+  },
+  {
+    slug: "e-invoice-viewer",
+    language: "ms",
+  },
+  {
+    slug: "e-invoice-viewer",
+    language: "nl",
+  },
+  {
+    slug: "e-invoice-viewer",
+    language: "no",
+  },
+  {
+    slug: "e-invoice-viewer",
+    language: "pl",
+  },
+  {
+    slug: "e-invoice-viewer",
+    language: "pt",
+  },
+  {
+    slug: "e-invoice-viewer",
+    language: "ru",
+  },
+  {
+    slug: "e-invoice-viewer",
+    language: "sv",
+  },
+  {
+    slug: "e-invoice-viewer",
+    language: "th",
+  },
+  {
+    slug: "e-invoice-viewer",
+    language: "tr",
+  },
+  {
+    slug: "e-invoice-viewer",
+    language: "vi",
+  },
+  {
+    slug: "e-invoice-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "e-invoice-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "ebook-text-html-export",
     language: "ar",
   },

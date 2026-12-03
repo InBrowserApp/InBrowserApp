@@ -968,6 +968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dynamic-geometry",
   },
   {
+    category: "document",
+    name: "Penampil Faktur Elektronik (XRechnung dan ZUGFeRD)",
+    slug: "e-invoice-viewer",
+  },
+  {
     category: "ebook",
     name: "Konverter Buku Elektronik ke TXT / HTML",
     slug: "ebook-text-html-export",

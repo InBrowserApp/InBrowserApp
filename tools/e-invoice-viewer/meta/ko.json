@@ -1,0 +1,4 @@
+{
+  "name": "독일 전자 청구서 뷰어(XRechnung 및 ZUGFeRD)",
+  "description": "XRechnung XML과 ZUGFeRD 또는 Factur-X PDF를 온라인에서 여세요. 파일을 업로드하지 않고 브라우저에서 판매자, 구매자, 품목 내역, 부가세 및 청구서 합계를 확인할 수 있습니다."
+}

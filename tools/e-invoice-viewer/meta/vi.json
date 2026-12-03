@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem hóa đơn điện tử (XRechnung và ZUGFeRD)",
+  "description": "Mở trực tuyến tệp XML XRechnung và PDF ZUGFeRD hoặc Factur-X. Xem bên mua, bên bán, các dòng hàng, thuế GTGT và tổng tiền ngay trong trình duyệt mà không cần tải tệp lên."
+}

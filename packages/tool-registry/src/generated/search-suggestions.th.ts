@@ -968,6 +968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dynamic-geometry",
   },
   {
+    category: "document",
+    name: "โปรแกรมดูใบแจ้งหนี้อิเล็กทรอนิกส์ (XRechnung และ ZUGFeRD)",
+    slug: "e-invoice-viewer",
+  },
+  {
     category: "ebook",
     name: "โปรแกรมแปลงอีบุ๊กเป็น TXT / HTML",
     slug: "ebook-text-html-export",

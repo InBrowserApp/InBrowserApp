@@ -968,6 +968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dynamic-geometry",
   },
   {
+    category: "document",
+    name: "電子請求書ビューアー（XRechnung・ZUGFeRD）",
+    slug: "e-invoice-viewer",
+  },
+  {
     category: "ebook",
     name: "電子書籍から TXT / HTML への変換ツール",
     slug: "ebook-text-html-export",

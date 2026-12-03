@@ -968,6 +968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dynamic-geometry",
   },
   {
+    category: "document",
+    name: "ई-इनवॉइस व्यूअर (XRechnung और ZUGFeRD)",
+    slug: "e-invoice-viewer",
+  },
+  {
     category: "ebook",
     name: "ईबुक से TXT / HTML कन्वर्टर",
     slug: "ebook-text-html-export",
