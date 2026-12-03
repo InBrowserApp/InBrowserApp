@@ -42,5 +42,14 @@
   "invalidPdfError": "Det gick inte att läsa den här PDF-filen. Försök med en annan PDF-fil.",
   "encryptedPdfError": "Den här PDF-filen är krypterad. Lås upp den innan du ordnar dess sidor.",
   "noPagesError": "Behåll minst en sida innan du skapar en PDF.",
-  "exportFailedError": "Det gick inte att skapa PDF-filen. Försök igen eller välj en annan fil."
+  "exportFailedError": "Det gick inte att skapa PDF-filen. Försök igen eller välj en annan fil.",
+  "blankPages": {
+    "review": "Granska tomma sidor",
+    "likelyBlank": "Sannolikt tom",
+    "keepHint": "Avmarkera sidorna du vill behålla och ta sedan bort de markerade sidorna samtidigt.",
+    "none": "Inga sidor verkar vara tomma.",
+    "back": "Tillbaka till alla sidor",
+    "include": "Ta bort källsida {page}",
+    "remove": "Ta bort markerade sidor"
+  }
 }

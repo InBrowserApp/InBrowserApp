@@ -11,6 +11,12 @@ Gunakannya apabila anda perlu membetulkan dokumen yang diimbas, mengalih keluar 
 3. Gunakan **Buat asal** untuk membatalkan perubahan terkini, atau **Tetapkan semula halaman** untuk memulihkan susunan dan putaran asal serta halaman yang dialih keluar.
 4. Pilih **Jana PDF**, kemudian **Muat turun PDF**. Nombor pada pratonton menunjukkan susunan output; label halaman sumber merujuk kepada dokumen asal.
 
+## Cara mencari dan mengalih keluar halaman kosong daripada PDF
+
+Apabila anda membuka PDF, alat ini mencari halaman yang kelihatan kosong sambil menjana pratonton. Ciri ini membantu apabila imbasan dua muka merangkumi bahagian belakang helaian yang kosong. Pilih **Semak halaman kosong** untuk melihat semua halaman yang dicadangkan. Nyahtanda halaman yang ingin dikekalkan, kemudian pilih **Alih keluar halaman yang dipilih**. Gunakan **Buat asal** untuk memulihkan semua halaman yang baru dialih keluar, atau pilih **Jana PDF** dan muat turun salinan yang telah dibersihkan.
+
+Cadangan dibuat berdasarkan rupa halaman. Halaman yang mempunyai bintik samar masih boleh dianggap kosong. Tanda yang terlalu pudar mungkin tidak dapat dikesan, jadi semak imej pratonton sebelum mengalih keluar halaman dan kekalkan halaman kosong yang sengaja digunakan sebagai pembahagi jika perlu. Halaman yang mengandungi teks atau anotasi PDF tidak akan dicadangkan untuk dialih keluar.
+
 ## Privasi dan had
 
 Fail anda diproses pada peranti anda dan tidak pernah dimuat naik ke pelayan. PDF yang dilindungi kata laluan atau disulitkan mesti dibuka kuncinya terlebih dahulu. Kekalkan sekurang-kurangnya satu halaman untuk dieksport. Dokumen besar mungkin mengambil masa lebih lama untuk dipratonton atau disimpan; anda masih boleh menyusun halaman semasa pratonton dimuatkan. Jika pratonton tidak tersedia, kawalan halaman dan eksport masih tersedia. Menutup atau memuat semula halaman akan mengosongkan sesi ini.

@@ -42,5 +42,14 @@
   "invalidPdfError": "PDF ini tidak dapat dibaca. Cuba fail PDF lain.",
   "encryptedPdfError": "PDF ini disulitkan. Buka kuncinya sebelum menyusun halamannya.",
   "noPagesError": "Kekalkan sekurang-kurangnya satu halaman sebelum menjana PDF.",
-  "exportFailedError": "PDF tidak dapat dijana. Cuba lagi atau pilih fail lain."
+  "exportFailedError": "PDF tidak dapat dijana. Cuba lagi atau pilih fail lain.",
+  "blankPages": {
+    "review": "Semak halaman kosong",
+    "likelyBlank": "Mungkin kosong",
+    "keepHint": "Nyahtanda halaman yang ingin dikekalkan, kemudian alih keluar halaman yang dipilih sekali gus.",
+    "none": "Tiada halaman yang kelihatan kosong.",
+    "back": "Kembali ke semua halaman",
+    "include": "Alih keluar halaman sumber {page}",
+    "remove": "Alih keluar halaman yang dipilih"
+  }
 }

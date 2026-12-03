@@ -42,5 +42,14 @@
   "invalidPdfError": "Ce PDF n’a pas pu être lu. Essayez un autre fichier PDF.",
   "encryptedPdfError": "Ce PDF est chiffré. Déverrouillez-le avant d’organiser ses pages.",
   "noPagesError": "Conservez au moins une page avant de générer un PDF.",
-  "exportFailedError": "Le PDF n’a pas pu être généré. Réessayez ou choisissez un autre fichier."
+  "exportFailedError": "Le PDF n’a pas pu être généré. Réessayez ou choisissez un autre fichier.",
+  "blankPages": {
+    "review": "Vérifier les pages blanches",
+    "likelyBlank": "Page probablement blanche",
+    "keepHint": "Décochez les pages à conserver, puis supprimez les pages sélectionnées en une seule fois.",
+    "none": "Aucune page apparemment blanche détectée.",
+    "back": "Revenir à toutes les pages",
+    "include": "Supprimer la page source {page}",
+    "remove": "Supprimer les pages sélectionnées"
+  }
 }

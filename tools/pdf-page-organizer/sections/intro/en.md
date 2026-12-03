@@ -11,6 +11,12 @@ Use it when you need to fix scanned documents, remove accidental blank pages, mo
 3. Use **Undo** to reverse a recent change, or **Reset pages** to restore the original order, rotations, and removed pages.
 4. Select **Generate PDF**, then **Download PDF**. The numbers on the previews show the output order; the source page labels refer to the original document.
 
+## How to find and remove blank pages from a PDF
+
+When you open a PDF, the organizer looks for likely blank pages as it generates the previews. This helps with double-sided scans that include the empty backs of sheets. Select **Review blank pages** to see the suggested pages together. Uncheck any page you want to keep, then choose **Remove selected pages**. You can restore the entire group with **Undo** or continue to **Generate PDF** and download the cleaned copy.
+
+Suggestions are based on how the page looks. Light speckling can still count as blank. A mark may be too faint to detect, so check the thumbnails before removing pages and keep any intentionally blank separators you need. Pages with PDF text or annotations are kept out of the suggestions.
+
 ## Privacy and limits
 
 Your file is processed on your device and is never uploaded to a server. Password-protected or encrypted PDFs must be unlocked first. Keep at least one page to export. Large documents may take longer to preview or save; you can still organize pages while previews load. If a preview is unavailable, the page controls and export remain available. Closing or reloading the page clears this session.

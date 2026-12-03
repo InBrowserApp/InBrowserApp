@@ -42,5 +42,14 @@
   "invalidPdfError": "Nie udało się odczytać tego PDF. Spróbuj użyć innego pliku PDF.",
   "encryptedPdfError": "Ten PDF jest zaszyfrowany. Odblokuj go przed uporządkowaniem jego stron.",
   "noPagesError": "Zostaw co najmniej jedną stronę przed wygenerowaniem PDF.",
-  "exportFailedError": "Nie udało się wygenerować PDF. Spróbuj ponownie lub wybierz inny plik."
+  "exportFailedError": "Nie udało się wygenerować PDF. Spróbuj ponownie lub wybierz inny plik.",
+  "blankPages": {
+    "review": "Sprawdź puste strony",
+    "likelyBlank": "Prawdopodobnie pusta",
+    "keepHint": "Odznacz strony, które chcesz zachować, a następnie usuń wszystkie zaznaczone strony naraz.",
+    "none": "Nie znaleziono stron, które wyglądają na puste.",
+    "back": "Wróć do wszystkich stron",
+    "include": "Usuń stronę źródłową {page}",
+    "remove": "Usuń zaznaczone strony"
+  }
 }

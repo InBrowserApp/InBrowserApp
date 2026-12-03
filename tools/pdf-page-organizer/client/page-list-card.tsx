@@ -1,4 +1,4 @@
-import { useId, useState } from "react"
+import { useId, useRef, useState } from "react"
 
 import { Badge } from "@workspace/ui/components/ui/badge"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -16,8 +16,9 @@ import {
   EmptyMedia,
   EmptyTitle,
 } from "@workspace/ui/components/ui/empty"
-import { FileText, RefreshCcw, Undo2 } from "@workspace/ui/icons"
+import { FileText, RefreshCcw, ScanLine, Undo2 } from "@workspace/ui/icons"
 
+import { BlankPageReview } from "./blank-page-review"
 import { PageTile } from "./page-tile"
 
 import type {
@@ -37,6 +38,7 @@ type PageListCardProps = Readonly<{
   onMovePage: (fromIndex: number, toIndex: number) => void
   onMoveUp: (index: number) => void
   onRemove: (pageId: string) => void
+  onRemoveBlankPages: (pageIds: ReadonlySet<string>) => void
   onReset: () => void
   onUndo: () => void
   onRotateClockwise: (pageId: string) => void
@@ -74,6 +76,7 @@ function PageListCard({
   onMovePage,
   onMoveUp,
   onRemove,
+  onRemoveBlankPages,
   onReset,
   onUndo,
   onRotateClockwise,
@@ -82,6 +85,12 @@ function PageListCard({
   previews,
 }: PageListCardProps) {
   const dragHintId = useId()
+  const reviewButton = useRef<HTMLButtonElement>(null)
+  const [reviewOpen, setReviewing] = useState(false)
+  const reviewing = reviewOpen && pages.length > 0
+  const blankPages = pages.filter(
+    ({ sourcePageNumber }) => previews[sourcePageNumber]?.likelyBlank
+  )
   const [dragOverIndex, setDragOverIndex] = useState<number | null>(null)
   const [announcement, setAnnouncement] = useState("")
   const [pointerDrag, setPointerDrag] = useState<PointerDragState | null>(null)
@@ -172,8 +181,12 @@ function PageListCard({
     <Card>
       <CardHeader className="flex flex-wrap items-start justify-between gap-4">
         <div className="min-w-0">
-          <CardTitle>{messages.pagesTitle}</CardTitle>
-          <CardDescription>{messages.pagesDescription}</CardDescription>
+          <CardTitle>
+            {reviewing ? messages.blankPages.review : messages.pagesTitle}
+          </CardTitle>
+          {!reviewing && (
+            <CardDescription>{messages.pagesDescription}</CardDescription>
+          )}
         </div>
         <div className="flex max-w-full flex-wrap gap-2">
           <Button
@@ -201,7 +214,40 @@ function PageListCard({
         </div>
       </CardHeader>
       <CardContent className="flex flex-col gap-4">
-        {pages.length ? (
+        {pages.length > 0 && (
+          <Button
+            ref={reviewButton}
+            type="button"
+            className="h-auto min-h-11 w-fit max-w-full whitespace-normal"
+            size="sm"
+            variant="outline"
+            aria-expanded={reviewing}
+            disabled={disabled || isRenderingPreviews || Boolean(previewError)}
+            onClick={() => setReviewing((current) => !current)}
+          >
+            {!reviewing && (
+              <ScanLine data-icon="inline-start" aria-hidden="true" />
+            )}
+            {reviewing ? messages.blankPages.back : messages.blankPages.review}
+            {!reviewing && blankPages.length > 0 && (
+              <Badge variant="secondary">{blankPages.length}</Badge>
+            )}
+          </Button>
+        )}
+        {reviewing ? (
+          <BlankPageReview
+            candidates={blankPages}
+            disabled={disabled}
+            messages={messages}
+            onRemove={(pageIds) => {
+              onRemoveBlankPages(pageIds)
+              setReviewing(false)
+              reviewButton.current?.focus()
+            }}
+            pageCount={pages.length}
+            previews={previews}
+          />
+        ) : pages.length ? (
           <>
             <div className="flex flex-wrap items-center gap-2">
               <Badge variant="secondary" role="status">

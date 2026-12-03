@@ -67531,122 +67531,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     slug: "pdf-page-organizer",
     category: "pdf",
     icon: "file-text",
-    tags: ["pdf", "organize", "reorder", "rotate", "delete", "offline"],
+    tags: [
+      "pdf",
+      "organize",
+      "reorder",
+      "rotate",
+      "delete",
+      "blank pages",
+      "duplex scan",
+      "offline",
+    ],
     locales: {
       ar: {
         name: "منظم صفحات PDF",
         description:
-          "اسحب صفحات PDF لإعادة ترتيبها، أو دوّر الصفحات الممسوحة ضوئيًا، أو احذف الصفحات غير المرغوب فيها، ثم نزّل ملف PDF جديدًا. أداة مجانية تحافظ على خصوصيتك وتعالج الملفات في متصفحك.",
+          "أعد ترتيب صفحات PDF ودوّرها، أو اعثر على الصفحات الفارغة في المستندات الممسوحة على الوجهين واحذفها. راجع معاينات الصفحات ثم نزّل ملف PDF جديدًا من متصفحك.",
       },
       de: {
         name: "PDF-Seitenorganisator",
         description:
-          "Ordne PDF-Seiten durch Ziehen neu an, drehe Scans oder entferne unerwünschte Seiten und lade eine neue PDF herunter. Kostenlos, privat und direkt im Browser.",
+          "Ordne PDF-Seiten neu an, drehe sie oder finde und entferne leere Seiten aus einem doppelseitigen Scan. Prüfe die Seitenvorschau und lade die neue PDF direkt im Browser herunter.",
       },
       en: {
         name: "PDF Page Organizer",
         description:
-          "Drag to reorder PDF pages, rotate scans, or remove unwanted pages, then download a new PDF. Free, private, and processed in your browser.",
+          "Reorder and rotate PDF pages, or find and remove blank pages from a double-sided scan. Review page previews and download a new PDF in your browser.",
       },
       es: {
         name: "Organizador de páginas PDF",
         description:
-          "Arrastra para reordenar páginas PDF, gira documentos escaneados o elimina páginas innecesarias y descarga un nuevo PDF. Gratis, privado y con procesamiento en tu navegador.",
+          "Reordena y gira páginas PDF, o detecta y elimina páginas en blanco de un escaneo a doble cara. Revisa las vistas previas y descarga un nuevo PDF desde tu navegador.",
       },
       fr: {
         name: "Organiseur de pages PDF",
         description:
-          "Réordonnez les pages PDF par glisser-déposer, faites pivoter les pages numérisées ou supprimez les pages inutiles, puis téléchargez un nouveau PDF. Gratuit, confidentiel et traité dans votre navigateur.",
+          "Réordonnez les pages d’un PDF, faites-les pivoter ou détectez et supprimez les pages blanches d’une numérisation recto verso. Vérifiez les aperçus et téléchargez un nouveau PDF depuis votre navigateur.",
       },
       he: {
         name: "מארגן עמודי PDF",
         description:
-          "גרור כדי לשנות את סדר עמודי ה-PDF, סובב סריקות או הסר עמודים לא רצויים, ואז הורד PDF חדש. העיבוד מתבצע בדפדפן שלך, בחינם ובפרטיות.",
+          "סדר מחדש וסובב עמודי PDF, או מצא והסר עמודים ריקים מסריקה דו־צדדית. בדוק את התצוגות המקדימות והורד קובץ PDF חדש ישירות מהדפדפן.",
       },
       hi: {
         name: "PDF पेज ऑर्गनाइज़र",
         description:
-          "खींचकर PDF पेजों का क्रम बदलें, स्कैन किए गए पेजों को घुमाएँ या अनचाहे पेज हटाएँ, फिर नया PDF डाउनलोड करें। यह मुफ़्त और निजी है, और प्रोसेसिंग आपके ब्राउज़र में होती है।",
+          "PDF पेजों का क्रम बदलें, उन्हें घुमाएँ या दोनों तरफ़ के स्कैन में खाली पेज ढूँढ़कर हटाएँ। पेजों का प्रीव्यू जाँचें और नई PDF अपने ब्राउज़र में डाउनलोड करें।",
       },
       id: {
         name: "Pengatur Halaman PDF",
         description:
-          "Seret untuk mengurutkan ulang halaman PDF, putar hasil pemindaian, atau hapus halaman yang tidak diinginkan, lalu unduh PDF baru. Gratis, menjaga privasi, dan diproses di browser Anda.",
+          "Urutkan ulang dan putar halaman PDF, atau cari dan hapus halaman kosong dari hasil pemindaian dua sisi. Tinjau pratinjau halaman dan unduh PDF baru di browser.",
       },
       it: {
         name: "Organizzatore di pagine PDF",
         description:
-          "Trascina per riordinare le pagine PDF, ruota le scansioni o rimuovi le pagine indesiderate, poi scarica un nuovo PDF. Gratuito, rispetta la privacy ed elabora i file nel browser.",
+          "Riordina e ruota le pagine di un PDF oppure individua e rimuovi le pagine bianche da una scansione fronte-retro. Controlla le anteprime e scarica un nuovo PDF dal browser.",
       },
       ja: {
         name: "PDF ページ整理ツール",
         description:
-          "PDF のページをドラッグして並べ替え、スキャンしたページを回転し、不要なページを削除して、新しい PDF をダウンロードできます。無料でプライバシーを守りながら、ブラウザ内で処理できます。",
+          "PDFページの並べ替えや回転、両面スキャンに含まれる空白ページの検索と削除ができます。ブラウザーでプレビューを確認し、新しいPDFをダウンロードできます。",
       },
       ko: {
         name: "PDF 페이지 정리 도구",
         description:
-          "PDF 페이지를 드래그해 순서를 바꾸고, 스캔한 페이지를 회전하거나 불필요한 페이지를 제거한 뒤 새 PDF를 다운로드하세요. 무료로 이용하며, 파일을 업로드하지 않고 브라우저에서 처리합니다.",
+          "PDF 페이지 순서를 바꾸고 회전하거나 양면 스캔에서 빈 페이지를 찾아 제거하세요. 브라우저에서 페이지를 미리 확인하고 새 PDF를 다운로드할 수 있습니다.",
       },
       ms: {
         name: "Penyusun Halaman PDF",
         description:
-          "Seret untuk menyusun semula halaman PDF, putar imbasan atau alih keluar halaman yang tidak diingini, kemudian muat turun PDF baharu. Percuma, privasi terpelihara dan diproses dalam pelayar anda.",
+          "Susun semula dan putar halaman PDF, atau cari dan alih keluar halaman kosong daripada imbasan dua muka. Semak pratonton halaman dan muat turun PDF baharu dalam pelayar.",
       },
       nl: {
         name: "PDF-paginaordener",
         description:
-          "Versleep PDF-pagina's om ze te herschikken, draai scans of verwijder ongewenste pagina's en download een nieuwe PDF. Gratis, privé en verwerkt in je browser.",
+          "Herschik en draai PDF-pagina's of spoor lege pagina's in een dubbelzijdige scan op en verwijder ze. Bekijk de paginavoorbeelden en download een nieuwe PDF in je browser.",
       },
       no: {
         name: "PDF-sideorganisator",
         description:
-          "Dra for å endre rekkefølgen på PDF-sider, roter skannede sider eller fjern uønskede sider, og last ned en ny PDF. Gratis, privat og behandlet i nettleseren.",
+          "Endre rekkefølgen på PDF-sider og roter dem, eller finn og fjern tomme sider fra en dobbeltsidig skanning. Se gjennom forhåndsvisningene og last ned en ny PDF i nettleseren.",
       },
       pl: {
         name: "Organizator stron PDF",
         description:
-          "Przeciągaj strony PDF, aby zmienić ich kolejność, obracaj skany lub usuwaj zbędne strony, a następnie pobierz nowy PDF. Bezpłatnie, prywatnie i w przeglądarce.",
+          "Zmieniaj kolejność stron PDF, obracaj je lub znajdź i usuń puste strony z dwustronnego skanu. Sprawdź podgląd stron i pobierz nowy PDF w przeglądarce.",
       },
       pt: {
         name: "Organizador de páginas PDF",
         description:
-          "Arraste para reordenar páginas de PDF, gire páginas digitalizadas ou remova páginas indesejadas e baixe um novo PDF. Gratuito, com privacidade e processamento no seu navegador.",
+          "Reordene e gire páginas de PDF ou detecte e remova páginas em branco de uma digitalização frente e verso. Confira as prévias e baixe um novo PDF no navegador.",
       },
       ru: {
         name: "Организатор страниц PDF",
         description:
-          "Меняйте порядок страниц PDF перетаскиванием, поворачивайте сканы или удаляйте ненужные страницы, затем скачайте новый PDF. Бесплатно и конфиденциально, с обработкой в браузере.",
+          "Меняйте порядок и ориентацию страниц PDF, находите и удаляйте пустые страницы из двусторонних сканов. Проверьте предпросмотр и скачайте новый PDF прямо в браузере.",
       },
       sv: {
         name: "Ordna PDF-sidor",
         description:
-          "Dra för att ordna om PDF-sidor, rotera skannade sidor eller ta bort oönskade sidor och ladda sedan ned en ny PDF. Gratis, privat och direkt i webbläsaren.",
+          "Ordna om och rotera PDF-sidor, eller hitta och ta bort tomma sidor från en dubbelsidig skanning. Granska sidförhandsvisningarna och ladda ned en ny PDF i webbläsaren.",
       },
       th: {
         name: "เครื่องมือจัดระเบียบหน้า PDF",
         description:
-          "ลากเพื่อจัดลำดับหน้า PDF ใหม่ หมุนหน้าที่สแกน หรือลบหน้าที่ไม่ต้องการ แล้วดาวน์โหลด PDF ใหม่ ใช้งานฟรี เป็นส่วนตัว และประมวลผลในเบราว์เซอร์ของคุณ",
+          "จัดลำดับและหมุนหน้า PDF หรือค้นหาและลบหน้าว่างในไฟล์ที่สแกนสองด้าน ตรวจภาพตัวอย่างแต่ละหน้าแล้วดาวน์โหลด PDF ใหม่ได้ในเบราว์เซอร์",
       },
       tr: {
         name: "PDF Sayfa Düzenleyici",
         description:
-          "PDF sayfalarını sürükleyerek yeniden sıralayın, taramaları döndürün veya istemediğiniz sayfaları kaldırın, ardından yeni bir PDF indirin. Ücretsizdir, gizliliğinizi korur ve işlemleri tarayıcınızda yapar.",
+          "PDF sayfalarının sırasını değiştirin, sayfaları döndürün veya çift taraflı taramalardaki boş sayfaları bulup kaldırın. Önizlemeleri inceleyin ve yeni PDF’yi tarayıcınızdan indirin.",
       },
       vi: {
         name: "Trình sắp xếp trang PDF",
         description:
-          "Kéo để sắp xếp lại các trang PDF, xoay trang quét hoặc xóa trang không cần thiết, rồi tải PDF mới xuống. Miễn phí, riêng tư và xử lý trong trình duyệt.",
+          "Sắp xếp lại và xoay trang PDF, hoặc tìm và xóa trang trắng trong bản quét hai mặt. Kiểm tra bản xem trước và tải tệp PDF mới ngay trong trình duyệt.",
       },
       "zh-CN": {
         name: "PDF 页面整理器",
         description:
-          "拖动调整 PDF 页面顺序、旋转扫描页面或移除不需要的页面，然后下载新的 PDF。免费、保护隐私，所有处理均在浏览器中完成。",
+          "重新排序或旋转 PDF 页面，也可以查找并删除双面扫描中的空白页。在浏览器中查看页面预览并下载新的 PDF。",
       },
       "zh-TW": {
         name: "PDF 頁面整理器",
         description:
-          "拖曳 PDF 頁面以重新排序、旋轉掃描頁面，或移除不需要的頁面，再下載新的 PDF。在瀏覽器中免費處理，保護你的隱私。",
+          "重新排序、旋轉 PDF 頁面，或找出並移除雙面掃描中的空白頁。在瀏覽器中查看頁面預覽並下載新的 PDF。",
       },
     },
     relatedGroups: ["pdf-page-editing"],
@@ -169313,122 +169322,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     slug: "pdf-page-organizer",
     category: "pdf",
     icon: "file-text",
-    tags: ["pdf", "organize", "reorder", "rotate", "delete", "offline"],
+    tags: [
+      "pdf",
+      "organize",
+      "reorder",
+      "rotate",
+      "delete",
+      "blank pages",
+      "duplex scan",
+      "offline",
+    ],
     locales: {
       ar: {
         name: "منظم صفحات PDF",
         description:
-          "اسحب صفحات PDF لإعادة ترتيبها، أو دوّر الصفحات الممسوحة ضوئيًا، أو احذف الصفحات غير المرغوب فيها، ثم نزّل ملف PDF جديدًا. أداة مجانية تحافظ على خصوصيتك وتعالج الملفات في متصفحك.",
+          "أعد ترتيب صفحات PDF ودوّرها، أو اعثر على الصفحات الفارغة في المستندات الممسوحة على الوجهين واحذفها. راجع معاينات الصفحات ثم نزّل ملف PDF جديدًا من متصفحك.",
       },
       de: {
         name: "PDF-Seitenorganisator",
         description:
-          "Ordne PDF-Seiten durch Ziehen neu an, drehe Scans oder entferne unerwünschte Seiten und lade eine neue PDF herunter. Kostenlos, privat und direkt im Browser.",
+          "Ordne PDF-Seiten neu an, drehe sie oder finde und entferne leere Seiten aus einem doppelseitigen Scan. Prüfe die Seitenvorschau und lade die neue PDF direkt im Browser herunter.",
       },
       en: {
         name: "PDF Page Organizer",
         description:
-          "Drag to reorder PDF pages, rotate scans, or remove unwanted pages, then download a new PDF. Free, private, and processed in your browser.",
+          "Reorder and rotate PDF pages, or find and remove blank pages from a double-sided scan. Review page previews and download a new PDF in your browser.",
       },
       es: {
         name: "Organizador de páginas PDF",
         description:
-          "Arrastra para reordenar páginas PDF, gira documentos escaneados o elimina páginas innecesarias y descarga un nuevo PDF. Gratis, privado y con procesamiento en tu navegador.",
+          "Reordena y gira páginas PDF, o detecta y elimina páginas en blanco de un escaneo a doble cara. Revisa las vistas previas y descarga un nuevo PDF desde tu navegador.",
       },
       fr: {
         name: "Organiseur de pages PDF",
         description:
-          "Réordonnez les pages PDF par glisser-déposer, faites pivoter les pages numérisées ou supprimez les pages inutiles, puis téléchargez un nouveau PDF. Gratuit, confidentiel et traité dans votre navigateur.",
+          "Réordonnez les pages d’un PDF, faites-les pivoter ou détectez et supprimez les pages blanches d’une numérisation recto verso. Vérifiez les aperçus et téléchargez un nouveau PDF depuis votre navigateur.",
       },
       he: {
         name: "מארגן עמודי PDF",
         description:
-          "גרור כדי לשנות את סדר עמודי ה-PDF, סובב סריקות או הסר עמודים לא רצויים, ואז הורד PDF חדש. העיבוד מתבצע בדפדפן שלך, בחינם ובפרטיות.",
+          "סדר מחדש וסובב עמודי PDF, או מצא והסר עמודים ריקים מסריקה דו־צדדית. בדוק את התצוגות המקדימות והורד קובץ PDF חדש ישירות מהדפדפן.",
       },
       hi: {
         name: "PDF पेज ऑर्गनाइज़र",
         description:
-          "खींचकर PDF पेजों का क्रम बदलें, स्कैन किए गए पेजों को घुमाएँ या अनचाहे पेज हटाएँ, फिर नया PDF डाउनलोड करें। यह मुफ़्त और निजी है, और प्रोसेसिंग आपके ब्राउज़र में होती है।",
+          "PDF पेजों का क्रम बदलें, उन्हें घुमाएँ या दोनों तरफ़ के स्कैन में खाली पेज ढूँढ़कर हटाएँ। पेजों का प्रीव्यू जाँचें और नई PDF अपने ब्राउज़र में डाउनलोड करें।",
       },
       id: {
         name: "Pengatur Halaman PDF",
         description:
-          "Seret untuk mengurutkan ulang halaman PDF, putar hasil pemindaian, atau hapus halaman yang tidak diinginkan, lalu unduh PDF baru. Gratis, menjaga privasi, dan diproses di browser Anda.",
+          "Urutkan ulang dan putar halaman PDF, atau cari dan hapus halaman kosong dari hasil pemindaian dua sisi. Tinjau pratinjau halaman dan unduh PDF baru di browser.",
       },
       it: {
         name: "Organizzatore di pagine PDF",
         description:
-          "Trascina per riordinare le pagine PDF, ruota le scansioni o rimuovi le pagine indesiderate, poi scarica un nuovo PDF. Gratuito, rispetta la privacy ed elabora i file nel browser.",
+          "Riordina e ruota le pagine di un PDF oppure individua e rimuovi le pagine bianche da una scansione fronte-retro. Controlla le anteprime e scarica un nuovo PDF dal browser.",
       },
       ja: {
         name: "PDF ページ整理ツール",
         description:
-          "PDF のページをドラッグして並べ替え、スキャンしたページを回転し、不要なページを削除して、新しい PDF をダウンロードできます。無料でプライバシーを守りながら、ブラウザ内で処理できます。",
+          "PDFページの並べ替えや回転、両面スキャンに含まれる空白ページの検索と削除ができます。ブラウザーでプレビューを確認し、新しいPDFをダウンロードできます。",
       },
       ko: {
         name: "PDF 페이지 정리 도구",
         description:
-          "PDF 페이지를 드래그해 순서를 바꾸고, 스캔한 페이지를 회전하거나 불필요한 페이지를 제거한 뒤 새 PDF를 다운로드하세요. 무료로 이용하며, 파일을 업로드하지 않고 브라우저에서 처리합니다.",
+          "PDF 페이지 순서를 바꾸고 회전하거나 양면 스캔에서 빈 페이지를 찾아 제거하세요. 브라우저에서 페이지를 미리 확인하고 새 PDF를 다운로드할 수 있습니다.",
       },
       ms: {
         name: "Penyusun Halaman PDF",
         description:
-          "Seret untuk menyusun semula halaman PDF, putar imbasan atau alih keluar halaman yang tidak diingini, kemudian muat turun PDF baharu. Percuma, privasi terpelihara dan diproses dalam pelayar anda.",
+          "Susun semula dan putar halaman PDF, atau cari dan alih keluar halaman kosong daripada imbasan dua muka. Semak pratonton halaman dan muat turun PDF baharu dalam pelayar.",
       },
       nl: {
         name: "PDF-paginaordener",
         description:
-          "Versleep PDF-pagina's om ze te herschikken, draai scans of verwijder ongewenste pagina's en download een nieuwe PDF. Gratis, privé en verwerkt in je browser.",
+          "Herschik en draai PDF-pagina's of spoor lege pagina's in een dubbelzijdige scan op en verwijder ze. Bekijk de paginavoorbeelden en download een nieuwe PDF in je browser.",
       },
       no: {
         name: "PDF-sideorganisator",
         description:
-          "Dra for å endre rekkefølgen på PDF-sider, roter skannede sider eller fjern uønskede sider, og last ned en ny PDF. Gratis, privat og behandlet i nettleseren.",
+          "Endre rekkefølgen på PDF-sider og roter dem, eller finn og fjern tomme sider fra en dobbeltsidig skanning. Se gjennom forhåndsvisningene og last ned en ny PDF i nettleseren.",
       },
       pl: {
         name: "Organizator stron PDF",
         description:
-          "Przeciągaj strony PDF, aby zmienić ich kolejność, obracaj skany lub usuwaj zbędne strony, a następnie pobierz nowy PDF. Bezpłatnie, prywatnie i w przeglądarce.",
+          "Zmieniaj kolejność stron PDF, obracaj je lub znajdź i usuń puste strony z dwustronnego skanu. Sprawdź podgląd stron i pobierz nowy PDF w przeglądarce.",
       },
       pt: {
         name: "Organizador de páginas PDF",
         description:
-          "Arraste para reordenar páginas de PDF, gire páginas digitalizadas ou remova páginas indesejadas e baixe um novo PDF. Gratuito, com privacidade e processamento no seu navegador.",
+          "Reordene e gire páginas de PDF ou detecte e remova páginas em branco de uma digitalização frente e verso. Confira as prévias e baixe um novo PDF no navegador.",
       },
       ru: {
         name: "Организатор страниц PDF",
         description:
-          "Меняйте порядок страниц PDF перетаскиванием, поворачивайте сканы или удаляйте ненужные страницы, затем скачайте новый PDF. Бесплатно и конфиденциально, с обработкой в браузере.",
+          "Меняйте порядок и ориентацию страниц PDF, находите и удаляйте пустые страницы из двусторонних сканов. Проверьте предпросмотр и скачайте новый PDF прямо в браузере.",
       },
       sv: {
         name: "Ordna PDF-sidor",
         description:
-          "Dra för att ordna om PDF-sidor, rotera skannade sidor eller ta bort oönskade sidor och ladda sedan ned en ny PDF. Gratis, privat och direkt i webbläsaren.",
+          "Ordna om och rotera PDF-sidor, eller hitta och ta bort tomma sidor från en dubbelsidig skanning. Granska sidförhandsvisningarna och ladda ned en ny PDF i webbläsaren.",
       },
       th: {
         name: "เครื่องมือจัดระเบียบหน้า PDF",
         description:
-          "ลากเพื่อจัดลำดับหน้า PDF ใหม่ หมุนหน้าที่สแกน หรือลบหน้าที่ไม่ต้องการ แล้วดาวน์โหลด PDF ใหม่ ใช้งานฟรี เป็นส่วนตัว และประมวลผลในเบราว์เซอร์ของคุณ",
+          "จัดลำดับและหมุนหน้า PDF หรือค้นหาและลบหน้าว่างในไฟล์ที่สแกนสองด้าน ตรวจภาพตัวอย่างแต่ละหน้าแล้วดาวน์โหลด PDF ใหม่ได้ในเบราว์เซอร์",
       },
       tr: {
         name: "PDF Sayfa Düzenleyici",
         description:
-          "PDF sayfalarını sürükleyerek yeniden sıralayın, taramaları döndürün veya istemediğiniz sayfaları kaldırın, ardından yeni bir PDF indirin. Ücretsizdir, gizliliğinizi korur ve işlemleri tarayıcınızda yapar.",
+          "PDF sayfalarının sırasını değiştirin, sayfaları döndürün veya çift taraflı taramalardaki boş sayfaları bulup kaldırın. Önizlemeleri inceleyin ve yeni PDF’yi tarayıcınızdan indirin.",
       },
       vi: {
         name: "Trình sắp xếp trang PDF",
         description:
-          "Kéo để sắp xếp lại các trang PDF, xoay trang quét hoặc xóa trang không cần thiết, rồi tải PDF mới xuống. Miễn phí, riêng tư và xử lý trong trình duyệt.",
+          "Sắp xếp lại và xoay trang PDF, hoặc tìm và xóa trang trắng trong bản quét hai mặt. Kiểm tra bản xem trước và tải tệp PDF mới ngay trong trình duyệt.",
       },
       "zh-CN": {
         name: "PDF 页面整理器",
         description:
-          "拖动调整 PDF 页面顺序、旋转扫描页面或移除不需要的页面，然后下载新的 PDF。免费、保护隐私，所有处理均在浏览器中完成。",
+          "重新排序或旋转 PDF 页面，也可以查找并删除双面扫描中的空白页。在浏览器中查看页面预览并下载新的 PDF。",
       },
       "zh-TW": {
         name: "PDF 頁面整理器",
         description:
-          "拖曳 PDF 頁面以重新排序、旋轉掃描頁面，或移除不需要的頁面，再下載新的 PDF。在瀏覽器中免費處理，保護你的隱私。",
+          "重新排序、旋轉 PDF 頁面，或找出並移除雙面掃描中的空白頁。在瀏覽器中查看頁面預覽並下載新的 PDF。",
       },
     },
     relatedGroups: ["pdf-page-editing"],

@@ -240,6 +240,11 @@ function usePdfPageOrganizer(messages: PdfPageOrganizerMessages) {
     removePage: (pageId: string) => {
       updatePages((currentPages) => removePage(currentPages, pageId))
     },
+    removeBlankPages: (pageIds: ReadonlySet<string>) => {
+      updatePages((currentPages) =>
+        currentPages.filter(({ id }) => !pageIds.has(id))
+      )
+    },
     resetPages: () => {
       updatePages(() => [...originalPages])
     },

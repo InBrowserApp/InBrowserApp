@@ -430,3 +430,94 @@ describe("PdfPageOrganizerClient", () => {
     await screen.findByText(messages.exportFailedError)
   })
 })
+
+function previewsWithBlanks(...pageNumbers: number[]) {
+  mockedRenderPdfPagePreviews.mockResolvedValueOnce(
+    [1, 2, 3].map((pageNumber) => ({
+      dataUrl: "data:image/jpeg;base64,preview",
+      height: 160,
+      likelyBlank: pageNumbers.includes(pageNumber),
+      pageNumber,
+      width: 96,
+    }))
+  )
+}
+
+function sourceCheckbox(page: number) {
+  return screen.getByRole("checkbox", {
+    name: messages.blankPages.include.replace("{page}", String(page)),
+  })
+}
+
+async function reviewBlanks() {
+  const button = await screen.findByRole("button", {
+    name: new RegExp(messages.blankPages.review),
+  })
+  await waitFor(() => expect(button).toHaveProperty("disabled", false))
+  fireEvent.click(button)
+}
+
+test("reviews blank candidates apart from content and removes the checked group in one undoable edit", async () => {
+  previewsWithBlanks(1, 3)
+  const file = createPdfFile()
+  render(<PdfPageOrganizerClient messages={messages} />)
+  fireEvent.change(getFileInput(), { target: { files: [file] } })
+  expect(
+    await screen.findAllByText(messages.blankPages.likelyBlank)
+  ).toHaveLength(2)
+
+  await reviewBlanks()
+  expect(screen.getAllByRole("checkbox")).toHaveLength(2)
+  expect(sourceCheckbox(1).getAttribute("aria-checked")).toBe("true")
+  fireEvent.click(sourceCheckbox(3))
+  expect(sourceCheckbox(3).getAttribute("aria-checked")).toBe("false")
+  fireEvent.click(
+    screen.getByRole("button", { name: messages.blankPages.back })
+  )
+  expect(screen.getAllByRole("img")).toHaveLength(3)
+
+  await reviewBlanks()
+  expect(sourceCheckbox(3).getAttribute("aria-checked")).toBe("true")
+  fireEvent.click(
+    screen.getByRole("button", { name: messages.blankPages.remove })
+  )
+  expect(
+    screen.getByRole("img", { name: `${messages.previewAltLabel} 2` })
+  ).toBeTruthy()
+  expect(screen.getAllByRole("img")).toHaveLength(1)
+  fireEvent.click(await getEnabledGenerateButton())
+  await waitFor(() => {
+    expect(mockedOrganizePdf).toHaveBeenCalledWith(file, [
+      expect.objectContaining({ sourcePageNumber: 2 }),
+    ])
+  })
+
+  fireEvent.click(screen.getByRole("button", { name: messages.undoLabel }))
+  expect(screen.getAllByRole("img")).toHaveLength(3)
+})
+
+test("shows an empty review and allows the user to keep a selected blank page", async () => {
+  previewsWithBlanks()
+  previewsWithBlanks(1, 2, 3)
+  render(<PdfPageOrganizerClient messages={messages} />)
+  fireEvent.change(getFileInput(), { target: { files: [createPdfFile()] } })
+  await reviewBlanks()
+  expect(screen.getByText(messages.blankPages.none)).toBeTruthy()
+
+  fireEvent.change(getFileInput(), {
+    target: { files: [createPdfFile("blank.pdf")] },
+  })
+  await reviewBlanks()
+  const remove = screen.getByRole("button", {
+    name: messages.blankPages.remove,
+  })
+  expect(remove).toHaveProperty("disabled", true)
+  expect(screen.getByText(messages.noPagesError)).toBeTruthy()
+  fireEvent.click(sourceCheckbox(2))
+  expect(remove).toHaveProperty("disabled", false)
+  fireEvent.click(remove)
+  expect(screen.getAllByRole("img")).toHaveLength(1)
+  expect(
+    screen.getByRole("img", { name: `${messages.previewAltLabel} 2` })
+  ).toBeTruthy()
+})

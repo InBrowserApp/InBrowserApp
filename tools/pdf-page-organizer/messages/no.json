@@ -42,5 +42,14 @@
   "invalidPdfError": "Denne PDF-en kunne ikke leses. Prøv en annen PDF-fil.",
   "encryptedPdfError": "Denne PDF-en er kryptert. Lås den opp før du organiserer sidene.",
   "noPagesError": "Behold minst én side før du genererer en PDF.",
-  "exportFailedError": "PDF-en kunne ikke genereres. Prøv igjen eller velg en annen fil."
+  "exportFailedError": "PDF-en kunne ikke genereres. Prøv igjen eller velg en annen fil.",
+  "blankPages": {
+    "review": "Se gjennom tomme sider",
+    "likelyBlank": "Trolig tom",
+    "keepHint": "Fjern avmerkingen for sidene du vil beholde. Fjern deretter de valgte sidene samlet.",
+    "none": "Ingen sider ser ut til å være tomme.",
+    "back": "Tilbake til alle sider",
+    "include": "Fjern kildeside {page}",
+    "remove": "Fjern valgte sider"
+  }
 }

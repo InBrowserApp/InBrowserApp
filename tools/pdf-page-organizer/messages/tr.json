@@ -42,5 +42,14 @@
   "invalidPdfError": "Bu PDF okunamadı. Başka bir PDF dosyası deneyin.",
   "encryptedPdfError": "Bu PDF şifreli. Sayfalarını düzenlemeden önce kilidini açın.",
   "noPagesError": "PDF oluşturmadan önce en az bir sayfa bırakın.",
-  "exportFailedError": "PDF oluşturulamadı. Yeniden deneyin veya başka bir dosya seçin."
+  "exportFailedError": "PDF oluşturulamadı. Yeniden deneyin veya başka bir dosya seçin.",
+  "blankPages": {
+    "review": "Boş sayfaları incele",
+    "likelyBlank": "Boş görünüyor",
+    "keepHint": "Saklamak istediğiniz sayfaların işaretini kaldırın, ardından seçili sayfaları topluca kaldırın.",
+    "none": "Boş görünen sayfa bulunamadı.",
+    "back": "Tüm sayfalara dön",
+    "include": "Kaynak sayfa {page} kaldırılsın",
+    "remove": "Seçili sayfaları kaldır"
+  }
 }

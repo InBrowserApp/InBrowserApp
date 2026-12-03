@@ -42,5 +42,14 @@
   "invalidPdfError": "No se pudo leer este PDF. Prueba con otro archivo PDF.",
   "encryptedPdfError": "Este PDF está cifrado. Desbloquéalo antes de organizar sus páginas.",
   "noPagesError": "Conserva al menos una página antes de generar un PDF.",
-  "exportFailedError": "No se pudo generar el PDF. Inténtalo de nuevo o elige otro archivo."
+  "exportFailedError": "No se pudo generar el PDF. Inténtalo de nuevo o elige otro archivo.",
+  "blankPages": {
+    "review": "Revisar páginas en blanco",
+    "likelyBlank": "Posiblemente en blanco",
+    "keepHint": "Desmarca las páginas que quieras conservar y elimina todas las seleccionadas de una vez.",
+    "none": "No se han encontrado páginas que parezcan estar en blanco.",
+    "back": "Volver a todas las páginas",
+    "include": "Eliminar la página de origen {page}",
+    "remove": "Eliminar páginas seleccionadas"
+  }
 }

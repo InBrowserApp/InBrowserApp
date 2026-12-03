@@ -82,6 +82,7 @@ function PdfPageOrganizerClient({ messages }: PdfPageOrganizerClientProps) {
             onMovePage={state.movePageTo}
             onMoveUp={state.movePageUp}
             onRemove={state.removePage}
+            onRemoveBlankPages={state.removeBlankPages}
             onReset={state.resetPages}
             onUndo={state.undo}
             onRotateClockwise={state.rotatePageClockwise}
