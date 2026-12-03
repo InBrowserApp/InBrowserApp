@@ -1,0 +1,4 @@
+{
+  "name": "Riconciliazione dei bonifici Stripe",
+  "description": "Confronta un CSV dei bonifici Stripe con l’estratto conto bancario. Controlla l’importo netto, le commissioni e i rimborsi di ogni bonifico, poi esporta le differenze da verificare."
+}

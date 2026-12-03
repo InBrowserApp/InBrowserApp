@@ -1,0 +1,4 @@
+{
+  "name": "Rekonsiliasi Pindahan Stripe",
+  "description": "Bandingkan CSV pindahan Stripe dengan penyata bank. Semak amaun bersih, caj dan bayaran balik bagi setiap pindahan, kemudian eksport perbezaan untuk semakan."
+}

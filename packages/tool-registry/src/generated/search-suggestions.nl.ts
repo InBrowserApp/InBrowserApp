@@ -3373,6 +3373,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "storyboard-editor",
   },
   {
+    category: "finance",
+    name: "Stripe-uitbetalingen afstemmen",
+    slug: "stripe-payout-reconciliation",
+  },
+  {
     category: "video",
     name: "Kwaliteitscontrole voor ondertitels",
     slug: "subtitle-checker",

@@ -3373,6 +3373,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "storyboard-editor",
   },
   {
+    category: "finance",
+    name: "Reconciliação de repasses Stripe",
+    slug: "stripe-payout-reconciliation",
+  },
+  {
     category: "video",
     name: "Verificar qualidade das legendas",
     slug: "subtitle-checker",

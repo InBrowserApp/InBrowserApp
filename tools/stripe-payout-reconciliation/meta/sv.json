@@ -1,0 +1,4 @@
+{
+  "name": "Avstämning av Stripe-utbetalningar",
+  "description": "Jämför en CSV-fil med Stripe-utbetalningar med ditt kontoutdrag. Kontrollera nettobelopp, avgifter och återbetalningar per utbetalning och exportera avvikelser."
+}

@@ -3373,6 +3373,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "storyboard-editor",
   },
   {
+    category: "finance",
+    name: "مطابقة تحويلات Stripe",
+    slug: "stripe-payout-reconciliation",
+  },
+  {
     category: "video",
     name: "فاحص جودة الترجمة",
     slug: "subtitle-checker",

@@ -1,0 +1,4 @@
+{
+  "name": "Avstemming av Stripe-utbetalinger",
+  "description": "Sammenlign en CSV-fil med Stripe-utbetalinger med kontoutskriften. Sjekk nettobeløp, gebyrer og refusjoner per utbetaling, og eksporter avvik for gjennomgang."
+}

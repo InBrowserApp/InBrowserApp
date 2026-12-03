@@ -1,0 +1,4 @@
+{
+  "name": "Đối soát khoản chi trả Stripe",
+  "description": "Đối chiếu CSV khoản chi trả Stripe với sao kê ngân hàng. Kiểm tra số tiền thực nhận dự kiến, phí và khoản hoàn tiền của từng đợt chi trả, rồi xuất các chênh lệch để rà soát."
+}

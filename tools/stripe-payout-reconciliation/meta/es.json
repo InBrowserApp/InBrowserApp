@@ -1,0 +1,4 @@
+{
+  "name": "Conciliación de transferencias de Stripe",
+  "description": "Compara un CSV de transferencias de Stripe con tu extracto bancario. Revisa el importe neto, las comisiones y los reembolsos de cada transferencia y exporta las diferencias."
+}

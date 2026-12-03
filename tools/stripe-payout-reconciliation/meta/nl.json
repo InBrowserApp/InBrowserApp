@@ -1,0 +1,4 @@
+{
+  "name": "Stripe-uitbetalingen afstemmen",
+  "description": "Vergelijk een CSV met Stripe-uitbetalingen met je bankafschrift. Controleer het nettobedrag, de kosten en de terugbetalingen per uitbetaling en exporteer de verschillen."
+}

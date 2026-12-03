@@ -1,0 +1,4 @@
+{
+  "name": "Uzgadnianie wypłat Stripe",
+  "description": "Porównaj plik CSV z wypłatami Stripe z wyciągiem bankowym. Sprawdź kwoty netto, opłaty i zwroty dla każdej wypłaty, a następnie wyeksportuj różnice do weryfikacji."
+}

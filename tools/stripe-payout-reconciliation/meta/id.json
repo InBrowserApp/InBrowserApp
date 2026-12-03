@@ -1,0 +1,4 @@
+{
+  "name": "Rekonsiliasi Pencairan Dana Stripe",
+  "description": "Bandingkan CSV pencairan dana Stripe dengan mutasi rekening bank. Periksa jumlah bersih, biaya, dan pengembalian dana per pencairan, lalu ekspor selisih untuk ditinjau."
+}

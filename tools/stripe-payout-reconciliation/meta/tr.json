@@ -1,0 +1,4 @@
+{
+  "name": "Stripe Aktarım Mutabakatı",
+  "description": "Stripe banka aktarımlarının CSV dosyasını hesap ekstrenizle karşılaştırın. Her aktarımın net tutarını, ücretlerini ve iadelerini kontrol edip farkları dışa aktarın."
+}
