@@ -1,7 +1,7 @@
 import { CsvRowError, readCsvRows } from "@workspace/record-csv"
 
-export type Layer = { top: number; bottom: number; description: string }
-export type Sample = { depth: number; label: string }
+type Layer = { top: number; bottom: number; description: string }
+type Sample = { depth: number; label: string }
 export type Log = { layers: Layer[]; samples: Sample[]; depth: number }
 type Problem = {
   key: "columns" | "invalidRow" | "overlap" | "outside" | "missingLayers"
