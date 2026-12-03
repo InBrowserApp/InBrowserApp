@@ -1,0 +1,4 @@
+{
+  "name": "Kontroll av produkt-CSV för Shopify",
+  "description": "Kontrollera din Shopify-produktfil före import. Hitta felaktiga kolumnrubriker, saknade fält och problem med variantgruppering och se vad du ska rätta på varje rad."
+}

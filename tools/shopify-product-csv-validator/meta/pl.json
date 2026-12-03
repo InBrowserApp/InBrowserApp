@@ -1,0 +1,4 @@
+{
+  "name": "Walidator plików CSV z produktami Shopify",
+  "description": "Sprawdź plik CSV z produktami przed importem do Shopify. Znajdź błędne nagłówki, brakujące pola i problemy z grupowaniem wariantów. Zobacz, jak poprawić każdy wiersz."
+}

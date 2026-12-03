@@ -1,0 +1,4 @@
+{
+  "name": "Shopify 商品 CSV 驗證工具",
+  "description": "匯入前檢查 Shopify 商品 CSV，找出標題列、必填欄位和子類分組問題，並取得逐列修正建議。"
+}

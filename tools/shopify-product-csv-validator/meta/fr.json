@@ -1,0 +1,4 @@
+{
+  "name": "Validateur CSV de produits Shopify",
+  "description": "Vérifiez un CSV de produits Shopify avant son importation et corrigez les en-têtes, les champs manquants et les regroupements de variantes, ligne par ligne."
+}

@@ -83151,6 +83151,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "shopify-product-csv-validator",
+    category: "json",
+    icon: "file-check",
+    tags: [
+      "Shopify CSV validator",
+      "product CSV import",
+      "Shopify product CSV checker",
+      "variant options",
+      "product handle",
+      "CSV headers",
+    ],
+    locales: {
+      ar: {
+        name: "مدقّق CSV لمنتجات Shopify",
+        description:
+          "افحص ملف CSV لمنتجات Shopify قبل استيراده. اعثر على عناوين الأعمدة غير الصحيحة والحقول الناقصة ومشكلات تجميع المتغيرات، واعرف ما يلزم إصلاحه في كل صف.",
+      },
+      de: {
+        name: "Shopify Produkt-CSV-Prüfer",
+        description:
+          "Prüfe eine Shopify Produkt-CSV vor dem Import auf fehlerhafte Spaltenüberschriften, fehlende Felder und Probleme bei der Variantengruppierung.",
+      },
+      en: {
+        name: "Shopify Product CSV Validator",
+        description:
+          "Check a Shopify product CSV before importing it. Find incorrect headers, missing fields, and variant grouping issues with row-by-row fixes.",
+      },
+      es: {
+        name: "Validador de CSV de productos de Shopify",
+        description:
+          "Revisa un CSV de productos de Shopify antes de importarlo y detecta errores en encabezados, campos obligatorios y agrupaciones de variantes.",
+      },
+      fr: {
+        name: "Validateur CSV de produits Shopify",
+        description:
+          "Vérifiez un CSV de produits Shopify avant son importation et corrigez les en-têtes, les champs manquants et les regroupements de variantes, ligne par ligne.",
+      },
+      he: {
+        name: "בדיקת קובצי CSV של מוצרים ב-Shopify",
+        description:
+          "בדקו קובץ CSV של מוצרים לפני הייבוא ל-Shopify. מצאו כותרות עמודות שגויות, שדות חסרים ובעיות בקיבוץ וריאנטים, וקבלו הנחיות לתיקון בכל שורה.",
+      },
+      hi: {
+        name: "Shopify प्रोडक्ट CSV जाँच",
+        description:
+          "Shopify में इंपोर्ट करने से पहले प्रोडक्ट CSV जाँचें। गलत कॉलम नाम, अधूरी जानकारी और वैरिएंट की ग्रुपिंग से जुड़ी समस्याएँ ढूँढें और हर पंक्ति के लिए सुधार देखें।",
+      },
+      id: {
+        name: "Pemeriksa CSV Produk Shopify",
+        description:
+          "Periksa CSV produk sebelum mengimpornya ke Shopify. Temukan nama kolom yang salah, kolom wajib yang kosong, dan masalah pengelompokan varian, beserta cara memperbaikinya per baris.",
+      },
+      it: {
+        name: "Verifica CSV dei prodotti Shopify",
+        description:
+          "Controlla il CSV dei prodotti Shopify prima di importarlo. Trova intestazioni errate, campi mancanti e varianti raggruppate male, con indicazioni per ogni riga.",
+      },
+      ja: {
+        name: "Shopify 商品CSV検証ツール",
+        description:
+          "Shopifyの商品CSVをインポート前にチェック。列名、必須項目、バリエーションの行の問題と修正方法を確認できます。",
+      },
+      ko: {
+        name: "Shopify 제품 CSV 검증 도구",
+        description:
+          "가져오기 전에 Shopify 제품 CSV를 검사하세요. 헤더, 필수 필드, 이형 상품 그룹 문제와 행별 수정 방법을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyemak CSV Produk Shopify",
+        description:
+          "Semak CSV produk sebelum mengimportnya ke Shopify. Kenal pasti tajuk lajur yang salah, medan yang belum diisi dan masalah pengumpulan varian, serta cara membetulkan setiap baris.",
+      },
+      nl: {
+        name: "CSV-controle voor Shopify-producten",
+        description:
+          "Controleer je Shopify-product-CSV vóór het importeren. Vind verkeerde kolomkoppen, ontbrekende velden en verkeerd gegroepeerde varianten en zie per rij wat je moet aanpassen.",
+      },
+      no: {
+        name: "CSV-kontroll for Shopify-produkter",
+        description:
+          "Sjekk produkt-CSV-en før du importerer den til Shopify. Finn feil i kolonneoverskrifter, manglende felt og problemer med variantgruppering, og se hva du kan rette på hver rad.",
+      },
+      pl: {
+        name: "Walidator plików CSV z produktami Shopify",
+        description:
+          "Sprawdź plik CSV z produktami przed importem do Shopify. Znajdź błędne nagłówki, brakujące pola i problemy z grupowaniem wariantów. Zobacz, jak poprawić każdy wiersz.",
+      },
+      pt: {
+        name: "Validador de CSV de produtos da Shopify",
+        description:
+          "Confira um CSV de produtos da Shopify antes da importação e encontre problemas nos cabeçalhos, campos obrigatórios e agrupamento de variantes.",
+      },
+      ru: {
+        name: "Проверка CSV-файла товаров Shopify",
+        description:
+          "Проверьте CSV-файл товаров перед импортом в Shopify. Найдите неверные заголовки, пропущенные поля и ошибки группировки вариантов. Узнайте, что исправить в каждой строке.",
+      },
+      sv: {
+        name: "Kontroll av produkt-CSV för Shopify",
+        description:
+          "Kontrollera din Shopify-produktfil före import. Hitta felaktiga kolumnrubriker, saknade fält och problem med variantgruppering och se vad du ska rätta på varje rad.",
+      },
+      th: {
+        name: "เครื่องมือตรวจสอบ CSV สินค้า Shopify",
+        description:
+          "ตรวจสอบไฟล์ CSV สินค้าก่อนนำเข้า Shopify ดูหัวคอลัมน์ที่ไม่ถูกต้อง ช่องที่ขาดข้อมูล และปัญหาการจัดกลุ่มตัวเลือกสินค้าพร้อมวิธีแก้ทีละแถว",
+      },
+      tr: {
+        name: "Shopify Ürün CSV Doğrulayıcısı",
+        description:
+          "Shopify ürün CSV dosyanızı içe aktarmadan önce kontrol edin. Hatalı sütun başlıklarını, eksik alanları ve varyant gruplama sorunlarını bulun, her satırda neyi düzeltmeniz gerektiğini görün.",
+      },
+      vi: {
+        name: "Trình kiểm tra CSV sản phẩm Shopify",
+        description:
+          "Kiểm tra tệp CSV sản phẩm trước khi nhập vào Shopify. Xem tiêu đề cột sai, trường bị thiếu và lỗi nhóm biến thể cùng cách sửa từng dòng.",
+      },
+      "zh-CN": {
+        name: "Shopify 产品 CSV 校验工具",
+        description:
+          "导入前检查 Shopify 产品 CSV，查找表头、必填字段和变体分组问题，并获取逐行修改建议。",
+      },
+      "zh-TW": {
+        name: "Shopify 商品 CSV 驗證工具",
+        description:
+          "匯入前檢查 Shopify 商品 CSV，找出標題列、必填欄位和子類分組問題，並取得逐列修正建議。",
+      },
+    },
+    relatedTools: [
+      "csv-editor",
+      "csv-to-xlsx-converter",
+      "csv-to-json-converter",
+    ],
+  },
+  {
     slug: "shot-list-editor",
     category: "video",
     icon: "file-check",
@@ -186450,6 +186585,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "abc-notation-previewer",
       "abc-notation-to-midi-converter",
       "guitar-tab-editor",
+    ],
+  },
+  "shopify-product-csv-validator": {
+    slug: "shopify-product-csv-validator",
+    category: "json",
+    icon: "file-check",
+    tags: [
+      "Shopify CSV validator",
+      "product CSV import",
+      "Shopify product CSV checker",
+      "variant options",
+      "product handle",
+      "CSV headers",
+    ],
+    locales: {
+      ar: {
+        name: "مدقّق CSV لمنتجات Shopify",
+        description:
+          "افحص ملف CSV لمنتجات Shopify قبل استيراده. اعثر على عناوين الأعمدة غير الصحيحة والحقول الناقصة ومشكلات تجميع المتغيرات، واعرف ما يلزم إصلاحه في كل صف.",
+      },
+      de: {
+        name: "Shopify Produkt-CSV-Prüfer",
+        description:
+          "Prüfe eine Shopify Produkt-CSV vor dem Import auf fehlerhafte Spaltenüberschriften, fehlende Felder und Probleme bei der Variantengruppierung.",
+      },
+      en: {
+        name: "Shopify Product CSV Validator",
+        description:
+          "Check a Shopify product CSV before importing it. Find incorrect headers, missing fields, and variant grouping issues with row-by-row fixes.",
+      },
+      es: {
+        name: "Validador de CSV de productos de Shopify",
+        description:
+          "Revisa un CSV de productos de Shopify antes de importarlo y detecta errores en encabezados, campos obligatorios y agrupaciones de variantes.",
+      },
+      fr: {
+        name: "Validateur CSV de produits Shopify",
+        description:
+          "Vérifiez un CSV de produits Shopify avant son importation et corrigez les en-têtes, les champs manquants et les regroupements de variantes, ligne par ligne.",
+      },
+      he: {
+        name: "בדיקת קובצי CSV של מוצרים ב-Shopify",
+        description:
+          "בדקו קובץ CSV של מוצרים לפני הייבוא ל-Shopify. מצאו כותרות עמודות שגויות, שדות חסרים ובעיות בקיבוץ וריאנטים, וקבלו הנחיות לתיקון בכל שורה.",
+      },
+      hi: {
+        name: "Shopify प्रोडक्ट CSV जाँच",
+        description:
+          "Shopify में इंपोर्ट करने से पहले प्रोडक्ट CSV जाँचें। गलत कॉलम नाम, अधूरी जानकारी और वैरिएंट की ग्रुपिंग से जुड़ी समस्याएँ ढूँढें और हर पंक्ति के लिए सुधार देखें।",
+      },
+      id: {
+        name: "Pemeriksa CSV Produk Shopify",
+        description:
+          "Periksa CSV produk sebelum mengimpornya ke Shopify. Temukan nama kolom yang salah, kolom wajib yang kosong, dan masalah pengelompokan varian, beserta cara memperbaikinya per baris.",
+      },
+      it: {
+        name: "Verifica CSV dei prodotti Shopify",
+        description:
+          "Controlla il CSV dei prodotti Shopify prima di importarlo. Trova intestazioni errate, campi mancanti e varianti raggruppate male, con indicazioni per ogni riga.",
+      },
+      ja: {
+        name: "Shopify 商品CSV検証ツール",
+        description:
+          "Shopifyの商品CSVをインポート前にチェック。列名、必須項目、バリエーションの行の問題と修正方法を確認できます。",
+      },
+      ko: {
+        name: "Shopify 제품 CSV 검증 도구",
+        description:
+          "가져오기 전에 Shopify 제품 CSV를 검사하세요. 헤더, 필수 필드, 이형 상품 그룹 문제와 행별 수정 방법을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyemak CSV Produk Shopify",
+        description:
+          "Semak CSV produk sebelum mengimportnya ke Shopify. Kenal pasti tajuk lajur yang salah, medan yang belum diisi dan masalah pengumpulan varian, serta cara membetulkan setiap baris.",
+      },
+      nl: {
+        name: "CSV-controle voor Shopify-producten",
+        description:
+          "Controleer je Shopify-product-CSV vóór het importeren. Vind verkeerde kolomkoppen, ontbrekende velden en verkeerd gegroepeerde varianten en zie per rij wat je moet aanpassen.",
+      },
+      no: {
+        name: "CSV-kontroll for Shopify-produkter",
+        description:
+          "Sjekk produkt-CSV-en før du importerer den til Shopify. Finn feil i kolonneoverskrifter, manglende felt og problemer med variantgruppering, og se hva du kan rette på hver rad.",
+      },
+      pl: {
+        name: "Walidator plików CSV z produktami Shopify",
+        description:
+          "Sprawdź plik CSV z produktami przed importem do Shopify. Znajdź błędne nagłówki, brakujące pola i problemy z grupowaniem wariantów. Zobacz, jak poprawić każdy wiersz.",
+      },
+      pt: {
+        name: "Validador de CSV de produtos da Shopify",
+        description:
+          "Confira um CSV de produtos da Shopify antes da importação e encontre problemas nos cabeçalhos, campos obrigatórios e agrupamento de variantes.",
+      },
+      ru: {
+        name: "Проверка CSV-файла товаров Shopify",
+        description:
+          "Проверьте CSV-файл товаров перед импортом в Shopify. Найдите неверные заголовки, пропущенные поля и ошибки группировки вариантов. Узнайте, что исправить в каждой строке.",
+      },
+      sv: {
+        name: "Kontroll av produkt-CSV för Shopify",
+        description:
+          "Kontrollera din Shopify-produktfil före import. Hitta felaktiga kolumnrubriker, saknade fält och problem med variantgruppering och se vad du ska rätta på varje rad.",
+      },
+      th: {
+        name: "เครื่องมือตรวจสอบ CSV สินค้า Shopify",
+        description:
+          "ตรวจสอบไฟล์ CSV สินค้าก่อนนำเข้า Shopify ดูหัวคอลัมน์ที่ไม่ถูกต้อง ช่องที่ขาดข้อมูล และปัญหาการจัดกลุ่มตัวเลือกสินค้าพร้อมวิธีแก้ทีละแถว",
+      },
+      tr: {
+        name: "Shopify Ürün CSV Doğrulayıcısı",
+        description:
+          "Shopify ürün CSV dosyanızı içe aktarmadan önce kontrol edin. Hatalı sütun başlıklarını, eksik alanları ve varyant gruplama sorunlarını bulun, her satırda neyi düzeltmeniz gerektiğini görün.",
+      },
+      vi: {
+        name: "Trình kiểm tra CSV sản phẩm Shopify",
+        description:
+          "Kiểm tra tệp CSV sản phẩm trước khi nhập vào Shopify. Xem tiêu đề cột sai, trường bị thiếu và lỗi nhóm biến thể cùng cách sửa từng dòng.",
+      },
+      "zh-CN": {
+        name: "Shopify 产品 CSV 校验工具",
+        description:
+          "导入前检查 Shopify 产品 CSV，查找表头、必填字段和变体分组问题，并获取逐行修改建议。",
+      },
+      "zh-TW": {
+        name: "Shopify 商品 CSV 驗證工具",
+        description:
+          "匯入前檢查 Shopify 商品 CSV，找出標題列、必填欄位和子類分組問題，並取得逐列修正建議。",
+      },
+    },
+    relatedTools: [
+      "csv-editor",
+      "csv-to-xlsx-converter",
+      "csv-to-json-converter",
     ],
   },
   "shot-list-editor": {

@@ -1,0 +1,4 @@
+{
+  "name": "Trình kiểm tra CSV sản phẩm Shopify",
+  "description": "Kiểm tra tệp CSV sản phẩm trước khi nhập vào Shopify. Xem tiêu đề cột sai, trường bị thiếu và lỗi nhóm biến thể cùng cách sửa từng dòng."
+}

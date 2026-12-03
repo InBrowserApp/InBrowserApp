@@ -1,0 +1,4 @@
+{
+  "name": "Pemeriksa CSV Produk Shopify",
+  "description": "Periksa CSV produk sebelum mengimpornya ke Shopify. Temukan nama kolom yang salah, kolom wajib yang kosong, dan masalah pengelompokan varian, beserta cara memperbaikinya per baris."
+}

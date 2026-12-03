@@ -1,0 +1,4 @@
+{
+  "name": "Shopify 产品 CSV 校验工具",
+  "description": "导入前检查 Shopify 产品 CSV，查找表头、必填字段和变体分组问题，并获取逐行修改建议。"
+}

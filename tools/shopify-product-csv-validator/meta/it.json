@@ -1,0 +1,4 @@
+{
+  "name": "Verifica CSV dei prodotti Shopify",
+  "description": "Controlla il CSV dei prodotti Shopify prima di importarlo. Trova intestazioni errate, campi mancanti e varianti raggruppate male, con indicazioni per ogni riga."
+}

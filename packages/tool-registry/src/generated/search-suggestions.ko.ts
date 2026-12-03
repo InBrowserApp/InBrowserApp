@@ -3168,6 +3168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sheet-music-editor",
   },
   {
+    category: "json",
+    name: "Shopify 제품 CSV 검증 도구",
+    slug: "shopify-product-csv-validator",
+  },
+  {
     category: "video",
     name: "샷 리스트 편집기",
     slug: "shot-list-editor",

@@ -1,0 +1,4 @@
+{
+  "name": "Shopify Produkt-CSV-Prüfer",
+  "description": "Prüfe eine Shopify Produkt-CSV vor dem Import auf fehlerhafte Spaltenüberschriften, fehlende Felder und Probleme bei der Variantengruppierung."
+}
