@@ -128,10 +128,13 @@ test("reveals the rest of a long change list as requested", async () => {
 
 test("cancels an in-progress comparison without discarding the folder selections", async () => {
   const { baseline, current, run } = start()
-  const reading = Promise.withResolvers<ArrayBuffer>()
+  let finishReading!: (bytes: ArrayBuffer) => void
+  const reading = new Promise<ArrayBuffer>((resolve) => {
+    finishReading = resolve
+  })
   const before = file("backup/a", "a")
   const chunk = new Blob(["a"])
-  vi.spyOn(chunk, "arrayBuffer").mockReturnValueOnce(reading.promise)
+  vi.spyOn(chunk, "arrayBuffer").mockReturnValueOnce(reading)
   vi.spyOn(before, "slice").mockReturnValue(chunk)
   pick(baseline, before)
   pick(current, file("current/a", "b"))
@@ -141,7 +144,7 @@ test("cancels an in-progress comparison without discarding the folder selections
   expect((run as HTMLButtonElement).disabled).toBe(false)
   fireEvent.click(run)
   await screen.findByRole("table")
-  await act(async () => reading.resolve(new ArrayBuffer(1)))
+  await act(async () => finishReading(new ArrayBuffer(1)))
   expect(screen.queryByRole("alert")).toBeNull()
   expect(screen.getByRole("table")).toBeTruthy()
 })
