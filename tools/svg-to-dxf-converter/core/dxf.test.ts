@@ -1,6 +1,6 @@
 import { expect, test } from "vitest"
 import { encodeDxf } from "./dxf"
-import { readDrawing } from "./outlines"
+import { readDrawing } from "@workspace/svg-drawing/outlines"
 
 function svg(content: string, attributes = 'width="96" height="96"') {
   return `<svg xmlns="http://www.w3.org/2000/svg" ${attributes}>${content}</svg>`
@@ -55,6 +55,12 @@ test("applies viewport alignment, origin, and group transforms", () => {
     readDrawing(svg(line, `${align} preserveAspectRatio="xMinYMax slice"`))!
       .bounds.maxY
   ).toBeCloseTo(50)
+})
+
+test("interprets the SVG quarter-millimeter unit in shape dimensions", () => {
+  const { bounds } = readDrawing(svg('<rect width="80q" height="40q"/>'))!
+  expect(bounds.maxX - bounds.minX).toBeCloseTo(20)
+  expect(bounds.maxY - bounds.minY).toBeCloseTo(10)
 })
 
 test("keeps basic shape and contour semantics while approximating curves", () => {

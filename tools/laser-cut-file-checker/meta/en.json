@@ -1,0 +1,4 @@
+{
+  "name": "Laser Cut File Checker",
+  "description": "Inspect DXF and SVG cutting files. Find open ends and duplicate line segments, check drawing dimensions, and estimate the total cut length in your browser."
+}

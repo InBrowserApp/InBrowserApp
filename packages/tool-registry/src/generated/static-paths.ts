@@ -37078,6 +37078,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "laser-cut-file-checker",
+    language: "ar",
+  },
+  {
+    slug: "laser-cut-file-checker",
+    language: "de",
+  },
+  {
+    slug: "laser-cut-file-checker",
+    language: "en",
+  },
+  {
+    slug: "laser-cut-file-checker",
+    language: "es",
+  },
+  {
+    slug: "laser-cut-file-checker",
+    language: "fr",
+  },
+  {
+    slug: "laser-cut-file-checker",
+    language: "he",
+  },
+  {
+    slug: "laser-cut-file-checker",
+    language: "hi",
+  },
+  {
+    slug: "laser-cut-file-checker",
+    language: "id",
+  },
+  {
+    slug: "laser-cut-file-checker",
+    language: "it",
+  },
+  {
+    slug: "laser-cut-file-checker",
+    language: "ja",
+  },
+  {
+    slug: "laser-cut-file-checker",
+    language: "ko",
+  },
+  {
+    slug: "laser-cut-file-checker",
+    language: "ms",
+  },
+  {
+    slug: "laser-cut-file-checker",
+    language: "nl",
+  },
+  {
+    slug: "laser-cut-file-checker",
+    language: "no",
+  },
+  {
+    slug: "laser-cut-file-checker",
+    language: "pl",
+  },
+  {
+    slug: "laser-cut-file-checker",
+    language: "pt",
+  },
+  {
+    slug: "laser-cut-file-checker",
+    language: "ru",
+  },
+  {
+    slug: "laser-cut-file-checker",
+    language: "sv",
+  },
+  {
+    slug: "laser-cut-file-checker",
+    language: "th",
+  },
+  {
+    slug: "laser-cut-file-checker",
+    language: "tr",
+  },
+  {
+    slug: "laser-cut-file-checker",
+    language: "vi",
+  },
+  {
+    slug: "laser-cut-file-checker",
+    language: "zh-CN",
+  },
+  {
+    slug: "laser-cut-file-checker",
+    language: "zh-TW",
+  },
+  {
     slug: "latex-previewer",
     language: "ar",
   },

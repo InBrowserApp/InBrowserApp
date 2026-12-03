@@ -33,11 +33,13 @@ const xAttributes = ["x", "x1", "x2", "cx", "rx", "width"]
 const yAttributes = ["y", "y1", "y2", "cy", "ry", "height"]
 const radialAttributes = ["r"]
 
-function convertPercentages(node: SVGElement, keys: string[], span: number) {
+function normalizeLengths(node: SVGElement, keys: string[], span: number) {
   for (const key of keys) {
     const value = node.getAttribute(key)?.trim()
     if (value?.endsWith("%")) {
       node.setAttribute(key, String((Number.parseFloat(value) * span) / 100))
+    } else if (/^[+-]?(?:\d+\.?\d*|\.\d+)(?:e[+-]?\d+)?q$/i.test(value ?? "")) {
+      node.setAttribute(key, `${Number.parseFloat(value!) / 4}mm`)
     }
   }
 }
@@ -88,9 +90,9 @@ function prepareOutlines(root: SVGSVGElement, spanX: number, spanY: number) {
         node.remove()
         return
       }
-      convertPercentages(node, xAttributes, spanX)
-      convertPercentages(node, yAttributes, spanY)
-      convertPercentages(node, radialAttributes, radialSpan)
+      normalizeLengths(node, xAttributes, spanX)
+      normalizeLengths(node, yAttributes, spanY)
+      normalizeLengths(node, radialAttributes, radialSpan)
       if (
         requiredSizes
           .get(kind)

@@ -1,0 +1,4 @@
+{
+  "name": "Filkontroll for laserskjæring",
+  "description": "Kontroller DXF- og SVG-filer for laserskjæring i nettleseren. Finn åpne endepunkter og doble linjesegmenter, sjekk tegningsmålene og beregn omtrentlig samlet skjærelengde."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Filkontroll för laserskärning",
+  "description": "Granska DXF- och SVG-filer för laserskärning i webbläsaren. Hitta öppna ändpunkter och dubbla linjesegment, kontrollera ritningsmåtten och uppskatta den totala skärlängden."
+}

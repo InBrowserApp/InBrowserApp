@@ -2018,6 +2018,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "las-laz-viewer",
   },
   {
+    category: "3d-cad",
+    name: "激光切割文件检查器",
+    slug: "laser-cut-file-checker",
+  },
+  {
     category: "document",
     name: "LaTeX 预览器",
     slug: "latex-previewer",

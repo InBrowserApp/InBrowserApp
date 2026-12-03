@@ -8,12 +8,12 @@ import {
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
 import { Spinner } from "@workspace/ui/components/ui/spinner"
 import { FileImage } from "@workspace/ui/icons"
-import { unitScale } from "./core/viewport"
+import { unitScale } from "@workspace/svg-drawing/viewport"
 import { example } from "./example"
 import { OutlinePreview } from "./preview"
 import type { encodeDxf } from "./core/dxf"
-import type { DrawingUnit } from "./core/viewport"
-import type { Drawing } from "./core/outlines"
+import type { DrawingUnit } from "@workspace/svg-drawing/viewport"
+import type { Drawing } from "@workspace/svg-drawing/outlines"
 import type English from "./messages/en.json"
 
 type Result =
@@ -68,7 +68,7 @@ export default function Client({
       const [source, { readDrawing }, { encodeDxf: encode }] =
         await Promise.all([
           file.text(),
-          import("./core/outlines"),
+          import("@workspace/svg-drawing/outlines"),
           import("./core/dxf"),
         ])
       if (request !== revision.current) return

@@ -1,0 +1,4 @@
+{
+  "name": "Kiểm tra tệp cắt laser",
+  "description": "Kiểm tra tệp cắt DXF và SVG trong trình duyệt. Tìm đầu mút hở và đoạn thẳng trùng nhau, kiểm tra kích thước bản vẽ và ước tính tổng chiều dài đường cắt."
+}

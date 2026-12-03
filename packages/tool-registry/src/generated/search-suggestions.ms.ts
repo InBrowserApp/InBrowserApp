@@ -2018,6 +2018,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "las-laz-viewer",
   },
   {
+    category: "3d-cad",
+    name: "Penyemak Fail Pemotongan Laser",
+    slug: "laser-cut-file-checker",
+  },
+  {
     category: "document",
     name: "Pratonton LaTeX",
     slug: "latex-previewer",

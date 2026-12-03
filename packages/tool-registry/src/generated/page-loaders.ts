@@ -499,6 +499,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "las-laz-point-cloud-thinner": () =>
     import("@tool/las-laz-point-cloud-thinner/page"),
   "las-laz-viewer": () => import("@tool/las-laz-viewer/page"),
+  "laser-cut-file-checker": () => import("@tool/laser-cut-file-checker/page"),
   "latex-previewer": () => import("@tool/latex-previewer/page"),
   "latex-to-mathml-converter": () =>
     import("@tool/latex-to-mathml-converter/page"),

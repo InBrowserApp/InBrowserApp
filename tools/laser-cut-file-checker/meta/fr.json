@@ -1,0 +1,4 @@
+{
+  "name": "Vérificateur de fichiers de découpe laser",
+  "description": "Inspectez vos fichiers DXF et SVG de découpe laser. Repérez les extrémités libres et les segments en double, vérifiez les dimensions et estimez la longueur totale de découpe dans votre navigateur."
+}

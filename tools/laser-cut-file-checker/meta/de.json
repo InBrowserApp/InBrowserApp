@@ -1,0 +1,4 @@
+{
+  "name": "Dateiprüfung für den Laserschnitt",
+  "description": "Prüfe DXF- und SVG-Dateien für den Laserschnitt. Finde offene Endpunkte und doppelte Liniensegmente, kontrolliere die Zeichnungsmaße und ermittle die ungefähre Schnittlänge im Browser."
+}

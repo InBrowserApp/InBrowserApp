@@ -1,7 +1,7 @@
 import { DxfWriter, LWPolylineFlags, Units, point2d } from "@tarikjabiri/dxf"
-import { unitScale } from "./viewport"
-import type { Drawing } from "./outlines"
-import type { DrawingUnit } from "./viewport"
+import { unitScale } from "@workspace/svg-drawing/viewport"
+import type { Drawing } from "@workspace/svg-drawing/outlines"
+import type { DrawingUnit } from "@workspace/svg-drawing/viewport"
 
 export function encodeDxf(drawing: Drawing, unit: DrawingUnit) {
   const writer = new DxfWriter()
