@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem FITS",
+  "description": "Mở tệp FITS thiên văn (.fits, .fit, .fts) trong trình duyệt. Xem ảnh và các mặt phẳng của khối dữ liệu, điều chỉnh dải thang xám và tìm kiếm tiêu đề FITS theo HDU."
+}

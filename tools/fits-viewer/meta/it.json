@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore FITS",
+  "description": "Apri file FITS astronomici (.fits, .fit, .fts) nel browser. Visualizza immagini e piani dei cubi, regola l’intervallo di grigi e cerca nelle intestazioni FITS per HDU."
+}

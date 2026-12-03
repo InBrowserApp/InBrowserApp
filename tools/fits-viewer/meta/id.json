@@ -1,0 +1,4 @@
+{
+  "name": "Penampil FITS",
+  "description": "Buka berkas FITS astronomi (.fits, .fit, .fts) di browser. Lihat citra dan bidang kubus, atur rentang skala abu-abu, dan cari header FITS berdasarkan HDU."
+}

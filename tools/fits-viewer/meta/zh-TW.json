@@ -1,0 +1,4 @@
+{
+  "name": "FITS 檢視器",
+  "description": "在瀏覽器中開啟天文 FITS（.fits、.fit、.fts）檔案。檢視影像及資料立方體平面、調整灰階範圍，並依 HDU 搜尋 FITS 檔頭。"
+}

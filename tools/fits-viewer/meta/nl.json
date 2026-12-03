@@ -1,0 +1,4 @@
+{
+  "name": "FITS-viewer",
+  "description": "Open astronomische FITS-bestanden (.fits, .fit, .fts) in je browser. Bekijk afbeeldingen en vlakken van beeldkubussen, pas het grijswaardebereik aan en doorzoek FITS-headers per HDU."
+}

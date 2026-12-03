@@ -1,0 +1,4 @@
+{
+  "name": "FITS-viser",
+  "description": "Åpne astronomiske FITS-filer (.fits, .fit, .fts) i nettleseren. Se bilder og plan i bildekuber, juster gråtoneområdet og søk i FITS-headere etter HDU."
+}
