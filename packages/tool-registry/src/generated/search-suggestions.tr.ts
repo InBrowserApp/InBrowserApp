@@ -2923,6 +2923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roman-numeral-converter",
   },
   {
+    category: "3d-cad",
+    name: "Oda Yerleşim Planlayıcısı",
+    slug: "room-layout-planner",
+  },
+  {
     category: "audio",
     name: "Oda Modu Hesaplayıcısı",
     slug: "room-mode-calculator",

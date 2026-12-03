@@ -2923,6 +2923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roman-numeral-converter",
   },
   {
+    category: "3d-cad",
+    name: "कमरे का लेआउट प्लानर",
+    slug: "room-layout-planner",
+  },
+  {
     category: "audio",
     name: "रूम मोड कैलकुलेटर",
     slug: "room-mode-calculator",

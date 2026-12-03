@@ -591,6 +591,7 @@
     "@tool/ripemd320-hash-text-or-file": "workspace:*",
     "@tool/robots-txt-generator": "workspace:*",
     "@tool/roman-numeral-converter": "workspace:*",
+    "@tool/room-layout-planner": "workspace:*",
     "@tool/room-mode-calculator": "workspace:*",
     "@tool/rot-cipher": "workspace:*",
     "@tool/rotating-shift-schedule-generator": "workspace:*",
