@@ -158,8 +158,53 @@ const features = [
   </div>
 
   <section
-    aria-labelledby="popular-tools"
+    aria-labelledby="browse-by-category"
     class="flex flex-col gap-5 pt-4 sm:pt-8"
+  >
+    <div class="flex flex-wrap items-end justify-between gap-x-4 gap-y-2">
+      <h2
+        id="browse-by-category"
+        class="font-heading text-2xl leading-tight font-semibold tracking-[var(--tracking-display)]"
+      >
+        {catalog.home.categoriesTitle}
+      </h2>
+      <a
+        href={toolsPath}
+        class="inline-flex shrink-0 items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground"
+      >
+        {catalog.home.categoriesAction}
+        <ArrowRight className="size-3.5 rtl:rotate-180" />
+      </a>
+    </div>
+    <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      {
+        categories.map(({ category, count }) => (
+          <a
+            href={localizePath(`/categories/${category}`, language)}
+            class="flex items-center gap-3 rounded-xl border border-border p-4 transition-colors hover:bg-muted/50"
+          >
+            <ToolIcon
+              icon={getCategoryIcon(category)}
+              className="size-4.5 shrink-0 text-muted-foreground"
+            />
+            <span class="min-w-0">
+              <span class="block truncate text-sm font-medium">
+                {getCategoryLabel(catalog.tools.categories, category)}
+              </span>
+              <span class="block text-xs text-muted-foreground">
+                {new Intl.NumberFormat(language).format(count)}{" "}
+                {catalog.tools.resultCountSuffix}
+              </span>
+            </span>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <section
+    aria-labelledby="popular-tools"
+    class="flex flex-col gap-5 pt-4 pb-6 sm:pt-8 sm:pb-10"
   >
     <div class="flex flex-wrap items-end justify-between gap-x-4 gap-y-2">
       <h2
@@ -202,47 +247,6 @@ const features = [
             </a>
           )
         })
-      }
-    </div>
-  </section>
-
-  <section class="flex flex-col gap-5 pt-4 pb-6 sm:pt-8 sm:pb-10">
-    <div class="flex flex-wrap items-end justify-between gap-x-4 gap-y-2">
-      <h2
-        class="font-heading text-2xl leading-tight font-semibold tracking-[var(--tracking-display)]"
-      >
-        {catalog.home.categoriesTitle}
-      </h2>
-      <a
-        href={toolsPath}
-        class="inline-flex shrink-0 items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground"
-      >
-        {catalog.home.categoriesAction}
-        <ArrowRight className="size-3.5 rtl:rotate-180" />
-      </a>
-    </div>
-    <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
-      {
-        categories.map(({ category, count }) => (
-          <a
-            href={localizePath(`/categories/${category}`, language)}
-            class="flex items-center gap-3 rounded-xl border border-border p-4 transition-colors hover:bg-muted/50"
-          >
-            <ToolIcon
-              icon={getCategoryIcon(category)}
-              className="size-4.5 shrink-0 text-muted-foreground"
-            />
-            <span class="min-w-0">
-              <span class="block truncate text-sm font-medium">
-                {getCategoryLabel(catalog.tools.categories, category)}
-              </span>
-              <span class="block text-xs text-muted-foreground">
-                {new Intl.NumberFormat(language).format(count)}{" "}
-                {catalog.tools.resultCountSuffix}
-              </span>
-            </span>
-          </a>
-        ))
       }
     </div>
   </section>
