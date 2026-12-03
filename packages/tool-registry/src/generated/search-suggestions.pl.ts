@@ -3343,6 +3343,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "storyboard-editor",
   },
   {
+    category: "video",
+    name: "Kontrola jakości napisów",
+    slug: "subtitle-checker",
+  },
+  {
     category: "text",
     name: "Konwerter napisów",
     slug: "subtitle-converter",

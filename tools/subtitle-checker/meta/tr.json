@@ -1,0 +1,4 @@
+{
+  "name": "Altyazı Kalite Kontrolü",
+  "description": "SRT ve WebVTT altyazılarında zaman çakışmalarını, okuma hızını, satır başına karakter sayısını ve ekranda kalma süresini denetleyin. Zaman kodlarını içeren CSV raporunu indirin."
+}

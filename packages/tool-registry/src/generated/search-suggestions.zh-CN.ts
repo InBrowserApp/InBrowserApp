@@ -3343,6 +3343,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "storyboard-editor",
   },
   {
+    category: "video",
+    name: "字幕质量检查工具",
+    slug: "subtitle-checker",
+  },
+  {
     category: "text",
     name: "字幕转换器",
     slug: "subtitle-converter",

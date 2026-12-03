@@ -3343,6 +3343,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "storyboard-editor",
   },
   {
+    category: "video",
+    name: "Penyemak Kualiti Sari Kata",
+    slug: "subtitle-checker",
+  },
+  {
     category: "text",
     name: "Penukar Sari Kata",
     slug: "subtitle-converter",

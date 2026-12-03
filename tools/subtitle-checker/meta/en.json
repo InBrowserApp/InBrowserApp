@@ -1,0 +1,4 @@
+{
+  "name": "Subtitle Quality Checker",
+  "description": "Check SRT and WebVTT subtitles for overlaps, reading speed, characters per line, and display duration. Download a timecoded CSV report."
+}

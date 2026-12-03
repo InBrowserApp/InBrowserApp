@@ -61458,6 +61458,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "subtitle-checker",
+    language: "ar",
+  },
+  {
+    slug: "subtitle-checker",
+    language: "de",
+  },
+  {
+    slug: "subtitle-checker",
+    language: "en",
+  },
+  {
+    slug: "subtitle-checker",
+    language: "es",
+  },
+  {
+    slug: "subtitle-checker",
+    language: "fr",
+  },
+  {
+    slug: "subtitle-checker",
+    language: "he",
+  },
+  {
+    slug: "subtitle-checker",
+    language: "hi",
+  },
+  {
+    slug: "subtitle-checker",
+    language: "id",
+  },
+  {
+    slug: "subtitle-checker",
+    language: "it",
+  },
+  {
+    slug: "subtitle-checker",
+    language: "ja",
+  },
+  {
+    slug: "subtitle-checker",
+    language: "ko",
+  },
+  {
+    slug: "subtitle-checker",
+    language: "ms",
+  },
+  {
+    slug: "subtitle-checker",
+    language: "nl",
+  },
+  {
+    slug: "subtitle-checker",
+    language: "no",
+  },
+  {
+    slug: "subtitle-checker",
+    language: "pl",
+  },
+  {
+    slug: "subtitle-checker",
+    language: "pt",
+  },
+  {
+    slug: "subtitle-checker",
+    language: "ru",
+  },
+  {
+    slug: "subtitle-checker",
+    language: "sv",
+  },
+  {
+    slug: "subtitle-checker",
+    language: "th",
+  },
+  {
+    slug: "subtitle-checker",
+    language: "tr",
+  },
+  {
+    slug: "subtitle-checker",
+    language: "vi",
+  },
+  {
+    slug: "subtitle-checker",
+    language: "zh-CN",
+  },
+  {
+    slug: "subtitle-checker",
+    language: "zh-TW",
+  },
+  {
     slug: "subtitle-converter",
     language: "ar",
   },

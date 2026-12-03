@@ -842,6 +842,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "stl-viewer": () => import("@tool/stl-viewer/page"),
   stopwatch: () => import("@tool/stopwatch/page"),
   "storyboard-editor": () => import("@tool/storyboard-editor/page"),
+  "subtitle-checker": () => import("@tool/subtitle-checker/page"),
   "subtitle-converter": () => import("@tool/subtitle-converter/page"),
   "subtitle-drift-fixer": () => import("@tool/subtitle-drift-fixer/page"),
   "survey-sample-size-calculator": () =>

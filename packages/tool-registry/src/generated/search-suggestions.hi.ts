@@ -3343,6 +3343,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "storyboard-editor",
   },
   {
+    category: "video",
+    name: "सबटाइटल की गुणवत्ता जाँचें",
+    slug: "subtitle-checker",
+  },
+  {
     category: "text",
     name: "उपशीर्षक कन्वर्टर",
     slug: "subtitle-converter",

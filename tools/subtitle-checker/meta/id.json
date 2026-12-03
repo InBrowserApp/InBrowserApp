@@ -1,0 +1,4 @@
+{
+  "name": "Pemeriksa Kualitas Subtitle",
+  "description": "Periksa tumpang tindih, kecepatan baca, jumlah karakter per baris, dan durasi tampil pada subtitle SRT dan WebVTT. Unduh laporan CSV dengan kode waktu."
+}

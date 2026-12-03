@@ -1,0 +1,4 @@
+{
+  "name": "Verificar qualidade das legendas",
+  "description": "Verifique sobreposições, velocidade de leitura, caracteres por linha e tempo de exibição em legendas SRT e WebVTT. Baixe um relatório CSV com marcações de tempo."
+}

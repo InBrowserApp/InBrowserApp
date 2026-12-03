@@ -1,0 +1,4 @@
+{
+  "name": "Comprobar calidad de subtítulos",
+  "description": "Comprueba los solapamientos, la velocidad de lectura, los caracteres por línea y la duración en pantalla de subtítulos SRT y WebVTT. Descarga un informe CSV con marcas de tiempo."
+}

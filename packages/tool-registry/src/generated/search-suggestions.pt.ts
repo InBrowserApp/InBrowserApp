@@ -3343,6 +3343,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "storyboard-editor",
   },
   {
+    category: "video",
+    name: "Verificar qualidade das legendas",
+    slug: "subtitle-checker",
+  },
+  {
     category: "text",
     name: "Conversor de legendas",
     slug: "subtitle-converter",
