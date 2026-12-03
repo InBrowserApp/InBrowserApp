@@ -3408,6 +3408,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "storyboard-editor",
   },
   {
+    category: "finance",
+    name: "Avstemming av Stripe-utbetalinger",
+    slug: "stripe-payout-reconciliation",
+  },
+  {
     category: "video",
     name: "Kvalitetssjekk av undertekster",
     slug: "subtitle-checker",

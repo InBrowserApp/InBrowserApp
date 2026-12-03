@@ -3408,6 +3408,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "storyboard-editor",
   },
   {
+    category: "finance",
+    name: "กระทบยอดเงินโอนจาก Stripe",
+    slug: "stripe-payout-reconciliation",
+  },
+  {
     category: "video",
     name: "ตรวจสอบคุณภาพซับไตเติล",
     slug: "subtitle-checker",

@@ -688,6 +688,7 @@
     "@tool/stl-viewer": "workspace:*",
     "@tool/stopwatch": "workspace:*",
     "@tool/storyboard-editor": "workspace:*",
+    "@tool/stripe-payout-reconciliation": "workspace:*",
     "@tool/subtitle-checker": "workspace:*",
     "@tool/subtitle-converter": "workspace:*",
     "@tool/subtitle-drift-fixer": "workspace:*",

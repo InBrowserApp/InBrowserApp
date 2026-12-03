@@ -1,0 +1,4 @@
+{
+  "name": "Stripe Payout Reconciliation",
+  "description": "Compare a Stripe payout CSV with your bank statement. Check each payout’s net amount, fees and refunds, then export differences for review."
+}

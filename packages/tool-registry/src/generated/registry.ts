@@ -89516,6 +89516,137 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["photography-planning"],
   },
   {
+    slug: "stripe-payout-reconciliation",
+    category: "finance",
+    icon: "landmark",
+    tags: [
+      "Stripe payout reconciliation CSV",
+      "automatic payouts",
+      "bank statement",
+      "match Stripe deposits",
+      "refunds",
+      "payment fees",
+    ],
+    locales: {
+      ar: {
+        name: "مطابقة تحويلات Stripe",
+        description:
+          "قارن ملف CSV لتحويلات Stripe بكشف حسابك المصرفي. راجع صافي مبلغ كل تحويل والرسوم والمبالغ المستردة، وصدّر الفروقات للمراجعة.",
+      },
+      de: {
+        name: "Stripe-Auszahlungsabgleich",
+        description:
+          "Vergleichen Sie eine Stripe-Auszahlungs-CSV mit Ihrem Kontoauszug. Prüfen Sie Nettobetrag, Gebühren und Rückerstattungen je Auszahlung und exportieren Sie Abweichungen.",
+      },
+      en: {
+        name: "Stripe Payout Reconciliation",
+        description:
+          "Compare a Stripe payout CSV with your bank statement. Check each payout’s net amount, fees and refunds, then export differences for review.",
+      },
+      es: {
+        name: "Conciliación de transferencias de Stripe",
+        description:
+          "Compara un CSV de transferencias de Stripe con tu extracto bancario. Revisa el importe neto, las comisiones y los reembolsos de cada transferencia y exporta las diferencias.",
+      },
+      fr: {
+        name: "Rapprochement des virements Stripe",
+        description:
+          "Comparez un CSV de virements Stripe à votre relevé bancaire. Vérifiez le montant net, les frais et les remboursements de chaque virement, puis exportez les différences.",
+      },
+      he: {
+        name: "התאמת העברות Stripe",
+        description:
+          "השוו קובץ CSV של העברות Stripe לדף החשבון בבנק, בדקו את סכום הנטו, העמלות וההחזרים בכל העברה וייצאו הפרשים לבדיקה.",
+      },
+      hi: {
+        name: "Stripe पेआउट मिलान",
+        description:
+          "Stripe पेआउट CSV का बैंक स्टेटमेंट से मिलान करें। हर पेआउट की शुद्ध रकम, फ़ीस और रिफ़ंड देखें और जाँच के लिए अंतर एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Rekonsiliasi Pencairan Dana Stripe",
+        description:
+          "Bandingkan CSV pencairan dana Stripe dengan mutasi rekening bank. Periksa jumlah bersih, biaya, dan pengembalian dana per pencairan, lalu ekspor selisih untuk ditinjau.",
+      },
+      it: {
+        name: "Riconciliazione dei bonifici Stripe",
+        description:
+          "Confronta un CSV dei bonifici Stripe con l’estratto conto bancario. Controlla l’importo netto, le commissioni e i rimborsi di ogni bonifico, poi esporta le differenze da verificare.",
+      },
+      ja: {
+        name: "Stripe 入金照合",
+        description:
+          "Stripe の入金 CSV と銀行明細を比較し、入金ごとの純額、手数料、返金を確認して、差異をエクスポートします。",
+      },
+      ko: {
+        name: "Stripe 지급 대사",
+        description:
+          "Stripe 지급 CSV를 은행 거래 명세서와 비교합니다. 지급별 순액, 수수료, 환불을 확인하고 차이를 내보내 검토하세요.",
+      },
+      ms: {
+        name: "Rekonsiliasi Pindahan Stripe",
+        description:
+          "Bandingkan CSV pindahan Stripe dengan penyata bank. Semak amaun bersih, caj dan bayaran balik bagi setiap pindahan, kemudian eksport perbezaan untuk semakan.",
+      },
+      nl: {
+        name: "Stripe-uitbetalingen afstemmen",
+        description:
+          "Vergelijk een CSV met Stripe-uitbetalingen met je bankafschrift. Controleer het nettobedrag, de kosten en de terugbetalingen per uitbetaling en exporteer de verschillen.",
+      },
+      no: {
+        name: "Avstemming av Stripe-utbetalinger",
+        description:
+          "Sammenlign en CSV-fil med Stripe-utbetalinger med kontoutskriften. Sjekk nettobeløp, gebyrer og refusjoner per utbetaling, og eksporter avvik for gjennomgang.",
+      },
+      pl: {
+        name: "Uzgadnianie wypłat Stripe",
+        description:
+          "Porównaj plik CSV z wypłatami Stripe z wyciągiem bankowym. Sprawdź kwoty netto, opłaty i zwroty dla każdej wypłaty, a następnie wyeksportuj różnice do weryfikacji.",
+      },
+      pt: {
+        name: "Reconciliação de repasses Stripe",
+        description:
+          "Compare um CSV de repasses da Stripe com seu extrato bancário. Confira o valor líquido, as tarifas e os reembolsos de cada repasse e exporte as diferenças.",
+      },
+      ru: {
+        name: "Сверка выплат Stripe",
+        description:
+          "Сравните CSV с выплатами Stripe и банковскую выписку. Проверьте чистую сумму, комиссии и возвраты по каждой выплате и выгрузите расхождения для проверки.",
+      },
+      sv: {
+        name: "Avstämning av Stripe-utbetalningar",
+        description:
+          "Jämför en CSV-fil med Stripe-utbetalningar med ditt kontoutdrag. Kontrollera nettobelopp, avgifter och återbetalningar per utbetalning och exportera avvikelser.",
+      },
+      th: {
+        name: "กระทบยอดเงินโอนจาก Stripe",
+        description:
+          "เทียบ CSV เงินโอนจาก Stripe กับรายการเดินบัญชีธนาคาร ตรวจสอบยอดสุทธิ ค่าธรรมเนียม และเงินคืนของแต่ละรอบโอน แล้วส่งออกผลต่างเพื่อตรวจทาน",
+      },
+      tr: {
+        name: "Stripe Aktarım Mutabakatı",
+        description:
+          "Stripe banka aktarımlarının CSV dosyasını hesap ekstrenizle karşılaştırın. Her aktarımın net tutarını, ücretlerini ve iadelerini kontrol edip farkları dışa aktarın.",
+      },
+      vi: {
+        name: "Đối soát khoản chi trả Stripe",
+        description:
+          "Đối chiếu CSV khoản chi trả Stripe với sao kê ngân hàng. Kiểm tra số tiền thực nhận dự kiến, phí và khoản hoàn tiền của từng đợt chi trả, rồi xuất các chênh lệch để rà soát.",
+      },
+      "zh-CN": {
+        name: "Stripe 提现对账",
+        description:
+          "比较 Stripe 提现 CSV 和银行对账单，检查每笔提现的净额、手续费和退款，并导出差异以供核查。",
+      },
+      "zh-TW": {
+        name: "Stripe 撥款對帳",
+        description:
+          "比較 Stripe 撥款 CSV 與銀行對帳單，檢查每筆撥款的淨額、手續費和退款，再匯出差異供查核。",
+      },
+    },
+    relatedTools: ["csv-to-ofx-converter", "ofx-to-excel", "csv-editor"],
+  },
+  {
     slug: "subtitle-checker",
     category: "video",
     secondaryCategories: ["text"],
@@ -194839,6 +194970,137 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["photography-planning"],
+  },
+  "stripe-payout-reconciliation": {
+    slug: "stripe-payout-reconciliation",
+    category: "finance",
+    icon: "landmark",
+    tags: [
+      "Stripe payout reconciliation CSV",
+      "automatic payouts",
+      "bank statement",
+      "match Stripe deposits",
+      "refunds",
+      "payment fees",
+    ],
+    locales: {
+      ar: {
+        name: "مطابقة تحويلات Stripe",
+        description:
+          "قارن ملف CSV لتحويلات Stripe بكشف حسابك المصرفي. راجع صافي مبلغ كل تحويل والرسوم والمبالغ المستردة، وصدّر الفروقات للمراجعة.",
+      },
+      de: {
+        name: "Stripe-Auszahlungsabgleich",
+        description:
+          "Vergleichen Sie eine Stripe-Auszahlungs-CSV mit Ihrem Kontoauszug. Prüfen Sie Nettobetrag, Gebühren und Rückerstattungen je Auszahlung und exportieren Sie Abweichungen.",
+      },
+      en: {
+        name: "Stripe Payout Reconciliation",
+        description:
+          "Compare a Stripe payout CSV with your bank statement. Check each payout’s net amount, fees and refunds, then export differences for review.",
+      },
+      es: {
+        name: "Conciliación de transferencias de Stripe",
+        description:
+          "Compara un CSV de transferencias de Stripe con tu extracto bancario. Revisa el importe neto, las comisiones y los reembolsos de cada transferencia y exporta las diferencias.",
+      },
+      fr: {
+        name: "Rapprochement des virements Stripe",
+        description:
+          "Comparez un CSV de virements Stripe à votre relevé bancaire. Vérifiez le montant net, les frais et les remboursements de chaque virement, puis exportez les différences.",
+      },
+      he: {
+        name: "התאמת העברות Stripe",
+        description:
+          "השוו קובץ CSV של העברות Stripe לדף החשבון בבנק, בדקו את סכום הנטו, העמלות וההחזרים בכל העברה וייצאו הפרשים לבדיקה.",
+      },
+      hi: {
+        name: "Stripe पेआउट मिलान",
+        description:
+          "Stripe पेआउट CSV का बैंक स्टेटमेंट से मिलान करें। हर पेआउट की शुद्ध रकम, फ़ीस और रिफ़ंड देखें और जाँच के लिए अंतर एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Rekonsiliasi Pencairan Dana Stripe",
+        description:
+          "Bandingkan CSV pencairan dana Stripe dengan mutasi rekening bank. Periksa jumlah bersih, biaya, dan pengembalian dana per pencairan, lalu ekspor selisih untuk ditinjau.",
+      },
+      it: {
+        name: "Riconciliazione dei bonifici Stripe",
+        description:
+          "Confronta un CSV dei bonifici Stripe con l’estratto conto bancario. Controlla l’importo netto, le commissioni e i rimborsi di ogni bonifico, poi esporta le differenze da verificare.",
+      },
+      ja: {
+        name: "Stripe 入金照合",
+        description:
+          "Stripe の入金 CSV と銀行明細を比較し、入金ごとの純額、手数料、返金を確認して、差異をエクスポートします。",
+      },
+      ko: {
+        name: "Stripe 지급 대사",
+        description:
+          "Stripe 지급 CSV를 은행 거래 명세서와 비교합니다. 지급별 순액, 수수료, 환불을 확인하고 차이를 내보내 검토하세요.",
+      },
+      ms: {
+        name: "Rekonsiliasi Pindahan Stripe",
+        description:
+          "Bandingkan CSV pindahan Stripe dengan penyata bank. Semak amaun bersih, caj dan bayaran balik bagi setiap pindahan, kemudian eksport perbezaan untuk semakan.",
+      },
+      nl: {
+        name: "Stripe-uitbetalingen afstemmen",
+        description:
+          "Vergelijk een CSV met Stripe-uitbetalingen met je bankafschrift. Controleer het nettobedrag, de kosten en de terugbetalingen per uitbetaling en exporteer de verschillen.",
+      },
+      no: {
+        name: "Avstemming av Stripe-utbetalinger",
+        description:
+          "Sammenlign en CSV-fil med Stripe-utbetalinger med kontoutskriften. Sjekk nettobeløp, gebyrer og refusjoner per utbetaling, og eksporter avvik for gjennomgang.",
+      },
+      pl: {
+        name: "Uzgadnianie wypłat Stripe",
+        description:
+          "Porównaj plik CSV z wypłatami Stripe z wyciągiem bankowym. Sprawdź kwoty netto, opłaty i zwroty dla każdej wypłaty, a następnie wyeksportuj różnice do weryfikacji.",
+      },
+      pt: {
+        name: "Reconciliação de repasses Stripe",
+        description:
+          "Compare um CSV de repasses da Stripe com seu extrato bancário. Confira o valor líquido, as tarifas e os reembolsos de cada repasse e exporte as diferenças.",
+      },
+      ru: {
+        name: "Сверка выплат Stripe",
+        description:
+          "Сравните CSV с выплатами Stripe и банковскую выписку. Проверьте чистую сумму, комиссии и возвраты по каждой выплате и выгрузите расхождения для проверки.",
+      },
+      sv: {
+        name: "Avstämning av Stripe-utbetalningar",
+        description:
+          "Jämför en CSV-fil med Stripe-utbetalningar med ditt kontoutdrag. Kontrollera nettobelopp, avgifter och återbetalningar per utbetalning och exportera avvikelser.",
+      },
+      th: {
+        name: "กระทบยอดเงินโอนจาก Stripe",
+        description:
+          "เทียบ CSV เงินโอนจาก Stripe กับรายการเดินบัญชีธนาคาร ตรวจสอบยอดสุทธิ ค่าธรรมเนียม และเงินคืนของแต่ละรอบโอน แล้วส่งออกผลต่างเพื่อตรวจทาน",
+      },
+      tr: {
+        name: "Stripe Aktarım Mutabakatı",
+        description:
+          "Stripe banka aktarımlarının CSV dosyasını hesap ekstrenizle karşılaştırın. Her aktarımın net tutarını, ücretlerini ve iadelerini kontrol edip farkları dışa aktarın.",
+      },
+      vi: {
+        name: "Đối soát khoản chi trả Stripe",
+        description:
+          "Đối chiếu CSV khoản chi trả Stripe với sao kê ngân hàng. Kiểm tra số tiền thực nhận dự kiến, phí và khoản hoàn tiền của từng đợt chi trả, rồi xuất các chênh lệch để rà soát.",
+      },
+      "zh-CN": {
+        name: "Stripe 提现对账",
+        description:
+          "比较 Stripe 提现 CSV 和银行对账单，检查每笔提现的净额、手续费和退款，并导出差异以供核查。",
+      },
+      "zh-TW": {
+        name: "Stripe 撥款對帳",
+        description:
+          "比較 Stripe 撥款 CSV 與銀行對帳單，檢查每筆撥款的淨額、手續費和退款，再匯出差異供查核。",
+      },
+    },
+    relatedTools: ["csv-to-ofx-converter", "ofx-to-excel", "csv-editor"],
   },
   "subtitle-checker": {
     slug: "subtitle-checker",

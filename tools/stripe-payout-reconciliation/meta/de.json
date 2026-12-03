@@ -1,0 +1,4 @@
+{
+  "name": "Stripe-Auszahlungsabgleich",
+  "description": "Vergleichen Sie eine Stripe-Auszahlungs-CSV mit Ihrem Kontoauszug. Prüfen Sie Nettobetrag, Gebühren und Rückerstattungen je Auszahlung und exportieren Sie Abweichungen."
+}

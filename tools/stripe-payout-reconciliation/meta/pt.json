@@ -1,0 +1,4 @@
+{
+  "name": "Reconciliação de repasses Stripe",
+  "description": "Compare um CSV de repasses da Stripe com seu extrato bancário. Confira o valor líquido, as tarifas e os reembolsos de cada repasse e exporte as diferenças."
+}

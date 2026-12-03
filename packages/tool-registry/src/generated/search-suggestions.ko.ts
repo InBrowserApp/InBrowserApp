@@ -3408,6 +3408,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "storyboard-editor",
   },
   {
+    category: "finance",
+    name: "Stripe 지급 대사",
+    slug: "stripe-payout-reconciliation",
+  },
+  {
     category: "video",
     name: "자막 품질 검사기",
     slug: "subtitle-checker",

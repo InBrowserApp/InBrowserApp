@@ -1,0 +1,4 @@
+{
+  "name": "Rapprochement des virements Stripe",
+  "description": "Comparez un CSV de virements Stripe à votre relevé bancaire. Vérifiez le montant net, les frais et les remboursements de chaque virement, puis exportez les différences."
+}
