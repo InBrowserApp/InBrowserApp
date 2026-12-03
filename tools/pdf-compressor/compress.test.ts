@@ -177,6 +177,81 @@ test("leaves PDF byte ranges covered by a digital signature untouched", async ()
   expect(reencodeImage).not.toHaveBeenCalled()
 })
 
+test("keeps an already fitting PDF without recompressing images", async () => {
+  const pdf = await PDFDocument.create()
+  pdf.addPage()
+  embedImage(pdf)
+  const file = await asFile(pdf)
+  expect(await compressPdf(file, "balanced", file.size)).toEqual({
+    status: "alreadyFits",
+  })
+  expect(reencodeImage).not.toHaveBeenCalled()
+})
+
+test("stops at the first setting whose complete PDF fits and starts each pass from the original", async () => {
+  const pdf = await PDFDocument.create()
+  pdf.addPage()
+  const ref = embedImage(pdf)
+  const file = await asFile(pdf)
+  vi.mocked(reencodeImage)
+    .mockResolvedValueOnce({
+      bytes: new Uint8Array(10_000),
+      width: 195,
+      height: 95,
+    })
+    .mockResolvedValueOnce({
+      bytes: new Uint8Array(500),
+      width: 130,
+      height: 65,
+    })
+  const result = await compressPdf(file, "balanced", 2_000)
+  if (result.status !== "compressed")
+    throw new Error("Expected a compressed PDF")
+  expect(result.blob.size).toBeLessThanOrEqual(2_000)
+  expect(reencodeImage).toHaveBeenCalledTimes(2)
+  expect(vi.mocked(reencodeImage).mock.calls[0]?.[0]).toEqual(
+    new Uint8Array(20_000).fill(1)
+  )
+  expect(vi.mocked(reencodeImage).mock.calls[1]?.[0]).toEqual(
+    new Uint8Array(20_000).fill(1)
+  )
+  expect(
+    inspectImage(
+      await PDFDocument.load(await result.blob.arrayBuffer()),
+      ref
+    ).getContentsSize()
+  ).toBe(500)
+})
+
+test("returns the smallest valid attempt when none meets the limit", async () => {
+  const pdf = await PDFDocument.create()
+  pdf.addPage()
+  const ref = embedImage(pdf)
+  const file = await asFile(pdf)
+  vi.mocked(reencodeImage)
+    .mockResolvedValueOnce({
+      bytes: new Uint8Array(500),
+      width: 100,
+      height: 50,
+    })
+    .mockResolvedValueOnce({
+      bytes: new Uint8Array(600),
+      width: 100,
+      height: 50,
+    })
+  const result = await compressPdf(file, "balanced", 1)
+  if (result.status !== "compressed")
+    throw new Error("Expected a compressed PDF")
+  expect(result.blob.size).toBeGreaterThan(1)
+  expect(reencodeImage).toHaveBeenCalledTimes(5)
+  expect(
+    inspectImage(
+      await PDFDocument.load(await result.blob.arrayBuffer()),
+      ref
+    ).getContentsSize()
+  ).toBe(500)
+})
+
 test("preserves a directly embedded signature dictionary", async () => {
   const pdf = await PDFDocument.create()
   pdf.addPage()

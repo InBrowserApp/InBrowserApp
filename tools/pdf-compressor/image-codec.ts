@@ -1,6 +1,6 @@
 import { jpegForPdf } from "./jpeg"
 
-type JpegSettings = { maxSide: number; jpegQuality: number }
+export type JpegSettings = { maxSide: number; jpegQuality: number }
 
 export async function reencodeImage(
   bytes: Uint8Array,

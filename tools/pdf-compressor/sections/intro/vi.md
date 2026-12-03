@@ -3,15 +3,21 @@
 Giảm dung lượng các biểu mẫu, biên lai và báo cáo đã quét trước khi gửi email hoặc nộp qua cổng trực tuyến. Công cụ nén PDF xử lý các hình ảnh nhúng tương thích. Đây thường là phần chiếm nhiều dung lượng nhất trong tài liệu được quét.
 
 1. Chọn tệp PDF hoặc kéo thả tệp vào công cụ.
-2. Bắt đầu với mức **Cân bằng** rồi bấm **Nén PDF**.
-3. So sánh **Dung lượng ban đầu**, **Dung lượng tệp tải xuống** và **Mức giảm dung lượng**. Nếu có giới hạn dung lượng tệp đính kèm, hãy đối chiếu giới hạn đó với dung lượng tệp tải xuống.
-4. Tải xuống và mở tệp để kiểm tra chữ nhỏ, dấu đóng hoặc chữ viết tay. Bạn có thể đổi mức nén và nén lại từ tệp gốc.
+2. Chọn **Cân bằng** để nén thông thường hoặc chọn **Giới hạn dung lượng** để đặt mức tối đa, rồi bấm **Nén PDF**.
+3. So sánh **Dung lượng ban đầu**, **Dung lượng tệp tải xuống** và **Mức giảm dung lượng**. Nếu đã đặt giới hạn, hãy kiểm tra xem tệp có đáp ứng giới hạn đó không.
+4. Trong phần **Xem trước PDF**, chuyển đến các trang có chữ in nhỏ, dấu đóng hoặc chữ viết tay và phóng to để kiểm tra độ rõ. Tải PDF xuống khi bạn hài lòng với kết quả. Bạn có thể đổi tùy chọn và nén lại từ tệp gốc.
+
+## Cách nén PDF xuống 500 KB hoặc 1 MB
+
+Chọn **Giới hạn dung lượng**, rồi chọn **500 KB**, **1 MB** hoặc đặt giới hạn riêng. Ví dụ, nếu cổng nộp hồ sơ chỉ nhận tệp tối đa 750 KB, hãy chọn **Giới hạn tùy chỉnh** và nhập `750`. Công cụ dùng đơn vị thập phân, trong đó 1 KB bằng 1.000 byte và 1 MB bằng 1.000.000 byte.
+
+Công cụ thử các mức nén ảnh mạnh dần để đưa dung lượng thực tế của PDF về trong giới hạn. Nếu tệp gốc đã đáp ứng giới hạn, bạn có thể dùng ngay tệp đó. Một số tệp vẫn quá lớn sau khi nén, nhất là bản quét dài hoặc tài liệu có ảnh không thể nén lại. Kết quả hiển thị dung lượng thực tế và cho biết tệp có đáp ứng giới hạn hay không. Nếu vẫn vượt giới hạn, bạn có thể tải bản đã giảm dung lượng hoặc tách PDF nếu bên nhận chấp nhận nhiều tệp.
 
 ## Chọn mức nén PDF
 
 - **Chất lượng cao hơn** giữ rõ hơn chữ nhỏ, chi tiết trong sơ đồ và hình ảnh trong các bản quét cần in.
 - **Cân bằng** phù hợp để bắt đầu với các bản quét thông thường như biểu mẫu, hóa đơn và báo cáo.
-- **Dung lượng nhỏ nhất** giảm thêm độ phân giải và chất lượng ảnh. Nếu dùng mức này để đáp ứng giới hạn tải lên, hãy kiểm tra các chi tiết quan trọng trong tệp tải xuống.
+- **Dung lượng nhỏ nhất** giảm thêm độ phân giải và chất lượng ảnh. Hãy kiểm tra các chi tiết quan trọng trong bản xem trước trước khi tải xuống.
 
 ## Có thể tìm kiếm văn bản trong PDF sau khi nén không?
 

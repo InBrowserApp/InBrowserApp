@@ -1,4 +1,4 @@
 {
   "name": "Compresseur de PDF",
-  "description": "Compressez vos PDF numérisés ou riches en images dans votre navigateur. Le texte reste sélectionnable et vous pouvez comparer la taille des fichiers avant le téléchargement."
+  "description": "Compressez un PDF pour viser 500 ko, 1 Mo ou une autre limite. Vérifiez sa taille réelle et sa lisibilité dans l’aperçu avant de le télécharger, directement dans votre navigateur."
 }

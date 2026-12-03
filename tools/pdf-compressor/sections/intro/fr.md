@@ -3,15 +3,21 @@
 Réduisez la taille de vos formulaires, reçus et rapports numérisés avant de les envoyer par e-mail ou de les déposer sur un portail. Le Compresseur de PDF traite les images intégrées compatibles, qui occupent souvent la majeure partie d’un fichier issu d’une numérisation.
 
 1. Choisissez un PDF ou déposez-le dans l’outil.
-2. Commencez par le niveau **Équilibré** et sélectionnez **Compresser le PDF**.
-3. Comparez la **Taille d’origine**, la **Taille du fichier à télécharger** et la **Réduction de taille**. Si une limite s’applique à la pièce jointe, vérifiez la taille du fichier à télécharger.
-4. Téléchargez le fichier et ouvrez-le pour vérifier les petits caractères, les tampons ou les inscriptions manuscrites. Vous pouvez changer de niveau et compresser de nouveau le PDF d’origine.
+2. Choisissez le niveau **Équilibré** pour une compression courante ou **Limite de taille** pour fixer une taille maximale, puis sélectionnez **Compresser le PDF**.
+3. Comparez la **Taille d’origine**, la **Taille du fichier à télécharger** et la **Réduction de taille**. Si vous avez fixé une limite, vérifiez que le fichier à télécharger la respecte.
+4. Dans l’**Aperçu du PDF**, parcourez les pages et zoomez sur les petits caractères, les tampons ou les inscriptions manuscrites pour vérifier leur lisibilité. Téléchargez le PDF si le résultat vous convient. Vous pouvez modifier le réglage et compresser de nouveau le fichier d’origine.
+
+## Comment compresser un PDF à 500 ko ou 1 Mo
+
+Sélectionnez **Limite de taille**, puis choisissez **500 ko**, **1 Mo** ou une limite personnalisée. Par exemple, si un portail accepte les fichiers jusqu’à 750 ko, choisissez **Limite personnalisée** et saisissez `750`. L’outil utilise des unités décimales. Un kilooctet (ko) vaut 1 000 octets et un mégaoctet (Mo) vaut 1 000 000 d’octets.
+
+L’outil essaie des niveaux de compression d’image de plus en plus forts pour ramener le PDF sous la limite. Si le PDF d’origine la respecte déjà, vous pouvez l’utiliser tel quel. Certains PDF restent trop volumineux, notamment les longs documents numérisés ou les fichiers dont les images ne peuvent pas être recompressées. Le résultat indique la taille réelle et précise si la limite est respectée. Si le fichier reste trop volumineux, vous pouvez télécharger la copie allégée ou diviser le PDF si le destinataire accepte plusieurs fichiers.
 
 ## Choisir un niveau de compression
 
 - **Qualité supérieure** préserve davantage de détails dans les petits caractères, les schémas ou les documents numérisés à imprimer.
 - **Équilibré** convient à la plupart des formulaires, factures et rapports numérisés.
-- **Taille minimale** réduit davantage la résolution et la qualité des images. Si vous avez choisi ce niveau pour respecter une limite de taille stricte, vérifiez la lisibilité des détails importants dans le fichier téléchargé.
+- **Taille minimale** réduit davantage la résolution et la qualité des images. Vérifiez la lisibilité des détails importants dans l’aperçu avant de télécharger le fichier.
 
 ## Pourrai-je toujours rechercher du texte dans le PDF ?
 

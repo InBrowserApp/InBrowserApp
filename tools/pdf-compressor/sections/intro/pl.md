@@ -3,15 +3,21 @@
 Zmniejsz rozmiar zeskanowanych formularzy, paragonów i raportów przed wysłaniem ich e-mailem lub przesłaniem do portalu. Kompresor PDF przetwarza obsługiwane obrazy osadzone w dokumencie. W plikach ze skanera często zajmują one większość miejsca.
 
 1. Wybierz plik PDF lub przeciągnij go do narzędzia.
-2. Zacznij od poziomu **Zrównoważony** i wybierz **Kompresuj PDF**.
-3. Porównaj pola **Rozmiar oryginału**, **Rozmiar pliku do pobrania** i **Zmniejszenie rozmiaru**. Jeśli obowiązuje limit rozmiaru załącznika, sprawdź, czy plik się w nim mieści.
-4. Pobierz i otwórz plik, aby sprawdzić czytelność drobnego druku, pieczątek i odręcznych zapisów. Możesz zmienić poziom i ponownie skompresować oryginał.
+2. Wybierz poziom **Zrównoważony** do typowej kompresji lub opcję **Limit rozmiaru pliku**, aby określić maksymalny rozmiar. Następnie wybierz **Kompresuj PDF**.
+3. Porównaj pola **Rozmiar oryginału**, **Rozmiar pliku do pobrania** i **Zmniejszenie rozmiaru**. Jeśli ustawiono limit, sprawdź, czy wynik się w nim mieści.
+4. W sekcji **Podgląd PDF** przejdź do stron z drobnym drukiem, pieczątkami lub odręcznymi zapisami. Powiększ je i sprawdź, czy są czytelne. Jeśli wynik Ci odpowiada, pobierz PDF. Możesz zmienić ustawienie i ponownie skompresować oryginał.
+
+## Jak skompresować PDF do 500 KB lub 1 MB
+
+Wybierz opcję **Limit rozmiaru pliku**, a następnie **500 KB**, **1 MB** lub własny limit. Jeśli na przykład portal przyjmuje pliki do 750 KB, wybierz **Własny limit** i wpisz `750`. Narzędzie używa jednostek dziesiętnych. 1 KB to 1000 bajtów, a 1 MB to 1 000 000 bajtów.
+
+Narzędzie próbuje coraz mocniej kompresować obrazy, aby plik PDF zmieścił się w limicie. Jeśli oryginał już się mieści, możesz go użyć bez kompresji. Niektóre pliki nadal przekraczają limit, zwłaszcza wielostronicowe skany lub dokumenty z obrazami, których narzędzie nie może ponownie skompresować. Wynik pokazuje rzeczywisty rozmiar i informuje, czy plik mieści się w limicie. Jeśli limit nadal jest przekroczony, możesz pobrać mniejszą kopię lub podzielić PDF, gdy odbiorca dopuszcza przesłanie kilku plików.
 
 ## Wybierz poziom kompresji
 
 - **Wyższa jakość** zachowuje więcej szczegółów drobnego druku, diagramów i skanów przeznaczonych do wydruku.
 - Poziom **Zrównoważony** sprawdzi się na początek w przypadku skanów typowych dokumentów, takich jak formularze, faktury i raporty.
-- **Najmniejszy plik** mocniej obniża rozdzielczość i jakość obrazów. Jeśli wybierasz ten poziom ze względu na niski limit rozmiaru, sprawdź ważne szczegóły w pobranym PDF-ie.
+- **Najmniejszy plik** mocniej obniża rozdzielczość i jakość obrazów. Przed pobraniem sprawdź ważne szczegóły w podglądzie.
 
 ## Czy nadal można wyszukiwać tekst w PDF-ie?
 

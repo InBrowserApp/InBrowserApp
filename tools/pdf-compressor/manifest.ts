@@ -7,6 +7,8 @@ export const tool = defineTool({
     "pdf",
     "compress",
     "reduce file size",
+    "compress pdf to 500kb",
+    "compress pdf to 1mb",
     "scanned pdf",
     "ocr",
     "offline",

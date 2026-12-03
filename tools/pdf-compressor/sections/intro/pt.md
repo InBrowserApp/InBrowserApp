@@ -3,15 +3,21 @@
 Reduza o tamanho de formulários, recibos e relatórios digitalizados antes de enviá-los por e-mail ou anexá-los em um portal. O Compressor de PDF trabalha com as imagens compatíveis incorporadas no arquivo, que costumam ocupar a maior parte do espaço em documentos digitalizados.
 
 1. Escolha um PDF ou solte o arquivo na ferramenta.
-2. Comece com o nível **Equilibrado** e selecione **Comprimir PDF**.
-3. Compare o **Tamanho original**, o **Tamanho para download** e a **Redução de tamanho**. Se houver um limite de tamanho para o anexo, confira se o arquivo para download cabe nesse limite.
-4. Baixe e abra o arquivo para conferir letras pequenas, carimbos ou anotações manuscritas. Você pode mudar o nível e comprimir novamente o PDF original.
+2. Escolha **Equilibrado** para uma compressão geral ou **Limite de tamanho do arquivo** para definir um tamanho máximo. Em seguida, selecione **Comprimir PDF**.
+3. Compare o **Tamanho original**, o **Tamanho para download** e a **Redução de tamanho**. Se você definiu um limite, confira se o arquivo cabe nele.
+4. Na **Prévia do PDF**, vá até as páginas com letras pequenas, carimbos ou anotações manuscritas e amplie a imagem para conferir a legibilidade. Baixe o PDF quando estiver satisfeito com o resultado. Você pode mudar a configuração e comprimir o original novamente.
+
+## Como comprimir um PDF para até 500 KB ou 1 MB
+
+Selecione **Limite de tamanho do arquivo** e escolha **500 KB**, **1 MB** ou um limite personalizado. Por exemplo, se um portal aceita até 750 KB, escolha **Limite personalizado** e digite `750`. A ferramenta usa unidades decimais. Cada KB equivale a 1.000 bytes, e cada MB equivale a 1.000.000 de bytes.
+
+A ferramenta tenta níveis de compressão de imagem mais fortes para fazer o PDF caber no limite. Se o arquivo original já couber, você pode usá-lo. Alguns PDFs continuam acima do limite, sobretudo digitalizações longas e documentos com imagens que não podem ser comprimidas novamente. O resultado mostra o tamanho real do arquivo e se ele cabe no limite. Caso fique acima, você ainda pode baixar a cópia menor ou dividir o PDF, se o destinatário aceitar vários arquivos.
 
 ## Escolha um nível de compressão
 
 - **Maior qualidade** preserva mais detalhes em letras pequenas, diagramas e documentos digitalizados que você pretende imprimir.
 - **Equilibrado** é um bom ponto de partida para formulários, faturas e relatórios digitalizados.
-- **Menor arquivo** reduz ainda mais a resolução e a qualidade das imagens. Se precisar respeitar um limite de envio, confira os detalhes importantes no PDF baixado.
+- **Menor arquivo** reduz ainda mais a resolução e a qualidade das imagens. Confira os detalhes importantes na prévia antes de baixar.
 
 ## Ainda vou conseguir pesquisar o texto do PDF?
 

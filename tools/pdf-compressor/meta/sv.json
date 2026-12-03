@@ -1,4 +1,4 @@
 {
   "name": "PDF-komprimering",
-  "description": "Komprimera skannade och bildtunga PDF-filer i webbläsaren. Befintlig text går fortfarande att markera. Jämför filstorlekarna före nedladdning."
+  "description": "Komprimera PDF till en filstorlek som 500 kB eller 1 MB. Kontrollera filstorleken och förhandsvisa resultatet före nedladdning. Filen stannar i webbläsaren."
 }

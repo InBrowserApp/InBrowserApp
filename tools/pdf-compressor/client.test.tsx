@@ -4,6 +4,9 @@ import { afterEach, beforeEach, expect, test, vi } from "vitest"
 import PdfCompressor from "./client"
 import messages from "./messages/en.json"
 import type { CompressionResult } from "./protocol"
+import { PdfPreview } from "./preview"
+
+vi.mock("./preview", () => ({ PdfPreview: vi.fn(() => null) }))
 
 class MockWorker {
   static instances: MockWorker[] = []
@@ -131,4 +134,63 @@ test("rejects multiple dropped files and retains the current input on failure", 
   pick(new File(["new"], "other.pdf"))
   deliver(start(), { status: "signed" })
   expect(screen.getByText(messages.signed)).toBeTruthy()
+})
+
+test("compares exact target bytes and previews the file offered for download", () => {
+  renderTool()
+  const file = new File([new Uint8Array(650_000)], "scan.pdf")
+  pick(file)
+  fireEvent.click(screen.getByRole("radio", { name: /File size limit/ }))
+  const worker = start()
+  expect(worker.postMessage).toHaveBeenCalledWith({
+    file,
+    level: "balanced",
+    targetBytes: 500_000,
+  })
+
+  const blob = new Blob([new Uint8Array(500_001)])
+  deliver(worker, { status: "compressed", blob })
+  expect(screen.getByText("Still over the 500 kB limit")).toBeTruthy()
+  expect(screen.getByText("(500,001 byte)")).toBeTruthy()
+  expect(screen.getByRole("link", { name: messages.download })).toBeTruthy()
+  expect(vi.mocked(PdfPreview).mock.lastCall?.[0]).toEqual({
+    file: blob,
+    messages: messages.preview,
+  })
+
+  fireEvent.change(screen.getByLabelText(messages.maximumSize), {
+    target: { value: "1000000" },
+  })
+  expect(screen.queryByText("Still over the 500 kB limit")).toBeNull()
+  deliver(start(), { status: "alreadyFits" })
+  expect(screen.getByText("Within the 1 MB limit")).toBeTruthy()
+  expect(screen.getByText(messages.alreadyFits)).toBeTruthy()
+  expect(
+    screen.getByRole("link", { name: messages.downloadOriginal })
+  ).toBeTruthy()
+})
+
+test("accepts a custom whole number of kilobytes and keeps the selected PDF", () => {
+  renderTool()
+  const file = new File([new Uint8Array(1_300_000)], "scan.pdf")
+  pick(file)
+  fireEvent.click(screen.getByRole("radio", { name: /File size limit/ }))
+  fireEvent.change(screen.getByLabelText(messages.maximumSize), {
+    target: { value: "custom" },
+  })
+  const input = screen.getByRole("spinbutton", { name: messages.customSizeKb })
+  const submit = screen.getByRole("button", { name: messages.compress })
+  expect(submit).toHaveProperty("disabled", true)
+  fireEvent.change(input, { target: { value: "-1" } })
+  expect(screen.getByText(messages.invalidLimit)).toBeTruthy()
+  expect(submit).toHaveProperty("disabled", true)
+  fireEvent.change(input, { target: { value: "1001" } })
+  const worker = start()
+  expect(worker.postMessage).toHaveBeenCalledWith({
+    file,
+    level: "balanced",
+    targetBytes: 1_001_000,
+  })
+  deliver(worker, { status: "noSavings" })
+  expect(screen.getByText("Still over the 1.001 MB limit")).toBeTruthy()
 })

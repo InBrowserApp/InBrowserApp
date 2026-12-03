@@ -3,15 +3,21 @@
 Verklein gescande formulieren, bonnetjes en rapporten voordat je ze mailt of uploadt naar een portaal. De tool comprimeert geschikte afbeeldingen in de PDF. Bij gescande documenten nemen die vaak de meeste ruimte in.
 
 1. Kies een PDF of sleep het bestand naar de tool.
-2. Begin met **Gebalanceerd** en kies **PDF comprimeren**.
-3. Vergelijk de **Oorspronkelijke grootte**, **Downloadgrootte** en **Bespaarde ruimte**. Geldt er een limiet voor bijlagen? Controleer of de download daarbinnen valt.
-4. Download en open het bestand om kleine letters, stempels en handgeschreven tekst te controleren. Je kunt daarna een ander niveau kiezen en het origineel opnieuw comprimeren.
+2. Kies **Gebalanceerd** voor gewone compressie of **Limiet voor bestandsgrootte** om een maximum in te stellen. Kies daarna **PDF comprimeren**.
+3. Bekijk de **Oorspronkelijke grootte**, **Downloadgrootte** en **Bespaarde ruimte**. Als je een limiet hebt ingesteld, zie je of de download daarbinnen valt.
+4. Ga in **PDF-voorbeeld** naar pagina’s met kleine letters, stempels of handgeschreven tekst en zoom in om de leesbaarheid te controleren. Download de PDF als je tevreden bent. Je kunt een andere instelling kiezen en het origineel opnieuw comprimeren.
+
+## Een PDF comprimeren tot 500 KB of 1 MB
+
+Selecteer **Limiet voor bestandsgrootte** en kies **500 KB**, **1 MB** of een eigen limiet. Accepteert een portaal bijvoorbeeld bestanden van maximaal 750 KB? Kies **Eigen limiet** en vul `750` in. De tool rekent met decimale eenheden. 1 KB is 1.000 bytes en 1 MB is 1.000.000 bytes.
+
+De tool comprimeert afbeeldingen steeds sterker totdat de PDF binnen de limiet valt of de sterkste compressie is geprobeerd. Past het origineel al binnen de limiet, dan kun je dat gebruiken. Vooral lange scans en PDF’s met afbeeldingen die de tool niet kan comprimeren, blijven soms te groot. Bij het resultaat zie je de werkelijke grootte en of die binnen de limiet valt. Is het bestand nog te groot? Dan kun je de kleinere kopie alsnog downloaden of de PDF splitsen als de ontvanger meerdere bestanden accepteert.
 
 ## Een compressieniveau kiezen
 
 - **Hogere kwaliteit** behoudt meer details in kleine letters, diagrammen en scans die je wilt afdrukken.
 - **Gebalanceerd** is een goed begin voor gewone scans, zoals formulieren, facturen en rapporten.
-- **Kleinste bestand** verlaagt de resolutie en kwaliteit van afbeeldingen verder. Controleer de belangrijke details in de gedownloade PDF als je dit niveau kiest vanwege een strikte uploadlimiet.
+- **Kleinste bestand** verlaagt de resolutie en kwaliteit van afbeeldingen verder. Controleer belangrijke details in het voorbeeld voordat je het bestand downloadt.
 
 ## Blijft de tekst in de PDF doorzoekbaar?
 

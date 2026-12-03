@@ -1,4 +1,4 @@
 {
   "name": "PDF Sıkıştırıcı",
-  "description": "Taranmış ve bol görselli PDF'leri tarayıcınızda sıkıştırın. Mevcut metin seçilebilir kalır. İndirmeden önce dosya boyutlarını karşılaştırın."
+  "description": "PDF dosyalarını 500 KB veya 1 MB gibi bir hedef boyuta sıkıştırın. İndirmeden önce gerçek boyutu ve önizlemeyi kontrol edin. PDF'niz tarayıcınızda kalır."
 }

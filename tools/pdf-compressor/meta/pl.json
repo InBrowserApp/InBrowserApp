@@ -1,4 +1,4 @@
 {
   "name": "Kompresor PDF",
-  "description": "Kompresuj zeskanowane pliki PDF i dokumenty z wieloma obrazami w przeglądarce. Zachowaj możliwość zaznaczania tekstu i porównaj rozmiary przed pobraniem."
+  "description": "Kompresuj PDF do wybranego rozmiaru, np. 500 KB lub 1 MB. Sprawdź rzeczywisty rozmiar i podgląd przed pobraniem. Plik PDF pozostaje w przeglądarce."
 }

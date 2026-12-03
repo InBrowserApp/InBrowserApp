@@ -3,15 +3,21 @@
 Verkleinere gescannte Formulare, Belege und Berichte, bevor du sie per E-Mail versendest oder in ein Portal hochlädst. Der PDF-Kompressor verkleinert unterstützte eingebettete Bilder. Bei gescannten Dokumenten machen diese Bilder oft den größten Teil der Dateigröße aus.
 
 1. Wähle eine PDF-Datei aus oder ziehe sie in den Auswahlbereich.
-2. Beginne mit **Ausgewogen** und wähle **PDF komprimieren**.
-3. Vergleiche **Originalgröße**, **Downloadgröße** und **Größenersparnis**. Gibt es eine Größenbegrenzung für Anhänge, prüfe die Downloadgröße dagegen.
-4. Lade die Datei herunter und prüfe beim Öffnen das Kleingedruckte, Stempel und handschriftliche Einträge. Du kannst eine andere Stufe wählen und das Original erneut komprimieren.
+2. Wähle **Ausgewogen** für alltägliche Dateien oder **Größenlimit**, um eine Obergrenze festzulegen. Wähle dann **PDF komprimieren**.
+3. Vergleiche **Originalgröße**, **Downloadgröße** und **Größenersparnis**. Wenn du ein Limit gewählt hast, prüfe, ob die Downloadgröße im Rahmen liegt.
+4. Blättere in der **PDF-Vorschau** zu Seiten mit Kleingedrucktem, Stempeln oder handschriftlichen Einträgen. Vergrößere die Ansicht, um die Lesbarkeit zu prüfen. Wenn du zufrieden bist, lade die PDF herunter. Du kannst die Einstellung ändern und das Original erneut komprimieren.
+
+## Eine PDF auf 500 KB oder 1 MB komprimieren
+
+Wähle **Größenlimit** und stelle **500 KB**, **1 MB** oder ein eigenes Limit ein. Akzeptiert ein Portal beispielsweise höchstens 750 KB, wähle **Eigenes Limit** und gib `750` ein. Das Tool rechnet mit Dezimaleinheiten. 1 KB entspricht 1.000 Byte und 1 MB entspricht 1.000.000 Byte.
+
+Das Tool komprimiert die Bilder schrittweise stärker, bis die PDF das Limit einhält. Passt deine Datei bereits, kannst du das Original verwenden. Manche PDFs bleiben auch nach dem Komprimieren zu groß. Das betrifft vor allem lange Scans oder Dokumente mit Bildern, die sich nicht erneut komprimieren lassen. Das Ergebnis zeigt die tatsächliche Dateigröße und ob sie das Limit einhält. Liegt sie weiterhin darüber, kannst du die kleinere Kopie trotzdem herunterladen oder die PDF aufteilen, sofern der Empfänger mehrere Dateien akzeptiert.
 
 ## Die passende Komprimierungsstufe wählen
 
 - **Höhere Qualität** erhält mehr Details in Kleingedrucktem, Diagrammen und Scans, die du ausdrucken möchtest.
 - **Ausgewogen** eignet sich als Ausgangspunkt für typische Scans wie Formulare, Rechnungen und Berichte.
-- **Kleinste Datei** senkt die Bildauflösung und die Bildqualität stärker. Prüfe wichtige Details in der heruntergeladenen PDF, wenn du eine strenge Uploadgrenze einhalten musst.
+- **Kleinste Datei** senkt die Bildauflösung und die Bildqualität stärker. Prüfe wichtige Details in der Vorschau vor dem Download.
 
 ## Bleibt der Text in der PDF durchsuchbar?
 

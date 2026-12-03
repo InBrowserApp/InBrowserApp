@@ -3,15 +3,21 @@
 Riduci il peso di moduli, ricevute e relazioni scansionati prima di inviarli via email o caricarli su un portale. Comprimi PDF agisce sulle immagini compatibili incorporate nel documento, che spesso occupano gran parte dello spazio in un PDF ottenuto da uno scanner.
 
 1. Scegli un PDF o trascinalo nell’area di selezione.
-2. Inizia con **Bilanciata** e seleziona **Comprimi PDF**.
-3. Confronta **Dimensioni originali**, **Dimensioni del download** e **Riduzione delle dimensioni**. Se hai un limite per gli allegati, verifica che il download lo rispetti.
-4. Scarica e apri il file per controllare caratteri piccoli, timbri e annotazioni a mano. Puoi cambiare livello e comprimere di nuovo l’originale.
+2. Scegli **Bilanciata** per la compressione standard oppure **Limite di dimensione** per indicare una dimensione massima. Poi seleziona **Comprimi PDF**.
+3. Confronta **Dimensioni originali**, **Dimensioni del download** e **Riduzione delle dimensioni**. Se hai impostato un limite, verifica che il file da scaricare lo rispetti.
+4. Nell’**Anteprima del PDF**, vai alle pagine con caratteri piccoli, timbri o annotazioni a mano e ingrandiscile per verificare che siano leggibili. Scarica il PDF se il risultato ti soddisfa. Puoi cambiare l’impostazione e comprimere di nuovo l’originale.
+
+## Come comprimere un PDF a 500 KB o 1 MB
+
+Seleziona **Limite di dimensione** e scegli **500 KB**, **1 MB** o un limite personalizzato. Se, ad esempio, un portale accetta file fino a 750 KB, scegli **Limite personalizzato** e inserisci `750`. Lo strumento usa unità decimali. 1 KB equivale a 1.000 byte e 1 MB a 1.000.000 di byte.
+
+Lo strumento comprime le immagini progressivamente, verificando ogni volta la dimensione effettiva del PDF. Se il file rientra già nel limite, puoi usare l’originale. Alcuni PDF rimangono sopra il limite anche dopo la compressione, in particolare le scansioni di molte pagine o i documenti con immagini che non si possono ricomprimere. Il risultato indica la dimensione effettiva e se il file rientra nel limite. Se il limite viene ancora superato, puoi scaricare la copia più leggera o dividere il PDF se il destinatario accetta più file.
 
 ## Scegli il livello di compressione
 
 - **Qualità più alta** conserva più dettagli nei testi in caratteri piccoli, nei diagrammi e nelle scansioni da stampare.
 - **Bilanciata** è un buon punto di partenza per scansioni comuni come moduli, fatture e relazioni.
-- Con **Dimensioni minime**, riduci ulteriormente la risoluzione e la qualità delle immagini. Se scegli questo livello per rispettare un limite di caricamento, controlla i dettagli importanti nel PDF scaricato.
+- Con **Dimensioni minime**, riduci ulteriormente la risoluzione e la qualità delle immagini. Controlla i dettagli importanti nell’anteprima prima di scaricare il file.
 
 ## Il testo del PDF rimane ricercabile?
 

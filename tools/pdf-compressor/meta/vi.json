@@ -1,4 +1,4 @@
 {
   "name": "Nén PDF",
-  "description": "Nén bản quét và PDF có nhiều hình ảnh ngay trong trình duyệt. Giữ văn bản có thể chọn và so sánh dung lượng trước khi tải xuống."
+  "description": "Nén PDF theo giới hạn dung lượng như 500 KB hoặc 1 MB. Kiểm tra dung lượng thực tế và xem trước kết quả trước khi tải xuống, ngay trong trình duyệt."
 }
