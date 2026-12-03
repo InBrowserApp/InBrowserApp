@@ -1,9 +1,9 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "misc",
+  category: "science",
   icon: "activity",
-  relatedGroups: ["chemistry"],
+  relatedGroups: ["crystallography"],
   relatedTools: ["crystal-unit-cell-viewer", "csv-editor"],
   tags: [
     "XRD",

@@ -68,7 +68,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "abc-notation-to-pdf-converter",
   },
   {
-    category: "misc",
+    category: "science",
     name: "酸碱滴定曲线模拟器",
     slug: "acid-base-titration-curve",
   },
@@ -78,17 +78,17 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "adler32-hash-text-or-file",
   },
   {
-    category: "web",
+    category: "crypto",
     name: "AES 解密器",
     slug: "aes-decryptor",
   },
   {
-    category: "web",
+    category: "crypto",
     name: "AES 加密器",
     slug: "aes-encryptor",
   },
   {
-    category: "web",
+    category: "crypto",
     name: "age 文件加密与解密",
     slug: "age-file-encryption",
   },
@@ -288,7 +288,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "base58-decoder",
   },
   {
-    category: "crypto",
+    category: "web",
     name: "Base58 编码器",
     slug: "base58-encoder",
   },
@@ -318,7 +318,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "basic-auth-generator",
   },
   {
-    category: "misc",
+    category: "games",
     name: "篮球战术板",
     slug: "basketball-tactics-board",
   },
@@ -348,7 +348,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bibliography-converter",
   },
   {
-    category: "text",
+    category: "finance",
     name: "BIC/SWIFT 验证器",
     slug: "bic-swift-validator",
   },
@@ -358,7 +358,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bilingual-subtitle-merger",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "AA 分账计算器",
     slug: "bill-splitter",
   },
@@ -428,7 +428,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpmn-viewer",
   },
   {
-    category: "misc",
+    category: "games",
     name: "桥牌牌例编辑器",
     slug: "bridge-hand-editor",
   },
@@ -463,7 +463,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "caj-viewer",
   },
   {
-    category: "misc",
+    category: "image",
     name: "摄像头",
     slug: "camera",
   },
@@ -528,27 +528,27 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
-    category: "misc",
+    category: "science",
     name: "化学方程式配平器",
     slug: "chemical-equation-balancer",
   },
   {
-    category: "text",
+    category: "science",
     name: "化学式与方程式编辑器",
     slug: "chemical-equation-editor",
   },
   {
-    category: "misc",
+    category: "science",
     name: "化学结构式编辑器",
     slug: "chemical-structure-editor",
   },
   {
-    category: "diagram",
+    category: "science",
     name: "化学实验装置图绘制工具",
     slug: "chemistry-lab-diagram-maker",
   },
   {
-    category: "misc",
+    category: "games",
     name: "国际象棋棋盘编辑器（FEN / PGN）",
     slug: "chess-board-editor",
   },
@@ -578,7 +578,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chinese-to-pinyin",
   },
   {
-    category: "misc",
+    category: "math",
     name: "数字 ↔ 中文大写数字转换器",
     slug: "chinese-uppercase-number-converter",
   },
@@ -673,7 +673,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "compare-word-documents",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "复利计算器",
     slug: "compound-interest-calculator",
   },
@@ -693,7 +693,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "create-fillable-pdf",
   },
   {
-    category: "text",
+    category: "finance",
     name: "信用卡号验证器",
     slug: "credit-card-validator",
   },
@@ -718,7 +718,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cross-stitch-pattern-maker",
   },
   {
-    category: "misc",
+    category: "science",
     name: "立方晶胞查看器",
     slug: "crystal-unit-cell-viewer",
   },
@@ -833,7 +833,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dc-circuit-lab",
   },
   {
-    category: "misc",
+    category: "device",
     name: "屏幕坏点测试",
     slug: "dead-pixel-test",
   },
@@ -848,7 +848,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
-    category: "misc",
+    category: "device",
     name: "设备信息",
     slug: "device-information",
   },
@@ -863,7 +863,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "djvu-to-pdf-converter",
   },
   {
-    category: "document",
+    category: "ebook",
     name: "DjVu 查看器",
     slug: "djvu-viewer",
   },
@@ -983,7 +983,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dxf-viewer",
   },
   {
-    category: "misc",
+    category: "math",
     name: "几何画板",
     slug: "dynamic-geometry",
   },
@@ -998,7 +998,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ebook-text-html-export",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "电费计算器",
     slug: "electricity-cost-calculator",
   },
@@ -1073,12 +1073,12 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "epub-to-word-converter",
   },
   {
-    category: "document",
+    category: "ebook",
     name: "EPUB 格式检查",
     slug: "epub-validator",
   },
   {
-    category: "text",
+    category: "math",
     name: "在线公式编辑器",
     slug: "equation-editor",
   },
@@ -1088,7 +1088,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "er-diagram-editor",
   },
   {
-    category: "text",
+    category: "finance",
     name: "欧盟 VAT 号码校验器",
     slug: "eu-vat-number-validator",
   },
@@ -1203,7 +1203,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "font-to-woff2",
   },
   {
-    category: "misc",
+    category: "games",
     name: "足球战术板",
     slug: "football-tactics-board",
   },
@@ -1213,7 +1213,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fourier-waveform-synthesizer",
   },
   {
-    category: "misc",
+    category: "math",
     name: "分数计算器",
     slug: "fraction-calculator",
   },
@@ -1223,7 +1223,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuse-bead-pattern-maker",
   },
   {
-    category: "misc",
+    category: "device",
     name: "游戏手柄测试器",
     slug: "gamepad-tester",
   },
@@ -1338,12 +1338,12 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gltf-viewer",
   },
   {
-    category: "misc",
+    category: "games",
     name: "围棋棋谱编辑器（SGF）",
     slug: "go-sgf-editor",
   },
   {
-    category: "web",
+    category: "device",
     name: "GPU 信息",
     slug: "gpu-information",
   },
@@ -1393,7 +1393,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "毛利率与加价率计算器",
     slug: "gross-margin-markup-calculator",
   },
@@ -1498,7 +1498,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hwp-viewer",
   },
   {
-    category: "text",
+    category: "finance",
     name: "IBAN 验证器",
     slug: "iban-validator",
   },
@@ -1668,7 +1668,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "imei-validator",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "商业账单与收据生成器",
     slug: "invoice-receipt-generator",
   },
@@ -1878,7 +1878,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "keccak-hash-text-or-file",
   },
   {
-    category: "misc",
+    category: "device",
     name: "键盘测试器",
     slug: "keyboard-tester",
   },
@@ -1928,7 +1928,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "latex-previewer",
   },
   {
-    category: "text",
+    category: "math",
     name: "LaTeX 公式转 MathML",
     slug: "latex-to-mathml-converter",
   },
@@ -1948,7 +1948,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "line-animated-sticker-checker",
   },
   {
-    category: "misc",
+    category: "math",
     name: "线性回归计算器",
     slug: "linear-regression-calculator",
   },
@@ -1958,7 +1958,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "贷款还款计算器",
     slug: "loan-amortization-calculator",
   },
@@ -2028,7 +2028,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mailing-label-printer",
   },
   {
-    category: "document",
+    category: "ebook",
     name: "Markdown 和 HTML 转 EPUB",
     slug: "markdown-html-to-epub-converter",
   },
@@ -2068,7 +2068,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "markdown-toc-generator",
   },
   {
-    category: "misc",
+    category: "math",
     name: "矩阵计算器",
     slug: "matrix-calculator",
   },
@@ -2248,27 +2248,27 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mobi-to-pdf-converter",
   },
   {
-    category: "misc",
+    category: "science",
     name: "摩尔质量计算器",
     slug: "molar-mass-calculator",
   },
   {
-    category: "misc",
+    category: "science",
     name: "分子结构查看器",
     slug: "molecular-structure-viewer",
   },
   {
-    category: "misc",
+    category: "device",
     name: "显示器色阶测试",
     slug: "monitor-gradient-test",
   },
   {
-    category: "misc",
+    category: "text",
     name: "摩尔斯电码转换器",
     slug: "morse-code-converter",
   },
   {
-    category: "misc",
+    category: "device",
     name: "鼠标测试器",
     slug: "mouse-tester",
   },
@@ -2293,7 +2293,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "msg-emlx-to-eml-converter",
   },
   {
-    category: "misc",
+    category: "device",
     name: "触摸屏与多点触控测试",
     slug: "multitouch-test",
   },
@@ -2373,7 +2373,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
-    category: "web",
+    category: "math",
     name: "进制转换器",
     slug: "number-base-converter",
   },
@@ -2468,7 +2468,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "opml-editor",
   },
   {
-    category: "misc",
+    category: "science",
     name: "轨道方框图练习",
     slug: "orbital-diagram-practice",
   },
@@ -2483,7 +2483,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "parquet-viewer",
   },
   {
-    category: "text",
+    category: "crypto",
     name: "密码强度检测",
     slug: "password-strength-checker",
   },
@@ -2603,12 +2603,12 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
-    category: "misc",
+    category: "math",
     name: "百分比变化计算器",
     slug: "percentage-change-calculator",
   },
   {
-    category: "misc",
+    category: "science",
     name: "交互式元素周期表",
     slug: "periodic-table",
   },
@@ -2738,7 +2738,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printer-test-page-generator",
   },
   {
-    category: "misc",
+    category: "math",
     name: "概率分布计算器",
     slug: "probability-distribution-calculator",
   },
@@ -2843,7 +2843,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
-    category: "diagram",
+    category: "science",
     name: "几何光学模拟器",
     slug: "ray-optics-simulator",
   },
@@ -2853,7 +2853,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rc-rlc-bode-plot",
   },
   {
-    category: "misc",
+    category: "device",
     name: "屏幕刷新率测试",
     slug: "refresh-rate-test",
   },
@@ -2918,7 +2918,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "robots-txt-generator",
   },
   {
-    category: "misc",
+    category: "math",
     name: "罗马数字 ↔ 阿拉伯数字转换器",
     slug: "roman-numeral-converter",
   },
@@ -2928,7 +2928,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "room-mode-calculator",
   },
   {
-    category: "web",
+    category: "crypto",
     name: "ROT 密码加密 & 解密",
     slug: "rot-cipher",
   },
@@ -2953,7 +2953,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rtf-viewer",
   },
   {
-    category: "misc",
+    category: "games",
     name: "三阶魔方公式动画演示",
     slug: "rubiks-cube-algorithm-animator",
   },
@@ -2968,7 +2968,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "safetensors-viewer",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "含税与不含税价格计算器",
     slug: "sales-tax-calculator",
   },
@@ -2978,7 +2978,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "screen-recorder",
   },
   {
-    category: "misc",
+    category: "device",
     name: "屏幕尺寸与 PPI 计算器",
     slug: "screen-size-ppi-calculator",
   },
@@ -3093,7 +3093,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sign-pdf",
   },
   {
-    category: "misc",
+    category: "math",
     name: "有效数字计算器",
     slug: "significant-figures-calculator",
   },
@@ -3123,7 +3123,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sm3-hash-text-or-file",
   },
   {
-    category: "misc",
+    category: "science",
     name: "溶液浓度与稀释计算器",
     slug: "solution-concentration-calculator",
   },
@@ -3173,7 +3173,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ssh-public-key-fingerprint",
   },
   {
-    category: "misc",
+    category: "math",
     name: "标准差和百分位数计算器",
     slug: "standard-deviation-percentile-calculator",
   },
@@ -3258,7 +3258,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
-    category: "misc",
+    category: "math",
     name: "调查样本量计算器",
     slug: "survey-sample-size-calculator",
   },
@@ -3343,7 +3343,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-statistics",
   },
   {
-    category: "music",
+    category: "audio",
     name: "TextGrid 编辑器",
     slug: "textgrid-editor",
   },
@@ -3408,7 +3408,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
-    category: "misc",
+    category: "games",
     name: "比赛对阵表与赛程生成器",
     slug: "tournament-bracket-scheduler",
   },
@@ -3453,12 +3453,12 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "unicode-punycode-converter",
   },
   {
-    category: "web",
+    category: "math",
     name: "单位换算器",
     slug: "unit-converter",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "商品单价比较计算器",
     slug: "unit-price-calculator",
   },
@@ -3673,7 +3673,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vlsm-calculator",
   },
   {
-    category: "misc",
+    category: "games",
     name: "排球轮转站位图",
     slug: "volleyball-rotation-diagram",
   },
@@ -3693,7 +3693,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "webcam-test",
   },
   {
-    category: "misc",
+    category: "diagram",
     name: "婚礼座位表制作工具",
     slug: "wedding-seating-chart-maker",
   },
@@ -3743,7 +3743,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "x509-certificate-chain-analyzer",
   },
   {
-    category: "misc",
+    category: "games",
     name: "中国象棋棋盘编辑器",
     slug: "xiangqi-board-editor",
   },
@@ -3778,7 +3778,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xpath-tester",
   },
   {
-    category: "misc",
+    category: "science",
     name: "X 射线衍射图谱标注工具",
     slug: "xrd-pattern-annotator",
   },

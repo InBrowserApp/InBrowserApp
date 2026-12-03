@@ -1,9 +1,9 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "text",
+  category: "crypto",
   relatedGroups: ["secure-credentials"],
-  relatedTools: ["random-password-generator", "bip39-mnemonic-generator"],
+  relatedTools: ["random-password-generator"],
   icon: "lock",
   tags: ["password", "security", "strength", "validator"],
 })

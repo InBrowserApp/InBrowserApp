@@ -1,7 +1,7 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "web",
+  category: "crypto",
   icon: "lock",
   tags: [
     "age",
@@ -14,9 +14,5 @@ export const tool = defineTool({
     "scrypt",
     "offline",
   ],
-  relatedTools: [
-    "aes-encryptor",
-    "aes-decryptor",
-    "openpgp-signature-verifier",
-  ],
+  relatedTools: ["aes-encryptor", "aes-decryptor"],
 })

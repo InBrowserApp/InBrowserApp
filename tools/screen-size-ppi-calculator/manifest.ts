@@ -1,9 +1,10 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "misc",
+  category: "device",
+  secondaryCategories: ["math"],
   relatedGroups: ["display-tests"],
-  relatedTools: ["device-information", "unit-converter"],
+  relatedTools: ["refresh-rate-test", "unit-converter"],
   icon: "monitor",
   tags: [
     "screen size",

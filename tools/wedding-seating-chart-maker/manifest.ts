@@ -1,7 +1,7 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "misc",
+  category: "diagram",
   icon: "layout-grid",
   relatedTools: ["csv-editor", "csv-to-xlsx-converter", "ical-event-generator"],
   tags: [

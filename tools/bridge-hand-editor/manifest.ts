@@ -1,7 +1,7 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "misc",
+  category: "games",
   icon: "spade",
   tags: [
     "contract bridge",
@@ -11,5 +11,5 @@ export const tool = defineTool({
     "PBN",
     "high-card points",
   ],
-  relatedGroups: ["board-game-editors"],
+  relatedGroups: ["game-position-editors"],
 })

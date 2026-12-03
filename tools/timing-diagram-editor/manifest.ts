@@ -2,6 +2,7 @@ import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
   category: "developer",
+  secondaryCategories: ["science"],
   icon: "audio-lines",
   tags: [
     "digital timing",
@@ -11,6 +12,6 @@ export const tool = defineTool({
     "WaveJSON",
     "SVG",
   ],
-  relatedGroups: ["electronics-design"],
+  relatedGroups: ["digital-logic"],
   relatedTools: ["logic-circuit-simulator"],
 })

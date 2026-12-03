@@ -68,7 +68,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "abc-notation-to-pdf-converter",
   },
   {
-    category: "misc",
+    category: "science",
     name: "Asit-Baz Titrasyon Eğrisi Simülatörü",
     slug: "acid-base-titration-curve",
   },
@@ -78,17 +78,17 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "adler32-hash-text-or-file",
   },
   {
-    category: "web",
+    category: "crypto",
     name: "AES Şifre Çözücü",
     slug: "aes-decryptor",
   },
   {
-    category: "web",
+    category: "crypto",
     name: "AES Şifreleyici",
     slug: "aes-encryptor",
   },
   {
-    category: "web",
+    category: "crypto",
     name: "age Dosya Şifreleme ve Şifre Çözme",
     slug: "age-file-encryption",
   },
@@ -288,7 +288,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "base58-decoder",
   },
   {
-    category: "crypto",
+    category: "web",
     name: "Base58 Kodlayıcı",
     slug: "base58-encoder",
   },
@@ -318,7 +318,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "basic-auth-generator",
   },
   {
-    category: "misc",
+    category: "games",
     name: "Basketbol Taktik Tahtası",
     slug: "basketball-tactics-board",
   },
@@ -348,7 +348,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bibliography-converter",
   },
   {
-    category: "text",
+    category: "finance",
     name: "BIC/SWIFT Doğrulayıcı",
     slug: "bic-swift-validator",
   },
@@ -358,7 +358,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bilingual-subtitle-merger",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "Hesap Bölüştürme Aracı",
     slug: "bill-splitter",
   },
@@ -428,7 +428,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpmn-viewer",
   },
   {
-    category: "misc",
+    category: "games",
     name: "Briç Eli Düzenleyicisi",
     slug: "bridge-hand-editor",
   },
@@ -463,7 +463,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "caj-viewer",
   },
   {
-    category: "misc",
+    category: "image",
     name: "Kamera",
     slug: "camera",
   },
@@ -528,27 +528,27 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
-    category: "misc",
+    category: "science",
     name: "Kimyasal denklemleri denkleştirme",
     slug: "chemical-equation-balancer",
   },
   {
-    category: "text",
+    category: "science",
     name: "Kimyasal Formül ve Denklem Düzenleyici",
     slug: "chemical-equation-editor",
   },
   {
-    category: "misc",
+    category: "science",
     name: "Kimyasal Yapı Editörü",
     slug: "chemical-structure-editor",
   },
   {
-    category: "diagram",
+    category: "science",
     name: "Kimya Deney Düzeneği Çizim Aracı",
     slug: "chemistry-lab-diagram-maker",
   },
   {
-    category: "misc",
+    category: "games",
     name: "Satranç Tahtası Düzenleyicisi (FEN ve PGN)",
     slug: "chess-board-editor",
   },
@@ -578,7 +578,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chinese-to-pinyin",
   },
   {
-    category: "misc",
+    category: "math",
     name: "Sayı ↔ Çince Finansal Yazım Dönüştürücü",
     slug: "chinese-uppercase-number-converter",
   },
@@ -673,7 +673,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "compare-word-documents",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "Bileşik Faiz Hesaplayıcı",
     slug: "compound-interest-calculator",
   },
@@ -693,7 +693,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "create-fillable-pdf",
   },
   {
-    category: "text",
+    category: "finance",
     name: "Kredi Kartı Doğrulayıcı",
     slug: "credit-card-validator",
   },
@@ -718,7 +718,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cross-stitch-pattern-maker",
   },
   {
-    category: "misc",
+    category: "science",
     name: "Kübik Kristal Birim Hücre Görüntüleyici",
     slug: "crystal-unit-cell-viewer",
   },
@@ -833,7 +833,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dc-circuit-lab",
   },
   {
-    category: "misc",
+    category: "device",
     name: "Ölü Piksel Testi",
     slug: "dead-pixel-test",
   },
@@ -848,7 +848,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
-    category: "misc",
+    category: "device",
     name: "Cihaz Bilgileri",
     slug: "device-information",
   },
@@ -863,7 +863,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "djvu-to-pdf-converter",
   },
   {
-    category: "document",
+    category: "ebook",
     name: "DjVu Görüntüleyici",
     slug: "djvu-viewer",
   },
@@ -983,7 +983,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dxf-viewer",
   },
   {
-    category: "misc",
+    category: "math",
     name: "Geometri Çizim Tahtası",
     slug: "dynamic-geometry",
   },
@@ -998,7 +998,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ebook-text-html-export",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "Elektrik Maliyeti Hesaplayıcı",
     slug: "electricity-cost-calculator",
   },
@@ -1073,12 +1073,12 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "epub-to-word-converter",
   },
   {
-    category: "document",
+    category: "ebook",
     name: "EPUB Doğrulayıcı",
     slug: "epub-validator",
   },
   {
-    category: "text",
+    category: "math",
     name: "Çevrimiçi Denklem Düzenleyicisi",
     slug: "equation-editor",
   },
@@ -1088,7 +1088,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "er-diagram-editor",
   },
   {
-    category: "text",
+    category: "finance",
     name: "AB KDV Numarası Doğrulayıcı",
     slug: "eu-vat-number-validator",
   },
@@ -1203,7 +1203,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "font-to-woff2",
   },
   {
-    category: "misc",
+    category: "games",
     name: "Futbol Taktik Tahtası",
     slug: "football-tactics-board",
   },
@@ -1213,7 +1213,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fourier-waveform-synthesizer",
   },
   {
-    category: "misc",
+    category: "math",
     name: "Kesir Hesaplayıcı",
     slug: "fraction-calculator",
   },
@@ -1223,7 +1223,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuse-bead-pattern-maker",
   },
   {
-    category: "misc",
+    category: "device",
     name: "Oyun Kumandası Testi",
     slug: "gamepad-tester",
   },
@@ -1338,12 +1338,12 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gltf-viewer",
   },
   {
-    category: "misc",
+    category: "games",
     name: "Go SGF Düzenleyicisi",
     slug: "go-sgf-editor",
   },
   {
-    category: "web",
+    category: "device",
     name: "GPU Bilgileri",
     slug: "gpu-information",
   },
@@ -1393,7 +1393,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "Brüt Kâr Marjı ve Markup Hesaplayıcı",
     slug: "gross-margin-markup-calculator",
   },
@@ -1498,7 +1498,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hwp-viewer",
   },
   {
-    category: "text",
+    category: "finance",
     name: "IBAN Doğrulayıcı",
     slug: "iban-validator",
   },
@@ -1668,7 +1668,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "imei-validator",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "Fatura ve Ödeme Makbuzu Oluşturucu",
     slug: "invoice-receipt-generator",
   },
@@ -1878,7 +1878,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "keccak-hash-text-or-file",
   },
   {
-    category: "misc",
+    category: "device",
     name: "Klavye Testi",
     slug: "keyboard-tester",
   },
@@ -1928,7 +1928,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "latex-previewer",
   },
   {
-    category: "text",
+    category: "math",
     name: "LaTeX → MathML Dönüştürücüsü",
     slug: "latex-to-mathml-converter",
   },
@@ -1948,7 +1948,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "line-animated-sticker-checker",
   },
   {
-    category: "misc",
+    category: "math",
     name: "Doğrusal Regresyon Hesaplayıcı",
     slug: "linear-regression-calculator",
   },
@@ -1958,7 +1958,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "Kredi Geri Ödeme Hesaplayıcı",
     slug: "loan-amortization-calculator",
   },
@@ -2028,7 +2028,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mailing-label-printer",
   },
   {
-    category: "document",
+    category: "ebook",
     name: "Markdown ve HTML’den EPUB’a Dönüştürücü",
     slug: "markdown-html-to-epub-converter",
   },
@@ -2068,7 +2068,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "markdown-toc-generator",
   },
   {
-    category: "misc",
+    category: "math",
     name: "Matris Hesaplayıcı",
     slug: "matrix-calculator",
   },
@@ -2248,27 +2248,27 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mobi-to-pdf-converter",
   },
   {
-    category: "misc",
+    category: "science",
     name: "Molar kütle hesaplayıcı",
     slug: "molar-mass-calculator",
   },
   {
-    category: "misc",
+    category: "science",
     name: "Moleküler Yapı Görüntüleyici",
     slug: "molecular-structure-viewer",
   },
   {
-    category: "misc",
+    category: "device",
     name: "Monitör Renk Geçişi Testi",
     slug: "monitor-gradient-test",
   },
   {
-    category: "misc",
+    category: "text",
     name: "Mors Kodu Dönüştürücü",
     slug: "morse-code-converter",
   },
   {
-    category: "misc",
+    category: "device",
     name: "Fare Testi",
     slug: "mouse-tester",
   },
@@ -2293,7 +2293,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "msg-emlx-to-eml-converter",
   },
   {
-    category: "misc",
+    category: "device",
     name: "Dokunmatik Ekran ve Çoklu Dokunma Testi",
     slug: "multitouch-test",
   },
@@ -2373,7 +2373,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
-    category: "web",
+    category: "math",
     name: "Sayı Tabanı Dönüştürücü",
     slug: "number-base-converter",
   },
@@ -2468,7 +2468,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "opml-editor",
   },
   {
-    category: "misc",
+    category: "science",
     name: "Orbital Şeması Alıştırması",
     slug: "orbital-diagram-practice",
   },
@@ -2483,7 +2483,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "parquet-viewer",
   },
   {
-    category: "text",
+    category: "crypto",
     name: "Parola Gücü Denetleyici",
     slug: "password-strength-checker",
   },
@@ -2603,12 +2603,12 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
-    category: "misc",
+    category: "math",
     name: "Yüzde Değişim Hesaplayıcı",
     slug: "percentage-change-calculator",
   },
   {
-    category: "misc",
+    category: "science",
     name: "Etkileşimli Periyodik Tablo",
     slug: "periodic-table",
   },
@@ -2738,7 +2738,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printer-test-page-generator",
   },
   {
-    category: "misc",
+    category: "math",
     name: "Olasılık Dağılımı Hesaplayıcı",
     slug: "probability-distribution-calculator",
   },
@@ -2843,7 +2843,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
-    category: "diagram",
+    category: "science",
     name: "Geometrik Optik Simülatörü",
     slug: "ray-optics-simulator",
   },
@@ -2853,7 +2853,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rc-rlc-bode-plot",
   },
   {
-    category: "misc",
+    category: "device",
     name: "Ekran Yenileme Hızı Testi",
     slug: "refresh-rate-test",
   },
@@ -2918,7 +2918,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "robots-txt-generator",
   },
   {
-    category: "misc",
+    category: "math",
     name: "Arap ↔ Roma Rakamları Dönüştürücü",
     slug: "roman-numeral-converter",
   },
@@ -2928,7 +2928,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "room-mode-calculator",
   },
   {
-    category: "web",
+    category: "crypto",
     name: "ROT Şifre Şifreleme & Şifre Çözme",
     slug: "rot-cipher",
   },
@@ -2953,7 +2953,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rtf-viewer",
   },
   {
-    category: "misc",
+    category: "games",
     name: "Rubik Küpü Algoritma Animasyonu",
     slug: "rubiks-cube-algorithm-animator",
   },
@@ -2968,7 +2968,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "safetensors-viewer",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "KDV ve Satış Vergisi Hesaplayıcı",
     slug: "sales-tax-calculator",
   },
@@ -2978,7 +2978,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "screen-recorder",
   },
   {
-    category: "misc",
+    category: "device",
     name: "Ekran Boyutu ve PPI Hesaplayıcı",
     slug: "screen-size-ppi-calculator",
   },
@@ -3093,7 +3093,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sign-pdf",
   },
   {
-    category: "misc",
+    category: "math",
     name: "Anlamlı Basamak Hesaplayıcı",
     slug: "significant-figures-calculator",
   },
@@ -3123,7 +3123,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sm3-hash-text-or-file",
   },
   {
-    category: "misc",
+    category: "science",
     name: "Çözelti Derişimi ve Seyreltme Hesaplayıcı",
     slug: "solution-concentration-calculator",
   },
@@ -3173,7 +3173,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ssh-public-key-fingerprint",
   },
   {
-    category: "misc",
+    category: "math",
     name: "Standart Sapma ve Yüzdelik Hesaplayıcı",
     slug: "standard-deviation-percentile-calculator",
   },
@@ -3258,7 +3258,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
-    category: "misc",
+    category: "math",
     name: "Anket Örneklem Büyüklüğü Hesaplayıcı",
     slug: "survey-sample-size-calculator",
   },
@@ -3343,7 +3343,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-statistics",
   },
   {
-    category: "music",
+    category: "audio",
     name: "TextGrid Düzenleyici",
     slug: "textgrid-editor",
   },
@@ -3408,7 +3408,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
-    category: "misc",
+    category: "games",
     name: "Turnuva Ağacı ve Fikstür Oluşturucu",
     slug: "tournament-bracket-scheduler",
   },
@@ -3453,12 +3453,12 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "unicode-punycode-converter",
   },
   {
-    category: "web",
+    category: "math",
     name: "Birim Dönüştürücü",
     slug: "unit-converter",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "Birim Fiyat Hesaplayıcı",
     slug: "unit-price-calculator",
   },
@@ -3673,7 +3673,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vlsm-calculator",
   },
   {
-    category: "misc",
+    category: "games",
     name: "Voleybol Rotasyon Şeması",
     slug: "volleyball-rotation-diagram",
   },
@@ -3693,7 +3693,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "webcam-test",
   },
   {
-    category: "misc",
+    category: "diagram",
     name: "Düğün Oturma Planı Hazırlama Aracı",
     slug: "wedding-seating-chart-maker",
   },
@@ -3743,7 +3743,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "x509-certificate-chain-analyzer",
   },
   {
-    category: "misc",
+    category: "games",
     name: "Xiangqi Tahtası Düzenleyicisi",
     slug: "xiangqi-board-editor",
   },
@@ -3778,7 +3778,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xpath-tester",
   },
   {
-    category: "misc",
+    category: "science",
     name: "XRD Grafiği Etiketleme Aracı",
     slug: "xrd-pattern-annotator",
   },

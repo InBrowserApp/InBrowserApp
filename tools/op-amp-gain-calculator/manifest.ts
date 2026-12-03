@@ -2,6 +2,7 @@ import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
   category: "developer",
+  secondaryCategories: ["science"],
   icon: "calculator",
   tags: [
     "op amp",
@@ -12,5 +13,5 @@ export const tool = defineTool({
     "feedback resistor",
     "output clipping",
   ],
-  relatedGroups: ["electronics-design"],
+  relatedGroups: ["analog-circuits"],
 })

@@ -2,7 +2,7 @@ import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
   category: "spreadsheet",
-  secondaryCategories: ["random"],
+  secondaryCategories: ["random", "math"],
   relatedGroups: ["data-statistics"],
   relatedTools: ["csv-editor", "random-number-generator"],
   icon: "table-2",

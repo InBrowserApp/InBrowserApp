@@ -2,6 +2,7 @@ import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
   category: "developer",
+  secondaryCategories: ["science"],
   icon: "network",
   tags: [
     "digital logic",
@@ -11,6 +12,10 @@ export const tool = defineTool({
     "full adder",
     "simulation",
   ],
-  relatedGroups: ["electronics-design"],
-  relatedTools: ["number-base-converter"],
+  relatedGroups: ["digital-logic"],
+  relatedTools: [
+    "karnaugh-map-solver",
+    "timing-diagram-editor",
+    "number-base-converter",
+  ],
 })

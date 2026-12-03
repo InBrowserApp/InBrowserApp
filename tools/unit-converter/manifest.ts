@@ -1,7 +1,7 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "web",
+  category: "math",
   icon: "ruler",
   tags: [
     "unit converter",
@@ -12,5 +12,8 @@ export const tool = defineTool({
     "metric imperial",
   ],
   relatedGroups: ["unit-conversion"],
-  relatedTools: ["number-base-converter"],
+  relatedTools: [
+    "significant-figures-calculator",
+    "screen-size-ppi-calculator",
+  ],
 })

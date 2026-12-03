@@ -2,6 +2,7 @@ import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
   category: "misc",
+  secondaryCategories: ["document"],
   relatedTools: [
     "bulk-barcode-label-generator",
     "printer-test-page-generator",

@@ -24,6 +24,23 @@ describe("category static paths", () => {
     expect(paths.length).toBe(categories.length)
   })
 
+  it("exposes focused category pages and keeps the miscellaneous route", () => {
+    const categories = getDefaultCategoryStaticPaths().map(
+      ({ params }) => params.category
+    )
+
+    expect(categories).toEqual(
+      expect.arrayContaining([
+        "device",
+        "finance",
+        "games",
+        "math",
+        "misc",
+        "science",
+      ])
+    )
+  })
+
   it("generates every non-English category and language combination", () => {
     const categories = getDefaultCategoryStaticPaths()
     const paths = getNonDefaultCategoryStaticPaths()

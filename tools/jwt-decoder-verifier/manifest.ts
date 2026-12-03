@@ -2,6 +2,7 @@ import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
   category: "web",
+  secondaryCategories: ["crypto"],
   icon: "lock",
   tags: [
     "jwt",
@@ -18,5 +19,4 @@ export const tool = defineTool({
     "web",
   ],
   relatedGroups: ["jwt"],
-  relatedTools: ["jwt-signer"],
 })

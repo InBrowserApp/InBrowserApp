@@ -1,12 +1,12 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "misc",
+  category: "science",
   icon: "activity",
-  relatedGroups: ["chemistry"],
+  relatedGroups: ["chemical-solutions"],
   relatedTools: [
-    "chemistry-lab-diagram-maker",
     "solution-concentration-calculator",
+    "chemistry-lab-diagram-maker",
   ],
   tags: [
     "chemistry",

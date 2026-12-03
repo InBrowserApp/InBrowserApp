@@ -1,7 +1,7 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "misc",
+  category: "games",
   icon: "volleyball",
   tags: [
     "volleyball rotation diagram",
@@ -12,5 +12,5 @@ export const tool = defineTool({
     "six player indoor volleyball",
     "rotation sheet",
   ],
-  relatedGroups: ["sports-diagrams"],
+  relatedGroups: ["sports-tactics"],
 })

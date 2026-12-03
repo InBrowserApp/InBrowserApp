@@ -2,6 +2,7 @@ import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
   category: "pdf",
+  secondaryCategories: ["device"],
   icon: "printer",
   tags: [
     "printer test page",
@@ -12,5 +13,5 @@ export const tool = defineTool({
     "a4",
     "us letter",
   ],
-  relatedTools: ["pdf-viewer", "pdf-info-viewer", "image-to-pdf-converter"],
+  relatedTools: ["pdf-viewer", "pdf-to-grayscale", "mailing-label-printer"],
 })

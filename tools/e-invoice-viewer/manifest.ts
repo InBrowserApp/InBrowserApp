@@ -2,6 +2,8 @@ import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
   category: "document",
+  secondaryCategories: ["finance"],
+  relatedGroups: ["invoice-documents"],
   icon: "receipt-text",
   tags: [
     "e-invoice",

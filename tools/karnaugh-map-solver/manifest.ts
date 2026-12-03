@@ -2,6 +2,7 @@ import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
   category: "developer",
+  secondaryCategories: ["science"],
   icon: "layout-grid",
   tags: [
     "Karnaugh map",
@@ -12,6 +13,5 @@ export const tool = defineTool({
     "SOP",
     "POS",
   ],
-  relatedGroups: ["electronics-design"],
-  relatedTools: ["logic-circuit-simulator"],
+  relatedGroups: ["digital-logic"],
 })

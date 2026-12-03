@@ -1,8 +1,8 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "misc",
-  secondaryCategories: ["image", "video"],
+  category: "image",
+  secondaryCategories: ["video"],
   relatedGroups: ["camera-capture"],
   relatedTools: ["webcam-test", "image-cropper"],
   icon: "camera",

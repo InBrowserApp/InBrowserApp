@@ -1,10 +1,14 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "misc",
+  category: "science",
   icon: "atom",
-  relatedGroups: ["chemistry"],
-  relatedTools: ["molar-mass-calculator", "chemical-equation-editor"],
+  relatedGroups: ["molecular-structure"],
+  relatedTools: [
+    "chemical-structure-editor",
+    "molar-mass-calculator",
+    "crystal-unit-cell-viewer",
+  ],
   tags: [
     "SMILES",
     "molecular structure",

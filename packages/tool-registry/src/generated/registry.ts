@@ -1733,7 +1733,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "acid-base-titration-curve",
-    category: "misc",
+    category: "science",
     icon: "activity",
     tags: [
       "chemistry",
@@ -1861,10 +1861,10 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "繪製強酸、弱酸或弱鹼滴定時，pH 隨滴定液體積變化的曲線。調整體積和濃度、查看當量點，並將曲線資料下載為 CSV。",
       },
     },
-    relatedGroups: ["chemistry"],
+    relatedGroups: ["chemical-solutions"],
     relatedTools: [
-      "chemistry-lab-diagram-maker",
       "solution-concentration-calculator",
+      "chemistry-lab-diagram-maker",
     ],
   },
   {
@@ -2002,7 +2002,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "aes-decryptor",
-    category: "web",
+    category: "crypto",
     icon: "lock",
     tags: [
       "aes",
@@ -2134,11 +2134,10 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["aes-encryption"],
-    relatedTools: ["aes-encryptor"],
   },
   {
     slug: "aes-encryptor",
-    category: "web",
+    category: "crypto",
     icon: "lock",
     tags: [
       "aes",
@@ -2270,11 +2269,10 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["aes-encryption"],
-    relatedTools: ["aes-decryptor"],
   },
   {
     slug: "age-file-encryption",
-    category: "web",
+    category: "crypto",
     icon: "lock",
     tags: [
       "age",
@@ -2404,11 +2402,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用密語或原生 age 金鑰加密及解密 .age 檔案。開啟二進位或 ASCII 裝甲格式的 age 檔案，並在瀏覽器中下載結果。",
       },
     },
-    relatedTools: [
-      "aes-encryptor",
-      "aes-decryptor",
-      "openpgp-signature-verifier",
-    ],
+    relatedTools: ["aes-encryptor", "aes-decryptor"],
   },
   {
     slug: "ai-image-upscaler",
@@ -6343,7 +6337,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "audio-video-sync-test",
     category: "video",
-    secondaryCategories: ["audio"],
+    secondaryCategories: ["audio", "device"],
     icon: "film",
     tags: [
       "audio video sync",
@@ -6472,11 +6466,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "檢查電視、螢幕或擷取設備的聲音是在畫面之前還是之後播放。在瀏覽器中播放閃光和提示音，或下載 60 fps MP4。",
       },
     },
-    relatedTools: [
-      "refresh-rate-test",
-      "microphone-test",
-      "video-frame-extractor",
-    ],
+    relatedTools: ["webcam-test", "microphone-test", "refresh-rate-test"],
   },
   {
     slug: "azw3-to-pdf-converter",
@@ -7532,7 +7522,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "base58-encoder",
-    category: "crypto",
+    category: "web",
     icon: "binary",
     tags: [
       "base58",
@@ -8333,7 +8323,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "basketball-tactics-board",
-    category: "misc",
+    category: "games",
     icon: "circle-dot",
     tags: [
       "basketball tactics board",
@@ -8461,7 +8451,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在半場或全場繪製籃球戰術圖。安排進攻與防守球員，以箭頭標示空手切入、跑位和傳球路線，並下載 PNG 圖片。",
       },
     },
-    relatedGroups: ["sports-diagrams"],
+    relatedGroups: ["sports-tactics"],
   },
   {
     slug: "batch-file-renamer",
@@ -9153,7 +9143,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "bic-swift-validator",
-    category: "text",
+    category: "finance",
     icon: "file-text",
     tags: ["bic", "swift", "validator", "bank", "finance"],
     locales: {
@@ -9270,7 +9260,6 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["bank-identifiers"],
-    relatedTools: ["iban-validator"],
   },
   {
     slug: "bilingual-subtitle-merger",
@@ -9414,7 +9403,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "bill-splitter",
-    category: "misc",
+    category: "finance",
     icon: "credit-card",
     tags: [
       "bill splitter",
@@ -9544,8 +9533,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "聚餐、搭車或團購都能用。支援平分帳單、指定金額或按比例分攤，還能複製每人應付明細。帳單無須上傳。",
       },
     },
-    relatedGroups: ["financial-calculators"],
-    relatedTools: ["compound-interest-calculator"],
+    relatedTools: ["sales-tax-calculator", "percentage-change-calculator"],
   },
   {
     slug: "bin-cue-to-iso-converter",
@@ -11241,7 +11229,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "bridge-hand-editor",
-    category: "misc",
+    category: "games",
     icon: "spade",
     tags: [
       "contract bridge",
@@ -11368,7 +11356,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "為北、東、南、西四家編排合約橋牌牌例，設定發牌人與局況，查看大牌點，並匯入或匯出 PBN。",
       },
     },
-    relatedGroups: ["board-game-editors"],
+    relatedGroups: ["game-position-editors"],
   },
   {
     slug: "browser-media-codec-test",
@@ -12180,8 +12168,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "camera",
-    category: "misc",
-    secondaryCategories: ["image", "video"],
+    category: "image",
+    secondaryCategories: ["video"],
     icon: "camera",
     tags: ["camera", "photo", "video", "record", "capture", "selfie"],
     locales: {
@@ -13726,6 +13714,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "certificate-public-key-parser",
     category: "network",
+    secondaryCategories: ["crypto"],
     icon: "lock",
     tags: [
       "x509",
@@ -13855,11 +13844,10 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["public-key-inspection"],
-    relatedTools: ["csr-generator"],
   },
   {
     slug: "chemical-equation-balancer",
-    category: "misc",
+    category: "science",
     icon: "flask-conical",
     tags: [
       "chemistry",
@@ -13986,12 +13974,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "線上平衡化學反應式並檢查兩側原子數。輸入反應式後，可複製結果或在編輯器中開啟。",
       },
     },
-    relatedGroups: ["chemistry"],
-    relatedTools: ["chemical-equation-editor"],
+    relatedGroups: ["chemical-equations"],
   },
   {
     slug: "chemical-equation-editor",
-    category: "text",
+    category: "science",
+    secondaryCategories: ["math", "text"],
     icon: "flask-conical",
     tags: [
       "chemistry",
@@ -14119,12 +14107,16 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在線上輸入並預覽化學式和化學方程式。插入電荷、同位素和箭頭，複製 LaTeX 或下載 PNG / SVG。",
       },
     },
-    relatedGroups: ["math-notation", "chemistry"],
-    relatedTools: ["latex-previewer", "svg-to-image-converter"],
+    relatedGroups: ["chemical-equations", "math-notation"],
+    relatedTools: [
+      "chemical-equation-balancer",
+      "latex-previewer",
+      "svg-to-image-converter",
+    ],
   },
   {
     slug: "chemical-structure-editor",
-    category: "misc",
+    category: "science",
     icon: "atom",
     tags: [
       "chemistry",
@@ -14253,12 +14245,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "線上繪製二維化學結構式。放置原子，以單鍵、雙鍵或三鍵連接，再將分子結構圖下載為 SVG 或 Molfile。",
       },
     },
-    relatedGroups: ["chemistry"],
-    relatedTools: ["molecular-structure-viewer", "chemical-equation-editor"],
+    relatedGroups: ["molecular-structure"],
   },
   {
     slug: "chemistry-lab-diagram-maker",
-    category: "diagram",
+    category: "science",
+    secondaryCategories: ["diagram"],
     icon: "flask-conical",
     tags: [
       "chemistry",
@@ -14386,12 +14378,15 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "線上繪製化學實驗裝置圖。排列玻璃器皿與鐵架、加上標註，再下載 SVG，用於實驗報告、學習單或簡報。",
       },
     },
-    relatedGroups: ["chemistry"],
-    relatedTools: ["chemical-structure-editor", "chemical-equation-editor"],
+    relatedTools: [
+      "acid-base-titration-curve",
+      "chemical-equation-editor",
+      "chemical-structure-editor",
+    ],
   },
   {
     slug: "chess-board-editor",
-    category: "misc",
+    category: "games",
     icon: "chess-knight",
     tags: ["chess", "chessboard", "position", "game record", "FEN", "PGN"],
     locales: {
@@ -14511,7 +14506,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "擺設西洋棋局面、匯入或複製 FEN，並重播或記錄對局。可直接編輯 PGN 文字，並將棋譜下載為 PGN 檔案。",
       },
     },
-    relatedGroups: ["board-game-editors"],
+    relatedGroups: ["game-position-editors"],
   },
   {
     slug: "chinese-handwriting-worksheet-generator",
@@ -15194,7 +15189,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "chinese-uppercase-number-converter",
-    category: "misc",
+    category: "math",
     icon: "binary",
     tags: ["converter", "number", "chinese", "uppercase", "currency", "rmb"],
     locales: {
@@ -15315,7 +15310,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["number-notation"],
-    relatedTools: ["roman-numeral-converter", "number-base-converter"],
+    relatedTools: ["roman-numeral-converter"],
   },
   {
     slug: "chm-to-pdf-converter",
@@ -17549,7 +17544,6 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中比較兩份 PDF。找出變更、新增或刪除的頁面，並排檢視兩個版本，確認外觀差異和可選取文字的變更。",
       },
     },
-    relatedGroups: ["pdf-comparison"],
     relatedTools: ["image-comparator", "text-diff", "pdf-viewer"],
   },
   {
@@ -17683,7 +17677,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "compound-interest-calculator",
-    category: "misc",
+    category: "finance",
     icon: "chart-no-axes-column-increasing",
     tags: [
       "finance",
@@ -17809,8 +17803,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "試算每月定期投入的複利成長。透過圖表和逐年明細，查看預估期末金額、累計投入與利息收益。",
       },
     },
-    relatedGroups: ["financial-calculators"],
-    relatedTools: ["bill-splitter"],
+    relatedGroups: ["interest-calculations"],
   },
   {
     slug: "cookie-parser",
@@ -18214,7 +18207,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "credit-card-validator",
-    category: "text",
+    category: "finance",
     icon: "credit-card",
     tags: ["credit-card", "validator", "luhn", "payment", "finance"],
     locales: {
@@ -18835,7 +18828,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "crystal-unit-cell-viewer",
-    category: "misc",
+    category: "science",
     icon: "box",
     tags: [
       "crystal structure",
@@ -18964,12 +18957,13 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "旋轉簡單立方、體心立方（BCC）、面心立方（FCC）、鑽石和氯化鈉的 3D 晶體模型。重複排列晶胞，觀察相鄰晶胞共用的粒子位置與最近鄰關係。",
       },
     },
-    relatedGroups: ["chemistry"],
-    relatedTools: ["periodic-table", "chemical-structure-editor"],
+    relatedGroups: ["crystallography"],
+    relatedTools: ["xrd-pattern-annotator", "molecular-structure-viewer"],
   },
   {
     slug: "csr-generator",
     category: "network",
+    secondaryCategories: ["crypto"],
     icon: "lock",
     tags: [
       "csr",
@@ -19103,7 +19097,6 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["public-key-inspection"],
-    relatedTools: ["certificate-public-key-parser"],
   },
   {
     slug: "css-box-shadow-generator",
@@ -20147,7 +20140,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "csv-random-sampler",
     category: "spreadsheet",
-    secondaryCategories: ["random"],
+    secondaryCategories: ["random", "math"],
     icon: "table-2",
     tags: [
       "random sample",
@@ -20406,6 +20399,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "csv-to-ofx-converter",
     category: "spreadsheet",
+    secondaryCategories: ["finance"],
     icon: "landmark",
     tags: [
       "csv",
@@ -21711,6 +21705,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "dc-circuit-lab",
     category: "developer",
+    secondaryCategories: ["science"],
     icon: "zap",
     tags: [
       "DC circuit",
@@ -21838,11 +21833,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "比較電阻的串聯、並聯和串並聯直流電路。調整電源電壓，即時查看等效電阻、電流、電壓降與功率。",
       },
     },
-    relatedGroups: ["electronics-design"],
+    relatedGroups: ["analog-circuits"],
+    relatedTools: ["rc-rlc-bode-plot"],
   },
   {
     slug: "dead-pixel-test",
-    category: "misc",
+    category: "device",
     icon: "monitor",
     tags: ["screen", "monitor", "display", "dead pixel", "stuck pixel", "test"],
     locales: {
@@ -21963,7 +21959,6 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["display-tests"],
-    relatedTools: ["monitor-gradient-test", "refresh-rate-test"],
   },
   {
     slug: "dependency-tree-editor",
@@ -22230,7 +22225,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "device-information",
-    category: "misc",
+    category: "device",
     icon: "wrench",
     tags: ["device", "browser", "hardware", "screen", "system", "diagnostics"],
     locales: {
@@ -22351,7 +22346,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["device-diagnostics"],
-    relatedTools: ["keyboard-tester", "webcam-test"],
+    relatedTools: [
+      "gpu-information",
+      "refresh-rate-test",
+      "keyboard-tester",
+      "webcam-test",
+    ],
   },
   {
     slug: "dicom-viewer",
@@ -22613,11 +22613,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["djvu"],
-    relatedTools: ["djvu-viewer"],
   },
   {
     slug: "djvu-viewer",
-    category: "document",
+    category: "ebook",
+    secondaryCategories: ["document"],
     icon: "book-open",
     tags: ["djvu", "djv", "viewer", "reader", "scanned", "book", "document"],
     locales: {
@@ -22738,7 +22738,6 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["djvu"],
-    relatedTools: ["djvu-to-pdf-converter"],
   },
   {
     slug: "dmarc-record-generator",
@@ -25795,7 +25794,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "dynamic-geometry",
-    category: "misc",
+    category: "math",
+    secondaryCategories: ["diagram"],
     icon: "drafting-compass",
     tags: ["geometry", "math", "sketchpad", "compass", "construction"],
     locales: {
@@ -25915,17 +25915,16 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在線上進行動態幾何作圖與測量、繪製函數圖形，並匯入支援的 GSP4 圖稿。拖曳點即可更新相關圖形，圖稿可匯出為向量 PDF 或 SVG。",
       },
     },
-    relatedGroups: ["geometry-construction"],
     relatedTools: [
-      "svg-to-pdf-converter",
-      "svg-viewer",
-      "svg-optimizer",
+      "ray-optics-simulator",
+      "plot-digitizer",
       "svg-to-image-converter",
     ],
   },
   {
     slug: "e-invoice-viewer",
     category: "document",
+    secondaryCategories: ["finance"],
     icon: "receipt-text",
     tags: [
       "e-invoice",
@@ -26056,6 +26055,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在線上開啟 XRechnung XML、ZUGFeRD 或 Factur-X PDF。直接在瀏覽器中檢視買賣雙方、發票明細、加值稅與合計金額，無須上傳檔案。",
       },
     },
+    relatedGroups: ["invoice-documents"],
     relatedTools: [
       "ofd-invoice-extractor",
       "pdf-viewer",
@@ -26200,7 +26200,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "electricity-cost-calculator",
-    category: "misc",
+    category: "finance",
     icon: "zap",
     tags: [
       "electricity",
@@ -26327,8 +26327,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "根據電器功率、使用時數和天數估算運轉費用；也可輸入已知用電量、電價和固定費用估算電費。",
       },
     },
-    relatedGroups: ["financial-calculators", "unit-conversion"],
-    relatedTools: ["unit-converter", "unit-price-calculator"],
+    relatedGroups: ["unit-conversion"],
   },
   {
     slug: "email-attachment-extractor",
@@ -28170,7 +28169,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "epub-validator",
-    category: "document",
+    category: "ebook",
+    secondaryCategories: ["document"],
     icon: "file-check",
     tags: ["epub", "epubcheck", "ebook", "validator", "publishing"],
     locales: {
@@ -28295,7 +28295,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "equation-editor",
-    category: "text",
+    category: "math",
+    secondaryCategories: ["text"],
     icon: "calculator",
     tags: ["equation", "formula", "latex", "math", "png", "svg", "pdf"],
     locales: {
@@ -28556,7 +28557,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "eu-vat-number-validator",
-    category: "text",
+    category: "finance",
     icon: "file-text",
     tags: ["vat", "tax", "validator", "business", "finance", "eu"],
     locales: {
@@ -28676,12 +28677,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "依國家代碼、格式與校驗碼驗證歐盟 VAT 號碼——完全在瀏覽器中執行，不上傳任何資料。",
       },
     },
-    relatedGroups: ["business-identifiers"],
-    relatedTools: ["iban-validator"],
+    relatedTools: ["invoice-receipt-generator", "sales-tax-calculator"],
   },
   {
     slug: "excel-to-ofx-converter",
     category: "spreadsheet",
+    secondaryCategories: ["finance"],
     icon: "landmark",
     tags: [
       "excel",
@@ -31042,8 +31043,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "開啟 Garmin FIT 活動或路線檔案，在瀏覽器中查看 GPS 軌跡與記錄的統計資料，並將 FIT 轉換為 GPX。",
       },
     },
-    relatedGroups: ["geospatial-file-viewing"],
-    relatedTools: ["gpx-viewer", "gpx-to-geojson-converter"],
+    relatedGroups: ["activity-track-viewing"],
+    relatedTools: ["tcx-viewer"],
   },
   {
     slug: "floor-plan-measurement",
@@ -31581,7 +31582,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "football-tactics-board",
-    category: "misc",
+    category: "games",
     icon: "goal",
     tags: [
       "football tactics board",
@@ -31709,11 +31710,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在全場示意圖上安排足球陣型，移動球員與足球，以箭頭標示跑位和傳球路線，並下載 PNG 戰術圖。",
       },
     },
-    relatedGroups: ["sports-diagrams"],
+    relatedGroups: ["sports-tactics"],
   },
   {
     slug: "fourier-waveform-synthesizer",
     category: "audio",
+    secondaryCategories: ["math"],
     icon: "activity",
     tags: [
       "fourier series",
@@ -31847,7 +31849,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "fraction-calculator",
-    category: "misc",
+    category: "math",
     icon: "calculator",
     tags: [
       "fractions",
@@ -31973,8 +31975,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "計算分數與帶分數的加減乘除或約分。查看精確結果、對應小數及計算步驟。",
       },
     },
-    relatedGroups: ["math-calculators"],
-    relatedTools: ["percentage-change-calculator", "unit-converter"],
+    relatedGroups: ["numeric-calculations"],
   },
   {
     slug: "fuse-bead-pattern-maker",
@@ -32102,7 +32103,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "gamepad-tester",
-    category: "misc",
+    category: "device",
     icon: "gamepad-2",
     tags: [
       "gamepad",
@@ -32231,7 +32232,6 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["input-device-tests"],
-    relatedTools: ["keyboard-tester", "mouse-tester"],
   },
   {
     slug: "gcode-viewer",
@@ -33595,7 +33595,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "依座標邊界裁切 GeoTIFF，或在網格上繪製矩形。下載保留原始解析度、波段及座標系統的地理定位 TIFF。",
       },
     },
-    relatedGroups: ["geospatial-file-viewing"],
+    relatedGroups: ["geotiff-processing"],
     relatedTools: ["geotiff-viewer", "epsg-coordinate-transformer"],
   },
   {
@@ -33732,8 +33732,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 GeoTIFF（.tif 或 .tiff），檢視網格波段、像素尺寸、座標參考系統和範圍，並將彩色或單一波段預覽下載為 PNG。",
       },
     },
-    relatedGroups: ["geospatial-file-viewing"],
-    relatedTools: ["epsg-coordinate-transformer"],
+    relatedGroups: ["geotiff-processing"],
+    relatedTools: ["geotiff-cropper", "epsg-coordinate-transformer"],
   },
   {
     slug: "gif-compressor",
@@ -35153,7 +35153,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "go-sgf-editor",
-    category: "misc",
+    category: "games",
     icon: "layout-grid",
     tags: ["go", "SGF", "weiqi", "baduk", "kifu", "game record", "variations"],
     locales: {
@@ -35273,11 +35273,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "開啟 SGF 棋譜並逐手重播，記錄落子與停一手、瀏覽變化並編輯註解。可複製棋譜文字或下載更新後的 SGF 檔案。",
       },
     },
-    relatedGroups: ["board-game-editors"],
+    relatedGroups: ["game-position-editors"],
   },
   {
     slug: "gpu-information",
-    category: "web",
+    category: "device",
     icon: "cpu",
     tags: ["gpu", "graphics", "webgl", "hardware", "device", "diagnostics"],
     locales: {
@@ -35398,7 +35398,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["device-diagnostics"],
-    relatedTools: ["device-information", "user-agent-parser"],
+    relatedTools: ["device-information", "refresh-rate-test"],
   },
   {
     slug: "gpx-kml-converter",
@@ -36065,8 +36065,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "依序合併 GPX 檔案，或依記錄區段或距離拆分 GPS 航跡。在地圖上預覽航跡並下載編輯後的 GPX 檔案。",
       },
     },
-    relatedGroups: ["geospatial-file-viewing"],
-    relatedTools: ["gpx-track-trimmer", "gpx-viewer", "gpx-kml-converter"],
+    relatedGroups: ["gpx-track-editing"],
+    relatedTools: ["gpx-track-trimmer", "gpx-viewer"],
   },
   {
     slug: "gpx-track-trimmer",
@@ -36335,8 +36335,13 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "開啟 GPX 檔案，在地圖上查看 GPS 軌跡、路線和航點。沿途查看海拔變化，並掌握總距離、累計爬升和累計下降。",
       },
     },
-    relatedGroups: ["geospatial-file-viewing"],
-    relatedTools: ["gpx-to-geojson-converter", "geojson-viewer"],
+    relatedGroups: ["gpx-track-editing", "activity-track-viewing"],
+    relatedTools: [
+      "gpx-track-trimmer",
+      "gpx-track-merge-split",
+      "gpx-to-geojson-converter",
+      "gpx-to-csv-converter",
+    ],
   },
   {
     slug: "graphql-schema-explorer",
@@ -36603,7 +36608,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "gross-margin-markup-calculator",
-    category: "misc",
+    category: "finance",
     icon: "chart-no-axes-column-increasing",
     tags: ["gross margin", "markup", "gross profit", "selling price", "cost"],
     locales: {
@@ -36723,11 +36728,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "根據單位成本和售價比較毛利、毛利率及加成率，計算達到目標毛利率或加成率的最低售價。",
       },
     },
-    relatedGroups: ["financial-calculators"],
-    relatedTools: [
-      "loan-amortization-calculator",
-      "compound-interest-calculator",
-    ],
+    relatedGroups: ["pricing-calculations"],
+    relatedTools: ["unit-price-calculator", "sales-tax-calculator"],
   },
   {
     slug: "gtfs-viewer",
@@ -39305,7 +39307,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "iban-validator",
-    category: "text",
+    category: "finance",
     icon: "file-text",
     tags: ["iban", "validator", "bank", "finance", "payment"],
     locales: {
@@ -39414,7 +39416,6 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["bank-identifiers"],
-    relatedTools: ["bic-swift-validator"],
   },
   {
     slug: "ical-event-generator",
@@ -43709,7 +43710,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "invoice-receipt-generator",
-    category: "misc",
+    category: "finance",
+    secondaryCategories: ["document"],
     icon: "file-text",
     tags: ["invoice", "receipt", "payment", "line items", "print", "PDF"],
     locales: {
@@ -43829,8 +43831,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "填寫客戶資料、品項明細、稅額和合計，製作商業請款單或收據。預覽後可列印或另存為 PDF。",
       },
     },
-    relatedGroups: ["financial-calculators"],
-    relatedTools: ["sales-tax-calculator", "printer-test-page-generator"],
+    relatedGroups: ["invoice-documents"],
+    relatedTools: ["sales-tax-calculator", "pdf-viewer"],
   },
   {
     slug: "ip-cidr-normalizer",
@@ -48176,6 +48178,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "jwk-pem-converter",
     category: "web",
+    secondaryCategories: ["crypto"],
     icon: "lock",
     tags: [
       "jwk",
@@ -48310,6 +48313,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "jwt-decoder-verifier",
     category: "web",
+    secondaryCategories: ["crypto"],
     icon: "lock",
     tags: [
       "jwt",
@@ -48443,11 +48447,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["jwt"],
-    relatedTools: ["jwt-signer"],
   },
   {
     slug: "jwt-signer",
     category: "web",
+    secondaryCategories: ["crypto"],
     icon: "lock",
     tags: [
       "jwt",
@@ -48581,7 +48585,6 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["jwt"],
-    relatedTools: ["jwt-decoder-verifier"],
   },
   {
     slug: "kana-flashcard-generator",
@@ -48858,6 +48861,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "karnaugh-map-solver",
     category: "developer",
+    secondaryCategories: ["science"],
     icon: "layout-grid",
     tags: [
       "Karnaugh map",
@@ -48985,8 +48989,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "編輯二至四個變數的真值表或卡諾圖，將 0、1 和無關項分組，找出並複製最簡的 SOP 或 POS 布林表示式。",
       },
     },
-    relatedGroups: ["electronics-design"],
-    relatedTools: ["logic-circuit-simulator"],
+    relatedGroups: ["digital-logic"],
   },
   {
     slug: "keccak-hash-text-or-file",
@@ -49128,7 +49131,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "keyboard-tester",
-    category: "misc",
+    category: "device",
     icon: "keyboard",
     tags: [
       "keyboard",
@@ -49256,7 +49259,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["input-device-tests"],
-    relatedTools: ["mouse-tester", "gamepad-tester"],
+    relatedTools: ["mouse-tester"],
   },
   {
     slug: "kml-geojson-converter",
@@ -50181,7 +50184,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "對 LAS 和 LAZ 光達點雲進行降採樣，可每隔 N 個點保留一個點，或每個體素保留一個點。匯出保留原始座標和屬性的 LAS 檔案。",
       },
     },
-    relatedGroups: ["geospatial-file-viewing", "3d-model-viewing"],
+    relatedGroups: ["3d-model-viewing"],
     relatedTools: ["las-laz-viewer", "mesh-simplifier", "ply-viewer"],
   },
   {
@@ -50307,12 +50310,13 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 LAS 和 LAZ 光達檔案，查看三維點雲、調整點大小，並了解大型檔案中顯示的點數。",
       },
     },
-    relatedGroups: ["3d-model-viewing", "geospatial-file-viewing"],
-    relatedTools: ["ply-viewer"],
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["las-laz-point-cloud-thinner", "ply-viewer"],
   },
   {
     slug: "latex-previewer",
     category: "document",
+    secondaryCategories: ["math"],
     icon: "file-text",
     tags: ["latex", "tex", "math", "document", "preview", "viewer"],
     locales: {
@@ -50437,7 +50441,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "latex-to-mathml-converter",
-    category: "text",
+    category: "math",
+    secondaryCategories: ["text"],
     icon: "calculator",
     tags: [
       "latex",
@@ -50962,7 +50967,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "linear-regression-calculator",
-    category: "misc",
+    category: "math",
     icon: "activity",
     tags: [
       "linear regression",
@@ -51090,10 +51095,10 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "貼上成對的 X 和 Y 值，求出最小平方法迴歸直線、斜率、截距和 R²。查看散佈圖，並根據任意 X 預測 Y。",
       },
     },
-    relatedGroups: ["math-calculators", "data-statistics"],
+    relatedGroups: ["data-statistics"],
     relatedTools: [
+      "plot-digitizer",
       "standard-deviation-percentile-calculator",
-      "percentage-change-calculator",
     ],
   },
   {
@@ -51223,7 +51228,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "loan-amortization-calculator",
-    category: "misc",
+    category: "finance",
     icon: "calculator",
     tags: [
       "loan",
@@ -51350,8 +51355,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "計算本息平均攤還或本金平均攤還的每月還款金額，查看利息總額、每月剩餘本金並下載還款明細。",
       },
     },
-    relatedGroups: ["financial-calculators"],
-    relatedTools: ["compound-interest-calculator", "bill-splitter"],
+    relatedGroups: ["interest-calculations"],
   },
   {
     slug: "local-font-book",
@@ -51613,6 +51617,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "logic-circuit-simulator",
     category: "developer",
+    secondaryCategories: ["science"],
     icon: "network",
     tags: [
       "digital logic",
@@ -51739,8 +51744,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在線上組裝與模擬數位邏輯電路。連接邏輯閘、切換二進位輸入，即時查看輸出變化。可從半加器或全加器範例開始。",
       },
     },
-    relatedGroups: ["electronics-design"],
-    relatedTools: ["number-base-converter"],
+    relatedGroups: ["digital-logic"],
+    relatedTools: [
+      "karnaugh-map-solver",
+      "timing-diagram-editor",
+      "number-base-converter",
+    ],
   },
   {
     slug: "lorem-ipsum-generator",
@@ -52890,6 +52899,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "mailing-label-printer",
     category: "misc",
+    secondaryCategories: ["document"],
     icon: "mails",
     tags: [
       "address labels",
@@ -53025,7 +53035,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "markdown-html-to-epub-converter",
-    category: "document",
+    category: "ebook",
+    secondaryCategories: ["document"],
     icon: "book-open",
     tags: ["markdown", "html", "epub", "ebook", "chapters", "converter"],
     locales: {
@@ -54064,7 +54075,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "matrix-calculator",
-    category: "misc",
+    category: "math",
     icon: "layout-grid",
     tags: [
       "matrix calculator",
@@ -54192,8 +54203,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "計算矩陣的加、減、乘、轉置、行列式、反矩陣、秩與簡化列梯形式。貼上試算表資料並複製精確結果。",
       },
     },
-    relatedGroups: ["math-calculators"],
-    relatedTools: ["fraction-calculator", "linear-regression-calculator"],
+    relatedTools: ["linear-regression-calculator", "equation-editor"],
   },
   {
     slug: "mbox-to-eml-converter",
@@ -54732,8 +54742,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟 MBTiles 檔案。預覽點陣地圖和向量圖磚、切換圖層，並查看圖磚涵蓋範圍、縮放層級和圖徵屬性。",
       },
     },
-    relatedGroups: ["geospatial-file-viewing", "map-tile-archives"],
-    relatedTools: ["pmtiles-viewer", "geopackage-viewer", "geojson-viewer"],
+    relatedGroups: ["map-tile-archives"],
   },
   {
     slug: "md4-hash-text-or-file",
@@ -56682,6 +56691,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "microphone-test",
     category: "audio",
+    secondaryCategories: ["device"],
     icon: "audio-lines",
     tags: [
       "audio",
@@ -58812,7 +58822,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "molar-mass-calculator",
-    category: "misc",
+    category: "science",
     icon: "flask-conical",
     tags: [
       "chemistry",
@@ -58939,12 +58949,16 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "根據化學式計算莫耳質量和各元素的質量百分比，並換算克數與莫耳數。",
       },
     },
-    relatedGroups: ["chemistry"],
-    relatedTools: ["chemical-equation-balancer", "chemical-equation-editor"],
+    relatedGroups: ["chemical-equations"],
+    relatedTools: [
+      "solution-concentration-calculator",
+      "chemical-equation-balancer",
+      "periodic-table",
+    ],
   },
   {
     slug: "molecular-structure-viewer",
-    category: "misc",
+    category: "science",
     icon: "atom",
     tags: [
       "SMILES",
@@ -59072,12 +59086,16 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "根據 SMILES 繪製二維分子結構。放大檢視化學鍵、原子和電荷，再將結構圖下載為 PNG 或 SVG。",
       },
     },
-    relatedGroups: ["chemistry"],
-    relatedTools: ["molar-mass-calculator", "chemical-equation-editor"],
+    relatedGroups: ["molecular-structure"],
+    relatedTools: [
+      "chemical-structure-editor",
+      "molar-mass-calculator",
+      "crystal-unit-cell-viewer",
+    ],
   },
   {
     slug: "monitor-gradient-test",
-    category: "misc",
+    category: "device",
     icon: "columns-2",
     tags: [
       "monitor",
@@ -59205,11 +59223,10 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["display-tests"],
-    relatedTools: ["dead-pixel-test", "refresh-rate-test"],
   },
   {
     slug: "morse-code-converter",
-    category: "misc",
+    category: "text",
     icon: "file-text",
     tags: [
       "morse",
@@ -59332,7 +59349,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "mouse-tester",
-    category: "misc",
+    category: "device",
     icon: "mouse",
     tags: [
       "mouse",
@@ -59464,7 +59481,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["input-device-tests"],
-    relatedTools: ["keyboard-tester", "gamepad-tester", "multitouch-test"],
+    relatedTools: ["keyboard-tester"],
   },
   {
     slug: "mov-to-mp4-converter",
@@ -60004,7 +60021,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "multitouch-test",
-    category: "misc",
+    category: "device",
     icon: "hand",
     tags: [
       "touchscreen test",
@@ -62133,7 +62150,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "number-base-converter",
-    category: "web",
+    category: "math",
     icon: "binary",
     tags: [
       "number base",
@@ -62260,10 +62277,10 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在二進制、八進制、十進制、十六進制、32/36/62/64 進制和自定義進制 (2-64) 之間轉換數字。",
       },
     },
-    relatedGroups: ["number-bases"],
+    relatedGroups: ["number-notation"],
     relatedTools: [
-      "base16-encoder",
       "uuid-base64-hex-decimal-octal-binary-converter",
+      "base16-encoder",
     ],
   },
   {
@@ -63174,6 +63191,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "ofd-invoice-extractor",
     category: "document",
+    secondaryCategories: ["finance"],
     icon: "file-text",
     tags: [
       "ofd",
@@ -63302,7 +63320,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "從 OFD 格式的中國增值稅發票擷取發票號碼、開票日期、購買方、銷售方、稅額和價稅合計。無須上傳檔案，即可複製欄位或下載 JSON。",
       },
     },
-    relatedGroups: ["ofd-document"],
+    relatedGroups: ["ofd-document", "invoice-documents"],
     relatedTools: ["ofd-viewer", "ofd-to-pdf-converter"],
   },
   {
@@ -63840,6 +63858,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "op-amp-gain-calculator",
     category: "developer",
+    secondaryCategories: ["science"],
     icon: "calculator",
     tags: [
       "op amp",
@@ -63967,7 +63986,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "計算運算放大器的反相與非反相增益，依目標增益求出回授電阻值，並檢查輸出電壓是否超出擺幅限制。",
       },
     },
-    relatedGroups: ["electronics-design"],
+    relatedGroups: ["analog-circuits"],
   },
   {
     slug: "openapi-diff",
@@ -64368,6 +64387,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "openpgp-signature-verifier",
     category: "network",
+    secondaryCategories: ["crypto"],
     icon: "file-check",
     tags: [
       "OpenPGP",
@@ -64641,7 +64661,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "orbital-diagram-practice",
-    category: "misc",
+    category: "science",
     icon: "atom",
     tags: [
       "electron configuration",
@@ -64768,8 +64788,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "練習從氫到氪的電子組態。在軌域方框內填入電子，檢查基態排列，再與答案比對。",
       },
     },
-    relatedGroups: ["chemistry"],
-    relatedTools: ["periodic-table"],
+    relatedGroups: ["atomic-properties"],
   },
   {
     slug: "osm-pbf-preview",
@@ -65046,7 +65065,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "password-strength-checker",
-    category: "text",
+    category: "crypto",
     icon: "lock",
     tags: ["password", "security", "strength", "validator"],
     locales: {
@@ -65167,7 +65186,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["secure-credentials"],
-    relatedTools: ["random-password-generator", "bip39-mnemonic-generator"],
+    relatedTools: ["random-password-generator"],
   },
   {
     slug: "pbkdf2-key-derivation",
@@ -66327,8 +66346,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "線上移除 PDF 的作者、標題、關鍵字、日期和 XMP 中繼資料，並下載新的副本。檔案全程在瀏覽器中處理。",
       },
     },
-    relatedGroups: ["pdf-protection"],
-    relatedTools: ["pdf-info-viewer", "pdf-redactor", "protect-pdf"],
+    relatedGroups: ["pdf-privacy"],
+    relatedTools: ["pdf-redactor", "pdf-info-viewer"],
   },
   {
     slug: "pdf-ocr",
@@ -66837,8 +66856,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中遮蔽 PDF 內容。搜尋所有頁面的關鍵字和片語，或手動框選簽名、圖片等內容，再下載永久移除所標記內容的 PDF。",
       },
     },
-    relatedGroups: ["pdf-protection"],
-    relatedTools: ["pdf-metadata-remover", "pdf-viewer", "protect-pdf"],
+    relatedGroups: ["pdf-privacy"],
+    relatedTools: ["pdf-metadata-remover", "pdf-viewer"],
   },
   {
     slug: "pdf-splitter",
@@ -68137,7 +68156,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "percentage-change-calculator",
-    category: "misc",
+    category: "math",
+    secondaryCategories: ["finance"],
     icon: "arrow-left-right",
     tags: [
       "percentage change",
@@ -68263,12 +68283,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "計算兩個數值之間的百分比增減，查看帶正負號的變化量、交換原始值和新值，並複製結果。",
       },
     },
-    relatedGroups: ["financial-calculators"],
-    relatedTools: ["gross-margin-markup-calculator", "unit-price-calculator"],
+    relatedGroups: ["numeric-calculations", "pricing-calculations"],
+    relatedTools: ["gross-margin-markup-calculator"],
   },
   {
     slug: "periodic-table",
-    category: "misc",
+    category: "science",
     icon: "table-2",
     tags: [
       "periodic table",
@@ -68395,12 +68415,13 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "查詢全部 118 種化學元素。輸入元素名稱、符號或原子序，查看所屬的族與週期、原子質量及電子組態。",
       },
     },
-    relatedGroups: ["chemistry"],
-    relatedTools: ["molar-mass-calculator", "chemical-structure-editor"],
+    relatedGroups: ["atomic-properties"],
+    relatedTools: ["molar-mass-calculator"],
   },
   {
     slug: "pgp-key-generator",
     category: "network",
+    secondaryCategories: ["crypto"],
     icon: "lock",
     tags: [
       "pgp",
@@ -69082,6 +69103,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "plot-digitizer",
     category: "image",
+    secondaryCategories: ["math"],
     icon: "chart-spline",
     tags: [
       "plot digitizer",
@@ -69210,7 +69232,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "從圖表圖片擷取資料。校準線性或對數座標軸，從折線圖或散佈圖手動取點，並將座標下載為 CSV。",
       },
     },
-    relatedTools: ["image-cropper", "csv-editor", "csv-to-xlsx-converter"],
+    relatedTools: [
+      "csv-editor",
+      "linear-regression-calculator",
+      "csv-to-xlsx-converter",
+      "image-cropper",
+    ],
   },
   {
     slug: "ply-to-stl-obj-converter",
@@ -69610,8 +69637,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中開啟本機 PMTiles v3 地圖。預覽點陣和向量圖磚、切換圖層並查看涵蓋範圍，不必載入整個封存檔。",
       },
     },
-    relatedGroups: ["geospatial-file-viewing", "map-tile-archives"],
-    relatedTools: ["mbtiles-viewer", "geopackage-viewer"],
+    relatedGroups: ["map-tile-archives"],
+    relatedTools: ["mbtiles-viewer"],
   },
   {
     slug: "png-optimizer",
@@ -69879,6 +69906,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "polygon-area-perimeter-calculator",
     category: "geo",
+    secondaryCategories: ["math"],
     icon: "ruler",
     tags: [
       "polygon",
@@ -71603,6 +71631,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "printer-test-page-generator",
     category: "pdf",
+    secondaryCategories: ["device"],
     icon: "printer",
     tags: [
       "printer test page",
@@ -71730,11 +71759,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "建立並預覽 A4 或 US Letter 測試頁。下載包含色塊、細線、對齊標記和 100 毫米尺規的彩色或灰階 PDF。",
       },
     },
-    relatedTools: ["pdf-viewer", "pdf-info-viewer", "image-to-pdf-converter"],
+    relatedTools: ["pdf-viewer", "pdf-to-grayscale", "mailing-label-printer"],
   },
   {
     slug: "probability-distribution-calculator",
-    category: "misc",
+    category: "math",
     icon: "chart-no-axes-column-increasing",
     tags: [
       "probability distribution",
@@ -71861,10 +71890,10 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "計算常態、二項與卜瓦松分布的機率。求下尾、上尾、區間或恰好發生指定次數的機率，並複製結果。",
       },
     },
-    relatedGroups: ["math-calculators", "data-statistics"],
+    relatedGroups: ["data-statistics"],
     relatedTools: [
       "standard-deviation-percentile-calculator",
-      "linear-regression-calculator",
+      "survey-sample-size-calculator",
     ],
   },
   {
@@ -71998,7 +72027,6 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["pdf-protection"],
-    relatedTools: ["remove-pdf-owner-password", "pdf-redactor", "pdf-viewer"],
   },
   {
     slug: "psd-viewer",
@@ -73574,6 +73602,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "random-number-generator",
     category: "random",
+    secondaryCategories: ["math"],
     icon: "binary",
     tags: ["random", "number", "generator", "dice", "lottery", "draw"],
     locales: {
@@ -74474,7 +74503,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "ray-optics-simulator",
-    category: "diagram",
+    category: "science",
+    secondaryCategories: ["diagram"],
     icon: "scan-line",
     tags: [
       "ray optics",
@@ -74602,11 +74632,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "使用反射鏡、透鏡和光源建立並追蹤光路。將光路圖下載為 PNG 或 SVG，用於物理教學或實驗報告。",
       },
     },
-    relatedTools: ["chemistry-lab-diagram-maker", "dynamic-geometry"],
+    relatedTools: ["dynamic-geometry"],
   },
   {
     slug: "rc-rlc-bode-plot",
     category: "developer",
+    secondaryCategories: ["science"],
     icon: "activity",
     tags: [
       "Bode plot",
@@ -74734,11 +74765,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "繪出 RC 與串聯 RLC 濾波器的增益和相位。輸入電阻、電容和電感值，即可求得截止頻率、共振頻率，以及指定頻率的增益。",
       },
     },
-    relatedGroups: ["electronics-design"],
+    relatedGroups: ["analog-circuits"],
   },
   {
     slug: "refresh-rate-test",
-    category: "misc",
+    category: "device",
     icon: "activity",
     tags: ["screen", "monitor", "display", "refresh rate", "hz", "test"],
     locales: {
@@ -74859,7 +74890,6 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["display-tests"],
-    relatedTools: ["dead-pixel-test", "monitor-gradient-test"],
   },
   {
     slug: "regex-tester-replacer",
@@ -75109,7 +75139,6 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["pdf-protection"],
-    relatedTools: ["protect-pdf", "pdf-viewer"],
   },
   {
     slug: "resize-pdf-pages",
@@ -75247,6 +75276,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "reverberation-time-calculator",
     category: "audio",
+    secondaryCategories: ["science"],
     icon: "clock3",
     tags: [
       "reverberation time",
@@ -76447,7 +76477,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "roman-numeral-converter",
-    category: "misc",
+    category: "math",
     icon: "binary",
     tags: [
       "roman numeral",
@@ -76574,14 +76604,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["number-notation"],
-    relatedTools: [
-      "chinese-uppercase-number-converter",
-      "number-base-converter",
-    ],
   },
   {
     slug: "room-mode-calculator",
     category: "audio",
+    secondaryCategories: ["science"],
     icon: "box",
     tags: [
       "room mode calculator",
@@ -76712,7 +76739,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "rot-cipher",
-    category: "web",
+    category: "crypto",
     icon: "lock",
     tags: ["cipher", "rot13", "rot47", "encryption", "decryption", "text"],
     locales: {
@@ -77353,7 +77380,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "rubiks-cube-algorithm-animator",
-    category: "misc",
+    category: "games",
     icon: "box",
     tags: [
       "Rubik's Cube",
@@ -77481,7 +77508,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "貼上 3×3 魔術方塊公式，在可拖曳的 3D 方塊上逐步查看轉動。可以播放、暫停、逐步操作，也可輸入設定步驟，從指定狀態開始。",
       },
     },
-    relatedGroups: ["board-game-editors"],
+    relatedGroups: ["twisty-puzzles"],
   },
   {
     slug: "s3-file-manager",
@@ -77749,7 +77776,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "sales-tax-calculator",
-    category: "misc",
+    category: "finance",
     icon: "calculator",
     tags: [
       "sales tax",
@@ -77876,8 +77903,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "根據輸入的稅率為價格加稅，或從含稅總價中拆出銷售稅、加值稅或 GST，查看未稅價格、稅額和含稅價格。",
       },
     },
-    relatedGroups: ["financial-calculators"],
-    relatedTools: ["gross-margin-markup-calculator", "eu-vat-number-validator"],
+    relatedGroups: ["pricing-calculations"],
+    relatedTools: ["invoice-receipt-generator"],
   },
   {
     slug: "screen-recorder",
@@ -78016,7 +78043,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "screen-size-ppi-calculator",
-    category: "misc",
+    category: "device",
+    secondaryCategories: ["math"],
     icon: "monitor",
     tags: [
       "screen size",
@@ -78145,7 +78173,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["display-tests"],
-    relatedTools: ["device-information", "unit-converter"],
+    relatedTools: ["refresh-rate-test", "unit-converter"],
   },
   {
     slug: "screenshot-stitcher",
@@ -81084,12 +81112,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中簽署 PDF。手寫簽名、輸入姓名或使用簽名圖片，將簽名放在任一頁並調整大小，完成後下載已簽署的 PDF。",
       },
     },
-    relatedGroups: ["pdf-form-editing"],
-    relatedTools: ["pdf-form-filler", "pdf-viewer", "verify-pdf-signatures"],
+    relatedGroups: ["pdf-form-editing", "pdf-signatures"],
+    relatedTools: ["verify-pdf-signatures", "pdf-form-filler", "pdf-viewer"],
   },
   {
     slug: "significant-figures-calculator",
-    category: "misc",
+    category: "math",
     icon: "hash",
     tags: [
       "significant figures",
@@ -81216,7 +81244,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "計算十進位數或科學記號中的有效數字位數，並依指定位數四捨五入。複製結果時保留末尾的零。",
       },
     },
-    relatedGroups: ["math-calculators"],
+    relatedGroups: ["numeric-calculations"],
     relatedTools: ["fraction-calculator", "unit-converter"],
   },
   {
@@ -81864,7 +81892,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "solution-concentration-calculator",
-    category: "misc",
+    category: "science",
     icon: "flask-conical",
     tags: [
       "solution concentration",
@@ -81991,8 +82019,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "根據目標濃度和最終體積，計算配製溶液所需的溶質質量或稀釋所需的原液體積。",
       },
     },
-    relatedGroups: ["chemistry"],
-    relatedTools: ["molar-mass-calculator", "unit-converter"],
+    relatedGroups: ["chemical-solutions"],
+    relatedTools: ["molar-mass-calculator"],
   },
   {
     slug: "spf-record-validator",
@@ -82931,6 +82959,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "ssh-key-generator",
     category: "network",
+    secondaryCategories: ["crypto"],
     icon: "lock",
     tags: [
       "ssh",
@@ -83067,6 +83096,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "ssh-public-key-fingerprint",
     category: "network",
+    secondaryCategories: ["crypto"],
     icon: "lock",
     tags: [
       "ssh",
@@ -83201,7 +83231,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "standard-deviation-percentile-calculator",
-    category: "misc",
+    category: "math",
     icon: "chart-no-axes-column-increasing",
     tags: [
       "standard deviation",
@@ -83329,8 +83359,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "貼上資料集，計算樣本或母體的標準差、變異數、平均數、中位數，以及 0 到 100 之間的任意百分位數。",
       },
     },
-    relatedGroups: ["math-calculators", "data-statistics"],
-    relatedTools: ["percentage-change-calculator", "fraction-calculator"],
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "probability-distribution-calculator",
+      "linear-regression-calculator",
+    ],
   },
   {
     slug: "step-to-glb-converter",
@@ -85456,7 +85489,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "survey-sample-size-calculator",
-    category: "misc",
+    category: "math",
     icon: "contact-round",
     tags: [
       "sample size",
@@ -85583,7 +85616,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "依選定的信心水準和誤差範圍，估算問卷需要多少份完整回覆。輸入母體大小，可對有限母體進行校正。",
       },
     },
-    relatedGroups: ["data-statistics", "math-calculators"],
+    relatedGroups: ["data-statistics"],
     relatedTools: ["csv-random-sampler", "probability-distribution-calculator"],
   },
   {
@@ -86716,8 +86749,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "開啟 TCX 活動或路線檔案，在瀏覽器中查看 GPS 軌跡與活動統計資料，並將 TCX 轉換為 GPX。",
       },
     },
-    relatedGroups: ["geospatial-file-viewing"],
-    relatedTools: ["fit-viewer", "gpx-viewer", "gpx-to-geojson-converter"],
+    relatedGroups: ["activity-track-viewing"],
   },
   {
     slug: "test-email-address-generator",
@@ -87631,7 +87663,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "textgrid-editor",
-    category: "music",
+    category: "audio",
     icon: "audio-lines",
     tags: [
       "textgrid",
@@ -88403,6 +88435,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "timing-diagram-editor",
     category: "developer",
+    secondaryCategories: ["science"],
     icon: "audio-lines",
     tags: [
       "digital timing",
@@ -88529,7 +88562,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在線上編輯數位訊號波形，在同一條時間軸上預覽訊號的變化，並下載 SVG 圖檔或 WaveJSON，用於設計筆記和技術文件。",
       },
     },
-    relatedGroups: ["electronics-design"],
+    relatedGroups: ["digital-logic"],
     relatedTools: ["logic-circuit-simulator"],
   },
   {
@@ -89294,7 +89327,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "tournament-bracket-scheduler",
-    category: "misc",
+    category: "games",
     icon: "list-tree",
     tags: [
       "tournament bracket generator",
@@ -89422,7 +89455,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "輸入 2–32 個隊名或選手姓名，依種子順序建立單敗淘汰對戰表，或安排單循環賽程。排定比賽時間與場地、自動安排輪空，並下載完整賽程 CSV。",
       },
     },
-    relatedGroups: ["sports-diagrams"],
+    relatedTools: [
+      "basketball-tactics-board",
+      "football-tactics-board",
+      "volleyball-rotation-diagram",
+    ],
   },
   {
     slug: "transparent-image-trimmer",
@@ -90464,7 +90501,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "unit-converter",
-    category: "web",
+    category: "math",
     icon: "ruler",
     tags: [
       "unit converter",
@@ -90592,11 +90629,14 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["unit-conversion"],
-    relatedTools: ["number-base-converter"],
+    relatedTools: [
+      "significant-figures-calculator",
+      "screen-size-ppi-calculator",
+    ],
   },
   {
     slug: "unit-price-calculator",
-    category: "misc",
+    category: "finance",
     icon: "box",
     tags: [
       "unit price",
@@ -90722,8 +90762,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "按重量、容量或件數比較最多四種包裝的價格。換算不同單位，計算單位價格並找出最低單價。",
       },
     },
-    relatedGroups: ["financial-calculators", "unit-conversion"],
-    relatedTools: ["unit-converter", "sales-tax-calculator"],
+    relatedGroups: ["pricing-calculations", "unit-conversion"],
+    relatedTools: ["unit-converter", "gross-margin-markup-calculator"],
   },
   {
     slug: "unix-timestamp-converter",
@@ -94039,8 +94079,8 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "在瀏覽器中驗證 PDF 數位簽章。確認簽章與已簽署內容是否相符、簽署後是否有變更，並查看內嵌的憑證。",
       },
     },
-    relatedGroups: ["pdf-inspection", "pdf-comparison"],
-    relatedTools: ["sign-pdf", "pdf-info-viewer", "compare-pdf"],
+    relatedGroups: ["pdf-signatures"],
+    relatedTools: ["sign-pdf", "pdf-info-viewer"],
   },
   {
     slug: "video-audio-editor",
@@ -96311,7 +96351,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "volleyball-rotation-diagram",
-    category: "misc",
+    category: "games",
     icon: "volleyball",
     tags: [
       "volleyball rotation diagram",
@@ -96439,7 +96479,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "輸入室內六人制排球的先發陣容，查看順時針輪轉的六輪站位，找出每輪的發球員和前後排球員，並下載單輪或六輪 PNG 站位圖。",
       },
     },
-    relatedGroups: ["sports-diagrams"],
+    relatedGroups: ["sports-tactics"],
   },
   {
     slug: "warc-viewer",
@@ -96701,6 +96741,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "webcam-test",
     category: "video",
+    secondaryCategories: ["device"],
     icon: "camera",
     tags: ["camera", "webcam", "resolution", "frame rate", "fps", "test"],
     locales: {
@@ -96825,7 +96866,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "wedding-seating-chart-maker",
-    category: "misc",
+    category: "diagram",
     icon: "layout-grid",
     tags: [
       "wedding",
@@ -98014,6 +98055,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "x509-certificate-chain-analyzer",
     category: "network",
+    secondaryCategories: ["crypto"],
     icon: "link-2",
     tags: [
       "x509",
@@ -98144,11 +98186,10 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["public-key-inspection"],
-    relatedTools: ["certificate-public-key-parser", "csr-generator"],
   },
   {
     slug: "xiangqi-board-editor",
-    category: "misc",
+    category: "games",
     icon: "chess-rook",
     tags: [
       "xiangqi",
@@ -98276,7 +98317,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "擺設中國象棋局面，匯入或複製象棋 FEN，並將原方向或翻轉後的棋盤匯出為 PNG 棋圖。",
       },
     },
-    relatedGroups: ["board-game-editors"],
+    relatedGroups: ["game-position-editors"],
   },
   {
     slug: "xls-to-xlsx-converter",
@@ -99062,7 +99103,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   },
   {
     slug: "xrd-pattern-annotator",
-    category: "misc",
+    category: "science",
     icon: "activity",
     tags: [
       "XRD",
@@ -99192,7 +99233,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "從 CSV、XY 或 XYE 資料繪製 X 光繞射圖譜。選取實測的 2θ 資料點、標註繞射峰，再將圖譜下載為 SVG。",
       },
     },
-    relatedGroups: ["chemistry"],
+    relatedGroups: ["crystallography"],
     relatedTools: ["crystal-unit-cell-viewer", "csv-editor"],
   },
   {
@@ -101870,7 +101911,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "acid-base-titration-curve": {
     slug: "acid-base-titration-curve",
-    category: "misc",
+    category: "science",
     icon: "activity",
     tags: [
       "chemistry",
@@ -101998,10 +102039,10 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "繪製強酸、弱酸或弱鹼滴定時，pH 隨滴定液體積變化的曲線。調整體積和濃度、查看當量點，並將曲線資料下載為 CSV。",
       },
     },
-    relatedGroups: ["chemistry"],
+    relatedGroups: ["chemical-solutions"],
     relatedTools: [
-      "chemistry-lab-diagram-maker",
       "solution-concentration-calculator",
+      "chemistry-lab-diagram-maker",
     ],
   },
   "adler32-hash-text-or-file": {
@@ -102139,7 +102180,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "aes-decryptor": {
     slug: "aes-decryptor",
-    category: "web",
+    category: "crypto",
     icon: "lock",
     tags: [
       "aes",
@@ -102271,11 +102312,10 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["aes-encryption"],
-    relatedTools: ["aes-encryptor"],
   },
   "aes-encryptor": {
     slug: "aes-encryptor",
-    category: "web",
+    category: "crypto",
     icon: "lock",
     tags: [
       "aes",
@@ -102407,11 +102447,10 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["aes-encryption"],
-    relatedTools: ["aes-decryptor"],
   },
   "age-file-encryption": {
     slug: "age-file-encryption",
-    category: "web",
+    category: "crypto",
     icon: "lock",
     tags: [
       "age",
@@ -102541,11 +102580,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用密語或原生 age 金鑰加密及解密 .age 檔案。開啟二進位或 ASCII 裝甲格式的 age 檔案，並在瀏覽器中下載結果。",
       },
     },
-    relatedTools: [
-      "aes-encryptor",
-      "aes-decryptor",
-      "openpgp-signature-verifier",
-    ],
+    relatedTools: ["aes-encryptor", "aes-decryptor"],
   },
   "ai-image-upscaler": {
     slug: "ai-image-upscaler",
@@ -106480,7 +106515,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "audio-video-sync-test": {
     slug: "audio-video-sync-test",
     category: "video",
-    secondaryCategories: ["audio"],
+    secondaryCategories: ["audio", "device"],
     icon: "film",
     tags: [
       "audio video sync",
@@ -106609,11 +106644,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "檢查電視、螢幕或擷取設備的聲音是在畫面之前還是之後播放。在瀏覽器中播放閃光和提示音，或下載 60 fps MP4。",
       },
     },
-    relatedTools: [
-      "refresh-rate-test",
-      "microphone-test",
-      "video-frame-extractor",
-    ],
+    relatedTools: ["webcam-test", "microphone-test", "refresh-rate-test"],
   },
   "azw3-to-pdf-converter": {
     slug: "azw3-to-pdf-converter",
@@ -107669,7 +107700,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "base58-encoder": {
     slug: "base58-encoder",
-    category: "crypto",
+    category: "web",
     icon: "binary",
     tags: [
       "base58",
@@ -108470,7 +108501,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "basketball-tactics-board": {
     slug: "basketball-tactics-board",
-    category: "misc",
+    category: "games",
     icon: "circle-dot",
     tags: [
       "basketball tactics board",
@@ -108598,7 +108629,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在半場或全場繪製籃球戰術圖。安排進攻與防守球員，以箭頭標示空手切入、跑位和傳球路線，並下載 PNG 圖片。",
       },
     },
-    relatedGroups: ["sports-diagrams"],
+    relatedGroups: ["sports-tactics"],
   },
   "batch-file-renamer": {
     slug: "batch-file-renamer",
@@ -109290,7 +109321,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "bic-swift-validator": {
     slug: "bic-swift-validator",
-    category: "text",
+    category: "finance",
     icon: "file-text",
     tags: ["bic", "swift", "validator", "bank", "finance"],
     locales: {
@@ -109407,7 +109438,6 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["bank-identifiers"],
-    relatedTools: ["iban-validator"],
   },
   "bilingual-subtitle-merger": {
     slug: "bilingual-subtitle-merger",
@@ -109551,7 +109581,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "bill-splitter": {
     slug: "bill-splitter",
-    category: "misc",
+    category: "finance",
     icon: "credit-card",
     tags: [
       "bill splitter",
@@ -109681,8 +109711,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "聚餐、搭車或團購都能用。支援平分帳單、指定金額或按比例分攤，還能複製每人應付明細。帳單無須上傳。",
       },
     },
-    relatedGroups: ["financial-calculators"],
-    relatedTools: ["compound-interest-calculator"],
+    relatedTools: ["sales-tax-calculator", "percentage-change-calculator"],
   },
   "bin-cue-to-iso-converter": {
     slug: "bin-cue-to-iso-converter",
@@ -111378,7 +111407,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "bridge-hand-editor": {
     slug: "bridge-hand-editor",
-    category: "misc",
+    category: "games",
     icon: "spade",
     tags: [
       "contract bridge",
@@ -111505,7 +111534,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "為北、東、南、西四家編排合約橋牌牌例，設定發牌人與局況，查看大牌點，並匯入或匯出 PBN。",
       },
     },
-    relatedGroups: ["board-game-editors"],
+    relatedGroups: ["game-position-editors"],
   },
   "browser-media-codec-test": {
     slug: "browser-media-codec-test",
@@ -112317,8 +112346,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   camera: {
     slug: "camera",
-    category: "misc",
-    secondaryCategories: ["image", "video"],
+    category: "image",
+    secondaryCategories: ["video"],
     icon: "camera",
     tags: ["camera", "photo", "video", "record", "capture", "selfie"],
     locales: {
@@ -113863,6 +113892,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "certificate-public-key-parser": {
     slug: "certificate-public-key-parser",
     category: "network",
+    secondaryCategories: ["crypto"],
     icon: "lock",
     tags: [
       "x509",
@@ -113992,11 +114022,10 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["public-key-inspection"],
-    relatedTools: ["csr-generator"],
   },
   "chemical-equation-balancer": {
     slug: "chemical-equation-balancer",
-    category: "misc",
+    category: "science",
     icon: "flask-conical",
     tags: [
       "chemistry",
@@ -114123,12 +114152,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "線上平衡化學反應式並檢查兩側原子數。輸入反應式後，可複製結果或在編輯器中開啟。",
       },
     },
-    relatedGroups: ["chemistry"],
-    relatedTools: ["chemical-equation-editor"],
+    relatedGroups: ["chemical-equations"],
   },
   "chemical-equation-editor": {
     slug: "chemical-equation-editor",
-    category: "text",
+    category: "science",
+    secondaryCategories: ["math", "text"],
     icon: "flask-conical",
     tags: [
       "chemistry",
@@ -114256,12 +114285,16 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在線上輸入並預覽化學式和化學方程式。插入電荷、同位素和箭頭，複製 LaTeX 或下載 PNG / SVG。",
       },
     },
-    relatedGroups: ["math-notation", "chemistry"],
-    relatedTools: ["latex-previewer", "svg-to-image-converter"],
+    relatedGroups: ["chemical-equations", "math-notation"],
+    relatedTools: [
+      "chemical-equation-balancer",
+      "latex-previewer",
+      "svg-to-image-converter",
+    ],
   },
   "chemical-structure-editor": {
     slug: "chemical-structure-editor",
-    category: "misc",
+    category: "science",
     icon: "atom",
     tags: [
       "chemistry",
@@ -114390,12 +114423,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "線上繪製二維化學結構式。放置原子，以單鍵、雙鍵或三鍵連接，再將分子結構圖下載為 SVG 或 Molfile。",
       },
     },
-    relatedGroups: ["chemistry"],
-    relatedTools: ["molecular-structure-viewer", "chemical-equation-editor"],
+    relatedGroups: ["molecular-structure"],
   },
   "chemistry-lab-diagram-maker": {
     slug: "chemistry-lab-diagram-maker",
-    category: "diagram",
+    category: "science",
+    secondaryCategories: ["diagram"],
     icon: "flask-conical",
     tags: [
       "chemistry",
@@ -114523,12 +114556,15 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "線上繪製化學實驗裝置圖。排列玻璃器皿與鐵架、加上標註，再下載 SVG，用於實驗報告、學習單或簡報。",
       },
     },
-    relatedGroups: ["chemistry"],
-    relatedTools: ["chemical-structure-editor", "chemical-equation-editor"],
+    relatedTools: [
+      "acid-base-titration-curve",
+      "chemical-equation-editor",
+      "chemical-structure-editor",
+    ],
   },
   "chess-board-editor": {
     slug: "chess-board-editor",
-    category: "misc",
+    category: "games",
     icon: "chess-knight",
     tags: ["chess", "chessboard", "position", "game record", "FEN", "PGN"],
     locales: {
@@ -114648,7 +114684,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "擺設西洋棋局面、匯入或複製 FEN，並重播或記錄對局。可直接編輯 PGN 文字，並將棋譜下載為 PGN 檔案。",
       },
     },
-    relatedGroups: ["board-game-editors"],
+    relatedGroups: ["game-position-editors"],
   },
   "chinese-handwriting-worksheet-generator": {
     slug: "chinese-handwriting-worksheet-generator",
@@ -115331,7 +115367,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "chinese-uppercase-number-converter": {
     slug: "chinese-uppercase-number-converter",
-    category: "misc",
+    category: "math",
     icon: "binary",
     tags: ["converter", "number", "chinese", "uppercase", "currency", "rmb"],
     locales: {
@@ -115452,7 +115488,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["number-notation"],
-    relatedTools: ["roman-numeral-converter", "number-base-converter"],
+    relatedTools: ["roman-numeral-converter"],
   },
   "chm-to-pdf-converter": {
     slug: "chm-to-pdf-converter",
@@ -117686,7 +117722,6 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中比較兩份 PDF。找出變更、新增或刪除的頁面，並排檢視兩個版本，確認外觀差異和可選取文字的變更。",
       },
     },
-    relatedGroups: ["pdf-comparison"],
     relatedTools: ["image-comparator", "text-diff", "pdf-viewer"],
   },
   "compare-word-documents": {
@@ -117820,7 +117855,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "compound-interest-calculator": {
     slug: "compound-interest-calculator",
-    category: "misc",
+    category: "finance",
     icon: "chart-no-axes-column-increasing",
     tags: [
       "finance",
@@ -117946,8 +117981,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "試算每月定期投入的複利成長。透過圖表和逐年明細，查看預估期末金額、累計投入與利息收益。",
       },
     },
-    relatedGroups: ["financial-calculators"],
-    relatedTools: ["bill-splitter"],
+    relatedGroups: ["interest-calculations"],
   },
   "cookie-parser": {
     slug: "cookie-parser",
@@ -118351,7 +118385,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "credit-card-validator": {
     slug: "credit-card-validator",
-    category: "text",
+    category: "finance",
     icon: "credit-card",
     tags: ["credit-card", "validator", "luhn", "payment", "finance"],
     locales: {
@@ -118972,7 +119006,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "crystal-unit-cell-viewer": {
     slug: "crystal-unit-cell-viewer",
-    category: "misc",
+    category: "science",
     icon: "box",
     tags: [
       "crystal structure",
@@ -119101,12 +119135,13 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "旋轉簡單立方、體心立方（BCC）、面心立方（FCC）、鑽石和氯化鈉的 3D 晶體模型。重複排列晶胞，觀察相鄰晶胞共用的粒子位置與最近鄰關係。",
       },
     },
-    relatedGroups: ["chemistry"],
-    relatedTools: ["periodic-table", "chemical-structure-editor"],
+    relatedGroups: ["crystallography"],
+    relatedTools: ["xrd-pattern-annotator", "molecular-structure-viewer"],
   },
   "csr-generator": {
     slug: "csr-generator",
     category: "network",
+    secondaryCategories: ["crypto"],
     icon: "lock",
     tags: [
       "csr",
@@ -119240,7 +119275,6 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["public-key-inspection"],
-    relatedTools: ["certificate-public-key-parser"],
   },
   "css-box-shadow-generator": {
     slug: "css-box-shadow-generator",
@@ -120284,7 +120318,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "csv-random-sampler": {
     slug: "csv-random-sampler",
     category: "spreadsheet",
-    secondaryCategories: ["random"],
+    secondaryCategories: ["random", "math"],
     icon: "table-2",
     tags: [
       "random sample",
@@ -120543,6 +120577,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "csv-to-ofx-converter": {
     slug: "csv-to-ofx-converter",
     category: "spreadsheet",
+    secondaryCategories: ["finance"],
     icon: "landmark",
     tags: [
       "csv",
@@ -121848,6 +121883,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "dc-circuit-lab": {
     slug: "dc-circuit-lab",
     category: "developer",
+    secondaryCategories: ["science"],
     icon: "zap",
     tags: [
       "DC circuit",
@@ -121975,11 +122011,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "比較電阻的串聯、並聯和串並聯直流電路。調整電源電壓，即時查看等效電阻、電流、電壓降與功率。",
       },
     },
-    relatedGroups: ["electronics-design"],
+    relatedGroups: ["analog-circuits"],
+    relatedTools: ["rc-rlc-bode-plot"],
   },
   "dead-pixel-test": {
     slug: "dead-pixel-test",
-    category: "misc",
+    category: "device",
     icon: "monitor",
     tags: ["screen", "monitor", "display", "dead pixel", "stuck pixel", "test"],
     locales: {
@@ -122100,7 +122137,6 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["display-tests"],
-    relatedTools: ["monitor-gradient-test", "refresh-rate-test"],
   },
   "dependency-tree-editor": {
     slug: "dependency-tree-editor",
@@ -122367,7 +122403,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "device-information": {
     slug: "device-information",
-    category: "misc",
+    category: "device",
     icon: "wrench",
     tags: ["device", "browser", "hardware", "screen", "system", "diagnostics"],
     locales: {
@@ -122488,7 +122524,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["device-diagnostics"],
-    relatedTools: ["keyboard-tester", "webcam-test"],
+    relatedTools: [
+      "gpu-information",
+      "refresh-rate-test",
+      "keyboard-tester",
+      "webcam-test",
+    ],
   },
   "dicom-viewer": {
     slug: "dicom-viewer",
@@ -122750,11 +122791,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["djvu"],
-    relatedTools: ["djvu-viewer"],
   },
   "djvu-viewer": {
     slug: "djvu-viewer",
-    category: "document",
+    category: "ebook",
+    secondaryCategories: ["document"],
     icon: "book-open",
     tags: ["djvu", "djv", "viewer", "reader", "scanned", "book", "document"],
     locales: {
@@ -122875,7 +122916,6 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["djvu"],
-    relatedTools: ["djvu-to-pdf-converter"],
   },
   "dmarc-record-generator": {
     slug: "dmarc-record-generator",
@@ -125932,7 +125972,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "dynamic-geometry": {
     slug: "dynamic-geometry",
-    category: "misc",
+    category: "math",
+    secondaryCategories: ["diagram"],
     icon: "drafting-compass",
     tags: ["geometry", "math", "sketchpad", "compass", "construction"],
     locales: {
@@ -126052,17 +126093,16 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在線上進行動態幾何作圖與測量、繪製函數圖形，並匯入支援的 GSP4 圖稿。拖曳點即可更新相關圖形，圖稿可匯出為向量 PDF 或 SVG。",
       },
     },
-    relatedGroups: ["geometry-construction"],
     relatedTools: [
-      "svg-to-pdf-converter",
-      "svg-viewer",
-      "svg-optimizer",
+      "ray-optics-simulator",
+      "plot-digitizer",
       "svg-to-image-converter",
     ],
   },
   "e-invoice-viewer": {
     slug: "e-invoice-viewer",
     category: "document",
+    secondaryCategories: ["finance"],
     icon: "receipt-text",
     tags: [
       "e-invoice",
@@ -126193,6 +126233,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在線上開啟 XRechnung XML、ZUGFeRD 或 Factur-X PDF。直接在瀏覽器中檢視買賣雙方、發票明細、加值稅與合計金額，無須上傳檔案。",
       },
     },
+    relatedGroups: ["invoice-documents"],
     relatedTools: [
       "ofd-invoice-extractor",
       "pdf-viewer",
@@ -126337,7 +126378,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "electricity-cost-calculator": {
     slug: "electricity-cost-calculator",
-    category: "misc",
+    category: "finance",
     icon: "zap",
     tags: [
       "electricity",
@@ -126464,8 +126505,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "根據電器功率、使用時數和天數估算運轉費用；也可輸入已知用電量、電價和固定費用估算電費。",
       },
     },
-    relatedGroups: ["financial-calculators", "unit-conversion"],
-    relatedTools: ["unit-converter", "unit-price-calculator"],
+    relatedGroups: ["unit-conversion"],
   },
   "email-attachment-extractor": {
     slug: "email-attachment-extractor",
@@ -128307,7 +128347,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "epub-validator": {
     slug: "epub-validator",
-    category: "document",
+    category: "ebook",
+    secondaryCategories: ["document"],
     icon: "file-check",
     tags: ["epub", "epubcheck", "ebook", "validator", "publishing"],
     locales: {
@@ -128432,7 +128473,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "equation-editor": {
     slug: "equation-editor",
-    category: "text",
+    category: "math",
+    secondaryCategories: ["text"],
     icon: "calculator",
     tags: ["equation", "formula", "latex", "math", "png", "svg", "pdf"],
     locales: {
@@ -128693,7 +128735,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "eu-vat-number-validator": {
     slug: "eu-vat-number-validator",
-    category: "text",
+    category: "finance",
     icon: "file-text",
     tags: ["vat", "tax", "validator", "business", "finance", "eu"],
     locales: {
@@ -128813,12 +128855,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "依國家代碼、格式與校驗碼驗證歐盟 VAT 號碼——完全在瀏覽器中執行，不上傳任何資料。",
       },
     },
-    relatedGroups: ["business-identifiers"],
-    relatedTools: ["iban-validator"],
+    relatedTools: ["invoice-receipt-generator", "sales-tax-calculator"],
   },
   "excel-to-ofx-converter": {
     slug: "excel-to-ofx-converter",
     category: "spreadsheet",
+    secondaryCategories: ["finance"],
     icon: "landmark",
     tags: [
       "excel",
@@ -131179,8 +131221,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "開啟 Garmin FIT 活動或路線檔案，在瀏覽器中查看 GPS 軌跡與記錄的統計資料，並將 FIT 轉換為 GPX。",
       },
     },
-    relatedGroups: ["geospatial-file-viewing"],
-    relatedTools: ["gpx-viewer", "gpx-to-geojson-converter"],
+    relatedGroups: ["activity-track-viewing"],
+    relatedTools: ["tcx-viewer"],
   },
   "floor-plan-measurement": {
     slug: "floor-plan-measurement",
@@ -131718,7 +131760,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "football-tactics-board": {
     slug: "football-tactics-board",
-    category: "misc",
+    category: "games",
     icon: "goal",
     tags: [
       "football tactics board",
@@ -131846,11 +131888,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在全場示意圖上安排足球陣型，移動球員與足球，以箭頭標示跑位和傳球路線，並下載 PNG 戰術圖。",
       },
     },
-    relatedGroups: ["sports-diagrams"],
+    relatedGroups: ["sports-tactics"],
   },
   "fourier-waveform-synthesizer": {
     slug: "fourier-waveform-synthesizer",
     category: "audio",
+    secondaryCategories: ["math"],
     icon: "activity",
     tags: [
       "fourier series",
@@ -131984,7 +132027,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "fraction-calculator": {
     slug: "fraction-calculator",
-    category: "misc",
+    category: "math",
     icon: "calculator",
     tags: [
       "fractions",
@@ -132110,8 +132153,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "計算分數與帶分數的加減乘除或約分。查看精確結果、對應小數及計算步驟。",
       },
     },
-    relatedGroups: ["math-calculators"],
-    relatedTools: ["percentage-change-calculator", "unit-converter"],
+    relatedGroups: ["numeric-calculations"],
   },
   "fuse-bead-pattern-maker": {
     slug: "fuse-bead-pattern-maker",
@@ -132239,7 +132281,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "gamepad-tester": {
     slug: "gamepad-tester",
-    category: "misc",
+    category: "device",
     icon: "gamepad-2",
     tags: [
       "gamepad",
@@ -132368,7 +132410,6 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["input-device-tests"],
-    relatedTools: ["keyboard-tester", "mouse-tester"],
   },
   "gcode-viewer": {
     slug: "gcode-viewer",
@@ -133732,7 +133773,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "依座標邊界裁切 GeoTIFF，或在網格上繪製矩形。下載保留原始解析度、波段及座標系統的地理定位 TIFF。",
       },
     },
-    relatedGroups: ["geospatial-file-viewing"],
+    relatedGroups: ["geotiff-processing"],
     relatedTools: ["geotiff-viewer", "epsg-coordinate-transformer"],
   },
   "geotiff-viewer": {
@@ -133869,8 +133910,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 GeoTIFF（.tif 或 .tiff），檢視網格波段、像素尺寸、座標參考系統和範圍，並將彩色或單一波段預覽下載為 PNG。",
       },
     },
-    relatedGroups: ["geospatial-file-viewing"],
-    relatedTools: ["epsg-coordinate-transformer"],
+    relatedGroups: ["geotiff-processing"],
+    relatedTools: ["geotiff-cropper", "epsg-coordinate-transformer"],
   },
   "gif-compressor": {
     slug: "gif-compressor",
@@ -135290,7 +135331,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "go-sgf-editor": {
     slug: "go-sgf-editor",
-    category: "misc",
+    category: "games",
     icon: "layout-grid",
     tags: ["go", "SGF", "weiqi", "baduk", "kifu", "game record", "variations"],
     locales: {
@@ -135410,11 +135451,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "開啟 SGF 棋譜並逐手重播，記錄落子與停一手、瀏覽變化並編輯註解。可複製棋譜文字或下載更新後的 SGF 檔案。",
       },
     },
-    relatedGroups: ["board-game-editors"],
+    relatedGroups: ["game-position-editors"],
   },
   "gpu-information": {
     slug: "gpu-information",
-    category: "web",
+    category: "device",
     icon: "cpu",
     tags: ["gpu", "graphics", "webgl", "hardware", "device", "diagnostics"],
     locales: {
@@ -135535,7 +135576,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["device-diagnostics"],
-    relatedTools: ["device-information", "user-agent-parser"],
+    relatedTools: ["device-information", "refresh-rate-test"],
   },
   "gpx-kml-converter": {
     slug: "gpx-kml-converter",
@@ -136202,8 +136243,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "依序合併 GPX 檔案，或依記錄區段或距離拆分 GPS 航跡。在地圖上預覽航跡並下載編輯後的 GPX 檔案。",
       },
     },
-    relatedGroups: ["geospatial-file-viewing"],
-    relatedTools: ["gpx-track-trimmer", "gpx-viewer", "gpx-kml-converter"],
+    relatedGroups: ["gpx-track-editing"],
+    relatedTools: ["gpx-track-trimmer", "gpx-viewer"],
   },
   "gpx-track-trimmer": {
     slug: "gpx-track-trimmer",
@@ -136472,8 +136513,13 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "開啟 GPX 檔案，在地圖上查看 GPS 軌跡、路線和航點。沿途查看海拔變化，並掌握總距離、累計爬升和累計下降。",
       },
     },
-    relatedGroups: ["geospatial-file-viewing"],
-    relatedTools: ["gpx-to-geojson-converter", "geojson-viewer"],
+    relatedGroups: ["gpx-track-editing", "activity-track-viewing"],
+    relatedTools: [
+      "gpx-track-trimmer",
+      "gpx-track-merge-split",
+      "gpx-to-geojson-converter",
+      "gpx-to-csv-converter",
+    ],
   },
   "graphql-schema-explorer": {
     slug: "graphql-schema-explorer",
@@ -136740,7 +136786,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "gross-margin-markup-calculator": {
     slug: "gross-margin-markup-calculator",
-    category: "misc",
+    category: "finance",
     icon: "chart-no-axes-column-increasing",
     tags: ["gross margin", "markup", "gross profit", "selling price", "cost"],
     locales: {
@@ -136860,11 +136906,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "根據單位成本和售價比較毛利、毛利率及加成率，計算達到目標毛利率或加成率的最低售價。",
       },
     },
-    relatedGroups: ["financial-calculators"],
-    relatedTools: [
-      "loan-amortization-calculator",
-      "compound-interest-calculator",
-    ],
+    relatedGroups: ["pricing-calculations"],
+    relatedTools: ["unit-price-calculator", "sales-tax-calculator"],
   },
   "gtfs-viewer": {
     slug: "gtfs-viewer",
@@ -139442,7 +139485,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "iban-validator": {
     slug: "iban-validator",
-    category: "text",
+    category: "finance",
     icon: "file-text",
     tags: ["iban", "validator", "bank", "finance", "payment"],
     locales: {
@@ -139551,7 +139594,6 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["bank-identifiers"],
-    relatedTools: ["bic-swift-validator"],
   },
   "ical-event-generator": {
     slug: "ical-event-generator",
@@ -143846,7 +143888,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "invoice-receipt-generator": {
     slug: "invoice-receipt-generator",
-    category: "misc",
+    category: "finance",
+    secondaryCategories: ["document"],
     icon: "file-text",
     tags: ["invoice", "receipt", "payment", "line items", "print", "PDF"],
     locales: {
@@ -143966,8 +144009,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "填寫客戶資料、品項明細、稅額和合計，製作商業請款單或收據。預覽後可列印或另存為 PDF。",
       },
     },
-    relatedGroups: ["financial-calculators"],
-    relatedTools: ["sales-tax-calculator", "printer-test-page-generator"],
+    relatedGroups: ["invoice-documents"],
+    relatedTools: ["sales-tax-calculator", "pdf-viewer"],
   },
   "ip-cidr-normalizer": {
     slug: "ip-cidr-normalizer",
@@ -148313,6 +148356,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "jwk-pem-converter": {
     slug: "jwk-pem-converter",
     category: "web",
+    secondaryCategories: ["crypto"],
     icon: "lock",
     tags: [
       "jwk",
@@ -148447,6 +148491,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "jwt-decoder-verifier": {
     slug: "jwt-decoder-verifier",
     category: "web",
+    secondaryCategories: ["crypto"],
     icon: "lock",
     tags: [
       "jwt",
@@ -148580,11 +148625,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["jwt"],
-    relatedTools: ["jwt-signer"],
   },
   "jwt-signer": {
     slug: "jwt-signer",
     category: "web",
+    secondaryCategories: ["crypto"],
     icon: "lock",
     tags: [
       "jwt",
@@ -148718,7 +148763,6 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["jwt"],
-    relatedTools: ["jwt-decoder-verifier"],
   },
   "kana-flashcard-generator": {
     slug: "kana-flashcard-generator",
@@ -148995,6 +149039,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "karnaugh-map-solver": {
     slug: "karnaugh-map-solver",
     category: "developer",
+    secondaryCategories: ["science"],
     icon: "layout-grid",
     tags: [
       "Karnaugh map",
@@ -149122,8 +149167,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "編輯二至四個變數的真值表或卡諾圖，將 0、1 和無關項分組，找出並複製最簡的 SOP 或 POS 布林表示式。",
       },
     },
-    relatedGroups: ["electronics-design"],
-    relatedTools: ["logic-circuit-simulator"],
+    relatedGroups: ["digital-logic"],
   },
   "keccak-hash-text-or-file": {
     slug: "keccak-hash-text-or-file",
@@ -149265,7 +149309,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "keyboard-tester": {
     slug: "keyboard-tester",
-    category: "misc",
+    category: "device",
     icon: "keyboard",
     tags: [
       "keyboard",
@@ -149393,7 +149437,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["input-device-tests"],
-    relatedTools: ["mouse-tester", "gamepad-tester"],
+    relatedTools: ["mouse-tester"],
   },
   "kml-geojson-converter": {
     slug: "kml-geojson-converter",
@@ -150318,7 +150362,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "對 LAS 和 LAZ 光達點雲進行降採樣，可每隔 N 個點保留一個點，或每個體素保留一個點。匯出保留原始座標和屬性的 LAS 檔案。",
       },
     },
-    relatedGroups: ["geospatial-file-viewing", "3d-model-viewing"],
+    relatedGroups: ["3d-model-viewing"],
     relatedTools: ["las-laz-viewer", "mesh-simplifier", "ply-viewer"],
   },
   "las-laz-viewer": {
@@ -150444,12 +150488,13 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 LAS 和 LAZ 光達檔案，查看三維點雲、調整點大小，並了解大型檔案中顯示的點數。",
       },
     },
-    relatedGroups: ["3d-model-viewing", "geospatial-file-viewing"],
-    relatedTools: ["ply-viewer"],
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["las-laz-point-cloud-thinner", "ply-viewer"],
   },
   "latex-previewer": {
     slug: "latex-previewer",
     category: "document",
+    secondaryCategories: ["math"],
     icon: "file-text",
     tags: ["latex", "tex", "math", "document", "preview", "viewer"],
     locales: {
@@ -150574,7 +150619,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "latex-to-mathml-converter": {
     slug: "latex-to-mathml-converter",
-    category: "text",
+    category: "math",
+    secondaryCategories: ["text"],
     icon: "calculator",
     tags: [
       "latex",
@@ -151099,7 +151145,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "linear-regression-calculator": {
     slug: "linear-regression-calculator",
-    category: "misc",
+    category: "math",
     icon: "activity",
     tags: [
       "linear regression",
@@ -151227,10 +151273,10 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "貼上成對的 X 和 Y 值，求出最小平方法迴歸直線、斜率、截距和 R²。查看散佈圖，並根據任意 X 預測 Y。",
       },
     },
-    relatedGroups: ["math-calculators", "data-statistics"],
+    relatedGroups: ["data-statistics"],
     relatedTools: [
+      "plot-digitizer",
       "standard-deviation-percentile-calculator",
-      "percentage-change-calculator",
     ],
   },
   "list-comparer": {
@@ -151360,7 +151406,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "loan-amortization-calculator": {
     slug: "loan-amortization-calculator",
-    category: "misc",
+    category: "finance",
     icon: "calculator",
     tags: [
       "loan",
@@ -151487,8 +151533,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "計算本息平均攤還或本金平均攤還的每月還款金額，查看利息總額、每月剩餘本金並下載還款明細。",
       },
     },
-    relatedGroups: ["financial-calculators"],
-    relatedTools: ["compound-interest-calculator", "bill-splitter"],
+    relatedGroups: ["interest-calculations"],
   },
   "local-font-book": {
     slug: "local-font-book",
@@ -151750,6 +151795,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "logic-circuit-simulator": {
     slug: "logic-circuit-simulator",
     category: "developer",
+    secondaryCategories: ["science"],
     icon: "network",
     tags: [
       "digital logic",
@@ -151876,8 +151922,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在線上組裝與模擬數位邏輯電路。連接邏輯閘、切換二進位輸入，即時查看輸出變化。可從半加器或全加器範例開始。",
       },
     },
-    relatedGroups: ["electronics-design"],
-    relatedTools: ["number-base-converter"],
+    relatedGroups: ["digital-logic"],
+    relatedTools: [
+      "karnaugh-map-solver",
+      "timing-diagram-editor",
+      "number-base-converter",
+    ],
   },
   "lorem-ipsum-generator": {
     slug: "lorem-ipsum-generator",
@@ -153027,6 +153077,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "mailing-label-printer": {
     slug: "mailing-label-printer",
     category: "misc",
+    secondaryCategories: ["document"],
     icon: "mails",
     tags: [
       "address labels",
@@ -153162,7 +153213,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "markdown-html-to-epub-converter": {
     slug: "markdown-html-to-epub-converter",
-    category: "document",
+    category: "ebook",
+    secondaryCategories: ["document"],
     icon: "book-open",
     tags: ["markdown", "html", "epub", "ebook", "chapters", "converter"],
     locales: {
@@ -154201,7 +154253,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "matrix-calculator": {
     slug: "matrix-calculator",
-    category: "misc",
+    category: "math",
     icon: "layout-grid",
     tags: [
       "matrix calculator",
@@ -154329,8 +154381,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "計算矩陣的加、減、乘、轉置、行列式、反矩陣、秩與簡化列梯形式。貼上試算表資料並複製精確結果。",
       },
     },
-    relatedGroups: ["math-calculators"],
-    relatedTools: ["fraction-calculator", "linear-regression-calculator"],
+    relatedTools: ["linear-regression-calculator", "equation-editor"],
   },
   "mbox-to-eml-converter": {
     slug: "mbox-to-eml-converter",
@@ -154869,8 +154920,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟 MBTiles 檔案。預覽點陣地圖和向量圖磚、切換圖層，並查看圖磚涵蓋範圍、縮放層級和圖徵屬性。",
       },
     },
-    relatedGroups: ["geospatial-file-viewing", "map-tile-archives"],
-    relatedTools: ["pmtiles-viewer", "geopackage-viewer", "geojson-viewer"],
+    relatedGroups: ["map-tile-archives"],
   },
   "md4-hash-text-or-file": {
     slug: "md4-hash-text-or-file",
@@ -156819,6 +156869,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "microphone-test": {
     slug: "microphone-test",
     category: "audio",
+    secondaryCategories: ["device"],
     icon: "audio-lines",
     tags: [
       "audio",
@@ -158949,7 +159000,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "molar-mass-calculator": {
     slug: "molar-mass-calculator",
-    category: "misc",
+    category: "science",
     icon: "flask-conical",
     tags: [
       "chemistry",
@@ -159076,12 +159127,16 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "根據化學式計算莫耳質量和各元素的質量百分比，並換算克數與莫耳數。",
       },
     },
-    relatedGroups: ["chemistry"],
-    relatedTools: ["chemical-equation-balancer", "chemical-equation-editor"],
+    relatedGroups: ["chemical-equations"],
+    relatedTools: [
+      "solution-concentration-calculator",
+      "chemical-equation-balancer",
+      "periodic-table",
+    ],
   },
   "molecular-structure-viewer": {
     slug: "molecular-structure-viewer",
-    category: "misc",
+    category: "science",
     icon: "atom",
     tags: [
       "SMILES",
@@ -159209,12 +159264,16 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "根據 SMILES 繪製二維分子結構。放大檢視化學鍵、原子和電荷，再將結構圖下載為 PNG 或 SVG。",
       },
     },
-    relatedGroups: ["chemistry"],
-    relatedTools: ["molar-mass-calculator", "chemical-equation-editor"],
+    relatedGroups: ["molecular-structure"],
+    relatedTools: [
+      "chemical-structure-editor",
+      "molar-mass-calculator",
+      "crystal-unit-cell-viewer",
+    ],
   },
   "monitor-gradient-test": {
     slug: "monitor-gradient-test",
-    category: "misc",
+    category: "device",
     icon: "columns-2",
     tags: [
       "monitor",
@@ -159342,11 +159401,10 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["display-tests"],
-    relatedTools: ["dead-pixel-test", "refresh-rate-test"],
   },
   "morse-code-converter": {
     slug: "morse-code-converter",
-    category: "misc",
+    category: "text",
     icon: "file-text",
     tags: [
       "morse",
@@ -159469,7 +159527,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "mouse-tester": {
     slug: "mouse-tester",
-    category: "misc",
+    category: "device",
     icon: "mouse",
     tags: [
       "mouse",
@@ -159601,7 +159659,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["input-device-tests"],
-    relatedTools: ["keyboard-tester", "gamepad-tester", "multitouch-test"],
+    relatedTools: ["keyboard-tester"],
   },
   "mov-to-mp4-converter": {
     slug: "mov-to-mp4-converter",
@@ -160141,7 +160199,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "multitouch-test": {
     slug: "multitouch-test",
-    category: "misc",
+    category: "device",
     icon: "hand",
     tags: [
       "touchscreen test",
@@ -162270,7 +162328,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "number-base-converter": {
     slug: "number-base-converter",
-    category: "web",
+    category: "math",
     icon: "binary",
     tags: [
       "number base",
@@ -162397,10 +162455,10 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在二進制、八進制、十進制、十六進制、32/36/62/64 進制和自定義進制 (2-64) 之間轉換數字。",
       },
     },
-    relatedGroups: ["number-bases"],
+    relatedGroups: ["number-notation"],
     relatedTools: [
-      "base16-encoder",
       "uuid-base64-hex-decimal-octal-binary-converter",
+      "base16-encoder",
     ],
   },
   "numbers-to-xlsx-converter": {
@@ -163311,6 +163369,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "ofd-invoice-extractor": {
     slug: "ofd-invoice-extractor",
     category: "document",
+    secondaryCategories: ["finance"],
     icon: "file-text",
     tags: [
       "ofd",
@@ -163439,7 +163498,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "從 OFD 格式的中國增值稅發票擷取發票號碼、開票日期、購買方、銷售方、稅額和價稅合計。無須上傳檔案，即可複製欄位或下載 JSON。",
       },
     },
-    relatedGroups: ["ofd-document"],
+    relatedGroups: ["ofd-document", "invoice-documents"],
     relatedTools: ["ofd-viewer", "ofd-to-pdf-converter"],
   },
   "ofd-to-pdf-converter": {
@@ -163977,6 +164036,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "op-amp-gain-calculator": {
     slug: "op-amp-gain-calculator",
     category: "developer",
+    secondaryCategories: ["science"],
     icon: "calculator",
     tags: [
       "op amp",
@@ -164104,7 +164164,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "計算運算放大器的反相與非反相增益，依目標增益求出回授電阻值，並檢查輸出電壓是否超出擺幅限制。",
       },
     },
-    relatedGroups: ["electronics-design"],
+    relatedGroups: ["analog-circuits"],
   },
   "openapi-diff": {
     slug: "openapi-diff",
@@ -164505,6 +164565,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "openpgp-signature-verifier": {
     slug: "openpgp-signature-verifier",
     category: "network",
+    secondaryCategories: ["crypto"],
     icon: "file-check",
     tags: [
       "OpenPGP",
@@ -164778,7 +164839,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "orbital-diagram-practice": {
     slug: "orbital-diagram-practice",
-    category: "misc",
+    category: "science",
     icon: "atom",
     tags: [
       "electron configuration",
@@ -164905,8 +164966,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "練習從氫到氪的電子組態。在軌域方框內填入電子，檢查基態排列，再與答案比對。",
       },
     },
-    relatedGroups: ["chemistry"],
-    relatedTools: ["periodic-table"],
+    relatedGroups: ["atomic-properties"],
   },
   "osm-pbf-preview": {
     slug: "osm-pbf-preview",
@@ -165183,7 +165243,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "password-strength-checker": {
     slug: "password-strength-checker",
-    category: "text",
+    category: "crypto",
     icon: "lock",
     tags: ["password", "security", "strength", "validator"],
     locales: {
@@ -165304,7 +165364,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["secure-credentials"],
-    relatedTools: ["random-password-generator", "bip39-mnemonic-generator"],
+    relatedTools: ["random-password-generator"],
   },
   "pbkdf2-key-derivation": {
     slug: "pbkdf2-key-derivation",
@@ -166464,8 +166524,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "線上移除 PDF 的作者、標題、關鍵字、日期和 XMP 中繼資料，並下載新的副本。檔案全程在瀏覽器中處理。",
       },
     },
-    relatedGroups: ["pdf-protection"],
-    relatedTools: ["pdf-info-viewer", "pdf-redactor", "protect-pdf"],
+    relatedGroups: ["pdf-privacy"],
+    relatedTools: ["pdf-redactor", "pdf-info-viewer"],
   },
   "pdf-ocr": {
     slug: "pdf-ocr",
@@ -166974,8 +167034,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中遮蔽 PDF 內容。搜尋所有頁面的關鍵字和片語，或手動框選簽名、圖片等內容，再下載永久移除所標記內容的 PDF。",
       },
     },
-    relatedGroups: ["pdf-protection"],
-    relatedTools: ["pdf-metadata-remover", "pdf-viewer", "protect-pdf"],
+    relatedGroups: ["pdf-privacy"],
+    relatedTools: ["pdf-metadata-remover", "pdf-viewer"],
   },
   "pdf-splitter": {
     slug: "pdf-splitter",
@@ -168274,7 +168334,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "percentage-change-calculator": {
     slug: "percentage-change-calculator",
-    category: "misc",
+    category: "math",
+    secondaryCategories: ["finance"],
     icon: "arrow-left-right",
     tags: [
       "percentage change",
@@ -168400,12 +168461,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "計算兩個數值之間的百分比增減，查看帶正負號的變化量、交換原始值和新值，並複製結果。",
       },
     },
-    relatedGroups: ["financial-calculators"],
-    relatedTools: ["gross-margin-markup-calculator", "unit-price-calculator"],
+    relatedGroups: ["numeric-calculations", "pricing-calculations"],
+    relatedTools: ["gross-margin-markup-calculator"],
   },
   "periodic-table": {
     slug: "periodic-table",
-    category: "misc",
+    category: "science",
     icon: "table-2",
     tags: [
       "periodic table",
@@ -168532,12 +168593,13 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "查詢全部 118 種化學元素。輸入元素名稱、符號或原子序，查看所屬的族與週期、原子質量及電子組態。",
       },
     },
-    relatedGroups: ["chemistry"],
-    relatedTools: ["molar-mass-calculator", "chemical-structure-editor"],
+    relatedGroups: ["atomic-properties"],
+    relatedTools: ["molar-mass-calculator"],
   },
   "pgp-key-generator": {
     slug: "pgp-key-generator",
     category: "network",
+    secondaryCategories: ["crypto"],
     icon: "lock",
     tags: [
       "pgp",
@@ -169219,6 +169281,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "plot-digitizer": {
     slug: "plot-digitizer",
     category: "image",
+    secondaryCategories: ["math"],
     icon: "chart-spline",
     tags: [
       "plot digitizer",
@@ -169347,7 +169410,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "從圖表圖片擷取資料。校準線性或對數座標軸，從折線圖或散佈圖手動取點，並將座標下載為 CSV。",
       },
     },
-    relatedTools: ["image-cropper", "csv-editor", "csv-to-xlsx-converter"],
+    relatedTools: [
+      "csv-editor",
+      "linear-regression-calculator",
+      "csv-to-xlsx-converter",
+      "image-cropper",
+    ],
   },
   "ply-to-stl-obj-converter": {
     slug: "ply-to-stl-obj-converter",
@@ -169747,8 +169815,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中開啟本機 PMTiles v3 地圖。預覽點陣和向量圖磚、切換圖層並查看涵蓋範圍，不必載入整個封存檔。",
       },
     },
-    relatedGroups: ["geospatial-file-viewing", "map-tile-archives"],
-    relatedTools: ["mbtiles-viewer", "geopackage-viewer"],
+    relatedGroups: ["map-tile-archives"],
+    relatedTools: ["mbtiles-viewer"],
   },
   "png-optimizer": {
     slug: "png-optimizer",
@@ -170016,6 +170084,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "polygon-area-perimeter-calculator": {
     slug: "polygon-area-perimeter-calculator",
     category: "geo",
+    secondaryCategories: ["math"],
     icon: "ruler",
     tags: [
       "polygon",
@@ -171740,6 +171809,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "printer-test-page-generator": {
     slug: "printer-test-page-generator",
     category: "pdf",
+    secondaryCategories: ["device"],
     icon: "printer",
     tags: [
       "printer test page",
@@ -171867,11 +171937,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "建立並預覽 A4 或 US Letter 測試頁。下載包含色塊、細線、對齊標記和 100 毫米尺規的彩色或灰階 PDF。",
       },
     },
-    relatedTools: ["pdf-viewer", "pdf-info-viewer", "image-to-pdf-converter"],
+    relatedTools: ["pdf-viewer", "pdf-to-grayscale", "mailing-label-printer"],
   },
   "probability-distribution-calculator": {
     slug: "probability-distribution-calculator",
-    category: "misc",
+    category: "math",
     icon: "chart-no-axes-column-increasing",
     tags: [
       "probability distribution",
@@ -171998,10 +172068,10 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "計算常態、二項與卜瓦松分布的機率。求下尾、上尾、區間或恰好發生指定次數的機率，並複製結果。",
       },
     },
-    relatedGroups: ["math-calculators", "data-statistics"],
+    relatedGroups: ["data-statistics"],
     relatedTools: [
       "standard-deviation-percentile-calculator",
-      "linear-regression-calculator",
+      "survey-sample-size-calculator",
     ],
   },
   "protect-pdf": {
@@ -172135,7 +172205,6 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["pdf-protection"],
-    relatedTools: ["remove-pdf-owner-password", "pdf-redactor", "pdf-viewer"],
   },
   "psd-viewer": {
     slug: "psd-viewer",
@@ -173711,6 +173780,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "random-number-generator": {
     slug: "random-number-generator",
     category: "random",
+    secondaryCategories: ["math"],
     icon: "binary",
     tags: ["random", "number", "generator", "dice", "lottery", "draw"],
     locales: {
@@ -174611,7 +174681,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "ray-optics-simulator": {
     slug: "ray-optics-simulator",
-    category: "diagram",
+    category: "science",
+    secondaryCategories: ["diagram"],
     icon: "scan-line",
     tags: [
       "ray optics",
@@ -174739,11 +174810,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "使用反射鏡、透鏡和光源建立並追蹤光路。將光路圖下載為 PNG 或 SVG，用於物理教學或實驗報告。",
       },
     },
-    relatedTools: ["chemistry-lab-diagram-maker", "dynamic-geometry"],
+    relatedTools: ["dynamic-geometry"],
   },
   "rc-rlc-bode-plot": {
     slug: "rc-rlc-bode-plot",
     category: "developer",
+    secondaryCategories: ["science"],
     icon: "activity",
     tags: [
       "Bode plot",
@@ -174871,11 +174943,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "繪出 RC 與串聯 RLC 濾波器的增益和相位。輸入電阻、電容和電感值，即可求得截止頻率、共振頻率，以及指定頻率的增益。",
       },
     },
-    relatedGroups: ["electronics-design"],
+    relatedGroups: ["analog-circuits"],
   },
   "refresh-rate-test": {
     slug: "refresh-rate-test",
-    category: "misc",
+    category: "device",
     icon: "activity",
     tags: ["screen", "monitor", "display", "refresh rate", "hz", "test"],
     locales: {
@@ -174996,7 +175068,6 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["display-tests"],
-    relatedTools: ["dead-pixel-test", "monitor-gradient-test"],
   },
   "regex-tester-replacer": {
     slug: "regex-tester-replacer",
@@ -175246,7 +175317,6 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["pdf-protection"],
-    relatedTools: ["protect-pdf", "pdf-viewer"],
   },
   "resize-pdf-pages": {
     slug: "resize-pdf-pages",
@@ -175384,6 +175454,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "reverberation-time-calculator": {
     slug: "reverberation-time-calculator",
     category: "audio",
+    secondaryCategories: ["science"],
     icon: "clock3",
     tags: [
       "reverberation time",
@@ -176584,7 +176655,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "roman-numeral-converter": {
     slug: "roman-numeral-converter",
-    category: "misc",
+    category: "math",
     icon: "binary",
     tags: [
       "roman numeral",
@@ -176711,14 +176782,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["number-notation"],
-    relatedTools: [
-      "chinese-uppercase-number-converter",
-      "number-base-converter",
-    ],
   },
   "room-mode-calculator": {
     slug: "room-mode-calculator",
     category: "audio",
+    secondaryCategories: ["science"],
     icon: "box",
     tags: [
       "room mode calculator",
@@ -176849,7 +176917,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "rot-cipher": {
     slug: "rot-cipher",
-    category: "web",
+    category: "crypto",
     icon: "lock",
     tags: ["cipher", "rot13", "rot47", "encryption", "decryption", "text"],
     locales: {
@@ -177490,7 +177558,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "rubiks-cube-algorithm-animator": {
     slug: "rubiks-cube-algorithm-animator",
-    category: "misc",
+    category: "games",
     icon: "box",
     tags: [
       "Rubik's Cube",
@@ -177618,7 +177686,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "貼上 3×3 魔術方塊公式，在可拖曳的 3D 方塊上逐步查看轉動。可以播放、暫停、逐步操作，也可輸入設定步驟，從指定狀態開始。",
       },
     },
-    relatedGroups: ["board-game-editors"],
+    relatedGroups: ["twisty-puzzles"],
   },
   "s3-file-manager": {
     slug: "s3-file-manager",
@@ -177886,7 +177954,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "sales-tax-calculator": {
     slug: "sales-tax-calculator",
-    category: "misc",
+    category: "finance",
     icon: "calculator",
     tags: [
       "sales tax",
@@ -178013,8 +178081,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "根據輸入的稅率為價格加稅，或從含稅總價中拆出銷售稅、加值稅或 GST，查看未稅價格、稅額和含稅價格。",
       },
     },
-    relatedGroups: ["financial-calculators"],
-    relatedTools: ["gross-margin-markup-calculator", "eu-vat-number-validator"],
+    relatedGroups: ["pricing-calculations"],
+    relatedTools: ["invoice-receipt-generator"],
   },
   "screen-recorder": {
     slug: "screen-recorder",
@@ -178153,7 +178221,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "screen-size-ppi-calculator": {
     slug: "screen-size-ppi-calculator",
-    category: "misc",
+    category: "device",
+    secondaryCategories: ["math"],
     icon: "monitor",
     tags: [
       "screen size",
@@ -178282,7 +178351,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["display-tests"],
-    relatedTools: ["device-information", "unit-converter"],
+    relatedTools: ["refresh-rate-test", "unit-converter"],
   },
   "screenshot-stitcher": {
     slug: "screenshot-stitcher",
@@ -181221,12 +181290,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中簽署 PDF。手寫簽名、輸入姓名或使用簽名圖片，將簽名放在任一頁並調整大小，完成後下載已簽署的 PDF。",
       },
     },
-    relatedGroups: ["pdf-form-editing"],
-    relatedTools: ["pdf-form-filler", "pdf-viewer", "verify-pdf-signatures"],
+    relatedGroups: ["pdf-form-editing", "pdf-signatures"],
+    relatedTools: ["verify-pdf-signatures", "pdf-form-filler", "pdf-viewer"],
   },
   "significant-figures-calculator": {
     slug: "significant-figures-calculator",
-    category: "misc",
+    category: "math",
     icon: "hash",
     tags: [
       "significant figures",
@@ -181353,7 +181422,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "計算十進位數或科學記號中的有效數字位數，並依指定位數四捨五入。複製結果時保留末尾的零。",
       },
     },
-    relatedGroups: ["math-calculators"],
+    relatedGroups: ["numeric-calculations"],
     relatedTools: ["fraction-calculator", "unit-converter"],
   },
   "siphash-128-2-4-hash-text-or-file": {
@@ -182001,7 +182070,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "solution-concentration-calculator": {
     slug: "solution-concentration-calculator",
-    category: "misc",
+    category: "science",
     icon: "flask-conical",
     tags: [
       "solution concentration",
@@ -182128,8 +182197,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "根據目標濃度和最終體積，計算配製溶液所需的溶質質量或稀釋所需的原液體積。",
       },
     },
-    relatedGroups: ["chemistry"],
-    relatedTools: ["molar-mass-calculator", "unit-converter"],
+    relatedGroups: ["chemical-solutions"],
+    relatedTools: ["molar-mass-calculator"],
   },
   "spf-record-validator": {
     slug: "spf-record-validator",
@@ -183068,6 +183137,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "ssh-key-generator": {
     slug: "ssh-key-generator",
     category: "network",
+    secondaryCategories: ["crypto"],
     icon: "lock",
     tags: [
       "ssh",
@@ -183204,6 +183274,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "ssh-public-key-fingerprint": {
     slug: "ssh-public-key-fingerprint",
     category: "network",
+    secondaryCategories: ["crypto"],
     icon: "lock",
     tags: [
       "ssh",
@@ -183338,7 +183409,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "standard-deviation-percentile-calculator": {
     slug: "standard-deviation-percentile-calculator",
-    category: "misc",
+    category: "math",
     icon: "chart-no-axes-column-increasing",
     tags: [
       "standard deviation",
@@ -183466,8 +183537,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "貼上資料集，計算樣本或母體的標準差、變異數、平均數、中位數，以及 0 到 100 之間的任意百分位數。",
       },
     },
-    relatedGroups: ["math-calculators", "data-statistics"],
-    relatedTools: ["percentage-change-calculator", "fraction-calculator"],
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "probability-distribution-calculator",
+      "linear-regression-calculator",
+    ],
   },
   "step-to-glb-converter": {
     slug: "step-to-glb-converter",
@@ -185593,7 +185667,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "survey-sample-size-calculator": {
     slug: "survey-sample-size-calculator",
-    category: "misc",
+    category: "math",
     icon: "contact-round",
     tags: [
       "sample size",
@@ -185720,7 +185794,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "依選定的信心水準和誤差範圍，估算問卷需要多少份完整回覆。輸入母體大小，可對有限母體進行校正。",
       },
     },
-    relatedGroups: ["data-statistics", "math-calculators"],
+    relatedGroups: ["data-statistics"],
     relatedTools: ["csv-random-sampler", "probability-distribution-calculator"],
   },
   "svg-optimizer": {
@@ -186853,8 +186927,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "開啟 TCX 活動或路線檔案，在瀏覽器中查看 GPS 軌跡與活動統計資料，並將 TCX 轉換為 GPX。",
       },
     },
-    relatedGroups: ["geospatial-file-viewing"],
-    relatedTools: ["fit-viewer", "gpx-viewer", "gpx-to-geojson-converter"],
+    relatedGroups: ["activity-track-viewing"],
   },
   "test-email-address-generator": {
     slug: "test-email-address-generator",
@@ -187768,7 +187841,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "textgrid-editor": {
     slug: "textgrid-editor",
-    category: "music",
+    category: "audio",
     icon: "audio-lines",
     tags: [
       "textgrid",
@@ -188540,6 +188613,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "timing-diagram-editor": {
     slug: "timing-diagram-editor",
     category: "developer",
+    secondaryCategories: ["science"],
     icon: "audio-lines",
     tags: [
       "digital timing",
@@ -188666,7 +188740,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在線上編輯數位訊號波形，在同一條時間軸上預覽訊號的變化，並下載 SVG 圖檔或 WaveJSON，用於設計筆記和技術文件。",
       },
     },
-    relatedGroups: ["electronics-design"],
+    relatedGroups: ["digital-logic"],
     relatedTools: ["logic-circuit-simulator"],
   },
   tldr: {
@@ -189431,7 +189505,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "tournament-bracket-scheduler": {
     slug: "tournament-bracket-scheduler",
-    category: "misc",
+    category: "games",
     icon: "list-tree",
     tags: [
       "tournament bracket generator",
@@ -189559,7 +189633,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "輸入 2–32 個隊名或選手姓名，依種子順序建立單敗淘汰對戰表，或安排單循環賽程。排定比賽時間與場地、自動安排輪空，並下載完整賽程 CSV。",
       },
     },
-    relatedGroups: ["sports-diagrams"],
+    relatedTools: [
+      "basketball-tactics-board",
+      "football-tactics-board",
+      "volleyball-rotation-diagram",
+    ],
   },
   "transparent-image-trimmer": {
     slug: "transparent-image-trimmer",
@@ -190601,7 +190679,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "unit-converter": {
     slug: "unit-converter",
-    category: "web",
+    category: "math",
     icon: "ruler",
     tags: [
       "unit converter",
@@ -190729,11 +190807,14 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["unit-conversion"],
-    relatedTools: ["number-base-converter"],
+    relatedTools: [
+      "significant-figures-calculator",
+      "screen-size-ppi-calculator",
+    ],
   },
   "unit-price-calculator": {
     slug: "unit-price-calculator",
-    category: "misc",
+    category: "finance",
     icon: "box",
     tags: [
       "unit price",
@@ -190859,8 +190940,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "按重量、容量或件數比較最多四種包裝的價格。換算不同單位，計算單位價格並找出最低單價。",
       },
     },
-    relatedGroups: ["financial-calculators", "unit-conversion"],
-    relatedTools: ["unit-converter", "sales-tax-calculator"],
+    relatedGroups: ["pricing-calculations", "unit-conversion"],
+    relatedTools: ["unit-converter", "gross-margin-markup-calculator"],
   },
   "unix-timestamp-converter": {
     slug: "unix-timestamp-converter",
@@ -194176,8 +194257,8 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "在瀏覽器中驗證 PDF 數位簽章。確認簽章與已簽署內容是否相符、簽署後是否有變更，並查看內嵌的憑證。",
       },
     },
-    relatedGroups: ["pdf-inspection", "pdf-comparison"],
-    relatedTools: ["sign-pdf", "pdf-info-viewer", "compare-pdf"],
+    relatedGroups: ["pdf-signatures"],
+    relatedTools: ["sign-pdf", "pdf-info-viewer"],
   },
   "video-audio-editor": {
     slug: "video-audio-editor",
@@ -196448,7 +196529,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "volleyball-rotation-diagram": {
     slug: "volleyball-rotation-diagram",
-    category: "misc",
+    category: "games",
     icon: "volleyball",
     tags: [
       "volleyball rotation diagram",
@@ -196576,7 +196657,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "輸入室內六人制排球的先發陣容，查看順時針輪轉的六輪站位，找出每輪的發球員和前後排球員，並下載單輪或六輪 PNG 站位圖。",
       },
     },
-    relatedGroups: ["sports-diagrams"],
+    relatedGroups: ["sports-tactics"],
   },
   "warc-viewer": {
     slug: "warc-viewer",
@@ -196838,6 +196919,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "webcam-test": {
     slug: "webcam-test",
     category: "video",
+    secondaryCategories: ["device"],
     icon: "camera",
     tags: ["camera", "webcam", "resolution", "frame rate", "fps", "test"],
     locales: {
@@ -196962,7 +197044,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "wedding-seating-chart-maker": {
     slug: "wedding-seating-chart-maker",
-    category: "misc",
+    category: "diagram",
     icon: "layout-grid",
     tags: [
       "wedding",
@@ -198151,6 +198233,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "x509-certificate-chain-analyzer": {
     slug: "x509-certificate-chain-analyzer",
     category: "network",
+    secondaryCategories: ["crypto"],
     icon: "link-2",
     tags: [
       "x509",
@@ -198281,11 +198364,10 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["public-key-inspection"],
-    relatedTools: ["certificate-public-key-parser", "csr-generator"],
   },
   "xiangqi-board-editor": {
     slug: "xiangqi-board-editor",
-    category: "misc",
+    category: "games",
     icon: "chess-rook",
     tags: [
       "xiangqi",
@@ -198413,7 +198495,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "擺設中國象棋局面，匯入或複製象棋 FEN，並將原方向或翻轉後的棋盤匯出為 PNG 棋圖。",
       },
     },
-    relatedGroups: ["board-game-editors"],
+    relatedGroups: ["game-position-editors"],
   },
   "xls-to-xlsx-converter": {
     slug: "xls-to-xlsx-converter",
@@ -199199,7 +199281,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   },
   "xrd-pattern-annotator": {
     slug: "xrd-pattern-annotator",
-    category: "misc",
+    category: "science",
     icon: "activity",
     tags: [
       "XRD",
@@ -199329,7 +199411,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "從 CSV、XY 或 XYE 資料繪製 X 光繞射圖譜。選取實測的 2θ 資料點、標註繞射峰，再將圖譜下載為 SVG。",
       },
     },
-    relatedGroups: ["chemistry"],
+    relatedGroups: ["crystallography"],
     relatedTools: ["crystal-unit-cell-viewer", "csv-editor"],
   },
   "xxhash-xxh3-128-hash-text-or-file": {

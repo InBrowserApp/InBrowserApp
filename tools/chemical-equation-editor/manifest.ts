@@ -1,7 +1,8 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "text",
+  category: "science",
+  secondaryCategories: ["math", "text"],
   icon: "flask-conical",
   tags: [
     "chemistry",
@@ -12,6 +13,10 @@ export const tool = defineTool({
     "latex",
     "svg",
   ],
-  relatedGroups: ["math-notation", "chemistry"],
-  relatedTools: ["latex-previewer", "svg-to-image-converter"],
+  relatedGroups: ["chemical-equations", "math-notation"],
+  relatedTools: [
+    "chemical-equation-balancer",
+    "latex-previewer",
+    "svg-to-image-converter",
+  ],
 })

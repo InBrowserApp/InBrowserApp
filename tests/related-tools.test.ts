@@ -1,3 +1,4 @@
+import { toolRegistry } from "../packages/tool-registry/src/generated/registry"
 import { describe, expect, test } from "vitest"
 import { assertRelatedToolDeclarations } from "../packages/tool-registry/src/generate/load"
 import { createRelatedToolIndex } from "../packages/tool-registry/src/related-tools"
@@ -33,6 +34,17 @@ describe("related tool recommendations", () => {
     expect(createRelatedToolIndex([...tools].reverse()).get("source")).toEqual(
       index.get("source")
     )
+  })
+
+  test("prioritizes same-workflow tools in the published catalog", () => {
+    const index = createRelatedToolIndex(toolRegistry)
+
+    expect(index.get("ray-optics-simulator")?.[0]).toBe("dynamic-geometry")
+    expect(index.get("geotiff-viewer")?.[0]).toBe("geotiff-cropper")
+    expect(index.get("chemical-structure-editor")).toContain(
+      "molecular-structure-viewer"
+    )
+    expect(index.get("verify-pdf-signatures")).not.toContain("compare-pdf")
   })
 
   test("identifies missing targets and self-links together", () => {

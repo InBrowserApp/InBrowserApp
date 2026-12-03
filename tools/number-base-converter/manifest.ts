@@ -1,7 +1,7 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "web",
+  category: "math",
   icon: "binary",
   tags: [
     "number base",
@@ -11,9 +11,9 @@ export const tool = defineTool({
     "radix",
     "developer tools",
   ],
-  relatedGroups: ["number-bases"],
+  relatedGroups: ["number-notation"],
   relatedTools: [
-    "base16-encoder",
     "uuid-base64-hex-decimal-octal-binary-converter",
+    "base16-encoder",
   ],
 })

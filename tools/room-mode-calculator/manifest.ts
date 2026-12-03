@@ -2,6 +2,7 @@ import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
   category: "audio",
+  secondaryCategories: ["science"],
   icon: "box",
   tags: [
     "room mode calculator",

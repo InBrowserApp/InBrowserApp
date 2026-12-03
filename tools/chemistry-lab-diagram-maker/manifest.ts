@@ -1,10 +1,14 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "diagram",
+  category: "science",
+  secondaryCategories: ["diagram"],
   icon: "flask-conical",
-  relatedGroups: ["chemistry"],
-  relatedTools: ["chemical-structure-editor", "chemical-equation-editor"],
+  relatedTools: [
+    "acid-base-titration-curve",
+    "chemical-equation-editor",
+    "chemical-structure-editor",
+  ],
   tags: [
     "chemistry",
     "lab diagram",

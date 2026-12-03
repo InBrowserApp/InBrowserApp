@@ -50,7 +50,11 @@ second set of rules. Keep detailed policies in the linked references.
   verified behavior from untested assumptions. Write tests for meaningful
   behavior and regressions; do not add tests that merely repeat implementation.
 
-## Related tools
+## Categories and related tools
+
+- Choose the primary category for the task a user comes to complete. Use a
+  secondary category when it offers another useful way to find the tool. Save
+  `misc` for tools without a more specific home.
 
 - Every tool manifest needs at least one entry in `relatedGroups` or
   `relatedTools`. Reuse a group slug when another tool serves the same

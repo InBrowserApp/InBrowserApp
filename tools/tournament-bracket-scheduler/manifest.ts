@@ -1,8 +1,13 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "misc",
+  category: "games",
   icon: "list-tree",
+  relatedTools: [
+    "basketball-tactics-board",
+    "football-tactics-board",
+    "volleyball-rotation-diagram",
+  ],
   tags: [
     "tournament bracket generator",
     "tournament schedule maker",
@@ -12,5 +17,4 @@ export const tool = defineTool({
     "fixture generator",
     "match schedule csv",
   ],
-  relatedGroups: ["sports-diagrams"],
 })
