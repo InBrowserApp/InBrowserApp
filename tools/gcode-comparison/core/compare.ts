@@ -1,4 +1,4 @@
-export const metricKeys = [
+const metricKeys = [
   "time",
   "length",
   "mass",
