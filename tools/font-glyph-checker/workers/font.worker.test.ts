@@ -1,6 +1,6 @@
 // @vitest-environment node
 import { readFileSync } from "node:fs"
-import { readUnicodeCoverage } from "@workspace/font-data"
+import { readPreferredUnicodeCoverage } from "@workspace/font-data"
 import { afterEach, expect, it, vi } from "vitest"
 import type { FontResponse } from "./font.worker"
 
@@ -22,7 +22,10 @@ it("sends compact Unicode maps for the supported font containers", async () => {
     await worker.onmessage!({ data: new File([new Uint8Array(bytes)], name) })
     const result = worker.postMessage.mock.lastCall?.[0] as FontResponse
     if ("error" in result) throw new Error(`Failed to parse ${name}`)
-    const has = readUnicodeCoverage(new DataView(result.cmap))
+    const has = readPreferredUnicodeCoverage(
+      new DataView(result.cmap),
+      result.glyphCount
+    )
     expect(has(65)).toBe(true)
     expect(has(0x6f22)).toBe(false)
     expect(result.cmap.byteLength).toBeLessThan(bytes.byteLength)

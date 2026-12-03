@@ -14,10 +14,12 @@ const pageSize = 60
 
 export function Results({
   coverage,
+  busy,
   messages: m,
   lang,
 }: {
   coverage: Coverage
+  busy: boolean
   messages: Messages
   lang: string
 }) {
@@ -25,7 +27,7 @@ export function Results({
   const [limit, setLimit] = useState(pageSize)
   const number = useMemo(() => new Intl.NumberFormat(lang), [lang])
   return (
-    <ToolPanelCard>
+    <ToolPanelCard aria-busy={busy}>
       <CardHeader className="flex flex-row flex-wrap items-center justify-between gap-2 pb-3">
         <CardTitle>
           <h2>{m.results}</h2>
@@ -33,6 +35,7 @@ export function Results({
         {missing.length > 0 && (
           <ToolCopyButton
             value={() => missing.map(({ character }) => character).join("")}
+            disabled={busy}
             copyLabel={m.copy}
             copiedLabel={m.copied}
             failedLabel={m.copyFailed}
@@ -50,11 +53,11 @@ export function Results({
                 ["missing", missing.length],
               ] as const
             ).map(([key, count]) => (
-              <div key={key} className="min-w-0">
+              <div key={key} className="flex min-w-0 flex-col">
                 <dt className="text-xs wrap-anywhere text-muted-foreground">
                   {m[key]}
                 </dt>
-                <dd className="mt-1 text-base font-semibold tabular-nums">
+                <dd className="mt-auto pt-1 text-base font-semibold tabular-nums">
                   <bdi>{number.format(count)}</bdi>
                 </dd>
               </div>
@@ -74,7 +77,9 @@ export function Results({
                     key={codePoint}
                     className="min-w-0 rounded-lg border px-2 py-2.5 text-center"
                   >
-                    <bdi className="block text-2xl leading-9">{character}</bdi>
+                    <bdi className="block text-2xl leading-9">
+                      {/\p{M}/u.test(character) ? `◌${character}` : character}
+                    </bdi>
                     <bdi dir="ltr" className="block font-mono text-xs">
                       {codePoint}
                     </bdi>

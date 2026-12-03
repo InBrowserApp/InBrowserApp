@@ -78,7 +78,7 @@ describe("font glyph coverage checker", () => {
     fill("AB漢かな漢")
     const worker = pick("sample.woff2")
     expect(screen.getByText(m.reading)).toBeTruthy()
-    worker.finish({ cmap: cmap() })
+    worker.finish({ cmap: cmap(), glyphCount: 4 })
     expect(screen.getByText("sample.woff2")).toBeTruthy()
     expect(screen.getAllByRole("listitem")).toHaveLength(3)
     const row = screen.getAllByRole("listitem")[0]!
@@ -98,34 +98,36 @@ describe("font glyph coverage checker", () => {
     const old = pick("superseded.ttf")
     const current = pick("good.ttf")
     expect(old.terminate).toHaveBeenCalled()
-    old.finish({ cmap: cmap() })
+    old.finish({ cmap: cmap(), glyphCount: 4 })
     expect(screen.queryByText("superseded.ttf")).toBeNull()
-    current.finish({ cmap: cmap() })
+    current.finish({ cmap: cmap(), glyphCount: 4 })
     fill("A漢")
     pick("invalid.ttf").finish({ error: true })
     expect(screen.getByRole("alert").textContent).toBe(m.invalid)
     expect(screen.getByText("good.ttf")).toBeTruthy()
     expect(screen.getByText("U+6F22")).toBeTruthy()
-    pick("invalid-cmap.ttf").finish({ cmap: new ArrayBuffer(1) })
+    pick("invalid-cmap.ttf").finish({ cmap: new ArrayBuffer(1), glyphCount: 4 })
     expect(screen.getByRole("alert").textContent).toBe(m.invalid)
     const failed = pick("failed.ttf")
     act(() => failed.onerror?.())
     expect(screen.getByRole("alert").textContent).toBe(m.invalid)
   })
 
-  it("shows an inline error for a malformed font that fails when looking up a character", () => {
+  it("rejects a truncated map on import and keeps the previous results", () => {
     vi.stubGlobal("Worker", TestWorker)
     render(<FontGlyphChecker messages={m} lang="en" />)
-    const data = cmap().slice(0, 28)
-    pick("malformed.ttf").finish({ cmap: data })
-    fill("A")
+    pick("good.ttf").finish({ cmap: cmap(), glyphCount: 4 })
+    fill("A漢")
+    pick("malformed.ttf").finish({ cmap: cmap().slice(0, 28), glyphCount: 4 })
     expect(screen.getByRole("alert").textContent).toBe(m.invalid)
+    expect(screen.getByText("good.ttf")).toBeTruthy()
+    expect(screen.getByText("U+6F22")).toBeTruthy()
   })
 
   it("lets users reveal additional missing characters", () => {
     vi.stubGlobal("Worker", TestWorker)
     render(<FontGlyphChecker messages={m} lang="en" />)
-    pick("large.ttf").finish({ cmap: cmap() })
+    pick("large.ttf").finish({ cmap: cmap(), glyphCount: 4 })
     fill(
       Array.from({ length: 61 }, (_, index) =>
         String.fromCodePoint(0x4e00 + index)

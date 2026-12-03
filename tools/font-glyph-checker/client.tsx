@@ -1,4 +1,4 @@
-import { useDeferredValue, useId, useMemo, useState } from "react"
+import { useDeferredValue, useId, useMemo, useRef, useState } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Button } from "@workspace/ui/components/ui/button"
 import { FieldLabel } from "@workspace/ui/components/ui/field"
@@ -22,15 +22,12 @@ export default function FontGlyphChecker({
   const [text, setText] = useState("")
   const deferred = useDeferredValue(text)
   const { font, loading, invalid, open } = useFont()
-  const analysis = useMemo(() => {
-    if (!font || !deferred) return undefined
-    try {
-      return { coverage: checkCoverage(deferred, font.hasCharacter) }
-    } catch {
-      return { error: true }
-    }
-  }, [font, deferred])
-  const coverage = analysis?.coverage
+  const textBox = useRef<HTMLTextAreaElement>(null)
+  const coverage = useMemo(
+    () =>
+      font && deferred ? checkCoverage(deferred, font.hasCharacter) : undefined,
+    [font, deferred]
+  )
 
   return (
     <div className="flex min-w-0 flex-col gap-4">
@@ -55,7 +52,7 @@ export default function FontGlyphChecker({
               {m.reading}
             </p>
           )}
-          {(invalid || analysis?.error) && (
+          {invalid && (
             <p role="alert" className="mt-2 text-sm text-destructive">
               {m.invalid}
             </p>
@@ -66,6 +63,7 @@ export default function FontGlyphChecker({
             {m.text}
           </FieldLabel>
           <Textarea
+            ref={textBox}
             id={id}
             dir="auto"
             className="field-sizing-fixed min-h-48 resize-y"
@@ -74,21 +72,29 @@ export default function FontGlyphChecker({
             spellCheck={false}
             onChange={(event) => setText(event.currentTarget.value)}
           />
+          {!text && (
+            <Button
+              type="button"
+              variant="outline"
+              className="min-h-10 self-start"
+              onClick={() => {
+                setText(sample)
+                textBox.current?.focus()
+              }}
+            >
+              <FlaskConical data-icon="inline-start" aria-hidden="true" />
+              {m.sample}
+            </Button>
+          )}
         </div>
       </div>
-      {(!text || text === sample) && (
-        <Button
-          type="button"
-          variant="outline"
-          className="min-h-10 self-start"
-          onClick={() => setText(sample)}
-        >
-          <FlaskConical data-icon="inline-start" aria-hidden="true" />
-          {m.sample}
-        </Button>
-      )}
       {coverage && !loading && (
-        <Results coverage={coverage} messages={m} lang={lang} />
+        <Results
+          coverage={coverage}
+          busy={text !== deferred}
+          messages={m}
+          lang={lang}
+        />
       )}
     </div>
   )

@@ -32,15 +32,96 @@ export function readSfnt(data: Uint8Array) {
     const tag = String.fromCharCode(...data.subarray(entry, entry + 4))
     const offset = view.getUint32(entry + 8)
     const length = view.getUint32(entry + 12)
+    if (offset + length > data.byteLength) throw new Error("INVALID_FONT")
     tables.set(tag, new DataView(data.buffer, data.byteOffset + offset, length))
   }
-  return { kind, tables }
+  return { kind, tables } as const
 }
 
-export function readUnicodeCoverage(cmap: DataView) {
-  const subtables: { offset: number; format: number }[] = []
-  for (let i = 0; i < cmap.getUint16(2); i++) {
-    const entry = 4 + i * 8
+type NominalLookup = (codePoint: number) => number
+
+function readFormat4(table: DataView): NominalLookup {
+  const segments = table.getUint16(6) / 2
+  const ends = 14
+  const starts = ends + segments * 2 + 2
+  const deltas = starts + segments * 2
+  const ranges = deltas + segments * 2
+  const glyphArray = ranges + segments * 2
+  if (
+    !Number.isInteger(segments) ||
+    segments === 0 ||
+    glyphArray > table.byteLength
+  ) {
+    throw new Error("INVALID_FONT")
+  }
+  for (let index = 0; index < segments; index++) {
+    const start = table.getUint16(starts + index * 2)
+    const end = table.getUint16(ends + index * 2)
+    const offset = ranges + index * 2
+    const range = table.getUint16(offset)
+    if (
+      start > end ||
+      (range &&
+        (offset + range < glyphArray ||
+          offset + range + 2 * (end - start + 1) > table.byteLength))
+    ) {
+      throw new Error("INVALID_FONT")
+    }
+  }
+
+  return (codePoint) => {
+    if (codePoint > 0xffff) return 0
+    let low = 0
+    let high = segments - 1
+    while (low <= high) {
+      const index = (low + high) >>> 1
+      if (codePoint > table.getUint16(ends + index * 2)) {
+        low = index + 1
+        continue
+      }
+      const start = table.getUint16(starts + index * 2)
+      if (codePoint < start) {
+        high = index - 1
+        continue
+      }
+      const delta = table.getInt16(deltas + index * 2)
+      const offset = ranges + index * 2
+      const range = table.getUint16(offset)
+      if (!range) return (codePoint + delta) & 0xffff
+      const glyph = table.getUint16(offset + range + 2 * (codePoint - start))
+      return glyph === 0 ? 0 : (glyph + delta) & 0xffff
+    }
+    return 0
+  }
+}
+
+function readGroups(table: DataView, format: 12 | 13): NominalLookup {
+  const groups = table.getUint32(12)
+  if (16 + groups * 12 > table.byteLength) throw new Error("INVALID_FONT")
+  return (codePoint) => {
+    let low = 0
+    let high = groups - 1
+    while (low <= high) {
+      const index = (low + high) >>> 1
+      const group = 16 + index * 12
+      const start = table.getUint32(group)
+      const end = table.getUint32(group + 4)
+      if (codePoint < start) high = index - 1
+      else if (codePoint > end) low = index + 1
+      else {
+        const glyph = table.getUint32(group + 8)
+        return format === 13 ? glyph : glyph + codePoint - start
+      }
+    }
+    return 0
+  }
+}
+
+function readUnicodeSubtables(cmap: DataView) {
+  const subtables: { format: 4 | 12 | 13; lookup: NominalLookup }[] = []
+  const count = cmap.getUint16(2)
+  for (let index = 0; index < count; index++) {
+    const entry = 4 + index * 8
     const platform = cmap.getUint16(entry)
     const encoding = cmap.getUint16(entry + 2)
     if (
@@ -50,60 +131,37 @@ export function readUnicodeCoverage(cmap: DataView) {
       continue
     const offset = cmap.getUint32(entry + 4)
     const format = cmap.getUint16(offset)
-    if ([4, 12, 13].includes(format)) subtables.push({ offset, format })
-  }
-  if (!subtables.length) throw new Error("INVALID_FONT")
-
-  function hasCharacter(codepoint: number) {
-    return subtables.some(({ offset, format }) => {
-      if (format === 4) {
-        if (codepoint > 0xffff) return false
-        const segments = cmap.getUint16(offset + 6) / 2
-        const ends = offset + 14
-        const starts = ends + segments * 2 + 2
-        const deltas = starts + segments * 2
-        const ranges = deltas + segments * 2
-        let low = 0
-        let high = segments - 1
-        while (low <= high) {
-          const i = (low + high) >>> 1
-          if (codepoint > cmap.getUint16(ends + i * 2)) {
-            low = i + 1
-            continue
-          }
-          const start = cmap.getUint16(starts + i * 2)
-          if (codepoint < start) {
-            high = i - 1
-            continue
-          }
-          const delta = cmap.getInt16(deltas + i * 2)
-          const range = cmap.getUint16(ranges + i * 2)
-          if (!range) return ((codepoint + delta) & 0xffff) !== 0
-          const glyph = cmap.getUint16(
-            ranges + i * 2 + range + 2 * (codepoint - start)
-          )
-          return glyph !== 0 && ((glyph + delta) & 0xffff) !== 0
-        }
-        return false
-      }
-      const groups = cmap.getUint32(offset + 12)
-      let low = 0
-      let high = groups - 1
-      while (low <= high) {
-        const mid = (low + high) >>> 1
-        const group = offset + 16 + mid * 12
-        const start = cmap.getUint32(group)
-        const end = cmap.getUint32(group + 4)
-        if (codepoint < start) high = mid - 1
-        else if (codepoint > end) low = mid + 1
-        else {
-          const glyph = cmap.getUint32(group + 8)
-          return (format === 13 ? glyph : glyph + codepoint - start) !== 0
-        }
-      }
-      return false
+    if (format !== 4 && format !== 12 && format !== 13) continue
+    const length =
+      format === 4 ? cmap.getUint16(offset + 2) : cmap.getUint32(offset + 4)
+    if (offset + length > cmap.byteLength) throw new Error("INVALID_FONT")
+    const table = new DataView(cmap.buffer, cmap.byteOffset + offset, length)
+    subtables.push({
+      format,
+      lookup: format === 4 ? readFormat4(table) : readGroups(table, format),
     })
   }
+  if (!subtables.length) throw new Error("INVALID_FONT")
+  return subtables
+}
 
-  return hasCharacter
+export function readUnicodeCoverage(cmap: DataView) {
+  const subtables = readUnicodeSubtables(cmap)
+  return (codePoint: number) =>
+    subtables.some(({ lookup }) => lookup(codePoint) !== 0)
+}
+
+export function readPreferredUnicodeCoverage(
+  cmap: DataView,
+  glyphCount: number
+) {
+  const subtables = readUnicodeSubtables(cmap)
+  const preferred =
+    subtables.find(({ format }) => format === 12) ??
+    subtables.find(({ format }) => format === 13) ??
+    subtables[0]!
+  return (codePoint: number) => {
+    const glyph = preferred.lookup(codePoint)
+    return glyph > 0 && glyph < glyphCount
+  }
 }

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react"
-import { readUnicodeCoverage } from "@workspace/font-data"
+import { readPreferredUnicodeCoverage } from "@workspace/font-data"
 import type { FontResponse } from "./workers/font.worker"
 
 export function useFont() {
@@ -8,29 +8,30 @@ export function useFont() {
     name: string
     hasCharacter: (point: number) => boolean
   }>()
-  const [loading, setLoading] = useState(false)
-  const [invalid, setInvalid] = useState(false)
+  const [status, setStatus] = useState<"idle" | "reading" | "invalid">("idle")
 
   useEffect(() => () => active.current?.terminate(), [])
 
   function open(file: File) {
     active.current?.terminate()
-    setLoading(true)
-    setInvalid(false)
+    setStatus("reading")
 
     function finish(result: FontResponse) {
       active.current?.terminate()
       active.current = undefined
-      setLoading(false)
       if ("error" in result) {
-        setInvalid(true)
+        setStatus("invalid")
         return
       }
       try {
-        const hasCharacter = readUnicodeCoverage(new DataView(result.cmap))
+        const hasCharacter = readPreferredUnicodeCoverage(
+          new DataView(result.cmap),
+          result.glyphCount
+        )
         setFont({ name: file.name, hasCharacter })
+        setStatus("idle")
       } catch {
-        setInvalid(true)
+        setStatus("invalid")
       }
     }
 
@@ -52,5 +53,10 @@ export function useFont() {
     }
   }
 
-  return { font, loading, invalid, open }
+  return {
+    font,
+    loading: status === "reading",
+    invalid: status === "invalid",
+    open,
+  }
 }
