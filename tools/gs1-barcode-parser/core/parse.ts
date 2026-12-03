@@ -10,7 +10,11 @@ export async function parseGs1(source: string): Promise<Field[] | null> {
     // Warehouse checks may start with a standalone lot or date.
     encoder.setValidationEnabled(GS1encoder.validation.RequisiteAIs, false)
     if (input.startsWith("(")) {
+      // Printed labels and copied fields may include spacing at AI boundaries.
       encoder.aiDataStr = input
+        .split(/(?<!\\)(\(\d{2,4}\))/g)
+        .map((part) => part.trim())
+        .join("")
     } else if (/^https?:\/\//i.test(input)) {
       encoder.dataStr = input.replace(/^https?/i, (scheme) =>
         scheme.toLowerCase()

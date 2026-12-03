@@ -25,21 +25,21 @@ const example = "(01)09521234543213(17)271231(10)LOT-204B(21)00042"
 export default function Gs1BarcodeParser({ messages }: { messages: Messages }) {
   const inputId = useId()
   const [input, setInput] = useState("")
-  const [fields, setFields] = useState<Field[]>([])
-  const [error, setError] = useState("")
+  const [result, setResult] = useState<
+    Field[] | "invalid" | "unavailable" | null
+  >(null)
+  const fields = Array.isArray(result) ? result : []
+  const error = typeof result === "string" ? messages[result] : ""
   const [busy, setBusy] = useState(false)
 
   async function parse(source: string) {
     setBusy(true)
-    setFields([])
-    setError("")
+    setResult(null)
     try {
       const { parseGs1 } = await import("./core/parse")
-      const result = await parseGs1(source)
-      if (result) setFields(result)
-      else setError(messages.invalid)
+      setResult((await parseGs1(source)) ?? "invalid")
     } catch {
-      setError(messages.unavailable)
+      setResult("unavailable")
     } finally {
       setBusy(false)
     }
@@ -69,8 +69,7 @@ export default function Gs1BarcodeParser({ messages }: { messages: Messages }) {
                 readOnly={busy}
                 onChange={(event) => {
                   setInput(event.currentTarget.value)
-                  setFields([])
-                  setError("")
+                  setResult(null)
                 }}
               />
               <p
@@ -116,7 +115,11 @@ export default function Gs1BarcodeParser({ messages }: { messages: Messages }) {
             <CardTitle role="status">{messages.results}</CardTitle>
             <ToolCopyButton
               value={() =>
-                fields.map(({ ai, value }) => `(${ai}) ${value}`).join("\n")
+                fields
+                  .map(
+                    ({ ai, value }) => `(${ai}) ${value.replaceAll("(", "\\(")}`
+                  )
+                  .join("\n")
               }
               copyLabel={messages.copy}
               copiedLabel={messages.copied}

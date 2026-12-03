@@ -10,6 +10,7 @@ const expected = [
 
 test.each([
   "(01)09521234543213(10)LOT-204B(17)271231",
+  "(01) 09521234543213 \r\n (10) LOT-204B\n(17)\t271231",
   "]d2010952123454321310LOT-204B\u001d17271231",
   "]C1010952123454321310LOT-204B{GS}17271231",
   "010952123454321310LOT-204B{GS}17271231",
@@ -21,11 +22,11 @@ test.each([
 
 test("preserves leading zeros and literal parentheses in field values", async () => {
   await expect(
-    parseGs1("(01)09521234543213(21)00042(99)ABC\\(DEF)")
+    parseGs1("(01)09521234543213(21)00042(99)ABC\\(15)")
   ).resolves.toEqual([
     expected[0],
     { ai: "21", title: "SERIAL", value: "00042" },
-    { ai: "99", title: "INTERNAL", value: "ABC(DEF)" },
+    { ai: "99", title: "INTERNAL", value: "ABC(15)" },
   ])
 })
 
@@ -48,6 +49,7 @@ test("preserves the raw variable-length field when a separator was omitted", asy
 test.each([
   "",
   "(01)09521234543210",
+  "(01)0952 1234543213",
   "(01)09521234543213(17)271331",
   "https://example.org/not-gs1",
   "]C0ordinary Code128",
