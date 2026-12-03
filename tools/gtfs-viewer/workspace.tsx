@@ -6,7 +6,7 @@ import { cn } from "@workspace/ui/lib/utils"
 import { firstDeparture, type Feed, type Route, type Trip } from "./core/feed"
 import { listTrips } from "./core/selection"
 import { TripDetails } from "./trip-details"
-import type { Messages } from "./client"
+import type { Messages } from "./messages"
 
 const batchSize = 80
 

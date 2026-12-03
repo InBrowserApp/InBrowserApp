@@ -5,7 +5,7 @@ import { Clock3, MapPin } from "@workspace/ui/icons"
 import { cn } from "@workspace/ui/lib/utils"
 import { tripTimes, type Feed, type Trip } from "./core/feed"
 import { mapTrip } from "./core/selection"
-import type { Messages } from "./client"
+import type { Messages } from "./messages"
 
 export function TripDetails({
   feed,

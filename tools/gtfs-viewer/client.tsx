@@ -3,9 +3,8 @@ import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { FileArchive } from "@workspace/ui/icons"
 import { Workspace } from "./workspace"
 import type { Feed, FeedResult } from "./core/feed"
-import type Catalog from "./messages/en.json"
+import type { Messages } from "./messages"
 
-export type Messages = Omit<typeof Catalog, "article">
 type Source = { revision: number; name: string; feed: Feed; sample: boolean }
 
 export default function Client({
