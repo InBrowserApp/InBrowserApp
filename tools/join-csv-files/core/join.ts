@@ -1,5 +1,5 @@
 export type Table = { headers: string[]; rows: string[][] }
-export type Status = "matched" | "firstOnly" | "secondOnly"
+type Status = "matched" | "firstOnly" | "secondOnly"
 export type View = "all" | Status
 
 export function makeTable(source: string[][]): Table {
