@@ -27,6 +27,12 @@ it("embeds bytes and reports original raster dimensions, including a file withou
     height: 480,
     src: "data:image/png;base64,cGl4ZWxz",
   })
+  const generic = new File(["pixels"], "image.png", {
+    type: "application/octet-stream",
+  })
+  await expect(readPanel(generic, 12)).resolves.toMatchObject({
+    src: "data:image/png;base64,cGl4ZWxz",
+  })
   await expect(
     readPanel(new File(["foreign"], "a.svg", { type: "image/svg+xml" }), 12)
   ).rejects.toThrow("Unsupported image type")

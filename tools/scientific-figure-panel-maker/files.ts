@@ -22,10 +22,15 @@ export async function readPanel(file: File, id: number): Promise<Panel> {
     .split(".")
     .pop()
     ?.toLowerCase() as keyof typeof rasterTypes
-  const type = file.type || rasterTypes[extension]
+  const type =
+    !file.type || file.type === "application/octet-stream"
+      ? rasterTypes[extension]
+      : file.type
   if (!Object.values(rasterTypes).includes(type))
     throw new Error("Unsupported image type")
-  const src = await dataUrl(file.type ? file : new Blob([file], { type }))
+  const src = await dataUrl(
+    file.type === type ? file : new Blob([file], { type })
+  )
   const image = new Image()
   image.src = src
   await image.decode()
