@@ -2833,6 +2833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "diagram",
+    name: "Mô phỏng quang hình học",
+    slug: "ray-optics-simulator",
+  },
+  {
     category: "developer",
     name: "Công cụ vẽ đồ thị Bode RC / RLC",
     slug: "rc-rlc-bode-plot",

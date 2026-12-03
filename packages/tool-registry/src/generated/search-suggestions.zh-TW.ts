@@ -2833,6 +2833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "diagram",
+    name: "幾何光學模擬器",
+    slug: "ray-optics-simulator",
+  },
+  {
     category: "developer",
     name: "RC / RLC 波德圖計算器",
     slug: "rc-rlc-bode-plot",

@@ -2833,6 +2833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "diagram",
+    name: "محاكي البصريات الهندسية",
+    slug: "ray-optics-simulator",
+  },
+  {
     category: "developer",
     name: "حاسبة مخطط بود لمرشّحات RC وRLC",
     slug: "rc-rlc-bode-plot",

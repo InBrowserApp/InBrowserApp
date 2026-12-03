@@ -2833,6 +2833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "diagram",
+    name: "Simulator for geometrisk optikk",
+    slug: "ray-optics-simulator",
+  },
+  {
     category: "developer",
     name: "Bode-diagram for RC- og RLC-filtre",
     slug: "rc-rlc-bode-plot",
