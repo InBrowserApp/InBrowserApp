@@ -37,6 +37,7 @@ async function renderDirectory(
     language?: SiteLanguage
     category?: string | null
     initialInput?: string
+    initialSearchPending?: boolean
   } = {}
 ) {
   const language = options.language ?? "en"
@@ -97,7 +98,11 @@ async function renderDirectory(
   document.body.append(host)
   host.querySelector<HTMLInputElement>("input")!.value =
     options.initialInput ?? ""
-  cleanups.push(setupDirectorySearch(host.querySelector("directory-search")!))
+  const searchRoot = host.querySelector<HTMLElement>("directory-search")!
+  if (options.initialSearchPending) {
+    searchRoot.setAttribute("data-directory-pending", "")
+  }
+  cleanups.push(setupDirectorySearch(searchRoot))
   await new Promise(requestAnimationFrame)
   return {
     host,
@@ -197,6 +202,30 @@ describe("Astro directory search", () => {
     )
     expect(input.value).toBe("merge")
     expect(visibleSlugs()).toEqual(["pdf-merger"])
+  })
+
+  it("reveals the first filtered results without rewriting the prefilled URL", async () => {
+    window.history.replaceState(null, "", "/tools/?query=%20pdf%20%20split%20")
+    const { host, input, visibleSlugs } = await renderDirectory({
+      initialInput: "pdf split",
+      initialSearchPending: true,
+    })
+    expect(input.value).toBe("pdf split")
+    expect(visibleSlugs()).toEqual(["pdf-splitter"])
+    expect(host.querySelector("[data-directory-pending]")).toBeNull()
+    expect(window.location.search).toBe("?query=%20pdf%20%20split%20")
+  })
+
+  it("preserves clearing the prefilled query before the search module loads", async () => {
+    window.history.replaceState(null, "", "/tools/?query=split")
+    const { host, input, visibleSlugs } = await renderDirectory({
+      initialInput: "",
+      initialSearchPending: true,
+    })
+    expect(input.value).toBe("")
+    expect(visibleSlugs()).toEqual(["pdf-merger", "pdf-splitter"])
+    expect(host.querySelector("[data-directory-pending]")).toBeNull()
+    expect(window.location.search).toBe("")
   })
 
   it("ignores the obsolete category query parameter", async () => {
