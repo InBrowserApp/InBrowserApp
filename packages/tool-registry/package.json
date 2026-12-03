@@ -89,6 +89,7 @@
     "@tool/blake2s-hash-text-or-file": "workspace:*",
     "@tool/blake3-hash-text-or-file": "workspace:*",
     "@tool/bluetooth-le-explorer": "workspace:*",
+    "@tool/borehole-log-generator": "workspace:*",
     "@tool/bpm-detector": "workspace:*",
     "@tool/bpmn-editor": "workspace:*",
     "@tool/bpmn-to-pdf-converter": "workspace:*",

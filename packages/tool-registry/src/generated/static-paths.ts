@@ -7546,6 +7546,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "borehole-log-generator",
+    language: "ar",
+  },
+  {
+    slug: "borehole-log-generator",
+    language: "de",
+  },
+  {
+    slug: "borehole-log-generator",
+    language: "en",
+  },
+  {
+    slug: "borehole-log-generator",
+    language: "es",
+  },
+  {
+    slug: "borehole-log-generator",
+    language: "fr",
+  },
+  {
+    slug: "borehole-log-generator",
+    language: "he",
+  },
+  {
+    slug: "borehole-log-generator",
+    language: "hi",
+  },
+  {
+    slug: "borehole-log-generator",
+    language: "id",
+  },
+  {
+    slug: "borehole-log-generator",
+    language: "it",
+  },
+  {
+    slug: "borehole-log-generator",
+    language: "ja",
+  },
+  {
+    slug: "borehole-log-generator",
+    language: "ko",
+  },
+  {
+    slug: "borehole-log-generator",
+    language: "ms",
+  },
+  {
+    slug: "borehole-log-generator",
+    language: "nl",
+  },
+  {
+    slug: "borehole-log-generator",
+    language: "no",
+  },
+  {
+    slug: "borehole-log-generator",
+    language: "pl",
+  },
+  {
+    slug: "borehole-log-generator",
+    language: "pt",
+  },
+  {
+    slug: "borehole-log-generator",
+    language: "ru",
+  },
+  {
+    slug: "borehole-log-generator",
+    language: "sv",
+  },
+  {
+    slug: "borehole-log-generator",
+    language: "th",
+  },
+  {
+    slug: "borehole-log-generator",
+    language: "tr",
+  },
+  {
+    slug: "borehole-log-generator",
+    language: "vi",
+  },
+  {
+    slug: "borehole-log-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "borehole-log-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "bpm-detector",
     language: "ar",
   },

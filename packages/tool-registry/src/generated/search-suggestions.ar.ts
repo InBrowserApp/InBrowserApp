@@ -413,6 +413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bluetooth-le-explorer",
   },
   {
+    category: "geo",
+    name: "مولّد مخطط طبقات الجسّة",
+    slug: "borehole-log-generator",
+  },
+  {
     category: "audio",
     name: "كاشف سرعة الإيقاع (BPM)",
     slug: "bpm-detector",

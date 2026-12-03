@@ -1,0 +1,4 @@
+{
+  "name": "Borehole Log Generator",
+  "description": "Turn layer depths, soil descriptions, and sample points from CSV or a spreadsheet into a borehole log with a shared depth scale. Download the diagram as SVG for your report."
+}

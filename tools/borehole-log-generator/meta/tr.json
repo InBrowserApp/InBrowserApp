@@ -1,0 +1,4 @@
+{
+  "name": "Sondaj Logu Oluşturma Aracı",
+  "description": "CSV dosyası veya elektronik tablodaki tabaka derinliklerini, zemin tanımlarını ve numune noktalarını ortak derinlik ölçeğine sahip bir sondaj loguna dönüştürün. Raporunuz için çizimi SVG olarak indirin."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Generador de columnas de sondeo",
+  "description": "Crea una columna de sondeo a partir de las profundidades de los estratos, las descripciones del terreno y los puntos de muestreo de un CSV o una hoja de cálculo. Usa una escala de profundidad común y descarga el gráfico en SVG para tu informe."
+}

@@ -413,6 +413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bluetooth-le-explorer",
   },
   {
+    category: "geo",
+    name: "Penjana Log Lubang Gerudi",
+    slug: "borehole-log-generator",
+  },
+  {
     category: "audio",
     name: "Pengesan BPM",
     slug: "bpm-detector",

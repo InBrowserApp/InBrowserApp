@@ -1,0 +1,4 @@
+{
+  "name": "Generator för borrhålsprofiler",
+  "description": "Skapa en borrhålsprofil med gemensam djupskala utifrån lagerdjup, jordartsbeskrivningar och provpunkter i en CSV-fil eller ett kalkylblad. Ladda ner diagrammet som SVG för din rapport."
+}

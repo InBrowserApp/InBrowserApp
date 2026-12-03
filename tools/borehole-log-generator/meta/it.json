@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di stratigrafie di sondaggio",
+  "description": "Crea una stratigrafia di sondaggio da profondità degli strati, descrizioni dei terreni e punti di campionamento in un CSV o in un foglio di calcolo. Scarica il grafico con scala di profondità comune in SVG per la tua relazione."
+}
