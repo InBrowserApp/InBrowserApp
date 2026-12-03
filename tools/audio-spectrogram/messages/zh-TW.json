@@ -1,0 +1,18 @@
+{
+  "chooseFile": "選擇音訊",
+  "dropHint": "或將音訊檔案拖放至此",
+  "changeFile": "更換檔案",
+  "privacy": "音訊會保留在您的裝置上。",
+  "example": "試用範例音訊",
+  "exampleFile": "聲譜圖範例.wav",
+  "analyzing": "正在產生聲譜圖…",
+  "readError": "無法分析此音訊檔案，請試著開啟 WAV 或 MP3 檔案。",
+  "ready": "音訊聲譜圖已準備就緒。",
+  "chart": "時頻圖",
+  "chartCursor": "聲譜圖游標",
+  "cursorHint": "將指標移到圖表上查看數值，點選或輕觸可跳至播放位置。使用鍵盤時，可用方向鍵移動並按 Enter 跳轉。",
+  "time": "時間",
+  "frequency": "頻率",
+  "level": "電平",
+  "preview": "播放原始音訊"
+}

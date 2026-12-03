@@ -1,0 +1,4 @@
+{
+  "name": "Espectrograma de audio",
+  "description": "Crea un espectrograma de audio en línea. Localiza zumbidos, siseos o silbidos en una gráfica de tiempo y frecuencia, consulta su nivel en dBFS y escucha el momento elegido. El audio se queda en tu dispositivo."
+}

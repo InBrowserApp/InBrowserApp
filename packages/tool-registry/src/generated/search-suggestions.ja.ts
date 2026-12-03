@@ -224,6 +224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "音声スペクトログラム",
+    slug: "audio-spectrogram",
+  },
+  {
+    category: "audio",
     name: "音声の周波数スペクトル解析",
     slug: "audio-spectrum-analyzer",
   },

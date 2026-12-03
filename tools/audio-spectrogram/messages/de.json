@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Audiodatei auswählen",
+  "dropHint": "oder eine Audiodatei hier ablegen",
+  "changeFile": "Datei wechseln",
+  "privacy": "Deine Audiodatei bleibt auf deinem Gerät.",
+  "example": "Beispielaudio ausprobieren",
+  "exampleFile": "Spektrogramm-Beispiel.wav",
+  "analyzing": "Spektrogramm wird erstellt …",
+  "readError": "Die Audiodatei konnte nicht analysiert werden. Versuche es mit einer WAV- oder MP3-Datei.",
+  "ready": "Das Audio-Spektrogramm ist bereit.",
+  "chart": "Zeit-Frequenz-Diagramm",
+  "chartCursor": "Spektrogramm-Cursor",
+  "cursorHint": "Bewege den Zeiger über das Diagramm, um Werte abzulesen. Klicke oder tippe darauf, um die Wiedergabeposition zu ändern. Mit der Tastatur bewegst du dich mit den Pfeiltasten und springst mit Enter zur gewählten Stelle.",
+  "time": "Zeit",
+  "frequency": "Frequenz",
+  "level": "Pegel",
+  "preview": "Originalaufnahme abspielen"
+}

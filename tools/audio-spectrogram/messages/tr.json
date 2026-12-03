@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Ses dosyası seç",
+  "dropHint": "veya bir ses dosyasını buraya bırakın",
+  "changeFile": "Dosyayı değiştir",
+  "privacy": "Ses dosyanız cihazınızda kalır.",
+  "example": "Örnek ses kaydını dene",
+  "exampleFile": "Spektrogram örneği.wav",
+  "analyzing": "Spektrogram hazırlanıyor…",
+  "readError": "Bu ses dosyası analiz edilemedi. Bir WAV veya MP3 dosyası açmayı deneyin.",
+  "ready": "Ses spektrogramı hazır.",
+  "chart": "Zaman ve frekans grafiği",
+  "chartCursor": "Spektrogram imleci",
+  "cursorHint": "Değerleri görmek için grafikte bir noktanın üzerine gelin. O zamana gitmek için noktaya tıklayın veya dokunun. Klavyede ok tuşlarıyla ilerleyin ve Enter tuşuna basın.",
+  "time": "Zaman",
+  "frequency": "Frekans",
+  "level": "Seviye",
+  "preview": "Orijinal kaydı dinle"
+}

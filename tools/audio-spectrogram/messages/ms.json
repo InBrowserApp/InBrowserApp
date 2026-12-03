@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Pilih fail audio",
+  "dropHint": "atau lepaskan fail audio di sini",
+  "changeFile": "Tukar fail",
+  "privacy": "Audio anda kekal pada peranti anda.",
+  "example": "Cuba audio contoh",
+  "exampleFile": "Contoh spektrogram.wav",
+  "analyzing": "Membina spektrogram…",
+  "readError": "Fail audio ini tidak dapat dianalisis. Cuba buka fail WAV atau MP3.",
+  "ready": "Spektrogram audio sudah sedia.",
+  "chart": "Plot masa–frekuensi",
+  "chartCursor": "Kursor spektrogram",
+  "cursorHint": "Halakan kursor pada plot untuk membaca nilainya. Klik atau ketik untuk mengalihkan kedudukan main balik. Dengan papan kekunci, gunakan kekunci anak panah dan tekan Enter.",
+  "time": "Masa",
+  "frequency": "Frekuensi",
+  "level": "Aras",
+  "preview": "Mainkan audio asal"
+}

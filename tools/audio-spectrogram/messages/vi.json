@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Chọn tệp âm thanh",
+  "dropHint": "hoặc thả tệp âm thanh vào đây",
+  "changeFile": "Đổi tệp",
+  "privacy": "Âm thanh chỉ được xử lý trên thiết bị của bạn.",
+  "example": "Thử âm thanh mẫu",
+  "exampleFile": "Ví dụ phổ đồ.wav",
+  "analyzing": "Đang tạo phổ đồ…",
+  "readError": "Không thể phân tích tệp âm thanh này. Hãy thử mở tệp WAV hoặc MP3.",
+  "ready": "Phổ đồ âm thanh đã sẵn sàng.",
+  "chart": "Biểu đồ thời gian–tần số",
+  "chartCursor": "Con trỏ phổ đồ",
+  "cursorHint": "Trỏ vào biểu đồ để đọc giá trị. Nhấp hoặc chạm để chuyển đến vị trí đó trong trình phát. Nếu dùng bàn phím, di chuyển bằng các phím mũi tên rồi nhấn Enter.",
+  "time": "Thời gian",
+  "frequency": "Tần số",
+  "level": "Mức tín hiệu",
+  "preview": "Phát âm thanh gốc"
+}

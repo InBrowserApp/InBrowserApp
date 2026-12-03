@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Audio kiezen",
+  "dropHint": "of sleep hier een audiobestand naartoe",
+  "changeFile": "Ander bestand kiezen",
+  "privacy": "Je audio blijft op je apparaat.",
+  "example": "Voorbeeldaudio proberen",
+  "exampleFile": "Spectrogramvoorbeeld.wav",
+  "analyzing": "Spectrogram maken…",
+  "readError": "Dit audiobestand kon niet worden geanalyseerd. Probeer een WAV- of MP3-bestand te openen.",
+  "ready": "Het audiospectrogram is klaar.",
+  "chart": "Tijd-frequentiegrafiek",
+  "chartCursor": "Cursor op het spectrogram",
+  "cursorHint": "Wijs een plek in de grafiek aan om de waarden te bekijken. Klik of tik om de speler naar dat tijdstip te verplaatsen. Gebruik op het toetsenbord de pijltjestoetsen en druk op Enter.",
+  "time": "Tijd",
+  "frequency": "Frequentie",
+  "level": "Niveau",
+  "preview": "Originele audio afspelen"
+}

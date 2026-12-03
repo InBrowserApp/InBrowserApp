@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Elegir audio",
+  "dropHint": "o arrastra un archivo de audio aquí",
+  "changeFile": "Cambiar archivo",
+  "privacy": "Tu audio se queda en tu dispositivo.",
+  "example": "Probar con un audio de ejemplo",
+  "exampleFile": "Ejemplo de espectrograma.wav",
+  "analyzing": "Creando el espectrograma…",
+  "readError": "No se pudo analizar este archivo de audio. Prueba con un archivo WAV o MP3.",
+  "ready": "El espectrograma de audio está listo.",
+  "chart": "Gráfica de tiempo y frecuencia",
+  "chartCursor": "Cursor del espectrograma",
+  "cursorHint": "Coloca el puntero sobre la gráfica para consultar los valores. Haz clic o toca para ir a ese instante en el reproductor. Con el teclado, usa las flechas y pulsa Intro.",
+  "time": "Tiempo",
+  "frequency": "Frecuencia",
+  "level": "Nivel",
+  "preview": "Reproducir el audio original"
+}

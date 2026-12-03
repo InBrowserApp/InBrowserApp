@@ -1,0 +1,4 @@
+{
+  "name": "Audio Spectrogram",
+  "description": "Create an audio spectrogram online. Find when hum, hiss, or whistling occurs on a time–frequency heat map, read levels in dBFS, and listen to the selected moment. Your audio stays on your device."
+}

@@ -224,6 +224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "音訊聲譜圖",
+    slug: "audio-spectrogram",
+  },
+  {
+    category: "audio",
     name: "音訊頻譜分析器",
     slug: "audio-spectrum-analyzer",
   },

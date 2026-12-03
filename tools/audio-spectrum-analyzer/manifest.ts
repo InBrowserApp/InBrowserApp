@@ -14,5 +14,9 @@ export const tool = defineTool({
     "dbfs",
   ],
   relatedGroups: ["audio-cleanup"],
-  relatedTools: ["audio-noise-reduction", "audio-loudness-normalizer"],
+  relatedTools: [
+    "audio-spectrogram",
+    "audio-noise-reduction",
+    "audio-loudness-normalizer",
+  ],
 })

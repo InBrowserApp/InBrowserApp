@@ -224,6 +224,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Audiospectrogram",
+    slug: "audio-spectrogram",
+  },
+  {
+    category: "audio",
     name: "Audiospectrumanalysator",
     slug: "audio-spectrum-analyzer",
   },
