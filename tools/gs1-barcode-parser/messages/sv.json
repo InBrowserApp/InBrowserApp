@@ -1,0 +1,32 @@
+{
+  "input": "GS1-streckkodsdata",
+  "hint": "Klistra in text från skannern, GS1-text med parenteser eller en GS1 Digital Link-URL.",
+  "example": "Prova ett exempel",
+  "parse": "Tolka streckkod",
+  "parsing": "Tolkar…",
+  "results": "Tolkade fält",
+  "ai": "AI",
+  "field": "Fält",
+  "value": "Värde",
+  "copy": "Kopiera fält",
+  "copied": "Kopierat",
+  "copyFailed": "Kunde inte kopiera",
+  "invalid": "Det gick inte att tolka dessa GS1-data. Kontrollera identifierare, värden och avgränsare.",
+  "unavailable": "GS1-tolken kunde inte starta. Försök igen.",
+  "other": "GS1-data",
+  "fields": {
+    "00": "Identifierare för logistisk enhet (SSCC)",
+    "01": "Artikelidentifierare (GTIN)",
+    "02": "Artikelidentifierare för innehållet (GTIN)",
+    "10": "Parti- eller batchnummer",
+    "11": "Tillverkningsdatum",
+    "13": "Förpackningsdatum",
+    "15": "Bäst före-datum",
+    "16": "Sista försäljningsdag",
+    "17": "Utgångsdatum",
+    "20": "Intern artikelvariant",
+    "21": "Serienummer",
+    "30": "Variabelt antal artiklar",
+    "37": "Antal artiklar i den logistiska enheten"
+  }
+}

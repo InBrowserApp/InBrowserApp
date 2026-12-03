@@ -1,0 +1,32 @@
+{
+  "input": "Dados do código de barras GS1",
+  "hint": "Cole a saída do leitor, o texto GS1 com parênteses ou uma URL GS1 Digital Link.",
+  "example": "Testar com um exemplo",
+  "parse": "Analisar código de barras",
+  "parsing": "Analisando…",
+  "results": "Campos decodificados",
+  "ai": "AI",
+  "field": "Campo",
+  "value": "Valor",
+  "copy": "Copiar campos",
+  "copied": "Copiado",
+  "copyFailed": "Falha ao copiar",
+  "invalid": "Não foi possível analisar os dados GS1. Confira os identificadores, os valores e os separadores.",
+  "unavailable": "Não foi possível iniciar o analisador GS1. Tente novamente.",
+  "other": "Dados GS1",
+  "fields": {
+    "00": "Código serial da unidade logística (SSCC)",
+    "01": "Identificador do produto (GTIN)",
+    "02": "Identificador do produto contido (GTIN)",
+    "10": "Número do lote",
+    "11": "Data de fabricação",
+    "13": "Data de embalagem",
+    "15": "Data de durabilidade mínima",
+    "16": "Data limite para venda",
+    "17": "Data de validade",
+    "20": "Variante interna do produto",
+    "21": "Número de série",
+    "30": "Quantidade variável de itens",
+    "37": "Quantidade de itens contidos"
+  }
+}

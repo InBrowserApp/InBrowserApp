@@ -1,0 +1,4 @@
+{
+  "name": "GS1 Barcode Parser",
+  "description": "Decode GS1 barcode text and Digital Link URLs into Application Identifiers such as GTIN, batch or lot number, expiration date, and serial number."
+}

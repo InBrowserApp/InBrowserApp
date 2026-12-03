@@ -1,0 +1,4 @@
+{
+  "name": "GS1 條碼解析器",
+  "description": "解析 GS1 條碼文字和 GS1 Digital Link 網址，讀取各應用識別碼對應的資料，例如 GTIN、批號、有效日期和序號。"
+}

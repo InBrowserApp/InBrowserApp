@@ -25946,6 +25946,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gs1-barcode-parser",
+    language: "ar",
+  },
+  {
+    slug: "gs1-barcode-parser",
+    language: "de",
+  },
+  {
+    slug: "gs1-barcode-parser",
+    language: "en",
+  },
+  {
+    slug: "gs1-barcode-parser",
+    language: "es",
+  },
+  {
+    slug: "gs1-barcode-parser",
+    language: "fr",
+  },
+  {
+    slug: "gs1-barcode-parser",
+    language: "he",
+  },
+  {
+    slug: "gs1-barcode-parser",
+    language: "hi",
+  },
+  {
+    slug: "gs1-barcode-parser",
+    language: "id",
+  },
+  {
+    slug: "gs1-barcode-parser",
+    language: "it",
+  },
+  {
+    slug: "gs1-barcode-parser",
+    language: "ja",
+  },
+  {
+    slug: "gs1-barcode-parser",
+    language: "ko",
+  },
+  {
+    slug: "gs1-barcode-parser",
+    language: "ms",
+  },
+  {
+    slug: "gs1-barcode-parser",
+    language: "nl",
+  },
+  {
+    slug: "gs1-barcode-parser",
+    language: "no",
+  },
+  {
+    slug: "gs1-barcode-parser",
+    language: "pl",
+  },
+  {
+    slug: "gs1-barcode-parser",
+    language: "pt",
+  },
+  {
+    slug: "gs1-barcode-parser",
+    language: "ru",
+  },
+  {
+    slug: "gs1-barcode-parser",
+    language: "sv",
+  },
+  {
+    slug: "gs1-barcode-parser",
+    language: "th",
+  },
+  {
+    slug: "gs1-barcode-parser",
+    language: "tr",
+  },
+  {
+    slug: "gs1-barcode-parser",
+    language: "vi",
+  },
+  {
+    slug: "gs1-barcode-parser",
+    language: "zh-CN",
+  },
+  {
+    slug: "gs1-barcode-parser",
+    language: "zh-TW",
+  },
+  {
     slug: "gtfs-viewer",
     language: "ar",
   },

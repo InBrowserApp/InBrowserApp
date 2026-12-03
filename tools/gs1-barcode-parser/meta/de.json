@@ -1,0 +1,4 @@
+{
+  "name": "GS1-Barcode-Parser",
+  "description": "GS1-Datenbezeichner aus Barcode-Text und Digital-Link-URLs lesen. GTIN, Chargennummer, Verfallsdatum und Seriennummer im Überblick."
+}

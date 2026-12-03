@@ -1,0 +1,4 @@
+{
+  "name": "GS1 바코드 파서",
+  "description": "GS1 바코드 텍스트와 Digital Link URL을 해석하여 GTIN, 배치 또는 로트번호, 유효기한, 일련번호 등의 응용식별자 필드를 확인합니다."
+}

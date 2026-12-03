@@ -1,0 +1,4 @@
+{
+  "name": "GS1-barcodes ontleden",
+  "description": "Lees toepassingsidentificatoren uit GS1-barcodetekst en Digital Link-URL’s, zoals de GTIN, het batch- of lotnummer, de vervaldatum en het serienummer."
+}

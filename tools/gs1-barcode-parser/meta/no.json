@@ -1,0 +1,4 @@
+{
+  "name": "Tolk GS1-strekkoder",
+  "description": "Tolk tekst fra GS1-strekkoder og GS1 Digital Link-adresser for å finne varenummer (GTIN), parti- eller batchnummer, utløpsdato og serienummer."
+}

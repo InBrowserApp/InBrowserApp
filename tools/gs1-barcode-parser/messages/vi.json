@@ -1,0 +1,32 @@
+{
+  "input": "Dữ liệu mã vạch GS1",
+  "hint": "Dán dữ liệu từ máy quét, văn bản GS1 có dấu ngoặc hoặc URL GS1 Digital Link.",
+  "example": "Dùng ví dụ",
+  "parse": "Phân tích mã vạch",
+  "parsing": "Đang phân tích…",
+  "results": "Các trường đã phân tích",
+  "ai": "AI",
+  "field": "Trường",
+  "value": "Giá trị",
+  "copy": "Sao chép các trường",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không thể sao chép",
+  "invalid": "Không thể phân tích dữ liệu GS1 này. Hãy kiểm tra số phân định, giá trị và dấu phân cách.",
+  "unavailable": "Không thể khởi động trình phân tích GS1. Hãy thử lại.",
+  "other": "Dữ liệu GS1",
+  "fields": {
+    "00": "Mã công-ten-nơ vận chuyển (SSCC)",
+    "01": "Mã định danh sản phẩm (GTIN)",
+    "02": "Mã định danh sản phẩm bên trong (GTIN)",
+    "10": "Số lô",
+    "11": "Ngày sản xuất",
+    "13": "Ngày đóng gói",
+    "15": "Hạn sử dụng tốt nhất",
+    "16": "Hạn bán",
+    "17": "Ngày hết hạn",
+    "20": "Biến thể sản phẩm nội bộ",
+    "21": "Số sê-ri",
+    "30": "Số lượng sản phẩm thay đổi",
+    "37": "Số lượng sản phẩm bên trong"
+  }
+}

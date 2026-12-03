@@ -1,0 +1,32 @@
+{
+  "input": "Data kod bar GS1",
+  "hint": "Tampal output pengimbas, teks GS1 dengan pengecam dalam kurungan atau URL GS1 Digital Link.",
+  "example": "Cuba contoh",
+  "parse": "Huraikan kod bar",
+  "parsing": "Sedang menghuraikan…",
+  "results": "Medan yang dihuraikan",
+  "ai": "AI",
+  "field": "Medan",
+  "value": "Nilai",
+  "copy": "Salin medan",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "invalid": "Data GS1 ini tidak dapat dihuraikan. Semak pengecam, nilai dan pemisah.",
+  "unavailable": "Penghurai GS1 tidak dapat dimulakan. Cuba lagi.",
+  "other": "Data GS1",
+  "fields": {
+    "00": "Kod kontena penghantaran (SSCC)",
+    "01": "Pengecam produk (GTIN)",
+    "02": "Pengecam produk dalam bekas (GTIN)",
+    "10": "Nombor kelompok atau lot",
+    "11": "Tarikh pengeluaran",
+    "13": "Tarikh pembungkusan",
+    "15": "Tarikh baik sebelum",
+    "16": "Tarikh akhir jualan",
+    "17": "Tarikh luput",
+    "20": "Varian dalaman produk",
+    "21": "Nombor siri",
+    "30": "Bilangan item berubah-ubah",
+    "37": "Bilangan item dalam bekas"
+  }
+}

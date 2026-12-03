@@ -1,0 +1,4 @@
+{
+  "name": "GS1 条码解析器",
+  "description": "解析 GS1 条码文本和 Digital Link 网址，提取应用标识符对应的 GTIN、批号、有效期和序列号等信息。"
+}

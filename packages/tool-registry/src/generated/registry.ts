@@ -37120,6 +37120,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["unit-price-calculator", "sales-tax-calculator"],
   },
   {
+    slug: "gs1-barcode-parser",
+    category: "developer",
+    icon: "barcode",
+    tags: [
+      "GS1 barcode parser",
+      "GS1 application identifiers",
+      "GS1-128",
+      "GS1 DataMatrix",
+      "GS1 Digital Link",
+      "FNC1",
+      "GTIN",
+      "lot number",
+    ],
+    locales: {
+      ar: {
+        name: "محلّل باركود GS1",
+        description:
+          "فك ترميز نص باركود GS1 وروابط GS1 Digital Link لعرض معرّفات التطبيق مثل رقم المنتج (GTIN) ورقم الدفعة وتاريخ انتهاء الصلاحية والرقم التسلسلي.",
+      },
+      de: {
+        name: "GS1-Barcode-Parser",
+        description:
+          "GS1-Datenbezeichner aus Barcode-Text und Digital-Link-URLs lesen. GTIN, Chargennummer, Verfallsdatum und Seriennummer im Überblick.",
+      },
+      en: {
+        name: "GS1 Barcode Parser",
+        description:
+          "Decode GS1 barcode text and Digital Link URLs into Application Identifiers such as GTIN, batch or lot number, expiration date, and serial number.",
+      },
+      es: {
+        name: "Analizador de códigos de barras GS1",
+        description:
+          "Descifra el texto de códigos de barras GS1 y las URL de GS1 Digital Link para consultar el GTIN, el número de lote, la fecha de caducidad y el número de serie.",
+      },
+      fr: {
+        name: "Analyseur de codes-barres GS1",
+        description:
+          "Décodez le texte d’un code-barres GS1 ou une URL GS1 Digital Link pour retrouver le GTIN, le numéro de lot, la date limite de consommation et le numéro de série.",
+      },
+      he: {
+        name: "מפענח ברקודים של GS1",
+        description:
+          "פענחו טקסט מברקודים וקישורי GS1 Digital Link למזהי יישום כמו מזהה מוצר (GTIN), מספר אצווה, תאריך תפוגה ומספר סידורי.",
+      },
+      hi: {
+        name: "GS1 बारकोड पार्सर",
+        description:
+          "GS1 बारकोड के टेक्स्ट और Digital Link URL को डिकोड करके ऐप्लिकेशन पहचानकर्ता देखें, जैसे GTIN, बैच या लॉट नंबर, एक्सपायरी की तारीख और सीरियल नंबर।",
+      },
+      id: {
+        name: "Pengurai Barcode GS1",
+        description:
+          "Uraikan teks barcode GS1 dan URL Digital Link menjadi kolom seperti GTIN, nomor batch atau lot, tanggal kedaluwarsa, dan nomor seri.",
+      },
+      it: {
+        name: "Analizzatore di codici a barre GS1",
+        description:
+          "Decodifica il testo di un codice a barre GS1 o un URL GS1 Digital Link per estrarre il GTIN, il numero di lotto, la data di scadenza e il numero di serie.",
+      },
+      ja: {
+        name: "GS1バーコード解析",
+        description:
+          "GS1バーコードの読み取りデータやGS1 Digital LinkのURLを解析し、GTIN、ロット番号、有効期限、シリアル番号などをアプリケーション識別子ごとに表示します。",
+      },
+      ko: {
+        name: "GS1 바코드 파서",
+        description:
+          "GS1 바코드 텍스트와 Digital Link URL을 해석하여 GTIN, 배치 또는 로트번호, 유효기한, 일련번호 등의 응용식별자 필드를 확인합니다.",
+      },
+      ms: {
+        name: "Penghurai Kod Bar GS1",
+        description:
+          "Nyahkod teks kod bar GS1 dan URL GS1 Digital Link untuk melihat pengecam aplikasi seperti GTIN, nombor kelompok atau lot, tarikh luput dan nombor siri.",
+      },
+      nl: {
+        name: "GS1-barcodes ontleden",
+        description:
+          "Lees toepassingsidentificatoren uit GS1-barcodetekst en Digital Link-URL’s, zoals de GTIN, het batch- of lotnummer, de vervaldatum en het serienummer.",
+      },
+      no: {
+        name: "Tolk GS1-strekkoder",
+        description:
+          "Tolk tekst fra GS1-strekkoder og GS1 Digital Link-adresser for å finne varenummer (GTIN), parti- eller batchnummer, utløpsdato og serienummer.",
+      },
+      pl: {
+        name: "Parser kodów kreskowych GS1",
+        description:
+          "Odczytaj identyfikatory zastosowania z danych kodu kreskowego GS1 lub adresu GS1 Digital Link i sprawdź GTIN, numer partii, datę ważności i numer seryjny.",
+      },
+      pt: {
+        name: "Analisador de códigos de barras GS1",
+        description:
+          "Decodifique o texto de códigos de barras GS1 ou URLs GS1 Digital Link para extrair o GTIN, o número do lote, a data de validade e o número de série.",
+      },
+      ru: {
+        name: "Разбор штрихкодов GS1",
+        description:
+          "Расшифруйте текст штрихкода GS1 или ссылку GS1 Digital Link, чтобы извлечь GTIN, номер партии, дату окончания срока годности и серийный номер.",
+      },
+      sv: {
+        name: "Tolka GS1-streckkoder",
+        description:
+          "Läs av applikationsidentifierare i GS1-streckkodstext och Digital Link-URL:er. Se bland annat GTIN, parti- eller batchnummer, utgångsdatum och serienummer.",
+      },
+      th: {
+        name: "แยกข้อมูลบาร์โค้ด GS1",
+        description:
+          "แยกข้อมูลจากข้อความที่สแกนได้จากบาร์โค้ด GS1 หรือ URL ของ GS1 Digital Link ตามรหัส AI เพื่อดู GTIN หมายเลขล็อตผลิต วันหมดอายุ และหมายเลขซีเรียล",
+      },
+      tr: {
+        name: "GS1 Barkod Çözümleyicisi",
+        description:
+          "GS1 barkod metinlerini ve Digital Link bağlantılarını uygulama tanımlayıcılarına göre çözümleyin. GTIN, parti veya lot numarası, son kullanma tarihi ve seri numarası gibi alanları ayrı ayrı görün.",
+      },
+      vi: {
+        name: "Trình phân tích mã vạch GS1",
+        description:
+          "Giải mã văn bản mã vạch GS1 và URL Digital Link thành các trường ứng dụng như GTIN, số lô, ngày hết hạn và số sê-ri.",
+      },
+      "zh-CN": {
+        name: "GS1 条码解析器",
+        description:
+          "解析 GS1 条码文本和 Digital Link 网址，提取应用标识符对应的 GTIN、批号、有效期和序列号等信息。",
+      },
+      "zh-TW": {
+        name: "GS1 條碼解析器",
+        description:
+          "解析 GS1 條碼文字和 GS1 Digital Link 網址，讀取各應用識別碼對應的資料，例如 GTIN、批號、有效日期和序號。",
+      },
+    },
+    relatedGroups: ["barcode"],
+    relatedTools: ["bulk-barcode-scanner", "barcode-reader", "qr-code-reader"],
+  },
+  {
     slug: "gtfs-viewer",
     category: "geo",
     icon: "route",
@@ -138214,6 +138348,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["pricing-calculations"],
     relatedTools: ["unit-price-calculator", "sales-tax-calculator"],
+  },
+  "gs1-barcode-parser": {
+    slug: "gs1-barcode-parser",
+    category: "developer",
+    icon: "barcode",
+    tags: [
+      "GS1 barcode parser",
+      "GS1 application identifiers",
+      "GS1-128",
+      "GS1 DataMatrix",
+      "GS1 Digital Link",
+      "FNC1",
+      "GTIN",
+      "lot number",
+    ],
+    locales: {
+      ar: {
+        name: "محلّل باركود GS1",
+        description:
+          "فك ترميز نص باركود GS1 وروابط GS1 Digital Link لعرض معرّفات التطبيق مثل رقم المنتج (GTIN) ورقم الدفعة وتاريخ انتهاء الصلاحية والرقم التسلسلي.",
+      },
+      de: {
+        name: "GS1-Barcode-Parser",
+        description:
+          "GS1-Datenbezeichner aus Barcode-Text und Digital-Link-URLs lesen. GTIN, Chargennummer, Verfallsdatum und Seriennummer im Überblick.",
+      },
+      en: {
+        name: "GS1 Barcode Parser",
+        description:
+          "Decode GS1 barcode text and Digital Link URLs into Application Identifiers such as GTIN, batch or lot number, expiration date, and serial number.",
+      },
+      es: {
+        name: "Analizador de códigos de barras GS1",
+        description:
+          "Descifra el texto de códigos de barras GS1 y las URL de GS1 Digital Link para consultar el GTIN, el número de lote, la fecha de caducidad y el número de serie.",
+      },
+      fr: {
+        name: "Analyseur de codes-barres GS1",
+        description:
+          "Décodez le texte d’un code-barres GS1 ou une URL GS1 Digital Link pour retrouver le GTIN, le numéro de lot, la date limite de consommation et le numéro de série.",
+      },
+      he: {
+        name: "מפענח ברקודים של GS1",
+        description:
+          "פענחו טקסט מברקודים וקישורי GS1 Digital Link למזהי יישום כמו מזהה מוצר (GTIN), מספר אצווה, תאריך תפוגה ומספר סידורי.",
+      },
+      hi: {
+        name: "GS1 बारकोड पार्सर",
+        description:
+          "GS1 बारकोड के टेक्स्ट और Digital Link URL को डिकोड करके ऐप्लिकेशन पहचानकर्ता देखें, जैसे GTIN, बैच या लॉट नंबर, एक्सपायरी की तारीख और सीरियल नंबर।",
+      },
+      id: {
+        name: "Pengurai Barcode GS1",
+        description:
+          "Uraikan teks barcode GS1 dan URL Digital Link menjadi kolom seperti GTIN, nomor batch atau lot, tanggal kedaluwarsa, dan nomor seri.",
+      },
+      it: {
+        name: "Analizzatore di codici a barre GS1",
+        description:
+          "Decodifica il testo di un codice a barre GS1 o un URL GS1 Digital Link per estrarre il GTIN, il numero di lotto, la data di scadenza e il numero di serie.",
+      },
+      ja: {
+        name: "GS1バーコード解析",
+        description:
+          "GS1バーコードの読み取りデータやGS1 Digital LinkのURLを解析し、GTIN、ロット番号、有効期限、シリアル番号などをアプリケーション識別子ごとに表示します。",
+      },
+      ko: {
+        name: "GS1 바코드 파서",
+        description:
+          "GS1 바코드 텍스트와 Digital Link URL을 해석하여 GTIN, 배치 또는 로트번호, 유효기한, 일련번호 등의 응용식별자 필드를 확인합니다.",
+      },
+      ms: {
+        name: "Penghurai Kod Bar GS1",
+        description:
+          "Nyahkod teks kod bar GS1 dan URL GS1 Digital Link untuk melihat pengecam aplikasi seperti GTIN, nombor kelompok atau lot, tarikh luput dan nombor siri.",
+      },
+      nl: {
+        name: "GS1-barcodes ontleden",
+        description:
+          "Lees toepassingsidentificatoren uit GS1-barcodetekst en Digital Link-URL’s, zoals de GTIN, het batch- of lotnummer, de vervaldatum en het serienummer.",
+      },
+      no: {
+        name: "Tolk GS1-strekkoder",
+        description:
+          "Tolk tekst fra GS1-strekkoder og GS1 Digital Link-adresser for å finne varenummer (GTIN), parti- eller batchnummer, utløpsdato og serienummer.",
+      },
+      pl: {
+        name: "Parser kodów kreskowych GS1",
+        description:
+          "Odczytaj identyfikatory zastosowania z danych kodu kreskowego GS1 lub adresu GS1 Digital Link i sprawdź GTIN, numer partii, datę ważności i numer seryjny.",
+      },
+      pt: {
+        name: "Analisador de códigos de barras GS1",
+        description:
+          "Decodifique o texto de códigos de barras GS1 ou URLs GS1 Digital Link para extrair o GTIN, o número do lote, a data de validade e o número de série.",
+      },
+      ru: {
+        name: "Разбор штрихкодов GS1",
+        description:
+          "Расшифруйте текст штрихкода GS1 или ссылку GS1 Digital Link, чтобы извлечь GTIN, номер партии, дату окончания срока годности и серийный номер.",
+      },
+      sv: {
+        name: "Tolka GS1-streckkoder",
+        description:
+          "Läs av applikationsidentifierare i GS1-streckkodstext och Digital Link-URL:er. Se bland annat GTIN, parti- eller batchnummer, utgångsdatum och serienummer.",
+      },
+      th: {
+        name: "แยกข้อมูลบาร์โค้ด GS1",
+        description:
+          "แยกข้อมูลจากข้อความที่สแกนได้จากบาร์โค้ด GS1 หรือ URL ของ GS1 Digital Link ตามรหัส AI เพื่อดู GTIN หมายเลขล็อตผลิต วันหมดอายุ และหมายเลขซีเรียล",
+      },
+      tr: {
+        name: "GS1 Barkod Çözümleyicisi",
+        description:
+          "GS1 barkod metinlerini ve Digital Link bağlantılarını uygulama tanımlayıcılarına göre çözümleyin. GTIN, parti veya lot numarası, son kullanma tarihi ve seri numarası gibi alanları ayrı ayrı görün.",
+      },
+      vi: {
+        name: "Trình phân tích mã vạch GS1",
+        description:
+          "Giải mã văn bản mã vạch GS1 và URL Digital Link thành các trường ứng dụng như GTIN, số lô, ngày hết hạn và số sê-ri.",
+      },
+      "zh-CN": {
+        name: "GS1 条码解析器",
+        description:
+          "解析 GS1 条码文本和 Digital Link 网址，提取应用标识符对应的 GTIN、批号、有效期和序列号等信息。",
+      },
+      "zh-TW": {
+        name: "GS1 條碼解析器",
+        description:
+          "解析 GS1 條碼文字和 GS1 Digital Link 網址，讀取各應用識別碼對應的資料，例如 GTIN、批號、有效日期和序號。",
+      },
+    },
+    relatedGroups: ["barcode"],
+    relatedTools: ["bulk-barcode-scanner", "barcode-reader", "qr-code-reader"],
   },
   "gtfs-viewer": {
     slug: "gtfs-viewer",

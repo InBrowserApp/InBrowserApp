@@ -1,0 +1,32 @@
+{
+  "input": "Data barcode GS1",
+  "hint": "Tempel hasil pemindai, teks GS1 dengan tanda kurung, atau URL GS1 Digital Link.",
+  "example": "Coba contoh",
+  "parse": "Uraikan barcode",
+  "parsing": "Menguraikan…",
+  "results": "Kolom hasil penguraian",
+  "ai": "AI",
+  "field": "Kolom",
+  "value": "Nilai",
+  "copy": "Salin kolom",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "invalid": "Data GS1 ini tidak dapat diuraikan. Periksa pengenal, nilai, dan pemisahnya.",
+  "unavailable": "Pengurai GS1 tidak dapat dimulai. Coba lagi.",
+  "other": "Data GS1",
+  "fields": {
+    "00": "Kode unit pengiriman (SSCC)",
+    "01": "Pengenal produk (GTIN)",
+    "02": "Pengenal produk yang terkandung (GTIN)",
+    "10": "Nomor batch atau lot",
+    "11": "Tanggal produksi",
+    "13": "Tanggal pengemasan",
+    "15": "Tanggal baik digunakan sebelum",
+    "16": "Batas tanggal penjualan",
+    "17": "Tanggal kedaluwarsa",
+    "20": "Varian produk internal",
+    "21": "Nomor seri",
+    "30": "Jumlah barang variabel",
+    "37": "Jumlah barang yang terkandung"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "input": "GS1-barcodegegevens",
+  "hint": "Plak scanneruitvoer, GS1-tekst met haakjes of een GS1 Digital Link-URL.",
+  "example": "Probeer een voorbeeld",
+  "parse": "Barcode ontleden",
+  "parsing": "Bezig met ontleden…",
+  "results": "Uitgelezen velden",
+  "ai": "AI",
+  "field": "Veld",
+  "value": "Waarde",
+  "copy": "Velden kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt",
+  "invalid": "Deze GS1-gegevens kunnen niet worden ontleed. Controleer de identificatoren, waarden en scheidingstekens.",
+  "unavailable": "De GS1-parser kon niet starten. Probeer het opnieuw.",
+  "other": "GS1-gegevens",
+  "fields": {
+    "00": "Identificatiecode voor verzendeenheden (SSCC)",
+    "01": "Productidentificatie (GTIN)",
+    "02": "Productidentificatie van de inhoud (GTIN)",
+    "10": "Batch- of lotnummer",
+    "11": "Productiedatum",
+    "13": "Verpakkingsdatum",
+    "15": "Datum van minimale houdbaarheid (THT)",
+    "16": "Uiterste verkoopdatum",
+    "17": "Vervaldatum",
+    "20": "Interne productvariant",
+    "21": "Serienummer",
+    "30": "Variabel aantal artikelen",
+    "37": "Aantal artikelen in de logistieke eenheid"
+  }
+}

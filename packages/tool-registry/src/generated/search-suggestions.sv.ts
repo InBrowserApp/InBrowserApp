@@ -1413,6 +1413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gross-margin-markup-calculator",
   },
   {
+    category: "developer",
+    name: "Tolka GS1-streckkoder",
+    slug: "gs1-barcode-parser",
+  },
+  {
     category: "geo",
     name: "GTFS-visare",
     slug: "gtfs-viewer",
