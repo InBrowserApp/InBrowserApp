@@ -213,6 +213,7 @@ export default function ScreenshotStitcher({
               failed={exportStatus === "failed"}
               messages={m}
               lang={lang}
+              image={() => exportStitch(slices, height)}
               onExport={() => void download()}
             />
           )}

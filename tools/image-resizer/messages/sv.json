@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopiera bild",
+  "imageCopied": "PNG kopierad",
+  "imageCopyError": "Åtkomst till urklipp är inte tillgänglig. Ladda ner bilden i stället.",
   "uploadTitle": "Källbild",
   "uploadDescription": "Välj en lokal bildfil för att granska dess dimensioner och skapa en exportering med ändrad storlek.",
   "chooseImageLabel": "Välj en bild",

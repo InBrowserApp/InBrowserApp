@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copiar imagen",
+  "imageCopied": "PNG copiado",
+  "imageCopyError": "El acceso al portapapeles no está disponible. Descarga la imagen.",
   "options": "Opciones",
   "optionsDescription": "Elige un formato de código de barras y ajusta tamaño, etiquetas y colores.",
   "preview": "Vista previa",

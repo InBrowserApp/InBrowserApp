@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copiar imagen",
+  "imageCopied": "PNG copiado",
+  "imageCopyError": "El acceso al portapapeles no está disponible. Descarga la imagen.",
   "contentTitle": "Contenido",
   "contentDescription": "Elige el tipo de código QR y completa solo los campos necesarios para ese contenido.",
   "contentTypeLabel": "Tipo de contenido QR",

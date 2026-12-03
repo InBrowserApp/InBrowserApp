@@ -10,6 +10,9 @@ import type {
 } from "../core/options"
 
 type QrCodeGeneratorMessages = Readonly<{
+  copyImage: string
+  imageCopied: string
+  imageCopyError: string
   meta: {
     description: string
     name: string

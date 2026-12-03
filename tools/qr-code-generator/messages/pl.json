@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopiuj obraz",
+  "imageCopied": "PNG skopiowany",
+  "imageCopyError": "Dostęp do schowka jest niedostępny. Zamiast tego pobierz obraz.",
   "contentTitle": "Treść",
   "contentDescription": "Wybierz typ kodu QR, a następnie wypełnij tylko pola potrzebne dla tej zawartości.",
   "contentTypeLabel": "Typ zawartości QR",

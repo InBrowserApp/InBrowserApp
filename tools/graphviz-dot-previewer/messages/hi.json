@@ -1,4 +1,9 @@
 {
+  "downloadPng": "PNG डाउनलोड करें",
+  "pngError": "PNG नहीं बन सका। इसके बजाय SVG डाउनलोड करें।",
+  "copyImage": "चित्र कॉपी करें",
+  "imageCopied": "PNG कॉपी हो गई",
+  "imageCopyError": "क्लिपबोर्ड का ऐक्सेस उपलब्ध नहीं है। इसके बजाय इमेज डाउनलोड करें।",
   "source": "DOT स्रोत",
   "example": "उदाहरण लोड करें",
   "dependencies": "निर्भरता ग्राफ़",

@@ -1,4 +1,7 @@
 {
+  "copyImage": "चित्र कॉपी करें",
+  "imageCopied": "PNG कॉपी हो गई",
+  "imageCopyError": "क्लिपबोर्ड का ऐक्सेस उपलब्ध नहीं है। इसके बजाय इमेज डाउनलोड करें।",
   "chooseImage": "इमेज चुनें",
   "dropImage": "या खींचकर यहाँ छोड़ें",
   "formats": "JPG, PNG, WebP",

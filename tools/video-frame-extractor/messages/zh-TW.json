@@ -1,4 +1,7 @@
 {
+  "copyImage": "複製圖片",
+  "imageCopied": "已複製 PNG",
+  "imageCopyError": "無法存取剪貼簿，請改為下載圖片。",
   "chooseVideo": "選擇影片",
   "dropHint": "或將影片拖曳到這裡",
   "formats": "MP4、WebM、MOV，以及其他瀏覽器支援的影片格式",

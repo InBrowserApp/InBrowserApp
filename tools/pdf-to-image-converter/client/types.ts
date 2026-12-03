@@ -2,6 +2,9 @@ import type { ToolMeta } from "@workspace/tool-sdk"
 import type { RenderPageOptions } from "../core/options"
 
 type PdfToImageMessages = Readonly<{
+  copyImage: string
+  imageCopied: string
+  imageCopyError: string
   meta: ToolMeta
   addPdfLabel: string
   canvasExportFailedError: string

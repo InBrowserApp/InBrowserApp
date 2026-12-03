@@ -165,6 +165,7 @@ function BarcodeGeneratorClient({ messages }: BarcodeGeneratorClientProps) {
         isRendering={isRendering}
         jpegUrl={jpegUrl}
         messages={messages}
+        pngBlob={rasterDownloads.png}
         pngUrl={pngUrl}
         previewUrl={previewUrl}
         svgUrl={svgUrl}

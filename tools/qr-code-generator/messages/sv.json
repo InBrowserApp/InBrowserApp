@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopiera bild",
+  "imageCopied": "PNG kopierad",
+  "imageCopyError": "Åtkomst till urklipp är inte tillgänglig. Ladda ner bilden i stället.",
   "contentTitle": "Innehåll",
   "contentDescription": "Välj QR-kodtyp och fyll sedan bara i fälten som behövs för den nyttolasten.",
   "contentTypeLabel": "QR-innehållstyp",

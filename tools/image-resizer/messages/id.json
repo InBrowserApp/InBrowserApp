@@ -1,4 +1,7 @@
 {
+  "copyImage": "Salin gambar",
+  "imageCopied": "PNG disalin",
+  "imageCopyError": "Akses papan klip tidak tersedia. Unduh gambar sebagai gantinya.",
   "uploadTitle": "Gambar sumber",
   "uploadDescription": "Pilih file gambar lokal untuk memeriksa dimensinya dan menghasilkan ekspor yang telah diubah ukurannya.",
   "chooseImageLabel": "Pilih gambar",

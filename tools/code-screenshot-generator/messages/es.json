@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copiar imagen",
+  "imageCopied": "PNG copiado",
+  "imageCopyError": "El acceso al portapapeles no está disponible. Descarga la imagen.",
   "codeTitle": "Código",
   "codeDescription": "Pega el fragmento que quieres convertir en imagen.",
   "codeInputLabel": "Entrada de código",

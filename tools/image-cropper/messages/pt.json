@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copiar imagem",
+  "imageCopied": "PNG copiado",
+  "imageCopyError": "O acesso à área de transferência não está disponível. Baixe a imagem.",
   "sourceTitle": "Imagem original",
   "sourceDescription": "Escolha uma imagem ou solte-a aqui. Seus arquivos ficam no seu dispositivo.",
   "chooseImage": "Escolher uma imagem",

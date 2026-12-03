@@ -1,4 +1,7 @@
 {
+  "copyImage": "Bild kopieren",
+  "imageCopied": "PNG kopiert",
+  "imageCopyError": "Der Zugriff auf die Zwischenablage ist nicht verfügbar. Lade das Bild stattdessen herunter.",
   "uploadTitle": "Quellbild",
   "uploadDescription": "Wähle eine lokale Bilddatei, um ihre Abmessungen zu prüfen und einen skalierten Export zu erzeugen.",
   "chooseImageLabel": "Bild auswählen",

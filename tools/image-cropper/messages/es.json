@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copiar imagen",
+  "imageCopied": "PNG copiado",
+  "imageCopyError": "El acceso al portapapeles no está disponible. Descarga la imagen.",
   "sourceTitle": "Imagen original",
   "sourceDescription": "Elige una imagen o suéltala aquí. Tus archivos permanecen en tu dispositivo.",
   "chooseImage": "Elegir una imagen",

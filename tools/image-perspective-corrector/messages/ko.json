@@ -1,4 +1,7 @@
 {
+  "copyImage": "이미지 복사",
+  "imageCopied": "PNG 복사됨",
+  "imageCopyError": "클립보드에 접근할 수 없습니다. 대신 이미지를 다운로드하세요.",
   "chooseFile": "이미지 선택",
   "changeFile": "이미지 변경",
   "dropHint": "또는 여기에 이미지를 끌어다 놓으세요",

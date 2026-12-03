@@ -1,4 +1,7 @@
 {
+  "copyImage": "Görseli kopyala",
+  "imageCopied": "PNG kopyalandı",
+  "imageCopyError": "Pano erişimi kullanılamıyor. Bunun yerine görseli indirin.",
   "codeTitle": "Kod",
   "codeDescription": "Görsele dönüştürmek istediğiniz parçacığı yapıştırın.",
   "codeInputLabel": "Kod girişi",

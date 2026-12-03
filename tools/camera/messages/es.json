@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copiar imagen",
+  "imageCopied": "PNG copiado",
+  "imageCopyError": "El acceso al portapapeles no está disponible. Descarga la imagen.",
   "viewfinderTitle": "Cámara",
   "viewfinderDescription": "Inicia una vista previa local de la cámara y luego toma una foto o graba un clip corto sin subir archivos multimedia a ningún sitio.",
   "startCameraLabel": "Iniciar cámara",

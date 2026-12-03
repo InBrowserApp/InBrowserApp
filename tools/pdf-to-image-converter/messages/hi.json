@@ -1,4 +1,7 @@
 {
+  "copyImage": "चित्र कॉपी करें",
+  "imageCopied": "PNG कॉपी हो गई",
+  "imageCopyError": "क्लिपबोर्ड का ऐक्सेस उपलब्ध नहीं है। इसके बजाय इमेज डाउनलोड करें।",
   "uploadTitle": "PDF अपलोड करें",
   "uploadDescription": "वह PDF चुनें जिसे आप इमेज फ़ाइलों में रेंडर करना चाहते हैं।",
   "addPdfLabel": "PDF जोड़ें",

@@ -1,4 +1,9 @@
 {
+  "downloadPng": "Télécharger le PNG",
+  "pngError": "Impossible de créer le PNG. Essayez de télécharger le SVG.",
+  "copyImage": "Copier l’image",
+  "imageCopied": "PNG copié",
+  "imageCopyError": "L’accès au presse-papiers est indisponible. Téléchargez l’image à la place.",
   "source": "Code DOT",
   "example": "Charger un exemple",
   "dependencies": "Graphe de dépendances",

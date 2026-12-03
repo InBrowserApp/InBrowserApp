@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copiar imagen",
+  "imageCopied": "PNG copiado",
+  "imageCopyError": "El acceso al portapapeles no está disponible. Descarga la imagen.",
   "chooseFile": "Elegir capturas de pantalla",
   "changeFile": "Añadir capturas",
   "dropHint": "o arrastra las capturas aquí",

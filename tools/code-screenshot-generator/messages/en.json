@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copy image",
+  "imageCopied": "PNG copied",
+  "imageCopyError": "Clipboard access is unavailable. Download the image instead.",
   "codeTitle": "Code",
   "codeDescription": "Paste the snippet you want to turn into an image.",
   "codeInputLabel": "Code input",

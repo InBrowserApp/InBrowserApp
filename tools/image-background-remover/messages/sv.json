@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopiera bild",
+  "imageCopied": "PNG kopierad",
+  "imageCopyError": "Åtkomst till urklipp är inte tillgänglig. Ladda ner bilden i stället.",
   "chooseImage": "Välj bild",
   "dropImage": "eller dra och släpp den här",
   "formats": "JPG, PNG, WebP",

@@ -1,4 +1,7 @@
 {
+  "copyImage": "Salin gambar",
+  "imageCopied": "PNG disalin",
+  "imageCopyError": "Akses papan klip tidak tersedia. Unduh gambar sebagai gantinya.",
   "options": "Opsi",
   "optionsDescription": "Pilih format kode batang lalu sesuaikan ukuran, label, dan warna.",
   "preview": "Preview",

@@ -1,4 +1,7 @@
 {
+  "copyImage": "Bild kopieren",
+  "imageCopied": "PNG kopiert",
+  "imageCopyError": "Der Zugriff auf die Zwischenablage ist nicht verfügbar. Lade das Bild stattdessen herunter.",
   "viewfinderTitle": "Kamera",
   "viewfinderDescription": "Starten Sie eine lokale Kameravorschau und nehmen Sie dann ein Foto auf oder zeichnen Sie einen kurzen Clip auf, ohne Medien irgendwo hochzuladen.",
   "startCameraLabel": "Kamera starten",

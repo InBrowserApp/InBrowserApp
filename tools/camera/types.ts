@@ -4,6 +4,9 @@ type CameraMode = "photo" | "video"
 type CameraOutputKind = CameraMode
 
 type CameraMessagesCatalog = Readonly<{
+  copyImage: string
+  imageCopied: string
+  imageCopyError: string
   viewfinderTitle: string
   viewfinderDescription: string
   startCameraLabel: string

@@ -1,4 +1,9 @@
 {
+  "downloadPng": "Unduh PNG",
+  "pngError": "PNG tidak dapat dibuat. Coba unduh diagram dalam format SVG.",
+  "copyImage": "Salin gambar",
+  "imageCopied": "PNG disalin",
+  "imageCopyError": "Akses papan klip tidak tersedia. Unduh gambar sebagai gantinya.",
   "source": "Kode DOT",
   "example": "Muat contoh",
   "dependencies": "Graf dependensi",

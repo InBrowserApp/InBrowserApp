@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copy image",
+  "imageCopied": "PNG copied",
+  "imageCopyError": "Clipboard access is unavailable. Download the image instead.",
   "addImages": "Add images",
   "dropOrPaste": "Drop images here or paste from your clipboard.",
   "reading": "Reading images…",

@@ -1,4 +1,7 @@
 {
+  "copyImage": "Salin imej",
+  "imageCopied": "PNG disalin",
+  "imageCopyError": "Akses papan klip tidak tersedia. Muat turun imej sebagai ganti.",
   "chooseFile": "Pilih imej",
   "changeFile": "Tukar imej",
   "dropHint": "atau lepaskan imej di sini",

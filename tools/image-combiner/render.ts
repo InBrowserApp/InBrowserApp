@@ -31,7 +31,7 @@ export function drawComposition(
   return true
 }
 
-export async function downloadPng(
+export async function renderPng(
   composition: Composition,
   images: readonly SourceImage[],
   background: string | null
@@ -46,14 +46,24 @@ export async function downloadPng(
     )
     if (!blob) throw new Error("PNG encoding failed")
 
-    const url = URL.createObjectURL(blob)
-    const link = document.createElement("a")
-    link.href = url
-    link.download = "combined-image.png"
-    link.click()
-    window.setTimeout(() => URL.revokeObjectURL(url), 0)
+    return blob
   } finally {
     canvas.width = 0
     canvas.height = 0
   }
+}
+
+export async function downloadPng(
+  composition: Composition,
+  images: readonly SourceImage[],
+  background: string | null
+) {
+  const url = URL.createObjectURL(
+    await renderPng(composition, images, background)
+  )
+  const link = document.createElement("a")
+  link.href = url
+  link.download = "combined-image.png"
+  link.click()
+  window.setTimeout(() => URL.revokeObjectURL(url), 0)
 }

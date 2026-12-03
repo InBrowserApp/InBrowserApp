@@ -1,4 +1,7 @@
 {
+  "copyImage": "Salin gambar",
+  "imageCopied": "PNG disalin",
+  "imageCopyError": "Akses papan klip tidak tersedia. Unduh gambar sebagai gantinya.",
   "source": "Kode HTML",
   "sourceHint": "Sertakan CSS dan gambar langsung di dalam HTML agar hasilnya tidak bergantung pada file eksternal.",
   "openFile": "Buka file",

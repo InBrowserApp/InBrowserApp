@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copier l’image",
+  "imageCopied": "PNG copié",
+  "imageCopyError": "L’accès au presse-papiers est indisponible. Téléchargez l’image à la place.",
   "uploadTitle": "Image source",
   "uploadDescription": "Choisissez un fichier image local pour inspecter ses dimensions et générer un export redimensionné.",
   "chooseImageLabel": "Choisir une image",

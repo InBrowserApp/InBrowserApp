@@ -1,4 +1,7 @@
 {
+  "copyImage": "复制图片",
+  "imageCopied": "PNG 图片已复制",
+  "imageCopyError": "无法访问剪贴板，请下载图片。",
   "chooseFile": "打开 PSD",
   "changeFile": "打开另一个 PSD",
   "dropHint": "或将 Photoshop 文件拖放到此处",

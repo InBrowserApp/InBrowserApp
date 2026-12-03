@@ -1,4 +1,7 @@
 {
+  "copyImage": "Salin gambar",
+  "imageCopied": "PNG disalin",
+  "imageCopyError": "Akses papan klip tidak tersedia. Unduh gambar sebagai gantinya.",
   "chooseFile": "Buka PSD",
   "changeFile": "Buka PSD lain",
   "dropHint": "Atau seret dan lepas berkas Photoshop di sini",

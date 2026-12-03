@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copia immagine",
+  "imageCopied": "PNG copiato",
+  "imageCopyError": "Accesso agli appunti non disponibile. Scarica l’immagine.",
   "uploadTitle": "Carica PDF",
   "uploadDescription": "Scegli il PDF da trasformare in file immagine.",
   "addPdfLabel": "Aggiungi PDF",

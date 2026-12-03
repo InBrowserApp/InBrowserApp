@@ -1,4 +1,9 @@
 {
+  "downloadPng": "PNG downloaden",
+  "pngError": "Het PNG-bestand kon niet worden gemaakt. Probeer het diagram als SVG te downloaden.",
+  "copyImage": "Afbeelding kopiëren",
+  "imageCopied": "PNG gekopieerd",
+  "imageCopyError": "Toegang tot het klembord is niet beschikbaar. Download de afbeelding in plaats daarvan.",
   "source": "DOT-brontekst",
   "example": "Voorbeeld laden",
   "dependencies": "Afhankelijkheidsgraaf",

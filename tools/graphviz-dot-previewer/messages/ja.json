@@ -1,4 +1,9 @@
 {
+  "downloadPng": "PNG をダウンロード",
+  "pngError": "PNG を作成できませんでした。代わりに SVG をダウンロードしてください。",
+  "copyImage": "画像をコピー",
+  "imageCopied": "PNGをコピーしました",
+  "imageCopyError": "クリップボードにアクセスできません。画像をダウンロードしてください。",
   "source": "DOT ソース",
   "example": "サンプルを読み込む",
   "dependencies": "依存関係グラフ",

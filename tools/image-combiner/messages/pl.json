@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopiuj obraz",
+  "imageCopied": "PNG skopiowany",
+  "imageCopyError": "Dostęp do schowka jest niedostępny. Zamiast tego pobierz obraz.",
   "addImages": "Dodaj obrazy",
   "dropOrPaste": "Upuść tutaj obrazy lub wklej je ze schowka.",
   "reading": "Wczytywanie obrazów…",

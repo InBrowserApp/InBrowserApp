@@ -1,3 +1,4 @@
+import { CopyImageButton } from "@workspace/ui/components/tool/copy-image-button"
 import { useEffect, useId, useRef, useState } from "react"
 import {
   loadImageSource,
@@ -223,6 +224,14 @@ export default function PerspectiveCorrector({
                   </Select>
                 </div>
               </div>
+              <CopyImageButton
+                image={
+                  exportStatus === "saving"
+                    ? null
+                    : () => exportImage(source.original, quad, size, "png")
+                }
+                messages={m}
+              />
               <Button
                 type="button"
                 disabled={exportStatus === "saving"}

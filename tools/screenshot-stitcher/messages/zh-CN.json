@@ -1,4 +1,7 @@
 {
+  "copyImage": "复制图片",
+  "imageCopied": "PNG 图片已复制",
+  "imageCopyError": "无法访问剪贴板，请下载图片。",
   "chooseFile": "选择截图",
   "changeFile": "添加截图",
   "dropHint": "或将截图拖到此处",

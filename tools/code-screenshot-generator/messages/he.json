@@ -1,4 +1,7 @@
 {
+  "copyImage": "העתקת תמונה",
+  "imageCopied": "PNG הועתק",
+  "imageCopyError": "הגישה ללוח אינה זמינה. אפשר להוריד את התמונה במקום זאת.",
   "codeTitle": "קוד",
   "codeDescription": "הדביקו את המקטע שתרצו להפוך לתמונה.",
   "codeInputLabel": "קלט קוד",

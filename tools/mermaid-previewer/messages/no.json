@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopier bilde",
+  "imageCopied": "PNG kopiert",
+  "imageCopyError": "Utklippstavlen er ikke tilgjengelig. Last ned bildet i stedet.",
   "source": "Mermaid-kildekode",
   "example": "Last inn eksempel",
   "flowchart": "Flytskjema",

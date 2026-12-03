@@ -1,3 +1,4 @@
+import { CopyImageButton } from "@workspace/ui/components/tool/copy-image-button"
 import { useEffect, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import {
@@ -124,6 +125,9 @@ export function Gallery({
                         <Download aria-hidden="true" />
                       </a>
                     </Button>
+                  </div>
+                  <div className="px-2 pb-2">
+                    <CopyImageButton image={frame.blob} messages={m} />
                   </div>
                 </li>
               )

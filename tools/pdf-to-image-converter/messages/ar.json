@@ -1,4 +1,7 @@
 {
+  "copyImage": "نسخ الصورة",
+  "imageCopied": "تم نسخ PNG",
+  "imageCopyError": "الوصول إلى الحافظة غير متاح. نزّل الصورة بدلًا من ذلك.",
   "uploadTitle": "رفع ملف PDF",
   "uploadDescription": "اختر ملف PDF الذي تريد تحويله إلى ملفات صور.",
   "addPdfLabel": "إضافة ملف PDF",

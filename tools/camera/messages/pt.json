@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copiar imagem",
+  "imageCopied": "PNG copiado",
+  "imageCopyError": "O acesso à área de transferência não está disponível. Baixe a imagem.",
   "viewfinderTitle": "Câmera",
   "viewfinderDescription": "Inicie uma pré-visualização local da câmera e tire uma foto ou grave um clipe curto sem enviar mídia para lugar nenhum.",
   "startCameraLabel": "Iniciar câmera",

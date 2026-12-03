@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopiera bild",
+  "imageCopied": "PNG kopierad",
+  "imageCopyError": "Åtkomst till urklipp är inte tillgänglig. Ladda ner bilden i stället.",
   "chooseFile": "Öppna PSD",
   "changeFile": "Öppna en annan PSD-fil",
   "dropHint": "Eller släpp en Photoshop-fil här",

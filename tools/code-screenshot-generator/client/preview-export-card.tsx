@@ -1,5 +1,6 @@
 import { useId, useState } from "react"
 
+import { CopyImageButton } from "@workspace/ui/components/tool/copy-image-button"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import {
   Alert,
@@ -96,6 +97,22 @@ function PreviewExportCard({
     "text/html;charset=utf-8"
   )
 
+  function renderRaster(format: RasterFormat) {
+    return rasterizeSvg({
+      svg: svgOutput.svg,
+      width: svgOutput.width,
+      height: svgOutput.height,
+      scale: rasterScale,
+      format,
+      quality: format === "jpeg" || format === "webp" ? 0.92 : undefined,
+      backgroundColor:
+        format === "jpeg" &&
+        (background.type === "transparent" || background.type === "none")
+          ? theme.background
+          : undefined,
+    })
+  }
+
   async function handleRasterDownload(format: RasterFormat) {
     if (!hasCode) {
       return
@@ -103,19 +120,7 @@ function PreviewExportCard({
 
     try {
       setExportError(false)
-      const blob = await rasterizeSvg({
-        svg: svgOutput.svg,
-        width: svgOutput.width,
-        height: svgOutput.height,
-        scale: rasterScale,
-        format,
-        quality: format === "jpeg" || format === "webp" ? 0.92 : undefined,
-        backgroundColor:
-          format === "jpeg" &&
-          (background.type === "transparent" || background.type === "none")
-            ? theme.background
-            : undefined,
-      })
+      const blob = await renderRaster(format)
       const extension = format === "jpeg" ? "jpg" : format
 
       downloadBlob(blob, `${fileBaseName}.${extension}`)
@@ -276,6 +281,10 @@ function PreviewExportCard({
               {messages.downloadHtmlLabel}
             </Button>
           )}
+          <CopyImageButton
+            image={hasCode ? () => renderRaster("png") : null}
+            messages={messages}
+          />
           <ToolCopyButton
             value={hasCode ? svgOutput.svg : ""}
             copyLabel={messages.copySvgLabel}

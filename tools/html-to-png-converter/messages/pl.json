@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopiuj obraz",
+  "imageCopied": "PNG skopiowany",
+  "imageCopyError": "Dostęp do schowka jest niedostępny. Zamiast tego pobierz obraz.",
   "source": "Kod źródłowy HTML",
   "sourceHint": "Umieść style CSS i obrazy bezpośrednio w dokumencie, aby utworzyć obraz bez zewnętrznych zasobów.",
   "openFile": "Otwórz plik",

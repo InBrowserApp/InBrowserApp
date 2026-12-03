@@ -1,4 +1,7 @@
 {
+  "copyImage": "이미지 복사",
+  "imageCopied": "PNG 복사됨",
+  "imageCopyError": "클립보드에 접근할 수 없습니다. 대신 이미지를 다운로드하세요.",
   "viewfinderTitle": "카메라",
   "viewfinderDescription": "로컬 카메라 미리보기를 시작한 뒤, 미디어를 어디에도 업로드하지 않고 사진을 찍거나 짧은 클립을 녹화하세요.",
   "startCameraLabel": "카메라 시작",

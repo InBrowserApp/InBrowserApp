@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopiera bild",
+  "imageCopied": "PNG kopierad",
+  "imageCopyError": "Åtkomst till urklipp är inte tillgänglig. Ladda ner bilden i stället.",
   "source": "HTML-kod",
   "sourceHint": "Lägg CSS och bilder direkt i HTML-koden för en bild som inte behöver externa resurser.",
   "openFile": "Öppna fil",

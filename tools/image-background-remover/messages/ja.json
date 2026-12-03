@@ -1,4 +1,7 @@
 {
+  "copyImage": "画像をコピー",
+  "imageCopied": "PNGをコピーしました",
+  "imageCopyError": "クリップボードにアクセスできません。画像をダウンロードしてください。",
   "chooseImage": "画像を選択",
   "dropImage": "またはここにドロップ",
   "formats": "JPG、PNG、WebP",

@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copiar imagen",
+  "imageCopied": "PNG copiado",
+  "imageCopyError": "El acceso al portapapeles no está disponible. Descarga la imagen.",
   "uploadTitle": "Subir PDF",
   "uploadDescription": "Elige el PDF que quieres renderizar como archivos de imagen.",
   "addPdfLabel": "Añadir PDF",

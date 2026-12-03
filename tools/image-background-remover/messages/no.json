@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopier bilde",
+  "imageCopied": "PNG kopiert",
+  "imageCopyError": "Utklippstavlen er ikke tilgjengelig. Last ned bildet i stedet.",
   "chooseImage": "Velg bilde",
   "dropImage": "eller dra og slipp det her",
   "formats": "JPG, PNG, WebP",

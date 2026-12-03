@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopier bilde",
+  "imageCopied": "PNG kopiert",
+  "imageCopyError": "Utklippstavlen er ikke tilgjengelig. Last ned bildet i stedet.",
   "options": "Innstillinger",
   "optionsDescription": "Velg et strekkodeformat og juster størrelse, etiketter og farger.",
   "preview": "Preview",

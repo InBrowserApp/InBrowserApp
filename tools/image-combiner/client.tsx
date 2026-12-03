@@ -17,7 +17,7 @@ import {
   outputIsTooLarge,
   type Composition,
 } from "./core/layout"
-import { downloadPng } from "./render"
+import { downloadPng, renderPng } from "./render"
 import type { Messages, SourceImage } from "./types"
 
 const defaults: Settings = {
@@ -141,6 +141,10 @@ export default function ImageCombiner({
     setImages((current) => current.filter((item) => item !== image))
   }
 
+  function outputImage() {
+    return renderPng(composition, images, background)
+  }
+
   async function download() {
     setExporting(true)
     setFailedExport(null)
@@ -234,6 +238,7 @@ export default function ImageCombiner({
           images={images}
           lang={lang}
           messages={messages}
+          image={outputImage}
           onDownload={() => void download()}
         />
         {images.length > 0 && (

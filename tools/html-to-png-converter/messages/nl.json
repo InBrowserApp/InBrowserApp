@@ -1,4 +1,7 @@
 {
+  "copyImage": "Afbeelding kopiëren",
+  "imageCopied": "PNG gekopieerd",
+  "imageCopyError": "Toegang tot het klembord is niet beschikbaar. Download de afbeelding in plaats daarvan.",
   "source": "HTML-broncode",
   "sourceHint": "Neem de CSS en afbeeldingen op in je HTML zodat alle bronnen beschikbaar zijn.",
   "openFile": "Bestand openen",

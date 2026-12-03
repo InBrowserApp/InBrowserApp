@@ -1,3 +1,4 @@
+import { CopyImageButton } from "@workspace/ui/components/tool/copy-image-button"
 import { Badge } from "@workspace/ui/components/ui/badge"
 import { Button } from "@workspace/ui/components/ui/button"
 import {
@@ -105,13 +106,14 @@ export function ResultCard({
         )}
       </CardContent>
       {result && resultPreviewUrl ? (
-        <CardFooter className="justify-end">
+        <CardFooter className="flex-wrap justify-end gap-2">
           <Button asChild>
             <a href={resultPreviewUrl} download={result.outputName}>
               <Download data-icon="inline-start" />
               {messages.downloadLabel}
             </a>
           </Button>
+          <CopyImageButton image={result.blob} messages={messages} />
         </CardFooter>
       ) : null}
     </Card>

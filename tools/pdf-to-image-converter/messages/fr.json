@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copier l’image",
+  "imageCopied": "PNG copié",
+  "imageCopyError": "L’accès au presse-papiers est indisponible. Téléchargez l’image à la place.",
   "uploadTitle": "Importer un PDF",
   "uploadDescription": "Choisissez le PDF à convertir en fichiers image.",
   "addPdfLabel": "Ajouter un PDF",

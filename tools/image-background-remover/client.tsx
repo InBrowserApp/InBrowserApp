@@ -1,3 +1,4 @@
+import { CopyImageButton } from "@workspace/ui/components/tool/copy-image-button"
 import { useEffect, useRef, useState } from "react"
 import {
   ToolPanelCard,
@@ -297,6 +298,7 @@ export default function Client({ messages }: { messages: Messages }) {
             ) : null}
           </div>
         ) : null}
+        {result && <CopyImageButton image={result.png} messages={messages} />}
         {file && resultUrl ? (
           <Button asChild className="w-full self-end sm:w-auto">
             <a

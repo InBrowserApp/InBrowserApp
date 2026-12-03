@@ -1,4 +1,7 @@
 {
+  "copyImage": "Salin imej",
+  "imageCopied": "PNG disalin",
+  "imageCopyError": "Akses papan klip tidak tersedia. Muat turun imej sebagai ganti.",
   "options": "Pilihan",
   "optionsDescription": "Pilih format kod bar dan laraskan saiz, label dan warna.",
   "preview": "Preview",

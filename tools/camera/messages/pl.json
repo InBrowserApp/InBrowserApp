@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopiuj obraz",
+  "imageCopied": "PNG skopiowany",
+  "imageCopyError": "Dostęp do schowka jest niedostępny. Zamiast tego pobierz obraz.",
   "viewfinderTitle": "Kamera",
   "viewfinderDescription": "Uruchom lokalny podgląd z kamery, a potem zrób zdjęcie lub nagraj krótki klip bez przesyłania multimediów gdziekolwiek.",
   "startCameraLabel": "Włącz kamerę",

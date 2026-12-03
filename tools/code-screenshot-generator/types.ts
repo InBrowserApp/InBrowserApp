@@ -1,6 +1,9 @@
 import type { ToolMeta } from "@workspace/tool-sdk"
 
 type CodeScreenshotGeneratorMessages = Readonly<{
+  copyImage: string
+  imageCopied: string
+  imageCopyError: string
   meta: ToolMeta
   codeTitle: string
   codeDescription: string

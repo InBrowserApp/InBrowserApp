@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copy image",
+  "imageCopied": "PNG copied",
+  "imageCopyError": "Clipboard access is unavailable. Download the image instead.",
   "sourceTitle": "Source image",
   "sourceDescription": "Choose an image or drop it here. Your files stay on your device.",
   "chooseImage": "Choose an image",

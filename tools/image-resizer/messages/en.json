@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copy image",
+  "imageCopied": "PNG copied",
+  "imageCopyError": "Clipboard access is unavailable. Download the image instead.",
   "uploadTitle": "Source image",
   "uploadDescription": "Pick a local image file to inspect its dimensions and generate a resized export.",
   "chooseImageLabel": "Choose an image",

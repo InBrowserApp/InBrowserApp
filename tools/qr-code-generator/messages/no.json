@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopier bilde",
+  "imageCopied": "PNG kopiert",
+  "imageCopyError": "Utklippstavlen er ikke tilgjengelig. Last ned bildet i stedet.",
   "contentTitle": "Innhold",
   "contentDescription": "Velg QR-kodetype, og fyll deretter bare ut feltene som trengs for nyttelasten.",
   "contentTypeLabel": "QR-innholdstype",

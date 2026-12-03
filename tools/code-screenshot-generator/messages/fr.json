@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copier l’image",
+  "imageCopied": "PNG copié",
+  "imageCopyError": "L’accès au presse-papiers est indisponible. Téléchargez l’image à la place.",
   "codeTitle": "Code",
   "codeDescription": "Collez l'extrait que vous voulez transformer en image.",
   "codeInputLabel": "Saisie du code",

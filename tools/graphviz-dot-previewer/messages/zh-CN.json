@@ -1,4 +1,9 @@
 {
+  "downloadPng": "下载 PNG",
+  "pngError": "无法生成 PNG，请尝试下载 SVG。",
+  "copyImage": "复制图片",
+  "imageCopied": "PNG 图片已复制",
+  "imageCopyError": "无法访问剪贴板，请下载图片。",
   "source": "DOT 源码",
   "example": "加载示例",
   "dependencies": "依赖关系图",

@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopier bilde",
+  "imageCopied": "PNG kopiert",
+  "imageCopyError": "Utklippstavlen er ikke tilgjengelig. Last ned bildet i stedet.",
   "uploadTitle": "Last opp PDF",
   "uploadDescription": "Velg PDF-en du vil gjengi som bildefiler.",
   "addPdfLabel": "Legg til PDF",

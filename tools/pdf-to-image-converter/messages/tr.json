@@ -1,4 +1,7 @@
 {
+  "copyImage": "Görseli kopyala",
+  "imageCopied": "PNG kopyalandı",
+  "imageCopyError": "Pano erişimi kullanılamıyor. Bunun yerine görseli indirin.",
   "uploadTitle": "PDF yükle",
   "uploadDescription": "Görüntü dosyalarına işlemek istediğiniz PDF'yi seçin.",
   "addPdfLabel": "PDF ekle",

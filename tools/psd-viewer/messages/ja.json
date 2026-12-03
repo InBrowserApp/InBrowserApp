@@ -1,4 +1,7 @@
 {
+  "copyImage": "画像をコピー",
+  "imageCopied": "PNGをコピーしました",
+  "imageCopyError": "クリップボードにアクセスできません。画像をダウンロードしてください。",
   "chooseFile": "PSD を開く",
   "changeFile": "別の PSD を開く",
   "dropHint": "または Photoshop ファイルをここにドロップ",

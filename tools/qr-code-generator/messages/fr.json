@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copier l’image",
+  "imageCopied": "PNG copié",
+  "imageCopyError": "L’accès au presse-papiers est indisponible. Téléchargez l’image à la place.",
   "contentTitle": "Contenu",
   "contentDescription": "Choisissez le type de code QR, puis remplissez uniquement les champs nécessaires à ce contenu.",
   "contentTypeLabel": "Type de contenu du code QR",

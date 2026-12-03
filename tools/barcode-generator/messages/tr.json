@@ -1,4 +1,7 @@
 {
+  "copyImage": "Görseli kopyala",
+  "imageCopied": "PNG kopyalandı",
+  "imageCopyError": "Pano erişimi kullanılamıyor. Bunun yerine görseli indirin.",
   "options": "Seçenekler",
   "optionsDescription": "Bir barkod formatı seçin ve boyutu, etiketleri ve renkleri ayarlayın.",
   "preview": "Önizleme",

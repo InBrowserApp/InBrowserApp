@@ -1,4 +1,7 @@
 {
+  "copyImage": "複製圖片",
+  "imageCopied": "已複製 PNG",
+  "imageCopyError": "無法存取剪貼簿，請改為下載圖片。",
   "contentTitle": "內容",
   "contentDescription": "選擇 QR Code 類型，然後只填寫該酬載所需的欄位。",
   "contentTypeLabel": "QR Code 內容類型",

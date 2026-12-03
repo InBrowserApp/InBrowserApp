@@ -1,4 +1,7 @@
 {
+  "copyImage": "העתקת תמונה",
+  "imageCopied": "PNG הועתק",
+  "imageCopyError": "הגישה ללוח אינה זמינה. אפשר להוריד את התמונה במקום זאת.",
   "uploadTitle": "העלאת PDF",
   "uploadDescription": "בחרו את ה-PDF שברצונכם להמיר לקובצי תמונה.",
   "addPdfLabel": "הוספת PDF",

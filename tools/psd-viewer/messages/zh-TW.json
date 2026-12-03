@@ -1,4 +1,7 @@
 {
+  "copyImage": "複製圖片",
+  "imageCopied": "已複製 PNG",
+  "imageCopyError": "無法存取剪貼簿，請改為下載圖片。",
   "chooseFile": "開啟 PSD",
   "changeFile": "開啟另一個 PSD",
   "dropHint": "或將 Photoshop 檔案拖放至此",

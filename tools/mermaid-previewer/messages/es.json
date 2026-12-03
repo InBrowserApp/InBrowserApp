@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copiar imagen",
+  "imageCopied": "PNG copiado",
+  "imageCopyError": "El acceso al portapapeles no está disponible. Descarga la imagen.",
   "source": "Código Mermaid",
   "example": "Cargar un ejemplo",
   "flowchart": "Diagrama de flujo",

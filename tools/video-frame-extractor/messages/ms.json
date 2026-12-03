@@ -1,4 +1,7 @@
 {
+  "copyImage": "Salin imej",
+  "imageCopied": "PNG disalin",
+  "imageCopyError": "Akses papan klip tidak tersedia. Muat turun imej sebagai ganti.",
   "chooseVideo": "Pilih video",
   "dropHint": "atau seret dan lepaskan video di sini",
   "formats": "MP4, WebM, MOV dan format video lain yang disokong oleh pelayar",

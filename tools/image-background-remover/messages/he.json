@@ -1,4 +1,7 @@
 {
+  "copyImage": "העתקת תמונה",
+  "imageCopied": "PNG הועתק",
+  "imageCopyError": "הגישה ללוח אינה זמינה. אפשר להוריד את התמונה במקום זאת.",
   "chooseImage": "בחירת תמונה",
   "dropImage": "או גררו אותה לכאן",
   "formats": "JPG, PNG, WebP",

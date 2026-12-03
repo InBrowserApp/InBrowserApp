@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopier bilde",
+  "imageCopied": "PNG kopiert",
+  "imageCopyError": "Utklippstavlen er ikke tilgjengelig. Last ned bildet i stedet.",
   "source": "HTML-kildekode",
   "sourceHint": "Legg CSS og bilder direkte inn i HTML-koden for å lage bildet uten eksterne filer.",
   "openFile": "Åpne fil",

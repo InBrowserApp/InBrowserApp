@@ -1,4 +1,7 @@
 {
+  "copyImage": "画像をコピー",
+  "imageCopied": "PNGをコピーしました",
+  "imageCopyError": "クリップボードにアクセスできません。画像をダウンロードしてください。",
   "contentTitle": "内容",
   "contentDescription": "QRコードの種類を選び、そのペイロードに必要なフィールドだけを入力します。",
   "contentTypeLabel": "QRコンテンツの種類",

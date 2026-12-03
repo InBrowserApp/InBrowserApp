@@ -1,4 +1,7 @@
 {
+  "copyImage": "Salin imej",
+  "imageCopied": "PNG disalin",
+  "imageCopyError": "Akses papan klip tidak tersedia. Muat turun imej sebagai ganti.",
   "contentTitle": "Kandungan",
   "contentDescription": "Pilih jenis kod QR, kemudian isi hanya medan yang diperlukan untuk payload tersebut.",
   "contentTypeLabel": "Jenis kandungan QR",

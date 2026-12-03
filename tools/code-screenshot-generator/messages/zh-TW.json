@@ -1,4 +1,7 @@
 {
+  "copyImage": "複製圖片",
+  "imageCopied": "已複製 PNG",
+  "imageCopyError": "無法存取剪貼簿，請改為下載圖片。",
   "codeTitle": "程式碼",
   "codeDescription": "貼上你想轉成圖片的程式碼片段。",
   "codeInputLabel": "程式碼輸入",

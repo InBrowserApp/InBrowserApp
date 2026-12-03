@@ -1,4 +1,7 @@
 {
+  "copyImage": "คัดลอกรูปภาพ",
+  "imageCopied": "คัดลอก PNG แล้ว",
+  "imageCopyError": "ไม่สามารถเข้าถึงคลิปบอร์ดได้ โปรดดาวน์โหลดรูปภาพแทน",
   "uploadTitle": "อัปโหลด PDF",
   "uploadDescription": "เลือก PDF ที่คุณต้องการเรนเดอร์เป็นไฟล์รูปภาพ",
   "addPdfLabel": "เพิ่ม PDF",

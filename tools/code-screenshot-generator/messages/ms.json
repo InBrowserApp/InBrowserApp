@@ -1,4 +1,7 @@
 {
+  "copyImage": "Salin imej",
+  "imageCopied": "PNG disalin",
+  "imageCopyError": "Akses papan klip tidak tersedia. Muat turun imej sebagai ganti.",
   "codeTitle": "Kod",
   "codeDescription": "Tampal cebisan kod yang ingin anda jadikan imej.",
   "codeInputLabel": "Input kod",

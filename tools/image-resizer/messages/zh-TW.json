@@ -1,4 +1,7 @@
 {
+  "copyImage": "複製圖片",
+  "imageCopied": "已複製 PNG",
+  "imageCopyError": "無法存取剪貼簿，請改為下載圖片。",
   "uploadTitle": "來源圖片",
   "uploadDescription": "選擇本機圖片檔案以檢視其尺寸並產生調整後的匯出檔。",
   "chooseImageLabel": "選擇圖片",

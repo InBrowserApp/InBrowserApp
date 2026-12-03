@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copia immagine",
+  "imageCopied": "PNG copiato",
+  "imageCopyError": "Accesso agli appunti non disponibile. Scarica l’immagine.",
   "chooseVideo": "Scegli un video",
   "dropHint": "oppure trascina qui un video",
   "formats": "MP4, WebM, MOV e altri formati video supportati dal browser",

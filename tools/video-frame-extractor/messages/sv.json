@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopiera bild",
+  "imageCopied": "PNG kopierad",
+  "imageCopyError": "Åtkomst till urklipp är inte tillgänglig. Ladda ner bilden i stället.",
   "chooseVideo": "Välj en video",
   "dropHint": "eller släpp en video här",
   "formats": "MP4, WebM, MOV och andra videoformat som webbläsaren stöder",

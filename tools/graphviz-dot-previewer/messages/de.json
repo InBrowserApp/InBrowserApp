@@ -1,4 +1,9 @@
 {
+  "downloadPng": "PNG herunterladen",
+  "pngError": "Die PNG-Datei konnte nicht erstellt werden. Lade das Diagramm als SVG herunter.",
+  "copyImage": "Bild kopieren",
+  "imageCopied": "PNG kopiert",
+  "imageCopyError": "Der Zugriff auf die Zwischenablage ist nicht verfügbar. Lade das Bild stattdessen herunter.",
   "source": "DOT-Code",
   "example": "Beispiel laden",
   "dependencies": "Abhängigkeitsgraph",

@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copier l’image",
+  "imageCopied": "PNG copié",
+  "imageCopyError": "L’accès au presse-papiers est indisponible. Téléchargez l’image à la place.",
   "source": "Code Mermaid",
   "example": "Charger un exemple",
   "flowchart": "Diagramme de flux",

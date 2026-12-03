@@ -1,4 +1,7 @@
 {
+  "copyImage": "Bild kopieren",
+  "imageCopied": "PNG kopiert",
+  "imageCopyError": "Der Zugriff auf die Zwischenablage ist nicht verfügbar. Lade das Bild stattdessen herunter.",
   "sourceTitle": "Ausgangsbild",
   "sourceDescription": "Wähle ein Bild oder ziehe es hierher. Deine Dateien bleiben auf deinem Gerät.",
   "chooseImage": "Bild auswählen",

@@ -1,4 +1,7 @@
 {
+  "copyImage": "复制图片",
+  "imageCopied": "PNG 图片已复制",
+  "imageCopyError": "无法访问剪贴板，请下载图片。",
   "uploadTitle": "上传 PDF",
   "uploadDescription": "选择要渲染为图片文件的 PDF。",
   "addPdfLabel": "添加 PDF",

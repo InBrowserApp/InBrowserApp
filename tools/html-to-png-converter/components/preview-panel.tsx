@@ -1,3 +1,4 @@
+import { CopyImageButton } from "@workspace/ui/components/tool/copy-image-button"
 import { useEffect, useRef } from "react"
 
 import {
@@ -76,7 +77,7 @@ export function PreviewPanel({
         )}
       </ToolPanelCardContent>
       {image && (
-        <ToolPanelCardFooter className="border-t py-3">
+        <ToolPanelCardFooter className="flex-wrap gap-2 border-t py-3">
           <Button
             type="button"
             variant="outline"
@@ -89,6 +90,7 @@ export function PreviewPanel({
             <Download aria-hidden="true" data-icon="inline-start" />
             {messages.download}
           </Button>
+          <CopyImageButton image={image.blob} messages={messages} />
         </ToolPanelCardFooter>
       )}
     </ToolPanelCard>

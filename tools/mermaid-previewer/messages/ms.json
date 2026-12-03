@@ -1,4 +1,7 @@
 {
+  "copyImage": "Salin imej",
+  "imageCopied": "PNG disalin",
+  "imageCopyError": "Akses papan klip tidak tersedia. Muat turun imej sebagai ganti.",
   "source": "Kod Mermaid",
   "example": "Muatkan contoh",
   "flowchart": "Carta alir",
