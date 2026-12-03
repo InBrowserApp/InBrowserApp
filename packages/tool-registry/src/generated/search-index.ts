@@ -100664,4 +100664,134 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       },
     },
   },
+  {
+    slug: "zpl-viewer",
+    category: "document",
+    icon: "barcode",
+    tags: [
+      "ZPL viewer online",
+      "ZPL to PDF",
+      "Zebra Programming Language",
+      "thermal printer",
+      "shipping label",
+      "barcode preview",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ZPL ومحوّل ZPL إلى PDF",
+        description:
+          "افتح ملف ZPL أو الصق رمز ملصق من Zebra. عاين ملصقات الشحن بحجمها وبدقة طابعتك، ثم حوّلها إلى PDF في متصفحك.",
+      },
+      de: {
+        name: "ZPL-Viewer und PDF-Konverter",
+        description:
+          "Öffne eine ZPL-Datei oder füge Zebra-Etikettencode ein. Prüfe Versandetiketten mit Etikettengröße und Drucker-DPI und konvertiere sie im Browser in PDF.",
+      },
+      en: {
+        name: "ZPL Viewer & PDF Converter",
+        description:
+          "Open a ZPL file or paste Zebra label code. Preview shipping labels at your label size and printer DPI, then convert them to a PDF in your browser.",
+      },
+      es: {
+        name: "Visor ZPL y convertidor a PDF",
+        description:
+          "Abre un archivo ZPL o pega código de etiquetas Zebra. Previsualiza etiquetas de envío según su tamaño y la resolución de la impresora y conviértelas a PDF en el navegador.",
+      },
+      fr: {
+        name: "Visionneuse ZPL et convertisseur PDF",
+        description:
+          "Ouvrez un fichier ZPL ou collez du code d’étiquette Zebra. Prévisualisez les étiquettes d’expédition selon leur taille et la résolution de l’imprimante, puis convertissez-les en PDF dans le navigateur.",
+      },
+      he: {
+        name: "מציג תוויות ZPL וממיר ל‑PDF",
+        description:
+          "פתחו קובץ ZPL או הדביקו קוד תווית של Zebra. הציגו תצוגה מקדימה של תוויות משלוח לפי גודל התווית ורזולוציית המדפסת, והמירו אותן ל‑PDF בדפדפן.",
+      },
+      hi: {
+        name: "ZPL व्यूअर और PDF कन्वर्टर",
+        description:
+          "ZPL फ़ाइल खोलें या Zebra लेबल का कोड पेस्ट करें। लेबल के आकार और प्रिंटर के DPI के अनुसार शिपिंग लेबल का प्रीव्यू देखें, फिर ब्राउज़र में ही PDF बनाएँ।",
+      },
+      id: {
+        name: "Penampil ZPL dan Konverter PDF",
+        description:
+          "Buka file ZPL atau tempel kode label Zebra. Pratinjau label pengiriman sesuai ukuran label dan DPI printer, lalu konversi ke PDF di browser.",
+      },
+      it: {
+        name: "Visualizzatore ZPL e convertitore PDF",
+        description:
+          "Apri un file ZPL o incolla il codice di un’etichetta Zebra. Controlla le etichette di spedizione con il formato e i DPI della stampante, poi salvale in PDF dal browser.",
+      },
+      ja: {
+        name: "ZPLビューアー・PDF変換ツール",
+        description:
+          "ZPLファイルを開くか、Zebraのラベルコードを貼り付けます。ラベルサイズとプリンターのDPIに合わせて配送ラベルをプレビューし、ブラウザーでPDFに変換できます。",
+      },
+      ko: {
+        name: "ZPL 뷰어 및 PDF 변환기",
+        description:
+          "ZPL 파일을 열거나 Zebra 라벨 코드를 붙여넣으세요. 라벨 크기와 프린터 DPI에 맞춰 배송 라벨을 미리 보고 브라우저에서 PDF로 변환하세요.",
+      },
+      ms: {
+        name: "Pemapar ZPL dan Penukar PDF",
+        description:
+          "Buka fail ZPL atau tampal kod label Zebra. Pratonton label penghantaran mengikut saiz label dan DPI pencetak, kemudian tukar kepada PDF dalam pelayar.",
+      },
+      nl: {
+        name: "ZPL-viewer en PDF-converter",
+        description:
+          "Open een ZPL-bestand of plak Zebra-labelcode. Bekijk verzendlabels op het ingestelde formaat en de printerresolutie en sla ze in je browser op als PDF.",
+      },
+      no: {
+        name: "ZPL-viser med PDF-konvertering",
+        description:
+          "Åpne en ZPL-fil eller lim inn Zebra-etikettkode. Forhåndsvis fraktetiketter med riktig etikettstørrelse og skriveroppløsning, og lagre dem som PDF i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka ZPL i konwerter do PDF",
+        description:
+          "Otwórz plik ZPL lub wklej kod etykiety Zebra. Sprawdź etykiety wysyłkowe w wybranym rozmiarze i rozdzielczości drukarki, a następnie zapisz je jako PDF w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador ZPL e conversor para PDF",
+        description:
+          "Abra um arquivo ZPL ou cole o código de etiqueta Zebra. Visualize etiquetas de envio no tamanho e DPI da impressora e converta-as em PDF no navegador.",
+      },
+      ru: {
+        name: "Просмотр ZPL и конвертация в PDF",
+        description:
+          "Откройте файл ZPL или вставьте код этикеток Zebra. Проверьте, как будут выглядеть этикетки для отправлений с учётом их размера и разрешения принтера, и преобразуйте их в PDF прямо в браузере.",
+      },
+      sv: {
+        name: "ZPL-visare och PDF-konverterare",
+        description:
+          "Öppna en ZPL-fil eller klistra in Zebra-etikettkod. Förhandsgranska fraktetiketter med rätt etikettstorlek och skrivarupplösning och spara dem som PDF i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดูไฟล์ ZPL และแปลงเป็น PDF",
+        description:
+          "เปิดไฟล์ ZPL หรือวางโค้ดฉลาก Zebra ดูตัวอย่างฉลากขนส่งตามขนาดฉลากและ DPI ของเครื่องพิมพ์ แล้วแปลงเป็น PDF ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "ZPL Görüntüleyici ve PDF Dönüştürücü",
+        description:
+          "ZPL dosyası açın veya Zebra etiket kodunu yapıştırın. Kargo etiketlerini boyut ve yazıcı çözünürlüğüne göre önizleyin, ardından tarayıcıda PDF’ye dönüştürün.",
+      },
+      vi: {
+        name: "Trình xem ZPL và chuyển đổi sang PDF",
+        description:
+          "Mở tệp ZPL hoặc dán mã nhãn Zebra. Xem trước nhãn vận chuyển theo kích thước nhãn và DPI của máy in, rồi chuyển sang PDF ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "ZPL 查看器与 PDF 转换器",
+        description:
+          "打开 ZPL 文件或粘贴 Zebra 标签代码。按标签尺寸和打印机 DPI 预览物流标签，然后在浏览器中将其转换为 PDF。",
+      },
+      "zh-TW": {
+        name: "ZPL 檢視器與 PDF 轉換器",
+        description:
+          "開啟 ZPL 檔案或貼上 Zebra 標籤程式碼。依標籤尺寸和印表機 DPI 預覽出貨標籤，再於瀏覽器中轉換為 PDF。",
+      },
+    },
+  },
 ]

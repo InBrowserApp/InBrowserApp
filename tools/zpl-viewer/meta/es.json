@@ -1,0 +1,4 @@
+{
+  "name": "Visor ZPL y convertidor a PDF",
+  "description": "Abre un archivo ZPL o pega código de etiquetas Zebra. Previsualiza etiquetas de envío según su tamaño y la resolución de la impresora y conviértelas a PDF en el navegador."
+}

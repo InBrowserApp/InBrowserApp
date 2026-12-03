@@ -3917,6 +3917,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     name: "יוצר ZIP",
     slug: "zip-creator",
   },
+  {
+    category: "document",
+    name: "מציג תוויות ZPL וממיר ל‑PDF",
+    slug: "zpl-viewer",
+  },
 ]
 
 export default entries

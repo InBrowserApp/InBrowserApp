@@ -1,0 +1,4 @@
+{
+  "name": "ZPL-viser med PDF-konvertering",
+  "description": "Åpne en ZPL-fil eller lim inn Zebra-etikettkode. Forhåndsvis fraktetiketter med riktig etikettstørrelse og skriveroppløsning, og lagre dem som PDF i nettleseren."
+}
