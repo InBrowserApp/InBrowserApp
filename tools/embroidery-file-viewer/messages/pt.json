@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Escolher arquivo de bordado",
+  "dropFile": "ou solte um arquivo .dst ou .pes aqui",
+  "trySample": "Experimentar um exemplo",
+  "sample": "Desenho de exemplo",
+  "reading": "Abrindo arquivo de bordado…",
+  "invalidFile": "Não foi possível ler o desenho. Escolha um arquivo DST ou PES válido que contenha pontos.",
+  "replaceFile": "Abrir outro arquivo",
+  "download": "Baixar PNG",
+  "exportFailed": "Não foi possível criar o PNG. Tente baixá-lo novamente.",
+  "preview": "Prévia dos pontos",
+  "dimensions": "Tamanho do desenho",
+  "stitches": "Contagem de pontos",
+  "threadOrder": "Sequência de linhas",
+  "showAll": "Todos os pontos",
+  "threadStep": "Etapa {number}",
+  "illustrativeColors": "Algumas amostras têm cores ilustrativas. Confira-as na cartela de linhas antes de bordar.",
+  "confirmation": "Confirmação do bordado"
+}

@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Wybierz plik haftu",
+  "dropFile": "lub upuść tutaj plik .dst lub .pes",
+  "trySample": "Wypróbuj przykład",
+  "sample": "Przykładowy wzór",
+  "reading": "Otwieranie pliku haftu…",
+  "invalidFile": "Nie udało się odczytać tego wzoru. Wybierz prawidłowy plik DST lub PES zawierający ściegi.",
+  "replaceFile": "Otwórz inny plik",
+  "download": "Pobierz PNG",
+  "exportFailed": "Nie udało się utworzyć obrazu PNG. Spróbuj pobrać go ponownie.",
+  "preview": "Podgląd ściegów",
+  "dimensions": "Wymiary wzoru",
+  "stitches": "Liczba ściegów",
+  "threadOrder": "Kolejność kolorów",
+  "showAll": "Wszystkie ściegi",
+  "threadStep": "Etap {number}",
+  "illustrativeColors": "Niektóre próbki pokazują kolory przykładowe. Przed haftowaniem porównaj je z kartą kolorów nici.",
+  "confirmation": "Wzór haftu do akceptacji"
+}

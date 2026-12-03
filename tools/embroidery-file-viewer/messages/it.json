@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Scegli file da ricamo",
+  "dropFile": "oppure trascina qui un file .dst o .pes",
+  "trySample": "Prova un esempio",
+  "sample": "Disegno di esempio",
+  "reading": "Apertura del file da ricamo…",
+  "invalidFile": "Impossibile leggere il disegno. Scegli un file DST o PES valido che contenga punti.",
+  "replaceFile": "Apri un altro file",
+  "download": "Scarica PNG",
+  "exportFailed": "Impossibile creare il PNG. Prova a scaricarlo di nuovo.",
+  "preview": "Anteprima dei punti",
+  "dimensions": "Dimensioni del disegno",
+  "stitches": "Numero di punti",
+  "threadOrder": "Sequenza dei fili",
+  "showAll": "Tutti i punti",
+  "threadStep": "Passaggio {number}",
+  "illustrativeColors": "Alcuni colori sono indicativi. Confrontali con la cartella colori prima di ricamare.",
+  "confirmation": "Conferma del ricamo"
+}

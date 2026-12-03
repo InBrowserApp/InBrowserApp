@@ -1048,6 +1048,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-viewer",
   },
   {
+    category: "image",
+    name: "자수 파일 뷰어 (DST 및 PES)",
+    slug: "embroidery-file-viewer",
+  },
+  {
     category: "document",
     name: "EML을 MBOX로 변환",
     slug: "eml-to-mbox-converter",

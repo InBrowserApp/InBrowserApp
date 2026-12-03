@@ -1048,6 +1048,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-viewer",
   },
   {
+    category: "image",
+    name: "Pemapar Fail Sulaman (DST dan PES)",
+    slug: "embroidery-file-viewer",
+  },
+  {
     category: "document",
     name: "Penukar EML ke MBOX",
     slug: "eml-to-mbox-converter",

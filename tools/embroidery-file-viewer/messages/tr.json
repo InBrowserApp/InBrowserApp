@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Nakış dosyası seçin",
+  "dropFile": "veya bir .dst ya da .pes dosyasını buraya bırakın",
+  "trySample": "Örnek deneyin",
+  "sample": "Örnek desen",
+  "reading": "Nakış dosyası açılıyor…",
+  "invalidFile": "Bu desen okunamadı. Dikiş verisi içeren geçerli bir DST veya PES dosyası seçin.",
+  "replaceFile": "Başka dosya açın",
+  "download": "PNG indirin",
+  "exportFailed": "PNG oluşturulamadı. İndirmeyi yeniden deneyin.",
+  "preview": "Dikiş önizlemesi",
+  "dimensions": "Desen boyutu",
+  "stitches": "Dikiş sayısı",
+  "threadOrder": "Renk sırası",
+  "showAll": "Tüm dikişler",
+  "threadStep": "{number}. adım",
+  "illustrativeColors": "Bazı renkler temsilidir. Nakışa başlamadan önce bunları iplik renk kartelasıyla karşılaştırın.",
+  "confirmation": "Onay için nakış deseni"
+}

@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Chọn tệp thêu",
+  "dropFile": "hoặc kéo thả tệp .dst hoặc .pes vào đây",
+  "trySample": "Thử với mẫu có sẵn",
+  "sample": "Mẫu thêu có sẵn",
+  "reading": "Đang mở tệp thêu…",
+  "invalidFile": "Không đọc được mẫu thêu này. Hãy chọn tệp DST hoặc PES hợp lệ có chứa mũi thêu.",
+  "replaceFile": "Mở tệp khác",
+  "download": "Tải ảnh PNG",
+  "exportFailed": "Không tạo được ảnh PNG. Hãy thử tải lại.",
+  "preview": "Xem trước mũi thêu",
+  "dimensions": "Kích thước mẫu thêu",
+  "stitches": "Số mũi thêu",
+  "threadOrder": "Thứ tự màu chỉ",
+  "showAll": "Tất cả mũi thêu",
+  "threadStep": "Bước {number}",
+  "illustrativeColors": "Một số ô màu chỉ dùng để minh họa. Hãy đối chiếu với bảng màu chỉ trước khi thêu.",
+  "confirmation": "Ảnh duyệt mẫu thêu"
+}

@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Pilih file bordir",
+  "dropFile": "atau seret dan lepas file .dst atau .pes di sini",
+  "trySample": "Coba contoh",
+  "sample": "Contoh desain",
+  "reading": "Membuka file bordir…",
+  "invalidFile": "Desain tidak dapat dibaca. Pilih file DST atau PES valid yang berisi tusukan bordir.",
+  "replaceFile": "Buka file lain",
+  "download": "Unduh PNG",
+  "exportFailed": "PNG tidak dapat dibuat. Coba unduh lagi.",
+  "preview": "Pratinjau tusukan bordir",
+  "dimensions": "Ukuran desain",
+  "stitches": "Jumlah tusukan",
+  "threadOrder": "Urutan warna benang",
+  "showAll": "Semua tusukan",
+  "threadStep": "Langkah {number}",
+  "illustrativeColors": "Sebagian contoh warna hanya untuk ilustrasi. Cocokkan dengan bagan warna benang sebelum membordir.",
+  "confirmation": "Gambar persetujuan desain bordir"
+}

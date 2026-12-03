@@ -1,0 +1,19 @@
+{
+  "chooseFile": "选择刺绣文件",
+  "dropFile": "或将 .dst 或 .pes 文件拖放到此处",
+  "trySample": "试用示例",
+  "sample": "示例图案",
+  "reading": "正在打开刺绣文件…",
+  "invalidFile": "无法读取此图案。请选择包含针迹的有效 DST 或 PES 文件。",
+  "replaceFile": "打开其他文件",
+  "download": "下载 PNG",
+  "exportFailed": "无法生成 PNG，请重试下载。",
+  "preview": "针迹预览",
+  "dimensions": "图案尺寸",
+  "stitches": "针数",
+  "threadOrder": "线色顺序",
+  "showAll": "全部针迹",
+  "threadStep": "第 {number} 步",
+  "illustrativeColors": "部分色块为示意色。绣制前请对照线色表核实。",
+  "confirmation": "刺绣确认图"
+}

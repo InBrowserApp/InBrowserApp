@@ -1048,6 +1048,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-viewer",
   },
   {
+    category: "image",
+    name: "Visare för broderifiler (DST och PES)",
+    slug: "embroidery-file-viewer",
+  },
+  {
     category: "document",
     name: "Konvertera EML till MBOX",
     slug: "eml-to-mbox-converter",

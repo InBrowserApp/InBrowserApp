@@ -1,0 +1,19 @@
+{
+  "chooseFile": "選擇刺繡檔案",
+  "dropFile": "或將 .dst 或 .pes 檔案拖曳至此",
+  "trySample": "試用範例",
+  "sample": "範例圖案",
+  "reading": "正在開啟刺繡檔案…",
+  "invalidFile": "無法讀取此圖案。請選擇含有針跡的有效 DST 或 PES 檔案。",
+  "replaceFile": "開啟其他檔案",
+  "download": "下載 PNG",
+  "exportFailed": "無法建立 PNG，請再次嘗試下載。",
+  "preview": "針跡預覽",
+  "dimensions": "圖案尺寸",
+  "stitches": "針數",
+  "threadOrder": "線色順序",
+  "showAll": "全部針跡",
+  "threadStep": "第 {number} 步",
+  "illustrativeColors": "部分色塊為示意色。刺繡前請對照線色表確認。",
+  "confirmation": "刺繡確認圖"
+}

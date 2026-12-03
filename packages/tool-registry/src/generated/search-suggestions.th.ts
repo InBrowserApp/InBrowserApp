@@ -1048,6 +1048,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-viewer",
   },
   {
+    category: "image",
+    name: "โปรแกรมดูไฟล์ลายปัก (DST และ PES)",
+    slug: "embroidery-file-viewer",
+  },
+  {
     category: "document",
     name: "แปลง EML เป็น MBOX",
     slug: "eml-to-mbox-converter",
