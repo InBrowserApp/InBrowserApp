@@ -39,6 +39,22 @@ type RenderResult =
   | Preview
   | { error: "sizeError" | "noLabels" | "renderError" }
 
+export async function readZplFile(file: File) {
+  const bytes = new Uint8Array(await file.arrayBuffer())
+  try {
+    return new TextDecoder("utf-8", { fatal: true }).decode(bytes)
+  } catch {
+    // Binary graphic payloads can include bytes that are invalid UTF-8.
+    const chunks: string[] = []
+    for (let offset = 0; offset < bytes.length; offset += 16384) {
+      chunks.push(
+        String.fromCharCode(...bytes.subarray(offset, offset + 16384))
+      )
+    }
+    return chunks.join("")
+  }
+}
+
 export function inches(value: string, unit: Unit) {
   return Number(value) / (unit === "mm" ? 25.4 : 1)
 }
@@ -50,10 +66,11 @@ export function outsideLabel(
 ) {
   const radius = region.radius ?? 0
   return (
-    region.x - radius < 0 ||
-    region.y - radius < 0 ||
-    region.x + (region.width ?? radius) > width ||
-    region.y + (region.height ?? radius) > height
+    region.type !== "origin" &&
+    (region.x - radius < 0 ||
+      region.y - radius < 0 ||
+      region.x + (region.width ?? radius) > width ||
+      region.y + (region.height ?? radius) > height)
   )
 }
 
@@ -95,7 +112,13 @@ export async function renderLabels(
   })
 
   if (!job.labels.length) return { error: "noLabels" }
-  if (job.diagnostics.some((issue) => issue.severity === "error")) {
+  // A logo stored on the printer can be absent from an otherwise printable job.
+  if (
+    job.diagnostics.some(
+      (issue) =>
+        issue.severity === "error" && issue.code !== "MISSING_GRAPHIC_RESOURCE"
+    )
+  ) {
     return { error: "renderError" }
   }
 
@@ -109,7 +132,7 @@ export async function renderLabels(
       }))
     ),
     pageSize: { width: widthIn * 72, height: heightIn * 72 },
-    hasWarnings: job.diagnostics.some((issue) => issue.severity === "warning"),
+    hasWarnings: job.diagnostics.some((issue) => issue.severity !== "info"),
   }
 }
 

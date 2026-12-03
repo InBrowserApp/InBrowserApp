@@ -29,7 +29,7 @@ export function LabelPreview({
   setPage: (page: number) => void
   busy: Busy
   error: string
-  onDownload: () => void
+  onDownload: (result: Preview) => void
   lang: string
   messages: Messages
 }) {
@@ -51,7 +51,7 @@ export function LabelPreview({
             type="button"
             variant="outline"
             disabled={busy !== null}
-            onClick={onDownload}
+            onClick={() => onDownload(result)}
           >
             <Download data-icon="inline-start" />
             {busy === "download" ? messages.downloading : messages.download}

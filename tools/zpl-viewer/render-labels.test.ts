@@ -3,6 +3,7 @@ import { describe, expect, it, vi } from "vitest"
 import {
   labelsToPdf,
   outsideLabel,
+  readZplFile,
   renderLabels,
   sample,
 } from "./render-labels"
@@ -63,6 +64,9 @@ describe("ZPL viewer", () => {
   it("handles elements touching the label, rotated content, and circles", () => {
     const sourceSpan = barcode.sourceSpan
     expect(outsideLabel(barcode, 830, 60)).toBe(false)
+    expect(
+      outsideLabel({ type: "origin", sourceSpan, x: 900, y: 60 }, 830, 60)
+    ).toBe(false)
     expect(outsideLabel({ ...barcode, x: -2 }, 830, 60)).toBe(true)
     expect(outsideLabel({ ...barcode, y: 21 }, 830, 60)).toBe(true)
     expect(
@@ -98,6 +102,40 @@ describe("ZPL viewer", () => {
     })
     await expect(renderLabels(sample, "4", "6", "in", 600)).resolves.toEqual({
       error: "renderError",
+    })
+  })
+
+  it("opens UTF-8 labels and preserves non-UTF-8 binary graphics", async () => {
+    const text = "^XA^CI28^FDÉtiquette^FS^XZ"
+    await expect(readZplFile(new File([text], "label.zpl"))).resolves.toBe(text)
+    const prefix = "^XA^FO100,100^GFB,1,1,1,"
+    const suffix = "^FS^XZ"
+    const binary = new File([prefix, Uint8Array.of(255), suffix], "graphic.zpl")
+    await expect(readZplFile(binary)).resolves.toBe(prefix + "ÿ" + suffix)
+  })
+
+  it("keeps a usable preview when a logo is stored on the printer", async () => {
+    renderZpl.mockResolvedValueOnce({
+      labels: [
+        {
+          canvas: { toBlob: (done: (blob: Blob) => void) => done(oneDot) },
+          highlightRegions: [],
+        },
+      ],
+      diagnostics: [{ severity: "error", code: "MISSING_GRAPHIC_RESOURCE" }],
+    })
+    await expect(
+      renderLabels(
+        "^XA^FO20,20^XGR:LOGO.GRF,1,1^FS^FO20,40^FDGOOD^FS^XZ",
+        "4",
+        "6",
+        "in",
+        203
+      )
+    ).resolves.toEqual({
+      labels: [{ image: oneDot, clipped: false }],
+      pageSize: dimensions,
+      hasWarnings: true,
     })
   })
 

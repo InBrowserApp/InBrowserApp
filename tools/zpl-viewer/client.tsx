@@ -8,6 +8,7 @@ import {
   inches,
   labelsToPdf,
   printerDensities,
+  readZplFile,
   renderLabels,
   sample,
 } from "./render-labels"
@@ -40,21 +41,41 @@ export default function ZplViewer({
   const [filename, setFilename] = useState("")
   const [media, setMedia] = useState<Media>(defaultMedia)
   const { width, height, unit, dpi } = media
-  const [result, setResult] = useState<(Preview & { settings: string }) | null>(
-    null
-  )
+  const [result, setResult] = useState<{
+    preview: Preview
+    source: string
+    media: Media
+  } | null>(null)
   const [page, setPage] = useState(0)
   const [busy, setBusy] = useState<Busy>(null)
   const [error, setError] = useState("")
-  const settings = JSON.stringify([source, media])
-  const current = result?.settings === settings ? result : null
+  const current =
+    result?.source === source &&
+    result.media.width === width &&
+    result.media.height === height &&
+    result.media.unit === unit &&
+    result.media.dpi === dpi
+      ? result.preview
+      : null
 
-  async function preview(code: string, target = media) {
+  async function preview(input: string | File, target = media) {
     setError("")
     setBusy("preview")
-    setResult(null)
-    setPage(0)
     try {
+      const code =
+        typeof input === "string"
+          ? input
+          : await readZplFile(input).catch(() => null)
+      if (code === null) {
+        setError(messages.fileError)
+        return
+      }
+      if (typeof input !== "string") {
+        setSource(code)
+        setFilename(input.name)
+      }
+      setResult(null)
+      setPage(0)
       const next = await renderLabels(
         code,
         target.width,
@@ -63,24 +84,10 @@ export default function ZplViewer({
         target.dpi
       )
       if ("error" in next) setError(messages[next.error])
-      else setResult({ ...next, settings: JSON.stringify([code, target]) })
+      else setResult({ preview: next, source: code, media: target })
     } catch {
       setError(messages.renderError)
     } finally {
-      setBusy(null)
-    }
-  }
-
-  async function openFile(file: File) {
-    setError("")
-    setBusy("preview")
-    try {
-      const code = await file.text()
-      setSource(code)
-      setFilename(file.name)
-      await preview(code)
-    } catch {
-      setError(messages.fileError)
       setBusy(null)
     }
   }
@@ -104,12 +111,11 @@ export default function ZplViewer({
     changeMedia({ width: convert(width), height: convert(height), unit: next })
   }
 
-  async function download() {
-    if (!current) return
+  async function download({ labels, pageSize }: Preview) {
     setError("")
     setBusy("download")
     try {
-      const pdf = await labelsToPdf(current.labels, current.pageSize)
+      const pdf = await labelsToPdf(labels, pageSize)
       const stem = filename.replace(/\.[^.]+$/, "") || "labels"
       downloadBlob(pdf, `${stem}.pdf`)
     } catch {
@@ -137,7 +143,7 @@ export default function ZplViewer({
             onChange={(event) => {
               const file = event.currentTarget.files?.[0]
               event.currentTarget.value = ""
-              if (file) void openFile(file)
+              if (file) void preview(file)
             }}
           />
           <Button
@@ -263,7 +269,7 @@ export default function ZplViewer({
         setPage={setPage}
         busy={busy}
         error={error}
-        onDownload={() => void download()}
+        onDownload={(result) => void download(result)}
         lang={lang}
         messages={messages}
       />
