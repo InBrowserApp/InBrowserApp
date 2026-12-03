@@ -3134,6 +3134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "เปรียบเทียบ Sitemap XML",
+    slug: "sitemap-compare",
+  },
+  {
+    category: "web",
     name: "ตัวสร้าง Sitemap XML",
     slug: "sitemap-xml-generator",
   },

@@ -3134,6 +3134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "XML 站点地图对比",
+    slug: "sitemap-compare",
+  },
+  {
+    category: "web",
     name: "Sitemap XML 生成器",
     slug: "sitemap-xml-generator",
   },

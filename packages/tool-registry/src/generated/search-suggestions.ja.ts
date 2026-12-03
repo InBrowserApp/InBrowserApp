@@ -3134,6 +3134,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "XMLサイトマップ比較",
+    slug: "sitemap-compare",
+  },
+  {
+    category: "web",
     name: "サイトマップ XML ジェネレーター",
     slug: "sitemap-xml-generator",
   },
