@@ -9,7 +9,7 @@ export type Issue = {
   row: number
   key: string
 }
-export type Detail = {
+type Detail = {
   change: Change
   key: string
   column: string

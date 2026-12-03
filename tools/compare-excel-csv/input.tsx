@@ -5,7 +5,7 @@ import { columnNames, type Sheet } from "./core/table"
 import type { Side } from "./core/compare"
 import type { Messages } from "./types"
 
-export type Source = { name: string; sheets: Sheet[] }
+type Source = { name: string; sheets: Sheet[] }
 type Selection = { sheet: number; key?: number }
 const initialSelection = { sheet: 0 }
 export const selectClass =

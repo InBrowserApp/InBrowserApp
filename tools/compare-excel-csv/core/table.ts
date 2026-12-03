@@ -1,4 +1,4 @@
-export type Column = { id: string; name: string }
+type Column = { id: string; name: string }
 export type RecordRow = { number: number; cells: string[] }
 export type Sheet = { name: string; columns: Column[]; rows: RecordRow[] }
 

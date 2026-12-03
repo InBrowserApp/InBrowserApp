@@ -147,13 +147,21 @@ export function Report({
             // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- The scroll region must be keyboard reachable.
             tabIndex={0}
           >
-            <table className="w-full text-start text-sm">
-              <thead className="bg-muted/50">
-                <tr>
+            {/* oxlint-disable jsx-a11y/no-interactive-element-to-noninteractive-role -- Keep table semantics when narrow screens use grid layout. */}
+            <table
+              className="block w-full text-start text-sm sm:table"
+              role="table"
+            >
+              <thead
+                className="sr-only bg-muted/50 sm:not-sr-only sm:table-header-group"
+                role="rowgroup"
+              >
+                <tr role="row">
                   {headings.map((label) => (
                     <th
                       key={label}
                       scope="col"
+                      role="columnheader"
                       className="px-3 py-2 text-start font-medium"
                     >
                       {m[label]}
@@ -161,17 +169,35 @@ export function Report({
                   ))}
                 </tr>
               </thead>
-              <tbody>
+              <tbody className="block sm:table-row-group" role="rowgroup">
                 {rows
                   .slice(page * pageSize, (page + 1) * pageSize)
                   .map(({ change, key, column, before, after }, index) => (
-                    <tr key={index} className="border-t align-top">
-                      <td className="px-3 py-2 font-medium">{m[change]}</td>
+                    <tr
+                      key={index}
+                      className="grid grid-cols-2 border-t align-top first:border-t-0 sm:table-row sm:first:border-t"
+                      role="row"
+                    >
+                      <td
+                        className="px-3 pt-3 font-medium text-muted-foreground sm:py-2 sm:text-foreground"
+                        role="cell"
+                      >
+                        {m[change]}
+                      </td>
                       {[key, column, before, after].map((value, cell) => (
                         <td
                           key={cell}
-                          className="max-w-72 min-w-20 px-3 py-2 wrap-anywhere whitespace-pre-wrap"
+                          role="cell"
+                          className={`min-w-0 px-3 py-2 wrap-anywhere whitespace-pre-wrap sm:max-w-72 sm:min-w-20 ${cell === 1 ? "col-span-2 bg-muted/35 font-medium sm:bg-transparent" : ""}`}
                         >
+                          {cell >= 2 && (
+                            <span
+                              aria-hidden="true"
+                              className="block text-xs text-muted-foreground sm:hidden"
+                            >
+                              {m[headings[cell + 1]!]}
+                            </span>
+                          )}
                           {value ? (
                             <bdi>{value}</bdi>
                           ) : (
@@ -183,6 +209,7 @@ export function Report({
                   ))}
               </tbody>
             </table>
+            {/* oxlint-enable jsx-a11y/no-interactive-element-to-noninteractive-role */}
           </div>
         ) : (
           <p role="status" className="text-sm text-muted-foreground">
