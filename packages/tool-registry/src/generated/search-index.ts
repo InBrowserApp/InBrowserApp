@@ -89049,6 +89049,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "sup-to-srt-converter",
+    category: "video",
+    icon: "captions",
+    tags: [
+      "sup",
+      "pgs",
+      "srt",
+      "blu-ray",
+      "subtitles",
+      "ocr",
+      "bitmap",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل SUP وPGS إلى SRT",
+        description:
+          "حوّل صور ترجمة Blu-ray بصيغتي SUP وPGS إلى ملف SRT قابل للتحرير باستخدام التعرّف الضوئي على الحروف (OCR) على جهازك. قارن النص بالصور الأصلية وصحّح كل مقطع مع الاحتفاظ بتوقيته.",
+      },
+      de: {
+        name: "SUP in SRT umwandeln",
+        description:
+          "Wandle bildbasierte Blu-ray-Untertitel im SUP- oder PGS-Format per lokaler Texterkennung (OCR) in bearbeitbare SRT-Dateien um. Vergleiche den Text mit den Originalbildern, korrigiere einzelne Untertitel und behalte die ursprünglichen Zeitstempel bei.",
+      },
+      en: {
+        name: "SUP to SRT Converter",
+        description:
+          "Convert Blu-ray SUP and PGS image subtitles to editable SRT with local OCR. Compare text with the original images, correct individual subtitles, and keep the original timing.",
+      },
+      es: {
+        name: "Conversor de SUP a SRT",
+        description:
+          "Convierte subtítulos Blu-ray SUP o PGS en formato de imagen a SRT editable con OCR en tu dispositivo. Compara el texto con las imágenes originales, corrige cada subtítulo y conserva los tiempos originales.",
+      },
+      fr: {
+        name: "Convertisseur SUP vers SRT",
+        description:
+          "Convertissez les sous-titres Blu-ray SUP et PGS sous forme d’images en fichier SRT modifiable grâce à l’OCR local. Comparez le texte aux images, corrigez chaque sous-titre et conservez les horodatages d’origine.",
+      },
+      he: {
+        name: "ממיר כתוביות SUP ו־PGS ל־SRT",
+        description:
+          "המירו כתוביות תמונה של Blu-ray בפורמט SUP או PGS לקובץ SRT שניתן לעריכה באמצעות זיהוי תווים אופטי (OCR) במכשיר שלכם. השוו בין הטקסט לתמונות המקוריות ותקנו כל כתובית תוך שמירה על התזמון המקורי.",
+      },
+      hi: {
+        name: "SUP से SRT कन्वर्टर",
+        description:
+          "ब्राउज़र में OCR से Blu-ray के चित्र-आधारित SUP और PGS उपशीर्षकों को संपादन योग्य SRT में बदलें। मूल चित्र से टेक्स्ट मिलाएँ, हरेक उपशीर्षक सुधारें और उसके मूल टाइमस्टैम्प बनाए रखें।",
+      },
+      id: {
+        name: "Konverter SUP ke SRT",
+        description:
+          "Ubah subtitle gambar Blu-ray SUP atau PGS menjadi SRT yang bisa diedit dengan OCR di perangkat Anda. Bandingkan teks dengan gambar asli, koreksi subtitle satu per satu, dan pertahankan waktu tayang aslinya.",
+      },
+      it: {
+        name: "Convertitore da SUP a SRT",
+        description:
+          "Converti i sottotitoli grafici Blu-ray SUP o PGS in file SRT modificabili con l’OCR sul dispositivo. Confronta il testo con le immagini originali, correggi i singoli sottotitoli e conserva i tempi originali.",
+      },
+      ja: {
+        name: "SUP・PGS 字幕を SRT に変換",
+        description:
+          "Blu-ray の SUP・PGS 画像字幕を、端末内で OCR にかけて編集可能な SRT に変換します。元の画像と照らし合わせて字幕ごとにテキストを修正し、元の表示タイミングを保持できます。",
+      },
+      ko: {
+        name: "SUP → SRT 자막 변환기",
+        description:
+          "블루레이 SUP·PGS 이미지 자막을 기기에서 OCR로 읽어 편집 가능한 SRT로 변환하세요. 원본 이미지와 대조하며 자막을 하나씩 수정하고, 원래의 표시 시간을 유지할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Sari Kata SUP ke SRT",
+        description:
+          "Tukar sari kata Blu-ray berasaskan imej dalam format SUP atau PGS kepada SRT yang boleh disunting menggunakan OCR pada peranti anda. Bandingkan teks dengan imej asal, betulkan sari kata satu demi satu dan kekalkan masa paparan asal.",
+      },
+      nl: {
+        name: "SUP naar SRT converteren",
+        description:
+          "Zet Blu-ray-ondertitels in SUP of PGS met lokale OCR om naar bewerkbare SRT. Vergelijk de tekst met de originele afbeeldingen, corrigeer ondertitels één voor één en behoud de oorspronkelijke timing.",
+      },
+      no: {
+        name: "Konverter SUP til SRT",
+        description:
+          "Konverter bildebaserte SUP- og PGS-undertekster fra Blu-ray til redigerbar SRT med lokal tekstgjenkjenning (OCR). Sammenlign teksten med originalbildene, rett undertekstene enkeltvis og behold de opprinnelige tidsstemplene.",
+      },
+      pl: {
+        name: "Konwerter napisów SUP i PGS na SRT",
+        description:
+          "Zamień graficzne napisy Blu-ray w formacie SUP lub PGS na edytowalny plik SRT za pomocą OCR na swoim urządzeniu. Porównaj tekst z oryginalnymi obrazami i popraw poszczególne napisy, zachowując ich czasy wyświetlania.",
+      },
+      pt: {
+        name: "Conversor de SUP para SRT",
+        description:
+          "Use OCR local para converter legendas gráficas de Blu-ray (SUP ou PGS) em arquivos SRT editáveis. Compare o texto com as imagens, corrija cada legenda e preserve os tempos originais.",
+      },
+      ru: {
+        name: "Конвертер субтитров SUP в SRT",
+        description:
+          "Преобразуйте графические субтитры Blu-ray в форматах SUP и PGS в редактируемый SRT с помощью OCR на своём устройстве. Сверяйте текст с исходными изображениями, исправляйте отдельные субтитры и сохраняйте исходное время показа.",
+      },
+      sv: {
+        name: "Konvertera SUP till SRT",
+        description:
+          "Konvertera bildbaserade Blu-ray-undertexter i SUP- eller PGS-format till redigerbar SRT med lokal OCR. Jämför texten med originalbilderna, rätta enskilda undertexter och behåll de ursprungliga visningstiderna.",
+      },
+      th: {
+        name: "ตัวแปลง SUP เป็น SRT",
+        description:
+          "แปลงคำบรรยาย Blu-ray แบบภาพในไฟล์ SUP หรือ PGS เป็น SRT ที่แก้ไขได้ด้วย OCR บนอุปกรณ์ของคุณ เทียบข้อความกับภาพต้นฉบับ แก้ไขทีละรายการ และคงเวลาแสดงคำบรรยายเดิม",
+      },
+      tr: {
+        name: "SUP'tan SRT'ye Altyazı Dönüştürücü",
+        description:
+          "Blu-ray SUP ve PGS görüntü altyazılarını cihazınızda OCR ile düzenlenebilir SRT'ye dönüştürün. Metni orijinal görüntülerle karşılaştırın, altyazıları tek tek düzeltin ve özgün zamanlamayı koruyun.",
+      },
+      vi: {
+        name: "Chuyển SUP sang SRT",
+        description:
+          "Dùng OCR ngay trên thiết bị để chuyển phụ đề hình ảnh SUP và PGS của Blu-ray sang SRT có thể chỉnh sửa. Đối chiếu văn bản với ảnh gốc, sửa từng đoạn phụ đề và giữ nguyên các mốc thời gian.",
+      },
+      "zh-CN": {
+        name: "SUP／PGS 字幕转 SRT",
+        description:
+          "在浏览器中用 OCR 将蓝光 SUP、PGS 图形字幕转换为可编辑的 SRT。对照原图逐条校对识别结果，导出时保留原时间轴。",
+      },
+      "zh-TW": {
+        name: "SUP／PGS 字幕轉 SRT",
+        description:
+          "在裝置上使用 OCR 文字辨識，將藍光 SUP 或 PGS 圖片字幕轉成可編輯的 SRT。對照原始圖片逐段校對文字，並保留原始字幕時間軸。",
+      },
+    },
+  },
+  {
     slug: "survey-sample-size-calculator",
     category: "math",
     icon: "contact-round",

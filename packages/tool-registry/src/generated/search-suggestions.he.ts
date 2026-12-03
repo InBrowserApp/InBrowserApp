@@ -3463,6 +3463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "ממיר כתוביות SUP ו־PGS ל־SRT",
+    slug: "sup-to-srt-converter",
+  },
+  {
     category: "math",
     name: "מחשבון גודל מדגם לסקר",
     slug: "survey-sample-size-calculator",

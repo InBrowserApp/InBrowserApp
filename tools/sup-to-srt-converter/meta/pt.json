@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de SUP para SRT",
+  "description": "Use OCR local para converter legendas gráficas de Blu-ray (SUP ou PGS) em arquivos SRT editáveis. Compare o texto com as imagens, corrija cada legenda e preserve os tempos originais."
+}

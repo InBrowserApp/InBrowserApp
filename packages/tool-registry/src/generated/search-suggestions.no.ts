@@ -3463,6 +3463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "Konverter SUP til SRT",
+    slug: "sup-to-srt-converter",
+  },
+  {
     category: "math",
     name: "Kalkulator for utvalgsstørrelse i spørreundersøkelser",
     slug: "survey-sample-size-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "SUP in SRT umwandeln",
+  "description": "Wandle bildbasierte Blu-ray-Untertitel im SUP- oder PGS-Format per lokaler Texterkennung (OCR) in bearbeitbare SRT-Dateien um. Vergleiche den Text mit den Originalbildern, korrigiere einzelne Untertitel und behalte die ursprünglichen Zeitstempel bei."
+}

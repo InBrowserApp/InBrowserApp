@@ -1,0 +1,4 @@
+{
+  "name": "SUP／PGS 字幕转 SRT",
+  "description": "在浏览器中用 OCR 将蓝光 SUP、PGS 图形字幕转换为可编辑的 SRT。对照原图逐条校对识别结果，导出时保留原时间轴。"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur SUP vers SRT",
+  "description": "Convertissez les sous-titres Blu-ray SUP et PGS sous forme d’images en fichier SRT modifiable grâce à l’OCR local. Comparez le texte aux images, corrigez chaque sous-titre et conservez les horodatages d’origine."
+}

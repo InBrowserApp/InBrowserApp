@@ -1,0 +1,4 @@
+{
+  "name": "SUP to SRT Converter",
+  "description": "Convert Blu-ray SUP and PGS image subtitles to editable SRT with local OCR. Compare text with the original images, correct individual subtitles, and keep the original timing."
+}

@@ -3463,6 +3463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "video",
+    name: "ตัวแปลง SUP เป็น SRT",
+    slug: "sup-to-srt-converter",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณขนาดตัวอย่างสำหรับการสำรวจ",
     slug: "survey-sample-size-calculator",
