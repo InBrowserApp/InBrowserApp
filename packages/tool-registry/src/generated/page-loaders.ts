@@ -748,6 +748,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "s3-file-manager": () => import("@tool/s3-file-manager/page"),
   "safetensors-viewer": () => import("@tool/safetensors-viewer/page"),
   "sales-tax-calculator": () => import("@tool/sales-tax-calculator/page"),
+  "scientific-figure-panel-maker": () =>
+    import("@tool/scientific-figure-panel-maker/page"),
   "screen-recorder": () => import("@tool/screen-recorder/page"),
   "screen-size-ppi-calculator": () =>
     import("@tool/screen-size-ppi-calculator/page"),

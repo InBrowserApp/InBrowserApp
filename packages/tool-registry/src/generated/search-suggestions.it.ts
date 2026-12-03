@@ -2988,6 +2988,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sales-tax-calculator",
   },
   {
+    category: "image",
+    name: "Composizione di figure scientifiche",
+    slug: "scientific-figure-panel-maker",
+  },
+  {
     category: "video",
     name: "Registratore schermo",
     slug: "screen-recorder",

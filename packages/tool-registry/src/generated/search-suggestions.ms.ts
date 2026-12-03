@@ -2988,6 +2988,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sales-tax-calculator",
   },
   {
+    category: "image",
+    name: "Penyusun Rajah Saintifik",
+    slug: "scientific-figure-panel-maker",
+  },
+  {
     category: "video",
     name: "Perakam Skrin",
     slug: "screen-recorder",

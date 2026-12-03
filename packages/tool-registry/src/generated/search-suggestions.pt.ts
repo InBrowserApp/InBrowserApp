@@ -2988,6 +2988,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sales-tax-calculator",
   },
   {
+    category: "image",
+    name: "Criador de painéis para figuras científicas",
+    slug: "scientific-figure-panel-maker",
+  },
+  {
     category: "video",
     name: "Gravador de tela",
     slug: "screen-recorder",

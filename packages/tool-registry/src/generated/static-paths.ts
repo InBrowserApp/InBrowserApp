@@ -54926,6 +54926,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "scientific-figure-panel-maker",
+    language: "ar",
+  },
+  {
+    slug: "scientific-figure-panel-maker",
+    language: "de",
+  },
+  {
+    slug: "scientific-figure-panel-maker",
+    language: "en",
+  },
+  {
+    slug: "scientific-figure-panel-maker",
+    language: "es",
+  },
+  {
+    slug: "scientific-figure-panel-maker",
+    language: "fr",
+  },
+  {
+    slug: "scientific-figure-panel-maker",
+    language: "he",
+  },
+  {
+    slug: "scientific-figure-panel-maker",
+    language: "hi",
+  },
+  {
+    slug: "scientific-figure-panel-maker",
+    language: "id",
+  },
+  {
+    slug: "scientific-figure-panel-maker",
+    language: "it",
+  },
+  {
+    slug: "scientific-figure-panel-maker",
+    language: "ja",
+  },
+  {
+    slug: "scientific-figure-panel-maker",
+    language: "ko",
+  },
+  {
+    slug: "scientific-figure-panel-maker",
+    language: "ms",
+  },
+  {
+    slug: "scientific-figure-panel-maker",
+    language: "nl",
+  },
+  {
+    slug: "scientific-figure-panel-maker",
+    language: "no",
+  },
+  {
+    slug: "scientific-figure-panel-maker",
+    language: "pl",
+  },
+  {
+    slug: "scientific-figure-panel-maker",
+    language: "pt",
+  },
+  {
+    slug: "scientific-figure-panel-maker",
+    language: "ru",
+  },
+  {
+    slug: "scientific-figure-panel-maker",
+    language: "sv",
+  },
+  {
+    slug: "scientific-figure-panel-maker",
+    language: "th",
+  },
+  {
+    slug: "scientific-figure-panel-maker",
+    language: "tr",
+  },
+  {
+    slug: "scientific-figure-panel-maker",
+    language: "vi",
+  },
+  {
+    slug: "scientific-figure-panel-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "scientific-figure-panel-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "screen-recorder",
     language: "ar",
   },
