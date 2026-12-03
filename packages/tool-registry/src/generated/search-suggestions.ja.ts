@@ -2614,6 +2614,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDFのベイツ番号を一括付与",
+    slug: "pdf-bates-numbering",
+  },
+  {
+    category: "pdf",
     name: "PDFの塗り足し・仕上がりサイズチェック",
     slug: "pdf-bleed-checker",
   },

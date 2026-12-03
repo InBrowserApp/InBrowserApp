@@ -1,0 +1,4 @@
+{
+  "name": "Bates-numrering för flera PDF-filer",
+  "description": "Bates-numrera sidorna löpande över flera PDF-filer i vald ordning. Ladda ner separata numrerade PDF-filer och ett CSV-index med varje fils nummerintervall."
+}

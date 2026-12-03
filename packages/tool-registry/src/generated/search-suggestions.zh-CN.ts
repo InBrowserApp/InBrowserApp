@@ -2614,6 +2614,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "批量添加 PDF 贝茨编号",
+    slug: "pdf-bates-numbering",
+  },
+  {
+    category: "pdf",
     name: "PDF 出血与成品尺寸检查",
     slug: "pdf-bleed-checker",
   },

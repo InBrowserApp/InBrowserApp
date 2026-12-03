@@ -2614,6 +2614,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Numeración Bates de PDF por lotes",
+    slug: "pdf-bates-numbering",
+  },
+  {
+    category: "pdf",
     name: "Comprobar sangrado y tamaño final de PDF",
     slug: "pdf-bleed-checker",
   },

@@ -2614,6 +2614,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "कई PDF की बेट्स नंबरिंग",
+    slug: "pdf-bates-numbering",
+  },
+  {
+    category: "pdf",
     name: "PDF ब्लीड और ट्रिम साइज़ की जाँच",
     slug: "pdf-bleed-checker",
   },

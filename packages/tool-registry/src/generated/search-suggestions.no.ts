@@ -2614,6 +2614,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Bates-nummerering for flere PDF-er",
+    slug: "pdf-bates-numbering",
+  },
+  {
+    category: "pdf",
     name: "Kontroller utfall og nettoformat i PDF",
     slug: "pdf-bleed-checker",
   },

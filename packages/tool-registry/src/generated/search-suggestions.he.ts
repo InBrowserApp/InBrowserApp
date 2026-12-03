@@ -2614,6 +2614,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "מספור בייטס (Bates) לקובצי PDF מרובים",
+    slug: "pdf-bates-numbering",
+  },
+  {
+    category: "pdf",
     name: "בדיקת בליד ומידות חיתוך ב־PDF",
     slug: "pdf-bleed-checker",
   },

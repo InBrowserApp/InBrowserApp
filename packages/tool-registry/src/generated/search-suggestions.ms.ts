@@ -2614,6 +2614,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Penomboran Bates Pukal untuk PDF",
+    slug: "pdf-bates-numbering",
+  },
+  {
+    category: "pdf",
     name: "Semak Bleed dan Saiz Siap PDF",
     slug: "pdf-bleed-checker",
   },

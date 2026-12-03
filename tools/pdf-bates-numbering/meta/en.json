@@ -1,0 +1,4 @@
+{
+  "name": "Batch Bates Numbering for PDF",
+  "description": "Apply one continuous Bates sequence across PDF files in your chosen order. Download separate numbered PDFs and a CSV index of each file’s page range."
+}

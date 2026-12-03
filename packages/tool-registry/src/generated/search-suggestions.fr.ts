@@ -2614,6 +2614,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Numérotation Bates de PDF par lots",
+    slug: "pdf-bates-numbering",
+  },
+  {
+    category: "pdf",
     name: "Vérifier le fond perdu et le format fini d’un PDF",
     slug: "pdf-bleed-checker",
   },

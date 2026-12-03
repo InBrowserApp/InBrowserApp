@@ -2614,6 +2614,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Пакетная нумерация Бейтса для PDF",
+    slug: "pdf-bates-numbering",
+  },
+  {
+    category: "pdf",
     name: "Проверка вылетов и обрезного формата PDF",
     slug: "pdf-bleed-checker",
   },
