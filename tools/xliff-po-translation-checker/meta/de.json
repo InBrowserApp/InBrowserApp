@@ -1,0 +1,4 @@
+{
+  "name": "XLIFF- und PO-Übersetzungsprüfung",
+  "description": "Prüfen Sie XLIFF- und gettext-PO-Dateien auf fehlende Platzhalter, fehlende oder zusätzliche Tags und unübersetzte Texte. Exportieren Sie einen CSV-Bericht ohne Upload."
+}

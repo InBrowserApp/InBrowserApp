@@ -1,0 +1,4 @@
+{
+  "name": "Verificador de traducciones XLIFF y PO",
+  "description": "Comprueba si faltan marcadores de posición o traducciones y si faltan o sobran etiquetas en archivos XLIFF y PO de gettext. Exporta un informe CSV sin subir tus archivos."
+}

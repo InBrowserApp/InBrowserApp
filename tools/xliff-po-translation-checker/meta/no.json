@@ -1,0 +1,4 @@
+{
+  "name": "Kontroll av XLIFF- og PO-oversettelser",
+  "description": "Sjekk XLIFF- og gettext PO-filer for manglende plassholdere, manglende eller ekstra tagger og uoversatte strenger. Eksporter en CSV-rapport uten å laste opp filene."
+}

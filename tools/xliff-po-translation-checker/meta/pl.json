@@ -1,0 +1,4 @@
+{
+  "name": "Sprawdzanie tłumaczeń XLIFF i PO",
+  "description": "Sprawdź pliki XLIFF i gettext PO pod kątem brakujących symboli zastępczych, brakujących lub nadmiarowych znaczników i nieprzetłumaczonych tekstów. Wyeksportuj raport CSV bez przesyłania plików na serwer."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "XLIFF / PO Translation Checker",
+  "description": "Check XLIFF and gettext PO files for missing placeholders, missing or extra tags, and untranslated strings. Export a CSV report without uploading your files."
+}

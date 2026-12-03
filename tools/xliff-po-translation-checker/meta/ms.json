@@ -1,0 +1,4 @@
+{
+  "name": "Penyemak Terjemahan XLIFF dan PO",
+  "description": "Semak fail XLIFF dan PO gettext untuk mencari ruang letak yang hilang, tag yang hilang atau berlebihan dan rentetan yang belum diterjemahkan. Eksport laporan CSV tanpa memuat naik fail."
+}
