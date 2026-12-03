@@ -1,0 +1,4 @@
+{
+  "name": "Delta E 2000-calculator voor meerdere kleurmetingen",
+  "description": "Vergelijk referentiekleuren met gemeten Lab-waarden uit CSV. Bereken CIEDE2000 (ΔE00) per paar, vind monsters buiten je tolerantie en download de resultaten."
+}

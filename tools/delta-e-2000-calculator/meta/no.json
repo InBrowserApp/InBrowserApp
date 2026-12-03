@@ -1,0 +1,4 @@
+{
+  "name": "Beregn Delta E 2000 for flere fargeprøver",
+  "description": "Sammenlign referanseverdier og målte Lab-verdier fra CSV. Beregn CIEDE2000 (ΔE00) for hvert par, finn prøver utenfor toleransen og last ned resultatene."
+}

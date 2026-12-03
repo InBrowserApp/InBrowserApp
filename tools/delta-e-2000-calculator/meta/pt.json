@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora Delta E 2000 em lote",
+  "description": "Compare valores Lab de referência e medidos em um CSV. Calcule o CIEDE2000 (ΔE00) de cada par, identifique amostras acima da tolerância e baixe os resultados."
+}

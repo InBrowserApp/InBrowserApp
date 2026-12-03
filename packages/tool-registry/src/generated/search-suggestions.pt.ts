@@ -863,6 +863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "web",
+    name: "Calculadora Delta E 2000 em lote",
+    slug: "delta-e-2000-calculator",
+  },
+  {
     category: "geo",
     name: "Perfil de elevação de um MDE",
     slug: "dem-elevation-profile",

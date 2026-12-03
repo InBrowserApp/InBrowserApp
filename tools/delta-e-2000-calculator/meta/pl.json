@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator różnicy barw Delta E 2000 dla wielu próbek",
+  "description": "Porównaj wzorcowe i zmierzone wartości Lab z CSV. Oblicz CIEDE2000 (ΔE00) dla każdej pary, znajdź próbki poza tolerancją i pobierz wyniki."
+}

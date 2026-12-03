@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna Delta E 2000 för flera färgprov",
+  "description": "Jämför referensfärger med uppmätta Lab-värden från CSV. Beräkna CIEDE2000 (ΔE00) per par, hitta prover över toleransen och ladda ner resultaten."
+}

@@ -863,6 +863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "web",
+    name: "批次 ΔE00 色差計算器",
+    slug: "delta-e-2000-calculator",
+  },
+  {
     category: "geo",
     name: "DEM 地形剖面圖",
     slug: "dem-elevation-profile",

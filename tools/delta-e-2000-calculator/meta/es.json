@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora Delta E 2000 por lotes",
+  "description": "Compara valores Lab de referencia y medidos desde un CSV. Calcula CIEDE2000 (ΔE00) para cada par, señala las muestras que superan tu tolerancia y descarga los resultados."
+}

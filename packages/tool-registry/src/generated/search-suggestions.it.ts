@@ -863,6 +863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "web",
+    name: "Calcolatore Delta E 2000 per più campioni",
+    slug: "delta-e-2000-calculator",
+  },
+  {
     category: "geo",
     name: "Profilo di elevazione da DEM",
     slug: "dem-elevation-profile",

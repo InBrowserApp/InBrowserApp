@@ -863,6 +863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "web",
+    name: "बैच Delta E 2000 रंग अंतर कैलकुलेटर",
+    slug: "delta-e-2000-calculator",
+  },
+  {
     category: "geo",
     name: "DEM से ऊँचाई प्रोफ़ाइल",
     slug: "dem-elevation-profile",

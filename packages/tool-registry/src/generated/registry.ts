@@ -22628,6 +22628,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["display-tests"],
   },
   {
+    slug: "delta-e-2000-calculator",
+    category: "web",
+    icon: "gauge",
+    tags: [
+      "delta e 2000",
+      "ciede2000",
+      "color difference",
+      "cielab",
+      "lab",
+      "color tolerance",
+      "print",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة فروق الألوان ΔE00 على دفعات",
+        description:
+          "قارن قيم Lab المستهدفة والمقاسة من ملف CSV. احسب فرق اللون CIEDE2000 (ΔE00) لكل زوج، وحدّد العينات التي تتجاوز حدّ السماحية الذي تختاره، ونزّل النتائج.",
+      },
+      de: {
+        name: "Delta E 2000 für mehrere Farbproben berechnen",
+        description:
+          "Vergleiche Soll- und gemessene Lab-Farben per CSV. Berechne CIEDE2000 (ΔE00) für jedes Paar, kennzeichne Proben über der Toleranz und lade die Ergebnisse herunter.",
+      },
+      en: {
+        name: "Batch Delta E 2000 Calculator",
+        description:
+          "Compare target and measured Lab colors by CSV. Calculate CIEDE2000 (ΔE00) for each pair, flag samples above your tolerance, and download the results.",
+      },
+      es: {
+        name: "Calculadora Delta E 2000 por lotes",
+        description:
+          "Compara valores Lab de referencia y medidos desde un CSV. Calcula CIEDE2000 (ΔE00) para cada par, señala las muestras que superan tu tolerancia y descarga los resultados.",
+      },
+      fr: {
+        name: "Calculateur Delta E 2000 par lots",
+        description:
+          "Comparez les couleurs Lab cibles et mesurées par CSV. Calculez CIEDE2000 (ΔE00) pour chaque paire, repérez les échantillons hors tolérance et téléchargez les résultats.",
+      },
+      he: {
+        name: "מחשבון הפרשי צבע Delta E 2000 באצווה",
+        description:
+          "השוו בין ערכי Lab של צבעי היעד והצבעים שנמדדו בקובץ CSV. חשבו CIEDE2000 (ΔE00) לכל זוג, אתרו דגימות שחורגות מהסף שבחרתם והורידו את התוצאות.",
+      },
+      hi: {
+        name: "बैच Delta E 2000 रंग अंतर कैलकुलेटर",
+        description:
+          "CSV में लक्ष्य रंगों के Lab मानों की तुलना मापे गए मानों से करें। हर जोड़ी के लिए CIEDE2000 (ΔE00) निकालें, तय सीमा से बाहर के नमूने पहचानें और नतीजे डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Delta E 2000 untuk Banyak Sampel",
+        description:
+          "Bandingkan warna Lab target dan hasil pengukuran dari CSV. Hitung CIEDE2000 (ΔE00) untuk tiap pasangan, tandai sampel yang melebihi toleransi, dan unduh hasilnya.",
+      },
+      it: {
+        name: "Calcolatore Delta E 2000 per più campioni",
+        description:
+          "Confronta i colori Lab di riferimento e misurati in un CSV. Calcola il CIEDE2000 (ΔE00) per ogni coppia, individua i campioni fuori tolleranza e scarica i risultati.",
+      },
+      ja: {
+        name: "Delta E 2000 色差一括計算",
+        description:
+          "CSVの目標色と測定色のLab値を比較します。各組のCIEDE2000（ΔE00）を計算し、許容差を超えたサンプルを確認して結果をダウンロードできます。",
+      },
+      ko: {
+        name: "Delta E 2000 색차 일괄 계산기",
+        description:
+          "CSV의 목표 Lab 색상과 측정값을 비교하세요. 각 색상 쌍의 CIEDE2000(ΔE00) 색차를 계산하고 허용치를 넘는 시료를 찾아 결과를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Delta E 2000 untuk Banyak Sampel",
+        description:
+          "Bandingkan warna Lab sasaran dengan ukuran daripada CSV. Kira CIEDE2000 (ΔE00) bagi setiap pasangan, tandakan sampel melebihi toleransi dan muat turun hasilnya.",
+      },
+      nl: {
+        name: "Delta E 2000-calculator voor meerdere kleurmetingen",
+        description:
+          "Vergelijk referentiekleuren met gemeten Lab-waarden uit CSV. Bereken CIEDE2000 (ΔE00) per paar, vind monsters buiten je tolerantie en download de resultaten.",
+      },
+      no: {
+        name: "Beregn Delta E 2000 for flere fargeprøver",
+        description:
+          "Sammenlign referanseverdier og målte Lab-verdier fra CSV. Beregn CIEDE2000 (ΔE00) for hvert par, finn prøver utenfor toleransen og last ned resultatene.",
+      },
+      pl: {
+        name: "Kalkulator różnicy barw Delta E 2000 dla wielu próbek",
+        description:
+          "Porównaj wzorcowe i zmierzone wartości Lab z CSV. Oblicz CIEDE2000 (ΔE00) dla każdej pary, znajdź próbki poza tolerancją i pobierz wyniki.",
+      },
+      pt: {
+        name: "Calculadora Delta E 2000 em lote",
+        description:
+          "Compare valores Lab de referência e medidos em um CSV. Calcule o CIEDE2000 (ΔE00) de cada par, identifique amostras acima da tolerância e baixe os resultados.",
+      },
+      ru: {
+        name: "Пакетный расчёт цветового различия Delta E 2000",
+        description:
+          "Сравните эталонные и измеренные значения Lab из CSV. Рассчитайте ΔE00 по формуле CIEDE2000, найдите образцы вне допуска и скачайте результаты.",
+      },
+      sv: {
+        name: "Beräkna Delta E 2000 för flera färgprov",
+        description:
+          "Jämför referensfärger med uppmätta Lab-värden från CSV. Beräkna CIEDE2000 (ΔE00) per par, hitta prover över toleransen och ladda ner resultaten.",
+      },
+      th: {
+        name: "คำนวณความต่างสี Delta E 2000 หลายตัวอย่าง",
+        description:
+          "เปรียบเทียบค่า Lab เป้าหมายกับค่าที่วัดได้จาก CSV คำนวณ CIEDE2000 (ΔE00) ทีละคู่ ระบุตัวอย่างที่เกินเกณฑ์ และดาวน์โหลดผลลัพธ์",
+      },
+      tr: {
+        name: "Toplu Delta E 2000 Hesaplama",
+        description:
+          "CSV’deki hedef ve ölçülen Lab renklerini karşılaştırın. Her çift için CIEDE2000 (ΔE00) değerini hesaplayın, toleransı aşan numuneleri belirleyin ve sonuçları indirin.",
+      },
+      vi: {
+        name: "Tính độ lệch màu Delta E 2000 hàng loạt",
+        description:
+          "So sánh màu Lab mục tiêu với giá trị đo từ CSV. Tính CIEDE2000 (ΔE00) cho từng cặp, đánh dấu mẫu vượt dung sai và tải kết quả.",
+      },
+      "zh-CN": {
+        name: "批量 ΔE00 色差计算器",
+        description:
+          "通过 CSV 比较目标与实测 Lab 颜色，逐对计算 CIEDE2000（ΔE00），标记超出容差的样本并下载结果。",
+      },
+      "zh-TW": {
+        name: "批次 ΔE00 色差計算器",
+        description:
+          "透過 CSV 比較目標與實測 Lab 顏色，逐對計算 CIEDE2000（ΔE00），標示超出容差的樣本並下載結果。",
+      },
+    },
+    relatedGroups: ["web-colors"],
+    relatedTools: [
+      "color-converter",
+      "color-picker",
+      "printer-test-page-generator",
+    ],
+  },
+  {
     slug: "dem-elevation-profile",
     category: "geo",
     icon: "chart-spline",
@@ -128618,6 +128755,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["display-tests"],
+  },
+  "delta-e-2000-calculator": {
+    slug: "delta-e-2000-calculator",
+    category: "web",
+    icon: "gauge",
+    tags: [
+      "delta e 2000",
+      "ciede2000",
+      "color difference",
+      "cielab",
+      "lab",
+      "color tolerance",
+      "print",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة فروق الألوان ΔE00 على دفعات",
+        description:
+          "قارن قيم Lab المستهدفة والمقاسة من ملف CSV. احسب فرق اللون CIEDE2000 (ΔE00) لكل زوج، وحدّد العينات التي تتجاوز حدّ السماحية الذي تختاره، ونزّل النتائج.",
+      },
+      de: {
+        name: "Delta E 2000 für mehrere Farbproben berechnen",
+        description:
+          "Vergleiche Soll- und gemessene Lab-Farben per CSV. Berechne CIEDE2000 (ΔE00) für jedes Paar, kennzeichne Proben über der Toleranz und lade die Ergebnisse herunter.",
+      },
+      en: {
+        name: "Batch Delta E 2000 Calculator",
+        description:
+          "Compare target and measured Lab colors by CSV. Calculate CIEDE2000 (ΔE00) for each pair, flag samples above your tolerance, and download the results.",
+      },
+      es: {
+        name: "Calculadora Delta E 2000 por lotes",
+        description:
+          "Compara valores Lab de referencia y medidos desde un CSV. Calcula CIEDE2000 (ΔE00) para cada par, señala las muestras que superan tu tolerancia y descarga los resultados.",
+      },
+      fr: {
+        name: "Calculateur Delta E 2000 par lots",
+        description:
+          "Comparez les couleurs Lab cibles et mesurées par CSV. Calculez CIEDE2000 (ΔE00) pour chaque paire, repérez les échantillons hors tolérance et téléchargez les résultats.",
+      },
+      he: {
+        name: "מחשבון הפרשי צבע Delta E 2000 באצווה",
+        description:
+          "השוו בין ערכי Lab של צבעי היעד והצבעים שנמדדו בקובץ CSV. חשבו CIEDE2000 (ΔE00) לכל זוג, אתרו דגימות שחורגות מהסף שבחרתם והורידו את התוצאות.",
+      },
+      hi: {
+        name: "बैच Delta E 2000 रंग अंतर कैलकुलेटर",
+        description:
+          "CSV में लक्ष्य रंगों के Lab मानों की तुलना मापे गए मानों से करें। हर जोड़ी के लिए CIEDE2000 (ΔE00) निकालें, तय सीमा से बाहर के नमूने पहचानें और नतीजे डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Delta E 2000 untuk Banyak Sampel",
+        description:
+          "Bandingkan warna Lab target dan hasil pengukuran dari CSV. Hitung CIEDE2000 (ΔE00) untuk tiap pasangan, tandai sampel yang melebihi toleransi, dan unduh hasilnya.",
+      },
+      it: {
+        name: "Calcolatore Delta E 2000 per più campioni",
+        description:
+          "Confronta i colori Lab di riferimento e misurati in un CSV. Calcola il CIEDE2000 (ΔE00) per ogni coppia, individua i campioni fuori tolleranza e scarica i risultati.",
+      },
+      ja: {
+        name: "Delta E 2000 色差一括計算",
+        description:
+          "CSVの目標色と測定色のLab値を比較します。各組のCIEDE2000（ΔE00）を計算し、許容差を超えたサンプルを確認して結果をダウンロードできます。",
+      },
+      ko: {
+        name: "Delta E 2000 색차 일괄 계산기",
+        description:
+          "CSV의 목표 Lab 색상과 측정값을 비교하세요. 각 색상 쌍의 CIEDE2000(ΔE00) 색차를 계산하고 허용치를 넘는 시료를 찾아 결과를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Delta E 2000 untuk Banyak Sampel",
+        description:
+          "Bandingkan warna Lab sasaran dengan ukuran daripada CSV. Kira CIEDE2000 (ΔE00) bagi setiap pasangan, tandakan sampel melebihi toleransi dan muat turun hasilnya.",
+      },
+      nl: {
+        name: "Delta E 2000-calculator voor meerdere kleurmetingen",
+        description:
+          "Vergelijk referentiekleuren met gemeten Lab-waarden uit CSV. Bereken CIEDE2000 (ΔE00) per paar, vind monsters buiten je tolerantie en download de resultaten.",
+      },
+      no: {
+        name: "Beregn Delta E 2000 for flere fargeprøver",
+        description:
+          "Sammenlign referanseverdier og målte Lab-verdier fra CSV. Beregn CIEDE2000 (ΔE00) for hvert par, finn prøver utenfor toleransen og last ned resultatene.",
+      },
+      pl: {
+        name: "Kalkulator różnicy barw Delta E 2000 dla wielu próbek",
+        description:
+          "Porównaj wzorcowe i zmierzone wartości Lab z CSV. Oblicz CIEDE2000 (ΔE00) dla każdej pary, znajdź próbki poza tolerancją i pobierz wyniki.",
+      },
+      pt: {
+        name: "Calculadora Delta E 2000 em lote",
+        description:
+          "Compare valores Lab de referência e medidos em um CSV. Calcule o CIEDE2000 (ΔE00) de cada par, identifique amostras acima da tolerância e baixe os resultados.",
+      },
+      ru: {
+        name: "Пакетный расчёт цветового различия Delta E 2000",
+        description:
+          "Сравните эталонные и измеренные значения Lab из CSV. Рассчитайте ΔE00 по формуле CIEDE2000, найдите образцы вне допуска и скачайте результаты.",
+      },
+      sv: {
+        name: "Beräkna Delta E 2000 för flera färgprov",
+        description:
+          "Jämför referensfärger med uppmätta Lab-värden från CSV. Beräkna CIEDE2000 (ΔE00) per par, hitta prover över toleransen och ladda ner resultaten.",
+      },
+      th: {
+        name: "คำนวณความต่างสี Delta E 2000 หลายตัวอย่าง",
+        description:
+          "เปรียบเทียบค่า Lab เป้าหมายกับค่าที่วัดได้จาก CSV คำนวณ CIEDE2000 (ΔE00) ทีละคู่ ระบุตัวอย่างที่เกินเกณฑ์ และดาวน์โหลดผลลัพธ์",
+      },
+      tr: {
+        name: "Toplu Delta E 2000 Hesaplama",
+        description:
+          "CSV’deki hedef ve ölçülen Lab renklerini karşılaştırın. Her çift için CIEDE2000 (ΔE00) değerini hesaplayın, toleransı aşan numuneleri belirleyin ve sonuçları indirin.",
+      },
+      vi: {
+        name: "Tính độ lệch màu Delta E 2000 hàng loạt",
+        description:
+          "So sánh màu Lab mục tiêu với giá trị đo từ CSV. Tính CIEDE2000 (ΔE00) cho từng cặp, đánh dấu mẫu vượt dung sai và tải kết quả.",
+      },
+      "zh-CN": {
+        name: "批量 ΔE00 色差计算器",
+        description:
+          "通过 CSV 比较目标与实测 Lab 颜色，逐对计算 CIEDE2000（ΔE00），标记超出容差的样本并下载结果。",
+      },
+      "zh-TW": {
+        name: "批次 ΔE00 色差計算器",
+        description:
+          "透過 CSV 比較目標與實測 Lab 顏色，逐對計算 CIEDE2000（ΔE00），標示超出容差的樣本並下載結果。",
+      },
+    },
+    relatedGroups: ["web-colors"],
+    relatedTools: [
+      "color-converter",
+      "color-picker",
+      "printer-test-page-generator",
+    ],
   },
   "dem-elevation-profile": {
     slug: "dem-elevation-profile",

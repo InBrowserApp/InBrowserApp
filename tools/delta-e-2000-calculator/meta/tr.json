@@ -1,0 +1,4 @@
+{
+  "name": "Toplu Delta E 2000 Hesaplama",
+  "description": "CSV’deki hedef ve ölçülen Lab renklerini karşılaştırın. Her çift için CIEDE2000 (ΔE00) değerini hesaplayın, toleransı aşan numuneleri belirleyin ve sonuçları indirin."
+}

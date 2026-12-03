@@ -863,6 +863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "web",
+    name: "Batch Delta E 2000 Calculator",
+    slug: "delta-e-2000-calculator",
+  },
+  {
     category: "geo",
     name: "DEM Elevation Profile",
     slug: "dem-elevation-profile",
