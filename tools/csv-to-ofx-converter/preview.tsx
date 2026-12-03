@@ -41,7 +41,7 @@ export function Preview({
       </div>
       {result && transactions.length > 0 ? (
         <>
-          <dl className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+          <dl className="grid grid-cols-2 gap-2 min-[384px]:grid-cols-3">
             {[
               {
                 label: m.count,

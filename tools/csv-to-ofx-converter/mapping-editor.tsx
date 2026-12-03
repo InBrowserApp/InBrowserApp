@@ -110,8 +110,10 @@ export function MappingEditor({
           <p className="mt-1 text-sm text-muted-foreground">{m.mapHint}</p>
         </div>
         <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-1">
-          {column("date")}
-          {column("description", true)}
+          <div className="grid grid-cols-2 gap-3 sm:col-span-2 xl:col-span-1">
+            {column("date")}
+            {column("description", true)}
+          </div>
           <Field label={m.amountLayout}>
             <Select
               value={mapping.layout}
@@ -129,7 +131,7 @@ export function MappingEditor({
           {mapping.layout === "signed" ? (
             column("amount")
           ) : (
-            <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-1">
+            <div className="grid grid-cols-2 gap-3 sm:col-span-2 xl:col-span-1">
               {column("out", true)}
               {column("in", true)}
             </div>
@@ -177,10 +179,13 @@ export function MappingEditor({
             className="w-24 font-mono uppercase"
           />
         </div>
-        <details className="border-t pt-3">
-          <summary className="cursor-pointer text-sm font-medium">
+        <details className="group border-t pt-3">
+          <summary className="flex cursor-pointer list-none items-center gap-1.5 text-sm font-medium [&::-webkit-details-marker]:hidden">
             {m.account}
-            <ChevronDown aria-hidden="true" className="ms-1 inline size-4" />
+            <ChevronDown
+              aria-hidden="true"
+              className="size-4 shrink-0 group-open:rotate-180"
+            />
           </summary>
           <div className="mt-3 grid gap-3 sm:grid-cols-2 xl:grid-cols-1">
             <Field label={m.accountType}>
