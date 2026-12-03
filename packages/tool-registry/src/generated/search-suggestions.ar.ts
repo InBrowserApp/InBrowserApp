@@ -3013,6 +3013,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sales-tax-calculator",
   },
   {
+    category: "image",
+    name: "أداة إعداد الأشكال العلمية",
+    slug: "scientific-figure-panel-maker",
+  },
+  {
     category: "video",
     name: "مسجل الشاشة",
     slug: "screen-recorder",

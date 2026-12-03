@@ -78966,6 +78966,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["invoice-receipt-generator"],
   },
   {
+    slug: "scientific-figure-panel-maker",
+    category: "image",
+    secondaryCategories: ["diagram"],
+    icon: "columns-2",
+    tags: [
+      "scientific figure",
+      "figure panels",
+      "panel labels",
+      "scale bar",
+      "image calibration",
+      "microscopy image",
+    ],
+    locales: {
+      ar: {
+        name: "أداة إعداد الأشكال العلمية",
+        description:
+          "رتّب صور الأبحاث في لوحات تحمل حروفًا، وأضف أشرطة مقياس الرسم باستخدام أطوال معلومة، ثم نزّل الشكل المجمع بصيغة PNG أو SVG.",
+      },
+      de: {
+        name: "Wissenschaftliche Bildtafeln erstellen",
+        description:
+          "Ordne Forschungsbilder als beschriftete Teilabbildungen an, füge anhand bekannter Längen Maßstabsbalken hinzu und lade die fertige Bildtafel als PNG oder SVG herunter.",
+      },
+      en: {
+        name: "Scientific Figure Panel Maker",
+        description:
+          "Arrange research images into lettered panels, add scale bars from known measurements, and download the assembled figure as PNG or SVG.",
+      },
+      es: {
+        name: "Creador de figuras científicas",
+        description:
+          "Organiza imágenes de investigación en paneles identificados con letras, añade barras de escala a partir de medidas conocidas y descarga la figura en PNG o SVG.",
+      },
+      fr: {
+        name: "Montage de figures scientifiques",
+        description:
+          "Assemblez vos images de recherche en panneaux lettrés, ajoutez des barres d’échelle à partir de mesures connues et téléchargez la figure en PNG ou en SVG.",
+      },
+      he: {
+        name: "הרכבת איורים מדעיים",
+        description:
+          "שלבו תמונות מחקר באיור אחד עם תת־איורים המסומנים באותיות. הוסיפו סרגלי קנה מידה לפי אורכים ידועים והורידו את האיור בפורמט PNG או SVG.",
+      },
+      hi: {
+        name: "वैज्ञानिक फ़िगर पैनल मेकर",
+        description:
+          "शोध की इमेज को A, B, C जैसे पैनलों में सजाएँ, ज्ञात माप से स्केल बार जोड़ें और पूरी फ़िगर PNG या SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Penyusun Panel Gambar Ilmiah",
+        description:
+          "Susun gambar penelitian menjadi panel berlabel huruf, tambahkan batang skala berdasarkan ukuran yang diketahui, lalu unduh hasilnya sebagai PNG atau SVG.",
+      },
+      it: {
+        name: "Composizione di figure scientifiche",
+        description:
+          "Disponi le immagini di ricerca in pannelli con etichette A, B e C, aggiungi barre di scala partendo da misure note e scarica la figura in PNG o SVG.",
+      },
+      ja: {
+        name: "科学論文用図版作成ツール",
+        description:
+          "研究画像をA、B、Cなどのラベル付きパネルに並べ、既知の寸法からスケールバーを追加できます。完成した図版はPNGまたはSVGでダウンロードできます。",
+      },
+      ko: {
+        name: "과학 논문용 패널 그림 만들기",
+        description:
+          "연구 이미지를 문자로 표시된 패널로 배치하고 알려진 측정값을 이용해 축척 막대를 추가한 뒤 조합한 그림을 PNG 또는 SVG로 다운로드하세요.",
+      },
+      ms: {
+        name: "Penyusun Rajah Saintifik",
+        description:
+          "Susun imej penyelidikan dalam panel berlabel huruf, tambah palang skala berdasarkan ukuran yang diketahui dan muat turun rajah sebagai PNG atau SVG.",
+      },
+      nl: {
+        name: "Maker van wetenschappelijke figuurpanelen",
+        description:
+          "Rangschik onderzoeksbeelden in panelen met letters, voeg schaalbalken toe op basis van bekende metingen en download de samengestelde figuur als PNG of SVG.",
+      },
+      no: {
+        name: "Lag vitenskapelige figurpaneler",
+        description:
+          "Sett forskningsbilder sammen i paneler med bokstavmerking, legg til målestokklinjer basert på kjente mål og last ned figuren som PNG eller SVG.",
+      },
+      pl: {
+        name: "Kreator rycin naukowych",
+        description:
+          "Ułóż obrazy z badań w oznaczonych literami panelach, dodaj podziałki na podstawie znanych wymiarów i pobierz gotową rycinę jako PNG lub SVG.",
+      },
+      pt: {
+        name: "Criador de painéis para figuras científicas",
+        description:
+          "Organize imagens de pesquisa em painéis com letras, adicione barras de escala a partir de medidas conhecidas e baixe a figura montada em PNG ou SVG.",
+      },
+      ru: {
+        name: "Редактор составных научных рисунков",
+        description:
+          "Расположите изображения на панелях с буквенными метками, добавьте масштабные линейки по известным размерам и скачайте готовый рисунок в PNG или SVG.",
+      },
+      sv: {
+        name: "Skapa vetenskapliga figurpaneler",
+        description:
+          "Ordna forskningsbilder i paneler med bokstavsmarkeringar, lägg till skalstreck utifrån kända mått och ladda ner den sammansatta figuren som PNG eller SVG.",
+      },
+      th: {
+        name: "เครื่องมือจัดภาพประกอบงานวิจัย",
+        description:
+          "รวมภาพงานวิจัยเป็นพาเนล A, B และ C เพิ่มแถบมาตราส่วนจากระยะจริงที่ทราบ แล้วดาวน์โหลดภาพที่จัดเสร็จเป็น PNG หรือ SVG",
+      },
+      tr: {
+        name: "Bilimsel Şekil Oluşturucu",
+        description:
+          "Araştırma görsellerini harflerle etiketlenmiş panellerde birleştirin, bilinen ölçülere göre ölçek çubukları ekleyin ve şekli PNG veya SVG olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ ghép ảnh nghiên cứu",
+        description:
+          "Ghép ảnh nghiên cứu thành các ô có nhãn A, B, C, thêm thanh tỷ lệ theo số đo đã biết và tải hình hoàn chỉnh dưới dạng PNG hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "科研组图制作工具",
+        description:
+          "将科研图像排列为带字母标号的子图，根据已知测量值添加比例尺，并将组合图下载为 PNG 或 SVG。",
+      },
+      "zh-TW": {
+        name: "科研組圖與比例尺工具",
+        description:
+          "將研究影像排成附有字母標號的子圖，依已知尺寸加入比例尺，再下載 PNG 或 SVG 組圖。",
+      },
+    },
+    relatedGroups: ["image-composition"],
+    relatedTools: [
+      "image-combiner",
+      "photo-contact-sheet-generator",
+      "image-cropper",
+      "floor-plan-measurement",
+    ],
+  },
+  {
     slug: "screen-recorder",
     category: "video",
     icon: "video",
@@ -180474,6 +180612,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["pricing-calculations"],
     relatedTools: ["invoice-receipt-generator"],
+  },
+  "scientific-figure-panel-maker": {
+    slug: "scientific-figure-panel-maker",
+    category: "image",
+    secondaryCategories: ["diagram"],
+    icon: "columns-2",
+    tags: [
+      "scientific figure",
+      "figure panels",
+      "panel labels",
+      "scale bar",
+      "image calibration",
+      "microscopy image",
+    ],
+    locales: {
+      ar: {
+        name: "أداة إعداد الأشكال العلمية",
+        description:
+          "رتّب صور الأبحاث في لوحات تحمل حروفًا، وأضف أشرطة مقياس الرسم باستخدام أطوال معلومة، ثم نزّل الشكل المجمع بصيغة PNG أو SVG.",
+      },
+      de: {
+        name: "Wissenschaftliche Bildtafeln erstellen",
+        description:
+          "Ordne Forschungsbilder als beschriftete Teilabbildungen an, füge anhand bekannter Längen Maßstabsbalken hinzu und lade die fertige Bildtafel als PNG oder SVG herunter.",
+      },
+      en: {
+        name: "Scientific Figure Panel Maker",
+        description:
+          "Arrange research images into lettered panels, add scale bars from known measurements, and download the assembled figure as PNG or SVG.",
+      },
+      es: {
+        name: "Creador de figuras científicas",
+        description:
+          "Organiza imágenes de investigación en paneles identificados con letras, añade barras de escala a partir de medidas conocidas y descarga la figura en PNG o SVG.",
+      },
+      fr: {
+        name: "Montage de figures scientifiques",
+        description:
+          "Assemblez vos images de recherche en panneaux lettrés, ajoutez des barres d’échelle à partir de mesures connues et téléchargez la figure en PNG ou en SVG.",
+      },
+      he: {
+        name: "הרכבת איורים מדעיים",
+        description:
+          "שלבו תמונות מחקר באיור אחד עם תת־איורים המסומנים באותיות. הוסיפו סרגלי קנה מידה לפי אורכים ידועים והורידו את האיור בפורמט PNG או SVG.",
+      },
+      hi: {
+        name: "वैज्ञानिक फ़िगर पैनल मेकर",
+        description:
+          "शोध की इमेज को A, B, C जैसे पैनलों में सजाएँ, ज्ञात माप से स्केल बार जोड़ें और पूरी फ़िगर PNG या SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Penyusun Panel Gambar Ilmiah",
+        description:
+          "Susun gambar penelitian menjadi panel berlabel huruf, tambahkan batang skala berdasarkan ukuran yang diketahui, lalu unduh hasilnya sebagai PNG atau SVG.",
+      },
+      it: {
+        name: "Composizione di figure scientifiche",
+        description:
+          "Disponi le immagini di ricerca in pannelli con etichette A, B e C, aggiungi barre di scala partendo da misure note e scarica la figura in PNG o SVG.",
+      },
+      ja: {
+        name: "科学論文用図版作成ツール",
+        description:
+          "研究画像をA、B、Cなどのラベル付きパネルに並べ、既知の寸法からスケールバーを追加できます。完成した図版はPNGまたはSVGでダウンロードできます。",
+      },
+      ko: {
+        name: "과학 논문용 패널 그림 만들기",
+        description:
+          "연구 이미지를 문자로 표시된 패널로 배치하고 알려진 측정값을 이용해 축척 막대를 추가한 뒤 조합한 그림을 PNG 또는 SVG로 다운로드하세요.",
+      },
+      ms: {
+        name: "Penyusun Rajah Saintifik",
+        description:
+          "Susun imej penyelidikan dalam panel berlabel huruf, tambah palang skala berdasarkan ukuran yang diketahui dan muat turun rajah sebagai PNG atau SVG.",
+      },
+      nl: {
+        name: "Maker van wetenschappelijke figuurpanelen",
+        description:
+          "Rangschik onderzoeksbeelden in panelen met letters, voeg schaalbalken toe op basis van bekende metingen en download de samengestelde figuur als PNG of SVG.",
+      },
+      no: {
+        name: "Lag vitenskapelige figurpaneler",
+        description:
+          "Sett forskningsbilder sammen i paneler med bokstavmerking, legg til målestokklinjer basert på kjente mål og last ned figuren som PNG eller SVG.",
+      },
+      pl: {
+        name: "Kreator rycin naukowych",
+        description:
+          "Ułóż obrazy z badań w oznaczonych literami panelach, dodaj podziałki na podstawie znanych wymiarów i pobierz gotową rycinę jako PNG lub SVG.",
+      },
+      pt: {
+        name: "Criador de painéis para figuras científicas",
+        description:
+          "Organize imagens de pesquisa em painéis com letras, adicione barras de escala a partir de medidas conhecidas e baixe a figura montada em PNG ou SVG.",
+      },
+      ru: {
+        name: "Редактор составных научных рисунков",
+        description:
+          "Расположите изображения на панелях с буквенными метками, добавьте масштабные линейки по известным размерам и скачайте готовый рисунок в PNG или SVG.",
+      },
+      sv: {
+        name: "Skapa vetenskapliga figurpaneler",
+        description:
+          "Ordna forskningsbilder i paneler med bokstavsmarkeringar, lägg till skalstreck utifrån kända mått och ladda ner den sammansatta figuren som PNG eller SVG.",
+      },
+      th: {
+        name: "เครื่องมือจัดภาพประกอบงานวิจัย",
+        description:
+          "รวมภาพงานวิจัยเป็นพาเนล A, B และ C เพิ่มแถบมาตราส่วนจากระยะจริงที่ทราบ แล้วดาวน์โหลดภาพที่จัดเสร็จเป็น PNG หรือ SVG",
+      },
+      tr: {
+        name: "Bilimsel Şekil Oluşturucu",
+        description:
+          "Araştırma görsellerini harflerle etiketlenmiş panellerde birleştirin, bilinen ölçülere göre ölçek çubukları ekleyin ve şekli PNG veya SVG olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ ghép ảnh nghiên cứu",
+        description:
+          "Ghép ảnh nghiên cứu thành các ô có nhãn A, B, C, thêm thanh tỷ lệ theo số đo đã biết và tải hình hoàn chỉnh dưới dạng PNG hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "科研组图制作工具",
+        description:
+          "将科研图像排列为带字母标号的子图，根据已知测量值添加比例尺，并将组合图下载为 PNG 或 SVG。",
+      },
+      "zh-TW": {
+        name: "科研組圖與比例尺工具",
+        description:
+          "將研究影像排成附有字母標號的子圖，依已知尺寸加入比例尺，再下載 PNG 或 SVG 組圖。",
+      },
+    },
+    relatedGroups: ["image-composition"],
+    relatedTools: [
+      "image-combiner",
+      "photo-contact-sheet-generator",
+      "image-cropper",
+      "floor-plan-measurement",
+    ],
   },
   "screen-recorder": {
     slug: "screen-recorder",
