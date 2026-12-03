@@ -3406,6 +3406,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "arrow-ipc-viewer",
+    language: "ar",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "de",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "en",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "es",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "fr",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "he",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "hi",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "id",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "it",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "ja",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "ko",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "ms",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "nl",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "no",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "pl",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "pt",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "ru",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "sv",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "th",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "tr",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "vi",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "ascii-art-generator",
     language: "ar",
   },

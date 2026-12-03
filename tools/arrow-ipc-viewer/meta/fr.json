@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse Arrow et Feather",
+  "description": "Ouvrez des fichiers Apache Arrow IPC et Feather v2 dans votre navigateur. Parcourez les lignes, vérifiez les types de colonnes et les schémas imbriqués, et lisez les données compressées avec LZ4 et Zstandard."
+}

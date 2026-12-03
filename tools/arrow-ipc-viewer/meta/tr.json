@@ -1,0 +1,4 @@
+{
+  "name": "Arrow ve Feather Görüntüleyici",
+  "description": "Apache Arrow IPC ve Feather v2 dosyalarını tarayıcınızda açın. Satırlara göz atın, sütun türlerini ve iç içe şemaları inceleyin, LZ4 ve Zstandard ile sıkıştırılmış verileri okuyun."
+}

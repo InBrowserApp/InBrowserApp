@@ -1,0 +1,4 @@
+{
+  "name": "Arrow- och Feather-visare",
+  "description": "Öppna Apache Arrow IPC- och Feather v2-filer i webbläsaren. Bläddra bland rader, kontrollera kolumntyper och nästlade scheman och läs data som komprimerats med LZ4 och Zstandard."
+}

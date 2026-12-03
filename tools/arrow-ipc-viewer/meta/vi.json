@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem Arrow & Feather",
+  "description": "Mở tệp Apache Arrow IPC và Feather v2 trong trình duyệt. Duyệt các hàng, kiểm tra kiểu cột và lược đồ lồng nhau, đồng thời đọc dữ liệu nén bằng LZ4 và Zstandard."
+}

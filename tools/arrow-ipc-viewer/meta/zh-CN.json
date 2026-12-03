@@ -1,0 +1,4 @@
+{
+  "name": "Arrow 与 Feather 查看器",
+  "description": "在浏览器中打开 Apache Arrow IPC 和 Feather v2 文件。浏览数据行、查看列类型和嵌套架构，并读取经过 LZ4 和 Zstandard 压缩的数据。"
+}
