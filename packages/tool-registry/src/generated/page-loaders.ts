@@ -446,6 +446,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/iso-week-number-calculator/page"),
   "isz-to-iso-converter": () => import("@tool/isz-to-iso-converter/page"),
   "jmespath-tester": () => import("@tool/jmespath-tester/page"),
+  "join-csv-files": () => import("@tool/join-csv-files/page"),
   "json-diff-path": () => import("@tool/json-diff-path/page"),
   "json-formatter": () => import("@tool/json-formatter/page"),
   "json-ld-generator": () => import("@tool/json-ld-generator/page"),

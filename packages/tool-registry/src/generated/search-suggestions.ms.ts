@@ -1788,6 +1788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "jmespath-tester",
   },
   {
+    category: "spreadsheet",
+    name: "Gabungkan Fail CSV Mengikut Lajur",
+    slug: "join-csv-files",
+  },
+  {
     category: "json",
     name: "Perbezaan Laluan JSON",
     slug: "json-diff-path",

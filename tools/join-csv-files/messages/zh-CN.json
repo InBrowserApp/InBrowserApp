@@ -1,0 +1,23 @@
+{
+  "first": "第一个 CSV 文件",
+  "second": "第二个 CSV 文件",
+  "chooseFile": "选择 CSV",
+  "changeFile": "替换文件",
+  "dropHint": "或拖到这里",
+  "example": "试用价格和库存示例",
+  "reading": "正在读取 CSV…",
+  "invalid": "无法读取此 CSV。请选择可打开且带列标题的 CSV 文件。",
+  "keyColumn": "匹配列",
+  "chooseColumn": "请选择一列",
+  "keyHint": "在两个文件中各选一列，确保两列使用同一类标识，例如 SKU。",
+  "join": "合并文件",
+  "result": "合并后的数据",
+  "all": "所有行",
+  "matched": "已匹配",
+  "firstOnly": "仅在第一个文件中",
+  "secondOnly": "仅在第二个文件中",
+  "status": "匹配状态",
+  "download": "下载 CSV",
+  "noRows": "当前视图没有数据。",
+  "preview": "当前视图显示前 {count} 行。"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Joindre des fichiers CSV par colonne",
+  "description": "Joignez deux fichiers CSV sur une référence produit (SKU), un identifiant de commande ou une autre colonne. Vérifiez les données combinées, repérez les lignes sans correspondance et téléchargez le nouveau CSV dans votre navigateur."
+}

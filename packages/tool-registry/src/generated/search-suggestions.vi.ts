@@ -1788,6 +1788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "jmespath-tester",
   },
   {
+    category: "spreadsheet",
+    name: "Ghép tệp CSV theo cột",
+    slug: "join-csv-files",
+  },
+  {
     category: "json",
     name: "So sánh JSON theo đường dẫn",
     slug: "json-diff-path",

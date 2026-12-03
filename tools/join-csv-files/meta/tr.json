@@ -1,0 +1,4 @@
+{
+  "name": "CSV Dosyalarını Sütuna Göre Birleştirme",
+  "description": "İki CSV dosyasını SKU, sipariş kimliği veya başka bir sütuna göre birleştirin. Birleşen verileri önizleyin, iki dosyadaki eşleşmeyen satırları bulun ve tarayıcınızdan yeni bir CSV dosyası indirin."
+}

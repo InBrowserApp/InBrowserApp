@@ -1,0 +1,23 @@
+{
+  "first": "Primo CSV",
+  "second": "Secondo CSV",
+  "chooseFile": "Scegli CSV",
+  "changeFile": "Sostituisci file",
+  "dropHint": "oppure trascinalo qui",
+  "example": "Prova l’esempio di prezzi e giacenze",
+  "reading": "Lettura del CSV…",
+  "invalid": "Impossibile leggere questo CSV. Scegli un CSV leggibile con intestazioni di colonna.",
+  "keyColumn": "Colonna di corrispondenza",
+  "chooseColumn": "Scegli una colonna",
+  "keyHint": "Scegli le colonne che contengono gli stessi identificativi, ad esempio lo SKU.",
+  "join": "Unisci file",
+  "result": "Dati uniti",
+  "all": "Tutte le righe",
+  "matched": "Con corrispondenza",
+  "firstOnly": "Solo primo file",
+  "secondOnly": "Solo secondo file",
+  "status": "Stato della corrispondenza",
+  "download": "Scarica CSV",
+  "noRows": "Nessuna riga in questa vista.",
+  "preview": "Sono mostrate le prime {count} righe di questa vista."
+}

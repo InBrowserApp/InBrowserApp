@@ -1,0 +1,4 @@
+{
+  "name": "Gabungkan Fail CSV Mengikut Lajur",
+  "description": "Gabungkan dua fail CSV mengikut SKU, ID pesanan atau lajur lain. Pratonton data gabungan, cari baris tanpa padanan dalam kedua-dua fail dan muat turun fail CSV baharu dalam pelayar."
+}

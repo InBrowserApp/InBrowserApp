@@ -1,0 +1,4 @@
+{
+  "name": "Join CSV Files by Column",
+  "description": "Join two CSV files by SKU, order ID, or another column. Preview the combined data, find rows with no match in either file, and download a new CSV in your browser."
+}

@@ -1,0 +1,23 @@
+{
+  "first": "Eerste CSV",
+  "second": "Tweede CSV",
+  "chooseFile": "Kies een CSV-bestand",
+  "changeFile": "Bestand vervangen",
+  "dropHint": "of sleep het hierheen",
+  "example": "Probeer een voorbeeld met prijzen en voorraad",
+  "reading": "CSV-bestand wordt gelezen…",
+  "invalid": "Kan dit bestand niet lezen. Kies een geldig CSV-bestand met kolomkoppen.",
+  "keyColumn": "Koppelkolom",
+  "chooseColumn": "Kies een kolom",
+  "keyHint": "Kies de kolommen met dezelfde identificatiecodes, bijvoorbeeld de artikelcode (SKU).",
+  "join": "Bestanden koppelen",
+  "result": "Gekoppelde gegevens",
+  "all": "Alle rijen",
+  "matched": "Gekoppeld",
+  "firstOnly": "Alleen in het eerste bestand",
+  "secondOnly": "Alleen in het tweede bestand",
+  "status": "Koppelstatus",
+  "download": "CSV downloaden",
+  "noRows": "Er staan geen rijen in deze weergave.",
+  "preview": "De eerste {count} rijen van deze weergave worden getoond."
+}

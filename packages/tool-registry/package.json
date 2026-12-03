@@ -364,6 +364,7 @@
     "@tool/iso-week-number-calculator": "workspace:*",
     "@tool/isz-to-iso-converter": "workspace:*",
     "@tool/jmespath-tester": "workspace:*",
+    "@tool/join-csv-files": "workspace:*",
     "@tool/json-diff-path": "workspace:*",
     "@tool/json-formatter": "workspace:*",
     "@tool/json-ld-generator": "workspace:*",

@@ -1,0 +1,4 @@
+{
+  "name": "CSV-Dateien anhand einer Spalte zusammenführen",
+  "description": "Führen Sie zwei CSV-Dateien anhand von SKU, Bestell-ID oder einer anderen Spalte zusammen. Prüfen Sie die kombinierten Daten in der Vorschau, finden Sie Zeilen ohne Treffer in der jeweils anderen Datei und laden Sie eine neue CSV-Datei im Browser herunter."
+}

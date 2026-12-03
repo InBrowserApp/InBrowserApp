@@ -1,0 +1,23 @@
+{
+  "first": "Första CSV-filen",
+  "second": "Andra CSV-filen",
+  "chooseFile": "Välj CSV-fil",
+  "changeFile": "Byt fil",
+  "dropHint": "eller släpp den här",
+  "example": "Prova med exempeldata för priser och lager",
+  "reading": "Läser in CSV-filen …",
+  "invalid": "Filen gick inte att läsa. Välj en giltig CSV-fil med kolumnrubriker.",
+  "keyColumn": "Matchningskolumn",
+  "chooseColumn": "Välj en kolumn",
+  "keyHint": "Välj kolumner med samma typ av identifierare, till exempel artikelnummer (SKU).",
+  "join": "Sammanfoga filerna",
+  "result": "Sammanfogade data",
+  "all": "Alla rader",
+  "matched": "Matchade",
+  "firstOnly": "Bara i första filen",
+  "secondOnly": "Bara i andra filen",
+  "status": "Matchningsstatus",
+  "download": "Ladda ner CSV",
+  "noRows": "Det finns inga rader i den här vyn.",
+  "preview": "Visar de första {count} raderna i den här vyn."
+}

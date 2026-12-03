@@ -1,0 +1,23 @@
+{
+  "first": "Primeiro CSV",
+  "second": "Segundo CSV",
+  "chooseFile": "Escolher CSV",
+  "changeFile": "Substituir arquivo",
+  "dropHint": "ou solte aqui",
+  "example": "Testar com um exemplo de preços e estoque",
+  "reading": "Lendo CSV…",
+  "invalid": "Não foi possível ler o arquivo. Escolha um CSV válido com cabeçalhos de coluna.",
+  "keyColumn": "Coluna de correspondência",
+  "chooseColumn": "Escolher uma coluna",
+  "keyHint": "Escolha as colunas que contêm os mesmos identificadores, como o SKU.",
+  "join": "Combinar arquivos",
+  "result": "Dados combinados",
+  "all": "Todas as linhas",
+  "matched": "Com correspondência",
+  "firstOnly": "Somente no primeiro arquivo",
+  "secondOnly": "Somente no segundo arquivo",
+  "status": "Status da correspondência",
+  "download": "Baixar CSV",
+  "noRows": "Não há linhas nesta visualização.",
+  "preview": "Exibindo as primeiras {count} linhas desta visualização."
+}

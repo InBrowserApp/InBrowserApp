@@ -1,0 +1,4 @@
+{
+  "name": "Ghép tệp CSV theo cột",
+  "description": "Ghép hai tệp CSV theo SKU, mã đơn hàng hoặc cột khác. Xem trước dữ liệu đã ghép, tìm các hàng không khớp ở cả hai tệp và tải tệp CSV mới ngay trong trình duyệt."
+}

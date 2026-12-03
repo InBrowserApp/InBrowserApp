@@ -1,0 +1,23 @@
+{
+  "first": "1つ目のCSV",
+  "second": "2つ目のCSV",
+  "chooseFile": "CSVを選択",
+  "changeFile": "ファイルを変更",
+  "dropHint": "またはここにドロップ",
+  "example": "価格と在庫のサンプルを試す",
+  "reading": "CSVを読み込み中…",
+  "invalid": "このCSVを読み込めませんでした。列見出しのある読み取り可能なCSVを選択してください。",
+  "keyColumn": "照合する列",
+  "chooseColumn": "列を選択",
+  "keyHint": "SKUなど、同じ識別子が入っている列を選択してください。",
+  "join": "ファイルを結合",
+  "result": "結合データ",
+  "all": "すべての行",
+  "matched": "一致",
+  "firstOnly": "1つ目のファイルのみ",
+  "secondOnly": "2つ目のファイルのみ",
+  "status": "一致状態",
+  "download": "CSVをダウンロード",
+  "noRows": "この表示に行はありません。",
+  "preview": "この表示の最初の{count}行を表示しています。"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Gabungkan File CSV Berdasarkan Kolom",
+  "description": "Gabungkan dua file CSV berdasarkan SKU, ID pesanan, atau kolom lain. Pratinjau data gabungan, cari baris yang tidak cocok di kedua file, lalu unduh CSV baru dari browser."
+}

@@ -1,0 +1,23 @@
+{
+  "first": "Tệp CSV thứ nhất",
+  "second": "Tệp CSV thứ hai",
+  "chooseFile": "Chọn tệp CSV",
+  "changeFile": "Thay tệp",
+  "dropHint": "hoặc thả tệp vào đây",
+  "example": "Thử với bảng giá và tồn kho mẫu",
+  "reading": "Đang đọc tệp CSV…",
+  "invalid": "Không đọc được tệp CSV này. Hãy chọn tệp CSV có tiêu đề cột và có thể mở được.",
+  "keyColumn": "Cột dùng để ghép",
+  "chooseColumn": "Chọn cột",
+  "keyHint": "Chọn các cột có cùng mã định danh, chẳng hạn như SKU.",
+  "join": "Ghép tệp",
+  "result": "Dữ liệu đã ghép",
+  "all": "Tất cả hàng",
+  "matched": "Đã khớp",
+  "firstOnly": "Chỉ có trong tệp thứ nhất",
+  "secondOnly": "Chỉ có trong tệp thứ hai",
+  "status": "Trạng thái ghép",
+  "download": "Tải tệp CSV",
+  "noRows": "Không có hàng nào trong chế độ xem này.",
+  "preview": "Đang hiển thị {count} hàng đầu tiên trong chế độ xem này."
+}
