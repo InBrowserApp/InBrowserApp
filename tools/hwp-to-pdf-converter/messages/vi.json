@@ -1,10 +1,10 @@
 {
-  "open": "Mở tài liệu HWP / HWPX",
+  "open": "Chọn tệp HWP / HWPX",
   "replace": "Thay tài liệu",
-  "clear": "Đóng tài liệu",
-  "drop": "Thả tệp HWP hoặc HWPX vào đây để chuyển sang PDF",
-  "privacy": "Tài liệu của bạn luôn ở trong trình duyệt này. Không tải lên hay tải tài nguyên tài liệu từ xa.",
-  "releaseFile": "Thả để chuyển đổi tài liệu này",
+  "clear": "Xóa lựa chọn",
+  "drop": "Thả một hoặc nhiều tệp HWP hoặc HWPX vào đây",
+  "privacy": "Tài liệu của bạn luôn ở trong trình duyệt này.",
+  "releaseFile": "Thả để chuyển đổi các tệp đã chọn",
   "reader": "Bản xem trước PDF đã chuyển đổi",
   "focus": "Xem trước tập trung",
   "exitFocus": "Thoát xem trước tập trung",
@@ -40,5 +40,12 @@
   "engineLoading": "Đang tải bộ chuyển đổi…",
   "distribution": "Không thể chuyển đổi tài liệu HWP chỉ dành để phân phối. Hãy dùng tài liệu gốc không bị hạn chế.",
   "legacy": "Không hỗ trợ HWP 3 và các phiên bản cũ hơn. Hãy lưu tài liệu dưới dạng HWP 5 hoặc HWPX trong Hangul.",
-  "browserUnsupported": "Trình duyệt này không thể chạy bộ hiển thị tài liệu. Hãy thử trình duyệt phiên bản mới trên thiết bị khác."
+  "browserUnsupported": "Trình duyệt này không thể chạy bộ hiển thị tài liệu. Hãy thử trình duyệt phiên bản mới trên thiết bị khác.",
+  "batchTitle": "Chuyển đổi hàng loạt",
+  "batchProgress": "Đã xử lý {done} trên {total}",
+  "batchQueued": "Đang chờ",
+  "batchCanceled": "Đã hủy",
+  "batchPacking": "Đang tạo tệp ZIP…",
+  "batchDownload": "Tải các PDF xuống dưới dạng ZIP",
+  "batchZipFailed": "Không thể tạo tệp ZIP. Hãy tải từng PDF xuống."
 }

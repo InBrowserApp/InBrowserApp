@@ -2,7 +2,11 @@ import { useEffect, useState } from "react"
 import type { RefObject } from "react"
 import type { Reader, ReaderState } from "@workspace/pdf-reader"
 import type { Result } from "./core/convert"
-import { failure } from "./core/errors"
+import {
+  conversionError,
+  conversionStatus,
+  isDocument,
+} from "./conversion-copy"
 import type { Messages } from "./types"
 
 const initial: ReaderState = {
@@ -32,7 +36,7 @@ export function useDocument(
     setError("")
     setStatus("")
     if (!file || !container.current) return
-    if (!/\.(hwp|hwpx)$/i.test(file.name) || !file.size) {
+    if (!isDocument(file)) {
       setError(m.invalid)
       return
     }
@@ -54,13 +58,7 @@ export function useDocument(
         phase = "conversion"
         const result = await convert(file, signal, (progress) => {
           if (signal.aborted) return
-          setStatus(
-            progress.stage === "converting"
-              ? m.converting
-                  .replace("{page}", String(progress.page))
-                  .replace("{total}", String(progress.total))
-              : m[progress.stage]
-          )
+          setStatus(conversionStatus(progress, m))
         })
         signal.throwIfAborted()
         phase = "preview"
@@ -88,15 +86,7 @@ export function useDocument(
       .catch((reason: unknown) => {
         if (phase === "engine") return fail(m.engineUnavailable)
         if (phase === "preview") return fail(m.failed)
-        const problem = failure(reason)
-        const message = m[problem.code]
-        fail(
-          problem.page
-            ? m.pageFailure
-                .replace("{page}", String(problem.page))
-                .replace("{message}", message)
-            : message
-        )
+        fail(conversionError(reason, m))
       })
     return () => controller.abort()
   }, [file, container, m])

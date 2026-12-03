@@ -1,10 +1,10 @@
 {
-  "open": "HWP / HWPX-document openen",
+  "open": "HWP- of HWPX-bestanden kiezen",
   "replace": "Document vervangen",
-  "clear": "Document sluiten",
-  "drop": "Sleep hier een HWP- of HWPX-bestand om het naar PDF te converteren",
-  "privacy": "Je document blijft in deze browser. Geen uploads of externe documentbronnen.",
-  "releaseFile": "Laat los om dit document te converteren",
+  "clear": "Selectie wissen",
+  "drop": "Sleep een of meer HWP- of HWPX-bestanden hierheen",
+  "privacy": "Je documenten blijven in deze browser.",
+  "releaseFile": "Laat los om de bestanden te converteren",
   "reader": "Voorvertoning van de geconverteerde PDF",
   "focus": "Afleidingsvrije voorvertoning",
   "exitFocus": "Afleidingsvrije voorvertoning afsluiten",
@@ -40,5 +40,12 @@
   "engineLoading": "Conversie-engine laden…",
   "distribution": "HWP-documenten die alleen voor distributie zijn bestemd, kunnen niet worden geconverteerd. Gebruik het oorspronkelijke document zonder beperkingen.",
   "legacy": "HWP 3 en eerdere versies worden niet ondersteund. Sla het document in Hangul op als HWP 5 of HWPX.",
-  "browserUnsupported": "Deze browser kan de documentrenderer niet uitvoeren. Probeer een actuele browser op een ander apparaat."
+  "browserUnsupported": "Deze browser kan de documentrenderer niet uitvoeren. Probeer een actuele browser op een ander apparaat.",
+  "batchTitle": "Batchconversie",
+  "batchProgress": "{done} van {total} verwerkt",
+  "batchQueued": "In de wachtrij",
+  "batchCanceled": "Geannuleerd",
+  "batchPacking": "ZIP maken…",
+  "batchDownload": "PDF’s als ZIP downloaden",
+  "batchZipFailed": "Het ZIP-bestand kon niet worden gemaakt. Download de PDF’s afzonderlijk."
 }

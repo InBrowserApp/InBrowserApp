@@ -1584,7 +1584,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
-    name: "HWP / HWPX → PDF 변환기",
+    name: "한글 HWP / HWPX PDF 변환기",
     slug: "hwp-to-pdf-converter",
   },
   {

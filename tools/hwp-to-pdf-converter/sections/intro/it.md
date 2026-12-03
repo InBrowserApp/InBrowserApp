@@ -6,6 +6,12 @@ Apri un documento HWP 5 o HWPX per creare e scaricare un PDF in locale nel brows
 
 Scegli o trascina un documento, attendi il rendering di ogni pagina e controlla l’anteprima PDF. Usa la navigazione tra le pagine, lo zoom, l’adattamento alla larghezza o la modalità immersiva per esaminarlo prima di scaricarlo. Puoi annullare la conversione, sostituire o chiudere il documento in qualsiasi momento. Lo strumento non impone limiti alla dimensione dei file o al numero di pagine; i documenti grandi possono richiedere molto tempo e memoria del browser.
 
+## Come convertire più file HWP o HWPX in PDF
+
+Seleziona o trascina più file per avviare la conversione uno alla volta. Puoi includere file `.hwp` e `.hwpx` nella stessa conversione. Ogni documento genera un PDF separato. Ad esempio, `agenda.hwp` e `minutes.hwpx` diventano `agenda.pdf` e `minutes.pdf` in un archivio ZIP. Puoi estrarli prima di caricarli o condividerli.
+
+Scarica un PDF appena è pronto oppure usa **Scarica i PDF in uno ZIP** per ottenere tutti i documenti convertiti. Se i file di partenza hanno lo stesso nome prima dell’estensione, i PDF risultanti avranno nomi diversi. Se una conversione fallisce, il motivo appare accanto al nome del file. Puoi selezionare solo il file corretto per vedere l’anteprima prima del download.
+
 ## Risultato e compatibilità
 
 Puoi selezionare, copiare e cercare il testo del documento nel PDF. Le dimensioni e l’ordine delle pagine dipendono dal motore di rendering. Il PDF incorpora sottoinsiemi dei caratteri tipografici coreani inclusi. La sostituzione dei caratteri tipografici può modificare la forma dei glifi, la spaziatura, i ritorni a capo e le interruzioni di pagina rispetto a Hangul.

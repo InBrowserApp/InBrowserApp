@@ -1,10 +1,10 @@
 {
-  "open": "打开 HWP / HWPX 文档",
+  "open": "选择 HWP / HWPX 文件",
   "replace": "更换文档",
-  "clear": "关闭文档",
-  "drop": "将 HWP 或 HWPX 文件拖放到此处以转换为 PDF",
-  "privacy": "文档保留在此浏览器中，不上传，也不加载远程文档资源。",
-  "releaseFile": "松开以转换此文档",
+  "clear": "清除所选文件",
+  "drop": "将一个或多个 HWP 或 HWPX 文件拖到这里",
+  "privacy": "文档仅在当前浏览器中处理。",
+  "releaseFile": "松开即可开始转换",
   "reader": "转换后的 PDF 预览",
   "focus": "专注预览",
   "exitFocus": "退出专注预览",
@@ -40,5 +40,12 @@
   "engineLoading": "正在加载转换引擎…",
   "distribution": "无法转换仅供分发的 HWP 文档。请使用不受限制的原始文档。",
   "legacy": "不支持 HWP 3 及更早版本。请在 Hangul 中将文档另存为 HWP 5 或 HWPX。",
-  "browserUnsupported": "此浏览器无法运行文档渲染器。请在其他设备上尝试使用新版浏览器。"
+  "browserUnsupported": "此浏览器无法运行文档渲染器。请在其他设备上尝试使用新版浏览器。",
+  "batchTitle": "批量转换",
+  "batchProgress": "已处理 {done} 个文件，共 {total} 个",
+  "batchQueued": "等待转换",
+  "batchCanceled": "已取消",
+  "batchPacking": "正在打包 ZIP…",
+  "batchDownload": "打包下载 PDF（ZIP）",
+  "batchZipFailed": "无法创建 ZIP 文件。请逐个下载已转换的 PDF。"
 }

@@ -6,6 +6,12 @@ Otwórz dokument HWP 5 lub HWPX, aby utworzyć i pobrać plik PDF lokalnie w prz
 
 Wybierz lub upuść dokument, poczekaj na wyrenderowanie każdej strony i sprawdź podgląd PDF. Przed pobraniem przejrzyj go, korzystając z nawigacji po stronach, powiększenia, dopasowania szerokości lub trybu skupienia. W dowolnym momencie możesz anulować konwersję, zmienić dokument lub go zamknąć. Narzędzie nie narzuca limitu rozmiaru pliku ani liczby stron; duże dokumenty mogą wymagać dużo czasu i pamięci przeglądarki.
 
+## Jak przekonwertować wiele plików HWP lub HWPX na PDF
+
+Wybierz lub upuść kilka plików, aby przekonwertować je po kolei. W jednej partii możesz użyć plików `.hwp` i `.hwpx`. Każdy dokument otrzyma osobny plik PDF. Na przykład z `agenda.hwp` i `minutes.hwpx` powstaną `agenda.pdf` i `minutes.pdf` w archiwum ZIP. Możesz je rozpakować przed przesłaniem lub udostępnieniem.
+
+Gotowy plik PDF możesz pobrać oddzielnie lub wybrać **Pobierz pliki PDF w archiwum ZIP**, aby pobrać wszystkie wyniki udanych konwersji. Jeśli nazwy plików źródłowych bez rozszerzenia są takie same, wynikowe pliki PDF otrzymają różne nazwy. Gdy konwersja się nie powiedzie, przy nazwie pliku pojawi się przyczyna. Aby sprawdzić poprawioną wersję w podglądzie przed pobraniem, wybierz tylko ten plik.
+
 ## Wynik i zgodność
 
 Tekst dokumentu w pliku PDF można zaznaczać, kopiować i przeszukiwać. Wymiary i kolejność stron określa silnik renderowania dokumentów. Plik PDF zawiera osadzone podzbiory dołączonych czcionek koreańskich. Zastąpienie czcionek może zmienić kształty znaków, odstępy, zawijanie wierszy i podział na strony względem programu Hangul.

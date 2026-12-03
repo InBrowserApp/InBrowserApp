@@ -1,10 +1,10 @@
 {
-  "open": "HWP・HWPX文書を開く",
+  "open": "HWP・HWPXファイルを選択",
   "replace": "文書を入れ替える",
-  "clear": "文書を閉じる",
-  "drop": "HWPまたはHWPXファイルをここにドロップしてPDFに変換",
-  "privacy": "文書はこのブラウザー内に留まります。アップロードや外部の文書リソースの読み込みは行いません。",
-  "releaseFile": "ドロップしてこの文書を変換",
+  "clear": "選択をクリア",
+  "drop": "HWPまたはHWPXファイルをここにドロップ（複数可）",
+  "privacy": "文書はこのブラウザー内で処理されます。",
+  "releaseFile": "ドロップしてファイルを変換",
   "reader": "変換後の PDF プレビュー",
   "focus": "集中プレビュー",
   "exitFocus": "集中プレビューを終了",
@@ -40,5 +40,12 @@
   "engineLoading": "変換エンジンを読み込んでいます…",
   "distribution": "配布専用のHWP文書は変換できません。制限のない元の文書を使用してください。",
   "legacy": "HWP 3以前のバージョンには対応していません。Hangulで文書をHWP 5またはHWPX形式で保存してください。",
-  "browserUnsupported": "このブラウザーでは文書レンダラーを実行できません。別の端末で新しいバージョンのブラウザーをお試しください。"
+  "browserUnsupported": "このブラウザーでは文書レンダラーを実行できません。別の端末で新しいバージョンのブラウザーをお試しください。",
+  "batchTitle": "一括変換",
+  "batchProgress": "{total}件中{done}件を処理済み",
+  "batchQueued": "待機中",
+  "batchCanceled": "キャンセル済み",
+  "batchPacking": "ZIPを作成しています…",
+  "batchDownload": "PDFをZIPでダウンロード",
+  "batchZipFailed": "ZIPを作成できませんでした。PDFは個別にダウンロードできます。"
 }

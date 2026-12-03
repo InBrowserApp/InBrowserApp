@@ -1,4 +1,4 @@
 {
-  "name": "HWP / HWPX → PDF 변환기",
-  "description": "브라우저에서 HWP 5와 HWPX를 변환해 텍스트를 선택할 수 있는 PDF를 만드세요. 다운로드하기 전에 표와 삽입된 이미지를 미리 볼 수 있습니다."
+  "name": "한글 HWP / HWPX PDF 변환기",
+  "description": "브라우저에서 HWP 5와 HWPX를 텍스트를 선택할 수 있는 PDF로 변환하세요. PDF 하나를 미리 보거나 여러 파일을 변환해 ZIP으로 다운로드할 수 있습니다."
 }

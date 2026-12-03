@@ -6,6 +6,12 @@ Tarayıcınızda yerel olarak PDF oluşturup indirmek için bir HWP 5 veya HWPX 
 
 Bir belge seçin veya sürükleyip bırakın, her sayfanın çizilmesini bekleyin ve PDF önizlemesini kontrol edin. İndirmeden önce incelemek için sayfalar arası gezinme, yakınlaştırma, genişliğe sığdırma veya odak modunu kullanın. İstediğiniz zaman dönüştürmeyi iptal edebilir, belgeyi değiştirebilir veya kapatabilirsiniz. Araç, dosya boyutu veya sayfa sayısı sınırı koymaz; büyük belgeler uzun süre ve fazla tarayıcı belleği gerektirebilir.
 
+## HWP veya HWPX dosyaları toplu olarak PDF’ye nasıl dönüştürülür?
+
+Birden çok dosyayı seçin veya sürükleyip bırakın. Dosyalar sırayla dönüştürülür. `.hwp` ve `.hwpx` dosyalarını aynı anda seçebilirsiniz. Her belge için ayrı bir PDF oluşturulur. Örneğin `agenda.hwp` ve `minutes.hwpx` dosyaları `agenda.pdf` ve `minutes.pdf` olur. PDF’leri yüklemeden veya paylaşmadan önce ZIP arşivinden çıkarabilirsiniz.
+
+Tamamlanan PDF’leri tek tek indirin veya başarıyla dönüştürülen dosyaların tümünü almak için **PDF’leri ZIP olarak indir** düğmesini kullanın. Dosya adları uzantı çıkarıldığında aynıysa PDF’lere farklı adlar verilir. Bir dosya dönüştürülemezse nedeni dosya adının yanında görünür. Düzelttiğiniz dosyayı tek başına seçerek PDF’yi indirmeden önce önizleyebilirsiniz.
+
 ## Çıktı ve uyumluluk
 
 PDF’deki belge metnini seçebilir, kopyalayabilir ve metinde arama yapabilirsiniz. Sayfa boyutları ve sırası belge görüntüleme motoruna göre belirlenir. Birlikte sunulan Korece yazı tiplerinin kullanılan karakterleri içeren alt kümeleri PDF’ye gömülür. Yazı tiplerinin değiştirilmesi, karakter biçimlerinin, aralıkların, satır ve sayfa sonlarının Hangul uygulamasındakinden farklı olmasına yol açabilir.

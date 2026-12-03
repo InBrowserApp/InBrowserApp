@@ -41614,117 +41614,117 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       ar: {
         name: "محول HWP وHWPX إلى PDF",
         description:
-          "حوّل مستندات HWP 5 وHWPX إلى ملفات PDF بنص قابل للتحديد في متصفحك. عاين الجداول والصور المضمّنة قبل التنزيل.",
+          "حوّل مستندات HWP 5 وHWPX إلى ملفات PDF بنص قابل للتحديد في متصفحك. عاين ملف PDF واحدًا، أو حوّل عدة مستندات ونزّل النتائج في أرشيف ZIP.",
       },
       de: {
         name: "HWP/HWPX-zu-PDF-Konverter",
         description:
-          "Konvertiere HWP-5- und HWPX-Dokumente in deinem Browser in PDFs mit auswählbarem Text. Prüfe Tabellen und eingebettete Bilder vor dem Herunterladen in der Vorschau.",
+          "Konvertiere HWP 5 und HWPX im Browser in PDFs mit auswählbarem Text. Prüfe eine einzelne PDF in der Vorschau oder lade mehrere konvertierte Dateien als ZIP herunter.",
       },
       en: {
         name: "HWP / HWPX to PDF Converter",
         description:
-          "Convert HWP 5 and HWPX to PDFs with selectable text in your browser. Preview tables and embedded images before downloading.",
+          "Convert HWP 5 and HWPX to PDFs with selectable text in your browser. Preview a single PDF or convert several files and download them as a ZIP.",
       },
       es: {
         name: "Conversor de HWP / HWPX a PDF",
         description:
-          "Convierte documentos HWP 5 y HWPX en PDF con texto seleccionable en tu navegador. Revisa las tablas y las imágenes incrustadas en la vista previa antes de descargar.",
+          "Convierte archivos HWP 5 y HWPX a PDF con texto seleccionable en tu navegador. Previsualiza un PDF o convierte varios archivos y descárgalos en un ZIP.",
       },
       fr: {
         name: "Convertisseur HWP / HWPX en PDF",
         description:
-          "Convertissez des documents HWP 5 et HWPX en PDF avec du texte sélectionnable dans votre navigateur. Vérifiez les tableaux et les images intégrées dans l’aperçu avant de télécharger.",
+          "Convertissez vos fichiers HWP 5 et HWPX en PDF avec texte sélectionnable dans votre navigateur. Prévisualisez un PDF ou téléchargez les résultats par lot en ZIP.",
       },
       he: {
         name: "ממיר HWP / HWPX ל-PDF",
         description:
-          "המרת מסמכי HWP 5 ו־HWPX בדפדפן לקובצי PDF עם טקסט שאפשר לבחור. אפשר לבדוק טבלאות ותמונות מוטבעות בתצוגה המקדימה לפני ההורדה.",
+          "המרת מסמכי HWP 5 ו־HWPX בדפדפן לקובצי PDF עם טקסט שאפשר לבחור. אפשר לצפות בתוצאה של מסמך אחד או להמיר כמה מסמכים ולהוריד את התוצאות כ־ZIP.",
       },
       hi: {
         name: "HWP और HWPX से PDF कन्वर्टर",
         description:
-          "अपने ब्राउज़र में HWP 5 और HWPX दस्तावेज़ों को ऐसी PDF में बदलें जिसमें पाठ चुना जा सके। डाउनलोड करने से पहले तालिकाओं और एम्बेड किए गए चित्रों का पूर्वावलोकन करें।",
+          "ब्राउज़र में HWP 5 और HWPX से ऐसी PDF बनाएँ जिसमें पाठ चुना जा सके। एक PDF का पूर्वावलोकन करें या कई फ़ाइलें बदलकर उन्हें ZIP में डाउनलोड करें।",
       },
       id: {
         name: "Konverter HWP / HWPX ke PDF",
         description:
-          "Konversikan dokumen HWP 5 dan HWPX ke PDF dengan teks yang dapat dipilih di browser Anda. Lihat pratinjau tabel dan gambar tertanam sebelum mengunduh.",
+          "Konversikan HWP 5 dan HWPX ke PDF dengan teks yang dapat dipilih di browser. Lihat pratinjau satu PDF atau konversikan beberapa file dan unduh hasilnya sebagai ZIP.",
       },
       it: {
         name: "Convertitore da HWP / HWPX a PDF",
         description:
-          "Converti documenti HWP 5 e HWPX in PDF con testo selezionabile nel browser. Controlla tabelle e immagini incorporate nell’anteprima prima di scaricare.",
+          "Converti file HWP 5 e HWPX in PDF con testo selezionabile direttamente nel browser. Visualizza l’anteprima di un PDF o converti più file e scaricali in uno ZIP.",
       },
       ja: {
         name: "HWP / HWPXからPDFへの変換ツール",
         description:
-          "HWP 5・HWPX文書をブラウザー内で、テキストを選択できるPDFに変換します。ダウンロード前に表や埋め込み画像をプレビューできます。",
+          "HWP 5・HWPX文書をブラウザー内で、テキストを選択できるPDFに変換します。1件ならPDFをプレビューでき、複数の文書は一括変換してZIPでダウンロードできます。",
       },
       ko: {
-        name: "HWP / HWPX → PDF 변환기",
+        name: "한글 HWP / HWPX PDF 변환기",
         description:
-          "브라우저에서 HWP 5와 HWPX를 변환해 텍스트를 선택할 수 있는 PDF를 만드세요. 다운로드하기 전에 표와 삽입된 이미지를 미리 볼 수 있습니다.",
+          "브라우저에서 HWP 5와 HWPX를 텍스트를 선택할 수 있는 PDF로 변환하세요. PDF 하나를 미리 보거나 여러 파일을 변환해 ZIP으로 다운로드할 수 있습니다.",
       },
       ms: {
         name: "Penukar HWP dan HWPX kepada PDF",
         description:
-          "Tukar dokumen HWP 5 dan HWPX kepada PDF dengan teks yang boleh dipilih dalam pelayar anda. Pratonton jadual dan imej terbenam sebelum memuat turun.",
+          "Tukar HWP 5 dan HWPX kepada PDF dengan teks yang boleh dipilih dalam pelayar. Pratonton satu PDF atau tukar beberapa fail dan muat turun hasilnya sebagai ZIP.",
       },
       nl: {
         name: "HWP/HWPX-naar-PDF-converter",
         description:
-          "Converteer HWP 5- en HWPX-documenten in je browser naar PDF’s met selecteerbare tekst. Bekijk tabellen en ingesloten afbeeldingen in de voorvertoning voordat je downloadt.",
+          "Converteer HWP 5- en HWPX-documenten in je browser naar PDF’s met selecteerbare tekst. Bekijk één PDF in de voorvertoning of download meerdere geconverteerde bestanden als ZIP.",
       },
       no: {
         name: "Konverterer fra HWP / HWPX til PDF",
         description:
-          "Konverter HWP 5- og HWPX-dokumenter til PDF-er med tekst du kan merke, direkte i nettleseren. Forhåndsvis tabeller og innebygde bilder før du laster ned.",
+          "Konverter HWP 5- og HWPX-filer til PDF-er med tekst du kan merke, direkte i nettleseren. Forhåndsvis én PDF, eller konverter flere filer og last dem ned som ZIP.",
       },
       pl: {
         name: "Konwerter HWP / HWPX na PDF",
         description:
-          "Konwertuj dokumenty HWP 5 i HWPX w przeglądarce na pliki PDF z tekstem, który można zaznaczać. Sprawdź tabele i osadzone obrazy w podglądzie przed pobraniem.",
+          "Konwertuj pliki HWP 5 i HWPX w przeglądarce na PDF z tekstem, który można zaznaczać. Sprawdź podgląd pojedynczego PDF lub pobierz kilka wyników konwersji w archiwum ZIP.",
       },
       pt: {
         name: "Conversor de HWP / HWPX para PDF",
         description:
-          "Converta documentos HWP 5 e HWPX em PDFs com texto selecionável no navegador. Confira tabelas e imagens incorporadas na prévia antes de baixar.",
+          "Converta documentos HWP 5 e HWPX em PDFs com texto selecionável no navegador. Veja a prévia de um PDF ou converta vários arquivos em lote e baixe em ZIP.",
       },
       ru: {
         name: "Конвертер HWP / HWPX в PDF",
         description:
-          "Преобразуйте документы HWP 5 и HWPX в PDF с выделяемым текстом прямо в браузере. Перед скачиванием просмотрите таблицы и встроенные изображения.",
+          "Преобразуйте HWP 5 и HWPX в PDF с выделяемым текстом прямо в браузере. Просмотрите один PDF или преобразуйте несколько файлов и скачайте их в ZIP.",
       },
       sv: {
         name: "Konverterare från HWP / HWPX till PDF",
         description:
-          "Konvertera HWP 5- och HWPX-dokument till PDF-filer med markerbar text direkt i webbläsaren. Förhandsvisa tabeller och inbäddade bilder innan du laddar ner.",
+          "Konvertera HWP 5- och HWPX-dokument till PDF-filer med markerbar text i webbläsaren. Förhandsvisa en PDF eller konvertera flera filer och ladda ner dem som ZIP.",
       },
       th: {
         name: "โปรแกรมแปลง HWP / HWPX เป็น PDF",
         description:
-          "แปลง HWP 5 และ HWPX เป็น PDF ที่เลือกข้อความได้ในเบราว์เซอร์ ดูตัวอย่างตารางและรูปภาพที่ฝังไว้ก่อนดาวน์โหลด",
+          "แปลง HWP 5 และ HWPX เป็น PDF ที่เลือกข้อความได้ในเบราว์เซอร์ ดูตัวอย่าง PDF รายไฟล์ หรือแปลงหลายไฟล์แล้วดาวน์โหลดเป็น ZIP",
       },
       tr: {
         name: "HWP / HWPX’ten PDF’ye Dönüştürücü",
         description:
-          "HWP 5 ve HWPX belgelerini tarayıcınızda seçilebilir metin içeren PDF’lere dönüştürün. İndirmeden önce tabloları ve gömülü resimleri önizleyin.",
+          "HWP 5 ve HWPX dosyalarını tarayıcınızda seçilebilir metin içeren PDF’lere dönüştürün. Tek bir PDF’yi önizleyin veya toplu dönüştürüp ZIP olarak indirin.",
       },
       vi: {
         name: "Trình chuyển đổi HWP / HWPX sang PDF",
         description:
-          "Chuyển HWP 5 và HWPX sang PDF có văn bản chọn được ngay trong trình duyệt. Xem trước bảng và hình ảnh nhúng trước khi tải xuống.",
+          "Chuyển HWP 5 và HWPX sang PDF có văn bản chọn được ngay trong trình duyệt. Xem trước một PDF hoặc chuyển đổi nhiều tệp và tải xuống dưới dạng ZIP.",
       },
       "zh-CN": {
         name: "HWP / HWPX 转 PDF 转换器",
         description:
-          "在浏览器中将 HWP 5 和 HWPX 转换为可选中文字的 PDF。下载前可预览表格和嵌入图片。",
+          "在浏览器中将 HWP 5 和 HWPX 转为可选中文字的 PDF。支持单文件预览，也能批量转换并打包下载 ZIP。",
       },
       "zh-TW": {
         name: "HWP / HWPX 轉 PDF 轉換器",
         description:
-          "在瀏覽器中將 HWP 5 和 HWPX 轉換為可選取文字的 PDF。下載前可預覽表格與內嵌圖片。",
+          "在瀏覽器中將 HWP 5 和 HWPX 轉換為可選取文字的 PDF。可預覽單一 PDF，或批次轉換多個檔案並打包成 ZIP 下載。",
       },
     },
     relatedGroups: ["hwp"],
@@ -148016,117 +148016,117 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       ar: {
         name: "محول HWP وHWPX إلى PDF",
         description:
-          "حوّل مستندات HWP 5 وHWPX إلى ملفات PDF بنص قابل للتحديد في متصفحك. عاين الجداول والصور المضمّنة قبل التنزيل.",
+          "حوّل مستندات HWP 5 وHWPX إلى ملفات PDF بنص قابل للتحديد في متصفحك. عاين ملف PDF واحدًا، أو حوّل عدة مستندات ونزّل النتائج في أرشيف ZIP.",
       },
       de: {
         name: "HWP/HWPX-zu-PDF-Konverter",
         description:
-          "Konvertiere HWP-5- und HWPX-Dokumente in deinem Browser in PDFs mit auswählbarem Text. Prüfe Tabellen und eingebettete Bilder vor dem Herunterladen in der Vorschau.",
+          "Konvertiere HWP 5 und HWPX im Browser in PDFs mit auswählbarem Text. Prüfe eine einzelne PDF in der Vorschau oder lade mehrere konvertierte Dateien als ZIP herunter.",
       },
       en: {
         name: "HWP / HWPX to PDF Converter",
         description:
-          "Convert HWP 5 and HWPX to PDFs with selectable text in your browser. Preview tables and embedded images before downloading.",
+          "Convert HWP 5 and HWPX to PDFs with selectable text in your browser. Preview a single PDF or convert several files and download them as a ZIP.",
       },
       es: {
         name: "Conversor de HWP / HWPX a PDF",
         description:
-          "Convierte documentos HWP 5 y HWPX en PDF con texto seleccionable en tu navegador. Revisa las tablas y las imágenes incrustadas en la vista previa antes de descargar.",
+          "Convierte archivos HWP 5 y HWPX a PDF con texto seleccionable en tu navegador. Previsualiza un PDF o convierte varios archivos y descárgalos en un ZIP.",
       },
       fr: {
         name: "Convertisseur HWP / HWPX en PDF",
         description:
-          "Convertissez des documents HWP 5 et HWPX en PDF avec du texte sélectionnable dans votre navigateur. Vérifiez les tableaux et les images intégrées dans l’aperçu avant de télécharger.",
+          "Convertissez vos fichiers HWP 5 et HWPX en PDF avec texte sélectionnable dans votre navigateur. Prévisualisez un PDF ou téléchargez les résultats par lot en ZIP.",
       },
       he: {
         name: "ממיר HWP / HWPX ל-PDF",
         description:
-          "המרת מסמכי HWP 5 ו־HWPX בדפדפן לקובצי PDF עם טקסט שאפשר לבחור. אפשר לבדוק טבלאות ותמונות מוטבעות בתצוגה המקדימה לפני ההורדה.",
+          "המרת מסמכי HWP 5 ו־HWPX בדפדפן לקובצי PDF עם טקסט שאפשר לבחור. אפשר לצפות בתוצאה של מסמך אחד או להמיר כמה מסמכים ולהוריד את התוצאות כ־ZIP.",
       },
       hi: {
         name: "HWP और HWPX से PDF कन्वर्टर",
         description:
-          "अपने ब्राउज़र में HWP 5 और HWPX दस्तावेज़ों को ऐसी PDF में बदलें जिसमें पाठ चुना जा सके। डाउनलोड करने से पहले तालिकाओं और एम्बेड किए गए चित्रों का पूर्वावलोकन करें।",
+          "ब्राउज़र में HWP 5 और HWPX से ऐसी PDF बनाएँ जिसमें पाठ चुना जा सके। एक PDF का पूर्वावलोकन करें या कई फ़ाइलें बदलकर उन्हें ZIP में डाउनलोड करें।",
       },
       id: {
         name: "Konverter HWP / HWPX ke PDF",
         description:
-          "Konversikan dokumen HWP 5 dan HWPX ke PDF dengan teks yang dapat dipilih di browser Anda. Lihat pratinjau tabel dan gambar tertanam sebelum mengunduh.",
+          "Konversikan HWP 5 dan HWPX ke PDF dengan teks yang dapat dipilih di browser. Lihat pratinjau satu PDF atau konversikan beberapa file dan unduh hasilnya sebagai ZIP.",
       },
       it: {
         name: "Convertitore da HWP / HWPX a PDF",
         description:
-          "Converti documenti HWP 5 e HWPX in PDF con testo selezionabile nel browser. Controlla tabelle e immagini incorporate nell’anteprima prima di scaricare.",
+          "Converti file HWP 5 e HWPX in PDF con testo selezionabile direttamente nel browser. Visualizza l’anteprima di un PDF o converti più file e scaricali in uno ZIP.",
       },
       ja: {
         name: "HWP / HWPXからPDFへの変換ツール",
         description:
-          "HWP 5・HWPX文書をブラウザー内で、テキストを選択できるPDFに変換します。ダウンロード前に表や埋め込み画像をプレビューできます。",
+          "HWP 5・HWPX文書をブラウザー内で、テキストを選択できるPDFに変換します。1件ならPDFをプレビューでき、複数の文書は一括変換してZIPでダウンロードできます。",
       },
       ko: {
-        name: "HWP / HWPX → PDF 변환기",
+        name: "한글 HWP / HWPX PDF 변환기",
         description:
-          "브라우저에서 HWP 5와 HWPX를 변환해 텍스트를 선택할 수 있는 PDF를 만드세요. 다운로드하기 전에 표와 삽입된 이미지를 미리 볼 수 있습니다.",
+          "브라우저에서 HWP 5와 HWPX를 텍스트를 선택할 수 있는 PDF로 변환하세요. PDF 하나를 미리 보거나 여러 파일을 변환해 ZIP으로 다운로드할 수 있습니다.",
       },
       ms: {
         name: "Penukar HWP dan HWPX kepada PDF",
         description:
-          "Tukar dokumen HWP 5 dan HWPX kepada PDF dengan teks yang boleh dipilih dalam pelayar anda. Pratonton jadual dan imej terbenam sebelum memuat turun.",
+          "Tukar HWP 5 dan HWPX kepada PDF dengan teks yang boleh dipilih dalam pelayar. Pratonton satu PDF atau tukar beberapa fail dan muat turun hasilnya sebagai ZIP.",
       },
       nl: {
         name: "HWP/HWPX-naar-PDF-converter",
         description:
-          "Converteer HWP 5- en HWPX-documenten in je browser naar PDF’s met selecteerbare tekst. Bekijk tabellen en ingesloten afbeeldingen in de voorvertoning voordat je downloadt.",
+          "Converteer HWP 5- en HWPX-documenten in je browser naar PDF’s met selecteerbare tekst. Bekijk één PDF in de voorvertoning of download meerdere geconverteerde bestanden als ZIP.",
       },
       no: {
         name: "Konverterer fra HWP / HWPX til PDF",
         description:
-          "Konverter HWP 5- og HWPX-dokumenter til PDF-er med tekst du kan merke, direkte i nettleseren. Forhåndsvis tabeller og innebygde bilder før du laster ned.",
+          "Konverter HWP 5- og HWPX-filer til PDF-er med tekst du kan merke, direkte i nettleseren. Forhåndsvis én PDF, eller konverter flere filer og last dem ned som ZIP.",
       },
       pl: {
         name: "Konwerter HWP / HWPX na PDF",
         description:
-          "Konwertuj dokumenty HWP 5 i HWPX w przeglądarce na pliki PDF z tekstem, który można zaznaczać. Sprawdź tabele i osadzone obrazy w podglądzie przed pobraniem.",
+          "Konwertuj pliki HWP 5 i HWPX w przeglądarce na PDF z tekstem, który można zaznaczać. Sprawdź podgląd pojedynczego PDF lub pobierz kilka wyników konwersji w archiwum ZIP.",
       },
       pt: {
         name: "Conversor de HWP / HWPX para PDF",
         description:
-          "Converta documentos HWP 5 e HWPX em PDFs com texto selecionável no navegador. Confira tabelas e imagens incorporadas na prévia antes de baixar.",
+          "Converta documentos HWP 5 e HWPX em PDFs com texto selecionável no navegador. Veja a prévia de um PDF ou converta vários arquivos em lote e baixe em ZIP.",
       },
       ru: {
         name: "Конвертер HWP / HWPX в PDF",
         description:
-          "Преобразуйте документы HWP 5 и HWPX в PDF с выделяемым текстом прямо в браузере. Перед скачиванием просмотрите таблицы и встроенные изображения.",
+          "Преобразуйте HWP 5 и HWPX в PDF с выделяемым текстом прямо в браузере. Просмотрите один PDF или преобразуйте несколько файлов и скачайте их в ZIP.",
       },
       sv: {
         name: "Konverterare från HWP / HWPX till PDF",
         description:
-          "Konvertera HWP 5- och HWPX-dokument till PDF-filer med markerbar text direkt i webbläsaren. Förhandsvisa tabeller och inbäddade bilder innan du laddar ner.",
+          "Konvertera HWP 5- och HWPX-dokument till PDF-filer med markerbar text i webbläsaren. Förhandsvisa en PDF eller konvertera flera filer och ladda ner dem som ZIP.",
       },
       th: {
         name: "โปรแกรมแปลง HWP / HWPX เป็น PDF",
         description:
-          "แปลง HWP 5 และ HWPX เป็น PDF ที่เลือกข้อความได้ในเบราว์เซอร์ ดูตัวอย่างตารางและรูปภาพที่ฝังไว้ก่อนดาวน์โหลด",
+          "แปลง HWP 5 และ HWPX เป็น PDF ที่เลือกข้อความได้ในเบราว์เซอร์ ดูตัวอย่าง PDF รายไฟล์ หรือแปลงหลายไฟล์แล้วดาวน์โหลดเป็น ZIP",
       },
       tr: {
         name: "HWP / HWPX’ten PDF’ye Dönüştürücü",
         description:
-          "HWP 5 ve HWPX belgelerini tarayıcınızda seçilebilir metin içeren PDF’lere dönüştürün. İndirmeden önce tabloları ve gömülü resimleri önizleyin.",
+          "HWP 5 ve HWPX dosyalarını tarayıcınızda seçilebilir metin içeren PDF’lere dönüştürün. Tek bir PDF’yi önizleyin veya toplu dönüştürüp ZIP olarak indirin.",
       },
       vi: {
         name: "Trình chuyển đổi HWP / HWPX sang PDF",
         description:
-          "Chuyển HWP 5 và HWPX sang PDF có văn bản chọn được ngay trong trình duyệt. Xem trước bảng và hình ảnh nhúng trước khi tải xuống.",
+          "Chuyển HWP 5 và HWPX sang PDF có văn bản chọn được ngay trong trình duyệt. Xem trước một PDF hoặc chuyển đổi nhiều tệp và tải xuống dưới dạng ZIP.",
       },
       "zh-CN": {
         name: "HWP / HWPX 转 PDF 转换器",
         description:
-          "在浏览器中将 HWP 5 和 HWPX 转换为可选中文字的 PDF。下载前可预览表格和嵌入图片。",
+          "在浏览器中将 HWP 5 和 HWPX 转为可选中文字的 PDF。支持单文件预览，也能批量转换并打包下载 ZIP。",
       },
       "zh-TW": {
         name: "HWP / HWPX 轉 PDF 轉換器",
         description:
-          "在瀏覽器中將 HWP 5 和 HWPX 轉換為可選取文字的 PDF。下載前可預覽表格與內嵌圖片。",
+          "在瀏覽器中將 HWP 5 和 HWPX 轉換為可選取文字的 PDF。可預覽單一 PDF，或批次轉換多個檔案並打包成 ZIP 下載。",
       },
     },
     relatedGroups: ["hwp"],

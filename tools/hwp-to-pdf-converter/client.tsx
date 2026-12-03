@@ -18,10 +18,20 @@ import { Spinner } from "@workspace/ui/components/ui/spinner"
 import { FileText } from "@workspace/ui/icons"
 import { Toolbar } from "./toolbar"
 import { useDocument } from "./use-document"
+import { Batch } from "./batch"
+import { pdfName } from "./conversion-copy"
 import type { Messages } from "./types"
 
 export default function Client({ messages: m }: { messages: Messages }) {
-  const [file, setFile] = useState<File | null>(null)
+  const [{ files, revision }, setSelection] = useState({
+    files: [] as File[],
+    revision: 0,
+  })
+  const select = (files: File[]) => {
+    setSelection((previous) => ({ files, revision: previous.revision + 1 }))
+  }
+  const file = files.length === 1 ? files[0]! : null
+  const isBatch = files.length > 1
   const container = useRef<HTMLDivElement>(null)
   const { state, status, error, output } = useDocument(file, container, m)
   return (
@@ -29,7 +39,8 @@ export default function Client({ messages: m }: { messages: Messages }) {
       <DocumentWorkspace
         tool="hwp-to-pdf-converter"
         file={file}
-        onFile={setFile}
+        onFile={(next) => select(next ? [next] : [])}
+        onFiles={select}
         accept=".hwp,.hwpx"
         active={Boolean(file && !error)}
         messages={m}
@@ -42,8 +53,16 @@ export default function Client({ messages: m }: { messages: Messages }) {
             </AlertDescription>
           </Alert>
         ) : null}
-        {!file ? (
-          <Empty className="min-h-80">
+        {isBatch && (
+          <Batch
+            key={revision}
+            files={files}
+            m={m}
+            onClear={() => select([])}
+          />
+        )}
+        {files.length === 0 ? (
+          <Empty className="min-h-52">
             <EmptyHeader>
               <EmptyMedia variant="icon">
                 <FileText aria-hidden="true" />
@@ -71,7 +90,7 @@ export default function Client({ messages: m }: { messages: Messages }) {
                 </p>
                 <DocumentDownload
                   file={output.pdf}
-                  filename={file!.name.replace(/\.(hwp|hwpx)$/i, ".pdf")}
+                  filename={pdfName(file!.name)}
                   label={m.download}
                 />
               </div>
@@ -87,7 +106,7 @@ export default function Client({ messages: m }: { messages: Messages }) {
                 <Spinner className="shrink-0" />
                 {status}
               </p>
-              <Button variant="outline" size="sm" onClick={() => setFile(null)}>
+              <Button variant="outline" size="sm" onClick={() => select([])}>
                 {m.cancel}
               </Button>
             </div>
