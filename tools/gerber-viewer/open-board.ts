@@ -1,6 +1,6 @@
 import { openZipArchive } from "@workspace/archive/zip"
-import rendererUrl from "gerber-to-svg/dist/gerber-to-svg.min.js?url&no-inline"
-import workerUrl from "./workers/render.js?url&no-inline"
+import rendererSource from "gerber-to-svg/dist/gerber-to-svg.min.js?raw"
+import workerSource from "./workers/render.js?raw"
 import { candidateName, inputIssue, layerType, millimeterBox } from "./layers"
 import type { LayerKind, LayerType, ViewBox } from "./layers"
 
@@ -105,9 +105,17 @@ function plotLayers(
 ) {
   return new Promise<Rendered[]>((resolve, reject) => {
     signal.throwIfAborted()
-    const worker = new Worker(workerUrl)
+    // Run the upstream classic browser bundle and our handler in one worker.
+    // Only bundled source enters this blob. Manufacturing files are messages.
+    const url = URL.createObjectURL(
+      new Blob([rendererSource, "\n", workerSource], {
+        type: "text/javascript",
+      })
+    )
+    const worker = new Worker(url)
     function stop() {
       worker.terminate()
+      URL.revokeObjectURL(url)
       signal.removeEventListener("abort", abort)
     }
     function abort() {
@@ -124,15 +132,14 @@ function plotLayers(
       stop()
       reject(error)
     }
-    worker.postMessage({
-      rendererUrl: new URL(rendererUrl, location.href).href,
-      layers: layers.map(({ contents, color, kind }) => ({
+    worker.postMessage(
+      layers.map(({ contents, color, kind }) => ({
         contents,
         color,
         isDrill: kind === "drill",
         isOutline: kind === "outline",
-      })),
-    })
+      }))
+    )
   })
 }
 

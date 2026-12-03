@@ -1,7 +1,5 @@
-// The upstream browser build exposes a global and is loaded as a classic
-// script inside this worker. Its Node entry depends on Node streams.
-self.onmessage = async ({ data: { rendererUrl, layers } }) => {
-  importScripts(rendererUrl)
+// This handler runs after the bundled renderer in a classic worker.
+self.onmessage = async ({ data: layers }) => {
   const rendered = []
   for (const layer of layers) {
     rendered.push(await renderLayer(layer))
