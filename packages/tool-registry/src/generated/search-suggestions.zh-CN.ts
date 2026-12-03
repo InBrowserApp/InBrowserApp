@@ -2568,6 +2568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pbkdf2-key-derivation",
   },
   {
+    category: "3d-cad",
+    name: "PCB BOM 与贴片坐标检查器",
+    slug: "pcb-bom-cpl-checker",
+  },
+  {
     category: "pdf",
     name: "PDF 小册子与多页拼版",
     slug: "pdf-booklet-pages-per-sheet",

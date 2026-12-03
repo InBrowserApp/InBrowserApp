@@ -67333,6 +67333,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["scrypt-key-derivation"],
   },
   {
+    slug: "pcb-bom-cpl-checker",
+    category: "3d-cad",
+    secondaryCategories: ["spreadsheet"],
+    icon: "file-diff",
+    tags: [
+      "pcb",
+      "pcba",
+      "bom",
+      "cpl",
+      "pick and place",
+      "centroid",
+      "reference designator",
+      "assembly",
+      "kicad",
+    ],
+    locales: {
+      ar: {
+        name: "مدقّق BOM وCPL للوحات الدوائر المطبوعة",
+        description:
+          "قارِن قائمة مواد لوحة الدوائر المطبوعة (BOM) بملف مواضع المكوّنات (CPL). اكتشف الرموز المرجعية غير المتطابقة أو المكرّرة وإحداثيات X وY الناقصة قبل التجميع.",
+      },
+      de: {
+        name: "BOM- und CPL-Prüfer für Leiterplatten",
+        description:
+          "Vergleiche die Stückliste einer Leiterplatte mit ihrer Bestückungsdatei. Finde vor der Bestückung fehlende oder doppelte Bauteilkennzeichen und fehlende X/Y-Koordinaten.",
+      },
+      en: {
+        name: "PCB BOM & CPL Checker",
+        description:
+          "Compare a PCB bill of materials with its pick-and-place file. Find unmatched or duplicate component designators and missing X/Y coordinates before assembly.",
+      },
+      es: {
+        name: "Comprobador de BOM y CPL para PCB",
+        description:
+          "Compara la lista de materiales de una PCB con su archivo de posicionamiento. Detecta referencias de componentes sin correspondencia o duplicadas y coordenadas X/Y que faltan antes del montaje.",
+      },
+      fr: {
+        name: "Vérificateur de nomenclature BOM et de placement CPL",
+        description:
+          "Comparez la nomenclature d’un circuit imprimé avec son fichier de placement. Repérez les repères de composants sans correspondance ou en double et les coordonnées X/Y manquantes avant l’assemblage.",
+      },
+      he: {
+        name: "בודק קובצי BOM ו־CPL למעגלים מודפסים",
+        description:
+          "השוו בין רשימת החומרים (BOM) לקובץ מיקום הרכיבים (CPL) של מעגל מודפס. מצאו לפני ההרכבה מזהי רכיבים חסרים או כפולים וקואורדינטות X ו־Y חסרות.",
+      },
+      hi: {
+        name: "PCB BOM और CPL चेकर",
+        description:
+          "PCB की कंपोनेंट सूची को उसकी पिक-एंड-प्लेस फ़ाइल से मिलाएँ। असेंबली से पहले बेमेल या दोहराए गए रेफ़रेंस डिज़ाइनेटर और खाली X/Y निर्देशांक खोजें।",
+      },
+      id: {
+        name: "Pemeriksa BOM dan CPL PCB",
+        description:
+          "Bandingkan daftar komponen PCB dengan file pick-and-place. Temukan kode referensi komponen yang tidak cocok atau ganda serta koordinat X/Y yang kosong sebelum perakitan.",
+      },
+      it: {
+        name: "Verifica BOM e CPL per PCB",
+        description:
+          "Confronta la distinta base di un PCB con il file di posizionamento. Individua i riferimenti dei componenti senza corrispondenza o duplicati e le coordinate X/Y mancanti prima dell’assemblaggio.",
+      },
+      ja: {
+        name: "PCB BOM・部品配置ファイル照合チェッカー",
+        description:
+          "PCB の部品表と部品配置ファイルを照合し、実装前に一致しない参照符号、重複した参照符号、欠けている X/Y 座標を確認します。",
+      },
+      ko: {
+        name: "PCB BOM 및 부품 배치 파일 검사기",
+        description:
+          "PCB 자재 명세서와 부품 배치 파일을 대조하여 실장 전에 일치하지 않거나 중복된 참조 지정자와 누락된 X/Y 좌표를 찾습니다.",
+      },
+      ms: {
+        name: "Penyemak BOM dan CPL PCB",
+        description:
+          "Bandingkan senarai komponen PCB dengan fail penempatan. Cari kod rujukan komponen yang tidak sepadan atau berulang dan koordinat X/Y yang tiada sebelum pemasangan.",
+      },
+      nl: {
+        name: "BOM- en CPL-controle voor printplaten",
+        description:
+          "Vergelijk de stuklijst van een printplaat met het bijbehorende plaatsingsbestand. Vind ontbrekende of dubbele referentieaanduidingen en ontbrekende X/Y-coördinaten vóór de assemblage.",
+      },
+      no: {
+        name: "Kontroll av BOM og CPL for kretskort",
+        description:
+          "Sammenlign kretskortets stykkliste med plasseringsfilen. Finn manglende eller dupliserte komponentbetegnelser og manglende X/Y-koordinater før montering.",
+      },
+      pl: {
+        name: "Sprawdzanie plików BOM i CPL dla PCB",
+        description:
+          "Porównaj listę materiałową PCB z plikiem rozmieszczenia elementów. Znajdź brakujące i powtarzające się oznaczenia elementów oraz brakujące współrzędne X/Y przed montażem.",
+      },
+      pt: {
+        name: "Verificador de BOM e CPL para PCB",
+        description:
+          "Compare a lista de materiais da PCB com o arquivo de posicionamento. Encontre designadores de componentes sem correspondência ou em duplicidade e coordenadas X/Y ausentes antes da montagem.",
+      },
+      ru: {
+        name: "Проверка BOM и CPL печатной платы",
+        description:
+          "Сравните перечень компонентов (BOM) с файлом координат установки (CPL). Найдите расхождения и дубли позиционных обозначений, а также пропуски координат X/Y перед монтажом.",
+      },
+      sv: {
+        name: "Kontroll av BOM och CPL för kretskort",
+        description:
+          "Jämför kretskortets stycklista med placeringsfilen. Hitta komponentbeteckningar som saknas eller förekommer flera gånger och kontrollera att X/Y-koordinater finns före montering.",
+      },
+      th: {
+        name: "เครื่องมือตรวจสอบ BOM และ CPL สำหรับ PCB",
+        description:
+          "เปรียบเทียบรายการอุปกรณ์ PCB กับไฟล์ตำแหน่งอุปกรณ์ ตรวจหารหัสอ้างอิงที่ไม่ตรงกันหรือซ้ำกัน และพิกัด X/Y ที่ขาดหายก่อนประกอบบอร์ด",
+      },
+      tr: {
+        name: "PCB BOM ve CPL Denetleyici",
+        description:
+          "PCB malzeme listesini (BOM) bileşen yerleşim dosyasıyla (CPL) karşılaştırın. Montaj öncesinde eşleşmeyen veya yinelenen bileşen referanslarını ve eksik X/Y koordinatlarını bulun.",
+      },
+      vi: {
+        name: "Đối chiếu BOM và CPL cho PCB",
+        description:
+          "So sánh danh sách linh kiện PCB với tệp tọa độ lắp ráp. Phát hiện mã tham chiếu không khớp hoặc bị trùng và tọa độ X/Y bị thiếu trước khi lắp ráp.",
+      },
+      "zh-CN": {
+        name: "PCB BOM 与贴片坐标检查器",
+        description:
+          "对照 PCB 物料清单与贴片坐标文件，在装配前查找未匹配或重复的元件位号以及缺失的 X/Y 坐标。",
+      },
+      "zh-TW": {
+        name: "PCB BOM 與貼片座標檢查器",
+        description:
+          "比對 PCB 物料清單與貼片座標檔，在組裝前找出未配對或重複的元件位號，以及缺少的 X/Y 座標。",
+      },
+    },
+    relatedGroups: ["pcb-fabrication"],
+    relatedTools: ["gerber-viewer", "compare-excel-csv"],
+  },
+  {
     slug: "pdf-booklet-pages-per-sheet",
     category: "pdf",
     icon: "book-open",
@@ -171044,6 +171180,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["password-key-derivation"],
     relatedTools: ["scrypt-key-derivation"],
+  },
+  "pcb-bom-cpl-checker": {
+    slug: "pcb-bom-cpl-checker",
+    category: "3d-cad",
+    secondaryCategories: ["spreadsheet"],
+    icon: "file-diff",
+    tags: [
+      "pcb",
+      "pcba",
+      "bom",
+      "cpl",
+      "pick and place",
+      "centroid",
+      "reference designator",
+      "assembly",
+      "kicad",
+    ],
+    locales: {
+      ar: {
+        name: "مدقّق BOM وCPL للوحات الدوائر المطبوعة",
+        description:
+          "قارِن قائمة مواد لوحة الدوائر المطبوعة (BOM) بملف مواضع المكوّنات (CPL). اكتشف الرموز المرجعية غير المتطابقة أو المكرّرة وإحداثيات X وY الناقصة قبل التجميع.",
+      },
+      de: {
+        name: "BOM- und CPL-Prüfer für Leiterplatten",
+        description:
+          "Vergleiche die Stückliste einer Leiterplatte mit ihrer Bestückungsdatei. Finde vor der Bestückung fehlende oder doppelte Bauteilkennzeichen und fehlende X/Y-Koordinaten.",
+      },
+      en: {
+        name: "PCB BOM & CPL Checker",
+        description:
+          "Compare a PCB bill of materials with its pick-and-place file. Find unmatched or duplicate component designators and missing X/Y coordinates before assembly.",
+      },
+      es: {
+        name: "Comprobador de BOM y CPL para PCB",
+        description:
+          "Compara la lista de materiales de una PCB con su archivo de posicionamiento. Detecta referencias de componentes sin correspondencia o duplicadas y coordenadas X/Y que faltan antes del montaje.",
+      },
+      fr: {
+        name: "Vérificateur de nomenclature BOM et de placement CPL",
+        description:
+          "Comparez la nomenclature d’un circuit imprimé avec son fichier de placement. Repérez les repères de composants sans correspondance ou en double et les coordonnées X/Y manquantes avant l’assemblage.",
+      },
+      he: {
+        name: "בודק קובצי BOM ו־CPL למעגלים מודפסים",
+        description:
+          "השוו בין רשימת החומרים (BOM) לקובץ מיקום הרכיבים (CPL) של מעגל מודפס. מצאו לפני ההרכבה מזהי רכיבים חסרים או כפולים וקואורדינטות X ו־Y חסרות.",
+      },
+      hi: {
+        name: "PCB BOM और CPL चेकर",
+        description:
+          "PCB की कंपोनेंट सूची को उसकी पिक-एंड-प्लेस फ़ाइल से मिलाएँ। असेंबली से पहले बेमेल या दोहराए गए रेफ़रेंस डिज़ाइनेटर और खाली X/Y निर्देशांक खोजें।",
+      },
+      id: {
+        name: "Pemeriksa BOM dan CPL PCB",
+        description:
+          "Bandingkan daftar komponen PCB dengan file pick-and-place. Temukan kode referensi komponen yang tidak cocok atau ganda serta koordinat X/Y yang kosong sebelum perakitan.",
+      },
+      it: {
+        name: "Verifica BOM e CPL per PCB",
+        description:
+          "Confronta la distinta base di un PCB con il file di posizionamento. Individua i riferimenti dei componenti senza corrispondenza o duplicati e le coordinate X/Y mancanti prima dell’assemblaggio.",
+      },
+      ja: {
+        name: "PCB BOM・部品配置ファイル照合チェッカー",
+        description:
+          "PCB の部品表と部品配置ファイルを照合し、実装前に一致しない参照符号、重複した参照符号、欠けている X/Y 座標を確認します。",
+      },
+      ko: {
+        name: "PCB BOM 및 부품 배치 파일 검사기",
+        description:
+          "PCB 자재 명세서와 부품 배치 파일을 대조하여 실장 전에 일치하지 않거나 중복된 참조 지정자와 누락된 X/Y 좌표를 찾습니다.",
+      },
+      ms: {
+        name: "Penyemak BOM dan CPL PCB",
+        description:
+          "Bandingkan senarai komponen PCB dengan fail penempatan. Cari kod rujukan komponen yang tidak sepadan atau berulang dan koordinat X/Y yang tiada sebelum pemasangan.",
+      },
+      nl: {
+        name: "BOM- en CPL-controle voor printplaten",
+        description:
+          "Vergelijk de stuklijst van een printplaat met het bijbehorende plaatsingsbestand. Vind ontbrekende of dubbele referentieaanduidingen en ontbrekende X/Y-coördinaten vóór de assemblage.",
+      },
+      no: {
+        name: "Kontroll av BOM og CPL for kretskort",
+        description:
+          "Sammenlign kretskortets stykkliste med plasseringsfilen. Finn manglende eller dupliserte komponentbetegnelser og manglende X/Y-koordinater før montering.",
+      },
+      pl: {
+        name: "Sprawdzanie plików BOM i CPL dla PCB",
+        description:
+          "Porównaj listę materiałową PCB z plikiem rozmieszczenia elementów. Znajdź brakujące i powtarzające się oznaczenia elementów oraz brakujące współrzędne X/Y przed montażem.",
+      },
+      pt: {
+        name: "Verificador de BOM e CPL para PCB",
+        description:
+          "Compare a lista de materiais da PCB com o arquivo de posicionamento. Encontre designadores de componentes sem correspondência ou em duplicidade e coordenadas X/Y ausentes antes da montagem.",
+      },
+      ru: {
+        name: "Проверка BOM и CPL печатной платы",
+        description:
+          "Сравните перечень компонентов (BOM) с файлом координат установки (CPL). Найдите расхождения и дубли позиционных обозначений, а также пропуски координат X/Y перед монтажом.",
+      },
+      sv: {
+        name: "Kontroll av BOM och CPL för kretskort",
+        description:
+          "Jämför kretskortets stycklista med placeringsfilen. Hitta komponentbeteckningar som saknas eller förekommer flera gånger och kontrollera att X/Y-koordinater finns före montering.",
+      },
+      th: {
+        name: "เครื่องมือตรวจสอบ BOM และ CPL สำหรับ PCB",
+        description:
+          "เปรียบเทียบรายการอุปกรณ์ PCB กับไฟล์ตำแหน่งอุปกรณ์ ตรวจหารหัสอ้างอิงที่ไม่ตรงกันหรือซ้ำกัน และพิกัด X/Y ที่ขาดหายก่อนประกอบบอร์ด",
+      },
+      tr: {
+        name: "PCB BOM ve CPL Denetleyici",
+        description:
+          "PCB malzeme listesini (BOM) bileşen yerleşim dosyasıyla (CPL) karşılaştırın. Montaj öncesinde eşleşmeyen veya yinelenen bileşen referanslarını ve eksik X/Y koordinatlarını bulun.",
+      },
+      vi: {
+        name: "Đối chiếu BOM và CPL cho PCB",
+        description:
+          "So sánh danh sách linh kiện PCB với tệp tọa độ lắp ráp. Phát hiện mã tham chiếu không khớp hoặc bị trùng và tọa độ X/Y bị thiếu trước khi lắp ráp.",
+      },
+      "zh-CN": {
+        name: "PCB BOM 与贴片坐标检查器",
+        description:
+          "对照 PCB 物料清单与贴片坐标文件，在装配前查找未匹配或重复的元件位号以及缺失的 X/Y 坐标。",
+      },
+      "zh-TW": {
+        name: "PCB BOM 與貼片座標檢查器",
+        description:
+          "比對 PCB 物料清單與貼片座標檔，在組裝前找出未配對或重複的元件位號，以及缺少的 X/Y 座標。",
+      },
+    },
+    relatedGroups: ["pcb-fabrication"],
+    relatedTools: ["gerber-viewer", "compare-excel-csv"],
   },
   "pdf-booklet-pages-per-sheet": {
     slug: "pdf-booklet-pages-per-sheet",

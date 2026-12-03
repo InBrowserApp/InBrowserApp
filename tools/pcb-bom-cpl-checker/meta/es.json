@@ -1,0 +1,4 @@
+{
+  "name": "Comprobador de BOM y CPL para PCB",
+  "description": "Compara la lista de materiales de una PCB con su archivo de posicionamiento. Detecta referencias de componentes sin correspondencia o duplicadas y coordenadas X/Y que faltan antes del montaje."
+}

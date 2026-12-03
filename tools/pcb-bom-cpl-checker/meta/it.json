@@ -1,0 +1,4 @@
+{
+  "name": "Verifica BOM e CPL per PCB",
+  "description": "Confronta la distinta base di un PCB con il file di posizionamento. Individua i riferimenti dei componenti senza corrispondenza o duplicati e le coordinate X/Y mancanti prima dell’assemblaggio."
+}

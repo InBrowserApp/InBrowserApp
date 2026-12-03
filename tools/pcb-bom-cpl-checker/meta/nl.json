@@ -1,0 +1,4 @@
+{
+  "name": "BOM- en CPL-controle voor printplaten",
+  "description": "Vergelijk de stuklijst van een printplaat met het bijbehorende plaatsingsbestand. Vind ontbrekende of dubbele referentieaanduidingen en ontbrekende X/Y-coördinaten vóór de assemblage."
+}

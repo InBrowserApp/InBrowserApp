@@ -2568,6 +2568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pbkdf2-key-derivation",
   },
   {
+    category: "3d-cad",
+    name: "Проверка BOM и CPL печатной платы",
+    slug: "pcb-bom-cpl-checker",
+  },
+  {
     category: "pdf",
     name: "Брошюра PDF и несколько страниц на листе",
     slug: "pdf-booklet-pages-per-sheet",

@@ -1,0 +1,4 @@
+{
+  "name": "Kontroll av BOM och CPL för kretskort",
+  "description": "Jämför kretskortets stycklista med placeringsfilen. Hitta komponentbeteckningar som saknas eller förekommer flera gånger och kontrollera att X/Y-koordinater finns före montering."
+}

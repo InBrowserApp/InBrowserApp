@@ -1,0 +1,4 @@
+{
+  "name": "Đối chiếu BOM và CPL cho PCB",
+  "description": "So sánh danh sách linh kiện PCB với tệp tọa độ lắp ráp. Phát hiện mã tham chiếu không khớp hoặc bị trùng và tọa độ X/Y bị thiếu trước khi lắp ráp."
+}

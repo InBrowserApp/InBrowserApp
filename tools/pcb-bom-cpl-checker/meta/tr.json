@@ -1,0 +1,4 @@
+{
+  "name": "PCB BOM ve CPL Denetleyici",
+  "description": "PCB malzeme listesini (BOM) bileşen yerleşim dosyasıyla (CPL) karşılaştırın. Montaj öncesinde eşleşmeyen veya yinelenen bileşen referanslarını ve eksik X/Y koordinatlarını bulun."
+}

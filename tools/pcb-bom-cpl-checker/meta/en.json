@@ -1,0 +1,4 @@
+{
+  "name": "PCB BOM & CPL Checker",
+  "description": "Compare a PCB bill of materials with its pick-and-place file. Find unmatched or duplicate component designators and missing X/Y coordinates before assembly."
+}

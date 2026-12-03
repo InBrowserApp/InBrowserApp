@@ -2568,6 +2568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pbkdf2-key-derivation",
   },
   {
+    category: "3d-cad",
+    name: "BOM- und CPL-Prüfer für Leiterplatten",
+    slug: "pcb-bom-cpl-checker",
+  },
+  {
     category: "pdf",
     name: "PDF-Broschüre und Seiten pro Blatt",
     slug: "pdf-booklet-pages-per-sheet",

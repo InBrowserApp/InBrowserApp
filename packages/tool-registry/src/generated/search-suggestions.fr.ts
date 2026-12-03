@@ -2568,6 +2568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pbkdf2-key-derivation",
   },
   {
+    category: "3d-cad",
+    name: "Vérificateur de nomenclature BOM et de placement CPL",
+    slug: "pcb-bom-cpl-checker",
+  },
+  {
     category: "pdf",
     name: "Livret PDF et pages par feuille",
     slug: "pdf-booklet-pages-per-sheet",

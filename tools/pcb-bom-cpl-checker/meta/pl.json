@@ -1,0 +1,4 @@
+{
+  "name": "Sprawdzanie plików BOM i CPL dla PCB",
+  "description": "Porównaj listę materiałową PCB z plikiem rozmieszczenia elementów. Znajdź brakujące i powtarzające się oznaczenia elementów oraz brakujące współrzędne X/Y przed montażem."
+}

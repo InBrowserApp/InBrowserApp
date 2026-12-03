@@ -1,0 +1,4 @@
+{
+  "name": "BOM- und CPL-Prüfer für Leiterplatten",
+  "description": "Vergleiche die Stückliste einer Leiterplatte mit ihrer Bestückungsdatei. Finde vor der Bestückung fehlende oder doppelte Bauteilkennzeichen und fehlende X/Y-Koordinaten."
+}
