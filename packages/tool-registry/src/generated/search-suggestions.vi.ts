@@ -3348,6 +3348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "storyboard-editor",
   },
   {
+    category: "video",
+    name: "Kiểm tra chất lượng phụ đề",
+    slug: "subtitle-checker",
+  },
+  {
     category: "text",
     name: "Trình chuyển đổi phụ đề",
     slug: "subtitle-converter",

@@ -3348,6 +3348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "storyboard-editor",
   },
   {
+    category: "video",
+    name: "Проверка качества субтитров",
+    slug: "subtitle-checker",
+  },
+  {
     category: "text",
     name: "Конвертер субтитров",
     slug: "subtitle-converter",

@@ -86004,6 +86004,142 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "subtitle-checker",
+    category: "video",
+    secondaryCategories: ["text"],
+    icon: "captions",
+    tags: [
+      "subtitle",
+      "caption",
+      "checker",
+      "quality control",
+      "validator",
+      "srt",
+      "webvtt",
+      "vtt",
+      "reading speed",
+      "timecode",
+      "csv",
+    ],
+    locales: {
+      ar: {
+        name: "فاحص جودة الترجمة",
+        description:
+          "افحص ترجمة SRT وWebVTT للتحقق من تداخل المقاطع وسرعة القراءة وعدد الأحرف في السطر ومدة العرض. نزّل تقرير CSV يتضمن رموز التوقيت.",
+      },
+      de: {
+        name: "Untertitel-Qualitätscheck",
+        description:
+          "Prüfe SRT- und WebVTT-Untertitel auf Überschneidungen, Lesegeschwindigkeit, Zeichen pro Zeile und Einblendedauer. Lade den Prüfbericht mit Timecodes als CSV-Datei herunter.",
+      },
+      en: {
+        name: "Subtitle Quality Checker",
+        description:
+          "Check SRT and WebVTT subtitles for overlaps, reading speed, characters per line, and display duration. Download a timecoded CSV report.",
+      },
+      es: {
+        name: "Comprobar calidad de subtítulos",
+        description:
+          "Comprueba los solapamientos, la velocidad de lectura, los caracteres por línea y la duración en pantalla de subtítulos SRT y WebVTT. Descarga un informe CSV con marcas de tiempo.",
+      },
+      fr: {
+        name: "Contrôle qualité des sous-titres",
+        description:
+          "Vérifiez le chevauchement, la vitesse de lecture, le nombre de caractères par ligne et la durée d’affichage des sous-titres SRT et WebVTT. Téléchargez un rapport CSV avec les horodatages.",
+      },
+      he: {
+        name: "בדיקת איכות כתוביות",
+        description:
+          "בדקו חפיפות, מהירות קריאה, מספר תווים בשורה ומשך תצוגה בכתוביות SRT ו-WebVTT. הורידו דוח CSV עם חותמות זמן.",
+      },
+      hi: {
+        name: "सबटाइटल की गुणवत्ता जाँचें",
+        description:
+          "SRT और WebVTT सबटाइटल में समय का ओवरलैप, पढ़ने की गति, हर पंक्ति में अक्षरों की संख्या और स्क्रीन पर दिखने की अवधि जाँचें। टाइमकोड वाली CSV रिपोर्ट डाउनलोड करें।",
+      },
+      id: {
+        name: "Pemeriksa Kualitas Subtitle",
+        description:
+          "Periksa tumpang tindih, kecepatan baca, jumlah karakter per baris, dan durasi tampil pada subtitle SRT dan WebVTT. Unduh laporan CSV dengan kode waktu.",
+      },
+      it: {
+        name: "Controllo qualità dei sottotitoli",
+        description:
+          "Verifica sovrapposizioni, velocità di lettura, caratteri per riga e durata di visualizzazione dei sottotitoli SRT e WebVTT. Scarica un rapporto CSV con i codici temporali.",
+      },
+      ja: {
+        name: "字幕品質チェッカー",
+        description:
+          "SRT や WebVTT の字幕について、表示時間の重複、読む速さ、1 行の文字数、表示時間の長さをチェックします。タイムコード付きの CSV レポートをダウンロードできます。",
+      },
+      ko: {
+        name: "자막 품질 검사기",
+        description:
+          "SRT와 WebVTT 자막의 시간 겹침, 읽기 속도, 줄당 글자 수, 표시 시간을 검사하세요. 타임코드가 포함된 CSV 보고서를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyemak Kualiti Sari Kata",
+        description:
+          "Semak pertindihan masa, kelajuan bacaan, bilangan aksara setiap baris dan tempoh paparan sari kata SRT dan WebVTT. Muat turun laporan CSV dengan kod masa.",
+      },
+      nl: {
+        name: "Kwaliteitscontrole voor ondertitels",
+        description:
+          "Controleer SRT- en WebVTT-ondertitels op overlap, leessnelheid, tekens per regel en weergaveduur. Download een CSV-rapport met tijdcodes.",
+      },
+      no: {
+        name: "Kvalitetssjekk av undertekster",
+        description:
+          "Sjekk SRT- og WebVTT-undertekster for overlapp, lesehastighet, tegn per linje og visningstid. Last ned en CSV-rapport med tidskoder.",
+      },
+      pl: {
+        name: "Kontrola jakości napisów",
+        description:
+          "Sprawdź napisy SRT i WebVTT pod kątem nakładania się, tempa czytania, liczby znaków w wierszu i czasu wyświetlania. Pobierz raport CSV ze znacznikami czasu.",
+      },
+      pt: {
+        name: "Verificar qualidade das legendas",
+        description:
+          "Verifique sobreposições, velocidade de leitura, caracteres por linha e tempo de exibição em legendas SRT e WebVTT. Baixe um relatório CSV com marcações de tempo.",
+      },
+      ru: {
+        name: "Проверка качества субтитров",
+        description:
+          "Проверьте субтитры SRT и WebVTT на пересечения по времени, скорость чтения, число знаков в строке и длительность показа. Скачайте отчёт CSV с таймкодами.",
+      },
+      sv: {
+        name: "Kvalitetskontroll av undertexter",
+        description:
+          "Kontrollera överlappningar, läshastighet, tecken per rad och visningstid i SRT- och WebVTT-undertexter. Ladda ned en CSV-rapport med tidskoder.",
+      },
+      th: {
+        name: "ตรวจสอบคุณภาพซับไตเติล",
+        description:
+          "ตรวจสอบเวลาซ้อนกัน ความเร็วในการอ่าน จำนวนอักขระต่อบรรทัด และระยะเวลาแสดงซับไตเติล SRT และ WebVTT แล้วดาวน์โหลดรายงาน CSV พร้อมรหัสเวลา",
+      },
+      tr: {
+        name: "Altyazı Kalite Kontrolü",
+        description:
+          "SRT ve WebVTT altyazılarında zaman çakışmalarını, okuma hızını, satır başına karakter sayısını ve ekranda kalma süresini denetleyin. Zaman kodlarını içeren CSV raporunu indirin.",
+      },
+      vi: {
+        name: "Kiểm tra chất lượng phụ đề",
+        description:
+          "Kiểm tra phụ đề SRT và WebVTT để phát hiện đoạn chồng lấn, tốc độ đọc quá cao, dòng quá dài và thời lượng hiển thị sai giới hạn. Tải báo cáo CSV có mã thời gian.",
+      },
+      "zh-CN": {
+        name: "字幕质量检查工具",
+        description:
+          "检查 SRT 和 WebVTT 字幕的时间重叠、阅读速度、每行字符数和显示时长，下载带时间码的 CSV 报告。",
+      },
+      "zh-TW": {
+        name: "字幕品質檢查工具",
+        description:
+          "檢查 SRT 和 WebVTT 字幕的時間重疊、閱讀速度、每行字元數與顯示時間，並下載附時間碼的 CSV 報告。",
+      },
+    },
+  },
+  {
     slug: "subtitle-converter",
     category: "text",
     secondaryCategories: ["video"],

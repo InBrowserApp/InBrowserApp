@@ -1,0 +1,4 @@
+{
+  "name": "Kontrola jakości napisów",
+  "description": "Sprawdź napisy SRT i WebVTT pod kątem nakładania się, tempa czytania, liczby znaków w wierszu i czasu wyświetlania. Pobierz raport CSV ze znacznikami czasu."
+}

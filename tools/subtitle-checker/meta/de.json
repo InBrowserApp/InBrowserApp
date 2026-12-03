@@ -1,0 +1,4 @@
+{
+  "name": "Untertitel-Qualitätscheck",
+  "description": "Prüfe SRT- und WebVTT-Untertitel auf Überschneidungen, Lesegeschwindigkeit, Zeichen pro Zeile und Einblendedauer. Lade den Prüfbericht mit Timecodes als CSV-Datei herunter."
+}

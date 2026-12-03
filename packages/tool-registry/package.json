@@ -676,6 +676,7 @@
     "@tool/stl-viewer": "workspace:*",
     "@tool/stopwatch": "workspace:*",
     "@tool/storyboard-editor": "workspace:*",
+    "@tool/subtitle-checker": "workspace:*",
     "@tool/subtitle-converter": "workspace:*",
     "@tool/subtitle-drift-fixer": "workspace:*",
     "@tool/survey-sample-size-calculator": "workspace:*",

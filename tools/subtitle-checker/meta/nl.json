@@ -1,0 +1,4 @@
+{
+  "name": "Kwaliteitscontrole voor ondertitels",
+  "description": "Controleer SRT- en WebVTT-ondertitels op overlap, leessnelheid, tekens per regel en weergaveduur. Download een CSV-rapport met tijdcodes."
+}

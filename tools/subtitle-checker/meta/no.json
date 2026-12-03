@@ -1,0 +1,4 @@
+{
+  "name": "Kvalitetssjekk av undertekster",
+  "description": "Sjekk SRT- og WebVTT-undertekster for overlapp, lesehastighet, tegn per linje og visningstid. Last ned en CSV-rapport med tidskoder."
+}

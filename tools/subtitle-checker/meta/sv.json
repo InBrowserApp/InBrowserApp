@@ -1,0 +1,4 @@
+{
+  "name": "Kvalitetskontroll av undertexter",
+  "description": "Kontrollera överlappningar, läshastighet, tecken per rad och visningstid i SRT- och WebVTT-undertexter. Ladda ned en CSV-rapport med tidskoder."
+}

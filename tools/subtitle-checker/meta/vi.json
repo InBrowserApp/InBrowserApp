@@ -1,0 +1,4 @@
+{
+  "name": "Kiểm tra chất lượng phụ đề",
+  "description": "Kiểm tra phụ đề SRT và WebVTT để phát hiện đoạn chồng lấn, tốc độ đọc quá cao, dòng quá dài và thời lượng hiển thị sai giới hạn. Tải báo cáo CSV có mã thời gian."
+}

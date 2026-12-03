@@ -1,0 +1,4 @@
+{
+  "name": "Controllo qualità dei sottotitoli",
+  "description": "Verifica sovrapposizioni, velocità di lettura, caratteri per riga e durata di visualizzazione dei sottotitoli SRT e WebVTT. Scarica un rapporto CSV con i codici temporali."
+}

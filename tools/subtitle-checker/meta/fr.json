@@ -1,0 +1,4 @@
+{
+  "name": "Contrôle qualité des sous-titres",
+  "description": "Vérifiez le chevauchement, la vitesse de lecture, le nombre de caractères par ligne et la durée d’affichage des sous-titres SRT et WebVTT. Téléchargez un rapport CSV avec les horodatages."
+}
