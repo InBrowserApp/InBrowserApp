@@ -1,0 +1,4 @@
+{
+  "name": "XLIFF / PO 翻譯檢查工具",
+  "description": "檢查 XLIFF 和 gettext PO 檔案中的佔位符遺漏、標籤缺漏或多出，以及未翻譯的字串。直接在瀏覽器匯出 CSV 報告。"
+}

@@ -3848,6 +3848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xiangqi-board-editor",
   },
   {
+    category: "developer",
+    name: "Trình kiểm tra bản dịch XLIFF và PO",
+    slug: "xliff-po-translation-checker",
+  },
+  {
     category: "spreadsheet",
     name: "Trình chuyển đổi XLS sang XLSX",
     slug: "xls-to-xlsx-converter",

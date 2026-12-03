@@ -70750,6 +70750,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "xliff-po-translation-checker",
+    language: "ar",
+  },
+  {
+    slug: "xliff-po-translation-checker",
+    language: "de",
+  },
+  {
+    slug: "xliff-po-translation-checker",
+    language: "en",
+  },
+  {
+    slug: "xliff-po-translation-checker",
+    language: "es",
+  },
+  {
+    slug: "xliff-po-translation-checker",
+    language: "fr",
+  },
+  {
+    slug: "xliff-po-translation-checker",
+    language: "he",
+  },
+  {
+    slug: "xliff-po-translation-checker",
+    language: "hi",
+  },
+  {
+    slug: "xliff-po-translation-checker",
+    language: "id",
+  },
+  {
+    slug: "xliff-po-translation-checker",
+    language: "it",
+  },
+  {
+    slug: "xliff-po-translation-checker",
+    language: "ja",
+  },
+  {
+    slug: "xliff-po-translation-checker",
+    language: "ko",
+  },
+  {
+    slug: "xliff-po-translation-checker",
+    language: "ms",
+  },
+  {
+    slug: "xliff-po-translation-checker",
+    language: "nl",
+  },
+  {
+    slug: "xliff-po-translation-checker",
+    language: "no",
+  },
+  {
+    slug: "xliff-po-translation-checker",
+    language: "pl",
+  },
+  {
+    slug: "xliff-po-translation-checker",
+    language: "pt",
+  },
+  {
+    slug: "xliff-po-translation-checker",
+    language: "ru",
+  },
+  {
+    slug: "xliff-po-translation-checker",
+    language: "sv",
+  },
+  {
+    slug: "xliff-po-translation-checker",
+    language: "th",
+  },
+  {
+    slug: "xliff-po-translation-checker",
+    language: "tr",
+  },
+  {
+    slug: "xliff-po-translation-checker",
+    language: "vi",
+  },
+  {
+    slug: "xliff-po-translation-checker",
+    language: "zh-CN",
+  },
+  {
+    slug: "xliff-po-translation-checker",
+    language: "zh-TW",
+  },
+  {
     slug: "xls-to-xlsx-converter",
     language: "ar",
   },

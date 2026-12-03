@@ -101034,6 +101034,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["game-position-editors"],
   },
   {
+    slug: "xliff-po-translation-checker",
+    category: "developer",
+    icon: "languages",
+    tags: [
+      "xliff",
+      "xlf",
+      "po",
+      "gettext",
+      "localization",
+      "translation",
+      "qa",
+      "validator",
+      "placeholder checker",
+    ],
+    locales: {
+      ar: {
+        name: "مدقق ترجمات XLIFF وPO",
+        description:
+          "افحص ملفات XLIFF وملفات PO الخاصة بـ gettext لاكتشاف العناصر النائبة المفقودة والوسوم المفقودة أو الزائدة والنصوص غير المترجمة. صدّر تقرير CSV دون رفع ملفاتك.",
+      },
+      de: {
+        name: "XLIFF- und PO-Übersetzungsprüfung",
+        description:
+          "Prüfen Sie XLIFF- und gettext-PO-Dateien auf fehlende Platzhalter, fehlende oder zusätzliche Tags und unübersetzte Texte. Exportieren Sie einen CSV-Bericht ohne Upload.",
+      },
+      en: {
+        name: "XLIFF / PO Translation Checker",
+        description:
+          "Check XLIFF and gettext PO files for missing placeholders, missing or extra tags, and untranslated strings. Export a CSV report without uploading your files.",
+      },
+      es: {
+        name: "Verificador de traducciones XLIFF y PO",
+        description:
+          "Comprueba si faltan marcadores de posición o traducciones y si faltan o sobran etiquetas en archivos XLIFF y PO de gettext. Exporta un informe CSV sin subir tus archivos.",
+      },
+      fr: {
+        name: "Contrôle des traductions XLIFF et PO",
+        description:
+          "Repérez les variables manquantes, les balises manquantes ou en trop et les chaînes non traduites dans vos fichiers XLIFF et PO gettext. Exportez un rapport CSV directement dans le navigateur.",
+      },
+      he: {
+        name: "בודק תרגומים ל־XLIFF ול־PO",
+        description:
+          "זהו מצייני מיקום חסרים, תגים חסרים או מיותרים ומחרוזות שלא תורגמו בקובצי XLIFF ובקובצי PO של gettext. ייצאו דוח CSV בלי להעלות את הקבצים.",
+      },
+      hi: {
+        name: "XLIFF और PO अनुवाद जाँच",
+        description:
+          "XLIFF और gettext PO फ़ाइलों में छूटे हुए प्लेसहोल्डर, छूटे हुए या अतिरिक्त टैग और बिना अनुवाद वाले टेक्स्ट खोजें। फ़ाइल अपलोड किए बिना CSV रिपोर्ट डाउनलोड करें।",
+      },
+      id: {
+        name: "Pemeriksa Terjemahan XLIFF dan PO",
+        description:
+          "Periksa file XLIFF dan PO gettext untuk menemukan placeholder yang hilang, tag yang hilang atau berlebih, dan teks yang belum diterjemahkan. Ekspor laporan CSV tanpa mengunggah file.",
+      },
+      it: {
+        name: "Controllo traduzioni XLIFF e PO",
+        description:
+          "Controlla i file XLIFF e gettext PO per individuare segnaposto mancanti, tag mancanti o in più e stringhe non tradotte. Esporta un report CSV senza caricare i file online.",
+      },
+      ja: {
+        name: "XLIFF / PO 翻訳チェック",
+        description:
+          "XLIFF や gettext PO ファイルのプレースホルダーの抜け、タグの過不足、未翻訳の文字列を検出します。ファイルのアップロードなしでチェック結果を CSV に出力できます。",
+      },
+      ko: {
+        name: "XLIFF / PO 번역 검사기",
+        description:
+          "XLIFF와 gettext PO 파일에서 누락된 자리 표시자, 누락되거나 추가된 태그, 미번역 문자열을 찾아보세요. 파일을 업로드하지 않고 검사 결과를 CSV로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penyemak Terjemahan XLIFF dan PO",
+        description:
+          "Semak fail XLIFF dan PO gettext untuk mencari ruang letak yang hilang, tag yang hilang atau berlebihan dan rentetan yang belum diterjemahkan. Eksport laporan CSV tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "XLIFF- en PO-vertalingscontrole",
+        description:
+          "Controleer XLIFF- en gettext PO-bestanden op ontbrekende plaatshouders, ontbrekende of extra tags en onvertaalde tekst. Exporteer een CSV-rapport zonder je bestanden te uploaden.",
+      },
+      no: {
+        name: "Kontroll av XLIFF- og PO-oversettelser",
+        description:
+          "Sjekk XLIFF- og gettext PO-filer for manglende plassholdere, manglende eller ekstra tagger og uoversatte strenger. Eksporter en CSV-rapport uten å laste opp filene.",
+      },
+      pl: {
+        name: "Sprawdzanie tłumaczeń XLIFF i PO",
+        description:
+          "Sprawdź pliki XLIFF i gettext PO pod kątem brakujących symboli zastępczych, brakujących lub nadmiarowych znaczników i nieprzetłumaczonych tekstów. Wyeksportuj raport CSV bez przesyłania plików na serwer.",
+      },
+      pt: {
+        name: "Verificador de traduções XLIFF e PO",
+        description:
+          "Verifique arquivos XLIFF e gettext PO em busca de marcadores de posição ausentes, tags ausentes ou extras e textos sem tradução. Exporte um relatório em CSV sem enviar seus arquivos.",
+      },
+      ru: {
+        name: "Проверка переводов XLIFF и PO",
+        description:
+          "Проверьте файлы XLIFF и gettext PO на пропущенные плейсхолдеры, пропущенные или лишние теги и непереведённые строки. Скачайте отчёт CSV без загрузки файлов на сервер.",
+      },
+      sv: {
+        name: "Kontroll av XLIFF- och PO-översättningar",
+        description:
+          "Kontrollera XLIFF- och gettext PO-filer efter saknade platshållare, saknade eller extra taggar och oöversatta strängar. Exportera en CSV-rapport utan att ladda upp filerna.",
+      },
+      th: {
+        name: "เครื่องมือตรวจสอบคำแปล XLIFF และ PO",
+        description:
+          "ตรวจไฟล์ XLIFF และ PO ของ gettext เพื่อหาตัวยึดตำแหน่งที่หายไป แท็กที่หายไปหรือเกินมา และข้อความที่ยังไม่ได้แปล ส่งออกรายงาน CSV ได้โดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "XLIFF ve PO Çeviri Denetleyicisi",
+        description:
+          "XLIFF ve gettext PO dosyalarında eksik yer tutucuları, eksik veya fazladan etiketleri ve çevrilmemiş dizeleri bulun. Dosyalarınızı yüklemeden CSV raporu indirin.",
+      },
+      vi: {
+        name: "Trình kiểm tra bản dịch XLIFF và PO",
+        description:
+          "Kiểm tra tệp XLIFF và PO của gettext để tìm phần giữ chỗ bị thiếu, thẻ bị thiếu hoặc thừa và chuỗi chưa dịch. Xuất báo cáo CSV ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "XLIFF / PO 翻译检查工具",
+        description:
+          "检查 XLIFF 和 gettext PO 文件中缺失的占位符、缺失或多余的标签和未翻译的内容。无需上传文件即可导出 CSV 报告。",
+      },
+      "zh-TW": {
+        name: "XLIFF / PO 翻譯檢查工具",
+        description:
+          "檢查 XLIFF 和 gettext PO 檔案中的佔位符遺漏、標籤缺漏或多出，以及未翻譯的字串。直接在瀏覽器匯出 CSV 報告。",
+      },
+    },
+    relatedGroups: ["localization-files"],
+    relatedTools: ["text-diff", "xml-schema-validator"],
+  },
+  {
     slug: "xls-to-xlsx-converter",
     category: "spreadsheet",
     icon: "file-text",
@@ -203924,6 +204059,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["game-position-editors"],
+  },
+  "xliff-po-translation-checker": {
+    slug: "xliff-po-translation-checker",
+    category: "developer",
+    icon: "languages",
+    tags: [
+      "xliff",
+      "xlf",
+      "po",
+      "gettext",
+      "localization",
+      "translation",
+      "qa",
+      "validator",
+      "placeholder checker",
+    ],
+    locales: {
+      ar: {
+        name: "مدقق ترجمات XLIFF وPO",
+        description:
+          "افحص ملفات XLIFF وملفات PO الخاصة بـ gettext لاكتشاف العناصر النائبة المفقودة والوسوم المفقودة أو الزائدة والنصوص غير المترجمة. صدّر تقرير CSV دون رفع ملفاتك.",
+      },
+      de: {
+        name: "XLIFF- und PO-Übersetzungsprüfung",
+        description:
+          "Prüfen Sie XLIFF- und gettext-PO-Dateien auf fehlende Platzhalter, fehlende oder zusätzliche Tags und unübersetzte Texte. Exportieren Sie einen CSV-Bericht ohne Upload.",
+      },
+      en: {
+        name: "XLIFF / PO Translation Checker",
+        description:
+          "Check XLIFF and gettext PO files for missing placeholders, missing or extra tags, and untranslated strings. Export a CSV report without uploading your files.",
+      },
+      es: {
+        name: "Verificador de traducciones XLIFF y PO",
+        description:
+          "Comprueba si faltan marcadores de posición o traducciones y si faltan o sobran etiquetas en archivos XLIFF y PO de gettext. Exporta un informe CSV sin subir tus archivos.",
+      },
+      fr: {
+        name: "Contrôle des traductions XLIFF et PO",
+        description:
+          "Repérez les variables manquantes, les balises manquantes ou en trop et les chaînes non traduites dans vos fichiers XLIFF et PO gettext. Exportez un rapport CSV directement dans le navigateur.",
+      },
+      he: {
+        name: "בודק תרגומים ל־XLIFF ול־PO",
+        description:
+          "זהו מצייני מיקום חסרים, תגים חסרים או מיותרים ומחרוזות שלא תורגמו בקובצי XLIFF ובקובצי PO של gettext. ייצאו דוח CSV בלי להעלות את הקבצים.",
+      },
+      hi: {
+        name: "XLIFF और PO अनुवाद जाँच",
+        description:
+          "XLIFF और gettext PO फ़ाइलों में छूटे हुए प्लेसहोल्डर, छूटे हुए या अतिरिक्त टैग और बिना अनुवाद वाले टेक्स्ट खोजें। फ़ाइल अपलोड किए बिना CSV रिपोर्ट डाउनलोड करें।",
+      },
+      id: {
+        name: "Pemeriksa Terjemahan XLIFF dan PO",
+        description:
+          "Periksa file XLIFF dan PO gettext untuk menemukan placeholder yang hilang, tag yang hilang atau berlebih, dan teks yang belum diterjemahkan. Ekspor laporan CSV tanpa mengunggah file.",
+      },
+      it: {
+        name: "Controllo traduzioni XLIFF e PO",
+        description:
+          "Controlla i file XLIFF e gettext PO per individuare segnaposto mancanti, tag mancanti o in più e stringhe non tradotte. Esporta un report CSV senza caricare i file online.",
+      },
+      ja: {
+        name: "XLIFF / PO 翻訳チェック",
+        description:
+          "XLIFF や gettext PO ファイルのプレースホルダーの抜け、タグの過不足、未翻訳の文字列を検出します。ファイルのアップロードなしでチェック結果を CSV に出力できます。",
+      },
+      ko: {
+        name: "XLIFF / PO 번역 검사기",
+        description:
+          "XLIFF와 gettext PO 파일에서 누락된 자리 표시자, 누락되거나 추가된 태그, 미번역 문자열을 찾아보세요. 파일을 업로드하지 않고 검사 결과를 CSV로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penyemak Terjemahan XLIFF dan PO",
+        description:
+          "Semak fail XLIFF dan PO gettext untuk mencari ruang letak yang hilang, tag yang hilang atau berlebihan dan rentetan yang belum diterjemahkan. Eksport laporan CSV tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "XLIFF- en PO-vertalingscontrole",
+        description:
+          "Controleer XLIFF- en gettext PO-bestanden op ontbrekende plaatshouders, ontbrekende of extra tags en onvertaalde tekst. Exporteer een CSV-rapport zonder je bestanden te uploaden.",
+      },
+      no: {
+        name: "Kontroll av XLIFF- og PO-oversettelser",
+        description:
+          "Sjekk XLIFF- og gettext PO-filer for manglende plassholdere, manglende eller ekstra tagger og uoversatte strenger. Eksporter en CSV-rapport uten å laste opp filene.",
+      },
+      pl: {
+        name: "Sprawdzanie tłumaczeń XLIFF i PO",
+        description:
+          "Sprawdź pliki XLIFF i gettext PO pod kątem brakujących symboli zastępczych, brakujących lub nadmiarowych znaczników i nieprzetłumaczonych tekstów. Wyeksportuj raport CSV bez przesyłania plików na serwer.",
+      },
+      pt: {
+        name: "Verificador de traduções XLIFF e PO",
+        description:
+          "Verifique arquivos XLIFF e gettext PO em busca de marcadores de posição ausentes, tags ausentes ou extras e textos sem tradução. Exporte um relatório em CSV sem enviar seus arquivos.",
+      },
+      ru: {
+        name: "Проверка переводов XLIFF и PO",
+        description:
+          "Проверьте файлы XLIFF и gettext PO на пропущенные плейсхолдеры, пропущенные или лишние теги и непереведённые строки. Скачайте отчёт CSV без загрузки файлов на сервер.",
+      },
+      sv: {
+        name: "Kontroll av XLIFF- och PO-översättningar",
+        description:
+          "Kontrollera XLIFF- och gettext PO-filer efter saknade platshållare, saknade eller extra taggar och oöversatta strängar. Exportera en CSV-rapport utan att ladda upp filerna.",
+      },
+      th: {
+        name: "เครื่องมือตรวจสอบคำแปล XLIFF และ PO",
+        description:
+          "ตรวจไฟล์ XLIFF และ PO ของ gettext เพื่อหาตัวยึดตำแหน่งที่หายไป แท็กที่หายไปหรือเกินมา และข้อความที่ยังไม่ได้แปล ส่งออกรายงาน CSV ได้โดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "XLIFF ve PO Çeviri Denetleyicisi",
+        description:
+          "XLIFF ve gettext PO dosyalarında eksik yer tutucuları, eksik veya fazladan etiketleri ve çevrilmemiş dizeleri bulun. Dosyalarınızı yüklemeden CSV raporu indirin.",
+      },
+      vi: {
+        name: "Trình kiểm tra bản dịch XLIFF và PO",
+        description:
+          "Kiểm tra tệp XLIFF và PO của gettext để tìm phần giữ chỗ bị thiếu, thẻ bị thiếu hoặc thừa và chuỗi chưa dịch. Xuất báo cáo CSV ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "XLIFF / PO 翻译检查工具",
+        description:
+          "检查 XLIFF 和 gettext PO 文件中缺失的占位符、缺失或多余的标签和未翻译的内容。无需上传文件即可导出 CSV 报告。",
+      },
+      "zh-TW": {
+        name: "XLIFF / PO 翻譯檢查工具",
+        description:
+          "檢查 XLIFF 和 gettext PO 檔案中的佔位符遺漏、標籤缺漏或多出，以及未翻譯的字串。直接在瀏覽器匯出 CSV 報告。",
+      },
+    },
+    relatedGroups: ["localization-files"],
+    relatedTools: ["text-diff", "xml-schema-validator"],
   },
   "xls-to-xlsx-converter": {
     slug: "xls-to-xlsx-converter",

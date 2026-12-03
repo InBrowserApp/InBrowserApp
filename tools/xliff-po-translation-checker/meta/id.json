@@ -1,0 +1,4 @@
+{
+  "name": "Pemeriksa Terjemahan XLIFF dan PO",
+  "description": "Periksa file XLIFF dan PO gettext untuk menemukan placeholder yang hilang, tag yang hilang atau berlebih, dan teks yang belum diterjemahkan. Ekspor laporan CSV tanpa mengunggah file."
+}

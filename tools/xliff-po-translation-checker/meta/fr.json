@@ -1,0 +1,4 @@
+{
+  "name": "Contrôle des traductions XLIFF et PO",
+  "description": "Repérez les variables manquantes, les balises manquantes ou en trop et les chaînes non traduites dans vos fichiers XLIFF et PO gettext. Exportez un rapport CSV directement dans le navigateur."
+}

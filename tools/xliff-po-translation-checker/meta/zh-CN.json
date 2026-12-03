@@ -1,0 +1,4 @@
+{
+  "name": "XLIFF / PO 翻译检查工具",
+  "description": "检查 XLIFF 和 gettext PO 文件中缺失的占位符、缺失或多余的标签和未翻译的内容。无需上传文件即可导出 CSV 报告。"
+}

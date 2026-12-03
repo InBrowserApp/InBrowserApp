@@ -3848,6 +3848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xiangqi-board-editor",
   },
   {
+    category: "developer",
+    name: "בודק תרגומים ל־XLIFF ול־PO",
+    slug: "xliff-po-translation-checker",
+  },
+  {
     category: "spreadsheet",
     name: "ממיר XLS ל-XLSX",
     slug: "xls-to-xlsx-converter",

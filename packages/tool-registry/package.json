@@ -776,6 +776,7 @@
     "@tool/wps-viewer": "workspace:*",
     "@tool/x509-certificate-chain-analyzer": "workspace:*",
     "@tool/xiangqi-board-editor": "workspace:*",
+    "@tool/xliff-po-translation-checker": "workspace:*",
     "@tool/xls-to-xlsx-converter": "workspace:*",
     "@tool/xlsx-to-ods-converter": "workspace:*",
     "@tool/xlsx-viewer": "workspace:*",

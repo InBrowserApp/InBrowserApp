@@ -1,0 +1,4 @@
+{
+  "name": "XLIFF- en PO-vertalingscontrole",
+  "description": "Controleer XLIFF- en gettext PO-bestanden op ontbrekende plaatshouders, ontbrekende of extra tags en onvertaalde tekst. Exporteer een CSV-rapport zonder je bestanden te uploaden."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Trình kiểm tra bản dịch XLIFF và PO",
+  "description": "Kiểm tra tệp XLIFF và PO của gettext để tìm phần giữ chỗ bị thiếu, thẻ bị thiếu hoặc thừa và chuỗi chưa dịch. Xuất báo cáo CSV ngay trong trình duyệt."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "XLIFF ve PO Çeviri Denetleyicisi",
+  "description": "XLIFF ve gettext PO dosyalarında eksik yer tutucuları, eksik veya fazladan etiketleri ve çevrilmemiş dizeleri bulun. Dosyalarınızı yüklemeden CSV raporu indirin."
+}

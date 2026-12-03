@@ -1,0 +1,4 @@
+{
+  "name": "Controllo traduzioni XLIFF e PO",
+  "description": "Controlla i file XLIFF e gettext PO per individuare segnaposto mancanti, tag mancanti o in più e stringhe non tradotte. Esporta un report CSV senza caricare i file online."
+}
