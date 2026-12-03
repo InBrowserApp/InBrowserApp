@@ -853,6 +853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "geo",
+    name: "Profil d’altitude d’un MNT",
+    slug: "dem-elevation-profile",
+  },
+  {
     category: "diagram",
     name: "Éditeur d’arbres de dépendances",
     slug: "dependency-tree-editor",

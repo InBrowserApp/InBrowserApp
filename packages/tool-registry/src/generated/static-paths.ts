@@ -15642,6 +15642,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dem-elevation-profile",
+    language: "ar",
+  },
+  {
+    slug: "dem-elevation-profile",
+    language: "de",
+  },
+  {
+    slug: "dem-elevation-profile",
+    language: "en",
+  },
+  {
+    slug: "dem-elevation-profile",
+    language: "es",
+  },
+  {
+    slug: "dem-elevation-profile",
+    language: "fr",
+  },
+  {
+    slug: "dem-elevation-profile",
+    language: "he",
+  },
+  {
+    slug: "dem-elevation-profile",
+    language: "hi",
+  },
+  {
+    slug: "dem-elevation-profile",
+    language: "id",
+  },
+  {
+    slug: "dem-elevation-profile",
+    language: "it",
+  },
+  {
+    slug: "dem-elevation-profile",
+    language: "ja",
+  },
+  {
+    slug: "dem-elevation-profile",
+    language: "ko",
+  },
+  {
+    slug: "dem-elevation-profile",
+    language: "ms",
+  },
+  {
+    slug: "dem-elevation-profile",
+    language: "nl",
+  },
+  {
+    slug: "dem-elevation-profile",
+    language: "no",
+  },
+  {
+    slug: "dem-elevation-profile",
+    language: "pl",
+  },
+  {
+    slug: "dem-elevation-profile",
+    language: "pt",
+  },
+  {
+    slug: "dem-elevation-profile",
+    language: "ru",
+  },
+  {
+    slug: "dem-elevation-profile",
+    language: "sv",
+  },
+  {
+    slug: "dem-elevation-profile",
+    language: "th",
+  },
+  {
+    slug: "dem-elevation-profile",
+    language: "tr",
+  },
+  {
+    slug: "dem-elevation-profile",
+    language: "vi",
+  },
+  {
+    slug: "dem-elevation-profile",
+    language: "zh-CN",
+  },
+  {
+    slug: "dem-elevation-profile",
+    language: "zh-TW",
+  },
+  {
     slug: "dependency-tree-editor",
     language: "ar",
   },

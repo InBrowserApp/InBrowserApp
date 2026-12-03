@@ -1,0 +1,4 @@
+{
+  "name": "Perfil de elevação de um MDE",
+  "description": "Abra um modelo digital de elevação em GeoTIFF e trace uma linha para visualizar a elevação em função da distância. Exporte as amostras em CSV ou baixe o perfil em SVG para usar em um relatório."
+}

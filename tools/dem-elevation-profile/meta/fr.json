@@ -1,0 +1,4 @@
+{
+  "name": "Profil d’altitude d’un MNT",
+  "description": "Ouvrez un modèle numérique de terrain au format GeoTIFF et tracez une ligne pour visualiser l’altitude en fonction de la distance. Exportez les échantillons en CSV ou téléchargez le profil en SVG pour un rapport."
+}

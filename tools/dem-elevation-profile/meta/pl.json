@@ -1,0 +1,4 @@
+{
+  "name": "Profil wysokościowy z modelu DEM",
+  "description": "Otwórz numeryczny model terenu w formacie GeoTIFF i narysuj linię, aby zobaczyć wykres wysokości wzdłuż tej linii. Wyeksportuj próbki do CSV lub pobierz profil w formacie SVG do raportu."
+}

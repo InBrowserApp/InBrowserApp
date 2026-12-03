@@ -853,6 +853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "geo",
+    name: "DEM 고도 프로파일",
+    slug: "dem-elevation-profile",
+  },
+  {
     category: "diagram",
     name: "의존 구문 트리 편집기",
     slug: "dependency-tree-editor",

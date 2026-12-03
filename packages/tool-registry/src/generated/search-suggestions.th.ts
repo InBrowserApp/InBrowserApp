@@ -853,6 +853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "geo",
+    name: "หน้าตัดระดับความสูงจาก DEM",
+    slug: "dem-elevation-profile",
+  },
+  {
     category: "diagram",
     name: "เครื่องมือแก้ไขแผนภูมิต้นไม้พึ่งพา",
     slug: "dependency-tree-editor",

@@ -1,0 +1,4 @@
+{
+  "name": "Hoogteprofiel uit een DEM",
+  "description": "Open een digitaal hoogtemodel in GeoTIFF-formaat en teken een lijn om de hoogte tegen de afstand uit te zetten. Exporteer de meetwaarden als CSV of download het profiel als SVG voor een rapport."
+}

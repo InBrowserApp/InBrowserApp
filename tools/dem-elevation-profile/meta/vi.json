@@ -1,0 +1,4 @@
+{
+  "name": "Mặt cắt cao độ từ DEM",
+  "description": "Mở mô hình số độ cao GeoTIFF và vẽ một đường để biểu diễn cao độ theo khoảng cách. Xuất các mẫu dưới dạng CSV hoặc tải mặt cắt SVG để đưa vào báo cáo."
+}

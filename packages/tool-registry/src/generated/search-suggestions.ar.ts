@@ -853,6 +853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "geo",
+    name: "منحنى الارتفاع من نموذج DEM",
+    slug: "dem-elevation-profile",
+  },
+  {
     category: "diagram",
     name: "محرّر أشجار الاعتماد النحوي",
     slug: "dependency-tree-editor",

@@ -1,0 +1,4 @@
+{
+  "name": "Profil Elevasi DEM",
+  "description": "Buka model elevasi digital GeoTIFF dan gambar garis untuk melihat elevasi menurut jarak. Ekspor hasil sampel ke CSV atau unduh grafik profil dalam format SVG untuk laporan."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Profil Ketinggian DEM",
+  "description": "Buka model ketinggian digital GeoTIFF dan lukis garisan untuk memplot ketinggian mengikut jarak. Eksport sampel sebagai CSV atau muat turun profil sebagai SVG untuk laporan."
+}
