@@ -1,0 +1,4 @@
+{
+  "name": "NIfTI Görüntüleyici",
+  "description": "NIfTI-1 ve NIfTI-2 .nii ve .nii.gz hacimlerini tarayıcınızda açın. Aksiyel, koronal ve sagittal kesitleri inceleyin; boyutları ve voksel aralığını kontrol edin."
+}

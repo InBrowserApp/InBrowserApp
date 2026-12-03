@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse NIfTI",
+  "description": "Ouvrez des volumes NIfTI-1 et NIfTI-2 .nii ou .nii.gz dans votre navigateur. Parcourez les coupes axiales, coronales et sagittales et vérifiez les dimensions et l’espacement des voxels."
+}

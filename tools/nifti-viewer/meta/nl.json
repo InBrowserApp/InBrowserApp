@@ -1,0 +1,4 @@
+{
+  "name": "NIfTI-viewer",
+  "description": "Open NIfTI-1- en NIfTI-2-volumes in .nii- of .nii.gz-formaat in je browser. Blader door axiale, coronale en sagittale doorsneden en bekijk de dimensies en voxelafstand."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Visor NIfTI",
+  "description": "Abre volúmenes NIfTI-1 y NIfTI-2 .nii o .nii.gz en el navegador. Recorre cortes axiales, coronales y sagitales y consulta las dimensiones y el espaciado entre vóxeles."
+}

@@ -2573,6 +2573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nft-metadata-viewer",
   },
   {
+    category: "image",
+    name: "מציג NIfTI",
+    slug: "nifti-viewer",
+  },
+  {
     category: "geo",
     name: "ממיר NMEA ל־GPX",
     slug: "nmea-to-gpx-converter",

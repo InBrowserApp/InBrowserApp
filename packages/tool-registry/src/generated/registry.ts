@@ -67538,6 +67538,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["nft-metadata-batch-checker", "ipfs-downloader"],
   },
   {
+    slug: "nifti-viewer",
+    category: "image",
+    icon: "scan-line",
+    tags: [
+      "nifti",
+      "nii",
+      "nii.gz",
+      "mri",
+      "neuroimaging",
+      "volume",
+      "voxel",
+      "axial",
+    ],
+    locales: {
+      ar: {
+        name: "عارض NIfTI",
+        description:
+          "افتح حجوم NIfTI-1 وNIfTI-2 بامتداد .nii و.nii.gz في متصفحك. تصفح الشرائح المحورية والإكليلية والسهمية، وتحقق من الأبعاد والتباعد بين الفوكسلات.",
+      },
+      de: {
+        name: "NIfTI-Betrachter",
+        description:
+          "Öffne NIfTI-1- und NIfTI-2-Volumen als .nii- oder .nii.gz-Datei im Browser. Betrachte axiale, koronale und sagittale Schichten und prüfe Dimensionen und Voxelabstände.",
+      },
+      en: {
+        name: "NIfTI Viewer",
+        description:
+          "Open NIfTI-1 and NIfTI-2 .nii and .nii.gz volumes in your browser. Browse axial, coronal, and sagittal slices and check dimensions and voxel spacing.",
+      },
+      es: {
+        name: "Visor NIfTI",
+        description:
+          "Abre volúmenes NIfTI-1 y NIfTI-2 .nii o .nii.gz en el navegador. Recorre cortes axiales, coronales y sagitales y consulta las dimensiones y el espaciado entre vóxeles.",
+      },
+      fr: {
+        name: "Visionneuse NIfTI",
+        description:
+          "Ouvrez des volumes NIfTI-1 et NIfTI-2 .nii ou .nii.gz dans votre navigateur. Parcourez les coupes axiales, coronales et sagittales et vérifiez les dimensions et l’espacement des voxels.",
+      },
+      he: {
+        name: "מציג NIfTI",
+        description:
+          "פתיחת נפחי NIfTI-1 ו־NIfTI-2 מסוג ‎.nii ו־‎.nii.gz בדפדפן. עיון בחתכים אקסיאליים, קורונליים וסגיטליים ובדיקת ממדים ומרווחי ווקסלים.",
+      },
+      hi: {
+        name: "NIfTI व्यूअर",
+        description:
+          "अपने ब्राउज़र में NIfTI-1 और NIfTI-2 के .nii और .nii.gz वॉल्यूम खोलें। एक्सियल, कोरोनल और सैजिटल स्लाइस देखें तथा आयाम और वॉक्सेल के बीच की दूरी जाँचें।",
+      },
+      id: {
+        name: "Penampil NIfTI",
+        description:
+          "Buka volume NIfTI-1 dan NIfTI-2 .nii dan .nii.gz di browser. Telusuri irisan aksial, koronal, dan sagital serta periksa dimensi dan jarak antarvoksel.",
+      },
+      it: {
+        name: "Visualizzatore NIfTI",
+        description:
+          "Apri nel browser volumi NIfTI-1 e NIfTI-2 .nii o .nii.gz. Scorri le sezioni assiali, coronali e sagittali e controlla dimensioni e spaziatura dei voxel.",
+      },
+      ja: {
+        name: "NIfTI ビューアー",
+        description:
+          "NIfTI-1 と NIfTI-2 の .nii および .nii.gz ボリュームをブラウザーで開きます。横断・冠状断・矢状断のスライスを表示し、次元とボクセル間隔を確認できます。",
+      },
+      ko: {
+        name: "NIfTI 뷰어",
+        description:
+          "브라우저에서 NIfTI-1 및 NIfTI-2 .nii와 .nii.gz 볼륨을 엽니다. 축상면, 관상면, 시상면 슬라이스를 살펴보고 차원과 복셀 간격을 확인하세요.",
+      },
+      ms: {
+        name: "Pemapar NIfTI",
+        description:
+          "Buka volum NIfTI-1 dan NIfTI-2 .nii dan .nii.gz dalam pelayar. Lihat hirisan aksial, koronal dan sagital serta semak dimensi dan jarak antara voksel.",
+      },
+      nl: {
+        name: "NIfTI-viewer",
+        description:
+          "Open NIfTI-1- en NIfTI-2-volumes in .nii- of .nii.gz-formaat in je browser. Blader door axiale, coronale en sagittale doorsneden en bekijk de dimensies en voxelafstand.",
+      },
+      no: {
+        name: "NIfTI-viser",
+        description:
+          "Åpne NIfTI-1- og NIfTI-2-volumer i .nii- eller .nii.gz-format i nettleseren. Bla gjennom aksiale, koronale og sagittale snitt, og se dimensjoner og vokselavstand.",
+      },
+      pl: {
+        name: "Przeglądarka NIfTI",
+        description:
+          "Otwieraj woluminy NIfTI-1 i NIfTI-2 w plikach .nii i .nii.gz w przeglądarce. Przeglądaj przekroje osiowe, czołowe i strzałkowe oraz sprawdzaj wymiary i odstępy między wokselami.",
+      },
+      pt: {
+        name: "Visualizador NIfTI",
+        description:
+          "Abra volumes NIfTI-1 e NIfTI-2 .nii ou .nii.gz no navegador. Percorra cortes axiais, coronais e sagitais e confira as dimensões e o espaçamento entre voxels.",
+      },
+      ru: {
+        name: "Просмотр NIfTI",
+        description:
+          "Открывайте объёмы NIfTI-1 и NIfTI-2 в файлах .nii и .nii.gz в браузере. Просматривайте аксиальные, корональные и сагиттальные срезы, проверяйте размеры и расстояния между вокселами.",
+      },
+      sv: {
+        name: "NIfTI-visare",
+        description:
+          "Öppna NIfTI-1- och NIfTI-2-volymer i .nii- och .nii.gz-filer i webbläsaren. Bläddra bland axiala, koronala och sagittala snitt och kontrollera dimensioner och voxelavstånd.",
+      },
+      th: {
+        name: "โปรแกรมดู NIfTI",
+        description:
+          "เปิดข้อมูลปริมาตร NIfTI-1 และ NIfTI-2 ชนิด .nii และ .nii.gz ในเบราว์เซอร์ เลื่อนดูภาพตัดขวางแนว axial, coronal และ sagittal พร้อมตรวจสอบมิติและระยะห่างระหว่างวอกเซล",
+      },
+      tr: {
+        name: "NIfTI Görüntüleyici",
+        description:
+          "NIfTI-1 ve NIfTI-2 .nii ve .nii.gz hacimlerini tarayıcınızda açın. Aksiyel, koronal ve sagittal kesitleri inceleyin; boyutları ve voksel aralığını kontrol edin.",
+      },
+      vi: {
+        name: "Trình xem NIfTI",
+        description:
+          "Mở khối dữ liệu NIfTI-1 và NIfTI-2 dạng .nii và .nii.gz trong trình duyệt. Duyệt lát cắt axial, coronal, sagittal và kiểm tra kích thước cùng khoảng cách voxel.",
+      },
+      "zh-CN": {
+        name: "NIfTI 查看器",
+        description:
+          "在浏览器中打开 NIfTI-1 和 NIfTI-2 的 .nii 与 .nii.gz 三维数据。浏览轴位、冠状位和矢状位切片，查看维度和体素间距。",
+      },
+      "zh-TW": {
+        name: "NIfTI 檢視器",
+        description:
+          "在瀏覽器中開啟 NIfTI-1 和 NIfTI-2 的 .nii 與 .nii.gz 三維資料。瀏覽軸向、冠狀和矢狀切片，並查看維度與體素間距。",
+      },
+    },
+    relatedGroups: ["medical-image-inspection"],
+    relatedTools: ["dicom-viewer", "fits-viewer"],
+  },
+  {
     slug: "nmea-to-gpx-converter",
     category: "geo",
     icon: "route",
@@ -177572,6 +177706,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["nft-metadata"],
     relatedTools: ["nft-metadata-batch-checker", "ipfs-downloader"],
+  },
+  "nifti-viewer": {
+    slug: "nifti-viewer",
+    category: "image",
+    icon: "scan-line",
+    tags: [
+      "nifti",
+      "nii",
+      "nii.gz",
+      "mri",
+      "neuroimaging",
+      "volume",
+      "voxel",
+      "axial",
+    ],
+    locales: {
+      ar: {
+        name: "عارض NIfTI",
+        description:
+          "افتح حجوم NIfTI-1 وNIfTI-2 بامتداد .nii و.nii.gz في متصفحك. تصفح الشرائح المحورية والإكليلية والسهمية، وتحقق من الأبعاد والتباعد بين الفوكسلات.",
+      },
+      de: {
+        name: "NIfTI-Betrachter",
+        description:
+          "Öffne NIfTI-1- und NIfTI-2-Volumen als .nii- oder .nii.gz-Datei im Browser. Betrachte axiale, koronale und sagittale Schichten und prüfe Dimensionen und Voxelabstände.",
+      },
+      en: {
+        name: "NIfTI Viewer",
+        description:
+          "Open NIfTI-1 and NIfTI-2 .nii and .nii.gz volumes in your browser. Browse axial, coronal, and sagittal slices and check dimensions and voxel spacing.",
+      },
+      es: {
+        name: "Visor NIfTI",
+        description:
+          "Abre volúmenes NIfTI-1 y NIfTI-2 .nii o .nii.gz en el navegador. Recorre cortes axiales, coronales y sagitales y consulta las dimensiones y el espaciado entre vóxeles.",
+      },
+      fr: {
+        name: "Visionneuse NIfTI",
+        description:
+          "Ouvrez des volumes NIfTI-1 et NIfTI-2 .nii ou .nii.gz dans votre navigateur. Parcourez les coupes axiales, coronales et sagittales et vérifiez les dimensions et l’espacement des voxels.",
+      },
+      he: {
+        name: "מציג NIfTI",
+        description:
+          "פתיחת נפחי NIfTI-1 ו־NIfTI-2 מסוג ‎.nii ו־‎.nii.gz בדפדפן. עיון בחתכים אקסיאליים, קורונליים וסגיטליים ובדיקת ממדים ומרווחי ווקסלים.",
+      },
+      hi: {
+        name: "NIfTI व्यूअर",
+        description:
+          "अपने ब्राउज़र में NIfTI-1 और NIfTI-2 के .nii और .nii.gz वॉल्यूम खोलें। एक्सियल, कोरोनल और सैजिटल स्लाइस देखें तथा आयाम और वॉक्सेल के बीच की दूरी जाँचें।",
+      },
+      id: {
+        name: "Penampil NIfTI",
+        description:
+          "Buka volume NIfTI-1 dan NIfTI-2 .nii dan .nii.gz di browser. Telusuri irisan aksial, koronal, dan sagital serta periksa dimensi dan jarak antarvoksel.",
+      },
+      it: {
+        name: "Visualizzatore NIfTI",
+        description:
+          "Apri nel browser volumi NIfTI-1 e NIfTI-2 .nii o .nii.gz. Scorri le sezioni assiali, coronali e sagittali e controlla dimensioni e spaziatura dei voxel.",
+      },
+      ja: {
+        name: "NIfTI ビューアー",
+        description:
+          "NIfTI-1 と NIfTI-2 の .nii および .nii.gz ボリュームをブラウザーで開きます。横断・冠状断・矢状断のスライスを表示し、次元とボクセル間隔を確認できます。",
+      },
+      ko: {
+        name: "NIfTI 뷰어",
+        description:
+          "브라우저에서 NIfTI-1 및 NIfTI-2 .nii와 .nii.gz 볼륨을 엽니다. 축상면, 관상면, 시상면 슬라이스를 살펴보고 차원과 복셀 간격을 확인하세요.",
+      },
+      ms: {
+        name: "Pemapar NIfTI",
+        description:
+          "Buka volum NIfTI-1 dan NIfTI-2 .nii dan .nii.gz dalam pelayar. Lihat hirisan aksial, koronal dan sagital serta semak dimensi dan jarak antara voksel.",
+      },
+      nl: {
+        name: "NIfTI-viewer",
+        description:
+          "Open NIfTI-1- en NIfTI-2-volumes in .nii- of .nii.gz-formaat in je browser. Blader door axiale, coronale en sagittale doorsneden en bekijk de dimensies en voxelafstand.",
+      },
+      no: {
+        name: "NIfTI-viser",
+        description:
+          "Åpne NIfTI-1- og NIfTI-2-volumer i .nii- eller .nii.gz-format i nettleseren. Bla gjennom aksiale, koronale og sagittale snitt, og se dimensjoner og vokselavstand.",
+      },
+      pl: {
+        name: "Przeglądarka NIfTI",
+        description:
+          "Otwieraj woluminy NIfTI-1 i NIfTI-2 w plikach .nii i .nii.gz w przeglądarce. Przeglądaj przekroje osiowe, czołowe i strzałkowe oraz sprawdzaj wymiary i odstępy między wokselami.",
+      },
+      pt: {
+        name: "Visualizador NIfTI",
+        description:
+          "Abra volumes NIfTI-1 e NIfTI-2 .nii ou .nii.gz no navegador. Percorra cortes axiais, coronais e sagitais e confira as dimensões e o espaçamento entre voxels.",
+      },
+      ru: {
+        name: "Просмотр NIfTI",
+        description:
+          "Открывайте объёмы NIfTI-1 и NIfTI-2 в файлах .nii и .nii.gz в браузере. Просматривайте аксиальные, корональные и сагиттальные срезы, проверяйте размеры и расстояния между вокселами.",
+      },
+      sv: {
+        name: "NIfTI-visare",
+        description:
+          "Öppna NIfTI-1- och NIfTI-2-volymer i .nii- och .nii.gz-filer i webbläsaren. Bläddra bland axiala, koronala och sagittala snitt och kontrollera dimensioner och voxelavstånd.",
+      },
+      th: {
+        name: "โปรแกรมดู NIfTI",
+        description:
+          "เปิดข้อมูลปริมาตร NIfTI-1 และ NIfTI-2 ชนิด .nii และ .nii.gz ในเบราว์เซอร์ เลื่อนดูภาพตัดขวางแนว axial, coronal และ sagittal พร้อมตรวจสอบมิติและระยะห่างระหว่างวอกเซล",
+      },
+      tr: {
+        name: "NIfTI Görüntüleyici",
+        description:
+          "NIfTI-1 ve NIfTI-2 .nii ve .nii.gz hacimlerini tarayıcınızda açın. Aksiyel, koronal ve sagittal kesitleri inceleyin; boyutları ve voksel aralığını kontrol edin.",
+      },
+      vi: {
+        name: "Trình xem NIfTI",
+        description:
+          "Mở khối dữ liệu NIfTI-1 và NIfTI-2 dạng .nii và .nii.gz trong trình duyệt. Duyệt lát cắt axial, coronal, sagittal và kiểm tra kích thước cùng khoảng cách voxel.",
+      },
+      "zh-CN": {
+        name: "NIfTI 查看器",
+        description:
+          "在浏览器中打开 NIfTI-1 和 NIfTI-2 的 .nii 与 .nii.gz 三维数据。浏览轴位、冠状位和矢状位切片，查看维度和体素间距。",
+      },
+      "zh-TW": {
+        name: "NIfTI 檢視器",
+        description:
+          "在瀏覽器中開啟 NIfTI-1 和 NIfTI-2 的 .nii 與 .nii.gz 三維資料。瀏覽軸向、冠狀和矢狀切片，並查看維度與體素間距。",
+      },
+    },
+    relatedGroups: ["medical-image-inspection"],
+    relatedTools: ["dicom-viewer", "fits-viewer"],
   },
   "nmea-to-gpx-converter": {
     slug: "nmea-to-gpx-converter",

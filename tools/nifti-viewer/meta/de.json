@@ -1,0 +1,4 @@
+{
+  "name": "NIfTI-Betrachter",
+  "description": "Öffne NIfTI-1- und NIfTI-2-Volumen als .nii- oder .nii.gz-Datei im Browser. Betrachte axiale, koronale und sagittale Schichten und prüfe Dimensionen und Voxelabstände."
+}
