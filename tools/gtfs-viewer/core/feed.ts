@@ -33,7 +33,7 @@ export type Trip = {
 }
 
 type Stop = { name: string; position?: Position }
-export type StopTime = {
+type StopTime = {
   id: string
   sequence: string
   arrival: string
