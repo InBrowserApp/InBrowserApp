@@ -433,6 +433,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "browser-media-codec-test",
   },
   {
+    category: "image",
+    name: "Toplu Barkod ve QR Kod Etiketi Oluşturucu",
+    slug: "bulk-barcode-label-generator",
+  },
+  {
     category: "time",
     name: "İş Günü Hesaplayıcı",
     slug: "business-days-calculator",

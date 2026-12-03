@@ -433,6 +433,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "browser-media-codec-test",
   },
   {
+    category: "image",
+    name: "Etichette con codici a barre e QR in serie",
+    slug: "bulk-barcode-label-generator",
+  },
+  {
     category: "time",
     name: "Calcolatore di giorni lavorativi",
     slug: "business-days-calculator",

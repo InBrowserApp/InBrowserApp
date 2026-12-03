@@ -7914,6 +7914,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bulk-barcode-label-generator",
+    language: "ar",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "de",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "en",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "es",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "fr",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "he",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "hi",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "id",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "it",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "ja",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "ko",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "ms",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "nl",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "no",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "pl",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "pt",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "ru",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "sv",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "th",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "tr",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "vi",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "business-days-calculator",
     language: "ar",
   },

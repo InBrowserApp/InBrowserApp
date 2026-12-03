@@ -433,6 +433,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "browser-media-codec-test",
   },
   {
+    category: "image",
+    name: "יצירת מדבקות ברקוד ו־QR בכמות גדולה",
+    slug: "bulk-barcode-label-generator",
+  },
+  {
     category: "time",
     name: "מחשבון ימי עבודה",
     slug: "business-days-calculator",

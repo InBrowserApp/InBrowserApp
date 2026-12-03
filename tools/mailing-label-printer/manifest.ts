@@ -3,6 +3,7 @@ import { defineTool } from "@workspace/tool-sdk"
 export const tool = defineTool({
   category: "misc",
   relatedTools: [
+    "bulk-barcode-label-generator",
     "printer-test-page-generator",
     "invoice-receipt-generator",
     "csv-editor",

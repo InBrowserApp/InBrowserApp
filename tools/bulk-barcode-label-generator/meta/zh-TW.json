@@ -1,0 +1,4 @@
+{
+  "name": "條碼與 QR Code 標籤批次產生器",
+  "description": "匯入 CSV，批次產生條碼和 QR Code 標籤。選擇 SKU、資產編號或票號所在的欄位，預覽整張 Avery 標籤紙，再列印或另存為 PDF。"
+}

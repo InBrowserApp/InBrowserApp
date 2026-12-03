@@ -433,6 +433,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "browser-media-codec-test",
   },
   {
+    category: "image",
+    name: "Barcode- en QR-code-etiketten in bulk maken",
+    slug: "bulk-barcode-label-generator",
+  },
+  {
     category: "time",
     name: "Werkdagen-rekenmachine",
     slug: "business-days-calculator",

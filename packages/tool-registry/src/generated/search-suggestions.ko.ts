@@ -433,6 +433,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "browser-media-codec-test",
   },
   {
+    category: "image",
+    name: "바코드·QR 코드 라벨 일괄 만들기",
+    slug: "bulk-barcode-label-generator",
+  },
+  {
     category: "time",
     name: "영업일 계산기",
     slug: "business-days-calculator",
