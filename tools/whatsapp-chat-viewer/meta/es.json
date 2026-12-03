@@ -1,0 +1,4 @@
+{
+  "name": "Visor de chats de WhatsApp",
+  "description": "Abre chats exportados de WhatsApp (.txt o .zip), busca mensajes por palabra clave, remitente o fecha e imprime los resultados o guárdalos como PDF. Los archivos se quedan en tu dispositivo."
+}

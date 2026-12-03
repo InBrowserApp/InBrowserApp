@@ -1,0 +1,4 @@
+{
+  "name": "WhatsApp 聊天记录查看器",
+  "description": "打开 WhatsApp 聊天记录导出文件（.txt 或 .zip），按关键词、发送者或日期搜索消息，然后打印结果或保存为 PDF。文件始终保留在你的设备上。"
+}

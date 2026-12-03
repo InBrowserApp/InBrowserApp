@@ -67162,6 +67162,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "whatsapp-chat-viewer",
+    language: "ar",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "de",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "en",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "es",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "fr",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "he",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "hi",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "id",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "it",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "ja",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "ko",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "ms",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "nl",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "no",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "pl",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "pt",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "ru",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "sv",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "th",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "tr",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "vi",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "whirlpool-hash-text-or-file",
     language: "ar",
   },
