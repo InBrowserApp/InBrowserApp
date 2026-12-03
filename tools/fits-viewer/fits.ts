@@ -163,7 +163,7 @@ function pixelReader({ bitpix, blank, scale, zero }: ImageLayout) {
       return value === blank ? Number.NaN : Number(value * multiplier + shift)
     }
   }
-  const read =
+  const read: (this: DataView, offset: number) => number | bigint =
     bitpix === 8
       ? DataView.prototype.getUint8
       : bitpix === 16
