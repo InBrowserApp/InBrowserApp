@@ -1,0 +1,4 @@
+{
+  "name": "NetCDF Classic Viewer",
+  "description": "Otwieraj pliki NetCDF Classic .nc w przeglądarce. Przeglądaj zmienne, wymiary i atrybuty CDF-1 oraz CDF-2, a także pierwsze zapisane wartości."
+}

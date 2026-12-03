@@ -1,0 +1,4 @@
+{
+  "name": "NetCDF Classic 檢視器",
+  "description": "在瀏覽器中開啟 NetCDF Classic .nc 檔案。查看 CDF-1 和 CDF-2 的變數、維度及屬性，並預覽開頭儲存的值。"
+}

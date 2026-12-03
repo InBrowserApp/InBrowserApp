@@ -2548,6 +2548,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "developer",
+    name: "ตัวดู NetCDF Classic",
+    slug: "netcdf-classic-viewer",
+  },
+  {
     category: "document",
     name: "โปรแกรมดูไฟล์ NFO",
     slug: "nfo-viewer",

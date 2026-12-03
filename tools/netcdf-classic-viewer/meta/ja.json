@@ -1,0 +1,4 @@
+{
+  "name": "NetCDF Classic ビューアー",
+  "description": "ブラウザーで NetCDF Classic の .nc ファイルを開きます。CDF-1 と CDF-2 の変数、次元、属性を調べ、先頭に格納された値をプレビューできます。"
+}

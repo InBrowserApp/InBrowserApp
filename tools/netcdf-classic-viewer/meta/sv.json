@@ -1,0 +1,4 @@
+{
+  "name": "NetCDF Classic-visare",
+  "description": "Öppna NetCDF Classic-filer (.nc) i webbläsaren. Granska variabler, dimensioner och attribut i CDF-1 och CDF-2 och förhandsvisa de första lagrade värdena."
+}

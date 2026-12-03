@@ -46830,6 +46830,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "netcdf-classic-viewer",
+    language: "ar",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "de",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "en",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "es",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "fr",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "he",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "hi",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "id",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "it",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "ja",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "ko",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "ms",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "nl",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "no",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "pl",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "pt",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "ru",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "sv",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "th",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "tr",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "vi",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "nfo-viewer",
     language: "ar",
   },

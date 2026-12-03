@@ -353,6 +353,7 @@ catalog:
   hyparquet-writer: 0.18.1
   apache-arrow: 21.2.0
   h5wasm: 0.10.3
+  netcdfjs: 4.0.0
   flatbuffers: 25.9.23
   fzstd: 0.1.1
   lz4js: 0.2.0
@@ -529,6 +530,7 @@ patchedDependencies:
   dxf-viewer@1.0.51: patches/dxf-viewer@1.0.51.patch
   "@chestnutlabs/gcode-parser@0.24.0": patches/@chestnutlabs__gcode-parser@0.24.0.patch
   seek-bzip@2.0.0: patches/seek-bzip@2.0.0.patch
+  netcdfjs@4.0.0: patches/netcdfjs@4.0.0.patch
 
 minimumReleaseAgeExclude:
   - lint-staged@17.6.1
