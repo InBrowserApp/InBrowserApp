@@ -56,7 +56,7 @@ export function Workspace({
   const trip = trips.find((item) => item.id === tripId) ?? trips[0]
 
   return (
-    <div className="grid min-w-0 items-start gap-4 lg:grid-cols-[minmax(14rem,1fr)_minmax(0,3fr)]">
+    <div className="grid min-w-0 items-start gap-4 lg:grid-cols-[minmax(17.5rem,1fr)_minmax(0,3fr)]">
       <aside
         aria-labelledby={id + "-routes"}
         className="min-w-0 overflow-hidden rounded-xl border bg-card"
@@ -96,7 +96,7 @@ export function Workspace({
         <div
           role="group"
           aria-labelledby={id + "-routes"}
-          className="max-h-40 space-y-1 overflow-auto p-2 lg:max-h-125"
+          className="max-h-48 space-y-1 overflow-auto p-2 lg:max-h-125"
         >
           {routes.slice(0, limit).map((item) => (
             <label
