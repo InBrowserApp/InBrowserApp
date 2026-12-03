@@ -56,9 +56,10 @@ function ResultDateCard({
       </p>
       <div className="mt-3 grid gap-1">
         <p className="text-xs font-medium text-muted-foreground">{label}</p>
-        <div className="flex items-center justify-between gap-3">
+        <div className="flex flex-wrap items-center justify-between gap-2">
           <p
-            className="text-xl font-semibold tracking-tight text-foreground"
+            className="text-xl font-semibold tracking-tight whitespace-nowrap text-foreground"
+            dir="ltr"
             data-testid={testId}
           >
             {value || "—"}
@@ -67,6 +68,7 @@ function ResultDateCard({
             value={value}
             copyLabel={copyLabel}
             copiedLabel={copiedLabel}
+            size="icon-sm"
             variant="ghost"
             disabled={value.length === 0}
           />

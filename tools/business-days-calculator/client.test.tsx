@@ -182,6 +182,29 @@ describe("BusinessDaysCalculatorClient", () => {
     ).toContain("2569–2570")
   })
 
+  test.each([
+    ["2025-12-31", "2026-01-02", "1", false],
+    ["2028-01-01", "2027-12-30", "1", false],
+    ["2025-12-30", "2025-12-31", "0", false],
+    ["2025-12-30", "2026-01-02", "2", true],
+  ])(
+    "checks calendar coverage for the counted dates inside %s through %s",
+    (start, end, totalDays, showNotice) => {
+      window.localStorage.setItem(STORAGE_KEYS.thaiHolidayCalendar, "true")
+      window.localStorage.setItem(STORAGE_KEYS.includeEndpoints, "false")
+      window.localStorage.setItem(STORAGE_KEYS.startDate, start)
+      window.localStorage.setItem(STORAGE_KEYS.endDate, end)
+
+      render(<BusinessDaysCalculatorClient lang="en" messages={messages} />)
+
+      const countCard = within(screen.getByTestId("business-days-count-card"))
+      expect(countCard.getByTestId("total-days-result").textContent).toBe(
+        totalDays
+      )
+      expect(Boolean(countCard.queryByText(/extends beyond/))).toBe(showNotice)
+    }
+  )
+
   test("leaves Bangkok-specific days available as manual additions", () => {
     window.localStorage.setItem(STORAGE_KEYS.thaiHolidayCalendar, "true")
     window.localStorage.setItem(STORAGE_KEYS.startDate, "2026-10-16")

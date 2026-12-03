@@ -174,6 +174,24 @@ function BusinessDaysCalculatorClient({
     })
   }, [endDateValue, holidays, includeEndpoints, startDateValue, weekendSet])
 
+  let rangeCalendarNotice: string | undefined
+  if (
+    useThaiCalendar &&
+    countResult?.totalDays &&
+    startDateValue &&
+    endDateValue
+  ) {
+    const direction = countResult.isReversed ? -1 : 1
+    const inward = includeEndpoints ? 0 : direction
+    const countedBounds = [
+      toISODate(addDays(startDateValue, inward)),
+      toISODate(addDays(endDateValue, -inward)),
+    ]
+    if (countedBounds.some(isOutsideCalendar)) {
+      rangeCalendarNotice = calendarNotice
+    }
+  }
+
   const addDate = useMemo(() => {
     if (!baseDateValue || !hasWorkingDays) {
       return ""
@@ -252,13 +270,7 @@ function BusinessDaysCalculatorClient({
           endDate={endDate}
           includeEndpoints={includeEndpoints}
           result={countResult}
-          calendarNotice={
-            useThaiCalendar &&
-            countResult &&
-            [startDate, endDate].some(isOutsideCalendar)
-              ? calendarNotice
-              : undefined
-          }
+          calendarNotice={rangeCalendarNotice}
           onStartDateChange={setStartDate}
           onEndDateChange={setEndDate}
           onIncludeEndpointsChange={setIncludeEndpoints}
