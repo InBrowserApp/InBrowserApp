@@ -677,6 +677,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pdf-booklet-pages-per-sheet": () =>
     import("@tool/pdf-booklet-pages-per-sheet/page"),
   "pdf-bookmark-editor": () => import("@tool/pdf-bookmark-editor/page"),
+  "pdf-compatible-ai-viewer": () =>
+    import("@tool/pdf-compatible-ai-viewer/page"),
   "pdf-compressor": () => import("@tool/pdf-compressor/page"),
   "pdf-form-filler": () => import("@tool/pdf-form-filler/page"),
   "pdf-form-to-excel": () => import("@tool/pdf-form-to-excel/page"),
