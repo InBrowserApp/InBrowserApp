@@ -47,6 +47,7 @@ function TimecodeCalculator({
   const fromFrames = direction === "frames"
   const input = drafts[direction]
   const format = rate.drop > 0 ? "HH:MM:SS;FF" : "HH:MM:SS:FF"
+  const countingMode = rate.mode === "DF" ? m.dropFrame : m.nonDropFrame
 
   let result = ""
   let error = ""
@@ -117,10 +118,21 @@ function TimecodeCalculator({
 
         <div className="grid gap-x-5 gap-y-4 sm:grid-cols-2">
           <div className="min-w-0 space-y-2">
-            <Label htmlFor={`${id}-rate`}>{m.frameRate}</Label>
+            <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+              <Label htmlFor={`${id}-rate`}>{m.frameRate}</Label>
+              {rate.mode && (
+                <span
+                  id={`${id}-mode`}
+                  className="text-xs text-muted-foreground"
+                >
+                  {countingMode}
+                </span>
+              )}
+            </div>
             <div className="relative">
               <select
                 id={`${id}-rate`}
+                aria-describedby={rate.mode ? `${id}-mode` : undefined}
                 value={rate.id}
                 onChange={(event) =>
                   setRate(FRAME_RATES[event.currentTarget.selectedIndex]!)
@@ -129,9 +141,7 @@ function TimecodeCalculator({
               >
                 {FRAME_RATES.map(({ id: value, fps, mode }) => (
                   <option key={value} value={value}>
-                    {mode
-                      ? `${isolate(`${fps} fps`)} · ${mode === "DF" ? m.dropFrame : m.nonDropFrame} ${isolate(`(${mode})`)}`
-                      : `${fps} fps`}
+                    {isolate(mode ? `${fps} fps · ${mode}` : `${fps} fps`)}
                   </option>
                 ))}
               </select>

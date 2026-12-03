@@ -28,8 +28,13 @@ afterEach(() => {
 test("shows the DF result immediately and recalculates in either direction", () => {
   render(<TimecodeCalculator language="en" messages={m} />)
   expect(output().textContent).toBe("00:01:00;02")
+  expect(screen.getByText(m.dropFrame)).toBeTruthy()
   change(frameRate(), "29.97-ndf")
   expect(output().textContent).toBe("00:01:00:00")
+  expect(screen.getByText(m.nonDropFrame)).toBeTruthy()
+  change(frameRate(), "24")
+  expect(screen.queryByText(m.nonDropFrame)).toBeNull()
+  change(frameRate(), "29.97-ndf")
   forward()
   reverse()
   expect((screen.getByLabelText(m.timecode) as HTMLInputElement).value).toBe(
