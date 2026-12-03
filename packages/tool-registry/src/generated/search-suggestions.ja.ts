@@ -3168,6 +3168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sbom-diff",
   },
   {
+    category: "developer",
+    name: "SBOM ライセンスレポート",
+    slug: "sbom-license-report",
+  },
+  {
     category: "image",
     name: "科学論文用図版作成ツール",
     slug: "scientific-figure-panel-maker",

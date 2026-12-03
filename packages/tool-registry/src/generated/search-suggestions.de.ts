@@ -3168,6 +3168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sbom-diff",
   },
   {
+    category: "developer",
+    name: "SBOM-Lizenzbericht",
+    slug: "sbom-license-report",
+  },
+  {
     category: "image",
     name: "Wissenschaftliche Bildtafeln erstellen",
     slug: "scientific-figure-panel-maker",

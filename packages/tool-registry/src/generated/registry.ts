@@ -83180,6 +83180,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["json-diff-path", "list-comparer"],
   },
   {
+    slug: "sbom-license-report",
+    category: "developer",
+    icon: "list-tree",
+    tags: [
+      "sbom",
+      "software bill of materials",
+      "licenses",
+      "licence",
+      "license report",
+      "license inventory",
+      "cyclonedx",
+      "spdx",
+      "dependencies",
+      "csv",
+    ],
+    locales: {
+      ar: {
+        name: "تقرير تراخيص SBOM",
+        description:
+          "استخرج قائمة بالتراخيص من CycloneDX بصيغة JSON أو XML ومن SPDX 2.x بصيغة JSON. اجمع المكونات حسب الترخيص، واعثر على التصريحات الناقصة، وصدّر ملف CSV في متصفحك.",
+      },
+      de: {
+        name: "SBOM-Lizenzbericht",
+        description:
+          "Erstelle ein Lizenzinventar aus CycloneDX-JSON oder -XML und SPDX-2.x-JSON. Gruppiere Komponenten nach Lizenz, finde fehlende Deklarationen und exportiere eine CSV-Datei im Browser.",
+      },
+      en: {
+        name: "SBOM License Report",
+        description:
+          "Extract a license inventory from CycloneDX JSON or XML and SPDX 2.x JSON. Group components by license, find missing declarations, and export a CSV in your browser.",
+      },
+      es: {
+        name: "Informe de licencias de SBOM",
+        description:
+          "Extrae un inventario de licencias de archivos CycloneDX JSON o XML y SPDX 2.x JSON. Agrupa componentes por licencia, encuentra declaraciones ausentes y exporta un CSV en tu navegador.",
+      },
+      fr: {
+        name: "Rapport de licences SBOM",
+        description:
+          "Extrais un inventaire des licences à partir de fichiers CycloneDX JSON ou XML et SPDX 2.x JSON. Regroupe les composants par licence, repère les déclarations manquantes et exporte un CSV dans ton navigateur.",
+      },
+      he: {
+        name: "דוח רישיונות SBOM",
+        description:
+          "חלצו רשימת רישיונות מ־CycloneDX בפורמט JSON או XML ומ־SPDX 2.x בפורמט JSON. קבצו רכיבים לפי רישיון, מצאו הצהרות חסרות וייצאו CSV בדפדפן.",
+      },
+      hi: {
+        name: "SBOM लाइसेंस रिपोर्ट",
+        description:
+          "CycloneDX JSON या XML और SPDX 2.x JSON से लाइसेंस सूची निकालें। अपने ब्राउज़र में घटकों को लाइसेंस के अनुसार समूहित करें, गुम घोषणाएँ खोजें और CSV एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Laporan Lisensi SBOM",
+        description:
+          "Ekstrak inventaris lisensi dari CycloneDX JSON atau XML dan SPDX 2.x JSON. Kelompokkan komponen menurut lisensi, temukan deklarasi yang tidak ada, dan ekspor CSV di browser.",
+      },
+      it: {
+        name: "Report delle licenze SBOM",
+        description:
+          "Estrai un inventario delle licenze da file CycloneDX JSON o XML e SPDX 2.x JSON. Raggruppa i componenti per licenza, individua le dichiarazioni mancanti ed esporta un CSV nel browser.",
+      },
+      ja: {
+        name: "SBOM ライセンスレポート",
+        description:
+          "CycloneDX JSON または XML と SPDX 2.x JSON からライセンス一覧を抽出します。ブラウザーでコンポーネントをライセンス別にまとめ、宣言の欠落を探して CSV を出力できます。",
+      },
+      ko: {
+        name: "SBOM 라이선스 보고서",
+        description:
+          "CycloneDX JSON 또는 XML과 SPDX 2.x JSON에서 라이선스 목록을 추출하세요. 브라우저에서 구성 요소를 라이선스별로 그룹화하고 누락된 선언을 찾은 다음 CSV로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Laporan Lesen SBOM",
+        description:
+          "Ekstrak inventori lesen daripada CycloneDX JSON atau XML dan SPDX 2.x JSON. Kumpulkan komponen mengikut lesen, cari pengisytiharan yang tiada dan eksport CSV dalam pelayar anda.",
+      },
+      nl: {
+        name: "SBOM-licentierapport",
+        description:
+          "Maak een licentieoverzicht van CycloneDX JSON of XML en SPDX 2.x JSON. Groepeer componenten op licentie, zoek ontbrekende declaraties en exporteer een CSV in je browser.",
+      },
+      no: {
+        name: "SBOM-lisensrapport",
+        description:
+          "Hent ut en lisensoversikt fra CycloneDX JSON eller XML og SPDX 2.x JSON. Grupper komponenter etter lisens, finn manglende lisensdeklarasjoner og eksporter en CSV-fil i nettleseren.",
+      },
+      pl: {
+        name: "Raport licencji SBOM",
+        description:
+          "Utwórz zestawienie licencji z pliku CycloneDX JSON lub XML albo SPDX 2.x JSON. Grupuj komponenty według licencji, znajdź brakujące deklaracje i wyeksportuj CSV w przeglądarce.",
+      },
+      pt: {
+        name: "Relatório de licenças de SBOM",
+        description:
+          "Extraia um inventário de licenças de arquivos CycloneDX JSON ou XML e SPDX 2.x JSON. Agrupe componentes por licença, encontre declarações ausentes e exporte um CSV no navegador.",
+      },
+      ru: {
+        name: "Отчёт о лицензиях SBOM",
+        description:
+          "Составьте перечень лицензий из CycloneDX JSON или XML и SPDX 2.x JSON. Группируйте компоненты по лицензиям, находите отсутствующие декларации и экспортируйте CSV в браузере.",
+      },
+      sv: {
+        name: "SBOM-licensrapport",
+        description:
+          "Ta fram en licensinventering från CycloneDX JSON eller XML och SPDX 2.x JSON. Gruppera komponenter efter licens, hitta saknade deklarationer och exportera en CSV-fil i webbläsaren.",
+      },
+      th: {
+        name: "รายงานใบอนุญาต SBOM",
+        description:
+          "แยกรายการใบอนุญาตจาก CycloneDX JSON หรือ XML และ SPDX 2.x JSON จัดกลุ่มคอมโพเนนต์ตามใบอนุญาต ค้นหาคำประกาศที่ขาดหาย และส่งออก CSV ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "SBOM Lisans Raporu",
+        description:
+          "CycloneDX JSON veya XML ve SPDX 2.x JSON dosyalarından lisans envanteri çıkarın. Bileşenleri lisansa göre gruplandırın, eksik beyanları bulun ve tarayıcınızda CSV olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Báo cáo giấy phép SBOM",
+        description:
+          "Trích xuất danh mục giấy phép từ CycloneDX JSON hoặc XML và SPDX 2.x JSON. Nhóm các thành phần theo giấy phép, tìm khai báo còn thiếu và xuất CSV trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "SBOM 许可证报告",
+        description:
+          "从 CycloneDX JSON 或 XML 以及 SPDX 2.x JSON 中提取许可证清单。在浏览器中按许可证分组组件、查找缺失的声明并导出 CSV。",
+      },
+      "zh-TW": {
+        name: "SBOM 授權條款報告",
+        description:
+          "從 CycloneDX JSON 或 XML 及 SPDX 2.x JSON 擷取授權條款清單。在瀏覽器中依授權條款分組元件、找出缺少的宣告，並匯出 CSV。",
+      },
+    },
+    relatedGroups: ["software-supply-chain"],
+    relatedTools: ["sbom-diff", "csv-editor", "json-formatter"],
+  },
+  {
     slug: "scientific-figure-panel-maker",
     category: "image",
     secondaryCategories: ["diagram"],
@@ -190681,6 +190817,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["software-supply-chain"],
     relatedTools: ["json-diff-path", "list-comparer"],
+  },
+  "sbom-license-report": {
+    slug: "sbom-license-report",
+    category: "developer",
+    icon: "list-tree",
+    tags: [
+      "sbom",
+      "software bill of materials",
+      "licenses",
+      "licence",
+      "license report",
+      "license inventory",
+      "cyclonedx",
+      "spdx",
+      "dependencies",
+      "csv",
+    ],
+    locales: {
+      ar: {
+        name: "تقرير تراخيص SBOM",
+        description:
+          "استخرج قائمة بالتراخيص من CycloneDX بصيغة JSON أو XML ومن SPDX 2.x بصيغة JSON. اجمع المكونات حسب الترخيص، واعثر على التصريحات الناقصة، وصدّر ملف CSV في متصفحك.",
+      },
+      de: {
+        name: "SBOM-Lizenzbericht",
+        description:
+          "Erstelle ein Lizenzinventar aus CycloneDX-JSON oder -XML und SPDX-2.x-JSON. Gruppiere Komponenten nach Lizenz, finde fehlende Deklarationen und exportiere eine CSV-Datei im Browser.",
+      },
+      en: {
+        name: "SBOM License Report",
+        description:
+          "Extract a license inventory from CycloneDX JSON or XML and SPDX 2.x JSON. Group components by license, find missing declarations, and export a CSV in your browser.",
+      },
+      es: {
+        name: "Informe de licencias de SBOM",
+        description:
+          "Extrae un inventario de licencias de archivos CycloneDX JSON o XML y SPDX 2.x JSON. Agrupa componentes por licencia, encuentra declaraciones ausentes y exporta un CSV en tu navegador.",
+      },
+      fr: {
+        name: "Rapport de licences SBOM",
+        description:
+          "Extrais un inventaire des licences à partir de fichiers CycloneDX JSON ou XML et SPDX 2.x JSON. Regroupe les composants par licence, repère les déclarations manquantes et exporte un CSV dans ton navigateur.",
+      },
+      he: {
+        name: "דוח רישיונות SBOM",
+        description:
+          "חלצו רשימת רישיונות מ־CycloneDX בפורמט JSON או XML ומ־SPDX 2.x בפורמט JSON. קבצו רכיבים לפי רישיון, מצאו הצהרות חסרות וייצאו CSV בדפדפן.",
+      },
+      hi: {
+        name: "SBOM लाइसेंस रिपोर्ट",
+        description:
+          "CycloneDX JSON या XML और SPDX 2.x JSON से लाइसेंस सूची निकालें। अपने ब्राउज़र में घटकों को लाइसेंस के अनुसार समूहित करें, गुम घोषणाएँ खोजें और CSV एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Laporan Lisensi SBOM",
+        description:
+          "Ekstrak inventaris lisensi dari CycloneDX JSON atau XML dan SPDX 2.x JSON. Kelompokkan komponen menurut lisensi, temukan deklarasi yang tidak ada, dan ekspor CSV di browser.",
+      },
+      it: {
+        name: "Report delle licenze SBOM",
+        description:
+          "Estrai un inventario delle licenze da file CycloneDX JSON o XML e SPDX 2.x JSON. Raggruppa i componenti per licenza, individua le dichiarazioni mancanti ed esporta un CSV nel browser.",
+      },
+      ja: {
+        name: "SBOM ライセンスレポート",
+        description:
+          "CycloneDX JSON または XML と SPDX 2.x JSON からライセンス一覧を抽出します。ブラウザーでコンポーネントをライセンス別にまとめ、宣言の欠落を探して CSV を出力できます。",
+      },
+      ko: {
+        name: "SBOM 라이선스 보고서",
+        description:
+          "CycloneDX JSON 또는 XML과 SPDX 2.x JSON에서 라이선스 목록을 추출하세요. 브라우저에서 구성 요소를 라이선스별로 그룹화하고 누락된 선언을 찾은 다음 CSV로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Laporan Lesen SBOM",
+        description:
+          "Ekstrak inventori lesen daripada CycloneDX JSON atau XML dan SPDX 2.x JSON. Kumpulkan komponen mengikut lesen, cari pengisytiharan yang tiada dan eksport CSV dalam pelayar anda.",
+      },
+      nl: {
+        name: "SBOM-licentierapport",
+        description:
+          "Maak een licentieoverzicht van CycloneDX JSON of XML en SPDX 2.x JSON. Groepeer componenten op licentie, zoek ontbrekende declaraties en exporteer een CSV in je browser.",
+      },
+      no: {
+        name: "SBOM-lisensrapport",
+        description:
+          "Hent ut en lisensoversikt fra CycloneDX JSON eller XML og SPDX 2.x JSON. Grupper komponenter etter lisens, finn manglende lisensdeklarasjoner og eksporter en CSV-fil i nettleseren.",
+      },
+      pl: {
+        name: "Raport licencji SBOM",
+        description:
+          "Utwórz zestawienie licencji z pliku CycloneDX JSON lub XML albo SPDX 2.x JSON. Grupuj komponenty według licencji, znajdź brakujące deklaracje i wyeksportuj CSV w przeglądarce.",
+      },
+      pt: {
+        name: "Relatório de licenças de SBOM",
+        description:
+          "Extraia um inventário de licenças de arquivos CycloneDX JSON ou XML e SPDX 2.x JSON. Agrupe componentes por licença, encontre declarações ausentes e exporte um CSV no navegador.",
+      },
+      ru: {
+        name: "Отчёт о лицензиях SBOM",
+        description:
+          "Составьте перечень лицензий из CycloneDX JSON или XML и SPDX 2.x JSON. Группируйте компоненты по лицензиям, находите отсутствующие декларации и экспортируйте CSV в браузере.",
+      },
+      sv: {
+        name: "SBOM-licensrapport",
+        description:
+          "Ta fram en licensinventering från CycloneDX JSON eller XML och SPDX 2.x JSON. Gruppera komponenter efter licens, hitta saknade deklarationer och exportera en CSV-fil i webbläsaren.",
+      },
+      th: {
+        name: "รายงานใบอนุญาต SBOM",
+        description:
+          "แยกรายการใบอนุญาตจาก CycloneDX JSON หรือ XML และ SPDX 2.x JSON จัดกลุ่มคอมโพเนนต์ตามใบอนุญาต ค้นหาคำประกาศที่ขาดหาย และส่งออก CSV ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "SBOM Lisans Raporu",
+        description:
+          "CycloneDX JSON veya XML ve SPDX 2.x JSON dosyalarından lisans envanteri çıkarın. Bileşenleri lisansa göre gruplandırın, eksik beyanları bulun ve tarayıcınızda CSV olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Báo cáo giấy phép SBOM",
+        description:
+          "Trích xuất danh mục giấy phép từ CycloneDX JSON hoặc XML và SPDX 2.x JSON. Nhóm các thành phần theo giấy phép, tìm khai báo còn thiếu và xuất CSV trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "SBOM 许可证报告",
+        description:
+          "从 CycloneDX JSON 或 XML 以及 SPDX 2.x JSON 中提取许可证清单。在浏览器中按许可证分组组件、查找缺失的声明并导出 CSV。",
+      },
+      "zh-TW": {
+        name: "SBOM 授權條款報告",
+        description:
+          "從 CycloneDX JSON 或 XML 及 SPDX 2.x JSON 擷取授權條款清單。在瀏覽器中依授權條款分組元件、找出缺少的宣告，並匯出 CSV。",
+      },
+    },
+    relatedGroups: ["software-supply-chain"],
+    relatedTools: ["sbom-diff", "csv-editor", "json-formatter"],
   },
   "scientific-figure-panel-maker": {
     slug: "scientific-figure-panel-maker",

@@ -789,6 +789,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "sales-tax-calculator": () => import("@tool/sales-tax-calculator/page"),
   "saml-response-viewer": () => import("@tool/saml-response-viewer/page"),
   "sbom-diff": () => import("@tool/sbom-diff/page"),
+  "sbom-license-report": () => import("@tool/sbom-license-report/page"),
   "scientific-figure-panel-maker": () =>
     import("@tool/scientific-figure-panel-maker/page"),
   "screen-recorder": () => import("@tool/screen-recorder/page"),

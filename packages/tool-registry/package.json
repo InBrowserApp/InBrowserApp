@@ -640,6 +640,7 @@
     "@tool/sales-tax-calculator": "workspace:*",
     "@tool/saml-response-viewer": "workspace:*",
     "@tool/sbom-diff": "workspace:*",
+    "@tool/sbom-license-report": "workspace:*",
     "@tool/scientific-figure-panel-maker": "workspace:*",
     "@tool/screen-recorder": "workspace:*",
     "@tool/screen-size-ppi-calculator": "workspace:*",
