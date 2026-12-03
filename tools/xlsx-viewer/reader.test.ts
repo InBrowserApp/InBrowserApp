@@ -369,7 +369,7 @@ test("imports additional formats locally and keeps their original worksheet labe
 test("opens one reusable export session and cancels it when the reader is disposed", async () => {
   const { options } = setup()
   const reader = await openReader(options)
-  const session = { sheets: [], export: vi.fn() }
+  const session = { sheets: [], export: vi.fn(), exportAllCsv: vi.fn() }
   vi.mocked(openWorkbook).mockResolvedValue(session)
   expect(await reader.exportSession()).toBe(session)
   expect(await reader.exportSession()).toBe(session)
@@ -402,7 +402,11 @@ test("exports imported data and original names, preserves bytes before renderer 
   const reader = await openReader(options)
   vi.mocked(openWorkbook).mockRejectedValueOnce(new Error("worker unavailable"))
   await expect(reader.exportSession()).rejects.toThrow("worker unavailable")
-  vi.mocked(openWorkbook).mockResolvedValue({ sheets: [], export: vi.fn() })
+  vi.mocked(openWorkbook).mockResolvedValue({
+    sheets: [],
+    export: vi.fn(),
+    exportAllCsv: vi.fn(),
+  })
   await reader.exportSession()
   const calls = vi.mocked(openWorkbook).mock.calls
   const source = calls[calls.length - 1]![0]

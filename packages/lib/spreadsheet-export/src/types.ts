@@ -18,9 +18,11 @@ export type Output = {
   missingCached: number
   empty: boolean
 }
+export type CsvArchive = { blob: Blob; filename: string; missingCached: number }
 export type Session = {
   sheets: Sheet[]
   export: (options: Options, signal: AbortSignal) => Promise<Output>
+  exportAllCsv: (signal: AbortSignal) => Promise<CsvArchive>
 }
 export type Failure =
   | "invalid"
@@ -31,8 +33,10 @@ export type Failure =
 export type Request =
   | { type: "open"; source: Source }
   | { type: "export"; id: number; options: Options }
+  | { type: "archive"; id: number }
   | { type: "cancel"; id: number }
 export type Response =
   | { type: "open"; sheets: Sheet[] }
   | { type: "export"; id: number; output: Output }
+  | { type: "archive"; id: number; output: CsvArchive }
   | { type: "error"; id?: number; error: Failure }

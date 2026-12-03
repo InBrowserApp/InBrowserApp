@@ -82379,123 +82379,125 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       "json",
       "markdown",
       "export",
+      "worksheets",
+      "zip",
       "local",
     ],
     locales: {
       ar: {
         name: "مصدّر بيانات جداول البيانات",
         description:
-          "صدّر ورقة عمل Excel إلى CSV أو TSV أو JSON أو Markdown في متصفحك. اختر ورقة ونطاق خلايا، وعاين البيانات ونزّلها دون رفع المصنف.",
+          "صدّر ورقة عمل Excel إلى CSV أو TSV أو JSON أو Markdown، أو نزّل جميع أوراق العمل كملفات CSV منفصلة في ملف ZIP واحد. عاين ورقة عمل أو نطاق خلايا محليًا في متصفحك.",
       },
       de: {
         name: "Tabellendaten-Exporter",
         description:
-          "Exportieren Sie ein Excel-Arbeitsblatt im Browser als CSV, TSV, JSON oder Markdown. Wählen Sie ein Blatt und einen Zellbereich, sehen Sie die Daten an und laden Sie sie herunter, ohne Ihre Arbeitsmappe hochzuladen.",
+          "Exportieren Sie ein Excel-Arbeitsblatt als CSV, TSV, JSON oder Markdown oder laden Sie alle Arbeitsblätter als einzelne CSV-Dateien in einem ZIP herunter. Sehen Sie ein Blatt oder einen Bereich lokal im Browser an.",
       },
       en: {
         name: "Spreadsheet Data Exporter",
         description:
-          "Export an Excel worksheet to CSV, TSV, JSON, or Markdown in your browser. Choose a sheet and cell range, preview the data, and download without uploading your workbook.",
+          "Export an Excel worksheet to CSV, TSV, JSON, or Markdown, or download all worksheets as separate CSV files in one ZIP. Preview a sheet or range locally in your browser.",
       },
       es: {
         name: "Exportador de datos de hojas de cálculo",
         description:
-          "Exporta una hoja de Excel a CSV, TSV, JSON o Markdown en tu navegador. Elige una hoja y un rango de celdas, previsualiza los datos y descárgalos sin subir tu libro.",
+          "Exporta una hoja de Excel a CSV, TSV, JSON o Markdown, o descarga todas las hojas como archivos CSV separados en un ZIP. Previsualiza una hoja o un rango en tu navegador.",
       },
       fr: {
         name: "Exportateur de données de feuilles de calcul",
         description:
-          "Exportez une feuille Excel en CSV, TSV, JSON ou Markdown dans votre navigateur. Choisissez une feuille et une plage de cellules, prévisualisez les données et téléchargez-les sans envoyer votre classeur à un serveur.",
+          "Exportez une feuille Excel en CSV, TSV, JSON ou Markdown, ou téléchargez toutes les feuilles en fichiers CSV séparés dans un ZIP. Prévisualisez une feuille ou une plage de cellules dans votre navigateur.",
       },
       he: {
         name: "כלי לייצוא נתוני גיליונות אלקטרוניים",
         description:
-          "ייצוא גיליון עבודה של Excel ל-CSV, TSV, JSON או Markdown בדפדפן. אפשר לבחור גיליון וטווח תאים, לצפות בנתונים ולהוריד אותם ללא העלאת חוברת העבודה.",
+          "ייצאו גיליון עבודה של Excel ל־CSV,‏ TSV,‏ JSON או Markdown, או הורידו את כל הגיליונות כקובצי CSV נפרדים בארכיון ZIP אחד. בדקו גיליון או טווח תאים ישירות בדפדפן.",
       },
       hi: {
         name: "स्प्रेडशीट डेटा निर्यातक",
         description:
-          "अपने ब्राउज़र में Excel वर्कशीट को CSV, TSV, JSON या Markdown में निर्यात करें। शीट और सेल क्षेत्र चुनें, डेटा का पूर्वावलोकन करें और वर्कबुक अपलोड किए बिना डाउनलोड करें।",
+          "Excel वर्कशीट को CSV, TSV, JSON या Markdown में निर्यात करें, या सभी वर्कशीट की अलग-अलग CSV फ़ाइलें एक ZIP में डाउनलोड करें। अपने ब्राउज़र में शीट या सेल क्षेत्र का पूर्वावलोकन करें।",
       },
       id: {
         name: "Pengekspor Data Lembar Bentang",
         description:
-          "Ekspor lembar kerja Excel ke CSV, TSV, JSON, atau Markdown di browser Anda. Pilih lembar dan rentang sel, pratinjau data, lalu unduh tanpa mengunggah buku kerja Anda.",
+          "Ekspor lembar kerja Excel ke CSV, TSV, JSON, atau Markdown, atau unduh semua lembar kerja sebagai file CSV terpisah dalam satu ZIP. Pratinjau lembar atau rentang sel di browser Anda.",
       },
       it: {
         name: "Esportatore di dati da fogli di calcolo",
         description:
-          "Esporta un foglio di lavoro Excel in CSV, TSV, JSON o Markdown nel browser. Scegli un foglio e un intervallo di celle, visualizza i dati in anteprima e scaricali senza caricare la cartella di lavoro su un server.",
+          "Esporta un foglio di lavoro Excel in CSV, TSV, JSON o Markdown, oppure scarica tutti i fogli come file CSV separati in un unico ZIP. Visualizza in anteprima un foglio o un intervallo localmente nel browser.",
       },
       ja: {
         name: "スプレッドシートデータエクスポートツール",
         description:
-          "ブラウザーでExcelワークシートをCSV、TSV、JSON、Markdownにエクスポートできます。シートとセル範囲を選び、データをプレビューして、ブックをアップロードせずにダウンロードできます。",
+          "ExcelワークシートをCSV、TSV、JSON、Markdownにエクスポートするか、すべてのシートを個別のCSVとして1つのZIPでダウンロードできます。シートや範囲をブラウザー内でプレビューできます。",
       },
       ko: {
         name: "스프레드시트 데이터 내보내기",
         description:
-          "브라우저에서 Excel 워크시트를 CSV, TSV, JSON 또는 Markdown으로 내보내세요. 시트와 셀 범위를 선택하고 데이터를 미리 본 다음 통합 문서를 업로드하지 않고 다운로드할 수 있습니다.",
+          "Excel 워크시트를 CSV, TSV, JSON 또는 Markdown으로 내보내거나 모든 워크시트를 각각의 CSV 파일로 만들어 하나의 ZIP으로 다운로드하세요. 시트나 범위를 브라우저에서 로컬로 미리 볼 수 있습니다.",
       },
       ms: {
         name: "Pengeksport Data Hamparan",
         description:
-          "Eksport lembaran kerja Excel kepada CSV, TSV, JSON atau Markdown dalam pelayar anda. Pilih lembaran dan julat sel, pratonton data dan muat turun tanpa memuat naik buku kerja anda.",
+          "Eksport lembaran kerja Excel kepada CSV, TSV, JSON atau Markdown, atau muat turun semua lembaran kerja sebagai fail CSV berasingan dalam satu ZIP. Pratonton lembaran atau julat sel dalam pelayar anda.",
       },
       nl: {
         name: "Exporttool voor spreadsheetgegevens",
         description:
-          "Exporteer een Excel-werkblad naar CSV, TSV, JSON of Markdown in je browser. Kies een werkblad en celbereik, bekijk de gegevens en download ze zonder je werkmap te uploaden.",
+          "Exporteer een Excel-werkblad naar CSV, TSV, JSON of Markdown, of download alle werkbladen als afzonderlijke CSV-bestanden in één ZIP. Bekijk een werkblad of celbereik in je browser.",
       },
       no: {
         name: "Eksportverktøy for regnearkdata",
         description:
-          "Eksporter et Excel-regneark til CSV, TSV, JSON eller Markdown i nettleseren. Velg et ark og celleområde, forhåndsvis dataene og last ned uten å laste opp arbeidsboken.",
+          "Eksporter ett Excel-regneark til CSV, TSV, JSON eller Markdown, eller last ned alle arkene som separate CSV-filer i én ZIP-fil. Forhåndsvis et ark eller celleområde lokalt i nettleseren.",
       },
       pl: {
         name: "Eksporter danych arkuszy kalkulacyjnych",
         description:
-          "Eksportuj arkusz Excel do CSV, TSV, JSON lub Markdown w przeglądarce. Wybierz arkusz i zakres komórek, przejrzyj dane i pobierz je bez przesyłania skoroszytu na serwer.",
+          "Eksportuj arkusz Excela do CSV, TSV, JSON lub Markdown albo pobierz wszystkie arkusze jako oddzielne pliki CSV w jednym ZIP-ie. Podgląd arkusza lub zakresu działa lokalnie w przeglądarce.",
       },
       pt: {
         name: "Exportador de dados de planilhas",
         description:
-          "Exporte uma planilha do Excel para CSV, TSV, JSON ou Markdown no navegador. Escolha uma planilha e um intervalo de células, visualize os dados e baixe o resultado sem enviar sua pasta de trabalho.",
+          "Exporte uma planilha do Excel para CSV, TSV, JSON ou Markdown, ou baixe todas as planilhas como arquivos CSV separados em um ZIP. Visualize uma planilha ou um intervalo no navegador.",
       },
       ru: {
         name: "Экспорт данных таблиц",
         description:
-          "Экспортируйте лист Excel в CSV, TSV, JSON или Markdown прямо в браузере. Выберите лист и диапазон ячеек, просмотрите данные и скачайте результат без загрузки книги на сервер.",
+          "Экспортируйте лист Excel в CSV, TSV, JSON или Markdown либо скачайте все листы отдельными файлами CSV в одном архиве ZIP. Просматривайте лист или диапазон ячеек прямо в браузере.",
       },
       sv: {
         name: "Exportverktyg för kalkylbladsdata",
         description:
-          "Exportera ett Excel-kalkylblad till CSV, TSV, JSON eller Markdown i webbläsaren. Välj ett blad och ett cellområde, förhandsvisa data och ladda ner utan att ladda upp arbetsboken.",
+          "Exportera ett Excel-kalkylblad till CSV, TSV, JSON eller Markdown, eller ladda ner alla blad som separata CSV-filer i en ZIP-fil. Förhandsvisa ett kalkylblad eller cellområde direkt i webbläsaren.",
       },
       th: {
         name: "โปรแกรมส่งออกข้อมูลสเปรดชีต",
         description:
-          "ส่งออกเวิร์กชีต Excel เป็น CSV, TSV, JSON หรือ Markdown ในเบราว์เซอร์ เลือกชีตและช่วงเซลล์ ดูตัวอย่างข้อมูล แล้วดาวน์โหลดโดยไม่ต้องอัปโหลดเวิร์กบุ๊ก",
+          "ส่งออกเวิร์กชีต Excel เป็น CSV, TSV, JSON หรือ Markdown หรือดาวน์โหลดเวิร์กชีตทั้งหมดเป็นไฟล์ CSV แยกกันใน ZIP เดียว ดูตัวอย่างเวิร์กชีตหรือช่วงเซลล์ได้ในเบราว์เซอร์",
       },
       tr: {
         name: "Elektronik Tablo Verilerini Dışa Aktarma Aracı",
         description:
-          "Bir Excel çalışma sayfasını tarayıcınızda CSV, TSV, JSON veya Markdown olarak dışa aktarın. Sayfa ve hücre aralığı seçin, verileri önizleyin ve çalışma kitabınızı yüklemeden indirin.",
+          "Bir Excel çalışma sayfasını CSV, TSV, JSON veya Markdown olarak dışa aktarın ya da tüm sayfaları ayrı CSV dosyaları hâlinde tek bir ZIP içinde indirin. Sayfayı veya hücre aralığını tarayıcınızda önizleyin.",
       },
       vi: {
         name: "Trình xuất dữ liệu bảng tính",
         description:
-          "Xuất trang tính Excel sang CSV, TSV, JSON hoặc Markdown trong trình duyệt. Chọn trang tính và phạm vi ô, xem trước dữ liệu rồi tải xuống mà không cần tải sổ làm việc lên.",
+          "Xuất một trang tính Excel sang CSV, TSV, JSON hoặc Markdown, hoặc tải mọi trang tính thành các tệp CSV riêng trong một tệp ZIP. Xem trước trang tính hoặc phạm vi ô ngay trong trình duyệt.",
       },
       "zh-CN": {
         name: "电子表格数据导出器",
         description:
-          "在浏览器中将 Excel 工作表导出为 CSV、TSV、JSON 或 Markdown。选择工作表和单元格区域，预览数据并下载，无需上传工作簿。",
+          "将单个 Excel 工作表导出为 CSV、TSV、JSON 或 Markdown，也可以把所有工作表分别导出为 CSV，打包到一个 ZIP 中。在浏览器中预览工作表或单元格区域。",
       },
       "zh-TW": {
         name: "試算表資料匯出工具",
         description:
-          "在瀏覽器中將 Excel 工作表匯出為 CSV、TSV、JSON 或 Markdown。選擇工作表與儲存格範圍，預覽資料並下載，無須上傳活頁簿。",
+          "將單張 Excel 工作表匯出為 CSV、TSV、JSON 或 Markdown，也可將所有工作表各自匯出為 CSV，打包成一個 ZIP 檔。在瀏覽器中預覽工作表或儲存格範圍。",
       },
     },
   },

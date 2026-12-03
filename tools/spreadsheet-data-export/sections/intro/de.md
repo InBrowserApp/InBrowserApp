@@ -4,6 +4,12 @@
 
 Der Standardzellbereich ist das kleinste Rechteck, das gespeicherte Werte oder Formeln enthält. Leere Zellen und Zeilen innerhalb dieses Rechtecks bleiben in der Ausgabe erhalten. Sie können einen anderen Bereich eingeben, etwa A1:D20, und „Bereich anwenden“ wählen. Ein leeres Blatt erzeugt eine leere Textdatei oder ein leeres JSON-Array, sofern Sie keinen Bereich ausdrücklich auswählen.
 
+## Alle Excel-Blätter als CSV in einem ZIP exportieren
+
+Öffnen Sie eine Arbeitsmappe mit mehreren Arbeitsblättern und wählen Sie **Alle Blätter als CSV herunterladen (ZIP)**. Das ZIP enthält eine CSV-Datei pro Arbeitsblatt, benannt nach dem Blattregister. Eine Arbeitsmappe mit den Registern January und February erzeugt zum Beispiel `January.csv` und `February.csv` in einem Download. Zeichen, die in Dateinamen nicht zulässig sind, werden ersetzt; bei gleichen Namen wird eine Nummer angehängt.
+
+Das Archiv enthält auch ausgeblendete und leere Arbeitsblätter. Jede CSV-Datei verwendet den Standarddatenbereich ihres Arbeitsblatts, formatierte Zellwerte und UTF-8-Text. Um nur einen Teil eines Blatts zu exportieren oder ein anderes Format bzw. einen anderen Wertemodus zu wählen, verwenden Sie die Steuerelemente für einzelne Arbeitsblätter.
+
 ## Darstellung von Werten und Kopfzeilen wählen
 
 Formatierter Text folgt unterstützten Zahlenformaten und erhält angezeigte Datumsangaben und Zahlenformate mit führenden Nullen, soweit verfügbar. Gebietsschemaabhängige Formate können von Excel abweichen. Gespeicherte Werte behalten Zahlen und boolesche Werte bei; Datumsangaben bleiben Excel-Seriennummern, ohne eine Zeitzone zu erhalten. Textzellen behalten ihren Text in beiden Modi. Formeln verwenden ihre gespeicherten Ergebnisse ohne Neuberechnung. Ein fehlendes gespeichertes Ergebnis wird zu einer leeren Zelle, mit einem Hinweis in der Oberfläche. Tabellenfehler bleiben lesbare Zeichenfolgen wie #DIV/0!.
@@ -14,4 +20,4 @@ CSV und TSV setzen Felder mit Trennzeichen, Anführungszeichen oder Zeilenumbrü
 
 Ihre Arbeitsmappe bleibt in diesem Browser und wird vom Tool weder hochgeladen noch gespeichert. Makros, Skripte und externe Datenverbindungen werden weder ausgeführt noch aktualisiert. Ausgeblendete Zeilen und Spalten innerhalb des ausgewählten Bereichs werden einbezogen. Verbundene Zellen werden nicht in wiederholte Werte aufgeteilt. Diagramme, Bilder, Kommentare und die Formatierung der Arbeitsmappe gehören nicht zu diesen Textformaten.
 
-Bei verschlüsselten, beschädigten oder nicht unterstützten Arbeitsmappen erscheint eine eindeutige Fehlermeldung. Es gibt keine festen Grenzen für Dateigröße, Arbeitsblätter, Zeilen oder Spalten; ein großer Export kann jedoch den verfügbaren Arbeitsspeicher des Browsers überschreiten. Es werden gespeicherte Daten exportiert; die Arbeitsmappe wird nicht bearbeitet, und es wird nicht garantiert, dass eine andere Tabellenkalkulation reine Textfelder auf dieselbe Weise interpretiert.
+Bei verschlüsselten, beschädigten oder nicht unterstützten Arbeitsmappen erscheint eine eindeutige Fehlermeldung. Ein großer Export kann den verfügbaren Arbeitsspeicher des Browsers überschreiten. Es werden gespeicherte Daten exportiert; die Arbeitsmappe wird nicht bearbeitet, und es wird nicht garantiert, dass eine andere Tabellenkalkulation reine Textfelder auf dieselbe Weise interpretiert.

@@ -4,6 +4,7 @@ import { DocumentTextExport } from "@workspace/ui/components/tool/document-text-
 import { Spinner } from "@workspace/ui/components/ui/spinner"
 import { parseRange } from "@workspace/spreadsheet-export/range"
 import type { Options, Session } from "@workspace/spreadsheet-export/types"
+import { AllSheetsDownload } from "./all-sheets-download"
 import { WorkbookControls } from "./workbook-controls"
 import { useExport } from "./use-export"
 import type { Messages } from "./types"
@@ -35,6 +36,9 @@ export function ExportPanel({
   )
   return (
     <div className="flex min-h-0 flex-1 flex-col overflow-auto">
+      {session.sheets.length > 1 && (
+        <AllSheetsDownload session={session} messages={m} />
+      )}
       <div className="shrink-0 space-y-3 border-b p-3">
         <WorkbookControls
           sheets={session.sheets}

@@ -4,9 +4,11 @@ const mock = vi.hoisted(() => ({
   read: vi.fn(),
   export: vi.fn(),
   post: vi.fn(),
+  archive: vi.fn(),
 }))
 vi.mock("./read-workbook", () => ({ readWorkbook: mock.read }))
 vi.mock("./export-worksheet", () => ({ exportWorksheet: mock.export }))
+vi.mock("./export-csv-archive", () => ({ exportCsvArchive: mock.archive }))
 beforeEach(async () => {
   vi.resetModules()
   vi.resetAllMocks()
@@ -89,4 +91,15 @@ test("forwards cancellation and suppresses cancelled export failures", async () 
   await pending
   expect(mock.post).toHaveBeenCalledOnce()
   await send({ type: "cancel", id: 42 })
+})
+
+test("routes a CSV archive through its own worker request", async () => {
+  const book = { sheets: [] }
+  const output = { filename: "all-csv.zip", blob: new Blob(), missingCached: 0 }
+  mock.read.mockResolvedValue(book)
+  mock.archive.mockResolvedValue(output)
+  await send(open)
+  await send({ type: "archive", id: 7 })
+  expect(mock.archive).toHaveBeenCalledWith(book, expect.any(AbortSignal))
+  expect(mock.post).toHaveBeenLastCalledWith({ type: "archive", id: 7, output })
 })

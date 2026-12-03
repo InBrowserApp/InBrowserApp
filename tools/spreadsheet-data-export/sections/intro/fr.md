@@ -4,6 +4,12 @@ Ouvrez un fichier .xlsx, .xlsm, .xltx ou .xltm local ou déposez-le dans l’out
 
 La plage de cellules par défaut est le plus petit rectangle contenant des valeurs enregistrées ou des formules. Les cellules et lignes vides à l’intérieur de ce rectangle restent dans le résultat. Vous pouvez saisir une autre plage, comme A1:D20, et choisir Appliquer la plage. Une feuille vide produit un fichier texte vide ou un tableau JSON vide, sauf si vous choisissez explicitement une plage.
 
+## Exporter toutes les feuilles Excel en CSV dans un ZIP
+
+Ouvrez un classeur qui contient plusieurs feuilles, puis sélectionnez **Télécharger toutes les feuilles en CSV (ZIP)**. Le ZIP contient un CSV par feuille, nommé d’après son onglet. Par exemple, un classeur avec les onglets January et February donne les fichiers `January.csv` et `February.csv` en un seul téléchargement. Les caractères interdits dans les noms de fichier sont remplacés et les noms identiques sont numérotés.
+
+L’archive inclut les feuilles masquées et vides. Chaque CSV reprend la plage de données par défaut de sa feuille, avec les valeurs des cellules mises en forme et le texte encodé en UTF-8. Pour exporter une partie d’une feuille ou choisir un autre format ou mode de représentation des valeurs, utilisez les réglages d’exportation de cette feuille.
+
 ## Choisir la représentation des valeurs et des en-têtes
 
 Le texte mis en forme suit les formats numériques pris en charge, en conservant les dates affichées et les formats numériques avec zéros initiaux lorsqu’ils sont disponibles. Les formats dépendant des paramètres régionaux peuvent différer d’Excel. Les valeurs enregistrées conservent les nombres et les booléens ; les dates restent des numéros de série Excel, sans ajout d’un fuseau horaire. Les cellules textuelles conservent leur texte dans les deux modes. Les formules utilisent leurs résultats enregistrés, sans recalcul. Un résultat enregistré manquant devient une cellule vide, avec un avertissement dans l’interface. Les erreurs de la feuille de calcul restent des chaînes lisibles comme #DIV/0!.
@@ -14,4 +20,4 @@ CSV et TSV entourent de guillemets les champs contenant des séparateurs, des gu
 
 Votre classeur reste dans ce navigateur et n’est ni envoyé à un serveur ni enregistré par l’outil. Les macros, les scripts et les connexions à des données externes ne sont ni exécutés ni actualisés. Les lignes et colonnes masquées sont incluses dans la plage sélectionnée. Les cellules fusionnées ne sont pas développées en valeurs répétées. Les graphiques, les images, les commentaires et la mise en forme du classeur ne font pas partie de ces formats texte.
 
-Un message d’erreur clair s’affiche pour les classeurs chiffrés, endommagés ou non pris en charge. Il n’existe aucune limite fixe de taille de fichier, de nombre de feuilles, de lignes ou de colonnes, mais une exportation volumineuse peut dépasser la mémoire du navigateur. Cette fonction exporte les données enregistrées ; elle ne modifie pas le classeur et ne garantit pas qu’une autre application de tableur interprétera les champs en texte brut de la même manière.
+Un message d’erreur clair s’affiche pour les classeurs chiffrés, endommagés ou non pris en charge. Une exportation volumineuse peut dépasser la mémoire disponible dans le navigateur. Cette fonction exporte les données enregistrées ; elle ne modifie pas le classeur et ne garantit pas qu’une autre application de tableur interprétera les champs en texte brut de la même manière.

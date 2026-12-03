@@ -4,6 +4,12 @@
 
 Standard celleområde er det minste rektangelet som inneholder lagrede verdier eller formler. Tomme celler og rader innenfor dette rektangelet beholdes i resultatet. Du kan angi et annet område, for eksempel A1:D20, og velge Bruk område. Et tomt ark gir en tom tekstfil eller en tom JSON-liste med mindre du angir et område selv.
 
+## Eksporter alle Excel-ark til CSV i én ZIP-fil
+
+Åpne en arbeidsbok med flere ark, og velg **Last ned alle ark som CSV (ZIP)**. ZIP-filen inneholder én CSV-fil per ark, med arknavnet som filnavn. En arbeidsbok med fanene January og February gir for eksempel `January.csv` og `February.csv` i én nedlasting. Tegn som ikke er tillatt i filnavn, erstattes. Filer som ellers ville fått samme navn, får et nummer i filnavnet.
+
+Arkivet inneholder også skjulte og tomme ark. Hver CSV-fil bruker arkets standard dataområde, med formaterte celleverdier og UTF-8-kodet tekst. Bruk innstillingene for enkeltark hvis du vil eksportere bare en del av ett ark, velge et annet format eller endre hvordan verdiene vises.
+
 ## Velg hvordan verdier og overskrifter vises
 
 Formatert tekst følger støttede tallformater og bevarer viste datoer og tallformater med innledende nuller der dette er mulig. Formater som avhenger av regionale innstillinger, kan avvike fra Excel. Lagrede verdier beholder tall og boolske verdier; datoer forblir Excel-serienumre uten å få en tidssone. Tekstceller beholder teksten i begge modusene. Formler bruker de lagrede resultatene uten ny beregning. Et manglende lagret resultat blir en tom celle, med en merknad i grensesnittet. Regnearkfeil forblir lesbare strenger, for eksempel #DIV/0!.
@@ -14,4 +20,4 @@ CSV og TSV omslutter felt som inneholder skilletegn, anførselstegn eller linjes
 
 Arbeidsboken forblir i denne nettleseren og blir ikke lastet opp eller lagret av verktøyet. Makroer og skript kjøres ikke, og eksterne datatilkoblinger oppdateres ikke. Skjulte rader og kolonner inkluderes i det valgte området. Sammenslåtte celler utvides ikke til gjentatte verdier. Diagrammer, bilder, kommentarer og arbeidsbokens formatering inngår ikke i disse tekstformatene.
 
-Krypterte eller skadede arbeidsbøker og arbeidsbøker som ikke støttes, gir en tydelig feilmelding. Det er ingen faste grenser for filstørrelse eller antall regneark, rader eller kolonner, men en stor eksport kan overskride nettleserens minnekapasitet. Verktøyet eksporterer lagrede data; det redigerer ikke arbeidsboken og garanterer ikke at et annet regnearkprogram tolker felt med ren tekst på samme måte.
+Krypterte eller skadede arbeidsbøker og arbeidsbøker som ikke støttes, gir en tydelig feilmelding. Store eksporter kan kreve mer minne enn nettleseren har tilgjengelig. Verktøyet eksporterer lagrede data; det redigerer ikke arbeidsboken og garanterer ikke at et annet regnearkprogram tolker felt med ren tekst på samme måte.

@@ -1,4 +1,4 @@
 {
   "name": "Exportador de datos de hojas de cálculo",
-  "description": "Exporta una hoja de Excel a CSV, TSV, JSON o Markdown en tu navegador. Elige una hoja y un rango de celdas, previsualiza los datos y descárgalos sin subir tu libro."
+  "description": "Exporta una hoja de Excel a CSV, TSV, JSON o Markdown, o descarga todas las hojas como archivos CSV separados en un ZIP. Previsualiza una hoja o un rango en tu navegador."
 }

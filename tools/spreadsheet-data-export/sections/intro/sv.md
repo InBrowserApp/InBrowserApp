@@ -4,6 +4,12 @@
 
 Standardområdet är den minsta rektangel som innehåller sparade värden eller formler. Tomma celler och rader inom rektangeln finns kvar i resultatet. Du kan ange ett annat område, till exempel A1:D20, och välja Tillämpa område. Ett tomt blad ger en tom textfil eller en tom JSON-array, om du inte uttryckligen väljer ett område.
 
+## Exportera alla Excel-blad till CSV i en ZIP-fil
+
+Öppna en arbetsbok med flera kalkylblad och välj **Ladda ner alla blad som CSV (ZIP)**. ZIP-filen innehåller en CSV-fil per kalkylblad. Varje fil får samma namn som bladfliken. En arbetsbok med flikarna January och February ger till exempel `January.csv` och `February.csv` i en enda nedladdning. Tecken som inte får användas i filnamn ersätts, och identiska filnamn får ett nummer.
+
+Arkivet innehåller även dolda och tomma kalkylblad. Varje CSV-fil använder sitt kalkylblads standardområde för data, med formaterade cellvärden och UTF-8-kodad text. Använd det enskilda kalkylbladets exportinställningar om du vill exportera bara en del av det, välja ett annat format eller återge värden på ett annat sätt.
+
 ## Välj hur värden och rubriker ska återges
 
 Formaterad text följer talformat som stöds och bevarar visade datum och talformat med inledande nollor där det är möjligt. Format som beror på regionala inställningar kan skilja sig från Excel. Lagrade värden bevarar tal och booleska värden; datum förblir Excels serienummer utan att tilldelas en tidszon. Textceller behåller sin text i båda lägena. Formler använder sina sparade resultat utan omberäkning. Ett saknat sparat resultat blir en tom cell, med en notis i gränssnittet. Kalkylbladsfel förblir läsbara strängar som #DIV/0!.
@@ -14,4 +20,4 @@ CSV och TSV omger fält som innehåller avgränsare, citattecken eller radbrytni
 
 Arbetsboken stannar i den här webbläsaren och laddas inte upp eller sparas av verktyget. Makron, skript och externa dataanslutningar körs inte och uppdateras inte. Dolda rader och kolumner tas med i det valda området. Sammanfogade celler utökas inte till upprepade värden. Diagram, bilder, kommentarer och arbetsbokens formatering ingår inte i dessa textformat.
 
-Krypterade eller skadade arbetsböcker och arbetsböcker som inte stöds ger ett tydligt felmeddelande. Det finns inga fasta gränser för filstorlek eller antal kalkylblad, rader eller kolumner, men en stor export kan överskrida webbläsarens minne. Verktyget exporterar sparade data; det redigerar inte arbetsboken och garanterar inte att ett annat kalkylprogram tolkar fält med vanlig text på samma sätt.
+Krypterade eller skadade arbetsböcker och arbetsböcker som inte stöds ger ett tydligt felmeddelande. Stora exporter kan kräva mer minne än webbläsaren har tillgång till. Verktyget exporterar sparade data; det redigerar inte arbetsboken och garanterar inte att ett annat kalkylprogram tolkar fält med vanlig text på samma sätt.

@@ -4,6 +4,12 @@ Mở tệp .xlsx, .xlsm, .xltx hoặc .xltm trên thiết bị hoặc thả tệ
 
 Phạm vi ô mặc định là vùng hình chữ nhật nhỏ nhất chứa các giá trị hoặc công thức đã lưu. Các ô và hàng trống bên trong vùng đó vẫn được giữ trong kết quả. Bạn có thể nhập phạm vi khác, chẳng hạn A1:D20, rồi chọn Áp dụng phạm vi. Trang tính trống tạo ra tệp văn bản trống hoặc mảng JSON rỗng, trừ khi bạn chọn một phạm vi cụ thể.
 
+## Xuất tất cả trang tính Excel sang CSV trong một tệp ZIP
+
+Mở sổ làm việc có nhiều trang tính rồi chọn **Tải tất cả trang tính dưới dạng CSV (ZIP)**. Tệp ZIP chứa một tệp CSV cho mỗi trang tính, đặt theo tên trên thẻ trang tính. Ví dụ, sổ làm việc có hai thẻ January và February sẽ cho ra `January.csv` và `February.csv` trong cùng một lượt tải. Công cụ thay thế các ký tự không dùng được trong tên tệp và thêm số vào tên bị trùng.
+
+Tệp ZIP bao gồm cả trang tính ẩn và trống. Mỗi tệp CSV dùng phạm vi dữ liệu mặc định của trang tính tương ứng, với các giá trị đã định dạng và văn bản UTF-8. Để chỉ xuất một phần trang tính hoặc chọn định dạng hay cách lấy giá trị khác, hãy dùng các tùy chọn xuất riêng cho từng trang tính.
+
 ## Chọn cách biểu diễn giá trị và hàng tiêu đề
 
 Văn bản đã định dạng tuân theo các định dạng số được hỗ trợ, giữ cách hiển thị ngày tháng và định dạng số có số 0 ở đầu khi có thể. Các định dạng phụ thuộc vào thiết lập vùng có thể khác với Excel. Giá trị được lưu giữ nguyên số và giá trị boolean; ngày tháng vẫn là số sê-ri Excel và không được gán múi giờ. Các ô văn bản giữ nguyên nội dung ở cả hai chế độ. Công thức sử dụng kết quả đã lưu mà không tính toán lại. Kết quả chưa được lưu trở thành ô trống, kèm thông báo trong giao diện. Lỗi bảng tính vẫn là các chuỗi có thể đọc được, chẳng hạn #DIV/0!.
@@ -14,4 +20,4 @@ CSV và TSV đặt các trường chứa dấu phân cách, dấu ngoặc kép h
 
 Sổ làm việc của bạn luôn ở trong trình duyệt này và không được công cụ tải lên hoặc lưu lại. Macro, tập lệnh và kết nối dữ liệu bên ngoài không được thực thi hoặc làm mới. Các hàng và cột ẩn được bao gồm trong phạm vi đã chọn. Ô gộp không được mở rộng thành các giá trị lặp lại. Biểu đồ, hình ảnh, nhận xét và kiểu định dạng của sổ làm việc không nằm trong các định dạng văn bản này.
 
-Sổ làm việc được mã hóa, bị hỏng hoặc không được hỗ trợ sẽ có thông báo lỗi rõ ràng. Không có giới hạn cố định về kích thước tệp, số trang tính, số hàng hoặc số cột, nhưng việc xuất dữ liệu lớn có thể vượt quá bộ nhớ của trình duyệt. Công cụ xuất dữ liệu đã lưu; công cụ không chỉnh sửa sổ làm việc hoặc đảm bảo rằng ứng dụng bảng tính khác sẽ diễn giải các trường văn bản thuần túy theo cùng một cách.
+Sổ làm việc được mã hóa, bị hỏng hoặc không được hỗ trợ sẽ có thông báo lỗi rõ ràng. Việc xuất dữ liệu lớn có thể vượt quá bộ nhớ của trình duyệt. Công cụ xuất dữ liệu đã lưu; công cụ không chỉnh sửa sổ làm việc hoặc đảm bảo rằng ứng dụng bảng tính khác sẽ diễn giải các trường văn bản thuần túy theo cùng một cách.

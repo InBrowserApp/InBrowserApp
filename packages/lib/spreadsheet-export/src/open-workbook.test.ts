@@ -143,3 +143,25 @@ test("handles malformed workbooks, unavailable scripts, worker construction and 
   aborted.abort(new Error("closed"))
   expect(() => openWorkbook(source, aborted.signal)).toThrow("closed")
 })
+
+test("pairs archive and worksheet responses with their request IDs", async () => {
+  const { worker, session } = await setup()
+  const signal = new AbortController().signal
+  const worksheet = session.export(options, signal)
+  const archive = session.exportAllCsv(signal)
+  const output = {
+    blob: new Blob(),
+    filename: "test-csv.zip",
+    missingCached: 0,
+  }
+  expect(worker.postMessage).toHaveBeenLastCalledWith({
+    type: "archive",
+    id: 2,
+  })
+  worker.onmessage?.({ data: { type: "archive", id: 2, output } })
+  worker.onmessage?.({
+    data: { type: "export", id: 1, output: { text: "one" } },
+  })
+  expect(await archive).toBe(output)
+  expect(await worksheet).toEqual({ text: "one" })
+})

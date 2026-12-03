@@ -1,4 +1,4 @@
 {
   "name": "Trình xuất dữ liệu bảng tính",
-  "description": "Xuất trang tính Excel sang CSV, TSV, JSON hoặc Markdown trong trình duyệt. Chọn trang tính và phạm vi ô, xem trước dữ liệu rồi tải xuống mà không cần tải sổ làm việc lên."
+  "description": "Xuất một trang tính Excel sang CSV, TSV, JSON hoặc Markdown, hoặc tải mọi trang tính thành các tệp CSV riêng trong một tệp ZIP. Xem trước trang tính hoặc phạm vi ô ngay trong trình duyệt."
 }
