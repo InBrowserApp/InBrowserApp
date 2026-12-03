@@ -1,6 +1,6 @@
 import { expect, it } from "vitest"
 import type { Samples } from "./core/raw"
-import { engineering, plotData } from "./plot-data"
+import { engineering, linearTicks, logTicks, plotData } from "./plot-data"
 
 function create(points: number, y: (point: number) => number): Samples {
   return {
@@ -8,6 +8,7 @@ function create(points: number, y: (point: number) => number): Samples {
     points,
     stepped: false,
     complex: false,
+    logarithmic: false,
     axis: { name: "time", kind: "time" },
     variables: [
       { name: "time", kind: "time" },
@@ -63,9 +64,31 @@ it("preserves gaps and omits samples without a positive log coordinate", () => {
   expect(empty.xMax).toBe(1)
 })
 
+it("breaks the trace at an invalid horizontal coordinate", () => {
+  const data = {
+    ...create(5, (point) => point),
+    x: (point: number) => (point === 2 ? NaN : point),
+  }
+  const plot = plotData(data, 1, { start: 0, end: 5 }, "magnitude", false)
+  expect(plot.points.map((point) => point?.i)).toEqual([0, 1, undefined, 3, 4])
+  expect([plot.xMin, plot.xMax]).toEqual([0, 4])
+})
+
 it("chooses scaled engineering units without scaling angles or unitless axes", () => {
   expect(engineering("s", 0, 0.003)).toEqual({ factor: 1e-3, label: "ms" })
   expect(engineering("Hz", 1, 8e6)).toEqual({ factor: 1e6, label: "MHz" })
   expect(engineering("°", 0, 0.1)).toEqual({ factor: 1, label: "°" })
   expect(engineering("", 0, 5)).toEqual({ factor: 1, label: "" })
+})
+
+it("uses readable intervals inside the actual linear axis bounds", () => {
+  expect(linearTicks(0, 0.016, 4)).toEqual([0, 0.005, 0.01, 0.015])
+  expect(linearTicks(-0.05971, 1.0549, 5)).toEqual([0, 0.25, 0.5, 0.75, 1])
+  expect(linearTicks(5, 5, 4)).toEqual([5])
+})
+
+it("uses powers of ten for broad frequency sweeps and 2 and 5 for a short sweep", () => {
+  expect(logTicks(99, 2e6, 4)).toEqual([100, 10000, 1000000])
+  expect(logTicks(1, 10, 4)).toEqual([1, 2, 5, 10])
+  expect(logTicks(3, 4, 3)).toEqual([3, 3.5, 4])
 })

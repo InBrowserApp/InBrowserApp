@@ -44,10 +44,9 @@ function binary(
     fast?: boolean
     complex?: boolean
     doubles?: boolean
-    axis?: boolean
   } = {}
 ) {
-  const { wide, bom, fast, complex, doubles, axis = true } = options
+  const { wide, bom, fast, complex, doubles } = options
   const title = props + "\nBinary:\n"
   const text = wide ? title.replace(/\n/g, "\r\n") : title
   const prefix = wide
@@ -57,7 +56,7 @@ function binary(
       ])
     : encoder.encode(text)
   const size = complex ? 16 : doubles ? 8 : 4
-  const firstSize = axis ? Math.max(8, size) : size
+  const firstSize = Math.max(8, size)
   const count = rows[0]!.length
   const result = new Uint8Array(
     prefix.length + rows.length * (firstSize + (count - 1) * size)
@@ -127,14 +126,20 @@ describe("LTspice waveform storage", () => {
     expect(scope.real(0, 1)).toBe(1.123456789)
     const scalar = read(
       binary(
-        header("real", "0 V(out) voltage", 1, "Operating Point"),
-        [[[0.5]]],
-        { axis: false }
+        header(
+          "real",
+          "0 V(in) voltage\n1 V(out) voltage\n2 I(R1) current",
+          1,
+          "Operating Point"
+        ),
+        [[[1], [0.5], [0.00005]]]
       )
     )
     expect(scalar.axis).toBeUndefined()
     expect(scalar.x(0)).toBe(1)
-    expect(sample(scalar, 0, 0, "magnitude")).toBe(0.5)
+    expect(sample(scalar, 0, 0, "magnitude")).toBe(1)
+    expect(sample(scalar, 0, 1, "magnitude")).toBe(0.5)
+    expect(sample(scalar, 0, 2, "magnitude")).toBeCloseTo(0.00005, 10)
   })
 
   it("reads interleaved complex binary data with pure frequency on the horizontal axis", () => {
@@ -192,6 +197,37 @@ describe("LTspice waveform storage", () => {
     expect(await exportCsv(data, 1, runs(data)[0]!).text()).toBe(
       '"frequency","V(out) (real)","V(out) (imaginary)"\r\n1000,3,-4\r\n2000,0,1\r\n'
     )
+  })
+
+  it("selects one run per point for a fixed-frequency stepped AC simulation", async () => {
+    const data = read(
+      ascii(
+        header("complex forward stepped log", ac, 3, "AC Analysis"),
+        "0 1e6,0 .1,0\n1 1e6,0 .3,0\n2 1e6,0 .2,0"
+      )
+    )
+    expect(data.logarithmic).toBe(true)
+    expect(runs(data)).toEqual([
+      { start: 0, end: 1 },
+      { start: 1, end: 2 },
+      { start: 2, end: 3 },
+    ])
+    expect(await exportCsv(data, 1, runs(data)[1]!).text()).toBe(
+      '"frequency","V(out) (real)","V(out) (imaginary)"\r\n1000000,0.3,0\r\n'
+    )
+  })
+
+  it("keeps an ordinary multi-point run before a final singleton", () => {
+    const data = read(
+      ascii(
+        header("real forward stepped", "0 time time\n1 V(out) voltage", 3),
+        "0 0 0\n1 1 1\n2 0 2"
+      )
+    )
+    expect(runs(data)).toEqual([
+      { start: 0, end: 2 },
+      { start: 2, end: 3 },
+    ])
   })
 
   it("retains descending DC axis values and labels dangerous spreadsheet headers as text", async () => {

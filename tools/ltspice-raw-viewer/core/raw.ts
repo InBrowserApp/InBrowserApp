@@ -3,6 +3,7 @@ export type Samples = {
   plot: string
   complex: boolean
   stepped: boolean
+  logarithmic: boolean
   variables: Variable[]
   axis: Variable | undefined
   points: number
@@ -33,6 +34,7 @@ function header(bytes: Uint8Array) {
     }
     start = end + width
   }
+  return undefined
 }
 
 function readVariables(text: string, expected: number) {
@@ -57,26 +59,26 @@ function binaryReaders(
   variables: number,
   complex: boolean,
   fast: boolean,
-  doubles: boolean,
-  hasAxis: boolean
+  doubles: boolean
 ): Readers | undefined {
   const size = complex ? 16 : doubles ? 8 : 4
-  const axisSize = hasAxis ? Math.max(8, size) : size
-  const stride = axisSize + (variables - 1) * size
+  // LTspice writes the first real variable as a double even in axisless plots.
+  const firstSize = Math.max(8, size)
+  const stride = firstSize + (variables - 1) * size
   const end = offset + stride * points
   if (!Number.isSafeInteger(end) || end > buffer.byteLength) return
   const data = new DataView(buffer)
   const position = (point: number, index: number) => {
-    const before = index === 0 ? 0 : axisSize + (index - 1) * size
+    const before = index === 0 ? 0 : firstSize + (index - 1) * size
     if (fast) {
-      const valueSize = index === 0 ? axisSize : size
+      const valueSize = index === 0 ? firstSize : size
       return offset + before * points + point * valueSize
     }
     return offset + point * stride + before
   }
   const real: Readers["real"] = (point, index) => {
     const byte = position(point, index)
-    return (index === 0 ? axisSize : size) === 4
+    return index > 0 && size === 4
       ? data.getFloat32(byte, true)
       : data.getFloat64(byte, true)
   }
@@ -179,8 +181,7 @@ export function parseRaw(buffer: ArrayBuffer): RawResult {
         count,
         complex,
         flags.has("fastaccess"),
-        flags.has("double"),
-        axis !== undefined
+        flags.has("double")
       )
     : textReaders(
         section.decoder.decode(bytes.subarray(section.offset)),
@@ -202,6 +203,7 @@ export function parseRaw(buffer: ArrayBuffer): RawResult {
       plot,
       complex,
       stepped: flags.has("stepped"),
+      logarithmic: flags.has("log"),
       axis,
       x,
       ...readers,

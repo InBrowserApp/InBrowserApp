@@ -36,7 +36,7 @@ export function Results({
   const [signal, setSignal] = useState(output < 0 ? base : output)
   const [run, setRun] = useState(0)
   const [mode, setMode] = useState<Mode>("magnitude")
-  const [log, setLog] = useState(true)
+  const [log, setLog] = useState(data.logarithmic)
   const [width, setWidth] = useState(740)
   const area = useRef<HTMLDivElement>(null)
   const range = ranges[run]!
@@ -164,7 +164,7 @@ export function Results({
             signal={signal}
             range={range}
             mode={mode}
-            log={Boolean(allowLog && log)}
+            log={allowLog && log}
             width={width}
             m={m}
             lang={lang}

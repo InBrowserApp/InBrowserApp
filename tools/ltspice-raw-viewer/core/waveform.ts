@@ -19,6 +19,13 @@ export function runs(data: Samples): Range[] {
     } else if (increment) direction = increment
     previous = next
   }
+  // A stepped .ac list with one frequency stores one sample per run.
+  if (!direction && !results.length) {
+    return Array.from({ length: data.points }, (_, i) => ({
+      start: i,
+      end: i + 1,
+    }))
+  }
   results.push({ start, end: data.points })
   return results
 }

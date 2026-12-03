@@ -1,7 +1,7 @@
 import { useMemo } from "react"
 import type { Samples } from "./core/raw"
 import type { Mode, Range } from "./core/waveform"
-import { engineering, plotData } from "./plot-data"
+import { engineering, linearTicks, logTicks, plotData } from "./plot-data"
 import type { Messages } from "./types"
 
 const units: Record<string, string> = {
@@ -9,8 +9,36 @@ const units: Record<string, string> = {
   frequency: "Hz",
   voltage: "V",
   current: "A",
+  device_current: "A",
+  subckt_current: "A",
   power: "W",
   resistance: "Ω",
+}
+
+function horizontalTicks(
+  values: number[],
+  position: (value: number) => number,
+  format: (value: number) => string,
+  left: number,
+  right: number
+) {
+  let previousRight = left - 8
+  return values.map((value) => {
+    const x = position(value)
+    const label = format(value)
+    const halfWidth = (label.length * 8) / 2
+    const anchor =
+      x - halfWidth < left ? "start" : x + halfWidth > right ? "end" : "middle"
+    const labelLeft =
+      anchor === "start"
+        ? x
+        : anchor === "end"
+          ? x - 2 * halfWidth
+          : x - halfWidth
+    const visible = labelLeft >= previousRight + 8
+    if (visible) previousRight = labelLeft + 2 * halfWidth
+    return { x, anchor, label: visible ? label : undefined, value }
+  })
 }
 
 export function WaveformChart({
@@ -56,18 +84,35 @@ export function WaveformChart({
   const ylabel = yUnits.label
     ? `${variable.name} (${yUnits.label})`
     : variable.name
-  const fmt = new Intl.NumberFormat(lang, { maximumSignificantDigits: 5 })
-  const fractions = width < 520 ? [0, 1 / 3, 2 / 3, 1] : [0, 0.25, 0.5, 0.75, 1]
-  const xLow = log ? Math.log10(model.xMin) : model.xMin
-  const xHigh = log ? Math.log10(model.xMax) : model.xMax
+  const fmt = new Intl.NumberFormat(lang, {
+    maximumSignificantDigits: 5,
+    useGrouping: false,
+  })
+  const logScale = log && model.xMin > 0
+  const scaleX = logScale ? Math.log10 : (value: number) => value
+  const xLow = scaleX(model.xMin)
+  const xHigh = scaleX(model.xMax)
   const xPos = (value: number) => {
-    const sample = log ? Math.log10(value) : value
     return xLow === xHigh
       ? (left + right) / 2
-      : left + (right - left) * ((sample - xLow) / (xHigh - xLow))
+      : left + (right - left) * ((scaleX(value) - xLow) / (xHigh - xLow))
   }
   const yPos = (value: number) =>
     bottom - (bottom - top) * ((value - model.yMin) / (model.yMax - model.yMin))
+  const xTickCount = Math.min(8, Math.floor((right - left) / 68) + 1)
+  const xValues = (logScale ? logTicks : linearTicks)(
+    model.xMin,
+    model.xMax,
+    xTickCount
+  )
+  const xTicks = horizontalTicks(
+    xValues,
+    xPos,
+    (value) => fmt.format(value / xUnits.factor),
+    left,
+    right
+  )
+  const yTicks = linearTicks(model.yMin, model.yMax, 5)
   let path = ""
   let segment = 0
   for (const point of model.points) {
@@ -100,11 +145,18 @@ export function WaveformChart({
       >
         {ylabel}
       </text>
-      {[0, 0.25, 0.5, 0.75, 1].map((fraction) => {
-        const value = model.yMin + fraction * (model.yMax - model.yMin)
-        const y = bottom - fraction * (bottom - top)
+      <rect
+        x={left}
+        y={top}
+        width={right - left}
+        height={bottom - top}
+        className="stroke-border"
+        fill="none"
+      />
+      {yTicks.map((value) => {
+        const y = yPos(value)
         return (
-          <g key={fraction}>
+          <g key={value}>
             <line
               x1={left}
               x2={right}
@@ -118,32 +170,16 @@ export function WaveformChart({
           </g>
         )
       })}
-      {(xLow === xHigh ? [0.5] : fractions).map((fraction) => {
-        const axis = xLow + (xHigh - xLow) * fraction
-        const x = left + fraction * (right - left)
-        const value = (log ? 10 ** axis : axis) / xUnits.factor
-        return (
-          <g key={fraction}>
-            <line
-              x1={x}
-              x2={x}
-              y1={top}
-              y2={bottom}
-              className="stroke-border"
-            />
-            <text
-              x={x}
-              y={bottom + 19}
-              direction="ltr"
-              textAnchor={
-                fraction === 0 ? "start" : fraction === 1 ? "end" : "middle"
-              }
-            >
-              {fmt.format(value)}
+      {xTicks.map(({ x, anchor, label, value }) => (
+        <g key={value}>
+          <line x1={x} x2={x} y1={top} y2={bottom} className="stroke-border" />
+          {label && (
+            <text x={x} y={bottom + 19} direction="ltr" textAnchor={anchor}>
+              {label}
             </text>
-          </g>
-        )
-      })}
+          )}
+        </g>
+      ))}
       <text x={width / 2} y={height - 12} textAnchor="middle">
         {xlabel}
       </text>
