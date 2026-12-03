@@ -1,0 +1,16 @@
+{
+  "open": "Abrir KML ou KMZ",
+  "example": "Testar um exemplo",
+  "drop": "Solte um arquivo .kml ou .kmz aqui",
+  "loading": "Abrindo o arquivo de mapa…",
+  "invalid": "Não foi possível abrir este arquivo. Verifique se ele é um arquivo KML ou KMZ válido.",
+  "noGeometry": "Este arquivo não contém geometrias que possam ser exibidas.",
+  "map": "Mapa KML",
+  "fit": "Ajustar aos dados",
+  "zoomIn": "Aproximar",
+  "zoomOut": "Afastar",
+  "features": "Feições",
+  "feature": "Feição {number}",
+  "attributes": "Atributos",
+  "noAttributes": "Esta feição não tem atributos."
+}

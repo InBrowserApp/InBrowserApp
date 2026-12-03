@@ -2028,6 +2028,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-kmz-converter",
   },
   {
+    category: "geo",
+    name: "Visor de KML y KMZ",
+    slug: "kml-viewer",
+  },
+  {
     category: "image",
     name: "Creador de gráficos de punto y ganchillo filet",
     slug: "knitting-crochet-chart-maker",

@@ -1,0 +1,16 @@
+{
+  "open": "KML 또는 KMZ 열기",
+  "example": "예제 사용하기",
+  "drop": "여기에 .kml 또는 .kmz 파일 끌어 놓기",
+  "loading": "지도 파일을 여는 중…",
+  "invalid": "파일을 열 수 없습니다. 올바른 KML 또는 KMZ 파일인지 확인하세요.",
+  "noGeometry": "이 파일에는 지원되는 지도 도형이 없습니다.",
+  "map": "KML 지도",
+  "fit": "데이터에 맞추기",
+  "zoomIn": "확대",
+  "zoomOut": "축소",
+  "features": "피처",
+  "feature": "피처 {number}",
+  "attributes": "속성",
+  "noAttributes": "이 피처에는 속성이 없습니다."
+}

@@ -18,7 +18,8 @@
     "./geotiff": "./src/geotiff.ts",
     "./geotiff-example": "./src/geotiff-example.ts",
     "./mbtiles": "./src/mbtiles.ts",
-    "./mbtiles-source": "./src/mbtiles-source.ts"
+    "./mbtiles-source": "./src/mbtiles-source.ts",
+    "./kml": "./src/kml.ts"
   },
   "dependencies": {
     "@types/geojson": "catalog:",
@@ -33,6 +34,7 @@
     "geotiff": "catalog:",
     "@mapbox/vector-tile": "catalog:",
     "pbf": "catalog:",
-    "sql.js": "catalog:"
+    "sql.js": "catalog:",
+    "@tmcw/togeojson": "catalog:"
   }
 }

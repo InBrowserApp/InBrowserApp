@@ -2028,6 +2028,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-kmz-converter",
   },
   {
+    category: "geo",
+    name: "عارض ملفات KML وKMZ",
+    slug: "kml-viewer",
+  },
+  {
     category: "image",
     name: "منشئ مخططات التريكو وكروشيه الفيليه",
     slug: "knitting-crochet-chart-maker",

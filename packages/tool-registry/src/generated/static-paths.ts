@@ -37262,6 +37262,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "kml-viewer",
+    language: "ar",
+  },
+  {
+    slug: "kml-viewer",
+    language: "de",
+  },
+  {
+    slug: "kml-viewer",
+    language: "en",
+  },
+  {
+    slug: "kml-viewer",
+    language: "es",
+  },
+  {
+    slug: "kml-viewer",
+    language: "fr",
+  },
+  {
+    slug: "kml-viewer",
+    language: "he",
+  },
+  {
+    slug: "kml-viewer",
+    language: "hi",
+  },
+  {
+    slug: "kml-viewer",
+    language: "id",
+  },
+  {
+    slug: "kml-viewer",
+    language: "it",
+  },
+  {
+    slug: "kml-viewer",
+    language: "ja",
+  },
+  {
+    slug: "kml-viewer",
+    language: "ko",
+  },
+  {
+    slug: "kml-viewer",
+    language: "ms",
+  },
+  {
+    slug: "kml-viewer",
+    language: "nl",
+  },
+  {
+    slug: "kml-viewer",
+    language: "no",
+  },
+  {
+    slug: "kml-viewer",
+    language: "pl",
+  },
+  {
+    slug: "kml-viewer",
+    language: "pt",
+  },
+  {
+    slug: "kml-viewer",
+    language: "ru",
+  },
+  {
+    slug: "kml-viewer",
+    language: "sv",
+  },
+  {
+    slug: "kml-viewer",
+    language: "th",
+  },
+  {
+    slug: "kml-viewer",
+    language: "tr",
+  },
+  {
+    slug: "kml-viewer",
+    language: "vi",
+  },
+  {
+    slug: "kml-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "kml-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "knitting-crochet-chart-maker",
     language: "ar",
   },

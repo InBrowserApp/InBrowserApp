@@ -1,0 +1,16 @@
+{
+  "open": "Mở KML hoặc KMZ",
+  "example": "Dùng thử ví dụ",
+  "drop": "Thả tệp .kml hoặc .kmz vào đây",
+  "loading": "Đang mở tệp bản đồ…",
+  "invalid": "Không thể mở tệp này. Hãy kiểm tra xem đây có phải là tệp KML hoặc KMZ hợp lệ không.",
+  "noGeometry": "Tệp này không có hình học bản đồ được hỗ trợ.",
+  "map": "Bản đồ KML",
+  "fit": "Vừa với dữ liệu",
+  "zoomIn": "Phóng to",
+  "zoomOut": "Thu nhỏ",
+  "features": "Đối tượng",
+  "feature": "Đối tượng {number}",
+  "attributes": "Thuộc tính",
+  "noAttributes": "Đối tượng này không có thuộc tính."
+}

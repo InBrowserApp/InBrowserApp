@@ -52031,6 +52031,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "kml-viewer",
+    category: "geo",
+    icon: "layers",
+    tags: ["kml", "kmz", "google earth", "map", "placemark", "gis", "viewer"],
+    locales: {
+      ar: {
+        name: "عارض ملفات KML وKMZ",
+        description:
+          "افتح ملفات KML وKMZ عبر الإنترنت. استعرض العلامات المكانية والمسارات والحدود على خريطة تفاعلية، واطّلع على أسماء المعالم وخصائصها. تبقى الملفات في متصفحك.",
+      },
+      de: {
+        name: "KML- und KMZ-Betrachter",
+        description:
+          "KML- und KMZ-Dateien online öffnen, Ortsmarkierungen, Routen und Grenzen auf einer interaktiven Karte anzeigen und Namen und Attribute prüfen. Dateien bleiben in deinem Browser.",
+      },
+      en: {
+        name: "KML & KMZ Viewer",
+        description:
+          "Open KML and KMZ files online. View placemarks, routes, and boundaries on an interactive map, and inspect feature names and attributes. Files stay in your browser.",
+      },
+      es: {
+        name: "Visor de KML y KMZ",
+        description:
+          "Abre archivos KML y KMZ en línea. Explora marcas de posición, rutas y límites en un mapa interactivo y consulta sus nombres y atributos. Los archivos se quedan en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse KML et KMZ",
+        description:
+          "Ouvrez vos fichiers KML et KMZ en ligne. Affichez les repères, les itinéraires et les limites sur une carte interactive et consultez le nom et les attributs des entités. Vos fichiers restent dans votre navigateur.",
+      },
+      he: {
+        name: "מציג קובצי KML ו־KMZ",
+        description:
+          "פתחו קובצי KML ו־KMZ באינטרנט. הציגו סמני מיקום, מסלולים וגבולות במפה אינטראקטיבית, ועיינו בשמות ובמאפיינים של הישויות הגאוגרפיות. הקבצים נשארים בדפדפן.",
+      },
+      hi: {
+        name: "KML और KMZ व्यूअर",
+        description:
+          "KML और KMZ फ़ाइलें ऑनलाइन खोलें। इंटरैक्टिव मानचित्र पर स्थान-चिह्न, रास्ते और सीमाएँ देखें और उनके नाम व विशेषताएँ जाँचें। फ़ाइलें आपके ब्राउज़र में ही रहती हैं।",
+      },
+      id: {
+        name: "Penampil KML & KMZ",
+        description:
+          "Buka file KML dan KMZ secara online. Lihat penanda tempat, rute, dan batas di peta interaktif, serta periksa nama dan atribut fitur. File diproses di browser Anda.",
+      },
+      it: {
+        name: "Visualizzatore KML e KMZ",
+        description:
+          "Apri file KML e KMZ online. Visualizza segnaposto, percorsi e confini su una mappa interattiva e consulta i nomi e gli attributi degli elementi. I file restano nel browser.",
+      },
+      ja: {
+        name: "KML・KMZ ビューアー",
+        description:
+          "KML・KMZ ファイルをオンラインで開き、インタラクティブな地図で目印や経路、境界を表示して、地物の名前や属性を確認できます。ファイルはブラウザ内で処理されます。",
+      },
+      ko: {
+        name: "KML 및 KMZ 뷰어",
+        description:
+          "온라인에서 KML과 KMZ 파일을 열어 대화형 지도에서 위치표시, 경로, 경계를 살펴보고 피처 이름과 속성을 확인하세요. 파일은 브라우저에서 처리됩니다.",
+      },
+      ms: {
+        name: "Pemapar KML dan KMZ",
+        description:
+          "Buka fail KML dan KMZ dalam talian. Lihat penanda lokasi, laluan dan sempadan pada peta interaktif serta semak nama dan atribut ciri. Fail kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "KML- en KMZ-viewer",
+        description:
+          "Open KML- en KMZ-bestanden online. Bekijk plaatsmarkeringen, routes en grenzen op een interactieve kaart en raadpleeg de namen en attributen van kaartobjecten. Bestanden blijven in je browser.",
+      },
+      no: {
+        name: "KML- og KMZ-viser",
+        description:
+          "Åpne KML- og KMZ-filer på nett. Se stedsmarkører, ruter og grenser på et interaktivt kart, og undersøk navn og egenskaper for hvert objekt. Filene blir i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka KML i KMZ",
+        description:
+          "Otwieraj pliki KML i KMZ online. Przeglądaj znaczniki, trasy i granice na interaktywnej mapie oraz sprawdzaj nazwy i atrybuty obiektów. Pliki pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de KML e KMZ",
+        description:
+          "Abra arquivos KML e KMZ online. Explore marcadores, rotas e limites em um mapa interativo e consulte os nomes e atributos das feições. Os arquivos ficam no navegador.",
+      },
+      ru: {
+        name: "Просмотр KML и KMZ",
+        description:
+          "Открывайте файлы KML и KMZ онлайн. Просматривайте метки, маршруты и границы на интерактивной карте и изучайте названия и атрибуты объектов. Файлы остаются в браузере.",
+      },
+      sv: {
+        name: "KML- och KMZ-visare",
+        description:
+          "Öppna KML- och KMZ-filer online. Visa platsmarkörer, rutter och gränser på en interaktiv karta och granska objektens namn och attribut. Filerna stannar i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดู KML และ KMZ",
+        description:
+          "เปิดไฟล์ KML และ KMZ ออนไลน์ ดูหมุด เส้นทาง และขอบเขตบนแผนที่แบบโต้ตอบ พร้อมตรวจสอบชื่อและแอตทริบิวต์ของข้อมูล ไฟล์จะได้รับการประมวลผลในเบราว์เซอร์",
+      },
+      tr: {
+        name: "KML ve KMZ Görüntüleyici",
+        description:
+          "KML ve KMZ dosyalarını çevrimiçi açın. Yer işaretlerini, rotaları ve sınırları etkileşimli haritada görün, coğrafi detayların adlarını ve özniteliklerini inceleyin. Dosyalar tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Trình xem KML và KMZ",
+        description:
+          "Mở tệp KML và KMZ trực tuyến, xem dấu vị trí, tuyến đường và ranh giới trên bản đồ tương tác, rồi kiểm tra tên và thuộc tính của đối tượng. Tệp được xử lý trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "KML 和 KMZ 查看器",
+        description:
+          "在线打开 KML 和 KMZ 文件，在交互式地图上查看地标、路径和边界，并检查要素名称和属性。文件留在您的浏览器中处理。",
+      },
+      "zh-TW": {
+        name: "KML 與 KMZ 檢視器",
+        description:
+          "在線上開啟 KML 和 KMZ 檔案，在互動地圖上檢視地標、路線及邊界，並查看圖徵名稱和屬性。檔案只在瀏覽器內處理。",
+      },
+    },
+  },
+  {
     slug: "knitting-crochet-chart-maker",
     category: "image",
     icon: "layout-grid",

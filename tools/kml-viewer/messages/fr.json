@@ -1,0 +1,16 @@
+{
+  "open": "Ouvrir un fichier KML ou KMZ",
+  "example": "Essayer un exemple",
+  "drop": "Déposez un fichier .kml ou .kmz ici",
+  "loading": "Ouverture du fichier cartographique…",
+  "invalid": "Impossible d’ouvrir ce fichier. Vérifiez qu’il s’agit d’un fichier KML ou KMZ valide.",
+  "noGeometry": "Ce fichier ne contient aucune géométrie prise en charge.",
+  "map": "Carte KML",
+  "fit": "Cadrer sur les données",
+  "zoomIn": "Zoom avant",
+  "zoomOut": "Zoom arrière",
+  "features": "Entités",
+  "feature": "Entité {number}",
+  "attributes": "Attributs",
+  "noAttributes": "Cette entité n’a aucun attribut."
+}

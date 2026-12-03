@@ -1,0 +1,16 @@
+{
+  "open": "Buka KML atau KMZ",
+  "example": "Cuba contoh",
+  "drop": "Lepaskan fail .kml atau .kmz di sini",
+  "loading": "Sedang membuka fail peta…",
+  "invalid": "Fail ini tidak dapat dibuka. Pastikan format KML atau KMZ fail ini sah.",
+  "noGeometry": "Fail ini tidak mengandungi geometri yang boleh dipaparkan pada peta.",
+  "map": "Peta KML",
+  "fit": "Papar seluruh kawasan data",
+  "zoomIn": "Zum masuk",
+  "zoomOut": "Zum keluar",
+  "features": "Ciri",
+  "feature": "Ciri {number}",
+  "attributes": "Atribut",
+  "noAttributes": "Ciri ini tidak mempunyai atribut."
+}
