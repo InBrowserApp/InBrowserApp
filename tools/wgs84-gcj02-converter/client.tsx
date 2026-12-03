@@ -1,4 +1,5 @@
-import { useState } from "react"
+import { useId, useState } from "react"
+import type { ClipboardEvent } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Card, CardContent, CardHeader } from "@workspace/ui/components/ui/card"
@@ -9,11 +10,12 @@ import type { System } from "./coordinates"
 import type { Messages } from "./messages"
 
 const beijing = { latitude: "39.909230", longitude: "116.397428" }
-const axes = [
-  { key: "latitude", limit: 90 },
-  { key: "longitude", limit: 180 },
-] as const
-const format = (value: number) => value.toFixed(7)
+const axes = ["latitude", "longitude"] as const
+const coordinatePair = /^\s*([+-]?\d+(?:\.\d+)?)\s*,\s*([+-]?\d+(?:\.\d+)?)\s*$/
+
+function formatCoordinates([latitude, longitude]: [number, number]) {
+  return { latitude: latitude.toFixed(7), longitude: longitude.toFixed(7) }
+}
 
 export default function Client({
   messages: m,
@@ -24,38 +26,44 @@ export default function Client({
 }) {
   const [from, setFrom] = useState<System>("WGS84")
   const [input, setInput] = useState({ latitude: "", longitude: "" })
+  const helpId = useId()
+  const errorId = `${helpId}-error`
   const to = from === "WGS84" ? "GCJ-02" : "WGS84"
-  const [latitude, longitude] = axes.map(({ key, limit }) =>
-    decimal(input[key], lang, limit)
-  )
+  const parsed = {
+    latitude: decimal(input.latitude, lang, 90),
+    longitude: decimal(input.longitude, lang, 180),
+  }
+  const { latitude, longitude } = parsed
   const valid = latitude !== undefined && longitude !== undefined
-  const output = valid
-    ? transformCoordinates([latitude, longitude], from)
-    : undefined
-  const hasInput = Boolean(input.latitude.trim() && input.longitude.trim())
-  const error = hasInput
-    ? !valid
-      ? m.invalid
-      : !output
-        ? m.outside
-        : undefined
-    : undefined
-  const result = output?.map(format)
+  const output = valid && transformCoordinates([latitude, longitude], from)
+  const result = output ? formatCoordinates(output) : undefined
+
+  let error: string | undefined
+  if (valid && !output) error = m.outside
+  if (!valid && input.latitude.trim() && input.longitude.trim())
+    error = m.invalid
 
   function swap() {
     setFrom(to)
-    if (result) setInput({ latitude: result[0]!, longitude: result[1]! })
+    if (result) setInput(result)
+  }
+
+  function pastePair(event: ClipboardEvent<HTMLInputElement>) {
+    const pair = coordinatePair.exec(event.clipboardData.getData("text"))
+    if (!pair) return
+    event.preventDefault()
+    setInput({ latitude: pair[1]!, longitude: pair[2]! })
   }
 
   function loadExample() {
     if (from === "WGS84") {
       setInput(beijing)
     } else {
-      const [latitude, longitude] = transformCoordinates(
+      const coordinates = transformCoordinates(
         [Number(beijing.latitude), Number(beijing.longitude)],
         "WGS84"
       )!
-      setInput({ latitude: format(latitude), longitude: format(longitude) })
+      setInput(formatCoordinates(coordinates))
     }
   }
 
@@ -81,7 +89,7 @@ export default function Client({
             </h2>
           </CardHeader>
           <CardContent className="space-y-3">
-            {axes.map(({ key }, index) => (
+            {axes.map((key) => (
               <label className="block space-y-1 text-sm font-medium" key={key}>
                 <span>{m[key]}</span>
                 <Input
@@ -92,27 +100,25 @@ export default function Client({
                   placeholder={beijing[key]}
                   value={input[key]}
                   aria-invalid={
-                    Boolean(input[key].trim()) &&
-                    [latitude, longitude][index] === undefined
+                    Boolean(input[key].trim()) && parsed[key] === undefined
                   }
+                  aria-describedby={error ? `${helpId} ${errorId}` : helpId}
                   onChange={(event) =>
                     setInput({ ...input, [key]: event.target.value })
                   }
-                  onPaste={(event) => {
-                    const pair =
-                      /^\s*([+-]?\d+(?:\.\d+)?)\s*,\s*([+-]?\d+(?:\.\d+)?)\s*$/.exec(
-                        event.clipboardData.getData("text")
-                      )
-                    if (!pair) return
-                    event.preventDefault()
-                    setInput({ latitude: pair[1]!, longitude: pair[2]! })
-                  }}
+                  onPaste={pastePair}
                 />
               </label>
             ))}
-            <p className="text-sm text-muted-foreground">{m.inputHelp}</p>
+            <p id={helpId} className="text-sm text-muted-foreground">
+              {m.inputHelp}
+            </p>
             {error && (
-              <p className="text-sm text-destructive" role="status">
+              <p
+                id={errorId}
+                className="text-sm text-destructive"
+                role="status"
+              >
                 {error}
               </p>
             )}
@@ -127,25 +133,23 @@ export default function Client({
           </CardHeader>
           <CardContent className="space-y-3">
             <dl className="space-y-3 tabular-nums" aria-live="polite">
-              {axes.map(({ key }, index) => (
+              {axes.map((key) => (
                 <div className="space-y-1" key={key}>
                   <dt className="text-sm font-medium">{m[key]}</dt>
                   <dd
                     className="flex h-8 items-center rounded-lg border bg-muted/35 px-2.5 font-mono text-sm"
                     dir="ltr"
                   >
-                    {result?.[index] ?? "—"}
+                    {result?.[key] ?? "—"}
                   </dd>
                 </div>
               ))}
             </dl>
-            <div className="flex flex-wrap items-center gap-2">
-              <ToolCopyButton
-                value={result?.join(", ") ?? ""}
-                copyLabel={m.copy}
-                copiedLabel={m.copied}
-              />
-            </div>
+            <ToolCopyButton
+              value={result ? `${result.latitude}, ${result.longitude}` : ""}
+              copyLabel={m.copy}
+              copiedLabel={m.copied}
+            />
           </CardContent>
         </Card>
       </div>

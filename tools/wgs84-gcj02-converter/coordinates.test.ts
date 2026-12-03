@@ -30,4 +30,7 @@ it("accepts locale-aware decimals and pasted portable coordinates with axis boun
   expect(decimal("116.397428", "de", 180)).toBe(116.397428)
   expect(decimal("116.397428", "en", 90)).toBeUndefined()
   expect(decimal("Infinity", "en", 90)).toBeUndefined()
+  expect(decimal("0.116", "de", 180)).toBe(0.116)
+  expect(decimal("0,116", "en", 180)).toBeUndefined()
+  expect(decimal("0.116,5", "de", 180)).toBeUndefined()
 })
