@@ -1,9 +1,8 @@
-// LibreOffice can start another pthread while synchronously saving an ODT with
-// images. Emscripten cannot finish starting it until the call returns. Preload
-// more threads for this export with the pinned runtime's pool initializer.
+// Some LibreOffice calls need more threads than the default pool provides.
+// Preload them so they can start while a synchronous native call is running.
 const defaultPool = "var pthreadPoolSize=4;"
 
-export async function createOdtEngineUrl(engine: string) {
+export async function createExpandedEngineUrl(engine: string) {
   const response = await fetch(engine, {
     credentials: "omit",
     redirect: "error",

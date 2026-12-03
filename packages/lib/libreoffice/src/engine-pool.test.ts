@@ -1,13 +1,13 @@
 import { readFileSync } from "node:fs"
 import { afterEach, expect, test, vi } from "vitest"
-import { createOdtEngineUrl } from "./odt-engine"
+import { createExpandedEngineUrl } from "./engine-pool"
 
 afterEach(() => {
   vi.restoreAllMocks()
   vi.unstubAllGlobals()
 })
 
-test("preloads eight threads only in the pinned ODT engine script", async () => {
+test("preloads eight threads in the pinned engine script", async () => {
   const source = readFileSync(
     new URL(
       import.meta.resolve("@matbee/libreoffice-converter/wasm/soffice.js")
@@ -20,7 +20,7 @@ test("preloads eight threads only in the pinned ODT engine script", async () => 
     .spyOn(URL, "createObjectURL")
     .mockReturnValue("blob:engine")
 
-  expect(await createOdtEngineUrl("/engine.js")).toBe("blob:engine")
+  expect(await createExpandedEngineUrl("/engine.js")).toBe("blob:engine")
   expect(get).toHaveBeenCalledWith("/engine.js", {
     credentials: "omit",
     redirect: "error",
@@ -36,7 +36,7 @@ test("reports an engine build with a different initializer", async () => {
     "fetch",
     vi.fn().mockResolvedValue(new Response("different initializer"))
   )
-  await expect(createOdtEngineUrl("/engine.js")).rejects.toThrow(
+  await expect(createExpandedEngineUrl("/engine.js")).rejects.toThrow(
     "Unrecognized engine script"
   )
 })
