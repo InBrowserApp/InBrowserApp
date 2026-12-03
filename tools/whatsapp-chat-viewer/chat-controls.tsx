@@ -83,7 +83,7 @@ function ChatControls({
             ))}
           </select>
         </label>
-        <label className={labelStyle}>
+        <label className={labelStyle + " max-[360px]:col-span-2"}>
           {messages.from}
           <Input
             type="date"
@@ -94,7 +94,7 @@ function ChatControls({
             }
           />
         </label>
-        <label className={labelStyle}>
+        <label className={labelStyle + " max-[360px]:col-span-2"}>
           {messages.to}
           <Input
             type="date"
