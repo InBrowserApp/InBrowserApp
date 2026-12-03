@@ -115,7 +115,7 @@ export function EditableTable({
                           "{address}",
                           `${columns[columnIndex]}${rowIndex + 1}`
                         )}
-                        className="block field-sizing-content max-h-32 min-h-10 w-full min-w-16 resize-none bg-transparent px-2 py-2 text-base outline-none focus-visible:bg-background focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset sm:min-w-20 sm:text-sm"
+                        className="block field-sizing-content max-h-32 min-h-10 w-full min-w-15 resize-none bg-transparent px-1.5 py-2 text-base outline-none focus-visible:bg-background focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset sm:min-w-20 sm:px-2 sm:text-sm"
                         onChange={(event) => {
                           const next = rows.slice()
                           next[rowIndex] = row.slice()
