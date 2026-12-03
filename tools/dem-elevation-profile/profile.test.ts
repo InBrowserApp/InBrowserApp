@@ -1,7 +1,8 @@
 import { readFile } from "node:fs/promises"
 import { inspectRaster, northUpGrid } from "@workspace/geospatial/geotiff"
 import { describe, expect, it, vi } from "vitest"
-import { distanceFactor, profileCsv, sampleLine } from "./profile"
+import { distanceFactor, sampleLine } from "./profile"
+import { profileCsv } from "./profile-csv"
 
 const calibration = { noData: -9999, scale: 2, offset: 10 }
 const signal = new AbortController().signal
@@ -19,6 +20,10 @@ describe("DEM sampling", () => {
       )
     )
     const image = { getTileWidth: () => 2, getTileHeight: () => 2, readRasters }
+    const mask = {
+      readRasters: async ({ window }: { window: number[] }) =>
+        Uint8Array.from(window[0] === 0 ? [0, 1] : [1, 1]),
+    } as Parameters<typeof sampleLine>[0]
     const grid = {
       west: 100,
       north: 250,
@@ -36,14 +41,14 @@ describe("DEM sampling", () => {
         [3, 1],
         [0, 1],
       ],
-      calibration,
+      { ...calibration, mask },
       signal
     )
     expect(result).toEqual([
       { distance: 0, elevation: 12 },
       { distance: 10, elevation: null },
       { distance: 20, elevation: 28 },
-      { distance: 30, elevation: 14 },
+      { distance: 30, elevation: null },
     ])
     expect(readRasters).toHaveBeenCalledTimes(2)
     expect(readRasters.mock.calls.map(([options]) => options.window)).toEqual([
@@ -51,7 +56,7 @@ describe("DEM sampling", () => {
       [0, 1, 2, 2],
     ])
     expect(profileCsv(result)).toBe(
-      "distance_m,elevation\r\n0.000000,12\r\n10.000000,\r\n20.000000,28\r\n30.000000,14\r\n"
+      "distance_m,elevation\r\n0.000000,12\r\n10.000000,\r\n20.000000,28\r\n30.000000,\r\n"
     )
   })
 
@@ -78,6 +83,9 @@ describe("DEM sampling", () => {
   })
 
   it("distinguishes angular degrees, metres, feet and unknown projected units", () => {
+    expect(distanceFactor({ ProjectedCSTypeGeoKey: 32631 })).toBe(1)
+    expect(distanceFactor({ GeographicTypeGeoKey: 4326 })).toBeNull()
+    expect(distanceFactor({ GeographicTypeGeoKey: 4807 })).toBeUndefined()
     expect(
       distanceFactor({
         GeographicTypeGeoKey: 4326,

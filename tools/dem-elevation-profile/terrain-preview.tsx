@@ -11,6 +11,13 @@ export const exampleLine = (width: number, height: number): Transect => [
   [Math.floor(width * 0.85), Math.floor(height * 0.32)],
 ]
 
+function moved(
+  event: PointerEvent<HTMLDivElement>,
+  start: { x: number; y: number }
+) {
+  return Math.hypot(event.clientX - start.x, event.clientY - start.y) >= 4
+}
+
 export function TerrainPreview({
   preview,
   line,
@@ -23,6 +30,7 @@ export function TerrainPreview({
   onLine: (line: Transect) => void
 }) {
   const canvas = useRef<HTMLCanvasElement>(null)
+  const coordinates = useRef<HTMLFormElement>(null)
   const gesture = useRef<{
     pointer: number
     point: Pixel
@@ -67,8 +75,11 @@ export function TerrainPreview({
 
   const shown = draft ?? (start ? undefined : line)
   const markers = shown ?? (start ? [start] : undefined)
-  const horizontal = (pixel: Pixel) => ((pixel[0] + 0.5) * width) / cols
-  const vertical = (pixel: Pixel) => ((pixel[1] + 0.5) * height) / rows
+  const percentages = ([column, row]: Pixel) => [
+    ((column + 0.5) * 100) / cols,
+    ((row + 0.5) * 100) / rows,
+  ]
+  const [from, to] = shown?.map(percentages) ?? []
   const [first, last] = line ?? exampleLine(cols, rows)
   const fields = [
     { label: m.startColumn, value: first[0], max: cols },
@@ -76,6 +87,8 @@ export function TerrainPreview({
     { label: m.endColumn, value: last[0], max: cols },
     { label: m.endRow, value: last[1], max: rows },
   ]
+
+  useEffect(() => coordinates.current?.reset(), [line])
 
   return (
     <section className="min-w-0 space-y-3">
@@ -91,7 +104,7 @@ export function TerrainPreview({
       </p>
       <div className="flex justify-center rounded-lg border bg-muted p-1">
         <div
-          className="relative w-full cursor-crosshair touch-none overflow-hidden rounded-md"
+          className="relative w-full cursor-crosshair touch-none"
           style={{ maxWidth: `${(26 * width) / height}rem` }}
           onPointerDown={(event) => {
             if (event.button !== 0 || gesture.current) return
@@ -105,10 +118,7 @@ export function TerrainPreview({
           }}
           onPointerMove={(event) => {
             const down = gesture.current
-            if (
-              down?.pointer === event.pointerId &&
-              Math.hypot(event.clientX - down.x, event.clientY - down.y) >= 4
-            ) {
+            if (down?.pointer === event.pointerId && moved(event, down)) {
               setDraft([down.point, position(event)])
             }
           }}
@@ -117,9 +127,7 @@ export function TerrainPreview({
             if (down?.pointer !== event.pointerId) return
             gesture.current = null
             const end = position(event)
-            if (
-              Math.hypot(event.clientX - down.x, event.clientY - down.y) >= 4
-            ) {
+            if (moved(event, down)) {
               commit([down.point, end])
             } else if (start) {
               commit([start, end])
@@ -139,43 +147,38 @@ export function TerrainPreview({
             height={height}
             role="img"
             aria-label={m.terrain}
-            className="block h-auto w-full"
+            className="block h-auto w-full rounded-md"
           />
-          {shown && (
+          {from && to && (
             <svg
-              viewBox={`0 0 ${width} ${height}`}
+              viewBox="0 0 100 100"
+              preserveAspectRatio="none"
               aria-hidden="true"
               className="pointer-events-none absolute inset-0 size-full overflow-visible"
             >
-              <line
-                x1={horizontal(shown[0])}
-                y1={vertical(shown[0])}
-                x2={horizontal(shown[1])}
-                y2={vertical(shown[1])}
-                stroke="#092c2c"
-                strokeWidth={5}
-                vectorEffect="non-scaling-stroke"
-              />
-              <line
-                x1={horizontal(shown[0])}
-                y1={vertical(shown[0])}
-                x2={horizontal(shown[1])}
-                y2={vertical(shown[1])}
-                stroke="#63f0cf"
-                strokeWidth={2}
-                vectorEffect="non-scaling-stroke"
-              />
+              {[
+                { stroke: "#092c2c", width: 5 },
+                { stroke: "#63f0cf", width: 2 },
+              ].map(({ stroke, width }) => (
+                <line
+                  key={stroke}
+                  x1={from[0]}
+                  y1={from[1]}
+                  x2={to[0]}
+                  y2={to[1]}
+                  stroke={stroke}
+                  strokeWidth={width}
+                  vectorEffect="non-scaling-stroke"
+                />
+              ))}
             </svg>
           )}
-          {markers?.map((point, index) => (
+          {markers?.map(percentages).map(([left, top], index) => (
             <span
               key={index}
               aria-hidden="true"
               className="pointer-events-none absolute grid size-5 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-[#092c2c] bg-[#63f0cf] text-[10px] font-semibold text-[#092c2c]"
-              style={{
-                left: `${(horizontal(point) / width) * 100}%`,
-                top: `${(vertical(point) / height) * 100}%`,
-              }}
+              style={{ left: `${left}%`, top: `${top}%` }}
             >
               {index === 0 ? "A" : "B"}
             </span>
@@ -187,7 +190,7 @@ export function TerrainPreview({
           {m.endpoints}
         </summary>
         <form
-          key={fields.map(({ value }) => value).join(",")}
+          ref={coordinates}
           className="mt-3 grid grid-cols-2 gap-2"
           onSubmit={(event) => {
             event.preventDefault()

@@ -2,7 +2,7 @@ import { useRef } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Download } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { profileCsv } from "./profile"
+import { profileCsv } from "./profile-csv"
 import type { ProfileSample } from "./profile"
 import type { Messages } from "./client"
 
@@ -12,6 +12,8 @@ const left = 88
 const right = 430
 const top = 24
 const bottom = 208
+const profileInk = "#168477"
+const ticks = [0, 0.25, 0.5, 0.75, 1]
 
 export function ProfileChart({
   samples,
@@ -44,7 +46,7 @@ export function ProfileChart({
     .map(({ distance, elevation }, index) =>
       elevation === null
         ? ""
-        : `${index > 0 && samples[index - 1]!.elevation !== null ? "L" : "M"}${x(distance)} ${y(elevation)}`
+        : `${samples[index - 1]?.elevation == null ? "M" : "L"}${x(distance)} ${y(elevation)}`
     )
     .join(" ")
   const isolated = samples.filter(
@@ -55,13 +57,13 @@ export function ProfileChart({
   )
 
   function saveChart() {
-    const document = svg.current!.cloneNode(true) as SVGSVGElement
-    document.setAttribute("color", "#172334")
-    document.setAttribute("width", String(viewWidth))
-    document.setAttribute("height", String(viewHeight))
-    document.querySelector("rect")!.setAttribute("fill", "white")
+    const standalone = svg.current!.cloneNode(true) as SVGSVGElement
+    standalone.setAttribute("color", "#172334")
+    standalone.setAttribute("width", String(viewWidth))
+    standalone.setAttribute("height", String(viewHeight))
+    standalone.querySelector("rect")!.setAttribute("fill", "white")
     downloadBlob(
-      new Blob([new XMLSerializer().serializeToString(document)], {
+      new Blob([new XMLSerializer().serializeToString(standalone)], {
         type: "image/svg+xml",
       }),
       `${filename}-profile.svg`
@@ -83,13 +85,14 @@ export function ProfileChart({
       >
         <title>{m.profile}</title>
         <rect width={viewWidth} height={viewHeight} fill="transparent" />
-        {[0, 0.25, 0.5, 0.75, 1].map((fraction) => {
-          const axisX = left + fraction * (right - left)
+        {ticks.map((fraction) => {
+          const axisX = x(fraction * length)
           const axisY = top + fraction * (bottom - top)
+          const showDistance = length > 0 || fraction === 0
           return (
             <g key={fraction}>
               <path
-                d={`M${left} ${axisY}H${right} M${axisX} ${top}V${bottom}`}
+                d={`M${left} ${axisY}H${right}${showDistance ? ` M${axisX} ${top}V${bottom}` : ""}`}
                 stroke="currentColor"
                 strokeOpacity={0.18}
               />
@@ -101,16 +104,22 @@ export function ProfileChart({
               >
                 {format.format(minimum + (1 - fraction) * range)}
               </text>
-              <text x={axisX} y={bottom + 20} textAnchor="middle">
-                {format.format(fraction * length)}
-              </text>
+              {showDistance && (
+                <text
+                  x={axisX}
+                  y={bottom + 20}
+                  textAnchor={fraction === 1 ? "end" : "middle"}
+                >
+                  {format.format(fraction * length)}
+                </text>
+              )}
             </g>
           )
         })}
         <path
           d={path}
           fill="none"
-          stroke="#168477"
+          stroke={profileInk}
           strokeWidth={2.5}
           strokeLinejoin="round"
         />
@@ -120,7 +129,7 @@ export function ProfileChart({
             cx={x(sample.distance)}
             cy={y(sample.elevation!)}
             r={3}
-            fill="#168477"
+            fill={profileInk}
           />
         ))}
         <text textAnchor="middle" x={(left + right) / 2} y={viewHeight - 9}>

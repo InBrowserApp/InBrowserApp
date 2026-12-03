@@ -1,4 +1,5 @@
 import { fromBlob, globals } from "geotiff"
+import { previewBand } from "./geotiff-band"
 import type { GeoTIFF, GeoTIFFImage } from "geotiff"
 
 const photo = globals.photometricInterpretations
@@ -182,7 +183,8 @@ function detailsOf(image: GeoTIFFImage): RasterDetails {
 function grayscale(
   samples: ArrayLike<number>,
   noData: number | null,
-  invert: boolean
+  invert: boolean,
+  mask?: ArrayLike<number>
 ) {
   const missing =
     samples instanceof Float32Array && noData !== null
@@ -193,7 +195,7 @@ function grayscale(
   let high = -Infinity
   for (let index = 0; index < samples.length; index++) {
     const value = samples[index]!
-    if (Number.isFinite(value) && value !== missing) {
+    if (mask?.[index] !== 0 && Number.isFinite(value) && value !== missing) {
       low = Math.min(low, value)
       high = Math.max(high, value)
       pixels[index * 4 + 3] = 255
@@ -224,7 +226,8 @@ export async function readRaster(file: Blob, selected?: number) {
 
 export async function previewRaster(
   { tiff, image: original, details }: Awaited<ReturnType<typeof inspectRaster>>,
-  selected?: number
+  selected?: number,
+  validityMask?: GeoTIFFImage
 ): Promise<RasterPreview> {
   const band = selected ?? (details.color ? -1 : 0)
   const image = await overviewOf(tiff, original, previewEdge)
@@ -237,11 +240,12 @@ export async function previewRaster(
   const photometric = photometricOf(image)
 
   if (band >= 0) {
-    const samples = await image.readRasters({ ...size, samples: [band] })
+    const samples = await previewBand(image, band, width, height)
     const pixels = grayscale(
       samples,
       details.noData,
-      photometric === photo.WhiteIsZero && band === 0
+      photometric === photo.WhiteIsZero && band === 0,
+      validityMask && (await previewBand(validityMask, 0, width, height))
     )
     return { details, width, height, band, pixels }
   }

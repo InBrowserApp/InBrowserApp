@@ -26,6 +26,14 @@ async function open(file: File) {
     self.postMessage({ type: "unsupported" } satisfies Reply)
     return
   }
+  if (
+    factor === null &&
+    (grid.north > 90.000000001 ||
+      grid.north - grid.height * grid.pixelHeight < -90.000000001)
+  ) {
+    self.postMessage({ type: "unsupported" } satisfies Reply)
+    return
+  }
 
   const metadata = await image.getGDALMetadata(0)
   const scale = Number(metadata?.SCALE ?? 1)
@@ -34,7 +42,21 @@ async function open(file: File) {
     self.postMessage({ type: "unsupported" } satisfies Reply)
     return
   }
-  const preview = await previewRaster({ image, tiff, details }, 0)
+  let mask: typeof image | undefined
+  const count = await tiff.getImageCount()
+  for (let index = 1; index < count; index++) {
+    const candidate = await tiff.getImage(index)
+    const type = candidate.getFileDirectory().getValue("NewSubfileType") ?? 0
+    if (
+      type & 4 &&
+      candidate.getWidth() === grid.width &&
+      candidate.getHeight() === grid.height
+    ) {
+      mask = candidate
+      break
+    }
+  }
+  const preview = await previewRaster({ image, tiff, details }, 0, mask)
   self.postMessage({ type: "ready", file, preview } satisfies Reply, {
     transfer: [preview.pixels.buffer],
   })
@@ -42,7 +64,7 @@ async function open(file: File) {
     image,
     grid,
     factor,
-    calibration: { noData: details.noData, scale, offset },
+    calibration: { noData: details.noData, scale, offset, mask },
   }
 }
 

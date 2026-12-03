@@ -1,4 +1,5 @@
-import { gpxDistanceBetween } from "@workspace/geospatial/gpx"
+import { resolveCrs } from "@workspace/geospatial/crs"
+import { greatCircleDistance } from "@workspace/geospatial/distance"
 import type { inspectRaster, northUpGrid } from "@workspace/geospatial/geotiff"
 
 type Image = Awaited<ReturnType<typeof inspectRaster>>["image"]
@@ -21,15 +22,35 @@ export function distanceFactor(keys: ReturnType<Image["getGeoKeys"]>) {
         const size = keys.ProjLinearUnitSizeGeoKey
         return size && size > 0 && Number.isFinite(size) ? size : undefined
       }
-      default:
-        return undefined
+      case undefined: {
+        const crs = embeddedCrs(keys.ProjectedCSTypeGeoKey)
+        if (crs && !crs.geographic) {
+          const definition = crs.definition as typeof crs.definition & {
+            to_meter?: number
+          }
+          return definition.to_meter ?? 1
+        }
+      }
     }
+    return undefined
   }
   if (
+    (keys.GTModelTypeGeoKey === undefined || keys.GTModelTypeGeoKey === 2) &&
     keys.GeographicTypeGeoKey &&
-    (!keys.GeogAngularUnitsGeoKey || keys.GeogAngularUnitsGeoKey === 9102)
+    (keys.GeogAngularUnitsGeoKey === 9102 ||
+      (keys.GeogAngularUnitsGeoKey === undefined &&
+        embeddedCrs(keys.GeographicTypeGeoKey)?.geographic))
   ) {
     return null
+  }
+}
+
+function embeddedCrs(code: number | undefined) {
+  if (!code) return undefined
+  try {
+    return resolveCrs(`EPSG:${code}`)
+  } catch {
+    return undefined
   }
 }
 
@@ -42,7 +63,8 @@ export async function sampleLine(
     noData,
     scale,
     offset,
-  }: { noData: number | null; scale: number; offset: number },
+    mask,
+  }: { noData: number | null; scale: number; offset: number; mask?: Image },
   signal: AbortSignal
 ): Promise<ProfileSample[]> {
   const dc = end[0] - start[0]
@@ -67,7 +89,7 @@ export async function sampleLine(
     const current = position(x, y)
     length =
       factor === null
-        ? length + gpxDistanceBetween(previous, current)
+        ? length + greatCircleDistance(previous, current)
         : factor * projectedLength * progress
     previous = current
     return {
@@ -102,20 +124,27 @@ export async function sampleLine(
     const right = Math.max(start.col, end.col) + 1
     const bottom = Math.max(start.row, end.row) + 1
     const width = right - left
-    const data = await image.readRasters({
-      window: [left, top, right, bottom],
+    const options = {
+      window: [left, top, right, bottom] as [number, number, number, number],
       samples: [0],
-      interleave: true,
+      interleave: true as const,
       signal,
-    })
+    }
+    const data = await image.readRasters(options)
+    const validity = await mask?.readRasters({ ...options, samples: [0] })
     const missing =
       data instanceof Float32Array && noData !== null
         ? Math.fround(noData)
         : noData
     for (let index = first; index <= last; index++) {
       const sample = samples[index]!
-      const value = data[(sample.row - top) * width + sample.col - left]!
-      if (Number.isFinite(value) && value !== missing) {
+      const indexInWindow = (sample.row - top) * width + sample.col - left
+      const value = data[indexInWindow]!
+      if (
+        validity?.[indexInWindow] !== 0 &&
+        Number.isFinite(value) &&
+        value !== missing
+      ) {
         const elevation = value * scale + offset
         if (Number.isFinite(elevation)) sample.elevation = elevation
       }
@@ -123,15 +152,4 @@ export async function sampleLine(
     first = last + 1
   }
   return samples.map(({ distance, elevation }) => ({ distance, elevation }))
-}
-
-export function profileCsv(samples: readonly ProfileSample[]) {
-  return (
-    [
-      "distance_m,elevation",
-      ...samples.map(
-        ({ distance, elevation }) => `${distance.toFixed(6)},${elevation ?? ""}`
-      ),
-    ].join("\r\n") + "\r\n"
-  )
 }
