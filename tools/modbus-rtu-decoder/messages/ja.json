@@ -13,7 +13,7 @@
   "noProblems": "デコードしたフレームに問題は見つかりませんでした。",
   "frames": "フレーム数",
   "crcErrors": "CRCエラー",
-  "otherErrors": "その他のエラー",
+  "otherErrors": "その他の問題",
   "line": "{number}行目",
   "device": "デバイスアドレス",
   "function": "ファンクションコード",
@@ -39,6 +39,9 @@
   "invalidHex": "この行に有効な16進バイトがありません。",
   "invalidLength": "完全なRTUフレームには4～256バイトが必要です。",
   "invalidPayload": "ペイロードがファンクションコードと一致しません。",
+  "reservedAddress": "ユニットアドレス248～255は予約されています。",
+  "invalidBroadcast": "ユニットアドレス0はブロードキャスト書き込み要求にのみ使用できます。",
+  "invalidCoilPadding": "最後のコイルデータバイトの未使用ビットはゼロでなければなりません。",
   "paddedBits": "読み取り応答の末尾にはパディングビットが含まれる場合があります。",
   "functions": {
     "1": "コイルの読み取り",

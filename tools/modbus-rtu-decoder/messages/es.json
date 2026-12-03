@@ -13,7 +13,7 @@
   "noProblems": "No se encontraron problemas en las tramas decodificadas.",
   "frames": "Tramas",
   "crcErrors": "Errores de CRC",
-  "otherErrors": "Otros errores",
+  "otherErrors": "Otros problemas",
   "line": "Línea {number}",
   "device": "Dirección del dispositivo",
   "function": "Código de función",
@@ -39,6 +39,9 @@
   "invalidHex": "Esta línea no contiene bytes hexadecimales válidos.",
   "invalidLength": "Una trama RTU completa debe contener entre 4 y 256 bytes.",
   "invalidPayload": "Los datos de la trama no corresponden al código de función.",
+  "reservedAddress": "Las direcciones de dispositivo del 248 al 255 están reservadas.",
+  "invalidBroadcast": "La dirección 0 solo se admite en solicitudes de escritura por difusión.",
+  "invalidCoilPadding": "Los bits sin usar del último byte de datos de bobinas deben ser cero.",
   "paddedBits": "Una respuesta de lectura puede incluir bits de relleno al final.",
   "functions": {
     "1": "Leer bobinas",

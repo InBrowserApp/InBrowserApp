@@ -13,7 +13,7 @@
   "noProblems": "Geen problemen gevonden in de gedecodeerde frames.",
   "frames": "Frames",
   "crcErrors": "CRC-fouten",
-  "otherErrors": "Andere fouten",
+  "otherErrors": "Andere problemen",
   "line": "Regel {number}",
   "device": "Apparaatadres",
   "function": "Functiecode",
@@ -39,6 +39,9 @@
   "invalidHex": "Deze regel bevat geen geldige hexadecimale bytes.",
   "invalidLength": "Een volledig RTU-frame moet 4 tot 256 bytes bevatten.",
   "invalidPayload": "De payload komt niet overeen met de functiecode.",
+  "reservedAddress": "Unitadressen 248–255 zijn gereserveerd.",
+  "invalidBroadcast": "Unitadres 0 is alleen geldig voor schrijfverzoeken via broadcast.",
+  "invalidCoilPadding": "Ongebruikte bits in de laatste coilgegevensbyte moeten nul zijn.",
   "paddedBits": "Een leesantwoord kan eindigen met opvulbits.",
   "functions": {
     "1": "Coils lezen",

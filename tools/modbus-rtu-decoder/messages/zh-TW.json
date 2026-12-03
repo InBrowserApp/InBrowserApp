@@ -13,7 +13,7 @@
   "noProblems": "解碼後的訊框中沒有發現問題。",
   "frames": "訊框數",
   "crcErrors": "CRC 錯誤",
-  "otherErrors": "其他錯誤",
+  "otherErrors": "其他問題",
   "line": "第 {number} 行",
   "device": "裝置位址",
   "function": "功能碼",
@@ -39,6 +39,9 @@
   "invalidHex": "此行不包含有效的十六進位位元組。",
   "invalidLength": "完整的 RTU 訊框必須包含 4 到 256 個位元組。",
   "invalidPayload": "資料內容與功能碼不符。",
+  "reservedAddress": "裝置位址 248–255 為保留位址。",
+  "invalidBroadcast": "裝置位址 0 僅適用於廣播寫入請求。",
+  "invalidCoilPadding": "最後一個線圈資料位元組中未使用的位元必須為零。",
   "paddedBits": "讀取回應的結尾可能包含填補位元。",
   "functions": {
     "1": "讀取線圈",

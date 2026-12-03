@@ -13,7 +13,7 @@
   "noProblems": "Inga problem hittades i de avkodade ramarna.",
   "frames": "Ramar",
   "crcErrors": "CRC-fel",
-  "otherErrors": "Övriga fel",
+  "otherErrors": "Övriga problem",
   "line": "Rad {number}",
   "device": "Enhetsadress",
   "function": "Funktionskod",
@@ -39,6 +39,9 @@
   "invalidHex": "Raden innehåller inga giltiga byte i hexformat.",
   "invalidLength": "En komplett RTU-ram måste innehålla 4 till 256 byte.",
   "invalidPayload": "Nyttodata stämmer inte med funktionskoden.",
+  "reservedAddress": "Enhetsadresserna 248–255 är reserverade.",
+  "invalidBroadcast": "Enhetsadress 0 får bara användas för skrivbegäranden till alla enheter.",
+  "invalidCoilPadding": "Oanvända bitar i den sista byten med spoldata måste vara noll.",
   "paddedBits": "Svaret på en läsbegäran kan innehålla utfyllnadsbitar på slutet.",
   "functions": {
     "1": "Läs spolar",

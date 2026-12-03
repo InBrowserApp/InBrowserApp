@@ -26,6 +26,7 @@ export type Frame = {
   recorded: number
   computed: number
   meaning: Meaning
+  issue?: "reservedAddress" | "invalidBroadcast" | "invalidCoilPadding"
 }
 export type LogLine =
   | Frame
@@ -151,13 +152,15 @@ export function decodeLog(text: string): LogLine[] {
         raw
       )
     const body = tagged ? raw.slice(tagged.index + tagged[0].length) : raw
-    const normalized = body
-      .replace(/\b0x(?=[\da-f])/gi, "")
-      .replace(/[\s,;:-]+/g, "")
-    if (!/^(?:[\da-f]{2})+$/i.test(normalized)) {
+    const groups = body.split(/[\s,;:-]+/).filter(Boolean)
+    if (
+      !groups.length ||
+      !groups.every((group) => /^(?:0x)?(?:[\da-f]{2})+$/i.test(group))
+    ) {
       results.push({ line, raw, error: "invalidHex" })
       continue
     }
+    const normalized = groups.map((group) => group.replace(/^0x/i, "")).join("")
     const length = normalized.length / 2
     if (length < 4 || length > 256) {
       results.push({ line, raw, error: "invalidLength" })
@@ -179,6 +182,16 @@ export function decodeLog(text: string): LogLine[] {
     const functionCode = bytes[1]!
     const recorded = bytes[length - 2]! + bytes[length - 1]! * 256
     const computed = modbusCrc(bytes.subarray(0, -2))
+    const broadcastWrite =
+      unit === 0 &&
+      hint !== "response" &&
+      (functionCode === 5 || functionCode === 6)
+    const meaning = decode(
+      functionCode,
+      payload,
+      broadcastWrite ? "request" : hint
+    )
+    const issue = frameIssue(unit, functionCode, payload, meaning, hint)
     results.push({
       line,
       raw,
@@ -188,10 +201,40 @@ export function decodeLog(text: string): LogLine[] {
       payload,
       recorded,
       computed,
-      meaning: decode(functionCode, payload, hint),
+      meaning,
+      issue,
     })
   }
   return results
+}
+
+function frameIssue(
+  unit: number,
+  code: number,
+  payload: Uint8Array,
+  meaning: Meaning,
+  hint?: "request" | "response"
+): Frame["issue"] {
+  if (unit >= 248) return "reservedAddress"
+  if (
+    unit === 0 &&
+    (hint === "response" ||
+      code >= 128 ||
+      (code >= 1 && code <= 4) ||
+      ((code === 15 || code === 16) && payload.length === 4))
+  )
+    return "invalidBroadcast"
+
+  if (
+    code === 15 &&
+    meaning.kind === "data" &&
+    meaning.variants[0]?.direction === "request"
+  ) {
+    const usedBits = meaning.variants[0].fields.quantity! % 8
+    if (usedBits && payload[payload.length - 1]! >> usedBits)
+      return "invalidCoilPadding"
+  }
+  return undefined
 }
 
 export function hex(value: number, length = 2) {

@@ -13,7 +13,7 @@
   "noProblems": "디코딩된 프레임에서 문제가 발견되지 않았습니다.",
   "frames": "프레임",
   "crcErrors": "CRC 오류",
-  "otherErrors": "기타 오류",
+  "otherErrors": "기타 문제",
   "line": "{number}행",
   "device": "장치 주소",
   "function": "기능 코드",
@@ -39,6 +39,9 @@
   "invalidHex": "이 줄에 유효한 16진수 바이트가 없습니다.",
   "invalidLength": "완전한 RTU 프레임에는 4~256바이트가 필요합니다.",
   "invalidPayload": "페이로드가 기능 코드와 일치하지 않습니다.",
+  "reservedAddress": "장치 주소 248–255는 예약되어 있습니다.",
+  "invalidBroadcast": "장치 주소 0은 브로드캐스트 쓰기 요청에만 사용할 수 있습니다.",
+  "invalidCoilPadding": "마지막 코일 데이터 바이트의 사용하지 않는 비트는 0이어야 합니다.",
   "paddedBits": "읽기 응답 끝에는 채움 비트가 포함될 수 있습니다.",
   "functions": {
     "1": "코일 읽기",

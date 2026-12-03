@@ -13,7 +13,7 @@
   "noProblems": "Tidak ada masalah pada frame yang diuraikan.",
   "frames": "Frame",
   "crcErrors": "Kesalahan CRC",
-  "otherErrors": "Kesalahan lain",
+  "otherErrors": "Masalah lain",
   "line": "Baris {number}",
   "device": "Alamat perangkat",
   "function": "Kode fungsi",
@@ -39,6 +39,9 @@
   "invalidHex": "Baris ini tidak berisi byte heksadesimal yang valid.",
   "invalidLength": "Frame RTU lengkap harus berisi 4 hingga 256 byte.",
   "invalidPayload": "Muatan data tidak sesuai dengan kode fungsi.",
+  "reservedAddress": "Alamat unit 248–255 dicadangkan.",
+  "invalidBroadcast": "Alamat unit 0 hanya valid untuk permintaan tulis siaran.",
+  "invalidCoilPadding": "Bit yang tidak terpakai pada byte data coil terakhir harus bernilai nol.",
   "paddedBits": "Respons pembacaan dapat memuat bit pengisi di bagian akhir.",
   "functions": {
     "1": "Baca coil",

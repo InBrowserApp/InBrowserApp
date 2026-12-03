@@ -13,7 +13,7 @@
   "noProblems": "Nie wykryto problemów w zdekodowanych ramkach.",
   "frames": "Ramki",
   "crcErrors": "Błędy CRC",
-  "otherErrors": "Inne błędy",
+  "otherErrors": "Inne problemy",
   "line": "Wiersz {number}",
   "device": "Adres urządzenia",
   "function": "Kod funkcji",
@@ -39,6 +39,9 @@
   "invalidHex": "Ten wiersz nie zawiera prawidłowych bajtów w zapisie szesnastkowym.",
   "invalidLength": "Pełna ramka RTU musi zawierać od 4 do 256 bajtów.",
   "invalidPayload": "Dane użytkowe nie odpowiadają kodowi funkcji.",
+  "reservedAddress": "Adresy urządzeń od 248 do 255 są zarezerwowane.",
+  "invalidBroadcast": "Adres urządzenia 0 jest dozwolony wyłącznie w rozgłoszeniowych żądaniach zapisu.",
+  "invalidCoilPadding": "Nieużywane bity w ostatnim bajcie danych cewek muszą mieć wartość zero.",
   "paddedBits": "Odpowiedź na żądanie odczytu może zawierać na końcu bity dopełniające.",
   "functions": {
     "1": "Odczyt cewek",

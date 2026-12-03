@@ -13,7 +13,7 @@
   "noProblems": "Fant ingen problemer i de dekodede rammene.",
   "frames": "Rammer",
   "crcErrors": "CRC-feil",
-  "otherErrors": "Andre feil",
+  "otherErrors": "Andre problemer",
   "line": "Linje {number}",
   "device": "Enhetsadresse",
   "function": "Funksjonskode",
@@ -39,6 +39,9 @@
   "invalidHex": "Linjen inneholder ingen gyldige byte i heksadesimalt format.",
   "invalidLength": "En komplett RTU-ramme må inneholde 4 til 256 byte.",
   "invalidPayload": "Nyttelasten stemmer ikke med funksjonskoden.",
+  "reservedAddress": "Enhetsadressene 248–255 er reservert.",
+  "invalidBroadcast": "Enhetsadresse 0 kan bare brukes til kringkastede skriveforespørsler.",
+  "invalidCoilPadding": "Ubrukte biter i den siste byten med spoledata må være null.",
   "paddedBits": "Et lesesvar kan inneholde utfyllingsbiter til slutt.",
   "functions": {
     "1": "Les spoler",

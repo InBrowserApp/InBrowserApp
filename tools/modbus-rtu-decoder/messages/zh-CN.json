@@ -13,7 +13,7 @@
   "noProblems": "解码后的帧中未发现问题。",
   "frames": "帧数",
   "crcErrors": "CRC 错误",
-  "otherErrors": "其他错误",
+  "otherErrors": "其他问题",
   "line": "第 {number} 行",
   "device": "设备地址",
   "function": "功能码",
@@ -39,6 +39,9 @@
   "invalidHex": "该行不包含有效的十六进制字节。",
   "invalidLength": "完整的 RTU 帧必须包含 4 到 256 个字节。",
   "invalidPayload": "数据载荷与功能码不匹配。",
+  "reservedAddress": "设备地址 248–255 为保留地址。",
+  "invalidBroadcast": "设备地址 0 仅适用于广播写入请求。",
+  "invalidCoilPadding": "最后一个线圈数据字节中未使用的位必须为零。",
   "paddedBits": "读取响应的末尾可能包含填充位。",
   "functions": {
     "1": "读取线圈",

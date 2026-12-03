@@ -13,7 +13,7 @@
   "noProblems": "Aucune erreur détectée dans les trames décodées.",
   "frames": "Trames",
   "crcErrors": "Erreurs CRC",
-  "otherErrors": "Autres erreurs",
+  "otherErrors": "Autres problèmes",
   "line": "Ligne {number}",
   "device": "Adresse de l’équipement",
   "function": "Code de fonction",
@@ -39,6 +39,9 @@
   "invalidHex": "Cette ligne ne contient pas d’octets hexadécimaux valides.",
   "invalidLength": "Une trame RTU complète doit contenir de 4 à 256 octets.",
   "invalidPayload": "Les données utiles ne correspondent pas au code de fonction.",
+  "reservedAddress": "Les adresses d’équipement de 248 à 255 sont réservées.",
+  "invalidBroadcast": "L’adresse d’équipement 0 est réservée aux requêtes d’écriture en diffusion.",
+  "invalidCoilPadding": "Les bits inutilisés du dernier octet de données des bobines doivent être à zéro.",
   "paddedBits": "Une réponse de lecture peut se terminer par des bits de remplissage.",
   "functions": {
     "1": "Lecture des bobines",

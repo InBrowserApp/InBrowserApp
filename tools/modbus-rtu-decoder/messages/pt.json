@@ -13,7 +13,7 @@
   "noProblems": "Nenhum problema encontrado nos quadros decodificados.",
   "frames": "Quadros",
   "crcErrors": "Erros de CRC",
-  "otherErrors": "Outros erros",
+  "otherErrors": "Outros problemas",
   "line": "Linha {number}",
   "device": "Endereço do dispositivo",
   "function": "Código de função",
@@ -39,6 +39,9 @@
   "invalidHex": "Esta linha não contém bytes hexadecimais válidos.",
   "invalidLength": "Um quadro RTU completo deve conter de 4 a 256 bytes.",
   "invalidPayload": "Os dados não correspondem ao código de função.",
+  "reservedAddress": "Os endereços de dispositivo de 248 a 255 são reservados.",
+  "invalidBroadcast": "O endereço 0 só é válido em solicitações de escrita por broadcast.",
+  "invalidCoilPadding": "Os bits não usados no último byte de dados das bobinas devem ser zero.",
   "paddedBits": "Uma resposta de leitura pode ter bits de preenchimento no final.",
   "functions": {
     "1": "Ler bobinas",

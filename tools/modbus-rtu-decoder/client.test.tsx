@@ -20,6 +20,10 @@ function paste(text: string) {
   fireEvent.change(screen.getByLabelText(en.input), { target: { value: text } })
 }
 
+function resultCount(label: string) {
+  return screen.getByText(label).nextElementSibling?.textContent
+}
+
 const read = "01 03 00 00 00 02 C4 0B"
 
 it("decodes the example with address, registers, exceptions, and CRC mismatch", () => {
@@ -36,10 +40,13 @@ it("decodes the example with address, registers, exceptions, and CRC mismatch", 
   expect(screen.getAllByText(en.crcValid)).toHaveLength(3)
   expect(screen.getByText(en.crcInvalid)).toBeTruthy()
   expect(screen.getByText(en.crcExpected)).toBeTruthy()
+  expect(resultCount(en.crcErrors)).toBe("1")
+  expect(resultCount(en.otherErrors)).toBe("1")
 
   click(en.problems)
-  expect(container.querySelectorAll("details")).toHaveLength(1)
+  expect(container.querySelectorAll("details")).toHaveLength(2)
   expect(screen.getByText(en.crcInvalid)).toBeTruthy()
+  expect(screen.getByText(en.exceptions["2"])).toBeTruthy()
   click(en.all)
   expect(container.querySelectorAll("details")).toHaveLength(4)
 })
@@ -99,6 +106,22 @@ function row(bytes: number[]) {
     .map((byte) => hex(byte).slice(2))
     .join(" ")
 }
+
+it("keeps acknowledgement informational and exposes protocol warnings with decoded fields", () => {
+  const { container } = render(<Client messages={en} lang="en" />)
+  paste([row([1, 0x83, 5]), row([248, 3, 0, 0, 0, 2])].join("\n"))
+  click(en.decode)
+  expect(screen.getAllByText(en.exceptions["5"])).toHaveLength(2)
+  expect(screen.getByText(en.reservedAddress)).toBeTruthy()
+  expect(resultCount(en.crcErrors)).toBe("0")
+  expect(resultCount(en.otherErrors)).toBe("1")
+
+  click(en.problems)
+  expect(container.querySelectorAll("details")).toHaveLength(1)
+  expect(screen.queryByText(en.exceptions["5"])).toBeNull()
+  expect(screen.getByText(en.reservedAddress)).toBeTruthy()
+  expect(screen.getByText(en.start)).toBeTruthy()
+})
 
 it("shows raw and malformed payloads, ambiguity, and incremental results", () => {
   const { container } = render(<Client messages={en} lang="en" />)

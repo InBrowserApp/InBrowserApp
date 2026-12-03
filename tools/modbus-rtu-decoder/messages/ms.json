@@ -13,7 +13,7 @@
   "noProblems": "Tiada masalah pada bingkai yang dinyahkod.",
   "frames": "Bingkai",
   "crcErrors": "Ralat CRC",
-  "otherErrors": "Ralat lain",
+  "otherErrors": "Masalah lain",
   "line": "Baris {number}",
   "device": "Alamat peranti",
   "function": "Kod fungsi",
@@ -39,6 +39,9 @@
   "invalidHex": "Baris ini tidak mengandungi bait perenambelasan yang sah.",
   "invalidLength": "Bingkai RTU lengkap mesti mengandungi 4 hingga 256 bait.",
   "invalidPayload": "Muatan data tidak sepadan dengan kod fungsi.",
+  "reservedAddress": "Alamat unit 248–255 dikhaskan.",
+  "invalidBroadcast": "Alamat unit 0 hanya sah untuk permintaan tulis siaran.",
+  "invalidCoilPadding": "Bit yang tidak digunakan dalam bait data gegelung terakhir mesti bernilai sifar.",
   "paddedBits": "Respons bacaan mungkin mengandungi bit pengisi di hujungnya.",
   "functions": {
     "1": "Baca gegelung",

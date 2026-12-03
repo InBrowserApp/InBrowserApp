@@ -13,7 +13,7 @@
   "noProblems": "Keine Probleme in den dekodierten Frames gefunden.",
   "frames": "Frames",
   "crcErrors": "CRC-Fehler",
-  "otherErrors": "Andere Fehler",
+  "otherErrors": "Weitere Probleme",
   "line": "Zeile {number}",
   "device": "Geräteadresse",
   "function": "Funktionscode",
@@ -39,6 +39,9 @@
   "invalidHex": "Diese Zeile enthält keine gültigen Hexbytes.",
   "invalidLength": "Ein vollständiger RTU-Frame muss 4 bis 256 Bytes enthalten.",
   "invalidPayload": "Die Nutzdaten passen nicht zum Funktionscode.",
+  "reservedAddress": "Die Geräteadressen 248 bis 255 sind reserviert.",
+  "invalidBroadcast": "Die Geräteadresse 0 ist nur für Broadcast-Schreibanfragen zulässig.",
+  "invalidCoilPadding": "Nicht verwendete Bits im letzten Coil-Datenbyte müssen null sein.",
   "paddedBits": "Am Ende einer Leseantwort können Füllbits stehen.",
   "functions": {
     "1": "Coils lesen",

@@ -13,7 +13,7 @@
   "noProblems": "Nessun problema rilevato nei frame decodificati.",
   "frames": "Frame",
   "crcErrors": "Errori CRC",
-  "otherErrors": "Altri errori",
+  "otherErrors": "Altri problemi",
   "line": "Riga {number}",
   "device": "Indirizzo del dispositivo",
   "function": "Codice funzione",
@@ -39,6 +39,9 @@
   "invalidHex": "Questa riga non contiene byte esadecimali validi.",
   "invalidLength": "Un frame RTU completo deve contenere da 4 a 256 byte.",
   "invalidPayload": "I dati non corrispondono al codice funzione.",
+  "reservedAddress": "Gli indirizzi dei dispositivi da 248 a 255 sono riservati.",
+  "invalidBroadcast": "L’indirizzo 0 è valido solo per le richieste di scrittura in broadcast.",
+  "invalidCoilPadding": "I bit inutilizzati nell’ultimo byte di dati delle bobine devono essere zero.",
   "paddedBits": "Una risposta di lettura può includere bit di riempimento alla fine.",
   "functions": {
     "1": "Leggi bobine (coil)",

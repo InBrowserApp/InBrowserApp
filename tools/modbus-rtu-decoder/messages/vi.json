@@ -13,7 +13,7 @@
   "noProblems": "Không phát hiện lỗi trong các khung đã giải mã.",
   "frames": "Số khung",
   "crcErrors": "Lỗi CRC",
-  "otherErrors": "Lỗi khác",
+  "otherErrors": "Vấn đề khác",
   "line": "Dòng {number}",
   "device": "Địa chỉ thiết bị",
   "function": "Mã hàm",
@@ -39,6 +39,9 @@
   "invalidHex": "Dòng này không chứa các byte hex hợp lệ.",
   "invalidLength": "Một khung RTU hoàn chỉnh phải có từ 4 đến 256 byte.",
   "invalidPayload": "Dữ liệu trong khung không khớp với mã hàm.",
+  "reservedAddress": "Các địa chỉ thiết bị từ 248 đến 255 được dành riêng.",
+  "invalidBroadcast": "Địa chỉ thiết bị 0 chỉ hợp lệ với yêu cầu ghi quảng bá.",
+  "invalidCoilPadding": "Các bit không dùng trong byte dữ liệu cuộn dây cuối cùng phải bằng 0.",
   "paddedBits": "Phản hồi đọc có thể có các bit đệm ở cuối.",
   "functions": {
     "1": "Đọc cuộn dây",

@@ -13,7 +13,7 @@
   "noProblems": "No problems found in the decoded frames.",
   "frames": "Frames",
   "crcErrors": "CRC errors",
-  "otherErrors": "Other errors",
+  "otherErrors": "Other problems",
   "line": "Line {number}",
   "device": "Device address",
   "function": "Function code",
@@ -39,6 +39,9 @@
   "invalidHex": "This line does not contain valid hex bytes.",
   "invalidLength": "A complete RTU frame must contain 4 to 256 bytes.",
   "invalidPayload": "The payload does not match the function code.",
+  "reservedAddress": "Unit addresses 248–255 are reserved.",
+  "invalidBroadcast": "Unit address 0 is only valid for broadcast write requests.",
+  "invalidCoilPadding": "Unused bits in the last coil data byte must be zero.",
   "paddedBits": "A read response may include padding bits at the end.",
   "functions": {
     "1": "Read coils",

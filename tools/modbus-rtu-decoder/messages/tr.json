@@ -13,7 +13,7 @@
   "noProblems": "Çözümlenen çerçevelerde sorun bulunmadı.",
   "frames": "Çerçeveler",
   "crcErrors": "CRC hataları",
-  "otherErrors": "Diğer hatalar",
+  "otherErrors": "Diğer sorunlar",
   "line": "{number}. satır",
   "device": "Cihaz adresi",
   "function": "İşlev kodu",
@@ -39,6 +39,9 @@
   "invalidHex": "Bu satır geçerli onaltılık baytlar içermiyor.",
   "invalidLength": "Tam bir RTU çerçevesi 4 ile 256 bayt arasında olmalıdır.",
   "invalidPayload": "Veri alanı işlev koduyla eşleşmiyor.",
+  "reservedAddress": "248 ile 255 arasındaki cihaz adresleri ayrılmıştır.",
+  "invalidBroadcast": "0 cihaz adresi yalnızca yayın yoluyla gönderilen yazma isteklerinde geçerlidir.",
+  "invalidCoilPadding": "Bobin verisinin son baytındaki kullanılmayan bitlerin değeri sıfır olmalıdır.",
   "paddedBits": "Okuma yanıtının sonunda dolgu bitleri bulunabilir.",
   "functions": {
     "1": "Bobinleri oku",

@@ -170,9 +170,55 @@ it("keeps unknown payloads and invalid checksums for inspection", () => {
 
 it("reports malformed lines separately and rejects frames outside the RTU ADU size", () => {
   expect(
-    decodeLog("01 03 G0\n01:03:0\n01-03\n" + "01".repeat(257)).map(
-      (line) => "error" in line && line.error
-    )
-  ).toEqual(["invalidHex", "invalidHex", "invalidLength", "invalidLength"])
+    decodeLog(
+      "01 03 G0\n01:03:0\n01 03 00 00 00 02 C 40B\n---\n01-03\n" +
+        "01".repeat(257)
+    ).map((line) => "error" in line && line.error)
+  ).toEqual([
+    "invalidHex",
+    "invalidHex",
+    "invalidHex",
+    "invalidHex",
+    "invalidLength",
+    "invalidLength",
+  ])
   expect(decodeLog(" \r\n")).toEqual([])
+})
+
+it("diagnoses reserved units and invalid broadcasts while keeping decoded data", () => {
+  expect(
+    decodeLog(
+      [
+        "TX: 00 03 00 00 00 02 C5 DA",
+        "TX: F8 03 00 00 00 02 D0 62",
+        "TX: 00 06 00 00 00 02 09 DA",
+        "response: " + adu([0, 6, 0, 0, 0, 2]),
+        adu([0, 0x83, 2]),
+        adu([0, 16, 0, 4, 0, 2]),
+        adu([0, 16, 0, 4, 0, 2, 4, 0, 20, 0, 30]),
+      ].join("\n")
+    )
+  ).toMatchObject([
+    { issue: "invalidBroadcast", meaning: { kind: "data" } },
+    { issue: "reservedAddress", meaning: { kind: "data" } },
+    { issue: undefined, meaning: { variants: [{ direction: "request" }] } },
+    {
+      issue: "invalidBroadcast",
+      meaning: { variants: [{ direction: "response" }] },
+    },
+    { issue: "invalidBroadcast", meaning: { kind: "exception" } },
+    {
+      issue: "invalidBroadcast",
+      meaning: { variants: [{ direction: "response" }] },
+    },
+    { issue: undefined, meaning: { variants: [{ direction: "request" }] } },
+  ])
+})
+
+it("reports nonzero final padding bits while retaining the written coil states", () => {
+  expect(frame(15, [0, 4, 0, 3, 1, 0xfd])).toMatchObject({
+    issue: "invalidCoilPadding",
+    meaning: { kind: "data", variants: [{ fields: { bits: [1, 0, 1] } }] },
+  })
+  expect(frame(15, [0, 4, 0, 8, 1, 0xff]).issue).toBeUndefined()
 })

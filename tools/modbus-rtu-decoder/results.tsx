@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from "react"
+import { useMemo, useState, type ReactNode } from "react"
 import {
   ToolPanelCard,
   ToolPanelCardContent,
@@ -8,12 +8,34 @@ import { Check, ChevronDown, TriangleAlert } from "@workspace/ui/icons"
 import { hex, type Fields, type Frame, type LogLine } from "./core/frame"
 import type { Messages } from "./types"
 
-function problem(line: LogLine) {
+const pageSize = 20
+const acknowledgement = 5
+type Labels = { m: Messages; numbers: Intl.NumberFormat }
+
+function otherProblem(line: LogLine) {
   return (
     "error" in line ||
-    line.recorded !== line.computed ||
-    line.meaning.kind === "invalidPayload"
+    Boolean(line.issue) ||
+    line.meaning.kind === "invalidPayload" ||
+    (line.meaning.kind === "exception" && line.meaning.code !== acknowledgement)
   )
+}
+
+function summarize(lines: LogLine[]) {
+  let frameCount = 0
+  let crcErrors = 0
+  let otherErrors = 0
+  const problems: LogLine[] = []
+  for (const line of lines) {
+    const frame = !("error" in line)
+    const badCrc = frame && line.recorded !== line.computed
+    const other = otherProblem(line)
+    if (frame) frameCount++
+    if (badCrc) crcErrors++
+    if (other) otherErrors++
+    if (badCrc || other) problems.push(line)
+  }
+  return { frameCount, crcErrors, otherErrors, problems }
 }
 
 function Fact({ label, children }: { label: string; children: ReactNode }) {
@@ -30,7 +52,7 @@ function fieldValues(fields: Fields, m: Messages, numbers: Intl.NumberFormat) {
     const key = field as keyof Fields
     return (
       <Fact key={field} label={m[key]}>
-        <bdi dir="ltr">
+        <bdi dir="ltr" data-series={Array.isArray(value) || undefined}>
           {Array.isArray(value)
             ? value.map(numbers.format).join(" · ")
             : numbers.format(value)}
@@ -62,24 +84,21 @@ function frameName(frame: Frame, m: Messages) {
   }
   return {
     name,
-    direction: meaning.kind === "exception" ? m.exception : undefined,
+    direction:
+      meaning.kind === "exception"
+        ? meaning.code === acknowledgement
+          ? m.exceptions["5"]
+          : m.exception
+        : undefined,
   }
 }
 
-function FrameDetails({
-  frame,
-  m,
-  numbers,
-}: {
-  frame: Frame
-  m: Messages
-  numbers: Intl.NumberFormat
-}) {
+function FrameDetails({ frame, m, numbers }: Labels & { frame: Frame }) {
   const { meaning } = frame
   const valid = frame.recorded === frame.computed
   return (
     <>
-      <dl className="grid min-w-0 gap-x-4 gap-y-3 rounded-lg bg-muted/35 p-3 sm:grid-cols-2 lg:grid-cols-4">
+      <dl className="grid min-w-0 grid-cols-2 gap-x-4 gap-y-3 rounded-lg bg-muted/35 p-3 lg:grid-cols-4">
         <Fact label={m.device}>
           <bdi>{numbers.format(frame.unit)}</bdi>
         </Fact>
@@ -102,7 +121,7 @@ function FrameDetails({
             {meaning.variants.length > 1 && (
               <h3 className="text-sm font-medium">{m[direction]}</h3>
             )}
-            <dl className="grid gap-x-4 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
+            <dl className="grid grid-cols-2 gap-x-4 gap-y-3 lg:grid-cols-3 [&>div:has([data-series])]:col-span-full">
               {fieldValues(fields, m, numbers)}
             </dl>
           </div>
@@ -118,6 +137,9 @@ function FrameDetails({
             </span>
           </Fact>
         </dl>
+      )}
+      {frame.issue && (
+        <p className="text-sm text-destructive">{m[frame.issue]}</p>
       )}
       {meaning.kind === "invalidPayload" && (
         <p className="text-sm text-destructive">{m.invalidPayload}</p>
@@ -142,17 +164,14 @@ function ResultLine({
   m,
   numbers,
   expanded,
-}: {
-  line: LogLine
-  m: Messages
-  numbers: Intl.NumberFormat
-  expanded: boolean
-}) {
+}: Labels & { line: LogLine; expanded: boolean }) {
   const invalid = "error" in line
   const info = invalid
     ? { name: m[line.error], direction: undefined }
     : frameName(line, m)
   const crcOk = !invalid && line.recorded === line.computed
+  const CrcIcon = crcOk ? Check : TriangleAlert
+  const warning = otherProblem(line)
   return (
     <details open={expanded} className="group min-w-0 rounded-lg border">
       <summary className="flex cursor-pointer list-none flex-wrap items-center gap-x-3 gap-y-1 rounded-lg px-3 py-2.5 text-sm hover:bg-muted/50 focus-visible:outline-2 focus-visible:outline-ring">
@@ -174,7 +193,13 @@ function ResultLine({
               </bdi>
             )}
             {info.direction && (
-              <span className="text-muted-foreground">{info.direction}</span>
+              <span
+                className={
+                  warning ? "text-destructive" : "text-muted-foreground"
+                }
+              >
+                {info.direction}
+              </span>
             )}
             <bdi className="font-mono text-muted-foreground">
               {numbers.format(line.unit)} · {hex(line.functionCode)}
@@ -182,11 +207,7 @@ function ResultLine({
             <span
               className={`flex items-center gap-1 ${crcOk ? "text-muted-foreground" : "text-destructive"}`}
             >
-              {crcOk ? (
-                <Check className="size-3.5" aria-hidden="true" />
-              ) : (
-                <TriangleAlert className="size-3.5" aria-hidden="true" />
-              )}
+              <CrcIcon className="size-3.5" aria-hidden="true" />
               {crcOk ? m.crcValid : m.crcInvalid}
             </span>
           </span>
@@ -214,16 +235,10 @@ export function Results({
   m: Messages
 }) {
   const [problems, setProblems] = useState(false)
-  const [limit, setLimit] = useState(20)
+  const [limit, setLimit] = useState(pageSize)
   const numbers = new Intl.NumberFormat(lang, { useGrouping: false })
-  const frameCount = lines.filter((line) => !("error" in line)).length
-  const crcErrors = lines.filter(
-    (line) => !("error" in line) && line.recorded !== line.computed
-  ).length
-  const otherErrors = lines.filter(
-    (line) => "error" in line || line.meaning.kind === "invalidPayload"
-  ).length
-  const visible = problems ? lines.filter(problem) : lines
+  const summary = useMemo(() => summarize(lines), [lines])
+  const visible = problems ? summary.problems : lines
   return (
     <ToolPanelCard>
       <ToolPanelCardContent className="gap-4">
@@ -231,9 +246,9 @@ export function Results({
         <dl className="grid grid-cols-3 gap-2 rounded-lg bg-muted/35 p-3">
           {(
             [
-              [m.frames, frameCount],
-              [m.crcErrors, crcErrors],
-              [m.otherErrors, otherErrors],
+              [m.frames, summary.frameCount],
+              [m.crcErrors, summary.crcErrors],
+              [m.otherErrors, summary.otherErrors],
             ] as const
           ).map(([label, value]) => (
             <Fact key={label} label={label}>
@@ -251,7 +266,7 @@ export function Results({
               aria-pressed={problems === mode}
               onClick={() => {
                 setProblems(mode)
-                setLimit(20)
+                setLimit(pageSize)
               }}
             >
               {mode ? m.problems : m.all}
@@ -280,7 +295,7 @@ export function Results({
             type="button"
             variant="outline"
             className="self-start"
-            onClick={() => setLimit(limit + 20)}
+            onClick={() => setLimit((current) => current + pageSize)}
           >
             {m.showMore}
           </Button>
