@@ -778,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Konverter CSV ke OFX",
+    slug: "csv-to-ofx-converter",
+  },
+  {
     category: "developer",
     name: "Konverter CSV ke Parquet",
     slug: "csv-to-parquet-converter",
@@ -1081,6 +1086,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "Validator Nomor PPN Uni Eropa",
     slug: "eu-vat-number-validator",
+  },
+  {
+    category: "spreadsheet",
+    name: "Konverter Excel ke OFX",
+    slug: "excel-to-ofx-converter",
   },
   {
     category: "image",

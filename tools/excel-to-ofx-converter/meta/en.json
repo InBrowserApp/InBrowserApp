@@ -1,0 +1,4 @@
+{
+  "name": "Excel to OFX Converter",
+  "description": "Convert Excel bank statements (.xlsx or .xls) to OFX. Choose a worksheet, match transaction columns, and review money in and out before downloading."
+}

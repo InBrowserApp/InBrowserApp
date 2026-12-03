@@ -778,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV를 OFX로 변환",
+    slug: "csv-to-ofx-converter",
+  },
+  {
     category: "developer",
     name: "CSV → Parquet 변환기",
     slug: "csv-to-parquet-converter",
@@ -1081,6 +1086,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "EU 부가가치세 번호 검증기",
     slug: "eu-vat-number-validator",
+  },
+  {
+    category: "spreadsheet",
+    name: "Excel을 OFX로 변환",
+    slug: "excel-to-ofx-converter",
   },
   {
     category: "image",

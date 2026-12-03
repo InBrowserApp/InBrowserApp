@@ -110,6 +110,7 @@ export {
   Languages,
   Keyboard,
   Layers2,
+  Landmark,
   LayoutGrid,
   Layers,
   Lightbulb,

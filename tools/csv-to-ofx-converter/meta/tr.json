@@ -1,0 +1,4 @@
+{
+  "name": "CSV’den OFX’e Dönüştürücü",
+  "description": "Banka hesap özetinizi muhasebe yazılımınız için CSV’den OFX’e dönüştürün. Sütunları eşleştirin, para giriş ve çıkışlarını kontrol edin, ardından OFX dosyasını tarayıcınızda indirin."
+}

@@ -778,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "spreadsheet",
+    name: "โปรแกรมแปลง CSV เป็น OFX",
+    slug: "csv-to-ofx-converter",
+  },
+  {
     category: "developer",
     name: "โปรแกรมแปลง CSV เป็น Parquet",
     slug: "csv-to-parquet-converter",
@@ -1081,6 +1086,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "ตัวตรวจสอบหมายเลข VAT ของสหภาพยุโรป",
     slug: "eu-vat-number-validator",
+  },
+  {
+    category: "spreadsheet",
+    name: "โปรแกรมแปลง Excel เป็น OFX",
+    slug: "excel-to-ofx-converter",
   },
   {
     category: "image",

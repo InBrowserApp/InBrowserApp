@@ -1,0 +1,4 @@
+{
+  "name": "Konverter Excel ke OFX",
+  "description": "Ubah rekening koran Excel (.xlsx atau .xls) ke OFX. Pilih lembar kerja, cocokkan kolom transaksi, dan periksa dana masuk dan keluar sebelum mengunduh."
+}

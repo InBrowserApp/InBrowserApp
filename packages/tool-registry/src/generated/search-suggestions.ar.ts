@@ -778,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "spreadsheet",
+    name: "محول CSV إلى OFX",
+    slug: "csv-to-ofx-converter",
+  },
+  {
     category: "developer",
     name: "محوّل CSV إلى Parquet",
     slug: "csv-to-parquet-converter",
@@ -1081,6 +1086,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "مُحقِّق أرقام ضريبة القيمة المضافة للاتحاد الأوروبي",
     slug: "eu-vat-number-validator",
+  },
+  {
+    category: "spreadsheet",
+    name: "محول Excel إلى OFX",
+    slug: "excel-to-ofx-converter",
   },
   {
     category: "image",

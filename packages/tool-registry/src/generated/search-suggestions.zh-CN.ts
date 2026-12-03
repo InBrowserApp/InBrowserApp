@@ -778,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV 转 OFX 转换器",
+    slug: "csv-to-ofx-converter",
+  },
+  {
     category: "developer",
     name: "CSV 转 Parquet",
     slug: "csv-to-parquet-converter",
@@ -1081,6 +1086,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "欧盟 VAT 号码校验器",
     slug: "eu-vat-number-validator",
+  },
+  {
+    category: "spreadsheet",
+    name: "Excel 转 OFX 转换器",
+    slug: "excel-to-ofx-converter",
   },
   {
     category: "image",

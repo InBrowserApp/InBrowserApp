@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da Excel a OFX",
+  "description": "Converti estratti conto in Excel (.xlsx o .xls) in OFX. Scegli il foglio di lavoro, abbina le colonne dei movimenti e controlla le entrate e le uscite prima di scaricare il file."
+}

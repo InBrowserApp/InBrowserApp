@@ -14262,6 +14262,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "csv-to-ofx-converter",
+    language: "ar",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "de",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "en",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "es",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "fr",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "he",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "hi",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "id",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "it",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "ja",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "ko",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "ms",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "nl",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "no",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "pl",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "pt",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "ru",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "sv",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "th",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "tr",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "vi",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "csv-to-parquet-converter",
     language: "ar",
   },
@@ -19871,6 +19963,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "eu-vat-number-validator",
+    language: "zh-TW",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "ar",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "de",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "en",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "es",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "fr",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "he",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "hi",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "id",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "it",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "ja",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "ko",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "ms",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "nl",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "no",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "pl",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "pt",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "ru",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "sv",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "th",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "tr",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "vi",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "excel-to-ofx-converter",
     language: "zh-TW",
   },
   {

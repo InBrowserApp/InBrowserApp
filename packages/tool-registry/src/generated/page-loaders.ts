@@ -208,6 +208,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "csv-excel-to-sqlite": () => import("@tool/csv-excel-to-sqlite/page"),
   "csv-random-sampler": () => import("@tool/csv-random-sampler/page"),
   "csv-to-json-converter": () => import("@tool/csv-to-json-converter/page"),
+  "csv-to-ofx-converter": () => import("@tool/csv-to-ofx-converter/page"),
   "csv-to-parquet-converter": () =>
     import("@tool/csv-to-parquet-converter/page"),
   "csv-to-sql-insert-converter": () =>
@@ -281,6 +282,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "equation-editor": () => import("@tool/equation-editor/page"),
   "er-diagram-editor": () => import("@tool/er-diagram-editor/page"),
   "eu-vat-number-validator": () => import("@tool/eu-vat-number-validator/page"),
+  "excel-to-ofx-converter": () => import("@tool/excel-to-ofx-converter/page"),
   "exif-viewer": () => import("@tool/exif-viewer/page"),
   "exposure-triangle-practice": () =>
     import("@tool/exposure-triangle-practice/page"),

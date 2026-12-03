@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de Excel para OFX",
+  "description": "Converta extratos bancários em Excel (.xlsx ou .xls) para OFX. Escolha uma planilha, associe as colunas das transações e confira entradas e saídas antes de baixar."
+}
