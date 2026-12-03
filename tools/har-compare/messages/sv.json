@@ -23,7 +23,6 @@
   "sort": "Sortera begäranden",
   "slowest": "Störst ökning i varaktighet",
   "largest": "Störst ökning i överförd storlek",
-  "originalOrder": "Inspelningsordning",
   "duration": "Varaktighet",
   "transfer": "Överförd storlek",
   "status": "HTTP-status",

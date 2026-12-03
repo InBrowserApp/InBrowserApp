@@ -4,11 +4,9 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { FileJson2, FlaskConical } from "@workspace/ui/icons"
 import { compareHar } from "./core/har"
 import { afterExample, beforeExample } from "./example"
-import type en from "./messages/en.json"
+import type { Messages } from "./messages"
 import { Results } from "./results"
 import { useCapture } from "./use-capture"
-
-export type Messages = typeof en
 
 export default function HarCompare({
   messages: m,
@@ -21,6 +19,11 @@ export default function HarCompare({
   const after = useCapture()
   const baseline = before.capture?.requests
   const followUp = after.capture?.requests
+  const canLoadExample =
+    !before.loading &&
+    !after.loading &&
+    (!baseline || baseline === beforeExample) &&
+    (!followUp || followUp === afterExample)
   const comparison = useMemo(() => {
     if (!baseline || !followUp) return undefined
     return {
@@ -65,19 +68,21 @@ export default function HarCompare({
           )
         })}
       </div>
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <Button
-          type="button"
-          variant="outline"
-          onClick={() => {
-            before.replace({ name: m.exampleBefore, requests: beforeExample })
-            after.replace({ name: m.exampleAfter, requests: afterExample })
-          }}
-        >
-          <FlaskConical data-icon="inline-start" aria-hidden="true" />
-          {m.example}
-        </Button>
-        <p className="text-sm text-muted-foreground">{m.privacy}</p>
+      <div className="flex flex-wrap items-center gap-3">
+        {canLoadExample && (
+          <Button
+            type="button"
+            variant="outline"
+            onClick={() => {
+              before.replace({ name: m.exampleBefore, requests: beforeExample })
+              after.replace({ name: m.exampleAfter, requests: afterExample })
+            }}
+          >
+            <FlaskConical data-icon="inline-start" aria-hidden="true" />
+            {m.example}
+          </Button>
+        )}
+        <p className="ms-auto text-sm text-muted-foreground">{m.privacy}</p>
       </div>
       {comparison && <Results {...comparison} messages={m} lang={lang} />}
     </div>

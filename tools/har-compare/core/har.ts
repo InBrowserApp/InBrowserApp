@@ -33,9 +33,11 @@ function measurement(value: unknown) {
 
 export function parseHar(text: string): Request[] {
   const value: unknown = JSON.parse(text.replace(/^\uFEFF/, ""))
-  const entries = record(record(value)?.log)?.entries
+  const log = record(record(value)?.log)
+  const entries = log?.entries
   if (!Array.isArray(entries)) throw new Error("Missing HAR entries")
 
+  const firefox = record(log?.creator)?.name === "Firefox"
   return entries.map((entry: unknown) => {
     const data = record(entry)
     const request = record(data?.request)
@@ -50,13 +52,17 @@ export function parseHar(text: string): Request[] {
     }
     const headers = measurement(response?.headersSize)
     const body = measurement(response?.bodySize)
+    // Firefox records transferred bytes, including headers, in bodySize.
+    const fallbackTransfer = firefox
+      ? body
+      : headers === null || body === null
+        ? null
+        : headers + body
     return {
       method: request.method,
       url: request.url,
       duration: measurement(data?.time),
-      transfer:
-        measurement(response?._transferSize) ??
-        (headers === null || body === null ? null : headers + body),
+      transfer: measurement(response?._transferSize) ?? fallbackTransfer,
       status: measurement(response?.status),
     }
   })

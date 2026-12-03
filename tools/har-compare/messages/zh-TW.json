@@ -23,7 +23,6 @@
   "sort": "要求排序",
   "slowest": "耗時增幅最大",
   "largest": "傳輸大小增幅最大",
-  "originalOrder": "擷取順序",
   "duration": "耗時",
   "transfer": "傳輸大小",
   "status": "HTTP 狀態",

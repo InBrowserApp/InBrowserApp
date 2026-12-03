@@ -3,7 +3,8 @@ import { resolveLocale, type ToolMeta } from "@workspace/tool-sdk"
 import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
 import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
 import type { AstroComponentFactory } from "astro/runtime/server/index.js"
-import HarCompare, { type Messages } from "./client"
+import HarCompare from "./client"
+import type { Messages } from "./messages"
 
 interface Props { lang: string }
 

@@ -23,7 +23,6 @@
   "sort": "Trier les requêtes",
   "slowest": "Plus fort ralentissement",
   "largest": "Plus forte hausse de la taille transférée",
-  "originalOrder": "Ordre de la capture",
   "duration": "Durée",
   "transfer": "Taille transférée",
   "status": "Statut HTTP",

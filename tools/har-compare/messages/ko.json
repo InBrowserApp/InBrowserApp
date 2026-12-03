@@ -23,7 +23,6 @@
   "sort": "요청 정렬",
   "slowest": "시간 증가가 큰 순",
   "largest": "전송 크기 증가가 큰 순",
-  "originalOrder": "기록 순서",
   "duration": "소요 시간",
   "transfer": "전송 크기",
   "status": "HTTP 상태",

@@ -23,7 +23,6 @@
   "sort": "Sort requests",
   "slowest": "Largest slowdown",
   "largest": "Largest transfer increase",
-  "originalOrder": "Capture order",
   "duration": "Duration",
   "transfer": "Transferred",
   "status": "HTTP status",

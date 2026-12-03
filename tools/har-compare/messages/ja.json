@@ -23,7 +23,6 @@
   "sort": "リクエストの並べ替え",
   "slowest": "時間の増加が大きい順",
   "largest": "転送サイズの増加が大きい順",
-  "originalOrder": "記録順",
   "duration": "所要時間",
   "transfer": "転送サイズ",
   "status": "HTTPステータス",

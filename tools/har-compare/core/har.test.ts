@@ -82,6 +82,18 @@ describe("parseHar", () => {
     ).toBeNull()
   })
 
+  it("uses the transferred bodySize from the Firefox HAR exporter", () => {
+    const entry = {
+      request: { method: "GET", url },
+      response: { headersSize: 200, bodySize: 1000 },
+    }
+    const firefoxHar = JSON.stringify({
+      log: { creator: { name: "Firefox" }, entries: [entry] },
+    })
+    expect(parseHar(firefoxHar)[0]?.transfer).toBe(1000)
+    expect(parseHar(archive([entry]))[0]?.transfer).toBe(1200)
+  })
+
   it("accepts a valid empty capture and rejects malformed captures", () => {
     expect(parseHar(archive([]))).toEqual([])
     expect(() => parseHar("{")).toThrow(SyntaxError)

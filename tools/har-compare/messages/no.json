@@ -23,7 +23,6 @@
   "sort": "Sorter forespørsler",
   "slowest": "Størst økning i varighet",
   "largest": "Størst økning i datamengde",
-  "originalOrder": "Rekkefølgen i opptaket",
   "duration": "Varighet",
   "transfer": "Overført",
   "status": "HTTP-status",

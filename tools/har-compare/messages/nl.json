@@ -23,7 +23,6 @@
   "sort": "Verzoeken sorteren",
   "slowest": "Grootste toename in duur",
   "largest": "Grootste toename in overdrachtsgrootte",
-  "originalOrder": "Opnamevolgorde",
   "duration": "Duur",
   "transfer": "Overdrachtsgrootte",
   "status": "HTTP-status",

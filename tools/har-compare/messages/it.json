@@ -23,7 +23,6 @@
   "sort": "Ordina le richieste",
   "slowest": "Maggiore rallentamento",
   "largest": "Maggiore aumento dei dati trasferiti",
-  "originalOrder": "Ordine di acquisizione",
   "duration": "Durata",
   "transfer": "Dati trasferiti",
   "status": "Stato HTTP",

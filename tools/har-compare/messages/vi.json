@@ -23,7 +23,6 @@
   "sort": "Sắp xếp yêu cầu",
   "slowest": "Thời lượng tăng nhiều nhất",
   "largest": "Dung lượng truyền tăng nhiều nhất",
-  "originalOrder": "Thứ tự ghi",
   "duration": "Thời lượng",
   "transfer": "Dung lượng truyền",
   "status": "Trạng thái HTTP",

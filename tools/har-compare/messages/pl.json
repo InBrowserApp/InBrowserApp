@@ -23,7 +23,6 @@
   "sort": "Sortuj żądania",
   "slowest": "Największy wzrost czasu",
   "largest": "Największy wzrost transferu",
-  "originalOrder": "Kolejność w zapisie",
   "duration": "Czas trwania",
   "transfer": "Przesłane dane",
   "status": "Status HTTP",

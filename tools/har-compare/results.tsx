@@ -9,15 +9,14 @@ import { CardHeader, CardTitle } from "@workspace/ui/components/ui/card"
 import { Input } from "@workspace/ui/components/ui/input"
 import { ChevronDown, Search } from "@workspace/ui/icons"
 import { cn } from "@workspace/ui/lib/utils"
-import type { Messages } from "./client"
 import type { RequestDiff } from "./core/har"
+import type { Messages } from "./messages"
 import { formatNumbers, Metric } from "./metrics"
 
 const filters = ["differences", "added", "removed", "all"] as const
 const sorts = {
   duration: "slowest",
   transfer: "largest",
-  capture: "originalOrder",
 } as const
 const pageSize = 50
 
@@ -52,25 +51,28 @@ export function Results({
     }
     return { differences, added, removed, all: rows.length }
   }, [rows])
+  const ordered = useMemo(
+    () =>
+      rows
+        .map((row, index) => ({ row, index }))
+        .sort(
+          (a, b) => (b.row[sort] ?? -Infinity) - (a.row[sort] ?? -Infinity)
+        ),
+    [rows, sort]
+  )
   const shown = useMemo(() => {
     const term = query.trim().toLowerCase()
-    const matches = rows.flatMap((row, index) => {
+    return ordered.filter(({ row }) => {
       const include =
         filter === "all" ||
         filter === row.kind ||
         (filter === "differences" && row.kind !== "unchanged")
-      return include &&
+      return (
+        include &&
         `${row.request.method} ${row.request.url}`.toLowerCase().includes(term)
-        ? [{ row, index }]
-        : []
-    })
-    if (sort !== "capture") {
-      matches.sort(
-        (a, b) => (b.row[sort] ?? -Infinity) - (a.row[sort] ?? -Infinity)
       )
-    }
-    return matches
-  }, [filter, query, rows, sort])
+    })
+  }, [filter, query, ordered])
 
   return (
     <ToolPanelCard>
@@ -187,6 +189,7 @@ export function Results({
                     after={row.after?.duration}
                     delta={row.duration}
                     format={fmt.duration}
+                    formatDelta={fmt.durationDelta}
                     labels={m}
                   />
                   <Metric
@@ -195,6 +198,7 @@ export function Results({
                     after={row.after?.transfer}
                     delta={row.transfer}
                     format={fmt.transfer}
+                    formatDelta={fmt.transferDelta}
                     labels={m}
                   />
                   <Metric

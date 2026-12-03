@@ -23,7 +23,6 @@
   "sort": "Urutkan permintaan",
   "slowest": "Kenaikan durasi terbesar",
   "largest": "Kenaikan ukuran transfer terbesar",
-  "originalOrder": "Urutan perekaman",
   "duration": "Durasi",
   "transfer": "Ukuran transfer",
   "status": "Status HTTP",

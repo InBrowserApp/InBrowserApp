@@ -54,12 +54,6 @@ describe("HAR Compare", () => {
     expect(screen.getAllByRole("listitem")[0]?.textContent).toContain(
       "/api/products"
     )
-    fireEvent.change(screen.getByRole("combobox"), {
-      target: { value: "capture" },
-    })
-    expect(screen.getAllByRole("listitem")[0]?.textContent).toContain(
-      "/products"
-    )
     fireEvent.click(screen.getByRole("button", { name: "Added 1" }))
     expect(screen.getByRole("listitem").textContent).toContain(
       "summer-sale.webp"
@@ -85,6 +79,7 @@ describe("HAR Compare", () => {
     vi.stubGlobal("Worker", TestWorker)
     render(<HarCompare messages={messages} lang="en" />)
     const old = pick("Before", "old.har")
+    expect(screen.queryByRole("button", { name: "Load example" })).toBeNull()
     const next = pick("Before", "before.har")
     expect(old.terminate).toHaveBeenCalled()
     old.finish({ requests: [] })
@@ -99,6 +94,23 @@ describe("HAR Compare", () => {
     act(() => failed.onerror?.())
     expect(screen.getByRole("alert").textContent).toBe(messages.readFailed)
     expect(screen.getByText(messages.same)).toBeTruthy()
+  })
+
+  it("shows sub-microsecond differences accurately", () => {
+    vi.stubGlobal("Worker", TestWorker)
+    render(<HarCompare messages={messages} lang="en" />)
+    const request = {
+      method: "GET",
+      url: "https://example.com/",
+      duration: 15,
+      status: 200,
+      transfer: 120,
+    }
+    pick("Before", "before.har").finish({ requests: [request] })
+    pick("After", "after.har").finish({
+      requests: [{ ...request, duration: 15.0001 }],
+    })
+    expect(screen.getByText("+0.0001 ms")).toBeTruthy()
   })
 
   it("reveals more requests without mounting every row at once", () => {
