@@ -360,6 +360,7 @@
     "@tool/image-watermark": "workspace:*",
     "@tool/images-to-cbz-converter": "workspace:*",
     "@tool/imei-validator": "workspace:*",
+    "@tool/intel-hex-to-bin": "workspace:*",
     "@tool/invoice-receipt-generator": "workspace:*",
     "@tool/ios-provisioning-profile-viewer": "workspace:*",
     "@tool/ip-cidr-normalizer": "workspace:*",

@@ -1,0 +1,4 @@
+{
+  "name": "Intel HEX / S-record 뷰어 및 BIN 변환기",
+  "description": "Intel HEX 또는 Motorola S-record 펌웨어를 BIN으로 변환하세요. 브라우저에서 주소 범위와 빈 영역을 살펴보고 레코드 체크섬을 검사한 뒤 선택한 범위를 내보낼 수 있습니다."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Intel HEX und S-Record in BIN umwandeln",
+  "description": "Wandle Firmware im Intel-HEX- oder Motorola-S-Record-Format in BIN um. Sieh dir Adressbereiche und Lücken an, erkenne Prüfsummenfehler und exportiere einen ausgewählten Bereich direkt im Browser."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Intel HEX ve S-record’u BIN’e Dönüştürme",
+  "description": "Intel HEX veya Motorola S-record biçimindeki aygıt yazılımını BIN’e dönüştürün. Tarayıcınızda adres aralıklarını ve boşlukları görün, kayıtların sağlama toplamlarını denetleyin ve seçtiğiniz aralığı dışa aktarın."
+}

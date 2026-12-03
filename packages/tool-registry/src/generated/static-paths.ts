@@ -32478,6 +32478,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "intel-hex-to-bin",
+    language: "ar",
+  },
+  {
+    slug: "intel-hex-to-bin",
+    language: "de",
+  },
+  {
+    slug: "intel-hex-to-bin",
+    language: "en",
+  },
+  {
+    slug: "intel-hex-to-bin",
+    language: "es",
+  },
+  {
+    slug: "intel-hex-to-bin",
+    language: "fr",
+  },
+  {
+    slug: "intel-hex-to-bin",
+    language: "he",
+  },
+  {
+    slug: "intel-hex-to-bin",
+    language: "hi",
+  },
+  {
+    slug: "intel-hex-to-bin",
+    language: "id",
+  },
+  {
+    slug: "intel-hex-to-bin",
+    language: "it",
+  },
+  {
+    slug: "intel-hex-to-bin",
+    language: "ja",
+  },
+  {
+    slug: "intel-hex-to-bin",
+    language: "ko",
+  },
+  {
+    slug: "intel-hex-to-bin",
+    language: "ms",
+  },
+  {
+    slug: "intel-hex-to-bin",
+    language: "nl",
+  },
+  {
+    slug: "intel-hex-to-bin",
+    language: "no",
+  },
+  {
+    slug: "intel-hex-to-bin",
+    language: "pl",
+  },
+  {
+    slug: "intel-hex-to-bin",
+    language: "pt",
+  },
+  {
+    slug: "intel-hex-to-bin",
+    language: "ru",
+  },
+  {
+    slug: "intel-hex-to-bin",
+    language: "sv",
+  },
+  {
+    slug: "intel-hex-to-bin",
+    language: "th",
+  },
+  {
+    slug: "intel-hex-to-bin",
+    language: "tr",
+  },
+  {
+    slug: "intel-hex-to-bin",
+    language: "vi",
+  },
+  {
+    slug: "intel-hex-to-bin",
+    language: "zh-CN",
+  },
+  {
+    slug: "intel-hex-to-bin",
+    language: "zh-TW",
+  },
+  {
     slug: "invoice-receipt-generator",
     language: "ar",
   },

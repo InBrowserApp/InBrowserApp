@@ -1768,6 +1768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "imei-validator",
   },
   {
+    category: "developer",
+    name: "Intel HEX / S-record 뷰어 및 BIN 변환기",
+    slug: "intel-hex-to-bin",
+  },
+  {
     category: "finance",
     name: "청구서·영수증 만들기",
     slug: "invoice-receipt-generator",

@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển Intel HEX và S-record sang BIN",
+  "description": "Chuyển firmware Intel HEX hoặc Motorola S-record sang BIN. Xem các dải địa chỉ và khoảng trống, kiểm tra tổng kiểm của bản ghi và xuất dải đã chọn ngay trong trình duyệt."
+}

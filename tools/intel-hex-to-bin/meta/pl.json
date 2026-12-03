@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter Intel HEX i S-record na BIN",
+  "description": "Konwertuj oprogramowanie układowe z formatu Intel HEX lub Motorola S-record na BIN. Sprawdź zakresy adresów i luki, zweryfikuj sumy kontrolne rekordów i wyeksportuj wybrany zakres w przeglądarce."
+}

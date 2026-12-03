@@ -1,0 +1,4 @@
+{
+  "name": "Intel HEX / S-record 查看器与 BIN 转换器",
+  "description": "将 Intel HEX 或 Motorola S-record 固件转换为 BIN。查看地址范围和空洞、检查记录校验和，并在浏览器中导出选定范围。"
+}

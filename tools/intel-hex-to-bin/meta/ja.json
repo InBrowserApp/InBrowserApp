@@ -1,0 +1,4 @@
+{
+  "name": "Intel HEX・S-record の BIN 変換",
+  "description": "Intel HEX や Motorola S-record 形式のファームウェアを BIN に変換。ブラウザーでアドレス範囲やデータのない領域を表示し、レコードのチェックサムを検証して、指定範囲を書き出せます。"
+}

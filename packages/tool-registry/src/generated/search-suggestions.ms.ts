@@ -1768,6 +1768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "imei-validator",
   },
   {
+    category: "developer",
+    name: "Tukar Intel HEX dan S-record kepada BIN",
+    slug: "intel-hex-to-bin",
+  },
+  {
     category: "finance",
     name: "Penjana Invois dan Resit",
     slug: "invoice-receipt-generator",
