@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển OFX và QFX sang Excel",
+  "description": "Chuyển sao kê ngân hàng và thẻ tín dụng từ OFX hoặc QFX sang Excel (.xlsx) hoặc CSV. Xem trước ngày giao dịch, mô tả và số tiền âm hoặc dương. Tệp luôn ở trong trình duyệt."
+}

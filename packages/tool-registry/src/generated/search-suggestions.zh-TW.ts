@@ -2458,6 +2458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "office-media-extractor",
   },
   {
+    category: "spreadsheet",
+    name: "OFX 和 QFX 轉 Excel",
+    slug: "ofx-to-excel",
+  },
+  {
     category: "music",
     name: "線上鋼琴",
     slug: "online-piano",

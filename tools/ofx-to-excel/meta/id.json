@@ -1,0 +1,4 @@
+{
+  "name": "Konverter OFX dan QFX ke Excel",
+  "description": "Ubah rekening koran atau tagihan kartu kredit OFX atau QFX ke Excel (.xlsx) atau CSV. Pratinjau tanggal, deskripsi, dan nominal transaksi bertanda positif atau negatif. File tetap berada di browser Anda."
+}

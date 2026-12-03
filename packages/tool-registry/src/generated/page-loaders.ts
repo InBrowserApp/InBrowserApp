@@ -617,6 +617,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "ofd-to-pdf-converter": () => import("@tool/ofd-to-pdf-converter/page"),
   "ofd-viewer": () => import("@tool/ofd-viewer/page"),
   "office-media-extractor": () => import("@tool/office-media-extractor/page"),
+  "ofx-to-excel": () => import("@tool/ofx-to-excel/page"),
   "online-piano": () => import("@tool/online-piano/page"),
   "op-amp-gain-calculator": () => import("@tool/op-amp-gain-calculator/page"),
   "openapi-diff": () => import("@tool/openapi-diff/page"),

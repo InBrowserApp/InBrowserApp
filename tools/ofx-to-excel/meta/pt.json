@@ -1,0 +1,4 @@
+{
+  "name": "OFX e QFX para Excel",
+  "description": "Converta extratos bancários e faturas de cartão em OFX ou QFX para Excel (.xlsx) ou CSV. Confira datas, descrições e sinais dos valores. Os arquivos ficam no navegador."
+}
