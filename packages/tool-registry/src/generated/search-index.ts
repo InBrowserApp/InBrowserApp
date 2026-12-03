@@ -72394,117 +72394,117 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       ar: {
         name: "محسّن PNG",
         description:
-          "اضغط صور PNG في متصفحك باستخدام تحسين Oxipng بلا فقدان مع الحفاظ على الجودة المرئية.",
+          "اضغط عدة صور PNG دفعة واحدة في متصفحك باستخدام Oxipng دون فقدان الجودة. قارن أحجام الملفات ونزّل صور PNG الناتجة في ملف ZIP.",
       },
       de: {
         name: "PNG-Optimierer",
         description:
-          "Komprimiere PNG-Bilder in deinem Browser mit verlustfreier Oxipng-Optimierung und erhaltener Bildqualität.",
+          "Komprimiere mehrere PNG-Dateien verlustfrei mit Oxipng direkt im Browser. Vergleiche die Dateigrößen und lade die Ergebnisse als ZIP herunter.",
       },
       en: {
         name: "PNG Optimizer",
         description:
-          "Compress PNG images in your browser with lossless Oxipng optimization while preserving visual quality.",
+          "Compress PNGs in bulk with lossless Oxipng optimization in your browser. Compare file sizes and download the resulting PNGs as a ZIP.",
       },
       es: {
         name: "Optimizador de PNG",
         description:
-          "Comprime imágenes PNG en tu navegador con optimización sin pérdida de Oxipng, preservando la calidad visual.",
+          "Comprime imágenes PNG por lotes y sin pérdida con Oxipng en tu navegador. Compara los tamaños y descarga los PNG resultantes en un ZIP.",
       },
       fr: {
         name: "Optimiseur PNG",
         description:
-          "Compressez des images PNG dans votre navigateur avec l'optimisation sans perte d'Oxipng, tout en préservant la qualité visuelle.",
+          "Compressez vos PNG par lot et sans perte avec Oxipng dans votre navigateur. Comparez la taille des fichiers et téléchargez les résultats en ZIP.",
       },
       he: {
         name: "ממטב PNG",
         description:
-          "דחסו תמונות PNG בדפדפן עם אופטימיזציה ללא אובדן של Oxipng, תוך שמירה על האיכות החזותית.",
+          "דחסו כמה תמונות PNG בבת אחת בדפדפן בעזרת Oxipng, ללא אובדן איכות. השוו את גודל הקבצים והורידו את קובצי ה־PNG כ־ZIP.",
       },
       hi: {
         name: "PNG ऑप्टिमाइज़र",
         description:
-          "दृश्य गुणवत्ता बनाए रखते हुए lossless Oxipng optimization के साथ अपने browser में PNG images compress करें।",
+          "Oxipng से कई PNG इमेज एक साथ ब्राउज़र में कंप्रेस करें और उनकी क्वालिटी बनाए रखें। फ़ाइलों के आकार की तुलना करें और नतीजे ZIP में डाउनलोड करें।",
       },
       id: {
         name: "Pengoptimal PNG",
         description:
-          "Kompres gambar PNG di browser Anda dengan optimasi Oxipng lossless sambil mempertahankan kualitas visual.",
+          "Kompres banyak PNG sekaligus tanpa kehilangan kualitas dengan Oxipng di browser. Bandingkan ukuran file dan unduh hasilnya sebagai ZIP.",
       },
       it: {
         name: "Ottimizzatore PNG",
         description:
-          "Comprimi immagini PNG nel browser con l'ottimizzazione lossless di Oxipng, preservando la qualità visiva.",
+          "Comprimi più immagini PNG senza perdita di qualità nel browser con Oxipng. Confronta le dimensioni dei file e scarica i PNG in un archivio ZIP.",
       },
       ja: {
         name: "PNG最適化ツール",
         description:
-          "視覚品質を保ったまま、ロスレスな Oxipng 最適化でブラウザー内の PNG 画像を圧縮します。",
+          "Oxipng を使ってブラウザー内で PNG を可逆圧縮できます。複数の画像を一括で圧縮し、ファイルサイズを比較して ZIP でダウンロードできます。",
       },
       ko: {
         name: "PNG 최적화 도구",
         description:
-          "시각 품질은 유지하면서 무손실 Oxipng 최적화로 브라우저에서 PNG 이미지를 압축합니다.",
+          "브라우저에서 무손실 Oxipng 최적화로 PNG 이미지를 일괄 압축하세요. 파일 크기를 비교하고 결과를 ZIP으로 다운로드할 수 있습니다.",
       },
       ms: {
         name: "Pengoptimum PNG",
         description:
-          "Mampatkan imej PNG dalam pelayar anda dengan pengoptimuman Oxipng tanpa hilang kualiti sambil mengekalkan kualiti visual.",
+          "Mampatkan beberapa fail PNG dengan Oxipng tanpa kehilangan kualiti dalam pelayar. Bandingkan saiz fail dan muat turun hasilnya sebagai ZIP.",
       },
       nl: {
         name: "PNG-optimaliseerder",
         description:
-          "Comprimeer PNG-afbeeldingen in je browser met verliesloze Oxipng-optimalisatie, zonder zichtbare kwaliteit te verliezen.",
+          "Comprimeer meerdere PNG’s verliesloos met Oxipng in je browser. Vergelijk de bestandsgroottes en download de resultaten als ZIP.",
       },
       no: {
         name: "PNG-optimalisator",
         description:
-          "Komprimer PNG-bilder i nettleseren med tapsfri Oxipng-optimalisering, samtidig som visuell kvalitet bevares.",
+          "Komprimer flere PNG-filer tapsfritt i nettleseren med Oxipng. Sammenlign filstørrelsene, og last ned resultatene som ett ZIP-arkiv.",
       },
       pl: {
         name: "Optymalizator PNG",
         description:
-          "Kompresuj obrazy PNG w przeglądarce dzięki bezstratnej optymalizacji Oxipng, zachowując jakość wizualną.",
+          "Kompresuj bezstratnie wiele plików PNG w przeglądarce za pomocą Oxipng. Porównaj rozmiary plików i pobierz wyniki w archiwum ZIP.",
       },
       pt: {
         name: "Otimizador de PNG",
         description:
-          "Comprima imagens PNG no navegador com a otimização sem perdas do Oxipng, preservando a qualidade visual.",
+          "Comprima imagens PNG em lote e sem perdas com Oxipng no navegador. Compare os tamanhos dos arquivos e baixe os PNGs resultantes em ZIP.",
       },
       ru: {
         name: "Оптимизация PNG",
         description:
-          "Сжимайте PNG-изображения в браузере с помощью lossless-оптимизации Oxipng, сохраняя визуальное качество.",
+          "Сжимайте PNG-файлы пакетно в браузере с помощью оптимизации Oxipng без потерь. Сравните размеры файлов и скачайте полученные PNG в ZIP.",
       },
       sv: {
         name: "PNG-optimerare",
         description:
-          "Komprimera PNG-bilder i webbläsaren med förlustfri Oxipng-optimering utan att ändra den visuella kvaliteten.",
+          "Komprimera flera PNG-filer förlustfritt med Oxipng i webbläsaren. Jämför filstorlekar och ladda ner de färdiga PNG-filerna som ZIP.",
       },
       th: {
         name: "ตัวปรับแต่ง PNG",
         description:
-          "บีบอัดรูปภาพ PNG ในเบราว์เซอร์ของคุณด้วยการปรับแต่งแบบไม่สูญเสียข้อมูลของ Oxipng พร้อมรักษาคุณภาพภาพไว้",
+          "บีบอัดไฟล์ PNG หลายไฟล์แบบไม่สูญเสียข้อมูลด้วย Oxipng ในเบราว์เซอร์ เปรียบเทียบขนาดไฟล์และดาวน์โหลดผลลัพธ์เป็น ZIP",
       },
       tr: {
         name: "PNG Optimize Edici",
         description:
-          "Görsel kaliteyi koruyarak, kayıpsız Oxipng optimizasyonuyla PNG görsellerini tarayıcınızda sıkıştırın.",
+          "PNG dosyalarını tarayıcınızda Oxipng ile toplu ve kayıpsız sıkıştırın. Dosya boyutlarını karşılaştırıp sonuçları ZIP olarak indirin.",
       },
       vi: {
         name: "Trình tối ưu PNG",
         description:
-          "Nén ảnh PNG trong trình duyệt bằng tối ưu hóa Oxipng không mất dữ liệu, đồng thời giữ nguyên chất lượng hiển thị.",
+          "Nén hàng loạt ảnh PNG trong trình duyệt bằng tối ưu hóa Oxipng không mất dữ liệu. So sánh kích thước tệp và tải các PNG kết quả xuống dưới dạng ZIP.",
       },
       "zh-CN": {
         name: "PNG 优化器",
         description:
-          "在浏览器中使用无损 Oxipng 优化压缩 PNG 图像，同时保持视觉质量。",
+          "在浏览器中用 Oxipng 批量无损压缩 PNG。逐张对比压缩前后的文件大小，并将结果打包成 ZIP 下载。",
       },
       "zh-TW": {
         name: "PNG 最佳化工具",
         description:
-          "在瀏覽器中使用無損 Oxipng 最佳化壓縮 PNG 圖片，同時保留視覺品質。",
+          "直接在瀏覽器中用 Oxipng 批次無損壓縮 PNG 圖片。比較壓縮前後的檔案大小，再將結果打包成 ZIP 下載。",
       },
     },
   },

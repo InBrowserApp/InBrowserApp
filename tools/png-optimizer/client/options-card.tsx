@@ -1,9 +1,7 @@
-import { Button } from "@workspace/ui/components/ui/button"
 import { Checkbox } from "@workspace/ui/components/ui/checkbox"
 import {
   ToolPanelCard,
   ToolPanelCardContent,
-  ToolPanelCardFooter,
 } from "@workspace/ui/components/tool/tool-panel-card"
 import {
   CardDescription,
@@ -18,7 +16,6 @@ import {
 } from "@workspace/ui/components/ui/field"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Slider } from "@workspace/ui/components/ui/slider"
-import { LoaderCircle, Sparkles } from "@workspace/ui/icons"
 
 import {
   MAX_PNG_OPTIMIZATION_LEVEL,
@@ -31,22 +28,16 @@ import type { PngOptimizerMessages } from "./types"
 type OptionsCardProps = Readonly<{
   isOptimizing: boolean
   messages: PngOptimizerMessages
-  onOptimize: () => void
   onOptionsChange: (options: PngOptimizerOptions) => void
   options: PngOptimizerOptions
-  selectedFile: File | null
 }>
 
 function OptionsCard({
   isOptimizing,
   messages,
-  onOptimize,
   onOptionsChange,
   options,
-  selectedFile,
 }: OptionsCardProps) {
-  const canOptimize = Boolean(selectedFile) && !isOptimizing
-
   function updateOption<T extends keyof PngOptimizerOptions>(
     key: T,
     value: PngOptimizerOptions[T]
@@ -66,14 +57,12 @@ function OptionsCard({
             <FieldLabel htmlFor="png-optimizer-level">
               {messages.levelLabel}
             </FieldLabel>
-            <span className="font-mono text-sm text-muted-foreground">
-              {options.level}
-            </span>
           </div>
           <FieldDescription>{messages.levelDescription}</FieldDescription>
           <div className="grid gap-3 sm:grid-cols-[minmax(0,1fr)_5rem]">
             <Slider
               aria-label={messages.levelLabel}
+              disabled={isOptimizing}
               max={MAX_PNG_OPTIMIZATION_LEVEL}
               min={MIN_PNG_OPTIMIZATION_LEVEL}
               onValueChange={([value]) => {
@@ -84,6 +73,7 @@ function OptionsCard({
             />
             <Input
               autoComplete="off"
+              disabled={isOptimizing}
               id="png-optimizer-level"
               inputMode="numeric"
               max={MAX_PNG_OPTIMIZATION_LEVEL}
@@ -105,6 +95,7 @@ function OptionsCard({
         <Field orientation="horizontal">
           <Checkbox
             checked={options.interlace}
+            disabled={isOptimizing}
             id="png-optimizer-interlace"
             onCheckedChange={(value) => {
               updateOption("interlace", value === true)
@@ -121,6 +112,7 @@ function OptionsCard({
         <Field orientation="horizontal">
           <Checkbox
             checked={options.optimiseAlpha}
+            disabled={isOptimizing}
             id="png-optimizer-alpha"
             onCheckedChange={(value) => {
               updateOption("optimiseAlpha", value === true)
@@ -136,22 +128,6 @@ function OptionsCard({
           </FieldContent>
         </Field>
       </ToolPanelCardContent>
-      <ToolPanelCardFooter className="justify-end">
-        <Button disabled={!canOptimize} onClick={onOptimize} type="button">
-          {isOptimizing ? (
-            <LoaderCircle
-              aria-hidden="true"
-              className="animate-spin motion-reduce:animate-none"
-              data-icon="inline-start"
-            />
-          ) : (
-            <Sparkles aria-hidden="true" data-icon="inline-start" />
-          )}
-          {isOptimizing
-            ? messages.optimizingButtonLabel
-            : messages.optimizeButtonLabel}
-        </Button>
-      </ToolPanelCardFooter>
     </ToolPanelCard>
   )
 }

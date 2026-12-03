@@ -1,4 +1,4 @@
-import { useId, useMemo, useRef, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 
 import {
   Alert,
@@ -16,16 +16,15 @@ import {
 import {
   WORKER_UNAVAILABLE_ERROR,
   optimizePngFile,
+  terminatePngOptimizerWorker,
 } from "./client/optimizer-worker"
+import { BatchResults } from "./client/batch-results"
 import { OptionsCard } from "./client/options-card"
 import { ResultsCard } from "./client/results-card"
 import { UploadCard } from "./client/upload-card"
 
-import type {
-  PngOptimizationResult,
-  PngOptimizerOptions,
-} from "./core/png-optimizer"
-import type { PngOptimizerMessages } from "./client/types"
+import type { PngOptimizerOptions } from "./core/png-optimizer"
+import type { Outcome, PngOptimizerMessages } from "./client/types"
 
 type PngOptimizerClientProps = Readonly<{
   messages: PngOptimizerMessages
@@ -47,92 +46,95 @@ function resolveErrorMessage(error: unknown, messages: PngOptimizerMessages) {
 }
 
 function PngOptimizerClient({ messages }: PngOptimizerClientProps) {
-  const inputId = useId()
-  const inputRef = useRef<HTMLInputElement | null>(null)
-  const [selectedFile, setSelectedFile] = useState<File | null>(null)
+  const active = useRef<AbortController | null>(null)
+  const [files, setFiles] = useState<File[]>([])
   const [options, setOptions] = useState<PngOptimizerOptions>(
     DEFAULT_PNG_OPTIMIZER_OPTIONS
   )
-  const [result, setResult] = useState<PngOptimizationResult | null>(null)
-  const [error, setError] = useState("")
+  const [outcomes, setOutcomes] = useState<Outcome[]>([])
+  const [selectionError, setSelectionError] = useState("")
   const [isOptimizing, setIsOptimizing] = useState(false)
-  const normalizedOptions = useMemo(
-    () => normalizePngOptimizerOptions(options),
-    [options]
+
+  useEffect(
+    () => () => {
+      if (!active.current) return
+      active.current.abort()
+      active.current = null
+      terminatePngOptimizerWorker()
+    },
+    []
   )
 
-  function resetResult() {
-    setResult(null)
-    setError("")
-  }
-
-  function handleFileSelected(file: File | null) {
-    if (!file) {
+  function select(next: File[]) {
+    if (active.current) return
+    setOutcomes([])
+    if (next.length === 1 && !isSupportedPngFile(next[0]!)) {
+      setFiles([])
+      setSelectionError(messages.invalidFileTypeError)
       return
     }
-
-    resetResult()
-
-    if (!isSupportedPngFile(file)) {
-      setSelectedFile(null)
-      setError(messages.invalidFileTypeError)
-      return
-    }
-
-    setSelectedFile(file)
+    setFiles(next)
+    setSelectionError("")
   }
 
-  function handleClearFile() {
-    setSelectedFile(null)
-    resetResult()
+  function stop() {
+    active.current?.abort()
+    terminatePngOptimizerWorker()
   }
 
   async function handleOptimize() {
-    if (isOptimizing) {
-      return
-    }
-
-    if (!selectedFile) {
-      setError(messages.noFileError)
-      return
-    }
-
+    if (active.current || !files.length) return
+    const controller = new AbortController()
+    const { signal } = controller
+    active.current = controller
     setIsOptimizing(true)
-    resetResult()
+    setOutcomes([])
+    const completed: Outcome[] = []
 
     try {
-      setResult(await optimizePngFile(selectedFile, normalizedOptions))
-    } catch (optimizeError) {
-      setError(resolveErrorMessage(optimizeError, messages))
+      for (const file of files) {
+        try {
+          const result = await optimizePngFile(file, options, signal)
+          if (signal.aborted) break
+          completed.push({ result })
+        } catch (error) {
+          if (signal.aborted) break
+          completed.push({ error: resolveErrorMessage(error, messages) })
+        }
+        setOutcomes([...completed])
+      }
     } finally {
-      setIsOptimizing(false)
+      if (active.current === controller) {
+        active.current = null
+        setIsOptimizing(false)
+      }
     }
   }
 
+  const first = files.length === 1 ? outcomes[0] : undefined
+  const result = first && "result" in first ? first.result : null
+  const error = first && "error" in first ? first.error : selectionError
+
   return (
     <div className="flex flex-col gap-6">
-      <div className="grid gap-6 xl:grid-cols-[minmax(0,1fr)_24rem]">
+      <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_24rem]">
         <UploadCard
-          inputId={inputId}
-          inputRef={inputRef}
+          files={files}
+          isOptimizing={isOptimizing}
           messages={messages}
-          onClearFile={handleClearFile}
-          onFileSelected={handleFileSelected}
-          selectedFile={selectedFile}
+          onFilesSelected={select}
+          onOptimize={() => void handleOptimize()}
+          onStop={stop}
         />
 
         <OptionsCard
           isOptimizing={isOptimizing}
           messages={messages}
-          onOptimize={() => {
-            void handleOptimize()
-          }}
           onOptionsChange={(nextOptions) => {
             setOptions(normalizePngOptimizerOptions(nextOptions))
-            setResult(null)
+            setOutcomes([])
           }}
-          options={normalizedOptions}
-          selectedFile={selectedFile}
+          options={options}
         />
       </div>
 
@@ -144,11 +146,20 @@ function PngOptimizerClient({ messages }: PngOptimizerClientProps) {
         </Alert>
       ) : null}
 
-      <ResultsCard
-        isOptimizing={isOptimizing}
-        messages={messages}
-        result={result}
-      />
+      {files.length > 1 ? (
+        <BatchResults
+          files={files}
+          outcomes={outcomes}
+          busy={isOptimizing}
+          m={messages}
+        />
+      ) : (
+        <ResultsCard
+          isOptimizing={isOptimizing}
+          messages={messages}
+          result={result}
+        />
+      )}
     </div>
   )
 }

@@ -104,4 +104,21 @@ describe("png optimizer core", () => {
       }
     )
   })
+
+  it.each([
+    ["icon.PNG", "icon.PNG"],
+    ["icon", "icon.png"],
+    ["", "original.png"],
+  ])("keeps original PNG bytes if %j would grow", (name, outputName) => {
+    const file = new File(["1234"], name, { type: "image/png" })
+    const bigger = new Blob(["123456"], { type: "image/png" })
+    expect(createPngOptimizationResult(file, bigger, {})).toMatchObject({
+      blob: file,
+      outputName,
+      originalBytes: 4,
+      optimizedBytes: 4,
+      savedBytes: 0,
+      savedPercent: 0,
+    })
+  })
 })

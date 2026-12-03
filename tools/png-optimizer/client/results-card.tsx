@@ -50,7 +50,9 @@ function ResultsCard({ isOptimizing, messages, result }: ResultsCardProps) {
                       result.savedBytes,
                       result.savedPercent
                     )}`
-                  : messages.noReductionLabel}
+                  : result.blob === result.file
+                    ? messages.keptOriginal
+                    : messages.noReductionLabel}
               </Badge>
               <Badge variant="outline">
                 {messages.reductionLabel}: {formatPercent(result.savedPercent)}

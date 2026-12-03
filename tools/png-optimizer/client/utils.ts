@@ -22,6 +22,9 @@ function formatPercent(value: number) {
   }
 
   if (absoluteValue >= 10) {
+    if (absoluteValue >= 99.5 && absoluteValue < 100) {
+      return `${sign}${Math.min(99.9, Number(absoluteValue.toFixed(1)))}%`
+    }
     return `${sign}${Math.round(absoluteValue)}%`
   }
 

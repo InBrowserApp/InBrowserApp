@@ -8,11 +8,6 @@ import type { AstroComponentFactory } from "astro/runtime/server/index.js"
 import type { PngOptimizerMessages } from "./client/types"
 import type { ToolMeta } from "@workspace/tool-sdk"
 
-type PngOptimizerMessagesCatalog = Omit<
-  PngOptimizerMessages,
-  "meta"
->
-
 interface Props {
   lang: string
 }
@@ -23,7 +18,7 @@ const meta = resolveLocale<ToolMeta>(
   import.meta.glob("./meta/*.json", { eager: true, import: "default" }),
   lang
 )!
-const localizedMessages = resolveLocale<PngOptimizerMessagesCatalog>(
+const messages = resolveLocale<PngOptimizerMessages>(
   import.meta.glob("./messages/*.json", { eager: true, import: "default" }),
   lang
 )!
@@ -34,7 +29,6 @@ const IntroSection = resolveLocale<AstroComponentFactory>(
   }),
   lang
 )
-const messages = { meta, ...localizedMessages }
 ---
 
 <ToolPageShell title={meta.name} description={meta.description}>

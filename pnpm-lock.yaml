@@ -21265,6 +21265,9 @@ importers:
       '@jsquash/oxipng':
         specifier: 'catalog:'
         version: 2.3.0
+      '@workspace/archive':
+        specifier: workspace:*
+        version: link:../../packages/lib/archive
       '@workspace/tool-sdk':
         specifier: workspace:*
         version: link:../../packages/tool-sdk

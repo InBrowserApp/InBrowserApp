@@ -1,9 +1,4 @@
-import {
-  useState,
-  type DragEvent,
-  type KeyboardEvent,
-  type RefObject,
-} from "react"
+import { useRef, useState, type DragEvent } from "react"
 
 import { Badge } from "@workspace/ui/components/ui/badge"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -24,7 +19,13 @@ import {
   EmptyMedia,
   EmptyTitle,
 } from "@workspace/ui/components/ui/empty"
-import { ImageIcon, ImageUp, Trash2 } from "@workspace/ui/icons"
+import {
+  ImageIcon,
+  ImageUp,
+  LoaderCircle,
+  Sparkles,
+  Trash2,
+} from "@workspace/ui/icons"
 import { cn } from "@workspace/ui/lib/utils"
 
 import { PNG_MIME_TYPE } from "../core/png-optimizer"
@@ -34,31 +35,35 @@ import { formatBytes } from "./utils"
 import type { PngOptimizerMessages } from "./types"
 
 type UploadCardProps = Readonly<{
-  inputId: string
-  inputRef: RefObject<HTMLInputElement | null>
+  files: File[]
+  isOptimizing: boolean
   messages: PngOptimizerMessages
-  onClearFile: () => void
-  onFileSelected: (file: File | null) => void
-  selectedFile: File | null
+  onFilesSelected: (files: File[]) => void
+  onOptimize: () => void
+  onStop: () => void
 }>
 
 function UploadCard({
-  inputId,
-  inputRef,
+  files,
+  isOptimizing,
   messages,
-  onClearFile,
-  onFileSelected,
-  selectedFile,
+  onFilesSelected,
+  onOptimize,
+  onStop,
 }: UploadCardProps) {
+  const inputRef = useRef<HTMLInputElement>(null)
+  const openButton = useRef<HTMLButtonElement>(null)
   const [isDraggingOver, setIsDraggingOver] = useState(false)
+  const selectedFile = files.length === 1 ? files[0]! : null
   const selectedFileUrl = useObjectUrl(selectedFile)
 
   function openFilePicker() {
     inputRef.current?.click()
   }
 
-  function handleDragOver(event: DragEvent<HTMLButtonElement>) {
+  function handleDragOver(event: DragEvent<HTMLDivElement>) {
     event.preventDefault()
+    if (isOptimizing) return
     event.dataTransfer.dropEffect = "copy"
     setIsDraggingOver(true)
   }
@@ -67,19 +72,12 @@ function UploadCard({
     setIsDraggingOver(false)
   }
 
-  function handleDrop(event: DragEvent<HTMLButtonElement>) {
+  function handleDrop(event: DragEvent<HTMLDivElement>) {
     event.preventDefault()
     setIsDraggingOver(false)
-    onFileSelected(event.dataTransfer.files?.[0] ?? null)
-  }
-
-  function handleKeyDown(event: KeyboardEvent<HTMLButtonElement>) {
-    if (event.key !== "Enter" && event.key !== " ") {
-      return
+    if (!isOptimizing && event.dataTransfer.files?.length) {
+      onFilesSelected(Array.from(event.dataTransfer.files))
     }
-
-    event.preventDefault()
-    openFilePicker()
   }
 
   return (
@@ -88,15 +86,18 @@ function UploadCard({
         <CardTitle>{messages.uploadTitle}</CardTitle>
         <CardDescription>{messages.uploadDescription}</CardDescription>
       </CardHeader>
-      <ToolPanelCardContent className="gap-4">
+      <ToolPanelCardContent
+        className="gap-4"
+        onDragLeave={handleDragLeave}
+        onDragOver={handleDragOver}
+        onDrop={handleDrop}
+      >
         <button
+          ref={openButton}
           aria-label={messages.chooseFileLabel}
-          className="flex w-full rounded-lg text-left outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50"
+          className="flex w-full rounded-lg text-start outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:cursor-default"
+          disabled={isOptimizing}
           onClick={openFilePicker}
-          onDragLeave={handleDragLeave}
-          onDragOver={handleDragOver}
-          onDrop={handleDrop}
-          onKeyDown={handleKeyDown}
           type="button"
         >
           {selectedFile ? (
@@ -127,7 +128,9 @@ function UploadCard({
                   {messages.selectedFileLabel}
                 </Badge>
                 <div className="min-w-0">
-                  <p className="truncate font-medium">{selectedFile.name}</p>
+                  <p className="font-medium wrap-anywhere">
+                    <bdi>{selectedFile.name}</bdi>
+                  </p>
                   <p className="text-sm text-muted-foreground">
                     {messages.fileSizeLabel}: {formatBytes(selectedFile.size)}
                   </p>
@@ -140,7 +143,7 @@ function UploadCard({
           ) : (
             <Empty
               className={cn(
-                "min-h-72 flex-1 border border-dashed border-border/80 bg-muted/30 transition-colors hover:border-foreground/20 hover:bg-muted/45",
+                "min-h-48 flex-1 border border-dashed border-border/80 bg-muted/30 transition-colors hover:border-foreground/20 hover:bg-muted/45",
                 isDraggingOver && "border-primary bg-primary/5"
               )}
             >
@@ -148,11 +151,22 @@ function UploadCard({
                 <EmptyMedia variant="icon">
                   <ImageUp aria-hidden="true" />
                 </EmptyMedia>
-                <EmptyTitle>{messages.dropzoneTitle}</EmptyTitle>
+                <EmptyTitle>
+                  {files.length > 1
+                    ? messages.batchSelected.replace(
+                        "{total}",
+                        String(files.length)
+                      )
+                    : messages.dropzoneTitle}
+                </EmptyTitle>
                 <EmptyDescription>
-                  {messages.dropzoneDescription}
+                  {files.length > 1
+                    ? messages.replaceFileLabel
+                    : messages.dropzoneDescription}
                 </EmptyDescription>
-                <EmptyDescription>{messages.pngOnlyLabel}</EmptyDescription>
+                {files.length === 0 && (
+                  <EmptyDescription>{messages.pngOnlyLabel}</EmptyDescription>
+                )}
               </EmptyHeader>
             </Empty>
           )}
@@ -163,23 +177,55 @@ function UploadCard({
           accept={`${PNG_MIME_TYPE},.png`}
           className="hidden"
           data-testid="png-optimizer-input"
-          id={inputId}
+          disabled={isOptimizing}
+          multiple
           name="png-optimizer-file"
           onChange={(event) => {
-            onFileSelected(event.target.files?.[0] ?? null)
+            if (event.target.files?.length) {
+              onFilesSelected(Array.from(event.target.files))
+            }
             event.target.value = ""
           }}
           type="file"
         />
       </ToolPanelCardContent>
-      {selectedFile ? (
-        <ToolPanelCardFooter className="justify-end">
-          <Button onClick={onClearFile} type="button" variant="outline">
+      <ToolPanelCardFooter className="flex-wrap justify-end gap-2 border-t">
+        {isOptimizing ? (
+          <Button onClick={onStop} type="button" variant="outline">
+            {messages.cancelButtonLabel}
+          </Button>
+        ) : files.length > 0 ? (
+          <Button
+            onClick={() => {
+              onFilesSelected([])
+              openButton.current?.focus({ preventScroll: true })
+            }}
+            type="button"
+            variant="outline"
+          >
             <Trash2 aria-hidden="true" data-icon="inline-start" />
             {messages.clearFileLabel}
           </Button>
-        </ToolPanelCardFooter>
-      ) : null}
+        ) : null}
+        <Button
+          disabled={!files.length || isOptimizing}
+          onClick={onOptimize}
+          type="button"
+        >
+          {isOptimizing ? (
+            <LoaderCircle
+              aria-hidden="true"
+              className="animate-spin motion-reduce:animate-none"
+              data-icon="inline-start"
+            />
+          ) : (
+            <Sparkles aria-hidden="true" data-icon="inline-start" />
+          )}
+          {isOptimizing
+            ? messages.optimizingButtonLabel
+            : messages.optimizeButtonLabel}
+        </Button>
+      </ToolPanelCardFooter>
     </ToolPanelCard>
   )
 }

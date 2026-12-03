@@ -15,6 +15,8 @@ describe("png optimizer client formatting", () => {
     expect(formatPercent(Number.NaN)).toBe("0%")
     expect(formatPercent(4.25)).toBe("4.3%")
     expect(formatPercent(12.6)).toBe("13%")
+    expect(formatPercent(99.7)).toBe("99.7%")
+    expect(formatPercent(99.99)).toBe("99.9%")
     expect(formatPercent(-4.25)).toBe("-4.3%")
   })
 

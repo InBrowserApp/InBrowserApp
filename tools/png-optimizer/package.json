@@ -9,6 +9,7 @@
   },
   "dependencies": {
     "@jsquash/oxipng": "catalog:",
+    "@workspace/archive": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*"
   },
