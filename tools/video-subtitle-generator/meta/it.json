@@ -1,4 +1,4 @@
 {
   "name": "Generatore di sottotitoli per video",
-  "description": "Aggiungi sottotitoli automatici ai video nel browser. Correggi testo e tempi, incorpora una traccia in MP4 o MKV oppure scarica un file SRT."
+  "description": "Trascrivi il parlato di un video nel browser. Genera e correggi i sottotitoli, scarica una trascrizione in TXT o un file SRT, oppure incorpora i sottotitoli in MP4 o MKV."
 }

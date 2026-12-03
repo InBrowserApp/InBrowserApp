@@ -35,6 +35,10 @@ describe("subtitle editing and export", () => {
     const blank = { id: 3, start: "", end: "", text: " " }
     expect(readSubtitles([second, blank, first])).toEqual({
       invalid: false,
+      entered: [
+        { start: 2000, end: 5000, text: "second" },
+        { start: 1000, end: 3250, text: "first" },
+      ],
       segments: [
         { start: 1000, end: 3250, text: "first" },
         { start: 2000, end: 5000, text: "second" },

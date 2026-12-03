@@ -10,6 +10,7 @@
   "dependencies": {
     "@workspace/local-media": "workspace:*",
     "@workspace/local-speech": "workspace:*",
+    "@workspace/subtitles": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*"
   },

@@ -37,5 +37,8 @@
   "exportHeading": "Como incluir legendas em MP4 ou MKV",
   "exportDetails": "O vídeo exportado inclui uma faixa de legendas que pode ser ativada ou desativada em reprodutores compatíveis. O áudio e o vídeo são copiados sem recodificação. Se os codecs do vídeo forem incompatíveis com MP4, tente MKV. Baixe o SRT para reutilizar as legendas em um editor de vídeo ou enviá-las separadamente.",
   "privacyHeading": "Legendas automáticas com reconhecimento de voz local",
-  "privacyDetails": "Na primeira transcrição, o navegador baixa um modelo de reconhecimento de voz Whisper. O processamento usa WebGPU quando disponível e pode recorrer à CPU. O vídeo, o áudio e as edições das legendas permanecem no navegador. Confira os nomes, a pontuação e a sincronia das legendas automáticas antes de compartilhar."
+  "privacyDetails": "Na primeira transcrição, o navegador baixa um modelo de reconhecimento de voz Whisper. O processamento usa WebGPU quando disponível e pode recorrer à CPU. O vídeo, o áudio e as edições das legendas permanecem no navegador. Confira os nomes, a pontuação e a sincronia das legendas automáticas antes de compartilhar.",
+  "downloadTxt": "Baixar transcrição (TXT)",
+  "transcriptHeading": "Como converter vídeo em texto",
+  "transcriptDetails": "Gere legendas de um vídeo de reunião ou entrevista, revise o texto no editor e selecione Baixar transcrição (TXT). O arquivo reúne linhas consecutivas em parágrafos, sem a numeração das legendas nem as marcas de tempo. Use o TXT para anotações ou citações e baixe o SRT se precisar de legendas com marcas de tempo."
 }

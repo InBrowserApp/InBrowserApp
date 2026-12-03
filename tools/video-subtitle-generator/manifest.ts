@@ -10,6 +10,8 @@ export const tool = defineTool({
     "captions",
     "automatic subtitles",
     "video transcription",
+    "video to text",
+    "txt transcript",
     "speech to text",
     "whisper",
     "webgpu",

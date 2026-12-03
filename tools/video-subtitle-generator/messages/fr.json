@@ -37,5 +37,8 @@
   "exportHeading": "Intégrer une piste de sous-titres à une vidéo MP4 ou MKV",
   "exportDetails": "La vidéo exportée contient une piste de sous-titres que le public peut afficher ou masquer dans les lecteurs compatibles. La vidéo et l’audio sont copiés sans réencodage. Si les codecs de la vidéo sont incompatibles avec le MP4, essayez le MKV. Téléchargez le fichier SRT pour réutiliser les sous-titres dans un logiciel de montage ou les publier séparément.",
   "privacyHeading": "Sous-titres automatiques par reconnaissance vocale locale",
-  "privacyDetails": "La première transcription télécharge un modèle de reconnaissance vocale Whisper. Le traitement utilise WebGPU s’il est disponible et peut se poursuivre sur le processeur. La vidéo, l’audio et les sous-titres que vous modifiez restent dans votre navigateur. Vérifiez les noms, la ponctuation et le minutage des sous-titres automatiques avant de les partager."
+  "privacyDetails": "La première transcription télécharge un modèle de reconnaissance vocale Whisper. Le traitement utilise WebGPU s’il est disponible et peut se poursuivre sur le processeur. La vidéo, l’audio et les sous-titres que vous modifiez restent dans votre navigateur. Vérifiez les noms, la ponctuation et le minutage des sous-titres automatiques avant de les partager.",
+  "downloadTxt": "Télécharger la transcription (TXT)",
+  "transcriptHeading": "Comment convertir une vidéo en texte",
+  "transcriptDetails": "Générez des sous-titres à partir d’une vidéo de réunion ou d’entretien, relisez le texte dans l’éditeur, puis sélectionnez Télécharger la transcription (TXT). Le fichier regroupe les lignes successives en paragraphes, sans numéros de sous-titres ni horodatages. Utilisez le TXT pour prendre des notes ou relever des citations et téléchargez le SRT si vous avez besoin de sous-titres horodatés."
 }

@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react"
 import { getSpokenLanguages } from "@workspace/local-speech"
+import { FORMATS } from "@workspace/local-speech/transcript"
 import type { Segment } from "@workspace/local-speech/transcript"
 import { ToolSurface } from "@workspace/ui/components/tool/tool-surface"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -14,6 +15,7 @@ import {
   mergeOverlaps,
 } from "./subtitles"
 import { JobFeedback } from "./job-feedback"
+import { transcriptFile } from "./transcript"
 import { useJob } from "./use-job"
 import { VideoPicker } from "./video-picker"
 import type { Controls, SubtitleRow, VideoFormat } from "./types"
@@ -48,7 +50,11 @@ export default function Client({
   const { status, notice, setNotice, run, cancel } = useJob()
   const busy = Boolean(status)
   const url = useObjectUrl(file)
-  const { segments, invalid } = useMemo(() => readSubtitles(rows), [rows])
+  const { segments, invalid, entered } = useMemo(
+    () => readSubtitles(rows),
+    [rows]
+  )
+  const transcript = useMemo(() => transcriptFile(entered), [entered])
   const preview = useMemo(() => {
     const cues = segments.filter(({ start, end }) => start >= 0 && end > start)
     return cues.length
@@ -269,11 +275,18 @@ export default function Client({
               messages={m}
               format={format}
               onFormat={setFormat}
-              disabled={busy || invalid}
+              timedDisabled={busy || invalid}
+              txtDisabled={busy || !transcript}
+              onTxt={() =>
+                downloadBlob(
+                  new Blob([transcript], { type: FORMATS.txt }),
+                  `${stem}.txt`
+                )
+              }
               onSrt={() =>
                 downloadBlob(
                   new Blob([subtitleFile(segments, "srt")], {
-                    type: "application/x-subrip;charset=utf-8",
+                    type: FORMATS.srt,
                   }),
                   `${stem}.srt`
                 )

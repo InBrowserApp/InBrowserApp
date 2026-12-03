@@ -26013,6 +26013,9 @@ importers:
       '@workspace/local-speech':
         specifier: workspace:*
         version: link:../../packages/lib/local-speech
+      '@workspace/subtitles':
+        specifier: workspace:*
+        version: link:../../packages/lib/subtitles
       '@workspace/tool-sdk':
         specifier: workspace:*
         version: link:../../packages/tool-sdk

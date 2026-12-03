@@ -134,3 +134,27 @@ describe("video subtitle workspace", () => {
     ).toBe("")
   })
 })
+
+it("downloads the edited transcript even when a cue needs its timing repaired", async () => {
+  render(<Client lang="en" messages={messages} />)
+  choose()
+  importSrt()
+  const text = await screen.findByRole("textbox", {
+    name: messages.subtitleText,
+  })
+  fireEvent.change(text, { target: { value: "Edited meeting words." } })
+  fireEvent.change(screen.getByLabelText(messages.endTime), {
+    target: { value: "0" },
+  })
+  expect(
+    (
+      screen.getByRole("button", {
+        name: messages.downloadSrt,
+      }) as HTMLButtonElement
+    ).disabled
+  ).toBe(true)
+  click(messages.downloadTxt)
+  const [blob, name] = downloadBlob.mock.calls[0]!
+  expect(name).toBe("meeting.txt")
+  expect(await blob.text()).toBe("Edited meeting words.\n")
+})

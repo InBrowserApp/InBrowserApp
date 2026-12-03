@@ -37,5 +37,8 @@
   "exportHeading": "MP4 veya MKV dosyasına altyazı gömme",
   "exportDetails": "Dışa aktarılan videoda, uyumlu oynatıcılarda açılıp kapatılabilen bir altyazı parçası bulunur. Görüntü ve ses yeniden kodlanmadan kopyalanır. Videonuzun codec’leri MP4 ile uyumlu değilse MKV’yi deneyin. Altyazıları bir video düzenleyicide kullanmak veya ayrı olarak yüklemek için SRT dosyasını indirin.",
   "privacyHeading": "Yerel konuşma tanımayla otomatik altyazı",
-  "privacyDetails": "İlk transkripsiyonda Whisper konuşma tanıma modeli indirilir. Model, varsa WebGPU’yu kullanır. Gerektiğinde işlemci de kullanılabilir. Video, ses ve altyazı düzenlemeleri tarayıcınızda kalır. Paylaşmadan önce otomatik altyazılardaki özel adları, noktalama işaretlerini ve zamanlamayı kontrol edin."
+  "privacyDetails": "İlk transkripsiyonda Whisper konuşma tanıma modeli indirilir. Model, varsa WebGPU’yu kullanır. Gerektiğinde işlemci de kullanılabilir. Video, ses ve altyazı düzenlemeleri tarayıcınızda kalır. Paylaşmadan önce otomatik altyazılardaki özel adları, noktalama işaretlerini ve zamanlamayı kontrol edin.",
+  "downloadTxt": "Konuşma dökümünü indir (TXT)",
+  "transcriptHeading": "Video metne nasıl dönüştürülür?",
+  "transcriptDetails": "Toplantı veya röportaj videosundan altyazı oluşturun, metni düzenleyicide gözden geçirin ve “Konuşma dökümünü indir (TXT)” seçeneğini kullanın. Dosya, art arda gelen altyazı satırlarını okunabilir paragraflarda birleştirir, sıra numaralarını ve zaman damgalarını çıkarır. Notlar veya alıntılar için TXT kullanın. Zaman kodlu altyazı gerektiğinde SRT indirin."
 }

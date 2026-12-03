@@ -1,4 +1,4 @@
 {
   "name": "Générateur de sous-titres vidéo",
-  "description": "Générez automatiquement des sous-titres dans votre navigateur. Corrigez le texte et le minutage, intégrez une piste à une vidéo MP4 ou MKV, ou téléchargez un fichier SRT."
+  "description": "Transcrivez ce qui est dit dans une vidéo depuis votre navigateur. Générez et corrigez les sous-titres, téléchargez une transcription TXT ou un SRT, ou intégrez les sous-titres à une vidéo MP4 ou MKV."
 }

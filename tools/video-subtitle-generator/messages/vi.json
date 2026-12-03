@@ -37,5 +37,8 @@
   "exportHeading": "Nhúng phụ đề vào MP4 hoặc MKV",
   "exportDetails": "Video đã xuất chứa một rãnh phụ đề để người xem bật hoặc tắt trong trình phát tương thích. Hình ảnh và âm thanh được sao chép mà không cần mã hóa lại. Nếu codec của video không tương thích với MP4, hãy thử MKV. Tải tệp SRT nếu bạn muốn dùng lại phụ đề trong trình chỉnh sửa video hoặc tải riêng phụ đề lên.",
   "privacyHeading": "Tạo phụ đề tự động bằng nhận dạng giọng nói trên thiết bị",
-  "privacyDetails": "Lần đầu chuyển giọng nói thành văn bản, trình duyệt sẽ tải mô hình nhận dạng giọng nói Whisper. Công cụ dùng WebGPU khi có thể và có thể chuyển sang CPU. Video, âm thanh và nội dung chỉnh sửa phụ đề được giữ trong trình duyệt. Hãy kiểm tra tên riêng, dấu câu và thời gian hiển thị của phụ đề tự động trước khi chia sẻ."
+  "privacyDetails": "Lần đầu chuyển giọng nói thành văn bản, trình duyệt sẽ tải mô hình nhận dạng giọng nói Whisper. Công cụ dùng WebGPU khi có thể và có thể chuyển sang CPU. Video, âm thanh và nội dung chỉnh sửa phụ đề được giữ trong trình duyệt. Hãy kiểm tra tên riêng, dấu câu và thời gian hiển thị của phụ đề tự động trước khi chia sẻ.",
+  "downloadTxt": "Tải bản chép lời (TXT)",
+  "transcriptHeading": "Cách chuyển video thành văn bản",
+  "transcriptDetails": "Tạo phụ đề từ video cuộc họp hoặc phỏng vấn, kiểm tra lời thoại trong trình chỉnh sửa rồi chọn Tải bản chép lời (TXT). Tệp TXT gộp các dòng phụ đề liền nhau thành những đoạn dễ đọc, bỏ số thứ tự và mốc thời gian. Dùng TXT để ghi chú hoặc trích dẫn, và tải SRT nếu cần phụ đề có mốc thời gian."
 }
