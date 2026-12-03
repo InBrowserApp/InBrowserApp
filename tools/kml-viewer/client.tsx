@@ -37,7 +37,7 @@ export default function Client({
 
   async function open(file?: File) {
     const id = ++latest.current
-    setFilename(file?.name ?? "")
+    setFilename(file?.name ?? "san-francisco.kml")
     setSelected(0)
     setResult("loading")
     try {

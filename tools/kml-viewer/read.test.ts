@@ -1,3 +1,5 @@
+// @vitest-environment jsdom
+
 import { createZip } from "@workspace/archive/write-zip"
 import { describe, expect, it } from "vitest"
 import { example } from "./example"
