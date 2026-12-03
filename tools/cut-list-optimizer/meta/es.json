@@ -1,0 +1,4 @@
+{
+  "name": "Optimizador de corte de tableros",
+  "description": "Planifica cortes en contrachapado, MDF y tableros para muebles. Introduce las medidas para calcular cuántos tableros necesitas e imprimir planos numerados con el ancho de corte y la dirección de la veta."
+}

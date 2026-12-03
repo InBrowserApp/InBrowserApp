@@ -803,6 +803,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "3d-cad",
+    name: "เครื่องมือจัดผังตัดแผ่นไม้",
+    slug: "cut-list-optimizer",
+  },
+  {
     category: "web",
     name: "ตัวแปลง Data URI เป็นไฟล์",
     slug: "data-uri-to-file-converter",

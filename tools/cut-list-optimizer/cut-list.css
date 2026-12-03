@@ -1,0 +1,149 @@
+.cut-list-diagram {
+  --cut-part: #d9e9ec;
+  --cut-ink: #153842;
+  --cut-line: #587076;
+  --cut-offcut: #f1eee7;
+  --cut-hatch: #ccc3af;
+  --cut-kerf: #b96f34;
+}
+
+.dark .cut-list-diagram {
+  --cut-part: #2e5864;
+  --cut-ink: #f3fbff;
+  --cut-line: #729399;
+  --cut-offcut: #353634;
+  --cut-hatch: #5d5d53;
+  --cut-kerf: #e8ad73;
+}
+
+.cut-list-part {
+  fill: var(--cut-part);
+}
+.cut-list-kerf {
+  fill: var(--cut-kerf);
+}
+.cut-list-offcut {
+  fill: var(--cut-offcut);
+}
+.cut-list-hatch {
+  stroke: var(--cut-hatch);
+}
+.cut-list-outline {
+  stroke: var(--cut-line);
+  stroke-width: 0.65px;
+}
+.cut-list-diagram[data-kerf="true"] .cut-list-outline {
+  stroke-width: 0.3px;
+}
+
+.cut-list-part-id,
+.cut-list-part-size {
+  fill: var(--cut-ink);
+  font-family: ui-monospace, monospace;
+}
+
+.cut-list-part-id {
+  font-weight: 650;
+}
+
+.cut-list-part-size {
+  direction: ltr;
+  unicode-bidi: bidi-override;
+  font-size: 19px;
+}
+
+.cut-list-print bdi[dir="ltr"] {
+  unicode-bidi: isolate-override;
+}
+.cut-list-kerf-key {
+  background: #b96f34;
+}
+.cut-list-offcut-key {
+  border: 1px solid #a79b83;
+  background: repeating-linear-gradient(135deg, #f1eee7 0 2px, #b8ad96 2px 3px);
+}
+
+@media screen {
+  .cut-list-print-title,
+  .cut-list-sheet[data-active="false"] {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 479px) {
+  .cut-list-part-size {
+    display: none;
+  }
+
+  .cut-list-part-id[data-with-size="true"] {
+    translate: 0 10px;
+  }
+}
+
+@media print {
+  body:has(.cut-list-print)
+    :where(*):not(:has(.cut-list-print), .cut-list-print, .cut-list-print *) {
+    display: none !important;
+  }
+
+  body:has(.cut-list-print)
+    :where(div, main, section, astro-island):has(.cut-list-print) {
+    display: block !important;
+    position: static;
+    margin: 0;
+    padding: 0;
+    min-height: 0;
+    max-width: none;
+    overflow: visible;
+    box-shadow: none;
+    background: white;
+  }
+
+  .cut-list-print {
+    --muted: #f3f4f6;
+    --muted-foreground: #424a50;
+    --border: #d2d8dd;
+    display: block;
+    color: #151515;
+    print-color-adjust: exact;
+  }
+
+  .cut-list-print dl {
+    margin: 3mm 0;
+  }
+
+  .cut-list-print :is(dt, figcaption, header, thead, p) {
+    color: #333;
+  }
+
+  .cut-list-print .cut-list-diagram {
+    --cut-part: #e6eff0;
+    --cut-ink: #132b30;
+    --cut-line: #546a6e;
+    --cut-offcut: #faf9f6;
+    --cut-hatch: #bbb5a8;
+    --cut-kerf: #b96f34;
+    max-height: 128mm;
+  }
+
+  .cut-list-sheet {
+    margin-top: 4mm;
+  }
+
+  .cut-list-sheet ~ .cut-list-sheet {
+    break-before: page;
+  }
+
+  .cut-list-sheet header {
+    break-after: avoid;
+  }
+
+  .cut-list-sheet figure,
+  .cut-list-table tr {
+    break-inside: avoid;
+  }
+
+  .cut-list-navigation {
+    display: none;
+  }
+}

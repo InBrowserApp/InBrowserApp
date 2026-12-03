@@ -803,6 +803,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "3d-cad",
+    name: "Pengoptimuman Potongan Panel Kayu",
+    slug: "cut-list-optimizer",
+  },
+  {
     category: "web",
     name: "Penukar Data URI ke fail",
     slug: "data-uri-to-file-converter",

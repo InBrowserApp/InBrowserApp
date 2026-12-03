@@ -20620,6 +20620,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "cut-list-optimizer",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "layout-grid",
+    tags: [
+      "woodworking",
+      "plywood",
+      "cabinet",
+      "sheet cutting",
+      "cut list",
+      "nesting",
+      "kerf",
+    ],
+    locales: {
+      ar: {
+        name: "تخطيط قص الألواح",
+        description:
+          "خطط لقص ألواح الخشب الرقائقي وMDF وقطع الخزائن. أدخل أبعاد اللوح والقطع لتقدير عدد الألواح المطلوبة وطباعة مخططات قص مرقّمة تراعي عرض شق المنشار واتجاه ألياف الخشب.",
+      },
+      de: {
+        name: "Zuschnittoptimierung für Platten",
+        description:
+          "Plane den Zuschnitt von Sperrholz, MDF und Möbelplatten. Berechne anhand der Maße den Plattenbedarf und drucke nummerierte Schnittpläne mit Schnittfuge und Maserung.",
+      },
+      en: {
+        name: "Cut List Optimizer",
+        description:
+          "Plan cuts for plywood, MDF, and cabinet panels. Enter sheet and part sizes to estimate how many sheets you need and print numbered cutting diagrams with saw kerf and grain direction.",
+      },
+      es: {
+        name: "Optimizador de corte de tableros",
+        description:
+          "Planifica cortes en contrachapado, MDF y tableros para muebles. Introduce las medidas para calcular cuántos tableros necesitas e imprimir planos numerados con el ancho de corte y la dirección de la veta.",
+      },
+      fr: {
+        name: "Optimiseur de découpe de panneaux",
+        description:
+          "Préparez vos découpes de contreplaqué, de MDF et de panneaux de meuble. Saisissez les dimensions pour estimer le nombre de panneaux et imprimer des plans de coupe numérotés qui tiennent compte du trait de scie et du sens du fil.",
+      },
+      he: {
+        name: "מתכנן חיתוך לוחות",
+        description:
+          "תכננו חיתוכים בלוחות דיקט, MDF ולוחות לארונות. הזינו את מידות הלוחות והחלקים כדי להעריך כמה לוחות תצטרכו ולהדפיס תרשימי חיתוך ממוספרים שמתחשבים ברוחב חתך המסור ובכיוון סיבי העץ.",
+      },
+      hi: {
+        name: "शीट कटिंग प्लानर",
+        description:
+          "प्लाईवुड, एमडीएफ और कैबिनेट के पैनल काटने की योजना बनाएँ। शीट और पुर्ज़ों के माप डालकर ज़रूरी शीटों की संख्या का अनुमान लगाएँ और आरी के कट की चौड़ाई व लकड़ी के रेशों की दिशा के हिसाब से बने क्रमांकित कटिंग चित्र प्रिंट करें।",
+      },
+      id: {
+        name: "Optimasi Pemotongan Panel Kayu",
+        description:
+          "Susun pola potong untuk kayu lapis, MDF, dan panel kabinet. Masukkan ukuran lembaran dan komponen untuk memperkirakan jumlah lembar yang dibutuhkan dan mencetak diagram potong bernomor yang memperhitungkan lebar potong gergaji dan arah serat.",
+      },
+      it: {
+        name: "Ottimizzatore di taglio per pannelli",
+        description:
+          "Pianifica il taglio di compensato, MDF e pannelli per mobili. Inserisci le misure per stimare quanti pannelli servono e stampare schemi numerati con larghezza di taglio e direzione della venatura.",
+      },
+      ja: {
+        name: "板取り最適化ツール",
+        description:
+          "合板やMDF、キャビネット用の板材の板取りを計画できます。原板と部材の寸法から必要な板の枚数を見積もり、切り代、木目の方向、部材番号を示した板取り図を印刷できます。",
+      },
+      ko: {
+        name: "판재 재단 최적화",
+        description:
+          "합판, MDF, 가구용 판재의 재단을 계획하세요. 원판과 부품의 치수를 입력하면 필요한 판재 수량을 계산하고 톱날 절단 폭, 나뭇결 방향, 부품 번호가 표시된 재단도를 인쇄할 수 있습니다.",
+      },
+      ms: {
+        name: "Pengoptimuman Potongan Panel Kayu",
+        description:
+          "Rancang potongan papan lapis, MDF dan panel kabinet. Masukkan saiz helaian dan komponen untuk menganggarkan bilangan helaian yang diperlukan serta mencetak rajah potongan bernombor yang mengambil kira lebar potongan gergaji dan arah ira kayu.",
+      },
+      nl: {
+        name: "Zaagplan voor plaatmateriaal",
+        description:
+          "Maak een zaagplan voor multiplex, MDF en kastpanelen. Vul de plaat- en onderdeelmaten in, schat hoeveel platen je nodig hebt en print genummerde zaagplannen met zaagsnede en vezelrichting.",
+      },
+      no: {
+        name: "Kappoptimalisering for plater",
+        description:
+          "Planlegg kapping av kryssfiner, MDF og skapdeler. Legg inn platemål og delmål for å anslå platebehovet og skrive ut nummererte kappeplaner med sagspor og fiberretning.",
+      },
+      pl: {
+        name: "Optymalizator rozkroju płyt",
+        description:
+          "Zaplanuj rozkrój sklejki, MDF-u i płyt meblowych. Podaj wymiary płyt i elementów, oszacuj potrzebną liczbę płyt i wydrukuj ponumerowane plany rozkroju z szerokością rzazu i kierunkiem słojów.",
+      },
+      pt: {
+        name: "Otimizador de corte de chapas",
+        description:
+          "Planeje cortes em compensado, MDF e painéis para móveis. Informe as dimensões das chapas e das peças para estimar quantas chapas comprar e imprimir planos de corte numerados com a largura do corte e o sentido dos veios.",
+      },
+      ru: {
+        name: "Оптимизатор раскроя листов",
+        description:
+          "Спланируйте раскрой фанеры, МДФ и мебельных плит. Введите размеры листа и деталей, чтобы оценить расход материала и распечатать карты раскроя с номерами деталей, шириной пропила и направлением текстуры.",
+      },
+      sv: {
+        name: "Kapoptimering för skivmaterial",
+        description:
+          "Planera kapning av plywood, MDF och skåpdelar. Ange skiv- och delmått för att uppskatta hur många skivor som behövs och skriva ut numrerade kapscheman med sågspår och fiberriktning.",
+      },
+      th: {
+        name: "เครื่องมือจัดผังตัดแผ่นไม้",
+        description:
+          "วางแผนตัดไม้อัด แผ่น MDF และแผ่นไม้ทำตู้ ระบุขนาดแผ่นและชิ้นงานเพื่อประมาณจำนวนแผ่นที่ต้องใช้ แล้วพิมพ์ผังตัดที่มีหมายเลขชิ้นงาน โดยเผื่อความกว้างรอยเลื่อยและคำนึงถึงทิศทางลายไม้",
+      },
+      tr: {
+        name: "Levha Kesim Optimizasyonu",
+        description:
+          "Kontrplak, MDF ve dolap panelleri için kesim planı hazırlayın. Levha ve parça ölçülerini girip gereken levha sayısını hesaplayın, testere payını ve damar yönünü gösteren numaralı planları yazdırın.",
+      },
+      vi: {
+        name: "Tối ưu sơ đồ cắt ván",
+        description:
+          "Lập sơ đồ cắt ván ép, MDF và tấm làm tủ. Nhập kích thước tấm ván và chi tiết để ước tính số tấm cần mua, sau đó in sơ đồ đánh số có tính đến độ rộng đường cưa và chiều vân gỗ.",
+      },
+      "zh-CN": {
+        name: "板材切割排样",
+        description:
+          "为胶合板、中密度纤维板（MDF）和柜体板材规划下料。输入板材和零件尺寸，估算所需板材张数，并打印包含锯缝、纹理方向和零件编号的下料图。",
+      },
+      "zh-TW": {
+        name: "板材裁切最佳化",
+        description:
+          "規劃夾板、MDF 和櫃體板材的開料。輸入板材與零件尺寸，估算要買幾張板，並列印標有鋸縫、木紋方向及零件編號的裁切圖。",
+      },
+    },
+  },
+  {
     slug: "data-uri-to-file-converter",
     category: "web",
     icon: "file-text",
