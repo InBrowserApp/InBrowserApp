@@ -85,25 +85,25 @@ const features = [
   current="home"
   pathname="/"
 >
-  <div
-    class:list={[
-      "flex flex-col gap-8 sm:gap-10 lg:gap-12",
-      "max-sm:portrait:min-h-[calc(100svh-7rem)] max-sm:portrait:justify-between max-sm:portrait:gap-12",
-      "lg:landscape:min-h-[calc(100svh-9rem)] lg:landscape:justify-evenly",
-    ]}
-  >
+  <div class="flex flex-col gap-12 lg:landscape:min-h-[calc(100svh-7rem)]">
     <section
-      class="flex max-w-[52rem] flex-col gap-4 pt-4 sm:gap-5 sm:pt-8 lg:gap-6 lg:landscape:pt-0"
+      class:list={[
+        "flex w-full max-w-[52rem] flex-col gap-4 pt-4 sm:gap-5 sm:pt-8 lg:gap-6",
+        "lg:mx-auto lg:items-center lg:text-center lg:landscape:flex-1 lg:landscape:justify-center lg:landscape:pt-0",
+      ]}
     >
       <h1
-        class="font-heading text-4xl leading-[1.05] font-semibold tracking-[var(--tracking-display)] text-balance sm:text-5xl lg:text-6xl"
+        class:list={[
+          "font-heading text-4xl leading-[1.16] font-semibold tracking-[var(--tracking-display)] text-balance sm:text-5xl sm:leading-[1.1] lg:text-6xl",
+          "max-sm:[&:lang(zh)]:break-keep max-sm:[&:lang(zh)]:wrap-anywhere",
+        ]}
       >
         {catalog.home.title}
       </h1>
       <p class="max-w-2xl text-base leading-7 text-muted-foreground sm:text-lg">
         {catalog.home.description}
       </p>
-      <div class="mt-2 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
+      <div class="mt-2 flex w-full flex-col gap-3 sm:flex-row sm:items-center sm:gap-4 lg:justify-center">
         <div class="w-full min-w-0 sm:max-w-[32.5rem]">
           <HomeSearch
             language={language}
@@ -119,7 +119,7 @@ const features = [
           <ArrowRight className="size-4 rtl:rotate-180" />
         </a>
       </div>
-      <p class="flex flex-wrap items-baseline gap-x-3 gap-y-1 text-[13px] leading-5 text-muted-foreground">
+      <p class="flex flex-wrap items-baseline gap-x-3 gap-y-1 text-[13px] leading-5 text-muted-foreground lg:justify-center">
         <span>{catalog.home.popularLabel}</span>
         {
           popularTools.map((entry) => (
