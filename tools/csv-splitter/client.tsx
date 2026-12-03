@@ -35,6 +35,7 @@ export default function Client({
     status && status.kind !== "working" && status.kind !== "ready"
       ? status.kind
       : null
+  const invalidLimit = error === "invalidLimit"
   const number = new Intl.NumberFormat(lang)
 
   function stop() {
@@ -42,6 +43,11 @@ export default function Client({
     worker.current = null
   }
   useEffect(() => stop, [])
+
+  function resetSplit() {
+    stop()
+    setStatus(null)
+  }
 
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
@@ -58,7 +64,7 @@ export default function Client({
         setStatus(reply)
       }
       next.onmessage = ({ data }: MessageEvent<Reply>) => finish(data)
-      next.onerror = () => finish({ kind: "failed" })
+      next.onerror = next.onmessageerror = () => finish({ kind: "failed" })
       next.postMessage({ file, limit: Number(rows) } satisfies Request)
     } catch {
       stop()
@@ -80,9 +86,8 @@ export default function Client({
             dropHint: m.drop,
           }}
           onFile={(next) => {
-            stop()
+            resetSplit()
             setFile(next)
-            setStatus(null)
           }}
         />
       </div>
@@ -100,11 +105,9 @@ export default function Client({
                 dir="ltr"
                 value={rows}
                 disabled={busy}
-                aria-invalid={error === "invalidLimit" || undefined}
+                aria-invalid={invalidLimit || undefined}
                 aria-describedby={
-                  error === "invalidLimit"
-                    ? `${id}-hint ${id}-error`
-                    : `${id}-hint`
+                  invalidLimit ? `${id}-hint ${id}-error` : `${id}-hint`
                 }
                 onChange={(event) => {
                   setRows(event.currentTarget.value)
@@ -142,10 +145,7 @@ export default function Client({
                   type="button"
                   variant="outline"
                   className="min-h-10"
-                  onClick={() => {
-                    stop()
-                    setStatus(null)
-                  }}
+                  onClick={resetSplit}
                 >
                   {m.cancel}
                 </Button>

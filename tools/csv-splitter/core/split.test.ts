@@ -74,6 +74,52 @@ describe("CSV splitting", () => {
     expect(result.files[9]!.name).toBe("dir_records-part-10.csv")
   })
 
+  it("prefers a consistent comma CSV when literal pipes look like extra columns", async () => {
+    const source =
+      'id,label|kind|n\r\n1,"foo|bar|baz\r\nmore"\r\n\r\n2,one|two|three'
+    const result = splitCsv(utf8.encode(source), "orders.csv", 2)
+    if (typeof result === "string") throw new Error(result)
+    const parts = await Promise.all(result.files.map((file) => file.text()))
+    expect(
+      parts.map((part) => parseCsv(part, "part.csv", "utf-8", ",").rows)
+    ).toEqual([
+      [["id", "label|kind|n"], ["1", "foo|bar|baz\r\nmore"], [""]],
+      [
+        ["id", "label|kind|n"],
+        ["2", "one|two|three"],
+      ],
+    ])
+  })
+
+  it("preserves a clear non-comma delimiter and retains short CSV records", async () => {
+    const semicolon = splitCsv(
+      utf8.encode('id;note\n1;"has;semicolon"\n2;done'),
+      "data.csv",
+      1
+    )
+    if (typeof semicolon === "string") throw new Error(semicolon)
+    expect(await semicolon.files[0]!.text()).toBe('id;note\n1;"has;semicolon"')
+
+    const ragged = splitCsv(utf8.encode("id,note\n1\n2,done"), "data.csv", 2)
+    if (typeof ragged === "string") throw new Error(ragged)
+    expect(await ragged.files[0]!.text()).toBe("id,note\n1\n2,done")
+  })
+
+  it("recognizes a quoted record after the delimiter detector's sample", async () => {
+    const source =
+      "id,label|kind|n\n" +
+      "1,foo|bar|baz\n".repeat(25) +
+      '3,"foo|""bar\n\n""|baz"'
+    const result = splitCsv(utf8.encode(source), "records.csv", 25)
+    if (typeof result === "string") throw new Error(result)
+    expect(result.totalRows).toBe(26)
+    const tail = await result.files[1]!.text()
+    expect(parseCsv(tail, "part.csv", "utf-8", ",").rows).toEqual([
+      ["id", "label|kind|n"],
+      ["3", 'foo|"bar\n\n"|baz'],
+    ])
+  })
+
   it.each([0, -1, 1.5, Infinity])(
     "rejects invalid limits such as %s",
     (limit) => {
