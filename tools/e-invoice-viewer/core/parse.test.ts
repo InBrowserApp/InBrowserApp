@@ -158,6 +158,13 @@ describe("invoice XML", () => {
         </r:ApplicableHeaderTradeSettlement>
       </d:SupplyChainTradeTransaction>
     </d:CrossIndustryInvoice>`
+    const withoutReference = xml.replace(
+      "<r:PaymentReference>REM-002</r:PaymentReference>",
+      ""
+    )
+    expect(
+      parseInvoice(encode(withoutReference))?.paymentReference
+    ).toBeUndefined()
     expect(parseInvoice(encode(xml))).toEqual({
       paymentReference: "REM-002",
       syntax: "CII",
