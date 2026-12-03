@@ -1,5 +1,5 @@
-import type { Embroidery } from "./embroidery"
-import type englishMessages from "../messages/en.json"
+import type { Embroidery } from "./core/embroidery"
+import type englishMessages from "./messages/en.json"
 
 const illustrative = [
   "#235d86",

@@ -127,7 +127,7 @@ function readDst(bytes: Uint8Array) {
 }
 
 // PES stores a Brother PEC stitch stream, with optional custom threads in newer PES headers.
-// Layouts follow the pyembroidery reference readers (MIT, see LICENSE.pyembroidery).
+// Layouts follow the pyembroidery reference readers (MIT, see ../LICENSE.pyembroidery).
 function readPesThreads(bytes: Uint8Array, version: string) {
   const view = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength)
   let offset = 16

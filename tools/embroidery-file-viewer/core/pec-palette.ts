@@ -1,4 +1,4 @@
-// Brother PEC palette values from pyembroidery (MIT, see LICENSE.pyembroidery).
+// Brother PEC palette values from pyembroidery (MIT, see ../LICENSE.pyembroidery).
 export const pecPalette = [
   undefined,
   "#0e1f7c",

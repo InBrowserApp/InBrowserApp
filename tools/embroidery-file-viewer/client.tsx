@@ -9,7 +9,7 @@ import { Download, Scissors } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 
 import { type Embroidery, readEmbroidery } from "./core/embroidery"
-import { confirmationPng, drawStitches, swatch } from "./core/render"
+import { confirmationPng, drawStitches, swatch } from "./render"
 import type englishMessages from "./messages/en.json"
 import sampleUrl from "./wildflower.pes?url"
 
