@@ -33,6 +33,12 @@ export interface CuttingLayout {
   panels: PlacedPanel[]
 }
 
+type DimensionError =
+  | "dimensionsError"
+  | "scaleError"
+  | "sizeError"
+  | "kerfError"
+
 const gap = 5
 const svgPrecision = 6
 const plain: Edge = { count: 1, startsWithTab: false }
@@ -43,7 +49,7 @@ export function validateDimensions({
   height,
   thickness,
   kerf,
-}: BoxDimensions) {
+}: BoxDimensions): DimensionError | undefined {
   const sizes = [width, depth, height, thickness]
   if (sizes.some((size) => !Number.isFinite(size) || size <= 0))
     return "dimensionsError"
@@ -62,6 +68,7 @@ export function validateDimensions({
     thickness - kerf <= 10 ** -svgPrecision
   )
     return "kerfError"
+  return undefined
 }
 
 function joint(span: number, thickness: number): Edge {
