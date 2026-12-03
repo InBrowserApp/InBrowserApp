@@ -1,12 +1,11 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "misc",
-  relatedGroups: ["geometry-construction"],
+  category: "math",
+  secondaryCategories: ["diagram"],
   relatedTools: [
-    "svg-to-pdf-converter",
-    "svg-viewer",
-    "svg-optimizer",
+    "ray-optics-simulator",
+    "plot-digitizer",
     "svg-to-image-converter",
   ],
   icon: "drafting-compass",

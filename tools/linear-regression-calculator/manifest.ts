@@ -1,12 +1,9 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "misc",
-  relatedGroups: ["math-calculators", "data-statistics"],
-  relatedTools: [
-    "standard-deviation-percentile-calculator",
-    "percentage-change-calculator",
-  ],
+  category: "math",
+  relatedGroups: ["data-statistics"],
+  relatedTools: ["plot-digitizer", "standard-deviation-percentile-calculator"],
   icon: "activity",
   tags: [
     "linear regression",

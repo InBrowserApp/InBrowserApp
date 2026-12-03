@@ -2,8 +2,14 @@ import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
   category: "image",
+  secondaryCategories: ["math"],
   icon: "chart-spline",
-  relatedTools: ["image-cropper", "csv-editor", "csv-to-xlsx-converter"],
+  relatedTools: [
+    "csv-editor",
+    "linear-regression-calculator",
+    "csv-to-xlsx-converter",
+    "image-cropper",
+  ],
   tags: [
     "plot digitizer",
     "graph digitizer",

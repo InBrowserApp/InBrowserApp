@@ -68,7 +68,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "abc-notation-to-pdf-converter",
   },
   {
-    category: "misc",
+    category: "science",
     name: "Simulatore di curve di titolazione acido-base",
     slug: "acid-base-titration-curve",
   },
@@ -78,17 +78,17 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "adler32-hash-text-or-file",
   },
   {
-    category: "web",
+    category: "crypto",
     name: "Decifratore AES",
     slug: "aes-decryptor",
   },
   {
-    category: "web",
+    category: "crypto",
     name: "Cifratore AES",
     slug: "aes-encryptor",
   },
   {
-    category: "web",
+    category: "crypto",
     name: "Cifra e decifra file age",
     slug: "age-file-encryption",
   },
@@ -288,7 +288,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "base58-decoder",
   },
   {
-    category: "crypto",
+    category: "web",
     name: "Codificatore Base58",
     slug: "base58-encoder",
   },
@@ -318,7 +318,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "basic-auth-generator",
   },
   {
-    category: "misc",
+    category: "games",
     name: "Lavagna tattica di basket",
     slug: "basketball-tactics-board",
   },
@@ -348,7 +348,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bibliography-converter",
   },
   {
-    category: "text",
+    category: "finance",
     name: "Validatore BIC/SWIFT",
     slug: "bic-swift-validator",
   },
@@ -358,7 +358,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bilingual-subtitle-merger",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "Calcolatore per dividere il conto",
     slug: "bill-splitter",
   },
@@ -428,7 +428,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpmn-viewer",
   },
   {
-    category: "misc",
+    category: "games",
     name: "Editor di smazzate di bridge",
     slug: "bridge-hand-editor",
   },
@@ -463,7 +463,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "caj-viewer",
   },
   {
-    category: "misc",
+    category: "image",
     name: "Fotocamera",
     slug: "camera",
   },
@@ -528,27 +528,27 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
-    category: "misc",
+    category: "science",
     name: "Bilanciatore di equazioni chimiche",
     slug: "chemical-equation-balancer",
   },
   {
-    category: "text",
+    category: "science",
     name: "Editor di formule ed equazioni chimiche",
     slug: "chemical-equation-editor",
   },
   {
-    category: "misc",
+    category: "science",
     name: "Editor di strutture chimiche",
     slug: "chemical-structure-editor",
   },
   {
-    category: "diagram",
+    category: "science",
     name: "Editor di schemi per il laboratorio di chimica",
     slug: "chemistry-lab-diagram-maker",
   },
   {
-    category: "misc",
+    category: "games",
     name: "Editor della scacchiera (FEN e PGN)",
     slug: "chess-board-editor",
   },
@@ -578,7 +578,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chinese-to-pinyin",
   },
   {
-    category: "misc",
+    category: "math",
     name: "Convertitore di numeri ↔ numeri cinesi finanziari",
     slug: "chinese-uppercase-number-converter",
   },
@@ -673,7 +673,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "compare-word-documents",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "Calcolatore dell’interesse composto",
     slug: "compound-interest-calculator",
   },
@@ -693,7 +693,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "create-fillable-pdf",
   },
   {
-    category: "text",
+    category: "finance",
     name: "Validatore Carta di Credito",
     slug: "credit-card-validator",
   },
@@ -718,7 +718,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cross-stitch-pattern-maker",
   },
   {
-    category: "misc",
+    category: "science",
     name: "Visualizzatore di celle elementari cubiche",
     slug: "crystal-unit-cell-viewer",
   },
@@ -833,7 +833,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dc-circuit-lab",
   },
   {
-    category: "misc",
+    category: "device",
     name: "Test dei pixel difettosi",
     slug: "dead-pixel-test",
   },
@@ -848,7 +848,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
-    category: "misc",
+    category: "device",
     name: "Informazioni sul dispositivo",
     slug: "device-information",
   },
@@ -863,7 +863,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "djvu-to-pdf-converter",
   },
   {
-    category: "document",
+    category: "ebook",
     name: "Visualizzatore DjVu",
     slug: "djvu-viewer",
   },
@@ -983,7 +983,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dxf-viewer",
   },
   {
-    category: "misc",
+    category: "math",
     name: "Lavagna di geometria",
     slug: "dynamic-geometry",
   },
@@ -998,7 +998,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ebook-text-html-export",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "Calcolatore del costo dell’elettricità",
     slug: "electricity-cost-calculator",
   },
@@ -1073,12 +1073,12 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "epub-to-word-converter",
   },
   {
-    category: "document",
+    category: "ebook",
     name: "Validatore EPUB",
     slug: "epub-validator",
   },
   {
-    category: "text",
+    category: "math",
     name: "Editor di equazioni online",
     slug: "equation-editor",
   },
@@ -1088,7 +1088,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "er-diagram-editor",
   },
   {
-    category: "text",
+    category: "finance",
     name: "Validatore di partite IVA UE",
     slug: "eu-vat-number-validator",
   },
@@ -1203,7 +1203,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "font-to-woff2",
   },
   {
-    category: "misc",
+    category: "games",
     name: "Lavagna tattica di calcio",
     slug: "football-tactics-board",
   },
@@ -1213,7 +1213,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fourier-waveform-synthesizer",
   },
   {
-    category: "misc",
+    category: "math",
     name: "Calcolatrice per frazioni",
     slug: "fraction-calculator",
   },
@@ -1223,7 +1223,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuse-bead-pattern-maker",
   },
   {
-    category: "misc",
+    category: "device",
     name: "Test del controller",
     slug: "gamepad-tester",
   },
@@ -1338,12 +1338,12 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gltf-viewer",
   },
   {
-    category: "misc",
+    category: "games",
     name: "Editor di partite di Go (SGF)",
     slug: "go-sgf-editor",
   },
   {
-    category: "web",
+    category: "device",
     name: "Informazioni sulla GPU",
     slug: "gpu-information",
   },
@@ -1393,7 +1393,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "Calcolatore di margine lordo e ricarico",
     slug: "gross-margin-markup-calculator",
   },
@@ -1498,7 +1498,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hwp-viewer",
   },
   {
-    category: "text",
+    category: "finance",
     name: "Validatore IBAN",
     slug: "iban-validator",
   },
@@ -1668,7 +1668,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "imei-validator",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "Generatore di fatture e ricevute",
     slug: "invoice-receipt-generator",
   },
@@ -1878,7 +1878,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "keccak-hash-text-or-file",
   },
   {
-    category: "misc",
+    category: "device",
     name: "Test della tastiera",
     slug: "keyboard-tester",
   },
@@ -1928,7 +1928,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "latex-previewer",
   },
   {
-    category: "text",
+    category: "math",
     name: "Convertitore da LaTeX a MathML",
     slug: "latex-to-mathml-converter",
   },
@@ -1943,7 +1943,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lighting-diagram-editor",
   },
   {
-    category: "misc",
+    category: "math",
     name: "Calcolatore di regressione lineare",
     slug: "linear-regression-calculator",
   },
@@ -1953,7 +1953,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "Calcolatore dell’ammortamento di un prestito",
     slug: "loan-amortization-calculator",
   },
@@ -2023,7 +2023,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mailing-label-printer",
   },
   {
-    category: "document",
+    category: "ebook",
     name: "Convertitore da Markdown e HTML a EPUB",
     slug: "markdown-html-to-epub-converter",
   },
@@ -2063,7 +2063,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "markdown-toc-generator",
   },
   {
-    category: "misc",
+    category: "math",
     name: "Calcolatore di matrici",
     slug: "matrix-calculator",
   },
@@ -2243,27 +2243,27 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mobi-to-pdf-converter",
   },
   {
-    category: "misc",
+    category: "science",
     name: "Calcolatore della massa molare",
     slug: "molar-mass-calculator",
   },
   {
-    category: "misc",
+    category: "science",
     name: "Visualizzatore di strutture molecolari",
     slug: "molecular-structure-viewer",
   },
   {
-    category: "misc",
+    category: "device",
     name: "Test dei gradienti del monitor",
     slug: "monitor-gradient-test",
   },
   {
-    category: "misc",
+    category: "text",
     name: "Convertitore Codice Morse",
     slug: "morse-code-converter",
   },
   {
-    category: "misc",
+    category: "device",
     name: "Test del mouse",
     slug: "mouse-tester",
   },
@@ -2288,7 +2288,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "msg-emlx-to-eml-converter",
   },
   {
-    category: "misc",
+    category: "device",
     name: "Test dello schermo multitouch",
     slug: "multitouch-test",
   },
@@ -2368,7 +2368,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
-    category: "web",
+    category: "math",
     name: "Convertitore di Base Numerica",
     slug: "number-base-converter",
   },
@@ -2463,7 +2463,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "opml-editor",
   },
   {
-    category: "misc",
+    category: "science",
     name: "Esercizi sui diagrammi orbitali",
     slug: "orbital-diagram-practice",
   },
@@ -2478,7 +2478,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "parquet-viewer",
   },
   {
-    category: "text",
+    category: "crypto",
     name: "Verificatore di Forza Password",
     slug: "password-strength-checker",
   },
@@ -2598,12 +2598,12 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
-    category: "misc",
+    category: "math",
     name: "Calcolatore della variazione percentuale",
     slug: "percentage-change-calculator",
   },
   {
-    category: "misc",
+    category: "science",
     name: "Tavola periodica interattiva",
     slug: "periodic-table",
   },
@@ -2733,7 +2733,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printer-test-page-generator",
   },
   {
-    category: "misc",
+    category: "math",
     name: "Calcolatore di distribuzioni di probabilità",
     slug: "probability-distribution-calculator",
   },
@@ -2838,7 +2838,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
-    category: "diagram",
+    category: "science",
     name: "Simulatore di ottica geometrica",
     slug: "ray-optics-simulator",
   },
@@ -2848,7 +2848,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rc-rlc-bode-plot",
   },
   {
-    category: "misc",
+    category: "device",
     name: "Test della frequenza di aggiornamento",
     slug: "refresh-rate-test",
   },
@@ -2913,7 +2913,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "robots-txt-generator",
   },
   {
-    category: "misc",
+    category: "math",
     name: "Convertitore Arabo ↔ Romano",
     slug: "roman-numeral-converter",
   },
@@ -2923,7 +2923,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "room-mode-calculator",
   },
   {
-    category: "web",
+    category: "crypto",
     name: "Cifratura ROT Cripta & Decripta",
     slug: "rot-cipher",
   },
@@ -2948,7 +2948,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rtf-viewer",
   },
   {
-    category: "misc",
+    category: "games",
     name: "Animatore di algoritmi per il cubo di Rubik",
     slug: "rubiks-cube-algorithm-animator",
   },
@@ -2963,7 +2963,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "safetensors-viewer",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "Calcolatore IVA e imposte sulle vendite",
     slug: "sales-tax-calculator",
   },
@@ -2973,7 +2973,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "screen-recorder",
   },
   {
-    category: "misc",
+    category: "device",
     name: "Calcolatore di dimensioni dello schermo e PPI",
     slug: "screen-size-ppi-calculator",
   },
@@ -3088,7 +3088,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sign-pdf",
   },
   {
-    category: "misc",
+    category: "math",
     name: "Calcolatore di cifre significative",
     slug: "significant-figures-calculator",
   },
@@ -3118,7 +3118,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sm3-hash-text-or-file",
   },
   {
-    category: "misc",
+    category: "science",
     name: "Calcolatore di concentrazione e diluizione delle soluzioni",
     slug: "solution-concentration-calculator",
   },
@@ -3168,7 +3168,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ssh-public-key-fingerprint",
   },
   {
-    category: "misc",
+    category: "math",
     name: "Calcolatore di deviazione standard e percentili",
     slug: "standard-deviation-percentile-calculator",
   },
@@ -3253,7 +3253,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
-    category: "misc",
+    category: "math",
     name: "Calcolatore della dimensione del campione per sondaggi",
     slug: "survey-sample-size-calculator",
   },
@@ -3338,7 +3338,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-statistics",
   },
   {
-    category: "music",
+    category: "audio",
     name: "Editor TextGrid",
     slug: "textgrid-editor",
   },
@@ -3403,7 +3403,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
-    category: "misc",
+    category: "games",
     name: "Generatore di tabelloni e calendari per tornei",
     slug: "tournament-bracket-scheduler",
   },
@@ -3448,12 +3448,12 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "unicode-punycode-converter",
   },
   {
-    category: "web",
+    category: "math",
     name: "Convertitore di unità",
     slug: "unit-converter",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "Comparatore di prezzi per unità di misura",
     slug: "unit-price-calculator",
   },
@@ -3668,7 +3668,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vlsm-calculator",
   },
   {
-    category: "misc",
+    category: "games",
     name: "Schema delle rotazioni di pallavolo",
     slug: "volleyball-rotation-diagram",
   },
@@ -3733,7 +3733,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "x509-certificate-chain-analyzer",
   },
   {
-    category: "misc",
+    category: "games",
     name: "Editor della scacchiera di xiangqi",
     slug: "xiangqi-board-editor",
   },
@@ -3768,7 +3768,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xpath-tester",
   },
   {
-    category: "misc",
+    category: "science",
     name: "Annotatore di diffrattogrammi XRD",
     slug: "xrd-pattern-annotator",
   },

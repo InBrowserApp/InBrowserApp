@@ -1,9 +1,8 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "misc",
-  relatedGroups: ["financial-calculators", "unit-conversion"],
-  relatedTools: ["unit-converter", "unit-price-calculator"],
+  category: "finance",
+  relatedGroups: ["unit-conversion"],
   icon: "zap",
   tags: [
     "electricity",

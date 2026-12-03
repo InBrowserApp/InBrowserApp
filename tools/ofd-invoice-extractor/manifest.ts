@@ -2,6 +2,7 @@ import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
   category: "document",
+  secondaryCategories: ["finance"],
   icon: "file-text",
   tags: [
     "ofd",
@@ -13,6 +14,6 @@ export const tool = defineTool({
     "extract",
     "json",
   ],
-  relatedGroups: ["ofd-document"],
+  relatedGroups: ["ofd-document", "invoice-documents"],
   relatedTools: ["ofd-viewer", "ofd-to-pdf-converter"],
 })

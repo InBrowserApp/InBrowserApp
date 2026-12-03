@@ -2,6 +2,7 @@ import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
   category: "web",
+  secondaryCategories: ["crypto"],
   icon: "lock",
   tags: [
     "jwk",

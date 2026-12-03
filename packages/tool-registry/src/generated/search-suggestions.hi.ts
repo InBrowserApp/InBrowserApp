@@ -68,7 +68,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "abc-notation-to-pdf-converter",
   },
   {
-    category: "misc",
+    category: "science",
     name: "अम्ल–क्षार अनुमापन वक्र सिम्युलेटर",
     slug: "acid-base-titration-curve",
   },
@@ -78,17 +78,17 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "adler32-hash-text-or-file",
   },
   {
-    category: "web",
+    category: "crypto",
     name: "AES डिक्रिप्टर",
     slug: "aes-decryptor",
   },
   {
-    category: "web",
+    category: "crypto",
     name: "AES एन्क्रिप्टर",
     slug: "aes-encryptor",
   },
   {
-    category: "web",
+    category: "crypto",
     name: "age फ़ाइल एन्क्रिप्शन और डिक्रिप्शन",
     slug: "age-file-encryption",
   },
@@ -288,7 +288,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "base58-decoder",
   },
   {
-    category: "crypto",
+    category: "web",
     name: "Base58 एनकोडर",
     slug: "base58-encoder",
   },
@@ -318,7 +318,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "basic-auth-generator",
   },
   {
-    category: "misc",
+    category: "games",
     name: "बास्केटबॉल टैक्टिक्स बोर्ड",
     slug: "basketball-tactics-board",
   },
@@ -348,7 +348,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bibliography-converter",
   },
   {
-    category: "text",
+    category: "finance",
     name: "BIC/SWIFT सत्यापनकर्ता",
     slug: "bic-swift-validator",
   },
@@ -358,7 +358,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bilingual-subtitle-merger",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "बिल बाँटने का कैलकुलेटर",
     slug: "bill-splitter",
   },
@@ -428,7 +428,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpmn-viewer",
   },
   {
-    category: "misc",
+    category: "games",
     name: "ब्रिज हैंड एडिटर",
     slug: "bridge-hand-editor",
   },
@@ -463,7 +463,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "caj-viewer",
   },
   {
-    category: "misc",
+    category: "image",
     name: "कैमरा",
     slug: "camera",
   },
@@ -528,27 +528,27 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
-    category: "misc",
+    category: "science",
     name: "रासायनिक समीकरण संतुलन कैलकुलेटर",
     slug: "chemical-equation-balancer",
   },
   {
-    category: "text",
+    category: "science",
     name: "रासायनिक सूत्र और समीकरण संपादक",
     slug: "chemical-equation-editor",
   },
   {
-    category: "misc",
+    category: "science",
     name: "रासायनिक संरचना संपादक",
     slug: "chemical-structure-editor",
   },
   {
-    category: "diagram",
+    category: "science",
     name: "रसायन प्रयोगशाला आरेख संपादक",
     slug: "chemistry-lab-diagram-maker",
   },
   {
-    category: "misc",
+    category: "games",
     name: "शतरंज बोर्ड एडिटर (FEN और PGN)",
     slug: "chess-board-editor",
   },
@@ -578,7 +578,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chinese-to-pinyin",
   },
   {
-    category: "misc",
+    category: "math",
     name: "संख्या ↔ चीनी वित्तीय अंक कन्वर्टर",
     slug: "chinese-uppercase-number-converter",
   },
@@ -673,7 +673,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "compare-word-documents",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "चक्रवृद्धि ब्याज कैलकुलेटर",
     slug: "compound-interest-calculator",
   },
@@ -693,7 +693,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "create-fillable-pdf",
   },
   {
-    category: "text",
+    category: "finance",
     name: "क्रेडिट कार्ड सत्यापनकर्ता",
     slug: "credit-card-validator",
   },
@@ -718,7 +718,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cross-stitch-pattern-maker",
   },
   {
-    category: "misc",
+    category: "science",
     name: "घनीय क्रिस्टल की एकक कोष्ठिका का व्यूअर",
     slug: "crystal-unit-cell-viewer",
   },
@@ -833,7 +833,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dc-circuit-lab",
   },
   {
-    category: "misc",
+    category: "device",
     name: "डेड पिक्सेल टेस्ट",
     slug: "dead-pixel-test",
   },
@@ -848,7 +848,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
-    category: "misc",
+    category: "device",
     name: "डिवाइस की जानकारी",
     slug: "device-information",
   },
@@ -863,7 +863,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "djvu-to-pdf-converter",
   },
   {
-    category: "document",
+    category: "ebook",
     name: "DjVu व्यूअर",
     slug: "djvu-viewer",
   },
@@ -983,7 +983,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dxf-viewer",
   },
   {
-    category: "misc",
+    category: "math",
     name: "ज्यामिति चित्रपट",
     slug: "dynamic-geometry",
   },
@@ -998,7 +998,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ebook-text-html-export",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "बिजली खर्च कैलकुलेटर",
     slug: "electricity-cost-calculator",
   },
@@ -1073,12 +1073,12 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "epub-to-word-converter",
   },
   {
-    category: "document",
+    category: "ebook",
     name: "EPUB वैलिडेटर",
     slug: "epub-validator",
   },
   {
-    category: "text",
+    category: "math",
     name: "ऑनलाइन समीकरण संपादक",
     slug: "equation-editor",
   },
@@ -1088,7 +1088,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "er-diagram-editor",
   },
   {
-    category: "text",
+    category: "finance",
     name: "EU VAT नंबर सत्यापनकर्ता",
     slug: "eu-vat-number-validator",
   },
@@ -1203,7 +1203,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "font-to-woff2",
   },
   {
-    category: "misc",
+    category: "games",
     name: "फ़ुटबॉल टैक्टिक्स बोर्ड",
     slug: "football-tactics-board",
   },
@@ -1213,7 +1213,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fourier-waveform-synthesizer",
   },
   {
-    category: "misc",
+    category: "math",
     name: "भिन्न कैलकुलेटर",
     slug: "fraction-calculator",
   },
@@ -1223,7 +1223,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuse-bead-pattern-maker",
   },
   {
-    category: "misc",
+    category: "device",
     name: "गेमपैड टेस्टर",
     slug: "gamepad-tester",
   },
@@ -1338,12 +1338,12 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gltf-viewer",
   },
   {
-    category: "misc",
+    category: "games",
     name: "गो SGF एडिटर",
     slug: "go-sgf-editor",
   },
   {
-    category: "web",
+    category: "device",
     name: "GPU जानकारी",
     slug: "gpu-information",
   },
@@ -1393,7 +1393,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "graphviz-dot-previewer",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "सकल लाभ मार्जिन और मार्कअप कैलकुलेटर",
     slug: "gross-margin-markup-calculator",
   },
@@ -1498,7 +1498,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hwp-viewer",
   },
   {
-    category: "text",
+    category: "finance",
     name: "IBAN सत्यापनकर्ता",
     slug: "iban-validator",
   },
@@ -1668,7 +1668,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "imei-validator",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "इनवॉइस और रसीद जनरेटर",
     slug: "invoice-receipt-generator",
   },
@@ -1878,7 +1878,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "keccak-hash-text-or-file",
   },
   {
-    category: "misc",
+    category: "device",
     name: "कीबोर्ड टेस्टर",
     slug: "keyboard-tester",
   },
@@ -1928,7 +1928,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "latex-previewer",
   },
   {
-    category: "text",
+    category: "math",
     name: "LaTeX से MathML कन्वर्टर",
     slug: "latex-to-mathml-converter",
   },
@@ -1943,7 +1943,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lighting-diagram-editor",
   },
   {
-    category: "misc",
+    category: "math",
     name: "रैखिक प्रतिगमन कैलकुलेटर",
     slug: "linear-regression-calculator",
   },
@@ -1953,7 +1953,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "लोन चुकौती कैलकुलेटर",
     slug: "loan-amortization-calculator",
   },
@@ -2023,7 +2023,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mailing-label-printer",
   },
   {
-    category: "document",
+    category: "ebook",
     name: "Markdown और HTML से EPUB कन्वर्टर",
     slug: "markdown-html-to-epub-converter",
   },
@@ -2063,7 +2063,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "markdown-toc-generator",
   },
   {
-    category: "misc",
+    category: "math",
     name: "मैट्रिक्स कैलकुलेटर",
     slug: "matrix-calculator",
   },
@@ -2243,27 +2243,27 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mobi-to-pdf-converter",
   },
   {
-    category: "misc",
+    category: "science",
     name: "मोलर द्रव्यमान कैलकुलेटर",
     slug: "molar-mass-calculator",
   },
   {
-    category: "misc",
+    category: "science",
     name: "आणविक संरचना व्यूअर",
     slug: "molecular-structure-viewer",
   },
   {
-    category: "misc",
+    category: "device",
     name: "मॉनिटर ग्रेडिएंट टेस्ट",
     slug: "monitor-gradient-test",
   },
   {
-    category: "misc",
+    category: "text",
     name: "मोर्स कोड कनवर्टर",
     slug: "morse-code-converter",
   },
   {
-    category: "misc",
+    category: "device",
     name: "माउस टेस्टर",
     slug: "mouse-tester",
   },
@@ -2288,7 +2288,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "msg-emlx-to-eml-converter",
   },
   {
-    category: "misc",
+    category: "device",
     name: "टचस्क्रीन और मल्टी-टच टेस्ट",
     slug: "multitouch-test",
   },
@@ -2368,7 +2368,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "notebook-viewer",
   },
   {
-    category: "web",
+    category: "math",
     name: "संख्या आधार परिवर्तक",
     slug: "number-base-converter",
   },
@@ -2463,7 +2463,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "opml-editor",
   },
   {
-    category: "misc",
+    category: "science",
     name: "कक्षक आरेख बनाने का अभ्यास",
     slug: "orbital-diagram-practice",
   },
@@ -2478,7 +2478,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "parquet-viewer",
   },
   {
-    category: "text",
+    category: "crypto",
     name: "पासवर्ड मजबूती जांचकर्ता",
     slug: "password-strength-checker",
   },
@@ -2598,12 +2598,12 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-watermark",
   },
   {
-    category: "misc",
+    category: "math",
     name: "प्रतिशत बदलाव कैलकुलेटर",
     slug: "percentage-change-calculator",
   },
   {
-    category: "misc",
+    category: "science",
     name: "इंटरैक्टिव आवर्त सारणी",
     slug: "periodic-table",
   },
@@ -2733,7 +2733,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printer-test-page-generator",
   },
   {
-    category: "misc",
+    category: "math",
     name: "प्रायिकता वितरण कैलकुलेटर",
     slug: "probability-distribution-calculator",
   },
@@ -2838,7 +2838,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
-    category: "diagram",
+    category: "science",
     name: "ज्यामितीय प्रकाशिकी सिम्युलेटर",
     slug: "ray-optics-simulator",
   },
@@ -2848,7 +2848,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rc-rlc-bode-plot",
   },
   {
-    category: "misc",
+    category: "device",
     name: "स्क्रीन रिफ़्रेश रेट टेस्ट",
     slug: "refresh-rate-test",
   },
@@ -2913,7 +2913,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "robots-txt-generator",
   },
   {
-    category: "misc",
+    category: "math",
     name: "अरबी ↔ रोमन अंक कनवर्टर",
     slug: "roman-numeral-converter",
   },
@@ -2923,7 +2923,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "room-mode-calculator",
   },
   {
-    category: "web",
+    category: "crypto",
     name: "ROT सिफर एन्क्रिप्ट और डिक्रिप्ट",
     slug: "rot-cipher",
   },
@@ -2948,7 +2948,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rtf-viewer",
   },
   {
-    category: "misc",
+    category: "games",
     name: "रूबिक क्यूब एल्गोरिदम ऐनिमेटर",
     slug: "rubiks-cube-algorithm-animator",
   },
@@ -2963,7 +2963,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "safetensors-viewer",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "GST, वैट और बिक्री कर कैलकुलेटर",
     slug: "sales-tax-calculator",
   },
@@ -2973,7 +2973,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "screen-recorder",
   },
   {
-    category: "misc",
+    category: "device",
     name: "स्क्रीन साइज़ और PPI कैलकुलेटर",
     slug: "screen-size-ppi-calculator",
   },
@@ -3088,7 +3088,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sign-pdf",
   },
   {
-    category: "misc",
+    category: "math",
     name: "सार्थक अंक कैलकुलेटर",
     slug: "significant-figures-calculator",
   },
@@ -3118,7 +3118,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sm3-hash-text-or-file",
   },
   {
-    category: "misc",
+    category: "science",
     name: "विलयन सांद्रता और तनुकरण कैलकुलेटर",
     slug: "solution-concentration-calculator",
   },
@@ -3168,7 +3168,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ssh-public-key-fingerprint",
   },
   {
-    category: "misc",
+    category: "math",
     name: "मानक विचलन और प्रतिशतक कैलकुलेटर",
     slug: "standard-deviation-percentile-calculator",
   },
@@ -3253,7 +3253,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
-    category: "misc",
+    category: "math",
     name: "सर्वेक्षण नमूना आकार कैलकुलेटर",
     slug: "survey-sample-size-calculator",
   },
@@ -3338,7 +3338,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-statistics",
   },
   {
-    category: "music",
+    category: "audio",
     name: "TextGrid संपादक",
     slug: "textgrid-editor",
   },
@@ -3403,7 +3403,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
-    category: "misc",
+    category: "games",
     name: "टूर्नामेंट ब्रैकेट और मैच शेड्यूल मेकर",
     slug: "tournament-bracket-scheduler",
   },
@@ -3448,12 +3448,12 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "unicode-punycode-converter",
   },
   {
-    category: "web",
+    category: "math",
     name: "इकाई कनवर्टर",
     slug: "unit-converter",
   },
   {
-    category: "misc",
+    category: "finance",
     name: "प्रति इकाई कीमत कैलकुलेटर",
     slug: "unit-price-calculator",
   },
@@ -3668,7 +3668,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vlsm-calculator",
   },
   {
-    category: "misc",
+    category: "games",
     name: "वॉलीबॉल रोटेशन चार्ट",
     slug: "volleyball-rotation-diagram",
   },
@@ -3733,7 +3733,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "x509-certificate-chain-analyzer",
   },
   {
-    category: "misc",
+    category: "games",
     name: "चीनी शतरंज बोर्ड एडिटर (Xiangqi)",
     slug: "xiangqi-board-editor",
   },
@@ -3768,7 +3768,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xpath-tester",
   },
   {
-    category: "misc",
+    category: "science",
     name: "XRD पैटर्न लेबलिंग टूल",
     slug: "xrd-pattern-annotator",
   },

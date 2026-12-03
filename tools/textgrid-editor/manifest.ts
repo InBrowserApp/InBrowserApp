@@ -1,7 +1,7 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "music",
+  category: "audio",
   icon: "audio-lines",
   relatedGroups: ["speech-annotation"],
   relatedTools: ["audio-pitch-analyzer", "ipa-keyboard"],

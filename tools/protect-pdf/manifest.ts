@@ -5,5 +5,4 @@ export const tool = defineTool({
   icon: "lock",
   tags: ["pdf", "password", "protect", "encrypt", "lock", "aes-256", "offline"],
   relatedGroups: ["pdf-protection"],
-  relatedTools: ["remove-pdf-owner-password", "pdf-redactor", "pdf-viewer"],
 })

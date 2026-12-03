@@ -2,7 +2,7 @@ import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
   category: "video",
-  secondaryCategories: ["audio"],
+  secondaryCategories: ["audio", "device"],
   icon: "film",
   tags: [
     "audio video sync",
@@ -14,9 +14,5 @@ export const tool = defineTool({
     "capture card",
     "test",
   ],
-  relatedTools: [
-    "refresh-rate-test",
-    "microphone-test",
-    "video-frame-extractor",
-  ],
+  relatedTools: ["webcam-test", "microphone-test", "refresh-rate-test"],
 })

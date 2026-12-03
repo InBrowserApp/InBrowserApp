@@ -1,10 +1,9 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "misc",
+  category: "science",
   icon: "atom",
-  relatedGroups: ["chemistry"],
-  relatedTools: ["periodic-table"],
+  relatedGroups: ["atomic-properties"],
   tags: [
     "electron configuration",
     "orbital diagram",

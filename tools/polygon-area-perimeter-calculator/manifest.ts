@@ -2,6 +2,7 @@ import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
   category: "geo",
+  secondaryCategories: ["math"],
   icon: "ruler",
   relatedGroups: ["geojson-data"],
   relatedTools: [

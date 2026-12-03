@@ -1,9 +1,14 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "misc",
+  category: "device",
   relatedGroups: ["device-diagnostics"],
-  relatedTools: ["keyboard-tester", "webcam-test"],
+  relatedTools: [
+    "gpu-information",
+    "refresh-rate-test",
+    "keyboard-tester",
+    "webcam-test",
+  ],
   icon: "wrench",
   tags: ["device", "browser", "hardware", "screen", "system", "diagnostics"],
 })

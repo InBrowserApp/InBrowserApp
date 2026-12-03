@@ -1,8 +1,7 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  relatedGroups: ["geospatial-file-viewing"],
-  relatedTools: ["fit-viewer", "gpx-viewer", "gpx-to-geojson-converter"],
+  relatedGroups: ["activity-track-viewing"],
   category: "geo",
   icon: "route",
   tags: [

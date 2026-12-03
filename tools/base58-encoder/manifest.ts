@@ -1,7 +1,7 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "crypto",
+  category: "web",
   icon: "binary",
   tags: [
     "base58",

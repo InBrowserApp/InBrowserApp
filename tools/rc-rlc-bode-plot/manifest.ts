@@ -2,6 +2,7 @@ import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
   category: "developer",
+  secondaryCategories: ["science"],
   icon: "activity",
   tags: [
     "Bode plot",
@@ -12,5 +13,5 @@ export const tool = defineTool({
     "resonant frequency",
     "quality factor",
   ],
-  relatedGroups: ["electronics-design"],
+  relatedGroups: ["analog-circuits"],
 })

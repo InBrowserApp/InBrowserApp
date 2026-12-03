@@ -13,6 +13,6 @@ export const tool = defineTool({
     "pades",
     "integrity",
   ],
-  relatedGroups: ["pdf-inspection", "pdf-comparison"],
-  relatedTools: ["sign-pdf", "pdf-info-viewer", "compare-pdf"],
+  relatedGroups: ["pdf-signatures"],
+  relatedTools: ["sign-pdf", "pdf-info-viewer"],
 })

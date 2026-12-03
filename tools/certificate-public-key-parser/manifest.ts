@@ -2,8 +2,8 @@ import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
   relatedGroups: ["public-key-inspection"],
-  relatedTools: ["csr-generator"],
   category: "network",
+  secondaryCategories: ["crypto"],
   icon: "lock",
   tags: [
     "x509",

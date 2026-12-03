@@ -1,9 +1,8 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "misc",
-  relatedGroups: ["financial-calculators"],
-  relatedTools: ["compound-interest-calculator"],
+  category: "finance",
+  relatedTools: ["sales-tax-calculator", "percentage-change-calculator"],
   icon: "credit-card",
   tags: [
     "bill splitter",

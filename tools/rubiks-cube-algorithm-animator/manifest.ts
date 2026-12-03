@@ -1,7 +1,7 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "misc",
+  category: "games",
   icon: "box",
   tags: [
     "Rubik's Cube",
@@ -12,5 +12,5 @@ export const tool = defineTool({
     "3D cube animation",
     "speedcubing",
   ],
-  relatedGroups: ["board-game-editors"],
+  relatedGroups: ["twisty-puzzles"],
 })

@@ -1,8 +1,8 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "misc",
-  relatedGroups: ["math-calculators"],
+  category: "math",
+  relatedGroups: ["numeric-calculations"],
   relatedTools: ["fraction-calculator", "unit-converter"],
   icon: "hash",
   tags: [

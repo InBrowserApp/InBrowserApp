@@ -1702,7 +1702,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "acid-base-titration-curve",
-    category: "misc",
+    category: "science",
     icon: "activity",
     tags: [
       "chemistry",
@@ -1964,7 +1964,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "aes-decryptor",
-    category: "web",
+    category: "crypto",
     icon: "lock",
     tags: [
       "aes",
@@ -2098,7 +2098,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "aes-encryptor",
-    category: "web",
+    category: "crypto",
     icon: "lock",
     tags: [
       "aes",
@@ -2232,7 +2232,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "age-file-encryption",
-    category: "web",
+    category: "crypto",
     icon: "lock",
     tags: [
       "age",
@@ -6201,7 +6201,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "audio-video-sync-test",
     category: "video",
-    secondaryCategories: ["audio"],
+    secondaryCategories: ["audio", "device"],
     icon: "film",
     tags: [
       "audio video sync",
@@ -7365,7 +7365,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "base58-encoder",
-    category: "crypto",
+    category: "web",
     icon: "binary",
     tags: [
       "base58",
@@ -8154,7 +8154,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "basketball-tactics-board",
-    category: "misc",
+    category: "games",
     icon: "circle-dot",
     tags: [
       "basketball tactics board",
@@ -8957,7 +8957,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "bic-swift-validator",
-    category: "text",
+    category: "finance",
     icon: "file-text",
     tags: ["bic", "swift", "validator", "bank", "finance"],
     locales: {
@@ -9209,7 +9209,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "bill-splitter",
-    category: "misc",
+    category: "finance",
     icon: "credit-card",
     tags: [
       "bill splitter",
@@ -11008,7 +11008,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "bridge-hand-editor",
-    category: "misc",
+    category: "games",
     icon: "spade",
     tags: [
       "contract bridge",
@@ -11929,8 +11929,8 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "camera",
-    category: "misc",
-    secondaryCategories: ["image", "video"],
+    category: "image",
+    secondaryCategories: ["video"],
     icon: "camera",
     tags: ["camera", "photo", "video", "record", "capture", "selfie"],
     locales: {
@@ -13443,6 +13443,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "certificate-public-key-parser",
     category: "network",
+    secondaryCategories: ["crypto"],
     icon: "lock",
     tags: [
       "x509",
@@ -13574,7 +13575,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "chemical-equation-balancer",
-    category: "misc",
+    category: "science",
     icon: "flask-conical",
     tags: [
       "chemistry",
@@ -13704,7 +13705,8 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "chemical-equation-editor",
-    category: "text",
+    category: "science",
+    secondaryCategories: ["math", "text"],
     icon: "flask-conical",
     tags: [
       "chemistry",
@@ -13835,7 +13837,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "chemical-structure-editor",
-    category: "misc",
+    category: "science",
     icon: "atom",
     tags: [
       "chemistry",
@@ -13967,7 +13969,8 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "chemistry-lab-diagram-maker",
-    category: "diagram",
+    category: "science",
+    secondaryCategories: ["diagram"],
     icon: "flask-conical",
     tags: [
       "chemistry",
@@ -14098,7 +14101,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "chess-board-editor",
-    category: "misc",
+    category: "games",
     icon: "chess-knight",
     tags: ["chess", "chessboard", "position", "game record", "FEN", "PGN"],
     locales: {
@@ -14890,7 +14893,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "chinese-uppercase-number-converter",
-    category: "misc",
+    category: "math",
     icon: "binary",
     tags: ["converter", "number", "chinese", "uppercase", "currency", "rmb"],
     locales: {
@@ -17317,7 +17320,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "compound-interest-calculator",
-    category: "misc",
+    category: "finance",
     icon: "chart-no-axes-column-increasing",
     tags: [
       "finance",
@@ -17837,7 +17840,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "credit-card-validator",
-    category: "text",
+    category: "finance",
     icon: "credit-card",
     tags: ["credit-card", "validator", "luhn", "payment", "finance"],
     locales: {
@@ -18449,7 +18452,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "crystal-unit-cell-viewer",
-    category: "misc",
+    category: "science",
     icon: "box",
     tags: [
       "crystal structure",
@@ -18582,6 +18585,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "csr-generator",
     category: "network",
+    secondaryCategories: ["crypto"],
     icon: "lock",
     tags: [
       "csr",
@@ -19733,7 +19737,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "csv-random-sampler",
     category: "spreadsheet",
-    secondaryCategories: ["random"],
+    secondaryCategories: ["random", "math"],
     icon: "table-2",
     tags: [
       "random sample",
@@ -19988,6 +19992,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "csv-to-ofx-converter",
     category: "spreadsheet",
+    secondaryCategories: ["finance"],
     icon: "landmark",
     tags: [
       "csv",
@@ -21270,6 +21275,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "dc-circuit-lab",
     category: "developer",
+    secondaryCategories: ["science"],
     icon: "zap",
     tags: [
       "DC circuit",
@@ -21400,7 +21406,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "dead-pixel-test",
-    category: "misc",
+    category: "device",
     icon: "monitor",
     tags: ["screen", "monitor", "display", "dead pixel", "stuck pixel", "test"],
     locales: {
@@ -21783,7 +21789,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "device-information",
-    category: "misc",
+    category: "device",
     icon: "wrench",
     tags: ["device", "browser", "hardware", "screen", "system", "diagnostics"],
     locales: {
@@ -22164,7 +22170,8 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "djvu-viewer",
-    category: "document",
+    category: "ebook",
+    secondaryCategories: ["document"],
     icon: "book-open",
     tags: ["djvu", "djv", "viewer", "reader", "scanned", "book", "document"],
     locales: {
@@ -25267,7 +25274,8 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "dynamic-geometry",
-    category: "misc",
+    category: "math",
+    secondaryCategories: ["diagram"],
     icon: "drafting-compass",
     tags: ["geometry", "math", "sketchpad", "compass", "construction"],
     locales: {
@@ -25391,6 +25399,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "e-invoice-viewer",
     category: "document",
+    secondaryCategories: ["finance"],
     icon: "receipt-text",
     tags: [
       "e-invoice",
@@ -25658,7 +25667,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "electricity-cost-calculator",
-    category: "misc",
+    category: "finance",
     icon: "zap",
     tags: [
       "electricity",
@@ -27579,7 +27588,8 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "epub-validator",
-    category: "document",
+    category: "ebook",
+    secondaryCategories: ["document"],
     icon: "file-check",
     tags: ["epub", "epubcheck", "ebook", "validator", "publishing"],
     locales: {
@@ -27702,7 +27712,8 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "equation-editor",
-    category: "text",
+    category: "math",
+    secondaryCategories: ["text"],
     icon: "calculator",
     tags: ["equation", "formula", "latex", "math", "png", "svg", "pdf"],
     locales: {
@@ -27956,7 +27967,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "eu-vat-number-validator",
-    category: "text",
+    category: "finance",
     icon: "file-text",
     tags: ["vat", "tax", "validator", "business", "finance", "eu"],
     locales: {
@@ -28080,6 +28091,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "excel-to-ofx-converter",
     category: "spreadsheet",
+    secondaryCategories: ["finance"],
     icon: "landmark",
     tags: [
       "excel",
@@ -30923,7 +30935,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "football-tactics-board",
-    category: "misc",
+    category: "games",
     icon: "goal",
     tags: [
       "football tactics board",
@@ -31055,6 +31067,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "fourier-waveform-synthesizer",
     category: "audio",
+    secondaryCategories: ["math"],
     icon: "activity",
     tags: [
       "fourier series",
@@ -31183,7 +31196,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "fraction-calculator",
-    category: "misc",
+    category: "math",
     icon: "calculator",
     tags: [
       "fractions",
@@ -31435,7 +31448,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "gamepad-tester",
-    category: "misc",
+    category: "device",
     icon: "gamepad-2",
     tags: [
       "gamepad",
@@ -34409,7 +34422,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "go-sgf-editor",
-    category: "misc",
+    category: "games",
     icon: "layout-grid",
     tags: ["go", "SGF", "weiqi", "baduk", "kifu", "game record", "variations"],
     locales: {
@@ -34532,7 +34545,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "gpu-information",
-    category: "web",
+    category: "device",
     icon: "cpu",
     tags: ["gpu", "graphics", "webgl", "hardware", "device", "diagnostics"],
     locales: {
@@ -35830,7 +35843,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "gross-margin-markup-calculator",
-    category: "misc",
+    category: "finance",
     icon: "chart-no-axes-column-increasing",
     tags: ["gross margin", "markup", "gross profit", "selling price", "cost"],
     locales: {
@@ -38483,7 +38496,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "iban-validator",
-    category: "text",
+    category: "finance",
     icon: "file-text",
     tags: ["iban", "validator", "bank", "finance", "payment"],
     locales: {
@@ -42811,7 +42824,8 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "invoice-receipt-generator",
-    category: "misc",
+    category: "finance",
+    secondaryCategories: ["document"],
     icon: "file-text",
     tags: ["invoice", "receipt", "payment", "line items", "print", "PDF"],
     locales: {
@@ -47174,6 +47188,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "jwk-pem-converter",
     category: "web",
+    secondaryCategories: ["crypto"],
     icon: "lock",
     tags: [
       "jwk",
@@ -47306,6 +47321,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "jwt-decoder-verifier",
     category: "web",
+    secondaryCategories: ["crypto"],
     icon: "lock",
     tags: [
       "jwt",
@@ -47442,6 +47458,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "jwt-signer",
     category: "web",
+    secondaryCategories: ["crypto"],
     icon: "lock",
     tags: [
       "jwt",
@@ -47843,6 +47860,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "karnaugh-map-solver",
     category: "developer",
+    secondaryCategories: ["science"],
     icon: "layout-grid",
     tags: [
       "Karnaugh map",
@@ -48105,7 +48123,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "keyboard-tester",
-    category: "misc",
+    category: "device",
     icon: "keyboard",
     tags: [
       "keyboard",
@@ -49270,6 +49288,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "latex-previewer",
     category: "document",
+    secondaryCategories: ["math"],
     icon: "file-text",
     tags: ["latex", "tex", "math", "document", "preview", "viewer"],
     locales: {
@@ -49392,7 +49411,8 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "latex-to-mathml-converter",
-    category: "text",
+    category: "math",
+    secondaryCategories: ["text"],
     icon: "calculator",
     tags: [
       "latex",
@@ -49788,7 +49808,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "linear-regression-calculator",
-    category: "misc",
+    category: "math",
     icon: "activity",
     tags: [
       "linear regression",
@@ -50042,7 +50062,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "loan-amortization-calculator",
-    category: "misc",
+    category: "finance",
     icon: "calculator",
     tags: [
       "loan",
@@ -50426,6 +50446,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "logic-circuit-simulator",
     category: "developer",
+    secondaryCategories: ["science"],
     icon: "network",
     tags: [
       "digital logic",
@@ -51677,6 +51698,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "mailing-label-printer",
     category: "misc",
+    secondaryCategories: ["document"],
     icon: "mails",
     tags: [
       "address labels",
@@ -51806,7 +51828,8 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "markdown-html-to-epub-converter",
-    category: "document",
+    category: "ebook",
+    secondaryCategories: ["document"],
     icon: "book-open",
     tags: ["markdown", "html", "epub", "ebook", "chapters", "converter"],
     locales: {
@@ -52813,7 +52836,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "matrix-calculator",
-    category: "misc",
+    category: "math",
     icon: "layout-grid",
     tags: [
       "matrix calculator",
@@ -55391,6 +55414,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "microphone-test",
     category: "audio",
+    secondaryCategories: ["device"],
     icon: "audio-lines",
     tags: [
       "audio",
@@ -57472,7 +57496,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "molar-mass-calculator",
-    category: "misc",
+    category: "science",
     icon: "flask-conical",
     tags: [
       "chemistry",
@@ -57602,7 +57626,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "molecular-structure-viewer",
-    category: "misc",
+    category: "science",
     icon: "atom",
     tags: [
       "SMILES",
@@ -57733,7 +57757,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "monitor-gradient-test",
-    category: "misc",
+    category: "device",
     icon: "columns-2",
     tags: [
       "monitor",
@@ -57863,7 +57887,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "morse-code-converter",
-    category: "misc",
+    category: "text",
     icon: "file-text",
     tags: [
       "morse",
@@ -57984,7 +58008,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "mouse-tester",
-    category: "misc",
+    category: "device",
     icon: "mouse",
     tags: [
       "mouse",
@@ -58638,7 +58662,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "multitouch-test",
-    category: "misc",
+    category: "device",
     icon: "hand",
     tags: [
       "touchscreen test",
@@ -60718,7 +60742,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "number-base-converter",
-    category: "web",
+    category: "math",
     icon: "binary",
     tags: [
       "number base",
@@ -61736,6 +61760,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "ofd-invoice-extractor",
     category: "document",
+    secondaryCategories: ["finance"],
     icon: "file-text",
     tags: [
       "ofd",
@@ -62383,6 +62408,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "op-amp-gain-calculator",
     category: "developer",
+    secondaryCategories: ["science"],
     icon: "calculator",
     tags: [
       "op amp",
@@ -62900,6 +62926,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "openpgp-signature-verifier",
     category: "network",
+    secondaryCategories: ["crypto"],
     icon: "file-check",
     tags: [
       "OpenPGP",
@@ -63165,7 +63192,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "orbital-diagram-practice",
-    category: "misc",
+    category: "science",
     icon: "atom",
     tags: [
       "electron configuration",
@@ -63564,7 +63591,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "password-strength-checker",
-    category: "text",
+    category: "crypto",
     icon: "lock",
     tags: ["password", "security", "strength", "validator"],
     locales: {
@@ -66590,7 +66617,8 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "percentage-change-calculator",
-    category: "misc",
+    category: "math",
+    secondaryCategories: ["finance"],
     icon: "arrow-left-right",
     tags: [
       "percentage change",
@@ -66719,7 +66747,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "periodic-table",
-    category: "misc",
+    category: "science",
     icon: "table-2",
     tags: [
       "periodic table",
@@ -66850,6 +66878,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "pgp-key-generator",
     category: "network",
+    secondaryCategories: ["crypto"],
     icon: "lock",
     tags: [
       "pgp",
@@ -67513,6 +67542,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "plot-digitizer",
     category: "image",
+    secondaryCategories: ["math"],
     icon: "chart-spline",
     tags: [
       "plot digitizer",
@@ -68295,6 +68325,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "polygon-area-perimeter-calculator",
     category: "geo",
+    secondaryCategories: ["math"],
     icon: "ruler",
     tags: [
       "polygon",
@@ -69981,6 +70012,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "printer-test-page-generator",
     category: "pdf",
+    secondaryCategories: ["device"],
     icon: "printer",
     tags: [
       "printer test page",
@@ -70111,7 +70143,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "probability-distribution-calculator",
-    category: "misc",
+    category: "math",
     icon: "chart-no-axes-column-increasing",
     tags: [
       "probability distribution",
@@ -71910,6 +71942,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "random-number-generator",
     category: "random",
+    secondaryCategories: ["math"],
     icon: "binary",
     tags: ["random", "number", "generator", "dice", "lottery", "draw"],
     locales: {
@@ -72796,7 +72829,8 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "ray-optics-simulator",
-    category: "diagram",
+    category: "science",
+    secondaryCategories: ["diagram"],
     icon: "scan-line",
     tags: [
       "ray optics",
@@ -72928,6 +72962,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "rc-rlc-bode-plot",
     category: "developer",
+    secondaryCategories: ["science"],
     icon: "activity",
     tags: [
       "Bode plot",
@@ -73058,7 +73093,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "refresh-rate-test",
-    category: "misc",
+    category: "device",
     icon: "activity",
     tags: ["screen", "monitor", "display", "refresh rate", "hz", "test"],
     locales: {
@@ -73559,6 +73594,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "reverberation-time-calculator",
     category: "audio",
+    secondaryCategories: ["science"],
     icon: "clock3",
     tags: [
       "reverberation time",
@@ -74725,7 +74761,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "roman-numeral-converter",
-    category: "misc",
+    category: "math",
     icon: "binary",
     tags: [
       "roman numeral",
@@ -74855,6 +74891,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "room-mode-calculator",
     category: "audio",
+    secondaryCategories: ["science"],
     icon: "box",
     tags: [
       "room mode calculator",
@@ -74983,7 +75020,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "rot-cipher",
-    category: "web",
+    category: "crypto",
     icon: "lock",
     tags: ["cipher", "rot13", "rot47", "encryption", "decryption", "text"],
     locales: {
@@ -75606,7 +75643,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "rubiks-cube-algorithm-animator",
-    category: "misc",
+    category: "games",
     icon: "box",
     tags: [
       "Rubik's Cube",
@@ -75993,7 +76030,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "sales-tax-calculator",
-    category: "misc",
+    category: "finance",
     icon: "calculator",
     tags: [
       "sales tax",
@@ -76256,7 +76293,8 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "screen-size-ppi-calculator",
-    category: "misc",
+    category: "device",
+    secondaryCategories: ["math"],
     icon: "monitor",
     tags: [
       "screen size",
@@ -79226,7 +79264,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "significant-figures-calculator",
-    category: "misc",
+    category: "math",
     icon: "hash",
     tags: [
       "significant figures",
@@ -79989,7 +80027,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "solution-concentration-calculator",
-    category: "misc",
+    category: "science",
     icon: "flask-conical",
     tags: [
       "solution concentration",
@@ -81036,6 +81074,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "ssh-key-generator",
     category: "network",
+    secondaryCategories: ["crypto"],
     icon: "lock",
     tags: [
       "ssh",
@@ -81170,6 +81209,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "ssh-public-key-fingerprint",
     category: "network",
+    secondaryCategories: ["crypto"],
     icon: "lock",
     tags: [
       "ssh",
@@ -81302,7 +81342,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "standard-deviation-percentile-calculator",
-    category: "misc",
+    category: "math",
     icon: "chart-no-axes-column-increasing",
     tags: [
       "standard deviation",
@@ -83510,7 +83550,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "survey-sample-size-calculator",
-    category: "misc",
+    category: "math",
     icon: "contact-round",
     tags: [
       "sample size",
@@ -85652,7 +85692,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "textgrid-editor",
-    category: "music",
+    category: "audio",
     icon: "audio-lines",
     tags: [
       "textgrid",
@@ -86408,6 +86448,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "timing-diagram-editor",
     category: "developer",
+    secondaryCategories: ["science"],
     icon: "audio-lines",
     tags: [
       "digital timing",
@@ -87281,7 +87322,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "tournament-bracket-scheduler",
-    category: "misc",
+    category: "games",
     icon: "list-tree",
     tags: [
       "tournament bracket generator",
@@ -88424,7 +88465,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "unit-converter",
-    category: "web",
+    category: "math",
     icon: "ruler",
     tags: [
       "unit converter",
@@ -88554,7 +88595,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "unit-price-calculator",
-    category: "misc",
+    category: "finance",
     icon: "box",
     tags: [
       "unit price",
@@ -94154,7 +94195,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "volleyball-rotation-diagram",
-    category: "misc",
+    category: "games",
     icon: "volleyball",
     tags: [
       "volleyball rotation diagram",
@@ -94539,6 +94580,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "webcam-test",
     category: "video",
+    secondaryCategories: ["device"],
     icon: "camera",
     tags: ["camera", "webcam", "resolution", "frame rate", "fps", "test"],
     locales: {
@@ -95688,6 +95730,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "x509-certificate-chain-analyzer",
     category: "network",
+    secondaryCategories: ["crypto"],
     icon: "link-2",
     tags: [
       "x509",
@@ -95820,7 +95863,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "xiangqi-board-editor",
-    category: "misc",
+    category: "games",
     icon: "chess-rook",
     tags: [
       "xiangqi",
@@ -96705,7 +96748,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   },
   {
     slug: "xrd-pattern-annotator",
-    category: "misc",
+    category: "science",
     icon: "activity",
     tags: [
       "XRD",

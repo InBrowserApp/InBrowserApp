@@ -1,9 +1,9 @@
 import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
-  category: "misc",
+  category: "device",
   relatedGroups: ["input-device-tests"],
-  relatedTools: ["keyboard-tester", "gamepad-tester", "multitouch-test"],
+  relatedTools: ["keyboard-tester"],
   icon: "mouse",
   tags: [
     "mouse",
