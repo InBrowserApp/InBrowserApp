@@ -104,6 +104,7 @@ export function Specimen({
                   {axis.min < axis.max && (
                     <>
                       <Slider
+                        dir={lang === "ar" || lang === "he" ? "rtl" : "ltr"}
                         thumbLabels={[axis.name]}
                         aria-valuetext={number.format(value)}
                         min={axis.min}

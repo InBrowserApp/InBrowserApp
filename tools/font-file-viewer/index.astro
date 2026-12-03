@@ -6,6 +6,7 @@ import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
 import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
 import Client from "./client"
 import type { Messages } from "./types"
+import exampleLicense from "./assets/OFL-Roboto-Flex.txt?url&no-inline"
 
 interface Props { lang: string }
 const { lang } = Astro.props
@@ -15,5 +16,8 @@ const Intro = resolveLocale<AstroComponentFactory>(import.meta.glob("./sections/
 ---
 <ToolPageShell title={meta.name} description={meta.description}>
   <Client client:load lang={lang} messages={messages} />
-  <ToolArticle><Intro /></ToolArticle>
+  <ToolArticle>
+    <Intro />
+    <p><a href={exampleLicense}>Roboto Flex · SIL Open Font License 1.1</a></p>
+  </ToolArticle>
 </ToolPageShell>
