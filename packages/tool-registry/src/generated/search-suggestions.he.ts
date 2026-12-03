@@ -1219,6 +1219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "בדיקת תווים חסרים בגופן",
+    slug: "font-glyph-checker",
+  },
+  {
+    category: "web",
     name: "מחולל תת־קבוצות גופנים",
     slug: "font-subset-generator",
   },

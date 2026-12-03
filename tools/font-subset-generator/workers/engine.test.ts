@@ -4,7 +4,8 @@ import { createRequire } from "node:module"
 import { describe, expect, it } from "vitest"
 import { decompress } from "woff2-encoder"
 import { generateSubset } from "./engine"
-import { fontKind, readFont } from "../core/font"
+import { fontKind } from "@workspace/font-data"
+import { readFont } from "../core/font"
 
 const require = createRequire(import.meta.url)
 const wasm = readFileSync(require.resolve("hb-subset-wasm/hb-subset.wasm"))

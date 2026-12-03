@@ -1,0 +1,4 @@
+{
+  "name": "Encontrar caracteres ausentes em uma fonte",
+  "description": "Teste uma fonte com seu texto final para encontrar caracteres chineses, kana japoneses e símbolos ausentes. Compatível com TTF, OTF, WOFF e WOFF2."
+}

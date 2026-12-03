@@ -1,0 +1,4 @@
+{
+  "name": "Vérifier la couverture d’une police",
+  "description": "Testez votre police avec le texte final pour repérer les caractères chinois, les kanas japonais et les symboles manquants. Formats TTF, OTF, WOFF et WOFF2."
+}

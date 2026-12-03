@@ -10,9 +10,9 @@
   "dependencies": {
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
-    "fflate": "catalog:",
     "hb-subset-wasm": "catalog:",
-    "woff2-encoder": "catalog:"
+    "woff2-encoder": "catalog:",
+    "@workspace/font-data": "workspace:*"
   },
   "peerDependencies": {
     "astro": "catalog:",

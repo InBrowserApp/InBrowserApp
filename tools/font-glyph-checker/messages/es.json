@@ -1,0 +1,22 @@
+{
+  "font": "Archivo de fuente",
+  "choose": "Elegir archivo de fuente",
+  "replace": "Reemplazar fuente",
+  "drop": "o suéltalo aquí",
+  "text": "Texto para comprobar",
+  "paste": "Pega el texto que vas a utilizar",
+  "sample": "Insertar texto de ejemplo",
+  "reading": "Leyendo la fuente…",
+  "invalid": "No se pudo leer esta fuente. Prueba con un archivo TTF, OTF, WOFF o WOFF2 que tenga una tabla de correspondencias Unicode.",
+  "results": "Cobertura de caracteres",
+  "checked": "Caracteres distintos comprobados",
+  "covered": "Caracteres cubiertos",
+  "missing": "Caracteres que faltan",
+  "allCovered": "La fuente cubre todos los caracteres comprobados.",
+  "noCharacters": "Introduce texto con caracteres visibles.",
+  "occurrences": "Apariciones",
+  "copy": "Copiar caracteres que faltan",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar",
+  "showMore": "Mostrar más"
+}

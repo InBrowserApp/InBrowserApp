@@ -1219,6 +1219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "ตรวจสอบอักขระที่ฟอนต์รองรับ",
+    slug: "font-glyph-checker",
+  },
+  {
+    category: "web",
     name: "เครื่องมือสร้างชุดย่อยฟอนต์",
     slug: "font-subset-generator",
   },

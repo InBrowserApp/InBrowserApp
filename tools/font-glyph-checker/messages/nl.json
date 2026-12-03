@@ -1,0 +1,22 @@
+{
+  "font": "Lettertypebestand",
+  "choose": "Lettertypebestand kiezen",
+  "replace": "Lettertype vervangen",
+  "drop": "of sleep het hiernaartoe",
+  "text": "Te controleren tekst",
+  "paste": "Plak de tekst die je wilt gebruiken",
+  "sample": "Voorbeeldtekst invoegen",
+  "reading": "Lettertype wordt gelezen…",
+  "invalid": "Dit lettertype kon niet worden gelezen. Probeer een TTF-, OTF-, WOFF- of WOFF2-bestand met een Unicode-tekentabel.",
+  "results": "Tekendekking",
+  "checked": "Unieke tekens gecontroleerd",
+  "covered": "Beschikbare tekens",
+  "missing": "Ontbrekende tekens",
+  "allCovered": "Het lettertype bevat alle gecontroleerde tekens.",
+  "noCharacters": "Voer tekst met zichtbare tekens in.",
+  "occurrences": "Aantal keer",
+  "copy": "Ontbrekende tekens kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren is mislukt",
+  "showMore": "Meer tonen"
+}

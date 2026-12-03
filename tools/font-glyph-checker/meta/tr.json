@@ -1,0 +1,4 @@
+{
+  "name": "Yazı Tipinde Eksik Karakterleri Bul",
+  "description": "Metninizdeki Çince karakterlerden, Japonca kana işaretlerinden ve simgelerden hangilerinin yazı tipinde eksik olduğunu bulun. TTF, OTF, WOFF ve WOFF2 desteklenir."
+}

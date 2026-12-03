@@ -1219,6 +1219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Sprawdź, których znaków brakuje w foncie",
+    slug: "font-glyph-checker",
+  },
+  {
+    category: "web",
     name: "Generator podzbiorów fontów",
     slug: "font-subset-generator",
   },

@@ -1219,6 +1219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Yazı Tipinde Eksik Karakterleri Bul",
+    slug: "font-glyph-checker",
+  },
+  {
+    category: "web",
     name: "Yazı Tipi Alt Kümesi Oluşturucu",
     slug: "font-subset-generator",
   },

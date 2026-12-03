@@ -1,0 +1,4 @@
+{
+  "name": "Kiểm tra ký tự thiếu trong phông chữ",
+  "description": "Dùng văn bản thực tế để tìm chữ Hán, kana tiếng Nhật và ký hiệu còn thiếu trong phông chữ. Hỗ trợ TTF, OTF, WOFF và WOFF2."
+}

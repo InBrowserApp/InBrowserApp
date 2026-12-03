@@ -1219,6 +1219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Проверка недостающих символов в шрифте",
+    slug: "font-glyph-checker",
+  },
+  {
+    category: "web",
     name: "Генератор подмножеств шрифтов",
     slug: "font-subset-generator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Detectar caracteres que faltan en una fuente",
+  "description": "Comprueba una fuente con tu texto final y detecta caracteres chinos, kanas japoneses y símbolos que falten. Admite TTF, OTF, WOFF y WOFF2."
+}

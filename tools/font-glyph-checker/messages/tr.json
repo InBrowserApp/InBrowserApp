@@ -1,0 +1,22 @@
+{
+  "font": "Yazı tipi dosyası",
+  "choose": "Yazı tipi dosyası seç",
+  "replace": "Yazı tipini değiştir",
+  "drop": "veya buraya bırak",
+  "text": "Kontrol edilecek metin",
+  "paste": "Kullanacağınız metni yapıştırın",
+  "sample": "Örnek metin ekle",
+  "reading": "Yazı tipi okunuyor…",
+  "invalid": "Yazı tipi okunamadı. Unicode karakter eşleme tablosu olan bir TTF, OTF, WOFF veya WOFF2 dosyası deneyin.",
+  "results": "Karakter desteği",
+  "checked": "Kontrol edilen benzersiz karakterler",
+  "covered": "Desteklenen",
+  "missing": "Eksik karakterler",
+  "allCovered": "Yazı tipi kontrol edilen tüm karakterleri destekliyor.",
+  "noCharacters": "Kontrol etmek için görünür karakterler içeren bir metin girin.",
+  "occurrences": "Görülme sayısı",
+  "copy": "Eksik karakterleri kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı",
+  "showMore": "Daha fazla göster"
+}

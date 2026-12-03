@@ -1219,6 +1219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Periksa Cakupan Karakter Font",
+    slug: "font-glyph-checker",
+  },
+  {
+    category: "web",
     name: "Pembuat Subset Font",
     slug: "font-subset-generator",
   },

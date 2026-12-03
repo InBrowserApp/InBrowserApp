@@ -1,0 +1,22 @@
+{
+  "font": "Tệp phông chữ",
+  "choose": "Chọn tệp phông chữ",
+  "replace": "Thay phông chữ",
+  "drop": "hoặc thả vào đây",
+  "text": "Văn bản cần kiểm tra",
+  "paste": "Dán văn bản bạn định dùng",
+  "sample": "Chèn văn bản mẫu",
+  "reading": "Đang đọc phông chữ…",
+  "invalid": "Không đọc được phông này. Hãy thử tệp TTF, OTF, WOFF hoặc WOFF2 có bảng ánh xạ ký tự Unicode.",
+  "results": "Phạm vi hỗ trợ ký tự",
+  "checked": "Số ký tự riêng biệt đã kiểm tra",
+  "covered": "Được hỗ trợ",
+  "missing": "Ký tự bị thiếu",
+  "allCovered": "Phông chữ hỗ trợ tất cả ký tự đã kiểm tra.",
+  "noCharacters": "Nhập văn bản có ký tự nhìn thấy được để kiểm tra.",
+  "occurrences": "Số lần xuất hiện",
+  "copy": "Sao chép ký tự bị thiếu",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không sao chép được",
+  "showMore": "Hiện thêm"
+}

@@ -1219,6 +1219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Sjekk tegndekningen i en skrift",
+    slug: "font-glyph-checker",
+  },
+  {
+    category: "web",
     name: "Generator for skriftdelmengder",
     slug: "font-subset-generator",
   },

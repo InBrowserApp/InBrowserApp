@@ -1,0 +1,22 @@
+{
+  "font": "Font file",
+  "choose": "Choose font file",
+  "replace": "Replace font",
+  "drop": "or drop it here",
+  "text": "Text to check",
+  "paste": "Paste the text you plan to use",
+  "sample": "Insert sample text",
+  "reading": "Reading font…",
+  "invalid": "Couldn’t read this font. Try a TTF, OTF, WOFF, or WOFF2 file with a Unicode character map.",
+  "results": "Character coverage",
+  "checked": "Unique characters checked",
+  "covered": "Covered",
+  "missing": "Missing characters",
+  "allCovered": "The font covers every checked character.",
+  "noCharacters": "Enter text with visible characters to check.",
+  "occurrences": "Occurrences",
+  "copy": "Copy missing characters",
+  "copied": "Copied",
+  "copyFailed": "Couldn’t copy",
+  "showMore": "Show more"
+}

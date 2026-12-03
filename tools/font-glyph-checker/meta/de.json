@@ -1,0 +1,4 @@
+{
+  "name": "Schrift auf fehlende Zeichen prüfen",
+  "description": "Prüfe mit deinem eigenen Text, welche chinesischen Schriftzeichen, japanischen Kana und Symbole in einer Schrift fehlen. Unterstützt TTF, OTF, WOFF und WOFF2."
+}

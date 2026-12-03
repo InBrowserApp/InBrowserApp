@@ -1219,6 +1219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Encontrar caracteres ausentes em uma fonte",
+    slug: "font-glyph-checker",
+  },
+  {
+    category: "web",
     name: "Gerador de subconjuntos de fontes",
     slug: "font-subset-generator",
   },

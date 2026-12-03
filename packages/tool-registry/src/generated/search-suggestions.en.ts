@@ -1219,6 +1219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Font Glyph Coverage Checker",
+    slug: "font-glyph-checker",
+  },
+  {
+    category: "web",
     name: "Font Subset Generator",
     slug: "font-subset-generator",
   },

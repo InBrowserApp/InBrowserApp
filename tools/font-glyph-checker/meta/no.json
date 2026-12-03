@@ -1,0 +1,4 @@
+{
+  "name": "Sjekk tegndekningen i en skrift",
+  "description": "Sjekk hvilke kinesiske tegn, japanske kana og symboler i teksten din som mangler i skriften. Støtter TTF, OTF, WOFF og WOFF2."
+}

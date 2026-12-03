@@ -1,0 +1,22 @@
+{
+  "font": "File del font",
+  "choose": "Scegli il file del font",
+  "replace": "Sostituisci il font",
+  "drop": "o trascinalo qui",
+  "text": "Testo da verificare",
+  "paste": "Incolla il testo che intendi usare",
+  "sample": "Inserisci testo di esempio",
+  "reading": "Lettura del font…",
+  "invalid": "Impossibile leggere il font. Prova un file TTF, OTF, WOFF o WOFF2 con una mappa dei caratteri Unicode.",
+  "results": "Copertura dei caratteri",
+  "checked": "Caratteri distinti verificati",
+  "covered": "Caratteri coperti",
+  "missing": "Caratteri mancanti",
+  "allCovered": "Il font copre tutti i caratteri verificati.",
+  "noCharacters": "Inserisci un testo con caratteri visibili.",
+  "occurrences": "Occorrenze",
+  "copy": "Copia i caratteri mancanti",
+  "copied": "Copiati",
+  "copyFailed": "Copia non riuscita",
+  "showMore": "Mostra altro"
+}

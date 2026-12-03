@@ -1,0 +1,22 @@
+{
+  "font": "Fichier de police",
+  "choose": "Choisir un fichier de police",
+  "replace": "Remplacer la police",
+  "drop": "ou déposez-le ici",
+  "text": "Texte à vérifier",
+  "paste": "Collez le texte que vous comptez utiliser",
+  "sample": "Insérer un texte d’exemple",
+  "reading": "Lecture de la police…",
+  "invalid": "Impossible de lire cette police. Essayez un fichier TTF, OTF, WOFF ou WOFF2 doté d’une table de correspondance Unicode.",
+  "results": "Couverture des caractères",
+  "checked": "Caractères distincts vérifiés",
+  "covered": "Caractères couverts",
+  "missing": "Caractères manquants",
+  "allCovered": "La police couvre tous les caractères vérifiés.",
+  "noCharacters": "Saisissez du texte contenant des caractères visibles.",
+  "occurrences": "Occurrences",
+  "copy": "Copier les caractères manquants",
+  "copied": "Copié",
+  "copyFailed": "Échec de la copie",
+  "showMore": "Afficher plus"
+}

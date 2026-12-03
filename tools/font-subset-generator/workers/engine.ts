@@ -1,9 +1,9 @@
 import { init, subset } from "hb-subset-wasm"
-import { compress, decompress } from "woff2-encoder"
+import { compress } from "woff2-encoder"
+import { decodeFont } from "@workspace/font-data/decode"
 
-import { fontKind, readFont } from "../core/font"
+import { readFont } from "../core/font"
 import { characters, subsetCharacters } from "../core/subset"
-import { decodeWoff } from "../core/woff"
 import type { SubsetOutput, SubsetRequest } from "../types"
 
 function isDefaultIgnorable(cp: number) {
@@ -15,10 +15,7 @@ export async function generateSubset(
   wasm: Parameters<typeof init>[0]
 ): Promise<SubsetOutput> {
   if (!text.trim()) throw new Error("EMPTY_TEXT")
-  let bytes = new Uint8Array(input)
-  const kind = fontKind(bytes)
-  if (kind === "woff2") bytes = new Uint8Array(await decompress(bytes))
-  if (kind === "woff") bytes = decodeWoff(bytes)
+  const bytes = await decodeFont(new Uint8Array(input))
   const source = readFont(bytes)
   const requested = subsetCharacters(text)
   if (!requested.some(source.hasCharacter)) throw new Error("NO_CHARACTERS")

@@ -1,0 +1,22 @@
+{
+  "font": "Skriftfil",
+  "choose": "Velg skriftfil",
+  "replace": "Bytt skrift",
+  "drop": "eller slipp den her",
+  "text": "Tekst som skal sjekkes",
+  "paste": "Lim inn teksten du skal bruke",
+  "sample": "Sett inn eksempeltekst",
+  "reading": "Leser skriftfilen…",
+  "invalid": "Kunne ikke lese skriften. Prøv en TTF-, OTF-, WOFF- eller WOFF2-fil med et Unicode-tegnkart.",
+  "results": "Tegndekning",
+  "checked": "Unike tegn sjekket",
+  "covered": "Støttede tegn",
+  "missing": "Manglende tegn",
+  "allCovered": "Skriften støtter alle tegnene som er sjekket.",
+  "noCharacters": "Skriv inn tekst med synlige tegn som kan sjekkes.",
+  "occurrences": "Forekomster",
+  "copy": "Kopier manglende tegn",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere",
+  "showMore": "Vis flere"
+}
