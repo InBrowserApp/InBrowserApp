@@ -1,0 +1,4 @@
+{
+  "name": "EDL och FCPXML till CSV",
+  "description": "Gör om en CMX 3600-EDL eller en FCPXML-fil från Final Cut Pro till en klipplista i CSV-format med medienamn, in- och utpunkter i källan och på tidslinjen samt klippens längd."
+}

@@ -26740,6 +26740,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["epub-reader", "html-viewer", "epub-validator"],
   },
   {
+    slug: "edit-list-to-csv",
+    category: "video",
+    secondaryCategories: ["spreadsheet"],
+    icon: "table-2",
+    tags: [
+      "edl",
+      "cmx 3600",
+      "fcpxml",
+      "final cut pro",
+      "clip list",
+      "edit decision list",
+      "csv",
+      "timecode",
+      "post-production",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل EDL وFCPXML إلى CSV",
+        description:
+          "حوّل ملف CMX 3600 EDL أو FCPXML من Final Cut Pro إلى قائمة مقاطع بصيغة CSV تتضمن أسماء الوسائط ونقاط الدخول والخروج في المصدر والمخطط الزمني ومدد المقاطع.",
+      },
+      de: {
+        name: "EDL & FCPXML in CSV",
+        description:
+          "Erstelle aus einer CMX-3600-EDL oder einer FCPXML-Datei aus Final Cut Pro eine CSV-Clipliste mit Mediennamen, In- und Out-Punkten in Quelle und Timeline sowie der Dauer.",
+      },
+      en: {
+        name: "EDL & FCPXML to CSV",
+        description:
+          "Turn a CMX 3600 EDL or Final Cut Pro FCPXML into a CSV clip list with media names, source and timeline in/out points, and durations.",
+      },
+      es: {
+        name: "De EDL y FCPXML a CSV",
+        description:
+          "Convierte una EDL CMX 3600 o un archivo FCPXML de Final Cut Pro en una lista de clips en CSV con nombres de archivo, puntos de entrada y salida en el origen y en la línea de tiempo, y duraciones.",
+      },
+      fr: {
+        name: "Convertir EDL et FCPXML en CSV",
+        description:
+          "Convertissez une EDL CMX 3600 ou un FCPXML de Final Cut Pro en liste de plans CSV avec les noms des médias, les points d’entrée et de sortie dans la source et sur la timeline, et les durées.",
+      },
+      he: {
+        name: "המרת EDL ו־FCPXML ל־CSV",
+        description:
+          "המירו קובץ CMX 3600 EDL או קובץ FCPXML מ־Final Cut Pro לרשימת קליפים ב־CSV, עם שמות המדיה, נקודות כניסה ויציאה במקור ובציר הזמן ומשך הקליפים.",
+      },
+      hi: {
+        name: "EDL और FCPXML से CSV",
+        description:
+          "CMX 3600 EDL या Final Cut Pro FCPXML से CSV में क्लिप की सूची बनाएँ। इसमें मीडिया के नाम, सोर्स और टाइमलाइन के इन/आउट पॉइंट और क्लिप की अवधि मिलती है।",
+      },
+      id: {
+        name: "Konverter EDL dan FCPXML ke CSV",
+        description:
+          "Konversi CMX 3600 EDL atau Final Cut Pro FCPXML menjadi daftar klip CSV berisi nama media, titik masuk dan keluar pada sumber dan lini masa, serta durasi klip.",
+      },
+      it: {
+        name: "Da EDL e FCPXML a CSV",
+        description:
+          "Converti un’EDL CMX 3600 o un file FCPXML di Final Cut Pro in un elenco di clip in CSV con nomi dei file multimediali, punti di attacco e stacco nella sorgente e nella timeline, e durate.",
+      },
+      ja: {
+        name: "EDL・FCPXML CSV変換",
+        description:
+          "CMX 3600 EDL や Final Cut Pro の FCPXML を、素材名、ソースとタイムラインのイン点・アウト点、デュレーション付きのクリップリストとして CSV に変換します。",
+      },
+      ko: {
+        name: "EDL·FCPXML CSV 변환기",
+        description:
+          "CMX 3600 EDL 또는 Final Cut Pro FCPXML을 CSV 클립 목록으로 변환하세요. 미디어 이름, 소스와 타임라인의 인·아웃 지점, 클립 길이를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar EDL dan FCPXML kepada CSV",
+        description:
+          "Tukar fail CMX 3600 EDL atau Final Cut Pro FCPXML kepada senarai klip CSV yang mengandungi nama media, titik masuk dan keluar pada sumber dan garis masa, serta tempoh klip.",
+      },
+      nl: {
+        name: "EDL en FCPXML naar CSV",
+        description:
+          "Zet een CMX 3600-EDL of Final Cut Pro FCPXML-bestand om in een CSV-cliplijst met medianamen, in- en uitpunten van de bron en op de tijdlijn, en de duur van elke clip.",
+      },
+      no: {
+        name: "EDL og FCPXML til CSV",
+        description:
+          "Gjør om en CMX 3600-EDL eller en FCPXML-fil fra Final Cut Pro til en CSV-klippliste med medienavn, inn- og utpunkter i kilden og på tidslinjen, og klippenes varighet.",
+      },
+      pl: {
+        name: "EDL i FCPXML do CSV",
+        description:
+          "Zamień plik EDL w formacie CMX 3600 lub FCPXML z Final Cut Pro na listę klipów CSV z nazwami materiałów, punktami wejścia i wyjścia w źródle i na osi czasu oraz czasem trwania.",
+      },
+      pt: {
+        name: "Converter EDL e FCPXML para CSV",
+        description:
+          "Converta uma EDL CMX 3600 ou um FCPXML do Final Cut Pro em uma lista de clipes em CSV, com nomes das mídias, pontos de entrada e saída na origem e na linha do tempo e durações.",
+      },
+      ru: {
+        name: "EDL и FCPXML в CSV",
+        description:
+          "Преобразуйте CMX 3600 EDL или FCPXML из Final Cut Pro в список клипов CSV с названиями материалов, точками входа и выхода в источнике и на таймлайне, а также длительностью клипов.",
+      },
+      sv: {
+        name: "EDL och FCPXML till CSV",
+        description:
+          "Gör om en CMX 3600-EDL eller en FCPXML-fil från Final Cut Pro till en klipplista i CSV-format med medienamn, in- och utpunkter i källan och på tidslinjen samt klippens längd.",
+      },
+      th: {
+        name: "แปลง EDL และ FCPXML เป็น CSV",
+        description:
+          "แปลงไฟล์ CMX 3600 EDL หรือ Final Cut Pro FCPXML เป็นรายการคลิปแบบ CSV พร้อมชื่อสื่อ จุดเข้าและจุดออกของสื่อต้นฉบับและบนไทม์ไลน์ รวมถึงระยะเวลาคลิป",
+      },
+      tr: {
+        name: "EDL ve FCPXML'den CSV'ye",
+        description:
+          "CMX 3600 EDL veya Final Cut Pro FCPXML dosyasını CSV klip listesine dönüştürün. Listede medya adları, kaynak ve zaman çizelgesindeki giriş ve çıkış noktaları ile klip süreleri yer alır.",
+      },
+      vi: {
+        name: "Chuyển EDL và FCPXML sang CSV",
+        description:
+          "Chuyển tệp CMX 3600 EDL hoặc Final Cut Pro FCPXML thành danh sách clip dạng CSV, gồm tên tệp nguồn, điểm vào và ra trong nguồn và trên dòng thời gian, cùng thời lượng.",
+      },
+      "zh-CN": {
+        name: "EDL 和 FCPXML 转 CSV",
+        description:
+          "将 CMX 3600 EDL 或 Final Cut Pro FCPXML 转为 CSV 剪辑列表，包含素材名称、源入点和出点、时间线入点和出点，以及片段时长。",
+      },
+      "zh-TW": {
+        name: "EDL 與 FCPXML 轉 CSV",
+        description:
+          "將 CMX 3600 EDL 或 Final Cut Pro FCPXML 轉成 CSV 剪輯清單，包含素材名稱、來源入點和出點、時間軸入點和出點，以及片段長度。",
+      },
+    },
+    relatedGroups: ["video-editing"],
+    relatedTools: ["timecode-calculator", "csv-editor", "video-trimmer"],
+  },
+  {
     slug: "electricity-cost-calculator",
     category: "finance",
     icon: "zap",
@@ -130316,6 +130452,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["epub-reading"],
     relatedTools: ["epub-reader", "html-viewer", "epub-validator"],
+  },
+  "edit-list-to-csv": {
+    slug: "edit-list-to-csv",
+    category: "video",
+    secondaryCategories: ["spreadsheet"],
+    icon: "table-2",
+    tags: [
+      "edl",
+      "cmx 3600",
+      "fcpxml",
+      "final cut pro",
+      "clip list",
+      "edit decision list",
+      "csv",
+      "timecode",
+      "post-production",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل EDL وFCPXML إلى CSV",
+        description:
+          "حوّل ملف CMX 3600 EDL أو FCPXML من Final Cut Pro إلى قائمة مقاطع بصيغة CSV تتضمن أسماء الوسائط ونقاط الدخول والخروج في المصدر والمخطط الزمني ومدد المقاطع.",
+      },
+      de: {
+        name: "EDL & FCPXML in CSV",
+        description:
+          "Erstelle aus einer CMX-3600-EDL oder einer FCPXML-Datei aus Final Cut Pro eine CSV-Clipliste mit Mediennamen, In- und Out-Punkten in Quelle und Timeline sowie der Dauer.",
+      },
+      en: {
+        name: "EDL & FCPXML to CSV",
+        description:
+          "Turn a CMX 3600 EDL or Final Cut Pro FCPXML into a CSV clip list with media names, source and timeline in/out points, and durations.",
+      },
+      es: {
+        name: "De EDL y FCPXML a CSV",
+        description:
+          "Convierte una EDL CMX 3600 o un archivo FCPXML de Final Cut Pro en una lista de clips en CSV con nombres de archivo, puntos de entrada y salida en el origen y en la línea de tiempo, y duraciones.",
+      },
+      fr: {
+        name: "Convertir EDL et FCPXML en CSV",
+        description:
+          "Convertissez une EDL CMX 3600 ou un FCPXML de Final Cut Pro en liste de plans CSV avec les noms des médias, les points d’entrée et de sortie dans la source et sur la timeline, et les durées.",
+      },
+      he: {
+        name: "המרת EDL ו־FCPXML ל־CSV",
+        description:
+          "המירו קובץ CMX 3600 EDL או קובץ FCPXML מ־Final Cut Pro לרשימת קליפים ב־CSV, עם שמות המדיה, נקודות כניסה ויציאה במקור ובציר הזמן ומשך הקליפים.",
+      },
+      hi: {
+        name: "EDL और FCPXML से CSV",
+        description:
+          "CMX 3600 EDL या Final Cut Pro FCPXML से CSV में क्लिप की सूची बनाएँ। इसमें मीडिया के नाम, सोर्स और टाइमलाइन के इन/आउट पॉइंट और क्लिप की अवधि मिलती है।",
+      },
+      id: {
+        name: "Konverter EDL dan FCPXML ke CSV",
+        description:
+          "Konversi CMX 3600 EDL atau Final Cut Pro FCPXML menjadi daftar klip CSV berisi nama media, titik masuk dan keluar pada sumber dan lini masa, serta durasi klip.",
+      },
+      it: {
+        name: "Da EDL e FCPXML a CSV",
+        description:
+          "Converti un’EDL CMX 3600 o un file FCPXML di Final Cut Pro in un elenco di clip in CSV con nomi dei file multimediali, punti di attacco e stacco nella sorgente e nella timeline, e durate.",
+      },
+      ja: {
+        name: "EDL・FCPXML CSV変換",
+        description:
+          "CMX 3600 EDL や Final Cut Pro の FCPXML を、素材名、ソースとタイムラインのイン点・アウト点、デュレーション付きのクリップリストとして CSV に変換します。",
+      },
+      ko: {
+        name: "EDL·FCPXML CSV 변환기",
+        description:
+          "CMX 3600 EDL 또는 Final Cut Pro FCPXML을 CSV 클립 목록으로 변환하세요. 미디어 이름, 소스와 타임라인의 인·아웃 지점, 클립 길이를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar EDL dan FCPXML kepada CSV",
+        description:
+          "Tukar fail CMX 3600 EDL atau Final Cut Pro FCPXML kepada senarai klip CSV yang mengandungi nama media, titik masuk dan keluar pada sumber dan garis masa, serta tempoh klip.",
+      },
+      nl: {
+        name: "EDL en FCPXML naar CSV",
+        description:
+          "Zet een CMX 3600-EDL of Final Cut Pro FCPXML-bestand om in een CSV-cliplijst met medianamen, in- en uitpunten van de bron en op de tijdlijn, en de duur van elke clip.",
+      },
+      no: {
+        name: "EDL og FCPXML til CSV",
+        description:
+          "Gjør om en CMX 3600-EDL eller en FCPXML-fil fra Final Cut Pro til en CSV-klippliste med medienavn, inn- og utpunkter i kilden og på tidslinjen, og klippenes varighet.",
+      },
+      pl: {
+        name: "EDL i FCPXML do CSV",
+        description:
+          "Zamień plik EDL w formacie CMX 3600 lub FCPXML z Final Cut Pro na listę klipów CSV z nazwami materiałów, punktami wejścia i wyjścia w źródle i na osi czasu oraz czasem trwania.",
+      },
+      pt: {
+        name: "Converter EDL e FCPXML para CSV",
+        description:
+          "Converta uma EDL CMX 3600 ou um FCPXML do Final Cut Pro em uma lista de clipes em CSV, com nomes das mídias, pontos de entrada e saída na origem e na linha do tempo e durações.",
+      },
+      ru: {
+        name: "EDL и FCPXML в CSV",
+        description:
+          "Преобразуйте CMX 3600 EDL или FCPXML из Final Cut Pro в список клипов CSV с названиями материалов, точками входа и выхода в источнике и на таймлайне, а также длительностью клипов.",
+      },
+      sv: {
+        name: "EDL och FCPXML till CSV",
+        description:
+          "Gör om en CMX 3600-EDL eller en FCPXML-fil från Final Cut Pro till en klipplista i CSV-format med medienamn, in- och utpunkter i källan och på tidslinjen samt klippens längd.",
+      },
+      th: {
+        name: "แปลง EDL และ FCPXML เป็น CSV",
+        description:
+          "แปลงไฟล์ CMX 3600 EDL หรือ Final Cut Pro FCPXML เป็นรายการคลิปแบบ CSV พร้อมชื่อสื่อ จุดเข้าและจุดออกของสื่อต้นฉบับและบนไทม์ไลน์ รวมถึงระยะเวลาคลิป",
+      },
+      tr: {
+        name: "EDL ve FCPXML'den CSV'ye",
+        description:
+          "CMX 3600 EDL veya Final Cut Pro FCPXML dosyasını CSV klip listesine dönüştürün. Listede medya adları, kaynak ve zaman çizelgesindeki giriş ve çıkış noktaları ile klip süreleri yer alır.",
+      },
+      vi: {
+        name: "Chuyển EDL và FCPXML sang CSV",
+        description:
+          "Chuyển tệp CMX 3600 EDL hoặc Final Cut Pro FCPXML thành danh sách clip dạng CSV, gồm tên tệp nguồn, điểm vào và ra trong nguồn và trên dòng thời gian, cùng thời lượng.",
+      },
+      "zh-CN": {
+        name: "EDL 和 FCPXML 转 CSV",
+        description:
+          "将 CMX 3600 EDL 或 Final Cut Pro FCPXML 转为 CSV 剪辑列表，包含素材名称、源入点和出点、时间线入点和出点，以及片段时长。",
+      },
+      "zh-TW": {
+        name: "EDL 與 FCPXML 轉 CSV",
+        description:
+          "將 CMX 3600 EDL 或 Final Cut Pro FCPXML 轉成 CSV 剪輯清單，包含素材名稱、來源入點和出點、時間軸入點和出點，以及片段長度。",
+      },
+    },
+    relatedGroups: ["video-editing"],
+    relatedTools: ["timecode-calculator", "csv-editor", "video-trimmer"],
   },
   "electricity-cost-calculator": {
     slug: "electricity-cost-calculator",

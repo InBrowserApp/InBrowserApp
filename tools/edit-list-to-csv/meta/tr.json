@@ -1,0 +1,4 @@
+{
+  "name": "EDL ve FCPXML'den CSV'ye",
+  "description": "CMX 3600 EDL veya Final Cut Pro FCPXML dosyasını CSV klip listesine dönüştürün. Listede medya adları, kaynak ve zaman çizelgesindeki giriş ve çıkış noktaları ile klip süreleri yer alır."
+}

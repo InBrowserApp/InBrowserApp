@@ -16,7 +16,7 @@ import {
   framesToTimecode,
   parseFrameCount,
   timecodeToFrames,
-} from "./core/timecode"
+} from "@workspace/timecode"
 
 type Messages = typeof import("./messages/en.json")
 type Direction = "frames" | "timecode"

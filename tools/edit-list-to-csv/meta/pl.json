@@ -1,0 +1,4 @@
+{
+  "name": "EDL i FCPXML do CSV",
+  "description": "Zamień plik EDL w formacie CMX 3600 lub FCPXML z Final Cut Pro na listę klipów CSV z nazwami materiałów, punktami wejścia i wyjścia w źródle i na osi czasu oraz czasem trwania."
+}

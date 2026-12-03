@@ -1,0 +1,4 @@
+{
+  "name": "EDL en FCPXML naar CSV",
+  "description": "Zet een CMX 3600-EDL of Final Cut Pro FCPXML-bestand om in een CSV-cliplijst met medianamen, in- en uitpunten van de bron en op de tijdlijn, en de duur van elke clip."
+}

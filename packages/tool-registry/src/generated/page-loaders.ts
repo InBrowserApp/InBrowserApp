@@ -265,6 +265,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "dynamic-geometry": () => import("@tool/dynamic-geometry/page"),
   "e-invoice-viewer": () => import("@tool/e-invoice-viewer/page"),
   "ebook-text-html-export": () => import("@tool/ebook-text-html-export/page"),
+  "edit-list-to-csv": () => import("@tool/edit-list-to-csv/page"),
   "electricity-cost-calculator": () =>
     import("@tool/electricity-cost-calculator/page"),
   "email-attachment-extractor": () =>

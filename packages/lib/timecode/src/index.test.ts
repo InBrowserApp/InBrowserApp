@@ -5,7 +5,7 @@ import {
   framesToTimecode,
   parseFrameCount,
   timecodeToFrames,
-} from "./timecode"
+} from "./index"
 
 const rate = (id: string) => FRAME_RATES.find((option) => option.id === id)!
 

@@ -1,0 +1,4 @@
+{
+  "name": "Penukar EDL dan FCPXML kepada CSV",
+  "description": "Tukar fail CMX 3600 EDL atau Final Cut Pro FCPXML kepada senarai klip CSV yang mengandungi nama media, titik masuk dan keluar pada sumber dan garis masa, serta tempoh klip."
+}

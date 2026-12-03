@@ -1018,6 +1018,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ebook-text-html-export",
   },
   {
+    category: "video",
+    name: "Konverter EDL dan FCPXML ke CSV",
+    slug: "edit-list-to-csv",
+  },
+  {
     category: "finance",
     name: "Kalkulator Biaya Listrik",
     slug: "electricity-cost-calculator",

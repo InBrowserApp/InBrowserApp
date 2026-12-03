@@ -115,6 +115,8 @@ function timecodeToFrames(
   return { frames: (totalMinutes * 60 + s) * nominal + f - skippedLabels }
 }
 
+export type { FrameRate }
+
 export {
   DEFAULT_RATE,
   FRAME_RATES,

@@ -1,0 +1,4 @@
+{
+  "name": "EDL 與 FCPXML 轉 CSV",
+  "description": "將 CMX 3600 EDL 或 Final Cut Pro FCPXML 轉成 CSV 剪輯清單，包含素材名稱、來源入點和出點、時間軸入點和出點，以及片段長度。"
+}

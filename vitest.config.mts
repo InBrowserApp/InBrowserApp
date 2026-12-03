@@ -43,11 +43,18 @@ export default getViteConfig({
         "packages/lib/midi-audio/src/render.ts",
         "packages/lib/libreoffice/src/rtf/**/*.ts",
         "packages/lib/score-export/src/abc-source.ts",
+        "packages/lib/timecode/src/index.ts",
         "tools/**/*.{ts,tsx}",
       ],
       exclude: ["**/*.test.{ts,tsx}", "**/manifest.ts"],
       thresholds: {
         "packages/tool-sdk/src/**": {
+          lines: 100,
+          functions: 100,
+          branches: 100,
+          statements: 100,
+        },
+        "packages/lib/timecode/src/index.ts": {
           lines: 100,
           functions: 100,
           branches: 100,

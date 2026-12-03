@@ -1,0 +1,4 @@
+{
+  "name": "Convertir EDL et FCPXML en CSV",
+  "description": "Convertissez une EDL CMX 3600 ou un FCPXML de Final Cut Pro en liste de plans CSV avec les noms des médias, les points d’entrée et de sortie dans la source et sur la timeline, et les durées."
+}

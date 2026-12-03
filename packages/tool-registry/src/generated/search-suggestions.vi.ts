@@ -1018,6 +1018,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ebook-text-html-export",
   },
   {
+    category: "video",
+    name: "Chuyển EDL và FCPXML sang CSV",
+    slug: "edit-list-to-csv",
+  },
+  {
     category: "finance",
     name: "Công cụ tính tiền điện",
     slug: "electricity-cost-calculator",

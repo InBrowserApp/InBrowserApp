@@ -1018,6 +1018,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ebook-text-html-export",
   },
   {
+    category: "video",
+    name: "EDL ve FCPXML'den CSV'ye",
+    slug: "edit-list-to-csv",
+  },
+  {
     category: "finance",
     name: "Elektrik Maliyeti Hesaplayıcı",
     slug: "electricity-cost-calculator",

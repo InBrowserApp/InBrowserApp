@@ -1,0 +1,4 @@
+{
+  "name": "EDL・FCPXML CSV変換",
+  "description": "CMX 3600 EDL や Final Cut Pro の FCPXML を、素材名、ソースとタイムラインのイン点・アウト点、デュレーション付きのクリップリストとして CSV に変換します。"
+}
