@@ -1,0 +1,4 @@
+{
+  "name": "Controllo pacchetto DCP",
+  "description": "Esamina una cartella DCP (Digital Cinema Package) o apri un file CPL XML. Consulta il titolo del programma, la durata, i rulli e le lingue audio dichiarate. Controlla se nella cartella mancano file o se le dimensioni non corrispondono."
+}

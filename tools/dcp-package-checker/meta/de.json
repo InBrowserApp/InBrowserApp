@@ -1,0 +1,4 @@
+{
+  "name": "DCP-Paketprüfung",
+  "description": "Öffne einen Ordner mit einem Digital Cinema Package (DCP) oder eine CPL-XML-Datei. Sieh den Programmtitel, Laufzeit, Reels und angegebene Tonsprachen ein und prüfe den Ordner auf fehlende Dateien oder abweichende Dateigrößen."
+}

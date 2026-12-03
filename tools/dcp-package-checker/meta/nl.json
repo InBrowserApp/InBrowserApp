@@ -1,0 +1,4 @@
+{
+  "name": "DCP controleren",
+  "description": "Inspecteer de map van een Digital Cinema Package (DCP) of open een CPL-bestand in XML. Bekijk de titel, speelduur, reels en opgegeven audiotalen. Controleer of er in de map bestanden ontbreken of afwijkende groottes hebben."
+}

@@ -868,6 +868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dc-circuit-lab",
   },
   {
+    category: "video",
+    name: "فاحص حزم السينما الرقمية (DCP)",
+    slug: "dcp-package-checker",
+  },
+  {
     category: "device",
     name: "اختبار البكسلات الميتة",
     slug: "dead-pixel-test",

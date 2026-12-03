@@ -180,6 +180,7 @@
     "@tool/data-uri-to-file-converter": "workspace:*",
     "@tool/date-age-calculator": "workspace:*",
     "@tool/dc-circuit-lab": "workspace:*",
+    "@tool/dcp-package-checker": "workspace:*",
     "@tool/dead-pixel-test": "workspace:*",
     "@tool/delta-e-2000-calculator": "workspace:*",
     "@tool/dem-elevation-profile": "workspace:*",

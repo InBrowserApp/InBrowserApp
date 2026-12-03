@@ -868,6 +868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dc-circuit-lab",
   },
   {
+    category: "video",
+    name: "DCP 数字电影数据包检查器",
+    slug: "dcp-package-checker",
+  },
+  {
     category: "device",
     name: "屏幕坏点测试",
     slug: "dead-pixel-test",

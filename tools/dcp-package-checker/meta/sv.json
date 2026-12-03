@@ -1,0 +1,4 @@
+{
+  "name": "Kontrollera DCP-paket",
+  "description": "Granska en mapp med ett Digital Cinema Package (DCP) eller öppna en CPL-fil i XML-format. Se titel, speltid, rullar och angivna ljudspråk. Kontrollera om filer saknas eller har fel storlek."
+}
