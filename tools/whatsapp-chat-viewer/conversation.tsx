@@ -71,7 +71,7 @@ function Conversation({ lang, messages, dateOrder, keyword }: Props) {
             >
               <div className="mb-1 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5 text-xs print:text-[10pt]">
                 {message.sender && (
-                  <bdi className="min-w-0 font-semibold break-all text-teal-800 dark:text-teal-300 print:text-black">
+                  <bdi className="min-w-0 font-semibold break-all text-teal-800 dark:text-teal-300 print:text-black dark:print:text-black">
                     {message.sender}
                   </bdi>
                 )}
