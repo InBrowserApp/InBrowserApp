@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react"
-import type { ReactNode } from "react"
+import type { ReactNode, Ref } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { DocumentIconButton } from "@workspace/ui/components/tool/document-icon-button"
 import { ViewportFocusButton } from "@workspace/ui/components/tool/viewport-focus"
@@ -24,6 +24,7 @@ export function DocumentWorkspace({
   file,
   onFile,
   onFiles,
+  openButtonRef,
   accept,
   active,
   fitContent = false,
@@ -36,6 +37,7 @@ export function DocumentWorkspace({
   file: File | null
   onFile: (file: File | null) => void
   onFiles?: (files: File[]) => void
+  openButtonRef?: Ref<HTMLButtonElement>
   accept: string
   active: boolean
   fitContent?: boolean
@@ -166,7 +168,7 @@ export function DocumentWorkspace({
                 <Folder aria-hidden="true" />
               </DocumentIconButton>
             ) : (
-              <Button data-file-open onClick={chooseFile}>
+              <Button ref={openButtonRef} data-file-open onClick={chooseFile}>
                 <Folder data-icon="inline-start" aria-hidden="true" />
                 {m.open}
               </Button>

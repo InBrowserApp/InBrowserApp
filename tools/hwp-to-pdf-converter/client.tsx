@@ -33,6 +33,7 @@ export default function Client({ messages: m }: { messages: Messages }) {
   const file = files.length === 1 ? files[0]! : null
   const isBatch = files.length > 1
   const container = useRef<HTMLDivElement>(null)
+  const openButton = useRef<HTMLButtonElement>(null)
   const { state, status, error, output } = useDocument(file, container, m)
   return (
     <>
@@ -41,11 +42,12 @@ export default function Client({ messages: m }: { messages: Messages }) {
         file={file}
         onFile={(next) => select(next ? [next] : [])}
         onFiles={select}
+        openButtonRef={openButton}
         accept=".hwp,.hwpx"
         active={Boolean(file && !error)}
-        messages={m}
+        messages={isBatch ? { ...m, reader: m.batchTitle } : m}
       >
-        {error ? (
+        {file && error ? (
           <Alert variant="destructive">
             <AlertTitle>{m.error}</AlertTitle>
             <AlertDescription className="wrap-anywhere">
@@ -58,7 +60,10 @@ export default function Client({ messages: m }: { messages: Messages }) {
             key={revision}
             files={files}
             m={m}
-            onClear={() => select([])}
+            onClear={() => {
+              select([])
+              openButton.current?.focus({ preventScroll: true })
+            }}
           />
         )}
         {files.length === 0 ? (

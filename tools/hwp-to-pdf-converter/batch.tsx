@@ -13,9 +13,14 @@ import {
 import type { Messages } from "./types"
 
 type Entry = { file: File; pages: number } | { error: string }
+type Archive =
+  | { status: "converting" | "packing" | "empty" | "failed" }
+  | { status: "ready"; file: Blob }
 
 function uniqueName(source: File, used: Set<string>) {
-  const baseName = pdfName(source.name.split(/[/\\]/).pop()!).slice(0, -4)
+  const baseName = pdfName(source.name.split(/[/\\]/).pop()!)
+    .slice(0, -4)
+    .normalize("NFC")
   let name = `${baseName}.pdf`
   for (let copy = 2; used.has(name.toLowerCase()); copy++) {
     name = `${baseName} (${copy}).pdf`
@@ -35,19 +40,15 @@ export function Batch({
 }) {
   const currentConversion = useRef<AbortController>(null)
   const [entries, setEntries] = useState<Entry[]>([])
-  const [detail, setDetail] = useState("")
-  const [phase, setPhase] = useState<"converting" | "packing" | "done">(
-    "converting"
-  )
-  const [zip, setZip] = useState<Blob | null>(null)
-  const [zipFailed, setZipFailed] = useState(false)
+  const [detail, setDetail] = useState(m.reading)
+  const [archive, setArchive] = useState<Archive>({ status: "converting" })
 
   useEffect(() => {
     const session = new AbortController()
+    // Canceling conversion keeps the completed PDFs available for the ZIP.
     const conversion = new AbortController()
     currentConversion.current = conversion
     const results: Entry[] = []
-    const output: { path: string; file: File }[] = []
     const usedNames = new Set<string>()
     const append = (entry: Entry) => {
       results.push(entry)
@@ -82,7 +83,6 @@ export function Batch({
           if (conversion.signal.aborted) break
           const path = uniqueName(source, usedNames)
           const file = new File([pdf], path, { type: pdf.type })
-          output.push({ path, file })
           append({ file, pages })
         } catch (reason) {
           if (conversion.signal.aborted) break
@@ -91,16 +91,20 @@ export function Batch({
       }
 
       if (session.signal.aborted) return
-      if (output.length) {
-        setPhase("packing")
-        try {
-          const archive = await createZip(output, 0, session.signal, () => {})
-          if (!session.signal.aborted) setZip(archive)
-        } catch {
-          if (!session.signal.aborted) setZipFailed(true)
-        }
+      const output = results.flatMap((entry) =>
+        "file" in entry ? [{ path: entry.file.name, file: entry.file }] : []
+      )
+      if (!output.length) {
+        setArchive({ status: "empty" })
+        return
       }
-      if (!session.signal.aborted) setPhase("done")
+      setArchive({ status: "packing" })
+      try {
+        const file = await createZip(output, 0, session.signal, () => {})
+        if (!session.signal.aborted) setArchive({ status: "ready", file })
+      } catch {
+        if (!session.signal.aborted) setArchive({ status: "failed" })
+      }
     }
 
     void run()
@@ -110,7 +114,8 @@ export function Batch({
     }
   }, [files, m])
 
-  const working = phase === "converting"
+  const working = archive.status === "converting"
+  const pendingStatus = working ? m.batchQueued : m.batchCanceled
   const progress = m.batchProgress
     .replace("{done}", String(entries.length))
     .replace("{total}", String(files.length))
@@ -121,13 +126,13 @@ export function Batch({
         <div>
           <p className="font-medium">{m.batchTitle}</p>
           <p role="status" className="text-sm text-muted-foreground">
-            {phase === "packing" ? m.batchPacking : progress}
+            {archive.status === "packing" ? m.batchPacking : progress}
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
-          {zip && (
+          {archive.status === "ready" && (
             <DocumentDownload
-              file={zip}
+              file={archive.file}
               filename="converted-pdfs.zip"
               label={m.batchDownload}
             />
@@ -142,7 +147,7 @@ export function Batch({
           </Button>
         </div>
       </div>
-      {zipFailed && (
+      {archive.status === "failed" && (
         <p role="alert" className="text-sm text-destructive">
           {m.batchZipFailed}
         </p>
@@ -151,15 +156,11 @@ export function Batch({
         {files.map((source, index) => {
           const entry = entries[index]
           const active = working && index === entries.length
-          const status = entry
-            ? "error" in entry
-              ? entry.error
-              : m.ready.replace("{pages}", String(entry.pages))
-            : phase !== "converting"
-              ? m.batchCanceled
-              : active
-                ? detail || m.reading
-                : m.batchQueued
+          const output = entry && "file" in entry ? entry : undefined
+          const error = entry && "error" in entry ? entry.error : undefined
+          const status = output
+            ? m.ready.replace("{pages}", String(output.pages))
+            : (error ?? (active ? detail : pendingStatus))
           return (
             <li
               key={index}
@@ -167,7 +168,7 @@ export function Batch({
             >
               {active ? (
                 <Spinner className="size-4 shrink-0 text-muted-foreground" />
-              ) : entry && "error" in entry ? (
+              ) : error !== undefined ? (
                 <TriangleAlert
                   aria-hidden="true"
                   className="size-4 shrink-0 text-destructive"
@@ -186,12 +187,12 @@ export function Batch({
                   {status}
                 </p>
               </div>
-              {entry && "file" in entry && (
+              {output && (
                 <DocumentDownload
-                  file={entry.file}
-                  filename={entry.file.name}
+                  file={output.file}
+                  filename={output.file.name}
                   label={m.download}
-                  accessibleLabel={`${m.download} ${entry.file.name}`}
+                  accessibleLabel={`${m.download} ${output.file.name}`}
                   variant="outline"
                 />
               )}

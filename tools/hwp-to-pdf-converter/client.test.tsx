@@ -201,7 +201,7 @@ test("converts batches in order, keeps per-file errors, and archives unique name
   select([
     new File(["hwp"], "회의록.hwp"),
     new File(["bad"], "broken.hwp"),
-    new File(["hwpx"], "회의록.hwpx"),
+    new File(["hwpx"], "회의록.hwpx".normalize("NFD")),
     new File([], "empty.hwp"),
   ])
   await waitFor(() => expect(mock.prepare).toHaveBeenCalledTimes(1))
@@ -216,7 +216,7 @@ test("converts batches in order, keeps per-file errors, and archives unique name
   expect(mock.prepare.mock.calls.map(([file]) => file.name)).toEqual([
     "회의록.hwp",
     "broken.hwp",
-    "회의록.hwpx",
+    "회의록.hwpx".normalize("NFD"),
   ])
   expect(screen.getByText(m.invalid)).toBeTruthy()
   expect(screen.getByText(`Page 3: ${m.unsupported}`)).toBeTruthy()
@@ -229,6 +229,9 @@ test("converts batches in order, keeps per-file errors, and archives unique name
       .getAttribute("download")
   ).toBe("회의록 (2).pdf")
   fireEvent.click(screen.getByRole("button", { name: m.clear }))
+  expect(document.activeElement).toBe(
+    screen.getByRole("button", { name: m.open })
+  )
   expect(screen.queryByRole("link", { name: m.batchDownload })).toBeNull()
   expect(screen.getByText(m.drop)).toBeTruthy()
 })
@@ -260,7 +263,32 @@ test("keeps individual results if ZIP creation fails", async () => {
   select(["first.hwp", "second.hwpx"].map((name) => new File([name], name)))
   await screen.findByText(m.batchZipFailed)
   expect(
-    screen.getByRole("link", { name: `${m.download} first.pdf` })
+    await screen.findByRole("link", { name: `${m.download} first.pdf` })
   ).toBeTruthy()
   expect(screen.queryByRole("link", { name: m.batchDownload })).toBeNull()
+})
+
+test("replaces a dropped batch while its ZIP is still being built", async () => {
+  let finishZip!: (zip: Blob) => void
+  mock.zip.mockImplementationOnce(
+    () => new Promise((resolve) => (finishZip = resolve))
+  )
+  const { container } = render(<Client messages={m} />)
+  fireEvent.drop(container.querySelector("[data-tool]")!, {
+    dataTransfer: {
+      files: [new File(["data"], "a.hwp"), new File(["data"], "b.hwpx")],
+    },
+  })
+  await screen.findByText(m.batchPacking)
+  const signal = mock.zip.mock.calls[0]![2] as AbortSignal
+  upload("replacement.hwp")
+  expect(signal.aborted).toBe(true)
+  await act(async () => finishZip(new Blob(["old ZIP"])))
+  expect(
+    (await screen.findByRole("link", { name: m.download })).getAttribute(
+      "download"
+    )
+  ).toBe("replacement.pdf")
+  expect(screen.queryByRole("link", { name: m.batchDownload })).toBeNull()
+  expect(screen.queryByText("a.hwp")).toBeNull()
 })
