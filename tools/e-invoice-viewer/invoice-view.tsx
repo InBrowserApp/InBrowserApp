@@ -2,7 +2,8 @@ import type { ReactNode } from "react"
 import { Building2, ContactRound, ReceiptText } from "@workspace/ui/icons"
 import { cn } from "@workspace/ui/lib/utils"
 import { invoiceFormatters } from "./format"
-import type { Invoice, Party } from "./core/model"
+import { CopyField, PartyDetails } from "./invoice-details"
+import type { Invoice } from "./core/model"
 import type English from "./messages/en.json"
 
 type Row = readonly [label: string, value: string]
@@ -22,44 +23,6 @@ function Details({ rows, className }: { rows: Row[]; className?: string }) {
           </div>
         ))}
     </dl>
-  )
-}
-
-function PartyDetails({
-  party,
-  title,
-  vatLabel,
-  icon: Icon,
-}: {
-  party: Party
-  title: string
-  vatLabel: string
-  icon: typeof Building2
-}) {
-  return (
-    <section className="min-w-0 space-y-2 rounded-lg border bg-card p-4">
-      <h3 className="flex items-center gap-2 text-sm font-medium text-muted-foreground">
-        <Icon aria-hidden="true" className="size-4 shrink-0" />
-        {title}
-      </h3>
-      {party.name && (
-        <p dir="auto" className="font-semibold wrap-anywhere">
-          {party.name}
-        </p>
-      )}
-      <div className="space-y-0.5 text-sm text-muted-foreground">
-        {party.address.map((line, index) => (
-          <p dir="auto" key={index} className="wrap-anywhere">
-            {line}
-          </p>
-        ))}
-        {party.vatId && (
-          <p className="wrap-anywhere">
-            {vatLabel} <bdi>{party.vatId}</bdi>
-          </p>
-        )}
-      </div>
-    </section>
   )
 }
 
@@ -201,6 +164,15 @@ export function InvoiceView({
           >
             <span className="sr-only">{m.invoiceNumber} </span>
             <bdi>{invoice.number}</bdi>
+            {invoice.number && (
+              <span className="ms-2 inline-flex align-middle">
+                <CopyField
+                  label={m.invoiceNumber}
+                  value={invoice.number}
+                  messages={m}
+                />
+              </span>
+            )}
           </h2>
           <p className="text-xs text-muted-foreground">
             <bdi>{[source, invoice.currency].filter(Boolean).join(" · ")}</bdi>
@@ -214,6 +186,17 @@ export function InvoiceView({
             [m.buyerReference, invoice.buyerReference],
           ]}
         />
+        {invoice.paymentReference && (
+          <div className="flex flex-wrap items-center gap-2 text-sm">
+            <span className="text-muted-foreground">{m.paymentReference}</span>
+            <bdi className="wrap-anywhere">{invoice.paymentReference}</bdi>
+            <CopyField
+              label={m.paymentReference}
+              value={invoice.paymentReference}
+              messages={m}
+            />
+          </div>
+        )}
       </header>
       <div className="space-y-6 p-4 sm:p-6">
         <div className="grid gap-3 sm:grid-cols-2">
@@ -268,6 +251,13 @@ export function InvoiceView({
                       <dt className="text-sm font-semibold">{m.amountDue}</dt>
                       <dd className="text-xl font-semibold wrap-anywhere tabular-nums">
                         <bdi>{format.amount(totals.amountDue)}</bdi>
+                        <span className="ms-2 inline-flex align-middle">
+                          <CopyField
+                            label={m.amountDue}
+                            value={format.amount(totals.amountDue)}
+                            messages={m}
+                          />
+                        </span>
                       </dd>
                     </div>
                   </dl>

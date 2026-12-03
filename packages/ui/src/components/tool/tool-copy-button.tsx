@@ -6,7 +6,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Check, Copy } from "@workspace/ui/icons"
 
 type ToolCopyButtonProps = Readonly<{
-  value: string
+  value: string | (() => string)
   html?: string
   copyLabel: string
   copiedLabel: string
@@ -52,12 +52,16 @@ function ToolCopyButton({
     }
   }, [status])
 
+  const empty = typeof value === "string" && value.length === 0
+
   async function handleCopy() {
-    if (disabled || value.length === 0) {
+    if (disabled || empty) {
       return
     }
 
     try {
+      const text = typeof value === "function" ? value() : value
+      if (!text) return
       if (
         html &&
         typeof ClipboardItem === "function" &&
@@ -65,12 +69,12 @@ function ToolCopyButton({
       ) {
         await navigator.clipboard.write([
           new ClipboardItem({
-            "text/plain": new Blob([value], { type: "text/plain" }),
+            "text/plain": new Blob([text], { type: "text/plain" }),
             "text/html": new Blob([html], { type: "text/html" }),
           }),
         ])
       } else {
-        await navigator.clipboard.writeText(value)
+        await navigator.clipboard.writeText(text)
       }
       setStatus("copied")
     } catch {
@@ -91,7 +95,7 @@ function ToolCopyButton({
           : undefined
       }
       className={className}
-      disabled={disabled || value.length === 0}
+      disabled={disabled || empty}
       onClick={() => {
         void handleCopy()
       }}

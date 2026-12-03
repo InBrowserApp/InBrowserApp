@@ -1,4 +1,7 @@
 {
+  "copyData": "Sao chép dữ liệu",
+  "dataCopied": "Đã sao chép",
+  "dataCopyFailed": "Không thể sao chép dữ liệu. Chọn dữ liệu trong vùng kết quả hoặc tải tệp đã xuất xuống.",
   "choosePdf": "Chọn tệp PDF",
   "changePdf": "Thay tệp PDF",
   "dropPdf": "hoặc thả tệp vào đây",

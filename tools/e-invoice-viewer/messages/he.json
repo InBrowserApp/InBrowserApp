@@ -1,4 +1,8 @@
 {
+  "paymentReference": "אסמכתה לתשלום",
+  "copyTextFailed": "ההעתקה נכשלה",
+  "copyText": "העתקת טקסט",
+  "copiedText": "הועתק",
   "chooseFile": "בחירת חשבונית",
   "changeFile": "פתיחת חשבונית אחרת",
   "dropHint": "או גררו לכאן חשבונית",

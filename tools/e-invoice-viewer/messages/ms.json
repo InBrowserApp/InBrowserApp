@@ -1,4 +1,8 @@
 {
+  "paymentReference": "Rujukan pembayaran",
+  "copyTextFailed": "Gagal menyalin",
+  "copyText": "Salin teks",
+  "copiedText": "Disalin",
   "chooseFile": "Pilih invois",
   "changeFile": "Buka invois lain",
   "dropHint": "Atau lepaskan invois di sini",

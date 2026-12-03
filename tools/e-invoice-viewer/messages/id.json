@@ -1,4 +1,8 @@
 {
+  "paymentReference": "Referensi pembayaran",
+  "copyTextFailed": "Gagal menyalin",
+  "copyText": "Salin teks",
+  "copiedText": "Tersalin",
   "chooseFile": "Pilih faktur",
   "changeFile": "Buka faktur lain",
   "dropHint": "atau seret dan lepas faktur di sini",

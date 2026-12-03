@@ -1,4 +1,8 @@
 {
+  "downloadTxt": "تنزيل TXT",
+  "copyTextFailed": "تعذر النسخ",
+  "copyText": "نسخ النص",
+  "copiedText": "تم النسخ",
   "choosePdf": "اختر ملف PDF",
   "changePdf": "تغيير ملف PDF",
   "dropHint": "أفلت ملف PDF ممسوحًا ضوئيًا هنا أو اختر ملفًا من جهازك.",

@@ -1,4 +1,7 @@
 {
+  "copyReport": "Raporu kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı",
   "open": "PDF seç",
   "change": "PDF’yi değiştir",
   "drop": "Bir PDF seçin veya buraya sürükleyip bırakın",

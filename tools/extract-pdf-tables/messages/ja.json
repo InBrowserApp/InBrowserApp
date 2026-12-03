@@ -1,4 +1,7 @@
 {
+  "copyData": "データをコピー",
+  "dataCopied": "コピーしました",
+  "dataCopyFailed": "データをコピーできませんでした。出力内でデータを選択するか、エクスポートしたファイルをダウンロードしてください。",
   "choosePdf": "PDFを選択",
   "changePdf": "PDFを変更",
   "dropPdf": "またはここにドロップ",

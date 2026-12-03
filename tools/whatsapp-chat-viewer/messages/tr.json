@@ -1,4 +1,7 @@
 {
+  "copyTextFailed": "Kopyalanamadı",
+  "copyText": "Metni kopyala",
+  "copiedText": "Kopyalandı",
   "open": "Sohbet dosyasını aç",
   "drop": "Veya WhatsApp .txt ya da .zip dosyasını buraya bırak",
   "sample": "Örneği dene",

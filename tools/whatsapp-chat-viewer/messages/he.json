@@ -1,4 +1,7 @@
 {
+  "copyTextFailed": "ההעתקה נכשלה",
+  "copyText": "העתקת טקסט",
+  "copiedText": "הועתק",
   "open": "פתיחת צ׳אט שיוצא",
   "drop": "אפשר גם לגרור לכאן קובץ TXT או ZIP של WhatsApp",
   "sample": "נסו דוגמה",

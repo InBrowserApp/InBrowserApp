@@ -1,4 +1,8 @@
 {
+  "paymentReference": "Ödeme referansı",
+  "copyTextFailed": "Kopyalanamadı",
+  "copyText": "Metni kopyala",
+  "copiedText": "Kopyalandı",
   "chooseFile": "Fatura seç",
   "changeFile": "Başka bir fatura aç",
   "dropHint": "veya faturayı buraya sürükleyip bırak",

@@ -1,4 +1,8 @@
 {
+  "downloadTxt": "Ladda ner TXT",
+  "copyTextFailed": "Kopieringen misslyckades",
+  "copyText": "Kopiera text",
+  "copiedText": "Kopierad",
   "choosePdf": "Välj PDF",
   "changePdf": "Byt PDF",
   "dropHint": "Dra hit en skannad PDF-fil eller välj en från din enhet.",

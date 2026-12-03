@@ -1,4 +1,7 @@
 {
+  "copyData": "Copiar datos",
+  "dataCopied": "Copiado",
+  "dataCopyFailed": "No se pueden copiar los datos. Selecciónalos en el área de salida o descarga el archivo exportado.",
   "openFile": "Abrir archivo",
   "pasteCsv": "Pegar datos",
   "tryExample": "Probar un ejemplo",

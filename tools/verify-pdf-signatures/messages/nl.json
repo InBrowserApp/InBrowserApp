@@ -1,4 +1,7 @@
 {
+  "copyReport": "Rapport kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt",
   "open": "PDF kiezen",
   "change": "PDF vervangen",
   "drop": "Kies een PDF of sleep die hierheen",

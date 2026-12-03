@@ -1,4 +1,8 @@
 {
+  "paymentReference": "भुगतान संदर्भ",
+  "copyTextFailed": "कॉपी विफल",
+  "copyText": "टेक्स्ट copy करें",
+  "copiedText": "Copy हो गया",
   "chooseFile": "इनवॉइस चुनें",
   "changeFile": "दूसरा इनवॉइस खोलें",
   "dropHint": "या इनवॉइस यहाँ खींचकर छोड़ें",

@@ -1,4 +1,8 @@
 {
+  "paymentReference": "Payment reference",
+  "copyTextFailed": "Copy failed",
+  "copyText": "Copy text",
+  "copiedText": "Copied",
   "chooseFile": "Choose invoice",
   "changeFile": "Open another invoice",
   "dropHint": "or drop an invoice here",

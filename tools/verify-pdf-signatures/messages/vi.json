@@ -1,4 +1,7 @@
 {
+  "copyReport": "Sao chép báo cáo",
+  "copied": "Đã sao chép",
+  "copyFailed": "Sao chép thất bại",
   "open": "Chọn tệp PDF",
   "change": "Thay tệp PDF",
   "drop": "Chọn hoặc thả tệp PDF vào đây",

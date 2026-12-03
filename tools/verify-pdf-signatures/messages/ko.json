@@ -1,4 +1,7 @@
 {
+  "copyReport": "보고서 복사",
+  "copied": "복사됨",
+  "copyFailed": "복사 실패",
   "open": "PDF 선택",
   "change": "PDF 바꾸기",
   "drop": "PDF를 선택하거나 여기에 놓으세요",

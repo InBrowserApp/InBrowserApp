@@ -1,4 +1,7 @@
 {
+  "copyTextFailed": "Nie udało się skopiować",
+  "copyText": "Kopiuj tekst",
+  "copiedText": "Skopiowano",
   "open": "Otwórz wyeksportowany czat",
   "drop": "Lub przeciągnij tu plik .txt lub .zip z WhatsAppa",
   "sample": "Wypróbuj na przykładzie",

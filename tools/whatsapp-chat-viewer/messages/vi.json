@@ -1,4 +1,7 @@
 {
+  "copyTextFailed": "Sao chép thất bại",
+  "copyText": "Sao chép",
+  "copiedText": "Đã sao chép",
   "open": "Mở tệp chat đã xuất",
   "drop": "Hoặc kéo tệp .txt hay .zip từ WhatsApp vào đây",
   "sample": "Thử với đoạn chat mẫu",

@@ -1,4 +1,7 @@
 {
+  "copyReport": "Kopiera rapport",
+  "copied": "Kopierad",
+  "copyFailed": "Kopieringen misslyckades",
   "open": "Välj PDF",
   "change": "Byt PDF",
   "drop": "Välj en PDF eller släpp den här",

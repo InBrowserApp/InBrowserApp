@@ -1,4 +1,7 @@
 {
+  "copyData": "Kopier data",
+  "dataCopied": "Kopiert",
+  "dataCopyFailed": "Dataene kunne ikke kopieres. Marker dem i resultatet eller last ned den eksporterte filen.",
   "choosePdf": "Velg PDF",
   "changePdf": "Bytt PDF",
   "dropPdf": "eller slipp filen her",

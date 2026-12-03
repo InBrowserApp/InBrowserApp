@@ -1,4 +1,8 @@
 {
+  "downloadTxt": "下载 TXT",
+  "copyTextFailed": "复制失败",
+  "copyText": "复制文本",
+  "copiedText": "已复制",
   "choosePdf": "选择 PDF",
   "changePdf": "更换 PDF",
   "dropHint": "将扫描版 PDF 拖放到此处，或从设备中选择。",

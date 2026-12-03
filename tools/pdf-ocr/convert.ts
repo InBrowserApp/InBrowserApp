@@ -13,8 +13,9 @@ export type Progress =
   | { stage: "pageProgress"; page: number; total: number; fraction: number }
 
 export type Result =
-  | { status: "ready"; blob: Blob; skippedPages: boolean }
-  | { status: "alreadySearchable" | "noText" }
+  | { status: "ready"; blob: Blob; skippedPages: boolean; text: string }
+  | { status: "alreadySearchable"; text: string }
+  | { status: "noText" }
   | { status: "invalidPdf" }
   | { status: "encryptedPdf" }
 
@@ -59,6 +60,7 @@ export async function convertPdf(
       const canvas = document.createElement("canvas")
       let output: PDFDocument | undefined
       let skippedPages = false
+      const textPages: string[] = []
 
       async function readPage(page: PDFPageProxy, worker: Worker) {
         const viewport = await renderPdfScan(page, canvas, signal)
@@ -69,6 +71,7 @@ export async function convertPdf(
         )
         signal.throwIfAborted()
         if (!data.text.trim() || !data.pdf) return
+        textPages[page.pageNumber - 1] = data.text.trim()
 
         // Only parse the editable copy if there is a text layer to attach.
         output ??= await PDFDocument.load(bytes, { updateMetadata: false })
@@ -103,6 +106,12 @@ export async function convertPdf(
             signal.throwIfAborted()
             if (items.some((item) => "str" in item && item.str.trim())) {
               skippedPages = true
+              textPages[pageNumber - 1] = items
+                .flatMap((item) =>
+                  "str" in item ? item.str + (item.hasEOL ? "\n" : " ") : []
+                )
+                .join("")
+                .trim()
             } else {
               yield page
             }
@@ -137,8 +146,11 @@ export async function convertPdf(
       }
 
       signal.throwIfAborted()
+      const text = textPages.filter(Boolean).join("\n\n")
       if (!output)
-        return { status: skippedPages ? "alreadySearchable" : "noText" }
+        return skippedPages
+          ? { status: "alreadySearchable", text }
+          : { status: "noText" }
       onProgress({ stage: "saving" })
       const result = await output.save({ updateFieldAppearances: false })
       signal.throwIfAborted()
@@ -146,6 +158,7 @@ export async function convertPdf(
         status: "ready",
         blob: new Blob([new Uint8Array(result)], { type: "application/pdf" }),
         skippedPages,
+        text,
       }
     }
   ).catch((error: unknown): Result => {

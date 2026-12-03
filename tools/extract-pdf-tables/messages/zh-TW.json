@@ -1,4 +1,7 @@
 {
+  "copyData": "複製資料",
+  "dataCopied": "已複製",
+  "dataCopyFailed": "無法複製資料。請在輸出區域選取資料，或下載匯出的檔案。",
   "choosePdf": "選擇 PDF",
   "changePdf": "更換 PDF",
   "dropPdf": "或拖放到這裡",

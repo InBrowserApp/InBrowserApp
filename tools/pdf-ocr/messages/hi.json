@@ -1,4 +1,8 @@
 {
+  "downloadTxt": "TXT download करें",
+  "copyTextFailed": "कॉपी विफल",
+  "copyText": "टेक्स्ट copy करें",
+  "copiedText": "Copy हो गया",
   "choosePdf": "PDF चुनें",
   "changePdf": "PDF बदलें",
   "dropHint": "स्कैन की गई PDF यहाँ छोड़ें या अपने डिवाइस से चुनें।",

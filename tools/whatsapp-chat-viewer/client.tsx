@@ -1,10 +1,10 @@
 import { useEffect, useMemo, useRef, useState } from "react"
 import { createPortal, flushSync } from "react-dom"
 
-import { Button } from "@workspace/ui/components/ui/button"
-import { FileText, Printer, Search, Upload } from "@workspace/ui/icons"
+import { FileText, Search } from "@workspace/ui/icons"
 import { cn } from "@workspace/ui/lib/utils"
 
+import { ChatActions } from "./chat-actions"
 import { ChatControls, noFilters } from "./chat-controls"
 import type { Filters } from "./chat-controls"
 import { Conversation } from "./conversation"
@@ -198,21 +198,14 @@ function Client({ lang, messages }: Props) {
               {chat.title}
             </h2>
           </div>
-          <div className="flex w-full flex-wrap gap-2 sm:w-auto">
-            <Button
-              type="button"
-              variant="outline"
-              onClick={() => fileInput.current?.click()}
-              disabled={busy}
-            >
-              <Upload aria-hidden="true" data-icon="inline-start" />
-              {messages.replace}
-            </Button>
-            <Button type="button" onClick={print} disabled={!matched.length}>
-              <Printer aria-hidden="true" data-icon="inline-start" />
-              {messages.print}
-            </Button>
-          </div>
+          <ChatActions
+            busy={busy}
+            replace={() => fileInput.current?.click()}
+            print={print}
+            matched={matched}
+            order={order}
+            messages={messages}
+          />
         </div>
       ) : (
         <OpenPanel

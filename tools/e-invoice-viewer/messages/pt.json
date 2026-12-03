@@ -1,4 +1,8 @@
 {
+  "paymentReference": "Referência de pagamento",
+  "copyTextFailed": "Falha ao copiar",
+  "copyText": "Copiar texto",
+  "copiedText": "Copiado",
   "chooseFile": "Escolher fatura",
   "changeFile": "Abrir outra fatura",
   "dropHint": "Ou arraste a fatura até aqui",

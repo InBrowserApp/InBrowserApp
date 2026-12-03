@@ -1,4 +1,7 @@
 {
+  "copyData": "Copy data",
+  "dataCopied": "Copied",
+  "dataCopyFailed": "Unable to copy the data. Select it in the output area or download the exported file.",
   "choosePdf": "Choose PDF",
   "changePdf": "Change PDF",
   "dropPdf": "or drop it here",

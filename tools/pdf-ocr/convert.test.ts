@@ -112,7 +112,7 @@ it("keeps PDFs with existing text without loading OCR models", async () => {
   mockReader([page(1, "Searchable")])
   await expect(
     convertPdf(new File([], "scan.pdf"), options())
-  ).resolves.toEqual({ status: "alreadySearchable" })
+  ).resolves.toEqual({ status: "alreadySearchable", text: "Searchable" })
   expect(startOcr).not.toHaveBeenCalled()
 })
 

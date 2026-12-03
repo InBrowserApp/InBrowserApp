@@ -1,4 +1,7 @@
 {
+  "copyData": "Salin data",
+  "dataCopied": "Disalin",
+  "dataCopyFailed": "Data tidak dapat disalin. Pilih data dalam ruang hasil atau muat turun fail yang dieksport.",
   "image": "Imej asal",
   "chooseImage": "Pilih imej",
   "changeImage": "Tukar imej",

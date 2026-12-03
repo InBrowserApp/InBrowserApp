@@ -1,4 +1,7 @@
 {
+  "copyTextFailed": "コピーに失敗しました",
+  "copyText": "テキストをコピー",
+  "copiedText": "コピー済み",
   "open": "チャット履歴を開く",
   "drop": "または WhatsApp の .txt / .zip ファイルをここにドロップ",
   "sample": "サンプルを試す",

@@ -1,4 +1,7 @@
 {
+  "copyData": "Verileri kopyala",
+  "dataCopied": "Kopyalandı",
+  "dataCopyFailed": "Veriler kopyalanamadı. Çıktı alanında verileri seçin veya dışa aktarılan dosyayı indirin.",
   "openFile": "Dosya aç",
   "pasteCsv": "Verileri yapıştır",
   "tryExample": "Örneği dene",

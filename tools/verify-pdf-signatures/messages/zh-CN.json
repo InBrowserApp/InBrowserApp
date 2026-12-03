@@ -1,4 +1,7 @@
 {
+  "copyReport": "复制报告",
+  "copied": "已复制",
+  "copyFailed": "复制失败",
   "open": "选择 PDF",
   "change": "更换 PDF",
   "drop": "选择 PDF，或将文件拖到这里",

@@ -1,4 +1,8 @@
 {
+  "paymentReference": "مرجع الدفع",
+  "copyTextFailed": "تعذر النسخ",
+  "copyText": "نسخ النص",
+  "copiedText": "تم النسخ",
   "chooseFile": "اختيار فاتورة",
   "changeFile": "فتح فاتورة أخرى",
   "dropHint": "أو اسحب الفاتورة وأفلتها هنا",

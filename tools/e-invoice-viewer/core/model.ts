@@ -32,6 +32,7 @@ export type Invoice = {
   issueDate: string
   dueDate: string
   buyerReference: string
+  paymentReference?: string
   currency: string
   seller: Party
   buyer: Party

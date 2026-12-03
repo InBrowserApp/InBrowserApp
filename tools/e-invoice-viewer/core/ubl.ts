@@ -63,6 +63,7 @@ export function readUbl(root: Element): Invoice {
     return !taxCurrency || taxCurrency === currency
   })
   const totals = at(root, "LegalMonetaryTotal")
+  const paymentReference = text(root, "PaymentMeans", "PaymentID")
   return {
     syntax: "UBL",
     creditNote: isCreditNote || isCreditType(text(root, "InvoiceTypeCode")),
@@ -70,6 +71,7 @@ export function readUbl(root: Element): Invoice {
     issueDate: text(root, "IssueDate"),
     dueDate:
       text(root, "DueDate") || text(root, "PaymentMeans", "PaymentDueDate"),
+    ...(paymentReference ? { paymentReference } : {}),
     buyerReference: text(root, "BuyerReference"),
     currency,
     seller: readParty(root, "AccountingSupplierParty"),

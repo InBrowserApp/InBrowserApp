@@ -1,4 +1,8 @@
 {
+  "downloadTxt": "Unduh TXT",
+  "copyTextFailed": "Gagal menyalin",
+  "copyText": "Salin teks",
+  "copiedText": "Tersalin",
   "choosePdf": "Pilih PDF",
   "changePdf": "Ganti PDF",
   "dropHint": "Seret dan lepas PDF hasil pindai di sini, atau pilih file dari perangkat Anda.",

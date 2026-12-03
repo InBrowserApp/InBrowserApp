@@ -1,4 +1,7 @@
 {
+  "copyData": "Kopiuj dane",
+  "dataCopied": "Skopiowano",
+  "dataCopyFailed": "Nie można skopiować danych. Zaznacz je w obszarze wyniku lub pobierz wyeksportowany plik.",
   "choosePdf": "Wybierz PDF",
   "changePdf": "Zmień PDF",
   "dropPdf": "lub upuść plik tutaj",

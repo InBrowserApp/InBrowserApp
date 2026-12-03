@@ -1,4 +1,8 @@
 {
+  "paymentReference": "Betalingsreferanse",
+  "copyTextFailed": "Kopiering mislyktes",
+  "copyText": "Kopier tekst",
+  "copiedText": "Kopiert",
   "chooseFile": "Velg faktura",
   "changeFile": "Åpne en annen faktura",
   "dropHint": "eller slipp en faktura her",

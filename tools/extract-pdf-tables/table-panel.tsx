@@ -1,3 +1,4 @@
+import { CopyTableButton } from "@workspace/ui/components/tool/copy-table-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import {
   Card,
@@ -72,6 +73,7 @@ export function TablePanel({
               </table>
             </div>
             <div className="flex flex-wrap gap-2">
+              <CopyTableButton rows={() => rows} messages={messages} />
               {downloads.map(({ format, label, variant }) => (
                 <Button
                   key={format}

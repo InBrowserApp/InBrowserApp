@@ -1,4 +1,7 @@
 {
+  "copyData": "Copiar dados",
+  "dataCopied": "Copiado",
+  "dataCopyFailed": "Não foi possível copiar os dados. Selecione-os no resultado ou baixe o arquivo exportado.",
   "choosePdf": "Escolher PDF",
   "changePdf": "Trocar PDF",
   "dropPdf": "ou arraste para cá",

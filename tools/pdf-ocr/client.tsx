@@ -5,22 +5,16 @@ import { OcrLanguagePicker } from "@workspace/ui/components/tool/ocr-language-pi
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Card, CardContent } from "@workspace/ui/components/ui/card"
-import {
-  BadgeCheck,
-  Download,
-  FileText,
-  ScanText,
-  Lock,
-} from "@workspace/ui/icons"
+import { FileText, ScanText, Lock } from "@workspace/ui/icons"
 import { cn } from "@workspace/ui/lib/utils"
 
-import type { Progress, Result } from "./convert"
+import { OcrResult, type DownloadResult } from "./result"
+import type { Progress } from "./convert"
 import type englishMessages from "./messages/en.json"
 
 export type Messages = typeof englishMessages
 type Props = { lang: string; messages: Messages }
 type ErrorMessage = "invalidPdf" | "encryptedPdf" | "failed"
-type DownloadResult = Exclude<Result, { status: "invalidPdf" | "encryptedPdf" }>
 
 export default function PdfOcr({ lang, messages: m }: Props) {
   const picker = useRef<HTMLInputElement>(null)
@@ -268,42 +262,12 @@ export default function PdfOcr({ lang, messages: m }: Props) {
         )}
 
         {file && result && downloadUrl && (
-          <Card>
-            <CardContent className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-              <div className="flex min-w-0 flex-1 items-start gap-3">
-                {result.status === "ready" && (
-                  <BadgeCheck
-                    className="mt-0.5 size-5 shrink-0 text-primary"
-                    aria-hidden="true"
-                  />
-                )}
-                <div className="space-y-1">
-                  <p className="font-medium">{m[result.status]}</p>
-                  {result.status === "ready" && (
-                    <p className="text-sm text-muted-foreground">
-                      {m.readyHint} {result.skippedPages && m.skippedHint}
-                    </p>
-                  )}
-                </div>
-              </div>
-              <Button
-                asChild
-                className="h-auto min-h-10 w-full max-w-full py-2 whitespace-normal sm:w-auto sm:shrink-0"
-              >
-                <a
-                  href={downloadUrl}
-                  download={
-                    result.status === "ready"
-                      ? `${file.name.replace(/\.pdf$/i, "")}-searchable.pdf`
-                      : file.name
-                  }
-                >
-                  <Download aria-hidden="true" />
-                  {result.status === "ready" ? m.download : m.downloadOriginal}
-                </a>
-              </Button>
-            </CardContent>
-          </Card>
+          <OcrResult
+            file={file}
+            result={result}
+            downloadUrl={downloadUrl}
+            messages={m}
+          />
         )}
       </div>
     </div>
