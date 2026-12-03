@@ -47290,6 +47290,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "nifti-viewer",
+    language: "ar",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "de",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "en",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "es",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "fr",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "he",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "hi",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "id",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "it",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "ja",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "ko",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "ms",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "nl",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "no",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "pl",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "pt",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "ru",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "sv",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "th",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "tr",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "vi",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "nmea-to-gpx-converter",
     language: "ar",
   },

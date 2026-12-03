@@ -1,0 +1,4 @@
+{
+  "name": "Przeglądarka NIfTI",
+  "description": "Otwieraj woluminy NIfTI-1 i NIfTI-2 w plikach .nii i .nii.gz w przeglądarce. Przeglądaj przekroje osiowe, czołowe i strzałkowe oraz sprawdzaj wymiary i odstępy między wokselami."
+}

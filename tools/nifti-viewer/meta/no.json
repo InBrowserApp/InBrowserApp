@@ -1,0 +1,4 @@
+{
+  "name": "NIfTI-viser",
+  "description": "Åpne NIfTI-1- og NIfTI-2-volumer i .nii- eller .nii.gz-format i nettleseren. Bla gjennom aksiale, koronale og sagittale snitt, og se dimensjoner og vokselavstand."
+}

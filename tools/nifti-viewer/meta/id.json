@@ -1,0 +1,4 @@
+{
+  "name": "Penampil NIfTI",
+  "description": "Buka volume NIfTI-1 dan NIfTI-2 .nii dan .nii.gz di browser. Telusuri irisan aksial, koronal, dan sagital serta periksa dimensi dan jarak antarvoksel."
+}

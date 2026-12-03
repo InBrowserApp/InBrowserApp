@@ -1,0 +1,4 @@
+{
+  "name": "NIfTI-visare",
+  "description": "Öppna NIfTI-1- och NIfTI-2-volymer i .nii- och .nii.gz-filer i webbläsaren. Bläddra bland axiala, koronala och sagittala snitt och kontrollera dimensioner och voxelavstånd."
+}

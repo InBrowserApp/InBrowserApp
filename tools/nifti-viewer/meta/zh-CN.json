@@ -1,0 +1,4 @@
+{
+  "name": "NIfTI 查看器",
+  "description": "在浏览器中打开 NIfTI-1 和 NIfTI-2 的 .nii 与 .nii.gz 三维数据。浏览轴位、冠状位和矢状位切片，查看维度和体素间距。"
+}
