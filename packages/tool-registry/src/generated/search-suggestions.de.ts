@@ -2559,6 +2559,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF-Beschnitt und Endformat prüfen",
+    slug: "pdf-bleed-checker",
+  },
+  {
+    category: "pdf",
     name: "PDF-Broschüre und Seiten pro Blatt",
     slug: "pdf-booklet-pages-per-sheet",
   },

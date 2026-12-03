@@ -2559,6 +2559,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "ตรวจระยะตัดตกและขนาดงานพิมพ์ PDF",
+    slug: "pdf-bleed-checker",
+  },
+  {
+    category: "pdf",
     name: "ทำ PDF เป็นหนังสือเล่มเล็กและจัดหลายหน้าต่อแผ่น",
     slug: "pdf-booklet-pages-per-sheet",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Verifica abbondanza e formato finito del PDF",
+  "description": "Controlla formato finito, TrimBox, BleedBox e abbondanza su ogni lato del PDF. Trova le pagine da rivedere prima della stampa, direttamente nel browser."
+}

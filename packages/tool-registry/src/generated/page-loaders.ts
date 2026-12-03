@@ -641,6 +641,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "password-strength-checker": () =>
     import("@tool/password-strength-checker/page"),
   "pbkdf2-key-derivation": () => import("@tool/pbkdf2-key-derivation/page"),
+  "pdf-bleed-checker": () => import("@tool/pdf-bleed-checker/page"),
   "pdf-booklet-pages-per-sheet": () =>
     import("@tool/pdf-booklet-pages-per-sheet/page"),
   "pdf-bookmark-editor": () => import("@tool/pdf-bookmark-editor/page"),

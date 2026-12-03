@@ -2559,6 +2559,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Semak Bleed dan Saiz Siap PDF",
+    slug: "pdf-bleed-checker",
+  },
+  {
+    category: "pdf",
     name: "Buku Kecil PDF dan Halaman Setiap Helaian",
     slug: "pdf-booklet-pages-per-sheet",
   },

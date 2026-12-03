@@ -2559,6 +2559,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Vérifier le fond perdu et le format fini d’un PDF",
+    slug: "pdf-bleed-checker",
+  },
+  {
+    category: "pdf",
     name: "Livret PDF et pages par feuille",
     slug: "pdf-booklet-pages-per-sheet",
   },

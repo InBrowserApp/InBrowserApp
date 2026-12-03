@@ -47014,6 +47014,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pdf-bleed-checker",
+    language: "ar",
+  },
+  {
+    slug: "pdf-bleed-checker",
+    language: "de",
+  },
+  {
+    slug: "pdf-bleed-checker",
+    language: "en",
+  },
+  {
+    slug: "pdf-bleed-checker",
+    language: "es",
+  },
+  {
+    slug: "pdf-bleed-checker",
+    language: "fr",
+  },
+  {
+    slug: "pdf-bleed-checker",
+    language: "he",
+  },
+  {
+    slug: "pdf-bleed-checker",
+    language: "hi",
+  },
+  {
+    slug: "pdf-bleed-checker",
+    language: "id",
+  },
+  {
+    slug: "pdf-bleed-checker",
+    language: "it",
+  },
+  {
+    slug: "pdf-bleed-checker",
+    language: "ja",
+  },
+  {
+    slug: "pdf-bleed-checker",
+    language: "ko",
+  },
+  {
+    slug: "pdf-bleed-checker",
+    language: "ms",
+  },
+  {
+    slug: "pdf-bleed-checker",
+    language: "nl",
+  },
+  {
+    slug: "pdf-bleed-checker",
+    language: "no",
+  },
+  {
+    slug: "pdf-bleed-checker",
+    language: "pl",
+  },
+  {
+    slug: "pdf-bleed-checker",
+    language: "pt",
+  },
+  {
+    slug: "pdf-bleed-checker",
+    language: "ru",
+  },
+  {
+    slug: "pdf-bleed-checker",
+    language: "sv",
+  },
+  {
+    slug: "pdf-bleed-checker",
+    language: "th",
+  },
+  {
+    slug: "pdf-bleed-checker",
+    language: "tr",
+  },
+  {
+    slug: "pdf-bleed-checker",
+    language: "vi",
+  },
+  {
+    slug: "pdf-bleed-checker",
+    language: "zh-CN",
+  },
+  {
+    slug: "pdf-bleed-checker",
+    language: "zh-TW",
+  },
+  {
     slug: "pdf-booklet-pages-per-sheet",
     language: "ar",
   },

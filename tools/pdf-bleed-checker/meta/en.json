@@ -1,0 +1,4 @@
+{
+  "name": "PDF Bleed and Trim Checker",
+  "description": "Check finished page sizes, TrimBox, BleedBox, and bleed on every side of a PDF. Find inconsistent pages before printing. Runs in your browser."
+}

@@ -2559,6 +2559,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Kontroller utfall og nettoformat i PDF",
+    slug: "pdf-bleed-checker",
+  },
+  {
+    category: "pdf",
     name: "PDF-hefte og sider per ark",
     slug: "pdf-booklet-pages-per-sheet",
   },
