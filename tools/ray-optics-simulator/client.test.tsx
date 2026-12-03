@@ -220,3 +220,98 @@ test("loads classroom and blank examples and offers both standalone download for
   click(m.undo)
   expect(parts(m.mirror)).toHaveLength(1)
 })
+
+test("keeps the scene, settings, menus, and undo history in the fullscreen fallback", async () => {
+  click(m.converging)
+  click(m.grid)
+  const lens = parts(m.converging)[1]!
+
+  click(m.fullscreen)
+  const editor = container.querySelector('[role="dialog"]')!
+  expect(editor.contains(board)).toBe(true)
+  expect(document.body.style.overflow).toBe("hidden")
+  expect(document.activeElement).toBe(button(m.exitFullscreen))
+
+  const lastAction = button(m.remove)
+  act(() => lastAction.focus())
+  key(lastAction, "Tab", { cancelable: true })
+  expect(document.activeElement).toBe(button(m.examples))
+  key(button(m.examples), "Tab", { shiftKey: true, cancelable: true })
+  expect(document.activeElement).toBe(lastAction)
+
+  key(button(m.download), "Enter")
+  const item = editor.querySelector('[role="menuitem"]')!
+  expect(item).not.toBeNull()
+  key(item, "Escape", { cancelable: true })
+  expect(button(m.exitFullscreen)).toBeDefined()
+  await menu(m.download, m.downloadSvg)
+  expect(downloadBlob).toHaveBeenCalledOnce()
+
+  key(button(m.exitFullscreen), "Escape")
+  expect(container.querySelector('[role="dialog"]')).toBeNull()
+  expect(document.body.style.overflow).toBe("")
+  expect(document.activeElement).toBe(button(m.fullscreen))
+  expect(parts(m.converging)[1]).toBe(lens)
+  expect(board.querySelector("pattern")).toBeNull()
+  click(m.undo)
+  expect(parts(m.converging)).toHaveLength(1)
+})
+
+test("uses native fullscreen when supported and follows browser exits", async () => {
+  const editor = container.firstElementChild!
+  let fullscreenElement: Element | null = null
+  function change(element: Element | null) {
+    fullscreenElement = element
+    document.dispatchEvent(new Event("fullscreenchange"))
+  }
+  Object.defineProperty(document, "fullscreenElement", {
+    configurable: true,
+    get: () => fullscreenElement,
+  })
+  Object.defineProperty(document, "exitFullscreen", {
+    configurable: true,
+    value: vi.fn(async () => change(null)),
+  })
+  const requestFullscreen = vi.fn(async () => change(editor))
+  Object.defineProperty(editor, "requestFullscreen", {
+    value: requestFullscreen,
+  })
+  try {
+    await act(async () => button(m.fullscreen).click())
+    expect(document.fullscreenElement).toBe(editor)
+    expect(button(m.exitFullscreen)).toBeDefined()
+    expect(document.body.style.overflow).toBe("")
+    await menu(m.examples, m.reflect)
+    expect(parts(m.mirror)).toHaveLength(1)
+    act(() => change(null))
+    expect(button(m.fullscreen)).toBeDefined()
+    expect(parts(m.mirror)).toHaveLength(1)
+    await act(async () => button(m.fullscreen).click())
+    await act(async () => button(m.exitFullscreen).click())
+    expect(document.exitFullscreen).toHaveBeenCalledOnce()
+    expect(container.querySelector('[role="dialog"]')).toBeNull()
+
+    let finish!: () => void
+    requestFullscreen.mockImplementationOnce(
+      () =>
+        new Promise<void>((resolve) => {
+          finish = () => {
+            change(editor)
+            resolve()
+          }
+        })
+    )
+    click(m.fullscreen)
+    expect(document.fullscreenElement).toBeNull()
+    expect(button(m.exitFullscreen)).toBeDefined()
+    click(m.exitFullscreen)
+    expect(document.body.style.overflow).toBe("")
+    await act(async () => finish())
+    expect(document.fullscreenElement).toBeNull()
+    expect(document.exitFullscreen).toHaveBeenCalledTimes(2)
+    expect(button(m.fullscreen)).toBeDefined()
+  } finally {
+    Reflect.deleteProperty(document, "fullscreenElement")
+    Reflect.deleteProperty(document, "exitFullscreen")
+  }
+})

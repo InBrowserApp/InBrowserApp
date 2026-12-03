@@ -80,6 +80,7 @@ export function Board({
   onRemove,
 }: Props) {
   const grid = useId()
+  const paper = useId()
   const drag = useRef<Drag | null>(null)
   const [preview, setPreview] = useState<Part | null>(null)
   const visible = preview
@@ -162,70 +163,70 @@ export function Board({
       onLostPointerCapture={cancel}
     >
       <rect width={width} height={height} fill="#fff" />
+      <defs>
+        <clipPath id={paper}>
+          <rect width={width} height={height} />
+        </clipPath>
+        {showGrid && (
+          <pattern
+            id={grid}
+            width="20"
+            height="20"
+            patternUnits="userSpaceOnUse"
+          >
+            <path d="M0 20V0H20" fill="none" stroke="#dfe7ee" strokeWidth="1" />
+          </pattern>
+        )}
+      </defs>
       {showGrid && (
-        <>
-          <defs>
-            <pattern
-              id={grid}
-              width="20"
-              height="20"
-              patternUnits="userSpaceOnUse"
-            >
-              <path
-                d="M0 20V0H20"
-                fill="none"
-                stroke="#dfe7ee"
-                strokeWidth="1"
-              />
-            </pattern>
-          </defs>
-          <rect width={width} height={height} fill={`url(#${grid})`} />
-        </>
+        <rect width={width} height={height} fill={`url(#${grid})`} />
       )}
-      <RayDrawing scene={visible} showGuides={showGuides} />
-      {visible.map((item) => (
-        <g
-          key={item.id}
-          transform={`translate(${item.x} ${item.y}) rotate(${-item.angle})`}
-          role="button"
-          tabIndex={0}
-          aria-label={messages[item.kind]}
-          aria-pressed={item.id === selected}
-          className="group/part cursor-grab outline-none active:cursor-grabbing"
-          onFocus={() => onSelect(item.id)}
-          onPointerDown={(event) => start(event, item)}
-          onKeyDown={(event) => press(event, item)}
-        >
-          <g data-editor="">
-            <rect
-              x="-19"
-              y={-Math.max(22, item.size / 2 + 6)}
-              width="38"
-              height={Math.max(44, item.size + 12)}
-              rx="8"
-              fill="transparent"
-              stroke="transparent"
-              strokeWidth="8"
-              vectorEffect="non-scaling-stroke"
-            />
-            <circle
-              r="17"
-              stroke="#2563eb"
-              strokeWidth="1.6"
-              strokeDasharray="3 3"
-              fill="#dbeafe"
-              fillOpacity=".6"
-              className={
-                item.id === selected
-                  ? ""
-                  : "opacity-0 group-focus-visible/part:opacity-100"
-              }
-              pointerEvents="none"
-            />
+      <g clipPath={`url(#${paper})`}>
+        <RayDrawing scene={visible} showGuides={showGuides} />
+        {visible.map((item) => (
+          <g
+            key={item.id}
+            transform={`translate(${item.x} ${item.y}) rotate(${-item.angle})`}
+            role="button"
+            tabIndex={0}
+            aria-label={messages[item.kind]}
+            aria-pressed={item.id === selected}
+            className="group/part cursor-grab outline-none active:cursor-grabbing"
+            onFocus={() => onSelect(item.id)}
+            onPointerDown={(event) => start(event, item)}
+            onKeyDown={(event) => press(event, item)}
+          >
+            <g data-editor="">
+              <rect
+                x="-19"
+                y={-Math.max(22, item.size / 2 + 6)}
+                width="38"
+                height={Math.max(44, item.size + 12)}
+                rx="8"
+                fill="transparent"
+                stroke="transparent"
+                strokeWidth="8"
+                vectorEffect="non-scaling-stroke"
+              />
+              <circle
+                r="17"
+                stroke="#2563eb"
+                strokeWidth="1.6"
+                strokeDasharray="3 3"
+                fill="#dbeafe"
+                fillOpacity=".6"
+                className={
+                  item.id === selected
+                    ? ""
+                    : "opacity-0 group-focus-visible/part:opacity-100"
+                }
+                pointerEvents="none"
+              />
+            </g>
+            <PartMark kind={item.kind} size={item.size} />
           </g>
-          <PartMark kind={item.kind} size={item.size} />
-        </g>
-      ))}
+        ))}
+      </g>
     </svg>
   )
 }

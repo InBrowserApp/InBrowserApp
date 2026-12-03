@@ -15,6 +15,8 @@
   "blank": "Lienzo en blanco",
   "undo": "Deshacer",
   "redo": "Rehacer",
+  "fullscreen": "Pantalla completa",
+  "exitFullscreen": "Salir de pantalla completa",
   "download": "Descargar",
   "downloadPng": "Imagen PNG",
   "downloadSvg": "Imagen vectorial SVG",

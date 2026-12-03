@@ -1,23 +1,10 @@
 import { useReducer, useRef, useState, type KeyboardEvent } from "react"
 
 import { Button } from "@workspace/ui/components/ui/button"
-import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuItem,
-  DropdownMenuTrigger,
-} from "@workspace/ui/components/ui/dropdown-menu"
-import {
-  ChevronDown,
-  Download,
-  DraftingCompass,
-  FlaskConical,
-  Grid2X2,
-  Redo2,
-  Undo2,
-} from "@workspace/ui/icons"
+import { DraftingCompass, Grid2X2 } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { exportPng } from "@workspace/ui/lib/svg-to-png"
+import { cn } from "@workspace/ui/lib/utils"
 
 import { Board } from "./board"
 import { Inspector } from "./controls"
@@ -32,6 +19,8 @@ import {
   type Scene,
 } from "./core/scene"
 import { PaletteIcon } from "./drawing"
+import { Toolbar } from "./toolbar"
+import { useEditorFullscreen } from "./use-editor-fullscreen"
 import type Messages from "./messages/en.json"
 
 type History = { past: Scene[]; present: Scene; future: Scene[] }
@@ -67,8 +56,6 @@ function updateHistory(history: History, action: Action): History {
   }
 }
 
-const presets = ["focus", "reflect", "spread", "relay", "blank"] as const
-
 function svgBlob(board: SVGSVGElement) {
   const image = board.cloneNode(true) as SVGSVGElement
   image.querySelectorAll("[data-editor]").forEach((element) => element.remove())
@@ -90,6 +77,7 @@ export default function Client({ messages: m }: { messages: typeof Messages }) {
   const [showGuides, setShowGuides] = useState(true)
   const [downloadError, setDownloadError] = useState(false)
   const board = useRef<SVGSVGElement>(null)
+  const fullscreen = useEditorFullscreen()
   const scene = history.present
   const item = scene.find((entry) => entry.id === selected)
 
@@ -117,13 +105,17 @@ export default function Client({ messages: m }: { messages: typeof Messages }) {
     board.current?.focus({ preventScroll: true })
   }
 
-  function load(key: (typeof presets)[number]) {
+  function load(key: keyof typeof examples) {
     const example = examples[key]
     if (scene !== example) edit(() => example)
     select(example[1]?.id ?? null)
   }
 
   function shortcut(event: KeyboardEvent<HTMLDivElement>) {
+    if (fullscreen.active && event.key === "Tab") {
+      fullscreen.wrapTab(event)
+      return
+    }
     if (!(event.metaKey || event.ctrlKey) || event.altKey) return
     if (
       event.target instanceof HTMLInputElement ||
@@ -156,87 +148,68 @@ export default function Client({ messages: m }: { messages: typeof Messages }) {
 
   return (
     <div
+      ref={fullscreen.ref}
       role="group"
-      className="overflow-hidden rounded-xl border bg-background"
+      {...(fullscreen.active && {
+        role: "dialog",
+        "aria-modal": true,
+        "aria-label": m.diagram,
+      })}
+      className={cn(
+        "bg-background",
+        fullscreen.active
+          ? "flex h-dvh w-full flex-col overflow-y-auto overscroll-contain"
+          : "overflow-hidden rounded-xl border",
+        fullscreen.fallback && "fixed inset-0 z-50"
+      )}
       onKeyDown={shortcut}
+      onBlur={fullscreen.keepFocus}
     >
-      <div className="flex flex-wrap items-center justify-between gap-2 border-b px-3 py-2.5 sm:px-4">
-        <div className="flex flex-wrap items-center gap-1.5">
-          <DropdownMenu>
-            <DropdownMenuTrigger asChild>
-              <Button type="button" variant="outline" size="lg">
-                <FlaskConical aria-hidden="true" data-icon="inline-start" />
-                {m.examples}
-                <ChevronDown aria-hidden="true" data-icon="inline-end" />
-              </Button>
-            </DropdownMenuTrigger>
-            <DropdownMenuContent align="start">
-              {presets.map((key) => (
-                <DropdownMenuItem key={key} onSelect={() => load(key)}>
-                  {m[key]}
-                </DropdownMenuItem>
-              ))}
-            </DropdownMenuContent>
-          </DropdownMenu>
-          <Button
-            type="button"
-            variant="ghost"
-            size="icon-lg"
-            title={m.undo}
-            aria-label={m.undo}
-            disabled={!history.past.length}
-            onClick={() => dispatch({ type: "undo" })}
-          >
-            <Undo2 className="rtl:-scale-x-100" aria-hidden="true" />
-          </Button>
-          <Button
-            type="button"
-            variant="ghost"
-            size="icon-lg"
-            title={m.redo}
-            aria-label={m.redo}
-            disabled={!history.future.length}
-            onClick={() => dispatch({ type: "redo" })}
-          >
-            <Redo2 className="rtl:-scale-x-100" aria-hidden="true" />
-          </Button>
-        </div>
-        <DropdownMenu>
-          <DropdownMenuTrigger asChild>
-            <Button type="button" size="lg" disabled={!scene.length}>
-              <Download aria-hidden="true" data-icon="inline-start" />
-              {m.download}
-              <ChevronDown aria-hidden="true" data-icon="inline-end" />
-            </Button>
-          </DropdownMenuTrigger>
-          <DropdownMenuContent align="end">
-            <DropdownMenuItem onSelect={() => void download("png")}>
-              {m.downloadPng}
-            </DropdownMenuItem>
-            <DropdownMenuItem onSelect={() => void download("svg")}>
-              {m.downloadSvg}
-            </DropdownMenuItem>
-          </DropdownMenuContent>
-        </DropdownMenu>
-      </div>
+      <Toolbar
+        messages={m}
+        canUndo={history.past.length > 0}
+        canRedo={history.future.length > 0}
+        canDownload={scene.length > 0}
+        expanded={fullscreen.active}
+        menuContainer={
+          fullscreen.active ? (fullscreen.ref.current ?? undefined) : undefined
+        }
+        fullscreenButton={fullscreen.button}
+        onFullscreen={fullscreen.toggle}
+        onUndo={() => dispatch({ type: "undo" })}
+        onRedo={() => dispatch({ type: "redo" })}
+        onLoad={load}
+        onDownload={download}
+      />
       {downloadError && (
-        <p role="alert" className="border-b px-4 py-2 text-sm text-destructive">
+        <p
+          role="alert"
+          className="shrink-0 border-b px-4 py-2 text-sm text-destructive"
+        >
           {m.downloadError}
         </p>
       )}
-      <div className="border-b px-3 py-3 sm:px-4">
+      <div className="shrink-0 border-b px-3 py-3 sm:px-4">
         <p className="mb-2 text-sm font-medium">{m.components}</p>
         <div
           role="group"
           aria-label={m.components}
-          className="grid grid-cols-3 gap-1.5 min-[390px]:grid-cols-4 md:grid-cols-7"
+          className={cn(
+            "grid grid-cols-3 gap-1.5 min-[390px]:grid-cols-4 md:grid-cols-7",
+            fullscreen.active && "sm:grid-cols-7"
+          )}
         >
           {kinds.map((kind) => (
             <Button
               key={kind}
               type="button"
               variant="outline"
-              className="h-auto min-h-12 min-w-0 flex-col gap-1 px-1.5 py-1.5 text-center text-xs leading-tight break-words whitespace-normal sm:flex-row sm:gap-1.5 sm:text-start"
+              className={cn(
+                "h-auto min-h-12 min-w-0 flex-col gap-1 px-1.5 py-1.5 text-center text-xs leading-tight break-words whitespace-normal",
+                fullscreen.active
+                  ? "lg:flex-row lg:gap-1.5 lg:text-start"
+                  : "sm:flex-row sm:gap-1.5 sm:text-start"
+              )}
               onClick={() => add(kind)}
             >
               <PaletteIcon kind={kind} />
@@ -247,8 +220,20 @@ export default function Client({ messages: m }: { messages: typeof Messages }) {
           ))}
         </div>
       </div>
-      <div className="grid lg:grid-cols-[minmax(0,1fr)_15rem]">
-        <div className="min-w-0">
+      <div
+        className={cn(
+          "grid",
+          fullscreen.active
+            ? "flex-1 sm:min-h-0 sm:grid-cols-[minmax(0,1fr)_14rem] sm:grid-rows-[minmax(0,1fr)]"
+            : "lg:grid-cols-[minmax(0,1fr)_15rem]"
+        )}
+      >
+        <div
+          className={cn(
+            "min-w-0",
+            fullscreen.active && "flex min-h-0 flex-col"
+          )}
+        >
           <div className="flex flex-wrap items-center justify-between gap-1 border-b px-3 py-1.5 sm:px-4">
             <p className="text-sm font-semibold">{m.diagram}</p>
             <div className="flex flex-wrap gap-1">
@@ -274,7 +259,13 @@ export default function Client({ messages: m }: { messages: typeof Messages }) {
               </Button>
             </div>
           </div>
-          <div className="relative">
+          <div
+            className={cn(
+              "relative",
+              fullscreen.active &&
+                "sm:min-h-32 sm:flex-1 sm:[&>svg]:absolute sm:[&>svg]:inset-0 sm:[&>svg]:size-full"
+            )}
+          >
             <Board
               board={board}
               scene={scene}
@@ -299,6 +290,7 @@ export default function Client({ messages: m }: { messages: typeof Messages }) {
           </p>
         </div>
         <Inspector
+          expanded={fullscreen.active}
           scene={scene}
           item={item}
           messages={m}

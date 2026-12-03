@@ -15,6 +15,8 @@
   "blank": "Kanvas kosong",
   "undo": "Buat asal",
   "redo": "Buat semula",
+  "fullscreen": "Skrin penuh",
+  "exitFullscreen": "Keluar daripada skrin penuh",
   "download": "Muat turun",
   "downloadPng": "Imej PNG",
   "downloadSvg": "Imej vektor SVG",

@@ -15,6 +15,8 @@
   "blank": "משטח שרטוט ריק",
   "undo": "ביטול פעולה",
   "redo": "ביצוע מחדש",
+  "fullscreen": "מסך מלא",
+  "exitFullscreen": "יציאה ממסך מלא",
   "download": "הורדה",
   "downloadPng": "תמונת PNG",
   "downloadSvg": "תמונה וקטורית SVG",

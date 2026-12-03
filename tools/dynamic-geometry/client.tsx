@@ -12,12 +12,12 @@ import { SketchFileControls } from "./sketch-file-controls"
 import { pathDomain } from "./sampled-paths"
 import { EditBar, ToolPicker, type Messages } from "./toolbar"
 import { useAnimation } from "./use-animation"
-import { useFullscreen } from "./use-fullscreen"
 import { useInteraction } from "./use-interaction"
 import { useSketch } from "./use-sketch"
 import { useTools } from "./use-tools"
 import { useViewport } from "./use-viewport"
 import { initialView, viewBounds } from "./viewport"
+import { useFullscreen } from "@workspace/ui/lib/use-fullscreen"
 
 export default function GeometryClient({
   messages,

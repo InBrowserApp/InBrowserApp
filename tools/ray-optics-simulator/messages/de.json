@@ -15,6 +15,8 @@
   "blank": "Leere Zeichenfläche",
   "undo": "Rückgängig",
   "redo": "Wiederholen",
+  "fullscreen": "Vollbild",
+  "exitFullscreen": "Vollbild beenden",
   "download": "Herunterladen",
   "downloadPng": "PNG-Bild",
   "downloadSvg": "SVG-Vektorgrafik",
