@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "APNG Sıkıştırma ve LINE Çıkartma Kontrolü",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "APNG Oluşturucu",
     slug: "apng-maker",
   },

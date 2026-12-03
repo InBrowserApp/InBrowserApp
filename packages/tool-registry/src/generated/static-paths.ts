@@ -2486,6 +2486,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "apng-compressor",
+    language: "ar",
+  },
+  {
+    slug: "apng-compressor",
+    language: "de",
+  },
+  {
+    slug: "apng-compressor",
+    language: "en",
+  },
+  {
+    slug: "apng-compressor",
+    language: "es",
+  },
+  {
+    slug: "apng-compressor",
+    language: "fr",
+  },
+  {
+    slug: "apng-compressor",
+    language: "he",
+  },
+  {
+    slug: "apng-compressor",
+    language: "hi",
+  },
+  {
+    slug: "apng-compressor",
+    language: "id",
+  },
+  {
+    slug: "apng-compressor",
+    language: "it",
+  },
+  {
+    slug: "apng-compressor",
+    language: "ja",
+  },
+  {
+    slug: "apng-compressor",
+    language: "ko",
+  },
+  {
+    slug: "apng-compressor",
+    language: "ms",
+  },
+  {
+    slug: "apng-compressor",
+    language: "nl",
+  },
+  {
+    slug: "apng-compressor",
+    language: "no",
+  },
+  {
+    slug: "apng-compressor",
+    language: "pl",
+  },
+  {
+    slug: "apng-compressor",
+    language: "pt",
+  },
+  {
+    slug: "apng-compressor",
+    language: "ru",
+  },
+  {
+    slug: "apng-compressor",
+    language: "sv",
+  },
+  {
+    slug: "apng-compressor",
+    language: "th",
+  },
+  {
+    slug: "apng-compressor",
+    language: "tr",
+  },
+  {
+    slug: "apng-compressor",
+    language: "vi",
+  },
+  {
+    slug: "apng-compressor",
+    language: "zh-CN",
+  },
+  {
+    slug: "apng-compressor",
+    language: "zh-TW",
+  },
+  {
     slug: "apng-maker",
     language: "ar",
   },

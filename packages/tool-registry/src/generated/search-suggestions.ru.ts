@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Сжатие APNG и проверка стикеров LINE",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "Создание APNG",
     slug: "apng-maker",
   },

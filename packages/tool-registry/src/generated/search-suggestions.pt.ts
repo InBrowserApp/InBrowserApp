@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Compressor de APNG e verificador de figurinhas do LINE",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "Criador de APNG",
     slug: "apng-maker",
   },

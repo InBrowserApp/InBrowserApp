@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Kompres APNG dan Cek Stiker Animasi LINE",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "Pembuat APNG",
     slug: "apng-maker",
   },

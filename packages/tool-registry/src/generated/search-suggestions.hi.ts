@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "APNG कंप्रेसर और LINE स्टिकर की जाँच",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "APNG मेकर",
     slug: "apng-maker",
   },

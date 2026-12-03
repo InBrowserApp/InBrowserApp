@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "ضغط APNG وفحص ملصقات LINE",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "أداة إنشاء APNG",
     slug: "apng-maker",
   },

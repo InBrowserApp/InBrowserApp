@@ -42,6 +42,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "apk-manifest-viewer": () => import("@tool/apk-manifest-viewer/page"),
   "apk-permission-comparison": () =>
     import("@tool/apk-permission-comparison/page"),
+  "apng-compressor": () => import("@tool/apng-compressor/page"),
   "apng-maker": () => import("@tool/apng-maker/page"),
   "apng-to-animated-webp-converter": () =>
     import("@tool/apng-to-animated-webp-converter/page"),

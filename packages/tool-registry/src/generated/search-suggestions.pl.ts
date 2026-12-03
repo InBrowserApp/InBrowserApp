@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Kompresja APNG i sprawdzanie naklejek LINE",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "Kreator APNG",
     slug: "apng-maker",
   },

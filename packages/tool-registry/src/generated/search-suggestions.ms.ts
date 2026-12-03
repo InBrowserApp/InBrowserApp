@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Pemampat APNG dan Semakan Pelekat Animasi LINE",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "Pembuat APNG",
     slug: "apng-maker",
   },

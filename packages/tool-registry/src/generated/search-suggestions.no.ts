@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Komprimer APNG og sjekk LINE-klistremerker",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "Lag APNG",
     slug: "apng-maker",
   },
