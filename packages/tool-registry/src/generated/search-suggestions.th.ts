@@ -2133,6 +2133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lossless-audio-converter",
   },
   {
+    category: "developer",
+    name: "โปรแกรมดูรูปคลื่นจากไฟล์ LTspice RAW",
+    slug: "ltspice-raw-viewer",
+  },
+  {
     category: "image",
     name: "ดูตัวอย่าง LUT",
     slug: "lut-preview",

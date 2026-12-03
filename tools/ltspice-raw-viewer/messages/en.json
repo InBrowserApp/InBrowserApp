@@ -1,0 +1,30 @@
+{
+  "open": "Open RAW file",
+  "drop": "Drop an LTspice simulation result here",
+  "formats": "LTspice RAW (.raw)",
+  "example": "Try an example",
+  "clear": "Clear",
+  "loading": "Reading simulation…",
+  "readError": "The file could not be read.",
+  "invalid": "This file contains invalid or incomplete LTspice RAW data.",
+  "unsupported": "Open a waveform result saved by LTspice with real or complex data.",
+  "signal": "Signal",
+  "run": "Simulation run",
+  "runNumber": "Run {number}",
+  "magnitude": "Magnitude",
+  "phase": "Phase",
+  "time": "Time",
+  "frequency": "Frequency",
+  "sample": "Sample",
+  "logFrequency": "Log frequency axis",
+  "download": "Download CSV",
+  "waveform": "Waveform of {signal}",
+  "guide": {
+    "openTitle": "How to open an LTspice RAW file",
+    "open": "Open or drop the .raw result saved by LTspice. Choose a signal such as a node voltage or a device current. The viewer opens binary and ASCII results, including Fast Access binary files. It reads the first plot in a file containing several plots. Your file stays in the browser.",
+    "viewTitle": "Inspect transient, AC, and DC waveforms",
+    "view": "The horizontal axis follows the result, such as time for transient analysis, frequency for AC analysis, or the swept variable for a DC sweep. For complex AC results, switch between magnitude and phase. If the result contains repeated runs with a resetting axis, select a run by number.",
+    "exportTitle": "Export the selected LTspice trace as CSV",
+    "export": "Download CSV to save the original sample points for the selected signal and run. The first column contains the horizontal axis. Complex signals also include separate real and imaginary columns so you can calculate magnitude or phase in a spreadsheet or script."
+  }
+}

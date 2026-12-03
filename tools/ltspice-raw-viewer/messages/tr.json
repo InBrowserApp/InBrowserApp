@@ -1,0 +1,30 @@
+{
+  "open": "RAW dosyasını aç",
+  "drop": "LTspice simülasyon sonucu dosyasını buraya bırakın",
+  "formats": "LTspice RAW (.raw)",
+  "example": "Örnek dene",
+  "clear": "Temizle",
+  "loading": "Simülasyon sonucu okunuyor…",
+  "readError": "Dosya okunamadı.",
+  "invalid": "Bu dosya geçersiz veya eksik LTspice RAW verisi içeriyor.",
+  "unsupported": "LTspice’ta kaydedilmiş ve reel veya kompleks veri içeren bir dalga biçimi dosyası açın.",
+  "signal": "Sinyal",
+  "run": "Simülasyon çalıştırması",
+  "runNumber": "Çalıştırma {number}",
+  "magnitude": "Genlik",
+  "phase": "Faz",
+  "time": "Zaman",
+  "frequency": "Frekans",
+  "sample": "Örnek",
+  "logFrequency": "Logaritmik frekans ekseni",
+  "download": "CSV olarak indir",
+  "waveform": "{signal} dalga biçimi",
+  "guide": {
+    "openTitle": "LTspice RAW dosyası nasıl açılır?",
+    "open": "LTspice’ın kaydettiği .raw sonuç dosyasını açın ya da buraya bırakın. Düğüm gerilimi veya bileşen akımı gibi bir sinyal seçin. Görüntüleyici, Fast Access ikili dosyaları da dahil olmak üzere ikili ve ASCII sonuçları açar. Bir dosyada birden fazla grafik varsa ilkini okur. Dosyanız tarayıcınızda kalır.",
+    "viewTitle": "Geçici rejim, AC ve DC dalga biçimlerini inceleme",
+    "view": "Yatay eksen, sonucun türüne göre belirlenir. Geçici rejim analizinde zamanı, AC analizinde frekansı, DC taramasında ise taranan değişkeni gösterir. Kompleks AC sonuçlarında genlik ve faz arasında geçiş yapabilirsiniz. Sonuçta eksenin başa döndüğü birden fazla simülasyon çalıştırması varsa numarasına göre birini seçin.",
+    "exportTitle": "Seçilen LTspice eğrisini CSV olarak dışa aktarma",
+    "export": "Seçilen sinyalin ve simülasyon çalıştırmasının özgün örneklerini kaydetmek için CSV’yi indirin. İlk sütun yatay eksenin değerlerini içerir. Kompleks sinyallerin reel ve sanal bileşenleri ayrı sütunlarda yer alır. Böylece bir hesap tablosunda veya betikte genlik ya da faz hesaplayabilirsiniz."
+  }
+}

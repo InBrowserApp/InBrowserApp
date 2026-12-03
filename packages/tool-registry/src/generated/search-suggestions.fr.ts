@@ -2133,6 +2133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lossless-audio-converter",
   },
   {
+    category: "developer",
+    name: "Visionneuse de formes d’onde LTspice RAW",
+    slug: "ltspice-raw-viewer",
+  },
+  {
     category: "image",
     name: "Aperçu LUT",
     slug: "lut-preview",

@@ -1,0 +1,4 @@
+{
+  "name": "LTspice RAW Waveform Viewer",
+  "description": "Open LTspice .raw simulation results, select a voltage or current trace, view its waveform, and export the original samples to CSV in your browser."
+}

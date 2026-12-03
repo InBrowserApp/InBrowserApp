@@ -1,0 +1,4 @@
+{
+  "name": "Przeglądarka przebiegów LTspice RAW",
+  "description": "Otwieraj wyniki symulacji LTspice w formacie .raw. Wybierz przebieg napięcia lub prądu, obejrzyj go i wyeksportuj oryginalne próbki do CSV w przeglądarce."
+}

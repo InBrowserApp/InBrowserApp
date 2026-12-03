@@ -1,0 +1,4 @@
+{
+  "name": "Viser for bølgeformer i LTspice RAW-format",
+  "description": "Åpne simuleringsresultater fra LTspice i .raw-format. Vis en spennings- eller strømkurve og eksporter de opprinnelige datapunktene til CSV i nettleseren."
+}

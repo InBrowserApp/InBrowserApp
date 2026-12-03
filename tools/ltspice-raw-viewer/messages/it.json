@@ -1,0 +1,30 @@
+{
+  "open": "Apri file RAW",
+  "drop": "Trascina qui un risultato di simulazione LTspice",
+  "formats": "LTspice RAW (.raw)",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "loading": "Lettura della simulazione…",
+  "readError": "Impossibile leggere il file.",
+  "invalid": "Questo file contiene dati LTspice RAW non validi o incompleti.",
+  "unsupported": "Apri un risultato di forma d’onda salvato da LTspice con dati reali o complessi.",
+  "signal": "Segnale",
+  "run": "Esecuzione della simulazione",
+  "runNumber": "Esecuzione {number}",
+  "magnitude": "Modulo",
+  "phase": "Fase",
+  "time": "Tempo",
+  "frequency": "Frequenza",
+  "sample": "Campione",
+  "logFrequency": "Asse delle frequenze logaritmico",
+  "download": "Scarica CSV",
+  "waveform": "Forma d’onda di {signal}",
+  "guide": {
+    "openTitle": "Come aprire un file LTspice RAW",
+    "open": "Apri o trascina il risultato .raw salvato da LTspice. Scegli un segnale, ad esempio la tensione di un nodo o la corrente in un componente. Il visualizzatore apre risultati binari e ASCII, compresi i file binari Fast Access. Se il file contiene più grafici, il visualizzatore legge il primo. Il file rimane nel browser.",
+    "viewTitle": "Come esaminare le forme d’onda delle analisi transitorie, AC e DC",
+    "view": "L’asse orizzontale dipende dal risultato. Rappresenta il tempo per l’analisi transitoria, la frequenza per l’analisi AC o la variabile di uno sweep DC. Per i risultati AC complessi puoi visualizzare il modulo o la fase. Se il risultato contiene più esecuzioni e l’asse riparte dal valore iniziale a ogni esecuzione, seleziona l’esecuzione tramite il suo numero.",
+    "exportTitle": "Come esportare in CSV la traccia LTspice selezionata",
+    "export": "Scarica il CSV per salvare i campioni originali del segnale e dell’esecuzione selezionati. La prima colonna contiene i valori dell’asse orizzontale. Per i segnali complessi, le parti reale e immaginaria sono in colonne separate. Puoi così calcolare il modulo o la fase in un foglio di calcolo o con uno script."
+  }
+}

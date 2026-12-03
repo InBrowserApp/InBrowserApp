@@ -2133,6 +2133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lossless-audio-converter",
   },
   {
+    category: "developer",
+    name: "LTspice RAW Dalga Biçimi Görüntüleyici",
+    slug: "ltspice-raw-viewer",
+  },
+  {
     category: "image",
     name: "LUT Önizlemesi",
     slug: "lut-preview",

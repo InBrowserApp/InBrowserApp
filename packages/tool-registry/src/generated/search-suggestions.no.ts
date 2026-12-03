@@ -2133,6 +2133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lossless-audio-converter",
   },
   {
+    category: "developer",
+    name: "Viser for bølgeformer i LTspice RAW-format",
+    slug: "ltspice-raw-viewer",
+  },
+  {
     category: "image",
     name: "Forhåndsvis LUT",
     slug: "lut-preview",

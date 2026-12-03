@@ -1,0 +1,30 @@
+{
+  "open": "Åpne RAW-fil",
+  "drop": "Slipp en fil med simuleringsresultater fra LTspice her",
+  "formats": "LTspice RAW (.raw)",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "loading": "Leser inn simuleringsresultatet …",
+  "readError": "Kunne ikke lese filen.",
+  "invalid": "Filen inneholder ugyldige eller ufullstendige LTspice RAW-data.",
+  "unsupported": "Åpne en resultatfil fra LTspice som inneholder bølgeformer med reelle eller komplekse data.",
+  "signal": "Signal",
+  "run": "Simuleringskjøring",
+  "runNumber": "Kjøring {number}",
+  "magnitude": "Amplitude",
+  "phase": "Fase",
+  "time": "Tid",
+  "frequency": "Frekvens",
+  "sample": "Datapunkt",
+  "logFrequency": "Logaritmisk frekvensakse",
+  "download": "Last ned CSV",
+  "waveform": "Bølgeform for {signal}",
+  "guide": {
+    "openTitle": "Slik åpner du en LTspice RAW-fil",
+    "open": "Åpne eller slipp .raw-filen som LTspice har lagret. Velg et signal, for eksempel spenningen i en node eller strømmen gjennom en komponent. Viseren leser binærfiler og ASCII-filer, inkludert binærfiler i Fast Access-format. Hvis filen inneholder flere diagrammer, leses det første inn. Filen blir værende i nettleseren.",
+    "viewTitle": "Undersøk bølgeformer fra transient-, AC- og DC-analyser",
+    "view": "Den vannrette aksen avhenger av resultatet og viser for eksempel tid i en transientanalyse, frekvens i en AC-analyse eller variabelen som sveipes i et DC-sveip. For komplekse AC-resultater kan du veksle mellom amplitude og fase. Hvis resultatet inneholder flere kjøringer der aksen starter på nytt hver gang, kan du velge kjøring etter nummer.",
+    "exportTitle": "Eksporter den valgte LTspice-kurven til CSV",
+    "export": "Last ned CSV-filen for å lagre de opprinnelige datapunktene for valgt signal og kjøring. Den første kolonnen inneholder verdiene langs den vannrette aksen. Komplekse signaler har også separate kolonner for realdelen og imaginærdelen, slik at du kan beregne amplitude eller fase i et regneark eller skript."
+  }
+}

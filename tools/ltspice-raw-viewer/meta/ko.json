@@ -1,0 +1,4 @@
+{
+  "name": "LTspice RAW 파형 뷰어",
+  "description": "LTspice .raw 시뮬레이션 결과를 열어 전압 또는 전류 트레이스의 파형을 보고 브라우저에서 원본 샘플을 CSV로 내보내세요."
+}

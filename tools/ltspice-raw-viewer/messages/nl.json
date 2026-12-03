@@ -1,0 +1,30 @@
+{
+  "open": "RAW-bestand openen",
+  "drop": "Sleep hier een LTspice-simulatieresultaat naartoe",
+  "formats": "LTspice RAW (.raw)",
+  "example": "Probeer een voorbeeld",
+  "clear": "Wissen",
+  "loading": "Simulatie wordt ingelezen…",
+  "readError": "Het bestand kon niet worden gelezen.",
+  "invalid": "Dit bestand bevat ongeldige of onvolledige LTspice RAW-gegevens.",
+  "unsupported": "Open een door LTspice opgeslagen golfvormbestand met reële of complexe gegevens.",
+  "signal": "Signaal",
+  "run": "Simulatieronde",
+  "runNumber": "Ronde {number}",
+  "magnitude": "Magnitude",
+  "phase": "Fase",
+  "time": "Tijd",
+  "frequency": "Frequentie",
+  "sample": "Sample",
+  "logFrequency": "Logaritmische frequentieas",
+  "download": "CSV downloaden",
+  "waveform": "Golfvorm van {signal}",
+  "guide": {
+    "openTitle": "Een LTspice RAW-bestand openen",
+    "open": "Open het .raw-bestand dat LTspice heeft opgeslagen, of sleep het hierheen. Kies een signaal, bijvoorbeeld de spanning op een knooppunt of de stroom door een component. De viewer opent binaire en ASCII-resultaten, waaronder binaire Fast Access-bestanden. Als het bestand meerdere grafieken bevat, leest de viewer de eerste. Het bestand blijft in je browser.",
+    "viewTitle": "Golfvormen uit transiënt-, AC- en DC-analyses bekijken",
+    "view": "De horizontale as hangt af van de analyse. Bij een transiëntanalyse toont die as de tijd, bij een AC-analyse de frequentie en bij een DC-sweep de grootheid die gevarieerd wordt. Bij complexe AC-resultaten kun je wisselen tussen magnitude en fase. Begint de as bij elke simulatieronde opnieuw, kies dan het nummer van de gewenste ronde.",
+    "exportTitle": "De gekozen LTspice-curve exporteren als CSV",
+    "export": "Download de CSV om de oorspronkelijke samplepunten voor het gekozen signaal en de gekozen simulatieronde op te slaan. De eerste kolom bevat de waarden van de horizontale as. Complexe signalen krijgen aparte kolommen voor het reële en imaginaire deel, zodat je de magnitude of fase kunt berekenen in een spreadsheet of script."
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Penampil Bentuk Gelombang LTspice RAW",
+  "description": "Buka hasil simulasi LTspice .raw, pilih kurva tegangan atau arus, lihat bentuk gelombangnya, dan ekspor sampel asli ke CSV langsung di browser."
+}

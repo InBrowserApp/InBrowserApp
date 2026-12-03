@@ -2133,6 +2133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lossless-audio-converter",
   },
   {
+    category: "developer",
+    name: "LTspice RAW 波形檢視器",
+    slug: "ltspice-raw-viewer",
+  },
+  {
     category: "image",
     name: "LUT 調色預覽",
     slug: "lut-preview",

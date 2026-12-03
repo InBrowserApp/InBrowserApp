@@ -1,0 +1,30 @@
+{
+  "open": "Ouvrir un fichier RAW",
+  "drop": "Déposez un résultat de simulation LTspice ici",
+  "formats": "LTspice RAW (.raw)",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "loading": "Lecture de la simulation…",
+  "readError": "Impossible de lire le fichier.",
+  "invalid": "Les données LTspice RAW de ce fichier sont invalides ou incomplètes.",
+  "unsupported": "Ouvrez un fichier de formes d’onde enregistré par LTspice et contenant des données réelles ou complexes.",
+  "signal": "Signal",
+  "run": "Exécution de la simulation",
+  "runNumber": "Exécution {number}",
+  "magnitude": "Module",
+  "phase": "Phase",
+  "time": "Temps",
+  "frequency": "Fréquence",
+  "sample": "Échantillon",
+  "logFrequency": "Axe des fréquences logarithmique",
+  "download": "Télécharger en CSV",
+  "waveform": "Forme d’onde de {signal}",
+  "guide": {
+    "openTitle": "Comment ouvrir un fichier LTspice RAW ?",
+    "open": "Ouvrez ou déposez le fichier .raw enregistré par LTspice. Choisissez un signal, par exemple la tension d’un nœud ou le courant traversant un composant. La visionneuse ouvre les résultats binaires et ASCII, y compris les fichiers binaires Fast Access. Si le fichier contient plusieurs graphiques, elle lit le premier. Le fichier reste dans votre navigateur.",
+    "viewTitle": "Examiner les formes d’onde des analyses transitoires, AC et DC",
+    "view": "L’axe horizontal dépend de l’analyse effectuée. Il représente par exemple le temps pour une analyse transitoire, la fréquence pour une analyse AC ou la variable balayée pour un balayage DC. Pour des résultats AC complexes, choisissez d’afficher le module ou la phase. Si le fichier contient plusieurs exécutions et que l’axe revient à sa valeur initiale à chaque fois, sélectionnez le numéro de l’exécution à afficher.",
+    "exportTitle": "Exporter la courbe LTspice sélectionnée en CSV",
+    "export": "Téléchargez le CSV pour conserver les échantillons d’origine du signal et de l’exécution sélectionnés. La première colonne contient les valeurs de l’axe horizontal. Pour un signal complexe, le fichier contient aussi des colonnes distinctes pour les parties réelle et imaginaire, afin que vous puissiez calculer le module ou la phase dans un tableur ou un script."
+  }
+}

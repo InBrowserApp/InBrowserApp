@@ -433,6 +433,7 @@
     "@tool/logic-circuit-simulator": "workspace:*",
     "@tool/lorem-ipsum-generator": "workspace:*",
     "@tool/lossless-audio-converter": "workspace:*",
+    "@tool/ltspice-raw-viewer": "workspace:*",
     "@tool/lut-preview": "workspace:*",
     "@tool/mac-address-block-lookup": "workspace:*",
     "@tool/mac-address-lookup": "workspace:*",

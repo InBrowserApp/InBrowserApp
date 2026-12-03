@@ -1,0 +1,4 @@
+{
+  "name": "LTspice RAW 波形檢視器",
+  "description": "開啟 LTspice .raw 模擬結果，選擇電壓或電流曲線、檢視波形，並在瀏覽器中將原始取樣點匯出為 CSV。"
+}
