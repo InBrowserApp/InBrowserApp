@@ -17,20 +17,18 @@
   },
   "metadata": {
     "homeTitle": "Alat Online Gratis, Langsung di Peramban Anda | InBrowser.App",
-    "homeDescription": "Alat gratis untuk berkas, media, teks, data, dan perhitungan. Gabungkan PDF dan ubah ukuran gambar di perangkat Anda tanpa mengunggah berkas.",
+    "homeDescription": "Alat online gratis untuk konversi berkas, penyuntingan media, pengolahan teks dan data, serta perhitungan. Ubah format berkas di perangkat Anda tanpa mengunggahnya.",
     "toolsTitle": "Semua Alat — InBrowser.App",
     "toolsDescription": "Jelajahi dan cari semua alat berbasis peramban yang tersedia.",
     "toolTitleSuffix": "InBrowser.App"
   },
   "home": {
     "title": "Alat gratis, langsung di peramban Anda",
-    "description": "Ubah format berkas, edit media, olah teks dan data, atau lakukan perhitungan dengan cepat.",
-    "privacyNote": "Gabungkan PDF dan ubah ukuran gambar di perangkat Anda tanpa mengunggah berkas.",
-    "eyebrow": "{count} alat",
+    "description": "Ubah format berkas tanpa mengunggahnya, edit media, olah teks dan data, serta lakukan perhitungan.",
     "primaryAction": "Jelajahi semua alat",
     "popularLabel": "Populer:",
     "featureLocalFilesTitle": "Berkas tetap di perangkat Anda",
-    "featureLocalFilesDescription": "Alat seperti Penggabung PDF dan Pengubah Ukuran Gambar membuka dan memproses berkas langsung di peramban Anda.",
+    "featureLocalFilesDescription": "Berkas diproses langsung di peramban Anda.",
     "featureFreeTitle": "Gratis digunakan",
     "featureFreeDescription": "Pilih alat dan langsung gunakan tanpa membuat akun.",
     "featureNoInstallTitle": "Tidak perlu instalasi",

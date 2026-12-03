@@ -17,20 +17,18 @@
   },
   "metadata": {
     "homeTitle": "Gratis online tools die in je browser werken | InBrowser.App",
-    "homeDescription": "Gratis tools voor bestanden, media, tekst, gegevens en berekeningen. Voeg pdf’s samen en pas het formaat van afbeeldingen aan op je apparaat, zonder bestanden te uploaden.",
+    "homeDescription": "Gratis online tools voor bestandsconversie, mediabewerking, tekst, gegevens en berekeningen. Converteer bestanden op je apparaat zonder ze te uploaden.",
     "toolsTitle": "Alle tools — InBrowser.App",
     "toolsDescription": "Bekijk en doorzoek alle beschikbare browsergebaseerde tools.",
     "toolTitleSuffix": "InBrowser.App"
   },
   "home": {
     "title": "Gratis tools, direct in je browser",
-    "description": "Converteer bestanden, bewerk media, werk met tekst en gegevens of reken snel iets uit.",
-    "privacyNote": "Voeg pdf’s samen en pas de grootte van afbeeldingen aan op je apparaat, zonder bestanden te uploaden.",
-    "eyebrow": "{count} tools",
+    "description": "Converteer bestanden zonder ze te uploaden, bewerk media, verwerk tekst en gegevens en maak berekeningen.",
     "primaryAction": "Alle tools bekijken",
     "popularLabel": "Populair:",
     "featureLocalFilesTitle": "Je bestanden blijven op je apparaat",
-    "featureLocalFilesDescription": "Je opent en verwerkt bestanden direct in je browser, bijvoorbeeld om pdf’s samen te voegen of het formaat van afbeeldingen aan te passen.",
+    "featureLocalFilesDescription": "Je browser verwerkt de bestanden.",
     "featureFreeTitle": "Gratis te gebruiken",
     "featureFreeDescription": "Kies een tool en ga aan de slag zonder account.",
     "featureNoInstallTitle": "Geen installatie nodig",

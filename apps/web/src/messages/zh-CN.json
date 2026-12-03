@@ -17,20 +17,18 @@
   },
   "metadata": {
     "homeTitle": "浏览器里就能用的免费在线工具 | InBrowser.App",
-    "homeDescription": "免费转换文件、编辑音视频、处理文本和数据，或做日常计算。合并 PDF 和调整图片大小都在你的设备上完成，无需上传。",
+    "homeDescription": "免费在线工具，支持文件转换、音视频编辑、文本和数据处理以及日常计算。文件转换在你的设备上完成，无需上传。",
     "toolsTitle": "所有工具 — InBrowser.App",
     "toolsDescription": "浏览和搜索所有可用的浏览器工具。",
     "toolTitleSuffix": "InBrowser.App"
   },
   "home": {
     "title": "免费工具，打开浏览器就能用",
-    "description": "转换文件、编辑音视频、处理文本和数据，也能做日常计算。",
-    "privacyNote": "合并 PDF、调整图片大小，都在你的设备上完成，无需上传。",
-    "eyebrow": "{count} 个工具",
+    "description": "无需上传即可转换文件，还能编辑音视频、处理文本和数据、做日常计算。",
     "primaryAction": "浏览所有工具",
     "popularLabel": "热门：",
     "featureLocalFilesTitle": "文件留在你的设备上",
-    "featureLocalFilesDescription": "合并 PDF、调整图片大小等工具直接在浏览器里打开和处理文件。",
+    "featureLocalFilesDescription": "文件直接在浏览器里处理。",
     "featureFreeTitle": "免费使用",
     "featureFreeDescription": "选一个工具就能开始，无需注册。",
     "featureNoInstallTitle": "无需安装",

@@ -86,11 +86,6 @@ const features = [
   pathname="/"
 >
   <section class="flex max-w-[52rem] flex-col gap-5 pt-4 sm:pt-8 lg:pt-14">
-    <p
-      class="text-xs font-medium tracking-[0.2em] text-muted-foreground uppercase"
-    >
-      {formatSiteMessage(catalog.home.eyebrow, { count: toolCount })}
-    </p>
     <h1
       class="font-heading text-4xl leading-[1.05] font-semibold tracking-[var(--tracking-display)] text-balance sm:text-5xl lg:text-6xl"
     >
@@ -98,10 +93,6 @@ const features = [
     </h1>
     <p class="max-w-2xl text-base leading-7 text-muted-foreground sm:text-lg">
       {catalog.home.description}
-    </p>
-    <p class="flex items-start gap-2 text-sm font-medium">
-      <Shield className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
-      {catalog.home.privacyNote}
     </p>
     <div class="mt-2 flex flex-col gap-3 sm:flex-row sm:items-center">
       <div class="w-full sm:max-w-[32.5rem]">

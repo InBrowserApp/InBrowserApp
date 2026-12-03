@@ -17,20 +17,18 @@
   },
   "metadata": {
     "homeTitle": "Gratis verktyg online, direkt i webbläsaren | InBrowser.App",
-    "homeDescription": "Gratis verktyg för filer, media, text, data och beräkningar. Slå ihop PDF-filer och ändra bildstorlek på din enhet utan att ladda upp filerna.",
+    "homeDescription": "Gratis onlineverktyg för filkonvertering, medieredigering, text, data och beräkningar. Konvertera filer på din enhet utan att ladda upp dem.",
     "toolsTitle": "Alla verktyg — InBrowser.App",
     "toolsDescription": "Bläddra och sök bland alla tillgängliga webbläsarbaserade verktyg.",
     "toolTitleSuffix": "InBrowser.App"
   },
   "home": {
     "title": "Gratis verktyg, direkt i webbläsaren",
-    "description": "Konvertera filer, redigera media, arbeta med text och data eller gör en snabb uträkning.",
-    "privacyNote": "Slå ihop PDF-filer och ändra bildstorlek på din enhet utan att ladda upp filerna.",
-    "eyebrow": "{count} verktyg",
+    "description": "Konvertera filer utan uppladdning, redigera media, arbeta med text och data eller gör beräkningar.",
     "primaryAction": "Bläddra bland alla verktyg",
     "popularLabel": "Populära:",
     "featureLocalFilesTitle": "Filerna stannar på din enhet",
-    "featureLocalFilesDescription": "Verktygen för att slå ihop PDF-filer och ändra bildstorlek öppnar och bearbetar filer direkt i webbläsaren.",
+    "featureLocalFilesDescription": "Webbläsaren bearbetar filerna.",
     "featureFreeTitle": "Gratis att använda",
     "featureFreeDescription": "Välj ett verktyg och kom igång utan att skapa ett konto.",
     "featureNoInstallTitle": "Ingen installation behövs",

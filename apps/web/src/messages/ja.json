@@ -17,20 +17,18 @@
   },
   "metadata": {
     "homeTitle": "ブラウザですぐ使える無料オンラインツール | InBrowser.App",
-    "homeDescription": "ファイルの変換、画像・音声・動画の編集、テキストやデータの処理、計算に使える無料ツール。PDFの結合や画像のサイズ変更は、アップロードせずにお使いの端末で行えます。",
+    "homeDescription": "ファイルの変換、画像・音声・動画の編集、テキストやデータの処理、計算に使える無料のオンラインツール。ファイルはアップロードせずにお使いの端末で変換できます。",
     "toolsTitle": "すべてのツール — InBrowser.App",
     "toolsDescription": "利用可能なすべてのブラウザベースツールを閲覧・検索できます。",
     "toolTitleSuffix": "InBrowser.App"
   },
   "home": {
     "title": "ブラウザですぐ使える無料ツール",
-    "description": "ファイルの変換、画像・音声・動画の編集、テキストやデータの処理、ちょっとした計算ができます。",
-    "privacyNote": "アップロードせずに、お使いの端末でPDFを結合したり画像のサイズを変えたりできます。",
-    "eyebrow": "{count}個のツール",
+    "description": "ファイルをアップロードせずに変換でき、画像・音声・動画の編集、テキストやデータの処理、計算にも使えます。",
     "primaryAction": "すべてのツールを見る",
     "popularLabel": "人気：",
     "featureLocalFilesTitle": "ファイルは端末の中に",
-    "featureLocalFilesDescription": "PDF結合ツールや画像リサイザーは、ファイルをブラウザで直接開いて処理します。",
+    "featureLocalFilesDescription": "ファイルはブラウザ内で処理します。",
     "featureFreeTitle": "無料で利用",
     "featureFreeDescription": "アカウントを作らずに、好きなツールを選んで使えます。",
     "featureNoInstallTitle": "インストール不要",

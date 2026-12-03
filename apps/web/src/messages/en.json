@@ -17,20 +17,18 @@
   },
   "metadata": {
     "homeTitle": "Free Online Tools That Run in Your Browser | InBrowser.App",
-    "homeDescription": "Free tools for files, media, text, data, and calculations. Merge PDFs and resize images on your device without uploading them.",
+    "homeDescription": "Free online tools for file conversion, media editing, text, data, and calculations. Convert files on your device without uploading them.",
     "toolsTitle": "All Tools — InBrowser.App",
     "toolsDescription": "Browse and search all available browser-based tools.",
     "toolTitleSuffix": "InBrowser.App"
   },
   "home": {
     "title": "Free tools, right in your browser",
-    "description": "Convert files, edit media, work with text and data, or run a quick calculation.",
-    "privacyNote": "Merge PDFs and resize images on your device without uploading your files.",
-    "eyebrow": "{count} tools",
+    "description": "Convert files without uploading them, edit media, work with text and data, and run calculations.",
     "primaryAction": "Browse all tools",
     "popularLabel": "Popular:",
     "featureLocalFilesTitle": "Files stay on your device",
-    "featureLocalFilesDescription": "Tools like the PDF merger and image resizer open and process files directly in your browser.",
+    "featureLocalFilesDescription": "Your browser does the processing.",
     "featureFreeTitle": "Free to use",
     "featureFreeDescription": "Pick a tool and get started without creating an account.",
     "featureNoInstallTitle": "No installation",

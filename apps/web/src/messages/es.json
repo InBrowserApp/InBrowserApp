@@ -17,20 +17,18 @@
   },
   "metadata": {
     "homeTitle": "Herramientas gratuitas en línea, desde tu navegador | InBrowser.App",
-    "homeDescription": "Herramientas gratuitas para archivos, contenido multimedia, texto, datos y cálculos. Une PDF y cambia el tamaño de tus imágenes en tu dispositivo sin subir los archivos.",
+    "homeDescription": "Herramientas gratuitas en línea para convertir archivos, editar contenido multimedia, trabajar con texto y datos y hacer cálculos. Convierte archivos en tu dispositivo sin subirlos.",
     "toolsTitle": "Todas las herramientas — InBrowser.App",
     "toolsDescription": "Explora y busca todas las herramientas disponibles basadas en el navegador.",
     "toolTitleSuffix": "InBrowser.App"
   },
   "home": {
     "title": "Herramientas gratuitas en tu navegador",
-    "description": "Convierte archivos, edita contenido multimedia, trabaja con texto y datos o haz un cálculo rápido.",
-    "privacyNote": "Une PDF y redimensiona imágenes en tu dispositivo sin subir tus archivos.",
-    "eyebrow": "{count} herramientas",
+    "description": "Convierte archivos sin subirlos, edita contenido multimedia, trabaja con texto y datos y haz cálculos.",
     "primaryAction": "Explorar todas las herramientas",
     "popularLabel": "Populares:",
     "featureLocalFilesTitle": "Tus archivos se quedan en tu dispositivo",
-    "featureLocalFilesDescription": "El fusionador de PDF y el redimensionador de imágenes abren y procesan tus archivos directamente en el navegador.",
+    "featureLocalFilesDescription": "Tu navegador procesa los archivos.",
     "featureFreeTitle": "Uso gratuito",
     "featureFreeDescription": "Elige una herramienta y empieza a usarla sin crear una cuenta.",
     "featureNoInstallTitle": "Sin instalación",

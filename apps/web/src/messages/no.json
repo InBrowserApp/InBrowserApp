@@ -17,20 +17,18 @@
   },
   "metadata": {
     "homeTitle": "Gratis verktøy på nett, rett i nettleseren | InBrowser.App",
-    "homeDescription": "Gratis verktøy for filer, medier, tekst, data og beregninger. Slå sammen PDF-filer og endre bildestørrelse på enheten din uten å laste opp filene.",
+    "homeDescription": "Gratis verktøy på nett for filkonvertering, medieredigering, tekst, data og beregninger. Konverter filer på enheten din uten å laste dem opp.",
     "toolsTitle": "Alle verktøy — InBrowser.App",
     "toolsDescription": "Bla gjennom og søk i alle tilgjengelige nettleserbaserte verktøy.",
     "toolTitleSuffix": "InBrowser.App"
   },
   "home": {
     "title": "Gratis verktøy, rett i nettleseren",
-    "description": "Konverter filer, rediger medier, jobb med tekst og data eller gjør en rask utregning.",
-    "privacyNote": "Slå sammen PDF-filer og endre bildestørrelse på enheten din uten å laste opp filene.",
-    "eyebrow": "{count} verktøy",
+    "description": "Konverter filer uten å laste dem opp, rediger medier, jobb med tekst og data eller gjør beregninger.",
     "primaryAction": "Bla gjennom alle verktøy",
     "popularLabel": "Populære:",
     "featureLocalFilesTitle": "Filene blir på enheten din",
-    "featureLocalFilesDescription": "Verktøy for å slå sammen PDF-filer og endre bildestørrelse åpner og behandler filer direkte i nettleseren.",
+    "featureLocalFilesDescription": "Nettleseren behandler filene.",
     "featureFreeTitle": "Gratis å bruke",
     "featureFreeDescription": "Velg et verktøy og kom i gang uten å opprette en konto.",
     "featureNoInstallTitle": "Ingen installasjon nødvendig",

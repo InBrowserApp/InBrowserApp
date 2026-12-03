@@ -17,20 +17,18 @@
   },
   "metadata": {
     "homeTitle": "Ferramentas gratuitas online no seu navegador | InBrowser.App",
-    "homeDescription": "Ferramentas gratuitas para ficheiros, multimédia, texto, dados e cálculos. Junte PDFs e redimensione imagens no seu dispositivo sem enviar os ficheiros.",
+    "homeDescription": "Ferramentas online gratuitas para converter ficheiros, editar multimédia, trabalhar com texto e dados e fazer cálculos. Converta ficheiros no seu dispositivo sem os enviar.",
     "toolsTitle": "Todas as ferramentas — InBrowser.App",
     "toolsDescription": "Navegue e pesquise todas as ferramentas baseadas no navegador disponíveis.",
     "toolTitleSuffix": "InBrowser.App"
   },
   "home": {
     "title": "Ferramentas gratuitas no seu navegador",
-    "description": "Converta ficheiros, edite conteúdo multimédia, trabalhe com texto e dados ou faça um cálculo rápido.",
-    "privacyNote": "Junte PDFs e redimensione imagens no seu dispositivo sem enviar os seus ficheiros.",
-    "eyebrow": "{count} ferramentas",
+    "description": "Converta ficheiros sem os enviar, edite conteúdo multimédia, trabalhe com texto e dados e faça cálculos.",
     "primaryAction": "Ver todas as ferramentas",
     "popularLabel": "Populares:",
     "featureLocalFilesTitle": "Os ficheiros ficam no seu dispositivo",
-    "featureLocalFilesDescription": "As ferramentas para juntar PDFs e redimensionar imagens abrem e processam os ficheiros diretamente no seu navegador.",
+    "featureLocalFilesDescription": "O seu navegador processa os ficheiros.",
     "featureFreeTitle": "Utilização gratuita",
     "featureFreeDescription": "Escolha uma ferramenta e comece a usá-la sem criar uma conta.",
     "featureNoInstallTitle": "Sem instalação",

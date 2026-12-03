@@ -17,20 +17,18 @@
   },
   "metadata": {
     "homeTitle": "Strumenti online gratuiti da usare nel browser | InBrowser.App",
-    "homeDescription": "Strumenti gratuiti per file, contenuti multimediali, testo, dati e calcoli. Unisci PDF e ridimensiona immagini sul tuo dispositivo senza caricare i file online.",
+    "homeDescription": "Strumenti online gratuiti per convertire file, modificare contenuti multimediali, lavorare con testo e dati e fare calcoli. Converti file sul tuo dispositivo senza caricarli online.",
     "toolsTitle": "Tutti gli strumenti — InBrowser.App",
     "toolsDescription": "Sfoglia e cerca tutti gli strumenti basati sul browser disponibili.",
     "toolTitleSuffix": "InBrowser.App"
   },
   "home": {
     "title": "Strumenti gratuiti, direttamente nel browser",
-    "description": "Converti file, modifica contenuti multimediali, lavora con testo e dati o fai un calcolo veloce.",
-    "privacyNote": "Unisci PDF e ridimensiona immagini sul tuo dispositivo senza caricare i file online.",
-    "eyebrow": "{count} strumenti",
+    "description": "Converti file senza caricarli online, modifica contenuti multimediali, lavora con testo e dati e fai calcoli.",
     "primaryAction": "Sfoglia tutti gli strumenti",
     "popularLabel": "Popolari:",
     "featureLocalFilesTitle": "I file restano sul tuo dispositivo",
-    "featureLocalFilesDescription": "Gli strumenti per unire PDF e ridimensionare immagini aprono ed elaborano i file direttamente nel browser.",
+    "featureLocalFilesDescription": "Il tuo browser elabora i file.",
     "featureFreeTitle": "Uso gratuito",
     "featureFreeDescription": "Scegli uno strumento e usalo senza creare un account.",
     "featureNoInstallTitle": "Nessuna installazione",

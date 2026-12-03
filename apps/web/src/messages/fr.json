@@ -17,20 +17,18 @@
   },
   "metadata": {
     "homeTitle": "Outils gratuits en ligne, dans votre navigateur | InBrowser.App",
-    "homeDescription": "Des outils gratuits pour vos fichiers, vos médias, vos textes, vos données et vos calculs. Fusionnez des PDF et redimensionnez des images sur votre appareil, sans envoyer vos fichiers.",
+    "homeDescription": "Outils gratuits en ligne pour convertir des fichiers, modifier des médias, traiter du texte et des données ou faire des calculs. Convertissez vos fichiers sur votre appareil sans les envoyer.",
     "toolsTitle": "Tous les outils — InBrowser.App",
     "toolsDescription": "Parcourez et recherchez tous les outils disponibles basés sur le navigateur.",
     "toolTitleSuffix": "InBrowser.App"
   },
   "home": {
     "title": "Des outils gratuits dans votre navigateur",
-    "description": "Convertissez des fichiers, modifiez vos contenus multimédias, traitez du texte et des données ou faites un calcul rapide.",
-    "privacyNote": "Fusionnez des PDF et redimensionnez des images sur votre appareil sans envoyer vos fichiers.",
-    "eyebrow": "{count} outils",
+    "description": "Convertissez des fichiers sans les envoyer, modifiez vos contenus multimédias, traitez du texte et des données ou faites des calculs.",
     "primaryAction": "Parcourir tous les outils",
     "popularLabel": "Populaires :",
     "featureLocalFilesTitle": "Vos fichiers restent sur votre appareil",
-    "featureLocalFilesDescription": "Le fusionneur de PDF et le redimensionneur d’images ouvrent et traitent vos fichiers directement dans votre navigateur.",
+    "featureLocalFilesDescription": "Votre navigateur traite les fichiers.",
     "featureFreeTitle": "Utilisation gratuite",
     "featureFreeDescription": "Choisissez un outil et utilisez-le sans créer de compte.",
     "featureNoInstallTitle": "Sans installation",

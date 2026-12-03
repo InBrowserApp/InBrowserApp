@@ -17,20 +17,18 @@
   },
   "metadata": {
     "homeTitle": "Alat Dalam Talian Percuma dalam Pelayar Anda | InBrowser.App",
-    "homeDescription": "Alat percuma untuk fail, media, teks, data dan pengiraan. Gabungkan PDF dan ubah saiz imej pada peranti anda tanpa memuat naik fail.",
+    "homeDescription": "Alat dalam talian percuma untuk penukaran fail, penyuntingan media, pengolahan teks dan data serta pengiraan. Tukar format fail pada peranti anda tanpa memuat naiknya.",
     "toolsTitle": "Semua Alat — InBrowser.App",
     "toolsDescription": "Layari dan cari semua alat berasaskan pelayar yang tersedia.",
     "toolTitleSuffix": "InBrowser.App"
   },
   "home": {
     "title": "Alat percuma, terus dalam pelayar anda",
-    "description": "Tukar format fail, sunting media, olah teks dan data atau buat kiraan pantas.",
-    "privacyNote": "Gabungkan PDF dan ubah saiz imej pada peranti anda tanpa memuat naik fail.",
-    "eyebrow": "{count} alat",
+    "description": "Tukar format fail tanpa memuat naiknya, sunting media, olah teks dan data serta buat pengiraan.",
     "primaryAction": "Layari semua alat",
     "popularLabel": "Popular:",
     "featureLocalFilesTitle": "Fail kekal pada peranti anda",
-    "featureLocalFilesDescription": "Alat seperti Penggabung PDF dan Pengubah Saiz Imej membuka dan memproses fail terus dalam pelayar anda.",
+    "featureLocalFilesDescription": "Fail diproses terus dalam pelayar anda.",
     "featureFreeTitle": "Percuma untuk digunakan",
     "featureFreeDescription": "Pilih alat dan mula menggunakannya tanpa mencipta akaun.",
     "featureNoInstallTitle": "Tak perlu dipasang",

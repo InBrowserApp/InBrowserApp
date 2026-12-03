@@ -17,20 +17,18 @@
   },
   "metadata": {
     "homeTitle": "Công cụ trực tuyến miễn phí dùng ngay trên trình duyệt | InBrowser.App",
-    "homeDescription": "Công cụ miễn phí để chuyển đổi tệp, chỉnh sửa ảnh, âm thanh và video, xử lý văn bản, dữ liệu và tính toán. Ghép PDF và đổi kích thước ảnh ngay trên thiết bị mà không cần tải tệp lên.",
+    "homeDescription": "Công cụ trực tuyến miễn phí để chuyển đổi tệp, chỉnh sửa ảnh, âm thanh và video, xử lý văn bản, dữ liệu và tính toán. Chuyển đổi tệp ngay trên thiết bị mà không cần tải lên.",
     "toolsTitle": "Tất cả công cụ — InBrowser.App",
     "toolsDescription": "Duyệt và tìm kiếm tất cả các công cụ chạy trên trình duyệt hiện có.",
     "toolTitleSuffix": "InBrowser.App"
   },
   "home": {
     "title": "Công cụ miễn phí, dùng ngay trên trình duyệt",
-    "description": "Chuyển đổi tệp, chỉnh sửa ảnh, âm thanh và video, xử lý văn bản và dữ liệu hoặc tính nhanh khi cần.",
-    "privacyNote": "Ghép PDF và đổi kích thước ảnh ngay trên thiết bị mà không cần tải tệp lên.",
-    "eyebrow": "{count} công cụ",
+    "description": "Chuyển đổi tệp mà không cần tải lên. Bạn cũng có thể chỉnh sửa ảnh, âm thanh và video, xử lý văn bản và dữ liệu hoặc thực hiện phép tính.",
     "primaryAction": "Xem tất cả công cụ",
     "popularLabel": "Phổ biến:",
     "featureLocalFilesTitle": "Tệp vẫn nằm trên thiết bị của bạn",
-    "featureLocalFilesDescription": "Các công cụ như ghép PDF và thay đổi kích thước ảnh mở và xử lý tệp ngay trong trình duyệt.",
+    "featureLocalFilesDescription": "Trình duyệt xử lý tệp trực tiếp.",
     "featureFreeTitle": "Dùng miễn phí",
     "featureFreeDescription": "Chọn công cụ và bắt đầu mà không cần tạo tài khoản.",
     "featureNoInstallTitle": "Không cần cài đặt",

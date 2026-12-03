@@ -17,20 +17,18 @@
   },
   "metadata": {
     "homeTitle": "Tarayıcınızda Çalışan Ücretsiz Çevrimiçi Araçlar | InBrowser.App",
-    "homeDescription": "Dosya, medya, metin, veri ve hesaplama için ücretsiz araçlar. Dosya yüklemeden cihazınızda PDF’leri birleştirin ve görselleri yeniden boyutlandırın.",
+    "homeDescription": "Dosya dönüştürmek, medya düzenlemek, metin ve verilerle çalışmak ya da hesap yapmak için ücretsiz çevrimiçi araçlar. Dosyaları yüklemeden cihazınızda dönüştürün.",
     "toolsTitle": "Tüm Araçlar — InBrowser.App",
     "toolsDescription": "Mevcut tüm tarayıcı tabanlı araçlara göz atın ve arayın.",
     "toolTitleSuffix": "InBrowser.App"
   },
   "home": {
     "title": "Ücretsiz araçlar, doğrudan tarayıcınızda",
-    "description": "Dosyaları dönüştürün, medyayı düzenleyin, metin ve verilerle çalışın veya hızlıca hesap yapın.",
-    "privacyNote": "Dosya yüklemeden cihazınızda PDF’leri birleştirin ve görselleri yeniden boyutlandırın.",
-    "eyebrow": "{count} araç",
+    "description": "Dosyaları yüklemeden dönüştürün, medyayı düzenleyin, metin ve verilerle çalışın ve hesap yapın.",
     "primaryAction": "Tüm araçlara göz at",
     "popularLabel": "Popüler:",
     "featureLocalFilesTitle": "Dosyalarınız cihazınızda kalır",
-    "featureLocalFilesDescription": "PDF birleştirici ve görüntü yeniden boyutlandırıcı gibi araçlar, dosyaları doğrudan tarayıcınızda açar ve işler.",
+    "featureLocalFilesDescription": "Dosyaları tarayıcınız işler.",
     "featureFreeTitle": "Ücretsiz kullanım",
     "featureFreeDescription": "Bir araç seçip hesap oluşturmadan kullanın.",
     "featureNoInstallTitle": "Kurulum gerekmez",

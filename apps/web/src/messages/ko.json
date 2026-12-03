@@ -17,20 +17,18 @@
   },
   "metadata": {
     "homeTitle": "브라우저에서 바로 쓰는 무료 온라인 도구 | InBrowser.App",
-    "homeDescription": "파일 변환, 미디어 편집, 텍스트와 데이터 처리, 계산에 쓰는 무료 도구입니다. 파일을 업로드하지 않고 기기에서 PDF를 합치고 이미지 크기를 조절하세요.",
+    "homeDescription": "파일 변환, 미디어 편집, 텍스트와 데이터 처리, 계산을 위한 무료 온라인 도구입니다. 파일을 업로드하지 않고 기기에서 바로 변환하세요.",
     "toolsTitle": "모든 도구 — InBrowser.App",
     "toolsDescription": "사용 가능한 모든 브라우저 기반 도구를 탐색하고 검색하세요.",
     "toolTitleSuffix": "InBrowser.App"
   },
   "home": {
     "title": "브라우저에서 바로 쓰는 무료 도구",
-    "description": "파일을 변환하고, 미디어를 편집하고, 텍스트와 데이터를 처리하거나 간단한 계산을 해 보세요.",
-    "privacyNote": "파일을 업로드하지 않고 내 기기에서 PDF를 합치거나 이미지 크기를 조절할 수 있습니다.",
-    "eyebrow": "도구 {count}개",
+    "description": "파일을 업로드하지 않고 변환할 수 있습니다. 미디어 편집, 텍스트와 데이터 처리, 계산에도 쓸 수 있습니다.",
     "primaryAction": "모든 도구 보기",
     "popularLabel": "인기:",
     "featureLocalFilesTitle": "파일은 내 기기에 그대로",
-    "featureLocalFilesDescription": "PDF 병합이나 이미지 리사이저 같은 도구는 파일을 브라우저에서 직접 열고 처리합니다.",
+    "featureLocalFilesDescription": "브라우저에서 파일을 직접 처리합니다.",
     "featureFreeTitle": "무료로 이용",
     "featureFreeDescription": "원하는 도구를 골라 계정 없이 바로 쓰세요.",
     "featureNoInstallTitle": "설치 필요 없음",

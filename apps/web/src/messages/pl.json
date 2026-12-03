@@ -17,20 +17,18 @@
   },
   "metadata": {
     "homeTitle": "Darmowe narzędzia online w przeglądarce | InBrowser.App",
-    "homeDescription": "Darmowe narzędzia do plików, multimediów, tekstu, danych i obliczeń. Scalaj pliki PDF i zmieniaj rozmiar obrazów na swoim urządzeniu, bez przesyłania plików na serwer.",
+    "homeDescription": "Darmowe narzędzia online do konwersji plików, edycji multimediów, pracy z tekstem i danymi oraz obliczeń. Konwertuj pliki na swoim urządzeniu bez przesyłania ich na serwer.",
     "toolsTitle": "Wszystkie narzędzia — InBrowser.App",
     "toolsDescription": "Przeglądaj i wyszukuj wszystkie dostępne narzędzia przeglądarkowe.",
     "toolTitleSuffix": "InBrowser.App"
   },
   "home": {
     "title": "Darmowe narzędzia w Twojej przeglądarce",
-    "description": "Konwertuj pliki, edytuj multimedia, pracuj z tekstem i danymi lub wykonuj szybkie obliczenia.",
-    "privacyNote": "Scalaj pliki PDF i zmieniaj rozmiar obrazów na swoim urządzeniu bez przesyłania plików na serwer.",
-    "eyebrow": "Narzędzia ({count})",
+    "description": "Konwertuj pliki bez przesyłania ich na serwer, edytuj multimedia, pracuj z tekstem i danymi oraz wykonuj obliczenia.",
     "primaryAction": "Przeglądaj wszystkie narzędzia",
     "popularLabel": "Popularne:",
     "featureLocalFilesTitle": "Pliki pozostają na Twoim urządzeniu",
-    "featureLocalFilesDescription": "Narzędzia do scalania plików PDF i zmiany rozmiaru obrazów otwierają i przetwarzają pliki bezpośrednio w przeglądarce.",
+    "featureLocalFilesDescription": "Pliki przetwarza Twoja przeglądarka.",
     "featureFreeTitle": "Darmowy dostęp",
     "featureFreeDescription": "Wybierz narzędzie i korzystaj z niego bez zakładania konta.",
     "featureNoInstallTitle": "Bez instalacji",

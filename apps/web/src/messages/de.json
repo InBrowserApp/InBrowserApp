@@ -17,20 +17,18 @@
   },
   "metadata": {
     "homeTitle": "Kostenlose Online-Tools direkt im Browser | InBrowser.App",
-    "homeDescription": "Kostenlose Tools für Dateien, Medien, Texte, Daten und Berechnungen. Führen Sie PDFs zusammen und ändern Sie Bildgrößen direkt auf Ihrem Gerät, ohne Dateien hochzuladen.",
+    "homeDescription": "Kostenlose Online-Tools für Dateikonvertierung, Medienbearbeitung, Texte, Daten und Berechnungen. Wandeln Sie Dateien auf Ihrem Gerät um, ohne sie hochzuladen.",
     "toolsTitle": "Alle Tools — InBrowser.App",
     "toolsDescription": "Durchsuchen Sie alle verfügbaren browserbasierten Tools.",
     "toolTitleSuffix": "InBrowser.App"
   },
   "home": {
     "title": "Kostenlose Tools direkt im Browser",
-    "description": "Wandeln Sie Dateien um, bearbeiten Sie Medien, arbeiten Sie mit Texten und Daten oder rechnen Sie schnell etwas aus.",
-    "privacyNote": "Führen Sie PDFs zusammen und ändern Sie Bildgrößen auf Ihrem Gerät, ohne Dateien hochzuladen.",
-    "eyebrow": "{count} Tools",
+    "description": "Dateien ohne Upload umwandeln, Medien bearbeiten, mit Texten und Daten arbeiten und Berechnungen durchführen.",
     "primaryAction": "Alle Tools durchsuchen",
     "popularLabel": "Beliebt:",
     "featureLocalFilesTitle": "Dateien bleiben auf Ihrem Gerät",
-    "featureLocalFilesDescription": "Tools zum Zusammenführen von PDFs und zum Ändern der Bildgröße öffnen und verarbeiten Dateien direkt in Ihrem Browser.",
+    "featureLocalFilesDescription": "Ihr Browser verarbeitet die Dateien.",
     "featureFreeTitle": "Kostenlos nutzbar",
     "featureFreeDescription": "Wählen Sie ein Tool und legen Sie ohne Konto los.",
     "featureNoInstallTitle": "Keine Installation nötig",
