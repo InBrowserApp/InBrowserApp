@@ -1,0 +1,27 @@
+{
+  "inputLabel": "SAML-svar",
+  "inputHelp": "Klistra in Base64-värdet för SAMLResponse, formulärdata från HTTP POST eller avkodad XML.",
+  "sample": "Prova ett exempel",
+  "clear": "Rensa",
+  "inspect": "Granska svar",
+  "empty": "Granska ett svar för att se status och assertionens detaljer här.",
+  "invalidEncoding": "Klistra in Base64-värdet för SAMLResponse eller avkodad XML. Om du kopierade en nätverksbegäran, använd dess formulärdata.",
+  "invalidXml": "Den avkodade texten är inte välformad XML. Kontrollera att du har kopierat hela svaret.",
+  "wrongRoot": "Denna XML är inte en SAML 2.0 Response. Kopiera SAMLResponse från POST-begäran till applikationen.",
+  "summary": "Sammanfattning av svaret",
+  "assertion": "Assertion {number}",
+  "confirmation": "Subject confirmation {number}",
+  "encrypted": "Svaret innehåller krypterade assertions. Endast de okrypterade svarsfälten visas.",
+  "noAssertions": "Svaret innehåller inga assertions. Kontrollera statusen för mer information.",
+  "xml": "Avkodad XML",
+  "copy": "Kopiera XML",
+  "copied": "Kopierat",
+  "guide": {
+    "captureTitle": "Hur fångar och avkodar jag ett SAML-svar?",
+    "capture": "Öppna fliken Network i webbläsarens utvecklarverktyg och aktivera Preserve log. Försök logga in igen och hitta POST-begäran till applikationens Assertion Consumer Service (ACS)-URL. Kopiera SAMLResponse-värdet från formulärdata och granska det här. Din inmatning stannar i den här webbläsaren.",
+    "compareTitle": "Vilka fält ska jag kontrollera när SSO misslyckas?",
+    "compare": "Börja med StatusCode och det tillhörande meddelandet. Jämför Issuer med identitetsleverantörens entity ID, Audience med applikationens entity ID samt Destination och Recipient med applikationens ACS-URL. Om värdena skiljer sig åt, jämför SSO-inställningarna på båda sidor.",
+    "timeTitle": "Hur fungerar giltighetstider i SAML?",
+    "time": "Jämför NotBefore och NotOnOrAfter med tiden då applikationen tog emot svaret. Assertionen kan användas från NotBefore och dess giltighet upphör vid NotOnOrAfter. Om tidsstämplarna ligger nära inloggningsförsöket, kontrollera klockorna på båda systemen. Visaren visar tidsvärdena och överlåter signaturverifieringen till applikationen."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "inputLabel": "Odpowiedź SAML",
+  "inputHelp": "Wklej wartość SAMLResponse w formacie Base64, dane formularza HTTP POST lub zdekodowany XML.",
+  "sample": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "inspect": "Sprawdź odpowiedź",
+  "empty": "Sprawdź odpowiedź, aby zobaczyć tutaj status i szczegóły asercji.",
+  "invalidEncoding": "Wklej wartość SAMLResponse w formacie Base64 lub zdekodowany XML. Jeśli skopiowano żądanie sieciowe, użyj danych formularza.",
+  "invalidXml": "Zdekodowany tekst nie jest poprawnym dokumentem XML. Sprawdź, czy skopiowano całą odpowiedź.",
+  "wrongRoot": "Ten XML nie jest odpowiedzią SAML 2.0. Skopiuj SAMLResponse z żądania POST do aplikacji.",
+  "summary": "Podsumowanie odpowiedzi",
+  "assertion": "Asercja {number}",
+  "confirmation": "Potwierdzenie podmiotu {number}",
+  "encrypted": "Ta odpowiedź zawiera zaszyfrowane asercje. Widoczne są tylko niezaszyfrowane pola odpowiedzi.",
+  "noAssertions": "Ta odpowiedź nie zawiera asercji. Sprawdź status, aby poznać szczegóły.",
+  "xml": "Zdekodowany XML",
+  "copy": "Kopiuj XML",
+  "copied": "Skopiowano",
+  "guide": {
+    "captureTitle": "Jak przechwycić i zdekodować odpowiedź SAML",
+    "capture": "Otwórz kartę Network w narzędziach deweloperskich przeglądarki i włącz Preserve log. Spróbuj ponownie się zalogować, a następnie znajdź żądanie POST do adresu Assertion Consumer Service (ACS) aplikacji. Skopiuj wartość SAMLResponse z danych formularza i sprawdź ją tutaj. Wprowadzone dane pozostają w tej przeglądarce.",
+    "compareTitle": "Które pola sprawdzić, gdy SSO nie działa?",
+    "compare": "Zacznij od StatusCode i towarzyszącego mu komunikatu. Porównaj Issuer z identyfikatorem encji dostawcy tożsamości, Audience z identyfikatorem encji aplikacji, a Destination i Recipient z adresem ACS aplikacji. Jeśli wartości się różnią, porównaj ustawienia SSO po obu stronach.",
+    "timeTitle": "Jak działają czasy ważności SAML?",
+    "time": "Porównaj NotBefore i NotOnOrAfter z czasem otrzymania odpowiedzi przez aplikację. Asercji można użyć od NotBefore, a jej ważność kończy się w NotOnOrAfter. Jeśli znaczniki czasu są bliskie chwili logowania, sprawdź zegary w obu systemach. Ta przeglądarka wyświetla wartości czasu, a weryfikację podpisu pozostawia aplikacji."
+  }
+}

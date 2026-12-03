@@ -1,0 +1,35 @@
+---
+import { resolveLocale } from "@workspace/tool-sdk"
+import type { ToolMeta } from "@workspace/tool-sdk"
+import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
+import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
+import Client from "./client"
+import type English from "./messages/en.json"
+
+interface Props {
+  lang: string
+}
+
+const { lang } = Astro.props
+const meta = resolveLocale<ToolMeta>(
+  import.meta.glob("./meta/*.json", { eager: true, import: "default" }),
+  lang
+)!
+const { guide, ...messages } = resolveLocale<typeof English>(
+  import.meta.glob("./messages/*.json", { eager: true, import: "default" }),
+  lang
+)!
+---
+
+<ToolPageShell title={meta.name} description={meta.description}>
+  <Client client:load messages={messages} lang={lang} />
+
+  <ToolArticle>
+    <h2>{guide.captureTitle}</h2>
+    <p>{guide.capture}</p>
+    <h2>{guide.compareTitle}</h2>
+    <p>{guide.compare}</p>
+    <h2>{guide.timeTitle}</h2>
+    <p>{guide.time}</p>
+  </ToolArticle>
+</ToolPageShell>

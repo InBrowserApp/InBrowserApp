@@ -1,0 +1,27 @@
+{
+  "inputLabel": "Resposta SAML",
+  "inputHelp": "Cole o valor SAMLResponse em Base64, os dados do formulário HTTP POST ou o XML decodificado.",
+  "sample": "Experimentar um exemplo",
+  "clear": "Limpar",
+  "inspect": "Examinar resposta",
+  "empty": "Examine uma resposta para ver o status e os detalhes das declarações aqui.",
+  "invalidEncoding": "Cole um valor SAMLResponse em Base64 ou o XML decodificado. Se você copiou uma solicitação de rede, use os dados do formulário.",
+  "invalidXml": "O texto decodificado não é um XML bem formado. Verifique se você copiou a resposta inteira.",
+  "wrongRoot": "Este XML não é uma resposta SAML 2.0. Copie SAMLResponse do POST enviado ao aplicativo.",
+  "summary": "Resumo da resposta",
+  "assertion": "Declaração {number}",
+  "confirmation": "Confirmação do sujeito {number}",
+  "encrypted": "Esta resposta contém declarações criptografadas. Somente os campos não criptografados da resposta estão visíveis.",
+  "noAssertions": "Esta resposta não contém declarações. Consulte o status para obter detalhes.",
+  "xml": "XML decodificado",
+  "copy": "Copiar XML",
+  "copied": "Copiado",
+  "guide": {
+    "captureTitle": "Como capturar e decodificar uma resposta SAML",
+    "capture": "Abra a aba Network nas ferramentas de desenvolvedor do navegador e ative Preserve log. Tente entrar novamente e procure o POST para a URL do serviço consumidor de declarações (ACS) do aplicativo. Copie o valor SAMLResponse dos dados do formulário e examine-o aqui. Os dados inseridos permanecem neste navegador.",
+    "compareTitle": "Quais campos verificar quando o SSO falha?",
+    "compare": "Comece pelo StatusCode e pela mensagem associada. Compare Issuer com o ID de entidade do provedor de identidade, Audience com o ID de entidade do aplicativo e Destination e Recipient com a URL ACS do aplicativo. Se os valores forem diferentes, compare as configurações de SSO dos dois lados.",
+    "timeTitle": "Como funcionam os horários de validade do SAML?",
+    "time": "Compare NotBefore e NotOnOrAfter com o horário em que o aplicativo recebeu a resposta. A declaração pode ser usada a partir de NotBefore, e sua validade termina em NotOnOrAfter. Se os horários estiverem próximos da tentativa de entrada, verifique os relógios dos dois sistemas. Este visualizador mostra os horários e deixa a verificação da assinatura para o aplicativo."
+  }
+}

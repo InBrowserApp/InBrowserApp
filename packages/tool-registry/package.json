@@ -633,6 +633,7 @@
     "@tool/s3-file-manager": "workspace:*",
     "@tool/safetensors-viewer": "workspace:*",
     "@tool/sales-tax-calculator": "workspace:*",
+    "@tool/saml-response-viewer": "workspace:*",
     "@tool/sbom-diff": "workspace:*",
     "@tool/scientific-figure-panel-maker": "workspace:*",
     "@tool/screen-recorder": "workspace:*",

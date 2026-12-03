@@ -1,0 +1,4 @@
+{
+  "name": "SAML 回應檢視器",
+  "description": "解碼 Base64 SAML 回應或貼上 SAML 2.0 XML，排查 SSO 問題。在瀏覽器本機檢視狀態、簽發者、對象、接收者和有效時間。"
+}

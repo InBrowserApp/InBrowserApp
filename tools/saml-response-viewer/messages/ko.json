@@ -1,0 +1,27 @@
+{
+  "inputLabel": "SAML 응답",
+  "inputHelp": "Base64 SAMLResponse 값, HTTP POST 양식 데이터 또는 디코딩된 XML을 붙여 넣으세요.",
+  "sample": "예제 사용",
+  "clear": "지우기",
+  "inspect": "응답 확인",
+  "empty": "응답을 확인하면 상태와 어설션 세부 정보가 여기에 표시됩니다.",
+  "invalidEncoding": "Base64 SAMLResponse 값 또는 디코딩된 XML을 붙여 넣으세요. 네트워크 요청을 복사했다면 해당 양식 데이터를 사용하세요.",
+  "invalidXml": "디코딩된 텍스트가 올바른 형식의 XML이 아닙니다. 전체 응답을 복사했는지 확인하세요.",
+  "wrongRoot": "이 XML은 SAML 2.0 Response가 아닙니다. 애플리케이션으로 전송된 POST에서 SAMLResponse를 복사하세요.",
+  "summary": "응답 요약",
+  "assertion": "어설션 {number}",
+  "confirmation": "주체 확인 {number}",
+  "encrypted": "이 응답에는 암호화된 어설션이 포함되어 있습니다. 암호화되지 않은 응답 필드만 볼 수 있습니다.",
+  "noAssertions": "이 응답에는 어설션이 없습니다. 자세한 내용은 상태를 확인하세요.",
+  "xml": "디코딩된 XML",
+  "copy": "XML 복사",
+  "copied": "복사됨",
+  "guide": {
+    "captureTitle": "SAML 응답을 캡처하고 디코딩하는 방법",
+    "capture": "브라우저 개발자 도구에서 네트워크 탭을 열고 로그 보존을 켜세요. 다시 로그인을 시도한 후 애플리케이션의 어설션 소비자 서비스 (ACS) URL로 전송된 POST를 찾으세요. 양식 데이터에서 SAMLResponse 값을 복사해 여기에서 확인하세요. 입력 내용은 이 브라우저에만 남습니다.",
+    "compareTitle": "SSO가 실패하면 어떤 필드를 확인해야 하나요?",
+    "compare": "먼저 StatusCode와 함께 제공된 메시지를 확인하세요. Issuer를 ID 공급자의 엔터티 ID와, Audience를 애플리케이션의 엔터티 ID와, Destination과 Recipient를 애플리케이션의 ACS URL과 비교하세요. 값이 일치하지 않으면 양쪽의 SSO 설정을 대조하세요.",
+    "timeTitle": "SAML 유효 시간은 어떻게 적용되나요?",
+    "time": "NotBefore와 NotOnOrAfter를 애플리케이션이 응답을 받은 시간과 비교하세요. 어설션은 NotBefore 시점부터 사용할 수 있으며 NotOnOrAfter 시점에 유효 기간이 끝납니다. 타임스탬프가 로그인 시도 시간과 가깝다면 두 시스템의 시계를 확인하세요. 이 뷰어는 시간 값을 표시하며 서명 검증은 애플리케이션에서 수행합니다."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "inputLabel": "Phản hồi SAML",
+  "inputHelp": "Dán giá trị SAMLResponse Base64, dữ liệu biểu mẫu HTTP POST hoặc XML đã giải mã.",
+  "sample": "Thử ví dụ",
+  "clear": "Xóa",
+  "inspect": "Kiểm tra phản hồi",
+  "empty": "Kiểm tra một phản hồi để xem trạng thái và chi tiết xác nhận tại đây.",
+  "invalidEncoding": "Dán giá trị SAMLResponse Base64 hoặc XML đã giải mã. Nếu bạn sao chép yêu cầu mạng, hãy dùng dữ liệu biểu mẫu của yêu cầu đó.",
+  "invalidXml": "Văn bản đã giải mã không phải XML đúng khuôn dạng. Hãy kiểm tra xem bạn đã sao chép toàn bộ phản hồi chưa.",
+  "wrongRoot": "XML này không phải Response SAML 2.0. Hãy sao chép SAMLResponse từ yêu cầu POST tới ứng dụng.",
+  "summary": "Tóm tắt phản hồi",
+  "assertion": "Xác nhận {number}",
+  "confirmation": "Xác nhận chủ thể {number}",
+  "encrypted": "Phản hồi này chứa các xác nhận được mã hóa. Chỉ các trường phản hồi không được mã hóa mới hiển thị.",
+  "noAssertions": "Phản hồi này không chứa xác nhận nào. Hãy kiểm tra trạng thái để biết chi tiết.",
+  "xml": "XML đã giải mã",
+  "copy": "Sao chép XML",
+  "copied": "Đã sao chép",
+  "guide": {
+    "captureTitle": "Cách thu thập và giải mã phản hồi SAML",
+    "capture": "Mở thẻ Network trong công cụ dành cho nhà phát triển của trình duyệt và bật Preserve log. Thử đăng nhập lại, rồi tìm yêu cầu POST tới URL Assertion Consumer Service (ACS) của ứng dụng. Sao chép giá trị SAMLResponse từ dữ liệu biểu mẫu và kiểm tra tại đây. Dữ liệu bạn nhập chỉ nằm trong trình duyệt này.",
+    "compareTitle": "Cần kiểm tra những trường nào khi SSO không hoạt động?",
+    "compare": "Bắt đầu với StatusCode và thông báo đi kèm. So sánh Issuer với ID thực thể của nhà cung cấp danh tính, Audience với ID thực thể của ứng dụng, và Destination cùng Recipient với URL ACS của ứng dụng. Nếu các giá trị không khớp, hãy so sánh cài đặt SSO ở cả hai phía.",
+    "timeTitle": "Thời gian hiệu lực của SAML hoạt động như thế nào?",
+    "time": "So sánh NotBefore và NotOnOrAfter với thời điểm ứng dụng nhận được phản hồi. Xác nhận có thể được sử dụng từ thời điểm NotBefore và hết hiệu lực tại NotOnOrAfter. Nếu các dấu thời gian gần với thời điểm đăng nhập, hãy kiểm tra đồng hồ trên cả hai hệ thống. Trình xem này hiển thị các giá trị thời gian và để ứng dụng xác minh chữ ký."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "inputLabel": "Risposta SAML",
+  "inputHelp": "Incolla il valore SAMLResponse in Base64, i dati del modulo HTTP POST o l’XML decodificato.",
+  "sample": "Prova un esempio",
+  "clear": "Cancella",
+  "inspect": "Esamina risposta",
+  "empty": "Esamina una risposta per vedere qui lo stato e i dettagli delle asserzioni.",
+  "invalidEncoding": "Incolla un valore SAMLResponse in Base64 o XML decodificato. Se hai copiato una richiesta di rete, usa i dati del relativo modulo.",
+  "invalidXml": "Il testo decodificato non è XML ben formato. Verifica di aver copiato l’intera risposta.",
+  "wrongRoot": "Questo XML non è una Response SAML 2.0. Copia SAMLResponse dal POST inviato all’applicazione.",
+  "summary": "Riepilogo della risposta",
+  "assertion": "Asserzione {number}",
+  "confirmation": "Conferma del soggetto {number}",
+  "encrypted": "Questa risposta contiene asserzioni crittografate. Sono visibili solo i campi della risposta non crittografati.",
+  "noAssertions": "Questa risposta non contiene asserzioni. Controlla lo stato per ulteriori dettagli.",
+  "xml": "XML decodificato",
+  "copy": "Copia XML",
+  "copied": "Copiato",
+  "guide": {
+    "captureTitle": "Come acquisire e decodificare una risposta SAML",
+    "capture": "Apri la scheda Rete negli strumenti per sviluppatori del browser e attiva l’opzione per conservare il registro. Prova ad accedere di nuovo, quindi trova il POST inviato all’URL del servizio di utilizzo delle asserzioni (ACS) dell’applicazione. Copia il valore SAMLResponse dai dati del modulo ed esaminalo qui. I dati inseriti restano in questo browser.",
+    "compareTitle": "Quali campi devo controllare se il SSO non funziona?",
+    "compare": "Inizia da StatusCode e dal messaggio associato. Confronta Issuer con l’ID entità del provider di identità, Audience con l’ID entità dell’applicazione e Destination e Recipient con l’URL ACS dell’applicazione. Se i valori non coincidono, confronta le impostazioni SSO su entrambi i lati.",
+    "timeTitle": "Come funzionano i tempi di validità SAML?",
+    "time": "Confronta NotBefore e NotOnOrAfter con l’ora in cui l’applicazione ha ricevuto la risposta. L’asserzione può essere usata a partire da NotBefore e la sua validità termina a NotOnOrAfter. Se le date e le ore sono vicine al tentativo di accesso, controlla gli orologi di entrambi i sistemi. Questo visualizzatore mostra i valori temporali e lascia all’applicazione la verifica della firma."
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "name": "SAML-Antwort-Betrachter",
+  "description": "Dekodiere eine Base64-codierte SAML-Antwort oder füge SAML-2.0-XML ein, um SSO-Probleme zu beheben. Prüfe Status, Aussteller, Zielgruppe, Empfänger und Gültigkeitszeiten lokal im Browser."
+}

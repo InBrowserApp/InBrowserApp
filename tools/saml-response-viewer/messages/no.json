@@ -1,0 +1,27 @@
+{
+  "inputLabel": "SAML-svar",
+  "inputHelp": "Lim inn den Base64-kodede SAMLResponse-verdien, skjemadataene fra HTTP POST eller dekodet XML.",
+  "sample": "Prøv et eksempel",
+  "clear": "Tøm",
+  "inspect": "Undersøk svar",
+  "empty": "Undersøk et svar for å se status og detaljer om påstandene her.",
+  "invalidEncoding": "Lim inn en Base64-kodet SAMLResponse-verdi eller dekodet XML. Hvis du kopierte en nettverksforespørsel, bruker du skjemadataene fra den.",
+  "invalidXml": "Den dekodede teksten er ikke velformet XML. Kontroller at du kopierte hele svaret.",
+  "wrongRoot": "Denne XML-en er ikke en SAML 2.0 Response. Kopier SAMLResponse fra POST-forespørselen til applikasjonen.",
+  "summary": "Sammendrag av svaret",
+  "assertion": "Påstand {number}",
+  "confirmation": "Subjektbekreftelse {number}",
+  "encrypted": "Dette svaret inneholder krypterte påstander. Bare de ukrypterte svarfeltene er synlige.",
+  "noAssertions": "Dette svaret inneholder ingen påstander. Kontroller statusen for detaljer.",
+  "xml": "Dekodet XML",
+  "copy": "Kopier XML",
+  "copied": "Kopiert",
+  "guide": {
+    "captureTitle": "Slik fanger du opp og dekoder et SAML-svar",
+    "capture": "Åpne Network-fanen i nettleserens utviklerverktøy og aktiver Preserve log. Prøv å logge på igjen, og finn deretter POST-forespørselen til applikasjonens Assertion Consumer Service (ACS)-URL. Kopier SAMLResponse-verdien fra skjemadataene og undersøk den her. Det du limer inn, blir værende i denne nettleseren.",
+    "compareTitle": "Hvilke felt bør jeg kontrollere når SSO mislykkes?",
+    "compare": "Start med StatusCode og den tilhørende meldingen. Sammenlign Issuer med identitetsleverandørens enhets-ID, Audience med applikasjonens enhets-ID og Destination og Recipient med applikasjonens ACS-URL. Hvis verdiene ikke stemmer overens, sammenligner du SSO-innstillingene på begge sider.",
+    "timeTitle": "Hvordan fungerer gyldighetstidene i SAML?",
+    "time": "Sammenlign NotBefore og NotOnOrAfter med tidspunktet da applikasjonen mottok svaret. Påstanden kan brukes fra NotBefore, og gyldigheten opphører ved NotOnOrAfter. Hvis tidsstemplene ligger nær påloggingsforsøket, bør du kontrollere klokkene på begge systemene. Denne viseren viser tidsverdiene og overlater signaturverifisering til applikasjonen."
+  }
+}

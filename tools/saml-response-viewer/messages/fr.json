@@ -1,0 +1,27 @@
+{
+  "inputLabel": "Réponse SAML",
+  "inputHelp": "Collez la valeur SAMLResponse en Base64, les données du formulaire HTTP POST ou le XML décodé.",
+  "sample": "Essayer un exemple",
+  "clear": "Effacer",
+  "inspect": "Examiner la réponse",
+  "empty": "Examinez une réponse pour afficher ici son statut et les détails des assertions.",
+  "invalidEncoding": "Collez une valeur SAMLResponse en Base64 ou du XML décodé. Si vous avez copié une requête réseau, utilisez les données de son formulaire.",
+  "invalidXml": "Le texte décodé n’est pas un document XML bien formé. Vérifiez que vous avez copié toute la réponse.",
+  "wrongRoot": "Ce document XML n’est pas une Response SAML 2.0. Copiez SAMLResponse depuis le POST envoyé à l’application.",
+  "summary": "Résumé de la réponse",
+  "assertion": "Assertion {number}",
+  "confirmation": "Confirmation du sujet {number}",
+  "encrypted": "Cette réponse contient des assertions chiffrées. Seuls les champs non chiffrés de la réponse sont visibles.",
+  "noAssertions": "Cette réponse ne contient aucune assertion. Consultez le statut pour plus de détails.",
+  "xml": "XML décodé",
+  "copy": "Copier le XML",
+  "copied": "Copié",
+  "guide": {
+    "captureTitle": "Comment capturer et décoder une réponse SAML",
+    "capture": "Ouvrez l’onglet Réseau des outils de développement de votre navigateur et activez la conservation du journal. Essayez de vous connecter à nouveau, puis repérez le POST envoyé à l’URL du service de consommation d’assertions (ACS) de l’application. Copiez la valeur SAMLResponse des données du formulaire et examinez-la ici. Vos données restent dans ce navigateur.",
+    "compareTitle": "Quels champs vérifier en cas d’échec du SSO ?",
+    "compare": "Commencez par StatusCode et le message associé. Comparez Issuer à l’identifiant d’entité du fournisseur d’identité, Audience à celui de l’application, puis Destination et Recipient à l’URL ACS de l’application. Si les valeurs diffèrent, comparez les paramètres SSO des deux côtés.",
+    "timeTitle": "Comment fonctionnent les périodes de validité SAML ?",
+    "time": "Comparez NotBefore et NotOnOrAfter à l’heure à laquelle l’application a reçu la réponse. L’assertion peut être utilisée à partir de NotBefore et sa validité prend fin à NotOnOrAfter. Si les horodatages sont proches de la tentative de connexion, vérifiez les horloges des deux systèmes. Cette visionneuse affiche les valeurs temporelles et laisse la vérification de la signature à l’application."
+  }
+}

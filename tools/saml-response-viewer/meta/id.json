@@ -1,0 +1,4 @@
+{
+  "name": "Penampil Respons SAML",
+  "description": "Dekode respons SAML Base64 atau tempel XML SAML 2.0 untuk mengatasi masalah SSO. Periksa status, penerbit, audiens, penerima, dan waktu berlaku secara lokal di browser."
+}

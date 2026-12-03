@@ -1,0 +1,4 @@
+{
+  "name": "Przeglądarka odpowiedzi SAML",
+  "description": "Dekoduj odpowiedź SAML w formacie Base64 lub wklej XML SAML 2.0, aby rozwiązać problemy z SSO. Sprawdź status, wystawcę, odbiorców i czas ważności lokalnie w przeglądarce."
+}

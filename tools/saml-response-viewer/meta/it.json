@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore di risposte SAML",
+  "description": "Decodifica una risposta SAML in Base64 o incolla XML SAML 2.0 per risolvere i problemi di SSO. Esamina stato, emittente, audience, destinatario e tempi di validità localmente nel browser."
+}
