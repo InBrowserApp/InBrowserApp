@@ -9,8 +9,16 @@ Mulakan dengan memilih sama ada anda mahu menetapkan hari hujung minggu yang dik
 - Pilih mengikut: Hujung minggu / Hari bekerja
 - Pilih hari yang merupakan hujung minggu.
 - Pilih hari yang merupakan hari bekerja.
-- Cuti umum: Pilihan. Cuti pada hari bekerja dikecualikan.
+- Cuti tambahan: Masukkan tarikh lain yang perlu dikecualikan, satu tarikh setiap baris. Gunakan tahun dalam kalendar Gregorius, contohnya `2026-10-16`.
 - Cuti hujung minggu sudah dikecualikan oleh tetapan hujung minggu.
+
+## Kira hari bekerja mengikut cuti bank di Thailand
+
+Di bawah **Kalendar cuti**, pilih **Institusi kewangan Thailand** untuk menggunakan tarikh cuti bagi seluruh negara yang diterbitkan oleh [Bank of Thailand](https://www.bot.or.th/en/financial-institutions-holiday.html) untuk tahun 2026 dan 2027. Kalendar ini terpakai kepada institusi kewangan dan institusi kewangan khusus. Pejabat kerajaan, majikan tertentu dan sesetengah cawangan mungkin mengikut jadual yang berbeza. Masukkan tarikh penutupan lain di bawah **Cuti tambahan**. Tarikh yang sama hanya dikecualikan sekali, walaupun tersenarai di kedua-dua tempat.
+
+Sebagai contoh, 14–18 Disember 2026 mempunyai **4 hari bekerja** jika kedua-dua tarikh disertakan, Sabtu dan Ahad ditetapkan sebagai hujung minggu dan kalendar ini dipilih. Rabu, 16 Disember telah diisytiharkan sebagai cuti khas di seluruh negara. Jika tarikh mula tidak dikira, menambah satu hari bekerja dari Selasa, 15 Disember menghasilkan Khamis, 17 Disember.
+
+Kalendar ini meliputi tahun 2026–2027 sahaja. Jika julat kiraan atau tarikh hasil tambah atau tolak melangkaui tahun tersebut, pengira akan memaparkan makluman. Masukkan tarikh cuti yang berkaitan di luar tempoh liputan di bawah **Cuti tambahan**.
 
 ## Kira hari bekerja
 

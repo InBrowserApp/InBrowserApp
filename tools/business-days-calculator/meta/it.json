@@ -1,4 +1,4 @@
 {
   "name": "Calcolatore di giorni lavorativi",
-  "description": "Conta i giorni lavorativi tra date e aggiunge o sottrae giorni lavorativi con weekend e festività personalizzati."
+  "description": "Conta, aggiungi o sottrai giorni lavorativi. Personalizza weekend e festività o scegli il calendario della Banca di Thailandia per gli istituti finanziari."
 }

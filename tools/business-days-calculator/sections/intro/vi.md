@@ -9,8 +9,16 @@ Hãy bắt đầu bằng cách chọn xem bạn muốn xác định trực tiế
 - Chọn theo: Cuối tuần / Ngày làm việc
 - Chọn những ngày là cuối tuần.
 - Chọn những ngày là ngày làm việc.
-- Ngày lễ: Tùy chọn. Ngày lễ rơi vào ngày làm việc sẽ bị loại trừ.
+- Ngày nghỉ bổ sung: Nhập mỗi ngày cần bỏ qua trên một dòng. Dùng năm dương lịch, ví dụ `2026-10-16`.
 - Ngày lễ vào cuối tuần đã được loại trừ bởi thiết lập cuối tuần.
+
+## Tính ngày làm việc theo lịch nghỉ của ngân hàng Thái Lan
+
+Trong mục **Lịch ngày nghỉ**, chọn **Tổ chức tài chính Thái Lan** để dùng những ngày nghỉ áp dụng trên toàn quốc do [Ngân hàng Trung ương Thái Lan](https://www.bot.or.th/en/financial-institutions-holiday.html) công bố cho năm 2026 và 2027. Lịch có sẵn này áp dụng cho các tổ chức tài chính và tổ chức tài chính chuyên biệt. Cơ quan nhà nước, người sử dụng lao động và từng chi nhánh có thể theo lịch khác. Nhập ngày nghỉ riêng trong mục **Ngày nghỉ bổ sung**. Nếu một ngày xuất hiện ở cả hai nơi, ngày đó chỉ bị loại trừ một lần.
+
+Ví dụ, từ ngày 14 đến ngày 18 tháng 12 năm 2026 có **4 ngày làm việc** nếu tính cả ngày bắt đầu và ngày kết thúc, đặt thứ Bảy và Chủ nhật là cuối tuần và chọn lịch này. Thứ Tư, ngày 16 tháng 12, được công bố là ngày nghỉ đặc biệt trên toàn quốc. Cộng một ngày làm việc vào thứ Ba, ngày 15 tháng 12, sẽ ra thứ Năm, ngày 17 tháng 12, khi bỏ qua ngày bắt đầu.
+
+Lịch có sẵn chỉ cung cấp ngày nghỉ cho giai đoạn 2026–2027. Nếu khoảng ngày cần đếm hoặc ngày sau khi cộng hay trừ nằm ngoài giai đoạn này, máy tính sẽ hiện ghi chú. Bạn có thể nhập các ngày nghỉ cần tính nằm ngoài giai đoạn đó trong mục **Ngày nghỉ bổ sung**.
 
 ## Đếm ngày làm việc
 

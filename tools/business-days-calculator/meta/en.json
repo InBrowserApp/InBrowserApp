@@ -1,4 +1,4 @@
 {
   "name": "Business Days Calculator",
-  "description": "Count business days between dates, and add or subtract business days with custom weekends and holidays."
+  "description": "Count, add, or subtract business days. Exclude custom weekends, enter your own holidays, or choose the Bank of Thailand financial institution calendar."
 }

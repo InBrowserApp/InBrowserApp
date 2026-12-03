@@ -22,6 +22,7 @@ type RangeCardProps = Readonly<{
   endDate: string
   includeEndpoints: boolean
   result: BusinessDayCountResult | null
+  calendarNotice?: string
   onStartDateChange: (value: string) => void
   onEndDateChange: (value: string) => void
   onIncludeEndpointsChange: (value: boolean) => void
@@ -79,6 +80,7 @@ function RangeCard({
   endDate,
   includeEndpoints,
   result,
+  calendarNotice,
   onStartDateChange,
   onEndDateChange,
   onIncludeEndpointsChange,
@@ -138,6 +140,12 @@ function RangeCard({
           />
           <span>{messages.includeEndpointsLabel}</span>
         </label>
+
+        {calendarNotice && (
+          <p role="status" className="text-sm text-muted-foreground">
+            {calendarNotice}
+          </p>
+        )}
 
         <div className="grid gap-4 md:grid-cols-2">
           <ResultStat

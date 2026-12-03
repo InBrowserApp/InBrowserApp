@@ -41,7 +41,7 @@ const messages: BusinessDaysCalculatorMessages = { meta, ...localizedMessages }
 ---
 
 <ToolPageShell title={meta.name} description={meta.description}>
-  <BusinessDaysCalculatorClient client:load messages={messages} />
+  <BusinessDaysCalculatorClient client:load lang={lang} messages={messages} />
 
   {
     IntroSection ? (

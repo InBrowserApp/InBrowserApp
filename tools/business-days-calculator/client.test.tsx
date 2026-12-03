@@ -11,51 +11,10 @@ import { afterEach, describe, expect, test } from "vitest"
 import BusinessDaysCalculatorClient from "./client"
 import { STORAGE_KEYS } from "./client/storage"
 
-const messages = {
-  meta: {
-    name: "Business Days Calculator",
-    description:
-      "Count business days between dates and shift dates with custom weekends and holidays.",
-  },
-  rulesTitle: "Business Day Rules",
-  selectionModeLabel: "Select by",
-  weekendDaysLabel: "Weekend days",
-  workingDaysLabel: "Working days",
-  weekendHint: "Select which days are weekends.",
-  workingHint: "Select which days are working days.",
-  noWorkingDaysLabel: "No working days selected.",
-  holidaysLabel: "Holidays",
-  holidayPlaceholder: "2026-01-15 (YYYY-MM-DD), one per line",
-  holidayHint: "Optional. Holidays on weekdays are excluded.",
-  holidayNote: "Weekend holidays are already excluded by weekend settings.",
-  invalidHolidaysLabel: "Invalid entries: {count}",
-  countTitle: "Count Business Days",
-  startDateLabel: "Start date",
-  endDateLabel: "End date",
-  includeEndpointsLabel: "Include start/end dates",
-  rangeSwappedLabel:
-    "End date is before start date; results use swapped dates.",
-  businessDaysLabel: "Business days",
-  totalDaysLabel: "Total days",
-  weekendDaysCountLabel: "Weekend days",
-  holidayDaysCountLabel: "Holidays (weekdays)",
-  offsetTitle: "Add/Subtract Business Days",
-  baseDateLabel: "Base date",
-  businessDaysOffsetLabel: "Business days",
-  includeStartLabel: "Count start date as day 1",
-  addLabel: "Add",
-  subtractLabel: "Subtract",
-  resultDateLabel: "Date",
-  copyLabel: "Copy",
-  copiedLabel: "Copied",
-  weekdaySunShort: "Sun",
-  weekdayMonShort: "Mon",
-  weekdayTueShort: "Tue",
-  weekdayWedShort: "Wed",
-  weekdayThuShort: "Thu",
-  weekdayFriShort: "Fri",
-  weekdaySatShort: "Sat",
-} as const
+import catalog from "./messages/en.json"
+import meta from "./meta/en.json"
+
+const messages = { meta, ...catalog }
 
 afterEach(() => {
   cleanup()
@@ -77,7 +36,7 @@ describe("BusinessDaysCalculatorClient", () => {
     )
     window.localStorage.setItem(STORAGE_KEYS.holidayInput, "2026-04-22")
 
-    render(<BusinessDaysCalculatorClient messages={messages} />)
+    render(<BusinessDaysCalculatorClient lang="en" messages={messages} />)
 
     const countCard = screen.getByTestId("business-days-count-card")
     const offsetCard = screen.getByTestId("business-days-offset-card")
@@ -113,7 +72,7 @@ describe("BusinessDaysCalculatorClient", () => {
       JSON.stringify([0, 6])
     )
 
-    render(<BusinessDaysCalculatorClient messages={messages} />)
+    render(<BusinessDaysCalculatorClient lang="en" messages={messages} />)
 
     const rulesCard = screen.getByTestId("business-days-rules-card")
     const countCard = screen.getByTestId("business-days-count-card")
@@ -140,12 +99,130 @@ describe("BusinessDaysCalculatorClient", () => {
     })
   })
 
+  test("applies the nationwide Thailand calendar without duplicating manual holidays", () => {
+    window.localStorage.setItem(STORAGE_KEYS.startDate, "2026-12-14")
+    window.localStorage.setItem(STORAGE_KEYS.endDate, "2026-12-18")
+    window.localStorage.setItem(STORAGE_KEYS.baseDate, "2026-12-15")
+    window.localStorage.setItem(STORAGE_KEYS.dayOffset, "1")
+
+    const { unmount } = render(
+      <BusinessDaysCalculatorClient lang="en" messages={messages} />
+    )
+    expect(screen.getByTestId("business-days-result").textContent).toBe("5")
+    expect(screen.getByTestId("add-date-result").textContent).toBe("2026-12-16")
+
+    fireEvent.click(
+      screen.getByRole("radio", { name: /Thailand financial institutions/ })
+    )
+    expect(screen.getByTestId("business-days-result").textContent).toBe("4")
+    expect(screen.getByTestId("holiday-days-result").textContent).toBe("1")
+    expect(screen.getByTestId("add-date-result").textContent).toBe("2026-12-17")
+    expect(
+      screen
+        .getByRole("link", { name: messages.holidayCalendarSource })
+        .getAttribute("href")
+    ).toBe("https://www.bot.or.th/en/financial-institutions-holiday.html")
+
+    const additional = screen.getByRole("textbox", {
+      name: messages.holidaysLabel,
+    })
+    fireEvent.change(additional, {
+      target: { value: "2026-12-16\n2026-12-18" },
+    })
+    expect(screen.getByTestId("business-days-result").textContent).toBe("3")
+    expect(screen.getByTestId("holiday-days-result").textContent).toBe("2")
+    unmount()
+
+    render(<BusinessDaysCalculatorClient lang="en" messages={messages} />)
+    expect(screen.getByTestId("business-days-result").textContent).toBe("3")
+    fireEvent.click(
+      screen.getByRole("radio", { name: messages.noHolidayCalendar })
+    )
+    expect(screen.getByTestId("holiday-input")).toHaveProperty(
+      "value",
+      "2026-12-16\n2026-12-18"
+    )
+    fireEvent.change(screen.getByTestId("holiday-input"), {
+      target: { value: "2026-12-18" },
+    })
+    expect(screen.getByTestId("business-days-result").textContent).toBe("4")
+  })
+
+  test("covers both published years and explains dates beyond the preset", () => {
+    window.localStorage.setItem(STORAGE_KEYS.thaiHolidayCalendar, "true")
+    window.localStorage.setItem(STORAGE_KEYS.startDate, "2026-12-30")
+    window.localStorage.setItem(STORAGE_KEYS.endDate, "2027-01-04")
+    window.localStorage.setItem(STORAGE_KEYS.baseDate, "2026-12-30")
+    window.localStorage.setItem(STORAGE_KEYS.dayOffset, "1")
+
+    render(<BusinessDaysCalculatorClient lang="th" messages={messages} />)
+    expect(
+      screen.getByRole("radio", { name: /พ\.ศ\. 2569–2570/ })
+    ).toHaveProperty("checked", true)
+    expect(screen.getByTestId("business-days-result").textContent).toBe("2")
+    expect(screen.getByTestId("holiday-days-result").textContent).toBe("2")
+    expect(screen.getByTestId("add-date-result").textContent).toBe("2027-01-04")
+    expect(screen.queryByText(/extends beyond/)).toBeNull()
+
+    fireEvent.change(screen.getByTestId("end-date-input"), {
+      target: { value: "2028-01-03" },
+    })
+    expect(
+      within(screen.getByTestId("business-days-count-card")).getByRole("status")
+        .textContent
+    ).toContain("2569–2570")
+    fireEvent.change(screen.getByTestId("base-date-input"), {
+      target: { value: "2027-12-30" },
+    })
+    expect(screen.getByTestId("add-date-result").textContent).toBe("2028-01-03")
+    expect(
+      within(screen.getByTestId("business-days-offset-card")).getByRole(
+        "status"
+      ).textContent
+    ).toContain("2569–2570")
+  })
+
+  test.each([
+    ["2025-12-31", "2026-01-02", "1", false],
+    ["2028-01-01", "2027-12-30", "1", false],
+    ["2025-12-30", "2025-12-31", "0", false],
+    ["2025-12-30", "2026-01-02", "2", true],
+  ])(
+    "checks calendar coverage for the counted dates inside %s through %s",
+    (start, end, totalDays, showNotice) => {
+      window.localStorage.setItem(STORAGE_KEYS.thaiHolidayCalendar, "true")
+      window.localStorage.setItem(STORAGE_KEYS.includeEndpoints, "false")
+      window.localStorage.setItem(STORAGE_KEYS.startDate, start)
+      window.localStorage.setItem(STORAGE_KEYS.endDate, end)
+
+      render(<BusinessDaysCalculatorClient lang="en" messages={messages} />)
+
+      const countCard = within(screen.getByTestId("business-days-count-card"))
+      expect(countCard.getByTestId("total-days-result").textContent).toBe(
+        totalDays
+      )
+      expect(Boolean(countCard.queryByText(/extends beyond/))).toBe(showNotice)
+    }
+  )
+
+  test("leaves Bangkok-specific days available as manual additions", () => {
+    window.localStorage.setItem(STORAGE_KEYS.thaiHolidayCalendar, "true")
+    window.localStorage.setItem(STORAGE_KEYS.startDate, "2026-10-16")
+    window.localStorage.setItem(STORAGE_KEYS.endDate, "2026-10-16")
+    render(<BusinessDaysCalculatorClient lang="en" messages={messages} />)
+    expect(screen.getByTestId("business-days-result").textContent).toBe("1")
+    fireEvent.change(screen.getByTestId("holiday-input"), {
+      target: { value: "2026-10-16" },
+    })
+    expect(screen.getByTestId("business-days-result").textContent).toBe("0")
+  })
+
   test("shows invalid holiday feedback and no-working-days guardrails", async () => {
     window.localStorage.setItem(STORAGE_KEYS.startDate, "2026-04-20")
     window.localStorage.setItem(STORAGE_KEYS.endDate, "2026-04-20")
     window.localStorage.setItem(STORAGE_KEYS.baseDate, "2026-04-20")
 
-    render(<BusinessDaysCalculatorClient messages={messages} />)
+    render(<BusinessDaysCalculatorClient lang="en" messages={messages} />)
 
     const rulesCard = screen.getByTestId("business-days-rules-card")
     const offsetCard = screen.getByTestId("business-days-offset-card")
@@ -176,7 +253,7 @@ describe("BusinessDaysCalculatorClient", () => {
     window.localStorage.setItem(STORAGE_KEYS.dayOffset, "1")
     window.localStorage.setItem(STORAGE_KEYS.includeStart, "true")
 
-    render(<BusinessDaysCalculatorClient messages={messages} />)
+    render(<BusinessDaysCalculatorClient lang="en" messages={messages} />)
 
     const countCard = screen.getByTestId("business-days-count-card")
     const offsetCard = screen.getByTestId("business-days-offset-card")
@@ -210,7 +287,7 @@ describe("BusinessDaysCalculatorClient", () => {
     window.localStorage.setItem(STORAGE_KEYS.baseDate, "2026-04-20")
     window.localStorage.setItem(STORAGE_KEYS.dayOffset, "2")
 
-    render(<BusinessDaysCalculatorClient messages={messages} />)
+    render(<BusinessDaysCalculatorClient lang="en" messages={messages} />)
 
     const countCard = screen.getByTestId("business-days-count-card")
     const offsetCard = screen.getByTestId("business-days-offset-card")

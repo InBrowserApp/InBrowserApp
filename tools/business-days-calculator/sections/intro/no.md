@@ -9,8 +9,16 @@ Start med å velge om du vil definere hvilke helgedager som skal utelates, eller
 - Velg etter: Helger / Arbeidsdager
 - Velg hvilke dager som er helger.
 - Velg hvilke dager som er arbeidsdager.
-- Fridager: Valgfritt. Fridager på hverdager ekskluderes.
+- **Ekstra fridager** lar deg angi flere datoer som skal utelates, én per linje. Bruk årstall fra den gregorianske kalenderen, som i `2026-10-16`.
 - Fridager i helger er allerede ekskludert av helgeinnstillingene.
+
+## Beregn arbeidsdager med thailandske bankfridager
+
+Under **Kalender for fridager** velger du **Finansinstitusjoner i Thailand** for å bruke de landsdekkende fridagene som [Thailands sentralbank](https://www.bot.or.th/en/financial-institutions-holiday.html) har publisert for 2026 og 2027. Kalenderen gjelder finansinstitusjoner og spesialiserte finansinstitusjoner. Offentlige kontorer, enkelte arbeidsgivere og bestemte filialer kan ha andre fridager. Legg inn disse under **Ekstra fridager**. Datoer som står begge steder, utelates én gang.
+
+Fra 14. til 18. desember 2026 er det **4 arbeidsdager** når du tar med begge datoene, har lørdag og søndag som helg og velger kalenderen. Onsdag 16. desember ble erklært en ekstra landsdekkende fridag. Legger du én arbeidsdag til tirsdag 15. desember med startdatoen utelatt, får du torsdag 17. desember.
+
+Kalenderen dekker 2026–2027. Kalkulatoren viser en merknad hvis et datointervall eller en beregnet dato ligger utenfor disse årene. Legg inn aktuelle datoer utenfor perioden under **Ekstra fridager**.
 
 ## Tell arbeidsdager
 

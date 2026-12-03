@@ -9,8 +9,16 @@ Wähle zuerst, ob du ausgeschlossene Wochenendtage oder einzubeziehende Arbeitst
 - Auswahl nach: Wochenenden / Arbeitstage
 - Wähle aus, welche Tage Wochenenden sind.
 - Wähle aus, welche Tage Arbeitstage sind.
-- Feiertage: Optional. Feiertage an Werktagen werden ausgeschlossen.
+- Weitere Feiertage: Trage zusätzliche freie Tage einzeln pro Zeile ein. Verwende gregorianische Jahreszahlen, etwa `2026-10-16`.
 - Feiertage am Wochenende sind durch die Wochenendeinstellungen bereits ausgeschlossen.
+
+## Arbeitstage mit thailändischen Bankfeiertagen berechnen
+
+Wähle unter **Feiertagskalender** die Vorlage **Thailändische Finanzinstitute**, um die landesweiten Feiertage der [thailändischen Zentralbank](https://www.bot.or.th/en/financial-institutions-holiday.html) für 2026 und 2027 zu übernehmen. Die Vorlage gilt für Finanzinstitute und spezialisierte Finanzinstitute. Behörden, einzelne Arbeitgeber und Filialen können andere Schließtage haben. Trage solche Tage unter **Weitere Feiertage** ein. Jeder Feiertag wird einmal abgezogen, auch wenn er in beiden Listen steht.
+
+Vom 14. bis 18. Dezember 2026 liegen beispielsweise **4 Arbeitstage**, wenn du beide Randtage einbeziehst, Samstag und Sonntag als Wochenende festlegst und die Vorlage auswählst. Mittwoch, der 16. Dezember, wurde landesweit zum Sonderfeiertag erklärt. Wenn du zum Dienstag, dem 15. Dezember, einen Arbeitstag addierst und den Starttag dabei auslässt, erhältst du Donnerstag, den 17. Dezember.
+
+Die Vorlage deckt die Jahre 2026 und 2027 ab. Der Rechner zeigt einen Hinweis, wenn der Zeitraum oder das berechnete Datum außerhalb dieser Jahre liegt. Feiertage außerhalb der abgedeckten Jahre kannst du unter **Weitere Feiertage** ergänzen.
 
 ## Arbeitstage zählen
 

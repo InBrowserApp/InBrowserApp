@@ -10,6 +10,7 @@ const STORAGE_KEYS = {
   weekdayMode: "tools:business-days-calculator:weekday-mode",
   weekendDays: "tools:business-days-calculator:weekend-days",
   holidayInput: "tools:business-days-calculator:holiday-input",
+  thaiHolidayCalendar: "tools:business-days-calculator:thai-holiday-calendar",
 } as const
 
 function readStoredString(key: string, fallback: string) {
