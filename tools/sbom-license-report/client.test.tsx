@@ -28,6 +28,28 @@ it("shows missing entries first and downloads all groups, including collapsed on
   expect(screen.getByText(m.drop)).toBeTruthy()
 })
 
+it("keeps a long missing group first and lets the user expand every entry", async () => {
+  const packages = [
+    ...Array.from({ length: 11 }, (_, index) => ({ name: `missing-${index}` })),
+    { name: "licensed", licenseDeclared: "MIT" },
+  ]
+  const inventory = JSON.stringify({ spdxVersion: "SPDX-2.3", packages })
+  const { container } = render(<Client messages={m} lang="en" />)
+  const picker = container.querySelector("input[type=file]")!
+  fireEvent.change(picker, {
+    target: { files: [new File([inventory], "large.json")] },
+  })
+  await screen.findByText("MIT")
+  const [missing, licensed] = container.querySelectorAll("details")
+  const summary = missing?.querySelector("summary")
+  expect(summary?.textContent).toContain(m.missing)
+  expect(licensed?.querySelector("summary")?.textContent).toContain("MIT")
+  expect(missing).toHaveProperty("open", false)
+  fireEvent.click(summary!)
+  expect(missing).toHaveProperty("open", true)
+  expect(missing?.querySelectorAll("li")).toHaveLength(11)
+})
+
 it("recovers from a bad file and distinguishes an empty inventory", async () => {
   const { container } = render(<Client messages={m} lang="en" />)
   const picker = container.querySelector("input[type=file]")!

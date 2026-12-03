@@ -2,7 +2,7 @@
 
 import { expect, it } from "vitest"
 import m from "./messages/en.json"
-import { readLicenseReport } from "./read"
+import { readLicenseReport, readLicenseReportFile } from "./read"
 import { makeCsv } from "./report-csv"
 
 it("groups SPDX licenseDeclared expressions and reports unresolved declarations", () => {
@@ -126,6 +126,36 @@ it("reads CycloneDX XML expressions, including the detailed expression attribute
     "MIT OR Apache-2.0",
   ])
   expect(report.missing.map((item) => item.name)).toEqual(["undocumented"])
+})
+
+const accentedXml =
+  '<bom xmlns="http://cyclonedx.org/schema/bom/1.6"><components>' +
+  "<component><name>été</name><licenses><license><name>licence privée</name>" +
+  "</license></licenses></component></components></bom>"
+
+it.each([
+  [
+    "declared ISO-8859-1",
+    Buffer.from(
+      `<?xml version="1.0" encoding="ISO-8859-1"?>${accentedXml}`,
+      "latin1"
+    ),
+  ],
+  ["UTF-8 BOM", Buffer.from("\ufeff" + accentedXml, "utf8")],
+  ["UTF-16LE BOM", Buffer.from("\ufeff" + accentedXml, "utf16le")],
+  ["UTF-16BE leading XML", Buffer.from(accentedXml, "utf16le").swap16()],
+])("preserves accented text in %s XML", async (_, encoded) => {
+  const file = new File([Uint8Array.from(encoded)], "accented.cdx.xml")
+  expect(await readLicenseReportFile(file)).toMatchObject({
+    groups: [{ license: "licence privée", components: [{ name: "été" }] }],
+  })
+})
+
+it("rejects invalid UTF-8 instead of replacing unreadable text", async () => {
+  const bytes = Uint8Array.from(Buffer.from(accentedXml, "latin1"))
+  await expect(
+    readLicenseReportFile(new File([bytes], "invalid.cdx.xml"))
+  ).rejects.toBeInstanceOf(TypeError)
 })
 
 it.each([

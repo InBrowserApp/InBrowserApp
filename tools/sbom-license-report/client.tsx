@@ -13,7 +13,7 @@ import { Spinner } from "@workspace/ui/components/ui/spinner"
 import { ChevronDown, Download, Folder, ListTree } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { sampleSbom } from "./example"
-import { readLicenseReport } from "./read"
+import { readLicenseReportFile } from "./read"
 import { makeCsv } from "./report-csv"
 import type English from "./messages/en.json"
 import type { Report } from "./read"
@@ -21,19 +21,24 @@ import type { Report } from "./read"
 type Messages = Omit<typeof English, "guide">
 type Result = { file: File } & ({ report: Report } | { error: true })
 
+const initialGroupLimit = 10
+
 function ReportGroup({
   title,
   components,
-  open,
+  initiallyOpen,
   format,
 }: {
   title: string
   components: Report["missing"]
-  open?: boolean
+  initiallyOpen: boolean
   format: Intl.NumberFormat
 }) {
   return (
-    <details className="group/section rounded-lg border" open={open}>
+    <details
+      className="group/section rounded-lg border"
+      open={initiallyOpen && components.length <= initialGroupLimit}
+    >
       <summary className="flex cursor-pointer list-none items-center justify-between gap-3 rounded-lg px-3 py-2.5 text-sm font-medium focus-visible:ring-2 focus-visible:ring-ring [&::-webkit-details-marker]:hidden">
         <span className="min-w-0 wrap-anywhere">
           <bdi>{title}</bdi>
@@ -119,7 +124,10 @@ function ReportDetails({
       </header>
       <dl className="grid grid-cols-1 gap-2 min-[360px]:grid-cols-3">
         {metrics.map(([label, count]) => (
-          <div key={label} className="rounded-lg border px-3 py-2.5">
+          <div
+            key={label}
+            className="min-w-0 rounded-lg border px-3 py-2.5 wrap-anywhere"
+          >
             <dt className="text-xs text-muted-foreground">{label}</dt>
             <dd className="text-lg font-semibold tabular-nums">
               {format.format(count)}
@@ -134,7 +142,7 @@ function ReportDetails({
               title={m.missing}
               components={report.missing}
               format={format}
-              open
+              initiallyOpen
             />
           ) : null}
           {report.groups.map(({ license, components }, index) => (
@@ -143,7 +151,7 @@ function ReportDetails({
               title={license}
               components={components}
               format={format}
-              open={!report.missing.length && index === 0}
+              initiallyOpen={!report.missing.length && index === 0}
             />
           ))}
         </div>
@@ -172,17 +180,14 @@ export default function Client({
   useEffect(() => {
     if (!file) return
     let stale = false
-    void file
-      .text()
-      .then(readLicenseReport)
-      .then(
-        (report) => {
-          if (!stale) setResult({ file, report })
-        },
-        () => {
-          if (!stale) setResult({ file, error: true })
-        }
-      )
+    void readLicenseReportFile(file).then(
+      (report) => {
+        if (!stale) setResult({ file, report })
+      },
+      () => {
+        if (!stale) setResult({ file, error: true })
+      }
+    )
     return () => {
       stale = true
     }

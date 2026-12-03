@@ -191,6 +191,30 @@ function readSbom(source: string) {
   throw new Error("Unsupported SBOM format")
 }
 
+function sourceEncoding(bytes: Uint8Array) {
+  const [first, second] = bytes
+  if ((first === 0xff && second === 0xfe) || (first === 0x3c && second === 0))
+    return "utf-16le"
+  if ((first === 0xfe && second === 0xff) || (first === 0 && second === 0x3c))
+    return "utf-16be"
+
+  // UTF-8 takes precedence for files with a UTF-8 BOM. Otherwise, an
+  // ASCII-compatible encoding can identify itself in the XML declaration.
+  if (first !== 0x3c || second !== 0x3f) return "utf-8"
+  const end = bytes.indexOf(0x3e)
+  const declaration = new TextDecoder().decode(bytes.subarray(0, end + 1))
+  return (
+    /^<\?xml\s[^?]*?\bencoding\s*=\s*(["'])([^"']+)\1/.exec(declaration)?.[2] ??
+    "utf-8"
+  )
+}
+
+export async function readLicenseReportFile(file: Blob) {
+  const bytes = new Uint8Array(await file.arrayBuffer())
+  const decoder = new TextDecoder(sourceEncoding(bytes), { fatal: true })
+  return readLicenseReport(decoder.decode(bytes))
+}
+
 export function readLicenseReport(source: string): Report {
   const { format, components } = readSbom(source)
   const missing: Component[] = []
