@@ -1,0 +1,17 @@
+{
+  "from": "Eingabekoordinaten",
+  "to": "Umgerechnete Koordinaten",
+  "latitude": "Breitengrad",
+  "longitude": "Längengrad",
+  "swap": "Koordinatensysteme tauschen",
+  "example": "Beispiel für Peking laden",
+  "copy": "Breiten- und Längengrad kopieren",
+  "copied": "Kopiert",
+  "inputHelp": "Gib die Koordinaten eines Orts in Festlandchina in Dezimalgrad ein.",
+  "invalid": "Gib einen Breitengrad zwischen −90 und 90 und einen Längengrad zwischen −180 und 180 ein.",
+  "outside": "Dieser Ort liegt außerhalb des Bereichs, den der Umrechner näherungsweise für Festlandchina abdeckt.",
+  "about": "Wann du Koordinaten zwischen WGS84 und GCJ-02 umrechnest",
+  "workflow": "Verwende WGS84 für GPS-Messwerte und GIS-Daten. Rechne nach GCJ-02 um, um den Punkt auf einer Karte von Festlandchina anzuzeigen, die dieses System verwendet, etwa AMap. Mit der Umrechnung in Gegenrichtung kannst du einen GCJ-02-Punkt mit WGS84-Daten verwenden. Prüfe beim Einfügen in eine andere Anwendung die Reihenfolge der Koordinaten.",
+  "accuracy": "Abdeckung und Genauigkeit",
+  "accuracyDetails": "Die Umrechnung ist näherungsweise. Der Umrechner prüft anhand der Umrisse von Natural Earth, ob ein Punkt in Festlandchina liegt. In Grenz- und Küstennähe kann das Ergebnis von dem eines Kartenanbieters abweichen. Deine Koordinaten werden in deinem Browser verarbeitet."
+}

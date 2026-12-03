@@ -3873,6 +3873,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wedding-seating-chart-maker",
   },
   {
+    category: "geo",
+    name: "Konwerter współrzędnych WGS84 ↔ GCJ-02",
+    slug: "wgs84-gcj02-converter",
+  },
+  {
     category: "document",
     name: "Przeglądarka czatów WhatsApp",
     slug: "whatsapp-chat-viewer",

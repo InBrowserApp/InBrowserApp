@@ -1,0 +1,4 @@
+{
+  "name": "Koordinatomvandlare för WGS84 och GCJ-02",
+  "description": "Omvandla latitud och longitud i decimalgrader mellan GPS-koordinater i WGS84 och GCJ-02, koordinatsystemet som AMap använder på det kinesiska fastlandet. Byt riktning och kopiera resultatet."
+}

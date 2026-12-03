@@ -1,0 +1,17 @@
+{
+  "from": "Tọa độ đầu vào",
+  "to": "Tọa độ đã chuyển đổi",
+  "latitude": "Vĩ độ",
+  "longitude": "Kinh độ",
+  "swap": "Đổi chiều chuyển đổi",
+  "example": "Tải ví dụ Bắc Kinh",
+  "copy": "Sao chép vĩ độ, kinh độ",
+  "copied": "Đã sao chép",
+  "inputHelp": "Nhập tọa độ theo độ thập phân của một vị trí tại Trung Quốc đại lục.",
+  "invalid": "Nhập vĩ độ từ −90 đến 90 và kinh độ từ −180 đến 180.",
+  "outside": "Vị trí này nằm ngoài phạm vi gần đúng của công cụ tại Trung Quốc đại lục.",
+  "about": "Khi nào cần chuyển đổi tọa độ WGS84 và GCJ-02?",
+  "workflow": "Dùng WGS84 cho số đo GPS và dữ liệu GIS. Chuyển sang GCJ-02 để đặt điểm trên bản đồ Trung Quốc đại lục sử dụng hệ tọa độ này, chẳng hạn như AMap. Đổi chiều chuyển đổi để dùng điểm GCJ-02 với dữ liệu WGS84. Kiểm tra thứ tự tọa độ trước khi dán vào ứng dụng khác.",
+  "accuracy": "Phạm vi và độ chính xác",
+  "accuracyDetails": "Công cụ áp dụng phép chuyển đổi gần đúng và dùng đường ranh giới từ Natural Earth để xác định điểm có thuộc Trung Quốc đại lục hay không. Kết quả gần biên giới hoặc bờ biển có thể khác với kết quả của nhà cung cấp bản đồ. Tọa độ được xử lý ngay trong trình duyệt."
+}

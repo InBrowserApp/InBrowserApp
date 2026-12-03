@@ -3873,6 +3873,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wedding-seating-chart-maker",
   },
   {
+    category: "geo",
+    name: "Coördinaten omrekenen tussen WGS84 en GCJ-02",
+    slug: "wgs84-gcj02-converter",
+  },
+  {
     category: "document",
     name: "WhatsApp-chatviewer",
     slug: "whatsapp-chat-viewer",

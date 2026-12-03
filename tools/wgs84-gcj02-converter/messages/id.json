@@ -1,0 +1,17 @@
+{
+  "from": "Koordinat masukan",
+  "to": "Koordinat hasil konversi",
+  "latitude": "Lintang",
+  "longitude": "Bujur",
+  "swap": "Tukar sistem koordinat",
+  "example": "Muat contoh Beijing",
+  "copy": "Salin lintang, bujur",
+  "copied": "Disalin",
+  "inputHelp": "Masukkan koordinat dalam derajat desimal untuk lokasi di Tiongkok daratan.",
+  "invalid": "Masukkan lintang antara −90 dan 90 serta bujur antara −180 dan 180.",
+  "outside": "Lokasi ini berada di luar perkiraan cakupan konverter di Tiongkok daratan.",
+  "about": "Kapan perlu mengonversi koordinat WGS84 dan GCJ-02",
+  "workflow": "Gunakan WGS84 untuk pembacaan GPS dan data GIS. Konversi ke GCJ-02 untuk menempatkan titik di peta Tiongkok daratan yang memakai sistem ini, seperti AMap. Balik arah konversi untuk menggunakan titik GCJ-02 dengan data WGS84. Periksa urutan koordinat sebelum menempelkan hasil ke aplikasi lain.",
+  "accuracy": "Cakupan dan akurasi",
+  "accuracyDetails": "Konverter menggunakan transformasi perkiraan dan garis batas dari Natural Earth untuk memeriksa apakah suatu titik berada di Tiongkok daratan. Hasil di dekat perbatasan atau pesisir dapat berbeda dari hasil penyedia peta. Koordinat diproses di browser Anda."
+}

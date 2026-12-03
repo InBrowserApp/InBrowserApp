@@ -1,0 +1,4 @@
+{
+  "name": "Konverter Koordinat WGS84 ↔ GCJ-02",
+  "description": "Konversi lintang dan bujur dalam derajat desimal antara koordinat GPS WGS84 dan GCJ-02, sistem koordinat yang digunakan AMap di Tiongkok daratan. Tukar arah konversi dan salin hasilnya."
+}

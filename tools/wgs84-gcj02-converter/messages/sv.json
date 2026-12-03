@@ -1,0 +1,17 @@
+{
+  "from": "Inmatade koordinater",
+  "to": "Omvandlade koordinater",
+  "latitude": "Latitud",
+  "longitude": "Longitud",
+  "swap": "Byt plats på koordinatsystemen",
+  "example": "Läs in ett exempel från Peking",
+  "copy": "Kopiera latitud, longitud",
+  "copied": "Kopierat",
+  "inputHelp": "Ange koordinaterna för en plats på det kinesiska fastlandet i decimalgrader.",
+  "invalid": "Ange en latitud från −90 till 90 och en longitud från −180 till 180.",
+  "outside": "Platsen ligger utanför det ungefärliga täckningsområdet på det kinesiska fastlandet.",
+  "about": "När du behöver omvandla mellan WGS84 och GCJ-02",
+  "workflow": "Använd WGS84 för GPS-avläsningar och GIS-data. Omvandla till GCJ-02 om punkten ska visas på en karta över det kinesiska fastlandet som använder GCJ-02, till exempel AMap. Omvandla åt andra hållet för att använda en GCJ-02-punkt med WGS84-data. Kontrollera koordinatordningen när du klistrar in resultatet i ett annat program.",
+  "accuracy": "Täckning och noggrannhet",
+  "accuracyDetails": "Omvandlingen är ungefärlig. Gränserna från Natural Earth används för att avgöra om punkten ligger på det kinesiska fastlandet. Vid gränsen eller kusten kan resultatet skilja sig från kartleverantörens. Dina koordinater behandlas i webbläsaren."
+}

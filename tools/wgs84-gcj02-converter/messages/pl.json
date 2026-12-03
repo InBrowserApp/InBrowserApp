@@ -1,0 +1,17 @@
+{
+  "from": "Współrzędne wejściowe",
+  "to": "Przeliczone współrzędne",
+  "latitude": "Szerokość geograficzna",
+  "longitude": "Długość geograficzna",
+  "swap": "Zamień układy współrzędnych",
+  "example": "Wczytaj przykład z Pekinu",
+  "copy": "Kopiuj szerokość, długość",
+  "copied": "Skopiowano",
+  "inputHelp": "Wpisz współrzędne punktu w Chinach kontynentalnych w stopniach dziesiętnych.",
+  "invalid": "Wpisz szerokość geograficzną od −90 do 90 i długość geograficzną od −180 do 180.",
+  "outside": "Punkt leży poza przybliżonym obszarem obsługiwanym przez konwerter w Chinach kontynentalnych.",
+  "about": "Kiedy przeliczać współrzędne między WGS84 a GCJ-02",
+  "workflow": "Używaj WGS84 do odczytów GPS i danych GIS. Przelicz współrzędne na GCJ-02, aby nanieść punkt na mapę Chin kontynentalnych korzystającą z tego układu, taką jak AMap. Przelicz w drugą stronę, aby użyć punktu z GCJ-02 z danymi w WGS84. Przy wklejaniu do innej aplikacji sprawdź kolejność współrzędnych.",
+  "accuracy": "Zasięg i dokładność",
+  "accuracyDetails": "Konwerter stosuje przybliżone przeliczenie i korzysta z obrysu Natural Earth, aby sprawdzić, czy punkt znajduje się w Chinach kontynentalnych. W pobliżu granicy lub wybrzeża wynik może się różnić od wyniku dostawcy map. Współrzędne są przetwarzane w przeglądarce."
+}

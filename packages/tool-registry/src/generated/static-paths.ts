@@ -71210,6 +71210,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "wgs84-gcj02-converter",
+    language: "ar",
+  },
+  {
+    slug: "wgs84-gcj02-converter",
+    language: "de",
+  },
+  {
+    slug: "wgs84-gcj02-converter",
+    language: "en",
+  },
+  {
+    slug: "wgs84-gcj02-converter",
+    language: "es",
+  },
+  {
+    slug: "wgs84-gcj02-converter",
+    language: "fr",
+  },
+  {
+    slug: "wgs84-gcj02-converter",
+    language: "he",
+  },
+  {
+    slug: "wgs84-gcj02-converter",
+    language: "hi",
+  },
+  {
+    slug: "wgs84-gcj02-converter",
+    language: "id",
+  },
+  {
+    slug: "wgs84-gcj02-converter",
+    language: "it",
+  },
+  {
+    slug: "wgs84-gcj02-converter",
+    language: "ja",
+  },
+  {
+    slug: "wgs84-gcj02-converter",
+    language: "ko",
+  },
+  {
+    slug: "wgs84-gcj02-converter",
+    language: "ms",
+  },
+  {
+    slug: "wgs84-gcj02-converter",
+    language: "nl",
+  },
+  {
+    slug: "wgs84-gcj02-converter",
+    language: "no",
+  },
+  {
+    slug: "wgs84-gcj02-converter",
+    language: "pl",
+  },
+  {
+    slug: "wgs84-gcj02-converter",
+    language: "pt",
+  },
+  {
+    slug: "wgs84-gcj02-converter",
+    language: "ru",
+  },
+  {
+    slug: "wgs84-gcj02-converter",
+    language: "sv",
+  },
+  {
+    slug: "wgs84-gcj02-converter",
+    language: "th",
+  },
+  {
+    slug: "wgs84-gcj02-converter",
+    language: "tr",
+  },
+  {
+    slug: "wgs84-gcj02-converter",
+    language: "vi",
+  },
+  {
+    slug: "wgs84-gcj02-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "wgs84-gcj02-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "whatsapp-chat-viewer",
     language: "ar",
   },

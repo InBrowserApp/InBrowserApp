@@ -3873,6 +3873,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wedding-seating-chart-maker",
   },
   {
+    category: "geo",
+    name: "WGS84 與 GCJ-02 座標轉換器",
+    slug: "wgs84-gcj02-converter",
+  },
+  {
     category: "document",
     name: "WhatsApp 對話記錄檢視器",
     slug: "whatsapp-chat-viewer",

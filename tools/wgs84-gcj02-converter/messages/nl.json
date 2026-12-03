@@ -1,0 +1,17 @@
+{
+  "from": "Invoercoördinaten",
+  "to": "Omgerekende coördinaten",
+  "latitude": "Breedtegraad",
+  "longitude": "Lengtegraad",
+  "swap": "Coördinatenstelsels omwisselen",
+  "example": "Voorbeeld met Beijing laden",
+  "copy": "Kopieer breedtegraad, lengtegraad",
+  "copied": "Gekopieerd",
+  "inputHelp": "Voer de coördinaten van een locatie op het Chinese vasteland in decimale graden in.",
+  "invalid": "Voer een breedtegraad van −90 tot 90 en een lengtegraad van −180 tot 180 in.",
+  "outside": "Deze locatie valt buiten het geschatte dekkingsgebied op het Chinese vasteland.",
+  "about": "Wanneer je coördinaten tussen WGS84 en GCJ-02 omrekent",
+  "workflow": "Gebruik WGS84 voor gps-metingen en GIS-gegevens. Reken de coördinaten om naar GCJ-02 om een punt op een kaart van het Chinese vasteland te plaatsen die GCJ-02 gebruikt, zoals AMap. Reken in de andere richting om een GCJ-02-punt te gebruiken met WGS84-gegevens. Controleer de volgorde van de coördinaten voordat je ze in een andere app plakt.",
+  "accuracy": "Dekking en nauwkeurigheid",
+  "accuracyDetails": "De omrekening is bij benadering. De begrenzing van Natural Earth bepaalt of een punt op het Chinese vasteland ligt. Dicht bij de grens of kust kan het resultaat afwijken van dat van een kaartaanbieder. Je coördinaten worden in je browser verwerkt."
+}
