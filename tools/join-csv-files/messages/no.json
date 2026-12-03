@@ -1,0 +1,23 @@
+{
+  "first": "Første CSV-fil",
+  "second": "Andre CSV-fil",
+  "chooseFile": "Velg CSV-fil",
+  "changeFile": "Bytt fil",
+  "dropHint": "eller slipp den her",
+  "example": "Prøv et eksempel med priser og lager",
+  "reading": "Leser CSV-filen…",
+  "invalid": "Kunne ikke lese CSV-filen. Velg en lesbar CSV-fil med kolonneoverskrifter.",
+  "keyColumn": "Koblingskolonne",
+  "chooseColumn": "Velg en kolonne",
+  "keyHint": "Velg kolonnene som inneholder samme type ID-er, for eksempel varenummer.",
+  "join": "Koble sammen filene",
+  "result": "Sammenkoblede data",
+  "all": "Alle rader",
+  "matched": "Med treff",
+  "firstOnly": "Bare i første fil",
+  "secondOnly": "Bare i andre fil",
+  "status": "Treffstatus",
+  "download": "Last ned CSV",
+  "noRows": "Ingen rader i denne visningen.",
+  "preview": "Viser de første {count} radene i denne visningen."
+}

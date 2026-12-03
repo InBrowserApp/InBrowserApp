@@ -1788,6 +1788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "jmespath-tester",
   },
   {
+    category: "spreadsheet",
+    name: "कॉलम के आधार पर CSV फ़ाइलें जोड़ें",
+    slug: "join-csv-files",
+  },
+  {
     category: "json",
     name: "JSON अंतर और पथ",
     slug: "json-diff-path",

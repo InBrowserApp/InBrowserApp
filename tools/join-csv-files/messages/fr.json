@@ -1,0 +1,23 @@
+{
+  "first": "Premier CSV",
+  "second": "Deuxième CSV",
+  "chooseFile": "Choisir un CSV",
+  "changeFile": "Remplacer le fichier",
+  "dropHint": "ou déposez-le ici",
+  "example": "Essayer avec un exemple de tarifs et de stocks",
+  "reading": "Lecture du CSV…",
+  "invalid": "Impossible de lire ce fichier. Choisissez un CSV valide avec des en-têtes de colonne.",
+  "keyColumn": "Colonne de correspondance",
+  "chooseColumn": "Choisir une colonne",
+  "keyHint": "Choisissez les colonnes qui contiennent les mêmes identifiants, par exemple les références produit (SKU).",
+  "join": "Joindre les fichiers",
+  "result": "Données combinées",
+  "all": "Toutes les lignes",
+  "matched": "Avec correspondance",
+  "firstOnly": "Premier fichier uniquement",
+  "secondOnly": "Deuxième fichier uniquement",
+  "status": "Statut de correspondance",
+  "download": "Télécharger le CSV",
+  "noRows": "Aucune ligne dans cette vue.",
+  "preview": "Aperçu des {count} premières lignes de cette vue."
+}

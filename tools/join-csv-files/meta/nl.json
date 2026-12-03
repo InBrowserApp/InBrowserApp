@@ -1,0 +1,4 @@
+{
+  "name": "CSV-bestanden koppelen op kolom",
+  "description": "Koppel twee CSV-bestanden op artikelcode (SKU), bestel-ID of een andere kolom. Bekijk de gecombineerde gegevens, vind rijen zonder match en download een nieuw CSV-bestand in je browser."
+}

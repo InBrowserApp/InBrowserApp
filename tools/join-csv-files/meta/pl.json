@@ -1,0 +1,4 @@
+{
+  "name": "Łączenie plików CSV według kolumny",
+  "description": "Połącz dwa pliki CSV według SKU, ID zamówienia lub innej kolumny. Sprawdź połączone dane, znajdź niedopasowane wiersze w obu plikach i pobierz nowy CSV w przeglądarce."
+}

@@ -32846,6 +32846,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "join-csv-files",
+    language: "ar",
+  },
+  {
+    slug: "join-csv-files",
+    language: "de",
+  },
+  {
+    slug: "join-csv-files",
+    language: "en",
+  },
+  {
+    slug: "join-csv-files",
+    language: "es",
+  },
+  {
+    slug: "join-csv-files",
+    language: "fr",
+  },
+  {
+    slug: "join-csv-files",
+    language: "he",
+  },
+  {
+    slug: "join-csv-files",
+    language: "hi",
+  },
+  {
+    slug: "join-csv-files",
+    language: "id",
+  },
+  {
+    slug: "join-csv-files",
+    language: "it",
+  },
+  {
+    slug: "join-csv-files",
+    language: "ja",
+  },
+  {
+    slug: "join-csv-files",
+    language: "ko",
+  },
+  {
+    slug: "join-csv-files",
+    language: "ms",
+  },
+  {
+    slug: "join-csv-files",
+    language: "nl",
+  },
+  {
+    slug: "join-csv-files",
+    language: "no",
+  },
+  {
+    slug: "join-csv-files",
+    language: "pl",
+  },
+  {
+    slug: "join-csv-files",
+    language: "pt",
+  },
+  {
+    slug: "join-csv-files",
+    language: "ru",
+  },
+  {
+    slug: "join-csv-files",
+    language: "sv",
+  },
+  {
+    slug: "join-csv-files",
+    language: "th",
+  },
+  {
+    slug: "join-csv-files",
+    language: "tr",
+  },
+  {
+    slug: "join-csv-files",
+    language: "vi",
+  },
+  {
+    slug: "join-csv-files",
+    language: "zh-CN",
+  },
+  {
+    slug: "join-csv-files",
+    language: "zh-TW",
+  },
+  {
     slug: "json-diff-path",
     language: "ar",
   },

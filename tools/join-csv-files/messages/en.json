@@ -1,0 +1,23 @@
+{
+  "first": "First CSV",
+  "second": "Second CSV",
+  "chooseFile": "Choose CSV",
+  "changeFile": "Replace file",
+  "dropHint": "or drop it here",
+  "example": "Try a price and stock example",
+  "reading": "Reading CSV…",
+  "invalid": "This CSV could not be read. Choose a readable CSV with column headers.",
+  "keyColumn": "Matching column",
+  "chooseColumn": "Choose a column",
+  "keyHint": "Choose the columns that contain the same identifiers, such as SKU.",
+  "join": "Join files",
+  "result": "Joined data",
+  "all": "All rows",
+  "matched": "Matched",
+  "firstOnly": "First file only",
+  "secondOnly": "Second file only",
+  "status": "Match status",
+  "download": "Download CSV",
+  "noRows": "No rows in this view.",
+  "preview": "Showing the first {count} rows in this view."
+}

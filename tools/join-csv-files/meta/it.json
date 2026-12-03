@@ -1,0 +1,4 @@
+{
+  "name": "Unisci file CSV per colonna",
+  "description": "Unisci due file CSV in base a SKU, ID ordine o un’altra colonna. Visualizza i dati combinati, trova le righe senza corrispondenza nell’altro file e scarica un nuovo CSV nel browser."
+}

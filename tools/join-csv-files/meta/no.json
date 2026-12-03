@@ -1,0 +1,4 @@
+{
+  "name": "Koble sammen CSV-filer etter kolonne",
+  "description": "Koble sammen to CSV-filer etter varenummer, ordre-ID eller en annen kolonne. Se de kombinerte dataene, finn rader som mangler treff, og last ned en ny CSV-fil i nettleseren."
+}

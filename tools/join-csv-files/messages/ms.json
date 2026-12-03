@@ -1,0 +1,23 @@
+{
+  "first": "Fail CSV pertama",
+  "second": "Fail CSV kedua",
+  "chooseFile": "Pilih CSV",
+  "changeFile": "Gantikan fail",
+  "dropHint": "atau lepaskan fail di sini",
+  "example": "Cuba contoh harga dan stok",
+  "reading": "Sedang membaca CSV…",
+  "invalid": "Fail CSV ini tidak dapat dibaca. Pilih fail CSV yang boleh dibuka dan mempunyai tajuk lajur.",
+  "keyColumn": "Lajur padanan",
+  "chooseColumn": "Pilih lajur",
+  "keyHint": "Pilih lajur yang mengandungi pengecam yang sama, seperti SKU.",
+  "join": "Gabungkan fail",
+  "result": "Data gabungan",
+  "all": "Semua baris",
+  "matched": "Sepadan",
+  "firstOnly": "Fail pertama sahaja",
+  "secondOnly": "Fail kedua sahaja",
+  "status": "Status padanan",
+  "download": "Muat turun CSV",
+  "noRows": "Tiada baris dalam paparan ini.",
+  "preview": "Memaparkan {count} baris pertama dalam paparan ini."
+}

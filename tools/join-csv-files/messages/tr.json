@@ -1,0 +1,23 @@
+{
+  "first": "Birinci CSV dosyası",
+  "second": "İkinci CSV dosyası",
+  "chooseFile": "CSV dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "veya buraya bırakın",
+  "example": "Fiyat ve stok örneğini dene",
+  "reading": "CSV dosyası okunuyor…",
+  "invalid": "Bu CSV dosyası okunamadı. Sütun başlıkları olan, okunabilir bir CSV dosyası seçin.",
+  "keyColumn": "Eşleştirme sütunu",
+  "chooseColumn": "Sütun seç",
+  "keyHint": "SKU gibi aynı türde kimlik değerlerini içeren sütunu her iki dosyada seçin.",
+  "join": "Dosyaları birleştir",
+  "result": "Birleşen veriler",
+  "all": "Tüm satırlar",
+  "matched": "Eşleşenler",
+  "firstOnly": "Yalnızca birinci dosyada",
+  "secondOnly": "Yalnızca ikinci dosyada",
+  "status": "Eşleşme durumu",
+  "download": "CSV dosyasını indir",
+  "noRows": "Bu görünümde satır yok.",
+  "preview": "Bu görünümdeki ilk {count} satır gösteriliyor."
+}

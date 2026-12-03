@@ -1,0 +1,23 @@
+{
+  "first": "Pierwszy plik CSV",
+  "second": "Drugi plik CSV",
+  "chooseFile": "Wybierz CSV",
+  "changeFile": "Zastąp plik",
+  "dropHint": "lub przeciągnij go tutaj",
+  "example": "Wypróbuj przykład z cennikiem i zapasami",
+  "reading": "Wczytywanie CSV…",
+  "invalid": "Nie udało się odczytać pliku CSV. Wybierz plik CSV z nagłówkami kolumn, który można otworzyć.",
+  "keyColumn": "Kolumna do dopasowania",
+  "chooseColumn": "Wybierz kolumnę",
+  "keyHint": "W obu plikach wybierz kolumny z identyfikatorami tego samego rodzaju, np. SKU.",
+  "join": "Połącz pliki",
+  "result": "Połączone dane",
+  "all": "Wszystkie wiersze",
+  "matched": "Dopasowane",
+  "firstOnly": "Tylko w pierwszym pliku",
+  "secondOnly": "Tylko w drugim pliku",
+  "status": "Status dopasowania",
+  "download": "Pobierz CSV",
+  "noRows": "W tym widoku nie ma wierszy.",
+  "preview": "Podgląd tego widoku obejmuje wiersze od 1 do {count}."
+}

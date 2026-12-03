@@ -46806,6 +46806,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["jsonpath-tester", "json-formatter"],
   },
   {
+    slug: "join-csv-files",
+    category: "spreadsheet",
+    icon: "merge",
+    tags: [
+      "csv",
+      "join",
+      "merge",
+      "lookup",
+      "key",
+      "column",
+      "sku",
+      "unmatched",
+    ],
+    locales: {
+      ar: {
+        name: "دمج ملفات CSV حسب عمود",
+        description:
+          "اربط ملفي CSV باستخدام رمز SKU أو معرّف الطلب أو أي عمود مناسب. عاين البيانات المدمجة، واعثر على الصفوف التي لم تجد مطابقة في الملف الآخر، ونزّل ملف CSV جديدًا من متصفحك.",
+      },
+      de: {
+        name: "CSV-Dateien anhand einer Spalte zusammenführen",
+        description:
+          "Führen Sie zwei CSV-Dateien anhand von SKU, Bestell-ID oder einer anderen Spalte zusammen. Prüfen Sie die kombinierten Daten in der Vorschau, finden Sie Zeilen ohne Treffer in der jeweils anderen Datei und laden Sie eine neue CSV-Datei im Browser herunter.",
+      },
+      en: {
+        name: "Join CSV Files by Column",
+        description:
+          "Join two CSV files by SKU, order ID, or another column. Preview the combined data, find rows with no match in either file, and download a new CSV in your browser.",
+      },
+      es: {
+        name: "Combinar archivos CSV por columna",
+        description:
+          "Combina dos archivos CSV por SKU, identificador de pedido u otra columna. Revisa los datos combinados, detecta las filas sin coincidencia y descarga un nuevo CSV desde el navegador.",
+      },
+      fr: {
+        name: "Joindre des fichiers CSV par colonne",
+        description:
+          "Joignez deux fichiers CSV sur une référence produit (SKU), un identifiant de commande ou une autre colonne. Vérifiez les données combinées, repérez les lignes sans correspondance et téléchargez le nouveau CSV dans votre navigateur.",
+      },
+      he: {
+        name: "מיזוג קובצי CSV לפי עמודה",
+        description:
+          "מזגו שני קובצי CSV לפי מק״ט, מזהה הזמנה או עמודה אחרת. בדקו את הנתונים המשולבים, מצאו שורות ללא התאמה והורידו קובץ CSV חדש ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "कॉलम के आधार पर CSV फ़ाइलें जोड़ें",
+        description:
+          "SKU, ऑर्डर आईडी या किसी अन्य कॉलम के आधार पर दो CSV फ़ाइलें जोड़ें। मिले हुए डेटा का प्रीव्यू देखें, दोनों फ़ाइलों में बिना मिलान वाली पंक्तियाँ खोजें और ब्राउज़र में नई CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Gabungkan File CSV Berdasarkan Kolom",
+        description:
+          "Gabungkan dua file CSV berdasarkan SKU, ID pesanan, atau kolom lain. Pratinjau data gabungan, cari baris yang tidak cocok di kedua file, lalu unduh CSV baru dari browser.",
+      },
+      it: {
+        name: "Unisci file CSV per colonna",
+        description:
+          "Unisci due file CSV in base a SKU, ID ordine o un’altra colonna. Visualizza i dati combinati, trova le righe senza corrispondenza nell’altro file e scarica un nuovo CSV nel browser.",
+      },
+      ja: {
+        name: "列を指定してCSVファイルを結合",
+        description:
+          "SKU、注文IDなどの列を使って2つのCSVファイルを結合します。結合データをプレビューし、もう一方のファイルに一致する行がないレコードを確認して、新しいCSVをブラウザーでダウンロードできます。",
+      },
+      ko: {
+        name: "열을 기준으로 CSV 파일 결합",
+        description:
+          "SKU, 주문 ID 또는 다른 열을 기준으로 CSV 파일 두 개를 결합하세요. 결합된 데이터를 미리 보고 상대 파일에 일치하는 행이 없는 항목을 확인한 뒤 브라우저에서 새 CSV를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Gabungkan Fail CSV Mengikut Lajur",
+        description:
+          "Gabungkan dua fail CSV mengikut SKU, ID pesanan atau lajur lain. Pratonton data gabungan, cari baris tanpa padanan dalam kedua-dua fail dan muat turun fail CSV baharu dalam pelayar.",
+      },
+      nl: {
+        name: "CSV-bestanden koppelen op kolom",
+        description:
+          "Koppel twee CSV-bestanden op artikelcode (SKU), bestel-ID of een andere kolom. Bekijk de gecombineerde gegevens, vind rijen zonder match en download een nieuw CSV-bestand in je browser.",
+      },
+      no: {
+        name: "Koble sammen CSV-filer etter kolonne",
+        description:
+          "Koble sammen to CSV-filer etter varenummer, ordre-ID eller en annen kolonne. Se de kombinerte dataene, finn rader som mangler treff, og last ned en ny CSV-fil i nettleseren.",
+      },
+      pl: {
+        name: "Łączenie plików CSV według kolumny",
+        description:
+          "Połącz dwa pliki CSV według SKU, ID zamówienia lub innej kolumny. Sprawdź połączone dane, znajdź niedopasowane wiersze w obu plikach i pobierz nowy CSV w przeglądarce.",
+      },
+      pt: {
+        name: "Combinar arquivos CSV por coluna",
+        description:
+          "Combine dois arquivos CSV por SKU, ID do pedido ou outra coluna. Confira os dados combinados, encontre linhas sem correspondência e baixe um novo CSV no navegador.",
+      },
+      ru: {
+        name: "Объединение файлов CSV по столбцу",
+        description:
+          "Объедините два файла CSV по артикулу (SKU), номеру заказа или другому столбцу. Просмотрите результат, найдите строки без пары в обоих файлах и скачайте новый CSV прямо в браузере.",
+      },
+      sv: {
+        name: "Sammanfoga CSV-filer efter kolumn",
+        description:
+          "Sammanfoga två CSV-filer efter artikelnummer (SKU), order-ID eller en annan kolumn. Granska kombinerade data, hitta rader utan matchning och ladda ner en ny CSV-fil i webbläsaren.",
+      },
+      th: {
+        name: "เชื่อมข้อมูลไฟล์ CSV ตามคอลัมน์",
+        description:
+          "เชื่อมข้อมูลจากไฟล์ CSV สองไฟล์ตาม SKU รหัสคำสั่งซื้อ หรือคอลัมน์อื่น ดูตัวอย่างข้อมูลรวม ค้นหาแถวที่ไม่ตรงกันในทั้งสองไฟล์ และดาวน์โหลด CSV ใหม่ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "CSV Dosyalarını Sütuna Göre Birleştirme",
+        description:
+          "İki CSV dosyasını SKU, sipariş kimliği veya başka bir sütuna göre birleştirin. Birleşen verileri önizleyin, iki dosyadaki eşleşmeyen satırları bulun ve tarayıcınızdan yeni bir CSV dosyası indirin.",
+      },
+      vi: {
+        name: "Ghép tệp CSV theo cột",
+        description:
+          "Ghép hai tệp CSV theo SKU, mã đơn hàng hoặc cột khác. Xem trước dữ liệu đã ghép, tìm các hàng không khớp ở cả hai tệp và tải tệp CSV mới ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "按列合并 CSV 文件",
+        description:
+          "按 SKU、订单号或其他列合并两份 CSV 文件。预览合并后的数据，查找任一文件中未匹配的行，并在浏览器中下载新的 CSV。",
+      },
+      "zh-TW": {
+        name: "依欄位合併 CSV 檔案",
+        description:
+          "依 SKU、訂單編號或其他欄位合併兩份 CSV 檔案。預覽合併資料、找出兩份檔案中未比對成功的資料列，再透過瀏覽器下載新的 CSV。",
+      },
+    },
+    relatedGroups: ["spreadsheet-comparison"],
+    relatedTools: ["compare-excel-csv", "csv-editor", "csv-excel-to-sqlite"],
+  },
+  {
     slug: "json-diff-path",
     category: "json",
     icon: "file-json-2",
@@ -148738,6 +148872,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["json-query", "json-inspection"],
     relatedTools: ["jsonpath-tester", "json-formatter"],
+  },
+  "join-csv-files": {
+    slug: "join-csv-files",
+    category: "spreadsheet",
+    icon: "merge",
+    tags: [
+      "csv",
+      "join",
+      "merge",
+      "lookup",
+      "key",
+      "column",
+      "sku",
+      "unmatched",
+    ],
+    locales: {
+      ar: {
+        name: "دمج ملفات CSV حسب عمود",
+        description:
+          "اربط ملفي CSV باستخدام رمز SKU أو معرّف الطلب أو أي عمود مناسب. عاين البيانات المدمجة، واعثر على الصفوف التي لم تجد مطابقة في الملف الآخر، ونزّل ملف CSV جديدًا من متصفحك.",
+      },
+      de: {
+        name: "CSV-Dateien anhand einer Spalte zusammenführen",
+        description:
+          "Führen Sie zwei CSV-Dateien anhand von SKU, Bestell-ID oder einer anderen Spalte zusammen. Prüfen Sie die kombinierten Daten in der Vorschau, finden Sie Zeilen ohne Treffer in der jeweils anderen Datei und laden Sie eine neue CSV-Datei im Browser herunter.",
+      },
+      en: {
+        name: "Join CSV Files by Column",
+        description:
+          "Join two CSV files by SKU, order ID, or another column. Preview the combined data, find rows with no match in either file, and download a new CSV in your browser.",
+      },
+      es: {
+        name: "Combinar archivos CSV por columna",
+        description:
+          "Combina dos archivos CSV por SKU, identificador de pedido u otra columna. Revisa los datos combinados, detecta las filas sin coincidencia y descarga un nuevo CSV desde el navegador.",
+      },
+      fr: {
+        name: "Joindre des fichiers CSV par colonne",
+        description:
+          "Joignez deux fichiers CSV sur une référence produit (SKU), un identifiant de commande ou une autre colonne. Vérifiez les données combinées, repérez les lignes sans correspondance et téléchargez le nouveau CSV dans votre navigateur.",
+      },
+      he: {
+        name: "מיזוג קובצי CSV לפי עמודה",
+        description:
+          "מזגו שני קובצי CSV לפי מק״ט, מזהה הזמנה או עמודה אחרת. בדקו את הנתונים המשולבים, מצאו שורות ללא התאמה והורידו קובץ CSV חדש ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "कॉलम के आधार पर CSV फ़ाइलें जोड़ें",
+        description:
+          "SKU, ऑर्डर आईडी या किसी अन्य कॉलम के आधार पर दो CSV फ़ाइलें जोड़ें। मिले हुए डेटा का प्रीव्यू देखें, दोनों फ़ाइलों में बिना मिलान वाली पंक्तियाँ खोजें और ब्राउज़र में नई CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Gabungkan File CSV Berdasarkan Kolom",
+        description:
+          "Gabungkan dua file CSV berdasarkan SKU, ID pesanan, atau kolom lain. Pratinjau data gabungan, cari baris yang tidak cocok di kedua file, lalu unduh CSV baru dari browser.",
+      },
+      it: {
+        name: "Unisci file CSV per colonna",
+        description:
+          "Unisci due file CSV in base a SKU, ID ordine o un’altra colonna. Visualizza i dati combinati, trova le righe senza corrispondenza nell’altro file e scarica un nuovo CSV nel browser.",
+      },
+      ja: {
+        name: "列を指定してCSVファイルを結合",
+        description:
+          "SKU、注文IDなどの列を使って2つのCSVファイルを結合します。結合データをプレビューし、もう一方のファイルに一致する行がないレコードを確認して、新しいCSVをブラウザーでダウンロードできます。",
+      },
+      ko: {
+        name: "열을 기준으로 CSV 파일 결합",
+        description:
+          "SKU, 주문 ID 또는 다른 열을 기준으로 CSV 파일 두 개를 결합하세요. 결합된 데이터를 미리 보고 상대 파일에 일치하는 행이 없는 항목을 확인한 뒤 브라우저에서 새 CSV를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Gabungkan Fail CSV Mengikut Lajur",
+        description:
+          "Gabungkan dua fail CSV mengikut SKU, ID pesanan atau lajur lain. Pratonton data gabungan, cari baris tanpa padanan dalam kedua-dua fail dan muat turun fail CSV baharu dalam pelayar.",
+      },
+      nl: {
+        name: "CSV-bestanden koppelen op kolom",
+        description:
+          "Koppel twee CSV-bestanden op artikelcode (SKU), bestel-ID of een andere kolom. Bekijk de gecombineerde gegevens, vind rijen zonder match en download een nieuw CSV-bestand in je browser.",
+      },
+      no: {
+        name: "Koble sammen CSV-filer etter kolonne",
+        description:
+          "Koble sammen to CSV-filer etter varenummer, ordre-ID eller en annen kolonne. Se de kombinerte dataene, finn rader som mangler treff, og last ned en ny CSV-fil i nettleseren.",
+      },
+      pl: {
+        name: "Łączenie plików CSV według kolumny",
+        description:
+          "Połącz dwa pliki CSV według SKU, ID zamówienia lub innej kolumny. Sprawdź połączone dane, znajdź niedopasowane wiersze w obu plikach i pobierz nowy CSV w przeglądarce.",
+      },
+      pt: {
+        name: "Combinar arquivos CSV por coluna",
+        description:
+          "Combine dois arquivos CSV por SKU, ID do pedido ou outra coluna. Confira os dados combinados, encontre linhas sem correspondência e baixe um novo CSV no navegador.",
+      },
+      ru: {
+        name: "Объединение файлов CSV по столбцу",
+        description:
+          "Объедините два файла CSV по артикулу (SKU), номеру заказа или другому столбцу. Просмотрите результат, найдите строки без пары в обоих файлах и скачайте новый CSV прямо в браузере.",
+      },
+      sv: {
+        name: "Sammanfoga CSV-filer efter kolumn",
+        description:
+          "Sammanfoga två CSV-filer efter artikelnummer (SKU), order-ID eller en annan kolumn. Granska kombinerade data, hitta rader utan matchning och ladda ner en ny CSV-fil i webbläsaren.",
+      },
+      th: {
+        name: "เชื่อมข้อมูลไฟล์ CSV ตามคอลัมน์",
+        description:
+          "เชื่อมข้อมูลจากไฟล์ CSV สองไฟล์ตาม SKU รหัสคำสั่งซื้อ หรือคอลัมน์อื่น ดูตัวอย่างข้อมูลรวม ค้นหาแถวที่ไม่ตรงกันในทั้งสองไฟล์ และดาวน์โหลด CSV ใหม่ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "CSV Dosyalarını Sütuna Göre Birleştirme",
+        description:
+          "İki CSV dosyasını SKU, sipariş kimliği veya başka bir sütuna göre birleştirin. Birleşen verileri önizleyin, iki dosyadaki eşleşmeyen satırları bulun ve tarayıcınızdan yeni bir CSV dosyası indirin.",
+      },
+      vi: {
+        name: "Ghép tệp CSV theo cột",
+        description:
+          "Ghép hai tệp CSV theo SKU, mã đơn hàng hoặc cột khác. Xem trước dữ liệu đã ghép, tìm các hàng không khớp ở cả hai tệp và tải tệp CSV mới ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "按列合并 CSV 文件",
+        description:
+          "按 SKU、订单号或其他列合并两份 CSV 文件。预览合并后的数据，查找任一文件中未匹配的行，并在浏览器中下载新的 CSV。",
+      },
+      "zh-TW": {
+        name: "依欄位合併 CSV 檔案",
+        description:
+          "依 SKU、訂單編號或其他欄位合併兩份 CSV 檔案。預覽合併資料、找出兩份檔案中未比對成功的資料列，再透過瀏覽器下載新的 CSV。",
+      },
+    },
+    relatedGroups: ["spreadsheet-comparison"],
+    relatedTools: ["compare-excel-csv", "csv-editor", "csv-excel-to-sqlite"],
   },
   "json-diff-path": {
     slug: "json-diff-path",

@@ -1,0 +1,4 @@
+{
+  "name": "Combinar archivos CSV por columna",
+  "description": "Combina dos archivos CSV por SKU, identificador de pedido u otra columna. Revisa los datos combinados, detecta las filas sin coincidencia y descarga un nuevo CSV desde el navegador."
+}

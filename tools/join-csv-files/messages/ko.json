@@ -1,0 +1,23 @@
+{
+  "first": "첫 번째 CSV",
+  "second": "두 번째 CSV",
+  "chooseFile": "CSV 선택",
+  "changeFile": "파일 바꾸기",
+  "dropHint": "또는 여기에 놓기",
+  "example": "가격 및 재고 예제 사용하기",
+  "reading": "CSV를 읽는 중…",
+  "invalid": "이 CSV를 읽을 수 없습니다. 열 머리글이 있는 읽을 수 있는 CSV를 선택하세요.",
+  "keyColumn": "일치 기준 열",
+  "chooseColumn": "열 선택",
+  "keyHint": "SKU처럼 같은 식별자가 들어 있는 열을 선택하세요.",
+  "join": "파일 결합",
+  "result": "결합된 데이터",
+  "all": "모든 행",
+  "matched": "일치",
+  "firstOnly": "첫 번째 파일에만 있음",
+  "secondOnly": "두 번째 파일에만 있음",
+  "status": "일치 상태",
+  "download": "CSV 다운로드",
+  "noRows": "이 보기에 행이 없습니다.",
+  "preview": "이 보기의 처음 {count}개 행을 표시합니다."
+}

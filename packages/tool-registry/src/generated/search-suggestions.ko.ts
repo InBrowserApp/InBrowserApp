@@ -1788,6 +1788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "jmespath-tester",
   },
   {
+    category: "spreadsheet",
+    name: "열을 기준으로 CSV 파일 결합",
+    slug: "join-csv-files",
+  },
+  {
     category: "json",
     name: "JSON 차이 경로",
     slug: "json-diff-path",

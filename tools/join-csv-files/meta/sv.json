@@ -1,0 +1,4 @@
+{
+  "name": "Sammanfoga CSV-filer efter kolumn",
+  "description": "Sammanfoga två CSV-filer efter artikelnummer (SKU), order-ID eller en annan kolumn. Granska kombinerade data, hitta rader utan matchning och ladda ner en ny CSV-fil i webbläsaren."
+}

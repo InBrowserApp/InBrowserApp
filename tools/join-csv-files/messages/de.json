@@ -1,0 +1,23 @@
+{
+  "first": "Erste CSV-Datei",
+  "second": "Zweite CSV-Datei",
+  "chooseFile": "CSV-Datei auswählen",
+  "changeFile": "Datei ersetzen",
+  "dropHint": "oder hier ablegen",
+  "example": "Preis- und Bestandsbeispiel ausprobieren",
+  "reading": "CSV-Datei wird gelesen…",
+  "invalid": "Diese CSV-Datei konnte nicht gelesen werden. Wählen Sie eine lesbare CSV-Datei mit Spaltenüberschriften.",
+  "keyColumn": "Abgleichspalte",
+  "chooseColumn": "Spalte auswählen",
+  "keyHint": "Wählen Sie die Spalten mit denselben Kennungen, zum Beispiel SKU.",
+  "join": "Dateien zusammenführen",
+  "result": "Zusammengeführte Daten",
+  "all": "Alle Zeilen",
+  "matched": "Mit Treffer",
+  "firstOnly": "Nur erste Datei",
+  "secondOnly": "Nur zweite Datei",
+  "status": "Abgleichstatus",
+  "download": "CSV herunterladen",
+  "noRows": "Keine Zeilen in dieser Ansicht.",
+  "preview": "Die ersten {count} Zeilen dieser Ansicht werden angezeigt."
+}

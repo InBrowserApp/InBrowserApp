@@ -1,0 +1,23 @@
+{
+  "first": "File CSV pertama",
+  "second": "File CSV kedua",
+  "chooseFile": "Pilih CSV",
+  "changeFile": "Ganti file",
+  "dropHint": "atau letakkan file di sini",
+  "example": "Coba contoh harga dan stok",
+  "reading": "Sedang membaca CSV…",
+  "invalid": "File CSV ini tidak dapat dibaca. Pilih file CSV yang dapat dibuka dan memiliki judul kolom.",
+  "keyColumn": "Kolom pencocokan",
+  "chooseColumn": "Pilih kolom",
+  "keyHint": "Pilih kolom yang berisi pengenal yang sama, misalnya SKU.",
+  "join": "Gabungkan file",
+  "result": "Data gabungan",
+  "all": "Semua baris",
+  "matched": "Cocok",
+  "firstOnly": "Hanya di file pertama",
+  "secondOnly": "Hanya di file kedua",
+  "status": "Status pencocokan",
+  "download": "Unduh CSV",
+  "noRows": "Tidak ada baris dalam tampilan ini.",
+  "preview": "Menampilkan {count} baris pertama dalam tampilan ini."
+}

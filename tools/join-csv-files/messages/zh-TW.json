@@ -1,0 +1,23 @@
+{
+  "first": "第一份 CSV 檔案",
+  "second": "第二份 CSV 檔案",
+  "chooseFile": "選擇 CSV",
+  "changeFile": "更換檔案",
+  "dropHint": "或拖曳到這裡",
+  "example": "試用價目表和庫存範例",
+  "reading": "正在讀取 CSV…",
+  "invalid": "無法讀取這份 CSV。請選擇可開啟且有欄位標題的 CSV 檔案。",
+  "keyColumn": "比對欄位",
+  "chooseColumn": "選擇欄位",
+  "keyHint": "請從兩份檔案中各選一個使用同一種識別碼的欄位，例如 SKU。",
+  "join": "合併檔案",
+  "result": "合併後的資料",
+  "all": "所有資料列",
+  "matched": "已比對",
+  "firstOnly": "僅在第一份檔案",
+  "secondOnly": "僅在第二份檔案",
+  "status": "比對狀態",
+  "download": "下載 CSV",
+  "noRows": "目前檢視沒有資料。",
+  "preview": "目前檢視顯示前 {count} 列。"
+}
