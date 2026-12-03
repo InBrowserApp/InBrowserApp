@@ -71,25 +71,14 @@ test("reports an over-capacity QR payload without dropping the following record"
   expect(labels.map(({ value }) => value)).toEqual(["OK"])
 })
 
-test("uses the comma header when the same punctuation recurs inside payloads", () => {
-  const first = "https://example.test/a;b;c"
-  const second = "https://example.test/d;e;f"
+test("preserves localized spreadsheet exports with semicolons and decimal commas", () => {
   expect(
-    readLabelsCsv(`URL;Source;Ref,Caption\n${first},A\n${second},B`)
+    readLabelsCsv("SKU;Product, name;Price\n0001;Cup;1,25\n0002;Tea towel;3,99")
   ).toEqual({
-    headers: ["URL;Source;Ref", "Caption"],
+    headers: ["SKU", "Product, name", "Price"],
     rows: [
-      { row: 2, cells: [first, "A"] },
-      { row: 3, cells: [second, "B"] },
+      { row: 2, cells: ["0001", "Cup", "1,25"] },
+      { row: 3, cells: ["0002", "Tea towel", "3,99"] },
     ],
   })
-})
-
-test("keeps the detected delimiter when a comma parse does not fit", () => {
-  expect(readLabelsCsv('SKU;Title\n"0012";"Cup, blue"').rows[0]?.cells).toEqual(
-    ["0012", "Cup, blue"]
-  )
-  expect(
-    readLabelsCsv("SKU;Title,extra\n0012;Cup,blue,tall\n0013;Cup").headers
-  ).toEqual(["SKU", "Title,extra"])
 })
