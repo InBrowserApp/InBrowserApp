@@ -2694,6 +2694,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "แปลง PST ของ Outlook เป็น MBOX",
+    slug: "pst-to-mbox-converter",
+  },
+  {
+    category: "document",
     name: "โปรแกรมดู PST",
     slug: "pst-viewer",
   },

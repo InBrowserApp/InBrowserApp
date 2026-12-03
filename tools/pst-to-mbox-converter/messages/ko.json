@@ -1,0 +1,18 @@
+{
+  "chooseFile": "PST 파일 선택",
+  "changeFile": "다른 PST 파일 선택",
+  "dropHint": "또는 Outlook 보관 파일을 여기에 놓으세요",
+  "privacy": "메일은 내 기기에서 처리됩니다.",
+  "indexing": "Outlook 폴더 읽는 중…",
+  "invalid": "이 PST 파일을 읽을 수 없습니다. Outlook 데이터 파일(.pst)을 선택하거나 Outlook에서 새로 내보내세요.",
+  "empty": "이 PST에는 내보낼 메일이 있는 폴더가 없습니다.",
+  "folder": "메일 폴더",
+  "folderHint": "선택한 폴더를 내보냅니다. 하위 폴더는 하나씩 따로 선택하세요.",
+  "count": "메일: {count}개",
+  "export": "MBOX로 내보내기",
+  "exporting": "MBOX 만드는 중…",
+  "ready": "MBOX 생성 완료",
+  "download": "MBOX 다운로드",
+  "failed": "이 폴더를 내보내지 못했습니다. 다시 시도하거나 다른 폴더를 선택하세요.",
+  "partial": "일부 내용을 포함하지 못했습니다. 원본을 삭제하기 전에 MBOX를 Outlook 보관 파일과 비교하세요."
+}

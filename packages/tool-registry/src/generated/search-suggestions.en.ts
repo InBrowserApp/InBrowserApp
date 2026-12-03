@@ -2694,6 +2694,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Outlook PST to MBOX Converter",
+    slug: "pst-to-mbox-converter",
+  },
+  {
+    category: "document",
     name: "PST Viewer",
     slug: "pst-viewer",
   },

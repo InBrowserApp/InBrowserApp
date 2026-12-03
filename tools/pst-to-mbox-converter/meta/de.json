@@ -1,0 +1,4 @@
+{
+  "name": "Outlook PST in MBOX umwandeln",
+  "description": "Wandle jeweils einen E-Mail-Ordner aus einer Outlook-PST-Datei in MBOX um. Exportiere E-Mails mit gespeicherten Datumsangaben und Anhängen lokal für Thunderbird oder Apple Mail."
+}

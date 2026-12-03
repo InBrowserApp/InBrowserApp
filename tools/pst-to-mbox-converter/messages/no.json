@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Velg PST-fil",
+  "changeFile": "Velg en annen PST-fil",
+  "dropHint": "eller slipp et Outlook-arkiv her",
+  "privacy": "E-posten blir på enheten din.",
+  "indexing": "Leser inn Outlook-mapper…",
+  "invalid": "Kunne ikke lese PST-filen. Velg en Outlook-datafil (.pst) eller eksporter en ny kopi fra Outlook.",
+  "empty": "PST-filen inneholder ingen e-postmapper med meldinger som kan eksporteres.",
+  "folder": "E-postmappe",
+  "folderHint": "Eksporterer den valgte mappen. Velg hver undermappe for seg.",
+  "count": "Meldinger: {count}",
+  "export": "Eksporter til MBOX",
+  "exporting": "Lager MBOX-fil…",
+  "ready": "MBOX-filen er klar",
+  "download": "Last ned MBOX",
+  "failed": "Kunne ikke eksportere mappen. Prøv igjen eller velg en annen mappe.",
+  "partial": "Noe innhold kunne ikke tas med. Sammenlign MBOX-filen med Outlook-arkivet før du sletter originalen."
+}

@@ -1,0 +1,18 @@
+{
+  "chooseFile": "選擇 PST 檔案",
+  "changeFile": "選擇其他 PST 檔案",
+  "dropHint": "或將 Outlook 封存檔拖放到此處",
+  "privacy": "郵件會保留在你的裝置上。",
+  "indexing": "正在讀取 Outlook 資料夾…",
+  "invalid": "無法讀取此 PST 檔案。請選擇 Outlook 資料檔（.pst），或從 Outlook 重新匯出一份。",
+  "empty": "此 PST 中沒有包含郵件、可供匯出的郵件資料夾。",
+  "folder": "郵件資料夾",
+  "folderHint": "只會匯出所選資料夾。請分別選擇各個子資料夾。",
+  "count": "郵件數：{count}",
+  "export": "匯出為 MBOX",
+  "exporting": "正在建立 MBOX…",
+  "ready": "MBOX 已就緒",
+  "download": "下載 MBOX",
+  "failed": "無法匯出此資料夾。請重試或選擇其他資料夾。",
+  "partial": "部分內容無法包含在匯出檔案中。刪除原始檔案前，請將 MBOX 與 Outlook 封存檔進行核對。"
+}

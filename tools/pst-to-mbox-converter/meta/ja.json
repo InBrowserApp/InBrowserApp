@@ -1,0 +1,4 @@
+{
+  "name": "Outlook PST から MBOX への変換ツール",
+  "description": "Outlook PST のメールフォルダーを一つずつ MBOX に変換します。保存されているメールの日時と添付ファイルを保持し、Thunderbird や Apple Mail 用に端末上でエクスポートできます。"
+}
