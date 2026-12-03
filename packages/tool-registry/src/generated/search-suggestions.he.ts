@@ -1288,6 +1288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fit-viewer",
   },
   {
+    category: "developer",
+    name: "מציג FITS",
+    slug: "fits-viewer",
+  },
+  {
     category: "3d-cad",
     name: "מדידה בתוכנית קומה",
     slug: "floor-plan-measurement",

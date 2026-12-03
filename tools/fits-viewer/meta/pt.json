@@ -1,0 +1,4 @@
+{
+  "name": "Visualizador FITS",
+  "description": "Abra arquivos FITS astronômicos (.fits, .fit, .fts) no navegador. Visualize imagens e planos de cubos, ajuste o intervalo de tons de cinza e pesquise cabeçalhos FITS por HDU."
+}

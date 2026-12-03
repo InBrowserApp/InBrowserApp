@@ -1288,6 +1288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fit-viewer",
   },
   {
+    category: "developer",
+    name: "Visualizzatore FITS",
+    slug: "fits-viewer",
+  },
+  {
     category: "3d-cad",
     name: "Misure in scala su planimetria",
     slug: "floor-plan-measurement",

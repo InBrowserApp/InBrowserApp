@@ -1,0 +1,4 @@
+{
+  "name": "Przeglądarka FITS",
+  "description": "Otwieraj astronomiczne pliki FITS (.fits, .fit, .fts) w przeglądarce. Wyświetlaj obrazy i płaszczyzny kostek danych, dostosowuj zakres skali szarości i przeszukuj nagłówki FITS według HDU."
+}

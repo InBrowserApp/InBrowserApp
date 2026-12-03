@@ -1,5 +1,6 @@
 export {
   Activity,
+  Telescope,
   Crop,
   FlipHorizontal2,
   FlipVertical2,

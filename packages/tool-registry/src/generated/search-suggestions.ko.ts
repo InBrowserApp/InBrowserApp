@@ -1288,6 +1288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fit-viewer",
   },
   {
+    category: "developer",
+    name: "FITS 뷰어",
+    slug: "fits-viewer",
+  },
+  {
     category: "3d-cad",
     name: "평면도 축척 측정",
     slug: "floor-plan-measurement",

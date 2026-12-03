@@ -33882,6 +33882,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["tcx-viewer"],
   },
   {
+    slug: "fits-viewer",
+    category: "developer",
+    icon: "telescope",
+    tags: [
+      "fits",
+      "fit",
+      "fts",
+      "astronomy",
+      "fits header",
+      "hdu",
+      "grayscale",
+    ],
+    locales: {
+      ar: {
+        name: "عارض FITS",
+        description:
+          "افتح ملفات FITS الفلكية (.fits و.fit و.fts) في متصفحك. اعرض الصور ومستويات المكعبات، واضبط نطاق التدرج الرمادي، وابحث في ترويسات FITS حسب وحدة HDU.",
+      },
+      de: {
+        name: "FITS-Betrachter",
+        description:
+          "Astronomische FITS-Dateien (.fits, .fit, .fts) im Browser öffnen. Bilder und Ebenen von Datenwürfeln betrachten, den Graustufenbereich anpassen und FITS-Header nach HDU durchsuchen.",
+      },
+      en: {
+        name: "FITS Viewer",
+        description:
+          "Open astronomy FITS (.fits, .fit, .fts) files in your browser. View images and cube planes, adjust the grayscale range, and search FITS headers by HDU.",
+      },
+      es: {
+        name: "Visor FITS",
+        description:
+          "Abre archivos FITS astronómicos (.fits, .fit, .fts) en el navegador. Visualiza imágenes y planos de cubos, ajusta el rango de grises y busca en las cabeceras FITS por HDU.",
+      },
+      fr: {
+        name: "Visionneuse FITS",
+        description:
+          "Ouvrez des fichiers FITS astronomiques (.fits, .fit, .fts) dans votre navigateur. Affichez les images et les plans de cubes, ajustez la plage de gris et recherchez dans les en-têtes FITS par HDU.",
+      },
+      he: {
+        name: "מציג FITS",
+        description:
+          "פתיחת קובצי FITS אסטרונומיים (‎.fits, .fit, .fts) בדפדפן. הצגת תמונות ומישורי קובייה, התאמת טווח גווני האפור וחיפוש בכותרות FITS לפי HDU.",
+      },
+      hi: {
+        name: "FITS व्यूअर",
+        description:
+          "अपने ब्राउज़र में खगोलीय FITS (.fits, .fit, .fts) फ़ाइलें खोलें। चित्र और क्यूब के तल देखें, ग्रेस्केल रेंज समायोजित करें और HDU के अनुसार FITS हेडर खोजें।",
+      },
+      id: {
+        name: "Penampil FITS",
+        description:
+          "Buka berkas FITS astronomi (.fits, .fit, .fts) di browser. Lihat citra dan bidang kubus, atur rentang skala abu-abu, dan cari header FITS berdasarkan HDU.",
+      },
+      it: {
+        name: "Visualizzatore FITS",
+        description:
+          "Apri file FITS astronomici (.fits, .fit, .fts) nel browser. Visualizza immagini e piani dei cubi, regola l’intervallo di grigi e cerca nelle intestazioni FITS per HDU.",
+      },
+      ja: {
+        name: "FITS ビューアー",
+        description:
+          "天文観測用の FITS（.fits、.fit、.fts）ファイルをブラウザーで開きます。画像やデータキューブのスライスを表示し、階調範囲を調整して、HDU ごとに FITS ヘッダーを検索できます。",
+      },
+      ko: {
+        name: "FITS 뷰어",
+        description:
+          "브라우저에서 천문 FITS(.fits, .fit, .fts) 파일을 엽니다. 이미지와 데이터 큐브의 평면을 보고, 그레이스케일 범위를 조정하고, HDU별 FITS 헤더를 검색하세요.",
+      },
+      ms: {
+        name: "Pemapar FITS",
+        description:
+          "Buka fail FITS astronomi (.fits, .fit, .fts) dalam pelayar. Lihat imej dan satah kubus, laraskan julat skala kelabu dan cari pengepala FITS mengikut HDU.",
+      },
+      nl: {
+        name: "FITS-viewer",
+        description:
+          "Open astronomische FITS-bestanden (.fits, .fit, .fts) in je browser. Bekijk afbeeldingen en vlakken van beeldkubussen, pas het grijswaardebereik aan en doorzoek FITS-headers per HDU.",
+      },
+      no: {
+        name: "FITS-viser",
+        description:
+          "Åpne astronomiske FITS-filer (.fits, .fit, .fts) i nettleseren. Se bilder og plan i bildekuber, juster gråtoneområdet og søk i FITS-headere etter HDU.",
+      },
+      pl: {
+        name: "Przeglądarka FITS",
+        description:
+          "Otwieraj astronomiczne pliki FITS (.fits, .fit, .fts) w przeglądarce. Wyświetlaj obrazy i płaszczyzny kostek danych, dostosowuj zakres skali szarości i przeszukuj nagłówki FITS według HDU.",
+      },
+      pt: {
+        name: "Visualizador FITS",
+        description:
+          "Abra arquivos FITS astronômicos (.fits, .fit, .fts) no navegador. Visualize imagens e planos de cubos, ajuste o intervalo de tons de cinza e pesquise cabeçalhos FITS por HDU.",
+      },
+      ru: {
+        name: "Просмотр FITS",
+        description:
+          "Открывайте астрономические файлы FITS (.fits, .fit, .fts) в браузере. Просматривайте изображения и плоскости кубов данных, настраивайте диапазон оттенков серого и ищите данные в заголовках FITS по HDU.",
+      },
+      sv: {
+        name: "FITS-visare",
+        description:
+          "Öppna astronomiska FITS-filer (.fits, .fit, .fts) i webbläsaren. Visa bilder och plan i bildkuber, justera gråskaleområdet och sök i FITS-huvuden per HDU.",
+      },
+      th: {
+        name: "โปรแกรมดู FITS",
+        description:
+          "เปิดไฟล์ FITS ทางดาราศาสตร์ (.fits, .fit, .fts) ในเบราว์เซอร์ ดูภาพและระนาบของคิวบ์ ปรับช่วงระดับสีเทา และค้นหาส่วนหัว FITS ตาม HDU",
+      },
+      tr: {
+        name: "FITS Görüntüleyici",
+        description:
+          "Astronomi FITS (.fits, .fit, .fts) dosyalarını tarayıcınızda açın. Görüntüleri ve küp düzlemlerini inceleyin, gri tonlama aralığını ayarlayın ve FITS başlıklarında HDU’ya göre arama yapın.",
+      },
+      vi: {
+        name: "Trình xem FITS",
+        description:
+          "Mở tệp FITS thiên văn (.fits, .fit, .fts) trong trình duyệt. Xem ảnh và các mặt phẳng của khối dữ liệu, điều chỉnh dải thang xám và tìm kiếm tiêu đề FITS theo HDU.",
+      },
+      "zh-CN": {
+        name: "FITS 查看器",
+        description:
+          "在浏览器中打开天文 FITS（.fits、.fit、.fts）文件。查看图像和数据立方体平面，调整灰度范围，并按 HDU 搜索 FITS 文件头。",
+      },
+      "zh-TW": {
+        name: "FITS 檢視器",
+        description:
+          "在瀏覽器中開啟天文 FITS（.fits、.fit、.fts）檔案。檢視影像及資料立方體平面、調整灰階範圍，並依 HDU 搜尋 FITS 檔頭。",
+      },
+    },
+    relatedTools: ["hdf5-viewer", "netcdf-classic-viewer"],
+  },
+  {
     slug: "floor-plan-measurement",
     category: "3d-cad",
     secondaryCategories: ["pdf", "diagram"],
@@ -143784,6 +143916,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["activity-track-viewing"],
     relatedTools: ["tcx-viewer"],
+  },
+  "fits-viewer": {
+    slug: "fits-viewer",
+    category: "developer",
+    icon: "telescope",
+    tags: [
+      "fits",
+      "fit",
+      "fts",
+      "astronomy",
+      "fits header",
+      "hdu",
+      "grayscale",
+    ],
+    locales: {
+      ar: {
+        name: "عارض FITS",
+        description:
+          "افتح ملفات FITS الفلكية (.fits و.fit و.fts) في متصفحك. اعرض الصور ومستويات المكعبات، واضبط نطاق التدرج الرمادي، وابحث في ترويسات FITS حسب وحدة HDU.",
+      },
+      de: {
+        name: "FITS-Betrachter",
+        description:
+          "Astronomische FITS-Dateien (.fits, .fit, .fts) im Browser öffnen. Bilder und Ebenen von Datenwürfeln betrachten, den Graustufenbereich anpassen und FITS-Header nach HDU durchsuchen.",
+      },
+      en: {
+        name: "FITS Viewer",
+        description:
+          "Open astronomy FITS (.fits, .fit, .fts) files in your browser. View images and cube planes, adjust the grayscale range, and search FITS headers by HDU.",
+      },
+      es: {
+        name: "Visor FITS",
+        description:
+          "Abre archivos FITS astronómicos (.fits, .fit, .fts) en el navegador. Visualiza imágenes y planos de cubos, ajusta el rango de grises y busca en las cabeceras FITS por HDU.",
+      },
+      fr: {
+        name: "Visionneuse FITS",
+        description:
+          "Ouvrez des fichiers FITS astronomiques (.fits, .fit, .fts) dans votre navigateur. Affichez les images et les plans de cubes, ajustez la plage de gris et recherchez dans les en-têtes FITS par HDU.",
+      },
+      he: {
+        name: "מציג FITS",
+        description:
+          "פתיחת קובצי FITS אסטרונומיים (‎.fits, .fit, .fts) בדפדפן. הצגת תמונות ומישורי קובייה, התאמת טווח גווני האפור וחיפוש בכותרות FITS לפי HDU.",
+      },
+      hi: {
+        name: "FITS व्यूअर",
+        description:
+          "अपने ब्राउज़र में खगोलीय FITS (.fits, .fit, .fts) फ़ाइलें खोलें। चित्र और क्यूब के तल देखें, ग्रेस्केल रेंज समायोजित करें और HDU के अनुसार FITS हेडर खोजें।",
+      },
+      id: {
+        name: "Penampil FITS",
+        description:
+          "Buka berkas FITS astronomi (.fits, .fit, .fts) di browser. Lihat citra dan bidang kubus, atur rentang skala abu-abu, dan cari header FITS berdasarkan HDU.",
+      },
+      it: {
+        name: "Visualizzatore FITS",
+        description:
+          "Apri file FITS astronomici (.fits, .fit, .fts) nel browser. Visualizza immagini e piani dei cubi, regola l’intervallo di grigi e cerca nelle intestazioni FITS per HDU.",
+      },
+      ja: {
+        name: "FITS ビューアー",
+        description:
+          "天文観測用の FITS（.fits、.fit、.fts）ファイルをブラウザーで開きます。画像やデータキューブのスライスを表示し、階調範囲を調整して、HDU ごとに FITS ヘッダーを検索できます。",
+      },
+      ko: {
+        name: "FITS 뷰어",
+        description:
+          "브라우저에서 천문 FITS(.fits, .fit, .fts) 파일을 엽니다. 이미지와 데이터 큐브의 평면을 보고, 그레이스케일 범위를 조정하고, HDU별 FITS 헤더를 검색하세요.",
+      },
+      ms: {
+        name: "Pemapar FITS",
+        description:
+          "Buka fail FITS astronomi (.fits, .fit, .fts) dalam pelayar. Lihat imej dan satah kubus, laraskan julat skala kelabu dan cari pengepala FITS mengikut HDU.",
+      },
+      nl: {
+        name: "FITS-viewer",
+        description:
+          "Open astronomische FITS-bestanden (.fits, .fit, .fts) in je browser. Bekijk afbeeldingen en vlakken van beeldkubussen, pas het grijswaardebereik aan en doorzoek FITS-headers per HDU.",
+      },
+      no: {
+        name: "FITS-viser",
+        description:
+          "Åpne astronomiske FITS-filer (.fits, .fit, .fts) i nettleseren. Se bilder og plan i bildekuber, juster gråtoneområdet og søk i FITS-headere etter HDU.",
+      },
+      pl: {
+        name: "Przeglądarka FITS",
+        description:
+          "Otwieraj astronomiczne pliki FITS (.fits, .fit, .fts) w przeglądarce. Wyświetlaj obrazy i płaszczyzny kostek danych, dostosowuj zakres skali szarości i przeszukuj nagłówki FITS według HDU.",
+      },
+      pt: {
+        name: "Visualizador FITS",
+        description:
+          "Abra arquivos FITS astronômicos (.fits, .fit, .fts) no navegador. Visualize imagens e planos de cubos, ajuste o intervalo de tons de cinza e pesquise cabeçalhos FITS por HDU.",
+      },
+      ru: {
+        name: "Просмотр FITS",
+        description:
+          "Открывайте астрономические файлы FITS (.fits, .fit, .fts) в браузере. Просматривайте изображения и плоскости кубов данных, настраивайте диапазон оттенков серого и ищите данные в заголовках FITS по HDU.",
+      },
+      sv: {
+        name: "FITS-visare",
+        description:
+          "Öppna astronomiska FITS-filer (.fits, .fit, .fts) i webbläsaren. Visa bilder och plan i bildkuber, justera gråskaleområdet och sök i FITS-huvuden per HDU.",
+      },
+      th: {
+        name: "โปรแกรมดู FITS",
+        description:
+          "เปิดไฟล์ FITS ทางดาราศาสตร์ (.fits, .fit, .fts) ในเบราว์เซอร์ ดูภาพและระนาบของคิวบ์ ปรับช่วงระดับสีเทา และค้นหาส่วนหัว FITS ตาม HDU",
+      },
+      tr: {
+        name: "FITS Görüntüleyici",
+        description:
+          "Astronomi FITS (.fits, .fit, .fts) dosyalarını tarayıcınızda açın. Görüntüleri ve küp düzlemlerini inceleyin, gri tonlama aralığını ayarlayın ve FITS başlıklarında HDU’ya göre arama yapın.",
+      },
+      vi: {
+        name: "Trình xem FITS",
+        description:
+          "Mở tệp FITS thiên văn (.fits, .fit, .fts) trong trình duyệt. Xem ảnh và các mặt phẳng của khối dữ liệu, điều chỉnh dải thang xám và tìm kiếm tiêu đề FITS theo HDU.",
+      },
+      "zh-CN": {
+        name: "FITS 查看器",
+        description:
+          "在浏览器中打开天文 FITS（.fits、.fit、.fts）文件。查看图像和数据立方体平面，调整灰度范围，并按 HDU 搜索 FITS 文件头。",
+      },
+      "zh-TW": {
+        name: "FITS 檢視器",
+        description:
+          "在瀏覽器中開啟天文 FITS（.fits、.fit、.fts）檔案。檢視影像及資料立方體平面、調整灰階範圍，並依 HDU 搜尋 FITS 檔頭。",
+      },
+    },
+    relatedTools: ["hdf5-viewer", "netcdf-classic-viewer"],
   },
   "floor-plan-measurement": {
     slug: "floor-plan-measurement",

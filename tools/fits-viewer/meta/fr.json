@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse FITS",
+  "description": "Ouvrez des fichiers FITS astronomiques (.fits, .fit, .fts) dans votre navigateur. Affichez les images et les plans de cubes, ajustez la plage de gris et recherchez dans les en-têtes FITS par HDU."
+}

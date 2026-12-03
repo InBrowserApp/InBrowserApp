@@ -1,0 +1,4 @@
+{
+  "name": "FITS-Betrachter",
+  "description": "Astronomische FITS-Dateien (.fits, .fit, .fts) im Browser öffnen. Bilder und Ebenen von Datenwürfeln betrachten, den Graustufenbereich anpassen und FITS-Header nach HDU durchsuchen."
+}

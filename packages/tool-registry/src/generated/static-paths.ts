@@ -23646,6 +23646,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "fits-viewer",
+    language: "ar",
+  },
+  {
+    slug: "fits-viewer",
+    language: "de",
+  },
+  {
+    slug: "fits-viewer",
+    language: "en",
+  },
+  {
+    slug: "fits-viewer",
+    language: "es",
+  },
+  {
+    slug: "fits-viewer",
+    language: "fr",
+  },
+  {
+    slug: "fits-viewer",
+    language: "he",
+  },
+  {
+    slug: "fits-viewer",
+    language: "hi",
+  },
+  {
+    slug: "fits-viewer",
+    language: "id",
+  },
+  {
+    slug: "fits-viewer",
+    language: "it",
+  },
+  {
+    slug: "fits-viewer",
+    language: "ja",
+  },
+  {
+    slug: "fits-viewer",
+    language: "ko",
+  },
+  {
+    slug: "fits-viewer",
+    language: "ms",
+  },
+  {
+    slug: "fits-viewer",
+    language: "nl",
+  },
+  {
+    slug: "fits-viewer",
+    language: "no",
+  },
+  {
+    slug: "fits-viewer",
+    language: "pl",
+  },
+  {
+    slug: "fits-viewer",
+    language: "pt",
+  },
+  {
+    slug: "fits-viewer",
+    language: "ru",
+  },
+  {
+    slug: "fits-viewer",
+    language: "sv",
+  },
+  {
+    slug: "fits-viewer",
+    language: "th",
+  },
+  {
+    slug: "fits-viewer",
+    language: "tr",
+  },
+  {
+    slug: "fits-viewer",
+    language: "vi",
+  },
+  {
+    slug: "fits-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "fits-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "floor-plan-measurement",
     language: "ar",
   },
