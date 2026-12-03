@@ -14,7 +14,10 @@ opportunity is clearer explanations, examples, FAQ, or SEO content.
 1. State the user intent and one realistic input. Identify the expected output
    and how the user will use it. Read metadata and implementation together.
 2. Walk the primary flow in the browser when available. Check whether the first
-   action is obvious, defaults work, and the result is directly usable.
+   action is obvious, defaults work, and the result reaches its intended
+   destination. Check that existing actions serve this task and that a proposed
+   action would remove concrete friction.
+   See [Choose result actions by user need](../../../docs/product-quality.md#choose-result-actions-by-user-need).
 3. Make a plausible correction: incomplete input, an invalid file, or a failed
    operation. Check that work survives and the next action is clear. Distinguish
    helpful boundary validation from unnecessary warnings or confirmation steps.

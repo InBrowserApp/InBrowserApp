@@ -57,8 +57,9 @@ components. Use sensible defaults and show the main task first.
 - Cheap text transformations can run immediately; expensive work or permission
   access gets an explicit action. Choose a viewer, converter, validator,
   generator, or recorder pattern that fits the task.
-- Offer the natural input method and an example when helpful. Put copy/download
-  beside output when that is how users consume it; viewers can focus on reading.
+- Offer the natural input method and an example when helpful. Choose which
+  result actions merit space by naming the user's destination or next step.
+  See [Choose result actions by user need](../../../docs/product-quality.md#choose-result-actions-by-user-need).
 - Keep input on failure, explain a recoverable next step, and make repeat use easy.
   Add confirmations, limits, or advanced options when they solve a concrete user
   need; a simple local operation will usually need fewer steps.

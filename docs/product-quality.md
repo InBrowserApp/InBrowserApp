@@ -63,9 +63,9 @@ including examples, result interpretation, links, and localized integration.
    Expensive conversion, permission access, or an operation with side effects
    gets an explicit action. Long work communicates activity; use real progress
    only when measurable. Add cancellation when users can meaningfully stop work.
-4. **Use the result.** Put copy/download beside the output with a useful filename
-   and format. A viewer's primary result can be reading or inspecting, with no
-   artificial export step. Confirm clipboard success only after it succeeds.
+4. **Use the result.** Put the action that finishes the user's task beside the
+   output. Reading or inspecting a result may be the complete task.
+   See [Choose result actions by user need](#choose-result-actions-by-user-need).
 5. **Revise or recover.** Retain input and settings when processing fails. Explain
    what to fix near the relevant control. Let the user replace a file, revise
    text, or retry without starting over. Outdated results must not look current.
@@ -74,6 +74,47 @@ Use sensible defaults and make settings as prominent as their importance and
 frequency warrant. Keep primary actions easy to find. A converter, viewer,
 generator, validator, or recorder can each benefit from a different pattern;
 these categories are examples, not an exhaustive set of layouts.
+
+## Choose result actions by user need
+
+Name where the result goes and which step the action would save. Use the
+most likely next action to decide what belongs beside the result. Group
+secondary formats when a download menu keeps the primary action easy to find.
+
+- **Copy text or data** when the user will paste a value, code, a table, or a
+  selected excerpt. Match the payload to the destination. For a spreadsheet,
+  keep the row and column structure. Label the scope if the action copies a
+  selection, filtered results, or the whole output.
+- **Copy image** when the rendered result will go into a document, slide, or
+  message. A PNG clipboard image can preserve transparency and the intended
+  crop and resolution. Use the current artwork and name the image and source
+  actions distinctly. For example, a QR code's image can go into a slide and
+  its encoded text into a form. Confirm success after the write and give a
+  recovery path, such as downloading the image, if clipboard access fails.
+- **Download a file** when the result needs to be saved, attached, imported, or
+  reopened. Use the format the destination needs and a recognizable filename.
+  PNG suits an image that needs lossless pixels or transparency. SVG suits a
+  vector diagram that someone will scale or edit. A project file serves someone
+  who will reopen the editable work. Use a direct PDF download when the file's
+  layout, pagination, or physical dimensions are part of the deliverable.
+- **Print / Save as PDF** when the result is used on paper or the browser's
+  print dialog provides the needed PDF. Print the handout, checklist, or drawing
+  with its labels and intended page selection. Keep editing controls off the
+  printed result. Check paper size, actual scale, and page breaks where they
+  affect the task. A shift roster can print the selected date range while a
+  shot list can print the active filter.
+- **Expand the workspace** when a comparison, editor, or preview needs more
+  room. Keep the current view, edits, and relevant controls available. Keep
+  fit-to-view distinct from workspace expansion.
+- **Use browser fullscreen** when hiding browser chrome helps the task, such
+  as a screen test, classroom projection, or a timer read across a room.
+  Provide a visible exit for both workspace expansion and fullscreen. Check
+  Escape, focus return, and state preservation when leaving either view.
+
+Reuse existing copy, download, print, and focus patterns when they fit. Verify
+the next step affected by the change. For example, paste into a representative
+destination, open the downloaded file, inspect the print output, or continue
+working after leaving an expanded view.
 
 ## Proportionate safeguards
 

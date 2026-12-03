@@ -12,8 +12,10 @@ Adapt the steps and depth to the change. For article, FAQ, or SEO work,
 
 1. Read root `AGENTS.md` and `docs/product-quality.md`. Consult
    `docs/development-guide.md` and `tools/README.md` for affected contracts.
-2. Briefly describe the user task: input, desired result, and next action.
-   Inspect the current tool and one relevant existing interaction pattern.
+2. Identify the input, desired result, and next action. Inspect the current
+   path and a relevant interaction pattern. When changing result actions,
+   identify the unnecessary step and what output or state the user needs.
+   See [Choose result actions by user need](../../../docs/product-quality.md#choose-result-actions-by-user-need).
 3. Choose the shortest useful flow. Decide whether processing is immediate or
    explicit, what default settings work, and how a user revises input. Keep code
    tool-local unless there is a concrete reason to share it.
