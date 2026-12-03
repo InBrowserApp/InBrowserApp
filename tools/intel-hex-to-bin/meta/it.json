@@ -1,0 +1,4 @@
+{
+  "name": "Da Intel HEX e S-record a BIN",
+  "description": "Converti firmware Intel HEX o Motorola S-record in BIN. Esamina gli intervalli di indirizzi e i vuoti, verifica i checksum dei record ed esporta l’intervallo selezionato dal browser."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Tukar Intel HEX dan S-record kepada BIN",
+  "description": "Tukar perisian tegar Intel HEX atau Motorola S-record kepada BIN. Lihat julat dan jurang alamat, semak checksum rekod dan eksport julat pilihan dalam pelayar."
+}

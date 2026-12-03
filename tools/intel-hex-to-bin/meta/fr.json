@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur Intel HEX et S-record vers BIN",
+  "description": "Convertissez un micrologiciel Intel HEX ou Motorola S-record en BIN. Visualisez les plages d’adresses et leurs lacunes, vérifiez les sommes de contrôle et exportez la plage de votre choix dans le navigateur."
+}

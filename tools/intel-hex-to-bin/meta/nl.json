@@ -1,0 +1,4 @@
+{
+  "name": "Intel HEX en S-record naar BIN",
+  "description": "Zet Intel HEX- of Motorola S-record-firmware om naar BIN. Bekijk adresbereiken en lege gebieden, controleer checksums en exporteer het geselecteerde bereik in je browser."
+}

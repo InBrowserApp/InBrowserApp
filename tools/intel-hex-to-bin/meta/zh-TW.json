@@ -1,0 +1,4 @@
+{
+  "name": "Intel HEX／S-record 轉 BIN",
+  "description": "在瀏覽器中將 Intel HEX 或 Motorola S-record 韌體轉成 BIN。檢視位址範圍與空缺、驗證記錄的檢查碼，並匯出指定範圍。"
+}

@@ -1763,6 +1763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "imei-validator",
   },
   {
+    category: "developer",
+    name: "Intel HEX और S-record से BIN कन्वर्टर",
+    slug: "intel-hex-to-bin",
+  },
+  {
     category: "finance",
     name: "इनवॉइस और रसीद जनरेटर",
     slug: "invoice-receipt-generator",

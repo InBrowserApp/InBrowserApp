@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera Intel HEX och S-record till BIN",
+  "description": "Konvertera fast programvara från Intel HEX eller Motorola S-record till BIN. Se adressintervall och luckor, verifiera kontrollsummor och exportera ett valt intervall i webbläsaren."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Konverter Intel HEX og S-record til BIN",
+  "description": "Konverter fastvare fra Intel HEX eller Motorola S-record til BIN. Se adresseområder og hull, verifiser kontrollsummene og eksporter et valgt område i nettleseren."
+}

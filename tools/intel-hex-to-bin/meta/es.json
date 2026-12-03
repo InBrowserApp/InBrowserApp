@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de Intel HEX y S-record a BIN",
+  "description": "Convierte firmware Intel HEX o Motorola S-record a BIN. Consulta los rangos de direcciones y los huecos, valida las sumas de verificación y exporta el rango que elijas desde tu navegador."
+}

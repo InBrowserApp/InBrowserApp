@@ -45297,6 +45297,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "intel-hex-to-bin",
+    category: "developer",
+    icon: "cpu",
+    tags: [
+      "intel hex",
+      "hex to bin",
+      "motorola s-record",
+      "srec",
+      "s19",
+      "s28",
+      "s37",
+      "firmware",
+      "binary",
+      "memory map",
+      "checksum",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل Intel HEX وS-record إلى BIN",
+        description:
+          "حوّل ملفات البرامج الثابتة بتنسيق Intel HEX أو Motorola S-record إلى BIN. اعرض نطاقات العناوين والفجوات بينها، وتحقق من المجموع الاختباري لكل سجل، وصدّر النطاق المطلوب من متصفحك.",
+      },
+      de: {
+        name: "Intel HEX und S-Record in BIN umwandeln",
+        description:
+          "Wandle Firmware im Intel-HEX- oder Motorola-S-Record-Format in BIN um. Sieh dir Adressbereiche und Lücken an, erkenne Prüfsummenfehler und exportiere einen ausgewählten Bereich direkt im Browser.",
+      },
+      en: {
+        name: "Intel HEX & S-record to BIN",
+        description:
+          "Convert Intel HEX or Motorola S-record firmware to BIN. View address ranges and gaps, check record checksums, and export a selected range in your browser.",
+      },
+      es: {
+        name: "Conversor de Intel HEX y S-record a BIN",
+        description:
+          "Convierte firmware Intel HEX o Motorola S-record a BIN. Consulta los rangos de direcciones y los huecos, valida las sumas de verificación y exporta el rango que elijas desde tu navegador.",
+      },
+      fr: {
+        name: "Convertisseur Intel HEX et S-record vers BIN",
+        description:
+          "Convertissez un micrologiciel Intel HEX ou Motorola S-record en BIN. Visualisez les plages d’adresses et leurs lacunes, vérifiez les sommes de contrôle et exportez la plage de votre choix dans le navigateur.",
+      },
+      he: {
+        name: "המרת Intel HEX ו־S-record ל־BIN",
+        description:
+          "המרת קובצי קושחה מסוג Intel HEX או Motorola S-record ל־BIN. אפשר להציג טווחי כתובות ואזורים ריקים, לבדוק את סכומי הביקורת של הרשומות ולייצא טווח נבחר בדפדפן.",
+      },
+      hi: {
+        name: "Intel HEX और S-record से BIN कन्वर्टर",
+        description:
+          "Intel HEX या Motorola S-record फ़र्मवेयर को BIN में बदलें। पता रेंज और उनके बीच के खाली हिस्से देखें, रिकॉर्ड के चेकसम जाँचें और चुनी गई रेंज को ब्राउज़र में एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Konversi Intel HEX dan S-record ke BIN",
+        description:
+          "Konversi firmware Intel HEX atau Motorola S-record ke BIN. Lihat rentang dan celah alamat, periksa checksum rekaman, lalu ekspor rentang pilihan langsung di browser.",
+      },
+      it: {
+        name: "Da Intel HEX e S-record a BIN",
+        description:
+          "Converti firmware Intel HEX o Motorola S-record in BIN. Esamina gli intervalli di indirizzi e i vuoti, verifica i checksum dei record ed esporta l’intervallo selezionato dal browser.",
+      },
+      ja: {
+        name: "Intel HEX・S-record の BIN 変換",
+        description:
+          "Intel HEX や Motorola S-record 形式のファームウェアを BIN に変換。ブラウザーでアドレス範囲やデータのない領域を表示し、レコードのチェックサムを検証して、指定範囲を書き出せます。",
+      },
+      ko: {
+        name: "Intel HEX / S-record 뷰어 및 BIN 변환기",
+        description:
+          "Intel HEX 또는 Motorola S-record 펌웨어를 BIN으로 변환하세요. 브라우저에서 주소 범위와 빈 영역을 살펴보고 레코드 체크섬을 검사한 뒤 선택한 범위를 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Tukar Intel HEX dan S-record kepada BIN",
+        description:
+          "Tukar perisian tegar Intel HEX atau Motorola S-record kepada BIN. Lihat julat dan jurang alamat, semak checksum rekod dan eksport julat pilihan dalam pelayar.",
+      },
+      nl: {
+        name: "Intel HEX en S-record naar BIN",
+        description:
+          "Zet Intel HEX- of Motorola S-record-firmware om naar BIN. Bekijk adresbereiken en lege gebieden, controleer checksums en exporteer het geselecteerde bereik in je browser.",
+      },
+      no: {
+        name: "Konverter Intel HEX og S-record til BIN",
+        description:
+          "Konverter fastvare fra Intel HEX eller Motorola S-record til BIN. Se adresseområder og hull, verifiser kontrollsummene og eksporter et valgt område i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter Intel HEX i S-record na BIN",
+        description:
+          "Konwertuj oprogramowanie układowe z formatu Intel HEX lub Motorola S-record na BIN. Sprawdź zakresy adresów i luki, zweryfikuj sumy kontrolne rekordów i wyeksportuj wybrany zakres w przeglądarce.",
+      },
+      pt: {
+        name: "Intel HEX e S-record para BIN",
+        description:
+          "Converta firmware Intel HEX ou Motorola S-record para BIN. Veja os intervalos de endereços e as lacunas, valide os checksums dos registros e exporte o intervalo selecionado no navegador.",
+      },
+      ru: {
+        name: "Intel HEX и S-record в BIN",
+        description:
+          "Преобразуйте прошивку Intel HEX или Motorola S-record в BIN. Просматривайте диапазоны адресов и пропуски, проверяйте контрольные суммы и экспортируйте выбранный диапазон в браузере.",
+      },
+      sv: {
+        name: "Konvertera Intel HEX och S-record till BIN",
+        description:
+          "Konvertera fast programvara från Intel HEX eller Motorola S-record till BIN. Se adressintervall och luckor, verifiera kontrollsummor och exportera ett valt intervall i webbläsaren.",
+      },
+      th: {
+        name: "แปลง Intel HEX และ S-record เป็น BIN",
+        description:
+          "แปลงเฟิร์มแวร์ Intel HEX หรือ Motorola S-record เป็น BIN ดูช่วงที่อยู่และช่องว่าง ตรวจสอบเช็กซัมของเรคคอร์ด และส่งออกช่วงที่เลือกได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Intel HEX ve S-record’u BIN’e Dönüştürme",
+        description:
+          "Intel HEX veya Motorola S-record biçimindeki aygıt yazılımını BIN’e dönüştürün. Tarayıcınızda adres aralıklarını ve boşlukları görün, kayıtların sağlama toplamlarını denetleyin ve seçtiğiniz aralığı dışa aktarın.",
+      },
+      vi: {
+        name: "Chuyển Intel HEX và S-record sang BIN",
+        description:
+          "Chuyển firmware Intel HEX hoặc Motorola S-record sang BIN. Xem các dải địa chỉ và khoảng trống, kiểm tra tổng kiểm của bản ghi và xuất dải đã chọn ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Intel HEX / S-record 查看器与 BIN 转换器",
+        description:
+          "将 Intel HEX 或 Motorola S-record 固件转换为 BIN。查看地址范围和空洞、检查记录校验和，并在浏览器中导出选定范围。",
+      },
+      "zh-TW": {
+        name: "Intel HEX／S-record 轉 BIN",
+        description:
+          "在瀏覽器中將 Intel HEX 或 Motorola S-record 韌體轉成 BIN。檢視位址範圍與空缺、驗證記錄的檢查碼，並匯出指定範圍。",
+      },
+    },
+  },
+  {
     slug: "invoice-receipt-generator",
     category: "finance",
     secondaryCategories: ["document"],
