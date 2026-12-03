@@ -32,5 +32,7 @@
   "previewError": "Could not preview this pair. Select another pair to continue.",
   "noVisualChanges": "No visual changes in this pair.",
   "noTextChanges": "The selectable text matches.",
-  "noText": "These pages have no selectable text."
+  "noText": "These pages have no selectable text.",
+  "focus": "Expand workspace",
+  "exitFocus": "Exit expanded workspace"
 }

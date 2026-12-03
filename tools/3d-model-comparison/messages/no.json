@@ -26,5 +26,7 @@
   "height": "Høyde (Y)",
   "depth": "Dybde (Z)",
   "triangles": "Antall trekanter",
-  "fileSize": "Filstørrelse"
+  "fileSize": "Filstørrelse",
+  "focus": "Utvid arbeidsområdet",
+  "exitFocus": "Avslutt utvidet visning"
 }

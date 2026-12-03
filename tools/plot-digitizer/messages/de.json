@@ -34,5 +34,7 @@
   "fitImage": "Bild einpassen",
   "graphWorkspace": "Diagramm-Arbeitsfläche",
   "moveView": "Bild verschieben",
-  "localProcessing": "Bilder bleiben in deinem Browser."
+  "localProcessing": "Bilder bleiben in deinem Browser.",
+  "focus": "Arbeitsbereich vergrößern",
+  "exitFocus": "Vergrößerten Arbeitsbereich verlassen"
 }

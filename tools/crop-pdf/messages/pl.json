@@ -33,5 +33,7 @@
   "openError": "Nie udało się otworzyć tego PDF-a. Wybierz poprawny, niezablokowany plik PDF i spróbuj ponownie.",
   "previewError": "Nie udało się wyświetlić podglądu tej strony. Wybierz inną stronę.",
   "exportError": "Nie udało się zapisać przyciętego pliku PDF. Spróbuj ponownie.",
-  "invalidMargins": "Po takim przycięciu na stronie {page} nie zostanie żaden widoczny obszar. Wpisz mniejsze wartości."
+  "invalidMargins": "Po takim przycięciu na stronie {page} nie zostanie żaden widoczny obszar. Wpisz mniejsze wartości.",
+  "focus": "Powiększ obszar roboczy",
+  "exitFocus": "Opuść powiększony widok"
 }

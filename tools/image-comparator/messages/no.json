@@ -20,5 +20,7 @@
   "diffLoading": "Sammenligner piksler…",
   "diffError": "Bildene kunne ikke sammenlignes. Prøv mindre bilder.",
   "changedPixels": "Endrede piksler",
-  "differencePreview": "Bilde med pikselforskjellene markert i rosa"
+  "differencePreview": "Bilde med pikselforskjellene markert i rosa",
+  "focus": "Utvid arbeidsområdet",
+  "exitFocus": "Avslutt utvidet visning"
 }

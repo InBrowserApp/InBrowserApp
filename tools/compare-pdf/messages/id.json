@@ -32,5 +32,7 @@
   "previewError": "Pratinjau pasangan ini tidak dapat ditampilkan. Pilih pasangan lain untuk melanjutkan.",
   "noVisualChanges": "Tidak ada perbedaan visual antara kedua halaman ini.",
   "noTextChanges": "Teks yang dapat dipilih sama pada kedua halaman.",
-  "noText": "Halaman ini tidak memuat teks yang dapat dipilih."
+  "noText": "Halaman ini tidak memuat teks yang dapat dipilih.",
+  "focus": "Perluas ruang kerja",
+  "exitFocus": "Keluar dari tampilan luas"
 }

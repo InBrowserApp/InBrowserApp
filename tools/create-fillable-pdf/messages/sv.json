@@ -43,5 +43,7 @@
   "download": "Ladda ner ifyllningsbar PDF",
   "saving": "Sparar formuläret…",
   "saved": "Den ifyllningsbara PDF-filen har laddats ner.",
-  "saveError": "Det gick inte att spara formuläret. Försök igen."
+  "saveError": "Det gick inte att spara formuläret. Försök igen.",
+  "focus": "Utöka arbetsytan",
+  "exitFocus": "Lämna utökad arbetsyta"
 }

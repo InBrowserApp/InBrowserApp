@@ -20,5 +20,7 @@
   "diffLoading": "Membandingkan piksel…",
   "diffError": "Kedua gambar ini tidak dapat dibandingkan. Coba gambar berukuran lebih kecil.",
   "changedPixels": "Piksel yang berubah",
-  "differencePreview": "Peta perbedaan piksel dengan perubahan ditandai warna merah muda"
+  "differencePreview": "Peta perbedaan piksel dengan perubahan ditandai warna merah muda",
+  "focus": "Perluas ruang kerja",
+  "exitFocus": "Keluar dari tampilan luas"
 }

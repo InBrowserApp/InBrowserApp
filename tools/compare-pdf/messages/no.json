@@ -32,5 +32,7 @@
   "previewError": "Sideparet kunne ikke vises. Velg et annet sidepar.",
   "noVisualChanges": "Sideparet har ingen synlige forskjeller.",
   "noTextChanges": "Teksten som kan merkes, er lik.",
-  "noText": "Disse sidene har ingen tekst som kan merkes."
+  "noText": "Disse sidene har ingen tekst som kan merkes.",
+  "focus": "Utvid arbeidsområdet",
+  "exitFocus": "Avslutt utvidet visning"
 }

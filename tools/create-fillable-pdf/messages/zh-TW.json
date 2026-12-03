@@ -43,5 +43,7 @@
   "download": "下載可填寫的 PDF",
   "saving": "正在儲存表單…",
   "saved": "已下載可填寫的 PDF。",
-  "saveError": "無法儲存表單。請再試一次。"
+  "saveError": "無法儲存表單。請再試一次。",
+  "focus": "展開工作區",
+  "exitFocus": "結束展開工作區"
 }

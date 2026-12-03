@@ -38,5 +38,7 @@
   "downloaded": "PDF tersensor telah diunduh.",
   "openError": "PDF ini tidak dapat dibuka. Pilih PDF yang dapat dibaca dan tidak terkunci.",
   "previewError": "Halaman ini tidak dapat ditampilkan.",
-  "exportError": "PDF tidak dapat diekspor. Coba lagi atau gunakan PDF yang lebih kecil."
+  "exportError": "PDF tidak dapat diekspor. Coba lagi atau gunakan PDF yang lebih kecil.",
+  "focus": "Perluas ruang kerja",
+  "exitFocus": "Keluar dari tampilan luas"
 }

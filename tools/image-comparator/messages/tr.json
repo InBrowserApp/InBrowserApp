@@ -20,5 +20,7 @@
   "diffLoading": "Pikseller karşılaştırılıyor…",
   "diffError": "Bu görüntüler karşılaştırılamadı. Daha küçük görüntüler deneyin.",
   "changedPixels": "Değişen pikseller",
-  "differencePreview": "Değişikliklerin pembe renkle vurgulandığı piksel farkı haritası"
+  "differencePreview": "Değişikliklerin pembe renkle vurgulandığı piksel farkı haritası",
+  "focus": "Çalışma alanını genişlet",
+  "exitFocus": "Genişletilmiş görünümden çık"
 }

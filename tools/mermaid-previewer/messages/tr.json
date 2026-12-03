@@ -17,5 +17,7 @@
   "pdfError": "PDF oluşturulamadı. Yeniden deneyin veya SVG indirin.",
   "exportError": "PNG oluşturulamadı. Diyagramı SVG olarak indirmeyi deneyin.",
   "fit": "Ekrana sığdır",
-  "actualSize": "Gerçek boyut"
+  "actualSize": "Gerçek boyut",
+  "focus": "Çalışma alanını genişlet",
+  "exitFocus": "Genişletilmiş görünümden çık"
 }

@@ -22,5 +22,7 @@
   "layer": "Katman",
   "countHint": "Sayılara görüntülenen şekiller ve çizgi parçaları dahildir.",
   "match": "Görünür geometri iki çizimde de aynı.",
-  "panHint": "Ayrıntıları incelemek için yakınlaştırıp çizimi sürükleyin."
+  "panHint": "Ayrıntıları incelemek için yakınlaştırıp çizimi sürükleyin.",
+  "focus": "Çalışma alanını genişlet",
+  "exitFocus": "Genişletilmiş görünümden çık"
 }

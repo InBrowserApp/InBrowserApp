@@ -1,3 +1,4 @@
+import { ExpandableWorkspace } from "@workspace/ui/components/tool/expandable-workspace"
 import { useEffect, useRef, useState } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
@@ -187,115 +188,121 @@ export default function Client({
   }
 
   return (
-    <div className="flex min-w-0 flex-col gap-3">
-      <FileDropPicker
-        name={source?.file.name ?? ""}
-        compactName
-        accept="application/pdf,.pdf"
-        formats="PDF"
-        icon={FormInput}
-        onFile={(file) => void open(file, resetDraft)}
-        labels={{
-          chooseFile: m.choosePdf,
-          changeFile: m.changePdf,
-          dropHint: m.dropPdf,
-        }}
-      />
-      <p
-        role={opening ? "status" : undefined}
-        className="text-sm text-muted-foreground"
-      >
-        {opening ? m.opening : m.privacy}
-      </p>
-      {openError && (
-        <Alert variant="destructive">
-          <AlertDescription>{m.openError}</AlertDescription>
-        </Alert>
-      )}
-      {source && (
-        <>
-          <FormDownload
-            hasFields={fields.length > 0}
-            problem={problem}
-            save={save}
-            download={() => void download()}
-            messages={m}
-          />
-          <div className="grid min-w-0 items-start gap-3 lg:grid-cols-[minmax(0,1fr)_minmax(18rem,22rem)] lg:grid-rows-[auto_1fr]">
-            <div className="min-w-0 lg:col-start-2 lg:row-start-1">
-              <FieldPalette
-                active={placing?.kind}
-                disabled={saving}
-                select={(kind) =>
-                  setPlacing((current) =>
-                    current?.kind === kind && !current.radioGroup
-                      ? undefined
-                      : { kind }
-                  )
-                }
-                messages={m}
-              />
-            </div>
-            <div className="min-w-0 lg:col-start-1 lg:row-span-2 lg:row-start-1">
-              <FormPreview
-                preview={preview}
-                page={page}
-                total={source.pdf.numPages}
-                fields={fields}
-                selected={selected}
-                placing={placing?.kind}
-                disabled={saving}
-                format={format}
-                onPage={goPage}
-                onSelect={select}
-                onPlace={place}
-                onMove={(selection, box) => editWidget(selection, { box })}
-                onFields={() => {
-                  setPlacing(undefined)
-                  fieldList.current?.focus()
-                }}
-                messages={m}
-              />
-            </div>
-            {fields.length > 0 && (
-              <div className="min-w-0 lg:col-start-2 lg:row-start-2">
-                <FieldProperties
-                  fieldListRef={fieldList}
-                  fields={fields}
-                  field={field}
-                  widget={widget}
+    <ExpandableWorkspace
+      label={m.preview}
+      messages={m}
+      active={Boolean(source)}
+    >
+      <div className="flex min-w-0 flex-col gap-3">
+        <FileDropPicker
+          name={source?.file.name ?? ""}
+          compactName
+          accept="application/pdf,.pdf"
+          formats="PDF"
+          icon={FormInput}
+          onFile={(file) => void open(file, resetDraft)}
+          labels={{
+            chooseFile: m.choosePdf,
+            changeFile: m.changePdf,
+            dropHint: m.dropPdf,
+          }}
+        />
+        <p
+          role={opening ? "status" : undefined}
+          className="text-sm text-muted-foreground"
+        >
+          {opening ? m.opening : m.privacy}
+        </p>
+        {openError && (
+          <Alert variant="destructive">
+            <AlertDescription>{m.openError}</AlertDescription>
+          </Alert>
+        )}
+        {source && (
+          <>
+            <FormDownload
+              hasFields={fields.length > 0}
+              problem={problem}
+              save={save}
+              download={() => void download()}
+              messages={m}
+            />
+            <div className="grid min-w-0 items-start gap-3 lg:grid-cols-[minmax(0,1fr)_minmax(18rem,22rem)] lg:grid-rows-[auto_1fr]">
+              <div className="min-w-0 lg:col-start-2 lg:row-start-1">
+                <FieldPalette
+                  active={placing?.kind}
                   disabled={saving}
-                  problem={
-                    field && fieldProblem(field, fields, source.existing)
-                  }
-                  format={format}
-                  select={(selection, number) => {
-                    setPage(number)
-                    select(selection)
-                  }}
-                  editField={editField}
-                  editWidget={(changes) => {
-                    if (selected) editWidget(selected, changes)
-                  }}
-                  addRadio={() => {
-                    if (field)
-                      setPlacing({ kind: "radio", radioGroup: field.id })
-                  }}
-                  removeRadio={removeOption}
-                  remove={() => {
-                    setFields((drafts) =>
-                      drafts.filter((draft) => draft.id !== selected?.field)
+                  select={(kind) =>
+                    setPlacing((current) =>
+                      current?.kind === kind && !current.radioGroup
+                        ? undefined
+                        : { kind }
                     )
-                    setSelected(null)
+                  }
+                  messages={m}
+                />
+              </div>
+              <div className="min-w-0 lg:col-start-1 lg:row-span-2 lg:row-start-1">
+                <FormPreview
+                  preview={preview}
+                  page={page}
+                  total={source.pdf.numPages}
+                  fields={fields}
+                  selected={selected}
+                  placing={placing?.kind}
+                  disabled={saving}
+                  format={format}
+                  onPage={goPage}
+                  onSelect={select}
+                  onPlace={place}
+                  onMove={(selection, box) => editWidget(selection, { box })}
+                  onFields={() => {
                     setPlacing(undefined)
+                    fieldList.current?.focus()
                   }}
                   messages={m}
                 />
               </div>
-            )}
-          </div>
-        </>
-      )}
-    </div>
+              {fields.length > 0 && (
+                <div className="min-w-0 lg:col-start-2 lg:row-start-2">
+                  <FieldProperties
+                    fieldListRef={fieldList}
+                    fields={fields}
+                    field={field}
+                    widget={widget}
+                    disabled={saving}
+                    problem={
+                      field && fieldProblem(field, fields, source.existing)
+                    }
+                    format={format}
+                    select={(selection, number) => {
+                      setPage(number)
+                      select(selection)
+                    }}
+                    editField={editField}
+                    editWidget={(changes) => {
+                      if (selected) editWidget(selected, changes)
+                    }}
+                    addRadio={() => {
+                      if (field)
+                        setPlacing({ kind: "radio", radioGroup: field.id })
+                    }}
+                    removeRadio={removeOption}
+                    remove={() => {
+                      setFields((drafts) =>
+                        drafts.filter((draft) => draft.id !== selected?.field)
+                      )
+                      setSelected(null)
+                      setPlacing(undefined)
+                    }}
+                    messages={m}
+                  />
+                </div>
+              )}
+            </div>
+          </>
+        )}
+      </div>
+    </ExpandableWorkspace>
   )
 }

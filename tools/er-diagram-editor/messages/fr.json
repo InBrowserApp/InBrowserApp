@@ -41,5 +41,7 @@
   "step2": "Ouvrez l’onglet Relations, puis sélectionnez la colonne de la clé étrangère et la colonne référencée. Choisissez « Plusieurs à un » si plusieurs commandes peuvent appartenir à un même client, ou « Un à un » si chaque ligne peut être liée à une seule ligne de l’autre côté.",
   "step3": "Faites glisser les en-têtes des tables pour organiser le diagramme, ou utilisez la disposition automatique. Enregistrez le projet en JSON pour le modifier plus tard, ou exportez le diagramme en SVG pour votre documentation.",
   "privacyHeading": "Vos fichiers restent dans le navigateur",
-  "privacyBody": "L’éditeur traite les données et les fichiers du diagramme dans votre navigateur."
+  "privacyBody": "L’éditeur traite les données et les fichiers du diagramme dans votre navigateur.",
+  "focus": "Agrandir l’espace de travail",
+  "exitFocus": "Quitter la vue agrandie"
 }

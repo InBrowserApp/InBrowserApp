@@ -17,5 +17,7 @@
   "pdfError": "Impossibile creare il PDF. Riprova oppure scarica il file SVG.",
   "exportError": "Impossibile creare il PNG. Prova a scaricare l’SVG.",
   "fit": "Adatta alla vista",
-  "actualSize": "Dimensioni reali"
+  "actualSize": "Dimensioni reali",
+  "focus": "Espandi area di lavoro",
+  "exitFocus": "Esci dall’area di lavoro espansa"
 }

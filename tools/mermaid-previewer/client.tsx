@@ -1,4 +1,5 @@
 import { CopyImageButton } from "@workspace/ui/components/tool/copy-image-button"
+import { ExpandableWorkspace } from "@workspace/ui/components/tool/expandable-workspace"
 import { useEffect, useId, useRef, useState } from "react"
 import type { PageSize } from "@workspace/svg-pdf"
 import { DocumentIconButton } from "@workspace/ui/components/tool/document-icon-button"
@@ -106,112 +107,117 @@ export default function Client({
         }}
       />
 
-      <section
-        aria-labelledby={previewId}
-        className="flex min-w-0 flex-col overflow-hidden rounded-xl border bg-card"
-      >
-        <div className="flex min-h-14 flex-wrap items-center justify-between gap-2 border-b px-4 py-2">
-          <h2 id={previewId} className="flex items-center gap-2 font-medium">
-            <Eye aria-hidden="true" className="size-4 text-muted-foreground" />
-            {m.preview}
-          </h2>
-          <div className="flex flex-wrap items-center gap-2">
-            <DocumentIconButton
-              label={m.fit}
-              disabled={!url}
-              aria-pressed={!actualSize}
-              className="aria-pressed:bg-accent"
-              onClick={() => setActualSize(false)}
-            >
-              <Maximize2 aria-hidden="true" />
-            </DocumentIconButton>
-            <Button
-              size="sm"
-              variant="ghost"
-              aria-label={m.actualSize}
-              title={m.actualSize}
-              disabled={!url}
-              aria-pressed={actualSize}
-              className="aria-pressed:bg-accent"
-              onClick={() => setActualSize(true)}
-            >
-              1:1
-            </Button>
-          </div>
-        </div>
-        <div className="relative min-h-56 flex-1 bg-white text-zinc-700 sm:min-h-72 lg:min-h-96">
-          {url ? (
-            <div
-              role="group"
-              aria-labelledby={previewId}
-              dir="ltr"
-              // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Keep the full-size preview keyboard-scrollable.
-              tabIndex={actualSize ? 0 : undefined}
-              className="absolute inset-0 overflow-auto focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset"
-            >
-              <div
-                className={
-                  actualSize
-                    ? "flex min-h-full w-max min-w-full p-4"
-                    : "size-full p-4"
-                }
+      <ExpandableWorkspace label={m.preview} messages={m} active={Boolean(url)}>
+        <section
+          aria-labelledby={previewId}
+          className="flex min-w-0 flex-col overflow-hidden rounded-xl border bg-card group-data-[focus]/viewport:min-h-full"
+        >
+          <div className="flex min-h-14 flex-wrap items-center justify-between gap-2 border-b px-4 py-2">
+            <h2 id={previewId} className="flex items-center gap-2 font-medium">
+              <Eye
+                aria-hidden="true"
+                className="size-4 text-muted-foreground"
+              />
+              {m.preview}
+            </h2>
+            <div className="flex flex-wrap items-center gap-2">
+              <DocumentIconButton
+                label={m.fit}
+                disabled={!url}
+                aria-pressed={!actualSize}
+                className="aria-pressed:bg-accent"
+                onClick={() => setActualSize(false)}
               >
-                <img
-                  src={url}
-                  alt={m.preview}
+                <Maximize2 aria-hidden="true" />
+              </DocumentIconButton>
+              <Button
+                size="sm"
+                variant="ghost"
+                aria-label={m.actualSize}
+                title={m.actualSize}
+                disabled={!url}
+                aria-pressed={actualSize}
+                className="aria-pressed:bg-accent"
+                onClick={() => setActualSize(true)}
+              >
+                1:1
+              </Button>
+            </div>
+          </div>
+          <div className="relative min-h-56 flex-1 bg-white text-zinc-700 sm:min-h-72 lg:min-h-96">
+            {url ? (
+              <div
+                role="group"
+                aria-labelledby={previewId}
+                dir="ltr"
+                // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Keep the full-size preview keyboard-scrollable.
+                tabIndex={actualSize ? 0 : undefined}
+                className="absolute inset-0 overflow-auto focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset"
+              >
+                <div
                   className={
                     actualSize
-                      ? "m-auto block h-auto w-auto max-w-none"
-                      : "block size-full object-scale-down"
+                      ? "flex min-h-full w-max min-w-full p-4"
+                      : "size-full p-4"
                   }
-                />
+                >
+                  <img
+                    src={url}
+                    alt={m.preview}
+                    className={
+                      actualSize
+                        ? "m-auto block h-auto w-auto max-w-none"
+                        : "block size-full object-scale-down"
+                    }
+                  />
+                </div>
               </div>
-            </div>
-          ) : (
-            <div
+            ) : (
+              <div
+                role="status"
+                className="absolute inset-0 grid min-w-0 content-center p-4 text-center text-sm"
+              >
+                {error !== undefined ? (
+                  <>
+                    <p className="font-medium text-red-800">{m.invalid}</p>
+                    {error && (
+                      <pre
+                        dir="ltr"
+                        className="mt-2 max-h-32 overflow-auto text-start text-xs break-words whitespace-pre-wrap"
+                      >
+                        {error}
+                      </pre>
+                    )}
+                  </>
+                ) : source.trim() ? (
+                  m.loading
+                ) : (
+                  m.empty
+                )}
+              </div>
+            )}
+          </div>
+          {url && <CopyImageButton image={() => renderPng(url)} messages={m} />}
+          <DownloadToolbar
+            labels={m}
+            sizes={converter}
+            pageSize={pageSize}
+            setPageSize={setPageSize}
+            url={url}
+            filename={filename}
+            exporting={exporting}
+            save={save}
+          />
+          {exportState?.failed && (
+            <p
               role="status"
-              className="absolute inset-0 grid min-w-0 content-center p-4 text-center text-sm"
+              className="border-t px-4 py-2 text-sm text-destructive"
             >
-              {error !== undefined ? (
-                <>
-                  <p className="font-medium text-red-800">{m.invalid}</p>
-                  {error && (
-                    <pre
-                      dir="ltr"
-                      className="mt-2 max-h-32 overflow-auto text-start text-xs break-words whitespace-pre-wrap"
-                    >
-                      {error}
-                    </pre>
-                  )}
-                </>
-              ) : source.trim() ? (
-                m.loading
-              ) : (
-                m.empty
-              )}
-            </div>
+              {exportState.format === "pdf" ? m.pdfError : m.exportError}
+            </p>
           )}
-        </div>
-        {url && <CopyImageButton image={() => renderPng(url)} messages={m} />}
-        <DownloadToolbar
-          labels={m}
-          sizes={converter}
-          pageSize={pageSize}
-          setPageSize={setPageSize}
-          url={url}
-          filename={filename}
-          exporting={exporting}
-          save={save}
-        />
-        {exportState?.failed && (
-          <p
-            role="status"
-            className="border-t px-4 py-2 text-sm text-destructive"
-          >
-            {exportState.format === "pdf" ? m.pdfError : m.exportError}
-          </p>
-        )}
-      </section>
+        </section>
+      </ExpandableWorkspace>
     </div>
   )
 }

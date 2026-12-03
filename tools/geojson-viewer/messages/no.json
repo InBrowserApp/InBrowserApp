@@ -13,5 +13,7 @@
   "noGeometry": "Disse GeoJSON-dataene inneholder ingen geometrier som kan vises.",
   "noProperties": "Dette objektet har ingen egenskaper.",
   "invalid": "Kunne ikke åpne GeoJSON. Sjekk at dataene inneholder gyldige GeoJSON-geometrier.",
-  "feature": "Objekt {number}"
+  "feature": "Objekt {number}",
+  "focus": "Utvid arbeidsområdet",
+  "exitFocus": "Avslutt utvidet visning"
 }

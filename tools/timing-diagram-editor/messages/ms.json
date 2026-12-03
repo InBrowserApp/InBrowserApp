@@ -17,5 +17,7 @@
   "impedance": "Impedans tinggi",
   "empty": "Tambah isyarat dan masukkan bentuk gelombangnya untuk membina rajah.",
   "svg": "Muat turun SVG",
-  "wavejson": "Muat turun WaveJSON"
+  "wavejson": "Muat turun WaveJSON",
+  "focus": "Luaskan ruang kerja",
+  "exitFocus": "Keluar ruang kerja diperluas"
 }

@@ -39,5 +39,7 @@
   "centimeters": "Zentimeter (cm)",
   "meters": "Meter (m)",
   "inches": "Zoll (in)",
-  "feet": "Fuß (ft)"
+  "feet": "Fuß (ft)",
+  "focus": "Arbeitsbereich vergrößern",
+  "exitFocus": "Vergrößerten Arbeitsbereich verlassen"
 }

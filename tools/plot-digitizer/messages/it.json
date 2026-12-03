@@ -34,5 +34,7 @@
   "fitImage": "Adatta immagine",
   "graphWorkspace": "Area di lavoro del grafico",
   "moveView": "Sposta l’immagine",
-  "localProcessing": "Le immagini restano nel tuo browser."
+  "localProcessing": "Le immagini restano nel tuo browser.",
+  "focus": "Espandi area di lavoro",
+  "exitFocus": "Esci dall’area di lavoro espansa"
 }

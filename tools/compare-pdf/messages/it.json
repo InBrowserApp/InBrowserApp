@@ -32,5 +32,7 @@
   "previewError": "Impossibile visualizzare questa coppia di pagine. Selezionane un’altra per continuare.",
   "noVisualChanges": "Le due pagine appaiono identiche.",
   "noTextChanges": "Il testo selezionabile coincide.",
-  "noText": "Queste pagine non contengono testo selezionabile."
+  "noText": "Queste pagine non contengono testo selezionabile.",
+  "focus": "Espandi area di lavoro",
+  "exitFocus": "Esci dall’area di lavoro espansa"
 }

@@ -20,5 +20,7 @@
   "diffLoading": "Porównywanie pikseli…",
   "diffError": "Nie udało się porównać obrazów. Spróbuj użyć mniejszych obrazów.",
   "changedPixels": "Zmienione piksele",
-  "differencePreview": "Mapa różnic pikseli ze zmianami zaznaczonymi na różowo"
+  "differencePreview": "Mapa różnic pikseli ze zmianami zaznaczonymi na różowo",
+  "focus": "Powiększ obszar roboczy",
+  "exitFocus": "Opuść powiększony widok"
 }

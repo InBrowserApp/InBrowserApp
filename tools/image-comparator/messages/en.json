@@ -20,5 +20,7 @@
   "diffLoading": "Comparing pixels…",
   "diffError": "Couldn’t compare these images. Try smaller images.",
   "changedPixels": "Changed pixels",
-  "differencePreview": "Pixel difference map with changes highlighted in pink"
+  "differencePreview": "Pixel difference map with changes highlighted in pink",
+  "focus": "Expand workspace",
+  "exitFocus": "Exit expanded workspace"
 }

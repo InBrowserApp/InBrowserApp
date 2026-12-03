@@ -66,5 +66,7 @@
   "step2": "Przenieś zadania, zdarzenia i bramki z palety na diagram. Zaznacz element, aby wyświetlić dostępne dla niego działania. Kliknij dwukrotnie kształt lub połączenie, aby zmienić jego etykietę. Użyj pul i torów, aby wskazać osoby lub zespoły odpowiedzialne za poszczególne kroki.",
   "step3": "Użyj opcji „Pokaż cały diagram”, aby zobaczyć cały proces. Wybierz „Zapisz BPMN”, aby zachować edytowalny plik XML BPMN 2.0 wraz z układem, lub wyeksportuj diagram do SVG do dokumentacji i prezentacji.",
   "filesHeading": "Jak wybrać format pliku",
-  "filesBody": "Zapisz diagram w formacie BPMN XML, aby otworzyć go ponownie lub kontynuować edycję w zgodnym narzędziu. SVG to skalowalny obraz diagramu. Edytor przetwarza pliki na Twoim urządzeniu."
+  "filesBody": "Zapisz diagram w formacie BPMN XML, aby otworzyć go ponownie lub kontynuować edycję w zgodnym narzędziu. SVG to skalowalny obraz diagramu. Edytor przetwarza pliki na Twoim urządzeniu.",
+  "focus": "Powiększ obszar roboczy",
+  "exitFocus": "Opuść powiększony widok"
 }

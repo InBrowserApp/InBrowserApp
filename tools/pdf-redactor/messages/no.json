@@ -38,5 +38,7 @@
   "downloaded": "Sladdet PDF lastet ned.",
   "openError": "Kunne ikke åpne PDF-en. Velg en lesbar PDF uten passordbeskyttelse.",
   "previewError": "Kunne ikke vise denne siden.",
-  "exportError": "Kunne ikke eksportere PDF-en. Prøv igjen eller bruk en mindre PDF."
+  "exportError": "Kunne ikke eksportere PDF-en. Prøv igjen eller bruk en mindre PDF.",
+  "focus": "Utvid arbeidsområdet",
+  "exitFocus": "Avslutt utvidet visning"
 }

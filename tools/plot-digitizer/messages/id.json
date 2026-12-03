@@ -34,5 +34,7 @@
   "fitImage": "Paskan gambar",
   "graphWorkspace": "Area kerja grafik",
   "moveView": "Geser gambar",
-  "localProcessing": "Gambar diproses di browser Anda."
+  "localProcessing": "Gambar diproses di browser Anda.",
+  "focus": "Perluas ruang kerja",
+  "exitFocus": "Keluar dari tampilan luas"
 }

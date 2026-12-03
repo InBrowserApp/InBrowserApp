@@ -43,5 +43,7 @@
   "download": "下载可填写的 PDF",
   "saving": "正在保存表单…",
   "saved": "已下载可填写的 PDF。",
-  "saveError": "无法保存表单。请重试。"
+  "saveError": "无法保存表单。请重试。",
+  "focus": "展开工作区",
+  "exitFocus": "退出展开模式"
 }

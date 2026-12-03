@@ -43,5 +43,7 @@
   "download": "Muat turun PDF yang boleh diisi",
   "saving": "Menyimpan borang…",
   "saved": "PDF yang boleh diisi telah dimuat turun.",
-  "saveError": "Borang tidak dapat disimpan. Cuba lagi."
+  "saveError": "Borang tidak dapat disimpan. Cuba lagi.",
+  "focus": "Luaskan ruang kerja",
+  "exitFocus": "Keluar ruang kerja diperluas"
 }

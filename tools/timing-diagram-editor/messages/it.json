@@ -17,5 +17,7 @@
   "impedance": "Alta impedenza",
   "empty": "Aggiungi un segnale e inserisci la sua forma d’onda per creare un diagramma.",
   "svg": "Scarica SVG",
-  "wavejson": "Scarica WaveJSON"
+  "wavejson": "Scarica WaveJSON",
+  "focus": "Espandi area di lavoro",
+  "exitFocus": "Esci dall’area di lavoro espansa"
 }

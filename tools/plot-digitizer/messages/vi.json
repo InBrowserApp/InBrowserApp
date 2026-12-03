@@ -34,5 +34,7 @@
   "fitImage": "Vừa khung",
   "graphWorkspace": "Vùng thao tác trên biểu đồ",
   "moveView": "Di chuyển ảnh",
-  "localProcessing": "Ảnh được xử lý ngay trong trình duyệt."
+  "localProcessing": "Ảnh được xử lý ngay trong trình duyệt.",
+  "focus": "Mở rộng không gian làm việc",
+  "exitFocus": "Thoát chế độ mở rộng"
 }

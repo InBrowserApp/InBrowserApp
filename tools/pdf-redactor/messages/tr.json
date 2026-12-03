@@ -38,5 +38,7 @@
   "downloaded": "Karartılmış PDF indirildi.",
   "openError": "Bu PDF açılamadı. Okunabilir, kilidi açık bir PDF seçin.",
   "previewError": "Bu sayfa görüntülenemedi.",
-  "exportError": "PDF dışa aktarılamadı. Tekrar deneyin veya daha küçük bir PDF seçin."
+  "exportError": "PDF dışa aktarılamadı. Tekrar deneyin veya daha küçük bir PDF seçin.",
+  "focus": "Çalışma alanını genişlet",
+  "exitFocus": "Genişletilmiş görünümden çık"
 }

@@ -17,5 +17,7 @@
   "pdfError": "PDF tidak dapat dibuat. Coba lagi atau unduh SVG.",
   "exportError": "PNG tidak dapat dibuat. Coba unduh diagram dalam format SVG.",
   "fit": "Sesuaikan dengan tampilan",
-  "actualSize": "Ukuran sebenarnya"
+  "actualSize": "Ukuran sebenarnya",
+  "focus": "Perluas ruang kerja",
+  "exitFocus": "Keluar dari tampilan luas"
 }

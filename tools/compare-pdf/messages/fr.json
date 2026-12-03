@@ -32,5 +32,7 @@
   "previewError": "Impossible d’afficher ces pages. Sélectionnez une autre paire pour continuer.",
   "noVisualChanges": "Ces deux pages présentent le même rendu.",
   "noTextChanges": "Le texte sélectionnable est identique.",
-  "noText": "Ces pages ne contiennent pas de texte sélectionnable."
+  "noText": "Ces pages ne contiennent pas de texte sélectionnable.",
+  "focus": "Agrandir l’espace de travail",
+  "exitFocus": "Quitter la vue agrandie"
 }

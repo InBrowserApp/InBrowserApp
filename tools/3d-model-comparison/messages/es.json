@@ -26,5 +26,7 @@
   "height": "Altura (Y)",
   "depth": "Profundidad (Z)",
   "triangles": "Número de triángulos",
-  "fileSize": "Tamaño del archivo"
+  "fileSize": "Tamaño del archivo",
+  "focus": "Ampliar área de trabajo",
+  "exitFocus": "Salir del área de trabajo ampliada"
 }

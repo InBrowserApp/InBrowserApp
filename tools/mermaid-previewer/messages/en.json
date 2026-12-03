@@ -17,5 +17,7 @@
   "pdfError": "Could not create the PDF. Try again or download the SVG.",
   "exportError": "Could not create the PNG. Try downloading the SVG instead.",
   "fit": "Fit to view",
-  "actualSize": "Actual size"
+  "actualSize": "Actual size",
+  "focus": "Expand workspace",
+  "exitFocus": "Exit expanded workspace"
 }

@@ -66,5 +66,7 @@
   "step2": "Placera uppgifter, händelser och gateways från paletten. Välj ett element för att se vilka åtgärder du kan använda. Dubbelklicka på en form eller koppling för att ändra dess etikett. Använd pooler och banor för att visa vem som ansvarar för varje steg.",
   "step3": "Välj ”Anpassa till vyn” för att se hela processen. Spara som BPMN för att behålla det redigerbara BPMN 2.0-XML-dokumentet och dess layout eller exportera som SVG för dokumentation och presentationer.",
   "filesHeading": "Välj filformat för arbetsflödet",
-  "filesBody": "Använd BPMN-XML när du vill öppna diagrammet igen eller fortsätta redigera det i ett kompatibelt modelleringsverktyg. SVG är en skalbar bild av diagrammet. Redigeraren bearbetar filerna på din enhet."
+  "filesBody": "Använd BPMN-XML när du vill öppna diagrammet igen eller fortsätta redigera det i ett kompatibelt modelleringsverktyg. SVG är en skalbar bild av diagrammet. Redigeraren bearbetar filerna på din enhet.",
+  "focus": "Utöka arbetsytan",
+  "exitFocus": "Lämna utökad arbetsyta"
 }

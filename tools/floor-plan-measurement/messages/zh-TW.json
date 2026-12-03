@@ -39,5 +39,7 @@
   "centimeters": "公分 (cm)",
   "meters": "公尺 (m)",
   "inches": "英吋 (in)",
-  "feet": "英呎 (ft)"
+  "feet": "英呎 (ft)",
+  "focus": "展開工作區",
+  "exitFocus": "結束展開工作區"
 }

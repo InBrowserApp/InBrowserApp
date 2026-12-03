@@ -43,5 +43,7 @@
   "download": "Télécharger le PDF remplissable",
   "saving": "Enregistrement du formulaire…",
   "saved": "PDF remplissable téléchargé.",
-  "saveError": "Impossible d’enregistrer le formulaire. Réessayez."
+  "saveError": "Impossible d’enregistrer le formulaire. Réessayez.",
+  "focus": "Agrandir l’espace de travail",
+  "exitFocus": "Quitter la vue agrandie"
 }

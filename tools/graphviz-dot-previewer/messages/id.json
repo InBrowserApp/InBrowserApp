@@ -19,5 +19,7 @@
   "actualSize": "Ukuran sebenarnya",
   "downloadSvg": "Unduh SVG",
   "downloadPdf": "Unduh PDF",
-  "pdfError": "PDF tidak dapat dibuat. Coba unduh graf lagi."
+  "pdfError": "PDF tidak dapat dibuat. Coba unduh graf lagi.",
+  "focus": "Perluas ruang kerja",
+  "exitFocus": "Keluar dari tampilan luas"
 }

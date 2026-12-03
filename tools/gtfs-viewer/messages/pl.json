@@ -42,5 +42,7 @@
     "workflow": "Wyszukaj linię według nazwy używanej w informacji pasażerskiej lub identyfikatora. Wybierz kurs, aby zobaczyć przebieg trasy, kolejność przystanków oraz godziny przyjazdu i odjazdu. Wybierz datę, aby sprawdzić regularne kursy i wyjątki w kalendarzu, lub przejrzyj wszystkie kursy. Godzina GTFS 25:10:00 oznacza 1:10 w nocy następnego dnia kalendarzowego, w ramach tej samej doby kursowania.",
     "filesTitle": "Co pokazuje mapa tras GTFS",
     "files": "Przeglądarka odczytuje pliki routes.txt, stops.txt, trips.txt i stop_times.txt. Jeśli plik shapes.txt zawiera przebieg trasy wybranego kursu, mapa go wyświetli. W przeciwnym razie mapa połączy przystanki o znanych współrzędnych prostymi odcinkami. Porównaj mapę z rozkładem jazdy, aby wychwycić źle umieszczone przystanki, nieoczekiwaną kolejność przystanków oraz brakujące lub nietypowe godziny w danych."
-  }
+  },
+  "focus": "Powiększ obszar roboczy",
+  "exitFocus": "Opuść powiększony widok"
 }

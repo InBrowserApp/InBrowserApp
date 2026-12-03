@@ -13,5 +13,7 @@
   "noGeometry": "Ce GeoJSON ne contient aucune géométrie à afficher.",
   "noProperties": "Cette entité n’a aucun attribut.",
   "invalid": "Impossible d’ouvrir ce GeoJSON. Vérifiez qu’il contient des géométries GeoJSON valides.",
-  "feature": "Entité {number}"
+  "feature": "Entité {number}",
+  "focus": "Agrandir l’espace de travail",
+  "exitFocus": "Quitter la vue agrandie"
 }

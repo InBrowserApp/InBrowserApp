@@ -17,5 +17,7 @@
   "impedance": "Trở kháng cao",
   "empty": "Thêm một tín hiệu và nhập dạng sóng để bắt đầu vẽ giản đồ.",
   "svg": "Tải SVG",
-  "wavejson": "Tải WaveJSON"
+  "wavejson": "Tải WaveJSON",
+  "focus": "Mở rộng không gian làm việc",
+  "exitFocus": "Thoát chế độ mở rộng"
 }

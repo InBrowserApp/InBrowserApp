@@ -38,5 +38,7 @@
   "downloaded": "PDF oscurato scaricato.",
   "openError": "Impossibile aprire questo PDF. Scegli un PDF leggibile e sbloccato.",
   "previewError": "Impossibile visualizzare questa pagina.",
-  "exportError": "Impossibile esportare il PDF. Riprova o usa un PDF più piccolo."
+  "exportError": "Impossibile esportare il PDF. Riprova o usa un PDF più piccolo.",
+  "focus": "Espandi area di lavoro",
+  "exitFocus": "Esci dall’area di lavoro espansa"
 }

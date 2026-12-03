@@ -29,5 +29,7 @@
   "centimeters": "Centymetry (cm)",
   "meters": "Metry (m)",
   "inches": "Cale (in)",
-  "feet": "Stopy (ft)"
+  "feet": "Stopy (ft)",
+  "focus": "Powiększ obszar roboczy",
+  "exitFocus": "Opuść powiększony widok"
 }

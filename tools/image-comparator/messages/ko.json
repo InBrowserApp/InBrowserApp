@@ -20,5 +20,7 @@
   "diffLoading": "픽셀 비교 중…",
   "diffError": "이 이미지들을 비교할 수 없습니다. 크기가 더 작은 이미지를 사용해 보세요.",
   "changedPixels": "차이가 있는 픽셀",
-  "differencePreview": "차이가 있는 픽셀을 분홍색으로 강조한 이미지"
+  "differencePreview": "차이가 있는 픽셀을 분홍색으로 강조한 이미지",
+  "focus": "작업 공간 확장",
+  "exitFocus": "작업 공간 확장 종료"
 }

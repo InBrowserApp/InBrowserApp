@@ -22,5 +22,7 @@
   "layer": "Capa",
   "countHint": "Los recuentos incluyen las formas y los segmentos de línea que se muestran.",
   "match": "La geometría visible coincide.",
-  "panHint": "Acerca la vista y arrastra para revisar los detalles."
+  "panHint": "Acerca la vista y arrastra para revisar los detalles.",
+  "focus": "Ampliar área de trabajo",
+  "exitFocus": "Salir del área de trabajo ampliada"
 }

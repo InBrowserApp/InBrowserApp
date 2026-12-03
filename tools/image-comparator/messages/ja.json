@@ -20,5 +20,7 @@
   "diffLoading": "ピクセルを比較しています…",
   "diffError": "画像を比較できませんでした。縦横のサイズが小さい画像をお試しください。",
   "changedPixels": "差分のあるピクセル",
-  "differencePreview": "差分のあるピクセルをピンク色で示した画像"
+  "differencePreview": "差分のあるピクセルをピンク色で示した画像",
+  "focus": "ワークスペースを拡大",
+  "exitFocus": "拡大表示を終了"
 }

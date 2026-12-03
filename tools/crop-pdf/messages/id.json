@@ -33,5 +33,7 @@
   "openError": "PDF ini tidak dapat dibuka. Pilih PDF yang dapat dibaca dan tidak terkunci, lalu coba lagi.",
   "previewError": "Halaman ini tidak dapat dipratinjau. Pilih halaman lain untuk melanjutkan.",
   "exportError": "PDF hasil pangkas tidak dapat disimpan. Coba lagi.",
-  "invalidMargins": "Pengaturan ini tidak menyisakan area yang terlihat di halaman {page}. Masukkan ukuran margin yang lebih kecil."
+  "invalidMargins": "Pengaturan ini tidak menyisakan area yang terlihat di halaman {page}. Masukkan ukuran margin yang lebih kecil.",
+  "focus": "Perluas ruang kerja",
+  "exitFocus": "Keluar dari tampilan luas"
 }

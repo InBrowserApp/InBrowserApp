@@ -38,5 +38,7 @@
   "downloaded": "Pobrano zaczerniony PDF.",
   "openError": "Nie udało się otworzyć tego PDF. Wybierz prawidłowy, odblokowany plik PDF.",
   "previewError": "Nie udało się wyświetlić tej strony.",
-  "exportError": "Nie udało się wyeksportować PDF. Spróbuj ponownie lub użyj mniejszego pliku."
+  "exportError": "Nie udało się wyeksportować PDF. Spróbuj ponownie lub użyj mniejszego pliku.",
+  "focus": "Powiększ obszar roboczy",
+  "exitFocus": "Opuść powiększony widok"
 }

@@ -42,5 +42,7 @@
     "workflow": "Zoek een lijn op de naam die reizigers zien of op het lijn-ID. Selecteer een rit om het traject, de haltevolgorde en de aankomst- en vertrektijden te bekijken. Kies een rijdatum om de gewone dienstregeling en kalenderuitzonderingen te controleren, of bekijk alle ritten. Een GTFS-tijd van 25:10:00 betekent 01:10 uur de volgende kalenderdag en hoort bij dezelfde dienstdag.",
     "filesTitle": "Wat de GTFS-routekaart toont",
     "files": "De viewer leest routes.txt, stops.txt, trips.txt en stop_times.txt. Als shapes.txt een tracé bevat voor de gekozen rit, tekent de kaart dat tracé. Anders verbindt de kaart de bekende haltes van de rit met rechte lijnen. Vergelijk de kaart met de dienstregeling om verkeerd geplaatste haltes, een afwijkende haltevolgorde en ontbrekende of ongebruikelijke tijden in een export te ontdekken."
-  }
+  },
+  "focus": "Werkruimte vergroten",
+  "exitFocus": "Vergrote werkruimte sluiten"
 }

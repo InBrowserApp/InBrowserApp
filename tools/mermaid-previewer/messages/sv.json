@@ -17,5 +17,7 @@
   "pdfError": "Det gick inte att skapa PDF-filen. Försök igen eller ladda ned SVG-filen.",
   "exportError": "Det gick inte att skapa PNG-filen. Prova att ladda ned diagrammet som SVG.",
   "fit": "Anpassa till vyn",
-  "actualSize": "Faktisk storlek"
+  "actualSize": "Faktisk storlek",
+  "focus": "Utöka arbetsytan",
+  "exitFocus": "Lämna utökad arbetsyta"
 }

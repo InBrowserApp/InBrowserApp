@@ -1,3 +1,4 @@
+import { ExpandableWorkspace } from "@workspace/ui/components/tool/expandable-workspace"
 import { useEffect, useRef, useState } from "react"
 import type { PDFDocumentProxy } from "pdfjs-dist"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
@@ -154,83 +155,89 @@ export default function CropPdf({
   )
 
   return (
-    <div className="flex flex-col gap-3">
-      <FileDropPicker
-        name={source?.file.name ?? ""}
-        compactName
-        accept="application/pdf,.pdf"
-        formats="PDF"
-        icon={FileText}
-        onFile={(file) => void open(file)}
-        labels={{
-          chooseFile: messages.choosePdf,
-          changeFile: messages.changePdf,
-          dropHint: messages.dropPdf,
-        }}
-      />
-      <p
-        role={opening ? "status" : undefined}
-        className="text-sm text-muted-foreground"
-      >
-        {opening ? messages.opening : messages.localOnly}
-      </p>
-      {openError && (
-        <Alert variant="destructive">
-          <AlertDescription>{messages.openError}</AlertDescription>
-        </Alert>
-      )}
-      {pdf && (
-        <div className="grid min-w-0 items-start gap-3 lg:grid-cols-[minmax(17rem,1fr)_minmax(0,1.55fr)]">
-          <div className="flex min-w-0 flex-col gap-3">
-            <CropOptions
-              options={options}
-              messages={messages}
-              ready={Boolean(rectangle)}
-              busy={Boolean(progress)}
-              download={() => void download()}
-            />
-            {progress && (
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <p
-                  role="status"
-                  className="flex items-center gap-2 text-sm text-muted-foreground"
-                >
-                  <LoaderCircle
-                    className="size-4 animate-spin"
-                    aria-hidden="true"
-                  />
-                  {messages.progress
-                    .replace("{page}", format(progress.page))
-                    .replace("{total}", format(progress.total))}
+    <ExpandableWorkspace
+      label={messages.preview}
+      messages={messages}
+      active={Boolean(pdf)}
+    >
+      <div className="flex flex-col gap-3">
+        <FileDropPicker
+          name={source?.file.name ?? ""}
+          compactName
+          accept="application/pdf,.pdf"
+          formats="PDF"
+          icon={FileText}
+          onFile={(file) => void open(file)}
+          labels={{
+            chooseFile: messages.choosePdf,
+            changeFile: messages.changePdf,
+            dropHint: messages.dropPdf,
+          }}
+        />
+        <p
+          role={opening ? "status" : undefined}
+          className="text-sm text-muted-foreground"
+        >
+          {opening ? messages.opening : messages.localOnly}
+        </p>
+        {openError && (
+          <Alert variant="destructive">
+            <AlertDescription>{messages.openError}</AlertDescription>
+          </Alert>
+        )}
+        {pdf && (
+          <div className="grid min-w-0 items-start gap-3 lg:grid-cols-[minmax(17rem,1fr)_minmax(0,1.55fr)]">
+            <div className="flex min-w-0 flex-col gap-3">
+              <CropOptions
+                options={options}
+                messages={messages}
+                ready={Boolean(rectangle)}
+                busy={Boolean(progress)}
+                download={() => void download()}
+              />
+              {progress && (
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <p
+                    role="status"
+                    className="flex items-center gap-2 text-sm text-muted-foreground"
+                  >
+                    <LoaderCircle
+                      className="size-4 animate-spin"
+                      aria-hidden="true"
+                    />
+                    {messages.progress
+                      .replace("{page}", format(progress.page))
+                      .replace("{total}", format(progress.total))}
+                  </p>
+                  <Button
+                    type="button"
+                    size="sm"
+                    variant="ghost"
+                    onClick={cancelCrop}
+                  >
+                    {messages.cancel}
+                  </Button>
+                </div>
+              )}
+              {feedback?.kind === "done" && (
+                <p role="status" className="text-sm text-muted-foreground">
+                  {messages.done}
                 </p>
-                <Button
-                  type="button"
-                  size="sm"
-                  variant="ghost"
-                  onClick={cancelCrop}
-                >
-                  {messages.cancel}
-                </Button>
-              </div>
-            )}
-            {feedback?.kind === "done" && (
-              <p role="status" className="text-sm text-muted-foreground">
-                {messages.done}
-              </p>
-            )}
-            {notice}
+              )}
+              {notice}
+            </div>
+            <CropPreview
+              preview={preview}
+              crop={rectangle || undefined}
+              page={page}
+              total={pdf.numPages}
+              setPage={changePage}
+              format={format}
+              messages={messages}
+            />
           </div>
-          <CropPreview
-            preview={preview}
-            crop={rectangle || undefined}
-            page={page}
-            total={pdf.numPages}
-            setPage={changePage}
-            format={format}
-            messages={messages}
-          />
-        </div>
-      )}
-    </div>
+        )}
+      </div>
+    </ExpandableWorkspace>
   )
 }

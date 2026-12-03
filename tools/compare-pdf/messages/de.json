@@ -32,5 +32,7 @@
   "previewError": "Dieses Seitenpaar lässt sich nicht anzeigen. Wähle ein anderes Seitenpaar.",
   "noVisualChanges": "Dieses Seitenpaar hat keine sichtbaren Unterschiede.",
   "noTextChanges": "Der markierbare Text stimmt überein.",
-  "noText": "Auf diesen Seiten lässt sich kein Text markieren."
+  "noText": "Auf diesen Seiten lässt sich kein Text markieren.",
+  "focus": "Arbeitsbereich vergrößern",
+  "exitFocus": "Vergrößerten Arbeitsbereich verlassen"
 }

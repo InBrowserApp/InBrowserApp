@@ -1,3 +1,4 @@
+import { ExpandableWorkspace } from "@workspace/ui/components/tool/expandable-workspace"
 import { useMemo, useState } from "react"
 import { Card, CardContent } from "@workspace/ui/components/ui/card"
 import {
@@ -63,77 +64,79 @@ export default function ImageComparator({
       </div>
       <p className="text-xs text-muted-foreground">{m.formatHint}</p>
       {beforeImage && afterImage ? (
-        <Card className="min-w-0 py-3 sm:py-4">
-          <CardContent className="grid min-w-0 gap-3 px-3 sm:px-4">
-            <ToggleGroup
-              type="single"
-              dir={dir}
-              value={mode}
-              onValueChange={(next) => {
-                if (next) setMode(next as Mode)
-              }}
-              aria-label={m.comparisonMode}
-              variant="outline"
-              spacing={2}
-              className="w-full flex-wrap"
-            >
-              {modes.map(({ id, Icon }) => (
-                <ToggleGroupItem
-                  key={id}
-                  value={id}
-                  className="h-auto min-h-9 max-w-full whitespace-normal data-[state=on]:border-primary data-[state=on]:bg-primary data-[state=on]:text-primary-foreground"
-                >
-                  <Icon aria-hidden="true" className="max-[360px]:hidden" />
-                  {m[id]}
-                </ToggleGroupItem>
-              ))}
-            </ToggleGroup>
-            {mode === "difference" ? (
-              beforeImage.bitmap.width === afterImage.bitmap.width &&
-              beforeImage.bitmap.height === afterImage.bitmap.height ? (
-                <Difference
-                  key={`${beforeImage.id}-${afterImage.id}`}
-                  before={beforeImage.bitmap}
-                  after={afterImage.bitmap}
-                  dir={dir}
-                  tolerance={tolerance}
-                  setTolerance={setTolerance}
-                  messages={m}
-                  numbers={numbers}
-                  percent={percent}
-                />
-              ) : (
-                <p
-                  role="status"
-                  className="rounded-md bg-muted p-3 text-sm text-muted-foreground"
-                >
-                  {m.differentSizes}
-                </p>
-              )
-            ) : (
-              <>
-                {mode === "overlay" && (
-                  <Adjustment
-                    label={m.opacity}
+        <ExpandableWorkspace label={m.comparisonMode} messages={m}>
+          <Card className="min-w-0 py-3 group-data-[focus]/viewport:[--comparison-height:max(520px,calc(100dvh-10rem))] sm:py-4">
+            <CardContent className="grid min-w-0 gap-3 px-3 sm:px-4">
+              <ToggleGroup
+                type="single"
+                dir={dir}
+                value={mode}
+                onValueChange={(next) => {
+                  if (next) setMode(next as Mode)
+                }}
+                aria-label={m.comparisonMode}
+                variant="outline"
+                spacing={2}
+                className="w-full flex-wrap"
+              >
+                {modes.map(({ id, Icon }) => (
+                  <ToggleGroupItem
+                    key={id}
+                    value={id}
+                    className="h-auto min-h-9 max-w-full whitespace-normal data-[state=on]:border-primary data-[state=on]:bg-primary data-[state=on]:text-primary-foreground"
+                  >
+                    <Icon aria-hidden="true" className="max-[360px]:hidden" />
+                    {m[id]}
+                  </ToggleGroupItem>
+                ))}
+              </ToggleGroup>
+              {mode === "difference" ? (
+                beforeImage.bitmap.width === afterImage.bitmap.width &&
+                beforeImage.bitmap.height === afterImage.bitmap.height ? (
+                  <Difference
+                    key={`${beforeImage.id}-${afterImage.id}`}
+                    before={beforeImage.bitmap}
+                    after={afterImage.bitmap}
                     dir={dir}
-                    value={opacity}
-                    onChange={setOpacity}
+                    tolerance={tolerance}
+                    setTolerance={setTolerance}
+                    messages={m}
+                    numbers={numbers}
                     percent={percent}
                   />
-                )}
-                <ComparisonPreview
-                  before={beforeImage.bitmap}
-                  after={afterImage.bitmap}
-                  isSlider={mode === "slider"}
-                  value={mode === "slider" ? divider : opacity}
-                  setDivider={setDivider}
-                  messages={m}
-                  percent={percent}
-                />
-              </>
-            )}
-          </CardContent>
-        </Card>
+                ) : (
+                  <p
+                    role="status"
+                    className="rounded-md bg-muted p-3 text-sm text-muted-foreground"
+                  >
+                    {m.differentSizes}
+                  </p>
+                )
+              ) : (
+                <>
+                  {mode === "overlay" && (
+                    <Adjustment
+                      label={m.opacity}
+                      dir={dir}
+                      value={opacity}
+                      onChange={setOpacity}
+                      percent={percent}
+                    />
+                  )}
+                  <ComparisonPreview
+                    before={beforeImage.bitmap}
+                    after={afterImage.bitmap}
+                    isSlider={mode === "slider"}
+                    value={mode === "slider" ? divider : opacity}
+                    setDivider={setDivider}
+                    messages={m}
+                    percent={percent}
+                  />
+                </>
+              )}
+            </CardContent>
+          </Card>
+        </ExpandableWorkspace>
       ) : (
         <div className="grid min-h-40 place-items-center rounded-lg border bg-muted/40 p-4 text-center text-sm text-muted-foreground">
           <div className="grid justify-items-center gap-2">

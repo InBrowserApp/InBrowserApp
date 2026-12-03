@@ -34,5 +34,7 @@
   "fitImage": "Hele afbeelding tonen",
   "graphWorkspace": "Werkgebied voor de grafiek",
   "moveView": "Afbeelding verschuiven",
-  "localProcessing": "Afbeeldingen blijven in je browser."
+  "localProcessing": "Afbeeldingen blijven in je browser.",
+  "focus": "Werkruimte vergroten",
+  "exitFocus": "Vergrote werkruimte sluiten"
 }

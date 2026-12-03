@@ -13,5 +13,7 @@
   "elevation": "Quota",
   "profile": "Profilo altimetrico",
   "noElevation": "La traccia o il percorso non contiene quote registrate.",
-  "waypoint": "Waypoint {number}"
+  "waypoint": "Waypoint {number}",
+  "focus": "Espandi area di lavoro",
+  "exitFocus": "Esci dall’area di lavoro espansa"
 }

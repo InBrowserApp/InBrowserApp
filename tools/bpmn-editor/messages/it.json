@@ -66,5 +66,7 @@
   "step2": "Inserisci attività, eventi e gateway dalla tavolozza. Seleziona un elemento per accedere alle sue azioni. Fai doppio clic su una forma o un collegamento per modificarne l’etichetta. Usa pool e corsie per indicare chi è responsabile di ogni passaggio.",
   "step3": "Seleziona Adatta alla vista per vedere il processo completo. Usa Salva BPMN per conservare il file XML BPMN 2.0 modificabile con il layout o Esporta SVG per includere il diagramma in documenti e presentazioni.",
   "filesHeading": "Scegli il formato del flusso di lavoro",
-  "filesBody": "Usa l’XML BPMN per riaprire il diagramma o continuare a modificarlo in uno strumento di modellazione compatibile. Il formato SVG produce un’immagine che puoi ingrandire senza perdere qualità. L’editor elabora i file sul tuo dispositivo."
+  "filesBody": "Usa l’XML BPMN per riaprire il diagramma o continuare a modificarlo in uno strumento di modellazione compatibile. Il formato SVG produce un’immagine che puoi ingrandire senza perdere qualità. L’editor elabora i file sul tuo dispositivo.",
+  "focus": "Espandi area di lavoro",
+  "exitFocus": "Esci dall’area di lavoro espansa"
 }

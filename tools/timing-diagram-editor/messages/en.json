@@ -17,5 +17,7 @@
   "impedance": "High impedance",
   "empty": "Add a signal and enter its waveform to start a diagram.",
   "svg": "Download SVG",
-  "wavejson": "Download WaveJSON"
+  "wavejson": "Download WaveJSON",
+  "focus": "Expand workspace",
+  "exitFocus": "Exit expanded workspace"
 }

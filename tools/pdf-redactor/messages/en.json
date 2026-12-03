@@ -38,5 +38,7 @@
   "downloaded": "Redacted PDF downloaded.",
   "openError": "Could not open this PDF. Choose a readable, unlocked PDF.",
   "previewError": "Could not display this page.",
-  "exportError": "Could not export the PDF. Try again or use a smaller PDF."
+  "exportError": "Could not export the PDF. Try again or use a smaller PDF.",
+  "focus": "Expand workspace",
+  "exitFocus": "Exit expanded workspace"
 }

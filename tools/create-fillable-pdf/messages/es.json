@@ -43,5 +43,7 @@
   "download": "Descargar PDF rellenable",
   "saving": "Guardando el formulario…",
   "saved": "PDF rellenable descargado.",
-  "saveError": "No se pudo guardar el formulario. Vuelve a intentarlo."
+  "saveError": "No se pudo guardar el formulario. Vuelve a intentarlo.",
+  "focus": "Ampliar área de trabajo",
+  "exitFocus": "Salir del área de trabajo ampliada"
 }

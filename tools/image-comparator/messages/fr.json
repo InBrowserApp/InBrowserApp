@@ -20,5 +20,7 @@
   "diffLoading": "Comparaison des pixels…",
   "diffError": "Impossible de comparer ces images. Essayez des images plus petites.",
   "changedPixels": "Pixels modifiés",
-  "differencePreview": "Carte des écarts par pixel avec les changements en rose"
+  "differencePreview": "Carte des écarts par pixel avec les changements en rose",
+  "focus": "Agrandir l’espace de travail",
+  "exitFocus": "Quitter la vue agrandie"
 }

@@ -39,5 +39,7 @@
   "centimeters": "Centimetri (cm)",
   "meters": "Metri (m)",
   "inches": "Pollici (in)",
-  "feet": "Piedi (ft)"
+  "feet": "Piedi (ft)",
+  "focus": "Espandi area di lavoro",
+  "exitFocus": "Esci dall’area di lavoro espansa"
 }

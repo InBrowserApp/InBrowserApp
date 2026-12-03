@@ -43,5 +43,7 @@
   "download": "Last ned utfyllbar PDF",
   "saving": "Lagrer skjemaet…",
   "saved": "Den utfyllbare PDF-filen er lastet ned.",
-  "saveError": "Skjemaet kunne ikke lagres. Prøv igjen."
+  "saveError": "Skjemaet kunne ikke lagres. Prøv igjen.",
+  "focus": "Utvid arbeidsområdet",
+  "exitFocus": "Avslutt utvidet visning"
 }

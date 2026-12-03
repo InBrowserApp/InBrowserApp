@@ -17,5 +17,7 @@
   "fit": "התאמה לתצוגה",
   "actualSize": "גודל בפועל",
   "pdfError": "לא ניתן ליצור קובץ PDF. נסו שוב או הורידו SVG.",
-  "downloadPdf": "הורדת PDF"
+  "downloadPdf": "הורדת PDF",
+  "focus": "הרחבת סביבת העבודה",
+  "exitFocus": "יציאה מהתצוגה המורחבת"
 }

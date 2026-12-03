@@ -1,6 +1,6 @@
+import { ExpandableWorkspace } from "@workspace/ui/components/tool/expandable-workspace"
 import { useEffect, useRef, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
-import { DocumentIconButton } from "@workspace/ui/components/tool/document-icon-button"
 import {
   BookOpen,
   Download,
@@ -10,13 +10,13 @@ import {
   Redo2,
   Scan,
   Undo2,
-  Workflow,
   ZoomIn,
   ZoomOut,
 } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { readBpmnFile } from "./document"
 import example from "@tool/bpmn-viewer/example"
+import { DiagramTools } from "./diagram-tools"
 import { createModeler, exportXml, fitDiagram } from "./modeler"
 import type { EditorEngine } from "./modeler"
 import type Messages from "./messages/en.json"
@@ -172,141 +172,132 @@ export default function Editor({ labels: m }: { labels: Labels }) {
 
   const disabled = !engine || working
   return (
-    <section
-      aria-label={m.diagram}
-      className="min-w-0 overflow-hidden rounded-xl border bg-card"
+    <ExpandableWorkspace
+      label={m.diagram}
+      messages={m}
+      active={Boolean(engine)}
     >
-      <div className="flex flex-wrap items-center justify-between gap-3 border-b p-3">
-        <div className="flex flex-wrap items-center gap-1.5">
-          <Button
-            type="button"
-            size="sm"
-            variant="outline"
-            disabled={disabled}
-            onClick={() => replace("process")}
-          >
-            <FilePenLine aria-hidden="true" />
-            {m.newDiagram}
-          </Button>
-          <Button
-            type="button"
-            size="sm"
-            variant="outline"
-            disabled={disabled}
-            onClick={() => fileInput.current?.click()}
-          >
-            <Folder aria-hidden="true" />
-            {m.open}
-          </Button>
-          <Button
-            type="button"
-            size="sm"
-            variant="ghost"
-            disabled={disabled}
-            onClick={() => replace(exampleName, async () => example)}
-          >
-            <BookOpen aria-hidden="true" />
-            {m.example}
-          </Button>
-          <input
-            type="file"
-            ref={fileInput}
-            hidden
-            accept=".bpmn,.xml,application/xml,text/xml"
-            onChange={(event) => {
-              const file = event.currentTarget.files?.[0]
-              event.currentTarget.value = ""
-              if (file)
-                replace(
-                  file.name.replace(/\.(?:bpmn|xml)$/i, "") || "process",
-                  () => readBpmnFile(file)
-                )
-            }}
-          />
-        </div>
-        <div className="flex flex-wrap items-center gap-1.5">
-          <Button
-            type="button"
-            size="sm"
-            disabled={disabled}
-            onClick={() => save("bpmn")}
-          >
-            <Download aria-hidden="true" />
-            {m.save}
-          </Button>
-          <Button
-            type="button"
-            size="sm"
-            variant="outline"
-            disabled={disabled}
-            onClick={() => save("svg")}
-          >
-            <FileImage aria-hidden="true" />
-            {m.exportSvg}
-          </Button>
-        </div>
-      </div>
-      <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 border-b px-3 py-1.5">
-        <h2 className="flex items-center gap-2 text-sm font-semibold">
-          <Workflow
-            aria-hidden="true"
-            className="size-4 text-muted-foreground"
-          />
-          {m.diagram}
-        </h2>
-        <div className="flex items-center gap-1">
-          {(
-            [
-              [m.undo, Undo2, undo, !history.undo],
-              [m.redo, Redo2, () => engine?.stack.redo(), !history.redo],
-              [m.zoomOut, ZoomOut, () => zoom(0.8), false],
-              [m.zoomIn, ZoomIn, () => zoom(1.25), false],
-              [
-                m.fit,
-                Scan,
-                () => {
-                  if (engine) fit(engine)
-                },
-                false,
-              ],
-            ] as const
-          ).map(([label, Icon, onClick, unavailable]) => (
-            <DocumentIconButton
-              key={label}
-              label={label}
-              disabled={disabled || unavailable}
-              onClick={onClick}
+      <section
+        aria-label={m.diagram}
+        className="min-w-0 overflow-hidden rounded-xl border bg-card"
+      >
+        <div className="flex flex-wrap items-center justify-between gap-3 border-b p-3">
+          <div className="flex flex-wrap items-center gap-1.5">
+            <Button
+              type="button"
+              size="sm"
+              variant="outline"
+              disabled={disabled}
+              onClick={() => replace("process")}
             >
-              <Icon />
-            </DocumentIconButton>
-          ))}
+              <FilePenLine aria-hidden="true" />
+              {m.newDiagram}
+            </Button>
+            <Button
+              type="button"
+              size="sm"
+              variant="outline"
+              disabled={disabled}
+              onClick={() => fileInput.current?.click()}
+            >
+              <Folder aria-hidden="true" />
+              {m.open}
+            </Button>
+            <Button
+              type="button"
+              size="sm"
+              variant="ghost"
+              disabled={disabled}
+              onClick={() => replace(exampleName, async () => example)}
+            >
+              <BookOpen aria-hidden="true" />
+              {m.example}
+            </Button>
+            <input
+              type="file"
+              ref={fileInput}
+              hidden
+              accept=".bpmn,.xml,application/xml,text/xml"
+              onChange={(event) => {
+                const file = event.currentTarget.files?.[0]
+                event.currentTarget.value = ""
+                if (file)
+                  replace(
+                    file.name.replace(/\.(?:bpmn|xml)$/i, "") || "process",
+                    () => readBpmnFile(file)
+                  )
+              }}
+            />
+          </div>
+          <div className="flex flex-wrap items-center gap-1.5">
+            <Button
+              type="button"
+              size="sm"
+              disabled={disabled}
+              onClick={() => save("bpmn")}
+            >
+              <Download aria-hidden="true" />
+              {m.save}
+            </Button>
+            <Button
+              type="button"
+              size="sm"
+              variant="outline"
+              disabled={disabled}
+              onClick={() => save("svg")}
+            >
+              <FileImage aria-hidden="true" />
+              {m.exportSvg}
+            </Button>
+          </div>
         </div>
-      </div>
-      {error && (
-        <p role="alert" className="border-b px-4 py-2 text-sm text-destructive">
-          {m[error]}
-        </p>
-      )}
-      <div className="relative">
-        <div
-          ref={host}
-          dir="ltr"
-          className="bpmn-editor-canvas h-[480px] sm:h-[540px]"
-          aria-busy={working || (!engine && !error)}
-          inert={working}
+        <DiagramTools
+          title={m.diagram}
+          disabled={disabled}
+          actions={[
+            [m.undo, Undo2, undo, !history.undo],
+            [m.redo, Redo2, () => engine?.stack.redo(), !history.redo],
+            [m.zoomOut, ZoomOut, () => zoom(0.8), false],
+            [m.zoomIn, ZoomIn, () => zoom(1.25), false],
+            [
+              m.fit,
+              Scan,
+              () => {
+                if (engine) fit(engine)
+              },
+              false,
+            ],
+          ]}
         />
-        {!engine && !error && (
+        {error && (
           <p
-            className="pointer-events-none absolute inset-0 grid place-items-center text-sm text-muted-foreground"
-            role="status"
+            role="alert"
+            className="border-b px-4 py-2 text-sm text-destructive"
           >
-            {m.loading}
+            {m[error]}
           </p>
         )}
-      </div>
-      <p className="border-t px-4 py-3 text-sm text-muted-foreground">
-        {m.toolHelp}
-      </p>
-    </section>
+        <div className="relative">
+          <div
+            ref={host}
+            dir="ltr"
+            className="bpmn-editor-canvas h-[480px] group-data-[focus]/viewport:h-[max(480px,calc(100dvh-11rem))] sm:h-[540px]"
+            aria-busy={working || (!engine && !error)}
+            inert={working}
+          />
+          {!engine && !error && (
+            <p
+              className="pointer-events-none absolute inset-0 grid place-items-center text-sm text-muted-foreground"
+              role="status"
+            >
+              {m.loading}
+            </p>
+          )}
+        </div>
+        <p className="border-t px-4 py-3 text-sm text-muted-foreground">
+          {m.toolHelp}
+        </p>
+      </section>
+    </ExpandableWorkspace>
   )
 }

@@ -13,5 +13,7 @@
   "elevation": "Yükseklik",
   "profile": "Yükseklik profili",
   "noElevation": "Bu iz veya rota için yükseklik kaydı yok.",
-  "waypoint": "Yol noktası {number}"
+  "waypoint": "Yol noktası {number}",
+  "focus": "Çalışma alanını genişlet",
+  "exitFocus": "Genişletilmiş görünümden çık"
 }

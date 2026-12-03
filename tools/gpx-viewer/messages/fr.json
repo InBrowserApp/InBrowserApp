@@ -13,5 +13,7 @@
   "elevation": "Altitude",
   "profile": "Profil altimétrique",
   "noElevation": "La trace ou l’itinéraire ne contient aucune altitude enregistrée.",
-  "waypoint": "Point de cheminement {number}"
+  "waypoint": "Point de cheminement {number}",
+  "focus": "Agrandir l’espace de travail",
+  "exitFocus": "Quitter la vue agrandie"
 }

@@ -13,5 +13,7 @@
   "elevation": "Elevación",
   "profile": "Perfil de elevación",
   "noElevation": "El trayecto o la ruta no tiene datos de elevación.",
-  "waypoint": "Punto de paso {number}"
+  "waypoint": "Punto de paso {number}",
+  "focus": "Ampliar área de trabajo",
+  "exitFocus": "Salir del área de trabajo ampliada"
 }

@@ -17,5 +17,7 @@
   "fit": "符合檢視範圍",
   "actualSize": "實際大小",
   "pdfError": "無法建立 PDF。再試一次或下載 SVG。",
-  "downloadPdf": "下載 PDF"
+  "downloadPdf": "下載 PDF",
+  "focus": "展開工作區",
+  "exitFocus": "結束展開工作區"
 }

@@ -41,5 +41,7 @@
   "step2": "Buka tab Relasi, lalu pilih kolom kunci asing dan kolom yang dirujuk. Pilih banyak ke satu jika beberapa pesanan berasal dari satu pelanggan, atau satu ke satu jika hanya satu baris di setiap sisi yang dapat terhubung.",
   "step3": "Seret kepala tabel untuk menata diagram atau gunakan tata letak otomatis. Simpan proyek sebagai JSON untuk diedit nanti, atau ekspor sebagai SVG untuk dokumentasi.",
   "privacyHeading": "Proses file skema di dalam browser",
-  "privacyBody": "Editor memproses data diagram dan file di browser."
+  "privacyBody": "Editor memproses data diagram dan file di browser.",
+  "focus": "Perluas ruang kerja",
+  "exitFocus": "Keluar dari tampilan luas"
 }

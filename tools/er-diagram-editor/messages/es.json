@@ -41,5 +41,7 @@
   "step2": "Abre Relaciones y selecciona la columna de la clave foránea y la columna a la que hace referencia. Elige Muchos a uno cuando, por ejemplo, varios pedidos pertenecen a un mismo cliente. Elige Uno a uno cuando a cada fila solo le puede corresponder una fila del otro lado.",
   "step3": "Arrastra los encabezados de las tablas para ordenar el diagrama o pulsa Distribuir automáticamente. Guarda el proyecto en JSON para editarlo más adelante o exporta el diagrama como SVG para incluirlo en tu documentación.",
   "privacyHeading": "Trabaja con los archivos del esquema en tu navegador",
-  "privacyBody": "El editor procesa los datos y los archivos del diagrama en tu navegador."
+  "privacyBody": "El editor procesa los datos y los archivos del diagrama en tu navegador.",
+  "focus": "Ampliar área de trabajo",
+  "exitFocus": "Salir del área de trabajo ampliada"
 }

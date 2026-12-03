@@ -26,5 +26,7 @@
   "height": "Hoogte (Y)",
   "depth": "Diepte (Z)",
   "triangles": "Aantal driehoeken",
-  "fileSize": "Bestandsgrootte"
+  "fileSize": "Bestandsgrootte",
+  "focus": "Werkruimte vergroten",
+  "exitFocus": "Vergrote werkruimte sluiten"
 }

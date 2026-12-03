@@ -1,3 +1,4 @@
+import { ExpandableWorkspace } from "@workspace/ui/components/tool/expandable-workspace"
 import { useCallback, useEffect, useRef, useState } from "react"
 import { Lock } from "@workspace/ui/icons"
 import { cn } from "@workspace/ui/lib/utils"
@@ -155,131 +156,142 @@ export default function PlotDigitizer({
         : m.finishCalibration
 
   return (
-    <div
-      className="min-w-0 space-y-3"
-      onDragOver={(event) => {
-        if (!event.dataTransfer.types.includes("Files")) return
-        event.preventDefault()
-        setDraggingOver(true)
-      }}
-      onDragLeave={(event) => {
-        if (!event.currentTarget.contains(event.relatedTarget as Node | null))
-          setDraggingOver(false)
-      }}
-      onDrop={(event) => {
-        const file = event.dataTransfer.files[0]
-        if (!file) return
-        event.preventDefault()
-        setDraggingOver(false)
-        void loadImage(file)
-      }}
+    <ExpandableWorkspace
+      label={m.graphWorkspace}
+      messages={m}
+      active={Boolean(image)}
     >
-      <input
-        ref={fileInput}
-        type="file"
-        accept="image/*"
-        hidden
-        onChange={(event) => {
-          const file = event.currentTarget.files?.[0]
-          event.currentTarget.value = ""
-          if (file) void loadImage(file)
+      <div
+        className="min-w-0 space-y-3"
+        onDragOver={(event) => {
+          if (!event.dataTransfer.types.includes("Files")) return
+          event.preventDefault()
+          setDraggingOver(true)
         }}
-      />
-      {imageError && (
-        <p
-          role="alert"
-          className="rounded-lg bg-destructive/10 px-3 py-2 text-sm text-destructive"
-        >
-          {m.imageError}
-        </p>
-      )}
-      {image ? (
-        <div
-          className={cn(
-            "grid items-start gap-3 lg:grid-cols-[minmax(0,1fr)_minmax(19rem,0.48fr)]",
-            draggingOver && "rounded-xl ring-2 ring-ring"
-          )}
-        >
-          <div ref={graphTop} className="min-w-0 scroll-mt-20">
-            <GraphView
-              key={image.src}
-              image={image}
-              anchors={anchors}
-              activeTick={activeTick}
-              points={points}
-              instruction={instruction}
-              canMark={picking || activeTick !== null}
-              messages={m}
-              onMark={mark}
-              onChangeImage={chooseFile}
-              highlighted={highlighted}
-              onHighlight={setHighlighted}
-            />
-          </div>
-          {picking ? (
-            <PointsPanel
-              points={coordinates}
-              messages={m}
-              error={
-                badPoint || coordinates.some((point) => point === null)
-                  ? m.invalidPoint
-                  : ""
-              }
-              highlighted={highlighted}
-              onHighlight={setHighlighted}
-              onRemove={(index) => {
-                setPoints((previous) =>
-                  previous.filter((_, current) => current !== index)
-                )
-                setHighlighted(null)
-              }}
-              onEditCalibration={() => {
-                setBadPoint(false)
-                setPicking(false)
-              }}
-            />
-          ) : (
-            <CalibrationPanel
-              anchors={anchors}
-              scales={scales}
-              activeTick={activeTick}
-              ready={calibration.status === "ready"}
-              error={
-                calibration.status === "ready" ||
-                calibration.status === "incomplete"
-                  ? undefined
-                  : m[calibration.status]
-              }
-              messages={m}
-              onSelectTick={(tick) => {
-                setActiveTick(tick)
-                graphTop.current?.scrollIntoView({ block: "nearest" })
-              }}
-              onValue={(tick, value) =>
-                setAnchors({ ...anchors, [tick]: { ...anchors[tick], value } })
-              }
-              onScale={(axis, scale) => setScales({ ...scales, [axis]: scale })}
-              onApply={() => {
-                setActiveTick(null)
-                setPicking(true)
-                graphTop.current?.scrollIntoView({ block: "nearest" })
-              }}
-            />
-          )}
-        </div>
-      ) : (
-        <ImagePicker
-          messages={m}
-          example={example}
-          draggingOver={draggingOver}
-          onChoose={chooseFile}
-          onExample={openExample}
+        onDragLeave={(event) => {
+          if (!event.currentTarget.contains(event.relatedTarget as Node | null))
+            setDraggingOver(false)
+        }}
+        onDrop={(event) => {
+          const file = event.dataTransfer.files[0]
+          if (!file) return
+          event.preventDefault()
+          setDraggingOver(false)
+          void loadImage(file)
+        }}
+      >
+        <input
+          ref={fileInput}
+          type="file"
+          accept="image/*"
+          hidden
+          onChange={(event) => {
+            const file = event.currentTarget.files?.[0]
+            event.currentTarget.value = ""
+            if (file) void loadImage(file)
+          }}
         />
-      )}
-      <p className="flex items-center gap-1.5 text-xs text-muted-foreground">
-        <Lock aria-hidden="true" className="size-3.5 shrink-0" />
-        {m.localProcessing}
-      </p>
-    </div>
+        {imageError && (
+          <p
+            role="alert"
+            className="rounded-lg bg-destructive/10 px-3 py-2 text-sm text-destructive"
+          >
+            {m.imageError}
+          </p>
+        )}
+        {image ? (
+          <div
+            className={cn(
+              "grid items-start gap-3 lg:grid-cols-[minmax(0,1fr)_minmax(19rem,0.48fr)]",
+              draggingOver && "rounded-xl ring-2 ring-ring"
+            )}
+          >
+            <div ref={graphTop} className="min-w-0 scroll-mt-20">
+              <GraphView
+                key={image.src}
+                image={image}
+                anchors={anchors}
+                activeTick={activeTick}
+                points={points}
+                instruction={instruction}
+                canMark={picking || activeTick !== null}
+                messages={m}
+                onMark={mark}
+                onChangeImage={chooseFile}
+                highlighted={highlighted}
+                onHighlight={setHighlighted}
+              />
+            </div>
+            {picking ? (
+              <PointsPanel
+                points={coordinates}
+                messages={m}
+                error={
+                  badPoint || coordinates.some((point) => point === null)
+                    ? m.invalidPoint
+                    : ""
+                }
+                highlighted={highlighted}
+                onHighlight={setHighlighted}
+                onRemove={(index) => {
+                  setPoints((previous) =>
+                    previous.filter((_, current) => current !== index)
+                  )
+                  setHighlighted(null)
+                }}
+                onEditCalibration={() => {
+                  setBadPoint(false)
+                  setPicking(false)
+                }}
+              />
+            ) : (
+              <CalibrationPanel
+                anchors={anchors}
+                scales={scales}
+                activeTick={activeTick}
+                ready={calibration.status === "ready"}
+                error={
+                  calibration.status === "ready" ||
+                  calibration.status === "incomplete"
+                    ? undefined
+                    : m[calibration.status]
+                }
+                messages={m}
+                onSelectTick={(tick) => {
+                  setActiveTick(tick)
+                  graphTop.current?.scrollIntoView({ block: "nearest" })
+                }}
+                onValue={(tick, value) =>
+                  setAnchors({
+                    ...anchors,
+                    [tick]: { ...anchors[tick], value },
+                  })
+                }
+                onScale={(axis, scale) =>
+                  setScales({ ...scales, [axis]: scale })
+                }
+                onApply={() => {
+                  setActiveTick(null)
+                  setPicking(true)
+                  graphTop.current?.scrollIntoView({ block: "nearest" })
+                }}
+              />
+            )}
+          </div>
+        ) : (
+          <ImagePicker
+            messages={m}
+            example={example}
+            draggingOver={draggingOver}
+            onChoose={chooseFile}
+            onExample={openExample}
+          />
+        )}
+        <p className="flex items-center gap-1.5 text-xs text-muted-foreground">
+          <Lock aria-hidden="true" className="size-3.5 shrink-0" />
+          {m.localProcessing}
+        </p>
+      </div>
+    </ExpandableWorkspace>
   )
 }

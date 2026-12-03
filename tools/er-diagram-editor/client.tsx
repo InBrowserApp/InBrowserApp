@@ -1,3 +1,5 @@
+import { saveSvg } from "./download-svg"
+import { ExpandableWorkspace } from "@workspace/ui/components/tool/expandable-workspace"
 import { useRef, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import {
@@ -111,197 +113,182 @@ export default function Editor({
     }
   }
 
-  function saveSvg() {
-    if (!svg.current) return
-    const exportSvg = svg.current.cloneNode(true) as SVGSVGElement
-    exportSvg.removeAttribute("style")
-    exportSvg.removeAttribute("class")
-    for (const element of exportSvg.querySelectorAll(
-      "[class], [tabindex], [role]"
-    )) {
-      element.removeAttribute("class")
-      element.removeAttribute("tabindex")
-      element.removeAttribute("role")
-      element.removeAttribute("aria-keyshortcuts")
-    }
-    const xml = new XMLSerializer().serializeToString(exportSvg)
-    downloadBlob(new Blob([xml], { type: "image/svg+xml" }), "er-diagram.svg")
-  }
-
   return (
-    <div className="grid min-w-0 gap-3">
-      <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2 rounded-xl border bg-card p-3">
-        <div className="flex flex-wrap gap-2">
-          <Button type="button" onClick={add}>
-            <Plus />
-            {m.addTable}
-          </Button>
-          <Button
-            type="button"
-            variant="outline"
-            onClick={() => {
-              const tables = autoLayout(project.tables)
-              setPrevious(project)
-              setProject({ ...project, tables })
-              setReveal(tables.find(({ id }) => id === table?.id))
-            }}
-            disabled={project.tables.length === 0}
-          >
-            <LayoutGrid />
-            {m.autoLayout}
-          </Button>
-        </div>
-        <div className="flex flex-wrap gap-1">
-          <Button
-            type="button"
-            size="sm"
-            variant="ghost"
-            onClick={() => replace(EMPTY_PROJECT)}
-          >
-            <FileJson2 />
-            {m.newDiagram}
-          </Button>
-          <Button
-            type="button"
-            size="sm"
-            variant="ghost"
-            onClick={() => replace(EXAMPLE_PROJECT)}
-          >
-            <BookOpen />
-            {m.example}
-          </Button>
-          {previous && (
+    <ExpandableWorkspace label={m.diagram} messages={m}>
+      <div className="grid min-w-0 gap-3">
+        <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2 rounded-xl border bg-card p-3">
+          <div className="flex flex-wrap gap-2">
+            <Button type="button" onClick={add}>
+              <Plus />
+              {m.addTable}
+            </Button>
             <Button
               type="button"
-              size="icon-sm"
-              variant="ghost"
-              aria-label={m.undoReplace}
-              title={m.undoReplace}
-              onClick={() => replace(previous, false)}
+              variant="outline"
+              onClick={() => {
+                const tables = autoLayout(project.tables)
+                setPrevious(project)
+                setProject({ ...project, tables })
+                setReveal(tables.find(({ id }) => id === table?.id))
+              }}
+              disabled={project.tables.length === 0}
             >
-              <Undo2 />
+              <LayoutGrid />
+              {m.autoLayout}
             </Button>
-          )}
-          <Button
-            type="button"
-            size="sm"
-            variant="ghost"
-            onClick={() => fileInput.current?.click()}
-          >
-            <Folder />
-            {m.openProject}
-          </Button>
-          <input
-            type="file"
-            accept=".json,application/json"
-            ref={fileInput}
-            className="hidden"
-            aria-label={m.openProject}
-            onChange={(event) => {
-              const file = event.currentTarget.files?.[0]
-              event.currentTarget.value = ""
-              if (file) void open(file)
-            }}
-          />
-          <Button
-            type="button"
-            size="sm"
-            variant="ghost"
-            onClick={() =>
-              downloadBlob(
-                new Blob([JSON.stringify(project, null, 2)], {
-                  type: "application/json",
-                }),
-                "er-diagram.json"
-              )
-            }
-          >
-            <Download />
-            {m.saveProject}
-          </Button>
-          <Button
-            type="button"
-            size="sm"
-            variant="outline"
-            onClick={saveSvg}
-            disabled={!table}
-          >
-            <FileImage />
-            {m.exportSvg}
-          </Button>
-        </div>
-      </div>
-      {importError && (
-        <p
-          role="alert"
-          className="rounded-md border border-destructive/40 p-3 text-sm text-destructive"
-        >
-          {m.badProject}
-        </p>
-      )}
-      <div className="grid min-w-0 items-start gap-3 lg:grid-cols-[minmax(0,1fr)_minmax(310px,350px)]">
-        <Canvas
-          project={project}
-          selected={table?.id ?? ""}
-          onSelect={select}
-          reveal={reveal}
-          onMove={(id, point) =>
-            updateTable(id, (table) => ({ ...table, ...point }))
-          }
-          svg={svg}
-          messages={m}
-        />
-        <Tabs
-          value={panel}
-          dir={direction}
-          onValueChange={setPanel}
-          className="min-w-0 gap-0 rounded-xl border bg-card p-3"
-        >
-          <TabsList className="grid h-auto w-full grid-cols-2">
-            <TabsTrigger value="tables" className="min-w-0 whitespace-normal">
-              <Table2 className="shrink-0" />
-              {m.tables}
-            </TabsTrigger>
-            <TabsTrigger
-              value="relationships"
-              className="min-w-0 whitespace-normal"
+          </div>
+          <div className="flex flex-wrap gap-1">
+            <Button
+              type="button"
+              size="sm"
+              variant="ghost"
+              onClick={() => replace(EMPTY_PROJECT)}
             >
-              <Link2 className="shrink-0" />
-              {m.relationships}
-            </TabsTrigger>
-          </TabsList>
-          <TabsContent value="tables" className="pt-4">
-            {table ? (
-              <TableEditor
-                table={table}
+              <FileJson2 />
+              {m.newDiagram}
+            </Button>
+            <Button
+              type="button"
+              size="sm"
+              variant="ghost"
+              onClick={() => replace(EXAMPLE_PROJECT)}
+            >
+              <BookOpen />
+              {m.example}
+            </Button>
+            {previous && (
+              <Button
+                type="button"
+                size="icon-sm"
+                variant="ghost"
+                aria-label={m.undoReplace}
+                title={m.undoReplace}
+                onClick={() => replace(previous, false)}
+              >
+                <Undo2 />
+              </Button>
+            )}
+            <Button
+              type="button"
+              size="sm"
+              variant="ghost"
+              onClick={() => fileInput.current?.click()}
+            >
+              <Folder />
+              {m.openProject}
+            </Button>
+            <input
+              type="file"
+              accept=".json,application/json"
+              ref={fileInput}
+              className="hidden"
+              aria-label={m.openProject}
+              onChange={(event) => {
+                const file = event.currentTarget.files?.[0]
+                event.currentTarget.value = ""
+                if (file) void open(file)
+              }}
+            />
+            <Button
+              type="button"
+              size="sm"
+              variant="ghost"
+              onClick={() =>
+                downloadBlob(
+                  new Blob([JSON.stringify(project, null, 2)], {
+                    type: "application/json",
+                  }),
+                  "er-diagram.json"
+                )
+              }
+            >
+              <Download />
+              {m.saveProject}
+            </Button>
+            <Button
+              type="button"
+              size="sm"
+              variant="outline"
+              onClick={() => saveSvg(svg.current)}
+              disabled={!table}
+            >
+              <FileImage />
+              {m.exportSvg}
+            </Button>
+          </div>
+        </div>
+        {importError && (
+          <p
+            role="alert"
+            className="rounded-md border border-destructive/40 p-3 text-sm text-destructive"
+          >
+            {m.badProject}
+          </p>
+        )}
+        <div className="grid min-w-0 items-start gap-3 lg:grid-cols-[minmax(0,1fr)_minmax(310px,350px)]">
+          <Canvas
+            project={project}
+            selected={table?.id ?? ""}
+            onSelect={select}
+            reveal={reveal}
+            onMove={(id, point) =>
+              updateTable(id, (table) => ({ ...table, ...point }))
+            }
+            svg={svg}
+            messages={m}
+          />
+          <Tabs
+            value={panel}
+            dir={direction}
+            onValueChange={setPanel}
+            className="min-w-0 gap-0 rounded-xl border bg-card p-3"
+          >
+            <TabsList className="grid h-auto w-full grid-cols-2">
+              <TabsTrigger value="tables" className="min-w-0 whitespace-normal">
+                <Table2 className="shrink-0" />
+                {m.tables}
+              </TabsTrigger>
+              <TabsTrigger
+                value="relationships"
+                className="min-w-0 whitespace-normal"
+              >
+                <Link2 className="shrink-0" />
+                {m.relationships}
+              </TabsTrigger>
+            </TabsList>
+            <TabsContent value="tables" className="pt-4">
+              {table ? (
+                <TableEditor
+                  table={table}
+                  project={project}
+                  select={(id) => {
+                    setSelected(id)
+                    setReveal(project.tables.find((table) => table.id === id))
+                  }}
+                  messages={m}
+                  update={(update) => updateTable(table.id, update)}
+                  removeTable={() => remove(table)}
+                  removeColumn={(id) => remove(table, id)}
+                />
+              ) : (
+                <p className="p-2 text-sm text-muted-foreground">
+                  {m.emptyDiagram}
+                </p>
+              )}
+            </TabsContent>
+            <TabsContent value="relationships" className="pt-4">
+              <RelationshipEditor
                 project={project}
-                select={(id) => {
-                  setSelected(id)
-                  setReveal(project.tables.find((table) => table.id === id))
+                update={(relationships) => {
+                  setPrevious(project)
+                  setProject({ ...project, relationships })
                 }}
                 messages={m}
-                update={(update) => updateTable(table.id, update)}
-                removeTable={() => remove(table)}
-                removeColumn={(id) => remove(table, id)}
               />
-            ) : (
-              <p className="p-2 text-sm text-muted-foreground">
-                {m.emptyDiagram}
-              </p>
-            )}
-          </TabsContent>
-          <TabsContent value="relationships" className="pt-4">
-            <RelationshipEditor
-              project={project}
-              update={(relationships) => {
-                setPrevious(project)
-                setProject({ ...project, relationships })
-              }}
-              messages={m}
-            />
-          </TabsContent>
-        </Tabs>
+            </TabsContent>
+          </Tabs>
+        </div>
       </div>
-    </div>
+    </ExpandableWorkspace>
   )
 }

@@ -41,5 +41,7 @@
   "step2": "Otwórz kartę Relacje, wybierz kolumnę klucza obcego i wskaż kolumnę, do której się odwołuje. Użyj opcji „Wiele do jednego”, gdy np. kilka zamówień może należeć do jednego klienta, lub „Jeden do jednego”, gdy każdemu rekordowi może odpowiadać tylko jeden rekord po drugiej stronie.",
   "step3": "Przeciągnij nagłówki tabel lub rozmieść tabele automatycznie. Zapisz projekt jako JSON, aby go później edytować, albo wyeksportuj diagram do SVG na potrzeby dokumentacji.",
   "privacyHeading": "Pliki schematu pozostają w przeglądarce",
-  "privacyBody": "Edytor przetwarza dane i pliki diagramu lokalnie w przeglądarce."
+  "privacyBody": "Edytor przetwarza dane i pliki diagramu lokalnie w przeglądarce.",
+  "focus": "Powiększ obszar roboczy",
+  "exitFocus": "Opuść powiększony widok"
 }

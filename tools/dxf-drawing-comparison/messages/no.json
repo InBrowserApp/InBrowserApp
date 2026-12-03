@@ -22,5 +22,7 @@
   "layer": "Lag",
   "countHint": "Tallene gjelder former og linjestykker som vises.",
   "match": "Den synlige geometrien er lik.",
-  "panHint": "Zoom inn og dra for å se på detaljer."
+  "panHint": "Zoom inn og dra for å se på detaljer.",
+  "focus": "Utvid arbeidsområdet",
+  "exitFocus": "Avslutt utvidet visning"
 }

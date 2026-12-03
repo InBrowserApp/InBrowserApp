@@ -17,5 +17,7 @@
   "fit": "画面に合わせる",
   "actualSize": "実寸",
   "pdfError": "PDF を作成できませんでした。もう一度試すか、SVG をダウンロードしてください。",
-  "downloadPdf": "PDF をダウンロード"
+  "downloadPdf": "PDF をダウンロード",
+  "focus": "ワークスペースを拡大",
+  "exitFocus": "拡大表示を終了"
 }

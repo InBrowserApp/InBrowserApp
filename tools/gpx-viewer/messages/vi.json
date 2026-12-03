@@ -13,5 +13,7 @@
   "elevation": "Độ cao",
   "profile": "Biểu đồ độ cao",
   "noElevation": "Vệt đường hoặc tuyến đường không có dữ liệu độ cao được ghi lại.",
-  "waypoint": "Điểm đánh dấu {number}"
+  "waypoint": "Điểm đánh dấu {number}",
+  "focus": "Mở rộng không gian làm việc",
+  "exitFocus": "Thoát chế độ mở rộng"
 }

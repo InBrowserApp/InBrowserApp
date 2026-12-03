@@ -19,5 +19,7 @@
   "actualSize": "Kích thước thực",
   "downloadSvg": "Tải SVG",
   "downloadPdf": "Tải PDF xuống",
-  "pdfError": "Không thể tạo PDF. Hãy thử tải lại đồ thị."
+  "pdfError": "Không thể tạo PDF. Hãy thử tải lại đồ thị.",
+  "focus": "Mở rộng không gian làm việc",
+  "exitFocus": "Thoát chế độ mở rộng"
 }

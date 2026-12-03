@@ -20,5 +20,7 @@
   "diffLoading": "Đang so sánh pixel…",
   "diffError": "Không thể so sánh hai ảnh này. Hãy thử ảnh có kích thước nhỏ hơn.",
   "changedPixels": "Pixel thay đổi",
-  "differencePreview": "Bản đồ chênh lệch pixel tô hồng các điểm ảnh thay đổi"
+  "differencePreview": "Bản đồ chênh lệch pixel tô hồng các điểm ảnh thay đổi",
+  "focus": "Mở rộng không gian làm việc",
+  "exitFocus": "Thoát chế độ mở rộng"
 }

@@ -26,5 +26,7 @@
   "height": "높이(Y)",
   "depth": "깊이(Z)",
   "triangles": "삼각형 개수",
-  "fileSize": "파일 크기"
+  "fileSize": "파일 크기",
+  "focus": "작업 공간 확장",
+  "exitFocus": "작업 공간 확장 종료"
 }

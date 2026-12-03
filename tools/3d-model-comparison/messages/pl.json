@@ -26,5 +26,7 @@
   "height": "Wysokość (Y)",
   "depth": "Głębokość (Z)",
   "triangles": "Liczba trójkątów",
-  "fileSize": "Rozmiar pliku"
+  "fileSize": "Rozmiar pliku",
+  "focus": "Powiększ obszar roboczy",
+  "exitFocus": "Opuść powiększony widok"
 }

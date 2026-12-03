@@ -39,5 +39,7 @@
   "centimeters": "센티미터 (cm)",
   "meters": "미터 (m)",
   "inches": "인치 (in)",
-  "feet": "피트 (ft)"
+  "feet": "피트 (ft)",
+  "focus": "작업 공간 확장",
+  "exitFocus": "작업 공간 확장 종료"
 }

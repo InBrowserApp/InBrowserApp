@@ -22,5 +22,7 @@
   "layer": "Laag",
   "countHint": "De aantallen gaan over getekende vormen en lijnstukken.",
   "match": "De zichtbare geometrie komt overeen.",
-  "panHint": "Zoom in en sleep om details te bekijken."
+  "panHint": "Zoom in en sleep om details te bekijken.",
+  "focus": "Werkruimte vergroten",
+  "exitFocus": "Vergrote werkruimte sluiten"
 }

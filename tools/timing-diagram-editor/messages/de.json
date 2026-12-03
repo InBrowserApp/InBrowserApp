@@ -17,5 +17,7 @@
   "impedance": "Hochohmig",
   "empty": "Fügen Sie ein Signal hinzu und geben Sie seinen Verlauf ein, um ein Zeitdiagramm zu erstellen.",
   "svg": "SVG herunterladen",
-  "wavejson": "WaveJSON herunterladen"
+  "wavejson": "WaveJSON herunterladen",
+  "focus": "Arbeitsbereich vergrößern",
+  "exitFocus": "Vergrößerten Arbeitsbereich verlassen"
 }

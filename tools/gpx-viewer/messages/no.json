@@ -13,5 +13,7 @@
   "elevation": "Høyde",
   "profile": "Høydeprofil",
   "noElevation": "Det er ingen registrerte høyder for dette sporet eller denne ruten.",
-  "waypoint": "Veipunkt {number}"
+  "waypoint": "Veipunkt {number}",
+  "focus": "Utvid arbeidsområdet",
+  "exitFocus": "Avslutt utvidet visning"
 }

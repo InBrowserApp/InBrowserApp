@@ -66,5 +66,7 @@
   "step2": "Plaats taken, gebeurtenissen en gateways vanuit het palet. Selecteer een element om de bijbehorende acties te zien. Dubbelklik op een vorm of verbinding om het label te bewerken. Gebruik pools en banen om aan te geven wie voor elke stap verantwoordelijk is.",
   "step3": "Kies ‘Passend weergeven’ om het hele proces te zien. Kies ‘BPMN opslaan’ om het bewerkbare BPMN 2.0-XML inclusief indeling te bewaren, of exporteer het diagram als SVG voor documentatie en presentaties.",
   "filesHeading": "Het juiste bestandsformaat kiezen",
-  "filesBody": "Gebruik BPMN-XML als je het diagram opnieuw wilt openen of verder wilt bewerken in een compatibele editor. SVG is een schaalbare afbeelding van het diagram. De editor verwerkt je bestanden op je eigen apparaat."
+  "filesBody": "Gebruik BPMN-XML als je het diagram opnieuw wilt openen of verder wilt bewerken in een compatibele editor. SVG is een schaalbare afbeelding van het diagram. De editor verwerkt je bestanden op je eigen apparaat.",
+  "focus": "Werkruimte vergroten",
+  "exitFocus": "Vergrote werkruimte sluiten"
 }

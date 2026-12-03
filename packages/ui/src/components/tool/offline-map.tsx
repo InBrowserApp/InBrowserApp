@@ -244,7 +244,7 @@ function OfflineMap({
         role="region"
         aria-label={messages.map}
         aria-keyshortcuts={onPosition ? "Enter" : undefined}
-        className="h-72 sm:h-96"
+        className="h-72 group-data-[focus]/viewport:h-[max(300px,calc(100dvh-13rem))] sm:h-96"
       />
       <div className="absolute end-3 top-3 z-[500] grid gap-1 rounded-md bg-background/95 p-1 shadow-sm">
         <Button

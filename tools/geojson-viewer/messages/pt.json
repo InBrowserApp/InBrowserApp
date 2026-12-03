@@ -13,5 +13,7 @@
   "noGeometry": "Este GeoJSON não contém geometrias para exibir.",
   "noProperties": "Esta feição não tem atributos.",
   "invalid": "Não foi possível abrir o GeoJSON. Verifique se ele contém geometrias GeoJSON válidas.",
-  "feature": "Feição {number}"
+  "feature": "Feição {number}",
+  "focus": "Expandir área de trabalho",
+  "exitFocus": "Sair da área expandida"
 }

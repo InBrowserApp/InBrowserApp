@@ -22,5 +22,7 @@
   "layer": "Lager",
   "countHint": "Antalen avser former och linjesegment som visas.",
   "match": "Den synliga geometrin stämmer överens.",
-  "panHint": "Zooma in och dra för att granska detaljer."
+  "panHint": "Zooma in och dra för att granska detaljer.",
+  "focus": "Utöka arbetsytan",
+  "exitFocus": "Lämna utökad arbetsyta"
 }

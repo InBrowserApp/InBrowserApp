@@ -20,5 +20,7 @@
   "diffLoading": "正在逐像素比對…",
   "diffError": "無法比對這兩張圖片。請試用尺寸較小的圖片。",
   "changedPixels": "有差異的像素",
-  "differencePreview": "像素差異圖以粉紅色標示變化"
+  "differencePreview": "像素差異圖以粉紅色標示變化",
+  "focus": "展開工作區",
+  "exitFocus": "結束展開工作區"
 }

@@ -26,5 +26,7 @@
   "height": "Chiều cao (Y)",
   "depth": "Chiều sâu (Z)",
   "triangles": "Số tam giác",
-  "fileSize": "Dung lượng tệp"
+  "fileSize": "Dung lượng tệp",
+  "focus": "Mở rộng không gian làm việc",
+  "exitFocus": "Thoát chế độ mở rộng"
 }

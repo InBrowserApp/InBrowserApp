@@ -66,5 +66,7 @@
   "step2": "Tempatkan tugas, peristiwa, dan gerbang dari palet. Pilih elemen untuk menampilkan tindakan yang tersedia. Klik dua kali bentuk atau penghubung untuk mengedit labelnya. Gunakan pool dan lajur untuk menunjukkan siapa yang bertanggung jawab atas setiap langkah.",
   "step3": "Pilih Tampilkan seluruh diagram untuk melihat proses secara utuh. Pilih Simpan BPMN agar XML BPMN 2.0 beserta tata letaknya dapat diedit lagi, atau ekspor SVG untuk dokumentasi dan presentasi.",
   "filesHeading": "Pilih format file untuk alur kerja",
-  "filesBody": "Gunakan XML BPMN untuk membuka kembali diagram atau melanjutkan pengeditan di alat yang kompatibel. SVG adalah gambar diagram yang dapat diperbesar tanpa kehilangan ketajaman. Editor memproses file di perangkat Anda."
+  "filesBody": "Gunakan XML BPMN untuk membuka kembali diagram atau melanjutkan pengeditan di alat yang kompatibel. SVG adalah gambar diagram yang dapat diperbesar tanpa kehilangan ketajaman. Editor memproses file di perangkat Anda.",
+  "focus": "Perluas ruang kerja",
+  "exitFocus": "Keluar dari tampilan luas"
 }

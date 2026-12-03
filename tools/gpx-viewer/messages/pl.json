@@ -13,5 +13,7 @@
   "elevation": "Wysokość",
   "profile": "Profil wysokościowy",
   "noElevation": "Ślad lub trasa nie zawiera danych o wysokości.",
-  "waypoint": "Punkt trasy {number}"
+  "waypoint": "Punkt trasy {number}",
+  "focus": "Powiększ obszar roboczy",
+  "exitFocus": "Opuść powiększony widok"
 }

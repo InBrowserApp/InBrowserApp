@@ -1,3 +1,4 @@
+import { ExpandableWorkspace } from "@workspace/ui/components/tool/expandable-workspace"
 import { useMemo, useRef, useState } from "react"
 import { OfflineMap } from "@workspace/ui/components/tool/offline-map"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -85,106 +86,112 @@ export default function Client({
   }
 
   return (
-    <div className="grid min-w-0 gap-4">
-      <div className="flex flex-wrap items-center gap-2">
-        <Button onClick={() => picker.current?.click()}>
-          <FolderInput aria-hidden="true" />
-          {messages.openFile}
-        </Button>
-        <Button variant="outline" onClick={() => view(example)}>
-          <Sparkles aria-hidden="true" />
-          {messages.example}
-        </Button>
-        <input
-          ref={picker}
-          hidden
-          type="file"
-          accept=".gpx"
-          onChange={(event) => {
-            const file = event.target.files?.[0]
-            event.target.value = ""
-            if (file) void open(file)
-          }}
+    <ExpandableWorkspace
+      label={messages.map}
+      messages={messages}
+      active={Boolean(track)}
+    >
+      <div className="grid min-w-0 gap-4">
+        <div className="flex flex-wrap items-center gap-2">
+          <Button onClick={() => picker.current?.click()}>
+            <FolderInput aria-hidden="true" />
+            {messages.openFile}
+          </Button>
+          <Button variant="outline" onClick={() => view(example)}>
+            <Sparkles aria-hidden="true" />
+            {messages.example}
+          </Button>
+          <input
+            ref={picker}
+            hidden
+            type="file"
+            accept=".gpx"
+            onChange={(event) => {
+              const file = event.target.files?.[0]
+              event.target.value = ""
+              if (file) void open(file)
+            }}
+          />
+          {data?.filename && (
+            <span
+              dir="auto"
+              className="min-w-0 text-sm wrap-anywhere text-muted-foreground"
+            >
+              {data.filename}
+            </span>
+          )}
+        </div>
+        {invalid && (
+          <p role="status" className="text-sm text-destructive">
+            {messages.invalid}
+          </p>
+        )}
+        <OfflineMap
+          messages={messages}
+          features={track?.features ?? emptyFeatures}
+          labels={labels}
+          highlight={sample ? [sample.lon, sample.lat] : undefined}
         />
-        {data?.filename && (
-          <span
-            dir="auto"
-            className="min-w-0 text-sm wrap-anywhere text-muted-foreground"
-          >
-            {data.filename}
-          </span>
+        {track ? (
+          <>
+            <dl className="grid gap-2 sm:grid-cols-3">
+              {(
+                [
+                  [Ruler, messages.distance, formatDistance(track.distance)],
+                  [
+                    ArrowUp,
+                    messages.ascent,
+                    sample ? formatElevation(track.ascent) : "—",
+                  ],
+                  [
+                    ArrowDown,
+                    messages.descent,
+                    sample ? formatElevation(track.descent) : "—",
+                  ],
+                ] as const
+              ).map(([Icon, label, value]) => (
+                <div
+                  key={label}
+                  className="flex items-center justify-between gap-3 rounded-lg border bg-card p-3 sm:grid"
+                >
+                  <dt className="flex items-center gap-2 text-sm font-medium">
+                    <Icon
+                      className="size-4 text-muted-foreground"
+                      aria-hidden="true"
+                    />
+                    {label}
+                  </dt>
+                  <dd className="text-lg font-semibold tabular-nums" dir="auto">
+                    {value}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+            <Card>
+              <CardContent>
+                {sample ? (
+                  <ElevationProfile
+                    profile={track.profile}
+                    samples={samples}
+                    distance={track.distance}
+                    active={active}
+                    onActive={setActive}
+                    label={messages.profile}
+                    formatDistance={formatDistance}
+                    formatElevation={formatElevation}
+                  />
+                ) : (
+                  <p className="text-sm text-muted-foreground">
+                    {messages.noElevation}
+                  </p>
+                )}
+              </CardContent>
+            </Card>
+          </>
+        ) : (
+          <p className="text-sm text-muted-foreground">{messages.empty}</p>
         )}
       </div>
-      {invalid && (
-        <p role="status" className="text-sm text-destructive">
-          {messages.invalid}
-        </p>
-      )}
-      <OfflineMap
-        messages={messages}
-        features={track?.features ?? emptyFeatures}
-        labels={labels}
-        highlight={sample ? [sample.lon, sample.lat] : undefined}
-      />
-      {track ? (
-        <>
-          <dl className="grid gap-2 sm:grid-cols-3">
-            {(
-              [
-                [Ruler, messages.distance, formatDistance(track.distance)],
-                [
-                  ArrowUp,
-                  messages.ascent,
-                  sample ? formatElevation(track.ascent) : "—",
-                ],
-                [
-                  ArrowDown,
-                  messages.descent,
-                  sample ? formatElevation(track.descent) : "—",
-                ],
-              ] as const
-            ).map(([Icon, label, value]) => (
-              <div
-                key={label}
-                className="flex items-center justify-between gap-3 rounded-lg border bg-card p-3 sm:grid"
-              >
-                <dt className="flex items-center gap-2 text-sm font-medium">
-                  <Icon
-                    className="size-4 text-muted-foreground"
-                    aria-hidden="true"
-                  />
-                  {label}
-                </dt>
-                <dd className="text-lg font-semibold tabular-nums" dir="auto">
-                  {value}
-                </dd>
-              </div>
-            ))}
-          </dl>
-          <Card>
-            <CardContent>
-              {sample ? (
-                <ElevationProfile
-                  profile={track.profile}
-                  samples={samples}
-                  distance={track.distance}
-                  active={active}
-                  onActive={setActive}
-                  label={messages.profile}
-                  formatDistance={formatDistance}
-                  formatElevation={formatElevation}
-                />
-              ) : (
-                <p className="text-sm text-muted-foreground">
-                  {messages.noElevation}
-                </p>
-              )}
-            </CardContent>
-          </Card>
-        </>
-      ) : (
-        <p className="text-sm text-muted-foreground">{messages.empty}</p>
-      )}
-    </div>
+    </ExpandableWorkspace>
   )
 }

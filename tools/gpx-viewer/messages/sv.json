@@ -13,5 +13,7 @@
   "elevation": "Höjd",
   "profile": "Höjdprofil",
   "noElevation": "Spåret eller rutten saknar registrerad höjd.",
-  "waypoint": "Waypoint {number}"
+  "waypoint": "Waypoint {number}",
+  "focus": "Utöka arbetsytan",
+  "exitFocus": "Lämna utökad arbetsyta"
 }

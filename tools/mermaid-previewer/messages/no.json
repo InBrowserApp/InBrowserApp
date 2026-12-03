@@ -17,5 +17,7 @@
   "pdfError": "Kunne ikke opprette PDF-en. Prøv igjen eller last ned SVG-filen.",
   "exportError": "Kunne ikke opprette PNG-filen. Prøv å laste ned diagrammet som SVG.",
   "fit": "Tilpass til visningen",
-  "actualSize": "Faktisk størrelse"
+  "actualSize": "Faktisk størrelse",
+  "focus": "Utvid arbeidsområdet",
+  "exitFocus": "Avslutt utvidet visning"
 }

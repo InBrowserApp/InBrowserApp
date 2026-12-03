@@ -1,3 +1,5 @@
+import { useContext } from "react"
+import { WorkspacePortal } from "@workspace/ui/lib/workspace-portal"
 import * as React from "react"
 import { Select as SelectPrimitive } from "radix-ui"
 
@@ -65,8 +67,9 @@ function SelectContent({
 }: React.ComponentProps<typeof SelectPrimitive.Content> & {
   container?: React.ComponentProps<typeof SelectPrimitive.Portal>["container"]
 }) {
+  const workspace = useContext(WorkspacePortal)
   return (
-    <SelectPrimitive.Portal container={container}>
+    <SelectPrimitive.Portal container={container ?? workspace}>
       <SelectPrimitive.Content
         data-slot="select-content"
         data-align-trigger={position === "item-aligned"}

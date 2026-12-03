@@ -38,5 +38,7 @@
   "downloaded": "已下载脱敏 PDF。",
   "openError": "无法打开此 PDF。请选择可读取且已解锁的 PDF。",
   "previewError": "无法显示此页面。",
-  "exportError": "无法导出 PDF。请重试，或使用较小的 PDF 文件。"
+  "exportError": "无法导出 PDF。请重试，或使用较小的 PDF 文件。",
+  "focus": "展开工作区",
+  "exitFocus": "退出展开模式"
 }

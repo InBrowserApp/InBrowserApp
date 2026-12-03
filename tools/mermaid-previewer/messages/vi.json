@@ -17,5 +17,7 @@
   "pdfError": "Không thể tạo PDF. Hãy thử lại hoặc tải SVG.",
   "exportError": "Không thể tạo PNG. Hãy thử tải SVG thay thế.",
   "fit": "Vừa khung xem",
-  "actualSize": "Kích thước thực"
+  "actualSize": "Kích thước thực",
+  "focus": "Mở rộng không gian làm việc",
+  "exitFocus": "Thoát chế độ mở rộng"
 }

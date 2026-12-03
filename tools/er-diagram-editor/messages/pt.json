@@ -41,5 +41,7 @@
   "step2": "Abra Relacionamentos e selecione a coluna da chave estrangeira e a coluna que ela referencia. Escolha Muitos para um quando, por exemplo, vários pedidos pertencem a um mesmo cliente. Escolha Um para um quando cada linha pode se associar a apenas uma linha do outro lado.",
   "step3": "Arraste os cabeçalhos das tabelas para organizar o diagrama ou use Organizar automaticamente. Salve o projeto em JSON para editá-lo depois ou exporte o diagrama em SVG para sua documentação.",
   "privacyHeading": "Trabalhe com os arquivos do esquema no navegador",
-  "privacyBody": "O editor processa os arquivos e os dados do diagrama no navegador."
+  "privacyBody": "O editor processa os arquivos e os dados do diagrama no navegador.",
+  "focus": "Expandir área de trabalho",
+  "exitFocus": "Sair da área expandida"
 }

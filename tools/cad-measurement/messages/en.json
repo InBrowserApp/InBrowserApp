@@ -29,5 +29,7 @@
   "centimeters": "Centimeters (cm)",
   "meters": "Meters (m)",
   "inches": "Inches (in)",
-  "feet": "Feet (ft)"
+  "feet": "Feet (ft)",
+  "focus": "Expand workspace",
+  "exitFocus": "Exit expanded workspace"
 }

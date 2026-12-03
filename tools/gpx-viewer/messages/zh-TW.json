@@ -13,5 +13,7 @@
   "elevation": "海拔",
   "profile": "海拔剖面圖",
   "noElevation": "這條軌跡或路線沒有記錄海拔。",
-  "waypoint": "航點 {number}"
+  "waypoint": "航點 {number}",
+  "focus": "展開工作區",
+  "exitFocus": "結束展開工作區"
 }

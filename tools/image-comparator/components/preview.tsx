@@ -54,7 +54,9 @@ export function PreviewFrame({
       <div
         dir="ltr"
         className="w-full min-w-0"
-        style={{ maxWidth: `${(520 * width) / height}px` }}
+        style={{
+          maxWidth: `calc(var(--comparison-height, 520px) * ${width / height})`,
+        }}
       >
         {caption}
         <div

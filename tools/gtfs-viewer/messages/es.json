@@ -42,5 +42,7 @@
     "workflow": "Busca una ruta por su nombre público o su ID y selecciona un viaje para ver su recorrido, el orden de las paradas y los horarios de llegada y salida. Elige una fecha de servicio para comprobar el servicio habitual y las excepciones del calendario, o consulta todos los viajes. Una hora GTFS como 25:10:00 corresponde a la 1:10 de la madrugada del día siguiente y sigue perteneciendo al mismo día de servicio.",
     "filesTitle": "Qué muestra el mapa de rutas GTFS",
     "files": "El visor lee routes.txt, stops.txt, trips.txt y stop_times.txt. Si shapes.txt contiene un trazado para el viaje seleccionado, el mapa lo dibuja. Si falta, une con líneas rectas las paradas conocidas del viaje. Compara el mapa y el horario para detectar paradas mal ubicadas, un orden de paradas inesperado u horas ausentes o poco habituales en la exportación."
-  }
+  },
+  "focus": "Ampliar área de trabajo",
+  "exitFocus": "Salir del área de trabajo ampliada"
 }

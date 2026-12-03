@@ -19,5 +19,7 @@
   "actualSize": "Rzeczywisty rozmiar",
   "downloadSvg": "Pobierz SVG",
   "downloadPdf": "Pobierz PDF",
-  "pdfError": "Nie udało się utworzyć pliku PDF. Spróbuj ponownie pobrać graf."
+  "pdfError": "Nie udało się utworzyć pliku PDF. Spróbuj ponownie pobrać graf.",
+  "focus": "Powiększ obszar roboczy",
+  "exitFocus": "Opuść powiększony widok"
 }

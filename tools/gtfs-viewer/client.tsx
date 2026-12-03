@@ -1,3 +1,4 @@
+import { ExpandableWorkspace } from "@workspace/ui/components/tool/expandable-workspace"
 import { useEffect, useRef, useState } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { FileArchive } from "@workspace/ui/icons"
@@ -64,43 +65,49 @@ export default function Client({
   }
 
   return (
-    <div className="grid min-w-0 gap-4">
-      <FileDropPicker
-        name={source?.name ?? ""}
-        compactName
-        accept=".zip,application/zip"
-        formats=".zip"
-        icon={FileArchive}
-        labels={{
-          chooseFile: messages.openFile,
-          changeFile: messages.changeFile,
-          dropHint: messages.dropTitle,
-          privacy: source ? undefined : messages.dropHint,
-        }}
-        example={{ label: messages.sample, onClick: () => open(null) }}
-        onFile={open}
-      />
-      {loading && (
-        <p role="status" className="text-sm text-muted-foreground">
-          {messages.loading}
-        </p>
-      )}
-      {error && (
-        <p
-          role="alert"
-          className="rounded-lg border border-destructive/30 bg-destructive/5 p-3 text-sm text-destructive"
-        >
-          {error}
-        </p>
-      )}
-      {source && (
-        <Workspace
-          key={source.revision}
-          source={source}
-          messages={messages}
-          lang={lang}
+    <ExpandableWorkspace
+      label={messages.routeMap}
+      messages={messages}
+      active={Boolean(source)}
+    >
+      <div className="grid min-w-0 gap-4">
+        <FileDropPicker
+          name={source?.name ?? ""}
+          compactName
+          accept=".zip,application/zip"
+          formats=".zip"
+          icon={FileArchive}
+          labels={{
+            chooseFile: messages.openFile,
+            changeFile: messages.changeFile,
+            dropHint: messages.dropTitle,
+            privacy: source ? undefined : messages.dropHint,
+          }}
+          example={{ label: messages.sample, onClick: () => open(null) }}
+          onFile={open}
         />
-      )}
-    </div>
+        {loading && (
+          <p role="status" className="text-sm text-muted-foreground">
+            {messages.loading}
+          </p>
+        )}
+        {error && (
+          <p
+            role="alert"
+            className="rounded-lg border border-destructive/30 bg-destructive/5 p-3 text-sm text-destructive"
+          >
+            {error}
+          </p>
+        )}
+        {source && (
+          <Workspace
+            key={source.revision}
+            source={source}
+            messages={messages}
+            lang={lang}
+          />
+        )}
+      </div>
+    </ExpandableWorkspace>
   )
 }

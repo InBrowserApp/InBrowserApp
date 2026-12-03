@@ -17,5 +17,7 @@
   "pdfError": "Het maken van de PDF is mislukt. Probeer het opnieuw of download het SVG-bestand.",
   "exportError": "Het PNG-bestand kon niet worden gemaakt. Probeer het diagram als SVG te downloaden.",
   "fit": "Passend in beeld",
-  "actualSize": "Ware grootte"
+  "actualSize": "Ware grootte",
+  "focus": "Werkruimte vergroten",
+  "exitFocus": "Vergrote werkruimte sluiten"
 }

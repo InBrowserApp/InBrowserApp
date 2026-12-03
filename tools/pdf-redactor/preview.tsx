@@ -206,7 +206,7 @@ export function Preview({
     <div
       ref={scroll}
       dir="ltr"
-      className="group/preview relative max-h-[min(68svh,46rem)] overflow-auto bg-muted/55 p-3 sm:p-4"
+      className="group/preview relative max-h-[min(68svh,46rem)] overflow-auto bg-muted/55 p-3 group-data-[focus]/viewport:max-h-[76dvh] sm:p-4"
     >
       <p
         id={hintId}

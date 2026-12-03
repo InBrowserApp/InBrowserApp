@@ -19,5 +19,7 @@
   "actualSize": "Actual size",
   "downloadSvg": "Download SVG",
   "downloadPdf": "Download PDF",
-  "pdfError": "Could not create the PDF. Try downloading the graph again."
+  "pdfError": "Could not create the PDF. Try downloading the graph again.",
+  "focus": "Expand workspace",
+  "exitFocus": "Exit expanded workspace"
 }

@@ -32,5 +32,7 @@
   "previewError": "No se pudo mostrar este par de páginas. Selecciona otro para continuar.",
   "noVisualChanges": "Este par de páginas no presenta diferencias visuales.",
   "noTextChanges": "El texto seleccionable coincide.",
-  "noText": "Estas páginas no tienen texto seleccionable."
+  "noText": "Estas páginas no tienen texto seleccionable.",
+  "focus": "Ampliar área de trabajo",
+  "exitFocus": "Salir del área de trabajo ampliada"
 }

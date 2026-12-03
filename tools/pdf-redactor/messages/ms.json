@@ -38,5 +38,7 @@
   "downloaded": "PDF yang dihitamkan telah dimuat turun.",
   "openError": "PDF ini tidak dapat dibuka. Pilih PDF yang boleh dibaca dan tidak dikunci.",
   "previewError": "Halaman ini tidak dapat dipaparkan.",
-  "exportError": "PDF tidak dapat dieksport. Cuba lagi atau gunakan PDF yang lebih kecil."
+  "exportError": "PDF tidak dapat dieksport. Cuba lagi atau gunakan PDF yang lebih kecil.",
+  "focus": "Luaskan ruang kerja",
+  "exitFocus": "Keluar ruang kerja diperluas"
 }

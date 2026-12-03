@@ -228,7 +228,7 @@ export function GraphView({
         ref={viewport}
         dir="ltr"
         className={cn(
-          "[container-type:size] h-[clamp(15rem,55vw,32rem)] overflow-auto bg-muted/70 lg:h-[32rem]",
+          "[container-type:size] h-[clamp(15rem,55vw,32rem)] overflow-auto bg-muted/70 group-data-[focus]/viewport:h-[max(320px,calc(100dvh-15rem))] lg:h-[32rem]",
           panning && "cursor-grab touch-none active:cursor-grabbing"
         )}
         onPointerDown={startPan}

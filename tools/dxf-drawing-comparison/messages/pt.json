@@ -22,5 +22,7 @@
   "layer": "Camada",
   "countHint": "As contagens incluem as formas e os segmentos de linha exibidos.",
   "match": "A geometria visível é igual nos dois desenhos.",
-  "panHint": "Amplie e arraste a vista para conferir os detalhes."
+  "panHint": "Amplie e arraste a vista para conferir os detalhes.",
+  "focus": "Expandir área de trabalho",
+  "exitFocus": "Sair da área expandida"
 }

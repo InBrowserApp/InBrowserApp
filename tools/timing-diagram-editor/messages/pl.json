@@ -17,5 +17,7 @@
   "impedance": "Wysoka impedancja",
   "empty": "Dodaj sygnał i wprowadź jego przebieg, aby rozpocząć diagram.",
   "svg": "Pobierz SVG",
-  "wavejson": "Pobierz WaveJSON"
+  "wavejson": "Pobierz WaveJSON",
+  "focus": "Powiększ obszar roboczy",
+  "exitFocus": "Opuść powiększony widok"
 }

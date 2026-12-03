@@ -13,5 +13,7 @@
   "noGeometry": "This GeoJSON contains no shapes to display.",
   "noProperties": "This feature has no properties.",
   "invalid": "Could not open this GeoJSON. Check that it contains valid GeoJSON geometry.",
-  "feature": "Feature {number}"
+  "feature": "Feature {number}",
+  "focus": "Expand workspace",
+  "exitFocus": "Exit expanded workspace"
 }

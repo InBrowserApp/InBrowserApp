@@ -161,7 +161,7 @@ export function MeasurementViewport({
         // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- The drawing supports keyboard movement and point picking.
         tabIndex={0}
         viewBox={`${x} ${y} ${width} ${height}`}
-        className="group block h-72 w-full cursor-crosshair touch-none bg-white focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring active:cursor-grabbing sm:h-[26rem]"
+        className="group block h-72 w-full cursor-crosshair touch-none bg-white group-data-[focus]/viewport:h-[max(300px,calc(100dvh-12rem))] focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring active:cursor-grabbing sm:h-[26rem]"
         onPointerDown={start}
         onPointerMove={move}
         onPointerUp={end}

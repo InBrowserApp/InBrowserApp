@@ -13,5 +13,7 @@
   "elevation": "Höhe",
   "profile": "Höhenprofil",
   "noElevation": "Für diesen Track oder diese Route wurden keine Höhenwerte aufgezeichnet.",
-  "waypoint": "Wegpunkt {number}"
+  "waypoint": "Wegpunkt {number}",
+  "focus": "Arbeitsbereich vergrößern",
+  "exitFocus": "Vergrößerten Arbeitsbereich verlassen"
 }

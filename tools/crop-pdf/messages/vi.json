@@ -33,5 +33,7 @@
   "openError": "Không mở được tệp PDF này. Hãy chọn một tệp PDF đọc được và không bị khóa rồi thử lại.",
   "previewError": "Không xem trước được trang này. Hãy chọn trang khác.",
   "exportError": "Không lưu được bản PDF đã cắt. Hãy thử lại.",
-  "invalidMargins": "Trang {page} sẽ không còn phần nào hiển thị với mức cắt này. Hãy giảm mức cắt."
+  "invalidMargins": "Trang {page} sẽ không còn phần nào hiển thị với mức cắt này. Hãy giảm mức cắt.",
+  "focus": "Mở rộng không gian làm việc",
+  "exitFocus": "Thoát chế độ mở rộng"
 }

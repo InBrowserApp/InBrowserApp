@@ -1,3 +1,4 @@
+import { ExpandableWorkspace } from "@workspace/ui/components/tool/expandable-workspace"
 import { useEffect, useId, useState } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
@@ -74,49 +75,51 @@ function PlanSheets({
   }, [plan, request])
 
   return (
-    <>
-      {plan.pageCount > 1 && (
-        <div className="flex flex-wrap items-center gap-2">
-          <label htmlFor={sheetId} className="text-sm font-medium">
-            {m.sheet}
-          </label>
-          <select
-            id={sheetId}
-            value={page}
-            onChange={(event) =>
-              select({ request: { page: Number(event.currentTarget.value) } })
+    <ExpandableWorkspace label={m.preview} messages={m} active={Boolean(image)}>
+      <>
+        {plan.pageCount > 1 && (
+          <div className="flex flex-wrap items-center gap-2">
+            <label htmlFor={sheetId} className="text-sm font-medium">
+              {m.sheet}
+            </label>
+            <select
+              id={sheetId}
+              value={page}
+              onChange={(event) =>
+                select({ request: { page: Number(event.currentTarget.value) } })
+              }
+              className="h-11 rounded-lg border bg-background px-3 text-sm"
+            >
+              {Array.from({ length: plan.pageCount }, (_, index) => (
+                <option key={index + 1} value={index + 1}>
+                  {number.format(index + 1)}
+                </option>
+              ))}
+            </select>
+          </div>
+        )}
+        {image === undefined ? (
+          <Loading label={m.rendering} />
+        ) : image ? (
+          <FloorMeasurement
+            key={page}
+            image={image}
+            sample={sample}
+            messages={m}
+            lang={lang}
+            sheet={sheets[page] ?? emptySheet}
+            updateSheet={(update) =>
+              setSheets((previous) => ({
+                ...previous,
+                [page]: update(previous[page] ?? emptySheet),
+              }))
             }
-            className="h-11 rounded-lg border bg-background px-3 text-sm"
-          >
-            {Array.from({ length: plan.pageCount }, (_, index) => (
-              <option key={index + 1} value={index + 1}>
-                {number.format(index + 1)}
-              </option>
-            ))}
-          </select>
-        </div>
-      )}
-      {image === undefined ? (
-        <Loading label={m.rendering} />
-      ) : image ? (
-        <FloorMeasurement
-          key={page}
-          image={image}
-          sample={sample}
-          messages={m}
-          lang={lang}
-          sheet={sheets[page] ?? emptySheet}
-          updateSheet={(update) =>
-            setSheets((previous) => ({
-              ...previous,
-              [page]: update(previous[page] ?? emptySheet),
-            }))
-          }
-        />
-      ) : (
-        <Failure label={m.pageFailed} />
-      )}
-    </>
+          />
+        ) : (
+          <Failure label={m.pageFailed} />
+        )}
+      </>
+    </ExpandableWorkspace>
   )
 }
 

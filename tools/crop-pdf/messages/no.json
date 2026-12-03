@@ -33,5 +33,7 @@
   "openError": "PDF-filen kunne ikke åpnes. Velg en lesbar, ulåst PDF og prøv igjen.",
   "previewError": "Siden kunne ikke forhåndsvises. Velg en annen side.",
   "exportError": "Den beskårne PDF-filen kunne ikke lagres. Prøv igjen.",
-  "invalidMargins": "Disse margene gjør at ingenting vises på side {page}. Oppgi mindre verdier."
+  "invalidMargins": "Disse margene gjør at ingenting vises på side {page}. Oppgi mindre verdier.",
+  "focus": "Utvid arbeidsområdet",
+  "exitFocus": "Avslutt utvidet visning"
 }

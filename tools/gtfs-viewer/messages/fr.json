@@ -42,5 +42,7 @@
     "workflow": "Recherchez une ligne par son nom public ou son identifiant, puis sélectionnez un trajet pour afficher son tracé, l’ordre de ses arrêts et ses heures d’arrivée et de départ. Choisissez une date de circulation pour vérifier le service habituel et les exceptions au calendrier, ou parcourez tous les trajets. Dans GTFS, un horaire comme 25:10:00 correspond à 1 h 10 le lendemain, au cours de la même journée de service.",
     "filesTitle": "Ce que montre la carte des lignes GTFS",
     "files": "La visionneuse lit routes.txt, stops.txt, trips.txt et stop_times.txt. Si shapes.txt fournit un tracé pour le trajet sélectionné, la carte l’affiche. Dans le cas contraire, elle relie les arrêts connus du trajet par des segments droits. Comparez la carte et les horaires pour repérer les arrêts mal positionnés, les incohérences dans l’ordre des arrêts et les horaires manquants ou inhabituels."
-  }
+  },
+  "focus": "Agrandir l’espace de travail",
+  "exitFocus": "Quitter la vue agrandie"
 }
