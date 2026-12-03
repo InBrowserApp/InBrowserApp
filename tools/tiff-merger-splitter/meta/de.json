@@ -1,0 +1,4 @@
+{
+  "name": "TIFF zusammenführen und aufteilen",
+  "description": "Führen Sie TIFF-Dateien zu einer mehrseitigen TIFF-Datei zusammen, extrahieren Sie ausgewählte Seiten oder teilen Sie einen Scan in einzelne TIFF-Dateien auf. Die Verarbeitung läuft direkt im Browser."
+}

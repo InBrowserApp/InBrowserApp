@@ -88583,6 +88583,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["audio-pitch-analyzer", "ipa-keyboard"],
   },
   {
+    slug: "tiff-merger-splitter",
+    category: "image",
+    secondaryCategories: ["document"],
+    icon: "merge",
+    tags: [
+      "tiff",
+      "tif",
+      "multipage",
+      "merge",
+      "split",
+      "extract",
+      "scan",
+      "fax",
+    ],
+    locales: {
+      ar: {
+        name: "دمج ملفات TIFF وتقسيمها",
+        description:
+          "ادمج ملفات TIFF في ملف واحد متعدد الصفحات، أو استخرج صفحات محددة، أو قسّم المستند الممسوح ضوئيًا إلى ملفات TIFF منفصلة. تتم المعالجة في متصفحك.",
+      },
+      de: {
+        name: "TIFF zusammenführen und aufteilen",
+        description:
+          "Führen Sie TIFF-Dateien zu einer mehrseitigen TIFF-Datei zusammen, extrahieren Sie ausgewählte Seiten oder teilen Sie einen Scan in einzelne TIFF-Dateien auf. Die Verarbeitung läuft direkt im Browser.",
+      },
+      en: {
+        name: "TIFF Merger and Splitter",
+        description:
+          "Merge TIFF files into one multipage TIFF, extract selected pages, or split a scan into individual TIFF files. Process your scans in your browser.",
+      },
+      es: {
+        name: "Combinar y dividir archivos TIFF",
+        description:
+          "Combina varios archivos TIFF en un TIFF de varias páginas, extrae páginas concretas o divide un documento escaneado en archivos TIFF individuales. Todo desde tu navegador.",
+      },
+      fr: {
+        name: "Fusionner et diviser des fichiers TIFF",
+        description:
+          "Fusionnez plusieurs TIFF en un fichier multipage, extrayez des pages précises ou divisez un document numérisé en fichiers TIFF individuels. Le traitement se fait dans votre navigateur.",
+      },
+      he: {
+        name: "מיזוג ופיצול קובצי TIFF",
+        description:
+          "מזגו קובצי TIFF לקובץ אחד מרובה עמודים, חלצו עמודים נבחרים או פצלו סריקה לקובצי TIFF נפרדים. העיבוד מתבצע בדפדפן.",
+      },
+      hi: {
+        name: "TIFF मर्ज करें और बाँटें",
+        description:
+          "कई TIFF फ़ाइलों को एक बहुपेज TIFF में मर्ज करें, चुने गए पेज निकालें या स्कैन के पेज अलग-अलग TIFF फ़ाइलों में बाँटें। अपने स्कैन सीधे ब्राउज़र में प्रोसेस करें।",
+      },
+      id: {
+        name: "Penggabung dan Pemisah TIFF",
+        description:
+          "Gabungkan beberapa file TIFF menjadi satu TIFF multihalaman, ekstrak halaman yang dipilih, atau pisahkan hasil pindaian menjadi file TIFF per halaman. Proses pindaian langsung di browser.",
+      },
+      it: {
+        name: "Unisci e dividi file TIFF",
+        description:
+          "Unisci più file TIFF in un TIFF multipagina, estrai le pagine selezionate o dividi una scansione in singoli file TIFF. Elabora le scansioni nel browser.",
+      },
+      ja: {
+        name: "TIFF 結合・分割",
+        description:
+          "複数の TIFF を 1 つの複数ページ TIFF に結合できます。指定したページだけを抽出したり、スキャンをページごとの TIFF に分割したりできます。処理はブラウザー内で完結します。",
+      },
+      ko: {
+        name: "TIFF 병합 및 분할",
+        description:
+          "여러 TIFF 파일을 하나의 다중 페이지 TIFF로 병합하거나, 원하는 페이지만 추출하거나, 스캔을 페이지별 TIFF 파일로 분할하세요. 스캔 파일은 브라우저에서 처리됩니다.",
+      },
+      ms: {
+        name: "Penggabung dan Pemisah TIFF",
+        description:
+          "Gabungkan fail TIFF menjadi satu TIFF berbilang halaman, ekstrak halaman yang dipilih atau pisahkan imbasan kepada fail TIFF bagi setiap halaman. Proses imbasan terus dalam pelayar.",
+      },
+      nl: {
+        name: "TIFF samenvoegen en splitsen",
+        description:
+          "Voeg TIFF-bestanden samen tot één TIFF met meerdere pagina’s, extraheer geselecteerde pagina’s of splits een scan in losse TIFF-bestanden. Verwerk je scans in je browser.",
+      },
+      no: {
+        name: "Slå sammen og del TIFF-filer",
+        description:
+          "Slå sammen TIFF-filer til én flersidig TIFF, hent ut valgte sider eller del en skanning opp i separate TIFF-filer. Behandle skanningene i nettleseren.",
+      },
+      pl: {
+        name: "Scalanie i dzielenie plików TIFF",
+        description:
+          "Scal pliki TIFF w jeden wielostronicowy TIFF, wyodrębnij wybrane strony albo podziel skan na osobne pliki TIFF. Przetwarzaj skany w przeglądarce.",
+      },
+      pt: {
+        name: "Combinar e dividir arquivos TIFF",
+        description:
+          "Combine arquivos TIFF em um único TIFF com várias páginas, extraia páginas específicas ou divida uma digitalização em arquivos TIFF separados. Tudo no seu navegador.",
+      },
+      ru: {
+        name: "Объединение и разделение TIFF",
+        description:
+          "Объединяйте TIFF-файлы в один многостраничный TIFF, извлекайте нужные страницы или разделяйте скан на отдельные TIFF-файлы. Обрабатывайте сканы в браузере.",
+      },
+      sv: {
+        name: "Slå ihop och dela TIFF-filer",
+        description:
+          "Slå ihop TIFF-filer till en flersidig TIFF, extrahera valda sidor eller dela upp en skanning i separata TIFF-filer. Bearbeta skanningarna i webbläsaren.",
+      },
+      th: {
+        name: "รวมและแยกไฟล์ TIFF",
+        description:
+          "รวมไฟล์ TIFF เป็นไฟล์หลายหน้าหนึ่งไฟล์ ดึงเฉพาะหน้าที่เลือก หรือแยกไฟล์สแกนเป็น TIFF หน้าละไฟล์ได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "TIFF Birleştirme ve Bölme",
+        description:
+          "TIFF dosyalarını tek bir çok sayfalı TIFF'te birleştirin, seçtiğiniz sayfaları çıkarın veya taranmış bir belgeyi ayrı TIFF dosyalarına bölün. İşlemler tarayıcınızda yapılır.",
+      },
+      vi: {
+        name: "Ghép và tách TIFF",
+        description:
+          "Ghép nhiều tệp TIFF thành một TIFF nhiều trang, trích xuất các trang đã chọn hoặc tách bản quét thành một tệp TIFF cho mỗi trang. Xử lý bản quét ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "TIFF 合并与拆分",
+        description:
+          "将多个 TIFF 文件合并为一个多页 TIFF，提取选定页面，或将扫描件拆分为单独的 TIFF 文件。在浏览器中处理扫描件。",
+      },
+      "zh-TW": {
+        name: "TIFF 合併與分割",
+        description:
+          "將多個 TIFF 檔案合併為一個多頁 TIFF、擷取選定頁面，或將掃描檔分割為個別 TIFF 檔案。在瀏覽器中處理掃描檔。",
+      },
+    },
+    relatedTools: ["image-viewer", "pdf-merger", "pdf-splitter"],
+  },
+  {
     slug: "tile-layout-planner",
     category: "3d-cad",
     secondaryCategories: ["diagram"],
@@ -189547,6 +189681,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["speech-annotation"],
     relatedTools: ["audio-pitch-analyzer", "ipa-keyboard"],
+  },
+  "tiff-merger-splitter": {
+    slug: "tiff-merger-splitter",
+    category: "image",
+    secondaryCategories: ["document"],
+    icon: "merge",
+    tags: [
+      "tiff",
+      "tif",
+      "multipage",
+      "merge",
+      "split",
+      "extract",
+      "scan",
+      "fax",
+    ],
+    locales: {
+      ar: {
+        name: "دمج ملفات TIFF وتقسيمها",
+        description:
+          "ادمج ملفات TIFF في ملف واحد متعدد الصفحات، أو استخرج صفحات محددة، أو قسّم المستند الممسوح ضوئيًا إلى ملفات TIFF منفصلة. تتم المعالجة في متصفحك.",
+      },
+      de: {
+        name: "TIFF zusammenführen und aufteilen",
+        description:
+          "Führen Sie TIFF-Dateien zu einer mehrseitigen TIFF-Datei zusammen, extrahieren Sie ausgewählte Seiten oder teilen Sie einen Scan in einzelne TIFF-Dateien auf. Die Verarbeitung läuft direkt im Browser.",
+      },
+      en: {
+        name: "TIFF Merger and Splitter",
+        description:
+          "Merge TIFF files into one multipage TIFF, extract selected pages, or split a scan into individual TIFF files. Process your scans in your browser.",
+      },
+      es: {
+        name: "Combinar y dividir archivos TIFF",
+        description:
+          "Combina varios archivos TIFF en un TIFF de varias páginas, extrae páginas concretas o divide un documento escaneado en archivos TIFF individuales. Todo desde tu navegador.",
+      },
+      fr: {
+        name: "Fusionner et diviser des fichiers TIFF",
+        description:
+          "Fusionnez plusieurs TIFF en un fichier multipage, extrayez des pages précises ou divisez un document numérisé en fichiers TIFF individuels. Le traitement se fait dans votre navigateur.",
+      },
+      he: {
+        name: "מיזוג ופיצול קובצי TIFF",
+        description:
+          "מזגו קובצי TIFF לקובץ אחד מרובה עמודים, חלצו עמודים נבחרים או פצלו סריקה לקובצי TIFF נפרדים. העיבוד מתבצע בדפדפן.",
+      },
+      hi: {
+        name: "TIFF मर्ज करें और बाँटें",
+        description:
+          "कई TIFF फ़ाइलों को एक बहुपेज TIFF में मर्ज करें, चुने गए पेज निकालें या स्कैन के पेज अलग-अलग TIFF फ़ाइलों में बाँटें। अपने स्कैन सीधे ब्राउज़र में प्रोसेस करें।",
+      },
+      id: {
+        name: "Penggabung dan Pemisah TIFF",
+        description:
+          "Gabungkan beberapa file TIFF menjadi satu TIFF multihalaman, ekstrak halaman yang dipilih, atau pisahkan hasil pindaian menjadi file TIFF per halaman. Proses pindaian langsung di browser.",
+      },
+      it: {
+        name: "Unisci e dividi file TIFF",
+        description:
+          "Unisci più file TIFF in un TIFF multipagina, estrai le pagine selezionate o dividi una scansione in singoli file TIFF. Elabora le scansioni nel browser.",
+      },
+      ja: {
+        name: "TIFF 結合・分割",
+        description:
+          "複数の TIFF を 1 つの複数ページ TIFF に結合できます。指定したページだけを抽出したり、スキャンをページごとの TIFF に分割したりできます。処理はブラウザー内で完結します。",
+      },
+      ko: {
+        name: "TIFF 병합 및 분할",
+        description:
+          "여러 TIFF 파일을 하나의 다중 페이지 TIFF로 병합하거나, 원하는 페이지만 추출하거나, 스캔을 페이지별 TIFF 파일로 분할하세요. 스캔 파일은 브라우저에서 처리됩니다.",
+      },
+      ms: {
+        name: "Penggabung dan Pemisah TIFF",
+        description:
+          "Gabungkan fail TIFF menjadi satu TIFF berbilang halaman, ekstrak halaman yang dipilih atau pisahkan imbasan kepada fail TIFF bagi setiap halaman. Proses imbasan terus dalam pelayar.",
+      },
+      nl: {
+        name: "TIFF samenvoegen en splitsen",
+        description:
+          "Voeg TIFF-bestanden samen tot één TIFF met meerdere pagina’s, extraheer geselecteerde pagina’s of splits een scan in losse TIFF-bestanden. Verwerk je scans in je browser.",
+      },
+      no: {
+        name: "Slå sammen og del TIFF-filer",
+        description:
+          "Slå sammen TIFF-filer til én flersidig TIFF, hent ut valgte sider eller del en skanning opp i separate TIFF-filer. Behandle skanningene i nettleseren.",
+      },
+      pl: {
+        name: "Scalanie i dzielenie plików TIFF",
+        description:
+          "Scal pliki TIFF w jeden wielostronicowy TIFF, wyodrębnij wybrane strony albo podziel skan na osobne pliki TIFF. Przetwarzaj skany w przeglądarce.",
+      },
+      pt: {
+        name: "Combinar e dividir arquivos TIFF",
+        description:
+          "Combine arquivos TIFF em um único TIFF com várias páginas, extraia páginas específicas ou divida uma digitalização em arquivos TIFF separados. Tudo no seu navegador.",
+      },
+      ru: {
+        name: "Объединение и разделение TIFF",
+        description:
+          "Объединяйте TIFF-файлы в один многостраничный TIFF, извлекайте нужные страницы или разделяйте скан на отдельные TIFF-файлы. Обрабатывайте сканы в браузере.",
+      },
+      sv: {
+        name: "Slå ihop och dela TIFF-filer",
+        description:
+          "Slå ihop TIFF-filer till en flersidig TIFF, extrahera valda sidor eller dela upp en skanning i separata TIFF-filer. Bearbeta skanningarna i webbläsaren.",
+      },
+      th: {
+        name: "รวมและแยกไฟล์ TIFF",
+        description:
+          "รวมไฟล์ TIFF เป็นไฟล์หลายหน้าหนึ่งไฟล์ ดึงเฉพาะหน้าที่เลือก หรือแยกไฟล์สแกนเป็น TIFF หน้าละไฟล์ได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "TIFF Birleştirme ve Bölme",
+        description:
+          "TIFF dosyalarını tek bir çok sayfalı TIFF'te birleştirin, seçtiğiniz sayfaları çıkarın veya taranmış bir belgeyi ayrı TIFF dosyalarına bölün. İşlemler tarayıcınızda yapılır.",
+      },
+      vi: {
+        name: "Ghép và tách TIFF",
+        description:
+          "Ghép nhiều tệp TIFF thành một TIFF nhiều trang, trích xuất các trang đã chọn hoặc tách bản quét thành một tệp TIFF cho mỗi trang. Xử lý bản quét ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "TIFF 合并与拆分",
+        description:
+          "将多个 TIFF 文件合并为一个多页 TIFF，提取选定页面，或将扫描件拆分为单独的 TIFF 文件。在浏览器中处理扫描件。",
+      },
+      "zh-TW": {
+        name: "TIFF 合併與分割",
+        description:
+          "將多個 TIFF 檔案合併為一個多頁 TIFF、擷取選定頁面，或將掃描檔分割為個別 TIFF 檔案。在瀏覽器中處理掃描檔。",
+      },
+    },
+    relatedTools: ["image-viewer", "pdf-merger", "pdf-splitter"],
   },
   "tile-layout-planner": {
     slug: "tile-layout-planner",

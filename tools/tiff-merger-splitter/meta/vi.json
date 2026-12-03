@@ -1,0 +1,4 @@
+{
+  "name": "Ghép và tách TIFF",
+  "description": "Ghép nhiều tệp TIFF thành một TIFF nhiều trang, trích xuất các trang đã chọn hoặc tách bản quét thành một tệp TIFF cho mỗi trang. Xử lý bản quét ngay trong trình duyệt."
+}

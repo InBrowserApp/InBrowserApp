@@ -3378,6 +3378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "textgrid-editor",
   },
   {
+    category: "image",
+    name: "รวมและแยกไฟล์ TIFF",
+    slug: "tiff-merger-splitter",
+  },
+  {
     category: "3d-cad",
     name: "เครื่องมือวางผังปูกระเบื้อง",
     slug: "tile-layout-planner",

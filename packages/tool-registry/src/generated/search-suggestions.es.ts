@@ -3378,6 +3378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "textgrid-editor",
   },
   {
+    category: "image",
+    name: "Combinar y dividir archivos TIFF",
+    slug: "tiff-merger-splitter",
+  },
+  {
     category: "3d-cad",
     name: "Planificador de colocación de baldosas",
     slug: "tile-layout-planner",

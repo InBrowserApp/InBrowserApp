@@ -8,6 +8,7 @@
     "./types": "./src/types.ts",
     "./compare-pixels": "./src/compare-pixels.ts",
     "./detect": "./src/core/detect.ts",
+    "./item-count": "./src/core/item-count.ts",
     "./failure": "./src/core/failure.ts",
     "./png": "./src/png.ts",
     "./browser-canvas": "./src/browser-canvas.ts",

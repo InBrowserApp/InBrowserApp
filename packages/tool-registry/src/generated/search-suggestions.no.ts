@@ -3378,6 +3378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "textgrid-editor",
   },
   {
+    category: "image",
+    name: "Slå sammen og del TIFF-filer",
+    slug: "tiff-merger-splitter",
+  },
+  {
     category: "3d-cad",
     name: "Flisplanlegger",
     slug: "tile-layout-planner",

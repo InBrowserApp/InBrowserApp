@@ -3378,6 +3378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "textgrid-editor",
   },
   {
+    category: "image",
+    name: "TIFF मर्ज करें और बाँटें",
+    slug: "tiff-merger-splitter",
+  },
+  {
     category: "3d-cad",
     name: "टाइल बिछाने का प्लानर",
     slug: "tile-layout-planner",
