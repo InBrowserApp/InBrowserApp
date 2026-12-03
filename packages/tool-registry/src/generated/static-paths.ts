@@ -49590,6 +49590,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pdf-compatible-ai-viewer",
+    language: "ar",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "de",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "en",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "es",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "fr",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "he",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "hi",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "id",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "it",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "ja",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "ko",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "ms",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "nl",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "no",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "pl",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "pt",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "ru",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "sv",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "th",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "tr",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "vi",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "pdf-compressor",
     language: "ar",
   },

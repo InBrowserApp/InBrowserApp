@@ -70831,6 +70831,137 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["pdf-viewer", "pdf-page-organizer", "pdf-merger"],
   },
   {
+    slug: "pdf-compatible-ai-viewer",
+    category: "image",
+    icon: "file-pen-line",
+    tags: [
+      "ai",
+      "adobe illustrator",
+      "artboard",
+      "pdf compatible",
+      "vector",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ملفات AI المتوافقة مع PDF",
+        description:
+          "افتح ملفات Adobe Illustrator ‏(.ai) المحفوظة بتوافق PDF. عاين اللوحات الفنية، وتنقّل بينها، وكبّر العمل الفني دون رفع الملف.",
+      },
+      de: {
+        name: "Betrachter für PDF-kompatible AI-Dateien",
+        description:
+          "Öffne Adobe-Illustrator-Dateien (.ai), die mit PDF-Kompatibilität gespeichert wurden. Blättere durch die Zeichenflächen und vergrößere Details direkt im Browser, ohne die Datei hochzuladen.",
+      },
+      en: {
+        name: "PDF-Compatible AI Viewer",
+        description:
+          "Open Adobe Illustrator (.ai) files saved with PDF compatibility. Preview artboards, jump between pages, and zoom in without uploading your artwork.",
+      },
+      es: {
+        name: "Visor de archivos AI compatibles con PDF",
+        description:
+          "Abre archivos de Adobe Illustrator (.ai) guardados con compatibilidad PDF. Consulta las mesas de trabajo, salta de una a otra y amplía la ilustración sin subir el archivo.",
+      },
+      fr: {
+        name: "Visionneuse de fichiers AI compatibles PDF",
+        description:
+          "Ouvrez les fichiers Adobe Illustrator (.ai) enregistrés avec la compatibilité PDF. Parcourez les plans de travail et agrandissez l’illustration sans envoyer votre fichier.",
+      },
+      he: {
+        name: "מציג קובצי AI תואמי PDF",
+        description:
+          "פתחו קובצי Adobe Illustrator ‏(.ai) שנשמרו עם תאימות ל-PDF. הציגו את לוחות היצירה, עברו בין עמודים והגדילו את התצוגה בלי להעלות את הקובץ.",
+      },
+      hi: {
+        name: "PDF-संगत AI व्यूअर",
+        description:
+          "PDF संगतता के साथ सेव की गई Adobe Illustrator (.ai) फ़ाइलें खोलें। अपनी डिज़ाइन अपलोड किए बिना आर्टबोर्ड देखें, पेजों के बीच जाएँ और ज़ूम इन करें।",
+      },
+      id: {
+        name: "Penampil AI yang Kompatibel dengan PDF",
+        description:
+          "Buka file Adobe Illustrator (.ai) yang disimpan dengan kompatibilitas PDF. Lihat artboard, lompat ke halaman lain, dan perbesar desain tanpa mengunggahnya.",
+      },
+      it: {
+        name: "Visualizzatore di file AI compatibili con PDF",
+        description:
+          "Apri i file Adobe Illustrator (.ai) salvati con compatibilità PDF. Sfoglia le tavole da disegno e ingrandisci la grafica senza caricare il file online.",
+      },
+      ja: {
+        name: "PDF 互換 AI ビューアー",
+        description:
+          "PDF 互換で保存された Adobe Illustrator（.ai）ファイルを開きます。アートワークをアップロードせずに、アートボードのプレビュー、ページ移動、拡大表示ができます。",
+      },
+      ko: {
+        name: "PDF 호환 AI 뷰어",
+        description:
+          "PDF 호환으로 저장된 Adobe Illustrator (.ai) 파일을 엽니다. 아트워크를 업로드하지 않고 대지를 미리 보고 페이지를 이동하며 확대할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar AI Serasi PDF",
+        description:
+          "Buka fail Adobe Illustrator (.ai) yang disimpan dengan keserasian PDF. Pratonton artboard, lompat ke halaman lain dan zum masuk tanpa memuat naik karya anda.",
+      },
+      nl: {
+        name: "Viewer voor PDF-compatibele AI-bestanden",
+        description:
+          "Open Adobe Illustrator-bestanden (.ai) die met PDF-compatibiliteit zijn opgeslagen. Bekijk tekengebieden, spring naar een pagina en zoom in zonder je illustratie te uploaden.",
+      },
+      no: {
+        name: "Viser for PDF-kompatible AI-filer",
+        description:
+          "Åpne Adobe Illustrator-filer (.ai) som er lagret med PDF-kompatibilitet. Bla mellom tegnebrett og zoom inn på detaljer uten å laste opp illustrasjonen.",
+      },
+      pl: {
+        name: "Przeglądarka plików AI zgodnych z PDF",
+        description:
+          "Otwieraj pliki Adobe Illustrator (.ai) zapisane w trybie zgodności z PDF. Przeglądaj obszary robocze, przechodź między stronami i powiększaj widok bez przesyłania pliku na serwer.",
+      },
+      pt: {
+        name: "Visualizador de arquivos AI compatíveis com PDF",
+        description:
+          "Abra arquivos do Adobe Illustrator (.ai) salvos com a opção de compatibilidade com PDF ativada. Navegue pelas pranchetas e amplie a arte sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Просмотр PDF-совместимых файлов AI",
+        description:
+          "Открывайте файлы Adobe Illustrator (.ai), сохранённые с поддержкой PDF. Листайте монтажные области и меняйте масштаб прямо в браузере, без отправки файла на сервер.",
+      },
+      sv: {
+        name: "Visare för PDF-kompatibla AI-filer",
+        description:
+          "Öppna Adobe Illustrator-filer (.ai) som sparats med PDF-kompatibilitet. Bläddra mellan ritytor och zooma in utan att ladda upp illustrationen.",
+      },
+      th: {
+        name: "โปรแกรมดูไฟล์ AI ที่เข้ากันได้กับ PDF",
+        description:
+          "เปิดไฟล์ Adobe Illustrator (.ai) ที่บันทึกให้เข้ากันได้กับ PDF ดูตัวอย่างอาร์ตบอร์ด ข้ามไปยังหน้าที่ต้องการ และซูมดูงานออกแบบได้โดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "PDF Uyumlu AI Görüntüleyici",
+        description:
+          "PDF uyumlu olarak kaydedilmiş Adobe Illustrator (.ai) dosyalarını açın. Görselinizi yüklemeden çalışma yüzeylerini inceleyin, sayfalar arasında geçiş yapın ve yakınlaştırın.",
+      },
+      vi: {
+        name: "Trình xem AI tương thích PDF",
+        description:
+          "Mở tệp Adobe Illustrator (.ai) được lưu với tùy chọn tương thích PDF. Xem các bảng vẽ, chuyển trang và phóng to mà không cần tải thiết kế lên.",
+      },
+      "zh-CN": {
+        name: "PDF 兼容 AI 查看器",
+        description:
+          "打开以 PDF 兼容模式保存的 Adobe Illustrator (.ai) 文件。无需上传图稿，即可预览画板、切换页面和缩放查看。",
+      },
+      "zh-TW": {
+        name: "PDF 相容 AI 檢視器",
+        description:
+          "開啟以 PDF 相容模式儲存的 Adobe Illustrator (.ai) 檔案。無須上傳圖稿，即可預覽工作區域、切換頁面及縮放檢視。",
+      },
+    },
+    relatedTools: ["pdf-viewer", "svg-viewer"],
+  },
+  {
     slug: "pdf-compressor",
     category: "pdf",
     icon: "archive",
@@ -179398,6 +179529,137 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["pdf-page-editing"],
     relatedTools: ["pdf-viewer", "pdf-page-organizer", "pdf-merger"],
+  },
+  "pdf-compatible-ai-viewer": {
+    slug: "pdf-compatible-ai-viewer",
+    category: "image",
+    icon: "file-pen-line",
+    tags: [
+      "ai",
+      "adobe illustrator",
+      "artboard",
+      "pdf compatible",
+      "vector",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ملفات AI المتوافقة مع PDF",
+        description:
+          "افتح ملفات Adobe Illustrator ‏(.ai) المحفوظة بتوافق PDF. عاين اللوحات الفنية، وتنقّل بينها، وكبّر العمل الفني دون رفع الملف.",
+      },
+      de: {
+        name: "Betrachter für PDF-kompatible AI-Dateien",
+        description:
+          "Öffne Adobe-Illustrator-Dateien (.ai), die mit PDF-Kompatibilität gespeichert wurden. Blättere durch die Zeichenflächen und vergrößere Details direkt im Browser, ohne die Datei hochzuladen.",
+      },
+      en: {
+        name: "PDF-Compatible AI Viewer",
+        description:
+          "Open Adobe Illustrator (.ai) files saved with PDF compatibility. Preview artboards, jump between pages, and zoom in without uploading your artwork.",
+      },
+      es: {
+        name: "Visor de archivos AI compatibles con PDF",
+        description:
+          "Abre archivos de Adobe Illustrator (.ai) guardados con compatibilidad PDF. Consulta las mesas de trabajo, salta de una a otra y amplía la ilustración sin subir el archivo.",
+      },
+      fr: {
+        name: "Visionneuse de fichiers AI compatibles PDF",
+        description:
+          "Ouvrez les fichiers Adobe Illustrator (.ai) enregistrés avec la compatibilité PDF. Parcourez les plans de travail et agrandissez l’illustration sans envoyer votre fichier.",
+      },
+      he: {
+        name: "מציג קובצי AI תואמי PDF",
+        description:
+          "פתחו קובצי Adobe Illustrator ‏(.ai) שנשמרו עם תאימות ל-PDF. הציגו את לוחות היצירה, עברו בין עמודים והגדילו את התצוגה בלי להעלות את הקובץ.",
+      },
+      hi: {
+        name: "PDF-संगत AI व्यूअर",
+        description:
+          "PDF संगतता के साथ सेव की गई Adobe Illustrator (.ai) फ़ाइलें खोलें। अपनी डिज़ाइन अपलोड किए बिना आर्टबोर्ड देखें, पेजों के बीच जाएँ और ज़ूम इन करें।",
+      },
+      id: {
+        name: "Penampil AI yang Kompatibel dengan PDF",
+        description:
+          "Buka file Adobe Illustrator (.ai) yang disimpan dengan kompatibilitas PDF. Lihat artboard, lompat ke halaman lain, dan perbesar desain tanpa mengunggahnya.",
+      },
+      it: {
+        name: "Visualizzatore di file AI compatibili con PDF",
+        description:
+          "Apri i file Adobe Illustrator (.ai) salvati con compatibilità PDF. Sfoglia le tavole da disegno e ingrandisci la grafica senza caricare il file online.",
+      },
+      ja: {
+        name: "PDF 互換 AI ビューアー",
+        description:
+          "PDF 互換で保存された Adobe Illustrator（.ai）ファイルを開きます。アートワークをアップロードせずに、アートボードのプレビュー、ページ移動、拡大表示ができます。",
+      },
+      ko: {
+        name: "PDF 호환 AI 뷰어",
+        description:
+          "PDF 호환으로 저장된 Adobe Illustrator (.ai) 파일을 엽니다. 아트워크를 업로드하지 않고 대지를 미리 보고 페이지를 이동하며 확대할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar AI Serasi PDF",
+        description:
+          "Buka fail Adobe Illustrator (.ai) yang disimpan dengan keserasian PDF. Pratonton artboard, lompat ke halaman lain dan zum masuk tanpa memuat naik karya anda.",
+      },
+      nl: {
+        name: "Viewer voor PDF-compatibele AI-bestanden",
+        description:
+          "Open Adobe Illustrator-bestanden (.ai) die met PDF-compatibiliteit zijn opgeslagen. Bekijk tekengebieden, spring naar een pagina en zoom in zonder je illustratie te uploaden.",
+      },
+      no: {
+        name: "Viser for PDF-kompatible AI-filer",
+        description:
+          "Åpne Adobe Illustrator-filer (.ai) som er lagret med PDF-kompatibilitet. Bla mellom tegnebrett og zoom inn på detaljer uten å laste opp illustrasjonen.",
+      },
+      pl: {
+        name: "Przeglądarka plików AI zgodnych z PDF",
+        description:
+          "Otwieraj pliki Adobe Illustrator (.ai) zapisane w trybie zgodności z PDF. Przeglądaj obszary robocze, przechodź między stronami i powiększaj widok bez przesyłania pliku na serwer.",
+      },
+      pt: {
+        name: "Visualizador de arquivos AI compatíveis com PDF",
+        description:
+          "Abra arquivos do Adobe Illustrator (.ai) salvos com a opção de compatibilidade com PDF ativada. Navegue pelas pranchetas e amplie a arte sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Просмотр PDF-совместимых файлов AI",
+        description:
+          "Открывайте файлы Adobe Illustrator (.ai), сохранённые с поддержкой PDF. Листайте монтажные области и меняйте масштаб прямо в браузере, без отправки файла на сервер.",
+      },
+      sv: {
+        name: "Visare för PDF-kompatibla AI-filer",
+        description:
+          "Öppna Adobe Illustrator-filer (.ai) som sparats med PDF-kompatibilitet. Bläddra mellan ritytor och zooma in utan att ladda upp illustrationen.",
+      },
+      th: {
+        name: "โปรแกรมดูไฟล์ AI ที่เข้ากันได้กับ PDF",
+        description:
+          "เปิดไฟล์ Adobe Illustrator (.ai) ที่บันทึกให้เข้ากันได้กับ PDF ดูตัวอย่างอาร์ตบอร์ด ข้ามไปยังหน้าที่ต้องการ และซูมดูงานออกแบบได้โดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "PDF Uyumlu AI Görüntüleyici",
+        description:
+          "PDF uyumlu olarak kaydedilmiş Adobe Illustrator (.ai) dosyalarını açın. Görselinizi yüklemeden çalışma yüzeylerini inceleyin, sayfalar arasında geçiş yapın ve yakınlaştırın.",
+      },
+      vi: {
+        name: "Trình xem AI tương thích PDF",
+        description:
+          "Mở tệp Adobe Illustrator (.ai) được lưu với tùy chọn tương thích PDF. Xem các bảng vẽ, chuyển trang và phóng to mà không cần tải thiết kế lên.",
+      },
+      "zh-CN": {
+        name: "PDF 兼容 AI 查看器",
+        description:
+          "打开以 PDF 兼容模式保存的 Adobe Illustrator (.ai) 文件。无需上传图稿，即可预览画板、切换页面和缩放查看。",
+      },
+      "zh-TW": {
+        name: "PDF 相容 AI 檢視器",
+        description:
+          "開啟以 PDF 相容模式儲存的 Adobe Illustrator (.ai) 檔案。無須上傳圖稿，即可預覽工作區域、切換頁面及縮放檢視。",
+      },
+    },
+    relatedTools: ["pdf-viewer", "svg-viewer"],
   },
   "pdf-compressor": {
     slug: "pdf-compressor",
