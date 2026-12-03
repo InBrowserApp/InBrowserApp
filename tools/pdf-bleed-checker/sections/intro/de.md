@@ -4,7 +4,7 @@
 
 ## Was die PDF-Seitenrahmen bedeuten
 
-Die **TrimBox** kennzeichnet den vorgesehenen Schnitt und legt das Endformat fest. Die **BleedBox** markiert die äußere Grenze des Beschnittbereichs. Die **MediaBox** umfasst die gesamte PDF-Seite; sie kann Schnittmarken und Platz außerhalb des Beschnitts enthalten. Die **CropBox** legt den Bereich fest, der normalerweise im PDF-Betrachter angezeigt wird. Fehlt die TrimBox oder BleedBox, verwendet das PDF standardmäßig die CropBox oder, falls auch diese fehlt, die MediaBox. Der Prüfer kennzeichnet diese Standardwerte, damit ausdrücklich exportierte Angaben erkennbar bleiben.
+Die **TrimBox** kennzeichnet den vorgesehenen Schnitt und legt das Endformat fest. Die **BleedBox** markiert die äußere Grenze des Beschnittbereichs. Die **MediaBox** umfasst die gesamte PDF-Seite und kann Schnittmarken und Platz außerhalb des Beschnitts enthalten. Die **CropBox** legt den Bereich fest, der normalerweise im PDF-Betrachter angezeigt wird. Fehlt die TrimBox oder BleedBox, verwendet das PDF standardmäßig die CropBox oder, falls auch diese fehlt, die MediaBox. Der Prüfer kennzeichnet diese Standardwerte, damit ausdrücklich exportierte Angaben erkennbar bleiben.
 
 ## Beschnitt an jeder Kante ablesen
 
