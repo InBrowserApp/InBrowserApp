@@ -46,6 +46,16 @@ function setup() {
     })
 }
 
+function deferred<T>() {
+  let resolve!: (value: T) => void
+  let reject!: (reason: Error) => void
+  const promise = new Promise<T>((resolvePromise, rejectPromise) => {
+    resolve = resolvePromise
+    reject = rejectPromise
+  })
+  return { promise, resolve, reject }
+}
+
 it("checks the file, lets the user keep a category, and downloads a clean copy", async () => {
   setup()()
   expect(screen.getByRole("status").textContent).toBe(messages.inspecting)
@@ -84,7 +94,7 @@ it("recovers from an unreadable file and an export failure, and can download as-
 
 it("ignores stale inspection and export completions after replacing a file", async () => {
   const pick = setup()
-  const first = Promise.withResolvers<Awaited<ReturnType<typeof inspectDocx>>>()
+  const first = deferred<Awaited<ReturnType<typeof inspectDocx>>>()
   inspect.mockReturnValueOnce(first.promise)
   pick()
   await waitFor(() => expect(inspect).toHaveBeenCalledTimes(1))
@@ -95,7 +105,7 @@ it("ignores stale inspection and export completions after replacing a file", asy
   )
   expect(checkbox(messages.comments).checked).toBe(true)
 
-  const pending = Promise.withResolvers<Blob>()
+  const pending = deferred<Blob>()
   clean.mockReturnValueOnce(pending.promise)
   fireEvent.click(button(messages.cleanCopy))
   const busy = button(messages.preparing)
@@ -111,14 +121,14 @@ it("ignores stale inspection and export completions after replacing a file", asy
 
 it("ignores stale inspection and export failures after replacing a file", async () => {
   const pick = setup()
-  const first = Promise.withResolvers<Awaited<ReturnType<typeof inspectDocx>>>()
+  const first = deferred<Awaited<ReturnType<typeof inspectDocx>>>()
   inspect.mockReturnValueOnce(first.promise)
   pick()
   await waitFor(() => expect(inspect).toHaveBeenCalledTimes(1))
   pick(new File([], "second.docx"))
   await screen.findByRole("group", { name: messages.inspection })
   await act(async () => first.reject(new Error("stale inspect")))
-  const pending = Promise.withResolvers<Blob>()
+  const pending = deferred<Blob>()
   clean.mockReturnValueOnce(pending.promise)
   fireEvent.click(button(messages.cleanCopy))
   pick(new File([], "third.docx"))
