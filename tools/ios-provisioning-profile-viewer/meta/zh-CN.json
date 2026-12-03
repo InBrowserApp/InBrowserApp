@@ -1,0 +1,4 @@
+{
+  "name": "iOS 预置描述文件查看器",
+  "description": "打开 .mobileprovision 文件，查看团队 ID、套装 ID、权限和到期日期。无需上传，即可在浏览器中查看描述文件。"
+}

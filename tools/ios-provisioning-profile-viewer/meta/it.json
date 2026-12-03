@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore di profili di provisioning iOS",
+  "description": "Apri un file .mobileprovision per controllare l’ID del team, l’ID del pacchetto, le autorizzazioni e la data di scadenza. Esamina il profilo nel browser senza caricarlo su un server."
+}

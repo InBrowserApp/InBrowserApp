@@ -1,0 +1,4 @@
+{
+  "name": "Visualizador de perfis de provisionamento do iOS",
+  "description": "Abra um arquivo .mobileprovision para conferir o ID da equipe, o ID do pacote, as permissões e a data de expiração. Consulte o perfil no navegador sem enviar o arquivo."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse de profils d’approvisionnement iOS",
+  "description": "Ouvre un fichier .mobileprovision pour vérifier l’identifiant d’équipe, l’identifiant de paquet, les droits et la date d’expiration. Consulte le profil dans ton navigateur sans l’envoyer à un serveur."
+}

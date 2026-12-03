@@ -44233,6 +44233,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "ios-provisioning-profile-viewer",
+    category: "developer",
+    icon: "signature",
+    tags: [
+      "ios",
+      "mobileprovision",
+      "provisioning profile",
+      "xcode",
+      "code signing",
+      "entitlements",
+      "bundle identifier",
+      "team id",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ملفات تعريف التزويد لنظام iOS",
+        description:
+          "افتح ملف .mobileprovision للتحقق من معرّف الفريق ومعرّف الحزمة والاستحقاقات وتاريخ انتهاء الصلاحية. افحص الملف في متصفحك من دون رفعه.",
+      },
+      de: {
+        name: "Betrachter für iOS-Bereitstellungsprofile",
+        description:
+          "Öffne eine .mobileprovision-Datei und prüfe Team-ID, Bundle-ID, Berechtigungen und Ablaufdatum. Das Profil bleibt in deinem Browser.",
+      },
+      en: {
+        name: "iOS Provisioning Profile Viewer",
+        description:
+          "Open a .mobileprovision file to check its Team ID, Bundle ID, entitlements, and expiration date. Inspect the profile in your browser without uploading it.",
+      },
+      es: {
+        name: "Visor de perfiles de aprovisionamiento de iOS",
+        description:
+          "Abre un archivo .mobileprovision y comprueba el ID de equipo, el ID de paquete, las autorizaciones y la fecha de caducidad. Consulta el perfil en tu navegador sin subirlo.",
+      },
+      fr: {
+        name: "Visionneuse de profils d’approvisionnement iOS",
+        description:
+          "Ouvre un fichier .mobileprovision pour vérifier l’identifiant d’équipe, l’identifiant de paquet, les droits et la date d’expiration. Consulte le profil dans ton navigateur sans l’envoyer à un serveur.",
+      },
+      he: {
+        name: "מציג פרופילי הקצאה ל‑iOS",
+        description:
+          "פתחו קובץ .mobileprovision כדי לבדוק את מזהה הצוות, מזהה החבילה, ההרשאות ותאריך התפוגה. אפשר לבדוק את הפרופיל בדפדפן בלי להעלות אותו.",
+      },
+      hi: {
+        name: "iOS प्रोविज़निंग प्रोफ़ाइल व्यूअर",
+        description:
+          ".mobileprovision फ़ाइल खोलकर Team ID, Bundle ID, एंटाइटलमेंट और समाप्ति की तारीख देखें। फ़ाइल अपलोड किए बिना अपने ब्राउज़र में प्रोफ़ाइल की जाँच करें।",
+      },
+      id: {
+        name: "Penampil Provisioning Profile iOS",
+        description:
+          "Buka file .mobileprovision untuk memeriksa Team ID, ID bundel (Bundle ID), hak akses (entitlement), dan tanggal kedaluwarsa. Lihat profil di browser tanpa mengunggahnya.",
+      },
+      it: {
+        name: "Visualizzatore di profili di provisioning iOS",
+        description:
+          "Apri un file .mobileprovision per controllare l’ID del team, l’ID del pacchetto, le autorizzazioni e la data di scadenza. Esamina il profilo nel browser senza caricarlo su un server.",
+      },
+      ja: {
+        name: "iOSプロビジョニングプロファイルビューアー",
+        description:
+          ".mobileprovisionファイルを開き、チームID、バンドルID、エンタイトルメント、有効期限を確認します。ファイルをアップロードせずにブラウザーで内容を確認できます。",
+      },
+      ko: {
+        name: "iOS 프로비저닝 프로파일 뷰어",
+        description:
+          ".mobileprovision 파일을 열어 팀 ID, 번들 ID, 권한 및 만료일을 확인하세요. 파일을 업로드하지 않고 브라우저에서 프로파일을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Profil Peruntukan iOS",
+        description:
+          "Buka fail .mobileprovision untuk menyemak Team ID, pengecam himpunan (Bundle ID), kelayakan akses (entitlement) dan tarikh tamat tempoh. Lihat profil dalam pelayar tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "Viewer voor iOS-voorzieningenprofielen",
+        description:
+          "Open een .mobileprovision-bestand en controleer de team-ID, bundel-ID, bevoegdheden en vervaldatum. Bekijk het profiel in je browser zonder het te uploaden.",
+      },
+      no: {
+        name: "Viser for iOS-klargjøringsprofiler",
+        description:
+          "Åpne en .mobileprovision-fil for å sjekke team-ID, pakke-ID, rettigheter og utløpsdato. Undersøk profilen i nettleseren uten å laste den opp.",
+      },
+      pl: {
+        name: "Przeglądarka profili aprowizacji iOS",
+        description:
+          "Otwórz plik .mobileprovision i sprawdź identyfikator zespołu, identyfikator pakietu, uprawnienia i datę wygaśnięcia. Przejrzyj profil w przeglądarce bez przesyłania go na serwer.",
+      },
+      pt: {
+        name: "Visualizador de perfis de provisionamento do iOS",
+        description:
+          "Abra um arquivo .mobileprovision para conferir o ID da equipe, o ID do pacote, as permissões e a data de expiração. Consulte o perfil no navegador sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Просмотр профилей подготовки iOS",
+        description:
+          "Откройте файл .mobileprovision, чтобы проверить идентификаторы Team ID и Bundle ID, разрешения и срок действия профиля. Файл открывается в браузере без загрузки на сервер.",
+      },
+      sv: {
+        name: "Visare för iOS-tillhandahållandeprofiler",
+        description:
+          "Öppna en .mobileprovision-fil för att kontrollera team-ID, paketidentifierare, behörigheter och utgångsdatum. Granska profilen i webbläsaren utan att ladda upp den.",
+      },
+      th: {
+        name: "โปรแกรมดูโปรไฟล์การจัดเตรียม iOS",
+        description:
+          "เปิดไฟล์ .mobileprovision เพื่อตรวจสอบ Team ID, ตัวระบุบันเดิล (Bundle ID), สิทธิ์ (entitlements) และวันหมดอายุ ดูโปรไฟล์ในเบราว์เซอร์ได้โดยไม่ต้องอัปโหลด",
+      },
+      tr: {
+        name: "iOS Sağlama Profili Görüntüleyici",
+        description:
+          "Team ID, Bundle ID, yetkiler ve sona erme tarihini kontrol etmek için bir .mobileprovision dosyası açın. Profili yüklemeden tarayıcınızda inceleyin.",
+      },
+      vi: {
+        name: "Trình xem hồ sơ cấp phép iOS",
+        description:
+          "Mở tệp .mobileprovision để kiểm tra Team ID, mã định danh gói (Bundle ID), các quyền (entitlement) và ngày hết hạn. Xem hồ sơ ngay trong trình duyệt mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "iOS 预置描述文件查看器",
+        description:
+          "打开 .mobileprovision 文件，查看团队 ID、套装 ID、权限和到期日期。无需上传，即可在浏览器中查看描述文件。",
+      },
+      "zh-TW": {
+        name: "iOS 佈建描述檔檢視器",
+        description:
+          "開啟 .mobileprovision 檔案，查看團隊 ID、套件組合 ID、授權和到期日期。無須上傳，即可在瀏覽器中檢視描述檔。",
+      },
+    },
+  },
+  {
     slug: "ip-cidr-normalizer",
     category: "network",
     icon: "network",

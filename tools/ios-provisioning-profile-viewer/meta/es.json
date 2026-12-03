@@ -1,0 +1,4 @@
+{
+  "name": "Visor de perfiles de aprovisionamiento de iOS",
+  "description": "Abre un archivo .mobileprovision y comprueba el ID de equipo, el ID de paquete, las autorizaciones y la fecha de caducidad. Consulta el perfil en tu navegador sin subirlo."
+}

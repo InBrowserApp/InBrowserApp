@@ -1,0 +1,4 @@
+{
+  "name": "iOS 佈建描述檔檢視器",
+  "description": "開啟 .mobileprovision 檔案，查看團隊 ID、套件組合 ID、授權和到期日期。無須上傳，即可在瀏覽器中檢視描述檔。"
+}

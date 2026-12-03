@@ -31650,6 +31650,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ios-provisioning-profile-viewer",
+    language: "ar",
+  },
+  {
+    slug: "ios-provisioning-profile-viewer",
+    language: "de",
+  },
+  {
+    slug: "ios-provisioning-profile-viewer",
+    language: "en",
+  },
+  {
+    slug: "ios-provisioning-profile-viewer",
+    language: "es",
+  },
+  {
+    slug: "ios-provisioning-profile-viewer",
+    language: "fr",
+  },
+  {
+    slug: "ios-provisioning-profile-viewer",
+    language: "he",
+  },
+  {
+    slug: "ios-provisioning-profile-viewer",
+    language: "hi",
+  },
+  {
+    slug: "ios-provisioning-profile-viewer",
+    language: "id",
+  },
+  {
+    slug: "ios-provisioning-profile-viewer",
+    language: "it",
+  },
+  {
+    slug: "ios-provisioning-profile-viewer",
+    language: "ja",
+  },
+  {
+    slug: "ios-provisioning-profile-viewer",
+    language: "ko",
+  },
+  {
+    slug: "ios-provisioning-profile-viewer",
+    language: "ms",
+  },
+  {
+    slug: "ios-provisioning-profile-viewer",
+    language: "nl",
+  },
+  {
+    slug: "ios-provisioning-profile-viewer",
+    language: "no",
+  },
+  {
+    slug: "ios-provisioning-profile-viewer",
+    language: "pl",
+  },
+  {
+    slug: "ios-provisioning-profile-viewer",
+    language: "pt",
+  },
+  {
+    slug: "ios-provisioning-profile-viewer",
+    language: "ru",
+  },
+  {
+    slug: "ios-provisioning-profile-viewer",
+    language: "sv",
+  },
+  {
+    slug: "ios-provisioning-profile-viewer",
+    language: "th",
+  },
+  {
+    slug: "ios-provisioning-profile-viewer",
+    language: "tr",
+  },
+  {
+    slug: "ios-provisioning-profile-viewer",
+    language: "vi",
+  },
+  {
+    slug: "ios-provisioning-profile-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "ios-provisioning-profile-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "ip-cidr-normalizer",
     language: "ar",
   },

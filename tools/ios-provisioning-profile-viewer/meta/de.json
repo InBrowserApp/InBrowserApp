@@ -1,0 +1,4 @@
+{
+  "name": "Betrachter für iOS-Bereitstellungsprofile",
+  "description": "Öffne eine .mobileprovision-Datei und prüfe Team-ID, Bundle-ID, Berechtigungen und Ablaufdatum. Das Profil bleibt in deinem Browser."
+}
