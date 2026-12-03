@@ -77,7 +77,7 @@ export default function Client({
     <div className="grid gap-5">
       <div className="grid gap-3">
         <FileDropPicker
-          name={input?.name ?? ""}
+          name={input?.records === undefined ? (input?.name ?? "") : m.records}
           compactName
           accept=".hex,.ihex,.ihx,.srec,.s19,.s28,.s37,.mot,.s,.txt"
           formats={m.formats}
@@ -105,7 +105,7 @@ export default function Client({
             variant="ghost"
             onClick={() => {
               setPasting(false)
-              inspect(example)
+              inspect(example, { name: "firmware.hex" })
             }}
           >
             {m.example}

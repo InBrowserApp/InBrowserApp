@@ -52,7 +52,7 @@ function RecordChecks({
           <li key={`${line}-${code}`}>
             {line > 0 && (
               <strong className="me-2 font-medium text-foreground">
-                {m.line.replace("{number}", numbers.format(line))}
+                {m.line.replace("{number}", numbers.format(line))}{" "}
               </strong>
             )}
             {m[code]}
@@ -277,7 +277,7 @@ export function FirmwareResults({
       new Intl.NumberFormat(lang, {
         style: "unit",
         unit: "byte",
-        unitDisplay: "short",
+        unitDisplay: "long",
       }),
     [lang]
   )
