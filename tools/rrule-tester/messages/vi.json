@@ -1,0 +1,30 @@
+{
+  "rule": "Quy tắc lặp lại",
+  "ruleHelp": "Dán một RRULE. Bạn có thể thêm dòng DTSTART của iCalendar.",
+  "start": "Ngày và giờ bắt đầu",
+  "zone": "Múi giờ xem trước",
+  "zoneHelp": "Các ngày không chỉ định múi giờ sẽ dùng múi giờ này.",
+  "monthExample": "Ví dụ cuối tháng",
+  "dstExample": "Ví dụ giờ mùa hè",
+  "show": "Hiện các lần lặp",
+  "clear": "Xóa",
+  "results": "Các lần lặp",
+  "row": "Lần lặp",
+  "offset": "Độ lệch UTC",
+  "ruleZone": "Múi giờ của quy tắc",
+  "empty": "Nhập quy tắc hoặc thử một ví dụ để xem trước các ngày.",
+  "none": "Quy tắc này không tạo ra ngày nào phù hợp.",
+  "missingStart": "Đặt ngày giờ bắt đầu hoặc thêm dòng DTSTART.",
+  "invalidZone": "Nhập múi giờ, chẳng hạn UTC hoặc America/New_York.",
+  "invalidRule": "Kiểm tra cú pháp RRULE và ngày bắt đầu. Dùng một quy tắc có giá trị FREQ.",
+  "copy": "Sao chép ngày",
+  "copied": "Đã sao chép",
+  "guide": {
+    "startTitle": "Cách kiểm tra quy tắc lặp lại iCalendar",
+    "start": "Dán RRULE, chẳng hạn FREQ=MONTHLY;COUNT=6, rồi đặt ngày giờ bắt đầu. Nếu đã có dòng DTSTART, hãy dán cùng quy tắc. Công cụ hiển thị tối đa 20 ngày phù hợp từ thời điểm bắt đầu đó. Công cụ giữ nguyên UTC và TZID khi chúng là một phần của DTSTART, đồng thời hiển thị kết quả có giờ theo múi giờ xem trước đã chọn.",
+    "endTitle": "COUNT và UNTIL ảnh hưởng đến lịch như thế nào?",
+    "end": "COUNT giới hạn số lần lặp. UNTIL bao gồm ngày hoặc giờ phù hợp cuối cùng tại mốc đó. Quy tắc hằng tháng bắt đầu vào ngày 31 sẽ bỏ qua các tháng không có ngày 31, nên các tháng đó không tính vào COUNT. Hãy thử ví dụ cuối tháng để xem các ngày kết quả.",
+    "dstTitle": "Điều gì xảy ra khi giờ mùa hè thay đổi?",
+    "dst": "Quy tắc lịch có thể giữ nguyên giờ địa phương trong khi độ lệch UTC thay đổi. Thời gian được tạo ra nằm trong khoảng giờ bị bỏ qua khi chuyển sang giờ mùa hè sẽ bị bỏ qua. Nếu một giờ địa phương xuất hiện hai lần vào mùa thu, lần xuất hiện trước sẽ được dùng. Hãy kiểm tra độ lệch UTC bên cạnh mỗi kết quả có giờ. Ngày của sự kiện cả ngày vẫn giữ nguyên ngày trên lịch."
+  }
+}

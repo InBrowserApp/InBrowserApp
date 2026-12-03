@@ -3113,6 +3113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rotating-shift-schedule-generator",
   },
   {
+    category: "time",
+    name: "RRULE 테스터",
+    slug: "rrule-tester",
+  },
+  {
     category: "document",
     name: "RTF → DOCX 변환기",
     slug: "rtf-to-docx-converter",

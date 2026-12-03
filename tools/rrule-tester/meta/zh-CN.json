@@ -1,0 +1,4 @@
+{
+  "name": "RRULE 测试器",
+  "description": "在浏览器中测试 iCalendar RRULE。预览所选时区中的后续日期和 UTC 偏移，检查月末、年末和夏令时的情况。"
+}

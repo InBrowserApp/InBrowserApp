@@ -1,0 +1,4 @@
+{
+  "name": "RRULE Test Aracı",
+  "description": "Tarayıcınızda bir iCalendar RRULE kuralını test edin. Seçtiğiniz saat diliminde sonraki tarihleri ve UTC farklarını önizleyin; ay sonlarını, yıl geçişlerini ve yaz saati uygulamasını kontrol edin."
+}

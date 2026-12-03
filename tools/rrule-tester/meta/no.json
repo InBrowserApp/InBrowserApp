@@ -1,0 +1,4 @@
+{
+  "name": "RRULE-tester",
+  "description": "Test en iCalendar-RRULE i nettleseren. Forhåndsvis kommende datoer og UTC-forskyvninger i en valgt tidssone, og kontroller månedsslutt, årsskifter og sommertid."
+}

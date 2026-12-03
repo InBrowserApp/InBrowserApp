@@ -1,0 +1,30 @@
+{
+  "rule": "重複規則",
+  "ruleHelp": "貼上一條 RRULE，可包含 iCalendar DTSTART 行。",
+  "start": "開始日期和時間",
+  "zone": "預覽時區",
+  "zoneHelp": "未明確指定時區的日期會使用此時區。",
+  "monthExample": "月底範例",
+  "dstExample": "日光節約時間範例",
+  "show": "顯示發生時間",
+  "clear": "清除",
+  "results": "發生時間",
+  "row": "發生時間",
+  "offset": "UTC 時差",
+  "ruleZone": "規則時區",
+  "empty": "輸入規則或試用範例，預覽對應日期。",
+  "none": "此規則未產生符合的日期。",
+  "missingStart": "請設定開始日期和時間，或加入 DTSTART 行。",
+  "invalidZone": "請輸入時區，例如 UTC 或 America/New_York。",
+  "invalidRule": "請檢查 RRULE 語法及開始日期，使用一條包含 FREQ 值的規則。",
+  "copy": "複製日期",
+  "copied": "已複製",
+  "guide": {
+    "startTitle": "如何測試 iCalendar 重複規則",
+    "start": "貼上一條 RRULE，例如 FREQ=MONTHLY;COUNT=6，然後設定開始日期和時間。如果已有 DTSTART 行，可將它與規則一起貼上。測試器從該起點顯示最多 20 個符合的日期。DTSTART 包含 UTC 或 TZID 時，測試器會保留它們，並以選取的預覽時區顯示含時間的結果。",
+    "endTitle": "COUNT 和 UNTIL 如何影響排程？",
+    "end": "COUNT 限制發生次數。UNTIL 包含該邊界上最後一個符合的日期或時間。從 31 日開始的每月規則會跳過沒有 31 日的月份，這些月份不計入 COUNT。試用月底範例即可查看產生的日期。",
+    "dstTitle": "日光節約時間切換時會發生什麼事？",
+    "dst": "日曆規則可以維持相同的當地時間，同時 UTC 時差發生變化。春季時鐘快轉時不存在的時間會被跳過。如果秋季同一個當地時間出現兩次，則使用較早的那次。請查看每個含時間的結果旁的 UTC 時差。全天日期會保留原本的日曆日期。"
+  }
+}

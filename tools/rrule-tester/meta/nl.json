@@ -1,0 +1,4 @@
+{
+  "name": "RRULE-tester",
+  "description": "Test een iCalendar-RRULE in je browser. Bekijk de volgende datums en UTC-verschuivingen in een gekozen tijdzone en controleer maand- en jaarovergangen en zomertijd."
+}

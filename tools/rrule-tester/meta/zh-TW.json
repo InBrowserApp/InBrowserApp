@@ -1,0 +1,4 @@
+{
+  "name": "RRULE 測試器",
+  "description": "在瀏覽器中測試 iCalendar RRULE。預覽所選時區的後續日期與 UTC 時差，並檢查月底、跨年和日光節約時間的情況。"
+}

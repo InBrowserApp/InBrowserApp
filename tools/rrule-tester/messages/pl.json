@@ -1,0 +1,30 @@
+{
+  "rule": "Reguła powtarzania",
+  "ruleHelp": "Wklej jedną regułę RRULE. Możesz dołączyć wiersz DTSTART w formacie iCalendar.",
+  "start": "Data i godzina rozpoczęcia",
+  "zone": "Strefa czasowa podglądu",
+  "zoneHelp": "Daty bez jawnie określonej strefy czasowej używają tej strefy.",
+  "monthExample": "Przykład końca miesiąca",
+  "dstExample": "Przykład zmiany czasu",
+  "show": "Pokaż wystąpienia",
+  "clear": "Wyczyść",
+  "results": "Wystąpienia",
+  "row": "Wystąpienie",
+  "offset": "Przesunięcie UTC",
+  "ruleZone": "Strefa czasowa reguły",
+  "empty": "Wprowadź regułę lub wypróbuj przykład, aby zobaczyć daty.",
+  "none": "Ta reguła nie wygenerowała żadnych pasujących dat.",
+  "missingStart": "Ustaw datę i godzinę rozpoczęcia lub dołącz wiersz DTSTART.",
+  "invalidZone": "Wprowadź strefę czasową, np. UTC lub America/New_York.",
+  "invalidRule": "Sprawdź składnię RRULE i datę rozpoczęcia. Użyj jednej reguły z wartością FREQ.",
+  "copy": "Kopiuj daty",
+  "copied": "Skopiowano",
+  "guide": {
+    "startTitle": "Jak przetestować regułę powtarzania iCalendar",
+    "start": "Wklej regułę RRULE, np. FREQ=MONTHLY;COUNT=6, a następnie ustaw datę i godzinę rozpoczęcia. Jeśli masz już wiersz DTSTART, wklej go razem z regułą. Tester wyświetla do 20 pasujących dat od tego momentu. Zachowuje UTC i TZID, gdy są częścią DTSTART, i wyświetla wyniki z godziną w wybranej strefie czasowej podglądu.",
+    "endTitle": "Jak COUNT i UNTIL wpływają na harmonogram?",
+    "end": "COUNT ogranicza liczbę wystąpień. UNTIL uwzględnia ostatnią pasującą datę lub godzinę na tej granicy. Reguła miesięczna rozpoczynająca się 31. dnia pomija miesiące bez 31. dnia, więc nie są one wliczane do COUNT. Wypróbuj przykład końca miesiąca, aby zobaczyć wynikowe daty.",
+    "dstTitle": "Co się dzieje przy zmianie czasu?",
+    "dst": "Reguły kalendarza mogą zachować tę samą godzinę lokalną mimo zmiany przesunięcia UTC. Wygenerowana godzina przypadająca w pominiętym przedziale przy wiosennej zmianie czasu jest pomijana. Jeśli jesienią godzina lokalna występuje dwukrotnie, używane jest wcześniejsze wystąpienie. Sprawdź przesunięcie UTC przy każdym wyniku z godziną. Daty całodniowe zachowują swój dzień kalendarzowy."
+  }
+}

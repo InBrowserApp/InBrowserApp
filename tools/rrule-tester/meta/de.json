@@ -1,0 +1,4 @@
+{
+  "name": "RRULE-Tester",
+  "description": "Teste eine iCalendar-RRULE im Browser. Zeige die nächsten Termine und UTC-Abweichungen in einer gewählten Zeitzone an und prüfe Monatsenden, Jahreswechsel und Sommerzeit."
+}

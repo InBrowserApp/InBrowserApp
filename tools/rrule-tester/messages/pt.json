@@ -1,0 +1,30 @@
+{
+  "rule": "Regra de recorrência",
+  "ruleHelp": "Cole uma RRULE. Você pode incluir uma linha DTSTART do iCalendar.",
+  "start": "Data e hora de início",
+  "zone": "Fuso horário da prévia",
+  "zoneHelp": "Datas sem fuso horário explícito usam este fuso.",
+  "monthExample": "Exemplo de fim de mês",
+  "dstExample": "Exemplo de horário de verão",
+  "show": "Mostrar ocorrências",
+  "clear": "Limpar",
+  "results": "Ocorrências",
+  "row": "Ocorrência",
+  "offset": "Deslocamento UTC",
+  "ruleZone": "Fuso horário da regra",
+  "empty": "Insira uma regra ou experimente um exemplo para visualizar as datas.",
+  "none": "Esta regra não produziu datas correspondentes.",
+  "missingStart": "Defina a data e a hora de início ou inclua uma linha DTSTART.",
+  "invalidZone": "Informe um fuso horário, como UTC ou America/New_York.",
+  "invalidRule": "Verifique a sintaxe da RRULE e a data de início. Use uma regra com um valor FREQ.",
+  "copy": "Copiar datas",
+  "copied": "Copiado",
+  "guide": {
+    "startTitle": "Como testar uma regra de recorrência do iCalendar",
+    "start": "Cole uma RRULE, como FREQ=MONTHLY;COUNT=6, e defina a data e a hora de início. Se você já tiver uma linha DTSTART, cole-a junto com a regra. O testador mostra até 20 datas correspondentes a partir desse início. Ele preserva UTC e TZID quando fazem parte de DTSTART e exibe resultados com horário no fuso escolhido para a prévia.",
+    "endTitle": "Como COUNT e UNTIL afetam a programação?",
+    "end": "COUNT limita o número de ocorrências. UNTIL inclui a última data ou hora correspondente nesse limite. Uma regra mensal que começa no dia 31 ignora os meses sem esse dia, portanto esses meses não contam para COUNT. Experimente o exemplo de fim de mês para ver as datas resultantes.",
+    "dstTitle": "O que acontece quando muda o horário de verão?",
+    "dst": "As regras de calendário podem manter a mesma hora local enquanto o deslocamento UTC muda. Um horário gerado no intervalo que deixa de existir ao adiantar os relógios na primavera é ignorado. Se uma hora local ocorrer duas vezes no outono, será usada a primeira ocorrência. Confira o deslocamento UTC ao lado de cada resultado com horário. Datas de eventos de dia inteiro mantêm seu dia no calendário."
+  }
+}

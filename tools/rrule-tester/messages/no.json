@@ -1,0 +1,30 @@
+{
+  "rule": "Gjentakelsesregel",
+  "ruleHelp": "Lim inn én RRULE. Du kan ta med en DTSTART-linje fra iCalendar.",
+  "start": "Startdato og -klokkeslett",
+  "zone": "Tidssone for forhåndsvisning",
+  "zoneHelp": "Datoer uten en uttrykkelig angitt tidssone bruker denne tidssonen.",
+  "monthExample": "Eksempel med månedsslutt",
+  "dstExample": "Eksempel med sommertid",
+  "show": "Vis forekomster",
+  "clear": "Tøm",
+  "results": "Forekomster",
+  "row": "Forekomst",
+  "offset": "UTC-forskyvning",
+  "ruleZone": "Regelens tidssone",
+  "empty": "Skriv inn en regel eller prøv et eksempel for å forhåndsvise datoene.",
+  "none": "Denne regelen ga ingen datoer som samsvarer.",
+  "missingStart": "Angi startdato og -klokkeslett eller ta med en DTSTART-linje.",
+  "invalidZone": "Angi en tidssone, for eksempel UTC eller America/New_York.",
+  "invalidRule": "Kontroller RRULE-syntaksen og startdatoen. Bruk én regel med en FREQ-verdi.",
+  "copy": "Kopier datoer",
+  "copied": "Kopiert",
+  "guide": {
+    "startTitle": "Slik tester du en gjentakelsesregel i iCalendar",
+    "start": "Lim inn en RRULE, for eksempel FREQ=MONTHLY;COUNT=6, og angi deretter startdato og -klokkeslett. Hvis du allerede har en DTSTART-linje, limer du den inn sammen med regelen. Testeren viser opptil 20 samsvarende datoer fra starttidspunktet. Den beholder UTC og TZID når de er en del av DTSTART, og viser resultater med klokkeslett i den valgte tidssonen for forhåndsvisning.",
+    "endTitle": "Hvordan påvirker COUNT og UNTIL tidsplanen?",
+    "end": "COUNT begrenser antall forekomster. UNTIL inkluderer siste samsvarende dato eller klokkeslett ved denne grensen. En månedlig regel som starter den 31., hopper over måneder uten en 31. dag, slik at disse månedene ikke teller med i COUNT. Prøv eksemplet med månedsslutt for å se datoene som blir resultatet.",
+    "dstTitle": "Hva skjer ved overgang til og fra sommertid?",
+    "dst": "Kalenderregler kan beholde samme lokale klokkeslett selv om UTC-forskyvningen endres. Et generert klokkeslett som faller i intervallet som hoppes over når klokken stilles frem om våren, utelates. Hvis et lokalt klokkeslett forekommer to ganger om høsten, brukes den første forekomsten. Kontroller UTC-forskyvningen ved hvert resultat med klokkeslett. Heldagsdatoer beholder kalenderdagen sin."
+  }
+}

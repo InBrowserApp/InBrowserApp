@@ -1,0 +1,30 @@
+{
+  "rule": "Recurrence rule",
+  "ruleHelp": "Paste one RRULE. You can include an iCalendar DTSTART line.",
+  "start": "Start date and time",
+  "zone": "Preview time zone",
+  "zoneHelp": "Dates without an explicit time zone use this zone.",
+  "monthExample": "Month-end example",
+  "dstExample": "Daylight-saving example",
+  "show": "Show occurrences",
+  "clear": "Clear",
+  "results": "Occurrences",
+  "row": "Occurrence",
+  "offset": "UTC offset",
+  "ruleZone": "Rule time zone",
+  "empty": "Enter a rule or try an example to preview its dates.",
+  "none": "This rule produced no matching dates.",
+  "missingStart": "Set a start date and time or include a DTSTART line.",
+  "invalidZone": "Enter a time zone such as UTC or America/New_York.",
+  "invalidRule": "Check the RRULE syntax and start date. Use one rule with a FREQ value.",
+  "copy": "Copy dates",
+  "copied": "Copied",
+  "guide": {
+    "startTitle": "How to test an iCalendar recurrence rule",
+    "start": "Paste an RRULE such as FREQ=MONTHLY;COUNT=6, then set the start date and time. If you already have a DTSTART line, paste it with the rule. The tester shows up to 20 matching dates from that start. It preserves UTC and TZID when they are part of DTSTART, and displays timed results in the selected preview time zone.",
+    "endTitle": "How do COUNT and UNTIL affect the schedule?",
+    "end": "COUNT limits the number of occurrences. UNTIL includes the last matching date or time at that boundary. A monthly rule starting on the 31st skips months without a 31st, so those months do not consume COUNT. Try the month-end example to see the resulting dates.",
+    "dstTitle": "What happens when daylight saving time changes?",
+    "dst": "Calendar rules can keep the same local clock time while the UTC offset changes. A generated time in a spring-forward gap is skipped. If a local clock time occurs twice in autumn, the earlier occurrence is used. Check the UTC offset alongside each timed result. All-day dates keep their calendar day."
+  }
+}

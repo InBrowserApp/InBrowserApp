@@ -1,0 +1,4 @@
+{
+  "name": "Testeur de RRULE",
+  "description": "Teste une RRULE iCalendar dans ton navigateur. Prévisualise les prochaines dates et leurs décalages UTC dans le fuseau horaire choisi, et vérifie les fins de mois, les changements d’année et d’heure."
+}

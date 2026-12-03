@@ -1,0 +1,30 @@
+{
+  "rule": "Yineleme kuralı",
+  "ruleHelp": "Bir RRULE yapıştırın. Bir iCalendar DTSTART satırı da ekleyebilirsiniz.",
+  "start": "Başlangıç tarihi ve saati",
+  "zone": "Önizleme saat dilimi",
+  "zoneHelp": "Açıkça saat dilimi belirtilmeyen tarihler bu saat dilimini kullanır.",
+  "monthExample": "Ay sonu örneği",
+  "dstExample": "Yaz saati örneği",
+  "show": "Oluşumları göster",
+  "clear": "Temizle",
+  "results": "Oluşumlar",
+  "row": "Oluşum",
+  "offset": "UTC farkı",
+  "ruleZone": "Kuralın saat dilimi",
+  "empty": "Tarihleri önizlemek için bir kural girin veya bir örnek deneyin.",
+  "none": "Bu kural eşleşen bir tarih üretmedi.",
+  "missingStart": "Başlangıç tarihi ve saati belirleyin veya bir DTSTART satırı ekleyin.",
+  "invalidZone": "UTC veya America/New_York gibi bir saat dilimi girin.",
+  "invalidRule": "RRULE söz dizimini ve başlangıç tarihini kontrol edin. FREQ değeri içeren tek bir kural kullanın.",
+  "copy": "Tarihleri kopyala",
+  "copied": "Kopyalandı",
+  "guide": {
+    "startTitle": "iCalendar yineleme kuralı nasıl test edilir?",
+    "start": "FREQ=MONTHLY;COUNT=6 gibi bir RRULE yapıştırın, ardından başlangıç tarihini ve saatini belirleyin. Zaten bir DTSTART satırınız varsa kuralla birlikte yapıştırın. Test aracı, başlangıçtan itibaren eşleşen en fazla 20 tarihi gösterir. DTSTART içinde UTC ve TZID varsa bunları korur ve saat içeren sonuçları seçilen önizleme saat diliminde gösterir.",
+    "endTitle": "COUNT ve UNTIL takvimi nasıl etkiler?",
+    "end": "COUNT oluşum sayısını sınırlar. UNTIL, bu sınırdaki son eşleşen tarih veya saati de kapsar. Ayın 31’inde başlayan aylık bir kural, 31 çekmeyen ayları atlar; bu nedenle bu aylar COUNT sayısına dahil edilmez. Oluşan tarihleri görmek için ay sonu örneğini deneyin.",
+    "dstTitle": "Yaz saati uygulaması değiştiğinde ne olur?",
+    "dst": "Takvim kuralları, UTC farkı değişirken yerel saat değerini aynı tutabilir. Saatler ilkbaharda ileri alındığında atlanan zaman aralığına denk gelen bir oluşum atlanır. Yerel bir saat sonbaharda iki kez yaşanırsa önceki oluşum kullanılır. Saat içeren her sonucun yanındaki UTC farkını kontrol edin. Tüm gün süren tarihler takvim gününü korur."
+  }
+}

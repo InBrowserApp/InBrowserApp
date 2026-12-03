@@ -1,0 +1,30 @@
+{
+  "rule": "重复规则",
+  "ruleHelp": "粘贴一条 RRULE，可以包含 iCalendar DTSTART 行。",
+  "start": "开始日期和时间",
+  "zone": "预览时区",
+  "zoneHelp": "未明确指定时区的日期使用此时区。",
+  "monthExample": "月末示例",
+  "dstExample": "夏令时示例",
+  "show": "显示发生时间",
+  "clear": "清空",
+  "results": "发生时间",
+  "row": "发生时间",
+  "offset": "UTC 偏移",
+  "ruleZone": "规则时区",
+  "empty": "输入规则或试用示例，预览对应日期。",
+  "none": "此规则没有生成匹配的日期。",
+  "missingStart": "请设置开始日期和时间，或加入 DTSTART 行。",
+  "invalidZone": "请输入时区，例如 UTC 或 America/New_York。",
+  "invalidRule": "请检查 RRULE 语法和开始日期，使用一条包含 FREQ 值的规则。",
+  "copy": "复制日期",
+  "copied": "已复制",
+  "guide": {
+    "startTitle": "如何测试 iCalendar 重复规则",
+    "start": "粘贴一条 RRULE，例如 FREQ=MONTHLY;COUNT=6，然后设置开始日期和时间。如果已有 DTSTART 行，可将它与规则一起粘贴。测试器从该起点显示最多 20 个匹配日期。DTSTART 中包含 UTC 或 TZID 时，测试器会保留它们，并在所选预览时区中显示带时间的结果。",
+    "endTitle": "COUNT 和 UNTIL 如何影响日程？",
+    "end": "COUNT 限制发生次数。UNTIL 包含该边界上最后一个匹配的日期或时间。从 31 日开始的每月规则会跳过没有 31 日的月份，这些月份不计入 COUNT。试用月末示例即可查看生成的日期。",
+    "dstTitle": "夏令时切换时会发生什么？",
+    "dst": "日历规则可以保持相同的本地时间，同时 UTC 偏移发生变化。春季时钟前拨时不存在的时间会被跳过。如果秋季同一本地时间出现两次，则使用较早的那次。请查看每个带时间的结果旁的 UTC 偏移。全天日期保持原日历日期。"
+  }
+}

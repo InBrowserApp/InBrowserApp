@@ -1,0 +1,30 @@
+{
+  "rule": "Aturan pengulangan",
+  "ruleHelp": "Tempel satu RRULE. Anda dapat menyertakan baris DTSTART iCalendar.",
+  "start": "Tanggal dan waktu mulai",
+  "zone": "Zona waktu pratinjau",
+  "zoneHelp": "Tanggal tanpa zona waktu yang ditentukan menggunakan zona ini.",
+  "monthExample": "Contoh akhir bulan",
+  "dstExample": "Contoh waktu musim panas",
+  "show": "Tampilkan kejadian",
+  "clear": "Hapus",
+  "results": "Kejadian",
+  "row": "Kejadian",
+  "offset": "Offset UTC",
+  "ruleZone": "Zona waktu aturan",
+  "empty": "Masukkan aturan atau coba contoh untuk melihat pratinjau tanggalnya.",
+  "none": "Aturan ini tidak menghasilkan tanggal yang cocok.",
+  "missingStart": "Tentukan tanggal dan waktu mulai atau sertakan baris DTSTART.",
+  "invalidZone": "Masukkan zona waktu seperti UTC atau America/New_York.",
+  "invalidRule": "Periksa sintaks RRULE dan tanggal mulai. Gunakan satu aturan dengan nilai FREQ.",
+  "copy": "Salin tanggal",
+  "copied": "Disalin",
+  "guide": {
+    "startTitle": "Cara menguji aturan pengulangan iCalendar",
+    "start": "Tempel RRULE seperti FREQ=MONTHLY;COUNT=6, lalu tentukan tanggal dan waktu mulai. Jika sudah memiliki baris DTSTART, tempel bersama aturannya. Penguji menampilkan hingga 20 tanggal yang cocok sejak waktu mulai tersebut. UTC dan TZID dipertahankan jika merupakan bagian dari DTSTART, dan hasil yang memiliki waktu ditampilkan dalam zona waktu pratinjau yang dipilih.",
+    "endTitle": "Bagaimana COUNT dan UNTIL memengaruhi jadwal?",
+    "end": "COUNT membatasi jumlah kejadian. UNTIL mencakup tanggal atau waktu terakhir yang cocok pada batas tersebut. Aturan bulanan yang dimulai pada tanggal 31 melewati bulan yang tidak memiliki tanggal 31, sehingga bulan tersebut tidak dihitung dalam COUNT. Coba contoh akhir bulan untuk melihat tanggal yang dihasilkan.",
+    "dstTitle": "Apa yang terjadi saat waktu musim panas berubah?",
+    "dst": "Aturan kalender dapat mempertahankan waktu lokal yang sama saat offset UTC berubah. Waktu yang dihasilkan dalam rentang waktu yang dilewati saat jam dimajukan pada musim semi akan dilewati. Jika waktu lokal terjadi dua kali pada musim gugur, kejadian yang lebih awal digunakan. Periksa offset UTC di samping setiap hasil yang memiliki waktu. Tanggal acara sepanjang hari tetap pada hari kalendernya."
+  }
+}

@@ -629,6 +629,7 @@
     "@tool/room-mode-calculator": "workspace:*",
     "@tool/rot-cipher": "workspace:*",
     "@tool/rotating-shift-schedule-generator": "workspace:*",
+    "@tool/rrule-tester": "workspace:*",
     "@tool/rtf-to-docx-converter": "workspace:*",
     "@tool/rtf-to-pdf-converter": "workspace:*",
     "@tool/rtf-viewer": "workspace:*",

@@ -777,6 +777,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "rot-cipher": () => import("@tool/rot-cipher/page"),
   "rotating-shift-schedule-generator": () =>
     import("@tool/rotating-shift-schedule-generator/page"),
+  "rrule-tester": () => import("@tool/rrule-tester/page"),
   "rtf-to-docx-converter": () => import("@tool/rtf-to-docx-converter/page"),
   "rtf-to-pdf-converter": () => import("@tool/rtf-to-pdf-converter/page"),
   "rtf-viewer": () => import("@tool/rtf-viewer/page"),

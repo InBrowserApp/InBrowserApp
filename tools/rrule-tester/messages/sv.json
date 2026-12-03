@@ -1,0 +1,30 @@
+{
+  "rule": "Upprepningsregel",
+  "ruleHelp": "Klistra in en RRULE. Du kan inkludera en DTSTART-rad från iCalendar.",
+  "start": "Startdatum och tid",
+  "zone": "Tidszon för förhandsgranskning",
+  "zoneHelp": "Datum utan uttrycklig tidszon använder denna tidszon.",
+  "monthExample": "Exempel med månadsslut",
+  "dstExample": "Exempel med sommartid",
+  "show": "Visa förekomster",
+  "clear": "Rensa",
+  "results": "Förekomster",
+  "row": "Förekomst",
+  "offset": "UTC-förskjutning",
+  "ruleZone": "Regelns tidszon",
+  "empty": "Ange en regel eller prova ett exempel för att förhandsgranska datumen.",
+  "none": "Regeln gav inga matchande datum.",
+  "missingStart": "Ange startdatum och tid eller inkludera en DTSTART-rad.",
+  "invalidZone": "Ange en tidszon, till exempel UTC eller America/New_York.",
+  "invalidRule": "Kontrollera RRULE-syntaxen och startdatumet. Använd en regel med ett FREQ-värde.",
+  "copy": "Kopiera datum",
+  "copied": "Kopierat",
+  "guide": {
+    "startTitle": "Så testar du en upprepningsregel i iCalendar",
+    "start": "Klistra in en RRULE, till exempel FREQ=MONTHLY;COUNT=6, och ange sedan startdatum och tid. Om du redan har en DTSTART-rad, klistra in den tillsammans med regeln. Testaren visar upp till 20 matchande datum från startpunkten. Den bevarar UTC och TZID när de ingår i DTSTART och visar resultat med klockslag i den valda tidszonen för förhandsgranskning.",
+    "endTitle": "Hur påverkar COUNT och UNTIL schemat?",
+    "end": "COUNT begränsar antalet förekomster. UNTIL inkluderar det sista matchande datumet eller klockslaget vid den gränsen. En månadsregel som börjar den 31:a hoppar över månader utan en 31:a, så de månaderna räknas inte med i COUNT. Prova exemplet med månadsslut för att se datumen.",
+    "dstTitle": "Vad händer när sommartiden ändras?",
+    "dst": "Kalenderregler kan behålla samma lokala klockslag medan UTC-förskjutningen ändras. En genererad tid som hamnar i det överhoppade tidsintervallet vid övergången till sommartid utelämnas. Om ett lokalt klockslag förekommer två gånger på hösten används den tidigare förekomsten. Kontrollera UTC-förskjutningen för varje resultat med klockslag. Heldagsdatum behåller sin kalenderdag."
+  }
+}
