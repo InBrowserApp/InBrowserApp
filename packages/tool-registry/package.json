@@ -545,6 +545,7 @@
     "@tool/printer-test-page-generator": "workspace:*",
     "@tool/probability-distribution-calculator": "workspace:*",
     "@tool/protect-pdf": "workspace:*",
+    "@tool/psd-viewer": "workspace:*",
     "@tool/pst-viewer": "workspace:*",
     "@tool/px-rem-em-converter": "workspace:*",
     "@tool/qr-code-generator": "workspace:*",

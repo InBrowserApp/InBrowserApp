@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Ouvrir un PSD",
+  "changeFile": "Ouvrir un autre PSD",
+  "dropHint": "Ou déposez un fichier Photoshop ici",
+  "reading": "Ouverture du PSD…",
+  "invalid": "Impossible d’ouvrir ce fichier au format PSD. Essayez un fichier .psd de Photoshop ou enregistrez une nouvelle copie depuis votre éditeur.",
+  "layers": "Calques",
+  "design": "Création complète",
+  "untitled": "Calque sans nom",
+  "hidden": "Masqué",
+  "noPixels": "Aucun pixel exportable",
+  "noLayers": "Ce PSD ne contient aucun calque distinct.",
+  "noComposite": "Ce PSD ne contient pas d’aperçu lisible de la création complète.",
+  "previewing": "Chargement de l’aperçu…",
+  "previewFailed": "Impossible de charger cet aperçu. Vous pouvez ouvrir un autre calque.",
+  "downloadPng": "Télécharger le PNG",
+  "downloadLayer": "Télécharger {name} en PNG",
+  "downloadZip": "Télécharger les calques en ZIP",
+  "exporting": "Préparation du téléchargement…",
+  "exportFailed": "Impossible de préparer le téléchargement. Réessayez ou exportez un seul calque."
+}

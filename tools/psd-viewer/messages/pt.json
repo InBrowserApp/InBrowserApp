@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Abrir PSD",
+  "changeFile": "Abrir outro PSD",
+  "dropHint": "Ou arraste um arquivo do Photoshop para cá",
+  "reading": "Abrindo o PSD…",
+  "invalid": "Não foi possível abrir este arquivo como PSD. Tente um arquivo .psd do Photoshop ou salve uma nova cópia no seu editor.",
+  "layers": "Camadas",
+  "design": "Arte completa",
+  "untitled": "Camada sem nome",
+  "hidden": "Oculta",
+  "noPixels": "Sem pixels exportáveis",
+  "noLayers": "Este PSD não tem camadas separadas.",
+  "noComposite": "Este PSD não tem uma prévia legível da arte completa.",
+  "previewing": "Carregando prévia…",
+  "previewFailed": "Não foi possível carregar esta prévia. Você pode abrir outra camada.",
+  "downloadPng": "Baixar PNG",
+  "downloadLayer": "Baixar {name} como PNG",
+  "downloadZip": "Baixar camadas em ZIP",
+  "exporting": "Preparando o download…",
+  "exportFailed": "Não foi possível preparar o download. Tente novamente ou exporte uma única camada."
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Otwórz plik PSD",
+  "changeFile": "Otwórz inny plik PSD",
+  "dropHint": "Możesz też upuścić tutaj plik programu Photoshop",
+  "reading": "Otwieranie pliku PSD…",
+  "invalid": "Nie udało się otworzyć tego pliku jako PSD. Wybierz plik .psd programu Photoshop lub zapisz nową kopię w edytorze.",
+  "layers": "Warstwy",
+  "design": "Cały projekt",
+  "untitled": "Warstwa bez nazwy",
+  "hidden": "Ukryta",
+  "noPixels": "Brak pikseli do wyeksportowania",
+  "noLayers": "Ten plik PSD nie zawiera osobnych warstw.",
+  "noComposite": "Ten plik PSD nie zawiera czytelnego podglądu całego projektu.",
+  "previewing": "Wczytywanie podglądu…",
+  "previewFailed": "Nie udało się wczytać tego podglądu. Możesz otworzyć inną warstwę.",
+  "downloadPng": "Pobierz PNG",
+  "downloadLayer": "Pobierz {name} jako PNG",
+  "downloadZip": "Pobierz warstwy jako ZIP",
+  "exporting": "Przygotowywanie pliku do pobrania…",
+  "exportFailed": "Nie udało się utworzyć pliku do pobrania. Spróbuj ponownie lub wyeksportuj pojedynczą warstwę."
+}
