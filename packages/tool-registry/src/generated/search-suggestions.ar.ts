@@ -98,6 +98,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ai-image-upscaler",
   },
   {
+    category: "developer",
+    name: "استعادة تتبّع مكدس Android باستخدام R8",
+    slug: "android-r8-retrace",
+  },
+  {
     category: "image",
     name: "محوّل AVIF المتحرك",
     slug: "animated-avif-converter",

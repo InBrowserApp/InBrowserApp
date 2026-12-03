@@ -1,0 +1,23 @@
+{
+  "chooseMapping": "Open mapping file",
+  "changeMapping": "Change mapping file",
+  "dropHint": "or drop a file here",
+  "privacy": "Your stack trace and mapping stay in this browser.",
+  "example": "Try an example",
+  "input": "Obfuscated stack trace",
+  "placeholder": "Paste an Android stack trace",
+  "retrace": "Retrace stack trace",
+  "working": "Retracing stack trace…",
+  "output": "Retraced stack trace",
+  "copy": "Copy stack trace",
+  "copied": "Copied",
+  "failed": "Could not read this mapping file. Use the UTF-8 mapping.txt from the build that produced the stack trace.",
+  "unchanged": "No lines changed. Check that the mapping file is from the same build.",
+  "partial": "Some mapping metadata could not be applied. Check this result with the Android Retrace CLI.",
+  "aboutTitle": "Deobfuscate an Android crash stack trace",
+  "about": "Paste the Java or Kotlin stack trace from Logcat or your crash reporter, open the matching mapping.txt, then choose Retrace stack trace. The result restores original class names, method names, and source locations when they are available in the map. It also accounts for inlined frames and R8 outline call sites.",
+  "mappingTitle": "Find the mapping file for the crashed build",
+  "mapping": "For a local Gradle build, look in app/build/outputs/mapping/<variant>/mapping.txt. Use the mapping from the exact version and build variant that crashed. A different build can reuse the same shortened names for unrelated code.",
+  "resultsTitle": "Read the retraced result",
+  "results": "Source line numbers depend on what R8 or ProGuard recorded in the mapping. Frames outside the mapping may stay as they were. Copy the result into your issue tracker or compare it with your project’s source."
+}

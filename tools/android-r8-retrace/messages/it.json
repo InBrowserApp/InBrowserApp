@@ -1,0 +1,23 @@
+{
+  "chooseMapping": "Apri file di mapping",
+  "changeMapping": "Cambia file di mapping",
+  "dropHint": "oppure trascina qui un file",
+  "privacy": "La stack trace e il file di mapping rimangono in questo browser.",
+  "example": "Prova un esempio",
+  "input": "Stack trace offuscata",
+  "placeholder": "Incolla una stack trace di Android",
+  "retrace": "Ricostruisci la stack trace",
+  "working": "Ricostruzione della stack trace…",
+  "output": "Stack trace ricostruita",
+  "copy": "Copia la stack trace",
+  "copied": "Copiato",
+  "failed": "Impossibile leggere il file di mapping. Usa il mapping.txt in UTF-8 della build che ha generato la stack trace.",
+  "unchanged": "Nessuna riga è cambiata. Controlla che il file di mapping provenga dalla stessa build.",
+  "partial": "Non è stato possibile applicare alcuni metadati della mappatura. Verifica il risultato con lo strumento a riga di comando Android Retrace.",
+  "aboutTitle": "Deoffuscare la stack trace di un arresto anomalo su Android",
+  "about": "Incolla la stack trace Java o Kotlin da Logcat o dal sistema di segnalazione degli arresti anomali, apri il mapping.txt corrispondente, quindi seleziona Ricostruisci la stack trace. Il risultato recupera i nomi originali di classi e metodi e le posizioni nel codice sorgente quando sono disponibili nel mapping. Tiene anche conto dei frame incorporati con l’inlining e dei punti di chiamata del codice estratto da R8 (outline).",
+  "mappingTitle": "Trovare il file di mapping della build che si è arrestata",
+  "mapping": "Per una build locale con Gradle, cerca in app/build/outputs/mapping/<variant>/mapping.txt. Usa il file di mapping della versione e della variante esatte della build che ha avuto l’arresto anomalo. Un’altra build può riutilizzare gli stessi nomi abbreviati per codice diverso.",
+  "resultsTitle": "Leggere la stack trace ricostruita",
+  "results": "I numeri di riga del codice sorgente dipendono dalle informazioni registrate da R8 o ProGuard nel file di mapping. I frame assenti dal mapping possono rimanere invariati. Copia il risultato nel sistema di tracciamento dei problemi o confrontalo con il codice sorgente del progetto."
+}

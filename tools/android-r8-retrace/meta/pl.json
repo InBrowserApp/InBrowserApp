@@ -1,0 +1,4 @@
+{
+  "name": "Android R8 Retrace",
+  "description": "Odczytaj zaciemnione ślady stosu Java i Kotlin z Androida za pomocą pasującego pliku mapping.txt z R8 lub ProGuard. Odzyskaj nazwy klas i metod oraz numery wierszy w przeglądarce."
+}

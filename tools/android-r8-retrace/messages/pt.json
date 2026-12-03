@@ -1,0 +1,23 @@
+{
+  "chooseMapping": "Abrir arquivo de mapeamento",
+  "changeMapping": "Trocar arquivo de mapeamento",
+  "dropHint": "ou solte um arquivo aqui",
+  "privacy": "O stack trace e o arquivo de mapeamento permanecem neste navegador.",
+  "example": "Testar um exemplo",
+  "input": "Stack trace ofuscado",
+  "placeholder": "Cole um stack trace do Android",
+  "retrace": "Reconstruir stack trace",
+  "working": "Reconstruindo o stack trace…",
+  "output": "Stack trace reconstruído",
+  "copy": "Copiar stack trace",
+  "copied": "Copiado",
+  "failed": "Não foi possível ler este arquivo de mapeamento. Use o mapping.txt em UTF-8 da build que gerou o stack trace.",
+  "unchanged": "Nenhuma linha foi alterada. Confira se o arquivo de mapeamento é da mesma build.",
+  "partial": "Não foi possível aplicar alguns metadados do mapeamento. Confira o resultado com a ferramenta de linha de comando Android Retrace.",
+  "aboutTitle": "Desofuscar o stack trace de uma falha no Android",
+  "about": "Cole o stack trace Java ou Kotlin obtido no Logcat ou no serviço de relatórios de falhas, abra o mapping.txt correspondente e selecione Reconstruir stack trace. O resultado recupera os nomes originais das classes e dos métodos e as posições no código-fonte, quando disponíveis no mapeamento. Também considera os frames incorporados por inlining e os pontos de chamada do código extraído pelo R8 (outlines).",
+  "mappingTitle": "Encontrar o arquivo de mapeamento da build que apresentou a falha",
+  "mapping": "Em uma build local do Gradle, procure em app/build/outputs/mapping/<variant>/mapping.txt. Use o arquivo de mapeamento da versão e da variante exatas da build que apresentou a falha. Outra build pode reutilizar os mesmos nomes abreviados em trechos de código diferentes.",
+  "resultsTitle": "Ler o stack trace reconstruído",
+  "results": "Os números de linha do código-fonte dependem das informações que o R8 ou o ProGuard registrou no arquivo de mapeamento. Os frames ausentes do mapeamento podem permanecer como estavam. Copie o resultado para o sistema de acompanhamento de problemas ou compare-o com o código-fonte do projeto."
+}

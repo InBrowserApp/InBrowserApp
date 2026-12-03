@@ -1,0 +1,4 @@
+{
+  "name": "Retrace do R8 para Android",
+  "description": "Desofusque stack traces Java e Kotlin do Android com o mapping.txt correspondente do R8 ou do ProGuard. Recupere classes, métodos e linhas do código-fonte no navegador."
+}

@@ -1,0 +1,23 @@
+{
+  "chooseMapping": "Buka file pemetaan",
+  "changeMapping": "Ganti file pemetaan",
+  "dropHint": "atau seret dan lepas file di sini",
+  "privacy": "Stack trace dan file pemetaan Anda tetap berada di browser ini.",
+  "example": "Coba contoh",
+  "input": "Stack trace hasil obfuscation",
+  "placeholder": "Tempel stack trace Android",
+  "retrace": "Pulihkan stack trace",
+  "working": "Memulihkan stack trace…",
+  "output": "Stack trace yang dipulihkan",
+  "copy": "Salin stack trace",
+  "copied": "Disalin",
+  "failed": "File pemetaan ini tidak dapat dibaca. Gunakan mapping.txt dengan pengodean UTF-8 dari build yang menghasilkan stack trace tersebut.",
+  "unchanged": "Tidak ada baris yang berubah. Pastikan file pemetaan berasal dari build yang sama.",
+  "partial": "Sebagian metadata pemetaan tidak dapat diterapkan. Periksa hasilnya dengan Android Retrace CLI.",
+  "aboutTitle": "Pulihkan stack trace dari crash Android",
+  "about": "Tempel stack trace Java atau Kotlin dari Logcat atau alat pelaporan crash, buka mapping.txt yang sesuai, lalu pilih Pulihkan stack trace. Alat ini memulihkan nama class, nama metode, dan lokasi asli dalam kode sumber jika tersedia di file pemetaan. Alat ini juga menangani frame dari metode yang di-inline dan lokasi pemanggilan metode outline buatan R8.",
+  "mappingTitle": "Temukan file pemetaan untuk build yang mengalami crash",
+  "mapping": "Jika build dibuat dengan Gradle di perangkat sendiri, cari file di app/build/outputs/mapping/<variant>/mapping.txt. Gunakan file pemetaan dari versi dan varian build yang mengalami crash. Build lain dapat memakai nama yang sama untuk bagian kode yang berbeda.",
+  "resultsTitle": "Baca hasil pemulihan",
+  "results": "Nomor baris kode sumber bergantung pada informasi yang dicatat oleh R8 atau ProGuard dalam file pemetaan. Frame yang tidak tercantum dalam file pemetaan mungkin tetap sama. Salin hasilnya ke pelacak masalah atau bandingkan dengan kode sumber proyek Anda."
+}

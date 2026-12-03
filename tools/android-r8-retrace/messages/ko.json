@@ -1,0 +1,23 @@
+{
+  "chooseMapping": "매핑 파일 열기",
+  "changeMapping": "매핑 파일 변경",
+  "dropHint": "또는 여기에 파일을 놓으세요",
+  "privacy": "스택 트레이스와 매핑 파일은 이 브라우저에서만 처리됩니다.",
+  "example": "예제 사용해 보기",
+  "input": "난독화된 스택 트레이스",
+  "placeholder": "Android 스택 트레이스 붙여넣기",
+  "retrace": "스택 트레이스 복원",
+  "working": "스택 트레이스 복원 중…",
+  "output": "복원된 스택 트레이스",
+  "copy": "스택 트레이스 복사",
+  "copied": "복사됨",
+  "failed": "이 매핑 파일을 읽을 수 없습니다. 스택 트레이스가 발생한 빌드의 UTF-8 mapping.txt를 사용하세요.",
+  "unchanged": "변경된 줄이 없습니다. 매핑 파일이 같은 빌드에서 생성되었는지 확인하세요.",
+  "partial": "일부 매핑 메타데이터를 적용할 수 없었습니다. Android Retrace 명령줄 도구로 이 결과를 확인하세요.",
+  "aboutTitle": "Android 비정상 종료 스택 트레이스 복원",
+  "about": "Logcat 또는 비정상 종료 보고 도구에서 가져온 Java 또는 Kotlin 스택 트레이스를 붙여넣고, 일치하는 mapping.txt를 연 다음 ‘스택 트레이스 복원’을 선택하세요. 매핑에 정보가 있으면 원래 클래스 이름, 메서드 이름, 소스 위치가 복원됩니다. 인라인된 프레임과 R8 outline 호출 위치도 반영됩니다.",
+  "mappingTitle": "비정상 종료가 발생한 빌드의 매핑 파일 찾기",
+  "mapping": "로컬 Gradle 빌드의 경우 app/build/outputs/mapping/<variant>/mapping.txt를 확인하세요. 비정상 종료가 발생한 정확한 버전과 빌드 변형의 매핑을 사용하세요. 다른 빌드에서는 서로 관련 없는 코드에 같은 축약 이름을 사용할 수 있습니다.",
+  "resultsTitle": "복원 결과 확인",
+  "results": "소스 줄 번호는 R8 또는 ProGuard가 매핑에 기록한 정보에 따라 달라집니다. 매핑에 없는 프레임은 그대로 남을 수 있습니다. 결과를 이슈 추적 도구에 복사하거나 프로젝트 소스와 비교하세요."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Android R8 Retrace",
+  "description": "Mache verschleierte Java- und Kotlin-Stacktraces auf Android mit der passenden mapping.txt von R8 oder ProGuard wieder lesbar. Stelle Klassennamen, Methoden und Quellcodezeilen im Browser wieder her."
+}

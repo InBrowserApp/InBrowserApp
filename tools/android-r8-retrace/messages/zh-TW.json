@@ -1,0 +1,23 @@
+{
+  "chooseMapping": "開啟對應檔案",
+  "changeMapping": "更換對應檔案",
+  "dropHint": "或將檔案拖放至此",
+  "privacy": "堆疊追蹤和對應檔案不會離開目前的瀏覽器。",
+  "example": "試用範例",
+  "input": "混淆後的堆疊追蹤",
+  "placeholder": "貼上 Android 堆疊追蹤",
+  "retrace": "還原堆疊追蹤",
+  "working": "正在還原堆疊追蹤…",
+  "output": "還原後的堆疊追蹤",
+  "copy": "複製堆疊追蹤",
+  "copied": "已複製",
+  "failed": "無法讀取此對應檔案。請使用產生該堆疊追蹤的建構版本所對應的 UTF-8 編碼 mapping.txt。",
+  "unchanged": "沒有任何行發生變化。請確認對應檔案是否來自同一次建構。",
+  "partial": "部分對應中繼資料無法套用。請使用 Android Retrace 命令列工具核對結果。",
+  "aboutTitle": "還原 Android 當機堆疊追蹤",
+  "about": "貼上來自 Logcat 或當機報告工具的 Java 或 Kotlin 堆疊追蹤，開啟相符的 mapping.txt，然後選擇「還原堆疊追蹤」。對應檔案中有相關資訊時，結果會還原原始類別名稱、方法名稱和原始碼位置，也會處理內嵌框架和 R8 outline 呼叫位置。",
+  "mappingTitle": "尋找當機版本的對應檔案",
+  "mapping": "本機 Gradle 建構的檔案位於 app/build/outputs/mapping/<variant>/mapping.txt。請使用發生當機的確切版本和建構變體所對應的檔案。不同建構可能會將相同的縮短名稱用於不相關的程式碼。",
+  "resultsTitle": "查看還原結果",
+  "results": "原始碼行號取決於 R8 或 ProGuard 在對應檔案中記錄的資訊。對應範圍以外的框架可能維持原樣。你可以將結果複製到問題追蹤工具，或與專案原始碼比較。"
+}

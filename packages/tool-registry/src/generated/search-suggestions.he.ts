@@ -98,6 +98,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ai-image-upscaler",
   },
   {
+    category: "developer",
+    name: "שחזור מעקב מחסנית ב‑Android עם R8",
+    slug: "android-r8-retrace",
+  },
+  {
     category: "image",
     name: "ממיר AVIF מונפש",
     slug: "animated-avif-converter",

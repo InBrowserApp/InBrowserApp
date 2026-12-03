@@ -1,0 +1,23 @@
+{
+  "chooseMapping": "Åpne tilordningsfil",
+  "changeMapping": "Bytt tilordningsfil",
+  "dropHint": "eller slipp en fil her",
+  "privacy": "Stakksporet og tilordningsfilen blir i denne nettleseren.",
+  "example": "Prøv et eksempel",
+  "input": "Obfuskert stakkspor",
+  "placeholder": "Lim inn et stakkspor fra Android",
+  "retrace": "Gjenopprett stakkspor",
+  "working": "Gjenoppretter stakksporet …",
+  "output": "Gjenopprettet stakkspor",
+  "copy": "Kopier stakkspor",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke lese tilordningsfilen. Bruk den UTF-8-kodede mapping.txt fra bygget som ga stakksporet.",
+  "unchanged": "Ingen linjer ble endret. Sjekk at tilordningsfilen kommer fra samme bygg.",
+  "partial": "Noen metadata i tilordningsfilen kunne ikke brukes. Kontroller resultatet med Android Retrace på kommandolinjen.",
+  "aboutTitle": "Gjenopprett stakksporet fra en Android-krasj",
+  "about": "Lim inn stakksporet fra Java eller Kotlin fra Logcat eller verktøyet som rapporterte krasjen, åpne riktig mapping.txt og velg «Gjenopprett stakkspor». Resultatet viser de opprinnelige klasse- og metodenavnene og posisjonene i kildekoden når de finnes i tilordningsfilen. Verktøyet tar også hensyn til stakkrammer for metoder som ble satt inn direkte i den kallende koden, og til kall til kode som R8 har skilt ut.",
+  "mappingTitle": "Finn tilordningsfilen for bygget som krasjet",
+  "mapping": "For et lokalt Gradle-bygg finner du filen på app/build/outputs/mapping/<variant>/mapping.txt. Bruk tilordningen fra nøyaktig den versjonen og byggvarianten som krasjet. Et annet bygg kan bruke de samme forkortede navnene for annen kode.",
+  "resultsTitle": "Les det gjenopprettede stakksporet",
+  "results": "Linjenumrene i kildekoden avhenger av hva R8 eller ProGuard lagret i tilordningsfilen. Stakkrammer uten tilordning kan forbli uendret. Kopier resultatet til systemet for feilrapportering, eller sammenlign det med kildekoden i prosjektet."
+}
