@@ -474,6 +474,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "BVH ビューアー",
+    slug: "bvh-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "2D CAD 計測",
     slug: "cad-measurement",
   },

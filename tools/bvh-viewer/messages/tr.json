@@ -1,0 +1,23 @@
+{
+  "open": "BVH dosyası aç",
+  "replace": "BVH dosyasını değiştir",
+  "clear": "BVH dosyasını kapat",
+  "reader": "Hareket yakalama önizlemesi",
+  "focus": "Önizlemeyi genişlet",
+  "exitFocus": "Geniş önizlemeden çık",
+  "releaseFile": "Hareket kaydını açmak için bırakın",
+  "drop": ".bvh hareket yakalama dosyasını buraya bırakın",
+  "privacy": "Dosyanız tarayıcınızda kalır.",
+  "example": "Örnek dene",
+  "loading": "Hareket kaydı açılıyor…",
+  "invalid": "Hareket kaydı açılamadı. Hareket kareleri içeren geçerli bir .bvh dosyası seçin.",
+  "renderError": "3B önizleme başlatılamadı. WebGL destekleyen bir tarayıcı deneyin.",
+  "play": "Oynat",
+  "pause": "Duraklat",
+  "timeline": "Hareket zaman çizelgesi",
+  "frame": "Kare {current} / {total}",
+  "frameRate": "{rate} fps",
+  "fit": "Ekrana sığdır",
+  "zoomIn": "Yakınlaştır",
+  "zoomOut": "Uzaklaştır"
+}

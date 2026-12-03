@@ -1,0 +1,4 @@
+{
+  "name": "BVH Viewer",
+  "description": "Play BVH motion capture files in your browser. Scrub the frame timeline, check the frame count and rate, and rotate or zoom the 3D skeleton."
+}

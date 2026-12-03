@@ -1,0 +1,23 @@
+{
+  "open": "打开 BVH 文件",
+  "replace": "替换 BVH 文件",
+  "clear": "关闭 BVH 文件",
+  "reader": "运动捕捉预览",
+  "focus": "聚焦预览",
+  "exitFocus": "退出聚焦预览",
+  "releaseFile": "松开以打开运动捕捉文件",
+  "drop": "将 .bvh 运动捕捉文件拖放到此处",
+  "privacy": "文件保留在此浏览器中。",
+  "example": "试用示例",
+  "loading": "正在打开运动捕捉文件…",
+  "invalid": "无法打开此运动捕捉文件。请选择包含运动帧且可读取的 .bvh 文件。",
+  "renderError": "无法启动 3D 预览。请尝试使用支持 WebGL 的浏览器。",
+  "play": "播放",
+  "pause": "暂停",
+  "timeline": "运动时间轴",
+  "frame": "第 {current} 帧，共 {total} 帧",
+  "frameRate": "{rate} fps",
+  "fit": "适应视图",
+  "zoomIn": "放大",
+  "zoomOut": "缩小"
+}

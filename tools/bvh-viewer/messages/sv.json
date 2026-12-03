@@ -1,0 +1,23 @@
+{
+  "open": "Öppna BVH-fil",
+  "replace": "Byt BVH-fil",
+  "clear": "Stäng BVH-filen",
+  "reader": "Förhandsvisning av rörelseinspelningen",
+  "focus": "Förstora förhandsvisningen",
+  "exitFocus": "Avsluta förstorad förhandsvisning",
+  "releaseFile": "Släpp för att öppna rörelseinspelningen",
+  "drop": "Släpp en .bvh-fil med rörelsedata här",
+  "privacy": "Din fil stannar i den här webbläsaren.",
+  "example": "Prova ett exempel",
+  "loading": "Öppnar rörelseinspelningen …",
+  "invalid": "Det gick inte att öppna rörelseinspelningen. Välj en läsbar .bvh-fil med bildrutor.",
+  "renderError": "Det gick inte att starta 3D-förhandsvisningen. Prova en webbläsare med stöd för WebGL.",
+  "play": "Spela",
+  "pause": "Pausa",
+  "timeline": "Tidslinje för animationen",
+  "frame": "Bildruta {current} av {total}",
+  "frameRate": "{rate} fps",
+  "fit": "Visa hela modellen",
+  "zoomIn": "Zooma in",
+  "zoomOut": "Zooma ut"
+}

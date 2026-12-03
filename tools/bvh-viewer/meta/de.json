@@ -1,0 +1,4 @@
+{
+  "name": "BVH-Betrachter",
+  "description": "Spiele Motion-Capture-Dateien im BVH-Format im Browser ab. Prüfe Bildzahl und Bildrate, springe zu einzelnen Bildern und drehe oder zoome die Ansicht des 3D-Skeletts."
+}

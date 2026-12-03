@@ -8650,6 +8650,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bvh-viewer",
+    language: "ar",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "de",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "en",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "es",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "fr",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "he",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "hi",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "id",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "it",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "ja",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "ko",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "ms",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "nl",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "no",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "pl",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "pt",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "ru",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "sv",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "th",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "tr",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "vi",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "cad-measurement",
     language: "ar",
   },

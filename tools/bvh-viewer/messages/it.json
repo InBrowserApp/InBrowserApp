@@ -1,0 +1,23 @@
+{
+  "open": "Apri file BVH",
+  "replace": "Sostituisci file BVH",
+  "clear": "Chiudi file BVH",
+  "reader": "Anteprima del movimento acquisito",
+  "focus": "Visualizza senza distrazioni",
+  "exitFocus": "Esci dalla vista senza distrazioni",
+  "releaseFile": "Rilascia per aprire il movimento acquisito",
+  "drop": "Trascina qui un file .bvh di acquisizione del movimento",
+  "privacy": "Il file resta in questo browser.",
+  "example": "Prova un esempio",
+  "loading": "Apertura del movimento acquisito…",
+  "invalid": "Impossibile aprire il movimento acquisito. Scegli un file .bvh leggibile che contenga fotogrammi di animazione.",
+  "renderError": "Impossibile avviare l’anteprima 3D. Prova con un browser che supporta WebGL.",
+  "play": "Riproduci",
+  "pause": "Pausa",
+  "timeline": "Timeline del movimento",
+  "frame": "Fotogramma {current} di {total}",
+  "frameRate": "{rate} fps",
+  "fit": "Adatta alla vista",
+  "zoomIn": "Aumenta zoom",
+  "zoomOut": "Riduci zoom"
+}

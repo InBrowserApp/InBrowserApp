@@ -1,0 +1,23 @@
+{
+  "open": "BVH 파일 열기",
+  "replace": "BVH 파일 바꾸기",
+  "clear": "BVH 파일 닫기",
+  "reader": "모션 캡처 미리보기",
+  "focus": "미리보기에 집중",
+  "exitFocus": "집중 미리보기 종료",
+  "releaseFile": "놓아서 모션 캡처 열기",
+  "drop": ".bvh 모션 캡처 파일을 여기에 놓으세요",
+  "privacy": "파일은 이 브라우저에 남습니다.",
+  "example": "예제 사용해 보기",
+  "loading": "모션 캡처를 여는 중…",
+  "invalid": "모션 캡처를 열 수 없습니다. 모션 프레임이 포함된 읽을 수 있는 .bvh 파일을 선택하세요.",
+  "renderError": "3D 미리보기를 시작할 수 없습니다. WebGL을 지원하는 브라우저를 사용해 보세요.",
+  "play": "재생",
+  "pause": "일시 정지",
+  "timeline": "모션 타임라인",
+  "frame": "{total}개 프레임 중 {current}번째",
+  "frameRate": "{rate} fps",
+  "fit": "화면에 맞추기",
+  "zoomIn": "확대",
+  "zoomOut": "축소"
+}

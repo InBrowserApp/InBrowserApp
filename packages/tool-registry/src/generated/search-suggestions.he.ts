@@ -474,6 +474,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "מציג BVH",
+    slug: "bvh-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "מדידה בשרטוטי CAD דו־ממדיים",
     slug: "cad-measurement",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Visualizador de BVH",
+  "description": "Reproduza arquivos BVH de captura de movimento no navegador. Percorra a linha do tempo, confira a contagem e a taxa de quadros e gire ou ajuste o zoom do esqueleto em 3D."
+}

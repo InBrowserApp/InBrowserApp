@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore BVH",
+  "description": "Riproduci file BVH di acquisizione del movimento nel browser. Scorri la timeline, controlla il numero di fotogrammi e la frequenza, ruota lo scheletro 3D e usa lo zoom."
+}
