@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de code temporel SMPTE",
+  "description": "Convertissez un nombre d’images en code temporel SMPTE ou inversement pour le montage vidéo. Modes compensé et non compensé à 29,97 et 59,94 i/s."
+}

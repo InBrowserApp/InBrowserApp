@@ -1,0 +1,4 @@
+{
+  "name": "SMPTE-Timecode-Rechner",
+  "description": "Rechne für den Videoschnitt Frame-Anzahlen in SMPTE-Timecodes um und umgekehrt. Mit Drop-Frame und Non-Drop-Frame bei 29,97 und 59,94 fps."
+}

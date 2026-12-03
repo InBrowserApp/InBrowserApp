@@ -1,0 +1,19 @@
+{
+  "framesToTimecode": "เฟรมเป็นไทม์โค้ด",
+  "timecodeToFrames": "ไทม์โค้ดเป็นเฟรม",
+  "frameRate": "อัตราเฟรม",
+  "dropFrame": "Drop-frame",
+  "nonDropFrame": "Non-drop-frame",
+  "frameCount": "จำนวนเฟรม",
+  "timecode": "ไทม์โค้ด SMPTE",
+  "framesHint": "เฟรมแรกคือ 0",
+  "timecodeHint": "ป้อน {format} หรือตัวเลขแปดหลัก",
+  "example": "ลองใช้ตัวอย่าง",
+  "invalidFrames": "ป้อนจำนวนเฟรมเป็นจำนวนเต็มตั้งแต่ 0 ถึง {max}",
+  "invalidTimecode": "ใช้ {format} โดยชั่วโมงอยู่ในช่วง 00–23 นาทีและวินาที 00–59 และเฟรม 00–{max}",
+  "wrongSeparator": "ใช้ตัวคั่นให้ตรงกับโหมดที่เลือก รูปแบบคือ {format}",
+  "skippedTimecode": "การนับแบบ drop-frame ข้ามหมายเลขนี้ ไทม์โค้ดที่ใช้ได้ถัดไปคือ {next}",
+  "copy": "คัดลอก",
+  "copied": "คัดลอกแล้ว",
+  "copyFailed": "คัดลอกไม่สำเร็จ โปรดเลือกและคัดลอกผลลัพธ์ด้วยตนเอง"
+}

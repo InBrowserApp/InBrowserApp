@@ -1,0 +1,19 @@
+{
+  "framesToTimecode": "Frames to timecode",
+  "timecodeToFrames": "Timecode to frames",
+  "frameRate": "Frame rate",
+  "dropFrame": "Drop-frame",
+  "nonDropFrame": "Non-drop-frame",
+  "frameCount": "Frame count",
+  "timecode": "SMPTE timecode",
+  "framesHint": "The first frame is 0.",
+  "timecodeHint": "Enter {format} or eight digits.",
+  "example": "Try an example",
+  "invalidFrames": "Enter a whole frame count from 0 to {max}.",
+  "invalidTimecode": "Use {format} with hours 00–23, minutes and seconds 00–59, and frames 00–{max}.",
+  "wrongSeparator": "Match the timecode separator to the selected mode. Use {format}.",
+  "skippedTimecode": "Drop-frame numbering skips this label. The next valid timecode is {next}.",
+  "copy": "Copy",
+  "copied": "Copied",
+  "copyFailed": "Copy failed. Select and copy the result manually."
+}

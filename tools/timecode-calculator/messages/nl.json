@@ -1,0 +1,19 @@
+{
+  "framesToTimecode": "Frames naar tijdcode",
+  "timecodeToFrames": "Tijdcode naar frames",
+  "frameRate": "Framerate",
+  "dropFrame": "Drop-frame",
+  "nonDropFrame": "Non-drop-frame",
+  "frameCount": "Aantal frames",
+  "timecode": "SMPTE-tijdcode",
+  "framesHint": "Het eerste frame heeft nummer 0.",
+  "timecodeHint": "Voer {format} of acht cijfers in.",
+  "example": "Voorbeeld proberen",
+  "invalidFrames": "Voer een geheel aantal frames van 0 tot en met {max} in.",
+  "invalidTimecode": "Gebruik {format} met uren van 00 tot en met 23, minuten en seconden van 00 tot en met 59 en frames van 00 tot en met {max}.",
+  "wrongSeparator": "Gebruik het scheidingsteken van de gekozen modus. De notatie is {format}.",
+  "skippedTimecode": "Drop-frame slaat dit nummer over. De eerstvolgende geldige tijdcode is {next}.",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren is mislukt. Selecteer en kopieer het resultaat handmatig."
+}

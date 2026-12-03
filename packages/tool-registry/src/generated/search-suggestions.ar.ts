@@ -3348,6 +3348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-zone-converter",
   },
   {
+    category: "video",
+    name: "حاسبة الرمز الزمني SMPTE",
+    slug: "timecode-calculator",
+  },
+  {
     category: "time",
     name: "مؤقّت",
     slug: "timer",

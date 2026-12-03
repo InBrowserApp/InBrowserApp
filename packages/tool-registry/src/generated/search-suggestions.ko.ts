@@ -3348,6 +3348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-zone-converter",
   },
   {
+    category: "video",
+    name: "SMPTE 타임코드 계산기",
+    slug: "timecode-calculator",
+  },
+  {
     category: "time",
     name: "타이머",
     slug: "timer",

@@ -3348,6 +3348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-zone-converter",
   },
   {
+    category: "video",
+    name: "Kalkulator Kod Masa SMPTE",
+    slug: "timecode-calculator",
+  },
+  {
     category: "time",
     name: "Pemasa",
     slug: "timer",

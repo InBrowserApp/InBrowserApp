@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de código de tempo SMPTE",
+  "description": "Converta quadros em código de tempo SMPTE e vice-versa para editar vídeos. Compatível com drop-frame e non-drop-frame a 29,97 e 59,94 fps."
+}

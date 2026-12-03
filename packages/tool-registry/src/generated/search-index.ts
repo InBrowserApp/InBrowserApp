@@ -85887,6 +85887,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "timecode-calculator",
+    category: "video",
+    secondaryCategories: ["time"],
+    icon: "clock3",
+    tags: [
+      "smpte",
+      "timecode",
+      "frames to timecode",
+      "timecode to frames",
+      "drop-frame",
+      "non-drop-frame",
+      "29.97",
+      "59.94",
+      "fps",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الرمز الزمني SMPTE",
+        description:
+          "حوّل عدد الإطارات إلى رمز زمني SMPTE أو العكس عند مونتاج الفيديو. تدعم الحاسبة الترقيم مع إسقاط الأرقام وبدونه عند 29.97 و59.94 إطارًا في الثانية.",
+      },
+      de: {
+        name: "SMPTE-Timecode-Rechner",
+        description:
+          "Rechne für den Videoschnitt Frame-Anzahlen in SMPTE-Timecodes um und umgekehrt. Mit Drop-Frame und Non-Drop-Frame bei 29,97 und 59,94 fps.",
+      },
+      en: {
+        name: "SMPTE Timecode Calculator",
+        description:
+          "Convert frames to SMPTE timecode and back for video editing. Includes 29.97 and 59.94 fps drop-frame and non-drop-frame timecode.",
+      },
+      es: {
+        name: "Calculadora de código de tiempo SMPTE",
+        description:
+          "Convierte fotogramas a código de tiempo SMPTE y viceversa para editar video. Admite 29,97 y 59,94 fps con y sin salto de numeración (DF y NDF).",
+      },
+      fr: {
+        name: "Calculateur de code temporel SMPTE",
+        description:
+          "Convertissez un nombre d’images en code temporel SMPTE ou inversement pour le montage vidéo. Modes compensé et non compensé à 29,97 et 59,94 i/s.",
+      },
+      he: {
+        name: "מחשבון קוד זמן SMPTE",
+        description:
+          "המירו פריימים לקוד זמן SMPTE ובחזרה לעריכת וידאו. המחשבון תומך בספירה עם וללא דילוג בקצבים של 29.97 ו־59.94 פריימים לשנייה.",
+      },
+      hi: {
+        name: "SMPTE टाइमकोड कैलकुलेटर",
+        description:
+          "वीडियो एडिटिंग के लिए फ़्रेम की संख्या को SMPTE टाइमकोड में बदलें या टाइमकोड से फ़्रेम गिनें। 29.97 और 59.94 fps पर ड्रॉप-फ़्रेम और नॉन-ड्रॉप-फ़्रेम दोनों उपलब्ध हैं।",
+      },
+      id: {
+        name: "Kalkulator Kode Waktu SMPTE",
+        description:
+          "Konversi jumlah bingkai ke kode waktu SMPTE dan sebaliknya untuk penyuntingan video. Mendukung mode drop-frame dan non-drop-frame pada 29.97 dan 59.94 fps.",
+      },
+      it: {
+        name: "Calcolatore di timecode SMPTE",
+        description:
+          "Converti i fotogrammi in timecode SMPTE e viceversa per il montaggio video. Supporta le modalità drop-frame e non-drop-frame a 29,97 e 59,94 fps.",
+      },
+      ja: {
+        name: "SMPTEタイムコード計算機",
+        description:
+          "動画編集用にフレーム数とSMPTEタイムコードを相互変換します。29.97および59.94 fpsのドロップフレームとノンドロップフレームに対応。",
+      },
+      ko: {
+        name: "SMPTE 타임코드 계산기",
+        description:
+          "영상 편집을 위해 프레임 수와 SMPTE 타임코드를 서로 변환합니다. 29.97 및 59.94 fps의 드롭 프레임과 비드롭 프레임을 지원합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kod Masa SMPTE",
+        description:
+          "Tukar bilangan bingkai kepada kod masa SMPTE dan sebaliknya untuk penyuntingan video. Menyokong mod drop-frame dan non-drop-frame pada 29.97 dan 59.94 fps.",
+      },
+      nl: {
+        name: "SMPTE-tijdcodecalculator",
+        description:
+          "Reken voor videomontage frames om naar SMPTE-tijdcode of andersom. Ondersteunt drop-frame en non-drop-frame bij 29,97 en 59,94 fps.",
+      },
+      no: {
+        name: "SMPTE-tidskodekalkulator",
+        description:
+          "Regn om bilderuter til SMPTE-tidskode og tilbake ved videoredigering. Støtter drop-frame og non-drop-frame ved 29,97 og 59,94 bilder/s.",
+      },
+      pl: {
+        name: "Kalkulator kodu czasowego SMPTE",
+        description:
+          "Przeliczaj klatki na kod czasowy SMPTE i odwrotnie podczas montażu wideo. Obsługuje 29,97 i 59,94 kl./s w trybach drop-frame (DF) i non-drop-frame (NDF).",
+      },
+      pt: {
+        name: "Calculadora de código de tempo SMPTE",
+        description:
+          "Converta quadros em código de tempo SMPTE e vice-versa para editar vídeos. Compatível com drop-frame e non-drop-frame a 29,97 e 59,94 fps.",
+      },
+      ru: {
+        name: "Калькулятор тайм-кода SMPTE",
+        description:
+          "Переводите кадры в тайм-код SMPTE и обратно при монтаже видео. Для 29,97 и 59,94 кадра/с доступны режимы с пропуском номеров (DF) и без пропуска (NDF).",
+      },
+      sv: {
+        name: "SMPTE-tidskodskalkylator",
+        description:
+          "Räkna om bildrutor till SMPTE-tidskod och tillbaka vid videoredigering. Stöd för drop-frame och non-drop-frame vid 29,97 och 59,94 bilder/s.",
+      },
+      th: {
+        name: "เครื่องคำนวณไทม์โค้ด SMPTE",
+        description:
+          "แปลงจำนวนเฟรมเป็นไทม์โค้ด SMPTE และแปลงกลับสำหรับตัดต่อวิดีโอ รองรับไทม์โค้ดแบบ drop-frame และ non-drop-frame ที่ 29.97 และ 59.94 fps",
+      },
+      tr: {
+        name: "SMPTE Zaman Kodu Hesaplayıcı",
+        description:
+          "Video kurgusunda kareleri SMPTE zaman koduna, zaman kodunu kare sayısına dönüştürün. 29,97 ve 59,94 fps için atlamalı (DF) ve atlamasız (NDF) sayımı destekler.",
+      },
+      vi: {
+        name: "Máy tính mã thời gian SMPTE",
+        description:
+          "Chuyển đổi giữa số khung hình và mã thời gian SMPTE để biên tập video. Hỗ trợ mã drop-frame và non-drop-frame ở 29.97 và 59.94 fps.",
+      },
+      "zh-CN": {
+        name: "SMPTE 时间码计算器",
+        description:
+          "在帧数和 SMPTE 时间码之间转换，适用于视频剪辑。支持 29.97 和 59.94 fps 丢帧及非丢帧时间码。",
+      },
+      "zh-TW": {
+        name: "SMPTE 時間碼計算機",
+        description:
+          "在影格數與 SMPTE 時間碼之間轉換，適用於影片剪輯。支援 29.97 和 59.94 fps 丟格及非丟格時間碼。",
+      },
+    },
+  },
+  {
     slug: "timer",
     category: "time",
     icon: "clock3",

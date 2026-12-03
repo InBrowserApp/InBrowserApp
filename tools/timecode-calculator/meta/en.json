@@ -1,0 +1,4 @@
+{
+  "name": "SMPTE Timecode Calculator",
+  "description": "Convert frames to SMPTE timecode and back for video editing. Includes 29.97 and 59.94 fps drop-frame and non-drop-frame timecode."
+}

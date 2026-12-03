@@ -1,0 +1,19 @@
+{
+  "framesToTimecode": "Bildrutor till tidskod",
+  "timecodeToFrames": "Tidskod till bildrutor",
+  "frameRate": "Bildfrekvens",
+  "dropFrame": "Drop-frame",
+  "nonDropFrame": "Non-drop-frame",
+  "frameCount": "Antal bildrutor",
+  "timecode": "SMPTE-tidskod",
+  "framesHint": "Den första bildrutan har nummer 0.",
+  "timecodeHint": "Ange {format} eller åtta siffror.",
+  "example": "Prova ett exempel",
+  "invalidFrames": "Ange ett helt antal bildrutor mellan 0 och {max}.",
+  "invalidTimecode": "Använd {format} med timmar 00–23, minuter och sekunder 00–59 och bildrutor 00–{max}.",
+  "wrongSeparator": "Använd avgränsaren för det valda läget. Formatet är {format}.",
+  "skippedTimecode": "Drop-frame hoppar över det här numret. Nästa giltiga tidskod är {next}.",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera. Markera resultatet och kopiera det manuellt."
+}

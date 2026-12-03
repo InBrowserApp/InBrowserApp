@@ -1,0 +1,19 @@
+{
+  "framesToTimecode": "フレーム数からタイムコードへ",
+  "timecodeToFrames": "タイムコードからフレーム数へ",
+  "frameRate": "フレームレート",
+  "dropFrame": "ドロップフレーム",
+  "nonDropFrame": "ノンドロップフレーム",
+  "frameCount": "フレーム数",
+  "timecode": "SMPTEタイムコード",
+  "framesHint": "最初のフレームは0です。",
+  "timecodeHint": "{format}または8桁の数字を入力してください。",
+  "example": "サンプルを試す",
+  "invalidFrames": "0から{max}までの整数のフレーム数を入力してください。",
+  "invalidTimecode": "{format}の形式で、時は00〜23、分と秒は00〜59、フレームは00〜{max}で入力してください。",
+  "wrongSeparator": "選択したモードに合う区切り記号を使ってください。形式は {format} です。",
+  "skippedTimecode": "ドロップフレームの番号付けでは、この値はスキップされます。次の有効なタイムコードは{next}です。",
+  "copy": "コピー",
+  "copied": "コピーしました",
+  "copyFailed": "コピーに失敗しました。結果を選択して手動でコピーしてください。"
+}

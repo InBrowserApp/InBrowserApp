@@ -3348,6 +3348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-zone-converter",
   },
   {
+    category: "video",
+    name: "SMPTE Zaman Kodu Hesaplayıcı",
+    slug: "timecode-calculator",
+  },
+  {
     category: "time",
     name: "Zamanlayıcı",
     slug: "timer",
