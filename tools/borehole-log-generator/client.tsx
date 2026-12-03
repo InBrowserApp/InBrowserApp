@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, useState } from "react"
+import { readCsv, serializeCsv } from "@workspace/record-csv/table"
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -66,9 +67,17 @@ function TableInput({
             const id = ++request.current
             setReadError(false)
             try {
-              const text = await file.text()
-              if (text.includes("\0")) throw new Error("invalid")
-              if (id === request.current) onChange(text)
+              const bytes = new Uint8Array(await file.arrayBuffer())
+              const { rows, format } = readCsv(bytes, file.name)
+              if (id === request.current) {
+                onChange(
+                  serializeCsv(rows, undefined, {
+                    ...format,
+                    delimiter: ",",
+                    directive: "",
+                  })
+                )
+              }
             } catch {
               if (id === request.current) setReadError(true)
             }
