@@ -17,6 +17,9 @@ vi.mock("three/addons/loaders/USDLoader.js", () => ({
 test("keeps texture requests local and reports missing textures after the model is ready", async () => {
   const file = new File(["model"], "model.usdz")
   const model = new Group()
+  const child = new Group()
+  model.position.set(1, 2, 3)
+  model.add(child)
   parse.mockImplementationOnce(
     (
       data: ArrayBuffer,
@@ -41,4 +44,5 @@ test("keeps texture requests local and reports missing textures after the model 
     object: model,
     missingResources: true,
   })
+  expect(child.matrixWorld.elements.slice(12, 15)).toEqual([1, 2, 3])
 })

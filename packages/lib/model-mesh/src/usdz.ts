@@ -18,5 +18,7 @@ export async function loadUsdz(file: File) {
   const object = await new Promise<Group>((resolve, reject) => {
     new USDLoader(manager).parse(data, "", resolve, reject)
   })
+  // Fit bounds depend on the world transforms of bones in sibling branches.
+  object.updateMatrixWorld(true)
   return { object, missingResources }
 }
