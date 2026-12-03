@@ -1,0 +1,4 @@
+{
+  "name": "Generator for boreprofiler",
+  "description": "Lag en boreprofil med felles dybdeskala fra lagdybder, jordartsbeskrivelser og prøvepunkter i en CSV-fil eller et regneark. Last ned figuren som SVG til rapporten din."
+}

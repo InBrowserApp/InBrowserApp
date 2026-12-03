@@ -1,0 +1,4 @@
+{
+  "name": "Generator profilu otworu wiertniczego",
+  "description": "Utwórz profil otworu wiertniczego ze wspólną skalą głębokości. Użyj głębokości warstw, opisów gruntu i punktów pobrania próbek z pliku CSV lub arkusza kalkulacyjnego. Pobierz wykres w formacie SVG do raportu."
+}

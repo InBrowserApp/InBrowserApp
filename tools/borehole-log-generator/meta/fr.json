@@ -1,0 +1,4 @@
+{
+  "name": "Générateur de coupes de sondage",
+  "description": "Créez une coupe de sondage à partir des profondeurs des couches, des descriptions du terrain et des points de prélèvement d’un fichier CSV ou d’un tableur. Exportez en SVG une coupe avec une échelle de profondeur commune pour votre rapport."
+}

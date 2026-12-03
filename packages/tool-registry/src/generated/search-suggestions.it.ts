@@ -413,6 +413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bluetooth-le-explorer",
   },
   {
+    category: "geo",
+    name: "Generatore di stratigrafie di sondaggio",
+    slug: "borehole-log-generator",
+  },
+  {
     category: "audio",
     name: "Rilevatore di BPM",
     slug: "bpm-detector",

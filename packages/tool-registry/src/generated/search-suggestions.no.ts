@@ -413,6 +413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bluetooth-le-explorer",
   },
   {
+    category: "geo",
+    name: "Generator for boreprofiler",
+    slug: "borehole-log-generator",
+  },
+  {
     category: "audio",
     name: "BPM-detektor",
     slug: "bpm-detector",

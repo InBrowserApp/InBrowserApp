@@ -1,0 +1,4 @@
+{
+  "name": "Bohrprofil-Generator",
+  "description": "Erstelle ein Bohrprofil mit einheitlicher Tiefenskala aus Schichttiefen, Bodenbeschreibungen und Probenahmepunkten in einer CSV-Datei oder Tabelle. Lade die Grafik für deinen Bericht als SVG herunter."
+}

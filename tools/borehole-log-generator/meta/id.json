@@ -1,0 +1,4 @@
+{
+  "name": "Pembuat Log Lubang Bor",
+  "description": "Buat log lubang bor dari kedalaman lapisan, deskripsi tanah, dan titik pengambilan sampel di CSV atau lembar kerja. Semua data memakai satu skala kedalaman. Unduh diagram SVG untuk laporan."
+}

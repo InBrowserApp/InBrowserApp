@@ -1,0 +1,4 @@
+{
+  "name": "Trình tạo biểu đồ địa tầng hố khoan",
+  "description": "Dùng độ sâu các lớp, mô tả đất và điểm lấy mẫu từ tệp CSV hoặc bảng tính để tạo biểu đồ địa tầng hố khoan trên cùng một thang độ sâu. Tải biểu đồ SVG để chèn vào báo cáo."
+}

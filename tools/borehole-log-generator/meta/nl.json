@@ -1,0 +1,4 @@
+{
+  "name": "Boorprofielgenerator",
+  "description": "Maak een boorprofiel met één diepteschaal op basis van laagdieptes, bodembeschrijvingen en monsterpunten uit een CSV-bestand of spreadsheet. Download de tekening als SVG voor je rapport."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de perfis de sondagem",
+  "description": "Crie um perfil de sondagem com escala de profundidade comum a partir das profundidades das camadas, descrições do solo e pontos de amostragem de um CSV ou de uma folha de cálculo. Transfira o gráfico em SVG para o seu relatório."
+}

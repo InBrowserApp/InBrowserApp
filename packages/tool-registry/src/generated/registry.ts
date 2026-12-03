@@ -10836,6 +10836,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["usb-device-inspector", "hid-report-viewer"],
   },
   {
+    slug: "borehole-log-generator",
+    category: "geo",
+    icon: "layers",
+    tags: [
+      "borehole",
+      "boring log",
+      "stratigraphy",
+      "soil",
+      "geotechnical",
+      "csv",
+      "svg",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد مخطط طبقات الجسّة",
+        description:
+          "حوّل أعماق الطبقات وأوصاف التربة ونقاط أخذ العينات من ملف CSV أو جدول بيانات إلى مخطط طبقات للجسّة بمقياس عمق موحّد. نزّل المخطط بصيغة SVG لإدراجه في تقريرك.",
+      },
+      de: {
+        name: "Bohrprofil-Generator",
+        description:
+          "Erstelle ein Bohrprofil mit einheitlicher Tiefenskala aus Schichttiefen, Bodenbeschreibungen und Probenahmepunkten in einer CSV-Datei oder Tabelle. Lade die Grafik für deinen Bericht als SVG herunter.",
+      },
+      en: {
+        name: "Borehole Log Generator",
+        description:
+          "Turn layer depths, soil descriptions, and sample points from CSV or a spreadsheet into a borehole log with a shared depth scale. Download the diagram as SVG for your report.",
+      },
+      es: {
+        name: "Generador de columnas de sondeo",
+        description:
+          "Crea una columna de sondeo a partir de las profundidades de los estratos, las descripciones del terreno y los puntos de muestreo de un CSV o una hoja de cálculo. Usa una escala de profundidad común y descarga el gráfico en SVG para tu informe.",
+      },
+      fr: {
+        name: "Générateur de coupes de sondage",
+        description:
+          "Créez une coupe de sondage à partir des profondeurs des couches, des descriptions du terrain et des points de prélèvement d’un fichier CSV ou d’un tableur. Exportez en SVG une coupe avec une échelle de profondeur commune pour votre rapport.",
+      },
+      he: {
+        name: "מחולל תרשימי קידוח",
+        description:
+          "הפכו עומקי שכבות, תיאורי קרקע ונקודות דגימה מקובץ CSV או מגיליון אלקטרוני לתרשים קידוח עם סולם עומק אחיד. הורידו את התרשים כקובץ SVG לשילוב בדוח.",
+      },
+      hi: {
+        name: "बोरहोल लॉग जनरेटर",
+        description:
+          "CSV फ़ाइल या स्प्रेडशीट से परतों की गहराई, मिट्टी का विवरण और नमूना बिंदु लेकर एक ही गहराई पैमाने पर बोरहोल लॉग बनाएँ। रिपोर्ट के लिए चित्र SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Log Lubang Bor",
+        description:
+          "Buat log lubang bor dari kedalaman lapisan, deskripsi tanah, dan titik pengambilan sampel di CSV atau lembar kerja. Semua data memakai satu skala kedalaman. Unduh diagram SVG untuk laporan.",
+      },
+      it: {
+        name: "Generatore di stratigrafie di sondaggio",
+        description:
+          "Crea una stratigrafia di sondaggio da profondità degli strati, descrizioni dei terreni e punti di campionamento in un CSV o in un foglio di calcolo. Scarica il grafico con scala di profondità comune in SVG per la tua relazione.",
+      },
+      ja: {
+        name: "ボーリング柱状図作成ツール",
+        description:
+          "CSV や表計算シートの地層深度、土質・岩質の記載、試料採取位置から、深度目盛をそろえたボーリング柱状図を作成します。報告書用に SVG で保存できます。",
+      },
+      ko: {
+        name: "시추주상도 작성기",
+        description:
+          "CSV 또는 스프레드시트의 지층 심도, 토질 설명, 시료 채취 지점으로 공통 심도 눈금이 있는 시추주상도를 작성하세요. 보고서에 넣을 수 있도록 SVG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Log Lubang Gerudi",
+        description:
+          "Jana log lubang gerudi daripada data kedalaman lapisan, huraian tanah dan titik persampelan dalam CSV atau hamparan. Semua data menggunakan satu skala kedalaman. Muat turun rajah SVG untuk laporan.",
+      },
+      nl: {
+        name: "Boorprofielgenerator",
+        description:
+          "Maak een boorprofiel met één diepteschaal op basis van laagdieptes, bodembeschrijvingen en monsterpunten uit een CSV-bestand of spreadsheet. Download de tekening als SVG voor je rapport.",
+      },
+      no: {
+        name: "Generator for boreprofiler",
+        description:
+          "Lag en boreprofil med felles dybdeskala fra lagdybder, jordartsbeskrivelser og prøvepunkter i en CSV-fil eller et regneark. Last ned figuren som SVG til rapporten din.",
+      },
+      pl: {
+        name: "Generator profilu otworu wiertniczego",
+        description:
+          "Utwórz profil otworu wiertniczego ze wspólną skalą głębokości. Użyj głębokości warstw, opisów gruntu i punktów pobrania próbek z pliku CSV lub arkusza kalkulacyjnego. Pobierz wykres w formacie SVG do raportu.",
+      },
+      pt: {
+        name: "Gerador de perfis de sondagem",
+        description:
+          "Crie um perfil de sondagem com escala de profundidade comum a partir das profundidades das camadas, descrições do solo e pontos de amostragem de um CSV ou de uma folha de cálculo. Transfira o gráfico em SVG para o seu relatório.",
+      },
+      ru: {
+        name: "Генератор геологических колонок скважин",
+        description:
+          "Постройте геологическую колонку скважины по глубинам слоёв, описаниям грунтов и точкам отбора проб из CSV или электронной таблицы. Скачайте схему с общей шкалой глубины в SVG для отчёта.",
+      },
+      sv: {
+        name: "Generator för borrhålsprofiler",
+        description:
+          "Skapa en borrhålsprofil med gemensam djupskala utifrån lagerdjup, jordartsbeskrivningar och provpunkter i en CSV-fil eller ett kalkylblad. Ladda ner diagrammet som SVG för din rapport.",
+      },
+      th: {
+        name: "เครื่องมือสร้างบันทึกหลุมเจาะ",
+        description:
+          "สร้างแผนภาพบันทึกหลุมเจาะจากข้อมูลความลึกของแต่ละชั้น คำอธิบายดิน และจุดเก็บตัวอย่างในไฟล์ CSV หรือสเปรดชีต โดยใช้มาตราส่วนความลึกเดียวกัน ดาวน์โหลดเป็น SVG เพื่อใส่ในรายงาน",
+      },
+      tr: {
+        name: "Sondaj Logu Oluşturma Aracı",
+        description:
+          "CSV dosyası veya elektronik tablodaki tabaka derinliklerini, zemin tanımlarını ve numune noktalarını ortak derinlik ölçeğine sahip bir sondaj loguna dönüştürün. Raporunuz için çizimi SVG olarak indirin.",
+      },
+      vi: {
+        name: "Trình tạo biểu đồ địa tầng hố khoan",
+        description:
+          "Dùng độ sâu các lớp, mô tả đất và điểm lấy mẫu từ tệp CSV hoặc bảng tính để tạo biểu đồ địa tầng hố khoan trên cùng một thang độ sâu. Tải biểu đồ SVG để chèn vào báo cáo.",
+      },
+      "zh-CN": {
+        name: "钻孔柱状图生成器",
+        description:
+          "从 CSV 或电子表格导入地层深度、岩土描述和取样点，生成使用统一深度标尺的钻孔柱状图。可下载 SVG 图并插入报告。",
+      },
+      "zh-TW": {
+        name: "鑽孔柱狀圖產生器",
+        description:
+          "從 CSV 或試算表匯入地層深度、岩土描述與取樣點，產生使用統一深度標尺的鑽孔柱狀圖。可下載 SVG 圖檔並插入報告。",
+      },
+    },
+    relatedTools: ["dem-elevation-profile", "csv-editor"],
+  },
+  {
     slug: "bpm-detector",
     category: "audio",
     secondaryCategories: ["music"],
@@ -115219,6 +115351,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["device-inspection"],
     relatedTools: ["usb-device-inspector", "hid-report-viewer"],
+  },
+  "borehole-log-generator": {
+    slug: "borehole-log-generator",
+    category: "geo",
+    icon: "layers",
+    tags: [
+      "borehole",
+      "boring log",
+      "stratigraphy",
+      "soil",
+      "geotechnical",
+      "csv",
+      "svg",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد مخطط طبقات الجسّة",
+        description:
+          "حوّل أعماق الطبقات وأوصاف التربة ونقاط أخذ العينات من ملف CSV أو جدول بيانات إلى مخطط طبقات للجسّة بمقياس عمق موحّد. نزّل المخطط بصيغة SVG لإدراجه في تقريرك.",
+      },
+      de: {
+        name: "Bohrprofil-Generator",
+        description:
+          "Erstelle ein Bohrprofil mit einheitlicher Tiefenskala aus Schichttiefen, Bodenbeschreibungen und Probenahmepunkten in einer CSV-Datei oder Tabelle. Lade die Grafik für deinen Bericht als SVG herunter.",
+      },
+      en: {
+        name: "Borehole Log Generator",
+        description:
+          "Turn layer depths, soil descriptions, and sample points from CSV or a spreadsheet into a borehole log with a shared depth scale. Download the diagram as SVG for your report.",
+      },
+      es: {
+        name: "Generador de columnas de sondeo",
+        description:
+          "Crea una columna de sondeo a partir de las profundidades de los estratos, las descripciones del terreno y los puntos de muestreo de un CSV o una hoja de cálculo. Usa una escala de profundidad común y descarga el gráfico en SVG para tu informe.",
+      },
+      fr: {
+        name: "Générateur de coupes de sondage",
+        description:
+          "Créez une coupe de sondage à partir des profondeurs des couches, des descriptions du terrain et des points de prélèvement d’un fichier CSV ou d’un tableur. Exportez en SVG une coupe avec une échelle de profondeur commune pour votre rapport.",
+      },
+      he: {
+        name: "מחולל תרשימי קידוח",
+        description:
+          "הפכו עומקי שכבות, תיאורי קרקע ונקודות דגימה מקובץ CSV או מגיליון אלקטרוני לתרשים קידוח עם סולם עומק אחיד. הורידו את התרשים כקובץ SVG לשילוב בדוח.",
+      },
+      hi: {
+        name: "बोरहोल लॉग जनरेटर",
+        description:
+          "CSV फ़ाइल या स्प्रेडशीट से परतों की गहराई, मिट्टी का विवरण और नमूना बिंदु लेकर एक ही गहराई पैमाने पर बोरहोल लॉग बनाएँ। रिपोर्ट के लिए चित्र SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Log Lubang Bor",
+        description:
+          "Buat log lubang bor dari kedalaman lapisan, deskripsi tanah, dan titik pengambilan sampel di CSV atau lembar kerja. Semua data memakai satu skala kedalaman. Unduh diagram SVG untuk laporan.",
+      },
+      it: {
+        name: "Generatore di stratigrafie di sondaggio",
+        description:
+          "Crea una stratigrafia di sondaggio da profondità degli strati, descrizioni dei terreni e punti di campionamento in un CSV o in un foglio di calcolo. Scarica il grafico con scala di profondità comune in SVG per la tua relazione.",
+      },
+      ja: {
+        name: "ボーリング柱状図作成ツール",
+        description:
+          "CSV や表計算シートの地層深度、土質・岩質の記載、試料採取位置から、深度目盛をそろえたボーリング柱状図を作成します。報告書用に SVG で保存できます。",
+      },
+      ko: {
+        name: "시추주상도 작성기",
+        description:
+          "CSV 또는 스프레드시트의 지층 심도, 토질 설명, 시료 채취 지점으로 공통 심도 눈금이 있는 시추주상도를 작성하세요. 보고서에 넣을 수 있도록 SVG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Log Lubang Gerudi",
+        description:
+          "Jana log lubang gerudi daripada data kedalaman lapisan, huraian tanah dan titik persampelan dalam CSV atau hamparan. Semua data menggunakan satu skala kedalaman. Muat turun rajah SVG untuk laporan.",
+      },
+      nl: {
+        name: "Boorprofielgenerator",
+        description:
+          "Maak een boorprofiel met één diepteschaal op basis van laagdieptes, bodembeschrijvingen en monsterpunten uit een CSV-bestand of spreadsheet. Download de tekening als SVG voor je rapport.",
+      },
+      no: {
+        name: "Generator for boreprofiler",
+        description:
+          "Lag en boreprofil med felles dybdeskala fra lagdybder, jordartsbeskrivelser og prøvepunkter i en CSV-fil eller et regneark. Last ned figuren som SVG til rapporten din.",
+      },
+      pl: {
+        name: "Generator profilu otworu wiertniczego",
+        description:
+          "Utwórz profil otworu wiertniczego ze wspólną skalą głębokości. Użyj głębokości warstw, opisów gruntu i punktów pobrania próbek z pliku CSV lub arkusza kalkulacyjnego. Pobierz wykres w formacie SVG do raportu.",
+      },
+      pt: {
+        name: "Gerador de perfis de sondagem",
+        description:
+          "Crie um perfil de sondagem com escala de profundidade comum a partir das profundidades das camadas, descrições do solo e pontos de amostragem de um CSV ou de uma folha de cálculo. Transfira o gráfico em SVG para o seu relatório.",
+      },
+      ru: {
+        name: "Генератор геологических колонок скважин",
+        description:
+          "Постройте геологическую колонку скважины по глубинам слоёв, описаниям грунтов и точкам отбора проб из CSV или электронной таблицы. Скачайте схему с общей шкалой глубины в SVG для отчёта.",
+      },
+      sv: {
+        name: "Generator för borrhålsprofiler",
+        description:
+          "Skapa en borrhålsprofil med gemensam djupskala utifrån lagerdjup, jordartsbeskrivningar och provpunkter i en CSV-fil eller ett kalkylblad. Ladda ner diagrammet som SVG för din rapport.",
+      },
+      th: {
+        name: "เครื่องมือสร้างบันทึกหลุมเจาะ",
+        description:
+          "สร้างแผนภาพบันทึกหลุมเจาะจากข้อมูลความลึกของแต่ละชั้น คำอธิบายดิน และจุดเก็บตัวอย่างในไฟล์ CSV หรือสเปรดชีต โดยใช้มาตราส่วนความลึกเดียวกัน ดาวน์โหลดเป็น SVG เพื่อใส่ในรายงาน",
+      },
+      tr: {
+        name: "Sondaj Logu Oluşturma Aracı",
+        description:
+          "CSV dosyası veya elektronik tablodaki tabaka derinliklerini, zemin tanımlarını ve numune noktalarını ortak derinlik ölçeğine sahip bir sondaj loguna dönüştürün. Raporunuz için çizimi SVG olarak indirin.",
+      },
+      vi: {
+        name: "Trình tạo biểu đồ địa tầng hố khoan",
+        description:
+          "Dùng độ sâu các lớp, mô tả đất và điểm lấy mẫu từ tệp CSV hoặc bảng tính để tạo biểu đồ địa tầng hố khoan trên cùng một thang độ sâu. Tải biểu đồ SVG để chèn vào báo cáo.",
+      },
+      "zh-CN": {
+        name: "钻孔柱状图生成器",
+        description:
+          "从 CSV 或电子表格导入地层深度、岩土描述和取样点，生成使用统一深度标尺的钻孔柱状图。可下载 SVG 图并插入报告。",
+      },
+      "zh-TW": {
+        name: "鑽孔柱狀圖產生器",
+        description:
+          "從 CSV 或試算表匯入地層深度、岩土描述與取樣點，產生使用統一深度標尺的鑽孔柱狀圖。可下載 SVG 圖檔並插入報告。",
+      },
+    },
+    relatedTools: ["dem-elevation-profile", "csv-editor"],
   },
   "bpm-detector": {
     slug: "bpm-detector",
