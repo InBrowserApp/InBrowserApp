@@ -56,7 +56,7 @@ export default function ShopifyCsvValidator({
   return (
     <div className="grid items-start gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.08fr)] lg:gap-6">
       <form
-        className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5"
+        className="grid min-w-0 grid-cols-[minmax(0,1fr)] gap-4 rounded-xl border bg-card p-4 sm:p-5"
         onSubmit={(event) => {
           event.preventDefault()
           checkCsv()
@@ -121,12 +121,12 @@ export default function ShopifyCsvValidator({
         </div>
 
         <div className="flex flex-wrap items-end justify-between gap-3">
-          <label className="grid min-w-0 gap-1.5 text-sm font-medium">
+          <label className="grid max-w-full min-w-0 gap-1.5 text-sm font-medium">
             {messages.importType}
             <select
               value={mode}
               disabled={reading}
-              className="h-9 max-w-full rounded-lg border border-input bg-background px-2 text-base font-normal focus-visible:border-ring focus-visible:outline-2 focus-visible:outline-ring md:text-sm"
+              className="h-9 max-w-full min-w-0 rounded-lg border border-input bg-background px-2 text-base font-normal focus-visible:border-ring focus-visible:outline-2 focus-visible:outline-ring md:text-sm"
               onChange={(event) => setMode(event.currentTarget.value as Mode)}
             >
               <option value="add">{messages.newProducts}</option>
