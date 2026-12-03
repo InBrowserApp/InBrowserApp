@@ -66702,6 +66702,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "touchstone-viewer",
+    language: "ar",
+  },
+  {
+    slug: "touchstone-viewer",
+    language: "de",
+  },
+  {
+    slug: "touchstone-viewer",
+    language: "en",
+  },
+  {
+    slug: "touchstone-viewer",
+    language: "es",
+  },
+  {
+    slug: "touchstone-viewer",
+    language: "fr",
+  },
+  {
+    slug: "touchstone-viewer",
+    language: "he",
+  },
+  {
+    slug: "touchstone-viewer",
+    language: "hi",
+  },
+  {
+    slug: "touchstone-viewer",
+    language: "id",
+  },
+  {
+    slug: "touchstone-viewer",
+    language: "it",
+  },
+  {
+    slug: "touchstone-viewer",
+    language: "ja",
+  },
+  {
+    slug: "touchstone-viewer",
+    language: "ko",
+  },
+  {
+    slug: "touchstone-viewer",
+    language: "ms",
+  },
+  {
+    slug: "touchstone-viewer",
+    language: "nl",
+  },
+  {
+    slug: "touchstone-viewer",
+    language: "no",
+  },
+  {
+    slug: "touchstone-viewer",
+    language: "pl",
+  },
+  {
+    slug: "touchstone-viewer",
+    language: "pt",
+  },
+  {
+    slug: "touchstone-viewer",
+    language: "ru",
+  },
+  {
+    slug: "touchstone-viewer",
+    language: "sv",
+  },
+  {
+    slug: "touchstone-viewer",
+    language: "th",
+  },
+  {
+    slug: "touchstone-viewer",
+    language: "tr",
+  },
+  {
+    slug: "touchstone-viewer",
+    language: "vi",
+  },
+  {
+    slug: "touchstone-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "touchstone-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "tournament-bracket-scheduler",
     language: "ar",
   },

@@ -1,0 +1,31 @@
+{
+  "open": "Touchstone dosyasını aç",
+  "drop": "Bir .s1p veya .s2p dosyasını buraya bırakın",
+  "formats": "Touchstone (.s1p, .s2p, .ts)",
+  "example": "Örnek dene",
+  "clear": "Temizle",
+  "loading": "Ölçüm okunuyor…",
+  "readError": "Dosya okunamadı.",
+  "invalid": "Bu dosya geçersiz veya eksik Touchstone verisi içeriyor.",
+  "unsupported": "Tek uçlu, bir veya iki portlu S parametresi verisi içeren bir Touchstone dosyası açın.",
+  "atLine": "{number}. satır",
+  "magnitude": "Genlik",
+  "magnitudeDb": "Genlik (dB)",
+  "smith": "Smith diyagramı",
+  "frequency": "Frekans",
+  "frequencyAxis": "Frekans ({unit})",
+  "traces": "Eğriler",
+  "marker": "Frekans işaretçisi",
+  "reference": "Referans empedansı",
+  "download": "PNG olarak indir",
+  "downloadError": "Grafik kaydedilemedi. Yeniden indirmeyi deneyin.",
+  "zeroMagnitude": "−∞",
+  "guide": {
+    "openTitle": "S1P veya S2P dosyası nasıl açılır?",
+    "open": "Bir vektör ağ analizöründen (VNA) veya RF simülatöründen dışa aktarılan Touchstone dosyasını açın ya da buraya bırakın. S1P, anten yansıması gibi tek portlu ölçümleri içerir. S2P, bir filtre veya yükselteç üzerinden ileri yöndeki iletim de dahil olmak üzere iki portlu ölçümleri içerir. Görüntüleyici S parametresi verilerini reel ve sanal bileşen (RI), genlik ve açı (MA) veya desibel ve açı (DB) biçimlerinde okur. Dosya tarayıcınızda işlenir.",
+    "readTitle": "Genlik grafiğini ve Smith diyagramını okuma",
+    "read": "Genlik grafiği, her bir S parametresinin frekansa göre nasıl değiştiğini gösterir. S11 ve S22 her porttaki yansımayı, S21 ve S12 ise sırasıyla ileri ve ters yöndeki iletimi gösterir. Genlik, 20 log₁₀|S| formülüyle desibel cinsinden gösterilir. Kompleks yansıma katsayısının frekansla nasıl değiştiğini görmek için Smith diyagramına geçin. Diyagramın merkezi, dosyada kayıtlı referans empedansı ile uyumu gösterir.",
+    "saveTitle": "Rapor için Touchstone grafiğini dışa aktarma",
+    "save": "Grafiği ve dahil etmek istediğiniz eğrileri seçin. Bir ölçüm noktasını incelemek için frekans işaretçisini hareket ettirin. Laboratuvar raporu, tasarım incelemesi veya başka bir ölçümle karşılaştırma için seçtiğiniz grafiği açıklama kutusuyla birlikte PNG olarak indirin."
+  }
+}

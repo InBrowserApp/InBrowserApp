@@ -1,0 +1,4 @@
+{
+  "name": "Touchstone S 参数查看器",
+  "description": "打开 Touchstone S1P 和 S2P 文件，绘制 S 参数幅度随频率变化的曲线和史密斯圆图上的反射曲线，并下载 PNG 图表用于报告。"
+}

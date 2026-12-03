@@ -1,0 +1,31 @@
+{
+  "open": "Mở tệp Touchstone",
+  "drop": "Thả tệp .s1p hoặc .s2p vào đây",
+  "formats": "Touchstone (.s1p, .s2p, .ts)",
+  "example": "Thử với tệp mẫu",
+  "clear": "Xóa",
+  "loading": "Đang đọc dữ liệu đo…",
+  "readError": "Không đọc được tệp.",
+  "invalid": "Tệp này chứa dữ liệu Touchstone không hợp lệ hoặc chưa đầy đủ.",
+  "unsupported": "Hãy mở tệp Touchstone chứa tham số S của một hoặc hai cổng đo đơn đầu (single-ended).",
+  "atLine": "Dòng {number}",
+  "magnitude": "Biên độ",
+  "magnitudeDb": "Biên độ (dB)",
+  "smith": "Giản đồ Smith",
+  "frequency": "Tần số",
+  "frequencyAxis": "Tần số ({unit})",
+  "traces": "Đường biểu diễn",
+  "marker": "Điểm đánh dấu tần số",
+  "reference": "Trở kháng tham chiếu",
+  "download": "Tải PNG",
+  "downloadError": "Không lưu được đồ thị. Hãy thử tải lại.",
+  "zeroMagnitude": "−∞",
+  "guide": {
+    "openTitle": "Cách mở tệp S1P hoặc S2P",
+    "open": "Mở hoặc thả tệp Touchstone do máy phân tích mạng vectơ (VNA) hoặc phần mềm mô phỏng RF xuất ra. Tệp S1P chứa dữ liệu đo một cổng, chẳng hạn như hệ số phản xạ của anten. Tệp S2P chứa dữ liệu đo hai cổng, gồm cả truyền thuận qua bộ lọc hoặc bộ khuếch đại. Trình xem đọc tham số S ở dạng phần thực và phần ảo (RI), biên độ và góc pha (MA), hoặc decibel và góc pha (DB). Tệp được xử lý ngay trong trình duyệt.",
+    "readTitle": "Cách đọc đồ thị biên độ và giản đồ Smith",
+    "read": "Đồ thị biên độ cho thấy từng tham số S thay đổi theo tần số như thế nào. S11 và S22 biểu thị phản xạ tại từng cổng. S21 và S12 lần lượt biểu thị truyền thuận và truyền ngược. Biên độ được biểu diễn bằng 20 log₁₀|S|, tính theo decibel. Chuyển sang giản đồ Smith để xem hệ số phản xạ phức thay đổi theo tần số. Tâm giản đồ là điểm phối hợp với trở kháng tham chiếu ghi trong tệp.",
+    "saveTitle": "Xuất đồ thị Touchstone để đưa vào báo cáo",
+    "save": "Chọn đồ thị và các đường biểu diễn cần đưa vào ảnh. Di chuyển điểm đánh dấu tần số để xem một điểm đo. Tải ảnh PNG gồm đồ thị đã chọn và chú giải để dùng trong báo cáo thí nghiệm, đánh giá thiết kế hoặc so sánh với phép đo khác."
+  }
+}

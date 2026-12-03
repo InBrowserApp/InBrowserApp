@@ -1,0 +1,31 @@
+{
+  "open": "Open Touchstone file",
+  "drop": "Drop a .s1p or .s2p file here",
+  "formats": "Touchstone (.s1p, .s2p, .ts)",
+  "example": "Try an example",
+  "clear": "Clear",
+  "loading": "Reading measurement…",
+  "readError": "The file could not be read.",
+  "invalid": "This file contains invalid or incomplete Touchstone data.",
+  "unsupported": "Open a single-ended, one- or two-port Touchstone file with S-parameter data.",
+  "atLine": "Line {number}",
+  "magnitude": "Magnitude",
+  "magnitudeDb": "Magnitude (dB)",
+  "smith": "Smith chart",
+  "frequency": "Frequency",
+  "frequencyAxis": "Frequency ({unit})",
+  "traces": "Traces",
+  "marker": "Frequency marker",
+  "reference": "Reference impedance",
+  "download": "Download PNG",
+  "downloadError": "The chart could not be saved. Try downloading it again.",
+  "zeroMagnitude": "−∞",
+  "guide": {
+    "openTitle": "How to open an S1P or S2P file",
+    "open": "Open or drop a Touchstone file exported by a vector network analyzer (VNA) or RF simulator. S1P contains one-port measurements such as antenna reflection. S2P contains two-port measurements, including forward transmission through a filter or amplifier. The viewer reads S-parameter data in real/imaginary (RI), magnitude/angle (MA), or decibel/angle (DB) format. The file is processed in your browser.",
+    "readTitle": "Read the magnitude plot and Smith chart",
+    "read": "Use the magnitude plot to see how each S-parameter changes with frequency. S11 and S22 show the reflection at each port, and S21 and S12 show forward and reverse transmission. The magnitude is shown as 20 log₁₀|S| in decibels. Switch to the Smith chart to see how the complex reflection coefficient moves as frequency changes. Its center is a match to the reference impedance recorded in the file.",
+    "saveTitle": "Export a Touchstone plot for a report",
+    "save": "Choose a plot and the traces you want to include. Move the frequency marker to inspect a measurement point. Download a PNG of the selected plot and its legend for a lab report, design review, or comparison with another measurement."
+  }
+}

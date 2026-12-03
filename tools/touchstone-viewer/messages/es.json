@@ -1,0 +1,31 @@
+{
+  "open": "Abrir archivo Touchstone",
+  "drop": "Suelta aquí un archivo .s1p o .s2p",
+  "formats": "Touchstone (.s1p, .s2p, .ts)",
+  "example": "Probar con un ejemplo",
+  "clear": "Borrar",
+  "loading": "Leyendo la medición…",
+  "readError": "No se pudo leer el archivo.",
+  "invalid": "Este archivo contiene datos Touchstone incompletos o no válidos.",
+  "unsupported": "Abre un archivo Touchstone de uno o dos puertos con parámetros S en modo no diferencial (single-ended).",
+  "atLine": "Línea {number}",
+  "magnitude": "Magnitud",
+  "magnitudeDb": "Magnitud (dB)",
+  "smith": "Carta de Smith",
+  "frequency": "Frecuencia",
+  "frequencyAxis": "Frecuencia ({unit})",
+  "traces": "Trazas",
+  "marker": "Marcador de frecuencia",
+  "reference": "Impedancia de referencia",
+  "download": "Descargar PNG",
+  "downloadError": "No se pudo guardar la gráfica. Vuelve a intentar la descarga.",
+  "zeroMagnitude": "−∞",
+  "guide": {
+    "openTitle": "Cómo abrir un archivo S1P o S2P",
+    "open": "Abre o arrastra un archivo Touchstone exportado por un analizador vectorial de redes (VNA) o un simulador de RF. Un archivo S1P contiene mediciones de un puerto, como la reflexión de una antena. Un archivo S2P contiene mediciones de dos puertos, como la transmisión directa a través de un filtro o amplificador. El visor admite parámetros S en formato real e imaginario (RI), magnitud y ángulo (MA), o decibelios y ángulo (DB). El archivo se procesa en el navegador.",
+    "readTitle": "Cómo interpretar la gráfica de magnitud y la carta de Smith",
+    "read": "La gráfica de magnitud muestra cómo cambia cada parámetro S con la frecuencia. S11 y S22 muestran la reflexión en cada puerto. S21 y S12 muestran la transmisión directa e inversa, respectivamente. La magnitud se expresa en decibelios mediante 20 log₁₀|S|. En la carta de Smith puedes observar cómo varía el coeficiente de reflexión complejo con la frecuencia. El centro de la carta corresponde a una adaptación a la impedancia de referencia que figura en el archivo.",
+    "saveTitle": "Cómo exportar una gráfica Touchstone para un informe",
+    "save": "Elige la gráfica y las trazas que quieras incluir. Mueve el marcador de frecuencia para consultar un punto de la medición. Descarga la gráfica seleccionada y su leyenda en PNG para un informe de laboratorio, una revisión de diseño o una comparación con otra medición."
+  }
+}

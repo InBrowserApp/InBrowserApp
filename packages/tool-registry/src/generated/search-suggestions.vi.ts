@@ -3628,6 +3628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "developer",
+    name: "Trình xem tham số S Touchstone",
+    slug: "touchstone-viewer",
+  },
+  {
     category: "games",
     name: "Trình tạo sơ đồ và lịch thi đấu",
     slug: "tournament-bracket-scheduler",

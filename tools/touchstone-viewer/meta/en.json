@@ -1,0 +1,4 @@
+{
+  "name": "Touchstone S-Parameter Viewer",
+  "description": "Open Touchstone S1P and S2P files, plot S-parameter magnitude versus frequency and reflection on a Smith chart, and download PNG plots for reports."
+}

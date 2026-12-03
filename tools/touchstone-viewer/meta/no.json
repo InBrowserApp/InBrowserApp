@@ -1,0 +1,4 @@
+{
+  "name": "Viser for S-parametere i Touchstone-format",
+  "description": "Åpne Touchstone-filer i S1P- og S2P-format. Vis amplituden til S-parameterne som funksjon av frekvensen og refleksjonen i et Smith-diagram. Last ned diagrammene som PNG til rapporter."
+}

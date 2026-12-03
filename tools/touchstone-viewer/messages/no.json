@@ -1,0 +1,31 @@
+{
+  "open": "Åpne Touchstone-fil",
+  "drop": "Slipp en .s1p- eller .s2p-fil her",
+  "formats": "Touchstone (.s1p, .s2p, .ts)",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "loading": "Leser inn måledata …",
+  "readError": "Kunne ikke lese filen.",
+  "invalid": "Filen inneholder ugyldige eller ufullstendige Touchstone-data.",
+  "unsupported": "Åpne en Touchstone-fil med S-parametere for én eller to ubalanserte porter.",
+  "atLine": "Linje {number}",
+  "magnitude": "Amplitude",
+  "magnitudeDb": "Amplitude (dB)",
+  "smith": "Smith-diagram",
+  "frequency": "Frekvens",
+  "frequencyAxis": "Frekvens ({unit})",
+  "traces": "Kurver",
+  "marker": "Frekvensmarkør",
+  "reference": "Referanseimpedans",
+  "download": "Last ned PNG",
+  "downloadError": "Kunne ikke lagre diagrammet. Prøv å laste det ned på nytt.",
+  "zeroMagnitude": "−∞",
+  "guide": {
+    "openTitle": "Slik åpner du en S1P- eller S2P-fil",
+    "open": "Åpne eller slipp en Touchstone-fil som er eksportert fra en vektornettverksanalysator (VNA) eller en RF-simulator. S1P inneholder målinger for én port, for eksempel refleksjon fra en antenne. S2P inneholder målinger for to porter, blant annet transmisjon forover gjennom et filter eller en forsterker. Viseren leser S-parametere som realdel og imaginærdel (RI), amplitude og fasevinkel (MA) eller amplitude i desibel og fasevinkel (DB). Filen behandles i nettleseren din.",
+    "readTitle": "Les av amplitudekurvene og Smith-diagrammet",
+    "read": "Amplitudekurvene viser hvordan hver S-parameter varierer med frekvensen. S11 og S22 viser refleksjon ved hver port, mens S21 og S12 viser transmisjon forover og bakover. Amplituden vises i desibel etter formelen 20 log₁₀|S|. Bytt til Smith-diagrammet for å se hvordan den komplekse refleksjonskoeffisienten endrer seg med frekvensen. Sentrum av diagrammet tilsvarer tilpasning til referanseimpedansen som er oppgitt i filen.",
+    "saveTitle": "Eksporter et Touchstone-diagram til en rapport",
+    "save": "Velg et diagram og kurvene du vil ha med. Flytt frekvensmarkøren for å undersøke et målepunkt. Last ned diagrammet med tegnforklaring som PNG til en laboratorierapport, en konstruksjonsgjennomgang eller en sammenligning med en annen måling."
+  }
+}

@@ -3628,6 +3628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "developer",
+    name: "Visualizador de parâmetros S Touchstone",
+    slug: "touchstone-viewer",
+  },
+  {
     category: "games",
     name: "Gerador de chaveamento e calendário de torneios",
     slug: "tournament-bracket-scheduler",
