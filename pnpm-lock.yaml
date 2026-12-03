@@ -1860,12 +1860,12 @@ importers:
 
   packages/lib/geospatial:
     dependencies:
-      '@tmcw/togeojson':
-        specifier: 'catalog:'
-        version: 7.1.4
       '@mapbox/vector-tile':
         specifier: 'catalog:'
         version: 3.0.0
+      '@tmcw/togeojson':
+        specifier: 'catalog:'
+        version: 7.1.4
       '@types/geojson':
         specifier: 'catalog:'
         version: 7946.0.16
