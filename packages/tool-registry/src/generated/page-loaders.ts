@@ -117,6 +117,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "bridge-hand-editor": () => import("@tool/bridge-hand-editor/page"),
   "browser-media-codec-test": () =>
     import("@tool/browser-media-codec-test/page"),
+  "bulk-barcode-label-generator": () =>
+    import("@tool/bulk-barcode-label-generator/page"),
   "business-days-calculator": () =>
     import("@tool/business-days-calculator/page"),
   "cad-measurement": () => import("@tool/cad-measurement/page"),

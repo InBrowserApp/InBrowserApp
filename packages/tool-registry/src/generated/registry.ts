@@ -6606,7 +6606,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["barcode"],
-    relatedTools: ["barcode-reader", "qr-code-generator"],
+    relatedTools: [
+      "bulk-barcode-label-generator",
+      "barcode-reader",
+      "qr-code-generator",
+    ],
   },
   {
     slug: "barcode-reader",
@@ -11375,6 +11379,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["media-inspection"],
     relatedTools: ["media-info-viewer", "audio-recorder", "screen-recorder"],
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    category: "image",
+    icon: "barcode",
+    tags: [
+      "bulk barcode generator from CSV",
+      "barcode label maker",
+      "QR code",
+      "Code 128",
+      "SKU",
+      "Avery",
+      "labels",
+      "print",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء ملصقات الباركود ورموز QR دفعة واحدة",
+        description:
+          "أنشئ ملصقات الباركود ورموز QR دفعة واحدة من ملف CSV. اختر أعمدة رموز المنتجات (SKU) أو معرّفات الأصول أو أرقام التذاكر، ثم عاين أوراق ملصقات Avery واطبعها أو احفظها بصيغة PDF.",
+      },
+      de: {
+        name: "Barcode- und QR-Code-Etiketten in Serie erstellen",
+        description:
+          "Erstelle Barcode- und QR-Code-Etiketten in Serie aus einer CSV-Datei. Wähle die Spalten für Artikelnummern, Inventarnummern oder Ticketnummern, prüfe die Vorschau für Avery-Etikettenbögen und drucke sie oder speichere sie als PDF.",
+      },
+      en: {
+        name: "Bulk Barcode & QR Code Label Maker",
+        description:
+          "Generate barcode and QR code labels in bulk from CSV. Map SKUs, asset IDs, or ticket numbers, preview Avery label sheets, and print or save as PDF.",
+      },
+      es: {
+        name: "Etiquetas con códigos de barras y QR en lote",
+        description:
+          "Genera etiquetas con códigos de barras y QR en lote desde un CSV. Usa SKU, identificadores de activos o números de entradas, revisa las hojas Avery e imprime o guarda como PDF.",
+      },
+      fr: {
+        name: "Création d’étiquettes code-barres et QR par lot",
+        description:
+          "Créez des étiquettes avec codes-barres ou codes QR à partir d’un CSV. Associez les références SKU, les numéros d’inventaire ou de billet, prévisualisez les planches Avery, puis imprimez-les ou enregistrez-les en PDF.",
+      },
+      he: {
+        name: "יצירת מדבקות ברקוד ו־QR בכמות גדולה",
+        description:
+          "צרו מדבקות ברקוד וקודי QR בכמות גדולה מקובץ CSV. בחרו עמודות למק״טים, למזהי נכסים או למספרי כרטיסים, ובדקו את גיליונות Avery לפני הדפסה או שמירה כ־PDF.",
+      },
+      hi: {
+        name: "बैच बारकोड और QR कोड लेबल जनरेटर",
+        description:
+          "CSV से एक साथ कई बारकोड और QR कोड लेबल बनाएँ। SKU, एसेट आईडी या टिकट नंबर वाले कॉलम चुनें, Avery लेबल शीट का प्रीव्यू देखें और प्रिंट करें या PDF सेव करें।",
+      },
+      id: {
+        name: "Buat Label Kode Batang dan QR Sekaligus",
+        description:
+          "Buat banyak label kode batang dan kode QR dari CSV. Pilih kolom SKU, ID aset, atau nomor tiket, pratinjau lembar label Avery, lalu cetak atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Etichette con codici a barre e QR in serie",
+        description:
+          "Genera etichette con codici a barre e QR in serie da un CSV. Associa SKU, numeri di inventario o di biglietto, controlla l’anteprima dei fogli Avery e stampa o salva in PDF.",
+      },
+      ja: {
+        name: "バーコード・QRコードラベル一括作成",
+        description:
+          "CSVからバーコードやQRコードのラベルを一括作成。SKU、資産管理番号、チケット番号などの列を選び、Averyのラベル用紙をプレビューして印刷またはPDF保存できます。",
+      },
+      ko: {
+        name: "바코드·QR 코드 라벨 일괄 만들기",
+        description:
+          "CSV에서 바코드와 QR 코드 라벨을 일괄로 만드세요. SKU, 자산 번호, 티켓 번호가 있는 열을 선택하고 Avery 라벨지를 미리 본 뒤 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Jana Label Kod Bar dan Kod QR Secara Pukal",
+        description:
+          "Jana label kod bar dan kod QR secara pukal daripada CSV. Pilih lajur SKU, ID aset atau nombor tiket, pratonton helaian label Avery, kemudian cetak atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Barcode- en QR-code-etiketten in bulk maken",
+        description:
+          "Maak in bulk etiketten met barcodes en QR-codes vanuit een CSV. Kies kolommen met SKU's, inventarisnummers of ticketnummers, bekijk Avery-vellen en druk af of sla op als PDF.",
+      },
+      no: {
+        name: "Lag strekkode- og QR-etiketter i serie",
+        description:
+          "Lag mange etiketter med strekkoder og QR-koder fra CSV. Velg kolonner med varenummer, inventarnummer eller billettnumre, forhåndsvis Avery-ark og skriv ut eller lagre som PDF.",
+      },
+      pl: {
+        name: "Masowe tworzenie etykiet z kodami kreskowymi i QR",
+        description:
+          "Twórz serie etykiet z kodami kreskowymi i QR na podstawie CSV. Wybierz kolumny z kodami SKU, numerami inwentarzowymi lub biletów, sprawdź arkusze Avery i wydrukuj lub zapisz PDF.",
+      },
+      pt: {
+        name: "Etiquetas com códigos de barras e QR em lote",
+        description:
+          "Crie etiquetas com códigos de barras e QR em lote a partir de CSV. Escolha SKUs, números de patrimônio ou de ingresso, confira as folhas Avery e imprima ou salve em PDF.",
+      },
+      ru: {
+        name: "Пакетное создание этикеток со штрихкодами и QR-кодами",
+        description:
+          "Создавайте этикетки со штрихкодами и QR-кодами из CSV. Выберите столбцы с артикулами, инвентарными номерами или номерами билетов, просмотрите листы Avery и распечатайте их или сохраните в PDF.",
+      },
+      sv: {
+        name: "Skapa streckkods- och QR-etiketter i bulk",
+        description:
+          "Skapa många etiketter med streckkoder och QR-koder från CSV. Välj kolumner med artikelnummer, inventarienummer eller biljettnummer, förhandsgranska Avery-ark och skriv ut eller spara som PDF.",
+      },
+      th: {
+        name: "สร้างฉลากบาร์โค้ดและ QR Code แบบกลุ่ม",
+        description:
+          "สร้างฉลากบาร์โค้ดและ QR Code หลายรายการพร้อมกันจาก CSV เลือกคอลัมน์ SKU รหัสทรัพย์สิน หรือหมายเลขตั๋ว ดูตัวอย่างแผ่นฉลาก Avery แล้วพิมพ์หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Toplu Barkod ve QR Kod Etiketi Oluşturucu",
+        description:
+          "CSV dosyasından toplu barkod ve QR kod etiketleri oluşturun. SKU, varlık kimliği veya bilet numarası sütununu seçin, Avery etiket yapraklarını önizleyin, yazdırın ya da PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Tạo nhãn mã vạch và mã QR hàng loạt",
+        description:
+          "Tạo hàng loạt nhãn mã vạch và mã QR từ CSV. Chọn cột chứa SKU, mã tài sản hoặc số vé, xem trước tờ nhãn Avery rồi in hoặc lưu dưới dạng PDF.",
+      },
+      "zh-CN": {
+        name: "批量条码与二维码标签生成器",
+        description:
+          "从 CSV 批量生成条形码和二维码标签。选择 SKU、资产编号或票号所在的列，预览整张 Avery 标签纸，再打印或另存为 PDF。",
+      },
+      "zh-TW": {
+        name: "條碼與 QR Code 標籤批次產生器",
+        description:
+          "匯入 CSV，批次產生條碼和 QR Code 標籤。選擇 SKU、資產編號或票號所在的欄位，預覽整張 Avery 標籤紙，再列印或另存為 PDF。",
+      },
+    },
+    relatedGroups: ["barcode", "qr-code"],
+    relatedTools: [
+      "barcode-generator",
+      "qr-code-generator",
+      "mailing-label-printer",
+      "csv-editor",
+    ],
   },
   {
     slug: "business-days-calculator",
@@ -51803,6 +51946,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedTools: [
+      "bulk-barcode-label-generator",
       "printer-test-page-generator",
       "invoice-receipt-generator",
       "csv-editor",
@@ -70908,7 +71052,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["qr-code"],
-    relatedTools: ["qr-code-reader", "barcode-generator"],
+    relatedTools: [
+      "bulk-barcode-label-generator",
+      "qr-code-reader",
+      "barcode-generator",
+    ],
   },
   {
     slug: "qr-code-reader",
@@ -104315,7 +104463,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["barcode"],
-    relatedTools: ["barcode-reader", "qr-code-generator"],
+    relatedTools: [
+      "bulk-barcode-label-generator",
+      "barcode-reader",
+      "qr-code-generator",
+    ],
   },
   "barcode-reader": {
     slug: "barcode-reader",
@@ -109084,6 +109236,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["media-inspection"],
     relatedTools: ["media-info-viewer", "audio-recorder", "screen-recorder"],
+  },
+  "bulk-barcode-label-generator": {
+    slug: "bulk-barcode-label-generator",
+    category: "image",
+    icon: "barcode",
+    tags: [
+      "bulk barcode generator from CSV",
+      "barcode label maker",
+      "QR code",
+      "Code 128",
+      "SKU",
+      "Avery",
+      "labels",
+      "print",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء ملصقات الباركود ورموز QR دفعة واحدة",
+        description:
+          "أنشئ ملصقات الباركود ورموز QR دفعة واحدة من ملف CSV. اختر أعمدة رموز المنتجات (SKU) أو معرّفات الأصول أو أرقام التذاكر، ثم عاين أوراق ملصقات Avery واطبعها أو احفظها بصيغة PDF.",
+      },
+      de: {
+        name: "Barcode- und QR-Code-Etiketten in Serie erstellen",
+        description:
+          "Erstelle Barcode- und QR-Code-Etiketten in Serie aus einer CSV-Datei. Wähle die Spalten für Artikelnummern, Inventarnummern oder Ticketnummern, prüfe die Vorschau für Avery-Etikettenbögen und drucke sie oder speichere sie als PDF.",
+      },
+      en: {
+        name: "Bulk Barcode & QR Code Label Maker",
+        description:
+          "Generate barcode and QR code labels in bulk from CSV. Map SKUs, asset IDs, or ticket numbers, preview Avery label sheets, and print or save as PDF.",
+      },
+      es: {
+        name: "Etiquetas con códigos de barras y QR en lote",
+        description:
+          "Genera etiquetas con códigos de barras y QR en lote desde un CSV. Usa SKU, identificadores de activos o números de entradas, revisa las hojas Avery e imprime o guarda como PDF.",
+      },
+      fr: {
+        name: "Création d’étiquettes code-barres et QR par lot",
+        description:
+          "Créez des étiquettes avec codes-barres ou codes QR à partir d’un CSV. Associez les références SKU, les numéros d’inventaire ou de billet, prévisualisez les planches Avery, puis imprimez-les ou enregistrez-les en PDF.",
+      },
+      he: {
+        name: "יצירת מדבקות ברקוד ו־QR בכמות גדולה",
+        description:
+          "צרו מדבקות ברקוד וקודי QR בכמות גדולה מקובץ CSV. בחרו עמודות למק״טים, למזהי נכסים או למספרי כרטיסים, ובדקו את גיליונות Avery לפני הדפסה או שמירה כ־PDF.",
+      },
+      hi: {
+        name: "बैच बारकोड और QR कोड लेबल जनरेटर",
+        description:
+          "CSV से एक साथ कई बारकोड और QR कोड लेबल बनाएँ। SKU, एसेट आईडी या टिकट नंबर वाले कॉलम चुनें, Avery लेबल शीट का प्रीव्यू देखें और प्रिंट करें या PDF सेव करें।",
+      },
+      id: {
+        name: "Buat Label Kode Batang dan QR Sekaligus",
+        description:
+          "Buat banyak label kode batang dan kode QR dari CSV. Pilih kolom SKU, ID aset, atau nomor tiket, pratinjau lembar label Avery, lalu cetak atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Etichette con codici a barre e QR in serie",
+        description:
+          "Genera etichette con codici a barre e QR in serie da un CSV. Associa SKU, numeri di inventario o di biglietto, controlla l’anteprima dei fogli Avery e stampa o salva in PDF.",
+      },
+      ja: {
+        name: "バーコード・QRコードラベル一括作成",
+        description:
+          "CSVからバーコードやQRコードのラベルを一括作成。SKU、資産管理番号、チケット番号などの列を選び、Averyのラベル用紙をプレビューして印刷またはPDF保存できます。",
+      },
+      ko: {
+        name: "바코드·QR 코드 라벨 일괄 만들기",
+        description:
+          "CSV에서 바코드와 QR 코드 라벨을 일괄로 만드세요. SKU, 자산 번호, 티켓 번호가 있는 열을 선택하고 Avery 라벨지를 미리 본 뒤 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Jana Label Kod Bar dan Kod QR Secara Pukal",
+        description:
+          "Jana label kod bar dan kod QR secara pukal daripada CSV. Pilih lajur SKU, ID aset atau nombor tiket, pratonton helaian label Avery, kemudian cetak atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Barcode- en QR-code-etiketten in bulk maken",
+        description:
+          "Maak in bulk etiketten met barcodes en QR-codes vanuit een CSV. Kies kolommen met SKU's, inventarisnummers of ticketnummers, bekijk Avery-vellen en druk af of sla op als PDF.",
+      },
+      no: {
+        name: "Lag strekkode- og QR-etiketter i serie",
+        description:
+          "Lag mange etiketter med strekkoder og QR-koder fra CSV. Velg kolonner med varenummer, inventarnummer eller billettnumre, forhåndsvis Avery-ark og skriv ut eller lagre som PDF.",
+      },
+      pl: {
+        name: "Masowe tworzenie etykiet z kodami kreskowymi i QR",
+        description:
+          "Twórz serie etykiet z kodami kreskowymi i QR na podstawie CSV. Wybierz kolumny z kodami SKU, numerami inwentarzowymi lub biletów, sprawdź arkusze Avery i wydrukuj lub zapisz PDF.",
+      },
+      pt: {
+        name: "Etiquetas com códigos de barras e QR em lote",
+        description:
+          "Crie etiquetas com códigos de barras e QR em lote a partir de CSV. Escolha SKUs, números de patrimônio ou de ingresso, confira as folhas Avery e imprima ou salve em PDF.",
+      },
+      ru: {
+        name: "Пакетное создание этикеток со штрихкодами и QR-кодами",
+        description:
+          "Создавайте этикетки со штрихкодами и QR-кодами из CSV. Выберите столбцы с артикулами, инвентарными номерами или номерами билетов, просмотрите листы Avery и распечатайте их или сохраните в PDF.",
+      },
+      sv: {
+        name: "Skapa streckkods- och QR-etiketter i bulk",
+        description:
+          "Skapa många etiketter med streckkoder och QR-koder från CSV. Välj kolumner med artikelnummer, inventarienummer eller biljettnummer, förhandsgranska Avery-ark och skriv ut eller spara som PDF.",
+      },
+      th: {
+        name: "สร้างฉลากบาร์โค้ดและ QR Code แบบกลุ่ม",
+        description:
+          "สร้างฉลากบาร์โค้ดและ QR Code หลายรายการพร้อมกันจาก CSV เลือกคอลัมน์ SKU รหัสทรัพย์สิน หรือหมายเลขตั๋ว ดูตัวอย่างแผ่นฉลาก Avery แล้วพิมพ์หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Toplu Barkod ve QR Kod Etiketi Oluşturucu",
+        description:
+          "CSV dosyasından toplu barkod ve QR kod etiketleri oluşturun. SKU, varlık kimliği veya bilet numarası sütununu seçin, Avery etiket yapraklarını önizleyin, yazdırın ya da PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Tạo nhãn mã vạch và mã QR hàng loạt",
+        description:
+          "Tạo hàng loạt nhãn mã vạch và mã QR từ CSV. Chọn cột chứa SKU, mã tài sản hoặc số vé, xem trước tờ nhãn Avery rồi in hoặc lưu dưới dạng PDF.",
+      },
+      "zh-CN": {
+        name: "批量条码与二维码标签生成器",
+        description:
+          "从 CSV 批量生成条形码和二维码标签。选择 SKU、资产编号或票号所在的列，预览整张 Avery 标签纸，再打印或另存为 PDF。",
+      },
+      "zh-TW": {
+        name: "條碼與 QR Code 標籤批次產生器",
+        description:
+          "匯入 CSV，批次產生條碼和 QR Code 標籤。選擇 SKU、資產編號或票號所在的欄位，預覽整張 Avery 標籤紙，再列印或另存為 PDF。",
+      },
+    },
+    relatedGroups: ["barcode", "qr-code"],
+    relatedTools: [
+      "barcode-generator",
+      "qr-code-generator",
+      "mailing-label-printer",
+      "csv-editor",
+    ],
   },
   "business-days-calculator": {
     slug: "business-days-calculator",
@@ -149512,6 +149803,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedTools: [
+      "bulk-barcode-label-generator",
       "printer-test-page-generator",
       "invoice-receipt-generator",
       "csv-editor",
@@ -168617,7 +168909,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["qr-code"],
-    relatedTools: ["qr-code-reader", "barcode-generator"],
+    relatedTools: [
+      "bulk-barcode-label-generator",
+      "qr-code-reader",
+      "barcode-generator",
+    ],
   },
   "qr-code-reader": {
     slug: "qr-code-reader",

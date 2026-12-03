@@ -433,6 +433,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "browser-media-codec-test",
   },
   {
+    category: "image",
+    name: "批量条码与二维码标签生成器",
+    slug: "bulk-barcode-label-generator",
+  },
+  {
     category: "time",
     name: "工作日计算器",
     slug: "business-days-calculator",

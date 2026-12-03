@@ -1,0 +1,4 @@
+{
+  "name": "Buat Label Kode Batang dan QR Sekaligus",
+  "description": "Buat banyak label kode batang dan kode QR dari CSV. Pilih kolom SKU, ID aset, atau nomor tiket, pratinjau lembar label Avery, lalu cetak atau simpan sebagai PDF."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Etiquetas con códigos de barras y QR en lote",
+  "description": "Genera etiquetas con códigos de barras y QR en lote desde un CSV. Usa SKU, identificadores de activos o números de entradas, revisa las hojas Avery e imprime o guarda como PDF."
+}

@@ -433,6 +433,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "browser-media-codec-test",
   },
   {
+    category: "image",
+    name: "Jana Label Kod Bar dan Kod QR Secara Pukal",
+    slug: "bulk-barcode-label-generator",
+  },
+  {
     category: "time",
     name: "Pengira hari bekerja",
     slug: "business-days-calculator",

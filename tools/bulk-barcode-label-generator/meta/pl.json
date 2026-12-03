@@ -1,0 +1,4 @@
+{
+  "name": "Masowe tworzenie etykiet z kodami kreskowymi i QR",
+  "description": "Twórz serie etykiet z kodami kreskowymi i QR na podstawie CSV. Wybierz kolumny z kodami SKU, numerami inwentarzowymi lub biletów, sprawdź arkusze Avery i wydrukuj lub zapisz PDF."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Toplu Barkod ve QR Kod Etiketi Oluşturucu",
+  "description": "CSV dosyasından toplu barkod ve QR kod etiketleri oluşturun. SKU, varlık kimliği veya bilet numarası sütununu seçin, Avery etiket yapraklarını önizleyin, yazdırın ya da PDF olarak kaydedin."
+}

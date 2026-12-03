@@ -1,0 +1,92 @@
+.bc-sheet {
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+  color: #171717;
+  font-family: Arial, sans-serif;
+}
+
+.bc-sheet-preview {
+  container-type: inline-size;
+}
+
+.bc-label {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: var(--bc-pad);
+}
+
+.bc-sheet-preview .bc-label {
+  outline: 1px dashed #b6c0ce;
+  outline-offset: -1px;
+}
+
+.bc-barcode {
+  max-width: 100%;
+  height: var(--bc-bar-height);
+  flex: none;
+}
+
+.bc-qr {
+  flex: 1;
+  min-height: 0;
+}
+
+.bc-caption {
+  display: block;
+  max-width: 100%;
+  flex: 0 0 var(--bc-caption);
+  overflow: hidden;
+  font-size: var(--bc-font);
+  line-height: var(--bc-caption);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+@media screen {
+  .bc-print {
+    display: none;
+  }
+}
+
+@media print {
+  @page bc-letter {
+    size: letter;
+    margin: 0;
+  }
+
+  @page bc-a4 {
+    size: A4;
+    margin: 0;
+  }
+
+  body:has(> .bc-print) {
+    display: block !important;
+    margin: 0 !important;
+  }
+
+  body:has(> .bc-print) > :not(.bc-print) {
+    display: none !important;
+  }
+
+  .bc-print[data-layout="letter"] .bc-sheet {
+    page: bc-letter;
+  }
+
+  .bc-print[data-layout="a4"] .bc-sheet {
+    page: bc-a4;
+  }
+
+  .bc-sheet-print {
+    break-inside: avoid;
+    break-after: page;
+  }
+
+  .bc-sheet-print:last-child {
+    break-after: auto;
+  }
+}

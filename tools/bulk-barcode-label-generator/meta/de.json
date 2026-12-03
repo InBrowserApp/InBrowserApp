@@ -1,0 +1,4 @@
+{
+  "name": "Barcode- und QR-Code-Etiketten in Serie erstellen",
+  "description": "Erstelle Barcode- und QR-Code-Etiketten in Serie aus einer CSV-Datei. Wähle die Spalten für Artikelnummern, Inventarnummern oder Ticketnummern, prüfe die Vorschau für Avery-Etikettenbögen und drucke sie oder speichere sie als PDF."
+}

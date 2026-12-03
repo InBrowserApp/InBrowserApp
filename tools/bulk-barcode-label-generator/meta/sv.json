@@ -1,0 +1,4 @@
+{
+  "name": "Skapa streckkods- och QR-etiketter i bulk",
+  "description": "Skapa många etiketter med streckkoder och QR-koder från CSV. Välj kolumner med artikelnummer, inventarienummer eller biljettnummer, förhandsgranska Avery-ark och skriv ut eller spara som PDF."
+}

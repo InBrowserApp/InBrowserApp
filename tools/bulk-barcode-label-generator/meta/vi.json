@@ -1,0 +1,4 @@
+{
+  "name": "Tạo nhãn mã vạch và mã QR hàng loạt",
+  "description": "Tạo hàng loạt nhãn mã vạch và mã QR từ CSV. Chọn cột chứa SKU, mã tài sản hoặc số vé, xem trước tờ nhãn Avery rồi in hoặc lưu dưới dạng PDF."
+}

@@ -93,6 +93,7 @@
     "@tool/bpmn-viewer": "workspace:*",
     "@tool/bridge-hand-editor": "workspace:*",
     "@tool/browser-media-codec-test": "workspace:*",
+    "@tool/bulk-barcode-label-generator": "workspace:*",
     "@tool/business-days-calculator": "workspace:*",
     "@tool/cad-measurement": "workspace:*",
     "@tool/caj-to-pdf-converter": "workspace:*",

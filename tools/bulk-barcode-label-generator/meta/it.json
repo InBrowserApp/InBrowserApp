@@ -1,0 +1,4 @@
+{
+  "name": "Etichette con codici a barre e QR in serie",
+  "description": "Genera etichette con codici a barre e QR in serie da un CSV. Associa SKU, numeri di inventario o di biglietto, controlla l’anteprima dei fogli Avery e stampa o salva in PDF."
+}
