@@ -32,5 +32,7 @@
   "previewError": "Pasangan halaman ini tidak dapat dipratonton. Pilih pasangan lain untuk meneruskan.",
   "noVisualChanges": "Tiada perbezaan visual antara kedua-dua halaman ini.",
   "noTextChanges": "Teks yang boleh dipilih adalah sama pada kedua-dua halaman.",
-  "noText": "Halaman ini tiada teks yang boleh dipilih."
+  "noText": "Halaman ini tiada teks yang boleh dipilih.",
+  "focus": "Luaskan ruang kerja",
+  "exitFocus": "Keluar ruang kerja diperluas"
 }

@@ -22,5 +22,7 @@
   "layer": "Lớp",
   "countHint": "Số đếm bao gồm các hình và đoạn thẳng được hiển thị.",
   "match": "Hình học hiển thị của hai bản vẽ trùng nhau.",
-  "panHint": "Phóng to và kéo để xem chi tiết."
+  "panHint": "Phóng to và kéo để xem chi tiết.",
+  "focus": "Mở rộng không gian làm việc",
+  "exitFocus": "Thoát chế độ mở rộng"
 }

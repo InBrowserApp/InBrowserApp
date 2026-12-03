@@ -42,5 +42,7 @@
     "workflow": "Bir hattı yolculara gösterilen adıyla veya hat kimliğiyle bulun. Güzergâhı, durak sırasını ve varış ile kalkış saatlerini görmek için bir sefer seçin. Düzenli seferleri ve takvim istisnalarını kontrol etmek için bir hizmet tarihi seçin veya tüm seferlere göz atın. GTFS’de 25:10:00 gibi bir saat, bir sonraki takvim günü saat 01.10’u belirtir ve aynı hizmet gününe aittir.",
     "filesTitle": "GTFS hat haritasında neler gösterilir?",
     "files": "Görüntüleyici routes.txt, stops.txt, trips.txt ve stop_times.txt dosyalarını okur. Seçilen seferin güzergâhı shapes.txt dosyasında tanımlıysa haritada bu çizgi gösterilir. Aksi durumda konumu bilinen duraklar düz çizgilerle birleştirilir. Dışa aktarılan verilerde yanlış konumdaki durakları, beklenmeyen durak sıralarını ve eksik ya da olağan dışı saatleri bulmak için haritayı sefer saatleriyle karşılaştırın."
-  }
+  },
+  "focus": "Çalışma alanını genişlet",
+  "exitFocus": "Genişletilmiş görünümden çık"
 }

@@ -17,5 +17,7 @@
   "impedance": "高阻态",
   "empty": "添加信号并输入波形，即可开始绘制时序图。",
   "svg": "下载 SVG",
-  "wavejson": "下载 WaveJSON"
+  "wavejson": "下载 WaveJSON",
+  "focus": "展开工作区",
+  "exitFocus": "退出展开模式"
 }

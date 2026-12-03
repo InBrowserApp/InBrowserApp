@@ -32,5 +32,7 @@
   "previewError": "Det gick inte att visa sidparet. Välj ett annat sidpar.",
   "noVisualChanges": "Sidparet har inga synliga skillnader.",
   "noTextChanges": "Den markerbara texten är densamma.",
-  "noText": "De här sidorna har ingen text som kan markeras."
+  "noText": "De här sidorna har ingen text som kan markeras.",
+  "focus": "Utöka arbetsytan",
+  "exitFocus": "Lämna utökad arbetsyta"
 }

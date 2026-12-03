@@ -34,5 +34,7 @@
   "fitImage": "이미지 맞춤",
   "graphWorkspace": "그래프 작업 영역",
   "moveView": "이미지 이동",
-  "localProcessing": "이미지는 브라우저에만 남습니다."
+  "localProcessing": "이미지는 브라우저에만 남습니다.",
+  "focus": "작업 공간 확장",
+  "exitFocus": "작업 공간 확장 종료"
 }

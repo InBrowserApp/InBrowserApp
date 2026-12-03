@@ -32,5 +32,7 @@
   "previewError": "Nie udało się wyświetlić podglądu tej pary. Wybierz inną parę stron.",
   "noVisualChanges": "W tej parze nie ma różnic w wyglądzie.",
   "noTextChanges": "Tekst, który można zaznaczyć, jest taki sam.",
-  "noText": "Na tych stronach nie ma tekstu, który można zaznaczyć."
+  "noText": "Na tych stronach nie ma tekstu, który można zaznaczyć.",
+  "focus": "Powiększ obszar roboczy",
+  "exitFocus": "Opuść powiększony widok"
 }

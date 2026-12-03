@@ -38,5 +38,7 @@
   "downloaded": "Geschwärzte PDF heruntergeladen.",
   "openError": "Die PDF-Datei konnte nicht geöffnet werden. Wähle eine lesbare PDF-Datei ohne Passwortschutz.",
   "previewError": "Diese Seite konnte nicht angezeigt werden.",
-  "exportError": "Die PDF-Datei konnte nicht exportiert werden. Versuche es erneut oder verwende eine kleinere Datei."
+  "exportError": "Die PDF-Datei konnte nicht exportiert werden. Versuche es erneut oder verwende eine kleinere Datei.",
+  "focus": "Arbeitsbereich vergrößern",
+  "exitFocus": "Vergrößerten Arbeitsbereich verlassen"
 }

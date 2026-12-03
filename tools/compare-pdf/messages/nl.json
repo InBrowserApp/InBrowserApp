@@ -32,5 +32,7 @@
   "previewError": "Dit paginapaar kan niet worden weergegeven. Kies een ander paginapaar.",
   "noVisualChanges": "Dit paginapaar heeft geen zichtbare verschillen.",
   "noTextChanges": "De selecteerbare tekst komt overeen.",
-  "noText": "Deze pagina’s bevatten geen selecteerbare tekst."
+  "noText": "Deze pagina’s bevatten geen selecteerbare tekst.",
+  "focus": "Werkruimte vergroten",
+  "exitFocus": "Vergrote werkruimte sluiten"
 }

@@ -29,5 +29,7 @@
   "centimeters": "Centimeter (cm)",
   "meters": "Meter (m)",
   "inches": "Tum (in)",
-  "feet": "Fot (ft)"
+  "feet": "Fot (ft)",
+  "focus": "Utöka arbetsytan",
+  "exitFocus": "Lämna utökad arbetsyta"
 }

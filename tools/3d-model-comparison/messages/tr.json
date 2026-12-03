@@ -26,5 +26,7 @@
   "height": "Yükseklik (Y)",
   "depth": "Derinlik (Z)",
   "triangles": "Üçgen sayısı",
-  "fileSize": "Dosya boyutu"
+  "fileSize": "Dosya boyutu",
+  "focus": "Çalışma alanını genişlet",
+  "exitFocus": "Genişletilmiş görünümden çık"
 }

@@ -13,5 +13,7 @@
   "noGeometry": "這份 GeoJSON 沒有可顯示的圖形。",
   "noProperties": "此圖徵沒有屬性。",
   "invalid": "無法開啟這份 GeoJSON。請確認其中包含有效的 GeoJSON 幾何資料。",
-  "feature": "圖徵 {number}"
+  "feature": "圖徵 {number}",
+  "focus": "展開工作區",
+  "exitFocus": "結束展開工作區"
 }

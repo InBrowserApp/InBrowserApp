@@ -19,5 +19,7 @@
   "actualSize": "Saiz sebenar",
   "downloadSvg": "Muat turun SVG",
   "downloadPdf": "Muat turun PDF",
-  "pdfError": "PDF tidak dapat dihasilkan. Cuba muat turun graf sekali lagi."
+  "pdfError": "PDF tidak dapat dihasilkan. Cuba muat turun graf sekali lagi.",
+  "focus": "Luaskan ruang kerja",
+  "exitFocus": "Keluar ruang kerja diperluas"
 }

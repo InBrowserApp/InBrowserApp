@@ -13,5 +13,7 @@
   "elevation": "Ketinggian",
   "profile": "Profil ketinggian",
   "noElevation": "Tiada ketinggian direkodkan untuk trek atau laluan ini.",
-  "waypoint": "Titik laluan {number}"
+  "waypoint": "Titik laluan {number}",
+  "focus": "Luaskan ruang kerja",
+  "exitFocus": "Keluar ruang kerja diperluas"
 }

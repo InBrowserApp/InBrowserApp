@@ -32,5 +32,7 @@
   "previewError": "Bu sayfa çifti önizlenemedi. Devam etmek için başka bir çift seçin.",
   "noVisualChanges": "Bu sayfa çiftinde görsel fark yok.",
   "noTextChanges": "Seçilebilir metinler aynı.",
-  "noText": "Bu sayfalarda seçilebilir metin yok."
+  "noText": "Bu sayfalarda seçilebilir metin yok.",
+  "focus": "Çalışma alanını genişlet",
+  "exitFocus": "Genişletilmiş görünümden çık"
 }

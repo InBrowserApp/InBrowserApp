@@ -19,5 +19,7 @@
   "actualSize": "Gerçek boyut",
   "downloadSvg": "SVG indir",
   "downloadPdf": "PDF indir",
-  "pdfError": "PDF oluşturulamadı. Grafı yeniden indirmeyi deneyin."
+  "pdfError": "PDF oluşturulamadı. Grafı yeniden indirmeyi deneyin.",
+  "focus": "Çalışma alanını genişlet",
+  "exitFocus": "Genişletilmiş görünümden çık"
 }

@@ -33,5 +33,7 @@
   "openError": "Não foi possível abrir este PDF. Escolha um PDF legível e desbloqueado e tente novamente.",
   "previewError": "Não foi possível mostrar a prévia desta página. Selecione outra para continuar.",
   "exportError": "Não foi possível salvar o PDF cortado. Tente novamente.",
-  "invalidMargins": "Essas margens ocultam toda a página {page}. Use valores menores."
+  "invalidMargins": "Essas margens ocultam toda a página {page}. Use valores menores.",
+  "focus": "Expandir área de trabalho",
+  "exitFocus": "Sair da área expandida"
 }

@@ -38,5 +38,7 @@
   "downloaded": "Maskerad PDF har laddats ner.",
   "openError": "Det gick inte att öppna PDF-filen. Välj en läsbar PDF-fil som inte är låst.",
   "previewError": "Det gick inte att visa sidan.",
-  "exportError": "Det gick inte att exportera PDF-filen. Försök igen eller använd en mindre PDF-fil."
+  "exportError": "Det gick inte att exportera PDF-filen. Försök igen eller använd en mindre PDF-fil.",
+  "focus": "Utöka arbetsytan",
+  "exitFocus": "Lämna utökad arbetsyta"
 }

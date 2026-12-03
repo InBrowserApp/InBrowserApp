@@ -41,5 +41,7 @@
   "step2": "Open Relationships and select a foreign key column and the column it references. Choose many-to-one for cases such as several orders belonging to one customer, or one-to-one when a single row on each side can be linked.",
   "step3": "Drag table headers to arrange the diagram or use Auto layout. Save a JSON project to edit it later, or export SVG for documentation.",
   "privacyHeading": "Keep schema files in your browser",
-  "privacyBody": "The editor processes diagram data and files locally."
+  "privacyBody": "The editor processes diagram data and files locally.",
+  "focus": "Expand workspace",
+  "exitFocus": "Exit expanded workspace"
 }

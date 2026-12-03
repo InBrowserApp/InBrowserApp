@@ -13,5 +13,7 @@
   "noGeometry": "GeoJSON ini tidak memiliki geometri yang bisa ditampilkan.",
   "noProperties": "Fitur ini tidak memiliki atribut.",
   "invalid": "GeoJSON ini tidak dapat dibuka. Pastikan geometrinya valid.",
-  "feature": "Fitur {number}"
+  "feature": "Fitur {number}",
+  "focus": "Perluas ruang kerja",
+  "exitFocus": "Keluar dari tampilan luas"
 }

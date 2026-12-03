@@ -33,5 +33,7 @@
   "openError": "No se pudo abrir este PDF. Elige un PDF legible y desbloqueado y vuelve a intentarlo.",
   "previewError": "No se pudo mostrar la vista previa de esta página. Selecciona otra para continuar.",
   "exportError": "No se pudo guardar el PDF recortado. Vuelve a intentarlo.",
-  "invalidMargins": "Estos márgenes no dejan área visible en la página {page}. Indica márgenes más pequeños."
+  "invalidMargins": "Estos márgenes no dejan área visible en la página {page}. Indica márgenes más pequeños.",
+  "focus": "Ampliar área de trabajo",
+  "exitFocus": "Salir del área de trabajo ampliada"
 }

@@ -34,5 +34,7 @@
   "fitImage": "符合圖片大小",
   "graphWorkspace": "圖表工作區",
   "moveView": "平移圖片",
-  "localProcessing": "圖片只會保留在瀏覽器中。"
+  "localProcessing": "圖片只會保留在瀏覽器中。",
+  "focus": "展開工作區",
+  "exitFocus": "結束展開工作區"
 }

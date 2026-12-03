@@ -66,5 +66,7 @@
   "step2": "Letakkan tugas, peristiwa dan gerbang daripada palet. Pilih elemen untuk melihat tindakan yang tersedia. Klik dua kali pada bentuk atau penyambung untuk menyunting labelnya. Gunakan pool dan lorong untuk menunjukkan pihak yang bertanggungjawab bagi setiap langkah.",
   "step3": "Pilih Papar seluruh rajah untuk melihat keseluruhan proses. Pilih Simpan BPMN untuk menyimpan XML BPMN 2.0 bersama susun aturnya supaya boleh disunting lagi, atau eksport SVG untuk dokumentasi dan pembentangan.",
   "filesHeading": "Pilih format fail untuk aliran kerja",
-  "filesBody": "Gunakan XML BPMN untuk membuka semula rajah atau menyambung suntingan dalam alat yang serasi. SVG ialah imej rajah yang boleh diskalakan. Penyunting memproses fail pada peranti anda."
+  "filesBody": "Gunakan XML BPMN untuk membuka semula rajah atau menyambung suntingan dalam alat yang serasi. SVG ialah imej rajah yang boleh diskalakan. Penyunting memproses fail pada peranti anda.",
+  "focus": "Luaskan ruang kerja",
+  "exitFocus": "Keluar ruang kerja diperluas"
 }

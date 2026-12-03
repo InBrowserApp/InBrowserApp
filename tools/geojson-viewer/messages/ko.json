@@ -13,5 +13,7 @@
   "noGeometry": "이 GeoJSON에는 표시할 도형이 없습니다.",
   "noProperties": "이 피처에는 속성이 없습니다.",
   "invalid": "이 GeoJSON을 열 수 없습니다. 유효한 GeoJSON 지오메트리가 포함되어 있는지 확인하세요.",
-  "feature": "피처 {number}"
+  "feature": "피처 {number}",
+  "focus": "작업 공간 확장",
+  "exitFocus": "작업 공간 확장 종료"
 }

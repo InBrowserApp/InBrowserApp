@@ -34,5 +34,7 @@
   "fitImage": "Görseli sığdır",
   "graphWorkspace": "Grafik çalışma alanı",
   "moveView": "Görseli kaydır",
-  "localProcessing": "Görseller tarayıcınızda kalır."
+  "localProcessing": "Görseller tarayıcınızda kalır.",
+  "focus": "Çalışma alanını genişlet",
+  "exitFocus": "Genişletilmiş görünümden çık"
 }

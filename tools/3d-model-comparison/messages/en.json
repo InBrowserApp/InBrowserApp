@@ -26,5 +26,7 @@
   "height": "Height (Y)",
   "depth": "Depth (Z)",
   "triangles": "Triangle count",
-  "fileSize": "File size"
+  "fileSize": "File size",
+  "focus": "Expand workspace",
+  "exitFocus": "Exit expanded workspace"
 }

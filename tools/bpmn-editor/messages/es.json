@@ -66,5 +66,7 @@
   "step2": "Coloca tareas, eventos y compuertas desde la paleta. Selecciona un elemento para acceder a sus acciones. Haz doble clic en una forma o conexión para editar su etiqueta. Usa contenedores y carriles para indicar quién se encarga de cada paso.",
   "step3": "Pulsa Ajustar a la vista para ver el proceso completo. Usa Guardar BPMN para conservar un XML BPMN 2.0 editable con la disposición del diagrama o Exportar SVG para incluirlo en documentación y presentaciones.",
   "filesHeading": "Elige un formato de archivo para tu flujo de trabajo",
-  "filesBody": "Usa XML de BPMN para volver a abrir el diagrama o seguir editándolo en una herramienta de modelado compatible. SVG es un formato de imagen que se puede ampliar sin perder calidad. El editor procesa los archivos en tu dispositivo."
+  "filesBody": "Usa XML de BPMN para volver a abrir el diagrama o seguir editándolo en una herramienta de modelado compatible. SVG es un formato de imagen que se puede ampliar sin perder calidad. El editor procesa los archivos en tu dispositivo.",
+  "focus": "Ampliar área de trabajo",
+  "exitFocus": "Salir del área de trabajo ampliada"
 }

@@ -43,5 +43,7 @@
   "download": "Invulbare PDF downloaden",
   "saving": "Formulier wordt opgeslagen…",
   "saved": "De invulbare PDF is gedownload.",
-  "saveError": "Het formulier kan niet worden opgeslagen. Probeer het opnieuw."
+  "saveError": "Het formulier kan niet worden opgeslagen. Probeer het opnieuw.",
+  "focus": "Werkruimte vergroten",
+  "exitFocus": "Vergrote werkruimte sluiten"
 }

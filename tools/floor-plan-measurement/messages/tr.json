@@ -39,5 +39,7 @@
   "centimeters": "Santimetre (cm)",
   "meters": "Metre (m)",
   "inches": "İnç (in)",
-  "feet": "Fit (ft)"
+  "feet": "Fit (ft)",
+  "focus": "Çalışma alanını genişlet",
+  "exitFocus": "Genişletilmiş görünümden çık"
 }

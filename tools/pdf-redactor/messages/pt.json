@@ -38,5 +38,7 @@
   "downloaded": "PDF censurado baixado.",
   "openError": "Não foi possível abrir este PDF. Escolha um arquivo legível e sem senha.",
   "previewError": "Não foi possível exibir esta página.",
-  "exportError": "Não foi possível exportar o PDF. Tente novamente ou use um PDF menor."
+  "exportError": "Não foi possível exportar o PDF. Tente novamente ou use um PDF menor.",
+  "focus": "Expandir área de trabalho",
+  "exitFocus": "Sair da área expandida"
 }

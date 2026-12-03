@@ -34,5 +34,7 @@
   "fitImage": "画像を全体表示",
   "graphWorkspace": "グラフ作業領域",
   "moveView": "画像を移動",
-  "localProcessing": "画像はブラウザー内に保持されます。"
+  "localProcessing": "画像はブラウザー内に保持されます。",
+  "focus": "ワークスペースを拡大",
+  "exitFocus": "拡大表示を終了"
 }

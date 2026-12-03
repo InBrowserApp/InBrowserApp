@@ -66,5 +66,7 @@
   "step2": "Platziere Aufgaben, Ereignisse und Gateways aus der Palette. Wähle ein Element aus, um die zugehörigen Aktionen zu sehen. Doppelklicke auf eine Form oder Verbindung, um ihre Beschriftung zu bearbeiten. Zeige mit Pools und Bahnen, wer für die einzelnen Schritte zuständig ist.",
   "step3": "Wähle „An Ansicht anpassen“, um den gesamten Prozess zu sehen. Wähle „BPMN speichern“, um das bearbeitbare BPMN-2.0-XML samt Layout zu sichern, oder exportiere das Diagramm als SVG für Dokumentationen und Präsentationen.",
   "filesHeading": "Das passende Dateiformat wählen",
-  "filesBody": "Nutze BPMN-XML, wenn du das Diagramm später erneut öffnen oder mit einem kompatiblen Modellierungswerkzeug weiterbearbeiten möchtest. SVG speichert das Diagramm als skalierbare Grafik. Der Editor verarbeitet deine Dateien auf deinem Gerät."
+  "filesBody": "Nutze BPMN-XML, wenn du das Diagramm später erneut öffnen oder mit einem kompatiblen Modellierungswerkzeug weiterbearbeiten möchtest. SVG speichert das Diagramm als skalierbare Grafik. Der Editor verarbeitet deine Dateien auf deinem Gerät.",
+  "focus": "Arbeitsbereich vergrößern",
+  "exitFocus": "Vergrößerten Arbeitsbereich verlassen"
 }

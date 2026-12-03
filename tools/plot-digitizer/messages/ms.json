@@ -34,5 +34,7 @@
   "fitImage": "Paskan imej pada ruang",
   "graphWorkspace": "Ruang kerja graf",
   "moveView": "Alih imej",
-  "localProcessing": "Imej diproses dalam pelayar anda."
+  "localProcessing": "Imej diproses dalam pelayar anda.",
+  "focus": "Luaskan ruang kerja",
+  "exitFocus": "Keluar ruang kerja diperluas"
 }

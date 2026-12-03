@@ -13,5 +13,7 @@
   "noGeometry": "此 GeoJSON 中没有可显示的几何图形。",
   "noProperties": "此要素没有属性。",
   "invalid": "无法打开此 GeoJSON。请检查其中是否包含有效的 GeoJSON 几何图形。",
-  "feature": "要素 {number}"
+  "feature": "要素 {number}",
+  "focus": "展开工作区",
+  "exitFocus": "退出展开模式"
 }

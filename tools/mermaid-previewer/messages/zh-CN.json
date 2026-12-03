@@ -17,5 +17,7 @@
   "fit": "适应视图",
   "actualSize": "实际大小",
   "pdfError": "无法创建 PDF。再试一次或下载 SVG。",
-  "downloadPdf": "下载 PDF"
+  "downloadPdf": "下载 PDF",
+  "focus": "展开工作区",
+  "exitFocus": "退出展开模式"
 }

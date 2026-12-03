@@ -19,5 +19,7 @@
   "actualSize": "Ware grootte",
   "downloadSvg": "SVG downloaden",
   "downloadPdf": "PDF downloaden",
-  "pdfError": "Het maken van de PDF is mislukt. Probeer de download opnieuw."
+  "pdfError": "Het maken van de PDF is mislukt. Probeer de download opnieuw.",
+  "focus": "Werkruimte vergroten",
+  "exitFocus": "Vergrote werkruimte sluiten"
 }

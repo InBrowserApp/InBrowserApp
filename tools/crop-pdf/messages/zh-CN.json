@@ -33,5 +33,7 @@
   "openError": "无法打开此 PDF。请选择可正常打开且未锁定的 PDF 后重试。",
   "previewError": "无法预览此页。请选择其他页面继续。",
   "exportError": "无法保存裁剪后的 PDF。请重试。",
-  "invalidMargins": "第 {page} 页按此设置裁剪后将没有可见区域。请减小裁剪量。"
+  "invalidMargins": "第 {page} 页按此设置裁剪后将没有可见区域。请减小裁剪量。",
+  "focus": "展开工作区",
+  "exitFocus": "退出展开模式"
 }

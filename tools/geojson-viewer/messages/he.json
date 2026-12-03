@@ -13,5 +13,7 @@
   "noGeometry": "קובץ ה־GeoJSON אינו מכיל גאומטריות להצגה.",
   "noProperties": "לישות הזאת אין מאפיינים.",
   "invalid": "לא ניתן לפתוח את ה־GeoJSON. בדקו שהוא מכיל גאומטריות GeoJSON תקינות.",
-  "feature": "ישות {number}"
+  "feature": "ישות {number}",
+  "focus": "הרחבת סביבת העבודה",
+  "exitFocus": "יציאה מהתצוגה המורחבת"
 }

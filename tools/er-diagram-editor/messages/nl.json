@@ -41,5 +41,7 @@
   "step2": "Open Relaties en kies de kolom met de vreemde sleutel en de kolom waarnaar die verwijst. Kies Veel-op-één als bijvoorbeeld meerdere bestellingen bij één klant horen, of Eén-op-één als aan elke kant hooguit één rij aan de andere gekoppeld kan zijn.",
   "step3": "Versleep de tabelkoppen om het diagram in te delen of kies Automatisch ordenen. Sla het project op als JSON om het later te bewerken, of exporteer het als SVG voor je documentatie.",
   "privacyHeading": "Schemabestanden blijven in je browser",
-  "privacyBody": "De editor verwerkt diagramgegevens en bestanden lokaal in je browser."
+  "privacyBody": "De editor verwerkt diagramgegevens en bestanden lokaal in je browser.",
+  "focus": "Werkruimte vergroten",
+  "exitFocus": "Vergrote werkruimte sluiten"
 }

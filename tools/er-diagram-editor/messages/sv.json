@@ -41,5 +41,7 @@
   "step2": "Öppna Relationer och välj kolumnen med den främmande nyckeln och kolumnen som den refererar till. Välj Många till en när till exempel flera beställningar hör till samma kund, eller En till en när högst en rad på varje sida kan kopplas till en rad på den andra sidan.",
   "step3": "Dra i tabellrubrikerna för att placera tabellerna eller välj Ordna automatiskt. Spara projektet som JSON för att redigera det senare eller exportera diagrammet som SVG för dokumentation.",
   "privacyHeading": "Schemafilerna stannar i webbläsaren",
-  "privacyBody": "Redigeraren bearbetar diagramdata och filer lokalt i webbläsaren."
+  "privacyBody": "Redigeraren bearbetar diagramdata och filer lokalt i webbläsaren.",
+  "focus": "Utöka arbetsytan",
+  "exitFocus": "Lämna utökad arbetsyta"
 }

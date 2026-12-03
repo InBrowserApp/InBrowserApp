@@ -33,5 +33,7 @@
   "openError": "Impossible d’ouvrir ce PDF. Choisissez un PDF lisible et déverrouillé, puis réessayez.",
   "previewError": "Impossible d’afficher l’aperçu de cette page. Choisissez une autre page pour continuer.",
   "exportError": "Impossible d’enregistrer le PDF recadré. Réessayez.",
-  "invalidMargins": "Ces marges masquent toute la page {page}. Saisissez des valeurs plus petites."
+  "invalidMargins": "Ces marges masquent toute la page {page}. Saisissez des valeurs plus petites.",
+  "focus": "Agrandir l’espace de travail",
+  "exitFocus": "Quitter la vue agrandie"
 }

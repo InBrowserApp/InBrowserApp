@@ -42,5 +42,7 @@
     "workflow": "Sök efter en linje med det namn som visas för resenärer eller linjens ID. Välj sedan en tur för att se sträckningen, hållplatsernas ordning och ankomst- och avgångstiderna. Välj en trafikdag för att kontrollera ordinarie trafik och undantag i trafikkalendern, eller bläddra bland alla turer. En GTFS-tid som 25:10:00 betyder klockan 01.10 nästa kalenderdag, under samma trafikdygn.",
     "filesTitle": "Det här visar GTFS-linjekartan",
     "files": "Visaren läser routes.txt, stops.txt, trips.txt och stop_times.txt. Om shapes.txt innehåller en sträckning för den valda turen visar kartan den. Annars förbinder kartan turens kända hållplatser med raka linjer. Jämför kartan med tidtabellen för att upptäcka felplacerade hållplatser, oväntad hållplatsordning och tider som saknas eller avviker i exporten."
-  }
+  },
+  "focus": "Utöka arbetsytan",
+  "exitFocus": "Lämna utökad arbetsyta"
 }

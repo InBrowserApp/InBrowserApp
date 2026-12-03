@@ -19,5 +19,7 @@
   "actualSize": "実寸",
   "downloadSvg": "SVG をダウンロード",
   "downloadPdf": "PDF をダウンロード",
-  "pdfError": "PDF を作成できませんでした。もう一度グラフをダウンロードしてください。"
+  "pdfError": "PDF を作成できませんでした。もう一度グラフをダウンロードしてください。",
+  "focus": "ワークスペースを拡大",
+  "exitFocus": "拡大表示を終了"
 }

@@ -17,5 +17,7 @@
   "impedance": "Høy impedans",
   "empty": "Legg til et signal og skriv inn signalforløpet for å lage et diagram.",
   "svg": "Last ned SVG",
-  "wavejson": "Last ned WaveJSON"
+  "wavejson": "Last ned WaveJSON",
+  "focus": "Utvid arbeidsområdet",
+  "exitFocus": "Avslutt utvidet visning"
 }

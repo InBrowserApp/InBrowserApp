@@ -13,5 +13,7 @@
   "elevation": "Elevation",
   "profile": "Elevation profile",
   "noElevation": "The track or route has no recorded elevation.",
-  "waypoint": "Waypoint {number}"
+  "waypoint": "Waypoint {number}",
+  "focus": "Expand workspace",
+  "exitFocus": "Exit expanded workspace"
 }

@@ -19,5 +19,7 @@
   "actualSize": "Dimensioni reali",
   "downloadSvg": "Scarica SVG",
   "downloadPdf": "Scarica PDF",
-  "pdfError": "Impossibile creare il PDF. Riprova a scaricarlo."
+  "pdfError": "Impossibile creare il PDF. Riprova a scaricarlo.",
+  "focus": "Espandi area di lavoro",
+  "exitFocus": "Esci dall’area di lavoro espansa"
 }

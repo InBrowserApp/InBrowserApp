@@ -38,5 +38,7 @@
   "downloaded": "Zwartgelakte PDF gedownload.",
   "openError": "Deze PDF kon niet worden geopend. Kies een leesbare PDF die niet is vergrendeld.",
   "previewError": "Deze pagina kon niet worden weergegeven.",
-  "exportError": "De PDF kon niet worden geëxporteerd. Probeer het opnieuw of gebruik een kleinere PDF."
+  "exportError": "De PDF kon niet worden geëxporteerd. Probeer het opnieuw of gebruik een kleinere PDF.",
+  "focus": "Werkruimte vergroten",
+  "exitFocus": "Vergrote werkruimte sluiten"
 }

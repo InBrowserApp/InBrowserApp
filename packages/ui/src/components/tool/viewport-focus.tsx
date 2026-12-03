@@ -7,11 +7,13 @@ import type { ReactNode } from "react"
 type Focus = ReturnType<typeof useWorkspaceFocus>
 
 export function ViewportFrame({
+  className,
   hidden,
   label,
   focus,
   children,
 }: {
+  className?: string
   hidden?: boolean
   label: string
   focus: Focus
@@ -32,7 +34,8 @@ export function ViewportFrame({
         "group/viewport m-0 flex w-full max-w-none min-w-0 flex-col overflow-hidden bg-background p-0 text-foreground",
         focus.focused
           ? "fixed inset-0 h-dvh max-h-none border-0"
-          : "relative rounded-lg border"
+          : "relative rounded-lg border",
+        className
       )}
       data-focus={focus.focused || undefined}
     >

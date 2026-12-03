@@ -29,5 +29,7 @@
   "centimeters": "厘米 (cm)",
   "meters": "米 (m)",
   "inches": "英寸 (in)",
-  "feet": "英尺 (ft)"
+  "feet": "英尺 (ft)",
+  "focus": "展开工作区",
+  "exitFocus": "退出展开模式"
 }

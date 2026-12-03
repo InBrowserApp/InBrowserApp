@@ -66,5 +66,7 @@
   "step2": "Đặt tác vụ, sự kiện và cổng từ bảng công cụ. Chọn phần tử để xem các thao tác dành riêng cho phần tử đó. Nhấp đúp vào một hình hoặc đường nối để sửa nhãn. Dùng vùng tham gia và làn để cho biết ai phụ trách từng bước.",
   "step3": "Chọn Vừa khung xem để thấy toàn bộ quy trình. Chọn Lưu BPMN để giữ tệp XML BPMN 2.0 cùng bố cục và chỉnh sửa sau này, hoặc xuất SVG để dùng trong tài liệu và bản trình bày.",
   "filesHeading": "Chọn định dạng tệp cho quy trình",
-  "filesBody": "Dùng XML BPMN để mở lại sơ đồ hoặc tiếp tục chỉnh sửa trong công cụ tương thích. SVG là ảnh có thể thu phóng của sơ đồ. Trình chỉnh sửa xử lý tệp ngay trên thiết bị của bạn."
+  "filesBody": "Dùng XML BPMN để mở lại sơ đồ hoặc tiếp tục chỉnh sửa trong công cụ tương thích. SVG là ảnh có thể thu phóng của sơ đồ. Trình chỉnh sửa xử lý tệp ngay trên thiết bị của bạn.",
+  "focus": "Mở rộng không gian làm việc",
+  "exitFocus": "Thoát chế độ mở rộng"
 }

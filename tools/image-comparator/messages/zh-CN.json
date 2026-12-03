@@ -20,5 +20,7 @@
   "diffLoading": "正在对比像素…",
   "diffError": "无法对比这两张图片。请尝试尺寸更小的图片。",
   "changedPixels": "变化像素",
-  "differencePreview": "像素差异图，变化的像素以粉色高亮"
+  "differencePreview": "像素差异图，变化的像素以粉色高亮",
+  "focus": "展开工作区",
+  "exitFocus": "退出展开模式"
 }

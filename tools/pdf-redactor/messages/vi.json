@@ -38,5 +38,7 @@
   "downloaded": "Đã tải xuống PDF đã che thông tin.",
   "openError": "Không thể mở PDF này. Hãy chọn tệp PDF có thể đọc được và không bị khóa.",
   "previewError": "Không thể hiển thị trang này.",
-  "exportError": "Không thể xuất PDF. Hãy thử lại hoặc dùng tệp PDF có dung lượng nhỏ hơn."
+  "exportError": "Không thể xuất PDF. Hãy thử lại hoặc dùng tệp PDF có dung lượng nhỏ hơn.",
+  "focus": "Mở rộng không gian làm việc",
+  "exitFocus": "Thoát chế độ mở rộng"
 }

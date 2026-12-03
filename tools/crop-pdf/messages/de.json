@@ -33,5 +33,7 @@
   "openError": "Diese PDF ließ sich nicht öffnen. Wähle eine lesbare, entsperrte PDF und versuche es erneut.",
   "previewError": "Diese Seite ließ sich nicht anzeigen. Wähle eine andere Seite.",
   "exportError": "Die zugeschnittene PDF konnte nicht gespeichert werden. Versuche es erneut.",
-  "invalidMargins": "Bei diesen Rändern bleibt auf Seite {page} kein sichtbarer Bereich. Gib kleinere Werte ein."
+  "invalidMargins": "Bei diesen Rändern bleibt auf Seite {page} kein sichtbarer Bereich. Gib kleinere Werte ein.",
+  "focus": "Arbeitsbereich vergrößern",
+  "exitFocus": "Vergrößerten Arbeitsbereich verlassen"
 }

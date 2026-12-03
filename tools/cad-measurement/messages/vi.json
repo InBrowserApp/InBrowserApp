@@ -29,5 +29,7 @@
   "centimeters": "Xentimét (cm)",
   "meters": "Mét (m)",
   "inches": "Inch (in)",
-  "feet": "Foot (ft)"
+  "feet": "Foot (ft)",
+  "focus": "Mở rộng không gian làm việc",
+  "exitFocus": "Thoát chế độ mở rộng"
 }

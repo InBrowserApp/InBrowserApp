@@ -20,5 +20,7 @@
   "diffLoading": "Comparando pixels…",
   "diffError": "Não foi possível comparar estas imagens. Tente imagens menores.",
   "changedPixels": "Pixels alterados",
-  "differencePreview": "Mapa de diferenças por pixel com alterações destacadas em rosa"
+  "differencePreview": "Mapa de diferenças por pixel com alterações destacadas em rosa",
+  "focus": "Expandir área de trabalho",
+  "exitFocus": "Sair da área expandida"
 }

@@ -13,5 +13,7 @@
   "noGeometry": "この GeoJSON には表示できる形状がありません。",
   "noProperties": "この地物に属性はありません。",
   "invalid": "GeoJSON を開けませんでした。有効な GeoJSON ジオメトリが含まれているか確認してください。",
-  "feature": "地物 {number}"
+  "feature": "地物 {number}",
+  "focus": "ワークスペースを拡大",
+  "exitFocus": "拡大表示を終了"
 }

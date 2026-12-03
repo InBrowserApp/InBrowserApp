@@ -33,5 +33,7 @@
   "openError": "無法開啟這份 PDF。請選擇可正常開啟且未鎖定的 PDF，再試一次。",
   "previewError": "無法預覽這一頁。請選擇其他頁面繼續。",
   "exportError": "無法儲存裁切後的 PDF。請再試一次。",
-  "invalidMargins": "依此設定裁切後，第 {page} 頁將沒有可見範圍。請縮小裁切量。"
+  "invalidMargins": "依此設定裁切後，第 {page} 頁將沒有可見範圍。請縮小裁切量。",
+  "focus": "展開工作區",
+  "exitFocus": "結束展開工作區"
 }

@@ -66,5 +66,7 @@
   "step2": "Insira tarefas, eventos e gateways a partir da paleta. Selecione um elemento para acessar suas ações. Clique duas vezes em uma forma ou conexão para editar o rótulo. Use piscinas e raias para indicar quem é responsável por cada etapa.",
   "step3": "Use Ajustar à janela para visualizar o processo completo. Selecione Salvar BPMN para manter o XML BPMN 2.0 editável com o layout ou Exportar SVG para usar o diagrama em documentos e apresentações.",
   "filesHeading": "Escolha um formato de arquivo para o fluxo de trabalho",
-  "filesBody": "Use o XML do BPMN para reabrir o diagrama ou continuar a edição em uma ferramenta de modelagem compatível. SVG é uma imagem vetorial que pode ser ampliada sem perder qualidade. O editor processa os arquivos no seu dispositivo."
+  "filesBody": "Use o XML do BPMN para reabrir o diagrama ou continuar a edição em uma ferramenta de modelagem compatível. SVG é uma imagem vetorial que pode ser ampliada sem perder qualidade. O editor processa os arquivos no seu dispositivo.",
+  "focus": "Expandir área de trabalho",
+  "exitFocus": "Sair da área expandida"
 }

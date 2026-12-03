@@ -13,5 +13,7 @@
   "noGeometry": "GeoJSON này không có hình học để hiển thị.",
   "noProperties": "Đối tượng này không có thuộc tính.",
   "invalid": "Không thể mở GeoJSON này. Hãy kiểm tra xem dữ liệu có chứa hình học GeoJSON hợp lệ không.",
-  "feature": "Đối tượng {number}"
+  "feature": "Đối tượng {number}",
+  "focus": "Mở rộng không gian làm việc",
+  "exitFocus": "Thoát chế độ mở rộng"
 }

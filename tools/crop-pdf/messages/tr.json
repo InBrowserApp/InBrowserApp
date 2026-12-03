@@ -33,5 +33,7 @@
   "openError": "Bu PDF açılamadı. Açılabilen ve kilitli olmayan bir PDF seçip yeniden deneyin.",
   "previewError": "Bu sayfa önizlenemedi. Devam etmek için başka bir sayfa seçin.",
   "exportError": "Kırpılmış PDF kaydedilemedi. Tekrar deneyin.",
-  "invalidMargins": "Bu değerlerle {page}. sayfada görünür alan kalmaz. Daha küçük değerler girin."
+  "invalidMargins": "Bu değerlerle {page}. sayfada görünür alan kalmaz. Daha küçük değerler girin.",
+  "focus": "Çalışma alanını genişlet",
+  "exitFocus": "Genişletilmiş görünümden çık"
 }

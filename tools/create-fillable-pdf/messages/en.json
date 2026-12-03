@@ -43,5 +43,7 @@
   "download": "Download fillable PDF",
   "saving": "Saving the form…",
   "saved": "Your fillable PDF was downloaded.",
-  "saveError": "Could not save the form. Try again."
+  "saveError": "Could not save the form. Try again.",
+  "focus": "Expand workspace",
+  "exitFocus": "Exit expanded workspace"
 }

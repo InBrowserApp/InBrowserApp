@@ -17,5 +17,7 @@
   "impedance": "Hög impedans",
   "empty": "Lägg till en signal och ange dess signalform för att skapa ett diagram.",
   "svg": "Ladda ned SVG",
-  "wavejson": "Ladda ned WaveJSON"
+  "wavejson": "Ladda ned WaveJSON",
+  "focus": "Utöka arbetsytan",
+  "exitFocus": "Lämna utökad arbetsyta"
 }

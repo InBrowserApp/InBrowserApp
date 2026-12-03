@@ -36,8 +36,8 @@ export function PageCard({
             className={cn(
               "w-full min-w-0 [&>canvas]:block [&>canvas]:shadow-sm",
               zoomed
-                ? "max-h-[min(68svh,46rem)] overflow-auto overscroll-contain focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring [&>canvas]:mx-auto"
-                : "flex justify-center [&>canvas]:h-auto [&>canvas]:max-h-[46rem] [&>canvas]:max-w-full [&>canvas]:object-contain"
+                ? "max-h-[min(68svh,46rem)] overflow-auto overscroll-contain group-data-[focus]/viewport:max-h-[75dvh] focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring [&>canvas]:mx-auto"
+                : "flex justify-center [&>canvas]:h-auto [&>canvas]:max-h-[46rem] [&>canvas]:max-w-full [&>canvas]:object-contain group-data-[focus]/viewport:[&>canvas]:max-h-[75dvh]"
             )}
           />
         ) : (

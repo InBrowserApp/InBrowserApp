@@ -39,5 +39,7 @@
   "centimeters": "Centimètres (cm)",
   "meters": "Mètres (m)",
   "inches": "Pouces (in)",
-  "feet": "Pieds (ft)"
+  "feet": "Pieds (ft)",
+  "focus": "Agrandir l’espace de travail",
+  "exitFocus": "Quitter la vue agrandie"
 }

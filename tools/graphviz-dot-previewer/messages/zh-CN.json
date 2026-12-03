@@ -19,5 +19,7 @@
   "actualSize": "实际大小",
   "downloadSvg": "下载 SVG",
   "downloadPdf": "下载 PDF",
-  "pdfError": "无法创建 PDF，请尝试重新下载图形。"
+  "pdfError": "无法创建 PDF，请尝试重新下载图形。",
+  "focus": "展开工作区",
+  "exitFocus": "退出展开模式"
 }

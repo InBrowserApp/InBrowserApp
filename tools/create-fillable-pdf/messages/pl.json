@@ -43,5 +43,7 @@
   "download": "Pobierz wypełnialny PDF",
   "saving": "Zapisywanie formularza…",
   "saved": "Wypełnialny PDF został pobrany.",
-  "saveError": "Nie udało się zapisać formularza. Spróbuj ponownie."
+  "saveError": "Nie udało się zapisać formularza. Spróbuj ponownie.",
+  "focus": "Powiększ obszar roboczy",
+  "exitFocus": "Opuść powiększony widok"
 }

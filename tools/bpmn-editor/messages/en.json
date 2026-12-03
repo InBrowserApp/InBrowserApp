@@ -66,5 +66,7 @@
   "step2": "Place tasks, events, and gateways from the palette. Select an element to use its contextual actions. Double-click a shape or connection to edit its label. Use pools and lanes to show who is responsible for each step.",
   "step3": "Use Fit to view to see the entire process. Save BPMN to keep the editable BPMN 2.0 XML with its layout, or export SVG for documentation and presentations.",
   "filesHeading": "Choose a file format for your workflow",
-  "filesBody": "Use BPMN XML when you want to reopen the diagram or continue editing in a compatible modeler. SVG is a scalable picture of the diagram. The editor processes your files on your device."
+  "filesBody": "Use BPMN XML when you want to reopen the diagram or continue editing in a compatible modeler. SVG is a scalable picture of the diagram. The editor processes your files on your device.",
+  "focus": "Expand workspace",
+  "exitFocus": "Exit expanded workspace"
 }

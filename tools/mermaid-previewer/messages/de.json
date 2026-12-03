@@ -17,5 +17,7 @@
   "pdfError": "Die PDF-Datei konnte nicht erstellt werden. Versuche es erneut oder lade die SVG-Datei herunter.",
   "exportError": "Die PNG-Datei konnte nicht erstellt werden. Lade das Diagramm als SVG herunter.",
   "fit": "An Ansicht anpassen",
-  "actualSize": "Tatsächliche Größe"
+  "actualSize": "Tatsächliche Größe",
+  "focus": "Arbeitsbereich vergrößern",
+  "exitFocus": "Vergrößerten Arbeitsbereich verlassen"
 }

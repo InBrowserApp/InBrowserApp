@@ -42,5 +42,7 @@
     "workflow": "Søk etter linjenavnet som vises til passasjerene, eller bruk linjens ID. Velg deretter en tur for å se traseen, rekkefølgen på holdeplassene og ankomst- og avgangstidene. Velg en driftsdag for å kontrollere ordinært rutetilbud og unntak i driftskalenderen, eller bla gjennom alle turene. En GTFS-tid som 25:10:00 betyr kl. 01.10 neste kalenderdag, i samme driftsdøgn.",
     "filesTitle": "Dette viser GTFS-linjekartet",
     "files": "Viseren leser routes.txt, stops.txt, trips.txt og stop_times.txt. Hvis shapes.txt inneholder traseen for den valgte turen, vises den på kartet. Ellers tegnes rette linjer mellom turens kjente holdeplasser. Sammenlign kartet og rutetabellen for å se etter feilplasserte holdeplasser, uventet rekkefølge på holdeplassene og manglende eller uvanlige tider i eksporten."
-  }
+  },
+  "focus": "Utvid arbeidsområdet",
+  "exitFocus": "Avslutt utvidet visning"
 }

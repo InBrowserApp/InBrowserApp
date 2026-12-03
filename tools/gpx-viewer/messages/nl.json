@@ -13,5 +13,7 @@
   "elevation": "Hoogte",
   "profile": "Hoogteprofiel",
   "noElevation": "Voor deze track of route zijn geen hoogtes vastgelegd.",
-  "waypoint": "Waypoint {number}"
+  "waypoint": "Waypoint {number}",
+  "focus": "Werkruimte vergroten",
+  "exitFocus": "Vergrote werkruimte sluiten"
 }

@@ -26,5 +26,7 @@
   "height": "Tinggi (Y)",
   "depth": "Kedalaman (Z)",
   "triangles": "Bilangan segi tiga",
-  "fileSize": "Saiz fail"
+  "fileSize": "Saiz fail",
+  "focus": "Luaskan ruang kerja",
+  "exitFocus": "Keluar ruang kerja diperluas"
 }

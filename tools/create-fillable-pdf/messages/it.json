@@ -43,5 +43,7 @@
   "download": "Scarica PDF compilabile",
   "saving": "Salvataggio del modulo…",
   "saved": "PDF compilabile scaricato.",
-  "saveError": "Impossibile salvare il modulo. Riprova."
+  "saveError": "Impossibile salvare il modulo. Riprova.",
+  "focus": "Espandi area di lavoro",
+  "exitFocus": "Esci dall’area di lavoro espansa"
 }

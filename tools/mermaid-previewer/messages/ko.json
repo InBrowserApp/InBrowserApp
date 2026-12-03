@@ -17,5 +17,7 @@
   "fit": "화면에 맞추기",
   "actualSize": "실제 크기",
   "pdfError": "PDF를 만들 수 없습니다. 다시 시도하거나 SVG를 다운로드하세요.",
-  "downloadPdf": "PDF 다운로드"
+  "downloadPdf": "PDF 다운로드",
+  "focus": "작업 공간 확장",
+  "exitFocus": "작업 공간 확장 종료"
 }

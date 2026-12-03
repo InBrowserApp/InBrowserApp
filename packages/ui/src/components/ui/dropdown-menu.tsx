@@ -1,3 +1,5 @@
+import { useContext } from "react"
+import { WorkspacePortal } from "@workspace/ui/lib/workspace-portal"
 import * as React from "react"
 import { DropdownMenu as DropdownMenuPrimitive } from "radix-ui"
 
@@ -38,8 +40,9 @@ function DropdownMenuContent({
 }: React.ComponentProps<typeof DropdownMenuPrimitive.Content> & {
   portalContainer?: HTMLElement
 }) {
+  const workspace = useContext(WorkspacePortal)
   return (
-    <DropdownMenuPrimitive.Portal container={portalContainer}>
+    <DropdownMenuPrimitive.Portal container={portalContainer ?? workspace}>
       <DropdownMenuPrimitive.Content
         data-slot="dropdown-menu-content"
         sideOffset={sideOffset}

@@ -102,7 +102,7 @@ export default function Preview({
             // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- The comparison viewport supports keyboard camera controls.
             tabIndex={0}
             onKeyDown={handleKeyboard}
-            className="relative h-64 cursor-grab touch-none bg-muted/35 outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset active:cursor-grabbing sm:h-[26rem]"
+            className="relative h-64 cursor-grab touch-none bg-muted/35 outline-none group-data-[focus]/viewport:h-[max(300px,calc(100dvh-12rem))] focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset active:cursor-grabbing sm:h-[26rem]"
           >
             <div className="pointer-events-none absolute inset-0 z-10 grid grid-cols-2 divide-x divide-border text-center text-sm text-muted-foreground">
               {sides.map(({ model }, index) => (

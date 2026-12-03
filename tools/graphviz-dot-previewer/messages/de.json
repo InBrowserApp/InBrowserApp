@@ -19,5 +19,7 @@
   "actualSize": "Tatsächliche Größe",
   "downloadSvg": "SVG herunterladen",
   "downloadPdf": "PDF herunterladen",
-  "pdfError": "Die PDF-Datei konnte nicht erstellt werden. Versuche es erneut."
+  "pdfError": "Die PDF-Datei konnte nicht erstellt werden. Versuche es erneut.",
+  "focus": "Arbeitsbereich vergrößern",
+  "exitFocus": "Vergrößerten Arbeitsbereich verlassen"
 }

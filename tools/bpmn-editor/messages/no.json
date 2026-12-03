@@ -66,5 +66,7 @@
   "step2": "Plasser oppgaver, hendelser og gatewayer fra paletten. Velg et element for å se handlingene som gjelder for det. Dobbeltklikk på en figur eller kobling for å redigere teksten. Bruk bassenger og baner for å vise hvem som har ansvaret for hvert trinn.",
   "step3": "Velg «Tilpass til visningen» for å se hele prosessen. Velg «Lagre BPMN» for å beholde den redigerbare BPMN 2.0-filen med layouten, eller eksporter den som SVG til dokumentasjon og presentasjoner.",
   "filesHeading": "Velg filformat for arbeidsflyten",
-  "filesBody": "Bruk BPMN-XML hvis du vil åpne diagrammet igjen eller redigere det videre i et kompatibelt modelleringsverktøy. SVG er et skalerbart bilde av diagrammet. Verktøyet behandler filene på enheten din."
+  "filesBody": "Bruk BPMN-XML hvis du vil åpne diagrammet igjen eller redigere det videre i et kompatibelt modelleringsverktøy. SVG er et skalerbart bilde av diagrammet. Verktøyet behandler filene på enheten din.",
+  "focus": "Utvid arbeidsområdet",
+  "exitFocus": "Avslutt utvidet visning"
 }

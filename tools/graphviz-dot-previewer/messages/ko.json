@@ -19,5 +19,7 @@
   "actualSize": "실제 크기",
   "downloadSvg": "SVG 다운로드",
   "downloadPdf": "PDF 다운로드",
-  "pdfError": "PDF를 만들 수 없습니다. 그래프를 다시 다운로드해 보세요."
+  "pdfError": "PDF를 만들 수 없습니다. 그래프를 다시 다운로드해 보세요.",
+  "focus": "작업 공간 확장",
+  "exitFocus": "작업 공간 확장 종료"
 }

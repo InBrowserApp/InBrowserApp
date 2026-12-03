@@ -41,5 +41,7 @@
   "step2": "İlişkiler sekmesini açıp yabancı anahtar sütununu ve başvurduğu sütunu seçin. Bir müşteriye birden fazla sipariş bağlanabiliyorsa “Çoktan bire”, her satır karşı tarafta yalnızca bir satırla eşleşebiliyorsa “Bire bir” seçeneğini kullanın.",
   "step3": "Diyagramı düzenlemek için tablo başlıklarını sürükleyin veya otomatik yerleştirmeyi kullanın. Sonradan düzenlemek için projeyi JSON olarak kaydedin ya da belgelere eklemek için diyagramı SVG olarak dışa aktarın.",
   "privacyHeading": "Şema dosyalarınız tarayıcınızda kalır",
-  "privacyBody": "Düzenleyici diyagram verilerini ve dosyalarını tarayıcınızda işler."
+  "privacyBody": "Düzenleyici diyagram verilerini ve dosyalarını tarayıcınızda işler.",
+  "focus": "Çalışma alanını genişlet",
+  "exitFocus": "Genişletilmiş görünümden çık"
 }

@@ -13,5 +13,7 @@
   "noGeometry": "Dieses GeoJSON enthält keine Geometrien zur Anzeige.",
   "noProperties": "Dieses Objekt hat keine Eigenschaften.",
   "invalid": "GeoJSON konnte nicht geöffnet werden. Prüfe, ob es gültige GeoJSON-Geometrien enthält.",
-  "feature": "Objekt {number}"
+  "feature": "Objekt {number}",
+  "focus": "Arbeitsbereich vergrößern",
+  "exitFocus": "Vergrößerten Arbeitsbereich verlassen"
 }

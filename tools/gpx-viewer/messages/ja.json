@@ -13,5 +13,7 @@
   "elevation": "標高",
   "profile": "標高断面図",
   "noElevation": "このトラックやルートには標高が記録されていません。",
-  "waypoint": "ウェイポイント {number}"
+  "waypoint": "ウェイポイント {number}",
+  "focus": "ワークスペースを拡大",
+  "exitFocus": "拡大表示を終了"
 }

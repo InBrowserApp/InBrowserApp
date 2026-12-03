@@ -20,5 +20,7 @@
   "diffLoading": "Comparando píxeles…",
   "diffError": "No se pudieron comparar estas imágenes. Prueba con imágenes más pequeñas.",
   "changedPixels": "Píxeles que han cambiado",
-  "differencePreview": "Mapa de diferencias por píxel con los cambios resaltados en rosa"
+  "differencePreview": "Mapa de diferencias por píxel con los cambios resaltados en rosa",
+  "focus": "Ampliar área de trabajo",
+  "exitFocus": "Salir del área de trabajo ampliada"
 }

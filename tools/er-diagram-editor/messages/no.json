@@ -41,5 +41,7 @@
   "step2": "Åpne Relasjoner og velg kolonnen med fremmednøkkelen og kolonnen den viser til. Velg Mange til én når for eksempel flere bestillinger hører til samme kunde, eller Én til én når en rad på hver side kan kobles til høyst én rad på den andre siden.",
   "step3": "Dra i tabelloverskriftene for å plassere tabellene, eller velg Ordne automatisk. Lagre prosjektet som JSON for å redigere det senere, eller eksporter diagrammet som SVG til dokumentasjon.",
   "privacyHeading": "Skjemafilene blir i nettleseren",
-  "privacyBody": "Verktøyet behandler diagramdata og filer lokalt i nettleseren."
+  "privacyBody": "Verktøyet behandler diagramdata og filer lokalt i nettleseren.",
+  "focus": "Utvid arbeidsområdet",
+  "exitFocus": "Avslutt utvidet visning"
 }

@@ -33,5 +33,7 @@
   "openError": "Det gick inte att öppna PDF-filen. Välj en läsbar, olåst PDF och försök igen.",
   "previewError": "Det gick inte att förhandsvisa sidan. Välj en annan sida.",
   "exportError": "Det gick inte att spara den beskurna PDF-filen. Försök igen.",
-  "invalidMargins": "Inget synligt område blir kvar på sida {page} med de här marginalerna. Ange mindre värden."
+  "invalidMargins": "Inget synligt område blir kvar på sida {page} med de här marginalerna. Ange mindre värden.",
+  "focus": "Utöka arbetsytan",
+  "exitFocus": "Lämna utökad arbetsyta"
 }

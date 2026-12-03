@@ -34,5 +34,7 @@
   "fitImage": "Visa hela bilden",
   "graphWorkspace": "Arbetsyta för diagrammet",
   "moveView": "Flytta bilden",
-  "localProcessing": "Bilderna stannar i din webbläsare."
+  "localProcessing": "Bilderna stannar i din webbläsare.",
+  "focus": "Utöka arbetsytan",
+  "exitFocus": "Lämna utökad arbetsyta"
 }

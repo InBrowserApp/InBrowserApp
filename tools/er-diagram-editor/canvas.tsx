@@ -172,7 +172,7 @@ export function Canvas({
       <div
         ref={viewport}
         dir="ltr"
-        className="relative h-[min(390px,68vw)] overflow-auto bg-muted/30 [background-image:radial-gradient(var(--border)_1px,transparent_1px)] [background-size:20px_20px] sm:h-[390px] lg:h-[430px]"
+        className="relative h-[min(390px,68vw)] overflow-auto bg-muted/30 [background-image:radial-gradient(var(--border)_1px,transparent_1px)] [background-size:20px_20px] group-data-[focus]/viewport:h-[max(360px,calc(100dvh-13rem))] sm:h-[390px] lg:h-[430px]"
       >
         {tables.length === 0 && (
           <p

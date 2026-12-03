@@ -29,5 +29,7 @@
   "centimeters": "Centímetros (cm)",
   "meters": "Metros (m)",
   "inches": "Polegadas (in)",
-  "feet": "Pés (ft)"
+  "feet": "Pés (ft)",
+  "focus": "Expandir área de trabalho",
+  "exitFocus": "Sair da área expandida"
 }

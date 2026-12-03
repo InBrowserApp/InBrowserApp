@@ -34,5 +34,7 @@
   "fitImage": "Fit image",
   "graphWorkspace": "Graph workspace",
   "moveView": "Pan image",
-  "localProcessing": "Images stay in your browser."
+  "localProcessing": "Images stay in your browser.",
+  "focus": "Expand workspace",
+  "exitFocus": "Exit expanded workspace"
 }

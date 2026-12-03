@@ -43,5 +43,7 @@
   "download": "Tải PDF có thể điền",
   "saving": "Đang lưu biểu mẫu…",
   "saved": "Đã tải xuống bản PDF có thể điền.",
-  "saveError": "Không lưu được biểu mẫu. Hãy thử lại."
+  "saveError": "Không lưu được biểu mẫu. Hãy thử lại.",
+  "focus": "Mở rộng không gian làm việc",
+  "exitFocus": "Thoát chế độ mở rộng"
 }

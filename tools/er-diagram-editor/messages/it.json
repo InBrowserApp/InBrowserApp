@@ -41,5 +41,7 @@
   "step2": "Apri Relazioni e seleziona la colonna della chiave esterna e quella a cui fa riferimento. Scegli Molti a uno quando, per esempio, più ordini appartengono allo stesso cliente. Scegli Uno a uno quando a ogni riga può corrispondere una sola riga dall’altro lato.",
   "step3": "Trascina le intestazioni delle tabelle per sistemare il diagramma oppure usa Disponi automaticamente. Salva il progetto in JSON per modificarlo più avanti o esporta il diagramma in SVG per la documentazione.",
   "privacyHeading": "Lavora con i file dello schema nel browser",
-  "privacyBody": "L’editor elabora i dati e i file del diagramma nel browser."
+  "privacyBody": "L’editor elabora i dati e i file del diagramma nel browser.",
+  "focus": "Espandi area di lavoro",
+  "exitFocus": "Esci dall’area di lavoro espansa"
 }

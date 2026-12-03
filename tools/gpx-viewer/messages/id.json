@@ -13,5 +13,7 @@
   "elevation": "Elevasi",
   "profile": "Profil elevasi",
   "noElevation": "Tidak ada elevasi yang tercatat pada jejak atau rute ini.",
-  "waypoint": "Titik penanda {number}"
+  "waypoint": "Titik penanda {number}",
+  "focus": "Perluas ruang kerja",
+  "exitFocus": "Keluar dari tampilan luas"
 }

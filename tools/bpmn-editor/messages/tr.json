@@ -66,5 +66,7 @@
   "step2": "Paletten görevleri, olayları ve geçitleri diyagrama yerleştirin. Bir ögeyi seçerek ona özel işlemlere erişin. Bir şeklin veya bağlantının etiketini düzenlemek için çift tıklayın. Her adımdan kimin sorumlu olduğunu göstermek için havuzları ve kulvarları kullanın.",
   "step3": "Sürecin tamamını görmek için “Diyagramı ekrana sığdır”ı seçin. Yerleşimi ve düzenlenebilir BPMN 2.0 XML dosyasını korumak için “BPMN kaydet”i seçin veya belgeler ve sunumlar için SVG olarak dışa aktarın.",
   "filesHeading": "İş akışınız için dosya biçimi seçme",
-  "filesBody": "Diyagramı yeniden açmak veya uyumlu bir araçta düzenlemeye devam etmek için BPMN XML biçimini kullanın. SVG, diyagramın ölçeklenebilir görüntüsüdür. Düzenleyici dosyaları cihazınızda işler."
+  "filesBody": "Diyagramı yeniden açmak veya uyumlu bir araçta düzenlemeye devam etmek için BPMN XML biçimini kullanın. SVG, diyagramın ölçeklenebilir görüntüsüdür. Düzenleyici dosyaları cihazınızda işler.",
+  "focus": "Çalışma alanını genişlet",
+  "exitFocus": "Genişletilmiş görünümden çık"
 }

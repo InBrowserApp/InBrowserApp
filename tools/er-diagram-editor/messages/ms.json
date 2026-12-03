@@ -41,5 +41,7 @@
   "step2": "Buka tab Hubungan dan pilih lajur kunci asing serta lajur yang dirujuk. Pilih banyak kepada satu apabila beberapa pesanan dimiliki oleh seorang pelanggan, atau satu kepada satu apabila hanya satu baris pada setiap sisi boleh dipautkan.",
   "step3": "Seret pengepala jadual untuk menyusun rajah atau gunakan susun atur automatik. Simpan projek sebagai JSON untuk disunting kemudian, atau eksport sebagai SVG untuk dokumentasi.",
   "privacyHeading": "Proses fail skema dalam pelayar",
-  "privacyBody": "Penyunting memproses data rajah dan fail dalam pelayar."
+  "privacyBody": "Penyunting memproses data rajah dan fail dalam pelayar.",
+  "focus": "Luaskan ruang kerja",
+  "exitFocus": "Keluar ruang kerja diperluas"
 }

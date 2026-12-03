@@ -26,5 +26,7 @@
   "height": "高度（Y）",
   "depth": "深度（Z）",
   "triangles": "三角面數",
-  "fileSize": "檔案大小"
+  "fileSize": "檔案大小",
+  "focus": "展開工作區",
+  "exitFocus": "結束展開工作區"
 }

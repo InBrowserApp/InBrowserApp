@@ -26,5 +26,7 @@
   "height": "Höjd (Y)",
   "depth": "Djup (Z)",
   "triangles": "Antal trianglar",
-  "fileSize": "Filstorlek"
+  "fileSize": "Filstorlek",
+  "focus": "Utöka arbetsytan",
+  "exitFocus": "Lämna utökad arbetsyta"
 }

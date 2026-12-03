@@ -26,5 +26,7 @@
   "height": "Höhe (Y)",
   "depth": "Tiefe (Z)",
   "triangles": "Dreiecksanzahl",
-  "fileSize": "Dateigröße"
+  "fileSize": "Dateigröße",
+  "focus": "Arbeitsbereich vergrößern",
+  "exitFocus": "Vergrößerten Arbeitsbereich verlassen"
 }

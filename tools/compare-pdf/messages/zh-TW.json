@@ -32,5 +32,7 @@
   "previewError": "無法預覽這組頁面。請選擇另一組。",
   "noVisualChanges": "這組頁面的外觀沒有變化。",
   "noTextChanges": "可選取的文字相同。",
-  "noText": "這些頁面沒有可選取的文字。"
+  "noText": "這些頁面沒有可選取的文字。",
+  "focus": "展開工作區",
+  "exitFocus": "結束展開工作區"
 }

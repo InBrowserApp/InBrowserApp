@@ -34,5 +34,7 @@
   "fitImage": "Dopasuj obraz",
   "graphWorkspace": "Obszar wykresu",
   "moveView": "Przesuń obraz",
-  "localProcessing": "Obrazy pozostają w przeglądarce."
+  "localProcessing": "Obrazy pozostają w przeglądarce.",
+  "focus": "Powiększ obszar roboczy",
+  "exitFocus": "Opuść powiększony widok"
 }

@@ -20,5 +20,7 @@
   "diffLoading": "Jämför pixlar…",
   "diffError": "Bilderna kunde inte jämföras. Prova mindre bilder.",
   "changedPixels": "Ändrade pixlar",
-  "differencePreview": "Bild med pixelskillnader markerade i rosa"
+  "differencePreview": "Bild med pixelskillnader markerade i rosa",
+  "focus": "Utöka arbetsytan",
+  "exitFocus": "Lämna utökad arbetsyta"
 }

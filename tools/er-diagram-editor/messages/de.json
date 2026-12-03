@@ -41,5 +41,7 @@
   "step2": "Öffne „Beziehungen“ und wähle die Fremdschlüsselspalte und die referenzierte Spalte aus. Wähle „Viele zu eins“, wenn beispielsweise mehrere Bestellungen zu einem Kunden gehören, oder „Eins zu eins“, wenn auf jeder Seite höchstens eine Zeile zugeordnet ist.",
   "step3": "Ziehe die Tabellenköpfe an die gewünschte Position oder nutze „Automatisch anordnen“. Speichere das Projekt als JSON, um es später weiterzubearbeiten, oder exportiere es als SVG für deine Dokumentation.",
   "privacyHeading": "Schemadateien bleiben im Browser",
-  "privacyBody": "Der Editor verarbeitet Diagrammdaten und Dateien lokal im Browser."
+  "privacyBody": "Der Editor verarbeitet Diagrammdaten und Dateien lokal im Browser.",
+  "focus": "Arbeitsbereich vergrößern",
+  "exitFocus": "Vergrößerten Arbeitsbereich verlassen"
 }

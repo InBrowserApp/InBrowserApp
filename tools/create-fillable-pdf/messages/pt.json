@@ -43,5 +43,7 @@
   "download": "Baixar PDF preenchível",
   "saving": "Salvando o formulário…",
   "saved": "PDF preenchível baixado.",
-  "saveError": "Não foi possível salvar o formulário. Tente novamente."
+  "saveError": "Não foi possível salvar o formulário. Tente novamente.",
+  "focus": "Expandir área de trabalho",
+  "exitFocus": "Sair da área expandida"
 }

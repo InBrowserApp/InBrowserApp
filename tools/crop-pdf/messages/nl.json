@@ -33,5 +33,7 @@
   "openError": "Deze PDF kan niet worden geopend. Kies een leesbare, ontgrendelde PDF en probeer het opnieuw.",
   "previewError": "Deze pagina kan niet worden weergegeven. Kies een andere pagina.",
   "exportError": "De bijgesneden PDF kan niet worden opgeslagen. Probeer het opnieuw.",
-  "invalidMargins": "Met deze marges blijft er geen zichtbaar gebied over op pagina {page}. Voer kleinere waarden in."
+  "invalidMargins": "Met deze marges blijft er geen zichtbaar gebied over op pagina {page}. Voer kleinere waarden in.",
+  "focus": "Werkruimte vergroten",
+  "exitFocus": "Vergrote werkruimte sluiten"
 }

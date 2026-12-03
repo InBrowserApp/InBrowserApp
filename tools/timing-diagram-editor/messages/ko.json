@@ -17,5 +17,7 @@
   "impedance": "고임피던스",
   "empty": "신호를 추가하고 파형을 입력하면 다이어그램이 표시됩니다.",
   "svg": "SVG 다운로드",
-  "wavejson": "WaveJSON 다운로드"
+  "wavejson": "WaveJSON 다운로드",
+  "focus": "작업 공간 확장",
+  "exitFocus": "작업 공간 확장 종료"
 }

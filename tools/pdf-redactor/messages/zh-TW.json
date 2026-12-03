@@ -38,5 +38,7 @@
   "downloaded": "已下載遮蔽後的 PDF。",
   "openError": "無法開啟此 PDF。請選擇可讀取且已解鎖的 PDF。",
   "previewError": "無法顯示此頁。",
-  "exportError": "無法匯出 PDF。請再試一次，或改用較小的 PDF。"
+  "exportError": "無法匯出 PDF。請再試一次，或改用較小的 PDF。",
+  "focus": "展開工作區",
+  "exitFocus": "結束展開工作區"
 }

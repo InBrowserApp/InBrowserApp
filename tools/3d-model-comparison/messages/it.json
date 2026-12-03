@@ -26,5 +26,7 @@
   "height": "Altezza (Y)",
   "depth": "Profondità (Z)",
   "triangles": "Numero di triangoli",
-  "fileSize": "Dimensione del file"
+  "fileSize": "Dimensione del file",
+  "focus": "Espandi area di lavoro",
+  "exitFocus": "Esci dall’area di lavoro espansa"
 }

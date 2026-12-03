@@ -17,5 +17,7 @@
   "impedance": "Impedansi tinggi",
   "empty": "Tambahkan sinyal dan masukkan bentuk gelombangnya untuk membuat diagram.",
   "svg": "Unduh SVG",
-  "wavejson": "Unduh WaveJSON"
+  "wavejson": "Unduh WaveJSON",
+  "focus": "Perluas ruang kerja",
+  "exitFocus": "Keluar dari tampilan luas"
 }

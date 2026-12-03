@@ -43,5 +43,7 @@
   "download": "Doldurulabilir PDF’yi indir",
   "saving": "Form kaydediliyor…",
   "saved": "Doldurulabilir PDF indirildi.",
-  "saveError": "Form kaydedilemedi. Tekrar deneyin."
+  "saveError": "Form kaydedilemedi. Tekrar deneyin.",
+  "focus": "Çalışma alanını genişlet",
+  "exitFocus": "Genişletilmiş görünümden çık"
 }

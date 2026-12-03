@@ -161,7 +161,7 @@ export function Overlay({
         }}
         aria-label={m.preview}
         viewBox={`${x} ${y} ${width} ${height}`}
-        className={`block h-72 w-full bg-muted/40 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring sm:h-96 ${view.zoom > 1 ? "cursor-grab touch-none active:cursor-grabbing" : ""}`}
+        className={`block h-72 w-full bg-muted/40 group-data-[focus]/viewport:h-[max(300px,calc(100dvh-15rem))] focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring sm:h-96 ${view.zoom > 1 ? "cursor-grab touch-none active:cursor-grabbing" : ""}`}
         onPointerDown={startDrag}
         onPointerMove={move}
         onLostPointerCapture={() => {

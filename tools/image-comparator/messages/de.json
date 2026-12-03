@@ -20,5 +20,7 @@
   "diffLoading": "Pixel werden verglichen…",
   "diffError": "Die Bilder konnten nicht verglichen werden. Versuche es mit kleineren Bildern.",
   "changedPixels": "Geänderte Pixel",
-  "differencePreview": "Pixelvergleich mit pink markierten Änderungen"
+  "differencePreview": "Pixelvergleich mit pink markierten Änderungen",
+  "focus": "Arbeitsbereich vergrößern",
+  "exitFocus": "Vergrößerten Arbeitsbereich verlassen"
 }

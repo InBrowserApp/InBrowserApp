@@ -26,5 +26,7 @@
   "height": "Tinggi (Y)",
   "depth": "Kedalaman (Z)",
   "triangles": "Jumlah segitiga",
-  "fileSize": "Ukuran file"
+  "fileSize": "Ukuran file",
+  "focus": "Perluas ruang kerja",
+  "exitFocus": "Keluar dari tampilan luas"
 }

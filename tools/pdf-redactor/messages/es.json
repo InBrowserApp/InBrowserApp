@@ -38,5 +38,7 @@
   "downloaded": "PDF censurado descargado.",
   "openError": "No se pudo abrir este PDF. Elige un PDF válido y desbloqueado.",
   "previewError": "No se pudo mostrar esta página.",
-  "exportError": "No se pudo exportar el PDF. Inténtalo de nuevo o usa un PDF más pequeño."
+  "exportError": "No se pudo exportar el PDF. Inténtalo de nuevo o usa un PDF más pequeño.",
+  "focus": "Ampliar área de trabajo",
+  "exitFocus": "Salir del área de trabajo ampliada"
 }

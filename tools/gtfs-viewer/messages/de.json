@@ -42,5 +42,7 @@
     "workflow": "Suchen Sie eine Linie nach ihrem öffentlichen Namen oder ihrer Linien-ID und wählen Sie eine Fahrt aus, um ihren Verlauf, die Haltestellenfolge sowie Ankunfts- und Abfahrtszeiten zu sehen. Wählen Sie einen Betriebstag, um den regulären Verkehr und Kalenderausnahmen zu prüfen, oder durchsuchen Sie alle Fahrten. GTFS-Zeiten wie 25:10:00 bedeuten 1:10 Uhr am nächsten Kalendertag, gehören aber noch zum selben Betriebstag.",
     "filesTitle": "Was die GTFS-Linienkarte zeigt",
     "files": "Der Betrachter liest routes.txt, stops.txt, trips.txt und stop_times.txt. Wenn shapes.txt einen Verlauf für die ausgewählte Fahrt enthält, zeichnet die Karte diesen Verlauf. Andernfalls verbindet sie die bekannten Haltestellen der Fahrt durch gerade Linien. Vergleichen Sie Karte und Fahrplan, um falsch platzierte Haltestellen, eine unerwartete Haltestellenfolge sowie fehlende oder ungewöhnliche Zeiten im Export zu erkennen."
-  }
+  },
+  "focus": "Arbeitsbereich vergrößern",
+  "exitFocus": "Vergrößerten Arbeitsbereich verlassen"
 }

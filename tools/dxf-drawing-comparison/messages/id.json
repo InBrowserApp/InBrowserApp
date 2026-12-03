@@ -22,5 +22,7 @@
   "layer": "Lapisan",
   "countHint": "Jumlah mencakup bentuk dan segmen garis yang ditampilkan.",
   "match": "Geometri yang terlihat sama.",
-  "panHint": "Perbesar dan seret untuk memeriksa detail."
+  "panHint": "Perbesar dan seret untuk memeriksa detail.",
+  "focus": "Perluas ruang kerja",
+  "exitFocus": "Keluar dari tampilan luas"
 }

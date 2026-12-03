@@ -43,5 +43,7 @@
   "download": "Ausfüllbare PDF herunterladen",
   "saving": "Formular wird gespeichert…",
   "saved": "Die ausfüllbare PDF wurde heruntergeladen.",
-  "saveError": "Das Formular konnte nicht gespeichert werden. Versuche es erneut."
+  "saveError": "Das Formular konnte nicht gespeichert werden. Versuche es erneut.",
+  "focus": "Arbeitsbereich vergrößern",
+  "exitFocus": "Vergrößerten Arbeitsbereich verlassen"
 }

@@ -17,5 +17,7 @@
   "pdfError": "PDF tidak dapat dihasilkan. Cuba lagi atau muat turun SVG.",
   "exportError": "PNG tidak dapat dihasilkan. Cuba muat turun rajah sebagai SVG.",
   "fit": "Muatkan pada paparan",
-  "actualSize": "Saiz sebenar"
+  "actualSize": "Saiz sebenar",
+  "focus": "Luaskan ruang kerja",
+  "exitFocus": "Keluar ruang kerja diperluas"
 }

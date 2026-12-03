@@ -29,5 +29,7 @@
   "centimeters": "センチメートル (cm)",
   "meters": "メートル (m)",
   "inches": "インチ (in)",
-  "feet": "フィート (ft)"
+  "feet": "フィート (ft)",
+  "focus": "ワークスペースを拡大",
+  "exitFocus": "拡大表示を終了"
 }

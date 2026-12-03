@@ -66,5 +66,7 @@
   "step2": "Placez les tâches, les événements et les passerelles depuis la palette. Sélectionnez un élément pour accéder à ses actions. Double-cliquez sur une forme ou une liaison pour modifier son libellé. Utilisez les pools et les couloirs pour indiquer qui prend en charge chaque étape.",
   "step3": "Choisissez Ajuster à la vue pour afficher tout le processus. Enregistrez en BPMN pour conserver le fichier XML BPMN 2.0 modifiable avec sa disposition, ou exportez en SVG pour vos documents et présentations.",
   "filesHeading": "Choisir le format de fichier adapté",
-  "filesBody": "Le format XML BPMN permet de rouvrir le diagramme ou de poursuivre sa modification dans un outil de modélisation compatible. Le SVG est une image vectorielle qui s’agrandit sans perte de qualité. L’éditeur traite les fichiers sur votre appareil."
+  "filesBody": "Le format XML BPMN permet de rouvrir le diagramme ou de poursuivre sa modification dans un outil de modélisation compatible. Le SVG est une image vectorielle qui s’agrandit sans perte de qualité. L’éditeur traite les fichiers sur votre appareil.",
+  "focus": "Agrandir l’espace de travail",
+  "exitFocus": "Quitter la vue agrandie"
 }

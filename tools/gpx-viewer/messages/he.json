@@ -13,5 +13,7 @@
   "elevation": "גובה",
   "profile": "פרופיל גובה",
   "noElevation": "אין נתוני גובה מוקלטים במסלול הזה.",
-  "waypoint": "נקודת ציון {number}"
+  "waypoint": "נקודת ציון {number}",
+  "focus": "הרחבת סביבת העבודה",
+  "exitFocus": "יציאה מהתצוגה המורחבת"
 }

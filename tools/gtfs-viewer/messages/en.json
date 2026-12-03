@@ -42,5 +42,7 @@
     "workflow": "Find a route by its public name or route ID, then pick a trip to see its path, stop sequence, and arrival and departure times. Choose a service date to check regular service and calendar exceptions, or browse all trips. GTFS times such as 25:10:00 mean 1:10 a.m. on the next calendar day, during the same service day.",
     "filesTitle": "What the GTFS route map shows",
     "files": "The viewer reads routes.txt, stops.txt, trips.txt, and stop_times.txt. When shapes.txt provides a path for the selected trip, the map draws that shape. Otherwise it connects the trip’s known stops with straight lines. Compare the map and timetable to spot misplaced stops, unexpected stop order, and missing or unusual times in an export."
-  }
+  },
+  "focus": "Expand workspace",
+  "exitFocus": "Exit expanded workspace"
 }

@@ -19,5 +19,7 @@
   "actualSize": "Faktisk størrelse",
   "downloadSvg": "Last ned SVG",
   "downloadPdf": "Last ned PDF",
-  "pdfError": "Kunne ikke opprette PDF-en. Prøv å laste den ned igjen."
+  "pdfError": "Kunne ikke opprette PDF-en. Prøv å laste den ned igjen.",
+  "focus": "Utvid arbeidsområdet",
+  "exitFocus": "Avslutt utvidet visning"
 }

@@ -34,5 +34,7 @@
   "fitImage": "Vis hele bildet",
   "graphWorkspace": "Arbeidsområde for diagrammet",
   "moveView": "Flytt bildet",
-  "localProcessing": "Bildene blir værende i nettleseren din."
+  "localProcessing": "Bildene blir værende i nettleseren din.",
+  "focus": "Utvid arbeidsområdet",
+  "exitFocus": "Avslutt utvidet visning"
 }

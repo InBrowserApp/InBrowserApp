@@ -32,5 +32,7 @@
   "previewError": "无法预览这组页面。请选择另一组。",
   "noVisualChanges": "这组页面的外观没有变化。",
   "noTextChanges": "可选中的文字一致。",
-  "noText": "这些页面没有可选中的文字。"
+  "noText": "这些页面没有可选中的文字。",
+  "focus": "展开工作区",
+  "exitFocus": "退出展开模式"
 }

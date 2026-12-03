@@ -20,5 +20,7 @@
   "diffLoading": "Pixels vergelijken…",
   "diffError": "De afbeeldingen konden niet worden vergeleken. Probeer kleinere afbeeldingen.",
   "changedPixels": "Gewijzigde pixels",
-  "differencePreview": "Kaart met pixelverschillen waarop wijzigingen roze zijn gemarkeerd"
+  "differencePreview": "Kaart met pixelverschillen waarop wijzigingen roze zijn gemarkeerd",
+  "focus": "Werkruimte vergroten",
+  "exitFocus": "Vergrote werkruimte sluiten"
 }

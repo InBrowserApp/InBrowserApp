@@ -19,5 +19,7 @@
   "actualSize": "Faktisk storlek",
   "downloadSvg": "Ladda ned SVG",
   "downloadPdf": "Ladda ned PDF",
-  "pdfError": "Det gick inte att skapa PDF-filen. Försök ladda ned den igen."
+  "pdfError": "Det gick inte att skapa PDF-filen. Försök ladda ned den igen.",
+  "focus": "Utöka arbetsytan",
+  "exitFocus": "Lämna utökad arbetsyta"
 }

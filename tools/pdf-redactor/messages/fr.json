@@ -38,5 +38,7 @@
   "downloaded": "PDF noirci téléchargé.",
   "openError": "Impossible d’ouvrir ce PDF. Choisissez un PDF lisible et déverrouillé.",
   "previewError": "Impossible d’afficher cette page.",
-  "exportError": "Impossible d’exporter le PDF. Réessayez ou choisissez un PDF plus léger."
+  "exportError": "Impossible d’exporter le PDF. Réessayez ou choisissez un PDF plus léger.",
+  "focus": "Agrandir l’espace de travail",
+  "exitFocus": "Quitter la vue agrandie"
 }

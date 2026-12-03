@@ -13,5 +13,7 @@
   "noGeometry": "Denna GeoJSON innehåller inga geometrier att visa.",
   "noProperties": "Detta objekt har inga attribut.",
   "invalid": "Det gick inte att öppna denna GeoJSON. Kontrollera att den innehåller giltig GeoJSON-geometri.",
-  "feature": "Objekt {number}"
+  "feature": "Objekt {number}",
+  "focus": "Utöka arbetsytan",
+  "exitFocus": "Lämna utökad arbetsyta"
 }

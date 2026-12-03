@@ -42,5 +42,7 @@
     "workflow": "Tìm tuyến theo tên công khai hoặc ID tuyến, rồi chọn một chuyến để xem lộ trình, thứ tự điểm dừng và giờ đến, giờ đi. Chọn ngày vận hành để kiểm tra lịch chạy thông thường và các ngoại lệ trong lịch, hoặc duyệt tất cả các chuyến. Giờ GTFS như 25:10:00 có nghĩa là 1:10 sáng ngày lịch tiếp theo, nhưng vẫn thuộc cùng một ngày vận hành.",
     "filesTitle": "Bản đồ tuyến GTFS hiển thị gì",
     "files": "Trình xem đọc các tệp routes.txt, stops.txt, trips.txt và stop_times.txt. Khi shapes.txt có đường đi của chuyến đã chọn, bản đồ sẽ vẽ đường đi đó. Nếu không, bản đồ sẽ nối các điểm dừng đã biết của chuyến bằng đường thẳng. Đối chiếu bản đồ và bảng giờ để phát hiện điểm dừng sai vị trí, thứ tự điểm dừng bất thường và thời gian bị thiếu hoặc bất thường trong dữ liệu xuất."
-  }
+  },
+  "focus": "Mở rộng không gian làm việc",
+  "exitFocus": "Thoát chế độ mở rộng"
 }

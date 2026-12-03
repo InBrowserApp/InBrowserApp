@@ -42,5 +42,7 @@
     "workflow": "Cari rute berdasarkan nama yang ditampilkan kepada penumpang atau ID rute. Pilih perjalanan untuk melihat lintasan, urutan pemberhentian, serta waktu tiba dan berangkat. Pilih tanggal layanan untuk memeriksa layanan reguler dan pengecualian kalender, atau telusuri semua perjalanan. Dalam GTFS, waktu seperti 25:10:00 berarti pukul 01.10 pada tanggal kalender berikutnya dan masih termasuk hari layanan yang sama.",
     "filesTitle": "Informasi yang ditampilkan pada peta rute GTFS",
     "files": "Penampil membaca routes.txt, stops.txt, trips.txt, dan stop_times.txt. Jika shapes.txt memuat lintasan untuk perjalanan yang dipilih, peta akan menggambar lintasan tersebut. Jika tidak, peta menghubungkan titik pemberhentian yang diketahui dengan garis lurus. Bandingkan peta dengan jadwal untuk menemukan lokasi pemberhentian yang keliru, urutan pemberhentian yang tidak sesuai, serta waktu yang kosong atau janggal dalam hasil ekspor."
-  }
+  },
+  "focus": "Perluas ruang kerja",
+  "exitFocus": "Keluar dari tampilan luas"
 }

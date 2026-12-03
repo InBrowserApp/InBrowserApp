@@ -1,3 +1,4 @@
+import { ExpandableWorkspace } from "@workspace/ui/components/tool/expandable-workspace"
 import { useEffect, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import {
@@ -70,75 +71,80 @@ export function Comparison({
   const counts = { added: 0, removed: 0, changed: 0, same: 0 }
   for (const item of pairs) counts[item.status]++
   return (
-    <section
-      className="flex min-w-0 flex-col gap-3"
-      aria-label={messages.pages}
-    >
-      <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1 text-sm text-muted-foreground">
-        {statuses.map((status) => (
-          <span key={status} className="inline-flex items-baseline gap-1.5">
-            {messages[status]}{" "}
-            <strong className="font-medium text-foreground tabular-nums">
-              {counts[status]}
-            </strong>
-          </span>
-        ))}
-      </div>
-      <div className="flex flex-wrap items-center gap-x-4 gap-y-1 rounded-lg border bg-card p-2 sm:p-3">
-        <div className="flex min-w-0 grow basis-72 items-center gap-1 sm:max-w-sm">
-          <Button
-            type="button"
-            variant="ghost"
-            size="icon-sm"
-            className="size-10 shrink-0"
-            aria-label={messages.previous}
-            disabled={position === 0}
-            onClick={() => setSelected(shown[position - 1]!.index)}
-          >
-            <ChevronLeft className="rtl:rotate-180" aria-hidden="true" />
-          </Button>
-          <select
-            aria-label={messages.pages}
-            value={selected}
-            onChange={(event) => setSelected(Number(event.currentTarget.value))}
-            className="h-10 min-w-0 flex-1 rounded-md border bg-background px-2 text-sm"
-          >
-            {shown.map(({ pair, index }) => (
-              <option key={index} value={index}>
-                {label(pair, messages)}
-              </option>
-            ))}
-          </select>
-          <Button
-            type="button"
-            variant="ghost"
-            size="icon-sm"
-            className="size-10 shrink-0"
-            aria-label={messages.next}
-            disabled={position === shown.length - 1}
-            onClick={() => setSelected(shown[position + 1]!.index)}
-          >
-            <ChevronRight className="rtl:rotate-180" aria-hidden="true" />
-          </Button>
+    <ExpandableWorkspace label={messages.pages} messages={messages}>
+      <section
+        className="flex min-w-0 flex-col gap-3"
+        aria-label={messages.pages}
+      >
+        <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1 text-sm text-muted-foreground">
+          {statuses.map((status) => (
+            <span key={status} className="inline-flex items-baseline gap-1.5">
+              {messages[status]}{" "}
+              <strong className="font-medium text-foreground tabular-nums">
+                {counts[status]}
+              </strong>
+            </span>
+          ))}
         </div>
-        {firstChange !== -1 && (
-          <label className="flex min-h-10 max-w-full items-center gap-2 px-2 text-sm">
-            <input
-              type="checkbox"
-              className="size-4 shrink-0 accent-primary"
-              checked={changesOnly}
-              onChange={(event) => {
-                const checked = event.currentTarget.checked
-                if (checked && pair.status === "same") setSelected(firstChange)
-                setChangesOnly(checked)
-              }}
-            />
-            {messages.changesOnly}
-          </label>
-        )}
-      </div>
-      <PairViews pair={pair} preview={preview} messages={messages} />
-    </section>
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-1 rounded-lg border bg-card p-2 sm:p-3">
+          <div className="flex min-w-0 grow basis-72 items-center gap-1 sm:max-w-sm">
+            <Button
+              type="button"
+              variant="ghost"
+              size="icon-sm"
+              className="size-10 shrink-0"
+              aria-label={messages.previous}
+              disabled={position === 0}
+              onClick={() => setSelected(shown[position - 1]!.index)}
+            >
+              <ChevronLeft className="rtl:rotate-180" aria-hidden="true" />
+            </Button>
+            <select
+              aria-label={messages.pages}
+              value={selected}
+              onChange={(event) =>
+                setSelected(Number(event.currentTarget.value))
+              }
+              className="h-10 min-w-0 flex-1 rounded-md border bg-background px-2 text-sm"
+            >
+              {shown.map(({ pair, index }) => (
+                <option key={index} value={index}>
+                  {label(pair, messages)}
+                </option>
+              ))}
+            </select>
+            <Button
+              type="button"
+              variant="ghost"
+              size="icon-sm"
+              className="size-10 shrink-0"
+              aria-label={messages.next}
+              disabled={position === shown.length - 1}
+              onClick={() => setSelected(shown[position + 1]!.index)}
+            >
+              <ChevronRight className="rtl:rotate-180" aria-hidden="true" />
+            </Button>
+          </div>
+          {firstChange !== -1 && (
+            <label className="flex min-h-10 max-w-full items-center gap-2 px-2 text-sm">
+              <input
+                type="checkbox"
+                className="size-4 shrink-0 accent-primary"
+                checked={changesOnly}
+                onChange={(event) => {
+                  const checked = event.currentTarget.checked
+                  if (checked && pair.status === "same")
+                    setSelected(firstChange)
+                  setChangesOnly(checked)
+                }}
+              />
+              {messages.changesOnly}
+            </label>
+          )}
+        </div>
+        <PairViews pair={pair} preview={preview} messages={messages} />
+      </section>
+    </ExpandableWorkspace>
   )
 }
 

@@ -13,5 +13,7 @@
   "noGeometry": "Bu GeoJSON’da gösterilecek geometri yok.",
   "noProperties": "Bu detayın özniteliği yok.",
   "invalid": "GeoJSON açılamadı. Geçerli GeoJSON geometrileri içerdiğinden emin olun.",
-  "feature": "Detay {number}"
+  "feature": "Detay {number}",
+  "focus": "Çalışma alanını genişlet",
+  "exitFocus": "Genişletilmiş görünümden çık"
 }

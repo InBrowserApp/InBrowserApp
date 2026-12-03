@@ -17,5 +17,7 @@
   "impedance": "ハイインピーダンス",
   "empty": "信号を追加し、波形を入力するとチャートが表示されます。",
   "svg": "SVG をダウンロード",
-  "wavejson": "WaveJSON をダウンロード"
+  "wavejson": "WaveJSON をダウンロード",
+  "focus": "ワークスペースを拡大",
+  "exitFocus": "拡大表示を終了"
 }

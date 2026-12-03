@@ -17,5 +17,7 @@
   "impedance": "Yüksek empedans",
   "empty": "Diyagram oluşturmak için bir sinyal ekleyip dalga biçimini girin.",
   "svg": "SVG indir",
-  "wavejson": "WaveJSON indir"
+  "wavejson": "WaveJSON indir",
+  "focus": "Çalışma alanını genişlet",
+  "exitFocus": "Genişletilmiş görünümden çık"
 }

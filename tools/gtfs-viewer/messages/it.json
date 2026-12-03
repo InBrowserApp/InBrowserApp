@@ -42,5 +42,7 @@
     "workflow": "Cerca una linea per nome pubblico o ID e seleziona una corsa per vederne il percorso, l’ordine delle fermate e gli orari di arrivo e partenza. Scegli una data di servizio per verificare le corse ordinarie e le eccezioni di calendario, oppure consulta tutte le corse. In GTFS, un orario come 25:10:00 indica l’1:10 del giorno di calendario successivo, sempre nella stessa giornata di servizio.",
     "filesTitle": "Cosa mostra la mappa dei percorsi GTFS",
     "files": "Il visualizzatore legge routes.txt, stops.txt, trips.txt e stop_times.txt. Se shapes.txt contiene il tracciato della corsa selezionata, la mappa lo disegna. Altrimenti unisce con segmenti rettilinei le fermate note della corsa. Confronta la mappa con gli orari per individuare fermate fuori posizione, una sequenza di fermate inattesa e orari mancanti o anomali nei dati esportati."
-  }
+  },
+  "focus": "Espandi area di lavoro",
+  "exitFocus": "Esci dall’area di lavoro espansa"
 }

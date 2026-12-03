@@ -43,5 +43,7 @@
   "download": "Unduh PDF yang dapat diisi",
   "saving": "Menyimpan formulir…",
   "saved": "PDF yang dapat diisi telah diunduh.",
-  "saveError": "Formulir tidak dapat disimpan. Coba lagi."
+  "saveError": "Formulir tidak dapat disimpan. Coba lagi.",
+  "focus": "Perluas ruang kerja",
+  "exitFocus": "Keluar dari tampilan luas"
 }

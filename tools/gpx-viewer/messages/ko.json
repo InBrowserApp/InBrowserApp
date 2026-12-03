@@ -13,5 +13,7 @@
   "elevation": "고도",
   "profile": "고도 프로파일",
   "noElevation": "트랙 또는 경로에 기록된 고도가 없습니다.",
-  "waypoint": "웨이포인트 {number}"
+  "waypoint": "웨이포인트 {number}",
+  "focus": "작업 공간 확장",
+  "exitFocus": "작업 공간 확장 종료"
 }

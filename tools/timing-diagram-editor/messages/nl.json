@@ -17,5 +17,7 @@
   "impedance": "Hoge impedantie",
   "empty": "Voeg een signaal toe en voer het verloop in om een diagram te maken.",
   "svg": "SVG downloaden",
-  "wavejson": "WaveJSON downloaden"
+  "wavejson": "WaveJSON downloaden",
+  "focus": "Werkruimte vergroten",
+  "exitFocus": "Vergrote werkruimte sluiten"
 }

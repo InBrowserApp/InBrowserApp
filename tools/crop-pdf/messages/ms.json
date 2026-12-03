@@ -33,5 +33,7 @@
   "openError": "PDF ini tidak dapat dibuka. Pilih PDF yang boleh dibaca dan tidak dikunci, kemudian cuba lagi.",
   "previewError": "Halaman ini tidak dapat dipratonton. Pilih halaman lain untuk meneruskan.",
   "exportError": "PDF yang dipangkas tidak dapat disimpan. Cuba lagi.",
-  "invalidMargins": "Jidar ini tidak meninggalkan kawasan yang boleh dilihat pada halaman {page}. Masukkan nilai jidar yang lebih kecil."
+  "invalidMargins": "Jidar ini tidak meninggalkan kawasan yang boleh dilihat pada halaman {page}. Masukkan nilai jidar yang lebih kecil.",
+  "focus": "Luaskan ruang kerja",
+  "exitFocus": "Keluar ruang kerja diperluas"
 }

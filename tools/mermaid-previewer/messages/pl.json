@@ -17,5 +17,7 @@
   "pdfError": "Nie udało się utworzyć pliku PDF. Spróbuj ponownie lub pobierz SVG.",
   "exportError": "Nie udało się utworzyć pliku PNG. Spróbuj pobrać diagram w formacie SVG.",
   "fit": "Dopasuj do widoku",
-  "actualSize": "Rzeczywisty rozmiar"
+  "actualSize": "Rzeczywisty rozmiar",
+  "focus": "Powiększ obszar roboczy",
+  "exitFocus": "Opuść powiększony widok"
 }

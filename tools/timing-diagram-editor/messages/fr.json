@@ -17,5 +17,7 @@
   "impedance": "Haute impédance",
   "empty": "Ajoutez un signal et saisissez sa forme d’onde pour créer un chronogramme.",
   "svg": "Télécharger le SVG",
-  "wavejson": "Télécharger le WaveJSON"
+  "wavejson": "Télécharger le WaveJSON",
+  "focus": "Agrandir l’espace de travail",
+  "exitFocus": "Quitter la vue agrandie"
 }

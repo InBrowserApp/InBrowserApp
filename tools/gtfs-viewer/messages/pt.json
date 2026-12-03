@@ -42,5 +42,7 @@
     "workflow": "Busque uma linha pelo nome usado pelo público ou pelo ID. Em seguida, selecione uma viagem para ver seu trajeto, a sequência de paradas e os horários de chegada e partida. Escolha uma data de operação para conferir o serviço regular e as exceções do calendário ou consulte todas as viagens. Em GTFS, 25:10:00 equivale a 1h10 da manhã do dia seguinte e ainda faz parte do mesmo dia de operação.",
     "filesTitle": "O que o mapa de linhas GTFS mostra",
     "files": "O visualizador lê routes.txt, stops.txt, trips.txt e stop_times.txt. Se shapes.txt contiver um traçado para a viagem selecionada, o mapa exibe esse traçado. Caso contrário, ele liga as paradas conhecidas da viagem com linhas retas. Compare o mapa com a tabela de horários para identificar paradas mal posicionadas, paradas fora de ordem e horários ausentes ou atípicos na exportação."
-  }
+  },
+  "focus": "Expandir área de trabalho",
+  "exitFocus": "Sair da área expandida"
 }
