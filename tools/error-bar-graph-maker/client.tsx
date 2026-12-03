@@ -4,7 +4,7 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { Download } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { ErrorBarChart } from "./chart"
-import { examples, parseMeasurements } from "./data"
+import { examples, guessHeader, parseMeasurements } from "./data"
 import { chartPng, chartSvg } from "./export"
 import { DataEditor, Field, LabelsEditor, selectClass } from "./fields"
 import { graphLayout } from "./graph"
@@ -12,7 +12,7 @@ import type { Mode, ErrorType, XSpacing } from "./data"
 import type { ChartLabels, Dataset, Messages } from "./fields"
 
 function example(mode: Mode): Dataset {
-  return { text: examples[mode], header: true, spacing: "categories" }
+  return { text: examples[mode], header: null, spacing: "categories" }
 }
 
 function labelWithUnit(label: string, unit: string) {
@@ -30,10 +30,10 @@ export default function ErrorBarGraphMaker({
   lang: string
 }) {
   const [mode, setMode] = useState<Mode>("replicates")
-  const [datasets, setDatasets] = useState({
+  const [datasets, setDatasets] = useState(() => ({
     replicates: example("replicates"),
     summary: example("summary"),
-  })
+  }))
   const [errorType, setErrorType] = useState<ErrorType>("sd")
   const [customErrorLabel, setCustomErrorLabel] = useState("")
   const [labels, setLabels] = useState<ChartLabels>({
@@ -43,24 +43,31 @@ export default function ErrorBarGraphMaker({
     yLabel: m.measurement,
     yUnit: "",
   })
-  const [readFailed, setReadFailed] = useState(false)
-  const [reading, setReading] = useState(false)
+  const [importState, setImportState] = useState<{
+    mode: Mode
+    status: "reading" | "failed"
+  } | null>(null)
   const [exportFailed, setExportFailed] = useState(false)
   const [exporting, setExporting] = useState(false)
   const importRevision = useRef(0)
   const svg = useRef<SVGSVGElement>(null)
 
   const draft = datasets[mode]
+  const hasHeader = useMemo(
+    () =>
+      draft.header ?? guessHeader(draft.text, lang, [m.group, m.measurement]),
+    [draft, lang, m.group, m.measurement]
+  )
   const data = useMemo(
     () =>
       parseMeasurements(draft.text, {
         mode,
-        header: draft.header,
+        header: hasHeader,
         errorType,
         spacing: draft.spacing,
         lang,
       }),
-    [draft, mode, errorType, lang]
+    [draft, hasHeader, mode, errorType, lang]
   )
   const points = "points" in data ? data.points : null
   const chart = useMemo(
@@ -68,10 +75,14 @@ export default function ErrorBarGraphMaker({
     [points, draft.spacing]
   )
   const singleton = points?.some(({ error }) => error === null)
-  const rowNumber = new Intl.NumberFormat(lang)
+  const importStatus = importState?.mode === mode ? importState.status : null
+  const reading = importStatus === "reading"
   const errorMessage =
     "issue" in data
-      ? m[data.issue.kind].replace("{row}", rowNumber.format(data.issue.row))
+      ? m[data.issue.kind].replace(
+          "{row}",
+          new Intl.NumberFormat(lang).format(data.issue.row)
+        )
       : null
 
   function update(target: Mode, patch: Partial<Dataset>) {
@@ -82,28 +93,31 @@ export default function ErrorBarGraphMaker({
   }
 
   function updateDraft(patch: Partial<Dataset>) {
-    importRevision.current++
-    setReading(false)
-    setReadFailed(false)
+    if (importStatus === "reading" && patch.text !== undefined) {
+      importRevision.current++
+      setImportState(null)
+    } else if (importStatus === "failed") {
+      setImportState(null)
+    }
     update(mode, patch)
   }
 
   async function importFile(file: File) {
     const revision = ++importRevision.current
-    setReadFailed(false)
-    setReading(true)
+    setImportState({ mode, status: "reading" })
     try {
       const text = await file.text()
-      if (importRevision.current === revision) update(mode, { text })
+      if (importRevision.current !== revision) return
+      update(mode, { text, header: null })
+      setImportState(null)
     } catch {
-      if (importRevision.current === revision) setReadFailed(true)
-    } finally {
-      if (importRevision.current === revision) setReading(false)
+      if (importRevision.current === revision)
+        setImportState({ mode, status: "failed" })
     }
   }
 
   async function download(format: "png" | "svg") {
-    if (!svg.current) return
+    if (!svg.current || !chart) return
     setExportFailed(false)
     const source = chartSvg(svg.current)
     if (format === "svg") {
@@ -112,7 +126,7 @@ export default function ErrorBarGraphMaker({
     }
     setExporting(true)
     try {
-      downloadBlob(await chartPng(source), "error-bar-graph.png")
+      downloadBlob(await chartPng(source, chart.width), "error-bar-graph.png")
     } catch {
       setExportFailed(true)
     } finally {
@@ -126,14 +140,12 @@ export default function ErrorBarGraphMaker({
         messages={m}
         mode={mode}
         draft={draft}
-        onMode={(next) => {
-          setMode(next)
-          setReadFailed(false)
-        }}
+        hasHeader={hasHeader}
+        onMode={setMode}
         onChange={updateDraft}
         onImport={(file) => void importFile(file)}
         onExample={() => updateDraft(example(mode))}
-        message={readFailed ? m.readFailed : errorMessage}
+        message={importStatus === "failed" ? m.readFailed : errorMessage}
       />
 
       <section className="min-w-0 overflow-hidden rounded-xl border bg-card">
@@ -204,7 +216,7 @@ export default function ErrorBarGraphMaker({
           </div>
         </div>
         {chart ? (
-          <div className="border-y bg-white">
+          <div className="overflow-x-auto border-y bg-white">
             <ErrorBarChart
               svg={svg}
               chart={chart}

@@ -1,9 +1,8 @@
-import { frame, graphHeight, graphWidth } from "./graph"
+import { graphHeight, graphWidth } from "./graph"
 import type { graphLayout } from "./graph"
 import type { RefObject } from "react"
 
 type Plot = ReturnType<typeof graphLayout>
-const center = (frame.left + frame.right) / 2
 
 function formatsFor(ticks: { value: number }[], lang: string) {
   const magnitude = Math.max(...ticks.map(({ value }) => Math.abs(value)))
@@ -20,11 +19,13 @@ function formatsFor(ticks: { value: number }[], lang: string) {
   }).format
 }
 
-function shortLabel(label: string, max: number) {
-  const characters = Array.from(label)
-  return characters.length <= max
-    ? label
-    : characters.slice(0, max - 1).join("") + "…"
+function fitText(text: string, space: number, size: number) {
+  const estimate = Array.from(text).reduce(
+    (width, character) =>
+      width + (character.codePointAt(0)! >= 0x2e80 ? size : size * 0.62),
+    0
+  )
+  return estimate > space ? space : undefined
 }
 
 export function ErrorBarChart({
@@ -46,6 +47,8 @@ export function ErrorBarChart({
   errorLabel: string
   lang: string
 }) {
+  const { frame, width } = chart
+  const center = (frame.left + frame.right) / 2
   const formatY = formatsFor(chart.yTicks, lang)
   const formatX = formatsFor(
     chart.xTicks.filter(
@@ -54,25 +57,26 @@ export function ErrorBarChart({
     ),
     lang
   )
-  const xLimit = chart.xTicks.length <= 4 ? 22 : 12
+  const xTickWidth = (frame.right - frame.left) / chart.xTicks.length - 12
 
   return (
     <svg
       ref={svg}
       xmlns="http://www.w3.org/2000/svg"
-      viewBox={`0 0 ${graphWidth} ${graphHeight}`}
-      width={graphWidth}
+      viewBox={`0 0 ${width} ${graphHeight}`}
+      width={width}
       height={graphHeight}
       role="img"
       aria-label={name}
       lang={lang}
       className="block h-auto w-full"
+      style={width > graphWidth ? { minWidth: width * 0.68 } : undefined}
       fontFamily="system-ui, sans-serif"
       direction="ltr"
     >
       <title>{title || name}</title>
       <desc>{`${xLabel} · ${yLabel} · ${errorLabel}`}</desc>
-      <rect width={graphWidth} height={graphHeight} fill="#fff" />
+      <rect width={width} height={graphHeight} fill="#fff" />
       {title && (
         <text
           x={center}
@@ -81,10 +85,12 @@ export function ErrorBarChart({
           fill="#18263b"
           fontSize="25"
           fontWeight="650"
+          textLength={fitText(title, frame.right - frame.left, 25)}
+          lengthAdjust="spacingAndGlyphs"
           unicodeBidi="plaintext"
         >
           <title>{title}</title>
-          {shortLabel(title, 57)}
+          {title}
         </text>
       )}
       <g stroke="#e1e8ef">
@@ -137,25 +143,35 @@ export function ErrorBarChart({
                 y={frame.bottom + 24}
                 textAnchor="middle"
                 unicodeBidi="plaintext"
+                textLength={fitText(label, xTickWidth, 17)}
+                lengthAdjust="spacingAndGlyphs"
               >
                 <title>{label}</title>
-                {shortLabel(label, xLimit)}
+                {label}
               </text>
             </g>
           )
         })}
       </g>
       <g fill="#18263b" fontSize="20" fontWeight="600" textAnchor="middle">
-        <text x={center} y={frame.bottom + 55} unicodeBidi="plaintext">
+        <text
+          x={center}
+          y={frame.bottom + 55}
+          textLength={fitText(xLabel, frame.right - frame.left, 20)}
+          lengthAdjust="spacingAndGlyphs"
+          unicodeBidi="plaintext"
+        >
           <title>{xLabel}</title>
-          {shortLabel(xLabel, 60)}
+          {xLabel}
         </text>
         <text
           transform={`translate(25 ${(frame.top + frame.bottom) / 2}) rotate(-90)`}
           unicodeBidi="plaintext"
+          textLength={fitText(yLabel, frame.bottom - frame.top, 20)}
+          lengthAdjust="spacingAndGlyphs"
         >
           <title>{yLabel}</title>
-          {shortLabel(yLabel, 28)}
+          {yLabel}
         </text>
       </g>
       <g
@@ -179,9 +195,15 @@ export function ErrorBarChart({
         ))}
       </g>
       <g fill="#3d536d" fontSize="15" textAnchor="middle">
-        <text x={center} y={graphHeight - 17} unicodeBidi="plaintext">
+        <text
+          x={center}
+          y={graphHeight - 17}
+          textLength={fitText(errorLabel, frame.right - frame.left, 15)}
+          lengthAdjust="spacingAndGlyphs"
+          unicodeBidi="plaintext"
+        >
           <title>{errorLabel}</title>
-          {shortLabel(errorLabel, 72)}
+          {errorLabel}
         </text>
       </g>
     </svg>

@@ -8,7 +8,11 @@ import type { Mode, XSpacing } from "./data"
 import type English from "./messages/en.json"
 
 export type Messages = typeof English
-export type Dataset = { text: string; header: boolean; spacing: XSpacing }
+export type Dataset = {
+  text: string
+  header: boolean | null
+  spacing: XSpacing
+}
 export type ChartLabels = {
   title: string
   xLabel: string
@@ -44,6 +48,7 @@ export function DataEditor({
   onImport,
   onExample,
   message,
+  hasHeader,
 }: {
   messages: Messages
   mode: Mode
@@ -53,6 +58,7 @@ export function DataEditor({
   onImport: (file: File) => void
   onExample: () => void
   message: string | null
+  hasHeader: boolean
 }) {
   const fileInput = useRef<HTMLInputElement>(null)
 
@@ -93,14 +99,16 @@ export function DataEditor({
           <Upload aria-hidden="true" />
           {m.import}
         </Button>
-        <Button
-          type="button"
-          className="min-h-10 sm:min-h-8"
-          variant="ghost"
-          onClick={onExample}
-        >
-          {m.example}
-        </Button>
+        {!draft.text.trim() && (
+          <Button
+            type="button"
+            className="min-h-10 sm:min-h-8"
+            variant="ghost"
+            onClick={onExample}
+          >
+            {m.example}
+          </Button>
+        )}
       </div>
       <Field label={m.source}>
         <Textarea
@@ -127,7 +135,7 @@ export function DataEditor({
       <label className="flex items-center gap-2 text-sm">
         <input
           type="checkbox"
-          checked={draft.header}
+          checked={hasHeader}
           onChange={(event) =>
             onChange({ header: event.currentTarget.checked })
           }

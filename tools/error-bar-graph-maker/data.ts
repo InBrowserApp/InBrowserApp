@@ -28,23 +28,64 @@ function readNumber(value: string, lang: string) {
   return parsed.kind === "valid" ? parsed.value : null
 }
 
+function csvRows(text: string, lang: string) {
+  const decimalComma = new Intl.NumberFormat(lang).format(1.5).includes(",")
+  return readCsvRows(text, decimalComma ? ["\t", ";", ","] : undefined)
+}
+
+export function guessHeader(
+  source: string,
+  lang: string,
+  namedColumns: readonly string[] = []
+) {
+  const firstLine = source.trim().split(/\r?\n/, 1)[0] ?? ""
+  try {
+    const [first] = csvRows(firstLine, lang)
+    if (!first || first.length < 2 || readNumber(first[1]!, lang) !== null)
+      return false
+    const x = first[0]!.trim().toLowerCase()
+    const y = first[1]!.trim().toLowerCase()
+    return (
+      /^(?:group|category|x|time|dose|sample|sample id)$/.test(x) ||
+      /^(?:measurement|value|reading|center|centre|mean|y)$/.test(y) ||
+      namedColumns.some(
+        (column) => column.toLowerCase() === x || column.toLowerCase() === y
+      )
+    )
+  } catch (error) {
+    if (error instanceof CsvRowError) return false
+    throw error
+  }
+}
+
 function summarize(x: Point["x"], values: number[], type: ErrorType): Point {
-  const scale =
-    values.reduce((largest, value) => Math.max(largest, Math.abs(value)), 0) ||
-    1
+  const origin = values[0]!
+  if (values.length === 1) return { x, y: origin, error: null }
+
+  // Work in differences to preserve small variation around a large baseline.
+  const span = values.reduce(
+    (largest, value) => Math.max(largest, Math.abs(value - origin)),
+    0
+  )
+  const useOffsets = Number.isFinite(span)
+  const scale = useOffsets
+    ? span || 1
+    : values.reduce((largest, value) => Math.max(largest, Math.abs(value)), 0)
   let mean = 0
   let squared = 0
   for (const [index, value] of values.entries()) {
-    const normalized = value / scale
+    const normalized = useOffsets ? (value - origin) / scale : value / scale
     const delta = normalized - mean
     mean += delta / (index + 1)
     squared += delta * (normalized - mean)
   }
-  if (values.length === 1) return { x, y: values[0]!, error: null }
-
-  const sd = Math.sqrt(squared / (values.length - 1)) * scale
-  const error = type === "sd" ? sd : sd / Math.sqrt(values.length)
-  return { x, y: mean * scale, error: { lower: error, upper: error } }
+  const divisor = (values.length - 1) * (type === "sem" ? values.length : 1)
+  const error = Math.sqrt(squared / divisor) * scale
+  return {
+    x,
+    y: (useOffsets ? origin : 0) + mean * scale,
+    error: { lower: error, upper: error },
+  }
 }
 
 function finiteBounds(point: Point) {
@@ -67,7 +108,7 @@ export function parseMeasurements(
   if (!source.trim()) return { points: [] }
   let rows: string[][]
   try {
-    rows = readCsvRows(source)
+    rows = csvRows(source, options.lang)
   } catch (error) {
     if (error instanceof CsvRowError)
       return { issue: { kind: "badCsv", row: error.row } }

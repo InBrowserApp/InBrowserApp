@@ -94,3 +94,56 @@ it("can recover from invalid data and a failed PNG export", async () => {
   expect(await screen.findByText(m.exportFailed)).toBeTruthy()
   expect(screen.getByRole("button", { name: m.downloadSvg })).toBeTruthy()
 })
+
+it("accepts a dropped file without headers and preserves the last dataset if an import fails", async () => {
+  const { container } = render(<Client messages={m} lang="en" />)
+  fireEvent.click(screen.getByRole("checkbox", { name: m.header }))
+  const editor = screen.getByLabelText(m.source)
+  const file = new File(["A\t10\nB\t14"], "a.tsv")
+  const transfer = { types: ["Files"], files: [file] }
+  fireEvent.dragOver(editor, { dataTransfer: transfer })
+  fireEvent.drop(editor, { dataTransfer: transfer })
+  await waitFor(() =>
+    expect(
+      screen.getByRole("img", { name: m.graph }).querySelectorAll("circle")
+    ).toHaveLength(2)
+  )
+
+  const unreadable = new File([""], "invalid.tsv")
+  vi.spyOn(unreadable, "text").mockRejectedValue(new Error("File read error"))
+  fireEvent.change(container.querySelector('input[type="file"]')!, {
+    target: { files: [unreadable] },
+  })
+  expect(await screen.findByText(m.readFailed)).toBeTruthy()
+  expect((editor as HTMLTextAreaElement).value).toBe("A\t10\nB\t14")
+})
+
+it("retains the complete label and its unit when the displayed text needs to fit", () => {
+  render(<Client messages={m} lang="en" />)
+  edit(m.yLabel, "Mean fluorescence intensity")
+  edit(m.yUnit, "a.u.")
+  const labels = Array.from(
+    screen.getByRole("img", { name: m.graph }).querySelectorAll("text")
+  )
+  const yAxis = labels.find((label) =>
+    label.getAttribute("transform")?.includes("rotate(-90)")
+  )
+  expect(yAxis?.lastChild?.textContent).toBe(
+    "Mean fluorescence intensity (a.u.)"
+  )
+  expect(yAxis?.hasAttribute("textLength")).toBe(true)
+})
+
+it("includes the first valid row when data is pasted without headers", () => {
+  render(<Client messages={m} lang="en" />)
+  edit(m.source, "A,8\nA,10\nA,12")
+  const mark = screen
+    .getByRole("img", { name: m.graph })
+    .querySelector("[data-error-bars] title")
+  expect(mark?.textContent).toBe("A · 10")
+  expect(
+    (screen.getByRole("checkbox", { name: m.header }) as HTMLInputElement)
+      .checked
+  ).toBe(false)
+  expect(screen.queryByRole("button", { name: m.example })).toBeNull()
+})

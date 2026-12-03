@@ -2,7 +2,7 @@ import type { Point, XSpacing } from "./data"
 
 export const graphWidth = 740
 export const graphHeight = 475
-export const frame = { left: 103, right: 704, top: 53, bottom: 373 }
+export const defaultFrame = { left: 103, right: 704, top: 53, bottom: 373 }
 
 function axis(domain: [number, number], start: number, end: number) {
   const magnitude = Math.max(Math.abs(domain[0]), Math.abs(domain[1])) || 1
@@ -52,6 +52,11 @@ export function graphLayout(points: Point[], spacing: XSpacing) {
     if (!categoryOrder.has(x)) categoryOrder.set(x, categoryOrder.size)
   }
 
+  const width =
+    spacing === "categories"
+      ? Math.max(graphWidth, defaultFrame.left + 36 + categoryOrder.size * 72)
+      : graphWidth
+  const frame = { ...defaultFrame, right: width - 36 }
   const y = axis(bounds, frame.bottom, frame.top)
   const numericX =
     spacing === "numeric"
@@ -61,17 +66,16 @@ export function graphLayout(points: Point[], spacing: XSpacing) {
     frame.left +
     (frame.right - frame.left) * ((index + 0.5) / categoryOrder.size)
 
-  const count = categoryOrder.size
-  const stride = Math.ceil(count / 8)
   const xTicks =
     numericX?.ticks ??
     Array.from(categoryOrder, ([value, index]) => ({
       value,
       position: categoryX(index),
-      index,
-    })).filter(({ index }) => index % stride === 0)
+    }))
 
   return {
+    width,
+    frame,
     yTicks: y.ticks,
     xTicks,
     marks: points.map((point) => ({
