@@ -7,7 +7,7 @@ import { Card, CardContent } from "@workspace/ui/components/ui/card"
 import { Check, FileText, LoaderCircle } from "@workspace/ui/icons"
 import { cn } from "@workspace/ui/lib/utils"
 
-import { CompressionSettings, targetSize } from "./compression-options"
+import { CompressionSettings, compressionSetting } from "./compression-options"
 import type { CompressionOptions } from "./compression-options"
 import { PdfPreview } from "./preview"
 import { formatReduction, formatSize } from "./sizes"
@@ -40,8 +40,8 @@ export default function PdfCompressor({ lang, messages }: Props) {
   const result = typeof activity === "object" ? activity : null
   const compressed = result?.status === "compressed"
   const download = compressed ? result.blob : result && file
-  const target = targetSize(options)
-  const invalidTarget = options.level === "target" && target === undefined
+  const setting = compressionSetting(options)
+  const target = typeof setting === "object" ? setting.targetBytes : undefined
 
   useEffect(
     () => () => {
@@ -90,7 +90,7 @@ export default function PdfCompressor({ lang, messages }: Props) {
   }
 
   function compress() {
-    if (!file || worker.current || invalidTarget) return
+    if (!file || worker.current || setting === undefined) return
     setError(null)
     setActivity("compressing")
     try {
@@ -110,11 +110,7 @@ export default function PdfCompressor({ lang, messages }: Props) {
       task.onerror = task.onmessageerror = () => {
         onResult({ status: "compressionFailed" })
       }
-      const request: CompressionRequest =
-        options.level === "target"
-          ? { file, level: "balanced", targetBytes: target }
-          : { file, level: options.level }
-      task.postMessage(request)
+      task.postMessage({ file, setting } satisfies CompressionRequest)
     } catch {
       finish({ status: "compressionFailed" })
     }
@@ -189,7 +185,7 @@ export default function PdfCompressor({ lang, messages }: Props) {
             <div className="flex flex-wrap gap-2">
               <Button
                 type="button"
-                disabled={!file || busy || invalidTarget}
+                disabled={!file || busy || setting === undefined}
                 onClick={compress}
               >
                 {busy && (

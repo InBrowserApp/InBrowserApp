@@ -13,7 +13,7 @@ import type { PDFObject } from "pdf-lib"
 import { reencodeImage } from "./image-codec"
 import type { JpegSettings } from "./image-codec"
 import { presets, targetPresets } from "./protocol"
-import type { CompressionLevel, CompressionResult } from "./protocol"
+import type { CompressionResult, CompressionSetting } from "./protocol"
 
 const name = PDFName.of
 const imageKeys = new Set(
@@ -34,8 +34,7 @@ const maxFlatePixels = 24_000_000
 
 export async function compressPdf(
   file: File,
-  level: CompressionLevel,
-  targetBytes?: number
+  setting: CompressionSetting
 ): Promise<CompressionResult> {
   const bytes = await file.arrayBuffer()
   let pdf: PDFDocument
@@ -64,11 +63,14 @@ export async function compressPdf(
   )
     return { status: "noSavings" }
 
+  const targetBytes =
+    typeof setting === "object" ? setting.targetBytes : undefined
   if (targetBytes !== undefined && bytes.byteLength <= targetBytes) {
     return { status: "alreadyFits" }
   }
 
-  const passes = targetBytes === undefined ? [presets[level]] : targetPresets
+  const passes =
+    typeof setting === "string" ? [presets[setting]] : targetPresets
   let smallest: Uint8Array | undefined
   for (const settings of passes) {
     let changed = false

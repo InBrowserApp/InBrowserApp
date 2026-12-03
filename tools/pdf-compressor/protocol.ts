@@ -13,11 +13,11 @@ export const targetPresets = [
 ] as const
 
 export type CompressionLevel = keyof typeof presets
+export type CompressionSetting = CompressionLevel | { targetBytes: number }
 
 export type CompressionRequest = {
   file: File
-  level: CompressionLevel
-  targetBytes?: number
+  setting: CompressionSetting
 }
 
 export type CompressionResult =

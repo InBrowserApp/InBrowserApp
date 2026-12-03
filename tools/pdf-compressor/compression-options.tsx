@@ -4,7 +4,7 @@ import { Input } from "@workspace/ui/components/ui/input"
 
 import { presets } from "./protocol"
 import { formatSize } from "./sizes"
-import type { CompressionLevel } from "./protocol"
+import type { CompressionLevel, CompressionSetting } from "./protocol"
 import type englishMessages from "./messages/en.json"
 
 export type CompressionOptions = {
@@ -19,13 +19,18 @@ const levels = [
   "target",
 ] as const
 
-export function targetSize({ level, limit, customKb }: CompressionOptions) {
-  if (level !== "target") return undefined
-  if (limit !== "custom") return Number(limit)
+export function compressionSetting({
+  level,
+  limit,
+  customKb,
+}: CompressionOptions): CompressionSetting | undefined {
+  if (level !== "target") return level
+  if (limit !== "custom") return { targetBytes: Number(limit) }
   const kb = Number(customKb)
-  if (Number.isInteger(kb) && kb > 0 && Number.isSafeInteger(kb * 1000)) {
-    return kb * 1000
-  }
+  const targetBytes = kb * 1000
+  if (!Number.isInteger(kb) || kb <= 0 || !Number.isSafeInteger(targetBytes))
+    return undefined
+  return { targetBytes }
 }
 
 export function CompressionSettings({
@@ -43,7 +48,8 @@ export function CompressionSettings({
 }) {
   const levelId = useId()
   const errorId = useId()
-  const customInvalid = Boolean(options.customKb && !targetSize(options))
+  const customInvalid =
+    options.customKb !== "" && compressionSetting(options) === undefined
 
   return (
     <fieldset className="grid min-w-0 gap-2" disabled={busy}>
@@ -99,28 +105,33 @@ export function CompressionSettings({
             </select>
           </label>
           {options.limit === "custom" && (
-            <label className="grid gap-1.5 font-medium">
-              {messages.customSizeKb}
-              <Input
-                type="number"
-                dir="ltr"
-                min={1}
-                step={1}
-                inputMode="numeric"
-                className="h-10"
-                value={options.customKb}
-                onChange={(event) =>
-                  onChange({ ...options, customKb: event.currentTarget.value })
-                }
-                aria-invalid={customInvalid || undefined}
-                aria-describedby={customInvalid ? errorId : undefined}
-              />
+            <div className="grid gap-1.5">
+              <label className="grid gap-1.5 font-medium">
+                {messages.customSizeKb}
+                <Input
+                  type="number"
+                  dir="ltr"
+                  min={1}
+                  step={1}
+                  inputMode="numeric"
+                  className="h-10"
+                  value={options.customKb}
+                  onChange={(event) =>
+                    onChange({
+                      ...options,
+                      customKb: event.currentTarget.value,
+                    })
+                  }
+                  aria-invalid={customInvalid || undefined}
+                  aria-describedby={customInvalid ? errorId : undefined}
+                />
+              </label>
               {customInvalid && (
-                <span id={errorId} className="font-normal text-destructive">
+                <p id={errorId} className="text-destructive">
                   {messages.invalidLimit}
-                </span>
+                </p>
               )}
-            </label>
+            </div>
           )}
         </div>
       )}

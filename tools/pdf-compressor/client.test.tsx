@@ -65,7 +65,7 @@ test("compares actual sizes before offering the compressed download", () => {
   const file = new File([new Uint8Array(4000)], "invoice.PDF")
   pick(file)
   const worker = start()
-  expect(worker.postMessage).toHaveBeenCalledWith({ file, level: "balanced" })
+  expect(worker.postMessage).toHaveBeenCalledWith({ file, setting: "balanced" })
   expect(screen.queryByRole("link", { name: messages.download })).toBeNull()
 
   deliver(worker, {
@@ -85,7 +85,7 @@ test("compares actual sizes before offering the compressed download", () => {
   fireEvent.click(screen.getByLabelText(/Smallest file/))
   expect(screen.queryByRole("link", { name: messages.download })).toBeNull()
   expect(revokeUrl).toHaveBeenCalledWith("blob:pdf")
-  expect(start().postMessage).toHaveBeenCalledWith({ file, level: "small" })
+  expect(start().postMessage).toHaveBeenCalledWith({ file, setting: "small" })
   unmount()
   expect(MockWorker.instances.at(-1)?.terminate).toHaveBeenCalledOnce()
 })
@@ -144,8 +144,7 @@ test("compares exact target bytes and previews the file offered for download", (
   const worker = start()
   expect(worker.postMessage).toHaveBeenCalledWith({
     file,
-    level: "balanced",
-    targetBytes: 500_000,
+    setting: { targetBytes: 500_000 },
   })
 
   const blob = new Blob([new Uint8Array(500_001)])
@@ -182,14 +181,17 @@ test("accepts a custom whole number of kilobytes and keeps the selected PDF", ()
   const submit = screen.getByRole("button", { name: messages.compress })
   expect(submit).toHaveProperty("disabled", true)
   fireEvent.change(input, { target: { value: "-1" } })
-  expect(screen.getByText(messages.invalidLimit)).toBeTruthy()
+  const error = screen.getByText(messages.invalidLimit)
+  expect(screen.getByRole("spinbutton", { name: messages.customSizeKb })).toBe(
+    input
+  )
+  expect(input.getAttribute("aria-describedby")).toBe(error.id)
   expect(submit).toHaveProperty("disabled", true)
   fireEvent.change(input, { target: { value: "1001" } })
   const worker = start()
   expect(worker.postMessage).toHaveBeenCalledWith({
     file,
-    level: "balanced",
-    targetBytes: 1_001_000,
+    setting: { targetBytes: 1_001_000 },
   })
   deliver(worker, { status: "noSavings" })
   expect(screen.getByText("Still over the 1.001 MB limit")).toBeTruthy()

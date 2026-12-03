@@ -182,7 +182,7 @@ test("keeps an already fitting PDF without recompressing images", async () => {
   pdf.addPage()
   embedImage(pdf)
   const file = await asFile(pdf)
-  expect(await compressPdf(file, "balanced", file.size)).toEqual({
+  expect(await compressPdf(file, { targetBytes: file.size })).toEqual({
     status: "alreadyFits",
   })
   expect(reencodeImage).not.toHaveBeenCalled()
@@ -204,7 +204,7 @@ test("stops at the first setting whose complete PDF fits and starts each pass fr
       width: 130,
       height: 65,
     })
-  const result = await compressPdf(file, "balanced", 2_000)
+  const result = await compressPdf(file, { targetBytes: 2_000 })
   if (result.status !== "compressed")
     throw new Error("Expected a compressed PDF")
   expect(result.blob.size).toBeLessThanOrEqual(2_000)
@@ -239,7 +239,7 @@ test("returns the smallest valid attempt when none meets the limit", async () =>
       width: 100,
       height: 50,
     })
-  const result = await compressPdf(file, "balanced", 1)
+  const result = await compressPdf(file, { targetBytes: 1 })
   if (result.status !== "compressed")
     throw new Error("Expected a compressed PDF")
   expect(result.blob.size).toBeGreaterThan(1)
