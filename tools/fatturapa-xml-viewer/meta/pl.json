@@ -1,0 +1,4 @@
+{
+  "name": "Przeglądarka e-faktur FatturaPA XML",
+  "description": "Otwórz włoską e-fakturę FatturaPA w XML i sprawdź dane sprzedawcy, pozycje, VAT oraz kwotę ogółem. Wydrukuj fakturę lub zapisz kopię w PDF bez przesyłania pliku."
+}

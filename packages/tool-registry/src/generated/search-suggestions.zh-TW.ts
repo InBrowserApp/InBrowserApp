@@ -1138,6 +1138,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "extract-pdf-tables",
   },
   {
+    category: "document",
+    name: "義大利電子發票檢視器（FatturaPA XML）",
+    slug: "fatturapa-xml-viewer",
+  },
+  {
     category: "image",
     name: "Favicon 資產產生器",
     slug: "favicon-assets-generator",

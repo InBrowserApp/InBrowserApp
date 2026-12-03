@@ -293,6 +293,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/exposure-triangle-practice/page"),
   "extract-pdf-attachments": () => import("@tool/extract-pdf-attachments/page"),
   "extract-pdf-tables": () => import("@tool/extract-pdf-tables/page"),
+  "fatturapa-xml-viewer": () => import("@tool/fatturapa-xml-viewer/page"),
   "favicon-assets-generator": () =>
     import("@tool/favicon-assets-generator/page"),
   "fb2-reader": () => import("@tool/fb2-reader/page"),

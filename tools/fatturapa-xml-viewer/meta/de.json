@@ -1,0 +1,4 @@
+{
+  "name": "FatturaPA-XML-Betrachter",
+  "description": "Öffnen Sie eine italienische elektronische Rechnung als FatturaPA-XML und lesen Sie Angaben zum Lieferanten, Rechnungspositionen, Mehrwertsteuer und Summen. Drucken Sie die Rechnung oder speichern Sie eine PDF-Kopie, ohne die Datei hochzuladen."
+}

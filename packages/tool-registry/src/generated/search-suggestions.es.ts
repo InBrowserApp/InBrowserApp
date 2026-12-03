@@ -1138,6 +1138,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "extract-pdf-tables",
   },
   {
+    category: "document",
+    name: "Visor de facturas FatturaPA XML",
+    slug: "fatturapa-xml-viewer",
+  },
+  {
     category: "image",
     name: "Generador de Recursos Favicon",
     slug: "favicon-assets-generator",

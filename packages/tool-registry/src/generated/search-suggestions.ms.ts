@@ -1138,6 +1138,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "extract-pdf-tables",
   },
   {
+    category: "document",
+    name: "Pemapar Invois FatturaPA XML",
+    slug: "fatturapa-xml-viewer",
+  },
+  {
     category: "image",
     name: "Penjana Aset Favicon",
     slug: "favicon-assets-generator",

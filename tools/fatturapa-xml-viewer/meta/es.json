@@ -1,0 +1,4 @@
+{
+  "name": "Visor de facturas FatturaPA XML",
+  "description": "Abre una factura electrónica italiana FatturaPA en XML y consulta el proveedor, las líneas, el IVA y los totales. Imprímela o guarda una copia en PDF sin subir el archivo."
+}

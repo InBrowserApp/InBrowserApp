@@ -1,0 +1,4 @@
+{
+  "name": "FatturaPA XML Viewer",
+  "description": "Open an Italian FatturaPA electronic invoice XML and read the supplier, line items, VAT, and totals. Print the invoice or save a PDF copy without uploading the file."
+}

@@ -20886,6 +20886,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "fatturapa-xml-viewer",
+    language: "ar",
+  },
+  {
+    slug: "fatturapa-xml-viewer",
+    language: "de",
+  },
+  {
+    slug: "fatturapa-xml-viewer",
+    language: "en",
+  },
+  {
+    slug: "fatturapa-xml-viewer",
+    language: "es",
+  },
+  {
+    slug: "fatturapa-xml-viewer",
+    language: "fr",
+  },
+  {
+    slug: "fatturapa-xml-viewer",
+    language: "he",
+  },
+  {
+    slug: "fatturapa-xml-viewer",
+    language: "hi",
+  },
+  {
+    slug: "fatturapa-xml-viewer",
+    language: "id",
+  },
+  {
+    slug: "fatturapa-xml-viewer",
+    language: "it",
+  },
+  {
+    slug: "fatturapa-xml-viewer",
+    language: "ja",
+  },
+  {
+    slug: "fatturapa-xml-viewer",
+    language: "ko",
+  },
+  {
+    slug: "fatturapa-xml-viewer",
+    language: "ms",
+  },
+  {
+    slug: "fatturapa-xml-viewer",
+    language: "nl",
+  },
+  {
+    slug: "fatturapa-xml-viewer",
+    language: "no",
+  },
+  {
+    slug: "fatturapa-xml-viewer",
+    language: "pl",
+  },
+  {
+    slug: "fatturapa-xml-viewer",
+    language: "pt",
+  },
+  {
+    slug: "fatturapa-xml-viewer",
+    language: "ru",
+  },
+  {
+    slug: "fatturapa-xml-viewer",
+    language: "sv",
+  },
+  {
+    slug: "fatturapa-xml-viewer",
+    language: "th",
+  },
+  {
+    slug: "fatturapa-xml-viewer",
+    language: "tr",
+  },
+  {
+    slug: "fatturapa-xml-viewer",
+    language: "vi",
+  },
+  {
+    slug: "fatturapa-xml-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "fatturapa-xml-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "favicon-assets-generator",
     language: "ar",
   },

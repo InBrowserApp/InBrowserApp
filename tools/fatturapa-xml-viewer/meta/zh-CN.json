@@ -1,0 +1,4 @@
+{
+  "name": "意大利电子发票查看器（FatturaPA XML）",
+  "description": "打开意大利 FatturaPA 电子发票 XML，查看销售方、发票明细、增值税和合计金额。可直接打印发票或另存为 PDF，无需上传文件。"
+}

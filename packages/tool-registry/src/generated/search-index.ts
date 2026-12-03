@@ -29244,6 +29244,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "fatturapa-xml-viewer",
+    category: "document",
+    secondaryCategories: ["finance"],
+    icon: "receipt-text",
+    tags: [
+      "fatturapa",
+      "fattura elettronica",
+      "xml",
+      "italy",
+      "fpr12",
+      "fpa12",
+      "sdi",
+      "invoice",
+      "print",
+    ],
+    locales: {
+      ar: {
+        name: "عارض فواتير FatturaPA XML",
+        description:
+          "افتح فاتورة إيطالية إلكترونية بتنسيق FatturaPA XML واطّلع على المورّد والبنود وضريبة القيمة المضافة والإجماليات. اطبع الفاتورة أو احفظ نسخة PDF دون رفع الملف.",
+      },
+      de: {
+        name: "FatturaPA-XML-Betrachter",
+        description:
+          "Öffnen Sie eine italienische elektronische Rechnung als FatturaPA-XML und lesen Sie Angaben zum Lieferanten, Rechnungspositionen, Mehrwertsteuer und Summen. Drucken Sie die Rechnung oder speichern Sie eine PDF-Kopie, ohne die Datei hochzuladen.",
+      },
+      en: {
+        name: "FatturaPA XML Viewer",
+        description:
+          "Open an Italian FatturaPA electronic invoice XML and read the supplier, line items, VAT, and totals. Print the invoice or save a PDF copy without uploading the file.",
+      },
+      es: {
+        name: "Visor de facturas FatturaPA XML",
+        description:
+          "Abre una factura electrónica italiana FatturaPA en XML y consulta el proveedor, las líneas, el IVA y los totales. Imprímela o guarda una copia en PDF sin subir el archivo.",
+      },
+      fr: {
+        name: "Visionneuse de factures FatturaPA XML",
+        description:
+          "Ouvrez une facture électronique italienne FatturaPA au format XML. Consultez le fournisseur, les lignes, la TVA et les totaux, puis imprimez la facture ou enregistrez une copie PDF sans envoyer le fichier.",
+      },
+      he: {
+        name: "מציג חשבוניות FatturaPA XML",
+        description:
+          "פתחו חשבונית אלקטרונית איטלקית בפורמט FatturaPA XML וצפו בפרטי הספק, בשורות החשבונית, במע״מ ובסכומים הכוללים. הדפיסו את החשבונית או שמרו עותק PDF בלי להעלות את הקובץ.",
+      },
+      hi: {
+        name: "FatturaPA XML इनवॉइस व्यूअर",
+        description:
+          "इटली की FatturaPA XML ई-इनवॉइस खोलें और सप्लायर, मदें, VAT और कुल राशि देखें। इनवॉइस प्रिंट करें या अपने ब्राउज़र में PDF कॉपी सहेजें।",
+      },
+      id: {
+        name: "Penampil Faktur FatturaPA XML",
+        description:
+          "Buka faktur elektronik FatturaPA XML dari Italia untuk melihat pemasok, rincian item, PPN, dan total. Cetak faktur atau simpan salinan PDF langsung di browser.",
+      },
+      it: {
+        name: "Visualizzatore di fatture elettroniche XML (FatturaPA)",
+        description:
+          "Apri una fattura elettronica italiana in formato XML FatturaPA e consulta cedente/prestatore, righe, IVA e totali. Stampa la fattura o salva una copia PDF senza caricare il file.",
+      },
+      ja: {
+        name: "FatturaPA XMLビューアー",
+        description:
+          "イタリアの電子請求書FatturaPAのXMLを開き、発行者、明細、付加価値税、合計を確認できます。ファイルをアップロードせずに請求書を印刷したりPDFとして保存したりできます。",
+      },
+      ko: {
+        name: "FatturaPA XML 뷰어",
+        description:
+          "이탈리아 FatturaPA 전자 송장 XML을 열어 공급자, 항목, 부가가치세와 합계를 확인하세요. 파일을 업로드하지 않고 송장을 인쇄하거나 PDF 사본으로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Invois FatturaPA XML",
+        description:
+          "Buka e-Invois FatturaPA XML Itali untuk melihat pembekal, butiran item, VAT dan jumlah. Cetak invois atau simpan salinan PDF terus dalam pelayar.",
+      },
+      nl: {
+        name: "Viewer voor FatturaPA XML-facturen",
+        description:
+          "Open een Italiaanse FatturaPA-e-factuur in XML en bekijk de leverancier, factuurregels, btw en totalen. Druk de factuur af of sla een pdf-kopie op zonder het bestand te uploaden.",
+      },
+      no: {
+        name: "FatturaPA XML-viser",
+        description:
+          "Åpne en italiensk e-faktura i FatturaPA XML og se leverandør, fakturalinjer, merverdiavgift og totalbeløp. Skriv ut fakturaen eller lagre en PDF-kopi uten å laste opp filen.",
+      },
+      pl: {
+        name: "Przeglądarka e-faktur FatturaPA XML",
+        description:
+          "Otwórz włoską e-fakturę FatturaPA w XML i sprawdź dane sprzedawcy, pozycje, VAT oraz kwotę ogółem. Wydrukuj fakturę lub zapisz kopię w PDF bez przesyłania pliku.",
+      },
+      pt: {
+        name: "Visualizador de faturas FatturaPA XML",
+        description:
+          "Abra uma fatura eletrônica italiana FatturaPA em XML e consulte fornecedor, itens, IVA e totais. Imprima a fatura ou salve uma cópia em PDF sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Просмотр счетов-фактур FatturaPA XML",
+        description:
+          "Откройте итальянский электронный счёт-фактуру FatturaPA в XML. Просмотрите данные продавца, позиции, НДС и итоговые суммы. Распечатайте документ или сохраните копию в PDF без отправки файла на сервер.",
+      },
+      sv: {
+        name: "Visare för FatturaPA XML-fakturor",
+        description:
+          "Öppna en italiensk e-faktura i FatturaPA XML-format och se leverantör, fakturarader, moms och totalbelopp. Skriv ut fakturan eller spara en PDF-kopia utan att ladda upp filen.",
+      },
+      th: {
+        name: "โปรแกรมดูใบแจ้งหนี้ FatturaPA XML",
+        description:
+          "เปิดใบแจ้งหนี้อิเล็กทรอนิกส์ FatturaPA XML ของอิตาลีเพื่อดูผู้ขาย รายการ ภาษีมูลค่าเพิ่ม และยอดรวม พิมพ์ใบแจ้งหนี้หรือบันทึกเป็น PDF ในเบราว์เซอร์ได้เลย",
+      },
+      tr: {
+        name: "FatturaPA XML Fatura Görüntüleyicisi",
+        description:
+          "İtalyan FatturaPA XML e-faturasını açıp tedarikçiyi, fatura kalemlerini, KDV’yi ve toplamları inceleyin. Dosyayı karşıya yüklemeden faturayı yazdırın veya PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Trình xem hóa đơn FatturaPA XML",
+        description:
+          "Mở hóa đơn điện tử FatturaPA XML của Ý để xem nhà cung cấp, các dòng hàng, thuế GTGT và tổng tiền. In hóa đơn hoặc lưu bản PDF ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "意大利电子发票查看器（FatturaPA XML）",
+        description:
+          "打开意大利 FatturaPA 电子发票 XML，查看销售方、发票明细、增值税和合计金额。可直接打印发票或另存为 PDF，无需上传文件。",
+      },
+      "zh-TW": {
+        name: "義大利電子發票檢視器（FatturaPA XML）",
+        description:
+          "開啟義大利 FatturaPA 電子發票 XML，檢視賣方、發票明細、加值稅和合計金額。可列印發票或另存成 PDF，無須上傳檔案。",
+      },
+    },
+  },
+  {
     slug: "favicon-assets-generator",
     category: "image",
     icon: "image",

@@ -234,6 +234,7 @@
     "@tool/exposure-triangle-practice": "workspace:*",
     "@tool/extract-pdf-attachments": "workspace:*",
     "@tool/extract-pdf-tables": "workspace:*",
+    "@tool/fatturapa-xml-viewer": "workspace:*",
     "@tool/favicon-assets-generator": "workspace:*",
     "@tool/fb2-reader": "workspace:*",
     "@tool/fb2-to-epub-converter": "workspace:*",
