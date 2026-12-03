@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "Compressor de APNG e verificador de figurinhas do LINE",
+    name: "Compressor de APNG",
     slug: "apng-compressor",
   },
   {
@@ -1941,6 +1941,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Editor de esquemas de iluminação",
     slug: "lighting-diagram-editor",
+  },
+  {
+    category: "image",
+    name: "Verificador de figurinhas animadas do LINE",
+    slug: "line-animated-sticker-checker",
   },
   {
     category: "misc",

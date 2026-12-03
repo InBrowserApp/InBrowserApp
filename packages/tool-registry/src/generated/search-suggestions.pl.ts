@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "Kompresja APNG i sprawdzanie naklejek LINE",
+    name: "Kompresja APNG",
     slug: "apng-compressor",
   },
   {
@@ -1941,6 +1941,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Edytor schematów oświetlenia",
     slug: "lighting-diagram-editor",
+  },
+  {
+    category: "image",
+    name: "Sprawdzanie animowanych naklejek LINE",
+    slug: "line-animated-sticker-checker",
   },
   {
     category: "misc",

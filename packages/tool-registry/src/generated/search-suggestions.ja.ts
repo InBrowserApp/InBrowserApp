@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "APNG圧縮・LINEアニメーションスタンプの規格チェック",
+    name: "APNG圧縮",
     slug: "apng-compressor",
   },
   {
@@ -1941,6 +1941,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "ライティング図エディター",
     slug: "lighting-diagram-editor",
+  },
+  {
+    category: "image",
+    name: "LINEアニメーションスタンプ規格チェッカー",
+    slug: "line-animated-sticker-checker",
   },
   {
     category: "misc",

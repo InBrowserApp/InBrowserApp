@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "Nén APNG và kiểm tra sticker động LINE",
+    name: "Trình nén APNG",
     slug: "apng-compressor",
   },
   {
@@ -1941,6 +1941,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Trình chỉnh sửa sơ đồ bố trí đèn chụp ảnh",
     slug: "lighting-diagram-editor",
+  },
+  {
+    category: "image",
+    name: "Công cụ kiểm tra quy cách sticker động LINE",
+    slug: "line-animated-sticker-checker",
   },
   {
     category: "misc",

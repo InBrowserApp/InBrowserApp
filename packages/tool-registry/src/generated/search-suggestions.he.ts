@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "דחיסת APNG ובדיקת סטיקרים ל־LINE",
+    name: "דחיסת APNG",
     slug: "apng-compressor",
   },
   {
@@ -1941,6 +1941,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "עורך תרשימי תאורה",
     slug: "lighting-diagram-editor",
+  },
+  {
+    category: "image",
+    name: "בדיקת סטיקרים מונפשים ל־LINE",
+    slug: "line-animated-sticker-checker",
   },
   {
     category: "misc",

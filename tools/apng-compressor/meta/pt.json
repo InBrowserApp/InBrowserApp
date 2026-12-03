@@ -1,4 +1,4 @@
 {
-  "name": "Compressor de APNG e verificador de figurinhas do LINE",
-  "description": "Comprima PNGs animados sem perder a transparência. Veja a prévia do APNG e confira o tamanho do arquivo, as dimensões, os quadros e a duração para figurinhas animadas do LINE."
+  "name": "Compressor de APNG",
+  "description": "Comprima PNGs animados no navegador preservando a transparência, os quadros e a duração. Veja a prévia do APNG, compare os tamanhos e baixe um PNG menor."
 }

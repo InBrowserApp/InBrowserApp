@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "บีบอัด APNG และตรวจสเปกสติกเกอร์ LINE",
+    name: "เครื่องมือบีบอัด APNG",
     slug: "apng-compressor",
   },
   {
@@ -1941,6 +1941,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "เครื่องมือแก้ไขผังจัดไฟถ่ายภาพ",
     slug: "lighting-diagram-editor",
+  },
+  {
+    category: "image",
+    name: "เครื่องมือตรวจสเปกสติกเกอร์แอนิเมชัน LINE",
+    slug: "line-animated-sticker-checker",
   },
   {
     category: "misc",

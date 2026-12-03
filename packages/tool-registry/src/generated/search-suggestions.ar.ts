@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "ضغط APNG وفحص ملصقات LINE",
+    name: "ضغط APNG",
     slug: "apng-compressor",
   },
   {
@@ -1941,6 +1941,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "محرّر مخططات إضاءة التصوير",
     slug: "lighting-diagram-editor",
+  },
+  {
+    category: "image",
+    name: "فحص ملصقات LINE المتحركة",
+    slug: "line-animated-sticker-checker",
   },
   {
     category: "misc",

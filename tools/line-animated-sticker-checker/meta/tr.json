@@ -1,0 +1,4 @@
+{
+  "name": "LINE Animasyonlu Çıkartma Kontrolü",
+  "description": "Göndermeden önce APNG dosyanızın boyutunun, görsel ölçülerinin, kare sayısının, oynatma süresinin ve şeffaflığının LINE çıkartma koşullarına uygunluğunu kontrol edin."
+}

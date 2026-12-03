@@ -1,4 +1,4 @@
 {
-  "name": "APNG-Kompressor und Prüfung für LINE-Sticker",
-  "description": "Komprimiere animierte PNGs ohne Verlust der Transparenz. Sieh dir die Vorschau an und prüfe Dateigröße, Abmessungen, Bildanzahl und Dauer für animierte LINE-Sticker."
+  "name": "APNG-Kompressor",
+  "description": "Komprimiere animierte PNGs im Browser und behalte Transparenz, Einzelbilder und deren Anzeigedauer bei. Sieh dir die Vorschau an, vergleiche die Dateigrößen und lade ein kleineres PNG herunter."
 }

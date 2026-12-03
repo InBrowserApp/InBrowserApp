@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "Komprimer APNG og sjekk LINE-klistremerker",
+    name: "Komprimer APNG",
     slug: "apng-compressor",
   },
   {
@@ -1941,6 +1941,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Rediger lysskjema",
     slug: "lighting-diagram-editor",
+  },
+  {
+    category: "image",
+    name: "Sjekk animerte LINE-klistremerker",
+    slug: "line-animated-sticker-checker",
   },
   {
     category: "misc",

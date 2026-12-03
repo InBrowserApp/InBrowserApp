@@ -1,4 +1,4 @@
 {
-  "name": "Compresseur APNG et vérification des stickers LINE",
-  "description": "Compressez vos PNG animés sans perdre la transparence. Prévisualisez votre APNG et vérifiez son poids, ses dimensions, son nombre d’images et sa durée pour les stickers animés LINE."
+  "name": "Compresseur APNG",
+  "description": "Compressez vos PNG animés dans votre navigateur en conservant la transparence, les images et leur durée. Prévisualisez l’APNG, comparez les tailles et téléchargez un PNG plus léger."
 }

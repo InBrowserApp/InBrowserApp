@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "APNG-compressor en controle voor LINE-stickers",
+    name: "APNG-compressor",
     slug: "apng-compressor",
   },
   {
@@ -1941,6 +1941,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Lichtschema-editor",
     slug: "lighting-diagram-editor",
+  },
+  {
+    category: "image",
+    name: "Controle voor geanimeerde LINE-stickers",
+    slug: "line-animated-sticker-checker",
   },
   {
     category: "misc",

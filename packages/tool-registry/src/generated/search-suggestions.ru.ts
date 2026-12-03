@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "Сжатие APNG и проверка стикеров LINE",
+    name: "Сжатие APNG",
     slug: "apng-compressor",
   },
   {
@@ -1941,6 +1941,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Редактор схем света",
     slug: "lighting-diagram-editor",
+  },
+  {
+    category: "image",
+    name: "Проверка анимированных стикеров LINE",
+    slug: "line-animated-sticker-checker",
   },
   {
     category: "misc",

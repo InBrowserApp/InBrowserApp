@@ -1,4 +1,4 @@
 {
-  "name": "Kompres APNG dan Cek Stiker Animasi LINE",
-  "description": "Kompres PNG animasi tanpa mengurangi transparansi. Lihat pratinjau APNG dan periksa ukuran file, dimensi, jumlah frame, serta durasi sesuai ketentuan stiker animasi LINE."
+  "name": "Kompresor APNG",
+  "description": "Kompres PNG animasi di browser sambil mempertahankan transparansi, frame, dan durasi. Lihat pratinjau APNG, bandingkan ukuran file, dan unduh PNG yang lebih kecil."
 }

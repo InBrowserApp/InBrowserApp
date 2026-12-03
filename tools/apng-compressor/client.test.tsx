@@ -23,17 +23,7 @@ class BrowserWorker {
   }
 }
 
-const passingSticker = {
-  width: 320,
-  height: 240,
-  count: 10,
-  plays: 4,
-  seconds: 1,
-  colorType: 6,
-  transparent: true,
-  moves: true,
-  poster: new Blob(),
-}
+const poster = new Blob()
 
 beforeEach(() => {
   vi.stubGlobal("Worker", BrowserWorker)
@@ -49,7 +39,7 @@ function setup() {
   const { container } = render(
     <ApngCompressor
       lang="en"
-      guide="https://creator.line.me/"
+      checkerPath="/tools/line-animated-sticker-checker/"
       messages={messages}
     />
   )
@@ -60,7 +50,7 @@ function setup() {
   }
 }
 
-it("checks the input and then evaluates the smaller PNG being downloaded", () => {
+it("compares the compressed size, previews it, and offers the PNG download", () => {
   const choose = setup()
   const file = new File([new Uint8Array(1_200_000)], "sticker.apng")
   const inspector = choose(file)
@@ -68,9 +58,12 @@ it("checks the input and then evaluates the smaller PNG being downloaded", () =>
     action: "inspect",
     file,
   })
-  inspector.reply({ kind: "inspected", info: passingSticker })
-  expect(screen.getByText(messages.fileSizeRule)).toBeTruthy()
-  expect(screen.getByText(messages.extensionRule)).toBeTruthy()
+  inspector.reply({ kind: "inspected", poster })
+  expect(
+    screen
+      .getByRole("link", { name: messages.checkerLink })
+      .getAttribute("href")
+  ).toBe("/tools/line-animated-sticker-checker/")
 
   fireEvent.click(screen.getByRole("button", { name: messages.play }))
   fireEvent.click(screen.getByRole("button", { name: messages.showFirstFrame }))
@@ -82,8 +75,7 @@ it("checks the input and then evaluates the smaller PNG being downloaded", () =>
   })
   const blob = new Blob(["result"])
   compressor.reply({ kind: "compressed", blob })
-  expect(screen.getByText(messages.checksPassed)).toBeTruthy()
-  expect(screen.queryByText(messages.extensionRule)).toBeNull()
+  expect(screen.getByText(messages.outputSize)).toBeTruthy()
   fireEvent.click(screen.getByRole("button", { name: messages.download }))
   expect(downloadBlob).toHaveBeenCalledWith(blob, "sticker-compressed.png")
 })
@@ -92,7 +84,7 @@ it("keeps a valid input through a failed replacement, cancellation, and no savin
   const choose = setup()
   const file = new File(["original"], "keep.png")
   const inspector = choose(file)
-  inspector.reply({ kind: "inspected", info: passingSticker })
+  inspector.reply({ kind: "inspected", poster })
   choose(new File(["bad"], "broken.gif")).reply({ kind: "failed" })
   expect(screen.getByRole("alert").textContent).toBe(messages.invalid)
   expect(screen.getByText(file.name)).toBeTruthy()

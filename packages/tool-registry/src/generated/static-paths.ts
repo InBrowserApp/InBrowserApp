@@ -35698,6 +35698,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "line-animated-sticker-checker",
+    language: "ar",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "de",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "en",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "es",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "fr",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "he",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "hi",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "id",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "it",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "ja",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "ko",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "ms",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "nl",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "no",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "pl",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "pt",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "ru",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "sv",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "th",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "tr",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "vi",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "zh-CN",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "zh-TW",
+  },
+  {
     slug: "linear-regression-calculator",
     language: "ar",
   },

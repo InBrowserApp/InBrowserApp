@@ -1,0 +1,4 @@
+{
+  "name": "Sjekk animerte LINE-klistremerker",
+  "description": "Sjekk om APNG-filen oppfyller LINEs krav til animerte klistremerker. Kontroller filstørrelse, bildemål, bilderuter, avspilling og gjennomsiktighet før innsending."
+}

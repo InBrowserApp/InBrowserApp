@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "APNG 압축 및 LINE 애니메이션 스티커 규격 확인",
+    name: "APNG 압축",
     slug: "apng-compressor",
   },
   {
@@ -1941,6 +1941,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "촬영 조명 배치도 편집기",
     slug: "lighting-diagram-editor",
+  },
+  {
+    category: "image",
+    name: "LINE 애니메이션 스티커 규격 확인",
+    slug: "line-animated-sticker-checker",
   },
   {
     category: "misc",
