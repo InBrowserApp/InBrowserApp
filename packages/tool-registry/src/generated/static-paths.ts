@@ -28982,6 +28982,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "image-to-excel-converter",
+    language: "ar",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "de",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "en",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "es",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "fr",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "he",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "hi",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "id",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "it",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "ja",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "ko",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "ms",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "nl",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "no",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "pl",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "pt",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "ru",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "sv",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "th",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "tr",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "vi",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "image-to-ico",
     language: "ar",
   },

@@ -1579,6 +1579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Konwertuj obraz do Excela",
+    slug: "image-to-excel-converter",
+  },
+  {
+    category: "image",
     name: "Konwerter obrazu na ICO",
     slug: "image-to-ico",
   },

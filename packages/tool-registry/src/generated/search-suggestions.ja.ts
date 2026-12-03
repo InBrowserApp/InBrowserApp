@@ -1579,6 +1579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "画像をExcelに変換",
+    slug: "image-to-excel-converter",
+  },
+  {
+    category: "image",
     name: "画像からICOへのコンバーター",
     slug: "image-to-ico",
   },

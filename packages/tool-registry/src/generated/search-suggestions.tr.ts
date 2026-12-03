@@ -1579,6 +1579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Görseli Excel’e dönüştür",
+    slug: "image-to-excel-converter",
+  },
+  {
+    category: "image",
     name: "Görüntüden ICO'ya Dönüştürücü",
     slug: "image-to-ico",
   },

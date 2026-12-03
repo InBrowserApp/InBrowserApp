@@ -1579,6 +1579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Chuyển ảnh sang Excel",
+    slug: "image-to-excel-converter",
+  },
+  {
+    category: "image",
     name: "Trình chuyển ảnh sang ICO",
     slug: "image-to-ico",
   },

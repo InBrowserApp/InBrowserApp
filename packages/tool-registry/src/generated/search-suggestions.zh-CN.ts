@@ -1579,6 +1579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "图片转 Excel",
+    slug: "image-to-excel-converter",
+  },
+  {
+    category: "image",
     name: "图片转 ICO 转换器",
     slug: "image-to-ico",
   },

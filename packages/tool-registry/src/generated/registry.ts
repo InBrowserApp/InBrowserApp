@@ -41339,6 +41339,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-to-webp-converter", "batch-image-converter"],
   },
   {
+    slug: "image-to-excel-converter",
+    category: "image",
+    secondaryCategories: ["spreadsheet"],
+    icon: "table-2",
+    tags: [
+      "image to excel",
+      "table screenshot to excel",
+      "photo to excel",
+      "ocr",
+      "invoice",
+      "quote",
+      "xlsx",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل صورة إلى Excel",
+        description:
+          "حوّل صور الجداول وعروض الأسعار والفواتير ولقطات الشاشة إلى Excel. راجع الصفوف والأعمدة المستخرجة، وعدّل الخلايا، ثم نزّل ملف XLSX.",
+      },
+      de: {
+        name: "Bild in Excel umwandeln",
+        description:
+          "Wandle einen Tabellen-Screenshot, ein Foto, ein Angebot oder eine Rechnung in Excel um. Prüfe die erkannten Zeilen und Spalten, bearbeite die Zellen und lade eine XLSX-Datei herunter.",
+      },
+      en: {
+        name: "Image to Excel",
+        description:
+          "Convert a table screenshot, photo, quote, or invoice to Excel. Review the recognized rows and columns, edit cells, and download an XLSX file.",
+      },
+      es: {
+        name: "Convertir imagen a Excel",
+        description:
+          "Pasa a Excel capturas de tablas, fotos de documentos, presupuestos y facturas. Revisa las filas y columnas detectadas, corrige las celdas y descarga un archivo XLSX.",
+      },
+      fr: {
+        name: "Convertir une image en Excel",
+        description:
+          "Convertissez en Excel une capture d’écran de tableau, une photo, un devis ou une facture. Vérifiez les lignes et les colonnes, corrigez les cellules et téléchargez un fichier XLSX.",
+      },
+      he: {
+        name: "המרת תמונה ל־Excel",
+        description:
+          "המירו צילום מסך או תצלום של טבלה, הצעת מחיר או חשבונית ל־Excel. בדקו את השורות והעמודות שזוהו, ערכו תאים והורידו קובץ XLSX.",
+      },
+      hi: {
+        name: "इमेज से Excel",
+        description:
+          "टेबल, कोटेशन या बिल के स्क्रीनशॉट और फ़ोटो को Excel में बदलें। पहचानी गई पंक्तियाँ और कॉलम जाँचें, सेल में सुधार करें और XLSX फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Gambar ke Excel",
+        description:
+          "Ubah tangkapan layar atau foto tabel, penawaran harga, atau faktur menjadi Excel. Periksa baris dan kolom yang dikenali, edit sel, lalu unduh file XLSX.",
+      },
+      it: {
+        name: "Converti immagine in Excel",
+        description:
+          "Converti in Excel screenshot di tabelle, foto di documenti, preventivi e fatture. Verifica le righe e le colonne riconosciute, correggi le celle e scarica un file XLSX.",
+      },
+      ja: {
+        name: "画像をExcelに変換",
+        description:
+          "表のスクリーンショット、写真、見積書、請求書をExcelに変換します。認識された行と列を確認し、セルを編集してXLSXファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "이미지를 엑셀로 변환",
+        description:
+          "표 스크린샷, 사진, 견적서 또는 청구서를 Excel로 변환하세요. 인식된 행과 열을 확인하고 셀을 수정한 다음 XLSX 파일을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Imej ke Excel",
+        description:
+          "Tukar tangkapan skrin atau foto jadual, sebut harga atau invois kepada Excel. Semak baris dan lajur yang dikenal pasti, sunting sel, kemudian muat turun XLSX.",
+      },
+      nl: {
+        name: "Afbeelding naar Excel",
+        description:
+          "Zet een screenshot van een tabel, een foto, een offerte of een factuur om naar Excel. Controleer de herkende rijen en kolommen, bewerk cellen en download een XLSX-bestand.",
+      },
+      no: {
+        name: "Bilde til Excel",
+        description:
+          "Konverter et skjermbilde av en tabell, et foto, et tilbud eller en faktura til Excel. Kontroller radene og kolonnene som ble gjenkjent, rediger cellene og last ned en XLSX-fil.",
+      },
+      pl: {
+        name: "Konwertuj obraz do Excela",
+        description:
+          "Zamień zrzut ekranu z tabelą, zdjęcie, ofertę lub fakturę na arkusz Excela. Sprawdź rozpoznane wiersze i kolumny, popraw komórki i pobierz plik XLSX.",
+      },
+      pt: {
+        name: "Converter imagem em Excel",
+        description:
+          "Converta capturas de tabelas, fotos, orçamentos e faturas em planilhas do Excel. Confira as linhas e colunas reconhecidas, corrija as células e baixe um arquivo XLSX.",
+      },
+      ru: {
+        name: "Изображение в Excel",
+        description:
+          "Преобразуйте скриншот или фото таблицы, коммерческого предложения или счёта в Excel. Проверьте распознанные строки и столбцы, исправьте ячейки и скачайте XLSX.",
+      },
+      sv: {
+        name: "Bild till Excel",
+        description:
+          "Konvertera en skärmbild av en tabell, ett foto, en offert eller en faktura till Excel. Granska de tolkade raderna och kolumnerna, redigera cellerna och ladda ner en XLSX-fil.",
+      },
+      th: {
+        name: "แปลงรูปภาพเป็น Excel",
+        description:
+          "แปลงภาพหน้าจอหรือรูปถ่ายของตาราง ใบเสนอราคา หรือใบแจ้งหนี้เป็น Excel ตรวจสอบแถวและคอลัมน์ที่อ่านได้ แก้ไขเซลล์ แล้วดาวน์โหลดไฟล์ XLSX",
+      },
+      tr: {
+        name: "Görseli Excel’e dönüştür",
+        description:
+          "Tablo, fiyat teklifi veya fatura fotoğraflarını ve ekran görüntülerini Excel’e dönüştürün. Tanınan satır ve sütunları kontrol edin, hücreleri düzeltin ve XLSX dosyasını indirin.",
+      },
+      vi: {
+        name: "Chuyển ảnh sang Excel",
+        description:
+          "Chuyển ảnh chụp hoặc ảnh chụp màn hình của bảng, báo giá hay hóa đơn sang Excel. Kiểm tra các hàng và cột đã nhận dạng, sửa ô rồi tải tệp XLSX.",
+      },
+      "zh-CN": {
+        name: "图片转 Excel",
+        description:
+          "将表格截图、照片、报价单或发票转换为 Excel。检查识别出的行列，编辑单元格并下载 XLSX 文件。",
+      },
+      "zh-TW": {
+        name: "圖片轉 Excel",
+        description:
+          "將表格截圖、照片、報價單或發票轉換成 Excel。檢查辨識出的列與欄、編輯儲存格，然後下載 XLSX 檔案。",
+      },
+    },
+    relatedGroups: ["image-text-extraction", "spreadsheet-data"],
+    relatedTools: [
+      "image-to-text-converter",
+      "image-perspective-corrector",
+      "extract-pdf-tables",
+      "xlsx-viewer",
+    ],
+  },
+  {
     slug: "image-to-ico",
     category: "image",
     icon: "image",
@@ -139323,6 +139462,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["still-image-conversion"],
     relatedTools: ["image-to-webp-converter", "batch-image-converter"],
+  },
+  "image-to-excel-converter": {
+    slug: "image-to-excel-converter",
+    category: "image",
+    secondaryCategories: ["spreadsheet"],
+    icon: "table-2",
+    tags: [
+      "image to excel",
+      "table screenshot to excel",
+      "photo to excel",
+      "ocr",
+      "invoice",
+      "quote",
+      "xlsx",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل صورة إلى Excel",
+        description:
+          "حوّل صور الجداول وعروض الأسعار والفواتير ولقطات الشاشة إلى Excel. راجع الصفوف والأعمدة المستخرجة، وعدّل الخلايا، ثم نزّل ملف XLSX.",
+      },
+      de: {
+        name: "Bild in Excel umwandeln",
+        description:
+          "Wandle einen Tabellen-Screenshot, ein Foto, ein Angebot oder eine Rechnung in Excel um. Prüfe die erkannten Zeilen und Spalten, bearbeite die Zellen und lade eine XLSX-Datei herunter.",
+      },
+      en: {
+        name: "Image to Excel",
+        description:
+          "Convert a table screenshot, photo, quote, or invoice to Excel. Review the recognized rows and columns, edit cells, and download an XLSX file.",
+      },
+      es: {
+        name: "Convertir imagen a Excel",
+        description:
+          "Pasa a Excel capturas de tablas, fotos de documentos, presupuestos y facturas. Revisa las filas y columnas detectadas, corrige las celdas y descarga un archivo XLSX.",
+      },
+      fr: {
+        name: "Convertir une image en Excel",
+        description:
+          "Convertissez en Excel une capture d’écran de tableau, une photo, un devis ou une facture. Vérifiez les lignes et les colonnes, corrigez les cellules et téléchargez un fichier XLSX.",
+      },
+      he: {
+        name: "המרת תמונה ל־Excel",
+        description:
+          "המירו צילום מסך או תצלום של טבלה, הצעת מחיר או חשבונית ל־Excel. בדקו את השורות והעמודות שזוהו, ערכו תאים והורידו קובץ XLSX.",
+      },
+      hi: {
+        name: "इमेज से Excel",
+        description:
+          "टेबल, कोटेशन या बिल के स्क्रीनशॉट और फ़ोटो को Excel में बदलें। पहचानी गई पंक्तियाँ और कॉलम जाँचें, सेल में सुधार करें और XLSX फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Gambar ke Excel",
+        description:
+          "Ubah tangkapan layar atau foto tabel, penawaran harga, atau faktur menjadi Excel. Periksa baris dan kolom yang dikenali, edit sel, lalu unduh file XLSX.",
+      },
+      it: {
+        name: "Converti immagine in Excel",
+        description:
+          "Converti in Excel screenshot di tabelle, foto di documenti, preventivi e fatture. Verifica le righe e le colonne riconosciute, correggi le celle e scarica un file XLSX.",
+      },
+      ja: {
+        name: "画像をExcelに変換",
+        description:
+          "表のスクリーンショット、写真、見積書、請求書をExcelに変換します。認識された行と列を確認し、セルを編集してXLSXファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "이미지를 엑셀로 변환",
+        description:
+          "표 스크린샷, 사진, 견적서 또는 청구서를 Excel로 변환하세요. 인식된 행과 열을 확인하고 셀을 수정한 다음 XLSX 파일을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Imej ke Excel",
+        description:
+          "Tukar tangkapan skrin atau foto jadual, sebut harga atau invois kepada Excel. Semak baris dan lajur yang dikenal pasti, sunting sel, kemudian muat turun XLSX.",
+      },
+      nl: {
+        name: "Afbeelding naar Excel",
+        description:
+          "Zet een screenshot van een tabel, een foto, een offerte of een factuur om naar Excel. Controleer de herkende rijen en kolommen, bewerk cellen en download een XLSX-bestand.",
+      },
+      no: {
+        name: "Bilde til Excel",
+        description:
+          "Konverter et skjermbilde av en tabell, et foto, et tilbud eller en faktura til Excel. Kontroller radene og kolonnene som ble gjenkjent, rediger cellene og last ned en XLSX-fil.",
+      },
+      pl: {
+        name: "Konwertuj obraz do Excela",
+        description:
+          "Zamień zrzut ekranu z tabelą, zdjęcie, ofertę lub fakturę na arkusz Excela. Sprawdź rozpoznane wiersze i kolumny, popraw komórki i pobierz plik XLSX.",
+      },
+      pt: {
+        name: "Converter imagem em Excel",
+        description:
+          "Converta capturas de tabelas, fotos, orçamentos e faturas em planilhas do Excel. Confira as linhas e colunas reconhecidas, corrija as células e baixe um arquivo XLSX.",
+      },
+      ru: {
+        name: "Изображение в Excel",
+        description:
+          "Преобразуйте скриншот или фото таблицы, коммерческого предложения или счёта в Excel. Проверьте распознанные строки и столбцы, исправьте ячейки и скачайте XLSX.",
+      },
+      sv: {
+        name: "Bild till Excel",
+        description:
+          "Konvertera en skärmbild av en tabell, ett foto, en offert eller en faktura till Excel. Granska de tolkade raderna och kolumnerna, redigera cellerna och ladda ner en XLSX-fil.",
+      },
+      th: {
+        name: "แปลงรูปภาพเป็น Excel",
+        description:
+          "แปลงภาพหน้าจอหรือรูปถ่ายของตาราง ใบเสนอราคา หรือใบแจ้งหนี้เป็น Excel ตรวจสอบแถวและคอลัมน์ที่อ่านได้ แก้ไขเซลล์ แล้วดาวน์โหลดไฟล์ XLSX",
+      },
+      tr: {
+        name: "Görseli Excel’e dönüştür",
+        description:
+          "Tablo, fiyat teklifi veya fatura fotoğraflarını ve ekran görüntülerini Excel’e dönüştürün. Tanınan satır ve sütunları kontrol edin, hücreleri düzeltin ve XLSX dosyasını indirin.",
+      },
+      vi: {
+        name: "Chuyển ảnh sang Excel",
+        description:
+          "Chuyển ảnh chụp hoặc ảnh chụp màn hình của bảng, báo giá hay hóa đơn sang Excel. Kiểm tra các hàng và cột đã nhận dạng, sửa ô rồi tải tệp XLSX.",
+      },
+      "zh-CN": {
+        name: "图片转 Excel",
+        description:
+          "将表格截图、照片、报价单或发票转换为 Excel。检查识别出的行列，编辑单元格并下载 XLSX 文件。",
+      },
+      "zh-TW": {
+        name: "圖片轉 Excel",
+        description:
+          "將表格截圖、照片、報價單或發票轉換成 Excel。檢查辨識出的列與欄、編輯儲存格，然後下載 XLSX 檔案。",
+      },
+    },
+    relatedGroups: ["image-text-extraction", "spreadsheet-data"],
+    relatedTools: [
+      "image-to-text-converter",
+      "image-perspective-corrector",
+      "extract-pdf-tables",
+      "xlsx-viewer",
+    ],
   },
   "image-to-ico": {
     slug: "image-to-ico",

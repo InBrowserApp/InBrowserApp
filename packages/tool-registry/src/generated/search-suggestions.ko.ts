@@ -1579,6 +1579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "이미지를 엑셀로 변환",
+    slug: "image-to-excel-converter",
+  },
+  {
+    category: "image",
     name: "이미지 ICO 변환기",
     slug: "image-to-ico",
   },
