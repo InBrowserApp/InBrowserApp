@@ -33,7 +33,8 @@
           "^@huggingface/transformers/dist/ort-wasm-simd-threaded[.]jsep[.](mjs|wasm)[?]url$",
           "^onnxruntime-web/webgpu[?]url$",
           "^wasm-media-encoders/wasm/(mp3|ogg)[?]url$",
-          "^web-ifc/web-ifc[.]wasm[?]url$"
+          "^web-ifc/web-ifc[.]wasm[?]url$",
+          "^zxing-wasm/reader/zxing_reader[.]wasm[?]url$"
         ]
       }
     },
