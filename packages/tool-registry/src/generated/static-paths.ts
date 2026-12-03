@@ -26038,6 +26038,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "har-compare",
+    language: "ar",
+  },
+  {
+    slug: "har-compare",
+    language: "de",
+  },
+  {
+    slug: "har-compare",
+    language: "en",
+  },
+  {
+    slug: "har-compare",
+    language: "es",
+  },
+  {
+    slug: "har-compare",
+    language: "fr",
+  },
+  {
+    slug: "har-compare",
+    language: "he",
+  },
+  {
+    slug: "har-compare",
+    language: "hi",
+  },
+  {
+    slug: "har-compare",
+    language: "id",
+  },
+  {
+    slug: "har-compare",
+    language: "it",
+  },
+  {
+    slug: "har-compare",
+    language: "ja",
+  },
+  {
+    slug: "har-compare",
+    language: "ko",
+  },
+  {
+    slug: "har-compare",
+    language: "ms",
+  },
+  {
+    slug: "har-compare",
+    language: "nl",
+  },
+  {
+    slug: "har-compare",
+    language: "no",
+  },
+  {
+    slug: "har-compare",
+    language: "pl",
+  },
+  {
+    slug: "har-compare",
+    language: "pt",
+  },
+  {
+    slug: "har-compare",
+    language: "ru",
+  },
+  {
+    slug: "har-compare",
+    language: "sv",
+  },
+  {
+    slug: "har-compare",
+    language: "th",
+  },
+  {
+    slug: "har-compare",
+    language: "tr",
+  },
+  {
+    slug: "har-compare",
+    language: "vi",
+  },
+  {
+    slug: "har-compare",
+    language: "zh-CN",
+  },
+  {
+    slug: "har-compare",
+    language: "zh-TW",
+  },
+  {
     slug: "har-sanitizer",
     language: "ar",
   },

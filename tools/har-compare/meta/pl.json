@@ -1,0 +1,4 @@
+{
+  "name": "Porównaj pliki HAR",
+  "description": "Porównaj dwa pliki HAR i znajdź nowe i brakujące żądania sieciowe, wolniejsze odpowiedzi oraz zmiany rozmiaru transferu lub statusu HTTP. Wszystko odbywa się w przeglądarce."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Sammenlign HAR-filer",
+  "description": "Sammenlign to HAR-filer for å finne nye og bortfalte nettverksforespørsler, tregere svar og endringer i overført datamengde eller HTTP-status. Alt skjer i nettleseren."
+}

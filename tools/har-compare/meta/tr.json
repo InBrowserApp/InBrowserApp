@@ -1,0 +1,4 @@
+{
+  "name": "HAR Dosyalarını Karşılaştır",
+  "description": "İki HAR dosyasını karşılaştırarak eklenen ve kaldırılan ağ isteklerini, yavaşlayan yanıtları ve aktarım boyutu ya da HTTP durumu değişikliklerini bulun. Tarayıcınızda çalışır."
+}

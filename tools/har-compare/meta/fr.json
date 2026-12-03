@@ -1,0 +1,4 @@
+{
+  "name": "Comparer des fichiers HAR",
+  "description": "Comparez deux fichiers HAR dans votre navigateur pour repérer les requêtes réseau ajoutées ou manquantes, les réponses plus lentes et les variations de taille transférée ou de statut HTTP."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Jämför HAR-filer",
+  "description": "Jämför två HAR-filer i webbläsaren för att hitta nya eller saknade nätverksbegäranden, långsammare svar och ändringar i överförd storlek eller HTTP-status."
+}

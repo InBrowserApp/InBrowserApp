@@ -1419,6 +1419,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "HAR फ़ाइलों की तुलना",
+    slug: "har-compare",
+  },
+  {
+    category: "network",
     name: "HAR फ़ाइल क्लीनर",
     slug: "har-sanitizer",
   },

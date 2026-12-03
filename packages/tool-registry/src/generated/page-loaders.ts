@@ -361,6 +361,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "guitar-chord-finder": () => import("@tool/guitar-chord-finder/page"),
   "guitar-tab-editor": () => import("@tool/guitar-tab-editor/page"),
   "har-analyzer": () => import("@tool/har-analyzer/page"),
+  "har-compare": () => import("@tool/har-compare/page"),
   "har-sanitizer": () => import("@tool/har-sanitizer/page"),
   "hex-editor": () => import("@tool/hex-editor/page"),
   "hid-report-viewer": () => import("@tool/hid-report-viewer/page"),

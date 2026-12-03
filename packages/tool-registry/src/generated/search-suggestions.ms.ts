@@ -1419,6 +1419,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "Bandingkan Fail HAR",
+    slug: "har-compare",
+  },
+  {
+    category: "network",
     name: "Pembersih Fail HAR",
     slug: "har-sanitizer",
   },
