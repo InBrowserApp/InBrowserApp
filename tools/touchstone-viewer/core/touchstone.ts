@@ -17,6 +17,12 @@ const multipliers = { HZ: 1, KHZ: 1e3, MHZ: 1e6, GHZ: 1e9 }
 type FrequencyUnit = keyof typeof multipliers
 type DataFormat = "RI" | "MA" | "DB"
 type Matrix = "FULL" | "UPPER" | "LOWER"
+type FileOptions = {
+  unit: FrequencyUnit
+  format: DataFormat
+  reference: number[]
+}
+const defaults: FileOptions = { unit: "GHZ", format: "MA", reference: [50] }
 
 function tokens(text: string) {
   return text ? text.split(/\s+/) : []
@@ -33,6 +39,34 @@ function positive(words: string[]) {
   return values.every((x) => Number.isFinite(x) && x > 0) ? values : null
 }
 
+function parseOptionLine(
+  text: string
+): FileOptions | { error: "invalid" | "unsupported" } {
+  const options = { ...defaults }
+  const fields = tokens(text.slice(1).trim().toUpperCase())
+  for (let i = 0; i < fields.length; i++) {
+    const field = fields[i]!
+    if (field in multipliers) options.unit = field as FrequencyUnit
+    else if (field === "RI" || field === "MA" || field === "DB")
+      options.format = field
+    else if (field === "R") {
+      const reference: number[] = []
+      while (i + 1 < fields.length) {
+        const value = number(fields[i + 1]!)
+        if (Number.isNaN(value)) break
+        if (!Number.isFinite(value) || value <= 0) return { error: "invalid" }
+        reference.push(value)
+        i++
+      }
+      if (!reference.length) return { error: "invalid" }
+      options.reference = reference
+    } else if (field !== "S") {
+      return { error: /^[YZGH]$/.test(field) ? "unsupported" : "invalid" }
+    }
+  }
+  return options
+}
+
 function complex(a: number, b: number, format: DataFormat): Complex {
   if (format === "RI") return [a, b]
   const magnitude = format === "DB" ? 10 ** (a / 20) : a
@@ -44,9 +78,7 @@ export function parseTouchstone(text: string, filename: string): ParseResult {
   const extension = /\.s(\d+)p$/i.exec(filename)
   const filePorts = extension ? Number(extension[1]) : undefined
   let ports = filePorts
-  let unit: FrequencyUnit = "GHZ"
-  let format: DataFormat = "MA"
-  let optionReference = [50]
+  let options: FileOptions | undefined
   let references: number[] | undefined
   let matrix: Matrix = "FULL"
   let reversed = false
@@ -118,25 +150,10 @@ export function parseTouchstone(text: string, filename: string): ParseResult {
     }
     if (information) continue
     if (data.startsWith("#")) {
-      const fields = tokens(data.slice(1).trim().toUpperCase())
-      const [
-        nextUnit = "GHZ",
-        parameter = "S",
-        nextFormat = "MA",
-        referenceKind,
-        ...resistances
-      ] = fields
-      if (!(nextUnit in multipliers)) return invalid()
-      if (parameter !== "S") return unsupported()
-      if (nextFormat !== "RI" && nextFormat !== "MA" && nextFormat !== "DB")
-        return invalid()
-      unit = nextUnit as FrequencyUnit
-      format = nextFormat
-      if (referenceKind) {
-        const next = positive(resistances)
-        if (referenceKind !== "R" || !next?.length) return invalid()
-        optionReference = next
-      }
+      if (options) continue
+      const settings = parseOptionLine(data)
+      if ("error" in settings) return { error: settings.error, line }
+      options = settings
       continue
     }
 
@@ -153,12 +170,13 @@ export function parseTouchstone(text: string, filename: string): ParseResult {
     const count = ports === 1 ? 1 : matrix === "FULL" ? 4 : 3
     const recordLength = 1 + count * 2
     const lastFrequency = points.at(-1)?.hz ?? -1
+    const { unit, format } = options ?? defaults
     if (
       !version2 &&
       ports === 2 &&
       !pending.length &&
       values.length === 5 &&
-      values[0]! * multipliers[unit] < lastFrequency
+      values[0]! * multipliers[unit] <= lastFrequency
     ) {
       // Version 1 two-port files can end in a separate five-column noise sweep.
       break
@@ -194,8 +212,11 @@ export function parseTouchstone(text: string, filename: string): ParseResult {
     (expectedPoints !== undefined && points.length !== expectedPoints)
   )
     return invalid()
-  const fileReference = references ?? optionReference
-  if (fileReference.length !== 1 && fileReference.length !== ports)
+  const fileReference = references ?? (options ?? defaults).reference
+  if (
+    fileReference.length !== ports &&
+    (references || fileReference.length !== 1)
+  )
     return invalid()
   const reference =
     ports === 2 && fileReference.length === 1

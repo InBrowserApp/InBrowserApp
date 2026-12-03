@@ -48,6 +48,7 @@ export function Results({
     maximumSignificantDigits: 10,
   }).format(point.hz / scale)
   const markerLabel = `${markerFrequency} ${unit}`
+  const markerTitle = network.points.length > 1 ? m.marker : m.frequency
 
   useEffect(() => {
     const element = area.current!
@@ -64,7 +65,8 @@ export function Results({
     try {
       await saveChart(
         svg.current!,
-        `${filename.replace(/\.[^.]+$/, "")}-${kind}.png`
+        `${filename.replace(/\.[^.]+$/, "")}-${kind}.png`,
+        `${markerTitle} · ${markerLabel}`
       )
     } catch {
       setSaveFailed(true)
@@ -106,35 +108,43 @@ export function Results({
             {m.download}
           </Button>
         </div>
-        <div className="grid min-w-0 gap-3">
-          {available.length > 1 && (
-            <fieldset className="flex flex-wrap gap-2">
-              <legend className="sr-only">{m.traces}</legend>
-              {available.map((trace) => {
-                const active = selected.includes(trace)
-                return (
-                  <Button
-                    key={trace}
-                    type="button"
-                    variant={active ? "secondary" : "outline"}
-                    size="sm"
-                    className="min-w-11 font-mono"
-                    aria-pressed={active}
-                    disabled={active && selected.length === 1}
-                    onClick={() =>
-                      select(
-                        available.filter((item) =>
-                          item === trace ? !active : selected.includes(item)
-                        )
+        {saveFailed && (
+          <p role="alert" className="text-sm text-destructive">
+            {m.downloadError}
+          </p>
+        )}
+        {available.length > 1 && (
+          <fieldset className="flex flex-wrap gap-2">
+            <legend className="sr-only">{m.traces}</legend>
+            {available.map((trace) => {
+              const active = selected.includes(trace)
+              return (
+                <Button
+                  key={trace}
+                  type="button"
+                  variant={active ? "secondary" : "outline"}
+                  size="sm"
+                  className="min-w-11 font-mono"
+                  aria-pressed={active}
+                  disabled={active && selected.length === 1}
+                  onClick={() =>
+                    select(
+                      available.filter((item) =>
+                        item === trace ? !active : selected.includes(item)
                       )
-                    }
-                  >
-                    {trace}
-                  </Button>
-                )
-              })}
-            </fieldset>
-          )}
+                    )
+                  }
+                >
+                  {trace}
+                </Button>
+              )
+            })}
+          </fieldset>
+        )}
+        <div
+          data-view={kind}
+          className="grid min-w-0 gap-4 lg:data-[view=smith]:grid-cols-[minmax(0,440px)_minmax(0,20rem)] lg:data-[view=smith]:items-center lg:data-[view=smith]:justify-center"
+        >
           <div ref={area} className="min-w-0">
             <PlotChart
               kind={kind}
@@ -147,63 +157,61 @@ export function Results({
               svgRef={svg}
             />
           </div>
-        </div>
-        {saveFailed && (
-          <p role="alert" className="text-sm text-destructive">
-            {m.downloadError}
-          </p>
-        )}
-
-        <div className="grid gap-2">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <label htmlFor={id} className="text-sm font-medium">
-              {network.points.length > 1 ? m.marker : m.frequency}
-            </label>
-            <bdi className="font-mono text-sm tabular-nums">{markerLabel}</bdi>
+          <div className="grid min-w-0 gap-2">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <label htmlFor={id} className="text-sm font-medium">
+                {markerTitle}
+              </label>
+              <bdi className="font-mono text-sm tabular-nums">
+                {markerLabel}
+              </bdi>
+            </div>
+            {network.points.length > 1 && (
+              <input
+                id={id}
+                aria-valuetext={markerLabel}
+                type="range"
+                min="0"
+                max={network.points.length - 1}
+                step="1"
+                value={marker}
+                onChange={(event) =>
+                  setMarker(event.currentTarget.valueAsNumber)
+                }
+                className="w-full accent-primary"
+              />
+            )}
+            <dl className="flex flex-wrap gap-x-5 gap-y-2 rounded-lg bg-muted/40 p-3 text-sm">
+              {selected.map((trace) => {
+                const value = point.values[network.traces.indexOf(trace)]!
+                const db = decibels(value)
+                const dbText = Number.isFinite(db)
+                  ? valueFormat.format(db)
+                  : m.zeroMagnitude
+                const angle = valueFormat.format(
+                  Math.atan2(value[1], value[0]) * (180 / Math.PI)
+                )
+                return (
+                  <div key={trace} className="flex items-baseline gap-2">
+                    <dt className="font-medium">{trace}</dt>
+                    <dd>
+                      <bdi className="font-mono text-xs text-muted-foreground">
+                        {dbText} dB ∠ {angle}°
+                      </bdi>
+                    </dd>
+                  </div>
+                )
+              })}
+            </dl>
+            <p className="text-xs text-muted-foreground">
+              {m.reference}{" "}
+              <bdi dir="ltr">
+                {network.reference
+                  .map((ohms) => `${valueFormat.format(ohms)} Ω`)
+                  .join(" / ")}
+              </bdi>
+            </p>
           </div>
-          {network.points.length > 1 && (
-            <input
-              id={id}
-              aria-valuetext={markerLabel}
-              type="range"
-              min="0"
-              max={network.points.length - 1}
-              step="1"
-              value={marker}
-              onChange={(event) => setMarker(event.currentTarget.valueAsNumber)}
-              className="w-full accent-primary"
-            />
-          )}
-          <dl className="flex flex-wrap gap-x-5 gap-y-2 rounded-lg bg-muted/40 p-3 text-sm">
-            {selected.map((trace) => {
-              const value = point.values[network.traces.indexOf(trace)]!
-              const db = decibels(value)
-              const dbText = Number.isFinite(db)
-                ? valueFormat.format(db)
-                : m.zeroMagnitude
-              const angle = valueFormat.format(
-                Math.atan2(value[1], value[0]) * (180 / Math.PI)
-              )
-              return (
-                <div key={trace} className="flex items-baseline gap-2">
-                  <dt className="font-medium">{trace}</dt>
-                  <dd>
-                    <bdi className="font-mono text-xs text-muted-foreground">
-                      {dbText} dB ∠ {angle}°
-                    </bdi>
-                  </dd>
-                </div>
-              )
-            })}
-          </dl>
-          <p className="text-xs text-muted-foreground">
-            {m.reference}{" "}
-            <bdi dir="ltr">
-              {network.reference
-                .map((ohms) => `${valueFormat.format(ohms)} Ω`)
-                .join(" / ")}
-            </bdi>
-          </p>
         </div>
       </ToolPanelCardContent>
     </ToolPanelCard>

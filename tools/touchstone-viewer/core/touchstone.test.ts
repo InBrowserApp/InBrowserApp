@@ -34,6 +34,30 @@ describe("Touchstone network data", () => {
     expect(points[0]!.values[0]![1]).toBeCloseTo(0.5)
   })
 
+  it("accepts reordered and omitted options and ignores later option lines", () => {
+    const result = network(
+      "# S R 100 GHz RI\n1 .3 .4\n# MHz S MA\n2 .5 0",
+      "sample.s1p"
+    )
+    expect(result.reference).toEqual([100])
+    expect(result.points).toEqual([
+      { hz: 1e9, values: [[0.3, 0.4]] },
+      { hz: 2e9, values: [[0.5, 0]] },
+    ])
+    expect(network("# RI\n2 0 0.5", "sample.s1p").points).toEqual([
+      { hz: 2e9, values: [[0, 0.5]] },
+    ])
+  })
+
+  it("recognizes a 1.x noise sweep starting at the final network frequency", () => {
+    const result = network(
+      "#\n2 .95 -26 3.57 157 .04 76 .66 -14\n2 .7 .64 69 .38",
+      "amp.s2p"
+    )
+    expect(result.points).toHaveLength(1)
+    expect(result.points[0]!.hz).toBe(2e9)
+  })
+
   it("reads 1.x S21 before S12 and ignores the trailing noise sweep", () => {
     const result = network(
       [
@@ -141,6 +165,7 @@ describe("unexpected or incomplete Touchstone input", () => {
     ["[Matrix Format] sparse", "wrong.s2p", "invalid", 1],
     ["[Reference] nope", "wrong.s2p", "invalid", 1],
     ["[Reference] -1", "wrong.s2p", "invalid", 1],
+    ["[Reference] 25\n1 1 0 1 0 1 0 1 0", "wrong.s2p", "invalid", 2],
     ["[End]", "wrong.s2p", "invalid", 1],
     ["1 .1 .2\n2 .3\n[End]", "wrong.s1p", "invalid", 3],
     ["# T Hz S RI", "wrong.s1p", "invalid", 1],
@@ -193,4 +218,18 @@ it("chooses frequency units and readable dB domains for all measurements", () =>
   expect(decibels([0, 0])).toBe(-Infinity)
   expect(magnitudeScale(points, [1])).toEqual([-10, -8, -6, -4, -2, 0])
   expect(magnitudeScale(points, [0, 1])[0]).toBeLessThan(0)
+  expect(
+    magnitudeScale(
+      [
+        {
+          hz: 1,
+          values: [
+            [1, 0],
+            [0.7, 0],
+          ],
+        },
+      ],
+      [0, 1]
+    )
+  ).toEqual([-4, -3, -2, -1, 0, 1])
 })

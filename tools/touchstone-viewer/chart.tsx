@@ -13,6 +13,36 @@ const colors: Record<Trace, string> = {
 
 type ChartKind = "magnitude" | "smith"
 
+function frequencyTicks(
+  { start, end }: ReturnType<typeof magnitudePlot>,
+  width: number,
+  format: Intl.NumberFormat,
+  lang: string
+) {
+  const span = end - start
+  const { unit, scale } = frequencyScale(end)
+  const fractions =
+    span === 0 ? [0.5] : width < 520 ? [0, 0.5, 1] : [0, 0.25, 0.5, 0.75, 1]
+  const labels = fractions.map((fraction) =>
+    format.format((start + span * fraction) / scale)
+  )
+  if (new Set(labels).size === labels.length) return { unit, fractions, labels }
+
+  // Label a narrow sweep with offsets so adjacent ticks stay distinct.
+  const offset = frequencyScale(span)
+  const origin = new Intl.NumberFormat(lang, {
+    maximumSignificantDigits: 17,
+    useGrouping: false,
+  }).format(start / scale)
+  return {
+    unit: `${offset.unit} + ${origin} ${unit}`,
+    fractions,
+    labels: fractions.map((fraction) =>
+      format.format((span * fraction) / offset.scale)
+    ),
+  }
+}
+
 function Legend({
   indices,
   network,
@@ -54,7 +84,7 @@ export function PlotChart({
   marker,
   m,
   lang,
-  width,
+  width: availableWidth,
   svgRef,
 }: {
   kind: ChartKind
@@ -67,39 +97,28 @@ export function PlotChart({
   svgRef: Ref<SVGSVGElement>
 }) {
   const clip = useId()
-  const height = Math.min(440, width + 60)
+  const maximumHeight = 440
+  const width =
+    kind === "smith" ? Math.min(availableWidth, maximumHeight) : availableWidth
+  const height = Math.min(maximumHeight, width + 60)
   const indices = useMemo(
     () => selected.map((trace) => network.traces.indexOf(trace)),
     [selected, network]
   )
-  const response = useMemo(
+  const plot = useMemo(
     () =>
       kind === "magnitude"
-        ? magnitudePlot(network, indices, width, height)
-        : undefined,
+        ? { kind, ...magnitudePlot(network, indices, width, height) }
+        : { kind, ...smithPlot(network, indices, width, height) },
     [kind, network, indices, width, height]
   )
-  const smith = useMemo(
-    () =>
-      kind === "smith" ? smithPlot(network, indices, width, height) : undefined,
-    [kind, network, indices, width, height]
-  )
-  const plot = response ?? smith!
+  const response = plot.kind === "magnitude" ? plot : undefined
+  const smith = plot.kind === "smith" ? plot : undefined
   const valueFormat = new Intl.NumberFormat(lang, {
     maximumSignificantDigits: 8,
   })
-  const { unit, scale } = frequencyScale(network.points.at(-1)!.hz)
   const title = kind === "magnitude" ? m.magnitudeDb : m.smith
-  const tickCount = width < 520 ? 3 : 5
-  const xTicks =
-    response &&
-    (response.start === response.end
-      ? [response.start]
-      : Array.from(
-          { length: tickCount + 1 },
-          (_, i) =>
-            response.start + (response.end - response.start) * (i / tickCount)
-        ))
+  const xTicks = response && frequencyTicks(response, width, valueFormat, lang)
   return (
     <svg
       ref={svgRef}
@@ -112,7 +131,8 @@ export function PlotChart({
       fontFamily="system-ui, sans-serif"
       fontSize="13"
       fill="var(--plot-ink)"
-      className="block h-auto w-full rounded-lg border [--plot-bg:#fff] [--plot-grid:#d9e1e9] [--plot-ink:#273649] dark:[--plot-bg:#171717] dark:[--plot-grid:#474747] dark:[--plot-ink:#e4e4e7]"
+      style={kind === "smith" ? { maxWidth: width } : undefined}
+      className="mx-auto block h-auto w-full rounded-lg border [--plot-bg:#fff] [--plot-grid:#d9e1e9] [--plot-ink:#273649] dark:[--plot-bg:#171717] dark:[--plot-grid:#474747] dark:[--plot-ink:#e4e4e7]"
     >
       <title>{title}</title>
       <rect width={width} height={height} fill="var(--plot-bg)" />
@@ -146,33 +166,33 @@ export function PlotChart({
               </text>
             </g>
           ))}
-          {xTicks.map((value) => (
-            <g key={value}>
-              <line
-                x1={response.x(value)}
-                x2={response.x(value)}
-                y1={response.top}
-                y2={response.bottom}
-                stroke="var(--plot-grid)"
-              />
-              <text
-                x={response.x(value)}
-                y={response.bottom + 19}
-                textAnchor={
-                  value === response.start && xTicks.length > 1
-                    ? "start"
-                    : value === response.end && xTicks.length > 1
-                      ? "end"
-                      : "middle"
-                }
-                direction="ltr"
-              >
-                {valueFormat.format(value / scale)}
-              </text>
-            </g>
-          ))}
+          {xTicks.fractions.map((fraction, i) => {
+            const x =
+              response.left + fraction * (response.right - response.left)
+            return (
+              <g key={fraction}>
+                <line
+                  x1={x}
+                  x2={x}
+                  y1={response.top}
+                  y2={response.bottom}
+                  stroke="var(--plot-grid)"
+                />
+                <text
+                  x={x}
+                  y={response.bottom + 19}
+                  textAnchor={
+                    fraction === 0 ? "start" : fraction === 1 ? "end" : "middle"
+                  }
+                  direction="ltr"
+                >
+                  {xTicks.labels[i]}
+                </text>
+              </g>
+            )
+          })}
           <text x={width / 2} y={response.bottom + 42} textAnchor="middle">
-            {m.frequencyAxis.replace("{unit}", unit)}
+            {m.frequencyAxis.replace("{unit}", xTicks.unit)}
           </text>
           <line
             x1={response.x(network.points[marker]!.hz)}

@@ -12,17 +12,21 @@ import { saveChart } from "./save-chart"
 
 vi.mock("./save-chart", () => ({ saveChart: vi.fn() }))
 
+let viewportWidth: number
+
 beforeEach(() => {
+  viewportWidth = 382
   vi.stubGlobal(
     "ResizeObserver",
     class {
       constructor(private callback: ResizeObserverCallback) {}
       observe() {
         this.callback(
-          [{ contentRect: { width: 382 } } as ResizeObserverEntry],
-          this as ResizeObserver
+          [{ contentRect: { width: viewportWidth } } as ResizeObserverEntry],
+          this
         )
       }
+      unobserve() {}
       disconnect() {}
     }
   )
@@ -35,13 +39,11 @@ afterEach(() => {
 })
 
 function click(name: string) {
-  fireEvent.click(screen.getByRole("button", { name, exact: true }))
+  fireEvent.click(screen.getByRole("button", { name }))
 }
 
 function isDisabled(name: string) {
-  return (
-    screen.getByRole("button", { name, exact: true }) as HTMLButtonElement
-  ).disabled
+  return (screen.getByRole("button", { name }) as HTMLButtonElement).disabled
 }
 
 it("opens the example, changes traces and marker, and downloads the chosen chart", async () => {
@@ -67,6 +69,9 @@ it("opens the example, changes traces and marker, and downloads the chosen chart
   expect(
     screen.getByRole("img", { name: en.smith }).querySelector("clipPath")
   ).toBeTruthy()
+  expect(
+    screen.getByRole("img", { name: en.smith }).getAttribute("width")
+  ).toBe("382")
   expect(screen.queryByRole("button", { name: "S21" })).toBeNull()
   expect(
     screen.getByRole("button", { name: "S22" }).getAttribute("aria-pressed")
@@ -76,7 +81,8 @@ it("opens the example, changes traces and marker, and downloads the chosen chart
   click(en.download)
   expect(saveChart).toHaveBeenCalledWith(
     screen.getByRole("img", { name: en.smith }),
-    "example-smith.png"
+    "example-smith.png",
+    "Frequency marker · 1 GHz"
   )
 
   click(en.magnitude)
@@ -85,6 +91,38 @@ it("opens the example, changes traces and marker, and downloads the chosen chart
   ).toBe("true")
   click(en.clear)
   expect(screen.queryByRole("img", { name: en.magnitudeDb })).toBeNull()
+})
+
+it("uses the available width for magnitude but keeps Smith charts near square", () => {
+  viewportWidth = 1050
+  render(<Client messages={en} lang="en" />)
+  click(en.example)
+  expect(
+    screen.getByRole("img", { name: en.magnitudeDb }).getAttribute("width")
+  ).toBe("1050")
+  click(en.smith)
+  const smith = screen.getByRole("img", { name: en.smith })
+  expect(smith.getAttribute("width")).toBe("440")
+  expect(smith.getAttribute("height")).toBe("440")
+})
+
+it("labels close frequencies with distinct offsets from the sweep start", async () => {
+  const { container } = render(<Client messages={en} lang="en" />)
+  const source = "# GHz S MA\n2.4 1 0\n2.400000001 0.9 0\n2.400000002 0.8 0"
+  fireEvent.change(container.querySelector("input[type=file]")!, {
+    target: { files: [new File([source], "narrow.s1p")] },
+  })
+  const chart = await screen.findByRole("img", { name: en.magnitudeDb })
+  await waitFor(() => expect(chart.getAttribute("width")).toBe("382"))
+  const tickY = chart
+    .querySelector('text[text-anchor="start"]')
+    ?.getAttribute("y")
+  const labels = Array.from(
+    chart.querySelectorAll(`text[y="${tickY}"]`),
+    (label) => label.textContent
+  )
+  expect(chart.textContent).toContain("Frequency (Hz + 2.4 GHz)")
+  expect(labels).toEqual(["0", "1", "2"])
 })
 
 it("loads a one-point one-port file and shows exact zeros without invalid plot coordinates", async () => {

@@ -8,18 +8,18 @@ const xMargin = 62
 function plotPaths(network: Network, indices: number[], point: Plot["point"]) {
   return indices.map((trace) => {
     let path = ""
-    let drawing = false
+    let segmentLength = 0
     for (const index of network.points.keys()) {
       const [x, y] = point(index, trace)
       if (!Number.isFinite(y)) {
-        drawing = false
+        if (segmentLength === 1) path += "h0.01"
+        segmentLength = 0
         continue
       }
-      path += `${drawing ? "L" : "M"}${x.toFixed(2)},${y.toFixed(2)}`
-      if (network.points.length === 1) path += "h0.01"
-      drawing = true
+      path += `${segmentLength ? "L" : "M"}${x.toFixed(2)},${y.toFixed(2)}`
+      segmentLength++
     }
-    return path
+    return segmentLength === 1 ? path + "h0.01" : path
   })
 }
 
