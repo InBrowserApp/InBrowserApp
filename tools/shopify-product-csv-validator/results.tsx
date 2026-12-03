@@ -37,10 +37,13 @@ export function Results({
   lang: string
   messages: Messages
 }) {
-  const [visible, setVisible] = useState(pageSize)
+  const [expanded, setExpanded] = useState<{ report: Result; count: number }>()
+  const visible =
+    expanded && expanded.report === report ? expanded.count : pageSize
   const headingId = useId()
   const number = new Intl.NumberFormat(lang)
   const warnings = report?.issues.filter((issue) => issue.warning).length ?? 0
+  const errors = (report?.issues.length ?? 0) - warnings
 
   return (
     <section
@@ -50,18 +53,29 @@ export function Results({
       <h2 id={headingId} className="text-base font-semibold">
         {messages.results}
       </h2>
+      <p className="sr-only" role="status">
+        {report &&
+          (report.issues.length
+            ? `${messages.errors} ${number.format(errors)}. ${messages.warnings} ${number.format(warnings)}.`
+            : messages.noIssues)}
+      </p>
       {report ? (
         <>
           <dl className="grid grid-cols-3 gap-2 rounded-lg border bg-muted/35 p-3 text-xs text-muted-foreground sm:p-4 sm:text-sm">
-            {[
-              [messages.rowsChecked, report.checked],
-              [messages.errors, report.issues.length - warnings],
-              [messages.warnings, warnings],
-            ].map(([label, count]) => (
-              <div key={label} className="grid min-w-0 gap-1">
+            {(
+              [
+                [messages.rowsChecked, report.checked],
+                [messages.errors, errors],
+                [messages.warnings, warnings],
+              ] as const
+            ).map(([label, count]) => (
+              <div
+                key={label}
+                className="grid min-w-0 grid-rows-[1fr_auto] gap-1"
+              >
                 <dt className="[overflow-wrap:anywhere]">{label}</dt>
                 <dd className="text-lg font-semibold text-foreground tabular-nums">
-                  {number.format(Number(count))}
+                  {number.format(count)}
                 </dd>
               </div>
             ))}
@@ -87,7 +101,7 @@ export function Results({
               ))}
             </ol>
           ) : (
-            <p className="flex items-center gap-2 text-sm" role="status">
+            <p className="flex items-center gap-2 text-sm">
               <BadgeCheck className="size-4 shrink-0" aria-hidden="true" />
               {messages.noIssues}
             </p>
@@ -97,7 +111,7 @@ export function Results({
               type="button"
               variant="outline"
               className="justify-self-start"
-              onClick={() => setVisible(visible + pageSize)}
+              onClick={() => setExpanded({ report, count: visible + pageSize })}
             >
               {messages.showMore}
             </Button>

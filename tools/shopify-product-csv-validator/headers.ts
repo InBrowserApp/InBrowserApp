@@ -97,7 +97,7 @@ export function readHeaders(values: string[], issues: Issue[]) {
       issues.push({
         row: 1,
         code: "renameHeader",
-        warning: true,
+        warning: raw === name ? true : undefined,
         params: {
           column: raw,
           expected: known.exact.includes(name) ? name : known.key,

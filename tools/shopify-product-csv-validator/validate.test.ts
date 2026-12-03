@@ -135,3 +135,29 @@ it("requires option columns for continuation rows with variant data", () => {
     { row: 1, code: "missingHeader", params: { column: "Option1 value" } },
   ])
 })
+
+it("catches stray quotes in unquoted fields without rejecting escaped quotes", () => {
+  expect(
+    validateCsv('Title,Description\nHat,red"stripe', "add").issues
+  ).toEqual([{ row: 2, code: "quote" }])
+  expect(
+    validateCsv('Title,Description\nHat,"red ""stripe"""', "add").issues
+  ).toEqual([])
+})
+
+it("requires SKU for a custom fulfillment service and warns about blank tracked stock", () => {
+  const csv = [
+    "Title,Fulfillment service,SKU,Inventory tracker,Inventory quantity",
+    "Hat,custom-fulfillment,,shopify,",
+    "Mug,manual,,,",
+  ].join("\n")
+  expect(validateCsv(csv, "add").issues).toMatchObject([
+    { row: 2, code: "missingValue", params: { column: "SKU" } },
+    {
+      row: 2,
+      code: "missingValue",
+      warning: true,
+      params: { column: "Inventory quantity" },
+    },
+  ])
+})

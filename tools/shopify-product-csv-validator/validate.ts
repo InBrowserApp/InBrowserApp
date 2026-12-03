@@ -1,4 +1,4 @@
-import Papa from "papaparse"
+import { parseProductCsv } from "./csv-input"
 
 import { options, readHeaders } from "./headers"
 import type { Issue } from "./issues"
@@ -41,6 +41,14 @@ const formats: [string, string, (value: string) => boolean][] = [
   ["Variant image URL", "https://example.com/image.jpg", imageUrl],
 ]
 
+const standardFulfillment = new Set([
+  "manual",
+  "shipwire",
+  "webgistix",
+  "amazon_marketplace_web",
+  "gift_card",
+])
+
 const variantFields = [
   "SKU",
   "Price",
@@ -67,23 +75,11 @@ type Group = {
 export type Result = { checked: number; issues: Issue[] }
 
 export function validateCsv(source: string, mode: Mode): Result {
-  const parsed = Papa.parse<string[]>(source, {
-    delimitersToGuess: [",", ";", "\t"],
-  })
-  if (/^\uFEFF?sep=/i.test(source) || parsed.meta.delimiter !== ",") {
-    return { checked: 0, issues: [{ row: 1, code: "delimiter" }] }
-  }
-
-  const quotes = parsed.errors.filter((error) => error.type === "Quotes")
-  if (quotes.length) {
-    return {
-      checked: 0,
-      issues: quotes.map(({ row = 0 }) => ({ row: row + 1, code: "quote" })),
-    }
-  }
+  const parsed = parseProductCsv(source)
+  if ("issues" in parsed) return { checked: 0, issues: parsed.issues }
 
   const issues: Issue[] = []
-  const [header = [], ...records] = parsed.data
+  const [header = [], ...records] = parsed.records
   const headers = readHeaders(header, issues)
   const display = (key: string) => headers.get(key)?.name ?? key
   if (!headers.has("Title")) {
@@ -98,6 +94,7 @@ export function validateCsv(source: string, mode: Mode): Result {
   for (const [index, cells] of records.entries()) {
     if (cells.every((value) => !value.trim())) continue
     const row = index + 2
+    checked++
     if (cells.length !== header.length) {
       issues.push({
         row,
@@ -106,14 +103,13 @@ export function validateCsv(source: string, mode: Mode): Result {
       })
       continue
     }
-    checked++
 
     const value = (key: string) => {
       const column = headers.get(key)
       return column ? cells[column.index]!.trim() : ""
     }
     const add = (
-      code: IssueCode,
+      code: Issue["code"],
       params: NonNullable<Issue["params"]>,
       warning?: true
     ) => {
@@ -178,6 +174,17 @@ export function validateCsv(source: string, mode: Mode): Result {
     }
 
     if (imageOnly) continue
+    const fulfillment = value("Fulfillment service").toLowerCase()
+    if (fulfillment && !standardFulfillment.has(fulfillment) && !value("SKU")) {
+      add("missingValue", { column: display("SKU") })
+    }
+    if (
+      headers.has("Inventory quantity") &&
+      value("Inventory tracker").toLowerCase() === "shopify" &&
+      !value("Inventory quantity")
+    ) {
+      add("missingValue", { column: display("Inventory quantity") }, true)
+    }
     if (!first && variantField && !values.some(Boolean) && !group.names[0]) {
       needsOptionHeaders = true
       if (headers.has(options[0]!.value)) {
@@ -259,7 +266,7 @@ export function validateCsv(source: string, mode: Mode): Result {
         issues.push({ row: 1, code: "missingHeader", params: { column } })
     }
   }
-  if (!checked && !issues.some((item) => item.code === "rowWidth")) {
+  if (!checked) {
     issues.push({ row: 1, code: "emptyData" })
   }
   issues.sort((left, right) => left.row - right.row)
@@ -270,5 +277,5 @@ export const sample = `Title,URL handle,Option1 name,Option1 value,SKU,Price
 Trail T-Shirt,trail-t-shirt,Color,Black,TS-BLK,19.99
 ,trail-t-shirt,,Blue,TS-BLU,19.99
 ,trail-t-shirt,,Blue,TS-SECOND,19.99
-Camp Mug,camp-mug,,,CM-01,$12.50
+Camp Mug,camp-mug,,,CM-01,$19.99
 `

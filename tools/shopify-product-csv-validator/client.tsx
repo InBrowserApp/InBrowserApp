@@ -18,9 +18,9 @@ export default function ShopifyCsvValidator({
 }) {
   const sourceId = useId()
   const fileInput = useRef<HTMLInputElement>(null)
-  const [source, setSource] = useState("")
+  const [input, setInput] = useState({ source: "", filename: "" })
+  const { source, filename } = input
   const [mode, setMode] = useState<Mode>("add")
-  const [filename, setFilename] = useState("")
   const [reading, setReading] = useState(false)
   const [error, setError] = useState("")
   const [check, setCheck] = useState<{
@@ -31,9 +31,11 @@ export default function ShopifyCsvValidator({
   const freshReport =
     check?.source === source && check.mode === mode ? check.report : null
 
-  function validate(text: string) {
+  function checkCsv(nextInput = input) {
+    const report = validateCsv(nextInput.source, mode)
+    setInput(nextInput)
     setError("")
-    setCheck({ source: text, mode, report: validateCsv(text, mode) })
+    setCheck({ source: nextInput.source, mode, report })
   }
 
   async function importFile(file: File) {
@@ -43,20 +45,12 @@ export default function ShopifyCsvValidator({
       const text = new TextDecoder("utf-8", { fatal: true }).decode(
         await file.arrayBuffer()
       )
-      setSource(text)
-      setFilename(file.name)
-      validate(text)
+      checkCsv({ source: text, filename: file.name })
     } catch {
       setError(messages.fileError)
     } finally {
       setReading(false)
     }
-  }
-
-  function loadSample() {
-    setSource(sample)
-    setFilename("")
-    validate(sample)
   }
 
   return (
@@ -65,7 +59,7 @@ export default function ShopifyCsvValidator({
         className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5"
         onSubmit={(event) => {
           event.preventDefault()
-          validate(source)
+          checkCsv()
         }}
       >
         <div className="flex flex-wrap items-center gap-2">
@@ -93,7 +87,7 @@ export default function ShopifyCsvValidator({
             type="button"
             variant="ghost"
             disabled={reading}
-            onClick={loadSample}
+            onClick={() => checkCsv({ source: sample, filename: "" })}
           >
             {messages.loadSample}
           </Button>
@@ -120,7 +114,7 @@ export default function ShopifyCsvValidator({
             placeholder={messages.placeholder}
             disabled={reading}
             onChange={(event) => {
-              setSource(event.currentTarget.value)
+              setInput({ ...input, source: event.currentTarget.value })
               setError("")
             }}
           />
@@ -152,7 +146,6 @@ export default function ShopifyCsvValidator({
       </form>
 
       <Results
-        key={Number(freshReport !== null)}
         report={freshReport}
         stale={check !== null && freshReport === null}
         lang={lang}
