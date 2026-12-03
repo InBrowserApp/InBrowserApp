@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "บีบอัด APNG และตรวจสเปกสติกเกอร์ LINE",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "เครื่องมือสร้าง APNG",
     slug: "apng-maker",
   },

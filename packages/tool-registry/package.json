@@ -34,6 +34,7 @@
     "@tool/annotate-pdf": "workspace:*",
     "@tool/apk-manifest-viewer": "workspace:*",
     "@tool/apk-permission-comparison": "workspace:*",
+    "@tool/apng-compressor": "workspace:*",
     "@tool/apng-maker": "workspace:*",
     "@tool/apng-to-animated-webp-converter": "workspace:*",
     "@tool/apng-to-gif-converter": "workspace:*",

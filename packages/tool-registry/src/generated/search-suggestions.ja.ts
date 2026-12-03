@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "APNG圧縮・LINEアニメーションスタンプの規格チェック",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "APNG 作成ツール",
     slug: "apng-maker",
   },

@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "דחיסת APNG ובדיקת סטיקרים ל־LINE",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "יוצר APNG",
     slug: "apng-maker",
   },

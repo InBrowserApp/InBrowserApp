@@ -3512,6 +3512,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "apng-compressor",
+    category: "image",
+    icon: "minimize-2",
+    tags: [
+      "apng",
+      "animated png",
+      "compress",
+      "lossless",
+      "line",
+      "animated sticker",
+    ],
+    locales: {
+      ar: {
+        name: "ضغط APNG وفحص ملصقات LINE",
+        description:
+          "اضغط ملفات PNG المتحركة مع الحفاظ على الشفافية. عاين ملف APNG وافحص حجمه وأبعاده وعدد إطاراته ومدة تشغيله وفق مواصفات ملصقات LINE المتحركة.",
+      },
+      de: {
+        name: "APNG-Kompressor und Prüfung für LINE-Sticker",
+        description:
+          "Komprimiere animierte PNGs ohne Verlust der Transparenz. Sieh dir die Vorschau an und prüfe Dateigröße, Abmessungen, Bildanzahl und Dauer für animierte LINE-Sticker.",
+      },
+      en: {
+        name: "APNG Compressor & LINE Sticker Checker",
+        description:
+          "Compress animated PNG files without losing transparency. Preview your APNG and check the file size, dimensions, frame count, and timing for LINE animated stickers.",
+      },
+      es: {
+        name: "Compresor APNG y verificador de stickers de LINE",
+        description:
+          "Comprime archivos PNG animados sin perder transparencia. Previsualiza tu APNG y comprueba su tamaño de archivo, dimensiones, fotogramas y duración para los stickers animados de LINE.",
+      },
+      fr: {
+        name: "Compresseur APNG et vérification des stickers LINE",
+        description:
+          "Compressez vos PNG animés sans perdre la transparence. Prévisualisez votre APNG et vérifiez son poids, ses dimensions, son nombre d’images et sa durée pour les stickers animés LINE.",
+      },
+      he: {
+        name: "דחיסת APNG ובדיקת סטיקרים ל־LINE",
+        description:
+          "דחסו קובצי PNG מונפשים תוך שמירה על השקיפות. הציגו תצוגה מקדימה ובדקו את גודל הקובץ, המידות, מספר הפריימים וזמני הנגינה לפי דרישות הסטיקרים המונפשים של LINE.",
+      },
+      hi: {
+        name: "APNG कंप्रेसर और LINE स्टिकर की जाँच",
+        description:
+          "पारदर्शिता बनाए रखते हुए ऐनिमेटेड PNG फ़ाइलें कंप्रेस करें। APNG का प्रीव्यू देखें और LINE के ऐनिमेटेड स्टिकर के लिए फ़ाइल का साइज़, चित्र के आयाम, फ़्रेम और समय जाँचें।",
+      },
+      id: {
+        name: "Kompres APNG dan Cek Stiker Animasi LINE",
+        description:
+          "Kompres PNG animasi tanpa mengurangi transparansi. Lihat pratinjau APNG dan periksa ukuran file, dimensi, jumlah frame, serta durasi sesuai ketentuan stiker animasi LINE.",
+      },
+      it: {
+        name: "Compressore APNG e verifica degli sticker LINE",
+        description:
+          "Comprimi i PNG animati mantenendo la trasparenza. Visualizza l’anteprima e verifica il peso del file, le dimensioni, i fotogrammi e la durata per gli sticker animati LINE.",
+      },
+      ja: {
+        name: "APNG圧縮・LINEアニメーションスタンプの規格チェック",
+        description:
+          "透過を保ったままAPNGを圧縮。アニメーションをプレビューし、LINEアニメーションスタンプ向けにファイルサイズ、画像サイズ、フレーム数、再生時間を確認できます。",
+      },
+      ko: {
+        name: "APNG 압축 및 LINE 애니메이션 스티커 규격 확인",
+        description:
+          "투명도를 유지하면서 APNG를 압축하세요. 애니메이션을 미리 보고 LINE 애니메이션 스티커의 파일 크기, 이미지 크기, 프레임 수와 재생 시간을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemampat APNG dan Semakan Pelekat Animasi LINE",
+        description:
+          "Mampatkan PNG beranimasi sambil mengekalkan ketelusan. Pratonton APNG dan semak saiz fail, dimensi, bilangan bingkai serta tempoh main balik mengikut spesifikasi pelekat animasi LINE.",
+      },
+      nl: {
+        name: "APNG-compressor en controle voor LINE-stickers",
+        description:
+          "Comprimeer geanimeerde PNG-bestanden met behoud van transparantie. Bekijk je APNG en controleer de bestandsgrootte, afmetingen, frames en afspeelduur voor geanimeerde LINE-stickers.",
+      },
+      no: {
+        name: "Komprimer APNG og sjekk LINE-klistremerker",
+        description:
+          "Komprimer animerte PNG-filer og behold gjennomsiktigheten. Forhåndsvis animasjonen og sjekk filstørrelse, bildemål, antall bilderuter og avspillingstid for animerte LINE-klistremerker.",
+      },
+      pl: {
+        name: "Kompresja APNG i sprawdzanie naklejek LINE",
+        description:
+          "Kompresuj animowane pliki PNG z zachowaniem przezroczystości. Obejrzyj animację i sprawdź rozmiar pliku, wymiary, liczbę klatek i czas odtwarzania pod kątem wymagań LINE.",
+      },
+      pt: {
+        name: "Compressor de APNG e verificador de figurinhas do LINE",
+        description:
+          "Comprima PNGs animados sem perder a transparência. Veja a prévia do APNG e confira o tamanho do arquivo, as dimensões, os quadros e a duração para figurinhas animadas do LINE.",
+      },
+      ru: {
+        name: "Сжатие APNG и проверка стикеров LINE",
+        description:
+          "Сжимайте анимированные PNG без потери прозрачности. Просматривайте APNG и проверяйте размер файла, размеры изображения, число кадров и длительность для анимированных стикеров LINE.",
+      },
+      sv: {
+        name: "Komprimera APNG och kontrollera LINE-stickers",
+        description:
+          "Komprimera animerade PNG-filer med bibehållen genomskinlighet. Förhandsvisa din APNG och kontrollera filstorlek, mått, antal bildrutor och uppspelningstid för animerade LINE-stickers.",
+      },
+      th: {
+        name: "บีบอัด APNG และตรวจสเปกสติกเกอร์ LINE",
+        description:
+          "บีบอัด PNG แบบเคลื่อนไหวโดยคงความโปร่งใสไว้ ดูตัวอย่าง APNG และตรวจขนาดไฟล์ ขนาดภาพ จำนวนเฟรม และเวลาเล่นตามข้อกำหนดของสติกเกอร์แอนิเมชัน LINE",
+      },
+      tr: {
+        name: "APNG Sıkıştırma ve LINE Çıkartma Kontrolü",
+        description:
+          "Şeffaflığı koruyarak animasyonlu PNG dosyalarını sıkıştırın. APNG dosyanızı önizleyin ve LINE animasyonlu çıkartmaları için dosya boyutunu, ölçüleri, kare sayısını ve süreyi kontrol edin.",
+      },
+      vi: {
+        name: "Nén APNG và kiểm tra sticker động LINE",
+        description:
+          "Nén ảnh PNG động và giữ nguyên độ trong suốt. Xem trước APNG và kiểm tra dung lượng, kích thước, số khung hình và thời gian phát theo quy cách sticker động LINE.",
+      },
+      "zh-CN": {
+        name: "APNG 压缩与 LINE 动态贴图检查",
+        description:
+          "无损压缩动态 PNG，保留透明背景。预览 APNG 动画，并检查文件大小、尺寸、帧数和播放时间是否符合 LINE 动态贴图规格。",
+      },
+      "zh-TW": {
+        name: "APNG 壓縮與 LINE 動態貼圖檢查",
+        description:
+          "無損壓縮動態 PNG，保留透明背景。預覽 APNG 動畫，並檢查檔案大小、圖片尺寸、影格數和播放時間是否符合 LINE 動態貼圖規格。",
+      },
+    },
+  },
+  {
     slug: "apng-maker",
     category: "image",
     icon: "film",

@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "APNG 압축 및 LINE 애니메이션 스티커 규격 확인",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "APNG 만들기",
     slug: "apng-maker",
   },

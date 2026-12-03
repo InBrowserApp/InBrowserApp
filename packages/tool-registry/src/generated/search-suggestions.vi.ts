@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Nén APNG và kiểm tra sticker động LINE",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "Trình tạo APNG",
     slug: "apng-maker",
   },

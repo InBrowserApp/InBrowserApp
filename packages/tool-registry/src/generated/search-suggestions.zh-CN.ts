@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "APNG 压缩与 LINE 动态贴图检查",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "APNG 制作器",
     slug: "apng-maker",
   },

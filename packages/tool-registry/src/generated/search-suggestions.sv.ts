@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Komprimera APNG och kontrollera LINE-stickers",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "APNG-skapare",
     slug: "apng-maker",
   },
