@@ -25,8 +25,9 @@ export default function EmbroideryViewer({
 }) {
   const [opened, setOpened] = useState<OpenedDesign>()
   const [selected, setSelected] = useState<number | null>(null)
-  const [reading, setReading] = useState(false)
-  const [error, setError] = useState(false)
+  const [openStatus, setOpenStatus] = useState<"idle" | "reading" | "error">(
+    "idle"
+  )
   const [exportError, setExportError] = useState(false)
   const request = useRef(0)
   const canvas = useRef<HTMLCanvasElement>(null)
@@ -46,18 +47,16 @@ export default function EmbroideryViewer({
     sample = false
   ) {
     const id = ++request.current
-    setReading(true)
-    setError(false)
+    setOpenStatus("reading")
     setExportError(false)
     try {
       const buffer = await read()
       if (id !== request.current) return
       setOpened({ name, design: readEmbroidery(buffer), sample })
       setSelected(null)
+      setOpenStatus("idle")
     } catch {
-      if (id === request.current) setError(true)
-    } finally {
-      if (id === request.current) setReading(false)
+      if (id === request.current) setOpenStatus("error")
     }
   }
 
@@ -71,9 +70,14 @@ export default function EmbroideryViewer({
   const size = design
     ? `${numbers.format(design.bounds.width / 10)} × ${measurements.format(design.bounds.height / 10)}`
     : ""
+  const count = design ? numbers.format(design.stitches) : ""
   const note = design?.threads.some(({ color }) => !color)
     ? messages.illustrativeColors
     : ""
+
+  function formatThreadStep(index: number) {
+    return messages.threadStep.replace("{number}", numbers.format(index + 1))
+  }
 
   async function save({ name, design }: OpenedDesign) {
     setExportError(false)
@@ -82,9 +86,9 @@ export default function EmbroideryViewer({
         design,
         name,
         size,
-        count: numbers.format(design.stitches),
+        count,
         note,
-        formatIndex: (index) => numbers.format(index),
+        formatThreadStep,
         messages,
       })
       if (!png) throw new Error("Could not encode PNG")
@@ -121,12 +125,12 @@ export default function EmbroideryViewer({
             ),
         }}
       />
-      {reading && (
+      {openStatus === "reading" && (
         <p role="status" className="text-sm text-muted-foreground">
           {messages.reading}
         </p>
       )}
-      {error && (
+      {openStatus === "error" && (
         <p role="alert" className="text-sm text-destructive">
           {messages.invalidFile}
         </p>
@@ -154,6 +158,22 @@ export default function EmbroideryViewer({
                   {messages.download}
                 </Button>
               </div>
+              <dl className="flex flex-wrap gap-x-8 gap-y-2">
+                <div>
+                  <dt className="text-sm text-muted-foreground">
+                    {messages.dimensions}
+                  </dt>
+                  <dd className="font-semibold tabular-nums">
+                    <bdi dir="ltr">{size}</bdi>
+                  </dd>
+                </div>
+                <div>
+                  <dt className="text-sm text-muted-foreground">
+                    {messages.stitches}
+                  </dt>
+                  <dd className="font-semibold tabular-nums">{count}</dd>
+                </div>
+              </dl>
               <canvas
                 ref={canvas}
                 width={1100}
@@ -162,24 +182,6 @@ export default function EmbroideryViewer({
                 aria-label={messages.preview}
                 className="block h-auto w-full rounded-md border bg-muted"
               />
-              <dl className="flex flex-wrap gap-x-8 gap-y-2">
-                <div>
-                  <dt className="text-sm text-muted-foreground">
-                    {messages.dimensions}
-                  </dt>
-                  <dd className="font-semibold tabular-nums">
-                    <bdi>{size}</bdi>
-                  </dd>
-                </div>
-                <div>
-                  <dt className="text-sm text-muted-foreground">
-                    {messages.stitches}
-                  </dt>
-                  <dd className="font-semibold tabular-nums">
-                    {numbers.format(design.stitches)}
-                  </dd>
-                </div>
-              </dl>
               {exportError && (
                 <p role="alert" className="text-sm text-destructive">
                   {messages.exportFailed}
@@ -216,10 +218,7 @@ export default function EmbroideryViewer({
                         style={{ backgroundColor: swatch(color, index) }}
                       />
                       <span className="min-w-0 flex-1 text-start wrap-anywhere">
-                        {messages.threadStep.replace(
-                          "{number}",
-                          numbers.format(index + 1)
-                        )}
+                        {formatThreadStep(index)}
                       </span>
                       <bdi className="font-mono text-xs text-muted-foreground">
                         {color?.toUpperCase() ?? "—"}

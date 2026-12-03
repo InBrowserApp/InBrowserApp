@@ -72,6 +72,28 @@ describe("readEmbroidery", () => {
     expect(result.stitches).toBe(3452)
   })
 
+  it("omits stops with no sewn paths while preserving subsequent thread colors", () => {
+    const data = dst(
+      [0, 0, 3],
+      [0, 0, 0xc3],
+      [0, 0, 0xc3],
+      [1, 0, 3],
+      [0, 0, 0xf3]
+    )
+    new Uint8Array(data).set(
+      new TextEncoder().encode(
+        "TC:#112233,First,1\rTC:#445566,Pause,2\rTC:#778899,Next,3\r"
+      ),
+      8
+    )
+    const result = readEmbroidery(data)
+    expect(result.threads.map(({ color }) => color)).toEqual([
+      "#112233",
+      "#778899",
+    ])
+    expect(result.stitches).toBe(2)
+  })
+
   it("rejects unknown files and truncated stitch records", () => {
     expect(() => readEmbroidery(new Uint8Array([1, 2, 3]).buffer)).toThrow(
       "Unsupported embroidery format"

@@ -67,7 +67,7 @@ function getDesign(
 
   if (!stitches) throw new Error("No stitches")
   return {
-    threads,
+    threads: threads.filter(({ paths }) => paths.length > 0),
     stitches,
     bounds: { left, top, width: right - left, height: bottom - top },
   }

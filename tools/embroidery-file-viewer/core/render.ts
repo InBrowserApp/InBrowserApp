@@ -44,16 +44,20 @@ export function drawStitches(
 
   design.threads.forEach(({ color, paths }, index) => {
     if (selected !== null && index !== selected) return
-    context.strokeStyle = swatch(color, index)
+    context.fillStyle = context.strokeStyle = swatch(color, index)
     for (const path of paths) {
       const [x, y] = path[0]!
       context.beginPath()
+      if (path.every(([pointX, pointY]) => pointX === x && pointY === y)) {
+        context.arc(x, y, context.lineWidth / 2, 0, 2 * Math.PI)
+        context.fill()
+        continue
+      }
       context.moveTo(x, y)
       for (let pointIndex = 1; pointIndex < path.length; pointIndex++) {
         const [pointX, pointY] = path[pointIndex]!
         context.lineTo(pointX, pointY)
       }
-      if (path.length === 1) context.lineTo(x, y)
       context.stroke()
     }
   })
@@ -66,7 +70,7 @@ type Confirmation = {
   size: string
   count: string
   note: string
-  formatIndex: (index: number) => string
+  formatThreadStep: (index: number) => string
   messages: typeof englishMessages
 }
 
@@ -76,7 +80,7 @@ export function confirmationPng({
   size,
   count,
   note,
-  formatIndex,
+  formatThreadStep,
   messages,
 }: Confirmation) {
   const width = 1200
@@ -106,7 +110,7 @@ export function confirmationPng({
   context.fillText(name, textEdge, 110, contentWidth)
   context.font = "22px system-ui, sans-serif"
   context.fillText(
-    `${messages.dimensions}  ${size}     ·     ${messages.stitches}  ${count}`,
+    `${messages.dimensions}  \u2066${size}\u2069     ·     ${messages.stitches}  ${count}`,
     textEdge,
     150,
     contentWidth
@@ -120,8 +124,8 @@ export function confirmationPng({
   context.fillStyle = "#1c2028"
   context.font = "bold 27px system-ui, sans-serif"
   context.fillText(messages.threadOrder, textEdge, chartTop - 24, contentWidth)
+  const columnWidth = contentWidth / chartColumns
   design.threads.forEach(({ color }, index) => {
-    const columnWidth = contentWidth / chartColumns
     const column = rtl
       ? chartColumns - 1 - (index % chartColumns)
       : index % chartColumns
@@ -135,12 +139,8 @@ export function confirmationPng({
     context.fillStyle = "#1c2028"
     context.font = "20px system-ui, sans-serif"
     const labelX = rtl ? swatchX - 12 : swatchX + 42
-    const label = messages.threadStep.replace(
-      "{number}",
-      formatIndex(index + 1)
-    )
     context.fillText(
-      `${label}  ${color?.toUpperCase() ?? "—"}`,
+      `${formatThreadStep(index)}  ${color?.toUpperCase() ?? "—"}`,
       labelX,
       y + 23,
       columnWidth - 55
