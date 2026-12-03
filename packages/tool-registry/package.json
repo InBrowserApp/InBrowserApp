@@ -227,6 +227,7 @@
     "@tool/epub-validator": "workspace:*",
     "@tool/equation-editor": "workspace:*",
     "@tool/er-diagram-editor": "workspace:*",
+    "@tool/error-bar-graph-maker": "workspace:*",
     "@tool/eu-vat-number-validator": "workspace:*",
     "@tool/excel-to-ofx-converter": "workspace:*",
     "@tool/exif-viewer": "workspace:*",

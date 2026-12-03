@@ -1,0 +1,4 @@
+{
+  "name": "Générateur de graphiques à barres d’erreur",
+  "description": "Tracez un graphique à barres d’erreur à partir d’un CSV ou de mesures collées. Affichez les moyennes avec l’écart-type, l’erreur standard ou vos propres incertitudes, nommez les axes et exportez en PNG ou SVG."
+}

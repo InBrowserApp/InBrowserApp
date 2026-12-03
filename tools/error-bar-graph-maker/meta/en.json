@@ -1,0 +1,4 @@
+{
+  "name": "Error Bar Graph Maker",
+  "description": "Create an error bar graph from CSV or pasted measurements. Plot means with SD, SEM, or your own error values, label the axes, and export PNG or SVG."
+}

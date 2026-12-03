@@ -1,0 +1,4 @@
+{
+  "name": "Pembuat Grafik dengan Batang Galat",
+  "description": "Buat grafik dengan batang galat dari CSV atau data pengukuran yang ditempel. Tampilkan rata-rata dengan SD, SEM, atau nilai galat sendiri, beri label sumbu, lalu ekspor sebagai PNG atau SVG."
+}

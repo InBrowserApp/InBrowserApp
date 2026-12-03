@@ -1,0 +1,4 @@
+{
+  "name": "Hata Çubuklu Grafik Oluşturucu",
+  "description": "CSV dosyasından veya yapıştırdığınız ölçümlerden hata çubuklu grafik oluşturun. Ortalamaları SD, SEM ya da kendi hata değerlerinizle çizin, eksenleri etiketleyin ve grafiği PNG veya SVG olarak indirin."
+}

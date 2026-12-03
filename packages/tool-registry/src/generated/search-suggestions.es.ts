@@ -1103,6 +1103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "er-diagram-editor",
   },
   {
+    category: "science",
+    name: "Creador de gráficos con barras de error",
+    slug: "error-bar-graph-maker",
+  },
+  {
     category: "finance",
     name: "Validador de números de IVA de la UE",
     slug: "eu-vat-number-validator",

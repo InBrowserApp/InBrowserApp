@@ -1103,6 +1103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "er-diagram-editor",
   },
   {
+    category: "science",
+    name: "เครื่องมือสร้างกราฟพร้อมแถบความคลาดเคลื่อน",
+    slug: "error-bar-graph-maker",
+  },
+  {
     category: "finance",
     name: "ตัวตรวจสอบหมายเลข VAT ของสหภาพยุโรป",
     slug: "eu-vat-number-validator",

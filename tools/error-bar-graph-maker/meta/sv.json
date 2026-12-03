@@ -1,0 +1,4 @@
+{
+  "name": "Skapa diagram med felstaplar",
+  "description": "Skapa ett diagram med felstaplar från CSV eller inklistrade mätvärden. Visa medelvärden med SD, SEM eller egna felvärden, märk axlarna och exportera som PNG eller SVG."
+}

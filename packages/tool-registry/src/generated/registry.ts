@@ -28958,6 +28958,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "error-bar-graph-maker",
+    category: "science",
+    secondaryCategories: ["math", "diagram"],
+    icon: "chart-spline",
+    tags: [
+      "error bar graph",
+      "measurement data",
+      "standard deviation",
+      "standard error",
+      "asymmetric error bars",
+      "CSV chart",
+    ],
+    locales: {
+      ar: {
+        name: "أداة رسم البيانات بأشرطة الخطأ",
+        description:
+          "افتح ملف CSV أو الصق قياساتك لرسمها بأشرطة الخطأ. اعرض المتوسطات مع SD أو SEM أو هوامش الخطأ التي تحددها، وسمِّ المحاور، ثم صدّر الرسم بصيغة PNG أو SVG.",
+      },
+      de: {
+        name: "Diagramm mit Fehlerbalken erstellen",
+        description:
+          "Erstelle ein Diagramm mit Fehlerbalken aus CSV-Dateien oder eingefügten Messdaten. Zeichne Mittelwerte mit SD, SEM oder eigenen Fehlerangaben, beschrifte die Achsen und exportiere die Grafik als PNG oder SVG.",
+      },
+      en: {
+        name: "Error Bar Graph Maker",
+        description:
+          "Create an error bar graph from CSV or pasted measurements. Plot means with SD, SEM, or your own error values, label the axes, and export PNG or SVG.",
+      },
+      es: {
+        name: "Creador de gráficos con barras de error",
+        description:
+          "Importa un CSV o pega tus mediciones para crear un gráfico con barras de error. Usa SD, SEM o tus propios márgenes de error, etiqueta los ejes y exporta en PNG o SVG.",
+      },
+      fr: {
+        name: "Générateur de graphiques à barres d’erreur",
+        description:
+          "Tracez un graphique à barres d’erreur à partir d’un CSV ou de mesures collées. Affichez les moyennes avec l’écart-type, l’erreur standard ou vos propres incertitudes, nommez les axes et exportez en PNG ou SVG.",
+      },
+      he: {
+        name: "יצירת גרף עם פסי שגיאה",
+        description:
+          "צרו גרף עם פסי שגיאה מקובץ CSV או ממדידות שהדבקתם. הציגו ממוצעים עם SD, עם SEM או עם ערכי שגיאה משלכם, תנו שמות לצירים וייצאו בפורמט PNG או SVG.",
+      },
+      hi: {
+        name: "एरर बार ग्राफ़ मेकर",
+        description:
+          "CSV फ़ाइल या पेस्ट किए गए माप से एरर बार वाला ग्राफ़ बनाएँ। माध्य के साथ SD, SEM या अपने त्रुटि मान दिखाएँ, अक्षों को नाम दें और PNG या SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Grafik dengan Batang Galat",
+        description:
+          "Buat grafik dengan batang galat dari CSV atau data pengukuran yang ditempel. Tampilkan rata-rata dengan SD, SEM, atau nilai galat sendiri, beri label sumbu, lalu ekspor sebagai PNG atau SVG.",
+      },
+      it: {
+        name: "Generatore di grafici con barre di errore",
+        description:
+          "Crea un grafico con barre di errore da un CSV o da misurazioni incollate. Mostra le medie con SD, SEM o errori personalizzati, etichetta gli assi ed esporta in PNG o SVG.",
+      },
+      ja: {
+        name: "エラーバー付きグラフ作成ツール",
+        description:
+          "CSVまたは貼り付けた測定データからエラーバー付きグラフを作成します。平均値に標準偏差（SD）、標準誤差（SEM）、または指定した誤差幅を表示し、軸ラベルを付けてPNGやSVGに書き出せます。",
+      },
+      ko: {
+        name: "오차 막대 그래프 만들기",
+        description:
+          "CSV 또는 붙여 넣은 측정값으로 오차 막대 그래프를 만드세요. 평균과 표준편차, 표준오차 또는 직접 입력한 오차를 표시하고 축 이름을 지정한 뒤 PNG나 SVG로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Graf dengan Bar Ralat",
+        description:
+          "Bina graf dengan bar ralat daripada fail CSV atau data ukuran yang ditampal. Plot min dengan SD, SEM atau nilai ralat pilihan anda, labelkan paksi dan eksport sebagai PNG atau SVG.",
+      },
+      nl: {
+        name: "Foutbalkgrafiek maken",
+        description:
+          "Maak een grafiek met foutbalken op basis van CSV of geplakte meetwaarden. Toon gemiddelden met SD, SEM of eigen foutwaarden, benoem de assen en exporteer als PNG of SVG.",
+      },
+      no: {
+        name: "Lag graf med feilstolper",
+        description:
+          "Lag en graf med feilstolper fra CSV eller innlimte måleverdier. Vis gjennomsnitt med SD, SEM eller egne feilverdier, merk aksene og eksporter som PNG eller SVG.",
+      },
+      pl: {
+        name: "Kreator wykresów ze słupkami błędów",
+        description:
+          "Utwórz wykres ze słupkami błędów z pliku CSV lub wklejonych pomiarów. Pokaż średnie z SD, SEM lub własnymi wartościami błędów, opisz osie i wyeksportuj wykres jako PNG lub SVG.",
+      },
+      pt: {
+        name: "Criador de gráfico com barras de erro",
+        description:
+          "Crie um gráfico com barras de erro a partir de CSV ou medidas coladas. Mostre médias com desvio padrão, erro padrão ou valores de erro próprios, identifique os eixos e exporte em PNG ou SVG.",
+      },
+      ru: {
+        name: "Построение графиков с планками погрешностей",
+        description:
+          "Постройте график с планками погрешностей из CSV или вставленных измерений. Отобразите средние с SD, SEM или своими погрешностями, подпишите оси и скачайте PNG или SVG.",
+      },
+      sv: {
+        name: "Skapa diagram med felstaplar",
+        description:
+          "Skapa ett diagram med felstaplar från CSV eller inklistrade mätvärden. Visa medelvärden med SD, SEM eller egna felvärden, märk axlarna och exportera som PNG eller SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างกราฟพร้อมแถบความคลาดเคลื่อน",
+        description:
+          "เปิดไฟล์ CSV หรือวางข้อมูลการวัดเพื่อสร้างกราฟพร้อมแถบความคลาดเคลื่อน แสดงค่าเฉลี่ยพร้อม SD, SEM หรือค่าคลาดเคลื่อนที่กำหนดเอง ใส่ชื่อแกนแล้วส่งออกเป็น PNG หรือ SVG",
+      },
+      tr: {
+        name: "Hata Çubuklu Grafik Oluşturucu",
+        description:
+          "CSV dosyasından veya yapıştırdığınız ölçümlerden hata çubuklu grafik oluşturun. Ortalamaları SD, SEM ya da kendi hata değerlerinizle çizin, eksenleri etiketleyin ve grafiği PNG veya SVG olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ vẽ biểu đồ có thanh sai số",
+        description:
+          "Vẽ biểu đồ có thanh sai số từ tệp CSV hoặc dữ liệu đo đã dán. Hiển thị giá trị trung bình với SD, SEM hoặc sai số tự nhập, đặt nhãn trục và xuất PNG hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "误差线图制作工具",
+        description:
+          "根据 CSV 或粘贴的测量值制作误差线图（误差棒图）。绘制均值及标准差、标准误或自定义误差，设置坐标轴标签并导出 PNG 或 SVG。",
+      },
+      "zh-TW": {
+        name: "誤差線繪圖工具",
+        description:
+          "匯入 CSV 或貼上測量資料，繪製帶有樣本標準差、平均數標準誤或自訂誤差值的圖表。標註座標軸後，可匯出 PNG 或 SVG。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "standard-deviation-percentile-calculator",
+      "plot-digitizer",
+      "csv-editor",
+    ],
+  },
+  {
     slug: "eu-vat-number-validator",
     category: "finance",
     icon: "file-text",
@@ -131168,6 +131305,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "mermaid-previewer",
       "graphql-schema-explorer",
       "sqlite-viewer",
+    ],
+  },
+  "error-bar-graph-maker": {
+    slug: "error-bar-graph-maker",
+    category: "science",
+    secondaryCategories: ["math", "diagram"],
+    icon: "chart-spline",
+    tags: [
+      "error bar graph",
+      "measurement data",
+      "standard deviation",
+      "standard error",
+      "asymmetric error bars",
+      "CSV chart",
+    ],
+    locales: {
+      ar: {
+        name: "أداة رسم البيانات بأشرطة الخطأ",
+        description:
+          "افتح ملف CSV أو الصق قياساتك لرسمها بأشرطة الخطأ. اعرض المتوسطات مع SD أو SEM أو هوامش الخطأ التي تحددها، وسمِّ المحاور، ثم صدّر الرسم بصيغة PNG أو SVG.",
+      },
+      de: {
+        name: "Diagramm mit Fehlerbalken erstellen",
+        description:
+          "Erstelle ein Diagramm mit Fehlerbalken aus CSV-Dateien oder eingefügten Messdaten. Zeichne Mittelwerte mit SD, SEM oder eigenen Fehlerangaben, beschrifte die Achsen und exportiere die Grafik als PNG oder SVG.",
+      },
+      en: {
+        name: "Error Bar Graph Maker",
+        description:
+          "Create an error bar graph from CSV or pasted measurements. Plot means with SD, SEM, or your own error values, label the axes, and export PNG or SVG.",
+      },
+      es: {
+        name: "Creador de gráficos con barras de error",
+        description:
+          "Importa un CSV o pega tus mediciones para crear un gráfico con barras de error. Usa SD, SEM o tus propios márgenes de error, etiqueta los ejes y exporta en PNG o SVG.",
+      },
+      fr: {
+        name: "Générateur de graphiques à barres d’erreur",
+        description:
+          "Tracez un graphique à barres d’erreur à partir d’un CSV ou de mesures collées. Affichez les moyennes avec l’écart-type, l’erreur standard ou vos propres incertitudes, nommez les axes et exportez en PNG ou SVG.",
+      },
+      he: {
+        name: "יצירת גרף עם פסי שגיאה",
+        description:
+          "צרו גרף עם פסי שגיאה מקובץ CSV או ממדידות שהדבקתם. הציגו ממוצעים עם SD, עם SEM או עם ערכי שגיאה משלכם, תנו שמות לצירים וייצאו בפורמט PNG או SVG.",
+      },
+      hi: {
+        name: "एरर बार ग्राफ़ मेकर",
+        description:
+          "CSV फ़ाइल या पेस्ट किए गए माप से एरर बार वाला ग्राफ़ बनाएँ। माध्य के साथ SD, SEM या अपने त्रुटि मान दिखाएँ, अक्षों को नाम दें और PNG या SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Grafik dengan Batang Galat",
+        description:
+          "Buat grafik dengan batang galat dari CSV atau data pengukuran yang ditempel. Tampilkan rata-rata dengan SD, SEM, atau nilai galat sendiri, beri label sumbu, lalu ekspor sebagai PNG atau SVG.",
+      },
+      it: {
+        name: "Generatore di grafici con barre di errore",
+        description:
+          "Crea un grafico con barre di errore da un CSV o da misurazioni incollate. Mostra le medie con SD, SEM o errori personalizzati, etichetta gli assi ed esporta in PNG o SVG.",
+      },
+      ja: {
+        name: "エラーバー付きグラフ作成ツール",
+        description:
+          "CSVまたは貼り付けた測定データからエラーバー付きグラフを作成します。平均値に標準偏差（SD）、標準誤差（SEM）、または指定した誤差幅を表示し、軸ラベルを付けてPNGやSVGに書き出せます。",
+      },
+      ko: {
+        name: "오차 막대 그래프 만들기",
+        description:
+          "CSV 또는 붙여 넣은 측정값으로 오차 막대 그래프를 만드세요. 평균과 표준편차, 표준오차 또는 직접 입력한 오차를 표시하고 축 이름을 지정한 뒤 PNG나 SVG로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Graf dengan Bar Ralat",
+        description:
+          "Bina graf dengan bar ralat daripada fail CSV atau data ukuran yang ditampal. Plot min dengan SD, SEM atau nilai ralat pilihan anda, labelkan paksi dan eksport sebagai PNG atau SVG.",
+      },
+      nl: {
+        name: "Foutbalkgrafiek maken",
+        description:
+          "Maak een grafiek met foutbalken op basis van CSV of geplakte meetwaarden. Toon gemiddelden met SD, SEM of eigen foutwaarden, benoem de assen en exporteer als PNG of SVG.",
+      },
+      no: {
+        name: "Lag graf med feilstolper",
+        description:
+          "Lag en graf med feilstolper fra CSV eller innlimte måleverdier. Vis gjennomsnitt med SD, SEM eller egne feilverdier, merk aksene og eksporter som PNG eller SVG.",
+      },
+      pl: {
+        name: "Kreator wykresów ze słupkami błędów",
+        description:
+          "Utwórz wykres ze słupkami błędów z pliku CSV lub wklejonych pomiarów. Pokaż średnie z SD, SEM lub własnymi wartościami błędów, opisz osie i wyeksportuj wykres jako PNG lub SVG.",
+      },
+      pt: {
+        name: "Criador de gráfico com barras de erro",
+        description:
+          "Crie um gráfico com barras de erro a partir de CSV ou medidas coladas. Mostre médias com desvio padrão, erro padrão ou valores de erro próprios, identifique os eixos e exporte em PNG ou SVG.",
+      },
+      ru: {
+        name: "Построение графиков с планками погрешностей",
+        description:
+          "Постройте график с планками погрешностей из CSV или вставленных измерений. Отобразите средние с SD, SEM или своими погрешностями, подпишите оси и скачайте PNG или SVG.",
+      },
+      sv: {
+        name: "Skapa diagram med felstaplar",
+        description:
+          "Skapa ett diagram med felstaplar från CSV eller inklistrade mätvärden. Visa medelvärden med SD, SEM eller egna felvärden, märk axlarna och exportera som PNG eller SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างกราฟพร้อมแถบความคลาดเคลื่อน",
+        description:
+          "เปิดไฟล์ CSV หรือวางข้อมูลการวัดเพื่อสร้างกราฟพร้อมแถบความคลาดเคลื่อน แสดงค่าเฉลี่ยพร้อม SD, SEM หรือค่าคลาดเคลื่อนที่กำหนดเอง ใส่ชื่อแกนแล้วส่งออกเป็น PNG หรือ SVG",
+      },
+      tr: {
+        name: "Hata Çubuklu Grafik Oluşturucu",
+        description:
+          "CSV dosyasından veya yapıştırdığınız ölçümlerden hata çubuklu grafik oluşturun. Ortalamaları SD, SEM ya da kendi hata değerlerinizle çizin, eksenleri etiketleyin ve grafiği PNG veya SVG olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ vẽ biểu đồ có thanh sai số",
+        description:
+          "Vẽ biểu đồ có thanh sai số từ tệp CSV hoặc dữ liệu đo đã dán. Hiển thị giá trị trung bình với SD, SEM hoặc sai số tự nhập, đặt nhãn trục và xuất PNG hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "误差线图制作工具",
+        description:
+          "根据 CSV 或粘贴的测量值制作误差线图（误差棒图）。绘制均值及标准差、标准误或自定义误差，设置坐标轴标签并导出 PNG 或 SVG。",
+      },
+      "zh-TW": {
+        name: "誤差線繪圖工具",
+        description:
+          "匯入 CSV 或貼上測量資料，繪製帶有樣本標準差、平均數標準誤或自訂誤差值的圖表。標註座標軸後，可匯出 PNG 或 SVG。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "standard-deviation-percentile-calculator",
+      "plot-digitizer",
+      "csv-editor",
     ],
   },
   "eu-vat-number-validator": {

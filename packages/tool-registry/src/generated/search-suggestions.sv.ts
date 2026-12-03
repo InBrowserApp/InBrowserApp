@@ -1103,6 +1103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "er-diagram-editor",
   },
   {
+    category: "science",
+    name: "Skapa diagram med felstaplar",
+    slug: "error-bar-graph-maker",
+  },
+  {
     category: "finance",
     name: "EU-momsnummervalidator",
     slug: "eu-vat-number-validator",

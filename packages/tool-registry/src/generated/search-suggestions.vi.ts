@@ -1103,6 +1103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "er-diagram-editor",
   },
   {
+    category: "science",
+    name: "Công cụ vẽ biểu đồ có thanh sai số",
+    slug: "error-bar-graph-maker",
+  },
+  {
     category: "finance",
     name: "Trình xác thực mã số thuế VAT EU",
     slug: "eu-vat-number-validator",

@@ -285,6 +285,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "epub-validator": () => import("@tool/epub-validator/page"),
   "equation-editor": () => import("@tool/equation-editor/page"),
   "er-diagram-editor": () => import("@tool/er-diagram-editor/page"),
+  "error-bar-graph-maker": () => import("@tool/error-bar-graph-maker/page"),
   "eu-vat-number-validator": () => import("@tool/eu-vat-number-validator/page"),
   "excel-to-ofx-converter": () => import("@tool/excel-to-ofx-converter/page"),
   "exif-viewer": () => import("@tool/exif-viewer/page"),

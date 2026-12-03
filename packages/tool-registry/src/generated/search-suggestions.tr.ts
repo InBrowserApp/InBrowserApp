@@ -1103,6 +1103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "er-diagram-editor",
   },
   {
+    category: "science",
+    name: "Hata Çubuklu Grafik Oluşturucu",
+    slug: "error-bar-graph-maker",
+  },
+  {
     category: "finance",
     name: "AB KDV Numarası Doğrulayıcı",
     slug: "eu-vat-number-validator",

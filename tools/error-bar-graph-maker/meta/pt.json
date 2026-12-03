@@ -1,0 +1,4 @@
+{
+  "name": "Criador de gráfico com barras de erro",
+  "description": "Crie um gráfico com barras de erro a partir de CSV ou medidas coladas. Mostre médias com desvio padrão, erro padrão ou valores de erro próprios, identifique os eixos e exporte em PNG ou SVG."
+}

@@ -1103,6 +1103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "er-diagram-editor",
   },
   {
+    category: "science",
+    name: "Pembuat Grafik dengan Batang Galat",
+    slug: "error-bar-graph-maker",
+  },
+  {
     category: "finance",
     name: "Validator Nomor PPN Uni Eropa",
     slug: "eu-vat-number-validator",

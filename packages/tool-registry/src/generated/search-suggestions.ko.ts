@@ -1103,6 +1103,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "er-diagram-editor",
   },
   {
+    category: "science",
+    name: "오차 막대 그래프 만들기",
+    slug: "error-bar-graph-maker",
+  },
+  {
     category: "finance",
     name: "EU 부가가치세 번호 검증기",
     slug: "eu-vat-number-validator",
