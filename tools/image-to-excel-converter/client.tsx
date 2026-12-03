@@ -118,6 +118,8 @@ export default function Client({
             />
             <Button
               type="button"
+              variant={rows.length ? "outline" : "default"}
+              className="max-sm:min-h-10"
               disabled={busy}
               onClick={() => void recognize(image)}
             >
