@@ -53,30 +53,31 @@ export function calibrate(
 ): Calibration {
   const [x1, x2, y1, y2] = ticks.map((tick) => anchors[tick].pixel)
   if (!x1 || !x2 || !y1 || !y2) return { status: "incomplete" }
-  const [a, b, c, d] = ticks.map((tick) =>
-    parseTick(anchors[tick].value, language)
-  )
+  const xStart = parseTick(anchors.X1.value, language)
+  const xEnd = parseTick(anchors.X2.value, language)
+  const yStart = parseTick(anchors.Y1.value, language)
+  const yEnd = parseTick(anchors.Y2.value, language)
   if (
-    a.kind === "empty" ||
-    b.kind === "empty" ||
-    c.kind === "empty" ||
-    d.kind === "empty"
+    xStart.kind === "empty" ||
+    xEnd.kind === "empty" ||
+    yStart.kind === "empty" ||
+    yEnd.kind === "empty"
   ) {
     return { status: "incomplete" }
   }
   if (
-    a.kind !== "valid" ||
-    b.kind !== "valid" ||
-    c.kind !== "valid" ||
-    d.kind !== "valid" ||
-    a.value === b.value ||
-    c.value === d.value
+    xStart.kind !== "valid" ||
+    xEnd.kind !== "valid" ||
+    yStart.kind !== "valid" ||
+    yEnd.kind !== "valid" ||
+    xStart.value === xEnd.value ||
+    yStart.value === yEnd.value
   ) {
     return { status: "differentValues" }
   }
   if (
-    (scales.x === "logarithmic" && Math.min(a.value, b.value) <= 0) ||
-    (scales.y === "logarithmic" && Math.min(c.value, d.value) <= 0)
+    (scales.x === "logarithmic" && Math.min(xStart.value, xEnd.value) <= 0) ||
+    (scales.y === "logarithmic" && Math.min(yStart.value, yEnd.value) <= 0)
   ) {
     return { status: "positiveValues" }
   }
@@ -96,14 +97,14 @@ export function calibrate(
     project(point) {
       const x = interpolate(
         scales.x,
-        a.value,
-        b.value,
+        xStart.value,
+        xEnd.value,
         cross(delta(point, x1), vertical) / area
       )
       const y = interpolate(
         scales.y,
-        c.value,
-        d.value,
+        yStart.value,
+        yEnd.value,
         cross(horizontal, delta(point, y1)) / area
       )
       if (
