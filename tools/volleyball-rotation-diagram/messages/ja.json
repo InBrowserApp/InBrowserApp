@@ -1,4 +1,5 @@
 {
+  "printReport": "印刷／PDFに保存",
   "lineup": "先発ラインアップ",
   "lineupHint": "最初のポジション順に選手名または背番号を入力します。",
   "position": "ポジション {position}",

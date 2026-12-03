@@ -1,4 +1,5 @@
 {
+  "printReport": "Imprimir / Salvar como PDF",
   "format": "Formato do torneio",
   "singleElimination": "Mata-mata",
   "roundRobin": "Todos contra todos",

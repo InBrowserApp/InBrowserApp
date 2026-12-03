@@ -1,4 +1,5 @@
 {
+  "printReport": "พิมพ์ / บันทึกเป็น PDF",
   "format": "รูปแบบการแข่งขัน",
   "singleElimination": "แพ้คัดออก",
   "roundRobin": "พบกันหมด",

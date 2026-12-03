@@ -1,4 +1,5 @@
 {
+  "printReport": "Print / Save as PDF",
   "format": "Tournament format",
   "singleElimination": "Single elimination",
   "roundRobin": "Round robin",

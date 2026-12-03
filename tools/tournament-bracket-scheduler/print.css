@@ -1,0 +1,39 @@
+@media print {
+  .tournament-print-bracket [role="region"] {
+    overflow: visible;
+  }
+
+  .tournament-print-bracket [role="region"] > div {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(var(--round-columns), minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .tournament-print-bracket section {
+    width: auto;
+    min-width: 0;
+  }
+
+  .tournament-print-bracket li {
+    height: auto;
+    min-height: 0;
+    padding-block: 4px;
+  }
+
+  .tournament-print-bracket li > span {
+    display: none;
+  }
+
+  .tournament-print-bracket li > div {
+    overflow: visible;
+    box-shadow: none;
+  }
+
+  .tournament-print-bracket h3,
+  .tournament-print-bracket bdi {
+    overflow: visible;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}

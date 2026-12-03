@@ -1,3 +1,5 @@
+import { downloadBlob } from "@workspace/ui/lib/download-blob"
+import { Download } from "@workspace/ui/icons"
 import { useId, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -175,11 +177,27 @@ export default function JsonPatchApplierClient({
               {messages.resultLabel}
             </h2>
             {output !== undefined && (
-              <ToolCopyButton
-                value={output}
-                copyLabel={messages.copyLabel}
-                copiedLabel={messages.copiedLabel}
-              />
+              <>
+                <ToolCopyButton
+                  value={output}
+                  copyLabel={messages.copyLabel}
+                  copiedLabel={messages.copiedLabel}
+                />
+                <Button
+                  variant="outline"
+                  size="sm"
+                  type="button"
+                  onClick={() =>
+                    downloadBlob(
+                      new Blob([output], { type: "application/json" }),
+                      "patched.json"
+                    )
+                  }
+                >
+                  <Download data-icon="inline-start" aria-hidden="true" />
+                  {messages.downloadJson}
+                </Button>
+              </>
             )}
           </div>
           {output !== undefined && (

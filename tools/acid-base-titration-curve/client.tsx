@@ -13,7 +13,7 @@ import {
   finalStep,
   type Mode,
 } from "./core/titration"
-import { Curve } from "./curve"
+import { Curve, curveSvg } from "./curve"
 import type English from "./messages/en.json"
 import { NumberField, readField, type Field } from "./number-field"
 
@@ -212,6 +212,19 @@ export default function Client({
             >
               <Download aria-hidden="true" />
               {m.download}
+            </Button>
+            <Button
+              type="button"
+              size="sm"
+              variant="outline"
+              disabled={!points}
+              onClick={() => {
+                if (points)
+                  downloadBlob(curveSvg(points, lang, m), "titration-curve.svg")
+              }}
+            >
+              <Download data-icon="inline-start" aria-hidden="true" />
+              {m.downloadSvg}
             </Button>
           </div>
         </div>

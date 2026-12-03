@@ -5,7 +5,7 @@ import type { Plan, Slot } from "./core/plan"
 import { changesClockOffset, dateAt, slotLabel, timeFromStart } from "./export"
 import type { Messages } from "./messages"
 
-function roundLabel(plan: Plan, round: number, m: Messages) {
+export function roundLabel(plan: Plan, round: number, m: Messages) {
   return plan.format === "elimination" && round === plan.rounds.length
     ? m.final
     : m.round.replace("{round}", String(round))
@@ -151,7 +151,7 @@ export function Schedule({
 
   return (
     <section className="grid min-w-0 gap-3" aria-label={m.schedule}>
-      <div className="flex flex-wrap items-center gap-2">
+      <div className="flex flex-wrap items-center gap-2 print:hidden">
         <Label htmlFor={id}>{m.roundPicker}</Label>
         <select
           id={id}

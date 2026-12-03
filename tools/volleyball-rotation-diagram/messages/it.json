@@ -1,4 +1,5 @@
 {
+  "printReport": "Stampa / Salva in PDF",
   "lineup": "Formazione iniziale",
   "lineupHint": "Inserisci nomi o numeri di maglia nell’ordine delle posizioni iniziali.",
   "position": "Posizione {position}",

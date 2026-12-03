@@ -1,4 +1,5 @@
 {
+  "downloadSvg": "SVG 다운로드",
   "setup": "조명 배치",
   "presets": {
     "threePoint": "3점 조명",

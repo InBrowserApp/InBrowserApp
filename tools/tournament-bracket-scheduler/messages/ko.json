@@ -1,4 +1,5 @@
 {
+  "printReport": "인쇄 / PDF로 저장",
   "format": "대회 방식",
   "singleElimination": "싱글 엘리미네이션",
   "roundRobin": "풀리그",

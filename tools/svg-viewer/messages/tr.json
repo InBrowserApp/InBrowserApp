@@ -1,4 +1,6 @@
 {
+  "downloadPng": "PNG indir",
+  "pngError": "PNG oluşturulamadı. Yeniden indirmeyi deneyin.",
   "open": "SVG aç",
   "replace": "Dosyayı değiştir",
   "clear": "Dosyayı kapat",

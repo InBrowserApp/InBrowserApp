@@ -1,4 +1,5 @@
 {
+  "printReport": "Skriv ut / Lagre som PDF",
   "format": "Turneringsformat",
   "singleElimination": "Cupspill",
   "roundRobin": "Alle mot alle",

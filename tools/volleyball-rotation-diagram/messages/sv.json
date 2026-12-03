@@ -1,4 +1,5 @@
 {
+  "printReport": "Skriv ut / Spara som PDF",
   "lineup": "Startuppställning",
   "lineupHint": "Ange namn eller tröjnummer i startpositionernas ordning.",
   "position": "Position {position}",

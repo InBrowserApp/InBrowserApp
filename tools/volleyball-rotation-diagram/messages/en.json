@@ -1,4 +1,5 @@
 {
+  "printReport": "Print / Save as PDF",
   "lineup": "Starting lineup",
   "lineupHint": "Enter names or jersey numbers in starting position order.",
   "position": "Position {position}",

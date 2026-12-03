@@ -1,4 +1,5 @@
 {
+  "printReport": "印刷／PDFに保存",
   "format": "大会形式",
   "singleElimination": "勝ち抜き戦",
   "roundRobin": "総当たり戦",

@@ -1,4 +1,5 @@
 {
+  "printReport": "Yazdır / PDF olarak kaydet",
   "format": "Turnuva formatı",
   "singleElimination": "Tek eleme",
   "roundRobin": "Tek devreli lig",

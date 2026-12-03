@@ -1,4 +1,5 @@
 {
+  "printReport": "打印／另存为 PDF",
   "format": "赛制",
   "singleElimination": "单败淘汰赛",
   "roundRobin": "单循环赛",

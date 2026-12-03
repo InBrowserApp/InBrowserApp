@@ -1,4 +1,5 @@
 {
+  "downloadSvg": "下载 SVG",
   "mode": "滴定组合",
   "presets": {
     "strongAcid": "强酸与强碱",

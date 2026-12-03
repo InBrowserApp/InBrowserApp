@@ -85,7 +85,8 @@ test("keeps the diagram intact on export failure and supports retry", async () =
   )
   expect(downloadDiagram).toHaveBeenCalledTimes(2)
   expect(downloadDiagram).toHaveBeenLastCalledWith(
-    screen.getByRole("group", { name: messages.diagram })
+    screen.getByRole("group", { name: messages.diagram }),
+    "png"
   )
 })
 

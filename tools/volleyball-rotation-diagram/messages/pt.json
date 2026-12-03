@@ -1,4 +1,5 @@
 {
+  "printReport": "Imprimir / Salvar como PDF",
   "lineup": "Formação inicial",
   "lineupHint": "Digite os nomes ou os números das camisas na ordem das posições iniciais.",
   "position": "Posição {position}",

@@ -1,4 +1,5 @@
 {
+  "printReport": "Imprimer / Enregistrer en PDF",
   "lineup": "Composition de départ",
   "lineupHint": "Saisissez les noms ou les numéros de maillot dans l’ordre des positions de départ.",
   "position": "Position {position}",

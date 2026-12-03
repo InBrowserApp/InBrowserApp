@@ -1,4 +1,5 @@
 {
+  "downloadJson": "Tải xuống JSON",
   "originalLabel": "JSON gốc",
   "originalPlaceholder": "Dán tài liệu JSON gốc",
   "patchLabel": "JSON Patch",

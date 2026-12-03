@@ -1,4 +1,5 @@
 {
+  "downloadJson": "JSONをダウンロード",
   "originalLabel": "元の JSON",
   "originalPlaceholder": "元の JSON ドキュメントを貼り付け",
   "patchLabel": "JSON Patch",

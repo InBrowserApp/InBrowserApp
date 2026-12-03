@@ -1,4 +1,5 @@
 {
+  "printReport": "In / Lưu dưới dạng PDF",
   "lineup": "Đội hình xuất phát",
   "lineupHint": "Nhập tên hoặc số áo theo thứ tự vị trí xuất phát.",
   "position": "Vị trí {position}",

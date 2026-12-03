@@ -1,4 +1,5 @@
 {
+  "printReport": "Cetak / Simpan sebagai PDF",
   "lineup": "Susunan pemain awal",
   "lineupHint": "Masukkan nama atau nombor jersi mengikut turutan kedudukan awal.",
   "position": "Kedudukan {position}",

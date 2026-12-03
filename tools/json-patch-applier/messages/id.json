@@ -1,4 +1,5 @@
 {
+  "downloadJson": "Unduh JSON",
   "originalLabel": "JSON asli",
   "originalPlaceholder": "Tempel dokumen JSON asli",
   "patchLabel": "JSON Patch",

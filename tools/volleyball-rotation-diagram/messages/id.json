@@ -1,4 +1,5 @@
 {
+  "printReport": "Cetak / Simpan sebagai PDF",
   "lineup": "Susunan pemain awal",
   "lineupHint": "Masukkan nama atau nomor punggung sesuai urutan posisi awal.",
   "position": "Posisi {position}",

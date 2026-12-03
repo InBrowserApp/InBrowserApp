@@ -1,4 +1,5 @@
 {
+  "downloadJson": "Descargar JSON",
   "originalLabel": "JSON original",
   "originalPlaceholder": "Pega el documento JSON original",
   "patchLabel": "JSON Patch",

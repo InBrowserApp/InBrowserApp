@@ -1,4 +1,5 @@
 {
+  "downloadJson": "JSON डाउनलोड करें",
   "originalLabel": "मूल JSON",
   "originalPlaceholder": "मूल JSON दस्तावेज़ पेस्ट करें",
   "patchLabel": "JSON Patch",

@@ -1,4 +1,5 @@
 {
+  "printReport": "列印／另存為 PDF",
   "lineup": "先發陣容",
   "lineupHint": "依照起始號位輸入球員姓名或背號。",
   "position": "{position} 號位",

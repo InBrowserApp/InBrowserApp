@@ -152,3 +152,94 @@ export function Curve({
     </div>
   )
 }
+
+export function curveSvg(
+  points: readonly Point[],
+  lang: string,
+  labels: { chart: string; addedVolume: string; equivalence: string }
+) {
+  const namespace = "http://www.w3.org/2000/svg"
+  const svg = document.createElementNS(namespace, "svg")
+  svg.setAttribute("viewBox", "0 0 720 380")
+  svg.setAttribute("width", "720")
+  svg.setAttribute("height", "380")
+  svg.setAttribute("font-family", "system-ui, sans-serif")
+  svg.setAttribute("font-size", "14")
+
+  function add(
+    name: string,
+    attributes: Record<string, string | number>,
+    text?: string
+  ) {
+    const node = document.createElementNS(namespace, name)
+    for (const [attribute, value] of Object.entries(attributes)) {
+      node.setAttribute(attribute, String(value))
+    }
+    if (text) node.textContent = text
+    svg.append(node)
+  }
+
+  const px = (index: number) => 54 + 6.25 * x(index)
+  const py = (ph: number) => 48 + 2.7 * y(ph)
+  const numbers = new Intl.NumberFormat(lang, { maximumSignificantDigits: 3 })
+  add("title", {}, labels.chart)
+  add("rect", { width: 720, height: 380, fill: "white" })
+  add("text", { x: 27, y: 26 }, "pH")
+  for (const tick of phTicks) {
+    add("line", {
+      x1: px(0),
+      x2: px(finalStep),
+      y1: py(tick),
+      y2: py(tick),
+      stroke: "#c9d1d8",
+    })
+    add(
+      "text",
+      { x: 44, y: py(tick) + 5, "text-anchor": "end" },
+      numbers.format(tick)
+    )
+  }
+  add("line", {
+    x1: px(0),
+    x2: px(0),
+    y1: py(0),
+    y2: py(14),
+    stroke: "#526169",
+  })
+  for (const tick of volumeTicks) {
+    add(
+      "text",
+      { x: px(tick), y: 338, "text-anchor": "middle" },
+      numbers.format(points[tick]!.volume)
+    )
+  }
+  add("line", {
+    x1: px(equivalenceStep),
+    x2: px(equivalenceStep),
+    y1: py(0),
+    y2: py(14),
+    stroke: "#526169",
+    "stroke-dasharray": "5 5",
+  })
+  add(
+    "text",
+    { x: px(equivalenceStep), y: 30, "text-anchor": "middle" },
+    labels.equivalence
+  )
+  add("polyline", {
+    points: points
+      .map(({ ph }, index) => `${px(index).toFixed(3)},${py(ph).toFixed(3)}`)
+      .join(" "),
+    fill: "none",
+    stroke: "#0f766e",
+    "stroke-width": 2,
+  })
+  add(
+    "text",
+    { x: 360, y: 365, "text-anchor": "middle" },
+    `${labels.addedVolume} (mL)`
+  )
+  return new Blob([new XMLSerializer().serializeToString(svg)], {
+    type: "image/svg+xml",
+  })
+}
