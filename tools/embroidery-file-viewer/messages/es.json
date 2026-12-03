@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Elegir archivo de bordado",
+  "dropFile": "o arrastra aquí un archivo .dst o .pes",
+  "trySample": "Probar un ejemplo",
+  "sample": "Diseño de ejemplo",
+  "reading": "Abriendo archivo de bordado…",
+  "invalidFile": "No se pudo leer el diseño. Elige un archivo DST o PES válido que contenga puntadas.",
+  "replaceFile": "Abrir otro archivo",
+  "download": "Descargar PNG",
+  "exportFailed": "No se pudo crear el PNG. Intenta descargarlo de nuevo.",
+  "preview": "Vista previa de puntadas",
+  "dimensions": "Tamaño del diseño",
+  "stitches": "Número de puntadas",
+  "threadOrder": "Orden de los hilos",
+  "showAll": "Todas las puntadas",
+  "threadStep": "Paso {number}",
+  "illustrativeColors": "Algunas muestras de color son orientativas. Compáralas con la carta de hilos antes de bordar.",
+  "confirmation": "Confirmación de bordado"
+}

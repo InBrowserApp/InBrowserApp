@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Borduurbestand kiezen",
+  "dropFile": "of sleep een .dst- of .pes-bestand hierheen",
+  "trySample": "Een voorbeeld proberen",
+  "sample": "Voorbeeldontwerp",
+  "reading": "Borduurbestand wordt geopend…",
+  "invalidFile": "Dit ontwerp kon niet worden gelezen. Kies een geldig DST- of PES-bestand met steken.",
+  "replaceFile": "Ander bestand openen",
+  "download": "PNG downloaden",
+  "exportFailed": "De PNG kon niet worden gemaakt. Probeer het opnieuw.",
+  "preview": "Steekvoorbeeld",
+  "dimensions": "Afmetingen",
+  "stitches": "Aantal steken",
+  "threadOrder": "Kleurvolgorde",
+  "showAll": "Alle steken",
+  "threadStep": "Stap {number}",
+  "illustrativeColors": "Sommige kleuren dienen als voorbeeld. Vergelijk ze met de garenkleurenkaart voordat je gaat borduren.",
+  "confirmation": "Borduurontwerp ter goedkeuring"
+}

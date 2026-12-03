@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Pilih fail sulaman",
+  "dropFile": "atau seret dan lepaskan fail .dst atau .pes di sini",
+  "trySample": "Cuba contoh",
+  "sample": "Contoh reka bentuk",
+  "reading": "Sedang membuka fail sulaman…",
+  "invalidFile": "Reka bentuk ini tidak dapat dibaca. Pilih fail DST atau PES yang sah dan mengandungi jahitan.",
+  "replaceFile": "Buka fail lain",
+  "download": "Muat turun PNG",
+  "exportFailed": "PNG tidak dapat dihasilkan. Cuba muat turun sekali lagi.",
+  "preview": "Pratonton jahitan",
+  "dimensions": "Saiz reka bentuk",
+  "stitches": "Bilangan jahitan",
+  "threadOrder": "Turutan warna benang",
+  "showAll": "Semua jahitan",
+  "threadStep": "Langkah {number}",
+  "illustrativeColors": "Sesetengah sampel warna sekadar ilustrasi. Semak dengan carta warna benang sebelum menyulam.",
+  "confirmation": "Imej sulaman untuk kelulusan"
+}

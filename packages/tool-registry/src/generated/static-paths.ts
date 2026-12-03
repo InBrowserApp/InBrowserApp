@@ -19322,6 +19322,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "embroidery-file-viewer",
+    language: "ar",
+  },
+  {
+    slug: "embroidery-file-viewer",
+    language: "de",
+  },
+  {
+    slug: "embroidery-file-viewer",
+    language: "en",
+  },
+  {
+    slug: "embroidery-file-viewer",
+    language: "es",
+  },
+  {
+    slug: "embroidery-file-viewer",
+    language: "fr",
+  },
+  {
+    slug: "embroidery-file-viewer",
+    language: "he",
+  },
+  {
+    slug: "embroidery-file-viewer",
+    language: "hi",
+  },
+  {
+    slug: "embroidery-file-viewer",
+    language: "id",
+  },
+  {
+    slug: "embroidery-file-viewer",
+    language: "it",
+  },
+  {
+    slug: "embroidery-file-viewer",
+    language: "ja",
+  },
+  {
+    slug: "embroidery-file-viewer",
+    language: "ko",
+  },
+  {
+    slug: "embroidery-file-viewer",
+    language: "ms",
+  },
+  {
+    slug: "embroidery-file-viewer",
+    language: "nl",
+  },
+  {
+    slug: "embroidery-file-viewer",
+    language: "no",
+  },
+  {
+    slug: "embroidery-file-viewer",
+    language: "pl",
+  },
+  {
+    slug: "embroidery-file-viewer",
+    language: "pt",
+  },
+  {
+    slug: "embroidery-file-viewer",
+    language: "ru",
+  },
+  {
+    slug: "embroidery-file-viewer",
+    language: "sv",
+  },
+  {
+    slug: "embroidery-file-viewer",
+    language: "th",
+  },
+  {
+    slug: "embroidery-file-viewer",
+    language: "tr",
+  },
+  {
+    slug: "embroidery-file-viewer",
+    language: "vi",
+  },
+  {
+    slug: "embroidery-file-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "embroidery-file-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "eml-to-mbox-converter",
     language: "ar",
   },

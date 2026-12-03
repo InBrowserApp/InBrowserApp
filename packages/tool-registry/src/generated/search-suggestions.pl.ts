@@ -1053,6 +1053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-viewer",
   },
   {
+    category: "image",
+    name: "Przeglądarka plików haftu maszynowego (DST i PES)",
+    slug: "embroidery-file-viewer",
+  },
+  {
     category: "document",
     name: "Konwerter EML na MBOX",
     slug: "eml-to-mbox-converter",

@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Choisir un fichier de broderie",
+  "dropFile": "ou déposez ici un fichier .dst ou .pes",
+  "trySample": "Essayer un exemple",
+  "sample": "Motif d’exemple",
+  "reading": "Ouverture du fichier de broderie…",
+  "invalidFile": "Impossible de lire ce motif. Choisissez un fichier DST ou PES valide contenant des points.",
+  "replaceFile": "Ouvrir un autre fichier",
+  "download": "Télécharger le PNG",
+  "exportFailed": "Impossible de créer le PNG. Réessayez de le télécharger.",
+  "preview": "Aperçu des points",
+  "dimensions": "Dimensions du motif",
+  "stitches": "Nombre de points",
+  "threadOrder": "Ordre des fils",
+  "showAll": "Tous les points",
+  "threadStep": "Étape {number}",
+  "illustrativeColors": "Certaines couleurs sont indicatives. Vérifiez-les avec le nuancier avant de broder.",
+  "confirmation": "Validation de broderie"
+}

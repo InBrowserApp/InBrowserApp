@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Välj broderifil",
+  "dropFile": "eller släpp en .dst- eller .pes-fil här",
+  "trySample": "Prova ett exempel",
+  "sample": "Exempelmönster",
+  "reading": "Öppnar broderifilen…",
+  "invalidFile": "Det gick inte att läsa mönstret. Välj en giltig DST- eller PES-fil med stygn.",
+  "replaceFile": "Öppna en annan fil",
+  "download": "Ladda ner PNG",
+  "exportFailed": "Det gick inte att skapa PNG-bilden. Försök ladda ner den igen.",
+  "preview": "Förhandsvisning av stygn",
+  "dimensions": "Mönstrets mått",
+  "stitches": "Antal stygn",
+  "threadOrder": "Färgordning",
+  "showAll": "Alla stygn",
+  "threadStep": "Steg {number}",
+  "illustrativeColors": "Vissa färgprover är illustrativa. Kontrollera dem mot trådfärgskartan innan du broderar.",
+  "confirmation": "Broderimönster för godkännande"
+}

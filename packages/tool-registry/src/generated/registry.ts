@@ -27666,6 +27666,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "embroidery-file-viewer",
+    category: "image",
+    icon: "scissors",
+    tags: [
+      "embroidery",
+      "dst",
+      "pes",
+      "tajima",
+      "brother",
+      "stitches",
+      "thread",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ملفات التطريز (DST وPES)",
+        description:
+          "افتح ملفات التطريز Tajima DST وBrother PES عبر الإنترنت. عاين الغرز وتحقق من أبعاد التصميم وترتيب ألوان الخيوط، ثم نزّل صورة PNG لاعتماد التصميم.",
+      },
+      de: {
+        name: "Stickdatei-Betrachter (DST und PES)",
+        description:
+          "Öffne Tajima-DST- und Brother-PES-Stickdateien online. Prüfe Stiche, Stickgröße und Garnfolge und lade ein PNG zur Freigabe herunter.",
+      },
+      en: {
+        name: "Embroidery File Viewer (DST & PES)",
+        description:
+          "Open Tajima DST and Brother PES embroidery files online. Preview stitches, check the design size and thread order, and download a PNG for approval.",
+      },
+      es: {
+        name: "Visor de archivos de bordado (DST y PES)",
+        description:
+          "Abre archivos de bordado Tajima DST y Brother PES online. Previsualiza las puntadas, comprueba el tamaño y el orden de los hilos y descarga un PNG para su aprobación.",
+      },
+      fr: {
+        name: "Visionneuse de fichiers de broderie (DST et PES)",
+        description:
+          "Ouvrez des fichiers de broderie Tajima DST et Brother PES en ligne. Prévisualisez les points, vérifiez les dimensions et l’ordre des fils, puis téléchargez un PNG de validation.",
+      },
+      he: {
+        name: "מציג קובצי רקמה (DST ו־PES)",
+        description:
+          "פתיחת קובצי רקמה Tajima DST ו־Brother PES בדפדפן. אפשר להציג את התכים, לבדוק את מידות הדוגמה ואת סדר צבעי החוטים ולהוריד תמונת PNG לאישור.",
+      },
+      hi: {
+        name: "कढ़ाई फ़ाइल व्यूअर (DST और PES)",
+        description:
+          "Tajima DST और Brother PES कढ़ाई फ़ाइलें ऑनलाइन खोलें। टाँकों का पूर्वावलोकन करें, डिज़ाइन का आकार और धागों के रंगों का क्रम देखें, और मंज़ूरी के लिए PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Penampil File Bordir (DST dan PES)",
+        description:
+          "Buka file bordir Tajima DST dan Brother PES secara online. Lihat tusukan bordir, cek ukuran desain dan urutan warna benang, lalu unduh PNG untuk persetujuan.",
+      },
+      it: {
+        name: "Visualizzatore di file da ricamo (DST e PES)",
+        description:
+          "Apri online file da ricamo Tajima DST e Brother PES. Visualizza i punti, controlla dimensioni e sequenza dei fili e scarica un PNG per l’approvazione.",
+      },
+      ja: {
+        name: "刺繍データビューアー（DST・PES）",
+        description:
+          "Tajima DSTとBrother PESの刺繍データをオンラインで開き、針目、サイズ、糸の順番を確認して、確認用PNGをダウンロードできます。",
+      },
+      ko: {
+        name: "자수 파일 뷰어 (DST 및 PES)",
+        description:
+          "Tajima DST와 Brother PES 자수 파일을 온라인으로 열어 스티치, 디자인 크기와 실 색상 순서를 확인하고 확인용 PNG를 다운로드하세요.",
+      },
+      ms: {
+        name: "Pemapar Fail Sulaman (DST dan PES)",
+        description:
+          "Buka fail sulaman Tajima DST dan Brother PES dalam talian. Pratonton jahitan, semak saiz reka bentuk dan turutan warna benang, kemudian muat turun PNG untuk kelulusan.",
+      },
+      nl: {
+        name: "Viewer voor borduurbestanden (DST en PES)",
+        description:
+          "Open Tajima DST- en Brother PES-borduurbestanden online. Bekijk de steken, controleer de afmetingen en kleurvolgorde en download een PNG ter goedkeuring.",
+      },
+      no: {
+        name: "Viser for broderifiler (DST og PES)",
+        description:
+          "Åpne Tajima DST- og Brother PES-broderifiler på nett. Se stingene, sjekk målene og fargerekkefølgen, og last ned et PNG-bilde til godkjenning.",
+      },
+      pl: {
+        name: "Przeglądarka plików haftu maszynowego (DST i PES)",
+        description:
+          "Otwieraj pliki haftu Tajima DST i Brother PES online. Obejrzyj ściegi, sprawdź wymiary i kolejność kolorów nici, a następnie pobierz PNG do akceptacji.",
+      },
+      pt: {
+        name: "Visualizador de arquivos de bordado (DST e PES)",
+        description:
+          "Abra arquivos de bordado Tajima DST e Brother PES online. Veja os pontos, confira as dimensões e a sequência de linhas e baixe um PNG para aprovação.",
+      },
+      ru: {
+        name: "Просмотр файлов машинной вышивки (DST и PES)",
+        description:
+          "Открывайте файлы вышивки Tajima DST и Brother PES онлайн. Просматривайте стежки, проверяйте размеры и порядок цветов и скачивайте PNG для согласования.",
+      },
+      sv: {
+        name: "Visare för broderifiler (DST och PES)",
+        description:
+          "Öppna Tajima DST- och Brother PES-broderifiler online. Granska stygnen, kontrollera måtten och färgordningen och ladda ner en PNG-bild för godkännande.",
+      },
+      th: {
+        name: "โปรแกรมดูไฟล์ลายปัก (DST และ PES)",
+        description:
+          "เปิดไฟล์ลายปัก Tajima DST และ Brother PES ออนไลน์ ดูฝีเข็ม ตรวจสอบขนาดลายและลำดับสีด้าย แล้วดาวน์โหลด PNG สำหรับส่งยืนยันแบบ",
+      },
+      tr: {
+        name: "Nakış Dosyası Görüntüleyici (DST ve PES)",
+        description:
+          "Tajima DST ve Brother PES nakış dosyalarını çevrimiçi açın. Dikişleri önizleyin, desen boyutunu ve renk sırasını kontrol edin, onay için PNG indirin.",
+      },
+      vi: {
+        name: "Trình xem tệp thêu (DST và PES)",
+        description:
+          "Mở tệp thêu Tajima DST và Brother PES trực tuyến. Xem trước mũi thêu, kiểm tra kích thước mẫu và thứ tự màu chỉ, rồi tải ảnh PNG để duyệt mẫu.",
+      },
+      "zh-CN": {
+        name: "刺绣文件查看器（DST 和 PES）",
+        description:
+          "在线打开 Tajima DST 和 Brother PES 刺绣文件，预览针迹、检查图案尺寸和线色顺序，并下载 PNG 确认图。",
+      },
+      "zh-TW": {
+        name: "刺繡檔案檢視器（DST 與 PES）",
+        description:
+          "在線上開啟 Tajima DST 與 Brother PES 刺繡檔案，預覽針跡、查看圖案尺寸與線色順序，並下載 PNG 確認圖。",
+      },
+    },
+    relatedGroups: ["embroidery"],
+    relatedTools: ["image-viewer"],
+  },
+  {
     slug: "eml-to-mbox-converter",
     category: "document",
     icon: "mails",
@@ -131510,6 +131644,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "email-content-export",
       "email-to-pdf-converter",
     ],
+  },
+  "embroidery-file-viewer": {
+    slug: "embroidery-file-viewer",
+    category: "image",
+    icon: "scissors",
+    tags: [
+      "embroidery",
+      "dst",
+      "pes",
+      "tajima",
+      "brother",
+      "stitches",
+      "thread",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ملفات التطريز (DST وPES)",
+        description:
+          "افتح ملفات التطريز Tajima DST وBrother PES عبر الإنترنت. عاين الغرز وتحقق من أبعاد التصميم وترتيب ألوان الخيوط، ثم نزّل صورة PNG لاعتماد التصميم.",
+      },
+      de: {
+        name: "Stickdatei-Betrachter (DST und PES)",
+        description:
+          "Öffne Tajima-DST- und Brother-PES-Stickdateien online. Prüfe Stiche, Stickgröße und Garnfolge und lade ein PNG zur Freigabe herunter.",
+      },
+      en: {
+        name: "Embroidery File Viewer (DST & PES)",
+        description:
+          "Open Tajima DST and Brother PES embroidery files online. Preview stitches, check the design size and thread order, and download a PNG for approval.",
+      },
+      es: {
+        name: "Visor de archivos de bordado (DST y PES)",
+        description:
+          "Abre archivos de bordado Tajima DST y Brother PES online. Previsualiza las puntadas, comprueba el tamaño y el orden de los hilos y descarga un PNG para su aprobación.",
+      },
+      fr: {
+        name: "Visionneuse de fichiers de broderie (DST et PES)",
+        description:
+          "Ouvrez des fichiers de broderie Tajima DST et Brother PES en ligne. Prévisualisez les points, vérifiez les dimensions et l’ordre des fils, puis téléchargez un PNG de validation.",
+      },
+      he: {
+        name: "מציג קובצי רקמה (DST ו־PES)",
+        description:
+          "פתיחת קובצי רקמה Tajima DST ו־Brother PES בדפדפן. אפשר להציג את התכים, לבדוק את מידות הדוגמה ואת סדר צבעי החוטים ולהוריד תמונת PNG לאישור.",
+      },
+      hi: {
+        name: "कढ़ाई फ़ाइल व्यूअर (DST और PES)",
+        description:
+          "Tajima DST और Brother PES कढ़ाई फ़ाइलें ऑनलाइन खोलें। टाँकों का पूर्वावलोकन करें, डिज़ाइन का आकार और धागों के रंगों का क्रम देखें, और मंज़ूरी के लिए PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Penampil File Bordir (DST dan PES)",
+        description:
+          "Buka file bordir Tajima DST dan Brother PES secara online. Lihat tusukan bordir, cek ukuran desain dan urutan warna benang, lalu unduh PNG untuk persetujuan.",
+      },
+      it: {
+        name: "Visualizzatore di file da ricamo (DST e PES)",
+        description:
+          "Apri online file da ricamo Tajima DST e Brother PES. Visualizza i punti, controlla dimensioni e sequenza dei fili e scarica un PNG per l’approvazione.",
+      },
+      ja: {
+        name: "刺繍データビューアー（DST・PES）",
+        description:
+          "Tajima DSTとBrother PESの刺繍データをオンラインで開き、針目、サイズ、糸の順番を確認して、確認用PNGをダウンロードできます。",
+      },
+      ko: {
+        name: "자수 파일 뷰어 (DST 및 PES)",
+        description:
+          "Tajima DST와 Brother PES 자수 파일을 온라인으로 열어 스티치, 디자인 크기와 실 색상 순서를 확인하고 확인용 PNG를 다운로드하세요.",
+      },
+      ms: {
+        name: "Pemapar Fail Sulaman (DST dan PES)",
+        description:
+          "Buka fail sulaman Tajima DST dan Brother PES dalam talian. Pratonton jahitan, semak saiz reka bentuk dan turutan warna benang, kemudian muat turun PNG untuk kelulusan.",
+      },
+      nl: {
+        name: "Viewer voor borduurbestanden (DST en PES)",
+        description:
+          "Open Tajima DST- en Brother PES-borduurbestanden online. Bekijk de steken, controleer de afmetingen en kleurvolgorde en download een PNG ter goedkeuring.",
+      },
+      no: {
+        name: "Viser for broderifiler (DST og PES)",
+        description:
+          "Åpne Tajima DST- og Brother PES-broderifiler på nett. Se stingene, sjekk målene og fargerekkefølgen, og last ned et PNG-bilde til godkjenning.",
+      },
+      pl: {
+        name: "Przeglądarka plików haftu maszynowego (DST i PES)",
+        description:
+          "Otwieraj pliki haftu Tajima DST i Brother PES online. Obejrzyj ściegi, sprawdź wymiary i kolejność kolorów nici, a następnie pobierz PNG do akceptacji.",
+      },
+      pt: {
+        name: "Visualizador de arquivos de bordado (DST e PES)",
+        description:
+          "Abra arquivos de bordado Tajima DST e Brother PES online. Veja os pontos, confira as dimensões e a sequência de linhas e baixe um PNG para aprovação.",
+      },
+      ru: {
+        name: "Просмотр файлов машинной вышивки (DST и PES)",
+        description:
+          "Открывайте файлы вышивки Tajima DST и Brother PES онлайн. Просматривайте стежки, проверяйте размеры и порядок цветов и скачивайте PNG для согласования.",
+      },
+      sv: {
+        name: "Visare för broderifiler (DST och PES)",
+        description:
+          "Öppna Tajima DST- och Brother PES-broderifiler online. Granska stygnen, kontrollera måtten och färgordningen och ladda ner en PNG-bild för godkännande.",
+      },
+      th: {
+        name: "โปรแกรมดูไฟล์ลายปัก (DST และ PES)",
+        description:
+          "เปิดไฟล์ลายปัก Tajima DST และ Brother PES ออนไลน์ ดูฝีเข็ม ตรวจสอบขนาดลายและลำดับสีด้าย แล้วดาวน์โหลด PNG สำหรับส่งยืนยันแบบ",
+      },
+      tr: {
+        name: "Nakış Dosyası Görüntüleyici (DST ve PES)",
+        description:
+          "Tajima DST ve Brother PES nakış dosyalarını çevrimiçi açın. Dikişleri önizleyin, desen boyutunu ve renk sırasını kontrol edin, onay için PNG indirin.",
+      },
+      vi: {
+        name: "Trình xem tệp thêu (DST và PES)",
+        description:
+          "Mở tệp thêu Tajima DST và Brother PES trực tuyến. Xem trước mũi thêu, kiểm tra kích thước mẫu và thứ tự màu chỉ, rồi tải ảnh PNG để duyệt mẫu.",
+      },
+      "zh-CN": {
+        name: "刺绣文件查看器（DST 和 PES）",
+        description:
+          "在线打开 Tajima DST 和 Brother PES 刺绣文件，预览针迹、检查图案尺寸和线色顺序，并下载 PNG 确认图。",
+      },
+      "zh-TW": {
+        name: "刺繡檔案檢視器（DST 與 PES）",
+        description:
+          "在線上開啟 Tajima DST 與 Brother PES 刺繡檔案，預覽針跡、查看圖案尺寸與線色順序，並下載 PNG 確認圖。",
+      },
+    },
+    relatedGroups: ["embroidery"],
+    relatedTools: ["image-viewer"],
   },
   "eml-to-mbox-converter": {
     slug: "eml-to-mbox-converter",

@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Stickdatei auswählen",
+  "dropFile": "oder eine .dst- oder .pes-Datei hier ablegen",
+  "trySample": "Beispiel ausprobieren",
+  "sample": "Beispielmotiv",
+  "reading": "Stickdatei wird geöffnet…",
+  "invalidFile": "Das Motiv konnte nicht gelesen werden. Wähle eine gültige DST- oder PES-Datei mit Stichen.",
+  "replaceFile": "Andere Datei öffnen",
+  "download": "PNG herunterladen",
+  "exportFailed": "Das PNG konnte nicht erstellt werden. Versuche den Download erneut.",
+  "preview": "Stichvorschau",
+  "dimensions": "Motivgröße",
+  "stitches": "Stichzahl",
+  "threadOrder": "Garnfolge",
+  "showAll": "Alle Stiche",
+  "threadStep": "Schritt {number}",
+  "illustrativeColors": "Einige Farbfelder dienen nur zur Darstellung. Vergleiche sie vor dem Sticken mit der Garnfarbkarte.",
+  "confirmation": "Stickmotiv zur Freigabe"
+}

@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Choose embroidery file",
+  "dropFile": "or drop a .dst or .pes file here",
+  "trySample": "Try a sample",
+  "sample": "Sample design",
+  "reading": "Opening embroidery file…",
+  "invalidFile": "Couldn’t read this design. Choose a valid DST or PES file with stitches.",
+  "replaceFile": "Open another file",
+  "download": "Download PNG",
+  "exportFailed": "Couldn’t create the PNG. Try downloading it again.",
+  "preview": "Stitch preview",
+  "dimensions": "Design size",
+  "stitches": "Stitch count",
+  "threadOrder": "Thread order",
+  "showAll": "All stitches",
+  "threadStep": "Step {number}",
+  "illustrativeColors": "Some swatches are illustrative. Check them against your thread chart before stitching.",
+  "confirmation": "Embroidery confirmation"
+}

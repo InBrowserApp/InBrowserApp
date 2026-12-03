@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Velg broderifil",
+  "dropFile": "eller slipp en .dst- eller .pes-fil her",
+  "trySample": "Prøv et eksempel",
+  "sample": "Eksempelmotiv",
+  "reading": "Åpner broderifil…",
+  "invalidFile": "Kunne ikke lese motivet. Velg en gyldig DST- eller PES-fil med sting.",
+  "replaceFile": "Åpne en annen fil",
+  "download": "Last ned PNG",
+  "exportFailed": "Kunne ikke lage PNG-bildet. Prøv å laste ned på nytt.",
+  "preview": "Forhåndsvisning av sting",
+  "dimensions": "Motivets mål",
+  "stitches": "Antall sting",
+  "threadOrder": "Fargerekkefølge",
+  "showAll": "Alle sting",
+  "threadStep": "Trinn {number}",
+  "illustrativeColors": "Noen av fargene er vist som eksempler. Sjekk dem mot trådfargekartet før du broderer.",
+  "confirmation": "Broderimotiv til godkjenning"
+}

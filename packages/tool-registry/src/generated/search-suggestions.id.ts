@@ -1053,6 +1053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-viewer",
   },
   {
+    category: "image",
+    name: "Penampil File Bordir (DST dan PES)",
+    slug: "embroidery-file-viewer",
+  },
+  {
     category: "document",
     name: "Konverter EML ke MBOX",
     slug: "eml-to-mbox-converter",

@@ -1053,6 +1053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-viewer",
   },
   {
+    category: "image",
+    name: "刺绣文件查看器（DST 和 PES）",
+    slug: "embroidery-file-viewer",
+  },
+  {
     category: "document",
     name: "EML 转 MBOX 转换器",
     slug: "eml-to-mbox-converter",

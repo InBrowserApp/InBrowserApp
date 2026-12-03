@@ -1,0 +1,19 @@
+{
+  "chooseFile": "刺繍ファイルを選択",
+  "dropFile": "または .dst / .pes ファイルをここにドロップ",
+  "trySample": "サンプルを試す",
+  "sample": "サンプルデザイン",
+  "reading": "刺繍ファイルを開いています…",
+  "invalidFile": "デザインを読み込めませんでした。針目を含む有効なDSTまたはPESファイルを選択してください。",
+  "replaceFile": "別のファイルを開く",
+  "download": "PNGをダウンロード",
+  "exportFailed": "PNGを作成できませんでした。もう一度お試しください。",
+  "preview": "針目のプレビュー",
+  "dimensions": "デザインサイズ",
+  "stitches": "針数",
+  "threadOrder": "糸の順番",
+  "showAll": "すべての針目",
+  "threadStep": "ステップ {number}",
+  "illustrativeColors": "一部の色は表示用の仮の色です。刺繍する前に糸色表で確認してください。",
+  "confirmation": "刺繍確認画像"
+}
