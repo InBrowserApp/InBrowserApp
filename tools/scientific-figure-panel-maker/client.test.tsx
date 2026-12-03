@@ -9,6 +9,7 @@ import {
 import { afterEach, expect, it, vi } from "vitest"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import Client from "./client"
+import { figurePng } from "./files"
 import m from "./messages/en.json"
 
 vi.mock("./files", async (original) => {
@@ -32,6 +33,7 @@ vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
 afterEach(() => {
   cleanup()
   vi.clearAllMocks()
+  vi.restoreAllMocks()
 })
 
 function fileInput(container: HTMLElement) {
@@ -67,6 +69,10 @@ it("imports images, preserves valid files on a partial failure and reorders pane
   expect(
     within(panels).getByRole("option", { name: "Panel A · second.png" })
   ).toBeTruthy()
+  fireEvent.click(screen.getByRole("button", { name: m.remove }))
+  expect(document.activeElement).toBe(
+    screen.getByRole("button", { name: m.addImages })
+  )
 })
 
 it("calibrates a panel and exports its scale and labels without selection artwork", async () => {
@@ -113,4 +119,38 @@ it("calibrates a panel and exports its scale and labels without selection artwor
   expect(screen.queryByText("10 mm")).toBeNull()
   fireEvent.click(screen.getByRole("checkbox", { name: m.scaleBar }))
   expect(screen.getByText("10 mm")).toBeTruthy()
+})
+
+it("uses the example to select a panel in the preview and recover from a PNG export error", async () => {
+  const context = {
+    fillRect: vi.fn(),
+    beginPath: vi.fn(),
+    ellipse: vi.fn(),
+    fill: vi.fn(),
+    stroke: vi.fn(),
+  }
+  vi.spyOn(HTMLCanvasElement.prototype, "getContext").mockReturnValue(
+    context as unknown as CanvasRenderingContext2D
+  )
+  vi.spyOn(HTMLCanvasElement.prototype, "toDataURL").mockReturnValue(
+    "data:image/png;base64,example"
+  )
+  vi.mocked(figurePng).mockRejectedValueOnce(new Error("PNG encoder"))
+  render(<Client messages={m} lang="en" />)
+  fireEvent.click(screen.getByRole("button", { name: m.example }))
+  const previews = screen
+    .getByRole("img", { name: m.preview })
+    .querySelectorAll("image")
+  fireEvent.click(previews[1]!)
+  const picker = screen.getByRole("combobox", {
+    name: m.panels,
+  }) as HTMLSelectElement
+  expect(picker.value).toBe("2")
+  fireEvent.click(screen.getByRole("button", { name: m.earlier }))
+  expect(
+    within(picker).getByRole("option", { name: "Panel A · Sample image 2" })
+  ).toBeTruthy()
+  fireEvent.click(screen.getByRole("button", { name: m.downloadPng }))
+  expect(await screen.findByText(m.exportFailed)).toBeTruthy()
+  expect(downloadBlob).not.toHaveBeenCalled()
 })

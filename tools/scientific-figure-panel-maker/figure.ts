@@ -36,11 +36,15 @@ function letterFor(index: number): string {
     : letterFor(Math.floor(index / 26) - 1) + character
 }
 
+type ScaleBar =
+  | { issue: "scaleIncomplete" | "barTooLong" }
+  | { width: number; length: number; unit: string }
+
 function calibratedBar(
   calibration: Calibration | undefined,
   scale: number,
   imageWidth: number
-) {
+): ScaleBar | undefined {
   if (!calibration?.enabled) return
   const { pixels, distance, length, unit } = calibration
   const reference = Number(pixels)
@@ -52,11 +56,13 @@ function calibratedBar(
       (value) => value <= 0 || !Number.isFinite(value)
     )
   ) {
-    return { issue: "scaleIncomplete" } as const
+    return { issue: "scaleIncomplete" }
   }
   const width = ((reference * bar) / actual) * scale
-  if (width > imageWidth - barInset * 2) return { issue: "barTooLong" } as const
-  return { width, length: bar, unit: unit.trim() }
+  if (width - imageWidth > imageWidth * Number.EPSILON * 8) {
+    return { issue: "barTooLong" }
+  }
+  return { width: Math.min(width, imageWidth), length: bar, unit: unit.trim() }
 }
 
 export function arrangeFigure(

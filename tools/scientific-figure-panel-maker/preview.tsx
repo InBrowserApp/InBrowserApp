@@ -108,7 +108,12 @@ export function FigurePreview({
             <image href={panel.src} x={x} y={y} width={width} height={height} />
             {bar && !("issue" in bar) && (
               <ScaleBar
-                x={x + width - barInset - bar.width}
+                x={
+                  x +
+                  width -
+                  bar.width -
+                  Math.min(barInset, (width - bar.width) / 2)
+                }
                 y={y + height + (height >= 40 ? -barInset : 24)}
                 width={bar.width}
                 label={`${format(bar.length)} ${bar.unit}`}

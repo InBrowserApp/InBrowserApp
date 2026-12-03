@@ -48,7 +48,7 @@ export function FigureControls({
   onSelect: (id: number) => void
   onMove: (direction: -1 | 1) => void
   onRemove: () => void
-  onCalibration: (calibration: Calibration) => void
+  onCalibration: (patch: Partial<Calibration>) => void
 }) {
   const index = tiles.findIndex(({ panel }) => panel.id === selected.id)
   const calibration = selected.calibration ?? emptyCalibration
@@ -146,10 +146,7 @@ export function FigureControls({
             type="checkbox"
             checked={calibration.enabled}
             onChange={(event) =>
-              onCalibration({
-                ...calibration,
-                enabled: event.currentTarget.checked,
-              })
+              onCalibration({ enabled: event.currentTarget.checked })
             }
           />
           <Ruler
@@ -175,10 +172,7 @@ export function FigureControls({
                     min="0"
                     value={calibration[key]}
                     onChange={(event) =>
-                      onCalibration({
-                        ...calibration,
-                        [key]: event.currentTarget.value,
-                      })
+                      onCalibration({ [key]: event.currentTarget.value })
                     }
                   />
                 </Field>
@@ -188,10 +182,7 @@ export function FigureControls({
                   className="h-10 sm:h-9"
                   value={calibration.unit}
                   onChange={(event) =>
-                    onCalibration({
-                      ...calibration,
-                      unit: event.currentTarget.value,
-                    })
+                    onCalibration({ unit: event.currentTarget.value })
                   }
                 />
               </Field>

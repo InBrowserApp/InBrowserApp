@@ -78,3 +78,14 @@ it("continues the panel sequence beyond Z and fits one panel to the full width",
   ).toEqual(["Z", "AA", "AB"])
   expect(arrangeFigure([source], 4, 12).columns).toBe(1)
 })
+
+it("keeps exact calibration for a narrow image and accepts a full-width scale bar", () => {
+  const narrow = {
+    ...calibrated,
+    width: 40,
+    height: 2000,
+  }
+  const [tile] = arrangeFigure([narrow], 1, 20).tiles
+  expect(tile!.width).toBeLessThan(30)
+  expect(tile!.bar).toEqual({ length: 10, unit: "µm", width: tile!.width })
+})
