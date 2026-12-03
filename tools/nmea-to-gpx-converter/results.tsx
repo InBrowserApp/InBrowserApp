@@ -16,8 +16,7 @@ export function Results({
   lang: string
   messages: Messages
 }) {
-  const number = new Intl.NumberFormat(lang, { maximumFractionDigits: 3 })
-  const format = (value: number) => number.format(value)
+  const { format } = new Intl.NumberFormat(lang, { maximumFractionDigits: 3 })
   return (
     <div className="space-y-4">
       {result.points ? (
@@ -70,9 +69,9 @@ export function Results({
           </h3>
           {result.diagnostics.length ? (
             <ul className="max-h-56 divide-y overflow-auto">
-              {result.diagnostics.map(({ kind, line, seconds }) => (
+              {result.diagnostics.map(({ kind, line, seconds }, index) => (
                 <li
-                  key={`${line}-${kind}`}
+                  key={`${line}-${kind}-${index}`}
                   className="grid grid-cols-[auto_1fr] gap-2 py-2"
                 >
                   <span className="font-medium whitespace-nowrap">

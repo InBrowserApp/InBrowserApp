@@ -77,17 +77,18 @@ function checksum(body: string) {
   return value
 }
 
-function readFix(text: string, line: number): Fix | DiagnosticKind | undefined {
-  const match = /\$([A-Z0-9]{2}(RMC|GGA),[^$]*)/i.exec(text)
-  if (!match) return undefined
-  const [body = "", check] = match[1]!.trim().split("*")
+function readFix(
+  sentence: string,
+  rmc: boolean,
+  line: number
+): Fix | DiagnosticKind {
+  const [body = "", check] = sentence.trim().split("*")
   if (check !== undefined) {
     const hex = /^([0-9a-f]{2})(?:\s|$)/i.exec(check)
     if (!hex || Number.parseInt(hex[1]!, 16) !== checksum(body))
       return "checksum"
   }
   const fields = body.split(",").map((field) => field.trim())
-  const rmc = match[2]!.toUpperCase() === "RMC"
   const validity = fields[rmc ? 2 : 6]
   if (rmc ? validity === "V" : validity === "0") return "invalidFix"
   if (rmc ? validity !== "A" : !/^[1-9]\d*$/.test(validity ?? ""))
@@ -144,6 +145,23 @@ function initialDate(fixes: Fix[]) {
   return date
 }
 
+function appendFix(fixes: Fix[], fix: Fix) {
+  const previous = fixes.at(-1)
+  if (
+    previous?.clock === fix.clock &&
+    (previous.date === undefined ||
+      fix.date === undefined ||
+      previous.date === fix.date) &&
+    Math.abs(previous.latitude - fix.latitude) <= 0.000015 &&
+    Math.abs(previous.longitude - fix.longitude) <= 0.000015
+  ) {
+    previous.date ??= fix.date
+    previous.elevation ??= fix.elevation
+  } else {
+    fixes.push(fix)
+  }
+}
+
 export function convertNmea(source: string, gapSeconds: number): Conversion {
   const diagnostics: Diagnostic[] = []
   const timeIssues: Diagnostic[] = []
@@ -157,9 +175,11 @@ export function convertNmea(source: string, gapSeconds: number): Conversion {
   const fixes: Fix[] = []
   for (const [index, text] of source.split(/\r\n|\n|\r/).entries()) {
     const line = index + 1
-    const fix = readFix(text, line)
-    if (typeof fix === "string") report(fix, line)
-    else if (fix) fixes.push(fix)
+    for (const match of text.matchAll(/\$([A-Z0-9]{2}(RMC|GGA),[^$]*)/gi)) {
+      const fix = readFix(match[1]!, match[2]!.toUpperCase() === "RMC", line)
+      if (typeof fix === "string") report(fix, line)
+      else appendFix(fixes, fix)
+    }
   }
 
   const date = initialDate(fixes)
@@ -174,19 +194,6 @@ export function convertNmea(source: string, gapSeconds: number): Conversion {
     else if (previous && crossedMidnight(previous.clock, fix.clock))
       currentDay += day
     const timestamp = currentDay + fix.clock
-    const last = segment.at(-1)
-    if (
-      last &&
-      timestamp === previousTime &&
-      Math.abs(fix.latitude - last.lat) <= 0.000015 &&
-      Math.abs(fix.longitude - last.lon) <= 0.000015
-    ) {
-      if (last.elevation === undefined && fix.elevation !== undefined) {
-        segment[segment.length - 1] = { ...last, elevation: fix.elevation }
-      }
-      continue
-    }
-
     if (previousTime !== undefined) {
       const elapsed = (timestamp - previousTime) / 1000
       if (elapsed < 0 || elapsed > gapSeconds) {

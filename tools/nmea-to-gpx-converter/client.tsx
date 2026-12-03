@@ -10,6 +10,8 @@ import { Results } from "./results"
 import type { Reply, Request } from "./conversion.worker"
 import type { Messages } from "./messages"
 
+const defaultGap = 30
+
 export default function Client({
   messages: m,
   lang,
@@ -21,9 +23,12 @@ export default function Client({
   const worker = useRef<Worker>(null)
   const id = useId()
   const [source, setSource] = useState<string | File>("")
-  const [gap, setGap] = useState("30")
+  const [gap, setGap] = useState(String(defaultGap))
   const [result, setResult] = useState<Reply | "working">()
+  const file = typeof source === "string" ? undefined : source
+  const sourceText = typeof source === "string" ? source : ""
   const gapLimit = Number(gap)
+  const validGap = Number.isFinite(gapLimit) && gapLimit >= 1
 
   useEffect(() => () => worker.current?.terminate(), [])
 
@@ -57,15 +62,14 @@ export default function Client({
   }
 
   function open(file: File) {
-    if (!Number.isFinite(gapLimit) || gapLimit < 1) {
+    if (validGap) {
+      convert(file, gapLimit)
+    } else {
       stop()
       setSource(file)
-      return
     }
-    convert(file, gapLimit)
   }
 
-  const file = typeof source === "string" ? undefined : source
   const filename = file
     ? `${file.name.replace(/\.[^.]*$/, "") || "track"}.gpx`
     : "nmea-track.gpx"
@@ -126,11 +130,12 @@ export default function Client({
         <Textarea
           id={id}
           aria-describedby={`${id}-help`}
-          className="min-h-48 font-mono text-sm"
+          className="field-sizing-fixed h-32 max-h-64 resize-y overflow-auto font-mono sm:h-40"
           dir="ltr"
           spellCheck={false}
           placeholder="$GNRMC,162001.00,A,…"
-          value={typeof source === "string" ? source : ""}
+          value={sourceText}
+          wrap="off"
           onChange={(event) => {
             stop()
             setSource(event.target.value)
@@ -143,6 +148,7 @@ export default function Client({
             dir="ltr"
             type="number"
             min={1}
+            step="any"
             required
             value={gap}
             onChange={(event) => {
@@ -154,9 +160,7 @@ export default function Client({
         <div className="flex flex-wrap gap-2">
           <Button
             type="submit"
-            disabled={
-              result === "working" || (!file && !(source as string).trim())
-            }
+            disabled={result === "working" || (!file && !sourceText.trim())}
           >
             <Route aria-hidden="true" />
             {m.convert}
@@ -165,9 +169,8 @@ export default function Client({
             type="button"
             variant="outline"
             onClick={() => {
-              const seconds = gapLimit >= 1 ? gapLimit : 30
-              setGap(String(seconds))
-              convert(example, seconds)
+              if (!validGap) setGap(String(defaultGap))
+              convert(example, validGap ? gapLimit : defaultGap)
             }}
           >
             {m.example}

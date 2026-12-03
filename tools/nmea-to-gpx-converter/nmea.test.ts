@@ -15,6 +15,35 @@ function checked(sentence: string) {
 }
 
 describe("NMEA to GPX", () => {
+  it("reads checksum-valid sentences in a serial capture without line endings", () => {
+    const result = convertNmea(
+      [rmc("120000", "170526"), gga("120000"), rmc("120001", "170526")]
+        .map(checked)
+        .join(""),
+      30
+    )
+    expect(result.points).toBe(2)
+    expect(result.segments[0]?.[0]?.elevation).toBe(14.2)
+    expect(result.diagnostics).toEqual([])
+  })
+
+  it("uses the matched RMC date to distinguish a clock reset from midnight", () => {
+    const result = convertNmea(
+      [rmc("230000", "170526"), gga("010000"), rmc("010000", "170526")].join(
+        "\n"
+      ),
+      30
+    )
+    expect(result.points).toBe(2)
+    expect(result.segments[1]?.[0]).toMatchObject({
+      elevation: 14.2,
+      time: "2026-05-17T01:00:00.000Z",
+    })
+    expect(result.diagnostics).toEqual([
+      { kind: "backward", line: 2, seconds: 79200 },
+    ])
+  })
+
   it("combines matched RMC and GGA and splits at clock discontinuities", () => {
     const result = convertNmea(example, 30)
     expect(result.points).toBe(6)
