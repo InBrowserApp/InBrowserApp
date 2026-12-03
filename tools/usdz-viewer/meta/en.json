@@ -1,0 +1,4 @@
+{
+  "name": "USDZ Viewer",
+  "description": "Open USDZ 3D models in your browser. Rotate and zoom to inspect geometry, supported materials and embedded textures without uploading the file."
+}

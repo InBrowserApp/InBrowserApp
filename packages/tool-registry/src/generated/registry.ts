@@ -99531,6 +99531,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "usdz-viewer",
+    category: "3d-cad",
+    icon: "box",
+    tags: [
+      "usdz",
+      "usd",
+      "universal scene description",
+      "ar quick look",
+      "3d model",
+      "textures",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض USDZ",
+        description:
+          "افتح نماذج USDZ ثلاثية الأبعاد في متصفحك. دوّر النموذج وغيّر مستوى التكبير لفحص شكله الهندسي والمواد المدعومة وصور الخامات المضمّنة، من دون رفع الملف.",
+      },
+      de: {
+        name: "USDZ-Betrachter",
+        description:
+          "Öffne 3D-Modelle im USDZ-Format im Browser. Drehe das Modell und zoome, um die Geometrie, unterstützte Materialien und eingebettete Texturen ohne Upload zu prüfen.",
+      },
+      en: {
+        name: "USDZ Viewer",
+        description:
+          "Open USDZ 3D models in your browser. Rotate and zoom to inspect geometry, supported materials and embedded textures without uploading the file.",
+      },
+      es: {
+        name: "Visor de USDZ",
+        description:
+          "Abre modelos 3D en formato USDZ en tu navegador. Gira el modelo y ajusta el zoom para examinar la geometría, los materiales compatibles y las texturas incrustadas sin subir el archivo.",
+      },
+      fr: {
+        name: "Visionneuse USDZ",
+        description:
+          "Ouvrez vos modèles 3D USDZ dans le navigateur. Faites-les pivoter et zoomez pour examiner leur géométrie, les matériaux pris en charge et les textures intégrées sans envoyer de fichier.",
+      },
+      he: {
+        name: "מציג USDZ",
+        description:
+          "פתחו מודלים תלת־ממדיים של USDZ בדפדפן. סובבו את המודל ושנו את הזום כדי לבדוק את הגאומטריה, החומרים הנתמכים והמרקמים המוטמעים, בלי להעלות את הקובץ.",
+      },
+      hi: {
+        name: "USDZ व्यूअर",
+        description:
+          "अपने ब्राउज़र में USDZ 3D मॉडल खोलें। फ़ाइल अपलोड किए बिना मॉडल को घुमाएँ और ज़ूम करके उसकी ज्यामिति, समर्थित मटीरियल और फ़ाइल में शामिल टेक्सचर देखें।",
+      },
+      id: {
+        name: "Penampil USDZ",
+        description:
+          "Buka model 3D USDZ di browser. Putar dan ubah skala tampilan untuk memeriksa geometri, material yang didukung, dan tekstur yang disematkan tanpa mengunggah file.",
+      },
+      it: {
+        name: "Visualizzatore USDZ",
+        description:
+          "Apri modelli 3D in formato USDZ nel browser. Ruota il modello e usa lo zoom per esaminare geometria, materiali supportati e texture incorporate senza inviare il file a un server.",
+      },
+      ja: {
+        name: "USDZ ビューアー",
+        description:
+          "ブラウザーで USDZ 形式の 3D モデルを開きます。ファイルをアップロードせずに、回転や拡大縮小で形状、対応するマテリアル、埋め込みテクスチャを確認できます。",
+      },
+      ko: {
+        name: "USDZ 뷰어",
+        description:
+          "브라우저에서 USDZ 3D 모델을 열어 보세요. 파일을 업로드하지 않고 회전과 확대/축소로 형상, 지원되는 재질 및 내장 텍스처를 살펴볼 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar USDZ",
+        description:
+          "Buka model 3D USDZ dalam pelayar. Putar dan zum untuk memeriksa geometri, bahan yang disokong dan tekstur yang dibenamkan tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "USDZ-viewer",
+        description:
+          "Open 3D-modellen in USDZ-formaat in je browser. Draai en zoom om de geometrie, ondersteunde materialen en ingesloten texturen te bekijken zonder het bestand te uploaden.",
+      },
+      no: {
+        name: "USDZ-viser",
+        description:
+          "Åpne 3D-modeller i USDZ-format i nettleseren. Roter og zoom for å undersøke geometrien, materialene som støttes, og innebygde teksturer uten å laste opp filen.",
+      },
+      pl: {
+        name: "Przeglądarka plików USDZ",
+        description:
+          "Otwieraj modele 3D w formacie USDZ w przeglądarce. Obracaj je i powiększaj, aby sprawdzić geometrię, obsługiwane materiały i osadzone tekstury bez przesyłania pliku.",
+      },
+      pt: {
+        name: "Visualizador de USDZ",
+        description:
+          "Abra modelos 3D em formato USDZ no navegador. Gire o modelo e use o zoom para conferir a geometria, os materiais compatíveis e as texturas incorporadas sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Просмотр USDZ",
+        description:
+          "Открывайте 3D-модели USDZ в браузере. Поворачивайте модель и меняйте масштаб, чтобы рассмотреть геометрию, поддерживаемые материалы и встроенные текстуры без отправки файла.",
+      },
+      sv: {
+        name: "USDZ-visare",
+        description:
+          "Öppna 3D-modeller i USDZ-format i webbläsaren. Rotera och zooma för att granska geometri, material som stöds och inbäddade texturer utan att ladda upp filen.",
+      },
+      th: {
+        name: "โปรแกรมดู USDZ",
+        description:
+          "เปิดโมเดล 3 มิติ USDZ ในเบราว์เซอร์ หมุนและซูมเพื่อตรวจสอบรูปทรง วัสดุที่รองรับ และเท็กซ์เจอร์ที่ฝังในไฟล์โดยไม่ต้องอัปโหลด",
+      },
+      tr: {
+        name: "USDZ Görüntüleyici",
+        description:
+          "USDZ 3B modellerini tarayıcınızda açın. Dosyayı yüklemeden modeli döndürün ve yakınlaştırarak geometrisini, desteklenen malzemelerini ve gömülü dokularını inceleyin.",
+      },
+      vi: {
+        name: "Trình xem USDZ",
+        description:
+          "Mở mô hình 3D USDZ trong trình duyệt. Xoay và thu phóng để kiểm tra hình học, vật liệu được hỗ trợ và họa tiết nhúng mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "USDZ 查看器",
+        description:
+          "在浏览器中打开 USDZ 3D 模型。旋转和缩放模型，查看几何结构、支持的材质和嵌入的纹理，无需上传文件。",
+      },
+      "zh-TW": {
+        name: "USDZ 檢視器",
+        description:
+          "在瀏覽器中開啟 USDZ 3D 模型。旋轉及縮放模型，查看幾何結構、支援的材質和內嵌貼圖，無須上傳檔案。",
+      },
+    },
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["gltf-viewer"],
+  },
+  {
     slug: "user-agent-parser",
     category: "web",
     icon: "globe",
@@ -208499,6 +208632,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "serial-terminal",
       "bluetooth-le-explorer",
     ],
+  },
+  "usdz-viewer": {
+    slug: "usdz-viewer",
+    category: "3d-cad",
+    icon: "box",
+    tags: [
+      "usdz",
+      "usd",
+      "universal scene description",
+      "ar quick look",
+      "3d model",
+      "textures",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض USDZ",
+        description:
+          "افتح نماذج USDZ ثلاثية الأبعاد في متصفحك. دوّر النموذج وغيّر مستوى التكبير لفحص شكله الهندسي والمواد المدعومة وصور الخامات المضمّنة، من دون رفع الملف.",
+      },
+      de: {
+        name: "USDZ-Betrachter",
+        description:
+          "Öffne 3D-Modelle im USDZ-Format im Browser. Drehe das Modell und zoome, um die Geometrie, unterstützte Materialien und eingebettete Texturen ohne Upload zu prüfen.",
+      },
+      en: {
+        name: "USDZ Viewer",
+        description:
+          "Open USDZ 3D models in your browser. Rotate and zoom to inspect geometry, supported materials and embedded textures without uploading the file.",
+      },
+      es: {
+        name: "Visor de USDZ",
+        description:
+          "Abre modelos 3D en formato USDZ en tu navegador. Gira el modelo y ajusta el zoom para examinar la geometría, los materiales compatibles y las texturas incrustadas sin subir el archivo.",
+      },
+      fr: {
+        name: "Visionneuse USDZ",
+        description:
+          "Ouvrez vos modèles 3D USDZ dans le navigateur. Faites-les pivoter et zoomez pour examiner leur géométrie, les matériaux pris en charge et les textures intégrées sans envoyer de fichier.",
+      },
+      he: {
+        name: "מציג USDZ",
+        description:
+          "פתחו מודלים תלת־ממדיים של USDZ בדפדפן. סובבו את המודל ושנו את הזום כדי לבדוק את הגאומטריה, החומרים הנתמכים והמרקמים המוטמעים, בלי להעלות את הקובץ.",
+      },
+      hi: {
+        name: "USDZ व्यूअर",
+        description:
+          "अपने ब्राउज़र में USDZ 3D मॉडल खोलें। फ़ाइल अपलोड किए बिना मॉडल को घुमाएँ और ज़ूम करके उसकी ज्यामिति, समर्थित मटीरियल और फ़ाइल में शामिल टेक्सचर देखें।",
+      },
+      id: {
+        name: "Penampil USDZ",
+        description:
+          "Buka model 3D USDZ di browser. Putar dan ubah skala tampilan untuk memeriksa geometri, material yang didukung, dan tekstur yang disematkan tanpa mengunggah file.",
+      },
+      it: {
+        name: "Visualizzatore USDZ",
+        description:
+          "Apri modelli 3D in formato USDZ nel browser. Ruota il modello e usa lo zoom per esaminare geometria, materiali supportati e texture incorporate senza inviare il file a un server.",
+      },
+      ja: {
+        name: "USDZ ビューアー",
+        description:
+          "ブラウザーで USDZ 形式の 3D モデルを開きます。ファイルをアップロードせずに、回転や拡大縮小で形状、対応するマテリアル、埋め込みテクスチャを確認できます。",
+      },
+      ko: {
+        name: "USDZ 뷰어",
+        description:
+          "브라우저에서 USDZ 3D 모델을 열어 보세요. 파일을 업로드하지 않고 회전과 확대/축소로 형상, 지원되는 재질 및 내장 텍스처를 살펴볼 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar USDZ",
+        description:
+          "Buka model 3D USDZ dalam pelayar. Putar dan zum untuk memeriksa geometri, bahan yang disokong dan tekstur yang dibenamkan tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "USDZ-viewer",
+        description:
+          "Open 3D-modellen in USDZ-formaat in je browser. Draai en zoom om de geometrie, ondersteunde materialen en ingesloten texturen te bekijken zonder het bestand te uploaden.",
+      },
+      no: {
+        name: "USDZ-viser",
+        description:
+          "Åpne 3D-modeller i USDZ-format i nettleseren. Roter og zoom for å undersøke geometrien, materialene som støttes, og innebygde teksturer uten å laste opp filen.",
+      },
+      pl: {
+        name: "Przeglądarka plików USDZ",
+        description:
+          "Otwieraj modele 3D w formacie USDZ w przeglądarce. Obracaj je i powiększaj, aby sprawdzić geometrię, obsługiwane materiały i osadzone tekstury bez przesyłania pliku.",
+      },
+      pt: {
+        name: "Visualizador de USDZ",
+        description:
+          "Abra modelos 3D em formato USDZ no navegador. Gire o modelo e use o zoom para conferir a geometria, os materiais compatíveis e as texturas incorporadas sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Просмотр USDZ",
+        description:
+          "Открывайте 3D-модели USDZ в браузере. Поворачивайте модель и меняйте масштаб, чтобы рассмотреть геометрию, поддерживаемые материалы и встроенные текстуры без отправки файла.",
+      },
+      sv: {
+        name: "USDZ-visare",
+        description:
+          "Öppna 3D-modeller i USDZ-format i webbläsaren. Rotera och zooma för att granska geometri, material som stöds och inbäddade texturer utan att ladda upp filen.",
+      },
+      th: {
+        name: "โปรแกรมดู USDZ",
+        description:
+          "เปิดโมเดล 3 มิติ USDZ ในเบราว์เซอร์ หมุนและซูมเพื่อตรวจสอบรูปทรง วัสดุที่รองรับ และเท็กซ์เจอร์ที่ฝังในไฟล์โดยไม่ต้องอัปโหลด",
+      },
+      tr: {
+        name: "USDZ Görüntüleyici",
+        description:
+          "USDZ 3B modellerini tarayıcınızda açın. Dosyayı yüklemeden modeli döndürün ve yakınlaştırarak geometrisini, desteklenen malzemelerini ve gömülü dokularını inceleyin.",
+      },
+      vi: {
+        name: "Trình xem USDZ",
+        description:
+          "Mở mô hình 3D USDZ trong trình duyệt. Xoay và thu phóng để kiểm tra hình học, vật liệu được hỗ trợ và họa tiết nhúng mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "USDZ 查看器",
+        description:
+          "在浏览器中打开 USDZ 3D 模型。旋转和缩放模型，查看几何结构、支持的材质和嵌入的纹理，无需上传文件。",
+      },
+      "zh-TW": {
+        name: "USDZ 檢視器",
+        description:
+          "在瀏覽器中開啟 USDZ 3D 模型。旋轉及縮放模型，查看幾何結構、支援的材質和內嵌貼圖，無須上傳檔案。",
+      },
+    },
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["gltf-viewer"],
   },
   "user-agent-parser": {
     slug: "user-agent-parser",

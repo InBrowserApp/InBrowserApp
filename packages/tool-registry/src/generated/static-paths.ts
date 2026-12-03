@@ -69646,6 +69646,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "usdz-viewer",
+    language: "ar",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "de",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "en",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "es",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "fr",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "he",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "hi",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "id",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "it",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "ja",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "ko",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "ms",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "nl",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "no",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "pl",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "pt",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "ru",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "sv",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "th",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "tr",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "vi",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "user-agent-parser",
     language: "ar",
   },
