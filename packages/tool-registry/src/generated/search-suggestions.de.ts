@@ -2518,6 +2518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "PDF auf mehrere Blätter drucken",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "PDF in CBZ umwandeln",
     slug: "pdf-to-cbz-converter",

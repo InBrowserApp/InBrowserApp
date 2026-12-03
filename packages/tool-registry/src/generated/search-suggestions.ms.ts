@@ -2518,6 +2518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "Cetak PDF pada Beberapa Helaian",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "Penukar PDF kepada CBZ",
     slug: "pdf-to-cbz-converter",

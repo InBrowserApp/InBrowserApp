@@ -2518,6 +2518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "PDF 拼接列印",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "PDF 轉 CBZ",
     slug: "pdf-to-cbz-converter",

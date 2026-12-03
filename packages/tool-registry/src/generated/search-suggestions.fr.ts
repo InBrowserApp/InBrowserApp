@@ -2518,6 +2518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "Impression PDF en mosaïque",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "Convertisseur PDF en CBZ",
     slug: "pdf-to-cbz-converter",

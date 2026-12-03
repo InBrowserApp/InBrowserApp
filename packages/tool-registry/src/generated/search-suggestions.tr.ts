@@ -2518,6 +2518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "PDF'yi Birden Fazla Yaprağa Yazdırma",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "PDF’den CBZ’ye Dönüştürücü",
     slug: "pdf-to-cbz-converter",

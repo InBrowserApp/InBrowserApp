@@ -2518,6 +2518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "Skriv ut PDF på flera ark",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "Konverterare från PDF till CBZ",
     slug: "pdf-to-cbz-converter",

@@ -64515,6 +64515,142 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pdf-tiler",
+    category: "pdf",
+    icon: "layout-grid",
+    tags: [
+      "pdf",
+      "print",
+      "tile",
+      "poster",
+      "sewing",
+      "pattern",
+      "paper",
+      "a0",
+      "a1",
+      "a4",
+      "letter",
+      "offline",
+    ],
+    locales: {
+      ar: {
+        name: "طباعة PDF على عدة أوراق",
+        description:
+          "قسّم ملف PDF كبيرًا للطباعة بحجمه الأصلي على عدة أوراق بمقاس A4 أو US Letter أو مقاس مخصص. اطبع الملصقات وباترونات الخياطة والمخططات وجمّعها باستخدام التداخل وعلامات القص ومربع المعايرة.",
+      },
+      de: {
+        name: "PDF auf mehrere Blätter drucken",
+        description:
+          "Große PDFs in Originalgröße auf A4, US Letter oder eigenes Papierformat aufteilen. Poster, Schnittmuster und Pläne mit Überlappung, Schnittmarken und Kontrollquadrat drucken.",
+      },
+      en: {
+        name: "PDF Tiler",
+        description:
+          "Split a large PDF across A4, US Letter, or custom sheets at 100% scale. Print and assemble posters, sewing patterns, and plans with overlap, cut marks, and a test square.",
+      },
+      es: {
+        name: "Imprimir PDF en varias hojas",
+        description:
+          "Divide un PDF grande en hojas A4, carta o de tamaño personalizado al 100 %. Imprime y monta pósteres, patrones de costura y planos con superposición, marcas de corte y un cuadrado de prueba.",
+      },
+      fr: {
+        name: "Impression PDF en mosaïque",
+        description:
+          "Découpez un PDF en feuilles A4, Lettre US ou sur mesure. Imprimez affiches, patrons de couture et plans à 100 % avec chevauchement, repères de coupe et carré de contrôle.",
+      },
+      he: {
+        name: "הדפסת PDF על כמה דפים",
+        description:
+          "חלקו PDF גדול לכמה גיליונות A4,‏ US Letter או גודל מותאם אישית, בקנה מידה של 100%. הדפיסו והרכיבו פוסטרים, גזרות תפירה ושרטוטים עם חפיפה, סימני חיתוך וריבוע כיול.",
+      },
+      hi: {
+        name: "कई शीट पर PDF प्रिंट करें",
+        description:
+          "बड़े PDF को 100% स्केल पर A4, US Letter या अपने चुने हुए आकार की शीटों में बाँटें। ओवरलैप, काटने के निशान और माप जाँचने वाले वर्ग की मदद से पोस्टर, सिलाई पैटर्न और नक्शे प्रिंट करके जोड़ें।",
+      },
+      id: {
+        name: "Cetak PDF di Beberapa Lembar",
+        description:
+          "Bagi PDF berukuran besar ke lembar A4, US Letter, atau ukuran khusus dengan skala 100%. Cetak dan susun poster, pola jahit, dan denah dengan area tumpang tindih, tanda potong, dan kotak uji.",
+      },
+      it: {
+        name: "Stampa PDF su più fogli",
+        description:
+          "Dividi un PDF di grande formato in fogli A4, Letter USA o personalizzati in scala 1:1. Stampa e assembla poster, cartamodelli e planimetrie con sovrapposizione, segni di taglio e un quadrato di prova.",
+      },
+      ja: {
+        name: "PDF分割印刷",
+        description:
+          "大きなPDFを原寸大のままA4、USレター、または任意の用紙に分割。重なり、裁ちトンボ、確認用の正方形を付けて、ポスターや型紙、図面を印刷・組み立てられます。",
+      },
+      ko: {
+        name: "PDF 분할 인쇄",
+        description:
+          "큰 PDF를 실제 크기 그대로 A4, US Letter 또는 사용자 지정 용지에 나누어 인쇄하세요. 겹침, 재단 표시, 확인용 정사각형을 사용해 포스터, 재봉 패턴, 도면을 이어 붙일 수 있습니다.",
+      },
+      ms: {
+        name: "Cetak PDF pada Beberapa Helaian",
+        description:
+          "Bahagikan PDF besar kepada helaian A4, US Letter atau saiz tersuai pada skala 100%. Cetak dan cantum poster, pola jahitan dan pelan dengan tindihan, tanda potong dan petak ujian.",
+      },
+      nl: {
+        name: "PDF opdelen voor afdrukken",
+        description:
+          "Verdeel een grote PDF op ware grootte over A4, US Letter of vellen op maat. Print en monteer posters, naaipatronen en tekeningen met overlap, snijmarkeringen en een controlevierkant.",
+      },
+      no: {
+        name: "Skriv ut PDF på flere ark",
+        description:
+          "Del en stor PDF over A4, US Letter eller egendefinerte ark i målestokk 1:1. Skriv ut og sett sammen plakater, symønstre og tegninger med overlapp, skjæremerker og kontrollrute.",
+      },
+      pl: {
+        name: "Drukowanie PDF na wielu arkuszach",
+        description:
+          "Podziel duży PDF w skali 1:1 na arkusze A4, US Letter lub o własnym formacie. Drukuj i sklejaj plakaty, wykroje i plany przy użyciu zakładek, znaczników cięcia i kwadratu kontrolnego.",
+      },
+      pt: {
+        name: "Imprimir PDF em várias folhas",
+        description:
+          "Divida um PDF grande em folhas A4, Carta ou de tamanho personalizado em escala de 100%. Imprima e monte pôsteres, moldes de costura e plantas com sobreposição, marcas de corte e um quadrado de teste.",
+      },
+      ru: {
+        name: "Печать PDF на нескольких листах",
+        description:
+          "Разбейте большой PDF на листы A4, US Letter или своего формата в масштабе 100 %. Печатайте и склеивайте плакаты, выкройки и чертежи с нахлёстом, метками обрезки и контрольным квадратом.",
+      },
+      sv: {
+        name: "Skriv ut PDF på flera ark",
+        description:
+          "Dela upp en stor PDF på A4, US Letter eller egna pappersformat i skala 1:1. Skriv ut och sätt ihop affischer, sömnadsmönster och ritningar med överlappning, skärmärken och kontrollkvadrat.",
+      },
+      th: {
+        name: "แบ่ง PDF สำหรับพิมพ์",
+        description:
+          "แบ่ง PDF ขนาดใหญ่ลงบนกระดาษ A4, US Letter หรือขนาดกำหนดเองที่มาตราส่วน 100% พิมพ์และต่อโปสเตอร์ แพตเทิร์นตัดเย็บ และแบบแปลนด้วยส่วนซ้อนทับ เครื่องหมายตัด และสี่เหลี่ยมทดสอบ",
+      },
+      tr: {
+        name: "PDF'yi Birden Fazla Yaprağa Yazdırma",
+        description:
+          "Büyük PDF'leri gerçek boyutunda A4, US Letter veya özel boyutlu kâğıtlara bölün. Posterleri, dikiş kalıplarını ve planları bindirme payı, kesim işaretleri ve kontrol karesiyle yazdırıp birleştirin.",
+      },
+      vi: {
+        name: "Chia PDF để in",
+        description:
+          "Chia PDF khổ lớn thành các tờ A4, US Letter hoặc khổ tùy chỉnh ở tỷ lệ 100%. In và ghép áp phích, rập may, bản vẽ với phần chồng lề, dấu cắt và ô vuông kiểm tra.",
+      },
+      "zh-CN": {
+        name: "PDF 拼接打印",
+        description:
+          "将大幅 PDF 按原尺寸拆到多张 A4、US Letter 或自定义纸张上。用拼接重叠、裁切标记和校准方块，在家打印并拼接海报、缝纫纸样和图纸。",
+      },
+      "zh-TW": {
+        name: "PDF 拼接列印",
+        description:
+          "將大尺寸 PDF 以 100% 原比例拆成多張 A4、US Letter 或自訂尺寸紙張。使用重疊區、裁切標記和尺寸校正方格，輕鬆列印並拼接海報、裁縫紙型和圖面。",
+      },
+    },
+  },
+  {
     slug: "pdf-to-cbz-converter",
     category: "ebook",
     secondaryCategories: ["pdf"],

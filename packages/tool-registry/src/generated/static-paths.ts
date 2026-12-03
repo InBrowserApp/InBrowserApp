@@ -46278,6 +46278,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pdf-tiler",
+    language: "ar",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "de",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "en",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "es",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "fr",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "he",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "hi",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "id",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "it",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "ja",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "ko",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "ms",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "nl",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "no",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "pl",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "pt",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "ru",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "sv",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "th",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "tr",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "vi",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "zh-CN",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "zh-TW",
+  },
+  {
     slug: "pdf-to-cbz-converter",
     language: "ar",
   },
