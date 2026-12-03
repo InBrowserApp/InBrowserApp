@@ -1,0 +1,4 @@
+{
+  "name": "E-Fatura Görüntüleyici (XRechnung ve ZUGFeRD)",
+  "description": "XRechnung XML dosyalarını ve ZUGFeRD veya Factur-X PDF’lerini çevrimiçi açın. Alıcı, satıcı, fatura kalemleri, KDV ve toplamları doğrudan tarayıcınızda görüntüleyin."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Visor de facturas electrónicas (XRechnung y ZUGFeRD)",
+  "description": "Abre archivos XML de XRechnung y PDF de ZUGFeRD o Factur-X en línea. Consulta el proveedor, el comprador, las líneas, el IVA y los totales de la factura sin subir el archivo."
+}

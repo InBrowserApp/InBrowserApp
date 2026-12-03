@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse de factures électroniques (XRechnung et ZUGFeRD)",
+  "description": "Ouvrez les XML XRechnung et les PDF ZUGFeRD ou Factur-X. Consultez l’acheteur, le vendeur, les lignes, la TVA et les totaux en local dans votre navigateur."
+}

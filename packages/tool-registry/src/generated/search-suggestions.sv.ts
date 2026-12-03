@@ -988,6 +988,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dynamic-geometry",
   },
   {
+    category: "document",
+    name: "Visare för e-fakturor (XRechnung och ZUGFeRD)",
+    slug: "e-invoice-viewer",
+  },
+  {
     category: "ebook",
     name: "Konverterare från e-bok till TXT / HTML",
     slug: "ebook-text-html-export",

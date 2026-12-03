@@ -1,0 +1,4 @@
+{
+  "name": "Viser for e-fakturaer (XRechnung og ZUGFeRD)",
+  "description": "Åpne XRechnung som XML og ZUGFeRD eller Factur-X som PDF på nett. Se kjøper, selger, fakturalinjer, merverdiavgift og totalbeløp i nettleseren uten å laste opp filen."
+}
