@@ -1,0 +1,4 @@
+{
+  "name": "Höjdprofil från DEM",
+  "description": "Öppna en digital höjdmodell i GeoTIFF-format och rita en linje för att visa höjden längs sträckan. Exportera provvärdena som CSV eller ladda ner profilen som SVG till en rapport."
+}

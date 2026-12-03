@@ -22362,6 +22362,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["display-tests"],
   },
   {
+    slug: "dem-elevation-profile",
+    category: "geo",
+    icon: "chart-spline",
+    tags: [
+      "dem",
+      "geotiff",
+      "elevation",
+      "terrain",
+      "profile",
+      "slope",
+      "csv",
+      "gis",
+    ],
+    locales: {
+      ar: {
+        name: "منحنى الارتفاع من نموذج DEM",
+        description:
+          "افتح نموذج ارتفاع رقمي بصيغة GeoTIFF وارسم خطًا لعرض تغيّر الارتفاع مع المسافة. صدّر العينات بصيغة CSV أو نزّل المنحنى بصيغة SVG لإدراجه في تقرير.",
+      },
+      de: {
+        name: "Höhenprofil aus einem DGM",
+        description:
+          "Öffne ein digitales Geländemodell als GeoTIFF und zeichne eine Linie, um die Höhe über der Entfernung darzustellen. Exportiere die Messpunkte als CSV oder lade das Profil für einen Bericht als SVG herunter.",
+      },
+      en: {
+        name: "DEM Elevation Profile",
+        description:
+          "Open a GeoTIFF digital elevation model and draw a line to plot elevation against distance. Export the samples as CSV or download the profile as an SVG for a report.",
+      },
+      es: {
+        name: "Perfil de elevación de un MDE",
+        description:
+          "Abre un modelo digital de elevación en GeoTIFF y dibuja una línea para ver la elevación en función de la distancia. Exporta las muestras en CSV o descarga el perfil en SVG para un informe.",
+      },
+      fr: {
+        name: "Profil d’altitude d’un MNT",
+        description:
+          "Ouvrez un modèle numérique de terrain au format GeoTIFF et tracez une ligne pour visualiser l’altitude en fonction de la distance. Exportez les échantillons en CSV ou téléchargez le profil en SVG pour un rapport.",
+      },
+      he: {
+        name: "פרופיל גובה ממודל DEM",
+        description:
+          "פתחו מודל גבהים דיגיטלי בפורמט GeoTIFF וציירו קו כדי להציג את הגובה לאורך הדרך. ייצאו את הדגימות כ־CSV או הורידו את הפרופיל כ־SVG לשילוב בדוח.",
+      },
+      hi: {
+        name: "DEM से ऊँचाई प्रोफ़ाइल",
+        description:
+          "GeoTIFF डिजिटल ऊँचाई मॉडल खोलें और दूरी के साथ ऊँचाई में बदलाव देखने के लिए रेखा खींचें। नमूने CSV में निर्यात करें या रिपोर्ट के लिए प्रोफ़ाइल SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Profil Elevasi DEM",
+        description:
+          "Buka model elevasi digital GeoTIFF dan gambar garis untuk melihat elevasi menurut jarak. Ekspor hasil sampel ke CSV atau unduh grafik profil dalam format SVG untuk laporan.",
+      },
+      it: {
+        name: "Profilo di elevazione da DEM",
+        description:
+          "Apri un modello digitale di elevazione in formato GeoTIFF e traccia una linea per visualizzare l’elevazione in funzione della distanza. Esporta i campioni in CSV o scarica il profilo in SVG per una relazione.",
+      },
+      ja: {
+        name: "DEM 標高断面図",
+        description:
+          "GeoTIFF 形式の数値標高モデルを開いて線を引き、距離に沿った標高の変化を表示します。サンプルを CSV に書き出したり、報告書用の断面図を SVG で保存したりできます。",
+      },
+      ko: {
+        name: "DEM 고도 프로파일",
+        description:
+          "GeoTIFF 수치표고모델을 열고 선을 그려 거리에 따른 고도 변화를 확인하세요. 표본을 CSV로 내보내거나 보고서에 넣을 프로파일을 SVG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Profil Ketinggian DEM",
+        description:
+          "Buka model ketinggian digital GeoTIFF dan lukis garisan untuk memplot ketinggian mengikut jarak. Eksport sampel sebagai CSV atau muat turun profil sebagai SVG untuk laporan.",
+      },
+      nl: {
+        name: "Hoogteprofiel uit een DEM",
+        description:
+          "Open een digitaal hoogtemodel in GeoTIFF-formaat en teken een lijn om de hoogte tegen de afstand uit te zetten. Exporteer de meetwaarden als CSV of download het profiel als SVG voor een rapport.",
+      },
+      no: {
+        name: "Høydeprofil fra DEM",
+        description:
+          "Åpne en digital høydemodell i GeoTIFF-format og tegn en linje for å se høyden langs strekningen. Eksporter måleverdiene som CSV eller last ned profilen som SVG til en rapport.",
+      },
+      pl: {
+        name: "Profil wysokościowy z modelu DEM",
+        description:
+          "Otwórz numeryczny model terenu w formacie GeoTIFF i narysuj linię, aby zobaczyć wykres wysokości wzdłuż tej linii. Wyeksportuj próbki do CSV lub pobierz profil w formacie SVG do raportu.",
+      },
+      pt: {
+        name: "Perfil de elevação de um MDE",
+        description:
+          "Abra um modelo digital de elevação em GeoTIFF e trace uma linha para visualizar a elevação em função da distância. Exporte as amostras em CSV ou baixe o perfil em SVG para usar em um relatório.",
+      },
+      ru: {
+        name: "Профиль высот по ЦМР",
+        description:
+          "Откройте цифровую модель рельефа в формате GeoTIFF и проведите линию, чтобы построить профиль высот вдоль неё. Экспортируйте значения в CSV или скачайте профиль в SVG для отчёта.",
+      },
+      sv: {
+        name: "Höjdprofil från DEM",
+        description:
+          "Öppna en digital höjdmodell i GeoTIFF-format och rita en linje för att visa höjden längs sträckan. Exportera provvärdena som CSV eller ladda ner profilen som SVG till en rapport.",
+      },
+      th: {
+        name: "หน้าตัดระดับความสูงจาก DEM",
+        description:
+          "เปิดแบบจำลองระดับความสูงเชิงเลขในไฟล์ GeoTIFF แล้วลากเส้นเพื่อดูระดับความสูงตามระยะทาง ส่งออกค่าตัวอย่างเป็น CSV หรือดาวน์โหลดหน้าตัดเป็น SVG สำหรับใส่ในรายงาน",
+      },
+      tr: {
+        name: "DEM Yükseklik Profili",
+        description:
+          "GeoTIFF biçimindeki sayısal yükseklik modelini açın ve bir çizgi çizerek yüksekliğin mesafeye göre değişimini görün. Örnekleri CSV olarak dışa aktarın veya rapora eklemek için profili SVG olarak indirin.",
+      },
+      vi: {
+        name: "Mặt cắt cao độ từ DEM",
+        description:
+          "Mở mô hình số độ cao GeoTIFF và vẽ một đường để biểu diễn cao độ theo khoảng cách. Xuất các mẫu dưới dạng CSV hoặc tải mặt cắt SVG để đưa vào báo cáo.",
+      },
+      "zh-CN": {
+        name: "DEM 高程剖面",
+        description:
+          "打开 GeoTIFF 数字高程模型，绘制剖面线，查看高程随沿线距离的变化。可导出 CSV 采样数据，或下载 SVG 剖面图用于报告。",
+      },
+      "zh-TW": {
+        name: "DEM 地形剖面圖",
+        description:
+          "開啟 GeoTIFF 數值高程模型，繪製剖面線，查看沿線距離與高程的變化。可匯出 CSV 取樣資料，或下載 SVG 剖面圖放入報告。",
+      },
+    },
+    relatedGroups: ["geotiff-processing"],
+    relatedTools: ["geotiff-viewer", "geotiff-cropper", "gpx-viewer"],
+  },
+  {
     slug: "dependency-tree-editor",
     category: "diagram",
     icon: "network",
@@ -125662,6 +125796,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["display-tests"],
+  },
+  "dem-elevation-profile": {
+    slug: "dem-elevation-profile",
+    category: "geo",
+    icon: "chart-spline",
+    tags: [
+      "dem",
+      "geotiff",
+      "elevation",
+      "terrain",
+      "profile",
+      "slope",
+      "csv",
+      "gis",
+    ],
+    locales: {
+      ar: {
+        name: "منحنى الارتفاع من نموذج DEM",
+        description:
+          "افتح نموذج ارتفاع رقمي بصيغة GeoTIFF وارسم خطًا لعرض تغيّر الارتفاع مع المسافة. صدّر العينات بصيغة CSV أو نزّل المنحنى بصيغة SVG لإدراجه في تقرير.",
+      },
+      de: {
+        name: "Höhenprofil aus einem DGM",
+        description:
+          "Öffne ein digitales Geländemodell als GeoTIFF und zeichne eine Linie, um die Höhe über der Entfernung darzustellen. Exportiere die Messpunkte als CSV oder lade das Profil für einen Bericht als SVG herunter.",
+      },
+      en: {
+        name: "DEM Elevation Profile",
+        description:
+          "Open a GeoTIFF digital elevation model and draw a line to plot elevation against distance. Export the samples as CSV or download the profile as an SVG for a report.",
+      },
+      es: {
+        name: "Perfil de elevación de un MDE",
+        description:
+          "Abre un modelo digital de elevación en GeoTIFF y dibuja una línea para ver la elevación en función de la distancia. Exporta las muestras en CSV o descarga el perfil en SVG para un informe.",
+      },
+      fr: {
+        name: "Profil d’altitude d’un MNT",
+        description:
+          "Ouvrez un modèle numérique de terrain au format GeoTIFF et tracez une ligne pour visualiser l’altitude en fonction de la distance. Exportez les échantillons en CSV ou téléchargez le profil en SVG pour un rapport.",
+      },
+      he: {
+        name: "פרופיל גובה ממודל DEM",
+        description:
+          "פתחו מודל גבהים דיגיטלי בפורמט GeoTIFF וציירו קו כדי להציג את הגובה לאורך הדרך. ייצאו את הדגימות כ־CSV או הורידו את הפרופיל כ־SVG לשילוב בדוח.",
+      },
+      hi: {
+        name: "DEM से ऊँचाई प्रोफ़ाइल",
+        description:
+          "GeoTIFF डिजिटल ऊँचाई मॉडल खोलें और दूरी के साथ ऊँचाई में बदलाव देखने के लिए रेखा खींचें। नमूने CSV में निर्यात करें या रिपोर्ट के लिए प्रोफ़ाइल SVG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Profil Elevasi DEM",
+        description:
+          "Buka model elevasi digital GeoTIFF dan gambar garis untuk melihat elevasi menurut jarak. Ekspor hasil sampel ke CSV atau unduh grafik profil dalam format SVG untuk laporan.",
+      },
+      it: {
+        name: "Profilo di elevazione da DEM",
+        description:
+          "Apri un modello digitale di elevazione in formato GeoTIFF e traccia una linea per visualizzare l’elevazione in funzione della distanza. Esporta i campioni in CSV o scarica il profilo in SVG per una relazione.",
+      },
+      ja: {
+        name: "DEM 標高断面図",
+        description:
+          "GeoTIFF 形式の数値標高モデルを開いて線を引き、距離に沿った標高の変化を表示します。サンプルを CSV に書き出したり、報告書用の断面図を SVG で保存したりできます。",
+      },
+      ko: {
+        name: "DEM 고도 프로파일",
+        description:
+          "GeoTIFF 수치표고모델을 열고 선을 그려 거리에 따른 고도 변화를 확인하세요. 표본을 CSV로 내보내거나 보고서에 넣을 프로파일을 SVG로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Profil Ketinggian DEM",
+        description:
+          "Buka model ketinggian digital GeoTIFF dan lukis garisan untuk memplot ketinggian mengikut jarak. Eksport sampel sebagai CSV atau muat turun profil sebagai SVG untuk laporan.",
+      },
+      nl: {
+        name: "Hoogteprofiel uit een DEM",
+        description:
+          "Open een digitaal hoogtemodel in GeoTIFF-formaat en teken een lijn om de hoogte tegen de afstand uit te zetten. Exporteer de meetwaarden als CSV of download het profiel als SVG voor een rapport.",
+      },
+      no: {
+        name: "Høydeprofil fra DEM",
+        description:
+          "Åpne en digital høydemodell i GeoTIFF-format og tegn en linje for å se høyden langs strekningen. Eksporter måleverdiene som CSV eller last ned profilen som SVG til en rapport.",
+      },
+      pl: {
+        name: "Profil wysokościowy z modelu DEM",
+        description:
+          "Otwórz numeryczny model terenu w formacie GeoTIFF i narysuj linię, aby zobaczyć wykres wysokości wzdłuż tej linii. Wyeksportuj próbki do CSV lub pobierz profil w formacie SVG do raportu.",
+      },
+      pt: {
+        name: "Perfil de elevação de um MDE",
+        description:
+          "Abra um modelo digital de elevação em GeoTIFF e trace uma linha para visualizar a elevação em função da distância. Exporte as amostras em CSV ou baixe o perfil em SVG para usar em um relatório.",
+      },
+      ru: {
+        name: "Профиль высот по ЦМР",
+        description:
+          "Откройте цифровую модель рельефа в формате GeoTIFF и проведите линию, чтобы построить профиль высот вдоль неё. Экспортируйте значения в CSV или скачайте профиль в SVG для отчёта.",
+      },
+      sv: {
+        name: "Höjdprofil från DEM",
+        description:
+          "Öppna en digital höjdmodell i GeoTIFF-format och rita en linje för att visa höjden längs sträckan. Exportera provvärdena som CSV eller ladda ner profilen som SVG till en rapport.",
+      },
+      th: {
+        name: "หน้าตัดระดับความสูงจาก DEM",
+        description:
+          "เปิดแบบจำลองระดับความสูงเชิงเลขในไฟล์ GeoTIFF แล้วลากเส้นเพื่อดูระดับความสูงตามระยะทาง ส่งออกค่าตัวอย่างเป็น CSV หรือดาวน์โหลดหน้าตัดเป็น SVG สำหรับใส่ในรายงาน",
+      },
+      tr: {
+        name: "DEM Yükseklik Profili",
+        description:
+          "GeoTIFF biçimindeki sayısal yükseklik modelini açın ve bir çizgi çizerek yüksekliğin mesafeye göre değişimini görün. Örnekleri CSV olarak dışa aktarın veya rapora eklemek için profili SVG olarak indirin.",
+      },
+      vi: {
+        name: "Mặt cắt cao độ từ DEM",
+        description:
+          "Mở mô hình số độ cao GeoTIFF và vẽ một đường để biểu diễn cao độ theo khoảng cách. Xuất các mẫu dưới dạng CSV hoặc tải mặt cắt SVG để đưa vào báo cáo.",
+      },
+      "zh-CN": {
+        name: "DEM 高程剖面",
+        description:
+          "打开 GeoTIFF 数字高程模型，绘制剖面线，查看高程随沿线距离的变化。可导出 CSV 采样数据，或下载 SVG 剖面图用于报告。",
+      },
+      "zh-TW": {
+        name: "DEM 地形剖面圖",
+        description:
+          "開啟 GeoTIFF 數值高程模型，繪製剖面線，查看沿線距離與高程的變化。可匯出 CSV 取樣資料，或下載 SVG 剖面圖放入報告。",
+      },
+    },
+    relatedGroups: ["geotiff-processing"],
+    relatedTools: ["geotiff-viewer", "geotiff-cropper", "gpx-viewer"],
   },
   "dependency-tree-editor": {
     slug: "dependency-tree-editor",

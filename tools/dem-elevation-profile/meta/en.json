@@ -1,0 +1,4 @@
+{
+  "name": "DEM Elevation Profile",
+  "description": "Open a GeoTIFF digital elevation model and draw a line to plot elevation against distance. Export the samples as CSV or download the profile as an SVG for a report."
+}

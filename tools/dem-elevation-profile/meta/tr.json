@@ -1,0 +1,4 @@
+{
+  "name": "DEM Yükseklik Profili",
+  "description": "GeoTIFF biçimindeki sayısal yükseklik modelini açın ve bir çizgi çizerek yüksekliğin mesafeye göre değişimini görün. Örnekleri CSV olarak dışa aktarın veya rapora eklemek için profili SVG olarak indirin."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Profilo di elevazione da DEM",
+  "description": "Apri un modello digitale di elevazione in formato GeoTIFF e traccia una linea per visualizzare l’elevazione in funzione della distanza. Esporta i campioni in CSV o scarica il profilo in SVG per una relazione."
+}

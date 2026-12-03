@@ -853,6 +853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dead-pixel-test",
   },
   {
+    category: "geo",
+    name: "Høydeprofil fra DEM",
+    slug: "dem-elevation-profile",
+  },
+  {
     category: "diagram",
     name: "Redigeringsverktøy for dependenstrær",
     slug: "dependency-tree-editor",

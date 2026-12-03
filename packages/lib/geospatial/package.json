@@ -6,6 +6,7 @@
   "exports": {
     "./geojson": "./src/geojson.ts",
     "./gpx": "./src/gpx.ts",
+    "./distance": "./src/distance.ts",
     "./xml": "./src/xml.ts",
     "./shapefile": "./src/shapefile.ts",
     "./mapshaper": "./src/mapshaper.ts",

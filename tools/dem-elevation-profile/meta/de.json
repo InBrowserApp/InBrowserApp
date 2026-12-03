@@ -1,0 +1,4 @@
+{
+  "name": "Höhenprofil aus einem DGM",
+  "description": "Öffne ein digitales Geländemodell als GeoTIFF und zeichne eine Linie, um die Höhe über der Entfernung darzustellen. Exportiere die Messpunkte als CSV oder lade das Profil für einen Bericht als SVG herunter."
+}
