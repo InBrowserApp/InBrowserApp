@@ -2029,7 +2029,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
-    name: "MAC 地址转 IPv6 链路本地地址转换器",
+    name: "MAC 转 IPv6 链路本地地址",
     slug: "mac-address-to-ipv6-link-local-address-converter",
   },
   {

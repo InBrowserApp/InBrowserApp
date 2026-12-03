@@ -1,10 +1,20 @@
 {
-  "macLabel": "MAC Adresi",
+  "modeLabel": "Giriş modu",
+  "singleMode": "Tek adres",
+  "batchMode": "Toplu",
+  "macLabel": "MAC adresi",
   "macPlaceholder": "AA:BB:CC:DD:EE:FF",
-  "networkInterfaceLabel": "Ağ Arayüzü",
+  "batchLabel": "MAC adresleri",
+  "batchHint": "Her satıra bir adres yapıştırın.",
+  "networkInterfaceLabel": "Ağ arayüzü",
   "networkInterfacePlaceholder": "eth0",
   "invalidAddress": "Geçersiz MAC adresi",
-  "resultLabel": "IPv6 Bağlantı Yerel Adresi",
+  "resultLabel": "IPv6 link-local adresi",
+  "batchResults": "Toplu dönüştürme sonuçları",
+  "batchEmpty": "Sonuçları burada görmek için MAC adreslerini yapıştırın.",
+  "batchSummary": "{total} adresten {converted} tanesi dönüştürüldü",
+  "lineLabel": "Satır",
+  "downloadCsvLabel": "CSV indir",
   "copyLabel": "Kopyala",
   "copiedLabel": "Kopyalandı"
 }

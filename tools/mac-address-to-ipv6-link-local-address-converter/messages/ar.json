@@ -1,10 +1,20 @@
 {
+  "modeLabel": "وضع الإدخال",
+  "singleMode": "عنوان واحد",
+  "batchMode": "دفعة",
   "macLabel": "عنوان MAC",
   "macPlaceholder": "AA:BB:CC:DD:EE:FF",
+  "batchLabel": "عناوين MAC",
+  "batchHint": "الصق عنوانًا واحدًا في كل سطر.",
   "networkInterfaceLabel": "واجهة الشبكة",
   "networkInterfacePlaceholder": "eth0",
   "invalidAddress": "عنوان MAC غير صالح",
   "resultLabel": "عنوان IPv6 المحلي للرابط",
+  "batchResults": "نتائج الدفعة",
+  "batchEmpty": "الصق عناوين MAC لتظهر النتائج هنا.",
+  "batchSummary": "تم تحويل {converted} من {total}",
+  "lineLabel": "السطر",
+  "downloadCsvLabel": "تنزيل CSV",
   "copyLabel": "نسخ",
   "copiedLabel": "تم النسخ"
 }

@@ -1,4 +1,4 @@
 {
-  "name": "Conversor de endereço MAC para endereço IPv6 link-local",
-  "description": "Converte endereços MAC em endereços IPv6 link local. Digite qualquer endereço MAC para obter o endereço IPv6 link local correspondente instantaneamente."
+  "name": "Conversor de MAC para IPv6 link-local",
+  "description": "Converta endereços MAC individuais ou em lote para IPv6 link-local com EUI-64 modificado. Identifique o MAC de origem de cada resultado e baixe um CSV."
 }

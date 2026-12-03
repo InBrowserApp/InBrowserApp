@@ -1,10 +1,20 @@
 {
+  "modeLabel": "Inndatamodus",
+  "singleMode": "Én adresse",
+  "batchMode": "Flere adresser",
   "macLabel": "MAC-adresse",
   "macPlaceholder": "AA:BB:CC:DD:EE:FF",
+  "batchLabel": "MAC-adresser",
+  "batchHint": "Lim inn én adresse per linje.",
   "networkInterfaceLabel": "Nettverksgrensesnitt",
   "networkInterfacePlaceholder": "eth0",
   "invalidAddress": "Ugyldig MAC-adresse",
-  "resultLabel": "IPv6 Link-Lokal Adresse",
+  "resultLabel": "IPv6 link-local-adresse",
+  "batchResults": "Resultater",
+  "batchEmpty": "Lim inn MAC-adresser for å se resultatene her.",
+  "batchSummary": "{converted} av {total} konvertert",
+  "lineLabel": "Linje",
+  "downloadCsvLabel": "Last ned CSV",
   "copyLabel": "Kopier",
   "copiedLabel": "Kopiert"
 }

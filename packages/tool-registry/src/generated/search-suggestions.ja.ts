@@ -2029,7 +2029,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
-    name: "MAC アドレスから IPv6 リンクローカルアドレスへの変換ツール",
+    name: "MAC から IPv6 リンクローカルアドレスに変換",
     slug: "mac-address-to-ipv6-link-local-address-converter",
   },
   {

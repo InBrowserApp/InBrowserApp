@@ -1,10 +1,20 @@
 {
+  "modeLabel": "Режим ввода",
+  "singleMode": "Один адрес",
+  "batchMode": "Пакетный режим",
   "macLabel": "MAC-адрес",
   "macPlaceholder": "AA:BB:CC:DD:EE:FF",
+  "batchLabel": "MAC-адреса",
+  "batchHint": "Вставьте по одному адресу на строку.",
   "networkInterfaceLabel": "Сетевой интерфейс",
   "networkInterfacePlaceholder": "eth0",
-  "invalidAddress": "Недействительный MAC-адрес",
-  "resultLabel": "IPv6 локальный адрес канала",
+  "invalidAddress": "Некорректный MAC-адрес",
+  "resultLabel": "Локальный IPv6-адрес канала",
+  "batchResults": "Результаты пакетного преобразования",
+  "batchEmpty": "Вставьте MAC-адреса, чтобы увидеть результаты.",
+  "batchSummary": "Преобразовано {converted} из {total}",
+  "lineLabel": "Строка",
+  "downloadCsvLabel": "Скачать CSV",
   "copyLabel": "Скопировать",
   "copiedLabel": "Скопировано"
 }

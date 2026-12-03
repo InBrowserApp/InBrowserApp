@@ -1,10 +1,20 @@
 {
+  "modeLabel": "Tryb wprowadzania",
+  "singleMode": "Pojedynczy adres",
+  "batchMode": "Wiele adresów",
   "macLabel": "Adres MAC",
   "macPlaceholder": "AA:BB:CC:DD:EE:FF",
+  "batchLabel": "Adresy MAC",
+  "batchHint": "Wklej po jednym adresie w każdym wierszu.",
   "networkInterfaceLabel": "Interfejs sieciowy",
   "networkInterfacePlaceholder": "eth0",
   "invalidAddress": "Nieprawidłowy adres MAC",
-  "resultLabel": "Adres Lokalny Łącza IPv6",
+  "resultLabel": "Adres IPv6 link-local",
+  "batchResults": "Wyniki zbiorcze",
+  "batchEmpty": "Wklej adresy MAC, aby zobaczyć tutaj wyniki.",
+  "batchSummary": "Przekonwertowano {converted} z {total}",
+  "lineLabel": "Wiersz",
+  "downloadCsvLabel": "Pobierz CSV",
   "copyLabel": "Kopiuj",
   "copiedLabel": "Skopiowano"
 }

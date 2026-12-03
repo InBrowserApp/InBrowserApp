@@ -1,4 +1,4 @@
 {
-  "name": "Konverter alamat MAC ke alamat IPv6 link-local",
-  "description": "Mengonversi alamat MAC menjadi alamat IPv6 link local. Masukkan alamat MAC apa pun untuk mendapatkan alamat IPv6 link local yang sesuai secara instan."
+  "name": "Konverter MAC ke IPv6 link-local",
+  "description": "Konversi satu atau banyak alamat MAC ke IPv6 link-local dengan Modified EUI-64. Cocokkan hasil dengan alamat MAC asal dan unduh sebagai CSV."
 }

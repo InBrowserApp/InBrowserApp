@@ -1,10 +1,20 @@
 {
+  "modeLabel": "Chế độ nhập",
+  "singleMode": "Một địa chỉ",
+  "batchMode": "Hàng loạt",
   "macLabel": "Địa chỉ MAC",
   "macPlaceholder": "AA:BB:CC:DD:EE:FF",
+  "batchLabel": "Danh sách địa chỉ MAC",
+  "batchHint": "Dán mỗi địa chỉ trên một dòng.",
   "networkInterfaceLabel": "Giao diện mạng",
   "networkInterfacePlaceholder": "eth0",
   "invalidAddress": "Địa chỉ MAC không hợp lệ",
-  "resultLabel": "Địa chỉ Local Link IPv6",
+  "resultLabel": "Địa chỉ IPv6 link-local",
+  "batchResults": "Kết quả chuyển đổi hàng loạt",
+  "batchEmpty": "Dán các địa chỉ MAC để xem kết quả tại đây.",
+  "batchSummary": "Đã chuyển đổi {converted} trên {total} địa chỉ",
+  "lineLabel": "Dòng",
+  "downloadCsvLabel": "Tải CSV",
   "copyLabel": "Sao chép",
   "copiedLabel": "Đã sao chép"
 }

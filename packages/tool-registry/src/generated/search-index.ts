@@ -51960,122 +51960,131 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     slug: "mac-address-to-ipv6-link-local-address-converter",
     category: "network",
     icon: "network",
-    tags: ["mac", "ipv6", "eui-64", "link-local", "network", "converter"],
+    tags: [
+      "mac",
+      "ipv6",
+      "eui-64",
+      "link-local",
+      "network",
+      "converter",
+      "batch",
+      "csv",
+    ],
     locales: {
       ar: {
-        name: "محول عنوان MAC إلى عنوان IPv6 المحلي للرابط",
+        name: "محول MAC إلى IPv6 محلي للرابط",
         description:
-          "يحول عناوين MAC إلى عناوين IPv6 link local. أدخل أي عنوان MAC للحصول على عنوان IPv6 link local المقابل فوراً.",
+          "حوّل عنوان MAC واحدًا أو دفعة من العناوين إلى عناوين IPv6 محلية للرابط باستخدام EUI-64 المعدّل. طابق النتائج مع العناوين الأصلية ونزّل ملف CSV.",
       },
       de: {
-        name: "Konverter von MAC-Adresse zu IPv6-Link-Local-Adresse",
+        name: "MAC-zu-IPv6-Link-Local-Konverter",
         description:
-          "Konvertiert MAC-Adressen zu IPv6 Link Local Adressen. Geben Sie eine beliebige MAC-Adresse ein, um die entsprechende IPv6 Link Local Adresse sofort zu erhalten.",
+          "Wandeln Sie MAC-Adressen einzeln oder im Stapel per modifiziertem EUI-64 in IPv6-Link-Local-Adressen um. Laden Sie die Zuordnungen als CSV herunter.",
       },
       en: {
-        name: "MAC Address to IPv6 Link-Local Address Converter",
+        name: "MAC to IPv6 Link-Local Converter",
         description:
-          "Convert MAC addresses to IPv6 link-local addresses. Enter any MAC address and optionally add an interface name to generate the scoped result instantly.",
+          "Convert one MAC address or a batch to IPv6 link-local addresses using Modified EUI-64. Match results to the original MACs and download a CSV.",
       },
       es: {
-        name: "Convertidor de dirección MAC a dirección IPv6 de enlace local",
+        name: "Convertidor de MAC a IPv6 de enlace local",
         description:
-          "Convierte direcciones MAC a direcciones IPv6 link local. Introduce cualquier dirección MAC para obtener la dirección IPv6 link local correspondiente al instante.",
+          "Convierte una dirección MAC o una lista a direcciones IPv6 de enlace local mediante EUI-64 modificado. Consulta la correspondencia y descarga los resultados en CSV.",
       },
       fr: {
-        name: "Convertisseur d'adresse MAC en adresse IPv6 de lien local",
+        name: "Convertisseur MAC vers IPv6 de lien local",
         description:
-          "Convertit les adresses MAC en adresses IPv6 link local. Saisissez n'importe quelle adresse MAC pour obtenir l'adresse IPv6 link local correspondante instantanément.",
+          "Convertissez une ou plusieurs adresses MAC en adresses IPv6 de lien local avec EUI-64 modifié. Retrouvez chaque correspondance dans le fichier CSV.",
       },
       he: {
-        name: "ממיר כתובת MAC לכתובת IPv6 מקומית לקישור",
+        name: "ממיר MAC ל-IPv6 מקומי לקישור",
         description:
-          "ממיר כתובות MAC לכתובות IPv6 link local. הזן כל כתובת MAC כדי לקבל את כתובת ה-IPv6 link local המתאימה מיידית.",
+          "המירו כתובת MAC אחת או רשימה של כתובות לכתובות IPv6 מקומיות לקישור בשיטת Modified EUI-64. ראו את הכתובת המקורית לצד התוצאה והורידו קובץ CSV.",
       },
       hi: {
-        name: "MAC पते से IPv6 लिंक-लोकल पते का कनवर्टर",
+        name: "MAC से IPv6 लिंक-लोकल कनवर्टर",
         description:
-          "MAC पतों को IPv6 लिंक लोकल पतों में परिवर्तित करता है। किसी भी MAC पते को दर्ज करें और संबंधित IPv6 लिंक लोकल पता तुरंत प्राप्त करें।",
+          "संशोधित EUI-64 से एक या कई MAC पतों को IPv6 लिंक-लोकल पतों में बदलें। मूल MAC पतों के साथ नतीजे देखें और CSV डाउनलोड करें।",
       },
       id: {
-        name: "Konverter alamat MAC ke alamat IPv6 link-local",
+        name: "Konverter MAC ke IPv6 link-local",
         description:
-          "Mengonversi alamat MAC menjadi alamat IPv6 link local. Masukkan alamat MAC apa pun untuk mendapatkan alamat IPv6 link local yang sesuai secara instan.",
+          "Konversi satu atau banyak alamat MAC ke IPv6 link-local dengan Modified EUI-64. Cocokkan hasil dengan alamat MAC asal dan unduh sebagai CSV.",
       },
       it: {
-        name: "Convertitore da indirizzo MAC a indirizzo IPv6 link-local",
+        name: "Convertitore da MAC a IPv6 link-local",
         description:
-          "Converte indirizzi MAC in indirizzi IPv6 link local. Inserisci qualsiasi indirizzo MAC per ottenere il corrispondente indirizzo IPv6 link local istantaneamente.",
+          "Converti uno o più indirizzi MAC in IPv6 link-local con EUI-64 modificato. Consulta le corrispondenze con gli indirizzi MAC originali e scarica il CSV.",
       },
       ja: {
-        name: "MAC アドレスから IPv6 リンクローカルアドレスへの変換ツール",
+        name: "MAC から IPv6 リンクローカルアドレスに変換",
         description:
-          "MAC アドレスを IPv6 リンクローカルアドレスに変換します。任意の MAC アドレスを入力すると、対応する IPv6 リンクローカルアドレスを即座に取得できます。",
+          "修正 EUI-64 方式で MAC アドレスを IPv6 リンクローカルアドレスに変換します。1 件ずつの変換と一括変換に対応し、元の MAC アドレスと変換結果を CSV で保存できます。",
       },
       ko: {
         name: "MAC 주소를 IPv6 링크 로컬 주소로 변환",
         description:
-          "MAC 주소를 IPv6 링크 로컬 주소로 변환합니다. 임의의 MAC 주소를 입력하여 해당하는 IPv6 링크 로컬 주소를 즉시 얻으세요.",
+          "수정된 EUI-64 방식으로 MAC 주소를 개별 또는 일괄 변환합니다. 원본 MAC 주소와 대응하는 IPv6 링크 로컬 주소를 확인하고 CSV로 다운로드하세요.",
       },
       ms: {
-        name: "Penukar alamat MAC kepada alamat IPv6 link-local",
+        name: "Penukar MAC ke IPv6 link-local",
         description:
-          "Menukar alamat MAC kepada alamat IPv6 link local. Masukkan mana-mana alamat MAC untuk mendapatkan alamat IPv6 link local yang berkaitan dengan serta-merta.",
+          "Tukar satu atau beberapa alamat MAC kepada alamat IPv6 link-local dengan Modified EUI-64. Padankan hasil dengan alamat MAC asal dan muat turun CSV.",
       },
       nl: {
-        name: "MAC-adres naar IPv6 link-local-adres-converter",
+        name: "MAC naar IPv6-link-local",
         description:
-          "Converteert MAC-adressen naar IPv6 link local adressen. Voer een willekeurig MAC-adres in om het overeenkomstige IPv6 link local adres direct te krijgen.",
+          "Zet één of meerdere MAC-adressen om naar IPv6-link-local-adressen met Modified EUI-64. Bekijk het resultaat per MAC-adres en download een CSV-bestand.",
       },
       no: {
-        name: "Konverterer for MAC-adresse til IPv6 link-local-adresse",
+        name: "Konverter MAC til IPv6 link-local",
         description:
-          "Konverterer MAC-adresser til IPv6 link local-adresser. Skriv inn hvilken som helst MAC-adresse for å få den tilsvarende IPv6 link local-adressen øyeblikkelig.",
+          "Konverter én eller flere MAC-adresser til IPv6 link-local-adresser med modifisert EUI-64. Se hvilken MAC-adresse hvert resultat kommer fra, og last ned en CSV-fil.",
       },
       pl: {
-        name: "Konwerter adresu MAC na adres IPv6 link-local",
+        name: "Konwerter MAC na IPv6 link-local",
         description:
-          "Konwertuje adresy MAC na adresy IPv6 link local. Wprowadź dowolny adres MAC, aby natychmiast uzyskać odpowiadający adres IPv6 link local.",
+          "Konwertuj jeden lub wiele adresów MAC na adresy IPv6 link-local metodą zmodyfikowanego EUI-64. Pobierz oryginalne adresy i wyniki w pliku CSV.",
       },
       pt: {
-        name: "Conversor de endereço MAC para endereço IPv6 link-local",
+        name: "Conversor de MAC para IPv6 link-local",
         description:
-          "Converte endereços MAC em endereços IPv6 link local. Digite qualquer endereço MAC para obter o endereço IPv6 link local correspondente instantaneamente.",
+          "Converta endereços MAC individuais ou em lote para IPv6 link-local com EUI-64 modificado. Identifique o MAC de origem de cada resultado e baixe um CSV.",
       },
       ru: {
-        name: "Конвертер MAC-адреса в локальный IPv6-адрес канала",
+        name: "MAC в локальный IPv6-адрес канала",
         description:
-          "Преобразует MAC-адреса в IPv6 link local адреса. Введите любой MAC-адрес, чтобы мгновенно получить соответствующий IPv6 link local адрес.",
+          "Преобразуйте один или несколько MAC-адресов в локальные IPv6-адреса канала по схеме Modified EUI-64. Скачайте CSV с исходными и полученными адресами.",
       },
       sv: {
-        name: "Konverterare för MAC-adress till IPv6 link-local-adress",
+        name: "MAC till IPv6 link-local",
         description:
-          "Konverterar MAC-adresser till IPv6 link local-adresser. Ange valfri MAC-adress för att få motsvarande IPv6 link local-adress omedelbart.",
+          "Konvertera en eller flera MAC-adresser till IPv6 link-local-adresser med modifierad EUI-64. Se resultatet för varje MAC-adress och ladda ner en CSV-fil.",
       },
       th: {
-        name: "เครื่องมือแปลงที่อยู่ MAC เป็นที่อยู่ IPv6 Link-Local",
+        name: "แปลง MAC เป็น IPv6 Link-Local",
         description:
-          "แปลงที่อยู่ MAC เป็นที่อยู่ IPv6 link local ป้อนที่อยู่ MAC ใดก็ได้เพื่อรับที่อยู่ IPv6 link local ที่สอดคล้องกันทันที",
+          "แปลงที่อยู่ MAC เป็น IPv6 Link-Local ด้วย Modified EUI-64 ทีละที่อยู่หรือหลายรายการ ดูผลลัพธ์คู่กับที่อยู่ MAC ต้นฉบับและดาวน์โหลด CSV",
       },
       tr: {
-        name: "MAC adresinden IPv6 link-local adresine dönüştürücü",
+        name: "MAC'ten IPv6 Link-Local'a Dönüştürme",
         description:
-          "MAC adreslerini IPv6 link local adreslerine dönüştürür. Herhangi bir MAC adresi girin ve karşılık gelen IPv6 link local adresini anında alın.",
+          "Bir veya daha fazla MAC adresini Değiştirilmiş EUI-64 ile IPv6 link-local adreslerine dönüştürün. MAC adreslerini sonuçlarıyla eşleştirip CSV olarak indirin.",
       },
       vi: {
-        name: "Trình chuyển đổi địa chỉ MAC sang địa chỉ IPv6 link-local",
+        name: "Chuyển MAC sang IPv6 link-local",
         description:
-          "Chuyển đổi địa chỉ MAC thành địa chỉ IPv6 link local. Nhập bất kỳ địa chỉ MAC nào để nhận địa chỉ IPv6 link local tương ứng ngay lập tức.",
+          "Chuyển một hoặc nhiều địa chỉ MAC sang địa chỉ IPv6 link-local bằng EUI-64 sửa đổi. Đối chiếu kết quả với địa chỉ MAC gốc và tải CSV.",
       },
       "zh-CN": {
-        name: "MAC 地址转 IPv6 链路本地地址转换器",
+        name: "MAC 转 IPv6 链路本地地址",
         description:
-          "将 MAC 地址转换为 IPv6 链路本地地址。输入任何 MAC 地址，立即获得对应的 IPv6 链路本地地址。",
+          "使用修改后的 EUI-64 将单个或多个 MAC 地址转换为 IPv6 链路本地地址。查看原始 MAC 地址与转换结果的对应关系，并导出 CSV。",
       },
       "zh-TW": {
-        name: "MAC 位址轉 IPv6 鏈路本地位址轉換器",
+        name: "MAC 轉 IPv6 連結本機位址",
         description:
-          "將 MAC 位址轉換為 IPv6 鏈路本地位址。輸入任何 MAC 位址，立即獲得對應的 IPv6 鏈路本地位址。",
+          "使用修正版 EUI-64，將一筆或多筆 MAC 位址轉換為 IPv6 連結本機位址。查看原始 MAC 與結果的對照，並匯出 CSV。",
       },
     },
   },

@@ -1,10 +1,20 @@
 {
+  "modeLabel": "入力モード",
+  "singleMode": "1 件ずつ",
+  "batchMode": "一括変換",
   "macLabel": "MAC アドレス",
   "macPlaceholder": "AA:BB:CC:DD:EE:FF",
+  "batchLabel": "MAC アドレス一覧",
+  "batchHint": "1 行に 1 件ずつ貼り付けてください。",
   "networkInterfaceLabel": "ネットワークインターフェース",
   "networkInterfacePlaceholder": "eth0",
   "invalidAddress": "無効な MAC アドレス",
   "resultLabel": "IPv6 リンクローカルアドレス",
+  "batchResults": "一括変換の結果",
+  "batchEmpty": "MAC アドレスを貼り付けると、ここに結果が表示されます。",
+  "batchSummary": "{total} 件中 {converted} 件を変換",
+  "lineLabel": "行番号",
+  "downloadCsvLabel": "CSV をダウンロード",
   "copyLabel": "コピー",
   "copiedLabel": "コピーしました"
 }

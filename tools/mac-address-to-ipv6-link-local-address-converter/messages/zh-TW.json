@@ -1,10 +1,20 @@
 {
+  "modeLabel": "輸入模式",
+  "singleMode": "單筆位址",
+  "batchMode": "批次轉換",
   "macLabel": "MAC 位址",
   "macPlaceholder": "AA:BB:CC:DD:EE:FF",
+  "batchLabel": "MAC 位址清單",
+  "batchHint": "每行貼上一個 MAC 位址。",
   "networkInterfaceLabel": "網路介面",
   "networkInterfacePlaceholder": "eth0",
   "invalidAddress": "無效的 MAC 位址",
-  "resultLabel": "IPv6 鏈路本地位址",
+  "resultLabel": "IPv6 連結本機位址",
+  "batchResults": "批次轉換結果",
+  "batchEmpty": "貼上 MAC 位址，即可在這裡查看轉換結果。",
+  "batchSummary": "已轉換 {converted} 筆，共 {total} 筆",
+  "lineLabel": "行號",
+  "downloadCsvLabel": "匯出 CSV",
   "copyLabel": "複製",
   "copiedLabel": "已複製"
 }

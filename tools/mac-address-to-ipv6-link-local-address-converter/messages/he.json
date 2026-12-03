@@ -1,10 +1,20 @@
 {
+  "modeLabel": "מצב קלט",
+  "singleMode": "כתובת אחת",
+  "batchMode": "כמה כתובות",
   "macLabel": "כתובת MAC",
   "macPlaceholder": "AA:BB:CC:DD:EE:FF",
+  "batchLabel": "כתובות MAC",
+  "batchHint": "הדביקו כתובת אחת בכל שורה.",
   "networkInterfaceLabel": "ממשק רשת",
   "networkInterfacePlaceholder": "eth0",
   "invalidAddress": "כתובת MAC לא תקינה",
-  "resultLabel": "כתובת קישור מקומית IPv6",
+  "resultLabel": "כתובת IPv6 מקומית לקישור",
+  "batchResults": "תוצאות ההמרה",
+  "batchEmpty": "הדביקו כתובות MAC כדי לראות כאן את התוצאות.",
+  "batchSummary": "הומרו {converted} מתוך {total}",
+  "lineLabel": "שורה",
+  "downloadCsvLabel": "הורדת CSV",
   "copyLabel": "העתק",
   "copiedLabel": "הועתק"
 }

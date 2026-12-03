@@ -1,10 +1,20 @@
 {
+  "modeLabel": "इनपुट मोड",
+  "singleMode": "एक पता",
+  "batchMode": "बैच",
   "macLabel": "MAC पता",
   "macPlaceholder": "AA:BB:CC:DD:EE:FF",
-  "networkInterfaceLabel": "नेटवर्क इंटरफेस",
+  "batchLabel": "MAC पते",
+  "batchHint": "हर पंक्ति में एक पता पेस्ट करें।",
+  "networkInterfaceLabel": "नेटवर्क इंटरफ़ेस",
   "networkInterfacePlaceholder": "eth0",
   "invalidAddress": "अमान्य MAC पता",
-  "resultLabel": "IPv6 लिंक स्थानीय पता",
+  "resultLabel": "IPv6 लिंक-लोकल पता",
+  "batchResults": "बैच के नतीजे",
+  "batchEmpty": "नतीजे देखने के लिए MAC पते पेस्ट करें।",
+  "batchSummary": "{total} में से {converted} पते बदले गए",
+  "lineLabel": "पंक्ति",
+  "downloadCsvLabel": "CSV डाउनलोड करें",
   "copyLabel": "कॉपी",
   "copiedLabel": "कॉपी हो गया"
 }

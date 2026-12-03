@@ -2029,7 +2029,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
-    name: "MAC 位址轉 IPv6 鏈路本地位址轉換器",
+    name: "MAC 轉 IPv6 連結本機位址",
     slug: "mac-address-to-ipv6-link-local-address-converter",
   },
   {

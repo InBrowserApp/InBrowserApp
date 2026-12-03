@@ -1,10 +1,20 @@
 {
+  "modeLabel": "Inmatningsläge",
+  "singleMode": "En adress",
+  "batchMode": "Flera adresser",
   "macLabel": "MAC-adress",
   "macPlaceholder": "AA:BB:CC:DD:EE:FF",
+  "batchLabel": "MAC-adresser",
+  "batchHint": "Klistra in en adress per rad.",
   "networkInterfaceLabel": "Nätverksgränssnitt",
   "networkInterfacePlaceholder": "eth0",
   "invalidAddress": "Ogiltig MAC-adress",
-  "resultLabel": "IPv6 Länk-Lokal Adress",
+  "resultLabel": "IPv6 link-local-adress",
+  "batchResults": "Resultat",
+  "batchEmpty": "Klistra in MAC-adresser så visas resultaten här.",
+  "batchSummary": "{converted} av {total} konverterade",
+  "lineLabel": "Rad",
+  "downloadCsvLabel": "Ladda ner CSV",
   "copyLabel": "Kopiera",
   "copiedLabel": "Kopierat"
 }

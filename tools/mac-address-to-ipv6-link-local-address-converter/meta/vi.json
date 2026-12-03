@@ -1,4 +1,4 @@
 {
-  "name": "Trình chuyển đổi địa chỉ MAC sang địa chỉ IPv6 link-local",
-  "description": "Chuyển đổi địa chỉ MAC thành địa chỉ IPv6 link local. Nhập bất kỳ địa chỉ MAC nào để nhận địa chỉ IPv6 link local tương ứng ngay lập tức."
+  "name": "Chuyển MAC sang IPv6 link-local",
+  "description": "Chuyển một hoặc nhiều địa chỉ MAC sang địa chỉ IPv6 link-local bằng EUI-64 sửa đổi. Đối chiếu kết quả với địa chỉ MAC gốc và tải CSV."
 }

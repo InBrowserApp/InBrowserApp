@@ -2029,7 +2029,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
-    name: "เครื่องมือแปลงที่อยู่ MAC เป็นที่อยู่ IPv6 Link-Local",
+    name: "แปลง MAC เป็น IPv6 Link-Local",
     slug: "mac-address-to-ipv6-link-local-address-converter",
   },
   {

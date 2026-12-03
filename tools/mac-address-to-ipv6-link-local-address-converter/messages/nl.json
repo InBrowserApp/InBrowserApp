@@ -1,10 +1,20 @@
 {
+  "modeLabel": "Invoermodus",
+  "singleMode": "Eén adres",
+  "batchMode": "Meerdere adressen",
   "macLabel": "MAC-adres",
   "macPlaceholder": "AA:BB:CC:DD:EE:FF",
+  "batchLabel": "MAC-adressen",
+  "batchHint": "Plak één adres per regel.",
   "networkInterfaceLabel": "Netwerkinterface",
   "networkInterfacePlaceholder": "eth0",
   "invalidAddress": "Ongeldig MAC-adres",
-  "resultLabel": "IPv6 Link-Local Adres",
+  "resultLabel": "IPv6-link-local-adres",
+  "batchResults": "Resultaten",
+  "batchEmpty": "Plak MAC-adressen om hier de resultaten te zien.",
+  "batchSummary": "{converted} van {total} omgezet",
+  "lineLabel": "Regel",
+  "downloadCsvLabel": "CSV downloaden",
   "copyLabel": "Kopiëren",
   "copiedLabel": "Gekopieerd"
 }

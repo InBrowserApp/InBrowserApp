@@ -5,5 +5,14 @@ export const tool = defineTool({
   relatedTools: ["ipv6-ula-generator", "ipv6-address-to-mac-address-converter"],
   category: "network",
   icon: "network",
-  tags: ["mac", "ipv6", "eui-64", "link-local", "network", "converter"],
+  tags: [
+    "mac",
+    "ipv6",
+    "eui-64",
+    "link-local",
+    "network",
+    "converter",
+    "batch",
+    "csv",
+  ],
 })

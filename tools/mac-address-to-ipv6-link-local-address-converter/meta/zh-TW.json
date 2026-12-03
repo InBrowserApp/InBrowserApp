@@ -1,4 +1,4 @@
 {
-  "name": "MAC 位址轉 IPv6 鏈路本地位址轉換器",
-  "description": "將 MAC 位址轉換為 IPv6 鏈路本地位址。輸入任何 MAC 位址，立即獲得對應的 IPv6 鏈路本地位址。"
+  "name": "MAC 轉 IPv6 連結本機位址",
+  "description": "使用修正版 EUI-64，將一筆或多筆 MAC 位址轉換為 IPv6 連結本機位址。查看原始 MAC 與結果的對照，並匯出 CSV。"
 }

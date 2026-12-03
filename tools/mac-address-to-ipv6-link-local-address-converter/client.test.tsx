@@ -1,27 +1,20 @@
-import { cleanup, fireEvent, render, screen } from "@testing-library/react"
-import { afterEach, describe, expect, test } from "vitest"
+import {
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  within,
+} from "@testing-library/react"
+import { afterEach, describe, expect, test, vi } from "vitest"
 
 import MacToIpv6LinkLocalClient from "./client"
 
-const messages = {
-  meta: {
-    name: "MAC Address to IPv6 Link-Local Address Converter",
-    description:
-      "Convert MAC addresses to IPv6 link-local addresses in EUI-64 format.",
-  },
-  macLabel: "MAC Address",
-  macPlaceholder: "AA:BB:CC:DD:EE:FF",
-  networkInterfaceLabel: "Network Interface",
-  networkInterfacePlaceholder: "eth0",
-  invalidAddress: "Invalid MAC Address",
-  resultLabel: "IPv6 Link-Local Address",
-  copyLabel: "Copy",
-  copiedLabel: "Copied",
-} as const
+import messages from "./messages/en.json"
 
 afterEach(() => {
   cleanup()
   window.localStorage.clear()
+  vi.restoreAllMocks()
 })
 
 describe("MacToIpv6LinkLocalClient", () => {
@@ -118,4 +111,63 @@ describe("MacToIpv6LinkLocalClient", () => {
     expect(networkInput.value).toBe("en0")
     expect(screen.getByText("fe80::211:22ff:fe33:4455%en0")).toBeTruthy()
   })
+})
+
+test("keeps single and batch input available while switching modes", () => {
+  render(<MacToIpv6LinkLocalClient messages={messages} />)
+  fireEvent.change(screen.getByLabelText(messages.macLabel), {
+    target: { value: "00:11:22:33:44:55" },
+  })
+  fireEvent.click(screen.getByRole("radio", { name: messages.batchMode }))
+  expect(screen.getByText(messages.batchEmpty)).toBeTruthy()
+  fireEvent.change(screen.getByLabelText(messages.batchLabel), {
+    target: { value: "AA-BB-CC-DD-EE-FF" },
+  })
+  fireEvent.click(screen.getByRole("radio", { name: messages.singleMode }))
+  expect(screen.getByLabelText(messages.macLabel)).toHaveProperty(
+    "value",
+    "00:11:22:33:44:55"
+  )
+  fireEvent.click(screen.getByRole("radio", { name: messages.batchMode }))
+  expect(screen.getByLabelText(messages.batchLabel)).toHaveProperty(
+    "value",
+    "AA-BB-CC-DD-EE-FF"
+  )
+})
+
+test("shows invalid rows independently and offers an up-to-date CSV of valid rows", async () => {
+  const createUrl = vi
+    .spyOn(URL, "createObjectURL")
+    .mockReturnValue("blob:batch")
+  vi.spyOn(URL, "revokeObjectURL").mockImplementation(() => undefined)
+  render(<MacToIpv6LinkLocalClient messages={messages} />)
+  fireEvent.click(screen.getByRole("radio", { name: messages.batchMode }))
+  fireEvent.change(screen.getByLabelText(messages.networkInterfaceLabel), {
+    target: { value: "eth0" },
+  })
+  const input = screen.getByLabelText(messages.batchLabel)
+  fireEvent.change(input, {
+    target: { value: "00:11:22:33:44:55\n\ninvalid\nAA-BB-CC-DD-EE-FF" },
+  })
+  expect(screen.getByRole("status").textContent).toBe("2 of 3 converted")
+  const rows = within(screen.getByRole("table")).getAllByRole("row")
+  expect(within(rows[2]!).getByText(messages.invalidAddress)).toBeTruthy()
+  expect(within(rows[2]!).getByText("3")).toBeTruthy()
+  expect(screen.getByText("fe80::a8bb:ccff:fedd:eeff%eth0")).toBeTruthy()
+  const link = await screen.findByRole("link", {
+    name: messages.downloadCsvLabel,
+  })
+  expect(link.getAttribute("download")).toBe("mac-to-ipv6.csv")
+  const download = createUrl.mock.lastCall?.[0]
+  expect(download).toBeInstanceOf(Blob)
+  expect(await (download as Blob).text()).toBe(
+    "line,mac_address,ipv6_link_local\r\n" +
+      "1,00:11:22:33:44:55,fe80::211:22ff:fe33:4455%eth0\r\n" +
+      "4,AA-BB-CC-DD-EE-FF,fe80::a8bb:ccff:fedd:eeff%eth0\r\n"
+  )
+  fireEvent.change(input, { target: { value: "invalid" } })
+  expect(
+    screen.queryByRole("link", { name: messages.downloadCsvLabel })
+  ).toBeNull()
+  expect(screen.getByRole("status").textContent).toBe("0 of 1 converted")
 })
