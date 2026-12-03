@@ -1,7 +1,7 @@
 {
   "components": "Bauteil hinzufügen",
   "ray": "Einzelstrahl",
-  "beam": "Parallel\u00adbündel",
+  "beam": "Parallele Strahlen",
   "point": "Punktquelle",
   "mirror": "Planspiegel",
   "converging": "Sammellinse",
