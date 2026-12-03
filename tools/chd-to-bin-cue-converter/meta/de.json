@@ -1,0 +1,4 @@
+{
+  "name": "CHD-zu-BIN/CUE-Konverter",
+  "description": "Konvertiere ein CHD-Abbild einer CD im Browser in eine BIN-Datei mit passender CUE-Datei. Daten- und Audiospuren, die Spurreihenfolge und die Vorlaufzeiten bleiben erhalten. Die Verarbeitung läuft lokal auf deinem Gerät."
+}

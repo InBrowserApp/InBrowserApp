@@ -1,0 +1,4 @@
+{
+  "name": "Trình chuyển CHD sang BIN/CUE",
+  "description": "Chuyển ảnh đĩa CD định dạng CHD sang cặp tệp BIN và CUE ngay trong trình duyệt. Giữ nguyên các rãnh dữ liệu và âm thanh, thứ tự rãnh và thời lượng khoảng đệm trước rãnh. Ảnh đĩa được xử lý trên thiết bị."
+}

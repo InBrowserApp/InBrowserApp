@@ -1,0 +1,4 @@
+{
+  "name": "Konverter CHD ke BIN/CUE",
+  "description": "Konversi citra CD berformat CHD menjadi sepasang berkas BIN dan CUE di browser. Pertahankan trek data dan audio, urutan trek, serta durasi jeda sebelum trek (pregap) tanpa mengunggah citra cakram."
+}

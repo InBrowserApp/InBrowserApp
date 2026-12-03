@@ -1,0 +1,14 @@
+{
+  "chooseFile": "CHD dosyası seç",
+  "changeFile": "Başka CHD dosyası seç",
+  "dropHint": "veya CD kalıbını buraya bırakın",
+  "convert": "BIN/CUE'ya dönüştür",
+  "working": "CD kalıbı dönüştürülüyor…",
+  "cancel": "İptal et",
+  "ready": "İndirmeye hazır",
+  "keepTogether": "İki dosyayı aynı klasöre kaydedin ve CUE dosyasını açın.",
+  "download": "İndir",
+  "wrongExtension": ".chd uzantılı bir dosya seçin.",
+  "conversionError": "Bu CHD dönüştürülemedi. Eksiksiz bir CD kalıbı olduğunu kontrol edin ve tekrar deneyin.",
+  "engineLicenses": "Dönüştürme motoru lisansları"
+}

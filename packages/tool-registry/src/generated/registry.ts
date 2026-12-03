@@ -14529,6 +14529,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["public-key-inspection"],
   },
   {
+    slug: "chd-to-bin-cue-converter",
+    category: "developer",
+    icon: "arrow-left-right",
+    tags: [
+      "chd",
+      "bin",
+      "cue",
+      "chdman",
+      "cd image",
+      "mixed-mode cd",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل CHD إلى BIN/CUE",
+        description:
+          "حوّل صورة قرص مدمج بصيغة CHD إلى ملفَّي BIN وCUE مرتبطين في متصفحك. يحتفظ التحويل بمسارات البيانات والصوت وترتيبها وتوقيت الفواصل السابقة لها، وتبقى صورة القرص على جهازك.",
+      },
+      de: {
+        name: "CHD-zu-BIN/CUE-Konverter",
+        description:
+          "Konvertiere ein CHD-Abbild einer CD im Browser in eine BIN-Datei mit passender CUE-Datei. Daten- und Audiospuren, die Spurreihenfolge und die Vorlaufzeiten bleiben erhalten. Die Verarbeitung läuft lokal auf deinem Gerät.",
+      },
+      en: {
+        name: "CHD to BIN/CUE Converter",
+        description:
+          "Convert a CD CHD image to a matching BIN and CUE in your browser. Preserve data and audio tracks, track order, and pregap timing without uploading the disc image.",
+      },
+      es: {
+        name: "Conversor de CHD a BIN/CUE",
+        description:
+          "Convierte una imagen de CD en formato CHD en un par de archivos BIN y CUE desde el navegador. Conserva las pistas de datos y audio, su orden y la duración de las pausas previas. La imagen se procesa en tu dispositivo.",
+      },
+      fr: {
+        name: "Convertisseur CHD vers BIN/CUE",
+        description:
+          "Convertissez une image CHD de CD en fichiers BIN et CUE associés dans votre navigateur. Conservez les pistes audio et de données, leur ordre et les intervalles précédant les pistes. L’image reste sur votre appareil.",
+      },
+      he: {
+        name: "המרת CHD ל־BIN/CUE",
+        description:
+          "המירו דימוי תקליטור מסוג CHD לצמד קובצי BIN ו־CUE תואמים בדפדפן. רצועות הנתונים והשמע, סדר הרצועות ותזמון המרווחים שלפניהן נשמרים, ודימוי התקליטור נשאר במכשיר שלכם.",
+      },
+      hi: {
+        name: "CHD से BIN/CUE कन्वर्टर",
+        description:
+          "CD की CHD इमेज को अपने ब्राउज़र में BIN और उससे जुड़ी CUE फ़ाइल में बदलें। डिस्क इमेज अपलोड किए बिना डेटा और ऑडियो ट्रैक, उनका क्रम और ट्रैक से पहले के अंतराल का समय बनाए रखें।",
+      },
+      id: {
+        name: "Konverter CHD ke BIN/CUE",
+        description:
+          "Konversi citra CD berformat CHD menjadi sepasang berkas BIN dan CUE di browser. Pertahankan trek data dan audio, urutan trek, serta durasi jeda sebelum trek (pregap) tanpa mengunggah citra cakram.",
+      },
+      it: {
+        name: "Convertitore da CHD a BIN/CUE",
+        description:
+          "Converti direttamente nel browser un’immagine CD in formato CHD e ottieni i relativi file BIN e CUE. Conserva le tracce dati e audio, il loro ordine e la durata degli intervalli prima delle tracce (pregap). L’immagine del disco resta sul tuo dispositivo.",
+      },
+      ja: {
+        name: "CHD を BIN/CUE に変換",
+        description:
+          "CD の CHD イメージを、対応する BIN ファイルと CUE ファイルにブラウザーで変換します。データトラックと音声トラック、トラック順、プレギャップのタイミングを保持します。ディスクイメージは端末内で処理されます。",
+      },
+      ko: {
+        name: "CHD → BIN/CUE 변환기",
+        description:
+          "브라우저에서 CD로 만든 CHD 이미지를 한 쌍의 BIN 및 CUE 파일로 변환하세요. 데이터·오디오 트랙과 그 순서, 프리갭 시간 정보를 유지합니다. 디스크 이미지는 사용 중인 기기에서만 처리됩니다.",
+      },
+      ms: {
+        name: "Penukar CHD ke BIN/CUE",
+        description:
+          "Tukar imej CD berformat CHD kepada pasangan fail BIN dan CUE terus dalam penyemak imbas. Runut data dan audio, susunan runut serta tempoh sela awal dikekalkan. Imej cakera diproses pada peranti anda sahaja.",
+      },
+      nl: {
+        name: "CHD naar BIN/CUE converteren",
+        description:
+          "Zet een CHD-schijfkopie van een cd in je browser om naar bijbehorende BIN- en CUE-bestanden. Behoud de gegevens- en audiosporen, hun volgorde en de duur van de pauzes vóór de sporen. De schijfkopie blijft op je apparaat.",
+      },
+      no: {
+        name: "Konverterer fra CHD til BIN/CUE",
+        description:
+          "Konverter en CHD-avbildning av en CD til et filpar i BIN- og CUE-format direkte i nettleseren. Behold data- og lydspor i samme rekkefølge, med de samme tidsintervallene før sporene. Avbildningen blir værende på enheten din.",
+      },
+      pl: {
+        name: "Konwerter CHD na BIN/CUE",
+        description:
+          "Konwertuj obraz płyty CD w formacie CHD na parę plików BIN i CUE w przeglądarce. Zachowaj ścieżki danych i audio, ich kolejność oraz czasy przerw przed ścieżkami. Obraz płyty pozostaje na Twoim urządzeniu.",
+      },
+      pt: {
+        name: "Conversor de CHD para BIN/CUE",
+        description:
+          "Converta uma imagem CHD de CD em arquivos BIN e CUE correspondentes no navegador. Preserve as faixas de dados e áudio, a ordem das faixas e os intervalos que as antecedem. A imagem fica no seu dispositivo.",
+      },
+      ru: {
+        name: "Конвертер CHD в BIN/CUE",
+        description:
+          "Преобразуйте CHD-образ компакт-диска в пару файлов BIN и CUE прямо в браузере. Конвертер сохраняет дорожки данных и звука, их порядок и длительность промежутков перед дорожками. Образ обрабатывается на вашем устройстве.",
+      },
+      sv: {
+        name: "Konvertera CHD till BIN/CUE",
+        description:
+          "Konvertera en CD-avbild i CHD-format till en BIN-fil och en tillhörande CUE-fil i webbläsaren. Behåll data- och ljudspår, spårordning och längden på mellanrummen före spåren. Skivavbilden stannar på din enhet.",
+      },
+      th: {
+        name: "ตัวแปลง CHD เป็น BIN/CUE",
+        description:
+          "แปลงอิมเมจแผ่น CD แบบ CHD เป็นไฟล์ BIN และ CUE คู่กันในเบราว์เซอร์ คงแทร็กข้อมูล แทร็กเสียง ลำดับแทร็ก และช่วงเวลาก่อนแทร็กไว้ โดยประมวลผลไฟล์บนอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "CHD'den BIN/CUE'ya Dönüştürücü",
+        description:
+          "CHD biçimindeki CD kalıbını tarayıcınızda birbiriyle uyumlu BIN ve CUE dosyalarına dönüştürün. Veri ve ses izleri, iz sırası ve izlerin önündeki boşluk süreleri korunur. Disk kalıbı cihazınızda işlenir.",
+      },
+      vi: {
+        name: "Trình chuyển CHD sang BIN/CUE",
+        description:
+          "Chuyển ảnh đĩa CD định dạng CHD sang cặp tệp BIN và CUE ngay trong trình duyệt. Giữ nguyên các rãnh dữ liệu và âm thanh, thứ tự rãnh và thời lượng khoảng đệm trước rãnh. Ảnh đĩa được xử lý trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "CHD 转 BIN/CUE",
+        description:
+          "在浏览器中将 CD 的 CHD 镜像转换为配套的 BIN 和 CUE 文件，保留数据轨和音轨、轨道顺序及预间隙时长。镜像全程在本地处理。",
+      },
+      "zh-TW": {
+        name: "CHD 轉 BIN/CUE",
+        description:
+          "在瀏覽器中將 CD 的 CHD 映像檔轉成一組相對應的 BIN 與 CUE。保留資料軌、音軌、軌道順序與各軌前的間隔時間，無須上傳映像檔。",
+      },
+    },
+    relatedGroups: ["optical-disc-images"],
+    relatedTools: ["bin-cue-viewer", "bin-cue-to-iso-converter"],
+  },
+  {
     slug: "chemical-equation-balancer",
     category: "science",
     icon: "flask-conical",
@@ -122698,6 +122831,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["public-key-inspection"],
+  },
+  "chd-to-bin-cue-converter": {
+    slug: "chd-to-bin-cue-converter",
+    category: "developer",
+    icon: "arrow-left-right",
+    tags: [
+      "chd",
+      "bin",
+      "cue",
+      "chdman",
+      "cd image",
+      "mixed-mode cd",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل CHD إلى BIN/CUE",
+        description:
+          "حوّل صورة قرص مدمج بصيغة CHD إلى ملفَّي BIN وCUE مرتبطين في متصفحك. يحتفظ التحويل بمسارات البيانات والصوت وترتيبها وتوقيت الفواصل السابقة لها، وتبقى صورة القرص على جهازك.",
+      },
+      de: {
+        name: "CHD-zu-BIN/CUE-Konverter",
+        description:
+          "Konvertiere ein CHD-Abbild einer CD im Browser in eine BIN-Datei mit passender CUE-Datei. Daten- und Audiospuren, die Spurreihenfolge und die Vorlaufzeiten bleiben erhalten. Die Verarbeitung läuft lokal auf deinem Gerät.",
+      },
+      en: {
+        name: "CHD to BIN/CUE Converter",
+        description:
+          "Convert a CD CHD image to a matching BIN and CUE in your browser. Preserve data and audio tracks, track order, and pregap timing without uploading the disc image.",
+      },
+      es: {
+        name: "Conversor de CHD a BIN/CUE",
+        description:
+          "Convierte una imagen de CD en formato CHD en un par de archivos BIN y CUE desde el navegador. Conserva las pistas de datos y audio, su orden y la duración de las pausas previas. La imagen se procesa en tu dispositivo.",
+      },
+      fr: {
+        name: "Convertisseur CHD vers BIN/CUE",
+        description:
+          "Convertissez une image CHD de CD en fichiers BIN et CUE associés dans votre navigateur. Conservez les pistes audio et de données, leur ordre et les intervalles précédant les pistes. L’image reste sur votre appareil.",
+      },
+      he: {
+        name: "המרת CHD ל־BIN/CUE",
+        description:
+          "המירו דימוי תקליטור מסוג CHD לצמד קובצי BIN ו־CUE תואמים בדפדפן. רצועות הנתונים והשמע, סדר הרצועות ותזמון המרווחים שלפניהן נשמרים, ודימוי התקליטור נשאר במכשיר שלכם.",
+      },
+      hi: {
+        name: "CHD से BIN/CUE कन्वर्टर",
+        description:
+          "CD की CHD इमेज को अपने ब्राउज़र में BIN और उससे जुड़ी CUE फ़ाइल में बदलें। डिस्क इमेज अपलोड किए बिना डेटा और ऑडियो ट्रैक, उनका क्रम और ट्रैक से पहले के अंतराल का समय बनाए रखें।",
+      },
+      id: {
+        name: "Konverter CHD ke BIN/CUE",
+        description:
+          "Konversi citra CD berformat CHD menjadi sepasang berkas BIN dan CUE di browser. Pertahankan trek data dan audio, urutan trek, serta durasi jeda sebelum trek (pregap) tanpa mengunggah citra cakram.",
+      },
+      it: {
+        name: "Convertitore da CHD a BIN/CUE",
+        description:
+          "Converti direttamente nel browser un’immagine CD in formato CHD e ottieni i relativi file BIN e CUE. Conserva le tracce dati e audio, il loro ordine e la durata degli intervalli prima delle tracce (pregap). L’immagine del disco resta sul tuo dispositivo.",
+      },
+      ja: {
+        name: "CHD を BIN/CUE に変換",
+        description:
+          "CD の CHD イメージを、対応する BIN ファイルと CUE ファイルにブラウザーで変換します。データトラックと音声トラック、トラック順、プレギャップのタイミングを保持します。ディスクイメージは端末内で処理されます。",
+      },
+      ko: {
+        name: "CHD → BIN/CUE 변환기",
+        description:
+          "브라우저에서 CD로 만든 CHD 이미지를 한 쌍의 BIN 및 CUE 파일로 변환하세요. 데이터·오디오 트랙과 그 순서, 프리갭 시간 정보를 유지합니다. 디스크 이미지는 사용 중인 기기에서만 처리됩니다.",
+      },
+      ms: {
+        name: "Penukar CHD ke BIN/CUE",
+        description:
+          "Tukar imej CD berformat CHD kepada pasangan fail BIN dan CUE terus dalam penyemak imbas. Runut data dan audio, susunan runut serta tempoh sela awal dikekalkan. Imej cakera diproses pada peranti anda sahaja.",
+      },
+      nl: {
+        name: "CHD naar BIN/CUE converteren",
+        description:
+          "Zet een CHD-schijfkopie van een cd in je browser om naar bijbehorende BIN- en CUE-bestanden. Behoud de gegevens- en audiosporen, hun volgorde en de duur van de pauzes vóór de sporen. De schijfkopie blijft op je apparaat.",
+      },
+      no: {
+        name: "Konverterer fra CHD til BIN/CUE",
+        description:
+          "Konverter en CHD-avbildning av en CD til et filpar i BIN- og CUE-format direkte i nettleseren. Behold data- og lydspor i samme rekkefølge, med de samme tidsintervallene før sporene. Avbildningen blir værende på enheten din.",
+      },
+      pl: {
+        name: "Konwerter CHD na BIN/CUE",
+        description:
+          "Konwertuj obraz płyty CD w formacie CHD na parę plików BIN i CUE w przeglądarce. Zachowaj ścieżki danych i audio, ich kolejność oraz czasy przerw przed ścieżkami. Obraz płyty pozostaje na Twoim urządzeniu.",
+      },
+      pt: {
+        name: "Conversor de CHD para BIN/CUE",
+        description:
+          "Converta uma imagem CHD de CD em arquivos BIN e CUE correspondentes no navegador. Preserve as faixas de dados e áudio, a ordem das faixas e os intervalos que as antecedem. A imagem fica no seu dispositivo.",
+      },
+      ru: {
+        name: "Конвертер CHD в BIN/CUE",
+        description:
+          "Преобразуйте CHD-образ компакт-диска в пару файлов BIN и CUE прямо в браузере. Конвертер сохраняет дорожки данных и звука, их порядок и длительность промежутков перед дорожками. Образ обрабатывается на вашем устройстве.",
+      },
+      sv: {
+        name: "Konvertera CHD till BIN/CUE",
+        description:
+          "Konvertera en CD-avbild i CHD-format till en BIN-fil och en tillhörande CUE-fil i webbläsaren. Behåll data- och ljudspår, spårordning och längden på mellanrummen före spåren. Skivavbilden stannar på din enhet.",
+      },
+      th: {
+        name: "ตัวแปลง CHD เป็น BIN/CUE",
+        description:
+          "แปลงอิมเมจแผ่น CD แบบ CHD เป็นไฟล์ BIN และ CUE คู่กันในเบราว์เซอร์ คงแทร็กข้อมูล แทร็กเสียง ลำดับแทร็ก และช่วงเวลาก่อนแทร็กไว้ โดยประมวลผลไฟล์บนอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "CHD'den BIN/CUE'ya Dönüştürücü",
+        description:
+          "CHD biçimindeki CD kalıbını tarayıcınızda birbiriyle uyumlu BIN ve CUE dosyalarına dönüştürün. Veri ve ses izleri, iz sırası ve izlerin önündeki boşluk süreleri korunur. Disk kalıbı cihazınızda işlenir.",
+      },
+      vi: {
+        name: "Trình chuyển CHD sang BIN/CUE",
+        description:
+          "Chuyển ảnh đĩa CD định dạng CHD sang cặp tệp BIN và CUE ngay trong trình duyệt. Giữ nguyên các rãnh dữ liệu và âm thanh, thứ tự rãnh và thời lượng khoảng đệm trước rãnh. Ảnh đĩa được xử lý trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "CHD 转 BIN/CUE",
+        description:
+          "在浏览器中将 CD 的 CHD 镜像转换为配套的 BIN 和 CUE 文件，保留数据轨和音轨、轨道顺序及预间隙时长。镜像全程在本地处理。",
+      },
+      "zh-TW": {
+        name: "CHD 轉 BIN/CUE",
+        description:
+          "在瀏覽器中將 CD 的 CHD 映像檔轉成一組相對應的 BIN 與 CUE。保留資料軌、音軌、軌道順序與各軌前的間隔時間，無須上傳映像檔。",
+      },
+    },
+    relatedGroups: ["optical-disc-images"],
+    relatedTools: ["bin-cue-viewer", "bin-cue-to-iso-converter"],
   },
   "chemical-equation-balancer": {
     slug: "chemical-equation-balancer",

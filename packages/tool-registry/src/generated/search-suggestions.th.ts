@@ -553,6 +553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "certificate-public-key-parser",
   },
   {
+    category: "developer",
+    name: "ตัวแปลง CHD เป็น BIN/CUE",
+    slug: "chd-to-bin-cue-converter",
+  },
+  {
     category: "science",
     name: "เครื่องมือดุลสมการเคมี",
     slug: "chemical-equation-balancer",

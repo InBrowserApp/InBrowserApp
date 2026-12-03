@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera CHD till BIN/CUE",
+  "description": "Konvertera en CD-avbild i CHD-format till en BIN-fil och en tillhörande CUE-fil i webbläsaren. Behåll data- och ljudspår, spårordning och längden på mellanrummen före spåren. Skivavbilden stannar på din enhet."
+}

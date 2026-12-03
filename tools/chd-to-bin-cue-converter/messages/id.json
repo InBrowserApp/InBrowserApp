@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Pilih berkas CHD",
+  "changeFile": "Pilih CHD lain",
+  "dropHint": "atau seret citra CD ke sini",
+  "convert": "Konversi ke BIN/CUE",
+  "working": "Mengonversi citra CD…",
+  "cancel": "Batalkan",
+  "ready": "Berkas siap diunduh",
+  "keepTogether": "Simpan kedua berkas di folder yang sama, lalu buka berkas CUE.",
+  "download": "Unduh",
+  "wrongExtension": "Pilih berkas dengan ekstensi .chd.",
+  "conversionError": "CHD ini tidak dapat dikonversi. Pastikan berkas tersebut berisi citra CD lengkap, lalu coba lagi.",
+  "engineLicenses": "Lisensi mesin konversi"
+}

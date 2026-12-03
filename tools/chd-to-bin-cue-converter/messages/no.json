@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Velg en CHD-fil",
+  "changeFile": "Velg en annen CHD-fil",
+  "dropHint": "eller slipp en CD-avbildning her",
+  "convert": "Konverter til BIN/CUE",
+  "working": "Konverterer CD-avbildningen …",
+  "cancel": "Avbryt",
+  "ready": "Klar til nedlasting",
+  "keepTogether": "Lagre begge filene i samme mappe og åpne CUE-filen.",
+  "download": "Last ned",
+  "wrongExtension": "Velg en fil med filendelsen .chd.",
+  "conversionError": "CHD-filen kunne ikke konverteres. Sjekk at den inneholder en fullstendig CD-avbildning, og prøv igjen.",
+  "engineLicenses": "Lisenser for konverteringsmotoren"
+}

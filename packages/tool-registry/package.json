@@ -117,6 +117,7 @@
     "@tool/cbz-to-epub-converter": "workspace:*",
     "@tool/cbz-to-pdf-converter": "workspace:*",
     "@tool/certificate-public-key-parser": "workspace:*",
+    "@tool/chd-to-bin-cue-converter": "workspace:*",
     "@tool/chemical-equation-balancer": "workspace:*",
     "@tool/chemical-equation-editor": "workspace:*",
     "@tool/chemical-structure-editor": "workspace:*",
