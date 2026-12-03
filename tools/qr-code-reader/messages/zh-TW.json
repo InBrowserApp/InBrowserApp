@@ -7,6 +7,8 @@
   "uploadDescription": "選擇本機圖片，無需上傳即可讀取 QR Code。",
   "chooseImageLabel": "將圖片拖放到此處，或點擊上傳",
   "uploadHint": "圖片會在此裝置上本機解碼。",
+  "pasteImage": "貼上圖片",
+  "pasteFallback": "按 Ctrl+V 或 ⌘V 貼上螢幕截圖，或選擇圖片檔案。",
   "supportedFormatsLabel": "支援 PNG、JPEG、WebP、GIF、SVG、AVIF 以及其他瀏覽器可讀取的圖片。",
   "selectedImageLabel": "已選圖片",
   "changeImageLabel": "更換圖片",

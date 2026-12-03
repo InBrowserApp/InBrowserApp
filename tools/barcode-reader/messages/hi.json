@@ -7,6 +7,8 @@
   "uploadDescription": "स्थानीय छवि चुनें और उसे अपलोड किए बिना बारकोड या QR कोड पढ़ें।",
   "chooseImageLabel": "यहाँ छवि खींचें या अपलोड करने के लिए क्लिक करें",
   "uploadHint": "छवि इसी डिवाइस पर स्थानीय रूप से डिकोड होती है।",
+  "pasteImage": "इमेज पेस्ट करें",
+  "pasteFallback": "Ctrl+V या ⌘V से स्क्रीनशॉट पेस्ट करें या इमेज फ़ाइल चुनें।",
   "supportedFormatsLabel": "QR Code, Data Matrix, PDF417, Aztec, Code 128, Code 39, EAN, UPC, ITF, Codabar और अन्य सामान्य फ़ॉर्मैट समर्थित हैं।",
   "selectedImageLabel": "चयनित छवि",
   "changeImageLabel": "छवि बदलें",

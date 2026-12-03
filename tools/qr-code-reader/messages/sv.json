@@ -7,6 +7,8 @@
   "uploadDescription": "Välj en lokal bild och läs QR-koden utan att ladda upp den.",
   "chooseImageLabel": "Dra en bild hit eller klicka för att ladda upp",
   "uploadHint": "Bilden avkodas lokalt på den här enheten.",
+  "pasteImage": "Klistra in bild",
+  "pasteFallback": "Klistra in en skärmbild med Ctrl+V eller ⌘V, eller välj en bildfil.",
   "supportedFormatsLabel": "Stöder PNG, JPEG, WebP, GIF, SVG, AVIF och andra bilder som webbläsaren kan läsa.",
   "selectedImageLabel": "Vald bild",
   "changeImageLabel": "Byt bild",

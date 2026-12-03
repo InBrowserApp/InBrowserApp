@@ -7,6 +7,8 @@
   "uploadDescription": "Chọn ảnh cục bộ và đọc mã QR mà không tải ảnh lên.",
   "chooseImageLabel": "Kéo ảnh vào đây hoặc bấm để tải lên",
   "uploadHint": "Ảnh được giải mã cục bộ trên thiết bị này.",
+  "pasteImage": "Dán ảnh",
+  "pasteFallback": "Dùng Ctrl+V hoặc ⌘V để dán ảnh chụp màn hình, hoặc chọn tệp ảnh.",
   "supportedFormatsLabel": "Hỗ trợ PNG, JPEG, WebP, GIF, SVG, AVIF và các ảnh trình duyệt đọc được.",
   "selectedImageLabel": "Ảnh đã chọn",
   "changeImageLabel": "Đổi ảnh",

@@ -7,6 +7,8 @@
   "uploadDescription": "בחרו תמונה מקומית ופענחו ברקודים או קודי QR בלי להעלות אותה.",
   "chooseImageLabel": "גררו ושחררו כאן תמונה, או לחצו כדי להעלות",
   "uploadHint": "התמונה מפוענחת מקומית במכשיר הזה.",
+  "pasteImage": "הדבקת תמונה",
+  "pasteFallback": "הדביקו צילום מסך באמצעות Ctrl+V או ⌘V, או בחרו קובץ תמונה.",
   "supportedFormatsLabel": "תומך ב-QR Code, Data Matrix, PDF417, Aztec, Code 128, Code 39, EAN, UPC, ITF ובפורמטים נפוצים נוספים.",
   "selectedImageLabel": "תמונה שנבחרה",
   "changeImageLabel": "החלפת תמונה",

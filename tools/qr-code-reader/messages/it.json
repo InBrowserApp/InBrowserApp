@@ -7,6 +7,8 @@
   "uploadDescription": "Scegli un'immagine locale e leggi il codice QR senza caricarla.",
   "chooseImageLabel": "Trascina qui un'immagine o fai clic per caricarla",
   "uploadHint": "L'immagine viene decodificata localmente su questo dispositivo.",
+  "pasteImage": "Incolla immagine",
+  "pasteFallback": "Incolla uno screenshot con Ctrl+V o ⌘V, oppure scegli un file immagine.",
   "supportedFormatsLabel": "Supporta PNG, JPEG, WebP, GIF, SVG, AVIF e altre immagini leggibili dal browser.",
   "selectedImageLabel": "Immagine selezionata",
   "changeImageLabel": "Cambia immagine",

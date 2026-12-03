@@ -7,6 +7,8 @@
   "uploadDescription": "اختر صورة محلية واقرأ الباركود أو رموز QR Code من دون تحميلها.",
   "chooseImageLabel": "اسحب صورة وأفلتها هنا، أو انقر لتحميلها",
   "uploadHint": "يتم فك ترميز الصورة محليا على هذا الجهاز.",
+  "pasteImage": "لصق صورة",
+  "pasteFallback": "استخدم Ctrl+V أو ⌘V للصق لقطة شاشة، أو اختر ملف صورة.",
   "supportedFormatsLabel": "يدعم QR Code وData Matrix وPDF417 وAztec وCode 128 وCode 39 وEAN وUPC وITF وتنسيقات شائعة أخرى.",
   "selectedImageLabel": "الصورة المحددة",
   "changeImageLabel": "تغيير الصورة",

@@ -7,6 +7,8 @@
   "uploadDescription": "Wybierz lokalny obraz i odczytaj kod QR bez przesyłania pliku.",
   "chooseImageLabel": "Przeciągnij obraz tutaj albo kliknij, aby przesłać",
   "uploadHint": "Obraz jest dekodowany lokalnie na tym urządzeniu.",
+  "pasteImage": "Wklej obraz",
+  "pasteFallback": "Wklej zrzut ekranu, naciskając Ctrl+V lub ⌘V, albo wybierz plik obrazu.",
   "supportedFormatsLabel": "Obsługuje PNG, JPEG, WebP, GIF, SVG, AVIF i inne obrazy czytelne dla przeglądarki.",
   "selectedImageLabel": "Wybrany obraz",
   "changeImageLabel": "Zmień obraz",

@@ -7,6 +7,8 @@
   "uploadDescription": "Kies een lokale afbeelding en lees barcodes of QR Codes zonder deze te uploaden.",
   "chooseImageLabel": "Sleep hier een afbeelding naartoe of klik om te uploaden",
   "uploadHint": "De afbeelding wordt lokaal op dit apparaat gedecodeerd.",
+  "pasteImage": "Afbeelding plakken",
+  "pasteFallback": "Plak een screenshot met Ctrl+V of ⌘V, of kies een afbeeldingsbestand.",
   "supportedFormatsLabel": "Ondersteunt QR Code, Data Matrix, PDF417, Aztec, Code 128, Code 39, EAN, UPC, ITF en andere gangbare formaten.",
   "selectedImageLabel": "Geselecteerde afbeelding",
   "changeImageLabel": "Afbeelding wijzigen",

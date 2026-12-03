@@ -7,6 +7,8 @@
   "uploadDescription": "בחר תמונה מקומית וקרא את קוד ה-QR בלי להעלות אותה.",
   "chooseImageLabel": "גרור תמונה לכאן או לחץ להעלאה",
   "uploadHint": "התמונה מפוענחת מקומית במכשיר הזה.",
+  "pasteImage": "הדבקת תמונה",
+  "pasteFallback": "הדביקו צילום מסך באמצעות Ctrl+V או ⌘V, או בחרו קובץ תמונה.",
   "supportedFormatsLabel": "תומך ב-PNG, JPEG, WebP, GIF, SVG, AVIF ובתמונות אחרות שהדפדפן יכול לקרוא.",
   "selectedImageLabel": "תמונה שנבחרה",
   "changeImageLabel": "החלף תמונה",

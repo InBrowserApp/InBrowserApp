@@ -7,6 +7,8 @@
   "uploadDescription": "Yerel bir görsel seçin ve barkodları veya QR Code'ları karşıya yüklemeden okuyun.",
   "chooseImageLabel": "Bir görseli buraya sürükleyip bırakın veya yüklemek için tıklayın",
   "uploadHint": "Görsel bu cihazda yerel olarak çözülür.",
+  "pasteImage": "Görsel yapıştır",
+  "pasteFallback": "Ctrl+V veya ⌘V ile ekran görüntüsü yapıştırın ya da bir görsel dosyası seçin.",
   "supportedFormatsLabel": "QR Code, Data Matrix, PDF417, Aztec, Code 128, Code 39, EAN, UPC, ITF ve diğer yaygın formatları destekler.",
   "selectedImageLabel": "Seçili görsel",
   "changeImageLabel": "Görseli değiştir",
