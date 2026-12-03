@@ -1,4 +1,4 @@
 {
   "name": "Calculadora de días hábiles",
-  "description": "Cuenta los días hábiles entre fechas y suma o resta días hábiles con fines de semana y festivos personalizados."
+  "description": "Cuenta, suma o resta días hábiles. Personaliza los fines de semana, añade tus festivos o elige el calendario de entidades financieras del Banco de Tailandia."
 }

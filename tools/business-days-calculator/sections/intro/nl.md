@@ -9,8 +9,16 @@ Begin met kiezen of je direct de uitgesloten weekenddagen of juist de mee te tel
 - Selecteer op: Weekenden / Werkdagen
 - Selecteer welke dagen weekend zijn.
 - Selecteer welke dagen werkdagen zijn.
-- Feestdagen: Optioneel. Feestdagen op werkdagen worden uitgesloten.
+- Extra feestdagen: voer datums in die je ook wilt overslaan, één per regel. Gebruik gregoriaanse jaartallen, zoals in `2026-10-16`.
 - Feestdagen in het weekend zijn al uitgesloten via de weekendinstellingen.
+
+## Werkdagen berekenen met Thaise feestdagen voor banken
+
+Kies bij **Feestdagenkalender** voor **Thaise financiële instellingen** om de landelijke feestdagen voor 2026 en 2027 te gebruiken die de [Thaise centrale bank](https://www.bot.or.th/en/financial-institutions-holiday.html) heeft gepubliceerd. De kalender geldt voor financiële instellingen en gespecialiseerde financiële instellingen. Overheidsdiensten, werkgevers en individuele vestigingen kunnen andere sluitingsdagen hebben. Voeg die toe bij **Extra feestdagen**. Als een datum op beide lijsten staat, wordt die één keer uitgesloten.
+
+Van 14 tot en met 18 december 2026 zijn er bijvoorbeeld **4 werkdagen** als je beide grensdatums meetelt, zaterdag en zondag als weekend instelt en de kalender kiest. Woensdag 16 december is uitgeroepen tot extra landelijke feestdag. Tel je één werkdag op bij dinsdag 15 december en laat je de startdatum buiten de telling, dan kom je uit op donderdag 17 december.
+
+De kalender bevat feestdagen voor 2026 en 2027. Als het datumbereik of de berekende datum buiten die jaren valt, krijg je een melding. Relevante datums buiten deze periode kun je toevoegen bij **Extra feestdagen**.
 
 ## Werkdagen tellen
 

@@ -9,8 +9,16 @@ Commencez par choisir si vous voulez définir directement les jours de week-end 
 - Sélectionner par: Week-ends / Jours ouvrés
 - Sélectionnez les jours qui sont des week-ends.
 - Sélectionnez les jours ouvrés.
-- Jours fériés: Optionnel. Les jours fériés en semaine sont exclus.
+- Jours fériés supplémentaires. Saisissez les dates à exclure, une par ligne, avec l’année grégorienne, par exemple `2026-10-16`.
 - Les jours fériés le week-end sont déjà exclus par les réglages des week-ends.
+
+## Calculer les jours ouvrés avec les jours fériés bancaires en Thaïlande
+
+Dans **Calendrier des jours fériés**, sélectionnez **Institutions financières thaïlandaises** pour appliquer les jours fériés nationaux publiés par la [Banque de Thaïlande](https://www.bot.or.th/en/financial-institutions-holiday.html) pour 2026 et 2027. Ce calendrier s’applique aux institutions financières et aux institutions financières spécialisées. Les administrations, les employeurs et certaines agences peuvent suivre un autre calendrier. Ajoutez leurs jours de fermeture dans **Jours fériés supplémentaires**. Une date présente dans les deux listes est déduite une seule fois.
+
+Par exemple, du 14 au 18 décembre 2026 inclus, on compte **4 jours ouvrés** avec ce calendrier et un week-end le samedi et le dimanche. Le mercredi 16 décembre a été déclaré jour férié exceptionnel à l’échelle nationale. Un jour ouvré après le mardi 15 décembre donne le jeudi 17 décembre si la date de départ est exclue du calcul.
+
+Ce calendrier couvre uniquement les années 2026 et 2027. Le calculateur affiche un message si la période ou la date obtenue par ajout ou soustraction dépasse ces années. Ajoutez les dates à exclure hors de cette période dans **Jours fériés supplémentaires**.
 
 ## Compter les jours ouvrés
 

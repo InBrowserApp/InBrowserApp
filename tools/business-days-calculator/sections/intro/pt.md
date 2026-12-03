@@ -9,8 +9,16 @@ Comece por escolher se quer definir diretamente os dias de fim de semana excluí
 - Selecionar por: Fins de semana / Dias úteis
 - Selecione quais dias são fins de semana.
 - Selecione quais dias são dias úteis.
-- Feriados: Opcional. Feriados em dias úteis são excluídos.
+- **Feriados adicionais**. Introduza, uma por linha, as outras datas que pretende excluir. Use anos do calendário gregoriano, como em `2026-10-16`.
 - Feriados no fim de semana já são excluídos pelas configurações de fim de semana.
+
+## Calcular dias úteis com os feriados bancários da Tailândia
+
+Em **Calendário de feriados**, selecione **Instituições financeiras da Tailândia** para usar os feriados de 2026 e 2027 publicados pelo [Banco da Tailândia](https://www.bot.or.th/en/financial-institutions-holiday.html). As datas do calendário aplicam-se às instituições financeiras e às instituições financeiras especializadas em todo o país. Os serviços públicos, as entidades empregadoras e algumas agências bancárias podem seguir calendários diferentes. Introduza outras datas de encerramento em **Feriados adicionais**. Se indicar uma data que já consta do calendário, ela será excluída uma única vez.
+
+Por exemplo, de 14 a 18 de dezembro de 2026 há **4 dias úteis** se incluir ambas as datas, definir sábado e domingo como fim de semana e selecionar este calendário. Quarta-feira, 16 de dezembro, foi declarada feriado especial em todo o país. Se adicionar um dia útil a terça-feira, 15 de dezembro, sem contar a data de início, o resultado é quinta-feira, 17 de dezembro.
+
+O calendário abrange apenas 2026 e 2027. Se o intervalo ou a data obtida ao adicionar ou subtrair dias úteis ficar fora desses anos, a calculadora mostra um aviso. Introduza as datas relevantes fora desse período em **Feriados adicionais**.
 
 ## Contar dias úteis
 

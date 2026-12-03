@@ -19,6 +19,7 @@ type OffsetCardProps = Readonly<{
   hasWorkingDays: boolean
   addDate: string
   subtractDate: string
+  calendarNotice?: string
   onBaseDateChange: (value: string) => void
   onDayOffsetChange: (value: string) => void
   onIncludeStartChange: (value: boolean) => void
@@ -83,6 +84,7 @@ function OffsetCard({
   hasWorkingDays,
   addDate,
   subtractDate,
+  calendarNotice,
   onBaseDateChange,
   onDayOffsetChange,
   onIncludeStartChange,
@@ -135,6 +137,12 @@ function OffsetCard({
           />
           <span>{messages.includeStartLabel}</span>
         </label>
+
+        {calendarNotice && (
+          <p role="status" className="text-sm text-muted-foreground">
+            {calendarNotice}
+          </p>
+        )}
 
         {!hasWorkingDays ? (
           <p className="text-sm text-destructive">

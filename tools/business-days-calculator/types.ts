@@ -9,6 +9,12 @@ type BusinessDaysCalculatorMessages = Readonly<{
   weekendHint: string
   workingHint: string
   noWorkingDaysLabel: string
+  holidayCalendarLabel: string
+  noHolidayCalendar: string
+  thailandFinancialCalendar: string
+  holidayCalendarScope: string
+  holidayCalendarSource: string
+  holidayCalendarOutside: string
   holidaysLabel: string
   holidayPlaceholder: string
   holidayHint: string

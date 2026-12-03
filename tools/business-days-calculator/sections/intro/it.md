@@ -9,8 +9,16 @@ Inizia scegliendo se vuoi definire direttamente i giorni di weekend esclusi oppu
 - Seleziona per: Weekend / Giorni lavorativi
 - Seleziona quali giorni sono weekend.
 - Seleziona quali giorni sono lavorativi.
-- Festività: Opzionale. Le festività nei giorni lavorativi sono escluse.
+- **Festività aggiuntive**. Inserisci le altre date da escludere, una per riga, usando l'anno gregoriano. Ad esempio, `2026-10-16`.
 - Le festività nel weekend sono già escluse dalle impostazioni del weekend.
+
+## Calcolare i giorni lavorativi con le festività bancarie thailandesi
+
+In **Calendario delle festività**, seleziona **Istituti finanziari thailandesi** per applicare le festività valide in tutta la Thailandia nel 2026 e nel 2027, pubblicate dalla [Banca di Thailandia](https://www.bot.or.th/en/financial-institutions-holiday.html). Il calendario si applica agli istituti finanziari, compresi quelli specializzati. Uffici pubblici, datori di lavoro e singole filiali possono seguire calendari diversi. Inserisci eventuali chiusure in **Festività aggiuntive**. Una data presente in entrambi gli elenchi viene esclusa una sola volta.
+
+Ad esempio, dal 14 al 18 dicembre 2026 ci sono **4 giorni lavorativi** se includi entrambe le date, imposti sabato e domenica come weekend e selezioni il calendario thailandese. Mercoledì 16 dicembre è stato dichiarato giorno festivo straordinario per gli istituti finanziari di tutto il Paese. Se aggiungi un giorno lavorativo a martedì 15 dicembre con la data iniziale esclusa, ottieni giovedì 17 dicembre.
+
+Il calendario copre solo il 2026 e il 2027. Il calcolatore mostra un avviso se l'intervallo o la data ottenuta con un'aggiunta o una sottrazione esce da questo periodo. Inserisci le date da escludere per gli altri anni in **Festività aggiuntive**.
 
 ## Conta giorni lavorativi
 

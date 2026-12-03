@@ -9,8 +9,16 @@ Empieza eligiendo si quieres definir directamente los días de fin de semana exc
 - Seleccionar por: Fines de semana / Días laborables
 - Selecciona qué días son fin de semana.
 - Selecciona qué días son laborables.
-- Festivos: Opcional. Los festivos en días laborables se excluyen.
+- En **Festivos adicionales**, escribe las fechas que también quieres excluir, una por línea. Usa el calendario gregoriano, por ejemplo, `2026-10-16`.
 - Los festivos en fin de semana ya se excluyen por la configuración de fines de semana.
+
+## Calcular días hábiles con los festivos bancarios de Tailandia
+
+En **Calendario de festivos**, selecciona **Entidades financieras de Tailandia** para usar los festivos nacionales publicados por el [Banco de Tailandia](https://www.bot.or.th/en/financial-institutions-holiday.html) para 2026 y 2027. Este calendario se aplica a las entidades financieras generales y especializadas. Las oficinas públicas, las empresas y algunas sucursales pueden seguir calendarios distintos. Añade esos cierres en **Festivos adicionales**. Si una fecha aparece en ambos lugares, se excluye una sola vez.
+
+Por ejemplo, del 14 al 18 de diciembre de 2026 hay **4 días hábiles** si incluyes ambas fechas, dejas el sábado y el domingo como fin de semana y seleccionas el calendario. El miércoles 16 de diciembre se declaró festivo nacional extraordinario para las entidades financieras. Si sumas un día hábil al martes 15 de diciembre sin contar el día de inicio, obtienes el jueves 17 de diciembre.
+
+El calendario cubre únicamente los años 2026 y 2027. Si el intervalo o la fecha que resulta de sumar o restar días hábiles queda fuera de esos años, la calculadora muestra un aviso. Añade las fechas que correspondan fuera de ese período en **Festivos adicionales**.
 
 ## Contar días hábiles
 

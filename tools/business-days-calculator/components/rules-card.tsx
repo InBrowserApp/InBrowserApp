@@ -1,3 +1,5 @@
+import { useId } from "react"
+
 import {
   ToolPanelCard,
   ToolPanelCardContent,
@@ -11,11 +13,13 @@ import {
 } from "@workspace/ui/components/ui/card"
 import {
   FieldError,
+  FieldLegend,
   FieldSet,
   FieldTitle,
 } from "@workspace/ui/components/ui/field"
 import { Label } from "@workspace/ui/components/ui/label"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
+import { CalendarDays } from "@workspace/ui/icons"
 import {
   ToggleGroup,
   ToggleGroupItem,
@@ -26,6 +30,7 @@ import type { WeekdayIndex } from "../core/business-days"
 import type { BusinessDaysCalculatorMessages } from "../types"
 
 type RulesCardProps = Readonly<{
+  lang: string
   messages: BusinessDaysCalculatorMessages
   weekdayMode: "weekend" | "working"
   selectedDays: ReadonlyArray<WeekdayIndex>
@@ -34,9 +39,12 @@ type RulesCardProps = Readonly<{
   hasWorkingDays: boolean
   workingDayCount: number
   holidayCount: number
+  useThaiCalendar: boolean
+  calendarYears: string
   onWeekdayModeChange: (value: "weekend" | "working") => void
   onSelectedDaysChange: (values: WeekdayIndex[]) => void
   onHolidayInputChange: (value: string) => void
+  onCalendarChange: (value: boolean) => void
 }>
 
 const weekdayLabelKeys = [
@@ -54,6 +62,7 @@ function formatTemplate(template: string, value: number) {
 }
 
 function RulesCard({
+  lang,
   messages,
   weekdayMode,
   selectedDays,
@@ -62,10 +71,14 @@ function RulesCard({
   hasWorkingDays,
   workingDayCount,
   holidayCount,
+  useThaiCalendar,
+  calendarYears,
   onWeekdayModeChange,
   onSelectedDaysChange,
   onHolidayInputChange,
+  onCalendarChange,
 }: RulesCardProps) {
+  const calendarId = useId()
   const selectionHint =
     weekdayMode === "weekend" ? messages.weekendHint : messages.workingHint
 
@@ -157,6 +170,56 @@ function RulesCard({
           <FieldError>
             {hasWorkingDays ? null : messages.noWorkingDaysLabel}
           </FieldError>
+        </FieldSet>
+
+        <FieldSet
+          className="gap-2"
+          aria-describedby={useThaiCalendar ? calendarId : undefined}
+        >
+          <FieldLegend
+            variant="label"
+            className="inline-flex items-center gap-2"
+          >
+            <CalendarDays className="size-4 shrink-0" aria-hidden="true" />
+            {messages.holidayCalendarLabel}
+          </FieldLegend>
+          {(
+            [
+              [false, messages.noHolidayCalendar],
+              [
+                true,
+                messages.thailandFinancialCalendar.replace(
+                  "{years}",
+                  calendarYears
+                ),
+              ],
+            ] as const
+          ).map(([enabled, label]) => (
+            <label
+              key={label}
+              className="flex cursor-pointer items-start gap-2 rounded-lg border p-3 text-sm has-checked:border-primary/40 has-checked:bg-primary/5"
+            >
+              <input
+                type="radio"
+                name={calendarId}
+                className="mt-0.5 size-4 shrink-0 accent-primary"
+                checked={useThaiCalendar === enabled}
+                onChange={() => onCalendarChange(enabled)}
+              />
+              <span>{label}</span>
+            </label>
+          ))}
+          {useThaiCalendar && (
+            <p id={calendarId} className="text-sm text-muted-foreground">
+              {messages.holidayCalendarScope}{" "}
+              <a
+                className="text-foreground underline underline-offset-4"
+                href={`https://www.bot.or.th/${lang === "th" ? "th" : "en"}/financial-institutions-holiday.html`}
+              >
+                {messages.holidayCalendarSource}
+              </a>
+            </p>
+          )}
         </FieldSet>
 
         <FieldSet>

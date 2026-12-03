@@ -4,6 +4,11 @@ import { RulesCard } from "./components/rules-card"
 import { RangeCard } from "./components/range-card"
 import { OffsetCard } from "./components/offset-card"
 import {
+  describeCalendarYears,
+  isOutsideCalendar,
+  thaiFinancialHolidays,
+} from "./holiday-calendar"
+import {
   addDays,
   countBusinessDays,
   normalizeWeekdayList,
@@ -26,6 +31,7 @@ import type { WeekdayIndex } from "./core/business-days"
 import type { BusinessDaysCalculatorMessages } from "./types"
 
 type BusinessDaysCalculatorClientProps = Readonly<{
+  lang: string
   messages: BusinessDaysCalculatorMessages
 }>
 
@@ -40,6 +46,7 @@ function parseNonNegativeInteger(value: string) {
 }
 
 function BusinessDaysCalculatorClient({
+  lang,
   messages,
 }: BusinessDaysCalculatorClientProps) {
   const [hasRestoredState, setHasRestoredState] = useState(false)
@@ -54,6 +61,7 @@ function BusinessDaysCalculatorClient({
   )
   const [weekendDays, setWeekendDays] = useState<WeekdayIndex[]>([0, 6])
   const [holidayInput, setHolidayInput] = useState("")
+  const [useThaiCalendar, setUseThaiCalendar] = useState(false)
 
   useEffect(() => {
     const today = startOfLocalDay(new Date())
@@ -69,6 +77,9 @@ function BusinessDaysCalculatorClient({
     setWeekdayMode(readStoredWeekdayMode("weekend"))
     setWeekendDays(readStoredWeekendDays([0, 6]))
     setHolidayInput(readStoredString(STORAGE_KEYS.holidayInput, ""))
+    setUseThaiCalendar(
+      readStoredBoolean(STORAGE_KEYS.thaiHolidayCalendar, false)
+    )
     setHasRestoredState(true)
   }, [])
 
@@ -92,6 +103,10 @@ function BusinessDaysCalculatorClient({
       JSON.stringify(weekendDays)
     )
     window.localStorage.setItem(STORAGE_KEYS.holidayInput, holidayInput)
+    window.localStorage.setItem(
+      STORAGE_KEYS.thaiHolidayCalendar,
+      String(useThaiCalendar)
+    )
   }, [
     baseDate,
     dayOffset,
@@ -101,6 +116,7 @@ function BusinessDaysCalculatorClient({
     includeEndpoints,
     includeStart,
     startDate,
+    useThaiCalendar,
     weekdayMode,
     weekendDays,
   ])
@@ -126,6 +142,18 @@ function BusinessDaysCalculatorClient({
     () => parseHolidayList(holidayInput),
     [holidayInput]
   )
+  const holidays = useMemo(
+    () =>
+      useThaiCalendar
+        ? new Set([...thaiFinancialHolidays, ...holidayParse.dates])
+        : holidayParse.dates,
+    [holidayParse.dates, useThaiCalendar]
+  )
+  const calendarYears = useMemo(() => describeCalendarYears(lang), [lang])
+  const calendarNotice = messages.holidayCalendarOutside.replace(
+    "{years}",
+    calendarYears
+  )
   const startDateValue = useMemo(
     () => parseISODateInput(startDate),
     [startDate]
@@ -141,16 +169,10 @@ function BusinessDaysCalculatorClient({
 
     return countBusinessDays(startDateValue, endDateValue, {
       weekendDays: weekendSet,
-      holidays: holidayParse.dates,
+      holidays,
       includeEndpoints,
     })
-  }, [
-    endDateValue,
-    holidayParse.dates,
-    includeEndpoints,
-    startDateValue,
-    weekendSet,
-  ])
+  }, [endDateValue, holidays, includeEndpoints, startDateValue, weekendSet])
 
   const addDate = useMemo(() => {
     if (!baseDateValue || !hasWorkingDays) {
@@ -159,7 +181,7 @@ function BusinessDaysCalculatorClient({
 
     const result = shiftBusinessDays(baseDateValue, offsetValue, {
       weekendDays: weekendSet,
-      holidays: holidayParse.dates,
+      holidays,
       includeStart,
     })
 
@@ -167,7 +189,7 @@ function BusinessDaysCalculatorClient({
   }, [
     baseDateValue,
     hasWorkingDays,
-    holidayParse.dates,
+    holidays,
     includeStart,
     offsetValue,
     weekendSet,
@@ -179,7 +201,7 @@ function BusinessDaysCalculatorClient({
 
     const result = shiftBusinessDays(baseDateValue, -offsetValue, {
       weekendDays: weekendSet,
-      holidays: holidayParse.dates,
+      holidays,
       includeStart,
     })
 
@@ -187,7 +209,7 @@ function BusinessDaysCalculatorClient({
   }, [
     baseDateValue,
     hasWorkingDays,
-    holidayParse.dates,
+    holidays,
     includeStart,
     offsetValue,
     weekendSet,
@@ -206,6 +228,7 @@ function BusinessDaysCalculatorClient({
   return (
     <div className="grid gap-6 xl:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]">
       <RulesCard
+        lang={lang}
         messages={messages}
         weekdayMode={weekdayMode}
         selectedDays={selectedDays}
@@ -214,9 +237,12 @@ function BusinessDaysCalculatorClient({
         hasWorkingDays={hasWorkingDays}
         workingDayCount={workingDayCount}
         holidayCount={holidayParse.dates.size}
+        useThaiCalendar={useThaiCalendar}
+        calendarYears={calendarYears}
         onWeekdayModeChange={setWeekdayMode}
         onSelectedDaysChange={handleSelectedDaysChange}
         onHolidayInputChange={setHolidayInput}
+        onCalendarChange={setUseThaiCalendar}
       />
 
       <div className="grid gap-6">
@@ -226,6 +252,13 @@ function BusinessDaysCalculatorClient({
           endDate={endDate}
           includeEndpoints={includeEndpoints}
           result={countResult}
+          calendarNotice={
+            useThaiCalendar &&
+            countResult &&
+            [startDate, endDate].some(isOutsideCalendar)
+              ? calendarNotice
+              : undefined
+          }
           onStartDateChange={setStartDate}
           onEndDateChange={setEndDate}
           onIncludeEndpointsChange={setIncludeEndpoints}
@@ -239,6 +272,14 @@ function BusinessDaysCalculatorClient({
           hasWorkingDays={hasWorkingDays}
           addDate={addDate}
           subtractDate={subtractDate}
+          calendarNotice={
+            useThaiCalendar &&
+            addDate &&
+            subtractDate &&
+            [baseDate, addDate, subtractDate].some(isOutsideCalendar)
+              ? calendarNotice
+              : undefined
+          }
           onBaseDateChange={setBaseDate}
           onDayOffsetChange={setDayOffset}
           onIncludeStartChange={setIncludeStart}

@@ -9,8 +9,16 @@ Start by choosing whether you want to define excluded weekend days or included w
 - Select by: Weekend days / Working days
 - Select which days are weekends.
 - Select which days are working days.
-- Holidays: Optional. Holidays on weekdays are excluded.
+- Additional holidays: Enter dates you also want to skip, one per line. Use Gregorian years, such as `2026-10-16`.
 - Weekend holidays are already excluded by weekend settings.
+
+## Calculate business days with Thailand bank holidays
+
+Under **Holiday calendar**, select **Thailand financial institutions** to use the nationwide holiday dates published by the [Bank of Thailand](https://www.bot.or.th/en/financial-institutions-holiday.html) for 2026 and 2027. The preset applies to financial institutions and specialized financial institutions. Government offices, individual employers, and particular branches may follow different schedules. Enter extra closures under **Additional holidays**. If the same date appears in both places, it is excluded once.
+
+For example, December 14–18, 2026 contains **4 business days** when you include both dates, use Saturday and Sunday as weekends, and select the preset. Wednesday, December 16 was declared a special nationwide holiday. Adding one business day to Tuesday, December 15 gives Thursday, December 17 when the start date is excluded.
+
+The preset supplies dates for 2026–2027 only. If a count or an added or subtracted date extends beyond those years, the calculator shows a note. Add relevant dates outside the coverage under **Additional holidays**.
 
 ## Count Business Days
 

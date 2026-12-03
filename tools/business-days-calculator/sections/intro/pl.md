@@ -9,8 +9,16 @@ Zacznij od wyboru, czy chcesz bezpośrednio wskazać wykluczone dni weekendowe, 
 - Wybierz według: Weekend / Dni robocze
 - Wybierz, które dni są weekendem.
 - Wybierz, które dni są robocze.
-- Święta: Opcjonalnie. Święta w dni robocze są wykluczane.
+- Dodatkowe dni wolne. Wpisz daty, które również chcesz pominąć, po jednej w wierszu. Używaj lat z kalendarza gregoriańskiego, na przykład `2026-10-16`.
 - Święta w weekendy są już wykluczone przez ustawienia weekendu.
+
+## Jak policzyć dni robocze z uwzględnieniem dni wolnych w tajlandzkich bankach
+
+W polu **Kalendarz dni wolnych** wybierz **Instytucje finansowe w Tajlandii**, aby uwzględnić ogólnokrajowe dni wolne ogłoszone przez [Bank Tajlandii](https://www.bot.or.th/en/financial-institutions-holiday.html) na lata 2026 i 2027. Kalendarz obejmuje instytucje finansowe, w tym wyspecjalizowane instytucje finansowe. Urzędy, poszczególni pracodawcy i oddziały mogą stosować inne harmonogramy. Dodatkowe dni wolne wpisz w polu **Dodatkowe dni wolne**. Jeśli ta sama data występuje w obu miejscach, kalkulator pominie ją tylko raz.
+
+Na przykład w okresie od 14 do 18 grudnia 2026 r. są **4 dni robocze**, jeśli uwzględnisz obie daty graniczne, ustawisz sobotę i niedzielę jako weekend i wybierzesz ten kalendarz. Środę 16 grudnia ogłoszono dodatkowym dniem wolnym w całym kraju. Jeśli nie liczysz daty początkowej, dodanie jednego dnia roboczego do wtorku 15 grudnia daje czwartek 17 grudnia.
+
+Gotowy kalendarz obejmuje tylko lata 2026–2027. Kalkulator wyświetli informację, jeśli sprawdzany okres lub wynik dodawania albo odejmowania dni roboczych wykracza poza te lata. Odpowiednie daty spoza tego zakresu możesz wpisać w polu **Dodatkowe dni wolne**.
 
 ## Licz dni robocze
 

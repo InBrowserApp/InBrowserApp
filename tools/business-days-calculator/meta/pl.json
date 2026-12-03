@@ -1,4 +1,4 @@
 {
   "name": "Kalkulator dni roboczych",
-  "description": "Zlicza dni robocze między datami oraz dodaje lub odejmuje dni robocze z niestandardowymi weekendami i świętami."
+  "description": "Policz dni robocze między datami albo dodaj je lub odejmij. Ustaw własne weekendy i dni wolne lub wybierz kalendarz Banku Tajlandii dla instytucji finansowych."
 }

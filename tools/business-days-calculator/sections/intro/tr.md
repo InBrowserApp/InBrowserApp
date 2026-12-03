@@ -9,8 +9,16 @@
 - Seçim ölçütü: Hafta sonları / İş günleri
 - Hangi günlerin hafta sonu olduğunu seçin.
 - Hangi günlerin iş günü olduğunu seçin.
-- Tatiller: İsteğe bağlı. Hafta içi tatiller hariç tutulur.
+- Atlamak istediğiniz diğer tarihleri **Ek tatiller** alanına her satıra bir tarih gelecek şekilde yazın. `2026-10-16` örneğindeki gibi Miladi yılı kullanın.
 - Hafta sonu tatilleri hafta sonu ayarlarıyla zaten hariç tutulur.
+
+## Tayland'daki banka tatillerini dikkate alarak iş günü hesaplama
+
+[Tayland Merkez Bankasının](https://www.bot.or.th/en/financial-institutions-holiday.html) 2026 ve 2027 için yayımladığı ülke genelindeki tatilleri kullanmak üzere **Tatil takvimi** alanından **Tayland finans kuruluşları** seçeneğini seçin. Bu takvim, finans kuruluşları ve ihtisas finans kuruluşları için geçerlidir. Kamu kurumları, işverenler ve bazı şubeler farklı takvimler uygulayabilir. Bu ek tatilleri **Ek tatiller** alanına girin. Her iki listede yer alan bir tarih bir kez hariç tutulur.
+
+Örneğin, 14–18 Aralık 2026 aralığında başlangıç ve bitiş tarihlerini sayıp cumartesi ve pazarı hafta sonu olarak ayarladığınızda bu takvimle **4 iş günü** elde edersiniz. 16 Aralık Çarşamba günü ülke genelinde özel tatil ilan edilmiştir. Başlangıç tarihini saymadan 15 Aralık Salı gününe bir iş günü eklediğinizde sonuç 17 Aralık Perşembe olur.
+
+Hazır takvim yalnızca 2026–2027 yıllarını kapsar. Saydığınız aralık veya iş günü ekleyip çıkardığınızda ulaştığınız tarih bu yılların dışına çıkarsa hesaplayıcı bir not gösterir. Kapsam dışındaki ilgili tarihleri **Ek tatiller** alanına yazabilirsiniz.
 
 ## İş günü say
 

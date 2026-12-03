@@ -4,6 +4,6 @@ export const tool = defineTool({
   category: "time",
   relatedGroups: ["date-calculations"],
   relatedTools: ["date-age-calculator", "random-date-generator"],
-  icon: "clock3",
+  icon: "calendar-days",
   tags: ["time", "date", "business-day", "calculator", "holiday", "schedule"],
 })
