@@ -2693,6 +2693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "protect-pdf",
   },
   {
+    category: "image",
+    name: "PSD Viewer",
+    slug: "psd-viewer",
+  },
+  {
     category: "document",
     name: "PST Viewer",
     slug: "pst-viewer",

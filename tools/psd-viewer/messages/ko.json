@@ -1,0 +1,21 @@
+{
+  "chooseFile": "PSD 열기",
+  "changeFile": "다른 PSD 열기",
+  "dropHint": "또는 Photoshop 파일을 여기에 놓으세요",
+  "reading": "PSD를 여는 중…",
+  "invalid": "이 파일을 PSD로 열 수 없습니다. Photoshop .psd 파일을 사용하거나 편집기에서 새 사본을 저장해 보세요.",
+  "layers": "레이어",
+  "design": "전체 디자인",
+  "untitled": "이름 없는 레이어",
+  "hidden": "숨김",
+  "noPixels": "내보낼 픽셀 없음",
+  "noLayers": "이 PSD에는 개별 레이어가 없습니다.",
+  "noComposite": "이 PSD에는 읽을 수 있는 전체 디자인 미리 보기가 없습니다.",
+  "previewing": "미리 보기를 불러오는 중…",
+  "previewFailed": "미리 보기를 불러올 수 없습니다. 다른 레이어는 열 수 있습니다.",
+  "downloadPng": "PNG 다운로드",
+  "downloadLayer": "{name}을(를) PNG로 다운로드",
+  "downloadZip": "레이어를 ZIP으로 다운로드",
+  "exporting": "다운로드를 준비하는 중…",
+  "exportFailed": "다운로드 파일을 만들 수 없습니다. 다시 시도하거나 단일 레이어를 내보내세요."
+}

@@ -49498,6 +49498,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "psd-viewer",
+    language: "ar",
+  },
+  {
+    slug: "psd-viewer",
+    language: "de",
+  },
+  {
+    slug: "psd-viewer",
+    language: "en",
+  },
+  {
+    slug: "psd-viewer",
+    language: "es",
+  },
+  {
+    slug: "psd-viewer",
+    language: "fr",
+  },
+  {
+    slug: "psd-viewer",
+    language: "he",
+  },
+  {
+    slug: "psd-viewer",
+    language: "hi",
+  },
+  {
+    slug: "psd-viewer",
+    language: "id",
+  },
+  {
+    slug: "psd-viewer",
+    language: "it",
+  },
+  {
+    slug: "psd-viewer",
+    language: "ja",
+  },
+  {
+    slug: "psd-viewer",
+    language: "ko",
+  },
+  {
+    slug: "psd-viewer",
+    language: "ms",
+  },
+  {
+    slug: "psd-viewer",
+    language: "nl",
+  },
+  {
+    slug: "psd-viewer",
+    language: "no",
+  },
+  {
+    slug: "psd-viewer",
+    language: "pl",
+  },
+  {
+    slug: "psd-viewer",
+    language: "pt",
+  },
+  {
+    slug: "psd-viewer",
+    language: "ru",
+  },
+  {
+    slug: "psd-viewer",
+    language: "sv",
+  },
+  {
+    slug: "psd-viewer",
+    language: "th",
+  },
+  {
+    slug: "psd-viewer",
+    language: "tr",
+  },
+  {
+    slug: "psd-viewer",
+    language: "vi",
+  },
+  {
+    slug: "psd-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "psd-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "pst-viewer",
     language: "ar",
   },

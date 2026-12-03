@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Åpne PSD",
+  "changeFile": "Åpne en annen PSD-fil",
+  "dropHint": "Eller slipp en Photoshop-fil her",
+  "reading": "Åpner PSD-filen …",
+  "invalid": "Filen kunne ikke åpnes som PSD. Prøv en .psd-fil fra Photoshop, eller lagre en ny kopi i redigeringsprogrammet.",
+  "layers": "Lag",
+  "design": "Hele designet",
+  "untitled": "Lag uten navn",
+  "hidden": "Skjult",
+  "noPixels": "Ingen piksler å eksportere",
+  "noLayers": "Denne PSD-filen har ingen separate lag.",
+  "noComposite": "Denne PSD-filen har ingen lesbar forhåndsvisning av hele designet.",
+  "previewing": "Laster forhåndsvisningen …",
+  "previewFailed": "Forhåndsvisningen kunne ikke lastes inn. Du kan åpne et annet lag.",
+  "downloadPng": "Last ned PNG",
+  "downloadLayer": "Last ned {name} som PNG",
+  "downloadZip": "Last ned lag som ZIP",
+  "exporting": "Klargjør nedlastingen …",
+  "exportFailed": "Nedlastingen kunne ikke opprettes. Prøv igjen eller eksporter ett lag om gangen."
+}

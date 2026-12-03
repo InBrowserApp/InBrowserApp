@@ -1,0 +1,21 @@
+{
+  "chooseFile": "打开 PSD",
+  "changeFile": "打开另一个 PSD",
+  "dropHint": "或将 Photoshop 文件拖放到此处",
+  "reading": "正在打开 PSD…",
+  "invalid": "无法将此文件作为 PSD 打开。请尝试使用 Photoshop .psd 文件，或在编辑器中重新保存一份副本。",
+  "layers": "图层",
+  "design": "完整设计",
+  "untitled": "未命名图层",
+  "hidden": "已隐藏",
+  "noPixels": "没有可导出的像素",
+  "noLayers": "此 PSD 没有独立图层。",
+  "noComposite": "此 PSD 没有可读取的完整设计预览。",
+  "previewing": "正在加载预览…",
+  "previewFailed": "无法加载此预览。您仍可打开其他图层。",
+  "downloadPng": "下载 PNG",
+  "downloadLayer": "将 {name} 下载为 PNG",
+  "downloadZip": "将图层下载为 ZIP",
+  "exporting": "正在准备下载…",
+  "exportFailed": "无法创建下载文件。请重试或导出单个图层。"
+}

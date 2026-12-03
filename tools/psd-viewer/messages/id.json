@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Buka PSD",
+  "changeFile": "Buka PSD lain",
+  "dropHint": "Atau seret dan lepas berkas Photoshop di sini",
+  "reading": "Membuka PSD…",
+  "invalid": "Berkas ini tidak dapat dibuka sebagai PSD. Coba buka berkas .psd dari Photoshop atau simpan ulang berkas dari editor Anda.",
+  "layers": "Lapisan",
+  "design": "Desain lengkap",
+  "untitled": "Lapisan tanpa nama",
+  "hidden": "Tersembunyi",
+  "noPixels": "Tidak ada piksel yang bisa diekspor",
+  "noLayers": "PSD ini tidak memiliki lapisan terpisah.",
+  "noComposite": "Pratinjau desain lengkap tidak dapat dibaca dari PSD ini.",
+  "previewing": "Memuat pratinjau…",
+  "previewFailed": "Pratinjau ini tidak dapat dimuat. Anda masih dapat membuka lapisan lain.",
+  "downloadPng": "Unduh PNG",
+  "downloadLayer": "Unduh {name} sebagai PNG",
+  "downloadZip": "Unduh lapisan sebagai ZIP",
+  "exporting": "Menyiapkan unduhan…",
+  "exportFailed": "Unduhan tidak dapat dibuat. Coba lagi atau ekspor satu lapisan saja."
+}
