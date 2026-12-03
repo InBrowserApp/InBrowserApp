@@ -5,7 +5,7 @@
   "placeholder": "TSV, CSV 또는 Google 쇼핑 XML 붙여넣기",
   "check": "피드 검사",
   "reading": "파일 읽는 중…",
-  "fileError": "파일을 읽을 수 없습니다. UTF-8 피드 파일을 열거나 텍스트를 붙여넣으세요.",
+  "fileError": "파일을 읽을 수 없습니다. UTF-8 또는 UTF-16 피드 파일을 열거나 텍스트를 붙여넣으세요.",
   "results": "피드 검사 결과",
   "emptyResults": "제품 피드를 열거나 내용을 붙여넣어 항목을 검사하세요.",
   "staleResults": "변경된 결과를 보려면 피드를 다시 검사하세요.",
@@ -34,11 +34,12 @@
   "tooLong": "{field}는 {limit}자 이내로 작성하세요.",
   "invalidPrice": "19.99 USD처럼 숫자 뒤에 세 글자 통화 코드를 입력하세요.",
   "missingCurrency": "{field}에 19.99 USD처럼 통화를 포함하세요.",
+  "pricePrecision": "소수점 아래는 두 자리까지만 입력하세요. 자릿수가 더 많으면 Merchant Center에서 반올림합니다.",
   "zeroPrice": "가격이 0인지 확인하세요. Google은 제한된 경우에만 0을 허용합니다.",
   "invalidAvailability": "in_stock, out_of_stock, preorder 또는 backorder를 사용하세요.",
   "missingAvailabilityDate": "preorder 또는 backorder에 availability_date를 추가하세요.",
   "invalidDate": "availability_date에는 2026-11-30T09:00:00Z와 같은 ISO 날짜를 사용하세요.",
-  "invalidUrl": "완전한 HTTP 또는 HTTPS URL을 입력하세요. 공백은 %20으로 인코딩하세요.",
+  "invalidUrl": "HTTP 또는 HTTPS로 시작하는 전체 URL을 입력하세요. 공백과 ASCII 범위 밖의 문자는 퍼센트 인코딩하세요.",
   "saleCurrency": "sale_price와 price에 같은 통화를 사용하세요.",
   "saleAmount": "sale_price를 price보다 낮게 설정하세요."
 }

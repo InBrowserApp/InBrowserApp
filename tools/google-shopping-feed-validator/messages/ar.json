@@ -5,7 +5,7 @@
   "placeholder": "الصق نصًا بتنسيق TSV أو CSV أو XML لـ Google Shopping",
   "check": "فحص الخلاصة",
   "reading": "جارٍ قراءة الملف…",
-  "fileError": "تعذّرت قراءة الملف. افتح ملف خلاصة بترميز UTF-8 أو الصق نصّه.",
+  "fileError": "تعذّرت قراءة الملف. افتح ملف خلاصة بترميز UTF-8 أو UTF-16 أو الصق نصّه.",
   "results": "نتائج فحص الخلاصة",
   "emptyResults": "افتح خلاصة المنتجات أو الصق محتواها لفحص المنتجات.",
   "staleResults": "أعِد فحص الخلاصة لعرض نتائج التعديلات.",
@@ -34,11 +34,12 @@
   "tooLong": "يجب ألّا تتجاوز قيمة {field} عدد الأحرف المحدّد وهو {limit}.",
   "invalidPrice": "أدخِل رقمًا متبوعًا برمز العملة من ثلاثة أحرف، مثل 19.99 USD.",
   "missingCurrency": "أضِف رمز العملة إلى {field}، كما في 19.99 USD.",
+  "pricePrecision": "استخدم منزلتين عشريتين على الأكثر. يقرّب Merchant Center الأسعار التي تتجاوز هذه الدقة.",
   "zeroPrice": "راجِع السعر الصفري. تقبله Google في حالات محدودة.",
   "invalidAvailability": "استخدِم إحدى القيم in_stock أو out_of_stock أو preorder أو backorder.",
   "missingAvailabilityDate": "أضِف availability_date عند استخدام preorder أو backorder.",
   "invalidDate": "استخدِم تاريخًا بتنسيق ISO في availability_date، مثل 2026-11-30T09:00:00Z.",
-  "invalidUrl": "أدخِل عنوان URL كاملًا يبدأ بـ HTTP أو HTTPS. رمّز المسافات باستخدام %20.",
+  "invalidUrl": "أدخل عنوان URL كاملاً يبدأ بـ HTTP أو HTTPS. استخدم الترميز المئوي للمسافات والمحارف خارج ASCII.",
   "saleCurrency": "استخدِم العملة نفسها في sale_price وprice.",
   "saleAmount": "اجعل sale_price أقل من price."
 }

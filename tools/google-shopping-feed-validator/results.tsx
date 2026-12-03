@@ -56,6 +56,10 @@ export function Results({
   const number = new Intl.NumberFormat(lang)
   const errors = report?.findings.filter((issue) => !issue.warning) ?? []
   const warnings = report?.findings.filter((issue) => issue.warning) ?? []
+  const summary = report?.findings.length
+    ? `${messages.errors} ${number.format(errors.length)}. ${messages.warnings} ${number.format(warnings.length)}.`
+    : messages.noIssues
+  const prompt = stale ? messages.staleResults : messages.emptyResults
 
   return (
     <section
@@ -65,13 +69,18 @@ export function Results({
       <h2 id={headingId} className="text-base font-semibold">
         {messages.results}
       </h2>
-      <p className="sr-only" role="status">
-        {report &&
-          (report.findings.length
-            ? `${messages.errors} ${number.format(errors.length)}. ${messages.warnings} ${number.format(warnings.length)}.`
-            : messages.noIssues)}
-      </p>
-      {report ? (
+      <div
+        className={
+          report
+            ? "sr-only"
+            : "grid min-h-40 content-center justify-items-center gap-2 rounded-lg border border-dashed bg-muted/30 px-6 text-center text-sm text-muted-foreground"
+        }
+        role="status"
+      >
+        {!report && <FileCheck className="size-6" aria-hidden="true" />}
+        <p>{report ? summary : prompt}</p>
+      </div>
+      {report && (
         <>
           <dl className="grid grid-cols-3 gap-2 rounded-lg border bg-muted/35 p-3 text-xs text-muted-foreground sm:p-4 sm:text-sm">
             {(
@@ -149,14 +158,6 @@ export function Results({
             </Button>
           )}
         </>
-      ) : (
-        <div
-          className="grid min-h-40 content-center justify-items-center gap-2 rounded-lg border border-dashed bg-muted/30 px-6 text-center text-sm text-muted-foreground"
-          role="status"
-        >
-          <FileCheck className="size-6" aria-hidden="true" />
-          <p>{stale ? messages.staleResults : messages.emptyResults}</p>
-        </div>
       )}
     </section>
   )

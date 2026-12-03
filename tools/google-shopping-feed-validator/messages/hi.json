@@ -5,7 +5,7 @@
   "placeholder": "TSV, CSV या Google Shopping का XML डेटा पेस्ट करें",
   "check": "फ़ीड जाँचें",
   "reading": "फ़ाइल पढ़ी जा रही है…",
-  "fileError": "फ़ाइल नहीं पढ़ी जा सकी। UTF-8 फ़ीड फ़ाइल खोलें या उसका टेक्स्ट पेस्ट करें।",
+  "fileError": "फ़ाइल नहीं पढ़ी जा सकी। UTF-8 या UTF-16 फ़ीड फ़ाइल खोलें या उसका टेक्स्ट पेस्ट करें।",
   "results": "फ़ीड जाँच के नतीजे",
   "emptyResults": "आइटम जाँचने के लिए प्रॉडक्ट फ़ीड खोलें या उसका डेटा पेस्ट करें।",
   "staleResults": "बदलावों के बाद के नतीजे देखने के लिए फ़ीड फिर से जाँचें।",
@@ -34,11 +34,12 @@
   "tooLong": "{field} को {limit} वर्णों तक सीमित रखें।",
   "invalidPrice": "संख्या के बाद तीन अक्षरों वाला मुद्रा कोड लिखें, जैसे 19.99 USD।",
   "missingCurrency": "{field} में मुद्रा कोड शामिल करें, जैसे 19.99 USD।",
+  "pricePrecision": "दशमलव के बाद ज़्यादा से ज़्यादा दो अंक रखें। इससे ज़्यादा अंक होने पर Merchant Center कीमत को राउंड कर देता है।",
   "zeroPrice": "शून्य कीमत की समीक्षा करें। Google इसे सिर्फ़ कुछ स्थितियों में स्वीकार करता है।",
   "invalidAvailability": "in_stock, out_of_stock, preorder या backorder इस्तेमाल करें।",
   "missingAvailabilityDate": "preorder या backorder के लिए availability_date जोड़ें।",
   "invalidDate": "availability_date के लिए ISO फ़ॉर्मैट में तारीख दें, जैसे 2026-11-30T09:00:00Z।",
-  "invalidUrl": "पूरा HTTP या HTTPS यूआरएल डालें। यूआरएल के स्पेस की जगह %20 लिखें।",
+  "invalidUrl": "पूरा HTTP या HTTPS यूआरएल डालें। खाली जगहों और गैर-ASCII वर्णों के लिए प्रतिशत एन्कोडिंग का इस्तेमाल करें।",
   "saleCurrency": "sale_price और price के लिए एक ही मुद्रा इस्तेमाल करें।",
   "saleAmount": "sale_price को price से कम रखें।"
 }

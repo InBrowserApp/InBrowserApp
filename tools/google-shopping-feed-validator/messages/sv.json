@@ -5,7 +5,7 @@
   "placeholder": "Klistra in TSV, CSV eller Google Shopping-XML",
   "check": "Kontrollera flödet",
   "reading": "Läser filen…",
-  "fileError": "Det gick inte att läsa filen. Öppna en UTF-8-kodad flödesfil eller klistra in innehållet.",
+  "fileError": "Det gick inte att läsa filen. Öppna en flödesfil i UTF-8 eller UTF-16 eller klistra in innehållet.",
   "results": "Flödeskontroll",
   "emptyResults": "Öppna ett produktflöde eller klistra in innehållet för att kontrollera artiklarna.",
   "staleResults": "Kontrollera flödet igen för att se resultatet av ändringarna.",
@@ -34,11 +34,12 @@
   "tooLong": "Begränsa {field} till {limit} tecken.",
   "invalidPrice": "Ange ett tal följt av en valutakod med tre bokstäver, till exempel 19.99 USD.",
   "missingCurrency": "Ange valutan i {field}, till exempel 19.99 USD.",
+  "pricePrecision": "Använd högst två decimaler. Merchant Center avrundar priser med fler decimaler.",
   "zeroPrice": "Kontrollera nollpriset. Google godkänner det i vissa fall.",
   "invalidAvailability": "Använd in_stock, out_of_stock, preorder eller backorder.",
   "missingAvailabilityDate": "Lägg till availability_date för preorder eller backorder.",
   "invalidDate": "Använd ett ISO-datum för availability_date, till exempel 2026-11-30T09:00:00Z.",
-  "invalidUrl": "Ange en fullständig HTTP- eller HTTPS-adress. Koda mellanslag som %20.",
+  "invalidUrl": "Ange en fullständig HTTP- eller HTTPS-adress. Procentkoda blanksteg och tecken utanför ASCII.",
   "saleCurrency": "Använd samma valuta för sale_price och price.",
   "saleAmount": "Ange ett lägre värde för sale_price än för price."
 }

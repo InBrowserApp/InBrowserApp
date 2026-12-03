@@ -16,6 +16,7 @@ type Code =
   | "tooLong"
   | "invalidPrice"
   | "missingCurrency"
+  | "pricePrecision"
   | "zeroPrice"
   | "invalidAvailability"
   | "missingAvailabilityDate"

@@ -20,6 +20,14 @@ it("accepts the required fields in tab-delimited files and Google RSS feeds", ()
   const tsv = sample.split("\n").slice(0, 2).join("\n")
   expect(validateFeed("\uFEFF" + tsv)).toEqual({ checked: 1, findings: [] })
   expect(validateFeed(rss(validItem))).toEqual({ checked: 1, findings: [] })
+  for (const availability of ["in stock", "out of stock"]) {
+    expect(
+      validateFeed(rss(validItem.replace("in_stock", availability)))
+    ).toEqual({
+      checked: 1,
+      findings: [],
+    })
+  }
 })
 
 it("uses the Google product ID in an Atom feed and falls back to native Atom values", () => {
@@ -90,6 +98,13 @@ it("flags duplicate IDs and supported-value problems in XML items", () => {
   ])
 })
 
+it("warns if Merchant Center would round a price", () => {
+  const report = validateFeed(rss(validItem.replace("19.99 USD", "19.999 USD")))
+  expect(report.findings).toMatchObject([
+    { code: "pricePrecision", field: "price", warning: true },
+  ])
+})
+
 it("uses a single missing header error and distinguishes comma-delimited staging data", () => {
   const report = validateFeed(
     "id,title,description,link,image_link,price\na,Tote,Canvas,https://example.com/a,https://example.com/a.jpg,19.99 USD\nb,Bag,Linen,https://example.com/b,https://example.com/b.jpg,20 USD"
@@ -151,8 +166,19 @@ it("checks normalized link syntax without making network requests", () => {
     { code: "invalidUrl", field: "image_link" },
   ])
   expect(
-    validateFeed(rss(validItem.replace("mug.jpg", "blue%20mug.jpg"))).findings
+    validateFeed(rss(validItem.replace("mug.jpg", "blue%20%E8%8C%B6.jpg")))
+      .findings
   ).toEqual([])
+  for (const invalid of ["茶杯", "mug{new}"]) {
+    expect(
+      validateFeed(rss(validItem.replace("/mug<", `/${invalid}<`))).findings
+    ).toMatchObject([{ code: "invalidUrl", field: "link" }])
+  }
+  expect(
+    validateFeed(rss(validItem.replace("mug.jpg", "x".repeat(2000)))).findings
+  ).toMatchObject([
+    { code: "tooLong", params: { field: "image_link", limit: 2000 } },
+  ])
 })
 
 it("reports invalid row widths and preserves spreadsheet rows through multiline fields", () => {
@@ -161,5 +187,19 @@ it("reports invalid row widths and preserves spreadsheet rows through multiline 
   expect(validateFeed(input)).toMatchObject({
     checked: 1,
     findings: [{ code: "rowWidth", location: { kind: "row", number: 3 } }],
+  })
+})
+
+it("retains tab delimiters when all the data rows have too few fields", () => {
+  const report = validateFeed("id\tprice\navailable")
+  expect(report).toEqual({
+    checked: 0,
+    findings: [
+      {
+        code: "rowWidth",
+        location: { kind: "row", number: 2 },
+        params: { actual: 1, expected: 2 },
+      },
+    ],
   })
 })

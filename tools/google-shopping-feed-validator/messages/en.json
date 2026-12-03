@@ -5,7 +5,7 @@
   "placeholder": "Paste TSV, CSV, or Google Shopping XML",
   "check": "Check feed",
   "reading": "Reading file…",
-  "fileError": "Could not read that file. Open a UTF-8 feed file or paste its text.",
+  "fileError": "Could not read that file. Open a UTF-8 or UTF-16 feed file or paste its text.",
   "results": "Feed check",
   "emptyResults": "Open a product feed or paste its contents to check the items.",
   "staleResults": "Check the feed again to see results for your changes.",
@@ -34,11 +34,12 @@
   "tooLong": "Keep {field} within {limit} characters.",
   "invalidPrice": "Use a number followed by a three-letter currency code, such as 19.99 USD.",
   "missingCurrency": "Include the currency in {field}, such as 19.99 USD.",
+  "pricePrecision": "Use at most two decimal places. Merchant Center rounds longer prices.",
   "zeroPrice": "Check the zero price. Google accepts it in limited cases.",
   "invalidAvailability": "Use in_stock, out_of_stock, preorder, or backorder.",
   "missingAvailabilityDate": "Add availability_date for preorder or backorder.",
   "invalidDate": "Use an ISO date for availability_date, such as 2026-11-30T09:00:00Z.",
-  "invalidUrl": "Enter a full HTTP or HTTPS URL. Encode spaces as %20.",
+  "invalidUrl": "Enter a full HTTP or HTTPS URL. Percent-encode spaces and non-ASCII characters.",
   "saleCurrency": "Use the same currency for sale_price and price.",
   "saleAmount": "Set sale_price lower than price."
 }

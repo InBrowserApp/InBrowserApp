@@ -5,7 +5,7 @@
   "placeholder": "הדביקו תוכן בפורמט TSV, CSV או XML של Google Shopping",
   "check": "בדיקת הפיד",
   "reading": "הקובץ נקרא…",
-  "fileError": "לא ניתן לקרוא את הקובץ. פתחו קובץ פיד בקידוד UTF-8 או הדביקו את תוכנו.",
+  "fileError": "לא ניתן לקרוא את הקובץ. פתחו קובץ פיד בקידוד UTF-8 או UTF-16 או הדביקו את תוכנו.",
   "results": "תוצאות בדיקת הפיד",
   "emptyResults": "פתחו קובץ פיד או הדביקו את תוכנו כדי לבדוק את המוצרים.",
   "staleResults": "בדקו שוב את הפיד כדי לראות את תוצאות השינויים.",
@@ -34,11 +34,12 @@
   "tooLong": "הגבילו את {field} ל‑{limit} תווים.",
   "invalidPrice": "הזינו מספר ואחריו קוד מטבע בן שלוש אותיות, למשל 19.99 USD.",
   "missingCurrency": "הוסיפו ל‑{field} קוד מטבע, למשל 19.99 USD.",
+  "pricePrecision": "השתמשו בשתי ספרות לכל היותר אחרי הנקודה העשרונית. Merchant Center מעגל מחירים עם יותר ספרות.",
   "zeroPrice": "בדקו את המחיר האפסי. Google מקבלת מחיר אפס במקרים מוגבלים.",
   "invalidAvailability": "השתמשו באחד מהערכים in_stock, out_of_stock, preorder או backorder.",
   "missingAvailabilityDate": "הוסיפו availability_date כשערך הזמינות הוא preorder או backorder.",
   "invalidDate": "הזינו תאריך בפורמט ISO עבור availability_date, למשל 2026-11-30T09:00:00Z.",
-  "invalidUrl": "הזינו כתובת URL מלאה שמתחילה ב‑HTTP או ב‑HTTPS. קודדו רווחים בתור %20.",
+  "invalidUrl": "הזינו כתובת HTTP או HTTPS מלאה. השתמשו בקידוד אחוזים לרווחים ולתווים שאינם ב־ASCII.",
   "saleCurrency": "השתמשו באותו מטבע בשדות sale_price ו‑price.",
   "saleAmount": "הגדירו sale_price נמוך מ‑price."
 }

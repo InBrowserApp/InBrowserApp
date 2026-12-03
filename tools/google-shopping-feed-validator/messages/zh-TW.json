@@ -5,7 +5,7 @@
   "placeholder": "貼上 TSV、CSV 或 Google Shopping XML",
   "check": "檢查 Feed",
   "reading": "正在讀取檔案…",
-  "fileError": "無法讀取檔案。請開啟 UTF-8 編碼的 Feed 檔案或貼上文字。",
+  "fileError": "無法讀取檔案。請開啟 UTF-8 或 UTF-16 編碼的 Feed 檔案或貼上文字。",
   "results": "Feed 檢查結果",
   "emptyResults": "開啟產品 Feed 或貼上內容以檢查產品。",
   "staleResults": "請再次檢查 Feed，查看變更後的結果。",
@@ -34,11 +34,12 @@
   "tooLong": "{field} 不得超過 {limit} 個字元。",
   "invalidPrice": "請使用數字加三位英文字母的貨幣代碼，例如 19.99 USD。",
   "missingCurrency": "請在 {field} 中加入貨幣，例如 19.99 USD。",
+  "pricePrecision": "價格最多保留兩位小數。小數超過兩位時，Merchant Center 會四捨五入。",
   "zeroPrice": "請檢查零價格。Google 僅在特定情況下接受零價格。",
   "invalidAvailability": "請使用 in_stock、out_of_stock、preorder 或 backorder。",
   "missingAvailabilityDate": "preorder 或 backorder 產品必須新增 availability_date。",
   "invalidDate": "請為 availability_date 使用 ISO 日期，例如 2026-11-30T09:00:00Z。",
-  "invalidUrl": "請輸入完整的 HTTP 或 HTTPS 網址，並將空格編碼為 %20。",
+  "invalidUrl": "請輸入完整的 HTTP 或 HTTPS 網址，並對空格和非 ASCII 字元使用百分比編碼。",
   "saleCurrency": "sale_price 和 price 必須使用相同貨幣。",
   "saleAmount": "請將 sale_price 設為低於 price。"
 }

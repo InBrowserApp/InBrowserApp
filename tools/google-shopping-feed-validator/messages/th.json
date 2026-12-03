@@ -5,7 +5,7 @@
   "placeholder": "วางข้อมูล TSV, CSV หรือ XML ของ Google Shopping",
   "check": "ตรวจสอบฟีด",
   "reading": "กำลังอ่านไฟล์…",
-  "fileError": "อ่านไฟล์นี้ไม่ได้ โปรดเปิดไฟล์ฟีดที่เข้ารหัส UTF-8 หรือวางข้อความจากไฟล์",
+  "fileError": "อ่านไฟล์นี้ไม่ได้ โปรดเปิดไฟล์ฟีดที่เข้ารหัส UTF-8 หรือ UTF-16 หรือวางข้อความจากไฟล์",
   "results": "ผลการตรวจสอบฟีด",
   "emptyResults": "เปิดไฟล์ฟีดสินค้าหรือวางเนื้อหาเพื่อตรวจสอบรายการสินค้า",
   "staleResults": "ตรวจสอบฟีดอีกครั้งเพื่อดูผลหลังจากแก้ไข",
@@ -34,11 +34,12 @@
   "tooLong": "ให้ {field} มีความยาวไม่เกิน {limit} อักขระ",
   "invalidPrice": "ใช้ตัวเลขตามด้วยรหัสสกุลเงินสามตัวอักษร เช่น 19.99 USD",
   "missingCurrency": "ระบุรหัสสกุลเงินใน {field} เช่น 19.99 USD",
+  "pricePrecision": "ใช้ทศนิยมไม่เกินสองตำแหน่ง Merchant Center จะปัดเศษราคาที่มีทศนิยมมากกว่านี้",
   "zeroPrice": "ตรวจสอบราคาที่เป็นศูนย์ Google ยอมรับราคานี้เฉพาะบางกรณี",
   "invalidAvailability": "ใช้ in_stock, out_of_stock, preorder หรือ backorder",
   "missingAvailabilityDate": "เพิ่ม availability_date เมื่อใช้ preorder หรือ backorder",
   "invalidDate": "ใช้วันที่แบบ ISO สำหรับ availability_date เช่น 2026-11-30T09:00:00Z",
-  "invalidUrl": "ป้อน URL แบบเต็มที่ขึ้นต้นด้วย HTTP หรือ HTTPS แทนที่ช่องว่างใน URL ด้วย %20",
+  "invalidUrl": "ป้อน URL แบบเต็มที่ขึ้นต้นด้วย HTTP หรือ HTTPS ใช้การเข้ารหัสแบบเปอร์เซ็นต์สำหรับช่องว่างและอักขระนอกชุด ASCII",
   "saleCurrency": "ใช้สกุลเงินเดียวกันสำหรับ sale_price และ price",
   "saleAmount": "กำหนด sale_price ให้ต่ำกว่า price"
 }

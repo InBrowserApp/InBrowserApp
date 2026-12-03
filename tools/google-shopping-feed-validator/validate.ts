@@ -8,7 +8,7 @@ const currencies = new Set(Intl.supportedValuesOf("currency"))
 function validUrl(value: string) {
   if (
     !/^https?:\/\/[^/?#]/i.test(value) ||
-    /[\s\\]|%(?![\da-f]{2})/i.test(value)
+    /[^!-~]|[<>"{}|^`\\]|%(?![\da-f]{2})/i.test(value)
   )
     return false
   try {
@@ -32,12 +32,12 @@ function validAvailabilityDate(value: string) {
 }
 
 function parsePrice(value: string) {
-  const match = /^(\d+(?:\.\d+)?)(?: ([A-Z]{3}))?$/.exec(value)
+  const match = /^(\d+(?:\.(\d+))?)(?: ([A-Z]{3}))?$/.exec(value)
   if (!match) return null
   const amount = Number(match[1])
-  const currency = match[2]
+  const currency = match[3]
   return Number.isFinite(amount) && (!currency || currencies.has(currency))
-    ? { amount, currency }
+    ? { amount, currency, decimalPlaces: match[2]?.length ?? 0 }
     : null
 }
 
@@ -121,9 +121,10 @@ export function validateFeed(source: string): Report {
 
     for (const field of ["link", "image_link", "mobile_link"]) {
       const url = value(field)
-      if (url && !validUrl(url)) add("invalidUrl", field)
+      if (url.length > 2000) add("tooLong", undefined, { field, limit: 2000 })
+      else if (url && !validUrl(url)) add("invalidUrl", field)
     }
-    const availability = value("availability")
+    const availability = value("availability").replaceAll(" ", "_")
     const date = value("availability_date")
     if (availability && !stock.has(availability))
       add("invalidAvailability", "availability")
@@ -143,6 +144,7 @@ export function validateFeed(source: string): Report {
       }
       prices.set(field, price)
       if (!price.currency) add("missingCurrency", undefined, { field }, true)
+      if (price.decimalPlaces > 2) add("pricePrecision", field, undefined, true)
       if (price.amount === 0) add("zeroPrice", field, undefined, true)
     }
     const regular = prices.get("price")

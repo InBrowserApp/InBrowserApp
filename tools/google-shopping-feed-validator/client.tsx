@@ -37,9 +37,11 @@ export default function GoogleFeedValidator({
     setReading(true)
     setError("")
     try {
-      const source = new TextDecoder("utf-8", { fatal: true }).decode(
-        await file.arrayBuffer()
-      )
+      const bytes = new Uint8Array(await file.arrayBuffer())
+      let encoding = "utf-8"
+      if (bytes[0] === 0xff && bytes[1] === 0xfe) encoding = "utf-16le"
+      if (bytes[0] === 0xfe && bytes[1] === 0xff) encoding = "utf-16be"
+      const source = new TextDecoder(encoding, { fatal: true }).decode(bytes)
       check({ source, name: file.name })
     } catch {
       setError(messages.fileError)

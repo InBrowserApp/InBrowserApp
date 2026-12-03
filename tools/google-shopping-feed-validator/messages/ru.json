@@ -5,7 +5,7 @@
   "placeholder": "Вставьте TSV, CSV или XML для Google Shopping",
   "check": "Проверить фид",
   "reading": "Чтение файла…",
-  "fileError": "Не удалось прочитать файл. Откройте файл фида в кодировке UTF-8 или вставьте его содержимое.",
+  "fileError": "Не удалось прочитать файл. Откройте файл фида в кодировке UTF-8 или UTF-16 или вставьте его содержимое.",
   "results": "Результаты проверки фида",
   "emptyResults": "Откройте товарный фид или вставьте его содержимое, чтобы проверить товары.",
   "staleResults": "Запустите проверку снова, чтобы увидеть результаты с учётом изменений.",
@@ -34,11 +34,12 @@
   "tooLong": "Ограничьте длину {field} до {limit} символов.",
   "invalidPrice": "Укажите число и трёхбуквенный код валюты, например 19.99 USD.",
   "missingCurrency": "Добавьте код валюты в {field}, например 19.99 USD.",
+  "pricePrecision": "Указывайте не более двух знаков после запятой. Merchant Center округлит цены с большим числом знаков.",
   "zeroPrice": "Проверьте нулевую цену. Google допускает её в отдельных случаях.",
   "invalidAvailability": "Используйте одно из значений in_stock, out_of_stock, preorder или backorder.",
   "missingAvailabilityDate": "Укажите availability_date для preorder или backorder.",
   "invalidDate": "Укажите дату в формате ISO для availability_date, например 2026-11-30T09:00:00Z.",
-  "invalidUrl": "Укажите полный URL с протоколом HTTP или HTTPS. Замените пробелы на %20.",
+  "invalidUrl": "Укажите полный URL с HTTP или HTTPS. Используйте процентное кодирование для пробелов и символов вне ASCII.",
   "saleCurrency": "Укажите одну валюту в sale_price и price.",
   "saleAmount": "Укажите в sale_price значение ниже price."
 }

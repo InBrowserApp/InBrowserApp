@@ -5,7 +5,7 @@
   "placeholder": "Cole TSV, CSV ou XML do Google Shopping",
   "check": "Verificar feed",
   "reading": "Lendo arquivo…",
-  "fileError": "Não foi possível ler o arquivo. Abra um arquivo de feed UTF-8 ou cole o texto.",
+  "fileError": "Não foi possível ler o arquivo. Abra um arquivo de feed UTF-8 ou UTF-16 ou cole o texto.",
   "results": "Verificação do feed",
   "emptyResults": "Abra um feed de produtos ou cole o conteúdo para verificar os itens.",
   "staleResults": "Verifique o feed novamente para ver os resultados das alterações.",
@@ -34,11 +34,12 @@
   "tooLong": "Limite {field} a {limit} caracteres.",
   "invalidPrice": "Use um número seguido de um código de moeda de três letras, como 19.99 USD.",
   "missingCurrency": "Inclua a moeda em {field}, por exemplo, 19.99 USD.",
+  "pricePrecision": "Use até duas casas decimais. O Merchant Center arredonda preços com mais casas decimais.",
   "zeroPrice": "Confira o preço zero. O Google o aceita em casos limitados.",
   "invalidAvailability": "Use in_stock, out_of_stock, preorder ou backorder.",
   "missingAvailabilityDate": "Adicione availability_date para preorder ou backorder.",
   "invalidDate": "Use uma data ISO para availability_date, como 2026-11-30T09:00:00Z.",
-  "invalidUrl": "Insira um URL HTTP ou HTTPS completo. Codifique espaços como %20.",
+  "invalidUrl": "Insira um URL HTTP ou HTTPS completo. Use codificação percentual para espaços e caracteres fora do ASCII.",
   "saleCurrency": "Use a mesma moeda para sale_price e price.",
   "saleAmount": "Defina sale_price com valor menor que price."
 }

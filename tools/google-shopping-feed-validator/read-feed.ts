@@ -82,9 +82,14 @@ function readXml(source: string): ParsedFeed {
 }
 
 function readDelimited(source: string): ParsedFeed {
-  const parsed = Papa.parse<string[]>(source, {
+  let parsed = Papa.parse<string[]>(source, {
     delimitersToGuess: ["\t", ",", ";", "|"],
   })
+  if (parsed.errors.some((error) => error.code === "UndetectableDelimiter")) {
+    const header = Papa.parse<string[]>(source, { delimiter: "\t", preview: 1 })
+    if ((header.data[0]?.length ?? 0) > 1)
+      parsed = Papa.parse<string[]>(source, { delimiter: "\t" })
+  }
   const findings: Finding[] = []
   const header: Location = { kind: "row", number: 1 }
   if (parsed.meta.delimiter !== "\t" && parsed.data[0]?.length !== 1)

@@ -5,7 +5,7 @@
   "placeholder": "Plak TSV, CSV of Google Shopping-XML",
   "check": "Feed controleren",
   "reading": "Bestand lezen…",
-  "fileError": "Het bestand kon niet worden gelezen. Open een UTF-8-feedbestand of plak de inhoud.",
+  "fileError": "Het bestand kon niet worden gelezen. Open een feedbestand in UTF-8 of UTF-16 of plak de inhoud.",
   "results": "Feedcontrole",
   "emptyResults": "Open een productfeed of plak de inhoud om de artikelen te controleren.",
   "staleResults": "Controleer de feed opnieuw om de resultaten van je wijzigingen te zien.",
@@ -34,11 +34,12 @@
   "tooLong": "Beperk {field} tot {limit} tekens.",
   "invalidPrice": "Gebruik een getal gevolgd door een valutacode van drie letters, bijvoorbeeld 19.99 USD.",
   "missingCurrency": "Vermeld de valuta in {field}, bijvoorbeeld 19.99 USD.",
+  "pricePrecision": "Gebruik maximaal twee decimalen. Merchant Center rondt prijzen met meer decimalen af.",
   "zeroPrice": "Controleer de nulprijs. Google accepteert deze in bepaalde gevallen.",
   "invalidAvailability": "Gebruik in_stock, out_of_stock, preorder of backorder.",
   "missingAvailabilityDate": "Voeg availability_date toe voor preorder of backorder.",
   "invalidDate": "Gebruik een ISO-datum voor availability_date, bijvoorbeeld 2026-11-30T09:00:00Z.",
-  "invalidUrl": "Voer een volledige HTTP- of HTTPS-URL in. Codeer spaties als %20.",
+  "invalidUrl": "Voer een volledige HTTP- of HTTPS-URL in. Gebruik procentcodering voor spaties en tekens buiten ASCII.",
   "saleCurrency": "Gebruik dezelfde valuta voor sale_price en price.",
   "saleAmount": "Stel sale_price lager in dan price."
 }
