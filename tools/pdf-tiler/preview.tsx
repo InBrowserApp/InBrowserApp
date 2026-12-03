@@ -84,8 +84,8 @@ export function AssemblyPreview({
             <dt className="text-xs text-muted-foreground">
               {messages.sourceSize}
             </dt>
-            <dd className="mt-1 font-medium" dir="ltr">
-              <bdi>{originalSize}</bdi>
+            <dd className="mt-1 font-medium">
+              <bdi dir="ltr">{originalSize}</bdi>
             </dd>
           </div>
           <div>
