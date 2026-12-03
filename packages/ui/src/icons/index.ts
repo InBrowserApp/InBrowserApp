@@ -36,6 +36,7 @@ export {
   CameraOff,
   Captions,
   ChartNoAxesColumnIncreasing,
+  ChartSpline,
   Circle,
   CircleDot,
   CaseSensitive,

@@ -1,0 +1,4 @@
+{
+  "name": "Digitalisasi Grafik",
+  "description": "Ekstrak data dari gambar grafik. Kalibrasi sumbu linear atau logaritmik, pilih titik dari grafik garis atau diagram pencar, lalu unduh koordinatnya sebagai CSV."
+}

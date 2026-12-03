@@ -2588,6 +2588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "image",
+    name: "חילוץ נתונים מגרפים",
+    slug: "plot-digitizer",
+  },
+  {
     category: "3d-cad",
     name: "ממיר PLY ל־STL או ל־OBJ",
     slug: "ply-to-stl-obj-converter",

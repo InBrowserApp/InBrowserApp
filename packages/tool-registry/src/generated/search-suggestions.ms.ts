@@ -2588,6 +2588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "image",
+    name: "Pendigitalan Graf",
+    slug: "plot-digitizer",
+  },
+  {
     category: "3d-cad",
     name: "Penukar PLY kepada STL atau OBJ",
     slug: "ply-to-stl-obj-converter",

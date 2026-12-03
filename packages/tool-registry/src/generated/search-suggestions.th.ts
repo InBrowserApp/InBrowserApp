@@ -2588,6 +2588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "image",
+    name: "แปลงกราฟเป็นข้อมูล",
+    slug: "plot-digitizer",
+  },
+  {
     category: "3d-cad",
     name: "โปรแกรมแปลง PLY เป็น STL หรือ OBJ",
     slug: "ply-to-stl-obj-converter",

@@ -2588,6 +2588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "image",
+    name: "Grafikten Veri Çıkarma",
+    slug: "plot-digitizer",
+  },
+  {
     category: "3d-cad",
     name: "PLY’den STL veya OBJ’ye Dönüştürücü",
     slug: "ply-to-stl-obj-converter",

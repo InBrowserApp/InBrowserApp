@@ -1,0 +1,4 @@
+{
+  "name": "Digitalizador de gráficos",
+  "description": "Extraia dados da imagem de um gráfico. Calibre eixos lineares ou logarítmicos, marque pontos em gráficos de linhas ou de dispersão e baixe as coordenadas em CSV."
+}

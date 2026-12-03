@@ -2588,6 +2588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "image",
+    name: "ग्राफ़ डिजिटाइज़र",
+    slug: "plot-digitizer",
+  },
+  {
     category: "3d-cad",
     name: "PLY से STL या OBJ कन्वर्टर",
     slug: "ply-to-stl-obj-converter",

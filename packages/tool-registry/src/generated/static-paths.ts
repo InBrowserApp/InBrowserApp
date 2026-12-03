@@ -47566,6 +47566,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "plot-digitizer",
+    language: "ar",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "de",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "en",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "es",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "fr",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "he",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "hi",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "id",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "it",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "ja",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "ko",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "ms",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "nl",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "no",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "pl",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "pt",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "ru",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "sv",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "th",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "tr",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "vi",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "zh-CN",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "zh-TW",
+  },
+  {
     slug: "ply-to-stl-obj-converter",
     language: "ar",
   },
