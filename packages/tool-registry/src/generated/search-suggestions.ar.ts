@@ -2514,6 +2514,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "تصدير نماذج PDF إلى Excel",
+    slug: "pdf-form-to-excel",
+  },
+  {
+    category: "pdf",
     name: "استخراج الصور من PDF",
     slug: "pdf-image-extractor",
   },

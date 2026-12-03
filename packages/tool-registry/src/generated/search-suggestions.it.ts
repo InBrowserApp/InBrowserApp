@@ -2514,6 +2514,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Esporta moduli PDF in Excel",
+    slug: "pdf-form-to-excel",
+  },
+  {
+    category: "pdf",
     name: "Estrarre immagini da PDF",
     slug: "pdf-image-extractor",
   },

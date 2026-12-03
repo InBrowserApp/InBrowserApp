@@ -1,0 +1,4 @@
+{
+  "name": "PDF-Formulare nach Excel exportieren",
+  "description": "Exportiere Daten aus mehreren ausgefüllten PDF-Formularen in eine Excel-Arbeitsmappe (.xlsx). Vergleiche die Antworten in der Vorschau, mit einer Zeile pro PDF und einer Spalte pro Feld."
+}

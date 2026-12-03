@@ -1,0 +1,23 @@
+{
+  "choose": "PDF 양식 선택",
+  "add": "PDF 추가",
+  "drop": "작성된 PDF 양식을 여기에 끌어다 놓으세요",
+  "local": "PDF는 브라우저에 그대로 보관됩니다.",
+  "files": "파일 ({count})",
+  "remove": "{name} 제거",
+  "read": "읽는 중…",
+  "ready": "준비 완료",
+  "noFields": "지원되는 양식 필드 없음",
+  "xfa": "XFA 양식",
+  "unreadable": "이 PDF를 읽을 수 없습니다. 암호 없이 열리는지 확인하세요.",
+  "preview": "통합 문서 미리보기",
+  "dimensions": "행: {rows} · 양식 필드: {fields}",
+  "previewLimit": "미리보기에는 처음 {rows}개 행과 {fields}개 양식 필드가 표시됩니다. 다운로드 파일에는 전체 표가 포함됩니다.",
+  "source": "원본 파일",
+  "checked": "선택됨",
+  "unchecked": "선택 안 됨",
+  "download": "Excel 다운로드 (.xlsx)",
+  "exporting": "통합 문서 만드는 중…",
+  "exportError": "통합 문서를 만들 수 없습니다. 다시 다운로드해 보세요.",
+  "excelLimit": "응답 또는 표가 Excel의 한도를 초과합니다. 너무 긴 필드가 있는지 확인하거나 파일 수를 줄여 보세요."
+}

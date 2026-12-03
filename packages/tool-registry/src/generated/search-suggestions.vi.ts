@@ -2514,6 +2514,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Xuất dữ liệu biểu mẫu PDF sang Excel",
+    slug: "pdf-form-to-excel",
+  },
+  {
+    category: "pdf",
     name: "Trích xuất ảnh từ PDF",
     slug: "pdf-image-extractor",
   },

@@ -2514,6 +2514,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Eksport Data Borang PDF ke Excel",
+    slug: "pdf-form-to-excel",
+  },
+  {
+    category: "pdf",
     name: "Ekstrak Imej daripada PDF",
     slug: "pdf-image-extractor",
   },

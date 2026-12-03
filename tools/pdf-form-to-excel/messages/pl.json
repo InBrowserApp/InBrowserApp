@@ -1,0 +1,23 @@
+{
+  "choose": "Wybierz formularze PDF",
+  "add": "Dodaj pliki PDF",
+  "drop": "Przeciągnij tutaj wypełnione formularze PDF",
+  "local": "Pliki PDF pozostają w Twojej przeglądarce.",
+  "files": "Pliki ({count})",
+  "remove": "Usuń {name}",
+  "read": "Odczytywanie…",
+  "ready": "Gotowe",
+  "noFields": "Brak obsługiwanych pól formularza",
+  "xfa": "Formularz XFA",
+  "unreadable": "Nie udało się odczytać tego pliku PDF. Sprawdź, czy można go otworzyć bez hasła.",
+  "preview": "Podgląd skoroszytu",
+  "dimensions": "Wiersze — {rows} · Pola formularza — {fields}",
+  "previewLimit": "Podgląd pokazuje wiersze od 1 do {rows} i pola formularza od 1 do {fields}. Pobrany plik zawiera całą tabelę.",
+  "source": "Plik źródłowy",
+  "checked": "Zaznaczone",
+  "unchecked": "Niezaznaczone",
+  "download": "Pobierz plik Excel (.xlsx)",
+  "exporting": "Tworzenie skoroszytu…",
+  "exportError": "Nie udało się utworzyć skoroszytu. Spróbuj pobrać go ponownie.",
+  "excelLimit": "Długość odpowiedzi lub rozmiar tabeli przekracza limity Excela. Sprawdź bardzo długie pola lub spróbuj wyeksportować mniej plików naraz."
+}

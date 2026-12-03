@@ -2514,6 +2514,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Exportar formularios PDF a Excel",
+    slug: "pdf-form-to-excel",
+  },
+  {
+    category: "pdf",
     name: "Extraer imágenes de un PDF",
     slug: "pdf-image-extractor",
   },

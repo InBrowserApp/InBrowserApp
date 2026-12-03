@@ -1,0 +1,23 @@
+{
+  "choose": "PDF-Formulare auswählen",
+  "add": "PDFs hinzufügen",
+  "drop": "Ausgefüllte PDF-Formulare hierher ziehen",
+  "local": "Deine PDFs bleiben in deinem Browser.",
+  "files": "Dateien ({count})",
+  "remove": "{name} entfernen",
+  "read": "Wird gelesen …",
+  "ready": "Bereit",
+  "noFields": "Keine unterstützten Formularfelder",
+  "xfa": "XFA-Formular",
+  "unreadable": "Diese PDF konnte nicht gelesen werden. Prüfe, ob sie sich ohne Passwort öffnen lässt.",
+  "preview": "Vorschau der Arbeitsmappe",
+  "dimensions": "Zeilen: {rows} · Formularfelder: {fields}",
+  "previewLimit": "Die Vorschau zeigt die ersten {rows} Zeilen und {fields} Formularfelder. Der Download enthält die vollständige Tabelle.",
+  "source": "Quelldatei",
+  "checked": "Aktiviert",
+  "unchecked": "Nicht aktiviert",
+  "download": "Excel-Datei herunterladen (.xlsx)",
+  "exporting": "Arbeitsmappe wird erstellt …",
+  "exportError": "Die Arbeitsmappe konnte nicht erstellt werden. Versuche den Download erneut.",
+  "excelLimit": "Eine Antwort oder die Tabelle überschreitet die Excel-Grenzwerte. Prüfe, ob Felder sehr lange Antworten enthalten, oder exportiere weniger Dateien auf einmal."
+}

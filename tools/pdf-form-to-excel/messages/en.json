@@ -1,0 +1,23 @@
+{
+  "choose": "Choose PDF forms",
+  "add": "Add PDFs",
+  "drop": "Drag and drop filled PDF forms here",
+  "local": "Your PDFs stay in your browser.",
+  "files": "Files ({count})",
+  "remove": "Remove {name}",
+  "read": "Reading…",
+  "ready": "Ready",
+  "noFields": "No supported form fields",
+  "xfa": "XFA form",
+  "unreadable": "Could not read this PDF. Check if it opens without a password.",
+  "preview": "Workbook preview",
+  "dimensions": "Rows: {rows} · Form fields: {fields}",
+  "previewLimit": "Preview shows the first {rows} rows and {fields} form fields. The download includes the full table.",
+  "source": "Source file",
+  "checked": "Checked",
+  "unchecked": "Unchecked",
+  "download": "Download Excel (.xlsx)",
+  "exporting": "Creating workbook…",
+  "exportError": "Could not create the workbook. Try downloading it again.",
+  "excelLimit": "A response or the table exceeds Excel’s limits. Check for very long fields or try a smaller batch."
+}

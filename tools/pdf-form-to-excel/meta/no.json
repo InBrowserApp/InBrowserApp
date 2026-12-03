@@ -1,0 +1,4 @@
+{
+  "name": "Eksporter PDF-skjemaer til Excel",
+  "description": "Eksporter data fra flere utfylte PDF-skjemaer til én Excel-arbeidsbok (.xlsx). Se svarene side om side, med én rad per PDF-fil og én kolonne per felt."
+}

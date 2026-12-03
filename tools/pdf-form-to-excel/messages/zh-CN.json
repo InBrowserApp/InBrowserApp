@@ -1,0 +1,23 @@
+{
+  "choose": "选择 PDF 表单",
+  "add": "添加 PDF",
+  "drop": "将已填写的 PDF 表单拖放到此处",
+  "local": "PDF 文件始终保留在浏览器中。",
+  "files": "文件（{count}）",
+  "remove": "移除 {name}",
+  "read": "正在读取…",
+  "ready": "已就绪",
+  "noFields": "没有受支持的表单字段",
+  "xfa": "XFA 表单",
+  "unreadable": "无法读取此 PDF。请确认文件无需密码即可打开。",
+  "preview": "工作簿预览",
+  "dimensions": "行数：{rows} · 表单字段：{fields}",
+  "previewLimit": "预览显示前 {rows} 行和前 {fields} 个表单字段。下载的文件包含完整表格。",
+  "source": "源文件",
+  "checked": "已勾选",
+  "unchecked": "未勾选",
+  "download": "下载 Excel（.xlsx）",
+  "exporting": "正在创建工作簿…",
+  "exportError": "无法创建工作簿。请尝试重新下载。",
+  "excelLimit": "某条回复或整个表格超出了 Excel 的限制。请检查是否有过长的字段，或减少一次处理的文件数量。"
+}

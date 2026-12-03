@@ -2514,6 +2514,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF फ़ॉर्म से Excel में डेटा",
+    slug: "pdf-form-to-excel",
+  },
+  {
+    category: "pdf",
     name: "PDF से इमेज निकालें",
     slug: "pdf-image-extractor",
   },

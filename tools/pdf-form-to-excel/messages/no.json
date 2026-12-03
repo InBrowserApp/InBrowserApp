@@ -1,0 +1,23 @@
+{
+  "choose": "Velg PDF-skjemaer",
+  "add": "Legg til PDF-filer",
+  "drop": "Dra og slipp utfylte PDF-skjemaer her",
+  "local": "PDF-filene blir værende i nettleseren din.",
+  "files": "Filer ({count})",
+  "remove": "Fjern {name}",
+  "read": "Leser …",
+  "ready": "Klar",
+  "noFields": "Ingen støttede skjemafelt",
+  "xfa": "XFA-skjema",
+  "unreadable": "Kunne ikke lese PDF-filen. Sjekk om den kan åpnes uten passord.",
+  "preview": "Forhåndsvisning av arbeidsboken",
+  "dimensions": "Rader: {rows} · Skjemafelt: {fields}",
+  "previewLimit": "Forhåndsvisningen viser de første {rows} radene og {fields} skjemafeltene. Den nedlastede filen inneholder hele tabellen.",
+  "source": "Kildefil",
+  "checked": "Avmerket",
+  "unchecked": "Ikke avmerket",
+  "download": "Last ned Excel-fil (.xlsx)",
+  "exporting": "Oppretter arbeidsbok …",
+  "exportError": "Kunne ikke opprette arbeidsboken. Prøv å laste den ned igjen.",
+  "excelLimit": "Et svar eller tabellen overskrider grensene i Excel. Se etter svært lange feltverdier, eller prøv å eksportere færre filer om gangen."
+}

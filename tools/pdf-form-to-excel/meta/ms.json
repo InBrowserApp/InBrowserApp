@@ -1,0 +1,4 @@
+{
+  "name": "Eksport Data Borang PDF ke Excel",
+  "description": "Eksport data daripada beberapa borang PDF yang telah diisi ke satu buku kerja Excel (.xlsx). Pratonton jawapan dengan satu baris bagi setiap PDF dan satu lajur bagi setiap medan."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Esporta moduli PDF in Excel",
+  "description": "Esporta i dati di più moduli PDF compilati in un’unica cartella di lavoro Excel (.xlsx). Controlla le risposte nell’anteprima, con una riga per PDF e una colonna per campo."
+}

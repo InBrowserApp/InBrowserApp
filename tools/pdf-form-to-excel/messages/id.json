@@ -1,0 +1,23 @@
+{
+  "choose": "Pilih formulir PDF",
+  "add": "Tambahkan PDF",
+  "drop": "Seret dan lepas formulir PDF yang sudah diisi ke sini",
+  "local": "PDF Anda tetap di browser.",
+  "files": "File ({count})",
+  "remove": "Keluarkan {name} dari daftar",
+  "read": "Sedang dibaca…",
+  "ready": "Siap",
+  "noFields": "Tidak ada bidang formulir yang didukung",
+  "xfa": "Formulir XFA",
+  "unreadable": "PDF ini tidak dapat dibaca. Periksa apakah file bisa dibuka tanpa kata sandi.",
+  "preview": "Pratinjau buku kerja",
+  "dimensions": "{rows} baris · {fields} bidang formulir",
+  "previewLimit": "Pratinjau menampilkan {rows} baris pertama dan {fields} bidang formulir pertama. File unduhan mencakup seluruh tabel.",
+  "source": "File sumber",
+  "checked": "Dicentang",
+  "unchecked": "Tidak dicentang",
+  "download": "Unduh Excel (.xlsx)",
+  "exporting": "Membuat buku kerja…",
+  "exportError": "Buku kerja tidak dapat dibuat. Coba unduh lagi.",
+  "excelLimit": "Ukuran salah satu jawaban atau tabel melebihi batas Excel. Periksa bidang yang sangat panjang atau coba ekspor lebih sedikit file sekaligus."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Exportera PDF-formulär till Excel",
+  "description": "Exportera uppgifter från flera ifyllda PDF-formulär till en Excel-arbetsbok (.xlsx). Granska svaren sida vid sida, med en rad per PDF-fil och en kolumn per fält."
+}
