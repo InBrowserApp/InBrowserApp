@@ -3,6 +3,7 @@
 import { readFile } from "node:fs/promises"
 import { zstdCompressSync } from "node:zlib"
 import { beforeAll, describe, expect, test, vi } from "vitest"
+import { TextReader, Uint8ArrayWriter, ZipWriter } from "@zip.js/zip.js"
 
 import { detectArchiveFormat } from "../core/detect"
 import { ArchiveError } from "../core/types"
@@ -25,7 +26,7 @@ beforeAll(async () => {
 function readerFor(
   data: Uint8Array,
   name: string,
-  format?: ExtendedArchiveFormat
+  format?: ExtendedArchiveFormat | "zip"
 ) {
   const detected =
     format ?? (detectArchiveFormat(name, data) as ExtendedArchiveFormat)
@@ -270,4 +271,89 @@ describe("bundled libarchive decoder", () => {
     const reader = await fixture("sample.txt.zst")
     expect(reader.list().entries[0]?.path).toBe("sample.txt")
   })
+})
+
+async function testZip(entries: Array<[string, string]>) {
+  const writer = new ZipWriter(new Uint8ArrayWriter(), {
+    level: 0,
+    useWebWorkers: false,
+  })
+  for (const [path, content] of entries) {
+    await writer.add(path, new TextReader(content), { dataDescriptor: false })
+  }
+  return writer.close()
+}
+
+test("ZIP recovery returns only complete CRC-checked files after truncation", async () => {
+  const archive = await testZip([
+    ["notes/first.txt", "first"],
+    ["second.txt", "second"],
+  ])
+  const directory = Buffer.from(archive).indexOf(
+    Uint8Array.of(0x50, 0x4b, 0x01, 0x02)
+  )
+  expect(directory).toBeGreaterThan(0)
+  const whole = readerFor(archive, "full.zip", "zip").recoverZip()
+  expect(whole.partial).toBe(false)
+  expect(whole.entries.map(({ path }) => path)).toEqual([
+    "notes/first.txt",
+    "second.txt",
+  ])
+  const noDirectory = readerFor(
+    archive.slice(0, directory),
+    "partial.zip",
+    "zip"
+  ).recoverZip()
+  expect(noDirectory.entries).toHaveLength(2)
+  expect(noDirectory.partial).toBe(true)
+  const truncated = readerFor(
+    archive.slice(0, directory - 3),
+    "partial.zip",
+    "zip"
+  ).recoverZip()
+  expect(truncated).toMatchObject({ partial: true, skipped: ["second.txt"] })
+  expect(truncated.entries.map(({ path }) => path)).toEqual(["notes/first.txt"])
+  expect(await truncated.entries[0]!.file.text()).toBe("first")
+})
+
+test("ZIP recovery skips a bad CRC and continues with later members", async () => {
+  const archive = await testZip([
+    ["broken.txt", "broken data"],
+    ["valid.txt", "intact"],
+  ])
+  const header = new DataView(
+    archive.buffer,
+    archive.byteOffset,
+    archive.byteLength
+  )
+  const payload = 30 + header.getUint16(26, true) + header.getUint16(28, true)
+  archive[payload] = archive[payload]! ^ 0x01
+  const recovery = readerFor(archive, "damaged.zip", "zip").recoverZip()
+  expect(recovery).toMatchObject({ skipped: ["broken.txt"], partial: false })
+  expect(recovery.entries.map(({ path }) => path)).toEqual(["valid.txt"])
+  expect(await recovery.entries[0]!.file.text()).toBe("intact")
+})
+
+test("ZIP recovery keeps safe paths and rejects colliding or nonportable paths", async () => {
+  const archive = await testZip([
+    ["./folder/first.txt", "a"],
+    ["folder/First.txt", "b"],
+    ["folder", "collision"],
+    ["../other.txt", "outside"],
+    ["CON.txt", "reserved"],
+    ["file", "c"],
+    ["file/child.txt", "conflict"],
+  ])
+  const recovery = readerFor(archive, "names.zip", "zip").recoverZip()
+  expect(recovery.entries.map(({ path }) => path)).toEqual([
+    "folder/first.txt",
+    "file",
+  ])
+  expect(recovery.skipped).toEqual([
+    "folder/First.txt",
+    "folder",
+    "../other.txt",
+    "CON.txt",
+    "file/child.txt",
+  ])
 })

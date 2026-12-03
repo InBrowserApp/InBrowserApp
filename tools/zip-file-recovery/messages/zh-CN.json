@@ -1,0 +1,17 @@
+{
+  "chooseFile": "选择 ZIP 文件",
+  "changeFile": "选择其他 ZIP 文件",
+  "dropHint": "也可以将损坏的压缩包拖到这里",
+  "scanning": "正在检查 ZIP 中的文件…",
+  "cancel": "取消",
+  "openError": "无法读取此 ZIP。请重新选择该压缩包，或打开另一份副本。",
+  "recovered": "已恢复的文件",
+  "count": "已恢复 {count} 个文件",
+  "none": "未找到可完整恢复的文件。",
+  "partial": "ZIP 数据提前结束，或压缩包目录无法读取。仍可下载已找到的完整文件。",
+  "skipped": "无法恢复的文件",
+  "download": "下载",
+  "downloadAll": "打包下载已恢复文件",
+  "packing": "正在生成恢复后的 ZIP…",
+  "packError": "无法生成新的 ZIP。仍可逐个下载已恢复的文件。"
+}

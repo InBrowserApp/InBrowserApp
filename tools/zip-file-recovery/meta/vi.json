@@ -1,0 +1,4 @@
+{
+  "name": "Khôi phục tệp từ ZIP bị hỏng",
+  "description": "Lấy lại các tệp còn đọc được từ tệp nén ZIP bị hỏng hoặc tải xuống dở dang. Quét ZIP ngay trên thiết bị rồi tải từng tệp đã qua kiểm tra hoặc tải tất cả trong một tệp ZIP mới."
+}

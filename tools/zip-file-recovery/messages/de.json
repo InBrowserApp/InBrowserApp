@@ -1,0 +1,17 @@
+{
+  "chooseFile": "ZIP-Datei auswählen",
+  "changeFile": "Anderes ZIP auswählen",
+  "dropHint": "Oder ziehe das beschädigte Archiv hierher",
+  "scanning": "Dateien im ZIP werden geprüft …",
+  "cancel": "Abbrechen",
+  "openError": "Das ZIP-Archiv konnte nicht gelesen werden. Wähle es erneut aus oder öffne eine andere Kopie.",
+  "recovered": "Gerettete Dateien",
+  "count": "Gerettete Dateien ({count})",
+  "none": "Es ließen sich keine vollständigen Dateien wiederherstellen.",
+  "partial": "Das ZIP-Archiv endet vorzeitig oder sein Inhaltsverzeichnis konnte nicht gelesen werden. Du kannst die gefundenen vollständigen Dateien herunterladen.",
+  "skipped": "Dateien, die sich nicht wiederherstellen ließen",
+  "download": "Herunterladen",
+  "downloadAll": "Gerettete Dateien als ZIP herunterladen",
+  "packing": "Neues ZIP mit den geretteten Dateien wird erstellt …",
+  "packError": "Es konnte kein neues ZIP erstellt werden. Du kannst die geretteten Dateien weiterhin einzeln herunterladen."
+}

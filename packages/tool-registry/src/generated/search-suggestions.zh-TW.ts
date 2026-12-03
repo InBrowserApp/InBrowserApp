@@ -4093,6 +4093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "zip-creator",
   },
   {
+    category: "developer",
+    name: "ZIP 壓縮檔救援",
+    slug: "zip-file-recovery",
+  },
+  {
     category: "document",
     name: "ZPL 檢視器與 PDF 轉換器",
     slug: "zpl-viewer",

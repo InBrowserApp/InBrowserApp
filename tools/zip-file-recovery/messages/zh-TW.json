@@ -1,0 +1,17 @@
+{
+  "chooseFile": "選擇 ZIP 壓縮檔",
+  "changeFile": "選擇其他 ZIP 檔",
+  "dropHint": "或將損毀的壓縮檔拖放至此",
+  "scanning": "正在檢查 ZIP 中的檔案…",
+  "cancel": "取消",
+  "openError": "無法讀取這個 ZIP。請重新選取壓縮檔，或開啟另一份副本。",
+  "recovered": "已復原的檔案",
+  "count": "已復原 {count} 個檔案",
+  "none": "沒有可完整復原的檔案。",
+  "partial": "ZIP 內容不完整，或無法讀取目錄索引。你仍可下載找到的完整檔案。",
+  "skipped": "無法復原的檔案",
+  "download": "下載",
+  "downloadAll": "下載救援結果（ZIP）",
+  "packing": "正在打包已復原的檔案…",
+  "packError": "無法建立新的 ZIP。你仍可逐一下載已復原的檔案。"
+}

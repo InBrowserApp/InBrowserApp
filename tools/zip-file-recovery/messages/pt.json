@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Escolher arquivo ZIP",
+  "changeFile": "Escolher outro ZIP",
+  "dropHint": "ou solte o ZIP corrompido aqui",
+  "scanning": "Verificando os arquivos do ZIP…",
+  "cancel": "Cancelar",
+  "openError": "Não foi possível ler este ZIP. Selecione o arquivo novamente ou abra outra cópia.",
+  "recovered": "Arquivos recuperados",
+  "count": "Arquivos recuperados: {count}",
+  "none": "Não foi possível recuperar nenhum arquivo completo.",
+  "partial": "O ZIP está incompleto ou não foi possível ler o diretório central. Você pode baixar os arquivos completos encontrados.",
+  "skipped": "Arquivos que não puderam ser recuperados",
+  "download": "Baixar",
+  "downloadAll": "Baixar arquivos recuperados em ZIP",
+  "packing": "Preparando o novo ZIP…",
+  "packError": "Não foi possível criar um novo ZIP. Você ainda pode baixar os arquivos recuperados separadamente."
+}

@@ -11,6 +11,7 @@
     "./path": "./src/core/path.ts",
     "./types": "./src/core/types.ts",
     "./worker": "./src/workers/open-worker-archive.ts",
+    "./recover-zip": "./src/workers/recover-zip.ts",
     "./write-zip": "./src/core/write-zip.ts",
     "./zip": "./src/core/zip.ts"
   },

@@ -105295,6 +105295,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "zip-file-recovery",
+    category: "developer",
+    icon: "archive",
+    tags: [
+      "zip",
+      "repair",
+      "recover",
+      "corrupt zip",
+      "damaged archive",
+      "truncated download",
+    ],
+    locales: {
+      ar: {
+        name: "استعادة الملفات من ZIP تالف",
+        description:
+          "استعد الملفات القابلة للقراءة من أرشيف ZIP تالف أو لم يكتمل تنزيله. افحص الأرشيف على جهازك ونزّل الملفات التي اجتازت الفحص كلًا على حدة أو في أرشيف ZIP جديد.",
+      },
+      de: {
+        name: "Dateien aus ZIP-Archiven retten",
+        description:
+          "Rette lesbare Dateien aus einem beschädigten ZIP-Archiv oder einem abgebrochenen Download. Prüfe das Archiv auf deinem Gerät und lade die geretteten Dateien einzeln oder als neues ZIP herunter.",
+      },
+      en: {
+        name: "ZIP File Recovery",
+        description:
+          "Recover readable files from a damaged ZIP or an interrupted download. Scan the archive on your device and download verified files separately or in a new ZIP.",
+      },
+      es: {
+        name: "Recuperar archivos de un ZIP dañado",
+        description:
+          "Recupera los archivos legibles de un ZIP dañado o de una descarga interrumpida. Examina el ZIP en tu dispositivo y descarga los archivos verificados por separado o en un ZIP nuevo.",
+      },
+      fr: {
+        name: "Récupérer les fichiers d’un ZIP",
+        description:
+          "Récupérez les fichiers lisibles d’une archive ZIP endommagée ou issue d’un téléchargement interrompu. Analysez l’archive sur votre appareil et téléchargez les fichiers vérifiés séparément ou dans un nouveau ZIP.",
+      },
+      he: {
+        name: "שחזור קבצים מ־ZIP פגום",
+        description:
+          "שחזרו קבצים שניתנים לקריאה מתוך ארכיון ZIP פגום או חלקי שהורדתו נקטעה. סרקו את הארכיון במכשיר שלכם והורידו את הקבצים שעברו את הבדיקה בנפרד או בארכיון ZIP חדש.",
+      },
+      hi: {
+        name: "ZIP से फ़ाइलें वापस पाएँ",
+        description:
+          "खराब ZIP आर्काइव या अधूरे डाउनलोड से पढ़ी जा सकने वाली फ़ाइलें वापस पाएँ। अपने डिवाइस पर आर्काइव की जाँच करें और सही पाई गई फ़ाइलें अलग-अलग या एक नई ZIP में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pemulihan File dari ZIP",
+        description:
+          "Pulihkan file yang masih bisa dibaca dari arsip ZIP yang rusak atau tidak terunduh sepenuhnya. Pindai arsip di perangkat Anda, lalu unduh file yang lolos pemeriksaan satu per satu atau sekaligus dalam ZIP baru.",
+      },
+      it: {
+        name: "Recupero file da archivi ZIP",
+        description:
+          "Recupera i file leggibili da uno ZIP danneggiato o scaricato solo in parte. Esamina l’archivio sul tuo dispositivo e scarica i file verificati singolarmente o in un nuovo ZIP.",
+      },
+      ja: {
+        name: "破損した ZIP ファイルの復元",
+        description:
+          "破損した ZIP やダウンロードが途中で止まった ZIP から、読み出せるファイルを復元します。ZIP を端末内で検査し、確認できたファイルを個別に、または新しい ZIP にまとめてダウンロードできます。",
+      },
+      ko: {
+        name: "ZIP 파일 복구",
+        description:
+          "손상되었거나 다운로드가 중단된 ZIP에서 읽을 수 있는 파일을 복구하세요. 사용 중인 기기에서 압축 파일을 검사하고, 검사를 통과한 파일을 개별적으로 또는 새 ZIP으로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemulihan Fail daripada ZIP",
+        description:
+          "Pulihkan fail yang masih boleh dibaca daripada arkib ZIP yang rosak atau tidak dimuat turun sepenuhnya. Imbas arkib pada peranti anda dan muat turun fail yang lulus semakan satu demi satu atau dalam ZIP baharu.",
+      },
+      nl: {
+        name: "Bestanden uit beschadigde ZIP herstellen",
+        description:
+          "Haal leesbare bestanden uit een beschadigde ZIP of een afgebroken download. Scan het archief op je apparaat en download de gecontroleerde bestanden afzonderlijk of in een nieuwe ZIP.",
+      },
+      no: {
+        name: "Gjenopprett filer fra ZIP",
+        description:
+          "Gjenopprett lesbare filer fra et skadet ZIP-arkiv eller en ufullstendig nedlasting. Sjekk arkivet på enheten din og last ned kontrollerte filer enkeltvis eller i en ny ZIP-fil.",
+      },
+      pl: {
+        name: "Odzyskiwanie plików z uszkodzonego ZIP",
+        description:
+          "Odzyskaj pliki, które da się odczytać z uszkodzonego lub niekompletnego archiwum ZIP. Przeskanuj archiwum na swoim urządzeniu i pobierz sprawdzone pliki osobno albo w nowym archiwum ZIP.",
+      },
+      pt: {
+        name: "Recuperar arquivos de um ZIP",
+        description:
+          "Recupere arquivos legíveis de um ZIP corrompido ou de um download interrompido. Analise o ZIP no seu dispositivo e baixe os arquivos verificados separadamente ou em um novo ZIP.",
+      },
+      ru: {
+        name: "Восстановление файлов из ZIP",
+        description:
+          "Восстановите читаемые файлы из повреждённого ZIP-архива или из архива, который не скачался до конца. Проверьте архив на своём устройстве и скачайте проверенные файлы по отдельности или в новом ZIP.",
+      },
+      sv: {
+        name: "Återställ filer från ZIP",
+        description:
+          "Återställ läsbara filer från en skadad eller ofullständigt nedladdad ZIP-fil. Kontrollera arkivet på din enhet och ladda ned verifierade filer var för sig eller samlade i en ny ZIP-fil.",
+      },
+      th: {
+        name: "กู้คืนไฟล์จาก ZIP",
+        description:
+          "กู้ไฟล์ที่ยังอ่านได้จาก ZIP ที่เสียหายหรือดาวน์โหลดไม่ครบ ตรวจสอบไฟล์บนอุปกรณ์ของคุณ แล้วดาวน์โหลดไฟล์ที่ผ่านการตรวจสอบทีละไฟล์หรือรวมเป็น ZIP ใหม่",
+      },
+      tr: {
+        name: "Bozuk ZIP Dosyasından Veri Kurtarma",
+        description:
+          "Bozuk veya indirmesi yarıda kalmış bir ZIP arşivindeki okunabilir dosyaları kurtarın. Arşivi cihazınızda tarayın ve doğrulanan dosyaları tek tek ya da yeni bir ZIP olarak indirin.",
+      },
+      vi: {
+        name: "Khôi phục tệp từ ZIP bị hỏng",
+        description:
+          "Lấy lại các tệp còn đọc được từ tệp nén ZIP bị hỏng hoặc tải xuống dở dang. Quét ZIP ngay trên thiết bị rồi tải từng tệp đã qua kiểm tra hoặc tải tất cả trong một tệp ZIP mới.",
+      },
+      "zh-CN": {
+        name: "损坏 ZIP 文件恢复",
+        description:
+          "从损坏或下载未完成的 ZIP 压缩包中恢复仍可读取的文件。在设备上扫描压缩包，逐个下载通过校验的文件，或将它们打包为新的 ZIP。",
+      },
+      "zh-TW": {
+        name: "ZIP 壓縮檔救援",
+        description:
+          "從損毀或下載未完成的 ZIP 壓縮檔救回可讀取的檔案。在裝置上掃描壓縮檔，逐一下載通過檢查的檔案，或將它們打包成新的 ZIP。",
+      },
+    },
+  },
+  {
     slug: "zpl-viewer",
     category: "document",
     icon: "barcode",

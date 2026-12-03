@@ -4093,6 +4093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "zip-creator",
   },
   {
+    category: "developer",
+    name: "Dateien aus ZIP-Archiven retten",
+    slug: "zip-file-recovery",
+  },
+  {
     category: "document",
     name: "ZPL-Viewer und PDF-Konverter",
     slug: "zpl-viewer",

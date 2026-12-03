@@ -1,0 +1,4 @@
+{
+  "name": "Dateien aus ZIP-Archiven retten",
+  "description": "Rette lesbare Dateien aus einem beschädigten ZIP-Archiv oder einem abgebrochenen Download. Prüfe das Archiv auf deinem Gerät und lade die geretteten Dateien einzeln oder als neues ZIP herunter."
+}

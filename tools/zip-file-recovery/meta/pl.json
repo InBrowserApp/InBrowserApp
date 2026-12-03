@@ -1,0 +1,4 @@
+{
+  "name": "Odzyskiwanie plików z uszkodzonego ZIP",
+  "description": "Odzyskaj pliki, które da się odczytać z uszkodzonego lub niekompletnego archiwum ZIP. Przeskanuj archiwum na swoim urządzeniu i pobierz sprawdzone pliki osobno albo w nowym archiwum ZIP."
+}

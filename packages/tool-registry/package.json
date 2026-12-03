@@ -825,6 +825,7 @@
     "@tool/yaml-to-json-converter": "workspace:*",
     "@tool/yaml-to-toml-converter": "workspace:*",
     "@tool/zip-creator": "workspace:*",
+    "@tool/zip-file-recovery": "workspace:*",
     "@tool/zpl-viewer": "workspace:*",
     "@workspace/tool-sdk": "workspace:*"
   },
