@@ -27,6 +27,7 @@ function parse(...records: string[]) {
 describe("Intel HEX records", () => {
   it("detects the format, sorts data and ignores execution addresses", () => {
     const image = parse(
+      "; configured for basic mode",
       "\uFEFF" + intel(0, 4, [8, 0]) + "\r",
       intel(16, 0, [3, 4]),
       intel(0, 3, [1, 2, 3, 4]),
@@ -59,6 +60,29 @@ describe("Intel HEX records", () => {
       [0x10000, 0x22],
       [0x1ffff, 0x11],
       [0xffffffff, 0x33],
+    ])
+  })
+
+  it("omits data with an unknown base until the next valid address record", () => {
+    const image = parse(
+      intel(0, 4, [8, 0]),
+      intel(0, 0, [1]),
+      ":020000040801F3",
+      intel(0, 0, [2]),
+      intel(0, 4, [8, 2]),
+      intel(0, 0, [3]),
+      intel(0, 1)
+    )
+    expect(image.issues).toEqual([{ line: 3, code: "checksum" }])
+    expect(image.chunks.map(({ start, bytes }) => [start, ...bytes])).toEqual([
+      [0x08000000, 1],
+      [0x08020000, 3],
+    ])
+  })
+
+  it("rejects records larger than the single-byte length field can describe", () => {
+    expect(parse(":" + "01".repeat(261), intel(0, 1)).issues).toEqual([
+      { line: 1, code: "invalidRecord" },
     ])
   })
 

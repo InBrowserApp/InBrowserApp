@@ -23,15 +23,16 @@ function RecordChecks({
   m: Messages
   lang: string
 }) {
-  if (image.issues.length === 0)
-    return (
+  if (image.issues.length === 0) {
+    return image.format ? (
       <p
         role="status"
         className="flex items-center gap-2 px-1 text-sm text-muted-foreground"
       >
         <Check className="size-4" aria-hidden="true" /> {m.checksPassed}
       </p>
-    )
+    ) : null
+  }
 
   const numbers = new Intl.NumberFormat(lang)
   return (
@@ -83,9 +84,11 @@ function AddressMap({
             aria-hidden="true"
           />
           <h2>{m.addressMap}</h2>
-          <bdi className="ms-auto rounded bg-muted px-2 py-1 text-xs font-medium text-muted-foreground">
-            {image.format}
-          </bdi>
+          {image.format && (
+            <bdi className="ms-auto rounded bg-muted px-2 py-1 text-xs font-medium text-muted-foreground">
+              {image.format}
+            </bdi>
+          )}
         </CardTitle>
       </CardHeader>
       <ToolPanelCardContent className="gap-4">
@@ -111,26 +114,11 @@ function AddressMap({
             <div className="max-h-[28rem] overflow-auto">
               <table className="w-full text-start text-xs sm:text-sm">
                 <thead className="sticky top-0 border-b bg-card text-muted-foreground">
-                  <tr>
-                    <th
-                      scope="col"
-                      className="pe-2 pb-2 text-start font-medium"
-                    >
-                      {m.kind}
-                    </th>
-                    <th
-                      scope="col"
-                      className="pe-2 pb-2 text-start font-medium"
-                    >
-                      {m.start}
-                    </th>
-                    <th
-                      scope="col"
-                      className="pe-2 pb-2 text-start font-medium"
-                    >
-                      {m.end}
-                    </th>
-                    <th scope="col" className="pb-2 text-end font-medium">
+                  <tr className="[&>th]:pb-2 [&>th]:font-medium [&>th:not(:last-child)]:pe-2 [&>th:not(:last-child)]:text-start">
+                    <th scope="col">{m.kind}</th>
+                    <th scope="col">{m.start}</th>
+                    <th scope="col">{m.end}</th>
+                    <th scope="col" className="text-end">
                       {m.size}
                     </th>
                   </tr>
@@ -179,11 +167,13 @@ function AddressMap({
 function ExportBinary({
   image,
   filename,
+  pause,
   m,
   byteSize,
 }: {
   image: Firmware
   filename: string
+  pause?: string
   m: Messages
   byteSize: (bytes: number) => string
 }) {
@@ -195,11 +185,21 @@ function ExportBinary({
     addressLabel(last.start + last.bytes.length - 1)
   )
   const [fill, setFill] = useState("FF")
-  const blocked = image.issues.some(({ code }) => code !== "missingEnd")
   const range = useMemo(
     () => getExport(image.chunks, start, end, fill),
     [image.chunks, start, end, fill]
   )
+  const unavailable =
+    pause ??
+    (image.issues.some(({ code }) => code !== "missingEnd")
+      ? m.blocked
+      : undefined)
+  const output =
+    "error" in range
+      ? m[range.error]
+      : m.outputSize
+          .replace("{size}", byteSize(range.size))
+          .replace("{fill}", byteSize(range.padding))
 
   return (
     <ToolPanelCard>
@@ -237,7 +237,7 @@ function ExportBinary({
         <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
           <Button
             type="button"
-            disabled={blocked || "error" in range}
+            disabled={Boolean(unavailable) || "error" in range}
             onClick={() => {
               if ("error" in range) return
               const output = makeBinary(image.chunks, range)
@@ -251,13 +251,7 @@ function ExportBinary({
             <Download aria-hidden="true" /> {m.download}
           </Button>
           <p className="text-sm text-muted-foreground" aria-live="polite">
-            {blocked
-              ? m.blocked
-              : "error" in range
-                ? m[range.error]
-                : m.outputSize
-                    .replace("{size}", byteSize(range.size))
-                    .replace("{fill}", byteSize(range.padding))}
+            {unavailable ?? output}
           </p>
         </div>
       </ToolPanelCardContent>
@@ -268,11 +262,13 @@ function ExportBinary({
 export function FirmwareResults({
   image,
   filename,
+  exportPause,
   m,
   lang,
 }: {
   image: Firmware
   filename: string
+  exportPause?: string
   m: Messages
   lang: string
 }) {
@@ -294,6 +290,7 @@ export function FirmwareResults({
           <ExportBinary
             image={image}
             filename={filename}
+            pause={exportPause}
             m={m}
             byteSize={formatter.format}
           />

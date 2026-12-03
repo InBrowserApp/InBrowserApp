@@ -14,7 +14,7 @@ export type FirmwareChunk = { start: number; bytes: Uint8Array }
 type LocatedChunk = FirmwareChunk & { line: number }
 type Format = "Intel HEX" | "Motorola S-record"
 type RecordState = {
-  base: number
+  base: number | undefined
   segmented: boolean
   records: number
   ended: boolean
@@ -23,7 +23,12 @@ type RecordState = {
 const sAddressLengths = [2, 2, 3, 4, 0, 2, 3, 4, 3, 2] as const
 
 function readBytes(text: string, minimum: number) {
-  if (text.length < minimum * 2 || !/^(?:[0-9a-f]{2})+$/i.test(text)) return
+  if (
+    text.length < minimum * 2 ||
+    text.length > 520 ||
+    !/^(?:[0-9a-f]{2})+$/i.test(text)
+  )
+    return
   const bytes = new Uint8Array(text.length / 2)
   for (let i = 0; i < bytes.length; i++) {
     bytes[i] = Number.parseInt(text.slice(i * 2, i * 2 + 2), 16)
@@ -37,6 +42,8 @@ function readIntel(
   chunks: LocatedChunk[],
   line: number
 ): FirmwareIssue["code"] | undefined {
+  // A damaged address record makes later data addresses unknown until a new base is set.
+  if (/^:[0-9a-f]{6}0[24]/i.test(record)) state.base = undefined
   const raw = record.startsWith(":") ? readBytes(record.slice(1), 5) : undefined
   if (!raw || raw.length !== raw[0]! + 5) return "invalidRecord"
   if (raw.reduce((sum, byte) => sum + byte, 0) % 256 !== 0) return "checksum"
@@ -45,7 +52,7 @@ function readIntel(
   const type = raw[3]!
   const size = raw[0]!
   if (type === 0) {
-    if (size === 0) return
+    if (size === 0 || state.base === undefined) return
     const start = state.base + address
     const wrap = state.segmented ? state.base + 0x10000 : 0x100000000
     // An Intel HEX record may cross the end of its segment or linear address space.
@@ -53,7 +60,7 @@ function readIntel(
     chunks.push({ start, bytes: raw.subarray(4, 4 + firstSize), line })
     if (firstSize < size) {
       chunks.push({
-        start: state.base * Number(state.segmented),
+        start: state.segmented ? state.base : 0,
         bytes: raw.subarray(4 + firstSize, -1),
         line,
       })
@@ -67,6 +74,7 @@ function readIntel(
     state.segmented = type === 2
     state.base = (raw[4]! * 256 + raw[5]!) * (state.segmented ? 16 : 0x10000)
   }
+  return undefined
 }
 
 function readSRecord(
@@ -101,6 +109,7 @@ function readSRecord(
   if (address + bytes.length > 256 ** width) return "invalidRecord"
   state.records++
   if (bytes.length > 0) chunks.push({ start: address, bytes, line })
+  return undefined
 }
 
 function chunkEnd(chunk: FirmwareChunk) {
@@ -158,7 +167,7 @@ export function parseFirmware(text: string) {
 
   for (const [index, record] of text.split(/\r\n|[\n\r]/).entries()) {
     const value = record.trim()
-    if (!value) continue
+    if (!value || value.startsWith(";")) continue
 
     const line = index + 1
     if (!format) {
@@ -177,8 +186,8 @@ export function parseFirmware(text: string) {
     if (code) issues.push({ line, code })
   }
 
-  if (format && !state.ended) issues.push({ code: "missingEnd", line: 0 })
   const chunks = nonOverlappingChunks(source, issues)
-  issues.sort((a, b) => (a.line || Infinity) - (b.line || Infinity))
+  issues.sort((a, b) => a.line - b.line)
+  if (format && !state.ended) issues.push({ code: "missingEnd", line: 0 })
   return { format, chunks, issues }
 }

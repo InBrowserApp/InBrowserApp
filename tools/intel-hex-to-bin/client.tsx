@@ -12,7 +12,11 @@ const example = `:020000040800F2
 :080010000102030405060708C4
 :00000001FF`
 
-type Input = { name: string; image: ReturnType<typeof parseFirmware> }
+type Source = { name?: string; records?: string }
+type Inspection = Source & {
+  image: ReturnType<typeof parseFirmware>
+  revision: number
+}
 
 export default function Client({
   messages: m,
@@ -23,48 +27,49 @@ export default function Client({
 }) {
   const id = useId()
   const generation = useRef(0)
-  const [records, setRecords] = useState("")
+  const [draft, setDraft] = useState<string>()
   const [pasting, setPasting] = useState(false)
-  const [busy, setBusy] = useState(false)
-  const [failed, setFailed] = useState(false)
-  const [input, setInput] = useState<Input>()
-  const [revision, setRevision] = useState(0)
+  const [fileState, setFileState] = useState<"reading" | "failed">()
+  const [input, setInput] = useState<Inspection>()
+  const submittedRecords = input?.records ?? ""
+  const records = draft ?? submittedRecords
+  const busy = fileState === "reading"
+  let exportPause: string | undefined
+  if (busy) exportPause = m.opening
+  else if (records !== submittedRecords)
+    exportPause = pasting ? m.inspect : m.paste
 
-  function inspect(text: string, name = "") {
-    generation.current++
-    setBusy(false)
-    setFailed(false)
-    setInput({ name, image: parseFirmware(text) })
-    setRevision(generation.current)
+  function inspect(text: string, source: Source = {}) {
+    const revision = ++generation.current
+    setFileState(undefined)
+    setDraft(undefined)
+    setInput({ ...source, revision, image: parseFirmware(text) })
   }
 
   async function open(file: File) {
     const request = ++generation.current
-    setBusy(true)
-    setFailed(false)
+    setFileState("reading")
     try {
       const text = await file.text()
       if (request !== generation.current) return
-      inspect(text, file.name)
+      inspect(text, { name: file.name })
       setPasting(false)
     } catch {
       if (request !== generation.current) return
-      setBusy(false)
-      setFailed(true)
+      setFileState("failed")
     }
   }
 
   function inspectPaste(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
-    inspect(records)
+    inspect(records, { records })
   }
 
   function clear() {
     generation.current++
-    setBusy(false)
-    setFailed(false)
+    setFileState(undefined)
     setInput(undefined)
-    setRecords("")
+    setDraft(undefined)
     setPasting(false)
   }
 
@@ -105,7 +110,7 @@ export default function Client({
           >
             {m.example}
           </Button>
-          {(input || busy || failed) && (
+          {(input || fileState || records) && (
             <Button type="button" variant="ghost" onClick={clear}>
               {m.clear}
             </Button>
@@ -126,7 +131,7 @@ export default function Client({
               dir="ltr"
               className="min-h-28 font-mono"
               value={records}
-              onChange={(event) => setRecords(event.target.value)}
+              onChange={(event) => setDraft(event.target.value)}
             />
             <Button
               type="submit"
@@ -143,7 +148,7 @@ export default function Client({
             {m.opening}
           </p>
         )}
-        {failed && (
+        {fileState === "failed" && (
           <p className="text-sm text-destructive" role="alert">
             {m.readError}
           </p>
@@ -152,9 +157,10 @@ export default function Client({
 
       {input && (
         <FirmwareResults
-          key={revision}
+          key={input.revision}
           image={input.image}
-          filename={input.name}
+          filename={input.name ?? ""}
+          exportPause={exportPause}
           m={m}
           lang={lang}
         />
