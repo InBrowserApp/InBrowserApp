@@ -1,0 +1,4 @@
+{
+  "name": "Tách album FLAC và WAV bằng CUE",
+  "description": "Dùng tệp CUE để tách album FLAC hoặc WAV thành từng bài mà vẫn giữ nguyên chất lượng âm thanh. Xem trước danh sách bài, giữ tên và số thứ tự, rồi tải từng bài hoặc toàn bộ dưới dạng ZIP. Tệp được xử lý ngay trong trình duyệt."
+}

@@ -15090,6 +15090,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cue-audio-splitter",
+    language: "ar",
+  },
+  {
+    slug: "cue-audio-splitter",
+    language: "de",
+  },
+  {
+    slug: "cue-audio-splitter",
+    language: "en",
+  },
+  {
+    slug: "cue-audio-splitter",
+    language: "es",
+  },
+  {
+    slug: "cue-audio-splitter",
+    language: "fr",
+  },
+  {
+    slug: "cue-audio-splitter",
+    language: "he",
+  },
+  {
+    slug: "cue-audio-splitter",
+    language: "hi",
+  },
+  {
+    slug: "cue-audio-splitter",
+    language: "id",
+  },
+  {
+    slug: "cue-audio-splitter",
+    language: "it",
+  },
+  {
+    slug: "cue-audio-splitter",
+    language: "ja",
+  },
+  {
+    slug: "cue-audio-splitter",
+    language: "ko",
+  },
+  {
+    slug: "cue-audio-splitter",
+    language: "ms",
+  },
+  {
+    slug: "cue-audio-splitter",
+    language: "nl",
+  },
+  {
+    slug: "cue-audio-splitter",
+    language: "no",
+  },
+  {
+    slug: "cue-audio-splitter",
+    language: "pl",
+  },
+  {
+    slug: "cue-audio-splitter",
+    language: "pt",
+  },
+  {
+    slug: "cue-audio-splitter",
+    language: "ru",
+  },
+  {
+    slug: "cue-audio-splitter",
+    language: "sv",
+  },
+  {
+    slug: "cue-audio-splitter",
+    language: "th",
+  },
+  {
+    slug: "cue-audio-splitter",
+    language: "tr",
+  },
+  {
+    slug: "cue-audio-splitter",
+    language: "vi",
+  },
+  {
+    slug: "cue-audio-splitter",
+    language: "zh-CN",
+  },
+  {
+    slug: "cue-audio-splitter",
+    language: "zh-TW",
+  },
+  {
     slug: "cuid2-generator",
     language: "ar",
   },

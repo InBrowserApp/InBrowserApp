@@ -823,6 +823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-xlsx-converter",
   },
   {
+    category: "audio",
+    name: "เครื่องมือแยกแทร็กเสียงด้วย CUE",
+    slug: "cue-audio-splitter",
+  },
+  {
     category: "developer",
     name: "ตัวสร้าง CUID2",
     slug: "cuid2-generator",

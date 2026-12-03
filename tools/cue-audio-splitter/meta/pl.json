@@ -1,0 +1,4 @@
+{
+  "name": "Podział audio według pliku CUE",
+  "description": "Podziel album zapisany w jednym pliku FLAC lub WAV na osobne utwory bez utraty jakości, używając pliku CUE. Sprawdź listę utworów, zachowaj ich tytuły i numery, a następnie pobierz je pojedynczo lub w archiwum ZIP. Pliki pozostają w przeglądarce."
+}

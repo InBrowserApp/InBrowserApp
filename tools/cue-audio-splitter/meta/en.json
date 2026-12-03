@@ -1,0 +1,4 @@
+{
+  "name": "CUE Audio Splitter",
+  "description": "Split a single FLAC or WAV album into lossless tracks with its CUE sheet. Preview the track list, keep titles and track numbers, and download tracks individually or as a ZIP. Files stay in your browser."
+}

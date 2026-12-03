@@ -1,0 +1,4 @@
+{
+  "name": "Découpage audio avec un fichier CUE",
+  "description": "Découpez sans perte un album stocké dans un seul fichier FLAC ou WAV à l’aide du fichier CUE associé. Vérifiez la liste des pistes et téléchargez-les séparément ou en ZIP, avec leurs titres et numéros. Vos fichiers restent dans votre navigateur."
+}

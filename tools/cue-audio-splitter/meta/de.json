@@ -1,0 +1,4 @@
+{
+  "name": "CUE-Splitter für FLAC und WAV",
+  "description": "Teile ein FLAC- oder WAV-Album mit seiner CUE-Datei verlustfrei in einzelne Titel auf. Prüfe die Titelliste und lade die Dateien mit Titelnamen und Titelnummern einzeln oder als ZIP herunter. Die Verarbeitung läuft lokal im Browser."
+}
