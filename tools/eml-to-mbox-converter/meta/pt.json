@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de EML para MBOX",
+  "description": "Converta vários arquivos EML em uma única caixa de correio MBOX. Preserve os cabeçalhos, o corpo e os anexos das mensagens e baixe o arquivo pelo navegador."
+}

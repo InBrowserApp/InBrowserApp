@@ -1,0 +1,4 @@
+{
+  "name": "Konverter EML ke MBOX",
+  "description": "Ubah beberapa file EML menjadi satu kotak surat MBOX. Pertahankan header, isi email, dan lampiran, lalu unduh arsip langsung dari browser."
+}

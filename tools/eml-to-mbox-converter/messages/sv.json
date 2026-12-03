@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Välj EML-filer",
+  "changeFile": "Välj andra filer",
+  "dropHint": "eller släpp EML-filer här",
+  "privacy": "Dina e-postfiler stannar på den här enheten.",
+  "example": "Prova med exempelmejl",
+  "selected": "Valda filer: {count}",
+  "convert": "Konvertera till MBOX",
+  "working": "Läser e-postmeddelanden …",
+  "cancel": "Avbryt",
+  "download": "Ladda ner MBOX",
+  "converted": "Meddelanden i arkivet: {count}",
+  "skipped": "Överhoppade filer: {count}",
+  "noMessages": "Ingen av filerna kunde läsas som EML. Välj EML-filer som du har exporterat från ditt e-postprogram.",
+  "failed": "Det gick inte att skapa filen. Försök igen."
+}

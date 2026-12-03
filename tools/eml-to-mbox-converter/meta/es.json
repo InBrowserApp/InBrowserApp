@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de EML a MBOX",
+  "description": "Convierte varios archivos EML en un solo buzón MBOX. Conserva los encabezados, el cuerpo y los adjuntos de los mensajes, y descarga el archivo desde tu navegador."
+}

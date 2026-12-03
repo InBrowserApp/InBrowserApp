@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da EML a MBOX",
+  "description": "Converti più file EML in un’unica casella di posta MBOX. Conserva le intestazioni, il corpo e gli allegati dei messaggi e scarica l’archivio dal browser."
+}

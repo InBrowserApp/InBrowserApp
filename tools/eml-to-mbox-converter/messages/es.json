@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Elegir archivos EML",
+  "changeFile": "Elegir otros archivos",
+  "dropHint": "o arrastra archivos EML aquí",
+  "privacy": "Tus archivos de correo permanecen en este dispositivo.",
+  "example": "Probar con correos de ejemplo",
+  "selected": "Archivos seleccionados: {count}",
+  "convert": "Convertir a MBOX",
+  "working": "Leyendo correos…",
+  "cancel": "Cancelar",
+  "download": "Descargar MBOX",
+  "converted": "Mensajes en el buzón: {count}",
+  "skipped": "Archivos omitidos: {count}",
+  "noMessages": "No se pudo leer ninguno de estos archivos como EML. Elige archivos EML exportados desde tu aplicación de correo.",
+  "failed": "No se pudo generar la descarga. Inténtalo de nuevo."
+}

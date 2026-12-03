@@ -215,6 +215,7 @@
     "@tool/email-to-pdf-converter": "workspace:*",
     "@tool/email-validator": "workspace:*",
     "@tool/email-viewer": "workspace:*",
+    "@tool/eml-to-mbox-converter": "workspace:*",
     "@tool/emoji-picker": "workspace:*",
     "@tool/env-converter": "workspace:*",
     "@tool/epsg-coordinate-transformer": "workspace:*",

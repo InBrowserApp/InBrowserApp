@@ -1,0 +1,16 @@
+{
+  "chooseFile": "EML dosyalarını seç",
+  "changeFile": "Başka dosyalar seç",
+  "dropHint": "veya EML dosyalarını buraya bırak",
+  "privacy": "E-posta dosyalarınız bu cihazda kalır.",
+  "example": "Örnek iletileri dene",
+  "selected": "Seçilen dosya sayısı: {count}",
+  "convert": "MBOX’a dönüştür",
+  "working": "İletiler okunuyor…",
+  "cancel": "İptal et",
+  "download": "MBOX dosyasını indir",
+  "converted": "Arşivdeki ileti sayısı: {count}",
+  "skipped": "Atlanan dosya sayısı: {count}",
+  "noMessages": "Bu dosyaların hiçbiri EML olarak okunamadı. E-posta uygulamanızdan dışa aktardığınız EML dosyalarını seçin.",
+  "failed": "İndirilecek dosya oluşturulamadı. Tekrar deneyin."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "EML in MBOX umwandeln",
+  "description": "Fasse mehrere EML-Dateien zu einem MBOX-Postfach zusammen. Lade das Archiv mit Kopfzeilen, Nachrichteninhalten und Anhängen direkt aus dem Browser herunter."
+}

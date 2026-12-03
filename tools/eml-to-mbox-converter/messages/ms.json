@@ -1,0 +1,16 @@
+{
+  "chooseFile": "Pilih fail EML",
+  "changeFile": "Pilih fail lain",
+  "dropHint": "atau lepaskan fail EML di sini",
+  "privacy": "Fail e-mel anda kekal pada peranti ini.",
+  "example": "Cuba contoh e-mel",
+  "selected": "Fail dipilih: {count}",
+  "convert": "Tukar kepada MBOX",
+  "working": "Sedang membaca e-mel…",
+  "cancel": "Batal",
+  "download": "Muat turun MBOX",
+  "converted": "Mesej dalam arkib: {count}",
+  "skipped": "Fail dilangkau: {count}",
+  "noMessages": "Tiada satu pun fail ini dapat dibaca sebagai EML. Pilih fail EML yang dieksport daripada aplikasi e-mel anda.",
+  "failed": "Fail muat turun tidak dapat disediakan. Cuba lagi."
+}

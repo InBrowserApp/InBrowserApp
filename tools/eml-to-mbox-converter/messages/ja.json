@@ -1,0 +1,16 @@
+{
+  "chooseFile": "EML ファイルを選択",
+  "changeFile": "別のファイルを選択",
+  "dropHint": "またはここに EML ファイルをドロップ",
+  "privacy": "メールファイルはこの端末内に留まります。",
+  "example": "サンプルメールを試す",
+  "selected": "選択したファイル：{count} 件",
+  "convert": "MBOX に変換",
+  "working": "メールを読み込み中…",
+  "cancel": "キャンセル",
+  "download": "MBOX をダウンロード",
+  "converted": "アーカイブに含まれるメール：{count} 通",
+  "skipped": "スキップしたファイル：{count} 件",
+  "noMessages": "選択したファイルを EML として読み込めませんでした。メールアプリから書き出した EML ファイルを選んでください。",
+  "failed": "ダウンロード用ファイルを作成できませんでした。もう一度お試しください。"
+}

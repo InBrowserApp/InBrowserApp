@@ -1,0 +1,16 @@
+{
+  "chooseFile": "EML 파일 선택",
+  "changeFile": "다른 파일 선택",
+  "dropHint": "또는 여기에 EML 파일을 끌어다 놓으세요",
+  "privacy": "이메일 파일은 이 기기 안에서만 처리됩니다.",
+  "example": "이메일 예제로 시작",
+  "selected": "선택한 파일 {count}개",
+  "convert": "MBOX로 변환",
+  "working": "이메일을 읽는 중…",
+  "cancel": "취소",
+  "download": "MBOX 다운로드",
+  "converted": "보관 파일에 담긴 이메일 {count}통",
+  "skipped": "건너뛴 파일 {count}개",
+  "noMessages": "선택한 파일을 EML로 읽을 수 없습니다. 이메일 앱에서 내보낸 EML 파일을 선택하세요.",
+  "failed": "다운로드할 파일을 만들 수 없습니다. 다시 시도하세요."
+}

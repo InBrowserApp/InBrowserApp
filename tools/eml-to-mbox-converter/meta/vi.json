@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển EML sang MBOX",
+  "description": "Gộp nhiều tệp EML thành một hộp thư MBOX. Giữ lại phần đầu thư, nội dung và tệp đính kèm, rồi tải tệp lưu trữ xuống ngay trong trình duyệt."
+}

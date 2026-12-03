@@ -1,0 +1,16 @@
+{
+  "chooseFile": "EML-bestanden kiezen",
+  "changeFile": "Andere bestanden kiezen",
+  "dropHint": "of sleep EML-bestanden hierheen",
+  "privacy": "Je e-mailbestanden blijven op dit apparaat.",
+  "example": "Voorbeeldmails proberen",
+  "selected": "Geselecteerde bestanden: {count}",
+  "convert": "Omzetten naar MBOX",
+  "working": "E-mails lezen…",
+  "cancel": "Annuleren",
+  "download": "MBOX downloaden",
+  "converted": "Berichten in het archief: {count}",
+  "skipped": "Overgeslagen bestanden: {count}",
+  "noMessages": "Geen van deze bestanden kon als EML worden gelezen. Kies EML-bestanden die je uit je e-mailapp hebt geëxporteerd.",
+  "failed": "De download kon niet worden gemaakt. Probeer het opnieuw."
+}
