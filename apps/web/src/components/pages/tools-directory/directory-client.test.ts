@@ -216,6 +216,18 @@ describe("Astro directory search", () => {
     expect(window.location.search).toBe("?query=%20pdf%20%20split%20")
   })
 
+  it("preserves clearing the prefilled query before the search module loads", async () => {
+    window.history.replaceState(null, "", "/tools/?query=split")
+    const { host, input, visibleSlugs } = await renderDirectory({
+      initialInput: "",
+      initialSearchPending: true,
+    })
+    expect(input.value).toBe("")
+    expect(visibleSlugs()).toEqual(["pdf-merger", "pdf-splitter"])
+    expect(host.querySelector("[data-directory-pending]")).toBeNull()
+    expect(window.location.search).toBe("")
+  })
+
   it("ignores the obsolete category query parameter", async () => {
     window.history.replaceState(null, "", "/tools/?category=json")
     const { visibleSlugs, host } = await renderDirectory({ category: null })

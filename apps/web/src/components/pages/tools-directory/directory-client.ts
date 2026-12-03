@@ -59,7 +59,9 @@ function setupDirectorySearch(root: HTMLElement) {
   }
   const input = root.querySelector<HTMLInputElement>("input")!
   const urlQuery = readDirectoryQueryFromLocation()
-  const initial = input.value || urlQuery
+  const initial = root.hasAttribute("data-directory-pending")
+    ? input.value
+    : input.value || urlQuery
   search.setQuery(initial)
   filter(initial, initial !== urlQuery)
   scrollActiveCategory(directory)
