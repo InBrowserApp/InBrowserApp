@@ -24854,7 +24854,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "搜尋資料夾及其子資料夾中的重複檔案。比較檔案內容，查看副本的位置與額外副本占用的空間。",
       },
     },
-    relatedTools: ["file-checksum-verifier", "zip-creator", "archive-viewer"],
+    relatedTools: [
+      "similar-photo-finder",
+      "file-checksum-verifier",
+      "zip-creator",
+      "archive-viewer",
+    ],
   },
   {
     slug: "duration-calculator",
@@ -81654,6 +81659,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["fraction-calculator", "unit-converter"],
   },
   {
+    slug: "similar-photo-finder",
+    category: "image",
+    icon: "layers",
+    tags: [
+      "photo",
+      "similar",
+      "duplicate photos",
+      "image compare",
+      "resized",
+      "recompressed",
+    ],
+    locales: {
+      ar: {
+        name: "البحث عن الصور المتشابهة",
+        description:
+          "اعثر على نسخ متشابهة من الصورة نفسها عبر الإنترنت، بما فيها النسخ التي تغيّرت أبعادها أو أُعيد ضغطها. قارن المعاينات وأكّد المجموعات في متصفحك.",
+      },
+      de: {
+        name: "Ähnliche Fotos finden",
+        description:
+          "Finde ähnliche Kopien desselben Fotos online, auch nach einer Größenänderung oder erneuten Komprimierung. Vergleiche Vorschauen und prüfe die Gruppen im Browser.",
+      },
+      en: {
+        name: "Similar Photo Finder",
+        description:
+          "Find similar copies of the same photo online, including resized and recompressed images. Compare previews and confirm groups in your browser.",
+      },
+      es: {
+        name: "Buscador de fotos similares",
+        description:
+          "Encuentra copias de la misma foto en línea, aunque se hayan redimensionado o vuelto a comprimir. Compara las vistas previas y revisa los grupos en tu navegador.",
+      },
+      fr: {
+        name: "Recherche de photos similaires",
+        description:
+          "Retrouvez en ligne les copies d’une même photo, même redimensionnées ou recompressées. Comparez les aperçus et vérifiez les groupes dans votre navigateur.",
+      },
+      he: {
+        name: "איתור תמונות דומות",
+        description:
+          "אתרו עותקים דומים של אותה תמונה, גם אם שינו את ממדי התמונה או דחסו אותה מחדש. השוו תצוגות מקדימות ואשרו קבוצות ישירות בדפדפן.",
+      },
+      hi: {
+        name: "मिलती-जुलती फ़ोटो खोजें",
+        description:
+          "एक ही फ़ोटो की मिलती-जुलती कॉपियाँ ऑनलाइन खोजें, जिनका आकार बदला गया है या जिन्हें दोबारा कंप्रेस किया गया है। ब्राउज़र में प्रीव्यू की तुलना करें और समूहों की पुष्टि करें।",
+      },
+      id: {
+        name: "Pencari Foto Serupa",
+        description:
+          "Temukan salinan dari foto yang sama secara online, termasuk foto yang diubah ukurannya atau dikompresi ulang. Bandingkan pratinjau dan periksa setiap grup di browser.",
+      },
+      it: {
+        name: "Trova foto simili",
+        description:
+          "Trova online copie della stessa foto, anche ridimensionate o compresse di nuovo. Confronta le anteprime e controlla i gruppi nel browser.",
+      },
+      ja: {
+        name: "類似写真を検索",
+        description:
+          "サイズ変更や再圧縮された画像を含め、同じ写真の類似コピーをオンラインで探します。ブラウザーでプレビューを比較し、グループを確認できます。",
+      },
+      ko: {
+        name: "비슷한 사진 찾기",
+        description:
+          "크기를 줄이거나 다시 압축한 사진을 비롯해 같은 사진의 여러 복사본을 온라인에서 찾아보세요. 브라우저에서 미리보기를 비교하고 그룹별로 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pencari Foto Serupa",
+        description:
+          "Cari salinan foto yang sama secara dalam talian, termasuk imej yang diubah saiz atau dimampatkan semula. Bandingkan pratonton dan semak kumpulan dalam pelayar.",
+      },
+      nl: {
+        name: "Vergelijkbare foto’s zoeken",
+        description:
+          "Vind online kopieën van dezelfde foto, ook als ze verkleind of opnieuw gecomprimeerd zijn. Vergelijk de miniaturen en controleer de groepen in je browser.",
+      },
+      no: {
+        name: "Finn lignende bilder",
+        description:
+          "Finn kopier av samme bilde på nett, også etter skalering eller ny komprimering. Sammenlign forhåndsvisninger og kontroller gruppene i nettleseren.",
+      },
+      pl: {
+        name: "Wyszukiwarka podobnych zdjęć",
+        description:
+          "Znajdź online kopie tego samego zdjęcia, także po zmianie rozmiaru lub ponownej kompresji. Porównaj podglądy i sprawdź grupy w przeglądarce.",
+      },
+      pt: {
+        name: "Localizador de fotos semelhantes",
+        description:
+          "Encontre online cópias da mesma foto, mesmo que tenham sido redimensionadas ou comprimidas novamente. Compare as pré-visualizações e reveja os grupos no navegador.",
+      },
+      ru: {
+        name: "Поиск похожих фотографий",
+        description:
+          "Находите копии одной фотографии онлайн, в том числе после изменения размера и повторного сжатия. Сравнивайте миниатюры и проверяйте группы в браузере.",
+      },
+      sv: {
+        name: "Hitta liknande foton",
+        description:
+          "Hitta kopior av samma foto online, även om bilderna har skalats om eller komprimerats på nytt. Jämför förhandsbilderna och granska grupperna i webbläsaren.",
+      },
+      th: {
+        name: "ค้นหารูปภาพที่คล้ายกัน",
+        description:
+          "ค้นหาสำเนาของรูปเดียวกันทางออนไลน์ แม้จะย่อขนาดหรือบีบอัดใหม่ เปรียบเทียบภาพตัวอย่างและตรวจสอบแต่ละกลุ่มได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Benzer Fotoğraf Bulucu",
+        description:
+          "Aynı fotoğrafın kopyalarını, boyutları değiştirilmiş veya yeniden sıkıştırılmış olsa bile çevrimiçi bulun. Önizlemeleri karşılaştırın ve grupları tarayıcınızda onaylayın.",
+      },
+      vi: {
+        name: "Tìm ảnh tương tự",
+        description:
+          "Tìm trực tuyến các bản sao của cùng một bức ảnh, kể cả ảnh đã đổi kích thước hoặc nén lại. So sánh bản xem trước và kiểm tra từng nhóm ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "查找相似照片",
+        description:
+          "在线查找同一张照片的相似副本，包括调整过尺寸或重新压缩的图片。在浏览器中比较预览并确认分组。",
+      },
+      "zh-TW": {
+        name: "尋找相似照片",
+        description:
+          "在線上尋找同一張照片的相似副本，包括調整過尺寸或重新壓縮的圖片。在瀏覽器中比較預覽並確認群組。",
+      },
+    },
+    relatedGroups: ["image-inspection"],
+    relatedTools: [
+      "duplicate-file-finder",
+      "image-comparator",
+      "photo-contact-sheet-generator",
+    ],
+  },
+  {
     slug: "siphash-128-2-4-hash-text-or-file",
     category: "crypto",
     icon: "lock",
@@ -125438,7 +125579,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "搜尋資料夾及其子資料夾中的重複檔案。比較檔案內容，查看副本的位置與額外副本占用的空間。",
       },
     },
-    relatedTools: ["file-checksum-verifier", "zip-creator", "archive-viewer"],
+    relatedTools: [
+      "similar-photo-finder",
+      "file-checksum-verifier",
+      "zip-creator",
+      "archive-viewer",
+    ],
   },
   "duration-calculator": {
     slug: "duration-calculator",
@@ -182236,6 +182382,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["numeric-calculations"],
     relatedTools: ["fraction-calculator", "unit-converter"],
+  },
+  "similar-photo-finder": {
+    slug: "similar-photo-finder",
+    category: "image",
+    icon: "layers",
+    tags: [
+      "photo",
+      "similar",
+      "duplicate photos",
+      "image compare",
+      "resized",
+      "recompressed",
+    ],
+    locales: {
+      ar: {
+        name: "البحث عن الصور المتشابهة",
+        description:
+          "اعثر على نسخ متشابهة من الصورة نفسها عبر الإنترنت، بما فيها النسخ التي تغيّرت أبعادها أو أُعيد ضغطها. قارن المعاينات وأكّد المجموعات في متصفحك.",
+      },
+      de: {
+        name: "Ähnliche Fotos finden",
+        description:
+          "Finde ähnliche Kopien desselben Fotos online, auch nach einer Größenänderung oder erneuten Komprimierung. Vergleiche Vorschauen und prüfe die Gruppen im Browser.",
+      },
+      en: {
+        name: "Similar Photo Finder",
+        description:
+          "Find similar copies of the same photo online, including resized and recompressed images. Compare previews and confirm groups in your browser.",
+      },
+      es: {
+        name: "Buscador de fotos similares",
+        description:
+          "Encuentra copias de la misma foto en línea, aunque se hayan redimensionado o vuelto a comprimir. Compara las vistas previas y revisa los grupos en tu navegador.",
+      },
+      fr: {
+        name: "Recherche de photos similaires",
+        description:
+          "Retrouvez en ligne les copies d’une même photo, même redimensionnées ou recompressées. Comparez les aperçus et vérifiez les groupes dans votre navigateur.",
+      },
+      he: {
+        name: "איתור תמונות דומות",
+        description:
+          "אתרו עותקים דומים של אותה תמונה, גם אם שינו את ממדי התמונה או דחסו אותה מחדש. השוו תצוגות מקדימות ואשרו קבוצות ישירות בדפדפן.",
+      },
+      hi: {
+        name: "मिलती-जुलती फ़ोटो खोजें",
+        description:
+          "एक ही फ़ोटो की मिलती-जुलती कॉपियाँ ऑनलाइन खोजें, जिनका आकार बदला गया है या जिन्हें दोबारा कंप्रेस किया गया है। ब्राउज़र में प्रीव्यू की तुलना करें और समूहों की पुष्टि करें।",
+      },
+      id: {
+        name: "Pencari Foto Serupa",
+        description:
+          "Temukan salinan dari foto yang sama secara online, termasuk foto yang diubah ukurannya atau dikompresi ulang. Bandingkan pratinjau dan periksa setiap grup di browser.",
+      },
+      it: {
+        name: "Trova foto simili",
+        description:
+          "Trova online copie della stessa foto, anche ridimensionate o compresse di nuovo. Confronta le anteprime e controlla i gruppi nel browser.",
+      },
+      ja: {
+        name: "類似写真を検索",
+        description:
+          "サイズ変更や再圧縮された画像を含め、同じ写真の類似コピーをオンラインで探します。ブラウザーでプレビューを比較し、グループを確認できます。",
+      },
+      ko: {
+        name: "비슷한 사진 찾기",
+        description:
+          "크기를 줄이거나 다시 압축한 사진을 비롯해 같은 사진의 여러 복사본을 온라인에서 찾아보세요. 브라우저에서 미리보기를 비교하고 그룹별로 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pencari Foto Serupa",
+        description:
+          "Cari salinan foto yang sama secara dalam talian, termasuk imej yang diubah saiz atau dimampatkan semula. Bandingkan pratonton dan semak kumpulan dalam pelayar.",
+      },
+      nl: {
+        name: "Vergelijkbare foto’s zoeken",
+        description:
+          "Vind online kopieën van dezelfde foto, ook als ze verkleind of opnieuw gecomprimeerd zijn. Vergelijk de miniaturen en controleer de groepen in je browser.",
+      },
+      no: {
+        name: "Finn lignende bilder",
+        description:
+          "Finn kopier av samme bilde på nett, også etter skalering eller ny komprimering. Sammenlign forhåndsvisninger og kontroller gruppene i nettleseren.",
+      },
+      pl: {
+        name: "Wyszukiwarka podobnych zdjęć",
+        description:
+          "Znajdź online kopie tego samego zdjęcia, także po zmianie rozmiaru lub ponownej kompresji. Porównaj podglądy i sprawdź grupy w przeglądarce.",
+      },
+      pt: {
+        name: "Localizador de fotos semelhantes",
+        description:
+          "Encontre online cópias da mesma foto, mesmo que tenham sido redimensionadas ou comprimidas novamente. Compare as pré-visualizações e reveja os grupos no navegador.",
+      },
+      ru: {
+        name: "Поиск похожих фотографий",
+        description:
+          "Находите копии одной фотографии онлайн, в том числе после изменения размера и повторного сжатия. Сравнивайте миниатюры и проверяйте группы в браузере.",
+      },
+      sv: {
+        name: "Hitta liknande foton",
+        description:
+          "Hitta kopior av samma foto online, även om bilderna har skalats om eller komprimerats på nytt. Jämför förhandsbilderna och granska grupperna i webbläsaren.",
+      },
+      th: {
+        name: "ค้นหารูปภาพที่คล้ายกัน",
+        description:
+          "ค้นหาสำเนาของรูปเดียวกันทางออนไลน์ แม้จะย่อขนาดหรือบีบอัดใหม่ เปรียบเทียบภาพตัวอย่างและตรวจสอบแต่ละกลุ่มได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Benzer Fotoğraf Bulucu",
+        description:
+          "Aynı fotoğrafın kopyalarını, boyutları değiştirilmiş veya yeniden sıkıştırılmış olsa bile çevrimiçi bulun. Önizlemeleri karşılaştırın ve grupları tarayıcınızda onaylayın.",
+      },
+      vi: {
+        name: "Tìm ảnh tương tự",
+        description:
+          "Tìm trực tuyến các bản sao của cùng một bức ảnh, kể cả ảnh đã đổi kích thước hoặc nén lại. So sánh bản xem trước và kiểm tra từng nhóm ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "查找相似照片",
+        description:
+          "在线查找同一张照片的相似副本，包括调整过尺寸或重新压缩的图片。在浏览器中比较预览并确认分组。",
+      },
+      "zh-TW": {
+        name: "尋找相似照片",
+        description:
+          "在線上尋找同一張照片的相似副本，包括調整過尺寸或重新壓縮的圖片。在瀏覽器中比較預覽並確認群組。",
+      },
+    },
+    relatedGroups: ["image-inspection"],
+    relatedTools: [
+      "duplicate-file-finder",
+      "image-comparator",
+      "photo-contact-sheet-generator",
+    ],
   },
   "siphash-128-2-4-hash-text-or-file": {
     slug: "siphash-128-2-4-hash-text-or-file",

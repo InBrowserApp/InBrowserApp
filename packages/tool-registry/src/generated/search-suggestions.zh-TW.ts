@@ -3113,6 +3113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "significant-figures-calculator",
   },
   {
+    category: "image",
+    name: "尋找相似照片",
+    slug: "similar-photo-finder",
+  },
+  {
     category: "crypto",
     name: "SipHash-128-2-4 文字或檔案雜湊",
     slug: "siphash-128-2-4-hash-text-or-file",

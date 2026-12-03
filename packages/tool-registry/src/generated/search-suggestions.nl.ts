@@ -3113,6 +3113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "significant-figures-calculator",
   },
   {
+    category: "image",
+    name: "Vergelijkbare foto’s zoeken",
+    slug: "similar-photo-finder",
+  },
+  {
     category: "crypto",
     name: "SipHash-128-2-4-hash voor tekst of bestand",
     slug: "siphash-128-2-4-hash-text-or-file",

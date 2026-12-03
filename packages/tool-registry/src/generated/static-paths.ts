@@ -57226,6 +57226,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "similar-photo-finder",
+    language: "ar",
+  },
+  {
+    slug: "similar-photo-finder",
+    language: "de",
+  },
+  {
+    slug: "similar-photo-finder",
+    language: "en",
+  },
+  {
+    slug: "similar-photo-finder",
+    language: "es",
+  },
+  {
+    slug: "similar-photo-finder",
+    language: "fr",
+  },
+  {
+    slug: "similar-photo-finder",
+    language: "he",
+  },
+  {
+    slug: "similar-photo-finder",
+    language: "hi",
+  },
+  {
+    slug: "similar-photo-finder",
+    language: "id",
+  },
+  {
+    slug: "similar-photo-finder",
+    language: "it",
+  },
+  {
+    slug: "similar-photo-finder",
+    language: "ja",
+  },
+  {
+    slug: "similar-photo-finder",
+    language: "ko",
+  },
+  {
+    slug: "similar-photo-finder",
+    language: "ms",
+  },
+  {
+    slug: "similar-photo-finder",
+    language: "nl",
+  },
+  {
+    slug: "similar-photo-finder",
+    language: "no",
+  },
+  {
+    slug: "similar-photo-finder",
+    language: "pl",
+  },
+  {
+    slug: "similar-photo-finder",
+    language: "pt",
+  },
+  {
+    slug: "similar-photo-finder",
+    language: "ru",
+  },
+  {
+    slug: "similar-photo-finder",
+    language: "sv",
+  },
+  {
+    slug: "similar-photo-finder",
+    language: "th",
+  },
+  {
+    slug: "similar-photo-finder",
+    language: "tr",
+  },
+  {
+    slug: "similar-photo-finder",
+    language: "vi",
+  },
+  {
+    slug: "similar-photo-finder",
+    language: "zh-CN",
+  },
+  {
+    slug: "similar-photo-finder",
+    language: "zh-TW",
+  },
+  {
     slug: "siphash-128-2-4-hash-text-or-file",
     language: "ar",
   },
