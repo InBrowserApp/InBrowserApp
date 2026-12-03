@@ -68,16 +68,18 @@ export function Metric({
       <dd className="mt-0.5 text-sm tabular-nums">
         <span
           dir="ltr"
-          className="inline-flex flex-wrap items-center gap-x-1.5"
+          className="inline-flex max-w-full flex-wrap items-center gap-x-1.5"
         >
           <span className="sr-only">{labels.before}</span>
-          <bdi>{display(before)}</bdi>
-          <ArrowRight
-            aria-hidden="true"
-            className="size-3 shrink-0 text-muted-foreground"
-          />
-          <span className="sr-only">{labels.after}</span>
-          <bdi>{display(after)}</bdi>
+          <bdi className="min-w-0 wrap-anywhere">{display(before)}</bdi>
+          <span className="inline-flex max-w-full min-w-0 items-center gap-x-1.5">
+            <ArrowRight
+              aria-hidden="true"
+              className="size-3 shrink-0 text-muted-foreground"
+            />
+            <span className="sr-only">{labels.after}</span>
+            <bdi className="min-w-0 wrap-anywhere">{display(after)}</bdi>
+          </span>
         </span>
         {formatDelta && delta != null && delta !== 0 && (
           <bdi
