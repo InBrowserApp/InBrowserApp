@@ -6,6 +6,7 @@
   "fileCount": "Liczba plików: {count}",
   "compare": "Porównaj foldery",
   "comparing": "Porównywanie zawartości plików…",
+  "cancel": "Anuluj",
   "readError": "Nie udało się odczytać pliku. Sprawdź, czy oba foldery są nadal dostępne, i wybierz je ponownie.",
   "folderError": "Wybierz folder zawierający pliki.",
   "results": "Zmiany w plikach",

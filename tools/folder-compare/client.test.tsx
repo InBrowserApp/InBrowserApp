@@ -1,4 +1,5 @@
 import {
+  act,
   cleanup,
   fireEvent,
   render,
@@ -52,6 +53,13 @@ test("compares the two folders, filters the results and exports every change", a
   )
   expect(open).toHaveBeenCalledOnce()
   pick(baseline, file("backup/removed.txt"), file("backup/data.csv", "01"))
+  const selectedFolder = screen.getByRole("button", {
+    name: "Baseline folder Change folder",
+  })
+  expect(
+    document.getElementById(selectedFolder.getAttribute("aria-describedby")!)
+      ?.textContent
+  ).toBe("backupFiles: 2")
   pick(
     current,
     file('current/new/"file".txt'),
@@ -116,4 +124,24 @@ test("reveals the rest of a long change list as requested", async () => {
   expect(screen.getAllByRole("row")).toHaveLength(51)
   fireEvent.click(screen.getByRole("button", { name: messages.showMore }))
   expect(screen.getAllByRole("row")).toHaveLength(53)
+})
+
+test("cancels an in-progress comparison without discarding the folder selections", async () => {
+  const { baseline, current, run } = start()
+  const reading = Promise.withResolvers<ArrayBuffer>()
+  const before = file("backup/a", "a")
+  const chunk = new Blob(["a"])
+  vi.spyOn(chunk, "arrayBuffer").mockReturnValueOnce(reading.promise)
+  vi.spyOn(before, "slice").mockReturnValue(chunk)
+  pick(baseline, before)
+  pick(current, file("current/a", "b"))
+  fireEvent.click(run)
+  expect(screen.getByText(messages.comparing)).toBeTruthy()
+  fireEvent.click(screen.getByRole("button", { name: messages.cancel }))
+  expect((run as HTMLButtonElement).disabled).toBe(false)
+  fireEvent.click(run)
+  await screen.findByRole("table")
+  await act(async () => reading.resolve(new ArrayBuffer(1)))
+  expect(screen.queryByRole("alert")).toBeNull()
+  expect(screen.getByRole("table")).toBeTruthy()
 })

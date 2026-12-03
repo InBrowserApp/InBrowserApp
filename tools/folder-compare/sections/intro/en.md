@@ -10,4 +10,4 @@ Filter by change type to review a shorter list. **Download all changes as CSV** 
 
 ## What the comparison checks
 
-Paths are case-sensitive and relative to the selected folders, so the top-level folder names can differ. Files with matching paths are compared byte for byte. Timestamps and empty subfolders have no effect on the result. A renamed or moved file appears as a removal at the old path and an addition at the new path. Choose folders that contain files.
+Paths are case-sensitive and relative to the selected folders, so the top-level folder names can differ. Files with matching paths are compared byte for byte. Timestamps and empty subfolders have no effect on the result. A renamed or moved file appears as a removal at the old path and an addition at the new path. Choose folders that contain files. The comparison covers the files made available by your browser’s folder picker. Some browsers skip symbolic links.

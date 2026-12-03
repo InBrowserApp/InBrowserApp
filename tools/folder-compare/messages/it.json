@@ -6,6 +6,7 @@
   "fileCount": "File: {count}",
   "compare": "Confronta cartelle",
   "comparing": "Confronto del contenuto dei file in corso…",
+  "cancel": "Annulla",
   "readError": "Impossibile leggere un file. Verifica che entrambe le cartelle siano ancora accessibili e selezionale di nuovo.",
   "folderError": "Scegli una cartella che contenga file.",
   "results": "Differenze tra i file",

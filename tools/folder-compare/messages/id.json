@@ -6,6 +6,7 @@
   "fileCount": "Jumlah file: {count}",
   "compare": "Bandingkan folder",
   "comparing": "Membandingkan isi file…",
+  "cancel": "Batal",
   "readError": "Ada file yang tidak dapat dibaca. Pastikan kedua folder masih tersedia, lalu pilih kembali.",
   "folderError": "Pilih folder yang berisi file.",
   "results": "Perubahan file",

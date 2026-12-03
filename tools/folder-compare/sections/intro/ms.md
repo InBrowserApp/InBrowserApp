@@ -10,4 +10,4 @@ Tapis mengikut jenis perubahan untuk memendekkan senarai. **Muat turun semua per
 
 ## Perkara yang disemak dalam perbandingan
 
-Laluan fail dikira relatif kepada folder yang dipilih dan membezakan huruf besar dengan huruf kecil. Nama kedua-dua folder yang dipilih boleh berbeza. Kandungan fail yang mempunyai laluan sepadan dibandingkan bait demi bait. Cap masa dan subfolder kosong tidak mempengaruhi hasil. Fail yang dinamakan semula atau dipindahkan ditunjukkan sebagai dibuang pada laluan lama dan ditambah pada laluan baharu. Pilih folder yang mengandungi fail.
+Laluan fail dikira relatif kepada folder yang dipilih dan membezakan huruf besar dengan huruf kecil. Nama kedua-dua folder yang dipilih boleh berbeza. Kandungan fail yang mempunyai laluan sepadan dibandingkan bait demi bait. Cap masa dan subfolder kosong tidak mempengaruhi hasil. Fail yang dinamakan semula atau dipindahkan ditunjukkan sebagai dibuang pada laluan lama dan ditambah pada laluan baharu. Pilih folder yang mengandungi fail. Perbandingan meliputi fail yang disediakan oleh pemilih folder dalam pelayar. Sesetengah pelayar mengabaikan pautan simbolik.

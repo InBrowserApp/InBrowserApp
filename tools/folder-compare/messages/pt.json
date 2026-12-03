@@ -6,6 +6,7 @@
   "fileCount": "Arquivos: {count}",
   "compare": "Comparar pastas",
   "comparing": "Comparando o conteúdo dos arquivos…",
+  "cancel": "Cancelar",
   "readError": "Não foi possível ler um arquivo. Verifique se as duas pastas ainda estão acessíveis e selecione-as novamente.",
   "folderError": "Selecione uma pasta que contenha arquivos.",
   "results": "Diferenças entre os arquivos",

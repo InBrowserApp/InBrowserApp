@@ -12,8 +12,9 @@ import type EnglishMessages from "./messages/en.json"
 import FolderChanges from "./results"
 
 type Messages = typeof EnglishMessages
-type Side = "baseline" | "current"
 type FolderSelection = { name: string; files: File[] }
+const sides = ["baseline", "current"] as const
+type Side = (typeof sides)[number]
 
 function FolderPicker({
   label,
@@ -42,7 +43,7 @@ function FolderPicker({
         {label}
       </div>
       {folder && (
-        <div className="grid gap-1 text-sm">
+        <div id={`${id}-selection`} className="grid gap-1 text-sm">
           <p className="font-medium wrap-anywhere">
             <bdi>{folder.name}</bdi>
           </p>
@@ -73,6 +74,7 @@ function FolderPicker({
         className="max-w-full justify-self-start whitespace-normal"
         disabled={busy}
         aria-labelledby={`${id} ${id}-action`}
+        aria-describedby={folder ? `${id}-selection` : undefined}
         onClick={() => input.current?.click()}
       >
         <span id={`${id}-action`}>
@@ -93,36 +95,43 @@ export default function FolderCompare({
   const [folders, setFolders] = useState<
     Partial<Record<Side, FolderSelection>>
   >({})
-  const [changes, setChanges] = useState<FileChange[] | null>(null)
+  const [comparison, setComparison] = useState<
+    FileChange[] | AbortController | null
+  >(null)
   const [error, setError] = useState("")
-  const [busy, setBusy] = useState(false)
   const { baseline, current } = folders
+  const pending = comparison instanceof AbortController ? comparison : null
+  const changes = Array.isArray(comparison) ? comparison : null
 
   function pickFolder(side: Side, files: File[]) {
     const path = files[0]?.webkitRelativePath ?? ""
-    if (!path.includes("/")) {
+    const separator = path.indexOf("/")
+    if (separator < 0) {
       setError(messages.folderError)
       return
     }
     setFolders((previous) => ({
       ...previous,
-      [side]: { name: path.slice(0, path.indexOf("/")), files },
+      [side]: { name: path.slice(0, separator), files },
     }))
-    setChanges(null)
+    setComparison(null)
     setError("")
   }
 
   async function compare() {
     if (!baseline || !current) return
-    setBusy(true)
-    setChanges(null)
+    const controller = new AbortController()
+    const { signal } = controller
+    setComparison(controller)
     setError("")
     try {
-      setChanges(await compareFolders(baseline.files, current.files))
+      const result = await compareFolders(baseline.files, current.files, signal)
+      if (!signal.aborted) setComparison(result)
     } catch {
-      setError(messages.readError)
-    } finally {
-      setBusy(false)
+      if (!signal.aborted) {
+        setComparison(null)
+        setError(messages.readError)
+      }
     }
   }
 
@@ -131,14 +140,14 @@ export default function FolderCompare({
       <ToolPanelCard>
         <ToolPanelCardContent className="gap-4">
           <div className="grid gap-3 sm:grid-cols-2">
-            {(["baseline", "current"] as const).map((side) => (
+            {sides.map((side) => (
               <FolderPicker
                 key={side}
                 label={messages[side]}
                 messages={messages}
                 language={language}
                 folder={folders[side]}
-                busy={busy}
+                busy={pending !== null}
                 onPick={(files) => pickFolder(side, files)}
               />
             ))}
@@ -148,10 +157,10 @@ export default function FolderCompare({
               type="button"
               size="lg"
               className="max-w-full whitespace-normal"
-              disabled={busy || !baseline || !current}
+              disabled={Boolean(pending) || !baseline || !current}
               onClick={compare}
             >
-              {busy ? (
+              {pending ? (
                 <LoaderCircle
                   className="motion-safe:animate-spin"
                   data-icon="inline-start"
@@ -162,11 +171,24 @@ export default function FolderCompare({
               )}
               {messages.compare}
             </Button>
+            {pending && (
+              <Button
+                type="button"
+                variant="outline"
+                size="lg"
+                onClick={() => {
+                  pending.abort()
+                  setComparison(null)
+                }}
+              >
+                {messages.cancel}
+              </Button>
+            )}
             <p
               role="status"
               className="text-sm text-muted-foreground empty:hidden"
             >
-              {busy && messages.comparing}
+              {pending && messages.comparing}
               {changes &&
                 (changes.length ? (
                   <span className="sr-only">{messages.results}</span>

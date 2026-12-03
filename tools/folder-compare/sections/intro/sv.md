@@ -10,4 +10,4 @@ Filtrera efter typ av ändring för att få en kortare lista. **Ladda ner alla �
 
 ## Det här kontrollerar jämförelsen
 
-Sökvägarna är skiftlägeskänsliga och utgår från de valda mapparna. Själva mappnamnen kan därför skilja sig åt. Filer med samma sökväg jämförs byte för byte. Tidsstämplar och tomma undermappar påverkar inte resultatet. En fil som byter namn eller flyttas visas som borttagen på den gamla sökvägen och tillagd på den nya. Välj mappar som innehåller filer.
+Sökvägarna är skiftlägeskänsliga och utgår från de valda mapparna. Själva mappnamnen kan därför skilja sig åt. Filer med samma sökväg jämförs byte för byte. Tidsstämplar och tomma undermappar påverkar inte resultatet. En fil som byter namn eller flyttas visas som borttagen på den gamla sökvägen och tillagd på den nya. Välj mappar som innehåller filer. Jämförelsen omfattar de filer som webbläsaren gör tillgängliga via mappväljaren. Vissa webbläsare hoppar över symboliska länkar.

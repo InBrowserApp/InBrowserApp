@@ -10,4 +10,4 @@ Użyj filtra rodzaju zmiany, aby przejrzeć krótszą listę. Przycisk **Pobierz
 
 ## Co obejmuje porównanie
 
-Ścieżki są względne wobec wybranych folderów i uwzględniają wielkość liter. Nazwy samych wybranych folderów mogą się różnić. Zawartość plików o tej samej ścieżce jest porównywana bajt po bajcie. Znaczniki czasu i puste podfoldery nie wpływają na wynik. Plik przeniesiony lub taki, którego nazwę zmieniono, pojawi się jako usunięty pod starą ścieżką i dodany pod nową. Wybierz foldery zawierające pliki.
+Ścieżki są względne wobec wybranych folderów i uwzględniają wielkość liter. Nazwy samych wybranych folderów mogą się różnić. Zawartość plików o tej samej ścieżce jest porównywana bajt po bajcie. Znaczniki czasu i puste podfoldery nie wpływają na wynik. Plik przeniesiony lub taki, którego nazwę zmieniono, pojawi się jako usunięty pod starą ścieżką i dodany pod nową. Wybierz foldery zawierające pliki. Porównanie obejmuje pliki udostępnione przez przeglądarkę po wybraniu folderu. Niektóre przeglądarki pomijają dowiązania symboliczne.

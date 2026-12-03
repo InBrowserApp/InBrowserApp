@@ -10,4 +10,4 @@ Filter op type wijziging om een kortere lijst te bekijken. Met **Alle wijziginge
 
 ## Wat de vergelijking controleert
 
-Paden zijn hoofdlettergevoelig en lopen vanaf de geselecteerde mappen. De namen van die mappen zelf mogen dus verschillen. Bestanden met hetzelfde pad worden byte voor byte vergeleken. Tijdstempels en lege submappen hebben geen invloed op het resultaat. Een hernoemd of verplaatst bestand verschijnt op het oude pad als verwijderd en op het nieuwe pad als toegevoegd. Kies mappen die bestanden bevatten.
+Paden zijn hoofdlettergevoelig en lopen vanaf de geselecteerde mappen. De namen van die mappen zelf mogen dus verschillen. Bestanden met hetzelfde pad worden byte voor byte vergeleken. Tijdstempels en lege submappen hebben geen invloed op het resultaat. Een hernoemd of verplaatst bestand verschijnt op het oude pad als verwijderd en op het nieuwe pad als toegevoegd. Kies mappen die bestanden bevatten. De vergelijking gebruikt de bestanden die je browser via de mapkiezer beschikbaar stelt. Sommige browsers slaan symbolische koppelingen over.

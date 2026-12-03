@@ -15,6 +15,7 @@ import type { FileChange } from "./core/compare"
 import type EnglishMessages from "./messages/en.json"
 
 const filters = ["all", "added", "removed", "modified"] as const
+type Filter = (typeof filters)[number]
 const icons = { added: Plus, removed: Minus, modified: FilePenLine }
 const pageSize = 50
 
@@ -28,15 +29,15 @@ export default function FolderChanges({
   messages: typeof EnglishMessages
 }) {
   const headingId = useId()
-  const [kind, setKind] = useState<(typeof filters)[number]>("all")
+  const [kind, setKind] = useState<Filter>("all")
   const [visible, setVisible] = useState(pageSize)
   const byKind = useMemo(() => {
-    const groups = {
+    const groups: Record<Filter, FileChange[]> = {
       all: changes,
       added: [],
       removed: [],
       modified: [],
-    } as Record<(typeof filters)[number], FileChange[]>
+    }
     for (const change of changes) groups[change.kind].push(change)
     return groups
   }, [changes])

@@ -6,6 +6,7 @@
   "fileCount": "Bilangan fail: {count}",
   "compare": "Bandingkan folder",
   "comparing": "Sedang membandingkan kandungan fail…",
+  "cancel": "Batal",
   "readError": "Satu fail tidak dapat dibaca. Pastikan kedua-dua folder masih boleh diakses, kemudian pilih semula.",
   "folderError": "Pilih folder yang mengandungi fail.",
   "results": "Perubahan fail",

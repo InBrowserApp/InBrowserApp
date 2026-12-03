@@ -6,6 +6,7 @@
   "fileCount": "文件数：{count}",
   "compare": "比较文件夹",
   "comparing": "正在比较文件内容…",
+  "cancel": "取消",
   "readError": "无法读取某个文件。请检查两个文件夹是否仍可访问，然后重新选择。",
   "folderError": "请选择包含文件的文件夹。",
   "results": "文件变更",

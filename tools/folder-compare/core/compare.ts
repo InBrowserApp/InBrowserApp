@@ -14,7 +14,7 @@ function indexFiles(files: readonly File[]) {
   )
 }
 
-async function sameContents(before: File, after: File) {
+async function sameContents(before: File, after: File, signal: AbortSignal) {
   if (before.size !== after.size) return false
 
   for (let start = 0; start < before.size; start += chunkSize) {
@@ -23,9 +23,12 @@ async function sameContents(before: File, after: File) {
       before.slice(start, end).arrayBuffer(),
       after.slice(start, end).arrayBuffer(),
     ])
+    signal.throwIfAborted()
     const a = new Uint8Array(left)
     const b = new Uint8Array(right)
-    if (a.some((byte, index) => byte !== b[index])) return false
+    for (let index = 0; index < a.length; index++) {
+      if (a[index] !== b[index]) return false
+    }
   }
 
   return true
@@ -33,8 +36,10 @@ async function sameContents(before: File, after: File) {
 
 export async function compareFolders(
   baseline: readonly File[],
-  current: readonly File[]
+  current: readonly File[],
+  signal: AbortSignal
 ): Promise<FileChange[]> {
+  signal.throwIfAborted()
   const before = indexFiles(baseline)
   const after = indexFiles(current)
   const paths = [...new Set([...before.keys(), ...after.keys()])].sort()
@@ -44,7 +49,7 @@ export async function compareFolders(
     const newFile = after.get(path)
     if (!oldFile) changes.push({ path, kind: "added" })
     else if (!newFile) changes.push({ path, kind: "removed" })
-    else if (!(await sameContents(oldFile, newFile))) {
+    else if (!(await sameContents(oldFile, newFile, signal))) {
       changes.push({ path, kind: "modified" })
     }
   }

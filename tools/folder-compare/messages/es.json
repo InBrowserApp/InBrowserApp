@@ -6,6 +6,7 @@
   "fileCount": "Archivos: {count}",
   "compare": "Comparar carpetas",
   "comparing": "Comparando el contenido de los archivos…",
+  "cancel": "Cancelar",
   "readError": "No se pudo leer un archivo. Comprueba que ambas carpetas siguen disponibles y vuelve a seleccionarlas.",
   "folderError": "Elige una carpeta que contenga archivos.",
   "results": "Cambios en los archivos",

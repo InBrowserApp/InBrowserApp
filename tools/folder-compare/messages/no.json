@@ -6,6 +6,7 @@
   "fileCount": "Filer: {count}",
   "compare": "Sammenlign mapper",
   "comparing": "Sammenligner filinnhold …",
+  "cancel": "Avbryt",
   "readError": "En fil kunne ikke leses. Kontroller at begge mappene fortsatt er tilgjengelige, og velg dem på nytt.",
   "folderError": "Velg en mappe som inneholder filer.",
   "results": "Filendringer",

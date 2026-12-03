@@ -10,4 +10,4 @@ Filtrer etter endringstype for å få en kortere liste. **Last ned alle endringe
 
 ## Dette sjekker mappesammenligningen
 
-Filstiene regnes fra mappene du valgte, og det skilles mellom store og små bokstaver. Selve mappenavnene kan derfor være forskjellige. Filer med samme sti sammenlignes byte for byte. Tidsstempler og tomme undermapper påvirker ikke resultatet. En fil som er flyttet eller har fått nytt navn, vises som fjernet på den gamle stien og lagt til på den nye. Velg mapper som inneholder filer.
+Filstiene regnes fra mappene du valgte, og det skilles mellom store og små bokstaver. Selve mappenavnene kan derfor være forskjellige. Filer med samme sti sammenlignes byte for byte. Tidsstempler og tomme undermapper påvirker ikke resultatet. En fil som er flyttet eller har fått nytt navn, vises som fjernet på den gamle stien og lagt til på den nye. Velg mapper som inneholder filer. Sammenligningen omfatter filene nettleseren gjør tilgjengelige gjennom mappevelgeren. Noen nettlesere hopper over symbolske lenker.

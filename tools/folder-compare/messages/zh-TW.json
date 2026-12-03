@@ -6,6 +6,7 @@
   "fileCount": "檔案數：{count}",
   "compare": "比較資料夾",
   "comparing": "正在比較檔案內容…",
+  "cancel": "取消",
   "readError": "無法讀取某個檔案。請確認兩個資料夾仍可存取，然後重新選擇。",
   "folderError": "請選擇包含檔案的資料夾。",
   "results": "檔案變更",

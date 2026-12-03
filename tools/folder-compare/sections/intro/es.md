@@ -10,4 +10,4 @@ Filtra por tipo de cambio para revisar una lista más corta. **Descargar todos l
 
 ## Qué comprueba la comparación
 
-Las rutas distinguen entre mayúsculas y minúsculas y se calculan desde las carpetas seleccionadas. Por eso, las carpetas principales pueden tener nombres distintos. Los archivos con la misma ruta se comparan byte a byte. Las marcas de tiempo y las subcarpetas vacías no afectan al resultado. Si cambias el nombre de un archivo o lo mueves, aparecerá como eliminado en la ruta anterior y añadido en la nueva. Elige carpetas que contengan archivos.
+Las rutas distinguen entre mayúsculas y minúsculas y se calculan desde las carpetas seleccionadas. Por eso, las carpetas principales pueden tener nombres distintos. Los archivos con la misma ruta se comparan byte a byte. Las marcas de tiempo y las subcarpetas vacías no afectan al resultado. Si cambias el nombre de un archivo o lo mueves, aparecerá como eliminado en la ruta anterior y añadido en la nueva. Elige carpetas que contengan archivos. La comparación incluye los archivos a los que da acceso el selector de carpetas del navegador. Algunos navegadores omiten los enlaces simbólicos.

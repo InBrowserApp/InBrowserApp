@@ -6,6 +6,7 @@
   "fileCount": "Số tệp: {count}",
   "compare": "So sánh thư mục",
   "comparing": "Đang so sánh nội dung tệp…",
+  "cancel": "Hủy",
   "readError": "Không thể đọc một tệp. Hãy kiểm tra xem cả hai thư mục còn truy cập được không, rồi chọn lại.",
   "folderError": "Hãy chọn một thư mục có chứa tệp.",
   "results": "Thay đổi về tệp",

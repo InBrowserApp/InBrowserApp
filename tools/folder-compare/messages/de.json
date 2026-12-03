@@ -6,6 +6,7 @@
   "fileCount": "Dateien: {count}",
   "compare": "Ordner vergleichen",
   "comparing": "Dateiinhalte werden verglichen …",
+  "cancel": "Abbrechen",
   "readError": "Eine Datei konnte nicht gelesen werden. Prüfen Sie, ob beide Ordner noch verfügbar sind, und wählen Sie sie erneut aus.",
   "folderError": "Wählen Sie einen Ordner aus, der Dateien enthält.",
   "results": "Dateiänderungen",

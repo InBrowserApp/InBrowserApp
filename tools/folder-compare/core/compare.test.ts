@@ -2,6 +2,8 @@ import { expect, test, vi } from "vitest"
 
 import { compareFolders } from "./compare"
 
+const signal = new AbortController().signal
+
 function file(path: string, value: string, lastModified = 1) {
   return Object.defineProperty(
     new File([value], path.split("/").at(-1)!, { lastModified }),
@@ -27,7 +29,7 @@ test("matches nested paths across roots and sorts only changed files", async () 
     file("current/size.txt", "longer"),
     file("current/empty.txt", ""),
   ]
-  expect(await compareFolders(before, after)).toEqual([
+  expect(await compareFolders(before, after, signal)).toEqual([
     { path: "Case.txt", kind: "removed" },
     { path: "case.txt", kind: "added" },
     { path: "new.txt", kind: "added" },
@@ -42,7 +44,8 @@ test("reads beyond the first chunk", async () => {
   expect(
     await compareFolders(
       [file("backup/check.bin", prefix + "a")],
-      [file("current/check.bin", prefix + "b")]
+      [file("current/check.bin", prefix + "b")],
+      signal
     )
   ).toEqual([{ path: "check.bin", kind: "modified" }])
 })
@@ -53,6 +56,27 @@ test("rejects instead of returning an incomplete report when a file is unreadabl
     throw new DOMException("File changed", "NotReadableError")
   })
   await expect(
-    compareFolders([before], [file("current/a", "b")])
+    compareFolders([before], [file("current/a", "b")], signal)
   ).rejects.toThrow("File changed")
+})
+
+test("stops checking files after cancellation", async () => {
+  const controller = new AbortController()
+  const first = file("backup/a", "1")
+  const second = file("backup/b", "1")
+  const firstSlice = first.slice.bind(first)
+  vi.spyOn(first, "slice").mockImplementation((start, end) => {
+    controller.abort()
+    return firstSlice(start, end)
+  })
+  const nextRead = vi.spyOn(second, "slice")
+
+  await expect(
+    compareFolders(
+      [first, second],
+      [file("current/a", "2"), file("current/b", "2")],
+      controller.signal
+    )
+  ).rejects.toMatchObject({ name: "AbortError" })
+  expect(nextRead).not.toHaveBeenCalled()
 })

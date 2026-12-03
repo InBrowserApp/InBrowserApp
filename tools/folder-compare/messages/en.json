@@ -6,6 +6,7 @@
   "fileCount": "Files: {count}",
   "compare": "Compare folders",
   "comparing": "Comparing file contents…",
+  "cancel": "Cancel",
   "readError": "A file couldn’t be read. Check that both folders are still available, then select them again.",
   "folderError": "Choose a folder that contains files.",
   "results": "File changes",

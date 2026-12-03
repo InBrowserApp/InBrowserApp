@@ -10,4 +10,4 @@ Filtra per tipo di variazione per ottenere un elenco più breve. **Scarica tutte
 
 ## Cosa verifica il confronto
 
-I percorsi distinguono tra maiuscole e minuscole e sono relativi alle cartelle selezionate. Le cartelle principali possono quindi avere nomi diversi. I file con lo stesso percorso vengono confrontati byte per byte. Le date e gli orari dei file e le sottocartelle vuote sono ininfluenti. Un file rinominato o spostato risulta rimosso dal vecchio percorso e aggiunto a quello nuovo. Scegli cartelle che contengano file.
+I percorsi distinguono tra maiuscole e minuscole e sono relativi alle cartelle selezionate. Le cartelle principali possono quindi avere nomi diversi. I file con lo stesso percorso vengono confrontati byte per byte. Le date e gli orari dei file e le sottocartelle vuote sono ininfluenti. Un file rinominato o spostato risulta rimosso dal vecchio percorso e aggiunto a quello nuovo. Scegli cartelle che contengano file. Il confronto include i file resi disponibili dal selettore di cartelle del browser. Alcuni browser ignorano i collegamenti simbolici.

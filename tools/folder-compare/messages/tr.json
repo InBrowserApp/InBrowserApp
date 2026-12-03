@@ -6,6 +6,7 @@
   "fileCount": "Dosya sayısı: {count}",
   "compare": "Klasörleri karşılaştır",
   "comparing": "Dosya içerikleri karşılaştırılıyor…",
+  "cancel": "İptal",
   "readError": "Bir dosya okunamadı. İki klasörün de hâlâ erişilebilir olduğunu kontrol edip klasörleri yeniden seçin.",
   "folderError": "Dosya içeren bir klasör seçin.",
   "results": "Dosya değişiklikleri",

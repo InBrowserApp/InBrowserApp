@@ -6,6 +6,7 @@
   "fileCount": "Filer: {count}",
   "compare": "Jämför mappar",
   "comparing": "Jämför filinnehåll …",
+  "cancel": "Avbryt",
   "readError": "Det gick inte att läsa en fil. Kontrollera att båda mapparna fortfarande är tillgängliga och välj dem igen.",
   "folderError": "Välj en mapp som innehåller filer.",
   "results": "Filändringar",

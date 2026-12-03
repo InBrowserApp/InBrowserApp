@@ -10,4 +10,4 @@ Filter berdasarkan jenis perubahan agar daftar lebih mudah ditinjau. **Unduh sem
 
 ## Apa yang diperiksa saat perbandingan
 
-Jalur file dihitung relatif terhadap folder yang dipilih dan membedakan huruf besar dan kecil. Nama kedua folder yang dipilih boleh berbeda. Isi file dengan jalur yang sama dibandingkan byte demi byte. Stempel waktu dan subfolder kosong tidak memengaruhi hasil. File yang diganti nama atau dipindahkan akan muncul sebagai dihapus di jalur lama dan ditambahkan di jalur baru. Pilih folder yang berisi file.
+Jalur file dihitung relatif terhadap folder yang dipilih dan membedakan huruf besar dan kecil. Nama kedua folder yang dipilih boleh berbeda. Isi file dengan jalur yang sama dibandingkan byte demi byte. Stempel waktu dan subfolder kosong tidak memengaruhi hasil. File yang diganti nama atau dipindahkan akan muncul sebagai dihapus di jalur lama dan ditambahkan di jalur baru. Pilih folder yang berisi file. Yang dibandingkan adalah file yang disediakan oleh pemilih folder di browser. Beberapa browser melewati tautan simbolis.

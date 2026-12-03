@@ -10,4 +10,4 @@ Filtre por tipo de alteração para ver uma lista mais curta. **Baixar todas as 
 
 ## O que a comparação verifica
 
-Os caminhos distinguem maiúsculas de minúsculas e são relativos às pastas selecionadas. Por isso, as pastas principais podem ter nomes diferentes. Arquivos com o mesmo caminho são comparados byte a byte. Datas, horários e subpastas vazias ficam fora da comparação. Um arquivo renomeado ou movido aparece como removido no caminho antigo e adicionado no novo. Escolha pastas que contenham arquivos.
+Os caminhos distinguem maiúsculas de minúsculas e são relativos às pastas selecionadas. Por isso, as pastas principais podem ter nomes diferentes. Arquivos com o mesmo caminho são comparados byte a byte. Datas, horários e subpastas vazias ficam fora da comparação. Um arquivo renomeado ou movido aparece como removido no caminho antigo e adicionado no novo. Escolha pastas que contenham arquivos. A comparação abrange os arquivos que o seletor de pastas do navegador disponibiliza. Alguns navegadores ignoram links simbólicos.

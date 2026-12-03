@@ -10,4 +10,4 @@ Lọc theo loại thay đổi để rút gọn danh sách. **Tải tất cả th
 
 ## Công cụ kiểm tra những gì
 
-Đường dẫn phân biệt chữ hoa và chữ thường, được tính tương đối từ các thư mục đã chọn. Vì vậy tên hai thư mục này có thể khác nhau. Các tệp có cùng đường dẫn được so sánh từng byte. Dấu thời gian và thư mục con trống không ảnh hưởng đến kết quả. Khi tệp được đổi tên hoặc di chuyển, tệp sẽ hiện là đã xóa ở đường dẫn cũ và đã thêm ở đường dẫn mới. Hãy chọn các thư mục có chứa tệp.
+Đường dẫn phân biệt chữ hoa và chữ thường, được tính tương đối từ các thư mục đã chọn. Vì vậy tên hai thư mục này có thể khác nhau. Các tệp có cùng đường dẫn được so sánh từng byte. Dấu thời gian và thư mục con trống không ảnh hưởng đến kết quả. Khi tệp được đổi tên hoặc di chuyển, tệp sẽ hiện là đã xóa ở đường dẫn cũ và đã thêm ở đường dẫn mới. Hãy chọn các thư mục có chứa tệp. Công cụ so sánh các tệp mà trình duyệt cung cấp khi bạn chọn thư mục. Một số trình duyệt bỏ qua liên kết tượng trưng.

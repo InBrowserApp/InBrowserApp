@@ -10,4 +10,4 @@ Daha kısa bir liste görmek için değişiklik türüne göre filtreleyin. **T�
 
 ## Karşılaştırma neleri kontrol eder?
 
-Yollar, seçilen klasörlere göre belirlenir ve büyük-küçük harfe duyarlıdır. Bu nedenle seçtiğiniz iki klasörün adları farklı olabilir. Aynı yoldaki dosyaların içerikleri bayt bayt karşılaştırılır. Zaman damgaları ve boş alt klasörler sonucu etkilemez. Yeniden adlandırılan veya taşınan bir dosya, eski yolda kaldırılmış ve yeni yolda eklenmiş olarak görünür. İçinde dosya olan klasörleri seçin.
+Yollar, seçilen klasörlere göre belirlenir ve büyük-küçük harfe duyarlıdır. Bu nedenle seçtiğiniz iki klasörün adları farklı olabilir. Aynı yoldaki dosyaların içerikleri bayt bayt karşılaştırılır. Zaman damgaları ve boş alt klasörler sonucu etkilemez. Yeniden adlandırılan veya taşınan bir dosya, eski yolda kaldırılmış ve yeni yolda eklenmiş olarak görünür. İçinde dosya olan klasörleri seçin. Karşılaştırma, tarayıcınızın klasör seçimi sırasında erişime açtığı dosyaları kapsar. Bazı tarayıcılar sembolik bağlantıları atlar.

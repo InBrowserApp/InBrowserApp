@@ -6,6 +6,7 @@
   "fileCount": "Bestanden: {count}",
   "compare": "Mappen vergelijken",
   "comparing": "Bestandsinhoud vergelijken…",
+  "cancel": "Annuleren",
   "readError": "Een bestand kon niet worden gelezen. Controleer of beide mappen nog beschikbaar zijn en selecteer ze opnieuw.",
   "folderError": "Kies een map die bestanden bevat.",
   "results": "Bestandswijzigingen",
