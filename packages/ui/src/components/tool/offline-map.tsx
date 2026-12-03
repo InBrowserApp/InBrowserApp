@@ -105,8 +105,11 @@ function OfflineMap({
       map.attributionControl.setPrefix(false)
       map.attributionControl.addAttribution("Natural Earth")
       leaflet.control.scale({ imperial: false }).addTo(map)
+      // Keep the offline land behind street tiles and the trip overlays.
+      map.createPane("offline-land").style.zIndex = "150"
       leaflet
         .geoJSON(worldLand, {
+          pane: "offline-land",
           style: {
             interactive: false,
             color: "var(--offline-map-border)",
