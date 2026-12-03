@@ -18,7 +18,7 @@ export type Line = {
   amount: string
 }
 
-export type Tax = {
+type Tax = {
   category: string
   rate: string
   basis: string

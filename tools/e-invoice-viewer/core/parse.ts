@@ -9,12 +9,8 @@ export function parseInvoice(bytes: Uint8Array): Invoice | undefined {
     "application/xml"
   )
   const root = document.documentElement
-  if (
-    document.getElementsByTagNameNS(
-      "http://www.mozilla.org/newlayout/xml/parsererror.xml",
-      "parsererror"
-    ).length
-  ) {
+  // Browsers report XML parse failures using different namespaces.
+  if (document.getElementsByTagNameNS("*", "parsererror").length) {
     throw new SyntaxError("Malformed invoice XML")
   }
 
