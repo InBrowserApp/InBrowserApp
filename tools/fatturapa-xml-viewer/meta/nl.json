@@ -1,0 +1,4 @@
+{
+  "name": "Viewer voor FatturaPA XML-facturen",
+  "description": "Open een Italiaanse FatturaPA-e-factuur in XML en bekijk de leverancier, factuurregels, btw en totalen. Druk de factuur af of sla een pdf-kopie op zonder het bestand te uploaden."
+}

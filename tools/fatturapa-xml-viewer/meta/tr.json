@@ -1,0 +1,4 @@
+{
+  "name": "FatturaPA XML Fatura Görüntüleyicisi",
+  "description": "İtalyan FatturaPA XML e-faturasını açıp tedarikçiyi, fatura kalemlerini, KDV’yi ve toplamları inceleyin. Dosyayı karşıya yüklemeden faturayı yazdırın veya PDF olarak kaydedin."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "FatturaPA XML 뷰어",
+  "description": "이탈리아 FatturaPA 전자 송장 XML을 열어 공급자, 항목, 부가가치세와 합계를 확인하세요. 파일을 업로드하지 않고 송장을 인쇄하거나 PDF 사본으로 저장할 수 있습니다."
+}

@@ -1138,6 +1138,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "extract-pdf-tables",
   },
   {
+    category: "document",
+    name: "عارض فواتير FatturaPA XML",
+    slug: "fatturapa-xml-viewer",
+  },
+  {
     category: "image",
     name: "مولّد أصول الأيقونة المفضّلة (Favicon)",
     slug: "favicon-assets-generator",

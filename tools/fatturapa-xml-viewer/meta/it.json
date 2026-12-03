@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore di fatture elettroniche XML (FatturaPA)",
+  "description": "Apri una fattura elettronica italiana in formato XML FatturaPA e consulta cedente/prestatore, righe, IVA e totali. Stampa la fattura o salva una copia PDF senza caricare il file."
+}

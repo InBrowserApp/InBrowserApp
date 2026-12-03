@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem hóa đơn FatturaPA XML",
+  "description": "Mở hóa đơn điện tử FatturaPA XML của Ý để xem nhà cung cấp, các dòng hàng, thuế GTGT và tổng tiền. In hóa đơn hoặc lưu bản PDF ngay trong trình duyệt."
+}

@@ -1138,6 +1138,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "extract-pdf-tables",
   },
   {
+    category: "document",
+    name: "โปรแกรมดูใบแจ้งหนี้ FatturaPA XML",
+    slug: "fatturapa-xml-viewer",
+  },
+  {
     category: "image",
     name: "เครื่องสร้างชุดไฟล์ Favicon",
     slug: "favicon-assets-generator",

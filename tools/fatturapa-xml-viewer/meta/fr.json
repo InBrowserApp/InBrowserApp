@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse de factures FatturaPA XML",
+  "description": "Ouvrez une facture électronique italienne FatturaPA au format XML. Consultez le fournisseur, les lignes, la TVA et les totaux, puis imprimez la facture ou enregistrez une copie PDF sans envoyer le fichier."
+}

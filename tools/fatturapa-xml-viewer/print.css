@@ -1,0 +1,69 @@
+.fatturapa-print {
+  display: none;
+}
+
+@media print {
+  @page fatturapa-invoice {
+    size: A4;
+    margin: 13mm;
+  }
+
+  body:has(> .fatturapa-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+
+  body:has(> .fatturapa-print) > :not(.fatturapa-print) {
+    display: none !important;
+  }
+
+  .fatturapa-print {
+    --card: white;
+    --muted: white;
+    --muted-foreground: #444;
+    --border: #bbb;
+    display: block;
+    page: fatturapa-invoice;
+    color-scheme: light;
+    color: #181818;
+    background: white;
+  }
+
+  .fatturapa-print .fatturapa-paper {
+    display: block;
+    padding: 0;
+    border: 0;
+  }
+
+  .fatturapa-print .fatturapa-paper > * + * {
+    margin-block-start: 5mm;
+  }
+
+  .fatturapa-print .fatturapa-parties {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .fatturapa-print .fatturapa-table {
+    overflow: visible;
+  }
+
+  .fatturapa-print
+    :is(
+      .fatturapa-heading,
+      .fatturapa-parties,
+      .fatturapa-total,
+      .fatturapa-payment,
+      tr
+    ) {
+    break-inside: avoid;
+  }
+
+  .fatturapa-print h3 {
+    break-after: avoid;
+  }
+
+  .fatturapa-print thead {
+    display: table-header-group;
+  }
+}

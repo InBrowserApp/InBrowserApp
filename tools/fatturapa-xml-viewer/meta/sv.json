@@ -1,0 +1,4 @@
+{
+  "name": "Visare för FatturaPA XML-fakturor",
+  "description": "Öppna en italiensk e-faktura i FatturaPA XML-format och se leverantör, fakturarader, moms och totalbelopp. Skriv ut fakturan eller spara en PDF-kopia utan att ladda upp filen."
+}
