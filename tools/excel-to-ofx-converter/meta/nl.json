@@ -1,0 +1,4 @@
+{
+  "name": "Excel-naar-OFX-converter",
+  "description": "Converteer bankafschriften in Excel (.xlsx of .xls) naar OFX. Kies een werkblad, koppel de transactiekolommen en controleer bij- en afschrijvingen vóór het downloaden."
+}

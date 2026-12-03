@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera Excel till OFX",
+  "description": "Konvertera kontoutdrag i Excel-format (.xlsx eller .xls) till OFX. Välj ett kalkylblad, matcha transaktionskolumner och granska insättningar och uttag före nedladdning."
+}

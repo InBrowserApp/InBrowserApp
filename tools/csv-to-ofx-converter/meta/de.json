@@ -1,0 +1,4 @@
+{
+  "name": "CSV-zu-OFX-Konverter",
+  "description": "Wandeln Sie einen Kontoauszug im CSV-Format in OFX für Ihre Buchhaltungssoftware um. Ordnen Sie die Spalten zu, prüfen Sie die Ein- und Ausgänge und laden Sie die OFX-Datei direkt im Browser herunter."
+}

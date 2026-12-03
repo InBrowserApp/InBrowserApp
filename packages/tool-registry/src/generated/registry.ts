@@ -20131,6 +20131,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["json-to-csv-converter", "csv-editor"],
   },
   {
+    slug: "csv-to-ofx-converter",
+    category: "spreadsheet",
+    icon: "landmark",
+    tags: [
+      "csv",
+      "ofx",
+      "bank",
+      "statement",
+      "transactions",
+      "accounting",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "محول CSV إلى OFX",
+        description:
+          "حوّل كشف حساب مصرفي من CSV إلى OFX لاستخدامه في برنامج المحاسبة. طابِق الأعمدة، وراجع الإيداعات والسحوبات، ونزّل ملف OFX من متصفحك.",
+      },
+      de: {
+        name: "CSV-zu-OFX-Konverter",
+        description:
+          "Wandeln Sie einen Kontoauszug im CSV-Format in OFX für Ihre Buchhaltungssoftware um. Ordnen Sie die Spalten zu, prüfen Sie die Ein- und Ausgänge und laden Sie die OFX-Datei direkt im Browser herunter.",
+      },
+      en: {
+        name: "CSV to OFX Converter",
+        description:
+          "Convert a bank statement CSV to OFX for your accounting software. Match columns, check deposits and withdrawals, and download the OFX file in your browser.",
+      },
+      es: {
+        name: "Conversor de CSV a OFX",
+        description:
+          "Convierte un extracto bancario de CSV a OFX para tu programa de contabilidad. Asigna las columnas, revisa los abonos y cargos y descarga el archivo OFX desde el navegador.",
+      },
+      fr: {
+        name: "Convertisseur CSV en OFX",
+        description:
+          "Convertissez un relevé bancaire CSV en OFX pour votre logiciel de comptabilité. Associez les colonnes, vérifiez les entrées et sorties, puis téléchargez le fichier OFX dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר CSV ל־OFX",
+        description:
+          "המרת דוח תנועות בנק בקובץ CSV ל־OFX עבור תוכנת הנהלת החשבונות. התאימו עמודות, בדקו הפקדות ומשיכות והורידו את קובץ ה־OFX בדפדפן.",
+      },
+      hi: {
+        name: "CSV से OFX कन्वर्टर",
+        description:
+          "अपने अकाउंटिंग सॉफ़्टवेयर के लिए बैंक स्टेटमेंट की CSV फ़ाइल को OFX में बदलें। कॉलम मिलाएँ, जमा और निकासी जाँचें और ब्राउज़र में OFX फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter CSV ke OFX",
+        description:
+          "Ubah rekening koran CSV ke OFX untuk aplikasi akuntansi Anda. Cocokkan kolom, periksa dana masuk dan keluar, lalu unduh file OFX di browser.",
+      },
+      it: {
+        name: "Convertitore da CSV a OFX",
+        description:
+          "Converti un estratto conto bancario da CSV a OFX per il tuo programma di contabilità. Abbina le colonne, controlla accrediti e addebiti e scarica il file OFX dal browser.",
+      },
+      ja: {
+        name: "CSVからOFXへの変換ツール",
+        description:
+          "銀行の取引明細CSVを会計ソフトに取り込めるOFXファイルに変換します。列を指定して入出金を確認し、ブラウザーからダウンロードできます。",
+      },
+      ko: {
+        name: "CSV를 OFX로 변환",
+        description:
+          "은행 거래내역 CSV를 회계 프로그램에서 사용할 OFX로 변환하세요. 열을 맞추고 입출금을 확인한 후 브라우저에서 OFX 파일을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar CSV ke OFX",
+        description:
+          "Tukar penyata bank CSV kepada OFX untuk perisian perakaunan anda. Padankan lajur, semak deposit dan pengeluaran, kemudian muat turun fail OFX dalam pelayar.",
+      },
+      nl: {
+        name: "CSV-naar-OFX-converter",
+        description:
+          "Converteer een bankafschrift in CSV-formaat naar OFX voor je boekhoudsoftware. Koppel de kolommen, controleer bij- en afschrijvingen en download het OFX-bestand in je browser.",
+      },
+      no: {
+        name: "CSV til OFX-konverterer",
+        description:
+          "Konverter kontoutskrifter fra CSV til OFX for regnskapsprogrammet ditt. Koble kolonnene, sjekk inn- og utbetalinger og last ned OFX-filen i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter CSV na OFX",
+        description:
+          "Konwertuj wyciąg bankowy z CSV na OFX, aby zaimportować go do programu księgowego. Dopasuj kolumny, sprawdź wpływy i wydatki, a następnie pobierz plik w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de CSV para OFX",
+        description:
+          "Converta um extrato bancário CSV em OFX para seu programa de contabilidade. Associe as colunas, confira entradas e saídas e baixe o arquivo OFX no navegador.",
+      },
+      ru: {
+        name: "Конвертер CSV в OFX",
+        description:
+          "Преобразуйте банковскую выписку CSV в OFX для импорта в бухгалтерскую программу. Сопоставьте столбцы, проверьте поступления и списания и скачайте файл прямо в браузере.",
+      },
+      sv: {
+        name: "Konvertera CSV till OFX",
+        description:
+          "Konvertera ett kontoutdrag i CSV-format till OFX för ditt bokföringsprogram. Matcha kolumner, kontrollera insättningar och uttag och ladda ned OFX-filen i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมแปลง CSV เป็น OFX",
+        description:
+          "แปลงไฟล์ CSV รายการเดินบัญชีธนาคารเป็น OFX สำหรับโปรแกรมบัญชี จับคู่คอลัมน์ ตรวจสอบเงินเข้าและเงินออก แล้วดาวน์โหลดไฟล์ OFX ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "CSV’den OFX’e Dönüştürücü",
+        description:
+          "Banka hesap özetinizi muhasebe yazılımınız için CSV’den OFX’e dönüştürün. Sütunları eşleştirin, para giriş ve çıkışlarını kontrol edin, ardından OFX dosyasını tarayıcınızda indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi CSV sang OFX",
+        description:
+          "Chuyển sao kê ngân hàng từ CSV sang OFX để nhập vào phần mềm kế toán. Ghép cột, kiểm tra các khoản tiền vào và tiền ra, rồi tải tệp OFX ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "CSV 转 OFX 转换器",
+        description:
+          "将银行流水 CSV 转换为 OFX，供财务软件使用。匹配列，检查收入和支出，然后在浏览器中下载 OFX 文件。",
+      },
+      "zh-TW": {
+        name: "CSV 轉 OFX 轉換器",
+        description:
+          "將銀行對帳單 CSV 轉成會計軟體可匯入的 OFX 檔。對應欄位、核對存入和支出，並直接在瀏覽器下載。",
+      },
+    },
+    relatedGroups: ["bank-statement-conversion"],
+    relatedTools: ["excel-to-ofx-converter", "csv-editor"],
+  },
+  {
     slug: "csv-to-parquet-converter",
     category: "developer",
     secondaryCategories: ["spreadsheet"],
@@ -28000,6 +28133,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["business-identifiers"],
     relatedTools: ["iban-validator"],
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    category: "spreadsheet",
+    icon: "landmark",
+    tags: [
+      "excel",
+      "xlsx",
+      "xls",
+      "ofx",
+      "bank",
+      "statement",
+      "transactions",
+      "accounting",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "محول Excel إلى OFX",
+        description:
+          "حوّل كشوف الحساب المصرفية من Excel (.xlsx أو .xls) إلى OFX. اختر ورقة العمل، وطابِق أعمدة المعاملات، وراجع المبالغ الواردة والصادرة قبل التنزيل.",
+      },
+      de: {
+        name: "Excel-zu-OFX-Konverter",
+        description:
+          "Wandeln Sie Kontoauszüge aus Excel (.xlsx oder .xls) in OFX um. Wählen Sie ein Tabellenblatt, ordnen Sie die Spalten zu und prüfen Sie die Ein- und Ausgänge vor dem Download.",
+      },
+      en: {
+        name: "Excel to OFX Converter",
+        description:
+          "Convert Excel bank statements (.xlsx or .xls) to OFX. Choose a worksheet, match transaction columns, and review money in and out before downloading.",
+      },
+      es: {
+        name: "Conversor de Excel a OFX",
+        description:
+          "Convierte extractos bancarios de Excel (.xlsx o .xls) a OFX. Elige una hoja, asigna las columnas de movimientos y revisa las entradas y salidas antes de descargar.",
+      },
+      fr: {
+        name: "Convertisseur Excel en OFX",
+        description:
+          "Convertissez un relevé bancaire Excel (.xlsx ou .xls) en OFX. Choisissez une feuille, associez les colonnes et vérifiez les entrées et sorties avant de télécharger.",
+      },
+      he: {
+        name: "ממיר Excel ל־OFX",
+        description:
+          "המרת דוחות תנועות בנק ב־Excel ‏(.xlsx או .xls) ל־OFX. בחרו גיליון, התאימו עמודות של תנועות ובדקו כניסות ויציאות לפני ההורדה.",
+      },
+      hi: {
+        name: "Excel से OFX कन्वर्टर",
+        description:
+          "Excel के बैंक स्टेटमेंट (.xlsx या .xls) को OFX में बदलें। वर्कशीट चुनें, लेन-देन वाले कॉलम मिलाएँ और डाउनलोड से पहले जमा व निकासी जाँचें।",
+      },
+      id: {
+        name: "Konverter Excel ke OFX",
+        description:
+          "Ubah rekening koran Excel (.xlsx atau .xls) ke OFX. Pilih lembar kerja, cocokkan kolom transaksi, dan periksa dana masuk dan keluar sebelum mengunduh.",
+      },
+      it: {
+        name: "Convertitore da Excel a OFX",
+        description:
+          "Converti estratti conto in Excel (.xlsx o .xls) in OFX. Scegli il foglio di lavoro, abbina le colonne dei movimenti e controlla le entrate e le uscite prima di scaricare il file.",
+      },
+      ja: {
+        name: "ExcelからOFXへの変換ツール",
+        description:
+          "Excelの銀行取引明細（.xlsxまたは.xls）をOFXに変換します。ワークシートと取引データの列を指定し、入出金を確認してからダウンロードできます。",
+      },
+      ko: {
+        name: "Excel을 OFX로 변환",
+        description:
+          "Excel 은행 거래내역(.xlsx 또는 .xls)을 OFX로 변환하세요. 워크시트를 선택하고 거래내역 열을 맞춘 후 입출금을 확인하고 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Excel ke OFX",
+        description:
+          "Tukar penyata bank Excel (.xlsx atau .xls) kepada OFX. Pilih lembaran kerja, padankan lajur transaksi dan semak wang masuk dan keluar sebelum memuat turun.",
+      },
+      nl: {
+        name: "Excel-naar-OFX-converter",
+        description:
+          "Converteer bankafschriften in Excel (.xlsx of .xls) naar OFX. Kies een werkblad, koppel de transactiekolommen en controleer bij- en afschrijvingen vóór het downloaden.",
+      },
+      no: {
+        name: "Excel til OFX-konverterer",
+        description:
+          "Konverter kontoutskrifter i Excel (.xlsx eller .xls) til OFX. Velg regnearket, koble kolonnene og sjekk inn- og utbetalinger før du laster ned.",
+      },
+      pl: {
+        name: "Konwerter Excela na OFX",
+        description:
+          "Konwertuj wyciągi bankowe z Excela (.xlsx lub .xls) na OFX. Wybierz arkusz, dopasuj kolumny i sprawdź wpływy i wydatki przed pobraniem.",
+      },
+      pt: {
+        name: "Conversor de Excel para OFX",
+        description:
+          "Converta extratos bancários em Excel (.xlsx ou .xls) para OFX. Escolha uma planilha, associe as colunas das transações e confira entradas e saídas antes de baixar.",
+      },
+      ru: {
+        name: "Конвертер Excel в OFX",
+        description:
+          "Преобразуйте банковскую выписку Excel (.xlsx или .xls) в OFX. Выберите лист, сопоставьте столбцы и проверьте поступления и списания перед скачиванием.",
+      },
+      sv: {
+        name: "Konvertera Excel till OFX",
+        description:
+          "Konvertera kontoutdrag i Excel-format (.xlsx eller .xls) till OFX. Välj ett kalkylblad, matcha transaktionskolumner och granska insättningar och uttag före nedladdning.",
+      },
+      th: {
+        name: "โปรแกรมแปลง Excel เป็น OFX",
+        description:
+          "แปลงรายการเดินบัญชีใน Excel (.xlsx หรือ .xls) เป็น OFX เลือกเวิร์กชีต จับคู่คอลัมน์ธุรกรรม และตรวจสอบเงินเข้าและเงินออกก่อนดาวน์โหลด",
+      },
+      tr: {
+        name: "Excel’den OFX’e Dönüştürücü",
+        description:
+          "Excel’deki banka hesap özetlerini (.xlsx veya .xls) OFX’e dönüştürün. Çalışma sayfasını seçin, işlem sütunlarını eşleştirin ve indirmeden önce para giriş ve çıkışlarını kontrol edin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi Excel sang OFX",
+        description:
+          "Chuyển sao kê ngân hàng từ Excel (.xlsx hoặc .xls) sang OFX. Chọn trang tính, ghép các cột giao dịch và kiểm tra tiền vào, tiền ra trước khi tải xuống.",
+      },
+      "zh-CN": {
+        name: "Excel 转 OFX 转换器",
+        description:
+          "将 Excel 银行流水（.xlsx 或 .xls）转换为 OFX。选择工作表，匹配交易列，并在下载前检查收入和支出。",
+      },
+      "zh-TW": {
+        name: "Excel 轉 OFX 轉換器",
+        description:
+          "將 Excel 銀行對帳單（.xlsx 或 .xls）轉成 OFX。選取工作表、對應交易欄位，並在下載前核對收支。",
+      },
+    },
+    relatedGroups: ["bank-statement-conversion"],
+    relatedTools: ["csv-to-ofx-converter", "xlsx-viewer"],
   },
   {
     slug: "exif-viewer",
@@ -117839,6 +118107,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["json-csv"],
     relatedTools: ["json-to-csv-converter", "csv-editor"],
   },
+  "csv-to-ofx-converter": {
+    slug: "csv-to-ofx-converter",
+    category: "spreadsheet",
+    icon: "landmark",
+    tags: [
+      "csv",
+      "ofx",
+      "bank",
+      "statement",
+      "transactions",
+      "accounting",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "محول CSV إلى OFX",
+        description:
+          "حوّل كشف حساب مصرفي من CSV إلى OFX لاستخدامه في برنامج المحاسبة. طابِق الأعمدة، وراجع الإيداعات والسحوبات، ونزّل ملف OFX من متصفحك.",
+      },
+      de: {
+        name: "CSV-zu-OFX-Konverter",
+        description:
+          "Wandeln Sie einen Kontoauszug im CSV-Format in OFX für Ihre Buchhaltungssoftware um. Ordnen Sie die Spalten zu, prüfen Sie die Ein- und Ausgänge und laden Sie die OFX-Datei direkt im Browser herunter.",
+      },
+      en: {
+        name: "CSV to OFX Converter",
+        description:
+          "Convert a bank statement CSV to OFX for your accounting software. Match columns, check deposits and withdrawals, and download the OFX file in your browser.",
+      },
+      es: {
+        name: "Conversor de CSV a OFX",
+        description:
+          "Convierte un extracto bancario de CSV a OFX para tu programa de contabilidad. Asigna las columnas, revisa los abonos y cargos y descarga el archivo OFX desde el navegador.",
+      },
+      fr: {
+        name: "Convertisseur CSV en OFX",
+        description:
+          "Convertissez un relevé bancaire CSV en OFX pour votre logiciel de comptabilité. Associez les colonnes, vérifiez les entrées et sorties, puis téléchargez le fichier OFX dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר CSV ל־OFX",
+        description:
+          "המרת דוח תנועות בנק בקובץ CSV ל־OFX עבור תוכנת הנהלת החשבונות. התאימו עמודות, בדקו הפקדות ומשיכות והורידו את קובץ ה־OFX בדפדפן.",
+      },
+      hi: {
+        name: "CSV से OFX कन्वर्टर",
+        description:
+          "अपने अकाउंटिंग सॉफ़्टवेयर के लिए बैंक स्टेटमेंट की CSV फ़ाइल को OFX में बदलें। कॉलम मिलाएँ, जमा और निकासी जाँचें और ब्राउज़र में OFX फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter CSV ke OFX",
+        description:
+          "Ubah rekening koran CSV ke OFX untuk aplikasi akuntansi Anda. Cocokkan kolom, periksa dana masuk dan keluar, lalu unduh file OFX di browser.",
+      },
+      it: {
+        name: "Convertitore da CSV a OFX",
+        description:
+          "Converti un estratto conto bancario da CSV a OFX per il tuo programma di contabilità. Abbina le colonne, controlla accrediti e addebiti e scarica il file OFX dal browser.",
+      },
+      ja: {
+        name: "CSVからOFXへの変換ツール",
+        description:
+          "銀行の取引明細CSVを会計ソフトに取り込めるOFXファイルに変換します。列を指定して入出金を確認し、ブラウザーからダウンロードできます。",
+      },
+      ko: {
+        name: "CSV를 OFX로 변환",
+        description:
+          "은행 거래내역 CSV를 회계 프로그램에서 사용할 OFX로 변환하세요. 열을 맞추고 입출금을 확인한 후 브라우저에서 OFX 파일을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar CSV ke OFX",
+        description:
+          "Tukar penyata bank CSV kepada OFX untuk perisian perakaunan anda. Padankan lajur, semak deposit dan pengeluaran, kemudian muat turun fail OFX dalam pelayar.",
+      },
+      nl: {
+        name: "CSV-naar-OFX-converter",
+        description:
+          "Converteer een bankafschrift in CSV-formaat naar OFX voor je boekhoudsoftware. Koppel de kolommen, controleer bij- en afschrijvingen en download het OFX-bestand in je browser.",
+      },
+      no: {
+        name: "CSV til OFX-konverterer",
+        description:
+          "Konverter kontoutskrifter fra CSV til OFX for regnskapsprogrammet ditt. Koble kolonnene, sjekk inn- og utbetalinger og last ned OFX-filen i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter CSV na OFX",
+        description:
+          "Konwertuj wyciąg bankowy z CSV na OFX, aby zaimportować go do programu księgowego. Dopasuj kolumny, sprawdź wpływy i wydatki, a następnie pobierz plik w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de CSV para OFX",
+        description:
+          "Converta um extrato bancário CSV em OFX para seu programa de contabilidade. Associe as colunas, confira entradas e saídas e baixe o arquivo OFX no navegador.",
+      },
+      ru: {
+        name: "Конвертер CSV в OFX",
+        description:
+          "Преобразуйте банковскую выписку CSV в OFX для импорта в бухгалтерскую программу. Сопоставьте столбцы, проверьте поступления и списания и скачайте файл прямо в браузере.",
+      },
+      sv: {
+        name: "Konvertera CSV till OFX",
+        description:
+          "Konvertera ett kontoutdrag i CSV-format till OFX för ditt bokföringsprogram. Matcha kolumner, kontrollera insättningar och uttag och ladda ned OFX-filen i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมแปลง CSV เป็น OFX",
+        description:
+          "แปลงไฟล์ CSV รายการเดินบัญชีธนาคารเป็น OFX สำหรับโปรแกรมบัญชี จับคู่คอลัมน์ ตรวจสอบเงินเข้าและเงินออก แล้วดาวน์โหลดไฟล์ OFX ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "CSV’den OFX’e Dönüştürücü",
+        description:
+          "Banka hesap özetinizi muhasebe yazılımınız için CSV’den OFX’e dönüştürün. Sütunları eşleştirin, para giriş ve çıkışlarını kontrol edin, ardından OFX dosyasını tarayıcınızda indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi CSV sang OFX",
+        description:
+          "Chuyển sao kê ngân hàng từ CSV sang OFX để nhập vào phần mềm kế toán. Ghép cột, kiểm tra các khoản tiền vào và tiền ra, rồi tải tệp OFX ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "CSV 转 OFX 转换器",
+        description:
+          "将银行流水 CSV 转换为 OFX，供财务软件使用。匹配列，检查收入和支出，然后在浏览器中下载 OFX 文件。",
+      },
+      "zh-TW": {
+        name: "CSV 轉 OFX 轉換器",
+        description:
+          "將銀行對帳單 CSV 轉成會計軟體可匯入的 OFX 檔。對應欄位、核對存入和支出，並直接在瀏覽器下載。",
+      },
+    },
+    relatedGroups: ["bank-statement-conversion"],
+    relatedTools: ["excel-to-ofx-converter", "csv-editor"],
+  },
   "csv-to-parquet-converter": {
     slug: "csv-to-parquet-converter",
     category: "developer",
@@ -125709,6 +126110,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["business-identifiers"],
     relatedTools: ["iban-validator"],
+  },
+  "excel-to-ofx-converter": {
+    slug: "excel-to-ofx-converter",
+    category: "spreadsheet",
+    icon: "landmark",
+    tags: [
+      "excel",
+      "xlsx",
+      "xls",
+      "ofx",
+      "bank",
+      "statement",
+      "transactions",
+      "accounting",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "محول Excel إلى OFX",
+        description:
+          "حوّل كشوف الحساب المصرفية من Excel (.xlsx أو .xls) إلى OFX. اختر ورقة العمل، وطابِق أعمدة المعاملات، وراجع المبالغ الواردة والصادرة قبل التنزيل.",
+      },
+      de: {
+        name: "Excel-zu-OFX-Konverter",
+        description:
+          "Wandeln Sie Kontoauszüge aus Excel (.xlsx oder .xls) in OFX um. Wählen Sie ein Tabellenblatt, ordnen Sie die Spalten zu und prüfen Sie die Ein- und Ausgänge vor dem Download.",
+      },
+      en: {
+        name: "Excel to OFX Converter",
+        description:
+          "Convert Excel bank statements (.xlsx or .xls) to OFX. Choose a worksheet, match transaction columns, and review money in and out before downloading.",
+      },
+      es: {
+        name: "Conversor de Excel a OFX",
+        description:
+          "Convierte extractos bancarios de Excel (.xlsx o .xls) a OFX. Elige una hoja, asigna las columnas de movimientos y revisa las entradas y salidas antes de descargar.",
+      },
+      fr: {
+        name: "Convertisseur Excel en OFX",
+        description:
+          "Convertissez un relevé bancaire Excel (.xlsx ou .xls) en OFX. Choisissez une feuille, associez les colonnes et vérifiez les entrées et sorties avant de télécharger.",
+      },
+      he: {
+        name: "ממיר Excel ל־OFX",
+        description:
+          "המרת דוחות תנועות בנק ב־Excel ‏(.xlsx או .xls) ל־OFX. בחרו גיליון, התאימו עמודות של תנועות ובדקו כניסות ויציאות לפני ההורדה.",
+      },
+      hi: {
+        name: "Excel से OFX कन्वर्टर",
+        description:
+          "Excel के बैंक स्टेटमेंट (.xlsx या .xls) को OFX में बदलें। वर्कशीट चुनें, लेन-देन वाले कॉलम मिलाएँ और डाउनलोड से पहले जमा व निकासी जाँचें।",
+      },
+      id: {
+        name: "Konverter Excel ke OFX",
+        description:
+          "Ubah rekening koran Excel (.xlsx atau .xls) ke OFX. Pilih lembar kerja, cocokkan kolom transaksi, dan periksa dana masuk dan keluar sebelum mengunduh.",
+      },
+      it: {
+        name: "Convertitore da Excel a OFX",
+        description:
+          "Converti estratti conto in Excel (.xlsx o .xls) in OFX. Scegli il foglio di lavoro, abbina le colonne dei movimenti e controlla le entrate e le uscite prima di scaricare il file.",
+      },
+      ja: {
+        name: "ExcelからOFXへの変換ツール",
+        description:
+          "Excelの銀行取引明細（.xlsxまたは.xls）をOFXに変換します。ワークシートと取引データの列を指定し、入出金を確認してからダウンロードできます。",
+      },
+      ko: {
+        name: "Excel을 OFX로 변환",
+        description:
+          "Excel 은행 거래내역(.xlsx 또는 .xls)을 OFX로 변환하세요. 워크시트를 선택하고 거래내역 열을 맞춘 후 입출금을 확인하고 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Excel ke OFX",
+        description:
+          "Tukar penyata bank Excel (.xlsx atau .xls) kepada OFX. Pilih lembaran kerja, padankan lajur transaksi dan semak wang masuk dan keluar sebelum memuat turun.",
+      },
+      nl: {
+        name: "Excel-naar-OFX-converter",
+        description:
+          "Converteer bankafschriften in Excel (.xlsx of .xls) naar OFX. Kies een werkblad, koppel de transactiekolommen en controleer bij- en afschrijvingen vóór het downloaden.",
+      },
+      no: {
+        name: "Excel til OFX-konverterer",
+        description:
+          "Konverter kontoutskrifter i Excel (.xlsx eller .xls) til OFX. Velg regnearket, koble kolonnene og sjekk inn- og utbetalinger før du laster ned.",
+      },
+      pl: {
+        name: "Konwerter Excela na OFX",
+        description:
+          "Konwertuj wyciągi bankowe z Excela (.xlsx lub .xls) na OFX. Wybierz arkusz, dopasuj kolumny i sprawdź wpływy i wydatki przed pobraniem.",
+      },
+      pt: {
+        name: "Conversor de Excel para OFX",
+        description:
+          "Converta extratos bancários em Excel (.xlsx ou .xls) para OFX. Escolha uma planilha, associe as colunas das transações e confira entradas e saídas antes de baixar.",
+      },
+      ru: {
+        name: "Конвертер Excel в OFX",
+        description:
+          "Преобразуйте банковскую выписку Excel (.xlsx или .xls) в OFX. Выберите лист, сопоставьте столбцы и проверьте поступления и списания перед скачиванием.",
+      },
+      sv: {
+        name: "Konvertera Excel till OFX",
+        description:
+          "Konvertera kontoutdrag i Excel-format (.xlsx eller .xls) till OFX. Välj ett kalkylblad, matcha transaktionskolumner och granska insättningar och uttag före nedladdning.",
+      },
+      th: {
+        name: "โปรแกรมแปลง Excel เป็น OFX",
+        description:
+          "แปลงรายการเดินบัญชีใน Excel (.xlsx หรือ .xls) เป็น OFX เลือกเวิร์กชีต จับคู่คอลัมน์ธุรกรรม และตรวจสอบเงินเข้าและเงินออกก่อนดาวน์โหลด",
+      },
+      tr: {
+        name: "Excel’den OFX’e Dönüştürücü",
+        description:
+          "Excel’deki banka hesap özetlerini (.xlsx veya .xls) OFX’e dönüştürün. Çalışma sayfasını seçin, işlem sütunlarını eşleştirin ve indirmeden önce para giriş ve çıkışlarını kontrol edin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi Excel sang OFX",
+        description:
+          "Chuyển sao kê ngân hàng từ Excel (.xlsx hoặc .xls) sang OFX. Chọn trang tính, ghép các cột giao dịch và kiểm tra tiền vào, tiền ra trước khi tải xuống.",
+      },
+      "zh-CN": {
+        name: "Excel 转 OFX 转换器",
+        description:
+          "将 Excel 银行流水（.xlsx 或 .xls）转换为 OFX。选择工作表，匹配交易列，并在下载前检查收入和支出。",
+      },
+      "zh-TW": {
+        name: "Excel 轉 OFX 轉換器",
+        description:
+          "將 Excel 銀行對帳單（.xlsx 或 .xls）轉成 OFX。選取工作表、對應交易欄位，並在下載前核對收支。",
+      },
+    },
+    relatedGroups: ["bank-statement-conversion"],
+    relatedTools: ["csv-to-ofx-converter", "xlsx-viewer"],
   },
   "exif-viewer": {
     slug: "exif-viewer",

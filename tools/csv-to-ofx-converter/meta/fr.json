@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur CSV en OFX",
+  "description": "Convertissez un relevé bancaire CSV en OFX pour votre logiciel de comptabilité. Associez les colonnes, vérifiez les entrées et sorties, puis téléchargez le fichier OFX dans votre navigateur."
+}

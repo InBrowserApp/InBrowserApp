@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da CSV a OFX",
+  "description": "Converti un estratto conto bancario da CSV a OFX per il tuo programma di contabilità. Abbina le colonne, controlla accrediti e addebiti e scarica il file OFX dal browser."
+}

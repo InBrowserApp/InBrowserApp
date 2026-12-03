@@ -1,0 +1,4 @@
+{
+  "name": "Excel 轉 OFX 轉換器",
+  "description": "將 Excel 銀行對帳單（.xlsx 或 .xls）轉成 OFX。選取工作表、對應交易欄位，並在下載前核對收支。"
+}

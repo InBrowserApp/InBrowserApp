@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur Excel en OFX",
+  "description": "Convertissez un relevé bancaire Excel (.xlsx ou .xls) en OFX. Choisissez une feuille, associez les colonnes et vérifiez les entrées et sorties avant de télécharger."
+}

@@ -1,0 +1,28 @@
+---
+import type { ToolMeta } from "@workspace/tool-sdk"
+import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
+import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
+import type { Messages, Variant } from "./copy"
+
+interface Props { lang: string; meta: ToolMeta; messages: Messages; variant: Variant }
+const { lang, meta, variant, messages: m } = Astro.props
+const excel = variant === "excel"
+const related = (lang === "en" ? "" : "/" + lang) + "/tools/" + (excel ? "csv" : "excel") + "-to-ofx-converter/"
+---
+<ToolPageShell title={meta.name} description={meta.description}>
+  <slot />
+  <ToolArticle>
+    <h2>{excel ? m.excelGuide : m.csvGuide}</h2>
+    <ol>
+      <li>{excel ? m.excelStart : m.csvStart}</li>
+      <li>{m.mapGuide}</li>
+      <li>{m.reviewGuide}</li>
+      <li>{m.importGuide}</li>
+    </ol>
+    <h2>{m.formatHeading}</h2>
+    <p>{m.formatBody}</p>
+    <h2>{m.privacyHeading}</h2>
+    <p>{m.privacyBody}</p>
+    <p><a href={related}>{excel ? m.otherCsv : m.otherExcel}</a></p>
+  </ToolArticle>
+</ToolPageShell>

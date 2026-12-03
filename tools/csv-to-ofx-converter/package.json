@@ -1,0 +1,29 @@
+{
+  "name": "@tool/csv-to-ofx-converter",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./manifest": "./manifest.ts",
+    "./page": "./index.astro",
+    "./statement": "./statement.astro",
+    "./workspace": "./workspace.tsx",
+    "./copy": "./copy.ts",
+    "./data": "./core/data.ts"
+  },
+  "dependencies": {
+    "@workspace/tool-sdk": "workspace:*",
+    "@workspace/ui": "workspace:*",
+    "papaparse": "catalog:"
+  },
+  "peerDependencies": {
+    "astro": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:"
+  },
+  "devDependencies": {
+    "@testing-library/react": "catalog:",
+    "@types/papaparse": "catalog:",
+    "vitest": "catalog:"
+  }
+}

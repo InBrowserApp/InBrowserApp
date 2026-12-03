@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera CSV till OFX",
+  "description": "Konvertera ett kontoutdrag i CSV-format till OFX för ditt bokföringsprogram. Matcha kolumner, kontrollera insättningar och uttag och ladda ned OFX-filen i webbläsaren."
+}

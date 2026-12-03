@@ -768,6 +768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV-naar-OFX-converter",
+    slug: "csv-to-ofx-converter",
+  },
+  {
     category: "developer",
     name: "CSV-naar-Parquet-converter",
     slug: "csv-to-parquet-converter",
@@ -1066,6 +1071,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "EU-btw-nummer-validator",
     slug: "eu-vat-number-validator",
+  },
+  {
+    category: "spreadsheet",
+    name: "Excel-naar-OFX-converter",
+    slug: "excel-to-ofx-converter",
   },
   {
     category: "image",

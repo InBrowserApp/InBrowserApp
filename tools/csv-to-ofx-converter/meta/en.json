@@ -1,0 +1,4 @@
+{
+  "name": "CSV to OFX Converter",
+  "description": "Convert a bank statement CSV to OFX for your accounting software. Match columns, check deposits and withdrawals, and download the OFX file in your browser."
+}
