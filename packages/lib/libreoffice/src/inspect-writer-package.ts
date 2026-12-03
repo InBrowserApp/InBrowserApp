@@ -2,7 +2,10 @@ import { find, read } from "cfb"
 import { unzipSync } from "fflate"
 import { SaxesParser, type SaxesTagNS } from "saxes"
 
-const odtMime = "application/vnd.oasis.opendocument.text"
+const odfMime = {
+  odt: "application/vnd.oasis.opendocument.text",
+  odp: "application/vnd.oasis.opendocument.presentation",
+}
 const docxMain =
   "application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"
 const manifest = "META-INF/manifest.xml"
@@ -57,7 +60,11 @@ function resolvePart(reference: string, owner = "") {
   return decodeURIComponent(url.pathname.slice(1))
 }
 
-function inspectOdt(files: Record<string, Uint8Array>, names: Set<string>) {
+function inspectOdf(
+  files: Record<string, Uint8Array>,
+  names: Set<string>,
+  mime: string
+) {
   let rootMime = ""
   let missingMember = false
   readXml(files[manifest], (tag) => {
@@ -69,11 +76,11 @@ function inspectOdt(files: Record<string, Uint8Array>, names: Set<string>) {
     else if (path && !path.endsWith("/") && !names.has(path))
       missingMember = true
   })
-  if (rootMime !== odtMime || !files["content.xml"]?.length)
+  if (rootMime !== mime || !files["content.xml"]?.length)
     throw new Error("invalid")
   if (
     files.mimetype &&
-    new TextDecoder().decode(files.mimetype).trim() !== odtMime
+    new TextDecoder().decode(files.mimetype).trim() !== mime
   )
     throw new Error("invalid")
   if (missingMember) throw new Error("unsupported")
@@ -194,7 +201,7 @@ function inspectPictures(bytes: Uint8Array, images: Set<string>) {
 
 export function inspectWriterPackage(
   input: ArrayBuffer,
-  format: "odt" | "docx"
+  format: "odt" | "odp" | "docx"
 ) {
   const bytes = new Uint8Array(input)
   if (
@@ -210,14 +217,14 @@ export function inspectWriterPackage(
   const files = unzipSync(bytes, {
     filter({ name }) {
       names.add(name)
-      return format === "odt"
+      return format !== "docx"
         ? [manifest, "mimetype", "content.xml", "styles.xml"].includes(name)
         : name === "[Content_Types].xml" || name.endsWith(".rels")
     },
   })
   const images =
-    format === "odt"
-      ? inspectOdt(files, names)
-      : inspectDocx(bytes, files, names)
+    format === "docx"
+      ? inspectDocx(bytes, files, names)
+      : inspectOdf(files, names, odfMime[format])
   inspectPictures(bytes, images)
 }

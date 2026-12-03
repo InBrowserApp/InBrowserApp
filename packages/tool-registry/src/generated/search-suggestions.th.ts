@@ -2548,6 +2548,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "obj-viewer",
   },
   {
+    category: "document",
+    name: "โปรแกรมดูไฟล์ ODP",
+    slug: "odp-viewer",
+  },
+  {
     category: "spreadsheet",
     name: "โปรแกรมแปลง ODS เป็น XLSX",
     slug: "ods-to-xlsx-converter",

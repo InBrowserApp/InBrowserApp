@@ -46830,6 +46830,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "odp-viewer",
+    language: "ar",
+  },
+  {
+    slug: "odp-viewer",
+    language: "de",
+  },
+  {
+    slug: "odp-viewer",
+    language: "en",
+  },
+  {
+    slug: "odp-viewer",
+    language: "es",
+  },
+  {
+    slug: "odp-viewer",
+    language: "fr",
+  },
+  {
+    slug: "odp-viewer",
+    language: "he",
+  },
+  {
+    slug: "odp-viewer",
+    language: "hi",
+  },
+  {
+    slug: "odp-viewer",
+    language: "id",
+  },
+  {
+    slug: "odp-viewer",
+    language: "it",
+  },
+  {
+    slug: "odp-viewer",
+    language: "ja",
+  },
+  {
+    slug: "odp-viewer",
+    language: "ko",
+  },
+  {
+    slug: "odp-viewer",
+    language: "ms",
+  },
+  {
+    slug: "odp-viewer",
+    language: "nl",
+  },
+  {
+    slug: "odp-viewer",
+    language: "no",
+  },
+  {
+    slug: "odp-viewer",
+    language: "pl",
+  },
+  {
+    slug: "odp-viewer",
+    language: "pt",
+  },
+  {
+    slug: "odp-viewer",
+    language: "ru",
+  },
+  {
+    slug: "odp-viewer",
+    language: "sv",
+  },
+  {
+    slug: "odp-viewer",
+    language: "th",
+  },
+  {
+    slug: "odp-viewer",
+    language: "tr",
+  },
+  {
+    slug: "odp-viewer",
+    language: "vi",
+  },
+  {
+    slug: "odp-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "odp-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "ods-to-xlsx-converter",
     language: "ar",
   },

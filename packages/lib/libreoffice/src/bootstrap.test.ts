@@ -143,8 +143,8 @@ test.each(["0, 0, 0, 10", "0, 0, -1, 5", "0, 0, NaN, 10", "0, 0, 10"])(
     expect(result.free).toHaveBeenCalledWith(4096)
   }
 )
-test("retains legacy presentation export behavior", async () => {
-  const result = await run()
+test.each(["ppt", "odp"])("exports %s presentation slides", async (format) => {
+  const result = await run(format)
   expect(result.post).toHaveBeenLastCalledWith(
     expect.objectContaining({ type: "result", pages: 3 }),
     [expect.any(ArrayBuffer)]

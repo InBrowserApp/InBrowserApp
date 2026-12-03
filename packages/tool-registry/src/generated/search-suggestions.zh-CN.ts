@@ -2548,6 +2548,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "obj-viewer",
   },
   {
+    category: "document",
+    name: "ODP 查看器",
+    slug: "odp-viewer",
+  },
+  {
     category: "spreadsheet",
     name: "ODS 转 XLSX 转换器",
     slug: "ods-to-xlsx-converter",

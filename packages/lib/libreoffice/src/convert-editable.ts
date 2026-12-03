@@ -1,5 +1,6 @@
 import { failureCode } from "./editable-messages"
 import type {
+  ConversionFormat,
   EditableFormat,
   Failure,
   Progress,
@@ -15,9 +16,26 @@ export class EditableConversionError extends Error {
   }
 }
 
-export async function convertEditable(
+export function convertEditable(
   file: File,
   format: EditableFormat,
+  signal: AbortSignal,
+  progress: (stage: Progress) => void
+) {
+  return convert(file, format, signal, progress)
+}
+
+export function renderOdp(
+  file: File,
+  signal: AbortSignal,
+  progress: (stage: Progress) => void
+) {
+  return convert(file, { format: "odp", output: "pdf" }, signal, progress)
+}
+
+async function convert(
+  file: File,
+  format: ConversionFormat,
   signal: AbortSignal,
   progress: (stage: Progress) => void
 ): Promise<ArrayBuffer> {

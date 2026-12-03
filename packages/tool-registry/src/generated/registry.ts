@@ -66857,6 +66857,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["obj-to-stl-converter", "mesh-inspector"],
   },
   {
+    slug: "odp-viewer",
+    category: "document",
+    icon: "monitor",
+    tags: [
+      "odp",
+      "opendocument",
+      "libreoffice",
+      "openoffice",
+      "impress",
+      "slides",
+      "presentation",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ODP",
+        description:
+          "افتح ملفات العروض التقديمية بتنسيق OpenDocument (.odp) من LibreOffice Impress وOpenOffice وغيرها من التطبيقات المكتبية. تنقّل بين الشرائح وكبّرها من دون رفع الملف.",
+      },
+      de: {
+        name: "ODP-Betrachter",
+        description:
+          "Öffnen Sie OpenDocument-Präsentationen (.odp) aus LibreOffice Impress, OpenOffice und anderen Office-Programmen. Blättern Sie durch die Folien und vergrößern Sie Details direkt im Browser.",
+      },
+      en: {
+        name: "ODP Viewer",
+        description:
+          "Open OpenDocument Presentation (.odp) files from LibreOffice Impress, OpenOffice, and other office apps. Browse slides and zoom in without uploading the file.",
+      },
+      es: {
+        name: "Visor de ODP",
+        description:
+          "Abre archivos de presentación OpenDocument (.odp) de LibreOffice Impress, OpenOffice y otras aplicaciones ofimáticas. Recorre las diapositivas y haz zoom sin subir el archivo.",
+      },
+      fr: {
+        name: "Visionneuse ODP",
+        description:
+          "Ouvrez les présentations OpenDocument (.odp) de LibreOffice Impress, d’OpenOffice et d’autres applications de bureautique. Parcourez les diapositives et agrandissez-les sans envoyer le fichier.",
+      },
+      he: {
+        name: "מציג ODP",
+        description:
+          "פתחו קובצי מצגת OpenDocument בסיומת .odp מ-LibreOffice Impress, מ-OpenOffice ומיישומי משרד אחרים. עברו בין השקופיות והגדילו את התצוגה בלי להעלות את הקובץ.",
+      },
+      hi: {
+        name: "ODP व्यूअर",
+        description:
+          "LibreOffice Impress, OpenOffice और अन्य ऑफ़िस ऐप की OpenDocument Presentation (.odp) फ़ाइलें खोलें। फ़ाइल अपलोड किए बिना स्लाइड देखें और ज़ूम करें।",
+      },
+      id: {
+        name: "Penampil ODP",
+        description:
+          "Buka file OpenDocument Presentation (.odp) dari LibreOffice Impress, OpenOffice, dan aplikasi perkantoran lainnya. Telusuri dan perbesar slide tanpa mengunggah file.",
+      },
+      it: {
+        name: "Visualizzatore ODP",
+        description:
+          "Apri i file di presentazione OpenDocument (.odp) di LibreOffice Impress, OpenOffice e altre applicazioni da ufficio. Sfoglia le diapositive e ingrandisci i dettagli senza caricare il file.",
+      },
+      ja: {
+        name: "ODP ビューアー",
+        description:
+          "LibreOffice Impress、OpenOffice などのオフィスアプリで作成した OpenDocument プレゼンテーション（.odp）ファイルを開きます。ファイルをアップロードせずにスライドを閲覧、拡大できます。",
+      },
+      ko: {
+        name: "ODP 뷰어",
+        description:
+          "LibreOffice Impress, OpenOffice 및 기타 오피스 앱의 OpenDocument 프레젠테이션(.odp) 파일을 엽니다. 파일을 업로드하지 않고 슬라이드를 둘러보고 확대할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar ODP",
+        description:
+          "Buka fail OpenDocument Presentation (.odp) daripada LibreOffice Impress, OpenOffice dan aplikasi pejabat lain. Semak dan zum slaid tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "ODP-viewer",
+        description:
+          "Open OpenDocument-presentaties (.odp) uit LibreOffice Impress, OpenOffice en andere kantoorprogramma’s. Blader door de dia’s en zoom in zonder het bestand te uploaden.",
+      },
+      no: {
+        name: "ODP-viser",
+        description:
+          "Åpne OpenDocument-presentasjoner (.odp) fra LibreOffice Impress, OpenOffice og andre kontorprogrammer. Bla gjennom lysbildene og zoom inn uten å laste opp filen.",
+      },
+      pl: {
+        name: "Przeglądarka ODP",
+        description:
+          "Otwieraj prezentacje OpenDocument (.odp) z LibreOffice Impress, OpenOffice i innych programów biurowych. Przeglądaj i powiększaj slajdy bez wysyłania pliku na serwer.",
+      },
+      pt: {
+        name: "Visualizador de ODP",
+        description:
+          "Abra arquivos de apresentação OpenDocument (.odp) do LibreOffice Impress, OpenOffice e outros aplicativos de escritório. Navegue pelos slides e amplie a visualização sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Просмотр ODP",
+        description:
+          "Открывайте презентации OpenDocument (.odp) из LibreOffice Impress, OpenOffice и других офисных приложений. Листайте и увеличивайте слайды без отправки файла на сервер.",
+      },
+      sv: {
+        name: "ODP-visare",
+        description:
+          "Öppna OpenDocument-presentationer (.odp) från LibreOffice Impress, OpenOffice och andra kontorsprogram. Bläddra bland bilderna och zooma in utan att ladda upp filen.",
+      },
+      th: {
+        name: "โปรแกรมดูไฟล์ ODP",
+        description:
+          "เปิดไฟล์ OpenDocument Presentation (.odp) จาก LibreOffice Impress, OpenOffice และแอปสำนักงานอื่น ๆ เลื่อนดูและซูมสไลด์ได้โดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "ODP Görüntüleyici",
+        description:
+          "LibreOffice Impress, OpenOffice ve diğer ofis uygulamalarında oluşturulan OpenDocument sunumlarını (.odp) açın. Dosyayı yüklemeden slaytlar arasında gezinin ve ayrıntıları yakınlaştırın.",
+      },
+      vi: {
+        name: "Trình xem ODP",
+        description:
+          "Mở tệp OpenDocument Presentation (.odp) từ LibreOffice Impress, OpenOffice và các ứng dụng văn phòng khác. Xem từng trang chiếu và phóng to mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "ODP 查看器",
+        description:
+          "打开来自 LibreOffice Impress、OpenOffice 和其他办公应用的 OpenDocument 演示文稿（.odp）文件。无需上传文件，即可浏览和放大幻灯片。",
+      },
+      "zh-TW": {
+        name: "ODP 檢視器",
+        description:
+          "開啟來自 LibreOffice Impress、OpenOffice 和其他辦公室應用程式的 OpenDocument 簡報（.odp）檔案。不需上傳檔案，即可瀏覽及放大投影片。",
+      },
+    },
+    relatedTools: ["ppt-viewer", "pptx-viewer", "pdf-viewer"],
+  },
+  {
     slug: "ods-to-xlsx-converter",
     category: "spreadsheet",
     icon: "file-text",
@@ -174624,6 +174757,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["3d-model-viewing"],
     relatedTools: ["obj-to-stl-converter", "mesh-inspector"],
+  },
+  "odp-viewer": {
+    slug: "odp-viewer",
+    category: "document",
+    icon: "monitor",
+    tags: [
+      "odp",
+      "opendocument",
+      "libreoffice",
+      "openoffice",
+      "impress",
+      "slides",
+      "presentation",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ODP",
+        description:
+          "افتح ملفات العروض التقديمية بتنسيق OpenDocument (.odp) من LibreOffice Impress وOpenOffice وغيرها من التطبيقات المكتبية. تنقّل بين الشرائح وكبّرها من دون رفع الملف.",
+      },
+      de: {
+        name: "ODP-Betrachter",
+        description:
+          "Öffnen Sie OpenDocument-Präsentationen (.odp) aus LibreOffice Impress, OpenOffice und anderen Office-Programmen. Blättern Sie durch die Folien und vergrößern Sie Details direkt im Browser.",
+      },
+      en: {
+        name: "ODP Viewer",
+        description:
+          "Open OpenDocument Presentation (.odp) files from LibreOffice Impress, OpenOffice, and other office apps. Browse slides and zoom in without uploading the file.",
+      },
+      es: {
+        name: "Visor de ODP",
+        description:
+          "Abre archivos de presentación OpenDocument (.odp) de LibreOffice Impress, OpenOffice y otras aplicaciones ofimáticas. Recorre las diapositivas y haz zoom sin subir el archivo.",
+      },
+      fr: {
+        name: "Visionneuse ODP",
+        description:
+          "Ouvrez les présentations OpenDocument (.odp) de LibreOffice Impress, d’OpenOffice et d’autres applications de bureautique. Parcourez les diapositives et agrandissez-les sans envoyer le fichier.",
+      },
+      he: {
+        name: "מציג ODP",
+        description:
+          "פתחו קובצי מצגת OpenDocument בסיומת .odp מ-LibreOffice Impress, מ-OpenOffice ומיישומי משרד אחרים. עברו בין השקופיות והגדילו את התצוגה בלי להעלות את הקובץ.",
+      },
+      hi: {
+        name: "ODP व्यूअर",
+        description:
+          "LibreOffice Impress, OpenOffice और अन्य ऑफ़िस ऐप की OpenDocument Presentation (.odp) फ़ाइलें खोलें। फ़ाइल अपलोड किए बिना स्लाइड देखें और ज़ूम करें।",
+      },
+      id: {
+        name: "Penampil ODP",
+        description:
+          "Buka file OpenDocument Presentation (.odp) dari LibreOffice Impress, OpenOffice, dan aplikasi perkantoran lainnya. Telusuri dan perbesar slide tanpa mengunggah file.",
+      },
+      it: {
+        name: "Visualizzatore ODP",
+        description:
+          "Apri i file di presentazione OpenDocument (.odp) di LibreOffice Impress, OpenOffice e altre applicazioni da ufficio. Sfoglia le diapositive e ingrandisci i dettagli senza caricare il file.",
+      },
+      ja: {
+        name: "ODP ビューアー",
+        description:
+          "LibreOffice Impress、OpenOffice などのオフィスアプリで作成した OpenDocument プレゼンテーション（.odp）ファイルを開きます。ファイルをアップロードせずにスライドを閲覧、拡大できます。",
+      },
+      ko: {
+        name: "ODP 뷰어",
+        description:
+          "LibreOffice Impress, OpenOffice 및 기타 오피스 앱의 OpenDocument 프레젠테이션(.odp) 파일을 엽니다. 파일을 업로드하지 않고 슬라이드를 둘러보고 확대할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar ODP",
+        description:
+          "Buka fail OpenDocument Presentation (.odp) daripada LibreOffice Impress, OpenOffice dan aplikasi pejabat lain. Semak dan zum slaid tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "ODP-viewer",
+        description:
+          "Open OpenDocument-presentaties (.odp) uit LibreOffice Impress, OpenOffice en andere kantoorprogramma’s. Blader door de dia’s en zoom in zonder het bestand te uploaden.",
+      },
+      no: {
+        name: "ODP-viser",
+        description:
+          "Åpne OpenDocument-presentasjoner (.odp) fra LibreOffice Impress, OpenOffice og andre kontorprogrammer. Bla gjennom lysbildene og zoom inn uten å laste opp filen.",
+      },
+      pl: {
+        name: "Przeglądarka ODP",
+        description:
+          "Otwieraj prezentacje OpenDocument (.odp) z LibreOffice Impress, OpenOffice i innych programów biurowych. Przeglądaj i powiększaj slajdy bez wysyłania pliku na serwer.",
+      },
+      pt: {
+        name: "Visualizador de ODP",
+        description:
+          "Abra arquivos de apresentação OpenDocument (.odp) do LibreOffice Impress, OpenOffice e outros aplicativos de escritório. Navegue pelos slides e amplie a visualização sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Просмотр ODP",
+        description:
+          "Открывайте презентации OpenDocument (.odp) из LibreOffice Impress, OpenOffice и других офисных приложений. Листайте и увеличивайте слайды без отправки файла на сервер.",
+      },
+      sv: {
+        name: "ODP-visare",
+        description:
+          "Öppna OpenDocument-presentationer (.odp) från LibreOffice Impress, OpenOffice och andra kontorsprogram. Bläddra bland bilderna och zooma in utan att ladda upp filen.",
+      },
+      th: {
+        name: "โปรแกรมดูไฟล์ ODP",
+        description:
+          "เปิดไฟล์ OpenDocument Presentation (.odp) จาก LibreOffice Impress, OpenOffice และแอปสำนักงานอื่น ๆ เลื่อนดูและซูมสไลด์ได้โดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "ODP Görüntüleyici",
+        description:
+          "LibreOffice Impress, OpenOffice ve diğer ofis uygulamalarında oluşturulan OpenDocument sunumlarını (.odp) açın. Dosyayı yüklemeden slaytlar arasında gezinin ve ayrıntıları yakınlaştırın.",
+      },
+      vi: {
+        name: "Trình xem ODP",
+        description:
+          "Mở tệp OpenDocument Presentation (.odp) từ LibreOffice Impress, OpenOffice và các ứng dụng văn phòng khác. Xem từng trang chiếu và phóng to mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "ODP 查看器",
+        description:
+          "打开来自 LibreOffice Impress、OpenOffice 和其他办公应用的 OpenDocument 演示文稿（.odp）文件。无需上传文件，即可浏览和放大幻灯片。",
+      },
+      "zh-TW": {
+        name: "ODP 檢視器",
+        description:
+          "開啟來自 LibreOffice Impress、OpenOffice 和其他辦公室應用程式的 OpenDocument 簡報（.odp）檔案。不需上傳檔案，即可瀏覽及放大投影片。",
+      },
+    },
+    relatedTools: ["ppt-viewer", "pptx-viewer", "pdf-viewer"],
   },
   "ods-to-xlsx-converter": {
     slug: "ods-to-xlsx-converter",

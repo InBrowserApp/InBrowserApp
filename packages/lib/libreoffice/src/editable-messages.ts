@@ -12,7 +12,8 @@ export type Failure =
   | "resource"
   | "engineUnavailable"
 
-export type Request = EditableFormat & { input: ArrayBuffer }
+export type ConversionFormat = EditableFormat | { format: "odp"; output: "pdf" }
+export type Request = ConversionFormat & { input: ArrayBuffer }
 export type Reply =
   | { type: "progress"; stage: Progress }
   | { type: "result"; bytes: ArrayBuffer }

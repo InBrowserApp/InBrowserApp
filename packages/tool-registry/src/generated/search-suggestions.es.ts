@@ -2548,6 +2548,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "obj-viewer",
   },
   {
+    category: "document",
+    name: "Visor de ODP",
+    slug: "odp-viewer",
+  },
+  {
     category: "spreadsheet",
     name: "Conversor de ODS a XLSX",
     slug: "ods-to-xlsx-converter",
