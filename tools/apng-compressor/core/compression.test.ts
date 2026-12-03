@@ -96,11 +96,13 @@ it.each([false, true])(
     const before = await readAnimation(input, "apng")
     const after = await readAnimation(await compressed!.arrayBuffer(), "apng")
     expect(after).toMatchObject({ width: 32, height: 4, plays: 3, count: 2 })
-    expect(after.frames.map((frame) => frame.delay)).toEqual([300, 700])
+    const beforeFrames = [...before.frames]
+    const afterFrames = [...after.frames]
+    expect(afterFrames.map((frame) => frame.delay)).toEqual([300, 700])
     expect(await compressed!.text()).toContain("Creator\0test")
-    for (const [index, frame] of after.frames.entries()) {
+    for (const [index, frame] of afterFrames.entries()) {
       const a = await imageBytes(frame.image() as Blob)
-      const b = await imageBytes(before.frames[index]!.image() as Blob)
+      const b = await imageBytes(beforeFrames[index]!.image() as Blob)
       expect(a).toEqual(b)
     }
     expect(await imageBytes(compressed!)).toEqual(raw)
