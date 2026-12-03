@@ -5,7 +5,7 @@ type Cue = {
   line: number
   start: number | undefined
   end: number | undefined
-  text: string
+  lines: string[]
   missingSeparator: boolean
 }
 
@@ -51,18 +51,20 @@ function readCue(
     line: block.line + index,
     start: readTimestamp(left!.trim(), vtt),
     end: readTimestamp(right!.trim().split(/\s+/, 1)[0]!, vtt),
-    text: block.lines
-      .slice(index + 1)
-      .map(visibleText)
-      .join("\n"),
+    lines: block.lines.slice(index + 1).map(visibleText),
     missingSeparator,
   }
 }
 
-function appendCues(cues: Cue[], block: Block, vtt: boolean, header: boolean) {
+function appendCues(
+  cues: Cue[],
+  block: Block,
+  vtt: boolean,
+  metadata: boolean
+) {
   let start = 0
   function append(end: number) {
-    if (header && start === 0) return
+    if (metadata && start === 0) return
     const lines = block.lines.slice(start, end)
     cues.push(
       readCue(
@@ -75,7 +77,7 @@ function appendCues(cues: Cue[], block: Block, vtt: boolean, header: boolean) {
   }
 
   for (
-    let i = header ? 1 : timingIndex(block.lines) + 1;
+    let i = metadata ? 1 : timingIndex(block.lines) + 1;
     i < block.lines.length;
     i++
   ) {
@@ -114,11 +116,11 @@ export function readCues(input: string): Cue[] {
       const header = vtt && block.line === first + 1
       const metadata =
         vtt &&
-        !header &&
-        (/^NOTE(?:[ \t]|$)/.test(head) ||
+        (header ||
+          /^NOTE(?:[ \t]|$)/.test(head) ||
           (/^(?:STYLE|REGION)[ \t]*$/.test(head) &&
             !block.lines[1]?.includes("-->")))
-      if (!metadata) appendCues(cues, block, vtt, header)
+      appendCues(cues, block, vtt, metadata)
     }
     block = { line: i + 2, lines: [] }
   }

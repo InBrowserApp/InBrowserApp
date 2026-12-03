@@ -87,6 +87,7 @@ export function QualityReport({
               {visible.map(({ cue, issue }, index) => {
                 const start = displayTime(cue.start)
                 const end = displayTime(cue.end)
+                const text = cue.lines.join("\n").trim()
                 return (
                   <li
                     key={offset + index}
@@ -107,12 +108,12 @@ export function QualityReport({
                           {start || "—"} → {end || "—"}
                         </bdi>
                       )}
-                      {cue.text && (
+                      {text && (
                         <p
                           dir="auto"
                           className="line-clamp-2 text-start text-sm wrap-anywhere whitespace-pre-line"
                         >
-                          {cue.text}
+                          {text}
                         </p>
                       )}
                     </div>

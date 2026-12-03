@@ -40,7 +40,7 @@ STYLE
     expect(report.cues).toBe(1)
     expect(report.issues).toMatchObject([
       {
-        cue: { line: 13, text: "é & 👩🏽‍💻\n好呀！" },
+        cue: { line: 13, lines: ["é & 👩🏽‍💻", "好呀！"] },
         issue: { kind: "tooLong", value: 5, limit: 4, textLine: 1 },
       },
       { issue: { kind: "tooFast", value: 8, limit: 7 } },
@@ -157,7 +157,7 @@ Zero
     expect(srt.cues).toBe(2)
     expect(srt.issues).toMatchObject([
       {
-        cue: { number: 2, line: 5, text: "Second" },
+        cue: { number: 2, line: 5, lines: ["Second"] },
         issue: { kind: "missingSeparator" },
       },
     ])
@@ -199,4 +199,26 @@ it("counts Unicode code points when grapheme segmentation is unavailable", async
   } finally {
     vi.unstubAllGlobals()
   }
+})
+
+it("counts inline breaks without losing the written line number", () => {
+  const report = checkSubtitles(
+    "1\n00:00:00,000 --> 00:00:01,000\nHi<br>Bye\nabcdef",
+    { ...defaultLimits, lineLength: 4, speed: 10 }
+  )
+  expect(report.issues.map(({ issue }) => issue)).toEqual([
+    { kind: "tooLong", textLine: 2, value: 6, limit: 4 },
+    { kind: "tooFast", value: 11, limit: 10 },
+  ])
+})
+
+it("recovers a cue that starts immediately after a WebVTT note", () => {
+  const { cues, issues } = checkSubtitles(
+    "WEBVTT\n\nNOTE source note\n00:01.000 --> 00:02.000\nHello.",
+    defaultLimits
+  )
+  expect(cues).toBe(1)
+  expect(issues).toMatchObject([
+    { cue: { line: 4 }, issue: { kind: "missingSeparator" } },
+  ])
 })

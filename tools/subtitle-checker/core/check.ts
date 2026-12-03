@@ -66,16 +66,21 @@ function hasValidTiming(cue: Cue): cue is TimedCue {
 function measure(cue: Cue, limits: Limits): Issue[] {
   const issues: Issue[] = []
   if (cue.missingSeparator) issues.push({ kind: "missingSeparator" })
-  const lengths = cue.text.split("\n").map(characterCount)
-  const characters = lengths.reduce((total, length) => total + length, 0)
-  if (!cue.text.trim()) issues.push({ kind: "empty" })
-  lengths.forEach((value, line) => {
+  let characters = 0
+  if (!cue.lines.some((line) => line.trim())) issues.push({ kind: "empty" })
+  cue.lines.forEach((line, index) => {
+    let value = 0
+    for (const segment of line.split("\n")) {
+      const count = characterCount(segment)
+      characters += count
+      value = Math.max(value, count)
+    }
     if (value > limits.lineLength)
       issues.push({
         kind: "tooLong",
         value,
         limit: limits.lineLength,
-        textLine: line + 1,
+        textLine: index + 1,
       })
   })
   if (cue.start === undefined || cue.end === undefined)
