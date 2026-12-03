@@ -3,6 +3,7 @@ import { useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Trash2 } from "@workspace/ui/icons"
+import { cn } from "@workspace/ui/lib/utils"
 
 import { isLens, type Part, type Scene } from "./core/scene"
 import type Messages from "./messages/en.json"
@@ -67,6 +68,7 @@ function NumberField({
 }
 
 export function Inspector({
+  expanded,
   scene,
   item,
   messages,
@@ -74,6 +76,7 @@ export function Inspector({
   update,
   remove,
 }: {
+  expanded: boolean
   scene: Scene
   item: Part | undefined
   messages: typeof Messages
@@ -88,7 +91,10 @@ export function Inspector({
   return (
     <section
       aria-label={messages.selection}
-      className="min-w-0 border-t bg-muted/20 p-4 lg:border-s lg:border-t-0"
+      className={cn(
+        "min-w-0 border-t bg-muted/20 p-4",
+        expanded ? "sm:border-s sm:border-t-0" : "lg:border-s lg:border-t-0"
+      )}
     >
       <label className="grid gap-2.5">
         <span className="text-sm font-semibold">{messages.selection}</span>
@@ -116,7 +122,10 @@ export function Inspector({
       {item ? (
         <div
           key={item.id}
-          className="mt-4 grid grid-cols-2 items-end gap-3 lg:grid-cols-1"
+          className={cn(
+            "mt-4 grid grid-cols-2 items-end gap-3",
+            expanded ? "sm:grid-cols-1" : "lg:grid-cols-1"
+          )}
         >
           {fields.map((field) => (
             <NumberField

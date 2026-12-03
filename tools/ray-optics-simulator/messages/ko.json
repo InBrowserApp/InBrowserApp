@@ -15,6 +15,8 @@
   "blank": "빈 캔버스",
   "undo": "실행 취소",
   "redo": "다시 실행",
+  "fullscreen": "전체 화면",
+  "exitFullscreen": "전체 화면 종료",
   "download": "다운로드",
   "downloadPng": "PNG 이미지",
   "downloadSvg": "SVG 벡터 이미지",

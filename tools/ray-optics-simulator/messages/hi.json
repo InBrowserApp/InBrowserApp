@@ -15,6 +15,8 @@
   "blank": "खाली कैनवस",
   "undo": "पूर्ववत करें",
   "redo": "फिर से करें",
+  "fullscreen": "फ़ुल स्क्रीन",
+  "exitFullscreen": "फ़ुल स्क्रीन से बाहर निकलें",
   "download": "डाउनलोड करें",
   "downloadPng": "PNG चित्र",
   "downloadSvg": "SVG वेक्टर चित्र",

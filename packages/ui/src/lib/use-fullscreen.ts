@@ -19,7 +19,7 @@ export function useFullscreen() {
     if (!fallback) return
     const overflow = document.body.style.overflow
     const key = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setFallback(false)
+      if (event.key === "Escape" && !event.defaultPrevented) setFallback(false)
     }
     document.body.style.overflow = "hidden"
     document.addEventListener("keydown", key)
@@ -38,12 +38,16 @@ export function useFullscreen() {
       setFallback(false)
       return
     }
-    try {
-      if (!ref.current?.requestFullscreen) throw Error()
-      await ref.current.requestFullscreen()
-    } catch {
-      setFallback(true)
+    const element = ref.current
+    if (element?.requestFullscreen) {
+      try {
+        await element.requestFullscreen()
+        return
+      } catch {
+        // Expand within the viewport when the browser declines fullscreen.
+      }
     }
+    setFallback(true)
   }
 
   return { ref, active: native || fallback, fallback, toggle }

@@ -15,6 +15,8 @@
   "blank": "Kanvas kosong",
   "undo": "Urungkan",
   "redo": "Ulangi",
+  "fullscreen": "Layar penuh",
+  "exitFullscreen": "Keluar dari layar penuh",
   "download": "Unduh",
   "downloadPng": "Gambar PNG",
   "downloadSvg": "Gambar vektor SVG",

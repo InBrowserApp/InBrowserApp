@@ -15,6 +15,8 @@
   "blank": "Bảng vẽ trống",
   "undo": "Hoàn tác",
   "redo": "Làm lại",
+  "fullscreen": "Toàn màn hình",
+  "exitFullscreen": "Thoát chế độ toàn màn hình",
   "download": "Tải xuống",
   "downloadPng": "Ảnh PNG",
   "downloadSvg": "Ảnh vectơ SVG",

@@ -15,6 +15,8 @@
   "blank": "空白画布",
   "undo": "撤销",
   "redo": "重做",
+  "fullscreen": "全屏",
+  "exitFullscreen": "退出全屏",
   "download": "下载",
   "downloadPng": "PNG 图像",
   "downloadSvg": "SVG 矢量图",
