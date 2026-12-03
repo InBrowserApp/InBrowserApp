@@ -19,6 +19,6 @@
   "thicknessError": "Introduce un mínimo positivo y un máximo mayor.",
   "download": "Descargar STL",
   "building": "Creando STL…",
-  "exportError": "No se pudo crear el STL. Prueba con un panel más pequeño.",
+  "exportError": "No se pudo crear el STL. Intenta descargarlo de nuevo.",
   "previewHint": "Iluminación simulada. El filamento y la fuente de luz afectan al resultado."
 }

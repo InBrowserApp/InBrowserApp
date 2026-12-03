@@ -1,16 +1,16 @@
 import { useEffect, useId, useRef, useState } from "react"
+import { parseNumber } from "@workspace/localized-number"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import {
   ToolPanelCard,
   ToolPanelCardContent,
 } from "@workspace/ui/components/tool/tool-panel-card"
 import { Button } from "@workspace/ui/components/ui/button"
-import { Input } from "@workspace/ui/components/ui/input"
-import { Label } from "@workspace/ui/components/ui/label"
 import { Download, FileImage } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
 
+import { NumberField } from "./number-field"
 import { drawBacklight, readPhoto } from "./photo"
 import type englishMessages from "./messages/en.json"
 import sampleUrl from "./moon-mosaic.webp?url"
@@ -22,59 +22,39 @@ type Photo = Awaited<ReturnType<typeof readPhoto>> & {
   sample: boolean
 }
 type Axis = "width" | "height"
-type DraftSize = { axis: Axis; value: string }
 const defaultMinimum = 0.8
 const defaultMaximum = 3
-
-function NumberField({
-  label,
-  value,
-  step,
-  error,
-  onChange,
-}: {
-  label: string
-  value: string
-  step: string
-  error?: string
-  onChange: (value: string) => void
-}) {
-  const id = useId()
-  return (
-    <div className="flex min-w-0 flex-col gap-1.5">
-      <Label htmlFor={id} className="min-h-5 leading-tight">
-        {label}
-      </Label>
-      <Input
-        id={id}
-        type="number"
-        inputMode="decimal"
-        min="0"
-        step={step}
-        value={value}
-        aria-invalid={error ? true : undefined}
-        aria-describedby={error}
-        onChange={(event) => onChange(event.currentTarget.value)}
-        className="h-10 text-base tabular-nums"
-      />
-    </div>
-  )
-}
 
 function positiveFloat(value: number) {
   const float = Math.fround(value)
   return float > 0 && Number.isFinite(float)
 }
 
-export default function LithophaneMaker({ messages }: { messages: Messages }) {
+function measurement(raw: string, lang: string) {
+  const result = parseNumber(raw, lang)
+  return result.kind === "valid" ? result.value : NaN
+}
+
+export default function LithophaneMaker({
+  messages,
+  lang,
+}: {
+  messages: Messages
+  lang: string
+}) {
+  const format = new Intl.NumberFormat(lang, {
+    useGrouping: false,
+    maximumSignificantDigits: 5,
+  })
+
   const [photo, setPhoto] = useState<Photo>()
   const [status, setStatus] = useState<"idle" | "opening" | "error">("idle")
   const [exportStatus, setExportStatus] = useState<
     "idle" | "working" | "error"
   >("idle")
-  const [size, setSize] = useState<DraftSize>()
-  const [minimum, setMinimum] = useState(String(defaultMinimum))
-  const [maximum, setMaximum] = useState(String(defaultMaximum))
+  const [size, setSize] = useState<{ axis: Axis; value: string }>()
+  const [minimum, setMinimum] = useState(() => format.format(defaultMinimum))
+  const [maximum, setMaximum] = useState(() => format.format(defaultMaximum))
   const openRequest = useRef(0)
   const canvas = useRef<HTMLCanvasElement>(null)
   const sizeErrorId = useId()
@@ -84,16 +64,17 @@ export default function LithophaneMaker({ messages }: { messages: Messages }) {
       new Worker(new URL("./worker.ts", import.meta.url), { type: "module" })
   )
 
-  const distance = Number(size?.value)
+  const distance = measurement(size?.value ?? "", lang)
   const ratio = photo?.ratio ?? 1
   const width = size?.axis === "height" ? distance * ratio : distance
   const height = size?.axis === "height" ? distance : distance / ratio
-  const thin = Number(minimum)
-  const thick = Number(maximum)
+  const thin = measurement(minimum, lang)
+  const thick = measurement(maximum, lang)
   const sized = positiveFloat(width) && positiveFloat(height)
   const thicknessValid =
     positiveFloat(thin) && positiveFloat(thick) && thin < thick
   const building = exportStatus === "working"
+  const canExport = sized && thicknessValid && !building && status !== "opening"
 
   useEffect(() => {
     if (photo && canvas.current) {
@@ -106,20 +87,24 @@ export default function LithophaneMaker({ messages }: { messages: Messages }) {
     }
   }, [photo, thin, thick, thicknessValid])
 
-  async function open(name: string, read: () => Promise<Blob>, sample = false) {
+  async function open(
+    name: string,
+    input: Blob | Promise<Blob>,
+    sample = false
+  ) {
     const id = ++openRequest.current
     cancel()
     setExportStatus("idle")
     setStatus("opening")
     try {
-      const opened = await readPhoto(await read())
+      const opened = await readPhoto(await input)
       if (id !== openRequest.current) return
       setPhoto({ ...opened, name, sample })
       setSize(
         (current) =>
           current ?? {
             axis: opened.ratio < 1 ? "height" : "width",
-            value: "100",
+            value: format.format(100),
           }
       )
       setStatus("idle")
@@ -129,7 +114,7 @@ export default function LithophaneMaker({ messages }: { messages: Messages }) {
   }
 
   function download() {
-    if (!photo || !sized || !thicknessValid) return
+    if (!photo || !canExport) return
     setExportStatus("working")
     run(
       {
@@ -148,9 +133,9 @@ export default function LithophaneMaker({ messages }: { messages: Messages }) {
   }
 
   function sizeValue(axis: Axis, value: number) {
-    if (!size || !Number.isFinite(value)) return ""
+    if (!size) return ""
     if (size.axis === axis) return size.value
-    return sized ? String(Number(value.toPrecision(5))) : ""
+    return sized ? format.format(value) : ""
   }
 
   return (
@@ -166,13 +151,13 @@ export default function LithophaneMaker({ messages }: { messages: Messages }) {
           changeFile: messages.replacePhoto,
           dropHint: messages.dropPhoto,
         }}
-        onFile={(file) => void open(file.name, async () => file)}
+        onFile={(file) => void open(file.name, file)}
         example={{
           label: messages.trySample,
           onClick: () =>
             void open(
               "moon-mosaic.webp",
-              async () => (await fetch(sampleUrl)).blob(),
+              fetch(sampleUrl).then((response) => response.blob()),
               true
             ),
         }}
@@ -210,7 +195,7 @@ export default function LithophaneMaker({ messages }: { messages: Messages }) {
                   ref={canvas}
                   role="img"
                   aria-label={messages.preview}
-                  className="block max-h-[25rem] max-w-full rounded-xs object-contain"
+                  className="block max-h-56 max-w-full rounded-xs object-contain sm:max-h-[25rem]"
                   style={{ aspectRatio: photo.ratio }}
                 />
               </div>
@@ -231,15 +216,13 @@ export default function LithophaneMaker({ messages }: { messages: Messages }) {
                   <NumberField
                     label={messages.width}
                     value={sizeValue("width", width)}
-                    step="any"
-                    error={sized ? undefined : sizeErrorId}
+                    errorId={sized ? undefined : sizeErrorId}
                     onChange={(value) => setSize({ axis: "width", value })}
                   />
                   <NumberField
                     label={messages.height}
                     value={sizeValue("height", height)}
-                    step="any"
-                    error={sized ? undefined : sizeErrorId}
+                    errorId={sized ? undefined : sizeErrorId}
                     onChange={(value) => setSize({ axis: "height", value })}
                   />
                 </div>
@@ -263,15 +246,13 @@ export default function LithophaneMaker({ messages }: { messages: Messages }) {
                   <NumberField
                     label={messages.minThickness}
                     value={minimum}
-                    step="0.1"
-                    error={thicknessValid ? undefined : thicknessErrorId}
+                    errorId={thicknessValid ? undefined : thicknessErrorId}
                     onChange={setMinimum}
                   />
                   <NumberField
                     label={messages.maxThickness}
                     value={maximum}
-                    step="0.1"
-                    error={thicknessValid ? undefined : thicknessErrorId}
+                    errorId={thicknessValid ? undefined : thicknessErrorId}
                     onChange={setMaximum}
                   />
                 </div>
@@ -287,9 +268,7 @@ export default function LithophaneMaker({ messages }: { messages: Messages }) {
               <Button
                 type="button"
                 onClick={download}
-                disabled={
-                  !sized || !thicknessValid || building || status === "opening"
-                }
+                disabled={!canExport}
                 aria-busy={building}
                 className="min-h-11"
               >

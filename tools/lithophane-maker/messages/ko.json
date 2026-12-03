@@ -19,6 +19,6 @@
   "thicknessError": "양수인 최솟값과 그보다 큰 최댓값을 입력하세요.",
   "download": "STL 다운로드",
   "building": "STL 생성 중…",
-  "exportError": "STL을 만들 수 없습니다. 더 작은 패널로 다시 시도하세요.",
+  "exportError": "STL를 만들 수 없습니다. 다시 다운로드해 보세요.",
   "previewHint": "조명은 시뮬레이션입니다. 필라멘트와 광원에 따라 결과가 달라집니다."
 }

@@ -19,6 +19,6 @@
   "thicknessError": "Nhập độ dày tối thiểu lớn hơn 0 và độ dày tối đa lớn hơn mức tối thiểu.",
   "download": "Tải tệp STL",
   "building": "Đang tạo tệp STL…",
-  "exportError": "Không tạo được tệp STL. Hãy thử lại với tấm nhỏ hơn.",
+  "exportError": "Không tạo được tệp STL. Hãy thử tải lại.",
   "previewHint": "Ánh sáng trong bản xem trước là mô phỏng. Sợi in và nguồn sáng sẽ ảnh hưởng đến kết quả thực tế."
 }

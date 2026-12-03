@@ -19,6 +19,6 @@
   "thicknessError": "请输入大于零的最小值，以及比它更大的最大值。",
   "download": "下载 STL",
   "building": "正在生成 STL…",
-  "exportError": "无法生成 STL，请尝试使用更小的面板。",
+  "exportError": "无法生成 STL，请重试下载。",
   "previewHint": "预览为模拟光照，耗材和光源会影响实际效果。"
 }

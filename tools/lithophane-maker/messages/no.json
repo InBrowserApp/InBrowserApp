@@ -19,6 +19,6 @@
   "thicknessError": "Angi en minste tykkelse over null og en større verdi for største tykkelse.",
   "download": "Last ned STL",
   "building": "Lager STL-filen…",
-  "exportError": "Kunne ikke lage STL-filen. Prøv igjen med en mindre plate.",
+  "exportError": "Kunne ikke lage STL-filen. Prøv å laste ned på nytt.",
   "previewHint": "Simulert lys. Filamentet og lyskilden påvirker resultatet."
 }

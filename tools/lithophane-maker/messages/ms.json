@@ -19,6 +19,6 @@
   "thicknessError": "Masukkan nilai minimum melebihi sifar dan nilai maksimum yang lebih besar daripada nilai minimum.",
   "download": "Muat turun STL",
   "building": "Sedang menghasilkan STL…",
-  "exportError": "Fail STL tidak dapat dihasilkan. Cuba lagi dengan panel yang lebih kecil.",
+  "exportError": "STL tidak dapat dihasilkan. Cuba muat turun sekali lagi.",
   "previewHint": "Pencahayaan ini ialah simulasi. Hasil cetakan bergantung pada filamen dan sumber cahaya."
 }

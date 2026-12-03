@@ -19,6 +19,6 @@
   "thicknessError": "Alt sınır için pozitif bir değer, üst sınır için daha büyük bir değer girin.",
   "download": "STL indirin",
   "building": "STL oluşturuluyor…",
-  "exportError": "STL oluşturulamadı. Daha küçük bir panelle tekrar deneyin.",
+  "exportError": "STL oluşturulamadı. İndirmeyi yeniden deneyin.",
   "previewHint": "Aydınlatma simülasyonudur. Filament ve ışık kaynağı sonucu etkiler."
 }

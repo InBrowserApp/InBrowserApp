@@ -19,6 +19,6 @@
   "thicknessError": "Gib ein positives Minimum und ein größeres Maximum ein.",
   "download": "STL herunterladen",
   "building": "STL wird erstellt…",
-  "exportError": "Die STL konnte nicht erstellt werden. Versuche eine kleinere Platte.",
+  "exportError": "Das STL konnte nicht erstellt werden. Versuche den Download erneut.",
   "previewHint": "Simulierte Beleuchtung. Filament und Lichtquelle beeinflussen das Ergebnis."
 }

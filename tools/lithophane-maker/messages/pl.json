@@ -19,6 +19,6 @@
   "thicknessError": "Wpisz minimum większe od zera i maksimum większe od minimum.",
   "download": "Pobierz STL",
   "building": "Tworzenie pliku STL…",
-  "exportError": "Nie udało się utworzyć pliku STL. Spróbuj ponownie z mniejszą płytką.",
+  "exportError": "Nie udało się utworzyć pliku STL. Spróbuj pobrać go ponownie.",
   "previewHint": "Podświetlenie jest symulowane. Efekt zależy od filamentu i źródła światła."
 }

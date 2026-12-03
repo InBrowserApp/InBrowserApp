@@ -19,6 +19,6 @@
   "thicknessError": "Vul een minimum boven nul en een hoger maximum in.",
   "download": "STL downloaden",
   "building": "STL wordt gemaakt…",
-  "exportError": "De STL kon niet worden gemaakt. Probeer het opnieuw met een kleiner paneel.",
+  "exportError": "De STL kon niet worden gemaakt. Probeer het opnieuw.",
   "previewHint": "Gesimuleerd tegenlicht. Het resultaat hangt af van je filament en lichtbron."
 }
