@@ -74982,6 +74982,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "zip-file-recovery",
+    language: "ar",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "de",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "en",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "es",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "fr",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "he",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "hi",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "id",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "it",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "ja",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "ko",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "ms",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "nl",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "no",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "pl",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "pt",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "ru",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "sv",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "th",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "tr",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "vi",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "zh-CN",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "zh-TW",
+  },
+  {
     slug: "zpl-viewer",
     language: "ar",
   },

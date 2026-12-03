@@ -4078,6 +4078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "zip-creator",
   },
   {
+    category: "developer",
+    name: "ZIP File Recovery",
+    slug: "zip-file-recovery",
+  },
+  {
     category: "document",
     name: "ZPL Viewer & PDF Converter",
     slug: "zpl-viewer",

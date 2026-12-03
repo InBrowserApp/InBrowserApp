@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Velg en ZIP-fil",
+  "changeFile": "Velg en annen ZIP-fil",
+  "dropHint": "Eller slipp det skadede arkivet her",
+  "scanning": "Sjekker filene i ZIP-arkivet …",
+  "cancel": "Avbryt",
+  "openError": "Kunne ikke lese ZIP-filen. Prøv å velge arkivet på nytt eller åpne en annen kopi.",
+  "recovered": "Gjenopprettede filer",
+  "count": "Gjenopprettede filer ({count})",
+  "none": "Ingen fullstendige filer kunne gjenopprettes.",
+  "partial": "ZIP-arkivet mangler slutten, eller innholdsfortegnelsen kunne ikke leses. Du kan laste ned de fullstendige filene som ble funnet.",
+  "skipped": "Filer som ikke kunne gjenopprettes",
+  "download": "Last ned",
+  "downloadAll": "Last ned som ny ZIP",
+  "packing": "Pakker de gjenopprettede filene …",
+  "packError": "Kunne ikke lage en ny ZIP-fil. Du kan fortsatt laste ned de gjenopprettede filene enkeltvis."
+}

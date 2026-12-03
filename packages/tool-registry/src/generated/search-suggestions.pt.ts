@@ -4078,6 +4078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "zip-creator",
   },
   {
+    category: "developer",
+    name: "Recuperar arquivos de um ZIP",
+    slug: "zip-file-recovery",
+  },
+  {
     category: "document",
     name: "Visualizador ZPL e conversor para PDF",
     slug: "zpl-viewer",

@@ -1,0 +1,4 @@
+{
+  "name": "Recuperar archivos de un ZIP dañado",
+  "description": "Recupera los archivos legibles de un ZIP dañado o de una descarga interrumpida. Examina el ZIP en tu dispositivo y descarga los archivos verificados por separado o en un ZIP nuevo."
+}

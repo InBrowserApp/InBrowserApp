@@ -11,9 +11,10 @@ let reader: LibarchiveReader
 
 self.onmessage = async ({ data }: MessageEvent<ArchiveRequest>) => {
   try {
-    if (data.type === "open") {
+    if (data.type !== "extract") {
       const module = await createLibarchive({ locateFile: () => wasmUrl })
-      const { file, format } = data
+      const { file } = data
+      const format = data.type === "recover-zip" ? "zip" : data.format
       const fileReader = new FileReaderSync()
       reader = new LibarchiveReader(
         module,
@@ -27,11 +28,19 @@ self.onmessage = async ({ data }: MessageEvent<ArchiveRequest>) => {
         },
         format
       )
-      postResponse({
-        id: data.id,
-        type: "opened",
-        listing: reader.list(data.preservePaths),
-      })
+      if (data.type === "recover-zip") {
+        postResponse({
+          id: data.id,
+          type: "recovered-zip",
+          recovery: reader.recoverZip(),
+        })
+      } else {
+        postResponse({
+          id: data.id,
+          type: "opened",
+          listing: reader.list(data.preservePaths),
+        })
+      }
     } else {
       const blob = reader.extract(data.index, data.path, data.keepOpen)
       postResponse({ id: data.id, type: "extracted", blob })

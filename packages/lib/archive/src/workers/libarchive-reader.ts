@@ -10,6 +10,7 @@ import {
   splitPathSegments,
 } from "../core/path"
 import { ArchiveError, type ArchiveEntryKind } from "../core/types"
+import { recoverZipEntries } from "./zip-recovery"
 
 import type { ArchiveListing } from "./protocol"
 import type createLibarchive from "../vendor/libarchive.d.mts"
@@ -20,6 +21,7 @@ type LibarchiveModule = Awaited<ReturnType<typeof createLibarchive>>
 const TAR = 0x30000
 const RAW = 0x90000
 const formatIds = {
+  zip: 0x50000,
   "7z": 0xe0000,
   rar: 0xd0000,
   cpio: 0x10000,
@@ -56,7 +58,7 @@ class LibarchiveReader {
   constructor(
     private module: LibarchiveModule,
     private input: ArchiveInput,
-    format: ExtendedArchiveFormat
+    format: ExtendedArchiveFormat | "zip"
   ) {
     if (format in filterIds) {
       this.filterId = filterIds[format as keyof typeof filterIds]
@@ -165,6 +167,15 @@ class LibarchiveReader {
     } finally {
       if (!keepOpen) this.close()
     }
+  }
+
+  recoverZip() {
+    return this.withReader(() =>
+      recoverZipEntries(this.module, (parts) => {
+        this.checkSize(this.module._viewer_size())
+        this.readChunks(parts)
+      })
+    )
   }
 
   private makeEntry(

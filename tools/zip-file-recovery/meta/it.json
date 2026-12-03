@@ -1,0 +1,4 @@
+{
+  "name": "Recupero file da archivi ZIP",
+  "description": "Recupera i file leggibili da uno ZIP danneggiato o scaricato solo in parte. Esamina l’archivio sul tuo dispositivo e scarica i file verificati singolarmente o in un nuovo ZIP."
+}

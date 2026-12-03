@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Chọn tệp ZIP",
+  "changeFile": "Chọn tệp ZIP khác",
+  "dropHint": "Hoặc thả tệp nén bị hỏng vào đây",
+  "scanning": "Đang kiểm tra các tệp trong ZIP…",
+  "cancel": "Hủy",
+  "openError": "Không đọc được tệp ZIP này. Hãy chọn lại tệp nén hoặc thử mở một bản sao khác.",
+  "recovered": "Tệp đã khôi phục",
+  "count": "Số tệp đã khôi phục ({count})",
+  "none": "Không khôi phục được tệp nào nguyên vẹn.",
+  "partial": "Tệp ZIP bị thiếu phần cuối hoặc không đọc được danh mục tệp. Bạn có thể tải xuống các tệp nguyên vẹn đã tìm thấy.",
+  "skipped": "Tệp không khôi phục được",
+  "download": "Tải xuống",
+  "downloadAll": "Tải bản ZIP mới",
+  "packing": "Đang đóng gói các tệp đã khôi phục…",
+  "packError": "Không thể tạo tệp ZIP mới. Bạn vẫn có thể tải riêng từng tệp đã khôi phục."
+}

@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Välj en ZIP-fil",
+  "changeFile": "Välj en annan ZIP-fil",
+  "dropHint": "eller släpp det skadade arkivet här",
+  "scanning": "Kontrollerar filerna i ZIP-arkivet…",
+  "cancel": "Avbryt",
+  "openError": "Det gick inte att läsa ZIP-filen. Försök välja arkivet igen eller öppna en annan kopia.",
+  "recovered": "Återställda filer",
+  "count": "Återställda filer ({count})",
+  "none": "Inga fullständiga filer gick att återställa.",
+  "partial": "ZIP-filen är ofullständig eller så gick det inte att läsa centralkatalogen. Du kan ladda ned de fullständiga filer som hittades.",
+  "skipped": "Filer som inte gick att återställa",
+  "download": "Ladda ned",
+  "downloadAll": "Ladda ned återställda filer som ZIP",
+  "packing": "Packar de återställda filerna…",
+  "packError": "Det gick inte att skapa en ny ZIP-fil. Du kan fortfarande ladda ned de återställda filerna var för sig."
+}

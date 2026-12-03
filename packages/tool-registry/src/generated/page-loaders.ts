@@ -1020,5 +1020,6 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "yaml-to-json-converter": () => import("@tool/yaml-to-json-converter/page"),
   "yaml-to-toml-converter": () => import("@tool/yaml-to-toml-converter/page"),
   "zip-creator": () => import("@tool/zip-creator/page"),
+  "zip-file-recovery": () => import("@tool/zip-file-recovery/page"),
   "zpl-viewer": () => import("@tool/zpl-viewer/page"),
 }

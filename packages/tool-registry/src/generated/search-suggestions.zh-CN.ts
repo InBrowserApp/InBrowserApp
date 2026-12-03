@@ -4078,6 +4078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "zip-creator",
   },
   {
+    category: "developer",
+    name: "损坏 ZIP 文件恢复",
+    slug: "zip-file-recovery",
+  },
+  {
     category: "document",
     name: "ZPL 查看器与 PDF 转换器",
     slug: "zpl-viewer",

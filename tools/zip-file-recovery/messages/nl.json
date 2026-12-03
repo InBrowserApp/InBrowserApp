@@ -1,0 +1,17 @@
+{
+  "chooseFile": "ZIP-bestand kiezen",
+  "changeFile": "Andere ZIP kiezen",
+  "dropHint": "of sleep het beschadigde archief hierheen",
+  "scanning": "Bestanden in de ZIP controleren…",
+  "cancel": "Annuleren",
+  "openError": "Deze ZIP kon niet worden gelezen. Selecteer het archief opnieuw of open een andere kopie.",
+  "recovered": "Herstelde bestanden",
+  "count": "Herstelde bestanden: {count}",
+  "none": "Er konden geen volledige bestanden worden hersteld.",
+  "partial": "Het ZIP-bestand is afgebroken of de inhoudsopgave kon niet worden gelezen. Je kunt de gevonden volledige bestanden downloaden.",
+  "skipped": "Bestanden die niet konden worden hersteld",
+  "download": "Downloaden",
+  "downloadAll": "Herstelde bestanden als ZIP downloaden",
+  "packing": "Nieuwe ZIP samenstellen…",
+  "packError": "De nieuwe ZIP kon niet worden gemaakt. Je kunt de herstelde bestanden afzonderlijk downloaden."
+}

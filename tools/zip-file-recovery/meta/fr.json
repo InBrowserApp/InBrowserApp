@@ -1,0 +1,4 @@
+{
+  "name": "Récupérer les fichiers d’un ZIP",
+  "description": "Récupérez les fichiers lisibles d’une archive ZIP endommagée ou issue d’un téléchargement interrompu. Analysez l’archive sur votre appareil et téléchargez les fichiers vérifiés séparément ou dans un nouveau ZIP."
+}

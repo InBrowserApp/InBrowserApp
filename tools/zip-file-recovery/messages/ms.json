@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Pilih fail ZIP",
+  "changeFile": "Pilih ZIP lain",
+  "dropHint": "atau lepaskan arkib yang rosak di sini",
+  "scanning": "Menyemak fail dalam ZIP…",
+  "cancel": "Batal",
+  "openError": "ZIP ini tidak dapat dibaca. Cuba pilih arkib itu semula atau buka salinan lain.",
+  "recovered": "Fail yang dipulihkan",
+  "count": "Sebanyak {count} fail dipulihkan",
+  "none": "Tiada fail yang dapat dipulihkan sepenuhnya.",
+  "partial": "Fail ZIP tidak lengkap atau direktorinya tidak dapat dibaca. Anda boleh memuat turun fail lengkap yang ditemui.",
+  "skipped": "Fail yang tidak dapat dipulihkan",
+  "download": "Muat turun",
+  "downloadAll": "Muat turun hasil sebagai ZIP",
+  "packing": "Menyediakan ZIP untuk fail yang dipulihkan…",
+  "packError": "ZIP baharu tidak dapat dicipta. Anda masih boleh memuat turun fail yang dipulihkan satu demi satu."
+}
