@@ -524,6 +524,7 @@
     "@tool/parquet-viewer": "workspace:*",
     "@tool/password-strength-checker": "workspace:*",
     "@tool/pbkdf2-key-derivation": "workspace:*",
+    "@tool/pcb-bom-cpl-checker": "workspace:*",
     "@tool/pdf-bleed-checker": "workspace:*",
     "@tool/pdf-booklet-pages-per-sheet": "workspace:*",
     "@tool/pdf-bookmark-editor": "workspace:*",

@@ -2588,6 +2588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pbkdf2-key-derivation",
   },
   {
+    category: "3d-cad",
+    name: "Sprawdzanie plików BOM i CPL dla PCB",
+    slug: "pcb-bom-cpl-checker",
+  },
+  {
     category: "pdf",
     name: "Sprawdzanie spadów i formatu netto PDF",
     slug: "pdf-bleed-checker",

@@ -1,0 +1,4 @@
+{
+  "name": "Pemeriksa BOM dan CPL PCB",
+  "description": "Bandingkan daftar komponen PCB dengan file pick-and-place. Temukan kode referensi komponen yang tidak cocok atau ganda serta koordinat X/Y yang kosong sebelum perakitan."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Vérificateur de nomenclature BOM et de placement CPL",
+  "description": "Comparez la nomenclature d’un circuit imprimé avec son fichier de placement. Repérez les repères de composants sans correspondance ou en double et les coordonnées X/Y manquantes avant l’assemblage."
+}

@@ -2588,6 +2588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pbkdf2-key-derivation",
   },
   {
+    category: "3d-cad",
+    name: "PCB BOM और CPL चेकर",
+    slug: "pcb-bom-cpl-checker",
+  },
+  {
     category: "pdf",
     name: "PDF ब्लीड और ट्रिम साइज़ की जाँच",
     slug: "pdf-bleed-checker",

@@ -2588,6 +2588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pbkdf2-key-derivation",
   },
   {
+    category: "3d-cad",
+    name: "PCB BOM・部品配置ファイル照合チェッカー",
+    slug: "pcb-bom-cpl-checker",
+  },
+  {
     category: "pdf",
     name: "PDFの塗り足し・仕上がりサイズチェック",
     slug: "pdf-bleed-checker",

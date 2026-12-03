@@ -2588,6 +2588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pbkdf2-key-derivation",
   },
   {
+    category: "3d-cad",
+    name: "BOM- en CPL-controle voor printplaten",
+    slug: "pcb-bom-cpl-checker",
+  },
+  {
     category: "pdf",
     name: "Afloop en netto formaat van PDF controleren",
     slug: "pdf-bleed-checker",

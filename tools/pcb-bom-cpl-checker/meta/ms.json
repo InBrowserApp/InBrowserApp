@@ -1,0 +1,4 @@
+{
+  "name": "Penyemak BOM dan CPL PCB",
+  "description": "Bandingkan senarai komponen PCB dengan fail penempatan. Cari kod rujukan komponen yang tidak sepadan atau berulang dan koordinat X/Y yang tiada sebelum pemasangan."
+}

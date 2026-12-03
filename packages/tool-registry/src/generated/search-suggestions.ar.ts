@@ -2588,6 +2588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pbkdf2-key-derivation",
   },
   {
+    category: "3d-cad",
+    name: "مدقّق BOM وCPL للوحات الدوائر المطبوعة",
+    slug: "pcb-bom-cpl-checker",
+  },
+  {
     category: "pdf",
     name: "فحص هوامش الطباعة الزائدة ومقاس القص في PDF",
     slug: "pdf-bleed-checker",

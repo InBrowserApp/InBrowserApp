@@ -47566,6 +47566,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pcb-bom-cpl-checker",
+    language: "ar",
+  },
+  {
+    slug: "pcb-bom-cpl-checker",
+    language: "de",
+  },
+  {
+    slug: "pcb-bom-cpl-checker",
+    language: "en",
+  },
+  {
+    slug: "pcb-bom-cpl-checker",
+    language: "es",
+  },
+  {
+    slug: "pcb-bom-cpl-checker",
+    language: "fr",
+  },
+  {
+    slug: "pcb-bom-cpl-checker",
+    language: "he",
+  },
+  {
+    slug: "pcb-bom-cpl-checker",
+    language: "hi",
+  },
+  {
+    slug: "pcb-bom-cpl-checker",
+    language: "id",
+  },
+  {
+    slug: "pcb-bom-cpl-checker",
+    language: "it",
+  },
+  {
+    slug: "pcb-bom-cpl-checker",
+    language: "ja",
+  },
+  {
+    slug: "pcb-bom-cpl-checker",
+    language: "ko",
+  },
+  {
+    slug: "pcb-bom-cpl-checker",
+    language: "ms",
+  },
+  {
+    slug: "pcb-bom-cpl-checker",
+    language: "nl",
+  },
+  {
+    slug: "pcb-bom-cpl-checker",
+    language: "no",
+  },
+  {
+    slug: "pcb-bom-cpl-checker",
+    language: "pl",
+  },
+  {
+    slug: "pcb-bom-cpl-checker",
+    language: "pt",
+  },
+  {
+    slug: "pcb-bom-cpl-checker",
+    language: "ru",
+  },
+  {
+    slug: "pcb-bom-cpl-checker",
+    language: "sv",
+  },
+  {
+    slug: "pcb-bom-cpl-checker",
+    language: "th",
+  },
+  {
+    slug: "pcb-bom-cpl-checker",
+    language: "tr",
+  },
+  {
+    slug: "pcb-bom-cpl-checker",
+    language: "vi",
+  },
+  {
+    slug: "pcb-bom-cpl-checker",
+    language: "zh-CN",
+  },
+  {
+    slug: "pcb-bom-cpl-checker",
+    language: "zh-TW",
+  },
+  {
     slug: "pdf-bleed-checker",
     language: "ar",
   },
