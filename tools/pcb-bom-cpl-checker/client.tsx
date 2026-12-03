@@ -150,7 +150,13 @@ export default function Client({
             )
           ) : (
             <div className="max-h-96 overflow-auto border-t">
-              <table className="w-full min-w-0 text-start text-sm">
+              <table className="w-full min-w-0 table-fixed text-start text-sm sm:table-auto">
+                <colgroup>
+                  <col className="max-sm:w-[31%]" />
+                  <col />
+                  <col className="max-sm:w-[14%]" />
+                  <col className="max-sm:w-[17%]" />
+                </colgroup>
                 <thead className="sticky top-0 bg-muted text-xs text-muted-foreground">
                   <tr>
                     <th className="px-2 py-2 text-start font-medium wrap-anywhere sm:px-3">
