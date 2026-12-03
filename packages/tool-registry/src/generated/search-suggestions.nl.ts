@@ -1574,6 +1574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Afbeelding naar Excel",
+    slug: "image-to-excel-converter",
+  },
+  {
+    category: "image",
     name: "Afbeelding naar ICO-converter",
     slug: "image-to-ico",
   },

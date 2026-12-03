@@ -12,7 +12,7 @@ import { Label } from "@workspace/ui/components/ui/label"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Download, ScanText } from "@workspace/ui/icons"
 
-import { SourcePanel } from "./source-panel"
+import { OcrImageSource } from "@workspace/ui/components/tool/ocr-image-source"
 import { OcrLanguagePicker } from "@workspace/ui/components/tool/ocr-language-picker"
 import {
   defaultLanguage,
@@ -100,7 +100,7 @@ export default function Client({
 
   return (
     <div className="grid items-stretch gap-4 lg:grid-cols-2">
-      <SourcePanel image={image} messages={m} onImage={changeImage}>
+      <OcrImageSource image={image} messages={m} onImage={changeImage}>
         <div className="flex flex-wrap items-end gap-3">
           <OcrLanguagePicker
             lang={lang}
@@ -147,7 +147,7 @@ export default function Client({
             aria-label={m.recognizing}
           />
         ) : null}
-      </SourcePanel>
+      </OcrImageSource>
       <ToolPanelCard className="min-w-0">
         <CardHeader>
           <CardTitle>

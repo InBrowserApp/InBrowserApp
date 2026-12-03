@@ -1574,6 +1574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Imej ke Excel",
+    slug: "image-to-excel-converter",
+  },
+  {
+    category: "image",
     name: "Penukar imej ke ICO",
     slug: "image-to-ico",
   },

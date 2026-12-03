@@ -1574,6 +1574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "המרת תמונה ל־Excel",
+    slug: "image-to-excel-converter",
+  },
+  {
+    category: "image",
     name: "ממיר תמונה ל-ICO",
     slug: "image-to-ico",
   },

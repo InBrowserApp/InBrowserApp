@@ -6,9 +6,25 @@ import {
   ToolPanelCard,
   ToolPanelCardContent,
 } from "@workspace/ui/components/tool/tool-panel-card"
-import { ImageUp } from "@workspace/ui/icons"
+import {
+  Dialog,
+  DialogContent,
+  DialogHeader,
+  DialogTitle,
+  DialogTrigger,
+} from "@workspace/ui/components/ui/dialog"
+import { ImageUp, Maximize2 } from "@workspace/ui/icons"
 import { cn } from "@workspace/ui/lib/utils"
-import type { Messages } from "./messages"
+type Messages = {
+  image: string
+  chooseImage: string
+  changeImage: string
+  pasteImage: string
+  dropHint: string
+  preview: string
+  invalidImage: string
+  pasteFallback: string
+}
 
 const imageTypes = ["image/png", "image/jpeg", "image/webp"]
 
@@ -19,15 +35,19 @@ function isSupportedImage(file: File) {
   )
 }
 
-export function SourcePanel({
+export function OcrImageSource({
   image,
   messages: m,
   onImage,
+  example,
+  previewCloseLabel,
   children,
 }: {
   image: File | null
   messages: Messages
   onImage: (file: File) => void
+  example?: { label: string; onClick: () => void; disabled: boolean }
+  previewCloseLabel?: string
   children: React.ReactNode
 }) {
   const picker = useRef<HTMLInputElement>(null)
@@ -55,6 +75,7 @@ export function SourcePanel({
     if (!image) return
     const url = URL.createObjectURL(image)
     setPreview({ image, url })
+    setError(null)
     return () => URL.revokeObjectURL(url)
   }, [image])
 
@@ -131,11 +152,46 @@ export function SourcePanel({
           {image ? (
             <>
               {preview?.image === image ? (
-                <img
-                  src={preview.url}
-                  alt={m.preview}
-                  className="max-h-64 max-w-full rounded-md object-contain"
-                />
+                previewCloseLabel ? (
+                  <Dialog>
+                    <DialogTrigger asChild>
+                      <button
+                        type="button"
+                        aria-label={m.preview}
+                        className="relative max-w-full rounded-md focus-visible:outline-2 focus-visible:outline-ring"
+                      >
+                        <img
+                          src={preview.url}
+                          alt=""
+                          className="max-h-72 max-w-full rounded-md object-contain"
+                        />
+                        <span className="absolute end-2 bottom-2 grid size-8 place-items-center rounded-md border bg-background shadow-sm">
+                          <Maximize2 className="size-4" aria-hidden="true" />
+                        </span>
+                      </button>
+                    </DialogTrigger>
+                    <DialogContent
+                      closeLabel={previewCloseLabel}
+                      aria-describedby={undefined}
+                      className="max-h-[95dvh] w-[95vw] max-w-5xl overflow-auto sm:max-w-5xl"
+                    >
+                      <DialogHeader>
+                        <DialogTitle>{m.preview}</DialogTitle>
+                      </DialogHeader>
+                      <img
+                        src={preview.url}
+                        alt={m.preview}
+                        className="mx-auto max-h-[76dvh] max-w-full object-contain"
+                      />
+                    </DialogContent>
+                  </Dialog>
+                ) : (
+                  <img
+                    src={preview.url}
+                    alt={m.preview}
+                    className="max-h-64 max-w-full rounded-md object-contain"
+                  />
+                )
               ) : null}
               <p dir="auto" className="max-w-full text-sm break-all">
                 {image.name}
@@ -169,6 +225,17 @@ export function SourcePanel({
             </Button>
           </div>
         </div>
+        {!image && example && (
+          <Button
+            type="button"
+            variant="ghost"
+            className="self-center"
+            disabled={example.disabled}
+            onClick={example.onClick}
+          >
+            {example.label}
+          </Button>
+        )}
         {error ? (
           <p role="status" className="text-sm text-muted-foreground">
             {m[error]}
