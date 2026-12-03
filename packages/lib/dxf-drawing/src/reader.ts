@@ -117,23 +117,45 @@ export async function readCuttingGeometry(file: File) {
     const dxf = await new DxfFetcher(url, encoding).Fetch()
     let omitted = false
     const visited = new Set<string>()
+    const hiddenLayers = new Set(
+      Object.entries(dxf.tables?.layer?.layers ?? {})
+        .filter(([, layer]) => layer.visible === false || layer.frozen)
+        .map(([name]) => name)
+    )
     type Entity = (typeof dxf.entities)[number]
 
-    function keepOutlines(entities: Entity[]): Entity[] {
+    function keepOutlines(entities: Entity[], inBlock = false): Entity[] {
       return entities.filter((entity) => {
-        if (entity.inPaperSpace) return false
-        if (!cutEntities.has(entity.type)) {
+        if (entity.inPaperSpace || entity.hidden) return false
+        // Layer 0 inside a block inherits the layer of its INSERT.
+        if (
+          entity.layer &&
+          !(inBlock && entity.layer === "0") &&
+          hiddenLayers.has(entity.layer)
+        )
+          return false
+        const elevation = entity.vertices?.[0]?.z ?? 0
+        const nonPlanar =
+          entity.vertices?.some(({ z }) => (z ?? 0) !== elevation) ||
+          entity.extrusionDirection?.x ||
+          entity.extrusionDirection?.y
+        if (!cutEntities.has(entity.type) || nonPlanar) {
           omitted = true
           return false
         }
-        if (
-          entity.type === "INSERT" &&
-          entity.name &&
-          !visited.has(entity.name)
-        ) {
-          visited.add(entity.name)
-          const block = dxf.blocks?.[entity.name]
-          if (block?.entities) block.entities = keepOutlines(block.entities)
+        if (entity.type === "INSERT") {
+          const name = entity.name
+          const blocks = dxf.blocks
+          if (!name || !blocks || !Object.hasOwn(blocks, name)) {
+            omitted = true
+            return false
+          }
+          if (!visited.has(name)) {
+            visited.add(name)
+            const block = blocks[name]
+            if (block?.entities)
+              block.entities = keepOutlines(block.entities, true)
+          }
         }
         return true
       })

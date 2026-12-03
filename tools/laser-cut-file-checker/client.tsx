@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from "react"
+import { useEffect, useMemo, useRef, useState } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Spinner } from "@workspace/ui/components/ui/spinner"
@@ -25,6 +25,11 @@ export default function Client({
   const [maxWidth, setMaxWidth] = useState("")
   const [maxHeight, setMaxHeight] = useState("")
   const revision = useRef(0)
+  const result = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    if (opened && document.activeElement === document.body)
+      result.current?.focus()
+  }, [opened])
   const scale = unit === "mm" ? 1 : unit === "in" ? 25.4 : undefined
   const report = useMemo(
     () => opened && inspectDrawing(opened.drawing, scale),
@@ -88,7 +93,11 @@ export default function Client({
         </p>
       )}
       {opened && report && (
-        <div className="grid min-w-0 gap-3 md:grid-cols-[minmax(0,1fr)_minmax(15rem,32%)]">
+        <div
+          ref={result}
+          tabIndex={-1}
+          className="grid min-w-0 gap-3 md:grid-cols-[minmax(0,1fr)_minmax(15rem,32%)]"
+        >
           <CuttingPreview report={report} label={m.preview} />
           <div className="flex min-w-0 flex-col rounded-xl border bg-card">
             <dl className="grid grid-cols-2">
@@ -168,7 +177,7 @@ export default function Client({
                 </summary>
                 <div className="mt-3 grid grid-cols-2 gap-2">
                   <label className="grid gap-1 text-xs">
-                    {m.maxWidth}
+                    {m.maxWidth} ({measure})
                     <Input
                       type="number"
                       min="0"
@@ -178,7 +187,7 @@ export default function Client({
                     />
                   </label>
                   <label className="grid gap-1 text-xs">
-                    {m.maxHeight}
+                    {m.maxHeight} ({measure})
                     <Input
                       type="number"
                       min="0"
@@ -188,15 +197,15 @@ export default function Client({
                     />
                   </label>
                 </div>
-                <p className="mt-2 text-xs text-muted-foreground">
-                  <bdi>{measure}</bdi>
-                </p>
-                {overSize && (
-                  <p className="mt-2 text-sm text-destructive" role="status">
-                    {m.overSize}
-                  </p>
-                )}
               </details>
+            )}
+            {overSize && (
+              <p
+                className="border-t p-3 text-sm text-destructive"
+                role="status"
+              >
+                {m.overSize}
+              </p>
             )}
             {(opened.drawing.omitted ||
               report.width === 0 ||

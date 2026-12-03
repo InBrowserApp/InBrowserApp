@@ -1,7 +1,8 @@
+import { memo } from "react"
 import type { Vertex } from "@workspace/svg-drawing/viewport"
 import type { inspectDrawing } from "./inspect"
 
-export function CuttingPreview({
+export const CuttingPreview = memo(function CuttingPreview({
   report,
   label,
 }: {
@@ -62,4 +63,4 @@ export function CuttingPreview({
       </svg>
     </div>
   )
-}
+})

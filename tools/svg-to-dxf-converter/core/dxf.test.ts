@@ -57,6 +57,12 @@ test("applies viewport alignment, origin, and group transforms", () => {
   ).toBeCloseTo(50)
 })
 
+test("interprets the SVG quarter-millimeter unit in shape dimensions", () => {
+  const { bounds } = readDrawing(svg('<rect width="80q" height="40q"/>'))!
+  expect(bounds.maxX - bounds.minX).toBeCloseTo(20)
+  expect(bounds.maxY - bounds.minY).toBeCloseTo(10)
+})
+
 test("keeps basic shape and contour semantics while approximating curves", () => {
   const drawing = readDrawing(
     svg(`

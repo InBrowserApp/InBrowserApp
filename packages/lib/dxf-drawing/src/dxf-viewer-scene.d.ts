@@ -46,11 +46,24 @@ declare module "dxf-viewer/src/SceneReader.js" {
 }
 
 declare module "dxf-viewer/src/DxfFetcher.js" {
-  export type Entity = { type: string; name?: string; inPaperSpace?: boolean }
+  export type Entity = {
+    type: string
+    name?: string
+    layer?: string
+    hidden?: boolean
+    inPaperSpace?: boolean
+    vertices?: { z?: number }[]
+    extrusionDirection?: { x?: number; y?: number }
+  }
   export type DxfDocument = {
     header?: Record<string, unknown>
     entities: Entity[]
     blocks?: Record<string, { entities?: Entity[] }>
+    tables?: {
+      layer?: {
+        layers?: Record<string, { visible?: boolean; frozen?: boolean }>
+      }
+    }
   }
 
   export class DxfFetcher {
