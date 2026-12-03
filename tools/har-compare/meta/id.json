@@ -1,0 +1,4 @@
+{
+  "name": "Bandingkan File HAR",
+  "description": "Bandingkan dua file HAR untuk menemukan permintaan jaringan baru atau hilang, respons yang melambat, serta perubahan ukuran transfer atau status HTTP. Berjalan di browser Anda."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "So sánh tệp HAR",
+  "description": "So sánh hai tệp HAR để tìm yêu cầu mạng mới hoặc biến mất, phản hồi chậm hơn và thay đổi về dung lượng truyền hoặc trạng thái HTTP. Chạy trong trình duyệt của bạn."
+}

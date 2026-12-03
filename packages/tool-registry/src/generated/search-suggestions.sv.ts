@@ -1429,6 +1429,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "Jämför HAR-filer",
+    slug: "har-compare",
+  },
+  {
+    category: "network",
     name: "Rensa HAR-filer",
     slug: "har-sanitizer",
   },

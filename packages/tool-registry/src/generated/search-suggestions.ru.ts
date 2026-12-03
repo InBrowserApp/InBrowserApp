@@ -1429,6 +1429,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "Сравнение файлов HAR",
+    slug: "har-compare",
+  },
+  {
+    category: "network",
     name: "Очистка файлов HAR",
     slug: "har-sanitizer",
   },

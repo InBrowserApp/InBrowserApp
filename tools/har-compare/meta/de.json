@@ -1,0 +1,4 @@
+{
+  "name": "HAR-Dateien vergleichen",
+  "description": "Vergleiche zwei HAR-Dateien direkt im Browser. Finde neue und fehlende Netzwerkanfragen, langsamere Antworten sowie Änderungen der Übertragungsgröße und des HTTP-Status."
+}

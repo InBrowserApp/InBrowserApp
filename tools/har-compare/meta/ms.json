@@ -1,0 +1,4 @@
+{
+  "name": "Bandingkan Fail HAR",
+  "description": "Bandingkan dua fail HAR untuk mencari permintaan rangkaian baharu atau yang tiada, respons yang lebih perlahan, serta perubahan saiz pindahan atau status HTTP. Berjalan dalam pelayar anda."
+}

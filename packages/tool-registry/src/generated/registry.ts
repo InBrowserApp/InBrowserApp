@@ -37529,6 +37529,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["har-sanitizer", "http-status-code-lookup"],
   },
   {
+    slug: "har-compare",
+    category: "network",
+    icon: "file-diff",
+    tags: ["har", "compare", "diff", "network", "requests", "performance"],
+    locales: {
+      ar: {
+        name: "مقارنة ملفات HAR",
+        description:
+          "قارن ملفين بصيغة HAR لاكتشاف طلبات الشبكة الجديدة والمفقودة والاستجابات الأبطأ والتغيّرات في حجم النقل أو حالة HTTP. تتم المقارنة في متصفحك.",
+      },
+      de: {
+        name: "HAR-Dateien vergleichen",
+        description:
+          "Vergleiche zwei HAR-Dateien direkt im Browser. Finde neue und fehlende Netzwerkanfragen, langsamere Antworten sowie Änderungen der Übertragungsgröße und des HTTP-Status.",
+      },
+      en: {
+        name: "Compare HAR Files",
+        description:
+          "Compare two HAR files to find new and missing network requests, slower responses, and changes in transfer size or HTTP status. Runs in your browser.",
+      },
+      es: {
+        name: "Comparar archivos HAR",
+        description:
+          "Compara dos archivos HAR en tu navegador para detectar solicitudes de red nuevas o ausentes, respuestas más lentas y cambios en el tamaño transferido o el estado HTTP.",
+      },
+      fr: {
+        name: "Comparer des fichiers HAR",
+        description:
+          "Comparez deux fichiers HAR dans votre navigateur pour repérer les requêtes réseau ajoutées ou manquantes, les réponses plus lentes et les variations de taille transférée ou de statut HTTP.",
+      },
+      he: {
+        name: "השוואת קובצי HAR",
+        description:
+          "השוו שני קובצי HAR כדי לזהות בקשות רשת חדשות וחסרות, תגובות איטיות יותר ושינויים בנפח ההעברה או בקוד מצב HTTP. ההשוואה מתבצעת בדפדפן.",
+      },
+      hi: {
+        name: "HAR फ़ाइलों की तुलना",
+        description:
+          "दो HAR फ़ाइलों की तुलना करके नए और गायब नेटवर्क अनुरोध, धीमी प्रतिक्रियाएँ और ट्रांसफ़र आकार या HTTP स्थिति में बदलाव देखें। यह टूल आपके ब्राउज़र में चलता है।",
+      },
+      id: {
+        name: "Bandingkan File HAR",
+        description:
+          "Bandingkan dua file HAR untuk menemukan permintaan jaringan baru atau hilang, respons yang melambat, serta perubahan ukuran transfer atau status HTTP. Berjalan di browser Anda.",
+      },
+      it: {
+        name: "Confrontare file HAR",
+        description:
+          "Confronta due file HAR nel browser per trovare richieste di rete nuove o mancanti, risposte più lente e variazioni nelle dimensioni trasferite o nello stato HTTP.",
+      },
+      ja: {
+        name: "HARファイル比較",
+        description:
+          "2つのHARファイルを比較し、追加・削除されたネットワークリクエスト、応答時間の増加、転送サイズやHTTPステータスの変化を確認します。処理はブラウザー内で行われます。",
+      },
+      ko: {
+        name: "HAR 파일 비교",
+        description:
+          "두 HAR 파일을 비교하여 추가되거나 누락된 네트워크 요청, 느려진 응답, 전송 크기와 HTTP 상태의 변화를 확인합니다. 브라우저에서 처리합니다.",
+      },
+      ms: {
+        name: "Bandingkan Fail HAR",
+        description:
+          "Bandingkan dua fail HAR untuk mencari permintaan rangkaian baharu atau yang tiada, respons yang lebih perlahan, serta perubahan saiz pindahan atau status HTTP. Berjalan dalam pelayar anda.",
+      },
+      nl: {
+        name: "HAR-bestanden vergelijken",
+        description:
+          "Vergelijk twee HAR-bestanden in je browser en vind nieuwe of ontbrekende netwerkverzoeken, tragere reacties en wijzigingen in de overdrachtsgrootte of HTTP-status.",
+      },
+      no: {
+        name: "Sammenlign HAR-filer",
+        description:
+          "Sammenlign to HAR-filer for å finne nye og bortfalte nettverksforespørsler, tregere svar og endringer i overført datamengde eller HTTP-status. Alt skjer i nettleseren.",
+      },
+      pl: {
+        name: "Porównaj pliki HAR",
+        description:
+          "Porównaj dwa pliki HAR i znajdź nowe i brakujące żądania sieciowe, wolniejsze odpowiedzi oraz zmiany rozmiaru transferu lub statusu HTTP. Wszystko odbywa się w przeglądarce.",
+      },
+      pt: {
+        name: "Comparar arquivos HAR",
+        description:
+          "Compare dois arquivos HAR no navegador para encontrar requisições de rede novas ou ausentes, respostas mais lentas e mudanças no tamanho transferido ou no status HTTP.",
+      },
+      ru: {
+        name: "Сравнение файлов HAR",
+        description:
+          "Сравните два файла HAR, чтобы найти новые и исчезнувшие сетевые запросы, более медленные ответы и изменения объёма передачи или статуса HTTP. Всё работает в браузере.",
+      },
+      sv: {
+        name: "Jämför HAR-filer",
+        description:
+          "Jämför två HAR-filer i webbläsaren för att hitta nya eller saknade nätverksbegäranden, långsammare svar och ändringar i överförd storlek eller HTTP-status.",
+      },
+      th: {
+        name: "เปรียบเทียบไฟล์ HAR",
+        description:
+          "เปรียบเทียบไฟล์ HAR สองไฟล์เพื่อหาคำขอเครือข่ายที่เพิ่มขึ้นหรือหายไป การตอบกลับที่ช้าลง และการเปลี่ยนแปลงของขนาดข้อมูลที่ถ่ายโอนหรือสถานะ HTTP ประมวลผลในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "HAR Dosyalarını Karşılaştır",
+        description:
+          "İki HAR dosyasını karşılaştırarak eklenen ve kaldırılan ağ isteklerini, yavaşlayan yanıtları ve aktarım boyutu ya da HTTP durumu değişikliklerini bulun. Tarayıcınızda çalışır.",
+      },
+      vi: {
+        name: "So sánh tệp HAR",
+        description:
+          "So sánh hai tệp HAR để tìm yêu cầu mạng mới hoặc biến mất, phản hồi chậm hơn và thay đổi về dung lượng truyền hoặc trạng thái HTTP. Chạy trong trình duyệt của bạn.",
+      },
+      "zh-CN": {
+        name: "HAR 文件对比",
+        description:
+          "对比两个 HAR 文件，查找新增或缺失的网络请求、变慢的响应，以及传输大小或 HTTP 状态的变化。所有处理均在浏览器中完成。",
+      },
+      "zh-TW": {
+        name: "HAR 檔案比較",
+        description:
+          "比較兩個 HAR 檔案，找出新增或缺少的網路要求、變慢的回應，以及傳輸大小或 HTTP 狀態的變化。所有處理都在瀏覽器中完成。",
+      },
+    },
+    relatedGroups: ["http-inspection"],
+    relatedTools: ["har-analyzer", "har-sanitizer"],
+  },
+  {
     slug: "har-sanitizer",
     category: "network",
     icon: "lock",
@@ -138243,6 +138368,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["http-inspection"],
     relatedTools: ["har-sanitizer", "http-status-code-lookup"],
+  },
+  "har-compare": {
+    slug: "har-compare",
+    category: "network",
+    icon: "file-diff",
+    tags: ["har", "compare", "diff", "network", "requests", "performance"],
+    locales: {
+      ar: {
+        name: "مقارنة ملفات HAR",
+        description:
+          "قارن ملفين بصيغة HAR لاكتشاف طلبات الشبكة الجديدة والمفقودة والاستجابات الأبطأ والتغيّرات في حجم النقل أو حالة HTTP. تتم المقارنة في متصفحك.",
+      },
+      de: {
+        name: "HAR-Dateien vergleichen",
+        description:
+          "Vergleiche zwei HAR-Dateien direkt im Browser. Finde neue und fehlende Netzwerkanfragen, langsamere Antworten sowie Änderungen der Übertragungsgröße und des HTTP-Status.",
+      },
+      en: {
+        name: "Compare HAR Files",
+        description:
+          "Compare two HAR files to find new and missing network requests, slower responses, and changes in transfer size or HTTP status. Runs in your browser.",
+      },
+      es: {
+        name: "Comparar archivos HAR",
+        description:
+          "Compara dos archivos HAR en tu navegador para detectar solicitudes de red nuevas o ausentes, respuestas más lentas y cambios en el tamaño transferido o el estado HTTP.",
+      },
+      fr: {
+        name: "Comparer des fichiers HAR",
+        description:
+          "Comparez deux fichiers HAR dans votre navigateur pour repérer les requêtes réseau ajoutées ou manquantes, les réponses plus lentes et les variations de taille transférée ou de statut HTTP.",
+      },
+      he: {
+        name: "השוואת קובצי HAR",
+        description:
+          "השוו שני קובצי HAR כדי לזהות בקשות רשת חדשות וחסרות, תגובות איטיות יותר ושינויים בנפח ההעברה או בקוד מצב HTTP. ההשוואה מתבצעת בדפדפן.",
+      },
+      hi: {
+        name: "HAR फ़ाइलों की तुलना",
+        description:
+          "दो HAR फ़ाइलों की तुलना करके नए और गायब नेटवर्क अनुरोध, धीमी प्रतिक्रियाएँ और ट्रांसफ़र आकार या HTTP स्थिति में बदलाव देखें। यह टूल आपके ब्राउज़र में चलता है।",
+      },
+      id: {
+        name: "Bandingkan File HAR",
+        description:
+          "Bandingkan dua file HAR untuk menemukan permintaan jaringan baru atau hilang, respons yang melambat, serta perubahan ukuran transfer atau status HTTP. Berjalan di browser Anda.",
+      },
+      it: {
+        name: "Confrontare file HAR",
+        description:
+          "Confronta due file HAR nel browser per trovare richieste di rete nuove o mancanti, risposte più lente e variazioni nelle dimensioni trasferite o nello stato HTTP.",
+      },
+      ja: {
+        name: "HARファイル比較",
+        description:
+          "2つのHARファイルを比較し、追加・削除されたネットワークリクエスト、応答時間の増加、転送サイズやHTTPステータスの変化を確認します。処理はブラウザー内で行われます。",
+      },
+      ko: {
+        name: "HAR 파일 비교",
+        description:
+          "두 HAR 파일을 비교하여 추가되거나 누락된 네트워크 요청, 느려진 응답, 전송 크기와 HTTP 상태의 변화를 확인합니다. 브라우저에서 처리합니다.",
+      },
+      ms: {
+        name: "Bandingkan Fail HAR",
+        description:
+          "Bandingkan dua fail HAR untuk mencari permintaan rangkaian baharu atau yang tiada, respons yang lebih perlahan, serta perubahan saiz pindahan atau status HTTP. Berjalan dalam pelayar anda.",
+      },
+      nl: {
+        name: "HAR-bestanden vergelijken",
+        description:
+          "Vergelijk twee HAR-bestanden in je browser en vind nieuwe of ontbrekende netwerkverzoeken, tragere reacties en wijzigingen in de overdrachtsgrootte of HTTP-status.",
+      },
+      no: {
+        name: "Sammenlign HAR-filer",
+        description:
+          "Sammenlign to HAR-filer for å finne nye og bortfalte nettverksforespørsler, tregere svar og endringer i overført datamengde eller HTTP-status. Alt skjer i nettleseren.",
+      },
+      pl: {
+        name: "Porównaj pliki HAR",
+        description:
+          "Porównaj dwa pliki HAR i znajdź nowe i brakujące żądania sieciowe, wolniejsze odpowiedzi oraz zmiany rozmiaru transferu lub statusu HTTP. Wszystko odbywa się w przeglądarce.",
+      },
+      pt: {
+        name: "Comparar arquivos HAR",
+        description:
+          "Compare dois arquivos HAR no navegador para encontrar requisições de rede novas ou ausentes, respostas mais lentas e mudanças no tamanho transferido ou no status HTTP.",
+      },
+      ru: {
+        name: "Сравнение файлов HAR",
+        description:
+          "Сравните два файла HAR, чтобы найти новые и исчезнувшие сетевые запросы, более медленные ответы и изменения объёма передачи или статуса HTTP. Всё работает в браузере.",
+      },
+      sv: {
+        name: "Jämför HAR-filer",
+        description:
+          "Jämför två HAR-filer i webbläsaren för att hitta nya eller saknade nätverksbegäranden, långsammare svar och ändringar i överförd storlek eller HTTP-status.",
+      },
+      th: {
+        name: "เปรียบเทียบไฟล์ HAR",
+        description:
+          "เปรียบเทียบไฟล์ HAR สองไฟล์เพื่อหาคำขอเครือข่ายที่เพิ่มขึ้นหรือหายไป การตอบกลับที่ช้าลง และการเปลี่ยนแปลงของขนาดข้อมูลที่ถ่ายโอนหรือสถานะ HTTP ประมวลผลในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "HAR Dosyalarını Karşılaştır",
+        description:
+          "İki HAR dosyasını karşılaştırarak eklenen ve kaldırılan ağ isteklerini, yavaşlayan yanıtları ve aktarım boyutu ya da HTTP durumu değişikliklerini bulun. Tarayıcınızda çalışır.",
+      },
+      vi: {
+        name: "So sánh tệp HAR",
+        description:
+          "So sánh hai tệp HAR để tìm yêu cầu mạng mới hoặc biến mất, phản hồi chậm hơn và thay đổi về dung lượng truyền hoặc trạng thái HTTP. Chạy trong trình duyệt của bạn.",
+      },
+      "zh-CN": {
+        name: "HAR 文件对比",
+        description:
+          "对比两个 HAR 文件，查找新增或缺失的网络请求、变慢的响应，以及传输大小或 HTTP 状态的变化。所有处理均在浏览器中完成。",
+      },
+      "zh-TW": {
+        name: "HAR 檔案比較",
+        description:
+          "比較兩個 HAR 檔案，找出新增或缺少的網路要求、變慢的回應，以及傳輸大小或 HTTP 狀態的變化。所有處理都在瀏覽器中完成。",
+      },
+    },
+    relatedGroups: ["http-inspection"],
+    relatedTools: ["har-analyzer", "har-sanitizer"],
   },
   "har-sanitizer": {
     slug: "har-sanitizer",
