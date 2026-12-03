@@ -1,0 +1,4 @@
+{
+  "name": "Penampil Android App Bundle",
+  "description": "Buka Android App Bundle (.aab) di browser. Periksa nama paket, kode versi, persyaratan SDK, modul, dan ABI native sebelum rilis di Google Play."
+}

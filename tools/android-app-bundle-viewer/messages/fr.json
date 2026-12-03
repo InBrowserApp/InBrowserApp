@@ -1,0 +1,33 @@
+{
+  "open": "Ouvrir un App Bundle",
+  "replace": "Remplacer le fichier",
+  "clear": "Fermer le fichier",
+  "reader": "Visionneuse d’Android App Bundle",
+  "privacy": "Le bundle reste dans ton navigateur.",
+  "focus": "Résultats sans distraction",
+  "exitFocus": "Quitter le mode sans distraction",
+  "releaseFile": "Relâche pour ouvrir le fichier",
+  "drop": "Dépose un Android App Bundle (.aab)",
+  "example": "Essayer un bundle d’exemple",
+  "loading": "Lecture de l’App Bundle…",
+  "invalid": "Impossible de lire cet App Bundle. Choisis un fichier .aab dont le module de base est lisible.",
+  "summary": "Manifeste de base",
+  "packageName": "Nom du package",
+  "versionName": "Nom de version",
+  "versionCode": "Code de version",
+  "minSdk": "SDK minimal",
+  "targetSdk": "SDK cible",
+  "modules": "Modules du bundle",
+  "module": "Module",
+  "abis": "ABI natives",
+  "noAbis": "Aucune bibliothèque native",
+  "unspecified": "Non spécifié",
+  "guide": {
+    "bundleTitle": "Comment examiner un Android App Bundle",
+    "bundle": "Ouvre un fichier .aab exporté par Android Studio ou ton processus de compilation. La visionneuse lit le fichier AndroidManifest.xml compilé du module de base et répertorie les modules du bundle. Un app bundle est le format de publication utilisé par Google Play pour générer des APK adaptés à chaque appareil. Pour les bundles contenant uniquement des assets, utilise bundletool pour examiner les manifestes de chaque pack d’assets. Utilise la Visionneuse de manifeste APK si tu disposes d’un fichier .apk.",
+    "versionTitle": "Quels package et version vérifier ?",
+    "version": "Compare le nom du package à l’ID d’application dans Play Console. Le nom de version est le libellé de la publication, tandis que le code de version est le numéro utilisé par Android pour ordonner les mises à jour. Vérifie que les valeurs des SDK minimal et cible répondent aux exigences de ta publication. Une valeur commençant par @ est une référence à une ressource dans le manifeste.",
+    "abiTitle": "Que montrent les ABI natives ?",
+    "abi": "La liste des modules indique les architectures à partir des bibliothèques natives incluses, comme arm64-v8a ou x86_64. Un module sans bibliothèque native peut tout de même contenir du code Kotlin ou Java, des assets ou des ressources. Google Play sélectionne les APK pour un appareil selon la configuration du bundle."
+  }
+}

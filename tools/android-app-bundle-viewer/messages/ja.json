@@ -1,0 +1,33 @@
+{
+  "open": "App Bundle を開く",
+  "replace": "ファイルを差し替える",
+  "clear": "ファイルを閉じる",
+  "reader": "Android App Bundle ビューアー",
+  "privacy": "バンドルはブラウザー内で処理されます。",
+  "focus": "結果の集中モード",
+  "exitFocus": "集中モードを終了",
+  "releaseFile": "ドロップしてファイルを開く",
+  "drop": "Android App Bundle（.aab）をドロップ",
+  "example": "サンプルバンドルを試す",
+  "loading": "App Bundle を読み込み中…",
+  "invalid": "この App Bundle を読み込めませんでした。読み取り可能なベースモジュールを含む .aab ファイルを選んでください。",
+  "summary": "ベースマニフェスト",
+  "packageName": "パッケージ名",
+  "versionName": "バージョン名",
+  "versionCode": "バージョンコード",
+  "minSdk": "最小 SDK",
+  "targetSdk": "ターゲット SDK",
+  "modules": "バンドルのモジュール",
+  "module": "モジュール",
+  "abis": "ネイティブ ABI",
+  "noAbis": "ネイティブライブラリなし",
+  "unspecified": "指定なし",
+  "guide": {
+    "bundleTitle": "Android App Bundle を確認するには",
+    "bundle": "Android Studio またはビルドパイプラインから出力した .aab ファイルを開きます。ビューアーはベースモジュールのコンパイル済み AndroidManifest.xml を読み取り、バンドル内のモジュールを一覧表示します。App Bundle は、Google Play がデバイスに合わせた APK を生成するための公開形式です。アセットのみのバンドルでは、bundletool を使って各アセットパックのマニフェストを確認してください。.apk ファイルの場合は APK マニフェストビューアーを使用してください。",
+    "versionTitle": "確認すべきパッケージとバージョンは？",
+    "version": "パッケージ名を Play Console のアプリケーション ID と比較します。バージョン名はリリースの表示名で、バージョンコードは Android が更新の順序を決めるための数値です。最小 SDK とターゲット SDK の値をリリース要件と照らし合わせてください。@ で始まる値はマニフェスト内のリソース参照です。",
+    "abiTitle": "ネイティブ ABI から何がわかりますか？",
+    "abi": "モジュール一覧には、バンドル内のネイティブライブラリから判別した arm64-v8a や x86_64 などのアーキテクチャが表示されます。ネイティブライブラリがないモジュールにも、Kotlin や Java のコード、アセット、リソースが含まれる場合があります。Google Play はバンドルの設定に基づいてデバイス用の APK を選択します。"
+  }
+}

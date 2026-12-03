@@ -1750,6 +1750,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "android-app-bundle-viewer",
+    language: "ar",
+  },
+  {
+    slug: "android-app-bundle-viewer",
+    language: "de",
+  },
+  {
+    slug: "android-app-bundle-viewer",
+    language: "en",
+  },
+  {
+    slug: "android-app-bundle-viewer",
+    language: "es",
+  },
+  {
+    slug: "android-app-bundle-viewer",
+    language: "fr",
+  },
+  {
+    slug: "android-app-bundle-viewer",
+    language: "he",
+  },
+  {
+    slug: "android-app-bundle-viewer",
+    language: "hi",
+  },
+  {
+    slug: "android-app-bundle-viewer",
+    language: "id",
+  },
+  {
+    slug: "android-app-bundle-viewer",
+    language: "it",
+  },
+  {
+    slug: "android-app-bundle-viewer",
+    language: "ja",
+  },
+  {
+    slug: "android-app-bundle-viewer",
+    language: "ko",
+  },
+  {
+    slug: "android-app-bundle-viewer",
+    language: "ms",
+  },
+  {
+    slug: "android-app-bundle-viewer",
+    language: "nl",
+  },
+  {
+    slug: "android-app-bundle-viewer",
+    language: "no",
+  },
+  {
+    slug: "android-app-bundle-viewer",
+    language: "pl",
+  },
+  {
+    slug: "android-app-bundle-viewer",
+    language: "pt",
+  },
+  {
+    slug: "android-app-bundle-viewer",
+    language: "ru",
+  },
+  {
+    slug: "android-app-bundle-viewer",
+    language: "sv",
+  },
+  {
+    slug: "android-app-bundle-viewer",
+    language: "th",
+  },
+  {
+    slug: "android-app-bundle-viewer",
+    language: "tr",
+  },
+  {
+    slug: "android-app-bundle-viewer",
+    language: "vi",
+  },
+  {
+    slug: "android-app-bundle-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "android-app-bundle-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "android-r8-retrace",
     language: "ar",
   },

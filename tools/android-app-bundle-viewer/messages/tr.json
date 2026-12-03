@@ -1,0 +1,33 @@
+{
+  "open": "App Bundle aç",
+  "replace": "Dosyayı değiştir",
+  "clear": "Dosyayı kapat",
+  "reader": "Android App Bundle Görüntüleyici",
+  "privacy": "Paket tarayıcınızda kalır.",
+  "focus": "Sonuçları odak modunda göster",
+  "exitFocus": "Odak modundan çık",
+  "releaseFile": "Dosyayı açmak için bırakın",
+  "drop": "Bir Android App Bundle (.aab) bırakın",
+  "example": "Örnek bir paket deneyin",
+  "loading": "App Bundle okunuyor…",
+  "invalid": "Bu App Bundle okunamadı. Okunabilir bir temel modül içeren .aab dosyası seçin.",
+  "summary": "Temel manifest",
+  "packageName": "Paket adı",
+  "versionName": "Sürüm adı",
+  "versionCode": "Sürüm kodu",
+  "minSdk": "Minimum SDK",
+  "targetSdk": "Hedef SDK",
+  "modules": "Paket modülleri",
+  "module": "Modül",
+  "abis": "Yerel ABI’ler",
+  "noAbis": "Yerel kitaplık yok",
+  "unspecified": "Belirtilmemiş",
+  "guide": {
+    "bundleTitle": "Android App Bundle nasıl incelenir?",
+    "bundle": "Android Studio’dan veya derleme hattınızdan dışa aktarılan bir .aab dosyası açın. Görüntüleyici, temel modüldeki derlenmiş AndroidManifest.xml dosyasını okur ve paketteki modülleri listeler. App Bundle, Google Play’in cihaza özel APK’lar oluşturmak için kullandığı yayın biçimidir. Yalnızca varlık içeren paketlerde her bir varlık paketinin manifestini incelemek için bundletool kullanın. Bir .apk dosyanız varsa APK Manifest Görüntüleyici aracını kullanın.",
+    "versionTitle": "Hangi paket ve sürümü kontrol etmeliyim?",
+    "version": "Paket adını Play Console’daki uygulama kimliğiyle karşılaştırın. Sürüm adı, sürümün etiketidir; sürüm kodu ise Android’in güncellemeleri sıralamak için kullandığı sayıdır. Minimum ve hedef SDK değerlerini sürüm gereksinimlerinizle karşılaştırın. @ ile başlayan bir değer, manifestteki bir kaynak başvurusudur.",
+    "abiTitle": "Yerel ABI’ler neyi gösterir?",
+    "abi": "Modül listesi, paketteki arm64-v8a veya x86_64 gibi yerel kitaplıklardan mimarileri belirler. Yerel kitaplık içermeyen bir modül yine de Kotlin veya Java kodu, varlıklar ya da kaynaklar içerebilir. Google Play, paketin yapılandırmasına göre bir cihaz için APK’ları seçer."
+  }
+}

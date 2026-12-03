@@ -1,0 +1,4 @@
+{
+  "name": "Przeglądarka Android App Bundle",
+  "description": "Otwórz Android App Bundle (.aab) w przeglądarce. Przed wydaniem w Google Play sprawdź nazwę pakietu, kod wersji, wymagania SDK, moduły i natywne ABI."
+}

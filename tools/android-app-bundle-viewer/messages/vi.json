@@ -1,0 +1,33 @@
+{
+  "open": "Mở App Bundle",
+  "replace": "Thay tệp",
+  "clear": "Đóng tệp",
+  "reader": "Trình xem Android App Bundle",
+  "privacy": "Gói ứng dụng luôn ở trong trình duyệt của bạn.",
+  "focus": "Tập trung vào kết quả",
+  "exitFocus": "Thoát chế độ tập trung",
+  "releaseFile": "Thả để mở tệp",
+  "drop": "Thả Android App Bundle (.aab) vào đây",
+  "example": "Thử gói mẫu",
+  "loading": "Đang đọc App Bundle…",
+  "invalid": "Không thể đọc App Bundle này. Hãy chọn tệp .aab có mô-đun cơ sở đọc được.",
+  "summary": "Tệp kê khai cơ sở",
+  "packageName": "Tên gói",
+  "versionName": "Tên phiên bản",
+  "versionCode": "Mã phiên bản",
+  "minSdk": "SDK tối thiểu",
+  "targetSdk": "SDK mục tiêu",
+  "modules": "Các mô-đun trong gói",
+  "module": "Mô-đun",
+  "abis": "ABI gốc",
+  "noAbis": "Không có thư viện gốc",
+  "unspecified": "Không chỉ định",
+  "guide": {
+    "bundleTitle": "Cách kiểm tra Android App Bundle",
+    "bundle": "Mở tệp .aab được xuất từ Android Studio hoặc quy trình dựng của bạn. Trình xem đọc AndroidManifest.xml đã biên dịch từ mô-đun cơ sở và liệt kê các mô-đun trong gói. App Bundle là định dạng phát hành mà Google Play dùng để tạo các APK phù hợp với từng thiết bị. Với các gói chỉ chứa tài sản, hãy dùng bundletool để kiểm tra tệp kê khai của từng gói tài sản. Nếu có tệp .apk, hãy dùng Trình xem tệp kê khai APK.",
+    "versionTitle": "Cần kiểm tra gói và phiên bản nào?",
+    "version": "So sánh tên gói với ID ứng dụng trong Play Console. Tên phiên bản là nhãn của bản phát hành, còn mã phiên bản là số Android dùng để xác định thứ tự các bản cập nhật. Đối chiếu giá trị SDK tối thiểu và SDK mục tiêu với yêu cầu phát hành. Giá trị bắt đầu bằng @ là tham chiếu tài nguyên trong tệp kê khai.",
+    "abiTitle": "Các ABI gốc cho biết điều gì?",
+    "abi": "Danh sách mô-đun xác định kiến trúc từ các thư viện gốc đi kèm, chẳng hạn arm64-v8a hoặc x86_64. Mô-đun không có thư viện gốc vẫn có thể chứa mã Kotlin hoặc Java, tài sản hay tài nguyên. Google Play chọn APK cho thiết bị dựa trên cấu hình của gói."
+  }
+}

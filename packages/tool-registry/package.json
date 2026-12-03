@@ -26,6 +26,7 @@
     "@tool/aes-encryptor": "workspace:*",
     "@tool/age-file-encryption": "workspace:*",
     "@tool/ai-image-upscaler": "workspace:*",
+    "@tool/android-app-bundle-viewer": "workspace:*",
     "@tool/android-r8-retrace": "workspace:*",
     "@tool/animated-avif-converter": "workspace:*",
     "@tool/animated-webp-maker": "workspace:*",

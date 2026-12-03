@@ -99,6 +99,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Visionneuse d’Android App Bundle",
+    slug: "android-app-bundle-viewer",
+  },
+  {
+    category: "developer",
     name: "R8 Retrace pour Android",
     slug: "android-r8-retrace",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem Android App Bundle",
+  "description": "Mở Android App Bundle (.aab) trong trình duyệt. Kiểm tra tên gói, mã phiên bản, yêu cầu SDK, mô-đun và ABI gốc trước khi phát hành trên Google Play."
+}

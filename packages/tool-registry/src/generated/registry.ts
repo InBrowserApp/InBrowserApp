@@ -2538,6 +2538,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-resizer", "image-comparator"],
   },
   {
+    slug: "android-app-bundle-viewer",
+    category: "developer",
+    icon: "box",
+    tags: [
+      "android",
+      "aab",
+      "android app bundle",
+      "aab viewer",
+      "bundletool",
+      "androidmanifest.xml",
+      "package",
+      "version code",
+      "module",
+      "abi",
+      "google play",
+    ],
+    locales: {
+      ar: {
+        name: "عارض Android App Bundle",
+        description:
+          "افتح Android App Bundle ‏(.aab) في متصفحك. تحقّق من اسم الحزمة ورمز الإصدار ومتطلبات SDK والوحدات وواجهات ABI الأصلية قبل النشر على Google Play.",
+      },
+      de: {
+        name: "Android-App-Bundle-Betrachter",
+        description:
+          "Öffne ein Android App Bundle (.aab) im Browser. Prüfe Paketnamen, Versionscode, SDK-Anforderungen, Module und native ABIs vor einer Veröffentlichung bei Google Play.",
+      },
+      en: {
+        name: "Android App Bundle Viewer",
+        description:
+          "Open an Android App Bundle (.aab) in your browser. Check its package name, version code, SDK requirements, modules, and native ABIs before a Google Play release.",
+      },
+      es: {
+        name: "Visor de Android App Bundle",
+        description:
+          "Abre un Android App Bundle (.aab) en tu navegador. Comprueba el nombre del paquete, el código de versión, los requisitos de SDK, los módulos y las ABI nativas antes de publicar en Google Play.",
+      },
+      fr: {
+        name: "Visionneuse d’Android App Bundle",
+        description:
+          "Ouvre un Android App Bundle (.aab) dans ton navigateur. Vérifie le nom du package, le code de version, les exigences de SDK, les modules et les ABI natives avant une publication sur Google Play.",
+      },
+      he: {
+        name: "מציג Android App Bundle",
+        description:
+          "פתחו Android App Bundle ‏(.aab) בדפדפן. בדקו את שם החבילה, קוד הגרסה, דרישות ה־SDK, המודולים וממשקי ה־ABI המקוריים לפני פרסום ב־Google Play.",
+      },
+      hi: {
+        name: "Android App Bundle व्यूअर",
+        description:
+          "अपने ब्राउज़र में Android App Bundle (.aab) खोलें। Google Play रिलीज़ से पहले पैकेज का नाम, वर्शन कोड, SDK आवश्यकताएँ, मॉड्यूल और नेटिव ABI जाँचें।",
+      },
+      id: {
+        name: "Penampil Android App Bundle",
+        description:
+          "Buka Android App Bundle (.aab) di browser. Periksa nama paket, kode versi, persyaratan SDK, modul, dan ABI native sebelum rilis di Google Play.",
+      },
+      it: {
+        name: "Visualizzatore di Android App Bundle",
+        description:
+          "Apri un Android App Bundle (.aab) nel browser. Controlla nome del pacchetto, codice di versione, requisiti SDK, moduli e ABI native prima della pubblicazione su Google Play.",
+      },
+      ja: {
+        name: "Android App Bundle ビューアー",
+        description:
+          "Android App Bundle（.aab）をブラウザーで開きます。Google Play へのリリース前に、パッケージ名、バージョンコード、SDK 要件、モジュール、ネイティブ ABI を確認できます。",
+      },
+      ko: {
+        name: "Android App Bundle 뷰어",
+        description:
+          "브라우저에서 Android App Bundle(.aab)을 여세요. Google Play에 출시하기 전에 패키지 이름, 버전 코드, SDK 요구사항, 모듈 및 네이티브 ABI를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Android App Bundle",
+        description:
+          "Buka Android App Bundle (.aab) dalam pelayar anda. Semak nama pakej, kod versi, keperluan SDK, modul dan ABI asli sebelum keluaran Google Play.",
+      },
+      nl: {
+        name: "Android App Bundle-viewer",
+        description:
+          "Open een Android App Bundle (.aab) in je browser. Controleer de pakketnaam, versiecode, SDK-vereisten, modules en native ABI’s vóór een release op Google Play.",
+      },
+      no: {
+        name: "Android App Bundle-viser",
+        description:
+          "Åpne en Android App Bundle (.aab) i nettleseren. Kontroller pakkenavn, versjonskode, SDK-krav, moduler og native ABI-er før en utgivelse på Google Play.",
+      },
+      pl: {
+        name: "Przeglądarka Android App Bundle",
+        description:
+          "Otwórz Android App Bundle (.aab) w przeglądarce. Przed wydaniem w Google Play sprawdź nazwę pakietu, kod wersji, wymagania SDK, moduły i natywne ABI.",
+      },
+      pt: {
+        name: "Visualizador de Android App Bundle",
+        description:
+          "Abra um Android App Bundle (.aab) no navegador. Confira o nome do pacote, o código da versão, os requisitos de SDK, os módulos e as ABIs nativas antes de publicar no Google Play.",
+      },
+      ru: {
+        name: "Просмотр Android App Bundle",
+        description:
+          "Откройте Android App Bundle (.aab) в браузере. Проверьте имя пакета, код версии, требования к SDK, модули и нативные ABI перед публикацией в Google Play.",
+      },
+      sv: {
+        name: "Android App Bundle-visare",
+        description:
+          "Öppna en Android App Bundle (.aab) i webbläsaren. Kontrollera paketnamn, versionskod, SDK-krav, moduler och inbyggda ABI:er inför en Google Play-release.",
+      },
+      th: {
+        name: "โปรแกรมดู Android App Bundle",
+        description:
+          "เปิด Android App Bundle (.aab) ในเบราว์เซอร์ ตรวจสอบชื่อแพ็กเกจ รหัสเวอร์ชัน ข้อกำหนด SDK โมดูล และ ABI แบบเนทีฟก่อนเผยแพร่ใน Google Play",
+      },
+      tr: {
+        name: "Android App Bundle Görüntüleyici",
+        description:
+          "Tarayıcınızda bir Android App Bundle (.aab) açın. Google Play sürümünden önce paket adını, sürüm kodunu, SDK gereksinimlerini, modülleri ve yerel ABI’leri kontrol edin.",
+      },
+      vi: {
+        name: "Trình xem Android App Bundle",
+        description:
+          "Mở Android App Bundle (.aab) trong trình duyệt. Kiểm tra tên gói, mã phiên bản, yêu cầu SDK, mô-đun và ABI gốc trước khi phát hành trên Google Play.",
+      },
+      "zh-CN": {
+        name: "Android AAB 查看器",
+        description:
+          "在浏览器中打开 Android App Bundle（.aab）。在发布到 Google Play 前检查软件包名称、版本代码、SDK 要求、模块和原生 ABI。",
+      },
+      "zh-TW": {
+        name: "Android AAB 檢視器",
+        description:
+          "在瀏覽器中開啟 Android App Bundle（.aab）。在發布至 Google Play 前檢查套件名稱、版本代碼、SDK 需求、模組及原生 ABI。",
+      },
+    },
+    relatedGroups: ["mobile-app-inspection"],
+    relatedTools: [
+      "apk-manifest-viewer",
+      "apk-permission-comparison",
+      "archive-viewer",
+    ],
+  },
+  {
     slug: "android-r8-retrace",
     category: "developer",
     icon: "terminal",
@@ -109355,6 +109496,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["image-dimensions"],
     relatedTools: ["image-resizer", "image-comparator"],
+  },
+  "android-app-bundle-viewer": {
+    slug: "android-app-bundle-viewer",
+    category: "developer",
+    icon: "box",
+    tags: [
+      "android",
+      "aab",
+      "android app bundle",
+      "aab viewer",
+      "bundletool",
+      "androidmanifest.xml",
+      "package",
+      "version code",
+      "module",
+      "abi",
+      "google play",
+    ],
+    locales: {
+      ar: {
+        name: "عارض Android App Bundle",
+        description:
+          "افتح Android App Bundle ‏(.aab) في متصفحك. تحقّق من اسم الحزمة ورمز الإصدار ومتطلبات SDK والوحدات وواجهات ABI الأصلية قبل النشر على Google Play.",
+      },
+      de: {
+        name: "Android-App-Bundle-Betrachter",
+        description:
+          "Öffne ein Android App Bundle (.aab) im Browser. Prüfe Paketnamen, Versionscode, SDK-Anforderungen, Module und native ABIs vor einer Veröffentlichung bei Google Play.",
+      },
+      en: {
+        name: "Android App Bundle Viewer",
+        description:
+          "Open an Android App Bundle (.aab) in your browser. Check its package name, version code, SDK requirements, modules, and native ABIs before a Google Play release.",
+      },
+      es: {
+        name: "Visor de Android App Bundle",
+        description:
+          "Abre un Android App Bundle (.aab) en tu navegador. Comprueba el nombre del paquete, el código de versión, los requisitos de SDK, los módulos y las ABI nativas antes de publicar en Google Play.",
+      },
+      fr: {
+        name: "Visionneuse d’Android App Bundle",
+        description:
+          "Ouvre un Android App Bundle (.aab) dans ton navigateur. Vérifie le nom du package, le code de version, les exigences de SDK, les modules et les ABI natives avant une publication sur Google Play.",
+      },
+      he: {
+        name: "מציג Android App Bundle",
+        description:
+          "פתחו Android App Bundle ‏(.aab) בדפדפן. בדקו את שם החבילה, קוד הגרסה, דרישות ה־SDK, המודולים וממשקי ה־ABI המקוריים לפני פרסום ב־Google Play.",
+      },
+      hi: {
+        name: "Android App Bundle व्यूअर",
+        description:
+          "अपने ब्राउज़र में Android App Bundle (.aab) खोलें। Google Play रिलीज़ से पहले पैकेज का नाम, वर्शन कोड, SDK आवश्यकताएँ, मॉड्यूल और नेटिव ABI जाँचें।",
+      },
+      id: {
+        name: "Penampil Android App Bundle",
+        description:
+          "Buka Android App Bundle (.aab) di browser. Periksa nama paket, kode versi, persyaratan SDK, modul, dan ABI native sebelum rilis di Google Play.",
+      },
+      it: {
+        name: "Visualizzatore di Android App Bundle",
+        description:
+          "Apri un Android App Bundle (.aab) nel browser. Controlla nome del pacchetto, codice di versione, requisiti SDK, moduli e ABI native prima della pubblicazione su Google Play.",
+      },
+      ja: {
+        name: "Android App Bundle ビューアー",
+        description:
+          "Android App Bundle（.aab）をブラウザーで開きます。Google Play へのリリース前に、パッケージ名、バージョンコード、SDK 要件、モジュール、ネイティブ ABI を確認できます。",
+      },
+      ko: {
+        name: "Android App Bundle 뷰어",
+        description:
+          "브라우저에서 Android App Bundle(.aab)을 여세요. Google Play에 출시하기 전에 패키지 이름, 버전 코드, SDK 요구사항, 모듈 및 네이티브 ABI를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Android App Bundle",
+        description:
+          "Buka Android App Bundle (.aab) dalam pelayar anda. Semak nama pakej, kod versi, keperluan SDK, modul dan ABI asli sebelum keluaran Google Play.",
+      },
+      nl: {
+        name: "Android App Bundle-viewer",
+        description:
+          "Open een Android App Bundle (.aab) in je browser. Controleer de pakketnaam, versiecode, SDK-vereisten, modules en native ABI’s vóór een release op Google Play.",
+      },
+      no: {
+        name: "Android App Bundle-viser",
+        description:
+          "Åpne en Android App Bundle (.aab) i nettleseren. Kontroller pakkenavn, versjonskode, SDK-krav, moduler og native ABI-er før en utgivelse på Google Play.",
+      },
+      pl: {
+        name: "Przeglądarka Android App Bundle",
+        description:
+          "Otwórz Android App Bundle (.aab) w przeglądarce. Przed wydaniem w Google Play sprawdź nazwę pakietu, kod wersji, wymagania SDK, moduły i natywne ABI.",
+      },
+      pt: {
+        name: "Visualizador de Android App Bundle",
+        description:
+          "Abra um Android App Bundle (.aab) no navegador. Confira o nome do pacote, o código da versão, os requisitos de SDK, os módulos e as ABIs nativas antes de publicar no Google Play.",
+      },
+      ru: {
+        name: "Просмотр Android App Bundle",
+        description:
+          "Откройте Android App Bundle (.aab) в браузере. Проверьте имя пакета, код версии, требования к SDK, модули и нативные ABI перед публикацией в Google Play.",
+      },
+      sv: {
+        name: "Android App Bundle-visare",
+        description:
+          "Öppna en Android App Bundle (.aab) i webbläsaren. Kontrollera paketnamn, versionskod, SDK-krav, moduler och inbyggda ABI:er inför en Google Play-release.",
+      },
+      th: {
+        name: "โปรแกรมดู Android App Bundle",
+        description:
+          "เปิด Android App Bundle (.aab) ในเบราว์เซอร์ ตรวจสอบชื่อแพ็กเกจ รหัสเวอร์ชัน ข้อกำหนด SDK โมดูล และ ABI แบบเนทีฟก่อนเผยแพร่ใน Google Play",
+      },
+      tr: {
+        name: "Android App Bundle Görüntüleyici",
+        description:
+          "Tarayıcınızda bir Android App Bundle (.aab) açın. Google Play sürümünden önce paket adını, sürüm kodunu, SDK gereksinimlerini, modülleri ve yerel ABI’leri kontrol edin.",
+      },
+      vi: {
+        name: "Trình xem Android App Bundle",
+        description:
+          "Mở Android App Bundle (.aab) trong trình duyệt. Kiểm tra tên gói, mã phiên bản, yêu cầu SDK, mô-đun và ABI gốc trước khi phát hành trên Google Play.",
+      },
+      "zh-CN": {
+        name: "Android AAB 查看器",
+        description:
+          "在浏览器中打开 Android App Bundle（.aab）。在发布到 Google Play 前检查软件包名称、版本代码、SDK 要求、模块和原生 ABI。",
+      },
+      "zh-TW": {
+        name: "Android AAB 檢視器",
+        description:
+          "在瀏覽器中開啟 Android App Bundle（.aab）。在發布至 Google Play 前檢查套件名稱、版本代碼、SDK 需求、模組及原生 ABI。",
+      },
+    },
+    relatedGroups: ["mobile-app-inspection"],
+    relatedTools: [
+      "apk-manifest-viewer",
+      "apk-permission-comparison",
+      "archive-viewer",
+    ],
   },
   "android-r8-retrace": {
     slug: "android-r8-retrace",

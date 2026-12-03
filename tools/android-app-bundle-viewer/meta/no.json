@@ -1,0 +1,4 @@
+{
+  "name": "Android App Bundle-viser",
+  "description": "Åpne en Android App Bundle (.aab) i nettleseren. Kontroller pakkenavn, versjonskode, SDK-krav, moduler og native ABI-er før en utgivelse på Google Play."
+}
