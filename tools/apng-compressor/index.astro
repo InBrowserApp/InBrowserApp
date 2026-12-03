@@ -25,10 +25,7 @@ const Intro = resolveLocale<AstroComponentFactory>(
   import.meta.glob("./sections/intro/*.md", { eager: true, import: "default" }),
   lang
 )!
-const lineLocale =
-  ({ "zh-CN": "zh-hans", "zh-TW": "zh-hant" } as Record<string, string>)[lang] ??
-  (["ja", "ko", "th", "id"].includes(lang) ? lang : "en")
-const guide = `https://creator.line.me/${lineLocale}/guideline/animationsticker/`
+const checkerPath = `${lang === "en" ? "" : `/${lang}`}/tools/line-animated-sticker-checker/`
 ---
 
 <ToolPageShell
@@ -36,7 +33,7 @@ const guide = `https://creator.line.me/${lineLocale}/guideline/animationsticker/
   description={meta.description}
   className={lang === "ko" ? "[&_h1]:break-keep" : undefined}
 >
-  <ApngCompressor client:load lang={lang} {messages} {guide} />
+  <ApngCompressor client:load lang={lang} {messages} {checkerPath} />
   <ToolArticle className="[&_code]:[direction:ltr] [&_code]:[unicode-bidi:isolate]">
     <Intro />
   </ToolArticle>

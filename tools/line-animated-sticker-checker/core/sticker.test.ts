@@ -1,5 +1,5 @@
 import { expect, it } from "vitest"
-import { checkSticker, pngDownloadName, type StickerInfo } from "./sticker"
+import { checkSticker, type StickerInfo } from "./sticker"
 
 const sticker: StickerInfo = {
   width: 320,
@@ -90,12 +90,4 @@ it("checks both pixel bounds, the upper frame and play bounds, and both timing r
   expect(
     checkSticker({ ...sticker, seconds: 3, plays: 2 }, 640, "x.png")
   ).toMatchObject({ loopDuration: true, plays: true, totalDuration: false })
-})
-
-it("uses the submission extension without losing the input stem", () => {
-  expect(pngDownloadName("my.sticker.apng", true)).toBe(
-    "my.sticker-compressed.png"
-  )
-  expect(pngDownloadName("my sticker", false)).toBe("my sticker.png")
-  expect(pngDownloadName(".apng", false)).toBe("animation.png")
 })

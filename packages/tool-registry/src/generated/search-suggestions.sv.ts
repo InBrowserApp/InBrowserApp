@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "Komprimera APNG och kontrollera LINE-stickers",
+    name: "Komprimera APNG",
     slug: "apng-compressor",
   },
   {
@@ -1921,6 +1921,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Redigerare för ljussättningsdiagram",
     slug: "lighting-diagram-editor",
+  },
+  {
+    category: "image",
+    name: "Kontroll av animerade LINE-stickers",
+    slug: "line-animated-sticker-checker",
   },
   {
     category: "misc",

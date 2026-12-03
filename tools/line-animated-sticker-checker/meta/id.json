@@ -1,0 +1,4 @@
+{
+  "name": "Pemeriksa Stiker Animasi LINE",
+  "description": "Sebelum mengirim stiker animasi LINE, periksa apakah ukuran file, dimensi, jumlah frame, durasi, dan transparansi APNG memenuhi syarat."
+}

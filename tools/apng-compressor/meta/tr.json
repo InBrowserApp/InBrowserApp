@@ -1,4 +1,4 @@
 {
-  "name": "APNG Sıkıştırma ve LINE Çıkartma Kontrolü",
-  "description": "Şeffaflığı koruyarak animasyonlu PNG dosyalarını sıkıştırın. APNG dosyanızı önizleyin ve LINE animasyonlu çıkartmaları için dosya boyutunu, ölçüleri, kare sayısını ve süreyi kontrol edin."
+  "name": "APNG Sıkıştırma",
+  "description": "Animasyonlu PNG dosyalarını şeffaflığı, kareleri ve sürelerini koruyarak tarayıcınızda sıkıştırın. APNG'yi önizleyin, boyutları karşılaştırın ve daha küçük bir PNG indirin."
 }

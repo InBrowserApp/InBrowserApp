@@ -1,4 +1,4 @@
 {
-  "name": "Komprimer APNG og sjekk LINE-klistremerker",
-  "description": "Komprimer animerte PNG-filer og behold gjennomsiktigheten. Forhåndsvis animasjonen og sjekk filstørrelse, bildemål, antall bilderuter og avspillingstid for animerte LINE-klistremerker."
+  "name": "Komprimer APNG",
+  "description": "Komprimer animerte PNG-filer i nettleseren og behold gjennomsiktighet, bilderuter og avspillingstid. Forhåndsvis APNG-filen, sammenlign størrelsene og last ned en mindre PNG."
 }

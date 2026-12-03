@@ -10,3 +10,21 @@ export function fileSizeFormatter(language: string) {
     return `${format.format(bytes / 1024 ** unit)} ${SIZE_UNITS[unit]}`
   }
 }
+
+export function formatDecimalFileSize(
+  bytes: number,
+  language: string,
+  maximumFractionDigits = 2
+) {
+  const [scale, unit] =
+    bytes >= 1_000_000
+      ? [1_000_000, "megabyte"]
+      : bytes >= 1_000
+        ? [1_000, "kilobyte"]
+        : [1, "byte"]
+  return new Intl.NumberFormat(language, {
+    style: "unit",
+    unit,
+    maximumFractionDigits,
+  }).format(bytes / scale)
+}

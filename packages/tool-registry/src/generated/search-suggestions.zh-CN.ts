@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "APNG 压缩与 LINE 动态贴图检查",
+    name: "APNG 压缩工具",
     slug: "apng-compressor",
   },
   {
@@ -1921,6 +1921,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "摄影布光图编辑器",
     slug: "lighting-diagram-editor",
+  },
+  {
+    category: "image",
+    name: "LINE 动态贴图规格检查",
+    slug: "line-animated-sticker-checker",
   },
   {
     category: "misc",

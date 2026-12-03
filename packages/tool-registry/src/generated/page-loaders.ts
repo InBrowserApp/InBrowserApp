@@ -481,6 +481,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "legacy-motorola-system-key-generator": () =>
     import("@tool/legacy-motorola-system-key-generator/page"),
   "lighting-diagram-editor": () => import("@tool/lighting-diagram-editor/page"),
+  "line-animated-sticker-checker": () =>
+    import("@tool/line-animated-sticker-checker/page"),
   "linear-regression-calculator": () =>
     import("@tool/linear-regression-calculator/page"),
   "list-comparer": () => import("@tool/list-comparer/page"),

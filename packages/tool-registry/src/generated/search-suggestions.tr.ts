@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "APNG Sıkıştırma ve LINE Çıkartma Kontrolü",
+    name: "APNG Sıkıştırma",
     slug: "apng-compressor",
   },
   {
@@ -1921,6 +1921,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Aydınlatma Şeması Düzenleyicisi",
     slug: "lighting-diagram-editor",
+  },
+  {
+    category: "image",
+    name: "LINE Animasyonlu Çıkartma Kontrolü",
+    slug: "line-animated-sticker-checker",
   },
   {
     category: "misc",

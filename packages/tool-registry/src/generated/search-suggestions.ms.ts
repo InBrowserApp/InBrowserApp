@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "Pemampat APNG dan Semakan Pelekat Animasi LINE",
+    name: "Pemampat APNG",
     slug: "apng-compressor",
   },
   {
@@ -1921,6 +1921,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Penyunting Rajah Pencahayaan",
     slug: "lighting-diagram-editor",
+  },
+  {
+    category: "image",
+    name: "Penyemak Pelekat Animasi LINE",
+    slug: "line-animated-sticker-checker",
   },
   {
     category: "misc",

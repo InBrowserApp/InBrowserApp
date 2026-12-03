@@ -3,23 +3,10 @@ import {
   ToolPanelCardContent,
 } from "@workspace/ui/components/tool/tool-panel-card"
 import { MoveUpRight, Check, TriangleAlert } from "@workspace/ui/icons"
+import { formatDecimalFileSize } from "@workspace/ui/lib/format-file-size"
 import { cn } from "@workspace/ui/lib/utils"
 import { checkSticker, type StickerInfo } from "./core/sticker"
 import type { Messages } from "./messages"
-
-export function formatSize(bytes: number, lang: string) {
-  const [scale, unit] =
-    bytes >= 1_000_000
-      ? [1_000_000, "megabyte"]
-      : bytes >= 1_000
-        ? [1_000, "kilobyte"]
-        : [1, "byte"]
-  return new Intl.NumberFormat(lang, {
-    style: "unit",
-    unit,
-    maximumFractionDigits: Math.abs(bytes - 1_000_000) < 5_000 ? 6 : 2,
-  }).format(bytes / scale)
-}
 
 export function StickerCheck({
   info,
@@ -27,6 +14,7 @@ export function StickerCheck({
   name,
   lang,
   guide,
+  compressorPath,
   messages: m,
 }: {
   info: StickerInfo
@@ -34,6 +22,7 @@ export function StickerCheck({
   name: string
   lang: string
   guide: string
+  compressorPath: string
   messages: Messages
 }) {
   const { total, ...checks } = checkSticker(info, bytes, name)
@@ -49,7 +38,11 @@ export function StickerCheck({
     6: "RGBA",
   }
   const current = {
-    fileSize: formatSize(bytes, lang),
+    fileSize: formatDecimalFileSize(
+      bytes,
+      lang,
+      Math.abs(bytes - 1_000_000) < 5_000 ? 6 : 2
+    ),
     dimensions: `${integer.format(info.width)} × ${integer.format(info.height)} px`,
     frames: integer.format(info.count),
     loopDuration: seconds.format(info.seconds),
@@ -95,6 +88,14 @@ export function StickerCheck({
                     <span className="block text-xs text-muted-foreground">
                       {m[`${key}Rule`]}
                     </span>
+                  )}
+                  {key === "fileSize" && !pass && (
+                    <a
+                      href={compressorPath}
+                      className="mt-1 inline-block font-medium text-primary underline underline-offset-4"
+                    >
+                      {m.compressorLink}
+                    </a>
                   )}
                 </dt>
                 <dd className="text-end wrap-anywhere text-muted-foreground tabular-nums">

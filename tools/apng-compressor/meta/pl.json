@@ -1,4 +1,4 @@
 {
-  "name": "Kompresja APNG i sprawdzanie naklejek LINE",
-  "description": "Kompresuj animowane pliki PNG z zachowaniem przezroczystości. Obejrzyj animację i sprawdź rozmiar pliku, wymiary, liczbę klatek i czas odtwarzania pod kątem wymagań LINE."
+  "name": "Kompresja APNG",
+  "description": "Kompresuj animowane pliki PNG w przeglądarce z zachowaniem przezroczystości, klatek i czasu odtwarzania. Obejrzyj podgląd APNG, porównaj rozmiary i pobierz mniejszy plik PNG."
 }
