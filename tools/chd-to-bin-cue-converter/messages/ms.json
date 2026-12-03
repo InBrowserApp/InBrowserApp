@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Pilih fail CHD",
+  "changeFile": "Pilih CHD lain",
+  "dropHint": "atau lepaskan imej CD di sini",
+  "convert": "Tukar kepada BIN/CUE",
+  "working": "Menukar imej CD…",
+  "cancel": "Batal",
+  "ready": "Sedia untuk dimuat turun",
+  "keepTogether": "Simpan kedua-dua fail dalam folder yang sama dan buka fail CUE.",
+  "download": "Muat turun",
+  "wrongExtension": "Pilih fail dengan sambungan .chd.",
+  "conversionError": "Fail CHD ini tidak dapat ditukar. Pastikan imej CD itu lengkap dan cuba lagi.",
+  "engineLicenses": "Lesen enjin penukaran"
+}

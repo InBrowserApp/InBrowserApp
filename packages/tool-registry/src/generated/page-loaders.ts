@@ -146,6 +146,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "cbz-to-pdf-converter": () => import("@tool/cbz-to-pdf-converter/page"),
   "certificate-public-key-parser": () =>
     import("@tool/certificate-public-key-parser/page"),
+  "chd-to-bin-cue-converter": () =>
+    import("@tool/chd-to-bin-cue-converter/page"),
   "chemical-equation-balancer": () =>
     import("@tool/chemical-equation-balancer/page"),
   "chemical-equation-editor": () =>

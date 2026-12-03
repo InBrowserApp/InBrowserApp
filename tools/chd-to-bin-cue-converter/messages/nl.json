@@ -1,0 +1,14 @@
+{
+  "chooseFile": "CHD-bestand kiezen",
+  "changeFile": "Ander CHD-bestand kiezen",
+  "dropHint": "of sleep hier een cd-schijfkopie naartoe",
+  "convert": "Naar BIN/CUE converteren",
+  "working": "Cd-schijfkopie converteren…",
+  "cancel": "Annuleren",
+  "ready": "Klaar om te downloaden",
+  "keepTogether": "Sla beide bestanden op in dezelfde map en open het CUE-bestand.",
+  "download": "Downloaden",
+  "wrongExtension": "Kies een bestand met de extensie .chd.",
+  "conversionError": "Dit CHD-bestand kon niet worden geconverteerd. Controleer of het een volledige cd-schijfkopie is en probeer het opnieuw.",
+  "engineLicenses": "Licenties van de conversie-engine"
+}

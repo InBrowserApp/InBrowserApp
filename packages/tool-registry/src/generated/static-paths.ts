@@ -10122,6 +10122,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "chd-to-bin-cue-converter",
+    language: "ar",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "de",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "en",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "es",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "fr",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "he",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "hi",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "id",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "it",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "ja",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "ko",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "ms",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "nl",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "no",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "pl",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "pt",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "ru",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "sv",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "th",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "tr",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "vi",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "chemical-equation-balancer",
     language: "ar",
   },

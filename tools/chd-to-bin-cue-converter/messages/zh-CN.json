@@ -1,0 +1,14 @@
+{
+  "chooseFile": "选择 CHD 文件",
+  "changeFile": "选择其他 CHD 文件",
+  "dropHint": "也可以将 CD 镜像拖到这里",
+  "convert": "转换为 BIN/CUE",
+  "working": "正在转换 CD 镜像…",
+  "cancel": "取消",
+  "ready": "转换完成，可以下载",
+  "keepTogether": "将两个文件保存在同一文件夹中，然后打开 CUE 文件。",
+  "download": "下载",
+  "wrongExtension": "请选择扩展名为 .chd 的文件。",
+  "conversionError": "无法转换此 CHD。请确认它是完整的 CD 镜像，然后重试。",
+  "engineLicenses": "转换引擎许可证"
+}

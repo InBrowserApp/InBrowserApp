@@ -1,0 +1,14 @@
+{
+  "chooseFile": "選擇 CHD 檔",
+  "changeFile": "選擇其他 CHD 檔",
+  "dropHint": "或將 CD 映像檔拖放至此",
+  "convert": "轉換為 BIN/CUE",
+  "working": "正在轉換 CD 映像檔…",
+  "cancel": "取消",
+  "ready": "檔案已可下載",
+  "keepTogether": "將兩個檔案儲存在同一個資料夾，再開啟 CUE 檔。",
+  "download": "下載",
+  "wrongExtension": "請選擇副檔名為 .chd 的檔案。",
+  "conversionError": "無法轉換這個 CHD 檔。請確認它是完整的 CD 映像檔，再試一次。",
+  "engineLicenses": "轉換引擎授權資訊"
+}

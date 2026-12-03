@@ -1,0 +1,4 @@
+{
+  "name": "Konverterer fra CHD til BIN/CUE",
+  "description": "Konverter en CHD-avbildning av en CD til et filpar i BIN- og CUE-format direkte i nettleseren. Behold data- og lydspor i samme rekkefølge, med de samme tidsintervallene før sporene. Avbildningen blir værende på enheten din."
+}

@@ -1,0 +1,14 @@
+{
+  "chooseFile": "CHD-Datei auswählen",
+  "changeFile": "Andere CHD-Datei auswählen",
+  "dropHint": "Oder ziehe ein CD-Abbild hierher",
+  "convert": "In BIN/CUE konvertieren",
+  "working": "CD-Abbild wird konvertiert …",
+  "cancel": "Abbrechen",
+  "ready": "Dateien sind zum Download bereit",
+  "keepTogether": "Speichere beide Dateien im selben Ordner und öffne die CUE-Datei.",
+  "download": "Herunterladen",
+  "wrongExtension": "Wähle eine Datei mit der Endung .chd aus.",
+  "conversionError": "Diese CHD-Datei konnte nicht konvertiert werden. Prüfe, ob es sich um ein vollständiges CD-Abbild handelt, und versuche es erneut.",
+  "engineLicenses": "Lizenzen der Konvertierungssoftware"
+}

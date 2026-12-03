@@ -24,6 +24,7 @@
     "tools/pdf-to-pdfa-converter/engine/generated/fynepdf.mjs",
     "tools/pdf-to-grayscale/engine/generated/grayscale.mjs",
     "tools/github-actions-workflow-validator/engine/vendor/wasm_exec.js",
+    "tools/chd-to-bin-cue-converter/engine/vendor/chdman-worker.js",
     "pnpm-lock.yaml",
     "packages/lib/mac-address/data/registry.json",
     ".pnpm-store/",
