@@ -2984,6 +2984,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Tutup Informasi di Banyak Tangkapan Layar",
+    slug: "screenshot-redactor",
+  },
+  {
+    category: "image",
     name: "Gabungkan Tangkapan Layar",
     slug: "screenshot-stitcher",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Oculta datos en capturas de pantalla por lotes",
+  "description": "Oculta datos privados de varias capturas de pantalla en línea. Detecta posibles correos, teléfonos y números de pedido, revisa los recuadros opacos y descarga las imágenes PNG en un ZIP."
+}

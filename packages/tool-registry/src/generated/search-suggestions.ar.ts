@@ -2984,6 +2984,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "إخفاء المعلومات في لقطات الشاشة دفعة واحدة",
+    slug: "screenshot-redactor",
+  },
+  {
+    category: "image",
     name: "دمج لقطات الشاشة",
     slug: "screenshot-stitcher",
   },

@@ -2984,6 +2984,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "הסתרת מידע בכמה צילומי מסך בבת אחת",
+    slug: "screenshot-redactor",
+  },
+  {
+    category: "image",
     name: "חיבור צילומי מסך",
     slug: "screenshot-stitcher",
   },

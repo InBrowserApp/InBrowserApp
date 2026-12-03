@@ -2984,6 +2984,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "截圖批次遮蔽工具",
+    slug: "screenshot-redactor",
+  },
+  {
+    category: "image",
     name: "長截圖拼接",
     slug: "screenshot-stitcher",
   },

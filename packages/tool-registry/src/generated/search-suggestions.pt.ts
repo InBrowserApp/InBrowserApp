@@ -2984,6 +2984,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Ocultação de dados em capturas de tela em lote",
+    slug: "screenshot-redactor",
+  },
+  {
+    category: "image",
     name: "Juntar capturas de tela",
     slug: "screenshot-stitcher",
   },

@@ -2984,6 +2984,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Masquage de données dans les captures d’écran par lots",
+    slug: "screenshot-redactor",
+  },
+  {
+    category: "image",
     name: "Assembler des captures d’écran",
     slug: "screenshot-stitcher",
   },

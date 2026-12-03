@@ -2984,6 +2984,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Sladd flere skjermbilder",
+    slug: "screenshot-redactor",
+  },
+  {
+    category: "image",
     name: "Sett sammen skjermbilder",
     slug: "screenshot-stitcher",
   },

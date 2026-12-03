@@ -2984,6 +2984,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Screenshots gesammelt schwärzen",
+    slug: "screenshot-redactor",
+  },
+  {
+    category: "image",
     name: "Screenshots zusammenfügen",
     slug: "screenshot-stitcher",
   },

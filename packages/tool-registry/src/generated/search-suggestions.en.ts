@@ -2984,6 +2984,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Batch Screenshot Redactor",
+    slug: "screenshot-redactor",
+  },
+  {
+    category: "image",
     name: "Screenshot Stitcher",
     slug: "screenshot-stitcher",
   },

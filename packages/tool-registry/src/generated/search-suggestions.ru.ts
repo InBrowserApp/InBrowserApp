@@ -2984,6 +2984,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Пакетное скрытие данных на скриншотах",
+    slug: "screenshot-redactor",
+  },
+  {
+    category: "image",
     name: "Склейка скриншотов",
     slug: "screenshot-stitcher",
   },

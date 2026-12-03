@@ -2984,6 +2984,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Che thông tin trên ảnh chụp màn hình hàng loạt",
+    slug: "screenshot-redactor",
+  },
+  {
+    category: "image",
     name: "Ghép ảnh chụp màn hình",
     slug: "screenshot-stitcher",
   },

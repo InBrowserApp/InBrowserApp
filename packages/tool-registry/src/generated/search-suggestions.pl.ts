@@ -2984,6 +2984,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Zbiorcza anonimizacja zrzutów ekranu",
+    slug: "screenshot-redactor",
+  },
+  {
+    category: "image",
     name: "Łączenie zrzutów ekranu",
     slug: "screenshot-stitcher",
   },
