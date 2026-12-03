@@ -1304,6 +1304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Penampil File Font",
+    slug: "font-file-viewer",
+  },
+  {
+    category: "web",
     name: "Periksa Cakupan Karakter Font",
     slug: "font-glyph-checker",
   },

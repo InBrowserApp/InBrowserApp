@@ -1304,6 +1304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Просмотр файлов шрифтов",
+    slug: "font-file-viewer",
+  },
+  {
+    category: "web",
     name: "Проверка недостающих символов в шрифте",
     slug: "font-glyph-checker",
   },

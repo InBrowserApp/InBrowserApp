@@ -33544,6 +33544,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "font-file-viewer",
+    category: "web",
+    icon: "scan-text",
+    tags: [
+      "font viewer",
+      "ttf",
+      "otf",
+      "woff",
+      "woff2",
+      "glyphs",
+      "variable font",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ملفات الخطوط",
+        description:
+          "افتح ملفات TTF وOTF وWOFF وWOFF2 عبر الإنترنت. عاين نصك، وتصفح حروف Unicode الرسومية، وتحقق من أسماء الخطوط، واضبط محاور الخطوط المتغيرة في متصفحك.",
+      },
+      de: {
+        name: "Schriftdatei-Viewer",
+        description:
+          "TTF-, OTF-, WOFF- und WOFF2-Dateien online öffnen. Text in der Vorschau anzeigen, Unicode-Glyphen durchsuchen, Schriftnamen prüfen und Achsen variabler Schriften im Browser anpassen.",
+      },
+      en: {
+        name: "Font File Viewer",
+        description:
+          "Open TTF, OTF, WOFF, and WOFF2 files online. Preview your text, browse Unicode glyphs, check font names, and adjust variable font axes in your browser.",
+      },
+      es: {
+        name: "Visor de archivos de fuentes",
+        description:
+          "Abre archivos TTF, OTF, WOFF y WOFF2 en línea. Previsualiza texto, explora glifos Unicode, consulta los nombres de la fuente y ajusta los ejes de fuentes variables en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse de fichiers de police",
+        description:
+          "Ouvrez des fichiers TTF, OTF, WOFF et WOFF2 en ligne. Prévisualisez votre texte, parcourez les glyphes Unicode, consultez les noms de la police et ajustez les axes des polices variables dans votre navigateur.",
+      },
+      he: {
+        name: "מציג קובצי גופנים",
+        description:
+          "פתיחת קובצי TTF, OTF, WOFF ו-WOFF2 באינטרנט. הצגת הטקסט בתצוגה מקדימה, עיון בגליפים של Unicode, בדיקת שמות גופנים והתאמת צירים של גופן משתנה בדפדפן.",
+      },
+      hi: {
+        name: "फ़ॉन्ट फ़ाइल व्यूअर",
+        description:
+          "TTF, OTF, WOFF और WOFF2 फ़ाइलें ऑनलाइन खोलें। अपने टेक्स्ट का प्रीव्यू देखें, Unicode ग्लिफ़ ब्राउज़ करें, फ़ॉन्ट के नाम जाँचें और ब्राउज़र में वैरिएबल फ़ॉन्ट के अक्ष समायोजित करें।",
+      },
+      id: {
+        name: "Penampil File Font",
+        description:
+          "Buka file TTF, OTF, WOFF, dan WOFF2 secara online. Pratinjau teks, jelajahi glyph Unicode, periksa nama font, dan sesuaikan sumbu font variabel di browser.",
+      },
+      it: {
+        name: "Visualizzatore di file di font",
+        description:
+          "Apri file TTF, OTF, WOFF e WOFF2 online. Visualizza l’anteprima del testo, esplora i glifi Unicode, controlla i nomi del font e regola gli assi dei font variabili nel browser.",
+      },
+      ja: {
+        name: "フォントファイルビューアー",
+        description:
+          "TTF、OTF、WOFF、WOFF2 ファイルをオンラインで開けます。ブラウザーでテキストをプレビューし、Unicode の字形やフォント名を確認し、バリアブルフォントの軸を調整できます。",
+      },
+      ko: {
+        name: "글꼴 파일 뷰어",
+        description:
+          "TTF, OTF, WOFF, WOFF2 파일을 온라인에서 여세요. 브라우저에서 텍스트를 미리 보고 Unicode 글리프와 글꼴 이름을 확인하고 가변 글꼴 축을 조정할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Fail Fon",
+        description:
+          "Buka fail TTF, OTF, WOFF dan WOFF2 dalam talian. Pratonton teks, semak glif Unicode dan nama fon, serta laraskan paksi fon boleh ubah dalam pelayar.",
+      },
+      nl: {
+        name: "Lettertypebestand bekijken",
+        description:
+          "Open TTF-, OTF-, WOFF- en WOFF2-bestanden online. Bekijk een voorbeeld van je tekst, doorzoek Unicode-glyphs, controleer lettertypenamen en pas assen van variabele lettertypen aan in je browser.",
+      },
+      no: {
+        name: "Vis skriftfil",
+        description:
+          "Åpne TTF-, OTF-, WOFF- og WOFF2-filer på nettet. Forhåndsvis tekst, bla gjennom Unicode-glyfer, sjekk skriftnavn og juster akser i variable skrifter i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka plików czcionek",
+        description:
+          "Otwieraj pliki TTF, OTF, WOFF i WOFF2 online. Wyświetlaj podgląd własnego tekstu, przeglądaj glify Unicode, sprawdzaj nazwy czcionek i dostosowuj osie czcionek zmiennych w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de arquivos de fonte",
+        description:
+          "Abra arquivos TTF, OTF, WOFF e WOFF2 online. Visualize seu texto, explore glifos Unicode, confira os nomes da fonte e ajuste os eixos de fontes variáveis no navegador.",
+      },
+      ru: {
+        name: "Просмотр файлов шрифтов",
+        description:
+          "Открывайте файлы TTF, OTF, WOFF и WOFF2 онлайн. Просматривайте свой текст и глифы Unicode, проверяйте названия шрифта и настраивайте оси переменного шрифта в браузере.",
+      },
+      sv: {
+        name: "Visa teckensnittsfil",
+        description:
+          "Öppna TTF-, OTF-, WOFF- och WOFF2-filer online. Förhandsvisa text, bläddra bland Unicode-glyfer, kontrollera teckensnittsnamn och justera axlar i variabla teckensnitt i webbläsaren.",
+      },
+      th: {
+        name: "ตัวดูไฟล์แบบอักษร",
+        description:
+          "เปิดไฟล์ TTF, OTF, WOFF และ WOFF2 ออนไลน์ ดูตัวอย่างข้อความ เรียกดู glyph Unicode ตรวจสอบชื่อแบบอักษร และปรับแกนของแบบอักษรแปรผันในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Font Dosyası Görüntüleyici",
+        description:
+          "TTF, OTF, WOFF ve WOFF2 dosyalarını çevrimiçi açın. Metninizi önizleyin, Unicode gliflerine göz atın, font adlarını kontrol edin ve değişken font eksenlerini tarayıcınızda ayarlayın.",
+      },
+      vi: {
+        name: "Trình xem tệp phông chữ",
+        description:
+          "Mở tệp TTF, OTF, WOFF và WOFF2 trực tuyến. Xem trước văn bản, duyệt glyph Unicode, kiểm tra tên phông chữ và điều chỉnh các trục phông chữ biến đổi trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "字体文件查看器",
+        description:
+          "在线打开 TTF、OTF、WOFF 和 WOFF2 文件。在浏览器中预览文字、浏览 Unicode 字形、查看字体名称并调整可变字体轴。",
+      },
+      "zh-TW": {
+        name: "字型檔案檢視器",
+        description:
+          "線上開啟 TTF、OTF、WOFF 和 WOFF2 檔案。在瀏覽器中預覽文字、瀏覽 Unicode 字形、查看字型名稱及調整可變字型軸。",
+      },
+    },
+  },
+  {
     slug: "font-glyph-checker",
     category: "web",
     icon: "scan-text",

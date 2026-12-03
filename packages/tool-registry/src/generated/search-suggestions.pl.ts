@@ -1304,6 +1304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Przeglądarka plików czcionek",
+    slug: "font-file-viewer",
+  },
+  {
+    category: "web",
     name: "Sprawdź, których znaków brakuje w foncie",
     slug: "font-glyph-checker",
   },

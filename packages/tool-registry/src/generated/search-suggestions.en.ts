@@ -1304,6 +1304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Font File Viewer",
+    slug: "font-file-viewer",
+  },
+  {
+    category: "web",
     name: "Font Glyph Coverage Checker",
     slug: "font-glyph-checker",
   },

@@ -1304,6 +1304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Visualizzatore di file di font",
+    slug: "font-file-viewer",
+  },
+  {
+    category: "web",
     name: "Trovare i caratteri mancanti in un font",
     slug: "font-glyph-checker",
   },

@@ -1304,6 +1304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "מציג קובצי גופנים",
+    slug: "font-file-viewer",
+  },
+  {
+    category: "web",
     name: "בדיקת תווים חסרים בגופן",
     slug: "font-glyph-checker",
   },

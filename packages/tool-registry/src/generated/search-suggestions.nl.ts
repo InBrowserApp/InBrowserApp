@@ -1304,6 +1304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Lettertypebestand bekijken",
+    slug: "font-file-viewer",
+  },
+  {
+    category: "web",
     name: "Lettertype controleren op ontbrekende tekens",
     slug: "font-glyph-checker",
   },

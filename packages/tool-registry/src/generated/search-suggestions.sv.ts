@@ -1304,6 +1304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Visa teckensnittsfil",
+    slug: "font-file-viewer",
+  },
+  {
+    category: "web",
     name: "Hitta tecken som saknas i ett typsnitt",
     slug: "font-glyph-checker",
   },

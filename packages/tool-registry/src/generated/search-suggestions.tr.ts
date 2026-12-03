@@ -1304,6 +1304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Font Dosyası Görüntüleyici",
+    slug: "font-file-viewer",
+  },
+  {
+    category: "web",
     name: "Yazı Tipinde Eksik Karakterleri Bul",
     slug: "font-glyph-checker",
   },

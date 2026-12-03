@@ -1304,6 +1304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "फ़ॉन्ट फ़ाइल व्यूअर",
+    slug: "font-file-viewer",
+  },
+  {
+    category: "web",
     name: "फ़ॉन्ट में अनुपलब्ध वर्णों की जाँच",
     slug: "font-glyph-checker",
   },

@@ -1304,6 +1304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "عارض ملفات الخطوط",
+    slug: "font-file-viewer",
+  },
+  {
+    category: "web",
     name: "فحص المحارف الناقصة في الخط",
     slug: "font-glyph-checker",
   },

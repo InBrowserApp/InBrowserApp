@@ -1304,6 +1304,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "字型檔案檢視器",
+    slug: "font-file-viewer",
+  },
+  {
+    category: "web",
     name: "字型缺字檢查",
     slug: "font-glyph-checker",
   },
