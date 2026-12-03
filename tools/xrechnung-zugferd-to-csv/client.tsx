@@ -83,7 +83,7 @@ function InvoicePreview({
                 <th
                   key={column}
                   scope="col"
-                  className="px-2.5 py-2 text-start font-medium wrap-anywhere"
+                  className="px-2.5 py-2 text-start font-medium"
                 >
                   {m[column]}
                 </th>
