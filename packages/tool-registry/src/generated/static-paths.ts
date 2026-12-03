@@ -28890,6 +28890,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "hdf5-viewer",
+    language: "ar",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "de",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "en",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "es",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "fr",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "he",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "hi",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "id",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "it",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "ja",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "ko",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "ms",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "nl",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "no",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "pl",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "pt",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "ru",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "sv",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "th",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "tr",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "vi",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "hex-editor",
     language: "ar",
   },

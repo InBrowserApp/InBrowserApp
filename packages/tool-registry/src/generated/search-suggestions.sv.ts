@@ -1574,6 +1574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "HDF5-visare",
+    slug: "hdf5-viewer",
+  },
+  {
+    category: "developer",
     name: "Hexredigerare",
     slug: "hex-editor",
   },

@@ -1574,6 +1574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "HDF5 뷰어",
+    slug: "hdf5-viewer",
+  },
+  {
+    category: "developer",
     name: "16진수 편집기",
     slug: "hex-editor",
   },

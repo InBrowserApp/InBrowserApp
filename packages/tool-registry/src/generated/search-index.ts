@@ -40544,6 +40544,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "hdf5-viewer",
+    category: "developer",
+    icon: "database",
+    tags: [
+      "hdf5",
+      "h5",
+      "hdf",
+      "dataset",
+      "attributes",
+      "array",
+      "scientific data",
+    ],
+    locales: {
+      ar: {
+        name: "عارض HDF5",
+        description:
+          "افتح ملفات ‎.h5 و‎.hdf5 في متصفحك. استكشف المجموعات ومجموعات البيانات، واقرأ السمات، وعاين مقاطع من صفائف متعددة الأبعاد محليًا.",
+      },
+      de: {
+        name: "HDF5-Betrachter",
+        description:
+          "Öffnen Sie .h5- und .hdf5-Dateien im Browser. Erkunden Sie Gruppen und Datensätze, lesen Sie Attribute und betrachten Sie Ausschnitte mehrdimensionaler Arrays lokal.",
+      },
+      en: {
+        name: "HDF5 Viewer",
+        description:
+          "Open .h5 and .hdf5 files in your browser. Explore groups and datasets, read attributes, and preview slices of multidimensional arrays locally.",
+      },
+      es: {
+        name: "Visor HDF5",
+        description:
+          "Abre archivos .h5 y .hdf5 en el navegador. Explora grupos y conjuntos de datos, lee atributos y previsualiza secciones de matrices multidimensionales localmente.",
+      },
+      fr: {
+        name: "Visionneuse HDF5",
+        description:
+          "Ouvrez des fichiers .h5 et .hdf5 dans votre navigateur. Explorez les groupes et les jeux de données, consultez les attributs et prévisualisez localement des tranches de tableaux multidimensionnels.",
+      },
+      he: {
+        name: "מציג HDF5",
+        description:
+          "פתחו קובצי ‎.h5 ו־‎.hdf5 בדפדפן. סיירו בקבוצות ובערכות נתונים, קראו מאפיינים והציגו מקטעים ממערכים רב־ממדיים באופן מקומי.",
+      },
+      hi: {
+        name: "HDF5 व्यूअर",
+        description:
+          "अपने ब्राउज़र में .h5 और .hdf5 फ़ाइलें खोलें। समूह और डेटासेट देखें, विशेषताएँ पढ़ें और बहुआयामी सरणियों के स्लाइस का प्रीव्यू अपने डिवाइस पर देखें।",
+      },
+      id: {
+        name: "Penampil HDF5",
+        description:
+          "Buka file .h5 dan .hdf5 di browser. Jelajahi grup dan set data, baca atribut, dan pratinjau irisan array multidimensi secara lokal.",
+      },
+      it: {
+        name: "Visualizzatore HDF5",
+        description:
+          "Apri file .h5 e .hdf5 nel browser. Esplora gruppi e set di dati, leggi gli attributi e visualizza in anteprima sezioni di array multidimensionali in locale.",
+      },
+      ja: {
+        name: "HDF5 ビューアー",
+        description:
+          "ブラウザーで .h5 または .hdf5 ファイルを開きます。グループやデータセットを調べ、属性を読み取り、多次元配列のスライスをローカルでプレビューできます。",
+      },
+      ko: {
+        name: "HDF5 뷰어",
+        description:
+          "브라우저에서 .h5 및 .hdf5 파일을 엽니다. 그룹과 데이터셋을 살펴보고 특성을 읽으며 다차원 배열의 슬라이스를 기기에서 미리 봅니다.",
+      },
+      ms: {
+        name: "Pemapar HDF5",
+        description:
+          "Buka fail .h5 dan .hdf5 dalam pelayar anda. Terokai kumpulan dan set data, baca atribut dan pratonton hirisan tatasusunan berbilang dimensi secara setempat.",
+      },
+      nl: {
+        name: "HDF5-viewer",
+        description:
+          "Open .h5- en .hdf5-bestanden in je browser. Verken groepen en datasets, lees attributen en bekijk lokaal uitsneden van multidimensionale arrays.",
+      },
+      no: {
+        name: "HDF5-viser",
+        description:
+          "Åpne .h5- og .hdf5-filer i nettleseren. Utforsk grupper og datasett, les attributter og forhåndsvis utsnitt av flerdimensjonale arrayer lokalt.",
+      },
+      pl: {
+        name: "Przeglądarka HDF5",
+        description:
+          "Otwieraj pliki .h5 i .hdf5 w przeglądarce. Przeglądaj grupy i zbiory danych, odczytuj atrybuty i wyświetlaj fragmenty tablic wielowymiarowych na swoim urządzeniu.",
+      },
+      pt: {
+        name: "Visualizador HDF5",
+        description:
+          "Abra ficheiros .h5 e .hdf5 no navegador. Explore grupos e conjuntos de dados, leia atributos e pré-visualize secções de arrays multidimensionais localmente.",
+      },
+      ru: {
+        name: "Просмотр HDF5",
+        description:
+          "Открывайте файлы .h5 и .hdf5 в браузере. Изучайте группы и наборы данных, читайте атрибуты и просматривайте срезы многомерных массивов на своём устройстве.",
+      },
+      sv: {
+        name: "HDF5-visare",
+        description:
+          "Öppna .h5- och .hdf5-filer i webbläsaren. Utforska grupper och dataset, läs attribut och förhandsgranska utsnitt av flerdimensionella arrayer lokalt.",
+      },
+      th: {
+        name: "ตัวดู HDF5",
+        description:
+          "เปิดไฟล์ .h5 และ .hdf5 ในเบราว์เซอร์ สำรวจกลุ่มและชุดข้อมูล อ่านแอตทริบิวต์ และดูตัวอย่างส่วนตัดของอาร์เรย์หลายมิติบนอุปกรณ์",
+      },
+      tr: {
+        name: "HDF5 Görüntüleyici",
+        description:
+          "Tarayıcınızda .h5 ve .hdf5 dosyalarını açın. Grupları ve veri kümelerini inceleyin, öznitelikleri okuyun ve çok boyutlu dizilerin dilimlerini cihazınızda önizleyin.",
+      },
+      vi: {
+        name: "Trình xem HDF5",
+        description:
+          "Mở tệp .h5 và .hdf5 trong trình duyệt. Khám phá nhóm và tập dữ liệu, đọc thuộc tính và xem trước lát cắt của mảng đa chiều ngay trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "HDF5 查看器",
+        description:
+          "在浏览器中打开 .h5 和 .hdf5 文件。浏览组和数据集，读取属性，并在本地预览多维数组的切片。",
+      },
+      "zh-TW": {
+        name: "HDF5 檢視器",
+        description:
+          "在瀏覽器中開啟 .h5 和 .hdf5 檔案。瀏覽群組和資料集、讀取屬性，並在本機預覽多維陣列的切片。",
+      },
+    },
+  },
+  {
     slug: "hex-editor",
     category: "developer",
     icon: "binary",
