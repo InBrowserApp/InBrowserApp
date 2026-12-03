@@ -1,0 +1,4 @@
+{
+  "name": "Konverter XRechnung og ZUGFeRD til CSV",
+  "description": "Konverter flere XRechnung XML-, ZUGFeRD- eller Factur-X-fakturaer til én CSV-fil. Kontroller leverandører, fakturanumre, merverdiavgift og totalbeløp, og last ned alle fakturaene til Excel eller et annet regnearkprogram."
+}

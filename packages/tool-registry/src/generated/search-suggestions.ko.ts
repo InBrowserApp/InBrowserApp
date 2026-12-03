@@ -3873,6 +3873,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xrd-pattern-annotator",
   },
   {
+    category: "finance",
+    name: "XRechnung 및 ZUGFeRD를 CSV로 변환",
+    slug: "xrechnung-zugferd-to-csv",
+  },
+  {
     category: "crypto",
     name: "xxHash (XXH3 128) 해시 텍스트 또는 파일",
     slug: "xxhash-xxh3-128-hash-text-or-file",

@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển XRechnung và ZUGFeRD sang CSV",
+  "description": "Gộp nhiều hóa đơn XRechnung XML, ZUGFeRD hoặc Factur-X vào một tệp CSV. Xem trước nhà cung cấp, số hóa đơn, thuế GTGT và tổng tiền rồi tải xuống để mở bằng Excel hoặc ứng dụng bảng tính khác."
+}

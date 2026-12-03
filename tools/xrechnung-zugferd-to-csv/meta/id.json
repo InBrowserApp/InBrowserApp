@@ -1,0 +1,4 @@
+{
+  "name": "Konverter XRechnung dan ZUGFeRD ke CSV",
+  "description": "Gabungkan beberapa faktur XRechnung XML, ZUGFeRD, atau Factur-X dalam satu CSV. Pratinjau pemasok, nomor faktur, PPN, dan total, lalu unduh untuk dibuka di Excel atau aplikasi spreadsheet lain."
+}

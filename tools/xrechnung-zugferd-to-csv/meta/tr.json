@@ -1,0 +1,4 @@
+{
+  "name": "XRechnung ve ZUGFeRD Faturalarını CSV’ye Dönüştürme",
+  "description": "Birden fazla XRechnung XML, ZUGFeRD veya Factur-X faturasını tek CSV dosyasına dönüştürün. Tedarikçileri, fatura numaralarını, KDV’yi ve toplamları önizleyip tüm faturaları Excel veya başka bir elektronik tablo uygulaması için indirin."
+}

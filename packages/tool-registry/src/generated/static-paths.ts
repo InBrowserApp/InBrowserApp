@@ -71210,6 +71210,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "xrechnung-zugferd-to-csv",
+    language: "ar",
+  },
+  {
+    slug: "xrechnung-zugferd-to-csv",
+    language: "de",
+  },
+  {
+    slug: "xrechnung-zugferd-to-csv",
+    language: "en",
+  },
+  {
+    slug: "xrechnung-zugferd-to-csv",
+    language: "es",
+  },
+  {
+    slug: "xrechnung-zugferd-to-csv",
+    language: "fr",
+  },
+  {
+    slug: "xrechnung-zugferd-to-csv",
+    language: "he",
+  },
+  {
+    slug: "xrechnung-zugferd-to-csv",
+    language: "hi",
+  },
+  {
+    slug: "xrechnung-zugferd-to-csv",
+    language: "id",
+  },
+  {
+    slug: "xrechnung-zugferd-to-csv",
+    language: "it",
+  },
+  {
+    slug: "xrechnung-zugferd-to-csv",
+    language: "ja",
+  },
+  {
+    slug: "xrechnung-zugferd-to-csv",
+    language: "ko",
+  },
+  {
+    slug: "xrechnung-zugferd-to-csv",
+    language: "ms",
+  },
+  {
+    slug: "xrechnung-zugferd-to-csv",
+    language: "nl",
+  },
+  {
+    slug: "xrechnung-zugferd-to-csv",
+    language: "no",
+  },
+  {
+    slug: "xrechnung-zugferd-to-csv",
+    language: "pl",
+  },
+  {
+    slug: "xrechnung-zugferd-to-csv",
+    language: "pt",
+  },
+  {
+    slug: "xrechnung-zugferd-to-csv",
+    language: "ru",
+  },
+  {
+    slug: "xrechnung-zugferd-to-csv",
+    language: "sv",
+  },
+  {
+    slug: "xrechnung-zugferd-to-csv",
+    language: "th",
+  },
+  {
+    slug: "xrechnung-zugferd-to-csv",
+    language: "tr",
+  },
+  {
+    slug: "xrechnung-zugferd-to-csv",
+    language: "vi",
+  },
+  {
+    slug: "xrechnung-zugferd-to-csv",
+    language: "zh-CN",
+  },
+  {
+    slug: "xrechnung-zugferd-to-csv",
+    language: "zh-TW",
+  },
+  {
     slug: "xxhash-xxh3-128-hash-text-or-file",
     language: "ar",
   },

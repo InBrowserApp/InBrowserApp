@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter XRechnung i ZUGFeRD na CSV",
+  "description": "Zbierz wiele faktur XRechnung XML, ZUGFeRD lub Factur-X w jednym pliku CSV. Sprawdź dostawców, numery faktur, VAT i sumy, a następnie pobierz zestawienie do Excela lub innego arkusza."
+}

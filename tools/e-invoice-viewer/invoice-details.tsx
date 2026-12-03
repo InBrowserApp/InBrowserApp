@@ -1,7 +1,7 @@
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import type { Building2 } from "@workspace/ui/icons"
 
-import type { Party } from "./core/model"
+import type { Party } from "@workspace/e-invoice"
 import type English from "./messages/en.json"
 
 export function CopyField({

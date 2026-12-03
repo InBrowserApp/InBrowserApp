@@ -3,9 +3,9 @@ import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
 import { Spinner } from "@workspace/ui/components/ui/spinner"
 import { ReceiptText } from "@workspace/ui/icons"
-import { exampleXml } from "./example"
+import { exampleXml } from "@workspace/e-invoice/example"
 import { InvoiceView } from "./invoice-view"
-import { openInvoice } from "./core/open"
+import { openInvoice } from "@workspace/e-invoice"
 import type English from "./messages/en.json"
 
 type State = { file: File; result?: Awaited<ReturnType<typeof openInvoice>> }

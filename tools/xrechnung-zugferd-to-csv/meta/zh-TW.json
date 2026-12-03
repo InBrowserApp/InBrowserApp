@@ -1,0 +1,4 @@
+{
+  "name": "XRechnung 與 ZUGFeRD 批次轉 CSV",
+  "description": "將多份 XRechnung XML、ZUGFeRD 或 Factur-X 發票彙整成一份 CSV。預覽賣方、發票號碼、加值稅與合計金額，再下載供 Excel 或其他試算表使用。"
+}

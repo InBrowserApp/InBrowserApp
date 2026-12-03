@@ -1,0 +1,4 @@
+{
+  "name": "XRechnung und ZUGFeRD in CSV umwandeln",
+  "description": "Wandeln Sie mehrere XRechnung-XML-Dateien sowie ZUGFeRD- oder Factur-X-Rechnungen in eine CSV-Datei um. Prüfen Sie Lieferanten, Rechnungsnummern, Umsatzsteuer und Summen in der Vorschau und laden Sie den Stapel für Excel oder eine andere Tabellenkalkulation herunter."
+}

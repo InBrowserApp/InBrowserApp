@@ -26325,6 +26325,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["invoice-documents"],
     relatedTools: [
+      "xrechnung-zugferd-to-csv",
       "ofd-invoice-extractor",
       "pdf-viewer",
       "extract-pdf-attachments",
@@ -101680,6 +101681,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["crystal-unit-cell-viewer", "csv-editor"],
   },
   {
+    slug: "xrechnung-zugferd-to-csv",
+    category: "finance",
+    secondaryCategories: ["spreadsheet", "document"],
+    icon: "table-2",
+    tags: [
+      "xrechnung",
+      "zugferd",
+      "factur-x",
+      "e-invoice",
+      "e-rechnung",
+      "csv",
+      "excel",
+      "ubl",
+      "cii",
+      "batch",
+      "vat",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل فواتير XRechnung وZUGFeRD إلى CSV",
+        description:
+          "حوّل عدة فواتير XRechnung XML وZUGFeRD أو Factur-X إلى ملف CSV واحد. عاين بيانات المورّدين وأرقام الفواتير وضريبة القيمة المضافة والإجماليات، ثم نزّل المجموعة لاستخدامها في Excel أو برنامج جداول بيانات آخر.",
+      },
+      de: {
+        name: "XRechnung und ZUGFeRD in CSV umwandeln",
+        description:
+          "Wandeln Sie mehrere XRechnung-XML-Dateien sowie ZUGFeRD- oder Factur-X-Rechnungen in eine CSV-Datei um. Prüfen Sie Lieferanten, Rechnungsnummern, Umsatzsteuer und Summen in der Vorschau und laden Sie den Stapel für Excel oder eine andere Tabellenkalkulation herunter.",
+      },
+      en: {
+        name: "XRechnung & ZUGFeRD to CSV",
+        description:
+          "Convert multiple XRechnung XML and ZUGFeRD or Factur-X invoices to one CSV. Preview suppliers, invoice numbers, VAT, and totals, then download the batch for Excel or another spreadsheet.",
+      },
+      es: {
+        name: "XRechnung y ZUGFeRD a CSV",
+        description:
+          "Convierte varias facturas XRechnung XML, ZUGFeRD o Factur-X en un solo CSV. Revisa proveedores, números de factura, IVA y totales y descarga el lote para Excel u otra hoja de cálculo.",
+      },
+      fr: {
+        name: "XRechnung et ZUGFeRD vers CSV",
+        description:
+          "Convertissez plusieurs factures XRechnung XML, ZUGFeRD ou Factur-X en un seul CSV. Vérifiez les fournisseurs, numéros de facture, montants de TVA et totaux, puis téléchargez le lot pour Excel ou un autre tableur.",
+      },
+      he: {
+        name: "המרת XRechnung ו־ZUGFeRD ל־CSV",
+        description:
+          "המירו כמה חשבוניות XRechnung בפורמט XML וחשבוניות ZUGFeRD או Factur-X לקובץ CSV אחד. בדקו את הספקים, מספרי החשבוניות, המע״מ והסכומים הכוללים, והורידו את כל החשבוניות ל־Excel או לגיליון אלקטרוני אחר.",
+      },
+      hi: {
+        name: "XRechnung और ZUGFeRD से CSV कन्वर्टर",
+        description:
+          "कई XRechnung XML, ZUGFeRD या Factur-X इनवॉइस को एक CSV में बदलें। सप्लायर, इनवॉइस नंबर, VAT और कुल राशि देखें, फिर फ़ाइल Excel या किसी और स्प्रेडशीट ऐप के लिए डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter XRechnung dan ZUGFeRD ke CSV",
+        description:
+          "Gabungkan beberapa faktur XRechnung XML, ZUGFeRD, atau Factur-X dalam satu CSV. Pratinjau pemasok, nomor faktur, PPN, dan total, lalu unduh untuk dibuka di Excel atau aplikasi spreadsheet lain.",
+      },
+      it: {
+        name: "Da XRechnung e ZUGFeRD a CSV",
+        description:
+          "Converti più fatture XRechnung XML, ZUGFeRD o Factur-X in un unico CSV. Visualizza fornitori, numeri di fattura, IVA e totali, poi scarica il lotto per Excel o un altro foglio di calcolo.",
+      },
+      ja: {
+        name: "XRechnung・ZUGFeRDをCSVに変換",
+        description:
+          "複数のXRechnung XML、ZUGFeRD、Factur-X請求書を1つのCSVに変換します。発行者、請求書番号、VAT、合計をプレビューし、Excelなどの表計算ソフト用にまとめてダウンロードできます。",
+      },
+      ko: {
+        name: "XRechnung 및 ZUGFeRD를 CSV로 변환",
+        description:
+          "여러 XRechnung XML, ZUGFeRD 또는 Factur-X 송장을 하나의 CSV로 변환하세요. 공급자, 송장 번호, VAT와 합계를 미리 보고 Excel이나 다른 스프레드시트에서 사용할 수 있도록 한 번에 다운로드합니다.",
+      },
+      ms: {
+        name: "Penukar XRechnung dan ZUGFeRD ke CSV",
+        description:
+          "Gabungkan beberapa e-Invois XRechnung XML, ZUGFeRD atau Factur-X dalam satu CSV. Pratonton pembekal, nombor invois, VAT dan jumlah, kemudian muat turun untuk Excel atau aplikasi hamparan lain.",
+      },
+      nl: {
+        name: "XRechnung en ZUGFeRD naar CSV",
+        description:
+          "Zet meerdere XRechnung-XML-facturen en ZUGFeRD- of Factur-X-facturen om naar één CSV. Bekijk leveranciers, factuurnummers, btw en totalen en download de verzameling voor Excel of een ander spreadsheetprogramma.",
+      },
+      no: {
+        name: "Konverter XRechnung og ZUGFeRD til CSV",
+        description:
+          "Konverter flere XRechnung XML-, ZUGFeRD- eller Factur-X-fakturaer til én CSV-fil. Kontroller leverandører, fakturanumre, merverdiavgift og totalbeløp, og last ned alle fakturaene til Excel eller et annet regnearkprogram.",
+      },
+      pl: {
+        name: "Konwerter XRechnung i ZUGFeRD na CSV",
+        description:
+          "Zbierz wiele faktur XRechnung XML, ZUGFeRD lub Factur-X w jednym pliku CSV. Sprawdź dostawców, numery faktur, VAT i sumy, a następnie pobierz zestawienie do Excela lub innego arkusza.",
+      },
+      pt: {
+        name: "XRechnung e ZUGFeRD para CSV",
+        description:
+          "Converta várias faturas XRechnung em XML, ZUGFeRD ou Factur-X em um único CSV. Confira fornecedores, números de fatura, IVA e totais e baixe o lote para abrir no Excel ou em outra planilha.",
+      },
+      ru: {
+        name: "Конвертер XRechnung и ZUGFeRD в CSV",
+        description:
+          "Преобразуйте несколько счетов-фактур XRechnung XML, ZUGFeRD или Factur-X в один CSV. Проверьте поставщиков, номера, НДС и итоговые суммы, затем скачайте все данные для Excel или другой программы.",
+      },
+      sv: {
+        name: "XRechnung och ZUGFeRD till CSV",
+        description:
+          "Konvertera flera fakturor i XRechnung XML-, ZUGFeRD- eller Factur-X-format till en enda CSV-fil. Granska leverantörer, fakturanummer, moms och totalbelopp och ladda ner resultatet för Excel eller ett annat kalkylprogram.",
+      },
+      th: {
+        name: "แปลง XRechnung และ ZUGFeRD เป็น CSV",
+        description:
+          "รวมใบแจ้งหนี้ XRechnung XML, ZUGFeRD หรือ Factur-X หลายฉบับเป็น CSV ไฟล์เดียว ดูตัวอย่างผู้ขาย เลขที่ใบแจ้งหนี้ ภาษีมูลค่าเพิ่ม และยอดรวมก่อนดาวน์โหลดไปใช้ใน Excel หรือสเปรดชีตอื่น",
+      },
+      tr: {
+        name: "XRechnung ve ZUGFeRD Faturalarını CSV’ye Dönüştürme",
+        description:
+          "Birden fazla XRechnung XML, ZUGFeRD veya Factur-X faturasını tek CSV dosyasına dönüştürün. Tedarikçileri, fatura numaralarını, KDV’yi ve toplamları önizleyip tüm faturaları Excel veya başka bir elektronik tablo uygulaması için indirin.",
+      },
+      vi: {
+        name: "Chuyển XRechnung và ZUGFeRD sang CSV",
+        description:
+          "Gộp nhiều hóa đơn XRechnung XML, ZUGFeRD hoặc Factur-X vào một tệp CSV. Xem trước nhà cung cấp, số hóa đơn, thuế GTGT và tổng tiền rồi tải xuống để mở bằng Excel hoặc ứng dụng bảng tính khác.",
+      },
+      "zh-CN": {
+        name: "XRechnung 和 ZUGFeRD 批量转 CSV",
+        description:
+          "将多份 XRechnung XML、ZUGFeRD 或 Factur-X 发票汇总到一个 CSV。预览销售方、发票号码、增值税和合计金额，再下载到 Excel 或其他电子表格中使用。",
+      },
+      "zh-TW": {
+        name: "XRechnung 與 ZUGFeRD 批次轉 CSV",
+        description:
+          "將多份 XRechnung XML、ZUGFeRD 或 Factur-X 發票彙整成一份 CSV。預覽賣方、發票號碼、加值稅與合計金額，再下載供 Excel 或其他試算表使用。",
+      },
+    },
+    relatedGroups: ["invoice-documents"],
+    relatedTools: ["e-invoice-viewer", "csv-editor", "extract-pdf-attachments"],
+  },
+  {
     slug: "xxhash-xxh3-128-hash-text-or-file",
     category: "crypto",
     icon: "lock",
@@ -128946,6 +129085,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["invoice-documents"],
     relatedTools: [
+      "xrechnung-zugferd-to-csv",
       "ofd-invoice-extractor",
       "pdf-viewer",
       "extract-pdf-attachments",
@@ -204299,6 +204439,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["crystallography"],
     relatedTools: ["crystal-unit-cell-viewer", "csv-editor"],
+  },
+  "xrechnung-zugferd-to-csv": {
+    slug: "xrechnung-zugferd-to-csv",
+    category: "finance",
+    secondaryCategories: ["spreadsheet", "document"],
+    icon: "table-2",
+    tags: [
+      "xrechnung",
+      "zugferd",
+      "factur-x",
+      "e-invoice",
+      "e-rechnung",
+      "csv",
+      "excel",
+      "ubl",
+      "cii",
+      "batch",
+      "vat",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل فواتير XRechnung وZUGFeRD إلى CSV",
+        description:
+          "حوّل عدة فواتير XRechnung XML وZUGFeRD أو Factur-X إلى ملف CSV واحد. عاين بيانات المورّدين وأرقام الفواتير وضريبة القيمة المضافة والإجماليات، ثم نزّل المجموعة لاستخدامها في Excel أو برنامج جداول بيانات آخر.",
+      },
+      de: {
+        name: "XRechnung und ZUGFeRD in CSV umwandeln",
+        description:
+          "Wandeln Sie mehrere XRechnung-XML-Dateien sowie ZUGFeRD- oder Factur-X-Rechnungen in eine CSV-Datei um. Prüfen Sie Lieferanten, Rechnungsnummern, Umsatzsteuer und Summen in der Vorschau und laden Sie den Stapel für Excel oder eine andere Tabellenkalkulation herunter.",
+      },
+      en: {
+        name: "XRechnung & ZUGFeRD to CSV",
+        description:
+          "Convert multiple XRechnung XML and ZUGFeRD or Factur-X invoices to one CSV. Preview suppliers, invoice numbers, VAT, and totals, then download the batch for Excel or another spreadsheet.",
+      },
+      es: {
+        name: "XRechnung y ZUGFeRD a CSV",
+        description:
+          "Convierte varias facturas XRechnung XML, ZUGFeRD o Factur-X en un solo CSV. Revisa proveedores, números de factura, IVA y totales y descarga el lote para Excel u otra hoja de cálculo.",
+      },
+      fr: {
+        name: "XRechnung et ZUGFeRD vers CSV",
+        description:
+          "Convertissez plusieurs factures XRechnung XML, ZUGFeRD ou Factur-X en un seul CSV. Vérifiez les fournisseurs, numéros de facture, montants de TVA et totaux, puis téléchargez le lot pour Excel ou un autre tableur.",
+      },
+      he: {
+        name: "המרת XRechnung ו־ZUGFeRD ל־CSV",
+        description:
+          "המירו כמה חשבוניות XRechnung בפורמט XML וחשבוניות ZUGFeRD או Factur-X לקובץ CSV אחד. בדקו את הספקים, מספרי החשבוניות, המע״מ והסכומים הכוללים, והורידו את כל החשבוניות ל־Excel או לגיליון אלקטרוני אחר.",
+      },
+      hi: {
+        name: "XRechnung और ZUGFeRD से CSV कन्वर्टर",
+        description:
+          "कई XRechnung XML, ZUGFeRD या Factur-X इनवॉइस को एक CSV में बदलें। सप्लायर, इनवॉइस नंबर, VAT और कुल राशि देखें, फिर फ़ाइल Excel या किसी और स्प्रेडशीट ऐप के लिए डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter XRechnung dan ZUGFeRD ke CSV",
+        description:
+          "Gabungkan beberapa faktur XRechnung XML, ZUGFeRD, atau Factur-X dalam satu CSV. Pratinjau pemasok, nomor faktur, PPN, dan total, lalu unduh untuk dibuka di Excel atau aplikasi spreadsheet lain.",
+      },
+      it: {
+        name: "Da XRechnung e ZUGFeRD a CSV",
+        description:
+          "Converti più fatture XRechnung XML, ZUGFeRD o Factur-X in un unico CSV. Visualizza fornitori, numeri di fattura, IVA e totali, poi scarica il lotto per Excel o un altro foglio di calcolo.",
+      },
+      ja: {
+        name: "XRechnung・ZUGFeRDをCSVに変換",
+        description:
+          "複数のXRechnung XML、ZUGFeRD、Factur-X請求書を1つのCSVに変換します。発行者、請求書番号、VAT、合計をプレビューし、Excelなどの表計算ソフト用にまとめてダウンロードできます。",
+      },
+      ko: {
+        name: "XRechnung 및 ZUGFeRD를 CSV로 변환",
+        description:
+          "여러 XRechnung XML, ZUGFeRD 또는 Factur-X 송장을 하나의 CSV로 변환하세요. 공급자, 송장 번호, VAT와 합계를 미리 보고 Excel이나 다른 스프레드시트에서 사용할 수 있도록 한 번에 다운로드합니다.",
+      },
+      ms: {
+        name: "Penukar XRechnung dan ZUGFeRD ke CSV",
+        description:
+          "Gabungkan beberapa e-Invois XRechnung XML, ZUGFeRD atau Factur-X dalam satu CSV. Pratonton pembekal, nombor invois, VAT dan jumlah, kemudian muat turun untuk Excel atau aplikasi hamparan lain.",
+      },
+      nl: {
+        name: "XRechnung en ZUGFeRD naar CSV",
+        description:
+          "Zet meerdere XRechnung-XML-facturen en ZUGFeRD- of Factur-X-facturen om naar één CSV. Bekijk leveranciers, factuurnummers, btw en totalen en download de verzameling voor Excel of een ander spreadsheetprogramma.",
+      },
+      no: {
+        name: "Konverter XRechnung og ZUGFeRD til CSV",
+        description:
+          "Konverter flere XRechnung XML-, ZUGFeRD- eller Factur-X-fakturaer til én CSV-fil. Kontroller leverandører, fakturanumre, merverdiavgift og totalbeløp, og last ned alle fakturaene til Excel eller et annet regnearkprogram.",
+      },
+      pl: {
+        name: "Konwerter XRechnung i ZUGFeRD na CSV",
+        description:
+          "Zbierz wiele faktur XRechnung XML, ZUGFeRD lub Factur-X w jednym pliku CSV. Sprawdź dostawców, numery faktur, VAT i sumy, a następnie pobierz zestawienie do Excela lub innego arkusza.",
+      },
+      pt: {
+        name: "XRechnung e ZUGFeRD para CSV",
+        description:
+          "Converta várias faturas XRechnung em XML, ZUGFeRD ou Factur-X em um único CSV. Confira fornecedores, números de fatura, IVA e totais e baixe o lote para abrir no Excel ou em outra planilha.",
+      },
+      ru: {
+        name: "Конвертер XRechnung и ZUGFeRD в CSV",
+        description:
+          "Преобразуйте несколько счетов-фактур XRechnung XML, ZUGFeRD или Factur-X в один CSV. Проверьте поставщиков, номера, НДС и итоговые суммы, затем скачайте все данные для Excel или другой программы.",
+      },
+      sv: {
+        name: "XRechnung och ZUGFeRD till CSV",
+        description:
+          "Konvertera flera fakturor i XRechnung XML-, ZUGFeRD- eller Factur-X-format till en enda CSV-fil. Granska leverantörer, fakturanummer, moms och totalbelopp och ladda ner resultatet för Excel eller ett annat kalkylprogram.",
+      },
+      th: {
+        name: "แปลง XRechnung และ ZUGFeRD เป็น CSV",
+        description:
+          "รวมใบแจ้งหนี้ XRechnung XML, ZUGFeRD หรือ Factur-X หลายฉบับเป็น CSV ไฟล์เดียว ดูตัวอย่างผู้ขาย เลขที่ใบแจ้งหนี้ ภาษีมูลค่าเพิ่ม และยอดรวมก่อนดาวน์โหลดไปใช้ใน Excel หรือสเปรดชีตอื่น",
+      },
+      tr: {
+        name: "XRechnung ve ZUGFeRD Faturalarını CSV’ye Dönüştürme",
+        description:
+          "Birden fazla XRechnung XML, ZUGFeRD veya Factur-X faturasını tek CSV dosyasına dönüştürün. Tedarikçileri, fatura numaralarını, KDV’yi ve toplamları önizleyip tüm faturaları Excel veya başka bir elektronik tablo uygulaması için indirin.",
+      },
+      vi: {
+        name: "Chuyển XRechnung và ZUGFeRD sang CSV",
+        description:
+          "Gộp nhiều hóa đơn XRechnung XML, ZUGFeRD hoặc Factur-X vào một tệp CSV. Xem trước nhà cung cấp, số hóa đơn, thuế GTGT và tổng tiền rồi tải xuống để mở bằng Excel hoặc ứng dụng bảng tính khác.",
+      },
+      "zh-CN": {
+        name: "XRechnung 和 ZUGFeRD 批量转 CSV",
+        description:
+          "将多份 XRechnung XML、ZUGFeRD 或 Factur-X 发票汇总到一个 CSV。预览销售方、发票号码、增值税和合计金额，再下载到 Excel 或其他电子表格中使用。",
+      },
+      "zh-TW": {
+        name: "XRechnung 與 ZUGFeRD 批次轉 CSV",
+        description:
+          "將多份 XRechnung XML、ZUGFeRD 或 Factur-X 發票彙整成一份 CSV。預覽賣方、發票號碼、加值稅與合計金額，再下載供 Excel 或其他試算表使用。",
+      },
+    },
+    relatedGroups: ["invoice-documents"],
+    relatedTools: ["e-invoice-viewer", "csv-editor", "extract-pdf-attachments"],
   },
   "xxhash-xxh3-128-hash-text-or-file": {
     slug: "xxhash-xxh3-128-hash-text-or-file",

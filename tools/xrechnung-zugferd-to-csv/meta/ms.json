@@ -1,0 +1,4 @@
+{
+  "name": "Penukar XRechnung dan ZUGFeRD ke CSV",
+  "description": "Gabungkan beberapa e-Invois XRechnung XML, ZUGFeRD atau Factur-X dalam satu CSV. Pratonton pembekal, nombor invois, VAT dan jumlah, kemudian muat turun untuk Excel atau aplikasi hamparan lain."
+}

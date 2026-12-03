@@ -1,0 +1,4 @@
+{
+  "name": "XRechnung & ZUGFeRD to CSV",
+  "description": "Convert multiple XRechnung XML and ZUGFeRD or Factur-X invoices to one CSV. Preview suppliers, invoice numbers, VAT, and totals, then download the batch for Excel or another spreadsheet."
+}

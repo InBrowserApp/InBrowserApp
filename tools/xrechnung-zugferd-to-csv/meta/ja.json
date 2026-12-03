@@ -1,0 +1,4 @@
+{
+  "name": "XRechnung・ZUGFeRDをCSVに変換",
+  "description": "複数のXRechnung XML、ZUGFeRD、Factur-X請求書を1つのCSVに変換します。発行者、請求書番号、VAT、合計をプレビューし、Excelなどの表計算ソフト用にまとめてダウンロードできます。"
+}
