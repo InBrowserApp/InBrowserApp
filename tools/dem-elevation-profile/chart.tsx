@@ -4,7 +4,7 @@ import { Download } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { profileCsv } from "./profile-csv"
 import type { ProfileSample } from "./profile"
-import type { Messages } from "./client"
+import type { Messages } from "./messages"
 
 const viewWidth = 460
 const viewHeight = 268

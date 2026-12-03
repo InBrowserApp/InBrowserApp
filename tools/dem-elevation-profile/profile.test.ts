@@ -1,5 +1,9 @@
 import { readFile } from "node:fs/promises"
-import { inspectRaster, northUpGrid } from "@workspace/geospatial/geotiff"
+import {
+  inspectRaster,
+  northUpGrid,
+  previewRaster,
+} from "@workspace/geospatial/geotiff"
 import { describe, expect, it, vi } from "vitest"
 import { distanceFactor, sampleLine } from "./profile"
 import { profileCsv } from "./profile-csv"
@@ -121,4 +125,46 @@ describe("DEM sampling", () => {
       distanceFactor({ GTModelTypeGeoKey: 1, GeographicTypeGeoKey: 4326 })
     ).toBeUndefined()
   })
+})
+
+it("downsamples a large band with bounded windows and nearest-neighbor positions", async () => {
+  const readRasters = vi.fn(async ({ window: [left, top, right, bottom] }) => {
+    expect(right - left).toBeLessThanOrEqual(512)
+    expect(bottom - top).toBeLessThanOrEqual(512)
+    return Float32Array.from(
+      { length: (right - left) * (bottom - top) },
+      (_, index) =>
+        left +
+        (index % (right - left)) +
+        10000 * (top + Math.floor(index / (right - left)))
+    )
+  })
+  const image = {
+    getWidth: () => 3000,
+    getHeight: () => 2000,
+    getTileWidth: () => 512,
+    getFileDirectory: () => ({ getValue: () => 1 }),
+    getTileHeight: () => 512,
+    getArrayForSample: (_band: number, length: number) =>
+      new Float32Array(length),
+    readRasters,
+  } as unknown as Parameters<typeof previewRaster>[0]["image"]
+
+  const tiff = { getImageCount: async () => 1 } as Parameters<
+    typeof previewRaster
+  >[0]["tiff"]
+  const details = {
+    width: 3000,
+    height: 2000,
+    bands: 1,
+    color: false,
+    crs: null,
+    bounds: null,
+    noData: null,
+  }
+  const preview = await previewRaster({ image, tiff, details }, 0)
+  expect([preview.width, preview.height]).toEqual([1400, 933])
+  expect(Array.from(preview.pixels.slice(0, 4))).toEqual([0, 0, 0, 255])
+  expect(Array.from(preview.pixels.slice(-4))).toEqual([255, 255, 255, 255])
+  expect(readRasters).toHaveBeenCalledTimes(24)
 })

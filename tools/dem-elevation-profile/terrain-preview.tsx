@@ -4,7 +4,7 @@ import { Input } from "@workspace/ui/components/ui/input"
 import type { RasterPreview } from "@workspace/geospatial/geotiff"
 import type { PointerEvent } from "react"
 import type { Pixel, Transect } from "./profile"
-import type { Messages } from "./client"
+import type { Messages } from "./messages"
 
 export const exampleLine = (width: number, height: number): Transect => [
   [Math.floor(width * 0.15), Math.floor(height * 0.68)],

@@ -13,11 +13,10 @@ import { Spinner } from "@workspace/ui/components/ui/spinner"
 import { ChartSpline, Folder } from "@workspace/ui/icons"
 import { ProfileChart } from "./chart"
 import { exampleLine, TerrainPreview } from "./terrain-preview"
-import type English from "./messages/en.json"
+import type { Messages } from "./messages"
 import type { ProfileSample, Transect } from "./profile"
 import type { Reply, Request } from "./profile.worker"
 
-export type Messages = typeof English
 type Terrain = Extract<Reply, { type: "ready" }>
 type Result = ProfileSample[] | "sampleError" | "sampling"
 
