@@ -114,15 +114,14 @@ describe("PCB BOM and CPL", () => {
       utils.aoa_to_sheet([["Assembly instructions"]]),
       "Read me"
     )
-    utils.book_append_sheet(
-      book,
-      utils.aoa_to_sheet([
-        ["Designator", "Mid X", "Mid Y"],
-        ["U1", 1200, 0],
-        ["U2", new Date("2026-01-02T00:00:00Z"), 0],
-      ]),
-      "Placement"
-    )
+    const placement = utils.aoa_to_sheet([
+      ["Designator", "Mid X", "Mid Y"],
+      ["U1", 1200, 0],
+      ["U2", new Date("2026-01-02T00:00:00Z"), 0],
+      ["U3", 0, 0],
+    ])
+    placement.B4 = { t: "e", v: 7 }
+    utils.book_append_sheet(book, placement, "Placement")
     const bytes = write(book, {
       type: "array",
       bookType: "xlsx",
@@ -134,6 +133,7 @@ describe("PCB BOM and CPL", () => {
     expect(result?.name).toBe("assembly.xlsx · Placement")
     expect(result?.table.findings).toEqual([
       { kind: "coordinate", file: "CPL", ref: "U2", rows: [3] },
+      { kind: "coordinate", file: "CPL", ref: "U3", rows: [4] },
     ])
     expect(result?.table.refs.get("U1")).toEqual({ ref: "U1", rows: [2] })
   })

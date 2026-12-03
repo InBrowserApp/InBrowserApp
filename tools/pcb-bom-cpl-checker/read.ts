@@ -47,7 +47,9 @@ export async function readAssemblyFile(file: File, kind: InputKind) {
       const sheet = workbook.Sheets[name]
       if (!sheet || (sheet["!type"] && sheet["!type"] !== "sheet")) continue
       const rows = Array.from(sheet["!data"] ?? [], (row) =>
-        Array.from(row ?? [], (cell) => String(cell?.v ?? ""))
+        Array.from(row ?? [], (cell) =>
+          cell?.t === "e" ? "" : String(cell?.v ?? "")
+        )
       )
       const table = readAssembly(rows, kind)
       if (table) return { name: `${file.name} · ${name}`, table }
