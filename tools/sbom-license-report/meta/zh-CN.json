@@ -1,0 +1,4 @@
+{
+  "name": "SBOM 许可证报告",
+  "description": "从 CycloneDX JSON 或 XML 以及 SPDX 2.x JSON 中提取许可证清单。在浏览器中按许可证分组组件、查找缺失的声明并导出 CSV。"
+}

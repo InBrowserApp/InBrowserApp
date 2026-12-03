@@ -3178,6 +3178,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sbom-diff",
   },
   {
+    category: "developer",
+    name: "Laporan Lesen SBOM",
+    slug: "sbom-license-report",
+  },
+  {
     category: "image",
     name: "Penyusun Rajah Saintifik",
     slug: "scientific-figure-panel-maker",

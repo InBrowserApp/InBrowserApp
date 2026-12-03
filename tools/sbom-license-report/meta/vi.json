@@ -1,0 +1,4 @@
+{
+  "name": "Báo cáo giấy phép SBOM",
+  "description": "Trích xuất danh mục giấy phép từ CycloneDX JSON hoặc XML và SPDX 2.x JSON. Nhóm các thành phần theo giấy phép, tìm khai báo còn thiếu và xuất CSV trong trình duyệt."
+}

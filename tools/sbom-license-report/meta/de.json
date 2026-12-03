@@ -1,0 +1,4 @@
+{
+  "name": "SBOM-Lizenzbericht",
+  "description": "Erstelle ein Lizenzinventar aus CycloneDX-JSON oder -XML und SPDX-2.x-JSON. Gruppiere Komponenten nach Lizenz, finde fehlende Deklarationen und exportiere eine CSV-Datei im Browser."
+}

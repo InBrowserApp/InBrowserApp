@@ -1,0 +1,4 @@
+{
+  "name": "Laporan Lesen SBOM",
+  "description": "Ekstrak inventori lesen daripada CycloneDX JSON atau XML dan SPDX 2.x JSON. Kumpulkan komponen mengikut lesen, cari pengisytiharan yang tiada dan eksport CSV dalam pelayar anda."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Relatório de licenças de SBOM",
+  "description": "Extraia um inventário de licenças de arquivos CycloneDX JSON ou XML e SPDX 2.x JSON. Agrupe componentes por licença, encontre declarações ausentes e exporte um CSV no navegador."
+}

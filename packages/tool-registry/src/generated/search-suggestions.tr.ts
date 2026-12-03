@@ -3178,6 +3178,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sbom-diff",
   },
   {
+    category: "developer",
+    name: "SBOM Lisans Raporu",
+    slug: "sbom-license-report",
+  },
+  {
     category: "image",
     name: "Bilimsel Şekil Oluşturucu",
     slug: "scientific-figure-panel-maker",

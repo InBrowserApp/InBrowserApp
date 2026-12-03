@@ -1,0 +1,4 @@
+{
+  "name": "Raport licencji SBOM",
+  "description": "Utwórz zestawienie licencji z pliku CycloneDX JSON lub XML albo SPDX 2.x JSON. Grupuj komponenty według licencji, znajdź brakujące deklaracje i wyeksportuj CSV w przeglądarce."
+}

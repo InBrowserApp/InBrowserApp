@@ -1,0 +1,4 @@
+{
+  "name": "SBOM 授權條款報告",
+  "description": "從 CycloneDX JSON 或 XML 及 SPDX 2.x JSON 擷取授權條款清單。在瀏覽器中依授權條款分組元件、找出缺少的宣告，並匯出 CSV。"
+}

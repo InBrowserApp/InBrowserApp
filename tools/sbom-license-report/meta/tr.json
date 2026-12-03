@@ -1,0 +1,4 @@
+{
+  "name": "SBOM Lisans Raporu",
+  "description": "CycloneDX JSON veya XML ve SPDX 2.x JSON dosyalarından lisans envanteri çıkarın. Bileşenleri lisansa göre gruplandırın, eksik beyanları bulun ve tarayıcınızda CSV olarak dışa aktarın."
+}

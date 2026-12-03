@@ -58422,6 +58422,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sbom-license-report",
+    language: "ar",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "de",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "en",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "es",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "fr",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "he",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "hi",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "id",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "it",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "ja",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "ko",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "ms",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "nl",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "no",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "pl",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "pt",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "ru",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "sv",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "th",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "tr",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "vi",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "zh-CN",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "zh-TW",
+  },
+  {
     slug: "scientific-figure-panel-maker",
     language: "ar",
   },
