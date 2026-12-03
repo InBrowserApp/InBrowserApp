@@ -1,0 +1,23 @@
+{
+  "open": "Abrir textura",
+  "replace": "Cambiar textura",
+  "clear": "Cerrar textura",
+  "reader": "Visor de texturas",
+  "focus": "Ampliar vista previa",
+  "exitFocus": "Salir de la vista ampliada",
+  "releaseFile": "Suelta para abrir la textura",
+  "drop": "Arrastra aquí una textura .dds o .ktx2",
+  "privacy": "Tu archivo permanece en este navegador.",
+  "example": "Probar un ejemplo",
+  "loading": "Abriendo textura…",
+  "invalid": "No se pudo leer este archivo de textura. Elige un archivo DDS o KTX2 válido.",
+  "unsupported": "Este tipo de textura o codificación no es compatible. Consulta los formatos compatibles más abajo.",
+  "tooLarge": "Esta textura supera las dimensiones máximas admitidas por tu navegador.",
+  "renderError": "No se pudo renderizar la textura. Prueba con un navegador compatible con WebGL 2 y este formato de textura.",
+  "color": "Color",
+  "alpha": "Alfa",
+  "view": "Canal de vista previa",
+  "dimensions": "{width} × {height} px",
+  "alphaLegend": "El negro es transparente. El blanco es opaco.",
+  "colorLegend": "El fondo de cuadrícula muestra las zonas transparentes."
+}

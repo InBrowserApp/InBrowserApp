@@ -1,0 +1,23 @@
+{
+  "open": "Buka tekstur",
+  "replace": "Ganti tekstur",
+  "clear": "Tutup tekstur",
+  "reader": "Penampil tekstur",
+  "focus": "Fokuskan pratinjau",
+  "exitFocus": "Keluar dari pratinjau fokus",
+  "releaseFile": "Lepaskan untuk membuka tekstur",
+  "drop": "Jatuhkan tekstur .dds atau .ktx2 di sini",
+  "privacy": "File Anda tetap berada di browser ini.",
+  "example": "Coba contoh",
+  "loading": "Membuka tekstur…",
+  "invalid": "File tekstur ini tidak dapat dibaca. Pilih file DDS atau KTX2 yang valid.",
+  "unsupported": "Jenis atau pengodean tekstur ini tidak didukung. Lihat format yang didukung di bawah.",
+  "tooLarge": "Tekstur ini melebihi dimensi maksimum yang didukung browser Anda.",
+  "renderError": "Tekstur tidak dapat ditampilkan. Coba browser dengan WebGL 2 dan dukungan untuk format tekstur ini.",
+  "color": "Warna",
+  "alpha": "Alfa",
+  "view": "Saluran pratinjau",
+  "dimensions": "{width} × {height} px",
+  "alphaLegend": "Hitam berarti transparan. Putih berarti tidak transparan.",
+  "colorLegend": "Pola kotak-kotak menandai area transparan."
+}

@@ -1,0 +1,23 @@
+{
+  "open": "Apri texture",
+  "replace": "Sostituisci texture",
+  "clear": "Chiudi texture",
+  "reader": "Visualizzatore di texture",
+  "focus": "Ingrandisci anteprima",
+  "exitFocus": "Esci dall’anteprima ingrandita",
+  "releaseFile": "Rilascia per aprire la texture",
+  "drop": "Trascina qui una texture .dds o .ktx2",
+  "privacy": "Il file rimane in questo browser.",
+  "example": "Prova un esempio",
+  "loading": "Apertura della texture…",
+  "invalid": "Impossibile leggere il file della texture. Scegli un file DDS o KTX2 valido.",
+  "unsupported": "Questo tipo di texture o codifica non è supportato. Consulta i formati supportati qui sotto.",
+  "tooLarge": "La texture supera le dimensioni massime supportate dal browser.",
+  "renderError": "Impossibile visualizzare la texture. Prova un browser che supporti WebGL 2 e questo formato di texture.",
+  "color": "Colore",
+  "alpha": "Alfa",
+  "view": "Canale dell’anteprima",
+  "dimensions": "{width} × {height} px",
+  "alphaLegend": "Il nero è trasparente. Il bianco è opaco.",
+  "colorLegend": "La scacchiera indica le aree trasparenti."
+}

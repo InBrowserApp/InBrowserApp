@@ -1,0 +1,23 @@
+{
+  "open": "Open texture",
+  "replace": "Replace texture",
+  "clear": "Close texture",
+  "reader": "Texture viewer",
+  "focus": "Focus preview",
+  "exitFocus": "Exit focus preview",
+  "releaseFile": "Release to open the texture",
+  "drop": "Drop a .dds or .ktx2 texture here",
+  "privacy": "Your file stays in this browser.",
+  "example": "Try an example",
+  "loading": "Opening texture…",
+  "invalid": "Could not read this texture file. Choose a valid DDS or KTX2 file.",
+  "unsupported": "This texture type or encoding is unsupported. See the supported formats below.",
+  "tooLarge": "This texture exceeds the maximum dimensions supported by your browser.",
+  "renderError": "Could not render the texture. Try a browser with WebGL 2 and support for this texture format.",
+  "color": "Color",
+  "alpha": "Alpha",
+  "view": "Preview channel",
+  "dimensions": "{width} × {height} px",
+  "alphaLegend": "Black is transparent. White is opaque.",
+  "colorLegend": "The checkerboard shows transparent areas."
+}

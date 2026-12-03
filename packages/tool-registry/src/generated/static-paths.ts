@@ -16286,6 +16286,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dds-ktx2-viewer",
+    language: "ar",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "de",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "en",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "es",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "fr",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "he",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "hi",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "id",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "it",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "ja",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "ko",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "ms",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "nl",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "no",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "pl",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "pt",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "ru",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "sv",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "th",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "tr",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "vi",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "dead-pixel-test",
     language: "ar",
   },

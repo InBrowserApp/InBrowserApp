@@ -1,0 +1,23 @@
+{
+  "open": "Ouvrir une texture",
+  "replace": "Remplacer la texture",
+  "clear": "Fermer la texture",
+  "reader": "Visionneuse de textures",
+  "focus": "Agrandir l’aperçu",
+  "exitFocus": "Quitter l’aperçu agrandi",
+  "releaseFile": "Relâchez pour ouvrir la texture",
+  "drop": "Déposez une texture .dds ou .ktx2 ici",
+  "privacy": "Votre fichier reste dans ce navigateur.",
+  "example": "Essayer un exemple",
+  "loading": "Ouverture de la texture…",
+  "invalid": "Impossible de lire ce fichier de texture. Choisissez un fichier DDS ou KTX2 valide.",
+  "unsupported": "Ce type de texture ou cet encodage n’est pas pris en charge. Consultez les formats pris en charge ci-dessous.",
+  "tooLarge": "Cette texture dépasse les dimensions maximales prises en charge par votre navigateur.",
+  "renderError": "Impossible d’afficher la texture. Essayez un navigateur compatible avec WebGL 2 et ce format de texture.",
+  "color": "Couleur",
+  "alpha": "Alpha",
+  "view": "Canal à prévisualiser",
+  "dimensions": "{width} × {height} px",
+  "alphaLegend": "Le noir est transparent. Le blanc est opaque.",
+  "colorLegend": "Le damier indique les zones transparentes."
+}

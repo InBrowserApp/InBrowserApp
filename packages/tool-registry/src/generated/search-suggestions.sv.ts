@@ -888,6 +888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dcp-package-checker",
   },
   {
+    category: "image",
+    name: "Visa DDS- och KTX2-texturer",
+    slug: "dds-ktx2-viewer",
+  },
+  {
     category: "device",
     name: "Test av döda pixlar",
     slug: "dead-pixel-test",

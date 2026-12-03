@@ -1,0 +1,23 @@
+{
+  "open": "Åpne tekstur",
+  "replace": "Bytt tekstur",
+  "clear": "Lukk tekstur",
+  "reader": "Teksturviser",
+  "focus": "Fokuser forhåndsvisningen",
+  "exitFocus": "Lukk fokusvisning",
+  "releaseFile": "Slipp for å åpne teksturen",
+  "drop": "Slipp en .dds- eller .ktx2-tekstur her",
+  "privacy": "Filen blir værende i denne nettleseren.",
+  "example": "Prøv et eksempel",
+  "loading": "Åpner tekstur…",
+  "invalid": "Kunne ikke lese teksturfilen. Velg en gyldig DDS- eller KTX2-fil.",
+  "unsupported": "Denne teksturtypen eller kodingen støttes ikke. Se støttede formater nedenfor.",
+  "tooLarge": "Teksturen overskrider de største dimensjonene nettleseren støtter.",
+  "renderError": "Kunne ikke vise teksturen. Prøv en nettleser som støtter WebGL 2 og dette teksturformatet.",
+  "color": "Farge",
+  "alpha": "Alfa",
+  "view": "Forhåndsvisningskanal",
+  "dimensions": "{width} × {height} px",
+  "alphaLegend": "Svart er gjennomsiktig. Hvitt er ugjennomsiktig.",
+  "colorLegend": "Rutemønsteret viser gjennomsiktige områder."
+}

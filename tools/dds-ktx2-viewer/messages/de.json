@@ -1,0 +1,23 @@
+{
+  "open": "Textur öffnen",
+  "replace": "Textur ersetzen",
+  "clear": "Textur schließen",
+  "reader": "Texturbetrachter",
+  "focus": "Vorschau fokussieren",
+  "exitFocus": "Fokusansicht verlassen",
+  "releaseFile": "Loslassen, um die Textur zu öffnen",
+  "drop": "Eine .dds- oder .ktx2-Textur hier ablegen",
+  "privacy": "Deine Datei bleibt in diesem Browser.",
+  "example": "Beispiel ausprobieren",
+  "loading": "Textur wird geöffnet…",
+  "invalid": "Diese Texturdatei konnte nicht gelesen werden. Wähle eine gültige DDS- oder KTX2-Datei.",
+  "unsupported": "Dieser Texturtyp oder diese Kodierung wird nicht unterstützt. Die unterstützten Formate findest du unten.",
+  "tooLarge": "Diese Textur überschreitet die von deinem Browser unterstützten maximalen Abmessungen.",
+  "renderError": "Die Textur konnte nicht dargestellt werden. Versuche es mit einem Browser, der WebGL 2 und dieses Texturformat unterstützt.",
+  "color": "Farbe",
+  "alpha": "Alpha",
+  "view": "Vorschaukanal",
+  "dimensions": "{width} × {height} px",
+  "alphaLegend": "Schwarz ist transparent. Weiß ist deckend.",
+  "colorLegend": "Das Schachbrettmuster zeigt transparente Bereiche."
+}

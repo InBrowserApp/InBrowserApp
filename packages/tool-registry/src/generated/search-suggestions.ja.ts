@@ -888,6 +888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dcp-package-checker",
   },
   {
+    category: "image",
+    name: "DDS / KTX2 テクスチャビューアー",
+    slug: "dds-ktx2-viewer",
+  },
+  {
     category: "device",
     name: "ドット抜けテスト",
     slug: "dead-pixel-test",

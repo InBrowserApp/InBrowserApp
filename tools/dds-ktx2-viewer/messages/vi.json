@@ -1,0 +1,23 @@
+{
+  "open": "Mở kết cấu",
+  "replace": "Thay kết cấu",
+  "clear": "Đóng kết cấu",
+  "reader": "Trình xem kết cấu",
+  "focus": "Tập trung vào bản xem trước",
+  "exitFocus": "Thoát chế độ xem tập trung",
+  "releaseFile": "Thả để mở kết cấu",
+  "drop": "Thả kết cấu .dds hoặc .ktx2 vào đây",
+  "privacy": "Tệp của bạn ở lại trong trình duyệt này.",
+  "example": "Dùng thử ví dụ",
+  "loading": "Đang mở kết cấu…",
+  "invalid": "Không thể đọc tệp kết cấu này. Hãy chọn tệp DDS hoặc KTX2 hợp lệ.",
+  "unsupported": "Loại hoặc mã hóa kết cấu này không được hỗ trợ. Xem các định dạng được hỗ trợ bên dưới.",
+  "tooLarge": "Kết cấu này vượt quá kích thước tối đa mà trình duyệt hỗ trợ.",
+  "renderError": "Không thể hiển thị kết cấu. Hãy thử trình duyệt có WebGL 2 và hỗ trợ định dạng kết cấu này.",
+  "color": "Màu",
+  "alpha": "Alpha",
+  "view": "Kênh xem trước",
+  "dimensions": "{width} × {height} px",
+  "alphaLegend": "Màu đen là trong suốt. Màu trắng là không trong suốt.",
+  "colorLegend": "Nền ô caro cho biết các vùng trong suốt."
+}
