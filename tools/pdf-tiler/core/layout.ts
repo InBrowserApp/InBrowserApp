@@ -51,7 +51,7 @@ type Sheet = Size & {
   step: Size
 }
 
-export type Grid = { columns: number; rows: number; sheets: number }
+type Grid = { columns: number; rows: number; sheets: number }
 
 export type Layout =
   | { error: "invalidSettings" | "tooManySheets" }
