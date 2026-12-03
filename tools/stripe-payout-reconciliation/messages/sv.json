@@ -42,5 +42,6 @@
   "row": "Rad {row} i kontoutdraget",
   "showMore": "Visa fler",
   "emptyReport": "Alla inlästa utbetalningar och bankinsättningar matchar utifrån referensen.",
-  "reportsNeedReview": "Rader att granska"
+  "reportsNeedReview": "Rader att granska",
+  "bankHeader": "Lägg till kolumnnamn på första raden i bankens CSV-fil."
 }

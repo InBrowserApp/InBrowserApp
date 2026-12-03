@@ -42,5 +42,6 @@
   "row": "Fila bancaria {row}",
   "showMore": "Mostrar más",
   "emptyReport": "Todas las transferencias y los abonos bancarios cargados coinciden por referencia.",
-  "reportsNeedReview": "Filas para revisar"
+  "reportsNeedReview": "Filas para revisar",
+  "bankHeader": "Añade los nombres de las columnas en la primera fila del CSV bancario."
 }

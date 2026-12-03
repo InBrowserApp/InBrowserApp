@@ -42,5 +42,6 @@
   "row": "Rij {row} van het bankafschrift",
   "showMore": "Meer weergeven",
   "emptyReport": "Alle geladen uitbetalingen en bijschrijvingen zijn op referentie gekoppeld.",
-  "reportsNeedReview": "Te controleren rijen"
+  "reportsNeedReview": "Te controleren rijen",
+  "bankHeader": "Zet de kolomnamen op de eerste rij van de bank-CSV."
 }

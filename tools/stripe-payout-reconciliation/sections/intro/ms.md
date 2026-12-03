@@ -4,6 +4,8 @@ Dalam Stripe, buka **Payout reconciliation** dan muat turun CSV **Itemized** unt
 
 Buka kedua-dua CSV, kemudian pilih lajur tarikh, amaun dan mata wang dalam penyata bank jika perlu. Jika fail tiada lajur mata wang, pilih mata wang akaun bank. Gunakan unit utama mata wang seperti `1234.56` USD dan nilai positif bagi amaun yang diterima dalam akaun. Anda boleh memilih lajur rujukan atau keterangan bank untuk membantu pemadanan. Kedua-dua fail diproses dalam pelayar anda.
 
+Tambah nama lajur pada baris pertama CSV bank. Gunakan titik sebagai pemisah perpuluhan untuk amaun dalam eksport Stripe.
+
 ## Semak padanan, caj dan bayaran balik bagi setiap pindahan
 
 Alat ini mengumpulkan baris Stripe mengikut ID pindahan, menjumlahkan amaun bersih dan menunjukkan caj serta bayaran balik dalam mata wang pindahan itu. Alat ini mengutamakan padanan menggunakan ID pindahan, kod rujukan atau ID penjejakan yang unik. Jika rujukan sepadan tetapi amaun atau mata wang berbeza, urus niaga berkenaan kekal dalam laporan untuk semakan. Jika tiada rujukan, alat mencadangkan satu kredit bank yang mempunyai amaun dan mata wang sama serta tarikhnya dalam lingkungan tiga hari dari tarikh pindahan Stripe.

@@ -42,5 +42,6 @@
   "row": "Wiersz {row} wyciągu bankowego",
   "showMore": "Pokaż więcej",
   "emptyReport": "Wszystkie wczytane wypłaty i wpływy zostały dopasowane według numeru referencyjnego.",
-  "reportsNeedReview": "Wiersze do weryfikacji"
+  "reportsNeedReview": "Wiersze do weryfikacji",
+  "bankHeader": "Dodaj nazwy kolumn w pierwszym wierszu bankowego pliku CSV."
 }

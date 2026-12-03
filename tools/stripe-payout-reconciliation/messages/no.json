@@ -42,5 +42,6 @@
   "row": "Rad {row} i kontoutskriften",
   "showMore": "Vis flere",
   "emptyReport": "Det er funnet samsvar via referanse for alle innleste utbetalinger og bankinnbetalinger.",
-  "reportsNeedReview": "Rader å gjennomgå"
+  "reportsNeedReview": "Rader å gjennomgå",
+  "bankHeader": "Legg til kolonnenavn på første rad i bankens CSV-fil."
 }

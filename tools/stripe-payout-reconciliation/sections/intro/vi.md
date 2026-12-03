@@ -4,6 +4,8 @@ Trong Stripe, mở **Payout reconciliation** và tải CSV **Itemized** cho các
 
 Mở cả hai tệp CSV, rồi chọn cột ngày, số tiền và tiền tệ trong sao kê nếu cần. Nếu tệp không có cột tiền tệ, hãy chọn tiền tệ của tài khoản ngân hàng. Nhập số tiền theo đơn vị tiền tệ chính, ví dụ `1234.56` USD. Số tiền nhận vào tài khoản phải là số dương. Có thể chọn thêm cột tham chiếu hoặc nội dung giao dịch để hỗ trợ đối chiếu. Cả hai tệp đều được xử lý trong trình duyệt.
 
+Thêm tên cột vào hàng đầu tiên của tệp CSV ngân hàng. Dùng dấu chấm làm dấu phân cách thập phân cho số tiền khi xuất từ Stripe.
+
 ## Kiểm tra khoản khớp, phí và tiền hoàn theo từng đợt chi trả
 
 Công cụ nhóm các dòng của Stripe theo mã khoản chi trả, cộng số tiền ròng và hiển thị phí cùng tiền hoàn theo loại tiền tệ của từng đợt. Công cụ ưu tiên ghép theo mã khoản chi trả, mã tham chiếu hoặc mã truy vết duy nhất. Mục khớp tham chiếu nhưng lệch số tiền hoặc tiền tệ sẽ được giữ lại để rà soát. Khi không có tham chiếu, công cụ đề xuất khoản ghi có duy nhất có cùng số tiền và tiền tệ trong khoảng ba ngày so với ngày chi trả Stripe.

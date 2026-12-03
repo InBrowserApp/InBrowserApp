@@ -1,6 +1,11 @@
 import { expect, it } from "vitest"
 
-import { formatAmount, parseAmount, parseDate } from "./amount-date"
+import {
+  formatAmount,
+  parseAmount,
+  parseBankAmount,
+  parseDate,
+} from "./amount-date"
 import {
   InputError,
   detectBankMapping,
@@ -135,7 +140,10 @@ it("honors the mapped date order and ignores debit records", () => {
 })
 
 it("preserves minor units, checks dates, and escapes bank spreadsheet formulas", () => {
-  expect(parseAmount("+1,234.567")).toBe(1234567n)
+  expect(parseBankAmount("+1,234.567")).toBe(1234567n)
+  expect(parseBankAmount("1.234,56")).toBe(1234560n)
+  expect(parseBankAmount("1,234")).toBeNull()
+  expect(parseAmount("1,234")).toBeNull()
   expect(formatAmount(-1234567n)).toBe("-1234.567")
   expect(parseAmount("1.2345")).toBeNull()
   expect(parseDate("2026-02-29")).toBeNull()
@@ -144,4 +152,14 @@ it("preserves minor units, checks dates, and escapes bank spreadsheet formulas",
     "Date,Amount,Currency,Reference\n2026-11-22,22,USD,=SUM(1)"
   )
   expect(exportDifferences(reconcile([], credits))).toContain("'=SUM(1)")
+  const memo = readBank(
+    "Date,Amount,Currency,Reference\n2026-11-22,22,USD,-1-2"
+  )
+  expect(exportDifferences(reconcile([], memo))).toContain("'-1-2")
+})
+
+it("asks for bank headers instead of discarding a headerless first transaction", () => {
+  expect(() =>
+    readBank("2026-11-10,96.40,USD,STRIPE1001\n2026-11-14,75.60,USD,STRIPE1002")
+  ).toThrow(expect.objectContaining({ code: "bankHeader" }))
 })

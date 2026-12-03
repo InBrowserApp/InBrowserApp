@@ -4,6 +4,8 @@ En Stripe, abre **Conciliación de transferencias** y descarga el CSV **Itemized
 
 Abre los dos CSV y asigna las columnas bancarias de fecha, importe y divisa si es necesario. Si el archivo no tiene columna de divisa, selecciona la divisa del extracto. Los importes se expresan en unidades principales, como `1234.56` USD, y el importe bancario debe ser positivo para el dinero recibido. Puedes asignar una columna bancaria de referencia o descripción para ayudar a encontrar coincidencias. Ambos archivos permanecen en tu navegador.
 
+Añade los nombres de las columnas en la primera fila del CSV bancario. Usa el punto como separador decimal de los importes al exportar desde Stripe.
+
 ## Comprueba coincidencias, comisiones y reembolsos por transferencia
 
 La herramienta agrupa las filas de Stripe por ID de transferencia, suma el neto y muestra las comisiones y los reembolsos en esa divisa. Primero busca un ID de transferencia, un token de referencia o un ID de seguimiento único. Una coincidencia por referencia con diferente importe o divisa permanece en el informe para revisión. Sin referencia, se sugiere una coincidencia cuando hay un único abono del mismo importe y divisa en los tres días anteriores o posteriores a la fecha de transferencia de Stripe.

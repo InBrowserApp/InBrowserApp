@@ -4,6 +4,8 @@ Open **Payout reconciliation** in Stripe en download de CSV **Itemized** voor au
 
 Open beide CSV-bestanden en koppel zo nodig de kolommen voor datum, bedrag en valuta uit het bankafschrift. Kies de valuta van de bankrekening als het bestand geen valutakolom heeft. Bedragen staan in hele valuta-eenheden met eventueel decimalen, bijvoorbeeld `1234.56` USD. Inkomende bedragen op het bankafschrift moeten positief zijn. Je kunt ook een kolom met een referentie of omschrijving koppelen om uitbetalingen beter te herkennen. Beide bestanden blijven in je browser.
 
+Zet de kolomnamen op de eerste rij van de bank-CSV. Gebruik in de Stripe-export een punt als decimaalteken voor bedragen.
+
 ## Controleer koppelingen, kosten en terugbetalingen per uitbetaling
 
 De tool groepeert Stripe-rijen per uitbetalings-ID, telt de nettobedragen op en toont de kosten en terugbetalingen in die valuta. Hij zoekt eerst naar een unieke uitbetalings-ID, uitbetalingsreferentie of tracking-ID. Als de referentie overeenkomt maar het bedrag of de valuta afwijkt, blijft de regel in het rapport staan ter controle. Zonder referentie stelt de tool een unieke bijschrijving voor met hetzelfde bedrag en dezelfde valuta binnen drie dagen van de Stripe-uitbetalingsdatum.

@@ -4,12 +4,7 @@ import type { Messages } from "./messages"
 
 const selectStyle =
   "h-9 w-full min-w-0 rounded-lg border border-input bg-background px-2 text-base font-normal focus-visible:border-ring focus-visible:outline-2 focus-visible:outline-ring md:text-sm"
-const fields = [
-  ["date", "date"],
-  ["amount", "amount"],
-  ["currency", "currency"],
-  ["reference", "reference"],
-] as const
+const fields = ["date", "amount", "currency", "reference"] as const
 
 export function BankColumns({
   columns,
@@ -27,12 +22,12 @@ export function BankColumns({
       <legend className="mb-2 text-sm font-semibold">
         {messages.bankMapping}
       </legend>
-      {fields.map(([key, label]) => (
+      {fields.map((key) => (
         <label
           key={key}
           className="grid min-w-0 content-end gap-1.5 text-sm font-medium"
         >
-          {messages[label]}
+          {messages[key]}
           <select
             className={selectStyle}
             value={mapping[key]}

@@ -4,6 +4,8 @@ Na Stripe, abra **Reconciliação de repasses** e baixe o CSV **Itemized** dos r
 
 Abra os dois CSVs e, se necessário, associe as colunas bancárias de data, valor e moeda. Escolha a moeda do extrato quando o arquivo não tiver uma coluna de moeda. Os valores usam unidades principais, como `1234.56` USD, e o valor bancário deve ser positivo para dinheiro recebido. Você pode associar uma coluna de referência ou descrição bancária para ajudar a identificar os repasses. Ambos os arquivos permanecem no navegador.
 
+Adicione os nomes das colunas à primeira linha do CSV bancário. Na exportação da Stripe, use ponto como separador decimal dos valores.
+
 ## Confira correspondências, tarifas e reembolsos por repasse
 
 A ferramenta agrupa as linhas da Stripe por ID do repasse, soma os valores líquidos e mostra tarifas e reembolsos nessa moeda. Primeiro, busca um ID de repasse, token de referência ou ID de rastreamento único. Uma correspondência por referência com valor ou moeda diferente permanece no relatório para revisão. Sem referência, um único crédito com o mesmo valor e moeda, até três dias antes ou depois da data do repasse na Stripe, é sugerido como correspondência.

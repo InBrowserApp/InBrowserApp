@@ -4,6 +4,8 @@
 
 Öppna båda CSV-filerna och koppla vid behov kolumnerna för datum, belopp och valuta i kontoutdraget. Välj kontots valuta om filen saknar en valutakolumn. Belopp ska anges i valutaenheter, exempelvis `1234.56` USD. Beloppet i kontoutdraget ska vara positivt för mottagna pengar. Du kan även koppla en kolumn med bankens referens eller beskrivning för att lättare matcha utbetalningar. Båda filerna stannar i din webbläsare.
 
+Lägg till kolumnnamn på första raden i bankens CSV-fil. Använd punkt som decimaltecken för belopp i Stripe-exporten.
+
 ## Kontrollera matchningar, avgifter och återbetalningar per utbetalning
 
 Verktyget grupperar Stripe-rader efter utbetalnings-ID, summerar nettobeloppet och visar avgifter och återbetalningar i den valutan. Det söker först efter ett unikt utbetalnings-ID, en unik referenskod eller ett unikt spårnings-ID. Om referensen matchar men beloppet eller valutan skiljer sig ligger raden kvar i rapporten för granskning. Om referens saknas föreslår verktyget en unik bankinsättning med samma belopp och valuta inom tre dagar från Stripes utbetalningsdatum.

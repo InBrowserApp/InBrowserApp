@@ -4,6 +4,8 @@ Di Stripe, buka **Payout reconciliation** dan unduh CSV **Itemized** untuk penca
 
 Buka kedua CSV, lalu pilih kolom tanggal, jumlah, dan mata uang pada mutasi bank jika diperlukan. Jika file tidak memiliki kolom mata uang, pilih mata uang rekeningnya. Masukkan jumlah dalam satuan utama mata uang, misalnya `1234.56` USD. Gunakan nilai positif untuk dana masuk. Anda juga dapat memilih kolom referensi atau keterangan bank untuk membantu pencocokan. Kedua file diproses di browser Anda.
 
+Tambahkan nama kolom pada baris pertama CSV bank. Gunakan titik sebagai pemisah desimal untuk nominal pada ekspor Stripe.
+
 ## Periksa kecocokan, biaya, dan pengembalian dana per pencairan
 
 Alat ini mengelompokkan baris Stripe menurut ID pencairan, menjumlahkan nilai bersih, serta menampilkan biaya dan pengembalian dana dalam mata uang terkait. Alat ini mengutamakan kecocokan berdasarkan ID pencairan, kode referensi, atau ID pelacakan unik. Jika referensi cocok tetapi jumlah atau mata uang berbeda, transaksi tetap ditampilkan dalam laporan untuk ditinjau. Tanpa referensi, alat ini menyarankan satu transaksi dana masuk yang memiliki jumlah dan mata uang yang sama serta berselisih paling lama tiga hari dari tanggal pencairan Stripe.

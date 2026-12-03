@@ -2,16 +2,28 @@ export type DateOrder = "iso" | "mdy" | "dmy"
 
 const scale = 1000n
 
-export function parseAmount(input: string) {
-  const value =
-    input.startsWith("(") && input.endsWith(")")
-      ? "-" + input.slice(1, -1)
-      : input
-  const match = /^([+-]?)(\d+|\d{1,3}(?:,\d{3})+)(?:\.(\d{1,3}))?$/.exec(value)
+export function parseAmount(value: string) {
+  const match = /^([+-]?)(\d+)(?:\.(\d{1,3}))?$/.exec(value)
   if (!match) return null
-  const whole = BigInt(match[2]!.replaceAll(",", ""))
+  const whole = BigInt(match[2]!)
   const fraction = BigInt((match[3] ?? "").padEnd(3, "0"))
   return (match[1] === "-" ? -1n : 1n) * (whole * scale + fraction)
+}
+
+export function parseBankAmount(value: string) {
+  if (
+    /^[+-]?\d{1,3}(?:,\d{3})+\.\d{1,3}$/.test(value) ||
+    /^[+-]?\d{1,3}(?:,\d{3}){2,}$/.test(value)
+  ) {
+    return parseAmount(value.replaceAll(",", ""))
+  }
+  if (
+    /^[+-]?\d+,\d{1,2}$/.test(value) ||
+    /^[+-]?\d{1,3}(?:\.\d{3})+,\d{1,3}$/.test(value)
+  ) {
+    return parseAmount(value.replaceAll(".", "").replace(",", "."))
+  }
+  return parseAmount(value)
 }
 
 export function formatAmount(value: bigint) {

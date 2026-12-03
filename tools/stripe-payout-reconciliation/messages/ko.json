@@ -42,5 +42,6 @@
   "row": "은행 {row}행",
   "showMore": "더 보기",
   "emptyReport": "불러온 모든 지급과 은행 입금이 참조 번호로 일치합니다.",
-  "reportsNeedReview": "검토할 행"
+  "reportsNeedReview": "검토할 행",
+  "bankHeader": "은행 CSV의 첫 행에 열 이름을 추가하세요."
 }

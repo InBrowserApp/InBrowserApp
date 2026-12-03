@@ -21,11 +21,6 @@ import { bankSample, stripeSample } from "./sample"
 
 type Statement = { table: Table; filename: string; mapping: BankMapping }
 
-function onlyCurrency(payouts: Payout[]) {
-  const currencies = new Set(payouts.map((payout) => payout.currency))
-  return currencies.size === 1 ? payouts[0]!.currency : ""
-}
-
 function errorMessage(error: InputError, lang: string, messages: Messages) {
   const params: Record<string, string | number> = {
     file: messages[error.source],
@@ -56,7 +51,7 @@ function FilePicker({
   filename: string
   reading: Source | null
   messages: Messages
-  onOpen: (source: Source, file: File) => void
+  onOpen: (source: Source, file: File) => Promise<void>
 }) {
   const id = useId()
   const input = useRef<HTMLInputElement>(null)
@@ -81,7 +76,7 @@ function FilePicker({
         onChange={(event) => {
           const file = event.currentTarget.files?.[0]
           event.currentTarget.value = ""
-          if (file) onOpen(source, file)
+          if (file) void onOpen(source, file)
         }}
       />
       <div className="flex min-w-0 flex-wrap items-center gap-2">
@@ -133,28 +128,16 @@ export default function StripePayoutReconciliation({
       if (source === "stripeCsv") {
         const payouts = readPayouts(table)
         setStripe({ payouts, filename: file.name })
-        setStatement((previous) =>
-          previous && !previous.mapping.statementCurrency
-            ? {
-                ...previous,
-                mapping: {
-                  ...previous.mapping,
-                  statementCurrency: onlyCurrency(payouts),
-                },
-              }
-            : previous
-        )
       } else {
         setStatement({
           table,
           filename: file.name,
-          mapping: detectBankMapping(
-            table,
-            onlyCurrency(stripe?.payouts ?? [])
-          ),
+          mapping: detectBankMapping(table, ""),
         })
       }
     } catch (cause) {
+      if (source === "stripeCsv") setStripe(null)
+      else setStatement(null)
       setError(
         cause instanceof InputError
           ? cause
@@ -205,14 +188,14 @@ export default function StripePayoutReconciliation({
             filename={stripe?.filename ?? ""}
             reading={reading}
             messages={messages}
-            onOpen={(source, file) => void openFile(source, file)}
+            onOpen={openFile}
           />
           <FilePicker
             source="bankCsv"
             filename={statement?.filename ?? ""}
             reading={reading}
             messages={messages}
-            onOpen={(source, file) => void openFile(source, file)}
+            onOpen={openFile}
           />
         </div>
         {statement && (

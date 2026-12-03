@@ -42,5 +42,6 @@
   "row": "Ligne bancaire {row}",
   "showMore": "Afficher plus",
   "emptyReport": "Tous les virements et crédits bancaires chargés correspondent par référence.",
-  "reportsNeedReview": "Lignes à vérifier"
+  "reportsNeedReview": "Lignes à vérifier",
+  "bankHeader": "Ajoutez les noms des colonnes sur la première ligne du CSV bancaire."
 }

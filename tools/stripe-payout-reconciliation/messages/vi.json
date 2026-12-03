@@ -42,5 +42,6 @@
   "row": "Dòng {row} trong sao kê",
   "showMore": "Xem thêm",
   "emptyReport": "Tất cả các khoản chi trả và khoản ghi có đã tải đều khớp theo mã tham chiếu.",
-  "reportsNeedReview": "Các dòng cần rà soát"
+  "reportsNeedReview": "Các dòng cần rà soát",
+  "bankHeader": "Thêm tên cột vào hàng đầu tiên của tệp CSV ngân hàng."
 }

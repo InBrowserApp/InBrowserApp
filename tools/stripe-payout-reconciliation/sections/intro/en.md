@@ -4,6 +4,8 @@ In Stripe, open **Payout reconciliation** and download the **Itemized** CSV for 
 
 Open the two CSVs, then map the bank date, amount, and currency columns if needed. Choose a statement currency when the file has no currency column. Amounts are in major units, such as `1234.56` USD, and the bank amount should be positive for money received. You can map a bank reference or description column to help match payouts. Both files stay in your browser.
 
+Add column names to the first row of the bank CSV. Use a decimal point for amounts in the Stripe export.
+
 ## Check matches, fees, and refunds by payout
 
 The tool groups Stripe rows by payout ID, sums the net, and shows fee and refund activity in that currency. It matches a unique payout ID, reference token, or trace ID first. A reference match with a different amount or currency stays in the report for review. Without a reference, a unique credit with the same amount and currency within three days of the Stripe payout date is a suggested match.

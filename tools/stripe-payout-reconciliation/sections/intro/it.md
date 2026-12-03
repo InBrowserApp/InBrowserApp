@@ -4,6 +4,8 @@ In Stripe, apri **Payout reconciliation** e scarica il CSV **Itemized** per i bo
 
 Apri i due CSV e, se necessario, associa le colonne dell’estratto conto alla data, all’importo e alla valuta. Se il file non ha una colonna per la valuta, seleziona quella del conto bancario. Indica gli importi in unità di valuta, ad esempio `1234.56` USD. Per gli accrediti, l’importo nell’estratto conto deve essere positivo. Puoi associare anche una colonna con il riferimento o la descrizione bancaria per individuare i bonifici. Entrambi i file rimangono nel browser.
 
+Aggiungi i nomi delle colonne nella prima riga del CSV bancario. Usa il punto come separatore decimale per gli importi esportati da Stripe.
+
 ## Controlla corrispondenze, commissioni e rimborsi per bonifico
 
 Lo strumento raggruppa le righe Stripe per ID del bonifico, somma gli importi netti e mostra le commissioni e i rimborsi nella stessa valuta. Cerca prima un ID del bonifico, un codice di riferimento o un ID di tracciamento univoco. Se il riferimento corrisponde ma l’importo o la valuta differiscono, la riga resta nel report per la verifica. In mancanza di un riferimento, lo strumento suggerisce un accredito univoco con lo stesso importo e la stessa valuta entro tre giorni dalla data del bonifico Stripe.

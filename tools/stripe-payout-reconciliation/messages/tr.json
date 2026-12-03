@@ -42,5 +42,6 @@
   "row": "Hesap ekstresinin {row}. satırı",
   "showMore": "Daha fazla göster",
   "emptyReport": "Yüklenen tüm aktarımlar ve banka girişleri referanslarına göre eşleşti.",
-  "reportsNeedReview": "İncelenecek satırlar"
+  "reportsNeedReview": "İncelenecek satırlar",
+  "bankHeader": "Banka CSV dosyasının ilk satırına sütun adlarını ekleyin."
 }

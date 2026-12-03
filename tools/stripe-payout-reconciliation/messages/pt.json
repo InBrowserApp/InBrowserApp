@@ -42,5 +42,6 @@
   "row": "Linha bancária {row}",
   "showMore": "Mostrar mais",
   "emptyReport": "Todos os repasses e créditos bancários carregados correspondem pela referência.",
-  "reportsNeedReview": "Linhas a revisar"
+  "reportsNeedReview": "Linhas a revisar",
+  "bankHeader": "Adicione os nomes das colunas à primeira linha do CSV bancário."
 }

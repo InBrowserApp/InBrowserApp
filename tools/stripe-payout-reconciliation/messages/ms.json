@@ -42,5 +42,6 @@
   "row": "Baris {row} dalam penyata bank",
   "showMore": "Papar lagi",
   "emptyReport": "Semua pindahan dan kredit bank yang dimuatkan sepadan berdasarkan rujukan.",
-  "reportsNeedReview": "Baris untuk disemak"
+  "reportsNeedReview": "Baris untuk disemak",
+  "bankHeader": "Tambah nama lajur pada baris pertama CSV bank."
 }

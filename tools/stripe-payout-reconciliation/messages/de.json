@@ -42,5 +42,6 @@
   "row": "Bankzeile {row}",
   "showMore": "Mehr anzeigen",
   "emptyReport": "Alle geladenen Auszahlungen und Bankgutschriften stimmen anhand der Referenz überein.",
-  "reportsNeedReview": "Zu prüfende Zeilen"
+  "reportsNeedReview": "Zu prüfende Zeilen",
+  "bankHeader": "Trage die Spaltennamen in die erste Zeile der Bank-CSV ein."
 }

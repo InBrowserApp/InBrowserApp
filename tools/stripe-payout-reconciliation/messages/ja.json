@@ -42,5 +42,6 @@
   "row": "銀行明細の {row} 行目",
   "showMore": "さらに表示",
   "emptyReport": "読み込んだ入金と銀行入金はすべて参照番号で照合されました。",
-  "reportsNeedReview": "確認が必要な行"
+  "reportsNeedReview": "確認が必要な行",
+  "bankHeader": "銀行 CSV の1行目に列名を入れてください。"
 }

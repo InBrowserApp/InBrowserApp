@@ -42,5 +42,6 @@
   "row": "银行第 {row} 行",
   "showMore": "显示更多",
   "emptyReport": "所有导入的提现和银行入账均已通过参考编号匹配。",
-  "reportsNeedReview": "待核查的行"
+  "reportsNeedReview": "待核查的行",
+  "bankHeader": "请在银行 CSV 的首行添加列名。"
 }

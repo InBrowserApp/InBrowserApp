@@ -42,5 +42,6 @@
   "row": "Bank row {row}",
   "showMore": "Show more",
   "emptyReport": "All loaded payouts and bank credits match by reference.",
-  "reportsNeedReview": "Rows to review"
+  "reportsNeedReview": "Rows to review",
+  "bankHeader": "Add column names to the first row of the bank CSV."
 }

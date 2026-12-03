@@ -42,5 +42,6 @@
   "row": "Riga {row} dell’estratto conto",
   "showMore": "Mostra altro",
   "emptyReport": "Tutti i bonifici e gli accrediti caricati corrispondono per riferimento.",
-  "reportsNeedReview": "Righe da verificare"
+  "reportsNeedReview": "Righe da verificare",
+  "bankHeader": "Aggiungi i nomi delle colonne nella prima riga del CSV bancario."
 }

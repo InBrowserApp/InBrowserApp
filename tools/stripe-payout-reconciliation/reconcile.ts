@@ -163,6 +163,7 @@ export function exportDifferences(rows: ResultRow[]) {
           credit?.reference ?? "",
           delta === undefined ? "" : formatAmount(delta),
         ]
-      })
+      }),
+    /^(?:[=+@\t\r\n]|-(?!\d+(?:\.\d+)?$))/
   )
 }

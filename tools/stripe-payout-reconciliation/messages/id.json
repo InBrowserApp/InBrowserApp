@@ -42,5 +42,6 @@
   "row": "Baris {row} pada mutasi bank",
   "showMore": "Tampilkan lainnya",
   "emptyReport": "Semua pencairan dan dana masuk yang dimuat cocok berdasarkan referensi.",
-  "reportsNeedReview": "Baris yang perlu ditinjau"
+  "reportsNeedReview": "Baris yang perlu ditinjau",
+  "bankHeader": "Tambahkan nama kolom pada baris pertama CSV bank."
 }

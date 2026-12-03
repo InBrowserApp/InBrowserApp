@@ -42,5 +42,6 @@
   "row": "銀行第 {row} 列",
   "showMore": "顯示更多",
   "emptyReport": "所有載入的撥款與銀行入帳均已透過參考編號匹配。",
-  "reportsNeedReview": "待查核的列"
+  "reportsNeedReview": "待查核的列",
+  "bankHeader": "請在銀行 CSV 的第一列加上欄名。"
 }

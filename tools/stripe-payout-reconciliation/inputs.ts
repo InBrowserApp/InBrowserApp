@@ -1,6 +1,6 @@
 import { CsvRowError, readCsvRows } from "@workspace/record-csv"
 
-import { parseAmount, parseDate } from "./amount-date"
+import { parseAmount, parseBankAmount, parseDate } from "./amount-date"
 import type { DateOrder } from "./amount-date"
 
 export type Source = "stripeCsv" | "bankCsv"
@@ -9,6 +9,7 @@ type Problem =
   | "invalidCsv"
   | "missingHeader"
   | "noRecords"
+  | "bankHeader"
   | "invalidValue"
   | "duplicateTransaction"
   | "inconsistentPayout"
@@ -37,7 +38,17 @@ export function readTable(text: string, source: Source): Table {
     if (!(error instanceof CsvRowError)) throw error
     throw new InputError(source, "invalidCsv", { row: error.row })
   }
-  const [headers = [], ...records] = data
+  const [rawHeaders = [], ...records] = data
+  const headers = rawHeaders.map((name) => name.trim())
+  if (
+    source === "bankCsv" &&
+    headers.some(
+      (name) =>
+        parseDate(name) || parseDate(name, "dmy") || parseDate(name, "mdy")
+    )
+  ) {
+    throw new InputError(source, "bankHeader")
+  }
   const rows = []
   for (const [index, values] of records.entries()) {
     if (values.every((value) => !value.trim())) continue
@@ -47,7 +58,7 @@ export function readTable(text: string, source: Source): Table {
     rows.push({ values, row })
   }
   if (!rows.length) throw new InputError(source, "noRecords")
-  return { headers: headers.map((name) => name.trim()), rows }
+  return { headers, rows }
 }
 
 export type Payout = {
@@ -227,9 +238,14 @@ export function readCredits(table: Table, mapping: BankMapping) {
   const credits: Credit[] = []
   for (const { row, values } of table.rows) {
     const amountText = values[mapping.amount]?.trim() ?? ""
-    // A credit-only column is commonly blank on debit rows.
-    if (!amountText) continue
-    const amount = parseAmount(amountText)
+    // Debit rows may have no credit value or use accounting-style negatives.
+    if (
+      !amountText ||
+      amountText.startsWith("-") ||
+      (amountText.startsWith("(") && amountText.endsWith(")"))
+    )
+      continue
+    const amount = parseBankAmount(amountText)
     if (amount === null)
       throw new InputError("bankCsv", "invalidValue", {
         column: table.headers[mapping.amount]!,

@@ -10,6 +10,18 @@ import type { Messages } from "./messages"
 import { difference, exportDifferences } from "./reconcile"
 import type { ResultRow } from "./reconcile"
 
+function formatDisplayAmount(amount: bigint, currency?: string) {
+  const value = formatAmount(amount)
+  if (!currency) return value
+  const { minimumFractionDigits } = new Intl.NumberFormat("en", {
+    style: "currency",
+    currency,
+  }).resolvedOptions()
+  const [whole, fraction = ""] = value.split(".")
+  const digits = fraction.padEnd(minimumFractionDigits ?? 0, "0")
+  return digits ? `${whole}.${digits}` : whole
+}
+
 function Amount({
   label,
   amount,
@@ -29,7 +41,7 @@ function Amount({
           "—"
         ) : (
           <bdi>
-            {formatAmount(amount)} {currency}
+            {formatDisplayAmount(amount, currency)} {currency}
           </bdi>
         )}
       </dd>
