@@ -1,0 +1,24 @@
+{
+  "input": "Tijdstempels en hoofdstuktitels",
+  "hint": "Voer één hoofdstuk per regel in. Begin met M:SS of H:MM:SS en zet daarna de titel.",
+  "example": "Voorbeeld laden",
+  "generate": "Hoofdstukken maken",
+  "showNotes": "Hoofdstukken voor de afleveringsbeschrijving",
+  "count": "Hoofdstukken klaar: {count}",
+  "copy": "Hoofdstukken kopiëren",
+  "copied": "Hoofdstukken gekopieerd",
+  "copyFailed": "Kopiëren is mislukt",
+  "download": "Hoofdstukken als JSON downloaden",
+  "notesRules": "Begin in afleveringsbeschrijvingen voor Apple Podcasts en Spotify bij 00:00:00 en voeg minstens drie hoofdstukken toe.",
+  "fixErrors": "Corrigeer deze regels om de hoofdstukken te maken.",
+  "lineError": "Regel {line} · {problem}",
+  "invalidTimestamp": "Voer een tijdstempel in, bijvoorbeeld 2:30 of 1:02:30.",
+  "missingTitle": "Voer na de tijdstempel een hoofdstuktitel in.",
+  "duplicate": "Een ander hoofdstuk gebruikt deze tijdstempel al.",
+  "exampleTitles": [
+    "Welkom",
+    "Het verhaal achter de aflevering",
+    "Wat we uit het interview leerden",
+    "Credits en vooruitblik op de volgende aflevering"
+  ]
+}

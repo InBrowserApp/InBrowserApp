@@ -1,0 +1,4 @@
+{
+  "name": "Podcast 章節產生器",
+  "description": "輸入時間戳記與章節標題，即可產生單集簡介用的章節清單，或下載 Podcasting 2.0 章節 JSON 檔。"
+}

@@ -2773,6 +2773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-to-icns-converter",
   },
   {
+    category: "audio",
+    name: "ポッドキャストのチャプター作成",
+    slug: "podcast-chapter-generator",
+  },
+  {
     category: "geo",
     name: "ポリゴンの面積・周長計算",
     slug: "polygon-area-perimeter-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de capítulos para podcasts",
+  "description": "Transforme marcações de tempo e títulos em uma lista de capítulos para a descrição do episódio ou baixe um arquivo JSON de capítulos no formato Podcasting 2.0."
+}

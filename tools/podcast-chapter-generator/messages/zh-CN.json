@@ -1,0 +1,19 @@
+{
+  "input": "时间戳和章节标题",
+  "hint": "每行填写一个章节，先写 M:SS 或 H:MM:SS 格式的时间戳，再写标题。",
+  "example": "载入示例",
+  "generate": "生成章节",
+  "showNotes": "单集简介的章节列表",
+  "count": "已生成 {count} 个章节",
+  "copy": "复制章节",
+  "copied": "已复制章节",
+  "copyFailed": "无法复制章节",
+  "download": "下载章节 JSON",
+  "notesRules": "要在 Apple Podcasts 和 Spotify 的单集简介中添加章节，请从 00:00:00 开始，并至少添加 3 个章节。",
+  "fixErrors": "请修正以下行后再生成章节。",
+  "lineError": "第 {line} 行 · {problem}",
+  "invalidTimestamp": "请输入时间戳，例如 2:30 或 1:02:30。",
+  "missingTitle": "请在时间戳后填写章节标题。",
+  "duplicate": "此时间戳已被另一个章节使用。",
+  "exampleTitles": ["开场", "本集背后的故事", "访谈要点", "致谢与下集预告"]
+}

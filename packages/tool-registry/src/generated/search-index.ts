@@ -71190,6 +71190,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "podcast-chapter-generator",
+    category: "audio",
+    secondaryCategories: ["text"],
+    icon: "list-music",
+    tags: [
+      "podcast",
+      "chapter",
+      "timestamp",
+      "show notes",
+      "podcasting 2.0",
+      "apple podcasts",
+      "spotify",
+      "json",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد فصول البودكاست",
+        description:
+          "حوّل الطوابع الزمنية وعناوين الفصول إلى قائمة لملاحظات حلقة البودكاست أو ملف فصول JSON قابل للتنزيل وفق Podcasting 2.0.",
+      },
+      de: {
+        name: "Podcast-Kapitel erstellen",
+        description:
+          "Erstelle aus Zeitstempeln und Kapiteltiteln eine Kapitelliste für deine Folgenbeschreibung oder lade sie als Podcasting-2.0-JSON-Datei herunter.",
+      },
+      en: {
+        name: "Podcast Chapter Generator",
+        description:
+          "Turn timestamps and chapter titles into a list for your podcast show notes or a downloadable Podcasting 2.0 chapters JSON file.",
+      },
+      es: {
+        name: "Generador de capítulos para pódcast",
+        description:
+          "Convierte marcas de tiempo y títulos en una lista de capítulos para la descripción de tu episodio o en un archivo JSON descargable de Podcasting 2.0.",
+      },
+      fr: {
+        name: "Générateur de chapitres de podcast",
+        description:
+          "Transformez vos codes temporels et titres en liste de chapitres pour la description de votre épisode ou téléchargez un fichier de chapitres JSON au format Podcasting 2.0.",
+      },
+      he: {
+        name: "מחולל מקטעים לפודקאסט",
+        description:
+          "הפכו חותמות זמן וכותרות מקטעים לרשימה לתיאור פרק הפודקאסט או לקובץ JSON להורדה בפורמט Podcasting 2.0.",
+      },
+      hi: {
+        name: "पॉडकास्ट चैप्टर जेनरेटर",
+        description:
+          "टाइमस्टैम्प और चैप्टर के शीर्षकों से पॉडकास्ट के शो नोट्स के लिए सूची या डाउनलोड करने लायक Podcasting 2.0 चैप्टर JSON फ़ाइल बनाएँ।",
+      },
+      id: {
+        name: "Pembuat Bab Podcast",
+        description:
+          "Ubah penanda waktu dan judul bab menjadi daftar bab untuk deskripsi episode podcast atau file JSON bab Podcasting 2.0 yang bisa diunduh.",
+      },
+      it: {
+        name: "Generatore di capitoli per podcast",
+        description:
+          "Trasforma timestamp e titoli in un elenco di capitoli per la descrizione dell’episodio oppure scarica un file JSON di capitoli nel formato Podcasting 2.0.",
+      },
+      ja: {
+        name: "ポッドキャストのチャプター作成",
+        description:
+          "タイムスタンプとチャプター名からポッドキャストのエピソード説明欄に貼り付ける一覧を作成し、Podcasting 2.0 対応のチャプター JSON もダウンロードできます。",
+      },
+      ko: {
+        name: "팟캐스트 챕터 생성기",
+        description:
+          "타임스탬프와 챕터 제목으로 에피소드 설명에 붙여 넣을 목록을 만들거나 Podcasting 2.0 챕터 JSON 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "Penjana Bab Podsiar",
+        description:
+          "Tukar cap masa dan tajuk bab kepada senarai bab untuk perihalan episod podsiar, atau muat turun sebagai fail JSON bab Podcasting 2.0.",
+      },
+      nl: {
+        name: "Podcasthoofdstukken maken",
+        description:
+          "Maak van tijdstempels en hoofdstuktitels een lijst voor je afleveringsbeschrijving of download de hoofdstukken als Podcasting 2.0-JSON-bestand.",
+      },
+      no: {
+        name: "Lag podkastkapitler",
+        description:
+          "Gjør tidsstempler og kapitteltitler om til en liste for episodebeskrivelsen, eller last ned kapitlene som en JSON-fil for Podcasting 2.0.",
+      },
+      pl: {
+        name: "Generator rozdziałów do podcastu",
+        description:
+          "Zamień znaczniki czasu i tytuły rozdziałów na listę do opisu odcinka podcastu lub pobierz plik JSON w formacie Podcasting 2.0.",
+      },
+      pt: {
+        name: "Gerador de capítulos para podcasts",
+        description:
+          "Transforme marcações de tempo e títulos em uma lista de capítulos para a descrição do episódio ou baixe um arquivo JSON de capítulos no formato Podcasting 2.0.",
+      },
+      ru: {
+        name: "Генератор глав для подкаста",
+        description:
+          "Соберите из таймкодов и названий глав список для описания выпуска подкаста или скачайте файл JSON в формате Podcasting 2.0.",
+      },
+      sv: {
+        name: "Skapa kapitel för poddar",
+        description:
+          "Gör om tidsstämplar och kapitelrubriker till en lista för avsnittsbeskrivningen eller ladda ned kapitlen som en JSON-fil för Podcasting 2.0.",
+      },
+      th: {
+        name: "เครื่องมือสร้างบทพอดแคสต์",
+        description:
+          "นำเวลาและชื่อบทมาสร้างรายการบทสำหรับคำอธิบายตอนพอดแคสต์ หรือดาวน์โหลดเป็นไฟล์ JSON ตามมาตรฐาน Podcasting 2.0",
+      },
+      tr: {
+        name: "Podcast Bölüm İşareti Oluşturucu",
+        description:
+          "Zaman damgaları ve başlıklardan podcast yayın notları için bir bölüm listesi ya da indirilebilir bir Podcasting 2.0 bölüm JSON dosyası oluşturun.",
+      },
+      vi: {
+        name: "Tạo chương cho podcast",
+        description:
+          "Tạo danh sách chương từ mốc thời gian và tiêu đề để chèn vào mô tả tập podcast hoặc tải xuống dưới dạng tệp JSON theo Podcasting 2.0.",
+      },
+      "zh-CN": {
+        name: "播客章节生成器",
+        description:
+          "输入时间戳和章节标题，生成可粘贴到播客单集简介的章节列表，也可下载 Podcasting 2.0 章节 JSON 文件。",
+      },
+      "zh-TW": {
+        name: "Podcast 章節產生器",
+        description:
+          "輸入時間戳記與章節標題，即可產生單集簡介用的章節清單，或下載 Podcasting 2.0 章節 JSON 檔。",
+      },
+    },
+  },
+  {
     slug: "polygon-area-perimeter-calculator",
     category: "geo",
     secondaryCategories: ["math"],

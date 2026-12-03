@@ -2773,6 +2773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-to-icns-converter",
   },
   {
+    category: "audio",
+    name: "Podcast Chapter Generator",
+    slug: "podcast-chapter-generator",
+  },
+  {
     category: "geo",
     name: "Polygon Area & Perimeter Calculator",
     slug: "polygon-area-perimeter-calculator",

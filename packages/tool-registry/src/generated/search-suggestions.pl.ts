@@ -2773,6 +2773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-to-icns-converter",
   },
   {
+    category: "audio",
+    name: "Generator rozdziałów do podcastu",
+    slug: "podcast-chapter-generator",
+  },
+  {
     category: "geo",
     name: "Kalkulator pola i obwodu wielokąta",
     slug: "polygon-area-perimeter-calculator",

@@ -2773,6 +2773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-to-icns-converter",
   },
   {
+    category: "audio",
+    name: "Podcasthoofdstukken maken",
+    slug: "podcast-chapter-generator",
+  },
+  {
     category: "geo",
     name: "Rekenmachine voor oppervlakte en omtrek van polygonen",
     slug: "polygon-area-perimeter-calculator",

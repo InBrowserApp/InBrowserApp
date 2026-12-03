@@ -50970,6 +50970,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "podcast-chapter-generator",
+    language: "ar",
+  },
+  {
+    slug: "podcast-chapter-generator",
+    language: "de",
+  },
+  {
+    slug: "podcast-chapter-generator",
+    language: "en",
+  },
+  {
+    slug: "podcast-chapter-generator",
+    language: "es",
+  },
+  {
+    slug: "podcast-chapter-generator",
+    language: "fr",
+  },
+  {
+    slug: "podcast-chapter-generator",
+    language: "he",
+  },
+  {
+    slug: "podcast-chapter-generator",
+    language: "hi",
+  },
+  {
+    slug: "podcast-chapter-generator",
+    language: "id",
+  },
+  {
+    slug: "podcast-chapter-generator",
+    language: "it",
+  },
+  {
+    slug: "podcast-chapter-generator",
+    language: "ja",
+  },
+  {
+    slug: "podcast-chapter-generator",
+    language: "ko",
+  },
+  {
+    slug: "podcast-chapter-generator",
+    language: "ms",
+  },
+  {
+    slug: "podcast-chapter-generator",
+    language: "nl",
+  },
+  {
+    slug: "podcast-chapter-generator",
+    language: "no",
+  },
+  {
+    slug: "podcast-chapter-generator",
+    language: "pl",
+  },
+  {
+    slug: "podcast-chapter-generator",
+    language: "pt",
+  },
+  {
+    slug: "podcast-chapter-generator",
+    language: "ru",
+  },
+  {
+    slug: "podcast-chapter-generator",
+    language: "sv",
+  },
+  {
+    slug: "podcast-chapter-generator",
+    language: "th",
+  },
+  {
+    slug: "podcast-chapter-generator",
+    language: "tr",
+  },
+  {
+    slug: "podcast-chapter-generator",
+    language: "vi",
+  },
+  {
+    slug: "podcast-chapter-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "podcast-chapter-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "polygon-area-perimeter-calculator",
     language: "ar",
   },

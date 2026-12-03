@@ -2773,6 +2773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-to-icns-converter",
   },
   {
+    category: "audio",
+    name: "مولّد فصول البودكاست",
+    slug: "podcast-chapter-generator",
+  },
+  {
     category: "geo",
     name: "حاسبة مساحة المضلّع ومحيطه",
     slug: "polygon-area-perimeter-calculator",

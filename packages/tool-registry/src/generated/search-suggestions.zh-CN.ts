@@ -2773,6 +2773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "png-to-icns-converter",
   },
   {
+    category: "audio",
+    name: "播客章节生成器",
+    slug: "podcast-chapter-generator",
+  },
+  {
     category: "geo",
     name: "多边形面积与周长计算器",
     slug: "polygon-area-perimeter-calculator",

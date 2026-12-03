@@ -1,0 +1,24 @@
+{
+  "input": "Mốc thời gian và tiêu đề chương",
+  "hint": "Nhập mỗi chương trên một dòng. Viết mốc thời gian dạng M:SS hoặc H:MM:SS, rồi đến tiêu đề.",
+  "example": "Dùng ví dụ",
+  "generate": "Tạo chương",
+  "showNotes": "Danh sách chương cho mô tả tập",
+  "count": "Số chương đã tạo: {count}",
+  "copy": "Sao chép danh sách chương",
+  "copied": "Đã sao chép danh sách chương",
+  "copyFailed": "Không sao chép được",
+  "download": "Tải tệp JSON chương",
+  "notesRules": "Với mô tả tập trên Apple Podcasts và Spotify, hãy bắt đầu từ 00:00:00 và thêm ít nhất ba chương.",
+  "fixErrors": "Hãy sửa các dòng này để tạo danh sách chương.",
+  "lineError": "Dòng {line} · {problem}",
+  "invalidTimestamp": "Nhập mốc thời gian như 2:30 hoặc 1:02:30.",
+  "missingTitle": "Nhập tiêu đề chương sau mốc thời gian.",
+  "duplicate": "Một chương khác đã dùng mốc thời gian này.",
+  "exampleTitles": [
+    "Lời chào mở đầu",
+    "Câu chuyện đằng sau tập này",
+    "Bài học từ cuộc phỏng vấn",
+    "Thông tin ê-kíp và tập tiếp theo"
+  ]
+}
