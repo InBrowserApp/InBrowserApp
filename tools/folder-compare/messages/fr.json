@@ -1,0 +1,23 @@
+{
+  "baseline": "Dossier de référence",
+  "current": "Dossier actuel",
+  "chooseFolder": "Choisir un dossier",
+  "changeFolder": "Changer de dossier",
+  "fileCount": "Fichiers : {count}",
+  "compare": "Comparer les dossiers",
+  "comparing": "Comparaison du contenu des fichiers…",
+  "cancel": "Annuler",
+  "readError": "Impossible de lire un fichier. Vérifiez que les deux dossiers sont toujours accessibles, puis sélectionnez-les à nouveau.",
+  "folderError": "Choisissez un dossier qui contient des fichiers.",
+  "results": "Différences entre les fichiers",
+  "all": "Toutes les différences",
+  "added": "Ajoutés",
+  "removed": "Supprimés",
+  "modified": "Modifiés",
+  "path": "Chemin relatif",
+  "change": "Changement",
+  "noChanges": "Les dossiers contiennent les mêmes fichiers, avec un contenu identique.",
+  "noMatches": "Aucun fichier ne correspond à ce type de changement.",
+  "download": "Télécharger toutes les différences en CSV",
+  "showMore": "Afficher plus de fichiers"
+}

@@ -1,0 +1,23 @@
+{
+  "baseline": "Folder bazowy",
+  "current": "Aktualny folder",
+  "chooseFolder": "Wybierz folder",
+  "changeFolder": "Zmień folder",
+  "fileCount": "Liczba plików: {count}",
+  "compare": "Porównaj foldery",
+  "comparing": "Porównywanie zawartości plików…",
+  "cancel": "Anuluj",
+  "readError": "Nie udało się odczytać pliku. Sprawdź, czy oba foldery są nadal dostępne, i wybierz je ponownie.",
+  "folderError": "Wybierz folder zawierający pliki.",
+  "results": "Zmiany w plikach",
+  "all": "Wszystkie zmiany",
+  "added": "Dodane",
+  "removed": "Usunięte",
+  "modified": "Zmienione",
+  "path": "Ścieżka względna",
+  "change": "Rodzaj zmiany",
+  "noChanges": "Oba foldery zawierają te same pliki o identycznej zawartości.",
+  "noMatches": "Nie ma plików z tym rodzajem zmiany.",
+  "download": "Pobierz wszystkie zmiany jako CSV",
+  "showMore": "Pokaż więcej plików"
+}

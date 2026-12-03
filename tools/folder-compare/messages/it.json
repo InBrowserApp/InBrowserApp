@@ -1,0 +1,23 @@
+{
+  "baseline": "Cartella di riferimento",
+  "current": "Cartella attuale",
+  "chooseFolder": "Scegli cartella",
+  "changeFolder": "Cambia cartella",
+  "fileCount": "File: {count}",
+  "compare": "Confronta cartelle",
+  "comparing": "Confronto del contenuto dei file in corso…",
+  "cancel": "Annulla",
+  "readError": "Impossibile leggere un file. Verifica che entrambe le cartelle siano ancora accessibili e selezionale di nuovo.",
+  "folderError": "Scegli una cartella che contenga file.",
+  "results": "Differenze tra i file",
+  "all": "Tutte le differenze",
+  "added": "Aggiunti",
+  "removed": "Rimossi",
+  "modified": "Modificati",
+  "path": "Percorso relativo",
+  "change": "Variazione",
+  "noChanges": "Le cartelle contengono gli stessi file con contenuti identici.",
+  "noMatches": "Nessun file corrisponde a questo tipo di variazione.",
+  "download": "Scarica tutte le differenze in CSV",
+  "showMore": "Mostra altri file"
+}

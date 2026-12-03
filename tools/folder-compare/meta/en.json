@@ -1,0 +1,4 @@
+{
+  "name": "Folder Compare",
+  "description": "Compare two folders online by file path and content. See which files were added, removed, or modified, and download the differences as a CSV."
+}

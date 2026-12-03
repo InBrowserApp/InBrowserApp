@@ -1,0 +1,23 @@
+{
+  "baseline": "Referentiemap",
+  "current": "Huidige map",
+  "chooseFolder": "Map kiezen",
+  "changeFolder": "Andere map kiezen",
+  "fileCount": "Bestanden: {count}",
+  "compare": "Mappen vergelijken",
+  "comparing": "Bestandsinhoud vergelijken…",
+  "cancel": "Annuleren",
+  "readError": "Een bestand kon niet worden gelezen. Controleer of beide mappen nog beschikbaar zijn en selecteer ze opnieuw.",
+  "folderError": "Kies een map die bestanden bevat.",
+  "results": "Bestandswijzigingen",
+  "all": "Alle wijzigingen",
+  "added": "Toegevoegd",
+  "removed": "Verwijderd",
+  "modified": "Gewijzigd",
+  "path": "Relatief pad",
+  "change": "Wijziging",
+  "noChanges": "De mappen bevatten dezelfde bestanden met dezelfde inhoud.",
+  "noMatches": "Er zijn geen bestanden met dit type wijziging.",
+  "download": "Alle wijzigingen downloaden als CSV",
+  "showMore": "Meer bestanden tonen"
+}

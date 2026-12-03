@@ -1,0 +1,23 @@
+{
+  "baseline": "Referenzordner",
+  "current": "Aktueller Ordner",
+  "chooseFolder": "Ordner auswählen",
+  "changeFolder": "Ordner wechseln",
+  "fileCount": "Dateien: {count}",
+  "compare": "Ordner vergleichen",
+  "comparing": "Dateiinhalte werden verglichen …",
+  "cancel": "Abbrechen",
+  "readError": "Eine Datei konnte nicht gelesen werden. Prüfen Sie, ob beide Ordner noch verfügbar sind, und wählen Sie sie erneut aus.",
+  "folderError": "Wählen Sie einen Ordner aus, der Dateien enthält.",
+  "results": "Dateiänderungen",
+  "all": "Alle Änderungen",
+  "added": "Hinzugefügt",
+  "removed": "Entfernt",
+  "modified": "Geändert",
+  "path": "Relativer Pfad",
+  "change": "Änderung",
+  "noChanges": "Die Ordner enthalten dieselben Dateien mit identischen Inhalten.",
+  "noMatches": "Für diese Änderungsart wurden keine Dateien gefunden.",
+  "download": "Alle Änderungen als CSV herunterladen",
+  "showMore": "Weitere Dateien anzeigen"
+}

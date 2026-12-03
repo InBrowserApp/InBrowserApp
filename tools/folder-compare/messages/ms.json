@@ -1,0 +1,23 @@
+{
+  "baseline": "Folder rujukan",
+  "current": "Folder semasa",
+  "chooseFolder": "Pilih folder",
+  "changeFolder": "Tukar folder",
+  "fileCount": "Bilangan fail: {count}",
+  "compare": "Bandingkan folder",
+  "comparing": "Sedang membandingkan kandungan fail…",
+  "cancel": "Batal",
+  "readError": "Satu fail tidak dapat dibaca. Pastikan kedua-dua folder masih boleh diakses, kemudian pilih semula.",
+  "folderError": "Pilih folder yang mengandungi fail.",
+  "results": "Perubahan fail",
+  "all": "Semua perubahan",
+  "added": "Ditambah",
+  "removed": "Dibuang",
+  "modified": "Diubah",
+  "path": "Laluan relatif",
+  "change": "Perubahan",
+  "noChanges": "Kedua-dua folder mengandungi fail yang sama dengan kandungan yang seiras.",
+  "noMatches": "Tiada fail dengan jenis perubahan ini.",
+  "download": "Muat turun semua perubahan sebagai CSV",
+  "showMore": "Paparkan lebih banyak fail"
+}

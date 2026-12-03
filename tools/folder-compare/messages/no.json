@@ -1,0 +1,23 @@
+{
+  "baseline": "Referansemappe",
+  "current": "Gjeldende mappe",
+  "chooseFolder": "Velg mappe",
+  "changeFolder": "Velg en annen mappe",
+  "fileCount": "Filer: {count}",
+  "compare": "Sammenlign mapper",
+  "comparing": "Sammenligner filinnhold …",
+  "cancel": "Avbryt",
+  "readError": "En fil kunne ikke leses. Kontroller at begge mappene fortsatt er tilgjengelige, og velg dem på nytt.",
+  "folderError": "Velg en mappe som inneholder filer.",
+  "results": "Filendringer",
+  "all": "Alle endringer",
+  "added": "Lagt til",
+  "removed": "Fjernet",
+  "modified": "Endret",
+  "path": "Relativ sti",
+  "change": "Endring",
+  "noChanges": "Mappene inneholder de samme filene med identisk innhold.",
+  "noMatches": "Ingen filer har denne typen endring.",
+  "download": "Last ned alle endringer som CSV",
+  "showMore": "Vis flere filer"
+}

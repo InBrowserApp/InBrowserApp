@@ -311,6 +311,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "fit-viewer": () => import("@tool/fit-viewer/page"),
   "floor-plan-measurement": () => import("@tool/floor-plan-measurement/page"),
   "focal-length-simulator": () => import("@tool/focal-length-simulator/page"),
+  "folder-compare": () => import("@tool/folder-compare/page"),
   "font-subset-generator": () => import("@tool/font-subset-generator/page"),
   "font-to-woff2": () => import("@tool/font-to-woff2/page"),
   "football-tactics-board": () => import("@tool/football-tactics-board/page"),

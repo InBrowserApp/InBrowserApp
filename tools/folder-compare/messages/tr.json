@@ -1,0 +1,23 @@
+{
+  "baseline": "Referans klasör",
+  "current": "Güncel klasör",
+  "chooseFolder": "Klasör seç",
+  "changeFolder": "Klasörü değiştir",
+  "fileCount": "Dosya sayısı: {count}",
+  "compare": "Klasörleri karşılaştır",
+  "comparing": "Dosya içerikleri karşılaştırılıyor…",
+  "cancel": "İptal",
+  "readError": "Bir dosya okunamadı. İki klasörün de hâlâ erişilebilir olduğunu kontrol edip klasörleri yeniden seçin.",
+  "folderError": "Dosya içeren bir klasör seçin.",
+  "results": "Dosya değişiklikleri",
+  "all": "Tüm değişiklikler",
+  "added": "Eklenenler",
+  "removed": "Kaldırılanlar",
+  "modified": "Değişenler",
+  "path": "Göreli yol",
+  "change": "Değişiklik türü",
+  "noChanges": "İki klasörde aynı dosyalar var ve içerikleri birebir aynı.",
+  "noMatches": "Bu değişiklik türünde dosya yok.",
+  "download": "Tüm değişiklikleri CSV olarak indir",
+  "showMore": "Daha fazla dosya göster"
+}

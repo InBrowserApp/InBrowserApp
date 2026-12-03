@@ -1203,6 +1203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "focal-length-simulator",
   },
   {
+    category: "document",
+    name: "Mappen vergelijken",
+    slug: "folder-compare",
+  },
+  {
     category: "web",
     name: "Generator voor lettertypesubsets",
     slug: "font-subset-generator",

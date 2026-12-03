@@ -1,0 +1,23 @@
+{
+  "baseline": "Carpeta de referencia",
+  "current": "Carpeta actual",
+  "chooseFolder": "Elegir carpeta",
+  "changeFolder": "Cambiar carpeta",
+  "fileCount": "Archivos: {count}",
+  "compare": "Comparar carpetas",
+  "comparing": "Comparando el contenido de los archivos…",
+  "cancel": "Cancelar",
+  "readError": "No se pudo leer un archivo. Comprueba que ambas carpetas siguen disponibles y vuelve a seleccionarlas.",
+  "folderError": "Elige una carpeta que contenga archivos.",
+  "results": "Cambios en los archivos",
+  "all": "Todos los cambios",
+  "added": "Añadidos",
+  "removed": "Eliminados",
+  "modified": "Modificados",
+  "path": "Ruta relativa",
+  "change": "Cambio",
+  "noChanges": "Las carpetas contienen los mismos archivos con idéntico contenido.",
+  "noMatches": "No hay archivos con este tipo de cambio.",
+  "download": "Descargar todos los cambios en CSV",
+  "showMore": "Mostrar más archivos"
+}

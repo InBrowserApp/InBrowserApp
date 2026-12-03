@@ -1,0 +1,23 @@
+{
+  "baseline": "Pasta de referência",
+  "current": "Pasta atual",
+  "chooseFolder": "Selecionar pasta",
+  "changeFolder": "Trocar pasta",
+  "fileCount": "Arquivos: {count}",
+  "compare": "Comparar pastas",
+  "comparing": "Comparando o conteúdo dos arquivos…",
+  "cancel": "Cancelar",
+  "readError": "Não foi possível ler um arquivo. Verifique se as duas pastas ainda estão acessíveis e selecione-as novamente.",
+  "folderError": "Selecione uma pasta que contenha arquivos.",
+  "results": "Diferenças entre os arquivos",
+  "all": "Todas as diferenças",
+  "added": "Adicionados",
+  "removed": "Removidos",
+  "modified": "Modificados",
+  "path": "Caminho relativo",
+  "change": "Alteração",
+  "noChanges": "As pastas contêm os mesmos arquivos, com conteúdo idêntico.",
+  "noMatches": "Nenhum arquivo corresponde a esse tipo de alteração.",
+  "download": "Baixar todas as diferenças em CSV",
+  "showMore": "Mostrar mais arquivos"
+}

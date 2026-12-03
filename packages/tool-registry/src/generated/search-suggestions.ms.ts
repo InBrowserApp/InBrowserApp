@@ -1203,6 +1203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "focal-length-simulator",
   },
   {
+    category: "document",
+    name: "Pembanding Folder",
+    slug: "folder-compare",
+  },
+  {
     category: "web",
     name: "Penjana Subset Fon",
     slug: "font-subset-generator",
