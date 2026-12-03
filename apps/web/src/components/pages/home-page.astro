@@ -85,119 +85,81 @@ const features = [
   current="home"
   pathname="/"
 >
-  <section class="flex max-w-[52rem] flex-col gap-5 pt-4 sm:pt-8 lg:pt-14">
-    <h1
-      class="font-heading text-4xl leading-[1.05] font-semibold tracking-[var(--tracking-display)] text-balance sm:text-5xl lg:text-6xl"
+  <div
+    class="flex flex-col gap-8 sm:gap-10 lg:gap-12 lg:landscape:min-h-[calc(100svh-9rem)] lg:landscape:justify-center"
+  >
+    <section
+      class="flex max-w-[52rem] flex-col gap-4 pt-4 sm:gap-5 sm:pt-8 lg:gap-6 lg:landscape:pt-0"
     >
-      {catalog.home.title}
-    </h1>
-    <p class="max-w-2xl text-base leading-7 text-muted-foreground sm:text-lg">
-      {catalog.home.description}
-    </p>
-    <div class="mt-2 flex flex-col gap-3 sm:flex-row sm:items-center">
-      <div class="w-full sm:max-w-[32.5rem]">
-        <HomeSearch
-          language={language}
-          categoryLabels={catalog.tools.categories}
-          messages={searchMessages}
-        />
-      </div>
-      <a
-        href={toolsPath}
-        class="inline-flex h-12 shrink-0 items-center justify-center gap-1.5 rounded-xl bg-primary px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
+      <h1
+        class="font-heading text-4xl leading-[1.05] font-semibold tracking-[var(--tracking-display)] text-balance sm:text-5xl lg:text-6xl"
       >
-        {catalog.home.primaryAction}
-        <ArrowRight className="size-4 rtl:rotate-180" />
-      </a>
-    </div>
-    <p class="text-[13px] leading-6 text-muted-foreground">
-      {catalog.home.popularLabel}&nbsp;
-      {
-        popularTools.map((entry, index) => (
-          <>
-            {index > 0 && <span aria-hidden="true"> · </span>}
+        {catalog.home.title}
+      </h1>
+      <p class="max-w-2xl text-base leading-7 text-muted-foreground sm:text-lg">
+        {catalog.home.description}
+      </p>
+      <div class="mt-2 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
+        <div class="w-full min-w-0 sm:max-w-[32.5rem]">
+          <HomeSearch
+            language={language}
+            categoryLabels={catalog.tools.categories}
+            messages={searchMessages}
+          />
+        </div>
+        <a
+          href={toolsPath}
+          class="inline-flex h-12 shrink-0 items-center justify-center gap-1.5 rounded-xl bg-primary px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
+        >
+          {catalog.home.primaryAction}
+          <ArrowRight className="size-4 rtl:rotate-180" />
+        </a>
+      </div>
+      <p class="flex flex-wrap items-baseline gap-x-3 gap-y-1 text-[13px] leading-5 text-muted-foreground">
+        <span>{catalog.home.popularLabel}</span>
+        {
+          popularTools.map((entry) => (
             <a
               href={localizePath(`/tools/${entry.slug}`, language)}
-              class="text-foreground underline decoration-border underline-offset-[3px] transition-colors hover:decoration-foreground/40"
+              class="min-w-0 wrap-break-word text-foreground underline decoration-border underline-offset-[3px] transition-colors hover:decoration-foreground/40"
             >
               {resolveEntryLocale(entry, language).name}
             </a>
-          </>
-        ))
-      }
-    </p>
-  </section>
+          ))
+        }
+      </p>
+    </section>
 
-  <section
-    class="grid divide-y divide-border border-y border-border sm:grid-cols-3 sm:divide-y-0"
-  >
-    {
-      features.map(({ Icon, title, description }, index) => (
-        <div
-          class:list={[
-            "flex items-start gap-3 py-5 sm:py-6 sm:pe-6",
-            index > 0 && "sm:border-s sm:border-border sm:ps-6",
-          ]}
-        >
-          <Icon
-            className="mt-0.5 size-4.5 shrink-0 text-foreground"
-            aria-hidden="true"
-          />
-          <div>
-            <p class="text-sm font-semibold">{title}</p>
-            <p class="mt-0.5 text-sm leading-normal text-muted-foreground">
-              {description}
-            </p>
-          </div>
-        </div>
-      ))
-    }
-  </section>
-
-  <section class="flex flex-col gap-5 pt-4 sm:pt-8">
-    <div class="flex items-end justify-between gap-4">
-      <h2
-        class="font-heading text-2xl leading-tight font-semibold tracking-[var(--tracking-display)]"
-      >
-        {catalog.home.categoriesTitle}
-      </h2>
-      <a
-        href={toolsPath}
-        class="inline-flex shrink-0 items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground"
-      >
-        {catalog.home.categoriesAction}
-        <ArrowRight className="size-3.5 rtl:rotate-180" />
-      </a>
-    </div>
-    <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+    <section
+      class="grid divide-y divide-border border-y border-border md:grid-cols-3 md:divide-y-0"
+    >
       {
-        categories.map(({ category, count }) => (
-          <a
-            href={localizePath(`/categories/${category}`, language)}
-            class="flex items-center gap-3 rounded-xl border border-border p-4 transition-colors hover:bg-muted/50"
+        features.map(({ Icon, title, description }, index) => (
+          <div
+            class:list={[
+              "flex items-start gap-3 py-4 md:py-6 md:pe-6",
+              index > 0 && "md:border-s md:border-border md:ps-6",
+            ]}
           >
-            <ToolIcon
-              icon={getCategoryIcon(category)}
-              className="size-4.5 shrink-0 text-muted-foreground"
+            <Icon
+              className="mt-0.5 size-4.5 shrink-0 text-foreground"
+              aria-hidden="true"
             />
-            <span class="min-w-0">
-              <span class="block truncate text-sm font-medium">
-                {getCategoryLabel(catalog.tools.categories, category)}
-              </span>
-              <span class="block text-xs text-muted-foreground">
-                {new Intl.NumberFormat(language).format(count)}{" "}
-                {catalog.tools.resultCountSuffix}
-              </span>
-            </span>
-          </a>
+            <div>
+              <p class="text-sm font-semibold">{title}</p>
+              <p class="mt-0.5 text-sm leading-normal text-muted-foreground">
+                {description}
+              </p>
+            </div>
+          </div>
         ))
       }
-    </div>
-  </section>
+    </section>
+  </div>
 
   <section
     aria-labelledby="popular-tools"
-    class="flex flex-col gap-5 pt-2 pb-6 sm:pt-4 sm:pb-10"
+    class="flex flex-col gap-5 pt-4 sm:pt-8"
   >
     <div class="flex items-end justify-between gap-4">
       <h2
@@ -240,6 +202,47 @@ const features = [
             </a>
           )
         })
+      }
+    </div>
+  </section>
+
+  <section class="flex flex-col gap-5 pt-4 pb-6 sm:pt-8 sm:pb-10">
+    <div class="flex items-end justify-between gap-4">
+      <h2
+        class="font-heading text-2xl leading-tight font-semibold tracking-[var(--tracking-display)]"
+      >
+        {catalog.home.categoriesTitle}
+      </h2>
+      <a
+        href={toolsPath}
+        class="inline-flex shrink-0 items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-foreground"
+      >
+        {catalog.home.categoriesAction}
+        <ArrowRight className="size-3.5 rtl:rotate-180" />
+      </a>
+    </div>
+    <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      {
+        categories.map(({ category, count }) => (
+          <a
+            href={localizePath(`/categories/${category}`, language)}
+            class="flex items-center gap-3 rounded-xl border border-border p-4 transition-colors hover:bg-muted/50"
+          >
+            <ToolIcon
+              icon={getCategoryIcon(category)}
+              className="size-4.5 shrink-0 text-muted-foreground"
+            />
+            <span class="min-w-0">
+              <span class="block truncate text-sm font-medium">
+                {getCategoryLabel(catalog.tools.categories, category)}
+              </span>
+              <span class="block text-xs text-muted-foreground">
+                {new Intl.NumberFormat(language).format(count)}{" "}
+                {catalog.tools.resultCountSuffix}
+              </span>
+            </span>
+          </a>
+        ))
       }
     </div>
   </section>
