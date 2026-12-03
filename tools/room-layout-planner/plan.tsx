@@ -3,6 +3,8 @@ import { doorFrame } from "./model"
 import type { PointerEvent, RefObject } from "react"
 import type { Door, Furniture, Point, Rectangle, Size } from "./model"
 
+type DragTarget = number | "walkway"
+
 type PlanProps = {
   svg: RefObject<SVGSVGElement | null>
   title: string
@@ -16,11 +18,13 @@ type PlanProps = {
   format: (value: number) => string
   name: (item: Furniture) => string
   onSelect: (id: number) => void
-  onMove: (target: number | "walkway", point: Point) => void
+  onMove: (target: DragTarget, point: Point) => void
 }
 
 const paper = "#f5f7fa"
 const ink = "#26354c"
+const conflictFill = "#ffe0dc"
+const conflictStroke = "#aa353b"
 
 function DoorDrawing({
   room,
@@ -62,7 +66,7 @@ function DoorDrawing({
           x={(x + width * (acrossX + insideX) * 0.35) * scale}
           y={(y + width * (acrossY + insideY) * 0.35) * scale}
           fill="#6b421b"
-          fontSize="12"
+          fontSize="14"
           dominantBaseline="middle"
         >
           {format(width)}
@@ -72,45 +76,17 @@ function DoorDrawing({
   )
 }
 
-function Dimensions({
-  width,
-  height,
-  room,
-  format,
-}: {
-  width: number
-  height: number
-  room: Size
-  format: PlanProps["format"]
-}) {
-  return (
-    <g fill={ink} fontSize="15" fontWeight="600">
-      <path
-        d={`M0 -15 H${width} M0 -20 v10 M${width} -20 v10 M-15 0 V${height} M-20 0 h10 M-20 ${height} h10`}
-        stroke="#728198"
-        strokeWidth="1.3"
-        fill="none"
-      />
-      <text x={width / 2} y="-25">
-        {format(room.width)}
-      </text>
-      <text transform={`translate(-25 ${height / 2}) rotate(-90)`}>
-        {format(room.depth)}
-      </text>
-    </g>
-  )
-}
-
 export function FloorPlan(p: PlanProps) {
-  const grid = useId().replace(/[^a-zA-Z0-9_-]/g, "")
+  const gridId = `grid-${useId().replace(/[^a-zA-Z0-9_-]/g, "")}`
   const drag = useRef<{
     pointer: number
-    target: number | "walkway"
+    target: DragTarget
     offset: Point
   } | null>(null)
-  const scale = Math.min(600 / p.room.width, 440 / p.room.depth)
-  const width = p.room.width * scale
-  const height = p.room.depth * scale
+  const { room, walkway } = p
+  const scale = Math.min(600 / room.width, 440 / room.depth)
+  const width = room.width * scale
+  const height = room.depth * scale
   const padX = (Math.max(width, 245) - width) / 2 + 59
   const padY = (Math.max(height, 160) - height) / 2 + 44
   const gridSize = Math.max(12, 20 * scale)
@@ -128,7 +104,7 @@ export function FloorPlan(p: PlanProps) {
 
   function startDrag(
     event: PointerEvent<SVGElement>,
-    target: number | "walkway",
+    target: DragTarget,
     origin: Point
   ) {
     if (event.button !== 0 || drag.current) return
@@ -176,7 +152,7 @@ export function FloorPlan(p: PlanProps) {
       <title>{p.title}</title>
       <defs>
         <pattern
-          id={`grid-${grid}`}
+          id={gridId}
           width={gridSize}
           height={gridSize}
           patternUnits="userSpaceOnUse"
@@ -200,48 +176,56 @@ export function FloorPlan(p: PlanProps) {
       <rect
         width={width}
         height={height}
-        fill={`url(#grid-${grid})`}
+        fill={`url(#${gridId})`}
         stroke={ink}
         strokeWidth="2.75"
       />
-      <Dimensions
-        width={width}
-        height={height}
-        room={p.room}
-        format={p.format}
-      />
+      <g fill={ink} fontSize="17" fontWeight="600">
+        <path
+          d={`M0 -15 H${width} M0 -20 v10 M${width} -20 v10 M-15 0 V${height} M-20 0 h10 M-20 ${height} h10`}
+          stroke="#728198"
+          strokeWidth="1.3"
+          fill="none"
+        />
+        <text x={width / 2} y="-25">
+          {p.format(room.width)}
+        </text>
+        <text transform={`translate(-25 ${height / 2}) rotate(-90)`}>
+          {p.format(room.depth)}
+        </text>
+      </g>
       {p.door && (
         <DoorDrawing
-          room={p.room}
+          room={room}
           door={p.door}
           scale={scale}
           format={p.format}
         />
       )}
-      {p.walkway && (
+      {walkway && (
         <g
-          transform={`translate(${p.walkway.x * scale} ${p.walkway.y * scale})`}
+          transform={`translate(${walkway.x * scale} ${walkway.y * scale})`}
           className="cursor-grab touch-none"
-          onPointerDown={(event) => startDrag(event, "walkway", p.walkway!)}
+          onPointerDown={(event) => startDrag(event, "walkway", walkway)}
         >
           <rect
-            width={p.walkway.width * scale}
-            height={p.walkway.depth * scale}
-            fill={p.blockedWalkway ? "#ffe0dc" : "#d4f1e6"}
-            stroke={p.blockedWalkway ? "#aa353b" : "#2d7a6a"}
+            width={walkway.width * scale}
+            height={walkway.depth * scale}
+            fill={p.blockedWalkway ? conflictFill : "#d4f1e6"}
+            stroke={p.blockedWalkway ? conflictStroke : "#2d7a6a"}
             fillOpacity="0.83"
             strokeWidth="1.7"
             strokeDasharray="6 4"
           />
-          {p.walkway.width * scale >= 46 && p.walkway.depth * scale >= 18 && (
+          {walkway.width * scale >= 46 && walkway.depth * scale >= 18 && (
             <text
-              x={(p.walkway.width * scale) / 2}
-              y={(p.walkway.depth * scale) / 2}
-              fontSize="13"
+              x={(walkway.width * scale) / 2}
+              y={(walkway.depth * scale) / 2}
+              fontSize="15"
               fill={ink}
               dominantBaseline="middle"
             >
-              {p.format(p.walkway.width)}
+              {p.format(walkway.width)}
             </text>
           )}
         </g>
@@ -254,6 +238,8 @@ export function FloorPlan(p: PlanProps) {
         const h = item.depth * scale
         const blocked = p.conflicts.has(item.id)
         const selected = item.id === p.selected
+        const name = p.name(item)
+        const size = `${p.format(item.width)} × ${p.format(item.depth)}`
         return (
           <g
             key={item.id}
@@ -261,15 +247,15 @@ export function FloorPlan(p: PlanProps) {
             className="cursor-grab touch-none"
             onPointerDown={(event) => startDrag(event, item.id, item)}
           >
-            <title>
-              {p.name(item)} · {p.format(item.width)} × {p.format(item.depth)}
-            </title>
+            <title>{`${name} · ${size}`}</title>
             <rect
               width={w}
               height={h}
               rx="5"
-              fill={blocked ? "#ffe0dc" : selected ? "#dbe8ff" : "#eaf0fa"}
-              stroke={blocked ? "#aa353b" : selected ? "#285caa" : "#7290ba"}
+              fill={blocked ? conflictFill : selected ? "#dbe8ff" : "#eaf0fa"}
+              stroke={
+                blocked ? conflictStroke : selected ? "#285caa" : "#7290ba"
+              }
               strokeWidth={selected ? 2.6 : 1.5}
             />
             {w >= 35 && h >= 20 && (
@@ -278,21 +264,21 @@ export function FloorPlan(p: PlanProps) {
                   x={w / 2}
                   y={h / 2 - (h >= 40 ? 5 : 0)}
                   fill={ink}
-                  fontSize="15"
+                  fontSize="17"
                   fontWeight="650"
                   dominantBaseline="middle"
                 >
-                  {p.name(item)}
+                  {name}
                 </text>
                 {w >= 92 && h >= 40 && (
                   <text
                     x={w / 2}
                     y={h / 2 + 13}
                     fill="#475876"
-                    fontSize="12"
+                    fontSize="14"
                     dominantBaseline="middle"
                   >
-                    {p.format(item.width)} × {p.format(item.depth)}
+                    {size}
                   </text>
                 )}
               </svg>

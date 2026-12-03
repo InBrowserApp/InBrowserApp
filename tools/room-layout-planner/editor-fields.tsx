@@ -8,7 +8,7 @@ import type { Messages } from "./types"
 import type { Unit } from "./units"
 
 export const selectClass =
-  "h-9 w-full min-w-0 rounded-md border border-input bg-background px-2 text-sm focus-visible:outline-2 focus-visible:outline-ring"
+  "h-10 w-full sm:h-9 min-w-0 rounded-md border border-input bg-background px-2 text-sm focus-visible:outline-2 focus-visible:outline-ring"
 
 export function Field({
   label,
@@ -42,6 +42,7 @@ function Measurement({
   return (
     <Field label={label}>
       <Input
+        className="h-10 sm:h-9"
         dir="ltr"
         type="number"
         inputMode="decimal"

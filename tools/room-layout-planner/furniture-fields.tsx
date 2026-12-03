@@ -1,3 +1,4 @@
+import { useRef } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Plus, RotateCw, Trash2 } from "@workspace/ui/icons"
@@ -36,6 +37,8 @@ export function FurnitureFields({
   removeItem: (id: number) => void
   unit: Unit
 }) {
+  const addButton = useRef<HTMLButtonElement>(null)
+
   return (
     <section className="grid gap-3 rounded-xl border bg-card p-4">
       <h2 className="font-semibold">{m.furniture}</h2>
@@ -52,7 +55,12 @@ export function FurnitureFields({
             </option>
           ))}
         </select>
-        <Button type="button" variant="outline" onClick={addItem}>
+        <Button
+          ref={addButton}
+          type="button"
+          variant="outline"
+          onClick={addItem}
+        >
           <Plus aria-hidden="true" />
           {m.addFurniture}
         </Button>
@@ -64,11 +72,6 @@ export function FurnitureFields({
             value={selected ?? ""}
             onChange={(event) => select(Number(event.currentTarget.value))}
           >
-            {selected === null && (
-              <option value="" disabled>
-                —
-              </option>
-            )}
             {items.map((item) => (
               <option key={item.id} value={item.id}>
                 {name(item)} · {format(item.width)} × {format(item.depth)}
@@ -118,7 +121,10 @@ export function FurnitureFields({
               type="button"
               size="sm"
               variant="ghost"
-              onClick={() => removeItem(active.id)}
+              onClick={() => {
+                removeItem(active.id)
+                if (items.length === 1) addButton.current?.focus()
+              }}
             >
               <Trash2 aria-hidden="true" />
               {m.remove}

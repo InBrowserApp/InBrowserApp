@@ -111,21 +111,26 @@ export function doorFrame(room: Size, door: Door) {
   }
 }
 
+// Measurements are stored in centimeters. Treat rounding from unit conversion as contact.
+function before(a: number, b: number) {
+  return b - a > 1e-7
+}
+
 function overlaps(a: Rectangle, b: Rectangle) {
   return (
-    a.x < b.x + b.width &&
-    b.x < a.x + a.width &&
-    a.y < b.y + b.depth &&
-    b.y < a.y + a.depth
+    before(a.x, b.x + b.width) &&
+    before(b.x, a.x + a.width) &&
+    before(a.y, b.y + b.depth) &&
+    before(b.y, a.y + a.depth)
   )
 }
 
 function outside(item: Rectangle, room: Size) {
   return (
-    item.x < 0 ||
-    item.y < 0 ||
-    item.x + item.width > room.width ||
-    item.y + item.depth > room.depth
+    before(item.x, 0) ||
+    before(item.y, 0) ||
+    before(room.width, item.x + item.width) ||
+    before(room.depth, item.y + item.depth)
   )
 }
 
@@ -137,13 +142,15 @@ function blocksDoor(item: Rectangle, frame: ReturnType<typeof doorFrame>) {
   const oppositeU = u + item.width * frame.acrossX + item.depth * frame.acrossY
   const oppositeV = v + item.width * frame.insideX + item.depth * frame.insideY
   // In the door's local coordinates the swing is the positive quarter disk.
-  if (Math.max(u, oppositeU) <= 0 || Math.max(v, oppositeV) <= 0) return false
+  if (!before(0, Math.max(u, oppositeU)) || !before(0, Math.max(v, oppositeV)))
+    return false
 
-  return (
+  return before(
     Math.hypot(
       Math.max(0, Math.min(u, oppositeU)),
       Math.max(0, Math.min(v, oppositeV))
-    ) < frame.width
+    ),
+    frame.width
   )
 }
 
@@ -151,6 +158,8 @@ export type Issue =
   | { kind: "outside" | "doorBlocked" | "walkwayBlocked"; item: Furniture }
   | { kind: "overlap"; item: Furniture; other: Furniture }
   | { kind: "walkwayOutside" }
+  | { kind: "doorHitsWall" }
+  | { kind: "doorOverWalkway" }
 
 export function layoutIssues(
   room: Size,
@@ -160,6 +169,15 @@ export function layoutIssues(
 ): Issue[] {
   const issues: Issue[] = []
   const frame = door && doorFrame(room, door)
+  if (
+    frame &&
+    before(frame.insideX === 0 ? room.depth : room.width, frame.width)
+  ) {
+    issues.push({ kind: "doorHitsWall" })
+  }
+  if (frame && walkway && blocksDoor(walkway, frame)) {
+    issues.push({ kind: "doorOverWalkway" })
+  }
   if (walkway && outside(walkway, room)) issues.push({ kind: "walkwayOutside" })
   items.forEach((item, index) => {
     if (outside(item, room)) issues.push({ kind: "outside", item })

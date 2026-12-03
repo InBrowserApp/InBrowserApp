@@ -78,3 +78,60 @@ it("updates the door and walkway checks and downloads the measured SVG", async (
   expect(blob.type).toBe("image/svg+xml")
   expect(await blob.text()).toContain("177.17 in")
 })
+
+it("moves a furniture footprint by pointer and keeps position inputs in sync", () => {
+  render(<RoomLayoutPlanner messages={messages} lang="en" />)
+  const plan = screen.getByRole("img", { name: messages.plan })
+  const capture = vi.fn()
+  Object.defineProperties(plan, {
+    getScreenCTM: { value: () => new DOMMatrix() },
+    setPointerCapture: { value: capture },
+  })
+  const bed = Array.from(plan.querySelectorAll("g > title")).find((title) =>
+    title.textContent.startsWith("Bed ·")
+  )!.parentElement!
+  fireEvent.pointerDown(bed, {
+    pointerId: 2,
+    button: 0,
+    clientX: 90,
+    clientY: 70,
+  })
+  fireEvent.pointerMove(plan, { pointerId: 2, clientX: 300, clientY: 190 })
+  fireEvent.lostPointerCapture(plan, { pointerId: 2 })
+  expect(capture).toHaveBeenCalledWith(2)
+  expect(screen.getByText("Bed overlaps the walkway guide.")).toBeTruthy()
+  const panel = within(
+    screen
+      .getByRole("heading", { name: messages.furniture })
+      .closest("section")!
+  )
+  const position = panel.getByLabelText(messages.x) as HTMLInputElement
+  expect(Number(position.value)).toBeGreaterThan(190)
+  fireEvent.pointerMove(plan, { pointerId: 2, clientX: 10, clientY: 10 })
+  expect(Number(position.value)).toBeGreaterThan(190)
+})
+
+it("updates room dimensions and reports when their changes affect clearances", () => {
+  render(<RoomLayoutPlanner messages={messages} lang="en" />)
+  const room = within(
+    screen.getByRole("heading", { name: messages.room }).closest("section")!
+  )
+  const depth = room.getAllByLabelText(messages.depth)[0]!
+  fireEvent.change(depth, { target: { value: "70" } })
+  fireEvent.keyDown(depth, { key: "Enter" })
+  fireEvent.blur(depth)
+  expect(screen.getByText("Wall blocks the door swing.")).toBeTruthy()
+  expect(
+    screen.getByText("Walkway guide extends past the room walls.")
+  ).toBeTruthy()
+  const guide = within(
+    screen
+      .getByText(messages.walkway, { selector: "summary" })
+      .closest("details")!
+  )
+  enter(guide.getByLabelText(messages.width), "40")
+  enter(guide.getByLabelText(messages.depth), "20")
+  enter(guide.getByLabelText(messages.x), "40")
+  enter(guide.getByLabelText(messages.y), "40")
+  expect(screen.getByText("Door overlaps the walkway guide.")).toBeTruthy()
+})

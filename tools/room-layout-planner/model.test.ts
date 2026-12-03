@@ -56,7 +56,7 @@ describe("room layout checks", () => {
     (placement, blocked, clear) => {
       const door: Door = { ...placement, offset: 40, width: 100 }
       const square = {
-        ...furniture(2, "custom", ...blocked),
+        ...furniture(2, "custom", blocked[0], blocked[1]),
         width: 8,
         depth: 8,
       }
@@ -91,4 +91,21 @@ describe("room layout checks", () => {
       insideX: 1,
     })
   })
+})
+
+it("flags a door hitting the opposite wall and swinging into the walkway", () => {
+  const room = { width: 300, depth: 70 }
+  const door: Door = { wall: "top", offset: 10, width: 90, hinge: "start" }
+  const guide = { x: 15, y: 15, width: 20, depth: 40 }
+  expect(layoutIssues(room, [], door, guide)).toEqual([
+    { kind: "doorHitsWall" },
+    { kind: "doorOverWalkway" },
+  ])
+})
+
+it("treats equal imperial positions as contact after conversion", () => {
+  const inches = (value: number) => value * 2.54
+  const room = { width: inches(95.3), depth: inches(70) }
+  const item = { ...furniture(1, "sofa", inches(45.3), 0), width: inches(50) }
+  expect(layoutIssues(room, [item], null, null)).toEqual([])
 })
