@@ -1,4 +1,5 @@
 {
+  "printReport": "인쇄 / PDF로 저장",
   "dateRange": "날짜 범위",
   "startDate": "시작일",
   "endDate": "종료일",

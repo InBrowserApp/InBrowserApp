@@ -18,5 +18,6 @@ export type TacticsMessages = {
   undo: string
   clear: string
   download: string
+  printReport: string
   exportError: string
 }

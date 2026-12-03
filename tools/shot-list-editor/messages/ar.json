@@ -1,4 +1,5 @@
 {
+  "printReport": "طباعة أو حفظ بصيغة PDF",
   "add": "إضافة لقطة",
   "importCsv": "استيراد CSV",
   "exportCsv": "تصدير CSV",

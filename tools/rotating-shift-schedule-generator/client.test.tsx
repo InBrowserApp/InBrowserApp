@@ -81,3 +81,26 @@ test("updates a rotation, preserves invalid entries for correction, and handles 
   fireEvent.click(screen.getByRole("button", { name: "Remove block 3" }))
   expect(screen.getAllByRole("group", { name: /Block/ })).toHaveLength(2)
 })
+
+test("prints the full date range from a paginated preview", () => {
+  const print = vi.fn()
+  vi.stubGlobal("print", print)
+  try {
+    render(<Client lang="en" messages={messages} />)
+    change(screen.getByLabelText(messages.startDate), "2027-01-04")
+    change(screen.getByLabelText(messages.endDate), "2027-01-21")
+    fireEvent.click(screen.getByRole("button", { name: messages.next }))
+    fireEvent.click(screen.getByRole("button", { name: messages.printReport }))
+
+    const report = document.body.querySelector(".tool-print-report")!
+    expect(print).toHaveBeenCalledOnce()
+    expect(report.querySelectorAll("tbody tr")).toHaveLength(18)
+    expect(report.querySelector("time")?.dateTime).toBe("2027-01-04")
+
+    fireEvent(window, new Event("afterprint"))
+    expect(document.body.querySelector(".tool-print-report")).toBeNull()
+    expect(screen.getByRole("status").textContent).toBe("15–18 of 18")
+  } finally {
+    vi.unstubAllGlobals()
+  }
+})

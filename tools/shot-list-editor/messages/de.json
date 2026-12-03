@@ -1,4 +1,5 @@
 {
+  "printReport": "Drucken / Als PDF speichern",
   "add": "Einstellung hinzufügen",
   "importCsv": "CSV importieren",
   "exportCsv": "CSV exportieren",

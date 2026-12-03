@@ -1,4 +1,5 @@
 {
+  "printReport": "Print / Save as PDF",
   "add": "Add shot",
   "importCsv": "Import CSV",
   "exportCsv": "Export CSV",

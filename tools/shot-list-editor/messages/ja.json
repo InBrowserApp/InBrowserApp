@@ -1,4 +1,5 @@
 {
+  "printReport": "印刷／PDFに保存",
   "add": "カットを追加",
   "importCsv": "CSVを読み込む",
   "exportCsv": "CSVを書き出す",

@@ -1,4 +1,5 @@
 {
+  "printReport": "Yazdır / PDF olarak kaydet",
   "add": "Çekim ekle",
   "importCsv": "CSV içe aktar",
   "exportCsv": "CSV dışa aktar",
