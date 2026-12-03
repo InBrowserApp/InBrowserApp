@@ -10,7 +10,7 @@
   "drop": "Lepaskan Android App Bundle (.aab) di sini",
   "example": "Cuba bundle contoh",
   "loading": "Sedang membaca App Bundle…",
-  "invalid": "App Bundle ini tidak dapat dibaca. Pilih fail .aab asal daripada binaan keluaran anda.",
+  "invalid": "App Bundle ini tidak dapat dibaca. Pilih fail .aab dengan modul asas yang boleh dibaca.",
   "summary": "Manifes asas",
   "packageName": "Nama pakej",
   "versionName": "Nama versi",
@@ -24,7 +24,7 @@
   "unspecified": "Tidak dinyatakan",
   "guide": {
     "bundleTitle": "Cara memeriksa Android App Bundle",
-    "bundle": "Buka fail .aab yang dieksport oleh Android Studio atau saluran paip binaan anda. Pemapar ini membaca AndroidManifest.xml yang telah dikompil daripada modul asas dan menyenaraikan modul dalam bundle. App Bundle ialah format penerbitan yang digunakan oleh Google Play untuk menjana APK khusus bagi setiap peranti. Gunakan Pemapar Manifes APK apabila anda mempunyai fail .apk.",
+    "bundle": "Buka fail .aab yang dieksport oleh Android Studio atau saluran paip binaan anda. Pemapar ini membaca AndroidManifest.xml yang telah dikompil daripada modul asas dan menyenaraikan modul dalam bundle. App Bundle ialah format penerbitan yang digunakan oleh Google Play untuk menjana APK khusus bagi setiap peranti. Untuk bundle yang mengandungi aset sahaja, gunakan bundletool untuk memeriksa manifes setiap pek aset. Gunakan Pemapar Manifes APK apabila anda mempunyai fail .apk.",
     "versionTitle": "Pakej dan versi manakah yang perlu saya semak?",
     "version": "Bandingkan nama pakej dengan ID aplikasi dalam Play Console. Nama versi ialah label keluaran, manakala kod versi ialah nombor yang digunakan oleh Android untuk menentukan urutan kemas kini. Semak nilai SDK minimum dan sasaran mengikut keperluan keluaran anda. Nilai yang bermula dengan @ ialah rujukan sumber dalam manifes.",
     "abiTitle": "Apakah yang ditunjukkan oleh ABI asli?",

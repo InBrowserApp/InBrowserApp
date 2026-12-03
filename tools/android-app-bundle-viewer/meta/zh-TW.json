@@ -1,4 +1,4 @@
 {
-  "name": "Android App Bundle 檢視器",
+  "name": "Android AAB 檢視器",
   "description": "在瀏覽器中開啟 Android App Bundle（.aab）。在發布至 Google Play 前檢查套件名稱、版本代碼、SDK 需求、模組及原生 ABI。"
 }

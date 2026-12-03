@@ -10,7 +10,7 @@
   "drop": "Lepaskan Android App Bundle (.aab) di sini",
   "example": "Coba bundle contoh",
   "loading": "Membaca App Bundle…",
-  "invalid": "App Bundle ini tidak dapat dibaca. Pilih file .aab asli dari build rilis Anda.",
+  "invalid": "App Bundle ini tidak dapat dibaca. Pilih file .aab dengan modul dasar yang dapat dibaca.",
   "summary": "Manifes dasar",
   "packageName": "Nama paket",
   "versionName": "Nama versi",
@@ -24,7 +24,7 @@
   "unspecified": "Tidak ditentukan",
   "guide": {
     "bundleTitle": "Cara memeriksa Android App Bundle",
-    "bundle": "Buka file .aab yang diekspor dari Android Studio atau pipeline build Anda. Penampil membaca AndroidManifest.xml yang telah dikompilasi dari modul dasar dan mencantumkan modul dalam bundle. App Bundle adalah format publikasi yang digunakan Google Play untuk menghasilkan APK khusus perangkat. Gunakan Penampil Manifes APK jika Anda memiliki file .apk.",
+    "bundle": "Buka file .aab yang diekspor dari Android Studio atau pipeline build Anda. Penampil membaca AndroidManifest.xml yang telah dikompilasi dari modul dasar dan mencantumkan modul dalam bundle. App Bundle adalah format publikasi yang digunakan Google Play untuk menghasilkan APK khusus perangkat. Untuk bundle yang hanya berisi aset, gunakan bundletool untuk memeriksa manifes masing-masing paket aset. Gunakan Penampil Manifes APK jika Anda memiliki file .apk.",
     "versionTitle": "Paket dan versi mana yang perlu diperiksa?",
     "version": "Bandingkan nama paket dengan ID aplikasi di Play Console. Nama versi adalah label rilis, sedangkan kode versi adalah angka yang digunakan Android untuk mengurutkan update. Periksa nilai SDK minimum dan target sesuai persyaratan rilis Anda. Nilai yang diawali @ adalah referensi resource dalam manifes.",
     "abiTitle": "Apa yang ditunjukkan ABI native?",

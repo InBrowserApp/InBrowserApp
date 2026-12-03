@@ -10,7 +10,7 @@
   "drop": "Sleep hier een Android App Bundle (.aab) naartoe",
   "example": "Voorbeeldbundel openen",
   "loading": "App Bundle lezen…",
-  "invalid": "Deze App Bundle kon niet worden gelezen. Kies het oorspronkelijke .aab-bestand uit je releasebuild.",
+  "invalid": "Deze App Bundle kon niet worden gelezen. Kies een .aab-bestand met een leesbare basismodule.",
   "summary": "Basismanifest",
   "packageName": "Pakketnaam",
   "versionName": "Versienaam",
@@ -24,7 +24,7 @@
   "unspecified": "Niet opgegeven",
   "guide": {
     "bundleTitle": "Hoe inspecteer ik een Android App Bundle?",
-    "bundle": "Open een .aab-bestand dat is geëxporteerd vanuit Android Studio of je buildpipeline. De viewer leest het gecompileerde AndroidManifest.xml uit de basismodule en toont de modules in de bundel. Een app-bundel is het publicatieformaat waarmee Google Play APK’s voor specifieke apparaten genereert. Gebruik de APK-manifestviewer als je een .apk-bestand hebt.",
+    "bundle": "Open een .aab-bestand dat is geëxporteerd vanuit Android Studio of je buildpipeline. De viewer leest het gecompileerde AndroidManifest.xml uit de basismodule en toont de modules in de bundel. Een app-bundel is het publicatieformaat waarmee Google Play APK’s voor specifieke apparaten genereert. Gebruik bundletool om de afzonderlijke assetpack-manifesten van bundels met alleen assets te inspecteren. Gebruik de APK-manifestviewer als je een .apk-bestand hebt.",
     "versionTitle": "Welke pakketnaam en versie moet ik controleren?",
     "version": "Vergelijk de pakketnaam met de applicatie-ID in Play Console. De versienaam is het releaselabel; de versiecode is het getal waarmee Android updates ordent. Controleer de minimale SDK en doel-SDK aan de hand van je releasevereisten. Een waarde die met @ begint, is een verwijzing naar een resource in het manifest.",
     "abiTitle": "Wat laten de native ABI’s zien?",

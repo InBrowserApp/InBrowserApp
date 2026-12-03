@@ -10,7 +10,7 @@
   "drop": "Slipp en Android App Bundle (.aab)",
   "example": "Prøv en eksempelpakke",
   "loading": "Leser App Bundle …",
-  "invalid": "Kunne ikke lese denne App Bundle-filen. Velg den opprinnelige .aab-filen fra utgivelsesbygget.",
+  "invalid": "Kunne ikke lese denne App Bundle-filen. Velg en .aab-fil med en lesbar basismodul.",
   "summary": "Basemanifest",
   "packageName": "Pakkenavn",
   "versionName": "Versjonsnavn",
@@ -24,7 +24,7 @@
   "unspecified": "Ikke angitt",
   "guide": {
     "bundleTitle": "Slik undersøker du en Android App Bundle",
-    "bundle": "Åpne en .aab-fil som er eksportert fra Android Studio eller byggeprosessen din. Viseren leser den kompilerte AndroidManifest.xml-filen fra basismodulen og viser modulene i pakken. En app bundle er publiseringsformatet Google Play bruker til å generere APK-er tilpasset hver enhet. Bruk APK-manifestviser når du har en .apk-fil.",
+    "bundle": "Åpne en .aab-fil som er eksportert fra Android Studio eller byggeprosessen din. Viseren leser den kompilerte AndroidManifest.xml-filen fra basismodulen og viser modulene i pakken. En app bundle er publiseringsformatet Google Play bruker til å generere APK-er tilpasset hver enhet. For pakker som bare inneholder ressurspakker, kan du bruke bundletool til å undersøke manifestene for de enkelte ressurspakkene. Bruk APK-manifestviser når du har en .apk-fil.",
     "versionTitle": "Hvilken pakke og versjon bør jeg kontrollere?",
     "version": "Sammenlign pakkenavnet med applikasjons-ID-en i Play Console. Versjonsnavnet er utgivelsens etikett, mens versjonskoden er tallet Android bruker til å bestemme rekkefølgen på oppdateringer. Kontroller verdiene for minste SDK-nivå og mål-SDK mot kravene til utgivelsen. En verdi som begynner med @, er en ressursreferanse i manifestet.",
     "abiTitle": "Hva viser de native ABI-ene?",

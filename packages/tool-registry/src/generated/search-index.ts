@@ -2618,12 +2618,12 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Mở Android App Bundle (.aab) trong trình duyệt. Kiểm tra tên gói, mã phiên bản, yêu cầu SDK, mô-đun và ABI gốc trước khi phát hành trên Google Play.",
       },
       "zh-CN": {
-        name: "Android App Bundle 查看器",
+        name: "Android AAB 查看器",
         description:
           "在浏览器中打开 Android App Bundle（.aab）。在发布到 Google Play 前检查软件包名称、版本代码、SDK 要求、模块和原生 ABI。",
       },
       "zh-TW": {
-        name: "Android App Bundle 檢視器",
+        name: "Android AAB 檢視器",
         description:
           "在瀏覽器中開啟 Android App Bundle（.aab）。在發布至 Google Play 前檢查套件名稱、版本代碼、SDK 需求、模組及原生 ABI。",
       },

@@ -10,7 +10,7 @@
   "drop": "Upuść plik Android App Bundle (.aab)",
   "example": "Wypróbuj przykładowy pakiet",
   "loading": "Odczytywanie App Bundle…",
-  "invalid": "Nie udało się odczytać tego App Bundle. Wybierz oryginalny plik .aab z kompilacji wydania.",
+  "invalid": "Nie udało się odczytać tego App Bundle. Wybierz plik .aab z możliwym do odczytania modułem podstawowym.",
   "summary": "Manifest modułu podstawowego",
   "packageName": "Nazwa pakietu",
   "versionName": "Nazwa wersji",
@@ -24,7 +24,7 @@
   "unspecified": "Nie określono",
   "guide": {
     "bundleTitle": "Jak sprawdzić Android App Bundle",
-    "bundle": "Otwórz plik .aab wyeksportowany z Android Studio lub potoku kompilacji. Przeglądarka odczytuje skompilowany AndroidManifest.xml z modułu podstawowego i wyświetla listę modułów pakietu. App Bundle to format publikowania, którego Google Play używa do generowania plików APK dostosowanych do urządzeń. Jeśli masz plik .apk, użyj Przeglądarki manifestu APK.",
+    "bundle": "Otwórz plik .aab wyeksportowany z Android Studio lub potoku kompilacji. Przeglądarka odczytuje skompilowany AndroidManifest.xml z modułu podstawowego i wyświetla listę modułów pakietu. App Bundle to format publikowania, którego Google Play używa do generowania plików APK dostosowanych do urządzeń. W przypadku pakietów zawierających wyłącznie zasoby użyj bundletool, aby sprawdzić manifesty poszczególnych pakietów zasobów. Jeśli masz plik .apk, użyj Przeglądarki manifestu APK.",
     "versionTitle": "Który pakiet i którą wersję sprawdzić?",
     "version": "Porównaj nazwę pakietu z identyfikatorem aplikacji w Play Console. Nazwa wersji to etykieta wydania, a kod wersji to numer używany przez Androida do ustalania kolejności aktualizacji. Sprawdź minimalny i docelowy poziom SDK względem wymagań wydania. Wartość zaczynająca się od @ to odwołanie do zasobu w manifeście.",
     "abiTitle": "Co pokazują natywne ABI?",

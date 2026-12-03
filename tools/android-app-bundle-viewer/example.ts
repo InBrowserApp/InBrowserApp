@@ -7,17 +7,18 @@ const featureManifest =
   "CkQaCG1hbmlmZXN0IiESB3BhY2thZ2UaFmNvbS5leGFtcGxlLnRyYWlsbm90ZXMiFRIFc3BsaXQaDG9mZmxpbmVfbWFwcw=="
 
 export async function sampleBundle() {
-  const files = [
+  const entries = [
     ["BundleConfig.pb", ""],
     ["base/manifest/AndroidManifest.xml", baseManifest],
     ["offline_maps/manifest/AndroidManifest.xml", featureManifest],
     ["offline_maps/lib/arm64-v8a/libtrail.so", ""],
     ["offline_maps/lib/x86_64/libtrail.so", ""],
-  ].map(([path, value]) => ({
-    path: path!,
+  ] as const
+  const files = entries.map(([path, value]) => ({
+    path,
     file: new File(
-      [Uint8Array.from(atob(value!), (character) => character.charCodeAt(0))],
-      path!
+      [Uint8Array.from(atob(value), (character) => character.charCodeAt(0))],
+      path
     ),
   }))
   const archive = await createZip(

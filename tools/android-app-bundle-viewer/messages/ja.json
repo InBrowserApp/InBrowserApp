@@ -10,7 +10,7 @@
   "drop": "Android App Bundle（.aab）をドロップ",
   "example": "サンプルバンドルを試す",
   "loading": "App Bundle を読み込み中…",
-  "invalid": "この App Bundle を読み込めませんでした。リリースビルドで生成された元の .aab ファイルを選んでください。",
+  "invalid": "この App Bundle を読み込めませんでした。読み取り可能なベースモジュールを含む .aab ファイルを選んでください。",
   "summary": "ベースマニフェスト",
   "packageName": "パッケージ名",
   "versionName": "バージョン名",
@@ -24,7 +24,7 @@
   "unspecified": "指定なし",
   "guide": {
     "bundleTitle": "Android App Bundle を確認するには",
-    "bundle": "Android Studio またはビルドパイプラインから出力した .aab ファイルを開きます。ビューアーはベースモジュールのコンパイル済み AndroidManifest.xml を読み取り、バンドル内のモジュールを一覧表示します。App Bundle は、Google Play がデバイスに合わせた APK を生成するための公開形式です。.apk ファイルの場合は APK マニフェストビューアーを使用してください。",
+    "bundle": "Android Studio またはビルドパイプラインから出力した .aab ファイルを開きます。ビューアーはベースモジュールのコンパイル済み AndroidManifest.xml を読み取り、バンドル内のモジュールを一覧表示します。App Bundle は、Google Play がデバイスに合わせた APK を生成するための公開形式です。アセットのみのバンドルでは、bundletool を使って各アセットパックのマニフェストを確認してください。.apk ファイルの場合は APK マニフェストビューアーを使用してください。",
     "versionTitle": "確認すべきパッケージとバージョンは？",
     "version": "パッケージ名を Play Console のアプリケーション ID と比較します。バージョン名はリリースの表示名で、バージョンコードは Android が更新の順序を決めるための数値です。最小 SDK とターゲット SDK の値をリリース要件と照らし合わせてください。@ で始まる値はマニフェスト内のリソース参照です。",
     "abiTitle": "ネイティブ ABI から何がわかりますか？",

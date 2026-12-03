@@ -10,7 +10,7 @@
   "drop": "Arrastra aquí un Android App Bundle (.aab)",
   "example": "Probar un bundle de ejemplo",
   "loading": "Leyendo el App Bundle…",
-  "invalid": "No se pudo leer este App Bundle. Elige el archivo .aab original de tu compilación de publicación.",
+  "invalid": "No se pudo leer este App Bundle. Elige un archivo .aab con un módulo base legible.",
   "summary": "Manifiesto base",
   "packageName": "Nombre del paquete",
   "versionName": "Nombre de la versión",
@@ -24,7 +24,7 @@
   "unspecified": "Sin especificar",
   "guide": {
     "bundleTitle": "Cómo inspeccionar un Android App Bundle",
-    "bundle": "Abre un archivo .aab exportado por Android Studio o por tu proceso de compilación. El visor lee el AndroidManifest.xml compilado del módulo base y enumera los módulos del bundle. Un app bundle es el formato de publicación que Google Play utiliza para generar APK específicos para cada dispositivo. Usa el Visor de manifiestos APK si tienes un archivo .apk.",
+    "bundle": "Abre un archivo .aab exportado por Android Studio o por tu proceso de compilación. El visor lee el AndroidManifest.xml compilado del módulo base y enumera los módulos del bundle. Un app bundle es el formato de publicación que Google Play utiliza para generar APK específicos para cada dispositivo. Para bundles que solo contienen assets, usa bundletool para inspeccionar los manifiestos de cada paquete de assets. Usa el Visor de manifiestos APK si tienes un archivo .apk.",
     "versionTitle": "¿Qué paquete y versión debo comprobar?",
     "version": "Compara el nombre del paquete con el ID de aplicación en Play Console. El nombre de la versión es la etiqueta de la publicación, mientras que el código de versión es el número que Android utiliza para ordenar las actualizaciones. Comprueba los valores de SDK mínimo y objetivo según los requisitos de tu publicación. Un valor que comienza por @ es una referencia a un recurso del manifiesto.",
     "abiTitle": "¿Qué muestran las ABI nativas?",

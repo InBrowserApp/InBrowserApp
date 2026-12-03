@@ -26,10 +26,11 @@ type Messages = Omit<typeof English, "guide">
 type Selection = { file?: File }
 type Result = { file: File; bundle: Bundle } | { error: true }
 
-async function readSelection(selection: Selection) {
-  const file =
-    selection.file ??
-    (await import("./example").then(({ sampleBundle }) => sampleBundle()))
+async function readSelection(file?: File) {
+  if (!file) {
+    const { sampleBundle } = await import("./example")
+    file = await sampleBundle()
+  }
   const { inspectBundle } = await import("./inspect")
   return { file, bundle: await inspectBundle(file) }
 }
@@ -54,14 +55,10 @@ function BundleDetails({
       <section className="grid gap-3">
         <h2 className="font-semibold">{m.summary}</h2>
         <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-          {fields.map(([label, value], index) => (
+          {fields.map(([label, value]) => (
             <div
               key={label}
-              className={
-                index === 0
-                  ? "col-span-full rounded-lg border px-3 py-2.5"
-                  : "min-w-0 rounded-lg border px-3 py-2.5"
-              }
+              className="min-w-0 rounded-lg border px-3 py-2.5 first:col-span-full"
             >
               <dt className="text-xs text-muted-foreground">{label}</dt>
               <dd className="mt-1 text-sm font-medium wrap-anywhere">
@@ -83,10 +80,12 @@ function BundleDetails({
           <Table className="table-fixed whitespace-normal">
             <TableHeader>
               <TableRow className="bg-muted/40">
-                <TableHead className="w-2/5 whitespace-normal sm:w-1/3">
+                <TableHead className="w-2/5 text-start whitespace-normal sm:w-1/3">
                   {m.module}
                 </TableHead>
-                <TableHead className="whitespace-normal">{m.abis}</TableHead>
+                <TableHead className="text-start whitespace-normal">
+                  {m.abis}
+                </TableHead>
               </TableRow>
             </TableHeader>
             <TableBody>
@@ -134,7 +133,7 @@ export default function Client({
   useEffect(() => {
     if (!selection) return
     let stale = false
-    void readSelection(selection).then(
+    void readSelection(selection.file).then(
       (value) => {
         if (!stale) setResult(value)
       },

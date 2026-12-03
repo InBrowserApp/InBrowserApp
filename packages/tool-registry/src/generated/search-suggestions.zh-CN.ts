@@ -99,7 +99,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
-    name: "Android App Bundle 查看器",
+    name: "Android AAB 查看器",
     slug: "android-app-bundle-viewer",
   },
   {

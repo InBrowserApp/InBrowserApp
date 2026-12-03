@@ -10,7 +10,7 @@
   "drop": "Android App Bundle (.aab) hier ablegen",
   "example": "Beispiel-Bundle öffnen",
   "loading": "App Bundle wird gelesen …",
-  "invalid": "Dieses App Bundle konnte nicht gelesen werden. Wähle die ursprüngliche .aab-Datei aus deinem Release-Build.",
+  "invalid": "Dieses App Bundle konnte nicht gelesen werden. Wähle eine .aab-Datei mit einem lesbaren Basismodul.",
   "summary": "Basismanifest",
   "packageName": "Paketname",
   "versionName": "Versionsname",
@@ -24,7 +24,7 @@
   "unspecified": "Nicht angegeben",
   "guide": {
     "bundleTitle": "Android App Bundle untersuchen",
-    "bundle": "Öffne eine .aab-Datei, die von Android Studio oder deiner Build-Pipeline exportiert wurde. Der Betrachter liest die kompilierte AndroidManifest.xml aus dem Basismodul und listet die Module im Bundle auf. Ein App Bundle ist das Veröffentlichungsformat, mit dem Google Play gerätespezifische APKs generiert. Verwende den APK-Manifestbetrachter, wenn du eine .apk-Datei hast.",
+    "bundle": "Öffne eine .aab-Datei, die von Android Studio oder deiner Build-Pipeline exportiert wurde. Der Betrachter liest die kompilierte AndroidManifest.xml aus dem Basismodul und listet die Module im Bundle auf. Ein App Bundle ist das Veröffentlichungsformat, mit dem Google Play gerätespezifische APKs generiert. Verwende bei Bundles, die nur Assets enthalten, bundletool, um die Manifeste einzelner Asset-Packs zu untersuchen. Verwende den APK-Manifestbetrachter, wenn du eine .apk-Datei hast.",
     "versionTitle": "Welches Paket und welche Version sollte ich prüfen?",
     "version": "Vergleiche den Paketnamen mit der Anwendungs-ID in der Play Console. Der Versionsname ist die Bezeichnung der Veröffentlichung; der Versionscode ist die Zahl, mit der Android Updates sortiert. Prüfe die Werte für Mindest- und Ziel-SDK anhand deiner Release-Anforderungen. Ein Wert, der mit @ beginnt, ist ein Ressourcenverweis im Manifest.",
     "abiTitle": "Was zeigen die nativen ABIs?",
