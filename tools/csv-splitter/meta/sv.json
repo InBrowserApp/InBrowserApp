@@ -1,0 +1,4 @@
+{
+  "name": "Dela upp CSV-filer efter antal rader",
+  "description": "Dela upp en CSV-fil efter antal datarader i webbläsaren. Behåll flerradiga celler, upprepa rubrikraden i varje del och ladda ner alla delar som ZIP."
+}

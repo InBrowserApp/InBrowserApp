@@ -1,0 +1,18 @@
+{
+  "choose": "CSV-Datei auswählen",
+  "replace": "Datei ersetzen",
+  "drop": "CSV-Datei hier ablegen",
+  "rows": "Datenzeilen pro Datei",
+  "hint": "Jede Teildatei enthält die Kopfzeile. Die Kopfzeile zählt beim Zeilenlimit nicht mit.",
+  "split": "CSV aufteilen",
+  "splitting": "CSV wird aufgeteilt…",
+  "cancel": "Abbrechen",
+  "ready": "ZIP-Datei ist bereit",
+  "totalRows": "Datenzeilen",
+  "files": "CSV-Dateien",
+  "download": "ZIP herunterladen",
+  "noRows": "Verwenden Sie eine CSV-Datei mit Kopfzeile und mindestens einer Datenzeile.",
+  "invalidCsv": "Diese CSV-Datei konnte nicht gelesen werden. Prüfen Sie die Anführungszeichen und speichern Sie die Datei bei Bedarf in UTF-8.",
+  "invalidLimit": "Geben Sie für die Anzahl der Datenzeilen eine ganze Zahl größer als null ein.",
+  "failed": "Die CSV-Datei konnte nicht aufgeteilt werden. Versuchen Sie es erneut."
+}

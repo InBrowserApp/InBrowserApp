@@ -1,0 +1,4 @@
+{
+  "name": "Dzielenie CSV według liczby wierszy",
+  "description": "Podziel plik CSV w przeglądarce według liczby wierszy danych. Zachowaj nagłówek w każdej części i treść komórek wielowierszowych. Pobierz wszystkie części w archiwum ZIP."
+}

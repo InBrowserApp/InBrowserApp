@@ -1,0 +1,18 @@
+{
+  "choose": "Pilih file CSV",
+  "replace": "Ganti file",
+  "drop": "Letakkan file CSV di sini",
+  "rows": "Jumlah baris data per file",
+  "hint": "Setiap bagian memuat header yang sama. Batas baris hanya berlaku untuk baris data.",
+  "split": "Pisahkan CSV",
+  "splitting": "Memisahkan CSV…",
+  "cancel": "Batalkan",
+  "ready": "ZIP siap",
+  "totalRows": "Baris data",
+  "files": "File CSV",
+  "download": "Unduh ZIP",
+  "noRows": "Gunakan CSV dengan header dan setidaknya satu baris data.",
+  "invalidCsv": "CSV ini tidak dapat dibaca. Periksa tanda kutip dan simpan ulang file dalam format UTF-8 jika perlu.",
+  "invalidLimit": "Masukkan jumlah baris data berupa bilangan bulat lebih dari nol.",
+  "failed": "CSV tidak dapat dipisahkan. Coba lagi."
+}

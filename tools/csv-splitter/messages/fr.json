@@ -1,0 +1,18 @@
+{
+  "choose": "Choisir un fichier CSV",
+  "replace": "Changer de fichier",
+  "drop": "Déposez un fichier CSV ici",
+  "rows": "Lignes de données par fichier",
+  "hint": "Chaque fichier reprend l’en-tête. Celui-ci ne compte pas dans la limite de lignes.",
+  "split": "Découper le CSV",
+  "splitting": "Découpage du CSV…",
+  "cancel": "Annuler",
+  "ready": "Archive ZIP prête",
+  "totalRows": "Lignes de données",
+  "files": "Fichiers CSV",
+  "download": "Télécharger le ZIP",
+  "noRows": "Utilisez un fichier CSV avec un en-tête et au moins une ligne de données.",
+  "invalidCsv": "Impossible de lire ce fichier CSV. Vérifiez les guillemets et enregistrez le fichier en UTF-8 si nécessaire.",
+  "invalidLimit": "Saisissez un nombre entier de lignes supérieur à zéro.",
+  "failed": "Impossible de découper ce fichier CSV. Réessayez."
+}

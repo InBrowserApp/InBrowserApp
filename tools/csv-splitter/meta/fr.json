@@ -1,0 +1,4 @@
+{
+  "name": "Découper un fichier CSV",
+  "description": "Découpez un fichier CSV par nombre de lignes dans votre navigateur. Chaque partie conserve l’en-tête et les cellules multilignes. Téléchargez le tout en ZIP."
+}

@@ -1,0 +1,18 @@
+{
+  "choose": "CSV dosyası seç",
+  "replace": "Dosyayı değiştir",
+  "drop": "Bir CSV dosyasını buraya bırakın",
+  "rows": "Dosya başına veri satırı",
+  "hint": "Her parça başlık satırını içerir. Başlık satırı, satır sınırına dahil değildir.",
+  "split": "CSV'yi böl",
+  "splitting": "CSV bölünüyor…",
+  "cancel": "İptal et",
+  "ready": "ZIP hazır",
+  "totalRows": "Veri satırı sayısı",
+  "files": "CSV dosyası sayısı",
+  "download": "ZIP'i indir",
+  "noRows": "Başlık satırı ve en az bir veri satırı olan bir CSV dosyası kullanın.",
+  "invalidCsv": "Bu CSV dosyası okunamadı. Tırnak işaretlerini kontrol edin ve gerekirse dosyayı UTF-8 olarak kaydedin.",
+  "invalidLimit": "Veri satırı sayısı için sıfırdan büyük bir tam sayı girin.",
+  "failed": "CSV dosyası bölünemedi. Yeniden deneyin."
+}

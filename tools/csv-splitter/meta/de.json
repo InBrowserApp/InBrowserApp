@@ -1,0 +1,4 @@
+{
+  "name": "CSV-Datei nach Zeilen aufteilen",
+  "description": "Teilen Sie eine CSV-Datei im Browser nach Datenzeilen auf. Jede Teildatei enthält die Kopfzeile und behält mehrzeilige Zellen bei. Laden Sie alle Teile als ZIP herunter."
+}

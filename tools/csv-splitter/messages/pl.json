@@ -1,0 +1,18 @@
+{
+  "choose": "Wybierz plik CSV",
+  "replace": "Zmień plik",
+  "drop": "Upuść tutaj plik CSV",
+  "rows": "Wiersze danych na plik",
+  "hint": "Każdy plik zawiera ten sam nagłówek. Nagłówek nie wlicza się do limitu wierszy.",
+  "split": "Podziel CSV",
+  "splitting": "Dzielenie pliku CSV…",
+  "cancel": "Anuluj",
+  "ready": "Archiwum ZIP gotowe",
+  "totalRows": "Wiersze danych",
+  "files": "Pliki CSV",
+  "download": "Pobierz ZIP",
+  "noRows": "Użyj pliku CSV z nagłówkiem i co najmniej jednym wierszem danych.",
+  "invalidCsv": "Nie udało się odczytać pliku CSV. Sprawdź cudzysłowy i w razie potrzeby zapisz plik w kodowaniu UTF-8.",
+  "invalidLimit": "Podaj liczbę całkowitą większą od zera.",
+  "failed": "Nie udało się podzielić pliku CSV. Spróbuj ponownie."
+}

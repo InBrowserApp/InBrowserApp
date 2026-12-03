@@ -1,0 +1,18 @@
+{
+  "choose": "Elegir archivo CSV",
+  "replace": "Cambiar archivo",
+  "drop": "Suelta aquí un archivo CSV",
+  "rows": "Filas de datos por archivo",
+  "hint": "Cada archivo repite el encabezado. El encabezado no cuenta para el límite de filas.",
+  "split": "Dividir CSV",
+  "splitting": "Dividiendo CSV…",
+  "cancel": "Cancelar",
+  "ready": "ZIP listo",
+  "totalRows": "Filas de datos",
+  "files": "Archivos CSV",
+  "download": "Descargar ZIP",
+  "noRows": "Usa un CSV con un encabezado y al menos una fila de datos.",
+  "invalidCsv": "No se pudo leer este CSV. Revisa las comillas y, si hace falta, vuelve a guardar el archivo en UTF-8.",
+  "invalidLimit": "Introduce un número entero de filas de datos mayor que cero.",
+  "failed": "No se pudo dividir el CSV. Vuelve a intentarlo."
+}

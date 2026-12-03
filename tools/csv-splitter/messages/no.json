@@ -1,0 +1,18 @@
+{
+  "choose": "Velg CSV-fil",
+  "replace": "Bytt fil",
+  "drop": "Slipp en CSV-fil her",
+  "rows": "Datarader per fil",
+  "hint": "Hver fil får samme overskriftsrad. Radgrensen gjelder bare dataradene.",
+  "split": "Del CSV",
+  "splitting": "Deler CSV-filen…",
+  "cancel": "Avbryt",
+  "ready": "ZIP-arkivet er klart",
+  "totalRows": "Datarader",
+  "files": "CSV-filer",
+  "download": "Last ned ZIP",
+  "noRows": "Bruk en CSV-fil med en overskriftsrad og minst én datarad.",
+  "invalidCsv": "Kunne ikke lese CSV-filen. Kontroller anførselstegnene, og lagre filen som UTF-8 om nødvendig.",
+  "invalidLimit": "Skriv inn et heltall større enn null for antall datarader.",
+  "failed": "Kunne ikke dele CSV-filen. Prøv igjen."
+}

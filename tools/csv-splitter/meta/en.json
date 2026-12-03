@@ -1,0 +1,4 @@
+{
+  "name": "CSV Splitter",
+  "description": "Split a CSV file by data rows in your browser. Repeat the header in every part, keep multiline cells intact, and download all parts as a ZIP."
+}

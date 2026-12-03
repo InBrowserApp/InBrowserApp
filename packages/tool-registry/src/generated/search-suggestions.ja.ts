@@ -803,6 +803,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-random-sampler",
   },
   {
+    category: "spreadsheet",
+    name: "CSV分割ツール",
+    slug: "csv-splitter",
+  },
+  {
     category: "json",
     name: "CSV → JSON 変換",
     slug: "csv-to-json-converter",

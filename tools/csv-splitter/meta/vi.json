@@ -1,0 +1,4 @@
+{
+  "name": "Trình tách tệp CSV",
+  "description": "Tách tệp CSV theo số hàng dữ liệu ngay trong trình duyệt. Lặp lại hàng tiêu đề trong mỗi phần, giữ nguyên các ô nhiều dòng và tải tất cả các phần xuống dưới dạng ZIP."
+}

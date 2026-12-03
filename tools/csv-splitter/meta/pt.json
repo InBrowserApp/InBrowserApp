@@ -1,0 +1,4 @@
+{
+  "name": "Dividir CSV por linhas",
+  "description": "Divida um CSV por linhas de dados no navegador. Mantenha o cabeçalho em cada parte, preserve as quebras de linha dentro das células e baixe tudo em ZIP."
+}

@@ -1,0 +1,18 @@
+{
+  "choose": "Escolher arquivo CSV",
+  "replace": "Trocar arquivo",
+  "drop": "Solte um arquivo CSV aqui",
+  "rows": "Linhas de dados por arquivo",
+  "hint": "Cada parte repete o cabeçalho. O limite conta apenas as linhas de dados.",
+  "split": "Dividir CSV",
+  "splitting": "Dividindo CSV…",
+  "cancel": "Cancelar",
+  "ready": "ZIP pronto",
+  "totalRows": "Linhas de dados",
+  "files": "Arquivos CSV",
+  "download": "Baixar ZIP",
+  "noRows": "Use um CSV com cabeçalho e pelo menos uma linha de dados.",
+  "invalidCsv": "Não foi possível ler este CSV. Confira as aspas e, se necessário, salve o arquivo em UTF-8.",
+  "invalidLimit": "Informe um número inteiro maior que zero para a quantidade de linhas de dados.",
+  "failed": "Não foi possível dividir o CSV. Tente novamente."
+}

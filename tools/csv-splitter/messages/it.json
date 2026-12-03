@@ -1,0 +1,18 @@
+{
+  "choose": "Scegli file CSV",
+  "replace": "Cambia file",
+  "drop": "Trascina qui un file CSV",
+  "rows": "Righe di dati per file",
+  "hint": "Ogni file ripete l’intestazione. L’intestazione è esclusa dal limite di righe.",
+  "split": "Dividi CSV",
+  "splitting": "Divisione del CSV…",
+  "cancel": "Annulla",
+  "ready": "ZIP pronto",
+  "totalRows": "Righe di dati",
+  "files": "File CSV",
+  "download": "Scarica ZIP",
+  "noRows": "Usa un file CSV con un’intestazione e almeno una riga di dati.",
+  "invalidCsv": "Impossibile leggere questo CSV. Controlla le virgolette e, se necessario, salva il file in UTF-8.",
+  "invalidLimit": "Inserisci un numero intero di righe di dati maggiore di zero.",
+  "failed": "Impossibile dividere il CSV. Riprova."
+}
