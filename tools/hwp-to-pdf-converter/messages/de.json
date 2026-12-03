@@ -1,10 +1,10 @@
 {
-  "open": "HWP- oder HWPX-Dokument öffnen",
+  "open": "HWP/HWPX-Dateien auswählen",
   "replace": "Dokument ersetzen",
-  "clear": "Dokument schließen",
-  "drop": "Lege eine HWP- oder HWPX-Datei hier ab, um sie in PDF zu konvertieren",
-  "privacy": "Dein Dokument bleibt in diesem Browser. Keine Uploads oder externen Dokumentressourcen.",
-  "releaseFile": "Loslassen, um dieses Dokument zu konvertieren",
+  "clear": "Auswahl leeren",
+  "drop": "Lege hier eine oder mehrere HWP- oder HWPX-Dateien ab",
+  "privacy": "Deine Dokumente bleiben in diesem Browser.",
+  "releaseFile": "Dateien zum Konvertieren loslassen",
   "reader": "Vorschau der konvertierten PDF",
   "focus": "Vorschau fokussieren",
   "exitFocus": "Fokussierte Vorschau beenden",
@@ -40,5 +40,12 @@
   "engineLoading": "Konvertierungs-Engine wird geladen…",
   "distribution": "HWP-Dokumente im Verteilungsformat können nicht konvertiert werden. Verwende das ursprüngliche Dokument ohne Einschränkungen.",
   "legacy": "HWP 3 und frühere Versionen werden nicht unterstützt. Speichere das Dokument in Hangul als HWP 5 oder HWPX.",
-  "browserUnsupported": "Dieser Browser kann den Dokument-Renderer nicht ausführen. Versuche es mit einem aktuellen Browser auf einem anderen Gerät."
+  "browserUnsupported": "Dieser Browser kann den Dokument-Renderer nicht ausführen. Versuche es mit einem aktuellen Browser auf einem anderen Gerät.",
+  "batchTitle": "Stapelkonvertierung",
+  "batchProgress": "{done} von {total} verarbeitet",
+  "batchQueued": "Wartet",
+  "batchCanceled": "Abgebrochen",
+  "batchPacking": "ZIP wird erstellt…",
+  "batchDownload": "PDFs als ZIP herunterladen",
+  "batchZipFailed": "Die ZIP-Datei konnte nicht erstellt werden. Lade die PDFs einzeln herunter."
 }

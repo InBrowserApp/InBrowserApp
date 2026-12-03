@@ -1,10 +1,10 @@
 {
-  "open": "Öppna HWP- eller HWPX-dokument",
+  "open": "Välj HWP- eller HWPX-filer",
   "replace": "Byt dokument",
-  "clear": "Stäng dokument",
-  "drop": "Släpp en HWP- eller HWPX-fil här för att konvertera den till PDF",
-  "privacy": "Ditt dokument stannar i den här webbläsaren. Inga uppladdningar eller dokumentresurser från nätet.",
-  "releaseFile": "Släpp för att konvertera dokumentet",
+  "clear": "Rensa valda filer",
+  "drop": "Släpp en eller flera HWP- eller HWPX-filer här",
+  "privacy": "Dina dokument stannar i den här webbläsaren.",
+  "releaseFile": "Släpp för att konvertera filerna",
   "reader": "Förhandsvisning av konverterad PDF",
   "focus": "Fokuserad förhandsvisning",
   "exitFocus": "Avsluta fokuserad förhandsvisning",
@@ -40,5 +40,12 @@
   "engineLoading": "Läser in konverteringsmotorn…",
   "distribution": "HWP-dokument som endast är avsedda för distribution kan inte konverteras. Använd det ursprungliga dokumentet utan begränsningar.",
   "legacy": "HWP 3 och tidigare versioner stöds inte. Spara dokumentet som HWP 5 eller HWPX i Hangul.",
-  "browserUnsupported": "Den här webbläsaren kan inte köra dokumentrenderaren. Prova en uppdaterad webbläsare på en annan enhet."
+  "browserUnsupported": "Den här webbläsaren kan inte köra dokumentrenderaren. Prova en uppdaterad webbläsare på en annan enhet.",
+  "batchTitle": "Konvertering av flera filer",
+  "batchProgress": "{done} av {total} behandlade",
+  "batchQueued": "Väntar",
+  "batchCanceled": "Avbruten",
+  "batchPacking": "Skapar ZIP-fil…",
+  "batchDownload": "Ladda ner PDF-filer som ZIP",
+  "batchZipFailed": "ZIP-filen kunde inte skapas. Ladda ner PDF-filerna en i taget."
 }

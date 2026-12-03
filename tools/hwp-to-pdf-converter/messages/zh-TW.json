@@ -1,10 +1,10 @@
 {
-  "open": "開啟 HWP / HWPX 文件",
+  "open": "選擇 HWP / HWPX 檔案",
   "replace": "更換文件",
-  "clear": "關閉文件",
-  "drop": "將 HWP 或 HWPX 檔案拖放至此，轉換為 PDF",
-  "privacy": "您的文件會留在此瀏覽器中，不會上傳，也不會載入遠端文件資源。",
-  "releaseFile": "放開以轉換此文件",
+  "clear": "清除選取的檔案",
+  "drop": "將一個或多個 HWP 或 HWPX 檔案拖放至此",
+  "privacy": "文件會留在此瀏覽器中。",
+  "releaseFile": "放開即可轉換檔案",
   "reader": "轉換後的 PDF 預覽",
   "focus": "專注預覽",
   "exitFocus": "離開專注預覽",
@@ -40,5 +40,12 @@
   "engineLoading": "正在載入轉換引擎…",
   "distribution": "無法轉換僅供散發的 HWP 文件。請使用未受限制的原始文件。",
   "legacy": "不支援 HWP 3 及更舊的版本。請在 Hangul 中將文件另存為 HWP 5 或 HWPX。",
-  "browserUnsupported": "此瀏覽器無法執行文件轉譯器。請嘗試在其他裝置上使用新版瀏覽器。"
+  "browserUnsupported": "此瀏覽器無法執行文件轉譯器。請嘗試在其他裝置上使用新版瀏覽器。",
+  "batchTitle": "批次轉換",
+  "batchProgress": "已處理 {done} 個檔案，共 {total} 個",
+  "batchQueued": "等待處理",
+  "batchCanceled": "已取消",
+  "batchPacking": "正在建立 ZIP 壓縮檔…",
+  "batchDownload": "下載 PDF（ZIP）",
+  "batchZipFailed": "無法建立 ZIP 壓縮檔。請個別下載 PDF。"
 }

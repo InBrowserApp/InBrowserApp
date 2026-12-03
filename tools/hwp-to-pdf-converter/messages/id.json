@@ -1,10 +1,10 @@
 {
-  "open": "Buka dokumen HWP / HWPX",
+  "open": "Pilih file HWP / HWPX",
   "replace": "Ganti dokumen",
-  "clear": "Tutup dokumen",
-  "drop": "Letakkan file HWP atau HWPX di sini untuk mengonversinya ke PDF",
-  "privacy": "Dokumen Anda tetap di browser ini. Tidak ada unggahan atau pemuatan sumber daya dokumen jarak jauh.",
-  "releaseFile": "Lepaskan untuk mengonversi dokumen ini",
+  "clear": "Hapus pilihan",
+  "drop": "Letakkan satu atau beberapa file HWP atau HWPX di sini",
+  "privacy": "Dokumen Anda tetap di browser ini.",
+  "releaseFile": "Lepaskan untuk mengonversi file yang dipilih",
   "reader": "Pratinjau PDF hasil konversi",
   "focus": "Fokus pratinjau",
   "exitFocus": "Keluar dari fokus pratinjau",
@@ -40,5 +40,12 @@
   "engineLoading": "Memuat mesin konversi…",
   "distribution": "Dokumen HWP khusus distribusi tidak dapat dikonversi. Gunakan dokumen asli tanpa pembatasan.",
   "legacy": "HWP 3 dan versi sebelumnya tidak didukung. Simpan dokumen sebagai HWP 5 atau HWPX di Hangul.",
-  "browserUnsupported": "Browser ini tidak dapat menjalankan perender dokumen. Coba browser terbaru di perangkat lain."
+  "browserUnsupported": "Browser ini tidak dapat menjalankan perender dokumen. Coba browser terbaru di perangkat lain.",
+  "batchTitle": "Konversi massal",
+  "batchProgress": "{done} dari {total} file selesai diproses",
+  "batchQueued": "Menunggu",
+  "batchCanceled": "Dibatalkan",
+  "batchPacking": "Membuat ZIP…",
+  "batchDownload": "Unduh PDF sebagai ZIP",
+  "batchZipFailed": "ZIP tidak dapat dibuat. Unduh PDF satu per satu."
 }

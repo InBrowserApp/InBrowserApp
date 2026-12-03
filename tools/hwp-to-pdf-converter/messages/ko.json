@@ -1,10 +1,10 @@
 {
-  "open": "HWP / HWPX 문서 열기",
+  "open": "HWP / HWPX 파일 선택",
   "replace": "문서 바꾸기",
-  "clear": "문서 닫기",
-  "drop": "HWP 또는 HWPX 파일을 여기에 놓고 PDF로 변환하세요",
-  "privacy": "문서는 이 브라우저 안에만 유지됩니다. 업로드하거나 원격 문서 리소스를 불러오지 않습니다.",
-  "releaseFile": "놓아서 이 문서 변환하기",
+  "clear": "선택 지우기",
+  "drop": "HWP 또는 HWPX 파일을 하나 이상 여기에 놓으세요",
+  "privacy": "문서는 이 브라우저 안에만 유지됩니다.",
+  "releaseFile": "놓아서 선택한 파일 변환하기",
   "reader": "변환된 PDF 미리보기",
   "focus": "집중 미리보기",
   "exitFocus": "집중 미리보기 종료",
@@ -40,5 +40,12 @@
   "engineLoading": "변환 엔진 불러오는 중…",
   "distribution": "배포용 HWP 문서는 변환할 수 없습니다. 제한이 없는 원본 문서를 사용하세요.",
   "legacy": "HWP 3 및 그 이전 버전은 지원하지 않습니다. 한글에서 문서를 HWP 5 또는 HWPX 형식으로 저장하세요.",
-  "browserUnsupported": "이 브라우저에서는 문서 렌더러를 실행할 수 없습니다. 다른 기기에서 최신 브라우저를 사용해 보세요."
+  "browserUnsupported": "이 브라우저에서는 문서 렌더러를 실행할 수 없습니다. 다른 기기에서 최신 브라우저를 사용해 보세요.",
+  "batchTitle": "일괄 변환",
+  "batchProgress": "{total}개 중 {done}개 처리 완료",
+  "batchQueued": "대기 중",
+  "batchCanceled": "취소됨",
+  "batchPacking": "ZIP 생성 중…",
+  "batchDownload": "PDF를 ZIP으로 다운로드",
+  "batchZipFailed": "ZIP을 만들지 못했습니다. PDF를 개별적으로 다운로드하세요."
 }

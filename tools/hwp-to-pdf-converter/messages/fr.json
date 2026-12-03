@@ -1,10 +1,10 @@
 {
-  "open": "Ouvrir un document HWP / HWPX",
+  "open": "Choisir des fichiers HWP / HWPX",
   "replace": "Remplacer le document",
-  "clear": "Fermer le document",
-  "drop": "Déposez un fichier HWP ou HWPX ici pour le convertir en PDF",
-  "privacy": "Votre document reste dans ce navigateur. Aucun envoi ni chargement de ressources distantes du document.",
-  "releaseFile": "Relâchez pour convertir ce document",
+  "clear": "Effacer la sélection",
+  "drop": "Déposez un ou plusieurs fichiers HWP ou HWPX ici",
+  "privacy": "Vos documents restent dans ce navigateur.",
+  "releaseFile": "Relâchez pour lancer la conversion",
   "reader": "Aperçu du PDF converti",
   "focus": "Aperçu sans distraction",
   "exitFocus": "Quitter l’aperçu sans distraction",
@@ -40,5 +40,12 @@
   "engineLoading": "Chargement du moteur de conversion…",
   "distribution": "Les documents HWP réservés à la diffusion ne peuvent pas être convertis. Utilisez le document original sans restrictions.",
   "legacy": "HWP 3 et les versions antérieures ne sont pas pris en charge. Enregistrez le document au format HWP 5 ou HWPX dans Hangul.",
-  "browserUnsupported": "Ce navigateur ne peut pas exécuter le moteur de rendu du document. Essayez un navigateur récent sur un autre appareil."
+  "browserUnsupported": "Ce navigateur ne peut pas exécuter le moteur de rendu du document. Essayez un navigateur récent sur un autre appareil.",
+  "batchTitle": "Conversion par lot",
+  "batchProgress": "Fichiers traités ({done}/{total})",
+  "batchQueued": "En attente",
+  "batchCanceled": "Conversion annulée",
+  "batchPacking": "Création de l’archive ZIP…",
+  "batchDownload": "Télécharger les PDF en ZIP",
+  "batchZipFailed": "Impossible de créer l’archive ZIP. Téléchargez les PDF un par un."
 }

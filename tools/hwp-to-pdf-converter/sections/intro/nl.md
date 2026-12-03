@@ -6,6 +6,12 @@ Open een HWP 5- of HWPX-document om lokaal in je browser een PDF te maken en te 
 
 Kies of sleep een document, wacht tot elke pagina is gerenderd en controleer de PDF-voorvertoning. Gebruik paginanavigatie, zoom, paginabreedte of de afleidingsvrije modus om het document te bekijken voordat je downloadt. Je kunt op elk moment de conversie annuleren of het document vervangen of sluiten. Het product stelt geen limiet aan de bestandsgrootte of het aantal pagina’s; grote documenten kunnen veel tijd en browsergeheugen vereisen.
 
+## Meerdere HWP- of HWPX-bestanden naar PDF converteren
+
+Selecteer meerdere bestanden of sleep ze naar de tool. De conversie start automatisch en verwerkt de bestanden één voor één. Je kunt `.hwp`- en `.hwpx`-bestanden in dezelfde batch opnemen. Elk document krijgt een eigen PDF. Zo worden `agenda.hwp` en `minutes.hwpx` omgezet in `agenda.pdf` en `minutes.pdf`. Pak het ZIP-bestand uit om die PDF’s afzonderlijk te uploaden of te delen.
+
+Download een PDF afzonderlijk of kies **PDF’s als ZIP downloaden** om alle geslaagde resultaten in één keer op te slaan. Bestanden met dezelfde naam vóór de extensie krijgen verschillende PDF-bestandsnamen. Mislukt een conversie, dan zie je de reden naast de bestandsnaam. Selecteer een gecorrigeerde kopie afzonderlijk om die vóór het downloaden te bekijken.
+
 ## Uitvoer en compatibiliteit
 
 Je kunt de tekst van het document in de PDF selecteren, kopiëren en doorzoeken. De documentrenderer bepaalt de afmetingen en volgorde van de pagina’s. Van de meegeleverde Koreaanse lettertypen bevat de PDF alleen de gebruikte tekens. Vervangende lettertypen kunnen tekenvormen, spatiëring, regelafbrekingen en pagina-einden veranderen ten opzichte van Hangul.

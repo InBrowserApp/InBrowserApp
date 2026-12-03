@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react"
-import type { ReactNode } from "react"
+import type { ReactNode, Ref } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { DocumentIconButton } from "@workspace/ui/components/tool/document-icon-button"
 import { ViewportFocusButton } from "@workspace/ui/components/tool/viewport-focus"
@@ -23,6 +23,8 @@ export function DocumentWorkspace({
   tool,
   file,
   onFile,
+  onFiles,
+  openButtonRef,
   accept,
   active,
   fitContent = false,
@@ -34,6 +36,8 @@ export function DocumentWorkspace({
   tool: string
   file: File | null
   onFile: (file: File | null) => void
+  onFiles?: (files: File[]) => void
+  openButtonRef?: Ref<HTMLButtonElement>
   accept: string
   active: boolean
   fitContent?: boolean
@@ -100,6 +104,11 @@ export function DocumentWorkspace({
       }).format(file.size / divisor)
     : ""
   const chooseFile = () => picker.current?.click()
+  const select = (files: FileList | null) => {
+    if (!files?.length) return
+    if (onFiles) onFiles(Array.from(files))
+    else onFile(files[0]!)
+  }
   return (
     <section
       data-tool={tool}
@@ -122,8 +131,7 @@ export function DocumentWorkspace({
         event.preventDefault()
         dragDepth.current = 0
         setDragging(false)
-        const next = event.dataTransfer.files[0]
-        if (next) onFile(next)
+        select(event.dataTransfer.files)
       }}
     >
       <dialog
@@ -160,7 +168,7 @@ export function DocumentWorkspace({
                 <Folder aria-hidden="true" />
               </DocumentIconButton>
             ) : (
-              <Button data-file-open onClick={chooseFile}>
+              <Button ref={openButtonRef} data-file-open onClick={chooseFile}>
                 <Folder data-icon="inline-start" aria-hidden="true" />
                 {m.open}
               </Button>
@@ -195,11 +203,11 @@ export function DocumentWorkspace({
           ref={picker}
           type="file"
           accept={accept}
+          multiple={Boolean(onFiles)}
           hidden
           aria-label={m.open}
           onChange={(event) => {
-            const next = event.target.files?.[0]
-            if (next) onFile(next)
+            select(event.target.files)
             event.target.value = ""
           }}
         />

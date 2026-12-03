@@ -6,6 +6,12 @@ Open an HWP 5 or HWPX document to create and download a PDF locally in your brow
 
 Choose or drop a document, wait for each page to render, and check the PDF preview. Use page navigation, zoom, fit width, or focus mode to inspect it before downloading. You can cancel, replace, or close the document at any time. There is no product file-size or page-count limit; large documents can require substantial time and browser memory.
 
+## How to batch convert HWP or HWPX to PDF
+
+Select or drop multiple files to start converting them one at a time. You can mix `.hwp` and `.hwpx` files in the same batch. Each document gets its own PDF. For example, `agenda.hwp` and `minutes.hwpx` become `agenda.pdf` and `minutes.pdf` in a ZIP you can extract before uploading or sharing the files.
+
+Download any finished PDF individually or use **Download PDFs as ZIP** to get all successful conversions together. Files with the same base name get distinct PDF filenames. If a file fails, check the reason beside its name. You can select a corrected copy on its own to preview it before downloading.
+
 ## Output and compatibility
 
 You can select, copy, and search document text in the PDF. Page dimensions and order follow the document renderer. The PDF embeds subsets of bundled Korean fonts. Font substitution can change glyph shapes, spacing, line wrapping, and page breaks compared with Hangul.

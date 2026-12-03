@@ -1,4 +1,4 @@
 {
   "name": "HWP / HWPX 轉 PDF 轉換器",
-  "description": "在瀏覽器中將 HWP 5 和 HWPX 轉換為可選取文字的 PDF。下載前可預覽表格與內嵌圖片。"
+  "description": "在瀏覽器中將 HWP 5 和 HWPX 轉換為可選取文字的 PDF。可預覽單一 PDF，或批次轉換多個檔案並打包成 ZIP 下載。"
 }

@@ -1,10 +1,10 @@
 {
-  "open": "Buka dokumen HWP atau HWPX",
+  "open": "Pilih fail HWP atau HWPX",
   "replace": "Gantikan dokumen",
-  "clear": "Tutup dokumen",
-  "drop": "Lepaskan fail HWP atau HWPX di sini untuk menukarnya kepada PDF",
-  "privacy": "Dokumen anda kekal dalam pelayar ini. Tiada muat naik atau pemuatan sumber dokumen luaran.",
-  "releaseFile": "Lepaskan untuk menukar dokumen ini",
+  "clear": "Kosongkan pilihan fail",
+  "drop": "Seret dan lepaskan satu atau lebih fail HWP atau HWPX di sini",
+  "privacy": "Dokumen anda kekal dalam pelayar ini.",
+  "releaseFile": "Lepaskan untuk menukar fail yang dipilih",
   "reader": "Pratonton PDF yang ditukar",
   "focus": "Pratonton fokus",
   "exitFocus": "Keluar pratonton fokus",
@@ -40,5 +40,12 @@
   "engineLoading": "Memuatkan enjin penukaran…",
   "distribution": "Dokumen HWP untuk pengedaran sahaja tidak boleh ditukar. Gunakan dokumen asal tanpa sekatan.",
   "legacy": "HWP 3 dan versi terdahulu tidak disokong. Simpan dokumen sebagai HWP 5 atau HWPX dalam Hangul.",
-  "browserUnsupported": "Pelayar ini tidak dapat menjalankan enjin perenderan dokumen. Cuba pelayar versi terkini pada peranti lain."
+  "browserUnsupported": "Pelayar ini tidak dapat menjalankan enjin perenderan dokumen. Cuba pelayar versi terkini pada peranti lain.",
+  "batchTitle": "Penukaran berbilang fail",
+  "batchProgress": "{done} daripada {total} fail diproses",
+  "batchQueued": "Menunggu",
+  "batchCanceled": "Dibatalkan",
+  "batchPacking": "Menghasilkan fail ZIP…",
+  "batchDownload": "Muat turun PDF sebagai ZIP",
+  "batchZipFailed": "Fail ZIP tidak dapat dihasilkan. Muat turun PDF satu demi satu."
 }

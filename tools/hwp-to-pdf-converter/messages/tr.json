@@ -1,10 +1,10 @@
 {
-  "open": "HWP / HWPX belgesi aç",
+  "open": "HWP / HWPX dosyalarını seç",
   "replace": "Belgeyi değiştir",
-  "clear": "Belgeyi kapat",
-  "drop": "PDF’ye dönüştürmek için buraya bir HWP veya HWPX dosyası bırakın",
-  "privacy": "Belgeniz bu tarayıcıda kalır. Sunucuya yüklenmez ve uzak belge kaynakları alınmaz.",
-  "releaseFile": "Bu belgeyi dönüştürmek için bırakın",
+  "clear": "Seçimi temizle",
+  "drop": "Bir veya daha fazla HWP ya da HWPX dosyasını buraya bırakın",
+  "privacy": "Belgeleriniz bu tarayıcıda kalır.",
+  "releaseFile": "Dönüştürmeyi başlatmak için bırakın",
   "reader": "Dönüştürülen PDF’nin önizlemesi",
   "focus": "Odaklı önizleme",
   "exitFocus": "Odaklı önizlemeden çık",
@@ -40,5 +40,12 @@
   "engineLoading": "Dönüştürme motoru yükleniyor…",
   "distribution": "Yalnızca dağıtım amaçlı HWP belgeleri dönüştürülemez. Kısıtlamasız özgün belgeyi kullanın.",
   "legacy": "HWP 3 ve önceki sürümler desteklenmez. Belgeyi Hangul uygulamasında HWP 5 veya HWPX olarak kaydedin.",
-  "browserUnsupported": "Bu tarayıcı belge görüntüleme motorunu çalıştıramıyor. Başka bir cihazda güncel bir tarayıcı deneyin."
+  "browserUnsupported": "Bu tarayıcı belge görüntüleme motorunu çalıştıramıyor. Başka bir cihazda güncel bir tarayıcı deneyin.",
+  "batchTitle": "Toplu dönüştürme",
+  "batchProgress": "Toplam {total} dosyadan {done} tanesi işlendi",
+  "batchQueued": "Bekliyor",
+  "batchCanceled": "İptal edildi",
+  "batchPacking": "ZIP oluşturuluyor…",
+  "batchDownload": "PDF’leri ZIP olarak indir",
+  "batchZipFailed": "ZIP oluşturulamadı. PDF’leri ayrı ayrı indirin."
 }

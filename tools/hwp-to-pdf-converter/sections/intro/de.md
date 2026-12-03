@@ -6,6 +6,12 @@
 
 Wähle ein Dokument aus oder lege es ab, warte auf die Darstellung jeder Seite und prüfe die PDF-Vorschau. Nutze Seitennavigation, Zoom, Anpassung an die Breite oder den Fokusmodus, um es vor dem Herunterladen zu prüfen. Du kannst jederzeit abbrechen, das Dokument ersetzen oder schließen. Das Tool legt keine Grenze für Dateigröße oder Seitenzahl fest; große Dokumente können viel Zeit und Arbeitsspeicher im Browser benötigen.
 
+## So konvertierst du mehrere HWP- oder HWPX-Dateien in PDF
+
+Wähle mehrere Dateien aus oder lege sie im Tool ab. Die Konvertierung läuft automatisch und verarbeitet die Dateien nacheinander. Du kannst `.hwp`- und `.hwpx`-Dateien zusammen auswählen. Für jedes Dokument entsteht eine eigene PDF. Aus `agenda.hwp` und `minutes.hwpx` werden zum Beispiel `agenda.pdf` und `minutes.pdf`. Entpacke die ZIP-Datei, um die einzelnen PDFs hochzuladen oder zu teilen.
+
+Lade eine fertige PDF einzeln herunter oder klicke auf **PDFs als ZIP herunterladen**, um alle erfolgreich konvertierten Dateien zu speichern. Haben mehrere Eingabedateien denselben Namen vor der Dateiendung, bekommen die PDFs eindeutige Namen. Schlägt eine Konvertierung fehl, steht der Grund neben dem Dateinamen. Wähle eine korrigierte Datei einzeln aus, um sie vor dem Download in der Vorschau zu prüfen.
+
 ## Ausgabe und Kompatibilität
 
 Du kannst den Dokumenttext in der PDF auswählen, kopieren und durchsuchen. Seitengröße und Reihenfolge richten sich nach dem Dokument-Renderer. Die PDF bettet die verwendeten Zeichen der mitgelieferten koreanischen Schriftarten ein. Ersatzschriftarten können Zeichenformen, Abstände, Zeilenumbrüche und Seitenumbrüche gegenüber Hangul verändern.

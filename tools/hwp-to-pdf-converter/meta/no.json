@@ -1,4 +1,4 @@
 {
   "name": "Konverterer fra HWP / HWPX til PDF",
-  "description": "Konverter HWP 5- og HWPX-dokumenter til PDF-er med tekst du kan merke, direkte i nettleseren. Forhåndsvis tabeller og innebygde bilder før du laster ned."
+  "description": "Konverter HWP 5- og HWPX-filer til PDF-er med tekst du kan merke, direkte i nettleseren. Forhåndsvis én PDF, eller konverter flere filer og last dem ned som ZIP."
 }

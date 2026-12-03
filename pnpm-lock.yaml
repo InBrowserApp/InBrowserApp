@@ -14075,6 +14075,9 @@ importers:
       '@rhwp/core':
         specifier: 'catalog:'
         version: 0.9.0(patch_hash=38b71bed4e51265724c430febc998985144ef5ebd2979404eba8d1172d3be5f6)
+      '@workspace/archive':
+        specifier: workspace:*
+        version: link:../../packages/lib/archive
       '@workspace/hwp':
         specifier: workspace:*
         version: link:../../packages/lib/hwp
