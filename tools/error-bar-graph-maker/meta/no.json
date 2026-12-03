@@ -1,0 +1,4 @@
+{
+  "name": "Lag graf med feilstolper",
+  "description": "Lag en graf med feilstolper fra CSV eller innlimte måleverdier. Vis gjennomsnitt med SD, SEM eller egne feilverdier, merk aksene og eksporter som PNG eller SVG."
+}

@@ -1098,6 +1098,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "er-diagram-editor",
   },
   {
+    category: "science",
+    name: "Générateur de graphiques à barres d’erreur",
+    slug: "error-bar-graph-maker",
+  },
+  {
     category: "finance",
     name: "Validateur de numéro de TVA intracommunautaire",
     slug: "eu-vat-number-validator",

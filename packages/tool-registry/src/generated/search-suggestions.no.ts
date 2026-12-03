@@ -1098,6 +1098,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "er-diagram-editor",
   },
   {
+    category: "science",
+    name: "Lag graf med feilstolper",
+    slug: "error-bar-graph-maker",
+  },
+  {
     category: "finance",
     name: "EU MVA-nummervalidator",
     slug: "eu-vat-number-validator",

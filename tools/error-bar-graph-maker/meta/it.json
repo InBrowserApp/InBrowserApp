@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di grafici con barre di errore",
+  "description": "Crea un grafico con barre di errore da un CSV o da misurazioni incollate. Mostra le medie con SD, SEM o errori personalizzati, etichetta gli assi ed esporta in PNG o SVG."
+}

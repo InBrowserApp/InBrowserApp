@@ -1,0 +1,4 @@
+{
+  "name": "Diagramm mit Fehlerbalken erstellen",
+  "description": "Erstelle ein Diagramm mit Fehlerbalken aus CSV-Dateien oder eingefügten Messdaten. Zeichne Mittelwerte mit SD, SEM oder eigenen Fehlerangaben, beschrifte die Achsen und exportiere die Grafik als PNG oder SVG."
+}

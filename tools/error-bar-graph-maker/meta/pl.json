@@ -1,0 +1,4 @@
+{
+  "name": "Kreator wykresów ze słupkami błędów",
+  "description": "Utwórz wykres ze słupkami błędów z pliku CSV lub wklejonych pomiarów. Pokaż średnie z SD, SEM lub własnymi wartościami błędów, opisz osie i wyeksportuj wykres jako PNG lub SVG."
+}

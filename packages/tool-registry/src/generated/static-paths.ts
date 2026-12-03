@@ -20150,6 +20150,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "error-bar-graph-maker",
+    language: "ar",
+  },
+  {
+    slug: "error-bar-graph-maker",
+    language: "de",
+  },
+  {
+    slug: "error-bar-graph-maker",
+    language: "en",
+  },
+  {
+    slug: "error-bar-graph-maker",
+    language: "es",
+  },
+  {
+    slug: "error-bar-graph-maker",
+    language: "fr",
+  },
+  {
+    slug: "error-bar-graph-maker",
+    language: "he",
+  },
+  {
+    slug: "error-bar-graph-maker",
+    language: "hi",
+  },
+  {
+    slug: "error-bar-graph-maker",
+    language: "id",
+  },
+  {
+    slug: "error-bar-graph-maker",
+    language: "it",
+  },
+  {
+    slug: "error-bar-graph-maker",
+    language: "ja",
+  },
+  {
+    slug: "error-bar-graph-maker",
+    language: "ko",
+  },
+  {
+    slug: "error-bar-graph-maker",
+    language: "ms",
+  },
+  {
+    slug: "error-bar-graph-maker",
+    language: "nl",
+  },
+  {
+    slug: "error-bar-graph-maker",
+    language: "no",
+  },
+  {
+    slug: "error-bar-graph-maker",
+    language: "pl",
+  },
+  {
+    slug: "error-bar-graph-maker",
+    language: "pt",
+  },
+  {
+    slug: "error-bar-graph-maker",
+    language: "ru",
+  },
+  {
+    slug: "error-bar-graph-maker",
+    language: "sv",
+  },
+  {
+    slug: "error-bar-graph-maker",
+    language: "th",
+  },
+  {
+    slug: "error-bar-graph-maker",
+    language: "tr",
+  },
+  {
+    slug: "error-bar-graph-maker",
+    language: "vi",
+  },
+  {
+    slug: "error-bar-graph-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "error-bar-graph-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "eu-vat-number-validator",
     language: "ar",
   },

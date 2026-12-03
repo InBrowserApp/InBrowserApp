@@ -1,0 +1,4 @@
+{
+  "name": "Penjana Graf dengan Bar Ralat",
+  "description": "Bina graf dengan bar ralat daripada fail CSV atau data ukuran yang ditampal. Plot min dengan SD, SEM atau nilai ralat pilihan anda, labelkan paksi dan eksport sebagai PNG atau SVG."
+}

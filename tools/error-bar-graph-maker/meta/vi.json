@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ vẽ biểu đồ có thanh sai số",
+  "description": "Vẽ biểu đồ có thanh sai số từ tệp CSV hoặc dữ liệu đo đã dán. Hiển thị giá trị trung bình với SD, SEM hoặc sai số tự nhập, đặt nhãn trục và xuất PNG hoặc SVG."
+}

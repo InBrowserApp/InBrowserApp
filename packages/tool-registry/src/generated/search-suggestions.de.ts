@@ -1098,6 +1098,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "er-diagram-editor",
   },
   {
+    category: "science",
+    name: "Diagramm mit Fehlerbalken erstellen",
+    slug: "error-bar-graph-maker",
+  },
+  {
     category: "finance",
     name: "EU-USt-IdNr.-Validator",
     slug: "eu-vat-number-validator",

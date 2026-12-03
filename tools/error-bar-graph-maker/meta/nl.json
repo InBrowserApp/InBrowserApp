@@ -1,0 +1,4 @@
+{
+  "name": "Foutbalkgrafiek maken",
+  "description": "Maak een grafiek met foutbalken op basis van CSV of geplakte meetwaarden. Toon gemiddelden met SD, SEM of eigen foutwaarden, benoem de assen en exporteer als PNG of SVG."
+}

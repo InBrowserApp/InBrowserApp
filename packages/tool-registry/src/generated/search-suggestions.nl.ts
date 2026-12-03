@@ -1098,6 +1098,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "er-diagram-editor",
   },
   {
+    category: "science",
+    name: "Foutbalkgrafiek maken",
+    slug: "error-bar-graph-maker",
+  },
+  {
     category: "finance",
     name: "EU-btw-nummer-validator",
     slug: "eu-vat-number-validator",

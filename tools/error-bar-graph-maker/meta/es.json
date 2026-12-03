@@ -1,0 +1,4 @@
+{
+  "name": "Creador de gráficos con barras de error",
+  "description": "Importa un CSV o pega tus mediciones para crear un gráfico con barras de error. Usa SD, SEM o tus propios márgenes de error, etiqueta los ejes y exporta en PNG o SVG."
+}
