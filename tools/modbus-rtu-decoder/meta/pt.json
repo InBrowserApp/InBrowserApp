@@ -1,0 +1,4 @@
+{
+  "name": "Decodificador de logs Modbus RTU",
+  "description": "Decodifique quadros Modbus RTU registrados em hexadecimal no navegador. Confira endereços de dispositivos, códigos de função, valores de registradores, respostas de exceção e resultados do CRC."
+}

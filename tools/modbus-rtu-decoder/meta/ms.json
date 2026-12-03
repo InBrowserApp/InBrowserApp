@@ -1,0 +1,4 @@
+{
+  "name": "Penyahkod Log Modbus RTU",
+  "description": "Nyahkod bingkai perenambelasan Modbus RTU yang direkodkan dalam pelayar. Semak alamat peranti, kod fungsi, nilai daftar, respons pengecualian dan keputusan CRC."
+}

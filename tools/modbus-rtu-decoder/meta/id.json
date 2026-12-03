@@ -1,0 +1,4 @@
+{
+  "name": "Pengurai Log Modbus RTU",
+  "description": "Uraikan frame heksadesimal Modbus RTU yang direkam langsung di browser. Periksa alamat perangkat, kode fungsi, nilai register, respons pengecualian, dan hasil CRC."
+}

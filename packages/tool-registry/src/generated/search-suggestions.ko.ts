@@ -2398,6 +2398,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mobi-to-pdf-converter",
   },
   {
+    category: "developer",
+    name: "Modbus RTU 로그 디코더",
+    slug: "modbus-rtu-decoder",
+  },
+  {
     category: "science",
     name: "몰 질량 계산기",
     slug: "molar-mass-calculator",

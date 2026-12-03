@@ -1,0 +1,4 @@
+{
+  "name": "Modbus RTU Günlük Çözümleyicisi",
+  "description": "Kaydedilmiş onaltılık Modbus RTU çerçevelerini tarayıcınızda çözümleyin. Cihaz adreslerini, işlev kodlarını, yazmaç değerlerini, istisna yanıtlarını ve CRC sonuçlarını inceleyin."
+}

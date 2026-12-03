@@ -2398,6 +2398,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mobi-to-pdf-converter",
   },
   {
+    category: "developer",
+    name: "محلّل سجلات ⁦Modbus RTU⁩",
+    slug: "modbus-rtu-decoder",
+  },
+  {
     category: "science",
     name: "حاسبة الكتلة المولية",
     slug: "molar-mass-calculator",
