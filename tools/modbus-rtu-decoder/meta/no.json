@@ -1,0 +1,4 @@
+{
+  "name": "Dekoder for Modbus RTU-logger",
+  "description": "Dekod registrerte Modbus RTU-rammer i heksadesimalt format i nettleseren. Undersøk enhetsadresser, funksjonskoder, registerverdier, unntakssvar og CRC-resultater."
+}

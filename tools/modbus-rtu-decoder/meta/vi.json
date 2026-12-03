@@ -1,0 +1,4 @@
+{
+  "name": "Trình giải mã nhật ký Modbus RTU",
+  "description": "Giải mã các khung Modbus RTU đã ghi ở dạng hex ngay trong trình duyệt. Xem địa chỉ thiết bị, mã hàm, giá trị thanh ghi, phản hồi ngoại lệ và kết quả kiểm tra CRC."
+}

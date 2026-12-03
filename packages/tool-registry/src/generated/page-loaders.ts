@@ -602,6 +602,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "mobi-reader": () => import("@tool/mobi-reader/page"),
   "mobi-to-epub-converter": () => import("@tool/mobi-to-epub-converter/page"),
   "mobi-to-pdf-converter": () => import("@tool/mobi-to-pdf-converter/page"),
+  "modbus-rtu-decoder": () => import("@tool/modbus-rtu-decoder/page"),
   "molar-mass-calculator": () => import("@tool/molar-mass-calculator/page"),
   "molecular-structure-viewer": () =>
     import("@tool/molecular-structure-viewer/page"),

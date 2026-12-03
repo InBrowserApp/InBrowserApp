@@ -44254,6 +44254,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "modbus-rtu-decoder",
+    language: "ar",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "de",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "en",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "es",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "fr",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "he",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "hi",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "id",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "it",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "ja",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "ko",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "ms",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "nl",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "no",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "pl",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "pt",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "ru",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "sv",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "th",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "tr",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "vi",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "zh-CN",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "zh-TW",
+  },
+  {
     slug: "molar-mass-calculator",
     language: "ar",
   },

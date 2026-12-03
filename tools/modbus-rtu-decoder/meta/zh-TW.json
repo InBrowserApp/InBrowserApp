@@ -1,0 +1,4 @@
+{
+  "name": "Modbus RTU 紀錄解碼器",
+  "description": "在瀏覽器中解碼已記錄的 Modbus RTU 十六進位訊框，檢視裝置位址、功能碼、暫存器值、例外回應和 CRC 檢查結果。"
+}

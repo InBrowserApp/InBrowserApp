@@ -61802,6 +61802,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "modbus-rtu-decoder",
+    category: "developer",
+    icon: "workflow",
+    tags: [
+      "modbus",
+      "rtu",
+      "serial",
+      "rs-485",
+      "frame decoder",
+      "crc",
+      "register",
+      "coil",
+      "hex",
+      "log",
+    ],
+    locales: {
+      ar: {
+        name: "محلّل سجلات ⁦Modbus RTU⁩",
+        description:
+          "حلّل إطارات ⁦Modbus RTU⁩ المسجّلة بالنظام الست عشري في متصفحك. افحص عناوين الأجهزة وأكواد الوظائف وقيم السجلات واستجابات الاستثناء ونتائج التحقق من CRC.",
+      },
+      de: {
+        name: "Modbus-RTU-Logdecoder",
+        description:
+          "Dekodiere aufgezeichnete Modbus-RTU-Frames im Hexformat im Browser. Prüfe Geräteadressen, Funktionscodes, Registerwerte, Ausnahmeantworten und die CRC.",
+      },
+      en: {
+        name: "Modbus RTU Log Decoder",
+        description:
+          "Decode recorded Modbus RTU hex frames in your browser. Inspect device addresses, function codes, register values, exception responses, and CRC results.",
+      },
+      es: {
+        name: "Decodificador de tramas Modbus RTU",
+        description:
+          "Decodifica tramas hexadecimales de Modbus RTU en el navegador. Consulta las direcciones de los dispositivos, los códigos de función, los valores de los registros y las excepciones, y comprueba el CRC.",
+      },
+      fr: {
+        name: "Décodeur de journaux Modbus RTU",
+        description:
+          "Décodez les trames hexadécimales d’un journal Modbus RTU dans votre navigateur. Examinez les adresses, les codes de fonction, les valeurs des registres, les réponses d’exception et les résultats CRC.",
+      },
+      he: {
+        name: "מפענח יומני ⁦Modbus RTU⁩",
+        description:
+          "פענוח מסגרות ⁦Modbus RTU⁩ שתועדו בהקסדצימלי ישירות בדפדפן. אפשר לבדוק כתובות התקנים, קודי פונקציה, ערכי אוגרים, תגובות חריגה ותוצאות CRC.",
+      },
+      hi: {
+        name: "Modbus RTU लॉग डिकोडर",
+        description:
+          "रिकॉर्ड किए गए Modbus RTU हेक्स फ़्रेम ब्राउज़र में डिकोड करें। डिवाइस पते, फ़ंक्शन कोड, रजिस्टर वैल्यू, एक्सेप्शन रिस्पॉन्स और CRC जाँच के नतीजे देखें।",
+      },
+      id: {
+        name: "Pengurai Log Modbus RTU",
+        description:
+          "Uraikan frame heksadesimal Modbus RTU yang direkam langsung di browser. Periksa alamat perangkat, kode fungsi, nilai register, respons pengecualian, dan hasil CRC.",
+      },
+      it: {
+        name: "Decodificatore di log Modbus RTU",
+        description:
+          "Decodifica nel browser i frame Modbus RTU registrati in esadecimale. Esamina gli indirizzi dei dispositivi, i codici funzione, i valori dei registri, le risposte di eccezione e i risultati del CRC.",
+      },
+      ja: {
+        name: "Modbus RTUログデコーダー",
+        description:
+          "記録済みのModbus RTUの16進フレームをブラウザでデコードし、デバイスアドレス、ファンクションコード、レジスタ値、例外応答、CRC検査結果を確認できます。",
+      },
+      ko: {
+        name: "Modbus RTU 로그 디코더",
+        description:
+          "기록된 Modbus RTU 16진수 프레임을 브라우저에서 디코딩하고 장치 주소, 기능 코드, 레지스터 값, 예외 응답 및 CRC 검사 결과를 확인하세요.",
+      },
+      ms: {
+        name: "Penyahkod Log Modbus RTU",
+        description:
+          "Nyahkod bingkai perenambelasan Modbus RTU yang direkodkan dalam pelayar. Semak alamat peranti, kod fungsi, nilai daftar, respons pengecualian dan keputusan CRC.",
+      },
+      nl: {
+        name: "Modbus RTU-logdecoder",
+        description:
+          "Decodeer vastgelegde Modbus RTU-frames in hexformaat in je browser. Bekijk apparaatadressen, functiecodes, registerwaarden, uitzonderingsantwoorden en CRC-resultaten.",
+      },
+      no: {
+        name: "Dekoder for Modbus RTU-logger",
+        description:
+          "Dekod registrerte Modbus RTU-rammer i heksadesimalt format i nettleseren. Undersøk enhetsadresser, funksjonskoder, registerverdier, unntakssvar og CRC-resultater.",
+      },
+      pl: {
+        name: "Dekoder logów Modbus RTU",
+        description:
+          "Dekoduj zapisane ramki Modbus RTU w formacie szesnastkowym w przeglądarce. Sprawdzaj adresy urządzeń, kody funkcji, wartości rejestrów, odpowiedzi wyjątków i wyniki kontroli CRC.",
+      },
+      pt: {
+        name: "Decodificador de logs Modbus RTU",
+        description:
+          "Decodifique quadros Modbus RTU registrados em hexadecimal no navegador. Confira endereços de dispositivos, códigos de função, valores de registradores, respostas de exceção e resultados do CRC.",
+      },
+      ru: {
+        name: "Декодер журналов Modbus RTU",
+        description:
+          "Расшифровывайте записанные кадры Modbus RTU в шестнадцатеричном виде прямо в браузере. Проверяйте адреса устройств, коды функций, значения регистров, ответы с исключением и CRC.",
+      },
+      sv: {
+        name: "Avkodare för Modbus RTU-loggar",
+        description:
+          "Avkoda registrerade Modbus RTU-ramar i hexformat direkt i webbläsaren. Granska enhetsadresser, funktionskoder, registervärden, undantagssvar och CRC-resultat.",
+      },
+      th: {
+        name: "ตัวถอดรหัสบันทึก Modbus RTU",
+        description:
+          "ถอดรหัสเฟรมเลขฐานสิบหกของ Modbus RTU ที่บันทึกไว้ได้ในเบราว์เซอร์ ตรวจดูที่อยู่อุปกรณ์ รหัสฟังก์ชัน ค่ารีจิสเตอร์ การตอบกลับแบบข้อยกเว้น และผลตรวจสอบ CRC",
+      },
+      tr: {
+        name: "Modbus RTU Günlük Çözümleyicisi",
+        description:
+          "Kaydedilmiş onaltılık Modbus RTU çerçevelerini tarayıcınızda çözümleyin. Cihaz adreslerini, işlev kodlarını, yazmaç değerlerini, istisna yanıtlarını ve CRC sonuçlarını inceleyin.",
+      },
+      vi: {
+        name: "Trình giải mã nhật ký Modbus RTU",
+        description:
+          "Giải mã các khung Modbus RTU đã ghi ở dạng hex ngay trong trình duyệt. Xem địa chỉ thiết bị, mã hàm, giá trị thanh ghi, phản hồi ngoại lệ và kết quả kiểm tra CRC.",
+      },
+      "zh-CN": {
+        name: "Modbus RTU 日志解码器",
+        description:
+          "在浏览器中解码已记录的 Modbus RTU 十六进制帧，查看设备地址、功能码、寄存器值、异常响应和 CRC 校验结果。",
+      },
+      "zh-TW": {
+        name: "Modbus RTU 紀錄解碼器",
+        description:
+          "在瀏覽器中解碼已記錄的 Modbus RTU 十六進位訊框，檢視裝置位址、功能碼、暫存器值、例外回應和 CRC 檢查結果。",
+      },
+    },
+  },
+  {
     slug: "molar-mass-calculator",
     category: "science",
     icon: "flask-conical",

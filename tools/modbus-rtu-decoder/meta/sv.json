@@ -1,0 +1,4 @@
+{
+  "name": "Avkodare för Modbus RTU-loggar",
+  "description": "Avkoda registrerade Modbus RTU-ramar i hexformat direkt i webbläsaren. Granska enhetsadresser, funktionskoder, registervärden, undantagssvar och CRC-resultat."
+}

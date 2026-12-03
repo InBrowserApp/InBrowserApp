@@ -1,0 +1,4 @@
+{
+  "name": "Décodeur de journaux Modbus RTU",
+  "description": "Décodez les trames hexadécimales d’un journal Modbus RTU dans votre navigateur. Examinez les adresses, les codes de fonction, les valeurs des registres, les réponses d’exception et les résultats CRC."
+}

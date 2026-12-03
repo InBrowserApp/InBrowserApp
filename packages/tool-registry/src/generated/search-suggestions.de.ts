@@ -2408,6 +2408,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mobi-to-pdf-converter",
   },
   {
+    category: "developer",
+    name: "Modbus-RTU-Logdecoder",
+    slug: "modbus-rtu-decoder",
+  },
+  {
     category: "science",
     name: "Molmassenrechner",
     slug: "molar-mass-calculator",
