@@ -51,7 +51,7 @@ export function parseSitemap(text: string): SitemapResult {
   return { sitemap: { type: isIndex ? "indexes" : "pages", urls } }
 }
 
-export type SitemapRow = Readonly<{
+type SitemapRow = Readonly<{
   url: string
   before: number
   after: number
