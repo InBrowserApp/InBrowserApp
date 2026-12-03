@@ -1,0 +1,16 @@
+{
+  "open": "KML oder KMZ öffnen",
+  "example": "Beispiel ausprobieren",
+  "drop": ".kml- oder .kmz-Datei hier ablegen",
+  "loading": "Kartendatei wird geöffnet …",
+  "invalid": "Die Datei konnte nicht geöffnet werden. Prüfe, ob sie eine gültige KML- oder KMZ-Datei ist.",
+  "noGeometry": "Diese Datei enthält keine darstellbaren Geometrien.",
+  "map": "KML-Karte",
+  "fit": "Auf Daten zoomen",
+  "zoomIn": "Vergrößern",
+  "zoomOut": "Verkleinern",
+  "features": "Objekte",
+  "feature": "Objekt {number}",
+  "attributes": "Attribute",
+  "noAttributes": "Dieses Objekt hat keine Attribute."
+}

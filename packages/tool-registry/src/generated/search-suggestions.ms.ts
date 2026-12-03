@@ -2033,6 +2033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-kmz-converter",
   },
   {
+    category: "geo",
+    name: "Pemapar KML dan KMZ",
+    slug: "kml-viewer",
+  },
+  {
     category: "image",
     name: "Cipta Carta Kait Dua Jarum dan Kait Filet",
     slug: "knitting-crochet-chart-maker",

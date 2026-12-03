@@ -2033,6 +2033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-kmz-converter",
   },
   {
+    category: "geo",
+    name: "KML 및 KMZ 뷰어",
+    slug: "kml-viewer",
+  },
+  {
     category: "image",
     name: "대바늘뜨기·코바늘 방안뜨기 도안 만들기",
     slug: "knitting-crochet-chart-maker",

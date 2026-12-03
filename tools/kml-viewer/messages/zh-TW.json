@@ -1,0 +1,16 @@
+{
+  "open": "開啟 KML 或 KMZ",
+  "example": "試用範例",
+  "drop": "將 .kml 或 .kmz 檔案拖放到這裡",
+  "loading": "正在開啟地圖檔案…",
+  "invalid": "無法開啟此檔案。請確認這是有效的 KML 或 KMZ 檔案。",
+  "noGeometry": "此檔案沒有受支援的地圖圖形。",
+  "map": "KML 地圖",
+  "fit": "縮放至資料範圍",
+  "zoomIn": "放大",
+  "zoomOut": "縮小",
+  "features": "圖徵",
+  "feature": "圖徵 {number}",
+  "attributes": "屬性",
+  "noAttributes": "此圖徵沒有屬性。"
+}

@@ -2033,6 +2033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-kmz-converter",
   },
   {
+    category: "geo",
+    name: "KML और KMZ व्यूअर",
+    slug: "kml-viewer",
+  },
+  {
     category: "image",
     name: "सलाई की बुनाई और फ़िले क्रोशिया का चार्ट बनाएँ",
     slug: "knitting-crochet-chart-maker",

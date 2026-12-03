@@ -1,0 +1,16 @@
+{
+  "open": "Apri KML o KMZ",
+  "example": "Prova un esempio",
+  "drop": "Rilascia qui un file .kml o .kmz",
+  "loading": "Apertura del file della mappa…",
+  "invalid": "Impossibile aprire il file. Verifica che sia un file KML o KMZ valido.",
+  "noGeometry": "Il file non contiene geometrie supportate.",
+  "map": "Mappa KML",
+  "fit": "Inquadra i dati",
+  "zoomIn": "Ingrandisci",
+  "zoomOut": "Riduci",
+  "features": "Elementi geografici",
+  "feature": "Elemento {number}",
+  "attributes": "Attributi",
+  "noAttributes": "Questo elemento non ha attributi."
+}

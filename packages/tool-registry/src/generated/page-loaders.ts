@@ -503,6 +503,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "keyboard-tester": () => import("@tool/keyboard-tester/page"),
   "kml-geojson-converter": () => import("@tool/kml-geojson-converter/page"),
   "kml-kmz-converter": () => import("@tool/kml-kmz-converter/page"),
+  "kml-viewer": () => import("@tool/kml-viewer/page"),
   "knitting-crochet-chart-maker": () =>
     import("@tool/knitting-crochet-chart-maker/page"),
   "korean-romanization": () => import("@tool/korean-romanization/page"),

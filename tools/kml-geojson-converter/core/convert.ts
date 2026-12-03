@@ -1,11 +1,10 @@
-import { kml } from "@tmcw/togeojson"
+import { readKml } from "@workspace/geospatial/kml"
 import {
   featuresOf,
-  geoJsonValue,
   parseGeoJson,
   positionsOf,
 } from "@workspace/geospatial/geojson"
-import { escapeXml, parseXml, xmlText } from "@workspace/geospatial/xml"
+import { escapeXml, xmlText } from "@workspace/geospatial/xml"
 import type { Feature, Geometry, Position } from "geojson"
 
 function descriptionXml(value: unknown) {
@@ -88,52 +87,8 @@ function placemark({ geometry, properties }: Feature<Geometry | null>) {
   ].join("\n")
 }
 
-function readKml(input: string) {
-  const xml = parseXml(input, "kml")
-  const root = xml.documentElement
-  for (const element of xml.getElementsByTagNameNS(
-    root.namespaceURI,
-    "coordinates"
-  )) {
-    const text = element.textContent?.trim()
-    if (!text) continue
-    for (const tuple of text.split(/\s+/)) {
-      const parts = tuple.split(",")
-      if (
-        parts.length < 2 ||
-        parts.length > 3 ||
-        !parts.every((part) => part.trim() && Number.isFinite(Number(part)))
-      ) {
-        throw new Error("Invalid KML coordinates")
-      }
-    }
-  }
-
-  // toGeoJSON looks up the standard KML tags by unqualified name.
-  const standard = Array.from(
-    xml.getElementsByTagNameNS(root.namespaceURI, "*")
-  )
-  for (const element of standard) {
-    if (!element.prefix) continue
-    const unqualified = xml.createElementNS(
-      element.namespaceURI,
-      element.localName
-    )
-    for (const attribute of Array.from(element.attributes)) {
-      unqualified.setAttributeNS(
-        attribute.namespaceURI,
-        attribute.name,
-        attribute.value
-      )
-    }
-    unqualified.append(...Array.from(element.childNodes))
-    element.replaceWith(unqualified)
-  }
-  return JSON.stringify(geoJsonValue(kml(xml)), null, 2)
-}
-
 function convert(input: string, reverse: boolean) {
-  if (!reverse) return readKml(input)
+  if (!reverse) return JSON.stringify(readKml(input), null, 2)
   return [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<kml xmlns="http://www.opengis.net/kml/2.2">',

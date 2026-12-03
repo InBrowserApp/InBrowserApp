@@ -1,0 +1,16 @@
+{
+  "open": "KML・KMZ を開く",
+  "example": "サンプルを試す",
+  "drop": ".kml または .kmz ファイルをここにドロップ",
+  "loading": "地図ファイルを開いています…",
+  "invalid": "ファイルを開けませんでした。有効な KML または KMZ ファイルか確認してください。",
+  "noGeometry": "表示できる地図の図形がありません。",
+  "map": "KML 地図",
+  "fit": "データ全体を表示",
+  "zoomIn": "拡大",
+  "zoomOut": "縮小",
+  "features": "地物",
+  "feature": "地物 {number}",
+  "attributes": "属性",
+  "noAttributes": "この地物に属性はありません。"
+}

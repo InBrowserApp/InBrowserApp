@@ -1,0 +1,16 @@
+{
+  "open": "KML veya KMZ aç",
+  "example": "Örneği dene",
+  "drop": ".kml veya .kmz dosyasını buraya bırakın",
+  "loading": "Harita dosyası açılıyor…",
+  "invalid": "Dosya açılamadı. Geçerli bir KML veya KMZ dosyası olduğundan emin olun.",
+  "noGeometry": "Bu dosyada haritada gösterilebilecek geometri yok.",
+  "map": "KML haritası",
+  "fit": "Verileri haritaya sığdır",
+  "zoomIn": "Yakınlaştır",
+  "zoomOut": "Uzaklaştır",
+  "features": "Coğrafi detaylar",
+  "feature": "Detay {number}",
+  "attributes": "Öznitelikler",
+  "noAttributes": "Bu detayın özniteliği yok."
+}

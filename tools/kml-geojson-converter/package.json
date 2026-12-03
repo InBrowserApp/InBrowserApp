@@ -11,7 +11,6 @@
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
     "@types/geojson": "catalog:",
-    "@tmcw/togeojson": "catalog:",
     "@workspace/geospatial": "workspace:*"
   },
   "peerDependencies": {

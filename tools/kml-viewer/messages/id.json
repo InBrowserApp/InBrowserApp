@@ -1,0 +1,16 @@
+{
+  "open": "Buka KML atau KMZ",
+  "example": "Coba contoh",
+  "drop": "Letakkan file .kml atau .kmz di sini",
+  "loading": "Membuka file peta…",
+  "invalid": "File ini tidak dapat dibuka. Pastikan file KML atau KMZ valid.",
+  "noGeometry": "File ini tidak berisi bentuk peta yang didukung.",
+  "map": "Peta KML",
+  "fit": "Tampilkan seluruh data",
+  "zoomIn": "Perbesar",
+  "zoomOut": "Perkecil",
+  "features": "Fitur",
+  "feature": "Fitur {number}",
+  "attributes": "Atribut",
+  "noAttributes": "Fitur ini tidak memiliki atribut."
+}

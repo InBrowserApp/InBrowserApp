@@ -1,0 +1,16 @@
+{
+  "open": "Öppna KML eller KMZ",
+  "example": "Prova ett exempel",
+  "drop": "Släpp en .kml- eller .kmz-fil här",
+  "loading": "Öppnar kartfilen…",
+  "invalid": "Det gick inte att öppna filen. Kontrollera att det är en giltig KML- eller KMZ-fil.",
+  "noGeometry": "Filen innehåller inga geometrier som kan visas på kartan.",
+  "map": "KML-karta",
+  "fit": "Anpassa till data",
+  "zoomIn": "Zooma in",
+  "zoomOut": "Zooma ut",
+  "features": "Objekt",
+  "feature": "Objekt {number}",
+  "attributes": "Attribut",
+  "noAttributes": "Det här objektet har inga attribut."
+}

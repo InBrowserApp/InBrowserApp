@@ -1,0 +1,16 @@
+{
+  "open": "Otwórz KML lub KMZ",
+  "example": "Wypróbuj przykład",
+  "drop": "Upuść tutaj plik .kml lub .kmz",
+  "loading": "Otwieranie pliku mapy…",
+  "invalid": "Nie udało się otworzyć pliku. Sprawdź, czy jest to poprawny plik KML lub KMZ.",
+  "noGeometry": "Plik nie zawiera geometrii, które można wyświetlić na mapie.",
+  "map": "Mapa KML",
+  "fit": "Dopasuj widok do danych",
+  "zoomIn": "Przybliż",
+  "zoomOut": "Oddal",
+  "features": "Obiekty",
+  "feature": "Obiekt {number}",
+  "attributes": "Atrybuty",
+  "noAttributes": "Ten obiekt nie ma atrybutów."
+}

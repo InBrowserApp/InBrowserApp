@@ -2033,6 +2033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kml-kmz-converter",
   },
   {
+    category: "geo",
+    name: "מציג קובצי KML ו־KMZ",
+    slug: "kml-viewer",
+  },
+  {
     category: "image",
     name: "מחולל תרשימים לסריגה בשתי מסרגות ולקרושה פילה",
     slug: "knitting-crochet-chart-maker",

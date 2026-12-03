@@ -1,0 +1,16 @@
+{
+  "open": "Open KML or KMZ",
+  "example": "Try an example",
+  "drop": "Drop a .kml or .kmz file here",
+  "loading": "Opening map file…",
+  "invalid": "Could not open this file. Check that it is a valid KML or KMZ file.",
+  "noGeometry": "This file contains no supported map shapes.",
+  "map": "KML map",
+  "fit": "Fit to data",
+  "zoomIn": "Zoom in",
+  "zoomOut": "Zoom out",
+  "features": "Features",
+  "feature": "Feature {number}",
+  "attributes": "Attributes",
+  "noAttributes": "This feature has no attributes."
+}

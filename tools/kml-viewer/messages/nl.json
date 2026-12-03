@@ -1,0 +1,16 @@
+{
+  "open": "KML of KMZ openen",
+  "example": "Voorbeeld proberen",
+  "drop": "Sleep hier een .kml- of .kmz-bestand naartoe",
+  "loading": "Kaartbestand openen…",
+  "invalid": "Kan dit bestand niet openen. Controleer of het een geldig KML- of KMZ-bestand is.",
+  "noGeometry": "Dit bestand bevat geen geometrieën die de kaart kan weergeven.",
+  "map": "KML-kaart",
+  "fit": "Zoomen naar gegevens",
+  "zoomIn": "Inzoomen",
+  "zoomOut": "Uitzoomen",
+  "features": "Objecten",
+  "feature": "Object {number}",
+  "attributes": "Attributen",
+  "noAttributes": "Dit object heeft geen attributen."
+}
