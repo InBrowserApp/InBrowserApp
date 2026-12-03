@@ -152,7 +152,7 @@ export function Board({
       aria-label={messages.diagram}
       role="group"
       tabIndex={-1}
-      className="block w-full outline-none select-none"
+      className="block w-full touch-none outline-none select-none"
       onPointerDown={(event) => {
         if (event.button === 0) onSelect(null)
       }}
@@ -191,7 +191,7 @@ export function Board({
           tabIndex={0}
           aria-label={messages[item.kind]}
           aria-pressed={item.id === selected}
-          className="group/part cursor-grab touch-none outline-none active:cursor-grabbing"
+          className="group/part cursor-grab outline-none active:cursor-grabbing"
           onFocus={() => onSelect(item.id)}
           onPointerDown={(event) => start(event, item)}
           onKeyDown={(event) => press(event, item)}

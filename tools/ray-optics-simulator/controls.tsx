@@ -100,7 +100,7 @@ export function Inspector({
             select(event.target.value ? Number(event.target.value) : null)
           }
         >
-          <option value="">{messages.selectHint}</option>
+          <option value="">—</option>
           {scene.map((entry) => (
             <option key={entry.id} value={entry.id}>
               {messages[entry.kind]}
@@ -113,7 +113,7 @@ export function Inspector({
           ))}
         </select>
       </label>
-      {item && (
+      {item ? (
         <div
           key={item.id}
           className="mt-4 grid grid-cols-2 items-end gap-3 lg:grid-cols-1"
@@ -139,6 +139,10 @@ export function Inspector({
             </Button>
           </div>
         </div>
+      ) : (
+        <p className="mt-3 text-sm text-muted-foreground">
+          {messages.selectHint}
+        </p>
       )}
     </section>
   )

@@ -125,8 +125,8 @@ function RayLine({ from, to }: { from: Point; to: Point }) {
   const dx = to.x - from.x
   const dy = to.y - from.y
   const length = Math.hypot(dx, dy)
-  const x = from.x + dx / 2
-  const y = from.y + dy / 2
+  const x = from.x + dx * 0.36
+  const y = from.y + dy * 0.36
   return (
     <>
       <Line from={from} to={to} />

@@ -118,8 +118,9 @@ export default function Client({ messages: m }: { messages: typeof Messages }) {
   }
 
   function load(key: (typeof presets)[number]) {
-    if (scene !== examples[key]) edit(() => examples[key])
-    select(null)
+    const example = examples[key]
+    if (scene !== example) edit(() => example)
+    select(example[1]?.id ?? null)
   }
 
   function shortcut(event: KeyboardEvent<HTMLDivElement>) {
