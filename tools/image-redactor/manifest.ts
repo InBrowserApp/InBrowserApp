@@ -5,5 +5,9 @@ export const tool = defineTool({
   icon: "eye-off",
   tags: ["image", "privacy", "redact", "blur", "mosaic", "pixelate", "censor"],
   relatedGroups: ["image-privacy"],
-  relatedTools: ["image-metadata-cleaner", "image-cropper"],
+  relatedTools: [
+    "screenshot-redactor",
+    "image-metadata-cleaner",
+    "image-cropper",
+  ],
 })

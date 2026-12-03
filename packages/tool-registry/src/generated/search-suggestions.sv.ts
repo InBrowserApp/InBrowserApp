@@ -2994,6 +2994,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Maskera flera skärmbilder",
+    slug: "screenshot-redactor",
+  },
+  {
+    category: "image",
     name: "Slå ihop skärmbilder",
     slug: "screenshot-stitcher",
   },

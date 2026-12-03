@@ -2994,6 +2994,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "スクリーンショット一括黒塗り",
+    slug: "screenshot-redactor",
+  },
+  {
+    category: "image",
     name: "スクショ結合",
     slug: "screenshot-stitcher",
   },

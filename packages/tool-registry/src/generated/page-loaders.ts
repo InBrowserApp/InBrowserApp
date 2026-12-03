@@ -750,6 +750,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "screen-recorder": () => import("@tool/screen-recorder/page"),
   "screen-size-ppi-calculator": () =>
     import("@tool/screen-size-ppi-calculator/page"),
+  "screenshot-redactor": () => import("@tool/screenshot-redactor/page"),
   "screenshot-stitcher": () => import("@tool/screenshot-stitcher/page"),
   "scrypt-key-derivation": () => import("@tool/scrypt-key-derivation/page"),
   "serial-terminal": () => import("@tool/serial-terminal/page"),

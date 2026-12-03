@@ -55018,6 +55018,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "screenshot-redactor",
+    language: "ar",
+  },
+  {
+    slug: "screenshot-redactor",
+    language: "de",
+  },
+  {
+    slug: "screenshot-redactor",
+    language: "en",
+  },
+  {
+    slug: "screenshot-redactor",
+    language: "es",
+  },
+  {
+    slug: "screenshot-redactor",
+    language: "fr",
+  },
+  {
+    slug: "screenshot-redactor",
+    language: "he",
+  },
+  {
+    slug: "screenshot-redactor",
+    language: "hi",
+  },
+  {
+    slug: "screenshot-redactor",
+    language: "id",
+  },
+  {
+    slug: "screenshot-redactor",
+    language: "it",
+  },
+  {
+    slug: "screenshot-redactor",
+    language: "ja",
+  },
+  {
+    slug: "screenshot-redactor",
+    language: "ko",
+  },
+  {
+    slug: "screenshot-redactor",
+    language: "ms",
+  },
+  {
+    slug: "screenshot-redactor",
+    language: "nl",
+  },
+  {
+    slug: "screenshot-redactor",
+    language: "no",
+  },
+  {
+    slug: "screenshot-redactor",
+    language: "pl",
+  },
+  {
+    slug: "screenshot-redactor",
+    language: "pt",
+  },
+  {
+    slug: "screenshot-redactor",
+    language: "ru",
+  },
+  {
+    slug: "screenshot-redactor",
+    language: "sv",
+  },
+  {
+    slug: "screenshot-redactor",
+    language: "th",
+  },
+  {
+    slug: "screenshot-redactor",
+    language: "tr",
+  },
+  {
+    slug: "screenshot-redactor",
+    language: "vi",
+  },
+  {
+    slug: "screenshot-redactor",
+    language: "zh-CN",
+  },
+  {
+    slug: "screenshot-redactor",
+    language: "zh-TW",
+  },
+  {
     slug: "screenshot-stitcher",
     language: "ar",
   },

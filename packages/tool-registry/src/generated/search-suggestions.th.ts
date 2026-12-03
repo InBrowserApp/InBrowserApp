@@ -2994,6 +2994,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "ปิดบังข้อมูลในภาพหน้าจอหลายภาพพร้อมกัน",
+    slug: "screenshot-redactor",
+  },
+  {
+    category: "image",
     name: "ต่อภาพหน้าจอเป็นภาพยาว",
     slug: "screenshot-stitcher",
   },

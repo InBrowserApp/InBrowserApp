@@ -2994,6 +2994,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "스크린샷 개인정보 일괄 가리기",
+    slug: "screenshot-redactor",
+  },
+  {
+    category: "image",
     name: "스크린샷 이어 붙이기",
     slug: "screenshot-stitcher",
   },

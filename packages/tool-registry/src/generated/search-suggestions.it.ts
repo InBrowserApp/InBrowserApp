@@ -2994,6 +2994,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Oscuramento di screenshot in blocco",
+    slug: "screenshot-redactor",
+  },
+  {
+    category: "image",
     name: "Unisci screenshot",
     slug: "screenshot-stitcher",
   },

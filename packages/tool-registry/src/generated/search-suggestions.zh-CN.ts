@@ -2994,6 +2994,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "截图批量脱敏工具",
+    slug: "screenshot-redactor",
+  },
+  {
+    category: "image",
     name: "长截图拼接",
     slug: "screenshot-stitcher",
   },

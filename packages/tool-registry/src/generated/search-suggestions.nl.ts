@@ -2994,6 +2994,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Schermafbeeldingen in bulk afschermen",
+    slug: "screenshot-redactor",
+  },
+  {
+    category: "image",
     name: "Screenshots samenvoegen",
     slug: "screenshot-stitcher",
   },

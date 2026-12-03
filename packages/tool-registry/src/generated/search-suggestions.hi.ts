@@ -2994,6 +2994,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "कई स्क्रीनशॉट में निजी जानकारी छिपाएँ",
+    slug: "screenshot-redactor",
+  },
+  {
+    category: "image",
     name: "स्क्रीनशॉट स्टिचर",
     slug: "screenshot-stitcher",
   },

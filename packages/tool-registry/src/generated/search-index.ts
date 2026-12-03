@@ -76797,6 +76797,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "screenshot-redactor",
+    category: "image",
+    icon: "scan-text",
+    tags: [
+      "screenshot",
+      "batch",
+      "redact",
+      "privacy",
+      "ocr",
+      "hide personal information",
+      "black out",
+    ],
+    locales: {
+      ar: {
+        name: "إخفاء المعلومات في لقطات الشاشة دفعة واحدة",
+        description:
+          "أخفِ المعلومات الحساسة في لقطات الشاشة عبر الإنترنت. اعثر على عناوين بريد إلكتروني وأرقام هواتف وطلبات محتملة، وراجع التغطية على كل صورة، ثم نزّل الصور المعدّلة بصيغة PNG في ملف ZIP.",
+      },
+      de: {
+        name: "Screenshots gesammelt schwärzen",
+        description:
+          "Screenshots online schwärzen: Mögliche E-Mail-Adressen, Telefonnummern und Bestellnummern finden, deckende Abdeckungen je Bild prüfen und PNGs als ZIP herunterladen.",
+      },
+      en: {
+        name: "Batch Screenshot Redactor",
+        description:
+          "Redact screenshots online. Find likely emails, phone numbers, and order IDs, review opaque covers on each image, and download redacted PNGs in a ZIP.",
+      },
+      es: {
+        name: "Oculta datos en capturas de pantalla por lotes",
+        description:
+          "Oculta datos privados de varias capturas de pantalla en línea. Detecta posibles correos, teléfonos y números de pedido, revisa los recuadros opacos y descarga las imágenes PNG en un ZIP.",
+      },
+      fr: {
+        name: "Masquage de données dans les captures d’écran par lots",
+        description:
+          "Masquez des données dans plusieurs captures d’écran en ligne. Repérez les e-mails, téléphones et numéros de commande, vérifiez les masques opaques et exportez les PNG dans un ZIP.",
+      },
+      he: {
+        name: "הסתרת מידע בכמה צילומי מסך בבת אחת",
+        description:
+          "הסתירו מידע רגיש בצילומי מסך בדפדפן. אתרו כתובות דוא״ל ומספרי טלפון והזמנה אפשריים, בדקו את הכיסויים האטומים בכל צילום והורידו קובצי PNG בקובץ ZIP.",
+      },
+      hi: {
+        name: "कई स्क्रीनशॉट में निजी जानकारी छिपाएँ",
+        description:
+          "स्क्रीनशॉट में संवेदनशील जानकारी ऑनलाइन छिपाएँ। संभावित ईमेल पते, फ़ोन नंबर और ऑर्डर नंबर ढूँढें, हर इमेज पर अपारदर्शी हिस्सों को जाँचें और बदली हुई PNG फ़ाइलें ZIP में डाउनलोड करें।",
+      },
+      id: {
+        name: "Tutup Informasi di Banyak Tangkapan Layar",
+        description:
+          "Tutup informasi di tangkapan layar secara online. Temukan kemungkinan alamat email, nomor telepon, dan nomor pesanan, periksa tiap gambar, lalu unduh hasil PNG dalam ZIP.",
+      },
+      it: {
+        name: "Oscuramento di screenshot in blocco",
+        description:
+          "Oscura online i dati privati di più screenshot. Trova possibili email, numeri di telefono e d’ordine, controlla le coperture opache e scarica i PNG in uno ZIP.",
+      },
+      ja: {
+        name: "スクリーンショット一括黒塗り",
+        description:
+          "スクリーンショットの個人情報をオンラインで一括黒塗り。メールアドレス、電話番号、注文番号の候補を探し、画像ごとに確認して PNG を ZIP で保存できます。",
+      },
+      ko: {
+        name: "스크린샷 개인정보 일괄 가리기",
+        description:
+          "스크린샷을 온라인에서 가리세요. 이메일 주소, 전화번호, 주문 번호 후보를 찾고 이미지마다 불투명한 가림 영역을 확인한 뒤 PNG를 ZIP으로 다운로드하세요.",
+      },
+      ms: {
+        name: "Tutup Maklumat dalam Banyak Tangkapan Skrin",
+        description:
+          "Tutup maklumat dalam tangkapan skrin secara dalam talian. Cari e-mel, nombor telefon dan nombor pesanan yang mungkin sensitif, semak setiap imej, kemudian muat turun PNG dalam ZIP.",
+      },
+      nl: {
+        name: "Schermafbeeldingen in bulk afschermen",
+        description:
+          "Scherm gevoelige gegevens op schermafbeeldingen online af. Vind mogelijke e-mailadressen, telefoonnummers en bestelnummers, controleer de afdekking per afbeelding en download de afgeschermde PNG’s in een ZIP-bestand.",
+      },
+      no: {
+        name: "Sladd flere skjermbilder",
+        description:
+          "Sladd sensitive opplysninger i skjermbilder på nett. Finn mulige e-postadresser, telefonnumre og ordrenumre, kontroller sladdingen og last ned PNG-bildene i en ZIP-fil.",
+      },
+      pl: {
+        name: "Zbiorcza anonimizacja zrzutów ekranu",
+        description:
+          "Anonimizuj zrzuty ekranu online. Znajdź możliwe adresy e-mail, numery telefonów i zamówień, sprawdź zakryte obszary na każdym obrazie i pobierz pliki PNG w archiwum ZIP.",
+      },
+      pt: {
+        name: "Ocultação de dados em capturas de tela em lote",
+        description:
+          "Oculte dados privados de várias capturas de tela online. Encontre possíveis e-mails, telefones e números de pedido, revise as áreas cobertas e baixe os PNGs em um ZIP.",
+      },
+      ru: {
+        name: "Пакетное скрытие данных на скриншотах",
+        description:
+          "Скрывайте личные данные на скриншотах онлайн. Найдите возможные адреса почты, номера телефонов и заказов, проверьте закрытые области и скачайте PNG в ZIP-архиве.",
+      },
+      sv: {
+        name: "Maskera flera skärmbilder",
+        description:
+          "Maskera känsliga uppgifter i skärmbilder online. Hitta möjliga e-postadresser, telefonnummer och ordernummer, granska täckfälten i varje bild och ladda ned maskerade PNG-filer i en ZIP-fil.",
+      },
+      th: {
+        name: "ปิดบังข้อมูลในภาพหน้าจอหลายภาพพร้อมกัน",
+        description:
+          "ปิดบังข้อมูลในภาพหน้าจอออนไลน์ ค้นหาอีเมล เบอร์โทรศัพท์ และเลขคำสั่งซื้อที่อาจต้องปิด ตรวจสอบพื้นที่ปิดบังทึบแสงทีละภาพ แล้วดาวน์โหลดไฟล์ PNG รวมใน ZIP",
+      },
+      tr: {
+        name: "Ekran Görüntülerinde Toplu Bilgi Gizleme",
+        description:
+          "Ekran görüntülerindeki hassas bilgileri çevrimiçi gizleyin. Olası e-posta adreslerini, telefon ve sipariş numaralarını bulun, her görseldeki opak maskeleri inceleyin ve PNG'leri ZIP içinde indirin.",
+      },
+      vi: {
+        name: "Che thông tin trên ảnh chụp màn hình hàng loạt",
+        description:
+          "Che thông tin trên ảnh chụp màn hình trực tuyến. Tìm email, số điện thoại và mã đơn hàng có thể cần che, kiểm tra từng ảnh rồi tải các tệp PNG trong một tệp ZIP.",
+      },
+      "zh-CN": {
+        name: "截图批量脱敏工具",
+        description:
+          "在线给多张截图打码。识别可能的邮箱、电话号码和订单号，逐张检查不透明遮盖，再打包下载 PNG。",
+      },
+      "zh-TW": {
+        name: "截圖批次遮蔽工具",
+        description:
+          "線上批次遮蔽截圖中的隱私資訊。找出疑似電子郵件、電話號碼和訂單編號，逐張檢查不透明遮蔽，並下載 PNG 的 ZIP 壓縮檔。",
+      },
+    },
+  },
+  {
     slug: "screenshot-stitcher",
     category: "image",
     icon: "merge",
