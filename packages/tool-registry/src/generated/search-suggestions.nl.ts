@@ -3618,6 +3618,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "webcam-test",
   },
   {
+    category: "misc",
+    name: "Tafelindeling voor bruiloften",
+    slug: "wedding-seating-chart-maker",
+  },
+  {
     category: "crypto",
     name: "Whirlpool-hash tekst of bestand",
     slug: "whirlpool-hash-text-or-file",

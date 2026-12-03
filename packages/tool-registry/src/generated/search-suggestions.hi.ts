@@ -3618,6 +3618,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "webcam-test",
   },
   {
+    category: "misc",
+    name: "शादी का सीटिंग चार्ट बनाएं",
+    slug: "wedding-seating-chart-maker",
+  },
+  {
     category: "crypto",
     name: "Whirlpool हैश टेक्स्ट या फ़ाइल",
     slug: "whirlpool-hash-text-or-file",

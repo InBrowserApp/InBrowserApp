@@ -3618,6 +3618,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "webcam-test",
   },
   {
+    category: "misc",
+    name: "Pembuat denah tempat duduk pernikahan",
+    slug: "wedding-seating-chart-maker",
+  },
+  {
     category: "crypto",
     name: "Hash Whirlpool Teks atau File",
     slug: "whirlpool-hash-text-or-file",

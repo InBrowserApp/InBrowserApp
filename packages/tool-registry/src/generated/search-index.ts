@@ -92813,6 +92813,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "wedding-seating-chart-maker",
+    category: "misc",
+    icon: "layout-grid",
+    tags: [
+      "wedding",
+      "event",
+      "wedding seating chart",
+      "event seating plan",
+      "seating chart maker",
+      "table plan",
+      "guests",
+      "check-in",
+      "csv",
+    ],
+    locales: {
+      ar: {
+        name: "أداة تخطيط جلوس حفلات الزفاف",
+        description:
+          "أنشئ مجانًا مخطط جلوس لحفل زفاف أو مناسبة. استورد قائمة الضيوف واسحب الأسماء إلى الطاولات وتحقق من توزيع المقاعد، ثم اطبع المخطط أو صدّر قائمة تسجيل الحضور.",
+      },
+      de: {
+        name: "Sitzplan für die Hochzeit erstellen",
+        description:
+          "Erstelle kostenlos einen Sitzplan für eine Hochzeit oder ein Event. Importiere die Gästeliste, teile Gäste den Tischen zu, prüfe die Belegung und drucke den Raumplan oder exportiere die Check-in-Liste.",
+      },
+      en: {
+        name: "Wedding Seating Chart Maker",
+        description:
+          "Create a free seating chart for a wedding or event. Import your guest list, drag guests to tables, catch seating issues, and print the layout or export a check-in list.",
+      },
+      es: {
+        name: "Creador de planos de mesas para bodas",
+        description:
+          "Crea gratis un plano de mesas para una boda o evento. Importa tu lista de invitados, arrastra los nombres a las mesas, revisa la distribución e imprime el plano o exporta una lista para el registro.",
+      },
+      fr: {
+        name: "Plan de table de mariage en ligne",
+        description:
+          "Créez gratuitement un plan de table pour un mariage ou un événement. Importez vos invités, répartissez-les par table, vérifiez les places et imprimez le plan ou exportez la liste de présence.",
+      },
+      he: {
+        name: "סידור הושבה לחתונה",
+        description:
+          "הכינו בחינם סידור הושבה לחתונה או לאירוע. ייבאו את רשימת האורחים, גררו אורחים לשולחנות, בדקו את השיבוץ והדפיסו מפת שולחנות או ייצאו רשימה לקבלת האורחים.",
+      },
+      hi: {
+        name: "शादी का सीटिंग चार्ट बनाएं",
+        description:
+          "शादी या किसी कार्यक्रम का सीटिंग चार्ट मुफ़्त बनाएं। मेहमानों की सूची से उन्हें टेबल पर बैठाएं, सीटों की जाँच करें और नक्शा प्रिंट करें या चेक-इन सूची डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat denah tempat duduk pernikahan",
+        description:
+          "Buat denah tempat duduk gratis untuk pernikahan atau acara. Impor daftar tamu, seret nama ke meja, cek penempatan, lalu cetak denah atau ekspor daftar kehadiran.",
+      },
+      it: {
+        name: "Piano dei tavoli per matrimoni",
+        description:
+          "Crea gratis il piano dei tavoli per un matrimonio o un evento. Importa e trascina gli invitati, verifica i posti, stampa la piantina ed esporta l’elenco per il check-in.",
+      },
+      ja: {
+        name: "結婚式の席次表作成ツール",
+        description:
+          "結婚式やイベントの席次表を無料で作成。ゲストリストを取り込み、ゲストをテーブルにドラッグして配席を確認し、会場レイアウトの印刷や受付リストの出力ができます。",
+      },
+      ko: {
+        name: "결혼식 좌석 배치도 만들기",
+        description:
+          "결혼식이나 행사의 좌석 배치도를 무료로 만드세요. 하객 명단을 가져와 테이블에 배정하고, 미배정 하객과 정원을 확인한 뒤 배치도를 인쇄하거나 접수 명단을 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Pelan Tempat Duduk Majlis Perkahwinan",
+        description:
+          "Cipta pelan tempat duduk percuma untuk majlis perkahwinan atau acara. Import senarai tetamu, seret tetamu ke meja, semak kapasiti, kemudian cetak pelan dewan atau eksport senarai kehadiran.",
+      },
+      nl: {
+        name: "Tafelindeling voor bruiloften",
+        description:
+          "Maak gratis een tafelindeling voor je bruiloft of evenement. Importeer gasten, sleep ze naar tafels, controleer de plaatsen en print de plattegrond of exporteer een inchecklijst.",
+      },
+      no: {
+        name: "Lag bordplan til bryllup",
+        description:
+          "Lag en gratis bordplan til bryllup eller andre arrangementer. Importer gjestelisten, dra gjestene til bordene, sjekk bordplasseringen og skriv ut bordoppsettet eller eksporter en innsjekkingsliste.",
+      },
+      pl: {
+        name: "Kreator planu usadzenia gości na weselu",
+        description:
+          "Stwórz bezpłatny plan usadzenia gości na wesele lub inne przyjęcie. Zaimportuj listę gości, przeciągnij ich do stołów, sprawdź liczbę miejsc i wydrukuj plan sali lub pobierz listę obecności.",
+      },
+      pt: {
+        name: "Mapa de mesas para casamento",
+        description:
+          "Crie gratuitamente um mapa de mesas para casamento ou evento. Importe a lista de convidados, arraste os nomes para as mesas, confira a lotação e imprima o mapa ou exporte a lista de presença.",
+      },
+      ru: {
+        name: "План рассадки гостей на свадьбе",
+        description:
+          "Создайте бесплатный план рассадки на свадьбу или мероприятие. Импортируйте список гостей, распределите их по столам, проверьте рассадку и распечатайте схему зала или экспортируйте список регистрации.",
+      },
+      sv: {
+        name: "Skapa bordsplacering för bröllop",
+        description:
+          "Skapa en gratis bordsplacering för bröllop eller evenemang. Importera gästlistan, dra gäster till bord, upptäck placeringsproblem och skriv ut lokalens layout eller exportera en incheckningslista.",
+      },
+      th: {
+        name: "เครื่องมือจัดผังที่นั่งงานแต่งงาน",
+        description:
+          "จัดผังที่นั่งงานแต่งงานหรืองานเลี้ยงได้ฟรี นำเข้ารายชื่อแขกแล้วลากไปยังโต๊ะ ตรวจสอบที่นั่ง และพิมพ์ผังหรือส่งออกรายชื่อเช็กอิน",
+      },
+      tr: {
+        name: "Düğün Oturma Planı Hazırlama Aracı",
+        description:
+          "Düğün veya etkinlik için ücretsiz bir oturma planı hazırlayın. Davetli listenizi içe aktarın, davetlileri masalara yerleştirin, masa doluluklarını kontrol edin ve planı yazdırın veya giriş listesini dışa aktarın.",
+      },
+      vi: {
+        name: "Tạo sơ đồ chỗ ngồi tiệc cưới",
+        description:
+          "Tạo sơ đồ chỗ ngồi miễn phí cho tiệc cưới hoặc sự kiện. Nhập danh sách khách mời, kéo thả khách vào bàn, kiểm tra chỗ ngồi rồi in sơ đồ hoặc xuất danh sách đón khách.",
+      },
+      "zh-CN": {
+        name: "婚礼座位表制作工具",
+        description:
+          "免费制作婚礼或活动座位表。导入宾客名单，将宾客拖到桌位，检查排座问题，并打印场地布局或导出签到名单。",
+      },
+      "zh-TW": {
+        name: "婚禮座位表製作工具",
+        description:
+          "免費製作婚宴或活動座位表。匯入賓客名單、拖曳賓客排桌、檢查漏排和超額桌次，並列印桌位配置圖或匯出報到名單。",
+      },
+    },
+  },
+  {
     slug: "whirlpool-hash-text-or-file",
     category: "crypto",
     icon: "lock",

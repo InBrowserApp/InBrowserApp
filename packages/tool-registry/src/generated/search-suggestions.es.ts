@@ -3618,6 +3618,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "webcam-test",
   },
   {
+    category: "misc",
+    name: "Creador de planos de mesas para bodas",
+    slug: "wedding-seating-chart-maker",
+  },
+  {
     category: "crypto",
     name: "Hash Whirlpool de Texto o Archivo",
     slug: "whirlpool-hash-text-or-file",

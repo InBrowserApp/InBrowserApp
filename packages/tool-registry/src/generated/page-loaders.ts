@@ -907,6 +907,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "webarchive-to-html-converter": () =>
     import("@tool/webarchive-to-html-converter/page"),
   "webcam-test": () => import("@tool/webcam-test/page"),
+  "wedding-seating-chart-maker": () =>
+    import("@tool/wedding-seating-chart-maker/page"),
   "whirlpool-hash-text-or-file": () =>
     import("@tool/whirlpool-hash-text-or-file/page"),
   "wkt-geojson-converter": () => import("@tool/wkt-geojson-converter/page"),
