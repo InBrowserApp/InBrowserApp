@@ -17,5 +17,10 @@
   "failed": "MP4 tidak dapat dieksport. Cuba lagi atau pilih video lain.",
   "ready": "MP4 sedia dimuat turun",
   "preview": "Pratonton video dengan mozek",
-  "download": "Muat turun MP4"
+  "download": "Muat turun MP4",
+  "keyframes": "Bingkai utama",
+  "addKeyframe": "Tambah bingkai utama",
+  "removeKeyframe": "Buang bingkai utama",
+  "keyframeAt": "Bingkai utama pada {time}",
+  "keyframeHint": "Tambah bingkai utama, kemudian lompat ke masa lain dan alihkan kotak untuk menambah satu lagi. Semua bingkai utama menggunakan saiz kotak yang sama."
 }

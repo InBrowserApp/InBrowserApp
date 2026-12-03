@@ -17,5 +17,10 @@
   "failed": "MP4 dışa aktarılamadı. Tekrar deneyin veya başka bir video seçin.",
   "ready": "MP4 hazır",
   "preview": "Pikselleştirilmiş videoyu önizle",
-  "download": "MP4 indir"
+  "download": "MP4 indir",
+  "keyframes": "Anahtar kareler",
+  "addKeyframe": "Anahtar kare ekle",
+  "removeKeyframe": "Anahtar kareyi kaldır",
+  "keyframeAt": "{time} anındaki anahtar kare",
+  "keyframeHint": "Anahtar kare ekleyin. Ardından başka bir ana gidin ve yeni bir anahtar kare eklemek için kutuyu taşıyın. Kutu boyutu tüm anahtar karelerde aynıdır."
 }

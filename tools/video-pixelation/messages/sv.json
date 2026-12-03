@@ -17,5 +17,10 @@
   "failed": "Det gick inte att exportera MP4-filen. Försök igen eller välj en annan video.",
   "ready": "MP4-filen är klar",
   "preview": "Förhandsvisning av pixelerad video",
-  "download": "Ladda ned MP4"
+  "download": "Ladda ned MP4",
+  "keyframes": "Nyckelbildrutor",
+  "addKeyframe": "Lägg till nyckelbildruta",
+  "removeKeyframe": "Ta bort nyckelbildruta",
+  "keyframeAt": "Nyckelbildruta vid {time}",
+  "keyframeHint": "Lägg till en nyckelbildruta. Gå sedan till en annan tidpunkt och flytta rutan för att lägga till en till. Rutan har samma storlek i alla nyckelbildrutor."
 }

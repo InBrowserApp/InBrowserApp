@@ -3,7 +3,7 @@
   "changeFile": "Change video",
   "dropHint": "or drop a video here",
   "privacy": "Your video stays on this device.",
-  "loading": "Preparing a video frame…",
+  "loading": "Preparing a video frame\u2026",
   "sourceError": "Could not read a video frame. Try another video.",
   "frame": "Frame preview",
   "time": "Preview time",
@@ -12,10 +12,15 @@
   "blockSize": "Block size",
   "fixed": "The mosaic stays in the same place throughout the video.",
   "export": "Export MP4",
-  "working": "Applying mosaic…",
+  "working": "Applying mosaic\u2026",
   "cancel": "Cancel",
   "failed": "Could not export the MP4. Try again or choose another video.",
   "ready": "MP4 ready",
   "preview": "Preview pixelated video",
-  "download": "Download MP4"
+  "download": "Download MP4",
+  "keyframes": "Keyframes",
+  "addKeyframe": "Add keyframe",
+  "removeKeyframe": "Remove keyframe",
+  "keyframeAt": "Keyframe at {time}",
+  "keyframeHint": "Add a keyframe, then seek and move the box to add another. Keyframes share one box size."
 }

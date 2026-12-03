@@ -17,5 +17,10 @@
   "failed": "Nie udało się wyeksportować pliku MP4. Spróbuj ponownie lub wybierz inny film.",
   "ready": "Plik MP4 jest gotowy",
   "preview": "Podgląd filmu z mozaiką",
-  "download": "Pobierz MP4"
+  "download": "Pobierz MP4",
+  "keyframes": "Klatki kluczowe",
+  "addKeyframe": "Dodaj klatkę kluczową",
+  "removeKeyframe": "Usuń klatkę kluczową",
+  "keyframeAt": "Klatka kluczowa w chwili {time}",
+  "keyframeHint": "Dodaj klatkę kluczową. Następnie przejdź do innego momentu i przesuń ramkę, aby dodać kolejną klatkę. Rozmiar ramki jest wspólny dla wszystkich klatek kluczowych."
 }

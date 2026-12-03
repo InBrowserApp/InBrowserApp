@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react"
 import { ImageCrop } from "@workspace/ui/components/ui/image-crop"
 import { mosaicRegion } from "./geometry"
+import { movingRegion } from "./motion"
 import type { FrameSize } from "@workspace/local-media/frame"
 import type { Box } from "./geometry"
 import type englishMessages from "./messages/en.json"
@@ -15,6 +16,7 @@ export function MosaicPreview({
   frame,
   time,
   box,
+  moving,
   blockSize,
   disabled,
   onBox,
@@ -23,6 +25,7 @@ export function MosaicPreview({
   frame: Frame
   time: number
   box: Box
+  moving: boolean
   blockSize: number
   disabled: boolean
   onBox: (box: Box) => void
@@ -41,7 +44,11 @@ export function MosaicPreview({
     const surface = canvas.current
     const context = surface?.getContext("2d")
     if (!surface || !context) return
-    const region = mosaicRegion(box, frame.size, blockSize)
+    const region = (moving ? movingRegion : mosaicRegion)(
+      box,
+      frame.size,
+      blockSize
+    )
     const x = (region.x * width) / frame.size.width
     const y = (region.y * height) / frame.size.height
     const w = (region.width * width) / frame.size.width
@@ -59,7 +66,7 @@ export function MosaicPreview({
     context.imageSmoothingEnabled = false
     context.drawImage(tiles, x, y, w, h)
     // A native seek updates the pixels drawn from the same video element.
-  }, [frame, time, width, height, box, blockSize])
+  }, [frame, time, width, height, box, moving, blockSize])
 
   return (
     <div

@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 import { evenFrameSize } from "@workspace/local-media/frame"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import {
@@ -6,12 +6,14 @@ import {
   ToolPanelCardContent,
 } from "@workspace/ui/components/tool/tool-panel-card"
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
-import { Label } from "@workspace/ui/components/ui/label"
 import { Film } from "@workspace/ui/icons"
 import { useObjectUrl } from "@workspace/ui/lib/use-object-url"
 import { MosaicControls } from "./controls"
 import { initialBox } from "./geometry"
 import { MosaicPreview } from "./preview"
+import { boxAtTime, editMosaic, putKeyframe, type Mosaic } from "./motion"
+import { Timeline } from "./timeline"
+import { usePreviewTime } from "./use-preview-time"
 import type { Box } from "./geometry"
 import type { Frame } from "./preview"
 import type englishMessages from "./messages/en.json"
@@ -68,8 +70,12 @@ function Editor({
   const sourceVideo = useRef<HTMLVideoElement>(null)
   const active = useRef<AbortController>(null)
   const [frame, setFrame] = useState<Frame | "error">()
-  const [time, setTime] = useState(0)
-  const [box, setBox] = useState(initialBox)
+  const { time, requestedTime, seeking, seek, seeked, watchFrame } =
+    usePreviewTime(sourceVideo)
+  const [{ box, keyframes }, setMosaic] = useState<Mosaic>({
+    box: initialBox,
+    keyframes: [],
+  })
   const [blockSize, setBlockSize] = useState(32)
   const [result, setResult] = useState<Result>()
   const resultURL = useObjectUrl(
@@ -82,8 +88,8 @@ function Editor({
           name: `${file.name.replace(/\.[^.]+$/, "") || "video"}-pixelated.mp4`,
         }
       : undefined
-  const id = useId()
-  const seconds = new Intl.NumberFormat(language, { maximumFractionDigits: 1 })
+  const displayBox = boxAtTime(box, keyframes, time)
+  const moving = keyframes.length > 0
   const working = result?.status === "working"
   useEffect(() => () => active.current?.abort(), [])
 
@@ -131,13 +137,29 @@ function Editor({
 
   function changeBox(next: Box) {
     if (
-      next.x === box.x &&
-      next.y === box.y &&
-      next.width === box.width &&
-      next.height === box.height
+      next.x === displayBox.x &&
+      next.y === displayBox.y &&
+      next.width === displayBox.width &&
+      next.height === displayBox.height
     )
       return
-    setBox(next)
+    setMosaic((current) => editMosaic(current, next, time))
+    setResult(undefined)
+  }
+
+  function addKeyframe() {
+    setMosaic((current) => ({
+      ...current,
+      keyframes: putKeyframe(current.keyframes, time, displayBox),
+    }))
+    setResult(undefined)
+  }
+
+  function removeKeyframe() {
+    setMosaic((current) => ({
+      box: current.keyframes.length === 1 ? displayBox : current.box,
+      keyframes: current.keyframes.filter((frame) => frame.time !== time),
+    }))
     setResult(undefined)
   }
 
@@ -158,7 +180,8 @@ function Editor({
         frame.size,
         box,
         blockSize,
-        controller.signal
+        controller.signal,
+        keyframes
       )
       if (!controller.signal.aborted) setResult({ status: "ready", blob })
     } catch {
@@ -185,9 +208,10 @@ function Editor({
         muted
         playsInline
         preload="auto"
+        onLoadedMetadata={(event) => watchFrame(event.currentTarget)}
         onLoadedData={(event) => void loadFrame(event.currentTarget)}
         onError={() => void loadFrame()}
-        onSeeked={(event) => setTime(event.currentTarget.currentTime)}
+        onSeeked={(event) => seeked(event.currentTarget)}
       />
       <ToolPanelCard>
         <ToolPanelCardContent className="gap-4">
@@ -207,46 +231,38 @@ function Editor({
                 <MosaicPreview
                   frame={frame}
                   time={time}
-                  box={box}
+                  box={displayBox}
+                  moving={moving}
                   blockSize={blockSize}
-                  disabled={working}
+                  disabled={working || seeking}
                   onBox={changeBox}
                   messages={m}
                 />
                 {frame.duration !== undefined && (
-                  <div className="grid gap-1">
-                    <div className="flex flex-wrap items-center justify-between gap-x-3">
-                      <Label htmlFor={id}>{m.time}</Label>
-                      <span className="text-xs text-muted-foreground tabular-nums">
-                        <bdi>
-                          {seconds.format(time)} /{" "}
-                          {seconds.format(frame.duration)} s
-                        </bdi>
-                      </span>
-                    </div>
-                    <input
-                      id={id}
-                      dir="ltr"
-                      type="range"
-                      min={0}
-                      max={frame.duration}
-                      step="any"
-                      defaultValue={0}
-                      disabled={working}
-                      className="min-h-8 w-full accent-primary"
-                      onChange={(event) => {
-                        if (sourceVideo.current)
-                          sourceVideo.current.currentTime =
-                            event.currentTarget.valueAsNumber
-                      }}
-                    />
-                  </div>
+                  <Timeline
+                    duration={frame.duration}
+                    time={time}
+                    requestedTime={requestedTime}
+                    language={language}
+                    working={working}
+                    seeking={seeking}
+                    canTrack={
+                      typeof sourceVideo.current?.requestVideoFrameCallback ===
+                      "function"
+                    }
+                    frames={keyframes}
+                    messages={m}
+                    onSeek={seek}
+                    onAdd={addKeyframe}
+                    onRemove={removeKeyframe}
+                  />
                 )}
               </div>
               <MosaicControls
                 blockSize={blockSize}
                 language={language}
                 state={result?.status}
+                moving={moving}
                 download={download}
                 onSize={changeBlockSize}
                 onRun={() => void run()}

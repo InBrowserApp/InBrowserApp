@@ -17,5 +17,10 @@
   "failed": "MP4를 내보낼 수 없습니다. 다시 시도하거나 다른 동영상을 선택하세요.",
   "ready": "MP4가 준비되었습니다",
   "preview": "모자이크를 적용한 동영상 미리보기",
-  "download": "MP4 다운로드"
+  "download": "MP4 다운로드",
+  "keyframes": "키프레임",
+  "addKeyframe": "키프레임 추가",
+  "removeKeyframe": "키프레임 삭제",
+  "keyframeAt": "{time}의 키프레임",
+  "keyframeHint": "키프레임을 추가한 뒤 다른 시간으로 이동해 상자를 옮기면 다음 키프레임이 생깁니다. 상자 크기는 모든 키프레임에 동일하게 적용됩니다."
 }

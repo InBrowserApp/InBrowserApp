@@ -17,5 +17,10 @@
   "failed": "Không thể xuất tệp MP4. Hãy thử lại hoặc chọn video khác.",
   "ready": "Tệp MP4 đã sẵn sàng",
   "preview": "Xem trước video đã áp dụng hiệu ứng pixel",
-  "download": "Tải MP4"
+  "download": "Tải MP4",
+  "keyframes": "Khung hình chính",
+  "addKeyframe": "Thêm khung hình chính",
+  "removeKeyframe": "Xóa khung hình chính",
+  "keyframeAt": "Khung hình chính tại {time}",
+  "keyframeHint": "Thêm một khung hình chính, chuyển đến thời điểm khác rồi kéo khung che để tạo thêm một mốc. Các khung hình chính dùng chung kích thước khung che."
 }

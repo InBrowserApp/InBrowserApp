@@ -17,5 +17,10 @@
   "failed": "無法匯出 MP4。請重試或選擇其他影片。",
   "ready": "MP4 已準備好",
   "preview": "預覽加上馬賽克的影片",
-  "download": "下載 MP4"
+  "download": "下載 MP4",
+  "keyframes": "關鍵影格",
+  "addKeyframe": "新增關鍵影格",
+  "removeKeyframe": "移除關鍵影格",
+  "keyframeAt": "{time} 的關鍵影格",
+  "keyframeHint": "新增關鍵影格後，跳至其他時間並移動框以新增另一個關鍵影格。所有關鍵影格共用相同的框大小。"
 }

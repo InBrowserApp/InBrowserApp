@@ -1,4 +1,4 @@
 {
   "name": "Pixelizza video",
-  "description": "Applica un mosaico a un’area fissa di un video MP4, MOV, WebM o MKV. Sposta e ridimensiona il riquadro, regola la dimensione dei blocchi ed esporta un MP4 nel browser."
+  "description": "Pixelizza un’area fissa o segui un oggetto in movimento con i fotogrammi chiave. Controlla l’anteprima del mosaico su volti o targhe ed esporta un MP4 nel browser."
 }

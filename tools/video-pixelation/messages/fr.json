@@ -17,5 +17,10 @@
   "failed": "Impossible d’exporter le MP4. Réessayez ou choisissez une autre vidéo.",
   "ready": "MP4 prêt",
   "preview": "Aperçu de la vidéo pixellisée",
-  "download": "Télécharger le MP4"
+  "download": "Télécharger le MP4",
+  "keyframes": "Images clés",
+  "addKeyframe": "Ajouter une image clé",
+  "removeKeyframe": "Supprimer l’image clé",
+  "keyframeAt": "Image clé à {time}",
+  "keyframeHint": "Ajoutez une image clé, puis avancez dans la vidéo et déplacez le cadre pour en ajouter une autre. Le cadre garde la même taille sur toutes les images clés."
 }

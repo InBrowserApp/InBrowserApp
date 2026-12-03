@@ -17,5 +17,10 @@
   "failed": "Não foi possível exportar o MP4. Tente novamente ou escolha outro vídeo.",
   "ready": "MP4 pronto",
   "preview": "Prévia do vídeo pixelizado",
-  "download": "Baixar MP4"
+  "download": "Baixar MP4",
+  "keyframes": "Quadros-chave",
+  "addKeyframe": "Adicionar quadro-chave",
+  "removeKeyframe": "Remover quadro-chave",
+  "keyframeAt": "Quadro-chave em {time}",
+  "keyframeHint": "Adicione um quadro-chave, vá para outro ponto do vídeo e mova a caixa para adicionar outro. A caixa tem o mesmo tamanho em todos os quadros-chave."
 }

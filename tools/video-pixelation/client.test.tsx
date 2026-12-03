@@ -92,7 +92,8 @@ it("lets the user move the mosaic, adjust blocks, scrub, and download", async ()
     { width: 640, height: 360 },
     expect.objectContaining({ x: expect.any(Number) }),
     64,
-    expect.any(AbortSignal)
+    expect.any(AbortSignal),
+    []
   )
   expect(encode.mock.calls[0]![2].x).toBe(0)
   fireEvent.keyDown(area, { key: "ArrowLeft" })
@@ -144,4 +145,43 @@ it("cancels a late worker result and reports export failure", async () => {
   encode.mockRejectedValueOnce(new Error("Export failed"))
   click(messages.export)
   expect((await screen.findByRole("alert")).textContent).toBe(messages.failed)
+})
+
+it("records a moved position, jumps back to an anchor, and exports the track", async () => {
+  const player = setup()()
+  let present!: VideoFrameRequestCallback
+  Object.defineProperties(player, {
+    requestVideoFrameCallback: {
+      value: (callback: VideoFrameRequestCallback) => {
+        present = callback
+        return 1
+      },
+    },
+    cancelVideoFrameCallback: { value: vi.fn() },
+  })
+  const showFrame = (mediaTime: number) =>
+    act(() => present(0, { mediaTime } as VideoFrameCallbackMetadata))
+  nativeFrame(player)
+  await screen.findByRole("img", { name: messages.frame })
+  click(messages.addKeyframe)
+  fireEvent.change(screen.getByRole("slider", { name: messages.time }), {
+    target: { value: "3" },
+  })
+  fireEvent.seeked(player)
+  showFrame(2)
+  fireEvent.keyDown(screen.getByLabelText(messages.area), { key: "ArrowRight" })
+  expect(screen.getByRole("button", { name: "Keyframe at 2 s" })).toBeTruthy()
+  click("Keyframe at 0 s")
+  expect(player.currentTime).toBe(0)
+  fireEvent.seeked(player)
+  showFrame(0)
+  click(messages.export)
+  await screen.findByRole("link", { name: messages.download })
+  expect(encode.mock.calls[0]![5]).toEqual([
+    { time: 0, x: 25, y: 30 },
+    { time: 2, x: expect.any(Number), y: 30 },
+  ])
+  expect(encode.mock.calls[0]![5]![1]!.x).toBeGreaterThan(25)
+  click(messages.removeKeyframe)
+  expect(screen.queryByRole("button", { name: "Keyframe at 0 s" })).toBeNull()
 })

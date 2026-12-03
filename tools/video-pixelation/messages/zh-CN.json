@@ -17,5 +17,10 @@
   "failed": "无法导出 MP4。请重试或换一个视频。",
   "ready": "MP4 已就绪",
   "preview": "预览打码后的视频",
-  "download": "下载 MP4"
+  "download": "下载 MP4",
+  "keyframes": "关键帧",
+  "addKeyframe": "添加关键帧",
+  "removeKeyframe": "移除关键帧",
+  "keyframeAt": "{time} 处的关键帧",
+  "keyframeHint": "添加关键帧后，跳转到其他时间并移动框以添加另一个关键帧。所有关键帧共用一个框大小。"
 }

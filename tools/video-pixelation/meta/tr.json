@@ -1,4 +1,4 @@
 {
   "name": "Video Pikselleştirme",
-  "description": "MP4, MOV, WebM veya MKV biçimindeki videonun sabit bir alanına mozaik ekleyin. Kutuyu taşıyıp boyutlandırın, mozaik karelerinin boyutunu ayarlayın ve tarayıcınızda MP4 olarak dışa aktarın."
+  "description": "Videoda sabit bir alanı pikselleştirin veya anahtar karelerle mozaiği hareketli bir nesneyle birlikte taşıyın. Yüz ve plaka üzerindeki mozaiği önizleyin ve tarayıcınızda MP4 olarak dışa aktarın."
 }
