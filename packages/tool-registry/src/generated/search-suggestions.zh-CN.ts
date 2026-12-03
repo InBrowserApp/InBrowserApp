@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "APNG 压缩与 LINE 动态贴图检查",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "APNG 制作器",
     slug: "apng-maker",
   },
@@ -431,6 +436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "浏览器媒体编解码器检测",
     slug: "browser-media-codec-test",
+  },
+  {
+    category: "image",
+    name: "批量条码与二维码标签生成器",
+    slug: "bulk-barcode-label-generator",
   },
   {
     category: "time",
@@ -768,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV 转 OFX 转换器",
+    slug: "csv-to-ofx-converter",
+  },
+  {
     category: "developer",
     name: "CSV 转 Parquet",
     slug: "csv-to-parquet-converter",
@@ -796,6 +811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "当前网络时间",
     slug: "current-network-time",
+  },
+  {
+    category: "3d-cad",
+    name: "板材切割排样",
+    slug: "cut-list-optimizer",
   },
   {
     category: "web",
@@ -1066,6 +1086,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "欧盟 VAT 号码校验器",
     slug: "eu-vat-number-validator",
+  },
+  {
+    category: "spreadsheet",
+    name: "Excel 转 OFX 转换器",
+    slug: "excel-to-ofx-converter",
   },
   {
     category: "image",
@@ -1368,6 +1393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gross-margin-markup-calculator",
   },
   {
+    category: "geo",
+    name: "GTFS 查看器",
+    slug: "gtfs-viewer",
+  },
+  {
     category: "music",
     name: "吉他和弦指法查询",
     slug: "guitar-chord-finder",
@@ -1571,6 +1601,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "图片转 AVIF 转换器",
     slug: "image-to-avif-converter",
+  },
+  {
+    category: "image",
+    name: "图片转 Excel",
+    slug: "image-to-excel-converter",
   },
   {
     category: "image",
@@ -2518,6 +2553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "PDF 拼接打印",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "PDF 转 CBZ 转换器",
     slug: "pdf-to-cbz-converter",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "占位图生成器",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "image",
+    name: "图表数据提取",
+    slug: "plot-digitizer",
   },
   {
     category: "3d-cad",
@@ -2691,6 +2736,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "为 PDF 添加密码",
     slug: "protect-pdf",
+  },
+  {
+    category: "image",
+    name: "PSD 查看器",
+    slug: "psd-viewer",
+  },
+  {
+    category: "document",
+    name: "Outlook PST 转 MBOX 转换器",
+    slug: "pst-to-mbox-converter",
   },
   {
     category: "document",
@@ -3293,6 +3348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-zone-converter",
   },
   {
+    category: "video",
+    name: "SMPTE 时间码计算器",
+    slug: "timecode-calculator",
+  },
+  {
     category: "time",
     name: "倒计时器",
     slug: "timer",
@@ -3623,6 +3683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wedding-seating-chart-maker",
   },
   {
+    category: "document",
+    name: "WhatsApp 聊天记录查看器",
+    slug: "whatsapp-chat-viewer",
+  },
+  {
     category: "crypto",
     name: "Whirlpool 哈希文本或文件",
     slug: "whirlpool-hash-text-or-file",
@@ -3631,6 +3696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "WKT ↔ GeoJSON 转换器",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "Word 文档清理",
+    slug: "word-document-cleaner",
   },
   {
     category: "document",

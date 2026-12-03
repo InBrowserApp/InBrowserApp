@@ -1,0 +1,19 @@
+{
+  "framesToTimecode": "Bingkai kepada kod masa",
+  "timecodeToFrames": "Kod masa kepada bingkai",
+  "frameRate": "Kadar bingkai",
+  "dropFrame": "Drop-frame",
+  "nonDropFrame": "Non-drop-frame",
+  "frameCount": "Bilangan bingkai",
+  "timecode": "Kod masa SMPTE",
+  "framesHint": "Bingkai pertama bernombor 0.",
+  "timecodeHint": "Masukkan {format} atau lapan digit.",
+  "example": "Cuba contoh",
+  "invalidFrames": "Masukkan bilangan bingkai dalam nombor bulat antara 0 hingga {max}.",
+  "invalidTimecode": "Gunakan {format} dengan jam 00–23, minit dan saat 00–59, serta bingkai 00–{max}.",
+  "wrongSeparator": "Gunakan pemisah yang sepadan dengan mod pilihan. Formatnya ialah {format}.",
+  "skippedTimecode": "Penomboran drop-frame melangkau nombor ini. Kod masa sah yang seterusnya ialah {next}.",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin. Pilih dan salin hasil secara manual."
+}

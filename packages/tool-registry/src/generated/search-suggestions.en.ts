@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "APNG Compressor & LINE Sticker Checker",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "APNG Maker",
     slug: "apng-maker",
   },
@@ -431,6 +436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Browser Media Codec Test",
     slug: "browser-media-codec-test",
+  },
+  {
+    category: "image",
+    name: "Bulk Barcode & QR Code Label Maker",
+    slug: "bulk-barcode-label-generator",
   },
   {
     category: "time",
@@ -768,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV to OFX Converter",
+    slug: "csv-to-ofx-converter",
+  },
+  {
     category: "developer",
     name: "CSV to Parquet Converter",
     slug: "csv-to-parquet-converter",
@@ -796,6 +811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Current Network Time",
     slug: "current-network-time",
+  },
+  {
+    category: "3d-cad",
+    name: "Cut List Optimizer",
+    slug: "cut-list-optimizer",
   },
   {
     category: "web",
@@ -1066,6 +1086,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "EU VAT Number Validator",
     slug: "eu-vat-number-validator",
+  },
+  {
+    category: "spreadsheet",
+    name: "Excel to OFX Converter",
+    slug: "excel-to-ofx-converter",
   },
   {
     category: "image",
@@ -1368,6 +1393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gross-margin-markup-calculator",
   },
   {
+    category: "geo",
+    name: "GTFS Viewer",
+    slug: "gtfs-viewer",
+  },
+  {
     category: "music",
     name: "Guitar Chord Finder",
     slug: "guitar-chord-finder",
@@ -1571,6 +1601,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Image to AVIF Converter",
     slug: "image-to-avif-converter",
+  },
+  {
+    category: "image",
+    name: "Image to Excel",
+    slug: "image-to-excel-converter",
   },
   {
     category: "image",
@@ -2518,6 +2553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "PDF Tiler",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "PDF to CBZ Converter",
     slug: "pdf-to-cbz-converter",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Placeholder Image Generator",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "image",
+    name: "Plot Digitizer",
+    slug: "plot-digitizer",
   },
   {
     category: "3d-cad",
@@ -2691,6 +2736,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "Password Protect PDF",
     slug: "protect-pdf",
+  },
+  {
+    category: "image",
+    name: "PSD Viewer",
+    slug: "psd-viewer",
+  },
+  {
+    category: "document",
+    name: "Outlook PST to MBOX Converter",
+    slug: "pst-to-mbox-converter",
   },
   {
     category: "document",
@@ -3293,6 +3348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-zone-converter",
   },
   {
+    category: "video",
+    name: "SMPTE Timecode Calculator",
+    slug: "timecode-calculator",
+  },
+  {
     category: "time",
     name: "Timer",
     slug: "timer",
@@ -3623,6 +3683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wedding-seating-chart-maker",
   },
   {
+    category: "document",
+    name: "WhatsApp Chat Viewer",
+    slug: "whatsapp-chat-viewer",
+  },
+  {
     category: "crypto",
     name: "Whirlpool Hash Text or File",
     slug: "whirlpool-hash-text-or-file",
@@ -3631,6 +3696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "WKT ↔ GeoJSON Converter",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "Word Document Cleaner",
+    slug: "word-document-cleaner",
   },
   {
     category: "document",

@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "ضغط APNG وفحص ملصقات LINE",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "أداة إنشاء APNG",
     slug: "apng-maker",
   },
@@ -431,6 +436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "اختبار ترميزات الوسائط في المتصفّح",
     slug: "browser-media-codec-test",
+  },
+  {
+    category: "image",
+    name: "إنشاء ملصقات الباركود ورموز QR دفعة واحدة",
+    slug: "bulk-barcode-label-generator",
   },
   {
     category: "time",
@@ -768,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "spreadsheet",
+    name: "محول CSV إلى OFX",
+    slug: "csv-to-ofx-converter",
+  },
+  {
     category: "developer",
     name: "محوّل CSV إلى Parquet",
     slug: "csv-to-parquet-converter",
@@ -796,6 +811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "الوقت الشبكي الحالي",
     slug: "current-network-time",
+  },
+  {
+    category: "3d-cad",
+    name: "تخطيط قص الألواح",
+    slug: "cut-list-optimizer",
   },
   {
     category: "web",
@@ -1066,6 +1086,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "مُحقِّق أرقام ضريبة القيمة المضافة للاتحاد الأوروبي",
     slug: "eu-vat-number-validator",
+  },
+  {
+    category: "spreadsheet",
+    name: "محول Excel إلى OFX",
+    slug: "excel-to-ofx-converter",
   },
   {
     category: "image",
@@ -1368,6 +1393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gross-margin-markup-calculator",
   },
   {
+    category: "geo",
+    name: "عارض GTFS",
+    slug: "gtfs-viewer",
+  },
+  {
     category: "music",
     name: "البحث عن كوردات الغيتار",
     slug: "guitar-chord-finder",
@@ -1571,6 +1601,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "محول الصور إلى AVIF",
     slug: "image-to-avif-converter",
+  },
+  {
+    category: "image",
+    name: "تحويل صورة إلى Excel",
+    slug: "image-to-excel-converter",
   },
   {
     category: "image",
@@ -2518,6 +2553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "طباعة PDF على عدة أوراق",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "تحويل PDF إلى CBZ",
     slug: "pdf-to-cbz-converter",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "مولد الصور النائبة",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "image",
+    name: "رقمنة الرسوم البيانية",
+    slug: "plot-digitizer",
   },
   {
     category: "3d-cad",
@@ -2691,6 +2736,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "حماية ملف PDF بكلمة مرور",
     slug: "protect-pdf",
+  },
+  {
+    category: "image",
+    name: "عارض PSD",
+    slug: "psd-viewer",
+  },
+  {
+    category: "document",
+    name: "محوّل PST من Outlook إلى MBOX",
+    slug: "pst-to-mbox-converter",
   },
   {
     category: "document",
@@ -3293,6 +3348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-zone-converter",
   },
   {
+    category: "video",
+    name: "حاسبة الرمز الزمني SMPTE",
+    slug: "timecode-calculator",
+  },
+  {
     category: "time",
     name: "مؤقّت",
     slug: "timer",
@@ -3623,6 +3683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wedding-seating-chart-maker",
   },
   {
+    category: "document",
+    name: "عارض محادثات واتساب",
+    slug: "whatsapp-chat-viewer",
+  },
+  {
     category: "crypto",
     name: "تجزئة Whirlpool للنص أو الملف",
     slug: "whirlpool-hash-text-or-file",
@@ -3631,6 +3696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "محوّل بين WKT وGeoJSON",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "تنظيف مستندات Word",
+    slug: "word-document-cleaner",
   },
   {
     category: "document",

@@ -2486,6 +2486,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "apng-compressor",
+    language: "ar",
+  },
+  {
+    slug: "apng-compressor",
+    language: "de",
+  },
+  {
+    slug: "apng-compressor",
+    language: "en",
+  },
+  {
+    slug: "apng-compressor",
+    language: "es",
+  },
+  {
+    slug: "apng-compressor",
+    language: "fr",
+  },
+  {
+    slug: "apng-compressor",
+    language: "he",
+  },
+  {
+    slug: "apng-compressor",
+    language: "hi",
+  },
+  {
+    slug: "apng-compressor",
+    language: "id",
+  },
+  {
+    slug: "apng-compressor",
+    language: "it",
+  },
+  {
+    slug: "apng-compressor",
+    language: "ja",
+  },
+  {
+    slug: "apng-compressor",
+    language: "ko",
+  },
+  {
+    slug: "apng-compressor",
+    language: "ms",
+  },
+  {
+    slug: "apng-compressor",
+    language: "nl",
+  },
+  {
+    slug: "apng-compressor",
+    language: "no",
+  },
+  {
+    slug: "apng-compressor",
+    language: "pl",
+  },
+  {
+    slug: "apng-compressor",
+    language: "pt",
+  },
+  {
+    slug: "apng-compressor",
+    language: "ru",
+  },
+  {
+    slug: "apng-compressor",
+    language: "sv",
+  },
+  {
+    slug: "apng-compressor",
+    language: "th",
+  },
+  {
+    slug: "apng-compressor",
+    language: "tr",
+  },
+  {
+    slug: "apng-compressor",
+    language: "vi",
+  },
+  {
+    slug: "apng-compressor",
+    language: "zh-CN",
+  },
+  {
+    slug: "apng-compressor",
+    language: "zh-TW",
+  },
+  {
     slug: "apng-maker",
     language: "ar",
   },
@@ -7911,6 +8003,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "browser-media-codec-test",
+    language: "zh-TW",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "ar",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "de",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "en",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "es",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "fr",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "he",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "hi",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "id",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "it",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "ja",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "ko",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "ms",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "nl",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "no",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "pl",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "pt",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "ru",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "sv",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "th",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "tr",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "vi",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "bulk-barcode-label-generator",
     language: "zh-TW",
   },
   {
@@ -14078,6 +14262,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "csv-to-ofx-converter",
+    language: "ar",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "de",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "en",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "es",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "fr",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "he",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "hi",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "id",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "it",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "ja",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "ko",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "ms",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "nl",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "no",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "pl",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "pt",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "ru",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "sv",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "th",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "tr",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "vi",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "csv-to-ofx-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "csv-to-parquet-converter",
     language: "ar",
   },
@@ -14627,6 +14903,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "current-network-time",
+    language: "zh-TW",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "ar",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "de",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "en",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "es",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "fr",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "he",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "hi",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "id",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "it",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "ja",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "ko",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "ms",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "nl",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "no",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "pl",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "pt",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "ru",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "sv",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "th",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "tr",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "vi",
+  },
+  {
+    slug: "cut-list-optimizer",
+    language: "zh-CN",
+  },
+  {
+    slug: "cut-list-optimizer",
     language: "zh-TW",
   },
   {
@@ -19595,6 +19963,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "eu-vat-number-validator",
+    language: "zh-TW",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "ar",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "de",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "en",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "es",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "fr",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "he",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "hi",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "id",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "it",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "ja",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "ko",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "ms",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "nl",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "no",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "pl",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "pt",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "ru",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "sv",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "th",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "tr",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "vi",
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "excel-to-ofx-converter",
     language: "zh-TW",
   },
   {
@@ -25118,6 +25578,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gtfs-viewer",
+    language: "ar",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "de",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "en",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "es",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "fr",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "he",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "hi",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "id",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "it",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "ja",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "ko",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "ms",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "nl",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "no",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "pl",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "pt",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "ru",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "sv",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "th",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "tr",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "vi",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "gtfs-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "guitar-chord-finder",
     language: "ar",
   },
@@ -28887,6 +29439,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "image-to-avif-converter",
+    language: "zh-TW",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "ar",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "de",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "en",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "es",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "fr",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "he",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "hi",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "id",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "it",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "ja",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "ko",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "ms",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "nl",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "no",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "pl",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "pt",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "ru",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "sv",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "th",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "tr",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "vi",
+  },
+  {
+    slug: "image-to-excel-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "image-to-excel-converter",
     language: "zh-TW",
   },
   {
@@ -46278,6 +46922,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pdf-tiler",
+    language: "ar",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "de",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "en",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "es",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "fr",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "he",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "hi",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "id",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "it",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "ja",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "ko",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "ms",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "nl",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "no",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "pl",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "pt",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "ru",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "sv",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "th",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "tr",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "vi",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "zh-CN",
+  },
+  {
+    slug: "pdf-tiler",
+    language: "zh-TW",
+  },
+  {
     slug: "pdf-to-cbz-converter",
     language: "ar",
   },
@@ -47563,6 +48299,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "placeholder-image-generator",
+    language: "zh-TW",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "ar",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "de",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "en",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "es",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "fr",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "he",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "hi",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "id",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "it",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "ja",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "ko",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "ms",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "nl",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "no",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "pl",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "pt",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "ru",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "sv",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "th",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "tr",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "vi",
+  },
+  {
+    slug: "plot-digitizer",
+    language: "zh-CN",
+  },
+  {
+    slug: "plot-digitizer",
     language: "zh-TW",
   },
   {
@@ -49495,6 +50323,190 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "protect-pdf",
+    language: "zh-TW",
+  },
+  {
+    slug: "psd-viewer",
+    language: "ar",
+  },
+  {
+    slug: "psd-viewer",
+    language: "de",
+  },
+  {
+    slug: "psd-viewer",
+    language: "en",
+  },
+  {
+    slug: "psd-viewer",
+    language: "es",
+  },
+  {
+    slug: "psd-viewer",
+    language: "fr",
+  },
+  {
+    slug: "psd-viewer",
+    language: "he",
+  },
+  {
+    slug: "psd-viewer",
+    language: "hi",
+  },
+  {
+    slug: "psd-viewer",
+    language: "id",
+  },
+  {
+    slug: "psd-viewer",
+    language: "it",
+  },
+  {
+    slug: "psd-viewer",
+    language: "ja",
+  },
+  {
+    slug: "psd-viewer",
+    language: "ko",
+  },
+  {
+    slug: "psd-viewer",
+    language: "ms",
+  },
+  {
+    slug: "psd-viewer",
+    language: "nl",
+  },
+  {
+    slug: "psd-viewer",
+    language: "no",
+  },
+  {
+    slug: "psd-viewer",
+    language: "pl",
+  },
+  {
+    slug: "psd-viewer",
+    language: "pt",
+  },
+  {
+    slug: "psd-viewer",
+    language: "ru",
+  },
+  {
+    slug: "psd-viewer",
+    language: "sv",
+  },
+  {
+    slug: "psd-viewer",
+    language: "th",
+  },
+  {
+    slug: "psd-viewer",
+    language: "tr",
+  },
+  {
+    slug: "psd-viewer",
+    language: "vi",
+  },
+  {
+    slug: "psd-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "psd-viewer",
+    language: "zh-TW",
+  },
+  {
+    slug: "pst-to-mbox-converter",
+    language: "ar",
+  },
+  {
+    slug: "pst-to-mbox-converter",
+    language: "de",
+  },
+  {
+    slug: "pst-to-mbox-converter",
+    language: "en",
+  },
+  {
+    slug: "pst-to-mbox-converter",
+    language: "es",
+  },
+  {
+    slug: "pst-to-mbox-converter",
+    language: "fr",
+  },
+  {
+    slug: "pst-to-mbox-converter",
+    language: "he",
+  },
+  {
+    slug: "pst-to-mbox-converter",
+    language: "hi",
+  },
+  {
+    slug: "pst-to-mbox-converter",
+    language: "id",
+  },
+  {
+    slug: "pst-to-mbox-converter",
+    language: "it",
+  },
+  {
+    slug: "pst-to-mbox-converter",
+    language: "ja",
+  },
+  {
+    slug: "pst-to-mbox-converter",
+    language: "ko",
+  },
+  {
+    slug: "pst-to-mbox-converter",
+    language: "ms",
+  },
+  {
+    slug: "pst-to-mbox-converter",
+    language: "nl",
+  },
+  {
+    slug: "pst-to-mbox-converter",
+    language: "no",
+  },
+  {
+    slug: "pst-to-mbox-converter",
+    language: "pl",
+  },
+  {
+    slug: "pst-to-mbox-converter",
+    language: "pt",
+  },
+  {
+    slug: "pst-to-mbox-converter",
+    language: "ru",
+  },
+  {
+    slug: "pst-to-mbox-converter",
+    language: "sv",
+  },
+  {
+    slug: "pst-to-mbox-converter",
+    language: "th",
+  },
+  {
+    slug: "pst-to-mbox-converter",
+    language: "tr",
+  },
+  {
+    slug: "pst-to-mbox-converter",
+    language: "vi",
+  },
+  {
+    slug: "pst-to-mbox-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "pst-to-mbox-converter",
     language: "zh-TW",
   },
   {
@@ -60538,6 +61550,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "timecode-calculator",
+    language: "ar",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "de",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "en",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "es",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "fr",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "he",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "hi",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "id",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "it",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "ja",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "ko",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "ms",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "nl",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "no",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "pl",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "pt",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "ru",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "sv",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "th",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "tr",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "vi",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "timecode-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "timer",
     language: "ar",
   },
@@ -66610,6 +67714,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "whatsapp-chat-viewer",
+    language: "ar",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "de",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "en",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "es",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "fr",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "he",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "hi",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "id",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "it",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "ja",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "ko",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "ms",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "nl",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "no",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "pl",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "pt",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "ru",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "sv",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "th",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "tr",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "vi",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "whatsapp-chat-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "whirlpool-hash-text-or-file",
     language: "ar",
   },
@@ -66791,6 +67987,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "wkt-geojson-converter",
+    language: "zh-TW",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "ar",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "de",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "en",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "es",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "fr",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "he",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "hi",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "id",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "it",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "ja",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "ko",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "ms",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "nl",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "no",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "pl",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "pt",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "ru",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "sv",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "th",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "tr",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "vi",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "zh-CN",
+  },
+  {
+    slug: "word-document-cleaner",
     language: "zh-TW",
   },
   {

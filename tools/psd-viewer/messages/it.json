@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Apri PSD",
+  "changeFile": "Apri un altro PSD",
+  "dropHint": "Oppure trascina qui un file di Photoshop",
+  "reading": "Apertura del PSD…",
+  "invalid": "Impossibile aprire questo file come PSD. Prova un file .psd di Photoshop o salva una nuova copia con il tuo editor.",
+  "layers": "Livelli",
+  "design": "Progetto completo",
+  "untitled": "Livello senza nome",
+  "hidden": "Nascosto",
+  "noPixels": "Nessun pixel esportabile",
+  "noLayers": "Questo PSD non contiene livelli separati.",
+  "noComposite": "Questo PSD non contiene un’anteprima leggibile del progetto completo.",
+  "previewing": "Caricamento dell’anteprima…",
+  "previewFailed": "Impossibile caricare questa anteprima. Puoi aprire un altro livello.",
+  "downloadPng": "Scarica PNG",
+  "downloadLayer": "Scarica {name} come PNG",
+  "downloadZip": "Scarica i livelli in uno ZIP",
+  "exporting": "Preparazione del download…",
+  "exportFailed": "Impossibile creare il download. Riprova o esporta un singolo livello."
+}

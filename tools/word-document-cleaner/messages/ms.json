@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih dokumen Word",
+  "changeFile": "Gantikan fail",
+  "dropHint": "atau seret dan lepaskan fail di sini",
+  "privacy": "Fail anda kekal pada peranti ini.",
+  "inspecting": "Menyemak dokumen…",
+  "invalidFile": "Fail ini tidak dapat dibaca. Pilih dokumen .docx atau simpan salinan yang tidak dikunci daripada Word.",
+  "inspection": "Hasil semakan",
+  "comments": "Komen",
+  "revisions": "Perubahan yang dijejak",
+  "properties": "Sifat dokumen",
+  "acceptChanges": "Terima semua perubahan untuk mengekalkan teks versi akhir.",
+  "propertyExamples": "Termasuk pengarang, penyunting terakhir dan sifat tersuai.",
+  "found": "Dikesan",
+  "notFound": "Tiada data",
+  "cleanCopy": "Muat turun salinan bersih",
+  "copy": "Muat turun salinan",
+  "preparing": "Menyediakan salinan…",
+  "downloadReady": "Salinan anda sudah tersedia.",
+  "exportError": "Salinan tidak dapat disediakan. Cuba muat turun semula."
+}

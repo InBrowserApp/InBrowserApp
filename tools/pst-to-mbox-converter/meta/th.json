@@ -1,0 +1,4 @@
+{
+  "name": "แปลง PST ของ Outlook เป็น MBOX",
+  "description": "แปลงโฟลเดอร์อีเมลจากไฟล์ PST ของ Outlook เป็น MBOX ทีละโฟลเดอร์ พร้อมเก็บวันที่อีเมลและไฟล์แนบ ส่งออกบนอุปกรณ์เพื่อใช้ใน Thunderbird หรือ Apple Mail"
+}

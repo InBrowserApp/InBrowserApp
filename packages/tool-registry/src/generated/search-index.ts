@@ -3512,6 +3512,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "apng-compressor",
+    category: "image",
+    icon: "minimize-2",
+    tags: [
+      "apng",
+      "animated png",
+      "compress",
+      "lossless",
+      "line",
+      "animated sticker",
+    ],
+    locales: {
+      ar: {
+        name: "ضغط APNG وفحص ملصقات LINE",
+        description:
+          "اضغط ملفات PNG المتحركة مع الحفاظ على الشفافية. عاين ملف APNG وافحص حجمه وأبعاده وعدد إطاراته ومدة تشغيله وفق مواصفات ملصقات LINE المتحركة.",
+      },
+      de: {
+        name: "APNG-Kompressor und Prüfung für LINE-Sticker",
+        description:
+          "Komprimiere animierte PNGs ohne Verlust der Transparenz. Sieh dir die Vorschau an und prüfe Dateigröße, Abmessungen, Bildanzahl und Dauer für animierte LINE-Sticker.",
+      },
+      en: {
+        name: "APNG Compressor & LINE Sticker Checker",
+        description:
+          "Compress animated PNG files without losing transparency. Preview your APNG and check the file size, dimensions, frame count, and timing for LINE animated stickers.",
+      },
+      es: {
+        name: "Compresor APNG y verificador de stickers de LINE",
+        description:
+          "Comprime archivos PNG animados sin perder transparencia. Previsualiza tu APNG y comprueba su tamaño de archivo, dimensiones, fotogramas y duración para los stickers animados de LINE.",
+      },
+      fr: {
+        name: "Compresseur APNG et vérification des stickers LINE",
+        description:
+          "Compressez vos PNG animés sans perdre la transparence. Prévisualisez votre APNG et vérifiez son poids, ses dimensions, son nombre d’images et sa durée pour les stickers animés LINE.",
+      },
+      he: {
+        name: "דחיסת APNG ובדיקת סטיקרים ל־LINE",
+        description:
+          "דחסו קובצי PNG מונפשים תוך שמירה על השקיפות. הציגו תצוגה מקדימה ובדקו את גודל הקובץ, המידות, מספר הפריימים וזמני הנגינה לפי דרישות הסטיקרים המונפשים של LINE.",
+      },
+      hi: {
+        name: "APNG कंप्रेसर और LINE स्टिकर की जाँच",
+        description:
+          "पारदर्शिता बनाए रखते हुए ऐनिमेटेड PNG फ़ाइलें कंप्रेस करें। APNG का प्रीव्यू देखें और LINE के ऐनिमेटेड स्टिकर के लिए फ़ाइल का साइज़, चित्र के आयाम, फ़्रेम और समय जाँचें।",
+      },
+      id: {
+        name: "Kompres APNG dan Cek Stiker Animasi LINE",
+        description:
+          "Kompres PNG animasi tanpa mengurangi transparansi. Lihat pratinjau APNG dan periksa ukuran file, dimensi, jumlah frame, serta durasi sesuai ketentuan stiker animasi LINE.",
+      },
+      it: {
+        name: "Compressore APNG e verifica degli sticker LINE",
+        description:
+          "Comprimi i PNG animati mantenendo la trasparenza. Visualizza l’anteprima e verifica il peso del file, le dimensioni, i fotogrammi e la durata per gli sticker animati LINE.",
+      },
+      ja: {
+        name: "APNG圧縮・LINEアニメーションスタンプの規格チェック",
+        description:
+          "透過を保ったままAPNGを圧縮。アニメーションをプレビューし、LINEアニメーションスタンプ向けにファイルサイズ、画像サイズ、フレーム数、再生時間を確認できます。",
+      },
+      ko: {
+        name: "APNG 압축 및 LINE 애니메이션 스티커 규격 확인",
+        description:
+          "투명도를 유지하면서 APNG를 압축하세요. 애니메이션을 미리 보고 LINE 애니메이션 스티커의 파일 크기, 이미지 크기, 프레임 수와 재생 시간을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemampat APNG dan Semakan Pelekat Animasi LINE",
+        description:
+          "Mampatkan PNG beranimasi sambil mengekalkan ketelusan. Pratonton APNG dan semak saiz fail, dimensi, bilangan bingkai serta tempoh main balik mengikut spesifikasi pelekat animasi LINE.",
+      },
+      nl: {
+        name: "APNG-compressor en controle voor LINE-stickers",
+        description:
+          "Comprimeer geanimeerde PNG-bestanden met behoud van transparantie. Bekijk je APNG en controleer de bestandsgrootte, afmetingen, frames en afspeelduur voor geanimeerde LINE-stickers.",
+      },
+      no: {
+        name: "Komprimer APNG og sjekk LINE-klistremerker",
+        description:
+          "Komprimer animerte PNG-filer og behold gjennomsiktigheten. Forhåndsvis animasjonen og sjekk filstørrelse, bildemål, antall bilderuter og avspillingstid for animerte LINE-klistremerker.",
+      },
+      pl: {
+        name: "Kompresja APNG i sprawdzanie naklejek LINE",
+        description:
+          "Kompresuj animowane pliki PNG z zachowaniem przezroczystości. Obejrzyj animację i sprawdź rozmiar pliku, wymiary, liczbę klatek i czas odtwarzania pod kątem wymagań LINE.",
+      },
+      pt: {
+        name: "Compressor de APNG e verificador de figurinhas do LINE",
+        description:
+          "Comprima PNGs animados sem perder a transparência. Veja a prévia do APNG e confira o tamanho do arquivo, as dimensões, os quadros e a duração para figurinhas animadas do LINE.",
+      },
+      ru: {
+        name: "Сжатие APNG и проверка стикеров LINE",
+        description:
+          "Сжимайте анимированные PNG без потери прозрачности. Просматривайте APNG и проверяйте размер файла, размеры изображения, число кадров и длительность для анимированных стикеров LINE.",
+      },
+      sv: {
+        name: "Komprimera APNG och kontrollera LINE-stickers",
+        description:
+          "Komprimera animerade PNG-filer med bibehållen genomskinlighet. Förhandsvisa din APNG och kontrollera filstorlek, mått, antal bildrutor och uppspelningstid för animerade LINE-stickers.",
+      },
+      th: {
+        name: "บีบอัด APNG และตรวจสเปกสติกเกอร์ LINE",
+        description:
+          "บีบอัด PNG แบบเคลื่อนไหวโดยคงความโปร่งใสไว้ ดูตัวอย่าง APNG และตรวจขนาดไฟล์ ขนาดภาพ จำนวนเฟรม และเวลาเล่นตามข้อกำหนดของสติกเกอร์แอนิเมชัน LINE",
+      },
+      tr: {
+        name: "APNG Sıkıştırma ve LINE Çıkartma Kontrolü",
+        description:
+          "Şeffaflığı koruyarak animasyonlu PNG dosyalarını sıkıştırın. APNG dosyanızı önizleyin ve LINE animasyonlu çıkartmaları için dosya boyutunu, ölçüleri, kare sayısını ve süreyi kontrol edin.",
+      },
+      vi: {
+        name: "Nén APNG và kiểm tra sticker động LINE",
+        description:
+          "Nén ảnh PNG động và giữ nguyên độ trong suốt. Xem trước APNG và kiểm tra dung lượng, kích thước, số khung hình và thời gian phát theo quy cách sticker động LINE.",
+      },
+      "zh-CN": {
+        name: "APNG 压缩与 LINE 动态贴图检查",
+        description:
+          "无损压缩动态 PNG，保留透明背景。预览 APNG 动画，并检查文件大小、尺寸、帧数和播放时间是否符合 LINE 动态贴图规格。",
+      },
+      "zh-TW": {
+        name: "APNG 壓縮與 LINE 動態貼圖檢查",
+        description:
+          "無損壓縮動態 PNG，保留透明背景。預覽 APNG 動畫，並檢查檔案大小、圖片尺寸、影格數和播放時間是否符合 LINE 動態貼圖規格。",
+      },
+    },
+  },
+  {
     slug: "apng-maker",
     category: "image",
     icon: "film",
@@ -11141,6 +11271,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "瀏覽器媒體編解碼器支援檢測",
         description:
           "查看目前瀏覽器支援哪些音訊與視訊格式的播放及錄製。比較 MP4、WebM、H.264、HEVC、AV1 和 Opus，也可檢查自訂 MIME 類型。",
+      },
+    },
+  },
+  {
+    slug: "bulk-barcode-label-generator",
+    category: "image",
+    icon: "barcode",
+    tags: [
+      "bulk barcode generator from CSV",
+      "barcode label maker",
+      "QR code",
+      "Code 128",
+      "SKU",
+      "Avery",
+      "labels",
+      "print",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء ملصقات الباركود ورموز QR دفعة واحدة",
+        description:
+          "أنشئ ملصقات الباركود ورموز QR دفعة واحدة من ملف CSV. اختر أعمدة رموز المنتجات (SKU) أو معرّفات الأصول أو أرقام التذاكر، ثم عاين أوراق ملصقات Avery واطبعها أو احفظها بصيغة PDF.",
+      },
+      de: {
+        name: "Barcode- und QR-Code-Etiketten in Serie erstellen",
+        description:
+          "Erstelle Barcode- und QR-Code-Etiketten in Serie aus einer CSV-Datei. Wähle die Spalten für Artikelnummern, Inventarnummern oder Ticketnummern, prüfe die Vorschau für Avery-Etikettenbögen und drucke sie oder speichere sie als PDF.",
+      },
+      en: {
+        name: "Bulk Barcode & QR Code Label Maker",
+        description:
+          "Generate barcode and QR code labels in bulk from CSV. Map SKUs, asset IDs, or ticket numbers, preview Avery label sheets, and print or save as PDF.",
+      },
+      es: {
+        name: "Etiquetas con códigos de barras y QR en lote",
+        description:
+          "Genera etiquetas con códigos de barras y QR en lote desde un CSV. Usa SKU, identificadores de activos o números de entradas, revisa las hojas Avery e imprime o guarda como PDF.",
+      },
+      fr: {
+        name: "Création d’étiquettes code-barres et QR par lot",
+        description:
+          "Créez des étiquettes avec codes-barres ou codes QR à partir d’un CSV. Associez les références SKU, les numéros d’inventaire ou de billet, prévisualisez les planches Avery, puis imprimez-les ou enregistrez-les en PDF.",
+      },
+      he: {
+        name: "יצירת מדבקות ברקוד ו־QR בכמות גדולה",
+        description:
+          "צרו מדבקות ברקוד וקודי QR בכמות גדולה מקובץ CSV. בחרו עמודות למק״טים, למזהי נכסים או למספרי כרטיסים, ובדקו את גיליונות Avery לפני הדפסה או שמירה כ־PDF.",
+      },
+      hi: {
+        name: "बैच बारकोड और QR कोड लेबल जनरेटर",
+        description:
+          "CSV से एक साथ कई बारकोड और QR कोड लेबल बनाएँ। SKU, एसेट आईडी या टिकट नंबर वाले कॉलम चुनें, Avery लेबल शीट का प्रीव्यू देखें और प्रिंट करें या PDF सेव करें।",
+      },
+      id: {
+        name: "Buat Label Kode Batang dan QR Sekaligus",
+        description:
+          "Buat banyak label kode batang dan kode QR dari CSV. Pilih kolom SKU, ID aset, atau nomor tiket, pratinjau lembar label Avery, lalu cetak atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Etichette con codici a barre e QR in serie",
+        description:
+          "Genera etichette con codici a barre e QR in serie da un CSV. Associa SKU, numeri di inventario o di biglietto, controlla l’anteprima dei fogli Avery e stampa o salva in PDF.",
+      },
+      ja: {
+        name: "バーコード・QRコードラベル一括作成",
+        description:
+          "CSVからバーコードやQRコードのラベルを一括作成。SKU、資産管理番号、チケット番号などの列を選び、Averyのラベル用紙をプレビューして印刷またはPDF保存できます。",
+      },
+      ko: {
+        name: "바코드·QR 코드 라벨 일괄 만들기",
+        description:
+          "CSV에서 바코드와 QR 코드 라벨을 일괄로 만드세요. SKU, 자산 번호, 티켓 번호가 있는 열을 선택하고 Avery 라벨지를 미리 본 뒤 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Jana Label Kod Bar dan Kod QR Secara Pukal",
+        description:
+          "Jana label kod bar dan kod QR secara pukal daripada CSV. Pilih lajur SKU, ID aset atau nombor tiket, pratonton helaian label Avery, kemudian cetak atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Barcode- en QR-code-etiketten in bulk maken",
+        description:
+          "Maak in bulk etiketten met barcodes en QR-codes vanuit een CSV. Kies kolommen met SKU's, inventarisnummers of ticketnummers, bekijk Avery-vellen en druk af of sla op als PDF.",
+      },
+      no: {
+        name: "Lag strekkode- og QR-etiketter i serie",
+        description:
+          "Lag mange etiketter med strekkoder og QR-koder fra CSV. Velg kolonner med varenummer, inventarnummer eller billettnumre, forhåndsvis Avery-ark og skriv ut eller lagre som PDF.",
+      },
+      pl: {
+        name: "Masowe tworzenie etykiet z kodami kreskowymi i QR",
+        description:
+          "Twórz serie etykiet z kodami kreskowymi i QR na podstawie CSV. Wybierz kolumny z kodami SKU, numerami inwentarzowymi lub biletów, sprawdź arkusze Avery i wydrukuj lub zapisz PDF.",
+      },
+      pt: {
+        name: "Etiquetas com códigos de barras e QR em lote",
+        description:
+          "Crie etiquetas com códigos de barras e QR em lote a partir de CSV. Escolha SKUs, números de patrimônio ou de ingresso, confira as folhas Avery e imprima ou salve em PDF.",
+      },
+      ru: {
+        name: "Пакетное создание этикеток со штрихкодами и QR-кодами",
+        description:
+          "Создавайте этикетки со штрихкодами и QR-кодами из CSV. Выберите столбцы с артикулами, инвентарными номерами или номерами билетов, просмотрите листы Avery и распечатайте их или сохраните в PDF.",
+      },
+      sv: {
+        name: "Skapa streckkods- och QR-etiketter i bulk",
+        description:
+          "Skapa många etiketter med streckkoder och QR-koder från CSV. Välj kolumner med artikelnummer, inventarienummer eller biljettnummer, förhandsgranska Avery-ark och skriv ut eller spara som PDF.",
+      },
+      th: {
+        name: "สร้างฉลากบาร์โค้ดและ QR Code แบบกลุ่ม",
+        description:
+          "สร้างฉลากบาร์โค้ดและ QR Code หลายรายการพร้อมกันจาก CSV เลือกคอลัมน์ SKU รหัสทรัพย์สิน หรือหมายเลขตั๋ว ดูตัวอย่างแผ่นฉลาก Avery แล้วพิมพ์หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Toplu Barkod ve QR Kod Etiketi Oluşturucu",
+        description:
+          "CSV dosyasından toplu barkod ve QR kod etiketleri oluşturun. SKU, varlık kimliği veya bilet numarası sütununu seçin, Avery etiket yapraklarını önizleyin, yazdırın ya da PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Tạo nhãn mã vạch và mã QR hàng loạt",
+        description:
+          "Tạo hàng loạt nhãn mã vạch và mã QR từ CSV. Chọn cột chứa SKU, mã tài sản hoặc số vé, xem trước tờ nhãn Avery rồi in hoặc lưu dưới dạng PDF.",
+      },
+      "zh-CN": {
+        name: "批量条码与二维码标签生成器",
+        description:
+          "从 CSV 批量生成条形码和二维码标签。选择 SKU、资产编号或票号所在的列，预览整张 Avery 标签纸，再打印或另存为 PDF。",
+      },
+      "zh-TW": {
+        name: "條碼與 QR Code 標籤批次產生器",
+        description:
+          "匯入 CSV，批次產生條碼和 QR Code 標籤。選擇 SKU、資產編號或票號所在的欄位，預覽整張 Avery 標籤紙，再列印或另存為 PDF。",
       },
     },
   },
@@ -19724,6 +19986,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "csv-to-ofx-converter",
+    category: "spreadsheet",
+    icon: "landmark",
+    tags: [
+      "csv",
+      "ofx",
+      "bank",
+      "statement",
+      "transactions",
+      "accounting",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "محول CSV إلى OFX",
+        description:
+          "حوّل كشف حساب مصرفي من CSV إلى OFX لاستخدامه في برنامج المحاسبة. طابِق الأعمدة، وراجع الإيداعات والسحوبات، ونزّل ملف OFX من متصفحك.",
+      },
+      de: {
+        name: "CSV-zu-OFX-Konverter",
+        description:
+          "Wandeln Sie einen Kontoauszug im CSV-Format in OFX für Ihre Buchhaltungssoftware um. Ordnen Sie die Spalten zu, prüfen Sie die Ein- und Ausgänge und laden Sie die OFX-Datei direkt im Browser herunter.",
+      },
+      en: {
+        name: "CSV to OFX Converter",
+        description:
+          "Convert a bank statement CSV to OFX for your accounting software. Match columns, check deposits and withdrawals, and download the OFX file in your browser.",
+      },
+      es: {
+        name: "Conversor de CSV a OFX",
+        description:
+          "Convierte un extracto bancario de CSV a OFX para tu programa de contabilidad. Asigna las columnas, revisa los abonos y cargos y descarga el archivo OFX desde el navegador.",
+      },
+      fr: {
+        name: "Convertisseur CSV en OFX",
+        description:
+          "Convertissez un relevé bancaire CSV en OFX pour votre logiciel de comptabilité. Associez les colonnes, vérifiez les entrées et sorties, puis téléchargez le fichier OFX dans votre navigateur.",
+      },
+      he: {
+        name: "ממיר CSV ל־OFX",
+        description:
+          "המרת דוח תנועות בנק בקובץ CSV ל־OFX עבור תוכנת הנהלת החשבונות. התאימו עמודות, בדקו הפקדות ומשיכות והורידו את קובץ ה־OFX בדפדפן.",
+      },
+      hi: {
+        name: "CSV से OFX कन्वर्टर",
+        description:
+          "अपने अकाउंटिंग सॉफ़्टवेयर के लिए बैंक स्टेटमेंट की CSV फ़ाइल को OFX में बदलें। कॉलम मिलाएँ, जमा और निकासी जाँचें और ब्राउज़र में OFX फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter CSV ke OFX",
+        description:
+          "Ubah rekening koran CSV ke OFX untuk aplikasi akuntansi Anda. Cocokkan kolom, periksa dana masuk dan keluar, lalu unduh file OFX di browser.",
+      },
+      it: {
+        name: "Convertitore da CSV a OFX",
+        description:
+          "Converti un estratto conto bancario da CSV a OFX per il tuo programma di contabilità. Abbina le colonne, controlla accrediti e addebiti e scarica il file OFX dal browser.",
+      },
+      ja: {
+        name: "CSVからOFXへの変換ツール",
+        description:
+          "銀行の取引明細CSVを会計ソフトに取り込めるOFXファイルに変換します。列を指定して入出金を確認し、ブラウザーからダウンロードできます。",
+      },
+      ko: {
+        name: "CSV를 OFX로 변환",
+        description:
+          "은행 거래내역 CSV를 회계 프로그램에서 사용할 OFX로 변환하세요. 열을 맞추고 입출금을 확인한 후 브라우저에서 OFX 파일을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar CSV ke OFX",
+        description:
+          "Tukar penyata bank CSV kepada OFX untuk perisian perakaunan anda. Padankan lajur, semak deposit dan pengeluaran, kemudian muat turun fail OFX dalam pelayar.",
+      },
+      nl: {
+        name: "CSV-naar-OFX-converter",
+        description:
+          "Converteer een bankafschrift in CSV-formaat naar OFX voor je boekhoudsoftware. Koppel de kolommen, controleer bij- en afschrijvingen en download het OFX-bestand in je browser.",
+      },
+      no: {
+        name: "CSV til OFX-konverterer",
+        description:
+          "Konverter kontoutskrifter fra CSV til OFX for regnskapsprogrammet ditt. Koble kolonnene, sjekk inn- og utbetalinger og last ned OFX-filen i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter CSV na OFX",
+        description:
+          "Konwertuj wyciąg bankowy z CSV na OFX, aby zaimportować go do programu księgowego. Dopasuj kolumny, sprawdź wpływy i wydatki, a następnie pobierz plik w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de CSV para OFX",
+        description:
+          "Converta um extrato bancário CSV em OFX para seu programa de contabilidade. Associe as colunas, confira entradas e saídas e baixe o arquivo OFX no navegador.",
+      },
+      ru: {
+        name: "Конвертер CSV в OFX",
+        description:
+          "Преобразуйте банковскую выписку CSV в OFX для импорта в бухгалтерскую программу. Сопоставьте столбцы, проверьте поступления и списания и скачайте файл прямо в браузере.",
+      },
+      sv: {
+        name: "Konvertera CSV till OFX",
+        description:
+          "Konvertera ett kontoutdrag i CSV-format till OFX för ditt bokföringsprogram. Matcha kolumner, kontrollera insättningar och uttag och ladda ned OFX-filen i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมแปลง CSV เป็น OFX",
+        description:
+          "แปลงไฟล์ CSV รายการเดินบัญชีธนาคารเป็น OFX สำหรับโปรแกรมบัญชี จับคู่คอลัมน์ ตรวจสอบเงินเข้าและเงินออก แล้วดาวน์โหลดไฟล์ OFX ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "CSV’den OFX’e Dönüştürücü",
+        description:
+          "Banka hesap özetinizi muhasebe yazılımınız için CSV’den OFX’e dönüştürün. Sütunları eşleştirin, para giriş ve çıkışlarını kontrol edin, ardından OFX dosyasını tarayıcınızda indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi CSV sang OFX",
+        description:
+          "Chuyển sao kê ngân hàng từ CSV sang OFX để nhập vào phần mềm kế toán. Ghép cột, kiểm tra các khoản tiền vào và tiền ra, rồi tải tệp OFX ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "CSV 转 OFX 转换器",
+        description:
+          "将银行流水 CSV 转换为 OFX，供财务软件使用。匹配列，检查收入和支出，然后在浏览器中下载 OFX 文件。",
+      },
+      "zh-TW": {
+        name: "CSV 轉 OFX 轉換器",
+        description:
+          "將銀行對帳單 CSV 轉成會計軟體可匯入的 OFX 檔。對應欄位、核對存入和支出，並直接在瀏覽器下載。",
+      },
+    },
+  },
+  {
     slug: "csv-to-parquet-converter",
     category: "developer",
     secondaryCategories: ["spreadsheet"],
@@ -20484,6 +20877,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "目前網路時間",
         description:
           "從網路取得目前時間，並與您的本機系統時間進行比較。檢視準確的網路時間並偵測任何時間差異。",
+      },
+    },
+  },
+  {
+    slug: "cut-list-optimizer",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "layout-grid",
+    tags: [
+      "woodworking",
+      "plywood",
+      "cabinet",
+      "sheet cutting",
+      "cut list",
+      "nesting",
+      "kerf",
+    ],
+    locales: {
+      ar: {
+        name: "تخطيط قص الألواح",
+        description:
+          "خطط لقص ألواح الخشب الرقائقي وMDF وقطع الخزائن. أدخل أبعاد اللوح والقطع لتقدير عدد الألواح المطلوبة وطباعة مخططات قص مرقّمة تراعي عرض شق المنشار واتجاه ألياف الخشب.",
+      },
+      de: {
+        name: "Zuschnittoptimierung für Platten",
+        description:
+          "Plane den Zuschnitt von Sperrholz, MDF und Möbelplatten. Berechne anhand der Maße den Plattenbedarf und drucke nummerierte Schnittpläne mit Schnittfuge und Maserung.",
+      },
+      en: {
+        name: "Cut List Optimizer",
+        description:
+          "Plan cuts for plywood, MDF, and cabinet panels. Enter sheet and part sizes to estimate how many sheets you need and print numbered cutting diagrams with saw kerf and grain direction.",
+      },
+      es: {
+        name: "Optimizador de corte de tableros",
+        description:
+          "Planifica cortes en contrachapado, MDF y tableros para muebles. Introduce las medidas para calcular cuántos tableros necesitas e imprimir planos numerados con el ancho de corte y la dirección de la veta.",
+      },
+      fr: {
+        name: "Optimiseur de découpe de panneaux",
+        description:
+          "Préparez vos découpes de contreplaqué, de MDF et de panneaux de meuble. Saisissez les dimensions pour estimer le nombre de panneaux et imprimer des plans de coupe numérotés qui tiennent compte du trait de scie et du sens du fil.",
+      },
+      he: {
+        name: "מתכנן חיתוך לוחות",
+        description:
+          "תכננו חיתוכים בלוחות דיקט, MDF ולוחות לארונות. הזינו את מידות הלוחות והחלקים כדי להעריך כמה לוחות תצטרכו ולהדפיס תרשימי חיתוך ממוספרים שמתחשבים ברוחב חתך המסור ובכיוון סיבי העץ.",
+      },
+      hi: {
+        name: "शीट कटिंग प्लानर",
+        description:
+          "प्लाईवुड, एमडीएफ और कैबिनेट के पैनल काटने की योजना बनाएँ। शीट और पुर्ज़ों के माप डालकर ज़रूरी शीटों की संख्या का अनुमान लगाएँ और आरी के कट की चौड़ाई व लकड़ी के रेशों की दिशा के हिसाब से बने क्रमांकित कटिंग चित्र प्रिंट करें।",
+      },
+      id: {
+        name: "Optimasi Pemotongan Panel Kayu",
+        description:
+          "Susun pola potong untuk kayu lapis, MDF, dan panel kabinet. Masukkan ukuran lembaran dan komponen untuk memperkirakan jumlah lembar yang dibutuhkan dan mencetak diagram potong bernomor yang memperhitungkan lebar potong gergaji dan arah serat.",
+      },
+      it: {
+        name: "Ottimizzatore di taglio per pannelli",
+        description:
+          "Pianifica il taglio di compensato, MDF e pannelli per mobili. Inserisci le misure per stimare quanti pannelli servono e stampare schemi numerati con larghezza di taglio e direzione della venatura.",
+      },
+      ja: {
+        name: "板取り最適化ツール",
+        description:
+          "合板やMDF、キャビネット用の板材の板取りを計画できます。原板と部材の寸法から必要な板の枚数を見積もり、切り代、木目の方向、部材番号を示した板取り図を印刷できます。",
+      },
+      ko: {
+        name: "판재 재단 최적화",
+        description:
+          "합판, MDF, 가구용 판재의 재단을 계획하세요. 원판과 부품의 치수를 입력하면 필요한 판재 수량을 계산하고 톱날 절단 폭, 나뭇결 방향, 부품 번호가 표시된 재단도를 인쇄할 수 있습니다.",
+      },
+      ms: {
+        name: "Pengoptimuman Potongan Panel Kayu",
+        description:
+          "Rancang potongan papan lapis, MDF dan panel kabinet. Masukkan saiz helaian dan komponen untuk menganggarkan bilangan helaian yang diperlukan serta mencetak rajah potongan bernombor yang mengambil kira lebar potongan gergaji dan arah ira kayu.",
+      },
+      nl: {
+        name: "Zaagplan voor plaatmateriaal",
+        description:
+          "Maak een zaagplan voor multiplex, MDF en kastpanelen. Vul de plaat- en onderdeelmaten in, schat hoeveel platen je nodig hebt en print genummerde zaagplannen met zaagsnede en vezelrichting.",
+      },
+      no: {
+        name: "Kappoptimalisering for plater",
+        description:
+          "Planlegg kapping av kryssfiner, MDF og skapdeler. Legg inn platemål og delmål for å anslå platebehovet og skrive ut nummererte kappeplaner med sagspor og fiberretning.",
+      },
+      pl: {
+        name: "Optymalizator rozkroju płyt",
+        description:
+          "Zaplanuj rozkrój sklejki, MDF-u i płyt meblowych. Podaj wymiary płyt i elementów, oszacuj potrzebną liczbę płyt i wydrukuj ponumerowane plany rozkroju z szerokością rzazu i kierunkiem słojów.",
+      },
+      pt: {
+        name: "Otimizador de corte de chapas",
+        description:
+          "Planeje cortes em compensado, MDF e painéis para móveis. Informe as dimensões das chapas e das peças para estimar quantas chapas comprar e imprimir planos de corte numerados com a largura do corte e o sentido dos veios.",
+      },
+      ru: {
+        name: "Оптимизатор раскроя листов",
+        description:
+          "Спланируйте раскрой фанеры, МДФ и мебельных плит. Введите размеры листа и деталей, чтобы оценить расход материала и распечатать карты раскроя с номерами деталей, шириной пропила и направлением текстуры.",
+      },
+      sv: {
+        name: "Kapoptimering för skivmaterial",
+        description:
+          "Planera kapning av plywood, MDF och skåpdelar. Ange skiv- och delmått för att uppskatta hur många skivor som behövs och skriva ut numrerade kapscheman med sågspår och fiberriktning.",
+      },
+      th: {
+        name: "เครื่องมือจัดผังตัดแผ่นไม้",
+        description:
+          "วางแผนตัดไม้อัด แผ่น MDF และแผ่นไม้ทำตู้ ระบุขนาดแผ่นและชิ้นงานเพื่อประมาณจำนวนแผ่นที่ต้องใช้ แล้วพิมพ์ผังตัดที่มีหมายเลขชิ้นงาน โดยเผื่อความกว้างรอยเลื่อยและคำนึงถึงทิศทางลายไม้",
+      },
+      tr: {
+        name: "Levha Kesim Optimizasyonu",
+        description:
+          "Kontrplak, MDF ve dolap panelleri için kesim planı hazırlayın. Levha ve parça ölçülerini girip gereken levha sayısını hesaplayın, testere payını ve damar yönünü gösteren numaralı planları yazdırın.",
+      },
+      vi: {
+        name: "Tối ưu sơ đồ cắt ván",
+        description:
+          "Lập sơ đồ cắt ván ép, MDF và tấm làm tủ. Nhập kích thước tấm ván và chi tiết để ước tính số tấm cần mua, sau đó in sơ đồ đánh số có tính đến độ rộng đường cưa và chiều vân gỗ.",
+      },
+      "zh-CN": {
+        name: "板材切割排样",
+        description:
+          "为胶合板、中密度纤维板（MDF）和柜体板材规划下料。输入板材和零件尺寸，估算所需板材张数，并打印包含锯缝、纹理方向和零件编号的下料图。",
+      },
+      "zh-TW": {
+        name: "板材裁切最佳化",
+        description:
+          "規劃夾板、MDF 和櫃體板材的開料。輸入板材與零件尺寸，估算要買幾張板，並列印標有鋸縫、木紋方向及零件編號的裁切圖。",
       },
     },
   },
@@ -27415,6 +27940,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "歐盟 VAT 號碼驗證器",
         description:
           "依國家代碼、格式與校驗碼驗證歐盟 VAT 號碼——完全在瀏覽器中執行，不上傳任何資料。",
+      },
+    },
+  },
+  {
+    slug: "excel-to-ofx-converter",
+    category: "spreadsheet",
+    icon: "landmark",
+    tags: [
+      "excel",
+      "xlsx",
+      "xls",
+      "ofx",
+      "bank",
+      "statement",
+      "transactions",
+      "accounting",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "محول Excel إلى OFX",
+        description:
+          "حوّل كشوف الحساب المصرفية من Excel (.xlsx أو .xls) إلى OFX. اختر ورقة العمل، وطابِق أعمدة المعاملات، وراجع المبالغ الواردة والصادرة قبل التنزيل.",
+      },
+      de: {
+        name: "Excel-zu-OFX-Konverter",
+        description:
+          "Wandeln Sie Kontoauszüge aus Excel (.xlsx oder .xls) in OFX um. Wählen Sie ein Tabellenblatt, ordnen Sie die Spalten zu und prüfen Sie die Ein- und Ausgänge vor dem Download.",
+      },
+      en: {
+        name: "Excel to OFX Converter",
+        description:
+          "Convert Excel bank statements (.xlsx or .xls) to OFX. Choose a worksheet, match transaction columns, and review money in and out before downloading.",
+      },
+      es: {
+        name: "Conversor de Excel a OFX",
+        description:
+          "Convierte extractos bancarios de Excel (.xlsx o .xls) a OFX. Elige una hoja, asigna las columnas de movimientos y revisa las entradas y salidas antes de descargar.",
+      },
+      fr: {
+        name: "Convertisseur Excel en OFX",
+        description:
+          "Convertissez un relevé bancaire Excel (.xlsx ou .xls) en OFX. Choisissez une feuille, associez les colonnes et vérifiez les entrées et sorties avant de télécharger.",
+      },
+      he: {
+        name: "ממיר Excel ל־OFX",
+        description:
+          "המרת דוחות תנועות בנק ב־Excel ‏(.xlsx או .xls) ל־OFX. בחרו גיליון, התאימו עמודות של תנועות ובדקו כניסות ויציאות לפני ההורדה.",
+      },
+      hi: {
+        name: "Excel से OFX कन्वर्टर",
+        description:
+          "Excel के बैंक स्टेटमेंट (.xlsx या .xls) को OFX में बदलें। वर्कशीट चुनें, लेन-देन वाले कॉलम मिलाएँ और डाउनलोड से पहले जमा व निकासी जाँचें।",
+      },
+      id: {
+        name: "Konverter Excel ke OFX",
+        description:
+          "Ubah rekening koran Excel (.xlsx atau .xls) ke OFX. Pilih lembar kerja, cocokkan kolom transaksi, dan periksa dana masuk dan keluar sebelum mengunduh.",
+      },
+      it: {
+        name: "Convertitore da Excel a OFX",
+        description:
+          "Converti estratti conto in Excel (.xlsx o .xls) in OFX. Scegli il foglio di lavoro, abbina le colonne dei movimenti e controlla le entrate e le uscite prima di scaricare il file.",
+      },
+      ja: {
+        name: "ExcelからOFXへの変換ツール",
+        description:
+          "Excelの銀行取引明細（.xlsxまたは.xls）をOFXに変換します。ワークシートと取引データの列を指定し、入出金を確認してからダウンロードできます。",
+      },
+      ko: {
+        name: "Excel을 OFX로 변환",
+        description:
+          "Excel 은행 거래내역(.xlsx 또는 .xls)을 OFX로 변환하세요. 워크시트를 선택하고 거래내역 열을 맞춘 후 입출금을 확인하고 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Excel ke OFX",
+        description:
+          "Tukar penyata bank Excel (.xlsx atau .xls) kepada OFX. Pilih lembaran kerja, padankan lajur transaksi dan semak wang masuk dan keluar sebelum memuat turun.",
+      },
+      nl: {
+        name: "Excel-naar-OFX-converter",
+        description:
+          "Converteer bankafschriften in Excel (.xlsx of .xls) naar OFX. Kies een werkblad, koppel de transactiekolommen en controleer bij- en afschrijvingen vóór het downloaden.",
+      },
+      no: {
+        name: "Excel til OFX-konverterer",
+        description:
+          "Konverter kontoutskrifter i Excel (.xlsx eller .xls) til OFX. Velg regnearket, koble kolonnene og sjekk inn- og utbetalinger før du laster ned.",
+      },
+      pl: {
+        name: "Konwerter Excela na OFX",
+        description:
+          "Konwertuj wyciągi bankowe z Excela (.xlsx lub .xls) na OFX. Wybierz arkusz, dopasuj kolumny i sprawdź wpływy i wydatki przed pobraniem.",
+      },
+      pt: {
+        name: "Conversor de Excel para OFX",
+        description:
+          "Converta extratos bancários em Excel (.xlsx ou .xls) para OFX. Escolha uma planilha, associe as colunas das transações e confira entradas e saídas antes de baixar.",
+      },
+      ru: {
+        name: "Конвертер Excel в OFX",
+        description:
+          "Преобразуйте банковскую выписку Excel (.xlsx или .xls) в OFX. Выберите лист, сопоставьте столбцы и проверьте поступления и списания перед скачиванием.",
+      },
+      sv: {
+        name: "Konvertera Excel till OFX",
+        description:
+          "Konvertera kontoutdrag i Excel-format (.xlsx eller .xls) till OFX. Välj ett kalkylblad, matcha transaktionskolumner och granska insättningar och uttag före nedladdning.",
+      },
+      th: {
+        name: "โปรแกรมแปลง Excel เป็น OFX",
+        description:
+          "แปลงรายการเดินบัญชีใน Excel (.xlsx หรือ .xls) เป็น OFX เลือกเวิร์กชีต จับคู่คอลัมน์ธุรกรรม และตรวจสอบเงินเข้าและเงินออกก่อนดาวน์โหลด",
+      },
+      tr: {
+        name: "Excel’den OFX’e Dönüştürücü",
+        description:
+          "Excel’deki banka hesap özetlerini (.xlsx veya .xls) OFX’e dönüştürün. Çalışma sayfasını seçin, işlem sütunlarını eşleştirin ve indirmeden önce para giriş ve çıkışlarını kontrol edin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi Excel sang OFX",
+        description:
+          "Chuyển sao kê ngân hàng từ Excel (.xlsx hoặc .xls) sang OFX. Chọn trang tính, ghép các cột giao dịch và kiểm tra tiền vào, tiền ra trước khi tải xuống.",
+      },
+      "zh-CN": {
+        name: "Excel 转 OFX 转换器",
+        description:
+          "将 Excel 银行流水（.xlsx 或 .xls）转换为 OFX。选择工作表，匹配交易列，并在下载前检查收入和支出。",
+      },
+      "zh-TW": {
+        name: "Excel 轉 OFX 轉換器",
+        description:
+          "將 Excel 銀行對帳單（.xlsx 或 .xls）轉成 OFX。選取工作表、對應交易欄位，並在下載前核對收支。",
       },
     },
   },
@@ -35160,6 +35818,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "gtfs-viewer",
+    category: "geo",
+    icon: "route",
+    tags: [
+      "gtfs",
+      "schedule",
+      "timetable",
+      "transit",
+      "bus",
+      "route map",
+      "stops",
+      "trips",
+      "zip",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض GTFS",
+        description:
+          "افتح ملف GTFS ZIP عبر الإنترنت لعرض خطوط النقل ومحطاته على الخريطة، وتصفح الرحلات حسب تاريخ التشغيل، وفحص أوقات الوصول والمغادرة. يبقى ملف ZIP على جهازك.",
+      },
+      de: {
+        name: "GTFS-Betrachter",
+        description:
+          "Eine GTFS-ZIP-Datei online öffnen, Linien und Haltestellen auf der Karte anzeigen, Fahrten nach Betriebstag durchsuchen und Ankunfts- und Abfahrtszeiten prüfen. Die ZIP-Datei bleibt auf Ihrem Gerät.",
+      },
+      en: {
+        name: "GTFS Viewer",
+        description:
+          "Open a GTFS ZIP online to map transit routes and stops, browse trips by service date, and inspect arrival and departure times. Your ZIP stays on your device.",
+      },
+      es: {
+        name: "Visor GTFS",
+        description:
+          "Abre un ZIP de GTFS en línea para ver rutas y paradas en el mapa, consultar viajes por fecha de servicio y revisar los horarios de llegada y salida. El ZIP se queda en tu dispositivo.",
+      },
+      fr: {
+        name: "Visionneuse GTFS",
+        description:
+          "Ouvrez un fichier ZIP GTFS en ligne pour afficher les lignes et les arrêts sur une carte, filtrer les trajets par date et consulter les horaires. Le fichier ZIP reste sur votre appareil.",
+      },
+      he: {
+        name: "מציג נתוני GTFS",
+        description:
+          "פתחו קובץ ZIP של GTFS בדפדפן כדי לראות קווים ותחנות במפה, לעיין בנסיעות לפי תאריך שירות ולבדוק זמני הגעה ויציאה. הקובץ נשאר במכשיר שלכם.",
+      },
+      hi: {
+        name: "GTFS व्यूअर",
+        description:
+          "GTFS ZIP फ़ाइल ऑनलाइन खोलकर सार्वजनिक परिवहन के रूट और स्टॉप नक्शे पर देखें। सेवा की तारीख़ के अनुसार फेरे खोजें और आगमन व प्रस्थान के समय जाँचें। ZIP फ़ाइल आपके डिवाइस पर ही रहती है।",
+      },
+      id: {
+        name: "Penampil GTFS",
+        description:
+          "Buka ZIP GTFS secara online untuk melihat rute dan titik pemberhentian di peta, menelusuri perjalanan menurut tanggal layanan, serta memeriksa waktu tiba dan berangkat. Berkas ZIP tetap di perangkat Anda.",
+      },
+      it: {
+        name: "Visualizzatore GTFS",
+        description:
+          "Apri online un file ZIP GTFS per visualizzare linee e fermate sulla mappa, consultare le corse per data di servizio e verificare gli orari di arrivo e partenza. Il file ZIP resta sul tuo dispositivo.",
+      },
+      ja: {
+        name: "GTFS 時刻表・路線図ビューアー",
+        description:
+          "GTFS の ZIP ファイルをブラウザーで開き、公共交通の路線と停留所を地図に表示できます。運行日で便を絞り込み、到着・出発時刻を確認できます。ZIP ファイルは端末内で処理されます。",
+      },
+      ko: {
+        name: "GTFS 뷰어",
+        description:
+          "온라인에서 GTFS ZIP을 열어 대중교통 노선과 정류장을 지도에서 확인하고, 운행일별 운행편의 도착·출발 시간을 살펴보세요. ZIP 파일은 사용자의 기기에만 남습니다.",
+      },
+      ms: {
+        name: "Pemapar GTFS",
+        description:
+          "Buka fail ZIP GTFS dalam talian untuk melihat laluan dan hentian pada peta, menapis perjalanan mengikut tarikh operasi dan menyemak waktu tiba dan berlepas. Fail ZIP kekal pada peranti anda.",
+      },
+      nl: {
+        name: "GTFS-viewer",
+        description:
+          "Open een GTFS-zipbestand online om ov-lijnen en haltes op de kaart te bekijken, ritten per rijdatum te vinden en aankomst- en vertrektijden te controleren. Het bestand blijft op je apparaat.",
+      },
+      no: {
+        name: "GTFS-viser",
+        description:
+          "Åpne en GTFS-fil i ZIP-format i nettleseren. Se linjer og holdeplasser på kartet, finn turer etter driftsdag og kontroller ankomst- og avgangstider. ZIP-filen blir på enheten din.",
+      },
+      pl: {
+        name: "Przeglądarka GTFS",
+        description:
+          "Otwórz plik ZIP z danymi GTFS w przeglądarce. Zobacz linie i przystanki na mapie, wybierz dzień kursowania i sprawdź godziny przyjazdu i odjazdu. Plik pozostaje na Twoim urządzeniu.",
+      },
+      pt: {
+        name: "Visualizador GTFS",
+        description:
+          "Abra um ZIP GTFS online para ver linhas e paradas no mapa, consultar viagens por data de operação e conferir os horários de chegada e partida. O ZIP fica no seu dispositivo.",
+      },
+      ru: {
+        name: "Просмотр GTFS",
+        description:
+          "Откройте архив GTFS ZIP онлайн, чтобы увидеть маршруты и остановки на карте, выбрать рейсы по дате и проверить время прибытия и отправления. Архив остаётся на вашем устройстве.",
+      },
+      sv: {
+        name: "GTFS-visare",
+        description:
+          "Öppna en GTFS ZIP-fil online för att visa linjer och hållplatser på en karta, filtrera turer efter trafikdag och granska ankomst- och avgångstider. ZIP-filen stannar på din enhet.",
+      },
+      th: {
+        name: "โปรแกรมดู GTFS",
+        description:
+          "เปิดไฟล์ ZIP ของ GTFS ออนไลน์เพื่อดูเส้นทางและจุดจอดขนส่งสาธารณะบนแผนที่ เลือกดูเที่ยวบริการตามวันที่ให้บริการ และตรวจเวลาเข้าและออกจากแต่ละจุดจอด ไฟล์ ZIP จะอยู่ในอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "GTFS Görüntüleyici",
+        description:
+          "GTFS ZIP dosyasını çevrimiçi açarak toplu taşıma hatlarını ve duraklarını haritada görün, tarihe göre seferlere göz atın ve varış ile kalkış saatlerini inceleyin. ZIP dosyası cihazınızda kalır.",
+      },
+      vi: {
+        name: "Trình xem GTFS",
+        description:
+          "Mở tệp ZIP GTFS trực tuyến để xem các tuyến và điểm dừng trên bản đồ, duyệt chuyến theo ngày vận hành và kiểm tra giờ đến, giờ đi. Tệp ZIP luôn nằm trên thiết bị của bạn.",
+      },
+      "zh-CN": {
+        name: "GTFS 查看器",
+        description:
+          "在线打开 GTFS ZIP，在地图上查看公共交通线路和站点，按运营日期浏览班次，并查看到站和离站时间。ZIP 文件始终保存在您的设备上。",
+      },
+      "zh-TW": {
+        name: "GTFS 檢視器",
+        description:
+          "線上開啟 GTFS ZIP，在地圖上查看大眾運輸路線和站點，依營運日期瀏覽班次，並核對到站與離站時間。ZIP 檔案會留在你的裝置上。",
+      },
+    },
+  },
+  {
     slug: "guitar-chord-finder",
     category: "music",
     icon: "guitar",
@@ -40352,6 +41144,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "圖片轉 AVIF 轉換器",
         description:
           "將圖片轉換為 AVIF，可調整品質、速度、尺寸、無損模式，並批次匯出 ZIP。",
+      },
+    },
+  },
+  {
+    slug: "image-to-excel-converter",
+    category: "image",
+    secondaryCategories: ["spreadsheet"],
+    icon: "table-2",
+    tags: [
+      "image to excel",
+      "table screenshot to excel",
+      "photo to excel",
+      "ocr",
+      "invoice",
+      "quote",
+      "xlsx",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل صورة إلى Excel",
+        description:
+          "حوّل صور الجداول وعروض الأسعار والفواتير ولقطات الشاشة إلى Excel. راجع الصفوف والأعمدة المستخرجة، وعدّل الخلايا، ثم نزّل ملف XLSX.",
+      },
+      de: {
+        name: "Bild in Excel umwandeln",
+        description:
+          "Wandle einen Tabellen-Screenshot, ein Foto, ein Angebot oder eine Rechnung in Excel um. Prüfe die erkannten Zeilen und Spalten, bearbeite die Zellen und lade eine XLSX-Datei herunter.",
+      },
+      en: {
+        name: "Image to Excel",
+        description:
+          "Convert a table screenshot, photo, quote, or invoice to Excel. Review the recognized rows and columns, edit cells, and download an XLSX file.",
+      },
+      es: {
+        name: "Convertir imagen a Excel",
+        description:
+          "Pasa a Excel capturas de tablas, fotos de documentos, presupuestos y facturas. Revisa las filas y columnas detectadas, corrige las celdas y descarga un archivo XLSX.",
+      },
+      fr: {
+        name: "Convertir une image en Excel",
+        description:
+          "Convertissez en Excel une capture d’écran de tableau, une photo, un devis ou une facture. Vérifiez les lignes et les colonnes, corrigez les cellules et téléchargez un fichier XLSX.",
+      },
+      he: {
+        name: "המרת תמונה ל־Excel",
+        description:
+          "המירו צילום מסך או תצלום של טבלה, הצעת מחיר או חשבונית ל־Excel. בדקו את השורות והעמודות שזוהו, ערכו תאים והורידו קובץ XLSX.",
+      },
+      hi: {
+        name: "इमेज से Excel",
+        description:
+          "टेबल, कोटेशन या बिल के स्क्रीनशॉट और फ़ोटो को Excel में बदलें। पहचानी गई पंक्तियाँ और कॉलम जाँचें, सेल में सुधार करें और XLSX फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Gambar ke Excel",
+        description:
+          "Ubah tangkapan layar atau foto tabel, penawaran harga, atau faktur menjadi Excel. Periksa baris dan kolom yang dikenali, edit sel, lalu unduh file XLSX.",
+      },
+      it: {
+        name: "Converti immagine in Excel",
+        description:
+          "Converti in Excel screenshot di tabelle, foto di documenti, preventivi e fatture. Verifica le righe e le colonne riconosciute, correggi le celle e scarica un file XLSX.",
+      },
+      ja: {
+        name: "画像をExcelに変換",
+        description:
+          "表のスクリーンショット、写真、見積書、請求書をExcelに変換します。認識された行と列を確認し、セルを編集してXLSXファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "이미지를 엑셀로 변환",
+        description:
+          "표 스크린샷, 사진, 견적서 또는 청구서를 Excel로 변환하세요. 인식된 행과 열을 확인하고 셀을 수정한 다음 XLSX 파일을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Imej ke Excel",
+        description:
+          "Tukar tangkapan skrin atau foto jadual, sebut harga atau invois kepada Excel. Semak baris dan lajur yang dikenal pasti, sunting sel, kemudian muat turun XLSX.",
+      },
+      nl: {
+        name: "Afbeelding naar Excel",
+        description:
+          "Zet een screenshot van een tabel, een foto, een offerte of een factuur om naar Excel. Controleer de herkende rijen en kolommen, bewerk cellen en download een XLSX-bestand.",
+      },
+      no: {
+        name: "Bilde til Excel",
+        description:
+          "Konverter et skjermbilde av en tabell, et foto, et tilbud eller en faktura til Excel. Kontroller radene og kolonnene som ble gjenkjent, rediger cellene og last ned en XLSX-fil.",
+      },
+      pl: {
+        name: "Konwertuj obraz do Excela",
+        description:
+          "Zamień zrzut ekranu z tabelą, zdjęcie, ofertę lub fakturę na arkusz Excela. Sprawdź rozpoznane wiersze i kolumny, popraw komórki i pobierz plik XLSX.",
+      },
+      pt: {
+        name: "Converter imagem em Excel",
+        description:
+          "Converta capturas de tabelas, fotos, orçamentos e faturas em planilhas do Excel. Confira as linhas e colunas reconhecidas, corrija as células e baixe um arquivo XLSX.",
+      },
+      ru: {
+        name: "Изображение в Excel",
+        description:
+          "Преобразуйте скриншот или фото таблицы, коммерческого предложения или счёта в Excel. Проверьте распознанные строки и столбцы, исправьте ячейки и скачайте XLSX.",
+      },
+      sv: {
+        name: "Bild till Excel",
+        description:
+          "Konvertera en skärmbild av en tabell, ett foto, en offert eller en faktura till Excel. Granska de tolkade raderna och kolumnerna, redigera cellerna och ladda ner en XLSX-fil.",
+      },
+      th: {
+        name: "แปลงรูปภาพเป็น Excel",
+        description:
+          "แปลงภาพหน้าจอหรือรูปถ่ายของตาราง ใบเสนอราคา หรือใบแจ้งหนี้เป็น Excel ตรวจสอบแถวและคอลัมน์ที่อ่านได้ แก้ไขเซลล์ แล้วดาวน์โหลดไฟล์ XLSX",
+      },
+      tr: {
+        name: "Görseli Excel’e dönüştür",
+        description:
+          "Tablo, fiyat teklifi veya fatura fotoğraflarını ve ekran görüntülerini Excel’e dönüştürün. Tanınan satır ve sütunları kontrol edin, hücreleri düzeltin ve XLSX dosyasını indirin.",
+      },
+      vi: {
+        name: "Chuyển ảnh sang Excel",
+        description:
+          "Chuyển ảnh chụp hoặc ảnh chụp màn hình của bảng, báo giá hay hóa đơn sang Excel. Kiểm tra các hàng và cột đã nhận dạng, sửa ô rồi tải tệp XLSX.",
+      },
+      "zh-CN": {
+        name: "图片转 Excel",
+        description:
+          "将表格截图、照片、报价单或发票转换为 Excel。检查识别出的行列，编辑单元格并下载 XLSX 文件。",
+      },
+      "zh-TW": {
+        name: "圖片轉 Excel",
+        description:
+          "將表格截圖、照片、報價單或發票轉換成 Excel。檢查辨識出的列與欄、編輯儲存格，然後下載 XLSX 檔案。",
       },
     },
   },
@@ -64515,6 +65439,142 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pdf-tiler",
+    category: "pdf",
+    icon: "layout-grid",
+    tags: [
+      "pdf",
+      "print",
+      "tile",
+      "poster",
+      "sewing",
+      "pattern",
+      "paper",
+      "a0",
+      "a1",
+      "a4",
+      "letter",
+      "offline",
+    ],
+    locales: {
+      ar: {
+        name: "طباعة PDF على عدة أوراق",
+        description:
+          "قسّم ملف PDF كبيرًا للطباعة بحجمه الأصلي على عدة أوراق بمقاس A4 أو US Letter أو مقاس مخصص. اطبع الملصقات وباترونات الخياطة والمخططات وجمّعها باستخدام التداخل وعلامات القص ومربع المعايرة.",
+      },
+      de: {
+        name: "PDF auf mehrere Blätter drucken",
+        description:
+          "Große PDFs in Originalgröße auf A4, US Letter oder eigenes Papierformat aufteilen. Poster, Schnittmuster und Pläne mit Überlappung, Schnittmarken und Kontrollquadrat drucken.",
+      },
+      en: {
+        name: "PDF Tiler",
+        description:
+          "Split a large PDF across A4, US Letter, or custom sheets at 100% scale. Print and assemble posters, sewing patterns, and plans with overlap, cut marks, and a test square.",
+      },
+      es: {
+        name: "Imprimir PDF en varias hojas",
+        description:
+          "Divide un PDF grande en hojas A4, carta o de tamaño personalizado al 100 %. Imprime y monta pósteres, patrones de costura y planos con superposición, marcas de corte y un cuadrado de prueba.",
+      },
+      fr: {
+        name: "Impression PDF en mosaïque",
+        description:
+          "Découpez un PDF en feuilles A4, Lettre US ou sur mesure. Imprimez affiches, patrons de couture et plans à 100 % avec chevauchement, repères de coupe et carré de contrôle.",
+      },
+      he: {
+        name: "הדפסת PDF על כמה דפים",
+        description:
+          "חלקו PDF גדול לכמה גיליונות A4,‏ US Letter או גודל מותאם אישית, בקנה מידה של 100%. הדפיסו והרכיבו פוסטרים, גזרות תפירה ושרטוטים עם חפיפה, סימני חיתוך וריבוע כיול.",
+      },
+      hi: {
+        name: "कई शीट पर PDF प्रिंट करें",
+        description:
+          "बड़े PDF को 100% स्केल पर A4, US Letter या अपने चुने हुए आकार की शीटों में बाँटें। ओवरलैप, काटने के निशान और माप जाँचने वाले वर्ग की मदद से पोस्टर, सिलाई पैटर्न और नक्शे प्रिंट करके जोड़ें।",
+      },
+      id: {
+        name: "Cetak PDF di Beberapa Lembar",
+        description:
+          "Bagi PDF berukuran besar ke lembar A4, US Letter, atau ukuran khusus dengan skala 100%. Cetak dan susun poster, pola jahit, dan denah dengan area tumpang tindih, tanda potong, dan kotak uji.",
+      },
+      it: {
+        name: "Stampa PDF su più fogli",
+        description:
+          "Dividi un PDF di grande formato in fogli A4, Letter USA o personalizzati in scala 1:1. Stampa e assembla poster, cartamodelli e planimetrie con sovrapposizione, segni di taglio e un quadrato di prova.",
+      },
+      ja: {
+        name: "PDF分割印刷",
+        description:
+          "大きなPDFを原寸大のままA4、USレター、または任意の用紙に分割。重なり、裁ちトンボ、確認用の正方形を付けて、ポスターや型紙、図面を印刷・組み立てられます。",
+      },
+      ko: {
+        name: "PDF 분할 인쇄",
+        description:
+          "큰 PDF를 실제 크기 그대로 A4, US Letter 또는 사용자 지정 용지에 나누어 인쇄하세요. 겹침, 재단 표시, 확인용 정사각형을 사용해 포스터, 재봉 패턴, 도면을 이어 붙일 수 있습니다.",
+      },
+      ms: {
+        name: "Cetak PDF pada Beberapa Helaian",
+        description:
+          "Bahagikan PDF besar kepada helaian A4, US Letter atau saiz tersuai pada skala 100%. Cetak dan cantum poster, pola jahitan dan pelan dengan tindihan, tanda potong dan petak ujian.",
+      },
+      nl: {
+        name: "PDF opdelen voor afdrukken",
+        description:
+          "Verdeel een grote PDF op ware grootte over A4, US Letter of vellen op maat. Print en monteer posters, naaipatronen en tekeningen met overlap, snijmarkeringen en een controlevierkant.",
+      },
+      no: {
+        name: "Skriv ut PDF på flere ark",
+        description:
+          "Del en stor PDF over A4, US Letter eller egendefinerte ark i målestokk 1:1. Skriv ut og sett sammen plakater, symønstre og tegninger med overlapp, skjæremerker og kontrollrute.",
+      },
+      pl: {
+        name: "Drukowanie PDF na wielu arkuszach",
+        description:
+          "Podziel duży PDF w skali 1:1 na arkusze A4, US Letter lub o własnym formacie. Drukuj i sklejaj plakaty, wykroje i plany przy użyciu zakładek, znaczników cięcia i kwadratu kontrolnego.",
+      },
+      pt: {
+        name: "Imprimir PDF em várias folhas",
+        description:
+          "Divida um PDF grande em folhas A4, Carta ou de tamanho personalizado em escala de 100%. Imprima e monte pôsteres, moldes de costura e plantas com sobreposição, marcas de corte e um quadrado de teste.",
+      },
+      ru: {
+        name: "Печать PDF на нескольких листах",
+        description:
+          "Разбейте большой PDF на листы A4, US Letter или своего формата в масштабе 100 %. Печатайте и склеивайте плакаты, выкройки и чертежи с нахлёстом, метками обрезки и контрольным квадратом.",
+      },
+      sv: {
+        name: "Skriv ut PDF på flera ark",
+        description:
+          "Dela upp en stor PDF på A4, US Letter eller egna pappersformat i skala 1:1. Skriv ut och sätt ihop affischer, sömnadsmönster och ritningar med överlappning, skärmärken och kontrollkvadrat.",
+      },
+      th: {
+        name: "แบ่ง PDF สำหรับพิมพ์",
+        description:
+          "แบ่ง PDF ขนาดใหญ่ลงบนกระดาษ A4, US Letter หรือขนาดกำหนดเองที่มาตราส่วน 100% พิมพ์และต่อโปสเตอร์ แพตเทิร์นตัดเย็บ และแบบแปลนด้วยส่วนซ้อนทับ เครื่องหมายตัด และสี่เหลี่ยมทดสอบ",
+      },
+      tr: {
+        name: "PDF'yi Birden Fazla Yaprağa Yazdırma",
+        description:
+          "Büyük PDF'leri gerçek boyutunda A4, US Letter veya özel boyutlu kâğıtlara bölün. Posterleri, dikiş kalıplarını ve planları bindirme payı, kesim işaretleri ve kontrol karesiyle yazdırıp birleştirin.",
+      },
+      vi: {
+        name: "Chia PDF để in",
+        description:
+          "Chia PDF khổ lớn thành các tờ A4, US Letter hoặc khổ tùy chỉnh ở tỷ lệ 100%. In và ghép áp phích, rập may, bản vẽ với phần chồng lề, dấu cắt và ô vuông kiểm tra.",
+      },
+      "zh-CN": {
+        name: "PDF 拼接打印",
+        description:
+          "将大幅 PDF 按原尺寸拆到多张 A4、US Letter 或自定义纸张上。用拼接重叠、裁切标记和校准方块，在家打印并拼接海报、缝纫纸样和图纸。",
+      },
+      "zh-TW": {
+        name: "PDF 拼接列印",
+        description:
+          "將大尺寸 PDF 以 100% 原比例拆成多張 A4、US Letter 或自訂尺寸紙張。使用重疊區、裁切標記和尺寸校正方格，輕鬆列印並拼接海報、裁縫紙型和圖面。",
+      },
+    },
+  },
+  {
     slug: "pdf-to-cbz-converter",
     category: "ebook",
     secondaryCategories: ["pdf"],
@@ -66313,6 +67373,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "佔位圖產生器",
         description:
           "產生自訂尺寸、顏色、漸層和文字的佔位圖。支援 PNG、JPG、SVG、WebP 格式及 Retina 高清輸出。",
+      },
+    },
+  },
+  {
+    slug: "plot-digitizer",
+    category: "image",
+    icon: "chart-spline",
+    tags: [
+      "plot digitizer",
+      "graph digitizer",
+      "extract data from graph image",
+      "chart to csv",
+      "line chart",
+      "scatter plot",
+      "axis calibration",
+      "log scale",
+    ],
+    locales: {
+      ar: {
+        name: "رقمنة الرسوم البيانية",
+        description:
+          "استخرج البيانات من صورة رسم بياني. عاير كل محور بمقياس خطي أو لوغاريتمي، وحدّد نقاطًا من المخططات الخطية أو مخططات التشتت، ثم نزّل إحداثياتها بصيغة CSV.",
+      },
+      de: {
+        name: "Diagramme digitalisieren",
+        description:
+          "Extrahiere Daten aus einem Diagrammbild. Kalibriere lineare oder logarithmische Achsen, wähle Punkte in Linien- oder Streudiagrammen aus und lade die Koordinaten als CSV herunter.",
+      },
+      en: {
+        name: "Plot Digitizer",
+        description:
+          "Extract data from a graph image. Calibrate linear or logarithmic axes, pick points from line charts or scatter plots, and download the coordinates as CSV.",
+      },
+      es: {
+        name: "Digitalizador de gráficos",
+        description:
+          "Extrae datos de la imagen de un gráfico. Calibra ejes lineales o logarítmicos, marca puntos en gráficos de líneas o de dispersión y descarga las coordenadas en CSV.",
+      },
+      fr: {
+        name: "Numérisation de graphiques",
+        description:
+          "Extrayez les données d’un graphique à partir de son image. Étalonnez les axes linéaires ou logarithmiques, relevez les points d’une courbe ou d’un nuage de points et téléchargez les coordonnées en CSV.",
+      },
+      he: {
+        name: "חילוץ נתונים מגרפים",
+        description:
+          "חלצו נתונים מתמונה של גרף. כיילו את הצירים בסולם ליניארי או לוגריתמי, בחרו נקודות בגרף קווי או בתרשים פיזור והורידו את הקואורדינטות כקובץ CSV.",
+      },
+      hi: {
+        name: "ग्राफ़ डिजिटाइज़र",
+        description:
+          "ग्राफ़ की इमेज से डेटा निकालें। रैखिक या लॉगरिथमिक अक्ष कैलिब्रेट करें, रेखा या स्कैटर प्लॉट पर बिंदु चुनें और निर्देशांक CSV में डाउनलोड करें।",
+      },
+      id: {
+        name: "Digitalisasi Grafik",
+        description:
+          "Ekstrak data dari gambar grafik. Kalibrasi sumbu linear atau logaritmik, pilih titik dari grafik garis atau diagram pencar, lalu unduh koordinatnya sebagai CSV.",
+      },
+      it: {
+        name: "Digitalizzatore di grafici",
+        description:
+          "Estrai i dati dall’immagine di un grafico. Calibra gli assi lineari o logaritmici, seleziona i punti di un grafico a linee o a dispersione e scarica le coordinate in CSV.",
+      },
+      ja: {
+        name: "グラフデータ抽出",
+        description:
+          "グラフ画像からデータを抽出します。線形軸または対数軸を校正し、折れ線グラフや散布図から点を選んで、座標を CSV でダウンロードできます。",
+      },
+      ko: {
+        name: "그래프 데이터 추출",
+        description:
+          "그래프 이미지에서 데이터를 추출합니다. 선형 또는 로그 축을 보정하고 꺾은선 그래프나 산점도에서 점을 선택한 뒤 좌표를 CSV로 다운로드합니다.",
+      },
+      ms: {
+        name: "Pendigitalan Graf",
+        description:
+          "Ekstrak data daripada imej graf. Kalibrasi paksi linear atau logaritma, pilih titik pada graf garis atau plot serakan, kemudian muat turun koordinat sebagai CSV.",
+      },
+      nl: {
+        name: "Grafieken digitaliseren",
+        description:
+          "Haal gegevens uit een afbeelding van een grafiek. Kalibreer lineaire of logaritmische assen, selecteer punten in lijn- of spreidingsdiagrammen en download de coördinaten als CSV.",
+      },
+      no: {
+        name: "Digitaliser diagrammer",
+        description:
+          "Hent ut data fra et bilde av et diagram. Kalibrer lineære eller logaritmiske akser, velg punkter i linje- eller spredningsdiagrammer, og last ned koordinatene som CSV.",
+      },
+      pl: {
+        name: "Digitalizacja wykresów",
+        description:
+          "Odczytaj dane z obrazu wykresu. Skalibruj osie liniowe lub logarytmiczne, wybierz punkty z wykresu liniowego lub punktowego i pobierz współrzędne w pliku CSV.",
+      },
+      pt: {
+        name: "Digitalizador de gráficos",
+        description:
+          "Extraia dados da imagem de um gráfico. Calibre eixos lineares ou logarítmicos, marque pontos em gráficos de linhas ou de dispersão e baixe as coordenadas em CSV.",
+      },
+      ru: {
+        name: "Оцифровка графиков",
+        description:
+          "Извлеките данные из изображения графика. Откалибруйте линейные или логарифмические оси, выберите точки на линейном графике или диаграмме рассеяния и скачайте координаты в CSV.",
+      },
+      sv: {
+        name: "Digitalisera diagram",
+        description:
+          "Extrahera data från en bild av ett diagram. Kalibrera linjära eller logaritmiska axlar, välj punkter i linje- eller punktdiagram och ladda ner koordinaterna som CSV.",
+      },
+      th: {
+        name: "แปลงกราฟเป็นข้อมูล",
+        description:
+          "ดึงข้อมูลจากภาพกราฟ ปรับเทียบแกนเชิงเส้นหรือแกนลอการิทึม เลือกจุดจากกราฟเส้นหรือแผนภาพการกระจาย แล้วดาวน์โหลดพิกัดเป็น CSV",
+      },
+      tr: {
+        name: "Grafikten Veri Çıkarma",
+        description:
+          "Grafik görselinden veri çıkarın. Doğrusal veya logaritmik eksenleri kalibre edin, çizgi ya da dağılım grafiğinde noktaları seçin ve koordinatları CSV olarak indirin.",
+      },
+      vi: {
+        name: "Số hóa biểu đồ",
+        description:
+          "Trích xuất dữ liệu từ ảnh biểu đồ. Hiệu chuẩn trục tuyến tính hoặc logarit, lấy điểm trên biểu đồ đường hoặc biểu đồ phân tán rồi tải tọa độ dưới dạng CSV.",
+      },
+      "zh-CN": {
+        name: "图表数据提取",
+        description:
+          "从图表图片中提取数据。校准线性或对数坐标轴，从折线图或散点图手动取点，并将坐标下载为 CSV。",
+      },
+      "zh-TW": {
+        name: "圖表資料擷取",
+        description:
+          "從圖表圖片擷取資料。校準線性或對數座標軸，從折線圖或散佈圖手動取點，並將座標下載為 CSV。",
       },
     },
   },
@@ -69041,6 +70233,262 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "為 PDF 設定密碼",
         description:
           "為 PDF 設定開啟密碼，收件者輸入密碼後才能檢視檔案。直接在瀏覽器中加密並下載受保護的副本，無須上傳檔案。",
+      },
+    },
+  },
+  {
+    slug: "psd-viewer",
+    category: "image",
+    icon: "layers",
+    tags: ["psd", "photoshop", "viewer", "layers", "extract", "png", "zip"],
+    locales: {
+      ar: {
+        name: "عارض PSD",
+        description:
+          "افتح ملفات Photoshop بصيغة PSD عبر الإنترنت وعاين التصميم. استخرج الطبقات منفردة كصور PNG شفافة أو نزّلها دفعة واحدة في ملف ZIP. يبقى ملفك على جهازك.",
+      },
+      de: {
+        name: "PSD-Betrachter",
+        description:
+          "Photoshop-PSD-Dateien online öffnen, den Entwurf ansehen und einzelne Ebenen als transparente PNGs oder alle zusammen als ZIP herunterladen. Die Datei bleibt auf deinem Gerät.",
+      },
+      en: {
+        name: "PSD Viewer",
+        description:
+          "Open Photoshop PSD files online, preview the design, and extract individual layers as transparent PNGs or download them all in a ZIP. Your file stays on your device.",
+      },
+      es: {
+        name: "Visor de PSD",
+        description:
+          "Abre archivos PSD de Photoshop en línea, previsualiza el diseño y extrae capas como PNG transparentes o descárgalas todas en un ZIP. El archivo se queda en tu dispositivo.",
+      },
+      fr: {
+        name: "Visionneuse PSD",
+        description:
+          "Ouvrez des fichiers PSD Photoshop en ligne, prévisualisez la création et extrayez les calques en PNG transparents ou dans un ZIP. Votre fichier reste sur votre appareil.",
+      },
+      he: {
+        name: "מציג PSD",
+        description:
+          "פתחו קובצי Photoshop PSD בדפדפן, צפו בעיצוב והורידו שכבות נפרדות כקובצי PNG עם שקיפות או את כולן בקובץ ZIP אחד. הקובץ נשאר במכשיר שלכם.",
+      },
+      hi: {
+        name: "PSD व्यूअर",
+        description:
+          "Photoshop की PSD फ़ाइलें ऑनलाइन खोलें, डिज़ाइन देखें और अलग-अलग लेयर पारदर्शी PNG में या सभी लेयर एक ZIP में डाउनलोड करें। आपकी फ़ाइल आपके डिवाइस पर ही रहती है।",
+      },
+      id: {
+        name: "Penampil PSD",
+        description:
+          "Buka berkas PSD Photoshop secara online, lihat desainnya, dan ekstrak tiap lapisan sebagai PNG transparan atau unduh semuanya dalam satu ZIP. Berkas tetap di perangkat Anda.",
+      },
+      it: {
+        name: "Visualizzatore PSD",
+        description:
+          "Apri i file PSD di Photoshop online, visualizza il progetto ed estrai i singoli livelli come PNG trasparenti o scaricali tutti in uno ZIP. Il file resta sul tuo dispositivo.",
+      },
+      ja: {
+        name: "PSD ビューアー",
+        description:
+          "Photoshop の PSD ファイルをオンラインで開き、デザインをプレビュー。個別のレイヤーを透明 PNG として抽出するか、すべてのレイヤーを ZIP でダウンロードできます。ファイルはお使いのデバイス内に保存されます。",
+      },
+      ko: {
+        name: "PSD 뷰어",
+        description:
+          "Photoshop PSD 파일을 온라인으로 열어 디자인을 미리 보고, 개별 레이어를 투명 PNG로 추출하거나 모든 레이어를 ZIP으로 다운로드하세요. 파일은 기기에 보관됩니다.",
+      },
+      ms: {
+        name: "Pemapar PSD",
+        description:
+          "Buka fail PSD Photoshop dalam talian, pratonton reka bentuk dan ekstrak setiap lapisan sebagai PNG lut sinar atau muat turun semuanya dalam satu ZIP. Fail kekal pada peranti anda.",
+      },
+      nl: {
+        name: "PSD-viewer",
+        description:
+          "Open Photoshop-bestanden online, bekijk het ontwerp en exporteer PSD-lagen als transparante PNG’s of samen in een ZIP-bestand. Je bestand blijft op je apparaat.",
+      },
+      no: {
+        name: "PSD-viser",
+        description:
+          "Åpne Photoshop-filer i PSD-format på nett, forhåndsvis designet og eksporter enkeltlag som gjennomsiktige PNG-bilder eller alle lag i en ZIP-fil. Filen blir på enheten din.",
+      },
+      pl: {
+        name: "Przeglądarka PSD",
+        description:
+          "Otwieraj pliki Photoshop PSD online i oglądaj projekty. Eksportuj pojedyncze warstwy jako przezroczyste pliki PNG lub pobierz je zbiorczo w ZIP. Plik pozostaje na urządzeniu.",
+      },
+      pt: {
+        name: "Visualizador de PSD",
+        description:
+          "Abra arquivos PSD do Photoshop online, visualize a arte e extraia camadas como PNGs transparentes ou baixe todas em um ZIP. O arquivo fica no seu dispositivo.",
+      },
+      ru: {
+        name: "Просмотр PSD",
+        description:
+          "Открывайте файлы Photoshop PSD онлайн, просматривайте макет и скачивайте отдельные слои в PNG с прозрачностью или все слои в ZIP-архиве. Файл остаётся на вашем устройстве.",
+      },
+      sv: {
+        name: "PSD-visare",
+        description:
+          "Öppna PSD-filer från Photoshop online, förhandsvisa designen och exportera enskilda lager som transparenta PNG-bilder eller alla lager i en ZIP-fil. Filen stannar på din enhet.",
+      },
+      th: {
+        name: "โปรแกรมดูไฟล์ PSD",
+        description:
+          "เปิดไฟล์ Photoshop PSD ออนไลน์ ดูตัวอย่างงานออกแบบ และแยกแต่ละเลเยอร์เป็น PNG ที่คงความโปร่งใส หรือดาวน์โหลดทั้งหมดในไฟล์ ZIP ไฟล์จะอยู่บนอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "PSD Görüntüleyici",
+        description:
+          "Photoshop PSD dosyalarını çevrimiçi açın, tasarımı önizleyin ve katmanları şeffaf PNG olarak tek tek veya ZIP olarak topluca indirin. Dosyanız cihazınızda kalır.",
+      },
+      vi: {
+        name: "Trình xem PSD",
+        description:
+          "Mở tệp PSD của Photoshop trực tuyến, xem trước thiết kế và trích xuất từng lớp thành ảnh PNG trong suốt hoặc tải tất cả trong một tệp ZIP. Tệp luôn ở trên thiết bị của bạn.",
+      },
+      "zh-CN": {
+        name: "PSD 查看器",
+        description:
+          "在线打开 Photoshop PSD 文件，预览设计，将单个图层提取为透明 PNG，或将全部图层打包下载为 ZIP。文件始终保留在您的设备上。",
+      },
+      "zh-TW": {
+        name: "PSD 檢視器",
+        description:
+          "在線上開啟 Photoshop PSD 檔案、預覽設計，將個別圖層擷取為透明 PNG，或將所有圖層打包下載為 ZIP。檔案會留在您的裝置上。",
+      },
+    },
+  },
+  {
+    slug: "pst-to-mbox-converter",
+    category: "document",
+    icon: "mail",
+    tags: [
+      "pst",
+      "mbox",
+      "email",
+      "outlook",
+      "thunderbird",
+      "apple mail",
+      "archive",
+      "migration",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل PST من Outlook إلى MBOX",
+        description:
+          "حوّل مجلد بريد واحدًا من ملف Outlook PST إلى MBOX مع الاحتفاظ بتواريخ الرسائل المحفوظة والمرفقات. صدّر الملف على جهازك لاستخدامه في Thunderbird أو Apple Mail.",
+      },
+      de: {
+        name: "Outlook PST in MBOX umwandeln",
+        description:
+          "Wandle jeweils einen E-Mail-Ordner aus einer Outlook-PST-Datei in MBOX um. Exportiere E-Mails mit gespeicherten Datumsangaben und Anhängen lokal für Thunderbird oder Apple Mail.",
+      },
+      en: {
+        name: "Outlook PST to MBOX Converter",
+        description:
+          "Convert one Outlook PST mail folder at a time to MBOX, with saved message dates and attachments. Export locally for Thunderbird or Apple Mail.",
+      },
+      es: {
+        name: "Convertidor de PST de Outlook a MBOX",
+        description:
+          "Convierte una carpeta PST de Outlook a MBOX en tu dispositivo. Conserva las fechas y los adjuntos para importar el correo en Thunderbird o Apple Mail.",
+      },
+      fr: {
+        name: "Convertisseur PST Outlook en MBOX",
+        description:
+          "Convertissez un dossier de courrier d’un PST Outlook en MBOX sur votre appareil. Conservez les dates et les pièces jointes pour Thunderbird ou Apple Mail.",
+      },
+      he: {
+        name: "ממיר PST של Outlook ל־MBOX",
+        description:
+          "המירו בכל פעם תיקיית דואר אחת מתוך קובץ PST של Outlook ל־MBOX, עם תאריכי ההודעות השמורים והקבצים המצורפים. הייצוא מתבצע במכשיר, והקובץ מתאים ל־Thunderbird או ל־Apple Mail.",
+      },
+      hi: {
+        name: "Outlook PST से MBOX कन्वर्टर",
+        description:
+          "Outlook PST से एक बार में एक मेल फ़ोल्डर को MBOX में बदलें। अपने डिवाइस पर बनी फ़ाइल में ईमेल की तारीखें और अटैचमेंट साथ रहते हैं। उसे Thunderbird या Apple Mail में इंपोर्ट करें।",
+      },
+      id: {
+        name: "Konverter PST Outlook ke MBOX",
+        description:
+          "Ubah satu folder email dari PST Outlook menjadi MBOX, lengkap dengan tanggal pesan yang tersimpan dan lampirannya. Ekspor di perangkat untuk Thunderbird atau Apple Mail.",
+      },
+      it: {
+        name: "Convertitore da PST Outlook a MBOX",
+        description:
+          "Converti una cartella di posta da un PST di Outlook a MBOX sul tuo dispositivo. Mantieni le date dei messaggi e gli allegati per Thunderbird o Apple Mail.",
+      },
+      ja: {
+        name: "Outlook PST から MBOX への変換ツール",
+        description:
+          "Outlook PST のメールフォルダーを一つずつ MBOX に変換します。保存されているメールの日時と添付ファイルを保持し、Thunderbird や Apple Mail 用に端末上でエクスポートできます。",
+      },
+      ko: {
+        name: "Outlook PST를 MBOX로 변환",
+        description:
+          "Outlook PST의 메일 폴더를 한 번에 하나씩 MBOX로 변환하세요. 저장된 메일 날짜와 첨부 파일을 유지하며, Thunderbird 또는 Apple Mail용 파일을 기기에서 바로 만들 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar PST Outlook ke MBOX",
+        description:
+          "Tukar satu folder e-mel daripada PST Outlook pada satu masa kepada MBOX, bersama tarikh mesej yang tersimpan dan lampiran. Eksport pada peranti untuk Thunderbird atau Apple Mail.",
+      },
+      nl: {
+        name: "Outlook-PST naar MBOX converteren",
+        description:
+          "Zet e-mailmappen uit een Outlook-PST één voor één om naar MBOX, inclusief opgeslagen berichtdatums en bijlagen. Exporteer op je eigen apparaat voor Thunderbird of Apple Mail.",
+      },
+      no: {
+        name: "Konverter Outlook-PST til MBOX",
+        description:
+          "Konverter én e-postmappe om gangen fra en Outlook-PST til MBOX. Eksporter lokalt for Thunderbird eller Apple Mail med lagrede meldingsdatoer og vedlegg.",
+      },
+      pl: {
+        name: "Konwerter PST z Outlooka na MBOX",
+        description:
+          "Konwertuj po jednym folderze poczty z pliku PST Outlooka na MBOX, zachowując zapisane daty wiadomości i załączniki. Plik dla Thunderbirda lub Apple Mail powstaje na Twoim urządzeniu.",
+      },
+      pt: {
+        name: "Conversor de PST do Outlook para MBOX",
+        description:
+          "Converta uma pasta de e-mails de um PST do Outlook para MBOX no seu dispositivo. Preserve as datas e os anexos para o Thunderbird ou o Apple Mail.",
+      },
+      ru: {
+        name: "Конвертер Outlook PST в MBOX",
+        description:
+          "Конвертируйте по одной почтовой папке из Outlook PST в MBOX с сохранёнными датами писем и вложениями. Файл для Thunderbird или Apple Mail создаётся на вашем устройстве.",
+      },
+      sv: {
+        name: "Konvertera Outlook-PST till MBOX",
+        description:
+          "Konvertera en e-postmapp i taget från en Outlook-PST till MBOX. Exportera lokalt för Thunderbird eller Apple Mail med sparade meddelandedatum och bilagor.",
+      },
+      th: {
+        name: "แปลง PST ของ Outlook เป็น MBOX",
+        description:
+          "แปลงโฟลเดอร์อีเมลจากไฟล์ PST ของ Outlook เป็น MBOX ทีละโฟลเดอร์ พร้อมเก็บวันที่อีเมลและไฟล์แนบ ส่งออกบนอุปกรณ์เพื่อใช้ใน Thunderbird หรือ Apple Mail",
+      },
+      tr: {
+        name: "Outlook PST’den MBOX’a Dönüştürücü",
+        description:
+          "Outlook PST arşivindeki posta klasörlerini, kayıtlı ileti tarihleri ve ekleriyle birlikte teker teker MBOX biçimine dönüştürün. Thunderbird veya Apple Mail için dosyayı cihazınızda oluşturun.",
+      },
+      vi: {
+        name: "Chuyển PST của Outlook sang MBOX",
+        description:
+          "Chuyển từng thư mục email trong tệp PST của Outlook sang MBOX, giữ ngày thư đã lưu và tệp đính kèm. Xuất ngay trên thiết bị để dùng với Thunderbird hoặc Apple Mail.",
+      },
+      "zh-CN": {
+        name: "Outlook PST 转 MBOX 转换器",
+        description:
+          "每次将一个 Outlook PST 邮件文件夹转换为 MBOX，保留已保存的邮件日期和附件。在本地导出后可用于 Thunderbird 或 Apple Mail。",
+      },
+      "zh-TW": {
+        name: "Outlook PST 轉 MBOX 轉換器",
+        description:
+          "每次將一個 Outlook PST 郵件資料夾轉換為 MBOX，保留已儲存的郵件日期和附件。在本機匯出後可用於 Thunderbird 或 Apple Mail。",
       },
     },
   },
@@ -84439,6 +85887,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "timecode-calculator",
+    category: "video",
+    secondaryCategories: ["time"],
+    icon: "clock3",
+    tags: [
+      "smpte",
+      "timecode",
+      "frames to timecode",
+      "timecode to frames",
+      "drop-frame",
+      "non-drop-frame",
+      "29.97",
+      "59.94",
+      "fps",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الرمز الزمني SMPTE",
+        description:
+          "حوّل عدد الإطارات إلى رمز زمني SMPTE أو العكس عند مونتاج الفيديو. تدعم الحاسبة الترقيم مع إسقاط الأرقام وبدونه عند 29.97 و59.94 إطارًا في الثانية.",
+      },
+      de: {
+        name: "SMPTE-Timecode-Rechner",
+        description:
+          "Rechne für den Videoschnitt Frame-Anzahlen in SMPTE-Timecodes um und umgekehrt. Mit Drop-Frame und Non-Drop-Frame bei 29,97 und 59,94 fps.",
+      },
+      en: {
+        name: "SMPTE Timecode Calculator",
+        description:
+          "Convert frames to SMPTE timecode and back for video editing. Includes 29.97 and 59.94 fps drop-frame and non-drop-frame timecode.",
+      },
+      es: {
+        name: "Calculadora de código de tiempo SMPTE",
+        description:
+          "Convierte fotogramas a código de tiempo SMPTE y viceversa para editar video. Admite 29,97 y 59,94 fps con y sin salto de numeración (DF y NDF).",
+      },
+      fr: {
+        name: "Calculateur de code temporel SMPTE",
+        description:
+          "Convertissez un nombre d’images en code temporel SMPTE ou inversement pour le montage vidéo. Modes compensé et non compensé à 29,97 et 59,94 i/s.",
+      },
+      he: {
+        name: "מחשבון קוד זמן SMPTE",
+        description:
+          "המירו פריימים לקוד זמן SMPTE ובחזרה לעריכת וידאו. המחשבון תומך בספירה עם וללא דילוג בקצבים של 29.97 ו־59.94 פריימים לשנייה.",
+      },
+      hi: {
+        name: "SMPTE टाइमकोड कैलकुलेटर",
+        description:
+          "वीडियो एडिटिंग के लिए फ़्रेम की संख्या को SMPTE टाइमकोड में बदलें या टाइमकोड से फ़्रेम गिनें। 29.97 और 59.94 fps पर ड्रॉप-फ़्रेम और नॉन-ड्रॉप-फ़्रेम दोनों उपलब्ध हैं।",
+      },
+      id: {
+        name: "Kalkulator Kode Waktu SMPTE",
+        description:
+          "Konversi jumlah bingkai ke kode waktu SMPTE dan sebaliknya untuk penyuntingan video. Mendukung mode drop-frame dan non-drop-frame pada 29.97 dan 59.94 fps.",
+      },
+      it: {
+        name: "Calcolatore di timecode SMPTE",
+        description:
+          "Converti i fotogrammi in timecode SMPTE e viceversa per il montaggio video. Supporta le modalità drop-frame e non-drop-frame a 29,97 e 59,94 fps.",
+      },
+      ja: {
+        name: "SMPTEタイムコード計算機",
+        description:
+          "動画編集用にフレーム数とSMPTEタイムコードを相互変換します。29.97および59.94 fpsのドロップフレームとノンドロップフレームに対応。",
+      },
+      ko: {
+        name: "SMPTE 타임코드 계산기",
+        description:
+          "영상 편집을 위해 프레임 수와 SMPTE 타임코드를 서로 변환합니다. 29.97 및 59.94 fps의 드롭 프레임과 비드롭 프레임을 지원합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kod Masa SMPTE",
+        description:
+          "Tukar bilangan bingkai kepada kod masa SMPTE dan sebaliknya untuk penyuntingan video. Menyokong mod drop-frame dan non-drop-frame pada 29.97 dan 59.94 fps.",
+      },
+      nl: {
+        name: "SMPTE-tijdcodecalculator",
+        description:
+          "Reken voor videomontage frames om naar SMPTE-tijdcode of andersom. Ondersteunt drop-frame en non-drop-frame bij 29,97 en 59,94 fps.",
+      },
+      no: {
+        name: "SMPTE-tidskodekalkulator",
+        description:
+          "Regn om bilderuter til SMPTE-tidskode og tilbake ved videoredigering. Støtter drop-frame og non-drop-frame ved 29,97 og 59,94 bilder/s.",
+      },
+      pl: {
+        name: "Kalkulator kodu czasowego SMPTE",
+        description:
+          "Przeliczaj klatki na kod czasowy SMPTE i odwrotnie podczas montażu wideo. Obsługuje 29,97 i 59,94 kl./s w trybach drop-frame (DF) i non-drop-frame (NDF).",
+      },
+      pt: {
+        name: "Calculadora de código de tempo SMPTE",
+        description:
+          "Converta quadros em código de tempo SMPTE e vice-versa para editar vídeos. Compatível com drop-frame e non-drop-frame a 29,97 e 59,94 fps.",
+      },
+      ru: {
+        name: "Калькулятор тайм-кода SMPTE",
+        description:
+          "Переводите кадры в тайм-код SMPTE и обратно при монтаже видео. Для 29,97 и 59,94 кадра/с доступны режимы с пропуском номеров (DF) и без пропуска (NDF).",
+      },
+      sv: {
+        name: "SMPTE-tidskodskalkylator",
+        description:
+          "Räkna om bildrutor till SMPTE-tidskod och tillbaka vid videoredigering. Stöd för drop-frame och non-drop-frame vid 29,97 och 59,94 bilder/s.",
+      },
+      th: {
+        name: "เครื่องคำนวณไทม์โค้ด SMPTE",
+        description:
+          "แปลงจำนวนเฟรมเป็นไทม์โค้ด SMPTE และแปลงกลับสำหรับตัดต่อวิดีโอ รองรับไทม์โค้ดแบบ drop-frame และ non-drop-frame ที่ 29.97 และ 59.94 fps",
+      },
+      tr: {
+        name: "SMPTE Zaman Kodu Hesaplayıcı",
+        description:
+          "Video kurgusunda kareleri SMPTE zaman koduna, zaman kodunu kare sayısına dönüştürün. 29,97 ve 59,94 fps için atlamalı (DF) ve atlamasız (NDF) sayımı destekler.",
+      },
+      vi: {
+        name: "Máy tính mã thời gian SMPTE",
+        description:
+          "Chuyển đổi giữa số khung hình và mã thời gian SMPTE để biên tập video. Hỗ trợ mã drop-frame và non-drop-frame ở 29.97 và 59.94 fps.",
+      },
+      "zh-CN": {
+        name: "SMPTE 时间码计算器",
+        description:
+          "在帧数和 SMPTE 时间码之间转换，适用于视频剪辑。支持 29.97 和 59.94 fps 丢帧及非丢帧时间码。",
+      },
+      "zh-TW": {
+        name: "SMPTE 時間碼計算機",
+        description:
+          "在影格數與 SMPTE 時間碼之間轉換，適用於影片剪輯。支援 29.97 和 59.94 fps 丟格及非丟格時間碼。",
+      },
+    },
+  },
+  {
     slug: "timer",
     category: "time",
     icon: "clock3",
@@ -92946,6 +94528,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "whatsapp-chat-viewer",
+    category: "document",
+    icon: "messages-square",
+    tags: ["whatsapp", "chat", "transcript", "export", "txt", "zip", "pdf"],
+    locales: {
+      ar: {
+        name: "عارض محادثات واتساب",
+        description:
+          "افتح محادثات واتساب المُصدَّرة بصيغة TXT أو ZIP، وابحث في الرسائل بالكلمة أو المُرسِل أو التاريخ، ثم اطبع النتائج أو احفظها بصيغة PDF. تبقى الملفات على جهازك.",
+      },
+      de: {
+        name: "WhatsApp-Chatbetrachter",
+        description:
+          "Öffne WhatsApp-Chat-Exporte (.txt oder .zip), filtere Nachrichten nach Stichwort, Absender oder Datum und drucke die Treffer oder speichere sie als PDF. Die Dateien bleiben auf deinem Gerät.",
+      },
+      en: {
+        name: "WhatsApp Chat Viewer",
+        description:
+          "Open WhatsApp chat exports (.txt or .zip), search messages by keyword, sender, or date, and print the results or save them as a PDF. Files stay on your device.",
+      },
+      es: {
+        name: "Visor de chats de WhatsApp",
+        description:
+          "Abre chats exportados de WhatsApp (.txt o .zip), busca mensajes por palabra clave, remitente o fecha e imprime los resultados o guárdalos como PDF. Los archivos se quedan en tu dispositivo.",
+      },
+      fr: {
+        name: "Visionneuse de discussions WhatsApp",
+        description:
+          "Ouvrez vos discussions WhatsApp exportées (.txt ou .zip), recherchez des messages par mot-clé, expéditeur ou date, puis imprimez les résultats ou enregistrez-les en PDF. Vos fichiers restent sur votre appareil.",
+      },
+      he: {
+        name: "מציג צ׳אטים של WhatsApp",
+        description:
+          "פתחו צ׳אטים שיוצאו מ־WhatsApp כקובצי TXT או ZIP, חפשו הודעות לפי מילת מפתח, שולח או תאריך, והדפיסו את התוצאות או שמרו אותן כ־PDF. הקבצים נשארים במכשיר שלכם.",
+      },
+      hi: {
+        name: "WhatsApp चैट व्यूअर",
+        description:
+          "WhatsApp से एक्सपोर्ट की गई चैट (.txt या .zip) खोलें, कीवर्ड, भेजने वाले या तारीख से मैसेज खोजें और नतीजे प्रिंट करें या PDF के रूप में सेव करें। फ़ाइलें आपके डिवाइस पर ही रहती हैं।",
+      },
+      id: {
+        name: "Penampil Riwayat Chat WhatsApp",
+        description:
+          "Buka hasil ekspor chat WhatsApp (.txt atau .zip), cari pesan berdasarkan kata kunci, pengirim, atau tanggal, lalu cetak hasilnya atau simpan sebagai PDF. File tetap berada di perangkat Anda.",
+      },
+      it: {
+        name: "Visualizzatore di chat WhatsApp",
+        description:
+          "Apri le chat WhatsApp esportate (.txt o .zip), cerca i messaggi per parola chiave, mittente o data e stampa i risultati o salvali in PDF. I file restano sul tuo dispositivo.",
+      },
+      ja: {
+        name: "WhatsAppチャット履歴ビューアー",
+        description:
+          "WhatsAppからエクスポートしたチャット履歴（.txt または .zip）を開き、キーワード、送信者、日付でメッセージを検索できます。検索結果は印刷したり、PDFとして保存したりできます。ファイルは端末内で処理されます。",
+      },
+      ko: {
+        name: "WhatsApp 대화 뷰어",
+        description:
+          "WhatsApp에서 내보낸 대화 파일(.txt 또는 .zip)을 열고 키워드, 보낸 사람 또는 날짜로 메시지를 검색하세요. 결과를 인쇄하거나 PDF로 저장할 수 있습니다. 파일은 기기에 그대로 남습니다.",
+      },
+      ms: {
+        name: "Pemapar Sembang WhatsApp",
+        description:
+          "Buka sembang WhatsApp yang dieksport (.txt atau .zip), cari mesej mengikut kata kunci, pengirim atau tarikh, kemudian cetak hasil atau simpan sebagai PDF. Fail kekal pada peranti anda.",
+      },
+      nl: {
+        name: "WhatsApp-chatviewer",
+        description:
+          "Open geëxporteerde WhatsApp-chats (.txt of .zip), zoek op trefwoord, afzender of datum en druk de resultaten af of sla ze op als pdf. Je bestanden blijven op je apparaat.",
+      },
+      no: {
+        name: "Viser for WhatsApp-chatter",
+        description:
+          "Åpne eksporterte WhatsApp-chatter (.txt eller .zip), søk etter nøkkelord, avsender eller dato, og skriv ut treffene eller lagre dem som PDF. Filene blir på enheten din.",
+      },
+      pl: {
+        name: "Przeglądarka czatów WhatsApp",
+        description:
+          "Otwórz czat wyeksportowany z WhatsAppa (.txt lub .zip), znajdź wiadomości według słowa kluczowego, nadawcy lub daty, a potem wydrukuj wyniki lub zapisz je w PDF. Pliki zostają na Twoim urządzeniu.",
+      },
+      pt: {
+        name: "Visualizador de conversas do WhatsApp",
+        description:
+          "Abra conversas exportadas do WhatsApp (.txt ou .zip), busque mensagens por palavra-chave, remetente ou data e imprima os resultados ou salve em PDF. Os arquivos ficam no seu dispositivo.",
+      },
+      ru: {
+        name: "Просмотр чатов WhatsApp",
+        description:
+          "Открывайте экспортированные чаты WhatsApp (.txt или .zip), ищите сообщения по ключевому слову, отправителю или дате и печатайте результаты либо сохраняйте их в PDF. Файлы остаются на вашем устройстве.",
+      },
+      sv: {
+        name: "Chattvisare för WhatsApp",
+        description:
+          "Öppna exporterade WhatsApp-chattar (.txt eller .zip), sök efter ord, avsändare eller datum och skriv ut resultatet eller spara det som PDF. Filerna stannar på din enhet.",
+      },
+      th: {
+        name: "โปรแกรมดูประวัติแชท WhatsApp",
+        description:
+          "เปิดไฟล์แชทที่ส่งออกจาก WhatsApp (.txt หรือ .zip) ค้นหาข้อความด้วยคำค้น ชื่อผู้ส่ง หรือวันที่ แล้วพิมพ์ผลลัพธ์หรือบันทึกเป็น PDF ไฟล์จะอยู่ในอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "WhatsApp Sohbet Görüntüleyicisi",
+        description:
+          "Dışa aktarılan WhatsApp sohbetlerini (.txt veya .zip) açın. Mesajları anahtar kelimeye, gönderene veya tarihe göre arayın. Sonuçları yazdırın veya PDF olarak kaydedin. Dosyalar cihazınızda kalır.",
+      },
+      vi: {
+        name: "Trình xem lịch sử chat WhatsApp",
+        description:
+          "Mở tệp chat đã xuất từ WhatsApp (.txt hoặc .zip), tìm tin nhắn theo từ khóa, người gửi hoặc ngày, rồi in kết quả hoặc lưu dưới dạng PDF. Tệp vẫn nằm trên thiết bị của bạn.",
+      },
+      "zh-CN": {
+        name: "WhatsApp 聊天记录查看器",
+        description:
+          "打开 WhatsApp 聊天记录导出文件（.txt 或 .zip），按关键词、发送者或日期搜索消息，然后打印结果或保存为 PDF。文件始终保留在你的设备上。",
+      },
+      "zh-TW": {
+        name: "WhatsApp 對話記錄檢視器",
+        description:
+          "開啟 WhatsApp 匯出的對話記錄（.txt 或 .zip），依關鍵字、傳送者或日期找訊息，並將結果列印或儲存為 PDF。檔案留在你的裝置上。",
+      },
+    },
+  },
+  {
     slug: "whirlpool-hash-text-or-file",
     category: "crypto",
     icon: "lock",
@@ -93205,6 +94910,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "WKT ↔ GeoJSON 轉換器",
         description:
           "在 Well-Known Text（WKT）與 GeoJSON 之間雙向轉換幾何資料。貼上文字或開啟檔案，再複製或下載結果。",
+      },
+    },
+  },
+  {
+    slug: "word-document-cleaner",
+    category: "document",
+    icon: "file-check",
+    tags: [
+      "word",
+      "docx",
+      "remove metadata from word",
+      "remove tracked changes word",
+      "comments",
+      "author",
+      "document inspector",
+      "privacy",
+    ],
+    locales: {
+      ar: {
+        name: "تنظيف مستندات Word",
+        description:
+          "أزل البيانات الوصفية ومعلومات المؤلف والتعليقات والتغييرات المتعقبة من ملفات Word بصيغة DOCX. افحص مستندك ونزّل نسخة نظيفة منه في متصفحك.",
+      },
+      de: {
+        name: "Word-Dokumente bereinigen",
+        description:
+          "Entferne Metadaten, Autorendaten, Kommentare und nachverfolgte Änderungen aus Word-Dokumenten im DOCX-Format. Prüfe die Datei im Browser und lade eine bereinigte Kopie herunter.",
+      },
+      en: {
+        name: "Word Document Cleaner",
+        description:
+          "Remove metadata, author information, comments, and tracked changes from Word DOCX files. Inspect your document and download a clean copy in your browser.",
+      },
+      es: {
+        name: "Limpiar documentos de Word",
+        description:
+          "Elimina metadatos, datos del autor, comentarios y marcas de control de cambios de archivos Word DOCX. Revisa el documento y descarga una copia limpia desde tu navegador.",
+      },
+      fr: {
+        name: "Nettoyer un document Word",
+        description:
+          "Supprimez les métadonnées, les noms d’auteurs, les commentaires et les marques de révision d’un fichier Word DOCX. Inspectez le document et téléchargez une copie nettoyée depuis votre navigateur.",
+      },
+      he: {
+        name: "ניקוי מסמכי Word",
+        description:
+          "הסירו מטא־נתונים, פרטי מחבר, הערות ושינויים מסומנים מקובצי Word מסוג DOCX. בדקו את המסמך והורידו עותק נקי דרך הדפדפן.",
+      },
+      hi: {
+        name: "Word दस्तावेज़ क्लीनर",
+        description:
+          "Word की DOCX फ़ाइलों से मेटाडेटा, लेखक की जानकारी, टिप्पणियाँ और ट्रैक किए गए बदलाव हटाएँ। अपने ब्राउज़र में दस्तावेज़ की जाँच करें और साफ़ कॉपी डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembersih Dokumen Word",
+        description:
+          "Hapus metadata, informasi penulis, komentar, dan perubahan terlacak dari file Word DOCX. Periksa dokumen dan unduh salinan yang sudah dibersihkan langsung di browser.",
+      },
+      it: {
+        name: "Pulisci documenti Word",
+        description:
+          "Rimuovi metadati, informazioni sull’autore, commenti e revisioni dai file Word DOCX. Controlla il documento e scarica una copia pulita direttamente dal browser.",
+      },
+      ja: {
+        name: "Word文書クリーナー",
+        description:
+          "WordのDOCXファイルからメタデータ、作成者情報、コメント、変更履歴を削除します。ブラウザーで文書を確認し、クリーンなコピーをダウンロードできます。",
+      },
+      ko: {
+        name: "Word 문서 정리",
+        description:
+          "Word DOCX 파일에서 메타데이터, 작성자 정보, 메모 및 변경 내용을 제거합니다. 브라우저에서 문서를 검사하고 정리된 사본을 다운로드하세요.",
+      },
+      ms: {
+        name: "Pembersih Dokumen Word",
+        description:
+          "Buang metadata, maklumat pengarang, komen dan perubahan yang dijejak daripada fail Word DOCX. Semak dokumen dan muat turun salinan yang dibersihkan terus dalam pelayar anda.",
+      },
+      nl: {
+        name: "Word-document opschonen",
+        description:
+          "Verwijder metagegevens, auteursinformatie, opmerkingen en bijgehouden wijzigingen uit Word-bestanden (.docx). Controleer je document en download een schone kopie in je browser.",
+      },
+      no: {
+        name: "Rens Word-dokument",
+        description:
+          "Fjern metadata, forfatteropplysninger, kommentarer og sporede endringer fra Word-filer (.docx). Kontroller dokumentet og last ned en renset kopi i nettleseren.",
+      },
+      pl: {
+        name: "Czyszczenie dokumentów Word",
+        description:
+          "Usuń metadane, dane autora, komentarze i prześledzone zmiany z dokumentów Word (.docx). Sprawdź zawartość pliku i pobierz oczyszczoną kopię w przeglądarce.",
+      },
+      pt: {
+        name: "Limpar documentos do Word",
+        description:
+          "Remova metadados, dados do autor, comentários e marcas de revisão de arquivos DOCX do Word. Inspecione o documento e baixe uma cópia limpa pelo navegador.",
+      },
+      ru: {
+        name: "Очистка документов Word",
+        description:
+          "Удалите метаданные, сведения об авторе, примечания и исправления из файлов Word (.docx). Проверьте документ и скачайте очищенную копию в браузере.",
+      },
+      sv: {
+        name: "Rensa Word-dokument",
+        description:
+          "Ta bort metadata, författaruppgifter, kommentarer och spårade ändringar från Word-filer (.docx). Granska dokumentet och ladda ned en rensad kopia i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือล้างข้อมูลในเอกสาร Word",
+        description:
+          "ลบข้อมูลเมตา ข้อมูลผู้เขียน ข้อคิดเห็น และการเปลี่ยนแปลงที่ติดตามออกจากไฟล์ Word DOCX ตรวจสอบเอกสารและดาวน์โหลดสำเนาที่ล้างข้อมูลแล้วในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Word Belgesi Temizleyici",
+        description:
+          "Word DOCX dosyalarından meta verileri, yazar bilgilerini, açıklamaları ve izlenen değişiklikleri kaldırın. Belgeyi inceleyin ve temiz kopyasını tarayıcınızda indirin.",
+      },
+      vi: {
+        name: "Công cụ dọn dẹp tài liệu Word",
+        description:
+          "Xóa siêu dữ liệu, thông tin tác giả, chú thích và thay đổi được theo dõi khỏi tệp Word DOCX. Kiểm tra tài liệu và tải bản đã dọn dẹp ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Word 文档清理",
+        description:
+          "清除 Word DOCX 文件中的元数据、作者信息、批注和修订。在浏览器中检查文档并下载清理后的副本。",
+      },
+      "zh-TW": {
+        name: "Word 文件清理",
+        description:
+          "清除 Word DOCX 檔案中的中繼資料、作者資訊、註解和追蹤修訂。在瀏覽器中檢查文件並下載清理後的副本。",
       },
     },
   },

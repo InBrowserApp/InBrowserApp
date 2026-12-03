@@ -1,0 +1,4 @@
+{
+  "name": "CSV til OFX-konverterer",
+  "description": "Konverter kontoutskrifter fra CSV til OFX for regnskapsprogrammet ditt. Koble kolonnene, sjekk inn- og utbetalinger og last ned OFX-filen i nettleseren."
+}

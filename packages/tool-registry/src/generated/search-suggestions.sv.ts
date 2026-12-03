@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Komprimera APNG och kontrollera LINE-stickers",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "APNG-skapare",
     slug: "apng-maker",
   },
@@ -431,6 +436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Test av mediekodekar i webbläsaren",
     slug: "browser-media-codec-test",
+  },
+  {
+    category: "image",
+    name: "Skapa streckkods- och QR-etiketter i bulk",
+    slug: "bulk-barcode-label-generator",
   },
   {
     category: "time",
@@ -768,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Konvertera CSV till OFX",
+    slug: "csv-to-ofx-converter",
+  },
+  {
     category: "developer",
     name: "Konverterare från CSV till Parquet",
     slug: "csv-to-parquet-converter",
@@ -796,6 +811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Aktuell Nätverkstid",
     slug: "current-network-time",
+  },
+  {
+    category: "3d-cad",
+    name: "Kapoptimering för skivmaterial",
+    slug: "cut-list-optimizer",
   },
   {
     category: "web",
@@ -1066,6 +1086,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "EU-momsnummervalidator",
     slug: "eu-vat-number-validator",
+  },
+  {
+    category: "spreadsheet",
+    name: "Konvertera Excel till OFX",
+    slug: "excel-to-ofx-converter",
   },
   {
     category: "image",
@@ -1368,6 +1393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gross-margin-markup-calculator",
   },
   {
+    category: "geo",
+    name: "GTFS-visare",
+    slug: "gtfs-viewer",
+  },
+  {
     category: "music",
     name: "Gitarrackord med greppdiagram",
     slug: "guitar-chord-finder",
@@ -1571,6 +1601,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Bild till AVIF-konverterare",
     slug: "image-to-avif-converter",
+  },
+  {
+    category: "image",
+    name: "Bild till Excel",
+    slug: "image-to-excel-converter",
   },
   {
     category: "image",
@@ -2518,6 +2553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "Skriv ut PDF på flera ark",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "Konverterare från PDF till CBZ",
     slug: "pdf-to-cbz-converter",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Platshållarbildgenerator",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "image",
+    name: "Digitalisera diagram",
+    slug: "plot-digitizer",
   },
   {
     category: "3d-cad",
@@ -2691,6 +2736,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "Lösenordsskydda PDF",
     slug: "protect-pdf",
+  },
+  {
+    category: "image",
+    name: "PSD-visare",
+    slug: "psd-viewer",
+  },
+  {
+    category: "document",
+    name: "Konvertera Outlook-PST till MBOX",
+    slug: "pst-to-mbox-converter",
   },
   {
     category: "document",
@@ -3293,6 +3348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-zone-converter",
   },
   {
+    category: "video",
+    name: "SMPTE-tidskodskalkylator",
+    slug: "timecode-calculator",
+  },
+  {
     category: "time",
     name: "Timer",
     slug: "timer",
@@ -3623,6 +3683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wedding-seating-chart-maker",
   },
   {
+    category: "document",
+    name: "Chattvisare för WhatsApp",
+    slug: "whatsapp-chat-viewer",
+  },
+  {
     category: "crypto",
     name: "Whirlpool-hash text eller fil",
     slug: "whirlpool-hash-text-or-file",
@@ -3631,6 +3696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "WKT ↔ GeoJSON-konverterare",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "Rensa Word-dokument",
+    slug: "word-document-cleaner",
   },
   {
     category: "document",

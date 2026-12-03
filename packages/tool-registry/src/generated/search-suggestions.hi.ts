@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "APNG कंप्रेसर और LINE स्टिकर की जाँच",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "APNG मेकर",
     slug: "apng-maker",
   },
@@ -431,6 +436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "ब्राउज़र मीडिया कोडेक टेस्ट",
     slug: "browser-media-codec-test",
+  },
+  {
+    category: "image",
+    name: "बैच बारकोड और QR कोड लेबल जनरेटर",
+    slug: "bulk-barcode-label-generator",
   },
   {
     category: "time",
@@ -768,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV से OFX कन्वर्टर",
+    slug: "csv-to-ofx-converter",
+  },
+  {
     category: "developer",
     name: "CSV से Parquet कन्वर्टर",
     slug: "csv-to-parquet-converter",
@@ -796,6 +811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "वर्तमान नेटवर्क समय",
     slug: "current-network-time",
+  },
+  {
+    category: "3d-cad",
+    name: "शीट कटिंग प्लानर",
+    slug: "cut-list-optimizer",
   },
   {
     category: "web",
@@ -1066,6 +1086,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "EU VAT नंबर सत्यापनकर्ता",
     slug: "eu-vat-number-validator",
+  },
+  {
+    category: "spreadsheet",
+    name: "Excel से OFX कन्वर्टर",
+    slug: "excel-to-ofx-converter",
   },
   {
     category: "image",
@@ -1368,6 +1393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gross-margin-markup-calculator",
   },
   {
+    category: "geo",
+    name: "GTFS व्यूअर",
+    slug: "gtfs-viewer",
+  },
+  {
     category: "music",
     name: "गिटार कॉर्ड चार्ट",
     slug: "guitar-chord-finder",
@@ -1571,6 +1601,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "इमेज से AVIF कन्वर्टर",
     slug: "image-to-avif-converter",
+  },
+  {
+    category: "image",
+    name: "इमेज से Excel",
+    slug: "image-to-excel-converter",
   },
   {
     category: "image",
@@ -2518,6 +2553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "कई शीट पर PDF प्रिंट करें",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "PDF से CBZ कन्वर्टर",
     slug: "pdf-to-cbz-converter",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "प्लेसहोल्डर छवि जनरेटर",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "image",
+    name: "ग्राफ़ डिजिटाइज़र",
+    slug: "plot-digitizer",
   },
   {
     category: "3d-cad",
@@ -2691,6 +2736,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "PDF में पासवर्ड लगाएँ",
     slug: "protect-pdf",
+  },
+  {
+    category: "image",
+    name: "PSD व्यूअर",
+    slug: "psd-viewer",
+  },
+  {
+    category: "document",
+    name: "Outlook PST से MBOX कन्वर्टर",
+    slug: "pst-to-mbox-converter",
   },
   {
     category: "document",
@@ -3293,6 +3348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-zone-converter",
   },
   {
+    category: "video",
+    name: "SMPTE टाइमकोड कैलकुलेटर",
+    slug: "timecode-calculator",
+  },
+  {
     category: "time",
     name: "टाइमर",
     slug: "timer",
@@ -3623,6 +3683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wedding-seating-chart-maker",
   },
   {
+    category: "document",
+    name: "WhatsApp चैट व्यूअर",
+    slug: "whatsapp-chat-viewer",
+  },
+  {
     category: "crypto",
     name: "Whirlpool हैश टेक्स्ट या फ़ाइल",
     slug: "whirlpool-hash-text-or-file",
@@ -3631,6 +3696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "WKT ↔ GeoJSON कन्वर्टर",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "Word दस्तावेज़ क्लीनर",
+    slug: "word-document-cleaner",
   },
   {
     category: "document",

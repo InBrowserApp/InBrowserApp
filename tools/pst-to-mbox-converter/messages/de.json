@@ -1,0 +1,18 @@
+{
+  "chooseFile": "PST-Datei auswählen",
+  "changeFile": "Andere PST-Datei auswählen",
+  "dropHint": "oder ein Outlook-Archiv hier ablegen",
+  "privacy": "Deine E-Mails bleiben auf deinem Gerät.",
+  "indexing": "Outlook-Ordner werden eingelesen …",
+  "invalid": "Diese PST-Datei konnte nicht gelesen werden. Wähle eine Outlook-Datendatei (.pst) oder exportiere eine neue Kopie aus Outlook.",
+  "empty": "Diese PST-Datei enthält keine E-Mail-Ordner mit Nachrichten zum Exportieren.",
+  "folder": "E-Mail-Ordner",
+  "folderHint": "Exportiert den ausgewählten Ordner. Wähle Unterordner einzeln aus.",
+  "count": "Nachrichten: {count}",
+  "export": "Als MBOX exportieren",
+  "exporting": "MBOX-Datei wird erstellt …",
+  "ready": "MBOX-Datei ist fertig",
+  "download": "MBOX herunterladen",
+  "failed": "Der Ordner konnte nicht exportiert werden. Versuche es erneut oder wähle einen anderen Ordner.",
+  "partial": "Einige Inhalte konnten nicht exportiert werden. Vergleiche die MBOX-Datei mit deinem Outlook-Archiv, bevor du das Original löschst."
+}

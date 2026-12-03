@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "דחיסת APNG ובדיקת סטיקרים ל־LINE",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "יוצר APNG",
     slug: "apng-maker",
   },
@@ -431,6 +436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "בדיקת קודקי מדיה בדפדפן",
     slug: "browser-media-codec-test",
+  },
+  {
+    category: "image",
+    name: "יצירת מדבקות ברקוד ו־QR בכמות גדולה",
+    slug: "bulk-barcode-label-generator",
   },
   {
     category: "time",
@@ -768,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "spreadsheet",
+    name: "ממיר CSV ל־OFX",
+    slug: "csv-to-ofx-converter",
+  },
+  {
     category: "developer",
     name: "ממיר CSV ל-Parquet",
     slug: "csv-to-parquet-converter",
@@ -796,6 +811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "זמן הרשת הנוכחי",
     slug: "current-network-time",
+  },
+  {
+    category: "3d-cad",
+    name: "מתכנן חיתוך לוחות",
+    slug: "cut-list-optimizer",
   },
   {
     category: "web",
@@ -1066,6 +1086,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: 'מאמת מספרי מע"מ של האיחוד האירופי',
     slug: "eu-vat-number-validator",
+  },
+  {
+    category: "spreadsheet",
+    name: "ממיר Excel ל־OFX",
+    slug: "excel-to-ofx-converter",
   },
   {
     category: "image",
@@ -1368,6 +1393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gross-margin-markup-calculator",
   },
   {
+    category: "geo",
+    name: "מציג נתוני GTFS",
+    slug: "gtfs-viewer",
+  },
+  {
     category: "music",
     name: "חיפוש אקורדים לגיטרה",
     slug: "guitar-chord-finder",
@@ -1571,6 +1601,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "ממיר תמונות ל-AVIF",
     slug: "image-to-avif-converter",
+  },
+  {
+    category: "image",
+    name: "המרת תמונה ל־Excel",
+    slug: "image-to-excel-converter",
   },
   {
     category: "image",
@@ -2518,6 +2553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "הדפסת PDF על כמה דפים",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "ממיר PDF ל־CBZ",
     slug: "pdf-to-cbz-converter",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "מחולל תמונות שומר מקום",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "image",
+    name: "חילוץ נתונים מגרפים",
+    slug: "plot-digitizer",
   },
   {
     category: "3d-cad",
@@ -2691,6 +2736,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "הוספת סיסמה ל-PDF",
     slug: "protect-pdf",
+  },
+  {
+    category: "image",
+    name: "מציג PSD",
+    slug: "psd-viewer",
+  },
+  {
+    category: "document",
+    name: "ממיר PST של Outlook ל־MBOX",
+    slug: "pst-to-mbox-converter",
   },
   {
     category: "document",
@@ -3293,6 +3348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-zone-converter",
   },
   {
+    category: "video",
+    name: "מחשבון קוד זמן SMPTE",
+    slug: "timecode-calculator",
+  },
+  {
     category: "time",
     name: "טיימר",
     slug: "timer",
@@ -3623,6 +3683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wedding-seating-chart-maker",
   },
   {
+    category: "document",
+    name: "מציג צ׳אטים של WhatsApp",
+    slug: "whatsapp-chat-viewer",
+  },
+  {
     category: "crypto",
     name: "האש Whirlpool טקסט או קובץ",
     slug: "whirlpool-hash-text-or-file",
@@ -3631,6 +3696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "ממיר WKT ↔ GeoJSON",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "ניקוי מסמכי Word",
+    slug: "word-document-cleaner",
   },
   {
     category: "document",

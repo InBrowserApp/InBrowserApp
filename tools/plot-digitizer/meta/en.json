@@ -1,0 +1,4 @@
+{
+  "name": "Plot Digitizer",
+  "description": "Extract data from a graph image. Calibrate linear or logarithmic axes, pick points from line charts or scatter plots, and download the coordinates as CSV."
+}

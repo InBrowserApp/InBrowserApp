@@ -1,0 +1,18 @@
+{
+  "chooseFile": "PST dosyası seç",
+  "changeFile": "Başka PST dosyası seç",
+  "dropHint": "veya Outlook arşivini buraya bırakın",
+  "privacy": "Postalarınız cihazınızda kalır.",
+  "indexing": "Outlook klasörleri okunuyor…",
+  "invalid": "PST dosyası okunamadı. Bir Outlook Veri Dosyası (.pst) seçin veya Outlook’tan yeni bir kopya dışa aktarın.",
+  "empty": "Bu PST’de dışa aktarılabilecek iletiler içeren bir posta klasörü yok.",
+  "folder": "Posta klasörü",
+  "folderHint": "Seçilen klasör dışa aktarılır. Her alt klasörü ayrı ayrı seçin.",
+  "count": "İleti sayısı: {count}",
+  "export": "MBOX olarak dışa aktar",
+  "exporting": "MBOX dosyası oluşturuluyor…",
+  "ready": "MBOX dosyası hazır",
+  "download": "MBOX indir",
+  "failed": "Bu klasör dışa aktarılamadı. Yeniden deneyin veya başka bir klasör seçin.",
+  "partial": "Bazı içerikler dosyaya eklenemedi. Özgün arşivi silmeden önce MBOX dosyasını Outlook arşiviyle karşılaştırın."
+}

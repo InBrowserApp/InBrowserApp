@@ -1,0 +1,4 @@
+{
+  "name": "Lag strekkode- og QR-etiketter i serie",
+  "description": "Lag mange etiketter med strekkoder og QR-koder fra CSV. Velg kolonner med varenummer, inventarnummer eller billettnumre, forhåndsvis Avery-ark og skriv ut eller lagre som PDF."
+}

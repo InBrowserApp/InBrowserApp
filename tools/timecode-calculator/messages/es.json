@@ -1,0 +1,19 @@
+{
+  "framesToTimecode": "Fotogramas a código de tiempo",
+  "timecodeToFrames": "Código de tiempo a fotogramas",
+  "frameRate": "Velocidad de fotogramas",
+  "dropFrame": "Con salto de numeración",
+  "nonDropFrame": "Sin salto de numeración",
+  "frameCount": "Número de fotogramas",
+  "timecode": "Código de tiempo SMPTE",
+  "framesHint": "El primer fotograma es el 0.",
+  "timecodeHint": "Usa {format} o escribe ocho dígitos.",
+  "example": "Probar un ejemplo",
+  "invalidFrames": "Introduce un número entero de fotogramas entre 0 y {max}.",
+  "invalidTimecode": "Usa {format} con horas de 00 a 23, minutos y segundos de 00 a 59 y fotogramas de 00 a {max}.",
+  "wrongSeparator": "Usa el separador del modo seleccionado. El formato es {format}.",
+  "skippedTimecode": "Esta etiqueta se omite en el modo DF. El siguiente código de tiempo válido es {next}.",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar. Selecciona el resultado y cópialo manualmente."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Trình chuyển đổi CSV sang OFX",
+  "description": "Chuyển sao kê ngân hàng từ CSV sang OFX để nhập vào phần mềm kế toán. Ghép cột, kiểm tra các khoản tiền vào và tiền ra, rồi tải tệp OFX ngay trong trình duyệt."
+}

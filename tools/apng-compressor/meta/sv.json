@@ -1,0 +1,4 @@
+{
+  "name": "Komprimera APNG och kontrollera LINE-stickers",
+  "description": "Komprimera animerade PNG-filer med bibehållen genomskinlighet. Förhandsvisa din APNG och kontrollera filstorlek, mått, antal bildrutor och uppspelningstid för animerade LINE-stickers."
+}

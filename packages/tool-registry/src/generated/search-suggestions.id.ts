@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Kompres APNG dan Cek Stiker Animasi LINE",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "Pembuat APNG",
     slug: "apng-maker",
   },
@@ -431,6 +436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Tes Codec Media di Browser",
     slug: "browser-media-codec-test",
+  },
+  {
+    category: "image",
+    name: "Buat Label Kode Batang dan QR Sekaligus",
+    slug: "bulk-barcode-label-generator",
   },
   {
     category: "time",
@@ -768,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Konverter CSV ke OFX",
+    slug: "csv-to-ofx-converter",
+  },
+  {
     category: "developer",
     name: "Konverter CSV ke Parquet",
     slug: "csv-to-parquet-converter",
@@ -796,6 +811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Waktu Jaringan Saat Ini",
     slug: "current-network-time",
+  },
+  {
+    category: "3d-cad",
+    name: "Optimasi Pemotongan Panel Kayu",
+    slug: "cut-list-optimizer",
   },
   {
     category: "web",
@@ -1066,6 +1086,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "Validator Nomor PPN Uni Eropa",
     slug: "eu-vat-number-validator",
+  },
+  {
+    category: "spreadsheet",
+    name: "Konverter Excel ke OFX",
+    slug: "excel-to-ofx-converter",
   },
   {
     category: "image",
@@ -1368,6 +1393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gross-margin-markup-calculator",
   },
   {
+    category: "geo",
+    name: "Penampil GTFS",
+    slug: "gtfs-viewer",
+  },
+  {
     category: "music",
     name: "Pencari Kunci Gitar",
     slug: "guitar-chord-finder",
@@ -1571,6 +1601,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Konverter Gambar ke AVIF",
     slug: "image-to-avif-converter",
+  },
+  {
+    category: "image",
+    name: "Gambar ke Excel",
+    slug: "image-to-excel-converter",
   },
   {
     category: "image",
@@ -2518,6 +2553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "Cetak PDF di Beberapa Lembar",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "Konverter PDF ke CBZ",
     slug: "pdf-to-cbz-converter",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Generator Gambar Placeholder",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "image",
+    name: "Digitalisasi Grafik",
+    slug: "plot-digitizer",
   },
   {
     category: "3d-cad",
@@ -2691,6 +2736,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "Lindungi PDF dengan Kata Sandi",
     slug: "protect-pdf",
+  },
+  {
+    category: "image",
+    name: "Penampil PSD",
+    slug: "psd-viewer",
+  },
+  {
+    category: "document",
+    name: "Konverter PST Outlook ke MBOX",
+    slug: "pst-to-mbox-converter",
   },
   {
     category: "document",
@@ -3293,6 +3348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-zone-converter",
   },
   {
+    category: "video",
+    name: "Kalkulator Kode Waktu SMPTE",
+    slug: "timecode-calculator",
+  },
+  {
     category: "time",
     name: "Timer",
     slug: "timer",
@@ -3623,6 +3683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wedding-seating-chart-maker",
   },
   {
+    category: "document",
+    name: "Penampil Riwayat Chat WhatsApp",
+    slug: "whatsapp-chat-viewer",
+  },
+  {
     category: "crypto",
     name: "Hash Whirlpool Teks atau File",
     slug: "whirlpool-hash-text-or-file",
@@ -3631,6 +3696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Konverter WKT ↔ GeoJSON",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "Pembersih Dokumen Word",
+    slug: "word-document-cleaner",
   },
   {
     category: "document",

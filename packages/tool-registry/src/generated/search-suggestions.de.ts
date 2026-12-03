@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "APNG-Kompressor und Prüfung für LINE-Sticker",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "APNG-Ersteller",
     slug: "apng-maker",
   },
@@ -431,6 +436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Browser-Codec-Test",
     slug: "browser-media-codec-test",
+  },
+  {
+    category: "image",
+    name: "Barcode- und QR-Code-Etiketten in Serie erstellen",
+    slug: "bulk-barcode-label-generator",
   },
   {
     category: "time",
@@ -768,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV-zu-OFX-Konverter",
+    slug: "csv-to-ofx-converter",
+  },
+  {
     category: "developer",
     name: "CSV-zu-Parquet-Konverter",
     slug: "csv-to-parquet-converter",
@@ -796,6 +811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Aktuelle Netzwerkzeit",
     slug: "current-network-time",
+  },
+  {
+    category: "3d-cad",
+    name: "Zuschnittoptimierung für Platten",
+    slug: "cut-list-optimizer",
   },
   {
     category: "web",
@@ -1066,6 +1086,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "EU-USt-IdNr.-Validator",
     slug: "eu-vat-number-validator",
+  },
+  {
+    category: "spreadsheet",
+    name: "Excel-zu-OFX-Konverter",
+    slug: "excel-to-ofx-converter",
   },
   {
     category: "image",
@@ -1368,6 +1393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gross-margin-markup-calculator",
   },
   {
+    category: "geo",
+    name: "GTFS-Betrachter",
+    slug: "gtfs-viewer",
+  },
+  {
     category: "music",
     name: "Gitarrenakkorde mit Griffbildern",
     slug: "guitar-chord-finder",
@@ -1571,6 +1601,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Bild-zu-AVIF-Konverter",
     slug: "image-to-avif-converter",
+  },
+  {
+    category: "image",
+    name: "Bild in Excel umwandeln",
+    slug: "image-to-excel-converter",
   },
   {
     category: "image",
@@ -2518,6 +2553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "PDF auf mehrere Blätter drucken",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "PDF in CBZ umwandeln",
     slug: "pdf-to-cbz-converter",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Platzhalter-Bildgenerator",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "image",
+    name: "Diagramme digitalisieren",
+    slug: "plot-digitizer",
   },
   {
     category: "3d-cad",
@@ -2691,6 +2736,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "PDF mit Passwort schützen",
     slug: "protect-pdf",
+  },
+  {
+    category: "image",
+    name: "PSD-Betrachter",
+    slug: "psd-viewer",
+  },
+  {
+    category: "document",
+    name: "Outlook PST in MBOX umwandeln",
+    slug: "pst-to-mbox-converter",
   },
   {
     category: "document",
@@ -3293,6 +3348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-zone-converter",
   },
   {
+    category: "video",
+    name: "SMPTE-Timecode-Rechner",
+    slug: "timecode-calculator",
+  },
+  {
     category: "time",
     name: "Timer",
     slug: "timer",
@@ -3623,6 +3683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wedding-seating-chart-maker",
   },
   {
+    category: "document",
+    name: "WhatsApp-Chatbetrachter",
+    slug: "whatsapp-chat-viewer",
+  },
+  {
     category: "crypto",
     name: "Whirlpool-Hash für Text oder Datei",
     slug: "whirlpool-hash-text-or-file",
@@ -3631,6 +3696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "WKT ↔ GeoJSON-Konverter",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "Word-Dokumente bereinigen",
+    slug: "word-document-cleaner",
   },
   {
     category: "document",

@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "APNG 압축 및 LINE 애니메이션 스티커 규격 확인",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "APNG 만들기",
     slug: "apng-maker",
   },
@@ -431,6 +436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "브라우저 미디어 코덱 지원 확인",
     slug: "browser-media-codec-test",
+  },
+  {
+    category: "image",
+    name: "바코드·QR 코드 라벨 일괄 만들기",
+    slug: "bulk-barcode-label-generator",
   },
   {
     category: "time",
@@ -768,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV를 OFX로 변환",
+    slug: "csv-to-ofx-converter",
+  },
+  {
     category: "developer",
     name: "CSV → Parquet 변환기",
     slug: "csv-to-parquet-converter",
@@ -796,6 +811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "현재 네트워크 시간",
     slug: "current-network-time",
+  },
+  {
+    category: "3d-cad",
+    name: "판재 재단 최적화",
+    slug: "cut-list-optimizer",
   },
   {
     category: "web",
@@ -1066,6 +1086,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "EU 부가가치세 번호 검증기",
     slug: "eu-vat-number-validator",
+  },
+  {
+    category: "spreadsheet",
+    name: "Excel을 OFX로 변환",
+    slug: "excel-to-ofx-converter",
   },
   {
     category: "image",
@@ -1368,6 +1393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gross-margin-markup-calculator",
   },
   {
+    category: "geo",
+    name: "GTFS 뷰어",
+    slug: "gtfs-viewer",
+  },
+  {
     category: "music",
     name: "기타 코드 운지법 찾기",
     slug: "guitar-chord-finder",
@@ -1571,6 +1601,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "이미지 AVIF 변환기",
     slug: "image-to-avif-converter",
+  },
+  {
+    category: "image",
+    name: "이미지를 엑셀로 변환",
+    slug: "image-to-excel-converter",
   },
   {
     category: "image",
@@ -2518,6 +2553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "PDF 분할 인쇄",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "PDF를 CBZ로 변환",
     slug: "pdf-to-cbz-converter",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "플레이스홀더 이미지 생성기",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "image",
+    name: "그래프 데이터 추출",
+    slug: "plot-digitizer",
   },
   {
     category: "3d-cad",
@@ -2691,6 +2736,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "PDF 암호 설정",
     slug: "protect-pdf",
+  },
+  {
+    category: "image",
+    name: "PSD 뷰어",
+    slug: "psd-viewer",
+  },
+  {
+    category: "document",
+    name: "Outlook PST를 MBOX로 변환",
+    slug: "pst-to-mbox-converter",
   },
   {
     category: "document",
@@ -3293,6 +3348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-zone-converter",
   },
   {
+    category: "video",
+    name: "SMPTE 타임코드 계산기",
+    slug: "timecode-calculator",
+  },
+  {
     category: "time",
     name: "타이머",
     slug: "timer",
@@ -3623,6 +3683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wedding-seating-chart-maker",
   },
   {
+    category: "document",
+    name: "WhatsApp 대화 뷰어",
+    slug: "whatsapp-chat-viewer",
+  },
+  {
     category: "crypto",
     name: "Whirlpool 해시 텍스트 또는 파일",
     slug: "whirlpool-hash-text-or-file",
@@ -3631,6 +3696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "WKT ↔ GeoJSON 변환기",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "Word 문서 정리",
+    slug: "word-document-cleaner",
   },
   {
     category: "document",

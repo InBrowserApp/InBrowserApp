@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "APNG Sıkıştırma ve LINE Çıkartma Kontrolü",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "APNG Oluşturucu",
     slug: "apng-maker",
   },
@@ -431,6 +436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Tarayıcı Medya Kodeği Testi",
     slug: "browser-media-codec-test",
+  },
+  {
+    category: "image",
+    name: "Toplu Barkod ve QR Kod Etiketi Oluşturucu",
+    slug: "bulk-barcode-label-generator",
   },
   {
     category: "time",
@@ -768,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV’den OFX’e Dönüştürücü",
+    slug: "csv-to-ofx-converter",
+  },
+  {
     category: "developer",
     name: "CSV’den Parquet’e Dönüştürücü",
     slug: "csv-to-parquet-converter",
@@ -796,6 +811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Mevcut Ağ Saati",
     slug: "current-network-time",
+  },
+  {
+    category: "3d-cad",
+    name: "Levha Kesim Optimizasyonu",
+    slug: "cut-list-optimizer",
   },
   {
     category: "web",
@@ -1066,6 +1086,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "AB KDV Numarası Doğrulayıcı",
     slug: "eu-vat-number-validator",
+  },
+  {
+    category: "spreadsheet",
+    name: "Excel’den OFX’e Dönüştürücü",
+    slug: "excel-to-ofx-converter",
   },
   {
     category: "image",
@@ -1368,6 +1393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gross-margin-markup-calculator",
   },
   {
+    category: "geo",
+    name: "GTFS Görüntüleyici",
+    slug: "gtfs-viewer",
+  },
+  {
     category: "music",
     name: "Gitar Akorları ve Basışları",
     slug: "guitar-chord-finder",
@@ -1571,6 +1601,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Görselden AVIF'ye Dönüştürücü",
     slug: "image-to-avif-converter",
+  },
+  {
+    category: "image",
+    name: "Görseli Excel’e dönüştür",
+    slug: "image-to-excel-converter",
   },
   {
     category: "image",
@@ -2518,6 +2553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "PDF'yi Birden Fazla Yaprağa Yazdırma",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "PDF’den CBZ’ye Dönüştürücü",
     slug: "pdf-to-cbz-converter",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Yer Tutucu Görüntü Oluşturucu",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "image",
+    name: "Grafikten Veri Çıkarma",
+    slug: "plot-digitizer",
   },
   {
     category: "3d-cad",
@@ -2691,6 +2736,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "PDF’yi Parolayla Koru",
     slug: "protect-pdf",
+  },
+  {
+    category: "image",
+    name: "PSD Görüntüleyici",
+    slug: "psd-viewer",
+  },
+  {
+    category: "document",
+    name: "Outlook PST’den MBOX’a Dönüştürücü",
+    slug: "pst-to-mbox-converter",
   },
   {
     category: "document",
@@ -3293,6 +3348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-zone-converter",
   },
   {
+    category: "video",
+    name: "SMPTE Zaman Kodu Hesaplayıcı",
+    slug: "timecode-calculator",
+  },
+  {
     category: "time",
     name: "Zamanlayıcı",
     slug: "timer",
@@ -3623,6 +3683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wedding-seating-chart-maker",
   },
   {
+    category: "document",
+    name: "WhatsApp Sohbet Görüntüleyicisi",
+    slug: "whatsapp-chat-viewer",
+  },
+  {
     category: "crypto",
     name: "Whirlpool Hash Metin veya Dosya",
     slug: "whirlpool-hash-text-or-file",
@@ -3631,6 +3696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "WKT ↔ GeoJSON Dönüştürücü",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "Word Belgesi Temizleyici",
+    slug: "word-document-cleaner",
   },
   {
     category: "document",

@@ -1,0 +1,4 @@
+{
+  "name": "Bulk Barcode & QR Code Label Maker",
+  "description": "Generate barcode and QR code labels in bulk from CSV. Map SKUs, asset IDs, or ticket numbers, preview Avery label sheets, and print or save as PDF."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Excel til OFX-konverterer",
+  "description": "Konverter kontoutskrifter i Excel (.xlsx eller .xls) til OFX. Velg regnearket, koble kolonnene og sjekk inn- og utbetalinger før du laster ned."
+}

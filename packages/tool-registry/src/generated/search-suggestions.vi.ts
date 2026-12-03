@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Nén APNG và kiểm tra sticker động LINE",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "Trình tạo APNG",
     slug: "apng-maker",
   },
@@ -431,6 +436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Kiểm tra codec đa phương tiện trên trình duyệt",
     slug: "browser-media-codec-test",
+  },
+  {
+    category: "image",
+    name: "Tạo nhãn mã vạch và mã QR hàng loạt",
+    slug: "bulk-barcode-label-generator",
   },
   {
     category: "time",
@@ -768,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Trình chuyển đổi CSV sang OFX",
+    slug: "csv-to-ofx-converter",
+  },
+  {
     category: "developer",
     name: "Trình chuyển đổi CSV sang Parquet",
     slug: "csv-to-parquet-converter",
@@ -796,6 +811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Thời Gian Mạng Hiện Tại",
     slug: "current-network-time",
+  },
+  {
+    category: "3d-cad",
+    name: "Tối ưu sơ đồ cắt ván",
+    slug: "cut-list-optimizer",
   },
   {
     category: "web",
@@ -1066,6 +1086,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "Trình xác thực mã số thuế VAT EU",
     slug: "eu-vat-number-validator",
+  },
+  {
+    category: "spreadsheet",
+    name: "Trình chuyển đổi Excel sang OFX",
+    slug: "excel-to-ofx-converter",
   },
   {
     category: "image",
@@ -1368,6 +1393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gross-margin-markup-calculator",
   },
   {
+    category: "geo",
+    name: "Trình xem GTFS",
+    slug: "gtfs-viewer",
+  },
+  {
     category: "music",
     name: "Tra cứu hợp âm guitar",
     slug: "guitar-chord-finder",
@@ -1571,6 +1601,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Bộ chuyển đổi ảnh sang AVIF",
     slug: "image-to-avif-converter",
+  },
+  {
+    category: "image",
+    name: "Chuyển ảnh sang Excel",
+    slug: "image-to-excel-converter",
   },
   {
     category: "image",
@@ -2518,6 +2553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "Chia PDF để in",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "Trình chuyển đổi PDF sang CBZ",
     slug: "pdf-to-cbz-converter",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Trình tạo ảnh giữ chỗ",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "image",
+    name: "Số hóa biểu đồ",
+    slug: "plot-digitizer",
   },
   {
     category: "3d-cad",
@@ -2691,6 +2736,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "Đặt mật khẩu cho PDF",
     slug: "protect-pdf",
+  },
+  {
+    category: "image",
+    name: "Trình xem PSD",
+    slug: "psd-viewer",
+  },
+  {
+    category: "document",
+    name: "Chuyển PST của Outlook sang MBOX",
+    slug: "pst-to-mbox-converter",
   },
   {
     category: "document",
@@ -3293,6 +3348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-zone-converter",
   },
   {
+    category: "video",
+    name: "Máy tính mã thời gian SMPTE",
+    slug: "timecode-calculator",
+  },
+  {
     category: "time",
     name: "Bộ hẹn giờ",
     slug: "timer",
@@ -3623,6 +3683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wedding-seating-chart-maker",
   },
   {
+    category: "document",
+    name: "Trình xem lịch sử chat WhatsApp",
+    slug: "whatsapp-chat-viewer",
+  },
+  {
     category: "crypto",
     name: "Hash Whirlpool văn bản hoặc tệp",
     slug: "whirlpool-hash-text-or-file",
@@ -3631,6 +3696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Trình chuyển đổi WKT ↔ GeoJSON",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "Công cụ dọn dẹp tài liệu Word",
+    slug: "word-document-cleaner",
   },
   {
     category: "document",

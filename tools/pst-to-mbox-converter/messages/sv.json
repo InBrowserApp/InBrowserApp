@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Välj PST-fil",
+  "changeFile": "Välj en annan PST-fil",
+  "dropHint": "eller släpp ett Outlook-arkiv här",
+  "privacy": "Din e-post stannar på din enhet.",
+  "indexing": "Läser in Outlook-mappar…",
+  "invalid": "Det gick inte att läsa PST-filen. Välj en Outlook-datafil (.pst) eller exportera en ny kopia från Outlook.",
+  "empty": "PST-filen innehåller inga e-postmappar med meddelanden att exportera.",
+  "folder": "E-postmapp",
+  "folderHint": "Exporterar den valda mappen. Välj varje undermapp för sig.",
+  "count": "Meddelanden: {count}",
+  "export": "Exportera till MBOX",
+  "exporting": "Skapar MBOX-fil…",
+  "ready": "MBOX-filen är klar",
+  "download": "Ladda ner MBOX",
+  "failed": "Det gick inte att exportera mappen. Försök igen eller välj en annan mapp.",
+  "partial": "Allt innehåll kunde inte tas med. Jämför MBOX-filen med Outlook-arkivet innan du raderar originalet."
+}

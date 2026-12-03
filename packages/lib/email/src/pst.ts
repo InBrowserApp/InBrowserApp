@@ -83,7 +83,7 @@ function messageRecipients(message: PSTMessage) {
   }
 }
 
-type PstSummary = MailSummary & Pick<Email, "cc" | "bcc">
+type PstSummary = MailSummary & Pick<Email, "cc" | "bcc"> & { folder: number }
 
 function messageSummary(message: PSTMessage, folder: number): PstSummary {
   const date = message.clientSubmitTime || message.messageDeliveryTime
@@ -105,7 +105,12 @@ function isMail(message: PSTMessage) {
   )
 }
 
-function readAttachments(message: PSTMessage, html: string, notices: Notice[]) {
+function readAttachments(
+  message: PSTMessage,
+  html: string,
+  notices: Notice[],
+  forExport: boolean
+) {
   const attachments: Attachment[] = []
   const count = message.numberOfAttachments
   for (let i = 0; i < count; i++) {
@@ -121,7 +126,10 @@ function readAttachments(message: PSTMessage, html: string, notices: Notice[]) {
         })
         continue
       }
-      if (item.attachMethod !== byteAttachment) continue
+      if (item.attachMethod !== byteAttachment) {
+        if (forExport) throw new Error("unsupported")
+        continue
+      }
       const stream = item.fileInputStream
       if (!stream) throw new Error("invalid")
       const size = stream.length.toNumber()
@@ -135,7 +143,7 @@ function readAttachments(message: PSTMessage, html: string, notices: Notice[]) {
         bytes,
         size,
         kind: referencedImage(html, cid) ? "inline" : "attachment",
-        ...(cid && rasterImage.test(type) ? { cid } : {}),
+        ...(cid && (forExport || rasterImage.test(type)) ? { cid } : {}),
       })
     } catch {
       if (!notices.includes("attachmentError")) notices.push("attachmentError")
@@ -157,7 +165,8 @@ export async function openPst(source: Source) {
     summary: PstSummary
     handle: PSTMessage["descriptorNodeId"]
   }[] = []
-  const folders: string[] = []
+  const folderDetails: { label: string; name: string; incomplete: boolean }[] =
+    []
   const root = pst.getRootFolder()
   const pending: { folder: PSTFolder; parent: string }[] = [
     { folder: root, parent: "" },
@@ -171,13 +180,15 @@ export async function openPst(source: Source) {
     const key = folder.descriptorNodeId.toString()
     if (seen.has(key)) continue
     seen.add(key)
-    const folderIndex = folders.length
+    const folderIndex = folderDetails.length
     const start = indexed.length
+    let itemCount = 0
     for (
       let next: unknown = folder.getNextChild();
       next;
       next = folder.getNextChild()
     ) {
+      itemCount++
       if (!(next instanceof PSTMessage) || !isMail(next)) continue
       indexed.push({
         summary: messageSummary(next, folderIndex),
@@ -188,31 +199,63 @@ export async function openPst(source: Source) {
     if (
       indexed.length > start ||
       /^IPF\.Note(?:\.|$)/i.test(folder.containerClass)
-    )
-      folders.push(parent && name ? `${name} — ${parent}` : name || parent)
+    ) {
+      folderDetails.push({
+        label: parent && name ? `${name} — ${parent}` : name || parent,
+        name,
+        // The parser can skip an unreadable entry before returning the next item.
+        incomplete: itemCount < folder.contentCount,
+      })
+    }
     const path = [parent, name].filter(Boolean).join(" / ")
     for (const child of folder.getSubFolders().reverse()) {
       pending.push({ folder: child, parent: folder === root ? "" : path })
     }
   }
   indexed.sort((a, b) => b.summary.date.localeCompare(a.summary.date))
+  function load(id: number) {
+    const { summary, handle } = indexed[id]!
+    const message = PSTUtil.detectAndLoadPSTObject(pst, handle) as PSTMessage
+    return { summary, message }
+  }
+
+  function readMail(
+    message: PSTMessage,
+    summary: PstSummary,
+    forExport: boolean
+  ): Email {
+    const html = message.bodyHTML
+    const text = message.body
+    const notices: Notice[] = []
+    if (!html && !text && message.bodyRTF) notices.push("rtfOnly")
+    return {
+      ...summary,
+      format: "PST",
+      html,
+      text,
+      attachments: readAttachments(message, html, notices, forExport),
+      notices,
+    }
+  }
+
   return {
-    folders,
+    folders: folderDetails.map(({ label }) => label),
+    folderDetails,
     messages: indexed.map(({ summary }) => summary),
-    read(id: number): Email {
-      const { summary, handle } = indexed[id]!
-      const message = PSTUtil.detectAndLoadPSTObject(pst, handle) as PSTMessage
-      const html = message.bodyHTML
-      const text = message.body
-      const notices: Notice[] = []
-      if (!html && !text && message.bodyRTF) notices.push("rtfOnly")
+    read(id: number) {
+      const { message, summary } = load(id)
+      return readMail(message, summary, false)
+    },
+    readForExport(id: number) {
+      const { message, summary } = load(id)
+      const email = readMail(message, summary, true)
+      if (/^IPM\.Note\.SMIME/i.test(message.messageClass))
+        email.notices.push("signed")
       return {
-        ...summary,
-        format: "PST",
-        html,
-        text,
-        attachments: readAttachments(message, html, notices),
-        notices,
+        email,
+        headers: message.transportMessageHeaders,
+        messageId: message.internetMessageId,
+        inReplyTo: message.inReplyToId,
       }
     },
   }

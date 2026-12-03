@@ -1,0 +1,4 @@
+{
+  "name": "Word-Dokumente bereinigen",
+  "description": "Entferne Metadaten, Autorendaten, Kommentare und nachverfolgte Änderungen aus Word-Dokumenten im DOCX-Format. Prüfe die Datei im Browser und lade eine bereinigte Kopie herunter."
+}

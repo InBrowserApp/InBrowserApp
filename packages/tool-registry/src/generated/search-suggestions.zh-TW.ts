@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "APNG 壓縮與 LINE 動態貼圖檢查",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "APNG 製作器",
     slug: "apng-maker",
   },
@@ -431,6 +436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "瀏覽器媒體編解碼器支援檢測",
     slug: "browser-media-codec-test",
+  },
+  {
+    category: "image",
+    name: "條碼與 QR Code 標籤批次產生器",
+    slug: "bulk-barcode-label-generator",
   },
   {
     category: "time",
@@ -768,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV 轉 OFX 轉換器",
+    slug: "csv-to-ofx-converter",
+  },
+  {
     category: "developer",
     name: "CSV 轉 Parquet",
     slug: "csv-to-parquet-converter",
@@ -796,6 +811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "目前網路時間",
     slug: "current-network-time",
+  },
+  {
+    category: "3d-cad",
+    name: "板材裁切最佳化",
+    slug: "cut-list-optimizer",
   },
   {
     category: "web",
@@ -1066,6 +1086,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "歐盟 VAT 號碼驗證器",
     slug: "eu-vat-number-validator",
+  },
+  {
+    category: "spreadsheet",
+    name: "Excel 轉 OFX 轉換器",
+    slug: "excel-to-ofx-converter",
   },
   {
     category: "image",
@@ -1368,6 +1393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gross-margin-markup-calculator",
   },
   {
+    category: "geo",
+    name: "GTFS 檢視器",
+    slug: "gtfs-viewer",
+  },
+  {
     category: "music",
     name: "吉他和弦指法查詢",
     slug: "guitar-chord-finder",
@@ -1571,6 +1601,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "圖片轉 AVIF 轉換器",
     slug: "image-to-avif-converter",
+  },
+  {
+    category: "image",
+    name: "圖片轉 Excel",
+    slug: "image-to-excel-converter",
   },
   {
     category: "image",
@@ -2518,6 +2553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "PDF 拼接列印",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "PDF 轉 CBZ",
     slug: "pdf-to-cbz-converter",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "佔位圖產生器",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "image",
+    name: "圖表資料擷取",
+    slug: "plot-digitizer",
   },
   {
     category: "3d-cad",
@@ -2691,6 +2736,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "為 PDF 設定密碼",
     slug: "protect-pdf",
+  },
+  {
+    category: "image",
+    name: "PSD 檢視器",
+    slug: "psd-viewer",
+  },
+  {
+    category: "document",
+    name: "Outlook PST 轉 MBOX 轉換器",
+    slug: "pst-to-mbox-converter",
   },
   {
     category: "document",
@@ -3293,6 +3348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-zone-converter",
   },
   {
+    category: "video",
+    name: "SMPTE 時間碼計算機",
+    slug: "timecode-calculator",
+  },
+  {
     category: "time",
     name: "倒數計時器",
     slug: "timer",
@@ -3623,6 +3683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wedding-seating-chart-maker",
   },
   {
+    category: "document",
+    name: "WhatsApp 對話記錄檢視器",
+    slug: "whatsapp-chat-viewer",
+  },
+  {
     category: "crypto",
     name: "Whirlpool 雜湊文字或檔案",
     slug: "whirlpool-hash-text-or-file",
@@ -3631,6 +3696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "WKT ↔ GeoJSON 轉換器",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "Word 文件清理",
+    slug: "word-document-cleaner",
   },
   {
     category: "document",

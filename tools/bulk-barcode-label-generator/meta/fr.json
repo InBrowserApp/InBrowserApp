@@ -1,0 +1,4 @@
+{
+  "name": "Création d’étiquettes code-barres et QR par lot",
+  "description": "Créez des étiquettes avec codes-barres ou codes QR à partir d’un CSV. Associez les références SKU, les numéros d’inventaire ou de billet, prévisualisez les planches Avery, puis imprimez-les ou enregistrez-les en PDF."
+}

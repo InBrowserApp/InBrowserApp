@@ -1,0 +1,4 @@
+{
+  "name": "Excel 转 OFX 转换器",
+  "description": "将 Excel 银行流水（.xlsx 或 .xls）转换为 OFX。选择工作表，匹配交易列，并在下载前检查收入和支出。"
+}

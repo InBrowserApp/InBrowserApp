@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Compressor de APNG e verificador de figurinhas do LINE",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "Criador de APNG",
     slug: "apng-maker",
   },
@@ -431,6 +436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Teste de codecs do navegador",
     slug: "browser-media-codec-test",
+  },
+  {
+    category: "image",
+    name: "Etiquetas com códigos de barras e QR em lote",
+    slug: "bulk-barcode-label-generator",
   },
   {
     category: "time",
@@ -768,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Conversor de CSV para OFX",
+    slug: "csv-to-ofx-converter",
+  },
+  {
     category: "developer",
     name: "Conversor de CSV para Parquet",
     slug: "csv-to-parquet-converter",
@@ -796,6 +811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Hora de Rede Atual",
     slug: "current-network-time",
+  },
+  {
+    category: "3d-cad",
+    name: "Otimizador de corte de chapas",
+    slug: "cut-list-optimizer",
   },
   {
     category: "web",
@@ -1066,6 +1086,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "Validador de Número de IVA da UE",
     slug: "eu-vat-number-validator",
+  },
+  {
+    category: "spreadsheet",
+    name: "Conversor de Excel para OFX",
+    slug: "excel-to-ofx-converter",
   },
   {
     category: "image",
@@ -1368,6 +1393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gross-margin-markup-calculator",
   },
   {
+    category: "geo",
+    name: "Visualizador GTFS",
+    slug: "gtfs-viewer",
+  },
+  {
     category: "music",
     name: "Dicionário de acordes de violão e guitarra",
     slug: "guitar-chord-finder",
@@ -1571,6 +1601,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Conversor de Imagens para AVIF",
     slug: "image-to-avif-converter",
+  },
+  {
+    category: "image",
+    name: "Converter imagem em Excel",
+    slug: "image-to-excel-converter",
   },
   {
     category: "image",
@@ -2518,6 +2553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "Imprimir PDF em várias folhas",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "Conversor de PDF para CBZ",
     slug: "pdf-to-cbz-converter",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Gerador de Imagens Placeholder",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "image",
+    name: "Digitalizador de gráficos",
+    slug: "plot-digitizer",
   },
   {
     category: "3d-cad",
@@ -2691,6 +2736,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "Proteger PDF com senha",
     slug: "protect-pdf",
+  },
+  {
+    category: "image",
+    name: "Visualizador de PSD",
+    slug: "psd-viewer",
+  },
+  {
+    category: "document",
+    name: "Conversor de PST do Outlook para MBOX",
+    slug: "pst-to-mbox-converter",
   },
   {
     category: "document",
@@ -3293,6 +3348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-zone-converter",
   },
   {
+    category: "video",
+    name: "Calculadora de código de tempo SMPTE",
+    slug: "timecode-calculator",
+  },
+  {
     category: "time",
     name: "Temporizador",
     slug: "timer",
@@ -3623,6 +3683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wedding-seating-chart-maker",
   },
   {
+    category: "document",
+    name: "Visualizador de conversas do WhatsApp",
+    slug: "whatsapp-chat-viewer",
+  },
+  {
     category: "crypto",
     name: "Hash Whirlpool de Texto ou Arquivo",
     slug: "whirlpool-hash-text-or-file",
@@ -3631,6 +3696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Conversor WKT ↔ GeoJSON",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "Limpar documentos do Word",
+    slug: "word-document-cleaner",
   },
   {
     category: "document",

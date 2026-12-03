@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator kodu czasowego SMPTE",
+  "description": "Przeliczaj klatki na kod czasowy SMPTE i odwrotnie podczas montażu wideo. Obsługuje 29,97 i 59,94 kl./s w trybach drop-frame (DF) i non-drop-frame (NDF)."
+}

@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Choose PST file",
+  "changeFile": "Choose another PST file",
+  "dropHint": "or drop an Outlook archive here",
+  "privacy": "Your mail stays on your device.",
+  "indexing": "Reading Outlook folders…",
+  "invalid": "Could not read this PST file. Choose an Outlook Data File (.pst) or export a fresh copy from Outlook.",
+  "empty": "This PST has no mail folders with messages to export.",
+  "folder": "Mail folder",
+  "folderHint": "Exports the selected folder. Choose each subfolder separately.",
+  "count": "Messages: {count}",
+  "export": "Export to MBOX",
+  "exporting": "Creating MBOX…",
+  "ready": "MBOX ready",
+  "download": "Download MBOX",
+  "failed": "Could not export this folder. Try again or choose another folder.",
+  "partial": "Some content could not be included. Check the MBOX against your Outlook archive before deleting the original."
+}

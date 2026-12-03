@@ -1,0 +1,4 @@
+{
+  "name": "SMPTE-tidskodskalkylator",
+  "description": "Räkna om bildrutor till SMPTE-tidskod och tillbaka vid videoredigering. Stöd för drop-frame och non-drop-frame vid 29,97 och 59,94 bilder/s."
+}

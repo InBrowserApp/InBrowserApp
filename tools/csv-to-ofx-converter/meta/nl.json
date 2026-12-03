@@ -1,0 +1,4 @@
+{
+  "name": "CSV-naar-OFX-converter",
+  "description": "Converteer een bankafschrift in CSV-formaat naar OFX voor je boekhoudsoftware. Koppel de kolommen, controleer bij- en afschrijvingen en download het OFX-bestand in je browser."
+}

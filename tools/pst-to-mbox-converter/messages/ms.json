@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Pilih fail PST",
+  "changeFile": "Pilih fail PST lain",
+  "dropHint": "atau seret dan lepaskan arkib Outlook di sini",
+  "privacy": "E-mel kekal pada peranti anda.",
+  "indexing": "Membaca folder Outlook…",
+  "invalid": "Fail PST ini tidak dapat dibaca. Pilih Fail Data Outlook (.pst) atau eksport salinan baharu daripada Outlook.",
+  "empty": "Fail PST ini tiada folder yang mengandungi e-mel untuk dieksport.",
+  "folder": "Folder e-mel",
+  "folderHint": "Folder yang dipilih akan dieksport. Pilih setiap subfolder secara berasingan.",
+  "count": "Bilangan mesej: {count}",
+  "export": "Eksport ke MBOX",
+  "exporting": "Mencipta MBOX…",
+  "ready": "MBOX sedia",
+  "download": "Muat turun MBOX",
+  "failed": "Folder ini tidak dapat dieksport. Cuba lagi atau pilih folder lain.",
+  "partial": "Sesetengah kandungan tidak dapat disertakan. Bandingkan MBOX dengan arkib Outlook sebelum memadamkan fail asal."
+}

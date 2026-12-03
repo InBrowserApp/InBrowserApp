@@ -10,10 +10,7 @@
   "dependencies": {
     "@workspace/email": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
-    "@workspace/ui": "workspace:*",
-    "mimetext": "catalog:",
-    "postal-mime": "catalog:",
-    "js-base64": "catalog:"
+    "@workspace/ui": "workspace:*"
   },
   "peerDependencies": {
     "astro": "catalog:",
@@ -22,6 +19,7 @@
   },
   "devDependencies": {
     "@testing-library/react": "catalog:",
+    "postal-mime": "catalog:",
     "vitest": "catalog:"
   }
 }

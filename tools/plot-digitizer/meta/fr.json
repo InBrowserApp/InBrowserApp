@@ -1,0 +1,4 @@
+{
+  "name": "Numérisation de graphiques",
+  "description": "Extrayez les données d’un graphique à partir de son image. Étalonnez les axes linéaires ou logarithmiques, relevez les points d’une courbe ou d’un nuage de points et téléchargez les coordonnées en CSV."
+}

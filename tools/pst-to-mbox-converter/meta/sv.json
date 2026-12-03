@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera Outlook-PST till MBOX",
+  "description": "Konvertera en e-postmapp i taget från en Outlook-PST till MBOX. Exportera lokalt för Thunderbird eller Apple Mail med sparade meddelandedatum och bilagor."
+}

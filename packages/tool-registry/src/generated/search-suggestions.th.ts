@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "บีบอัด APNG และตรวจสเปกสติกเกอร์ LINE",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "เครื่องมือสร้าง APNG",
     slug: "apng-maker",
   },
@@ -431,6 +436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "ทดสอบการรองรับโคเดกในเบราว์เซอร์",
     slug: "browser-media-codec-test",
+  },
+  {
+    category: "image",
+    name: "สร้างฉลากบาร์โค้ดและ QR Code แบบกลุ่ม",
+    slug: "bulk-barcode-label-generator",
   },
   {
     category: "time",
@@ -768,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "spreadsheet",
+    name: "โปรแกรมแปลง CSV เป็น OFX",
+    slug: "csv-to-ofx-converter",
+  },
+  {
     category: "developer",
     name: "โปรแกรมแปลง CSV เป็น Parquet",
     slug: "csv-to-parquet-converter",
@@ -796,6 +811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "เวลาเครือข่ายปัจจุบัน",
     slug: "current-network-time",
+  },
+  {
+    category: "3d-cad",
+    name: "เครื่องมือจัดผังตัดแผ่นไม้",
+    slug: "cut-list-optimizer",
   },
   {
     category: "web",
@@ -1066,6 +1086,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "ตัวตรวจสอบหมายเลข VAT ของสหภาพยุโรป",
     slug: "eu-vat-number-validator",
+  },
+  {
+    category: "spreadsheet",
+    name: "โปรแกรมแปลง Excel เป็น OFX",
+    slug: "excel-to-ofx-converter",
   },
   {
     category: "image",
@@ -1368,6 +1393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gross-margin-markup-calculator",
   },
   {
+    category: "geo",
+    name: "โปรแกรมดู GTFS",
+    slug: "gtfs-viewer",
+  },
+  {
     category: "music",
     name: "ค้นหาคอร์ดกีตาร์",
     slug: "guitar-chord-finder",
@@ -1571,6 +1601,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "ตัวแปลงรูปภาพเป็น AVIF",
     slug: "image-to-avif-converter",
+  },
+  {
+    category: "image",
+    name: "แปลงรูปภาพเป็น Excel",
+    slug: "image-to-excel-converter",
   },
   {
     category: "image",
@@ -2518,6 +2553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "แบ่ง PDF สำหรับพิมพ์",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "โปรแกรมแปลง PDF เป็น CBZ",
     slug: "pdf-to-cbz-converter",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "ตัวสร้างภาพตัวยึดตำแหน่ง",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "image",
+    name: "แปลงกราฟเป็นข้อมูล",
+    slug: "plot-digitizer",
   },
   {
     category: "3d-cad",
@@ -2691,6 +2736,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "ตั้งรหัสผ่านให้ PDF",
     slug: "protect-pdf",
+  },
+  {
+    category: "image",
+    name: "โปรแกรมดูไฟล์ PSD",
+    slug: "psd-viewer",
+  },
+  {
+    category: "document",
+    name: "แปลง PST ของ Outlook เป็น MBOX",
+    slug: "pst-to-mbox-converter",
   },
   {
     category: "document",
@@ -3293,6 +3348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-zone-converter",
   },
   {
+    category: "video",
+    name: "เครื่องคำนวณไทม์โค้ด SMPTE",
+    slug: "timecode-calculator",
+  },
+  {
     category: "time",
     name: "ตัวตั้งเวลา",
     slug: "timer",
@@ -3623,6 +3683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wedding-seating-chart-maker",
   },
   {
+    category: "document",
+    name: "โปรแกรมดูประวัติแชท WhatsApp",
+    slug: "whatsapp-chat-viewer",
+  },
+  {
     category: "crypto",
     name: "แฮช Whirlpool ข้อความหรือไฟล์",
     slug: "whirlpool-hash-text-or-file",
@@ -3631,6 +3696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "เครื่องมือแปลง WKT ↔ GeoJSON",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "เครื่องมือล้างข้อมูลในเอกสาร Word",
+    slug: "word-document-cleaner",
   },
   {
     category: "document",

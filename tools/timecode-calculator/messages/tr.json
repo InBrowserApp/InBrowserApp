@@ -1,0 +1,19 @@
+{
+  "framesToTimecode": "Kareden zaman koduna",
+  "timecodeToFrames": "Zaman kodundan kareye",
+  "frameRate": "Kare hızı",
+  "dropFrame": "Atlamalı",
+  "nonDropFrame": "Atlamasız",
+  "frameCount": "Kare sayısı",
+  "timecode": "SMPTE zaman kodu",
+  "framesHint": "İlk karenin numarası 0'dır.",
+  "timecodeHint": "{format} biçiminde veya sekiz rakam olarak girin.",
+  "example": "Örneği dene",
+  "invalidFrames": "0 ile {max} arasında tam sayı olarak bir kare sayısı girin.",
+  "invalidTimecode": "{format} biçimini kullanın. Saat 00–23, dakika ve saniye 00–59, kare 00–{max} aralığında olmalıdır.",
+  "wrongSeparator": "Seçili moda uygun ayırıcıyı kullanın. Biçim: {format}.",
+  "skippedTimecode": "Atlamalı sayımda bu numara atlanır. Sonraki geçerli zaman kodu {next}.",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalama başarısız oldu. Sonucu seçip elle kopyalayın."
+}

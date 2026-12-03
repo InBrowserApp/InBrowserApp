@@ -1,0 +1,21 @@
+{
+  "chooseFile": "PSD aç",
+  "changeFile": "Başka bir PSD aç",
+  "dropHint": "Veya bir Photoshop dosyasını buraya bırakın",
+  "reading": "PSD açılıyor…",
+  "invalid": "Bu dosya PSD olarak açılamadı. Bir Photoshop .psd dosyası seçin veya düzenleyicinizden yeni bir kopya kaydedin.",
+  "layers": "Katmanlar",
+  "design": "Tasarımın tamamı",
+  "untitled": "Adsız katman",
+  "hidden": "Gizli",
+  "noPixels": "Dışa aktarılabilir piksel yok",
+  "noLayers": "Bu PSD’de ayrı katman yok.",
+  "noComposite": "Bu PSD’de tasarımın tamamına ait okunabilir bir önizleme yok.",
+  "previewing": "Önizleme yükleniyor…",
+  "previewFailed": "Bu önizleme yüklenemedi. Başka bir katman açabilirsiniz.",
+  "downloadPng": "PNG indir",
+  "downloadLayer": "{name} katmanını PNG olarak indir",
+  "downloadZip": "Katmanları ZIP olarak indir",
+  "exporting": "İndirme hazırlanıyor…",
+  "exportFailed": "İndirilecek dosya oluşturulamadı. Yeniden deneyin veya tek bir katmanı dışa aktarın."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Kode Waktu SMPTE",
+  "description": "Konversi jumlah bingkai ke kode waktu SMPTE dan sebaliknya untuk penyuntingan video. Mendukung mode drop-frame dan non-drop-frame pada 29.97 dan 59.94 fps."
+}

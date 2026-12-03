@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Word 문서 선택",
+  "changeFile": "파일 변경",
+  "dropHint": "또는 여기에 파일 놓기",
+  "privacy": "파일은 이 기기에 그대로 유지됩니다.",
+  "inspecting": "문서를 검사하는 중…",
+  "invalidFile": "파일을 읽을 수 없습니다. .docx 문서를 선택하거나 Word에서 잠금이 해제된 사본을 저장하세요.",
+  "inspection": "검사 결과",
+  "comments": "메모",
+  "revisions": "변경 내용",
+  "properties": "문서 속성",
+  "acceptChanges": "모든 변경 내용을 적용하여 최종 텍스트를 유지합니다.",
+  "propertyExamples": "작성자, 마지막 편집자 및 사용자 지정 속성이 포함됩니다.",
+  "found": "발견됨",
+  "notFound": "발견되지 않음",
+  "cleanCopy": "정리된 사본 다운로드",
+  "copy": "사본 다운로드",
+  "preparing": "사본을 준비하는 중…",
+  "downloadReady": "사본이 준비되었습니다.",
+  "exportError": "사본을 준비할 수 없습니다. 다시 다운로드해 보세요."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Penukar Excel ke OFX",
+  "description": "Tukar penyata bank Excel (.xlsx atau .xls) kepada OFX. Pilih lembaran kerja, padankan lajur transaksi dan semak wang masuk dan keluar sebelum memuat turun."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Trình chuyển đổi Excel sang OFX",
+  "description": "Chuyển sao kê ngân hàng từ Excel (.xlsx hoặc .xls) sang OFX. Chọn trang tính, ghép các cột giao dịch và kiểm tra tiền vào, tiền ra trước khi tải xuống."
+}

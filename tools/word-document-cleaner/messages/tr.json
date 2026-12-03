@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Word belgesi seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "veya buraya bırakın",
+  "privacy": "Dosyanız bu cihazda kalır.",
+  "inspecting": "Belgeniz inceleniyor…",
+  "invalidFile": "Dosya okunamadı. Bir .docx belgesi seçin veya Word’de belgenin kilitsiz bir kopyasını kaydedin.",
+  "inspection": "İnceleme sonuçları",
+  "comments": "Açıklamalar",
+  "revisions": "İzlenen değişiklikler",
+  "properties": "Belge özellikleri",
+  "acceptChanges": "Son metni korumak için tüm değişiklikler kabul edilir.",
+  "propertyExamples": "Yazar, son düzenleyen ve özel özellikler bu kapsamdadır.",
+  "found": "Bulundu",
+  "notFound": "Bulunamadı",
+  "cleanCopy": "Temiz kopyayı indir",
+  "copy": "Kopyayı indir",
+  "preparing": "Kopya hazırlanıyor…",
+  "downloadReady": "Kopyanız hazır.",
+  "exportError": "Kopya hazırlanamadı. İndirmeyi yeniden deneyin."
+}

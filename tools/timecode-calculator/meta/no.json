@@ -1,0 +1,4 @@
+{
+  "name": "SMPTE-tidskodekalkulator",
+  "description": "Regn om bilderuter til SMPTE-tidskode og tilbake ved videoredigering. Støtter drop-frame og non-drop-frame ved 29,97 og 59,94 bilder/s."
+}

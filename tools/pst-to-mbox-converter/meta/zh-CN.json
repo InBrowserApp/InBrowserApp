@@ -1,0 +1,4 @@
+{
+  "name": "Outlook PST 转 MBOX 转换器",
+  "description": "每次将一个 Outlook PST 邮件文件夹转换为 MBOX，保留已保存的邮件日期和附件。在本地导出后可用于 Thunderbird 或 Apple Mail。"
+}

@@ -139,6 +139,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "APNG圧縮・LINEアニメーションスタンプの規格チェック",
+    slug: "apng-compressor",
+  },
+  {
+    category: "image",
     name: "APNG 作成ツール",
     slug: "apng-maker",
   },
@@ -431,6 +436,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "ブラウザーのメディアコーデック対応チェック",
     slug: "browser-media-codec-test",
+  },
+  {
+    category: "image",
+    name: "バーコード・QRコードラベル一括作成",
+    slug: "bulk-barcode-label-generator",
   },
   {
     category: "time",
@@ -768,6 +778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSVからOFXへの変換ツール",
+    slug: "csv-to-ofx-converter",
+  },
+  {
     category: "developer",
     name: "CSV から Parquet への変換ツール",
     slug: "csv-to-parquet-converter",
@@ -796,6 +811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "現在のネットワーク時刻",
     slug: "current-network-time",
+  },
+  {
+    category: "3d-cad",
+    name: "板取り最適化ツール",
+    slug: "cut-list-optimizer",
   },
   {
     category: "web",
@@ -1066,6 +1086,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "EU VAT番号バリデーター",
     slug: "eu-vat-number-validator",
+  },
+  {
+    category: "spreadsheet",
+    name: "ExcelからOFXへの変換ツール",
+    slug: "excel-to-ofx-converter",
   },
   {
     category: "image",
@@ -1368,6 +1393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gross-margin-markup-calculator",
   },
   {
+    category: "geo",
+    name: "GTFS 時刻表・路線図ビューアー",
+    slug: "gtfs-viewer",
+  },
+  {
     category: "music",
     name: "ギターコード検索",
     slug: "guitar-chord-finder",
@@ -1571,6 +1601,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "画像から AVIF へのコンバーター",
     slug: "image-to-avif-converter",
+  },
+  {
+    category: "image",
+    name: "画像をExcelに変換",
+    slug: "image-to-excel-converter",
   },
   {
     category: "image",
@@ -2518,6 +2553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pdf-text-extractor",
   },
   {
+    category: "pdf",
+    name: "PDF分割印刷",
+    slug: "pdf-tiler",
+  },
+  {
     category: "ebook",
     name: "PDFをCBZに変換",
     slug: "pdf-to-cbz-converter",
@@ -2586,6 +2626,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "プレースホルダー画像ジェネレーター",
     slug: "placeholder-image-generator",
+  },
+  {
+    category: "image",
+    name: "グラフデータ抽出",
+    slug: "plot-digitizer",
   },
   {
     category: "3d-cad",
@@ -2691,6 +2736,16 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "PDFをパスワードで保護",
     slug: "protect-pdf",
+  },
+  {
+    category: "image",
+    name: "PSD ビューアー",
+    slug: "psd-viewer",
+  },
+  {
+    category: "document",
+    name: "Outlook PST から MBOX への変換ツール",
+    slug: "pst-to-mbox-converter",
   },
   {
     category: "document",
@@ -3293,6 +3348,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-zone-converter",
   },
   {
+    category: "video",
+    name: "SMPTEタイムコード計算機",
+    slug: "timecode-calculator",
+  },
+  {
     category: "time",
     name: "タイマー",
     slug: "timer",
@@ -3623,6 +3683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wedding-seating-chart-maker",
   },
   {
+    category: "document",
+    name: "WhatsAppチャット履歴ビューアー",
+    slug: "whatsapp-chat-viewer",
+  },
+  {
     category: "crypto",
     name: "Whirlpool ハッシュ テキストまたはファイル",
     slug: "whirlpool-hash-text-or-file",
@@ -3631,6 +3696,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "WKT ↔ GeoJSON 変換",
     slug: "wkt-geojson-converter",
+  },
+  {
+    category: "document",
+    name: "Word文書クリーナー",
+    slug: "word-document-cleaner",
   },
   {
     category: "document",

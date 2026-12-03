@@ -1,0 +1,19 @@
+{
+  "framesToTimecode": "Bingkai ke kode waktu",
+  "timecodeToFrames": "Kode waktu ke bingkai",
+  "frameRate": "Laju bingkai",
+  "dropFrame": "Drop-frame",
+  "nonDropFrame": "Non-drop-frame",
+  "frameCount": "Jumlah bingkai",
+  "timecode": "Kode waktu SMPTE",
+  "framesHint": "Bingkai pertama bernomor 0.",
+  "timecodeHint": "Masukkan {format} atau delapan digit.",
+  "example": "Coba contoh",
+  "invalidFrames": "Masukkan jumlah bingkai berupa bilangan bulat dari 0 hingga {max}.",
+  "invalidTimecode": "Gunakan {format} dengan jam 00–23, menit dan detik 00–59, serta bingkai 00–{max}.",
+  "wrongSeparator": "Gunakan pemisah yang sesuai dengan mode pilihan. Formatnya {format}.",
+  "skippedTimecode": "Penomoran drop-frame melewati nomor ini. Kode waktu berikutnya yang valid adalah {next}.",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin. Pilih dan salin hasil secara manual."
+}

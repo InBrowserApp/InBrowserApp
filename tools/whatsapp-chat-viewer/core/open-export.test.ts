@@ -1,0 +1,76 @@
+// @vitest-environment node
+
+import { createZip } from "@workspace/archive/write-zip"
+import { describe, expect, it } from "vitest"
+
+import { openExport } from "./open-export"
+
+const transcript = "2026-04-01, 08:00 - Alex: Hello!"
+const textFile = (text: string, name: string) => new File([text], name)
+
+async function zip(files: Record<string, string>, name = "export.zip") {
+  const archive = await createZip(
+    Object.entries(files).map(([path, text]) => ({
+      path,
+      file: textFile(text, path),
+    })),
+    0,
+    new AbortController().signal,
+    () => {}
+  )
+  return new File([archive], name, { type: archive.type })
+}
+
+describe("openExport", () => {
+  it("opens a text export and reports unrelated text", async () => {
+    await expect(
+      openExport(textFile(transcript, "Chat.txt"), "dayFirst")
+    ).resolves.toMatchObject({
+      messages: [{ text: "Hello!" }],
+    })
+    await expect(
+      openExport(textFile("a grocery list", "Chat.txt"), "dayFirst")
+    ).resolves.toBe("unrecognized")
+  })
+
+  it("prefers the nested iPhone transcript over unrelated text", async () => {
+    const file = await zip({
+      "other.txt": transcript.replace("Hello!", "wrong"),
+      "chat/_chat.txt": transcript,
+      "media.jpg": "",
+    })
+    await expect(openExport(file, "monthFirst")).resolves.toMatchObject({
+      messages: [{ text: "Hello!" }],
+    })
+  })
+
+  it("finds a recognizable Android transcript among other text files", async () => {
+    const file = await zip(
+      {
+        "__MACOSX/Chat.txt": transcript.replace("Hello!", "ignored"),
+        "._metadata.txt": transcript.replace("Hello!", "ignored"),
+        "aaa.txt": "not a transcript",
+        "WhatsApp Chat with Alex.TXT": transcript,
+      },
+      "export"
+    )
+    await expect(openExport(file, "monthFirst")).resolves.toMatchObject({
+      messages: [{ text: "Hello!" }],
+    })
+  })
+
+  it("distinguishes missing and unrecognized transcripts in ZIP files", async () => {
+    await expect(
+      openExport(await zip({ "image.jpg": "" }), "dayFirst")
+    ).resolves.toBe("noTranscript")
+    await expect(
+      openExport(await zip({ "_chat.txt": "unrelated" }), "dayFirst")
+    ).resolves.toBe("unrecognized")
+  })
+
+  it("rejects a broken ZIP so the viewer can offer a retry", async () => {
+    await expect(
+      openExport(textFile("broken ZIP", "chat.zip"), "dayFirst")
+    ).rejects.toThrow(/format/i)
+  })
+})

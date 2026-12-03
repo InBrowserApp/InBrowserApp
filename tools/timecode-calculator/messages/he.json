@@ -1,0 +1,19 @@
+{
+  "framesToTimecode": "מפריימים לקוד זמן",
+  "timecodeToFrames": "מקוד זמן לפריימים",
+  "frameRate": "קצב פריימים",
+  "dropFrame": "עם דילוג",
+  "nonDropFrame": "ללא דילוג",
+  "frameCount": "מספר פריימים",
+  "timecode": "קוד זמן SMPTE",
+  "framesHint": "הפריים הראשון הוא 0.",
+  "timecodeHint": "הזינו {format} או שמונה ספרות.",
+  "example": "נסו דוגמה",
+  "invalidFrames": "הזינו מספר שלם של פריימים בין 0 ל־{max}.",
+  "invalidTimecode": "השתמשו בפורמט {format}. שעות מ־00 עד 23, דקות ושניות מ־00 עד 59 ופריימים מ־00 עד {max}.",
+  "wrongSeparator": "השתמשו במפריד המתאים למצב שנבחר. הפורמט הוא {format}.",
+  "skippedTimecode": "בספירה עם דילוג מדלגים על הערך הזה. קוד הזמן התקין הבא הוא {next}.",
+  "copy": "העתקה",
+  "copied": "הועתק",
+  "copyFailed": "ההעתקה נכשלה. סמנו את התוצאה והעתיקו אותה ידנית."
+}

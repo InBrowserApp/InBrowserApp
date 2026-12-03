@@ -1,0 +1,4 @@
+{
+  "name": "Digitaliser diagrammer",
+  "description": "Hent ut data fra et bilde av et diagram. Kalibrer lineære eller logaritmiske akser, velg punkter i linje- eller spredningsdiagrammer, og last ned koordinatene som CSV."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Outlook PST to MBOX Converter",
+  "description": "Convert one Outlook PST mail folder at a time to MBOX, with saved message dates and attachments. Export locally for Thunderbird or Apple Mail."
+}

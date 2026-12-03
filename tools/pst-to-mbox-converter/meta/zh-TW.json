@@ -1,0 +1,4 @@
+{
+  "name": "Outlook PST 轉 MBOX 轉換器",
+  "description": "每次將一個 Outlook PST 郵件資料夾轉換為 MBOX，保留已儲存的郵件日期和附件。在本機匯出後可用於 Thunderbird 或 Apple Mail。"
+}

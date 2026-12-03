@@ -1,0 +1,4 @@
+{
+  "name": "Grafikten Veri Çıkarma",
+  "description": "Grafik görselinden veri çıkarın. Doğrusal veya logaritmik eksenleri kalibre edin, çizgi ya da dağılım grafiğinde noktaları seçin ve koordinatları CSV olarak indirin."
+}

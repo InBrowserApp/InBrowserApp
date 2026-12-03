@@ -1,0 +1,4 @@
+{
+  "name": "SMPTE Zaman Kodu Hesaplayıcı",
+  "description": "Video kurgusunda kareleri SMPTE zaman koduna, zaman kodunu kare sayısına dönüştürün. 29,97 ve 59,94 fps için atlamalı (DF) ve atlamasız (NDF) sayımı destekler."
+}

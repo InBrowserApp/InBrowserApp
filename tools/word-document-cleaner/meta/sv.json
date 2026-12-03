@@ -1,0 +1,4 @@
+{
+  "name": "Rensa Word-dokument",
+  "description": "Ta bort metadata, författaruppgifter, kommentarer och spårade ändringar från Word-filer (.docx). Granska dokumentet och ladda ned en rensad kopia i webbläsaren."
+}

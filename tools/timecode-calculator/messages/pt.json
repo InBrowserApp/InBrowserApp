@@ -1,0 +1,19 @@
+{
+  "framesToTimecode": "Quadros para código de tempo",
+  "timecodeToFrames": "Código de tempo para quadros",
+  "frameRate": "Taxa de quadros",
+  "dropFrame": "Drop-frame",
+  "nonDropFrame": "Non-drop-frame",
+  "frameCount": "Número de quadros",
+  "timecode": "Código de tempo SMPTE",
+  "framesHint": "O primeiro quadro é o 0.",
+  "timecodeHint": "Use {format} ou digite oito dígitos.",
+  "example": "Experimentar um exemplo",
+  "invalidFrames": "Insira um número inteiro de quadros entre 0 e {max}.",
+  "invalidTimecode": "Use {format} com horas de 00 a 23, minutos e segundos de 00 a 59 e quadros de 00 a {max}.",
+  "wrongSeparator": "Use o separador do modo selecionado. O formato é {format}.",
+  "skippedTimecode": "O modo drop-frame pula este número. O próximo código de tempo válido é {next}.",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "copyFailed": "Não foi possível copiar. Selecione o resultado e copie manualmente."
+}

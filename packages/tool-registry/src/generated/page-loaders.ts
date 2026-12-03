@@ -42,6 +42,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "apk-manifest-viewer": () => import("@tool/apk-manifest-viewer/page"),
   "apk-permission-comparison": () =>
     import("@tool/apk-permission-comparison/page"),
+  "apng-compressor": () => import("@tool/apng-compressor/page"),
   "apng-maker": () => import("@tool/apng-maker/page"),
   "apng-to-animated-webp-converter": () =>
     import("@tool/apng-to-animated-webp-converter/page"),
@@ -117,6 +118,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "bridge-hand-editor": () => import("@tool/bridge-hand-editor/page"),
   "browser-media-codec-test": () =>
     import("@tool/browser-media-codec-test/page"),
+  "bulk-barcode-label-generator": () =>
+    import("@tool/bulk-barcode-label-generator/page"),
   "business-days-calculator": () =>
     import("@tool/business-days-calculator/page"),
   "cad-measurement": () => import("@tool/cad-measurement/page"),
@@ -205,6 +208,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "csv-excel-to-sqlite": () => import("@tool/csv-excel-to-sqlite/page"),
   "csv-random-sampler": () => import("@tool/csv-random-sampler/page"),
   "csv-to-json-converter": () => import("@tool/csv-to-json-converter/page"),
+  "csv-to-ofx-converter": () => import("@tool/csv-to-ofx-converter/page"),
   "csv-to-parquet-converter": () =>
     import("@tool/csv-to-parquet-converter/page"),
   "csv-to-sql-insert-converter": () =>
@@ -213,6 +217,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "cuid2-generator": () => import("@tool/cuid2-generator/page"),
   "curl-converter": () => import("@tool/curl-converter/page"),
   "current-network-time": () => import("@tool/current-network-time/page"),
+  "cut-list-optimizer": () => import("@tool/cut-list-optimizer/page"),
   "data-uri-to-file-converter": () =>
     import("@tool/data-uri-to-file-converter/page"),
   "date-age-calculator": () => import("@tool/date-age-calculator/page"),
@@ -277,6 +282,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "equation-editor": () => import("@tool/equation-editor/page"),
   "er-diagram-editor": () => import("@tool/er-diagram-editor/page"),
   "eu-vat-number-validator": () => import("@tool/eu-vat-number-validator/page"),
+  "excel-to-ofx-converter": () => import("@tool/excel-to-ofx-converter/page"),
   "exif-viewer": () => import("@tool/exif-viewer/page"),
   "exposure-triangle-practice": () =>
     import("@tool/exposure-triangle-practice/page"),
@@ -350,6 +356,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "graphviz-dot-previewer": () => import("@tool/graphviz-dot-previewer/page"),
   "gross-margin-markup-calculator": () =>
     import("@tool/gross-margin-markup-calculator/page"),
+  "gtfs-viewer": () => import("@tool/gtfs-viewer/page"),
   "guitar-chord-finder": () => import("@tool/guitar-chord-finder/page"),
   "guitar-tab-editor": () => import("@tool/guitar-tab-editor/page"),
   "har-analyzer": () => import("@tool/har-analyzer/page"),
@@ -397,6 +404,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "image-resizer": () => import("@tool/image-resizer/page"),
   "image-size-compressor": () => import("@tool/image-size-compressor/page"),
   "image-to-avif-converter": () => import("@tool/image-to-avif-converter/page"),
+  "image-to-excel-converter": () =>
+    import("@tool/image-to-excel-converter/page"),
   "image-to-ico": () => import("@tool/image-to-ico/page"),
   "image-to-jpg-converter": () => import("@tool/image-to-jpg-converter/page"),
   "image-to-pdf-converter": () => import("@tool/image-to-pdf-converter/page"),
@@ -631,6 +640,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pdf-redactor": () => import("@tool/pdf-redactor/page"),
   "pdf-splitter": () => import("@tool/pdf-splitter/page"),
   "pdf-text-extractor": () => import("@tool/pdf-text-extractor/page"),
+  "pdf-tiler": () => import("@tool/pdf-tiler/page"),
   "pdf-to-cbz-converter": () => import("@tool/pdf-to-cbz-converter/page"),
   "pdf-to-epub-converter": () => import("@tool/pdf-to-epub-converter/page"),
   "pdf-to-grayscale": () => import("@tool/pdf-to-grayscale/page"),
@@ -648,6 +658,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pixel-art-editor": () => import("@tool/pixel-art-editor/page"),
   "placeholder-image-generator": () =>
     import("@tool/placeholder-image-generator/page"),
+  "plot-digitizer": () => import("@tool/plot-digitizer/page"),
   "ply-to-stl-obj-converter": () =>
     import("@tool/ply-to-stl-obj-converter/page"),
   "ply-viewer": () => import("@tool/ply-viewer/page"),
@@ -674,6 +685,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "probability-distribution-calculator": () =>
     import("@tool/probability-distribution-calculator/page"),
   "protect-pdf": () => import("@tool/protect-pdf/page"),
+  "psd-viewer": () => import("@tool/psd-viewer/page"),
+  "pst-to-mbox-converter": () => import("@tool/pst-to-mbox-converter/page"),
   "pst-viewer": () => import("@tool/pst-viewer/page"),
   "px-rem-em-converter": () => import("@tool/px-rem-em-converter/page"),
   "qr-code-generator": () => import("@tool/qr-code-generator/page"),
@@ -830,6 +843,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "tile-layout-planner": () => import("@tool/tile-layout-planner/page"),
   "time-diff-calculator": () => import("@tool/time-diff-calculator/page"),
   "time-zone-converter": () => import("@tool/time-zone-converter/page"),
+  "timecode-calculator": () => import("@tool/timecode-calculator/page"),
   timer: () => import("@tool/timer/page"),
   "timing-diagram-editor": () => import("@tool/timing-diagram-editor/page"),
   tldr: () => import("@tool/tldr/page"),
@@ -909,9 +923,11 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "webcam-test": () => import("@tool/webcam-test/page"),
   "wedding-seating-chart-maker": () =>
     import("@tool/wedding-seating-chart-maker/page"),
+  "whatsapp-chat-viewer": () => import("@tool/whatsapp-chat-viewer/page"),
   "whirlpool-hash-text-or-file": () =>
     import("@tool/whirlpool-hash-text-or-file/page"),
   "wkt-geojson-converter": () => import("@tool/wkt-geojson-converter/page"),
+  "word-document-cleaner": () => import("@tool/word-document-cleaner/page"),
   "word-template-filler": () => import("@tool/word-template-filler/page"),
   "work-hours-calculator": () => import("@tool/work-hours-calculator/page"),
   "wps-to-pdf-converter": () => import("@tool/wps-to-pdf-converter/page"),

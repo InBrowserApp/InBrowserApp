@@ -1,0 +1,4 @@
+{
+  "name": "Convertir imagen a Excel",
+  "description": "Pasa a Excel capturas de tablas, fotos de documentos, presupuestos y facturas. Revisa las filas y columnas detectadas, corrige las celdas y descarga un archivo XLSX."
+}

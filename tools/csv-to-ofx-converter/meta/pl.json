@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter CSV na OFX",
+  "description": "Konwertuj wyciąg bankowy z CSV na OFX, aby zaimportować go do programu księgowego. Dopasuj kolumny, sprawdź wpływy i wydatki, a następnie pobierz plik w przeglądarce."
+}

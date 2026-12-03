@@ -1,0 +1,4 @@
+{
+  "name": "Czyszczenie dokumentów Word",
+  "description": "Usuń metadane, dane autora, komentarze i prześledzone zmiany z dokumentów Word (.docx). Sprawdź zawartość pliku i pobierz oczyszczoną kopię w przeglądarce."
+}

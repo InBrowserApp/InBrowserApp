@@ -1,0 +1,4 @@
+{
+  "name": "Digitalizzatore di grafici",
+  "description": "Estrai i dati dall’immagine di un grafico. Calibra gli assi lineari o logaritmici, seleziona i punti di un grafico a linee o a dispersione e scarica le coordinate in CSV."
+}

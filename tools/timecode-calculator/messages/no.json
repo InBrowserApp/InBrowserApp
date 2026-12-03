@@ -1,0 +1,19 @@
+{
+  "framesToTimecode": "Bilderuter til tidskode",
+  "timecodeToFrames": "Tidskode til bilderuter",
+  "frameRate": "Bildefrekvens",
+  "dropFrame": "Drop-frame",
+  "nonDropFrame": "Non-drop-frame",
+  "frameCount": "Antall bilderuter",
+  "timecode": "SMPTE-tidskode",
+  "framesHint": "Den første bilderuten har nummer 0.",
+  "timecodeHint": "Skriv inn {format} eller åtte sifre.",
+  "example": "Prøv et eksempel",
+  "invalidFrames": "Oppgi et helt antall bilderuter fra 0 til {max}.",
+  "invalidTimecode": "Bruk {format} med timer 00–23, minutter og sekunder 00–59 og bilderuter 00–{max}.",
+  "wrongSeparator": "Bruk skilletegnet for valgt modus. Formatet er {format}.",
+  "skippedTimecode": "Drop-frame hopper over dette nummeret. Neste gyldige tidskode er {next}.",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere. Merk resultatet og kopier det manuelt."
+}

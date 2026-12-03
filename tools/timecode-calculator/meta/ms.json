@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Kod Masa SMPTE",
+  "description": "Tukar bilangan bingkai kepada kod masa SMPTE dan sebaliknya untuk penyuntingan video. Menyokong mod drop-frame dan non-drop-frame pada 29.97 dan 59.94 fps."
+}

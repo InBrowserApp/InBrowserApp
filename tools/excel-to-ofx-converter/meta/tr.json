@@ -1,0 +1,4 @@
+{
+  "name": "Excel’den OFX’e Dönüştürücü",
+  "description": "Excel’deki banka hesap özetlerini (.xlsx veya .xls) OFX’e dönüştürün. Çalışma sayfasını seçin, işlem sütunlarını eşleştirin ve indirmeden önce para giriş ve çıkışlarını kontrol edin."
+}

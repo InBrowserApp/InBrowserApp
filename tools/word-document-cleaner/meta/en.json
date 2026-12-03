@@ -1,0 +1,4 @@
+{
+  "name": "Word Document Cleaner",
+  "description": "Remove metadata, author information, comments, and tracked changes from Word DOCX files. Inspect your document and download a clean copy in your browser."
+}

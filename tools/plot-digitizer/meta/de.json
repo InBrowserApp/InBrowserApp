@@ -1,0 +1,4 @@
+{
+  "name": "Diagramme digitalisieren",
+  "description": "Extrahiere Daten aus einem Diagrammbild. Kalibriere lineare oder logarithmische Achsen, wähle Punkte in Linien- oder Streudiagrammen aus und lade die Koordinaten als CSV herunter."
+}

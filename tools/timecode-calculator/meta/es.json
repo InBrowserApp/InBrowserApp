@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de código de tiempo SMPTE",
+  "description": "Convierte fotogramas a código de tiempo SMPTE y viceversa para editar video. Admite 29,97 y 59,94 fps con y sin salto de numeración (DF y NDF)."
+}
