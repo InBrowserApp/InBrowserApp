@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Öppna PSD",
+  "changeFile": "Öppna en annan PSD-fil",
+  "dropHint": "Eller släpp en Photoshop-fil här",
+  "reading": "Öppnar PSD-filen…",
+  "invalid": "Det gick inte att öppna filen som PSD. Prova en .psd-fil från Photoshop eller spara en ny kopia i ditt redigeringsprogram.",
+  "layers": "Lager",
+  "design": "Hela designen",
+  "untitled": "Namnlöst lager",
+  "hidden": "Dolt",
+  "noPixels": "Inga pixlar att exportera",
+  "noLayers": "PSD-filen innehåller inga separata lager.",
+  "noComposite": "Det går inte att läsa förhandsvisningen av hela designen.",
+  "previewing": "Läser in förhandsvisningen…",
+  "previewFailed": "Det gick inte att läsa in förhandsvisningen. Du kan öppna ett annat lager.",
+  "downloadPng": "Ladda ned PNG",
+  "downloadLayer": "Ladda ned {name} som PNG",
+  "downloadZip": "Ladda ned lager som ZIP",
+  "exporting": "Förbereder nedladdningen…",
+  "exportFailed": "Det gick inte att skapa filen för nedladdning. Försök igen eller exportera ett enskilt lager."
+}

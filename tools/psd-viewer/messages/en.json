@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Open PSD",
+  "changeFile": "Open another PSD",
+  "dropHint": "Or drop a Photoshop file here",
+  "reading": "Opening PSD…",
+  "invalid": "This file could not be opened as a PSD. Try a Photoshop .psd file, or save a fresh copy from your editor.",
+  "layers": "Layers",
+  "design": "Full design",
+  "untitled": "Unnamed layer",
+  "hidden": "Hidden",
+  "noPixels": "No exportable pixels",
+  "noLayers": "This PSD has no separate layers.",
+  "noComposite": "This PSD has no readable full design preview.",
+  "previewing": "Loading preview…",
+  "previewFailed": "This preview could not be loaded. You can still open another layer.",
+  "downloadPng": "Download PNG",
+  "downloadLayer": "Download {name} as PNG",
+  "downloadZip": "Download layers as ZIP",
+  "exporting": "Preparing download…",
+  "exportFailed": "The download could not be created. Try again or export a single layer."
+}

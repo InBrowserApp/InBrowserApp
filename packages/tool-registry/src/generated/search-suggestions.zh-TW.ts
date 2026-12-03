@@ -2693,6 +2693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "protect-pdf",
   },
   {
+    category: "image",
+    name: "PSD 檢視器",
+    slug: "psd-viewer",
+  },
+  {
     category: "document",
     name: "Outlook PST 轉 MBOX 轉換器",
     slug: "pst-to-mbox-converter",

@@ -69045,6 +69045,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "psd-viewer",
+    category: "image",
+    icon: "layers",
+    tags: ["psd", "photoshop", "viewer", "layers", "extract", "png", "zip"],
+    locales: {
+      ar: {
+        name: "عارض PSD",
+        description:
+          "افتح ملفات Photoshop بصيغة PSD عبر الإنترنت وعاين التصميم. استخرج الطبقات منفردة كصور PNG شفافة أو نزّلها دفعة واحدة في ملف ZIP. يبقى ملفك على جهازك.",
+      },
+      de: {
+        name: "PSD-Betrachter",
+        description:
+          "Photoshop-PSD-Dateien online öffnen, den Entwurf ansehen und einzelne Ebenen als transparente PNGs oder alle zusammen als ZIP herunterladen. Die Datei bleibt auf deinem Gerät.",
+      },
+      en: {
+        name: "PSD Viewer",
+        description:
+          "Open Photoshop PSD files online, preview the design, and extract individual layers as transparent PNGs or download them all in a ZIP. Your file stays on your device.",
+      },
+      es: {
+        name: "Visor de PSD",
+        description:
+          "Abre archivos PSD de Photoshop en línea, previsualiza el diseño y extrae capas como PNG transparentes o descárgalas todas en un ZIP. El archivo se queda en tu dispositivo.",
+      },
+      fr: {
+        name: "Visionneuse PSD",
+        description:
+          "Ouvrez des fichiers PSD Photoshop en ligne, prévisualisez la création et extrayez les calques en PNG transparents ou dans un ZIP. Votre fichier reste sur votre appareil.",
+      },
+      he: {
+        name: "מציג PSD",
+        description:
+          "פתחו קובצי Photoshop PSD בדפדפן, צפו בעיצוב והורידו שכבות נפרדות כקובצי PNG עם שקיפות או את כולן בקובץ ZIP אחד. הקובץ נשאר במכשיר שלכם.",
+      },
+      hi: {
+        name: "PSD व्यूअर",
+        description:
+          "Photoshop की PSD फ़ाइलें ऑनलाइन खोलें, डिज़ाइन देखें और अलग-अलग लेयर पारदर्शी PNG में या सभी लेयर एक ZIP में डाउनलोड करें। आपकी फ़ाइल आपके डिवाइस पर ही रहती है।",
+      },
+      id: {
+        name: "Penampil PSD",
+        description:
+          "Buka berkas PSD Photoshop secara online, lihat desainnya, dan ekstrak tiap lapisan sebagai PNG transparan atau unduh semuanya dalam satu ZIP. Berkas tetap di perangkat Anda.",
+      },
+      it: {
+        name: "Visualizzatore PSD",
+        description:
+          "Apri i file PSD di Photoshop online, visualizza il progetto ed estrai i singoli livelli come PNG trasparenti o scaricali tutti in uno ZIP. Il file resta sul tuo dispositivo.",
+      },
+      ja: {
+        name: "PSD ビューアー",
+        description:
+          "Photoshop の PSD ファイルをオンラインで開き、デザインをプレビュー。個別のレイヤーを透明 PNG として抽出するか、すべてのレイヤーを ZIP でダウンロードできます。ファイルはお使いのデバイス内に保存されます。",
+      },
+      ko: {
+        name: "PSD 뷰어",
+        description:
+          "Photoshop PSD 파일을 온라인으로 열어 디자인을 미리 보고, 개별 레이어를 투명 PNG로 추출하거나 모든 레이어를 ZIP으로 다운로드하세요. 파일은 기기에 보관됩니다.",
+      },
+      ms: {
+        name: "Pemapar PSD",
+        description:
+          "Buka fail PSD Photoshop dalam talian, pratonton reka bentuk dan ekstrak setiap lapisan sebagai PNG lut sinar atau muat turun semuanya dalam satu ZIP. Fail kekal pada peranti anda.",
+      },
+      nl: {
+        name: "PSD-viewer",
+        description:
+          "Open Photoshop-bestanden online, bekijk het ontwerp en exporteer PSD-lagen als transparante PNG’s of samen in een ZIP-bestand. Je bestand blijft op je apparaat.",
+      },
+      no: {
+        name: "PSD-viser",
+        description:
+          "Åpne Photoshop-filer i PSD-format på nett, forhåndsvis designet og eksporter enkeltlag som gjennomsiktige PNG-bilder eller alle lag i en ZIP-fil. Filen blir på enheten din.",
+      },
+      pl: {
+        name: "Przeglądarka PSD",
+        description:
+          "Otwieraj pliki Photoshop PSD online i oglądaj projekty. Eksportuj pojedyncze warstwy jako przezroczyste pliki PNG lub pobierz je zbiorczo w ZIP. Plik pozostaje na urządzeniu.",
+      },
+      pt: {
+        name: "Visualizador de PSD",
+        description:
+          "Abra arquivos PSD do Photoshop online, visualize a arte e extraia camadas como PNGs transparentes ou baixe todas em um ZIP. O arquivo fica no seu dispositivo.",
+      },
+      ru: {
+        name: "Просмотр PSD",
+        description:
+          "Открывайте файлы Photoshop PSD онлайн, просматривайте макет и скачивайте отдельные слои в PNG с прозрачностью или все слои в ZIP-архиве. Файл остаётся на вашем устройстве.",
+      },
+      sv: {
+        name: "PSD-visare",
+        description:
+          "Öppna PSD-filer från Photoshop online, förhandsvisa designen och exportera enskilda lager som transparenta PNG-bilder eller alla lager i en ZIP-fil. Filen stannar på din enhet.",
+      },
+      th: {
+        name: "โปรแกรมดูไฟล์ PSD",
+        description:
+          "เปิดไฟล์ Photoshop PSD ออนไลน์ ดูตัวอย่างงานออกแบบ และแยกแต่ละเลเยอร์เป็น PNG ที่คงความโปร่งใส หรือดาวน์โหลดทั้งหมดในไฟล์ ZIP ไฟล์จะอยู่บนอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "PSD Görüntüleyici",
+        description:
+          "Photoshop PSD dosyalarını çevrimiçi açın, tasarımı önizleyin ve katmanları şeffaf PNG olarak tek tek veya ZIP olarak topluca indirin. Dosyanız cihazınızda kalır.",
+      },
+      vi: {
+        name: "Trình xem PSD",
+        description:
+          "Mở tệp PSD của Photoshop trực tuyến, xem trước thiết kế và trích xuất từng lớp thành ảnh PNG trong suốt hoặc tải tất cả trong một tệp ZIP. Tệp luôn ở trên thiết bị của bạn.",
+      },
+      "zh-CN": {
+        name: "PSD 查看器",
+        description:
+          "在线打开 Photoshop PSD 文件，预览设计，将单个图层提取为透明 PNG，或将全部图层打包下载为 ZIP。文件始终保留在您的设备上。",
+      },
+      "zh-TW": {
+        name: "PSD 檢視器",
+        description:
+          "在線上開啟 Photoshop PSD 檔案、預覽設計，將個別圖層擷取為透明 PNG，或將所有圖層打包下載為 ZIP。檔案會留在您的裝置上。",
+      },
+    },
+  },
+  {
     slug: "pst-to-mbox-converter",
     category: "document",
     icon: "mail",
