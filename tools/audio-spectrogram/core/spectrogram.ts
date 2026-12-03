@@ -1,10 +1,10 @@
 import { createPowerSpectrum } from "@workspace/pcm-audio/fft"
 
 export const SAMPLE_RATE = 48_000
-export const MIN_FREQUENCY = 20
-export const MAX_FREQUENCY = SAMPLE_RATE / 2
 export const MIN_LEVEL = -90
 export const ROWS = 256
+const MIN_FREQUENCY = 20
+const MAX_FREQUENCY = SAMPLE_RATE / 2
 const FFT_SIZE = 8192
 const HOP = FFT_SIZE / 2
 const MAX_COLUMNS = 1152
