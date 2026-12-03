@@ -1,0 +1,21 @@
+{
+  "chooseFile": "PSD openen",
+  "changeFile": "Andere PSD openen",
+  "dropHint": "Of sleep een Photoshop-bestand hierheen",
+  "reading": "PSD openen…",
+  "invalid": "Dit bestand kon niet als PSD worden geopend. Probeer een Photoshop-bestand met de extensie .psd of sla een nieuwe kopie op in je editor.",
+  "layers": "Lagen",
+  "design": "Volledig ontwerp",
+  "untitled": "Naamloze laag",
+  "hidden": "Verborgen",
+  "noPixels": "Geen exporteerbare pixels",
+  "noLayers": "Dit PSD-bestand bevat geen afzonderlijke lagen.",
+  "noComposite": "Dit PSD-bestand bevat geen leesbare voorvertoning van het volledige ontwerp.",
+  "previewing": "Voorvertoning laden…",
+  "previewFailed": "Deze voorvertoning kon niet worden geladen. Je kunt een andere laag openen.",
+  "downloadPng": "PNG downloaden",
+  "downloadLayer": "{name} downloaden als PNG",
+  "downloadZip": "Lagen downloaden als ZIP",
+  "exporting": "Download voorbereiden…",
+  "exportFailed": "De download kon niet worden gemaakt. Probeer het opnieuw of exporteer één laag."
+}

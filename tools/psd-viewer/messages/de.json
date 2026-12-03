@@ -1,0 +1,21 @@
+{
+  "chooseFile": "PSD öffnen",
+  "changeFile": "Andere PSD öffnen",
+  "dropHint": "Oder eine Photoshop-Datei hierher ziehen",
+  "reading": "PSD wird geöffnet …",
+  "invalid": "Diese Datei ließ sich nicht als PSD öffnen. Probiere eine .psd-Datei aus Photoshop oder speichere im Editor eine neue Kopie.",
+  "layers": "Ebenen",
+  "design": "Gesamtansicht",
+  "untitled": "Ebene ohne Namen",
+  "hidden": "Ausgeblendet",
+  "noPixels": "Keine exportierbaren Pixel",
+  "noLayers": "Diese PSD enthält keine separaten Ebenen.",
+  "noComposite": "Diese PSD enthält keine lesbare Gesamtvorschau.",
+  "previewing": "Vorschau wird geladen …",
+  "previewFailed": "Diese Vorschau konnte nicht geladen werden. Du kannst eine andere Ebene öffnen.",
+  "downloadPng": "PNG herunterladen",
+  "downloadLayer": "{name} als PNG herunterladen",
+  "downloadZip": "Ebenen als ZIP herunterladen",
+  "exporting": "Download wird vorbereitet …",
+  "exportFailed": "Der Download konnte nicht erstellt werden. Versuche es erneut oder exportiere eine einzelne Ebene."
+}

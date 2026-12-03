@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Mở tệp PSD",
+  "changeFile": "Mở tệp PSD khác",
+  "dropHint": "Hoặc kéo và thả tệp Photoshop vào đây",
+  "reading": "Đang mở tệp PSD…",
+  "invalid": "Không mở được tệp này dưới dạng PSD. Hãy thử tệp .psd từ Photoshop hoặc lưu bản sao mới bằng trình chỉnh sửa của bạn.",
+  "layers": "Lớp",
+  "design": "Toàn bộ thiết kế",
+  "untitled": "Lớp không tên",
+  "hidden": "Đã ẩn",
+  "noPixels": "Không có điểm ảnh để xuất",
+  "noLayers": "Tệp PSD này không có các lớp riêng biệt.",
+  "noComposite": "Không đọc được bản xem trước toàn bộ thiết kế trong tệp PSD này.",
+  "previewing": "Đang tải bản xem trước…",
+  "previewFailed": "Không tải được bản xem trước này. Bạn vẫn có thể mở lớp khác.",
+  "downloadPng": "Tải PNG xuống",
+  "downloadLayer": "Tải {name} xuống dưới dạng PNG",
+  "downloadZip": "Tải các lớp dưới dạng ZIP",
+  "exporting": "Đang chuẩn bị tệp tải xuống…",
+  "exportFailed": "Không tạo được tệp tải xuống. Hãy thử lại hoặc xuất một lớp riêng lẻ."
+}

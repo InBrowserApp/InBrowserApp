@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Buka PSD",
+  "changeFile": "Buka PSD lain",
+  "dropHint": "Atau seret dan lepaskan fail Photoshop di sini",
+  "reading": "Membuka PSD…",
+  "invalid": "Fail ini tidak dapat dibuka sebagai PSD. Cuba fail .psd daripada Photoshop atau simpan salinan baharu melalui penyunting anda.",
+  "layers": "Lapisan",
+  "design": "Reka bentuk penuh",
+  "untitled": "Lapisan tanpa nama",
+  "hidden": "Tersembunyi",
+  "noPixels": "Tiada piksel yang boleh dieksport",
+  "noLayers": "Fail PSD ini tiada lapisan berasingan.",
+  "noComposite": "Pratonton reka bentuk penuh tidak dapat dibaca daripada fail PSD ini.",
+  "previewing": "Memuatkan pratonton…",
+  "previewFailed": "Pratonton ini tidak dapat dimuatkan. Anda masih boleh membuka lapisan lain.",
+  "downloadPng": "Muat turun PNG",
+  "downloadLayer": "Muat turun {name} sebagai PNG",
+  "downloadZip": "Muat turun lapisan sebagai ZIP",
+  "exporting": "Menyediakan muat turun…",
+  "exportFailed": "Fail muat turun tidak dapat dihasilkan. Cuba lagi atau eksport satu lapisan sahaja."
+}

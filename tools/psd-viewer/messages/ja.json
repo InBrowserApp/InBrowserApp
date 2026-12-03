@@ -1,0 +1,21 @@
+{
+  "chooseFile": "PSD を開く",
+  "changeFile": "別の PSD を開く",
+  "dropHint": "または Photoshop ファイルをここにドロップ",
+  "reading": "PSD を開いています…",
+  "invalid": "このファイルを PSD として開けませんでした。Photoshop の .psd ファイルを選ぶか、エディターでコピーを保存し直してください。",
+  "layers": "レイヤー",
+  "design": "デザイン全体",
+  "untitled": "名前のないレイヤー",
+  "hidden": "非表示",
+  "noPixels": "書き出せるピクセルがありません",
+  "noLayers": "この PSD に個別のレイヤーはありません。",
+  "noComposite": "この PSD には読み取れるデザイン全体のプレビューがありません。",
+  "previewing": "プレビューを読み込んでいます…",
+  "previewFailed": "プレビューを読み込めませんでした。別のレイヤーは開けます。",
+  "downloadPng": "PNG をダウンロード",
+  "downloadLayer": "{name} を PNG でダウンロード",
+  "downloadZip": "レイヤーを ZIP でダウンロード",
+  "exporting": "ダウンロードを準備しています…",
+  "exportFailed": "ダウンロードを作成できませんでした。もう一度試すか、レイヤーを個別に書き出してください。"
+}

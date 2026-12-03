@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Abre un PSD",
+  "changeFile": "Abre otro PSD",
+  "dropHint": "O arrastra aquí un archivo de Photoshop",
+  "reading": "Abriendo el PSD…",
+  "invalid": "No se pudo abrir este archivo como PSD. Prueba con un archivo .psd de Photoshop o guarda una copia nueva desde tu editor.",
+  "layers": "Capas",
+  "design": "Diseño completo",
+  "untitled": "Capa sin nombre",
+  "hidden": "Oculta",
+  "noPixels": "Sin píxeles exportables",
+  "noLayers": "Este PSD no tiene capas separadas.",
+  "noComposite": "Este PSD no tiene una vista previa legible del diseño completo.",
+  "previewing": "Cargando vista previa…",
+  "previewFailed": "No se pudo cargar esta vista previa. Puedes abrir otra capa.",
+  "downloadPng": "Descargar PNG",
+  "downloadLayer": "Descargar {name} como PNG",
+  "downloadZip": "Descargar capas en ZIP",
+  "exporting": "Preparando descarga…",
+  "exportFailed": "No se pudo preparar la descarga. Inténtalo de nuevo o exporta una sola capa."
+}
