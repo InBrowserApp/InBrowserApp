@@ -1,0 +1,4 @@
+{
+  "name": "Google Shopping-feedvalidator",
+  "description": "Controleer een XML-, TSV- of CSV-productfeed voor Google Merchant Center. Vind per artikel ontbrekende ID’s, ongeldige prijzen of beschikbaarheidswaarden en verkeerd opgemaakte product- en afbeeldings-URL’s."
+}

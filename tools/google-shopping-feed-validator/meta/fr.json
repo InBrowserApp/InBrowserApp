@@ -1,0 +1,4 @@
+{
+  "name": "Validateur de flux Google Shopping",
+  "description": "Vérifiez un flux produit XML, TSV ou CSV pour Google Merchant Center et repérez, article par article, les ID manquants, les prix ou disponibilités incorrects et les URL de produit ou d’image mal formées."
+}

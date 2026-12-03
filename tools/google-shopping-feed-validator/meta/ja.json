@@ -1,0 +1,4 @@
+{
+  "name": "Google ショッピング商品フィード検証ツール",
+  "description": "Google Merchant Center の XML、TSV、CSV 商品フィードをチェックし、ID の欠落、価格や在庫状況の誤り、商品と画像の URL の形式不備を商品ごとに確認します。"
+}

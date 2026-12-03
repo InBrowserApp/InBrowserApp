@@ -1,0 +1,4 @@
+{
+  "name": "Walidator pliku produktowego Google Shopping",
+  "description": "Sprawdź plik produktowy XML, TSV lub CSV dla Google Merchant Center. Znajdź brakujące identyfikatory, nieprawidłowe ceny i wartości dostępności oraz błędne adresy URL produktów i zdjęć."
+}

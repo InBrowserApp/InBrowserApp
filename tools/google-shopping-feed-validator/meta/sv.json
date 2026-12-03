@@ -1,0 +1,4 @@
+{
+  "name": "Flödeskontroll för Google Shopping",
+  "description": "Kontrollera ett produktflöde i XML, TSV eller CSV för Google Merchant Center. Hitta saknade ID:n, ogiltiga priser eller tillgänglighetsvärden och felformaterade produkt- och bildadresser för varje artikel."
+}

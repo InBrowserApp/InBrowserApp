@@ -1,0 +1,4 @@
+{
+  "name": "Validador de feed do Google Shopping",
+  "description": "Verifique um feed de produtos XML, TSV ou CSV para o Google Merchant Center e encontre, por item, IDs ausentes, preços ou disponibilidade inválidos e URLs de produtos e imagens malformados."
+}

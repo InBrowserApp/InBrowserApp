@@ -358,6 +358,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gltf-to-glb-converter": () => import("@tool/gltf-to-glb-converter/page"),
   "gltf-viewer": () => import("@tool/gltf-viewer/page"),
   "go-sgf-editor": () => import("@tool/go-sgf-editor/page"),
+  "google-shopping-feed-validator": () =>
+    import("@tool/google-shopping-feed-validator/page"),
   "gpu-information": () => import("@tool/gpu-information/page"),
   "gpx-kml-converter": () => import("@tool/gpx-kml-converter/page"),
   "gpx-time-shifter": () => import("@tool/gpx-time-shifter/page"),

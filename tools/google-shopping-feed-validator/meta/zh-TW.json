@@ -1,0 +1,4 @@
+{
+  "name": "Google Shopping 產品 Feed 驗證工具",
+  "description": "檢查 Google Merchant Center 的 XML、TSV 或 CSV 產品 Feed，逐項找出缺少的 ID、無效的價格或供應情形，以及格式錯誤的產品和圖片網址。"
+}
