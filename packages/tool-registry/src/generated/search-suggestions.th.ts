@@ -3538,6 +3538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "pdf",
+    name: "สร้างแบบไดคัทกล่องกระดาษฝาเสียบ",
+    slug: "tuck-end-box-dieline-generator",
+  },
+  {
     category: "document",
     name: "โปรแกรมแปลง Typst เป็น PDF",
     slug: "typst-to-pdf-converter",

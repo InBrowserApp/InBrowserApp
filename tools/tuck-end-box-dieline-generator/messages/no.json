@@ -1,0 +1,21 @@
+{
+  "width": "Bredde",
+  "depth": "Dybde",
+  "height": "Høyde",
+  "dimensions": "Mål på eskeveggene (mm)",
+  "paper": "Papirformat",
+  "custom": "Egendefinert format",
+  "sheet": "PDF-side",
+  "template": "Utbrettet mal",
+  "preview": "Forhåndsvisning av stansemalen",
+  "cut": "Skjærelinje",
+  "fold": "Brettelinje",
+  "glue": "Limklaff",
+  "download": "Last ned PDF i målestokk 1:1",
+  "preparing": "Klargjør PDF …",
+  "printHint": "Skriv ut i faktisk størrelse (100 %). Målestreken skal være 50 mm lang.",
+  "largerSheet": "Malen trenger et større ark. PDF-en får et egendefinert sideformat for å beholde målestokken 1:1.",
+  "invalidDimensions": "Angi bredde, dybde og høyde større enn null.",
+  "tooLarge": "Malen er for stor for én PDF-side. Reduser eskens mål.",
+  "exportError": "Kunne ikke opprette PDF-en. Prøv å laste den ned på nytt."
+}

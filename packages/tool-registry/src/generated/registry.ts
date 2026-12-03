@@ -92847,6 +92847,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "tuck-end-box-dieline-generator",
+    category: "pdf",
+    icon: "box",
+    tags: [
+      "tuck end box",
+      "dieline",
+      "carton",
+      "packaging",
+      "box template",
+      "print",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء قالب قص لعلبة كرتون بلسان إدخال",
+        description:
+          "أدخل عرض العلبة وعمقها وارتفاعها. عاين خطوط القص والطي ونزّل قالب PDF بالحجم الفعلي (1:1) لتجميع نموذج ورقي.",
+      },
+      de: {
+        name: "Stanzkontur-Generator für Faltschachteln mit Einstecklaschen",
+        description:
+          "Gib Breite, Tiefe und Höhe einer Faltschachtel ein. Prüfe Schnitt- und Falzlinien in der Vorschau und lade eine PDF-Vorlage im Maßstab 1:1 für einen Papierprototyp herunter.",
+      },
+      en: {
+        name: "Tuck End Box Dieline Generator",
+        description:
+          "Enter the width, depth, and height of a tuck end carton. Preview the cut and fold lines and download a 1:1 PDF template for a paper prototype.",
+      },
+      es: {
+        name: "Generador de troqueles para cajas con solapas opuestas",
+        description:
+          "Introduce el ancho, la profundidad y la altura de la caja. Previsualiza las líneas de corte y doblez y descarga una plantilla PDF a escala 1:1 para montar un prototipo.",
+      },
+      fr: {
+        name: "Générateur de gabarit pour étui à pattes rentrantes",
+        description:
+          "Saisissez la largeur, la profondeur et la hauteur d’un étui à pattes rentrantes. Prévisualisez les lignes de coupe et de pliage, puis téléchargez un gabarit PDF à l’échelle 1:1 pour un prototype en papier.",
+      },
+      he: {
+        name: "מחולל דיילין לקופסת קרטון עם לשוניות סגירה",
+        description:
+          "הזינו את הרוחב, העומק והגובה של קופסת הקרטון. צפו בקווי החיתוך והקיפול והורידו תבנית PDF בקנה מידה 1:1 להכנת אב־טיפוס מנייר.",
+      },
+      hi: {
+        name: "टक-एंड कार्टन डाईलाइन जनरेटर",
+        description:
+          "कार्टन की चौड़ाई, गहराई और ऊँचाई डालें। कटाई और मोड़ की रेखाएँ देखें और कागज़ का नमूना बनाने के लिए 1:1 स्केल का PDF टेम्पलेट डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Pola Kotak Karton Tutup Selip",
+        description:
+          "Masukkan lebar, kedalaman, dan tinggi kotak karton tutup selip. Lihat pratinjau garis potong dan lipat, lalu unduh pola PDF skala 1:1 untuk membuat prototipe dari kertas.",
+      },
+      it: {
+        name: "Generatore di fustelle per astucci a incastro",
+        description:
+          "Inserisci larghezza, profondità e altezza dell’astuccio a incastro inverso. Visualizza tagli e pieghe e scarica una fustella PDF in scala 1:1 per il prototipo.",
+      },
+      ja: {
+        name: "キャラメル箱の展開図ジェネレーター",
+        description:
+          "差し込み式の箱の幅・奥行き・高さを入力し、カット線と折り線を確認できます。紙の試作品用に1:1のPDFテンプレートをダウンロードできます。",
+      },
+      ko: {
+        name: "맞뚜껑 단상자 전개도 만들기",
+        description:
+          "단상자의 너비, 깊이, 높이를 입력하세요. 칼선과 접는 선을 미리 보고 종이 시제품용 1:1 PDF 전개도를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Pola Kotak Karton Penutup Selit",
+        description:
+          "Masukkan lebar, kedalaman dan tinggi kotak karton penutup selit. Pratonton garisan potong dan lipatan, kemudian muat turun templat PDF berskala 1:1 untuk membuat prototaip kertas.",
+      },
+      nl: {
+        name: "Stanstekening voor een vouwdoos met insteekkleppen",
+        description:
+          "Vul de breedte, diepte en hoogte van je vouwdoos met insteekkleppen in. Bekijk de snij- en vouwlijnen en download een PDF op schaal 1:1 om een prototype te maken.",
+      },
+      no: {
+        name: "Stansemal for kartongeske med innstikksklaffer",
+        description:
+          "Angi bredden, dybden og høyden på esken. Se skjære- og brettelinjene og last ned en PDF-mal i målestokk 1:1 for å lage en prøveeske.",
+      },
+      pl: {
+        name: "Generator siatki pudełka z klapami wsuwanymi",
+        description:
+          "Podaj szerokość, głębokość i wysokość pudełka. Zobacz linie cięcia i zgięcia, a potem pobierz szablon PDF w skali 1:1, by złożyć prototyp.",
+      },
+      pt: {
+        name: "Gerador de facas para cartuchos com abas invertidas",
+        description:
+          "Informe a largura, a profundidade e a altura do cartucho. Veja as linhas de corte e vinco e baixe um molde em PDF na escala 1:1 para montar um protótipo.",
+      },
+      ru: {
+        name: "Генератор развёртки коробки со встречными клапанами",
+        description:
+          "Введите ширину, глубину и высоту коробки. Посмотрите линии реза и сгиба и скачайте шаблон PDF в масштабе 1:1, чтобы собрать пробную коробку.",
+      },
+      sv: {
+        name: "Skapa stansmall för kartongask med insticksflikar",
+        description:
+          "Ange askens bredd, djup och höjd. Förhandsgranska skär- och viklinjerna och ladda ner en PDF-mall i skala 1:1 för att göra en prototyp.",
+      },
+      th: {
+        name: "สร้างแบบไดคัทกล่องกระดาษฝาเสียบ",
+        description:
+          "ใส่ความกว้าง ความลึก และความสูงของกล่องกระดาษฝาเสียบ ดูตัวอย่างเส้นตัดและเส้นพับ แล้วดาวน์โหลดแบบ PDF ขนาด 1:1 เพื่อทำกล่องต้นแบบ",
+      },
+      tr: {
+        name: "Ters Kilitli Kutu Açınımı Oluşturucu",
+        description:
+          "Karton kutunun genişliğini, derinliğini ve yüksekliğini girin. Kesim ve kırım çizgilerini önizleyin ve prototip için 1:1 ölçekli PDF şablonunu indirin.",
+      },
+      vi: {
+        name: "Tạo khuôn bế hộp giấy nắp gài",
+        description:
+          "Nhập chiều rộng, chiều sâu và chiều cao của hộp giấy nắp gài. Xem trước đường cắt, đường gấp và tải PDF tỷ lệ 1:1 để làm mẫu thử.",
+      },
+      "zh-CN": {
+        name: "插舌盒刀模展开图生成器",
+        description:
+          "输入插舌纸盒的宽、深和高，预览刀线与折线，并下载 1:1 PDF 模板制作纸样。",
+      },
+      "zh-TW": {
+        name: "插舌盒刀模展開圖產生器",
+        description:
+          "輸入插舌紙盒的寬、深及高，預覽刀線與折線，並下載 1:1 PDF 範本製作紙樣。",
+      },
+    },
+    relatedTools: [
+      "pdf-bleed-checker",
+      "printer-test-page-generator",
+      "pdf-viewer",
+    ],
+  },
+  {
     slug: "typst-to-pdf-converter",
     category: "document",
     secondaryCategories: ["pdf"],
@@ -196690,6 +196825,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "image-cropper",
       "image-background-remover",
       "image-resizer",
+    ],
+  },
+  "tuck-end-box-dieline-generator": {
+    slug: "tuck-end-box-dieline-generator",
+    category: "pdf",
+    icon: "box",
+    tags: [
+      "tuck end box",
+      "dieline",
+      "carton",
+      "packaging",
+      "box template",
+      "print",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء قالب قص لعلبة كرتون بلسان إدخال",
+        description:
+          "أدخل عرض العلبة وعمقها وارتفاعها. عاين خطوط القص والطي ونزّل قالب PDF بالحجم الفعلي (1:1) لتجميع نموذج ورقي.",
+      },
+      de: {
+        name: "Stanzkontur-Generator für Faltschachteln mit Einstecklaschen",
+        description:
+          "Gib Breite, Tiefe und Höhe einer Faltschachtel ein. Prüfe Schnitt- und Falzlinien in der Vorschau und lade eine PDF-Vorlage im Maßstab 1:1 für einen Papierprototyp herunter.",
+      },
+      en: {
+        name: "Tuck End Box Dieline Generator",
+        description:
+          "Enter the width, depth, and height of a tuck end carton. Preview the cut and fold lines and download a 1:1 PDF template for a paper prototype.",
+      },
+      es: {
+        name: "Generador de troqueles para cajas con solapas opuestas",
+        description:
+          "Introduce el ancho, la profundidad y la altura de la caja. Previsualiza las líneas de corte y doblez y descarga una plantilla PDF a escala 1:1 para montar un prototipo.",
+      },
+      fr: {
+        name: "Générateur de gabarit pour étui à pattes rentrantes",
+        description:
+          "Saisissez la largeur, la profondeur et la hauteur d’un étui à pattes rentrantes. Prévisualisez les lignes de coupe et de pliage, puis téléchargez un gabarit PDF à l’échelle 1:1 pour un prototype en papier.",
+      },
+      he: {
+        name: "מחולל דיילין לקופסת קרטון עם לשוניות סגירה",
+        description:
+          "הזינו את הרוחב, העומק והגובה של קופסת הקרטון. צפו בקווי החיתוך והקיפול והורידו תבנית PDF בקנה מידה 1:1 להכנת אב־טיפוס מנייר.",
+      },
+      hi: {
+        name: "टक-एंड कार्टन डाईलाइन जनरेटर",
+        description:
+          "कार्टन की चौड़ाई, गहराई और ऊँचाई डालें। कटाई और मोड़ की रेखाएँ देखें और कागज़ का नमूना बनाने के लिए 1:1 स्केल का PDF टेम्पलेट डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Pola Kotak Karton Tutup Selip",
+        description:
+          "Masukkan lebar, kedalaman, dan tinggi kotak karton tutup selip. Lihat pratinjau garis potong dan lipat, lalu unduh pola PDF skala 1:1 untuk membuat prototipe dari kertas.",
+      },
+      it: {
+        name: "Generatore di fustelle per astucci a incastro",
+        description:
+          "Inserisci larghezza, profondità e altezza dell’astuccio a incastro inverso. Visualizza tagli e pieghe e scarica una fustella PDF in scala 1:1 per il prototipo.",
+      },
+      ja: {
+        name: "キャラメル箱の展開図ジェネレーター",
+        description:
+          "差し込み式の箱の幅・奥行き・高さを入力し、カット線と折り線を確認できます。紙の試作品用に1:1のPDFテンプレートをダウンロードできます。",
+      },
+      ko: {
+        name: "맞뚜껑 단상자 전개도 만들기",
+        description:
+          "단상자의 너비, 깊이, 높이를 입력하세요. 칼선과 접는 선을 미리 보고 종이 시제품용 1:1 PDF 전개도를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Pola Kotak Karton Penutup Selit",
+        description:
+          "Masukkan lebar, kedalaman dan tinggi kotak karton penutup selit. Pratonton garisan potong dan lipatan, kemudian muat turun templat PDF berskala 1:1 untuk membuat prototaip kertas.",
+      },
+      nl: {
+        name: "Stanstekening voor een vouwdoos met insteekkleppen",
+        description:
+          "Vul de breedte, diepte en hoogte van je vouwdoos met insteekkleppen in. Bekijk de snij- en vouwlijnen en download een PDF op schaal 1:1 om een prototype te maken.",
+      },
+      no: {
+        name: "Stansemal for kartongeske med innstikksklaffer",
+        description:
+          "Angi bredden, dybden og høyden på esken. Se skjære- og brettelinjene og last ned en PDF-mal i målestokk 1:1 for å lage en prøveeske.",
+      },
+      pl: {
+        name: "Generator siatki pudełka z klapami wsuwanymi",
+        description:
+          "Podaj szerokość, głębokość i wysokość pudełka. Zobacz linie cięcia i zgięcia, a potem pobierz szablon PDF w skali 1:1, by złożyć prototyp.",
+      },
+      pt: {
+        name: "Gerador de facas para cartuchos com abas invertidas",
+        description:
+          "Informe a largura, a profundidade e a altura do cartucho. Veja as linhas de corte e vinco e baixe um molde em PDF na escala 1:1 para montar um protótipo.",
+      },
+      ru: {
+        name: "Генератор развёртки коробки со встречными клапанами",
+        description:
+          "Введите ширину, глубину и высоту коробки. Посмотрите линии реза и сгиба и скачайте шаблон PDF в масштабе 1:1, чтобы собрать пробную коробку.",
+      },
+      sv: {
+        name: "Skapa stansmall för kartongask med insticksflikar",
+        description:
+          "Ange askens bredd, djup och höjd. Förhandsgranska skär- och viklinjerna och ladda ner en PDF-mall i skala 1:1 för att göra en prototyp.",
+      },
+      th: {
+        name: "สร้างแบบไดคัทกล่องกระดาษฝาเสียบ",
+        description:
+          "ใส่ความกว้าง ความลึก และความสูงของกล่องกระดาษฝาเสียบ ดูตัวอย่างเส้นตัดและเส้นพับ แล้วดาวน์โหลดแบบ PDF ขนาด 1:1 เพื่อทำกล่องต้นแบบ",
+      },
+      tr: {
+        name: "Ters Kilitli Kutu Açınımı Oluşturucu",
+        description:
+          "Karton kutunun genişliğini, derinliğini ve yüksekliğini girin. Kesim ve kırım çizgilerini önizleyin ve prototip için 1:1 ölçekli PDF şablonunu indirin.",
+      },
+      vi: {
+        name: "Tạo khuôn bế hộp giấy nắp gài",
+        description:
+          "Nhập chiều rộng, chiều sâu và chiều cao của hộp giấy nắp gài. Xem trước đường cắt, đường gấp và tải PDF tỷ lệ 1:1 để làm mẫu thử.",
+      },
+      "zh-CN": {
+        name: "插舌盒刀模展开图生成器",
+        description:
+          "输入插舌纸盒的宽、深和高，预览刀线与折线，并下载 1:1 PDF 模板制作纸样。",
+      },
+      "zh-TW": {
+        name: "插舌盒刀模展開圖產生器",
+        description:
+          "輸入插舌紙盒的寬、深及高，預覽刀線與折線，並下載 1:1 PDF 範本製作紙樣。",
+      },
+    },
+    relatedTools: [
+      "pdf-bleed-checker",
+      "printer-test-page-generator",
+      "pdf-viewer",
     ],
   },
   "typst-to-pdf-converter": {

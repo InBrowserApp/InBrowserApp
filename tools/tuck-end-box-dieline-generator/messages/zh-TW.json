@@ -1,0 +1,21 @@
+{
+  "width": "寬度",
+  "depth": "深度",
+  "height": "高度",
+  "dimensions": "盒面尺寸（mm）",
+  "paper": "紙張尺寸",
+  "custom": "自訂尺寸",
+  "sheet": "PDF 頁面",
+  "template": "平面範本",
+  "preview": "刀模展開圖預覽",
+  "cut": "裁切線",
+  "fold": "折線",
+  "glue": "糊口",
+  "download": "下載 1:1 PDF",
+  "preparing": "正在產生 PDF…",
+  "printHint": "請以實際大小（100%）列印。比例尺應為 50 mm。",
+  "largerSheet": "此展開圖需要更大的紙張。PDF 使用自訂頁面尺寸，讓範本維持 1:1。",
+  "invalidDimensions": "請輸入大於零的寬度、深度及高度。",
+  "tooLarge": "此展開圖無法放入單頁 PDF，請縮小盒子尺寸。",
+  "exportError": "無法產生 PDF，請重試下載。"
+}

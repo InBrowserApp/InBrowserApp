@@ -3538,6 +3538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "pdf",
+    name: "Gerador de facas para cartuchos com abas invertidas",
+    slug: "tuck-end-box-dieline-generator",
+  },
+  {
     category: "document",
     name: "Conversor de Typst para PDF",
     slug: "typst-to-pdf-converter",

@@ -3538,6 +3538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "pdf",
+    name: "إنشاء قالب قص لعلبة كرتون بلسان إدخال",
+    slug: "tuck-end-box-dieline-generator",
+  },
+  {
     category: "document",
     name: "محوّل Typst إلى PDF",
     slug: "typst-to-pdf-converter",

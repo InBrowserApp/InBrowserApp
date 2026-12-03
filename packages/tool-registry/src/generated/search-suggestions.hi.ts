@@ -3538,6 +3538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "pdf",
+    name: "टक-एंड कार्टन डाईलाइन जनरेटर",
+    slug: "tuck-end-box-dieline-generator",
+  },
+  {
     category: "document",
     name: "Typst से PDF कन्वर्टर",
     slug: "typst-to-pdf-converter",

@@ -1,0 +1,21 @@
+{
+  "width": "Bredd",
+  "depth": "Djup",
+  "height": "Höjd",
+  "dimensions": "Askens panelmått (mm)",
+  "paper": "Pappersformat",
+  "custom": "Anpassat format",
+  "sheet": "PDF-sida",
+  "template": "Utbredd mall",
+  "preview": "Förhandsvisning av stansmallen",
+  "cut": "Skärlinje",
+  "fold": "Viklinje",
+  "glue": "Limflik",
+  "download": "Ladda ner PDF i skala 1:1",
+  "preparing": "Förbereder PDF…",
+  "printHint": "Skriv ut i faktisk storlek (100 %). Skalstrecket ska vara 50 mm långt.",
+  "largerSheet": "Mallen behöver ett större ark. PDF-filen får ett anpassat sidformat som behåller skalan 1:1.",
+  "invalidDimensions": "Ange bredd, djup och höjd som är större än noll.",
+  "tooLarge": "Mallen är för stor för en enda PDF-sida. Minska askens mått.",
+  "exportError": "Det gick inte att skapa PDF-filen. Försök ladda ner den igen."
+}

@@ -65046,6 +65046,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "tuck-end-box-dieline-generator",
+    language: "ar",
+  },
+  {
+    slug: "tuck-end-box-dieline-generator",
+    language: "de",
+  },
+  {
+    slug: "tuck-end-box-dieline-generator",
+    language: "en",
+  },
+  {
+    slug: "tuck-end-box-dieline-generator",
+    language: "es",
+  },
+  {
+    slug: "tuck-end-box-dieline-generator",
+    language: "fr",
+  },
+  {
+    slug: "tuck-end-box-dieline-generator",
+    language: "he",
+  },
+  {
+    slug: "tuck-end-box-dieline-generator",
+    language: "hi",
+  },
+  {
+    slug: "tuck-end-box-dieline-generator",
+    language: "id",
+  },
+  {
+    slug: "tuck-end-box-dieline-generator",
+    language: "it",
+  },
+  {
+    slug: "tuck-end-box-dieline-generator",
+    language: "ja",
+  },
+  {
+    slug: "tuck-end-box-dieline-generator",
+    language: "ko",
+  },
+  {
+    slug: "tuck-end-box-dieline-generator",
+    language: "ms",
+  },
+  {
+    slug: "tuck-end-box-dieline-generator",
+    language: "nl",
+  },
+  {
+    slug: "tuck-end-box-dieline-generator",
+    language: "no",
+  },
+  {
+    slug: "tuck-end-box-dieline-generator",
+    language: "pl",
+  },
+  {
+    slug: "tuck-end-box-dieline-generator",
+    language: "pt",
+  },
+  {
+    slug: "tuck-end-box-dieline-generator",
+    language: "ru",
+  },
+  {
+    slug: "tuck-end-box-dieline-generator",
+    language: "sv",
+  },
+  {
+    slug: "tuck-end-box-dieline-generator",
+    language: "th",
+  },
+  {
+    slug: "tuck-end-box-dieline-generator",
+    language: "tr",
+  },
+  {
+    slug: "tuck-end-box-dieline-generator",
+    language: "vi",
+  },
+  {
+    slug: "tuck-end-box-dieline-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "tuck-end-box-dieline-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "typst-to-pdf-converter",
     language: "ar",
   },

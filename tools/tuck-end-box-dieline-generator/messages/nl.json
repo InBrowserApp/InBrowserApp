@@ -1,0 +1,21 @@
+{
+  "width": "Breedte",
+  "depth": "Diepte",
+  "height": "Hoogte",
+  "dimensions": "Afmetingen van de doospanelen (mm)",
+  "paper": "Papierformaat",
+  "custom": "Aangepast formaat",
+  "sheet": "PDF-pagina",
+  "template": "Uitslag",
+  "preview": "Voorbeeld van de stanstekening",
+  "cut": "Snijlijn",
+  "fold": "Vouwlijn",
+  "glue": "Lijmklep",
+  "download": "Download PDF op schaal 1:1",
+  "preparing": "PDF voorbereiden…",
+  "printHint": "Druk af op ware grootte (100%). De maatstreep moet 50 mm lang zijn.",
+  "largerSheet": "De uitslag past niet op dit vel. De PDF krijgt een aangepast paginaformaat om de schaal 1:1 te behouden.",
+  "invalidDimensions": "Vul een breedte, diepte en hoogte groter dan nul in.",
+  "tooLarge": "De uitslag is te groot voor één PDF-pagina. Verklein de doos.",
+  "exportError": "De PDF kon niet worden aangemaakt. Probeer opnieuw te downloaden."
+}

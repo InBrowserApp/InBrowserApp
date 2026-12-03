@@ -3538,6 +3538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "pdf",
+    name: "Pembuat Pola Kotak Karton Tutup Selip",
+    slug: "tuck-end-box-dieline-generator",
+  },
+  {
     category: "document",
     name: "Konverter Typst ke PDF",
     slug: "typst-to-pdf-converter",

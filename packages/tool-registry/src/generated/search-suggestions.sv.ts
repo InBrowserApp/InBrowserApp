@@ -3538,6 +3538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "pdf",
+    name: "Skapa stansmall för kartongask med insticksflikar",
+    slug: "tuck-end-box-dieline-generator",
+  },
+  {
     category: "document",
     name: "Konverterare från Typst till PDF",
     slug: "typst-to-pdf-converter",

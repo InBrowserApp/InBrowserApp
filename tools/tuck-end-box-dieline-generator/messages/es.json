@@ -1,0 +1,21 @@
+{
+  "width": "Ancho",
+  "depth": "Profundidad",
+  "height": "Altura",
+  "dimensions": "Medidas de los paneles (mm)",
+  "paper": "Tamaño del papel",
+  "custom": "Tamaño personalizado",
+  "sheet": "Página del PDF",
+  "template": "Plantilla desplegada",
+  "preview": "Vista previa del troquel",
+  "cut": "Línea de corte",
+  "fold": "Línea de doblez",
+  "glue": "Pestaña de pegado",
+  "download": "Descargar PDF a escala 1:1",
+  "preparing": "Preparando el PDF…",
+  "printHint": "Imprime a tamaño real (100 %). La barra de escala debe medir 50 mm.",
+  "largerSheet": "La plantilla necesita una hoja más grande. El PDF usa un tamaño personalizado para conservar la escala 1:1.",
+  "invalidDimensions": "Introduce un ancho, una profundidad y una altura mayores que cero.",
+  "tooLarge": "La plantilla no cabe en una sola página de PDF. Reduce las medidas de la caja.",
+  "exportError": "No se pudo crear el PDF. Intenta descargarlo de nuevo."
+}

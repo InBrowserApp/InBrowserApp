@@ -1,0 +1,21 @@
+{
+  "width": "Breite",
+  "depth": "Tiefe",
+  "height": "Höhe",
+  "dimensions": "Maße der Schachtelflächen (mm)",
+  "paper": "Papierformat",
+  "custom": "Benutzerdefiniertes Format",
+  "sheet": "PDF-Seite",
+  "template": "Flache Vorlage",
+  "preview": "Stanzkontur-Vorschau",
+  "cut": "Schnittlinie",
+  "fold": "Falzlinie",
+  "glue": "Klebelasche",
+  "download": "PDF 1:1 herunterladen",
+  "preparing": "PDF wird erstellt…",
+  "printHint": "In tatsächlicher Größe (100 %) drucken. Der Maßstab muss 50 mm lang sein.",
+  "largerSheet": "Diese Vorlage benötigt ein größeres Blatt. Das PDF erhält ein benutzerdefiniertes Seitenformat, damit die Vorlage im Maßstab 1:1 bleibt.",
+  "invalidDimensions": "Gib Breite, Tiefe und Höhe größer als null ein.",
+  "tooLarge": "Diese Vorlage ist für eine einzelne PDF-Seite zu groß. Verkleinere die Schachtelmaße.",
+  "exportError": "Das PDF konnte nicht erstellt werden. Versuche den Download erneut."
+}

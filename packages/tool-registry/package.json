@@ -714,6 +714,7 @@
     "@tool/torrent-file-viewer": "workspace:*",
     "@tool/tournament-bracket-scheduler": "workspace:*",
     "@tool/transparent-image-trimmer": "workspace:*",
+    "@tool/tuck-end-box-dieline-generator": "workspace:*",
     "@tool/typst-to-pdf-converter": "workspace:*",
     "@tool/typst-viewer": "workspace:*",
     "@tool/ulid-generator": "workspace:*",

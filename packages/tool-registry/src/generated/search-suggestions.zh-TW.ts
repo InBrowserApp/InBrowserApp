@@ -3538,6 +3538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "pdf",
+    name: "插舌盒刀模展開圖產生器",
+    slug: "tuck-end-box-dieline-generator",
+  },
+  {
     category: "document",
     name: "Typst 轉 PDF 轉換器",
     slug: "typst-to-pdf-converter",

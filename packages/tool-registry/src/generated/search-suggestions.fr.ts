@@ -3538,6 +3538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "pdf",
+    name: "Générateur de gabarit pour étui à pattes rentrantes",
+    slug: "tuck-end-box-dieline-generator",
+  },
+  {
     category: "document",
     name: "Convertisseur Typst en PDF",
     slug: "typst-to-pdf-converter",

@@ -3538,6 +3538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "pdf",
+    name: "Stanzkontur-Generator für Faltschachteln mit Einstecklaschen",
+    slug: "tuck-end-box-dieline-generator",
+  },
+  {
     category: "document",
     name: "Typst-zu-PDF-Konverter",
     slug: "typst-to-pdf-converter",

@@ -3538,6 +3538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "pdf",
+    name: "Генератор развёртки коробки со встречными клапанами",
+    slug: "tuck-end-box-dieline-generator",
+  },
+  {
     category: "document",
     name: "Конвертер Typst в PDF",
     slug: "typst-to-pdf-converter",

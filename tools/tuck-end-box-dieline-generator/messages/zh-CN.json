@@ -1,0 +1,21 @@
+{
+  "width": "宽度",
+  "depth": "深度",
+  "height": "高度",
+  "dimensions": "盒面尺寸（mm）",
+  "paper": "纸张尺寸",
+  "custom": "自定义尺寸",
+  "sheet": "PDF 页面",
+  "template": "平面模板",
+  "preview": "刀模展开图预览",
+  "cut": "裁切线",
+  "fold": "折线",
+  "glue": "糊口",
+  "download": "下载 1:1 PDF",
+  "preparing": "正在生成 PDF…",
+  "printHint": "请按实际大小（100%）打印。比例尺应为 50 mm。",
+  "largerSheet": "此展开图需要更大的纸张。PDF 使用自定义页面尺寸，以保持模板为 1:1。",
+  "invalidDimensions": "请输入大于零的宽度、深度和高度。",
+  "tooLarge": "此展开图无法放入单页 PDF，请减小盒子尺寸。",
+  "exportError": "无法生成 PDF，请重试下载。"
+}

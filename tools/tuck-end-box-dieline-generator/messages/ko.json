@@ -1,0 +1,21 @@
+{
+  "width": "너비",
+  "depth": "깊이",
+  "height": "높이",
+  "dimensions": "상자 면 치수(mm)",
+  "paper": "용지 크기",
+  "custom": "사용자 지정 크기",
+  "sheet": "PDF 페이지",
+  "template": "전개도",
+  "preview": "칼선 도면 미리보기",
+  "cut": "칼선",
+  "fold": "접는 선",
+  "glue": "접착 날개",
+  "download": "1:1 PDF 다운로드",
+  "preparing": "PDF 만드는 중…",
+  "printHint": "실제 크기(100%)로 인쇄하세요. 인쇄한 눈금 막대의 길이가 50 mm인지 확인하세요.",
+  "largerSheet": "전개도가 선택한 용지보다 큽니다. 1:1 배율을 유지하도록 PDF에 사용자 지정 용지 크기를 적용합니다.",
+  "invalidDimensions": "너비, 깊이, 높이에 0보다 큰 값을 입력하세요.",
+  "tooLarge": "전개도가 너무 커서 PDF 한 페이지에 들어가지 않습니다. 상자 치수를 줄이세요.",
+  "exportError": "PDF를 만들지 못했습니다. 다운로드를 다시 시도하세요."
+}
