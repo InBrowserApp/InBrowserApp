@@ -1,4 +1,8 @@
 {
+  "downloadTxt": "下載 TXT",
+  "copyTextFailed": "複製失敗",
+  "copyText": "複製文字",
+  "copiedText": "已複製",
   "choosePdf": "選擇 PDF",
   "changePdf": "更換 PDF",
   "dropHint": "將掃描的 PDF 拖曳到這裡，或從裝置選擇檔案。",

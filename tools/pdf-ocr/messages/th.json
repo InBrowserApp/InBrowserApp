@@ -1,4 +1,8 @@
 {
+  "downloadTxt": "ดาวน์โหลด TXT",
+  "copyTextFailed": "คัดลอกไม่สำเร็จ",
+  "copyText": "คัดลอกข้อความ",
+  "copiedText": "คัดลอกแล้ว",
   "choosePdf": "เลือกไฟล์ PDF",
   "changePdf": "เปลี่ยนไฟล์ PDF",
   "dropHint": "ลาก PDF ที่สแกนมาวางที่นี่ หรือเลือกไฟล์จากอุปกรณ์",

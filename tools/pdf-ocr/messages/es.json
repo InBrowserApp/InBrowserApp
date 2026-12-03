@@ -1,4 +1,8 @@
 {
+  "downloadTxt": "Descargar TXT",
+  "copyTextFailed": "No se pudo copiar",
+  "copyText": "Copiar texto",
+  "copiedText": "Copiado",
   "choosePdf": "Elegir un PDF",
   "changePdf": "Cambiar PDF",
   "dropHint": "Suelta aquí un PDF escaneado o elige uno de tu dispositivo.",

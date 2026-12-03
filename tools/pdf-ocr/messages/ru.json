@@ -1,4 +1,8 @@
 {
+  "downloadTxt": "Скачать TXT",
+  "copyTextFailed": "Не удалось скопировать",
+  "copyText": "Копировать",
+  "copiedText": "Скопировано",
   "choosePdf": "Выбрать PDF",
   "changePdf": "Заменить PDF",
   "dropHint": "Перетащите сюда отсканированный PDF или выберите файл на устройстве.",

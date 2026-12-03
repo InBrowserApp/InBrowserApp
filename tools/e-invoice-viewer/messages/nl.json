@@ -1,4 +1,8 @@
 {
+  "paymentReference": "Betalingskenmerk",
+  "copyTextFailed": "Kopiëren mislukt",
+  "copyText": "Tekst kopiëren",
+  "copiedText": "Gekopieerd",
   "chooseFile": "Factuur kiezen",
   "changeFile": "Andere factuur openen",
   "dropHint": "of sleep een factuur hierheen",

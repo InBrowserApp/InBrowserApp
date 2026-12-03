@@ -1,3 +1,4 @@
+import { CopyTableButton } from "@workspace/ui/components/tool/copy-table-button"
 import { useMemo, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -79,12 +80,13 @@ export function Editor({
     setPage(0)
   }
 
+  function records(indexes: number[]) {
+    return (hasHeader ? [0, ...indexes] : indexes).map((index) => rows[index]!)
+  }
+
   function download(indexes: number[]) {
     const { format } = source
-    const records = (hasHeader ? [0, ...indexes] : indexes).map(
-      (index) => rows[index]!
-    )
-    const text = serializeCsv(records, columnOrder, format)
+    const text = serializeCsv(records(indexes), columnOrder, format)
     const blob = new Blob([encodeCsv(text, format)], {
       type:
         format.extension === "tsv" ? "text/tab-separated-values" : "text/csv",
@@ -166,6 +168,15 @@ export function Editor({
             />
             {m.firstRowHeader}
           </label>
+          <CopyTableButton
+            rows={() =>
+              records(matches).map((row) =>
+                columnOrder.map((column) => row[column] ?? "")
+              )
+            }
+            messages={m}
+            disabled={!matches.length}
+          />
           <div className="isolate inline-flex">
             <Button
               className={filtered ? "rounded-e-none" : undefined}

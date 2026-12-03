@@ -1,4 +1,7 @@
 {
+  "copyData": "Daten kopieren",
+  "dataCopied": "Kopiert",
+  "dataCopyFailed": "Die Daten können nicht kopiert werden. Markieren Sie sie im Ausgabebereich oder laden Sie die exportierte Datei herunter.",
   "choosePdf": "PDF auswählen",
   "changePdf": "PDF wechseln",
   "dropPdf": "oder hierher ziehen",

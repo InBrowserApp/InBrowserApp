@@ -1,4 +1,7 @@
 {
+  "copyReport": "Copia rapporto",
+  "copied": "Copiato",
+  "copyFailed": "Copia non riuscita",
   "open": "Scegli PDF",
   "change": "Cambia PDF",
   "drop": "Scegli un PDF o trascinalo qui",

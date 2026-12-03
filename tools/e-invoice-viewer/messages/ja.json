@@ -1,4 +1,8 @@
 {
+  "paymentReference": "支払い参照番号",
+  "copyTextFailed": "コピーに失敗しました",
+  "copyText": "テキストをコピー",
+  "copiedText": "コピー済み",
   "chooseFile": "請求書を選択",
   "changeFile": "別の請求書を開く",
   "dropHint": "またはここに請求書をドロップ",

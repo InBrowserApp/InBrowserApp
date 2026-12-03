@@ -1,4 +1,7 @@
 {
+  "copyReport": "העתקת דוח",
+  "copied": "הועתק",
+  "copyFailed": "ההעתקה נכשלה",
   "open": "בחירת PDF",
   "change": "החלפת PDF",
   "drop": "בחרו קובץ PDF או גררו אותו לכאן",

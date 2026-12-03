@@ -1,4 +1,7 @@
 {
+  "copyData": "Salin data",
+  "dataCopied": "Disalin",
+  "dataCopyFailed": "Data tidak dapat disalin. Pilih data di area hasil atau unduh file hasil ekspor.",
   "choosePdf": "Pilih PDF",
   "changePdf": "Ganti PDF",
   "dropPdf": "atau letakkan file di sini",

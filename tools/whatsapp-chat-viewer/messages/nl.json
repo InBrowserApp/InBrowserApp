@@ -1,4 +1,7 @@
 {
+  "copyTextFailed": "Kopiëren mislukt",
+  "copyText": "Tekst kopiëren",
+  "copiedText": "Gekopieerd",
   "open": "Geëxporteerde chat openen",
   "drop": "Of sleep een WhatsApp-bestand (.txt of .zip) hierheen",
   "sample": "Probeer een voorbeeld",

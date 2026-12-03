@@ -1,3 +1,4 @@
+import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import type { ReactNode } from "react"
 import { Building2, ContactRound, ReceiptText } from "@workspace/ui/icons"
 import { cn } from "@workspace/ui/lib/utils"
@@ -6,6 +7,27 @@ import type { Invoice, Party } from "./core/model"
 import type English from "./messages/en.json"
 
 type Row = readonly [label: string, value: string]
+function CopyField({
+  label,
+  value,
+  messages,
+}: {
+  label: string
+  value: string
+  messages: typeof English
+}) {
+  return (
+    <ToolCopyButton
+      value={value}
+      size="icon-sm"
+      ariaLabel={`${messages.copyText} · ${label}`}
+      copyLabel={messages.copyText}
+      copiedLabel={messages.copiedText}
+      failedLabel={messages.copyTextFailed}
+    />
+  )
+}
+
 type Format = ReturnType<typeof invoiceFormatters>
 
 function Details({ rows, className }: { rows: Row[]; className?: string }) {
@@ -201,6 +223,15 @@ export function InvoiceView({
           >
             <span className="sr-only">{m.invoiceNumber} </span>
             <bdi>{invoice.number}</bdi>
+            {invoice.number && (
+              <span className="ms-2 inline-flex align-middle">
+                <CopyField
+                  label={m.invoiceNumber}
+                  value={invoice.number}
+                  messages={m}
+                />
+              </span>
+            )}
           </h2>
           <p className="text-xs text-muted-foreground">
             <bdi>{[source, invoice.currency].filter(Boolean).join(" · ")}</bdi>
@@ -214,6 +245,17 @@ export function InvoiceView({
             [m.buyerReference, invoice.buyerReference],
           ]}
         />
+        {invoice.paymentReference && (
+          <div className="flex flex-wrap items-center gap-2 text-sm">
+            <span className="text-muted-foreground">{m.paymentReference}</span>
+            <bdi className="wrap-anywhere">{invoice.paymentReference}</bdi>
+            <CopyField
+              label={m.paymentReference}
+              value={invoice.paymentReference}
+              messages={m}
+            />
+          </div>
+        )}
       </header>
       <div className="space-y-6 p-4 sm:p-6">
         <div className="grid gap-3 sm:grid-cols-2">
@@ -268,6 +310,13 @@ export function InvoiceView({
                       <dt className="text-sm font-semibold">{m.amountDue}</dt>
                       <dd className="text-xl font-semibold wrap-anywhere tabular-nums">
                         <bdi>{format.amount(totals.amountDue)}</bdi>
+                        <span className="ms-2 inline-flex align-middle">
+                          <CopyField
+                            label={m.amountDue}
+                            value={format.amount(totals.amountDue)}
+                            messages={m}
+                          />
+                        </span>
                       </dd>
                     </div>
                   </dl>

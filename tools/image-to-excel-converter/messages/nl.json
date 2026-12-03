@@ -1,4 +1,7 @@
 {
+  "copyData": "Gegevens kopiëren",
+  "dataCopied": "Gekopieerd",
+  "dataCopyFailed": "De gegevens kunnen niet worden gekopieerd. Selecteer ze in de uitvoer of download het geëxporteerde bestand.",
   "image": "Bronafbeelding",
   "chooseImage": "Afbeelding kiezen",
   "changeImage": "Andere afbeelding kiezen",

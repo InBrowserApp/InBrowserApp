@@ -1,4 +1,8 @@
 {
+  "downloadTxt": "TXT indir",
+  "copyTextFailed": "Kopyalanamadı",
+  "copyText": "Metni kopyala",
+  "copiedText": "Kopyalandı",
   "choosePdf": "PDF seç",
   "changePdf": "PDF'yi değiştir",
   "dropHint": "Taranmış bir PDF'yi buraya sürükleyip bırakın ya da cihazınızdan seçin.",

@@ -1,4 +1,8 @@
 {
+  "paymentReference": "Zahlungsreferenz",
+  "copyTextFailed": "Kopieren fehlgeschlagen",
+  "copyText": "Text kopieren",
+  "copiedText": "Kopiert",
   "chooseFile": "Rechnung auswählen",
   "changeFile": "Andere Rechnung öffnen",
   "dropHint": "oder Rechnung hier ablegen",

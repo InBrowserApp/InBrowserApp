@@ -1,4 +1,7 @@
 {
+  "copyData": "複製資料",
+  "dataCopied": "已複製",
+  "dataCopyFailed": "無法複製資料。請在輸出區域選取資料，或下載匯出的檔案。",
   "image": "原始圖片",
   "chooseImage": "選擇圖片",
   "changeImage": "更換圖片",

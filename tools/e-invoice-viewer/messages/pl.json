@@ -1,4 +1,8 @@
 {
+  "paymentReference": "Numer referencyjny płatności",
+  "copyTextFailed": "Nie udało się skopiować",
+  "copyText": "Kopiuj tekst",
+  "copiedText": "Skopiowano",
   "chooseFile": "Wybierz fakturę",
   "changeFile": "Otwórz inną fakturę",
   "dropHint": "Lub upuść fakturę tutaj",

@@ -1,4 +1,7 @@
 {
+  "copyData": "Verileri kopyala",
+  "dataCopied": "Kopyalandı",
+  "dataCopyFailed": "Veriler kopyalanamadı. Çıktı alanında verileri seçin veya dışa aktarılan dosyayı indirin.",
   "choosePdf": "PDF seç",
   "changePdf": "PDF’yi değiştir",
   "dropPdf": "veya buraya sürükleyip bırakın",

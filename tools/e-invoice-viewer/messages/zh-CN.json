@@ -1,4 +1,8 @@
 {
+  "paymentReference": "付款参考号",
+  "copyTextFailed": "复制失败",
+  "copyText": "复制文本",
+  "copiedText": "已复制",
   "chooseFile": "选择发票",
   "changeFile": "更换发票",
   "dropHint": "或将发票拖放到此处",

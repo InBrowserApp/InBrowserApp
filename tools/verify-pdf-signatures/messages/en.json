@@ -1,4 +1,7 @@
 {
+  "copyReport": "Copy report",
+  "copied": "Copied",
+  "copyFailed": "Copy failed",
   "open": "Choose PDF",
   "change": "Change PDF",
   "drop": "Choose a PDF or drop it here",

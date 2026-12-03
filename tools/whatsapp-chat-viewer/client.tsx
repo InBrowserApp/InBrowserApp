@@ -1,3 +1,4 @@
+import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { useEffect, useMemo, useRef, useState } from "react"
 import { createPortal, flushSync } from "react-dom"
 
@@ -208,6 +209,26 @@ function Client({ lang, messages }: Props) {
               <Upload aria-hidden="true" data-icon="inline-start" />
               {messages.replace}
             </Button>
+            <ToolCopyButton
+              value={() =>
+                matched
+                  .map((entry) => {
+                    const head = [
+                      dateOf(entry, order),
+                      entry.time,
+                      entry.sender,
+                    ]
+                      .filter(Boolean)
+                      .join(" ")
+                    return `${head} — ${entry.text}`
+                  })
+                  .join("\n\n")
+              }
+              copyLabel={messages.copyText}
+              copiedLabel={messages.copiedText}
+              failedLabel={messages.copyTextFailed}
+              disabled={!matched.length}
+            />
             <Button type="button" onClick={print} disabled={!matched.length}>
               <Printer aria-hidden="true" data-icon="inline-start" />
               {messages.print}

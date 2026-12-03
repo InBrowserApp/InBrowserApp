@@ -1,4 +1,8 @@
 {
+  "downloadTxt": "הורדת TXT",
+  "copyTextFailed": "ההעתקה נכשלה",
+  "copyText": "העתקת טקסט",
+  "copiedText": "הועתק",
   "choosePdf": "בחירת קובץ PDF",
   "changePdf": "החלפת קובץ PDF",
   "dropHint": "גררו לכאן קובץ PDF סרוק או בחרו קובץ מהמכשיר.",

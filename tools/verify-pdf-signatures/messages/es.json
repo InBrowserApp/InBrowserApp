@@ -1,4 +1,7 @@
 {
+  "copyReport": "Copiar informe",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar",
   "open": "Elegir PDF",
   "change": "Cambiar PDF",
   "drop": "Elige un PDF o arrástralo aquí",

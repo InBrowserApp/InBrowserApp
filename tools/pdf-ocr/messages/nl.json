@@ -1,4 +1,8 @@
 {
+  "downloadTxt": "TXT downloaden",
+  "copyTextFailed": "Kopiëren mislukt",
+  "copyText": "Tekst kopiëren",
+  "copiedText": "Gekopieerd",
   "choosePdf": "PDF kiezen",
   "changePdf": "Andere PDF kiezen",
   "dropHint": "Sleep hier een gescande PDF naartoe of kies er een op je apparaat.",

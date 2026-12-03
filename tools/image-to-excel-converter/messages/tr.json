@@ -1,4 +1,7 @@
 {
+  "copyData": "Verileri kopyala",
+  "dataCopied": "Kopyalandı",
+  "dataCopyFailed": "Veriler kopyalanamadı. Çıktı alanında verileri seçin veya dışa aktarılan dosyayı indirin.",
   "image": "Kaynak görsel",
   "chooseImage": "Görsel seç",
   "changeImage": "Görseli değiştir",

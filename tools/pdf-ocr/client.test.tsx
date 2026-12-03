@@ -44,7 +44,12 @@ it("recognizes a dropped PDF in the selected language and offers the named resul
       total: 2,
       fraction: 0.5,
     })
-    return { status: "ready", blob: new Blob(["result"]), skippedPages: true }
+    return {
+      status: "ready",
+      blob: new Blob(["result"]),
+      skippedPages: true,
+      text: "Recognized text",
+    }
   })
   const { start } = openTool("zh-CN")
   fireEvent.click(screen.getByLabelText(messages.includeEnglish))
@@ -83,7 +88,9 @@ it("lets a cancelled run be retried and discards its late result", async () => {
     name: messages.downloadOriginal,
   })
   expect(download.getAttribute("download")).toBe(scan.name)
-  await act(async () => finishPrevious({ status: "alreadySearchable" }))
+  await act(async () =>
+    finishPrevious({ status: "alreadySearchable", text: "Existing" })
+  )
   expect(screen.getByRole("status").textContent).toBe(messages.noText)
 })
 

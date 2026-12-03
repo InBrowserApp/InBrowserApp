@@ -1,4 +1,8 @@
 {
+  "downloadTxt": "TXT 다운로드",
+  "copyTextFailed": "복사 실패",
+  "copyText": "텍스트 복사",
+  "copiedText": "복사됨",
   "choosePdf": "PDF 선택",
   "changePdf": "PDF 변경",
   "dropHint": "스캔한 PDF를 여기에 놓거나 기기에서 선택하세요.",

@@ -1,4 +1,8 @@
 {
+  "downloadTxt": "Tải TXT",
+  "copyTextFailed": "Sao chép thất bại",
+  "copyText": "Sao chép",
+  "copiedText": "Đã sao chép",
   "choosePdf": "Chọn PDF",
   "changePdf": "Đổi PDF",
   "dropHint": "Thả tệp PDF bản quét vào đây hoặc chọn tệp từ thiết bị.",

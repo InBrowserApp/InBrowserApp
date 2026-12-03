@@ -1,4 +1,7 @@
 {
+  "copyTextFailed": "कॉपी विफल",
+  "copyText": "टेक्स्ट copy करें",
+  "copiedText": "Copy हो गया",
   "open": "एक्सपोर्ट की गई चैट खोलें",
   "drop": "या WhatsApp की .txt या .zip फ़ाइल यहाँ छोड़ें",
   "sample": "उदाहरण आज़माएँ",

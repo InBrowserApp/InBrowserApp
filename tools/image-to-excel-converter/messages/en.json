@@ -1,4 +1,7 @@
 {
+  "copyData": "Copy data",
+  "dataCopied": "Copied",
+  "dataCopyFailed": "Unable to copy the data. Select it in the output area or download the exported file.",
   "image": "Source image",
   "chooseImage": "Choose image",
   "changeImage": "Change image",

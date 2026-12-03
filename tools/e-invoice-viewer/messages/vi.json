@@ -1,4 +1,8 @@
 {
+  "paymentReference": "Mã tham chiếu thanh toán",
+  "copyTextFailed": "Sao chép thất bại",
+  "copyText": "Sao chép",
+  "copiedText": "Đã sao chép",
   "chooseFile": "Chọn hóa đơn",
   "changeFile": "Mở hóa đơn khác",
   "dropHint": "hoặc thả hóa đơn vào đây",

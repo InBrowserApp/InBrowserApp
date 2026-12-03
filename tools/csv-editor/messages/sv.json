@@ -1,4 +1,7 @@
 {
+  "copyData": "Kopiera data",
+  "dataCopied": "Kopierat",
+  "dataCopyFailed": "Det går inte att kopiera data. Markera dem i resultatområdet eller ladda ner den exporterade filen.",
   "openFile": "Öppna fil",
   "pasteCsv": "Klistra in data",
   "tryExample": "Prova ett exempel",

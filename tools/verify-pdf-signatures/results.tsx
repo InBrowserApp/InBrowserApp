@@ -1,3 +1,4 @@
+import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { useEffect, useId, useRef, type ReactNode } from "react"
 
 import {
@@ -75,6 +76,26 @@ function Entry({
             {m[`${status}Detail`]}
           </p>
         </div>
+      </div>
+      <div className="px-4 pb-3">
+        <ToolCopyButton
+          value={[
+            title,
+            m[status],
+            m[`${status}Detail`],
+            certificate?.holder,
+            recordedAt && Number.isFinite(recordedAt.getTime())
+              ? dates.format(recordedAt)
+              : "",
+            certificate?.fingerprint,
+          ]
+            .filter(Boolean)
+            .join("\n")}
+          ariaLabel={`${m.copyReport} · ${title}`}
+          copyLabel={m.copyReport}
+          copiedLabel={m.copied}
+          failedLabel={m.copyFailed}
+        />
       </div>
       {(field || format || recordedAt || certificate) && (
         <details className="group border-t">

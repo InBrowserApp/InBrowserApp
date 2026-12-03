@@ -1,4 +1,7 @@
 {
+  "copyTextFailed": "복사 실패",
+  "copyText": "텍스트 복사",
+  "copiedText": "복사됨",
   "open": "내보낸 대화 열기",
   "drop": "또는 WhatsApp .txt 또는 .zip 파일을 여기에 놓으세요",
   "sample": "예제 사용해 보기",

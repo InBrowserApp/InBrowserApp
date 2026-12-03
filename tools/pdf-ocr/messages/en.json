@@ -1,4 +1,8 @@
 {
+  "downloadTxt": "Download TXT",
+  "copyTextFailed": "Copy failed",
+  "copyText": "Copy text",
+  "copiedText": "Copied",
   "choosePdf": "Choose a PDF",
   "changePdf": "Change PDF",
   "dropHint": "Drop a scanned PDF here or choose one from your device.",

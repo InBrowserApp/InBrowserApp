@@ -70,6 +70,7 @@ export function readCii(root: Element): Invoice {
     const taxCurrency = attribute(total, "currencyID")
     return !taxCurrency || taxCurrency === currency
   })
+  const paymentReference = text(settlement, "PaymentReference")
   return {
     syntax: "CII",
     creditNote: isCreditType(text(document, "TypeCode")),
@@ -79,6 +80,7 @@ export function readCii(root: Element): Invoice {
       terms
         .map((term) => text(term, "DueDateDateTime", "DateTimeString"))
         .find(Boolean) ?? "",
+    ...(paymentReference ? { paymentReference } : {}),
     buyerReference: text(agreement, "BuyerReference"),
     currency,
     seller: readParty(agreement, "SellerTradeParty"),

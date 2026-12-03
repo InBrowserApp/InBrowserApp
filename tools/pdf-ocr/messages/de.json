@@ -1,4 +1,8 @@
 {
+  "downloadTxt": "TXT herunterladen",
+  "copyTextFailed": "Kopieren fehlgeschlagen",
+  "copyText": "Text kopieren",
+  "copiedText": "Kopiert",
   "choosePdf": "PDF auswählen",
   "changePdf": "PDF wechseln",
   "dropHint": "Ziehe eine gescannte PDF-Datei hierher oder wähle sie auf deinem Gerät aus.",

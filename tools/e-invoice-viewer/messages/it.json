@@ -1,4 +1,8 @@
 {
+  "paymentReference": "Riferimento di pagamento",
+  "copyTextFailed": "Copia non riuscita",
+  "copyText": "Copia testo",
+  "copiedText": "Copiato",
   "chooseFile": "Scegli una fattura",
   "changeFile": "Apri un’altra fattura",
   "dropHint": "oppure trascina qui una fattura",

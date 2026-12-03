@@ -1,4 +1,8 @@
 {
+  "paymentReference": "결제 참조 번호",
+  "copyTextFailed": "복사 실패",
+  "copyText": "텍스트 복사",
+  "copiedText": "복사됨",
   "chooseFile": "청구서 선택",
   "changeFile": "다른 청구서 열기",
   "dropHint": "또는 여기에 청구서 놓기",

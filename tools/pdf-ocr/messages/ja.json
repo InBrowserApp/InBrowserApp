@@ -1,4 +1,8 @@
 {
+  "downloadTxt": "TXTをダウンロード",
+  "copyTextFailed": "コピーに失敗しました",
+  "copyText": "テキストをコピー",
+  "copiedText": "コピー済み",
   "choosePdf": "PDF を選択",
   "changePdf": "PDF を変更",
   "dropHint": "スキャンした PDF をここにドロップするか、端末から選択してください。",

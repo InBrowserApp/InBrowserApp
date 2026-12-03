@@ -1,4 +1,7 @@
 {
+  "copyTextFailed": "Copy failed",
+  "copyText": "Copy text",
+  "copiedText": "Copied",
   "open": "Open chat export",
   "drop": "Or drop a WhatsApp .txt or .zip file here",
   "sample": "Try a sample",

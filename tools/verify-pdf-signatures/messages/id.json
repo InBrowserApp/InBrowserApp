@@ -1,4 +1,7 @@
 {
+  "copyReport": "Salin laporan",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
   "open": "Pilih PDF",
   "change": "Ganti PDF",
   "drop": "Pilih PDF atau seret ke sini",

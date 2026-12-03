@@ -1,4 +1,8 @@
 {
+  "downloadTxt": "Muat turun TXT",
+  "copyTextFailed": "Gagal menyalin",
+  "copyText": "Salin teks",
+  "copiedText": "Disalin",
   "choosePdf": "Pilih PDF",
   "changePdf": "Tukar PDF",
   "dropHint": "Lepaskan PDF imbasan di sini atau pilih fail daripada peranti anda.",

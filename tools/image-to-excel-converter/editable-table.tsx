@@ -1,3 +1,4 @@
+import { CopyTableButton } from "@workspace/ui/components/tool/copy-table-button"
 import { useState } from "react"
 
 import { outputName } from "@workspace/spreadsheet-conversion"
@@ -67,6 +68,7 @@ export function EditableTable({
           )}
           {m.download}
         </Button>
+        <CopyTableButton rows={() => rows} messages={m} disabled={busy} />
       </CardHeader>
       <ToolPanelCardContent className="gap-3">
         <p className="text-sm text-muted-foreground">{m.editHint}</p>

@@ -1,4 +1,7 @@
 {
+  "copyTextFailed": "复制失败",
+  "copyText": "复制文本",
+  "copiedText": "已复制",
   "open": "打开聊天记录导出文件",
   "drop": "或将 WhatsApp .txt 或 .zip 文件拖放到此处",
   "sample": "试用示例",
