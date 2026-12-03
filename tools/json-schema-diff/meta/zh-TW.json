@@ -1,0 +1,4 @@
+{
+  "name": "JSON Schema 差異比較",
+  "description": "比較兩個 JSON Schema 版本，在 API 發布前找出新增的必要屬性、類型變化，以及新增或移除的列舉值。"
+}

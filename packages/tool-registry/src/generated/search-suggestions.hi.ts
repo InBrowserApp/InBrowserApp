@@ -1824,6 +1824,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON Schema की तुलना",
+    slug: "json-schema-diff",
+  },
+  {
+    category: "json",
     name: "JSON Schema से उदाहरण JSON बनाएँ",
     slug: "json-schema-example-generator",
   },

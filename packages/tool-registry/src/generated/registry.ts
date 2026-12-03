@@ -47718,6 +47718,135 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["json-diff-path", "json-formatter"],
   },
   {
+    slug: "json-schema-diff",
+    category: "json",
+    icon: "file-diff",
+    tags: ["json", "schema", "diff", "compare", "api", "required", "enum"],
+    locales: {
+      ar: {
+        name: "مقارنة إصدارات JSON Schema",
+        description:
+          "قارن إصدارَين من JSON Schema قبل إصدار واجهة API لاكتشاف الخصائص التي أصبحت إلزامية وتغيّرات الأنواع وقيم enum المضافة أو المحذوفة.",
+      },
+      de: {
+        name: "JSON-Schemas vergleichen",
+        description:
+          "Vergleiche zwei Versionen eines JSON-Schemas. Finde vor einem API-Release neue Pflichtfelder, geänderte Typen und hinzugefügte oder entfernte Enum-Werte.",
+      },
+      en: {
+        name: "JSON Schema Diff",
+        description:
+          "Compare two JSON Schema versions to find newly required properties, type changes, and added or removed enum values before an API release.",
+      },
+      es: {
+        name: "Comparar versiones de JSON Schema",
+        description:
+          "Compara dos versiones de JSON Schema y detecta nuevas propiedades obligatorias, cambios de tipo y valores de enumeración añadidos o eliminados antes de publicar una versión de tu API.",
+      },
+      fr: {
+        name: "Comparer des versions de JSON Schema",
+        description:
+          "Comparez deux versions de JSON Schema pour repérer les nouvelles propriétés obligatoires, les changements de type et les valeurs d’énumération ajoutées ou supprimées avant une mise à jour d’API.",
+      },
+      he: {
+        name: "השוואת גרסאות JSON Schema",
+        description:
+          "השוו שתי גרסאות של JSON Schema לפני שחרור גרסת API כדי לזהות מאפייני חובה חדשים, שינויים בסוגי נתונים וערכי enum שנוספו או הוסרו.",
+      },
+      hi: {
+        name: "JSON Schema की तुलना",
+        description:
+          "API रिलीज़ से पहले JSON Schema के दो वर्शन की तुलना करें। देखें कि कौन-सी प्रॉपर्टी अब ज़रूरी हैं, कौन-से डेटा टाइप बदले हैं और कौन-से enum मान जोड़े या हटाए गए हैं।",
+      },
+      id: {
+        name: "Bandingkan JSON Schema",
+        description:
+          "Bandingkan dua versi JSON Schema untuk menemukan properti yang baru diwajibkan, perubahan tipe, serta nilai enum yang ditambahkan atau dihapus sebelum rilis API.",
+      },
+      it: {
+        name: "Confrontare versioni di JSON Schema",
+        description:
+          "Confronta due versioni di JSON Schema per trovare nuove proprietà obbligatorie, modifiche ai tipi e valori enum aggiunti o rimossi prima di rilasciare un aggiornamento dell’API.",
+      },
+      ja: {
+        name: "JSON Schema 差分比較",
+        description:
+          "2つのJSON Schemaのバージョンを比較し、APIリリース前に新たな必須プロパティ、型の変更、enum値の追加や削除を確認します。",
+      },
+      ko: {
+        name: "JSON Schema 차이 비교",
+        description:
+          "두 JSON Schema 버전을 비교하여 API 출시 전에 새 필수 속성, 유형 변경, 추가되거나 제거된 열거형 값을 확인합니다.",
+      },
+      ms: {
+        name: "Bandingkan JSON Schema",
+        description:
+          "Bandingkan dua versi JSON Schema untuk mengesan sifat yang baru diwajibkan, perubahan jenis, serta nilai enum yang ditambah atau dialih keluar sebelum API dilancarkan.",
+      },
+      nl: {
+        name: "JSON Schema-versies vergelijken",
+        description:
+          "Vergelijk twee JSON Schema-versies en vind nieuwe verplichte eigenschappen, typewijzigingen en toegevoegde of verwijderde enumwaarden vóór een API-release.",
+      },
+      no: {
+        name: "Sammenlign JSON Schema-versjoner",
+        description:
+          "Sammenlign to JSON Schema-versjoner for å finne nye obligatoriske egenskaper, endrede typer og enum-verdier som er lagt til eller fjernet før en API-lansering.",
+      },
+      pl: {
+        name: "Porównaj wersje JSON Schema",
+        description:
+          "Porównaj dwie wersje JSON Schema przed wydaniem API. Znajdź nowe wymagane właściwości, zmiany typów oraz dodane i usunięte wartości enum.",
+      },
+      pt: {
+        name: "Comparar versões de JSON Schema",
+        description:
+          "Compare duas versões de JSON Schema para encontrar novas propriedades obrigatórias, mudanças de tipo e valores de enum adicionados ou removidos antes de publicar uma versão da API.",
+      },
+      ru: {
+        name: "Сравнение версий JSON Schema",
+        description:
+          "Сравните две версии JSON Schema перед выпуском API. Найдите свойства, которые стали обязательными, изменения типов и добавленные или удалённые значения enum.",
+      },
+      sv: {
+        name: "Jämför JSON Schema-versioner",
+        description:
+          "Jämför två versioner av ett JSON-schema för att hitta egenskaper som blivit obligatoriska, typändringar och enumvärden som har lagts till eller tagits bort inför en API-release.",
+      },
+      th: {
+        name: "เปรียบเทียบ JSON Schema",
+        description:
+          "เปรียบเทียบ JSON Schema สองเวอร์ชันก่อนเผยแพร่ API เพื่อดูพร็อพเพอร์ตีที่เปลี่ยนเป็นแบบบังคับ ประเภทข้อมูลที่เปลี่ยน และค่า enum ที่เพิ่มหรือลบ",
+      },
+      tr: {
+        name: "JSON Schema Sürümlerini Karşılaştır",
+        description:
+          "API sürümünü yayımlamadan önce iki JSON Schema sürümünü karşılaştırın. Zorunlu hâle gelen özellikleri, tür değişikliklerini ve eklenen ya da kaldırılan enum değerlerini bulun.",
+      },
+      vi: {
+        name: "So sánh JSON Schema",
+        description:
+          "So sánh hai phiên bản JSON Schema để tìm thuộc tính trở thành bắt buộc, thay đổi kiểu dữ liệu và giá trị enum được thêm hoặc xóa trước khi phát hành API.",
+      },
+      "zh-CN": {
+        name: "JSON Schema 差异对比",
+        description:
+          "对比两个 JSON Schema 版本，在 API 发布前找出新增的必需属性、类型变化以及新增或移除的枚举值。",
+      },
+      "zh-TW": {
+        name: "JSON Schema 差異比較",
+        description:
+          "比較兩個 JSON Schema 版本，在 API 發布前找出新增的必要屬性、類型變化，以及新增或移除的列舉值。",
+      },
+    },
+    relatedGroups: ["json-schema", "json-inspection"],
+    relatedTools: [
+      "json-schema-validator",
+      "json-diff-path",
+      "json-schema-example-generator",
+    ],
+  },
+  {
     slug: "json-schema-example-generator",
     category: "json",
     icon: "file-json-2",
@@ -150068,6 +150197,135 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["json-inspection"],
     relatedTools: ["json-diff-path", "json-formatter"],
+  },
+  "json-schema-diff": {
+    slug: "json-schema-diff",
+    category: "json",
+    icon: "file-diff",
+    tags: ["json", "schema", "diff", "compare", "api", "required", "enum"],
+    locales: {
+      ar: {
+        name: "مقارنة إصدارات JSON Schema",
+        description:
+          "قارن إصدارَين من JSON Schema قبل إصدار واجهة API لاكتشاف الخصائص التي أصبحت إلزامية وتغيّرات الأنواع وقيم enum المضافة أو المحذوفة.",
+      },
+      de: {
+        name: "JSON-Schemas vergleichen",
+        description:
+          "Vergleiche zwei Versionen eines JSON-Schemas. Finde vor einem API-Release neue Pflichtfelder, geänderte Typen und hinzugefügte oder entfernte Enum-Werte.",
+      },
+      en: {
+        name: "JSON Schema Diff",
+        description:
+          "Compare two JSON Schema versions to find newly required properties, type changes, and added or removed enum values before an API release.",
+      },
+      es: {
+        name: "Comparar versiones de JSON Schema",
+        description:
+          "Compara dos versiones de JSON Schema y detecta nuevas propiedades obligatorias, cambios de tipo y valores de enumeración añadidos o eliminados antes de publicar una versión de tu API.",
+      },
+      fr: {
+        name: "Comparer des versions de JSON Schema",
+        description:
+          "Comparez deux versions de JSON Schema pour repérer les nouvelles propriétés obligatoires, les changements de type et les valeurs d’énumération ajoutées ou supprimées avant une mise à jour d’API.",
+      },
+      he: {
+        name: "השוואת גרסאות JSON Schema",
+        description:
+          "השוו שתי גרסאות של JSON Schema לפני שחרור גרסת API כדי לזהות מאפייני חובה חדשים, שינויים בסוגי נתונים וערכי enum שנוספו או הוסרו.",
+      },
+      hi: {
+        name: "JSON Schema की तुलना",
+        description:
+          "API रिलीज़ से पहले JSON Schema के दो वर्शन की तुलना करें। देखें कि कौन-सी प्रॉपर्टी अब ज़रूरी हैं, कौन-से डेटा टाइप बदले हैं और कौन-से enum मान जोड़े या हटाए गए हैं।",
+      },
+      id: {
+        name: "Bandingkan JSON Schema",
+        description:
+          "Bandingkan dua versi JSON Schema untuk menemukan properti yang baru diwajibkan, perubahan tipe, serta nilai enum yang ditambahkan atau dihapus sebelum rilis API.",
+      },
+      it: {
+        name: "Confrontare versioni di JSON Schema",
+        description:
+          "Confronta due versioni di JSON Schema per trovare nuove proprietà obbligatorie, modifiche ai tipi e valori enum aggiunti o rimossi prima di rilasciare un aggiornamento dell’API.",
+      },
+      ja: {
+        name: "JSON Schema 差分比較",
+        description:
+          "2つのJSON Schemaのバージョンを比較し、APIリリース前に新たな必須プロパティ、型の変更、enum値の追加や削除を確認します。",
+      },
+      ko: {
+        name: "JSON Schema 차이 비교",
+        description:
+          "두 JSON Schema 버전을 비교하여 API 출시 전에 새 필수 속성, 유형 변경, 추가되거나 제거된 열거형 값을 확인합니다.",
+      },
+      ms: {
+        name: "Bandingkan JSON Schema",
+        description:
+          "Bandingkan dua versi JSON Schema untuk mengesan sifat yang baru diwajibkan, perubahan jenis, serta nilai enum yang ditambah atau dialih keluar sebelum API dilancarkan.",
+      },
+      nl: {
+        name: "JSON Schema-versies vergelijken",
+        description:
+          "Vergelijk twee JSON Schema-versies en vind nieuwe verplichte eigenschappen, typewijzigingen en toegevoegde of verwijderde enumwaarden vóór een API-release.",
+      },
+      no: {
+        name: "Sammenlign JSON Schema-versjoner",
+        description:
+          "Sammenlign to JSON Schema-versjoner for å finne nye obligatoriske egenskaper, endrede typer og enum-verdier som er lagt til eller fjernet før en API-lansering.",
+      },
+      pl: {
+        name: "Porównaj wersje JSON Schema",
+        description:
+          "Porównaj dwie wersje JSON Schema przed wydaniem API. Znajdź nowe wymagane właściwości, zmiany typów oraz dodane i usunięte wartości enum.",
+      },
+      pt: {
+        name: "Comparar versões de JSON Schema",
+        description:
+          "Compare duas versões de JSON Schema para encontrar novas propriedades obrigatórias, mudanças de tipo e valores de enum adicionados ou removidos antes de publicar uma versão da API.",
+      },
+      ru: {
+        name: "Сравнение версий JSON Schema",
+        description:
+          "Сравните две версии JSON Schema перед выпуском API. Найдите свойства, которые стали обязательными, изменения типов и добавленные или удалённые значения enum.",
+      },
+      sv: {
+        name: "Jämför JSON Schema-versioner",
+        description:
+          "Jämför två versioner av ett JSON-schema för att hitta egenskaper som blivit obligatoriska, typändringar och enumvärden som har lagts till eller tagits bort inför en API-release.",
+      },
+      th: {
+        name: "เปรียบเทียบ JSON Schema",
+        description:
+          "เปรียบเทียบ JSON Schema สองเวอร์ชันก่อนเผยแพร่ API เพื่อดูพร็อพเพอร์ตีที่เปลี่ยนเป็นแบบบังคับ ประเภทข้อมูลที่เปลี่ยน และค่า enum ที่เพิ่มหรือลบ",
+      },
+      tr: {
+        name: "JSON Schema Sürümlerini Karşılaştır",
+        description:
+          "API sürümünü yayımlamadan önce iki JSON Schema sürümünü karşılaştırın. Zorunlu hâle gelen özellikleri, tür değişikliklerini ve eklenen ya da kaldırılan enum değerlerini bulun.",
+      },
+      vi: {
+        name: "So sánh JSON Schema",
+        description:
+          "So sánh hai phiên bản JSON Schema để tìm thuộc tính trở thành bắt buộc, thay đổi kiểu dữ liệu và giá trị enum được thêm hoặc xóa trước khi phát hành API.",
+      },
+      "zh-CN": {
+        name: "JSON Schema 差异对比",
+        description:
+          "对比两个 JSON Schema 版本，在 API 发布前找出新增的必需属性、类型变化以及新增或移除的枚举值。",
+      },
+      "zh-TW": {
+        name: "JSON Schema 差異比較",
+        description:
+          "比較兩個 JSON Schema 版本，在 API 發布前找出新增的必要屬性、類型變化，以及新增或移除的列舉值。",
+      },
+    },
+    relatedGroups: ["json-schema", "json-inspection"],
+    relatedTools: [
+      "json-schema-validator",
+      "json-diff-path",
+      "json-schema-example-generator",
+    ],
   },
   "json-schema-example-generator": {
     slug: "json-schema-example-generator",

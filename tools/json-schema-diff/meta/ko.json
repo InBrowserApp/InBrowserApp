@@ -1,0 +1,4 @@
+{
+  "name": "JSON Schema 차이 비교",
+  "description": "두 JSON Schema 버전을 비교하여 API 출시 전에 새 필수 속성, 유형 변경, 추가되거나 제거된 열거형 값을 확인합니다."
+}

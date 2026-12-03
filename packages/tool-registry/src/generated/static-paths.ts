@@ -33490,6 +33490,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "json-schema-diff",
+    language: "ar",
+  },
+  {
+    slug: "json-schema-diff",
+    language: "de",
+  },
+  {
+    slug: "json-schema-diff",
+    language: "en",
+  },
+  {
+    slug: "json-schema-diff",
+    language: "es",
+  },
+  {
+    slug: "json-schema-diff",
+    language: "fr",
+  },
+  {
+    slug: "json-schema-diff",
+    language: "he",
+  },
+  {
+    slug: "json-schema-diff",
+    language: "hi",
+  },
+  {
+    slug: "json-schema-diff",
+    language: "id",
+  },
+  {
+    slug: "json-schema-diff",
+    language: "it",
+  },
+  {
+    slug: "json-schema-diff",
+    language: "ja",
+  },
+  {
+    slug: "json-schema-diff",
+    language: "ko",
+  },
+  {
+    slug: "json-schema-diff",
+    language: "ms",
+  },
+  {
+    slug: "json-schema-diff",
+    language: "nl",
+  },
+  {
+    slug: "json-schema-diff",
+    language: "no",
+  },
+  {
+    slug: "json-schema-diff",
+    language: "pl",
+  },
+  {
+    slug: "json-schema-diff",
+    language: "pt",
+  },
+  {
+    slug: "json-schema-diff",
+    language: "ru",
+  },
+  {
+    slug: "json-schema-diff",
+    language: "sv",
+  },
+  {
+    slug: "json-schema-diff",
+    language: "th",
+  },
+  {
+    slug: "json-schema-diff",
+    language: "tr",
+  },
+  {
+    slug: "json-schema-diff",
+    language: "vi",
+  },
+  {
+    slug: "json-schema-diff",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-schema-diff",
+    language: "zh-TW",
+  },
+  {
     slug: "json-schema-example-generator",
     language: "ar",
   },

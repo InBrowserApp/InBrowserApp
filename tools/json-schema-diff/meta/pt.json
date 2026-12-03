@@ -1,0 +1,4 @@
+{
+  "name": "Comparar versões de JSON Schema",
+  "description": "Compare duas versões de JSON Schema para encontrar novas propriedades obrigatórias, mudanças de tipo e valores de enum adicionados ou removidos antes de publicar uma versão da API."
+}

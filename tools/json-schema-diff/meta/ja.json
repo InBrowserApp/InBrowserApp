@@ -1,0 +1,4 @@
+{
+  "name": "JSON Schema 差分比較",
+  "description": "2つのJSON Schemaのバージョンを比較し、APIリリース前に新たな必須プロパティ、型の変更、enum値の追加や削除を確認します。"
+}

@@ -1824,6 +1824,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Bandingkan JSON Schema",
+    slug: "json-schema-diff",
+  },
+  {
+    category: "json",
     name: "Buat contoh JSON dari JSON Schema",
     slug: "json-schema-example-generator",
   },
