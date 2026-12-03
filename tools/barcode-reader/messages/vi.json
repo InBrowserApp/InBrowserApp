@@ -7,6 +7,8 @@
   "uploadDescription": "Chọn một hình ảnh cục bộ và đọc mã vạch hoặc QR Code mà không cần tải lên.",
   "chooseImageLabel": "Kéo và thả hình ảnh vào đây, hoặc bấm để tải lên",
   "uploadHint": "Hình ảnh được giải mã cục bộ trên thiết bị này.",
+  "pasteImage": "Dán ảnh",
+  "pasteFallback": "Dùng Ctrl+V hoặc ⌘V để dán ảnh chụp màn hình, hoặc chọn tệp ảnh.",
   "supportedFormatsLabel": "Hỗ trợ QR Code, Data Matrix, PDF417, Aztec, Code 128, Code 39, EAN, UPC, ITF và các định dạng phổ biến khác.",
   "selectedImageLabel": "Hình ảnh đã chọn",
   "changeImageLabel": "Đổi hình ảnh",

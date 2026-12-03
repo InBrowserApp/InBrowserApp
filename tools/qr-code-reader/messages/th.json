@@ -7,6 +7,8 @@
   "uploadDescription": "เลือกรูปภาพในเครื่องและอ่าน QR Code โดยไม่อัปโหลด",
   "chooseImageLabel": "ลากรูปภาพมาที่นี่ หรือคลิกเพื่ออัปโหลด",
   "uploadHint": "รูปภาพจะถูกถอดรหัสภายในอุปกรณ์นี้",
+  "pasteImage": "วางรูปภาพ",
+  "pasteFallback": "กด Ctrl+V หรือ ⌘V เพื่อวางภาพหน้าจอ หรือเลือกไฟล์รูปภาพ",
   "supportedFormatsLabel": "รองรับ PNG, JPEG, WebP, GIF, SVG, AVIF และรูปภาพอื่นที่เบราว์เซอร์อ่านได้",
   "selectedImageLabel": "รูปภาพที่เลือก",
   "changeImageLabel": "เปลี่ยนรูปภาพ",

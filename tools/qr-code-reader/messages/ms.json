@@ -7,6 +7,8 @@
   "uploadDescription": "Pilih imej setempat dan baca kod QR tanpa memuat naiknya.",
   "chooseImageLabel": "Seret imej ke sini atau klik untuk memuat naik",
   "uploadHint": "Imej dinyahkod secara setempat pada peranti ini.",
+  "pasteImage": "Tampal imej",
+  "pasteFallback": "Gunakan Ctrl+V atau ⌘V untuk menampal tangkapan skrin, atau pilih fail imej.",
   "supportedFormatsLabel": "Menyokong PNG, JPEG, WebP, GIF, SVG, AVIF dan imej lain yang boleh dibaca pelayar.",
   "selectedImageLabel": "Imej dipilih",
   "changeImageLabel": "Tukar imej",

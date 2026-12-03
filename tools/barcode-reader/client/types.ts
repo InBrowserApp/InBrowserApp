@@ -12,6 +12,8 @@ type BarcodeReaderMessages = Readonly<{
   uploadDescription: string
   chooseImageLabel: string
   uploadHint: string
+  pasteImage: string
+  pasteFallback: string
   supportedFormatsLabel: string
   selectedImageLabel: string
   changeImageLabel: string

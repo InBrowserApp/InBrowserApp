@@ -1,5 +1,6 @@
 import type * as React from "react"
 
+import { PasteImageButton } from "@workspace/ui/components/tool/paste-image-button"
 import { Badge } from "@workspace/ui/components/ui/badge"
 import { Button } from "@workspace/ui/components/ui/button"
 import {
@@ -31,6 +32,7 @@ type UploadCardProps = Readonly<{
   isDecoding: boolean
   isDraggingOver: boolean
   messages: QRCodeReaderMessages
+  onPasteImage: (file: File) => void
   onClear: () => void
   onDragEnter: (event: React.DragEvent<HTMLButtonElement>) => void
   onDragLeave: (event: React.DragEvent<HTMLButtonElement>) => void
@@ -53,6 +55,7 @@ function UploadCard({
   isDecoding,
   isDraggingOver,
   messages,
+  onPasteImage,
   onClear,
   onDragEnter,
   onDragLeave,
@@ -154,6 +157,13 @@ function UploadCard({
             </Empty>
           </button>
         )}
+        <div className="flex flex-col items-start gap-2">
+          <PasteImageButton
+            label={messages.pasteImage}
+            fallback={messages.pasteFallback}
+            onImage={onPasteImage}
+          />
+        </div>
       </ToolPanelCardContent>
       {selectedFile ? (
         <ToolPanelCardFooter className="flex flex-wrap justify-end gap-3 border-t">

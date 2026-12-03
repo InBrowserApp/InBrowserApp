@@ -7,6 +7,8 @@
   "uploadDescription": "Choisissez une image locale et lisez le QR code sans l'envoyer.",
   "chooseImageLabel": "Glissez une image ici ou cliquez pour l'importer",
   "uploadHint": "L'image est décodée localement sur cet appareil.",
+  "pasteImage": "Coller une image",
+  "pasteFallback": "Collez une capture avec Ctrl+V ou ⌘V, ou choisissez un fichier image.",
   "supportedFormatsLabel": "Prend en charge PNG, JPEG, WebP, GIF, SVG, AVIF et les autres images lisibles par le navigateur.",
   "selectedImageLabel": "Image sélectionnée",
   "changeImageLabel": "Changer d'image",

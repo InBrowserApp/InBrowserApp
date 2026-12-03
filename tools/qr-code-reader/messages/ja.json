@@ -7,6 +7,8 @@
   "uploadDescription": "ローカル画像を選び、アップロードせずに QR コードを読み取ります。",
   "chooseImageLabel": "ここに画像をドラッグ＆ドロップ、またはクリックしてアップロード",
   "uploadHint": "画像はこのデバイス上でローカルにデコードされます。",
+  "pasteImage": "画像を貼り付け",
+  "pasteFallback": "Ctrl+V または ⌘V でスクリーンショットを貼り付けるか、画像ファイルを選択してください。",
   "supportedFormatsLabel": "PNG、JPEG、WebP、GIF、SVG、AVIF などブラウザで読める画像に対応します。",
   "selectedImageLabel": "選択した画像",
   "changeImageLabel": "画像を変更",

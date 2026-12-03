@@ -7,6 +7,8 @@
   "uploadDescription": "Pilih gambar lokal dan baca barcode atau QR Code tanpa mengunggahnya.",
   "chooseImageLabel": "Seret dan lepas gambar di sini, atau klik untuk mengunggah",
   "uploadHint": "Gambar didekode secara lokal di perangkat ini.",
+  "pasteImage": "Tempel gambar",
+  "pasteFallback": "Tempel tangkapan layar dengan Ctrl+V atau ⌘V, atau pilih file gambar.",
   "supportedFormatsLabel": "Mendukung QR Code, Data Matrix, PDF417, Aztec, Code 128, Code 39, EAN, UPC, ITF, dan format umum lainnya.",
   "selectedImageLabel": "Gambar terpilih",
   "changeImageLabel": "Ganti gambar",

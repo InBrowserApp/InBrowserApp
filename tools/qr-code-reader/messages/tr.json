@@ -7,6 +7,8 @@
   "uploadDescription": "Yerel bir görsel seçin ve yüklemeden QR kodunu okuyun.",
   "chooseImageLabel": "Bir görseli buraya sürükleyin veya yüklemek için tıklayın",
   "uploadHint": "Görsel bu cihazda yerel olarak çözülür.",
+  "pasteImage": "Görsel yapıştır",
+  "pasteFallback": "Ctrl+V veya ⌘V ile ekran görüntüsü yapıştırın ya da bir görsel dosyası seçin.",
   "supportedFormatsLabel": "PNG, JPEG, WebP, GIF, SVG, AVIF ve tarayıcının okuyabildiği diğer görseller desteklenir.",
   "selectedImageLabel": "Seçilen görsel",
   "changeImageLabel": "Görseli değiştir",

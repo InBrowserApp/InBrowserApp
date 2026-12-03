@@ -7,6 +7,8 @@
   "uploadDescription": "Выберите локальное изображение и считайте штрихкоды или QR Code без загрузки на сервер.",
   "chooseImageLabel": "Перетащите изображение сюда или нажмите для загрузки",
   "uploadHint": "Изображение декодируется локально на этом устройстве.",
+  "pasteImage": "Вставить изображение",
+  "pasteFallback": "Вставьте скриншот через Ctrl+V или ⌘V либо выберите файл изображения.",
   "supportedFormatsLabel": "Поддерживаются QR Code, Data Matrix, PDF417, Aztec, Code 128, Code 39, EAN, UPC, ITF и другие распространенные форматы.",
   "selectedImageLabel": "Выбранное изображение",
   "changeImageLabel": "Заменить изображение",

@@ -7,6 +7,8 @@
   "uploadDescription": "स्थानीय छवि चुनें और उसे अपलोड किए बिना QR कोड पढ़ें।",
   "chooseImageLabel": "यहाँ छवि खींचें या अपलोड करने के लिए क्लिक करें",
   "uploadHint": "छवि इसी डिवाइस पर स्थानीय रूप से डिकोड होती है।",
+  "pasteImage": "इमेज पेस्ट करें",
+  "pasteFallback": "Ctrl+V या ⌘V से स्क्रीनशॉट पेस्ट करें या इमेज फ़ाइल चुनें।",
   "supportedFormatsLabel": "PNG, JPEG, WebP, GIF, SVG, AVIF और ब्राउज़र-पठनीय अन्य छवियों का समर्थन।",
   "selectedImageLabel": "चयनित छवि",
   "changeImageLabel": "छवि बदलें",

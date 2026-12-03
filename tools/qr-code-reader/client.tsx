@@ -179,6 +179,7 @@ function QRCodeReaderClient({ messages }: QRCodeReaderClientProps) {
       <div className="grid items-start gap-6 xl:grid-cols-[minmax(0,1fr)_minmax(24rem,0.9fr)]">
         {mode === "upload" ? (
           <UploadCard
+            onPasteImage={(file) => handleFiles([file])}
             fileInputRef={fileInputRef}
             isDecoding={isDecoding}
             isDraggingOver={isDraggingOver}

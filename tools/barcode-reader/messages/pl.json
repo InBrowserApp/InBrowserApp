@@ -7,6 +7,8 @@
   "uploadDescription": "Wybierz lokalny obraz i odczytaj kody kreskowe lub kody QR bez przesyłania go.",
   "chooseImageLabel": "Przeciągnij i upuść tutaj obraz albo kliknij, aby go wczytać",
   "uploadHint": "Obraz jest dekodowany lokalnie na tym urządzeniu.",
+  "pasteImage": "Wklej obraz",
+  "pasteFallback": "Wklej zrzut ekranu, naciskając Ctrl+V lub ⌘V, albo wybierz plik obrazu.",
   "supportedFormatsLabel": "Obsługuje QR Code, Data Matrix, PDF417, Aztec, Code 128, Code 39, EAN, UPC, ITF i inne popularne formaty.",
   "selectedImageLabel": "Wybrany obraz",
   "changeImageLabel": "Zmień obraz",

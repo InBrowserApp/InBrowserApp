@@ -7,6 +7,8 @@
   "uploadDescription": "Kies een lokale afbeelding en lees de QR-code zonder upload.",
   "chooseImageLabel": "Sleep hier een afbeelding of klik om te uploaden",
   "uploadHint": "De afbeelding wordt lokaal op dit apparaat gedecodeerd.",
+  "pasteImage": "Afbeelding plakken",
+  "pasteFallback": "Plak een screenshot met Ctrl+V of ⌘V, of kies een afbeeldingsbestand.",
   "supportedFormatsLabel": "Ondersteunt PNG, JPEG, WebP, GIF, SVG, AVIF en andere browserleesbare afbeeldingen.",
   "selectedImageLabel": "Geselecteerde afbeelding",
   "changeImageLabel": "Afbeelding wijzigen",

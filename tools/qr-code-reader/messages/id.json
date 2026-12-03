@@ -7,6 +7,8 @@
   "uploadDescription": "Pilih gambar lokal dan baca kode QR tanpa mengunggahnya.",
   "chooseImageLabel": "Tarik gambar ke sini atau klik untuk mengunggah",
   "uploadHint": "Gambar didekode secara lokal di perangkat ini.",
+  "pasteImage": "Tempel gambar",
+  "pasteFallback": "Tempel tangkapan layar dengan Ctrl+V atau ⌘V, atau pilih file gambar.",
   "supportedFormatsLabel": "Mendukung PNG, JPEG, WebP, GIF, SVG, AVIF, dan gambar lain yang dapat dibaca browser.",
   "selectedImageLabel": "Gambar terpilih",
   "changeImageLabel": "Ganti gambar",

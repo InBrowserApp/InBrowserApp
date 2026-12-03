@@ -7,6 +7,8 @@
   "uploadDescription": "选择本地图片，无需上传即可读取条形码或 QR Code。",
   "chooseImageLabel": "将图片拖放到此处，或点击上传",
   "uploadHint": "图片会在此设备上本地解码。",
+  "pasteImage": "粘贴图片",
+  "pasteFallback": "按 Ctrl+V 或 ⌘V 粘贴截图，或选择图片文件。",
   "supportedFormatsLabel": "支持 QR Code、Data Matrix、PDF417、Aztec、Code 128、Code 39、EAN、UPC、ITF 以及其他常见格式。",
   "selectedImageLabel": "已选择的图片",
   "changeImageLabel": "更换图片",

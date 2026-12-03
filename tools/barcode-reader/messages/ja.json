@@ -7,6 +7,8 @@
   "uploadDescription": "ローカル画像を選択して、アップロードせずにバーコードや QR Code を読み取ります。",
   "chooseImageLabel": "ここに画像をドラッグ＆ドロップするか、クリックしてアップロード",
   "uploadHint": "画像はこのデバイス上でローカルにデコードされます。",
+  "pasteImage": "画像を貼り付け",
+  "pasteFallback": "Ctrl+V または ⌘V でスクリーンショットを貼り付けるか、画像ファイルを選択してください。",
   "supportedFormatsLabel": "QR Code、Data Matrix、PDF417、Aztec、Code 128、Code 39、EAN、UPC、ITF などの一般的な形式に対応しています。",
   "selectedImageLabel": "選択した画像",
   "changeImageLabel": "画像を変更",

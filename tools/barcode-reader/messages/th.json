@@ -7,6 +7,8 @@
   "uploadDescription": "เลือกรูปภาพในเครื่อง แล้วอ่านบาร์โค้ดหรือ QR Code โดยไม่ต้องอัปโหลดไฟล์",
   "chooseImageLabel": "ลากและวางรูปภาพที่นี่ หรือคลิกเพื่ออัปโหลด",
   "uploadHint": "รูปภาพจะถูกถอดรหัสในเครื่องบนอุปกรณ์นี้",
+  "pasteImage": "วางรูปภาพ",
+  "pasteFallback": "กด Ctrl+V หรือ ⌘V เพื่อวางภาพหน้าจอ หรือเลือกไฟล์รูปภาพ",
   "supportedFormatsLabel": "รองรับ QR Code, Data Matrix, PDF417, Aztec, Code 128, Code 39, EAN, UPC, ITF และรูปแบบทั่วไปอื่นๆ",
   "selectedImageLabel": "รูปภาพที่เลือก",
   "changeImageLabel": "เปลี่ยนรูปภาพ",

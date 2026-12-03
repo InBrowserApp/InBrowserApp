@@ -7,6 +7,8 @@
   "uploadDescription": "اختر صورة محلية واقرأ رمز QR من دون رفعها.",
   "chooseImageLabel": "اسحب صورة هنا أو انقر لرفعها",
   "uploadHint": "تتم قراءة الصورة محليًا على هذا الجهاز.",
+  "pasteImage": "لصق صورة",
+  "pasteFallback": "استخدم Ctrl+V أو ⌘V للصق لقطة شاشة، أو اختر ملف صورة.",
   "supportedFormatsLabel": "يدعم PNG وJPEG وWebP وGIF وSVG وAVIF وأي صورة يمكن للمتصفح قراءتها.",
   "selectedImageLabel": "الصورة المحددة",
   "changeImageLabel": "تغيير الصورة",

@@ -7,6 +7,8 @@
   "uploadDescription": "Pilih imej setempat dan baca kod bar atau QR Code tanpa memuat naiknya.",
   "chooseImageLabel": "Seret dan lepaskan imej di sini, atau klik untuk memuat naik",
   "uploadHint": "Imej dinyahkod secara setempat pada peranti ini.",
+  "pasteImage": "Tampal imej",
+  "pasteFallback": "Gunakan Ctrl+V atau ⌘V untuk menampal tangkapan skrin, atau pilih fail imej.",
   "supportedFormatsLabel": "Menyokong QR Code, Data Matrix, PDF417, Aztec, Code 128, Code 39, EAN, UPC, ITF dan format lazim lain.",
   "selectedImageLabel": "Imej dipilih",
   "changeImageLabel": "Tukar imej",

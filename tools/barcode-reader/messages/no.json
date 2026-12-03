@@ -7,6 +7,8 @@
   "uploadDescription": "Velg et lokalt bilde og les strekkoder eller QR-koder uten å laste det opp.",
   "chooseImageLabel": "Dra og slipp et bilde her, eller klikk for å laste opp",
   "uploadHint": "Bildet dekodes lokalt på denne enheten.",
+  "pasteImage": "Lim inn bilde",
+  "pasteFallback": "Lim inn et skjermbilde med Ctrl+V eller ⌘V, eller velg en bildefil.",
   "supportedFormatsLabel": "Støtter QR Code, Data Matrix, PDF417, Aztec, Code 128, Code 39, EAN, UPC, ITF og andre vanlige formater.",
   "selectedImageLabel": "Valgt bilde",
   "changeImageLabel": "Endre bilde",

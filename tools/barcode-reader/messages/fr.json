@@ -7,6 +7,8 @@
   "uploadDescription": "Choisissez une image locale et lisez les codes-barres ou QR Code sans l'envoyer.",
   "chooseImageLabel": "Déposez une image ici, ou cliquez pour l'importer",
   "uploadHint": "L'image est décodée localement sur cet appareil.",
+  "pasteImage": "Coller une image",
+  "pasteFallback": "Collez une capture avec Ctrl+V ou ⌘V, ou choisissez un fichier image.",
   "supportedFormatsLabel": "Prend en charge QR Code, Data Matrix, PDF417, Aztec, Code 128, Code 39, EAN, UPC, ITF et d'autres formats courants.",
   "selectedImageLabel": "Image sélectionnée",
   "changeImageLabel": "Changer d'image",

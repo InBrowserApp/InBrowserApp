@@ -7,6 +7,8 @@
   "uploadDescription": "Choose a local image and read barcodes or QR codes without uploading it.",
   "chooseImageLabel": "Drag and drop an image here, or click to upload",
   "uploadHint": "The image is decoded locally on this device.",
+  "pasteImage": "Paste image",
+  "pasteFallback": "Use Ctrl+V or ⌘V to paste a screenshot, or choose an image file.",
   "supportedFormatsLabel": "Supports QR Code, Data Matrix, PDF417, Aztec, Code 128, Code 39, EAN, UPC, ITF, and other common formats.",
   "selectedImageLabel": "Selected image",
   "changeImageLabel": "Change image",

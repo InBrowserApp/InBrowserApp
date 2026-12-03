@@ -7,6 +7,8 @@
   "uploadDescription": "Elige una imagen local y lee códigos de barras o códigos QR sin subirla.",
   "chooseImageLabel": "Arrastra y suelta una imagen aquí, o haz clic para cargarla",
   "uploadHint": "La imagen se decodifica localmente en este dispositivo.",
+  "pasteImage": "Pegar imagen",
+  "pasteFallback": "Pega una captura con Ctrl+V o ⌘V, o elige un archivo de imagen.",
   "supportedFormatsLabel": "Admite QR Code, Data Matrix, PDF417, Aztec, Code 128, Code 39, EAN, UPC, ITF y otros formatos comunes.",
   "selectedImageLabel": "Imagen seleccionada",
   "changeImageLabel": "Cambiar imagen",

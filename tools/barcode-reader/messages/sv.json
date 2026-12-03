@@ -7,6 +7,8 @@
   "uploadDescription": "Välj en lokal bild och läs streckkoder eller QR-koder utan att ladda upp den.",
   "chooseImageLabel": "Dra en bild hit eller klicka för att ladda upp",
   "uploadHint": "Bilden avkodas lokalt på den här enheten.",
+  "pasteImage": "Klistra in bild",
+  "pasteFallback": "Klistra in en skärmbild med Ctrl+V eller ⌘V, eller välj en bildfil.",
   "supportedFormatsLabel": "Stöder QR Code, Data Matrix, PDF417, Aztec, Code 128, Code 39, EAN, UPC, ITF och andra vanliga format.",
   "selectedImageLabel": "Vald bild",
   "changeImageLabel": "Byt bild",
