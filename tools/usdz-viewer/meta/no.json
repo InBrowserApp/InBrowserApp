@@ -1,0 +1,4 @@
+{
+  "name": "USDZ-viser",
+  "description": "Åpne 3D-modeller i USDZ-format i nettleseren. Roter og zoom for å undersøke geometrien, materialene som støttes, og innebygde teksturer uten å laste opp filen."
+}

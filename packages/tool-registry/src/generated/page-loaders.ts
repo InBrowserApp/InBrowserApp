@@ -950,6 +950,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "url-parser-builder": () => import("@tool/url-parser-builder/page"),
   "url-tracking-cleaner": () => import("@tool/url-tracking-cleaner/page"),
   "usb-device-inspector": () => import("@tool/usb-device-inspector/page"),
+  "usdz-viewer": () => import("@tool/usdz-viewer/page"),
   "user-agent-parser": () => import("@tool/user-agent-parser/page"),
   "utm-link-builder": () => import("@tool/utm-link-builder/page"),
   "uuid-base64-hex-decimal-octal-binary-converter": () =>

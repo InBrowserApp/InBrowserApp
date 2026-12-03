@@ -3783,6 +3783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "usb-device-inspector",
   },
   {
+    category: "3d-cad",
+    name: "USDZ Görüntüleyici",
+    slug: "usdz-viewer",
+  },
+  {
     category: "web",
     name: "User-Agent Ayrıştırıcı",
     slug: "user-agent-parser",

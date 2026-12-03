@@ -1,0 +1,4 @@
+{
+  "name": "USDZ-Betrachter",
+  "description": "Öffne 3D-Modelle im USDZ-Format im Browser. Drehe das Modell und zoome, um die Geometrie, unterstützte Materialien und eingebettete Texturen ohne Upload zu prüfen."
+}
