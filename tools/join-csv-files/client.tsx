@@ -120,7 +120,7 @@ function Preview({ result, messages: m, lang }: Props & { result: Joined }) {
                     {cells.map((cell, column) => (
                       <td
                         key={column}
-                        className="max-w-72 min-w-12 px-2 py-2 wrap-anywhere whitespace-pre-wrap sm:min-w-16 sm:px-3"
+                        className="max-w-72 min-w-16 px-2 py-2 wrap-break-word whitespace-pre-wrap sm:px-3"
                       >
                         {cell ? (
                           <bdi>{cell}</bdi>
