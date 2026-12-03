@@ -17,7 +17,34 @@ const { language, messages } = Astro.props
 <directory-search lang={language} class="flex min-w-0 flex-col gap-4">
   <SearchCombobox id="directory-search" language={language} categoryLabels={messages.categoryLabels} messages={messages} />
   <p data-directory-status role="status" aria-live="polite" aria-atomic="true" aria-busy="false" data-registry={messages.emptyRegistryTitle} data-empty={messages.emptySearchTitle} data-suffix={messages.resultCountSuffix} class="text-sm text-muted-foreground sr-only"></p>
+  <script is:inline>
+    {
+      const query = new URLSearchParams(location.search).get("query")?.trim()
+      if (query) {
+        const search = document.currentScript.closest("directory-search")
+        const input = search.querySelector("input")
+        input.value ||= query.replace(/\s+/g, " ")
+        search.setAttribute("data-directory-pending", "")
+
+        document.addEventListener(
+          "DOMContentLoaded",
+          () => {
+            if (!customElements.get("directory-search")) {
+              search.removeAttribute("data-directory-pending")
+            }
+          },
+          { once: true }
+        )
+      }
+    }
+  </script>
 </directory-search>
+
+<style is:global>
+  directory-search[data-directory-pending] ~ :is([data-tool-list], [data-tool-empty]) {
+    display: none;
+  }
+</style>
 
 <script>
   import { defineSearchElement } from "./search-client"

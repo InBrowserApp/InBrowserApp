@@ -32,6 +32,7 @@ function setupDirectorySearch(root: HTMLElement) {
           : `${count.format(matches.length)} ${status.dataset.suffix}`
     status.classList.toggle("sr-only", !normalized || matches.length === 0)
     status.setAttribute("aria-busy", "false")
+    root.removeAttribute("data-directory-pending")
   }
 
   function filter(query: string, syncUrl: boolean) {
@@ -57,10 +58,10 @@ function setupDirectorySearch(root: HTMLElement) {
     filter(query, false)
   }
   const input = root.querySelector<HTMLInputElement>("input")!
-  const typed = input.value
-  const initial = typed || readDirectoryQueryFromLocation()
+  const urlQuery = readDirectoryQueryFromLocation()
+  const initial = input.value || urlQuery
   search.setQuery(initial)
-  filter(initial, typed !== "")
+  filter(initial, initial !== urlQuery)
   scrollActiveCategory(directory)
   window.addEventListener("popstate", sync)
   return () => {
