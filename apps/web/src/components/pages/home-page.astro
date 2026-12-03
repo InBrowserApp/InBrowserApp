@@ -4,9 +4,9 @@ import { ToolIcon } from "@workspace/ui/components/tool/tool-icon"
 import { ToolSurface } from "@workspace/ui/components/tool/tool-surface"
 import {
   ArrowRight,
-  CircleArrowDown,
-  Code,
+  BadgeCheck,
   Shield,
+  Zap,
 } from "@workspace/ui/icons"
 import MainLayout from "@/layouts/main.astro"
 import HomeSearch from "@/components/pages/home-search.astro"
@@ -15,7 +15,6 @@ import { formatSiteMessage, loadSiteMessages } from "@/lib/site-messages"
 import { createPageSeo } from "@/lib/seo"
 import {
   FEATURED_TOOL_SLUGS,
-  POPULAR_TOOL_SLUGS,
   countToolsByCategory,
   findToolsBySlugs,
   getCategoryIcon,
@@ -40,7 +39,6 @@ const seo = createPageSeo({
 const toolCount = new Intl.NumberFormat(language).format(toolSearchIndex.length)
 const toolsPath = localizePath("/tools", language)
 const categories = countToolsByCategory(toolSearchIndex)
-const popularTools = findToolsBySlugs(toolSearchIndex, POPULAR_TOOL_SLUGS)
 const featuredTools = findToolsBySlugs(toolSearchIndex, FEATURED_TOOL_SLUGS)
 const searchMessages = {
   clearSearchLabel: catalog.tools.clearSearchLabel,
@@ -57,21 +55,21 @@ const searchMessages = {
   viewAllResults: catalog.tools.viewAllResults,
 }
 
-const privacyFeatures = [
+const features = [
   {
     Icon: Shield,
-    title: catalog.home.featureNoUploadsTitle,
-    description: catalog.home.featureNoUploadsDescription,
+    title: catalog.home.featureLocalFilesTitle,
+    description: catalog.home.featureLocalFilesDescription,
   },
   {
-    Icon: Code,
-    title: catalog.home.featureNoServersTitle,
-    description: catalog.home.featureNoServersDescription,
+    Icon: BadgeCheck,
+    title: catalog.home.featureFreeTitle,
+    description: catalog.home.featureFreeDescription,
   },
   {
-    Icon: CircleArrowDown,
-    title: catalog.home.featureOfflineTitle,
-    description: catalog.home.featureOfflineDescription,
+    Icon: Zap,
+    title: catalog.home.featureNoInstallTitle,
+    description: catalog.home.featureNoInstallDescription,
   },
 ] as const
 ---
@@ -85,80 +83,89 @@ const privacyFeatures = [
   current="home"
   pathname="/"
 >
-  <section class="flex max-w-[52rem] flex-col gap-5 pt-4 sm:pt-8 lg:pt-14">
-    <p
-      class="text-xs font-medium tracking-[0.2em] text-muted-foreground uppercase"
+  <div
+    class:list={[
+      "flex flex-col gap-12",
+      "portrait:min-h-[calc(100svh-6rem)] max-sm:portrait:gap-[clamp(1.5rem,5svh,3rem)] sm:portrait:pb-4",
+      "md:landscape:min-h-[calc(100svh-7rem)]",
+    ]}
+  >
+    <section
+      class:list={[
+        "flex w-full max-w-[52rem] flex-col gap-4 pt-4 sm:gap-5 sm:pt-8 lg:gap-6",
+        "portrait:flex-1 portrait:justify-center max-sm:portrait:pt-[clamp(1rem,4svh,2rem)]",
+        "sm:portrait:mx-auto sm:portrait:items-center sm:portrait:pt-4 sm:portrait:text-center",
+        "md:landscape:mx-auto md:landscape:flex-1 md:landscape:items-center md:landscape:justify-center md:landscape:pt-0 md:landscape:text-center",
+      ]}
     >
-      {formatSiteMessage(catalog.home.eyebrow, { count: toolCount })}
-    </p>
-    <h1
-      class="font-heading text-4xl leading-[1.05] font-semibold tracking-[var(--tracking-display)] text-balance sm:text-5xl lg:text-6xl"
-    >
-      {catalog.home.title}
-    </h1>
-    <p class="max-w-2xl text-base leading-7 text-muted-foreground sm:text-lg">
-      {catalog.home.description}
-    </p>
-    <div class="mt-2 flex flex-col gap-3 sm:flex-row sm:items-center">
-      <div class="w-full sm:max-w-[32.5rem]">
-        <HomeSearch
-          language={language}
-          categoryLabels={catalog.tools.categories}
-          messages={searchMessages}
-        />
-      </div>
-      <a
-        href={toolsPath}
-        class="inline-flex h-12 shrink-0 items-center justify-center gap-1.5 rounded-xl bg-primary px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
+      <h1
+        class:list={[
+          "font-heading text-4xl leading-[1.16] font-semibold tracking-[var(--tracking-display)] text-balance sm:text-5xl sm:leading-[1.1] lg:text-6xl",
+          "max-md:[&:lang(zh)]:break-keep max-md:[&:lang(zh)]:wrap-anywhere",
+        ]}
       >
-        {catalog.home.primaryAction}
-        <ArrowRight className="size-4 rtl:rotate-180" />
-      </a>
-    </div>
-    <p class="text-[13px] leading-6 text-muted-foreground">
-      {catalog.home.popularLabel}&nbsp;
+        {catalog.home.title}
+      </h1>
+      <p
+        class:list={[
+          "max-w-2xl text-base leading-7 text-muted-foreground sm:text-lg",
+          "max-md:[&:lang(zh)]:break-keep max-md:[&:lang(zh)]:wrap-anywhere",
+        ]}
+      >
+        {catalog.home.description}
+      </p>
+      <div class="mt-2 flex w-full flex-col gap-3 sm:flex-row sm:items-center sm:gap-4 sm:portrait:justify-center md:landscape:justify-center">
+        <div class="w-full min-w-0 sm:max-w-[32.5rem]">
+          <HomeSearch
+            language={language}
+            categoryLabels={catalog.tools.categories}
+            messages={searchMessages}
+          />
+        </div>
+        <a
+          href={toolsPath}
+          class="inline-flex h-12 shrink-0 items-center justify-center gap-1.5 rounded-xl bg-primary px-5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
+        >
+          {catalog.home.primaryAction}
+          <ArrowRight className="size-4 rtl:rotate-180" />
+        </a>
+      </div>
+    </section>
+
+    <section
+      class="grid divide-y divide-border border-y border-border md:grid-cols-3 md:divide-y-0"
+    >
       {
-        popularTools.map((entry, index) => (
-          <>
-            {index > 0 && <span aria-hidden="true"> · </span>}
-            <a
-              href={localizePath(`/tools/${entry.slug}`, language)}
-              class="text-foreground underline decoration-border underline-offset-[3px] transition-colors hover:decoration-foreground/40"
-            >
-              {resolveEntryLocale(entry, language).name}
-            </a>
-          </>
+        features.map(({ Icon, title, description }, index) => (
+          <div
+            class:list={[
+              "flex items-start gap-3 py-4 max-md:portrait:py-[clamp(0.625rem,1.8svh,1rem)] md:py-6 md:pe-6",
+              index > 0 && "md:border-s md:border-border md:ps-6",
+            ]}
+          >
+            <Icon
+              className="mt-0.5 size-4.5 shrink-0 text-foreground"
+              aria-hidden="true"
+            />
+            <div>
+              <p class="text-sm font-semibold">{title}</p>
+              <p class="mt-0.5 text-sm leading-normal text-muted-foreground">
+                {description}
+              </p>
+            </div>
+          </div>
         ))
       }
-    </p>
-  </section>
+    </section>
+  </div>
 
   <section
-    class="grid divide-y divide-border border-y border-border sm:grid-cols-3 sm:divide-y-0"
+    aria-labelledby="browse-by-category"
+    class="flex flex-col gap-5 pt-4 sm:pt-8"
   >
-    {
-      privacyFeatures.map(({ Icon, title, description }, index) => (
-        <div
-          class:list={[
-            "flex items-start gap-3 py-5 sm:py-6 sm:pe-6",
-            index > 0 && "sm:border-s sm:border-border sm:ps-6",
-          ]}
-        >
-          <Icon className="mt-0.5 size-4.5 shrink-0 text-foreground" />
-          <div>
-            <p class="text-sm font-semibold">{title}</p>
-            <p class="mt-0.5 text-sm leading-normal text-muted-foreground">
-              {description}
-            </p>
-          </div>
-        </div>
-      ))
-    }
-  </section>
-
-  <section class="flex flex-col gap-5 pt-4 sm:pt-8">
-    <div class="flex items-end justify-between gap-4">
+    <div class="flex flex-wrap items-end justify-between gap-x-4 gap-y-2">
       <h2
+        id="browse-by-category"
         class="font-heading text-2xl leading-tight font-semibold tracking-[var(--tracking-display)]"
       >
         {catalog.home.categoriesTitle}
@@ -197,9 +204,13 @@ const privacyFeatures = [
     </div>
   </section>
 
-  <section class="flex flex-col gap-5 pt-2 pb-6 sm:pt-4 sm:pb-10">
-    <div class="flex items-end justify-between gap-4">
+  <section
+    aria-labelledby="popular-tools"
+    class="flex flex-col gap-5 pt-4 pb-6 sm:pt-8 sm:pb-10"
+  >
+    <div class="flex flex-wrap items-end justify-between gap-x-4 gap-y-2">
       <h2
+        id="popular-tools"
         class="font-heading text-2xl leading-tight font-semibold tracking-[var(--tracking-display)]"
       >
         {catalog.home.popularToolsTitle}
