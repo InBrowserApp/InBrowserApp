@@ -3098,6 +3098,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sales-tax-calculator",
   },
   {
+    category: "developer",
+    name: "Bandingkan SBOM",
+    slug: "sbom-diff",
+  },
+  {
     category: "image",
     name: "Penyusun Panel Gambar Ilmiah",
     slug: "scientific-figure-panel-maker",

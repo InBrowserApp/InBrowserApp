@@ -1,0 +1,4 @@
+{
+  "name": "Comparador de SBOM",
+  "description": "Compara listas de materiales de software CycloneDX y SPDX para identificar dependencias añadidas, eliminadas o actualizadas. Exporta un informe CSV desde el navegador."
+}

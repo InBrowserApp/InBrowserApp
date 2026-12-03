@@ -1,0 +1,4 @@
+{
+  "name": "Bandingkan SBOM",
+  "description": "Bandingkan daftar komponen perangkat lunak (SBOM) CycloneDX dan SPDX untuk menemukan dependensi yang ditambahkan, dihapus, atau berubah versi. Ekspor laporan CSV di browser."
+}

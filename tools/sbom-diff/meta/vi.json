@@ -1,0 +1,4 @@
+{
+  "name": "So sánh SBOM",
+  "description": "So sánh bảng kê thành phần phần mềm (SBOM) CycloneDX và SPDX để tìm các thành phần phụ thuộc được thêm, bị xóa hoặc đổi phiên bản. Xuất báo cáo CSV trong trình duyệt."
+}

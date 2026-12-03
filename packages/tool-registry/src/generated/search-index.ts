@@ -79554,6 +79554,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "sbom-diff",
+    category: "developer",
+    icon: "file-diff",
+    tags: [
+      "sbom",
+      "cyclonedx",
+      "spdx",
+      "dependencies",
+      "software bill of materials",
+      "package url",
+      "diff",
+      "compare",
+    ],
+    locales: {
+      ar: {
+        name: "مقارنة ملفات SBOM",
+        description:
+          "قارن قوائم مكوّنات البرمجيات بتنسيقَي CycloneDX وSPDX للعثور على التبعيات المُضافة والمحذوفة والمحدّثة. صدّر تقرير CSV من متصفحك.",
+      },
+      de: {
+        name: "SBOM-Vergleich",
+        description:
+          "Vergleiche Software-Stücklisten im CycloneDX- oder SPDX-Format und finde hinzugefügte, entfernte und aktualisierte Abhängigkeiten. Exportiere einen CSV-Bericht im Browser.",
+      },
+      en: {
+        name: "SBOM Diff",
+        description:
+          "Compare CycloneDX and SPDX software bills of materials to find added, removed, and updated dependencies. Export a CSV report in your browser.",
+      },
+      es: {
+        name: "Comparador de SBOM",
+        description:
+          "Compara listas de materiales de software CycloneDX y SPDX para identificar dependencias añadidas, eliminadas o actualizadas. Exporta un informe CSV desde el navegador.",
+      },
+      fr: {
+        name: "Comparateur de SBOM",
+        description:
+          "Compare des nomenclatures logicielles CycloneDX et SPDX pour repérer les dépendances ajoutées, supprimées ou mises à jour. Exporte un rapport CSV depuis ton navigateur.",
+      },
+      he: {
+        name: "השוואת SBOM",
+        description:
+          "השוו רשימות רכיבי תוכנה בפורמטים CycloneDX ו‑SPDX כדי למצוא תלויות שנוספו, הוסרו או עודכנו. ייצאו דוח CSV מהדפדפן.",
+      },
+      hi: {
+        name: "SBOM तुलना",
+        description:
+          "जोड़ी गई, हटाई गई और अपडेट की गई डिपेंडेंसी ढूँढने के लिए CycloneDX और SPDX सॉफ़्टवेयर बिल ऑफ़ मटेरियल्स की तुलना करें। अपने ब्राउज़र में CSV रिपोर्ट एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Bandingkan SBOM",
+        description:
+          "Bandingkan daftar komponen perangkat lunak (SBOM) CycloneDX dan SPDX untuk menemukan dependensi yang ditambahkan, dihapus, atau berubah versi. Ekspor laporan CSV di browser.",
+      },
+      it: {
+        name: "Confronto SBOM",
+        description:
+          "Confronta gli inventari dei componenti software CycloneDX e SPDX per trovare dipendenze aggiunte, rimosse o aggiornate. Esporta un report CSV dal browser.",
+      },
+      ja: {
+        name: "SBOM差分比較",
+        description:
+          "CycloneDXとSPDXのソフトウェア部品表を比較し、追加、削除、更新された依存関係を確認します。ブラウザーでCSVレポートを出力できます。",
+      },
+      ko: {
+        name: "SBOM 비교",
+        description:
+          "CycloneDX와 SPDX 소프트웨어 자재 명세서를 비교해 추가, 제거, 업데이트된 종속성을 찾고 브라우저에서 CSV 보고서를 내보냅니다.",
+      },
+      ms: {
+        name: "Bandingkan SBOM",
+        description:
+          "Bandingkan senarai komponen perisian (SBOM) CycloneDX dan SPDX untuk melihat kebergantungan yang ditambah, dibuang atau berubah versi. Eksport laporan CSV dalam pelayar.",
+      },
+      nl: {
+        name: "SBOM-vergelijker",
+        description:
+          "Vergelijk softwarestuklijsten in CycloneDX of SPDX en zie welke afhankelijkheden zijn toegevoegd, verwijderd of bijgewerkt. Exporteer een CSV-rapport in je browser.",
+      },
+      no: {
+        name: "SBOM-sammenligning",
+        description:
+          "Sammenlign komponentlister for programvare i CycloneDX eller SPDX og finn avhengigheter som er lagt til, fjernet eller oppdatert. Eksporter en CSV-rapport i nettleseren.",
+      },
+      pl: {
+        name: "Porównywanie SBOM",
+        description:
+          "Porównaj wykazy komponentów oprogramowania w formacie CycloneDX lub SPDX, aby znaleźć dodane, usunięte i zaktualizowane zależności. Wyeksportuj raport CSV w przeglądarce.",
+      },
+      pt: {
+        name: "Comparador de SBOM",
+        description:
+          "Compare listas de materiais de software CycloneDX e SPDX para identificar dependências adicionadas, removidas ou atualizadas. Exporte um relatório CSV no navegador.",
+      },
+      ru: {
+        name: "Сравнение SBOM",
+        description:
+          "Сравните перечни компонентов ПО в форматах CycloneDX и SPDX, чтобы найти добавленные, удалённые и обновлённые зависимости. Скачайте отчёт CSV прямо в браузере.",
+      },
+      sv: {
+        name: "SBOM-jämförelse",
+        description:
+          "Jämför programvaruförteckningar i CycloneDX eller SPDX och hitta tillagda, borttagna och uppdaterade beroenden. Exportera en CSV-rapport i webbläsaren.",
+      },
+      th: {
+        name: "เปรียบเทียบ SBOM",
+        description:
+          "เปรียบเทียบบัญชีรายการส่วนประกอบซอฟต์แวร์ (SBOM) แบบ CycloneDX และ SPDX เพื่อดูรายการพึ่งพาที่เพิ่ม ลบ หรือเปลี่ยนเวอร์ชัน ส่งออกรายงาน CSV ได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "SBOM Karşılaştırması",
+        description:
+          "Eklenen, kaldırılan ve güncellenen bağımlılıkları bulmak için CycloneDX ve SPDX yazılım malzeme listelerini karşılaştırın. CSV raporunu tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "So sánh SBOM",
+        description:
+          "So sánh bảng kê thành phần phần mềm (SBOM) CycloneDX và SPDX để tìm các thành phần phụ thuộc được thêm, bị xóa hoặc đổi phiên bản. Xuất báo cáo CSV trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "SBOM 版本对比",
+        description:
+          "对比 CycloneDX 和 SPDX 软件物料清单，查找新增、移除和更新的依赖项。在浏览器中导出 CSV 报告。",
+      },
+      "zh-TW": {
+        name: "SBOM 版本比較",
+        description:
+          "比較 CycloneDX 和 SPDX 軟體物料清單，找出新增、移除和更新的相依性。在瀏覽器中匯出 CSV 報告。",
+      },
+    },
+  },
+  {
     slug: "scientific-figure-panel-maker",
     category: "image",
     secondaryCategories: ["diagram"],

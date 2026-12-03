@@ -3098,6 +3098,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sales-tax-calculator",
   },
   {
+    category: "developer",
+    name: "เปรียบเทียบ SBOM",
+    slug: "sbom-diff",
+  },
+  {
     category: "image",
     name: "เครื่องมือจัดภาพประกอบงานวิจัย",
     slug: "scientific-figure-panel-maker",

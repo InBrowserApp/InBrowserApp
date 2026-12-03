@@ -626,6 +626,7 @@
     "@tool/s3-file-manager": "workspace:*",
     "@tool/safetensors-viewer": "workspace:*",
     "@tool/sales-tax-calculator": "workspace:*",
+    "@tool/sbom-diff": "workspace:*",
     "@tool/scientific-figure-panel-maker": "workspace:*",
     "@tool/screen-recorder": "workspace:*",
     "@tool/screen-size-ppi-calculator": "workspace:*",

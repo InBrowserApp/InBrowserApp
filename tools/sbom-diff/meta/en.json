@@ -1,0 +1,4 @@
+{
+  "name": "SBOM Diff",
+  "description": "Compare CycloneDX and SPDX software bills of materials to find added, removed, and updated dependencies. Export a CSV report in your browser."
+}

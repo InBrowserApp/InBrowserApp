@@ -1,0 +1,4 @@
+{
+  "name": "SBOM 비교",
+  "description": "CycloneDX와 SPDX 소프트웨어 자재 명세서를 비교해 추가, 제거, 업데이트된 종속성을 찾고 브라우저에서 CSV 보고서를 내보냅니다."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "SBOM Karşılaştırması",
+  "description": "Eklenen, kaldırılan ve güncellenen bağımlılıkları bulmak için CycloneDX ve SPDX yazılım malzeme listelerini karşılaştırın. CSV raporunu tarayıcınızdan indirin."
+}

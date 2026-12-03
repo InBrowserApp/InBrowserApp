@@ -56950,6 +56950,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sbom-diff",
+    language: "ar",
+  },
+  {
+    slug: "sbom-diff",
+    language: "de",
+  },
+  {
+    slug: "sbom-diff",
+    language: "en",
+  },
+  {
+    slug: "sbom-diff",
+    language: "es",
+  },
+  {
+    slug: "sbom-diff",
+    language: "fr",
+  },
+  {
+    slug: "sbom-diff",
+    language: "he",
+  },
+  {
+    slug: "sbom-diff",
+    language: "hi",
+  },
+  {
+    slug: "sbom-diff",
+    language: "id",
+  },
+  {
+    slug: "sbom-diff",
+    language: "it",
+  },
+  {
+    slug: "sbom-diff",
+    language: "ja",
+  },
+  {
+    slug: "sbom-diff",
+    language: "ko",
+  },
+  {
+    slug: "sbom-diff",
+    language: "ms",
+  },
+  {
+    slug: "sbom-diff",
+    language: "nl",
+  },
+  {
+    slug: "sbom-diff",
+    language: "no",
+  },
+  {
+    slug: "sbom-diff",
+    language: "pl",
+  },
+  {
+    slug: "sbom-diff",
+    language: "pt",
+  },
+  {
+    slug: "sbom-diff",
+    language: "ru",
+  },
+  {
+    slug: "sbom-diff",
+    language: "sv",
+  },
+  {
+    slug: "sbom-diff",
+    language: "th",
+  },
+  {
+    slug: "sbom-diff",
+    language: "tr",
+  },
+  {
+    slug: "sbom-diff",
+    language: "vi",
+  },
+  {
+    slug: "sbom-diff",
+    language: "zh-CN",
+  },
+  {
+    slug: "sbom-diff",
+    language: "zh-TW",
+  },
+  {
     slug: "scientific-figure-panel-maker",
     language: "ar",
   },
