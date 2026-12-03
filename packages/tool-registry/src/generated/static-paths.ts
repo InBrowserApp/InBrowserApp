@@ -24474,6 +24474,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gcode-comparison",
+    language: "ar",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "de",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "en",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "es",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "fr",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "he",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "hi",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "id",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "it",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "ja",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "ko",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "ms",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "nl",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "no",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "pl",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "pt",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "ru",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "sv",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "th",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "tr",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "vi",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "zh-CN",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "zh-TW",
+  },
+  {
     slug: "gcode-viewer",
     language: "ar",
   },

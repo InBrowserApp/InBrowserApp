@@ -1334,6 +1334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Comparador de ajustes de laminado en G-code",
+    slug: "gcode-comparison",
+  },
+  {
+    category: "3d-cad",
     name: "Visor de código G",
     slug: "gcode-viewer",
   },

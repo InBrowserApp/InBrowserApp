@@ -1,0 +1,4 @@
+{
+  "name": "G-code 슬라이서 설정 비교",
+  "description": "3D 프린팅 G-code 파일 두 개를 나란히 비교하세요. Cura, PrusaSlicer, OrcaSlicer 및 Bambu Studio의 예상 출력 시간, 필라멘트 사용량, 온도, 출력 속도와 레이어 높이 차이를 확인할 수 있습니다."
+}

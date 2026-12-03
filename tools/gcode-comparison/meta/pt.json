@@ -1,0 +1,4 @@
+{
+  "name": "Comparador de configurações de fatiamento no G-code",
+  "description": "Compare dois arquivos G-code de impressão 3D lado a lado. Veja diferenças no tempo estimado de impressão, no consumo de filamento, nas temperaturas, nas velocidades de impressão e na altura de camada em arquivos do Cura, PrusaSlicer, OrcaSlicer e Bambu Studio."
+}

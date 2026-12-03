@@ -1,0 +1,4 @@
+{
+  "name": "Sammenlign slicerinnstillinger i G-code",
+  "description": "Sammenlign to G-code-filer for 3D-utskrift side om side. Se forskjeller i beregnet utskriftstid, filamentforbruk, temperaturer, utskriftshastighet og laghøyde fra Cura, PrusaSlicer, OrcaSlicer og Bambu Studio."
+}

@@ -1334,6 +1334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Сравнение настроек слайсера по G-code",
+    slug: "gcode-comparison",
+  },
+  {
+    category: "3d-cad",
     name: "Просмотр G-кода",
     slug: "gcode-viewer",
   },

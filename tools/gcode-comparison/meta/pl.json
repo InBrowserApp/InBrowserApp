@@ -1,0 +1,4 @@
+{
+  "name": "Porównanie ustawień slicera z plików G-code",
+  "description": "Porównaj dwa pliki G-code do druku 3D. Sprawdź różnice w szacowanym czasie druku, zużyciu filamentu, temperaturach, prędkościach druku i wysokości warstwy w plikach z Cura, PrusaSlicer, OrcaSlicer i Bambu Studio."
+}

@@ -34322,6 +34322,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "gcode-comparison",
+    category: "3d-cad",
+    icon: "file-diff",
+    tags: [
+      "g-code",
+      "gcode",
+      "comparison",
+      "slicer settings",
+      "3d printing",
+      "print time",
+      "filament",
+      "Cura",
+      "PrusaSlicer",
+      "OrcaSlicer",
+      "Bambu Studio",
+    ],
+    locales: {
+      ar: {
+        name: "مقارنة إعدادات التقطيع في ملفات ⁦G-code⁩",
+        description:
+          "قارن ملفي ⁦G-code⁩ للطباعة ثلاثية الأبعاد جنبًا إلى جنب. راجع الفروق في زمن الطباعة المقدّر واستهلاك الفتيل ودرجات الحرارة وسرعات الطباعة وارتفاع الطبقة في ملفات Cura وPrusaSlicer وOrcaSlicer و⁦Bambu Studio⁩.",
+      },
+      de: {
+        name: "Slicer-Einstellungen aus G-Code vergleichen",
+        description:
+          "Vergleiche zwei G-Code-Dateien für den 3D-Druck. Sieh Unterschiede bei geschätzter Druckzeit, Filamentverbrauch, Temperaturen, Druckgeschwindigkeiten und Schichthöhe in Exporten aus Cura, PrusaSlicer, OrcaSlicer und Bambu Studio.",
+      },
+      en: {
+        name: "G-code Slicer Settings Comparison",
+        description:
+          "Compare two 3D printing G-code files side by side. See differences in estimated print time, filament use, temperatures, print speeds, and layer height from Cura, PrusaSlicer, OrcaSlicer, and Bambu Studio.",
+      },
+      es: {
+        name: "Comparador de ajustes de laminado en G-code",
+        description:
+          "Compara dos archivos G-code de impresión 3D. Revisa lado a lado el tiempo estimado, el consumo de filamento, las temperaturas, las velocidades y la altura de capa en archivos de Cura, PrusaSlicer, OrcaSlicer y Bambu Studio.",
+      },
+      fr: {
+        name: "Comparer les paramètres de tranchage de fichiers G-code",
+        description:
+          "Comparez côte à côte deux fichiers G-code d’impression 3D. Repérez les écarts de durée estimée, de consommation de filament, de température, de vitesse et de hauteur de couche dans les fichiers de Cura, PrusaSlicer, OrcaSlicer et Bambu Studio.",
+      },
+      he: {
+        name: "השוואת הגדרות סלייסר בקובצי ⁦G-code⁩",
+        description:
+          "משווים שני קובצי ⁦G-code⁩ להדפסה תלת־ממדית זה לצד זה. אפשר לראות הבדלים במשך ההדפסה המשוער, בכמות הפילמנט, בטמפרטורות, במהירויות ההדפסה ובגובה השכבה בקובצי Cura,‏ PrusaSlicer,‏ OrcaSlicer ו־⁦Bambu Studio⁩.",
+      },
+      hi: {
+        name: "G-code स्लाइसर सेटिंग की तुलना",
+        description:
+          "3D प्रिंटिंग की दो G-code फ़ाइलों की साथ-साथ तुलना करें। Cura, PrusaSlicer, OrcaSlicer और Bambu Studio की फ़ाइलों में अनुमानित प्रिंट समय, फ़िलामेंट की खपत, तापमान, प्रिंट स्पीड और लेयर की ऊँचाई का फ़र्क देखें।",
+      },
+      id: {
+        name: "Bandingkan Pengaturan Slicer dari G-code",
+        description:
+          "Bandingkan dua file G-code untuk pencetakan 3D secara berdampingan. Lihat perbedaan estimasi waktu cetak, penggunaan filamen, suhu, kecepatan cetak, dan tinggi lapisan dari Cura, PrusaSlicer, OrcaSlicer, serta Bambu Studio.",
+      },
+      it: {
+        name: "Confronto delle impostazioni di slicing da G-code",
+        description:
+          "Confronta due file G-code per stampa 3D. Controlla le differenze di tempo di stampa stimato, consumo di filamento, temperature, velocità di stampa e altezza strato nei file generati da Cura, PrusaSlicer, OrcaSlicer e Bambu Studio.",
+      },
+      ja: {
+        name: "G-codeスライサー設定比較",
+        description:
+          "2つの3Dプリント用G-codeファイルを並べて比較。Cura、PrusaSlicer、OrcaSlicer、Bambu Studioの推定プリント時間、フィラメント使用量、温度、速度、レイヤー高さの違いを確認できます。",
+      },
+      ko: {
+        name: "G-code 슬라이서 설정 비교",
+        description:
+          "3D 프린팅 G-code 파일 두 개를 나란히 비교하세요. Cura, PrusaSlicer, OrcaSlicer 및 Bambu Studio의 예상 출력 시간, 필라멘트 사용량, 온도, 출력 속도와 레이어 높이 차이를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Bandingkan Tetapan Slicer daripada G-code",
+        description:
+          "Bandingkan dua fail G-code cetakan 3D secara bersebelahan. Lihat perbezaan anggaran masa cetakan, penggunaan filamen, suhu, kelajuan cetakan dan ketinggian lapisan daripada Cura, PrusaSlicer, OrcaSlicer dan Bambu Studio.",
+      },
+      nl: {
+        name: "Slicerinstellingen in G-code vergelijken",
+        description:
+          "Vergelijk twee G-codebestanden voor 3D-printen naast elkaar. Bekijk verschillen in geschatte printtijd, filamentverbruik, temperaturen, printsnelheden en laaghoogte uit Cura, PrusaSlicer, OrcaSlicer en Bambu Studio.",
+      },
+      no: {
+        name: "Sammenlign slicerinnstillinger i G-code",
+        description:
+          "Sammenlign to G-code-filer for 3D-utskrift side om side. Se forskjeller i beregnet utskriftstid, filamentforbruk, temperaturer, utskriftshastighet og laghøyde fra Cura, PrusaSlicer, OrcaSlicer og Bambu Studio.",
+      },
+      pl: {
+        name: "Porównanie ustawień slicera z plików G-code",
+        description:
+          "Porównaj dwa pliki G-code do druku 3D. Sprawdź różnice w szacowanym czasie druku, zużyciu filamentu, temperaturach, prędkościach druku i wysokości warstwy w plikach z Cura, PrusaSlicer, OrcaSlicer i Bambu Studio.",
+      },
+      pt: {
+        name: "Comparador de configurações de fatiamento no G-code",
+        description:
+          "Compare dois arquivos G-code de impressão 3D lado a lado. Veja diferenças no tempo estimado de impressão, no consumo de filamento, nas temperaturas, nas velocidades de impressão e na altura de camada em arquivos do Cura, PrusaSlicer, OrcaSlicer e Bambu Studio.",
+      },
+      ru: {
+        name: "Сравнение настроек слайсера по G-code",
+        description:
+          "Сравнивайте два файла G-code для 3D-печати. Узнайте, как различаются расчётное время печати, расход филамента, температуры, скорости и высота слоя в файлах Cura, PrusaSlicer, OrcaSlicer и Bambu Studio.",
+      },
+      sv: {
+        name: "Jämför slicerinställningar i G-code",
+        description:
+          "Jämför två G-code-filer för 3D-utskrift sida vid sida. Se skillnader i beräknad utskriftstid, filamentåtgång, temperaturer, utskriftshastighet och lagerhöjd från Cura, PrusaSlicer, OrcaSlicer och Bambu Studio.",
+      },
+      th: {
+        name: "เปรียบเทียบการตั้งค่าสไลเซอร์จาก G-code",
+        description:
+          "เปรียบเทียบไฟล์ G-code สำหรับการพิมพ์ 3 มิติสองไฟล์แบบเคียงข้างกัน ดูความต่างของเวลาพิมพ์โดยประมาณ ปริมาณเส้นพลาสติก อุณหภูมิ ความเร็วในการพิมพ์ และความสูงชั้นพิมพ์จาก Cura, PrusaSlicer, OrcaSlicer และ Bambu Studio",
+      },
+      tr: {
+        name: "G-code Dilimleyici Ayarlarını Karşılaştırma",
+        description:
+          "İki 3B baskı G-code dosyasını yan yana karşılaştırın. Cura, PrusaSlicer, OrcaSlicer ve Bambu Studio çıktılarındaki tahmini baskı süresi, filament kullanımı, sıcaklık, baskı hızı ve katman yüksekliği farklarını görün.",
+      },
+      vi: {
+        name: "So sánh thiết lập cắt lớp trong G-code",
+        description:
+          "So sánh hai tệp G-code in 3D cạnh nhau. Xem chênh lệch về thời gian in dự kiến, lượng sợi in, nhiệt độ, tốc độ in và chiều cao lớp từ Cura, PrusaSlicer, OrcaSlicer và Bambu Studio.",
+      },
+      "zh-CN": {
+        name: "G-code 切片设置比较",
+        description:
+          "并排比较两个 3D 打印 G-code 文件，查看 Cura、PrusaSlicer、OrcaSlicer 和 Bambu Studio 记录的预计打印时间、耗材用量、温度、打印速度和层高差异。",
+      },
+      "zh-TW": {
+        name: "G-code 切片設定比較",
+        description:
+          "並排比較兩個 3D 列印 G-code 檔案，查看 Cura、PrusaSlicer、OrcaSlicer 和 Bambu Studio 記錄的預估列印時間、耗材用量、溫度、列印速度與層高差異。",
+      },
+    },
+  },
+  {
     slug: "gcode-viewer",
     category: "3d-cad",
     icon: "route",

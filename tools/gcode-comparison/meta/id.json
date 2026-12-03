@@ -1,0 +1,4 @@
+{
+  "name": "Bandingkan Pengaturan Slicer dari G-code",
+  "description": "Bandingkan dua file G-code untuk pencetakan 3D secara berdampingan. Lihat perbedaan estimasi waktu cetak, penggunaan filamen, suhu, kecepatan cetak, dan tinggi lapisan dari Cura, PrusaSlicer, OrcaSlicer, serta Bambu Studio."
+}

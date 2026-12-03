@@ -1334,6 +1334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "השוואת הגדרות סלייסר בקובצי ⁦G-code⁩",
+    slug: "gcode-comparison",
+  },
+  {
+    category: "3d-cad",
     name: "מציג G-code",
     slug: "gcode-viewer",
   },
