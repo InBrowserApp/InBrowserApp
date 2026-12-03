@@ -64,7 +64,7 @@ export default function FolderChanges({
           type="button"
           variant="outline"
           size="lg"
-          className="max-w-full whitespace-normal"
+          className="h-auto min-h-9 max-w-full py-2 whitespace-normal"
           onClick={download}
         >
           <Download data-icon="inline-start" aria-hidden="true" />

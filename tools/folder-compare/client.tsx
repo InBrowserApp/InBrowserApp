@@ -71,7 +71,7 @@ function FolderPicker({
         type="button"
         variant="outline"
         size="lg"
-        className="max-w-full justify-self-start whitespace-normal"
+        className="h-auto min-h-9 max-w-full justify-self-start py-2 whitespace-normal"
         disabled={busy}
         aria-labelledby={`${id} ${id}-action`}
         aria-describedby={folder ? `${id}-selection` : undefined}
@@ -156,7 +156,7 @@ export default function FolderCompare({
             <Button
               type="button"
               size="lg"
-              className="max-w-full whitespace-normal"
+              className="h-auto min-h-9 max-w-full py-2 whitespace-normal"
               disabled={Boolean(pending) || !baseline || !current}
               onClick={compare}
             >
