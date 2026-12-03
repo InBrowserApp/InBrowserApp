@@ -52,20 +52,21 @@ const CATEGORY_ICONS: Readonly<Record<string, string>> = {
 
 /** Curated slugs for the home "Popular tools" card grid. */
 const FEATURED_TOOL_SLUGS = [
-  "json-formatter",
+  "pdf-merger",
+  "image-resizer",
+  "audio-to-text",
   "qr-code-generator",
-  "uuid-v4-generator",
-  "base64-encoder-decoder",
-  "unix-timestamp-converter",
-  "random-password-generator",
+  "business-days-calculator",
+  "json-formatter",
 ] as const
 
 /** Curated slugs for the quick links under the home hero search. */
 const POPULAR_TOOL_SLUGS = [
+  "pdf-merger",
+  "video-trimmer",
+  "qr-code-generator",
+  "business-days-calculator",
   "json-formatter",
-  "uuid-v4-generator",
-  "base64-encoder-decoder",
-  "unix-timestamp-converter",
 ] as const
 
 function getToolCategories({ category, secondaryCategories }: CategorizedTool) {

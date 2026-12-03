@@ -29,15 +29,16 @@ type SiteMessageCatalog = Readonly<{
   home: Readonly<{
     title: string
     description: string
+    privacyNote: string
     eyebrow: string
     primaryAction: string
     popularLabel: string
-    featureNoUploadsTitle: string
-    featureNoUploadsDescription: string
-    featureNoServersTitle: string
-    featureNoServersDescription: string
-    featureOfflineTitle: string
-    featureOfflineDescription: string
+    featureLocalFilesTitle: string
+    featureLocalFilesDescription: string
+    featureFreeTitle: string
+    featureFreeDescription: string
+    featureNoInstallTitle: string
+    featureNoInstallDescription: string
     categoriesTitle: string
     categoriesAction: string
     popularToolsTitle: string

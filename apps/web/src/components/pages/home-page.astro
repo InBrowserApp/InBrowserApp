@@ -4,9 +4,9 @@ import { ToolIcon } from "@workspace/ui/components/tool/tool-icon"
 import { ToolSurface } from "@workspace/ui/components/tool/tool-surface"
 import {
   ArrowRight,
-  CircleArrowDown,
-  Code,
+  BadgeCheck,
   Shield,
+  Zap,
 } from "@workspace/ui/icons"
 import MainLayout from "@/layouts/main.astro"
 import HomeSearch from "@/components/pages/home-search.astro"
@@ -57,21 +57,21 @@ const searchMessages = {
   viewAllResults: catalog.tools.viewAllResults,
 }
 
-const privacyFeatures = [
+const features = [
   {
     Icon: Shield,
-    title: catalog.home.featureNoUploadsTitle,
-    description: catalog.home.featureNoUploadsDescription,
+    title: catalog.home.featureLocalFilesTitle,
+    description: catalog.home.featureLocalFilesDescription,
   },
   {
-    Icon: Code,
-    title: catalog.home.featureNoServersTitle,
-    description: catalog.home.featureNoServersDescription,
+    Icon: BadgeCheck,
+    title: catalog.home.featureFreeTitle,
+    description: catalog.home.featureFreeDescription,
   },
   {
-    Icon: CircleArrowDown,
-    title: catalog.home.featureOfflineTitle,
-    description: catalog.home.featureOfflineDescription,
+    Icon: Zap,
+    title: catalog.home.featureNoInstallTitle,
+    description: catalog.home.featureNoInstallDescription,
   },
 ] as const
 ---
@@ -98,6 +98,10 @@ const privacyFeatures = [
     </h1>
     <p class="max-w-2xl text-base leading-7 text-muted-foreground sm:text-lg">
       {catalog.home.description}
+    </p>
+    <p class="flex items-start gap-2 text-sm font-medium">
+      <Shield className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
+      {catalog.home.privacyNote}
     </p>
     <div class="mt-2 flex flex-col gap-3 sm:flex-row sm:items-center">
       <div class="w-full sm:max-w-[32.5rem]">
@@ -137,14 +141,17 @@ const privacyFeatures = [
     class="grid divide-y divide-border border-y border-border sm:grid-cols-3 sm:divide-y-0"
   >
     {
-      privacyFeatures.map(({ Icon, title, description }, index) => (
+      features.map(({ Icon, title, description }, index) => (
         <div
           class:list={[
             "flex items-start gap-3 py-5 sm:py-6 sm:pe-6",
             index > 0 && "sm:border-s sm:border-border sm:ps-6",
           ]}
         >
-          <Icon className="mt-0.5 size-4.5 shrink-0 text-foreground" />
+          <Icon
+            className="mt-0.5 size-4.5 shrink-0 text-foreground"
+            aria-hidden="true"
+          />
           <div>
             <p class="text-sm font-semibold">{title}</p>
             <p class="mt-0.5 text-sm leading-normal text-muted-foreground">
@@ -197,9 +204,13 @@ const privacyFeatures = [
     </div>
   </section>
 
-  <section class="flex flex-col gap-5 pt-2 pb-6 sm:pt-4 sm:pb-10">
+  <section
+    aria-labelledby="popular-tools"
+    class="flex flex-col gap-5 pt-2 pb-6 sm:pt-4 sm:pb-10"
+  >
     <div class="flex items-end justify-between gap-4">
       <h2
+        id="popular-tools"
         class="font-heading text-2xl leading-tight font-semibold tracking-[var(--tracking-display)]"
       >
         {catalog.home.popularToolsTitle}
