@@ -47,7 +47,13 @@
 }
 
 .cut-list-part-size {
+  direction: ltr;
+  unicode-bidi: bidi-override;
   font-size: 19px;
+}
+
+.cut-list-print bdi[dir="ltr"] {
+  unicode-bidi: isolate-override;
 }
 .cut-list-kerf-key {
   background: #b96f34;
