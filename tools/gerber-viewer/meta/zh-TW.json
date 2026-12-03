@@ -1,0 +1,4 @@
+{
+  "name": "Gerber 與 Excellon 檢視器",
+  "description": "開啟 PCB 製造 ZIP 中的 Gerber 圖層和 Excellon 鑽孔檔，在瀏覽器中疊加檢視銅箔層、防焊層、絲印層和板框。"
+}

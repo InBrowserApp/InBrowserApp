@@ -1323,6 +1323,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "geotiff-viewer",
   },
   {
+    category: "3d-cad",
+    name: "Gerber 與 Excellon 檢視器",
+    slug: "gerber-viewer",
+  },
+  {
     category: "image",
     name: "GIF 壓縮",
     slug: "gif-compressor",

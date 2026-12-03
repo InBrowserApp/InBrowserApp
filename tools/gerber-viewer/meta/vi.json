@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem Gerber và Excellon",
+  "description": "Mở các lớp Gerber và tệp khoan Excellon từ gói ZIP sản xuất PCB. Chồng các lớp đồng, chống hàn, in ký hiệu và đường viền bo mạch ngay trong trình duyệt."
+}

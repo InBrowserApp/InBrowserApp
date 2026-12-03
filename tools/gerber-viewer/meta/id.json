@@ -1,0 +1,4 @@
+{
+  "name": "Penampil Gerber dan Excellon",
+  "description": "Buka lapisan Gerber dan file bor Excellon dari paket ZIP fabrikasi PCB. Tumpuk lapisan tembaga, masker solder, silkscreen, dan garis tepi PCB langsung di browser."
+}

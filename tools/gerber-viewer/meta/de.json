@@ -1,0 +1,4 @@
+{
+  "name": "Gerber- und Excellon-Betrachter",
+  "description": "Öffne Gerber-Lagen und Excellon-Bohrdateien aus einer ZIP-Datei für die Leiterplattenfertigung. Vergleiche Kupfer, Lötstoppmaske, Bestückungsdruck und Leiterplattenkontur direkt im Browser."
+}

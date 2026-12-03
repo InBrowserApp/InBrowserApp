@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore Gerber ed Excellon",
+  "description": "Apri gli strati Gerber e i file di foratura Excellon da uno ZIP di fabbricazione per PCB. Sovrapponi rame, maschera di saldatura, serigrafia e contorno della scheda nel browser."
+}
