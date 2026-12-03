@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopiuj obraz",
+  "imageCopied": "PNG skopiowany",
+  "imageCopyError": "Dostęp do schowka jest niedostępny. Zamiast tego pobierz obraz.",
   "chooseFile": "Wybierz zrzuty ekranu",
   "changeFile": "Dodaj zrzuty ekranu",
   "dropHint": "lub upuść zrzuty ekranu tutaj",

@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopiera bild",
+  "imageCopied": "PNG kopierad",
+  "imageCopyError": "Åtkomst till urklipp är inte tillgänglig. Ladda ner bilden i stället.",
   "uploadTitle": "Ladda upp PDF",
   "uploadDescription": "Välj den PDF du vill rendera som bildfiler.",
   "addPdfLabel": "Lägg till PDF",

@@ -1,4 +1,7 @@
 {
+  "copyImage": "複製圖片",
+  "imageCopied": "已複製 PNG",
+  "imageCopyError": "無法存取剪貼簿，請改為下載圖片。",
   "uploadTitle": "上傳 PDF",
   "uploadDescription": "選擇要轉成圖片檔的 PDF。",
   "addPdfLabel": "加入 PDF",

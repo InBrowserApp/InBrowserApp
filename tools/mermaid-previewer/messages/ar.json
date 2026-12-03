@@ -1,4 +1,7 @@
 {
+  "copyImage": "نسخ الصورة",
+  "imageCopied": "تم نسخ PNG",
+  "imageCopyError": "الوصول إلى الحافظة غير متاح. نزّل الصورة بدلًا من ذلك.",
   "source": "شيفرة Mermaid",
   "example": "تحميل مثال",
   "flowchart": "مخطط انسيابي",

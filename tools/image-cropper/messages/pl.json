@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopiuj obraz",
+  "imageCopied": "PNG skopiowany",
+  "imageCopyError": "Dostęp do schowka jest niedostępny. Zamiast tego pobierz obraz.",
   "sourceTitle": "Obraz źródłowy",
   "sourceDescription": "Wybierz obraz lub upuść go tutaj. Pliki pozostają na Twoim urządzeniu.",
   "chooseImage": "Wybierz obraz",

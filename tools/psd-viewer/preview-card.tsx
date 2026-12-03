@@ -1,3 +1,4 @@
+import { CopyImageButton } from "@workspace/ui/components/tool/copy-image-button"
 import type { Ref } from "react"
 import { ToolPanelCard } from "@workspace/ui/components/tool/tool-panel-card"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -80,6 +81,7 @@ export function PreviewCard({
             {m.downloadPng}
           </Button>
         )}
+        {preview && <CopyImageButton image={preview} messages={m} />}
       </header>
       <div className="flex h-64 min-w-0 items-center justify-center overflow-hidden bg-muted/30 p-4 sm:h-96">
         {preview && (

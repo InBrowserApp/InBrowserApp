@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copy image",
+  "imageCopied": "PNG copied",
+  "imageCopyError": "Clipboard access is unavailable. Download the image instead.",
   "uploadTitle": "Upload PDF",
   "uploadDescription": "Choose the PDF you want to render into image files.",
   "addPdfLabel": "Add PDF",

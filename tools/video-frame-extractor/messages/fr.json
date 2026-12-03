@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copier l’image",
+  "imageCopied": "PNG copié",
+  "imageCopyError": "L’accès au presse-papiers est indisponible. Téléchargez l’image à la place.",
   "chooseVideo": "Choisir une vidéo",
   "dropHint": "ou déposer une vidéo ici",
   "formats": "MP4, WebM, MOV et autres formats vidéo pris en charge par le navigateur",

@@ -1,4 +1,7 @@
 {
+  "copyImage": "העתקת תמונה",
+  "imageCopied": "PNG הועתק",
+  "imageCopyError": "הגישה ללוח אינה זמינה. אפשר להוריד את התמונה במקום זאת.",
   "contentTitle": "תוכן",
   "contentDescription": "בחרו את סוג קוד ה-QR, ואז מלאו רק את השדות הדרושים למטען הזה.",
   "contentTypeLabel": "סוג תוכן QR",

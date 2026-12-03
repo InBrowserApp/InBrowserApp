@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copiar imagem",
+  "imageCopied": "PNG copiado",
+  "imageCopyError": "O acesso à área de transferência não está disponível. Baixe a imagem.",
   "chooseFile": "Abrir PSD",
   "changeFile": "Abrir outro PSD",
   "dropHint": "Ou arraste um arquivo do Photoshop para cá",

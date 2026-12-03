@@ -1,4 +1,7 @@
 {
+  "copyImage": "Görseli kopyala",
+  "imageCopied": "PNG kopyalandı",
+  "imageCopyError": "Pano erişimi kullanılamıyor. Bunun yerine görseli indirin.",
   "viewfinderTitle": "Kamera",
   "viewfinderDescription": "Yerel kamera önizlemesini başlatın, ardından medyayı hiçbir yere yüklemeden fotoğraf çekin veya kısa bir klip kaydedin.",
   "startCameraLabel": "Kamerayı başlat",

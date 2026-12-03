@@ -1,4 +1,7 @@
 {
+  "copyImage": "Bild kopieren",
+  "imageCopied": "PNG kopiert",
+  "imageCopyError": "Der Zugriff auf die Zwischenablage ist nicht verfügbar. Lade das Bild stattdessen herunter.",
   "uploadTitle": "PDF hochladen",
   "uploadDescription": "Wähle das PDF aus, das du in Bilddateien rendern möchtest.",
   "addPdfLabel": "PDF hinzufügen",

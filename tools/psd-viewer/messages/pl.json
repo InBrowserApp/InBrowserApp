@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopiuj obraz",
+  "imageCopied": "PNG skopiowany",
+  "imageCopyError": "Dostęp do schowka jest niedostępny. Zamiast tego pobierz obraz.",
   "chooseFile": "Otwórz plik PSD",
   "changeFile": "Otwórz inny plik PSD",
   "dropHint": "Możesz też upuścić tutaj plik programu Photoshop",

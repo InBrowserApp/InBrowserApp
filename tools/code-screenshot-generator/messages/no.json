@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopier bilde",
+  "imageCopied": "PNG kopiert",
+  "imageCopyError": "Utklippstavlen er ikke tilgjengelig. Last ned bildet i stedet.",
   "codeTitle": "Kode",
   "codeDescription": "Lim inn kodesnutten du vil gjøre om til et bilde.",
   "codeInputLabel": "Kodeinndata",

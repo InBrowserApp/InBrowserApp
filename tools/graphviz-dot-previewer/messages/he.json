@@ -1,4 +1,9 @@
 {
+  "downloadPng": "הורדת PNG",
+  "pngError": "לא ניתן ליצור קובץ PNG. אפשר לנסות להוריד את התרשים כ-SVG.",
+  "copyImage": "העתקת תמונה",
+  "imageCopied": "PNG הועתק",
+  "imageCopyError": "הגישה ללוח אינה זמינה. אפשר להוריד את התמונה במקום זאת.",
   "source": "קוד DOT",
   "example": "טעינת דוגמה",
   "dependencies": "גרף תלויות",

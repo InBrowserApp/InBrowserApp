@@ -1,4 +1,7 @@
 {
+  "copyImage": "نسخ الصورة",
+  "imageCopied": "تم نسخ PNG",
+  "imageCopyError": "الوصول إلى الحافظة غير متاح. نزّل الصورة بدلًا من ذلك.",
   "contentTitle": "المحتوى",
   "contentDescription": "اختر نوع رمز QR، ثم املأ فقط الحقول المطلوبة لذلك المحتوى.",
   "contentTypeLabel": "نوع محتوى QR",

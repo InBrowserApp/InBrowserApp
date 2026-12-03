@@ -1,4 +1,9 @@
 {
+  "downloadPng": "Ladda ned PNG",
+  "pngError": "Det gick inte att skapa PNG-filen. Prova att ladda ned diagrammet som SVG.",
+  "copyImage": "Kopiera bild",
+  "imageCopied": "PNG kopierad",
+  "imageCopyError": "Åtkomst till urklipp är inte tillgänglig. Ladda ner bilden i stället.",
   "source": "DOT-källkod",
   "example": "Ladda exempel",
   "dependencies": "Beroendegraf",

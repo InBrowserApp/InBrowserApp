@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopier bilde",
+  "imageCopied": "PNG kopiert",
+  "imageCopyError": "Utklippstavlen er ikke tilgjengelig. Last ned bildet i stedet.",
   "chooseFile": "Åpne PSD",
   "changeFile": "Åpne en annen PSD-fil",
   "dropHint": "Eller slipp en Photoshop-fil her",

@@ -1,4 +1,7 @@
 {
+  "copyImage": "Sao chép ảnh",
+  "imageCopied": "Đã sao chép PNG",
+  "imageCopyError": "Không thể truy cập bộ nhớ tạm. Hãy tải ảnh xuống.",
   "addImages": "Thêm ảnh",
   "dropOrPaste": "Thả ảnh vào đây hoặc dán từ bảng tạm.",
   "reading": "Đang mở ảnh…",

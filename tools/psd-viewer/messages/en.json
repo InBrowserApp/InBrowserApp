@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copy image",
+  "imageCopied": "PNG copied",
+  "imageCopyError": "Clipboard access is unavailable. Download the image instead.",
   "chooseFile": "Open PSD",
   "changeFile": "Open another PSD",
   "dropHint": "Or drop a Photoshop file here",

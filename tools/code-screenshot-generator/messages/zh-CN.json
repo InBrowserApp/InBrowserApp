@@ -1,4 +1,7 @@
 {
+  "copyImage": "复制图片",
+  "imageCopied": "PNG 图片已复制",
+  "imageCopyError": "无法访问剪贴板，请下载图片。",
   "codeTitle": "代码",
   "codeDescription": "粘贴要转换成图片的代码片段。",
   "codeInputLabel": "代码输入",

@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copia immagine",
+  "imageCopied": "PNG copiato",
+  "imageCopyError": "Accesso agli appunti non disponibile. Scarica l’immagine.",
   "codeTitle": "Codice",
   "codeDescription": "Incolla lo snippet che vuoi trasformare in immagine.",
   "codeInputLabel": "Input codice",

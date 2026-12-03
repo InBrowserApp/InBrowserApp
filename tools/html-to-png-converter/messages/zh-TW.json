@@ -1,4 +1,7 @@
 {
+  "copyImage": "複製圖片",
+  "imageCopied": "已複製 PNG",
+  "imageCopyError": "無法存取剪貼簿，請改為下載圖片。",
   "source": "HTML 原始碼",
   "sourceHint": "將 CSS 和圖片內嵌在 HTML 中，讓畫面可獨立擷取。",
   "openFile": "開啟檔案",

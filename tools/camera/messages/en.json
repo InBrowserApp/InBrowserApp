@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copy image",
+  "imageCopied": "PNG copied",
+  "imageCopyError": "Clipboard access is unavailable. Download the image instead.",
   "viewfinderTitle": "Camera",
   "viewfinderDescription": "Start a local camera preview, then take a photo or record a short clip without uploading media anywhere.",
   "startCameraLabel": "Start camera",

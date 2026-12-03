@@ -1,4 +1,7 @@
 {
+  "copyImage": "画像をコピー",
+  "imageCopied": "PNGをコピーしました",
+  "imageCopyError": "クリップボードにアクセスできません。画像をダウンロードしてください。",
   "uploadTitle": "ソース画像",
   "uploadDescription": "ローカルの画像ファイルを選択して、寸法を確認しリサイズ済みのエクスポートを生成します。",
   "chooseImageLabel": "画像を選択",

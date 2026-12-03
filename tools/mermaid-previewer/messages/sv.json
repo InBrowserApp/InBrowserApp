@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopiera bild",
+  "imageCopied": "PNG kopierad",
+  "imageCopyError": "Åtkomst till urklipp är inte tillgänglig. Ladda ner bilden i stället.",
   "source": "Mermaid-källkod",
   "example": "Ladda exempel",
   "flowchart": "Flödesschema",

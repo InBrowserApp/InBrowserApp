@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copia immagine",
+  "imageCopied": "PNG copiato",
+  "imageCopyError": "Accesso agli appunti non disponibile. Scarica l’immagine.",
   "chooseFile": "Scegli un’immagine",
   "changeFile": "Cambia immagine",
   "dropHint": "o trascina qui un’immagine",

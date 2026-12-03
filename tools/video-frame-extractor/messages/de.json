@@ -1,4 +1,7 @@
 {
+  "copyImage": "Bild kopieren",
+  "imageCopied": "PNG kopiert",
+  "imageCopyError": "Der Zugriff auf die Zwischenablage ist nicht verfügbar. Lade das Bild stattdessen herunter.",
   "chooseVideo": "Video auswählen",
   "dropHint": "oder ein Video hierher ziehen",
   "formats": "MP4, WebM, MOV und andere vom Browser unterstützte Videoformate",

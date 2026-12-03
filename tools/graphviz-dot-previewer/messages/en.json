@@ -1,4 +1,9 @@
 {
+  "downloadPng": "Download PNG",
+  "pngError": "Could not create the PNG. Try downloading the SVG instead.",
+  "copyImage": "Copy image",
+  "imageCopied": "PNG copied",
+  "imageCopyError": "Clipboard access is unavailable. Download the image instead.",
   "source": "DOT source",
   "example": "Load an example",
   "dependencies": "Dependency graph",

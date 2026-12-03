@@ -1,4 +1,7 @@
 {
+  "copyImage": "Görseli kopyala",
+  "imageCopied": "PNG kopyalandı",
+  "imageCopyError": "Pano erişimi kullanılamıyor. Bunun yerine görseli indirin.",
   "contentTitle": "İçerik",
   "contentDescription": "QR kod türünü seçin, ardından yalnızca bu içerik için gereken alanları doldurun.",
   "contentTypeLabel": "QR içerik türü",

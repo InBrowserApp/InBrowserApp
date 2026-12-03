@@ -1,4 +1,9 @@
 {
+  "downloadPng": "Last ned PNG",
+  "pngError": "Kunne ikke opprette PNG-filen. Prøv å laste ned diagrammet som SVG.",
+  "copyImage": "Kopier bilde",
+  "imageCopied": "PNG kopiert",
+  "imageCopyError": "Utklippstavlen er ikke tilgjengelig. Last ned bildet i stedet.",
   "source": "DOT-kildekode",
   "example": "Last inn eksempel",
   "dependencies": "Avhengighetsgraf",

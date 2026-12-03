@@ -206,6 +206,7 @@ function QrCodeGeneratorClient({ messages }: QrCodeGeneratorClientProps) {
         jpgUrl={jpgUrl}
         messages={messages}
         missing={Boolean(payloadResult.missing)}
+        pngBlob={pngBlob}
         pngUrl={pngUrl}
         previewUrl={previewUrl}
         svgUrl={svgUrl}

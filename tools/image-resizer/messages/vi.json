@@ -1,4 +1,7 @@
 {
+  "copyImage": "Sao chép ảnh",
+  "imageCopied": "Đã sao chép PNG",
+  "imageCopyError": "Không thể truy cập bộ nhớ tạm. Hãy tải ảnh xuống.",
   "uploadTitle": "Ảnh nguồn",
   "uploadDescription": "Chọn một tệp ảnh cục bộ để kiểm tra kích thước và tạo bản xuất đã thay đổi kích thước.",
   "chooseImageLabel": "Chọn ảnh",

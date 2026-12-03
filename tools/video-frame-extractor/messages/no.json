@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopier bilde",
+  "imageCopied": "PNG kopiert",
+  "imageCopyError": "Utklippstavlen er ikke tilgjengelig. Last ned bildet i stedet.",
   "chooseVideo": "Velg en video",
   "dropHint": "eller slipp en video her",
   "formats": "MP4, WebM, MOV og andre videoformater nettleseren støtter",

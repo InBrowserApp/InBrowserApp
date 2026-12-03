@@ -1,4 +1,7 @@
 {
+  "copyImage": "Salin imej",
+  "imageCopied": "PNG disalin",
+  "imageCopyError": "Akses papan klip tidak tersedia. Muat turun imej sebagai ganti.",
   "uploadTitle": "Muat naik PDF",
   "uploadDescription": "Pilih PDF yang mahu anda tukar menjadi fail imej.",
   "addPdfLabel": "Tambah PDF",

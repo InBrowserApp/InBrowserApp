@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copy image",
+  "imageCopied": "PNG copied",
+  "imageCopyError": "Clipboard access is unavailable. Download the image instead.",
   "chooseVideo": "Choose a video",
   "dropHint": "or drop a video here",
   "formats": "MP4, WebM, MOV and other browser-supported videos",

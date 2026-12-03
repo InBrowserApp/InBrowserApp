@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopiuj obraz",
+  "imageCopied": "PNG skopiowany",
+  "imageCopyError": "Dostęp do schowka jest niedostępny. Zamiast tego pobierz obraz.",
   "codeTitle": "Kod",
   "codeDescription": "Wklej fragment, który chcesz zamienić w obraz.",
   "codeInputLabel": "Pole kodu",

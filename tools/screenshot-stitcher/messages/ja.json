@@ -1,4 +1,7 @@
 {
+  "copyImage": "画像をコピー",
+  "imageCopied": "PNGをコピーしました",
+  "imageCopyError": "クリップボードにアクセスできません。画像をダウンロードしてください。",
   "chooseFile": "スクリーンショットを選ぶ",
   "changeFile": "スクリーンショットを追加",
   "dropHint": "またはここにスクリーンショットをドロップ",

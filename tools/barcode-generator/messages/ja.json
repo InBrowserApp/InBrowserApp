@@ -1,4 +1,7 @@
 {
+  "copyImage": "画像をコピー",
+  "imageCopied": "PNGをコピーしました",
+  "imageCopyError": "クリップボードにアクセスできません。画像をダウンロードしてください。",
   "options": "オプション",
   "optionsDescription": "バーコード形式を選び、サイズ、ラベル、色を調整します。",
   "preview": "プレビュー",

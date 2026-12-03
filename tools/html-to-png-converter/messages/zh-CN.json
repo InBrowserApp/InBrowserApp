@@ -1,4 +1,7 @@
 {
+  "copyImage": "复制图片",
+  "imageCopied": "PNG 图片已复制",
+  "imageCopyError": "无法访问剪贴板，请下载图片。",
   "source": "HTML 源代码",
   "sourceHint": "使用内联 CSS 和嵌入图片，确保内容自包含。",
   "openFile": "打开文件",

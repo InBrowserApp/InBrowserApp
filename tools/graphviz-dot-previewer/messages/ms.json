@@ -1,4 +1,9 @@
 {
+  "downloadPng": "Muat turun PNG",
+  "pngError": "PNG tidak dapat dihasilkan. Cuba muat turun rajah sebagai SVG.",
+  "copyImage": "Salin imej",
+  "imageCopied": "PNG disalin",
+  "imageCopyError": "Akses papan klip tidak tersedia. Muat turun imej sebagai ganti.",
   "source": "Kod DOT",
   "example": "Muatkan contoh",
   "dependencies": "Graf kebergantungan",

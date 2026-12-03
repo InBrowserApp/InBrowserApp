@@ -1,4 +1,7 @@
 {
+  "copyImage": "Görseli kopyala",
+  "imageCopied": "PNG kopyalandı",
+  "imageCopyError": "Pano erişimi kullanılamıyor. Bunun yerine görseli indirin.",
   "chooseVideo": "Video seçin",
   "dropHint": "veya bir videoyu buraya bırakın",
   "formats": "MP4, WebM, MOV ve tarayıcınızın desteklediği diğer video biçimleri",

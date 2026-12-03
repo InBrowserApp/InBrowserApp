@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopier bilde",
+  "imageCopied": "PNG kopiert",
+  "imageCopyError": "Utklippstavlen er ikke tilgjengelig. Last ned bildet i stedet.",
   "addImages": "Legg til bilder",
   "dropOrPaste": "Slipp bilder her eller lim dem inn fra utklippstavlen.",
   "reading": "Leser bilder…",

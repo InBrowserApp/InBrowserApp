@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopiera bild",
+  "imageCopied": "PNG kopierad",
+  "imageCopyError": "Åtkomst till urklipp är inte tillgänglig. Ladda ner bilden i stället.",
   "viewfinderTitle": "Kamera",
   "viewfinderDescription": "Starta en lokal kameraförhandsvisning och ta sedan ett foto eller spela in ett kort klipp utan att ladda upp media någonstans.",
   "startCameraLabel": "Starta kameran",

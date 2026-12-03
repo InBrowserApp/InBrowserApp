@@ -1,4 +1,7 @@
 {
+  "copyImage": "Bild kopieren",
+  "imageCopied": "PNG kopiert",
+  "imageCopyError": "Der Zugriff auf die Zwischenablage ist nicht verfügbar. Lade das Bild stattdessen herunter.",
   "contentTitle": "Inhalt",
   "contentDescription": "Wähle den QR-Code-Typ und fülle dann nur die Felder aus, die für diese Nutzdaten benötigt werden.",
   "contentTypeLabel": "QR-Inhaltstyp",

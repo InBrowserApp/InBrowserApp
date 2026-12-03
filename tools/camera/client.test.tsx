@@ -1,3 +1,4 @@
+import copyMessages from "./messages/en.json"
 import {
   cleanup,
   fireEvent,
@@ -12,6 +13,9 @@ import CameraClient from "./client"
 import type { CameraMessages } from "./types"
 
 const messages: CameraMessages = {
+  copyImage: copyMessages.copyImage,
+  imageCopied: copyMessages.imageCopied,
+  imageCopyError: copyMessages.imageCopyError,
   meta: {
     name: "Camera",
     description: "Use your device camera locally.",

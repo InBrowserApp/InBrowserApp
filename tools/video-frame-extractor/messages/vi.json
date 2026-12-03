@@ -1,4 +1,7 @@
 {
+  "copyImage": "Sao chép ảnh",
+  "imageCopied": "Đã sao chép PNG",
+  "imageCopyError": "Không thể truy cập bộ nhớ tạm. Hãy tải ảnh xuống.",
   "chooseVideo": "Chọn video",
   "dropHint": "hoặc kéo thả video vào đây",
   "formats": "MP4, WebM, MOV và các định dạng video khác mà trình duyệt hỗ trợ",

@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copiar imagen",
+  "imageCopied": "PNG copiado",
+  "imageCopyError": "El acceso al portapapeles no está disponible. Descarga la imagen.",
   "source": "Código HTML",
   "sourceHint": "Usa CSS en el documento e imágenes incrustadas para capturar el contenido sin depender de archivos externos.",
   "openFile": "Abrir archivo",

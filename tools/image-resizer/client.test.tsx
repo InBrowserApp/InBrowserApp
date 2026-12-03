@@ -1,3 +1,4 @@
+import copyMessages from "./messages/en.json"
 import {
   cleanup,
   fireEvent,
@@ -20,6 +21,9 @@ const mockedReadImageDimensions = vi.mocked(readImageDimensions)
 const mockedResizeImageFile = vi.mocked(resizeImageFile)
 
 const messages = {
+  copyImage: copyMessages.copyImage,
+  imageCopied: copyMessages.imageCopied,
+  imageCopyError: copyMessages.imageCopyError,
   meta: { name: "Image Resizer", description: "Resize images in the browser" },
   uploadTitle: "Source image",
   uploadDescription:

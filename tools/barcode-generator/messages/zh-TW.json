@@ -1,4 +1,7 @@
 {
+  "copyImage": "複製圖片",
+  "imageCopied": "已複製 PNG",
+  "imageCopyError": "無法存取剪貼簿，請改為下載圖片。",
   "options": "選項",
   "optionsDescription": "選擇條碼格式，並調整尺寸、文字標籤與顏色。",
   "preview": "預覽",

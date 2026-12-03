@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopiuj obraz",
+  "imageCopied": "PNG skopiowany",
+  "imageCopyError": "Dostęp do schowka jest niedostępny. Zamiast tego pobierz obraz.",
   "chooseVideo": "Wybierz plik wideo",
   "dropHint": "lub przeciągnij tutaj plik wideo",
   "formats": "MP4, WebM, MOV i inne formaty wideo obsługiwane przez przeglądarkę",

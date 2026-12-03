@@ -1,4 +1,7 @@
 {
+  "copyImage": "Salin gambar",
+  "imageCopied": "PNG disalin",
+  "imageCopyError": "Akses papan klip tidak tersedia. Unduh gambar sebagai gantinya.",
   "codeTitle": "Kode",
   "codeDescription": "Tempel cuplikan yang ingin Anda ubah menjadi gambar.",
   "codeInputLabel": "Input kode",

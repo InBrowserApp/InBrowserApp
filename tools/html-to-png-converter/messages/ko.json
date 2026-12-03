@@ -1,4 +1,7 @@
 {
+  "copyImage": "이미지 복사",
+  "imageCopied": "PNG 복사됨",
+  "imageCopyError": "클립보드에 접근할 수 없습니다. 대신 이미지를 다운로드하세요.",
   "source": "HTML 소스",
   "sourceHint": "인라인 CSS와 내장 이미지를 사용해 필요한 내용을 모두 포함하세요.",
   "openFile": "파일 열기",

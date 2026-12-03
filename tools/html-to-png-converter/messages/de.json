@@ -1,4 +1,7 @@
 {
+  "copyImage": "Bild kopieren",
+  "imageCopied": "PNG kopiert",
+  "imageCopyError": "Der Zugriff auf die Zwischenablage ist nicht verfügbar. Lade das Bild stattdessen herunter.",
   "source": "HTML-Quellcode",
   "sourceHint": "Verwende Inline-CSS und eingebettete Bilder, damit die Aufnahme ohne externe Dateien auskommt.",
   "openFile": "Datei öffnen",

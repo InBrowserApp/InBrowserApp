@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopiera bild",
+  "imageCopied": "PNG kopierad",
+  "imageCopyError": "Åtkomst till urklipp är inte tillgänglig. Ladda ner bilden i stället.",
   "codeTitle": "Kod",
   "codeDescription": "Klistra in kodavsnittet du vill göra till en bild.",
   "codeInputLabel": "Kodinmatning",

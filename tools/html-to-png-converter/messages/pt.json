@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copiar imagem",
+  "imageCopied": "PNG copiado",
+  "imageCopyError": "O acesso à área de transferência não está disponível. Baixe a imagem.",
   "source": "Código HTML",
   "sourceHint": "Inclua o CSS e as imagens no próprio HTML para capturar o conteúdo sem depender de arquivos externos.",
   "openFile": "Abrir arquivo",

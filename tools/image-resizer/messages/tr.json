@@ -1,4 +1,7 @@
 {
+  "copyImage": "Görseli kopyala",
+  "imageCopied": "PNG kopyalandı",
+  "imageCopyError": "Pano erişimi kullanılamıyor. Bunun yerine görseli indirin.",
   "uploadTitle": "Kaynak görüntü",
   "uploadDescription": "Boyutlarını incelemek ve yeniden boyutlandırılmış bir dışa aktarım oluşturmak için yerel bir görüntü dosyası seçin.",
   "chooseImageLabel": "Görüntü seç",

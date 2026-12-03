@@ -1,4 +1,7 @@
 {
+  "copyImage": "Afbeelding kopiëren",
+  "imageCopied": "PNG gekopieerd",
+  "imageCopyError": "Toegang tot het klembord is niet beschikbaar. Download de afbeelding in plaats daarvan.",
   "chooseFile": "Kies een afbeelding",
   "changeFile": "Andere afbeelding kiezen",
   "dropHint": "of sleep hier een afbeelding naartoe",

@@ -1,4 +1,7 @@
 {
+  "copyImage": "Salin gambar",
+  "imageCopied": "PNG disalin",
+  "imageCopyError": "Akses papan klip tidak tersedia. Unduh gambar sebagai gantinya.",
   "viewfinderTitle": "Kamera",
   "viewfinderDescription": "Mulai pratinjau kamera lokal, lalu ambil foto atau rekam klip pendek tanpa mengunggah media ke mana pun.",
   "startCameraLabel": "Mulai kamera",

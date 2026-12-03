@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopiuj obraz",
+  "imageCopied": "PNG skopiowany",
+  "imageCopyError": "Dostęp do schowka jest niedostępny. Zamiast tego pobierz obraz.",
   "options": "Opcje",
   "optionsDescription": "Wybierz format kodu kreskowego i dostosuj rozmiar, etykiety oraz kolory.",
   "preview": "Podgląd",

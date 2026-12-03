@@ -1,3 +1,4 @@
+import { CopyImageButton } from "@workspace/ui/components/tool/copy-image-button"
 import {
   ToolPanelCard,
   ToolPanelCardContent,
@@ -34,6 +35,7 @@ export function StitchPreview({
   failed,
   messages: m,
   lang,
+  image,
   onExport,
 }: {
   slices: StitchSlice[]
@@ -42,6 +44,7 @@ export function StitchPreview({
   failed: boolean
   messages: Messages
   lang: string
+  image: () => Promise<Blob>
   onExport: () => void
 }) {
   const number = new Intl.NumberFormat(lang)
@@ -86,6 +89,7 @@ export function StitchPreview({
           )}
           {exporting ? m.exporting : m.download}
         </Button>
+        <CopyImageButton image={exporting ? null : image} messages={m} />
         {failed && (
           <p role="alert" className="text-sm text-destructive">
             {m.exportError}

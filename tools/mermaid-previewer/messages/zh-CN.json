@@ -1,4 +1,7 @@
 {
+  "copyImage": "复制图片",
+  "imageCopied": "PNG 图片已复制",
+  "imageCopyError": "无法访问剪贴板，请下载图片。",
   "source": "Mermaid 源码",
   "example": "加载示例",
   "flowchart": "流程图",

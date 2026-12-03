@@ -1,4 +1,7 @@
 {
+  "copyImage": "העתקת תמונה",
+  "imageCopied": "PNG הועתק",
+  "imageCopyError": "הגישה ללוח אינה זמינה. אפשר להוריד את התמונה במקום זאת.",
   "chooseFile": "פתיחת קובץ PSD",
   "changeFile": "פתיחת קובץ PSD אחר",
   "dropHint": "או גררו לכאן קובץ Photoshop",

@@ -1,3 +1,4 @@
+import { CopyImageButton } from "@workspace/ui/components/tool/copy-image-button"
 import { useEffect, useRef } from "react"
 
 import { Button } from "@workspace/ui/components/ui/button"
@@ -17,6 +18,7 @@ type Props = {
   oversized: boolean
   exportFailed: boolean
   exporting: boolean
+  image: () => Promise<Blob>
   onDownload: () => void
 }
 
@@ -29,6 +31,7 @@ export function Preview({
   oversized,
   exportFailed,
   exporting,
+  image,
   onDownload,
 }: Props) {
   const canvasRef = useRef<HTMLCanvasElement>(null)
@@ -89,6 +92,10 @@ export function Preview({
                 {exporting ? messages.exporting : messages.download}
               </span>
             </Button>
+            <CopyImageButton
+              image={exporting || oversized ? null : image}
+              messages={messages}
+            />
           </>
         ) : (
           <div className="flex min-h-52 flex-col items-center justify-center gap-3 rounded-lg border border-dashed bg-muted/30 p-6 text-center text-muted-foreground">

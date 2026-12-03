@@ -1,4 +1,7 @@
 {
+  "copyImage": "Görseli kopyala",
+  "imageCopied": "PNG kopyalandı",
+  "imageCopyError": "Pano erişimi kullanılamıyor. Bunun yerine görseli indirin.",
   "chooseFile": "Ekran görüntüsü seç",
   "changeFile": "Ekran görüntüsü ekle",
   "dropHint": "veya ekran görüntülerini buraya bırakın",

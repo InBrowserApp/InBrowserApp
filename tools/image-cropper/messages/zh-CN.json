@@ -1,4 +1,7 @@
 {
+  "copyImage": "复制图片",
+  "imageCopied": "PNG 图片已复制",
+  "imageCopyError": "无法访问剪贴板，请下载图片。",
   "sourceTitle": "原始图片",
   "sourceDescription": "选择图片或将其拖放到这里。文件始终保留在你的设备上。",
   "chooseImage": "选择图片",

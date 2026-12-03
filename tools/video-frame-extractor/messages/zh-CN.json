@@ -1,4 +1,7 @@
 {
+  "copyImage": "复制图片",
+  "imageCopied": "PNG 图片已复制",
+  "imageCopyError": "无法访问剪贴板，请下载图片。",
   "chooseVideo": "选择视频",
   "dropHint": "或将视频拖到这里",
   "formats": "MP4、WebM、MOV 等浏览器支持的视频格式",

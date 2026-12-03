@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copiar imagem",
+  "imageCopied": "PNG copiado",
+  "imageCopyError": "O acesso à área de transferência não está disponível. Baixe a imagem.",
   "uploadTitle": "Imagem de origem",
   "uploadDescription": "Escolha um arquivo de imagem local para inspecionar suas dimensões e gerar uma exportação redimensionada.",
   "chooseImageLabel": "Escolher imagem",

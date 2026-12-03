@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copiar imagem",
+  "imageCopied": "PNG copiado",
+  "imageCopyError": "O acesso à área de transferência não está disponível. Baixe a imagem.",
   "chooseFile": "Escolher capturas de tela",
   "changeFile": "Adicionar capturas",
   "dropHint": "ou solte as capturas aqui",

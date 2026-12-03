@@ -1,4 +1,7 @@
 {
+  "copyImage": "复制图片",
+  "imageCopied": "PNG 图片已复制",
+  "imageCopyError": "无法访问剪贴板，请下载图片。",
   "contentTitle": "内容",
   "contentDescription": "选择二维码类型，然后只填写该内容所需的字段。",
   "contentTypeLabel": "二维码内容类型",

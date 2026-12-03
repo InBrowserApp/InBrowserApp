@@ -1,4 +1,7 @@
 {
+  "copyImage": "画像をコピー",
+  "imageCopied": "PNGをコピーしました",
+  "imageCopyError": "クリップボードにアクセスできません。画像をダウンロードしてください。",
   "uploadTitle": "PDF をアップロード",
   "uploadDescription": "画像ファイルとしてレンダリングする PDF を選択してください。",
   "addPdfLabel": "PDF を追加",

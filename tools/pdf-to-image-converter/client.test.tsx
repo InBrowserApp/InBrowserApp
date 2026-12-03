@@ -1,3 +1,4 @@
+import copyMessages from "./messages/en.json"
 import {
   cleanup,
   fireEvent,
@@ -26,6 +27,9 @@ vi.mock("./client/pdf-renderer", () => ({
 }))
 
 const messages: PdfToImageMessages = {
+  copyImage: copyMessages.copyImage,
+  imageCopied: copyMessages.imageCopied,
+  imageCopyError: copyMessages.imageCopyError,
   addPdfLabel: "Add PDF",
   canvasExportFailedError: "Canvas export failed.",
   canvasUnavailableError: "Canvas unavailable.",

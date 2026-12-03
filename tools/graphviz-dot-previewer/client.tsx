@@ -12,6 +12,7 @@ import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Code, Download, Eye, Maximize2 } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { examples } from "./examples"
+import { RasterActions } from "./raster-actions"
 import { sanitizeGraphSvg } from "./graph-svg"
 
 import type { GraphInput, GraphResult } from "./graph-worker"
@@ -283,6 +284,7 @@ export default function Client({
               <span>{m.downloadSvg}</span>
             )}
           </Button>
+          <RasterActions url={url} messages={m} />
         </div>
         {svg && failedSvg === svg && (
           <p

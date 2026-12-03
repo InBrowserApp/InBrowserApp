@@ -1,4 +1,7 @@
 export type ImageResizerMessages = Readonly<{
+  copyImage: string
+  imageCopied: string
+  imageCopyError: string
   meta: {
     name: string
     description: string

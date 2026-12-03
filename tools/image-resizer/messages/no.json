@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopier bilde",
+  "imageCopied": "PNG kopiert",
+  "imageCopyError": "Utklippstavlen er ikke tilgjengelig. Last ned bildet i stedet.",
   "uploadTitle": "Kildebilde",
   "uploadDescription": "Velg en lokal bildefil for å inspisere dimensjonene og generere en eksport med endret størrelse.",
   "chooseImageLabel": "Velg et bilde",

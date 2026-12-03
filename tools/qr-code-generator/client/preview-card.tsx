@@ -1,3 +1,4 @@
+import { CopyImageButton } from "@workspace/ui/components/tool/copy-image-button"
 import {
   Alert,
   AlertDescription,
@@ -34,6 +35,7 @@ type PreviewCardProps = Readonly<{
   jpgUrl: string | null
   messages: QrCodeGeneratorMessages
   missing: boolean
+  pngBlob: Blob | null
   pngUrl: string | null
   previewUrl: string | null
   svgUrl: string | null
@@ -74,6 +76,7 @@ function PreviewCard({
   jpgUrl,
   messages,
   missing,
+  pngBlob,
   pngUrl,
   previewUrl,
   svgUrl,
@@ -120,6 +123,10 @@ function PreviewCard({
             </Empty>
           )}
         </div>
+        <CopyImageButton
+          image={isRendering || error ? null : pngBlob}
+          messages={messages}
+        />
       </CardContent>
       <CardFooter className="grid grid-cols-2 items-stretch gap-2 sm:grid-cols-4">
         <DownloadButton

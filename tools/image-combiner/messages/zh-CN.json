@@ -1,4 +1,7 @@
 {
+  "copyImage": "复制图片",
+  "imageCopied": "PNG 图片已复制",
+  "imageCopyError": "无法访问剪贴板，请下载图片。",
   "addImages": "添加图片",
   "dropOrPaste": "将图片拖到这里，或从剪贴板粘贴。",
   "reading": "正在读取图片…",

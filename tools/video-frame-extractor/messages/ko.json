@@ -1,4 +1,7 @@
 {
+  "copyImage": "이미지 복사",
+  "imageCopied": "PNG 복사됨",
+  "imageCopyError": "클립보드에 접근할 수 없습니다. 대신 이미지를 다운로드하세요.",
   "chooseVideo": "동영상 선택",
   "dropHint": "또는 여기에 동영상을 끌어다 놓으세요",
   "formats": "MP4, WebM, MOV 등 브라우저에서 지원하는 동영상",

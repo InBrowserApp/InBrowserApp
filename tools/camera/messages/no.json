@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopier bilde",
+  "imageCopied": "PNG kopiert",
+  "imageCopyError": "Utklippstavlen er ikke tilgjengelig. Last ned bildet i stedet.",
   "viewfinderTitle": "Kamera",
   "viewfinderDescription": "Start en lokal kameraforhåndsvisning, og ta deretter et bilde eller spill inn et kort klipp uten å laste opp medier noe sted.",
   "startCameraLabel": "Start kamera",

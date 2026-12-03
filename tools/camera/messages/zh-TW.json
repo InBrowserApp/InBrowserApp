@@ -1,4 +1,7 @@
 {
+  "copyImage": "複製圖片",
+  "imageCopied": "已複製 PNG",
+  "imageCopyError": "無法存取剪貼簿，請改為下載圖片。",
   "viewfinderTitle": "相機",
   "viewfinderDescription": "啟動本機相機預覽，然後拍照或錄製短片，媒體不會上傳到任何地方。",
   "startCameraLabel": "啟動相機",

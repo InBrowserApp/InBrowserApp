@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copy image",
+  "imageCopied": "PNG copied",
+  "imageCopyError": "Clipboard access is unavailable. Download the image instead.",
   "contentTitle": "Content",
   "contentDescription": "Choose the QR code type, then fill only the fields needed for that payload.",
   "contentTypeLabel": "QR content type",

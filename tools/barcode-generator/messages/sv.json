@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopiera bild",
+  "imageCopied": "PNG kopierad",
+  "imageCopyError": "Åtkomst till urklipp är inte tillgänglig. Ladda ner bilden i stället.",
   "options": "Alternativ",
   "optionsDescription": "Välj ett streckkodsformat och justera storlek, etiketter och färger.",
   "preview": "Förhandsgranskning",

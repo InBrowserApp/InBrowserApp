@@ -1,4 +1,7 @@
 {
+  "copyImage": "Sao chép ảnh",
+  "imageCopied": "Đã sao chép PNG",
+  "imageCopyError": "Không thể truy cập bộ nhớ tạm. Hãy tải ảnh xuống.",
   "options": "Tùy chọn",
   "optionsDescription": "Chọn định dạng mã vạch rồi điều chỉnh kích thước, nhãn và màu sắc.",
   "preview": "Preview",

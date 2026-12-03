@@ -1,3 +1,4 @@
+import { CopyImageButton } from "@workspace/ui/components/tool/copy-image-button"
 import { useEffect, useId, useRef, useState } from "react"
 import type { PageSize } from "@workspace/svg-pdf"
 import { DocumentIconButton } from "@workspace/ui/components/tool/document-icon-button"
@@ -65,6 +66,11 @@ export default function Client({
     }
   }, [source])
 
+  async function renderPng(source: string) {
+    const { createPng } = await import("./render")
+    return createPng(source)
+  }
+
   async function save(format: ExportFormat) {
     if (!url || !svg) return
     const version = sourceVersion.current
@@ -75,8 +81,7 @@ export default function Client({
         const { createDiagramPdf } = await import("@workspace/svg-pdf")
         blob = await createDiagramPdf(svg, pageSize, language)
       } else {
-        const { createPng } = await import("./render")
-        blob = await createPng(url)
+        blob = await renderPng(url)
       }
       if (version !== sourceVersion.current) return
       downloadBlob(blob, `${filename}.${format}`)
@@ -187,6 +192,7 @@ export default function Client({
             </div>
           )}
         </div>
+        {url && <CopyImageButton image={() => renderPng(url)} messages={m} />}
         <DownloadToolbar
           labels={m}
           sizes={converter}

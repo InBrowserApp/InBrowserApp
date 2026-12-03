@@ -1,4 +1,7 @@
 {
+  "copyImage": "이미지 복사",
+  "imageCopied": "PNG 복사됨",
+  "imageCopyError": "클립보드에 접근할 수 없습니다. 대신 이미지를 다운로드하세요.",
   "uploadTitle": "PDF 업로드",
   "uploadDescription": "이미지 파일로 렌더링할 PDF를 선택하세요.",
   "addPdfLabel": "PDF 추가",

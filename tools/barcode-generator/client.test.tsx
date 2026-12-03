@@ -1,3 +1,4 @@
+import copyMessages from "./messages/en.json"
 import {
   cleanup,
   fireEvent,
@@ -28,6 +29,9 @@ const mockedRenderBarcodeRasterBlob = vi.mocked(renderBarcodeRasterBlob)
 const mockedRenderBarcodeSvgMarkup = vi.mocked(renderBarcodeSvgMarkup)
 
 const messages = {
+  copyImage: copyMessages.copyImage,
+  imageCopied: copyMessages.imageCopied,
+  imageCopyError: copyMessages.imageCopyError,
   meta: {
     name: "Barcode Generator",
     description:

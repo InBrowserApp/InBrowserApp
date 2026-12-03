@@ -1,4 +1,9 @@
 {
+  "downloadPng": "Descargar PNG",
+  "pngError": "No se pudo crear el PNG. Prueba a descargar el SVG.",
+  "copyImage": "Copiar imagen",
+  "imageCopied": "PNG copiado",
+  "imageCopyError": "El acceso al portapapeles no está disponible. Descarga la imagen.",
   "source": "Código DOT",
   "example": "Cargar un ejemplo",
   "dependencies": "Grafo de dependencias",

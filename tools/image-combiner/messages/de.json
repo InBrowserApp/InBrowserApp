@@ -1,4 +1,7 @@
 {
+  "copyImage": "Bild kopieren",
+  "imageCopied": "PNG kopiert",
+  "imageCopyError": "Der Zugriff auf die Zwischenablage ist nicht verfügbar. Lade das Bild stattdessen herunter.",
   "addImages": "Bilder hinzufügen",
   "dropOrPaste": "Ziehe Bilder hierher oder füge sie aus der Zwischenablage ein.",
   "reading": "Bilder werden gelesen…",

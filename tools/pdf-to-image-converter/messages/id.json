@@ -1,4 +1,7 @@
 {
+  "copyImage": "Salin gambar",
+  "imageCopied": "PNG disalin",
+  "imageCopyError": "Akses papan klip tidak tersedia. Unduh gambar sebagai gantinya.",
   "uploadTitle": "Unggah PDF",
   "uploadDescription": "Pilih PDF yang ingin Anda ubah menjadi file gambar.",
   "addPdfLabel": "Tambahkan PDF",

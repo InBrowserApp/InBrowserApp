@@ -1,3 +1,4 @@
+import { CopyImageButton } from "@workspace/ui/components/tool/copy-image-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import {
   Card,
@@ -200,6 +201,10 @@ function SettingsCard({
             {isExporting ? messages.exportingAllLabel : messages.exportAllLabel}
           </Button>
         </div>
+
+        {currentImage && (
+          <CopyImageButton image={currentImage.blob} messages={messages} />
+        )}
 
         {exportProgress ? (
           <p className="text-sm text-muted-foreground">

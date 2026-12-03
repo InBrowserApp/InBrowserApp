@@ -1,4 +1,7 @@
 {
+  "copyImage": "画像をコピー",
+  "imageCopied": "PNGをコピーしました",
+  "imageCopyError": "クリップボードにアクセスできません。画像をダウンロードしてください。",
   "chooseVideo": "動画を選択",
   "dropHint": "または、ここに動画をドロップ",
   "formats": "MP4、WebM、MOV など、ブラウザーが対応する動画形式",

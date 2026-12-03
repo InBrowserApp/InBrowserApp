@@ -1,4 +1,7 @@
 {
+  "copyImage": "复制图片",
+  "imageCopied": "PNG 图片已复制",
+  "imageCopyError": "无法访问剪贴板，请下载图片。",
   "uploadTitle": "源图片",
   "uploadDescription": "选择本地图片文件，查看其尺寸并生成缩放后的导出结果。",
   "chooseImageLabel": "选择图片",

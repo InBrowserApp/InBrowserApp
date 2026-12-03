@@ -1,4 +1,7 @@
 {
+  "copyImage": "Copia immagine",
+  "imageCopied": "PNG copiato",
+  "imageCopyError": "Accesso agli appunti non disponibile. Scarica l’immagine.",
   "source": "Codice HTML",
   "sourceHint": "Includi il CSS e le immagini nel codice per ottenere una cattura autonoma.",
   "openFile": "Apri file",

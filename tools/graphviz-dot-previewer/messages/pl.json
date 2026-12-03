@@ -1,4 +1,9 @@
 {
+  "downloadPng": "Pobierz PNG",
+  "pngError": "Nie udało się utworzyć pliku PNG. Spróbuj pobrać diagram w formacie SVG.",
+  "copyImage": "Kopiuj obraz",
+  "imageCopied": "PNG skopiowany",
+  "imageCopyError": "Dostęp do schowka jest niedostępny. Zamiast tego pobierz obraz.",
   "source": "Kod DOT",
   "example": "Wczytaj przykład",
   "dependencies": "Graf zależności",

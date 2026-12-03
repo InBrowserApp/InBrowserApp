@@ -1,4 +1,7 @@
 {
+  "copyImage": "Afbeelding kopiëren",
+  "imageCopied": "PNG gekopieerd",
+  "imageCopyError": "Toegang tot het klembord is niet beschikbaar. Download de afbeelding in plaats daarvan.",
   "source": "Mermaid-brontekst",
   "example": "Voorbeeld laden",
   "flowchart": "Stroomdiagram",

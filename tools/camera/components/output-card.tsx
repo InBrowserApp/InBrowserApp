@@ -1,3 +1,4 @@
+import { CopyImageButton } from "@workspace/ui/components/tool/copy-image-button"
 import { Badge } from "@workspace/ui/components/ui/badge"
 import { Button } from "@workspace/ui/components/ui/button"
 import {
@@ -99,6 +100,9 @@ function OutputCard({ messages, output, outputUrl, onClear }: OutputCardProps) {
               {messages.downloadLabel}
             </a>
           </Button>
+          {output.kind === "photo" && (
+            <CopyImageButton image={output.blob} messages={messages} />
+          )}
         </CardFooter>
       ) : null}
     </Card>

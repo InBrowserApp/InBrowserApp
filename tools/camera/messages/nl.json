@@ -1,4 +1,7 @@
 {
+  "copyImage": "Afbeelding kopiëren",
+  "imageCopied": "PNG gekopieerd",
+  "imageCopyError": "Toegang tot het klembord is niet beschikbaar. Download de afbeelding in plaats daarvan.",
   "viewfinderTitle": "Camera",
   "viewfinderDescription": "Start een lokale cameravoorvertoning en maak daarna een foto of neem een korte clip op zonder media ergens te uploaden.",
   "startCameraLabel": "Camera starten",

@@ -1,4 +1,7 @@
 {
+  "copyImage": "画像をコピー",
+  "imageCopied": "PNGをコピーしました",
+  "imageCopyError": "クリップボードにアクセスできません。画像をダウンロードしてください。",
   "codeTitle": "コード",
   "codeDescription": "画像にしたいスニペットを貼り付けます。",
   "codeInputLabel": "コード入力",

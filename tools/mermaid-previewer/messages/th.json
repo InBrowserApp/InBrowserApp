@@ -1,4 +1,7 @@
 {
+  "copyImage": "คัดลอกรูปภาพ",
+  "imageCopied": "คัดลอก PNG แล้ว",
+  "imageCopyError": "ไม่สามารถเข้าถึงคลิปบอร์ดได้ โปรดดาวน์โหลดรูปภาพแทน",
   "source": "ซอร์ส Mermaid",
   "example": "โหลดตัวอย่าง",
   "flowchart": "ผังงาน",

@@ -1,4 +1,7 @@
 {
+  "copyImage": "Kopiuj obraz",
+  "imageCopied": "PNG skopiowany",
+  "imageCopyError": "Dostęp do schowka jest niedostępny. Zamiast tego pobierz obraz.",
   "source": "Kod Mermaid",
   "example": "Wczytaj przykład",
   "flowchart": "Schemat blokowy",

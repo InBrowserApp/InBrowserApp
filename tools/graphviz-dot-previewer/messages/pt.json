@@ -1,4 +1,9 @@
 {
+  "downloadPng": "Baixar PNG",
+  "pngError": "Não foi possível criar o PNG. Tente baixar o SVG.",
+  "copyImage": "Copiar imagem",
+  "imageCopied": "PNG copiado",
+  "imageCopyError": "O acesso à área de transferência não está disponível. Baixe a imagem.",
   "source": "Código DOT",
   "example": "Carregar um exemplo",
   "dependencies": "Grafo de dependências",
