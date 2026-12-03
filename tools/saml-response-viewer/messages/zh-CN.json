@@ -1,0 +1,27 @@
+{
+  "inputLabel": "SAML 响应",
+  "inputHelp": "粘贴 Base64 编码的 SAMLResponse 值、HTTP POST 表单数据或解码后的 XML。",
+  "sample": "试用示例",
+  "clear": "清空",
+  "inspect": "查看响应",
+  "empty": "查看响应后，此处将显示状态和断言详情。",
+  "invalidEncoding": "请粘贴 Base64 编码的 SAMLResponse 值或解码后的 XML。如果复制的是网络请求，请使用其表单数据。",
+  "invalidXml": "解码后的文本不是格式正确的 XML。请检查是否复制了完整的响应。",
+  "wrongRoot": "此 XML 不是 SAML 2.0 Response。请从发送到应用的 POST 请求中复制 SAMLResponse。",
+  "summary": "响应摘要",
+  "assertion": "断言 {number}",
+  "confirmation": "主体确认 {number}",
+  "encrypted": "此响应包含加密断言。只能查看未加密的响应字段。",
+  "noAssertions": "此响应不包含断言。请查看状态了解详情。",
+  "xml": "解码后的 XML",
+  "copy": "复制 XML",
+  "copied": "已复制",
+  "guide": {
+    "captureTitle": "如何获取和解码 SAML 响应",
+    "capture": "打开浏览器开发者工具的网络选项卡，启用保留日志。重新尝试登录，然后找到发送到应用的断言使用者服务 (ACS) URL 的 POST 请求。从表单数据中复制 SAMLResponse 值，在此处查看。输入内容只保留在当前浏览器中。",
+    "compareTitle": "SSO 失败时应检查哪些字段？",
+    "compare": "先查看 StatusCode 及其附带消息。将 Issuer 与身份提供者的实体 ID 比较，将 Audience 与应用的实体 ID 比较，并将 Destination 和 Recipient 与应用的 ACS URL 比较。如果值不一致，请对照检查双方的 SSO 设置。",
+    "timeTitle": "SAML 有效时间如何生效？",
+    "time": "将 NotBefore 和 NotOnOrAfter 与应用收到响应的时间进行比较。断言从 NotBefore 时刻起可用，在 NotOnOrAfter 时刻失效。如果时间戳与尝试登录的时间接近，请检查两个系统的时钟。此查看器仅显示时间值，签名验证由应用负责。"
+  }
+}

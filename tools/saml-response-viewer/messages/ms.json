@@ -1,0 +1,27 @@
+{
+  "inputLabel": "Respons SAML",
+  "inputHelp": "Tampal nilai SAMLResponse Base64, data borang HTTP POST atau XML yang telah dinyahkod.",
+  "sample": "Cuba contoh",
+  "clear": "Kosongkan",
+  "inspect": "Periksa respons",
+  "empty": "Periksa respons untuk melihat status dan butiran pernyataan di sini.",
+  "invalidEncoding": "Tampal nilai SAMLResponse Base64 atau XML yang telah dinyahkod. Jika anda menyalin permintaan rangkaian, gunakan data borangnya.",
+  "invalidXml": "Teks yang dinyahkod bukan XML yang terbentuk dengan betul. Pastikan anda menyalin keseluruhan respons.",
+  "wrongRoot": "XML ini bukan Response SAML 2.0. Salin SAMLResponse daripada POST ke aplikasi.",
+  "summary": "Ringkasan respons",
+  "assertion": "Pernyataan {number}",
+  "confirmation": "Pengesahan subjek {number}",
+  "encrypted": "Respons ini mengandungi pernyataan yang disulitkan. Hanya medan respons yang tidak disulitkan dapat dilihat.",
+  "noAssertions": "Respons ini tidak mengandungi pernyataan. Semak status untuk butiran.",
+  "xml": "XML yang dinyahkod",
+  "copy": "Salin XML",
+  "copied": "Disalin",
+  "guide": {
+    "captureTitle": "Cara menangkap dan menyahkod respons SAML",
+    "capture": "Buka tab Network dalam alat pembangun pelayar anda dan dayakan Preserve log. Cuba daftar masuk semula, kemudian cari POST ke URL Assertion Consumer Service (ACS) aplikasi. Salin nilai SAMLResponse daripada data borang dan periksanya di sini. Input anda kekal dalam pelayar ini.",
+    "compareTitle": "Medan manakah yang perlu disemak apabila SSO gagal?",
+    "compare": "Mulakan dengan StatusCode dan mesej yang disertakan. Bandingkan Issuer dengan ID entiti pembekal identiti, Audience dengan ID entiti aplikasi, serta Destination dan Recipient dengan URL ACS aplikasi. Jika nilainya tidak sepadan, bandingkan tetapan SSO pada kedua-dua pihak.",
+    "timeTitle": "Bagaimanakah masa sah SAML berfungsi?",
+    "time": "Bandingkan NotBefore dan NotOnOrAfter dengan masa aplikasi menerima respons. Pernyataan boleh digunakan pada NotBefore dan tempoh sahnya berakhir pada NotOnOrAfter. Jika cap masa hampir dengan masa percubaan daftar masuk, semak jam pada kedua-dua sistem. Pemapar ini memaparkan nilai masa dan menyerahkan pengesahan tandatangan kepada aplikasi."
+  }
+}

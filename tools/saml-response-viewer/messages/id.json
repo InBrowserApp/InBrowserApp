@@ -1,0 +1,27 @@
+{
+  "inputLabel": "Respons SAML",
+  "inputHelp": "Tempel nilai SAMLResponse Base64, data formulir HTTP POST, atau XML yang telah didekode.",
+  "sample": "Coba contoh",
+  "clear": "Hapus",
+  "inspect": "Periksa respons",
+  "empty": "Periksa respons untuk melihat status dan detail assertion di sini.",
+  "invalidEncoding": "Tempel nilai SAMLResponse Base64 atau XML yang telah didekode. Jika Anda menyalin permintaan jaringan, gunakan data formulirnya.",
+  "invalidXml": "Teks yang didekode bukan XML dengan format yang benar. Pastikan Anda menyalin seluruh respons.",
+  "wrongRoot": "XML ini bukan Response SAML 2.0. Salin SAMLResponse dari POST ke aplikasi.",
+  "summary": "Ringkasan respons",
+  "assertion": "Assertion {number}",
+  "confirmation": "Konfirmasi subjek {number}",
+  "encrypted": "Respons ini berisi assertion terenkripsi. Hanya kolom respons yang tidak terenkripsi yang terlihat.",
+  "noAssertions": "Respons ini tidak berisi assertion. Periksa status untuk detailnya.",
+  "xml": "XML yang didekode",
+  "copy": "Salin XML",
+  "copied": "Disalin",
+  "guide": {
+    "captureTitle": "Cara menangkap dan mendekode respons SAML",
+    "capture": "Buka tab Network di alat developer browser dan aktifkan Preserve log. Coba masuk lagi, lalu cari POST ke URL Assertion Consumer Service (ACS) aplikasi. Salin nilai SAMLResponse dari data formulir dan periksa di sini. Input Anda tetap berada di browser ini.",
+    "compareTitle": "Kolom apa yang perlu diperiksa saat SSO gagal?",
+    "compare": "Mulai dengan StatusCode dan pesan yang menyertainya. Bandingkan Issuer dengan ID entitas penyedia identitas, Audience dengan ID entitas aplikasi, serta Destination dan Recipient dengan URL ACS aplikasi. Jika nilainya berbeda, bandingkan pengaturan SSO di kedua sisi.",
+    "timeTitle": "Bagaimana waktu berlaku SAML bekerja?",
+    "time": "Bandingkan NotBefore dan NotOnOrAfter dengan waktu aplikasi menerima respons. Assertion dapat digunakan mulai NotBefore dan masa berlakunya berakhir pada NotOnOrAfter. Jika stempel waktu mendekati waktu percobaan masuk, periksa jam di kedua sistem. Penampil ini menampilkan nilai waktu dan menyerahkan verifikasi tanda tangan kepada aplikasi."
+  }
+}

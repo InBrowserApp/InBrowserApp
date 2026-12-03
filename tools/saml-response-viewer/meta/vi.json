@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem phản hồi SAML",
+  "description": "Giải mã phản hồi SAML Base64 hoặc dán XML SAML 2.0 để khắc phục sự cố SSO. Kiểm tra trạng thái, bên phát hành, đối tượng, bên nhận và thời gian hiệu lực ngay trong trình duyệt."
+}

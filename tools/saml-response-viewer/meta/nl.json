@@ -1,0 +1,4 @@
+{
+  "name": "SAML-responseviewer",
+  "description": "Decodeer een Base64 SAML-response of plak SAML 2.0 XML om SSO-problemen op te lossen. Bekijk de status, uitgever, doelgroep, ontvanger en geldigheidstijden lokaal in je browser."
+}

@@ -80606,6 +80606,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "saml-response-viewer",
+    category: "web",
+    icon: "scan-text",
+    tags: [
+      "saml",
+      "saml response",
+      "saml decoder",
+      "sso",
+      "base64",
+      "xml",
+      "assertion",
+      "issuer",
+      "audience",
+      "authentication",
+    ],
+    locales: {
+      ar: {
+        name: "عارض استجابة SAML",
+        description:
+          "فك ترميز استجابة SAML بتنسيق Base64 أو الصق XML بتنسيق SAML 2.0 لاستكشاف مشكلات SSO وإصلاحها. افحص الحالة والجهة المصدرة والجمهور والمستلم وأوقات الصلاحية محليًا في متصفحك.",
+      },
+      de: {
+        name: "SAML-Antwort-Betrachter",
+        description:
+          "Dekodiere eine Base64-codierte SAML-Antwort oder füge SAML-2.0-XML ein, um SSO-Probleme zu beheben. Prüfe Status, Aussteller, Zielgruppe, Empfänger und Gültigkeitszeiten lokal im Browser.",
+      },
+      en: {
+        name: "SAML Response Viewer",
+        description:
+          "Decode a Base64 SAML response or paste SAML 2.0 XML to troubleshoot SSO. Inspect the status, issuer, audience, recipient, and validity times locally in your browser.",
+      },
+      es: {
+        name: "Visor de respuestas SAML",
+        description:
+          "Descodifica una respuesta SAML en Base64 o pega XML de SAML 2.0 para solucionar problemas de SSO. Inspecciona el estado, el emisor, la audiencia, el destinatario y los tiempos de validez localmente en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse de réponses SAML",
+        description:
+          "Décodez une réponse SAML en Base64 ou collez du XML SAML 2.0 pour résoudre les problèmes de SSO. Examinez localement dans votre navigateur le statut, l’émetteur, l’audience, le destinataire et les périodes de validité.",
+      },
+      he: {
+        name: "מציג תגובות SAML",
+        description:
+          "פענוח תגובת SAML בקידוד Base64 או הדבקת XML של SAML 2.0 לצורך פתרון בעיות SSO. אפשר לבדוק את המצב, המנפיק, קהל היעד, הנמען וזמני התוקף באופן מקומי בדפדפן.",
+      },
+      hi: {
+        name: "SAML Response व्यूअर",
+        description:
+          "SSO की समस्या सुलझाने के लिए Base64 SAML response डीकोड करें या SAML 2.0 XML पेस्ट करें। स्थिति, जारीकर्ता, ऑडियंस, प्राप्तकर्ता और वैधता समय अपने ब्राउज़र में स्थानीय रूप से जाँचें।",
+      },
+      id: {
+        name: "Penampil Respons SAML",
+        description:
+          "Dekode respons SAML Base64 atau tempel XML SAML 2.0 untuk mengatasi masalah SSO. Periksa status, penerbit, audiens, penerima, dan waktu berlaku secara lokal di browser.",
+      },
+      it: {
+        name: "Visualizzatore di risposte SAML",
+        description:
+          "Decodifica una risposta SAML in Base64 o incolla XML SAML 2.0 per risolvere i problemi di SSO. Esamina stato, emittente, audience, destinatario e tempi di validità localmente nel browser.",
+      },
+      ja: {
+        name: "SAML レスポンスビューアー",
+        description:
+          "Base64 の SAML レスポンスをデコードするか、SAML 2.0 XML を貼り付けて SSO の問題を調べます。ステータス、発行者、対象者、受信者、有効期間をブラウザー内で確認できます。",
+      },
+      ko: {
+        name: "SAML 응답 뷰어",
+        description:
+          "Base64 SAML 응답을 디코딩하거나 SAML 2.0 XML을 붙여 넣어 SSO 문제를 해결하세요. 상태, 발급자, 대상, 수신자 및 유효 시간을 브라우저에서 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Respons SAML",
+        description:
+          "Nyahkod respons SAML Base64 atau tampal XML SAML 2.0 untuk menyelesaikan masalah SSO. Periksa status, pengeluar, audiens, penerima dan masa sah secara setempat dalam pelayar anda.",
+      },
+      nl: {
+        name: "SAML-responseviewer",
+        description:
+          "Decodeer een Base64 SAML-response of plak SAML 2.0 XML om SSO-problemen op te lossen. Bekijk de status, uitgever, doelgroep, ontvanger en geldigheidstijden lokaal in je browser.",
+      },
+      no: {
+        name: "SAML-svarviser",
+        description:
+          "Dekod et Base64-kodet SAML-svar eller lim inn SAML 2.0-XML for å feilsøke SSO. Undersøk status, utsteder, målgruppe, mottaker og gyldighetstider lokalt i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka odpowiedzi SAML",
+        description:
+          "Dekoduj odpowiedź SAML w formacie Base64 lub wklej XML SAML 2.0, aby rozwiązać problemy z SSO. Sprawdź status, wystawcę, odbiorców i czas ważności lokalnie w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de resposta SAML",
+        description:
+          "Decodifique uma resposta SAML em Base64 ou cole XML SAML 2.0 para solucionar problemas de SSO. Examine o status, emissor, público, destinatário e os horários de validade localmente no navegador.",
+      },
+      ru: {
+        name: "Просмотр ответа SAML",
+        description:
+          "Декодируйте ответ SAML в Base64 или вставьте XML SAML 2.0 для диагностики SSO. Просматривайте статус, издателя, аудиторию, получателя и время действия локально в браузере.",
+      },
+      sv: {
+        name: "SAML-svarsvisare",
+        description:
+          "Avkoda ett Base64-kodat SAML-svar eller klistra in SAML 2.0 XML för att felsöka SSO. Granska status, utfärdare, målgrupp, mottagare och giltighetstider lokalt i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดูการตอบกลับ SAML",
+        description:
+          "ถอดรหัสการตอบกลับ SAML แบบ Base64 หรือวาง XML ของ SAML 2.0 เพื่อแก้ปัญหา SSO ตรวจสอบสถานะ ผู้ออก กลุ่มเป้าหมาย ผู้รับ และช่วงเวลาที่ใช้ได้ภายในเบราว์เซอร์",
+      },
+      tr: {
+        name: "SAML Yanıt Görüntüleyici",
+        description:
+          "SSO sorunlarını gidermek için Base64 SAML yanıtını çözün veya SAML 2.0 XML yapıştırın. Durumu, düzenleyiciyi, hedef kitleyi, alıcıyı ve geçerlilik zamanlarını tarayıcınızda yerel olarak inceleyin.",
+      },
+      vi: {
+        name: "Trình xem phản hồi SAML",
+        description:
+          "Giải mã phản hồi SAML Base64 hoặc dán XML SAML 2.0 để khắc phục sự cố SSO. Kiểm tra trạng thái, bên phát hành, đối tượng, bên nhận và thời gian hiệu lực ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "SAML 响应查看器",
+        description:
+          "解码 Base64 SAML 响应或粘贴 SAML 2.0 XML，排查 SSO 问题。在浏览器本地查看状态、颁发者、受众、接收者和有效时间。",
+      },
+      "zh-TW": {
+        name: "SAML 回應檢視器",
+        description:
+          "解碼 Base64 SAML 回應或貼上 SAML 2.0 XML，排查 SSO 問題。在瀏覽器本機檢視狀態、簽發者、對象、接收者和有效時間。",
+      },
+    },
+  },
+  {
     slug: "sbom-diff",
     category: "developer",
     icon: "file-diff",

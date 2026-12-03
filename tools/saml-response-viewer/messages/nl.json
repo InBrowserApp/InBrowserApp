@@ -1,0 +1,27 @@
+{
+  "inputLabel": "SAML-response",
+  "inputHelp": "Plak de Base64 SAMLResponse-waarde, de HTTP POST-formuliergegevens of gedecodeerde XML.",
+  "sample": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "inspect": "Response bekijken",
+  "empty": "Bekijk een response om hier de status en assertiongegevens te zien.",
+  "invalidEncoding": "Plak een Base64 SAMLResponse-waarde of gedecodeerde XML. Heb je een netwerkverzoek gekopieerd, gebruik dan de formuliergegevens daarvan.",
+  "invalidXml": "De gedecodeerde tekst is geen correct gevormde XML. Controleer of je de volledige response hebt gekopieerd.",
+  "wrongRoot": "Deze XML is geen SAML 2.0 Response. Kopieer SAMLResponse uit de POST naar de applicatie.",
+  "summary": "Overzicht van de response",
+  "assertion": "Assertion {number}",
+  "confirmation": "Subject confirmation {number}",
+  "encrypted": "Deze response bevat versleutelde assertions. Alleen de niet-versleutelde responsevelden zijn zichtbaar.",
+  "noAssertions": "Deze response bevat geen assertions. Controleer de status voor meer informatie.",
+  "xml": "Gedecodeerde XML",
+  "copy": "XML kopiëren",
+  "copied": "Gekopieerd",
+  "guide": {
+    "captureTitle": "Hoe leg ik een SAML-response vast en decodeer ik deze?",
+    "capture": "Open het tabblad Network in de ontwikkelaarstools van je browser en schakel Preserve log in. Probeer opnieuw in te loggen en zoek de POST naar de Assertion Consumer Service (ACS)-URL van de applicatie. Kopieer de SAMLResponse-waarde uit de formuliergegevens en bekijk deze hier. Je invoer blijft in deze browser.",
+    "compareTitle": "Welke velden controleer ik als SSO mislukt?",
+    "compare": "Begin met StatusCode en het bijbehorende bericht. Vergelijk Issuer met de entity ID van de identiteitsprovider, Audience met de entity ID van de applicatie en Destination en Recipient met de ACS-URL van de applicatie. Als de waarden verschillen, vergelijk dan de SSO-instellingen aan beide kanten.",
+    "timeTitle": "Hoe werken de geldigheidstijden van SAML?",
+    "time": "Vergelijk NotBefore en NotOnOrAfter met het tijdstip waarop de applicatie de response ontving. De assertion kan vanaf NotBefore worden gebruikt en de geldigheid eindigt bij NotOnOrAfter. Als de tijdstempels dicht bij het tijdstip van de inlogpoging liggen, controleer dan de klokken van beide systemen. Deze viewer toont de tijdwaarden en laat de handtekeningverificatie over aan de applicatie."
+  }
+}

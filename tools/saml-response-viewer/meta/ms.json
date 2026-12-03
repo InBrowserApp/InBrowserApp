@@ -1,0 +1,4 @@
+{
+  "name": "Pemapar Respons SAML",
+  "description": "Nyahkod respons SAML Base64 atau tampal XML SAML 2.0 untuk menyelesaikan masalah SSO. Periksa status, pengeluar, audiens, penerima dan masa sah secara setempat dalam pelayar anda."
+}

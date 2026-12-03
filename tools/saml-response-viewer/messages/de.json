@@ -1,0 +1,27 @@
+{
+  "inputLabel": "SAML-Antwort",
+  "inputHelp": "Füge den Base64-codierten SAMLResponse-Wert, die HTTP-POST-Formulardaten oder das dekodierte XML ein.",
+  "sample": "Beispiel ausprobieren",
+  "clear": "Löschen",
+  "inspect": "Antwort prüfen",
+  "empty": "Prüfe eine Antwort, um hier den Status und die Details der Assertionen zu sehen.",
+  "invalidEncoding": "Füge einen Base64-codierten SAMLResponse-Wert oder dekodiertes XML ein. Wenn du eine Netzwerkanfrage kopiert hast, verwende deren Formulardaten.",
+  "invalidXml": "Der dekodierte Text ist kein wohlgeformtes XML. Prüfe, ob du die gesamte Antwort kopiert hast.",
+  "wrongRoot": "Dieses XML ist keine SAML-2.0-Response. Kopiere SAMLResponse aus dem POST an die Anwendung.",
+  "summary": "Zusammenfassung der Antwort",
+  "assertion": "Assertion {number}",
+  "confirmation": "Subjektbestätigung {number}",
+  "encrypted": "Diese Antwort enthält verschlüsselte Assertionen. Nur die unverschlüsselten Antwortfelder sind sichtbar.",
+  "noAssertions": "Diese Antwort enthält keine Assertionen. Prüfe den Status für weitere Informationen.",
+  "xml": "Dekodiertes XML",
+  "copy": "XML kopieren",
+  "copied": "Kopiert",
+  "guide": {
+    "captureTitle": "SAML-Antwort erfassen und dekodieren",
+    "capture": "Öffne den Netzwerk-Tab in den Entwicklertools deines Browsers und aktiviere die Option zum Beibehalten des Protokolls. Versuche dich erneut anzumelden und suche dann den POST an die Assertion Consumer Service (ACS)-URL der Anwendung. Kopiere den SAMLResponse-Wert aus den Formulardaten und prüfe ihn hier. Deine Eingabe bleibt in diesem Browser.",
+    "compareTitle": "Welche Felder sollte ich bei einem SSO-Fehler prüfen?",
+    "compare": "Beginne mit StatusCode und der zugehörigen Meldung. Vergleiche Issuer mit der Entitäts-ID des Identitätsanbieters, Audience mit der Entitäts-ID der Anwendung sowie Destination und Recipient mit der ACS-URL der Anwendung. Stimmen die Werte nicht überein, vergleiche die SSO-Einstellungen auf beiden Seiten.",
+    "timeTitle": "Wie funktionieren die SAML-Gültigkeitszeiten?",
+    "time": "Vergleiche NotBefore und NotOnOrAfter mit dem Zeitpunkt, zu dem die Anwendung die Antwort erhalten hat. Die Assertion kann ab NotBefore verwendet werden; ihre Gültigkeit endet bei NotOnOrAfter. Liegen die Zeitstempel nahe am Anmeldeversuch, prüfe die Uhren beider Systeme. Dieser Betrachter zeigt die Zeitwerte an und überlässt die Signaturprüfung der Anwendung."
+  }
+}

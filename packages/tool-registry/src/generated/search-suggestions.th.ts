@@ -3138,6 +3138,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sales-tax-calculator",
   },
   {
+    category: "web",
+    name: "โปรแกรมดูการตอบกลับ SAML",
+    slug: "saml-response-viewer",
+  },
+  {
     category: "developer",
     name: "เปรียบเทียบ SBOM",
     slug: "sbom-diff",

@@ -1,0 +1,27 @@
+{
+  "inputLabel": "SAML response",
+  "inputHelp": "Base64 SAMLResponse मान, HTTP POST फ़ॉर्म डेटा या डीकोड किया गया XML पेस्ट करें।",
+  "sample": "उदाहरण आज़माएँ",
+  "clear": "साफ़ करें",
+  "inspect": "Response जाँचें",
+  "empty": "स्थिति और assertion का विवरण यहाँ देखने के लिए कोई response जाँचें।",
+  "invalidEncoding": "Base64 SAMLResponse मान या डीकोड किया गया XML पेस्ट करें। अगर आपने नेटवर्क अनुरोध कॉपी किया है, तो उसका फ़ॉर्म डेटा इस्तेमाल करें।",
+  "invalidXml": "डीकोड किया गया टेक्स्ट सुव्यवस्थित XML नहीं है। जाँचें कि आपने पूरा response कॉपी किया है।",
+  "wrongRoot": "यह XML SAML 2.0 Response नहीं है। एप्लिकेशन को भेजे गए POST से SAMLResponse कॉपी करें।",
+  "summary": "Response का सारांश",
+  "assertion": "Assertion {number}",
+  "confirmation": "Subject confirmation {number}",
+  "encrypted": "इस response में एन्क्रिप्टेड assertions हैं। केवल बिना एन्क्रिप्शन वाले response फ़ील्ड दिखाई देते हैं।",
+  "noAssertions": "इस response में कोई assertion नहीं है। विवरण के लिए स्थिति जाँचें।",
+  "xml": "डीकोड किया गया XML",
+  "copy": "XML कॉपी करें",
+  "copied": "कॉपी हो गया",
+  "guide": {
+    "captureTitle": "SAML response कैप्चर और डीकोड कैसे करें",
+    "capture": "अपने ब्राउज़र के डेवलपर टूल में Network टैब खोलें और Preserve log चालू करें। फिर से साइन इन करने की कोशिश करें और एप्लिकेशन के Assertion Consumer Service (ACS) URL पर भेजा गया POST ढूँढ़ें। फ़ॉर्म डेटा से SAMLResponse मान कॉपी करके यहाँ जाँचें। आपका इनपुट इसी ब्राउज़र में रहता है।",
+    "compareTitle": "SSO विफल होने पर कौन से फ़ील्ड जाँचें?",
+    "compare": "पहले StatusCode और उसके साथ दिया गया संदेश देखें। Issuer की पहचान प्रदाता के entity ID से, Audience की एप्लिकेशन के entity ID से और Destination तथा Recipient की एप्लिकेशन के ACS URL से तुलना करें। मान अलग होने पर दोनों पक्षों की SSO सेटिंग जाँचें।",
+    "timeTitle": "SAML के वैधता समय कैसे काम करते हैं?",
+    "time": "NotBefore और NotOnOrAfter की तुलना उस समय से करें जब एप्लिकेशन को response मिला था। Assertion का उपयोग NotBefore से किया जा सकता है और उसकी वैधता NotOnOrAfter पर समाप्त होती है। अगर टाइमस्टैम्प साइन इन के प्रयास के समय के करीब हैं, तो दोनों सिस्टम की घड़ियाँ जाँचें। यह व्यूअर समय के मान दिखाता है और हस्ताक्षर सत्यापन एप्लिकेशन पर छोड़ता है।"
+  }
+}

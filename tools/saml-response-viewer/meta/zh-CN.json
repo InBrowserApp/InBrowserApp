@@ -1,0 +1,4 @@
+{
+  "name": "SAML 响应查看器",
+  "description": "解码 Base64 SAML 响应或粘贴 SAML 2.0 XML，排查 SSO 问题。在浏览器本地查看状态、颁发者、受众、接收者和有效时间。"
+}

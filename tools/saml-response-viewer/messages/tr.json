@@ -1,0 +1,27 @@
+{
+  "inputLabel": "SAML yanıtı",
+  "inputHelp": "Base64 SAMLResponse değerini, HTTP POST form verilerini veya çözülmüş XML içeriğini yapıştırın.",
+  "sample": "Bir örnek deneyin",
+  "clear": "Temizle",
+  "inspect": "Yanıtı incele",
+  "empty": "Durumu ve assertion ayrıntılarını burada görmek için bir yanıtı inceleyin.",
+  "invalidEncoding": "Base64 SAMLResponse değerini veya çözülmüş XML içeriğini yapıştırın. Bir ağ isteği kopyaladıysanız form verilerini kullanın.",
+  "invalidXml": "Çözülmüş metin düzgün biçimlendirilmiş XML değil. Yanıtın tamamını kopyaladığınızı kontrol edin.",
+  "wrongRoot": "Bu XML, SAML 2.0 Response değil. Uygulamaya gönderilen POST isteğinden SAMLResponse değerini kopyalayın.",
+  "summary": "Yanıt özeti",
+  "assertion": "Assertion {number}",
+  "confirmation": "Subject confirmation {number}",
+  "encrypted": "Bu yanıt şifrelenmiş assertion içeriyor. Yalnızca şifrelenmemiş yanıt alanları görünür.",
+  "noAssertions": "Bu yanıt assertion içermiyor. Ayrıntılar için durumu kontrol edin.",
+  "xml": "Çözülmüş XML",
+  "copy": "XML kopyala",
+  "copied": "Kopyalandı",
+  "guide": {
+    "captureTitle": "SAML yanıtı nasıl yakalanır ve çözülür?",
+    "capture": "Tarayıcınızın geliştirici araçlarında Network sekmesini açın ve Preserve log seçeneğini etkinleştirin. Tekrar oturum açmayı deneyin ve uygulamanın Assertion Consumer Service (ACS) URL’sine gönderilen POST isteğini bulun. Form verilerinden SAMLResponse değerini kopyalayıp burada inceleyin. Girdiniz bu tarayıcıda kalır.",
+    "compareTitle": "SSO başarısız olduğunda hangi alanları kontrol etmeliyim?",
+    "compare": "Önce StatusCode ve beraberindeki mesajı inceleyin. Issuer değerini kimlik sağlayıcının entity ID değeriyle, Audience değerini uygulamanın entity ID değeriyle, Destination ve Recipient değerlerini ise uygulamanın ACS URL’siyle karşılaştırın. Değerler uyuşmuyorsa her iki taraftaki SSO ayarlarını karşılaştırın.",
+    "timeTitle": "SAML geçerlilik zamanları nasıl çalışır?",
+    "time": "NotBefore ve NotOnOrAfter değerlerini uygulamanın yanıtı aldığı zamanla karşılaştırın. Assertion, NotBefore zamanından itibaren kullanılabilir ve geçerliliği NotOnOrAfter zamanında sona erer. Zaman damgaları oturum açma girişimine yakınsa her iki sistemin saatini kontrol edin. Bu görüntüleyici zaman değerlerini gösterir; imza doğrulamasını uygulamaya bırakır."
+  }
+}

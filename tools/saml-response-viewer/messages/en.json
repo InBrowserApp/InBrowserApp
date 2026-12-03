@@ -1,0 +1,27 @@
+{
+  "inputLabel": "SAML response",
+  "inputHelp": "Paste the Base64 SAMLResponse value, the HTTP POST form data, or decoded XML.",
+  "sample": "Try an example",
+  "clear": "Clear",
+  "inspect": "Inspect response",
+  "empty": "Inspect a response to see the status and assertion details here.",
+  "invalidEncoding": "Paste a Base64 SAMLResponse value or decoded XML. If you copied a network request, use its form data.",
+  "invalidXml": "The decoded text is not well-formed XML. Check that you copied the entire response.",
+  "wrongRoot": "This XML is not a SAML 2.0 Response. Copy SAMLResponse from the POST to the application.",
+  "summary": "Response summary",
+  "assertion": "Assertion {number}",
+  "confirmation": "Subject confirmation {number}",
+  "encrypted": "This response contains encrypted assertions. Only the unencrypted response fields are visible.",
+  "noAssertions": "This response contains no assertions. Check the status for details.",
+  "xml": "Decoded XML",
+  "copy": "Copy XML",
+  "copied": "Copied",
+  "guide": {
+    "captureTitle": "How to capture and decode a SAML response",
+    "capture": "Open the Network tab in your browser’s developer tools and enable Preserve log. Try signing in again, then find the POST to the application’s Assertion Consumer Service (ACS) URL. Copy the SAMLResponse value from the form data and inspect it here. Your input stays in this browser.",
+    "compareTitle": "Which fields should I check when SSO fails?",
+    "compare": "Start with StatusCode and the accompanying message. Compare Issuer with the identity provider’s entity ID, Audience with the application’s entity ID, and Destination and Recipient with the application’s ACS URL. When the values disagree, compare the SSO settings on both sides.",
+    "timeTitle": "How do SAML validity times work?",
+    "time": "Compare NotBefore and NotOnOrAfter with the time the application received the response. The assertion can be used at NotBefore, and its validity ends at NotOnOrAfter. If the timestamps are close to the sign-in attempt, check the clocks on both systems. This viewer displays the time values and leaves signature verification to the application."
+  }
+}

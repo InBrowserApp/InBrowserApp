@@ -57686,6 +57686,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "saml-response-viewer",
+    language: "ar",
+  },
+  {
+    slug: "saml-response-viewer",
+    language: "de",
+  },
+  {
+    slug: "saml-response-viewer",
+    language: "en",
+  },
+  {
+    slug: "saml-response-viewer",
+    language: "es",
+  },
+  {
+    slug: "saml-response-viewer",
+    language: "fr",
+  },
+  {
+    slug: "saml-response-viewer",
+    language: "he",
+  },
+  {
+    slug: "saml-response-viewer",
+    language: "hi",
+  },
+  {
+    slug: "saml-response-viewer",
+    language: "id",
+  },
+  {
+    slug: "saml-response-viewer",
+    language: "it",
+  },
+  {
+    slug: "saml-response-viewer",
+    language: "ja",
+  },
+  {
+    slug: "saml-response-viewer",
+    language: "ko",
+  },
+  {
+    slug: "saml-response-viewer",
+    language: "ms",
+  },
+  {
+    slug: "saml-response-viewer",
+    language: "nl",
+  },
+  {
+    slug: "saml-response-viewer",
+    language: "no",
+  },
+  {
+    slug: "saml-response-viewer",
+    language: "pl",
+  },
+  {
+    slug: "saml-response-viewer",
+    language: "pt",
+  },
+  {
+    slug: "saml-response-viewer",
+    language: "ru",
+  },
+  {
+    slug: "saml-response-viewer",
+    language: "sv",
+  },
+  {
+    slug: "saml-response-viewer",
+    language: "th",
+  },
+  {
+    slug: "saml-response-viewer",
+    language: "tr",
+  },
+  {
+    slug: "saml-response-viewer",
+    language: "vi",
+  },
+  {
+    slug: "saml-response-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "saml-response-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "sbom-diff",
     language: "ar",
   },
