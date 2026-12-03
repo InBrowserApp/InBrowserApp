@@ -40,8 +40,10 @@ const LEGACY_NETWORK_INTERFACE_STORAGE_KEY =
 const BATCH_PLACEHOLDER = "00:11:22:33:44:55\nAA-BB-CC-DD-EE-FF\n0011.2233.4455"
 
 function MacToIpv6LinkLocalClient({
+  lang,
   messages,
 }: {
+  lang: string
   messages: MacToIpv6LinkLocalMessages
 }) {
   const macInputId = useId()
@@ -79,6 +81,7 @@ function MacToIpv6LinkLocalClient({
     <div className="grid gap-4">
       <ToggleGroup
         type="single"
+        dir={lang === "ar" || lang === "he" ? "rtl" : "ltr"}
         aria-label={messages.modeLabel}
         value={mode}
         onValueChange={(value) => {

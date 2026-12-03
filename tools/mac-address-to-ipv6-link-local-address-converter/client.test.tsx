@@ -19,7 +19,7 @@ afterEach(() => {
 
 describe("MacToIpv6LinkLocalClient", () => {
   test("renders the default example and derived IPv6 link-local address", () => {
-    render(<MacToIpv6LinkLocalClient messages={messages} />)
+    render(<MacToIpv6LinkLocalClient lang="en" messages={messages} />)
 
     const input = screen.getByLabelText(messages.macLabel) as HTMLInputElement
 
@@ -28,7 +28,7 @@ describe("MacToIpv6LinkLocalClient", () => {
   })
 
   test("updates the derived IPv6 address when the MAC input changes", () => {
-    render(<MacToIpv6LinkLocalClient messages={messages} />)
+    render(<MacToIpv6LinkLocalClient lang="en" messages={messages} />)
 
     const input = screen.getByLabelText(messages.macLabel) as HTMLInputElement
     fireEvent.change(input, {
@@ -39,7 +39,7 @@ describe("MacToIpv6LinkLocalClient", () => {
   })
 
   test("appends a network interface suffix to the generated address", () => {
-    render(<MacToIpv6LinkLocalClient messages={messages} />)
+    render(<MacToIpv6LinkLocalClient lang="en" messages={messages} />)
 
     const networkInput = screen.getByLabelText(
       messages.networkInterfaceLabel
@@ -50,7 +50,7 @@ describe("MacToIpv6LinkLocalClient", () => {
   })
 
   test("shows an invalid state for malformed MAC input", () => {
-    render(<MacToIpv6LinkLocalClient messages={messages} />)
+    render(<MacToIpv6LinkLocalClient lang="en" messages={messages} />)
 
     const input = screen.getByLabelText(messages.macLabel) as HTMLInputElement
     fireEvent.change(input, { target: { value: "bad mac" } })
@@ -74,7 +74,7 @@ describe("MacToIpv6LinkLocalClient", () => {
       "en0"
     )
 
-    render(<MacToIpv6LinkLocalClient messages={messages} />)
+    render(<MacToIpv6LinkLocalClient lang="en" messages={messages} />)
 
     const macInput = screen.getByLabelText(
       messages.macLabel
@@ -98,7 +98,7 @@ describe("MacToIpv6LinkLocalClient", () => {
       "en0"
     )
 
-    render(<MacToIpv6LinkLocalClient messages={messages} />)
+    render(<MacToIpv6LinkLocalClient lang="en" messages={messages} />)
 
     const macInput = screen.getByLabelText(
       messages.macLabel
@@ -113,8 +113,19 @@ describe("MacToIpv6LinkLocalClient", () => {
   })
 })
 
+test.each([
+  ["ar", "rtl"],
+  ["he", "rtl"],
+  ["en", "ltr"],
+])("respects the mode selector direction for %s", (lang, direction) => {
+  render(<MacToIpv6LinkLocalClient lang={lang} messages={messages} />)
+  expect(screen.getByLabelText(messages.modeLabel).getAttribute("dir")).toBe(
+    direction
+  )
+})
+
 test("keeps single and batch input available while switching modes", () => {
-  render(<MacToIpv6LinkLocalClient messages={messages} />)
+  render(<MacToIpv6LinkLocalClient lang="en" messages={messages} />)
   fireEvent.change(screen.getByLabelText(messages.macLabel), {
     target: { value: "00:11:22:33:44:55" },
   })
@@ -140,7 +151,7 @@ test("shows invalid rows independently and offers an up-to-date CSV of valid row
     .spyOn(URL, "createObjectURL")
     .mockReturnValue("blob:batch")
   vi.spyOn(URL, "revokeObjectURL").mockImplementation(() => undefined)
-  render(<MacToIpv6LinkLocalClient messages={messages} />)
+  render(<MacToIpv6LinkLocalClient lang="en" messages={messages} />)
   fireEvent.click(screen.getByRole("radio", { name: messages.batchMode }))
   fireEvent.change(screen.getByLabelText(messages.networkInterfaceLabel), {
     target: { value: "eth0" },

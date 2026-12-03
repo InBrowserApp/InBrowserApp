@@ -32,7 +32,7 @@ const IntroSection = resolveLocale<AstroComponentFactory>(
 ---
 
 <ToolPageShell title={meta.name} description={meta.description}>
-  <MacToIpv6LinkLocalClient client:load messages={messages} />
+  <MacToIpv6LinkLocalClient client:load lang={lang} messages={messages} />
 
   {
     IntroSection ? (

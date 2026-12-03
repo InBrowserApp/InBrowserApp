@@ -68,39 +68,55 @@ export function BatchResults({
           <p className="text-sm text-muted-foreground">{messages.batchEmpty}</p>
         ) : (
           <div className="overflow-hidden rounded-lg border">
-            <Table className="table-fixed">
-              <TableHeader>
-                <TableRow>
+            <Table role="table" className="table-fixed max-sm:block">
+              <TableHeader role="rowgroup" className="max-sm:sr-only">
+                <TableRow role="row">
                   <TableHead
-                    className="w-12 wrap-anywhere whitespace-normal"
+                    role="columnheader"
+                    className="w-16 text-start wrap-anywhere whitespace-normal"
                     scope="col"
                   >
                     {messages.lineLabel}
                   </TableHead>
                   <TableHead
-                    className="w-[36%] wrap-anywhere whitespace-normal"
+                    role="columnheader"
+                    className="w-[36%] text-start wrap-anywhere whitespace-normal"
                     scope="col"
                   >
                     {messages.macLabel}
                   </TableHead>
                   <TableHead
-                    className="wrap-anywhere whitespace-normal"
+                    role="columnheader"
+                    className="text-start wrap-anywhere whitespace-normal"
                     scope="col"
                   >
                     {messages.resultLabel}
                   </TableHead>
                 </TableRow>
               </TableHeader>
-              <TableBody>
+              <TableBody role="rowgroup" className="max-sm:block">
                 {rows.map(({ line, mac, ipv6 }) => (
-                  <TableRow key={line}>
-                    <TableCell className="text-muted-foreground tabular-nums">
+                  <TableRow
+                    key={line}
+                    role="row"
+                    className="max-sm:grid max-sm:grid-cols-[2.5rem_minmax(0,1fr)]"
+                  >
+                    <TableCell
+                      role="cell"
+                      className="text-muted-foreground tabular-nums max-sm:row-span-2 max-sm:wrap-anywhere max-sm:whitespace-normal"
+                    >
                       {line}
                     </TableCell>
-                    <TableCell className="font-mono wrap-anywhere whitespace-normal">
+                    <TableCell
+                      role="cell"
+                      className="font-mono wrap-anywhere whitespace-normal max-sm:pb-0"
+                    >
                       <bdi dir="ltr">{mac}</bdi>
                     </TableCell>
-                    <TableCell className="wrap-anywhere whitespace-normal">
+                    <TableCell
+                      role="cell"
+                      className="wrap-anywhere whitespace-normal max-sm:pt-1"
+                    >
                       {ipv6 === null ? (
                         <span className="text-destructive">
                           {messages.invalidAddress}
