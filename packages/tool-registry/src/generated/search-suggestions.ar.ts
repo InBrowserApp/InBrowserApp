@@ -3618,6 +3618,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "webcam-test",
   },
   {
+    category: "document",
+    name: "عارض محادثات واتساب",
+    slug: "whatsapp-chat-viewer",
+  },
+  {
     category: "crypto",
     name: "تجزئة Whirlpool للنص أو الملف",
     slug: "whirlpool-hash-text-or-file",

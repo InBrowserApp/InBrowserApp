@@ -1,0 +1,15 @@
+@media print {
+  body:has(> .whatsapp-chat-print) > :not(.whatsapp-chat-print) {
+    display: none !important;
+  }
+
+  html:has(.whatsapp-chat-print),
+  body:has(> .whatsapp-chat-print) {
+    background: white !important;
+    color: black !important;
+  }
+
+  @page {
+    margin: 15mm;
+  }
+}

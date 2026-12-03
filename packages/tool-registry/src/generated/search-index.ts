@@ -92813,6 +92813,129 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "whatsapp-chat-viewer",
+    category: "document",
+    icon: "messages-square",
+    tags: ["whatsapp", "chat", "transcript", "export", "txt", "zip", "pdf"],
+    locales: {
+      ar: {
+        name: "عارض محادثات واتساب",
+        description:
+          "افتح محادثات واتساب المُصدَّرة بصيغة TXT أو ZIP، وابحث في الرسائل بالكلمة أو المُرسِل أو التاريخ، ثم اطبع النتائج أو احفظها بصيغة PDF. تبقى الملفات على جهازك.",
+      },
+      de: {
+        name: "WhatsApp-Chatbetrachter",
+        description:
+          "Öffne WhatsApp-Chat-Exporte (.txt oder .zip), filtere Nachrichten nach Stichwort, Absender oder Datum und drucke die Treffer oder speichere sie als PDF. Die Dateien bleiben auf deinem Gerät.",
+      },
+      en: {
+        name: "WhatsApp Chat Viewer",
+        description:
+          "Open WhatsApp chat exports (.txt or .zip), search messages by keyword, sender, or date, and print the results or save them as a PDF. Files stay on your device.",
+      },
+      es: {
+        name: "Visor de chats de WhatsApp",
+        description:
+          "Abre chats exportados de WhatsApp (.txt o .zip), busca mensajes por palabra clave, remitente o fecha e imprime los resultados o guárdalos como PDF. Los archivos se quedan en tu dispositivo.",
+      },
+      fr: {
+        name: "Visionneuse de discussions WhatsApp",
+        description:
+          "Ouvrez vos discussions WhatsApp exportées (.txt ou .zip), recherchez des messages par mot-clé, expéditeur ou date, puis imprimez les résultats ou enregistrez-les en PDF. Vos fichiers restent sur votre appareil.",
+      },
+      he: {
+        name: "מציג צ׳אטים של WhatsApp",
+        description:
+          "פתחו צ׳אטים שיוצאו מ־WhatsApp כקובצי TXT או ZIP, חפשו הודעות לפי מילת מפתח, שולח או תאריך, והדפיסו את התוצאות או שמרו אותן כ־PDF. הקבצים נשארים במכשיר שלכם.",
+      },
+      hi: {
+        name: "WhatsApp चैट व्यूअर",
+        description:
+          "WhatsApp से एक्सपोर्ट की गई चैट (.txt या .zip) खोलें, कीवर्ड, भेजने वाले या तारीख से मैसेज खोजें और नतीजे प्रिंट करें या PDF के रूप में सेव करें। फ़ाइलें आपके डिवाइस पर ही रहती हैं।",
+      },
+      id: {
+        name: "Penampil Riwayat Chat WhatsApp",
+        description:
+          "Buka hasil ekspor chat WhatsApp (.txt atau .zip), cari pesan berdasarkan kata kunci, pengirim, atau tanggal, lalu cetak hasilnya atau simpan sebagai PDF. File tetap berada di perangkat Anda.",
+      },
+      it: {
+        name: "Visualizzatore di chat WhatsApp",
+        description:
+          "Apri le chat WhatsApp esportate (.txt o .zip), cerca i messaggi per parola chiave, mittente o data e stampa i risultati o salvali in PDF. I file restano sul tuo dispositivo.",
+      },
+      ja: {
+        name: "WhatsAppチャット履歴ビューアー",
+        description:
+          "WhatsAppからエクスポートしたチャット履歴（.txt または .zip）を開き、キーワード、送信者、日付でメッセージを検索できます。検索結果は印刷したり、PDFとして保存したりできます。ファイルは端末内で処理されます。",
+      },
+      ko: {
+        name: "WhatsApp 대화 뷰어",
+        description:
+          "WhatsApp에서 내보낸 대화 파일(.txt 또는 .zip)을 열고 키워드, 보낸 사람 또는 날짜로 메시지를 검색하세요. 결과를 인쇄하거나 PDF로 저장할 수 있습니다. 파일은 기기에 그대로 남습니다.",
+      },
+      ms: {
+        name: "Pemapar Sembang WhatsApp",
+        description:
+          "Buka sembang WhatsApp yang dieksport (.txt atau .zip), cari mesej mengikut kata kunci, pengirim atau tarikh, kemudian cetak hasil atau simpan sebagai PDF. Fail kekal pada peranti anda.",
+      },
+      nl: {
+        name: "WhatsApp-chatviewer",
+        description:
+          "Open geëxporteerde WhatsApp-chats (.txt of .zip), zoek op trefwoord, afzender of datum en druk de resultaten af of sla ze op als pdf. Je bestanden blijven op je apparaat.",
+      },
+      no: {
+        name: "Viser for WhatsApp-chatter",
+        description:
+          "Åpne eksporterte WhatsApp-chatter (.txt eller .zip), søk etter nøkkelord, avsender eller dato, og skriv ut treffene eller lagre dem som PDF. Filene blir på enheten din.",
+      },
+      pl: {
+        name: "Przeglądarka czatów WhatsApp",
+        description:
+          "Otwórz czat wyeksportowany z WhatsAppa (.txt lub .zip), znajdź wiadomości według słowa kluczowego, nadawcy lub daty, a potem wydrukuj wyniki lub zapisz je w PDF. Pliki zostają na Twoim urządzeniu.",
+      },
+      pt: {
+        name: "Visualizador de conversas do WhatsApp",
+        description:
+          "Abra conversas exportadas do WhatsApp (.txt ou .zip), busque mensagens por palavra-chave, remetente ou data e imprima os resultados ou salve em PDF. Os arquivos ficam no seu dispositivo.",
+      },
+      ru: {
+        name: "Просмотр чатов WhatsApp",
+        description:
+          "Открывайте экспортированные чаты WhatsApp (.txt или .zip), ищите сообщения по ключевому слову, отправителю или дате и печатайте результаты либо сохраняйте их в PDF. Файлы остаются на вашем устройстве.",
+      },
+      sv: {
+        name: "Chattvisare för WhatsApp",
+        description:
+          "Öppna exporterade WhatsApp-chattar (.txt eller .zip), sök efter ord, avsändare eller datum och skriv ut resultatet eller spara det som PDF. Filerna stannar på din enhet.",
+      },
+      th: {
+        name: "โปรแกรมดูประวัติแชท WhatsApp",
+        description:
+          "เปิดไฟล์แชทที่ส่งออกจาก WhatsApp (.txt หรือ .zip) ค้นหาข้อความด้วยคำค้น ชื่อผู้ส่ง หรือวันที่ แล้วพิมพ์ผลลัพธ์หรือบันทึกเป็น PDF ไฟล์จะอยู่ในอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "WhatsApp Sohbet Görüntüleyicisi",
+        description:
+          "Dışa aktarılan WhatsApp sohbetlerini (.txt veya .zip) açın. Mesajları anahtar kelimeye, gönderene veya tarihe göre arayın. Sonuçları yazdırın veya PDF olarak kaydedin. Dosyalar cihazınızda kalır.",
+      },
+      vi: {
+        name: "Trình xem lịch sử chat WhatsApp",
+        description:
+          "Mở tệp chat đã xuất từ WhatsApp (.txt hoặc .zip), tìm tin nhắn theo từ khóa, người gửi hoặc ngày, rồi in kết quả hoặc lưu dưới dạng PDF. Tệp vẫn nằm trên thiết bị của bạn.",
+      },
+      "zh-CN": {
+        name: "WhatsApp 聊天记录查看器",
+        description:
+          "打开 WhatsApp 聊天记录导出文件（.txt 或 .zip），按关键词、发送者或日期搜索消息，然后打印结果或保存为 PDF。文件始终保留在你的设备上。",
+      },
+      "zh-TW": {
+        name: "WhatsApp 對話記錄檢視器",
+        description:
+          "開啟 WhatsApp 匯出的對話記錄（.txt 或 .zip），依關鍵字、傳送者或日期找訊息，並將結果列印或儲存為 PDF。檔案留在你的裝置上。",
+      },
+    },
+  },
+  {
     slug: "whirlpool-hash-text-or-file",
     category: "crypto",
     icon: "lock",

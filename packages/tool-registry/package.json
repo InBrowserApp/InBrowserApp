@@ -730,6 +730,7 @@
     "@tool/warc-viewer": "workspace:*",
     "@tool/webarchive-to-html-converter": "workspace:*",
     "@tool/webcam-test": "workspace:*",
+    "@tool/whatsapp-chat-viewer": "workspace:*",
     "@tool/whirlpool-hash-text-or-file": "workspace:*",
     "@tool/wkt-geojson-converter": "workspace:*",
     "@tool/word-template-filler": "workspace:*",

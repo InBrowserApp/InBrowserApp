@@ -1,0 +1,4 @@
+{
+  "name": "Visualizador de conversas do WhatsApp",
+  "description": "Abra conversas exportadas do WhatsApp (.txt ou .zip), busque mensagens por palavra-chave, remetente ou data e imprima os resultados ou salve em PDF. Os arquivos ficam no seu dispositivo."
+}

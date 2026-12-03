@@ -133,6 +133,7 @@ export {
   Magnet,
   Mail,
   Mails,
+  MessagesSquare,
   MapPin,
   Paperclip,
   MicOff,
