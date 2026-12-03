@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Word文書を選択",
+  "changeFile": "ファイルを変更",
+  "dropHint": "またはここにドロップ",
+  "privacy": "ファイルはこのデバイス内で処理されます。",
+  "inspecting": "文書を確認しています…",
+  "invalidFile": "ファイルを読み込めませんでした。.docx文書を選択するか、Wordでロックを解除したコピーを保存してください。",
+  "inspection": "確認結果",
+  "comments": "コメント",
+  "revisions": "変更履歴",
+  "properties": "文書のプロパティ",
+  "acceptChanges": "すべての変更を反映して最終的なテキストを残します。",
+  "propertyExamples": "作成者、最終更新者、ユーザー設定のプロパティを含みます。",
+  "found": "検出あり",
+  "notFound": "検出なし",
+  "cleanCopy": "クリーンなコピーをダウンロード",
+  "copy": "コピーをダウンロード",
+  "preparing": "コピーを準備しています…",
+  "downloadReady": "コピーの準備ができました。",
+  "exportError": "コピーを準備できませんでした。もう一度ダウンロードしてください。"
+}

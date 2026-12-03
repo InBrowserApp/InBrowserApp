@@ -3684,6 +3684,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Nettoyer un document Word",
+    slug: "word-document-cleaner",
+  },
+  {
+    category: "document",
     name: "Remplir un modèle Word",
     slug: "word-template-filler",
   },

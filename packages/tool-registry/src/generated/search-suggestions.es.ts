@@ -3684,6 +3684,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Limpiar documentos de Word",
+    slug: "word-document-cleaner",
+  },
+  {
+    category: "document",
     name: "Rellenar plantillas de Word",
     slug: "word-template-filler",
   },

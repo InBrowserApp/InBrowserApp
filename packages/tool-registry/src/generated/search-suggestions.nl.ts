@@ -3684,6 +3684,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Word-document opschonen",
+    slug: "word-document-cleaner",
+  },
+  {
+    category: "document",
     name: "Word-sjabloon invullen met CSV",
     slug: "word-template-filler",
   },

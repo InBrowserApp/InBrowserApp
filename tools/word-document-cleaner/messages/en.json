@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choose Word document",
+  "changeFile": "Change file",
+  "dropHint": "or drop it here",
+  "privacy": "Your file stays on this device.",
+  "inspecting": "Checking your document…",
+  "invalidFile": "Could not read this file. Choose a .docx document or save an unlocked copy from Word.",
+  "inspection": "Inspection results",
+  "comments": "Comments",
+  "revisions": "Tracked changes",
+  "properties": "Document properties",
+  "acceptChanges": "Accept all changes to keep the final text.",
+  "propertyExamples": "Includes the author, last editor, and custom properties.",
+  "found": "Found",
+  "notFound": "None found",
+  "cleanCopy": "Download clean copy",
+  "copy": "Download copy",
+  "preparing": "Preparing your copy…",
+  "downloadReady": "Your copy is ready.",
+  "exportError": "Could not prepare the copy. Try downloading again."
+}

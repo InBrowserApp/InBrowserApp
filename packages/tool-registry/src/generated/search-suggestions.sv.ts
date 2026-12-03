@@ -3684,6 +3684,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Rensa Word-dokument",
+    slug: "word-document-cleaner",
+  },
+  {
+    category: "document",
     name: "Fyll i en Word-mall med CSV",
     slug: "word-template-filler",
   },

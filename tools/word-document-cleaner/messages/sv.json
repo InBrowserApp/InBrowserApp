@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Välj Word-dokument",
+  "changeFile": "Byt fil",
+  "dropHint": "eller släpp filen här",
+  "privacy": "Filen stannar på den här enheten.",
+  "inspecting": "Kontrollerar dokumentet…",
+  "invalidFile": "Det gick inte att läsa filen. Välj en .docx-fil eller spara en oskyddad kopia i Word.",
+  "inspection": "Kontrollresultat",
+  "comments": "Kommentarer",
+  "revisions": "Spårade ändringar",
+  "properties": "Dokumentegenskaper",
+  "acceptChanges": "Accepterar alla ändringar så att den slutliga texten behålls.",
+  "propertyExamples": "Till exempel författare, den som senast redigerade filen och anpassade egenskaper.",
+  "found": "Hittades",
+  "notFound": "Inget hittades",
+  "cleanCopy": "Ladda ned rensad kopia",
+  "copy": "Ladda ned kopia",
+  "preparing": "Förbereder kopian…",
+  "downloadReady": "Kopian är klar.",
+  "exportError": "Det gick inte att förbereda kopian. Försök ladda ned den igen."
+}

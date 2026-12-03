@@ -3684,6 +3684,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Word-Dokumente bereinigen",
+    slug: "word-document-cleaner",
+  },
+  {
+    category: "document",
     name: "Word-Vorlage mit CSV ausfüllen",
     slug: "word-template-filler",
   },

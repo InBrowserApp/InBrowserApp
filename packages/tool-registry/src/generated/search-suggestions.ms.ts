@@ -3684,6 +3684,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Pembersih Dokumen Word",
+    slug: "word-document-cleaner",
+  },
+  {
+    category: "document",
     name: "Pengisi Templat Word",
     slug: "word-template-filler",
   },

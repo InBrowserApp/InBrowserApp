@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Velg Word-dokument",
+  "changeFile": "Bytt fil",
+  "dropHint": "eller slipp filen her",
+  "privacy": "Filen blir på denne enheten.",
+  "inspecting": "Kontrollerer dokumentet…",
+  "invalidFile": "Kunne ikke lese filen. Velg en .docx-fil eller lagre en ubeskyttet kopi i Word.",
+  "inspection": "Resultater fra kontrollen",
+  "comments": "Kommentarer",
+  "revisions": "Sporede endringer",
+  "properties": "Dokumentegenskaper",
+  "acceptChanges": "Godtar alle endringer, slik at den endelige teksten beholdes.",
+  "propertyExamples": "Omfatter blant annet forfatter, den som redigerte sist og egendefinerte egenskaper.",
+  "found": "Funnet",
+  "notFound": "Ingenting funnet",
+  "cleanCopy": "Last ned renset kopi",
+  "copy": "Last ned kopi",
+  "preparing": "Klargjør kopien…",
+  "downloadReady": "Kopien er klar.",
+  "exportError": "Kunne ikke klargjøre kopien. Prøv å laste den ned på nytt."
+}

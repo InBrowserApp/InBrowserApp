@@ -3684,6 +3684,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Czyszczenie dokumentów Word",
+    slug: "word-document-cleaner",
+  },
+  {
+    category: "document",
     name: "Wypełnianie szablonów Word z pliku CSV",
     slug: "word-template-filler",
   },

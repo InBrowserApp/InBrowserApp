@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih dokumen Word",
+  "changeFile": "Ganti file",
+  "dropHint": "atau seret file ke sini",
+  "privacy": "File Anda tetap di perangkat ini.",
+  "inspecting": "Memeriksa dokumen…",
+  "invalidFile": "File ini tidak dapat dibaca. Pilih dokumen .docx atau simpan salinan yang tidak terkunci dari Word.",
+  "inspection": "Hasil pemeriksaan",
+  "comments": "Komentar",
+  "revisions": "Perubahan terlacak",
+  "properties": "Properti dokumen",
+  "acceptChanges": "Terima semua perubahan untuk mempertahankan teks versi akhir.",
+  "propertyExamples": "Mencakup penulis, penyunting terakhir, dan properti kustom.",
+  "found": "Ditemukan",
+  "notFound": "Tidak ditemukan",
+  "cleanCopy": "Unduh salinan bersih",
+  "copy": "Unduh salinan",
+  "preparing": "Menyiapkan salinan…",
+  "downloadReady": "Salinan Anda sudah siap.",
+  "exportError": "Salinan tidak dapat disiapkan. Coba unduh lagi."
+}

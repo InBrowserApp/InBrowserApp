@@ -67714,6 +67714,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "word-document-cleaner",
+    language: "ar",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "de",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "en",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "es",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "fr",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "he",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "hi",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "id",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "it",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "ja",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "ko",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "ms",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "nl",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "no",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "pl",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "pt",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "ru",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "sv",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "th",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "tr",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "vi",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "zh-CN",
+  },
+  {
+    slug: "word-document-cleaner",
+    language: "zh-TW",
+  },
+  {
     slug: "word-template-filler",
     language: "ar",
   },
