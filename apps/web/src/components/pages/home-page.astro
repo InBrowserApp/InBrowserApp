@@ -86,7 +86,11 @@ const features = [
   pathname="/"
 >
   <div
-    class="flex flex-col gap-8 sm:gap-10 lg:gap-12 lg:landscape:min-h-[calc(100svh-9rem)] lg:landscape:justify-center"
+    class:list={[
+      "flex flex-col gap-8 sm:gap-10 lg:gap-12",
+      "max-sm:portrait:min-h-[calc(100svh-7rem)] max-sm:portrait:justify-between max-sm:portrait:gap-12",
+      "lg:landscape:min-h-[calc(100svh-9rem)] lg:landscape:justify-evenly",
+    ]}
   >
     <section
       class="flex max-w-[52rem] flex-col gap-4 pt-4 sm:gap-5 sm:pt-8 lg:gap-6 lg:landscape:pt-0"
