@@ -1738,6 +1738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "invoice-receipt-generator",
   },
   {
+    category: "developer",
+    name: "iOS 预置描述文件查看器",
+    slug: "ios-provisioning-profile-viewer",
+  },
+  {
     category: "network",
     name: "IP/CIDR 规范化工具",
     slug: "ip-cidr-normalizer",

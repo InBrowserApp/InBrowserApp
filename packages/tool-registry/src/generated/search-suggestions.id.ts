@@ -1738,6 +1738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "invoice-receipt-generator",
   },
   {
+    category: "developer",
+    name: "Penampil Provisioning Profile iOS",
+    slug: "ios-provisioning-profile-viewer",
+  },
+  {
     category: "network",
     name: "Normalizer IP/CIDR",
     slug: "ip-cidr-normalizer",

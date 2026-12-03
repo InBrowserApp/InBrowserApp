@@ -1,0 +1,4 @@
+{
+  "name": "Viewer voor iOS-voorzieningenprofielen",
+  "description": "Open een .mobileprovision-bestand en controleer de team-ID, bundel-ID, bevoegdheden en vervaldatum. Bekijk het profiel in je browser zonder het te uploaden."
+}

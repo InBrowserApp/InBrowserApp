@@ -1,0 +1,4 @@
+{
+  "name": "Przeglądarka profili aprowizacji iOS",
+  "description": "Otwórz plik .mobileprovision i sprawdź identyfikator zespołu, identyfikator pakietu, uprawnienia i datę wygaśnięcia. Przejrzyj profil w przeglądarce bez przesyłania go na serwer."
+}

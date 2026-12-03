@@ -433,6 +433,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "imei-validator": () => import("@tool/imei-validator/page"),
   "invoice-receipt-generator": () =>
     import("@tool/invoice-receipt-generator/page"),
+  "ios-provisioning-profile-viewer": () =>
+    import("@tool/ios-provisioning-profile-viewer/page"),
   "ip-cidr-normalizer": () => import("@tool/ip-cidr-normalizer/page"),
   "ip-info-lookup": () => import("@tool/ip-info-lookup/page"),
   "ip-range-to-cidr-converter": () =>

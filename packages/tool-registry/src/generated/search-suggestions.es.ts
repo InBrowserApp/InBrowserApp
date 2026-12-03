@@ -1738,6 +1738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "invoice-receipt-generator",
   },
   {
+    category: "developer",
+    name: "Visor de perfiles de aprovisionamiento de iOS",
+    slug: "ios-provisioning-profile-viewer",
+  },
+  {
     category: "network",
     name: "Normalizador IP/CIDR",
     slug: "ip-cidr-normalizer",

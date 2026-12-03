@@ -1,0 +1,4 @@
+{
+  "name": "Penampil Provisioning Profile iOS",
+  "description": "Buka file .mobileprovision untuk memeriksa Team ID, ID bundel (Bundle ID), hak akses (entitlement), dan tanggal kedaluwarsa. Lihat profil di browser tanpa mengunggahnya."
+}

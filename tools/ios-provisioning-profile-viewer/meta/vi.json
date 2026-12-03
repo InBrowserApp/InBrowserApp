@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem hồ sơ cấp phép iOS",
+  "description": "Mở tệp .mobileprovision để kiểm tra Team ID, mã định danh gói (Bundle ID), các quyền (entitlement) và ngày hết hạn. Xem hồ sơ ngay trong trình duyệt mà không cần tải tệp lên."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "iOS Provisioning Profile Viewer",
+  "description": "Open a .mobileprovision file to check its Team ID, Bundle ID, entitlements, and expiration date. Inspect the profile in your browser without uploading it."
+}

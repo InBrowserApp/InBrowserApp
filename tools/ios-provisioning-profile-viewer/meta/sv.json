@@ -1,0 +1,4 @@
+{
+  "name": "Visare för iOS-tillhandahållandeprofiler",
+  "description": "Öppna en .mobileprovision-fil för att kontrollera team-ID, paketidentifierare, behörigheter och utgångsdatum. Granska profilen i webbläsaren utan att ladda upp den."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Viser for iOS-klargjøringsprofiler",
+  "description": "Åpne en .mobileprovision-fil for å sjekke team-ID, pakke-ID, rettigheter og utløpsdato. Undersøk profilen i nettleseren uten å laste den opp."
+}
