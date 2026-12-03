@@ -14,15 +14,26 @@ test("reads only supported fields using their complete names and values", async 
   const page = pdf.addPage()
   const form = pdf.getForm()
   form.createTextField("Vendor.ID").setText("00124")
-  form.createTextField("Vendor.Blank")
+  form.createTextField("Vendor.Blank").enableRichFormatting()
   const approved = form.createCheckBox("Approved")
   approved.addToPage(page)
   approved.check()
+  approved.acroField.getWidgets()[0]!.dict.delete(PDFName.of("AP"))
   form.createCheckBox("Follow-up")
   const tiers = form.createRadioGroup("Tier")
   tiers.addOptionToPage("Standard", page)
   tiers.addOptionToPage("Priority", page)
   tiers.select("Priority")
+  tiers.acroField.getWidgets()[0]!.dict.delete(PDFName.of("AP"))
+  form.createRadioGroup("Unselected")
+  const noAppearance = form.createRadioGroup("Stored state")
+  noAppearance.addOptionToPage("Not available", page)
+  noAppearance.select("Not available")
+  noAppearance.acroField.getWidgets()[0]!.dict.delete(PDFName.of("AP"))
+  const noExportValues = form.createRadioGroup("No export label")
+  noExportValues.addOptionToPage("Original", page)
+  noExportValues.select("Original")
+  noExportValues.acroField.dict.delete(PDFName.of("Opt"))
   const dropdown = form.createDropdown("Region")
   dropdown.setOptions(["North", "South"])
   dropdown.select("South")
@@ -40,6 +51,9 @@ test("reads only supported fields using their complete names and values", async 
       ["Approved", true],
       ["Follow-up", false],
       ["Tier", "Priority"],
+      ["Unselected", undefined],
+      ["Stored state", "0"],
+      ["No export label", "0"],
       ["Region", "South"],
       ["Services", "Delivery\nSupport"],
       ["Backups", undefined],

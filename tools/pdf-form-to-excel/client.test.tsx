@@ -1,4 +1,4 @@
-import { fireEvent, render, screen, waitFor } from "@testing-library/react"
+import { act, fireEvent, render, screen, waitFor } from "@testing-library/react"
 import { expect, test, vi } from "vitest"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import PdfFormsToExcel from "./client"
@@ -47,12 +47,12 @@ test("previews a mixed batch, reports omitted files, and downloads the workbook"
       ],
     },
   })
-  await screen.findByText("Aster Labs")
+  expect(await screen.findByText(m.unreadable)).toBeTruthy()
+  expect(screen.getByText("Aster Labs")).toBeTruthy()
   expect(screen.getByText(m.checked)).toBeTruthy()
   expect(screen.getByText(m.unchecked)).toBeTruthy()
   expect(screen.getByText(m.noFields)).toBeTruthy()
   expect(screen.getByText(m.xfa)).toBeTruthy()
-  expect(screen.getByText(m.unreadable)).toBeTruthy()
   fireEvent.click(button("Remove scan.pdf"))
   expect(screen.queryByText("scan.pdf")).toBeNull()
 
@@ -71,13 +71,19 @@ test("previews a mixed batch, reports omitted files, and downloads the workbook"
 })
 
 test("omits a pending file removed before it finishes reading", async () => {
-  const pending = Promise.withResolvers<PdfResult>()
-  vi.mocked(readForm).mockReturnValueOnce(pending.promise)
+  let resolvePending!: (result: PdfResult) => void
+  const pending = new Promise<PdfResult>((resolve) => {
+    resolvePending = resolve
+  })
+  vi.mocked(readForm).mockReturnValueOnce(pending)
   const { container } = render(<PdfFormsToExcel lang="en" messages={m} />)
   const input = container.querySelector<HTMLInputElement>("input[type=file]")!
   fireEvent.change(input, { target: { files: [file("remove.pdf")] } })
   fireEvent.click(button("Remove remove.pdf"))
-  pending.resolve({ state: "ready", fields: new Map([["ID", "001"]]) })
-  await waitFor(() => expect(button(m.choose)).toBeTruthy())
+  await act(async () => {
+    resolvePending({ state: "ready", fields: new Map([["ID", "001"]]) })
+    await pending
+  })
+  expect(button(m.choose)).toBeTruthy()
   expect(screen.queryByText("001")).toBeNull()
 })

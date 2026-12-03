@@ -27,6 +27,9 @@ export default function PdfFormsToExcel({
   const filesLabel = m.files.replace("{count}", format.format(entries.length))
   const rows: WorkbookRow[] = entries.filter((entry) => entry.state === "ready")
   const columns = formColumns(rows, m.source)
+  const dimensions = m.dimensions
+    .replace("{rows}", format.format(rows.length))
+    .replace("{fields}", format.format(columns.fields.length))
   const reading = entries.some(({ state }) => state === "read")
   const tooLarge = !fitsExcel(rows, columns)
 
@@ -123,11 +126,7 @@ export default function PdfFormsToExcel({
               ))}
             </ul>
             <p className="sr-only" role="status">
-              {reading
-                ? m.read
-                : m.dimensions
-                    .replace("{rows}", format.format(rows.length))
-                    .replace("{fields}", format.format(columns.fields.length))}
+              {reading ? m.read : dimensions}
             </p>
           </ToolPanelCardContent>
         </ToolPanelCard>
@@ -138,11 +137,7 @@ export default function PdfFormsToExcel({
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="min-w-0">
                 <h2 className="text-lg font-semibold">{m.preview}</h2>
-                <p className="text-sm text-muted-foreground">
-                  {m.dimensions
-                    .replace("{rows}", format.format(rows.length))
-                    .replace("{fields}", format.format(columns.fields.length))}
-                </p>
+                <p className="text-sm text-muted-foreground">{dimensions}</p>
               </div>
               <Button
                 type="button"
