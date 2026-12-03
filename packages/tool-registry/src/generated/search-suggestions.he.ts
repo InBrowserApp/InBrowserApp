@@ -3183,6 +3183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sbom-diff",
   },
   {
+    category: "developer",
+    name: "דוח רישיונות SBOM",
+    slug: "sbom-license-report",
+  },
+  {
     category: "image",
     name: "הרכבת איורים מדעיים",
     slug: "scientific-figure-panel-maker",
@@ -4096,6 +4101,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "יוצר ZIP",
     slug: "zip-creator",
+  },
+  {
+    category: "developer",
+    name: "שחזור קבצים מ־ZIP פגום",
+    slug: "zip-file-recovery",
   },
   {
     category: "document",

@@ -1,0 +1,17 @@
+{
+  "chooseFile": "ZIP dosyası seç",
+  "changeFile": "Başka ZIP dosyası seç",
+  "dropHint": "veya bozuk arşivi buraya bırakın",
+  "scanning": "ZIP içindeki dosyalar denetleniyor…",
+  "cancel": "İptal et",
+  "openError": "ZIP dosyası okunamadı. Arşivi tekrar seçin veya başka bir kopyasını açın.",
+  "recovered": "Kurtarılan dosyalar",
+  "count": "Kurtarılan dosya sayısı: {count}",
+  "none": "Hiçbir dosya eksiksiz kurtarılamadı.",
+  "partial": "ZIP arşivi yarıda kesilmiş veya arşivin içindekiler listesi okunamadı. Bulunan eksiksiz dosyaları indirebilirsiniz.",
+  "skipped": "Kurtarılamayan dosyalar",
+  "download": "İndir",
+  "downloadAll": "Kurtarılan dosyaları ZIP olarak indir",
+  "packing": "Kurtarılan dosyalardan ZIP oluşturuluyor…",
+  "packError": "Yeni ZIP oluşturulamadı. Kurtarılan dosyaları tek tek indirebilirsiniz."
+}

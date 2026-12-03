@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Pilih file ZIP",
+  "changeFile": "Pilih ZIP lain",
+  "dropHint": "atau seret arsip yang rusak ke sini",
+  "scanning": "Memeriksa file di dalam ZIP…",
+  "cancel": "Batal",
+  "openError": "ZIP ini tidak dapat dibaca. Coba pilih kembali arsip tersebut atau buka salinan lain.",
+  "recovered": "File yang dipulihkan",
+  "count": "Berhasil memulihkan {count} file",
+  "none": "Tidak ada file utuh yang bisa dipulihkan.",
+  "partial": "ZIP tidak lengkap atau direktori pusatnya tidak dapat dibaca. Anda bisa mengunduh file utuh yang ditemukan.",
+  "skipped": "File yang tidak bisa dipulihkan",
+  "download": "Unduh",
+  "downloadAll": "Unduh hasil pemulihan (ZIP)",
+  "packing": "Menyiapkan ZIP hasil pemulihan…",
+  "packError": "ZIP baru tidak dapat dibuat. Anda masih bisa mengunduh file yang dipulihkan satu per satu."
+}

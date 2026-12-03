@@ -1,0 +1,4 @@
+{
+  "name": "SBOM ライセンスレポート",
+  "description": "CycloneDX JSON または XML と SPDX 2.x JSON からライセンス一覧を抽出します。ブラウザーでコンポーネントをライセンス別にまとめ、宣言の欠落を探して CSV を出力できます。"
+}

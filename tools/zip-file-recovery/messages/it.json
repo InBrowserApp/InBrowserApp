@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Scegli un file ZIP",
+  "changeFile": "Scegli un altro ZIP",
+  "dropHint": "oppure trascina qui l’archivio danneggiato",
+  "scanning": "Controllo dei file nello ZIP…",
+  "cancel": "Annulla",
+  "openError": "Impossibile leggere questo ZIP. Prova a selezionarlo di nuovo o ad aprirne un’altra copia.",
+  "recovered": "File recuperati",
+  "count": "Totale dei file recuperati ({count})",
+  "none": "Non è stato possibile recuperare alcun file completo.",
+  "partial": "Lo ZIP è incompleto o la sua directory centrale è illeggibile. Puoi scaricare i file completi che sono stati trovati.",
+  "skipped": "File non recuperati",
+  "download": "Scarica",
+  "downloadAll": "Scarica i file recuperati in ZIP",
+  "packing": "Preparazione dello ZIP con i file recuperati…",
+  "packError": "Impossibile creare un nuovo ZIP. Puoi comunque scaricare singolarmente i file recuperati."
+}

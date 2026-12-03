@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Choose a ZIP file",
+  "changeFile": "Choose another ZIP",
+  "dropHint": "or drop the damaged archive here",
+  "scanning": "Checking files in the ZIP…",
+  "cancel": "Cancel",
+  "openError": "Could not read this ZIP. Try selecting the archive again or opening another copy.",
+  "recovered": "Recovered files",
+  "count": "Files recovered: {count}",
+  "none": "No complete files could be recovered.",
+  "partial": "The ZIP ended early or its directory could not be read. You can download the complete files found.",
+  "skipped": "Files that could not be recovered",
+  "download": "Download",
+  "downloadAll": "Download recovered ZIP",
+  "packing": "Preparing the recovered ZIP…",
+  "packError": "Could not create a new ZIP. You can still download the recovered files individually."
+}

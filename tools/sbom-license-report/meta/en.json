@@ -1,0 +1,4 @@
+{
+  "name": "SBOM License Report",
+  "description": "Extract a license inventory from CycloneDX JSON or XML and SPDX 2.x JSON. Group components by license, find missing declarations, and export a CSV in your browser."
+}

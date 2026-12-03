@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Choisir un fichier ZIP",
+  "changeFile": "Choisir un autre ZIP",
+  "dropHint": "ou déposez l’archive endommagée ici",
+  "scanning": "Vérification des fichiers dans le ZIP…",
+  "cancel": "Annuler",
+  "openError": "Impossible de lire ce ZIP. Sélectionnez de nouveau l’archive ou ouvrez-en une autre copie.",
+  "recovered": "Fichiers récupérés",
+  "count": "Fichiers récupérés : {count}",
+  "none": "Aucun fichier complet n’a pu être récupéré.",
+  "partial": "Le ZIP est incomplet ou son répertoire interne est illisible. Vous pouvez télécharger les fichiers complets retrouvés.",
+  "skipped": "Fichiers non récupérés",
+  "download": "Télécharger",
+  "downloadAll": "Télécharger les fichiers récupérés en ZIP",
+  "packing": "Préparation du nouveau ZIP…",
+  "packError": "Impossible de créer un nouveau ZIP. Vous pouvez toujours télécharger les fichiers récupérés séparément."
+}

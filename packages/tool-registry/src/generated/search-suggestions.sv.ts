@@ -3183,6 +3183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sbom-diff",
   },
   {
+    category: "developer",
+    name: "SBOM-licensrapport",
+    slug: "sbom-license-report",
+  },
+  {
     category: "image",
     name: "Skapa vetenskapliga figurpaneler",
     slug: "scientific-figure-panel-maker",
@@ -4096,6 +4101,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "ZIP-skapare",
     slug: "zip-creator",
+  },
+  {
+    category: "developer",
+    name: "Återställ filer från ZIP",
+    slug: "zip-file-recovery",
   },
   {
     category: "document",

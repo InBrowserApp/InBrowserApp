@@ -1,0 +1,17 @@
+{
+  "chooseFile": "Wybierz plik ZIP",
+  "changeFile": "Wybierz inny plik ZIP",
+  "dropHint": "lub upuść tu uszkodzone archiwum",
+  "scanning": "Sprawdzanie plików w archiwum ZIP…",
+  "cancel": "Anuluj",
+  "openError": "Nie udało się odczytać tego archiwum ZIP. Wybierz je ponownie lub otwórz inną kopię.",
+  "recovered": "Odzyskane pliki",
+  "count": "Liczba odzyskanych plików to {count}.",
+  "none": "Nie udało się odzyskać żadnego pliku w całości.",
+  "partial": "Archiwum ZIP jest niepełne lub nie udało się odczytać jego katalogu zawartości. Możesz pobrać znalezione kompletne pliki.",
+  "skipped": "Pliki, których nie udało się odzyskać",
+  "download": "Pobierz",
+  "downloadAll": "Pobierz odzyskane pliki jako ZIP",
+  "packing": "Pakowanie odzyskanych plików do ZIP…",
+  "packError": "Nie udało się utworzyć nowego archiwum ZIP. Nadal możesz pobrać odzyskane pliki osobno."
+}

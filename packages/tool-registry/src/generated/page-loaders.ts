@@ -792,6 +792,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "sales-tax-calculator": () => import("@tool/sales-tax-calculator/page"),
   "saml-response-viewer": () => import("@tool/saml-response-viewer/page"),
   "sbom-diff": () => import("@tool/sbom-diff/page"),
+  "sbom-license-report": () => import("@tool/sbom-license-report/page"),
   "scientific-figure-panel-maker": () =>
     import("@tool/scientific-figure-panel-maker/page"),
   "screen-recorder": () => import("@tool/screen-recorder/page"),
@@ -1024,5 +1025,6 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "yaml-to-json-converter": () => import("@tool/yaml-to-json-converter/page"),
   "yaml-to-toml-converter": () => import("@tool/yaml-to-toml-converter/page"),
   "zip-creator": () => import("@tool/zip-creator/page"),
+  "zip-file-recovery": () => import("@tool/zip-file-recovery/page"),
   "zpl-viewer": () => import("@tool/zpl-viewer/page"),
 }

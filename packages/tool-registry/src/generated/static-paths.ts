@@ -58514,6 +58514,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sbom-license-report",
+    language: "ar",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "de",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "en",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "es",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "fr",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "he",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "hi",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "id",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "it",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "ja",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "ko",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "ms",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "nl",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "no",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "pl",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "pt",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "ru",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "sv",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "th",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "tr",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "vi",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "zh-CN",
+  },
+  {
+    slug: "sbom-license-report",
+    language: "zh-TW",
+  },
+  {
     slug: "scientific-figure-panel-maker",
     language: "ar",
   },
@@ -75347,6 +75439,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "zip-creator",
+    language: "zh-TW",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "ar",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "de",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "en",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "es",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "fr",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "he",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "hi",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "id",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "it",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "ja",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "ko",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "ms",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "nl",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "no",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "pl",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "pt",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "ru",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "sv",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "th",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "tr",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "vi",
+  },
+  {
+    slug: "zip-file-recovery",
+    language: "zh-CN",
+  },
+  {
+    slug: "zip-file-recovery",
     language: "zh-TW",
   },
   {
