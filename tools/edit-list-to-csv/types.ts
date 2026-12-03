@@ -1,4 +1,4 @@
-export type ClipRow = {
+type ClipRow = {
   sequence: string
   clip: string
   reel?: string
@@ -18,7 +18,7 @@ export type ClipRow = {
   exact?: readonly [string, string, string, string, string]
 }
 
-export type SkippedEntry = {
+type SkippedEntry = {
   label: string | number
   issue: "invalidTiming" | "unsupported" | "missingAsset"
 }
