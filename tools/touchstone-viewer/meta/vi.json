@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem tham số S Touchstone",
+  "description": "Mở tệp Touchstone S1P và S2P, vẽ đồ thị biên độ tham số S theo tần số và hệ số phản xạ trên giản đồ Smith. Tải đồ thị PNG để chèn vào báo cáo."
+}

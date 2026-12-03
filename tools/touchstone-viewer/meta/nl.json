@@ -1,0 +1,4 @@
+{
+  "name": "Touchstone-viewer voor S-parameters",
+  "description": "Open Touchstone-bestanden in S1P- of S2P-formaat, bekijk S-parametermagnitudes per frequentie en reflectie in een Smith-diagram en download PNG-grafieken voor rapporten."
+}

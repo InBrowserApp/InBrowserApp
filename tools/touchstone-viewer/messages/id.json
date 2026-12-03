@@ -1,0 +1,31 @@
+{
+  "open": "Buka file Touchstone",
+  "drop": "Lepaskan file .s1p atau .s2p di sini",
+  "formats": "Touchstone (.s1p, .s2p, .ts)",
+  "example": "Coba contoh",
+  "clear": "Kosongkan",
+  "loading": "Membaca hasil pengukuran…",
+  "readError": "File tidak dapat dibaca.",
+  "invalid": "File ini berisi data Touchstone yang tidak valid atau tidak lengkap.",
+  "unsupported": "Buka file Touchstone dengan data parameter S untuk satu atau dua port single-ended.",
+  "atLine": "Baris {number}",
+  "magnitude": "Magnitudo",
+  "magnitudeDb": "Magnitudo (dB)",
+  "smith": "Diagram Smith",
+  "frequency": "Frekuensi",
+  "frequencyAxis": "Frekuensi ({unit})",
+  "traces": "Kurva",
+  "marker": "Penanda frekuensi",
+  "reference": "Impedansi referensi",
+  "download": "Unduh PNG",
+  "downloadError": "Grafik tidak dapat disimpan. Coba unduh lagi.",
+  "zeroMagnitude": "−∞",
+  "guide": {
+    "openTitle": "Cara membuka file S1P atau S2P",
+    "open": "Buka atau seret ke sini file Touchstone yang diekspor dari penganalisis jaringan vektor (VNA) atau simulator RF. S1P memuat pengukuran satu port, misalnya refleksi antena. S2P memuat pengukuran dua port, termasuk transmisi maju melalui filter atau penguat. Penampil ini membaca data parameter S dalam format real/imajiner (RI), magnitudo/sudut (MA), atau desibel/sudut (DB). File diproses di browser Anda.",
+    "readTitle": "Membaca grafik magnitudo dan diagram Smith",
+    "read": "Gunakan grafik magnitudo untuk melihat perubahan setiap parameter S terhadap frekuensi. S11 dan S22 menunjukkan refleksi pada masing-masing port, sedangkan S21 dan S12 menunjukkan transmisi maju dan balik. Magnitudo ditampilkan sebagai 20 log₁₀|S| dalam desibel. Beralihlah ke diagram Smith untuk melihat perubahan koefisien refleksi kompleks terhadap frekuensi. Titik tengah diagram menunjukkan kondisi saat impedansi cocok dengan impedansi referensi yang tercatat dalam file.",
+    "saveTitle": "Mengekspor grafik Touchstone untuk laporan",
+    "save": "Pilih jenis grafik dan kurva yang ingin disertakan. Geser penanda frekuensi untuk memeriksa titik pengukuran. Unduh grafik pilihan beserta legendanya sebagai PNG untuk laporan lab, peninjauan desain, atau perbandingan dengan pengukuran lain."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "open": "Ouvrir un fichier Touchstone",
+  "drop": "Déposez un fichier .s1p ou .s2p ici",
+  "formats": "Touchstone (.s1p, .s2p, .ts)",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "loading": "Lecture de la mesure…",
+  "readError": "Impossible de lire le fichier.",
+  "invalid": "Les données Touchstone de ce fichier sont invalides ou incomplètes.",
+  "unsupported": "Ouvrez un fichier Touchstone contenant des paramètres S mesurés en mode asymétrique sur un ou deux ports.",
+  "atLine": "Ligne {number}",
+  "magnitude": "Module",
+  "magnitudeDb": "Module (dB)",
+  "smith": "Diagramme de Smith",
+  "frequency": "Fréquence",
+  "frequencyAxis": "Fréquence ({unit})",
+  "traces": "Courbes",
+  "marker": "Marqueur de fréquence",
+  "reference": "Impédance de référence",
+  "download": "Télécharger en PNG",
+  "downloadError": "Impossible d’enregistrer le graphique. Relancez le téléchargement.",
+  "zeroMagnitude": "−∞",
+  "guide": {
+    "openTitle": "Comment ouvrir un fichier S1P ou S2P ?",
+    "open": "Ouvrez ou déposez un fichier Touchstone exporté par un analyseur de réseau vectoriel (VNA) ou un simulateur RF. Le format S1P contient des mesures sur un seul port, par exemple la réflexion d’une antenne. Le format S2P contient des mesures sur deux ports, comme la transmission directe à travers un filtre ou un amplificateur. La visionneuse lit les paramètres S sous forme de parties réelle et imaginaire (RI), de module et d’angle de phase (MA), ou de décibels et d’angle de phase (DB). Le fichier est traité dans votre navigateur.",
+    "readTitle": "Lire la courbe de module et le diagramme de Smith",
+    "read": "La courbe de module montre comment chaque paramètre S évolue avec la fréquence. S11 et S22 indiquent la réflexion à chaque port, tandis que S21 et S12 indiquent respectivement la transmission directe et inverse. Le module est affiché en décibels selon 20 log₁₀|S|. Le diagramme de Smith montre l’évolution du coefficient de réflexion complexe en fonction de la fréquence. Son centre correspond à une adaptation à l’impédance de référence indiquée dans le fichier.",
+    "saveTitle": "Exporter un graphique Touchstone pour un rapport",
+    "save": "Choisissez un graphique et les courbes à inclure. Déplacez le marqueur de fréquence pour examiner un point de mesure. Téléchargez le graphique et sa légende en PNG pour un rapport de laboratoire, une revue de conception ou une comparaison avec une autre mesure."
+  }
+}

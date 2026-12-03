@@ -1,0 +1,31 @@
+{
+  "open": "Touchstone-Datei öffnen",
+  "drop": ".s1p- oder .s2p-Datei hier ablegen",
+  "formats": "Touchstone (.s1p, .s2p, .ts)",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "loading": "Messdaten werden gelesen…",
+  "readError": "Die Datei konnte nicht gelesen werden.",
+  "invalid": "Diese Datei enthält ungültige oder unvollständige Touchstone-Daten.",
+  "unsupported": "Öffne eine Touchstone-Datei mit S-Parametern für einen oder zwei unsymmetrische Ports.",
+  "atLine": "Zeile {number}",
+  "magnitude": "Betrag",
+  "magnitudeDb": "Betrag (dB)",
+  "smith": "Smith-Diagramm",
+  "frequency": "Frequenz",
+  "frequencyAxis": "Frequenz ({unit})",
+  "traces": "Kurven",
+  "marker": "Frequenzmarker",
+  "reference": "Bezugsimpedanz",
+  "download": "PNG herunterladen",
+  "downloadError": "Das Diagramm konnte nicht gespeichert werden. Versuche den Download erneut.",
+  "zeroMagnitude": "−∞",
+  "guide": {
+    "openTitle": "Eine S1P- oder S2P-Datei öffnen",
+    "open": "Öffne eine Touchstone-Datei aus einem Vektornetzwerkanalysator (VNA) oder einer HF-Simulation oder ziehe sie in den Browser. S1P enthält Messdaten für einen Port, etwa zur Reflexion an einer Antenne. S2P enthält Messdaten für zwei Ports, etwa zur Vorwärtstransmission durch ein Filter oder einen Verstärker. Der Betrachter liest S-Parameter als Real- und Imaginärteil (RI), Betrag und Winkel (MA) oder Dezibel und Winkel (DB). Die Datei wird in deinem Browser verarbeitet.",
+    "readTitle": "Betragsdiagramm und Smith-Diagramm lesen",
+    "read": "Im Betragsdiagramm siehst du, wie sich die S-Parameter mit der Frequenz ändern. S11 und S22 zeigen die Reflexion am jeweiligen Port, S21 und S12 die Vorwärts- und Rückwärtstransmission. Der Betrag wird als 20 log₁₀|S| in Dezibel angegeben. Im Smith-Diagramm siehst du, wie sich der komplexe Reflexionskoeffizient mit der Frequenz ändert. Der Mittelpunkt entspricht der Anpassung an die in der Datei angegebene Bezugsimpedanz.",
+    "saveTitle": "Ein Touchstone-Diagramm für einen Bericht exportieren",
+    "save": "Wähle das Diagramm und die gewünschten Kurven aus. Verschiebe den Frequenzmarker, um einen Messpunkt abzulesen. Lade das ausgewählte Diagramm mit Legende als PNG für einen Laborbericht, eine Entwurfsprüfung oder den Vergleich mit einer anderen Messung herunter."
+  }
+}

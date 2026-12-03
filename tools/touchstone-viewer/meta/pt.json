@@ -1,0 +1,4 @@
+{
+  "name": "Visualizador de parâmetros S Touchstone",
+  "description": "Abra arquivos Touchstone S1P e S2P, trace o módulo dos parâmetros S em função da frequência e veja a reflexão na carta de Smith. Baixe os gráficos em PNG para relatórios."
+}

@@ -1,0 +1,31 @@
+{
+  "open": "Touchstone-bestand openen",
+  "drop": "Sleep een .s1p- of .s2p-bestand hierheen",
+  "formats": "Touchstone (.s1p, .s2p, .ts)",
+  "example": "Probeer een voorbeeld",
+  "clear": "Wissen",
+  "loading": "Meting wordt ingelezen…",
+  "readError": "Het bestand kon niet worden gelezen.",
+  "invalid": "Dit bestand bevat ongeldige of onvolledige Touchstone-gegevens.",
+  "unsupported": "Open een Touchstone-bestand met single-ended S-parameters voor één of twee poorten.",
+  "atLine": "Regel {number}",
+  "magnitude": "Magnitude",
+  "magnitudeDb": "Magnitude (dB)",
+  "smith": "Smith-diagram",
+  "frequency": "Frequentie",
+  "frequencyAxis": "Frequentie ({unit})",
+  "traces": "Curven",
+  "marker": "Frequentiemarkering",
+  "reference": "Referentie-impedantie",
+  "download": "PNG downloaden",
+  "downloadError": "De grafiek kon niet worden opgeslagen. Probeer opnieuw te downloaden.",
+  "zeroMagnitude": "−∞",
+  "guide": {
+    "openTitle": "Een S1P- of S2P-bestand openen",
+    "open": "Open of sleep een Touchstone-bestand dat door een vectornetwerkanalysator (VNA) of een RF-simulator is geëxporteerd. Een S1P-bestand bevat metingen aan één poort, bijvoorbeeld antennereflectie. Een S2P-bestand bevat metingen aan twee poorten, waaronder voorwaartse transmissie door een filter of versterker. De viewer leest S-parameters als reëel/imaginair (RI), magnitude/hoek (MA) of decibel/hoek (DB). Je browser verwerkt het bestand.",
+    "readTitle": "De magnitudegrafiek en het Smith-diagram aflezen",
+    "read": "Gebruik de magnitudegrafiek om te zien hoe elke S-parameter verandert met de frequentie. S11 en S22 geven de reflectie aan de afzonderlijke poorten weer. S21 en S12 geven de voorwaartse en achterwaartse transmissie weer. De magnitude wordt weergegeven als 20 log₁₀|S| in decibel. Schakel over naar het Smith-diagram om te zien hoe de complexe reflectiecoëfficiënt verschuift met de frequentie. Het midden van het diagram geeft een perfecte aanpassing aan de referentie-impedantie in het bestand aan.",
+    "saveTitle": "Een Touchstone-grafiek exporteren voor een rapport",
+    "save": "Kies een grafiek en de curven die je wilt opnemen. Verschuif de frequentiemarkering om een meetpunt te bekijken. Download de gekozen grafiek met legenda als PNG voor een labrapport, een ontwerpbeoordeling of een vergelijking met een andere meting."
+  }
+}

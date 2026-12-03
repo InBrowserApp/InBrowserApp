@@ -1,0 +1,4 @@
+{
+  "name": "Touchstone-S-Parameter-Betrachter",
+  "description": "Öffne Touchstone-Dateien im S1P- oder S2P-Format. Zeige den Betrag der S-Parameter über der Frequenz und die Reflexion im Smith-Diagramm an. Lade die Diagramme als PNG für Berichte herunter."
+}

@@ -1,0 +1,31 @@
+{
+  "open": "Apri file Touchstone",
+  "drop": "Trascina qui un file .s1p o .s2p",
+  "formats": "Touchstone (.s1p, .s2p, .ts)",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "loading": "Lettura della misura…",
+  "readError": "Impossibile leggere il file.",
+  "invalid": "Questo file contiene dati Touchstone non validi o incompleti.",
+  "unsupported": "Apri un file Touchstone con parametri S di una o due porte single-ended.",
+  "atLine": "Riga {number}",
+  "magnitude": "Modulo",
+  "magnitudeDb": "Modulo (dB)",
+  "smith": "Carta di Smith",
+  "frequency": "Frequenza",
+  "frequencyAxis": "Frequenza ({unit})",
+  "traces": "Tracce",
+  "marker": "Marcatore di frequenza",
+  "reference": "Impedenza di riferimento",
+  "download": "Scarica PNG",
+  "downloadError": "Impossibile salvare il grafico. Riprova a scaricarlo.",
+  "zeroMagnitude": "−∞",
+  "guide": {
+    "openTitle": "Come aprire un file S1P o S2P",
+    "open": "Apri o trascina un file Touchstone esportato da un analizzatore di reti vettoriale (VNA) o da un simulatore RF. Un file S1P contiene misure a una porta, come la riflessione di un’antenna. Un file S2P contiene misure a due porte, come la trasmissione diretta attraverso un filtro o un amplificatore. Il visualizzatore legge parametri S in formato parte reale e immaginaria (RI), modulo e fase (MA) o decibel e fase (DB). Il file viene elaborato nel browser.",
+    "readTitle": "Come leggere il grafico del modulo e la carta di Smith",
+    "read": "Usa il grafico del modulo per vedere come varia ciascun parametro S con la frequenza. S11 e S22 mostrano la riflessione alle rispettive porte, mentre S21 e S12 mostrano la trasmissione diretta e inversa. Il modulo è espresso come 20 log₁₀|S| in decibel. Passa alla carta di Smith per vedere come varia il coefficiente di riflessione complesso con la frequenza. Il centro della carta corrisponde all’adattamento all’impedenza di riferimento indicata nel file.",
+    "saveTitle": "Come esportare un grafico Touchstone per un report",
+    "save": "Scegli il grafico e le tracce da includere. Sposta il marcatore di frequenza per esaminare un punto di misura. Scarica il grafico selezionato con la relativa legenda in formato PNG per una relazione di laboratorio, una revisione di progetto o un confronto con un’altra misura."
+  }
+}

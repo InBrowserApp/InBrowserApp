@@ -1,0 +1,4 @@
+{
+  "name": "Przeglądarka parametrów S Touchstone",
+  "description": "Otwieraj pliki Touchstone S1P i S2P. Wykreśl moduły parametrów S w funkcji częstotliwości i współczynniki odbicia na wykresie Smitha. Pobieraj wykresy PNG do raportów."
+}

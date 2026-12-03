@@ -1,0 +1,4 @@
+{
+  "name": "Penampil Parameter S Touchstone",
+  "description": "Buka file Touchstone S1P dan S2P, lihat grafik magnitudo parameter S terhadap frekuensi dan refleksi pada diagram Smith, lalu unduh grafik dalam format PNG untuk laporan."
+}

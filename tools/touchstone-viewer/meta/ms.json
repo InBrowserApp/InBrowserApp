@@ -1,0 +1,4 @@
+{
+  "name": "Pemapar Parameter S Touchstone",
+  "description": "Buka fail Touchstone S1P dan S2P, plot magnitud parameter S mengikut frekuensi serta pantulan pada carta Smith, dan muat turun plot PNG untuk laporan."
+}

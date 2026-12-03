@@ -1,0 +1,31 @@
+{
+  "open": "Öppna Touchstone-fil",
+  "drop": "Släpp en .s1p- eller .s2p-fil här",
+  "formats": "Touchstone (.s1p, .s2p, .ts)",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "loading": "Läser in mätdata …",
+  "readError": "Filen kunde inte läsas.",
+  "invalid": "Filen innehåller ogiltiga eller ofullständiga Touchstone-data.",
+  "unsupported": "Öppna en Touchstone-fil med S-parametrar för en eller två obalanserade portar.",
+  "atLine": "Rad {number}",
+  "magnitude": "Amplitud",
+  "magnitudeDb": "Amplitud (dB)",
+  "smith": "Smithdiagram",
+  "frequency": "Frekvens",
+  "frequencyAxis": "Frekvens ({unit})",
+  "traces": "Kurvor",
+  "marker": "Frekvensmarkör",
+  "reference": "Referensimpedans",
+  "download": "Ladda ned PNG",
+  "downloadError": "Diagrammet kunde inte sparas. Försök ladda ned det igen.",
+  "zeroMagnitude": "−∞",
+  "guide": {
+    "openTitle": "Så öppnar du en S1P- eller S2P-fil",
+    "open": "Öppna eller släpp en Touchstone-fil som exporterats från en vektornätverksanalysator (VNA) eller en RF-simulator. S1P innehåller mätningar för en port, som reflektionen från en antenn. S2P innehåller mätningar för två portar, till exempel transmission i framriktningen genom ett filter eller en förstärkare. Visaren läser S-parametrar som real- och imaginärdel (RI), amplitud och fasvinkel (MA) eller amplitud i decibel och fasvinkel (DB). Filen bearbetas i webbläsaren.",
+    "readTitle": "Läs av amplitudkurvorna och Smithdiagrammet",
+    "read": "Amplitudkurvorna visar hur varje S-parameter varierar med frekvensen. S11 och S22 visar reflektionen vid respektive port, medan S21 och S12 visar transmissionen i framriktningen respektive i motsatt riktning. Amplituden visas i decibel enligt 20 log₁₀|S|. Växla till Smithdiagrammet för att se hur den komplexa reflektionskoefficienten ändras med frekvensen. Diagrammets mittpunkt motsvarar anpassning till den referensimpedans som anges i filen.",
+    "saveTitle": "Exportera ett Touchstone-diagram till en rapport",
+    "save": "Välj ett diagram och vilka kurvor som ska ingå. Flytta frekvensmarkören för att granska en mätpunkt. Ladda ned diagrammet med teckenförklaring som PNG till en labbrapport, en konstruktionsgranskning eller en jämförelse med en annan mätning."
+  }
+}

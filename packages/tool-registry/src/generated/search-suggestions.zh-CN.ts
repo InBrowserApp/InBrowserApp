@@ -3638,6 +3638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torrent-file-viewer",
   },
   {
+    category: "developer",
+    name: "Touchstone S 参数查看器",
+    slug: "touchstone-viewer",
+  },
+  {
     category: "games",
     name: "比赛对阵表与赛程生成器",
     slug: "tournament-bracket-scheduler",

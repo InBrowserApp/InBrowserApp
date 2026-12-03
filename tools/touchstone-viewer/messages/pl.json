@@ -1,0 +1,31 @@
+{
+  "open": "Otwórz plik Touchstone",
+  "drop": "Upuść tutaj plik .s1p lub .s2p",
+  "formats": "Touchstone (.s1p, .s2p, .ts)",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "loading": "Odczytywanie pomiaru…",
+  "readError": "Nie udało się odczytać pliku.",
+  "invalid": "Plik zawiera nieprawidłowe lub niekompletne dane Touchstone.",
+  "unsupported": "Otwórz plik Touchstone z parametrami S dla jednego lub dwóch portów niesymetrycznych.",
+  "atLine": "Wiersz {number}",
+  "magnitude": "Moduł",
+  "magnitudeDb": "Moduł (dB)",
+  "smith": "Wykres Smitha",
+  "frequency": "Częstotliwość",
+  "frequencyAxis": "Częstotliwość ({unit})",
+  "traces": "Przebiegi",
+  "marker": "Znacznik częstotliwości",
+  "reference": "Impedancja odniesienia",
+  "download": "Pobierz PNG",
+  "downloadError": "Nie udało się zapisać wykresu. Spróbuj pobrać go ponownie.",
+  "zeroMagnitude": "−∞",
+  "guide": {
+    "openTitle": "Jak otworzyć plik S1P lub S2P?",
+    "open": "Otwórz lub przeciągnij plik Touchstone wyeksportowany z wektorowego analizatora sieci (VNA) lub symulatora RF. Plik S1P zawiera pomiary jednego portu, na przykład odbicia sygnału od anteny. Plik S2P zawiera pomiary dwóch portów, w tym transmisji sygnału od wejścia do wyjścia filtra lub wzmacniacza. Przeglądarka odczytuje parametry S zapisane jako część rzeczywista i urojona (RI), moduł i kąt fazowy (MA) albo moduł w decybelach i kąt fazowy (DB). Plik jest przetwarzany w przeglądarce.",
+    "readTitle": "Jak odczytać wykres modułu i wykres Smitha?",
+    "read": "Wykres modułu pokazuje, jak każdy parametr S zmienia się wraz z częstotliwością. S11 i S22 opisują odbicie na poszczególnych portach, a S21 i S12 transmisję odpowiednio w przód i wstecz. Moduł w decybelach oblicza się ze wzoru 20 log₁₀|S|. Przełącz się na wykres Smitha, aby zobaczyć, jak zespolony współczynnik odbicia zmienia się w zależności od częstotliwości. Środek wykresu odpowiada dopasowaniu do impedancji odniesienia zapisanej w pliku.",
+    "saveTitle": "Jak wyeksportować wykres Touchstone do raportu?",
+    "save": "Wybierz wykres i przebiegi, które chcesz na nim umieścić. Przesuń znacznik częstotliwości, aby sprawdzić wybrany punkt pomiarowy. Pobierz wykres wraz z legendą w formacie PNG do raportu laboratoryjnego, przeglądu projektu lub porównania z innym pomiarem."
+  }
+}

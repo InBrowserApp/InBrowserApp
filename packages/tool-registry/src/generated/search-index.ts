@@ -93490,6 +93490,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "touchstone-viewer",
+    category: "developer",
+    icon: "chart-spline",
+    tags: [
+      "touchstone",
+      "s1p",
+      "s2p",
+      "s parameter",
+      "smith chart",
+      "vna",
+      "rf",
+      "frequency response",
+    ],
+    locales: {
+      ar: {
+        name: "عارض معاملات التشتت لملفات Touchstone",
+        description:
+          "افتح ملفات ⁦Touchstone S1P⁩ و⁦S2P⁩ لعرض مقدار معاملات التشتت (معاملات S) حسب التردد والانعكاس على مخطط سميث. نزّل المخططات بصيغة PNG لاستخدامها في التقارير.",
+      },
+      de: {
+        name: "Touchstone-S-Parameter-Betrachter",
+        description:
+          "Öffne Touchstone-Dateien im S1P- oder S2P-Format. Zeige den Betrag der S-Parameter über der Frequenz und die Reflexion im Smith-Diagramm an. Lade die Diagramme als PNG für Berichte herunter.",
+      },
+      en: {
+        name: "Touchstone S-Parameter Viewer",
+        description:
+          "Open Touchstone S1P and S2P files, plot S-parameter magnitude versus frequency and reflection on a Smith chart, and download PNG plots for reports.",
+      },
+      es: {
+        name: "Visor Touchstone de parámetros S",
+        description:
+          "Abre archivos Touchstone S1P y S2P, representa la magnitud de los parámetros S en función de la frecuencia y la reflexión en una carta de Smith. Descarga las gráficas en PNG para tus informes.",
+      },
+      fr: {
+        name: "Visionneuse de paramètres S Touchstone",
+        description:
+          "Ouvrez des fichiers Touchstone S1P et S2P. Tracez le module des paramètres S en fonction de la fréquence et affichez les coefficients de réflexion sur un diagramme de Smith. Téléchargez les graphiques en PNG pour vos rapports.",
+      },
+      he: {
+        name: "מציג פרמטרי S לקובצי Touchstone",
+        description:
+          "פתיחת קובצי ⁦Touchstone S1P⁩ ו־S2P, הצגת גודל פרמטרי S כתלות בתדר והחזרות בתרשים סמית, והורדת התרשימים בפורמט PNG לדוחות.",
+      },
+      hi: {
+        name: "Touchstone S-पैरामीटर व्यूअर",
+        description:
+          "Touchstone की S1P और S2P फ़ाइलें खोलें। फ़्रीक्वेंसी के साथ S-पैरामीटर का परिमाण और स्मिथ चार्ट पर रिफ़्लेक्शन देखें। रिपोर्ट के लिए चार्ट PNG में डाउनलोड करें।",
+      },
+      id: {
+        name: "Penampil Parameter S Touchstone",
+        description:
+          "Buka file Touchstone S1P dan S2P, lihat grafik magnitudo parameter S terhadap frekuensi dan refleksi pada diagram Smith, lalu unduh grafik dalam format PNG untuk laporan.",
+      },
+      it: {
+        name: "Visualizzatore di parametri S Touchstone",
+        description:
+          "Apri file Touchstone S1P e S2P. Visualizza il modulo dei parametri S in funzione della frequenza e la riflessione sulla carta di Smith. Scarica i grafici PNG per i tuoi report.",
+      },
+      ja: {
+        name: "Touchstone Sパラメータビューアー",
+        description:
+          "TouchstoneのS1P・S2Pファイルを開き、Sパラメータの振幅の周波数特性とスミスチャート上の反射を表示。レポート用にグラフをPNGでダウンロードできます。",
+      },
+      ko: {
+        name: "Touchstone S-파라미터 뷰어",
+        description:
+          "Touchstone S1P 및 S2P 파일을 열어 S-파라미터 크기의 주파수 특성과 스미스 차트의 반사를 확인하고 보고서용 PNG 그래프를 다운로드하세요.",
+      },
+      ms: {
+        name: "Pemapar Parameter S Touchstone",
+        description:
+          "Buka fail Touchstone S1P dan S2P, plot magnitud parameter S mengikut frekuensi serta pantulan pada carta Smith, dan muat turun plot PNG untuk laporan.",
+      },
+      nl: {
+        name: "Touchstone-viewer voor S-parameters",
+        description:
+          "Open Touchstone-bestanden in S1P- of S2P-formaat, bekijk S-parametermagnitudes per frequentie en reflectie in een Smith-diagram en download PNG-grafieken voor rapporten.",
+      },
+      no: {
+        name: "Viser for S-parametere i Touchstone-format",
+        description:
+          "Åpne Touchstone-filer i S1P- og S2P-format. Vis amplituden til S-parameterne som funksjon av frekvensen og refleksjonen i et Smith-diagram. Last ned diagrammene som PNG til rapporter.",
+      },
+      pl: {
+        name: "Przeglądarka parametrów S Touchstone",
+        description:
+          "Otwieraj pliki Touchstone S1P i S2P. Wykreśl moduły parametrów S w funkcji częstotliwości i współczynniki odbicia na wykresie Smitha. Pobieraj wykresy PNG do raportów.",
+      },
+      pt: {
+        name: "Visualizador de parâmetros S Touchstone",
+        description:
+          "Abra arquivos Touchstone S1P e S2P, trace o módulo dos parâmetros S em função da frequência e veja a reflexão na carta de Smith. Baixe os gráficos em PNG para relatórios.",
+      },
+      ru: {
+        name: "Просмотр S-параметров Touchstone",
+        description:
+          "Открывайте файлы Touchstone S1P и S2P, стройте графики модуля S-параметров по частоте и смотрите отражение на диаграмме Смита. Скачивайте графики в PNG для отчётов.",
+      },
+      sv: {
+        name: "Visare för S-parametrar i Touchstone-format",
+        description:
+          "Öppna Touchstone-filer i S1P- eller S2P-format. Visa S-parametrarnas amplitud som funktion av frekvensen och reflektionen i ett Smithdiagram. Ladda ned diagrammen som PNG till rapporter.",
+      },
+      th: {
+        name: "โปรแกรมดูพารามิเตอร์ S จากไฟล์ Touchstone",
+        description:
+          "เปิดไฟล์ Touchstone แบบ S1P และ S2P พล็อตขนาดของพารามิเตอร์ S เทียบกับความถี่ ดูการสะท้อนบนแผนภูมิสมิท และดาวน์โหลดกราฟ PNG สำหรับรายงาน",
+      },
+      tr: {
+        name: "Touchstone S Parametresi Görüntüleyici",
+        description:
+          "Touchstone S1P ve S2P dosyalarını açın. S parametrelerinin frekansa göre genliğini ve Smith diyagramında yansımayı inceleyin. Grafikleri raporlar için PNG olarak indirin.",
+      },
+      vi: {
+        name: "Trình xem tham số S Touchstone",
+        description:
+          "Mở tệp Touchstone S1P và S2P, vẽ đồ thị biên độ tham số S theo tần số và hệ số phản xạ trên giản đồ Smith. Tải đồ thị PNG để chèn vào báo cáo.",
+      },
+      "zh-CN": {
+        name: "Touchstone S 参数查看器",
+        description:
+          "打开 Touchstone S1P 和 S2P 文件，绘制 S 参数幅度随频率变化的曲线和史密斯圆图上的反射曲线，并下载 PNG 图表用于报告。",
+      },
+      "zh-TW": {
+        name: "Touchstone S 參數檢視器",
+        description:
+          "開啟 Touchstone S1P 和 S2P 檔案，繪製 S 參數振幅對頻率的曲線及史密斯圖上的反射曲線，並下載 PNG 圖表供報告使用。",
+      },
+    },
+  },
+  {
     slug: "tournament-bracket-scheduler",
     category: "games",
     icon: "list-tree",

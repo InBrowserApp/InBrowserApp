@@ -911,6 +911,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/topojson-geojson-converter/page"),
   "torrent-downloader": () => import("@tool/torrent-downloader/page"),
   "torrent-file-viewer": () => import("@tool/torrent-file-viewer/page"),
+  "touchstone-viewer": () => import("@tool/touchstone-viewer/page"),
   "tournament-bracket-scheduler": () =>
     import("@tool/tournament-bracket-scheduler/page"),
   "transparent-image-trimmer": () =>

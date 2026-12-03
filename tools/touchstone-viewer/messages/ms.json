@@ -1,0 +1,31 @@
+{
+  "open": "Buka fail Touchstone",
+  "drop": "Lepaskan fail .s1p atau .s2p di sini",
+  "formats": "Touchstone (.s1p, .s2p, .ts)",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "loading": "Sedang membaca hasil pengukuran…",
+  "readError": "Fail tidak dapat dibaca.",
+  "invalid": "Fail ini mengandungi data Touchstone yang tidak sah atau tidak lengkap.",
+  "unsupported": "Buka fail Touchstone dengan data parameter S untuk satu atau dua port jenis single-ended.",
+  "atLine": "Baris {number}",
+  "magnitude": "Magnitud",
+  "magnitudeDb": "Magnitud (dB)",
+  "smith": "Carta Smith",
+  "frequency": "Frekuensi",
+  "frequencyAxis": "Frekuensi ({unit})",
+  "traces": "Lengkung",
+  "marker": "Penanda frekuensi",
+  "reference": "Impedans rujukan",
+  "download": "Muat turun PNG",
+  "downloadError": "Carta tidak dapat disimpan. Cuba muat turun sekali lagi.",
+  "zeroMagnitude": "−∞",
+  "guide": {
+    "openTitle": "Cara membuka fail S1P atau S2P",
+    "open": "Buka atau seret ke sini fail Touchstone yang dieksport daripada penganalisis rangkaian vektor (VNA) atau simulator RF. S1P mengandungi pengukuran satu port seperti pantulan antena. S2P mengandungi pengukuran dua port, termasuk penghantaran ke hadapan melalui penapis atau penguat. Pemapar membaca data parameter S dalam format bahagian nyata/maya (RI), magnitud/sudut (MA), atau desibel/sudut (DB). Fail diproses dalam pelayar anda.",
+    "readTitle": "Cara membaca plot magnitud dan carta Smith",
+    "read": "Gunakan plot magnitud untuk melihat perubahan setiap parameter S mengikut frekuensi. S11 dan S22 menunjukkan pantulan pada setiap port, manakala S21 dan S12 menunjukkan penghantaran ke hadapan dan ke belakang. Magnitud dipaparkan sebagai 20 log₁₀|S| dalam desibel. Beralih kepada carta Smith untuk melihat perubahan pekali pantulan kompleks mengikut frekuensi. Titik tengah carta menunjukkan padanan dengan impedans rujukan yang direkodkan dalam fail.",
+    "saveTitle": "Mengeksport plot Touchstone untuk laporan",
+    "save": "Pilih plot dan lengkung yang ingin disertakan. Gerakkan penanda frekuensi untuk memeriksa sesuatu titik pengukuran. Muat turun plot yang dipilih berserta petunjuknya sebagai PNG untuk laporan makmal, semakan reka bentuk atau perbandingan dengan pengukuran lain."
+  }
+}

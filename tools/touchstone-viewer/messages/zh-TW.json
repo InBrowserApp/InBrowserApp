@@ -1,0 +1,31 @@
+{
+  "open": "開啟 Touchstone 檔案",
+  "drop": "將 .s1p 或 .s2p 檔案拖放至此",
+  "formats": "Touchstone（.s1p、.s2p、.ts）",
+  "example": "試用範例",
+  "clear": "清除",
+  "loading": "正在讀取量測資料…",
+  "readError": "無法讀取檔案。",
+  "invalid": "檔案包含無效或不完整的 Touchstone 資料。",
+  "unsupported": "請開啟包含 S 參數資料的單端單埠或雙埠 Touchstone 檔案。",
+  "atLine": "第 {number} 行",
+  "magnitude": "振幅",
+  "magnitudeDb": "振幅（dB）",
+  "smith": "史密斯圖",
+  "frequency": "頻率",
+  "frequencyAxis": "頻率（{unit}）",
+  "traces": "曲線",
+  "marker": "頻率標記",
+  "reference": "參考阻抗",
+  "download": "下載 PNG",
+  "downloadError": "無法儲存圖表，請重新下載。",
+  "zeroMagnitude": "−∞",
+  "guide": {
+    "openTitle": "如何開啟 S1P 或 S2P 檔案",
+    "open": "開啟或拖入由向量網路分析儀（VNA）或射頻模擬器匯出的 Touchstone 檔案。S1P 包含天線反射等單埠量測資料；S2P 包含雙埠量測資料，例如濾波器或放大器的正向傳輸。檢視器支援實部/虛部（RI）、振幅/角度（MA）及分貝/角度（DB）格式的 S 參數資料。檔案會在瀏覽器中處理。",
+    "readTitle": "解讀振幅曲線與史密斯圖",
+    "read": "振幅曲線顯示各 S 參數隨頻率的變化。S11 和 S22 表示各埠的反射，S21 和 S12 表示正向與反向傳輸。振幅以 20 log₁₀|S| 表示，單位為分貝。切換至史密斯圖可查看複數反射係數隨頻率的變化。圖表中心代表與檔案中記錄的參考阻抗匹配。",
+    "saveTitle": "匯出 Touchstone 圖表供報告使用",
+    "save": "選擇圖表及要顯示的曲線。移動頻率標記以查看量測點。將所選圖表及圖例下載為 PNG，供實驗報告、設計審查或與其他量測結果比較使用。"
+  }
+}

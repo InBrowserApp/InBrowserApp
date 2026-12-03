@@ -1,0 +1,31 @@
+{
+  "open": "Abrir arquivo Touchstone",
+  "drop": "Solte um arquivo .s1p ou .s2p aqui",
+  "formats": "Touchstone (.s1p, .s2p, .ts)",
+  "example": "Testar um exemplo",
+  "clear": "Limpar",
+  "loading": "Lendo a medição…",
+  "readError": "Não foi possível ler o arquivo.",
+  "invalid": "Este arquivo contém dados Touchstone inválidos ou incompletos.",
+  "unsupported": "Abra um arquivo Touchstone com parâmetros S de uma ou duas portas não balanceadas (single-ended).",
+  "atLine": "Linha {number}",
+  "magnitude": "Módulo",
+  "magnitudeDb": "Módulo (dB)",
+  "smith": "Carta de Smith",
+  "frequency": "Frequência",
+  "frequencyAxis": "Frequência ({unit})",
+  "traces": "Curvas",
+  "marker": "Marcador de frequência",
+  "reference": "Impedância de referência",
+  "download": "Baixar PNG",
+  "downloadError": "Não foi possível salvar o gráfico. Tente baixá-lo novamente.",
+  "zeroMagnitude": "−∞",
+  "guide": {
+    "openTitle": "Como abrir um arquivo S1P ou S2P",
+    "open": "Abra ou arraste um arquivo Touchstone exportado por um analisador vetorial de redes (VNA) ou um simulador de RF. S1P contém medições de uma porta, como a reflexão em uma antena. S2P contém medições de duas portas, como a transmissão direta por um filtro ou amplificador. O visualizador lê parâmetros S como parte real e imaginária (RI), módulo e ângulo (MA) ou decibéis e ângulo (DB). O arquivo é processado no navegador.",
+    "readTitle": "Como ler o gráfico de módulo e a carta de Smith",
+    "read": "Use o gráfico de módulo para observar como cada parâmetro S varia com a frequência. S11 e S22 mostram a reflexão em cada porta. S21 e S12 mostram as transmissões direta e reversa. O módulo é expresso como 20 log₁₀|S| em decibéis. Na carta de Smith, é possível acompanhar como o coeficiente de reflexão complexo varia com a frequência. O centro da carta corresponde ao casamento com a impedância de referência indicada no arquivo.",
+    "saveTitle": "Como exportar um gráfico Touchstone para um relatório",
+    "save": "Escolha o gráfico e as curvas que deseja incluir. Mova o marcador de frequência para examinar um ponto de medição. Baixe um PNG do gráfico selecionado com a legenda para incluir em um relatório de laboratório, em uma revisão de projeto ou em uma comparação com outra medição."
+  }
+}
