@@ -33,25 +33,36 @@ export async function recognizeTable(
     (worker) => worker.recognize(canvas, {}, { blocks: true, text: false })
   )
 
-  const words =
+  const lines =
     data.blocks?.flatMap(({ paragraphs }) =>
-      paragraphs.flatMap(({ lines }) =>
-        lines.flatMap(({ words }) =>
-          words.flatMap(({ text, bbox }) =>
-            text.trim()
-              ? [
-                  {
-                    text: text.trim(),
-                    left: bbox.x0,
-                    right: bbox.x1,
-                    top: bbox.y0,
-                    bottom: bbox.y1,
-                  },
-                ]
-              : []
-          )
-        )
-      )
+      paragraphs.flatMap(({ lines }) => lines)
     ) ?? []
-  return buildTable(words, grid)
+  const words = lines.flatMap(({ words }) =>
+    words.flatMap(({ text, bbox }) =>
+      text.trim()
+        ? [
+            {
+              text: text.trim(),
+              left: bbox.x0,
+              right: bbox.x1,
+              top: bbox.y0,
+              bottom: bbox.y1,
+            },
+          ]
+        : []
+    )
+  )
+
+  // Long OCR baselines give more reliable slopes than short words. Use the
+  // horizontal baselines to align word centers before grouping them into rows.
+  let run = 0
+  let rise = 0
+  for (const { baseline } of lines) {
+    const width = baseline.x1 - baseline.x0
+    const height = baseline.y1 - baseline.y0
+    if (width <= Math.abs(height)) continue
+    run += width
+    rise += height
+  }
+  return buildTable(words, grid, run ? rise / run : 0)
 }

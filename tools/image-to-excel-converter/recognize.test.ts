@@ -52,6 +52,7 @@ it("requests OCR word positions and forwards the correct language and progress",
             {
               lines: [
                 {
+                  baseline: { x0: 10, x1: 27, y0: 16, y1: 16 },
                   words: [
                     {
                       text: " 12.50 ",
@@ -59,6 +60,10 @@ it("requests OCR word positions and forwards the correct language and progress",
                     },
                     { text: " " },
                   ],
+                },
+                {
+                  baseline: { x0: 27, x1: 27, y0: 16, y1: 28 },
+                  words: [],
                 },
               ],
             },

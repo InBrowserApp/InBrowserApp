@@ -12,16 +12,16 @@ const centerX = (word: Word) => (word.left + word.right) / 2
 const centerY = (word: Word) => (word.top + word.bottom) / 2
 const height = (word: Word) => word.bottom - word.top
 
-function textLines(words: Word[]) {
+function textLines(words: Word[], slope: number) {
+  const y = (word: Word) => centerY(word) - centerX(word) * slope
   const lines: Word[][] = []
-  for (const word of words.slice().sort((a, b) => centerY(a) - centerY(b))) {
+  for (const word of words.slice().sort((a, b) => y(a) - y(b))) {
     const line = lines.at(-1)
     const anchor = line?.[0]
     if (
       line &&
       anchor &&
-      centerY(word) - centerY(anchor) <=
-        Math.max(height(anchor), height(word)) / 2
+      y(word) - y(anchor) <= Math.max(height(anchor), height(word)) / 2
     ) {
       line.push(word)
     } else {
@@ -77,8 +77,12 @@ function columnCuts(lines: Word[][], words: Word[]) {
   return cuts
 }
 
-function cellText(words: Word[], order: ReadonlyMap<Word, number>) {
-  return textLines(words)
+function cellText(
+  words: Word[],
+  order: ReadonlyMap<Word, number>,
+  slope: number
+) {
+  return textLines(words, slope)
     .map((line) => {
       if (
         line.some(({ text }) =>
@@ -103,7 +107,7 @@ function band(cuts: number[], center: number) {
   return next < 0 ? cuts.length : next
 }
 
-export function buildTable(words: Word[], grid: Grid) {
+export function buildTable(words: Word[], grid: Grid, slope = 0) {
   if (!words.length) return []
 
   const ruled = grid.columns.length >= 2 && grid.rows.length >= 2
@@ -120,7 +124,7 @@ export function buildTable(words: Word[], grid: Grid) {
     inGrid.length > words.length / 2 &&
     (grid.columns.length > 2 || grid.rows.length > 2)
   const selected = useGrid ? inGrid : words
-  const lines = textLines(selected)
+  const lines = textLines(selected, slope)
   const cuts =
     useGrid && grid.columns.length > 2
       ? grid.columns.slice(1, -1)
@@ -138,6 +142,6 @@ export function buildTable(words: Word[], grid: Grid) {
   return groups.map((line) => {
     const cells = Array.from({ length: cuts.length + 1 }, () => [] as Word[])
     for (const word of line) cells[band(cuts, centerX(word))]!.push(word)
-    return cells.map((cell) => cellText(cell, order))
+    return cells.map((cell) => cellText(cell, order, slope))
   })
 }

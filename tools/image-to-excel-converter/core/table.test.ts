@@ -118,3 +118,16 @@ it("uses the strongest part of a gutter when row boundaries vary", () => {
     ["Screws", "4.00"],
   ])
 })
+
+it("keeps distant words in the same row when a table photo is tilted", () => {
+  const words = [
+    word("Item", 10, 30),
+    word("Price", 760, 17),
+    word("Lamp", 10, 75),
+    word("45.00", 760, 62),
+  ]
+  expect(buildTable(words, noGrid, -13 / 750)).toEqual([
+    ["Item", "Price"],
+    ["Lamp", "45.00"],
+  ])
+})
