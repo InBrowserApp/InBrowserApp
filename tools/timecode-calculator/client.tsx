@@ -123,7 +123,7 @@ function TimecodeCalculator({
                 id={`${id}-rate`}
                 value={rate.id}
                 onChange={(event) =>
-                  setRate(FRAME_RATES[event.currentTarget.selectedIndex])
+                  setRate(FRAME_RATES[event.currentTarget.selectedIndex]!)
                 }
                 className="h-10 w-full appearance-none rounded-lg border border-input bg-transparent ps-3 pe-9 text-sm text-foreground outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 dark:bg-input/30 dark:[color-scheme:dark]"
               >

@@ -123,4 +123,3 @@ export {
   parseFrameCount,
   timecodeToFrames,
 }
-export type { FrameRate }
