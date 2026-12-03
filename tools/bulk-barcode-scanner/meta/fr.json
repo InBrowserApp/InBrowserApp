@@ -1,0 +1,4 @@
+{
+  "name": "Scanner de codes-barres et de codes QR par lots",
+  "description": "Scannez des codes-barres et des codes QR dans plusieurs images et PDF à la fois. Vérifiez les résultats par fichier et par page, puis téléchargez un CSV qui inclut les échecs de lecture."
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFiles": "Choisir des images ou des PDF",
+  "dropHint": "Ou déposez vos fichiers ici",
+  "scan": "Scanner les fichiers",
+  "clear": "Vider le lot",
+  "cancel": "Arrêter",
+  "selected": "Fichiers sélectionnés : {count}",
+  "progress": "Analyse du fichier {current} sur {total}",
+  "stopped": "Analyse interrompue. Les résultats couvrent les fichiers et les pages déjà analysés.",
+  "results": "Résultats de l’analyse",
+  "summary": "Codes détectés : {codes} · Sources à vérifier : {issues}",
+  "issuesOnly": "Afficher uniquement les sources à vérifier",
+  "filename": "Fichier",
+  "page": "Page du PDF",
+  "format": "Format",
+  "value": "Valeur",
+  "missing": "Aucun code détecté",
+  "failed": "Lecture impossible",
+  "download": "Télécharger le CSV",
+  "startupError": "Le scanner de codes-barres n’a pas pu démarrer. Relancez l’analyse."
+}

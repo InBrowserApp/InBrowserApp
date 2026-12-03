@@ -1,0 +1,21 @@
+{
+  "chooseFiles": "Velg bilder eller PDF-filer",
+  "dropHint": "Eller dra og slipp filer her",
+  "scan": "Skann filer",
+  "clear": "Tøm utvalget",
+  "cancel": "Stopp",
+  "selected": "{count} filer valgt",
+  "progress": "Skanner fil {current} av {total}",
+  "stopped": "Skanningen er stoppet. Resultatene viser filene og sidene som er skannet hittil.",
+  "results": "Skanneresultater",
+  "summary": "Fant {codes} koder · {issues} til kontroll",
+  "issuesOnly": "Vis bare filer og sider som bør sjekkes",
+  "filename": "Fil",
+  "page": "PDF-side",
+  "format": "Format",
+  "value": "Verdi",
+  "missing": "Fant ingen kode",
+  "failed": "Kunne ikke leses",
+  "download": "Last ned CSV",
+  "startupError": "Kunne ikke starte strekkodeskanneren. Prøv å skanne på nytt."
+}

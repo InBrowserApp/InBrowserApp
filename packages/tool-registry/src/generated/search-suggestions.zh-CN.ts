@@ -443,6 +443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-barcode-label-generator",
   },
   {
+    category: "image",
+    name: "条形码和二维码批量扫描器",
+    slug: "bulk-barcode-scanner",
+  },
+  {
     category: "time",
     name: "工作日计算器",
     slug: "business-days-calculator",

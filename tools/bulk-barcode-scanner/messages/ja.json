@@ -1,0 +1,21 @@
+{
+  "chooseFiles": "画像またはPDFを選択",
+  "dropHint": "またはここにファイルをドラッグ＆ドロップ",
+  "scan": "読み取りを開始",
+  "clear": "ファイルをすべてクリア",
+  "cancel": "停止",
+  "selected": "選択済み：{count}件",
+  "progress": "{total}件中{current}件目を読み取り中",
+  "stopped": "読み取りを停止しました。処理済みのファイルとページの結果を表示しています。",
+  "results": "読み取り結果",
+  "summary": "検出したコード：{codes}件・要確認：{issues}件",
+  "issuesOnly": "要確認の項目だけ表示",
+  "filename": "ファイル名",
+  "page": "PDFページ",
+  "format": "形式",
+  "value": "読み取った値",
+  "missing": "コードが見つかりません",
+  "failed": "ファイルまたはページを読み込めません",
+  "download": "CSVをダウンロード",
+  "startupError": "読み取り機能を起動できませんでした。もう一度お試しください。"
+}

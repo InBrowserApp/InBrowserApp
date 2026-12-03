@@ -1,0 +1,21 @@
+{
+  "chooseFiles": "Wybierz obrazy lub pliki PDF",
+  "dropHint": "Lub przeciągnij tutaj pliki",
+  "scan": "Skanuj pliki",
+  "clear": "Wyczyść listę",
+  "cancel": "Zatrzymaj",
+  "selected": "Wybrane pliki: {count}",
+  "progress": "Skanowanie pliku {current} z {total}",
+  "stopped": "Skanowanie zatrzymane. Wyniki obejmują pliki i strony zeskanowane do tej pory.",
+  "results": "Wyniki skanowania",
+  "summary": "Znalezione kody: {codes} · Do sprawdzenia: {issues}",
+  "issuesOnly": "Pokaż tylko pliki i strony do sprawdzenia",
+  "filename": "Plik",
+  "page": "Strona PDF",
+  "format": "Format",
+  "value": "Wartość",
+  "missing": "Nie znaleziono kodu",
+  "failed": "Nie udało się odczytać pliku lub strony",
+  "download": "Pobierz CSV",
+  "startupError": "Nie udało się uruchomić skanera kodów. Spróbuj ponownie."
+}

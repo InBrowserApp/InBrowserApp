@@ -1,0 +1,21 @@
+{
+  "chooseFiles": "Choose images or PDFs",
+  "dropHint": "Or drag and drop files here",
+  "scan": "Scan files",
+  "clear": "Clear batch",
+  "cancel": "Stop",
+  "selected": "Files selected: {count}",
+  "progress": "Scanning file {current} of {total}",
+  "stopped": "Scan stopped. The results cover the files and pages scanned so far.",
+  "results": "Scan results",
+  "summary": "Codes found: {codes} · Sources to check: {issues}",
+  "issuesOnly": "Show only sources to check",
+  "filename": "File",
+  "page": "PDF page",
+  "format": "Format",
+  "value": "Value",
+  "missing": "No code found",
+  "failed": "Could not read source",
+  "download": "Download CSV",
+  "startupError": "The barcode scanner could not start. Try scanning again."
+}

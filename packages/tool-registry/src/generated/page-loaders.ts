@@ -120,6 +120,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/browser-media-codec-test/page"),
   "bulk-barcode-label-generator": () =>
     import("@tool/bulk-barcode-label-generator/page"),
+  "bulk-barcode-scanner": () => import("@tool/bulk-barcode-scanner/page"),
   "business-days-calculator": () =>
     import("@tool/business-days-calculator/page"),
   "cad-measurement": () => import("@tool/cad-measurement/page"),

@@ -443,6 +443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-barcode-label-generator",
   },
   {
+    category: "image",
+    name: "바코드·QR 코드 일괄 스캐너",
+    slug: "bulk-barcode-scanner",
+  },
+  {
     category: "time",
     name: "영업일 계산기",
     slug: "business-days-calculator",

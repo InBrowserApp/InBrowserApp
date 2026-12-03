@@ -1,0 +1,21 @@
+{
+  "chooseFiles": "Chọn hình ảnh hoặc PDF",
+  "dropHint": "Hoặc kéo và thả tệp vào đây",
+  "scan": "Quét tệp",
+  "clear": "Xóa các tệp đã chọn",
+  "cancel": "Dừng",
+  "selected": "Tệp đã chọn: {count}",
+  "progress": "Đang quét tệp {current} trên {total}",
+  "stopped": "Đã dừng quét. Kết quả bao gồm các tệp và trang đã quét đến thời điểm này.",
+  "results": "Kết quả quét",
+  "summary": "Mã tìm thấy: {codes} · Tệp hoặc trang cần kiểm tra: {issues}",
+  "issuesOnly": "Chỉ hiện tệp hoặc trang cần kiểm tra",
+  "filename": "Tệp",
+  "page": "Trang PDF",
+  "format": "Định dạng",
+  "value": "Giá trị",
+  "missing": "Không tìm thấy mã",
+  "failed": "Không thể đọc tệp hoặc trang",
+  "download": "Tải CSV",
+  "startupError": "Không thể khởi động trình quét mã vạch. Hãy thử quét lại."
+}

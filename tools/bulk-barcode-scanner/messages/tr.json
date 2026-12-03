@@ -1,0 +1,21 @@
+{
+  "chooseFiles": "Görsel veya PDF seç",
+  "dropHint": "Ya da dosyaları buraya sürükleyip bırakın",
+  "scan": "Dosyaları tara",
+  "clear": "Listeyi temizle",
+  "cancel": "Durdur",
+  "selected": "{count} dosya seçildi",
+  "progress": "Dosya taranıyor ({current}/{total})",
+  "stopped": "Tarama durduruldu. Sonuçlar şu ana kadar taranan dosyaları ve sayfaları içerir.",
+  "results": "Tarama sonuçları",
+  "summary": "Bulunan kod: {codes} · Kontrol edilecek öğe: {issues}",
+  "issuesOnly": "Yalnızca kontrol edilecekleri göster",
+  "filename": "Dosya adı",
+  "page": "PDF sayfası",
+  "format": "Biçim",
+  "value": "Değer",
+  "missing": "Kod bulunamadı",
+  "failed": "Dosya veya sayfa okunamadı",
+  "download": "CSV indir",
+  "startupError": "Barkod okuyucu başlatılamadı. Tekrar taramayı deneyin."
+}

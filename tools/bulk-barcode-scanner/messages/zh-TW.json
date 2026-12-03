@@ -1,0 +1,21 @@
+{
+  "chooseFiles": "選擇圖片或 PDF",
+  "dropHint": "也可以將檔案拖曳到這裡",
+  "scan": "掃描檔案",
+  "clear": "清除整批",
+  "cancel": "停止",
+  "selected": "已選取 {count} 個檔案",
+  "progress": "正在掃描第 {current} 個檔案，共 {total} 個",
+  "stopped": "掃描已停止。結果包含目前已掃描的檔案與頁面。",
+  "results": "掃描結果",
+  "summary": "已辨識 {codes} 筆 · {issues} 處待檢查",
+  "issuesOnly": "只顯示待檢查項目",
+  "filename": "檔案",
+  "page": "PDF 頁碼",
+  "format": "格式",
+  "value": "解碼內容",
+  "missing": "未辨識到條碼或 QR Code",
+  "failed": "無法讀取",
+  "download": "下載 CSV",
+  "startupError": "無法啟動掃描器。請重新掃描。"
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFiles": "选择图片或 PDF",
+  "dropHint": "或将文件拖放到此处",
+  "scan": "扫描文件",
+  "clear": "清空批次",
+  "cancel": "停止",
+  "selected": "已选择文件：{count}",
+  "progress": "正在扫描第 {current} 个文件，共 {total} 个",
+  "stopped": "扫描已停止。结果包含目前已扫描的文件和页面。",
+  "results": "扫描结果",
+  "summary": "识别到的码：{codes} · 待检查的文件或页面：{issues}",
+  "issuesOnly": "仅显示待检查的文件或页面",
+  "filename": "文件",
+  "page": "PDF 页码",
+  "format": "格式",
+  "value": "内容",
+  "missing": "未识别到码",
+  "failed": "无法读取文件或页面",
+  "download": "下载 CSV",
+  "startupError": "条码扫描器无法启动。请重新尝试扫描。"
+}

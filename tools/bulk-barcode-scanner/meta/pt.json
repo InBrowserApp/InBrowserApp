@@ -1,0 +1,4 @@
+{
+  "name": "Leitor de códigos de barras e QR em lote",
+  "description": "Leia códigos de barras e QR em várias imagens e arquivos PDF. Confira os resultados por arquivo e página e baixe um CSV que inclui as falhas de leitura."
+}

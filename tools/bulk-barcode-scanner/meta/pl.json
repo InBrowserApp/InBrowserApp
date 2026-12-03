@@ -1,0 +1,4 @@
+{
+  "name": "Seryjne skanowanie kodów kreskowych i QR",
+  "description": "Skanuj kody kreskowe i QR z wielu obrazów i plików PDF. Sprawdź wyniki według nazwy pliku i strony PDF, a następnie pobierz CSV z informacją o nieudanych odczytach."
+}

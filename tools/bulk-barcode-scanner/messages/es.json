@@ -1,0 +1,21 @@
+{
+  "chooseFiles": "Seleccionar imágenes o PDF",
+  "dropHint": "O arrastra y suelta los archivos aquí",
+  "scan": "Escanear archivos",
+  "clear": "Vaciar lote",
+  "cancel": "Detener",
+  "selected": "Archivos seleccionados: {count}",
+  "progress": "Escaneando el archivo {current} de {total}",
+  "stopped": "Se detuvo el escaneo. Los resultados incluyen los archivos y las páginas escaneados hasta ahora.",
+  "results": "Resultados del escaneo",
+  "summary": "Códigos encontrados: {codes} · Pendientes de revisar: {issues}",
+  "issuesOnly": "Mostrar solo las imágenes y páginas pendientes de revisar",
+  "filename": "Archivo",
+  "page": "Página del PDF",
+  "format": "Formato",
+  "value": "Valor",
+  "missing": "No se encontró ningún código",
+  "failed": "No se pudo leer el archivo o la página",
+  "download": "Descargar CSV",
+  "startupError": "No se pudo iniciar el escáner de códigos de barras. Vuelve a intentar el escaneo."
+}

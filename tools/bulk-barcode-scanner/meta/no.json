@@ -1,0 +1,4 @@
+{
+  "name": "Skann strekkoder og QR-koder i flere filer",
+  "description": "Skann strekkoder og QR-koder fra flere bilder og PDF-filer. Sjekk resultatene etter filnavn og PDF-side, og last ned en CSV-fil som også viser hvor skanningen ikke ga treff."
+}
