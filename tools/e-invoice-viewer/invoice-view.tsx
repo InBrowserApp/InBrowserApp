@@ -109,7 +109,7 @@ function InvoiceTable({
                         : "tabular-nums md:text-end"
                     )}
                   >
-                    {index > 0 && (
+                    {typeof cell === "string" && (
                       <span
                         aria-hidden="true"
                         className="block text-xs text-muted-foreground md:hidden"
