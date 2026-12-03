@@ -1,0 +1,4 @@
+{
+  "name": "Arrow & Feather Viewer",
+  "description": "Open Apache Arrow IPC and Feather v2 files in your browser. Browse rows, check column types and nested schemas, and read LZ4 and Zstandard compressed data."
+}

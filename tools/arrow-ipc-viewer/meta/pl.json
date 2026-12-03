@@ -1,0 +1,4 @@
+{
+  "name": "Przeglądarka Arrow i Feather",
+  "description": "Otwieraj pliki Apache Arrow IPC i Feather v2 w przeglądarce. Przeglądaj wiersze, sprawdzaj typy kolumn i zagnieżdżone schematy oraz odczytuj dane skompresowane przy użyciu LZ4 i Zstandard."
+}

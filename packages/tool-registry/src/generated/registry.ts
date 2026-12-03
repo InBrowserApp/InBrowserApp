@@ -4907,6 +4907,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["argon2-hash-password", "password-strength-checker"],
   },
   {
+    slug: "arrow-ipc-viewer",
+    category: "developer",
+    icon: "table-2",
+    tags: [
+      "arrow",
+      "arrow ipc",
+      "apache arrow",
+      "feather",
+      "schema",
+      "data",
+      "table",
+    ],
+    locales: {
+      ar: {
+        name: "عارض Arrow وFeather",
+        description:
+          "افتح ملفات Apache Arrow IPC وFeather v2 في متصفحك. تصفح الصفوف، وتحقق من أنواع الأعمدة والمخططات المتداخلة، واقرأ البيانات المضغوطة باستخدام LZ4 وZstandard.",
+      },
+      de: {
+        name: "Arrow- und Feather-Viewer",
+        description:
+          "Apache Arrow IPC- und Feather-v2-Dateien im Browser öffnen. Zeilen durchsuchen, Spaltentypen und verschachtelte Schemas prüfen sowie LZ4- und Zstandard-komprimierte Daten lesen.",
+      },
+      en: {
+        name: "Arrow & Feather Viewer",
+        description:
+          "Open Apache Arrow IPC and Feather v2 files in your browser. Browse rows, check column types and nested schemas, and read LZ4 and Zstandard compressed data.",
+      },
+      es: {
+        name: "Visor de Arrow y Feather",
+        description:
+          "Abre archivos Apache Arrow IPC y Feather v2 en el navegador. Explora filas, consulta los tipos de columna y los esquemas anidados, y lee datos comprimidos con LZ4 y Zstandard.",
+      },
+      fr: {
+        name: "Visionneuse Arrow et Feather",
+        description:
+          "Ouvrez des fichiers Apache Arrow IPC et Feather v2 dans votre navigateur. Parcourez les lignes, vérifiez les types de colonnes et les schémas imbriqués, et lisez les données compressées avec LZ4 et Zstandard.",
+      },
+      he: {
+        name: "מציג Arrow ו-Feather",
+        description:
+          "פתיחת קובצי Apache Arrow IPC ו-Feather v2 בדפדפן. אפשר לעיין בשורות, לבדוק סוגי עמודות וסכימות מקוננות ולקרוא נתונים דחוסים באמצעות LZ4 ו-Zstandard.",
+      },
+      hi: {
+        name: "Arrow और Feather व्यूअर",
+        description:
+          "अपने ब्राउज़र में Apache Arrow IPC और Feather v2 फ़ाइलें खोलें। पंक्तियाँ देखें, कॉलम के प्रकार और नेस्टेड स्कीमा जाँचें और LZ4 तथा Zstandard से संपीड़ित डेटा पढ़ें।",
+      },
+      id: {
+        name: "Penampil Arrow & Feather",
+        description:
+          "Buka file Apache Arrow IPC dan Feather v2 di browser Anda. Jelajahi baris, periksa jenis kolom dan skema bertingkat, serta baca data yang dikompresi dengan LZ4 dan Zstandard.",
+      },
+      it: {
+        name: "Visualizzatore Arrow e Feather",
+        description:
+          "Apri file Apache Arrow IPC e Feather v2 nel browser. Esplora le righe, controlla i tipi di colonna e gli schemi annidati e leggi i dati compressi con LZ4 e Zstandard.",
+      },
+      ja: {
+        name: "Arrow & Feather ビューアー",
+        description:
+          "ブラウザーで Apache Arrow IPC および Feather v2 ファイルを開きます。行の閲覧、列の型や入れ子のスキーマの確認、LZ4 と Zstandard で圧縮されたデータの読み取りができます。",
+      },
+      ko: {
+        name: "Arrow 및 Feather 뷰어",
+        description:
+          "브라우저에서 Apache Arrow IPC 및 Feather v2 파일을 엽니다. 행을 탐색하고 열 형식과 중첩 스키마를 확인하며 LZ4 및 Zstandard로 압축된 데이터를 읽을 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Arrow & Feather",
+        description:
+          "Buka fail Apache Arrow IPC dan Feather v2 dalam pelayar anda. Semak imbas baris, periksa jenis lajur dan skema bersarang, serta baca data yang dimampatkan dengan LZ4 dan Zstandard.",
+      },
+      nl: {
+        name: "Arrow- en Feather-viewer",
+        description:
+          "Open Apache Arrow IPC- en Feather v2-bestanden in je browser. Blader door rijen, controleer kolomtypen en geneste schema’s en lees met LZ4 en Zstandard gecomprimeerde gegevens.",
+      },
+      no: {
+        name: "Arrow- og Feather-visning",
+        description:
+          "Åpne Apache Arrow IPC- og Feather v2-filer i nettleseren. Bla gjennom rader, kontroller kolonnetyper og nøstede skjemaer, og les data komprimert med LZ4 og Zstandard.",
+      },
+      pl: {
+        name: "Przeglądarka Arrow i Feather",
+        description:
+          "Otwieraj pliki Apache Arrow IPC i Feather v2 w przeglądarce. Przeglądaj wiersze, sprawdzaj typy kolumn i zagnieżdżone schematy oraz odczytuj dane skompresowane przy użyciu LZ4 i Zstandard.",
+      },
+      pt: {
+        name: "Visualizador de Arrow e Feather",
+        description:
+          "Abra arquivos Apache Arrow IPC e Feather v2 no navegador. Explore linhas, confira os tipos de coluna e esquemas aninhados e leia dados compactados com LZ4 e Zstandard.",
+      },
+      ru: {
+        name: "Просмотр Arrow и Feather",
+        description:
+          "Открывайте файлы Apache Arrow IPC и Feather v2 в браузере. Просматривайте строки, проверяйте типы столбцов и вложенные схемы, читайте данные, сжатые с помощью LZ4 и Zstandard.",
+      },
+      sv: {
+        name: "Arrow- och Feather-visare",
+        description:
+          "Öppna Apache Arrow IPC- och Feather v2-filer i webbläsaren. Bläddra bland rader, kontrollera kolumntyper och nästlade scheman och läs data som komprimerats med LZ4 och Zstandard.",
+      },
+      th: {
+        name: "ตัวดู Arrow และ Feather",
+        description:
+          "เปิดไฟล์ Apache Arrow IPC และ Feather v2 ในเบราว์เซอร์ เรียกดูแถว ตรวจสอบชนิดคอลัมน์และสคีมาที่ซ้อนกัน และอ่านข้อมูลที่บีบอัดด้วย LZ4 และ Zstandard",
+      },
+      tr: {
+        name: "Arrow ve Feather Görüntüleyici",
+        description:
+          "Apache Arrow IPC ve Feather v2 dosyalarını tarayıcınızda açın. Satırlara göz atın, sütun türlerini ve iç içe şemaları inceleyin, LZ4 ve Zstandard ile sıkıştırılmış verileri okuyun.",
+      },
+      vi: {
+        name: "Trình xem Arrow & Feather",
+        description:
+          "Mở tệp Apache Arrow IPC và Feather v2 trong trình duyệt. Duyệt các hàng, kiểm tra kiểu cột và lược đồ lồng nhau, đồng thời đọc dữ liệu nén bằng LZ4 và Zstandard.",
+      },
+      "zh-CN": {
+        name: "Arrow 与 Feather 查看器",
+        description:
+          "在浏览器中打开 Apache Arrow IPC 和 Feather v2 文件。浏览数据行、查看列类型和嵌套架构，并读取经过 LZ4 和 Zstandard 压缩的数据。",
+      },
+      "zh-TW": {
+        name: "Arrow 與 Feather 檢視器",
+        description:
+          "在瀏覽器中開啟 Apache Arrow IPC 和 Feather v2 檔案。瀏覽資料列、查看資料行類型及巢狀結構描述，並讀取經 LZ4 和 Zstandard 壓縮的資料。",
+      },
+    },
+    relatedGroups: ["columnar-data"],
+    relatedTools: ["parquet-viewer", "csv-editor"],
+  },
+  {
     slug: "ascii-art-generator",
     category: "text",
     icon: "binary",
@@ -114410,6 +114543,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["argon2-password-hashing"],
     relatedTools: ["argon2-hash-password", "password-strength-checker"],
+  },
+  "arrow-ipc-viewer": {
+    slug: "arrow-ipc-viewer",
+    category: "developer",
+    icon: "table-2",
+    tags: [
+      "arrow",
+      "arrow ipc",
+      "apache arrow",
+      "feather",
+      "schema",
+      "data",
+      "table",
+    ],
+    locales: {
+      ar: {
+        name: "عارض Arrow وFeather",
+        description:
+          "افتح ملفات Apache Arrow IPC وFeather v2 في متصفحك. تصفح الصفوف، وتحقق من أنواع الأعمدة والمخططات المتداخلة، واقرأ البيانات المضغوطة باستخدام LZ4 وZstandard.",
+      },
+      de: {
+        name: "Arrow- und Feather-Viewer",
+        description:
+          "Apache Arrow IPC- und Feather-v2-Dateien im Browser öffnen. Zeilen durchsuchen, Spaltentypen und verschachtelte Schemas prüfen sowie LZ4- und Zstandard-komprimierte Daten lesen.",
+      },
+      en: {
+        name: "Arrow & Feather Viewer",
+        description:
+          "Open Apache Arrow IPC and Feather v2 files in your browser. Browse rows, check column types and nested schemas, and read LZ4 and Zstandard compressed data.",
+      },
+      es: {
+        name: "Visor de Arrow y Feather",
+        description:
+          "Abre archivos Apache Arrow IPC y Feather v2 en el navegador. Explora filas, consulta los tipos de columna y los esquemas anidados, y lee datos comprimidos con LZ4 y Zstandard.",
+      },
+      fr: {
+        name: "Visionneuse Arrow et Feather",
+        description:
+          "Ouvrez des fichiers Apache Arrow IPC et Feather v2 dans votre navigateur. Parcourez les lignes, vérifiez les types de colonnes et les schémas imbriqués, et lisez les données compressées avec LZ4 et Zstandard.",
+      },
+      he: {
+        name: "מציג Arrow ו-Feather",
+        description:
+          "פתיחת קובצי Apache Arrow IPC ו-Feather v2 בדפדפן. אפשר לעיין בשורות, לבדוק סוגי עמודות וסכימות מקוננות ולקרוא נתונים דחוסים באמצעות LZ4 ו-Zstandard.",
+      },
+      hi: {
+        name: "Arrow और Feather व्यूअर",
+        description:
+          "अपने ब्राउज़र में Apache Arrow IPC और Feather v2 फ़ाइलें खोलें। पंक्तियाँ देखें, कॉलम के प्रकार और नेस्टेड स्कीमा जाँचें और LZ4 तथा Zstandard से संपीड़ित डेटा पढ़ें।",
+      },
+      id: {
+        name: "Penampil Arrow & Feather",
+        description:
+          "Buka file Apache Arrow IPC dan Feather v2 di browser Anda. Jelajahi baris, periksa jenis kolom dan skema bertingkat, serta baca data yang dikompresi dengan LZ4 dan Zstandard.",
+      },
+      it: {
+        name: "Visualizzatore Arrow e Feather",
+        description:
+          "Apri file Apache Arrow IPC e Feather v2 nel browser. Esplora le righe, controlla i tipi di colonna e gli schemi annidati e leggi i dati compressi con LZ4 e Zstandard.",
+      },
+      ja: {
+        name: "Arrow & Feather ビューアー",
+        description:
+          "ブラウザーで Apache Arrow IPC および Feather v2 ファイルを開きます。行の閲覧、列の型や入れ子のスキーマの確認、LZ4 と Zstandard で圧縮されたデータの読み取りができます。",
+      },
+      ko: {
+        name: "Arrow 및 Feather 뷰어",
+        description:
+          "브라우저에서 Apache Arrow IPC 및 Feather v2 파일을 엽니다. 행을 탐색하고 열 형식과 중첩 스키마를 확인하며 LZ4 및 Zstandard로 압축된 데이터를 읽을 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Arrow & Feather",
+        description:
+          "Buka fail Apache Arrow IPC dan Feather v2 dalam pelayar anda. Semak imbas baris, periksa jenis lajur dan skema bersarang, serta baca data yang dimampatkan dengan LZ4 dan Zstandard.",
+      },
+      nl: {
+        name: "Arrow- en Feather-viewer",
+        description:
+          "Open Apache Arrow IPC- en Feather v2-bestanden in je browser. Blader door rijen, controleer kolomtypen en geneste schema’s en lees met LZ4 en Zstandard gecomprimeerde gegevens.",
+      },
+      no: {
+        name: "Arrow- og Feather-visning",
+        description:
+          "Åpne Apache Arrow IPC- og Feather v2-filer i nettleseren. Bla gjennom rader, kontroller kolonnetyper og nøstede skjemaer, og les data komprimert med LZ4 og Zstandard.",
+      },
+      pl: {
+        name: "Przeglądarka Arrow i Feather",
+        description:
+          "Otwieraj pliki Apache Arrow IPC i Feather v2 w przeglądarce. Przeglądaj wiersze, sprawdzaj typy kolumn i zagnieżdżone schematy oraz odczytuj dane skompresowane przy użyciu LZ4 i Zstandard.",
+      },
+      pt: {
+        name: "Visualizador de Arrow e Feather",
+        description:
+          "Abra arquivos Apache Arrow IPC e Feather v2 no navegador. Explore linhas, confira os tipos de coluna e esquemas aninhados e leia dados compactados com LZ4 e Zstandard.",
+      },
+      ru: {
+        name: "Просмотр Arrow и Feather",
+        description:
+          "Открывайте файлы Apache Arrow IPC и Feather v2 в браузере. Просматривайте строки, проверяйте типы столбцов и вложенные схемы, читайте данные, сжатые с помощью LZ4 и Zstandard.",
+      },
+      sv: {
+        name: "Arrow- och Feather-visare",
+        description:
+          "Öppna Apache Arrow IPC- och Feather v2-filer i webbläsaren. Bläddra bland rader, kontrollera kolumntyper och nästlade scheman och läs data som komprimerats med LZ4 och Zstandard.",
+      },
+      th: {
+        name: "ตัวดู Arrow และ Feather",
+        description:
+          "เปิดไฟล์ Apache Arrow IPC และ Feather v2 ในเบราว์เซอร์ เรียกดูแถว ตรวจสอบชนิดคอลัมน์และสคีมาที่ซ้อนกัน และอ่านข้อมูลที่บีบอัดด้วย LZ4 และ Zstandard",
+      },
+      tr: {
+        name: "Arrow ve Feather Görüntüleyici",
+        description:
+          "Apache Arrow IPC ve Feather v2 dosyalarını tarayıcınızda açın. Satırlara göz atın, sütun türlerini ve iç içe şemaları inceleyin, LZ4 ve Zstandard ile sıkıştırılmış verileri okuyun.",
+      },
+      vi: {
+        name: "Trình xem Arrow & Feather",
+        description:
+          "Mở tệp Apache Arrow IPC và Feather v2 trong trình duyệt. Duyệt các hàng, kiểm tra kiểu cột và lược đồ lồng nhau, đồng thời đọc dữ liệu nén bằng LZ4 và Zstandard.",
+      },
+      "zh-CN": {
+        name: "Arrow 与 Feather 查看器",
+        description:
+          "在浏览器中打开 Apache Arrow IPC 和 Feather v2 文件。浏览数据行、查看列类型和嵌套架构，并读取经过 LZ4 和 Zstandard 压缩的数据。",
+      },
+      "zh-TW": {
+        name: "Arrow 與 Feather 檢視器",
+        description:
+          "在瀏覽器中開啟 Apache Arrow IPC 和 Feather v2 檔案。瀏覽資料列、查看資料行類型及巢狀結構描述，並讀取經 LZ4 和 Zstandard 壓縮的資料。",
+      },
+    },
+    relatedGroups: ["columnar-data"],
+    relatedTools: ["parquet-viewer", "csv-editor"],
   },
   "ascii-art-generator": {
     slug: "ascii-art-generator",

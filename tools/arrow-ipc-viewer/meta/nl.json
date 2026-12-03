@@ -1,0 +1,4 @@
+{
+  "name": "Arrow- en Feather-viewer",
+  "description": "Open Apache Arrow IPC- en Feather v2-bestanden in je browser. Blader door rijen, controleer kolomtypen en geneste schema’s en lees met LZ4 en Zstandard gecomprimeerde gegevens."
+}

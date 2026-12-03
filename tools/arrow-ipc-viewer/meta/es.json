@@ -1,0 +1,4 @@
+{
+  "name": "Visor de Arrow y Feather",
+  "description": "Abre archivos Apache Arrow IPC y Feather v2 en el navegador. Explora filas, consulta los tipos de columna y los esquemas anidados, y lee datos comprimidos con LZ4 y Zstandard."
+}

@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "argon2-hash-password-verifier",
   },
   {
+    category: "developer",
+    name: "Arrow- og Feather-visning",
+    slug: "arrow-ipc-viewer",
+  },
+  {
     category: "text",
     name: "ASCII Art-generator",
     slug: "ascii-art-generator",

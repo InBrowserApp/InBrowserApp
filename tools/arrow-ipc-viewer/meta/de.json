@@ -1,0 +1,4 @@
+{
+  "name": "Arrow- und Feather-Viewer",
+  "description": "Apache Arrow IPC- und Feather-v2-Dateien im Browser öffnen. Zeilen durchsuchen, Spaltentypen und verschachtelte Schemas prüfen sowie LZ4- und Zstandard-komprimierte Daten lesen."
+}
