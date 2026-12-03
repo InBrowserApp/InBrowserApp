@@ -2778,6 +2778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "diagram",
+    name: "סימולטור לאופטיקה גאומטרית",
+    slug: "ray-optics-simulator",
+  },
+  {
     category: "developer",
     name: "מחשבון דיאגרמות בודה למסנני RC ו־RLC",
     slug: "rc-rlc-bode-plot",

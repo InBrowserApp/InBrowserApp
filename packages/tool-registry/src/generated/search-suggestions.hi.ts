@@ -2778,6 +2778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "diagram",
+    name: "ज्यामितीय प्रकाशिकी सिम्युलेटर",
+    slug: "ray-optics-simulator",
+  },
+  {
     category: "developer",
     name: "RC / RLC बोडे प्लॉट कैलकुलेटर",
     slug: "rc-rlc-bode-plot",

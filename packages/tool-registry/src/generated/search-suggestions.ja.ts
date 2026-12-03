@@ -2778,6 +2778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "diagram",
+    name: "光線・光学シミュレーター",
+    slug: "ray-optics-simulator",
+  },
+  {
     category: "developer",
     name: "RC / RLC ボード線図計算ツール",
     slug: "rc-rlc-bode-plot",

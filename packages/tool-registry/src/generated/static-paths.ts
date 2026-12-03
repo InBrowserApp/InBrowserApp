@@ -51062,6 +51062,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ray-optics-simulator",
+    language: "ar",
+  },
+  {
+    slug: "ray-optics-simulator",
+    language: "de",
+  },
+  {
+    slug: "ray-optics-simulator",
+    language: "en",
+  },
+  {
+    slug: "ray-optics-simulator",
+    language: "es",
+  },
+  {
+    slug: "ray-optics-simulator",
+    language: "fr",
+  },
+  {
+    slug: "ray-optics-simulator",
+    language: "he",
+  },
+  {
+    slug: "ray-optics-simulator",
+    language: "hi",
+  },
+  {
+    slug: "ray-optics-simulator",
+    language: "id",
+  },
+  {
+    slug: "ray-optics-simulator",
+    language: "it",
+  },
+  {
+    slug: "ray-optics-simulator",
+    language: "ja",
+  },
+  {
+    slug: "ray-optics-simulator",
+    language: "ko",
+  },
+  {
+    slug: "ray-optics-simulator",
+    language: "ms",
+  },
+  {
+    slug: "ray-optics-simulator",
+    language: "nl",
+  },
+  {
+    slug: "ray-optics-simulator",
+    language: "no",
+  },
+  {
+    slug: "ray-optics-simulator",
+    language: "pl",
+  },
+  {
+    slug: "ray-optics-simulator",
+    language: "pt",
+  },
+  {
+    slug: "ray-optics-simulator",
+    language: "ru",
+  },
+  {
+    slug: "ray-optics-simulator",
+    language: "sv",
+  },
+  {
+    slug: "ray-optics-simulator",
+    language: "th",
+  },
+  {
+    slug: "ray-optics-simulator",
+    language: "tr",
+  },
+  {
+    slug: "ray-optics-simulator",
+    language: "vi",
+  },
+  {
+    slug: "ray-optics-simulator",
+    language: "zh-CN",
+  },
+  {
+    slug: "ray-optics-simulator",
+    language: "zh-TW",
+  },
+  {
     slug: "rc-rlc-bode-plot",
     language: "ar",
   },

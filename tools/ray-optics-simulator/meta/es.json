@@ -1,0 +1,4 @@
+{
+  "name": "Simulador de óptica geométrica",
+  "description": "Monta un experimento con espejos, lentes y fuentes de luz. Traza los rayos y descarga el diagrama en PNG o SVG para una clase de física o un informe de laboratorio."
+}

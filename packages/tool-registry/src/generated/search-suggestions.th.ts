@@ -2778,6 +2778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "diagram",
+    name: "โปรแกรมจำลองทัศนศาสตร์เชิงเรขาคณิต",
+    slug: "ray-optics-simulator",
+  },
+  {
     category: "developer",
     name: "เครื่องมือวาดแผนภาพโบด RC / RLC",
     slug: "rc-rlc-bode-plot",

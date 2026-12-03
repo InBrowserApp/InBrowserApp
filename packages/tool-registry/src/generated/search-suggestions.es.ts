@@ -2778,6 +2778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "diagram",
+    name: "Simulador de óptica geométrica",
+    slug: "ray-optics-simulator",
+  },
+  {
     category: "developer",
     name: "Calculadora de diagramas de Bode RC y RLC",
     slug: "rc-rlc-bode-plot",
