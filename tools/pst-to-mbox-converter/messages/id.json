@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Pilih file PST",
+  "changeFile": "Pilih file PST lain",
+  "dropHint": "atau seret dan lepas arsip Outlook di sini",
+  "privacy": "Email tetap berada di perangkat Anda.",
+  "indexing": "Membaca folder Outlook…",
+  "invalid": "File PST ini tidak dapat dibaca. Pilih File Data Outlook (.pst) atau ekspor salinan baru dari Outlook.",
+  "empty": "File PST ini tidak berisi folder dengan email yang bisa diekspor.",
+  "folder": "Folder email",
+  "folderHint": "Folder yang dipilih akan diekspor. Pilih setiap subfolder secara terpisah.",
+  "count": "Jumlah pesan: {count}",
+  "export": "Ekspor ke MBOX",
+  "exporting": "Membuat MBOX…",
+  "ready": "MBOX siap",
+  "download": "Unduh MBOX",
+  "failed": "Folder ini tidak dapat diekspor. Coba lagi atau pilih folder lain.",
+  "partial": "Sebagian konten tidak dapat disertakan. Bandingkan MBOX dengan arsip Outlook sebelum menghapus file asli."
+}

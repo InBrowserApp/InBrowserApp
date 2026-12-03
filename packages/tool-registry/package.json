@@ -552,6 +552,7 @@
     "@tool/probability-distribution-calculator": "workspace:*",
     "@tool/protect-pdf": "workspace:*",
     "@tool/psd-viewer": "workspace:*",
+    "@tool/pst-to-mbox-converter": "workspace:*",
     "@tool/pst-viewer": "workspace:*",
     "@tool/px-rem-em-converter": "workspace:*",
     "@tool/qr-code-generator": "workspace:*",

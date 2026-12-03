@@ -71468,6 +71468,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "pst-to-mbox-converter",
+    category: "document",
+    icon: "mail",
+    tags: [
+      "pst",
+      "mbox",
+      "email",
+      "outlook",
+      "thunderbird",
+      "apple mail",
+      "archive",
+      "migration",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل PST من Outlook إلى MBOX",
+        description:
+          "حوّل مجلد بريد واحدًا من ملف Outlook PST إلى MBOX مع الاحتفاظ بتواريخ الرسائل المحفوظة والمرفقات. صدّر الملف على جهازك لاستخدامه في Thunderbird أو Apple Mail.",
+      },
+      de: {
+        name: "Outlook PST in MBOX umwandeln",
+        description:
+          "Wandle jeweils einen E-Mail-Ordner aus einer Outlook-PST-Datei in MBOX um. Exportiere E-Mails mit gespeicherten Datumsangaben und Anhängen lokal für Thunderbird oder Apple Mail.",
+      },
+      en: {
+        name: "Outlook PST to MBOX Converter",
+        description:
+          "Convert one Outlook PST mail folder at a time to MBOX, with saved message dates and attachments. Export locally for Thunderbird or Apple Mail.",
+      },
+      es: {
+        name: "Convertidor de PST de Outlook a MBOX",
+        description:
+          "Convierte una carpeta PST de Outlook a MBOX en tu dispositivo. Conserva las fechas y los adjuntos para importar el correo en Thunderbird o Apple Mail.",
+      },
+      fr: {
+        name: "Convertisseur PST Outlook en MBOX",
+        description:
+          "Convertissez un dossier de courrier d’un PST Outlook en MBOX sur votre appareil. Conservez les dates et les pièces jointes pour Thunderbird ou Apple Mail.",
+      },
+      he: {
+        name: "ממיר PST של Outlook ל־MBOX",
+        description:
+          "המירו בכל פעם תיקיית דואר אחת מתוך קובץ PST של Outlook ל־MBOX, עם תאריכי ההודעות השמורים והקבצים המצורפים. הייצוא מתבצע במכשיר, והקובץ מתאים ל־Thunderbird או ל־Apple Mail.",
+      },
+      hi: {
+        name: "Outlook PST से MBOX कन्वर्टर",
+        description:
+          "Outlook PST से एक बार में एक मेल फ़ोल्डर को MBOX में बदलें। अपने डिवाइस पर बनी फ़ाइल में ईमेल की तारीखें और अटैचमेंट साथ रहते हैं। उसे Thunderbird या Apple Mail में इंपोर्ट करें।",
+      },
+      id: {
+        name: "Konverter PST Outlook ke MBOX",
+        description:
+          "Ubah satu folder email dari PST Outlook menjadi MBOX, lengkap dengan tanggal pesan yang tersimpan dan lampirannya. Ekspor di perangkat untuk Thunderbird atau Apple Mail.",
+      },
+      it: {
+        name: "Convertitore da PST Outlook a MBOX",
+        description:
+          "Converti una cartella di posta da un PST di Outlook a MBOX sul tuo dispositivo. Mantieni le date dei messaggi e gli allegati per Thunderbird o Apple Mail.",
+      },
+      ja: {
+        name: "Outlook PST から MBOX への変換ツール",
+        description:
+          "Outlook PST のメールフォルダーを一つずつ MBOX に変換します。保存されているメールの日時と添付ファイルを保持し、Thunderbird や Apple Mail 用に端末上でエクスポートできます。",
+      },
+      ko: {
+        name: "Outlook PST를 MBOX로 변환",
+        description:
+          "Outlook PST의 메일 폴더를 한 번에 하나씩 MBOX로 변환하세요. 저장된 메일 날짜와 첨부 파일을 유지하며, Thunderbird 또는 Apple Mail용 파일을 기기에서 바로 만들 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar PST Outlook ke MBOX",
+        description:
+          "Tukar satu folder e-mel daripada PST Outlook pada satu masa kepada MBOX, bersama tarikh mesej yang tersimpan dan lampiran. Eksport pada peranti untuk Thunderbird atau Apple Mail.",
+      },
+      nl: {
+        name: "Outlook-PST naar MBOX converteren",
+        description:
+          "Zet e-mailmappen uit een Outlook-PST één voor één om naar MBOX, inclusief opgeslagen berichtdatums en bijlagen. Exporteer op je eigen apparaat voor Thunderbird of Apple Mail.",
+      },
+      no: {
+        name: "Konverter Outlook-PST til MBOX",
+        description:
+          "Konverter én e-postmappe om gangen fra en Outlook-PST til MBOX. Eksporter lokalt for Thunderbird eller Apple Mail med lagrede meldingsdatoer og vedlegg.",
+      },
+      pl: {
+        name: "Konwerter PST z Outlooka na MBOX",
+        description:
+          "Konwertuj po jednym folderze poczty z pliku PST Outlooka na MBOX, zachowując zapisane daty wiadomości i załączniki. Plik dla Thunderbirda lub Apple Mail powstaje na Twoim urządzeniu.",
+      },
+      pt: {
+        name: "Conversor de PST do Outlook para MBOX",
+        description:
+          "Converta uma pasta de e-mails de um PST do Outlook para MBOX no seu dispositivo. Preserve as datas e os anexos para o Thunderbird ou o Apple Mail.",
+      },
+      ru: {
+        name: "Конвертер Outlook PST в MBOX",
+        description:
+          "Конвертируйте по одной почтовой папке из Outlook PST в MBOX с сохранёнными датами писем и вложениями. Файл для Thunderbird или Apple Mail создаётся на вашем устройстве.",
+      },
+      sv: {
+        name: "Konvertera Outlook-PST till MBOX",
+        description:
+          "Konvertera en e-postmapp i taget från en Outlook-PST till MBOX. Exportera lokalt för Thunderbird eller Apple Mail med sparade meddelandedatum och bilagor.",
+      },
+      th: {
+        name: "แปลง PST ของ Outlook เป็น MBOX",
+        description:
+          "แปลงโฟลเดอร์อีเมลจากไฟล์ PST ของ Outlook เป็น MBOX ทีละโฟลเดอร์ พร้อมเก็บวันที่อีเมลและไฟล์แนบ ส่งออกบนอุปกรณ์เพื่อใช้ใน Thunderbird หรือ Apple Mail",
+      },
+      tr: {
+        name: "Outlook PST’den MBOX’a Dönüştürücü",
+        description:
+          "Outlook PST arşivindeki posta klasörlerini, kayıtlı ileti tarihleri ve ekleriyle birlikte teker teker MBOX biçimine dönüştürün. Thunderbird veya Apple Mail için dosyayı cihazınızda oluşturun.",
+      },
+      vi: {
+        name: "Chuyển PST của Outlook sang MBOX",
+        description:
+          "Chuyển từng thư mục email trong tệp PST của Outlook sang MBOX, giữ ngày thư đã lưu và tệp đính kèm. Xuất ngay trên thiết bị để dùng với Thunderbird hoặc Apple Mail.",
+      },
+      "zh-CN": {
+        name: "Outlook PST 转 MBOX 转换器",
+        description:
+          "每次将一个 Outlook PST 邮件文件夹转换为 MBOX，保留已保存的邮件日期和附件。在本地导出后可用于 Thunderbird 或 Apple Mail。",
+      },
+      "zh-TW": {
+        name: "Outlook PST 轉 MBOX 轉換器",
+        description:
+          "每次將一個 Outlook PST 郵件資料夾轉換為 MBOX，保留已儲存的郵件日期和附件。在本機匯出後可用於 Thunderbird 或 Apple Mail。",
+      },
+    },
+    relatedGroups: ["mailbox-files"],
+    relatedTools: ["pst-viewer", "mbox-viewer", "mbox-to-eml-converter"],
+  },
+  {
     slug: "pst-viewer",
     category: "document",
     icon: "archive",
@@ -170257,6 +170392,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "image-comparator",
       "image-to-png-converter",
     ],
+  },
+  "pst-to-mbox-converter": {
+    slug: "pst-to-mbox-converter",
+    category: "document",
+    icon: "mail",
+    tags: [
+      "pst",
+      "mbox",
+      "email",
+      "outlook",
+      "thunderbird",
+      "apple mail",
+      "archive",
+      "migration",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل PST من Outlook إلى MBOX",
+        description:
+          "حوّل مجلد بريد واحدًا من ملف Outlook PST إلى MBOX مع الاحتفاظ بتواريخ الرسائل المحفوظة والمرفقات. صدّر الملف على جهازك لاستخدامه في Thunderbird أو Apple Mail.",
+      },
+      de: {
+        name: "Outlook PST in MBOX umwandeln",
+        description:
+          "Wandle jeweils einen E-Mail-Ordner aus einer Outlook-PST-Datei in MBOX um. Exportiere E-Mails mit gespeicherten Datumsangaben und Anhängen lokal für Thunderbird oder Apple Mail.",
+      },
+      en: {
+        name: "Outlook PST to MBOX Converter",
+        description:
+          "Convert one Outlook PST mail folder at a time to MBOX, with saved message dates and attachments. Export locally for Thunderbird or Apple Mail.",
+      },
+      es: {
+        name: "Convertidor de PST de Outlook a MBOX",
+        description:
+          "Convierte una carpeta PST de Outlook a MBOX en tu dispositivo. Conserva las fechas y los adjuntos para importar el correo en Thunderbird o Apple Mail.",
+      },
+      fr: {
+        name: "Convertisseur PST Outlook en MBOX",
+        description:
+          "Convertissez un dossier de courrier d’un PST Outlook en MBOX sur votre appareil. Conservez les dates et les pièces jointes pour Thunderbird ou Apple Mail.",
+      },
+      he: {
+        name: "ממיר PST של Outlook ל־MBOX",
+        description:
+          "המירו בכל פעם תיקיית דואר אחת מתוך קובץ PST של Outlook ל־MBOX, עם תאריכי ההודעות השמורים והקבצים המצורפים. הייצוא מתבצע במכשיר, והקובץ מתאים ל־Thunderbird או ל־Apple Mail.",
+      },
+      hi: {
+        name: "Outlook PST से MBOX कन्वर्टर",
+        description:
+          "Outlook PST से एक बार में एक मेल फ़ोल्डर को MBOX में बदलें। अपने डिवाइस पर बनी फ़ाइल में ईमेल की तारीखें और अटैचमेंट साथ रहते हैं। उसे Thunderbird या Apple Mail में इंपोर्ट करें।",
+      },
+      id: {
+        name: "Konverter PST Outlook ke MBOX",
+        description:
+          "Ubah satu folder email dari PST Outlook menjadi MBOX, lengkap dengan tanggal pesan yang tersimpan dan lampirannya. Ekspor di perangkat untuk Thunderbird atau Apple Mail.",
+      },
+      it: {
+        name: "Convertitore da PST Outlook a MBOX",
+        description:
+          "Converti una cartella di posta da un PST di Outlook a MBOX sul tuo dispositivo. Mantieni le date dei messaggi e gli allegati per Thunderbird o Apple Mail.",
+      },
+      ja: {
+        name: "Outlook PST から MBOX への変換ツール",
+        description:
+          "Outlook PST のメールフォルダーを一つずつ MBOX に変換します。保存されているメールの日時と添付ファイルを保持し、Thunderbird や Apple Mail 用に端末上でエクスポートできます。",
+      },
+      ko: {
+        name: "Outlook PST를 MBOX로 변환",
+        description:
+          "Outlook PST의 메일 폴더를 한 번에 하나씩 MBOX로 변환하세요. 저장된 메일 날짜와 첨부 파일을 유지하며, Thunderbird 또는 Apple Mail용 파일을 기기에서 바로 만들 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar PST Outlook ke MBOX",
+        description:
+          "Tukar satu folder e-mel daripada PST Outlook pada satu masa kepada MBOX, bersama tarikh mesej yang tersimpan dan lampiran. Eksport pada peranti untuk Thunderbird atau Apple Mail.",
+      },
+      nl: {
+        name: "Outlook-PST naar MBOX converteren",
+        description:
+          "Zet e-mailmappen uit een Outlook-PST één voor één om naar MBOX, inclusief opgeslagen berichtdatums en bijlagen. Exporteer op je eigen apparaat voor Thunderbird of Apple Mail.",
+      },
+      no: {
+        name: "Konverter Outlook-PST til MBOX",
+        description:
+          "Konverter én e-postmappe om gangen fra en Outlook-PST til MBOX. Eksporter lokalt for Thunderbird eller Apple Mail med lagrede meldingsdatoer og vedlegg.",
+      },
+      pl: {
+        name: "Konwerter PST z Outlooka na MBOX",
+        description:
+          "Konwertuj po jednym folderze poczty z pliku PST Outlooka na MBOX, zachowując zapisane daty wiadomości i załączniki. Plik dla Thunderbirda lub Apple Mail powstaje na Twoim urządzeniu.",
+      },
+      pt: {
+        name: "Conversor de PST do Outlook para MBOX",
+        description:
+          "Converta uma pasta de e-mails de um PST do Outlook para MBOX no seu dispositivo. Preserve as datas e os anexos para o Thunderbird ou o Apple Mail.",
+      },
+      ru: {
+        name: "Конвертер Outlook PST в MBOX",
+        description:
+          "Конвертируйте по одной почтовой папке из Outlook PST в MBOX с сохранёнными датами писем и вложениями. Файл для Thunderbird или Apple Mail создаётся на вашем устройстве.",
+      },
+      sv: {
+        name: "Konvertera Outlook-PST till MBOX",
+        description:
+          "Konvertera en e-postmapp i taget från en Outlook-PST till MBOX. Exportera lokalt för Thunderbird eller Apple Mail med sparade meddelandedatum och bilagor.",
+      },
+      th: {
+        name: "แปลง PST ของ Outlook เป็น MBOX",
+        description:
+          "แปลงโฟลเดอร์อีเมลจากไฟล์ PST ของ Outlook เป็น MBOX ทีละโฟลเดอร์ พร้อมเก็บวันที่อีเมลและไฟล์แนบ ส่งออกบนอุปกรณ์เพื่อใช้ใน Thunderbird หรือ Apple Mail",
+      },
+      tr: {
+        name: "Outlook PST’den MBOX’a Dönüştürücü",
+        description:
+          "Outlook PST arşivindeki posta klasörlerini, kayıtlı ileti tarihleri ve ekleriyle birlikte teker teker MBOX biçimine dönüştürün. Thunderbird veya Apple Mail için dosyayı cihazınızda oluşturun.",
+      },
+      vi: {
+        name: "Chuyển PST của Outlook sang MBOX",
+        description:
+          "Chuyển từng thư mục email trong tệp PST của Outlook sang MBOX, giữ ngày thư đã lưu và tệp đính kèm. Xuất ngay trên thiết bị để dùng với Thunderbird hoặc Apple Mail.",
+      },
+      "zh-CN": {
+        name: "Outlook PST 转 MBOX 转换器",
+        description:
+          "每次将一个 Outlook PST 邮件文件夹转换为 MBOX，保留已保存的邮件日期和附件。在本地导出后可用于 Thunderbird 或 Apple Mail。",
+      },
+      "zh-TW": {
+        name: "Outlook PST 轉 MBOX 轉換器",
+        description:
+          "每次將一個 Outlook PST 郵件資料夾轉換為 MBOX，保留已儲存的郵件日期和附件。在本機匯出後可用於 Thunderbird 或 Apple Mail。",
+      },
+    },
+    relatedGroups: ["mailbox-files"],
+    relatedTools: ["pst-viewer", "mbox-viewer", "mbox-to-eml-converter"],
   },
   "pst-viewer": {
     slug: "pst-viewer",

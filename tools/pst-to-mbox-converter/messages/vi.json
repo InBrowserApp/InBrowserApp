@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Chọn tệp PST",
+  "changeFile": "Chọn tệp PST khác",
+  "dropHint": "hoặc thả tệp lưu trữ Outlook vào đây",
+  "privacy": "Thư vẫn nằm trên thiết bị của bạn.",
+  "indexing": "Đang đọc thư mục Outlook…",
+  "invalid": "Không đọc được tệp PST này. Hãy chọn một tệp dữ liệu Outlook (.pst) hoặc xuất bản sao mới từ Outlook.",
+  "empty": "Tệp PST này không có thư mục nào chứa thư có thể xuất.",
+  "folder": "Thư mục email",
+  "folderHint": "Xuất thư mục đã chọn. Hãy chọn riêng từng thư mục con.",
+  "count": "Số thư: {count}",
+  "export": "Xuất sang MBOX",
+  "exporting": "Đang tạo MBOX…",
+  "ready": "Tệp MBOX đã sẵn sàng",
+  "download": "Tải MBOX xuống",
+  "failed": "Không xuất được thư mục này. Hãy thử lại hoặc chọn thư mục khác.",
+  "partial": "Không thể đưa một số nội dung vào tệp xuất. Hãy đối chiếu MBOX với tệp lưu trữ Outlook trước khi xóa bản gốc."
+}

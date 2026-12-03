@@ -2729,6 +2729,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Outlook PST in MBOX umwandeln",
+    slug: "pst-to-mbox-converter",
+  },
+  {
+    category: "document",
     name: "PST-Betrachter",
     slug: "pst-viewer",
   },

@@ -1,0 +1,18 @@
+{
+  "chooseFile": "PST-bestand kiezen",
+  "changeFile": "Ander PST-bestand kiezen",
+  "dropHint": "of sleep een Outlook-archief hierheen",
+  "privacy": "Je e-mail blijft op je apparaat.",
+  "indexing": "Outlook-mappen lezen…",
+  "invalid": "Dit PST-bestand kon niet worden gelezen. Kies een Outlook-gegevensbestand (.pst) of exporteer een nieuwe kopie uit Outlook.",
+  "empty": "Dit PST-bestand bevat geen e-mailmappen met berichten om te exporteren.",
+  "folder": "E-mailmap",
+  "folderHint": "Exporteert de geselecteerde map. Kies elke submap afzonderlijk.",
+  "count": "Berichten: {count}",
+  "export": "Exporteren naar MBOX",
+  "exporting": "MBOX-bestand maken…",
+  "ready": "MBOX-bestand klaar",
+  "download": "MBOX downloaden",
+  "failed": "Deze map kon niet worden geëxporteerd. Probeer het opnieuw of kies een andere map.",
+  "partial": "Een deel van de inhoud kon niet worden meegenomen. Vergelijk het MBOX-bestand met je Outlook-archief voordat je het origineel verwijdert."
+}

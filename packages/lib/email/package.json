@@ -10,14 +10,17 @@
     "./msg": "./src/msg.ts",
     "./mbox": "./src/mbox.ts",
     "./archive": "./src/archive.ts",
-    "./pst": "./src/pst.ts"
+    "./pst": "./src/pst.ts",
+    "./compose": "./src/compose.ts"
   },
   "dependencies": {
     "postal-mime": "catalog:",
     "pst-extractor": "catalog:",
     "fflate": "catalog:",
     "@kenjiuno/msgreader": "catalog:",
-    "@workspace/web-document": "workspace:*"
+    "@workspace/web-document": "workspace:*",
+    "js-base64": "catalog:",
+    "mimetext": "catalog:"
   },
   "devDependencies": {
     "vitest": "catalog:"

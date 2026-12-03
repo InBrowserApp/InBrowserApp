@@ -2729,6 +2729,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Outlook PST 轉 MBOX 轉換器",
+    slug: "pst-to-mbox-converter",
+  },
+  {
+    category: "document",
     name: "PST 檢視器",
     slug: "pst-viewer",
   },

@@ -1,0 +1,18 @@
+{
+  "chooseFile": "选择 PST 文件",
+  "changeFile": "选择其他 PST 文件",
+  "dropHint": "或将 Outlook 存档拖放到此处",
+  "privacy": "邮件始终保留在你的设备上。",
+  "indexing": "正在读取 Outlook 文件夹…",
+  "invalid": "无法读取此 PST 文件。请选择 Outlook 数据文件（.pst），或从 Outlook 重新导出一份。",
+  "empty": "此 PST 中没有包含邮件、可供导出的邮件文件夹。",
+  "folder": "邮件文件夹",
+  "folderHint": "仅导出所选文件夹。请分别选择各个子文件夹。",
+  "count": "邮件数：{count}",
+  "export": "导出为 MBOX",
+  "exporting": "正在创建 MBOX…",
+  "ready": "MBOX 已就绪",
+  "download": "下载 MBOX",
+  "failed": "无法导出此文件夹。请重试或选择其他文件夹。",
+  "partial": "部分内容无法包含在导出文件中。删除原始文件前，请将 MBOX 与 Outlook 存档进行核对。"
+}

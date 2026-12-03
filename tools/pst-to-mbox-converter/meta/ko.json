@@ -1,0 +1,4 @@
+{
+  "name": "Outlook PST를 MBOX로 변환",
+  "description": "Outlook PST의 메일 폴더를 한 번에 하나씩 MBOX로 변환하세요. 저장된 메일 날짜와 첨부 파일을 유지하며, Thunderbird 또는 Apple Mail용 파일을 기기에서 바로 만들 수 있습니다."
+}

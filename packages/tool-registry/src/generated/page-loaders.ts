@@ -683,6 +683,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/probability-distribution-calculator/page"),
   "protect-pdf": () => import("@tool/protect-pdf/page"),
   "psd-viewer": () => import("@tool/psd-viewer/page"),
+  "pst-to-mbox-converter": () => import("@tool/pst-to-mbox-converter/page"),
   "pst-viewer": () => import("@tool/pst-viewer/page"),
   "px-rem-em-converter": () => import("@tool/px-rem-em-converter/page"),
   "qr-code-generator": () => import("@tool/qr-code-generator/page"),
