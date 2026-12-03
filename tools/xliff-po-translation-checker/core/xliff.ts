@@ -165,7 +165,11 @@ export function readXliff(text: string): Translation[] {
       )
       for (const [segmentIndex, segment] of sourceSegments.entries()) {
         const id = segment.getAttribute("mid")
-        const corresponding = id ? byId.get(id) : targets[segmentIndex]
+        const indexed = targets[segmentIndex]
+        const corresponding = id
+          ? (byId.get(id) ??
+            (indexed?.hasAttribute("mid") ? undefined : indexed))
+          : indexed
         entries.push(
           entry(
             location + " / " + (id || segmentIndex + 1),

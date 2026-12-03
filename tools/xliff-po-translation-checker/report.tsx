@@ -97,7 +97,7 @@ export default function Report({
         {catalog.findings.length > 0 && (
           <Button
             onClick={() => download(catalog, name, m)}
-            className="min-h-11 sm:min-h-0"
+            className="h-auto min-h-11 max-w-full whitespace-normal sm:min-h-8"
           >
             <Download data-icon="inline-start" aria-hidden="true" />
             {m.download}

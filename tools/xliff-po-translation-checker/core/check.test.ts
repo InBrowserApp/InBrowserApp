@@ -229,3 +229,14 @@ it("compares inline copy and paired references even without element IDs", () => 
     '<target state="needs-translation">Hi <bpt rid="1">&lt;b&gt;</bpt></target></trans-unit></file></xliff>'
   expect(findings(older, "xliff")).toEqual([["untranslated", []]])
 })
+
+it("matches a target marker without an ID by position without ignoring conflicting IDs", () => {
+  const text = (mid: string) =>
+    '<xliff version="1.2"><file><trans-unit><source>Hi.</source>' +
+    '<seg-source><mrk mtype="seg" mid="a">Hi.</mrk></seg-source>' +
+    '<target><mrk mtype="seg"' +
+    mid +
+    ">Salut.</mrk></target></trans-unit></file></xliff>"
+  expect(findings(text(""), "xliff")).toEqual([])
+  expect(findings(text(' mid="b"'), "xliff")).toEqual([["untranslated", []]])
+})
