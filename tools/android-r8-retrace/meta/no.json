@@ -1,0 +1,4 @@
+{
+  "name": "Android R8 Retrace",
+  "description": "Gjenopprett lesbare stakkspor fra Java og Kotlin på Android med riktig mapping.txt fra R8 eller ProGuard. Se opprinnelige klasser, metoder og kodelinjer i nettleseren."
+}

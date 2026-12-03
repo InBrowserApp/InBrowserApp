@@ -1,0 +1,23 @@
+{
+  "chooseMapping": "Eşleme dosyasını aç",
+  "changeMapping": "Eşleme dosyasını değiştir",
+  "dropHint": "veya bir dosyayı buraya bırakın",
+  "privacy": "Yığın iziniz ve eşleme dosyanız bu tarayıcıda kalır.",
+  "example": "Örneği dene",
+  "input": "Gizlenmiş yığın izi",
+  "placeholder": "Android yığın izini yapıştırın",
+  "retrace": "Yığın izini geri yükle",
+  "working": "Yığın izi geri yükleniyor…",
+  "output": "Geri yüklenen yığın izi",
+  "copy": "Yığın izini kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Bu eşleme dosyası okunamadı. Yığın izini oluşturan derlemenin UTF-8 kodlamalı mapping.txt dosyasını kullanın.",
+  "unchanged": "Hiçbir satır değişmedi. Eşleme dosyasının aynı derlemeden geldiğini kontrol edin.",
+  "partial": "Bazı eşleme meta verileri uygulanamadı. Sonucu Android Retrace komut satırı aracıyla kontrol edin.",
+  "aboutTitle": "Android çökme yığın izindeki gizlemeyi kaldırın",
+  "about": "Logcat’ten veya çökme raporlama aracınızdan aldığınız Java veya Kotlin yığın izini yapıştırın, eşleşen mapping.txt dosyasını açın ve Yığın izini geri yükle’yi seçin. Eşleme dosyasında bulunuyorsa özgün sınıf ve metot adlarıyla kaynak koddaki konumlar geri yüklenir. Araç ayrıca satır içine alınan çağrıları ve R8’in ortak koda dönüştürdüğü çağrı noktalarını da hesaba katar.",
+  "mappingTitle": "Çöken derlemenin eşleme dosyasını bulun",
+  "mapping": "Yerel bir Gradle derlemesi için app/build/outputs/mapping/<variant>/mapping.txt yoluna bakın. Çökmenin gerçekleştiği sürümün ve derleme varyantının eşlemesini kullanın. Başka bir derleme, farklı kodlar için aynı kısaltılmış adları kullanabilir.",
+  "resultsTitle": "Geri yüklenen sonucu okuyun",
+  "results": "Kaynak kod satır numaraları, R8 veya ProGuard’ın eşleme dosyasına kaydettiği bilgilere bağlıdır. Dosyada karşılığı olmayan yığın kareleri değişmeden kalabilir. Sonucu sorun takip sisteminize kopyalayın veya projenizin kaynak koduyla karşılaştırın."
+}

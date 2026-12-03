@@ -1,0 +1,4 @@
+{
+  "name": "Android R8 Yığın İzi Geri Yükleme",
+  "description": "Android Java ve Kotlin yığın izlerindeki gizlemeyi eşleşen R8 veya ProGuard mapping.txt dosyasıyla kaldırın. Sınıf ve metot adlarını, kaynak kod satırlarını tarayıcıda geri yükleyin."
+}

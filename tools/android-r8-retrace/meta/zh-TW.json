@@ -1,0 +1,4 @@
+{
+  "name": "Android R8 堆疊追蹤還原工具",
+  "description": "使用相符的 R8 或 ProGuard mapping.txt 解除 Android Java 和 Kotlin 堆疊追蹤的混淆，在瀏覽器中還原類別名稱、方法名稱和原始碼行號。"
+}

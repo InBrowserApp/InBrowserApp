@@ -1,0 +1,4 @@
+{
+  "name": "Android R8 Retrace",
+  "description": "Khôi phục dấu vết ngăn xếp Java hoặc Kotlin trên Android bằng tệp mapping.txt tương ứng của R8 hoặc ProGuard. Xem tên lớp, tên phương thức và số dòng gốc ngay trong trình duyệt."
+}

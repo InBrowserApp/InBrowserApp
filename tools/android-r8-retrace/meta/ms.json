@@ -1,0 +1,4 @@
+{
+  "name": "Android R8 Retrace",
+  "description": "Pulihkan surihan tindanan Java dan Kotlin pada Android dengan mapping.txt daripada binaan R8 atau ProGuard yang sepadan. Lihat semula nama kelas, nama kaedah dan baris kod sumber dalam pelayar."
+}

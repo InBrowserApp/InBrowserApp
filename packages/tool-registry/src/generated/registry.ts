@@ -2538,6 +2538,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-resizer", "image-comparator"],
   },
   {
+    slug: "android-r8-retrace",
+    category: "developer",
+    icon: "terminal",
+    tags: [
+      "android",
+      "r8",
+      "retrace",
+      "proguard",
+      "stack trace",
+      "deobfuscate",
+      "mapping.txt",
+      "crash",
+    ],
+    locales: {
+      ar: {
+        name: "استعادة تتبّع مكدس Android باستخدام R8",
+        description:
+          "اجعل تتبّع مكدس Java وKotlin على Android مقروءًا باستخدام ملف mapping.txt المطابق من R8 أو ProGuard. استعد أسماء الأصناف والطرق وأسطر الشيفرة المصدرية في متصفحك.",
+      },
+      de: {
+        name: "Android R8 Retrace",
+        description:
+          "Mache verschleierte Java- und Kotlin-Stacktraces auf Android mit der passenden mapping.txt von R8 oder ProGuard wieder lesbar. Stelle Klassennamen, Methoden und Quellcodezeilen im Browser wieder her.",
+      },
+      en: {
+        name: "Android R8 Retrace",
+        description:
+          "Deobfuscate Android Java and Kotlin stack traces with a matching R8 or ProGuard mapping.txt. Restore class names, methods, and source lines in your browser.",
+      },
+      es: {
+        name: "Retrace de R8 para Android",
+        description:
+          "Desofusca trazas de pila de Java y Kotlin en Android con el archivo mapping.txt correspondiente de R8 o ProGuard. Recupera clases, métodos y líneas del código fuente en el navegador.",
+      },
+      fr: {
+        name: "R8 Retrace pour Android",
+        description:
+          "Désobfusque les traces de pile Java et Kotlin sur Android avec le fichier mapping.txt de R8 ou de ProGuard correspondant. Retrouve les classes, les méthodes et les lignes du code source dans ton navigateur.",
+      },
+      he: {
+        name: "שחזור מעקב מחסנית ב‑Android עם R8",
+        description:
+          "שחזרו מעקבי מחסנית מעורפלים של Java ו‑Kotlin ב‑Android בעזרת הקובץ mapping.txt המתאים מ‑R8 או מ‑ProGuard. שמות המחלקות והשיטות ומספרי שורות המקור משוחזרים בדפדפן.",
+      },
+      hi: {
+        name: "Android R8 स्टैक ट्रेस बहाली",
+        description:
+          "संबंधित R8 या ProGuard mapping.txt की मदद से Android के Java और Kotlin स्टैक ट्रेस को पढ़ने योग्य बनाएँ। क्लास और मेथड के नाम और सोर्स की लाइनें अपने ब्राउज़र में बहाल करें।",
+      },
+      id: {
+        name: "Android R8 Retrace",
+        description:
+          "Pulihkan stack trace Java dan Kotlin di Android dengan mapping.txt dari R8 atau ProGuard yang sesuai. Lihat nama class, nama metode, dan baris kode sumber di browser.",
+      },
+      it: {
+        name: "R8 Retrace per Android",
+        description:
+          "Deoffusca le stack trace Java e Kotlin di Android con il file mapping.txt corrispondente di R8 o ProGuard. Recupera classi, metodi e righe del codice sorgente nel browser.",
+      },
+      ja: {
+        name: "Android R8 スタックトレース復元ツール",
+        description:
+          "対応するR8またはProGuardのmapping.txtを使ってAndroidのJavaおよびKotlinのスタックトレースの難読化を解除し、クラス名、メソッド名、ソースの行番号をブラウザーで復元します。",
+      },
+      ko: {
+        name: "Android R8 스택 트레이스 복원 도구",
+        description:
+          "일치하는 R8 또는 ProGuard mapping.txt로 Android Java 및 Kotlin 스택 트레이스의 난독화를 해제하세요. 브라우저에서 클래스 이름, 메서드 이름, 소스 줄 번호를 복원합니다.",
+      },
+      ms: {
+        name: "Android R8 Retrace",
+        description:
+          "Pulihkan surihan tindanan Java dan Kotlin pada Android dengan mapping.txt daripada binaan R8 atau ProGuard yang sepadan. Lihat semula nama kelas, nama kaedah dan baris kod sumber dalam pelayar.",
+      },
+      nl: {
+        name: "Android R8 Retrace",
+        description:
+          "Deobfusceer stacktraces van Java en Kotlin op Android met het bijbehorende mapping.txt-bestand van R8 of ProGuard. Herstel klassenamen, methoden en bronregels in je browser.",
+      },
+      no: {
+        name: "Android R8 Retrace",
+        description:
+          "Gjenopprett lesbare stakkspor fra Java og Kotlin på Android med riktig mapping.txt fra R8 eller ProGuard. Se opprinnelige klasser, metoder og kodelinjer i nettleseren.",
+      },
+      pl: {
+        name: "Android R8 Retrace",
+        description:
+          "Odczytaj zaciemnione ślady stosu Java i Kotlin z Androida za pomocą pasującego pliku mapping.txt z R8 lub ProGuard. Odzyskaj nazwy klas i metod oraz numery wierszy w przeglądarce.",
+      },
+      pt: {
+        name: "Retrace do R8 para Android",
+        description:
+          "Desofusque stack traces Java e Kotlin do Android com o mapping.txt correspondente do R8 ou do ProGuard. Recupere classes, métodos e linhas do código-fonte no navegador.",
+      },
+      ru: {
+        name: "Восстановление стека вызовов Android R8",
+        description:
+          "Восстановите читаемый стек вызовов Java или Kotlin для Android по соответствующему файлу mapping.txt от R8 или ProGuard. Имена классов, методов и номера строк восстанавливаются прямо в браузере.",
+      },
+      sv: {
+        name: "Android R8 Retrace",
+        description:
+          "Avobfuskera Java- och Kotlin-stackspår från Android med rätt mapping.txt från R8 eller ProGuard. Återställ klassnamn, metoder och källkodsrader i webbläsaren.",
+      },
+      th: {
+        name: "Android R8 Retrace",
+        description:
+          "กู้คืนสแต็กเทรซ Java และ Kotlin บน Android ด้วยไฟล์ mapping.txt จาก R8 หรือ ProGuard ที่ตรงกับบิลด์ ดูชื่อคลาส ชื่อเมธอด และบรรทัดในซอร์สโค้ดได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Android R8 Yığın İzi Geri Yükleme",
+        description:
+          "Android Java ve Kotlin yığın izlerindeki gizlemeyi eşleşen R8 veya ProGuard mapping.txt dosyasıyla kaldırın. Sınıf ve metot adlarını, kaynak kod satırlarını tarayıcıda geri yükleyin.",
+      },
+      vi: {
+        name: "Android R8 Retrace",
+        description:
+          "Khôi phục dấu vết ngăn xếp Java hoặc Kotlin trên Android bằng tệp mapping.txt tương ứng của R8 hoặc ProGuard. Xem tên lớp, tên phương thức và số dòng gốc ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Android R8 堆栈轨迹还原工具",
+        description:
+          "使用对应的 R8 或 ProGuard mapping.txt 对 Android Java 和 Kotlin 堆栈轨迹进行反混淆，在浏览器中还原类名、方法名和源码行号。",
+      },
+      "zh-TW": {
+        name: "Android R8 堆疊追蹤還原工具",
+        description:
+          "使用相符的 R8 或 ProGuard mapping.txt 解除 Android Java 和 Kotlin 堆疊追蹤的混淆，在瀏覽器中還原類別名稱、方法名稱和原始碼行號。",
+      },
+    },
+    relatedGroups: ["mobile-app-inspection"],
+    relatedTools: ["apk-manifest-viewer", "text-log-viewer"],
+  },
+  {
     slug: "animated-avif-converter",
     category: "image",
     icon: "film",
@@ -106650,6 +106784,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["image-dimensions"],
     relatedTools: ["image-resizer", "image-comparator"],
+  },
+  "android-r8-retrace": {
+    slug: "android-r8-retrace",
+    category: "developer",
+    icon: "terminal",
+    tags: [
+      "android",
+      "r8",
+      "retrace",
+      "proguard",
+      "stack trace",
+      "deobfuscate",
+      "mapping.txt",
+      "crash",
+    ],
+    locales: {
+      ar: {
+        name: "استعادة تتبّع مكدس Android باستخدام R8",
+        description:
+          "اجعل تتبّع مكدس Java وKotlin على Android مقروءًا باستخدام ملف mapping.txt المطابق من R8 أو ProGuard. استعد أسماء الأصناف والطرق وأسطر الشيفرة المصدرية في متصفحك.",
+      },
+      de: {
+        name: "Android R8 Retrace",
+        description:
+          "Mache verschleierte Java- und Kotlin-Stacktraces auf Android mit der passenden mapping.txt von R8 oder ProGuard wieder lesbar. Stelle Klassennamen, Methoden und Quellcodezeilen im Browser wieder her.",
+      },
+      en: {
+        name: "Android R8 Retrace",
+        description:
+          "Deobfuscate Android Java and Kotlin stack traces with a matching R8 or ProGuard mapping.txt. Restore class names, methods, and source lines in your browser.",
+      },
+      es: {
+        name: "Retrace de R8 para Android",
+        description:
+          "Desofusca trazas de pila de Java y Kotlin en Android con el archivo mapping.txt correspondiente de R8 o ProGuard. Recupera clases, métodos y líneas del código fuente en el navegador.",
+      },
+      fr: {
+        name: "R8 Retrace pour Android",
+        description:
+          "Désobfusque les traces de pile Java et Kotlin sur Android avec le fichier mapping.txt de R8 ou de ProGuard correspondant. Retrouve les classes, les méthodes et les lignes du code source dans ton navigateur.",
+      },
+      he: {
+        name: "שחזור מעקב מחסנית ב‑Android עם R8",
+        description:
+          "שחזרו מעקבי מחסנית מעורפלים של Java ו‑Kotlin ב‑Android בעזרת הקובץ mapping.txt המתאים מ‑R8 או מ‑ProGuard. שמות המחלקות והשיטות ומספרי שורות המקור משוחזרים בדפדפן.",
+      },
+      hi: {
+        name: "Android R8 स्टैक ट्रेस बहाली",
+        description:
+          "संबंधित R8 या ProGuard mapping.txt की मदद से Android के Java और Kotlin स्टैक ट्रेस को पढ़ने योग्य बनाएँ। क्लास और मेथड के नाम और सोर्स की लाइनें अपने ब्राउज़र में बहाल करें।",
+      },
+      id: {
+        name: "Android R8 Retrace",
+        description:
+          "Pulihkan stack trace Java dan Kotlin di Android dengan mapping.txt dari R8 atau ProGuard yang sesuai. Lihat nama class, nama metode, dan baris kode sumber di browser.",
+      },
+      it: {
+        name: "R8 Retrace per Android",
+        description:
+          "Deoffusca le stack trace Java e Kotlin di Android con il file mapping.txt corrispondente di R8 o ProGuard. Recupera classi, metodi e righe del codice sorgente nel browser.",
+      },
+      ja: {
+        name: "Android R8 スタックトレース復元ツール",
+        description:
+          "対応するR8またはProGuardのmapping.txtを使ってAndroidのJavaおよびKotlinのスタックトレースの難読化を解除し、クラス名、メソッド名、ソースの行番号をブラウザーで復元します。",
+      },
+      ko: {
+        name: "Android R8 스택 트레이스 복원 도구",
+        description:
+          "일치하는 R8 또는 ProGuard mapping.txt로 Android Java 및 Kotlin 스택 트레이스의 난독화를 해제하세요. 브라우저에서 클래스 이름, 메서드 이름, 소스 줄 번호를 복원합니다.",
+      },
+      ms: {
+        name: "Android R8 Retrace",
+        description:
+          "Pulihkan surihan tindanan Java dan Kotlin pada Android dengan mapping.txt daripada binaan R8 atau ProGuard yang sepadan. Lihat semula nama kelas, nama kaedah dan baris kod sumber dalam pelayar.",
+      },
+      nl: {
+        name: "Android R8 Retrace",
+        description:
+          "Deobfusceer stacktraces van Java en Kotlin op Android met het bijbehorende mapping.txt-bestand van R8 of ProGuard. Herstel klassenamen, methoden en bronregels in je browser.",
+      },
+      no: {
+        name: "Android R8 Retrace",
+        description:
+          "Gjenopprett lesbare stakkspor fra Java og Kotlin på Android med riktig mapping.txt fra R8 eller ProGuard. Se opprinnelige klasser, metoder og kodelinjer i nettleseren.",
+      },
+      pl: {
+        name: "Android R8 Retrace",
+        description:
+          "Odczytaj zaciemnione ślady stosu Java i Kotlin z Androida za pomocą pasującego pliku mapping.txt z R8 lub ProGuard. Odzyskaj nazwy klas i metod oraz numery wierszy w przeglądarce.",
+      },
+      pt: {
+        name: "Retrace do R8 para Android",
+        description:
+          "Desofusque stack traces Java e Kotlin do Android com o mapping.txt correspondente do R8 ou do ProGuard. Recupere classes, métodos e linhas do código-fonte no navegador.",
+      },
+      ru: {
+        name: "Восстановление стека вызовов Android R8",
+        description:
+          "Восстановите читаемый стек вызовов Java или Kotlin для Android по соответствующему файлу mapping.txt от R8 или ProGuard. Имена классов, методов и номера строк восстанавливаются прямо в браузере.",
+      },
+      sv: {
+        name: "Android R8 Retrace",
+        description:
+          "Avobfuskera Java- och Kotlin-stackspår från Android med rätt mapping.txt från R8 eller ProGuard. Återställ klassnamn, metoder och källkodsrader i webbläsaren.",
+      },
+      th: {
+        name: "Android R8 Retrace",
+        description:
+          "กู้คืนสแต็กเทรซ Java และ Kotlin บน Android ด้วยไฟล์ mapping.txt จาก R8 หรือ ProGuard ที่ตรงกับบิลด์ ดูชื่อคลาส ชื่อเมธอด และบรรทัดในซอร์สโค้ดได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Android R8 Yığın İzi Geri Yükleme",
+        description:
+          "Android Java ve Kotlin yığın izlerindeki gizlemeyi eşleşen R8 veya ProGuard mapping.txt dosyasıyla kaldırın. Sınıf ve metot adlarını, kaynak kod satırlarını tarayıcıda geri yükleyin.",
+      },
+      vi: {
+        name: "Android R8 Retrace",
+        description:
+          "Khôi phục dấu vết ngăn xếp Java hoặc Kotlin trên Android bằng tệp mapping.txt tương ứng của R8 hoặc ProGuard. Xem tên lớp, tên phương thức và số dòng gốc ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Android R8 堆栈轨迹还原工具",
+        description:
+          "使用对应的 R8 或 ProGuard mapping.txt 对 Android Java 和 Kotlin 堆栈轨迹进行反混淆，在浏览器中还原类名、方法名和源码行号。",
+      },
+      "zh-TW": {
+        name: "Android R8 堆疊追蹤還原工具",
+        description:
+          "使用相符的 R8 或 ProGuard mapping.txt 解除 Android Java 和 Kotlin 堆疊追蹤的混淆，在瀏覽器中還原類別名稱、方法名稱和原始碼行號。",
+      },
+    },
+    relatedGroups: ["mobile-app-inspection"],
+    relatedTools: ["apk-manifest-viewer", "text-log-viewer"],
   },
   "animated-avif-converter": {
     slug: "animated-avif-converter",

@@ -98,6 +98,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ai-image-upscaler",
   },
   {
+    category: "developer",
+    name: "Android R8 Yığın İzi Geri Yükleme",
+    slug: "android-r8-retrace",
+  },
+  {
     category: "image",
     name: "Animasyonlu AVIF Dönüştürücü",
     slug: "animated-avif-converter",

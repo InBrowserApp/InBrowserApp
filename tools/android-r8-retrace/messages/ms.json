@@ -1,0 +1,23 @@
+{
+  "chooseMapping": "Buka fail pemetaan",
+  "changeMapping": "Tukar fail pemetaan",
+  "dropHint": "atau seret dan lepaskan fail di sini",
+  "privacy": "Surihan tindanan dan fail pemetaan anda kekal dalam pelayar ini.",
+  "example": "Cuba contoh",
+  "input": "Surihan tindanan yang dikaburkan",
+  "placeholder": "Tampal surihan tindanan Android",
+  "retrace": "Pulihkan surihan tindanan",
+  "working": "Sedang memulihkan surihan tindanan…",
+  "output": "Surihan tindanan yang dipulihkan",
+  "copy": "Salin surihan tindanan",
+  "copied": "Disalin",
+  "failed": "Fail pemetaan ini tidak dapat dibaca. Gunakan mapping.txt berpengekodan UTF-8 daripada binaan yang menghasilkan surihan tindanan tersebut.",
+  "unchanged": "Tiada baris yang berubah. Pastikan fail pemetaan berasal daripada binaan yang sama.",
+  "partial": "Sebahagian metadata pemetaan tidak dapat digunakan. Semak hasil ini dengan Android Retrace CLI.",
+  "aboutTitle": "Pulihkan surihan tindanan aplikasi Android yang ranap",
+  "about": "Tampal surihan tindanan (stack trace) Java atau Kotlin daripada Logcat atau alat pelaporan ranap, buka mapping.txt yang sepadan dan pilih Pulihkan surihan tindanan. Nama kelas, nama kaedah dan lokasi asal dalam kod sumber akan dipulihkan jika maklumat itu tersedia dalam fail pemetaan. Alat ini turut mengendalikan bingkai kaedah yang disisipkan sebaris dan lokasi panggilan kaedah outline yang dijana oleh R8.",
+  "mappingTitle": "Cari fail pemetaan untuk binaan yang ranap",
+  "mapping": "Jika anda membina aplikasi dengan Gradle pada komputer sendiri, cari fail di app/build/outputs/mapping/<variant>/mapping.txt. Gunakan fail pemetaan daripada versi dan varian binaan yang ranap. Binaan lain boleh menggunakan nama pendek yang sama untuk bahagian kod yang berlainan.",
+  "resultsTitle": "Baca hasil pemulihan",
+  "results": "Nombor baris kod sumber bergantung pada maklumat yang direkodkan oleh R8 atau ProGuard dalam fail pemetaan. Bingkai tanpa maklumat pemetaan mungkin kekal seperti asal. Salin hasilnya ke penjejak isu atau bandingkan dengan kod sumber projek anda."
+}

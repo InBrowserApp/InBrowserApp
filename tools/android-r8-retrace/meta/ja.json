@@ -1,0 +1,4 @@
+{
+  "name": "Android R8 スタックトレース復元ツール",
+  "description": "対応するR8またはProGuardのmapping.txtを使ってAndroidのJavaおよびKotlinのスタックトレースの難読化を解除し、クラス名、メソッド名、ソースの行番号をブラウザーで復元します。"
+}

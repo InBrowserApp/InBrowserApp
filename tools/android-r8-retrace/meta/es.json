@@ -1,0 +1,4 @@
+{
+  "name": "Retrace de R8 para Android",
+  "description": "Desofusca trazas de pila de Java y Kotlin en Android con el archivo mapping.txt correspondiente de R8 o ProGuard. Recupera clases, métodos y líneas del código fuente en el navegador."
+}

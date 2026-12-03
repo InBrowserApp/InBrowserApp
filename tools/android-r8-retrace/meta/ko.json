@@ -1,0 +1,4 @@
+{
+  "name": "Android R8 스택 트레이스 복원 도구",
+  "description": "일치하는 R8 또는 ProGuard mapping.txt로 Android Java 및 Kotlin 스택 트레이스의 난독화를 해제하세요. 브라우저에서 클래스 이름, 메서드 이름, 소스 줄 번호를 복원합니다."
+}

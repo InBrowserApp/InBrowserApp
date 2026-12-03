@@ -1,0 +1,4 @@
+{
+  "name": "Android R8 Retrace",
+  "description": "Deobfusceer stacktraces van Java en Kotlin op Android met het bijbehorende mapping.txt-bestand van R8 of ProGuard. Herstel klassenamen, methoden en bronregels in je browser."
+}

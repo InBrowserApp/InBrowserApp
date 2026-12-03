@@ -1,0 +1,4 @@
+{
+  "name": "Android R8 Retrace",
+  "description": "Pulihkan stack trace Java dan Kotlin di Android dengan mapping.txt dari R8 atau ProGuard yang sesuai. Lihat nama class, nama metode, dan baris kode sumber di browser."
+}

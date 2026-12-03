@@ -1,0 +1,23 @@
+{
+  "chooseMapping": "Ouvrir un fichier de mappage",
+  "changeMapping": "Changer le fichier de mappage",
+  "dropHint": "ou déposer un fichier ici",
+  "privacy": "Ta trace de pile et ton fichier de mappage restent dans ce navigateur.",
+  "example": "Essayer un exemple",
+  "input": "Trace de pile obfusquée",
+  "placeholder": "Colle une trace de pile Android",
+  "retrace": "Restaurer la trace de pile",
+  "working": "Restauration de la trace de pile…",
+  "output": "Trace de pile restaurée",
+  "copy": "Copier la trace de pile",
+  "copied": "Copié",
+  "failed": "Impossible de lire ce fichier de mappage. Utilise le fichier mapping.txt encodé en UTF-8 du build qui a produit la trace de pile.",
+  "unchanged": "Aucune ligne n’a changé. Vérifie que le fichier de mappage provient du même build.",
+  "partial": "Certaines métadonnées de mappage n’ont pas pu être appliquées. Vérifiez le résultat avec l’outil Android Retrace en ligne de commande.",
+  "aboutTitle": "Désobfusquer une trace de pile après un plantage Android",
+  "about": "Colle la trace de pile Java ou Kotlin provenant de Logcat ou de ton service de rapport de plantage, ouvre le fichier mapping.txt correspondant, puis sélectionne Restaurer la trace de pile. Le résultat affiche les noms de classes et de méthodes ainsi que les emplacements d’origine dans le code source lorsque le mappage les fournit. Il tient aussi compte des appels de méthodes intégrés par inlining et des sites d’appel du code extrait par R8 (outlines).",
+  "mappingTitle": "Trouver le fichier de mappage du build qui a planté",
+  "mapping": "Pour un build Gradle local, cherche dans app/build/outputs/mapping/<variant>/mapping.txt. Utilise le fichier de mappage de la version et de la variante de build exactes qui ont produit le plantage. Un autre build peut réutiliser les mêmes noms abrégés pour du code différent.",
+  "resultsTitle": "Lire la trace de pile restaurée",
+  "results": "Les numéros de ligne du code source dépendent des informations enregistrées par R8 ou ProGuard dans le fichier de mappage. Les appels absents du fichier peuvent rester inchangés. Copie le résultat dans ton outil de suivi des tickets ou compare-le au code source de ton projet."
+}

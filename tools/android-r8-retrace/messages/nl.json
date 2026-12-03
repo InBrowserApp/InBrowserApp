@@ -1,0 +1,23 @@
+{
+  "chooseMapping": "Mappingbestand openen",
+  "changeMapping": "Ander mappingbestand kiezen",
+  "dropHint": "of sleep hier een bestand naartoe",
+  "privacy": "Je stacktrace en mappingbestand blijven in deze browser.",
+  "example": "Probeer een voorbeeld",
+  "input": "Geobfusceerde stacktrace",
+  "placeholder": "Plak een Android-stacktrace",
+  "retrace": "Stacktrace herstellen",
+  "working": "Stacktrace herstellen…",
+  "output": "Herstelde stacktrace",
+  "copy": "Stacktrace kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Dit mappingbestand kon niet worden gelezen. Gebruik het UTF-8-bestand mapping.txt uit de build die de stacktrace heeft gegenereerd.",
+  "unchanged": "Er zijn geen regels gewijzigd. Controleer of het mappingbestand uit dezelfde build komt.",
+  "partial": "Sommige metagegevens uit het mappingbestand konden niet worden toegepast. Controleer het resultaat met de opdrachtregeltool Android Retrace.",
+  "aboutTitle": "Een stacktrace van een Android-crash deobfusceren",
+  "about": "Plak de Java- of Kotlin-stacktrace uit Logcat of je tool voor crashrapportage, open het bijbehorende mapping.txt-bestand en kies ‘Stacktrace herstellen’. Het resultaat toont de oorspronkelijke klasse- en methodenamen en posities in de broncode als die in het mappingbestand staan. De tool houdt ook rekening met stackframes van inline geplaatste methoden en met aanroepen van code die R8 heeft afgesplitst.",
+  "mappingTitle": "Het mappingbestand voor de gecrashte build vinden",
+  "mapping": "Voor een lokale Gradle-build vind je het bestand op app/build/outputs/mapping/<variant>/mapping.txt. Gebruik de mapping van precies de versie en buildvariant die is gecrasht. Een andere build kan dezelfde verkorte namen gebruiken voor andere code.",
+  "resultsTitle": "De herstelde stacktrace lezen",
+  "results": "Regelnummers in de broncode hangen af van wat R8 of ProGuard in het mappingbestand heeft vastgelegd. Stackframes waarvoor geen mapping bestaat, kunnen ongewijzigd blijven. Kopieer het resultaat naar je issuetracker of vergelijk het met de broncode van je project."
+}

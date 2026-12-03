@@ -1,0 +1,23 @@
+{
+  "chooseMapping": "Mở tệp ánh xạ",
+  "changeMapping": "Đổi tệp ánh xạ",
+  "dropHint": "hoặc thả tệp vào đây",
+  "privacy": "Dấu vết ngăn xếp và tệp ánh xạ chỉ được xử lý trong trình duyệt này.",
+  "example": "Thử ví dụ",
+  "input": "Dấu vết ngăn xếp đã bị làm rối",
+  "placeholder": "Dán dấu vết ngăn xếp Android",
+  "retrace": "Khôi phục dấu vết ngăn xếp",
+  "working": "Đang khôi phục dấu vết ngăn xếp…",
+  "output": "Dấu vết ngăn xếp đã khôi phục",
+  "copy": "Sao chép dấu vết ngăn xếp",
+  "copied": "Đã sao chép",
+  "failed": "Không đọc được tệp ánh xạ này. Hãy dùng tệp mapping.txt mã hóa UTF-8 của bản dựng đã tạo ra dấu vết ngăn xếp.",
+  "unchanged": "Không có dòng nào thay đổi. Hãy kiểm tra xem tệp ánh xạ có thuộc cùng bản dựng không.",
+  "partial": "Không thể áp dụng một số siêu dữ liệu ánh xạ. Hãy kiểm tra kết quả bằng công cụ Android Retrace trên dòng lệnh.",
+  "aboutTitle": "Khôi phục dấu vết ngăn xếp khi ứng dụng Android gặp sự cố",
+  "about": "Dán dấu vết ngăn xếp (stack trace) Java hoặc Kotlin từ Logcat hoặc công cụ báo cáo sự cố, mở tệp mapping.txt tương ứng rồi chọn Khôi phục dấu vết ngăn xếp. Công cụ khôi phục tên lớp, tên phương thức và vị trí trong mã nguồn nếu tệp ánh xạ có các thông tin đó. Công cụ cũng xử lý các khung ngăn xếp của phương thức được chèn nội tuyến và các vị trí gọi phương thức outline do R8 tạo.",
+  "mappingTitle": "Tìm tệp ánh xạ của bản dựng gặp sự cố",
+  "mapping": "Nếu dựng ứng dụng bằng Gradle trên máy, hãy tìm tệp tại app/build/outputs/mapping/<variant>/mapping.txt. Dùng tệp ánh xạ của đúng phiên bản và biến thể bản dựng đã gặp sự cố. Bản dựng khác có thể dùng lại cùng tên rút gọn cho những đoạn mã khác.",
+  "resultsTitle": "Đọc kết quả sau khi khôi phục",
+  "results": "Số dòng trong mã nguồn phụ thuộc vào thông tin mà R8 hoặc ProGuard đã ghi trong tệp ánh xạ. Các khung ngăn xếp không có trong tệp có thể giữ nguyên. Hãy sao chép kết quả vào hệ thống theo dõi lỗi hoặc đối chiếu với mã nguồn dự án."
+}

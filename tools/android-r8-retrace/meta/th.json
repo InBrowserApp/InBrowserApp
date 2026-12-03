@@ -1,0 +1,4 @@
+{
+  "name": "Android R8 Retrace",
+  "description": "กู้คืนสแต็กเทรซ Java และ Kotlin บน Android ด้วยไฟล์ mapping.txt จาก R8 หรือ ProGuard ที่ตรงกับบิลด์ ดูชื่อคลาส ชื่อเมธอด และบรรทัดในซอร์สโค้ดได้ในเบราว์เซอร์"
+}

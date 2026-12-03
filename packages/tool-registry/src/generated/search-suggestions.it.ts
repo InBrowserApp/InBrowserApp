@@ -98,6 +98,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ai-image-upscaler",
   },
   {
+    category: "developer",
+    name: "R8 Retrace per Android",
+    slug: "android-r8-retrace",
+  },
+  {
     category: "image",
     name: "Convertitore per AVIF animati",
     slug: "animated-avif-converter",

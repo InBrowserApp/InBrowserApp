@@ -1,0 +1,23 @@
+{
+  "chooseMapping": "Öppna mappningsfil",
+  "changeMapping": "Byt mappningsfil",
+  "dropHint": "eller dra en fil hit",
+  "privacy": "Stackspåret och mappningsfilen stannar i den här webbläsaren.",
+  "example": "Prova ett exempel",
+  "input": "Obfuskerat stackspår",
+  "placeholder": "Klistra in ett stackspår från Android",
+  "retrace": "Återställ stackspår",
+  "working": "Återställer stackspåret…",
+  "output": "Återställt stackspår",
+  "copy": "Kopiera stackspår",
+  "copied": "Kopierat",
+  "failed": "Det gick inte att läsa mappningsfilen. Använd den UTF-8-kodade mapping.txt från bygget som genererade stackspåret.",
+  "unchanged": "Inga rader ändrades. Kontrollera att mappningsfilen kommer från samma bygge.",
+  "partial": "Vissa metadata i mappningsfilen kunde inte tillämpas. Kontrollera resultatet med kommandoradsverktyget Android Retrace.",
+  "aboutTitle": "Återställ stackspåret från en Android-krasch",
+  "about": "Klistra in Java- eller Kotlin-stackspåret från Logcat eller ditt verktyg för kraschrapporter, öppna rätt mapping.txt och välj ”Återställ stackspår”. Resultatet visar ursprungliga klass- och metodnamn och positioner i källkoden när uppgifterna finns i mappningsfilen. Verktyget tar också hänsyn till stackramar för metoder som infogats direkt i anropande kod och anrop till kod som R8 har brutit ut.",
+  "mappingTitle": "Hitta mappningsfilen för bygget som kraschade",
+  "mapping": "För ett lokalt Gradle-bygge hittar du filen på app/build/outputs/mapping/<variant>/mapping.txt. Använd mappningen från just den version och byggvariant som kraschade. Ett annat bygge kan använda samma förkortade namn för annan kod.",
+  "resultsTitle": "Läs det återställda stackspåret",
+  "results": "Källkodens radnummer beror på vad R8 eller ProGuard sparade i mappningsfilen. Stackramar som saknas i mappningen kan förbli oförändrade. Kopiera resultatet till ditt ärendehanteringssystem eller jämför det med projektets källkod."
+}

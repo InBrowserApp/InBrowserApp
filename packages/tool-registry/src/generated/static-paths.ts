@@ -1750,6 +1750,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "android-r8-retrace",
+    language: "ar",
+  },
+  {
+    slug: "android-r8-retrace",
+    language: "de",
+  },
+  {
+    slug: "android-r8-retrace",
+    language: "en",
+  },
+  {
+    slug: "android-r8-retrace",
+    language: "es",
+  },
+  {
+    slug: "android-r8-retrace",
+    language: "fr",
+  },
+  {
+    slug: "android-r8-retrace",
+    language: "he",
+  },
+  {
+    slug: "android-r8-retrace",
+    language: "hi",
+  },
+  {
+    slug: "android-r8-retrace",
+    language: "id",
+  },
+  {
+    slug: "android-r8-retrace",
+    language: "it",
+  },
+  {
+    slug: "android-r8-retrace",
+    language: "ja",
+  },
+  {
+    slug: "android-r8-retrace",
+    language: "ko",
+  },
+  {
+    slug: "android-r8-retrace",
+    language: "ms",
+  },
+  {
+    slug: "android-r8-retrace",
+    language: "nl",
+  },
+  {
+    slug: "android-r8-retrace",
+    language: "no",
+  },
+  {
+    slug: "android-r8-retrace",
+    language: "pl",
+  },
+  {
+    slug: "android-r8-retrace",
+    language: "pt",
+  },
+  {
+    slug: "android-r8-retrace",
+    language: "ru",
+  },
+  {
+    slug: "android-r8-retrace",
+    language: "sv",
+  },
+  {
+    slug: "android-r8-retrace",
+    language: "th",
+  },
+  {
+    slug: "android-r8-retrace",
+    language: "tr",
+  },
+  {
+    slug: "android-r8-retrace",
+    language: "vi",
+  },
+  {
+    slug: "android-r8-retrace",
+    language: "zh-CN",
+  },
+  {
+    slug: "android-r8-retrace",
+    language: "zh-TW",
+  },
+  {
     slug: "animated-avif-converter",
     language: "ar",
   },

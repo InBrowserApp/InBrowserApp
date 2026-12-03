@@ -1,0 +1,23 @@
+{
+  "chooseMapping": "Otwórz plik mapowania",
+  "changeMapping": "Zmień plik mapowania",
+  "dropHint": "lub upuść tutaj plik",
+  "privacy": "Ślad stosu i plik mapowania pozostają w tej przeglądarce.",
+  "example": "Wypróbuj przykład",
+  "input": "Zaciemniony ślad stosu",
+  "placeholder": "Wklej ślad stosu z Androida",
+  "retrace": "Odtwórz ślad stosu",
+  "working": "Odtwarzanie śladu stosu…",
+  "output": "Odtworzony ślad stosu",
+  "copy": "Kopiuj ślad stosu",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się odczytać pliku mapowania. Użyj pliku mapping.txt w kodowaniu UTF-8 z kompilacji, która wygenerowała ślad stosu.",
+  "unchanged": "Żaden wiersz się nie zmienił. Sprawdź, czy plik mapowania pochodzi z tej samej kompilacji.",
+  "partial": "Nie udało się zastosować części metadanych mapowania. Sprawdź wynik za pomocą narzędzia wiersza poleceń Android Retrace.",
+  "aboutTitle": "Odtwórz ślad stosu po awarii aplikacji na Androida",
+  "about": "Wklej ślad stosu Java lub Kotlin z Logcat lub narzędzia do raportowania awarii, otwórz pasujący plik mapping.txt i wybierz „Odtwórz ślad stosu”. Wynik zawiera pierwotne nazwy klas i metod oraz położenia w kodzie źródłowym, o ile zapisano je w mapowaniu. Narzędzie uwzględnia też ramki stosu metod rozwiniętych w miejscu wywołania i miejsca wywołania kodu wydzielonego przez R8.",
+  "mappingTitle": "Znajdź plik mapowania kompilacji, w której wystąpiła awaria",
+  "mapping": "Po lokalnej kompilacji w Gradle szukaj pliku pod ścieżką app/build/outputs/mapping/<variant>/mapping.txt. Użyj mapowania z dokładnie tej wersji i tego wariantu kompilacji, w których wystąpiła awaria. Inna kompilacja może używać tych samych skróconych nazw dla innego kodu.",
+  "resultsTitle": "Odczytaj odtworzony ślad stosu",
+  "results": "Numery wierszy w kodzie źródłowym zależą od informacji zapisanych przez R8 lub ProGuard w pliku mapowania. Ramki stosu, których nie obejmuje mapowanie, mogą pozostać bez zmian. Skopiuj wynik do systemu zgłoszeń lub porównaj go z kodem źródłowym projektu."
+}

@@ -1,0 +1,43 @@
+---
+import { resolveLocale } from "@workspace/tool-sdk"
+import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
+import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
+import Client from "./client"
+import noticeUrl from "./vendor/THIRD_PARTY_NOTICES.txt?url"
+import type { ToolMeta } from "@workspace/tool-sdk"
+import type English from "./messages/en.json"
+
+interface Props {
+  lang: string
+}
+
+const { lang } = Astro.props
+const meta = resolveLocale<ToolMeta>(
+  import.meta.glob("./meta/*.json", { eager: true, import: "default" }),
+  lang
+)!
+const messages = resolveLocale<typeof English>(
+  import.meta.glob("./messages/*.json", { eager: true, import: "default" }),
+  lang
+)!
+const { aboutTitle, about, mappingTitle, mapping, resultsTitle, results, ...ui } = messages
+const mappingPath = "app/build/outputs/mapping/<variant>/mapping.txt"
+const [mappingBefore, mappingAfter] = mapping.split(mappingPath)
+---
+
+<ToolPageShell title={meta.name} description={meta.description}>
+  <Client client:load messages={ui} />
+  <ToolArticle>
+    <h2>{aboutTitle}</h2>
+    <p>{about}</p>
+    <h2>{mappingTitle}</h2>
+    <p>{mappingBefore}<code class="wrap-anywhere" dir="ltr">{mappingPath}</code>{mappingAfter}</p>
+    <h2>{resultsTitle}</h2>
+    <p>{results}</p>
+    <p class="text-sm text-muted-foreground">
+      <a href="https://static.crates.io/crates/rs_retrace/rs_retrace-0.0.2.crate">Mozilla rs_retrace</a>
+      ·
+      <a href={noticeUrl}>MPL-2.0</a>
+    </p>
+  </ToolArticle>
+</ToolPageShell>

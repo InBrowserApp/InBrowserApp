@@ -1,0 +1,23 @@
+{
+  "chooseMapping": "Abrir archivo de mapeo",
+  "changeMapping": "Cambiar archivo de mapeo",
+  "dropHint": "o arrastra un archivo aquí",
+  "privacy": "La traza de pila y el archivo de mapeo se quedan en este navegador.",
+  "example": "Probar un ejemplo",
+  "input": "Traza de pila ofuscada",
+  "placeholder": "Pega una traza de pila de Android",
+  "retrace": "Reconstruir la traza de pila",
+  "working": "Reconstruyendo la traza de pila…",
+  "output": "Traza de pila reconstruida",
+  "copy": "Copiar la traza de pila",
+  "copied": "Copiado",
+  "failed": "No se ha podido leer este archivo de mapeo. Usa el mapping.txt en UTF-8 de la compilación que generó la traza de pila.",
+  "unchanged": "No ha cambiado ninguna línea. Comprueba que el archivo de mapeo sea de la misma compilación.",
+  "partial": "No se han podido aplicar algunos metadatos de la asignación. Comprueba el resultado con la herramienta de línea de comandos Retrace de Android.",
+  "aboutTitle": "Desofuscar la traza de pila de un fallo de Android",
+  "about": "Pega la traza de pila de Java o Kotlin que obtuviste en Logcat o en tu servicio de informes de fallos, abre el mapping.txt correspondiente y elige Reconstruir la traza de pila. El resultado recupera los nombres originales de las clases y los métodos y las ubicaciones en el código fuente si figuran en el mapeo. También tiene en cuenta las llamadas integradas mediante inlining y los puntos de llamada al código extraído por R8 (outlines).",
+  "mappingTitle": "Encontrar el archivo de mapeo de la compilación que falló",
+  "mapping": "Si compilaste localmente con Gradle, busca en app/build/outputs/mapping/<variant>/mapping.txt. Usa el archivo de mapeo de la versión y la variante exactas de la compilación que falló. Otra compilación puede reutilizar los mismos nombres abreviados para código distinto.",
+  "resultsTitle": "Leer la traza de pila reconstruida",
+  "results": "Los números de línea del código fuente dependen de lo que R8 o ProGuard hayan registrado en el archivo de mapeo. Los marcos que no figuren en el mapeo pueden quedar tal como estaban. Copia el resultado en tu gestor de incidencias o compáralo con el código fuente de tu proyecto."
+}

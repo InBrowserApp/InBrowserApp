@@ -1,0 +1,4 @@
+{
+  "name": "R8 Retrace pour Android",
+  "description": "Désobfusque les traces de pile Java et Kotlin sur Android avec le fichier mapping.txt de R8 ou de ProGuard correspondant. Retrouve les classes, les méthodes et les lignes du code source dans ton navigateur."
+}

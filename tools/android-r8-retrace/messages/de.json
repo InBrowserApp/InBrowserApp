@@ -1,0 +1,23 @@
+{
+  "chooseMapping": "Mapping-Datei öffnen",
+  "changeMapping": "Mapping-Datei wechseln",
+  "dropHint": "oder eine Datei hierher ziehen",
+  "privacy": "Stacktrace und Mapping-Datei bleiben in diesem Browser.",
+  "example": "Beispiel ausprobieren",
+  "input": "Verschleierter Stacktrace",
+  "placeholder": "Android-Stacktrace einfügen",
+  "retrace": "Stacktrace wiederherstellen",
+  "working": "Stacktrace wird wiederhergestellt …",
+  "output": "Wiederhergestellter Stacktrace",
+  "copy": "Stacktrace kopieren",
+  "copied": "Kopiert",
+  "failed": "Die Mapping-Datei konnte nicht gelesen werden. Verwende die UTF-8-codierte mapping.txt aus dem Build, der den Stacktrace erzeugt hat.",
+  "unchanged": "Keine Zeilen geändert. Prüfe, ob die Mapping-Datei aus demselben Build stammt.",
+  "partial": "Einige Mapping-Metadaten konnten nicht angewendet werden. Prüfe das Ergebnis mit dem Retrace-Kommandozeilentool für Android.",
+  "aboutTitle": "Einen verschleierten Android-Absturz-Stacktrace wiederherstellen",
+  "about": "Füge den Java- oder Kotlin-Stacktrace aus Logcat oder deinem Tool für Absturzberichte ein, öffne die passende mapping.txt und wähle „Stacktrace wiederherstellen“. Das Ergebnis zeigt die ursprünglichen Klassen- und Methodennamen sowie Quellcodepositionen, sofern sie in der Mapping-Datei enthalten sind. Dabei werden auch Stackframes von per Inlining eingebundenen Methoden und Aufrufstellen von durch R8 ausgelagertem Code berücksichtigt.",
+  "mappingTitle": "Die Mapping-Datei für den abgestürzten Build finden",
+  "mapping": "Bei einem lokalen Gradle-Build findest du sie unter app/build/outputs/mapping/<variant>/mapping.txt. Verwende die Mapping-Datei für genau die Version und Build-Variante, bei der der Absturz aufgetreten ist. Ein anderer Build kann dieselben Kurznamen für anderen Code verwenden.",
+  "resultsTitle": "Das Ergebnis lesen",
+  "results": "Die angezeigten Zeilennummern hängen davon ab, welche Informationen R8 oder ProGuard in der Mapping-Datei gespeichert hat. Stackframes ohne Eintrag können unverändert bleiben. Kopiere das Ergebnis in deinen Issue-Tracker oder vergleiche es mit dem Quellcode deines Projekts."
+}
