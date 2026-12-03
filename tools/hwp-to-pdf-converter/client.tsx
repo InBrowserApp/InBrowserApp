@@ -133,8 +133,10 @@ export default function Client({ messages: m }: { messages: Messages }) {
           </div>
         </div>
       </DocumentWorkspace>
-      <p className="mt-2 text-xs text-muted-foreground">{m.fidelity}</p>
-      <p className="mt-2 text-xs text-muted-foreground">{m.limitations}</p>
+      <div className="space-y-1.5 text-xs text-muted-foreground">
+        <p>{m.fidelity}</p>
+        <p>{m.limitations}</p>
+      </div>
     </>
   )
 }

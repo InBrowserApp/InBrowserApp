@@ -179,7 +179,7 @@ export function Batch({
                   className="size-4 shrink-0 text-muted-foreground"
                 />
               )}
-              <div className="min-w-0 flex-1 basis-40">
+              <div className="min-w-0 flex-1 basis-28">
                 <p className="text-sm font-medium wrap-anywhere">
                   <bdi>{source.name}</bdi>
                 </p>
