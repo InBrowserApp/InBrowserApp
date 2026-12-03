@@ -1,0 +1,28 @@
+diff --git a/lib/header.js b/lib/header.js
+index 0703c2c8174a2f864ee8e79d330c1ed5803a5b89..882185d3e5a5ebfee6337bb3cc5dc91db68092ca 100644
+--- a/lib/header.js
++++ b/lib/header.js
+@@ -157,8 +157,8 @@ function variablesList(buffer, recordId, version) {
+             // Read offset
+             let offset = buffer.readUint32();
+             if (version === 2) {
+-                notNetcdf(offset > 0, 'offsets larger than 4GB not supported');
+-                offset = buffer.readUint32();
++                offset = offset * 2 ** 32 + buffer.readUint32();
++                notNetcdf(!Number.isSafeInteger(offset), 'offset exceeds JavaScript integer precision');
+             }
+             let record = false;
+             // Count amount of record variables
+diff --git a/src/header.ts b/src/header.ts
+index 14343285abf452cd32b57437883ecabfad545580..c8815a315c654b6074431adfd05397fabdf68813 100644
+--- a/src/header.ts
++++ b/src/header.ts
+@@ -262,6 +262,6 @@ function variablesList(
+       // Read offset
+       let offset = buffer.readUint32();
+       if (version === 2) {
+-        notNetcdf(offset > 0, 'offsets larger than 4GB not supported');
+-        offset = buffer.readUint32();
++        offset = offset * 2 ** 32 + buffer.readUint32();
++        notNetcdf(!Number.isSafeInteger(offset), 'offset exceeds JavaScript integer precision');
+       }

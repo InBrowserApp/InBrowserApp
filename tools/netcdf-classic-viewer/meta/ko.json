@@ -1,0 +1,4 @@
+{
+  "name": "NetCDF Classic 뷰어",
+  "description": "브라우저에서 NetCDF Classic .nc 파일을 엽니다. CDF-1 및 CDF-2의 변수, 차원, 속성을 살펴보고 처음 저장된 값들을 미리 볼 수 있습니다."
+}

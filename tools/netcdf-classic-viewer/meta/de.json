@@ -1,0 +1,4 @@
+{
+  "name": "NetCDF Classic Viewer",
+  "description": "NetCDF-Classic-Dateien (.nc) im Browser öffnen. CDF-1- und CDF-2-Variablen, Dimensionen und Attribute untersuchen und eine Vorschau der zuerst gespeicherten Werte anzeigen."
+}

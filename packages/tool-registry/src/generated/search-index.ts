@@ -65460,6 +65460,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "netcdf-classic-viewer",
+    category: "developer",
+    icon: "database",
+    tags: [
+      "netcdf",
+      "netcdf classic",
+      "nc",
+      "cdf-1",
+      "cdf-2",
+      "climate data",
+      "dataset",
+    ],
+    locales: {
+      ar: {
+        name: "عارض NetCDF Classic",
+        description:
+          "افتح ملفات NetCDF Classic ذات الامتداد ‎.nc‎ في متصفحك. افحص متغيرات CDF-1 وCDF-2 وأبعادها وسماتها، وعاين أولى القيم المخزنة.",
+      },
+      de: {
+        name: "NetCDF Classic Viewer",
+        description:
+          "NetCDF-Classic-Dateien (.nc) im Browser öffnen. CDF-1- und CDF-2-Variablen, Dimensionen und Attribute untersuchen und eine Vorschau der zuerst gespeicherten Werte anzeigen.",
+      },
+      en: {
+        name: "NetCDF Classic Viewer",
+        description:
+          "Open NetCDF Classic .nc files in your browser. Inspect CDF-1 and CDF-2 variables, dimensions, and attributes, and preview the first stored values.",
+      },
+      es: {
+        name: "Visor de NetCDF Classic",
+        description:
+          "Abre archivos NetCDF Classic .nc en el navegador. Inspecciona las variables, dimensiones y atributos de CDF-1 y CDF-2 y previsualiza los primeros valores almacenados.",
+      },
+      fr: {
+        name: "Visionneuse NetCDF Classic",
+        description:
+          "Ouvrez des fichiers NetCDF Classic .nc dans votre navigateur. Examinez les variables, dimensions et attributs CDF-1 et CDF-2 et prévisualisez les premières valeurs stockées.",
+      },
+      he: {
+        name: "מציג NetCDF Classic",
+        description:
+          "פתיחת קובצי NetCDF Classic בסיומת ‎.nc‎ בדפדפן. אפשר לבחון משתנים, ממדים ומאפיינים בפורמטים CDF-1 ו־CDF-2 ולהציג תצוגה מקדימה של הערכים הראשונים המאוחסנים.",
+      },
+      hi: {
+        name: "NetCDF Classic व्यूअर",
+        description:
+          "ब्राउज़र में NetCDF Classic की .nc फ़ाइलें खोलें। CDF-1 और CDF-2 के चर, आयाम और एट्रिब्यूट देखें और शुरुआती संग्रहित मानों का पूर्वावलोकन करें।",
+      },
+      id: {
+        name: "Penampil NetCDF Classic",
+        description:
+          "Buka file NetCDF Classic .nc di browser. Periksa variabel, dimensi, dan atribut CDF-1 dan CDF-2, serta lihat pratinjau nilai tersimpan pertama.",
+      },
+      it: {
+        name: "Visualizzatore NetCDF Classic",
+        description:
+          "Apri i file NetCDF Classic .nc nel browser. Esamina variabili, dimensioni e attributi CDF-1 e CDF-2 e visualizza un’anteprima dei primi valori memorizzati.",
+      },
+      ja: {
+        name: "NetCDF Classic ビューアー",
+        description:
+          "ブラウザーで NetCDF Classic の .nc ファイルを開きます。CDF-1 と CDF-2 の変数、次元、属性を調べ、先頭に格納された値をプレビューできます。",
+      },
+      ko: {
+        name: "NetCDF Classic 뷰어",
+        description:
+          "브라우저에서 NetCDF Classic .nc 파일을 엽니다. CDF-1 및 CDF-2의 변수, 차원, 속성을 살펴보고 처음 저장된 값들을 미리 볼 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar NetCDF Classic",
+        description:
+          "Buka fail NetCDF Classic .nc dalam pelayar anda. Periksa pemboleh ubah, dimensi dan atribut CDF-1 dan CDF-2, serta pratonton nilai terawal yang disimpan.",
+      },
+      nl: {
+        name: "NetCDF Classic Viewer",
+        description:
+          "Open NetCDF Classic .nc-bestanden in je browser. Bekijk CDF-1- en CDF-2-variabelen, dimensies en attributen en bekijk een voorbeeld van de eerst opgeslagen waarden.",
+      },
+      no: {
+        name: "NetCDF Classic-visning",
+        description:
+          "Åpne NetCDF Classic-filer (.nc) i nettleseren. Undersøk CDF-1- og CDF-2-variabler, dimensjoner og attributter, og forhåndsvis de første lagrede verdiene.",
+      },
+      pl: {
+        name: "NetCDF Classic Viewer",
+        description:
+          "Otwieraj pliki NetCDF Classic .nc w przeglądarce. Przeglądaj zmienne, wymiary i atrybuty CDF-1 oraz CDF-2, a także pierwsze zapisane wartości.",
+      },
+      pt: {
+        name: "Visualizador NetCDF Classic",
+        description:
+          "Abra arquivos NetCDF Classic .nc no navegador. Inspecione variáveis, dimensões e atributos CDF-1 e CDF-2 e visualize os primeiros valores armazenados.",
+      },
+      ru: {
+        name: "NetCDF Classic Viewer",
+        description:
+          "Открывайте файлы NetCDF Classic .nc в браузере. Изучайте переменные, измерения и атрибуты CDF-1 и CDF-2 и просматривайте первые сохранённые значения.",
+      },
+      sv: {
+        name: "NetCDF Classic-visare",
+        description:
+          "Öppna NetCDF Classic-filer (.nc) i webbläsaren. Granska variabler, dimensioner och attribut i CDF-1 och CDF-2 och förhandsvisa de första lagrade värdena.",
+      },
+      th: {
+        name: "ตัวดู NetCDF Classic",
+        description:
+          "เปิดไฟล์ NetCDF Classic .nc ในเบราว์เซอร์ ตรวจสอบตัวแปร มิติ และแอตทริบิวต์ของ CDF-1 และ CDF-2 พร้อมดูตัวอย่างค่าแรกที่จัดเก็บไว้",
+      },
+      tr: {
+        name: "NetCDF Classic Viewer",
+        description:
+          "NetCDF Classic .nc dosyalarını tarayıcınızda açın. CDF-1 ve CDF-2 değişkenlerini, boyutlarını ve özniteliklerini inceleyin; ilk saklanan değerleri önizleyin.",
+      },
+      vi: {
+        name: "Trình xem NetCDF Classic",
+        description:
+          "Mở tệp NetCDF Classic .nc trong trình duyệt. Kiểm tra các biến, chiều và thuộc tính CDF-1 và CDF-2, đồng thời xem trước những giá trị đầu tiên được lưu.",
+      },
+      "zh-CN": {
+        name: "NetCDF Classic 查看器",
+        description:
+          "在浏览器中打开 NetCDF Classic .nc 文件。查看 CDF-1 和 CDF-2 文件中的变量、维度和属性，并预览开头存储的值。",
+      },
+      "zh-TW": {
+        name: "NetCDF Classic 檢視器",
+        description:
+          "在瀏覽器中開啟 NetCDF Classic .nc 檔案。查看 CDF-1 和 CDF-2 的變數、維度及屬性，並預覽開頭儲存的值。",
+      },
+    },
+  },
+  {
     slug: "nfo-viewer",
     category: "document",
     icon: "file-text",

@@ -516,6 +516,7 @@
     "@tool/musicxml-viewer": "workspace:*",
     "@tool/my-ip-address": "workspace:*",
     "@tool/nanoid-generator": "workspace:*",
+    "@tool/netcdf-classic-viewer": "workspace:*",
     "@tool/nfo-viewer": "workspace:*",
     "@tool/nft-metadata-batch-checker": "workspace:*",
     "@tool/nft-metadata-viewer": "workspace:*",

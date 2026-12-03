@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem NetCDF Classic",
+  "description": "Mở tệp NetCDF Classic .nc trong trình duyệt. Kiểm tra các biến, chiều và thuộc tính CDF-1 và CDF-2, đồng thời xem trước những giá trị đầu tiên được lưu."
+}
