@@ -3403,6 +3403,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "textgrid-editor",
   },
   {
+    category: "image",
+    name: "מיזוג ופיצול קובצי TIFF",
+    slug: "tiff-merger-splitter",
+  },
+  {
     category: "3d-cad",
     name: "מתכנן פריסת אריחים",
     slug: "tile-layout-planner",

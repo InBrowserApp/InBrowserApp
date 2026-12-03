@@ -3403,6 +3403,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "textgrid-editor",
   },
   {
+    category: "image",
+    name: "Fusionner et diviser des fichiers TIFF",
+    slug: "tiff-merger-splitter",
+  },
+  {
     category: "3d-cad",
     name: "Plan de pose du carrelage",
     slug: "tile-layout-planner",

@@ -62562,6 +62562,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "tiff-merger-splitter",
+    language: "ar",
+  },
+  {
+    slug: "tiff-merger-splitter",
+    language: "de",
+  },
+  {
+    slug: "tiff-merger-splitter",
+    language: "en",
+  },
+  {
+    slug: "tiff-merger-splitter",
+    language: "es",
+  },
+  {
+    slug: "tiff-merger-splitter",
+    language: "fr",
+  },
+  {
+    slug: "tiff-merger-splitter",
+    language: "he",
+  },
+  {
+    slug: "tiff-merger-splitter",
+    language: "hi",
+  },
+  {
+    slug: "tiff-merger-splitter",
+    language: "id",
+  },
+  {
+    slug: "tiff-merger-splitter",
+    language: "it",
+  },
+  {
+    slug: "tiff-merger-splitter",
+    language: "ja",
+  },
+  {
+    slug: "tiff-merger-splitter",
+    language: "ko",
+  },
+  {
+    slug: "tiff-merger-splitter",
+    language: "ms",
+  },
+  {
+    slug: "tiff-merger-splitter",
+    language: "nl",
+  },
+  {
+    slug: "tiff-merger-splitter",
+    language: "no",
+  },
+  {
+    slug: "tiff-merger-splitter",
+    language: "pl",
+  },
+  {
+    slug: "tiff-merger-splitter",
+    language: "pt",
+  },
+  {
+    slug: "tiff-merger-splitter",
+    language: "ru",
+  },
+  {
+    slug: "tiff-merger-splitter",
+    language: "sv",
+  },
+  {
+    slug: "tiff-merger-splitter",
+    language: "th",
+  },
+  {
+    slug: "tiff-merger-splitter",
+    language: "tr",
+  },
+  {
+    slug: "tiff-merger-splitter",
+    language: "vi",
+  },
+  {
+    slug: "tiff-merger-splitter",
+    language: "zh-CN",
+  },
+  {
+    slug: "tiff-merger-splitter",
+    language: "zh-TW",
+  },
+  {
     slug: "tile-layout-planner",
     language: "ar",
   },

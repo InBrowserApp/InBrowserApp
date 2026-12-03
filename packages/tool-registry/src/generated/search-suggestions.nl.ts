@@ -3403,6 +3403,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "textgrid-editor",
   },
   {
+    category: "image",
+    name: "TIFF samenvoegen en splitsen",
+    slug: "tiff-merger-splitter",
+  },
+  {
     category: "3d-cad",
     name: "Tegelplanner",
     slug: "tile-layout-planner",

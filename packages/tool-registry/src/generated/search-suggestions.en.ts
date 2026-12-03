@@ -3403,6 +3403,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "textgrid-editor",
   },
   {
+    category: "image",
+    name: "TIFF Merger and Splitter",
+    slug: "tiff-merger-splitter",
+  },
+  {
     category: "3d-cad",
     name: "Tile Layout Planner",
     slug: "tile-layout-planner",
