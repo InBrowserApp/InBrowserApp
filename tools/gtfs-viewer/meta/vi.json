@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem GTFS",
+  "description": "Mở tệp ZIP GTFS trực tuyến để xem các tuyến và điểm dừng trên bản đồ, duyệt chuyến theo ngày vận hành và kiểm tra giờ đến, giờ đi. Tệp ZIP luôn nằm trên thiết bị của bạn."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore GTFS",
+  "description": "Apri online un file ZIP GTFS per visualizzare linee e fermate sulla mappa, consultare le corse per data di servizio e verificare gli orari di arrivo e partenza. Il file ZIP resta sul tuo dispositivo."
+}

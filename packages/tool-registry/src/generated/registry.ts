@@ -36596,6 +36596,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "gtfs-viewer",
+    category: "geo",
+    icon: "route",
+    tags: [
+      "gtfs",
+      "schedule",
+      "timetable",
+      "transit",
+      "bus",
+      "route map",
+      "stops",
+      "trips",
+      "zip",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض GTFS",
+        description:
+          "افتح ملف GTFS ZIP عبر الإنترنت لعرض خطوط النقل ومحطاته على الخريطة، وتصفح الرحلات حسب تاريخ التشغيل، وفحص أوقات الوصول والمغادرة. يبقى ملف ZIP على جهازك.",
+      },
+      de: {
+        name: "GTFS-Betrachter",
+        description:
+          "Eine GTFS-ZIP-Datei online öffnen, Linien und Haltestellen auf der Karte anzeigen, Fahrten nach Betriebstag durchsuchen und Ankunfts- und Abfahrtszeiten prüfen. Die ZIP-Datei bleibt auf Ihrem Gerät.",
+      },
+      en: {
+        name: "GTFS Viewer",
+        description:
+          "Open a GTFS ZIP online to map transit routes and stops, browse trips by service date, and inspect arrival and departure times. Your ZIP stays on your device.",
+      },
+      es: {
+        name: "Visor GTFS",
+        description:
+          "Abre un ZIP de GTFS en línea para ver rutas y paradas en el mapa, consultar viajes por fecha de servicio y revisar los horarios de llegada y salida. El ZIP se queda en tu dispositivo.",
+      },
+      fr: {
+        name: "Visionneuse GTFS",
+        description:
+          "Ouvrez un fichier ZIP GTFS en ligne pour afficher les lignes et les arrêts sur une carte, filtrer les trajets par date et consulter les horaires. Le fichier ZIP reste sur votre appareil.",
+      },
+      he: {
+        name: "מציג נתוני GTFS",
+        description:
+          "פתחו קובץ ZIP של GTFS בדפדפן כדי לראות קווים ותחנות במפה, לעיין בנסיעות לפי תאריך שירות ולבדוק זמני הגעה ויציאה. הקובץ נשאר במכשיר שלכם.",
+      },
+      hi: {
+        name: "GTFS व्यूअर",
+        description:
+          "GTFS ZIP फ़ाइल ऑनलाइन खोलकर सार्वजनिक परिवहन के रूट और स्टॉप नक्शे पर देखें। सेवा की तारीख़ के अनुसार फेरे खोजें और आगमन व प्रस्थान के समय जाँचें। ZIP फ़ाइल आपके डिवाइस पर ही रहती है।",
+      },
+      id: {
+        name: "Penampil GTFS",
+        description:
+          "Buka ZIP GTFS secara online untuk melihat rute dan titik pemberhentian di peta, menelusuri perjalanan menurut tanggal layanan, serta memeriksa waktu tiba dan berangkat. Berkas ZIP tetap di perangkat Anda.",
+      },
+      it: {
+        name: "Visualizzatore GTFS",
+        description:
+          "Apri online un file ZIP GTFS per visualizzare linee e fermate sulla mappa, consultare le corse per data di servizio e verificare gli orari di arrivo e partenza. Il file ZIP resta sul tuo dispositivo.",
+      },
+      ja: {
+        name: "GTFS 時刻表・路線図ビューアー",
+        description:
+          "GTFS の ZIP ファイルをブラウザーで開き、公共交通の路線と停留所を地図に表示できます。運行日で便を絞り込み、到着・出発時刻を確認できます。ZIP ファイルは端末内で処理されます。",
+      },
+      ko: {
+        name: "GTFS 뷰어",
+        description:
+          "온라인에서 GTFS ZIP을 열어 대중교통 노선과 정류장을 지도에서 확인하고, 운행일별 운행편의 도착·출발 시간을 살펴보세요. ZIP 파일은 사용자의 기기에만 남습니다.",
+      },
+      ms: {
+        name: "Pemapar GTFS",
+        description:
+          "Buka fail ZIP GTFS dalam talian untuk melihat laluan dan hentian pada peta, menapis perjalanan mengikut tarikh operasi dan menyemak waktu tiba dan berlepas. Fail ZIP kekal pada peranti anda.",
+      },
+      nl: {
+        name: "GTFS-viewer",
+        description:
+          "Open een GTFS-zipbestand online om ov-lijnen en haltes op de kaart te bekijken, ritten per rijdatum te vinden en aankomst- en vertrektijden te controleren. Het bestand blijft op je apparaat.",
+      },
+      no: {
+        name: "GTFS-viser",
+        description:
+          "Åpne en GTFS-fil i ZIP-format i nettleseren. Se linjer og holdeplasser på kartet, finn turer etter driftsdag og kontroller ankomst- og avgangstider. ZIP-filen blir på enheten din.",
+      },
+      pl: {
+        name: "Przeglądarka GTFS",
+        description:
+          "Otwórz plik ZIP z danymi GTFS w przeglądarce. Zobacz linie i przystanki na mapie, wybierz dzień kursowania i sprawdź godziny przyjazdu i odjazdu. Plik pozostaje na Twoim urządzeniu.",
+      },
+      pt: {
+        name: "Visualizador GTFS",
+        description:
+          "Abra um ZIP GTFS online para ver linhas e paradas no mapa, consultar viagens por data de operação e conferir os horários de chegada e partida. O ZIP fica no seu dispositivo.",
+      },
+      ru: {
+        name: "Просмотр GTFS",
+        description:
+          "Откройте архив GTFS ZIP онлайн, чтобы увидеть маршруты и остановки на карте, выбрать рейсы по дате и проверить время прибытия и отправления. Архив остаётся на вашем устройстве.",
+      },
+      sv: {
+        name: "GTFS-visare",
+        description:
+          "Öppna en GTFS ZIP-fil online för att visa linjer och hållplatser på en karta, filtrera turer efter trafikdag och granska ankomst- och avgångstider. ZIP-filen stannar på din enhet.",
+      },
+      th: {
+        name: "โปรแกรมดู GTFS",
+        description:
+          "เปิดไฟล์ ZIP ของ GTFS ออนไลน์เพื่อดูเส้นทางและจุดจอดขนส่งสาธารณะบนแผนที่ เลือกดูเที่ยวบริการตามวันที่ให้บริการ และตรวจเวลาเข้าและออกจากแต่ละจุดจอด ไฟล์ ZIP จะอยู่ในอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "GTFS Görüntüleyici",
+        description:
+          "GTFS ZIP dosyasını çevrimiçi açarak toplu taşıma hatlarını ve duraklarını haritada görün, tarihe göre seferlere göz atın ve varış ile kalkış saatlerini inceleyin. ZIP dosyası cihazınızda kalır.",
+      },
+      vi: {
+        name: "Trình xem GTFS",
+        description:
+          "Mở tệp ZIP GTFS trực tuyến để xem các tuyến và điểm dừng trên bản đồ, duyệt chuyến theo ngày vận hành và kiểm tra giờ đến, giờ đi. Tệp ZIP luôn nằm trên thiết bị của bạn.",
+      },
+      "zh-CN": {
+        name: "GTFS 查看器",
+        description:
+          "在线打开 GTFS ZIP，在地图上查看公共交通线路和站点，按运营日期浏览班次，并查看到站和离站时间。ZIP 文件始终保存在您的设备上。",
+      },
+      "zh-TW": {
+        name: "GTFS 檢視器",
+        description:
+          "線上開啟 GTFS ZIP，在地圖上查看大眾運輸路線和站點，依營運日期瀏覽班次，並核對到站與離站時間。ZIP 檔案會留在你的裝置上。",
+      },
+    },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: ["geojson-viewer", "archive-viewer", "csv-to-json-converter"],
+  },
+  {
     slug: "guitar-chord-finder",
     category: "music",
     icon: "guitar",
@@ -135926,6 +136062,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "loan-amortization-calculator",
       "compound-interest-calculator",
     ],
+  },
+  "gtfs-viewer": {
+    slug: "gtfs-viewer",
+    category: "geo",
+    icon: "route",
+    tags: [
+      "gtfs",
+      "schedule",
+      "timetable",
+      "transit",
+      "bus",
+      "route map",
+      "stops",
+      "trips",
+      "zip",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض GTFS",
+        description:
+          "افتح ملف GTFS ZIP عبر الإنترنت لعرض خطوط النقل ومحطاته على الخريطة، وتصفح الرحلات حسب تاريخ التشغيل، وفحص أوقات الوصول والمغادرة. يبقى ملف ZIP على جهازك.",
+      },
+      de: {
+        name: "GTFS-Betrachter",
+        description:
+          "Eine GTFS-ZIP-Datei online öffnen, Linien und Haltestellen auf der Karte anzeigen, Fahrten nach Betriebstag durchsuchen und Ankunfts- und Abfahrtszeiten prüfen. Die ZIP-Datei bleibt auf Ihrem Gerät.",
+      },
+      en: {
+        name: "GTFS Viewer",
+        description:
+          "Open a GTFS ZIP online to map transit routes and stops, browse trips by service date, and inspect arrival and departure times. Your ZIP stays on your device.",
+      },
+      es: {
+        name: "Visor GTFS",
+        description:
+          "Abre un ZIP de GTFS en línea para ver rutas y paradas en el mapa, consultar viajes por fecha de servicio y revisar los horarios de llegada y salida. El ZIP se queda en tu dispositivo.",
+      },
+      fr: {
+        name: "Visionneuse GTFS",
+        description:
+          "Ouvrez un fichier ZIP GTFS en ligne pour afficher les lignes et les arrêts sur une carte, filtrer les trajets par date et consulter les horaires. Le fichier ZIP reste sur votre appareil.",
+      },
+      he: {
+        name: "מציג נתוני GTFS",
+        description:
+          "פתחו קובץ ZIP של GTFS בדפדפן כדי לראות קווים ותחנות במפה, לעיין בנסיעות לפי תאריך שירות ולבדוק זמני הגעה ויציאה. הקובץ נשאר במכשיר שלכם.",
+      },
+      hi: {
+        name: "GTFS व्यूअर",
+        description:
+          "GTFS ZIP फ़ाइल ऑनलाइन खोलकर सार्वजनिक परिवहन के रूट और स्टॉप नक्शे पर देखें। सेवा की तारीख़ के अनुसार फेरे खोजें और आगमन व प्रस्थान के समय जाँचें। ZIP फ़ाइल आपके डिवाइस पर ही रहती है।",
+      },
+      id: {
+        name: "Penampil GTFS",
+        description:
+          "Buka ZIP GTFS secara online untuk melihat rute dan titik pemberhentian di peta, menelusuri perjalanan menurut tanggal layanan, serta memeriksa waktu tiba dan berangkat. Berkas ZIP tetap di perangkat Anda.",
+      },
+      it: {
+        name: "Visualizzatore GTFS",
+        description:
+          "Apri online un file ZIP GTFS per visualizzare linee e fermate sulla mappa, consultare le corse per data di servizio e verificare gli orari di arrivo e partenza. Il file ZIP resta sul tuo dispositivo.",
+      },
+      ja: {
+        name: "GTFS 時刻表・路線図ビューアー",
+        description:
+          "GTFS の ZIP ファイルをブラウザーで開き、公共交通の路線と停留所を地図に表示できます。運行日で便を絞り込み、到着・出発時刻を確認できます。ZIP ファイルは端末内で処理されます。",
+      },
+      ko: {
+        name: "GTFS 뷰어",
+        description:
+          "온라인에서 GTFS ZIP을 열어 대중교통 노선과 정류장을 지도에서 확인하고, 운행일별 운행편의 도착·출발 시간을 살펴보세요. ZIP 파일은 사용자의 기기에만 남습니다.",
+      },
+      ms: {
+        name: "Pemapar GTFS",
+        description:
+          "Buka fail ZIP GTFS dalam talian untuk melihat laluan dan hentian pada peta, menapis perjalanan mengikut tarikh operasi dan menyemak waktu tiba dan berlepas. Fail ZIP kekal pada peranti anda.",
+      },
+      nl: {
+        name: "GTFS-viewer",
+        description:
+          "Open een GTFS-zipbestand online om ov-lijnen en haltes op de kaart te bekijken, ritten per rijdatum te vinden en aankomst- en vertrektijden te controleren. Het bestand blijft op je apparaat.",
+      },
+      no: {
+        name: "GTFS-viser",
+        description:
+          "Åpne en GTFS-fil i ZIP-format i nettleseren. Se linjer og holdeplasser på kartet, finn turer etter driftsdag og kontroller ankomst- og avgangstider. ZIP-filen blir på enheten din.",
+      },
+      pl: {
+        name: "Przeglądarka GTFS",
+        description:
+          "Otwórz plik ZIP z danymi GTFS w przeglądarce. Zobacz linie i przystanki na mapie, wybierz dzień kursowania i sprawdź godziny przyjazdu i odjazdu. Plik pozostaje na Twoim urządzeniu.",
+      },
+      pt: {
+        name: "Visualizador GTFS",
+        description:
+          "Abra um ZIP GTFS online para ver linhas e paradas no mapa, consultar viagens por data de operação e conferir os horários de chegada e partida. O ZIP fica no seu dispositivo.",
+      },
+      ru: {
+        name: "Просмотр GTFS",
+        description:
+          "Откройте архив GTFS ZIP онлайн, чтобы увидеть маршруты и остановки на карте, выбрать рейсы по дате и проверить время прибытия и отправления. Архив остаётся на вашем устройстве.",
+      },
+      sv: {
+        name: "GTFS-visare",
+        description:
+          "Öppna en GTFS ZIP-fil online för att visa linjer och hållplatser på en karta, filtrera turer efter trafikdag och granska ankomst- och avgångstider. ZIP-filen stannar på din enhet.",
+      },
+      th: {
+        name: "โปรแกรมดู GTFS",
+        description:
+          "เปิดไฟล์ ZIP ของ GTFS ออนไลน์เพื่อดูเส้นทางและจุดจอดขนส่งสาธารณะบนแผนที่ เลือกดูเที่ยวบริการตามวันที่ให้บริการ และตรวจเวลาเข้าและออกจากแต่ละจุดจอด ไฟล์ ZIP จะอยู่ในอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "GTFS Görüntüleyici",
+        description:
+          "GTFS ZIP dosyasını çevrimiçi açarak toplu taşıma hatlarını ve duraklarını haritada görün, tarihe göre seferlere göz atın ve varış ile kalkış saatlerini inceleyin. ZIP dosyası cihazınızda kalır.",
+      },
+      vi: {
+        name: "Trình xem GTFS",
+        description:
+          "Mở tệp ZIP GTFS trực tuyến để xem các tuyến và điểm dừng trên bản đồ, duyệt chuyến theo ngày vận hành và kiểm tra giờ đến, giờ đi. Tệp ZIP luôn nằm trên thiết bị của bạn.",
+      },
+      "zh-CN": {
+        name: "GTFS 查看器",
+        description:
+          "在线打开 GTFS ZIP，在地图上查看公共交通线路和站点，按运营日期浏览班次，并查看到站和离站时间。ZIP 文件始终保存在您的设备上。",
+      },
+      "zh-TW": {
+        name: "GTFS 檢視器",
+        description:
+          "線上開啟 GTFS ZIP，在地圖上查看大眾運輸路線和站點，依營運日期瀏覽班次，並核對到站與離站時間。ZIP 檔案會留在你的裝置上。",
+      },
+    },
+    relatedGroups: ["geospatial-file-viewing"],
+    relatedTools: ["geojson-viewer", "archive-viewer", "csv-to-json-converter"],
   },
   "guitar-chord-finder": {
     slug: "guitar-chord-finder",

@@ -1,0 +1,4 @@
+{
+  "name": "GTFS-viser",
+  "description": "Åpne en GTFS-fil i ZIP-format i nettleseren. Se linjer og holdeplasser på kartet, finn turer etter driftsdag og kontroller ankomst- og avgangstider. ZIP-filen blir på enheten din."
+}

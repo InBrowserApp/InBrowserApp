@@ -1393,6 +1393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gross-margin-markup-calculator",
   },
   {
+    category: "geo",
+    name: "Przeglądarka GTFS",
+    slug: "gtfs-viewer",
+  },
+  {
     category: "music",
     name: "Wyszukiwarka akordów gitarowych",
     slug: "guitar-chord-finder",

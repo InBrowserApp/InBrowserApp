@@ -1,0 +1,4 @@
+{
+  "name": "GTFS-visare",
+  "description": "Öppna en GTFS ZIP-fil online för att visa linjer och hållplatser på en karta, filtrera turer efter trafikdag och granska ankomst- och avgångstider. ZIP-filen stannar på din enhet."
+}
