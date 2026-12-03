@@ -5,6 +5,7 @@ import {
   mapPrimaryAudioToAAC,
 } from "@workspace/local-media/frame"
 import { mosaicRegion } from "./geometry"
+import { motionExpression, movingRegion, type Keyframe } from "./motion"
 import type { FrameSize } from "@workspace/local-media/frame"
 import type { Box } from "./geometry"
 
@@ -22,17 +23,24 @@ export async function pixelateVideo(
   size: FrameSize,
   box: Box,
   blockSize: number,
-  signal: AbortSignal
+  signal: AbortSignal,
+  keyframes: readonly Keyframe[] = []
 ) {
   const { ffmpeg, input, close } = await openLocalMedia(file, signal)
   try {
     const video = await inspectVideoTrack(ffmpeg, input)
     const audio = await mapPrimaryAudioToAAC(ffmpeg, input)
-    const { x, y, width, height, columns, rows } = mosaicRegion(
-      box,
-      size,
-      blockSize
-    )
+    const [first, ...rest] = keyframes
+    const region = first
+      ? movingRegion(box, size, blockSize)
+      : mosaicRegion(box, size, blockSize)
+    const { width, height, columns, rows } = region
+    const x = first
+      ? motionExpression([first, ...rest], "x", size.width, width)
+      : region.x
+    const y = first
+      ? motionExpression([first, ...rest], "y", size.height, height)
+      : region.y
     const graph = [
       `[0:${video.index}]scale=${size.width}:${size.height},setsar=1,split[base][area]`,
       `[area]crop=${width}:${height}:${x}:${y}:exact=1,scale=${columns}:${rows}:flags=area,scale=${width}:${height}:flags=neighbor[tiles]`,

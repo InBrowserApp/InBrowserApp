@@ -17,5 +17,10 @@
   "failed": "No se pudo exportar el MP4. Inténtalo de nuevo o elige otro video.",
   "ready": "MP4 listo",
   "preview": "Vista previa del video pixelado",
-  "download": "Descargar MP4"
+  "download": "Descargar MP4",
+  "keyframes": "Fotogramas clave",
+  "addKeyframe": "Añadir fotograma clave",
+  "removeKeyframe": "Quitar fotograma clave",
+  "keyframeAt": "Fotograma clave en {time}",
+  "keyframeHint": "Añade un fotograma clave, ve a otro momento y mueve el recuadro para añadir otro. El recuadro tiene el mismo tamaño en todos los fotogramas clave."
 }

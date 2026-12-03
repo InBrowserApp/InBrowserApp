@@ -17,5 +17,10 @@
   "failed": "Impossibile esportare il file MP4. Riprova o scegli un altro video.",
   "ready": "MP4 pronto",
   "preview": "Anteprima del video pixelizzato",
-  "download": "Scarica MP4"
+  "download": "Scarica MP4",
+  "keyframes": "Fotogrammi chiave",
+  "addKeyframe": "Aggiungi fotogramma chiave",
+  "removeKeyframe": "Rimuovi fotogramma chiave",
+  "keyframeAt": "Fotogramma chiave a {time}",
+  "keyframeHint": "Aggiungi un fotogramma chiave, passa a un altro punto del video e sposta il riquadro per aggiungerne un altro. La dimensione del riquadro è uguale per tutti i fotogrammi chiave."
 }

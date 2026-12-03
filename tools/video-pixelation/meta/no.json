@@ -1,4 +1,4 @@
 {
   "name": "Pikseler video",
-  "description": "Pikseler et fast område i en MP4-, MOV-, WebM- eller MKV-video. Flytt mosaikkruten, juster rutens størrelse og blokkstørrelsen, og eksporter en MP4 i nettleseren."
+  "description": "Pikseler et fast område eller la mosaikken følge et objekt i bevegelse ved hjelp av nøkkelbilder. Forhåndsvis effekten over ansikter eller bilskilt, og eksporter en MP4-fil i nettleseren."
 }

@@ -2,11 +2,14 @@
 
 1. Pilih atau seret dan lepaskan video MP4, MOV, WebM atau MKV.
 2. Seret kotak mozek ke bahagian gambar yang ingin ditutup. Ubah saiz kotak dengan pemegangnya, kemudian laraskan **Saiz blok** untuk menentukan sejauh mana perincian masih kelihatan di dalamnya.
-3. Pilih **Eksport MP4**, mainkan hasilnya, kemudian pilih **Muat turun MP4**. Pelayar memproses video pada peranti anda.
+3. Untuk menutup objek bergerak, tetapkan beberapa kedudukan dengan **Tambah bingkai utama** dalam kawalan masa. Untuk bahagian yang tidak bergerak, tetapkan kedudukan kotak sekali sahaja.
+4. Pilih **Eksport MP4**, mainkan hasilnya, kemudian pilih **Muat turun MP4**. Pelayar memproses video pada peranti anda.
 
-## Apakah yang boleh ditutup dengan mozek tetap?
+## Cara menutup objek bergerak dengan mozek
 
-Kotak mozek tetap sesuai untuk menyamarkan nama akaun, bar alat atau sudut rakaman skrin. Kedudukan kotak kekal sama pada setiap bingkai. Jika **Masa pratonton** tersedia, semak beberapa bahagian klip untuk memastikan butiran yang ingin ditutup kekal di dalam kotak.
+Gunakan **Masa pratonton** untuk mencari titik masa apabila wajah atau nombor plat mula perlu ditutup. Letakkan mozek dan pilih **Tambah bingkai utama**. Lompat ke masa lain dan seret kotak ke kedudukan baharu. Alat ini menggerakkan mozek dalam garis lurus antara kedudukan yang ditetapkan. Sebelum bingkai utama pertama dan selepas bingkai utama terakhir, kotak kekal di kedudukan bingkai utama yang terdekat. Tambah satu lagi kedudukan apabila objek berubah arah dan semak bingkai di antara bingkai utama. Saiz kotak dan saiz blok digunakan pada seluruh klip.
+
+Bingkai utama tersedia jika pelayar boleh melompat ke masa lain dalam video sumber. Jika anda hanya dapat melihat satu bingkai pratonton, gunakan kotak tetap atau buka video yang pelayar boleh mainkan dari pelbagai titik masa.
 
 ## Apakah yang dikekalkan dalam video yang dieksport?
 

@@ -17,5 +17,10 @@
   "failed": "Kunne ikke eksportere MP4-filen. Prøv på nytt eller velg en annen video.",
   "ready": "MP4-filen er klar",
   "preview": "Forhåndsvis den pikselerte videoen",
-  "download": "Last ned MP4"
+  "download": "Last ned MP4",
+  "keyframes": "Nøkkelbilder",
+  "addKeyframe": "Legg til nøkkelbilde",
+  "removeKeyframe": "Fjern nøkkelbilde",
+  "keyframeAt": "Nøkkelbilde ved {time}",
+  "keyframeHint": "Legg til et nøkkelbilde. Gå så til et annet tidspunkt og flytt ruten for å legge til et nytt. Ruten har samme størrelse i alle nøkkelbildene."
 }

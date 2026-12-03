@@ -2,11 +2,14 @@
 
 1. Välj en MP4-, MOV-, WebM- eller MKV-video eller dra den till webbläsaren.
 2. Dra mosaikrutan över den del av bilden som du vill pixelera. Ändra rutans storlek med handtagen och använd **Blockstorlek** för att styra hur många detaljer som syns i rutan.
-3. Välj **Exportera MP4**, spela upp resultatet och välj **Ladda ned MP4**. Webbläsaren bearbetar videon på din enhet.
+3. Ange rutans position vid olika tidpunkter med **Lägg till nyckelbildruta** för en detalj som rör sig. Placera rutan en gång om detaljen ligger stilla.
+4. Välj **Exportera MP4**, spela upp resultatet och välj **Ladda ned MP4**. Webbläsaren bearbetar videon på din enhet.
 
-## När passar en fast mosaik?
+## Så pixelerar du ett rörligt objekt
 
-En fast ruta passar till exempel för ett kontonamn, ett verktygsfält eller ett hörn av en skärminspelning. Rutan ligger på samma ställe i varje bildruta. Om **Tidpunkt i videon** visas kan du kontrollera olika delar av videon. Se till att detaljen du vill pixelera ligger kvar innanför rutan.
+Använd **Tidpunkt i videon** för att hitta när ett ansikte eller en registreringsskylt först behöver täckas. Placera mosaikrutan och välj **Lägg till nyckelbildruta**. Gå till en annan tidpunkt och dra rutan till den nya positionen. Rutan rör sig i en rak linje mellan nyckelbildrutorna. Före den första och efter den sista ligger den kvar vid närmaste sparade position. Lägg till en position där objektet ändrar riktning och granska bildrutorna mellan nyckelbildrutorna. Rutans storlek och blockstorleken gäller hela klippet.
+
+Nyckelbildrutor är tillgängliga när det går att hoppa mellan tidpunkter i källvideon i webbläsaren. Om förhandsvisningen bara visar en bildruta kan du använda en fast ruta eller öppna en video där det går att hoppa i tiden.
 
 ## Vad finns kvar i den exporterade videon?
 

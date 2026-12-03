@@ -1,4 +1,4 @@
 {
   "name": "Pixelar video",
-  "description": "Aplica un mosaico a una zona fija de un video MP4, MOV, WebM o MKV. Mueve y ajusta el recuadro, elige el tamaño de los bloques y exporta un MP4 en tu navegador."
+  "description": "Pixela una zona fija o usa fotogramas clave para seguir un objeto en movimiento. Previsualiza el mosaico sobre caras o matrículas y exporta un MP4 en tu navegador."
 }

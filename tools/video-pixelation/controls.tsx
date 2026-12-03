@@ -10,6 +10,7 @@ export function MosaicControls({
   blockSize,
   language,
   state,
+  moving,
   download,
   onSize,
   onRun,
@@ -19,6 +20,7 @@ export function MosaicControls({
   blockSize: number
   language: string
   state?: "working" | "error" | "ready"
+  moving: boolean
   download?: { url: string; name: string }
   onSize: (blockSize: number) => void
   onRun: () => void
@@ -46,7 +48,7 @@ export function MosaicControls({
           ))}
         </select>
       </div>
-      <p className="text-sm text-muted-foreground">{m.fixed}</p>
+      {!moving && <p className="text-sm text-muted-foreground">{m.fixed}</p>}
       {download ? (
         <Button asChild className="min-h-11 w-full whitespace-normal">
           <a href={download.url} download={download.name}>

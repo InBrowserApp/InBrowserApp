@@ -17,5 +17,10 @@
   "failed": "MP4 tidak dapat diekspor. Coba lagi atau pilih video lain.",
   "ready": "MP4 siap diunduh",
   "preview": "Pratinjau video dengan mosaik",
-  "download": "Unduh MP4"
+  "download": "Unduh MP4",
+  "keyframes": "Keyframe",
+  "addKeyframe": "Tambah keyframe",
+  "removeKeyframe": "Hapus keyframe",
+  "keyframeAt": "Keyframe pada {time}",
+  "keyframeHint": "Tambahkan keyframe, lalu geser waktu dan pindahkan kotak untuk menambah keyframe lain. Semua keyframe menggunakan ukuran kotak yang sama."
 }

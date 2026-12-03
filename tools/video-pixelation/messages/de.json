@@ -17,5 +17,10 @@
   "failed": "Die MP4-Datei konnte nicht exportiert werden. Versuche es erneut oder wähle ein anderes Video.",
   "ready": "MP4-Datei ist fertig",
   "preview": "Vorschau des verpixelten Videos",
-  "download": "MP4 herunterladen"
+  "download": "MP4 herunterladen",
+  "keyframes": "Keyframes",
+  "addKeyframe": "Keyframe hinzufügen",
+  "removeKeyframe": "Keyframe entfernen",
+  "keyframeAt": "Keyframe bei {time}",
+  "keyframeHint": "Füge einen Keyframe hinzu, springe zu einem anderen Zeitpunkt und verschiebe den Rahmen für einen weiteren Keyframe. Alle Keyframes verwenden dieselbe Rahmengröße."
 }

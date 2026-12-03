@@ -1,4 +1,4 @@
 {
   "name": "Che vùng trong video bằng hiệu ứng pixel",
-  "description": "Dùng hiệu ứng pixel để che một vùng cố định trong video MP4, MOV, WebM hoặc MKV. Di chuyển và chỉnh kích thước khung che, đổi kích thước ô rồi xuất MP4 trong trình duyệt."
+  "description": "Dùng hiệu ứng pixel để che một vùng cố định hoặc theo vật thể chuyển động bằng khung hình chính. Xem trước vùng che mặt hay biển số rồi xuất MP4 trong trình duyệt."
 }

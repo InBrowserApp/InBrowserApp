@@ -17,5 +17,10 @@
   "failed": "Het MP4-bestand kon niet worden geëxporteerd. Probeer het opnieuw of kies een andere video.",
   "ready": "MP4-bestand is klaar",
   "preview": "Voorvertoning van de gepixeleerde video",
-  "download": "MP4 downloaden"
+  "download": "MP4 downloaden",
+  "keyframes": "Keyframes",
+  "addKeyframe": "Keyframe toevoegen",
+  "removeKeyframe": "Keyframe verwijderen",
+  "keyframeAt": "Keyframe op {time}",
+  "keyframeHint": "Voeg een keyframe toe. Ga daarna naar een ander tijdstip en verplaats het vak om een tweede keyframe toe te voegen. Het vak blijft in alle keyframes even groot."
 }
