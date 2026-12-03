@@ -34,9 +34,11 @@ test("downloads a mailbox and reports files omitted from it", async () => {
   const choose = open()
   choose([...exampleEmails(), corrupt()])
   expect(screen.getByText("Files selected: 3")).toBeTruthy()
+  button(messages.convert).focus()
   fireEvent.click(button(messages.convert))
   expect(await screen.findByText("Messages in the archive: 2")).toBeTruthy()
   expect(screen.getByText("bad.eml")).toBeTruthy()
+  expect(document.activeElement).toBe(button(messages.download))
   fireEvent.click(button(messages.download))
   const [blob, filename] = vi.mocked(downloadBlob).mock.calls[0]!
   expect(filename).toBe("email-archive.mbox")

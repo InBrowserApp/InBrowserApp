@@ -23,6 +23,7 @@ export default function EmlToMbox({
   messages: typeof EnglishMessages
 }) {
   const controller = useRef<AbortController | null>(null)
+  const action = useRef<HTMLButtonElement>(null)
   const [files, setFiles] = useState<File[]>([])
   const [result, setResult] = useState<Mailbox | "working" | "failed" | null>(
     null
@@ -30,6 +31,11 @@ export default function EmlToMbox({
   const working = result === "working"
   const archive = typeof result === "object" ? result : null
   const ready = archive && archive.count > 0
+  const ActionIcon = ready ? Download : Mail
+  const error =
+    result === "failed"
+      ? messages.failed
+      : archive?.count === 0 && messages.noMessages
 
   useEffect(() => () => controller.current?.abort(), [])
 
@@ -58,6 +64,11 @@ export default function EmlToMbox({
     }
   }
 
+  function primaryAction() {
+    if (ready) downloadBlob(archive.blob, "email-archive.mbox")
+    else void convert()
+  }
+
   function withCount(text: string, count: number) {
     return text.replace("{count}", count.toLocaleString(language))
   }
@@ -81,21 +92,14 @@ export default function EmlToMbox({
           <ToolPanelCardContent className="gap-4">
             <div className="flex flex-wrap items-center gap-3">
               <Button
+                ref={action}
                 type="button"
                 size="lg"
-                className="h-auto min-h-11 py-2 whitespace-normal"
-                disabled={working}
-                onClick={
-                  ready
-                    ? () => downloadBlob(archive.blob, "email-archive.mbox")
-                    : convert
-                }
+                className="h-auto min-h-11 py-2 whitespace-normal aria-disabled:opacity-50"
+                aria-disabled={working}
+                onClick={working ? undefined : primaryAction}
               >
-                {ready ? (
-                  <Download aria-hidden="true" data-icon="inline-start" />
-                ) : (
-                  <Mail aria-hidden="true" data-icon="inline-start" />
-                )}
+                <ActionIcon aria-hidden="true" data-icon="inline-start" />
                 {ready ? messages.download : messages.convert}
               </Button>
               {working && (
@@ -103,7 +107,10 @@ export default function EmlToMbox({
                   type="button"
                   variant="outline"
                   size="lg"
-                  onClick={reset}
+                  onClick={() => {
+                    reset()
+                    action.current?.focus()
+                  }}
                 >
                   {messages.cancel}
                 </Button>
@@ -116,14 +123,9 @@ export default function EmlToMbox({
                 {ready && withCount(messages.converted, archive.count)}
               </p>
             </div>
-            {result === "failed" && (
+            {error && (
               <p role="alert" className="text-sm text-destructive">
-                {messages.failed}
-              </p>
-            )}
-            {archive?.count === 0 && (
-              <p role="alert" className="text-sm text-destructive">
-                {messages.noMessages}
+                {error}
               </p>
             )}
             {archive && archive.skipped.length > 0 && (

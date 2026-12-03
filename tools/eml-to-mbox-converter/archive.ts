@@ -2,7 +2,7 @@ import { addressParser } from "postal-mime"
 
 type Header = { name: string; value: string; start: number; end: number }
 const decoder = new TextDecoder("utf-8")
-const field = /^([!-9;-~]+):[ \t]*(.*)$/
+const field = /^([!-9;-~]+):([^\r\n]*)$/
 const mime = "application/mbox"
 const from = [70, 114, 111, 109, 32]
 
@@ -37,15 +37,18 @@ function readHeader(bytes: Uint8Array) {
     if (!match) throw new Error("invalid")
     headers.push({
       name: match[1]!.toLowerCase(),
-      value: match[2]!,
+      value: match[2]!.trimStart(),
       start: lineStart,
       end: cursor,
     })
   }
-  if (!headers.some(({ name }) => name !== "content-length")) {
-    throw new Error("invalid")
-  }
   return { headers, start, body: cursor, hasBody }
+}
+
+function archiveDate(timestamp: number) {
+  const date = new Date(timestamp)
+  const year = date.getUTCFullYear()
+  return year >= 0 && year <= 9999 ? date : undefined
 }
 
 function envelope(headers: Header[], lastModified: number) {
@@ -56,7 +59,8 @@ function envelope(headers: Header[], lastModified: number) {
   const timestamp = Date.parse(
     headers.find(({ name }) => name === "date")?.value ?? ""
   )
-  const date = new Date(Number.isFinite(timestamp) ? timestamp : lastModified)
+  const date =
+    archiveDate(timestamp) ?? archiveDate(lastModified) ?? new Date(0)
   const [day, number, month, year, time] = date
     .toUTCString()
     .replace(",", "")
@@ -67,7 +71,11 @@ function envelope(headers: Header[], lastModified: number) {
 
 function packMessage(file: File, bytes: Uint8Array) {
   const { headers, start, body, hasBody } = readHeader(bytes)
-  const parts: BlobPart[] = [envelope(headers, file.lastModified)]
+  const kept = headers.filter((header) => header.name !== "content-length")
+  // Thunderbird uses two header fields to recognize boundaries between messages.
+  if (kept.length < 2) throw new Error("invalid")
+
+  const parts: BlobPart[] = [envelope(kept, file.lastModified)]
   let preserved = start
   // A source Content-Length would refer to the old payload, before mboxrd quoting.
   for (const header of headers) {

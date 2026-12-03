@@ -86,7 +86,10 @@ test("keeps a header-only message and skips empty, malformed, and unreadable inp
   )
   const result = await createMailbox(
     [
-      eml("header.eml", "Subject: One\n  continued"),
+      eml(
+        "header.eml",
+        "From: Sender <send@example.com>\nSubject: One\n  continued"
+      ),
       eml("empty.eml"),
       eml("plain.eml", "arbitrary text"),
       eml("stale.eml", "Content-Length: 4\n\ntext"),
@@ -118,4 +121,38 @@ test("stops a batch when an in-flight read is canceled", async () => {
     createMailbox([first!, next!], controller.signal)
   ).rejects.toMatchObject({ name: "AbortError" })
   expect(secondRead).not.toHaveBeenCalled()
+})
+
+test("skips single-header messages and uses a fallback for an unusable envelope date", async () => {
+  const files = [
+    ...exampleEmails(),
+    eml("one.eml", "Subject: Sole header\r\n\r\nBody"),
+    eml(
+      "date.eml",
+      "Date: Fri, 1 Jan 10000 12:00:00 +0000\nSubject: Unusable date\n\nBody\n"
+    ),
+  ]
+  const { blob, skipped } = await createMailbox(files, signal)
+  expect(skipped).toEqual(["one.eml"])
+  const entries = await indexMbox(blob)
+  expect(entries.map(({ subject }) => subject)).toEqual([
+    "Project handover",
+    "Re: Project handover",
+    "Unusable date",
+  ])
+  expect(await blob.text()).toContain(
+    "From MAILER-DAEMON Thu Dec  3 00:00:00 2026\nDate: Fri, 1 Jan 10000"
+  )
+})
+
+test("preserves international header text containing a Unicode line separator", async () => {
+  const content =
+    "From: Sender <send@example.com>\nDate: Thu, 03 Dec 2026 09:00:00 +0000\nSubject: Note\u2028continued\n\nBody\n"
+  const { blob, skipped } = await createMailbox(
+    [eml("international.eml", content)],
+    signal
+  )
+  expect(skipped).toEqual([])
+  const [entry] = await indexMbox(blob)
+  expect(await readMboxEml(blob, entry!)).toEqual(encoder.encode(content))
 })
