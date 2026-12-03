@@ -1,4 +1,4 @@
 {
   "name": "Spreadsheet Data Exporter",
-  "description": "Export an Excel worksheet to CSV, TSV, JSON, or Markdown in your browser. Choose a sheet and cell range, preview the data, and download without uploading your workbook."
+  "description": "Export an Excel worksheet to CSV, TSV, JSON, or Markdown, or download all worksheets as separate CSV files in one ZIP. Preview a sheet or range locally in your browser."
 }

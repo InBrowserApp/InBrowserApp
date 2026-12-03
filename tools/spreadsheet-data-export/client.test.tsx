@@ -15,6 +15,7 @@ const mock = vi.hoisted(() => ({
   open: vi.fn(),
   export: vi.fn(),
   copy: vi.fn(),
+  archive: vi.fn(),
 }))
 vi.mock("@workspace/spreadsheet-export", () => ({ openWorkbook: mock.open }))
 const result: Output = {
@@ -32,6 +33,7 @@ const session: Session = {
     { name: "Data", hidden: false, range: "A1:B2" },
   ],
   export: mock.export,
+  exportAllCsv: mock.archive,
 }
 function upload(name = "book.xlsx", content = "bytes") {
   fireEvent.change(screen.getByLabelText(m.open, { selector: "input" }), {
@@ -242,4 +244,49 @@ test("ignores a workbook that finishes opening after closure", async () => {
   fireEvent.click(screen.getByRole("button", { name: m.clear }))
   await act(async () => fail(new Error("stale")))
   expect(screen.queryByRole("alert")).toBeNull()
+})
+
+test("downloads the archive independent of the preview and clears it on replacement", async () => {
+  const blob = new Blob(["zip"], { type: "application/zip" })
+  const archive = { blob, filename: "book-csv.zip", missingCached: 2 }
+  let complete!: (output: typeof archive) => void
+  mock.archive.mockImplementationOnce(
+    () =>
+      new Promise((resolve) => {
+        complete = resolve
+      })
+  )
+  const click = vi
+    .spyOn(HTMLAnchorElement.prototype, "click")
+    .mockImplementation(() => {})
+  render(<Client messages={m} />)
+  upload()
+  await screen.findByRole("button", { name: m.downloadAllCsv })
+  await select(m.format, m.formats.markdown)
+  fireEvent.click(screen.getByRole("button", { name: m.downloadAllCsv }))
+  expect(screen.getByRole("button", { name: m.preparingZip })).toHaveProperty(
+    "disabled",
+    true
+  )
+  await act(async () => complete(archive))
+  expect(URL.createObjectURL).toHaveBeenCalledWith(blob)
+  expect(click.mock.instances[0]).toHaveProperty("download", archive.filename)
+  expect(screen.getByText(m.missingCached.replace("{count}", "2"))).toBeTruthy()
+
+  mock.archive.mockRejectedValueOnce(new RangeError("allocation"))
+  fireEvent.click(screen.getByRole("button", { name: m.downloadAllCsv }))
+  expect((await screen.findByRole("alert")).textContent).toBe(m.zipResource)
+
+  mock.archive.mockImplementationOnce(
+    () =>
+      new Promise((resolve) => {
+        complete = resolve
+      })
+  )
+  fireEvent.click(screen.getByRole("button", { name: m.downloadAllCsv }))
+  const pending = mock.archive.mock.calls.at(-1)![0] as AbortSignal
+  upload("replacement.xlsx")
+  expect(pending.aborted).toBe(true)
+  await act(async () => complete(archive))
+  expect(click).toHaveBeenCalledOnce()
 })

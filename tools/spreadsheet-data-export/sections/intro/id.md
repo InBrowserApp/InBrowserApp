@@ -4,6 +4,12 @@ Buka file lokal .xlsx, .xlsm, .xltx, atau .xltm atau letakkan di pengekspor. Pil
 
 Rentang sel default adalah persegi panjang terkecil yang memuat nilai tersimpan atau rumus. Sel dan baris kosong di dalam persegi panjang tersebut tetap disertakan dalam hasil. Anda dapat memasukkan rentang lain, seperti A1:D20, lalu memilih Terapkan rentang. Lembar kosong menghasilkan file teks kosong atau larik JSON kosong, kecuali jika Anda memilih rentang secara eksplisit.
 
+## Ekspor semua lembar Excel ke CSV dalam satu ZIP
+
+Buka buku kerja yang berisi beberapa lembar kerja, lalu pilih **Unduh semua lembar sebagai CSV (ZIP)**. ZIP berisi satu file CSV per lembar kerja, dengan nama file sesuai nama tab. Misalnya, buku kerja dengan tab January dan February menghasilkan `January.csv` dan `February.csv` dalam satu unduhan. Karakter yang tidak dapat digunakan dalam nama file akan diganti, dan nama yang bentrok akan diberi nomor.
+
+Arsip juga mencakup lembar kerja yang tersembunyi dan kosong. Setiap file CSV menggunakan rentang data default lembar kerjanya, dengan nilai sel berformat dan teks UTF-8. Untuk mengekspor hanya sebagian dari satu lembar, atau memilih format maupun mode nilai lain, gunakan opsi ekspor untuk lembar kerja tersebut.
+
 ## Pilih cara nilai dan header ditampilkan
 
 Teks berformat mengikuti format angka yang didukung, mempertahankan tanggal yang ditampilkan dan format angka dengan nol di awal jika tersedia. Format yang bergantung pada lokal dapat berbeda dari Excel. Nilai tersimpan mempertahankan angka dan boolean; tanggal tetap berupa nomor seri Excel tanpa diberi zona waktu. Sel teks mempertahankan teksnya dalam kedua mode. Rumus menggunakan hasil tersimpan tanpa dihitung ulang. Jika hasil tersimpan tidak tersedia, sel menjadi kosong dan pemberitahuan muncul di antarmuka. Kesalahan lembar bentang tetap berupa string yang dapat dibaca seperti #DIV/0!.
@@ -14,4 +20,4 @@ CSV dan TSV mengapit bidang yang berisi pemisah, tanda kutip, atau baris baru de
 
 Buku kerja Anda tetap berada di browser ini dan tidak diunggah atau disimpan oleh alat ini. Makro, skrip, dan koneksi data eksternal tidak dijalankan atau diperbarui. Baris dan kolom tersembunyi disertakan dalam rentang yang dipilih. Sel gabungan tidak diperluas menjadi nilai berulang. Bagan, gambar, komentar, dan gaya buku kerja tidak disertakan dalam format teks ini.
 
-Buku kerja yang terenkripsi, rusak, atau tidak didukung akan menampilkan pesan kesalahan yang jelas. Tidak ada batas tetap untuk ukuran file, jumlah lembar kerja, baris, atau kolom, tetapi ekspor yang besar dapat melebihi memori browser. Alat ini mengekspor data tersimpan; alat ini tidak mengedit buku kerja atau menjamin bahwa aplikasi lembar bentang lain akan menafsirkan bidang teks biasa dengan cara yang sama.
+Buku kerja yang terenkripsi, rusak, atau tidak didukung akan menampilkan pesan kesalahan yang jelas. Ekspor data dalam jumlah besar dapat melebihi kapasitas memori browser. Alat ini mengekspor data tersimpan; alat ini tidak mengedit buku kerja atau menjamin bahwa aplikasi lembar bentang lain akan menafsirkan bidang teks biasa dengan cara yang sama.

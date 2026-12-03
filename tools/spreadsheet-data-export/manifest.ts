@@ -16,6 +16,8 @@ export const tool = defineTool({
     "json",
     "markdown",
     "export",
+    "worksheets",
+    "zip",
     "local",
   ],
   relatedGroups: ["spreadsheet-data"],

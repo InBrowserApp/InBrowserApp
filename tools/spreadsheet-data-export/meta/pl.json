@@ -1,4 +1,4 @@
 {
   "name": "Eksporter danych arkuszy kalkulacyjnych",
-  "description": "Eksportuj arkusz Excel do CSV, TSV, JSON lub Markdown w przeglądarce. Wybierz arkusz i zakres komórek, przejrzyj dane i pobierz je bez przesyłania skoroszytu na serwer."
+  "description": "Eksportuj arkusz Excela do CSV, TSV, JSON lub Markdown albo pobierz wszystkie arkusze jako oddzielne pliki CSV w jednym ZIP-ie. Podgląd arkusza lub zakresu działa lokalnie w przeglądarce."
 }

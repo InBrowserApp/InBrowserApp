@@ -1,5 +1,8 @@
 import { failure } from "./errors"
-import type { Source, Session, Output, Response, Request } from "./types"
+import type { Source, Session, Response, Request } from "./types"
+
+type Job = Extract<Request, { type: "export" | "archive" }>
+type Completed = Extract<Response, { type: "export" | "archive" }>
 
 export function openWorkbook(
   source: Source,
@@ -12,7 +15,10 @@ export function openWorkbook(
     let nextId = 0
     const pending = new Map<
       number,
-      { resolve: (output: Output) => void; reject: (reason: unknown) => void }
+      {
+        resolve: (result: Completed) => void
+        reject: (reason: unknown) => void
+      }
     >()
     const close = (reason: unknown) => {
       if (closed) return
@@ -37,6 +43,35 @@ export function openWorkbook(
         unavailable(reason)
       }
     }
+    function request(job: (id: number) => Job, requestSignal: AbortSignal) {
+      requestSignal.throwIfAborted()
+      signal.throwIfAborted()
+      if (closed) return Promise.reject(new Error("engineUnavailable"))
+      return new Promise<Completed>((done, fail) => {
+        const id = ++nextId
+        const cleanup = () => {
+          pending.delete(id)
+          requestSignal.removeEventListener("abort", cancel)
+        }
+        const cancel = () => {
+          cleanup()
+          send({ type: "cancel", id })
+          fail(requestSignal.reason)
+        }
+        requestSignal.addEventListener("abort", cancel, { once: true })
+        pending.set(id, {
+          resolve: (output) => {
+            cleanup()
+            done(output)
+          },
+          reject: (reason) => {
+            cleanup()
+            fail(reason)
+          },
+        })
+        send(job(id))
+      })
+    }
     try {
       worker = new Worker(new URL("./worker.ts", import.meta.url), {
         type: "module",
@@ -57,39 +92,30 @@ export function openWorkbook(
         resolve({
           sheets: data.sheets,
           export(options, requestSignal) {
-            requestSignal.throwIfAborted()
-            signal.throwIfAborted()
-            if (closed) return Promise.reject(new Error("engineUnavailable"))
-            return new Promise<Output>((done, fail) => {
-              const id = ++nextId
-              const cleanup = () => {
-                pending.delete(id)
-                requestSignal.removeEventListener("abort", cancel)
-              }
-              const cancel = () => {
-                cleanup()
-                send({ type: "cancel", id })
-                fail(requestSignal.reason)
-              }
-              requestSignal.addEventListener("abort", cancel, { once: true })
-              pending.set(id, {
-                resolve: (output) => {
-                  cleanup()
-                  done(output)
-                },
-                reject: (reason) => {
-                  cleanup()
-                  fail(reason)
-                },
-              })
-              send({ type: "export", id, options })
+            return request(
+              (id) => ({ type: "export", id, options }),
+              requestSignal
+            ).then((response) => {
+              if (response.type !== "export")
+                throw new Error("engineUnavailable")
+              return response.output
+            })
+          },
+          exportAllCsv(requestSignal) {
+            return request(
+              (id) => ({ type: "archive", id }),
+              requestSignal
+            ).then((response) => {
+              if (response.type !== "archive")
+                throw new Error("engineUnavailable")
+              return response.output
             })
           },
         })
       } else if (data.type === "error") {
         if (data.id === undefined) close(new Error(data.error))
         else pending.get(data.id)?.reject(new Error(data.error))
-      } else pending.get(data.id)?.resolve(data.output)
+      } else pending.get(data.id)?.resolve(data)
     }
     send({ type: "open", source })
   })

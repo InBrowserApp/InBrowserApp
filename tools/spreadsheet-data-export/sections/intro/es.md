@@ -4,6 +4,12 @@ Abre un archivo .xlsx, .xlsm, .xltx o .xltm local o suéltalo en el exportador. 
 
 El rango de celdas predeterminado es el rectángulo más pequeño que contiene valores guardados o fórmulas. Las celdas y filas vacías dentro de ese rectángulo permanecen en el resultado. Puedes introducir otro rango, como A1:D20, y elegir Aplicar rango. Una hoja vacía produce un archivo de texto vacío o una matriz JSON vacía, a menos que elijas un rango explícitamente.
 
+## Exporta todas las hojas de Excel a CSV en un ZIP
+
+Abre un libro con varias hojas y elige **Descargar todas las hojas en CSV (ZIP)**. El ZIP contiene un CSV por hoja, con el nombre de su pestaña. Por ejemplo, un libro con las pestañas January y February genera `January.csv` y `February.csv` en una sola descarga. Se sustituyen los caracteres que no se pueden usar en nombres de archivo y se numeran los nombres que coinciden.
+
+El ZIP incluye las hojas ocultas y vacías. Cada CSV usa el rango de datos predeterminado de su hoja, con valores de celda formateados y texto en UTF-8. Para exportar solo una parte de una hoja o elegir otro formato o modo de valores, usa los controles de exportación de esa hoja.
+
 ## Elige cómo se representan los valores y los encabezados
 
 El texto con formato sigue los formatos numéricos compatibles y conserva las fechas tal como se muestran y los formatos numéricos con ceros iniciales cuando están disponibles. Los formatos que dependen de la configuración regional pueden diferir de Excel. Los valores almacenados conservan los números y los booleanos; las fechas siguen siendo números de serie de Excel, sin adquirir una zona horaria. Las celdas de texto conservan su texto en ambos modos. Las fórmulas usan sus resultados guardados sin recalcularse. Si falta un resultado guardado, la celda queda en blanco y aparece un aviso en la interfaz. Los errores de la hoja de cálculo permanecen como cadenas legibles, como #DIV/0!.
@@ -14,4 +20,4 @@ CSV y TSV entrecomillan los campos que contienen separadores, comillas o saltos 
 
 Tu libro permanece en este navegador y la herramienta no lo sube ni lo guarda. Las macros, los scripts y las conexiones de datos externas no se ejecutan ni se actualizan. Las filas y columnas ocultas se incluyen en el rango seleccionado. Las celdas combinadas no se expanden en valores repetidos. Los gráficos, las imágenes, los comentarios y los estilos del libro no forman parte de estos formatos de texto.
 
-Los libros cifrados, dañados o no compatibles muestran un error claro. No hay límites fijos de tamaño de archivo, hojas de cálculo, filas o columnas, pero una exportación grande puede superar la memoria del navegador. Esta herramienta exporta los datos guardados; no edita el libro ni garantiza que otra aplicación de hojas de cálculo interprete los campos de texto sin formato de la misma manera.
+Los libros cifrados, dañados o no compatibles muestran un error claro. Las exportaciones grandes pueden superar la memoria disponible del navegador. Esta herramienta exporta los datos guardados; no edita el libro ni garantiza que otra aplicación de hojas de cálculo interprete los campos de texto sin formato de la misma manera.

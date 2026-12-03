@@ -4,6 +4,12 @@ Abra um arquivo local .xlsx, .xlsm, .xltx ou .xltm ou solte-o no exportador. Esc
 
 O intervalo de células padrão é o menor retângulo que contém valores salvos ou fórmulas. As células e linhas vazias dentro desse retângulo permanecem no resultado. Você pode inserir outro intervalo, como A1:D20, e escolher Aplicar intervalo. Uma planilha vazia gera um arquivo de texto vazio ou um array JSON vazio, a menos que você escolha um intervalo explicitamente.
 
+## Exporte todas as planilhas do Excel para CSV em um ZIP
+
+Abra uma pasta de trabalho com várias planilhas e escolha **Baixar todas as planilhas em CSV (ZIP)**. O ZIP contém um CSV por planilha, com o nome da aba. Por exemplo, uma pasta de trabalho com as abas January e February gera `January.csv` e `February.csv` em um único download. Caracteres inválidos em nomes de arquivo são substituídos e nomes iguais recebem um número.
+
+O arquivo ZIP inclui as planilhas ocultas e vazias. Cada CSV usa o intervalo de dados padrão da planilha, com valores de células formatados e texto em UTF-8. Para exportar apenas parte de uma planilha ou escolher outro formato ou modo de valores, use os controles de exportação dessa planilha.
+
 ## Escolha como os valores e cabeçalhos são representados
 
 O texto formatado segue os formatos numéricos compatíveis, preservando a exibição de datas e os formatos numéricos com zeros à esquerda quando disponíveis. Os formatos que dependem da configuração regional podem diferir do Excel. Os valores armazenados preservam números e booleanos; as datas permanecem como números de série do Excel, sem receber um fuso horário. As células de texto mantêm seu texto nos dois modos. As fórmulas usam seus resultados salvos sem recálculo. Quando não há resultado salvo, a célula fica em branco e um aviso aparece na interface. Os erros da planilha permanecem como strings legíveis, como #DIV/0!.
@@ -14,4 +20,4 @@ CSV e TSV colocam entre aspas os campos que contêm separadores, aspas ou quebra
 
 Sua pasta de trabalho permanece neste navegador e não é enviada nem salva pela ferramenta. Macros e scripts não são executados, e conexões com dados externos não são atualizadas. Linhas e colunas ocultas são incluídas no intervalo selecionado. Células mescladas não são expandidas para repetir valores. Gráficos, imagens, comentários e estilos da pasta de trabalho não fazem parte desses formatos de texto.
 
-Pastas de trabalho criptografadas, danificadas ou não compatíveis apresentam uma mensagem de erro clara. Não há limites fixos de tamanho de arquivo, número de planilhas, linhas ou colunas, mas uma exportação grande pode exceder a memória do navegador. Esta ferramenta exporta dados salvos; ela não edita a pasta de trabalho nem garante que outro aplicativo de planilhas interprete os campos de texto simples da mesma forma.
+Pastas de trabalho criptografadas, danificadas ou não compatíveis apresentam uma mensagem de erro clara. Exportações grandes podem exceder a memória disponível do navegador. Esta ferramenta exporta dados salvos; ela não edita a pasta de trabalho nem garante que outro aplicativo de planilhas interprete os campos de texto simples da mesma forma.

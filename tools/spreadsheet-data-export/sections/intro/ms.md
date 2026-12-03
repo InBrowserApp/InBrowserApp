@@ -4,6 +4,12 @@ Buka fail .xlsx, .xlsm, .xltx atau .xltm setempat atau lepaskannya ke dalam peng
 
 Julat sel lalai ialah segi empat tepat terkecil yang mengandungi nilai tersimpan atau formula. Sel dan baris kosong dalam segi empat tepat itu kekal dalam hasil. Anda boleh memasukkan julat lain, seperti A1:D20, dan memilih Gunakan julat. Lembaran kosong menghasilkan fail teks kosong atau tatasusunan JSON kosong melainkan anda memilih julat secara jelas.
 
+## Eksport semua lembaran Excel kepada CSV dalam satu ZIP
+
+Buka buku kerja yang mengandungi beberapa lembaran kerja dan pilih **Muat turun semua lembaran sebagai CSV (ZIP)**. ZIP mengandungi satu fail CSV bagi setiap lembaran kerja, dengan nama fail mengikut nama tab lembaran. Contohnya, buku kerja dengan tab January dan February menghasilkan `January.csv` dan `February.csv` dalam satu muat turun. Aksara yang tidak boleh digunakan dalam nama fail akan digantikan, dan nombor ditambah jika nama bertindih.
+
+Arkib ini turut merangkumi lembaran kerja tersembunyi dan kosong. Setiap CSV menggunakan julat data lalai lembaran kerja masing-masing, dengan nilai sel berformat dan teks UTF-8. Untuk mengeksport sebahagian daripada satu lembaran atau memilih format atau mod nilai yang lain, gunakan pilihan eksport bagi lembaran kerja tersebut.
+
 ## Pilih cara nilai dan pengepala diwakili
 
 Teks berformat mengikut format nombor yang disokong, mengekalkan tarikh yang dipaparkan dan format nombor dengan sifar di hadapan jika tersedia. Format yang bergantung pada tetapan wilayah mungkin berbeza daripada Excel. Nilai tersimpan mengekalkan nombor dan boolean; tarikh kekal sebagai nombor siri Excel tanpa diberikan zon waktu. Sel teks mengekalkan teksnya dalam kedua-dua mod. Formula menggunakan hasil tersimpan tanpa pengiraan semula. Hasil tersimpan yang tiada menjadi sel kosong, dengan notis dalam antara muka. Ralat hamparan kekal sebagai rentetan yang boleh dibaca seperti #DIV/0!.
@@ -14,4 +20,4 @@ CSV dan TSV mengapit medan yang mengandungi pemisah, tanda petikan atau pemisah 
 
 Buku kerja anda kekal dalam pelayar ini dan tidak dimuat naik atau disimpan oleh alat ini. Makro, skrip dan sambungan data luaran tidak dijalankan atau dikemas kini. Baris dan lajur tersembunyi disertakan dalam julat yang dipilih. Sel bercantum tidak dikembangkan menjadi nilai berulang. Carta, imej, komen dan gaya buku kerja bukan sebahagian daripada format teks ini.
 
-Buku kerja yang disulitkan, rosak atau tidak disokong memaparkan ralat yang jelas. Tiada had tetap untuk saiz fail atau bilangan lembaran kerja, baris atau lajur, tetapi eksport yang besar boleh melebihi memori pelayar. Alat ini mengeksport data tersimpan; ia tidak menyunting buku kerja atau menjamin bahawa aplikasi hamparan lain akan mentafsir medan teks biasa dengan cara yang sama.
+Buku kerja yang disulitkan, rosak atau tidak disokong memaparkan ralat yang jelas. Mengeksport data yang banyak boleh melebihi kapasiti memori pelayar. Alat ini mengeksport data tersimpan; ia tidak menyunting buku kerja atau menjamin bahawa aplikasi hamparan lain akan mentafsir medan teks biasa dengan cara yang sama.

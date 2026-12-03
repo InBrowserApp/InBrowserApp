@@ -4,6 +4,12 @@ Open a local .xlsx, .xlsm, .xltx, or .xltm file or drop it into the exporter. Ch
 
 The default cell range is the smallest rectangle containing saved values or formulas. Blank cells and rows inside that rectangle remain in the output. You can enter another range, such as A1:D20, and choose Apply range. An empty sheet produces an empty text file or an empty JSON array unless you choose a range explicitly.
 
+## Export all Excel sheets to CSV in one ZIP
+
+Open a workbook with multiple worksheets and choose **Download all sheets as CSV (ZIP)**. The ZIP has one CSV per worksheet, using the sheet tab as the filename. For example, a workbook with January and February tabs produces `January.csv` and `February.csv` in a single download. Characters that cannot be used in filenames are replaced, and names that collide receive a number.
+
+The archive includes hidden and empty worksheets. Each CSV uses its own worksheet’s default data range, with formatted cell values and UTF-8 text. To export only part of one sheet or choose a different format or value mode, use the individual worksheet controls.
+
 ## Choose how values and headers are represented
 
 Formatted text follows supported number formats, keeping displayed dates and leading-zero number formats where available. Locale-dependent formats may differ from Excel. Stored values retain numbers and booleans; dates remain Excel serial numbers rather than acquiring a timezone. Text cells keep their text in either mode. Formulas use their saved results without recalculation. A missing saved result becomes a blank cell, with a notice in the interface. Spreadsheet errors remain readable strings such as #DIV/0!.
@@ -14,4 +20,4 @@ CSV and TSV quote fields containing separators, quotation marks, or line breaks.
 
 Your workbook stays in this browser and is not uploaded or saved by the tool. Macros, scripts, and external data connections are not executed or refreshed. Hidden rows and columns are included in the selected range. Merged cells are not expanded into repeated values. Charts, images, comments, and workbook styling are not part of these text formats.
 
-Encrypted, damaged, and unsupported workbooks have a clear error. There are no fixed file-size, worksheet, row, or column quotas, but a large export can exceed the browser’s memory. This exports saved data; it does not edit the workbook or promise that another spreadsheet application will interpret plain-text fields in the same way.
+Encrypted, damaged, and unsupported workbooks have a clear error. Large exports can exceed the browser’s memory. This exports saved data; it does not edit the workbook or promise that another spreadsheet application will interpret plain-text fields in the same way.

@@ -1,4 +1,4 @@
 {
   "name": "Eksportverktøy for regnearkdata",
-  "description": "Eksporter et Excel-regneark til CSV, TSV, JSON eller Markdown i nettleseren. Velg et ark og celleområde, forhåndsvis dataene og last ned uten å laste opp arbeidsboken."
+  "description": "Eksporter ett Excel-regneark til CSV, TSV, JSON eller Markdown, eller last ned alle arkene som separate CSV-filer i én ZIP-fil. Forhåndsvis et ark eller celleområde lokalt i nettleseren."
 }

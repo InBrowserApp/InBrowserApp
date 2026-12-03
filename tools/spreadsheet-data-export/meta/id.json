@@ -1,4 +1,4 @@
 {
   "name": "Pengekspor Data Lembar Bentang",
-  "description": "Ekspor lembar kerja Excel ke CSV, TSV, JSON, atau Markdown di browser Anda. Pilih lembar dan rentang sel, pratinjau data, lalu unduh tanpa mengunggah buku kerja Anda."
+  "description": "Ekspor lembar kerja Excel ke CSV, TSV, JSON, atau Markdown, atau unduh semua lembar kerja sebagai file CSV terpisah dalam satu ZIP. Pratinjau lembar atau rentang sel di browser Anda."
 }
