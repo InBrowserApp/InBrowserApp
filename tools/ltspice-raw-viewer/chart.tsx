@@ -27,7 +27,7 @@ function horizontalTicks(
     const x = position(value)
     const label = format(value)
     const halfWidth = (label.length * 8) / 2
-    const anchor =
+    const anchor: "start" | "end" | "middle" =
       x - halfWidth < left ? "start" : x + halfWidth > right ? "end" : "middle"
     const labelLeft =
       anchor === "start"
