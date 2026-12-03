@@ -35,6 +35,9 @@ second set of rules. Keep detailed policies in the linked references.
 - Reuse the existing design system and useful interaction patterns. Favor clear
   actions and sensible defaults; add options or explanations when they help a
   user decide. A simple tool need not look like a settings dashboard.
+- Start with what someone will do with the result. A copy, download, print,
+  or fullscreen control earns its place by helping with that next action.
+  See [Choose result actions by user need](docs/product-quality.md#choose-result-actions-by-user-need).
 - Validate user input and external data at the boundary. Inside typed code,
   trust established contracts. Preserve input on failure and explain the next
   action. Avoid repeated guards, silent catches, speculative fallbacks, and
