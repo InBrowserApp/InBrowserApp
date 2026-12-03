@@ -1,4 +1,5 @@
 {
+  "printReport": "打印／另存为 PDF",
   "add": "添加镜头",
   "importCsv": "导入 CSV",
   "exportCsv": "导出 CSV",

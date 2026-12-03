@@ -1,4 +1,5 @@
 {
+  "printReport": "طباعة أو حفظ بصيغة PDF",
   "dateRange": "نطاق التواريخ",
   "startDate": "تاريخ البدء",
   "endDate": "تاريخ الانتهاء",

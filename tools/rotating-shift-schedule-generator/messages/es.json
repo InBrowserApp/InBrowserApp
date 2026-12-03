@@ -1,4 +1,5 @@
 {
+  "printReport": "Imprimir / Guardar como PDF",
   "dateRange": "Intervalo de fechas",
   "startDate": "Fecha de inicio",
   "endDate": "Fecha de fin",

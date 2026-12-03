@@ -1,4 +1,5 @@
 import { useRef, useState } from "react"
+import { PrintReportButton } from "@workspace/ui/components/tool/print-report-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import {
   CircleDot,
@@ -11,10 +12,10 @@ import {
 } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { cn } from "@workspace/ui/lib/utils"
+import { paintBoard, PrintedBoard } from "./tactics-editor/export-board"
 import { BoardView } from "./tactics-editor/board-view"
 import {
   EMPTY,
-  boardSize,
   addArrow,
   moveMarker,
   placeMarker,
@@ -22,7 +23,7 @@ import {
 } from "@workspace/ui/lib/tactics-board"
 import type { Board, Mode } from "@workspace/ui/lib/tactics-board"
 import type { TacticsMessages } from "./tactics-editor/types"
-import { EXPORT_SCALE, TEAM_COLORS, drawBoard } from "./tactics-editor/render"
+import { TEAM_COLORS } from "./tactics-editor/render"
 
 export type { TacticsSurface } from "./tactics-editor/render"
 import type { TacticsSurface } from "./tactics-editor/render"
@@ -105,15 +106,10 @@ export function TacticsEditor({
   function download() {
     setError(false)
     const canvas = document.createElement("canvas")
-    const { width, height } = boardSize(surface)
-    canvas.width = width * EXPORT_SCALE
-    canvas.height = height * EXPORT_SCALE
-    const context = canvas.getContext("2d")
-    if (!context) {
+    if (!paintBoard(canvas, board, surface)) {
       setError(true)
       return
     }
-    drawBoard(context, board, surface)
     canvas.toBlob((blob) => {
       if (blob) downloadBlob(blob, filename)
       else setError(true)
@@ -217,10 +213,15 @@ export function TacticsEditor({
             {m.clear}
           </Button>
         </div>
-        <Button type="button" className="min-h-9" onClick={download}>
-          <Download aria-hidden="true" />
-          {m.download}
-        </Button>
+        <div className="flex flex-wrap gap-2">
+          <Button type="button" className="min-h-9" onClick={download}>
+            <Download aria-hidden="true" />
+            {m.download}
+          </Button>
+          <PrintReportButton label={m.printReport}>
+            <PrintedBoard board={board} surface={surface} title={m.pitch} />
+          </PrintReportButton>
+        </div>
       </div>
       {error && (
         <p role="alert" className="text-sm text-destructive">

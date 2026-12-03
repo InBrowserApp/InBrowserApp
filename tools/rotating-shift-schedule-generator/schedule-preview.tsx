@@ -1,4 +1,5 @@
 import { writeCsv } from "@workspace/record-csv"
+import { PrintReportButton } from "@workspace/ui/components/tool/print-report-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { ChevronLeft, ChevronRight, Download } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
@@ -52,53 +53,28 @@ export function SchedulePreview({
         <h2 className="font-heading text-lg font-semibold">
           {messages.preview}
         </h2>
-        <Button
-          type="button"
-          variant="outline"
-          onClick={download}
-          disabled={schedule.length === 0}
-        >
-          <Download aria-hidden="true" />
-          {messages.download}
-        </Button>
+        <div className="flex flex-wrap gap-2">
+          <Button
+            type="button"
+            variant="outline"
+            onClick={download}
+            disabled={schedule.length === 0}
+          >
+            <Download aria-hidden="true" />
+            {messages.download}
+          </Button>
+          <PrintReportButton
+            label={messages.printReport}
+            disabled={schedule.length === 0}
+          >
+            <h1 className="text-xl font-semibold">{messages.preview}</h1>
+            <ScheduleTable days={schedule} date={date} messages={messages} />
+          </PrintReportButton>
+        </div>
       </div>
       {visible.length > 0 ? (
         <>
-          <table className="mt-4 w-full table-fixed border-collapse text-start text-sm">
-            <thead>
-              <tr className="border-b text-muted-foreground">
-                <th scope="col" className="w-3/5 py-2 text-start font-medium">
-                  {messages.date}
-                </th>
-                <th scope="col" className="py-2 text-start font-medium">
-                  {messages.shift}
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              {visible.map((day) => (
-                <tr
-                  key={day.date}
-                  className="border-b border-border/60 last:border-0"
-                >
-                  <td className="py-2 pe-2 tabular-nums">
-                    <time dateTime={day.date}>
-                      {date.format(new Date(day.date + "T00:00:00Z"))}
-                    </time>
-                  </td>
-                  <td
-                    className={
-                      day.shift === "off"
-                        ? "py-2 text-muted-foreground"
-                        : "py-2 font-medium"
-                    }
-                  >
-                    {messages[day.shift]}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+          <ScheduleTable days={visible} date={date} messages={messages} />
           {schedule.length > pageSize && (
             <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t pt-3">
               <p
@@ -147,5 +123,56 @@ export function SchedulePreview({
         </p>
       )}
     </section>
+  )
+}
+
+function ScheduleTable({
+  days,
+  date,
+  messages,
+}: {
+  days: ScheduleDay[]
+  date: Intl.DateTimeFormat
+  messages: Messages
+}) {
+  return (
+    <table className="mt-4 w-full table-fixed border-collapse text-start text-sm">
+      <thead>
+        <tr className="border-b text-muted-foreground">
+          <th
+            scope="col"
+            className="w-3/5 py-2 text-start font-medium print:py-1"
+          >
+            {messages.date}
+          </th>
+          <th scope="col" className="py-2 text-start font-medium print:py-1">
+            {messages.shift}
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        {days.map((day) => (
+          <tr
+            key={day.date}
+            className="break-inside-avoid border-b border-border/60 last:border-0"
+          >
+            <td className="py-2 pe-2 tabular-nums print:py-1">
+              <time dateTime={day.date}>
+                {date.format(new Date(day.date + "T00:00:00Z"))}
+              </time>
+            </td>
+            <td
+              className={
+                day.shift === "off"
+                  ? "py-2 text-muted-foreground print:py-1"
+                  : "py-2 font-medium print:py-1"
+              }
+            >
+              {messages[day.shift]}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
   )
 }

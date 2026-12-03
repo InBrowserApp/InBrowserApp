@@ -1,4 +1,5 @@
 {
+  "printReport": "인쇄 / PDF로 저장",
   "add": "샷 추가",
   "importCsv": "CSV 가져오기",
   "exportCsv": "CSV 내보내기",

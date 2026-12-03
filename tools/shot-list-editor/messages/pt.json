@@ -1,4 +1,5 @@
 {
+  "printReport": "Imprimir / Salvar como PDF",
   "add": "Adicionar plano",
   "importCsv": "Importar CSV",
   "exportCsv": "Exportar CSV",

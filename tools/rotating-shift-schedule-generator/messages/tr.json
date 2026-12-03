@@ -1,4 +1,5 @@
 {
+  "printReport": "Yazdır / PDF olarak kaydet",
   "dateRange": "Tarih aralığı",
   "startDate": "Başlangıç tarihi",
   "endDate": "Bitiş tarihi",

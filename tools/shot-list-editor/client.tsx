@@ -15,6 +15,7 @@ import {
   textFields,
 } from "./shot-list"
 import type { Shot } from "./shot-list"
+import { ShotPrintButton } from "./shot-print-button"
 import { columns, ShotRow } from "./shot-row"
 import { useShots } from "./use-shots"
 
@@ -221,6 +222,12 @@ export default function ShotListEditor({
               </Button>
             ))}
           </div>
+          <ShotPrintButton
+            title={m[filter]}
+            rows={visible.filter(({ shot }) => hasShotDetails(shot))}
+            disabled={!ready || importing}
+            messages={m}
+          />
           <p
             role="status"
             className="text-sm text-muted-foreground tabular-nums"

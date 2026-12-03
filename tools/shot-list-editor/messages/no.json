@@ -1,4 +1,5 @@
 {
+  "printReport": "Skriv ut / Lagre som PDF",
   "add": "Legg til kamerabilde",
   "importCsv": "Importer CSV",
   "exportCsv": "Eksporter CSV",

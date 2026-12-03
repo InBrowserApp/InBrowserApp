@@ -1,4 +1,5 @@
 {
+  "printReport": "Cetak / Simpan sebagai PDF",
   "add": "Tambah bidikan",
   "importCsv": "Impor CSV",
   "exportCsv": "Ekspor CSV",

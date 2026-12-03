@@ -1,4 +1,5 @@
 {
+  "printReport": "Stampa / Salva in PDF",
   "add": "Aggiungi inquadratura",
   "importCsv": "Importa CSV",
   "exportCsv": "Esporta CSV",
