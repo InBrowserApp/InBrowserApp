@@ -1,4 +1,5 @@
-import { CsvRowError, readCsvRows, writeCsv } from "@workspace/record-csv"
+import Papa from "papaparse"
+import { writeCsv } from "@workspace/record-csv"
 
 import { deltaE2000 } from "./delta-e"
 
@@ -21,7 +22,7 @@ export const example = [
 export type Measurement = {
   row: number
   sample: string
-  values: string[]
+  values: (string | number)[]
   delta: number | null
 }
 
@@ -44,18 +45,46 @@ function numeric(text: string) {
     : NaN
 }
 
+function headerDelimiter(source: string) {
+  let delimiter = ","
+  let bestMatch = -1
+  // The expected columns identify the delimiter even if later rows are ragged.
+  for (const candidate of [",", "\t", ";"]) {
+    const {
+      data: [header = []],
+    } = Papa.parse<string[]>(source, {
+      delimiter: candidate,
+      preview: 1,
+    })
+    const names = new Set(header.map(normalize))
+    const match = labColumns.filter((column) =>
+      names.has(normalize(column))
+    ).length
+    if (match > bestMatch) {
+      delimiter = candidate
+      bestMatch = match
+    }
+  }
+  return delimiter
+}
+
 export function parseMeasurements(source: string): Parsed {
   if (!source.trim()) return { kind: "empty" }
 
-  let header: string[]
-  let records: string[][]
-  try {
-    ;[header = [], ...records] = readCsvRows(source)
-  } catch (cause) {
-    if (cause instanceof CsvRowError)
-      return { kind: "badRecord", row: cause.row }
-    throw cause
-  }
+  // Trim only complete blank lines before the header. A tab on a data line
+  // may be the delimiter for an empty first or last cell.
+  const input = source
+    .replace(/^\uFEFF/, "")
+    .replace(/^(?:[ \t]*(?:\r\n|\n|\r))+/, "")
+  const {
+    data: [header = [], ...records],
+    errors,
+  } = Papa.parse<string[]>(input, {
+    delimiter: headerDelimiter(input),
+  })
+  const error = errors[0]
+  if (error) return { kind: "badRecord", row: (error.row ?? 0) + 1 }
+
   const headers = header.map(normalize)
   const indices = labColumns.map((column) => {
     const key = normalize(column)
@@ -70,17 +99,18 @@ export function parseMeasurements(source: string): Parsed {
     if (!cells.some((cell) => cell.trim())) return []
 
     const values = indices.map((column) => cells[column]?.trim() ?? "")
-    const [tl, ta, tb, ml, ma, mb] = values.map(numeric)
+    const numericValues = values.map(numeric)
+    const [tl, ta, tb, ml, ma, mb] = numericValues
     const extraValues = cells.slice(headers.length).some((cell) => cell.trim())
     const delta =
-      !extraValues && [tl, ta, tb, ml, ma, mb].every(Number.isFinite)
+      !extraValues && numericValues.every(Number.isFinite)
         ? deltaE2000([tl!, ta!, tb!], [ml!, ma!, mb!])
         : NaN
     return [
       {
         row: index + 2,
         sample: cells[sampleColumn]?.trim() ?? "",
-        values,
+        values: Number.isFinite(delta) ? numericValues : values,
         delta: Number.isFinite(delta) ? delta : null,
       },
     ]

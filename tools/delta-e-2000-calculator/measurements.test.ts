@@ -48,12 +48,49 @@ describe("batch Lab input", () => {
         {
           row: 2,
           sample: "Blue",
-          values: ["50", "2,6772", "-79,7751", "50", "0", "-82,7485"],
+          values: [50, 2.6772, -79.7751, 50, 0, -82.7485],
         },
       ],
     })
     if (result.kind !== "rows") throw new Error("Expected parsed samples")
     expect(result.measurements[0]?.delta).toBeCloseTo(2.0425, 4)
+    const report = parseMeasurements(resultsCsv(result.measurements, 2))
+    expect(report).toMatchObject({
+      kind: "rows",
+      measurements: [
+        {
+          values: result.measurements[0]?.values,
+          delta: result.measurements[0]?.delta,
+        },
+      ],
+    })
+  })
+
+  it("preserves blank TSV cells and uses the header even in a ragged batch", () => {
+    const header =
+      "\ttarget_l\ttarget_a\ttarget_b\tmeasured_l\tmeasured_a\tmeasured_b"
+    const valid = "17\t50\t0\t0\t50\t0\t0"
+    const missing = "18\t50\t0\t0\t50\t0\t"
+    const source = [
+      header,
+      valid,
+      missing,
+      ...Array.from({ length: 10 }, () => "Incomplete"),
+    ].join("\n")
+    const parsed = parseMeasurements(source)
+    if (parsed.kind !== "rows") throw new Error("Expected parsed TSV samples")
+    expect(parsed.measurements).toHaveLength(12)
+    expect(parsed.measurements[0]).toMatchObject({
+      values: [50, 0, 0, 50, 0, 0],
+      delta: 0,
+    })
+    expect(parsed.measurements[1]).toMatchObject({
+      values: ["50", "0", "0", "50", "0", ""],
+      delta: null,
+    })
+    expect(
+      parsed.measurements.slice(1).every(({ delta }) => delta === null)
+    ).toBe(true)
   })
 
   it("does not calculate from ambiguous headers or overflow cells", () => {

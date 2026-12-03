@@ -10,7 +10,8 @@
   "dependencies": {
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
-    "@workspace/record-csv": "workspace:*"
+    "@workspace/record-csv": "workspace:*",
+    "papaparse": "catalog:"
   },
   "peerDependencies": {
     "astro": "catalog:",
@@ -18,6 +19,7 @@
     "react-dom": "catalog:"
   },
   "devDependencies": {
-    "vitest": "catalog:"
+    "vitest": "catalog:",
+    "@types/papaparse": "catalog:"
   }
 }
