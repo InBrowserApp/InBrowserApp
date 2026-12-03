@@ -2569,6 +2569,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF 出血与成品尺寸检查",
+    slug: "pdf-bleed-checker",
+  },
+  {
+    category: "pdf",
     name: "PDF 小册子与多页拼版",
     slug: "pdf-booklet-pages-per-sheet",
   },

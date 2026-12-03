@@ -2569,6 +2569,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF 도련·재단 크기 확인",
+    slug: "pdf-bleed-checker",
+  },
+  {
+    category: "pdf",
     name: "PDF 소책자 및 모아 찍기",
     slug: "pdf-booklet-pages-per-sheet",
   },

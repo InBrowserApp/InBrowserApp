@@ -65908,6 +65908,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pdf-bleed-checker",
+    category: "pdf",
+    icon: "ruler",
+    tags: [
+      "pdf",
+      "bleed",
+      "trimbox",
+      "bleedbox",
+      "preflight",
+      "page size",
+      "print",
+    ],
+    locales: {
+      ar: {
+        name: "فحص هوامش الطباعة الزائدة ومقاس القص في PDF",
+        description:
+          "تحقق من أبعاد الصفحات بعد القص، وحدود TrimBox وBleedBox، والهامش الزائد على كل جانب في ملف PDF. اكتشف الصفحات غير المتسقة قبل الطباعة مباشرةً في متصفحك.",
+      },
+      de: {
+        name: "PDF-Beschnitt und Endformat prüfen",
+        description:
+          "Prüfe Endformat, TrimBox, BleedBox und Beschnitt an jeder Seite eines PDFs. Finde abweichende Seiten vor dem Druck. Läuft im Browser.",
+      },
+      en: {
+        name: "PDF Bleed and Trim Checker",
+        description:
+          "Check finished page sizes, TrimBox, BleedBox, and bleed on every side of a PDF. Find inconsistent pages before printing. Runs in your browser.",
+      },
+      es: {
+        name: "Comprobar sangrado y tamaño final de PDF",
+        description:
+          "Comprueba el tamaño final, los cuadros TrimBox y BleedBox y el sangrado por lado de cada página de un PDF. Detecta diferencias antes de imprimir, desde el navegador.",
+      },
+      fr: {
+        name: "Vérifier le fond perdu et le format fini d’un PDF",
+        description:
+          "Vérifiez le format fini, la TrimBox, la BleedBox et le fond perdu sur chaque bord d’un PDF. Repérez les pages incohérentes avant impression. Fonctionne dans votre navigateur.",
+      },
+      he: {
+        name: "בדיקת בליד ומידות חיתוך ב־PDF",
+        description:
+          "בדקו את המידות לאחר חיתוך, את תיבות TrimBox ו־BleedBox ואת הבליד בכל צד של קובץ PDF. אתרו עמודים עם חריגות לפני ההדפסה, ישירות בדפדפן.",
+      },
+      hi: {
+        name: "PDF ब्लीड और ट्रिम साइज़ की जाँच",
+        description:
+          "PDF के हर पेज का कटाई के बाद का आकार, TrimBox, BleedBox और चारों तरफ़ का ब्लीड देखें। छपाई से पहले गड़बड़ी वाले पेज सीधे ब्राउज़र में ढूँढें।",
+      },
+      id: {
+        name: "Pemeriksa Bleed dan Ukuran Jadi PDF",
+        description:
+          "Periksa ukuran jadi, TrimBox, BleedBox, dan lebar bleed di keempat sisi setiap halaman PDF. Temukan halaman dengan pengaturan berbeda sebelum mencetak, langsung di browser.",
+      },
+      it: {
+        name: "Verifica abbondanza e formato finito del PDF",
+        description:
+          "Controlla formato finito, TrimBox, BleedBox e abbondanza su ogni lato del PDF. Trova le pagine da rivedere prima della stampa, direttamente nel browser.",
+      },
+      ja: {
+        name: "PDFの塗り足し・仕上がりサイズチェック",
+        description:
+          "PDFの各ページの仕上がりサイズ、TrimBox、BleedBoxと四辺の塗り足しを確認し、印刷前に不揃いなページを見つけます。ブラウザ内で動作します。",
+      },
+      ko: {
+        name: "PDF 도련·재단 크기 확인",
+        description:
+          "PDF의 모든 페이지에서 재단 크기, TrimBox, BleedBox와 네 변의 도련을 확인하세요. 인쇄 전에 설정이 다른 페이지를 찾을 수 있습니다. 브라우저에서 처리합니다.",
+      },
+      ms: {
+        name: "Semak Bleed dan Saiz Siap PDF",
+        description:
+          "Semak saiz siap, TrimBox, BleedBox dan lebar bleed pada keempat-empat sisi setiap halaman PDF. Cari halaman dengan tetapan yang berbeza sebelum mencetak. Semakan dibuat dalam pelayar.",
+      },
+      nl: {
+        name: "Afloop en netto formaat van PDF controleren",
+        description:
+          "Controleer het netto paginaformaat, de TrimBox, de BleedBox en de afloop aan elke zijde van je PDF. Spoor afwijkende pagina’s op vóór het drukken. Werkt in je browser.",
+      },
+      no: {
+        name: "Kontroller utfall og nettoformat i PDF",
+        description:
+          "Kontroller nettoformat, TrimBox, BleedBox og utfall langs hver kant i en PDF. Finn sider med avvik før trykk. Fungerer i nettleseren.",
+      },
+      pl: {
+        name: "Sprawdzanie spadów i formatu netto PDF",
+        description:
+          "Sprawdź format netto stron PDF, pola TrimBox i BleedBox oraz spad przy każdej krawędzi. Znajdź strony z rozbieżnościami przed drukiem. Narzędzie działa w przeglądarce.",
+      },
+      pt: {
+        name: "Verificador de sangria e tamanho final do PDF",
+        description:
+          "Confira o tamanho final, as caixas TrimBox e BleedBox e a sangria em cada lado do PDF. Encontre páginas com diferenças antes de imprimir, no navegador.",
+      },
+      ru: {
+        name: "Проверка вылетов и обрезного формата PDF",
+        description:
+          "Проверьте обрезной формат, рамки TrimBox и BleedBox и вылеты с каждой стороны PDF. Найдите страницы с расхождениями до печати. Файл обрабатывается в браузере.",
+      },
+      sv: {
+        name: "Kontrollera utfall och slutformat i PDF",
+        description:
+          "Kontrollera slutformat, TrimBox, BleedBox och utfall på varje kant i en PDF. Hitta avvikande sidor före tryck. Fungerar direkt i webbläsaren.",
+      },
+      th: {
+        name: "ตรวจระยะตัดตกและขนาดงานพิมพ์ PDF",
+        description:
+          "ตรวจขนาดงานหลังตัด กรอบ TrimBox และ BleedBox รวมถึงระยะตัดตกทั้งสี่ด้านของ PDF แต่ละหน้า ดูหน้าที่ตั้งค่าแตกต่างกันก่อนส่งพิมพ์ได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "PDF Taşma Payı ve Kesim Boyutu Kontrolü",
+        description:
+          "PDF sayfalarının kesim boyutunu, TrimBox ve BleedBox kutularını, her kenardaki taşma payını kontrol edin. Baskı öncesi tutarsız sayfaları tarayıcınızda bulun.",
+      },
+      vi: {
+        name: "Kiểm tra vùng tràn lề và khổ thành phẩm PDF",
+        description:
+          "Kiểm tra khổ thành phẩm, TrimBox, BleedBox và độ tràn lề ở bốn cạnh của từng trang PDF. Phát hiện các trang có thiết lập khác nhau trước khi in, ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "PDF 出血与成品尺寸检查",
+        description:
+          "检查 PDF 每页的成品尺寸、TrimBox、BleedBox 和各边出血，在印刷前找出不一致的页面。直接在浏览器中运行。",
+      },
+      "zh-TW": {
+        name: "PDF 出血與成品尺寸檢查",
+        description:
+          "檢查 PDF 每頁的成品尺寸、TrimBox、BleedBox 與各邊出血，在印刷前找出不一致的頁面。直接在瀏覽器中執行。",
+      },
+    },
+  },
+  {
     slug: "pdf-booklet-pages-per-sheet",
     category: "pdf",
     icon: "book-open",

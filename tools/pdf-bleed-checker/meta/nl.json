@@ -1,0 +1,4 @@
+{
+  "name": "Afloop en netto formaat van PDF controleren",
+  "description": "Controleer het netto paginaformaat, de TrimBox, de BleedBox en de afloop aan elke zijde van je PDF. Spoor afwijkende pagina’s op vóór het drukken. Werkt in je browser."
+}

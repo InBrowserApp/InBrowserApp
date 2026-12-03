@@ -1,0 +1,4 @@
+{
+  "name": "Comprobar sangrado y tamaño final de PDF",
+  "description": "Comprueba el tamaño final, los cuadros TrimBox y BleedBox y el sangrado por lado de cada página de un PDF. Detecta diferencias antes de imprimir, desde el navegador."
+}

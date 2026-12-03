@@ -1,0 +1,4 @@
+{
+  "name": "Kontroller utfall og nettoformat i PDF",
+  "description": "Kontroller nettoformat, TrimBox, BleedBox og utfall langs hver kant i en PDF. Finn sider med avvik før trykk. Fungerer i nettleseren."
+}

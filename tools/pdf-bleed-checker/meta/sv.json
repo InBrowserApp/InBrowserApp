@@ -1,0 +1,4 @@
+{
+  "name": "Kontrollera utfall och slutformat i PDF",
+  "description": "Kontrollera slutformat, TrimBox, BleedBox och utfall på varje kant i en PDF. Hitta avvikande sidor före tryck. Fungerar direkt i webbläsaren."
+}

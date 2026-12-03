@@ -2569,6 +2569,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF Taşma Payı ve Kesim Boyutu Kontrolü",
+    slug: "pdf-bleed-checker",
+  },
+  {
+    category: "pdf",
     name: "PDF Kitapçık ve Yaprakta Çoklu Sayfa",
     slug: "pdf-booklet-pages-per-sheet",
   },

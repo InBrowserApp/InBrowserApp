@@ -1,0 +1,4 @@
+{
+  "name": "Kiểm tra vùng tràn lề và khổ thành phẩm PDF",
+  "description": "Kiểm tra khổ thành phẩm, TrimBox, BleedBox và độ tràn lề ở bốn cạnh của từng trang PDF. Phát hiện các trang có thiết lập khác nhau trước khi in, ngay trong trình duyệt."
+}

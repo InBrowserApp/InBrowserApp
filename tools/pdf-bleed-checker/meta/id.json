@@ -1,0 +1,4 @@
+{
+  "name": "Pemeriksa Bleed dan Ukuran Jadi PDF",
+  "description": "Periksa ukuran jadi, TrimBox, BleedBox, dan lebar bleed di keempat sisi setiap halaman PDF. Temukan halaman dengan pengaturan berbeda sebelum mencetak, langsung di browser."
+}

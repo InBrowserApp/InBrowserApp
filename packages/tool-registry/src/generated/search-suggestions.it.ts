@@ -2569,6 +2569,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Verifica abbondanza e formato finito del PDF",
+    slug: "pdf-bleed-checker",
+  },
+  {
+    category: "pdf",
     name: "Opuscolo PDF e più pagine per foglio",
     slug: "pdf-booklet-pages-per-sheet",
   },

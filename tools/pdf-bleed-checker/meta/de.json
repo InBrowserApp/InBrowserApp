@@ -1,0 +1,4 @@
+{
+  "name": "PDF-Beschnitt und Endformat prüfen",
+  "description": "Prüfe Endformat, TrimBox, BleedBox und Beschnitt an jeder Seite eines PDFs. Finde abweichende Seiten vor dem Druck. Läuft im Browser."
+}

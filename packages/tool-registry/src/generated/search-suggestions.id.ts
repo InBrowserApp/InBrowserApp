@@ -2569,6 +2569,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Pemeriksa Bleed dan Ukuran Jadi PDF",
+    slug: "pdf-bleed-checker",
+  },
+  {
+    category: "pdf",
     name: "Buklet PDF dan Halaman per Lembar",
     slug: "pdf-booklet-pages-per-sheet",
   },

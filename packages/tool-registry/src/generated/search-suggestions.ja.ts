@@ -2569,6 +2569,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDFの塗り足し・仕上がりサイズチェック",
+    slug: "pdf-bleed-checker",
+  },
+  {
+    category: "pdf",
     name: "PDFの冊子・集約印刷",
     slug: "pdf-booklet-pages-per-sheet",
   },

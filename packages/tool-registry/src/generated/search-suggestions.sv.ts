@@ -2569,6 +2569,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Kontrollera utfall och slutformat i PDF",
+    slug: "pdf-bleed-checker",
+  },
+  {
+    category: "pdf",
     name: "PDF-häfte och sidor per ark",
     slug: "pdf-booklet-pages-per-sheet",
   },
