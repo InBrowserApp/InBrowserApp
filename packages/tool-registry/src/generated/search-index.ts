@@ -99579,117 +99579,117 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     ],
     locales: {
       ar: {
-        name: "محوّل الإحداثيات بين WGS84 وGCJ-02",
+        name: "محوّل الإحداثيات بين WGS84 وGCJ‑02",
         description:
           "حوّل خط العرض وخط الطول بالدرجات العشرية بين إحداثيات GPS بنظام WGS84 ونظام GCJ-02 الذي تستخدمه خرائط AMap في برّ الصين الرئيسي. بدّل اتجاه التحويل وانسخ النتيجة.",
       },
       de: {
-        name: "Koordinatenumrechner für WGS84 ↔ GCJ-02",
+        name: "Koordinatenumrechner für WGS84 ↔ GCJ‑02",
         description:
           "Rechne Breiten- und Längengrade in Dezimalgrad zwischen WGS84-GPS-Koordinaten und GCJ-02 um. AMap verwendet GCJ-02 in Festlandchina. Wechsle die Umrechnungsrichtung und kopiere das Ergebnis.",
       },
       en: {
-        name: "WGS84 ↔ GCJ-02 Coordinate Converter",
+        name: "WGS84 ↔ GCJ‑02 Coordinate Converter",
         description:
           "Convert decimal latitude and longitude between WGS84 GPS coordinates and GCJ-02, the coordinate system used by AMap in mainland China. Switch directions and copy the result.",
       },
       es: {
-        name: "Conversor de coordenadas WGS84 ↔ GCJ-02",
+        name: "Conversor de coordenadas WGS84 ↔ GCJ‑02",
         description:
           "Convierte la latitud y la longitud en grados decimales entre las coordenadas GPS WGS84 y GCJ-02, el sistema que AMap usa en China continental. Cambia el sentido y copia el resultado.",
       },
       fr: {
-        name: "Convertisseur de coordonnées WGS84 ↔ GCJ-02",
+        name: "Convertisseur de coordonnées WGS84 ↔ GCJ‑02",
         description:
           "Convertissez des latitudes et longitudes en degrés décimaux entre le système GPS WGS84 et le système GCJ-02 utilisé par AMap en Chine continentale. Inversez le sens de conversion et copiez le résultat.",
       },
       he: {
-        name: "ממיר קואורדינטות בין WGS84 ל־GCJ-02",
+        name: "ממיר קואורדינטות בין WGS84 ל־GCJ‑02",
         description:
           "המירו קו רוחב וקו אורך במעלות עשרוניות בין קואורדינטות GPS במערכת WGS84 למערכת GCJ-02, המשמשת את AMap בסין היבשתית. החליפו את כיוון ההמרה והעתיקו את התוצאה.",
       },
       hi: {
-        name: "WGS84 और GCJ-02 निर्देशांक कन्वर्टर",
+        name: "WGS84 और GCJ‑02 निर्देशांक कन्वर्टर",
         description:
           "दशमलव डिग्री में दिए अक्षांश और देशांतर को WGS84 GPS निर्देशांकों और मुख्यभूमि चीन में AMap की GCJ-02 प्रणाली के बीच बदलें। दिशा बदलें और नतीजा कॉपी करें।",
       },
       id: {
-        name: "Konverter Koordinat WGS84 ↔ GCJ-02",
+        name: "Konverter Koordinat WGS84 ↔ GCJ‑02",
         description:
           "Konversi lintang dan bujur dalam derajat desimal antara koordinat GPS WGS84 dan GCJ-02, sistem koordinat yang digunakan AMap di Tiongkok daratan. Tukar arah konversi dan salin hasilnya.",
       },
       it: {
-        name: "Convertitore di coordinate WGS84 ↔ GCJ-02",
+        name: "Convertitore di coordinate WGS84 ↔ GCJ‑02",
         description:
           "Converti latitudine e longitudine in gradi decimali tra le coordinate GPS WGS84 e GCJ-02, il sistema usato da AMap nella Cina continentale. Inverti il senso della conversione e copia il risultato.",
       },
       ja: {
-        name: "WGS84・GCJ-02 座標変換",
+        name: "WGS84・GCJ‑02 座標変換",
         description:
           "十進法で表した緯度・経度を、GPS の WGS84 と中国本土で高徳地図（AMap）が採用する GCJ-02 の間で変換します。変換方向を切り替え、結果をコピーできます。",
       },
       ko: {
-        name: "WGS84·GCJ-02 좌표 변환기",
+        name: "WGS84·GCJ‑02 좌표 변환기",
         description:
           "십진수 위도와 경도를 GPS의 WGS84 좌표와 중국 본토에서 가오더 지도(AMap)가 사용하는 GCJ-02 좌표 사이에서 변환합니다. 변환 방향을 바꾸고 결과를 복사할 수 있습니다.",
       },
       ms: {
-        name: "Penukar Koordinat WGS84 ↔ GCJ-02",
+        name: "Penukar Koordinat WGS84 ↔ GCJ‑02",
         description:
           "Tukar latitud dan longitud dalam darjah perpuluhan antara koordinat GPS WGS84 dengan GCJ-02, sistem koordinat yang digunakan oleh AMap di tanah besar China. Tukar arah penukaran dan salin hasilnya.",
       },
       nl: {
-        name: "Coördinaten omrekenen tussen WGS84 en GCJ-02",
+        name: "Coördinaten omrekenen tussen WGS84 en GCJ‑02",
         description:
           "Reken breedte- en lengtegraad in decimale graden om tussen WGS84-gps-coördinaten en GCJ-02, het coördinatenstelsel van AMap op het Chinese vasteland. Wissel van richting en kopieer het resultaat.",
       },
       no: {
-        name: "Koordinatomregner for WGS84 og GCJ-02",
+        name: "Koordinatomregner for WGS84 og GCJ‑02",
         description:
           "Regn om breddegrad og lengdegrad i desimalgrader mellom GPS-koordinater i WGS84 og GCJ-02, koordinatsystemet AMap bruker på det kinesiske fastlandet. Bytt retning og kopier resultatet.",
       },
       pl: {
-        name: "Konwerter współrzędnych WGS84 ↔ GCJ-02",
+        name: "Konwerter współrzędnych WGS84 ↔ GCJ‑02",
         description:
           "Przelicz szerokość i długość geograficzną w stopniach dziesiętnych między współrzędnymi GPS w WGS84 a układem GCJ-02, którego AMap używa w Chinach kontynentalnych. Zmień kierunek i skopiuj wynik.",
       },
       pt: {
-        name: "Conversor de coordenadas WGS84 ↔ GCJ-02",
+        name: "Conversor de coordenadas WGS84 ↔ GCJ‑02",
         description:
           "Converta latitude e longitude em graus decimais entre as coordenadas GPS WGS84 e GCJ-02, o sistema usado pelo AMap na China continental. Inverta o sentido da conversão e copie o resultado.",
       },
       ru: {
-        name: "Конвертер координат WGS84 ↔ GCJ-02",
+        name: "Конвертер координат WGS84 ↔ GCJ‑02",
         description:
           "Преобразуйте широту и долготу в десятичных градусах между GPS-координатами WGS84 и GCJ-02, системой координат AMap в материковом Китае. Меняйте направление и копируйте результат.",
       },
       sv: {
-        name: "Koordinatomvandlare för WGS84 och GCJ-02",
+        name: "Koordinatomvandlare för WGS84 och GCJ‑02",
         description:
           "Omvandla latitud och longitud i decimalgrader mellan GPS-koordinater i WGS84 och GCJ-02, koordinatsystemet som AMap använder på det kinesiska fastlandet. Byt riktning och kopiera resultatet.",
       },
       th: {
-        name: "เครื่องมือแปลงพิกัด WGS84 ↔ GCJ-02",
+        name: "เครื่องมือแปลงพิกัด WGS84 ↔ GCJ‑02",
         description:
           "แปลงละติจูดและลองจิจูดแบบองศาทศนิยมระหว่างพิกัด GPS แบบ WGS84 กับ GCJ-02 ซึ่งเป็นระบบพิกัดที่ AMap ใช้ในจีนแผ่นดินใหญ่ สลับทิศทางและคัดลอกผลลัพธ์ได้",
       },
       tr: {
-        name: "WGS84 ve GCJ-02 Koordinat Dönüştürücü",
+        name: "WGS84 ve GCJ‑02 Koordinat Dönüştürücü",
         description:
           "Ondalık enlem ve boylam değerlerini WGS84 GPS koordinatları ile AMap’in Çin anakarasında kullandığı GCJ-02 sistemi arasında dönüştürün. Dönüştürme yönünü değiştirin ve sonucu kopyalayın.",
       },
       vi: {
-        name: "Trình chuyển đổi tọa độ WGS84 ↔ GCJ-02",
+        name: "Trình chuyển đổi tọa độ WGS84 ↔ GCJ‑02",
         description:
           "Chuyển đổi vĩ độ và kinh độ dạng thập phân giữa tọa độ GPS WGS84 và hệ tọa độ GCJ-02 mà AMap sử dụng tại Trung Quốc đại lục. Đổi chiều chuyển đổi và sao chép kết quả.",
       },
       "zh-CN": {
-        name: "WGS84 与 GCJ-02 坐标转换器",
+        name: "WGS84 与 GCJ‑02 坐标转换器",
         description:
           "在 GPS 的 WGS84 坐标和 GCJ-02（火星坐标）之间双向转换十进制度经纬度。高德地图在中国大陆使用 GCJ-02。可切换转换方向并复制结果。",
       },
       "zh-TW": {
-        name: "WGS84 與 GCJ-02 座標轉換器",
+        name: "WGS84 與 GCJ‑02 座標轉換器",
         description:
           "在 GPS 的 WGS84 座標與 GCJ-02（火星座標）之間雙向轉換十進位度經緯度。高德地圖在中國大陸使用 GCJ-02。可切換轉換方向並複製結果。",
       },

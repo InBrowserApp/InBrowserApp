@@ -3874,7 +3874,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
-    name: "เครื่องมือแปลงพิกัด WGS84 ↔ GCJ-02",
+    name: "เครื่องมือแปลงพิกัด WGS84 ↔ GCJ‑02",
     slug: "wgs84-gcj02-converter",
   },
   {

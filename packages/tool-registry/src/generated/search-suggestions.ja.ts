@@ -3874,7 +3874,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
-    name: "WGS84・GCJ-02 座標変換",
+    name: "WGS84・GCJ‑02 座標変換",
     slug: "wgs84-gcj02-converter",
   },
   {

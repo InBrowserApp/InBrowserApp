@@ -1,4 +1,4 @@
 {
-  "name": "Koordinatomregner for WGS84 og GCJ-02",
+  "name": "Koordinatomregner for WGS84 og GCJ‑02",
   "description": "Regn om breddegrad og lengdegrad i desimalgrader mellom GPS-koordinater i WGS84 og GCJ-02, koordinatsystemet AMap bruker på det kinesiske fastlandet. Bytt retning og kopier resultatet."
 }

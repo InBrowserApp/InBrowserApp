@@ -1,4 +1,4 @@
 {
-  "name": "Convertisseur de coordonnées WGS84 ↔ GCJ-02",
+  "name": "Convertisseur de coordonnées WGS84 ↔ GCJ‑02",
   "description": "Convertissez des latitudes et longitudes en degrés décimaux entre le système GPS WGS84 et le système GCJ-02 utilisé par AMap en Chine continentale. Inversez le sens de conversion et copiez le résultat."
 }

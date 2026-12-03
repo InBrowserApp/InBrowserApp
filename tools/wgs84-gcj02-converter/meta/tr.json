@@ -1,4 +1,4 @@
 {
-  "name": "WGS84 ve GCJ-02 Koordinat Dönüştürücü",
+  "name": "WGS84 ve GCJ‑02 Koordinat Dönüştürücü",
   "description": "Ondalık enlem ve boylam değerlerini WGS84 GPS koordinatları ile AMap’in Çin anakarasında kullandığı GCJ-02 sistemi arasında dönüştürün. Dönüştürme yönünü değiştirin ve sonucu kopyalayın."
 }

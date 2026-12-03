@@ -1,4 +1,4 @@
 {
-  "name": "Penukar Koordinat WGS84 ↔ GCJ-02",
+  "name": "Penukar Koordinat WGS84 ↔ GCJ‑02",
   "description": "Tukar latitud dan longitud dalam darjah perpuluhan antara koordinat GPS WGS84 dengan GCJ-02, sistem koordinat yang digunakan oleh AMap di tanah besar China. Tukar arah penukaran dan salin hasilnya."
 }

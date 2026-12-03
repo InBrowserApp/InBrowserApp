@@ -3874,7 +3874,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
-    name: "Coördinaten omrekenen tussen WGS84 en GCJ-02",
+    name: "Coördinaten omrekenen tussen WGS84 en GCJ‑02",
     slug: "wgs84-gcj02-converter",
   },
   {

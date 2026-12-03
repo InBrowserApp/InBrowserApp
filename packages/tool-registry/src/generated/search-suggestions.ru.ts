@@ -3874,7 +3874,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
-    name: "Конвертер координат WGS84 ↔ GCJ-02",
+    name: "Конвертер координат WGS84 ↔ GCJ‑02",
     slug: "wgs84-gcj02-converter",
   },
   {

@@ -3874,7 +3874,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
-    name: "ממיר קואורדינטות בין WGS84 ל־GCJ-02",
+    name: "ממיר קואורדינטות בין WGS84 ל־GCJ‑02",
     slug: "wgs84-gcj02-converter",
   },
   {

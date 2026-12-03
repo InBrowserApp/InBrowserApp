@@ -1,4 +1,4 @@
 {
-  "name": "Trình chuyển đổi tọa độ WGS84 ↔ GCJ-02",
+  "name": "Trình chuyển đổi tọa độ WGS84 ↔ GCJ‑02",
   "description": "Chuyển đổi vĩ độ và kinh độ dạng thập phân giữa tọa độ GPS WGS84 và hệ tọa độ GCJ-02 mà AMap sử dụng tại Trung Quốc đại lục. Đổi chiều chuyển đổi và sao chép kết quả."
 }

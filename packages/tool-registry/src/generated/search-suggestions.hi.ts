@@ -3874,7 +3874,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
-    name: "WGS84 और GCJ-02 निर्देशांक कन्वर्टर",
+    name: "WGS84 और GCJ‑02 निर्देशांक कन्वर्टर",
     slug: "wgs84-gcj02-converter",
   },
   {

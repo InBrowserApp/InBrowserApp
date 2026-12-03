@@ -1,4 +1,4 @@
 {
-  "name": "Coördinaten omrekenen tussen WGS84 en GCJ-02",
+  "name": "Coördinaten omrekenen tussen WGS84 en GCJ‑02",
   "description": "Reken breedte- en lengtegraad in decimale graden om tussen WGS84-gps-coördinaten en GCJ-02, het coördinatenstelsel van AMap op het Chinese vasteland. Wissel van richting en kopieer het resultaat."
 }

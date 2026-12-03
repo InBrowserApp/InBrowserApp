@@ -3874,7 +3874,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
-    name: "WGS84 ve GCJ-02 Koordinat Dönüştürücü",
+    name: "WGS84 ve GCJ‑02 Koordinat Dönüştürücü",
     slug: "wgs84-gcj02-converter",
   },
   {

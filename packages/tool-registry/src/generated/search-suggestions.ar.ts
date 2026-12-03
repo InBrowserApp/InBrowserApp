@@ -3874,7 +3874,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
-    name: "محوّل الإحداثيات بين WGS84 وGCJ-02",
+    name: "محوّل الإحداثيات بين WGS84 وGCJ‑02",
     slug: "wgs84-gcj02-converter",
   },
   {

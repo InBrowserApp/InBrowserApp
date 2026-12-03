@@ -1,4 +1,4 @@
 {
-  "name": "WGS84 ↔ GCJ-02 Coordinate Converter",
+  "name": "WGS84 ↔ GCJ‑02 Coordinate Converter",
   "description": "Convert decimal latitude and longitude between WGS84 GPS coordinates and GCJ-02, the coordinate system used by AMap in mainland China. Switch directions and copy the result."
 }
