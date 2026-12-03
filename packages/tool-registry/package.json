@@ -783,6 +783,7 @@
     "@tool/xml-to-json-converter": "workspace:*",
     "@tool/xpath-tester": "workspace:*",
     "@tool/xrd-pattern-annotator": "workspace:*",
+    "@tool/xrechnung-zugferd-to-csv": "workspace:*",
     "@tool/xxhash-xxh3-128-hash-text-or-file": "workspace:*",
     "@tool/xxhash-xxh3-64-hash-text-or-file": "workspace:*",
     "@tool/xxhash-xxh32-hash-text-or-file": "workspace:*",

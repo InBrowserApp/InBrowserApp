@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { beforeEach, describe, expect, it, vi } from "vitest"
 import { openInvoice } from "./open"
-import { exampleXml } from "../example"
+import { exampleXml } from "./example"
 
 const mock = vi.hoisted(() => ({
   open: vi.fn(),

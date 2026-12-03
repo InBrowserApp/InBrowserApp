@@ -1,0 +1,4 @@
+{
+  "name": "XRechnung 및 ZUGFeRD를 CSV로 변환",
+  "description": "여러 XRechnung XML, ZUGFeRD 또는 Factur-X 송장을 하나의 CSV로 변환하세요. 공급자, 송장 번호, VAT와 합계를 미리 보고 Excel이나 다른 스프레드시트에서 사용할 수 있도록 한 번에 다운로드합니다."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "XRechnung और ZUGFeRD से CSV कन्वर्टर",
+  "description": "कई XRechnung XML, ZUGFeRD या Factur-X इनवॉइस को एक CSV में बदलें। सप्लायर, इनवॉइस नंबर, VAT और कुल राशि देखें, फिर फ़ाइल Excel या किसी और स्प्रेडशीट ऐप के लिए डाउनलोड करें।"
+}

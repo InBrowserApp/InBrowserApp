@@ -1,0 +1,4 @@
+{
+  "name": "XRechnung en ZUGFeRD naar CSV",
+  "description": "Zet meerdere XRechnung-XML-facturen en ZUGFeRD- of Factur-X-facturen om naar één CSV. Bekijk leveranciers, factuurnummers, btw en totalen en download de verzameling voor Excel of een ander spreadsheetprogramma."
+}

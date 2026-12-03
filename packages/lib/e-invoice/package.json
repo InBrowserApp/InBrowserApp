@@ -1,0 +1,16 @@
+{
+  "name": "@workspace/e-invoice",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./example": "./src/example.ts"
+  },
+  "dependencies": {
+    "@workspace/pdf-reader": "workspace:*"
+  },
+  "devDependencies": {
+    "vitest": "catalog:"
+  }
+}

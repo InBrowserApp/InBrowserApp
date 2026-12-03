@@ -18,6 +18,7 @@ export const tool = defineTool({
     "viewer",
   ],
   relatedTools: [
+    "xrechnung-zugferd-to-csv",
     "ofd-invoice-extractor",
     "pdf-viewer",
     "extract-pdf-attachments",

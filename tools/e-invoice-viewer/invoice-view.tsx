@@ -3,7 +3,7 @@ import { Building2, ContactRound, ReceiptText } from "@workspace/ui/icons"
 import { cn } from "@workspace/ui/lib/utils"
 import { invoiceFormatters } from "./format"
 import { CopyField, PartyDetails } from "./invoice-details"
-import type { Invoice } from "./core/model"
+import type { Invoice } from "@workspace/e-invoice"
 import type English from "./messages/en.json"
 
 type Row = readonly [label: string, value: string]

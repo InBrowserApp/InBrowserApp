@@ -2,7 +2,7 @@
 import { describe, expect, it } from "vitest"
 import { parseInvoice } from "./parse"
 import { decodeXml } from "./xml"
-import { exampleXml } from "../example"
+import { exampleXml } from "./example"
 
 const encode = (xml: string) => new TextEncoder().encode(xml)
 

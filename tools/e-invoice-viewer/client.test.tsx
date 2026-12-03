@@ -10,10 +10,10 @@ import {
 import { afterEach, describe, expect, it, vi } from "vitest"
 import Client from "./client"
 import m from "./messages/en.json"
-import { openInvoice } from "./core/open"
+import { openInvoice } from "@workspace/e-invoice"
 import { invoiceFormatters } from "./format"
 
-vi.mock("./core/open", { spy: true })
+vi.mock("@workspace/e-invoice", { spy: true })
 
 afterEach(() => {
   cleanup()

@@ -967,6 +967,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "xml-to-json-converter": () => import("@tool/xml-to-json-converter/page"),
   "xpath-tester": () => import("@tool/xpath-tester/page"),
   "xrd-pattern-annotator": () => import("@tool/xrd-pattern-annotator/page"),
+  "xrechnung-zugferd-to-csv": () =>
+    import("@tool/xrechnung-zugferd-to-csv/page"),
   "xxhash-xxh3-128-hash-text-or-file": () =>
     import("@tool/xxhash-xxh3-128-hash-text-or-file/page"),
   "xxhash-xxh3-64-hash-text-or-file": () =>
