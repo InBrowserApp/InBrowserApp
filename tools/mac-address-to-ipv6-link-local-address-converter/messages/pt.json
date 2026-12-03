@@ -1,10 +1,20 @@
 {
+  "modeLabel": "Modo de entrada",
+  "singleMode": "Um endereço",
+  "batchMode": "Em lote",
   "macLabel": "Endereço MAC",
   "macPlaceholder": "AA:BB:CC:DD:EE:FF",
-  "networkInterfaceLabel": "Interface de Rede",
+  "batchLabel": "Endereços MAC",
+  "batchHint": "Cole um endereço por linha.",
+  "networkInterfaceLabel": "Interface de rede",
   "networkInterfacePlaceholder": "eth0",
   "invalidAddress": "Endereço MAC inválido",
-  "resultLabel": "Endereço Local de Link IPv6",
+  "resultLabel": "Endereço IPv6 link-local",
+  "batchResults": "Resultados em lote",
+  "batchEmpty": "Cole os endereços MAC para ver os resultados aqui.",
+  "batchSummary": "{converted} de {total} convertidos",
+  "lineLabel": "Linha",
+  "downloadCsvLabel": "Baixar CSV",
   "copyLabel": "Copiar",
   "copiedLabel": "Copiado"
 }

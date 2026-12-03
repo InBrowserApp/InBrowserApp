@@ -1,10 +1,20 @@
 {
+  "modeLabel": "Mode de saisie",
+  "singleMode": "Adresse unique",
+  "batchMode": "Par lots",
   "macLabel": "Adresse MAC",
   "macPlaceholder": "AA:BB:CC:DD:EE:FF",
-  "networkInterfaceLabel": "Interface Réseau",
+  "batchLabel": "Adresses MAC",
+  "batchHint": "Collez une adresse par ligne.",
+  "networkInterfaceLabel": "Interface réseau",
   "networkInterfacePlaceholder": "eth0",
   "invalidAddress": "Adresse MAC invalide",
-  "resultLabel": "Adresse Locale de Liaison IPv6",
+  "resultLabel": "Adresse IPv6 de lien local",
+  "batchResults": "Résultats du lot",
+  "batchEmpty": "Collez des adresses MAC pour afficher les résultats ici.",
+  "batchSummary": "Conversion réussie pour {converted} sur {total}",
+  "lineLabel": "Ligne",
+  "downloadCsvLabel": "Télécharger le CSV",
   "copyLabel": "Copier",
   "copiedLabel": "Copié"
 }

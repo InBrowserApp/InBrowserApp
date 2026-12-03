@@ -1,10 +1,20 @@
 {
+  "modeLabel": "รูปแบบการป้อนข้อมูล",
+  "singleMode": "ที่อยู่เดียว",
+  "batchMode": "หลายรายการ",
   "macLabel": "ที่อยู่ MAC",
   "macPlaceholder": "AA:BB:CC:DD:EE:FF",
+  "batchLabel": "รายการที่อยู่ MAC",
+  "batchHint": "วางที่อยู่ MAC หนึ่งรายการต่อบรรทัด",
   "networkInterfaceLabel": "อินเทอร์เฟซเครือข่าย",
   "networkInterfacePlaceholder": "eth0",
   "invalidAddress": "ที่อยู่ MAC ไม่ถูกต้อง",
-  "resultLabel": "ที่อยู่ Local Link IPv6",
+  "resultLabel": "ที่อยู่ IPv6 Link-Local",
+  "batchResults": "ผลการแปลงหลายรายการ",
+  "batchEmpty": "วางที่อยู่ MAC เพื่อดูผลลัพธ์ที่นี่",
+  "batchSummary": "แปลงสำเร็จ {converted} จาก {total} รายการ",
+  "lineLabel": "บรรทัด",
+  "downloadCsvLabel": "ดาวน์โหลด CSV",
   "copyLabel": "คัดลอก",
   "copiedLabel": "คัดลอกแล้ว"
 }

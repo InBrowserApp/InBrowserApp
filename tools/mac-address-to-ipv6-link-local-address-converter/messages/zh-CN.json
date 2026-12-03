@@ -1,10 +1,20 @@
 {
+  "modeLabel": "输入模式",
+  "singleMode": "单个地址",
+  "batchMode": "批量转换",
   "macLabel": "MAC 地址",
   "macPlaceholder": "AA:BB:CC:DD:EE:FF",
+  "batchLabel": "MAC 地址列表",
+  "batchHint": "每行粘贴一个地址。",
   "networkInterfaceLabel": "网络接口",
   "networkInterfacePlaceholder": "eth0",
   "invalidAddress": "无效的 MAC 地址",
   "resultLabel": "IPv6 链路本地地址",
+  "batchResults": "批量转换结果",
+  "batchEmpty": "粘贴 MAC 地址后，可在这里查看转换结果。",
+  "batchSummary": "已转换 {converted} 条，共 {total} 条",
+  "lineLabel": "行号",
+  "downloadCsvLabel": "下载 CSV",
   "copyLabel": "复制",
   "copiedLabel": "已复制"
 }

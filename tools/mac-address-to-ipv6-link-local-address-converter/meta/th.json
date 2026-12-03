@@ -1,4 +1,4 @@
 {
-  "name": "เครื่องมือแปลงที่อยู่ MAC เป็นที่อยู่ IPv6 Link-Local",
-  "description": "แปลงที่อยู่ MAC เป็นที่อยู่ IPv6 link local ป้อนที่อยู่ MAC ใดก็ได้เพื่อรับที่อยู่ IPv6 link local ที่สอดคล้องกันทันที"
+  "name": "แปลง MAC เป็น IPv6 Link-Local",
+  "description": "แปลงที่อยู่ MAC เป็น IPv6 Link-Local ด้วย Modified EUI-64 ทีละที่อยู่หรือหลายรายการ ดูผลลัพธ์คู่กับที่อยู่ MAC ต้นฉบับและดาวน์โหลด CSV"
 }

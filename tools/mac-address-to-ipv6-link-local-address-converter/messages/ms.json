@@ -1,10 +1,20 @@
 {
+  "modeLabel": "Mod input",
+  "singleMode": "Satu alamat",
+  "batchMode": "Pukal",
   "macLabel": "Alamat MAC",
   "macPlaceholder": "AA:BB:CC:DD:EE:FF",
+  "batchLabel": "Senarai alamat MAC",
+  "batchHint": "Tampal satu alamat setiap baris.",
   "networkInterfaceLabel": "Antara Muka Rangkaian",
   "networkInterfacePlaceholder": "eth0",
   "invalidAddress": "Alamat MAC tidak sah",
-  "resultLabel": "Alamat Pautan Tempatan IPv6",
+  "resultLabel": "Alamat IPv6 link-local",
+  "batchResults": "Hasil penukaran pukal",
+  "batchEmpty": "Tampal alamat MAC untuk melihat hasilnya di sini.",
+  "batchSummary": "{converted} daripada {total} alamat berjaya ditukar",
+  "lineLabel": "Baris",
+  "downloadCsvLabel": "Muat turun CSV",
   "copyLabel": "Salin",
   "copiedLabel": "Disalin"
 }

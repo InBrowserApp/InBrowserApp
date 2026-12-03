@@ -1,10 +1,20 @@
 {
+  "modeLabel": "Input mode",
+  "singleMode": "Single address",
+  "batchMode": "Batch",
   "macLabel": "MAC Address",
   "macPlaceholder": "AA:BB:CC:DD:EE:FF",
+  "batchLabel": "MAC addresses",
+  "batchHint": "Paste one address per line.",
   "networkInterfaceLabel": "Network Interface",
   "networkInterfacePlaceholder": "eth0",
   "invalidAddress": "Invalid MAC Address",
   "resultLabel": "IPv6 Link-Local Address",
+  "batchResults": "Batch results",
+  "batchEmpty": "Paste MAC addresses to see their results here.",
+  "batchSummary": "{converted} of {total} converted",
+  "lineLabel": "Line",
+  "downloadCsvLabel": "Download CSV",
   "copyLabel": "Copy",
   "copiedLabel": "Copied"
 }

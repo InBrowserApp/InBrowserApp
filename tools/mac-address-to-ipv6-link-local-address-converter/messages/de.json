@@ -1,10 +1,20 @@
 {
+  "modeLabel": "Eingabemodus",
+  "singleMode": "Einzeladresse",
+  "batchMode": "Stapel",
   "macLabel": "MAC-Adresse",
   "macPlaceholder": "AA:BB:CC:DD:EE:FF",
+  "batchLabel": "MAC-Adressen",
+  "batchHint": "Eine Adresse pro Zeile einfügen.",
   "networkInterfaceLabel": "Netzwerkschnittstelle",
   "networkInterfacePlaceholder": "eth0",
   "invalidAddress": "Ungültige MAC-Adresse",
   "resultLabel": "IPv6-Link-Local-Adresse",
+  "batchResults": "Ergebnisse",
+  "batchEmpty": "Fügen Sie MAC-Adressen ein, um hier die Ergebnisse zu sehen.",
+  "batchSummary": "{converted} von {total} konvertiert",
+  "lineLabel": "Zeile",
+  "downloadCsvLabel": "CSV herunterladen",
   "copyLabel": "Kopieren",
   "copiedLabel": "Kopiert"
 }

@@ -1,10 +1,20 @@
 {
+  "modeLabel": "Mode input",
+  "singleMode": "Satu alamat",
+  "batchMode": "Banyak alamat",
   "macLabel": "Alamat MAC",
   "macPlaceholder": "AA:BB:CC:DD:EE:FF",
+  "batchLabel": "Daftar alamat MAC",
+  "batchHint": "Tempel satu alamat per baris.",
   "networkInterfaceLabel": "Antarmuka Jaringan",
   "networkInterfacePlaceholder": "eth0",
   "invalidAddress": "Alamat MAC tidak valid",
-  "resultLabel": "Alamat Link Lokal IPv6",
+  "resultLabel": "Alamat IPv6 link-local",
+  "batchResults": "Hasil konversi batch",
+  "batchEmpty": "Tempel alamat MAC untuk melihat hasilnya di sini.",
+  "batchSummary": "{converted} dari {total} berhasil dikonversi",
+  "lineLabel": "Baris",
+  "downloadCsvLabel": "Unduh CSV",
   "copyLabel": "Salin",
   "copiedLabel": "Disalin"
 }

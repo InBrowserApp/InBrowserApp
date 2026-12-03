@@ -1,10 +1,20 @@
 {
+  "modeLabel": "Modo de entrada",
+  "singleMode": "Una dirección",
+  "batchMode": "Por lotes",
   "macLabel": "Dirección MAC",
   "macPlaceholder": "AA:BB:CC:DD:EE:FF",
+  "batchLabel": "Direcciones MAC",
+  "batchHint": "Pega una dirección por línea.",
   "networkInterfaceLabel": "Interfaz de Red",
   "networkInterfacePlaceholder": "eth0",
   "invalidAddress": "Dirección MAC inválida",
-  "resultLabel": "Dirección Local de Enlace IPv6",
+  "resultLabel": "Dirección IPv6 de enlace local",
+  "batchResults": "Resultados del lote",
+  "batchEmpty": "Pega direcciones MAC para ver aquí los resultados.",
+  "batchSummary": "{converted} de {total} convertidas",
+  "lineLabel": "Línea",
+  "downloadCsvLabel": "Descargar CSV",
   "copyLabel": "Copiar",
   "copiedLabel": "Copiado"
 }

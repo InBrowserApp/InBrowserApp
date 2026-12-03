@@ -1,10 +1,20 @@
 {
+  "modeLabel": "Modalità di inserimento",
+  "singleMode": "Singolo indirizzo",
+  "batchMode": "In blocco",
   "macLabel": "Indirizzo MAC",
   "macPlaceholder": "AA:BB:CC:DD:EE:FF",
-  "networkInterfaceLabel": "Interfaccia di Rete",
+  "batchLabel": "Indirizzi MAC",
+  "batchHint": "Incolla un indirizzo per riga.",
+  "networkInterfaceLabel": "Interfaccia di rete",
   "networkInterfacePlaceholder": "eth0",
   "invalidAddress": "Indirizzo MAC non valido",
-  "resultLabel": "Indirizzo Locale di Collegamento IPv6",
+  "resultLabel": "Indirizzo IPv6 link-local",
+  "batchResults": "Risultati",
+  "batchEmpty": "Incolla gli indirizzi MAC per vedere qui i risultati.",
+  "batchSummary": "Indirizzi convertiti ({converted} di {total})",
+  "lineLabel": "Riga",
+  "downloadCsvLabel": "Scarica CSV",
   "copyLabel": "Copia",
   "copiedLabel": "Copiato"
 }

@@ -6,17 +6,7 @@ import MacToIpv6LinkLocalClient from "./client"
 
 import type { AstroComponentFactory } from "astro/runtime/server/index.js"
 import type { ToolMeta } from "@workspace/tool-sdk"
-
-type MacToIpv6LinkLocalMessages = Readonly<{
-  macLabel: string
-  macPlaceholder: string
-  networkInterfaceLabel: string
-  networkInterfacePlaceholder: string
-  invalidAddress: string
-  resultLabel: string
-  copyLabel: string
-  copiedLabel: string
-}>
+import type { MacToIpv6LinkLocalMessages } from "./client"
 
 interface Props {
   lang: string
@@ -28,7 +18,7 @@ const meta = resolveLocale<ToolMeta>(
   import.meta.glob("./meta/*.json", { eager: true, import: "default" }),
   lang
 )!
-const localizedMessages = resolveLocale<MacToIpv6LinkLocalMessages>(
+const messages = resolveLocale<MacToIpv6LinkLocalMessages>(
   import.meta.glob("./messages/*.json", { eager: true, import: "default" }),
   lang
 )!
@@ -39,11 +29,10 @@ const IntroSection = resolveLocale<AstroComponentFactory>(
   }),
   lang
 )
-const messages = { meta, ...localizedMessages }
 ---
 
 <ToolPageShell title={meta.name} description={meta.description}>
-  <MacToIpv6LinkLocalClient client:load messages={messages} />
+  <MacToIpv6LinkLocalClient client:load lang={lang} messages={messages} />
 
   {
     IntroSection ? (

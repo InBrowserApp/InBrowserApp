@@ -1,10 +1,20 @@
 {
+  "modeLabel": "입력 모드",
+  "singleMode": "단일 주소",
+  "batchMode": "일괄 변환",
   "macLabel": "MAC 주소",
   "macPlaceholder": "AA:BB:CC:DD:EE:FF",
+  "batchLabel": "MAC 주소 목록",
+  "batchHint": "한 줄에 주소 하나씩 붙여넣으세요.",
   "networkInterfaceLabel": "네트워크 인터페이스",
   "networkInterfacePlaceholder": "eth0",
   "invalidAddress": "유효하지 않은 MAC 주소",
   "resultLabel": "IPv6 링크 로컬 주소",
+  "batchResults": "일괄 변환 결과",
+  "batchEmpty": "MAC 주소를 붙여넣으면 여기에 변환 결과가 표시됩니다.",
+  "batchSummary": "총 {total}개 중 {converted}개 변환 완료",
+  "lineLabel": "줄 번호",
+  "downloadCsvLabel": "CSV 다운로드",
   "copyLabel": "복사",
   "copiedLabel": "복사됨"
 }

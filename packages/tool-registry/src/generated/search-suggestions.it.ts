@@ -2039,7 +2039,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
-    name: "Convertitore da indirizzo MAC a indirizzo IPv6 link-local",
+    name: "Convertitore da MAC a IPv6 link-local",
     slug: "mac-address-to-ipv6-link-local-address-converter",
   },
   {

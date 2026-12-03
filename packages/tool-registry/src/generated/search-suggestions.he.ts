@@ -2039,7 +2039,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
-    name: "ממיר כתובת MAC לכתובת IPv6 מקומית לקישור",
+    name: "ממיר MAC ל-IPv6 מקומי לקישור",
     slug: "mac-address-to-ipv6-link-local-address-converter",
   },
   {

@@ -2039,7 +2039,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
-    name: "Penukar alamat MAC kepada alamat IPv6 link-local",
+    name: "Penukar MAC ke IPv6 link-local",
     slug: "mac-address-to-ipv6-link-local-address-converter",
   },
   {

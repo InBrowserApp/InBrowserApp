@@ -2039,7 +2039,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
-    name: "MAC पते से IPv6 लिंक-लोकल पते का कनवर्टर",
+    name: "MAC से IPv6 लिंक-लोकल कनवर्टर",
     slug: "mac-address-to-ipv6-link-local-address-converter",
   },
   {

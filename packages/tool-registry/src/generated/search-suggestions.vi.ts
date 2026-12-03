@@ -2039,7 +2039,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
-    name: "Trình chuyển đổi địa chỉ MAC sang địa chỉ IPv6 link-local",
+    name: "Chuyển MAC sang IPv6 link-local",
     slug: "mac-address-to-ipv6-link-local-address-converter",
   },
   {

@@ -9,6 +9,7 @@
   },
   "dependencies": {
     "@workspace/mac-address": "workspace:*",
+    "@workspace/record-csv": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*"
   },
