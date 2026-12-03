@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "APNG 壓縮與 LINE 動態貼圖檢查",
+    name: "APNG 壓縮工具",
     slug: "apng-compressor",
   },
   {
@@ -1943,6 +1943,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lighting-diagram-editor",
   },
   {
+    category: "image",
+    name: "LINE 動態貼圖規格檢查",
+    slug: "line-animated-sticker-checker",
+  },
+  {
     category: "math",
     name: "線性迴歸計算機",
     slug: "linear-regression-calculator",
@@ -3686,6 +3691,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "網路攝影機測試",
     slug: "webcam-test",
+  },
+  {
+    category: "diagram",
+    name: "婚禮座位表製作工具",
+    slug: "wedding-seating-chart-maker",
   },
   {
     category: "document",

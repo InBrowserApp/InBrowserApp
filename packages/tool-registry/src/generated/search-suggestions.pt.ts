@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "Compressor de APNG e verificador de figurinhas do LINE",
+    name: "Compressor de APNG",
     slug: "apng-compressor",
   },
   {
@@ -1943,6 +1943,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lighting-diagram-editor",
   },
   {
+    category: "image",
+    name: "Verificador de figurinhas animadas do LINE",
+    slug: "line-animated-sticker-checker",
+  },
+  {
     category: "math",
     name: "Calculadora de regressão linear",
     slug: "linear-regression-calculator",
@@ -3686,6 +3691,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Teste de webcam",
     slug: "webcam-test",
+  },
+  {
+    category: "diagram",
+    name: "Mapa de mesas para casamento",
+    slug: "wedding-seating-chart-maker",
   },
   {
     category: "document",

@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "APNG Sıkıştırma ve LINE Çıkartma Kontrolü",
+    name: "APNG Sıkıştırma",
     slug: "apng-compressor",
   },
   {
@@ -1943,6 +1943,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lighting-diagram-editor",
   },
   {
+    category: "image",
+    name: "LINE Animasyonlu Çıkartma Kontrolü",
+    slug: "line-animated-sticker-checker",
+  },
+  {
     category: "math",
     name: "Doğrusal Regresyon Hesaplayıcı",
     slug: "linear-regression-calculator",
@@ -3686,6 +3691,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Web Kamerası Testi",
     slug: "webcam-test",
+  },
+  {
+    category: "diagram",
+    name: "Düğün Oturma Planı Hazırlama Aracı",
+    slug: "wedding-seating-chart-maker",
   },
   {
     category: "document",

@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "APNG Compressor & LINE Sticker Checker",
+    name: "APNG Compressor",
     slug: "apng-compressor",
   },
   {
@@ -1943,6 +1943,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lighting-diagram-editor",
   },
   {
+    category: "image",
+    name: "LINE Animated Sticker Checker",
+    slug: "line-animated-sticker-checker",
+  },
+  {
     category: "math",
     name: "Linear Regression Calculator",
     slug: "linear-regression-calculator",
@@ -3686,6 +3691,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Webcam Test",
     slug: "webcam-test",
+  },
+  {
+    category: "diagram",
+    name: "Wedding Seating Chart Maker",
+    slug: "wedding-seating-chart-maker",
   },
   {
     category: "document",

@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "APNG 압축 및 LINE 애니메이션 스티커 규격 확인",
+    name: "APNG 압축",
     slug: "apng-compressor",
   },
   {
@@ -1943,6 +1943,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lighting-diagram-editor",
   },
   {
+    category: "image",
+    name: "LINE 애니메이션 스티커 규격 확인",
+    slug: "line-animated-sticker-checker",
+  },
+  {
     category: "math",
     name: "선형 회귀 계산기",
     slug: "linear-regression-calculator",
@@ -3686,6 +3691,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "웹캠 테스트",
     slug: "webcam-test",
+  },
+  {
+    category: "diagram",
+    name: "결혼식 좌석 배치도 만들기",
+    slug: "wedding-seating-chart-maker",
   },
   {
     category: "document",

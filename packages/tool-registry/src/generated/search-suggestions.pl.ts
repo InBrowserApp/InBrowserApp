@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "Kompresja APNG i sprawdzanie naklejek LINE",
+    name: "Kompresja APNG",
     slug: "apng-compressor",
   },
   {
@@ -1943,6 +1943,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lighting-diagram-editor",
   },
   {
+    category: "image",
+    name: "Sprawdzanie animowanych naklejek LINE",
+    slug: "line-animated-sticker-checker",
+  },
+  {
     category: "math",
     name: "Kalkulator regresji liniowej",
     slug: "linear-regression-calculator",
@@ -3686,6 +3691,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Test kamery internetowej",
     slug: "webcam-test",
+  },
+  {
+    category: "diagram",
+    name: "Kreator planu usadzenia gości na weselu",
+    slug: "wedding-seating-chart-maker",
   },
   {
     category: "document",

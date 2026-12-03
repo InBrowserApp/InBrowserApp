@@ -1,4 +1,4 @@
 {
-  "name": "APNG Compressor & LINE Sticker Checker",
-  "description": "Compress animated PNG files without losing transparency. Preview your APNG and check the file size, dimensions, frame count, and timing for LINE animated stickers."
+  "name": "APNG Compressor",
+  "description": "Compress animated PNG files in your browser while preserving transparency, frames, and timing. Preview your APNG, compare sizes, and download a smaller PNG."
 }

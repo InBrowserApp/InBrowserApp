@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "דחיסת APNG ובדיקת סטיקרים ל־LINE",
+    name: "דחיסת APNG",
     slug: "apng-compressor",
   },
   {
@@ -1943,6 +1943,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lighting-diagram-editor",
   },
   {
+    category: "image",
+    name: "בדיקת סטיקרים מונפשים ל־LINE",
+    slug: "line-animated-sticker-checker",
+  },
+  {
     category: "math",
     name: "מחשבון רגרסיה ליניארית",
     slug: "linear-regression-calculator",
@@ -3686,6 +3691,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "בדיקת מצלמת אינטרנט",
     slug: "webcam-test",
+  },
+  {
+    category: "diagram",
+    name: "סידור הושבה לחתונה",
+    slug: "wedding-seating-chart-maker",
   },
   {
     category: "document",

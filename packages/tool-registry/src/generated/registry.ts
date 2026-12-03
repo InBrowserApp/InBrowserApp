@@ -3588,133 +3588,127 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     slug: "apng-compressor",
     category: "image",
     icon: "minimize-2",
-    tags: [
-      "apng",
-      "animated png",
-      "compress",
-      "lossless",
-      "line",
-      "animated sticker",
-    ],
+    tags: ["apng", "animated png", "compress", "lossless", "file size"],
     locales: {
       ar: {
-        name: "ضغط APNG وفحص ملصقات LINE",
+        name: "ضغط APNG",
         description:
-          "اضغط ملفات PNG المتحركة مع الحفاظ على الشفافية. عاين ملف APNG وافحص حجمه وأبعاده وعدد إطاراته ومدة تشغيله وفق مواصفات ملصقات LINE المتحركة.",
+          "اضغط ملفات PNG المتحركة في متصفحك مع الحفاظ على الشفافية والإطارات وتوقيتها. عاين ملف APNG وقارن الأحجام ونزّل ملف PNG أصغر.",
       },
       de: {
-        name: "APNG-Kompressor und Prüfung für LINE-Sticker",
+        name: "APNG-Kompressor",
         description:
-          "Komprimiere animierte PNGs ohne Verlust der Transparenz. Sieh dir die Vorschau an und prüfe Dateigröße, Abmessungen, Bildanzahl und Dauer für animierte LINE-Sticker.",
+          "Komprimiere animierte PNGs im Browser und behalte Transparenz, Einzelbilder und deren Anzeigedauer bei. Sieh dir die Vorschau an, vergleiche die Dateigrößen und lade ein kleineres PNG herunter.",
       },
       en: {
-        name: "APNG Compressor & LINE Sticker Checker",
+        name: "APNG Compressor",
         description:
-          "Compress animated PNG files without losing transparency. Preview your APNG and check the file size, dimensions, frame count, and timing for LINE animated stickers.",
+          "Compress animated PNG files in your browser while preserving transparency, frames, and timing. Preview your APNG, compare sizes, and download a smaller PNG.",
       },
       es: {
-        name: "Compresor APNG y verificador de stickers de LINE",
+        name: "Compresor APNG",
         description:
-          "Comprime archivos PNG animados sin perder transparencia. Previsualiza tu APNG y comprueba su tamaño de archivo, dimensiones, fotogramas y duración para los stickers animados de LINE.",
+          "Comprime PNG animados en tu navegador y conserva la transparencia, los fotogramas y su duración. Previsualiza tu APNG, compara los tamaños y descarga un PNG más ligero.",
       },
       fr: {
-        name: "Compresseur APNG et vérification des stickers LINE",
+        name: "Compresseur APNG",
         description:
-          "Compressez vos PNG animés sans perdre la transparence. Prévisualisez votre APNG et vérifiez son poids, ses dimensions, son nombre d’images et sa durée pour les stickers animés LINE.",
+          "Compressez vos PNG animés dans votre navigateur en conservant la transparence, les images et leur durée. Prévisualisez l’APNG, comparez les tailles et téléchargez un PNG plus léger.",
       },
       he: {
-        name: "דחיסת APNG ובדיקת סטיקרים ל־LINE",
+        name: "דחיסת APNG",
         description:
-          "דחסו קובצי PNG מונפשים תוך שמירה על השקיפות. הציגו תצוגה מקדימה ובדקו את גודל הקובץ, המידות, מספר הפריימים וזמני הנגינה לפי דרישות הסטיקרים המונפשים של LINE.",
+          "דחסו קובצי PNG מונפשים בדפדפן תוך שמירה על השקיפות, הפריימים והתזמון. צפו בתצוגה מקדימה, השוו בין גדלי הקבצים והורידו קובץ PNG קטן יותר.",
       },
       hi: {
-        name: "APNG कंप्रेसर और LINE स्टिकर की जाँच",
+        name: "APNG कंप्रेसर",
         description:
-          "पारदर्शिता बनाए रखते हुए ऐनिमेटेड PNG फ़ाइलें कंप्रेस करें। APNG का प्रीव्यू देखें और LINE के ऐनिमेटेड स्टिकर के लिए फ़ाइल का साइज़, चित्र के आयाम, फ़्रेम और समय जाँचें।",
+          "पारदर्शिता, फ़्रेम और उनका समय बनाए रखते हुए ब्राउज़र में ऐनिमेटेड PNG कंप्रेस करें। APNG का प्रीव्यू देखें, फ़ाइलों के साइज़ की तुलना करें और छोटी PNG डाउनलोड करें।",
       },
       id: {
-        name: "Kompres APNG dan Cek Stiker Animasi LINE",
+        name: "Kompresor APNG",
         description:
-          "Kompres PNG animasi tanpa mengurangi transparansi. Lihat pratinjau APNG dan periksa ukuran file, dimensi, jumlah frame, serta durasi sesuai ketentuan stiker animasi LINE.",
+          "Kompres PNG animasi di browser sambil mempertahankan transparansi, frame, dan durasi. Lihat pratinjau APNG, bandingkan ukuran file, dan unduh PNG yang lebih kecil.",
       },
       it: {
-        name: "Compressore APNG e verifica degli sticker LINE",
+        name: "Compressore APNG",
         description:
-          "Comprimi i PNG animati mantenendo la trasparenza. Visualizza l’anteprima e verifica il peso del file, le dimensioni, i fotogrammi e la durata per gli sticker animati LINE.",
+          "Comprimi i PNG animati nel browser mantenendo la trasparenza, i fotogrammi e la durata. Guarda l’anteprima, confronta il peso dei file e scarica un PNG più leggero.",
       },
       ja: {
-        name: "APNG圧縮・LINEアニメーションスタンプの規格チェック",
+        name: "APNG圧縮",
         description:
-          "透過を保ったままAPNGを圧縮。アニメーションをプレビューし、LINEアニメーションスタンプ向けにファイルサイズ、画像サイズ、フレーム数、再生時間を確認できます。",
+          "ブラウザで透過、フレーム、再生タイミングを保ったままAPNGを圧縮。プレビューとサイズの比較を行い、PNGをダウンロードできます。",
       },
       ko: {
-        name: "APNG 압축 및 LINE 애니메이션 스티커 규격 확인",
+        name: "APNG 압축",
         description:
-          "투명도를 유지하면서 APNG를 압축하세요. 애니메이션을 미리 보고 LINE 애니메이션 스티커의 파일 크기, 이미지 크기, 프레임 수와 재생 시간을 확인할 수 있습니다.",
+          "브라우저에서 투명도, 프레임, 재생 타이밍을 유지하며 APNG를 압축하세요. 미리 보고 크기를 비교한 뒤 PNG를 다운로드할 수 있습니다.",
       },
       ms: {
-        name: "Pemampat APNG dan Semakan Pelekat Animasi LINE",
+        name: "Pemampat APNG",
         description:
-          "Mampatkan PNG beranimasi sambil mengekalkan ketelusan. Pratonton APNG dan semak saiz fail, dimensi, bilangan bingkai serta tempoh main balik mengikut spesifikasi pelekat animasi LINE.",
+          "Mampatkan PNG beranimasi dalam pelayar sambil mengekalkan ketelusan, bingkai dan tempoh main balik. Pratonton APNG, bandingkan saiz fail dan muat turun PNG yang lebih kecil.",
       },
       nl: {
-        name: "APNG-compressor en controle voor LINE-stickers",
+        name: "APNG-compressor",
         description:
-          "Comprimeer geanimeerde PNG-bestanden met behoud van transparantie. Bekijk je APNG en controleer de bestandsgrootte, afmetingen, frames en afspeelduur voor geanimeerde LINE-stickers.",
+          "Comprimeer geanimeerde PNG’s in je browser met behoud van transparantie, frames en frameduur. Bekijk het voorbeeld, vergelijk de bestandsgrootte en download een kleinere PNG.",
       },
       no: {
-        name: "Komprimer APNG og sjekk LINE-klistremerker",
+        name: "Komprimer APNG",
         description:
-          "Komprimer animerte PNG-filer og behold gjennomsiktigheten. Forhåndsvis animasjonen og sjekk filstørrelse, bildemål, antall bilderuter og avspillingstid for animerte LINE-klistremerker.",
+          "Komprimer animerte PNG-filer i nettleseren og behold gjennomsiktighet, bilderuter og avspillingstid. Forhåndsvis APNG-filen, sammenlign størrelsene og last ned en mindre PNG.",
       },
       pl: {
-        name: "Kompresja APNG i sprawdzanie naklejek LINE",
+        name: "Kompresja APNG",
         description:
-          "Kompresuj animowane pliki PNG z zachowaniem przezroczystości. Obejrzyj animację i sprawdź rozmiar pliku, wymiary, liczbę klatek i czas odtwarzania pod kątem wymagań LINE.",
+          "Kompresuj animowane pliki PNG w przeglądarce z zachowaniem przezroczystości, klatek i czasu odtwarzania. Obejrzyj podgląd APNG, porównaj rozmiary i pobierz mniejszy plik PNG.",
       },
       pt: {
-        name: "Compressor de APNG e verificador de figurinhas do LINE",
+        name: "Compressor de APNG",
         description:
-          "Comprima PNGs animados sem perder a transparência. Veja a prévia do APNG e confira o tamanho do arquivo, as dimensões, os quadros e a duração para figurinhas animadas do LINE.",
+          "Comprima PNGs animados no navegador preservando a transparência, os quadros e a duração. Veja a prévia do APNG, compare os tamanhos e baixe um PNG menor.",
       },
       ru: {
-        name: "Сжатие APNG и проверка стикеров LINE",
+        name: "Сжатие APNG",
         description:
-          "Сжимайте анимированные PNG без потери прозрачности. Просматривайте APNG и проверяйте размер файла, размеры изображения, число кадров и длительность для анимированных стикеров LINE.",
+          "Сжимайте анимированные PNG в браузере с сохранением прозрачности, кадров и их длительности. Просмотрите анимацию, сравните размеры файлов и скачайте уменьшенный PNG.",
       },
       sv: {
-        name: "Komprimera APNG och kontrollera LINE-stickers",
+        name: "Komprimera APNG",
         description:
-          "Komprimera animerade PNG-filer med bibehållen genomskinlighet. Förhandsvisa din APNG och kontrollera filstorlek, mått, antal bildrutor och uppspelningstid för animerade LINE-stickers.",
+          "Komprimera animerade PNG-filer i webbläsaren och behåll genomskinligheten, bildrutorna och uppspelningstiden. Förhandsvisa din APNG, jämför filstorlekarna och ladda ned en mindre PNG.",
       },
       th: {
-        name: "บีบอัด APNG และตรวจสเปกสติกเกอร์ LINE",
+        name: "เครื่องมือบีบอัด APNG",
         description:
-          "บีบอัด PNG แบบเคลื่อนไหวโดยคงความโปร่งใสไว้ ดูตัวอย่าง APNG และตรวจขนาดไฟล์ ขนาดภาพ จำนวนเฟรม และเวลาเล่นตามข้อกำหนดของสติกเกอร์แอนิเมชัน LINE",
+          "บีบอัด PNG แบบเคลื่อนไหวในเบราว์เซอร์โดยคงความโปร่งใส เฟรม และเวลาเล่นไว้ ดูตัวอย่าง APNG เปรียบเทียบขนาด และดาวน์โหลด PNG ที่เล็กลง",
       },
       tr: {
-        name: "APNG Sıkıştırma ve LINE Çıkartma Kontrolü",
+        name: "APNG Sıkıştırma",
         description:
-          "Şeffaflığı koruyarak animasyonlu PNG dosyalarını sıkıştırın. APNG dosyanızı önizleyin ve LINE animasyonlu çıkartmaları için dosya boyutunu, ölçüleri, kare sayısını ve süreyi kontrol edin.",
+          "Animasyonlu PNG dosyalarını şeffaflığı, kareleri ve sürelerini koruyarak tarayıcınızda sıkıştırın. APNG'yi önizleyin, boyutları karşılaştırın ve daha küçük bir PNG indirin.",
       },
       vi: {
-        name: "Nén APNG và kiểm tra sticker động LINE",
+        name: "Trình nén APNG",
         description:
-          "Nén ảnh PNG động và giữ nguyên độ trong suốt. Xem trước APNG và kiểm tra dung lượng, kích thước, số khung hình và thời gian phát theo quy cách sticker động LINE.",
+          "Nén PNG động ngay trong trình duyệt, giữ nguyên độ trong suốt, khung hình và thời lượng. Xem trước APNG, so sánh dung lượng rồi tải tệp PNG nhỏ hơn.",
       },
       "zh-CN": {
-        name: "APNG 压缩与 LINE 动态贴图检查",
+        name: "APNG 压缩工具",
         description:
-          "无损压缩动态 PNG，保留透明背景。预览 APNG 动画，并检查文件大小、尺寸、帧数和播放时间是否符合 LINE 动态贴图规格。",
+          "在浏览器中无损压缩动态 PNG，保留透明度、帧数和播放时间。预览 APNG，对比压缩前后的大小，再下载更小的 PNG。",
       },
       "zh-TW": {
-        name: "APNG 壓縮與 LINE 動態貼圖檢查",
+        name: "APNG 壓縮工具",
         description:
-          "無損壓縮動態 PNG，保留透明背景。預覽 APNG 動畫，並檢查檔案大小、圖片尺寸、影格數和播放時間是否符合 LINE 動態貼圖規格。",
+          "在瀏覽器中無損壓縮動態 PNG，保留透明度、影格和播放時間。預覽 APNG，比較壓縮前後的檔案大小，再下載較小的 PNG。",
       },
     },
     relatedGroups: ["image-file-optimization"],
     relatedTools: [
+      "line-animated-sticker-checker",
       "gif-to-apng-converter",
       "apng-maker",
       "animation-frame-extractor",
@@ -34244,6 +34238,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["animated-image-conversion"],
     relatedTools: [
+      "line-animated-sticker-checker",
       "apng-compressor",
       "apng-to-gif-converter",
       "gif-to-animated-webp-converter",
@@ -50845,6 +50840,130 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["photography-planning"],
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    category: "image",
+    icon: "file-check",
+    tags: ["line", "animated sticker", "apng", "sticker specs", "check"],
+    locales: {
+      ar: {
+        name: "فحص ملصقات LINE المتحركة",
+        description:
+          "تحقّق قبل الإرسال من أن حجم ملف APNG وأبعاده وعدد إطاراته وتوقيت تشغيله وشفافيته تتوافق مع مواصفات ملصقات LINE المتحركة.",
+      },
+      de: {
+        name: "Prüfung für animierte LINE-Sticker",
+        description:
+          "Prüfe vor dem Einreichen, ob Dateigröße, Abmessungen, Bildanzahl, Wiedergabedauer und Transparenz deines APNGs die Anforderungen für animierte LINE-Sticker erfüllen.",
+      },
+      en: {
+        name: "LINE Animated Sticker Checker",
+        description:
+          "Check if your APNG meets LINE animated sticker requirements for file size, dimensions, frames, playback, and transparency before you submit.",
+      },
+      es: {
+        name: "Verificador de stickers animados de LINE",
+        description:
+          "Comprueba si el tamaño, las dimensiones, los fotogramas, la duración y la transparencia de tu APNG cumplen los requisitos de los stickers animados de LINE antes de enviarlo.",
+      },
+      fr: {
+        name: "Vérification des stickers animés LINE",
+        description:
+          "Vérifiez les dimensions, le poids, le nombre d’images, la durée et la transparence de votre APNG avant d’envoyer votre sticker animé à LINE.",
+      },
+      he: {
+        name: "בדיקת סטיקרים מונפשים ל־LINE",
+        description:
+          "לפני ההגשה, בדקו שקובץ ה־APNG עומד בדרישות של LINE לסטיקרים מונפשים מבחינת גודל הקובץ, מידות התמונה, מספר הפריימים, זמני ההפעלה והשקיפות.",
+      },
+      hi: {
+        name: "LINE के ऐनिमेटेड स्टिकर की जाँच",
+        description:
+          "सबमिट करने से पहले जाँचें कि आपकी APNG फ़ाइल का साइज़, चित्र के आयाम, फ़्रेम, चलने का समय और पारदर्शिता LINE के ऐनिमेटेड स्टिकर की शर्तें पूरी करते हैं।",
+      },
+      id: {
+        name: "Pemeriksa Stiker Animasi LINE",
+        description:
+          "Sebelum mengirim stiker animasi LINE, periksa apakah ukuran file, dimensi, jumlah frame, durasi, dan transparansi APNG memenuhi syarat.",
+      },
+      it: {
+        name: "Verifica degli sticker animati LINE",
+        description:
+          "Prima di inviare il tuo APNG, verifica che il peso del file, le dimensioni, i fotogrammi, la durata e la trasparenza rispettino i requisiti degli sticker animati LINE.",
+      },
+      ja: {
+        name: "LINEアニメーションスタンプ規格チェッカー",
+        description:
+          "申請前にAPNGのファイルサイズ、画像サイズ、フレーム数、再生時間、透過がLINEアニメーションスタンプの規格に合っているか確認できます。",
+      },
+      ko: {
+        name: "LINE 애니메이션 스티커 규격 확인",
+        description:
+          "제출하기 전에 APNG의 파일 크기, 이미지 크기, 프레임 수, 재생 시간과 투명도가 LINE 애니메이션 스티커 규격에 맞는지 확인하세요.",
+      },
+      ms: {
+        name: "Penyemak Pelekat Animasi LINE",
+        description:
+          "Sebelum menghantar pelekat animasi LINE, semak sama ada saiz fail, dimensi, bilangan bingkai, tempoh main balik dan ketelusan APNG memenuhi syarat.",
+      },
+      nl: {
+        name: "Controle voor geanimeerde LINE-stickers",
+        description:
+          "Controleer vóór het indienen of de bestandsgrootte, afmetingen, frames, afspeelduur en transparantie van je APNG voldoen aan de eisen voor geanimeerde LINE-stickers.",
+      },
+      no: {
+        name: "Sjekk animerte LINE-klistremerker",
+        description:
+          "Sjekk om APNG-filen oppfyller LINEs krav til animerte klistremerker. Kontroller filstørrelse, bildemål, bilderuter, avspilling og gjennomsiktighet før innsending.",
+      },
+      pl: {
+        name: "Sprawdzanie animowanych naklejek LINE",
+        description:
+          "Sprawdź, czy plik APNG spełnia wymagania LINE dla animowanych naklejek. Przed przesłaniem zweryfikuj rozmiar, wymiary, klatki, odtwarzanie i przezroczystość.",
+      },
+      pt: {
+        name: "Verificador de figurinhas animadas do LINE",
+        description:
+          "Antes de enviar seu APNG, confira se o tamanho do arquivo, as dimensões, os quadros, a duração e a transparência atendem aos requisitos das figurinhas animadas do LINE.",
+      },
+      ru: {
+        name: "Проверка анимированных стикеров LINE",
+        description:
+          "Перед отправкой APNG проверьте, соответствует ли он требованиям LINE к размеру файла, размерам изображения, числу кадров, длительности и прозрачности.",
+      },
+      sv: {
+        name: "Kontroll av animerade LINE-stickers",
+        description:
+          "Kontrollera filstorlek, bildmått, bildrutor, uppspelning och genomskinlighet i din APNG innan du skickar in en animerad LINE-sticker.",
+      },
+      th: {
+        name: "เครื่องมือตรวจสเปกสติกเกอร์แอนิเมชัน LINE",
+        description:
+          "ตรวจว่า APNG มีขนาดไฟล์ ขนาดภาพ จำนวนเฟรม เวลาเล่น และความโปร่งใสตรงตามข้อกำหนดของ LINE ก่อนส่งสติกเกอร์แอนิเมชัน",
+      },
+      tr: {
+        name: "LINE Animasyonlu Çıkartma Kontrolü",
+        description:
+          "Göndermeden önce APNG dosyanızın boyutunun, görsel ölçülerinin, kare sayısının, oynatma süresinin ve şeffaflığının LINE çıkartma koşullarına uygunluğunu kontrol edin.",
+      },
+      vi: {
+        name: "Công cụ kiểm tra quy cách sticker động LINE",
+        description:
+          "Trước khi gửi sticker động LINE, hãy kiểm tra dung lượng, kích thước, số khung hình, thời gian phát và độ trong suốt của tệp APNG.",
+      },
+      "zh-CN": {
+        name: "LINE 动态贴图规格检查",
+        description:
+          "提交 LINE 动态贴图前，检查 APNG 的文件大小、图片尺寸、帧数、播放时间和透明度是否符合规格。",
+      },
+      "zh-TW": {
+        name: "LINE 動態貼圖規格檢查",
+        description:
+          "LINE 動態貼圖送審前，檢查 APNG 的檔案大小、圖片尺寸、影格數、播放時間及透明度是否符合規格。",
+      },
+    },
+    relatedTools: ["apng-compressor", "gif-to-apng-converter", "apng-maker"],
   },
   {
     slug: "linear-regression-calculator",
@@ -96746,6 +96865,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["camera", "microphone-test"],
   },
   {
+    slug: "wedding-seating-chart-maker",
+    category: "diagram",
+    icon: "layout-grid",
+    tags: [
+      "wedding",
+      "event",
+      "wedding seating chart",
+      "event seating plan",
+      "seating chart maker",
+      "table plan",
+      "guests",
+      "check-in",
+      "csv",
+    ],
+    locales: {
+      ar: {
+        name: "أداة تخطيط جلوس حفلات الزفاف",
+        description:
+          "أنشئ مجانًا مخطط جلوس لحفل زفاف أو مناسبة. استورد قائمة الضيوف واسحب الأسماء إلى الطاولات وتحقق من توزيع المقاعد، ثم اطبع المخطط أو صدّر قائمة تسجيل الحضور.",
+      },
+      de: {
+        name: "Sitzplan für die Hochzeit erstellen",
+        description:
+          "Erstelle kostenlos einen Sitzplan für eine Hochzeit oder ein Event. Importiere die Gästeliste, teile Gäste den Tischen zu, prüfe die Belegung und drucke den Raumplan oder exportiere die Check-in-Liste.",
+      },
+      en: {
+        name: "Wedding Seating Chart Maker",
+        description:
+          "Create a free seating chart for a wedding or event. Import your guest list, drag guests to tables, catch seating issues, and print the layout or export a check-in list.",
+      },
+      es: {
+        name: "Creador de planos de mesas para bodas",
+        description:
+          "Crea gratis un plano de mesas para una boda o evento. Importa tu lista de invitados, arrastra los nombres a las mesas, revisa la distribución e imprime el plano o exporta una lista para el registro.",
+      },
+      fr: {
+        name: "Plan de table de mariage en ligne",
+        description:
+          "Créez gratuitement un plan de table pour un mariage ou un événement. Importez vos invités, répartissez-les par table, vérifiez les places et imprimez le plan ou exportez la liste de présence.",
+      },
+      he: {
+        name: "סידור הושבה לחתונה",
+        description:
+          "הכינו בחינם סידור הושבה לחתונה או לאירוע. ייבאו את רשימת האורחים, גררו אורחים לשולחנות, בדקו את השיבוץ והדפיסו מפת שולחנות או ייצאו רשימה לקבלת האורחים.",
+      },
+      hi: {
+        name: "शादी का सीटिंग चार्ट बनाएं",
+        description:
+          "शादी या किसी कार्यक्रम का सीटिंग चार्ट मुफ़्त बनाएं। मेहमानों की सूची से उन्हें टेबल पर बैठाएं, सीटों की जाँच करें और नक्शा प्रिंट करें या चेक-इन सूची डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat denah tempat duduk pernikahan",
+        description:
+          "Buat denah tempat duduk gratis untuk pernikahan atau acara. Impor daftar tamu, seret nama ke meja, cek penempatan, lalu cetak denah atau ekspor daftar kehadiran.",
+      },
+      it: {
+        name: "Piano dei tavoli per matrimoni",
+        description:
+          "Crea gratis il piano dei tavoli per un matrimonio o un evento. Importa e trascina gli invitati, verifica i posti, stampa la piantina ed esporta l’elenco per il check-in.",
+      },
+      ja: {
+        name: "結婚式の席次表作成ツール",
+        description:
+          "結婚式やイベントの席次表を無料で作成。ゲストリストを取り込み、ゲストをテーブルにドラッグして配席を確認し、会場レイアウトの印刷や受付リストの出力ができます。",
+      },
+      ko: {
+        name: "결혼식 좌석 배치도 만들기",
+        description:
+          "결혼식이나 행사의 좌석 배치도를 무료로 만드세요. 하객 명단을 가져와 테이블에 배정하고, 미배정 하객과 정원을 확인한 뒤 배치도를 인쇄하거나 접수 명단을 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Pelan Tempat Duduk Majlis Perkahwinan",
+        description:
+          "Cipta pelan tempat duduk percuma untuk majlis perkahwinan atau acara. Import senarai tetamu, seret tetamu ke meja, semak kapasiti, kemudian cetak pelan dewan atau eksport senarai kehadiran.",
+      },
+      nl: {
+        name: "Tafelindeling voor bruiloften",
+        description:
+          "Maak gratis een tafelindeling voor je bruiloft of evenement. Importeer gasten, sleep ze naar tafels, controleer de plaatsen en print de plattegrond of exporteer een inchecklijst.",
+      },
+      no: {
+        name: "Lag bordplan til bryllup",
+        description:
+          "Lag en gratis bordplan til bryllup eller andre arrangementer. Importer gjestelisten, dra gjestene til bordene, sjekk bordplasseringen og skriv ut bordoppsettet eller eksporter en innsjekkingsliste.",
+      },
+      pl: {
+        name: "Kreator planu usadzenia gości na weselu",
+        description:
+          "Stwórz bezpłatny plan usadzenia gości na wesele lub inne przyjęcie. Zaimportuj listę gości, przeciągnij ich do stołów, sprawdź liczbę miejsc i wydrukuj plan sali lub pobierz listę obecności.",
+      },
+      pt: {
+        name: "Mapa de mesas para casamento",
+        description:
+          "Crie gratuitamente um mapa de mesas para casamento ou evento. Importe a lista de convidados, arraste os nomes para as mesas, confira a lotação e imprima o mapa ou exporte a lista de presença.",
+      },
+      ru: {
+        name: "План рассадки гостей на свадьбе",
+        description:
+          "Создайте бесплатный план рассадки на свадьбу или мероприятие. Импортируйте список гостей, распределите их по столам, проверьте рассадку и распечатайте схему зала или экспортируйте список регистрации.",
+      },
+      sv: {
+        name: "Skapa bordsplacering för bröllop",
+        description:
+          "Skapa en gratis bordsplacering för bröllop eller evenemang. Importera gästlistan, dra gäster till bord, upptäck placeringsproblem och skriv ut lokalens layout eller exportera en incheckningslista.",
+      },
+      th: {
+        name: "เครื่องมือจัดผังที่นั่งงานแต่งงาน",
+        description:
+          "จัดผังที่นั่งงานแต่งงานหรืองานเลี้ยงได้ฟรี นำเข้ารายชื่อแขกแล้วลากไปยังโต๊ะ ตรวจสอบที่นั่ง และพิมพ์ผังหรือส่งออกรายชื่อเช็กอิน",
+      },
+      tr: {
+        name: "Düğün Oturma Planı Hazırlama Aracı",
+        description:
+          "Düğün veya etkinlik için ücretsiz bir oturma planı hazırlayın. Davetli listenizi içe aktarın, davetlileri masalara yerleştirin, masa doluluklarını kontrol edin ve planı yazdırın veya giriş listesini dışa aktarın.",
+      },
+      vi: {
+        name: "Tạo sơ đồ chỗ ngồi tiệc cưới",
+        description:
+          "Tạo sơ đồ chỗ ngồi miễn phí cho tiệc cưới hoặc sự kiện. Nhập danh sách khách mời, kéo thả khách vào bàn, kiểm tra chỗ ngồi rồi in sơ đồ hoặc xuất danh sách đón khách.",
+      },
+      "zh-CN": {
+        name: "婚礼座位表制作工具",
+        description:
+          "免费制作婚礼或活动座位表。导入宾客名单，将宾客拖到桌位，检查排座问题，并打印场地布局或导出签到名单。",
+      },
+      "zh-TW": {
+        name: "婚禮座位表製作工具",
+        description:
+          "免費製作婚宴或活動座位表。匯入賓客名單、拖曳賓客排桌、檢查漏排和超額桌次，並列印桌位配置圖或匯出報到名單。",
+      },
+    },
+    relatedTools: [
+      "csv-editor",
+      "csv-to-xlsx-converter",
+      "ical-event-generator",
+    ],
+  },
+  {
     slug: "whatsapp-chat-viewer",
     category: "document",
     icon: "messages-square",
@@ -103509,133 +103766,127 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     slug: "apng-compressor",
     category: "image",
     icon: "minimize-2",
-    tags: [
-      "apng",
-      "animated png",
-      "compress",
-      "lossless",
-      "line",
-      "animated sticker",
-    ],
+    tags: ["apng", "animated png", "compress", "lossless", "file size"],
     locales: {
       ar: {
-        name: "ضغط APNG وفحص ملصقات LINE",
+        name: "ضغط APNG",
         description:
-          "اضغط ملفات PNG المتحركة مع الحفاظ على الشفافية. عاين ملف APNG وافحص حجمه وأبعاده وعدد إطاراته ومدة تشغيله وفق مواصفات ملصقات LINE المتحركة.",
+          "اضغط ملفات PNG المتحركة في متصفحك مع الحفاظ على الشفافية والإطارات وتوقيتها. عاين ملف APNG وقارن الأحجام ونزّل ملف PNG أصغر.",
       },
       de: {
-        name: "APNG-Kompressor und Prüfung für LINE-Sticker",
+        name: "APNG-Kompressor",
         description:
-          "Komprimiere animierte PNGs ohne Verlust der Transparenz. Sieh dir die Vorschau an und prüfe Dateigröße, Abmessungen, Bildanzahl und Dauer für animierte LINE-Sticker.",
+          "Komprimiere animierte PNGs im Browser und behalte Transparenz, Einzelbilder und deren Anzeigedauer bei. Sieh dir die Vorschau an, vergleiche die Dateigrößen und lade ein kleineres PNG herunter.",
       },
       en: {
-        name: "APNG Compressor & LINE Sticker Checker",
+        name: "APNG Compressor",
         description:
-          "Compress animated PNG files without losing transparency. Preview your APNG and check the file size, dimensions, frame count, and timing for LINE animated stickers.",
+          "Compress animated PNG files in your browser while preserving transparency, frames, and timing. Preview your APNG, compare sizes, and download a smaller PNG.",
       },
       es: {
-        name: "Compresor APNG y verificador de stickers de LINE",
+        name: "Compresor APNG",
         description:
-          "Comprime archivos PNG animados sin perder transparencia. Previsualiza tu APNG y comprueba su tamaño de archivo, dimensiones, fotogramas y duración para los stickers animados de LINE.",
+          "Comprime PNG animados en tu navegador y conserva la transparencia, los fotogramas y su duración. Previsualiza tu APNG, compara los tamaños y descarga un PNG más ligero.",
       },
       fr: {
-        name: "Compresseur APNG et vérification des stickers LINE",
+        name: "Compresseur APNG",
         description:
-          "Compressez vos PNG animés sans perdre la transparence. Prévisualisez votre APNG et vérifiez son poids, ses dimensions, son nombre d’images et sa durée pour les stickers animés LINE.",
+          "Compressez vos PNG animés dans votre navigateur en conservant la transparence, les images et leur durée. Prévisualisez l’APNG, comparez les tailles et téléchargez un PNG plus léger.",
       },
       he: {
-        name: "דחיסת APNG ובדיקת סטיקרים ל־LINE",
+        name: "דחיסת APNG",
         description:
-          "דחסו קובצי PNG מונפשים תוך שמירה על השקיפות. הציגו תצוגה מקדימה ובדקו את גודל הקובץ, המידות, מספר הפריימים וזמני הנגינה לפי דרישות הסטיקרים המונפשים של LINE.",
+          "דחסו קובצי PNG מונפשים בדפדפן תוך שמירה על השקיפות, הפריימים והתזמון. צפו בתצוגה מקדימה, השוו בין גדלי הקבצים והורידו קובץ PNG קטן יותר.",
       },
       hi: {
-        name: "APNG कंप्रेसर और LINE स्टिकर की जाँच",
+        name: "APNG कंप्रेसर",
         description:
-          "पारदर्शिता बनाए रखते हुए ऐनिमेटेड PNG फ़ाइलें कंप्रेस करें। APNG का प्रीव्यू देखें और LINE के ऐनिमेटेड स्टिकर के लिए फ़ाइल का साइज़, चित्र के आयाम, फ़्रेम और समय जाँचें।",
+          "पारदर्शिता, फ़्रेम और उनका समय बनाए रखते हुए ब्राउज़र में ऐनिमेटेड PNG कंप्रेस करें। APNG का प्रीव्यू देखें, फ़ाइलों के साइज़ की तुलना करें और छोटी PNG डाउनलोड करें।",
       },
       id: {
-        name: "Kompres APNG dan Cek Stiker Animasi LINE",
+        name: "Kompresor APNG",
         description:
-          "Kompres PNG animasi tanpa mengurangi transparansi. Lihat pratinjau APNG dan periksa ukuran file, dimensi, jumlah frame, serta durasi sesuai ketentuan stiker animasi LINE.",
+          "Kompres PNG animasi di browser sambil mempertahankan transparansi, frame, dan durasi. Lihat pratinjau APNG, bandingkan ukuran file, dan unduh PNG yang lebih kecil.",
       },
       it: {
-        name: "Compressore APNG e verifica degli sticker LINE",
+        name: "Compressore APNG",
         description:
-          "Comprimi i PNG animati mantenendo la trasparenza. Visualizza l’anteprima e verifica il peso del file, le dimensioni, i fotogrammi e la durata per gli sticker animati LINE.",
+          "Comprimi i PNG animati nel browser mantenendo la trasparenza, i fotogrammi e la durata. Guarda l’anteprima, confronta il peso dei file e scarica un PNG più leggero.",
       },
       ja: {
-        name: "APNG圧縮・LINEアニメーションスタンプの規格チェック",
+        name: "APNG圧縮",
         description:
-          "透過を保ったままAPNGを圧縮。アニメーションをプレビューし、LINEアニメーションスタンプ向けにファイルサイズ、画像サイズ、フレーム数、再生時間を確認できます。",
+          "ブラウザで透過、フレーム、再生タイミングを保ったままAPNGを圧縮。プレビューとサイズの比較を行い、PNGをダウンロードできます。",
       },
       ko: {
-        name: "APNG 압축 및 LINE 애니메이션 스티커 규격 확인",
+        name: "APNG 압축",
         description:
-          "투명도를 유지하면서 APNG를 압축하세요. 애니메이션을 미리 보고 LINE 애니메이션 스티커의 파일 크기, 이미지 크기, 프레임 수와 재생 시간을 확인할 수 있습니다.",
+          "브라우저에서 투명도, 프레임, 재생 타이밍을 유지하며 APNG를 압축하세요. 미리 보고 크기를 비교한 뒤 PNG를 다운로드할 수 있습니다.",
       },
       ms: {
-        name: "Pemampat APNG dan Semakan Pelekat Animasi LINE",
+        name: "Pemampat APNG",
         description:
-          "Mampatkan PNG beranimasi sambil mengekalkan ketelusan. Pratonton APNG dan semak saiz fail, dimensi, bilangan bingkai serta tempoh main balik mengikut spesifikasi pelekat animasi LINE.",
+          "Mampatkan PNG beranimasi dalam pelayar sambil mengekalkan ketelusan, bingkai dan tempoh main balik. Pratonton APNG, bandingkan saiz fail dan muat turun PNG yang lebih kecil.",
       },
       nl: {
-        name: "APNG-compressor en controle voor LINE-stickers",
+        name: "APNG-compressor",
         description:
-          "Comprimeer geanimeerde PNG-bestanden met behoud van transparantie. Bekijk je APNG en controleer de bestandsgrootte, afmetingen, frames en afspeelduur voor geanimeerde LINE-stickers.",
+          "Comprimeer geanimeerde PNG’s in je browser met behoud van transparantie, frames en frameduur. Bekijk het voorbeeld, vergelijk de bestandsgrootte en download een kleinere PNG.",
       },
       no: {
-        name: "Komprimer APNG og sjekk LINE-klistremerker",
+        name: "Komprimer APNG",
         description:
-          "Komprimer animerte PNG-filer og behold gjennomsiktigheten. Forhåndsvis animasjonen og sjekk filstørrelse, bildemål, antall bilderuter og avspillingstid for animerte LINE-klistremerker.",
+          "Komprimer animerte PNG-filer i nettleseren og behold gjennomsiktighet, bilderuter og avspillingstid. Forhåndsvis APNG-filen, sammenlign størrelsene og last ned en mindre PNG.",
       },
       pl: {
-        name: "Kompresja APNG i sprawdzanie naklejek LINE",
+        name: "Kompresja APNG",
         description:
-          "Kompresuj animowane pliki PNG z zachowaniem przezroczystości. Obejrzyj animację i sprawdź rozmiar pliku, wymiary, liczbę klatek i czas odtwarzania pod kątem wymagań LINE.",
+          "Kompresuj animowane pliki PNG w przeglądarce z zachowaniem przezroczystości, klatek i czasu odtwarzania. Obejrzyj podgląd APNG, porównaj rozmiary i pobierz mniejszy plik PNG.",
       },
       pt: {
-        name: "Compressor de APNG e verificador de figurinhas do LINE",
+        name: "Compressor de APNG",
         description:
-          "Comprima PNGs animados sem perder a transparência. Veja a prévia do APNG e confira o tamanho do arquivo, as dimensões, os quadros e a duração para figurinhas animadas do LINE.",
+          "Comprima PNGs animados no navegador preservando a transparência, os quadros e a duração. Veja a prévia do APNG, compare os tamanhos e baixe um PNG menor.",
       },
       ru: {
-        name: "Сжатие APNG и проверка стикеров LINE",
+        name: "Сжатие APNG",
         description:
-          "Сжимайте анимированные PNG без потери прозрачности. Просматривайте APNG и проверяйте размер файла, размеры изображения, число кадров и длительность для анимированных стикеров LINE.",
+          "Сжимайте анимированные PNG в браузере с сохранением прозрачности, кадров и их длительности. Просмотрите анимацию, сравните размеры файлов и скачайте уменьшенный PNG.",
       },
       sv: {
-        name: "Komprimera APNG och kontrollera LINE-stickers",
+        name: "Komprimera APNG",
         description:
-          "Komprimera animerade PNG-filer med bibehållen genomskinlighet. Förhandsvisa din APNG och kontrollera filstorlek, mått, antal bildrutor och uppspelningstid för animerade LINE-stickers.",
+          "Komprimera animerade PNG-filer i webbläsaren och behåll genomskinligheten, bildrutorna och uppspelningstiden. Förhandsvisa din APNG, jämför filstorlekarna och ladda ned en mindre PNG.",
       },
       th: {
-        name: "บีบอัด APNG และตรวจสเปกสติกเกอร์ LINE",
+        name: "เครื่องมือบีบอัด APNG",
         description:
-          "บีบอัด PNG แบบเคลื่อนไหวโดยคงความโปร่งใสไว้ ดูตัวอย่าง APNG และตรวจขนาดไฟล์ ขนาดภาพ จำนวนเฟรม และเวลาเล่นตามข้อกำหนดของสติกเกอร์แอนิเมชัน LINE",
+          "บีบอัด PNG แบบเคลื่อนไหวในเบราว์เซอร์โดยคงความโปร่งใส เฟรม และเวลาเล่นไว้ ดูตัวอย่าง APNG เปรียบเทียบขนาด และดาวน์โหลด PNG ที่เล็กลง",
       },
       tr: {
-        name: "APNG Sıkıştırma ve LINE Çıkartma Kontrolü",
+        name: "APNG Sıkıştırma",
         description:
-          "Şeffaflığı koruyarak animasyonlu PNG dosyalarını sıkıştırın. APNG dosyanızı önizleyin ve LINE animasyonlu çıkartmaları için dosya boyutunu, ölçüleri, kare sayısını ve süreyi kontrol edin.",
+          "Animasyonlu PNG dosyalarını şeffaflığı, kareleri ve sürelerini koruyarak tarayıcınızda sıkıştırın. APNG'yi önizleyin, boyutları karşılaştırın ve daha küçük bir PNG indirin.",
       },
       vi: {
-        name: "Nén APNG và kiểm tra sticker động LINE",
+        name: "Trình nén APNG",
         description:
-          "Nén ảnh PNG động và giữ nguyên độ trong suốt. Xem trước APNG và kiểm tra dung lượng, kích thước, số khung hình và thời gian phát theo quy cách sticker động LINE.",
+          "Nén PNG động ngay trong trình duyệt, giữ nguyên độ trong suốt, khung hình và thời lượng. Xem trước APNG, so sánh dung lượng rồi tải tệp PNG nhỏ hơn.",
       },
       "zh-CN": {
-        name: "APNG 压缩与 LINE 动态贴图检查",
+        name: "APNG 压缩工具",
         description:
-          "无损压缩动态 PNG，保留透明背景。预览 APNG 动画，并检查文件大小、尺寸、帧数和播放时间是否符合 LINE 动态贴图规格。",
+          "在浏览器中无损压缩动态 PNG，保留透明度、帧数和播放时间。预览 APNG，对比压缩前后的大小，再下载更小的 PNG。",
       },
       "zh-TW": {
-        name: "APNG 壓縮與 LINE 動態貼圖檢查",
+        name: "APNG 壓縮工具",
         description:
-          "無損壓縮動態 PNG，保留透明背景。預覽 APNG 動畫，並檢查檔案大小、圖片尺寸、影格數和播放時間是否符合 LINE 動態貼圖規格。",
+          "在瀏覽器中無損壓縮動態 PNG，保留透明度、影格和播放時間。預覽 APNG，比較壓縮前後的檔案大小，再下載較小的 PNG。",
       },
     },
     relatedGroups: ["image-file-optimization"],
     relatedTools: [
+      "line-animated-sticker-checker",
       "gif-to-apng-converter",
       "apng-maker",
       "animation-frame-extractor",
@@ -134165,6 +134416,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["animated-image-conversion"],
     relatedTools: [
+      "line-animated-sticker-checker",
       "apng-compressor",
       "apng-to-gif-converter",
       "gif-to-animated-webp-converter",
@@ -150766,6 +151018,130 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["photography-planning"],
+  },
+  "line-animated-sticker-checker": {
+    slug: "line-animated-sticker-checker",
+    category: "image",
+    icon: "file-check",
+    tags: ["line", "animated sticker", "apng", "sticker specs", "check"],
+    locales: {
+      ar: {
+        name: "فحص ملصقات LINE المتحركة",
+        description:
+          "تحقّق قبل الإرسال من أن حجم ملف APNG وأبعاده وعدد إطاراته وتوقيت تشغيله وشفافيته تتوافق مع مواصفات ملصقات LINE المتحركة.",
+      },
+      de: {
+        name: "Prüfung für animierte LINE-Sticker",
+        description:
+          "Prüfe vor dem Einreichen, ob Dateigröße, Abmessungen, Bildanzahl, Wiedergabedauer und Transparenz deines APNGs die Anforderungen für animierte LINE-Sticker erfüllen.",
+      },
+      en: {
+        name: "LINE Animated Sticker Checker",
+        description:
+          "Check if your APNG meets LINE animated sticker requirements for file size, dimensions, frames, playback, and transparency before you submit.",
+      },
+      es: {
+        name: "Verificador de stickers animados de LINE",
+        description:
+          "Comprueba si el tamaño, las dimensiones, los fotogramas, la duración y la transparencia de tu APNG cumplen los requisitos de los stickers animados de LINE antes de enviarlo.",
+      },
+      fr: {
+        name: "Vérification des stickers animés LINE",
+        description:
+          "Vérifiez les dimensions, le poids, le nombre d’images, la durée et la transparence de votre APNG avant d’envoyer votre sticker animé à LINE.",
+      },
+      he: {
+        name: "בדיקת סטיקרים מונפשים ל־LINE",
+        description:
+          "לפני ההגשה, בדקו שקובץ ה־APNG עומד בדרישות של LINE לסטיקרים מונפשים מבחינת גודל הקובץ, מידות התמונה, מספר הפריימים, זמני ההפעלה והשקיפות.",
+      },
+      hi: {
+        name: "LINE के ऐनिमेटेड स्टिकर की जाँच",
+        description:
+          "सबमिट करने से पहले जाँचें कि आपकी APNG फ़ाइल का साइज़, चित्र के आयाम, फ़्रेम, चलने का समय और पारदर्शिता LINE के ऐनिमेटेड स्टिकर की शर्तें पूरी करते हैं।",
+      },
+      id: {
+        name: "Pemeriksa Stiker Animasi LINE",
+        description:
+          "Sebelum mengirim stiker animasi LINE, periksa apakah ukuran file, dimensi, jumlah frame, durasi, dan transparansi APNG memenuhi syarat.",
+      },
+      it: {
+        name: "Verifica degli sticker animati LINE",
+        description:
+          "Prima di inviare il tuo APNG, verifica che il peso del file, le dimensioni, i fotogrammi, la durata e la trasparenza rispettino i requisiti degli sticker animati LINE.",
+      },
+      ja: {
+        name: "LINEアニメーションスタンプ規格チェッカー",
+        description:
+          "申請前にAPNGのファイルサイズ、画像サイズ、フレーム数、再生時間、透過がLINEアニメーションスタンプの規格に合っているか確認できます。",
+      },
+      ko: {
+        name: "LINE 애니메이션 스티커 규격 확인",
+        description:
+          "제출하기 전에 APNG의 파일 크기, 이미지 크기, 프레임 수, 재생 시간과 투명도가 LINE 애니메이션 스티커 규격에 맞는지 확인하세요.",
+      },
+      ms: {
+        name: "Penyemak Pelekat Animasi LINE",
+        description:
+          "Sebelum menghantar pelekat animasi LINE, semak sama ada saiz fail, dimensi, bilangan bingkai, tempoh main balik dan ketelusan APNG memenuhi syarat.",
+      },
+      nl: {
+        name: "Controle voor geanimeerde LINE-stickers",
+        description:
+          "Controleer vóór het indienen of de bestandsgrootte, afmetingen, frames, afspeelduur en transparantie van je APNG voldoen aan de eisen voor geanimeerde LINE-stickers.",
+      },
+      no: {
+        name: "Sjekk animerte LINE-klistremerker",
+        description:
+          "Sjekk om APNG-filen oppfyller LINEs krav til animerte klistremerker. Kontroller filstørrelse, bildemål, bilderuter, avspilling og gjennomsiktighet før innsending.",
+      },
+      pl: {
+        name: "Sprawdzanie animowanych naklejek LINE",
+        description:
+          "Sprawdź, czy plik APNG spełnia wymagania LINE dla animowanych naklejek. Przed przesłaniem zweryfikuj rozmiar, wymiary, klatki, odtwarzanie i przezroczystość.",
+      },
+      pt: {
+        name: "Verificador de figurinhas animadas do LINE",
+        description:
+          "Antes de enviar seu APNG, confira se o tamanho do arquivo, as dimensões, os quadros, a duração e a transparência atendem aos requisitos das figurinhas animadas do LINE.",
+      },
+      ru: {
+        name: "Проверка анимированных стикеров LINE",
+        description:
+          "Перед отправкой APNG проверьте, соответствует ли он требованиям LINE к размеру файла, размерам изображения, числу кадров, длительности и прозрачности.",
+      },
+      sv: {
+        name: "Kontroll av animerade LINE-stickers",
+        description:
+          "Kontrollera filstorlek, bildmått, bildrutor, uppspelning och genomskinlighet i din APNG innan du skickar in en animerad LINE-sticker.",
+      },
+      th: {
+        name: "เครื่องมือตรวจสเปกสติกเกอร์แอนิเมชัน LINE",
+        description:
+          "ตรวจว่า APNG มีขนาดไฟล์ ขนาดภาพ จำนวนเฟรม เวลาเล่น และความโปร่งใสตรงตามข้อกำหนดของ LINE ก่อนส่งสติกเกอร์แอนิเมชัน",
+      },
+      tr: {
+        name: "LINE Animasyonlu Çıkartma Kontrolü",
+        description:
+          "Göndermeden önce APNG dosyanızın boyutunun, görsel ölçülerinin, kare sayısının, oynatma süresinin ve şeffaflığının LINE çıkartma koşullarına uygunluğunu kontrol edin.",
+      },
+      vi: {
+        name: "Công cụ kiểm tra quy cách sticker động LINE",
+        description:
+          "Trước khi gửi sticker động LINE, hãy kiểm tra dung lượng, kích thước, số khung hình, thời gian phát và độ trong suốt của tệp APNG.",
+      },
+      "zh-CN": {
+        name: "LINE 动态贴图规格检查",
+        description:
+          "提交 LINE 动态贴图前，检查 APNG 的文件大小、图片尺寸、帧数、播放时间和透明度是否符合规格。",
+      },
+      "zh-TW": {
+        name: "LINE 動態貼圖規格檢查",
+        description:
+          "LINE 動態貼圖送審前，檢查 APNG 的檔案大小、圖片尺寸、影格數、播放時間及透明度是否符合規格。",
+      },
+    },
+    relatedTools: ["apng-compressor", "gif-to-apng-converter", "apng-maker"],
   },
   "linear-regression-calculator": {
     slug: "linear-regression-calculator",
@@ -196665,6 +197041,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["camera-capture", "video-recording"],
     relatedTools: ["camera", "microphone-test"],
+  },
+  "wedding-seating-chart-maker": {
+    slug: "wedding-seating-chart-maker",
+    category: "diagram",
+    icon: "layout-grid",
+    tags: [
+      "wedding",
+      "event",
+      "wedding seating chart",
+      "event seating plan",
+      "seating chart maker",
+      "table plan",
+      "guests",
+      "check-in",
+      "csv",
+    ],
+    locales: {
+      ar: {
+        name: "أداة تخطيط جلوس حفلات الزفاف",
+        description:
+          "أنشئ مجانًا مخطط جلوس لحفل زفاف أو مناسبة. استورد قائمة الضيوف واسحب الأسماء إلى الطاولات وتحقق من توزيع المقاعد، ثم اطبع المخطط أو صدّر قائمة تسجيل الحضور.",
+      },
+      de: {
+        name: "Sitzplan für die Hochzeit erstellen",
+        description:
+          "Erstelle kostenlos einen Sitzplan für eine Hochzeit oder ein Event. Importiere die Gästeliste, teile Gäste den Tischen zu, prüfe die Belegung und drucke den Raumplan oder exportiere die Check-in-Liste.",
+      },
+      en: {
+        name: "Wedding Seating Chart Maker",
+        description:
+          "Create a free seating chart for a wedding or event. Import your guest list, drag guests to tables, catch seating issues, and print the layout or export a check-in list.",
+      },
+      es: {
+        name: "Creador de planos de mesas para bodas",
+        description:
+          "Crea gratis un plano de mesas para una boda o evento. Importa tu lista de invitados, arrastra los nombres a las mesas, revisa la distribución e imprime el plano o exporta una lista para el registro.",
+      },
+      fr: {
+        name: "Plan de table de mariage en ligne",
+        description:
+          "Créez gratuitement un plan de table pour un mariage ou un événement. Importez vos invités, répartissez-les par table, vérifiez les places et imprimez le plan ou exportez la liste de présence.",
+      },
+      he: {
+        name: "סידור הושבה לחתונה",
+        description:
+          "הכינו בחינם סידור הושבה לחתונה או לאירוע. ייבאו את רשימת האורחים, גררו אורחים לשולחנות, בדקו את השיבוץ והדפיסו מפת שולחנות או ייצאו רשימה לקבלת האורחים.",
+      },
+      hi: {
+        name: "शादी का सीटिंग चार्ट बनाएं",
+        description:
+          "शादी या किसी कार्यक्रम का सीटिंग चार्ट मुफ़्त बनाएं। मेहमानों की सूची से उन्हें टेबल पर बैठाएं, सीटों की जाँच करें और नक्शा प्रिंट करें या चेक-इन सूची डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat denah tempat duduk pernikahan",
+        description:
+          "Buat denah tempat duduk gratis untuk pernikahan atau acara. Impor daftar tamu, seret nama ke meja, cek penempatan, lalu cetak denah atau ekspor daftar kehadiran.",
+      },
+      it: {
+        name: "Piano dei tavoli per matrimoni",
+        description:
+          "Crea gratis il piano dei tavoli per un matrimonio o un evento. Importa e trascina gli invitati, verifica i posti, stampa la piantina ed esporta l’elenco per il check-in.",
+      },
+      ja: {
+        name: "結婚式の席次表作成ツール",
+        description:
+          "結婚式やイベントの席次表を無料で作成。ゲストリストを取り込み、ゲストをテーブルにドラッグして配席を確認し、会場レイアウトの印刷や受付リストの出力ができます。",
+      },
+      ko: {
+        name: "결혼식 좌석 배치도 만들기",
+        description:
+          "결혼식이나 행사의 좌석 배치도를 무료로 만드세요. 하객 명단을 가져와 테이블에 배정하고, 미배정 하객과 정원을 확인한 뒤 배치도를 인쇄하거나 접수 명단을 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Pelan Tempat Duduk Majlis Perkahwinan",
+        description:
+          "Cipta pelan tempat duduk percuma untuk majlis perkahwinan atau acara. Import senarai tetamu, seret tetamu ke meja, semak kapasiti, kemudian cetak pelan dewan atau eksport senarai kehadiran.",
+      },
+      nl: {
+        name: "Tafelindeling voor bruiloften",
+        description:
+          "Maak gratis een tafelindeling voor je bruiloft of evenement. Importeer gasten, sleep ze naar tafels, controleer de plaatsen en print de plattegrond of exporteer een inchecklijst.",
+      },
+      no: {
+        name: "Lag bordplan til bryllup",
+        description:
+          "Lag en gratis bordplan til bryllup eller andre arrangementer. Importer gjestelisten, dra gjestene til bordene, sjekk bordplasseringen og skriv ut bordoppsettet eller eksporter en innsjekkingsliste.",
+      },
+      pl: {
+        name: "Kreator planu usadzenia gości na weselu",
+        description:
+          "Stwórz bezpłatny plan usadzenia gości na wesele lub inne przyjęcie. Zaimportuj listę gości, przeciągnij ich do stołów, sprawdź liczbę miejsc i wydrukuj plan sali lub pobierz listę obecności.",
+      },
+      pt: {
+        name: "Mapa de mesas para casamento",
+        description:
+          "Crie gratuitamente um mapa de mesas para casamento ou evento. Importe a lista de convidados, arraste os nomes para as mesas, confira a lotação e imprima o mapa ou exporte a lista de presença.",
+      },
+      ru: {
+        name: "План рассадки гостей на свадьбе",
+        description:
+          "Создайте бесплатный план рассадки на свадьбу или мероприятие. Импортируйте список гостей, распределите их по столам, проверьте рассадку и распечатайте схему зала или экспортируйте список регистрации.",
+      },
+      sv: {
+        name: "Skapa bordsplacering för bröllop",
+        description:
+          "Skapa en gratis bordsplacering för bröllop eller evenemang. Importera gästlistan, dra gäster till bord, upptäck placeringsproblem och skriv ut lokalens layout eller exportera en incheckningslista.",
+      },
+      th: {
+        name: "เครื่องมือจัดผังที่นั่งงานแต่งงาน",
+        description:
+          "จัดผังที่นั่งงานแต่งงานหรืองานเลี้ยงได้ฟรี นำเข้ารายชื่อแขกแล้วลากไปยังโต๊ะ ตรวจสอบที่นั่ง และพิมพ์ผังหรือส่งออกรายชื่อเช็กอิน",
+      },
+      tr: {
+        name: "Düğün Oturma Planı Hazırlama Aracı",
+        description:
+          "Düğün veya etkinlik için ücretsiz bir oturma planı hazırlayın. Davetli listenizi içe aktarın, davetlileri masalara yerleştirin, masa doluluklarını kontrol edin ve planı yazdırın veya giriş listesini dışa aktarın.",
+      },
+      vi: {
+        name: "Tạo sơ đồ chỗ ngồi tiệc cưới",
+        description:
+          "Tạo sơ đồ chỗ ngồi miễn phí cho tiệc cưới hoặc sự kiện. Nhập danh sách khách mời, kéo thả khách vào bàn, kiểm tra chỗ ngồi rồi in sơ đồ hoặc xuất danh sách đón khách.",
+      },
+      "zh-CN": {
+        name: "婚礼座位表制作工具",
+        description:
+          "免费制作婚礼或活动座位表。导入宾客名单，将宾客拖到桌位，检查排座问题，并打印场地布局或导出签到名单。",
+      },
+      "zh-TW": {
+        name: "婚禮座位表製作工具",
+        description:
+          "免費製作婚宴或活動座位表。匯入賓客名單、拖曳賓客排桌、檢查漏排和超額桌次，並列印桌位配置圖或匯出報到名單。",
+      },
+    },
+    relatedTools: [
+      "csv-editor",
+      "csv-to-xlsx-converter",
+      "ical-event-generator",
+    ],
   },
   "whatsapp-chat-viewer": {
     slug: "whatsapp-chat-viewer",

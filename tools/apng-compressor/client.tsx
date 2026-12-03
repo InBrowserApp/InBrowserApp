@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState } from "react"
+import { useState } from "react"
+import { ApngPreview } from "@workspace/ui/components/tool/apng-preview"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import {
   ToolPanelCard,
@@ -7,92 +8,80 @@ import {
 import { Button } from "@workspace/ui/components/ui/button"
 import {
   Download,
+  FileCheck,
   Film,
   LoaderCircle,
   Minimize2,
-  Play,
-  Square,
 } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { useObjectUrl } from "@workspace/ui/lib/use-object-url"
-import type { Inspection } from "./core/inspection"
-import { pngDownloadName } from "./core/sticker"
+import { formatDecimalFileSize } from "@workspace/ui/lib/format-file-size"
+import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
+import { pngDownloadName } from "./filename"
 import type { Messages } from "./messages"
-import { formatSize, StickerCheck } from "./sticker-check"
 import type { Action, Reply, Request } from "./worker"
 
-type Result = { file: File; info: Inspection; compressed?: Blob | null }
+type Result = { file: File; poster: Blob; compressed?: Blob | null }
 
 export default function ApngCompressor({
   lang,
-  guide,
+  checkerPath,
   messages: m,
 }: {
   lang: string
-  guide: string
+  checkerPath: string
   messages: Messages
 }) {
-  const [result, setResult] = useState<Result | null>(null)
-  const [pending, setPending] = useState<Action | null>(null)
-  const [error, setError] = useState<Action | null>(null)
-  const [playing, setPlaying] = useState(false)
-  const active = useRef<Worker | null>(null)
-
-  const file = result?.file ?? null
+  const [result, setResult] = useState<Result>()
+  const [pending, setPending] = useState<Action>()
+  const [error, setError] = useState<Action>()
+  const task = useWorkerTask<Request, Reply>(
+    () =>
+      new Worker(new URL("./worker.ts", import.meta.url), { type: "module" })
+  )
   const output = result?.compressed
-  const poster = useObjectUrl(result?.info.poster ?? null)
-  const animation = useObjectUrl(playing ? (output ?? file) : null)
-  const downloadName = file ? pngDownloadName(file.name, Boolean(output)) : ""
-
-  function stop() {
-    active.current?.terminate()
-    active.current = null
-  }
-
-  useEffect(() => () => active.current?.terminate(), [])
-
-  function run(next: File, action: Action) {
-    stop()
-    setError(null)
-    setPending(action)
-    const finish = (reply: Reply) => {
-      stop()
-      setPending(null)
-      if (reply.kind === "inspected") {
-        setPlaying(false)
-        setResult({ file: next, info: reply.info })
-      } else if (reply.kind === "compressed") {
-        setResult(
-          (current) => current && { ...current, compressed: reply.blob }
-        )
-      } else {
-        setError(action)
-      }
-    }
-
-    try {
-      const worker = new Worker(new URL("./worker.ts", import.meta.url), {
-        type: "module",
-      })
-      active.current = worker
-      function receive(reply: Reply) {
-        if (active.current === worker) finish(reply)
-      }
-      worker.onmessage = ({ data }: MessageEvent<Reply>) => receive(data)
-      worker.onerror = () => receive({ kind: "failed" })
-      worker.postMessage({ file: next, action } satisfies Request)
-    } catch {
-      finish({ kind: "failed" })
-    }
-  }
-
   const working = pending === "compress"
-  const preview = animation ?? poster
+
+  function run(file: File, action: Action) {
+    setError(undefined)
+    setPending(action)
+    function fail() {
+      setPending(undefined)
+      setError(action)
+    }
+    task.run(
+      { action, file },
+      (reply) => {
+        if (reply.kind === "failed") {
+          fail()
+          return
+        }
+        setPending(undefined)
+        if (reply.kind === "inspected") {
+          setResult({ file, poster: reply.poster })
+        } else {
+          setResult(
+            (current) => current && { ...current, compressed: reply.blob }
+          )
+        }
+      },
+      fail
+    )
+  }
+
+  const checkSticker = (
+    <a
+      href={checkerPath}
+      className="inline-flex min-h-9 w-fit items-center gap-2 text-sm font-medium text-primary underline-offset-4 hover:underline"
+    >
+      <FileCheck className="size-4 shrink-0" aria-hidden="true" />
+      {m.checkerLink}
+    </a>
+  )
 
   return (
     <div className="grid gap-4">
       <FileDropPicker
-        name={file?.name ?? ""}
+        name={result?.file.name ?? ""}
         compactName
         accept=".png,.apng,image/png,image/apng"
         formats=".png · .apng"
@@ -114,36 +103,10 @@ export default function ApngCompressor({
           {m.invalid}
         </p>
       )}
-      {result && (
-        <div className="grid min-w-0 items-start gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
-          <ToolPanelCard>
+      {result ? (
+        <div className="grid min-w-0 items-start gap-4 lg:grid-cols-2">
+          <ToolPanelCard className="h-fit">
             <ToolPanelCardContent className="gap-4">
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <h2 className="font-semibold">{m.preview}</h2>
-                <Button
-                  type="button"
-                  variant="outline"
-                  size="sm"
-                  className="min-h-10"
-                  onClick={() => setPlaying(!playing)}
-                >
-                  {playing ? (
-                    <Square aria-hidden="true" />
-                  ) : (
-                    <Play aria-hidden="true" />
-                  )}
-                  {playing ? m.showFirstFrame : m.play}
-                </Button>
-              </div>
-              <div className="grid h-56 place-items-center overflow-hidden rounded-md border bg-[repeating-conic-gradient(var(--muted)_0%_25%,var(--background)_0%_50%)] bg-size-[20px_20px] p-3 sm:h-68">
-                {preview && (
-                  <img
-                    src={preview}
-                    alt={m.preview}
-                    className="max-h-full max-w-full object-contain"
-                  />
-                )}
-              </div>
               <div
                 aria-live="polite"
                 className="flex flex-wrap items-end gap-x-5 gap-y-2 rounded-md bg-muted/45 px-3 py-2.5 text-sm"
@@ -152,20 +115,20 @@ export default function ApngCompressor({
                   <div>
                     <dt className="text-muted-foreground">{m.originalSize}</dt>
                     <dd className="font-medium tabular-nums">
-                      <bdi>{formatSize(result.file.size, lang)}</bdi>
+                      <bdi>{formatDecimalFileSize(result.file.size, lang)}</bdi>
                     </dd>
                   </div>
                   {output && (
                     <div>
                       <dt className="text-muted-foreground">{m.outputSize}</dt>
                       <dd className="font-medium tabular-nums">
-                        <bdi>{formatSize(output.size, lang)}</bdi>
+                        <bdi>{formatDecimalFileSize(output.size, lang)}</bdi>
                       </dd>
                     </div>
                   )}
                 </dl>
                 {output && (
-                  <p className="self-end font-medium text-emerald-700 dark:text-emerald-400">
+                  <p className="font-medium text-emerald-700 dark:text-emerald-400">
                     {m.savings.replace(
                       "{percent}",
                       new Intl.NumberFormat(lang, {
@@ -190,7 +153,7 @@ export default function ApngCompressor({
                 {output === undefined && (
                   <Button
                     type="button"
-                    disabled={pending !== null}
+                    disabled={pending !== undefined}
                     className="min-h-11"
                     onClick={() => run(result.file, "compress")}
                   >
@@ -211,8 +174,8 @@ export default function ApngCompressor({
                     variant="outline"
                     className="min-h-11"
                     onClick={() => {
-                      stop()
-                      setPending(null)
+                      task.cancel()
+                      setPending(undefined)
                     }}
                   >
                     {m.cancel}
@@ -223,7 +186,10 @@ export default function ApngCompressor({
                     variant={output === undefined ? "outline" : "default"}
                     className="min-h-11"
                     onClick={() =>
-                      downloadBlob(output ?? result.file, downloadName)
+                      downloadBlob(
+                        output ?? result.file,
+                        pngDownloadName(result.file.name, Boolean(output))
+                      )
                     }
                   >
                     <Download aria-hidden="true" />
@@ -231,17 +197,17 @@ export default function ApngCompressor({
                   </Button>
                 )}
               </div>
+              {checkSticker}
             </ToolPanelCardContent>
           </ToolPanelCard>
-          <StickerCheck
-            info={result.info}
-            bytes={output?.size ?? result.file.size}
-            name={output === undefined ? result.file.name : downloadName}
-            lang={lang}
-            guide={guide}
-            messages={m}
+          <ApngPreview
+            animation={output ?? result.file}
+            poster={result.poster}
+            labels={m}
           />
         </div>
+      ) : (
+        checkSticker
       )}
     </div>
   )

@@ -1,0 +1,4 @@
+{
+  "name": "LINE Animated Sticker Checker",
+  "description": "Check if your APNG meets LINE animated sticker requirements for file size, dimensions, frames, playback, and transparency before you submit."
+}

@@ -37,8 +37,3 @@ export function checkSticker(info: StickerInfo, size: number, name: string) {
     extension: /\.png$/i.test(name),
   }
 }
-
-export function pngDownloadName(name: string, compressed: boolean) {
-  const stem = name.replace(/\.[^.]*$/, "").trim() || "animation"
-  return `${stem}${compressed ? "-compressed" : ""}.png`
-}

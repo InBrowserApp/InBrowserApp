@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "Komprimer APNG og sjekk LINE-klistremerker",
+    name: "Komprimer APNG",
     slug: "apng-compressor",
   },
   {
@@ -1943,6 +1943,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lighting-diagram-editor",
   },
   {
+    category: "image",
+    name: "Sjekk animerte LINE-klistremerker",
+    slug: "line-animated-sticker-checker",
+  },
+  {
     category: "math",
     name: "Kalkulator for lineær regresjon",
     slug: "linear-regression-calculator",
@@ -3686,6 +3691,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Test av webkamera",
     slug: "webcam-test",
+  },
+  {
+    category: "diagram",
+    name: "Lag bordplan til bryllup",
+    slug: "wedding-seating-chart-maker",
   },
   {
     category: "document",

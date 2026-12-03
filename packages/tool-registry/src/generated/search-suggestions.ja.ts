@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "APNG圧縮・LINEアニメーションスタンプの規格チェック",
+    name: "APNG圧縮",
     slug: "apng-compressor",
   },
   {
@@ -1943,6 +1943,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lighting-diagram-editor",
   },
   {
+    category: "image",
+    name: "LINEアニメーションスタンプ規格チェッカー",
+    slug: "line-animated-sticker-checker",
+  },
+  {
     category: "math",
     name: "線形回帰計算機",
     slug: "linear-regression-calculator",
@@ -3686,6 +3691,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "ウェブカメラテスト",
     slug: "webcam-test",
+  },
+  {
+    category: "diagram",
+    name: "結婚式の席次表作成ツール",
+    slug: "wedding-seating-chart-maker",
   },
   {
     category: "document",

@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "APNG-compressor en controle voor LINE-stickers",
+    name: "APNG-compressor",
     slug: "apng-compressor",
   },
   {
@@ -1943,6 +1943,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lighting-diagram-editor",
   },
   {
+    category: "image",
+    name: "Controle voor geanimeerde LINE-stickers",
+    slug: "line-animated-sticker-checker",
+  },
+  {
     category: "math",
     name: "Calculator voor lineaire regressie",
     slug: "linear-regression-calculator",
@@ -3686,6 +3691,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Webcamtest",
     slug: "webcam-test",
+  },
+  {
+    category: "diagram",
+    name: "Tafelindeling voor bruiloften",
+    slug: "wedding-seating-chart-maker",
   },
   {
     category: "document",

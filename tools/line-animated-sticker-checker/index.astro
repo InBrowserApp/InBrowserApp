@@ -1,0 +1,44 @@
+---
+import { resolveLocale } from "@workspace/tool-sdk"
+import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
+import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
+import LineStickerChecker from "./client"
+
+import type { AstroComponentFactory } from "astro/runtime/server/index.js"
+import type { ToolMeta } from "@workspace/tool-sdk"
+import type { Messages } from "./messages"
+
+interface Props {
+  lang: string
+}
+
+const { lang } = Astro.props
+const meta = resolveLocale<ToolMeta>(
+  import.meta.glob("./meta/*.json", { eager: true, import: "default" }),
+  lang
+)!
+const messages = resolveLocale<Messages>(
+  import.meta.glob("./messages/*.json", { eager: true, import: "default" }),
+  lang
+)!
+const Intro = resolveLocale<AstroComponentFactory>(
+  import.meta.glob("./sections/intro/*.md", { eager: true, import: "default" }),
+  lang
+)!
+const compressorPath = `${lang === "en" ? "" : `/${lang}`}/tools/apng-compressor/`
+const lineLocale =
+  ({ "zh-CN": "zh-hans", "zh-TW": "zh-hant" } as Record<string, string>)[lang] ??
+  (["ja", "ko", "th", "id"].includes(lang) ? lang : "en")
+const guide = `https://creator.line.me/${lineLocale}/guideline/animationsticker/`
+---
+
+<ToolPageShell
+  title={meta.name}
+  description={meta.description}
+  className={lang === "ko" ? "[&_h1]:break-keep" : undefined}
+>
+  <LineStickerChecker client:load lang={lang} {messages} {guide} {compressorPath} />
+  <ToolArticle className="[&_code]:[direction:ltr] [&_code]:[unicode-bidi:isolate]">
+    <Intro />
+  </ToolArticle>
+</ToolPageShell>

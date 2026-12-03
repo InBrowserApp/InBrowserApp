@@ -1,4 +1,4 @@
 {
-  "name": "APNG-compressor en controle voor LINE-stickers",
-  "description": "Comprimeer geanimeerde PNG-bestanden met behoud van transparantie. Bekijk je APNG en controleer de bestandsgrootte, afmetingen, frames en afspeelduur voor geanimeerde LINE-stickers."
+  "name": "APNG-compressor",
+  "description": "Comprimeer geanimeerde PNG’s in je browser met behoud van transparantie, frames en frameduur. Bekijk het voorbeeld, vergelijk de bestandsgrootte en download een kleinere PNG."
 }

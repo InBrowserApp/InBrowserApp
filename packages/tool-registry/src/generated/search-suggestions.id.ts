@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "Kompres APNG dan Cek Stiker Animasi LINE",
+    name: "Kompresor APNG",
     slug: "apng-compressor",
   },
   {
@@ -1943,6 +1943,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lighting-diagram-editor",
   },
   {
+    category: "image",
+    name: "Pemeriksa Stiker Animasi LINE",
+    slug: "line-animated-sticker-checker",
+  },
+  {
     category: "math",
     name: "Kalkulator Regresi Linear",
     slug: "linear-regression-calculator",
@@ -3686,6 +3691,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Tes Webcam",
     slug: "webcam-test",
+  },
+  {
+    category: "diagram",
+    name: "Pembuat denah tempat duduk pernikahan",
+    slug: "wedding-seating-chart-maker",
   },
   {
     category: "document",

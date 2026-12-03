@@ -35698,6 +35698,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "line-animated-sticker-checker",
+    language: "ar",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "de",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "en",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "es",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "fr",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "he",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "hi",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "id",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "it",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "ja",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "ko",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "ms",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "nl",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "no",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "pl",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "pt",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "ru",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "sv",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "th",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "tr",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "vi",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "zh-CN",
+  },
+  {
+    slug: "line-animated-sticker-checker",
+    language: "zh-TW",
+  },
+  {
     slug: "linear-regression-calculator",
     language: "ar",
   },
@@ -67803,6 +67895,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "webcam-test",
+    language: "zh-TW",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "ar",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "de",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "en",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "es",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "fr",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "he",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "hi",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "id",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "it",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "ja",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "ko",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "ms",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "nl",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "no",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "pl",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "pt",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "ru",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "sv",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "th",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "tr",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "vi",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "wedding-seating-chart-maker",
     language: "zh-TW",
   },
   {

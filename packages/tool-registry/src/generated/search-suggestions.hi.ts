@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "APNG कंप्रेसर और LINE स्टिकर की जाँच",
+    name: "APNG कंप्रेसर",
     slug: "apng-compressor",
   },
   {
@@ -1943,6 +1943,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lighting-diagram-editor",
   },
   {
+    category: "image",
+    name: "LINE के ऐनिमेटेड स्टिकर की जाँच",
+    slug: "line-animated-sticker-checker",
+  },
+  {
     category: "math",
     name: "रैखिक प्रतिगमन कैलकुलेटर",
     slug: "linear-regression-calculator",
@@ -3686,6 +3691,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "वेबकैम टेस्ट",
     slug: "webcam-test",
+  },
+  {
+    category: "diagram",
+    name: "शादी का सीटिंग चार्ट बनाएं",
+    slug: "wedding-seating-chart-maker",
   },
   {
     category: "document",

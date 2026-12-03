@@ -485,6 +485,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "legacy-motorola-system-key-generator": () =>
     import("@tool/legacy-motorola-system-key-generator/page"),
   "lighting-diagram-editor": () => import("@tool/lighting-diagram-editor/page"),
+  "line-animated-sticker-checker": () =>
+    import("@tool/line-animated-sticker-checker/page"),
   "linear-regression-calculator": () =>
     import("@tool/linear-regression-calculator/page"),
   "list-comparer": () => import("@tool/list-comparer/page"),
@@ -923,6 +925,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "webarchive-to-html-converter": () =>
     import("@tool/webarchive-to-html-converter/page"),
   "webcam-test": () => import("@tool/webcam-test/page"),
+  "wedding-seating-chart-maker": () =>
+    import("@tool/wedding-seating-chart-maker/page"),
   "whatsapp-chat-viewer": () => import("@tool/whatsapp-chat-viewer/page"),
   "whirlpool-hash-text-or-file": () =>
     import("@tool/whirlpool-hash-text-or-file/page"),

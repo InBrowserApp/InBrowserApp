@@ -1,4 +1,4 @@
 {
-  "name": "Nén APNG và kiểm tra sticker động LINE",
-  "description": "Nén ảnh PNG động và giữ nguyên độ trong suốt. Xem trước APNG và kiểm tra dung lượng, kích thước, số khung hình và thời gian phát theo quy cách sticker động LINE."
+  "name": "Trình nén APNG",
+  "description": "Nén PNG động ngay trong trình duyệt, giữ nguyên độ trong suốt, khung hình và thời lượng. Xem trước APNG, so sánh dung lượng rồi tải tệp PNG nhỏ hơn."
 }

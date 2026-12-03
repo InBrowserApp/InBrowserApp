@@ -139,7 +139,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
-    name: "Nén APNG và kiểm tra sticker động LINE",
+    name: "Trình nén APNG",
     slug: "apng-compressor",
   },
   {
@@ -1943,6 +1943,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lighting-diagram-editor",
   },
   {
+    category: "image",
+    name: "Công cụ kiểm tra quy cách sticker động LINE",
+    slug: "line-animated-sticker-checker",
+  },
+  {
     category: "math",
     name: "Máy tính hồi quy tuyến tính",
     slug: "linear-regression-calculator",
@@ -3686,6 +3691,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Kiểm tra webcam",
     slug: "webcam-test",
+  },
+  {
+    category: "diagram",
+    name: "Tạo sơ đồ chỗ ngồi tiệc cưới",
+    slug: "wedding-seating-chart-maker",
   },
   {
     category: "document",
