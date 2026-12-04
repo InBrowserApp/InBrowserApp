@@ -1,0 +1,4 @@
+{
+  "name": "GGUF-viser",
+  "description": "Undersøk modellarkitektur, kvantisering, metadata og tensorformer i en GGUF-fil på nett. Søk i GGUF-filhodet og tensorlisten lokalt i nettleseren."
+}

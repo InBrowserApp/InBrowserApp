@@ -1,0 +1,4 @@
+{
+  "name": "GGUF-Betrachter",
+  "description": "Prüfe Modellarchitektur, Quantisierung, Metadaten und Tensorformen einer GGUF-Datei online. Durchsuche GGUF-Header und Tensorlisten lokal im Browser."
+}

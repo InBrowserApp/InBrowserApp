@@ -38044,6 +38044,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["pcb-fabrication"],
   },
   {
+    slug: "gguf-viewer",
+    category: "developer",
+    icon: "layers",
+    tags: [
+      "gguf",
+      "ggml",
+      "llama.cpp",
+      "ollama",
+      "model",
+      "tensor",
+      "metadata",
+      "quantization",
+      "llm",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ملفات GGUF",
+        description:
+          "افحص بنية نموذج GGUF وتكميمه وبياناته الوصفية وأبعاد موتراته عبر الإنترنت. ابحث في ترويسات GGUF وقوائم الموترات محليًا في متصفحك.",
+      },
+      de: {
+        name: "GGUF-Betrachter",
+        description:
+          "Prüfe Modellarchitektur, Quantisierung, Metadaten und Tensorformen einer GGUF-Datei online. Durchsuche GGUF-Header und Tensorlisten lokal im Browser.",
+      },
+      en: {
+        name: "GGUF Viewer",
+        description:
+          "Inspect a GGUF model’s architecture, quantization, metadata, and tensor shapes online. Search GGUF headers and tensor lists locally in your browser.",
+      },
+      es: {
+        name: "Visor de GGUF",
+        description:
+          "Inspecciona en línea la arquitectura, la cuantización, los metadatos y las dimensiones de los tensores de un modelo GGUF. Busca en la cabecera y la lista de tensores desde tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse GGUF",
+        description:
+          "Examinez en ligne l’architecture, la quantification, les métadonnées et les dimensions des tenseurs d’un modèle GGUF. Recherchez des données dans l’en-tête et la liste des tenseurs, directement dans votre navigateur.",
+      },
+      he: {
+        name: "מציג קובצי GGUF",
+        description:
+          "בדקו באינטרנט את הארכיטקטורה, הקוונטיזציה, המטא־נתונים וממדי הטנזורים של מודל GGUF. חפשו בכותרות הקבצים וברשימות הטנזורים באופן מקומי בדפדפן.",
+      },
+      hi: {
+        name: "GGUF व्यूअर",
+        description:
+          "GGUF मॉडल का आर्किटेक्चर, क्वांटाइज़ेशन, मेटाडेटा और टेंसर की शेप ऑनलाइन देखें। GGUF हेडर और टेंसर की सूची में सीधे अपने ब्राउज़र में खोजें।",
+      },
+      id: {
+        name: "Penampil GGUF",
+        description:
+          "Periksa arsitektur, kuantisasi, metadata, dan bentuk tensor model GGUF secara online. Cari header GGUF dan daftar tensor secara lokal di browser Anda.",
+      },
+      it: {
+        name: "Visualizzatore GGUF",
+        description:
+          "Esamina online l’architettura, la quantizzazione, i metadati e le dimensioni dei tensori di un modello GGUF. Cerca nell’intestazione e nell’elenco dei tensori direttamente nel browser.",
+      },
+      ja: {
+        name: "GGUF ビューアー",
+        description:
+          "GGUF モデルのアーキテクチャ、量子化、メタデータ、テンソル形状をオンラインで確認できます。GGUF ヘッダーとテンソル一覧をブラウザ内で検索できます。",
+      },
+      ko: {
+        name: "GGUF 뷰어",
+        description:
+          "GGUF 모델의 아키텍처, 양자화, 메타데이터 및 텐서 형태를 온라인으로 확인하세요. 브라우저에서 GGUF 헤더와 텐서 목록을 로컬로 검색할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar GGUF",
+        description:
+          "Periksa seni bina, pengkuantuman, metadata dan bentuk tensor model GGUF dalam talian. Cari dalam pengepala GGUF dan senarai tensor secara setempat dalam pelayar anda.",
+      },
+      nl: {
+        name: "GGUF-viewer",
+        description:
+          "Bekijk online de architectuur, kwantisatie, metadata en tensorvormen van een GGUF-model. Doorzoek de GGUF-header en tensorlijst lokaal in je browser.",
+      },
+      no: {
+        name: "GGUF-viser",
+        description:
+          "Undersøk modellarkitektur, kvantisering, metadata og tensorformer i en GGUF-fil på nett. Søk i GGUF-filhodet og tensorlisten lokalt i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka plików GGUF",
+        description:
+          "Sprawdzaj online architekturę i kwantyzację modelu GGUF, jego metadane oraz kształty tensorów. Przeszukuj nagłówki GGUF i listy tensorów lokalnie w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de GGUF",
+        description:
+          "Inspecione online a arquitetura, a quantização, os metadados e as dimensões dos tensores de um modelo GGUF. Pesquise no cabeçalho e na lista de tensores localmente no navegador.",
+      },
+      ru: {
+        name: "Просмотр GGUF",
+        description:
+          "Проверяйте архитектуру, квантование, метаданные и формы тензоров модели GGUF онлайн. Ищите данные в заголовках и списках тензоров локально в браузере.",
+      },
+      sv: {
+        name: "GGUF-visare",
+        description:
+          "Granska en GGUF-modells arkitektur, kvantisering, metadata och tensorformer online. Sök i GGUF-filhuvudet och tensorlistan lokalt i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดู GGUF",
+        description:
+          "ตรวจสอบสถาปัตยกรรม การควอนไทซ์ เมทาดาทา และรูปร่างเทนเซอร์ของโมเดล GGUF ออนไลน์ ค้นหาส่วนหัวและรายการเทนเซอร์ภายในเบราว์เซอร์",
+      },
+      tr: {
+        name: "GGUF Görüntüleyici",
+        description:
+          "Bir GGUF modelinin mimarisini, nicemlemesini, meta verilerini ve tensör boyutlarını çevrimiçi inceleyin. GGUF başlıklarında ve tensör listelerinde doğrudan tarayıcınızda arama yapın.",
+      },
+      vi: {
+        name: "Trình xem GGUF",
+        description:
+          "Kiểm tra kiến trúc, lượng tử hóa, siêu dữ liệu và hình dạng tensor của mô hình GGUF trực tuyến. Tìm trong phần đầu và danh sách tensor GGUF ngay trên trình duyệt.",
+      },
+      "zh-CN": {
+        name: "GGUF 查看器",
+        description:
+          "在线检查 GGUF 模型的架构、量化、元数据和张量形状，在浏览器中本地搜索 GGUF 文件头和张量列表。",
+      },
+      "zh-TW": {
+        name: "GGUF 檢視器",
+        description:
+          "在線上檢查 GGUF 模型的架構、量化、中繼資料和張量形狀。在瀏覽器本機搜尋 GGUF 標頭與張量清單。",
+      },
+    },
+    relatedGroups: ["file-inspection"],
+    relatedTools: [
+      "safetensors-viewer",
+      "numpy-viewer",
+      "file-checksum-verifier",
+    ],
+  },
+  {
     slug: "gif-compressor",
     category: "image",
     icon: "minimize-2",
@@ -149560,6 +149699,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["pcb-fabrication"],
+  },
+  "gguf-viewer": {
+    slug: "gguf-viewer",
+    category: "developer",
+    icon: "layers",
+    tags: [
+      "gguf",
+      "ggml",
+      "llama.cpp",
+      "ollama",
+      "model",
+      "tensor",
+      "metadata",
+      "quantization",
+      "llm",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ملفات GGUF",
+        description:
+          "افحص بنية نموذج GGUF وتكميمه وبياناته الوصفية وأبعاد موتراته عبر الإنترنت. ابحث في ترويسات GGUF وقوائم الموترات محليًا في متصفحك.",
+      },
+      de: {
+        name: "GGUF-Betrachter",
+        description:
+          "Prüfe Modellarchitektur, Quantisierung, Metadaten und Tensorformen einer GGUF-Datei online. Durchsuche GGUF-Header und Tensorlisten lokal im Browser.",
+      },
+      en: {
+        name: "GGUF Viewer",
+        description:
+          "Inspect a GGUF model’s architecture, quantization, metadata, and tensor shapes online. Search GGUF headers and tensor lists locally in your browser.",
+      },
+      es: {
+        name: "Visor de GGUF",
+        description:
+          "Inspecciona en línea la arquitectura, la cuantización, los metadatos y las dimensiones de los tensores de un modelo GGUF. Busca en la cabecera y la lista de tensores desde tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse GGUF",
+        description:
+          "Examinez en ligne l’architecture, la quantification, les métadonnées et les dimensions des tenseurs d’un modèle GGUF. Recherchez des données dans l’en-tête et la liste des tenseurs, directement dans votre navigateur.",
+      },
+      he: {
+        name: "מציג קובצי GGUF",
+        description:
+          "בדקו באינטרנט את הארכיטקטורה, הקוונטיזציה, המטא־נתונים וממדי הטנזורים של מודל GGUF. חפשו בכותרות הקבצים וברשימות הטנזורים באופן מקומי בדפדפן.",
+      },
+      hi: {
+        name: "GGUF व्यूअर",
+        description:
+          "GGUF मॉडल का आर्किटेक्चर, क्वांटाइज़ेशन, मेटाडेटा और टेंसर की शेप ऑनलाइन देखें। GGUF हेडर और टेंसर की सूची में सीधे अपने ब्राउज़र में खोजें।",
+      },
+      id: {
+        name: "Penampil GGUF",
+        description:
+          "Periksa arsitektur, kuantisasi, metadata, dan bentuk tensor model GGUF secara online. Cari header GGUF dan daftar tensor secara lokal di browser Anda.",
+      },
+      it: {
+        name: "Visualizzatore GGUF",
+        description:
+          "Esamina online l’architettura, la quantizzazione, i metadati e le dimensioni dei tensori di un modello GGUF. Cerca nell’intestazione e nell’elenco dei tensori direttamente nel browser.",
+      },
+      ja: {
+        name: "GGUF ビューアー",
+        description:
+          "GGUF モデルのアーキテクチャ、量子化、メタデータ、テンソル形状をオンラインで確認できます。GGUF ヘッダーとテンソル一覧をブラウザ内で検索できます。",
+      },
+      ko: {
+        name: "GGUF 뷰어",
+        description:
+          "GGUF 모델의 아키텍처, 양자화, 메타데이터 및 텐서 형태를 온라인으로 확인하세요. 브라우저에서 GGUF 헤더와 텐서 목록을 로컬로 검색할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar GGUF",
+        description:
+          "Periksa seni bina, pengkuantuman, metadata dan bentuk tensor model GGUF dalam talian. Cari dalam pengepala GGUF dan senarai tensor secara setempat dalam pelayar anda.",
+      },
+      nl: {
+        name: "GGUF-viewer",
+        description:
+          "Bekijk online de architectuur, kwantisatie, metadata en tensorvormen van een GGUF-model. Doorzoek de GGUF-header en tensorlijst lokaal in je browser.",
+      },
+      no: {
+        name: "GGUF-viser",
+        description:
+          "Undersøk modellarkitektur, kvantisering, metadata og tensorformer i en GGUF-fil på nett. Søk i GGUF-filhodet og tensorlisten lokalt i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka plików GGUF",
+        description:
+          "Sprawdzaj online architekturę i kwantyzację modelu GGUF, jego metadane oraz kształty tensorów. Przeszukuj nagłówki GGUF i listy tensorów lokalnie w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de GGUF",
+        description:
+          "Inspecione online a arquitetura, a quantização, os metadados e as dimensões dos tensores de um modelo GGUF. Pesquise no cabeçalho e na lista de tensores localmente no navegador.",
+      },
+      ru: {
+        name: "Просмотр GGUF",
+        description:
+          "Проверяйте архитектуру, квантование, метаданные и формы тензоров модели GGUF онлайн. Ищите данные в заголовках и списках тензоров локально в браузере.",
+      },
+      sv: {
+        name: "GGUF-visare",
+        description:
+          "Granska en GGUF-modells arkitektur, kvantisering, metadata och tensorformer online. Sök i GGUF-filhuvudet och tensorlistan lokalt i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดู GGUF",
+        description:
+          "ตรวจสอบสถาปัตยกรรม การควอนไทซ์ เมทาดาทา และรูปร่างเทนเซอร์ของโมเดล GGUF ออนไลน์ ค้นหาส่วนหัวและรายการเทนเซอร์ภายในเบราว์เซอร์",
+      },
+      tr: {
+        name: "GGUF Görüntüleyici",
+        description:
+          "Bir GGUF modelinin mimarisini, nicemlemesini, meta verilerini ve tensör boyutlarını çevrimiçi inceleyin. GGUF başlıklarında ve tensör listelerinde doğrudan tarayıcınızda arama yapın.",
+      },
+      vi: {
+        name: "Trình xem GGUF",
+        description:
+          "Kiểm tra kiến trúc, lượng tử hóa, siêu dữ liệu và hình dạng tensor của mô hình GGUF trực tuyến. Tìm trong phần đầu và danh sách tensor GGUF ngay trên trình duyệt.",
+      },
+      "zh-CN": {
+        name: "GGUF 查看器",
+        description:
+          "在线检查 GGUF 模型的架构、量化、元数据和张量形状，在浏览器中本地搜索 GGUF 文件头和张量列表。",
+      },
+      "zh-TW": {
+        name: "GGUF 檢視器",
+        description:
+          "在線上檢查 GGUF 模型的架構、量化、中繼資料和張量形狀。在瀏覽器本機搜尋 GGUF 標頭與張量清單。",
+      },
+    },
+    relatedGroups: ["file-inspection"],
+    relatedTools: [
+      "safetensors-viewer",
+      "numpy-viewer",
+      "file-checksum-verifier",
+    ],
   },
   "gif-compressor": {
     slug: "gif-compressor",

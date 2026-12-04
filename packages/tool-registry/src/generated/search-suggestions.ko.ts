@@ -1443,6 +1443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gerber-viewer",
   },
   {
+    category: "developer",
+    name: "GGUF 뷰어",
+    slug: "gguf-viewer",
+  },
+  {
     category: "image",
     name: "GIF 용량 줄이기",
     slug: "gif-compressor",

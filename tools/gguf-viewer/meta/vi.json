@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem GGUF",
+  "description": "Kiểm tra kiến trúc, lượng tử hóa, siêu dữ liệu và hình dạng tensor của mô hình GGUF trực tuyến. Tìm trong phần đầu và danh sách tensor GGUF ngay trên trình duyệt."
+}

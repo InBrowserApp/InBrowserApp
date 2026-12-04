@@ -1,0 +1,4 @@
+{
+  "name": "GGUF Viewer",
+  "description": "Inspect a GGUF model’s architecture, quantization, metadata, and tensor shapes online. Search GGUF headers and tensor lists locally in your browser."
+}

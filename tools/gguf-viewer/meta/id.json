@@ -1,0 +1,4 @@
+{
+  "name": "Penampil GGUF",
+  "description": "Periksa arsitektur, kuantisasi, metadata, dan bentuk tensor model GGUF secara online. Cari header GGUF dan daftar tensor secara lokal di browser Anda."
+}

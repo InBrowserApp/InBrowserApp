@@ -1,0 +1,4 @@
+{
+  "name": "GGUF-viewer",
+  "description": "Bekijk online de architectuur, kwantisatie, metadata en tensorvormen van een GGUF-model. Doorzoek de GGUF-header en tensorlijst lokaal in je browser."
+}
