@@ -35,7 +35,7 @@ export function Player({
   const element = useRef<HTMLVideoElement>(null)
   const stage = useRef<HTMLDivElement>(null)
   const [source, setSource] = useState<{ file: File; url: string }>()
-  const [loaded, setLoaded] = useState("")
+  const [loaded, setLoaded] = useState<string>()
   const [videoError, setVideoError] = useState(false)
   const [status, setStatus] = useState<"loading" | "error">()
   const [fullscreen, setFullscreen] = useState(false)
@@ -46,7 +46,11 @@ export function Player({
   const url = source?.file === video ? source.url : undefined
 
   useEffect(() => {
-    const nextUrl = URL.createObjectURL(video)
+    const type = video.type.startsWith("video/")
+      ? video.type
+      : "application/octet-stream"
+    const media = video.slice(0, video.size, type)
+    const nextUrl = URL.createObjectURL(media)
     setVideoError(false)
     setPosition(0)
     setDuration(0)
@@ -150,14 +154,7 @@ export function Player({
             playsInline
             preload="auto"
             className="block size-full object-contain"
-            onLoadedData={({ currentTarget }) => {
-              if (
-                url &&
-                currentTarget.readyState >= currentTarget.HAVE_CURRENT_DATA
-              ) {
-                setLoaded(url)
-              }
-            }}
+            onLoadedData={() => setLoaded(url)}
             onDurationChange={(event) => {
               const value = event.currentTarget.duration
               setDuration(Number.isFinite(value) ? value : 0)
