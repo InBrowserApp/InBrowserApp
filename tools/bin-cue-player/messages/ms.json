@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "Pilih fail CUE dan BIN",
+  "dropFiles": "Atau seret dan lepaskan fail di sini",
+  "openAnother": "Buka imej CD lain",
+  "addFiles": "Tambah fail",
+  "privacy": "Fail kekal pada peranti anda.",
+  "tracks": "Senarai runut",
+  "untitledTrack": "Runut {number}",
+  "missingCue": "Tambah fail CUE untuk cakera ini.",
+  "missingFiles": "Tambah {files} untuk mula mendengar.",
+  "oneDisc": "Pilih satu fail CUE pada satu masa.",
+  "noAudio": "Fail CUE ini tidak mengandungi runut audio.",
+  "unsupportedAudio": "Gunakan fail CUE yang merujuk kepada fail BIN mentah untuk runut audio.",
+  "invalidImage": "Imej cakera ini tidak dapat dibaca. Semak fail CUE dan fail BIN yang sepadan.",
+  "playbackError": "Audio tidak dapat dimainkan. Pilih runut dan cuba lagi.",
+  "unsupportedFile": "Pilih fail dalam salah satu format yang disenaraikan."
+}

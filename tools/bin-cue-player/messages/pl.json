@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "Wybierz pliki CUE i BIN",
+  "dropFiles": "Lub upuść je tutaj",
+  "openAnother": "Otwórz inną płytę",
+  "addFiles": "Dodaj pliki",
+  "privacy": "Pliki pozostają na Twoim urządzeniu.",
+  "tracks": "Ścieżki",
+  "untitledTrack": "Ścieżka {number}",
+  "missingCue": "Dodaj plik CUE tej płyty.",
+  "missingFiles": "Dodaj te pliki, aby rozpocząć odtwarzanie: {files}",
+  "oneDisc": "Wybierz tylko jeden plik CUE.",
+  "noAudio": "Ten plik CUE nie zawiera ścieżek audio.",
+  "unsupportedAudio": "Użyj pliku CUE, który wskazuje ścieżki audio zapisane jako surowe pliki BIN.",
+  "invalidImage": "Nie udało się odczytać obrazu płyty. Sprawdź plik CUE i pasujące pliki BIN.",
+  "playbackError": "Nie udało się rozpocząć odtwarzania. Wybierz ścieżkę i spróbuj ponownie.",
+  "unsupportedFile": "Wybierz plik w jednym z podanych formatów."
+}

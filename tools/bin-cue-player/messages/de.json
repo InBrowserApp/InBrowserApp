@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "CUE- und BIN-Dateien auswählen",
+  "dropFiles": "Oder hier ablegen",
+  "openAnother": "Andere CD öffnen",
+  "addFiles": "Dateien hinzufügen",
+  "privacy": "Dateien bleiben auf deinem Gerät.",
+  "tracks": "Titel",
+  "untitledTrack": "Titel {number}",
+  "missingCue": "Füge die CUE-Datei zu diesem CD-Abbild hinzu.",
+  "missingFiles": "Füge {files} hinzu, um die Titel abzuspielen.",
+  "oneDisc": "Wähle jeweils nur eine CUE-Datei aus.",
+  "noAudio": "Diese CUE-Datei enthält keine Audiospuren.",
+  "unsupportedAudio": "Verwende eine CUE-Datei, deren Audiospuren auf rohe BIN-Dateien verweisen.",
+  "invalidImage": "Dieses CD-Abbild konnte nicht gelesen werden. Prüfe die CUE-Datei und die dazugehörigen BIN-Dateien.",
+  "playbackError": "Die Wiedergabe konnte nicht gestartet werden. Wähle einen Titel und versuche es erneut.",
+  "unsupportedFile": "Wähle eine Datei in einem der angegebenen Formate aus."
+}

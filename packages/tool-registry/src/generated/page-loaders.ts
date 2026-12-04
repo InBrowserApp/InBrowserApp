@@ -101,6 +101,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "bilingual-subtitle-merger": () =>
     import("@tool/bilingual-subtitle-merger/page"),
   "bill-splitter": () => import("@tool/bill-splitter/page"),
+  "bin-cue-player": () => import("@tool/bin-cue-player/page"),
   "bin-cue-to-iso-converter": () =>
     import("@tool/bin-cue-to-iso-converter/page"),
   "bin-cue-viewer": () => import("@tool/bin-cue-viewer/page"),

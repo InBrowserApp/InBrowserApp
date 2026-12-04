@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "Velg CUE- og BIN-filer",
+  "dropFiles": "Eller slipp dem her",
+  "openAnother": "Åpne en annen plate",
+  "addFiles": "Legg til filer",
+  "privacy": "Filene blir på enheten din.",
+  "tracks": "Spor",
+  "untitledTrack": "Spor {number}",
+  "missingCue": "Legg til CUE-filen for denne platen.",
+  "missingFiles": "Legg til {files} for å begynne å lytte.",
+  "oneDisc": "Velg én CUE-fil om gangen.",
+  "noAudio": "Denne CUE-filen inneholder ingen lydspor.",
+  "unsupportedAudio": "Bruk en CUE-fil der lydsporene viser til rå BIN-filer.",
+  "invalidImage": "Diskavbildningen kunne ikke leses. Kontroller CUE-filen og de tilhørende BIN-filene.",
+  "playbackError": "Avspillingen kunne ikke starte. Velg et spor og prøv igjen.",
+  "unsupportedFile": "Velg en fil i et av formatene som er oppført."
+}

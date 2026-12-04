@@ -383,6 +383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bill-splitter",
   },
   {
+    category: "audio",
+    name: "Pemutar CD BIN/CUE",
+    slug: "bin-cue-player",
+  },
+  {
     category: "developer",
     name: "Konverter BIN/CUE ke ISO",
     slug: "bin-cue-to-iso-converter",

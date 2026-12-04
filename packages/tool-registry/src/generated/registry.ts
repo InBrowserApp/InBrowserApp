@@ -10082,6 +10082,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["sales-tax-calculator", "percentage-change-calculator"],
   },
   {
+    slug: "bin-cue-player",
+    category: "audio",
+    icon: "disc",
+    tags: [
+      "bin",
+      "cue",
+      "cue sheet",
+      "audio CD",
+      "CDDA",
+      "disc image",
+      "music player",
+      "mixed mode",
+    ],
+    locales: {
+      ar: {
+        name: "مشغّل أقراص CD بصيغة BIN/CUE",
+        description:
+          "شغّل المسارات الصوتية من صور أقراص CD بصيغة BIN/CUE في متصفحك. افتح ملف CUE وملفات BIN المطابقة للاستماع والتنقّل داخل المسارات دون رفع الملفات.",
+      },
+      de: {
+        name: "CD-Player für BIN/CUE",
+        description:
+          "Spiele Audiotitel aus BIN/CUE-CD-Abbildern direkt im Browser ab. Öffne die CUE-Datei mit den passenden BIN-Dateien, um Musik zu hören und zu bestimmten Stellen zu springen. Deine Dateien bleiben auf deinem Gerät.",
+      },
+      en: {
+        name: "BIN/CUE CD Player",
+        description:
+          "Play audio tracks from BIN/CUE CD images in your browser. Open the CUE sheet and matching BIN files to listen and seek without uploading.",
+      },
+      es: {
+        name: "Reproductor de CD BIN/CUE",
+        description:
+          "Reproduce pistas de audio de imágenes de CD BIN/CUE en tu navegador. Abre el archivo CUE y los BIN asociados para escuchar y saltar a cualquier punto de una pista sin subir archivos.",
+      },
+      fr: {
+        name: "Lecteur de CD audio BIN/CUE",
+        description:
+          "Écoutez les pistes audio d’une image de CD BIN/CUE dans votre navigateur. Ouvrez le fichier CUE et les BIN associés pour choisir une piste et accéder au passage voulu sans envoyer aucun fichier.",
+      },
+      he: {
+        name: "נגן תקליטורים BIN/CUE",
+        description:
+          "נגנו רצועות שמע מדימויי תקליטור מסוג BIN/CUE בדפדפן. פתחו את קובץ ה־CUE ואת קובצי ה־BIN התואמים כדי להאזין ולדלג לנקודה הרצויה ברצועה בלי להעלות קבצים.",
+      },
+      hi: {
+        name: "BIN/CUE सीडी प्लेयर",
+        description:
+          "BIN/CUE सीडी इमेज के ऑडियो ट्रैक अपने ब्राउज़र में चलाएँ। CUE शीट और उससे जुड़ी BIN फ़ाइलें खोलें, फिर बिना अपलोड किए सुनें और ट्रैक में आगे-पीछे जाएँ।",
+      },
+      id: {
+        name: "Pemutar CD BIN/CUE",
+        description:
+          "Putar trek audio dari citra CD BIN/CUE langsung di browser. Buka berkas CUE dan BIN yang sesuai untuk mendengarkan dan melompat ke bagian tertentu tanpa mengunggah berkas.",
+      },
+      it: {
+        name: "Lettore di CD audio BIN/CUE",
+        description:
+          "Riproduci le tracce audio delle immagini di CD BIN/CUE nel browser. Apri il file CUE e i BIN associati per ascoltare le tracce e spostarti al loro interno senza caricare file online.",
+      },
+      ja: {
+        name: "BIN/CUE CDプレーヤー",
+        description:
+          "BIN/CUE形式のCDイメージに収録された音声トラックをブラウザーで再生します。CUEシートと対応するBINファイルを開いて、アップロードせずに再生やシークができます。",
+      },
+      ko: {
+        name: "BIN/CUE CD 플레이어",
+        description:
+          "브라우저에서 BIN/CUE CD 이미지의 오디오 트랙을 재생하세요. CUE 시트와 해당 BIN 파일을 열어 업로드 없이 듣고 원하는 위치로 이동할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemain CD BIN/CUE",
+        description:
+          "Mainkan runut audio daripada imej CD BIN/CUE dalam pelayar. Buka fail CUE dan BIN yang sepadan untuk mendengar dan melompat ke bahagian pilihan tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "BIN/CUE-cd-speler",
+        description:
+          "Speel audiotracks uit BIN/CUE-cd-schijfkopieën af in je browser. Open het CUE-bestand en de bijbehorende BIN-bestanden om te luisteren en door tracks te spoelen. Je bestanden blijven op je apparaat.",
+      },
+      no: {
+        name: "CD-spiller for BIN/CUE",
+        description:
+          "Spill av lydspor fra BIN/CUE-avbildninger av CD-er i nettleseren. Åpne CUE-filen og de tilhørende BIN-filene for å lytte og spole i sporene. Filene blir på enheten din.",
+      },
+      pl: {
+        name: "Odtwarzacz obrazów CD BIN/CUE",
+        description:
+          "Odtwarzaj ścieżki audio z obrazów płyt CD BIN/CUE w przeglądarce. Otwórz plik CUE i pasujące pliki BIN, aby słuchać nagrań i przewijać je bez wysyłania plików.",
+      },
+      pt: {
+        name: "Reprodutor de CD BIN/CUE",
+        description:
+          "Reproduza faixas de áudio de imagens de CD BIN/CUE no navegador. Abra o arquivo CUE e os BIN correspondentes para escolher uma faixa e ouvir qualquer trecho sem enviar os arquivos.",
+      },
+      ru: {
+        name: "Проигрыватель CD-образов BIN/CUE",
+        description:
+          "Слушайте аудиодорожки из образов CD в формате BIN/CUE прямо в браузере. Откройте файл CUE и соответствующие файлы BIN, чтобы воспроизводить и перематывать записи без отправки файлов на сервер.",
+      },
+      sv: {
+        name: "CD-spelare för BIN/CUE",
+        description:
+          "Spela ljudspår från CD-avbilder i BIN/CUE-format direkt i webbläsaren. Öppna CUE-filen och tillhörande BIN-filer för att lyssna och hoppa i spåren utan att ladda upp filerna.",
+      },
+      th: {
+        name: "โปรแกรมเล่น CD จากไฟล์ BIN/CUE",
+        description:
+          "เล่นแทร็กเสียงจากอิมเมจแผ่น CD แบบ BIN/CUE ในเบราว์เซอร์ เปิดไฟล์ CUE พร้อมไฟล์ BIN ที่ตรงกันเพื่อฟังและเลื่อนไปยังช่วงที่ต้องการโดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "BIN/CUE CD Çalar",
+        description:
+          "BIN/CUE CD kalıplarındaki ses parçalarını tarayıcınızda çalın. CUE dosyasını ve ona ait BIN dosyalarını açarak dosya yüklemeden dinleyin ve parçanın istediğiniz bölümüne geçin.",
+      },
+      vi: {
+        name: "Trình phát CD BIN/CUE",
+        description:
+          "Phát các bản nhạc từ ảnh đĩa CD BIN/CUE ngay trong trình duyệt. Mở tệp CUE cùng các tệp BIN tương ứng để nghe và tua mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "BIN/CUE CD 播放器",
+        description:
+          "在浏览器中播放 BIN/CUE CD 镜像中的音频曲目。打开 CUE 文件及其对应的 BIN 文件，即可聆听并跳转播放，无需上传。",
+      },
+      "zh-TW": {
+        name: "BIN/CUE CD 播放器",
+        description:
+          "在瀏覽器中播放 BIN/CUE CD 映像檔的音訊曲目。開啟 CUE 檔案及其對應的 BIN 檔案，即可聆聽並跳轉播放，無須上傳。",
+      },
+    },
+    relatedGroups: ["optical-disc-images"],
+    relatedTools: ["bin-cue-viewer", "iso-viewer", "cue-audio-splitter"],
+  },
+  {
     slug: "bin-cue-to-iso-converter",
     category: "developer",
     icon: "arrow-left-right",
@@ -120647,6 +120781,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedTools: ["sales-tax-calculator", "percentage-change-calculator"],
+  },
+  "bin-cue-player": {
+    slug: "bin-cue-player",
+    category: "audio",
+    icon: "disc",
+    tags: [
+      "bin",
+      "cue",
+      "cue sheet",
+      "audio CD",
+      "CDDA",
+      "disc image",
+      "music player",
+      "mixed mode",
+    ],
+    locales: {
+      ar: {
+        name: "مشغّل أقراص CD بصيغة BIN/CUE",
+        description:
+          "شغّل المسارات الصوتية من صور أقراص CD بصيغة BIN/CUE في متصفحك. افتح ملف CUE وملفات BIN المطابقة للاستماع والتنقّل داخل المسارات دون رفع الملفات.",
+      },
+      de: {
+        name: "CD-Player für BIN/CUE",
+        description:
+          "Spiele Audiotitel aus BIN/CUE-CD-Abbildern direkt im Browser ab. Öffne die CUE-Datei mit den passenden BIN-Dateien, um Musik zu hören und zu bestimmten Stellen zu springen. Deine Dateien bleiben auf deinem Gerät.",
+      },
+      en: {
+        name: "BIN/CUE CD Player",
+        description:
+          "Play audio tracks from BIN/CUE CD images in your browser. Open the CUE sheet and matching BIN files to listen and seek without uploading.",
+      },
+      es: {
+        name: "Reproductor de CD BIN/CUE",
+        description:
+          "Reproduce pistas de audio de imágenes de CD BIN/CUE en tu navegador. Abre el archivo CUE y los BIN asociados para escuchar y saltar a cualquier punto de una pista sin subir archivos.",
+      },
+      fr: {
+        name: "Lecteur de CD audio BIN/CUE",
+        description:
+          "Écoutez les pistes audio d’une image de CD BIN/CUE dans votre navigateur. Ouvrez le fichier CUE et les BIN associés pour choisir une piste et accéder au passage voulu sans envoyer aucun fichier.",
+      },
+      he: {
+        name: "נגן תקליטורים BIN/CUE",
+        description:
+          "נגנו רצועות שמע מדימויי תקליטור מסוג BIN/CUE בדפדפן. פתחו את קובץ ה־CUE ואת קובצי ה־BIN התואמים כדי להאזין ולדלג לנקודה הרצויה ברצועה בלי להעלות קבצים.",
+      },
+      hi: {
+        name: "BIN/CUE सीडी प्लेयर",
+        description:
+          "BIN/CUE सीडी इमेज के ऑडियो ट्रैक अपने ब्राउज़र में चलाएँ। CUE शीट और उससे जुड़ी BIN फ़ाइलें खोलें, फिर बिना अपलोड किए सुनें और ट्रैक में आगे-पीछे जाएँ।",
+      },
+      id: {
+        name: "Pemutar CD BIN/CUE",
+        description:
+          "Putar trek audio dari citra CD BIN/CUE langsung di browser. Buka berkas CUE dan BIN yang sesuai untuk mendengarkan dan melompat ke bagian tertentu tanpa mengunggah berkas.",
+      },
+      it: {
+        name: "Lettore di CD audio BIN/CUE",
+        description:
+          "Riproduci le tracce audio delle immagini di CD BIN/CUE nel browser. Apri il file CUE e i BIN associati per ascoltare le tracce e spostarti al loro interno senza caricare file online.",
+      },
+      ja: {
+        name: "BIN/CUE CDプレーヤー",
+        description:
+          "BIN/CUE形式のCDイメージに収録された音声トラックをブラウザーで再生します。CUEシートと対応するBINファイルを開いて、アップロードせずに再生やシークができます。",
+      },
+      ko: {
+        name: "BIN/CUE CD 플레이어",
+        description:
+          "브라우저에서 BIN/CUE CD 이미지의 오디오 트랙을 재생하세요. CUE 시트와 해당 BIN 파일을 열어 업로드 없이 듣고 원하는 위치로 이동할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemain CD BIN/CUE",
+        description:
+          "Mainkan runut audio daripada imej CD BIN/CUE dalam pelayar. Buka fail CUE dan BIN yang sepadan untuk mendengar dan melompat ke bahagian pilihan tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "BIN/CUE-cd-speler",
+        description:
+          "Speel audiotracks uit BIN/CUE-cd-schijfkopieën af in je browser. Open het CUE-bestand en de bijbehorende BIN-bestanden om te luisteren en door tracks te spoelen. Je bestanden blijven op je apparaat.",
+      },
+      no: {
+        name: "CD-spiller for BIN/CUE",
+        description:
+          "Spill av lydspor fra BIN/CUE-avbildninger av CD-er i nettleseren. Åpne CUE-filen og de tilhørende BIN-filene for å lytte og spole i sporene. Filene blir på enheten din.",
+      },
+      pl: {
+        name: "Odtwarzacz obrazów CD BIN/CUE",
+        description:
+          "Odtwarzaj ścieżki audio z obrazów płyt CD BIN/CUE w przeglądarce. Otwórz plik CUE i pasujące pliki BIN, aby słuchać nagrań i przewijać je bez wysyłania plików.",
+      },
+      pt: {
+        name: "Reprodutor de CD BIN/CUE",
+        description:
+          "Reproduza faixas de áudio de imagens de CD BIN/CUE no navegador. Abra o arquivo CUE e os BIN correspondentes para escolher uma faixa e ouvir qualquer trecho sem enviar os arquivos.",
+      },
+      ru: {
+        name: "Проигрыватель CD-образов BIN/CUE",
+        description:
+          "Слушайте аудиодорожки из образов CD в формате BIN/CUE прямо в браузере. Откройте файл CUE и соответствующие файлы BIN, чтобы воспроизводить и перематывать записи без отправки файлов на сервер.",
+      },
+      sv: {
+        name: "CD-spelare för BIN/CUE",
+        description:
+          "Spela ljudspår från CD-avbilder i BIN/CUE-format direkt i webbläsaren. Öppna CUE-filen och tillhörande BIN-filer för att lyssna och hoppa i spåren utan att ladda upp filerna.",
+      },
+      th: {
+        name: "โปรแกรมเล่น CD จากไฟล์ BIN/CUE",
+        description:
+          "เล่นแทร็กเสียงจากอิมเมจแผ่น CD แบบ BIN/CUE ในเบราว์เซอร์ เปิดไฟล์ CUE พร้อมไฟล์ BIN ที่ตรงกันเพื่อฟังและเลื่อนไปยังช่วงที่ต้องการโดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "BIN/CUE CD Çalar",
+        description:
+          "BIN/CUE CD kalıplarındaki ses parçalarını tarayıcınızda çalın. CUE dosyasını ve ona ait BIN dosyalarını açarak dosya yüklemeden dinleyin ve parçanın istediğiniz bölümüne geçin.",
+      },
+      vi: {
+        name: "Trình phát CD BIN/CUE",
+        description:
+          "Phát các bản nhạc từ ảnh đĩa CD BIN/CUE ngay trong trình duyệt. Mở tệp CUE cùng các tệp BIN tương ứng để nghe và tua mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "BIN/CUE CD 播放器",
+        description:
+          "在浏览器中播放 BIN/CUE CD 镜像中的音频曲目。打开 CUE 文件及其对应的 BIN 文件，即可聆听并跳转播放，无需上传。",
+      },
+      "zh-TW": {
+        name: "BIN/CUE CD 播放器",
+        description:
+          "在瀏覽器中播放 BIN/CUE CD 映像檔的音訊曲目。開啟 CUE 檔案及其對應的 BIN 檔案，即可聆聽並跳轉播放，無須上傳。",
+      },
+    },
+    relatedGroups: ["optical-disc-images"],
+    relatedTools: ["bin-cue-viewer", "iso-viewer", "cue-audio-splitter"],
   },
   "bin-cue-to-iso-converter": {
     slug: "bin-cue-to-iso-converter",

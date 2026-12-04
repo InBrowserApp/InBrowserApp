@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "Choose CUE and BIN files",
+  "dropFiles": "Or drop them here",
+  "openAnother": "Open another disc",
+  "addFiles": "Add files",
+  "privacy": "Files stay on your device.",
+  "tracks": "Tracks",
+  "untitledTrack": "Track {number}",
+  "missingCue": "Add the CUE sheet for this disc.",
+  "missingFiles": "Add these files to start listening: {files}",
+  "oneDisc": "Choose one CUE sheet at a time.",
+  "noAudio": "This CUE sheet contains no audio tracks.",
+  "unsupportedAudio": "Use a CUE sheet whose audio tracks reference raw BIN files.",
+  "invalidImage": "This disc image could not be read. Check the CUE sheet and its matching BIN files.",
+  "playbackError": "Playback could not start. Select a track and try again.",
+  "unsupportedFile": "Choose a file in one of the listed formats."
+}

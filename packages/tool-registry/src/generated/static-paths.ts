@@ -6994,6 +6994,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bin-cue-player",
+    language: "ar",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "de",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "en",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "es",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "fr",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "he",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "hi",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "id",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "it",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "ja",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "ko",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "ms",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "nl",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "no",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "pl",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "pt",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "ru",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "sv",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "th",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "tr",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "vi",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "zh-CN",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "zh-TW",
+  },
+  {
     slug: "bin-cue-to-iso-converter",
     language: "ar",
   },
