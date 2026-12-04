@@ -1,5 +1,62 @@
 # Changelog
 
+## [2.20.0](https://github.com/InBrowserApp/InBrowserApp/compare/v2.19.0...v2.20.0) (2026-12-04)
+
+
+### Features
+
+* add a batch audio converter ([#2578](https://github.com/InBrowserApp/InBrowserApp/issues/2578)) ([8c10ec5](https://github.com/InBrowserApp/InBrowserApp/commit/8c10ec50e06f8930db6a2caca557f7a7bc33ff63))
+* add a Chrome NetLog viewer ([#2583](https://github.com/InBrowserApp/InBrowserApp/issues/2583)) ([79a8e1e](https://github.com/InBrowserApp/InBrowserApp/commit/79a8e1eb8b63742a3503040c7141c48b1128945d)), closes [#2580](https://github.com/InBrowserApp/InBrowserApp/issues/2580)
+* add a CSV splitter by data rows ([#2515](https://github.com/InBrowserApp/InBrowserApp/issues/2515)) ([eecadbe](https://github.com/InBrowserApp/InBrowserApp/commit/eecadbe2e12ca2996a82d9d3ec476b7743a3de55))
+* add a DCP package checker ([#2511](https://github.com/InBrowserApp/InBrowserApp/issues/2511)) ([e2d8e66](https://github.com/InBrowserApp/InBrowserApp/commit/e2d8e6689238f748d90c250141bc3d7bc70d25e8))
+* add a GGUF metadata viewer ([#2579](https://github.com/InBrowserApp/InBrowserApp/issues/2579)) ([9664f83](https://github.com/InBrowserApp/InBrowserApp/commit/9664f83697aab90777327cd10ba1a1f1ed079029))
+* add a Guitar Pro viewer ([#2562](https://github.com/InBrowserApp/InBrowserApp/issues/2562)) ([a992c0f](https://github.com/InBrowserApp/InBrowserApp/commit/a992c0f6129813c076b6e532a2a4ba1f2a7924a3))
+* add a KiCad board and schematic viewer ([#2571](https://github.com/InBrowserApp/InBrowserApp/issues/2571)) ([c7d34be](https://github.com/InBrowserApp/InBrowserApp/commit/c7d34be7a09d7b2c50d3a3eb623d7eccf58c346a))
+* add a KML and KMZ map viewer ([#2524](https://github.com/InBrowserApp/InBrowserApp/issues/2524)) ([c8d1b78](https://github.com/InBrowserApp/InBrowserApp/commit/c8d1b785a718adb523c9bd68fce4ad488710f8ed))
+* add a Krita KRA viewer ([#2565](https://github.com/InBrowserApp/InBrowserApp/issues/2565)) ([a37c847](https://github.com/InBrowserApp/InBrowserApp/commit/a37c84741cc4d6efe00eab141240280ed60968ba))
+* add a local BVH motion capture viewer ([#2541](https://github.com/InBrowserApp/InBrowserApp/issues/2541)) ([36f45a4](https://github.com/InBrowserApp/InBrowserApp/commit/36f45a4a8c528d8efccb06d73d79b1e5c28e2e32))
+* add a local USDZ model viewer ([#2539](https://github.com/InBrowserApp/InBrowserApp/issues/2539)) ([4c0b4ff](https://github.com/InBrowserApp/InBrowserApp/commit/4c0b4ffce52d56f11249875fe53825d1cc94ef6b))
+* add a lossless CUE audio splitter ([#2498](https://github.com/InBrowserApp/InBrowserApp/issues/2498)) ([884837f](https://github.com/InBrowserApp/InBrowserApp/commit/884837f95c913cd5eb2841fd6bad1986b5fa7039))
+* add a Modbus RTU log decoder ([#2525](https://github.com/InBrowserApp/InBrowserApp/issues/2525)) ([821df93](https://github.com/InBrowserApp/InBrowserApp/commit/821df93b7a84696f76e6b7e39a62664d4a793002))
+* add a NumPy NPY and NPZ viewer ([#2574](https://github.com/InBrowserApp/InBrowserApp/issues/2574)) ([65eecf3](https://github.com/InBrowserApp/InBrowserApp/commit/65eecf375a14fb033a50f711b03e77e8ec5440bf))
+* add a PCAP and PCAPNG viewer ([#2576](https://github.com/InBrowserApp/InBrowserApp/issues/2576)) ([0bfc40e](https://github.com/InBrowserApp/InBrowserApp/commit/0bfc40e42fd595c0a829677fcab820f64d29fb64)), closes [#2572](https://github.com/InBrowserApp/InBrowserApp/issues/2572)
+* add a PDF-compatible Illustrator viewer ([#2537](https://github.com/InBrowserApp/InBrowserApp/issues/2537)) ([75d795c](https://github.com/InBrowserApp/InBrowserApp/commit/75d795c05d0784c8af441b908f653333877585da))
+* add a SAML response viewer ([#2495](https://github.com/InBrowserApp/InBrowserApp/issues/2495)) ([4ac97bd](https://github.com/InBrowserApp/InBrowserApp/commit/4ac97bdd83acb562e8bce8ee0754701c96cce309))
+* add a Touchstone S-parameter viewer ([#2506](https://github.com/InBrowserApp/InBrowserApp/issues/2506)) ([0318825](https://github.com/InBrowserApp/InBrowserApp/commit/031882516d8fc87417e4474003db4527391259ae))
+* add an Android App Bundle viewer ([#2503](https://github.com/InBrowserApp/InBrowserApp/issues/2503)) ([55b2205](https://github.com/InBrowserApp/InBrowserApp/commit/55b22051a7a32feb703e4f8f574325cce3c602d3))
+* add an audio file player ([#2569](https://github.com/InBrowserApp/InBrowserApp/issues/2569)) ([fa6222f](https://github.com/InBrowserApp/InBrowserApp/commit/fa6222f03a4cd78f90a90ab6abcf956413fdd364))
+* add an audio speed changer ([#2582](https://github.com/InBrowserApp/InBrowserApp/issues/2582)) ([954d8a2](https://github.com/InBrowserApp/InBrowserApp/commit/954d8a27148a2fac1071fd1ef1edc11693ec7430))
+* add an FBX viewer ([#2530](https://github.com/InBrowserApp/InBrowserApp/issues/2530)) ([63d08fd](https://github.com/InBrowserApp/InBrowserApp/commit/63d08fdddb360c47ea73897fe3f1e3798b07d520))
+* add an iCalendar RRULE tester ([#2510](https://github.com/InBrowserApp/InBrowserApp/issues/2510)) ([6200ea1](https://github.com/InBrowserApp/InBrowserApp/commit/6200ea1f399f0ce957ced8275d49d1ce15da4a5b))
+* add an LTspice RAW waveform viewer ([#2514](https://github.com/InBrowserApp/InBrowserApp/issues/2514)) ([3b0abe7](https://github.com/InBrowserApp/InBrowserApp/commit/3b0abe73008982bb749c3d0074e75b90f745e8d7))
+* add an OpenDocument presentation viewer ([#2526](https://github.com/InBrowserApp/InBrowserApp/issues/2526)) ([e4fdc5d](https://github.com/InBrowserApp/InBrowserApp/commit/e4fdc5dea7ee83d061c3888dad9bd56eb59f8793))
+* add an OpenEXR and HDR viewer ([#2568](https://github.com/InBrowserApp/InBrowserApp/issues/2568)) ([0fe38d7](https://github.com/InBrowserApp/InBrowserApp/commit/0fe38d72c651237b4f0e155ab7d655dc069595e6))
+* add an SBOM license report ([#2519](https://github.com/InBrowserApp/InBrowserApp/issues/2519)) ([e2aafe1](https://github.com/InBrowserApp/InBrowserApp/commit/e2aafe130127a733af8a008997ffa26fb8a9705c))
+* add Arrow and Feather viewer ([#2547](https://github.com/InBrowserApp/InBrowserApp/issues/2547)) ([7522c30](https://github.com/InBrowserApp/InBrowserApp/commit/7522c30c366595e54417970e63b75e581bef4c89))
+* add ASS and SSA subtitle preview ([#2563](https://github.com/InBrowserApp/InBrowserApp/issues/2563)) ([b00e22d](https://github.com/InBrowserApp/InBrowserApp/commit/b00e22d5d724d9bd4acd1ad6ced4a6112ba0ce5b)), closes [#2558](https://github.com/InBrowserApp/InBrowserApp/issues/2558)
+* add batch lossless compression to PNG Optimizer ([#2507](https://github.com/InBrowserApp/InBrowserApp/issues/2507)) ([b130cca](https://github.com/InBrowserApp/InBrowserApp/commit/b130ccab6db41e0330434fde964d8257fb8c8483))
+* add BIN/CUE CD player ([#2560](https://github.com/InBrowserApp/InBrowserApp/issues/2560)) ([bf9e0c6](https://github.com/InBrowserApp/InBrowserApp/commit/bf9e0c6f754aeb63a0ca92b74a9336d032ea847c))
+* add CHD to BIN/CUE converter ([#2532](https://github.com/InBrowserApp/InBrowserApp/issues/2532)) ([5210c5b](https://github.com/InBrowserApp/InBrowserApp/commit/5210c5bcbd76696ea8b5450ec0aebcbf20a83077))
+* add DDS and KTX2 texture viewer ([#2543](https://github.com/InBrowserApp/InBrowserApp/issues/2543)) ([1d55777](https://github.com/InBrowserApp/InBrowserApp/commit/1d5577703f7524e8ecb66ed238287590b35bf3dd))
+* add FITS viewer ([#2553](https://github.com/InBrowserApp/InBrowserApp/issues/2553)) ([8e25015](https://github.com/InBrowserApp/InBrowserApp/commit/8e25015344250dab70d0043445f4e35cce858453))
+* add floppy disk image viewer ([#2527](https://github.com/InBrowserApp/InBrowserApp/issues/2527)) ([05d48b0](https://github.com/InBrowserApp/InBrowserApp/commit/05d48b01abf1e1b98294a0247f943f7784e3f6fb))
+* add G-code slicer settings comparison ([#2536](https://github.com/InBrowserApp/InBrowserApp/issues/2536)) ([e3c98a7](https://github.com/InBrowserApp/InBrowserApp/commit/e3c98a764655074650289d64f9c102169391a138))
+* add HDF5 viewer ([#2549](https://github.com/InBrowserApp/InBrowserApp/issues/2549)) ([7c4e9ac](https://github.com/InBrowserApp/InBrowserApp/commit/7c4e9ac34a7c9cd45b830e8ded44748ec175c652))
+* add Intel HEX and S-record to BIN converter ([#2496](https://github.com/InBrowserApp/InBrowserApp/issues/2496)) ([f8e2d63](https://github.com/InBrowserApp/InBrowserApp/commit/f8e2d63769be3fba78b276a91121fea013c26bd5))
+* add local font file viewer ([#2545](https://github.com/InBrowserApp/InBrowserApp/issues/2545)) ([ce01688](https://github.com/InBrowserApp/InBrowserApp/commit/ce016885e421f75ba0864edc4cd61f4739e4b13d))
+* add MuseScore viewer ([#2557](https://github.com/InBrowserApp/InBrowserApp/issues/2557)) ([d29fda1](https://github.com/InBrowserApp/InBrowserApp/commit/d29fda1286d06dacaef165bef136212f2e831cad))
+* add NetCDF Classic viewer ([#2551](https://github.com/InBrowserApp/InBrowserApp/issues/2551)) ([a257fd1](https://github.com/InBrowserApp/InBrowserApp/commit/a257fd13b50054c6a6c6368ac70bf83e2b075110))
+* add NIfTI volume viewer ([#2555](https://github.com/InBrowserApp/InBrowserApp/issues/2555)) ([f832516](https://github.com/InBrowserApp/InBrowserApp/commit/f832516f9b35ea9b7efa1216a8f592a728e8681b))
+* add ZIP file recovery ([#2518](https://github.com/InBrowserApp/InBrowserApp/issues/2518)) ([6f4ddea](https://github.com/InBrowserApp/InBrowserApp/commit/6f4ddeae8c29a9149ca0936b53bfd19a82d53ff1))
+* batch convert HWP and HWPX files to PDF ([#2499](https://github.com/InBrowserApp/InBrowserApp/issues/2499)) ([15a6b50](https://github.com/InBrowserApp/InBrowserApp/commit/15a6b50c27923e20786bc439a6b16734a9132df2))
+* convert SUP and PGS subtitles to SRT with OCR ([#2505](https://github.com/InBrowserApp/InBrowserApp/issues/2505)) ([72b33ba](https://github.com/InBrowserApp/InBrowserApp/commit/72b33ba8288fcc0d7d38db9b8494ee4e05c40d37))
+* show embedded audio tags and cover art ([#2585](https://github.com/InBrowserApp/InBrowserApp/issues/2585)) ([4fd27a8](https://github.com/InBrowserApp/InBrowserApp/commit/4fd27a883773562db391f8da8f2a994f3a98c781))
+
+
+### Bug Fixes
+
+* prevent the tool directory search flash ([#2490](https://github.com/InBrowserApp/InBrowserApp/issues/2490)) ([db37c12](https://github.com/InBrowserApp/InBrowserApp/commit/db37c12cebc8c00b459d29c6557cd1ae223f30de))
+
 ## [2.19.0](https://github.com/InBrowserApp/InBrowserApp/compare/v2.18.0...v2.19.0) (2026-12-03)
 
 
