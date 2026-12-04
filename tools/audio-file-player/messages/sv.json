@@ -1,0 +1,13 @@
+{
+  "chooseFiles": "Välj ljudfiler",
+  "dropFiles": "Eller släpp dem här för att spela upp dem",
+  "privacy": "Ljudfilerna stannar på din enhet.",
+  "previous": "Föregående spår",
+  "next": "Nästa spår",
+  "queue": "Uppspelningskö",
+  "addFiles": "Lägg till filer",
+  "clearQueue": "Töm kön",
+  "removeFile": "Ta bort {name} från kön",
+  "preparing": "Förbereder filen för uppspelning…",
+  "playbackFailed": "Det gick inte att spela upp filen. Prova en annan ljudfil."
+}

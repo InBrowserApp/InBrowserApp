@@ -214,6 +214,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Pemain Fail Audio",
+    slug: "audio-file-player",
+  },
+  {
+    category: "audio",
     name: "Penyama Kelantangan Audio",
     slug: "audio-loudness-normalizer",
   },

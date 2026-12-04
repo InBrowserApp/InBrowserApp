@@ -214,6 +214,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Ses Dosyası Çalar",
+    slug: "audio-file-player",
+  },
+  {
+    category: "audio",
     name: "Ses Yüksekliğini Normalleştirme",
     slug: "audio-loudness-normalizer",
   },

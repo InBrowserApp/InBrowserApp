@@ -214,6 +214,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "נגן קובצי שמע",
+    slug: "audio-file-player",
+  },
+  {
+    category: "audio",
     name: "נרמול עוצמת שמע",
     slug: "audio-loudness-normalizer",
   },

@@ -1,0 +1,13 @@
+{
+  "chooseFiles": "오디오 파일 선택",
+  "dropFiles": "또는 여기에 파일을 놓아 재생",
+  "privacy": "오디오 파일은 기기에 그대로 보관됩니다.",
+  "previous": "이전 트랙",
+  "next": "다음 트랙",
+  "queue": "재생 대기 목록",
+  "addFiles": "파일 추가",
+  "clearQueue": "대기 목록 비우기",
+  "removeFile": "대기 목록에서 {name} 제거",
+  "preparing": "이 파일을 재생할 준비를 하는 중…",
+  "playbackFailed": "이 파일을 재생할 수 없습니다. 다른 오디오 파일을 사용해 보세요."
+}

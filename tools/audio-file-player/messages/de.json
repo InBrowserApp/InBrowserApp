@@ -1,0 +1,13 @@
+{
+  "chooseFiles": "Audiodateien auswählen",
+  "dropFiles": "Oder zum Abspielen hier ablegen",
+  "privacy": "Audiodateien bleiben auf deinem Gerät.",
+  "previous": "Vorheriger Titel",
+  "next": "Nächster Titel",
+  "queue": "Warteschlange",
+  "addFiles": "Dateien hinzufügen",
+  "clearQueue": "Warteschlange leeren",
+  "removeFile": "{name} aus der Warteschlange entfernen",
+  "preparing": "Datei wird für die Wiedergabe vorbereitet…",
+  "playbackFailed": "Diese Datei konnte nicht abgespielt werden. Versuche es mit einer anderen Audiodatei."
+}

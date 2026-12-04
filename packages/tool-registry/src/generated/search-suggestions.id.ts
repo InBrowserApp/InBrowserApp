@@ -214,6 +214,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Pemutar File Audio",
+    slug: "audio-file-player",
+  },
+  {
+    category: "audio",
     name: "Normalisasi Kenyaringan Audio",
     slug: "audio-loudness-normalizer",
   },

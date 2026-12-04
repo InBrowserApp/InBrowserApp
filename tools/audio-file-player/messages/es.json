@@ -1,0 +1,13 @@
+{
+  "chooseFiles": "Elegir archivos de audio",
+  "dropFiles": "O arrástralos aquí para reproducirlos",
+  "privacy": "Tus archivos de audio se quedan en tu dispositivo.",
+  "previous": "Pista anterior",
+  "next": "Pista siguiente",
+  "queue": "Cola de reproducción",
+  "addFiles": "Añadir archivos",
+  "clearQueue": "Vaciar cola",
+  "removeFile": "Quitar {name} de la cola",
+  "preparing": "Preparando el archivo para reproducirlo…",
+  "playbackFailed": "No se pudo reproducir este archivo. Prueba con otro archivo de audio."
+}

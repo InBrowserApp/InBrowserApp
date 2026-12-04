@@ -214,6 +214,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "โปรแกรมเล่นไฟล์เสียง",
+    slug: "audio-file-player",
+  },
+  {
+    category: "audio",
     name: "ปรับความดังเสียงตามค่า LUFS",
     slug: "audio-loudness-normalizer",
   },

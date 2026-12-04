@@ -214,6 +214,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Audio File Player",
+    slug: "audio-file-player",
+  },
+  {
+    category: "audio",
     name: "Audio Loudness Normalizer",
     slug: "audio-loudness-normalizer",
   },
