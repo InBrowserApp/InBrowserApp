@@ -1,0 +1,4 @@
+{
+  "name": "Przeglądarka plików GGUF",
+  "description": "Sprawdzaj online architekturę i kwantyzację modelu GGUF, jego metadane oraz kształty tensorów. Przeszukuj nagłówki GGUF i listy tensorów lokalnie w przeglądarce."
+}

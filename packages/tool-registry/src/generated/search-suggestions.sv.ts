@@ -1443,6 +1443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gerber-viewer",
   },
   {
+    category: "developer",
+    name: "GGUF-visare",
+    slug: "gguf-viewer",
+  },
+  {
     category: "image",
     name: "Komprimera GIF",
     slug: "gif-compressor",

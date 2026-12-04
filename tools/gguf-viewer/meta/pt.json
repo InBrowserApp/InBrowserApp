@@ -1,0 +1,4 @@
+{
+  "name": "Visualizador de GGUF",
+  "description": "Inspecione online a arquitetura, a quantização, os metadados e as dimensões dos tensores de um modelo GGUF. Pesquise no cabeçalho e na lista de tensores localmente no navegador."
+}

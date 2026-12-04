@@ -26498,6 +26498,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gguf-viewer",
+    language: "ar",
+  },
+  {
+    slug: "gguf-viewer",
+    language: "de",
+  },
+  {
+    slug: "gguf-viewer",
+    language: "en",
+  },
+  {
+    slug: "gguf-viewer",
+    language: "es",
+  },
+  {
+    slug: "gguf-viewer",
+    language: "fr",
+  },
+  {
+    slug: "gguf-viewer",
+    language: "he",
+  },
+  {
+    slug: "gguf-viewer",
+    language: "hi",
+  },
+  {
+    slug: "gguf-viewer",
+    language: "id",
+  },
+  {
+    slug: "gguf-viewer",
+    language: "it",
+  },
+  {
+    slug: "gguf-viewer",
+    language: "ja",
+  },
+  {
+    slug: "gguf-viewer",
+    language: "ko",
+  },
+  {
+    slug: "gguf-viewer",
+    language: "ms",
+  },
+  {
+    slug: "gguf-viewer",
+    language: "nl",
+  },
+  {
+    slug: "gguf-viewer",
+    language: "no",
+  },
+  {
+    slug: "gguf-viewer",
+    language: "pl",
+  },
+  {
+    slug: "gguf-viewer",
+    language: "pt",
+  },
+  {
+    slug: "gguf-viewer",
+    language: "ru",
+  },
+  {
+    slug: "gguf-viewer",
+    language: "sv",
+  },
+  {
+    slug: "gguf-viewer",
+    language: "th",
+  },
+  {
+    slug: "gguf-viewer",
+    language: "tr",
+  },
+  {
+    slug: "gguf-viewer",
+    language: "vi",
+  },
+  {
+    slug: "gguf-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "gguf-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "gif-compressor",
     language: "ar",
   },

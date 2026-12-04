@@ -1,0 +1,4 @@
+{
+  "name": "GGUF Görüntüleyici",
+  "description": "Bir GGUF modelinin mimarisini, nicemlemesini, meta verilerini ve tensör boyutlarını çevrimiçi inceleyin. GGUF başlıklarında ve tensör listelerinde doğrudan tarayıcınızda arama yapın."
+}

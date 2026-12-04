@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore GGUF",
+  "description": "Esamina online l’architettura, la quantizzazione, i metadati e le dimensioni dei tensori di un modello GGUF. Cerca nell’intestazione e nell’elenco dei tensori direttamente nel browser."
+}

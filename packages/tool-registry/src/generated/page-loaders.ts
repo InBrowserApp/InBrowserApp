@@ -366,6 +366,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "geotiff-cropper": () => import("@tool/geotiff-cropper/page"),
   "geotiff-viewer": () => import("@tool/geotiff-viewer/page"),
   "gerber-viewer": () => import("@tool/gerber-viewer/page"),
+  "gguf-viewer": () => import("@tool/gguf-viewer/page"),
   "gif-compressor": () => import("@tool/gif-compressor/page"),
   "gif-maker": () => import("@tool/gif-maker/page"),
   "gif-to-animated-webp-converter": () =>

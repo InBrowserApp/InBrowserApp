@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse GGUF",
+  "description": "Examinez en ligne l’architecture, la quantification, les métadonnées et les dimensions des tenseurs d’un modèle GGUF. Recherchez des données dans l’en-tête et la liste des tenseurs, directement dans votre navigateur."
+}
