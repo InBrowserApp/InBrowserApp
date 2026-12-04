@@ -5,11 +5,11 @@ import {
   DoubleSide,
   LoadingManager,
   Mesh,
-  Texture,
 } from "three"
 import { MTLLoader } from "three/addons/loaders/MTLLoader.js"
 import { OBJLoader } from "three/addons/loaders/OBJLoader.js"
 import type { Group, Material } from "three"
+import { clearUnavailableTextures } from "./dispose"
 import { triangulateObj } from "./triangulate-obj"
 
 const emptyTexture =
@@ -142,17 +142,8 @@ export async function loadObj(model: File, companions: File[]) {
     })
     for (const material of defaults) material.dispose()
     if (loading) await ready
-    for (const material of replacements) {
-      for (const [key, value] of Object.entries(material)) {
-        if (
-          value instanceof Texture &&
-          (!value.image || value.image.src === emptyTexture)
-        ) {
-          Object.assign(material, { [key]: null })
-          value.dispose()
-        }
-      }
-    }
+    for (const material of replacements)
+      clearUnavailableTextures(material, emptyTexture)
     return { object, missingResources, missingPaths: [...missingPaths] }
   } finally {
     for (const url of textureUrls.values()) URL.revokeObjectURL(url)

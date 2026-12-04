@@ -121,6 +121,25 @@ const formats = {
       )
     },
   },
+  fbx: {
+    extensions: [".fbx"],
+    companions: {
+      accept: ["image/*"],
+      labels: ["PNG", "JPG", "WebP"],
+    },
+    example: {
+      name: "rotating-pyramid.fbx",
+      read: async () => (await import("./rotating-pyramid.fbx?raw")).default,
+    },
+    zUp: false,
+    async parse(file, files) {
+      const { loadFbx } = await import("@workspace/model-mesh/fbx")
+      return loadFbx(
+        file,
+        files.filter((candidate) => candidate !== file)
+      )
+    },
+  },
   usdz: {
     extensions: [".usdz"],
     example: {

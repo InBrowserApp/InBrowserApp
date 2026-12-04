@@ -1238,6 +1238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fb2-to-pdf-converter",
   },
   {
+    category: "3d-cad",
+    name: "FBX-viewer",
+    slug: "fbx-viewer",
+  },
+  {
     category: "crypto",
     name: "Bestandscontrolesom verifiëren",
     slug: "file-checksum-verifier",

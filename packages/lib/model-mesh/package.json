@@ -13,6 +13,7 @@
     "./las-example": "./src/las-example.ts",
     "./dispose": "./src/dispose.ts",
     "./glb-container": "./src/glb-container.ts",
+    "./fbx": "./src/fbx.ts",
     "./usdz": "./src/usdz.ts",
     "./gltf": "./src/gltf.ts",
     "./three-mf": "./src/three-mf.ts",

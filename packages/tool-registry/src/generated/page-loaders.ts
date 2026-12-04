@@ -316,6 +316,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "fb2-reader": () => import("@tool/fb2-reader/page"),
   "fb2-to-epub-converter": () => import("@tool/fb2-to-epub-converter/page"),
   "fb2-to-pdf-converter": () => import("@tool/fb2-to-pdf-converter/page"),
+  "fbx-viewer": () => import("@tool/fbx-viewer/page"),
   "file-checksum-verifier": () => import("@tool/file-checksum-verifier/page"),
   "file-splitter-joiner": () => import("@tool/file-splitter-joiner/page"),
   "file-to-data-uri-converter": () =>
