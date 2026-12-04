@@ -356,6 +356,7 @@ catalog:
   netcdfjs: 4.0.0
   "@niivue/niivue": 0.69.0
   nifti-reader-js: 0.8.1
+  "@kreijstal/webmscore-wasm": 4.6.5-build.1
   flatbuffers: 25.9.23
   fzstd: 0.1.1
   lz4js: 0.2.0
@@ -534,6 +535,7 @@ patchedDependencies:
   seek-bzip@2.0.0: patches/seek-bzip@2.0.0.patch
   netcdfjs@4.0.0: patches/netcdfjs@4.0.0.patch
   "@niivue/niivue@0.69.0": patches/@niivue__niivue@0.69.0.patch
+  "@kreijstal/webmscore-wasm@4.6.5-build.1": patches/@kreijstal__webmscore-wasm@4.6.5-build.1.patch
 
 minimumReleaseAgeExclude:
   - lint-staged@17.6.1

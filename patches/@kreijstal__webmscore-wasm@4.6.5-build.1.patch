@@ -1,0 +1,17 @@
+diff --git a/webmscore.mjs b/webmscore.mjs
+--- a/webmscore.mjs
++++ b/webmscore.mjs
+@@ -37,5 +37,5 @@
+                     ? MSCORE_SCRIPT_URL  // to use like an environment variable
+                     : getSelfURL();
+-                return new URL(path, prefix).href
++                return MSCORE_ASSET_URLS[path] || new URL(path, prefix).href
+             }
+         };
+@@ -932,5 +932,5 @@
+         const url = URL.createObjectURL(
+             new Blob([
+-                `(function () { var MSCORE_SCRIPT_URL = "${MSCORE_SCRIPT_URL$1}";`  // set the environment variable for worker
++                `(function () { var MSCORE_SCRIPT_URL = "${MSCORE_SCRIPT_URL$1}"; var MSCORE_ASSET_URLS = ${JSON.stringify(globalThis.webMscoreAssets || {})};`  // set the environment variable for worker
+                 + '(' + shimDom.toString() + ')();'
+                 // %INJECTION_HINT_1%

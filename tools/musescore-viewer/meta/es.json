@@ -1,0 +1,4 @@
+{
+  "name": "Visor de MuseScore",
+  "description": "Abre archivos .mscz y .mscx de MuseScore en el navegador. Lee las páginas de la partitura, amplía la notación y consulta los instrumentos y las partes disponibles."
+}

@@ -46278,6 +46278,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "musescore-viewer",
+    language: "ar",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "de",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "en",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "es",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "fr",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "he",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "hi",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "id",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "it",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "ja",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "ko",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "ms",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "nl",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "no",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "pl",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "pt",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "ru",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "sv",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "th",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "tr",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "vi",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "musicxml-to-image-converter",
     language: "ar",
   },
