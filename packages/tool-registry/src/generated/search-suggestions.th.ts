@@ -2773,6 +2773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pbkdf2-key-derivation",
   },
   {
+    category: "network",
+    name: "โปรแกรมดู PCAP และ PCAPNG",
+    slug: "pcap-viewer",
+  },
+  {
     category: "3d-cad",
     name: "เครื่องมือตรวจสอบ BOM และ CPL สำหรับ PCB",
     slug: "pcb-bom-cpl-checker",

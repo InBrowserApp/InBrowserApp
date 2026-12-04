@@ -1,0 +1,4 @@
+{
+  "name": "PCAP- en PCAPNG-viewer",
+  "description": "Open .pcap- en .pcapng-bestanden uit Wireshark of tcpdump. Bekijk pakkettijden, protocollen, adressen, poorten en lengtes en vergelijk conversaties in je browser."
+}

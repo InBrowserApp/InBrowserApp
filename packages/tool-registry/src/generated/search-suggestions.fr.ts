@@ -2773,6 +2773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pbkdf2-key-derivation",
   },
   {
+    category: "network",
+    name: "Visionneuse PCAP et PCAPNG",
+    slug: "pcap-viewer",
+  },
+  {
     category: "3d-cad",
     name: "Vérificateur de nomenclature BOM et de placement CPL",
     slug: "pcb-bom-cpl-checker",

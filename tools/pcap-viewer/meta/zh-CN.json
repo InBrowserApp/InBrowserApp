@@ -1,0 +1,4 @@
+{
+  "name": "PCAP 和 PCAPNG 查看器",
+  "description": "打开 Wireshark 或 tcpdump 生成的 .pcap 和 .pcapng 文件。在浏览器中查看数据包的时间、协议、地址、端口和长度，并比较会话。"
+}

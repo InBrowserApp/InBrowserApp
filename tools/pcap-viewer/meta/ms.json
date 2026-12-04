@@ -1,0 +1,4 @@
+{
+  "name": "Pemapar PCAP & PCAPNG",
+  "description": "Buka fail .pcap dan .pcapng daripada Wireshark atau tcpdump. Lihat masa, protokol, alamat, port dan panjang paket serta bandingkan perbualan dalam pelayar anda."
+}

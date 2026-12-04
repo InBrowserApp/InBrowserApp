@@ -1,0 +1,4 @@
+{
+  "name": "PCAP- og PCAPNG-visning",
+  "description": "Åpne .pcap- og .pcapng-filer fra Wireshark eller tcpdump. Se pakketider, protokoller, adresser, porter og lengder, og sammenlign samtaler i nettleseren."
+}
