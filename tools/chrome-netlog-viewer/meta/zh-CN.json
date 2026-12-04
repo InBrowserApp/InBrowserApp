@@ -1,0 +1,4 @@
+{
+  "name": "Chrome NetLog 查看器",
+  "description": "在浏览器中打开 Chrome NetLog JSON 导出文件。查找 DNS 查询、连接事件和失败的请求，查看其时间和错误详情。"
+}

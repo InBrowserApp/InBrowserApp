@@ -1,0 +1,4 @@
+{
+  "name": "Chrome NetLog 뷰어",
+  "description": "브라우저에서 Chrome NetLog JSON 내보내기 파일을 엽니다. DNS 조회, 연결 이벤트, 실패한 요청을 찾고 시간과 오류 상세 정보를 확인하세요."
+}

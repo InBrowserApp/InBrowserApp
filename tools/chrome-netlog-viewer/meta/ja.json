@@ -1,0 +1,4 @@
+{
+  "name": "Chrome NetLog ビューアー",
+  "description": "Chrome NetLog の JSON エクスポートをブラウザで開きます。DNS ルックアップ、接続イベント、失敗したリクエストを探し、時間やエラーの詳細を確認できます。"
+}

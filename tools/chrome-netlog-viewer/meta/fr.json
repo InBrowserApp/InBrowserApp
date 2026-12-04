@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse NetLog de Chrome",
+  "description": "Ouvrez les exports JSON NetLog de Chrome dans votre navigateur. Repérez les résolutions DNS, les événements de connexion et les requêtes en échec, puis examinez leur chronologie et les détails des erreurs."
+}

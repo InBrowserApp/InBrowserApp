@@ -1,0 +1,4 @@
+{
+  "name": "Chrome NetLog Viewer",
+  "description": "Åpne Chrome NetLog-eksporter i JSON-format i nettleseren. Finn DNS-oppslag, tilkoblingshendelser og mislykkede forespørsler, og undersøk tids- og feildetaljer."
+}

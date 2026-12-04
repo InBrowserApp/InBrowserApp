@@ -1,0 +1,4 @@
+{
+  "name": "Chrome NetLog Viewer",
+  "description": "Open JSON-exporten van Chrome NetLog in je browser. Zoek DNS-opzoekingen, verbindingsgebeurtenissen en mislukte verzoeken en bekijk de tijds- en foutgegevens."
+}

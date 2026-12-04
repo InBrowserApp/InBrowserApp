@@ -12330,6 +12330,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "chrome-netlog-viewer",
+    language: "ar",
+  },
+  {
+    slug: "chrome-netlog-viewer",
+    language: "de",
+  },
+  {
+    slug: "chrome-netlog-viewer",
+    language: "en",
+  },
+  {
+    slug: "chrome-netlog-viewer",
+    language: "es",
+  },
+  {
+    slug: "chrome-netlog-viewer",
+    language: "fr",
+  },
+  {
+    slug: "chrome-netlog-viewer",
+    language: "he",
+  },
+  {
+    slug: "chrome-netlog-viewer",
+    language: "hi",
+  },
+  {
+    slug: "chrome-netlog-viewer",
+    language: "id",
+  },
+  {
+    slug: "chrome-netlog-viewer",
+    language: "it",
+  },
+  {
+    slug: "chrome-netlog-viewer",
+    language: "ja",
+  },
+  {
+    slug: "chrome-netlog-viewer",
+    language: "ko",
+  },
+  {
+    slug: "chrome-netlog-viewer",
+    language: "ms",
+  },
+  {
+    slug: "chrome-netlog-viewer",
+    language: "nl",
+  },
+  {
+    slug: "chrome-netlog-viewer",
+    language: "no",
+  },
+  {
+    slug: "chrome-netlog-viewer",
+    language: "pl",
+  },
+  {
+    slug: "chrome-netlog-viewer",
+    language: "pt",
+  },
+  {
+    slug: "chrome-netlog-viewer",
+    language: "ru",
+  },
+  {
+    slug: "chrome-netlog-viewer",
+    language: "sv",
+  },
+  {
+    slug: "chrome-netlog-viewer",
+    language: "th",
+  },
+  {
+    slug: "chrome-netlog-viewer",
+    language: "tr",
+  },
+  {
+    slug: "chrome-netlog-viewer",
+    language: "vi",
+  },
+  {
+    slug: "chrome-netlog-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "chrome-netlog-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "cidr-parser",
     language: "ar",
   },
