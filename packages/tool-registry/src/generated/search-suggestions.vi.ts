@@ -214,6 +214,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Trình phát tệp âm thanh",
+    slug: "audio-file-player",
+  },
+  {
+    category: "audio",
     name: "Chuẩn hóa âm lượng (LUFS)",
     slug: "audio-loudness-normalizer",
   },

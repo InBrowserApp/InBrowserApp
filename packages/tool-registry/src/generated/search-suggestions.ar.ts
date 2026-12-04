@@ -214,6 +214,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "مشغّل ملفات الصوت",
+    slug: "audio-file-player",
+  },
+  {
+    category: "audio",
     name: "توحيد جهارة الصوت",
     slug: "audio-loudness-normalizer",
   },

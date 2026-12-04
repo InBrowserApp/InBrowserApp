@@ -214,6 +214,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "오디오 파일 플레이어",
+    slug: "audio-file-player",
+  },
+  {
+    category: "audio",
     name: "오디오 라우드니스 정규화",
     slug: "audio-loudness-normalizer",
   },

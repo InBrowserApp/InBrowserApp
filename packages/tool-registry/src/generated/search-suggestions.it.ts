@@ -214,6 +214,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Lettore di file audio",
+    slug: "audio-file-player",
+  },
+  {
+    category: "audio",
     name: "Normalizza l’audio in LUFS",
     slug: "audio-loudness-normalizer",
   },

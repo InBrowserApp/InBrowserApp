@@ -5418,6 +5418,144 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "audio-file-player",
+    category: "audio",
+    icon: "audio-lines",
+    tags: [
+      "audio player",
+      "music player",
+      "local audio",
+      "playlist",
+      "mp3",
+      "wav",
+      "flac",
+      "m4a",
+      "ogg",
+      "opus",
+      "aiff",
+      "wma",
+      "ape",
+      "wavpack",
+    ],
+    locales: {
+      ar: {
+        name: "مشغّل ملفات الصوت",
+        description:
+          "شغّل ملفات MP3 وWAV وFLAC وM4A وWMA وAPE وغيرها مباشرةً في متصفحك. أفلت عدة ملفات لإضافتها إلى قائمة التشغيل دون رفعها.",
+      },
+      de: {
+        name: "Audiodatei-Player",
+        description:
+          "Spiele MP3, WAV, FLAC, M4A, WMA, APE und weitere Formate im Browser ab. Ziehe mehrere Dateien auf die Seite, um sie der Warteschlange hinzuzufügen. Die Dateien bleiben auf deinem Gerät.",
+      },
+      en: {
+        name: "Audio File Player",
+        description:
+          "Play local MP3, WAV, FLAC, M4A, WMA, APE, and more in your browser. Drop several files to build a playback queue without uploading.",
+      },
+      es: {
+        name: "Reproductor de archivos de audio",
+        description:
+          "Reproduce archivos locales MP3, WAV, FLAC, M4A, WMA, APE y más en tu navegador. Arrastra varios archivos para crear una cola de reproducción sin subirlos.",
+      },
+      fr: {
+        name: "Lecteur de fichiers audio",
+        description:
+          "Écoutez vos fichiers MP3, WAV, FLAC, M4A, WMA, APE et bien d’autres dans votre navigateur. Déposez plusieurs fichiers dans la file d’attente, sans les envoyer en ligne.",
+      },
+      he: {
+        name: "נגן קובצי שמע",
+        description:
+          "נגנו קובצי MP3, WAV, FLAC, M4A, WMA, APE ועוד ישירות בדפדפן. גררו כמה קבצים כדי ליצור תור ניגון בלי להעלות אותם.",
+      },
+      hi: {
+        name: "ऑडियो फ़ाइल प्लेयर",
+        description:
+          "MP3, WAV, FLAC, M4A, WMA, APE और अन्य ऑडियो फ़ाइलें अपने ब्राउज़र में चलाएँ। बिना अपलोड किए प्लेबैक कतार बनाने के लिए कई फ़ाइलें खींचकर छोड़ें।",
+      },
+      id: {
+        name: "Pemutar File Audio",
+        description:
+          "Putar MP3, WAV, FLAC, M4A, WMA, APE, dan format audio lainnya langsung di browser. Seret beberapa file untuk membuat antrean putar tanpa mengunggahnya.",
+      },
+      it: {
+        name: "Lettore di file audio",
+        description:
+          "Riproduci nel browser file locali MP3, WAV, FLAC, M4A, WMA, APE e altri formati. Trascina più file per creare una coda di riproduzione senza caricarli online.",
+      },
+      ja: {
+        name: "オーディオファイルプレーヤー",
+        description:
+          "端末内のMP3、WAV、FLAC、M4A、WMA、APEなどをブラウザーで再生します。複数のファイルをドロップして、アップロードせずに再生キューを作成できます。",
+      },
+      ko: {
+        name: "오디오 파일 플레이어",
+        description:
+          "기기에 저장된 MP3, WAV, FLAC, M4A, WMA, APE 등을 브라우저에서 재생하세요. 여러 파일을 끌어다 놓아 업로드 없이 재생 대기 목록을 만들 수 있습니다.",
+      },
+      ms: {
+        name: "Pemain Fail Audio",
+        description:
+          "Mainkan fail MP3, WAV, FLAC, M4A, WMA, APE dan format audio lain dalam pelayar. Seret beberapa fail untuk menyusun baris gilir tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "Audiospeler",
+        description:
+          "Speel lokale MP3-, WAV-, FLAC-, M4A-, WMA- en APE-bestanden af in je browser. Sleep meerdere bestanden naar de pagina om een wachtrij te maken zonder ze te uploaden.",
+      },
+      no: {
+        name: "Lydspiller",
+        description:
+          "Spill av lokale MP3-, WAV-, FLAC-, M4A-, WMA- og APE-filer i nettleseren. Slipp flere filer på siden for å lage en avspillingskø uten å laste dem opp.",
+      },
+      pl: {
+        name: "Odtwarzacz plików audio",
+        description:
+          "Odtwarzaj lokalne pliki MP3, WAV, FLAC, M4A, WMA, APE i inne w przeglądarce. Upuść kilka plików, aby utworzyć kolejkę bez wysyłania ich na serwer.",
+      },
+      pt: {
+        name: "Reprodutor de arquivos de áudio",
+        description:
+          "Reproduza arquivos locais MP3, WAV, FLAC, M4A, WMA, APE e outros formatos no navegador. Arraste vários arquivos para montar uma fila de reprodução sem enviá-los.",
+      },
+      ru: {
+        name: "Проигрыватель аудиофайлов",
+        description:
+          "Воспроизводите MP3, WAV, FLAC, M4A, WMA, APE и другие аудиофайлы прямо в браузере. Перетащите несколько файлов, чтобы добавить их в очередь без отправки на сервер.",
+      },
+      sv: {
+        name: "Ljudspelare",
+        description:
+          "Spela upp lokala MP3-, WAV-, FLAC-, M4A-, WMA- och APE-filer i webbläsaren. Släpp flera filer för att skapa en uppspelningskö utan att ladda upp dem.",
+      },
+      th: {
+        name: "โปรแกรมเล่นไฟล์เสียง",
+        description:
+          "เล่นไฟล์ MP3, WAV, FLAC, M4A, WMA, APE และไฟล์เสียงรูปแบบอื่น ๆ จากอุปกรณ์ของคุณในเบราว์เซอร์ ลากหลายไฟล์มาวางเพื่อจัดคิวโดยไม่ต้องอัปโหลด",
+      },
+      tr: {
+        name: "Ses Dosyası Çalar",
+        description:
+          "MP3, WAV, FLAC, M4A, WMA, APE ve diğer yerel ses dosyalarını tarayıcınızda çalın. Birden fazla dosyayı sürükleyip bırakarak sunucuya yüklemeden çalma sırası oluşturun.",
+      },
+      vi: {
+        name: "Trình phát tệp âm thanh",
+        description:
+          "Phát tệp MP3, WAV, FLAC, M4A, WMA, APE và nhiều định dạng khác ngay trong trình duyệt. Kéo thả nhiều tệp để tạo hàng đợi phát mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "音频文件播放器",
+        description:
+          "在浏览器中播放本地 MP3、WAV、FLAC、M4A、WMA、APE 等音频文件。拖入多个文件即可创建待播清单，无需上传。",
+      },
+      "zh-TW": {
+        name: "音訊檔案播放器",
+        description:
+          "在瀏覽器中播放本機的 MP3、WAV、FLAC、M4A、WMA、APE 等音訊檔案。拖入多個檔案即可建立待播清單，無須上傳。",
+      },
+    },
+  },
+  {
     slug: "audio-loudness-normalizer",
     category: "audio",
     icon: "volume-2",

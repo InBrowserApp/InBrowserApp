@@ -3866,6 +3866,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "audio-file-player",
+    language: "ar",
+  },
+  {
+    slug: "audio-file-player",
+    language: "de",
+  },
+  {
+    slug: "audio-file-player",
+    language: "en",
+  },
+  {
+    slug: "audio-file-player",
+    language: "es",
+  },
+  {
+    slug: "audio-file-player",
+    language: "fr",
+  },
+  {
+    slug: "audio-file-player",
+    language: "he",
+  },
+  {
+    slug: "audio-file-player",
+    language: "hi",
+  },
+  {
+    slug: "audio-file-player",
+    language: "id",
+  },
+  {
+    slug: "audio-file-player",
+    language: "it",
+  },
+  {
+    slug: "audio-file-player",
+    language: "ja",
+  },
+  {
+    slug: "audio-file-player",
+    language: "ko",
+  },
+  {
+    slug: "audio-file-player",
+    language: "ms",
+  },
+  {
+    slug: "audio-file-player",
+    language: "nl",
+  },
+  {
+    slug: "audio-file-player",
+    language: "no",
+  },
+  {
+    slug: "audio-file-player",
+    language: "pl",
+  },
+  {
+    slug: "audio-file-player",
+    language: "pt",
+  },
+  {
+    slug: "audio-file-player",
+    language: "ru",
+  },
+  {
+    slug: "audio-file-player",
+    language: "sv",
+  },
+  {
+    slug: "audio-file-player",
+    language: "th",
+  },
+  {
+    slug: "audio-file-player",
+    language: "tr",
+  },
+  {
+    slug: "audio-file-player",
+    language: "vi",
+  },
+  {
+    slug: "audio-file-player",
+    language: "zh-CN",
+  },
+  {
+    slug: "audio-file-player",
+    language: "zh-TW",
+  },
+  {
     slug: "audio-loudness-normalizer",
     language: "ar",
   },

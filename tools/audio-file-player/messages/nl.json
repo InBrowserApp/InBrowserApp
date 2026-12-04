@@ -1,0 +1,13 @@
+{
+  "chooseFiles": "Audiobestanden kiezen",
+  "dropFiles": "Of sleep ze hierheen om ze af te spelen",
+  "privacy": "Audiobestanden blijven op je apparaat.",
+  "previous": "Vorige track",
+  "next": "Volgende track",
+  "queue": "Afspeelwachtrij",
+  "addFiles": "Bestanden toevoegen",
+  "clearQueue": "Wachtrij wissen",
+  "removeFile": "{name} uit de wachtrij verwijderen",
+  "preparing": "Bestand voorbereiden voor afspelen…",
+  "playbackFailed": "Dit bestand kan niet worden afgespeeld. Probeer een ander audiobestand."
+}

@@ -1,0 +1,13 @@
+{
+  "chooseFiles": "Choisir des fichiers audio",
+  "dropFiles": "Ou déposez-les ici pour les écouter",
+  "privacy": "Vos fichiers audio restent sur votre appareil.",
+  "previous": "Piste précédente",
+  "next": "Piste suivante",
+  "queue": "File d’attente",
+  "addFiles": "Ajouter des fichiers",
+  "clearQueue": "Vider la file d’attente",
+  "removeFile": "Retirer {name} de la file d’attente",
+  "preparing": "Préparation du fichier pour la lecture…",
+  "playbackFailed": "Impossible de lire ce fichier. Essayez avec un autre fichier audio."
+}

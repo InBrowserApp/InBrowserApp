@@ -1,0 +1,13 @@
+{
+  "chooseFiles": "Chọn tệp âm thanh",
+  "dropFiles": "Hoặc thả tệp vào đây để phát",
+  "privacy": "Tệp âm thanh luôn ở trên thiết bị của bạn.",
+  "previous": "Tệp trước",
+  "next": "Tệp tiếp theo",
+  "queue": "Hàng đợi phát",
+  "addFiles": "Thêm tệp",
+  "clearQueue": "Xóa hàng đợi",
+  "removeFile": "Xóa {name} khỏi hàng đợi",
+  "preparing": "Đang chuẩn bị tệp để phát…",
+  "playbackFailed": "Không thể phát tệp này. Hãy thử một tệp âm thanh khác."
+}
