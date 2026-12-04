@@ -1,0 +1,23 @@
+diff --git a/dist/jassub.js b/dist/jassub.js
+--- a/dist/jassub.js
++++ b/dist/jassub.js
+@@ -67,5 +67,5 @@
+             availableFonts['liberation sans'] = new URL('./default.woff2', import.meta.url).href;
+         }
+-        this.ready = new Renderer({
++        const initialize = new Renderer({
+             wasmUrl: useModern ? modern : normal,
+             wasmWorkerUrl: useModern ? modernWorker : normalWorker,
+@@ -81,5 +81,11 @@
+             libassGlyphLimit: opts.libassGlyphLimit ?? ((navigator.deviceMemory ?? Infinity) <= 2 ? 1000 : 3000),
+             queryFonts: opts.queryFonts ?? 'local'
+-        }, proxy(font => this._getLocalFont(font)), transfer(ctrl, [ctrl])).then((renderer) => {
++        }, proxy(font => this._getLocalFont(font)), transfer(ctrl, [ctrl]));
++        const workerError = new Promise((_, reject) => {
++            this._worker.addEventListener('error', (event) => {
++                reject(event.error || new Error(event.message || 'JASSUB worker failed'));
++            }, { once: true });
++        });
++        this.ready = Promise.race([initialize, workerError]).then((renderer) => {
+             this.renderer = renderer;
+         });

@@ -213,6 +213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "asciidoc-viewer",
   },
   {
+    category: "video",
+    name: "Pratonton Sari Kata ASS & SSA",
+    slug: "ass-subtitle-preview",
+  },
+  {
     category: "audio",
     name: "Pemain Fail Audio",
     slug: "audio-file-player",

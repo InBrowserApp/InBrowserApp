@@ -213,6 +213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "asciidoc-viewer",
   },
   {
+    category: "video",
+    name: "Pratinjau Subtitle ASS & SSA",
+    slug: "ass-subtitle-preview",
+  },
+  {
     category: "audio",
     name: "Pemutar File Audio",
     slug: "audio-file-player",

@@ -1,0 +1,4 @@
+{
+  "name": "Förhandsvisning av ASS- och SSA-undertexter",
+  "description": "Förhandsvisa formaterade .ass- och .ssa-undertexter på en video i webbläsaren. Kontrollera placering, typsnitt, konturer och animerade effekter med libass."
+}
