@@ -1,0 +1,12 @@
+.guitar-pro-score .at-cursor-bar {
+  background: rgb(37 99 235 / 10%);
+}
+
+.guitar-pro-score .at-cursor-beat {
+  background: #2563eb;
+  width: 2px;
+}
+
+.guitar-pro-score .at-highlight * {
+  fill: #1d4ed8;
+}

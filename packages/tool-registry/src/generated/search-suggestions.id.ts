@@ -1564,6 +1564,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Penampil Guitar Pro",
+    slug: "guitar-pro-viewer",
+  },
+  {
+    category: "music",
     name: "Editor Tab Gitar",
     slug: "guitar-tab-editor",
   },

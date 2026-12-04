@@ -1,0 +1,21 @@
+{
+  "open": "Open Guitar Pro file",
+  "replace": "Replace file",
+  "clear": "Clear file",
+  "reader": "Guitar Pro viewer",
+  "privacy": "Your file stays in your browser.",
+  "focus": "Enter full screen",
+  "exitFocus": "Exit full screen",
+  "releaseFile": "Release to open the file",
+  "dropHint": "Drop a Guitar Pro file here",
+  "example": "Try an example",
+  "loading": "Opening score…",
+  "invalidScore": "Could not read this Guitar Pro file.",
+  "preview": "Tablature preview",
+  "track": "Track",
+  "play": "Play",
+  "pause": "Pause",
+  "stop": "Stop",
+  "loadingAudio": "Preparing playback…",
+  "audioError": "Playback is unavailable. You can still read the score."
+}

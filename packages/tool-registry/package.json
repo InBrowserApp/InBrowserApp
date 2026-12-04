@@ -319,6 +319,7 @@
     "@tool/gs1-barcode-parser": "workspace:*",
     "@tool/gtfs-viewer": "workspace:*",
     "@tool/guitar-chord-finder": "workspace:*",
+    "@tool/guitar-pro-viewer": "workspace:*",
     "@tool/guitar-tab-editor": "workspace:*",
     "@tool/har-analyzer": "workspace:*",
     "@tool/har-compare": "workspace:*",

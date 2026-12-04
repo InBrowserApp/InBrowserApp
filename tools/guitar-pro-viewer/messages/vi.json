@@ -1,0 +1,21 @@
+{
+  "open": "Mở tệp Guitar Pro",
+  "replace": "Đổi tệp",
+  "clear": "Đóng tệp",
+  "reader": "Trình xem Guitar Pro",
+  "privacy": "Tệp của bạn được giữ trong trình duyệt.",
+  "focus": "Bật toàn màn hình",
+  "exitFocus": "Thoát toàn màn hình",
+  "releaseFile": "Thả tệp để mở",
+  "dropHint": "Thả tệp Guitar Pro vào đây",
+  "example": "Thử ví dụ",
+  "loading": "Đang mở bản nhạc…",
+  "invalidScore": "Không thể đọc tệp Guitar Pro này.",
+  "preview": "Xem trước tab",
+  "track": "Track",
+  "play": "Phát",
+  "pause": "Tạm dừng",
+  "stop": "Dừng",
+  "loadingAudio": "Đang chuẩn bị phát…",
+  "audioError": "Không thể phát âm thanh. Bạn vẫn có thể đọc bản nhạc."
+}

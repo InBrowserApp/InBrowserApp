@@ -1,0 +1,21 @@
+{
+  "open": "Buka file Guitar Pro",
+  "replace": "Ganti file",
+  "clear": "Tutup partitur",
+  "reader": "Penampil Guitar Pro",
+  "privacy": "File tetap berada di browser Anda.",
+  "focus": "Masuk layar penuh",
+  "exitFocus": "Keluar dari layar penuh",
+  "releaseFile": "Lepaskan untuk membuka file",
+  "dropHint": "Letakkan file Guitar Pro di sini",
+  "example": "Coba contoh",
+  "loading": "Membuka partitur…",
+  "invalidScore": "File Guitar Pro ini tidak dapat dibaca.",
+  "preview": "Pratinjau tablatur",
+  "track": "Trek",
+  "play": "Putar",
+  "pause": "Jeda",
+  "stop": "Berhenti",
+  "loadingAudio": "Menyiapkan pemutaran…",
+  "audioError": "Pemutaran tidak tersedia. Anda masih dapat membaca partitur."
+}

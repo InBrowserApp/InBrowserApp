@@ -1,0 +1,21 @@
+{
+  "open": "Öppna Guitar Pro-fil",
+  "replace": "Byt fil",
+  "clear": "Ta bort fil",
+  "reader": "Guitar Pro-visare",
+  "privacy": "Filen stannar i webbläsaren.",
+  "focus": "Visa i helskärm",
+  "exitFocus": "Avsluta helskärmsläget",
+  "releaseFile": "Släpp för att öppna filen",
+  "dropHint": "Släpp en Guitar Pro-fil här",
+  "example": "Prova ett exempel",
+  "loading": "Öppnar partituret…",
+  "invalidScore": "Det gick inte att läsa Guitar Pro-filen.",
+  "preview": "Förhandsvisning av tabulatur",
+  "track": "Spår",
+  "play": "Spela upp",
+  "pause": "Pausa",
+  "stop": "Stoppa",
+  "loadingAudio": "Förbereder uppspelning…",
+  "audioError": "Uppspelning är inte tillgänglig. Du kan fortfarande läsa partituret."
+}

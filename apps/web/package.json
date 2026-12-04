@@ -28,6 +28,7 @@
     "string_decoder": "catalog:"
   },
   "devDependencies": {
+    "@coderline/alphatab-vite": "catalog:",
     "@astrojs/check": "catalog:",
     "@tailwindcss/vite": "catalog:",
     "@testing-library/react": "catalog:",

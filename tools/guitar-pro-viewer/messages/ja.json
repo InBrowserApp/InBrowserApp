@@ -1,0 +1,21 @@
+{
+  "open": "Guitar Pro ファイルを開く",
+  "replace": "ファイルを変更",
+  "clear": "楽譜を閉じる",
+  "reader": "Guitar Pro ビューアー",
+  "privacy": "ファイルはブラウザ内で処理されます。",
+  "focus": "全画面表示",
+  "exitFocus": "全画面表示を終了",
+  "releaseFile": "ドロップしてファイルを開く",
+  "dropHint": "Guitar Pro ファイルをここにドロップ",
+  "example": "サンプルを試す",
+  "loading": "楽譜を開いています…",
+  "invalidScore": "この Guitar Pro ファイルを読み込めませんでした。",
+  "preview": "タブ譜プレビュー",
+  "track": "トラック",
+  "play": "再生",
+  "pause": "一時停止",
+  "stop": "停止",
+  "loadingAudio": "再生を準備しています…",
+  "audioError": "再生できません。楽譜は引き続き確認できます。"
+}

@@ -1564,6 +1564,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Guitar Pro Viewer",
+    slug: "guitar-pro-viewer",
+  },
+  {
+    category: "music",
     name: "Guitar Tab Editor",
     slug: "guitar-tab-editor",
   },

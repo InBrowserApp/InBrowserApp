@@ -28706,6 +28706,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "guitar-pro-viewer",
+    language: "ar",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "de",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "en",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "es",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "fr",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "he",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "hi",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "id",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "it",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "ja",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "ko",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "ms",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "nl",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "no",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "pl",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "pt",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "ru",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "sv",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "th",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "tr",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "vi",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "guitar-tab-editor",
     language: "ar",
   },

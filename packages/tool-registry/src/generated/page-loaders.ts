@@ -395,6 +395,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gs1-barcode-parser": () => import("@tool/gs1-barcode-parser/page"),
   "gtfs-viewer": () => import("@tool/gtfs-viewer/page"),
   "guitar-chord-finder": () => import("@tool/guitar-chord-finder/page"),
+  "guitar-pro-viewer": () => import("@tool/guitar-pro-viewer/page"),
   "guitar-tab-editor": () => import("@tool/guitar-tab-editor/page"),
   "har-analyzer": () => import("@tool/har-analyzer/page"),
   "har-compare": () => import("@tool/har-compare/page"),
