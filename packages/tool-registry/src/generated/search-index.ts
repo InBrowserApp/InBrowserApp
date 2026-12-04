@@ -5550,6 +5550,144 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "audio-file-player",
+    category: "audio",
+    icon: "audio-lines",
+    tags: [
+      "audio player",
+      "music player",
+      "local audio",
+      "playlist",
+      "mp3",
+      "wav",
+      "flac",
+      "m4a",
+      "ogg",
+      "opus",
+      "aiff",
+      "wma",
+      "ape",
+      "wavpack",
+    ],
+    locales: {
+      ar: {
+        name: "مشغّل ملفات الصوت",
+        description:
+          "شغّل ملفات MP3 وWAV وFLAC وM4A وWMA وAPE وغيرها مباشرةً في متصفحك. أفلت عدة ملفات لإضافتها إلى قائمة التشغيل دون رفعها.",
+      },
+      de: {
+        name: "Audiodatei-Player",
+        description:
+          "Spiele MP3, WAV, FLAC, M4A, WMA, APE und weitere Formate im Browser ab. Ziehe mehrere Dateien auf die Seite, um sie der Warteschlange hinzuzufügen. Die Dateien bleiben auf deinem Gerät.",
+      },
+      en: {
+        name: "Audio File Player",
+        description:
+          "Play local MP3, WAV, FLAC, M4A, WMA, APE, and more in your browser. Drop several files to build a playback queue without uploading.",
+      },
+      es: {
+        name: "Reproductor de archivos de audio",
+        description:
+          "Reproduce archivos locales MP3, WAV, FLAC, M4A, WMA, APE y más en tu navegador. Arrastra varios archivos para crear una cola de reproducción sin subirlos.",
+      },
+      fr: {
+        name: "Lecteur de fichiers audio",
+        description:
+          "Écoutez vos fichiers MP3, WAV, FLAC, M4A, WMA, APE et bien d’autres dans votre navigateur. Déposez plusieurs fichiers dans la file d’attente, sans les envoyer en ligne.",
+      },
+      he: {
+        name: "נגן קובצי שמע",
+        description:
+          "נגנו קובצי MP3, WAV, FLAC, M4A, WMA, APE ועוד ישירות בדפדפן. גררו כמה קבצים כדי ליצור תור ניגון בלי להעלות אותם.",
+      },
+      hi: {
+        name: "ऑडियो फ़ाइल प्लेयर",
+        description:
+          "MP3, WAV, FLAC, M4A, WMA, APE और अन्य ऑडियो फ़ाइलें अपने ब्राउज़र में चलाएँ। बिना अपलोड किए प्लेबैक कतार बनाने के लिए कई फ़ाइलें खींचकर छोड़ें।",
+      },
+      id: {
+        name: "Pemutar File Audio",
+        description:
+          "Putar MP3, WAV, FLAC, M4A, WMA, APE, dan format audio lainnya langsung di browser. Seret beberapa file untuk membuat antrean putar tanpa mengunggahnya.",
+      },
+      it: {
+        name: "Lettore di file audio",
+        description:
+          "Riproduci nel browser file locali MP3, WAV, FLAC, M4A, WMA, APE e altri formati. Trascina più file per creare una coda di riproduzione senza caricarli online.",
+      },
+      ja: {
+        name: "オーディオファイルプレーヤー",
+        description:
+          "端末内のMP3、WAV、FLAC、M4A、WMA、APEなどをブラウザーで再生します。複数のファイルをドロップして、アップロードせずに再生キューを作成できます。",
+      },
+      ko: {
+        name: "오디오 파일 플레이어",
+        description:
+          "기기에 저장된 MP3, WAV, FLAC, M4A, WMA, APE 등을 브라우저에서 재생하세요. 여러 파일을 끌어다 놓아 업로드 없이 재생 대기 목록을 만들 수 있습니다.",
+      },
+      ms: {
+        name: "Pemain Fail Audio",
+        description:
+          "Mainkan fail MP3, WAV, FLAC, M4A, WMA, APE dan format audio lain dalam pelayar. Seret beberapa fail untuk menyusun baris gilir tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "Audiospeler",
+        description:
+          "Speel lokale MP3-, WAV-, FLAC-, M4A-, WMA- en APE-bestanden af in je browser. Sleep meerdere bestanden naar de pagina om een wachtrij te maken zonder ze te uploaden.",
+      },
+      no: {
+        name: "Lydspiller",
+        description:
+          "Spill av lokale MP3-, WAV-, FLAC-, M4A-, WMA- og APE-filer i nettleseren. Slipp flere filer på siden for å lage en avspillingskø uten å laste dem opp.",
+      },
+      pl: {
+        name: "Odtwarzacz plików audio",
+        description:
+          "Odtwarzaj lokalne pliki MP3, WAV, FLAC, M4A, WMA, APE i inne w przeglądarce. Upuść kilka plików, aby utworzyć kolejkę bez wysyłania ich na serwer.",
+      },
+      pt: {
+        name: "Reprodutor de arquivos de áudio",
+        description:
+          "Reproduza arquivos locais MP3, WAV, FLAC, M4A, WMA, APE e outros formatos no navegador. Arraste vários arquivos para montar uma fila de reprodução sem enviá-los.",
+      },
+      ru: {
+        name: "Проигрыватель аудиофайлов",
+        description:
+          "Воспроизводите MP3, WAV, FLAC, M4A, WMA, APE и другие аудиофайлы прямо в браузере. Перетащите несколько файлов, чтобы добавить их в очередь без отправки на сервер.",
+      },
+      sv: {
+        name: "Ljudspelare",
+        description:
+          "Spela upp lokala MP3-, WAV-, FLAC-, M4A-, WMA- och APE-filer i webbläsaren. Släpp flera filer för att skapa en uppspelningskö utan att ladda upp dem.",
+      },
+      th: {
+        name: "โปรแกรมเล่นไฟล์เสียง",
+        description:
+          "เล่นไฟล์ MP3, WAV, FLAC, M4A, WMA, APE และไฟล์เสียงรูปแบบอื่น ๆ จากอุปกรณ์ของคุณในเบราว์เซอร์ ลากหลายไฟล์มาวางเพื่อจัดคิวโดยไม่ต้องอัปโหลด",
+      },
+      tr: {
+        name: "Ses Dosyası Çalar",
+        description:
+          "MP3, WAV, FLAC, M4A, WMA, APE ve diğer yerel ses dosyalarını tarayıcınızda çalın. Birden fazla dosyayı sürükleyip bırakarak sunucuya yüklemeden çalma sırası oluşturun.",
+      },
+      vi: {
+        name: "Trình phát tệp âm thanh",
+        description:
+          "Phát tệp MP3, WAV, FLAC, M4A, WMA, APE và nhiều định dạng khác ngay trong trình duyệt. Kéo thả nhiều tệp để tạo hàng đợi phát mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "音频文件播放器",
+        description:
+          "在浏览器中播放本地 MP3、WAV、FLAC、M4A、WMA、APE 等音频文件。拖入多个文件即可创建待播清单，无需上传。",
+      },
+      "zh-TW": {
+        name: "音訊檔案播放器",
+        description:
+          "在瀏覽器中播放本機的 MP3、WAV、FLAC、M4A、WMA、APE 等音訊檔案。拖入多個檔案即可建立待播清單，無須上傳。",
+      },
+    },
+  },
+  {
     slug: "audio-loudness-normalizer",
     category: "audio",
     icon: "volume-2",
@@ -41327,6 +41465,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "hdr-image-viewer",
+    category: "image",
+    icon: "image",
+    tags: [
+      "exr",
+      "openexr",
+      "hdr",
+      "radiance",
+      "rgbe",
+      "exposure",
+      "image viewer",
+      "environment map",
+    ],
+    locales: {
+      ar: {
+        name: "عارض صور OpenEXR وHDR",
+        description:
+          "افتح صور OpenEXR ‏(‎.exr) وRadiance HDR ‏(‎.hdr) عبر الإنترنت. اضبط التعريض بوحدات الوقفة لفحص المناطق الساطعة والظلال وخرائط البيئة. تبقى الملفات في متصفحك.",
+      },
+      de: {
+        name: "OpenEXR- und HDR-Betrachter",
+        description:
+          "Öffne OpenEXR- (.exr) und Radiance-HDR-Bilder (.hdr) online. Passe die Belichtung in Lichtwertstufen an, um Lichter, Schatten und Umgebungstexturen zu prüfen. Dateien bleiben in deinem Browser.",
+      },
+      en: {
+        name: "OpenEXR & HDR Viewer",
+        description:
+          "Open OpenEXR (.exr) and Radiance HDR (.hdr) images online. Adjust exposure in stops to inspect highlights, shadows, and environment maps. Files stay in your browser.",
+      },
+      es: {
+        name: "Visor de OpenEXR y HDR",
+        description:
+          "Abre imágenes OpenEXR (.exr) y Radiance HDR (.hdr) en línea. Ajusta la exposición en pasos para examinar luces, sombras y mapas de entorno. Los archivos se quedan en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse OpenEXR et HDR",
+        description:
+          "Ouvrez les images OpenEXR (.exr) et Radiance HDR (.hdr) en ligne. Réglez l’exposition en indices de lumination pour examiner les hautes lumières, les ombres et les cartes d’environnement. Vos fichiers restent dans votre navigateur.",
+      },
+      he: {
+        name: "מציג תמונות OpenEXR ו־HDR",
+        description:
+          "פתחו תמונות OpenEXR ‏(‎.exr) ו־Radiance HDR ‏(‎.hdr) באינטרנט. שנו את החשיפה ביחידות סטופ כדי לבדוק אזורים בהירים, צללים ומפות סביבה. הקבצים נשארים בדפדפן.",
+      },
+      hi: {
+        name: "OpenEXR और HDR व्यूअर",
+        description:
+          "OpenEXR (.exr) और Radiance HDR (.hdr) इमेज ऑनलाइन खोलें। चमकीले हिस्से, छायाएँ और एनवायरनमेंट मैप देखने के लिए एक्सपोज़र को स्टॉप में बदलें। फ़ाइलें आपके ब्राउज़र में ही रहती हैं।",
+      },
+      id: {
+        name: "Penampil OpenEXR & HDR",
+        description:
+          "Buka gambar OpenEXR (.exr) dan Radiance HDR (.hdr) secara online. Sesuaikan pencahayaan dalam stop untuk memeriksa area terang, bayangan, dan peta lingkungan. File diproses di browser Anda.",
+      },
+      it: {
+        name: "Visualizzatore OpenEXR e HDR",
+        description:
+          "Apri online immagini OpenEXR (.exr) e Radiance HDR (.hdr). Regola l’esposizione in stop per esaminare alte luci, ombre e mappe ambientali. I file restano nel browser.",
+      },
+      ja: {
+        name: "OpenEXR・HDR ビューアー",
+        description:
+          "OpenEXR（.exr）と Radiance HDR（.hdr）画像をオンラインで開き、露光量を段階的に調整してハイライト、シャドウ、環境マップを確認できます。ファイルはブラウザ内で処理されます。",
+      },
+      ko: {
+        name: "OpenEXR 및 HDR 뷰어",
+        description:
+          "OpenEXR(.exr) 및 Radiance HDR(.hdr) 이미지를 온라인으로 여세요. 노출을 스톱 단위로 조절해 하이라이트, 그림자, 환경 맵을 살펴보세요. 파일은 브라우저에서 처리됩니다.",
+      },
+      ms: {
+        name: "Pemapar OpenEXR dan HDR",
+        description:
+          "Buka imej OpenEXR (.exr) dan Radiance HDR (.hdr) dalam talian. Laraskan pendedahan dalam unit hentian untuk memeriksa bahagian cerah, bayang dan peta persekitaran. Fail kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "OpenEXR- en HDR-viewer",
+        description:
+          "Open OpenEXR- (.exr) en Radiance HDR-afbeeldingen (.hdr) online. Pas de belichting in stops aan om hooglichten, schaduwen en omgevingskaarten te bekijken. Bestanden blijven in je browser.",
+      },
+      no: {
+        name: "OpenEXR- og HDR-viser",
+        description:
+          "Åpne OpenEXR-bilder (.exr) og Radiance HDR-bilder (.hdr) på nett. Juster eksponeringen i trinn for å se detaljer i høylys, skygger og miljøkart. Filene blir i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka OpenEXR i HDR",
+        description:
+          "Otwieraj obrazy OpenEXR (.exr) i Radiance HDR (.hdr) online. Zmieniaj ekspozycję w stopniach EV, aby sprawdzać światła, cienie i mapy otoczenia. Pliki pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de OpenEXR e HDR",
+        description:
+          "Abra imagens OpenEXR (.exr) e Radiance HDR (.hdr) online. Ajuste a exposição em pontos para examinar realces, sombras e mapas de ambiente. Os arquivos ficam no navegador.",
+      },
+      ru: {
+        name: "Просмотр OpenEXR и HDR",
+        description:
+          "Открывайте изображения OpenEXR (.exr) и Radiance HDR (.hdr) онлайн. Настраивайте экспозицию в ступенях, чтобы рассмотреть детали в светах, тенях и картах окружения. Файлы остаются в браузере.",
+      },
+      sv: {
+        name: "OpenEXR- och HDR-visare",
+        description:
+          "Öppna bilder i OpenEXR (.exr) och Radiance HDR (.hdr) online. Justera exponeringen i steg för att granska högdagrar, skuggor och miljökartor. Filerna stannar i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดู OpenEXR และ HDR",
+        description:
+          "เปิดภาพ OpenEXR (.exr) และ Radiance HDR (.hdr) ออนไลน์ ปรับค่าแสงเป็นสต็อปเพื่อตรวจสอบส่วนสว่าง ส่วนมืด และแผนที่สภาพแวดล้อม ไฟล์จะได้รับการประมวลผลในเบราว์เซอร์",
+      },
+      tr: {
+        name: "OpenEXR ve HDR Görüntüleyici",
+        description:
+          "OpenEXR (.exr) ve Radiance HDR (.hdr) görsellerini çevrimiçi açın. Parlak alanları, gölgeleri ve ortam haritalarını incelemek için pozlamayı stop cinsinden ayarlayın. Dosyalarınız tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Trình xem OpenEXR và HDR",
+        description:
+          "Mở ảnh OpenEXR (.exr) và Radiance HDR (.hdr) trực tuyến. Điều chỉnh độ phơi sáng theo stop để kiểm tra vùng sáng, vùng tối và bản đồ môi trường. Tệp được xử lý trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "OpenEXR 和 HDR 查看器",
+        description:
+          "在线打开 OpenEXR（.exr）和 Radiance HDR（.hdr）图像，按曝光档位调整亮度，检查高光、阴影和环境贴图。文件留在您的浏览器中处理。",
+      },
+      "zh-TW": {
+        name: "OpenEXR 與 HDR 檢視器",
+        description:
+          "在線上開啟 OpenEXR（.exr）與 Radiance HDR（.hdr）影像。以曝光級數調整曝光度，檢查亮部、陰影與環境貼圖。檔案只在瀏覽器內處理。",
+      },
+    },
+  },
+  {
     slug: "hex-editor",
     category: "developer",
     icon: "binary",
@@ -54119,6 +54389,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "韓文羅馬字轉換器",
         description:
           "依照南韓的修訂羅馬字表記法，即時將韓文（Hangul）轉成羅馬字。貼上韓文後即可複製結果。",
+      },
+    },
+  },
+  {
+    slug: "kra-viewer",
+    category: "image",
+    icon: "file-image",
+    tags: [
+      "kra",
+      "krita",
+      "image",
+      "viewer",
+      "mergedimage",
+      "png",
+      "composite",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ملفات KRA من Krita",
+        description:
+          "افتح ملفات Krita بامتداد ‎.kra عبر الإنترنت. عاين الرسم المحفوظ، وتحقّق من أبعاده وشفافيته، ونزّل صورة PNG المدمجة الأصلية. تبقى الملفات في متصفحك.",
+      },
+      de: {
+        name: "Krita-KRA-Betrachter",
+        description:
+          "Öffne Krita-Dateien (.kra) online. Sieh dir das gespeicherte Bild an, prüfe seine Abmessungen und Transparenz und lade das eingebettete PNG herunter. Dateien bleiben in deinem Browser.",
+      },
+      en: {
+        name: "Krita KRA Viewer",
+        description:
+          "Open Krita .kra files online. Preview the saved artwork, check its dimensions and transparency, and download the original merged PNG. Files stay in your browser.",
+      },
+      es: {
+        name: "Visor KRA de Krita",
+        description:
+          "Abre archivos .kra de Krita en línea. Previsualiza la ilustración guardada, comprueba sus dimensiones y transparencias y descarga el PNG original con las capas combinadas. Los archivos se quedan en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse de fichiers KRA de Krita",
+        description:
+          "Ouvrez les fichiers .kra de Krita en ligne. Affichez l’image enregistrée, vérifiez ses dimensions et sa transparence, puis téléchargez le PNG fusionné d’origine. Vos fichiers restent dans votre navigateur.",
+      },
+      he: {
+        name: "מציג קובצי KRA של Krita",
+        description:
+          "פתחו קובצי Krita בסיומת ‎.kra באינטרנט. צפו ביצירה שנשמרה, בדקו את ממדיה ואת השקיפות שלה והורידו את תמונת ה־PNG הממוזגת המקורית. הקבצים נשארים בדפדפן.",
+      },
+      hi: {
+        name: "Krita KRA व्यूअर",
+        description:
+          "Krita की .kra फ़ाइलें ऑनलाइन खोलें। सेव किया गया चित्र देखें, उसके पिक्सेल आयाम और पारदर्शिता जाँचें, और दिखाई देने वाली लेयर को मिलाकर बनी मूल PNG डाउनलोड करें। फ़ाइलें आपके ब्राउज़र में ही रहती हैं।",
+      },
+      id: {
+        name: "Penampil Krita KRA",
+        description:
+          "Buka file Krita .kra secara online. Pratinjau karya yang tersimpan, periksa dimensi dan transparansi, lalu unduh PNG gabungan asli. File diproses di browser Anda.",
+      },
+      it: {
+        name: "Visualizzatore KRA di Krita",
+        description:
+          "Apri online i file .kra di Krita. Visualizza l’immagine salvata, controlla dimensioni e trasparenza e scarica il PNG composito originale. I file restano nel browser.",
+      },
+      ja: {
+        name: "Krita KRA ビューアー",
+        description:
+          "Krita の .kra ファイルをオンラインで開き、保存済みの作品をプレビュー。画像サイズや透明部分を確認し、結合済みの元の PNG をダウンロードできます。ファイルはブラウザ内で処理されます。",
+      },
+      ko: {
+        name: "Krita KRA 뷰어",
+        description:
+          "Krita .kra 파일을 온라인으로 여세요. 저장된 작품을 미리 보고 크기와 투명도를 확인한 뒤 원본 병합 PNG를 다운로드할 수 있습니다. 파일은 브라우저에서 처리됩니다.",
+      },
+      ms: {
+        name: "Pemapar Fail KRA Krita",
+        description:
+          "Buka fail .kra Krita dalam talian. Lihat karya yang disimpan, semak dimensi dan ketelusannya, serta muat turun PNG gabungan asal. Fail kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "Krita KRA-viewer",
+        description:
+          "Open .kra-bestanden van Krita online. Bekijk de opgeslagen afbeelding, controleer de afmetingen en transparantie en download het oorspronkelijke PNG-bestand met de samengevoegde lagen. Je bestanden blijven in je browser.",
+      },
+      no: {
+        name: "Krita KRA-viser",
+        description:
+          "Åpne Krita-filer (.kra) på nett. Se det lagrede bildet, sjekk bildestørrelsen og gjennomsiktigheten, og last ned den innebygde PNG-filen. Filene blir i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka plików KRA (Krita)",
+        description:
+          "Otwieraj pliki Krita (.kra) online. Oglądaj zapisaną grafikę, sprawdzaj jej wymiary i przezroczystość oraz pobieraj osadzony plik PNG. Pliki pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de KRA do Krita",
+        description:
+          "Abra arquivos .kra do Krita online. Confira a arte salva, suas dimensões e áreas transparentes e baixe o PNG original com as camadas combinadas. Os arquivos ficam no navegador.",
+      },
+      ru: {
+        name: "Просмотр KRA (Krita)",
+        description:
+          "Открывайте файлы Krita (.kra) онлайн. Просматривайте сохранённое изображение, проверяйте его размер и прозрачность и скачивайте встроенный PNG. Файлы остаются в браузере.",
+      },
+      sv: {
+        name: "Krita KRA-visare",
+        description:
+          "Öppna .kra-filer från Krita online. Förhandsvisa den sparade bilden, kontrollera mått och transparens och ladda ner den ursprungliga PNG-filen med sammanslagna lager. Filerna stannar i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดู Krita KRA",
+        description:
+          "เปิดไฟล์ Krita .kra ออนไลน์ ดูตัวอย่างผลงานที่บันทึกไว้ ตรวจสอบขนาดและความโปร่งใส และดาวน์โหลด PNG ที่รวมเลเยอร์แล้ว ไฟล์จะได้รับการประมวลผลในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Krita KRA Görüntüleyici",
+        description:
+          "Krita .kra dosyalarını çevrimiçi açın. Çizimin önizlemesine bakın, boyutlarını ve şeffaflığını kontrol edin, katmanların birleştirildiği özgün PNG’yi indirin. Dosyalarınız tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Trình xem Krita KRA",
+        description:
+          "Mở tệp Krita .kra trực tuyến. Xem trước tác phẩm đã lưu, kiểm tra kích thước và độ trong suốt, rồi tải ảnh PNG hợp nhất gốc. Tệp được xử lý trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Krita KRA 查看器",
+        description:
+          "在线打开 Krita .kra 文件，预览已保存的作品，检查尺寸和透明度，并下载原始合成 PNG。文件留在您的浏览器中处理。",
+      },
+      "zh-TW": {
+        name: "Krita KRA 檢視器",
+        description:
+          "在線上開啟 Krita .kra 檔案。預覽已儲存的作品、查看尺寸和透明區域，並下載原始合併 PNG。檔案只在瀏覽器內處理。",
       },
     },
   },

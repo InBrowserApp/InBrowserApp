@@ -219,6 +219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Проигрыватель аудиофайлов",
+    slug: "audio-file-player",
+  },
+  {
+    category: "audio",
     name: "Нормализация громкости аудио",
     slug: "audio-loudness-normalizer",
   },
@@ -1603,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdf5-viewer",
   },
   {
+    category: "image",
+    name: "Просмотр OpenEXR и HDR",
+    slug: "hdr-image-viewer",
+  },
+  {
     category: "developer",
     name: "Hex-редактор",
     slug: "hex-editor",
@@ -2106,6 +2116,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "Конвертер корейского текста в латиницу",
     slug: "korean-romanization",
+  },
+  {
+    category: "image",
+    name: "Просмотр KRA (Krita)",
+    slug: "kra-viewer",
   },
   {
     category: "developer",

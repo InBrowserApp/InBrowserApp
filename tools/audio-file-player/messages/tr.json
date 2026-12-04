@@ -1,0 +1,13 @@
+{
+  "chooseFiles": "Ses dosyalarını seç",
+  "dropFiles": "Veya çalmak için buraya bırakın",
+  "privacy": "Ses dosyaları cihazınızda kalır.",
+  "previous": "Önceki parça",
+  "next": "Sonraki parça",
+  "queue": "Çalma sırası",
+  "addFiles": "Dosya ekle",
+  "clearQueue": "Sırayı temizle",
+  "removeFile": "{name} dosyasını sıradan kaldır",
+  "preparing": "Dosya çalmaya hazırlanıyor…",
+  "playbackFailed": "Bu dosya çalınamadı. Başka bir ses dosyası deneyin."
+}

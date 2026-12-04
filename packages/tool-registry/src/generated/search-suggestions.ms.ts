@@ -219,6 +219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Pemain Fail Audio",
+    slug: "audio-file-player",
+  },
+  {
+    category: "audio",
     name: "Penyama Kelantangan Audio",
     slug: "audio-loudness-normalizer",
   },
@@ -1603,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdf5-viewer",
   },
   {
+    category: "image",
+    name: "Pemapar OpenEXR dan HDR",
+    slug: "hdr-image-viewer",
+  },
+  {
     category: "developer",
     name: "Penyunting Heksadesimal",
     slug: "hex-editor",
@@ -2106,6 +2116,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "Penukar Hangul kepada Huruf Rumi",
     slug: "korean-romanization",
+  },
+  {
+    category: "image",
+    name: "Pemapar Fail KRA Krita",
+    slug: "kra-viewer",
   },
   {
     category: "developer",

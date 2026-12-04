@@ -219,6 +219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "مشغّل ملفات الصوت",
+    slug: "audio-file-player",
+  },
+  {
+    category: "audio",
     name: "توحيد جهارة الصوت",
     slug: "audio-loudness-normalizer",
   },
@@ -1603,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdf5-viewer",
   },
   {
+    category: "image",
+    name: "عارض صور OpenEXR وHDR",
+    slug: "hdr-image-viewer",
+  },
+  {
     category: "developer",
     name: "محرّر سداسي عشري",
     slug: "hex-editor",
@@ -2106,6 +2116,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "محوّل الكورية إلى الحروف اللاتينية",
     slug: "korean-romanization",
+  },
+  {
+    category: "image",
+    name: "عارض ملفات KRA من Krita",
+    slug: "kra-viewer",
   },
   {
     category: "developer",

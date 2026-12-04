@@ -1,0 +1,17 @@
+{
+  "open": "EXR- oder HDR-Datei öffnen",
+  "replace": "Datei ersetzen",
+  "clear": "Datei schließen",
+  "reader": "OpenEXR- und HDR-Betrachter",
+  "privacy": "Deine Datei bleibt in deinem Browser.",
+  "focus": "Vollbild öffnen",
+  "exitFocus": "Vollbild verlassen",
+  "releaseFile": "Zum Öffnen loslassen",
+  "dropHint": "EXR- oder HDR-Bild hier ablegen",
+  "example": "Beispiel ausprobieren",
+  "loading": "HDR-Bild wird geöffnet …",
+  "invalid": "Das Bild konnte nicht gelesen werden. Wähle eine unterstützte OpenEXR- oder Radiance-HDR-Datei.",
+  "preview": "HDR-Bildvorschau",
+  "exposure": "Belichtung",
+  "reset": "Belichtung zurücksetzen"
+}

@@ -219,6 +219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Odtwarzacz plików audio",
+    slug: "audio-file-player",
+  },
+  {
+    category: "audio",
     name: "Normalizacja głośności audio",
     slug: "audio-loudness-normalizer",
   },
@@ -1603,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdf5-viewer",
   },
   {
+    category: "image",
+    name: "Przeglądarka OpenEXR i HDR",
+    slug: "hdr-image-viewer",
+  },
+  {
     category: "developer",
     name: "Edytor szesnastkowy",
     slug: "hex-editor",
@@ -2106,6 +2116,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "Konwerter koreańskiego na alfabet łaciński",
     slug: "korean-romanization",
+  },
+  {
+    category: "image",
+    name: "Przeglądarka plików KRA (Krita)",
+    slug: "kra-viewer",
   },
   {
     category: "developer",

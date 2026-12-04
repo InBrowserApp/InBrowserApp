@@ -219,6 +219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "音频文件播放器",
+    slug: "audio-file-player",
+  },
+  {
+    category: "audio",
     name: "音频响度标准化",
     slug: "audio-loudness-normalizer",
   },
@@ -1603,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdf5-viewer",
   },
   {
+    category: "image",
+    name: "OpenEXR 和 HDR 查看器",
+    slug: "hdr-image-viewer",
+  },
+  {
     category: "developer",
     name: "十六进制编辑器",
     slug: "hex-editor",
@@ -2106,6 +2116,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "韩文罗马字转换器",
     slug: "korean-romanization",
+  },
+  {
+    category: "image",
+    name: "Krita KRA 查看器",
+    slug: "kra-viewer",
   },
   {
     category: "developer",

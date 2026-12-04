@@ -170,6 +170,8 @@ export {
   Scissors,
   Shield,
   Signature,
+  SkipBack,
+  SkipForward,
   Sparkles,
   Spade,
   Split,

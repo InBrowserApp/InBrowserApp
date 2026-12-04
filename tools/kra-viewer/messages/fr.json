@@ -1,0 +1,19 @@
+{
+  "open": "Ouvrir un fichier KRA",
+  "replace": "Remplacer le fichier",
+  "clear": "Fermer le fichier",
+  "reader": "Visionneuse de fichiers KRA de Krita",
+  "privacy": "Votre fichier reste dans votre navigateur.",
+  "focus": "Passer en plein écran",
+  "exitFocus": "Quitter le plein écran",
+  "releaseFile": "Relâchez pour ouvrir le fichier",
+  "dropHint": "Déposez un fichier .kra de Krita ici",
+  "example": "Essayer un exemple",
+  "loading": "Ouverture du document Krita…",
+  "invalid": "Impossible de lire l’image enregistrée. Vérifiez que le fichier est un document Krita valide.",
+  "missing": "Ce document ne contient aucune image fusionnée. Rouvrez-le dans Krita et exportez-le au format PNG.",
+  "artwork": "Image fusionnée enregistrée",
+  "fit": "Ajuster à la fenêtre",
+  "actualSize": "Taille réelle",
+  "download": "Télécharger le PNG"
+}

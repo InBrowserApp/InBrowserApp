@@ -219,6 +219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "נגן קובצי שמע",
+    slug: "audio-file-player",
+  },
+  {
+    category: "audio",
     name: "נרמול עוצמת שמע",
     slug: "audio-loudness-normalizer",
   },
@@ -1603,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdf5-viewer",
   },
   {
+    category: "image",
+    name: "מציג תמונות OpenEXR ו־HDR",
+    slug: "hdr-image-viewer",
+  },
+  {
     category: "developer",
     name: "עורך הקסדצימלי",
     slug: "hex-editor",
@@ -2106,6 +2116,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "ממיר מקוריאנית לאותיות לטיניות",
     slug: "korean-romanization",
+  },
+  {
+    category: "image",
+    name: "מציג קובצי KRA של Krita",
+    slug: "kra-viewer",
   },
   {
     category: "developer",

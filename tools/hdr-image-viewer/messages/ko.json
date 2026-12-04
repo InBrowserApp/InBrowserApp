@@ -1,0 +1,17 @@
+{
+  "open": "EXR 또는 HDR 파일 열기",
+  "replace": "파일 변경",
+  "clear": "파일 닫기",
+  "reader": "OpenEXR 및 HDR 뷰어",
+  "privacy": "파일은 브라우저에 그대로 유지됩니다.",
+  "focus": "전체 화면 시작",
+  "exitFocus": "전체 화면 종료",
+  "releaseFile": "파일을 놓아 열기",
+  "dropHint": ".exr 또는 .hdr 이미지를 여기에 끌어 놓으세요",
+  "example": "예제 사용해 보기",
+  "loading": "HDR 이미지를 여는 중…",
+  "invalid": "이 이미지를 읽을 수 없습니다. 지원되는 OpenEXR 또는 Radiance HDR 파일을 선택하세요.",
+  "preview": "HDR 이미지 미리보기",
+  "exposure": "노출",
+  "reset": "노출 초기화"
+}

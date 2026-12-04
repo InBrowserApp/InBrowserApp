@@ -1,0 +1,13 @@
+{
+  "chooseFiles": "Choose audio files",
+  "dropFiles": "Or drop them here to play",
+  "privacy": "Audio files stay on your device.",
+  "previous": "Previous track",
+  "next": "Next track",
+  "queue": "Playback queue",
+  "addFiles": "Add files",
+  "clearQueue": "Clear queue",
+  "removeFile": "Remove {name} from the queue",
+  "preparing": "Preparing this file for playback…",
+  "playbackFailed": "This file could not be played. Try another audio file."
+}

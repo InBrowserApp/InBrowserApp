@@ -1,0 +1,4 @@
+{
+  "name": "Lettore di file audio",
+  "description": "Riproduci nel browser file locali MP3, WAV, FLAC, M4A, WMA, APE e altri formati. Trascina più file per creare una coda di riproduzione senza caricarli online."
+}

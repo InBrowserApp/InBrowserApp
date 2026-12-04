@@ -1,0 +1,4 @@
+{
+  "name": "Penampil OpenEXR & HDR",
+  "description": "Buka gambar OpenEXR (.exr) dan Radiance HDR (.hdr) secara online. Sesuaikan pencahayaan dalam stop untuk memeriksa area terang, bayangan, dan peta lingkungan. File diproses di browser Anda."
+}

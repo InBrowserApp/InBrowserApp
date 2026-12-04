@@ -63,6 +63,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/asciidoc-to-pdf-converter/page"),
   "asciidoc-viewer": () => import("@tool/asciidoc-viewer/page"),
   "ass-subtitle-preview": () => import("@tool/ass-subtitle-preview/page"),
+  "audio-file-player": () => import("@tool/audio-file-player/page"),
   "audio-loudness-normalizer": () =>
     import("@tool/audio-loudness-normalizer/page"),
   "audio-noise-reduction": () => import("@tool/audio-noise-reduction/page"),
@@ -403,6 +404,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "har-compare": () => import("@tool/har-compare/page"),
   "har-sanitizer": () => import("@tool/har-sanitizer/page"),
   "hdf5-viewer": () => import("@tool/hdf5-viewer/page"),
+  "hdr-image-viewer": () => import("@tool/hdr-image-viewer/page"),
   "hex-editor": () => import("@tool/hex-editor/page"),
   "hid-report-viewer": () => import("@tool/hid-report-viewer/page"),
   "highwayhash-hash-text-or-file": () =>
@@ -520,6 +522,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "knitting-crochet-chart-maker": () =>
     import("@tool/knitting-crochet-chart-maker/page"),
   "korean-romanization": () => import("@tool/korean-romanization/page"),
+  "kra-viewer": () => import("@tool/kra-viewer/page"),
   "ksuid-generator": () => import("@tool/ksuid-generator/page"),
   "kubernetes-yaml-validator": () =>
     import("@tool/kubernetes-yaml-validator/page"),

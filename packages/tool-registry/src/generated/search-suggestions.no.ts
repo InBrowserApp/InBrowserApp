@@ -219,6 +219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Lydspiller",
+    slug: "audio-file-player",
+  },
+  {
+    category: "audio",
     name: "Normaliser lydnivå (LUFS)",
     slug: "audio-loudness-normalizer",
   },
@@ -1603,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdf5-viewer",
   },
   {
+    category: "image",
+    name: "OpenEXR- og HDR-viser",
+    slug: "hdr-image-viewer",
+  },
+  {
     category: "developer",
     name: "Hex-editor",
     slug: "hex-editor",
@@ -2106,6 +2116,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "Konverter koreansk til latinske bokstaver",
     slug: "korean-romanization",
+  },
+  {
+    category: "image",
+    name: "Krita KRA-viser",
+    slug: "kra-viewer",
   },
   {
     category: "developer",

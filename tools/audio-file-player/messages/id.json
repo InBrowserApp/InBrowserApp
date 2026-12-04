@@ -1,0 +1,13 @@
+{
+  "chooseFiles": "Pilih file audio",
+  "dropFiles": "Atau seret dan lepas file di sini untuk memutarnya",
+  "privacy": "File audio tetap di perangkat Anda.",
+  "previous": "Trek sebelumnya",
+  "next": "Trek berikutnya",
+  "queue": "Antrean putar",
+  "addFiles": "Tambahkan file",
+  "clearQueue": "Kosongkan antrean",
+  "removeFile": "Hapus {name} dari antrean",
+  "preparing": "Menyiapkan file untuk diputar…",
+  "playbackFailed": "File ini tidak dapat diputar. Coba file audio lain."
+}

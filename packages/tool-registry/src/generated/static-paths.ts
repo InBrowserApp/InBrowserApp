@@ -3958,6 +3958,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "audio-file-player",
+    language: "ar",
+  },
+  {
+    slug: "audio-file-player",
+    language: "de",
+  },
+  {
+    slug: "audio-file-player",
+    language: "en",
+  },
+  {
+    slug: "audio-file-player",
+    language: "es",
+  },
+  {
+    slug: "audio-file-player",
+    language: "fr",
+  },
+  {
+    slug: "audio-file-player",
+    language: "he",
+  },
+  {
+    slug: "audio-file-player",
+    language: "hi",
+  },
+  {
+    slug: "audio-file-player",
+    language: "id",
+  },
+  {
+    slug: "audio-file-player",
+    language: "it",
+  },
+  {
+    slug: "audio-file-player",
+    language: "ja",
+  },
+  {
+    slug: "audio-file-player",
+    language: "ko",
+  },
+  {
+    slug: "audio-file-player",
+    language: "ms",
+  },
+  {
+    slug: "audio-file-player",
+    language: "nl",
+  },
+  {
+    slug: "audio-file-player",
+    language: "no",
+  },
+  {
+    slug: "audio-file-player",
+    language: "pl",
+  },
+  {
+    slug: "audio-file-player",
+    language: "pt",
+  },
+  {
+    slug: "audio-file-player",
+    language: "ru",
+  },
+  {
+    slug: "audio-file-player",
+    language: "sv",
+  },
+  {
+    slug: "audio-file-player",
+    language: "th",
+  },
+  {
+    slug: "audio-file-player",
+    language: "tr",
+  },
+  {
+    slug: "audio-file-player",
+    language: "vi",
+  },
+  {
+    slug: "audio-file-player",
+    language: "zh-CN",
+  },
+  {
+    slug: "audio-file-player",
+    language: "zh-TW",
+  },
+  {
     slug: "audio-loudness-normalizer",
     language: "ar",
   },
@@ -29442,6 +29534,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "hdr-image-viewer",
+    language: "ar",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "de",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "en",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "es",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "fr",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "he",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "hi",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "id",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "it",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "ja",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "ko",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "ms",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "nl",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "no",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "pl",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "pt",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "ru",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "sv",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "th",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "tr",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "vi",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "hex-editor",
     language: "ar",
   },
@@ -38731,6 +38915,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "korean-romanization",
+    language: "zh-TW",
+  },
+  {
+    slug: "kra-viewer",
+    language: "ar",
+  },
+  {
+    slug: "kra-viewer",
+    language: "de",
+  },
+  {
+    slug: "kra-viewer",
+    language: "en",
+  },
+  {
+    slug: "kra-viewer",
+    language: "es",
+  },
+  {
+    slug: "kra-viewer",
+    language: "fr",
+  },
+  {
+    slug: "kra-viewer",
+    language: "he",
+  },
+  {
+    slug: "kra-viewer",
+    language: "hi",
+  },
+  {
+    slug: "kra-viewer",
+    language: "id",
+  },
+  {
+    slug: "kra-viewer",
+    language: "it",
+  },
+  {
+    slug: "kra-viewer",
+    language: "ja",
+  },
+  {
+    slug: "kra-viewer",
+    language: "ko",
+  },
+  {
+    slug: "kra-viewer",
+    language: "ms",
+  },
+  {
+    slug: "kra-viewer",
+    language: "nl",
+  },
+  {
+    slug: "kra-viewer",
+    language: "no",
+  },
+  {
+    slug: "kra-viewer",
+    language: "pl",
+  },
+  {
+    slug: "kra-viewer",
+    language: "pt",
+  },
+  {
+    slug: "kra-viewer",
+    language: "ru",
+  },
+  {
+    slug: "kra-viewer",
+    language: "sv",
+  },
+  {
+    slug: "kra-viewer",
+    language: "th",
+  },
+  {
+    slug: "kra-viewer",
+    language: "tr",
+  },
+  {
+    slug: "kra-viewer",
+    language: "vi",
+  },
+  {
+    slug: "kra-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "kra-viewer",
     language: "zh-TW",
   },
   {

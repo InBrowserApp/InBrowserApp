@@ -1,0 +1,19 @@
+{
+  "open": "KRA-bestand openen",
+  "replace": "Bestand vervangen",
+  "clear": "Bestand sluiten",
+  "reader": "Krita KRA-viewer",
+  "privacy": "Je bestand blijft in je browser.",
+  "focus": "Volledig scherm openen",
+  "exitFocus": "Volledig scherm verlaten",
+  "releaseFile": "Laat los om het bestand te openen",
+  "dropHint": "Sleep hier een .kra-bestand van Krita naartoe",
+  "example": "Voorbeeld proberen",
+  "loading": "Krita-document openen…",
+  "invalid": "Kan de opgeslagen afbeelding niet lezen. Controleer of het bestand een geldig Krita-document is.",
+  "missing": "Dit document bevat geen afbeelding met samengevoegde lagen. Open het opnieuw in Krita en exporteer een PNG.",
+  "artwork": "Opgeslagen afbeelding",
+  "fit": "Passend in beeld",
+  "actualSize": "Ware grootte",
+  "download": "PNG downloaden"
+}

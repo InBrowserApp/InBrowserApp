@@ -1,0 +1,4 @@
+{
+  "name": "Visor KRA de Krita",
+  "description": "Abre archivos .kra de Krita en línea. Previsualiza la ilustración guardada, comprueba sus dimensiones y transparencias y descarga el PNG original con las capas combinadas. Los archivos se quedan en tu navegador."
+}

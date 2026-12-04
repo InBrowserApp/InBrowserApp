@@ -1,0 +1,13 @@
+{
+  "chooseFiles": "Velg lydfiler",
+  "dropFiles": "Eller slipp dem her for å spille dem av",
+  "privacy": "Lydfilene blir på enheten din.",
+  "previous": "Forrige spor",
+  "next": "Neste spor",
+  "queue": "Avspillingskø",
+  "addFiles": "Legg til filer",
+  "clearQueue": "Tøm køen",
+  "removeFile": "Fjern {name} fra køen",
+  "preparing": "Gjør filen klar til avspilling …",
+  "playbackFailed": "Kunne ikke spille av filen. Prøv en annen lydfil."
+}

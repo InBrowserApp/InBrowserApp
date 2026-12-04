@@ -1,0 +1,4 @@
+{
+  "name": "OpenEXR 與 HDR 檢視器",
+  "description": "在線上開啟 OpenEXR（.exr）與 Radiance HDR（.hdr）影像。以曝光級數調整曝光度，檢查亮部、陰影與環境貼圖。檔案只在瀏覽器內處理。"
+}

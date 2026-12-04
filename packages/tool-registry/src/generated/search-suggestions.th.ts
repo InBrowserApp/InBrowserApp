@@ -219,6 +219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "โปรแกรมเล่นไฟล์เสียง",
+    slug: "audio-file-player",
+  },
+  {
+    category: "audio",
     name: "ปรับความดังเสียงตามค่า LUFS",
     slug: "audio-loudness-normalizer",
   },
@@ -1603,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdf5-viewer",
   },
   {
+    category: "image",
+    name: "โปรแกรมดู OpenEXR และ HDR",
+    slug: "hdr-image-viewer",
+  },
+  {
     category: "developer",
     name: "เครื่องมือแก้ไขไฟล์เลขฐานสิบหก",
     slug: "hex-editor",
@@ -2106,6 +2116,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "ตัวแปลงภาษาเกาหลีเป็นอักษรโรมัน",
     slug: "korean-romanization",
+  },
+  {
+    category: "image",
+    name: "โปรแกรมดู Krita KRA",
+    slug: "kra-viewer",
   },
   {
     category: "developer",

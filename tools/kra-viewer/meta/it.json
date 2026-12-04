@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore KRA di Krita",
+  "description": "Apri online i file .kra di Krita. Visualizza l’immagine salvata, controlla dimensioni e trasparenza e scarica il PNG composito originale. I file restano nel browser."
+}

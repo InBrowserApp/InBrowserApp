@@ -219,6 +219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Pemutar File Audio",
+    slug: "audio-file-player",
+  },
+  {
+    category: "audio",
     name: "Normalisasi Kenyaringan Audio",
     slug: "audio-loudness-normalizer",
   },
@@ -1603,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdf5-viewer",
   },
   {
+    category: "image",
+    name: "Penampil OpenEXR & HDR",
+    slug: "hdr-image-viewer",
+  },
+  {
     category: "developer",
     name: "Editor Heksadesimal",
     slug: "hex-editor",
@@ -2106,6 +2116,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "Konverter Romanisasi Bahasa Korea",
     slug: "korean-romanization",
+  },
+  {
+    category: "image",
+    name: "Penampil Krita KRA",
+    slug: "kra-viewer",
   },
   {
     category: "developer",

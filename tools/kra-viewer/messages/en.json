@@ -1,0 +1,19 @@
+{
+  "open": "Open KRA file",
+  "replace": "Replace file",
+  "clear": "Close file",
+  "reader": "Krita KRA viewer",
+  "privacy": "Your file stays in your browser.",
+  "focus": "Enter full screen",
+  "exitFocus": "Exit full screen",
+  "releaseFile": "Release to open the file",
+  "dropHint": "Drop a Krita .kra file here",
+  "example": "Try an example",
+  "loading": "Opening Krita document…",
+  "invalid": "Could not read the saved image. Check that the file is a valid Krita document.",
+  "missing": "This document has no saved composite. Reopen it in Krita and export a PNG.",
+  "artwork": "Saved composite",
+  "fit": "Fit to view",
+  "actualSize": "Actual size",
+  "download": "Download PNG"
+}

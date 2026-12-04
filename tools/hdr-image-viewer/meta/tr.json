@@ -1,0 +1,4 @@
+{
+  "name": "OpenEXR ve HDR Görüntüleyici",
+  "description": "OpenEXR (.exr) ve Radiance HDR (.hdr) görsellerini çevrimiçi açın. Parlak alanları, gölgeleri ve ortam haritalarını incelemek için pozlamayı stop cinsinden ayarlayın. Dosyalarınız tarayıcınızda kalır."
+}

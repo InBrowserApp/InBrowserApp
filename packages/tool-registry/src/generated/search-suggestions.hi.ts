@@ -219,6 +219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "ऑडियो फ़ाइल प्लेयर",
+    slug: "audio-file-player",
+  },
+  {
+    category: "audio",
     name: "ऑडियो लाउडनेस नॉर्मलाइज़र",
     slug: "audio-loudness-normalizer",
   },
@@ -1603,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdf5-viewer",
   },
   {
+    category: "image",
+    name: "OpenEXR और HDR व्यूअर",
+    slug: "hdr-image-viewer",
+  },
+  {
     category: "developer",
     name: "हेक्स एडिटर",
     slug: "hex-editor",
@@ -2106,6 +2116,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "कोरियाई रोमन लिप्यंतरण",
     slug: "korean-romanization",
+  },
+  {
+    category: "image",
+    name: "Krita KRA व्यूअर",
+    slug: "kra-viewer",
   },
   {
     category: "developer",

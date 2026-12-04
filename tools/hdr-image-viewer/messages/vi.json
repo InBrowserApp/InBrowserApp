@@ -1,0 +1,17 @@
+{
+  "open": "Mở tệp EXR hoặc HDR",
+  "replace": "Đổi tệp",
+  "clear": "Đóng tệp",
+  "reader": "Trình xem OpenEXR và HDR",
+  "privacy": "Tệp của bạn được giữ trong trình duyệt.",
+  "focus": "Bật toàn màn hình",
+  "exitFocus": "Thoát toàn màn hình",
+  "releaseFile": "Thả tệp để mở",
+  "dropHint": "Thả ảnh .exr hoặc .hdr vào đây",
+  "example": "Thử ví dụ",
+  "loading": "Đang mở ảnh HDR…",
+  "invalid": "Không thể đọc ảnh này. Hãy chọn tệp OpenEXR hoặc Radiance HDR được hỗ trợ.",
+  "preview": "Xem trước ảnh HDR",
+  "exposure": "Độ phơi sáng",
+  "reset": "Đặt lại độ phơi sáng"
+}

@@ -1,0 +1,13 @@
+{
+  "chooseFiles": "Pilih fail audio",
+  "dropFiles": "Atau seret fail ke sini untuk dimainkan",
+  "privacy": "Fail audio kekal pada peranti anda.",
+  "previous": "Runut sebelumnya",
+  "next": "Runut seterusnya",
+  "queue": "Baris gilir main balik",
+  "addFiles": "Tambah fail",
+  "clearQueue": "Kosongkan baris gilir",
+  "removeFile": "Alih keluar {name} daripada baris gilir",
+  "preparing": "Menyediakan fail untuk main balik…",
+  "playbackFailed": "Fail ini tidak dapat dimainkan. Cuba fail audio lain."
+}

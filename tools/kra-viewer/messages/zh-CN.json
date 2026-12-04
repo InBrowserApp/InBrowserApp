@@ -1,0 +1,19 @@
+{
+  "open": "打开 KRA 文件",
+  "replace": "替换文件",
+  "clear": "关闭文件",
+  "reader": "Krita KRA 查看器",
+  "privacy": "文件保留在当前浏览器中。",
+  "focus": "进入全屏",
+  "exitFocus": "退出全屏",
+  "releaseFile": "松开以打开文件",
+  "dropHint": "将 Krita .kra 文件拖到此处",
+  "example": "试用示例",
+  "loading": "正在打开 Krita 文档…",
+  "invalid": "无法读取保存的图像，请检查文件是否为有效的 Krita 文档。",
+  "missing": "此文档没有保存合成图，请在 Krita 中重新打开并导出 PNG。",
+  "artwork": "已保存的合成图",
+  "fit": "适应画面",
+  "actualSize": "实际大小",
+  "download": "下载 PNG"
+}

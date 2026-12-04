@@ -1,0 +1,13 @@
+{
+  "chooseFiles": "Scegli file audio",
+  "dropFiles": "Oppure trascinali qui per ascoltarli",
+  "privacy": "I file audio restano sul tuo dispositivo.",
+  "previous": "Traccia precedente",
+  "next": "Traccia successiva",
+  "queue": "Coda di riproduzione",
+  "addFiles": "Aggiungi file",
+  "clearQueue": "Svuota coda",
+  "removeFile": "Rimuovi {name} dalla coda",
+  "preparing": "Preparazione del file per la riproduzione…",
+  "playbackFailed": "Impossibile riprodurre questo file. Prova con un altro file audio."
+}

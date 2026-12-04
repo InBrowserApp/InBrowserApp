@@ -1,0 +1,13 @@
+{
+  "chooseFiles": "Wybierz pliki audio",
+  "dropFiles": "Lub upuść je tutaj, aby odtworzyć",
+  "privacy": "Pliki audio pozostają na Twoim urządzeniu.",
+  "previous": "Poprzednia ścieżka",
+  "next": "Następna ścieżka",
+  "queue": "Kolejka odtwarzania",
+  "addFiles": "Dodaj pliki",
+  "clearQueue": "Wyczyść kolejkę",
+  "removeFile": "Usuń plik {name} z kolejki",
+  "preparing": "Przygotowywanie pliku do odtworzenia…",
+  "playbackFailed": "Nie udało się odtworzyć pliku. Spróbuj otworzyć inny plik audio."
+}

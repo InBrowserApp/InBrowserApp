@@ -219,6 +219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Ses Dosyası Çalar",
+    slug: "audio-file-player",
+  },
+  {
+    category: "audio",
     name: "Ses Yüksekliğini Normalleştirme",
     slug: "audio-loudness-normalizer",
   },
@@ -1603,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdf5-viewer",
   },
   {
+    category: "image",
+    name: "OpenEXR ve HDR Görüntüleyici",
+    slug: "hdr-image-viewer",
+  },
+  {
     category: "developer",
     name: "Onaltılık Düzenleyici",
     slug: "hex-editor",
@@ -2106,6 +2116,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "Koreceyi Latin Harflerine Dönüştürme",
     slug: "korean-romanization",
+  },
+  {
+    category: "image",
+    name: "Krita KRA Görüntüleyici",
+    slug: "kra-viewer",
   },
   {
     category: "developer",

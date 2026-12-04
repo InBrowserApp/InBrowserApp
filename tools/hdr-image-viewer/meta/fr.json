@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse OpenEXR et HDR",
+  "description": "Ouvrez les images OpenEXR (.exr) et Radiance HDR (.hdr) en ligne. Réglez l’exposition en indices de lumination pour examiner les hautes lumières, les ombres et les cartes d’environnement. Vos fichiers restent dans votre navigateur."
+}

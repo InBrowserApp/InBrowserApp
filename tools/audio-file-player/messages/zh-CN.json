@@ -1,0 +1,13 @@
+{
+  "chooseFiles": "选择音频文件",
+  "dropFiles": "或将文件拖放到此处播放",
+  "privacy": "音频文件保留在你的设备上。",
+  "previous": "上一曲",
+  "next": "下一曲",
+  "queue": "待播清单",
+  "addFiles": "添加文件",
+  "clearQueue": "清空待播清单",
+  "removeFile": "从待播清单中移除 {name}",
+  "preparing": "正在为播放准备此文件…",
+  "playbackFailed": "无法播放此文件。请尝试其他音频文件。"
+}

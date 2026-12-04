@@ -219,6 +219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Trình phát tệp âm thanh",
+    slug: "audio-file-player",
+  },
+  {
+    category: "audio",
     name: "Chuẩn hóa âm lượng (LUFS)",
     slug: "audio-loudness-normalizer",
   },
@@ -1603,6 +1608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdf5-viewer",
   },
   {
+    category: "image",
+    name: "Trình xem OpenEXR và HDR",
+    slug: "hdr-image-viewer",
+  },
+  {
     category: "developer",
     name: "Trình chỉnh sửa hex",
     slug: "hex-editor",
@@ -2106,6 +2116,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "text",
     name: "Chuyển tiếng Hàn sang chữ Latinh",
     slug: "korean-romanization",
+  },
+  {
+    category: "image",
+    name: "Trình xem Krita KRA",
+    slug: "kra-viewer",
   },
   {
     category: "developer",

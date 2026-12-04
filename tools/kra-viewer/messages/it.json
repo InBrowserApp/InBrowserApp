@@ -1,0 +1,19 @@
+{
+  "open": "Apri file KRA",
+  "replace": "Cambia file",
+  "clear": "Chiudi file",
+  "reader": "Visualizzatore KRA di Krita",
+  "privacy": "Il file resta nel browser.",
+  "focus": "Passa a schermo intero",
+  "exitFocus": "Esci da schermo intero",
+  "releaseFile": "Rilascia il file per aprirlo",
+  "dropHint": "Trascina qui un file .kra di Krita",
+  "example": "Prova un esempio",
+  "loading": "Apertura del documento Krita…",
+  "invalid": "Impossibile leggere l’immagine salvata. Verifica che il file sia un documento Krita valido.",
+  "missing": "Questo documento non contiene un’immagine composita salvata. Riaprilo in Krita ed esportalo in PNG.",
+  "artwork": "Immagine composita salvata",
+  "fit": "Adatta alla vista",
+  "actualSize": "Dimensioni reali",
+  "download": "Scarica PNG"
+}

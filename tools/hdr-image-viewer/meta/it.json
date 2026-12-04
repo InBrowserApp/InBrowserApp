@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore OpenEXR e HDR",
+  "description": "Apri online immagini OpenEXR (.exr) e Radiance HDR (.hdr). Regola l’esposizione in stop per esaminare alte luci, ombre e mappe ambientali. I file restano nel browser."
+}

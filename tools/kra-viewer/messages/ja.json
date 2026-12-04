@@ -1,0 +1,19 @@
+{
+  "open": "KRA ファイルを開く",
+  "replace": "ファイルを変更",
+  "clear": "ファイルを閉じる",
+  "reader": "Krita KRA ビューアー",
+  "privacy": "ファイルはブラウザ内で処理されます。",
+  "focus": "全画面表示",
+  "exitFocus": "全画面表示を終了",
+  "releaseFile": "ドロップしてファイルを開く",
+  "dropHint": "Krita の .kra ファイルをここにドロップ",
+  "example": "サンプルを試す",
+  "loading": "Krita ドキュメントを開いています…",
+  "invalid": "保存された画像を読み込めませんでした。有効な Krita ドキュメントか確認してください。",
+  "missing": "このドキュメントには結合画像が保存されていません。Krita で開き直して PNG を書き出してください。",
+  "artwork": "保存済みの結合画像",
+  "fit": "画面に合わせる",
+  "actualSize": "実際のサイズ",
+  "download": "PNG をダウンロード"
+}
