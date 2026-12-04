@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "CUEとBINファイルを選択",
+  "dropFiles": "またはここにドロップ",
+  "openAnother": "別のディスクを開く",
+  "addFiles": "ファイルを追加",
+  "privacy": "ファイルはお使いのデバイス内に保存されたままです。",
+  "tracks": "トラック",
+  "untitledTrack": "トラック{number}",
+  "missingCue": "このディスクのCUEシートを追加してください。",
+  "missingFiles": "再生するには次のファイルを追加してください: {files}",
+  "oneDisc": "CUEシートは一度に1つ選択してください。",
+  "noAudio": "このCUEシートには音声トラックがありません。",
+  "unsupportedAudio": "音声トラックが生のBINファイルを参照するCUEシートを使用してください。",
+  "invalidImage": "ディスクイメージを読み取れませんでした。CUEシートと対応するBINファイルを確認してください。",
+  "playbackError": "再生を開始できませんでした。トラックを選択してもう一度お試しください。",
+  "unsupportedFile": "一覧にある形式のファイルを選択してください。"
+}

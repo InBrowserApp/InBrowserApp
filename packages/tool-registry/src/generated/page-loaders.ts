@@ -102,6 +102,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "bilingual-subtitle-merger": () =>
     import("@tool/bilingual-subtitle-merger/page"),
   "bill-splitter": () => import("@tool/bill-splitter/page"),
+  "bin-cue-player": () => import("@tool/bin-cue-player/page"),
   "bin-cue-to-iso-converter": () =>
     import("@tool/bin-cue-to-iso-converter/page"),
   "bin-cue-viewer": () => import("@tool/bin-cue-viewer/page"),
@@ -396,6 +397,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gs1-barcode-parser": () => import("@tool/gs1-barcode-parser/page"),
   "gtfs-viewer": () => import("@tool/gtfs-viewer/page"),
   "guitar-chord-finder": () => import("@tool/guitar-chord-finder/page"),
+  "guitar-pro-viewer": () => import("@tool/guitar-pro-viewer/page"),
   "guitar-tab-editor": () => import("@tool/guitar-tab-editor/page"),
   "har-analyzer": () => import("@tool/har-analyzer/page"),
   "har-compare": () => import("@tool/har-compare/page"),

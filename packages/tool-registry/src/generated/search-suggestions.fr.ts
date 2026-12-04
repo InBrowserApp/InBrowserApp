@@ -388,6 +388,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bill-splitter",
   },
   {
+    category: "audio",
+    name: "Lecteur de CD audio BIN/CUE",
+    slug: "bin-cue-player",
+  },
+  {
     category: "developer",
     name: "Convertisseur BIN/CUE en ISO",
     slug: "bin-cue-to-iso-converter",
@@ -1566,6 +1571,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Dictionnaire d’accords de guitare",
     slug: "guitar-chord-finder",
+  },
+  {
+    category: "music",
+    name: "Visionneuse de partitions Guitar Pro",
+    slug: "guitar-pro-viewer",
   },
   {
     category: "music",

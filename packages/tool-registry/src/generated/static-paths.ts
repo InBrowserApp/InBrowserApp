@@ -7086,6 +7086,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bin-cue-player",
+    language: "ar",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "de",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "en",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "es",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "fr",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "he",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "hi",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "id",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "it",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "ja",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "ko",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "ms",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "nl",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "no",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "pl",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "pt",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "ru",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "sv",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "th",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "tr",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "vi",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "zh-CN",
+  },
+  {
+    slug: "bin-cue-player",
+    language: "zh-TW",
+  },
+  {
     slug: "bin-cue-to-iso-converter",
     language: "ar",
   },
@@ -28795,6 +28887,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "guitar-chord-finder",
+    language: "zh-TW",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "ar",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "de",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "en",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "es",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "fr",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "he",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "hi",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "id",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "it",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "ja",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "ko",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "ms",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "nl",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "no",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "pl",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "pt",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "ru",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "sv",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "th",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "tr",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "vi",
+  },
+  {
+    slug: "guitar-pro-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "guitar-pro-viewer",
     language: "zh-TW",
   },
   {

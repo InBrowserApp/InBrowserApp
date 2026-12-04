@@ -388,6 +388,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bill-splitter",
   },
   {
+    category: "audio",
+    name: "โปรแกรมเล่น CD จากไฟล์ BIN/CUE",
+    slug: "bin-cue-player",
+  },
+  {
     category: "developer",
     name: "เครื่องมือแปลง BIN/CUE เป็น ISO",
     slug: "bin-cue-to-iso-converter",
@@ -1566,6 +1571,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "ค้นหาคอร์ดกีตาร์",
     slug: "guitar-chord-finder",
+  },
+  {
+    category: "music",
+    name: "โปรแกรมดู Guitar Pro",
+    slug: "guitar-pro-viewer",
   },
   {
     category: "music",

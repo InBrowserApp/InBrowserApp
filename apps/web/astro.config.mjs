@@ -1,5 +1,6 @@
 // @ts-check
 
+import { alphaTab } from "@coderline/alphatab-vite"
 import tailwindcss from "@tailwindcss/vite"
 import { defineConfig } from "astro/config"
 import mdx from "@astrojs/mdx"
@@ -94,7 +95,12 @@ export default defineConfig({
       format: "es",
       plugins: () => [gzipAssets()],
     },
-    plugins: [tailwindcss(), gzipAssets(), isolatedConverter()],
+    plugins: [
+      tailwindcss(),
+      gzipAssets(),
+      isolatedConverter(),
+      ...alphaTab({ assetOutputDir: false }),
+    ],
   },
   integrations: [
     mdx(),

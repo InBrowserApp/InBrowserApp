@@ -1,0 +1,21 @@
+{
+  "open": "開啟 Guitar Pro 檔案",
+  "replace": "更換檔案",
+  "clear": "清除檔案",
+  "reader": "Guitar Pro 檢視器",
+  "privacy": "檔案只會保留在瀏覽器中。",
+  "focus": "進入全螢幕",
+  "exitFocus": "結束全螢幕",
+  "releaseFile": "放開即可開啟檔案",
+  "dropHint": "將 Guitar Pro 檔案拖放到這裡",
+  "example": "試用範例",
+  "loading": "正在開啟樂譜…",
+  "invalidScore": "無法讀取此 Guitar Pro 檔案。",
+  "preview": "六線譜預覽",
+  "track": "音軌",
+  "play": "播放",
+  "pause": "暫停",
+  "stop": "停止",
+  "loadingAudio": "正在準備播放…",
+  "audioError": "無法播放。您仍可閱讀樂譜。"
+}

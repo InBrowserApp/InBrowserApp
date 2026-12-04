@@ -1,0 +1,21 @@
+{
+  "open": "Ouvrir un fichier Guitar Pro",
+  "replace": "Remplacer le fichier",
+  "clear": "Fermer le fichier",
+  "reader": "Visionneuse de partitions Guitar Pro",
+  "privacy": "Votre fichier reste dans votre navigateur.",
+  "focus": "Passer en plein écran",
+  "exitFocus": "Quitter le plein écran",
+  "releaseFile": "Relâchez pour ouvrir le fichier",
+  "dropHint": "Déposez un fichier Guitar Pro ici",
+  "example": "Essayer un exemple",
+  "loading": "Ouverture de la partition…",
+  "invalidScore": "Impossible de lire ce fichier Guitar Pro.",
+  "preview": "Aperçu de la tablature",
+  "track": "Piste",
+  "play": "Lire",
+  "pause": "Mettre en pause",
+  "stop": "Arrêter",
+  "loadingAudio": "Préparation de la lecture…",
+  "audioError": "La lecture audio est indisponible. Vous pouvez toujours consulter la partition."
+}

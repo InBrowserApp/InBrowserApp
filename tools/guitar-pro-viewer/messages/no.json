@@ -1,0 +1,21 @@
+{
+  "open": "Åpne Guitar Pro-fil",
+  "replace": "Bytt fil",
+  "clear": "Lukk fil",
+  "reader": "Guitar Pro-viser",
+  "privacy": "Filen blir i nettleseren.",
+  "focus": "Vis i fullskjerm",
+  "exitFocus": "Avslutt fullskjerm",
+  "releaseFile": "Slipp for å åpne filen",
+  "dropHint": "Slipp en Guitar Pro-fil her",
+  "example": "Prøv et eksempel",
+  "loading": "Åpner partituret…",
+  "invalidScore": "Kunne ikke lese denne Guitar Pro-filen.",
+  "preview": "Forhåndsvisning av tabulatur",
+  "track": "Spor",
+  "play": "Spill av",
+  "pause": "Sett på pause",
+  "stop": "Stopp",
+  "loadingAudio": "Klargjør avspilling…",
+  "audioError": "Avspilling er utilgjengelig. Du kan fortsatt lese partituret."
+}

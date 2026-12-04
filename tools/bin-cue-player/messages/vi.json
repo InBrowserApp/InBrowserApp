@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "Chọn tệp CUE và BIN",
+  "dropFiles": "Hoặc thả tệp vào đây",
+  "openAnother": "Mở đĩa khác",
+  "addFiles": "Thêm tệp",
+  "privacy": "Tệp luôn ở trên thiết bị của bạn.",
+  "tracks": "Danh sách bản nhạc",
+  "untitledTrack": "Bản nhạc {number}",
+  "missingCue": "Thêm tệp CUE của đĩa này.",
+  "missingFiles": "Thêm {files} để bắt đầu nghe.",
+  "oneDisc": "Mỗi lần chỉ chọn một tệp CUE.",
+  "noAudio": "Tệp CUE này không có rãnh âm thanh.",
+  "unsupportedAudio": "Hãy dùng tệp CUE có các rãnh âm thanh trỏ đến tệp BIN thô.",
+  "invalidImage": "Không thể đọc ảnh đĩa này. Hãy kiểm tra tệp CUE và các tệp BIN tương ứng.",
+  "playbackError": "Không thể phát âm thanh. Hãy chọn một bản nhạc rồi thử lại.",
+  "unsupportedFile": "Hãy chọn tệp thuộc một trong các định dạng được liệt kê."
+}

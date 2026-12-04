@@ -1,0 +1,4 @@
+{
+  "name": "Lecteur de CD audio BIN/CUE",
+  "description": "Écoutez les pistes audio d’une image de CD BIN/CUE dans votre navigateur. Ouvrez le fichier CUE et les BIN associés pour choisir une piste et accéder au passage voulu sans envoyer aucun fichier."
+}

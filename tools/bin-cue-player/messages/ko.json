@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "CUE 및 BIN 파일 선택",
+  "dropFiles": "또는 여기에 파일 놓기",
+  "openAnother": "다른 디스크 열기",
+  "addFiles": "파일 추가",
+  "privacy": "파일은 기기에 그대로 보관됩니다.",
+  "tracks": "트랙",
+  "untitledTrack": "트랙 {number}",
+  "missingCue": "이 디스크의 CUE 시트를 추가하세요.",
+  "missingFiles": "재생을 시작하려면 다음 파일을 추가하세요: {files}",
+  "oneDisc": "한 번에 CUE 시트 하나만 선택하세요.",
+  "noAudio": "이 CUE 시트에는 오디오 트랙이 없습니다.",
+  "unsupportedAudio": "오디오 트랙이 원시 BIN 파일을 참조하는 CUE 시트를 사용하세요.",
+  "invalidImage": "디스크 이미지를 읽을 수 없습니다. CUE 시트와 해당 BIN 파일을 확인하세요.",
+  "playbackError": "재생을 시작할 수 없습니다. 트랙을 선택하고 다시 시도하세요.",
+  "unsupportedFile": "목록에 있는 형식의 파일을 선택하세요."
+}

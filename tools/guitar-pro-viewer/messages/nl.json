@@ -1,0 +1,21 @@
+{
+  "open": "Guitar Pro-bestand openen",
+  "replace": "Bestand vervangen",
+  "clear": "Bestand verwijderen",
+  "reader": "Guitar Pro-viewer",
+  "privacy": "Je bestand blijft in je browser.",
+  "focus": "Volledig scherm openen",
+  "exitFocus": "Volledig scherm verlaten",
+  "releaseFile": "Laat los om het bestand te openen",
+  "dropHint": "Sleep hier een Guitar Pro-bestand naartoe",
+  "example": "Voorbeeld proberen",
+  "loading": "Partituur openen…",
+  "invalidScore": "Kan dit Guitar Pro-bestand niet lezen.",
+  "preview": "Tabulatuurvoorbeeld",
+  "track": "Spoor",
+  "play": "Afspelen",
+  "pause": "Pauzeren",
+  "stop": "Stoppen",
+  "loadingAudio": "Afspelen voorbereiden…",
+  "audioError": "Afspelen is niet beschikbaar. Je kunt de partituur wel lezen."
+}

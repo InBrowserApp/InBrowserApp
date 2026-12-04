@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "选择 CUE 和 BIN 文件",
+  "dropFiles": "或将文件拖放到此处",
+  "openAnother": "打开另一张光盘",
+  "addFiles": "添加文件",
+  "privacy": "文件保留在你的设备上。",
+  "tracks": "曲目",
+  "untitledTrack": "曲目 {number}",
+  "missingCue": "请添加此光盘的 CUE 文件。",
+  "missingFiles": "添加以下文件即可开始播放：{files}",
+  "oneDisc": "一次请选择一个 CUE 文件。",
+  "noAudio": "此 CUE 文件不包含音频曲目。",
+  "unsupportedAudio": "请使用音频曲目引用原始 BIN 文件的 CUE 文件。",
+  "invalidImage": "无法读取此光盘镜像。请检查 CUE 文件及其对应的 BIN 文件。",
+  "playbackError": "无法开始播放。请选择一个曲目后重试。",
+  "unsupportedFile": "请选择所列格式的文件。"
+}

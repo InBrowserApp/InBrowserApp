@@ -388,6 +388,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bill-splitter",
   },
   {
+    category: "audio",
+    name: "Trình phát CD BIN/CUE",
+    slug: "bin-cue-player",
+  },
+  {
     category: "developer",
     name: "Trình chuyển BIN/CUE sang ISO",
     slug: "bin-cue-to-iso-converter",
@@ -1566,6 +1571,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Tra cứu hợp âm guitar",
     slug: "guitar-chord-finder",
+  },
+  {
+    category: "music",
+    name: "Trình xem Guitar Pro",
+    slug: "guitar-pro-viewer",
   },
   {
     category: "music",

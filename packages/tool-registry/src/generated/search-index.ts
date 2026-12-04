@@ -9996,6 +9996,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "bin-cue-player",
+    category: "audio",
+    icon: "disc",
+    tags: [
+      "bin",
+      "cue",
+      "cue sheet",
+      "audio CD",
+      "CDDA",
+      "disc image",
+      "music player",
+      "mixed mode",
+    ],
+    locales: {
+      ar: {
+        name: "مشغّل أقراص CD بصيغة BIN/CUE",
+        description:
+          "شغّل المسارات الصوتية من صور أقراص CD بصيغة BIN/CUE في متصفحك. افتح ملف CUE وملفات BIN المطابقة للاستماع والتنقّل داخل المسارات دون رفع الملفات.",
+      },
+      de: {
+        name: "CD-Player für BIN/CUE",
+        description:
+          "Spiele Audiotitel aus BIN/CUE-CD-Abbildern direkt im Browser ab. Öffne die CUE-Datei mit den passenden BIN-Dateien, um Musik zu hören und zu bestimmten Stellen zu springen. Deine Dateien bleiben auf deinem Gerät.",
+      },
+      en: {
+        name: "BIN/CUE CD Player",
+        description:
+          "Play audio tracks from BIN/CUE CD images in your browser. Open the CUE sheet and matching BIN files to listen and seek without uploading.",
+      },
+      es: {
+        name: "Reproductor de CD BIN/CUE",
+        description:
+          "Reproduce pistas de audio de imágenes de CD BIN/CUE en tu navegador. Abre el archivo CUE y los BIN asociados para escuchar y saltar a cualquier punto de una pista sin subir archivos.",
+      },
+      fr: {
+        name: "Lecteur de CD audio BIN/CUE",
+        description:
+          "Écoutez les pistes audio d’une image de CD BIN/CUE dans votre navigateur. Ouvrez le fichier CUE et les BIN associés pour choisir une piste et accéder au passage voulu sans envoyer aucun fichier.",
+      },
+      he: {
+        name: "נגן תקליטורים BIN/CUE",
+        description:
+          "נגנו רצועות שמע מדימויי תקליטור מסוג BIN/CUE בדפדפן. פתחו את קובץ ה־CUE ואת קובצי ה־BIN התואמים כדי להאזין ולדלג לנקודה הרצויה ברצועה בלי להעלות קבצים.",
+      },
+      hi: {
+        name: "BIN/CUE सीडी प्लेयर",
+        description:
+          "BIN/CUE सीडी इमेज के ऑडियो ट्रैक अपने ब्राउज़र में चलाएँ। CUE शीट और उससे जुड़ी BIN फ़ाइलें खोलें, फिर बिना अपलोड किए सुनें और ट्रैक में आगे-पीछे जाएँ।",
+      },
+      id: {
+        name: "Pemutar CD BIN/CUE",
+        description:
+          "Putar trek audio dari citra CD BIN/CUE langsung di browser. Buka berkas CUE dan BIN yang sesuai untuk mendengarkan dan melompat ke bagian tertentu tanpa mengunggah berkas.",
+      },
+      it: {
+        name: "Lettore di CD audio BIN/CUE",
+        description:
+          "Riproduci le tracce audio delle immagini di CD BIN/CUE nel browser. Apri il file CUE e i BIN associati per ascoltare le tracce e spostarti al loro interno senza caricare file online.",
+      },
+      ja: {
+        name: "BIN/CUE CDプレーヤー",
+        description:
+          "BIN/CUE形式のCDイメージに収録された音声トラックをブラウザーで再生します。CUEシートと対応するBINファイルを開いて、アップロードせずに再生やシークができます。",
+      },
+      ko: {
+        name: "BIN/CUE CD 플레이어",
+        description:
+          "브라우저에서 BIN/CUE CD 이미지의 오디오 트랙을 재생하세요. CUE 시트와 해당 BIN 파일을 열어 업로드 없이 듣고 원하는 위치로 이동할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemain CD BIN/CUE",
+        description:
+          "Mainkan runut audio daripada imej CD BIN/CUE dalam pelayar. Buka fail CUE dan BIN yang sepadan untuk mendengar dan melompat ke bahagian pilihan tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "BIN/CUE-cd-speler",
+        description:
+          "Speel audiotracks uit BIN/CUE-cd-schijfkopieën af in je browser. Open het CUE-bestand en de bijbehorende BIN-bestanden om te luisteren en door tracks te spoelen. Je bestanden blijven op je apparaat.",
+      },
+      no: {
+        name: "CD-spiller for BIN/CUE",
+        description:
+          "Spill av lydspor fra BIN/CUE-avbildninger av CD-er i nettleseren. Åpne CUE-filen og de tilhørende BIN-filene for å lytte og spole i sporene. Filene blir på enheten din.",
+      },
+      pl: {
+        name: "Odtwarzacz obrazów CD BIN/CUE",
+        description:
+          "Odtwarzaj ścieżki audio z obrazów płyt CD BIN/CUE w przeglądarce. Otwórz plik CUE i pasujące pliki BIN, aby słuchać nagrań i przewijać je bez wysyłania plików.",
+      },
+      pt: {
+        name: "Reprodutor de CD BIN/CUE",
+        description:
+          "Reproduza faixas de áudio de imagens de CD BIN/CUE no navegador. Abra o arquivo CUE e os BIN correspondentes para escolher uma faixa e ouvir qualquer trecho sem enviar os arquivos.",
+      },
+      ru: {
+        name: "Проигрыватель CD-образов BIN/CUE",
+        description:
+          "Слушайте аудиодорожки из образов CD в формате BIN/CUE прямо в браузере. Откройте файл CUE и соответствующие файлы BIN, чтобы воспроизводить и перематывать записи без отправки файлов на сервер.",
+      },
+      sv: {
+        name: "CD-spelare för BIN/CUE",
+        description:
+          "Spela ljudspår från CD-avbilder i BIN/CUE-format direkt i webbläsaren. Öppna CUE-filen och tillhörande BIN-filer för att lyssna och hoppa i spåren utan att ladda upp filerna.",
+      },
+      th: {
+        name: "โปรแกรมเล่น CD จากไฟล์ BIN/CUE",
+        description:
+          "เล่นแทร็กเสียงจากอิมเมจแผ่น CD แบบ BIN/CUE ในเบราว์เซอร์ เปิดไฟล์ CUE พร้อมไฟล์ BIN ที่ตรงกันเพื่อฟังและเลื่อนไปยังช่วงที่ต้องการโดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "BIN/CUE CD Çalar",
+        description:
+          "BIN/CUE CD kalıplarındaki ses parçalarını tarayıcınızda çalın. CUE dosyasını ve ona ait BIN dosyalarını açarak dosya yüklemeden dinleyin ve parçanın istediğiniz bölümüne geçin.",
+      },
+      vi: {
+        name: "Trình phát CD BIN/CUE",
+        description:
+          "Phát các bản nhạc từ ảnh đĩa CD BIN/CUE ngay trong trình duyệt. Mở tệp CUE cùng các tệp BIN tương ứng để nghe và tua mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "BIN/CUE CD 播放器",
+        description:
+          "在浏览器中播放 BIN/CUE CD 镜像中的音频曲目。打开 CUE 文件及其对应的 BIN 文件，即可聆听并跳转播放，无需上传。",
+      },
+      "zh-TW": {
+        name: "BIN/CUE CD 播放器",
+        description:
+          "在瀏覽器中播放 BIN/CUE CD 映像檔的音訊曲目。開啟 CUE 檔案及其對應的 BIN 檔案，即可聆聽並跳轉播放，無須上傳。",
+      },
+    },
+  },
+  {
     slug: "bin-cue-to-iso-converter",
     category: "developer",
     icon: "arrow-left-right",
@@ -40410,6 +40542,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "吉他和弦指法查詢",
         description:
           "查詢標準調弦的吉他和弦，查看附有手指編號的開放和弦與橫按和弦圖，並試聽各種指法的聲音。",
+      },
+    },
+  },
+  {
+    slug: "guitar-pro-viewer",
+    category: "music",
+    icon: "file-music",
+    tags: [
+      "guitar pro",
+      "tablature",
+      "guitar tabs",
+      "gp3",
+      "gp4",
+      "gp5",
+      "gpx",
+      "gp",
+      "sheet music",
+      "playback",
+    ],
+    locales: {
+      ar: {
+        name: "عارض نوتات Guitar Pro",
+        description:
+          "افتح ملفات Guitar Pro بامتدادات ‎.gp و‎.gpx و‎.gp5 و‎.gp4 و‎.gp3 عبر الإنترنت. اقرأ تابلتشر الغيتار، وتنقّل بين مسارات الآلات، واستمع إلى النوتة في متصفحك.",
+      },
+      de: {
+        name: "Guitar-Pro-Betrachter",
+        description:
+          "Öffne Guitar-Pro-Dateien (.gp, .gpx, .gp5, .gp4 und .gp3) online. Lies Gitarrentabulaturen, wechsle die Instrumentenspuren und höre die Partitur direkt im Browser an.",
+      },
+      en: {
+        name: "Guitar Pro Viewer",
+        description:
+          "Open Guitar Pro .gp, .gpx, .gp5, .gp4, and .gp3 files online. Read guitar tablature, switch instrument tracks, and listen to the score in your browser.",
+      },
+      es: {
+        name: "Visor de Guitar Pro",
+        description:
+          "Abre archivos Guitar Pro .gp, .gpx, .gp5, .gp4 y .gp3 en línea. Lee tablaturas de guitarra, cambia de pista y escucha la partitura en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse de partitions Guitar Pro",
+        description:
+          "Ouvrez les fichiers Guitar Pro .gp, .gpx, .gp5, .gp4 et .gp3 en ligne. Lisez les tablatures de guitare, changez de piste instrumentale et écoutez la partition dans votre navigateur.",
+      },
+      he: {
+        name: "מציג תווים של Guitar Pro",
+        description:
+          "פתחו קובצי Guitar Pro בסיומות ‎.gp,‏ ‎.gpx,‏ ‎.gp5,‏ ‎.gp4 ו־‎.gp3 באינטרנט. קראו טאבים לגיטרה, עברו בין ערוצי הכלים השונים והאזינו ליצירה בדפדפן.",
+      },
+      hi: {
+        name: "Guitar Pro व्यूअर",
+        description:
+          "Guitar Pro की .gp, .gpx, .gp5, .gp4 और .gp3 फ़ाइलें ऑनलाइन खोलें। गिटार टैब पढ़ें, वाद्ययंत्रों के ट्रैक बदलें और स्कोर अपने ब्राउज़र में सुनें।",
+      },
+      id: {
+        name: "Penampil Guitar Pro",
+        description:
+          "Buka file Guitar Pro .gp, .gpx, .gp5, .gp4, dan .gp3 secara online. Baca tablatur gitar, beralih antar trek instrumen, dan dengarkan partitur di browser.",
+      },
+      it: {
+        name: "Visualizzatore Guitar Pro",
+        description:
+          "Apri online file Guitar Pro .gp, .gpx, .gp5, .gp4 e .gp3. Leggi le tablature per chitarra, passa da una traccia strumentale all’altra e ascolta lo spartito nel browser.",
+      },
+      ja: {
+        name: "Guitar Pro ビューアー",
+        description:
+          "Guitar Pro の .gp、.gpx、.gp5、.gp4、.gp3 ファイルをオンラインで開き、ブラウザでギターのタブ譜を見たり、楽器のトラックを切り替えたり、楽譜を再生したりできます。",
+      },
+      ko: {
+        name: "Guitar Pro 뷰어",
+        description:
+          "Guitar Pro의 .gp, .gpx, .gp5, .gp4, .gp3 파일을 온라인으로 여세요. 브라우저에서 기타 타브 악보를 읽고 악기 트랙을 바꾸며 연주를 들어보세요.",
+      },
+      ms: {
+        name: "Pemapar Skor Guitar Pro",
+        description:
+          "Buka fail Guitar Pro .gp, .gpx, .gp5, .gp4 dan .gp3 dalam talian. Baca tablatur gitar, tukar trek alat muzik dan dengar skor dalam pelayar anda.",
+      },
+      nl: {
+        name: "Guitar Pro-viewer",
+        description:
+          "Open Guitar Pro-bestanden (.gp, .gpx, .gp5, .gp4 en .gp3) online. Lees gitaartabulatuur, wissel tussen instrumentsporen en luister naar de partituur in je browser.",
+      },
+      no: {
+        name: "Guitar Pro-viser",
+        description:
+          "Åpne Guitar Pro-filer (.gp, .gpx, .gp5, .gp4 og .gp3) på nett. Les gitartabulatur, bytt mellom instrumentspor og lytt til partituret i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka plików Guitar Pro",
+        description:
+          "Otwieraj pliki Guitar Pro (.gp, .gpx, .gp5, .gp4 i .gp3) online. Czytaj tabulatury gitarowe, przełączaj ścieżki instrumentów i odsłuchuj partyturę w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de Guitar Pro",
+        description:
+          "Abra arquivos Guitar Pro .gp, .gpx, .gp5, .gp4 e .gp3 online. Leia tablaturas, alterne entre as pistas dos instrumentos e ouça a partitura no navegador.",
+      },
+      ru: {
+        name: "Просмотр Guitar Pro",
+        description:
+          "Открывайте файлы Guitar Pro (.gp, .gpx, .gp5, .gp4 и .gp3) онлайн. Читайте гитарные табулатуры, переключайте дорожки инструментов и слушайте партитуру в браузере.",
+      },
+      sv: {
+        name: "Guitar Pro-visare",
+        description:
+          "Öppna Guitar Pro-filer i formaten .gp, .gpx, .gp5, .gp4 och .gp3 online. Läs gitarrtabulatur, byt instrumentspår och lyssna på partituret i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดู Guitar Pro",
+        description:
+          "เปิดไฟล์ Guitar Pro .gp, .gpx, .gp5, .gp4 และ .gp3 ออนไลน์ อ่านแท็บกีตาร์ สลับแทร็กเครื่องดนตรี และฟังโน้ตเพลงในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Guitar Pro Görüntüleyici",
+        description:
+          "Guitar Pro .gp, .gpx, .gp5, .gp4 ve .gp3 dosyalarını çevrimiçi açın. Gitar tablatürünü okuyun, enstrüman kanalları arasında geçiş yapın ve partisyonu tarayıcınızda dinleyin.",
+      },
+      vi: {
+        name: "Trình xem Guitar Pro",
+        description:
+          "Mở tệp Guitar Pro .gp, .gpx, .gp5, .gp4 và .gp3 trực tuyến. Đọc tab guitar, chuyển track nhạc cụ và nghe bản nhạc ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Guitar Pro 乐谱查看器",
+        description:
+          "在线打开 Guitar Pro 的 .gp、.gpx、.gp5、.gp4 和 .gp3 文件，在浏览器中查看吉他六线谱、切换乐器音轨并试听乐谱。",
+      },
+      "zh-TW": {
+        name: "Guitar Pro 檢視器",
+        description:
+          "在線上開啟 Guitar Pro 的 .gp、.gpx、.gp5、.gp4 和 .gp3 檔案。在瀏覽器中閱讀吉他六線譜、切換樂器音軌並聆聽樂譜。",
       },
     },
   },

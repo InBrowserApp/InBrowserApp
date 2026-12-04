@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "Choisir les fichiers CUE et BIN",
+  "dropFiles": "Ou déposez-les ici",
+  "openAnother": "Ouvrir un autre disque",
+  "addFiles": "Ajouter des fichiers",
+  "privacy": "Les fichiers restent sur votre appareil.",
+  "tracks": "Pistes",
+  "untitledTrack": "Piste {number}",
+  "missingCue": "Ajoutez le fichier CUE de ce disque.",
+  "missingFiles": "Ajoutez les fichiers suivants pour lancer la lecture : {files}",
+  "oneDisc": "Choisissez un seul fichier CUE à la fois.",
+  "noAudio": "Ce fichier CUE ne contient aucune piste audio.",
+  "unsupportedAudio": "Utilisez un fichier CUE dont les pistes audio sont stockées dans des fichiers BIN bruts.",
+  "invalidImage": "Cette image disque n’a pas pu être lue. Vérifiez le fichier CUE et les fichiers BIN associés.",
+  "playbackError": "Impossible de lancer la lecture. Sélectionnez une piste et réessayez.",
+  "unsupportedFile": "Choisissez un fichier dans l’un des formats indiqués."
+}

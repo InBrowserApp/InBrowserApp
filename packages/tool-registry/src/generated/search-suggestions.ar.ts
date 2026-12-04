@@ -388,6 +388,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bill-splitter",
   },
   {
+    category: "audio",
+    name: "مشغّل أقراص CD بصيغة BIN/CUE",
+    slug: "bin-cue-player",
+  },
+  {
     category: "developer",
     name: "محوّل BIN/CUE إلى ISO",
     slug: "bin-cue-to-iso-converter",
@@ -1566,6 +1571,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "البحث عن كوردات الغيتار",
     slug: "guitar-chord-finder",
+  },
+  {
+    category: "music",
+    name: "عارض نوتات Guitar Pro",
+    slug: "guitar-pro-viewer",
   },
   {
     category: "music",
