@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "argon2-hash-password-verifier",
   },
   {
+    category: "developer",
+    name: "Arrow & Feather ビューアー",
+    slug: "arrow-ipc-viewer",
+  },
+  {
     category: "text",
     name: "ASCIIアートジェネレーター",
     slug: "ascii-art-generator",
@@ -474,6 +479,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "BVH ビューアー",
+    slug: "bvh-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "2D CAD 計測",
     slug: "cad-measurement",
   },
@@ -551,6 +561,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "X.509証明書・公開鍵パーサー",
     slug: "certificate-public-key-parser",
+  },
+  {
+    category: "developer",
+    name: "CHD を BIN/CUE に変換",
+    slug: "chd-to-bin-cue-converter",
   },
   {
     category: "science",
@@ -876,6 +891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "DCP チェッカー",
     slug: "dcp-package-checker",
+  },
+  {
+    category: "image",
+    name: "DDS / KTX2 テクスチャビューアー",
+    slug: "dds-ktx2-viewer",
   },
   {
     category: "device",
@@ -1273,6 +1293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fit-viewer",
   },
   {
+    category: "developer",
+    name: "FITS ビューアー",
+    slug: "fits-viewer",
+  },
+  {
     category: "3d-cad",
     name: "平面図の尺度計測",
     slug: "floor-plan-measurement",
@@ -1291,6 +1316,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "フォルダー比較",
     slug: "folder-compare",
+  },
+  {
+    category: "web",
+    name: "フォントファイルビューアー",
+    slug: "font-file-viewer",
   },
   {
     category: "web",
@@ -1331,6 +1361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "device",
     name: "ゲームパッドテスター",
     slug: "gamepad-tester",
+  },
+  {
+    category: "3d-cad",
+    name: "G-codeスライサー設定比較",
+    slug: "gcode-comparison",
   },
   {
     category: "3d-cad",
@@ -1546,6 +1581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "HAR サニタイザー",
     slug: "har-sanitizer",
+  },
+  {
+    category: "developer",
+    name: "HDF5 ビューアー",
+    slug: "hdf5-viewer",
   },
   {
     category: "developer",
@@ -2413,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mobi-to-pdf-converter",
   },
   {
+    category: "developer",
+    name: "Modbus RTUログデコーダー",
+    slug: "modbus-rtu-decoder",
+  },
+  {
     category: "science",
     name: "モル質量計算機",
     slug: "molar-mass-calculator",
@@ -2478,6 +2523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "murmurhash3-x86-32-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "MuseScore ビューアー",
+    slug: "musescore-viewer",
+  },
+  {
     category: "image",
     name: "MusicXML 画像変換",
     slug: "musicxml-to-image-converter",
@@ -2513,6 +2563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "developer",
+    name: "NetCDF Classic ビューアー",
+    slug: "netcdf-classic-viewer",
+  },
+  {
     category: "document",
     name: "NFOビューアー",
     slug: "nfo-viewer",
@@ -2526,6 +2581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ipfs",
     name: "NFT メタデータビューアー",
     slug: "nft-metadata-viewer",
+  },
+  {
+    category: "image",
+    name: "NIfTI ビューアー",
+    slug: "nifti-viewer",
   },
   {
     category: "geo",
@@ -2561,6 +2621,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "OBJ ビューアー",
     slug: "obj-viewer",
+  },
+  {
+    category: "document",
+    name: "ODP ビューアー",
+    slug: "odp-viewer",
   },
   {
     category: "spreadsheet",
@@ -2691,6 +2756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "PDF のしおり編集ツール",
     slug: "pdf-bookmark-editor",
+  },
+  {
+    category: "image",
+    name: "PDF 互換 AI ビューアー",
+    slug: "pdf-compatible-ai-viewer",
   },
   {
     category: "pdf",
@@ -3766,6 +3836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "USB デバイスインスペクター",
     slug: "usb-device-inspector",
+  },
+  {
+    category: "3d-cad",
+    name: "USDZ ビューアー",
+    slug: "usdz-viewer",
   },
   {
     category: "web",

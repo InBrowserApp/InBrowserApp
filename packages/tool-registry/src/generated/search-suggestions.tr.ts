@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "argon2-hash-password-verifier",
   },
   {
+    category: "developer",
+    name: "Arrow ve Feather Görüntüleyici",
+    slug: "arrow-ipc-viewer",
+  },
+  {
     category: "text",
     name: "ASCII Sanat Oluşturucu",
     slug: "ascii-art-generator",
@@ -474,6 +479,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "BVH Görüntüleyici",
+    slug: "bvh-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "2B CAD Ölçümü",
     slug: "cad-measurement",
   },
@@ -551,6 +561,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "X.509 Sertifika ve Genel Anahtar Ayrıştırıcı",
     slug: "certificate-public-key-parser",
+  },
+  {
+    category: "developer",
+    name: "CHD'den BIN/CUE'ya Dönüştürücü",
+    slug: "chd-to-bin-cue-converter",
   },
   {
     category: "science",
@@ -876,6 +891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "DCP Paket Denetleyicisi",
     slug: "dcp-package-checker",
+  },
+  {
+    category: "image",
+    name: "DDS ve KTX2 Doku Görüntüleyici",
+    slug: "dds-ktx2-viewer",
   },
   {
     category: "device",
@@ -1273,6 +1293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fit-viewer",
   },
   {
+    category: "developer",
+    name: "FITS Görüntüleyici",
+    slug: "fits-viewer",
+  },
+  {
     category: "3d-cad",
     name: "Kat Planı Ölçümü",
     slug: "floor-plan-measurement",
@@ -1291,6 +1316,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Klasör Karşılaştırma",
     slug: "folder-compare",
+  },
+  {
+    category: "web",
+    name: "Font Dosyası Görüntüleyici",
+    slug: "font-file-viewer",
   },
   {
     category: "web",
@@ -1331,6 +1361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "device",
     name: "Oyun Kumandası Testi",
     slug: "gamepad-tester",
+  },
+  {
+    category: "3d-cad",
+    name: "G-code Dilimleyici Ayarlarını Karşılaştırma",
+    slug: "gcode-comparison",
   },
   {
     category: "3d-cad",
@@ -1546,6 +1581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "HAR Dosyası Temizleme",
     slug: "har-sanitizer",
+  },
+  {
+    category: "developer",
+    name: "HDF5 Görüntüleyici",
+    slug: "hdf5-viewer",
   },
   {
     category: "developer",
@@ -2413,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mobi-to-pdf-converter",
   },
   {
+    category: "developer",
+    name: "Modbus RTU Günlük Çözümleyicisi",
+    slug: "modbus-rtu-decoder",
+  },
+  {
     category: "science",
     name: "Molar kütle hesaplayıcı",
     slug: "molar-mass-calculator",
@@ -2478,6 +2523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "murmurhash3-x86-32-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "MuseScore Görüntüleyici",
+    slug: "musescore-viewer",
+  },
+  {
     category: "image",
     name: "MusicXML'den Görsele Dönüştürücü",
     slug: "musicxml-to-image-converter",
@@ -2513,6 +2563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "developer",
+    name: "NetCDF Classic Viewer",
+    slug: "netcdf-classic-viewer",
+  },
+  {
     category: "document",
     name: "NFO Dosya Görüntüleyici",
     slug: "nfo-viewer",
@@ -2526,6 +2581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ipfs",
     name: "NFT Meta Veri Görüntüleyici",
     slug: "nft-metadata-viewer",
+  },
+  {
+    category: "image",
+    name: "NIfTI Görüntüleyici",
+    slug: "nifti-viewer",
   },
   {
     category: "geo",
@@ -2561,6 +2621,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "OBJ Görüntüleyici",
     slug: "obj-viewer",
+  },
+  {
+    category: "document",
+    name: "ODP Görüntüleyici",
+    slug: "odp-viewer",
   },
   {
     category: "spreadsheet",
@@ -2691,6 +2756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "PDF Yer İmi Düzenleyici",
     slug: "pdf-bookmark-editor",
+  },
+  {
+    category: "image",
+    name: "PDF Uyumlu AI Görüntüleyici",
+    slug: "pdf-compatible-ai-viewer",
   },
   {
     category: "pdf",
@@ -3766,6 +3836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "USB Cihaz İnceleyici",
     slug: "usb-device-inspector",
+  },
+  {
+    category: "3d-cad",
+    name: "USDZ Görüntüleyici",
+    slug: "usdz-viewer",
   },
   {
     category: "web",

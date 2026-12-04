@@ -1,0 +1,4 @@
+{
+  "name": "BVH-viewer",
+  "description": "Speel BVH-bestanden met motion capture af in je browser. Blader door frames, bekijk het aantal frames en de framerate, en draai het 3D-skelet of zoom erop in."
+}

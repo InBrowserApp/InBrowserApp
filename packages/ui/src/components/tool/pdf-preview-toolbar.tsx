@@ -5,7 +5,7 @@ import {
   ArrowLeftRight,
   ChevronLeft,
   ChevronRight,
-  Maximize2,
+  Scan,
 } from "@workspace/ui/icons"
 import type { Reader, ReaderState } from "@workspace/pdf-reader"
 type Messages = Record<
@@ -46,9 +46,9 @@ export function PdfPreviewToolbar({
           min={1}
           max={state.total}
           onCommit={reader.page}
-          className="w-20"
+          className="w-16"
         />
-        <span className="text-sm whitespace-nowrap text-muted-foreground tabular-nums">
+        <span className="mx-1 text-sm whitespace-nowrap text-muted-foreground tabular-nums">
           {m.pageCount.replace("{total}", String(state.total))}
         </span>
         <DocumentIconButton
@@ -71,7 +71,7 @@ export function PdfPreviewToolbar({
           label={m.fitPage}
           onClick={() => reader.zoom("page-fit")}
         >
-          <Maximize2 aria-hidden="true" />
+          <Scan aria-hidden="true" />
         </DocumentIconButton>
       </div>
     </div>

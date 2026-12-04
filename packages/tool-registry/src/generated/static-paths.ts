@@ -3406,6 +3406,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "arrow-ipc-viewer",
+    language: "ar",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "de",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "en",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "es",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "fr",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "he",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "hi",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "id",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "it",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "ja",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "ko",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "ms",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "nl",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "no",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "pl",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "pt",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "ru",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "sv",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "th",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "tr",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "vi",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "arrow-ipc-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "ascii-art-generator",
     language: "ar",
   },
@@ -8650,6 +8742,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bvh-viewer",
+    language: "ar",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "de",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "en",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "es",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "fr",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "he",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "hi",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "id",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "it",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "ja",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "ko",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "ms",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "nl",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "no",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "pl",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "pt",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "ru",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "sv",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "th",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "tr",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "vi",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "bvh-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "cad-measurement",
     language: "ar",
   },
@@ -10119,6 +10303,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "certificate-public-key-parser",
+    language: "zh-TW",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "ar",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "de",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "en",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "es",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "fr",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "he",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "hi",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "id",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "it",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "ja",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "ko",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "ms",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "nl",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "no",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "pl",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "pt",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "ru",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "sv",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "th",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "tr",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "vi",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
     language: "zh-TW",
   },
   {
@@ -16099,6 +16375,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "dcp-package-checker",
+    language: "zh-TW",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "ar",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "de",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "en",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "es",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "fr",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "he",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "hi",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "id",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "it",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "ja",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "ko",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "ms",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "nl",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "no",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "pl",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "pt",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "ru",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "sv",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "th",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "tr",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "vi",
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "dds-ktx2-viewer",
     language: "zh-TW",
   },
   {
@@ -23370,6 +23738,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "fits-viewer",
+    language: "ar",
+  },
+  {
+    slug: "fits-viewer",
+    language: "de",
+  },
+  {
+    slug: "fits-viewer",
+    language: "en",
+  },
+  {
+    slug: "fits-viewer",
+    language: "es",
+  },
+  {
+    slug: "fits-viewer",
+    language: "fr",
+  },
+  {
+    slug: "fits-viewer",
+    language: "he",
+  },
+  {
+    slug: "fits-viewer",
+    language: "hi",
+  },
+  {
+    slug: "fits-viewer",
+    language: "id",
+  },
+  {
+    slug: "fits-viewer",
+    language: "it",
+  },
+  {
+    slug: "fits-viewer",
+    language: "ja",
+  },
+  {
+    slug: "fits-viewer",
+    language: "ko",
+  },
+  {
+    slug: "fits-viewer",
+    language: "ms",
+  },
+  {
+    slug: "fits-viewer",
+    language: "nl",
+  },
+  {
+    slug: "fits-viewer",
+    language: "no",
+  },
+  {
+    slug: "fits-viewer",
+    language: "pl",
+  },
+  {
+    slug: "fits-viewer",
+    language: "pt",
+  },
+  {
+    slug: "fits-viewer",
+    language: "ru",
+  },
+  {
+    slug: "fits-viewer",
+    language: "sv",
+  },
+  {
+    slug: "fits-viewer",
+    language: "th",
+  },
+  {
+    slug: "fits-viewer",
+    language: "tr",
+  },
+  {
+    slug: "fits-viewer",
+    language: "vi",
+  },
+  {
+    slug: "fits-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "fits-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "floor-plan-measurement",
     language: "ar",
   },
@@ -23738,6 +24198,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "font-file-viewer",
+    language: "ar",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "de",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "en",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "es",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "fr",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "he",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "hi",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "id",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "it",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "ja",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "ko",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "ms",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "nl",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "no",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "pl",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "pt",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "ru",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "sv",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "th",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "tr",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "vi",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "font-file-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "font-glyph-checker",
     language: "ar",
   },
@@ -24471,6 +25023,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "gamepad-tester",
+    language: "zh-TW",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "ar",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "de",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "en",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "es",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "fr",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "he",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "hi",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "id",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "it",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "ja",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "ko",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "ms",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "nl",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "no",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "pl",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "pt",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "ru",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "sv",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "th",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "tr",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "vi",
+  },
+  {
+    slug: "gcode-comparison",
+    language: "zh-CN",
+  },
+  {
+    slug: "gcode-comparison",
     language: "zh-TW",
   },
   {
@@ -28427,6 +29071,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "har-sanitizer",
+    language: "zh-TW",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "ar",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "de",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "en",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "es",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "fr",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "he",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "hi",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "id",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "it",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "ja",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "ko",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "ms",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "nl",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "no",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "pl",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "pt",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "ru",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "sv",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "th",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "tr",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "vi",
+  },
+  {
+    slug: "hdf5-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "hdf5-viewer",
     language: "zh-TW",
   },
   {
@@ -44346,6 +45082,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "modbus-rtu-decoder",
+    language: "ar",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "de",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "en",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "es",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "fr",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "he",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "hi",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "id",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "it",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "ja",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "ko",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "ms",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "nl",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "no",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "pl",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "pt",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "ru",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "sv",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "th",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "tr",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "vi",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "zh-CN",
+  },
+  {
+    slug: "modbus-rtu-decoder",
+    language: "zh-TW",
+  },
+  {
     slug: "molar-mass-calculator",
     language: "ar",
   },
@@ -45542,6 +46370,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "musescore-viewer",
+    language: "ar",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "de",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "en",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "es",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "fr",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "he",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "hi",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "id",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "it",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "ja",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "ko",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "ms",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "nl",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "no",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "pl",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "pt",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "ru",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "sv",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "th",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "tr",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "vi",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "musescore-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "musicxml-to-image-converter",
     language: "ar",
   },
@@ -46186,6 +47106,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "netcdf-classic-viewer",
+    language: "ar",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "de",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "en",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "es",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "fr",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "he",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "hi",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "id",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "it",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "ja",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "ko",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "ms",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "nl",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "no",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "pl",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "pt",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "ru",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "sv",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "th",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "tr",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "vi",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "netcdf-classic-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "nfo-viewer",
     language: "ar",
   },
@@ -46462,6 +47474,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "nifti-viewer",
+    language: "ar",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "de",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "en",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "es",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "fr",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "he",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "hi",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "id",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "it",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "ja",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "ko",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "ms",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "nl",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "no",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "pl",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "pt",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "ru",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "sv",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "th",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "tr",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "vi",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "nifti-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "nmea-to-gpx-converter",
     language: "ar",
   },
@@ -47103,6 +48207,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "obj-viewer",
+    language: "zh-TW",
+  },
+  {
+    slug: "odp-viewer",
+    language: "ar",
+  },
+  {
+    slug: "odp-viewer",
+    language: "de",
+  },
+  {
+    slug: "odp-viewer",
+    language: "en",
+  },
+  {
+    slug: "odp-viewer",
+    language: "es",
+  },
+  {
+    slug: "odp-viewer",
+    language: "fr",
+  },
+  {
+    slug: "odp-viewer",
+    language: "he",
+  },
+  {
+    slug: "odp-viewer",
+    language: "hi",
+  },
+  {
+    slug: "odp-viewer",
+    language: "id",
+  },
+  {
+    slug: "odp-viewer",
+    language: "it",
+  },
+  {
+    slug: "odp-viewer",
+    language: "ja",
+  },
+  {
+    slug: "odp-viewer",
+    language: "ko",
+  },
+  {
+    slug: "odp-viewer",
+    language: "ms",
+  },
+  {
+    slug: "odp-viewer",
+    language: "nl",
+  },
+  {
+    slug: "odp-viewer",
+    language: "no",
+  },
+  {
+    slug: "odp-viewer",
+    language: "pl",
+  },
+  {
+    slug: "odp-viewer",
+    language: "pt",
+  },
+  {
+    slug: "odp-viewer",
+    language: "ru",
+  },
+  {
+    slug: "odp-viewer",
+    language: "sv",
+  },
+  {
+    slug: "odp-viewer",
+    language: "th",
+  },
+  {
+    slug: "odp-viewer",
+    language: "tr",
+  },
+  {
+    slug: "odp-viewer",
+    language: "vi",
+  },
+  {
+    slug: "odp-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "odp-viewer",
     language: "zh-TW",
   },
   {
@@ -49495,6 +50691,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "pdf-bookmark-editor",
+    language: "zh-TW",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "ar",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "de",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "en",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "es",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "fr",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "he",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "hi",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "id",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "it",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "ja",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "ko",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "ms",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "nl",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "no",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "pl",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "pt",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "ru",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "sv",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "th",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "tr",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "vi",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
     language: "zh-TW",
   },
   {
@@ -69275,6 +70563,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "usb-device-inspector",
+    language: "zh-TW",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "ar",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "de",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "en",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "es",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "fr",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "he",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "hi",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "id",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "it",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "ja",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "ko",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "ms",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "nl",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "no",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "pl",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "pt",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "ru",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "sv",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "th",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "tr",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "vi",
+  },
+  {
+    slug: "usdz-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "usdz-viewer",
     language: "zh-TW",
   },
   {

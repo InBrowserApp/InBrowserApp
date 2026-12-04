@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Selecionar arquivo CHD",
+  "changeFile": "Selecionar outro CHD",
+  "dropHint": "ou solte uma imagem de CD aqui",
+  "convert": "Converter para BIN/CUE",
+  "working": "Convertendo a imagem de CD…",
+  "cancel": "Cancelar",
+  "ready": "Arquivos prontos para baixar",
+  "keepTogether": "Salve os dois arquivos na mesma pasta e abra o CUE.",
+  "download": "Baixar",
+  "wrongExtension": "Selecione um arquivo com a extensão .chd.",
+  "conversionError": "Não foi possível converter este CHD. Verifique se é uma imagem completa de CD e tente novamente.",
+  "engineLicenses": "Licenças do mecanismo de conversão"
+}

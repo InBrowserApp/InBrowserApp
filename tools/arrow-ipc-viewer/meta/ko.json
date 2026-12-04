@@ -1,0 +1,4 @@
+{
+  "name": "Arrow 및 Feather 뷰어",
+  "description": "브라우저에서 Apache Arrow IPC 및 Feather v2 파일을 엽니다. 행을 탐색하고 열 형식과 중첩 스키마를 확인하며 LZ4 및 Zstandard로 압축된 데이터를 읽을 수 있습니다."
+}

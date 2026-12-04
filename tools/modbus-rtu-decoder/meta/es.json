@@ -1,0 +1,4 @@
+{
+  "name": "Decodificador de tramas Modbus RTU",
+  "description": "Decodifica tramas hexadecimales de Modbus RTU en el navegador. Consulta las direcciones de los dispositivos, los códigos de función, los valores de los registros y las excepciones, y comprueba el CRC."
+}

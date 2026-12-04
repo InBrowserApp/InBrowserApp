@@ -1,0 +1,4 @@
+{
+  "name": "Arrow 與 Feather 檢視器",
+  "description": "在瀏覽器中開啟 Apache Arrow IPC 和 Feather v2 檔案。瀏覽資料列、查看資料行類型及巢狀結構描述，並讀取經 LZ4 和 Zstandard 壓縮的資料。"
+}

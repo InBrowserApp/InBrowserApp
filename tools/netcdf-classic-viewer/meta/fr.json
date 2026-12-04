@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse NetCDF Classic",
+  "description": "Ouvrez des fichiers NetCDF Classic .nc dans votre navigateur. Examinez les variables, dimensions et attributs CDF-1 et CDF-2 et prévisualisez les premières valeurs stockées."
+}

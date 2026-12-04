@@ -1,0 +1,4 @@
+{
+  "name": "Przeglądarka tekstur DDS i KTX2",
+  "description": "Otwieraj tekstury DDS i KTX2 w przeglądarce. Sprawdzaj wymiary w pikselach, oglądaj kolory na tle szachownicy i analizuj kanał alfa bez przesyłania pliku na serwer."
+}

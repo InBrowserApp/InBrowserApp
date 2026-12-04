@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "argon2-hash-password-verifier",
   },
   {
+    category: "developer",
+    name: "Arrow- og Feather-visning",
+    slug: "arrow-ipc-viewer",
+  },
+  {
     category: "text",
     name: "ASCII Art-generator",
     slug: "ascii-art-generator",
@@ -474,6 +479,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "BVH-viser",
+    slug: "bvh-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "Måling i 2D-CAD",
     slug: "cad-measurement",
   },
@@ -551,6 +561,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Parser for X.509-sertifikater og offentlige nøkler",
     slug: "certificate-public-key-parser",
+  },
+  {
+    category: "developer",
+    name: "Konverterer fra CHD til BIN/CUE",
+    slug: "chd-to-bin-cue-converter",
   },
   {
     category: "science",
@@ -876,6 +891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Sjekk en DCP-pakke",
     slug: "dcp-package-checker",
+  },
+  {
+    category: "image",
+    name: "Vis DDS- og KTX2-teksturer",
+    slug: "dds-ktx2-viewer",
   },
   {
     category: "device",
@@ -1273,6 +1293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fit-viewer",
   },
   {
+    category: "developer",
+    name: "FITS-viser",
+    slug: "fits-viewer",
+  },
+  {
     category: "3d-cad",
     name: "Måling på plantegning",
     slug: "floor-plan-measurement",
@@ -1291,6 +1316,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Sammenlign mapper",
     slug: "folder-compare",
+  },
+  {
+    category: "web",
+    name: "Vis skriftfil",
+    slug: "font-file-viewer",
   },
   {
     category: "web",
@@ -1331,6 +1361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "device",
     name: "Test av spillkontroller",
     slug: "gamepad-tester",
+  },
+  {
+    category: "3d-cad",
+    name: "Sammenlign slicerinnstillinger i G-code",
+    slug: "gcode-comparison",
   },
   {
     category: "3d-cad",
@@ -1546,6 +1581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Fjern sensitive data fra HAR-filer",
     slug: "har-sanitizer",
+  },
+  {
+    category: "developer",
+    name: "HDF5-viser",
+    slug: "hdf5-viewer",
   },
   {
     category: "developer",
@@ -2413,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mobi-to-pdf-converter",
   },
   {
+    category: "developer",
+    name: "Dekoder for Modbus RTU-logger",
+    slug: "modbus-rtu-decoder",
+  },
+  {
     category: "science",
     name: "Kalkulator for molar masse",
     slug: "molar-mass-calculator",
@@ -2478,6 +2523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "murmurhash3-x86-32-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "MuseScore-viser",
+    slug: "musescore-viewer",
+  },
+  {
     category: "image",
     name: "MusicXML til bilde",
     slug: "musicxml-to-image-converter",
@@ -2513,6 +2563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "developer",
+    name: "NetCDF Classic-visning",
+    slug: "netcdf-classic-viewer",
+  },
+  {
     category: "document",
     name: "Viser for NFO-filer",
     slug: "nfo-viewer",
@@ -2526,6 +2581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ipfs",
     name: "NFT-metadataviser",
     slug: "nft-metadata-viewer",
+  },
+  {
+    category: "image",
+    name: "NIfTI-viser",
+    slug: "nifti-viewer",
   },
   {
     category: "geo",
@@ -2561,6 +2621,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "OBJ-viser",
     slug: "obj-viewer",
+  },
+  {
+    category: "document",
+    name: "ODP-viser",
+    slug: "odp-viewer",
   },
   {
     category: "spreadsheet",
@@ -2691,6 +2756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "Rediger PDF-bokmerker",
     slug: "pdf-bookmark-editor",
+  },
+  {
+    category: "image",
+    name: "Viser for PDF-kompatible AI-filer",
+    slug: "pdf-compatible-ai-viewer",
   },
   {
     category: "pdf",
@@ -3766,6 +3836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "USB-enhetsinspektør",
     slug: "usb-device-inspector",
+  },
+  {
+    category: "3d-cad",
+    name: "USDZ-viser",
+    slug: "usdz-viewer",
   },
   {
     category: "web",

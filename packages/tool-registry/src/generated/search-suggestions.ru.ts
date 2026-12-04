@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "argon2-hash-password-verifier",
   },
   {
+    category: "developer",
+    name: "Просмотр Arrow и Feather",
+    slug: "arrow-ipc-viewer",
+  },
+  {
     category: "text",
     name: "Генератор ASCII-арта",
     slug: "ascii-art-generator",
@@ -474,6 +479,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Просмотр BVH",
+    slug: "bvh-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "Измерения на 2D-чертежах САПР",
     slug: "cad-measurement",
   },
@@ -551,6 +561,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Парсер X.509 сертификатов и открытых ключей",
     slug: "certificate-public-key-parser",
+  },
+  {
+    category: "developer",
+    name: "Конвертер CHD в BIN/CUE",
+    slug: "chd-to-bin-cue-converter",
   },
   {
     category: "science",
@@ -876,6 +891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Проверка пакета DCP",
     slug: "dcp-package-checker",
+  },
+  {
+    category: "image",
+    name: "Просмотр текстур DDS и KTX2",
+    slug: "dds-ktx2-viewer",
   },
   {
     category: "device",
@@ -1273,6 +1293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fit-viewer",
   },
   {
+    category: "developer",
+    name: "Просмотр FITS",
+    slug: "fits-viewer",
+  },
+  {
     category: "3d-cad",
     name: "Измерения по масштабу плана помещения",
     slug: "floor-plan-measurement",
@@ -1291,6 +1316,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Сравнение папок",
     slug: "folder-compare",
+  },
+  {
+    category: "web",
+    name: "Просмотр файлов шрифтов",
+    slug: "font-file-viewer",
   },
   {
     category: "web",
@@ -1331,6 +1361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "device",
     name: "Тест геймпада",
     slug: "gamepad-tester",
+  },
+  {
+    category: "3d-cad",
+    name: "Сравнение настроек слайсера по G-code",
+    slug: "gcode-comparison",
   },
   {
     category: "3d-cad",
@@ -1546,6 +1581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Очистка файлов HAR",
     slug: "har-sanitizer",
+  },
+  {
+    category: "developer",
+    name: "Просмотр HDF5",
+    slug: "hdf5-viewer",
   },
   {
     category: "developer",
@@ -2413,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mobi-to-pdf-converter",
   },
   {
+    category: "developer",
+    name: "Декодер журналов Modbus RTU",
+    slug: "modbus-rtu-decoder",
+  },
+  {
     category: "science",
     name: "Калькулятор молярной массы",
     slug: "molar-mass-calculator",
@@ -2478,6 +2523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "murmurhash3-x86-32-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "Просмотр MuseScore",
+    slug: "musescore-viewer",
+  },
+  {
     category: "image",
     name: "Конвертер MusicXML в изображения",
     slug: "musicxml-to-image-converter",
@@ -2513,6 +2563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "developer",
+    name: "NetCDF Classic Viewer",
+    slug: "netcdf-classic-viewer",
+  },
+  {
     category: "document",
     name: "Просмотр файлов NFO",
     slug: "nfo-viewer",
@@ -2526,6 +2581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ipfs",
     name: "Просмотр метаданных NFT",
     slug: "nft-metadata-viewer",
+  },
+  {
+    category: "image",
+    name: "Просмотр NIfTI",
+    slug: "nifti-viewer",
   },
   {
     category: "geo",
@@ -2561,6 +2621,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "Просмотр OBJ",
     slug: "obj-viewer",
+  },
+  {
+    category: "document",
+    name: "Просмотр ODP",
+    slug: "odp-viewer",
   },
   {
     category: "spreadsheet",
@@ -2691,6 +2756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "Редактор закладок PDF",
     slug: "pdf-bookmark-editor",
+  },
+  {
+    category: "image",
+    name: "Просмотр PDF-совместимых файлов AI",
+    slug: "pdf-compatible-ai-viewer",
   },
   {
     category: "pdf",
@@ -3766,6 +3836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Инспектор USB-устройств",
     slug: "usb-device-inspector",
+  },
+  {
+    category: "3d-cad",
+    name: "Просмотр USDZ",
+    slug: "usdz-viewer",
   },
   {
     category: "web",

@@ -1,0 +1,4 @@
+{
+  "name": "Modbus RTU 日志解码器",
+  "description": "在浏览器中解码已记录的 Modbus RTU 十六进制帧，查看设备地址、功能码、寄存器值、异常响应和 CRC 校验结果。"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "BVH-visare",
+  "description": "Spela upp rörelseinspelningar i BVH-format i webbläsaren. Dra reglaget på tidslinjen, kontrollera antal bildrutor och bildfrekvens och rotera eller zooma in på 3D-skelettet."
+}

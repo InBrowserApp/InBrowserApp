@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore HDF5",
+  "description": "Apri file .h5 e .hdf5 nel browser. Esplora gruppi e set di dati, leggi gli attributi e visualizza in anteprima sezioni di array multidimensionali in locale."
+}

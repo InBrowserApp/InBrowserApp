@@ -1,0 +1,4 @@
+{
+  "name": "Comparer les paramètres de tranchage de fichiers G-code",
+  "description": "Comparez côte à côte deux fichiers G-code d’impression 3D. Repérez les écarts de durée estimée, de consommation de filament, de température, de vitesse et de hauteur de couche dans les fichiers de Cura, PrusaSlicer, OrcaSlicer et Bambu Studio."
+}

@@ -154,3 +154,16 @@ test("reports a DOCX stored in an encrypted compound package", () => {
   const bytes = Uint8Array.from(write(archive, { type: "array" }) as Uint8Array)
   expect(() => inspectWriterPackage(bytes.buffer, "docx")).toThrow("protected")
 })
+
+test("checks the OpenDocument presentation MIME independently of Writer", () => {
+  const mime = "application/vnd.oasis.opendocument.presentation"
+  const input = makeZip({
+    mimetype: mime,
+    "META-INF/manifest.xml": `<manifest:manifest xmlns:manifest="${manifestNs}">
+      <manifest:file-entry manifest:full-path="/" manifest:media-type="${mime}"/>
+    </manifest:manifest>`,
+    "content.xml": "<presentation/>",
+  })
+  expect(() => inspectWriterPackage(input, "odp")).not.toThrow()
+  expect(() => inspectWriterPackage(input, "odt")).toThrow("invalid")
+})

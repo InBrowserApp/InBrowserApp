@@ -1,0 +1,4 @@
+{
+  "name": "CHD 转 BIN/CUE",
+  "description": "在浏览器中将 CD 的 CHD 镜像转换为配套的 BIN 和 CUE 文件，保留数据轨和音轨、轨道顺序及预间隙时长。镜像全程在本地处理。"
+}

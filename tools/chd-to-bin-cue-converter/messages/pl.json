@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Wybierz plik CHD",
+  "changeFile": "Wybierz inny plik CHD",
+  "dropHint": "lub upuść tutaj obraz płyty CD",
+  "convert": "Konwertuj na BIN/CUE",
+  "working": "Konwertowanie obrazu płyty CD…",
+  "cancel": "Anuluj",
+  "ready": "Pliki gotowe do pobrania",
+  "keepTogether": "Zapisz oba pliki w tym samym folderze i otwórz plik CUE.",
+  "download": "Pobierz",
+  "wrongExtension": "Wybierz plik z rozszerzeniem .chd.",
+  "conversionError": "Nie udało się przekonwertować pliku CHD. Sprawdź, czy zawiera kompletny obraz płyty CD, i spróbuj ponownie.",
+  "engineLicenses": "Licencje silnika konwersji"
+}

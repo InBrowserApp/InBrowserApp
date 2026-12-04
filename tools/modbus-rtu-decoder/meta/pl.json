@@ -1,0 +1,4 @@
+{
+  "name": "Dekoder logów Modbus RTU",
+  "description": "Dekoduj zapisane ramki Modbus RTU w formacie szesnastkowym w przeglądarce. Sprawdzaj adresy urządzeń, kody funkcji, wartości rejestrów, odpowiedzi wyjątków i wyniki kontroli CRC."
+}

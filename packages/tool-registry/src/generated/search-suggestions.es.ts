@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "argon2-hash-password-verifier",
   },
   {
+    category: "developer",
+    name: "Visor de Arrow y Feather",
+    slug: "arrow-ipc-viewer",
+  },
+  {
     category: "text",
     name: "Generador de arte ASCII",
     slug: "ascii-art-generator",
@@ -474,6 +479,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Visor de BVH",
+    slug: "bvh-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "Medición CAD 2D",
     slug: "cad-measurement",
   },
@@ -551,6 +561,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Analizador de certificados X.509 y claves públicas",
     slug: "certificate-public-key-parser",
+  },
+  {
+    category: "developer",
+    name: "Conversor de CHD a BIN/CUE",
+    slug: "chd-to-bin-cue-converter",
   },
   {
     category: "science",
@@ -876,6 +891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Comprobador de paquetes DCP",
     slug: "dcp-package-checker",
+  },
+  {
+    category: "image",
+    name: "Visor de texturas DDS y KTX2",
+    slug: "dds-ktx2-viewer",
   },
   {
     category: "device",
@@ -1273,6 +1293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fit-viewer",
   },
   {
+    category: "developer",
+    name: "Visor FITS",
+    slug: "fits-viewer",
+  },
+  {
     category: "3d-cad",
     name: "Medición a escala de planos de planta",
     slug: "floor-plan-measurement",
@@ -1291,6 +1316,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Comparación de carpetas",
     slug: "folder-compare",
+  },
+  {
+    category: "web",
+    name: "Visor de archivos de fuentes",
+    slug: "font-file-viewer",
   },
   {
     category: "web",
@@ -1331,6 +1361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "device",
     name: "Prueba de mandos",
     slug: "gamepad-tester",
+  },
+  {
+    category: "3d-cad",
+    name: "Comparador de ajustes de laminado en G-code",
+    slug: "gcode-comparison",
   },
   {
     category: "3d-cad",
@@ -1546,6 +1581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Limpiador de archivos HAR",
     slug: "har-sanitizer",
+  },
+  {
+    category: "developer",
+    name: "Visor HDF5",
+    slug: "hdf5-viewer",
   },
   {
     category: "developer",
@@ -2413,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mobi-to-pdf-converter",
   },
   {
+    category: "developer",
+    name: "Decodificador de tramas Modbus RTU",
+    slug: "modbus-rtu-decoder",
+  },
+  {
     category: "science",
     name: "Calculadora de masa molar",
     slug: "molar-mass-calculator",
@@ -2478,6 +2523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "murmurhash3-x86-32-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "Visor de MuseScore",
+    slug: "musescore-viewer",
+  },
+  {
     category: "image",
     name: "Conversor de MusicXML a imagen",
     slug: "musicxml-to-image-converter",
@@ -2513,6 +2563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "developer",
+    name: "Visor de NetCDF Classic",
+    slug: "netcdf-classic-viewer",
+  },
+  {
     category: "document",
     name: "Visor de archivos NFO",
     slug: "nfo-viewer",
@@ -2526,6 +2581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ipfs",
     name: "Visor de metadatos NFT",
     slug: "nft-metadata-viewer",
+  },
+  {
+    category: "image",
+    name: "Visor NIfTI",
+    slug: "nifti-viewer",
   },
   {
     category: "geo",
@@ -2561,6 +2621,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "Visor de OBJ",
     slug: "obj-viewer",
+  },
+  {
+    category: "document",
+    name: "Visor de ODP",
+    slug: "odp-viewer",
   },
   {
     category: "spreadsheet",
@@ -2691,6 +2756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "Editor de marcadores de PDF",
     slug: "pdf-bookmark-editor",
+  },
+  {
+    category: "image",
+    name: "Visor de archivos AI compatibles con PDF",
+    slug: "pdf-compatible-ai-viewer",
   },
   {
     category: "pdf",
@@ -3766,6 +3836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Inspector de dispositivos USB",
     slug: "usb-device-inspector",
+  },
+  {
+    category: "3d-cad",
+    name: "Visor de USDZ",
+    slug: "usdz-viewer",
   },
   {
     category: "web",

@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem HDF5",
+  "description": "Mở tệp .h5 và .hdf5 trong trình duyệt. Khám phá nhóm và tập dữ liệu, đọc thuộc tính và xem trước lát cắt của mảng đa chiều ngay trên thiết bị."
+}

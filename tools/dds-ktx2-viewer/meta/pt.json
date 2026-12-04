@@ -1,0 +1,4 @@
+{
+  "name": "Visualizador de texturas DDS e KTX2",
+  "description": "Abra texturas DDS e KTX2 no navegador. Confira as dimensões em pixels, visualize as cores sobre um padrão quadriculado e inspecione o canal alfa sem enviar o arquivo."
+}

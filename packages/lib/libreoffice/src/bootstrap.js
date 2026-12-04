@@ -4,7 +4,7 @@ self.onmessage = async ({ data }) => {
   try {
     const { input, assets, guard, format = "ppt", output = "pdf" } = data
     const extension = format === "writer" ? "odt" : format
-    const writer = extension !== "ppt"
+    const writer = extension !== "ppt" && extension !== "odp"
     const inputPath = "/tmp/input." + extension
     const outputPath = "/tmp/output." + output
     const NativeWorker = self.Worker

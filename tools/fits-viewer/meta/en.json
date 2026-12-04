@@ -1,0 +1,4 @@
+{
+  "name": "FITS Viewer",
+  "description": "Open astronomy FITS (.fits, .fit, .fts) files in your browser. View images and cube planes, adjust the grayscale range, and search FITS headers by HDU."
+}

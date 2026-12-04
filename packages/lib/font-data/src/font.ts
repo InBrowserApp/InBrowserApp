@@ -118,7 +118,11 @@ function readGroups(table: DataView, format: 12 | 13): NominalLookup {
 }
 
 function readUnicodeSubtables(cmap: DataView) {
-  const subtables: { format: 4 | 12 | 13; lookup: NominalLookup }[] = []
+  const subtables: {
+    format: 4 | 12 | 13
+    lookup: NominalLookup
+    table: DataView
+  }[] = []
   const count = cmap.getUint16(2)
   for (let index = 0; index < count; index++) {
     const entry = 4 + index * 8
@@ -138,15 +142,16 @@ function readUnicodeSubtables(cmap: DataView) {
     const table = new DataView(cmap.buffer, cmap.byteOffset + offset, length)
     subtables.push({
       format,
+      table,
       lookup: format === 4 ? readFormat4(table) : readGroups(table, format),
     })
   }
-  if (!subtables.length) throw new Error("INVALID_FONT")
   return subtables
 }
 
 export function readUnicodeCoverage(cmap: DataView) {
   const subtables = readUnicodeSubtables(cmap)
+  if (!subtables.length) throw new Error("INVALID_FONT")
   return (codePoint: number) =>
     subtables.some(({ lookup }) => lookup(codePoint) !== 0)
 }
@@ -155,13 +160,48 @@ export function readPreferredUnicodeCoverage(
   cmap: DataView,
   glyphCount: number
 ) {
-  const subtables = readUnicodeSubtables(cmap)
-  const preferred =
-    subtables.find(({ format }) => format === 12) ??
-    subtables.find(({ format }) => format === 13) ??
-    subtables[0]!
+  const preferred = preferredSubtable(cmap)
+  if (!preferred) throw new Error("INVALID_FONT")
   return (codePoint: number) => {
     const glyph = preferred.lookup(codePoint)
     return glyph > 0 && glyph < glyphCount
   }
+}
+
+function preferredSubtable(cmap: DataView) {
+  const subtables = readUnicodeSubtables(cmap)
+  return (
+    subtables.find(({ format }) => format === 12) ??
+    subtables.find(({ format }) => format === 13) ??
+    subtables.at(0)
+  )
+}
+
+export function readMappedUnicode(cmap: DataView, glyphCount: number) {
+  const preferred = preferredSubtable(cmap)
+  if (!preferred) return new Uint32Array()
+  const { format, lookup, table } = preferred
+  const count = format === 4 ? table.getUint16(6) / 2 : table.getUint32(12)
+  const endCodes = 14
+  const startCodes = 16 + count * 2
+  const points: number[] = []
+  let previousEnd = -1
+  for (let index = 0; index < count; index++) {
+    const group = 16 + index * 12
+    const start =
+      format === 4
+        ? table.getUint16(startCodes + index * 2)
+        : table.getUint32(group)
+    const end =
+      format === 4
+        ? table.getUint16(endCodes + index * 2)
+        : Math.min(table.getUint32(group + 4), 0x10ffff)
+    for (let point = Math.max(start, previousEnd + 1); point <= end; point++) {
+      if (point >= 0xd800 && point <= 0xdfff) continue
+      const glyph = lookup(point)
+      if (glyph > 0 && glyph < glyphCount) points.push(point)
+    }
+    previousEnd = Math.max(previousEnd, end)
+  }
+  return Uint32Array.from(points)
 }

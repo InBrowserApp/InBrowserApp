@@ -1,0 +1,4 @@
+{
+  "name": "CHD to BIN/CUE Converter",
+  "description": "Convert a CD CHD image to a matching BIN and CUE in your browser. Preserve data and audio tracks, track order, and pregap timing without uploading the disc image."
+}

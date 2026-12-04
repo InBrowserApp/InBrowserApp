@@ -1,0 +1,23 @@
+{
+  "open": "Buka file BVH",
+  "replace": "Ganti file BVH",
+  "clear": "Tutup file BVH",
+  "reader": "Pratinjau tangkapan gerak",
+  "focus": "Perluas pratinjau",
+  "exitFocus": "Keluar dari pratinjau yang diperluas",
+  "releaseFile": "Lepaskan untuk membuka file tangkapan gerak",
+  "drop": "Letakkan file tangkapan gerak .bvh di sini",
+  "privacy": "File Anda tetap di browser ini.",
+  "example": "Coba contoh",
+  "loading": "Membuka file tangkapan gerak…",
+  "invalid": "File tangkapan gerak ini tidak dapat dibuka. Pilih file .bvh yang dapat dibaca dan memuat data bingkai.",
+  "renderError": "Pratinjau 3D tidak dapat dimuat. Coba browser yang mendukung WebGL.",
+  "play": "Putar",
+  "pause": "Jeda",
+  "timeline": "Lini masa gerak",
+  "frame": "Bingkai {current} dari {total}",
+  "frameRate": "{rate} fps",
+  "fit": "Tampilkan seluruh model",
+  "zoomIn": "Perbesar",
+  "zoomOut": "Perkecil"
+}

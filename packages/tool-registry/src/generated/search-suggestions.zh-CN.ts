@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "argon2-hash-password-verifier",
   },
   {
+    category: "developer",
+    name: "Arrow 与 Feather 查看器",
+    slug: "arrow-ipc-viewer",
+  },
+  {
     category: "text",
     name: "ASCII 艺术字生成器",
     slug: "ascii-art-generator",
@@ -474,6 +479,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "BVH 查看器",
+    slug: "bvh-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "二维 CAD 测量",
     slug: "cad-measurement",
   },
@@ -551,6 +561,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "X.509 证书和公钥解析器",
     slug: "certificate-public-key-parser",
+  },
+  {
+    category: "developer",
+    name: "CHD 转 BIN/CUE",
+    slug: "chd-to-bin-cue-converter",
   },
   {
     category: "science",
@@ -876,6 +891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "DCP 数字电影数据包检查器",
     slug: "dcp-package-checker",
+  },
+  {
+    category: "image",
+    name: "DDS / KTX2 纹理查看器",
+    slug: "dds-ktx2-viewer",
   },
   {
     category: "device",
@@ -1273,6 +1293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fit-viewer",
   },
   {
+    category: "developer",
+    name: "FITS 查看器",
+    slug: "fits-viewer",
+  },
+  {
     category: "3d-cad",
     name: "平面图比例测量",
     slug: "floor-plan-measurement",
@@ -1291,6 +1316,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "文件夹比较",
     slug: "folder-compare",
+  },
+  {
+    category: "web",
+    name: "字体文件查看器",
+    slug: "font-file-viewer",
   },
   {
     category: "web",
@@ -1331,6 +1361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "device",
     name: "游戏手柄测试器",
     slug: "gamepad-tester",
+  },
+  {
+    category: "3d-cad",
+    name: "G-code 切片设置比较",
+    slug: "gcode-comparison",
   },
   {
     category: "3d-cad",
@@ -1546,6 +1581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "HAR 脱敏工具",
     slug: "har-sanitizer",
+  },
+  {
+    category: "developer",
+    name: "HDF5 查看器",
+    slug: "hdf5-viewer",
   },
   {
     category: "developer",
@@ -2413,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mobi-to-pdf-converter",
   },
   {
+    category: "developer",
+    name: "Modbus RTU 日志解码器",
+    slug: "modbus-rtu-decoder",
+  },
+  {
     category: "science",
     name: "摩尔质量计算器",
     slug: "molar-mass-calculator",
@@ -2478,6 +2523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "murmurhash3-x86-32-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "MuseScore 查看器",
+    slug: "musescore-viewer",
+  },
+  {
     category: "image",
     name: "MusicXML 转图片转换器",
     slug: "musicxml-to-image-converter",
@@ -2513,6 +2563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "developer",
+    name: "NetCDF Classic 查看器",
+    slug: "netcdf-classic-viewer",
+  },
+  {
     category: "document",
     name: "NFO 查看器",
     slug: "nfo-viewer",
@@ -2526,6 +2581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ipfs",
     name: "NFT 元数据查看器",
     slug: "nft-metadata-viewer",
+  },
+  {
+    category: "image",
+    name: "NIfTI 查看器",
+    slug: "nifti-viewer",
   },
   {
     category: "geo",
@@ -2561,6 +2621,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "OBJ 查看器",
     slug: "obj-viewer",
+  },
+  {
+    category: "document",
+    name: "ODP 查看器",
+    slug: "odp-viewer",
   },
   {
     category: "spreadsheet",
@@ -2691,6 +2756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "PDF 书签编辑器",
     slug: "pdf-bookmark-editor",
+  },
+  {
+    category: "image",
+    name: "PDF 兼容 AI 查看器",
+    slug: "pdf-compatible-ai-viewer",
   },
   {
     category: "pdf",
@@ -3766,6 +3836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "USB 设备检查器",
     slug: "usb-device-inspector",
+  },
+  {
+    category: "3d-cad",
+    name: "USDZ 查看器",
+    slug: "usdz-viewer",
   },
   {
     category: "web",

@@ -1,0 +1,4 @@
+{
+  "name": "Decodificatore di log Modbus RTU",
+  "description": "Decodifica nel browser i frame Modbus RTU registrati in esadecimale. Esamina gli indirizzi dei dispositivi, i codici funzione, i valori dei registri, le risposte di eccezione e i risultati del CRC."
+}

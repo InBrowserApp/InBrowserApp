@@ -1,0 +1,4 @@
+{
+  "name": "Modbus RTU Log Decoder",
+  "description": "Decode recorded Modbus RTU hex frames in your browser. Inspect device addresses, function codes, register values, exception responses, and CRC results."
+}

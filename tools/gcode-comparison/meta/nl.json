@@ -1,0 +1,4 @@
+{
+  "name": "Slicerinstellingen in G-code vergelijken",
+  "description": "Vergelijk twee G-codebestanden voor 3D-printen naast elkaar. Bekijk verschillen in geschatte printtijd, filamentverbruik, temperaturen, printsnelheden en laaghoogte uit Cura, PrusaSlicer, OrcaSlicer en Bambu Studio."
+}

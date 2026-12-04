@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "argon2-hash-password-verifier",
   },
   {
+    category: "developer",
+    name: "Arrow & Feather Viewer",
+    slug: "arrow-ipc-viewer",
+  },
+  {
     category: "text",
     name: "ASCII Art Generator",
     slug: "ascii-art-generator",
@@ -474,6 +479,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "BVH Viewer",
+    slug: "bvh-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "2D CAD Measurement",
     slug: "cad-measurement",
   },
@@ -551,6 +561,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "X.509 Certificate & Public Key Parser",
     slug: "certificate-public-key-parser",
+  },
+  {
+    category: "developer",
+    name: "CHD to BIN/CUE Converter",
+    slug: "chd-to-bin-cue-converter",
   },
   {
     category: "science",
@@ -876,6 +891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "DCP Package Checker",
     slug: "dcp-package-checker",
+  },
+  {
+    category: "image",
+    name: "DDS / KTX2 Texture Viewer",
+    slug: "dds-ktx2-viewer",
   },
   {
     category: "device",
@@ -1273,6 +1293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fit-viewer",
   },
   {
+    category: "developer",
+    name: "FITS Viewer",
+    slug: "fits-viewer",
+  },
+  {
     category: "3d-cad",
     name: "Floor Plan Scale Measurement",
     slug: "floor-plan-measurement",
@@ -1291,6 +1316,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Folder Compare",
     slug: "folder-compare",
+  },
+  {
+    category: "web",
+    name: "Font File Viewer",
+    slug: "font-file-viewer",
   },
   {
     category: "web",
@@ -1331,6 +1361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "device",
     name: "Gamepad Tester",
     slug: "gamepad-tester",
+  },
+  {
+    category: "3d-cad",
+    name: "G-code Slicer Settings Comparison",
+    slug: "gcode-comparison",
   },
   {
     category: "3d-cad",
@@ -1546,6 +1581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "HAR Sanitizer",
     slug: "har-sanitizer",
+  },
+  {
+    category: "developer",
+    name: "HDF5 Viewer",
+    slug: "hdf5-viewer",
   },
   {
     category: "developer",
@@ -2413,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mobi-to-pdf-converter",
   },
   {
+    category: "developer",
+    name: "Modbus RTU Log Decoder",
+    slug: "modbus-rtu-decoder",
+  },
+  {
     category: "science",
     name: "Molar Mass Calculator",
     slug: "molar-mass-calculator",
@@ -2478,6 +2523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "murmurhash3-x86-32-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "MuseScore Viewer",
+    slug: "musescore-viewer",
+  },
+  {
     category: "image",
     name: "MusicXML to Image Converter",
     slug: "musicxml-to-image-converter",
@@ -2513,6 +2563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "developer",
+    name: "NetCDF Classic Viewer",
+    slug: "netcdf-classic-viewer",
+  },
+  {
     category: "document",
     name: "NFO Viewer",
     slug: "nfo-viewer",
@@ -2526,6 +2581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ipfs",
     name: "NFT Metadata Viewer",
     slug: "nft-metadata-viewer",
+  },
+  {
+    category: "image",
+    name: "NIfTI Viewer",
+    slug: "nifti-viewer",
   },
   {
     category: "geo",
@@ -2561,6 +2621,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "OBJ Viewer",
     slug: "obj-viewer",
+  },
+  {
+    category: "document",
+    name: "ODP Viewer",
+    slug: "odp-viewer",
   },
   {
     category: "spreadsheet",
@@ -2691,6 +2756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "PDF Bookmark Editor",
     slug: "pdf-bookmark-editor",
+  },
+  {
+    category: "image",
+    name: "PDF-Compatible AI Viewer",
+    slug: "pdf-compatible-ai-viewer",
   },
   {
     category: "pdf",
@@ -3766,6 +3836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "USB Device Inspector",
     slug: "usb-device-inspector",
+  },
+  {
+    category: "3d-cad",
+    name: "USDZ Viewer",
+    slug: "usdz-viewer",
   },
   {
     category: "web",

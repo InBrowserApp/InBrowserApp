@@ -28,6 +28,7 @@ export function DocumentWorkspace({
   accept,
   active,
   fitContent = false,
+  minHeight = 400,
   lang,
   messages: m,
   children,
@@ -41,6 +42,7 @@ export function DocumentWorkspace({
   accept: string
   active: boolean
   fitContent?: boolean
+  minHeight?: number
   lang?: string
   messages: Messages
   children: ReactNode
@@ -76,7 +78,7 @@ export function DocumentWorkspace({
     const dialog = frame.current!
     function resize() {
       const top = dialog.getBoundingClientRect().top + window.scrollY
-      setHeight(Math.max(400, window.innerHeight - top - 24))
+      setHeight(Math.max(minHeight, window.innerHeight - top - 24))
     }
     resize()
     const observer = new ResizeObserver(resize)
@@ -86,7 +88,7 @@ export function DocumentWorkspace({
       observer.disconnect()
       window.removeEventListener("resize", resize)
     }
-  }, [focused, active, fitContent, frame])
+  }, [focused, active, fitContent, frame, minHeight])
   const unit =
     file && file.size >= 1024 * 1024
       ? "megabyte"

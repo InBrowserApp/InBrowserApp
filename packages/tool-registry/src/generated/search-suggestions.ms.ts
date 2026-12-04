@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "argon2-hash-password-verifier",
   },
   {
+    category: "developer",
+    name: "Pemapar Arrow & Feather",
+    slug: "arrow-ipc-viewer",
+  },
+  {
     category: "text",
     name: "Penjana Seni ASCII",
     slug: "ascii-art-generator",
@@ -474,6 +479,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Pemapar BVH",
+    slug: "bvh-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "Pengukuran CAD 2D",
     slug: "cad-measurement",
   },
@@ -551,6 +561,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Penghurai Sijil X.509 & Kunci Awam",
     slug: "certificate-public-key-parser",
+  },
+  {
+    category: "developer",
+    name: "Penukar CHD ke BIN/CUE",
+    slug: "chd-to-bin-cue-converter",
   },
   {
     category: "science",
@@ -876,6 +891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Penyemak Pakej DCP",
     slug: "dcp-package-checker",
+  },
+  {
+    category: "image",
+    name: "Pemapar Tekstur DDS / KTX2",
+    slug: "dds-ktx2-viewer",
   },
   {
     category: "device",
@@ -1273,6 +1293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fit-viewer",
   },
   {
+    category: "developer",
+    name: "Pemapar FITS",
+    slug: "fits-viewer",
+  },
+  {
     category: "3d-cad",
     name: "Pengukuran Pelan Lantai Mengikut Skala",
     slug: "floor-plan-measurement",
@@ -1291,6 +1316,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Pembanding Folder",
     slug: "folder-compare",
+  },
+  {
+    category: "web",
+    name: "Pemapar Fail Fon",
+    slug: "font-file-viewer",
   },
   {
     category: "web",
@@ -1331,6 +1361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "device",
     name: "Penguji Alat Kawalan Permainan",
     slug: "gamepad-tester",
+  },
+  {
+    category: "3d-cad",
+    name: "Bandingkan Tetapan Slicer daripada G-code",
+    slug: "gcode-comparison",
   },
   {
     category: "3d-cad",
@@ -1546,6 +1581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Pembersih Fail HAR",
     slug: "har-sanitizer",
+  },
+  {
+    category: "developer",
+    name: "Pemapar HDF5",
+    slug: "hdf5-viewer",
   },
   {
     category: "developer",
@@ -2413,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mobi-to-pdf-converter",
   },
   {
+    category: "developer",
+    name: "Penyahkod Log Modbus RTU",
+    slug: "modbus-rtu-decoder",
+  },
+  {
     category: "science",
     name: "Kalkulator jisim molar",
     slug: "molar-mass-calculator",
@@ -2478,6 +2523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "murmurhash3-x86-32-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "Pemapar MuseScore",
+    slug: "musescore-viewer",
+  },
+  {
     category: "image",
     name: "Penukar MusicXML kepada Imej",
     slug: "musicxml-to-image-converter",
@@ -2513,6 +2563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "developer",
+    name: "Pemapar NetCDF Classic",
+    slug: "netcdf-classic-viewer",
+  },
+  {
     category: "document",
     name: "Pemapar Fail NFO",
     slug: "nfo-viewer",
@@ -2526,6 +2581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ipfs",
     name: "Pemapar Metadata NFT",
     slug: "nft-metadata-viewer",
+  },
+  {
+    category: "image",
+    name: "Pemapar NIfTI",
+    slug: "nifti-viewer",
   },
   {
     category: "geo",
@@ -2561,6 +2621,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "Pemapar OBJ",
     slug: "obj-viewer",
+  },
+  {
+    category: "document",
+    name: "Pemapar ODP",
+    slug: "odp-viewer",
   },
   {
     category: "spreadsheet",
@@ -2691,6 +2756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "Penyunting Penanda Buku PDF",
     slug: "pdf-bookmark-editor",
+  },
+  {
+    category: "image",
+    name: "Pemapar AI Serasi PDF",
+    slug: "pdf-compatible-ai-viewer",
   },
   {
     category: "pdf",
@@ -3766,6 +3836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Pemeriksa peranti USB",
     slug: "usb-device-inspector",
+  },
+  {
+    category: "3d-cad",
+    name: "Pemapar USDZ",
+    slug: "usdz-viewer",
   },
   {
     category: "web",

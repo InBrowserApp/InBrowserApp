@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem kết cấu DDS / KTX2",
+  "description": "Mở kết cấu DDS và KTX2 trong trình duyệt. Kiểm tra kích thước pixel, xem trước màu trên nền bàn cờ và kiểm tra kênh alpha mà không cần tải tệp lên."
+}

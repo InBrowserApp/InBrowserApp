@@ -1,0 +1,4 @@
+{
+  "name": "عارض Arrow وFeather",
+  "description": "افتح ملفات Apache Arrow IPC وFeather v2 في متصفحك. تصفح الصفوف، وتحقق من أنواع الأعمدة والمخططات المتداخلة، واقرأ البيانات المضغوطة باستخدام LZ4 وZstandard."
+}

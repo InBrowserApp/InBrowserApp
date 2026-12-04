@@ -1,0 +1,4 @@
+{
+  "name": "ตัวดู Arrow และ Feather",
+  "description": "เปิดไฟล์ Apache Arrow IPC และ Feather v2 ในเบราว์เซอร์ เรียกดูแถว ตรวจสอบชนิดคอลัมน์และสคีมาที่ซ้อนกัน และอ่านข้อมูลที่บีบอัดด้วย LZ4 และ Zstandard"
+}

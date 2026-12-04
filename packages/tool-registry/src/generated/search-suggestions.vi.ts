@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "argon2-hash-password-verifier",
   },
   {
+    category: "developer",
+    name: "Trình xem Arrow & Feather",
+    slug: "arrow-ipc-viewer",
+  },
+  {
     category: "text",
     name: "Trình tạo ASCII Art",
     slug: "ascii-art-generator",
@@ -474,6 +479,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "Trình xem BVH",
+    slug: "bvh-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "Đo lường CAD 2D",
     slug: "cad-measurement",
   },
@@ -551,6 +561,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Trình phân tích chứng chỉ X.509 & khóa công khai",
     slug: "certificate-public-key-parser",
+  },
+  {
+    category: "developer",
+    name: "Trình chuyển CHD sang BIN/CUE",
+    slug: "chd-to-bin-cue-converter",
   },
   {
     category: "science",
@@ -876,6 +891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Kiểm tra gói DCP",
     slug: "dcp-package-checker",
+  },
+  {
+    category: "image",
+    name: "Trình xem kết cấu DDS / KTX2",
+    slug: "dds-ktx2-viewer",
   },
   {
     category: "device",
@@ -1273,6 +1293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fit-viewer",
   },
   {
+    category: "developer",
+    name: "Trình xem FITS",
+    slug: "fits-viewer",
+  },
+  {
     category: "3d-cad",
     name: "Đo mặt bằng theo tỷ lệ",
     slug: "floor-plan-measurement",
@@ -1291,6 +1316,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Trình so sánh thư mục",
     slug: "folder-compare",
+  },
+  {
+    category: "web",
+    name: "Trình xem tệp phông chữ",
+    slug: "font-file-viewer",
   },
   {
     category: "web",
@@ -1331,6 +1361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "device",
     name: "Kiểm tra tay cầm chơi game",
     slug: "gamepad-tester",
+  },
+  {
+    category: "3d-cad",
+    name: "So sánh thiết lập cắt lớp trong G-code",
+    slug: "gcode-comparison",
   },
   {
     category: "3d-cad",
@@ -1546,6 +1581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "Công cụ làm sạch tệp HAR",
     slug: "har-sanitizer",
+  },
+  {
+    category: "developer",
+    name: "Trình xem HDF5",
+    slug: "hdf5-viewer",
   },
   {
     category: "developer",
@@ -2413,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mobi-to-pdf-converter",
   },
   {
+    category: "developer",
+    name: "Trình giải mã nhật ký Modbus RTU",
+    slug: "modbus-rtu-decoder",
+  },
+  {
     category: "science",
     name: "Máy tính khối lượng mol",
     slug: "molar-mass-calculator",
@@ -2478,6 +2523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "murmurhash3-x86-32-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "Trình xem MuseScore",
+    slug: "musescore-viewer",
+  },
+  {
     category: "image",
     name: "Chuyển MusicXML sang ảnh",
     slug: "musicxml-to-image-converter",
@@ -2513,6 +2563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "developer",
+    name: "Trình xem NetCDF Classic",
+    slug: "netcdf-classic-viewer",
+  },
+  {
     category: "document",
     name: "Trình xem NFO",
     slug: "nfo-viewer",
@@ -2526,6 +2581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ipfs",
     name: "Trình xem siêu dữ liệu NFT",
     slug: "nft-metadata-viewer",
+  },
+  {
+    category: "image",
+    name: "Trình xem NIfTI",
+    slug: "nifti-viewer",
   },
   {
     category: "geo",
@@ -2561,6 +2621,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "Trình xem OBJ",
     slug: "obj-viewer",
+  },
+  {
+    category: "document",
+    name: "Trình xem ODP",
+    slug: "odp-viewer",
   },
   {
     category: "spreadsheet",
@@ -2691,6 +2756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "Trình chỉnh sửa dấu trang PDF",
     slug: "pdf-bookmark-editor",
+  },
+  {
+    category: "image",
+    name: "Trình xem AI tương thích PDF",
+    slug: "pdf-compatible-ai-viewer",
   },
   {
     category: "pdf",
@@ -3766,6 +3836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Công cụ kiểm tra thiết bị USB",
     slug: "usb-device-inspector",
+  },
+  {
+    category: "3d-cad",
+    name: "Trình xem USDZ",
+    slug: "usdz-viewer",
   },
   {
     category: "web",

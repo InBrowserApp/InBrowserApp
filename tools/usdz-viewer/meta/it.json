@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore USDZ",
+  "description": "Apri modelli 3D in formato USDZ nel browser. Ruota il modello e usa lo zoom per esaminare geometria, materiali supportati e texture incorporate senza inviare il file a un server."
+}

@@ -140,6 +140,23 @@ const formats = {
       )
     },
   },
+  usdz: {
+    extensions: [".usdz"],
+    example: {
+      name: "desk-organizer.usdz",
+      async read() {
+        const { default: url } = await import("./desk-organizer.usdz?url")
+        const response = await fetch(url)
+        if (!response.ok) throw new Error("Could not read the example")
+        return response.blob()
+      },
+    },
+    zUp: false,
+    async parse(file) {
+      const { loadUsdz } = await import("@workspace/model-mesh/usdz")
+      return loadUsdz(file)
+    },
+  },
   "3mf": {
     extensions: [".3mf"],
     unit: "millimeter",

@@ -1,0 +1,4 @@
+{
+  "name": "Confronto delle impostazioni di slicing da G-code",
+  "description": "Confronta due file G-code per stampa 3D. Controlla le differenze di tempo di stampa stimato, consumo di filamento, temperature, velocità di stampa e altezza strato nei file generati da Cura, PrusaSlicer, OrcaSlicer e Bambu Studio."
+}

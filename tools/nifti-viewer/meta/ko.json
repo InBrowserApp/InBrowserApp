@@ -1,0 +1,4 @@
+{
+  "name": "NIfTI 뷰어",
+  "description": "브라우저에서 NIfTI-1 및 NIfTI-2 .nii와 .nii.gz 볼륨을 엽니다. 축상면, 관상면, 시상면 슬라이스를 살펴보고 차원과 복셀 간격을 확인하세요."
+}

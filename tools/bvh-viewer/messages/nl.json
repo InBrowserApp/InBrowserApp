@@ -1,0 +1,23 @@
+{
+  "open": "BVH-bestand openen",
+  "replace": "BVH-bestand vervangen",
+  "clear": "BVH-bestand sluiten",
+  "reader": "Voorbeeld van de bewegingsopname",
+  "focus": "Voorbeeld vergroten",
+  "exitFocus": "Vergrote weergave sluiten",
+  "releaseFile": "Laat los om de bewegingsopname te openen",
+  "drop": "Sleep een .bvh-bestand met bewegingsgegevens naar deze plek",
+  "privacy": "Je bestand blijft in deze browser.",
+  "example": "Voorbeeld proberen",
+  "loading": "Bewegingsopname openen…",
+  "invalid": "De bewegingsopname kon niet worden geopend. Kies een leesbaar .bvh-bestand met animatieframes.",
+  "renderError": "Het 3D-voorbeeld kon niet worden gestart. Probeer een browser die WebGL ondersteunt.",
+  "play": "Afspelen",
+  "pause": "Pauzeren",
+  "timeline": "Animatietijdlijn",
+  "frame": "Frame {current} van {total}",
+  "frameRate": "{rate} fps",
+  "fit": "Hele model tonen",
+  "zoomIn": "Inzoomen",
+  "zoomOut": "Uitzoomen"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Visor de texturas DDS y KTX2",
+  "description": "Abre texturas DDS y KTX2 en el navegador. Consulta sus dimensiones en píxeles, previsualiza el color sobre un tablero de cuadros e inspecciona el canal alfa sin subir el archivo."
+}

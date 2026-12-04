@@ -1,0 +1,23 @@
+{
+  "open": "Textuur openen",
+  "replace": "Textuur vervangen",
+  "clear": "Textuur sluiten",
+  "reader": "Textuurviewer",
+  "focus": "Voorvertoning focussen",
+  "exitFocus": "Focusweergave sluiten",
+  "releaseFile": "Laat los om de textuur te openen",
+  "drop": "Sleep een .dds- of .ktx2-textuur hierheen",
+  "privacy": "Je bestand blijft in deze browser.",
+  "example": "Voorbeeld proberen",
+  "loading": "Textuur openen…",
+  "invalid": "Dit textuurbestand kon niet worden gelezen. Kies een geldig DDS- of KTX2-bestand.",
+  "unsupported": "Dit textuurtype of deze codering wordt niet ondersteund. Bekijk hieronder de ondersteunde formaten.",
+  "tooLarge": "Deze textuur is groter dan de maximale afmetingen die je browser ondersteunt.",
+  "renderError": "De textuur kon niet worden weergegeven. Probeer een browser die WebGL 2 en dit textuurformaat ondersteunt.",
+  "color": "Kleur",
+  "alpha": "Alfa",
+  "view": "Voorvertoningskanaal",
+  "dimensions": "{width} × {height} px",
+  "alphaLegend": "Zwart is transparant. Wit is dekkend.",
+  "colorLegend": "Het dambordpatroon geeft transparante gebieden aan."
+}

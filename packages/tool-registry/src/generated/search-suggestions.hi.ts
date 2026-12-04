@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "argon2-hash-password-verifier",
   },
   {
+    category: "developer",
+    name: "Arrow और Feather व्यूअर",
+    slug: "arrow-ipc-viewer",
+  },
+  {
     category: "text",
     name: "ASCII आर्ट जनरेटर",
     slug: "ascii-art-generator",
@@ -474,6 +479,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "BVH व्यूअर",
+    slug: "bvh-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "2D CAD माप",
     slug: "cad-measurement",
   },
@@ -551,6 +561,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "X.509 Certificate और Public Key Parser",
     slug: "certificate-public-key-parser",
+  },
+  {
+    category: "developer",
+    name: "CHD से BIN/CUE कन्वर्टर",
+    slug: "chd-to-bin-cue-converter",
   },
   {
     category: "science",
@@ -876,6 +891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "DCP पैकेज की जाँच",
     slug: "dcp-package-checker",
+  },
+  {
+    category: "image",
+    name: "DDS और KTX2 टेक्सचर व्यूअर",
+    slug: "dds-ktx2-viewer",
   },
   {
     category: "device",
@@ -1273,6 +1293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fit-viewer",
   },
   {
+    category: "developer",
+    name: "FITS व्यूअर",
+    slug: "fits-viewer",
+  },
+  {
     category: "3d-cad",
     name: "फ़्लोर प्लान का माप",
     slug: "floor-plan-measurement",
@@ -1291,6 +1316,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "फ़ोल्डर तुलना",
     slug: "folder-compare",
+  },
+  {
+    category: "web",
+    name: "फ़ॉन्ट फ़ाइल व्यूअर",
+    slug: "font-file-viewer",
   },
   {
     category: "web",
@@ -1331,6 +1361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "device",
     name: "गेमपैड टेस्टर",
     slug: "gamepad-tester",
+  },
+  {
+    category: "3d-cad",
+    name: "G-code स्लाइसर सेटिंग की तुलना",
+    slug: "gcode-comparison",
   },
   {
     category: "3d-cad",
@@ -1546,6 +1581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "HAR फ़ाइल क्लीनर",
     slug: "har-sanitizer",
+  },
+  {
+    category: "developer",
+    name: "HDF5 व्यूअर",
+    slug: "hdf5-viewer",
   },
   {
     category: "developer",
@@ -2413,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mobi-to-pdf-converter",
   },
   {
+    category: "developer",
+    name: "Modbus RTU लॉग डिकोडर",
+    slug: "modbus-rtu-decoder",
+  },
+  {
     category: "science",
     name: "मोलर द्रव्यमान कैलकुलेटर",
     slug: "molar-mass-calculator",
@@ -2478,6 +2523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "murmurhash3-x86-32-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "MuseScore व्यूअर",
+    slug: "musescore-viewer",
+  },
+  {
     category: "image",
     name: "MusicXML से इमेज कन्वर्टर",
     slug: "musicxml-to-image-converter",
@@ -2513,6 +2563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "developer",
+    name: "NetCDF Classic व्यूअर",
+    slug: "netcdf-classic-viewer",
+  },
+  {
     category: "document",
     name: "NFO फ़ाइल व्यूअर",
     slug: "nfo-viewer",
@@ -2526,6 +2581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ipfs",
     name: "NFT मेटाडेटा व्यूअर",
     slug: "nft-metadata-viewer",
+  },
+  {
+    category: "image",
+    name: "NIfTI व्यूअर",
+    slug: "nifti-viewer",
   },
   {
     category: "geo",
@@ -2561,6 +2621,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "OBJ व्यूअर",
     slug: "obj-viewer",
+  },
+  {
+    category: "document",
+    name: "ODP व्यूअर",
+    slug: "odp-viewer",
   },
   {
     category: "spreadsheet",
@@ -2691,6 +2756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "PDF बुकमार्क एडिटर",
     slug: "pdf-bookmark-editor",
+  },
+  {
+    category: "image",
+    name: "PDF-संगत AI व्यूअर",
+    slug: "pdf-compatible-ai-viewer",
   },
   {
     category: "pdf",
@@ -3766,6 +3836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "USB डिवाइस इंस्पेक्टर",
     slug: "usb-device-inspector",
+  },
+  {
+    category: "3d-cad",
+    name: "USDZ व्यूअर",
+    slug: "usdz-viewer",
   },
   {
     category: "web",

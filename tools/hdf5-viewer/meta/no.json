@@ -1,0 +1,4 @@
+{
+  "name": "HDF5-viser",
+  "description": "Åpne .h5- og .hdf5-filer i nettleseren. Utforsk grupper og datasett, les attributter og forhåndsvis utsnitt av flerdimensjonale arrayer lokalt."
+}

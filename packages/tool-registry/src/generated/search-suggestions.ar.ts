@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "argon2-hash-password-verifier",
   },
   {
+    category: "developer",
+    name: "عارض Arrow وFeather",
+    slug: "arrow-ipc-viewer",
+  },
+  {
     category: "text",
     name: "مولّد فن ASCII",
     slug: "ascii-art-generator",
@@ -474,6 +479,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "عارض BVH",
+    slug: "bvh-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "القياس في رسومات CAD ثنائية الأبعاد",
     slug: "cad-measurement",
   },
@@ -551,6 +561,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "محلل شهادات X.509 والمفاتيح العامة",
     slug: "certificate-public-key-parser",
+  },
+  {
+    category: "developer",
+    name: "تحويل CHD إلى BIN/CUE",
+    slug: "chd-to-bin-cue-converter",
   },
   {
     category: "science",
@@ -876,6 +891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "فاحص حزم السينما الرقمية (DCP)",
     slug: "dcp-package-checker",
+  },
+  {
+    category: "image",
+    name: "عارض خامات DDS وKTX2",
+    slug: "dds-ktx2-viewer",
   },
   {
     category: "device",
@@ -1273,6 +1293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fit-viewer",
   },
   {
+    category: "developer",
+    name: "عارض FITS",
+    slug: "fits-viewer",
+  },
+  {
     category: "3d-cad",
     name: "قياس مخطط الطابق",
     slug: "floor-plan-measurement",
@@ -1291,6 +1316,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "مقارنة المجلدات",
     slug: "folder-compare",
+  },
+  {
+    category: "web",
+    name: "عارض ملفات الخطوط",
+    slug: "font-file-viewer",
   },
   {
     category: "web",
@@ -1331,6 +1361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "device",
     name: "اختبار يد التحكم",
     slug: "gamepad-tester",
+  },
+  {
+    category: "3d-cad",
+    name: "مقارنة إعدادات التقطيع في ملفات ⁦G-code⁩",
+    slug: "gcode-comparison",
   },
   {
     category: "3d-cad",
@@ -1546,6 +1581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "منظّف ملفات HAR",
     slug: "har-sanitizer",
+  },
+  {
+    category: "developer",
+    name: "عارض HDF5",
+    slug: "hdf5-viewer",
   },
   {
     category: "developer",
@@ -2413,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mobi-to-pdf-converter",
   },
   {
+    category: "developer",
+    name: "محلّل سجلات ⁦Modbus RTU⁩",
+    slug: "modbus-rtu-decoder",
+  },
+  {
     category: "science",
     name: "حاسبة الكتلة المولية",
     slug: "molar-mass-calculator",
@@ -2478,6 +2523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "murmurhash3-x86-32-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "عارض MuseScore",
+    slug: "musescore-viewer",
+  },
+  {
     category: "image",
     name: "محوّل MusicXML إلى صور",
     slug: "musicxml-to-image-converter",
@@ -2513,6 +2563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "developer",
+    name: "عارض NetCDF Classic",
+    slug: "netcdf-classic-viewer",
+  },
+  {
     category: "document",
     name: "عارض ملفات NFO",
     slug: "nfo-viewer",
@@ -2526,6 +2581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ipfs",
     name: "عارض بيانات NFT الوصفية",
     slug: "nft-metadata-viewer",
+  },
+  {
+    category: "image",
+    name: "عارض NIfTI",
+    slug: "nifti-viewer",
   },
   {
     category: "geo",
@@ -2561,6 +2621,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "عارض OBJ",
     slug: "obj-viewer",
+  },
+  {
+    category: "document",
+    name: "عارض ODP",
+    slug: "odp-viewer",
   },
   {
     category: "spreadsheet",
@@ -2691,6 +2756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "محرر الإشارات المرجعية لملفات PDF",
     slug: "pdf-bookmark-editor",
+  },
+  {
+    category: "image",
+    name: "عارض ملفات AI المتوافقة مع PDF",
+    slug: "pdf-compatible-ai-viewer",
   },
   {
     category: "pdf",
@@ -3766,6 +3836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "فاحص أجهزة USB",
     slug: "usb-device-inspector",
+  },
+  {
+    category: "3d-cad",
+    name: "عارض USDZ",
+    slug: "usdz-viewer",
   },
   {
     category: "web",

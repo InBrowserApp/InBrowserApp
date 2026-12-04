@@ -1,0 +1,4 @@
+{
+  "name": "Penampil NetCDF Classic",
+  "description": "Buka file NetCDF Classic .nc di browser. Periksa variabel, dimensi, dan atribut CDF-1 dan CDF-2, serta lihat pratinjau nilai tersimpan pertama."
+}

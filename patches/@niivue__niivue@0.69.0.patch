@@ -1,0 +1,120 @@
+diff --git a/build/niivue/index.js b/build/niivue/index.js
+--- a/build/niivue/index.js
++++ b/build/niivue/index.js
+@@ -21752,5 +21752,5 @@
+       const vx32 = u32.length;
+       const img = new Float64Array(vx32);
+-      for (let i = 0; i < vx32 - 1; i++) {
++      for (let i = 0; i < vx32; i++) {
+         img[i] = u32[i];
+       }
+@@ -21764,5 +21764,5 @@
+       const vxi32 = i32.length;
+       const img = new Float64Array(vxi32);
+-      for (let i = 0; i < vxi32 - 1; i++) {
++      for (let i = 0; i < vxi32; i++) {
+         img[i] = i32[i];
+       }
+@@ -21776,5 +21776,5 @@
+       const vx = i64.length;
+       const img = new Float64Array(vx);
+-      for (let i = 0; i < vx - 1; i++) {
++      for (let i = 0; i < vx; i++) {
+         img[i] = Number(i64[i]);
+       }
+@@ -21790,5 +21790,5 @@
+       const img = new Float32Array(nvx);
+       let r = 0;
+-      for (let i = 0; i < nvx - 1; i++) {
++      for (let i = 0; i < nvx; i++) {
+         img[i] = f32[r];
+         imaginary[i] = f32[r + 1];
+@@ -36977,5 +36977,5 @@
+    */
+   dragEnterListener(e) {
+-    handleDragEnter(e);
++    if (this.opts.dragAndDropEnabled) handleDragEnter(e);
+   }
+   /**
+@@ -36984,5 +36984,5 @@
+    */
+   dragOverListener(e) {
+-    handleDragOver(e);
++    if (this.opts.dragAndDropEnabled) handleDragOver(e);
+   }
+   /**
+@@ -37227,9 +37227,9 @@
+       this.opts.showBoundsBorder = true;
+     }
++    if (!this.opts.dragAndDropEnabled) {
++      return;
++    }
+     e.stopPropagation();
+     e.preventDefault();
+-    if (!this.opts.dragAndDropEnabled) {
+-      return;
+-    }
+     const dt = e.dataTransfer;
+     if (!dt) {
+diff --git a/src/niivue/index.ts b/src/niivue/index.ts
+--- a/src/niivue/index.ts
++++ b/src/niivue/index.ts
+@@ -2583,5 +2583,5 @@
+      */
+     dragEnterListener(e: MouseEvent): void {
+-        FileLoader.handleDragEnter(e)
++        if (this.opts.dragAndDropEnabled) FileLoader.handleDragEnter(e)
+     }
+
+@@ -2591,5 +2591,5 @@
+      */
+     dragOverListener(e: MouseEvent): void {
+-        FileLoader.handleDragOver(e)
++        if (this.opts.dragAndDropEnabled) FileLoader.handleDragOver(e)
+     }
+
+@@ -2860,10 +2860,9 @@
+             this.opts.showBoundsBorder = true
+         }
++        if (!this.opts.dragAndDropEnabled) {
++            return
++        }
+         e.stopPropagation()
+         e.preventDefault()
+-        // don't do anything if drag and drop has been turned off
+-        if (!this.opts.dragAndDropEnabled) {
+-            return
+-        }
+         const dt = e.dataTransfer
+         if (!dt) {
+diff --git a/src/nvimage/ImageDataProcessor.ts b/src/nvimage/ImageDataProcessor.ts
+--- a/src/nvimage/ImageDataProcessor.ts
++++ b/src/nvimage/ImageDataProcessor.ts
+@@ -146,5 +146,5 @@
+             const vx32 = u32.length
+             const img = new Float64Array(vx32)
+-            for (let i = 0; i < vx32 - 1; i++) {
++            for (let i = 0; i < vx32; i++) {
+                 img[i] = u32[i]
+             }
+@@ -160,5 +160,5 @@
+             const vxi32 = i32.length
+             const img = new Float64Array(vxi32)
+-            for (let i = 0; i < vxi32 - 1; i++) {
++            for (let i = 0; i < vxi32; i++) {
+                 img[i] = i32[i]
+             }
+@@ -174,5 +174,5 @@
+             const vx = i64.length
+             const img = new Float64Array(vx)
+-            for (let i = 0; i < vx - 1; i++) {
++            for (let i = 0; i < vx; i++) {
+                 img[i] = Number(i64[i])
+             }
+@@ -190,5 +190,5 @@
+             const img = new Float32Array(nvx)
+             let r = 0
+-            for (let i = 0; i < nvx - 1; i++) {
++            for (let i = 0; i < nvx; i++) {
+                 img[i] = f32[r]
+                 imaginary[i] = f32[r + 1]

@@ -1,0 +1,4 @@
+{
+  "name": "BVH-viser",
+  "description": "Spill av bevegelsesopptak i BVH-format i nettleseren. Bla mellom bilderuter, sjekk antall bilderuter og bildefrekvens, og roter eller zoom inn på 3D-skjelettet."
+}

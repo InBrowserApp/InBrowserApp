@@ -1,0 +1,4 @@
+{
+  "name": "NIfTI Viewer",
+  "description": "Open NIfTI-1 and NIfTI-2 .nii and .nii.gz volumes in your browser. Browse axial, coronal, and sagittal slices and check dimensions and voxel spacing."
+}

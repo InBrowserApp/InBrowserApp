@@ -1,0 +1,4 @@
+{
+  "name": "Visor FITS",
+  "description": "Abre archivos FITS astronómicos (.fits, .fit, .fts) en el navegador. Visualiza imágenes y planos de cubos, ajusta el rango de grises y busca en las cabeceras FITS por HDU."
+}

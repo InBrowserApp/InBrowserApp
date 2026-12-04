@@ -188,6 +188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "argon2-hash-password-verifier",
   },
   {
+    category: "developer",
+    name: "Arrow 및 Feather 뷰어",
+    slug: "arrow-ipc-viewer",
+  },
+  {
     category: "text",
     name: "ASCII 아트 생성기",
     slug: "ascii-art-generator",
@@ -474,6 +479,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "3d-cad",
+    name: "BVH 뷰어",
+    slug: "bvh-viewer",
+  },
+  {
+    category: "3d-cad",
     name: "2D CAD 측정",
     slug: "cad-measurement",
   },
@@ -551,6 +561,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "X.509 인증서 및 공개 키 파서",
     slug: "certificate-public-key-parser",
+  },
+  {
+    category: "developer",
+    name: "CHD → BIN/CUE 변환기",
+    slug: "chd-to-bin-cue-converter",
   },
   {
     category: "science",
@@ -876,6 +891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "DCP 검사기",
     slug: "dcp-package-checker",
+  },
+  {
+    category: "image",
+    name: "DDS / KTX2 텍스처 뷰어",
+    slug: "dds-ktx2-viewer",
   },
   {
     category: "device",
@@ -1273,6 +1293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fit-viewer",
   },
   {
+    category: "developer",
+    name: "FITS 뷰어",
+    slug: "fits-viewer",
+  },
+  {
     category: "3d-cad",
     name: "평면도 축척 측정",
     slug: "floor-plan-measurement",
@@ -1291,6 +1316,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "폴더 비교",
     slug: "folder-compare",
+  },
+  {
+    category: "web",
+    name: "글꼴 파일 뷰어",
+    slug: "font-file-viewer",
   },
   {
     category: "web",
@@ -1331,6 +1361,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "device",
     name: "게임패드 테스터",
     slug: "gamepad-tester",
+  },
+  {
+    category: "3d-cad",
+    name: "G-code 슬라이서 설정 비교",
+    slug: "gcode-comparison",
   },
   {
     category: "3d-cad",
@@ -1546,6 +1581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "network",
     name: "HAR 민감 정보 제거 도구",
     slug: "har-sanitizer",
+  },
+  {
+    category: "developer",
+    name: "HDF5 뷰어",
+    slug: "hdf5-viewer",
   },
   {
     category: "developer",
@@ -2413,6 +2453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mobi-to-pdf-converter",
   },
   {
+    category: "developer",
+    name: "Modbus RTU 로그 디코더",
+    slug: "modbus-rtu-decoder",
+  },
+  {
     category: "science",
     name: "몰 질량 계산기",
     slug: "molar-mass-calculator",
@@ -2478,6 +2523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "murmurhash3-x86-32-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "MuseScore 뷰어",
+    slug: "musescore-viewer",
+  },
+  {
     category: "image",
     name: "MusicXML 이미지 변환기",
     slug: "musicxml-to-image-converter",
@@ -2513,6 +2563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nanoid-generator",
   },
   {
+    category: "developer",
+    name: "NetCDF Classic 뷰어",
+    slug: "netcdf-classic-viewer",
+  },
+  {
     category: "document",
     name: "NFO 뷰어",
     slug: "nfo-viewer",
@@ -2526,6 +2581,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "ipfs",
     name: "NFT 메타데이터 뷰어",
     slug: "nft-metadata-viewer",
+  },
+  {
+    category: "image",
+    name: "NIfTI 뷰어",
+    slug: "nifti-viewer",
   },
   {
     category: "geo",
@@ -2561,6 +2621,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "OBJ 뷰어",
     slug: "obj-viewer",
+  },
+  {
+    category: "document",
+    name: "ODP 뷰어",
+    slug: "odp-viewer",
   },
   {
     category: "spreadsheet",
@@ -2691,6 +2756,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "pdf",
     name: "PDF 책갈피 편집기",
     slug: "pdf-bookmark-editor",
+  },
+  {
+    category: "image",
+    name: "PDF 호환 AI 뷰어",
+    slug: "pdf-compatible-ai-viewer",
   },
   {
     category: "pdf",
@@ -3766,6 +3836,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "USB 기기 검사기",
     slug: "usb-device-inspector",
+  },
+  {
+    category: "3d-cad",
+    name: "USDZ 뷰어",
+    slug: "usdz-viewer",
   },
   {
     category: "web",

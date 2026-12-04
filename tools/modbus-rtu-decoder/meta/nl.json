@@ -1,0 +1,4 @@
+{
+  "name": "Modbus RTU-logdecoder",
+  "description": "Decodeer vastgelegde Modbus RTU-frames in hexformaat in je browser. Bekijk apparaatadressen, functiecodes, registerwaarden, uitzonderingsantwoorden en CRC-resultaten."
+}

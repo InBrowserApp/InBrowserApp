@@ -1,0 +1,23 @@
+{
+  "open": "Åpne BVH-fil",
+  "replace": "Bytt BVH-fil",
+  "clear": "Lukk BVH-filen",
+  "reader": "Forhåndsvisning av bevegelsesopptaket",
+  "focus": "Forstørr forhåndsvisningen",
+  "exitFocus": "Avslutt forstørret visning",
+  "releaseFile": "Slipp for å åpne bevegelsesopptaket",
+  "drop": "Slipp en .bvh-fil med bevegelsesdata her",
+  "privacy": "Filen din blir i denne nettleseren.",
+  "example": "Prøv et eksempel",
+  "loading": "Åpner bevegelsesopptaket …",
+  "invalid": "Kunne ikke åpne bevegelsesopptaket. Velg en lesbar .bvh-fil med bilderuter.",
+  "renderError": "Kunne ikke starte 3D-forhåndsvisningen. Prøv en nettleser med støtte for WebGL.",
+  "play": "Spill",
+  "pause": "Pause",
+  "timeline": "Tidslinje for animasjonen",
+  "frame": "Bilderute {current} av {total}",
+  "frameRate": "{rate} fps",
+  "fit": "Vis hele modellen",
+  "zoomIn": "Zoom inn",
+  "zoomOut": "Zoom ut"
+}

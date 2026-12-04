@@ -1,0 +1,4 @@
+{
+  "name": "G-code 切片设置比较",
+  "description": "并排比较两个 3D 打印 G-code 文件，查看 Cura、PrusaSlicer、OrcaSlicer 和 Bambu Studio 记录的预计打印时间、耗材用量、温度、打印速度和层高差异。"
+}

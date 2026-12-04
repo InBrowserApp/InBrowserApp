@@ -55,6 +55,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "argon2-hash-password": () => import("@tool/argon2-hash-password/page"),
   "argon2-hash-password-verifier": () =>
     import("@tool/argon2-hash-password-verifier/page"),
+  "arrow-ipc-viewer": () => import("@tool/arrow-ipc-viewer/page"),
   "ascii-art-generator": () => import("@tool/ascii-art-generator/page"),
   "asciidoc-to-html-converter": () =>
     import("@tool/asciidoc-to-html-converter/page"),
@@ -128,6 +129,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "bulk-barcode-scanner": () => import("@tool/bulk-barcode-scanner/page"),
   "business-days-calculator": () =>
     import("@tool/business-days-calculator/page"),
+  "bvh-viewer": () => import("@tool/bvh-viewer/page"),
   "cad-measurement": () => import("@tool/cad-measurement/page"),
   "caj-to-pdf-converter": () => import("@tool/caj-to-pdf-converter/page"),
   "caj-viewer": () => import("@tool/caj-viewer/page"),
@@ -146,6 +148,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "cbz-to-pdf-converter": () => import("@tool/cbz-to-pdf-converter/page"),
   "certificate-public-key-parser": () =>
     import("@tool/certificate-public-key-parser/page"),
+  "chd-to-bin-cue-converter": () =>
+    import("@tool/chd-to-bin-cue-converter/page"),
   "chemical-equation-balancer": () =>
     import("@tool/chemical-equation-balancer/page"),
   "chemical-equation-editor": () =>
@@ -232,6 +236,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "date-age-calculator": () => import("@tool/date-age-calculator/page"),
   "dc-circuit-lab": () => import("@tool/dc-circuit-lab/page"),
   "dcp-package-checker": () => import("@tool/dcp-package-checker/page"),
+  "dds-ktx2-viewer": () => import("@tool/dds-ktx2-viewer/page"),
   "dead-pixel-test": () => import("@tool/dead-pixel-test/page"),
   "delta-e-2000-calculator": () => import("@tool/delta-e-2000-calculator/page"),
   "dem-elevation-profile": () => import("@tool/dem-elevation-profile/page"),
@@ -327,11 +332,13 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "finger-joint-box-generator": () =>
     import("@tool/finger-joint-box-generator/page"),
   "fit-viewer": () => import("@tool/fit-viewer/page"),
+  "fits-viewer": () => import("@tool/fits-viewer/page"),
   "floor-plan-measurement": () => import("@tool/floor-plan-measurement/page"),
   "floppy-disk-image-viewer": () =>
     import("@tool/floppy-disk-image-viewer/page"),
   "focal-length-simulator": () => import("@tool/focal-length-simulator/page"),
   "folder-compare": () => import("@tool/folder-compare/page"),
+  "font-file-viewer": () => import("@tool/font-file-viewer/page"),
   "font-glyph-checker": () => import("@tool/font-glyph-checker/page"),
   "font-subset-generator": () => import("@tool/font-subset-generator/page"),
   "font-to-woff2": () => import("@tool/font-to-woff2/page"),
@@ -341,6 +348,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "fraction-calculator": () => import("@tool/fraction-calculator/page"),
   "fuse-bead-pattern-maker": () => import("@tool/fuse-bead-pattern-maker/page"),
   "gamepad-tester": () => import("@tool/gamepad-tester/page"),
+  "gcode-comparison": () => import("@tool/gcode-comparison/page"),
   "gcode-viewer": () => import("@tool/gcode-viewer/page"),
   "geojson-geometry-editor": () => import("@tool/geojson-geometry-editor/page"),
   "geojson-reprojector": () => import("@tool/geojson-reprojector/page"),
@@ -391,6 +399,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "har-analyzer": () => import("@tool/har-analyzer/page"),
   "har-compare": () => import("@tool/har-compare/page"),
   "har-sanitizer": () => import("@tool/har-sanitizer/page"),
+  "hdf5-viewer": () => import("@tool/hdf5-viewer/page"),
   "hex-editor": () => import("@tool/hex-editor/page"),
   "hid-report-viewer": () => import("@tool/hid-report-viewer/page"),
   "highwayhash-hash-text-or-file": () =>
@@ -603,6 +612,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "mobi-reader": () => import("@tool/mobi-reader/page"),
   "mobi-to-epub-converter": () => import("@tool/mobi-to-epub-converter/page"),
   "mobi-to-pdf-converter": () => import("@tool/mobi-to-pdf-converter/page"),
+  "modbus-rtu-decoder": () => import("@tool/modbus-rtu-decoder/page"),
   "molar-mass-calculator": () => import("@tool/molar-mass-calculator/page"),
   "molecular-structure-viewer": () =>
     import("@tool/molecular-structure-viewer/page"),
@@ -621,6 +631,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/murmurhash3-x86-128-hash-text-or-file/page"),
   "murmurhash3-x86-32-hash-text-or-file": () =>
     import("@tool/murmurhash3-x86-32-hash-text-or-file/page"),
+  "musescore-viewer": () => import("@tool/musescore-viewer/page"),
   "musicxml-to-image-converter": () =>
     import("@tool/musicxml-to-image-converter/page"),
   "musicxml-to-midi-converter": () =>
@@ -631,10 +642,12 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "musicxml-viewer": () => import("@tool/musicxml-viewer/page"),
   "my-ip-address": () => import("@tool/my-ip-address/page"),
   "nanoid-generator": () => import("@tool/nanoid-generator/page"),
+  "netcdf-classic-viewer": () => import("@tool/netcdf-classic-viewer/page"),
   "nfo-viewer": () => import("@tool/nfo-viewer/page"),
   "nft-metadata-batch-checker": () =>
     import("@tool/nft-metadata-batch-checker/page"),
   "nft-metadata-viewer": () => import("@tool/nft-metadata-viewer/page"),
+  "nifti-viewer": () => import("@tool/nifti-viewer/page"),
   "nmea-to-gpx-converter": () => import("@tool/nmea-to-gpx-converter/page"),
   "notebook-export": () => import("@tool/notebook-export/page"),
   "notebook-viewer": () => import("@tool/notebook-viewer/page"),
@@ -643,6 +656,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/numbers-to-xlsx-converter/page"),
   "obj-to-stl-converter": () => import("@tool/obj-to-stl-converter/page"),
   "obj-viewer": () => import("@tool/obj-viewer/page"),
+  "odp-viewer": () => import("@tool/odp-viewer/page"),
   "ods-to-xlsx-converter": () => import("@tool/ods-to-xlsx-converter/page"),
   "odt-docx-converter": () => import("@tool/odt-docx-converter/page"),
   "odt-to-pdf-converter": () => import("@tool/odt-to-pdf-converter/page"),
@@ -674,6 +688,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pdf-booklet-pages-per-sheet": () =>
     import("@tool/pdf-booklet-pages-per-sheet/page"),
   "pdf-bookmark-editor": () => import("@tool/pdf-bookmark-editor/page"),
+  "pdf-compatible-ai-viewer": () =>
+    import("@tool/pdf-compatible-ai-viewer/page"),
   "pdf-compressor": () => import("@tool/pdf-compressor/page"),
   "pdf-form-filler": () => import("@tool/pdf-form-filler/page"),
   "pdf-form-to-excel": () => import("@tool/pdf-form-to-excel/page"),
@@ -945,6 +961,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "url-parser-builder": () => import("@tool/url-parser-builder/page"),
   "url-tracking-cleaner": () => import("@tool/url-tracking-cleaner/page"),
   "usb-device-inspector": () => import("@tool/usb-device-inspector/page"),
+  "usdz-viewer": () => import("@tool/usdz-viewer/page"),
   "user-agent-parser": () => import("@tool/user-agent-parser/page"),
   "utm-link-builder": () => import("@tool/utm-link-builder/page"),
   "uuid-base64-hex-decimal-octal-binary-converter": () =>

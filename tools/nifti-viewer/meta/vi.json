@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem NIfTI",
+  "description": "Mở khối dữ liệu NIfTI-1 và NIfTI-2 dạng .nii và .nii.gz trong trình duyệt. Duyệt lát cắt axial, coronal, sagittal và kiểm tra kích thước cùng khoảng cách voxel."
+}

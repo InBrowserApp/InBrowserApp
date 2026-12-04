@@ -1,0 +1,14 @@
+{
+  "chooseFile": "Chọn tệp CHD",
+  "changeFile": "Chọn tệp CHD khác",
+  "dropHint": "Hoặc thả ảnh đĩa CD vào đây",
+  "convert": "Chuyển sang BIN/CUE",
+  "working": "Đang chuyển đổi ảnh đĩa CD…",
+  "cancel": "Hủy",
+  "ready": "Sẵn sàng tải xuống",
+  "keepTogether": "Lưu cả hai tệp trong cùng thư mục rồi mở tệp CUE.",
+  "download": "Tải xuống",
+  "wrongExtension": "Chọn tệp có phần mở rộng .chd.",
+  "conversionError": "Không chuyển đổi được tệp CHD này. Hãy kiểm tra xem đây có phải là ảnh đĩa CD hoàn chỉnh hay không rồi thử lại.",
+  "engineLicenses": "Giấy phép của bộ chuyển đổi"
+}

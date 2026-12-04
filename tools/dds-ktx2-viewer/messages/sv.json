@@ -1,0 +1,23 @@
+{
+  "open": "Öppna textur",
+  "replace": "Byt textur",
+  "clear": "Stäng textur",
+  "reader": "Texturvisare",
+  "focus": "Fokusera förhandsvisningen",
+  "exitFocus": "Stäng fokusvyn",
+  "releaseFile": "Släpp för att öppna texturen",
+  "drop": "Släpp en .dds- eller .ktx2-textur här",
+  "privacy": "Filen stannar i den här webbläsaren.",
+  "example": "Prova ett exempel",
+  "loading": "Öppnar texturen…",
+  "invalid": "Texturfilen kunde inte läsas. Välj en giltig DDS- eller KTX2-fil.",
+  "unsupported": "Den här texturtypen eller kodningen stöds inte. Se vilka format som stöds nedan.",
+  "tooLarge": "Texturen överskrider de största mått som webbläsaren stöder.",
+  "renderError": "Texturen kunde inte visas. Prova en webbläsare som stöder WebGL 2 och texturformatet.",
+  "color": "Färg",
+  "alpha": "Alfa",
+  "view": "Förhandsvisad kanal",
+  "dimensions": "{width} × {height} px",
+  "alphaLegend": "Svart är genomskinligt. Vitt är ogenomskinligt.",
+  "colorLegend": "Rutnätet visar genomskinliga områden."
+}

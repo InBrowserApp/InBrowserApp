@@ -4,6 +4,8 @@ import { isolatedConverter } from "../apps/web/build/isolated-converter.mjs"
 
 test.each([
   "/tools/ppt-to-pdf-converter/",
+  "/tools/odp-viewer/",
+  "/zh-CN/tools/odp-viewer/",
   "/tools/odt-to-pdf-converter/",
   "/tools/rtf-to-pdf-converter/",
   "/ar/tools/rtf-to-pdf-converter/",

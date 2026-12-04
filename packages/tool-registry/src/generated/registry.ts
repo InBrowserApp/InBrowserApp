@@ -4907,6 +4907,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["argon2-hash-password", "password-strength-checker"],
   },
   {
+    slug: "arrow-ipc-viewer",
+    category: "developer",
+    icon: "table-2",
+    tags: [
+      "arrow",
+      "arrow ipc",
+      "apache arrow",
+      "feather",
+      "schema",
+      "data",
+      "table",
+    ],
+    locales: {
+      ar: {
+        name: "عارض Arrow وFeather",
+        description:
+          "افتح ملفات Apache Arrow IPC وFeather v2 في متصفحك. تصفح الصفوف، وتحقق من أنواع الأعمدة والمخططات المتداخلة، واقرأ البيانات المضغوطة باستخدام LZ4 وZstandard.",
+      },
+      de: {
+        name: "Arrow- und Feather-Viewer",
+        description:
+          "Apache Arrow IPC- und Feather-v2-Dateien im Browser öffnen. Zeilen durchsuchen, Spaltentypen und verschachtelte Schemas prüfen sowie LZ4- und Zstandard-komprimierte Daten lesen.",
+      },
+      en: {
+        name: "Arrow & Feather Viewer",
+        description:
+          "Open Apache Arrow IPC and Feather v2 files in your browser. Browse rows, check column types and nested schemas, and read LZ4 and Zstandard compressed data.",
+      },
+      es: {
+        name: "Visor de Arrow y Feather",
+        description:
+          "Abre archivos Apache Arrow IPC y Feather v2 en el navegador. Explora filas, consulta los tipos de columna y los esquemas anidados, y lee datos comprimidos con LZ4 y Zstandard.",
+      },
+      fr: {
+        name: "Visionneuse Arrow et Feather",
+        description:
+          "Ouvrez des fichiers Apache Arrow IPC et Feather v2 dans votre navigateur. Parcourez les lignes, vérifiez les types de colonnes et les schémas imbriqués, et lisez les données compressées avec LZ4 et Zstandard.",
+      },
+      he: {
+        name: "מציג Arrow ו-Feather",
+        description:
+          "פתיחת קובצי Apache Arrow IPC ו-Feather v2 בדפדפן. אפשר לעיין בשורות, לבדוק סוגי עמודות וסכימות מקוננות ולקרוא נתונים דחוסים באמצעות LZ4 ו-Zstandard.",
+      },
+      hi: {
+        name: "Arrow और Feather व्यूअर",
+        description:
+          "अपने ब्राउज़र में Apache Arrow IPC और Feather v2 फ़ाइलें खोलें। पंक्तियाँ देखें, कॉलम के प्रकार और नेस्टेड स्कीमा जाँचें और LZ4 तथा Zstandard से संपीड़ित डेटा पढ़ें।",
+      },
+      id: {
+        name: "Penampil Arrow & Feather",
+        description:
+          "Buka file Apache Arrow IPC dan Feather v2 di browser Anda. Jelajahi baris, periksa jenis kolom dan skema bertingkat, serta baca data yang dikompresi dengan LZ4 dan Zstandard.",
+      },
+      it: {
+        name: "Visualizzatore Arrow e Feather",
+        description:
+          "Apri file Apache Arrow IPC e Feather v2 nel browser. Esplora le righe, controlla i tipi di colonna e gli schemi annidati e leggi i dati compressi con LZ4 e Zstandard.",
+      },
+      ja: {
+        name: "Arrow & Feather ビューアー",
+        description:
+          "ブラウザーで Apache Arrow IPC および Feather v2 ファイルを開きます。行の閲覧、列の型や入れ子のスキーマの確認、LZ4 と Zstandard で圧縮されたデータの読み取りができます。",
+      },
+      ko: {
+        name: "Arrow 및 Feather 뷰어",
+        description:
+          "브라우저에서 Apache Arrow IPC 및 Feather v2 파일을 엽니다. 행을 탐색하고 열 형식과 중첩 스키마를 확인하며 LZ4 및 Zstandard로 압축된 데이터를 읽을 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Arrow & Feather",
+        description:
+          "Buka fail Apache Arrow IPC dan Feather v2 dalam pelayar anda. Semak imbas baris, periksa jenis lajur dan skema bersarang, serta baca data yang dimampatkan dengan LZ4 dan Zstandard.",
+      },
+      nl: {
+        name: "Arrow- en Feather-viewer",
+        description:
+          "Open Apache Arrow IPC- en Feather v2-bestanden in je browser. Blader door rijen, controleer kolomtypen en geneste schema’s en lees met LZ4 en Zstandard gecomprimeerde gegevens.",
+      },
+      no: {
+        name: "Arrow- og Feather-visning",
+        description:
+          "Åpne Apache Arrow IPC- og Feather v2-filer i nettleseren. Bla gjennom rader, kontroller kolonnetyper og nøstede skjemaer, og les data komprimert med LZ4 og Zstandard.",
+      },
+      pl: {
+        name: "Przeglądarka Arrow i Feather",
+        description:
+          "Otwieraj pliki Apache Arrow IPC i Feather v2 w przeglądarce. Przeglądaj wiersze, sprawdzaj typy kolumn i zagnieżdżone schematy oraz odczytuj dane skompresowane przy użyciu LZ4 i Zstandard.",
+      },
+      pt: {
+        name: "Visualizador de Arrow e Feather",
+        description:
+          "Abra arquivos Apache Arrow IPC e Feather v2 no navegador. Explore linhas, confira os tipos de coluna e esquemas aninhados e leia dados compactados com LZ4 e Zstandard.",
+      },
+      ru: {
+        name: "Просмотр Arrow и Feather",
+        description:
+          "Открывайте файлы Apache Arrow IPC и Feather v2 в браузере. Просматривайте строки, проверяйте типы столбцов и вложенные схемы, читайте данные, сжатые с помощью LZ4 и Zstandard.",
+      },
+      sv: {
+        name: "Arrow- och Feather-visare",
+        description:
+          "Öppna Apache Arrow IPC- och Feather v2-filer i webbläsaren. Bläddra bland rader, kontrollera kolumntyper och nästlade scheman och läs data som komprimerats med LZ4 och Zstandard.",
+      },
+      th: {
+        name: "ตัวดู Arrow และ Feather",
+        description:
+          "เปิดไฟล์ Apache Arrow IPC และ Feather v2 ในเบราว์เซอร์ เรียกดูแถว ตรวจสอบชนิดคอลัมน์และสคีมาที่ซ้อนกัน และอ่านข้อมูลที่บีบอัดด้วย LZ4 และ Zstandard",
+      },
+      tr: {
+        name: "Arrow ve Feather Görüntüleyici",
+        description:
+          "Apache Arrow IPC ve Feather v2 dosyalarını tarayıcınızda açın. Satırlara göz atın, sütun türlerini ve iç içe şemaları inceleyin, LZ4 ve Zstandard ile sıkıştırılmış verileri okuyun.",
+      },
+      vi: {
+        name: "Trình xem Arrow & Feather",
+        description:
+          "Mở tệp Apache Arrow IPC và Feather v2 trong trình duyệt. Duyệt các hàng, kiểm tra kiểu cột và lược đồ lồng nhau, đồng thời đọc dữ liệu nén bằng LZ4 và Zstandard.",
+      },
+      "zh-CN": {
+        name: "Arrow 与 Feather 查看器",
+        description:
+          "在浏览器中打开 Apache Arrow IPC 和 Feather v2 文件。浏览数据行、查看列类型和嵌套架构，并读取经过 LZ4 和 Zstandard 压缩的数据。",
+      },
+      "zh-TW": {
+        name: "Arrow 與 Feather 檢視器",
+        description:
+          "在瀏覽器中開啟 Apache Arrow IPC 和 Feather v2 檔案。瀏覽資料列、查看資料行類型及巢狀結構描述，並讀取經 LZ4 和 Zstandard 壓縮的資料。",
+      },
+    },
+    relatedGroups: ["columnar-data"],
+    relatedTools: ["parquet-viewer", "csv-editor"],
+  },
+  {
     slug: "ascii-art-generator",
     category: "text",
     icon: "binary",
@@ -12446,6 +12579,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["date-age-calculator", "random-date-generator"],
   },
   {
+    slug: "bvh-viewer",
+    category: "3d-cad",
+    icon: "activity",
+    tags: [
+      "bvh",
+      "biovision hierarchy",
+      "motion capture",
+      "mocap",
+      "skeleton",
+      "animation",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض BVH",
+        description:
+          "شغّل ملفات التقاط الحركة BVH في متصفحك. تنقّل بين الإطارات على الخط الزمني، وتحقّق من عددها ومعدلها، ودوّر الهيكل العظمي ثلاثي الأبعاد أو كبّره.",
+      },
+      de: {
+        name: "BVH-Betrachter",
+        description:
+          "Spiele Motion-Capture-Dateien im BVH-Format im Browser ab. Prüfe Bildzahl und Bildrate, springe zu einzelnen Bildern und drehe oder zoome die Ansicht des 3D-Skeletts.",
+      },
+      en: {
+        name: "BVH Viewer",
+        description:
+          "Play BVH motion capture files in your browser. Scrub the frame timeline, check the frame count and rate, and rotate or zoom the 3D skeleton.",
+      },
+      es: {
+        name: "Visor de BVH",
+        description:
+          "Reproduce archivos BVH de captura de movimiento en tu navegador. Recorre la línea de tiempo, consulta el número de fotogramas y la frecuencia de reproducción, y gira el esqueleto 3D o ajusta el zoom.",
+      },
+      fr: {
+        name: "Visionneuse BVH",
+        description:
+          "Lisez vos fichiers BVH de capture de mouvement dans le navigateur. Parcourez la timeline, vérifiez le nombre d’images et la cadence, puis faites pivoter le squelette 3D ou zoomez.",
+      },
+      he: {
+        name: "מציג BVH",
+        description:
+          "הפעילו קובצי לכידת תנועה מסוג BVH בדפדפן. עברו בין פריימים בציר הזמן, בדקו את מספר הפריימים ואת הקצב שלהם, וסובבו או הגדילו את תצוגת השלד התלת־ממדי.",
+      },
+      hi: {
+        name: "BVH व्यूअर",
+        description:
+          "अपने ब्राउज़र में BVH मोशन कैप्चर फ़ाइलें चलाएँ। टाइमलाइन पर फ़्रेम बदलें, उनकी संख्या और दर देखें और 3D कंकाल को घुमाएँ या ज़ूम करें।",
+      },
+      id: {
+        name: "Penampil BVH",
+        description:
+          "Putar file tangkapan gerak BVH di browser. Geser lini masa untuk melihat tiap bingkai, periksa jumlah dan laju bingkai, serta putar kerangka 3D atau sesuaikan pembesarannya.",
+      },
+      it: {
+        name: "Visualizzatore BVH",
+        description:
+          "Riproduci file BVH di acquisizione del movimento nel browser. Scorri la timeline, controlla il numero di fotogrammi e la frequenza, ruota lo scheletro 3D e usa lo zoom.",
+      },
+      ja: {
+        name: "BVH ビューアー",
+        description:
+          "BVH モーションキャプチャファイルをブラウザーで再生します。タイムラインでフレームを移動し、フレーム数とフレームレートを確認できます。3D スケルトンの回転や拡大・縮小もできます。",
+      },
+      ko: {
+        name: "BVH 뷰어",
+        description:
+          "브라우저에서 BVH 모션 캡처 파일을 재생하세요. 타임라인에서 프레임을 이동하고 프레임 수와 프레임 속도를 확인하며 3D 스켈레톤을 회전하거나 확대할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar BVH",
+        description:
+          "Mainkan fail tangkapan gerakan BVH dalam pelayar. Leret garis masa untuk melihat setiap bingkai, semak jumlah dan kadar bingkai, serta putar atau zum rangka 3D.",
+      },
+      nl: {
+        name: "BVH-viewer",
+        description:
+          "Speel BVH-bestanden met motion capture af in je browser. Blader door frames, bekijk het aantal frames en de framerate, en draai het 3D-skelet of zoom erop in.",
+      },
+      no: {
+        name: "BVH-viser",
+        description:
+          "Spill av bevegelsesopptak i BVH-format i nettleseren. Bla mellom bilderuter, sjekk antall bilderuter og bildefrekvens, og roter eller zoom inn på 3D-skjelettet.",
+      },
+      pl: {
+        name: "Przeglądarka BVH",
+        description:
+          "Odtwarzaj w przeglądarce pliki przechwytywania ruchu BVH. Przeglądaj klatki na osi czasu, sprawdzaj ich liczbę i częstotliwość oraz obracaj i powiększaj szkielet 3D.",
+      },
+      pt: {
+        name: "Visualizador de BVH",
+        description:
+          "Reproduza arquivos BVH de captura de movimento no navegador. Percorra a linha do tempo, confira a contagem e a taxa de quadros e gire ou ajuste o zoom do esqueleto em 3D.",
+      },
+      ru: {
+        name: "Просмотр BVH",
+        description:
+          "Воспроизводите файлы захвата движения BVH в браузере. Просматривайте отдельные кадры на шкале времени, проверяйте их число и частоту, вращайте и масштабируйте 3D-скелет.",
+      },
+      sv: {
+        name: "BVH-visare",
+        description:
+          "Spela upp rörelseinspelningar i BVH-format i webbläsaren. Dra reglaget på tidslinjen, kontrollera antal bildrutor och bildfrekvens och rotera eller zooma in på 3D-skelettet.",
+      },
+      th: {
+        name: "โปรแกรมดูไฟล์ BVH",
+        description:
+          "เล่นไฟล์บันทึกการเคลื่อนไหว BVH ในเบราว์เซอร์ เลื่อนไทม์ไลน์เพื่อดูแต่ละเฟรม ตรวจสอบจำนวนเฟรมและอัตราเฟรม แล้วหมุนหรือซูมโครงกระดูก 3 มิติ",
+      },
+      tr: {
+        name: "BVH Görüntüleyici",
+        description:
+          "BVH hareket yakalama dosyalarını tarayıcınızda oynatın. Zaman çizelgesinde kareleri inceleyin, kare sayısını ve hızını kontrol edin, 3B iskeleti döndürün veya yakınlaştırın.",
+      },
+      vi: {
+        name: "Trình xem BVH",
+        description:
+          "Phát tệp ghi chuyển động BVH ngay trong trình duyệt. Tua đến từng khung hình, xem tổng số khung hình và tốc độ khung hình, và xoay hoặc thu phóng bộ xương 3D.",
+      },
+      "zh-CN": {
+        name: "BVH 查看器",
+        description:
+          "在浏览器中播放 BVH 运动捕捉文件。拖动帧时间轴，查看帧数和帧率，并旋转或缩放 3D 骨架。",
+      },
+      "zh-TW": {
+        name: "BVH 檢視器",
+        description:
+          "在瀏覽器中播放 BVH 動作捕捉檔案。拖曳畫格時間軸、查看畫格數和影格率，並旋轉或縮放 3D 骨架。",
+      },
+    },
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["gltf-viewer"],
+  },
+  {
     slug: "cad-measurement",
     category: "3d-cad",
     secondaryCategories: ["diagram"],
@@ -14527,6 +14793,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["public-key-inspection"],
+  },
+  {
+    slug: "chd-to-bin-cue-converter",
+    category: "developer",
+    icon: "arrow-left-right",
+    tags: [
+      "chd",
+      "bin",
+      "cue",
+      "chdman",
+      "cd image",
+      "mixed-mode cd",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل CHD إلى BIN/CUE",
+        description:
+          "حوّل صورة قرص مدمج بصيغة CHD إلى ملفَّي BIN وCUE مرتبطين في متصفحك. يحتفظ التحويل بمسارات البيانات والصوت وترتيبها وتوقيت الفواصل السابقة لها، وتبقى صورة القرص على جهازك.",
+      },
+      de: {
+        name: "CHD-zu-BIN/CUE-Konverter",
+        description:
+          "Konvertiere ein CHD-Abbild einer CD im Browser in eine BIN-Datei mit passender CUE-Datei. Daten- und Audiospuren, die Spurreihenfolge und die Vorlaufzeiten bleiben erhalten. Die Verarbeitung läuft lokal auf deinem Gerät.",
+      },
+      en: {
+        name: "CHD to BIN/CUE Converter",
+        description:
+          "Convert a CD CHD image to a matching BIN and CUE in your browser. Preserve data and audio tracks, track order, and pregap timing without uploading the disc image.",
+      },
+      es: {
+        name: "Conversor de CHD a BIN/CUE",
+        description:
+          "Convierte una imagen de CD en formato CHD en un par de archivos BIN y CUE desde el navegador. Conserva las pistas de datos y audio, su orden y la duración de las pausas previas. La imagen se procesa en tu dispositivo.",
+      },
+      fr: {
+        name: "Convertisseur CHD vers BIN/CUE",
+        description:
+          "Convertissez une image CHD de CD en fichiers BIN et CUE associés dans votre navigateur. Conservez les pistes audio et de données, leur ordre et les intervalles précédant les pistes. L’image reste sur votre appareil.",
+      },
+      he: {
+        name: "המרת CHD ל־BIN/CUE",
+        description:
+          "המירו דימוי תקליטור מסוג CHD לצמד קובצי BIN ו־CUE תואמים בדפדפן. רצועות הנתונים והשמע, סדר הרצועות ותזמון המרווחים שלפניהן נשמרים, ודימוי התקליטור נשאר במכשיר שלכם.",
+      },
+      hi: {
+        name: "CHD से BIN/CUE कन्वर्टर",
+        description:
+          "CD की CHD इमेज को अपने ब्राउज़र में BIN और उससे जुड़ी CUE फ़ाइल में बदलें। डिस्क इमेज अपलोड किए बिना डेटा और ऑडियो ट्रैक, उनका क्रम और ट्रैक से पहले के अंतराल का समय बनाए रखें।",
+      },
+      id: {
+        name: "Konverter CHD ke BIN/CUE",
+        description:
+          "Konversi citra CD berformat CHD menjadi sepasang berkas BIN dan CUE di browser. Pertahankan trek data dan audio, urutan trek, serta durasi jeda sebelum trek (pregap) tanpa mengunggah citra cakram.",
+      },
+      it: {
+        name: "Convertitore da CHD a BIN/CUE",
+        description:
+          "Converti direttamente nel browser un’immagine CD in formato CHD e ottieni i relativi file BIN e CUE. Conserva le tracce dati e audio, il loro ordine e la durata degli intervalli prima delle tracce (pregap). L’immagine del disco resta sul tuo dispositivo.",
+      },
+      ja: {
+        name: "CHD を BIN/CUE に変換",
+        description:
+          "CD の CHD イメージを、対応する BIN ファイルと CUE ファイルにブラウザーで変換します。データトラックと音声トラック、トラック順、プレギャップのタイミングを保持します。ディスクイメージは端末内で処理されます。",
+      },
+      ko: {
+        name: "CHD → BIN/CUE 변환기",
+        description:
+          "브라우저에서 CD로 만든 CHD 이미지를 한 쌍의 BIN 및 CUE 파일로 변환하세요. 데이터·오디오 트랙과 그 순서, 프리갭 시간 정보를 유지합니다. 디스크 이미지는 사용 중인 기기에서만 처리됩니다.",
+      },
+      ms: {
+        name: "Penukar CHD ke BIN/CUE",
+        description:
+          "Tukar imej CD berformat CHD kepada pasangan fail BIN dan CUE terus dalam penyemak imbas. Runut data dan audio, susunan runut serta tempoh sela awal dikekalkan. Imej cakera diproses pada peranti anda sahaja.",
+      },
+      nl: {
+        name: "CHD naar BIN/CUE converteren",
+        description:
+          "Zet een CHD-schijfkopie van een cd in je browser om naar bijbehorende BIN- en CUE-bestanden. Behoud de gegevens- en audiosporen, hun volgorde en de duur van de pauzes vóór de sporen. De schijfkopie blijft op je apparaat.",
+      },
+      no: {
+        name: "Konverterer fra CHD til BIN/CUE",
+        description:
+          "Konverter en CHD-avbildning av en CD til et filpar i BIN- og CUE-format direkte i nettleseren. Behold data- og lydspor i samme rekkefølge, med de samme tidsintervallene før sporene. Avbildningen blir værende på enheten din.",
+      },
+      pl: {
+        name: "Konwerter CHD na BIN/CUE",
+        description:
+          "Konwertuj obraz płyty CD w formacie CHD na parę plików BIN i CUE w przeglądarce. Zachowaj ścieżki danych i audio, ich kolejność oraz czasy przerw przed ścieżkami. Obraz płyty pozostaje na Twoim urządzeniu.",
+      },
+      pt: {
+        name: "Conversor de CHD para BIN/CUE",
+        description:
+          "Converta uma imagem CHD de CD em arquivos BIN e CUE correspondentes no navegador. Preserve as faixas de dados e áudio, a ordem das faixas e os intervalos que as antecedem. A imagem fica no seu dispositivo.",
+      },
+      ru: {
+        name: "Конвертер CHD в BIN/CUE",
+        description:
+          "Преобразуйте CHD-образ компакт-диска в пару файлов BIN и CUE прямо в браузере. Конвертер сохраняет дорожки данных и звука, их порядок и длительность промежутков перед дорожками. Образ обрабатывается на вашем устройстве.",
+      },
+      sv: {
+        name: "Konvertera CHD till BIN/CUE",
+        description:
+          "Konvertera en CD-avbild i CHD-format till en BIN-fil och en tillhörande CUE-fil i webbläsaren. Behåll data- och ljudspår, spårordning och längden på mellanrummen före spåren. Skivavbilden stannar på din enhet.",
+      },
+      th: {
+        name: "ตัวแปลง CHD เป็น BIN/CUE",
+        description:
+          "แปลงอิมเมจแผ่น CD แบบ CHD เป็นไฟล์ BIN และ CUE คู่กันในเบราว์เซอร์ คงแทร็กข้อมูล แทร็กเสียง ลำดับแทร็ก และช่วงเวลาก่อนแทร็กไว้ โดยประมวลผลไฟล์บนอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "CHD'den BIN/CUE'ya Dönüştürücü",
+        description:
+          "CHD biçimindeki CD kalıbını tarayıcınızda birbiriyle uyumlu BIN ve CUE dosyalarına dönüştürün. Veri ve ses izleri, iz sırası ve izlerin önündeki boşluk süreleri korunur. Disk kalıbı cihazınızda işlenir.",
+      },
+      vi: {
+        name: "Trình chuyển CHD sang BIN/CUE",
+        description:
+          "Chuyển ảnh đĩa CD định dạng CHD sang cặp tệp BIN và CUE ngay trong trình duyệt. Giữ nguyên các rãnh dữ liệu và âm thanh, thứ tự rãnh và thời lượng khoảng đệm trước rãnh. Ảnh đĩa được xử lý trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "CHD 转 BIN/CUE",
+        description:
+          "在浏览器中将 CD 的 CHD 镜像转换为配套的 BIN 和 CUE 文件，保留数据轨和音轨、轨道顺序及预间隙时长。镜像全程在本地处理。",
+      },
+      "zh-TW": {
+        name: "CHD 轉 BIN/CUE",
+        description:
+          "在瀏覽器中將 CD 的 CHD 映像檔轉成一組相對應的 BIN 與 CUE。保留資料軌、音軌、軌道順序與各軌前的間隔時間，無須上傳映像檔。",
+      },
+    },
+    relatedGroups: ["optical-disc-images"],
+    relatedTools: ["bin-cue-viewer", "bin-cue-to-iso-converter"],
   },
   {
     slug: "chemical-equation-balancer",
@@ -23044,6 +23443,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["media-inspection"],
     relatedTools: ["media-info-viewer", "subtitle-checker"],
+  },
+  {
+    slug: "dds-ktx2-viewer",
+    category: "image",
+    icon: "image",
+    tags: [
+      "dds",
+      "ktx2",
+      "texture",
+      "viewer",
+      "alpha channel",
+      "basis universal",
+    ],
+    locales: {
+      ar: {
+        name: "عارض خامات DDS وKTX2",
+        description:
+          "افتح خامات DDS وKTX2 في متصفحك. تحقق من الأبعاد بالبكسل، وعاين الألوان على خلفية مربعات، وافحص قناة ألفا دون رفع ملفك.",
+      },
+      de: {
+        name: "DDS- und KTX2-Texturen anzeigen",
+        description:
+          "Öffne DDS- und KTX2-Texturen im Browser. Prüfe die Pixelmaße, betrachte Farben vor einem Schachbrettmuster und untersuche den Alphakanal, ohne die Datei hochzuladen.",
+      },
+      en: {
+        name: "DDS / KTX2 Texture Viewer",
+        description:
+          "Open DDS and KTX2 textures in your browser. Check pixel dimensions, preview color on a checkerboard, and inspect the alpha channel without uploading your file.",
+      },
+      es: {
+        name: "Visor de texturas DDS y KTX2",
+        description:
+          "Abre texturas DDS y KTX2 en el navegador. Consulta sus dimensiones en píxeles, previsualiza el color sobre un tablero de cuadros e inspecciona el canal alfa sin subir el archivo.",
+      },
+      fr: {
+        name: "Visionneuse de textures DDS et KTX2",
+        description:
+          "Ouvrez des textures DDS et KTX2 dans votre navigateur. Vérifiez leurs dimensions en pixels, prévisualisez leurs couleurs sur un damier et inspectez le canal alpha sans envoyer votre fichier.",
+      },
+      he: {
+        name: "מציג טקסטורות DDS ו-KTX2",
+        description:
+          "פתחו טקסטורות DDS ו-KTX2 בדפדפן. בדקו מידות בפיקסלים, הציגו צבע על רקע משובץ ובדקו את ערוץ האלפא בלי להעלות את הקובץ.",
+      },
+      hi: {
+        name: "DDS और KTX2 टेक्सचर व्यूअर",
+        description:
+          "अपने ब्राउज़र में DDS और KTX2 टेक्सचर खोलें। पिक्सल में आकार जाँचें, चेकबोर्ड पर रंग देखें और फ़ाइल अपलोड किए बिना अल्फ़ा चैनल जाँचें।",
+      },
+      id: {
+        name: "Penampil Tekstur DDS / KTX2",
+        description:
+          "Buka tekstur DDS dan KTX2 di browser. Periksa dimensi piksel, pratinjau warna pada pola papan catur, dan periksa saluran alfa tanpa mengunggah file.",
+      },
+      it: {
+        name: "Visualizzatore di texture DDS e KTX2",
+        description:
+          "Apri texture DDS e KTX2 nel browser. Controlla le dimensioni in pixel, visualizza il colore su una scacchiera e ispeziona il canale alfa senza caricare il file.",
+      },
+      ja: {
+        name: "DDS / KTX2 テクスチャビューアー",
+        description:
+          "ブラウザーで DDS と KTX2 のテクスチャを開きます。ファイルをアップロードせずに、ピクセル寸法、チェッカー模様上の色、アルファチャンネルを確認できます。",
+      },
+      ko: {
+        name: "DDS / KTX2 텍스처 뷰어",
+        description:
+          "브라우저에서 DDS 및 KTX2 텍스처를 열어 보세요. 파일을 업로드하지 않고 픽셀 크기를 확인하고, 바둑판 배경에서 색상을 미리 보며 알파 채널을 살펴볼 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Tekstur DDS / KTX2",
+        description:
+          "Buka tekstur DDS dan KTX2 dalam pelayar anda. Semak dimensi piksel, pratonton warna pada corak papan dam dan periksa saluran alfa tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "DDS- en KTX2-texturen bekijken",
+        description:
+          "Open DDS- en KTX2-texturen in je browser. Controleer de afmetingen in pixels, bekijk kleuren op een dambordpatroon en onderzoek het alfakanaal zonder je bestand te uploaden.",
+      },
+      no: {
+        name: "Vis DDS- og KTX2-teksturer",
+        description:
+          "Åpne DDS- og KTX2-teksturer i nettleseren. Kontroller pikselmål, forhåndsvis farger mot et sjakkbrettmønster og undersøk alfakanalen uten å laste opp filen.",
+      },
+      pl: {
+        name: "Przeglądarka tekstur DDS i KTX2",
+        description:
+          "Otwieraj tekstury DDS i KTX2 w przeglądarce. Sprawdzaj wymiary w pikselach, oglądaj kolory na tle szachownicy i analizuj kanał alfa bez przesyłania pliku na serwer.",
+      },
+      pt: {
+        name: "Visualizador de texturas DDS e KTX2",
+        description:
+          "Abra texturas DDS e KTX2 no navegador. Confira as dimensões em pixels, visualize as cores sobre um padrão quadriculado e inspecione o canal alfa sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Просмотр текстур DDS и KTX2",
+        description:
+          "Открывайте текстуры DDS и KTX2 в браузере. Проверяйте размеры в пикселях, просматривайте цвет на клетчатом фоне и изучайте альфа-канал без загрузки файла на сервер.",
+      },
+      sv: {
+        name: "Visa DDS- och KTX2-texturer",
+        description:
+          "Öppna DDS- och KTX2-texturer i webbläsaren. Kontrollera bildmått, förhandsvisa färger mot ett schackrutemönster och undersök alfakanalen utan att ladda upp filen.",
+      },
+      th: {
+        name: "โปรแกรมดูเท็กซ์เจอร์ DDS / KTX2",
+        description:
+          "เปิดเท็กซ์เจอร์ DDS และ KTX2 ในเบราว์เซอร์ ตรวจสอบขนาดพิกเซล ดูตัวอย่างสีบนพื้นลายตารางหมากรุก และตรวจสอบช่องอัลฟาโดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "DDS ve KTX2 Doku Görüntüleyici",
+        description:
+          "DDS ve KTX2 dokularını tarayıcınızda açın. Dosyanızı yüklemeden piksel boyutlarını kontrol edin, rengi dama tahtası üzerinde görüntüleyin ve alfa kanalını inceleyin.",
+      },
+      vi: {
+        name: "Trình xem kết cấu DDS / KTX2",
+        description:
+          "Mở kết cấu DDS và KTX2 trong trình duyệt. Kiểm tra kích thước pixel, xem trước màu trên nền bàn cờ và kiểm tra kênh alpha mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "DDS / KTX2 纹理查看器",
+        description:
+          "在浏览器中打开 DDS 和 KTX2 纹理。查看像素尺寸、在棋盘格上预览颜色，并检查 Alpha 通道，无需上传文件。",
+      },
+      "zh-TW": {
+        name: "DDS / KTX2 紋理檢視器",
+        description:
+          "在瀏覽器中開啟 DDS 和 KTX2 紋理。查看像素尺寸、在棋盤格上預覽色彩並檢查 Alpha 通道，不必上傳檔案。",
+      },
+    },
+    relatedGroups: ["image-inspection", "3d-model-viewing"],
+    relatedTools: ["image-viewer", "gltf-viewer"],
   },
   {
     slug: "dead-pixel-test",
@@ -33476,6 +34007,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["tcx-viewer"],
   },
   {
+    slug: "fits-viewer",
+    category: "developer",
+    icon: "telescope",
+    tags: [
+      "fits",
+      "fit",
+      "fts",
+      "astronomy",
+      "fits header",
+      "hdu",
+      "grayscale",
+    ],
+    locales: {
+      ar: {
+        name: "عارض FITS",
+        description:
+          "افتح ملفات FITS الفلكية (.fits و.fit و.fts) في متصفحك. اعرض الصور ومستويات المكعبات، واضبط نطاق التدرج الرمادي، وابحث في ترويسات FITS حسب وحدة HDU.",
+      },
+      de: {
+        name: "FITS-Betrachter",
+        description:
+          "Astronomische FITS-Dateien (.fits, .fit, .fts) im Browser öffnen. Bilder und Ebenen von Datenwürfeln betrachten, den Graustufenbereich anpassen und FITS-Header nach HDU durchsuchen.",
+      },
+      en: {
+        name: "FITS Viewer",
+        description:
+          "Open astronomy FITS (.fits, .fit, .fts) files in your browser. View images and cube planes, adjust the grayscale range, and search FITS headers by HDU.",
+      },
+      es: {
+        name: "Visor FITS",
+        description:
+          "Abre archivos FITS astronómicos (.fits, .fit, .fts) en el navegador. Visualiza imágenes y planos de cubos, ajusta el rango de grises y busca en las cabeceras FITS por HDU.",
+      },
+      fr: {
+        name: "Visionneuse FITS",
+        description:
+          "Ouvrez des fichiers FITS astronomiques (.fits, .fit, .fts) dans votre navigateur. Affichez les images et les plans de cubes, ajustez la plage de gris et recherchez dans les en-têtes FITS par HDU.",
+      },
+      he: {
+        name: "מציג FITS",
+        description:
+          "פתיחת קובצי FITS אסטרונומיים (‎.fits, .fit, .fts) בדפדפן. הצגת תמונות ומישורי קובייה, התאמת טווח גווני האפור וחיפוש בכותרות FITS לפי HDU.",
+      },
+      hi: {
+        name: "FITS व्यूअर",
+        description:
+          "अपने ब्राउज़र में खगोलीय FITS (.fits, .fit, .fts) फ़ाइलें खोलें। चित्र और क्यूब के तल देखें, ग्रेस्केल रेंज समायोजित करें और HDU के अनुसार FITS हेडर खोजें।",
+      },
+      id: {
+        name: "Penampil FITS",
+        description:
+          "Buka berkas FITS astronomi (.fits, .fit, .fts) di browser. Lihat citra dan bidang kubus, atur rentang skala abu-abu, dan cari header FITS berdasarkan HDU.",
+      },
+      it: {
+        name: "Visualizzatore FITS",
+        description:
+          "Apri file FITS astronomici (.fits, .fit, .fts) nel browser. Visualizza immagini e piani dei cubi, regola l’intervallo di grigi e cerca nelle intestazioni FITS per HDU.",
+      },
+      ja: {
+        name: "FITS ビューアー",
+        description:
+          "天文観測用の FITS（.fits、.fit、.fts）ファイルをブラウザーで開きます。画像やデータキューブのスライスを表示し、階調範囲を調整して、HDU ごとに FITS ヘッダーを検索できます。",
+      },
+      ko: {
+        name: "FITS 뷰어",
+        description:
+          "브라우저에서 천문 FITS(.fits, .fit, .fts) 파일을 엽니다. 이미지와 데이터 큐브의 평면을 보고, 그레이스케일 범위를 조정하고, HDU별 FITS 헤더를 검색하세요.",
+      },
+      ms: {
+        name: "Pemapar FITS",
+        description:
+          "Buka fail FITS astronomi (.fits, .fit, .fts) dalam pelayar. Lihat imej dan satah kubus, laraskan julat skala kelabu dan cari pengepala FITS mengikut HDU.",
+      },
+      nl: {
+        name: "FITS-viewer",
+        description:
+          "Open astronomische FITS-bestanden (.fits, .fit, .fts) in je browser. Bekijk afbeeldingen en vlakken van beeldkubussen, pas het grijswaardebereik aan en doorzoek FITS-headers per HDU.",
+      },
+      no: {
+        name: "FITS-viser",
+        description:
+          "Åpne astronomiske FITS-filer (.fits, .fit, .fts) i nettleseren. Se bilder og plan i bildekuber, juster gråtoneområdet og søk i FITS-headere etter HDU.",
+      },
+      pl: {
+        name: "Przeglądarka FITS",
+        description:
+          "Otwieraj astronomiczne pliki FITS (.fits, .fit, .fts) w przeglądarce. Wyświetlaj obrazy i płaszczyzny kostek danych, dostosowuj zakres skali szarości i przeszukuj nagłówki FITS według HDU.",
+      },
+      pt: {
+        name: "Visualizador FITS",
+        description:
+          "Abra arquivos FITS astronômicos (.fits, .fit, .fts) no navegador. Visualize imagens e planos de cubos, ajuste o intervalo de tons de cinza e pesquise cabeçalhos FITS por HDU.",
+      },
+      ru: {
+        name: "Просмотр FITS",
+        description:
+          "Открывайте астрономические файлы FITS (.fits, .fit, .fts) в браузере. Просматривайте изображения и плоскости кубов данных, настраивайте диапазон оттенков серого и ищите данные в заголовках FITS по HDU.",
+      },
+      sv: {
+        name: "FITS-visare",
+        description:
+          "Öppna astronomiska FITS-filer (.fits, .fit, .fts) i webbläsaren. Visa bilder och plan i bildkuber, justera gråskaleområdet och sök i FITS-huvuden per HDU.",
+      },
+      th: {
+        name: "โปรแกรมดู FITS",
+        description:
+          "เปิดไฟล์ FITS ทางดาราศาสตร์ (.fits, .fit, .fts) ในเบราว์เซอร์ ดูภาพและระนาบของคิวบ์ ปรับช่วงระดับสีเทา และค้นหาส่วนหัว FITS ตาม HDU",
+      },
+      tr: {
+        name: "FITS Görüntüleyici",
+        description:
+          "Astronomi FITS (.fits, .fit, .fts) dosyalarını tarayıcınızda açın. Görüntüleri ve küp düzlemlerini inceleyin, gri tonlama aralığını ayarlayın ve FITS başlıklarında HDU’ya göre arama yapın.",
+      },
+      vi: {
+        name: "Trình xem FITS",
+        description:
+          "Mở tệp FITS thiên văn (.fits, .fit, .fts) trong trình duyệt. Xem ảnh và các mặt phẳng của khối dữ liệu, điều chỉnh dải thang xám và tìm kiếm tiêu đề FITS theo HDU.",
+      },
+      "zh-CN": {
+        name: "FITS 查看器",
+        description:
+          "在浏览器中打开天文 FITS（.fits、.fit、.fts）文件。查看图像和数据立方体平面，调整灰度范围，并按 HDU 搜索 FITS 文件头。",
+      },
+      "zh-TW": {
+        name: "FITS 檢視器",
+        description:
+          "在瀏覽器中開啟天文 FITS（.fits、.fit、.fts）檔案。檢視影像及資料立方體平面、調整灰階範圍，並依 HDU 搜尋 FITS 檔頭。",
+      },
+    },
+    relatedTools: ["hdf5-viewer", "netcdf-classic-viewer"],
+  },
+  {
     slug: "floor-plan-measurement",
     category: "3d-cad",
     secondaryCategories: ["pdf", "diagram"],
@@ -33998,6 +34661,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["archive-files"],
     relatedTools: ["text-diff", "ipfs-folder-diff"],
+  },
+  {
+    slug: "font-file-viewer",
+    category: "web",
+    icon: "scan-text",
+    tags: [
+      "font viewer",
+      "ttf",
+      "otf",
+      "woff",
+      "woff2",
+      "glyphs",
+      "variable font",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ملفات الخطوط",
+        description:
+          "افتح ملفات TTF وOTF وWOFF وWOFF2 عبر الإنترنت. عاين نصك، وتصفح حروف Unicode الرسومية، وتحقق من أسماء الخطوط، واضبط محاور الخطوط المتغيرة في متصفحك.",
+      },
+      de: {
+        name: "Schriftdatei-Viewer",
+        description:
+          "TTF-, OTF-, WOFF- und WOFF2-Dateien online öffnen. Text in der Vorschau anzeigen, Unicode-Glyphen durchsuchen, Schriftnamen prüfen und Achsen variabler Schriften im Browser anpassen.",
+      },
+      en: {
+        name: "Font File Viewer",
+        description:
+          "Open TTF, OTF, WOFF, and WOFF2 files online. Preview your text, browse Unicode glyphs, check font names, and adjust variable font axes in your browser.",
+      },
+      es: {
+        name: "Visor de archivos de fuentes",
+        description:
+          "Abre archivos TTF, OTF, WOFF y WOFF2 en línea. Previsualiza texto, explora glifos Unicode, consulta los nombres de la fuente y ajusta los ejes de fuentes variables en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse de fichiers de police",
+        description:
+          "Ouvrez des fichiers TTF, OTF, WOFF et WOFF2 en ligne. Prévisualisez votre texte, parcourez les glyphes Unicode, consultez les noms de la police et ajustez les axes des polices variables dans votre navigateur.",
+      },
+      he: {
+        name: "מציג קובצי גופנים",
+        description:
+          "פתיחת קובצי TTF, OTF, WOFF ו-WOFF2 באינטרנט. הצגת הטקסט בתצוגה מקדימה, עיון בגליפים של Unicode, בדיקת שמות גופנים והתאמת צירים של גופן משתנה בדפדפן.",
+      },
+      hi: {
+        name: "फ़ॉन्ट फ़ाइल व्यूअर",
+        description:
+          "TTF, OTF, WOFF और WOFF2 फ़ाइलें ऑनलाइन खोलें। अपने टेक्स्ट का प्रीव्यू देखें, Unicode ग्लिफ़ ब्राउज़ करें, फ़ॉन्ट के नाम जाँचें और ब्राउज़र में वैरिएबल फ़ॉन्ट के अक्ष समायोजित करें।",
+      },
+      id: {
+        name: "Penampil File Font",
+        description:
+          "Buka file TTF, OTF, WOFF, dan WOFF2 secara online. Pratinjau teks, jelajahi glyph Unicode, periksa nama font, dan sesuaikan sumbu font variabel di browser.",
+      },
+      it: {
+        name: "Visualizzatore di file di font",
+        description:
+          "Apri file TTF, OTF, WOFF e WOFF2 online. Visualizza l’anteprima del testo, esplora i glifi Unicode, controlla i nomi del font e regola gli assi dei font variabili nel browser.",
+      },
+      ja: {
+        name: "フォントファイルビューアー",
+        description:
+          "TTF、OTF、WOFF、WOFF2 ファイルをオンラインで開けます。ブラウザーでテキストをプレビューし、Unicode の字形やフォント名を確認し、バリアブルフォントの軸を調整できます。",
+      },
+      ko: {
+        name: "글꼴 파일 뷰어",
+        description:
+          "TTF, OTF, WOFF, WOFF2 파일을 온라인에서 여세요. 브라우저에서 텍스트를 미리 보고 Unicode 글리프와 글꼴 이름을 확인하고 가변 글꼴 축을 조정할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Fail Fon",
+        description:
+          "Buka fail TTF, OTF, WOFF dan WOFF2 dalam talian. Pratonton teks, semak glif Unicode dan nama fon, serta laraskan paksi fon boleh ubah dalam pelayar.",
+      },
+      nl: {
+        name: "Lettertypebestand bekijken",
+        description:
+          "Open TTF-, OTF-, WOFF- en WOFF2-bestanden online. Bekijk een voorbeeld van je tekst, doorzoek Unicode-glyphs, controleer lettertypenamen en pas assen van variabele lettertypen aan in je browser.",
+      },
+      no: {
+        name: "Vis skriftfil",
+        description:
+          "Åpne TTF-, OTF-, WOFF- og WOFF2-filer på nettet. Forhåndsvis tekst, bla gjennom Unicode-glyfer, sjekk skriftnavn og juster akser i variable skrifter i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka plików czcionek",
+        description:
+          "Otwieraj pliki TTF, OTF, WOFF i WOFF2 online. Wyświetlaj podgląd własnego tekstu, przeglądaj glify Unicode, sprawdzaj nazwy czcionek i dostosowuj osie czcionek zmiennych w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de arquivos de fonte",
+        description:
+          "Abra arquivos TTF, OTF, WOFF e WOFF2 online. Visualize seu texto, explore glifos Unicode, confira os nomes da fonte e ajuste os eixos de fontes variáveis no navegador.",
+      },
+      ru: {
+        name: "Просмотр файлов шрифтов",
+        description:
+          "Открывайте файлы TTF, OTF, WOFF и WOFF2 онлайн. Просматривайте свой текст и глифы Unicode, проверяйте названия шрифта и настраивайте оси переменного шрифта в браузере.",
+      },
+      sv: {
+        name: "Visa teckensnittsfil",
+        description:
+          "Öppna TTF-, OTF-, WOFF- och WOFF2-filer online. Förhandsvisa text, bläddra bland Unicode-glyfer, kontrollera teckensnittsnamn och justera axlar i variabla teckensnitt i webbläsaren.",
+      },
+      th: {
+        name: "ตัวดูไฟล์แบบอักษร",
+        description:
+          "เปิดไฟล์ TTF, OTF, WOFF และ WOFF2 ออนไลน์ ดูตัวอย่างข้อความ เรียกดู glyph Unicode ตรวจสอบชื่อแบบอักษร และปรับแกนของแบบอักษรแปรผันในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Font Dosyası Görüntüleyici",
+        description:
+          "TTF, OTF, WOFF ve WOFF2 dosyalarını çevrimiçi açın. Metninizi önizleyin, Unicode gliflerine göz atın, font adlarını kontrol edin ve değişken font eksenlerini tarayıcınızda ayarlayın.",
+      },
+      vi: {
+        name: "Trình xem tệp phông chữ",
+        description:
+          "Mở tệp TTF, OTF, WOFF và WOFF2 trực tuyến. Xem trước văn bản, duyệt glyph Unicode, kiểm tra tên phông chữ và điều chỉnh các trục phông chữ biến đổi trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "字体文件查看器",
+        description:
+          "在线打开 TTF、OTF、WOFF 和 WOFF2 文件。在浏览器中预览文字、浏览 Unicode 字形、查看字体名称并调整可变字体轴。",
+      },
+      "zh-TW": {
+        name: "字型檔案檢視器",
+        description:
+          "線上開啟 TTF、OTF、WOFF 和 WOFF2 檔案。在瀏覽器中預覽文字、瀏覽 Unicode 字形、查看字型名稱及調整可變字型軸。",
+      },
+    },
+    relatedGroups: ["web-fonts"],
+    relatedTools: [
+      "font-glyph-checker",
+      "local-font-book",
+      "font-subset-generator",
+    ],
   },
   {
     slug: "font-glyph-checker",
@@ -35052,6 +35852,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["input-device-tests"],
+  },
+  {
+    slug: "gcode-comparison",
+    category: "3d-cad",
+    icon: "file-diff",
+    tags: [
+      "g-code",
+      "gcode",
+      "comparison",
+      "slicer settings",
+      "3d printing",
+      "print time",
+      "filament",
+      "Cura",
+      "PrusaSlicer",
+      "OrcaSlicer",
+      "Bambu Studio",
+    ],
+    locales: {
+      ar: {
+        name: "مقارنة إعدادات التقطيع في ملفات ⁦G-code⁩",
+        description:
+          "قارن ملفي ⁦G-code⁩ للطباعة ثلاثية الأبعاد جنبًا إلى جنب. راجع الفروق في زمن الطباعة المقدّر واستهلاك الفتيل ودرجات الحرارة وسرعات الطباعة وارتفاع الطبقة في ملفات Cura وPrusaSlicer وOrcaSlicer و⁦Bambu Studio⁩.",
+      },
+      de: {
+        name: "Slicer-Einstellungen aus G-Code vergleichen",
+        description:
+          "Vergleiche zwei G-Code-Dateien für den 3D-Druck. Sieh Unterschiede bei geschätzter Druckzeit, Filamentverbrauch, Temperaturen, Druckgeschwindigkeiten und Schichthöhe in Exporten aus Cura, PrusaSlicer, OrcaSlicer und Bambu Studio.",
+      },
+      en: {
+        name: "G-code Slicer Settings Comparison",
+        description:
+          "Compare two 3D printing G-code files side by side. See differences in estimated print time, filament use, temperatures, print speeds, and layer height from Cura, PrusaSlicer, OrcaSlicer, and Bambu Studio.",
+      },
+      es: {
+        name: "Comparador de ajustes de laminado en G-code",
+        description:
+          "Compara dos archivos G-code de impresión 3D. Revisa lado a lado el tiempo estimado, el consumo de filamento, las temperaturas, las velocidades y la altura de capa en archivos de Cura, PrusaSlicer, OrcaSlicer y Bambu Studio.",
+      },
+      fr: {
+        name: "Comparer les paramètres de tranchage de fichiers G-code",
+        description:
+          "Comparez côte à côte deux fichiers G-code d’impression 3D. Repérez les écarts de durée estimée, de consommation de filament, de température, de vitesse et de hauteur de couche dans les fichiers de Cura, PrusaSlicer, OrcaSlicer et Bambu Studio.",
+      },
+      he: {
+        name: "השוואת הגדרות סלייסר בקובצי ⁦G-code⁩",
+        description:
+          "משווים שני קובצי ⁦G-code⁩ להדפסה תלת־ממדית זה לצד זה. אפשר לראות הבדלים במשך ההדפסה המשוער, בכמות הפילמנט, בטמפרטורות, במהירויות ההדפסה ובגובה השכבה בקובצי Cura,‏ PrusaSlicer,‏ OrcaSlicer ו־⁦Bambu Studio⁩.",
+      },
+      hi: {
+        name: "G-code स्लाइसर सेटिंग की तुलना",
+        description:
+          "3D प्रिंटिंग की दो G-code फ़ाइलों की साथ-साथ तुलना करें। Cura, PrusaSlicer, OrcaSlicer और Bambu Studio की फ़ाइलों में अनुमानित प्रिंट समय, फ़िलामेंट की खपत, तापमान, प्रिंट स्पीड और लेयर की ऊँचाई का फ़र्क देखें।",
+      },
+      id: {
+        name: "Bandingkan Pengaturan Slicer dari G-code",
+        description:
+          "Bandingkan dua file G-code untuk pencetakan 3D secara berdampingan. Lihat perbedaan estimasi waktu cetak, penggunaan filamen, suhu, kecepatan cetak, dan tinggi lapisan dari Cura, PrusaSlicer, OrcaSlicer, serta Bambu Studio.",
+      },
+      it: {
+        name: "Confronto delle impostazioni di slicing da G-code",
+        description:
+          "Confronta due file G-code per stampa 3D. Controlla le differenze di tempo di stampa stimato, consumo di filamento, temperature, velocità di stampa e altezza strato nei file generati da Cura, PrusaSlicer, OrcaSlicer e Bambu Studio.",
+      },
+      ja: {
+        name: "G-codeスライサー設定比較",
+        description:
+          "2つの3Dプリント用G-codeファイルを並べて比較。Cura、PrusaSlicer、OrcaSlicer、Bambu Studioの推定プリント時間、フィラメント使用量、温度、速度、レイヤー高さの違いを確認できます。",
+      },
+      ko: {
+        name: "G-code 슬라이서 설정 비교",
+        description:
+          "3D 프린팅 G-code 파일 두 개를 나란히 비교하세요. Cura, PrusaSlicer, OrcaSlicer 및 Bambu Studio의 예상 출력 시간, 필라멘트 사용량, 온도, 출력 속도와 레이어 높이 차이를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Bandingkan Tetapan Slicer daripada G-code",
+        description:
+          "Bandingkan dua fail G-code cetakan 3D secara bersebelahan. Lihat perbezaan anggaran masa cetakan, penggunaan filamen, suhu, kelajuan cetakan dan ketinggian lapisan daripada Cura, PrusaSlicer, OrcaSlicer dan Bambu Studio.",
+      },
+      nl: {
+        name: "Slicerinstellingen in G-code vergelijken",
+        description:
+          "Vergelijk twee G-codebestanden voor 3D-printen naast elkaar. Bekijk verschillen in geschatte printtijd, filamentverbruik, temperaturen, printsnelheden en laaghoogte uit Cura, PrusaSlicer, OrcaSlicer en Bambu Studio.",
+      },
+      no: {
+        name: "Sammenlign slicerinnstillinger i G-code",
+        description:
+          "Sammenlign to G-code-filer for 3D-utskrift side om side. Se forskjeller i beregnet utskriftstid, filamentforbruk, temperaturer, utskriftshastighet og laghøyde fra Cura, PrusaSlicer, OrcaSlicer og Bambu Studio.",
+      },
+      pl: {
+        name: "Porównanie ustawień slicera z plików G-code",
+        description:
+          "Porównaj dwa pliki G-code do druku 3D. Sprawdź różnice w szacowanym czasie druku, zużyciu filamentu, temperaturach, prędkościach druku i wysokości warstwy w plikach z Cura, PrusaSlicer, OrcaSlicer i Bambu Studio.",
+      },
+      pt: {
+        name: "Comparador de configurações de fatiamento no G-code",
+        description:
+          "Compare dois arquivos G-code de impressão 3D lado a lado. Veja diferenças no tempo estimado de impressão, no consumo de filamento, nas temperaturas, nas velocidades de impressão e na altura de camada em arquivos do Cura, PrusaSlicer, OrcaSlicer e Bambu Studio.",
+      },
+      ru: {
+        name: "Сравнение настроек слайсера по G-code",
+        description:
+          "Сравнивайте два файла G-code для 3D-печати. Узнайте, как различаются расчётное время печати, расход филамента, температуры, скорости и высота слоя в файлах Cura, PrusaSlicer, OrcaSlicer и Bambu Studio.",
+      },
+      sv: {
+        name: "Jämför slicerinställningar i G-code",
+        description:
+          "Jämför två G-code-filer för 3D-utskrift sida vid sida. Se skillnader i beräknad utskriftstid, filamentåtgång, temperaturer, utskriftshastighet och lagerhöjd från Cura, PrusaSlicer, OrcaSlicer och Bambu Studio.",
+      },
+      th: {
+        name: "เปรียบเทียบการตั้งค่าสไลเซอร์จาก G-code",
+        description:
+          "เปรียบเทียบไฟล์ G-code สำหรับการพิมพ์ 3 มิติสองไฟล์แบบเคียงข้างกัน ดูความต่างของเวลาพิมพ์โดยประมาณ ปริมาณเส้นพลาสติก อุณหภูมิ ความเร็วในการพิมพ์ และความสูงชั้นพิมพ์จาก Cura, PrusaSlicer, OrcaSlicer และ Bambu Studio",
+      },
+      tr: {
+        name: "G-code Dilimleyici Ayarlarını Karşılaştırma",
+        description:
+          "İki 3B baskı G-code dosyasını yan yana karşılaştırın. Cura, PrusaSlicer, OrcaSlicer ve Bambu Studio çıktılarındaki tahmini baskı süresi, filament kullanımı, sıcaklık, baskı hızı ve katman yüksekliği farklarını görün.",
+      },
+      vi: {
+        name: "So sánh thiết lập cắt lớp trong G-code",
+        description:
+          "So sánh hai tệp G-code in 3D cạnh nhau. Xem chênh lệch về thời gian in dự kiến, lượng sợi in, nhiệt độ, tốc độ in và chiều cao lớp từ Cura, PrusaSlicer, OrcaSlicer và Bambu Studio.",
+      },
+      "zh-CN": {
+        name: "G-code 切片设置比较",
+        description:
+          "并排比较两个 3D 打印 G-code 文件，查看 Cura、PrusaSlicer、OrcaSlicer 和 Bambu Studio 记录的预计打印时间、耗材用量、温度、打印速度和层高差异。",
+      },
+      "zh-TW": {
+        name: "G-code 切片設定比較",
+        description:
+          "並排比較兩個 3D 列印 G-code 檔案，查看 Cura、PrusaSlicer、OrcaSlicer 和 Bambu Studio 記錄的預估列印時間、耗材用量、溫度、列印速度與層高差異。",
+      },
+    },
+    relatedGroups: ["stl-printing"],
+    relatedTools: ["gcode-viewer", "3d-printing-cost-calculator"],
   },
   {
     slug: "gcode-viewer",
@@ -40747,6 +41684,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["http-inspection"],
     relatedTools: ["har-analyzer"],
+  },
+  {
+    slug: "hdf5-viewer",
+    category: "developer",
+    icon: "database",
+    tags: [
+      "hdf5",
+      "h5",
+      "hdf",
+      "dataset",
+      "attributes",
+      "array",
+      "scientific data",
+    ],
+    locales: {
+      ar: {
+        name: "عارض HDF5",
+        description:
+          "افتح ملفات ‎.h5 و‎.hdf5 في متصفحك. استكشف المجموعات ومجموعات البيانات، واقرأ السمات، وعاين مقاطع من صفائف متعددة الأبعاد محليًا.",
+      },
+      de: {
+        name: "HDF5-Betrachter",
+        description:
+          "Öffnen Sie .h5- und .hdf5-Dateien im Browser. Erkunden Sie Gruppen und Datensätze, lesen Sie Attribute und betrachten Sie Ausschnitte mehrdimensionaler Arrays lokal.",
+      },
+      en: {
+        name: "HDF5 Viewer",
+        description:
+          "Open .h5 and .hdf5 files in your browser. Explore groups and datasets, read attributes, and preview slices of multidimensional arrays locally.",
+      },
+      es: {
+        name: "Visor HDF5",
+        description:
+          "Abre archivos .h5 y .hdf5 en el navegador. Explora grupos y conjuntos de datos, lee atributos y previsualiza secciones de matrices multidimensionales localmente.",
+      },
+      fr: {
+        name: "Visionneuse HDF5",
+        description:
+          "Ouvrez des fichiers .h5 et .hdf5 dans votre navigateur. Explorez les groupes et les jeux de données, consultez les attributs et prévisualisez localement des tranches de tableaux multidimensionnels.",
+      },
+      he: {
+        name: "מציג HDF5",
+        description:
+          "פתחו קובצי ‎.h5 ו־‎.hdf5 בדפדפן. סיירו בקבוצות ובערכות נתונים, קראו מאפיינים והציגו מקטעים ממערכים רב־ממדיים באופן מקומי.",
+      },
+      hi: {
+        name: "HDF5 व्यूअर",
+        description:
+          "अपने ब्राउज़र में .h5 और .hdf5 फ़ाइलें खोलें। समूह और डेटासेट देखें, विशेषताएँ पढ़ें और बहुआयामी सरणियों के स्लाइस का प्रीव्यू अपने डिवाइस पर देखें।",
+      },
+      id: {
+        name: "Penampil HDF5",
+        description:
+          "Buka file .h5 dan .hdf5 di browser. Jelajahi grup dan set data, baca atribut, dan pratinjau irisan array multidimensi secara lokal.",
+      },
+      it: {
+        name: "Visualizzatore HDF5",
+        description:
+          "Apri file .h5 e .hdf5 nel browser. Esplora gruppi e set di dati, leggi gli attributi e visualizza in anteprima sezioni di array multidimensionali in locale.",
+      },
+      ja: {
+        name: "HDF5 ビューアー",
+        description:
+          "ブラウザーで .h5 または .hdf5 ファイルを開きます。グループやデータセットを調べ、属性を読み取り、多次元配列のスライスをローカルでプレビューできます。",
+      },
+      ko: {
+        name: "HDF5 뷰어",
+        description:
+          "브라우저에서 .h5 및 .hdf5 파일을 엽니다. 그룹과 데이터셋을 살펴보고 특성을 읽으며 다차원 배열의 슬라이스를 기기에서 미리 봅니다.",
+      },
+      ms: {
+        name: "Pemapar HDF5",
+        description:
+          "Buka fail .h5 dan .hdf5 dalam pelayar anda. Terokai kumpulan dan set data, baca atribut dan pratonton hirisan tatasusunan berbilang dimensi secara setempat.",
+      },
+      nl: {
+        name: "HDF5-viewer",
+        description:
+          "Open .h5- en .hdf5-bestanden in je browser. Verken groepen en datasets, lees attributen en bekijk lokaal uitsneden van multidimensionale arrays.",
+      },
+      no: {
+        name: "HDF5-viser",
+        description:
+          "Åpne .h5- og .hdf5-filer i nettleseren. Utforsk grupper og datasett, les attributter og forhåndsvis utsnitt av flerdimensjonale arrayer lokalt.",
+      },
+      pl: {
+        name: "Przeglądarka HDF5",
+        description:
+          "Otwieraj pliki .h5 i .hdf5 w przeglądarce. Przeglądaj grupy i zbiory danych, odczytuj atrybuty i wyświetlaj fragmenty tablic wielowymiarowych na swoim urządzeniu.",
+      },
+      pt: {
+        name: "Visualizador HDF5",
+        description:
+          "Abra ficheiros .h5 e .hdf5 no navegador. Explore grupos e conjuntos de dados, leia atributos e pré-visualize secções de arrays multidimensionais localmente.",
+      },
+      ru: {
+        name: "Просмотр HDF5",
+        description:
+          "Открывайте файлы .h5 и .hdf5 в браузере. Изучайте группы и наборы данных, читайте атрибуты и просматривайте срезы многомерных массивов на своём устройстве.",
+      },
+      sv: {
+        name: "HDF5-visare",
+        description:
+          "Öppna .h5- och .hdf5-filer i webbläsaren. Utforska grupper och dataset, läs attribut och förhandsgranska utsnitt av flerdimensionella arrayer lokalt.",
+      },
+      th: {
+        name: "ตัวดู HDF5",
+        description:
+          "เปิดไฟล์ .h5 และ .hdf5 ในเบราว์เซอร์ สำรวจกลุ่มและชุดข้อมูล อ่านแอตทริบิวต์ และดูตัวอย่างส่วนตัดของอาร์เรย์หลายมิติบนอุปกรณ์",
+      },
+      tr: {
+        name: "HDF5 Görüntüleyici",
+        description:
+          "Tarayıcınızda .h5 ve .hdf5 dosyalarını açın. Grupları ve veri kümelerini inceleyin, öznitelikleri okuyun ve çok boyutlu dizilerin dilimlerini cihazınızda önizleyin.",
+      },
+      vi: {
+        name: "Trình xem HDF5",
+        description:
+          "Mở tệp .h5 và .hdf5 trong trình duyệt. Khám phá nhóm và tập dữ liệu, đọc thuộc tính và xem trước lát cắt của mảng đa chiều ngay trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "HDF5 查看器",
+        description:
+          "在浏览器中打开 .h5 和 .hdf5 文件。浏览组和数据集，读取属性，并在本地预览多维数组的切片。",
+      },
+      "zh-TW": {
+        name: "HDF5 檢視器",
+        description:
+          "在瀏覽器中開啟 .h5 和 .hdf5 檔案。瀏覽群組和資料集、讀取屬性，並在本機預覽多維陣列的切片。",
+      },
+    },
+    relatedGroups: ["columnar-data"],
+    relatedTools: ["arrow-ipc-viewer", "parquet-viewer"],
   },
   {
     slug: "hex-editor",
@@ -63255,6 +64325,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["mobi-reader", "mobi-to-epub-converter"],
   },
   {
+    slug: "modbus-rtu-decoder",
+    category: "developer",
+    icon: "workflow",
+    tags: [
+      "modbus",
+      "rtu",
+      "serial",
+      "rs-485",
+      "frame decoder",
+      "crc",
+      "register",
+      "coil",
+      "hex",
+      "log",
+    ],
+    locales: {
+      ar: {
+        name: "محلّل سجلات ⁦Modbus RTU⁩",
+        description:
+          "حلّل إطارات ⁦Modbus RTU⁩ المسجّلة بالنظام الست عشري في متصفحك. افحص عناوين الأجهزة وأكواد الوظائف وقيم السجلات واستجابات الاستثناء ونتائج التحقق من CRC.",
+      },
+      de: {
+        name: "Modbus-RTU-Logdecoder",
+        description:
+          "Dekodiere aufgezeichnete Modbus-RTU-Frames im Hexformat im Browser. Prüfe Geräteadressen, Funktionscodes, Registerwerte, Ausnahmeantworten und die CRC.",
+      },
+      en: {
+        name: "Modbus RTU Log Decoder",
+        description:
+          "Decode recorded Modbus RTU hex frames in your browser. Inspect device addresses, function codes, register values, exception responses, and CRC results.",
+      },
+      es: {
+        name: "Decodificador de tramas Modbus RTU",
+        description:
+          "Decodifica tramas hexadecimales de Modbus RTU en el navegador. Consulta las direcciones de los dispositivos, los códigos de función, los valores de los registros y las excepciones, y comprueba el CRC.",
+      },
+      fr: {
+        name: "Décodeur de journaux Modbus RTU",
+        description:
+          "Décodez les trames hexadécimales d’un journal Modbus RTU dans votre navigateur. Examinez les adresses, les codes de fonction, les valeurs des registres, les réponses d’exception et les résultats CRC.",
+      },
+      he: {
+        name: "מפענח יומני ⁦Modbus RTU⁩",
+        description:
+          "פענוח מסגרות ⁦Modbus RTU⁩ שתועדו בהקסדצימלי ישירות בדפדפן. אפשר לבדוק כתובות התקנים, קודי פונקציה, ערכי אוגרים, תגובות חריגה ותוצאות CRC.",
+      },
+      hi: {
+        name: "Modbus RTU लॉग डिकोडर",
+        description:
+          "रिकॉर्ड किए गए Modbus RTU हेक्स फ़्रेम ब्राउज़र में डिकोड करें। डिवाइस पते, फ़ंक्शन कोड, रजिस्टर वैल्यू, एक्सेप्शन रिस्पॉन्स और CRC जाँच के नतीजे देखें।",
+      },
+      id: {
+        name: "Pengurai Log Modbus RTU",
+        description:
+          "Uraikan frame heksadesimal Modbus RTU yang direkam langsung di browser. Periksa alamat perangkat, kode fungsi, nilai register, respons pengecualian, dan hasil CRC.",
+      },
+      it: {
+        name: "Decodificatore di log Modbus RTU",
+        description:
+          "Decodifica nel browser i frame Modbus RTU registrati in esadecimale. Esamina gli indirizzi dei dispositivi, i codici funzione, i valori dei registri, le risposte di eccezione e i risultati del CRC.",
+      },
+      ja: {
+        name: "Modbus RTUログデコーダー",
+        description:
+          "記録済みのModbus RTUの16進フレームをブラウザでデコードし、デバイスアドレス、ファンクションコード、レジスタ値、例外応答、CRC検査結果を確認できます。",
+      },
+      ko: {
+        name: "Modbus RTU 로그 디코더",
+        description:
+          "기록된 Modbus RTU 16진수 프레임을 브라우저에서 디코딩하고 장치 주소, 기능 코드, 레지스터 값, 예외 응답 및 CRC 검사 결과를 확인하세요.",
+      },
+      ms: {
+        name: "Penyahkod Log Modbus RTU",
+        description:
+          "Nyahkod bingkai perenambelasan Modbus RTU yang direkodkan dalam pelayar. Semak alamat peranti, kod fungsi, nilai daftar, respons pengecualian dan keputusan CRC.",
+      },
+      nl: {
+        name: "Modbus RTU-logdecoder",
+        description:
+          "Decodeer vastgelegde Modbus RTU-frames in hexformaat in je browser. Bekijk apparaatadressen, functiecodes, registerwaarden, uitzonderingsantwoorden en CRC-resultaten.",
+      },
+      no: {
+        name: "Dekoder for Modbus RTU-logger",
+        description:
+          "Dekod registrerte Modbus RTU-rammer i heksadesimalt format i nettleseren. Undersøk enhetsadresser, funksjonskoder, registerverdier, unntakssvar og CRC-resultater.",
+      },
+      pl: {
+        name: "Dekoder logów Modbus RTU",
+        description:
+          "Dekoduj zapisane ramki Modbus RTU w formacie szesnastkowym w przeglądarce. Sprawdzaj adresy urządzeń, kody funkcji, wartości rejestrów, odpowiedzi wyjątków i wyniki kontroli CRC.",
+      },
+      pt: {
+        name: "Decodificador de logs Modbus RTU",
+        description:
+          "Decodifique quadros Modbus RTU registrados em hexadecimal no navegador. Confira endereços de dispositivos, códigos de função, valores de registradores, respostas de exceção e resultados do CRC.",
+      },
+      ru: {
+        name: "Декодер журналов Modbus RTU",
+        description:
+          "Расшифровывайте записанные кадры Modbus RTU в шестнадцатеричном виде прямо в браузере. Проверяйте адреса устройств, коды функций, значения регистров, ответы с исключением и CRC.",
+      },
+      sv: {
+        name: "Avkodare för Modbus RTU-loggar",
+        description:
+          "Avkoda registrerade Modbus RTU-ramar i hexformat direkt i webbläsaren. Granska enhetsadresser, funktionskoder, registervärden, undantagssvar och CRC-resultat.",
+      },
+      th: {
+        name: "ตัวถอดรหัสบันทึก Modbus RTU",
+        description:
+          "ถอดรหัสเฟรมเลขฐานสิบหกของ Modbus RTU ที่บันทึกไว้ได้ในเบราว์เซอร์ ตรวจดูที่อยู่อุปกรณ์ รหัสฟังก์ชัน ค่ารีจิสเตอร์ การตอบกลับแบบข้อยกเว้น และผลตรวจสอบ CRC",
+      },
+      tr: {
+        name: "Modbus RTU Günlük Çözümleyicisi",
+        description:
+          "Kaydedilmiş onaltılık Modbus RTU çerçevelerini tarayıcınızda çözümleyin. Cihaz adreslerini, işlev kodlarını, yazmaç değerlerini, istisna yanıtlarını ve CRC sonuçlarını inceleyin.",
+      },
+      vi: {
+        name: "Trình giải mã nhật ký Modbus RTU",
+        description:
+          "Giải mã các khung Modbus RTU đã ghi ở dạng hex ngay trong trình duyệt. Xem địa chỉ thiết bị, mã hàm, giá trị thanh ghi, phản hồi ngoại lệ và kết quả kiểm tra CRC.",
+      },
+      "zh-CN": {
+        name: "Modbus RTU 日志解码器",
+        description:
+          "在浏览器中解码已记录的 Modbus RTU 十六进制帧，查看设备地址、功能码、寄存器值、异常响应和 CRC 校验结果。",
+      },
+      "zh-TW": {
+        name: "Modbus RTU 紀錄解碼器",
+        description:
+          "在瀏覽器中解碼已記錄的 Modbus RTU 十六進位訊框，檢視裝置位址、功能碼、暫存器值、例外回應和 CRC 檢查結果。",
+      },
+    },
+    relatedGroups: ["serial-protocol-analysis"],
+    relatedTools: ["crc-checksum-calculator", "text-log-viewer"],
+  },
+  {
     slug: "molar-mass-calculator",
     category: "science",
     icon: "flask-conical",
@@ -65000,6 +66206,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "musescore-viewer",
+    category: "music",
+    icon: "file-music",
+    tags: [
+      "musescore",
+      "mscz",
+      "mscx",
+      "sheet music",
+      "notation",
+      "score",
+      "parts",
+    ],
+    locales: {
+      ar: {
+        name: "عارض MuseScore",
+        description:
+          "افتح ملفات MuseScore بصيغتي .mscz و.mscx في متصفحك. اقرأ صفحات النوتة، وكبّر التدوين الموسيقي، وتصفّح الآلات والأجزاء المتاحة.",
+      },
+      de: {
+        name: "MuseScore-Betrachter",
+        description:
+          "Öffne MuseScore-Dateien im Format .mscz und .mscx im Browser. Lies Partiturseiten, vergrößere die Notation und sieh dir Instrumente und verfügbare Auszüge an.",
+      },
+      en: {
+        name: "MuseScore Viewer",
+        description:
+          "Open MuseScore .mscz and .mscx files in your browser. Read score pages, zoom in on notation, and browse instruments and available parts.",
+      },
+      es: {
+        name: "Visor de MuseScore",
+        description:
+          "Abre archivos .mscz y .mscx de MuseScore en el navegador. Lee las páginas de la partitura, amplía la notación y consulta los instrumentos y las partes disponibles.",
+      },
+      fr: {
+        name: "Visionneuse MuseScore",
+        description:
+          "Ouvrez des fichiers MuseScore .mscz et .mscx dans votre navigateur. Lisez les pages de la partition, zoomez sur la notation et consultez les instruments et les parties disponibles.",
+      },
+      he: {
+        name: "מציג MuseScore",
+        description:
+          "פתחו קובצי MuseScore בפורמט .mscz או .mscx בדפדפן. קראו את עמודי הפרטיטורה, הגדילו את התווים ועיינו בכלי הנגינה ובתפקידים הזמינים.",
+      },
+      hi: {
+        name: "MuseScore व्यूअर",
+        description:
+          "अपने ब्राउज़र में MuseScore की .mscz और .mscx फ़ाइलें खोलें। स्कोर के पेज पढ़ें, स्वरलिपि को ज़ूम करके देखें और वाद्य यंत्रों व उपलब्ध पार्ट्स को देखें।",
+      },
+      id: {
+        name: "Penampil MuseScore",
+        description:
+          "Buka file MuseScore .mscz dan .mscx di browser. Baca halaman partitur, perbesar notasi, serta telusuri instrumen dan part yang tersedia.",
+      },
+      it: {
+        name: "Visualizzatore MuseScore",
+        description:
+          "Apri file MuseScore .mscz e .mscx nel browser. Leggi le pagine della partitura, ingrandisci la notazione e consulta strumenti e parti disponibili.",
+      },
+      ja: {
+        name: "MuseScore ビューアー",
+        description:
+          "MuseScore の .mscz と .mscx ファイルをブラウザーで開きます。楽譜のページを読み、記譜を拡大し、楽器や利用可能なパートを確認できます。",
+      },
+      ko: {
+        name: "MuseScore 뷰어",
+        description:
+          "브라우저에서 MuseScore .mscz 및 .mscx 파일을 여세요. 악보 페이지를 읽고 기보를 확대하며 악기와 사용 가능한 파트를 살펴볼 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar MuseScore",
+        description:
+          "Buka fail MuseScore .mscz dan .mscx dalam pelayar anda. Baca halaman skor, zum masuk pada notasi dan lihat instrumen serta part yang tersedia.",
+      },
+      nl: {
+        name: "MuseScore-viewer",
+        description:
+          "Open MuseScore-bestanden in .mscz- en .mscx-formaat in je browser. Lees de pagina’s van de partituur, zoom in op de notatie en bekijk instrumenten en beschikbare partijen.",
+      },
+      no: {
+        name: "MuseScore-viser",
+        description:
+          "Åpne MuseScore-filer i .mscz- og .mscx-format i nettleseren. Les sidene i partituret, zoom inn på notene og se instrumenter og tilgjengelige stemmer.",
+      },
+      pl: {
+        name: "Przeglądarka MuseScore",
+        description:
+          "Otwieraj pliki MuseScore .mscz i .mscx w przeglądarce. Czytaj strony partytury, powiększaj zapis nutowy oraz przeglądaj instrumenty i dostępne partie.",
+      },
+      pt: {
+        name: "Visualizador MuseScore",
+        description:
+          "Abra arquivos .mscz e .mscx do MuseScore no navegador. Leia as páginas da partitura, amplie a notação e consulte os instrumentos e as partes disponíveis.",
+      },
+      ru: {
+        name: "Просмотр MuseScore",
+        description:
+          "Открывайте файлы MuseScore .mscz и .mscx в браузере. Просматривайте страницы партитуры, увеличивайте ноты и изучайте инструменты и доступные партии.",
+      },
+      sv: {
+        name: "MuseScore-visare",
+        description:
+          "Öppna MuseScore-filer i .mscz- och .mscx-format i webbläsaren. Läs partiturets sidor, zooma in på noterna och bläddra bland instrument och tillgängliga stämmor.",
+      },
+      th: {
+        name: "โปรแกรมดู MuseScore",
+        description:
+          "เปิดไฟล์ MuseScore .mscz และ .mscx ในเบราว์เซอร์ อ่านหน้าโน้ตเพลง ซูมดูสัญกรณ์ และดูเครื่องดนตรีกับพาร์ตที่มี",
+      },
+      tr: {
+        name: "MuseScore Görüntüleyici",
+        description:
+          "MuseScore .mscz ve .mscx dosyalarını tarayıcınızda açın. Partisyon sayfalarını okuyun, notaları yakınlaştırın ve çalgılara ve mevcut partilere göz atın.",
+      },
+      vi: {
+        name: "Trình xem MuseScore",
+        description:
+          "Mở tệp MuseScore .mscz và .mscx trong trình duyệt. Đọc các trang bản nhạc, phóng to ký hiệu và xem nhạc cụ cùng các bè có sẵn.",
+      },
+      "zh-CN": {
+        name: "MuseScore 查看器",
+        description:
+          "在浏览器中打开 MuseScore .mscz 和 .mscx 文件。阅读乐谱页面，放大查看记谱，并浏览乐器和可用分谱。",
+      },
+      "zh-TW": {
+        name: "MuseScore 檢視器",
+        description:
+          "在瀏覽器中開啟 MuseScore .mscz 和 .mscx 檔案。閱讀樂譜頁面、放大查看記譜，並瀏覽樂器和可用的分譜。",
+      },
+    },
+    relatedGroups: ["musicxml-notation"],
+    relatedTools: ["musicxml-viewer", "midi-player"],
+  },
+  {
     slug: "musicxml-to-image-converter",
     category: "image",
     secondaryCategories: ["music"],
@@ -65931,6 +67270,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["cuid2-generator", "uuid-v4-generator"],
   },
   {
+    slug: "netcdf-classic-viewer",
+    category: "developer",
+    icon: "database",
+    tags: [
+      "netcdf",
+      "netcdf classic",
+      "nc",
+      "cdf-1",
+      "cdf-2",
+      "climate data",
+      "dataset",
+    ],
+    locales: {
+      ar: {
+        name: "عارض NetCDF Classic",
+        description:
+          "افتح ملفات NetCDF Classic ذات الامتداد ‎.nc‎ في متصفحك. افحص متغيرات CDF-1 وCDF-2 وأبعادها وسماتها، وعاين أولى القيم المخزنة.",
+      },
+      de: {
+        name: "NetCDF Classic Viewer",
+        description:
+          "NetCDF-Classic-Dateien (.nc) im Browser öffnen. CDF-1- und CDF-2-Variablen, Dimensionen und Attribute untersuchen und eine Vorschau der zuerst gespeicherten Werte anzeigen.",
+      },
+      en: {
+        name: "NetCDF Classic Viewer",
+        description:
+          "Open NetCDF Classic .nc files in your browser. Inspect CDF-1 and CDF-2 variables, dimensions, and attributes, and preview the first stored values.",
+      },
+      es: {
+        name: "Visor de NetCDF Classic",
+        description:
+          "Abre archivos NetCDF Classic .nc en el navegador. Inspecciona las variables, dimensiones y atributos de CDF-1 y CDF-2 y previsualiza los primeros valores almacenados.",
+      },
+      fr: {
+        name: "Visionneuse NetCDF Classic",
+        description:
+          "Ouvrez des fichiers NetCDF Classic .nc dans votre navigateur. Examinez les variables, dimensions et attributs CDF-1 et CDF-2 et prévisualisez les premières valeurs stockées.",
+      },
+      he: {
+        name: "מציג NetCDF Classic",
+        description:
+          "פתיחת קובצי NetCDF Classic בסיומת ‎.nc‎ בדפדפן. אפשר לבחון משתנים, ממדים ומאפיינים בפורמטים CDF-1 ו־CDF-2 ולהציג תצוגה מקדימה של הערכים הראשונים המאוחסנים.",
+      },
+      hi: {
+        name: "NetCDF Classic व्यूअर",
+        description:
+          "ब्राउज़र में NetCDF Classic की .nc फ़ाइलें खोलें। CDF-1 और CDF-2 के चर, आयाम और एट्रिब्यूट देखें और शुरुआती संग्रहित मानों का पूर्वावलोकन करें।",
+      },
+      id: {
+        name: "Penampil NetCDF Classic",
+        description:
+          "Buka file NetCDF Classic .nc di browser. Periksa variabel, dimensi, dan atribut CDF-1 dan CDF-2, serta lihat pratinjau nilai tersimpan pertama.",
+      },
+      it: {
+        name: "Visualizzatore NetCDF Classic",
+        description:
+          "Apri i file NetCDF Classic .nc nel browser. Esamina variabili, dimensioni e attributi CDF-1 e CDF-2 e visualizza un’anteprima dei primi valori memorizzati.",
+      },
+      ja: {
+        name: "NetCDF Classic ビューアー",
+        description:
+          "ブラウザーで NetCDF Classic の .nc ファイルを開きます。CDF-1 と CDF-2 の変数、次元、属性を調べ、先頭に格納された値をプレビューできます。",
+      },
+      ko: {
+        name: "NetCDF Classic 뷰어",
+        description:
+          "브라우저에서 NetCDF Classic .nc 파일을 엽니다. CDF-1 및 CDF-2의 변수, 차원, 속성을 살펴보고 처음 저장된 값들을 미리 볼 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar NetCDF Classic",
+        description:
+          "Buka fail NetCDF Classic .nc dalam pelayar anda. Periksa pemboleh ubah, dimensi dan atribut CDF-1 dan CDF-2, serta pratonton nilai terawal yang disimpan.",
+      },
+      nl: {
+        name: "NetCDF Classic Viewer",
+        description:
+          "Open NetCDF Classic .nc-bestanden in je browser. Bekijk CDF-1- en CDF-2-variabelen, dimensies en attributen en bekijk een voorbeeld van de eerst opgeslagen waarden.",
+      },
+      no: {
+        name: "NetCDF Classic-visning",
+        description:
+          "Åpne NetCDF Classic-filer (.nc) i nettleseren. Undersøk CDF-1- og CDF-2-variabler, dimensjoner og attributter, og forhåndsvis de første lagrede verdiene.",
+      },
+      pl: {
+        name: "NetCDF Classic Viewer",
+        description:
+          "Otwieraj pliki NetCDF Classic .nc w przeglądarce. Przeglądaj zmienne, wymiary i atrybuty CDF-1 oraz CDF-2, a także pierwsze zapisane wartości.",
+      },
+      pt: {
+        name: "Visualizador NetCDF Classic",
+        description:
+          "Abra arquivos NetCDF Classic .nc no navegador. Inspecione variáveis, dimensões e atributos CDF-1 e CDF-2 e visualize os primeiros valores armazenados.",
+      },
+      ru: {
+        name: "NetCDF Classic Viewer",
+        description:
+          "Открывайте файлы NetCDF Classic .nc в браузере. Изучайте переменные, измерения и атрибуты CDF-1 и CDF-2 и просматривайте первые сохранённые значения.",
+      },
+      sv: {
+        name: "NetCDF Classic-visare",
+        description:
+          "Öppna NetCDF Classic-filer (.nc) i webbläsaren. Granska variabler, dimensioner och attribut i CDF-1 och CDF-2 och förhandsvisa de första lagrade värdena.",
+      },
+      th: {
+        name: "ตัวดู NetCDF Classic",
+        description:
+          "เปิดไฟล์ NetCDF Classic .nc ในเบราว์เซอร์ ตรวจสอบตัวแปร มิติ และแอตทริบิวต์ของ CDF-1 และ CDF-2 พร้อมดูตัวอย่างค่าแรกที่จัดเก็บไว้",
+      },
+      tr: {
+        name: "NetCDF Classic Viewer",
+        description:
+          "NetCDF Classic .nc dosyalarını tarayıcınızda açın. CDF-1 ve CDF-2 değişkenlerini, boyutlarını ve özniteliklerini inceleyin; ilk saklanan değerleri önizleyin.",
+      },
+      vi: {
+        name: "Trình xem NetCDF Classic",
+        description:
+          "Mở tệp NetCDF Classic .nc trong trình duyệt. Kiểm tra các biến, chiều và thuộc tính CDF-1 và CDF-2, đồng thời xem trước những giá trị đầu tiên được lưu.",
+      },
+      "zh-CN": {
+        name: "NetCDF Classic 查看器",
+        description:
+          "在浏览器中打开 NetCDF Classic .nc 文件。查看 CDF-1 和 CDF-2 文件中的变量、维度和属性，并预览开头存储的值。",
+      },
+      "zh-TW": {
+        name: "NetCDF Classic 檢視器",
+        description:
+          "在瀏覽器中開啟 NetCDF Classic .nc 檔案。查看 CDF-1 和 CDF-2 的變數、維度及屬性，並預覽開頭儲存的值。",
+      },
+    },
+    relatedGroups: ["columnar-data"],
+    relatedTools: ["hdf5-viewer", "arrow-ipc-viewer"],
+  },
+  {
     slug: "nfo-viewer",
     category: "document",
     icon: "file-text",
@@ -66322,6 +67794,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["nft-metadata"],
     relatedTools: ["nft-metadata-batch-checker", "ipfs-downloader"],
+  },
+  {
+    slug: "nifti-viewer",
+    category: "image",
+    icon: "scan-line",
+    tags: [
+      "nifti",
+      "nii",
+      "nii.gz",
+      "mri",
+      "neuroimaging",
+      "volume",
+      "voxel",
+      "axial",
+    ],
+    locales: {
+      ar: {
+        name: "عارض NIfTI",
+        description:
+          "افتح حجوم NIfTI-1 وNIfTI-2 بامتداد .nii و.nii.gz في متصفحك. تصفح الشرائح المحورية والإكليلية والسهمية، وتحقق من الأبعاد والتباعد بين الفوكسلات.",
+      },
+      de: {
+        name: "NIfTI-Betrachter",
+        description:
+          "Öffne NIfTI-1- und NIfTI-2-Volumen als .nii- oder .nii.gz-Datei im Browser. Betrachte axiale, koronale und sagittale Schichten und prüfe Dimensionen und Voxelabstände.",
+      },
+      en: {
+        name: "NIfTI Viewer",
+        description:
+          "Open NIfTI-1 and NIfTI-2 .nii and .nii.gz volumes in your browser. Browse axial, coronal, and sagittal slices and check dimensions and voxel spacing.",
+      },
+      es: {
+        name: "Visor NIfTI",
+        description:
+          "Abre volúmenes NIfTI-1 y NIfTI-2 .nii o .nii.gz en el navegador. Recorre cortes axiales, coronales y sagitales y consulta las dimensiones y el espaciado entre vóxeles.",
+      },
+      fr: {
+        name: "Visionneuse NIfTI",
+        description:
+          "Ouvrez des volumes NIfTI-1 et NIfTI-2 .nii ou .nii.gz dans votre navigateur. Parcourez les coupes axiales, coronales et sagittales et vérifiez les dimensions et l’espacement des voxels.",
+      },
+      he: {
+        name: "מציג NIfTI",
+        description:
+          "פתיחת נפחי NIfTI-1 ו־NIfTI-2 מסוג ‎.nii ו־‎.nii.gz בדפדפן. עיון בחתכים אקסיאליים, קורונליים וסגיטליים ובדיקת ממדים ומרווחי ווקסלים.",
+      },
+      hi: {
+        name: "NIfTI व्यूअर",
+        description:
+          "अपने ब्राउज़र में NIfTI-1 और NIfTI-2 के .nii और .nii.gz वॉल्यूम खोलें। एक्सियल, कोरोनल और सैजिटल स्लाइस देखें तथा आयाम और वॉक्सेल के बीच की दूरी जाँचें।",
+      },
+      id: {
+        name: "Penampil NIfTI",
+        description:
+          "Buka volume NIfTI-1 dan NIfTI-2 .nii dan .nii.gz di browser. Telusuri irisan aksial, koronal, dan sagital serta periksa dimensi dan jarak antarvoksel.",
+      },
+      it: {
+        name: "Visualizzatore NIfTI",
+        description:
+          "Apri nel browser volumi NIfTI-1 e NIfTI-2 .nii o .nii.gz. Scorri le sezioni assiali, coronali e sagittali e controlla dimensioni e spaziatura dei voxel.",
+      },
+      ja: {
+        name: "NIfTI ビューアー",
+        description:
+          "NIfTI-1 と NIfTI-2 の .nii および .nii.gz ボリュームをブラウザーで開きます。横断・冠状断・矢状断のスライスを表示し、次元とボクセル間隔を確認できます。",
+      },
+      ko: {
+        name: "NIfTI 뷰어",
+        description:
+          "브라우저에서 NIfTI-1 및 NIfTI-2 .nii와 .nii.gz 볼륨을 엽니다. 축상면, 관상면, 시상면 슬라이스를 살펴보고 차원과 복셀 간격을 확인하세요.",
+      },
+      ms: {
+        name: "Pemapar NIfTI",
+        description:
+          "Buka volum NIfTI-1 dan NIfTI-2 .nii dan .nii.gz dalam pelayar. Lihat hirisan aksial, koronal dan sagital serta semak dimensi dan jarak antara voksel.",
+      },
+      nl: {
+        name: "NIfTI-viewer",
+        description:
+          "Open NIfTI-1- en NIfTI-2-volumes in .nii- of .nii.gz-formaat in je browser. Blader door axiale, coronale en sagittale doorsneden en bekijk de dimensies en voxelafstand.",
+      },
+      no: {
+        name: "NIfTI-viser",
+        description:
+          "Åpne NIfTI-1- og NIfTI-2-volumer i .nii- eller .nii.gz-format i nettleseren. Bla gjennom aksiale, koronale og sagittale snitt, og se dimensjoner og vokselavstand.",
+      },
+      pl: {
+        name: "Przeglądarka NIfTI",
+        description:
+          "Otwieraj woluminy NIfTI-1 i NIfTI-2 w plikach .nii i .nii.gz w przeglądarce. Przeglądaj przekroje osiowe, czołowe i strzałkowe oraz sprawdzaj wymiary i odstępy między wokselami.",
+      },
+      pt: {
+        name: "Visualizador NIfTI",
+        description:
+          "Abra volumes NIfTI-1 e NIfTI-2 .nii ou .nii.gz no navegador. Percorra cortes axiais, coronais e sagitais e confira as dimensões e o espaçamento entre voxels.",
+      },
+      ru: {
+        name: "Просмотр NIfTI",
+        description:
+          "Открывайте объёмы NIfTI-1 и NIfTI-2 в файлах .nii и .nii.gz в браузере. Просматривайте аксиальные, корональные и сагиттальные срезы, проверяйте размеры и расстояния между вокселами.",
+      },
+      sv: {
+        name: "NIfTI-visare",
+        description:
+          "Öppna NIfTI-1- och NIfTI-2-volymer i .nii- och .nii.gz-filer i webbläsaren. Bläddra bland axiala, koronala och sagittala snitt och kontrollera dimensioner och voxelavstånd.",
+      },
+      th: {
+        name: "โปรแกรมดู NIfTI",
+        description:
+          "เปิดข้อมูลปริมาตร NIfTI-1 และ NIfTI-2 ชนิด .nii และ .nii.gz ในเบราว์เซอร์ เลื่อนดูภาพตัดขวางแนว axial, coronal และ sagittal พร้อมตรวจสอบมิติและระยะห่างระหว่างวอกเซล",
+      },
+      tr: {
+        name: "NIfTI Görüntüleyici",
+        description:
+          "NIfTI-1 ve NIfTI-2 .nii ve .nii.gz hacimlerini tarayıcınızda açın. Aksiyel, koronal ve sagittal kesitleri inceleyin; boyutları ve voksel aralığını kontrol edin.",
+      },
+      vi: {
+        name: "Trình xem NIfTI",
+        description:
+          "Mở khối dữ liệu NIfTI-1 và NIfTI-2 dạng .nii và .nii.gz trong trình duyệt. Duyệt lát cắt axial, coronal, sagittal và kiểm tra kích thước cùng khoảng cách voxel.",
+      },
+      "zh-CN": {
+        name: "NIfTI 查看器",
+        description:
+          "在浏览器中打开 NIfTI-1 和 NIfTI-2 的 .nii 与 .nii.gz 三维数据。浏览轴位、冠状位和矢状位切片，查看维度和体素间距。",
+      },
+      "zh-TW": {
+        name: "NIfTI 檢視器",
+        description:
+          "在瀏覽器中開啟 NIfTI-1 和 NIfTI-2 的 .nii 與 .nii.gz 三維資料。瀏覽軸向、冠狀和矢狀切片，並查看維度與體素間距。",
+      },
+    },
+    relatedGroups: ["medical-image-inspection"],
+    relatedTools: ["dicom-viewer", "fits-viewer"],
   },
   {
     slug: "nmea-to-gpx-converter",
@@ -67243,6 +68849,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["3d-model-viewing"],
     relatedTools: ["obj-to-stl-converter", "mesh-inspector"],
+  },
+  {
+    slug: "odp-viewer",
+    category: "document",
+    icon: "monitor",
+    tags: [
+      "odp",
+      "opendocument",
+      "libreoffice",
+      "openoffice",
+      "impress",
+      "slides",
+      "presentation",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ODP",
+        description:
+          "افتح ملفات العروض التقديمية بتنسيق OpenDocument (.odp) من LibreOffice Impress وOpenOffice وغيرها من التطبيقات المكتبية. تنقّل بين الشرائح وكبّرها من دون رفع الملف.",
+      },
+      de: {
+        name: "ODP-Betrachter",
+        description:
+          "Öffnen Sie OpenDocument-Präsentationen (.odp) aus LibreOffice Impress, OpenOffice und anderen Office-Programmen. Blättern Sie durch die Folien und vergrößern Sie Details direkt im Browser.",
+      },
+      en: {
+        name: "ODP Viewer",
+        description:
+          "Open OpenDocument Presentation (.odp) files from LibreOffice Impress, OpenOffice, and other office apps. Browse slides and zoom in without uploading the file.",
+      },
+      es: {
+        name: "Visor de ODP",
+        description:
+          "Abre archivos de presentación OpenDocument (.odp) de LibreOffice Impress, OpenOffice y otras aplicaciones ofimáticas. Recorre las diapositivas y haz zoom sin subir el archivo.",
+      },
+      fr: {
+        name: "Visionneuse ODP",
+        description:
+          "Ouvrez les présentations OpenDocument (.odp) de LibreOffice Impress, d’OpenOffice et d’autres applications de bureautique. Parcourez les diapositives et agrandissez-les sans envoyer le fichier.",
+      },
+      he: {
+        name: "מציג ODP",
+        description:
+          "פתחו קובצי מצגת OpenDocument בסיומת .odp מ-LibreOffice Impress, מ-OpenOffice ומיישומי משרד אחרים. עברו בין השקופיות והגדילו את התצוגה בלי להעלות את הקובץ.",
+      },
+      hi: {
+        name: "ODP व्यूअर",
+        description:
+          "LibreOffice Impress, OpenOffice और अन्य ऑफ़िस ऐप की OpenDocument Presentation (.odp) फ़ाइलें खोलें। फ़ाइल अपलोड किए बिना स्लाइड देखें और ज़ूम करें।",
+      },
+      id: {
+        name: "Penampil ODP",
+        description:
+          "Buka file OpenDocument Presentation (.odp) dari LibreOffice Impress, OpenOffice, dan aplikasi perkantoran lainnya. Telusuri dan perbesar slide tanpa mengunggah file.",
+      },
+      it: {
+        name: "Visualizzatore ODP",
+        description:
+          "Apri i file di presentazione OpenDocument (.odp) di LibreOffice Impress, OpenOffice e altre applicazioni da ufficio. Sfoglia le diapositive e ingrandisci i dettagli senza caricare il file.",
+      },
+      ja: {
+        name: "ODP ビューアー",
+        description:
+          "LibreOffice Impress、OpenOffice などのオフィスアプリで作成した OpenDocument プレゼンテーション（.odp）ファイルを開きます。ファイルをアップロードせずにスライドを閲覧、拡大できます。",
+      },
+      ko: {
+        name: "ODP 뷰어",
+        description:
+          "LibreOffice Impress, OpenOffice 및 기타 오피스 앱의 OpenDocument 프레젠테이션(.odp) 파일을 엽니다. 파일을 업로드하지 않고 슬라이드를 둘러보고 확대할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar ODP",
+        description:
+          "Buka fail OpenDocument Presentation (.odp) daripada LibreOffice Impress, OpenOffice dan aplikasi pejabat lain. Semak dan zum slaid tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "ODP-viewer",
+        description:
+          "Open OpenDocument-presentaties (.odp) uit LibreOffice Impress, OpenOffice en andere kantoorprogramma’s. Blader door de dia’s en zoom in zonder het bestand te uploaden.",
+      },
+      no: {
+        name: "ODP-viser",
+        description:
+          "Åpne OpenDocument-presentasjoner (.odp) fra LibreOffice Impress, OpenOffice og andre kontorprogrammer. Bla gjennom lysbildene og zoom inn uten å laste opp filen.",
+      },
+      pl: {
+        name: "Przeglądarka ODP",
+        description:
+          "Otwieraj prezentacje OpenDocument (.odp) z LibreOffice Impress, OpenOffice i innych programów biurowych. Przeglądaj i powiększaj slajdy bez wysyłania pliku na serwer.",
+      },
+      pt: {
+        name: "Visualizador de ODP",
+        description:
+          "Abra arquivos de apresentação OpenDocument (.odp) do LibreOffice Impress, OpenOffice e outros aplicativos de escritório. Navegue pelos slides e amplie a visualização sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Просмотр ODP",
+        description:
+          "Открывайте презентации OpenDocument (.odp) из LibreOffice Impress, OpenOffice и других офисных приложений. Листайте и увеличивайте слайды без отправки файла на сервер.",
+      },
+      sv: {
+        name: "ODP-visare",
+        description:
+          "Öppna OpenDocument-presentationer (.odp) från LibreOffice Impress, OpenOffice och andra kontorsprogram. Bläddra bland bilderna och zooma in utan att ladda upp filen.",
+      },
+      th: {
+        name: "โปรแกรมดูไฟล์ ODP",
+        description:
+          "เปิดไฟล์ OpenDocument Presentation (.odp) จาก LibreOffice Impress, OpenOffice และแอปสำนักงานอื่น ๆ เลื่อนดูและซูมสไลด์ได้โดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "ODP Görüntüleyici",
+        description:
+          "LibreOffice Impress, OpenOffice ve diğer ofis uygulamalarında oluşturulan OpenDocument sunumlarını (.odp) açın. Dosyayı yüklemeden slaytlar arasında gezinin ve ayrıntıları yakınlaştırın.",
+      },
+      vi: {
+        name: "Trình xem ODP",
+        description:
+          "Mở tệp OpenDocument Presentation (.odp) từ LibreOffice Impress, OpenOffice và các ứng dụng văn phòng khác. Xem từng trang chiếu và phóng to mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "ODP 查看器",
+        description:
+          "打开来自 LibreOffice Impress、OpenOffice 和其他办公应用的 OpenDocument 演示文稿（.odp）文件。无需上传文件，即可浏览和放大幻灯片。",
+      },
+      "zh-TW": {
+        name: "ODP 檢視器",
+        description:
+          "開啟來自 LibreOffice Impress、OpenOffice 和其他辦公室應用程式的 OpenDocument 簡報（.odp）檔案。不需上傳檔案，即可瀏覽及放大投影片。",
+      },
+    },
+    relatedTools: ["ppt-viewer", "pptx-viewer", "pdf-viewer"],
   },
   {
     slug: "ods-to-xlsx-converter",
@@ -70685,6 +72424,137 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["pdf-page-editing"],
     relatedTools: ["pdf-viewer", "pdf-page-organizer", "pdf-merger"],
+  },
+  {
+    slug: "pdf-compatible-ai-viewer",
+    category: "image",
+    icon: "file-pen-line",
+    tags: [
+      "ai",
+      "adobe illustrator",
+      "artboard",
+      "pdf compatible",
+      "vector",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ملفات AI المتوافقة مع PDF",
+        description:
+          "افتح ملفات Adobe Illustrator ‏(.ai) المحفوظة بتوافق PDF. عاين اللوحات الفنية، وتنقّل بينها، وكبّر العمل الفني دون رفع الملف.",
+      },
+      de: {
+        name: "Betrachter für PDF-kompatible AI-Dateien",
+        description:
+          "Öffne Adobe-Illustrator-Dateien (.ai), die mit PDF-Kompatibilität gespeichert wurden. Blättere durch die Zeichenflächen und vergrößere Details direkt im Browser, ohne die Datei hochzuladen.",
+      },
+      en: {
+        name: "PDF-Compatible AI Viewer",
+        description:
+          "Open Adobe Illustrator (.ai) files saved with PDF compatibility. Preview artboards, jump between pages, and zoom in without uploading your artwork.",
+      },
+      es: {
+        name: "Visor de archivos AI compatibles con PDF",
+        description:
+          "Abre archivos de Adobe Illustrator (.ai) guardados con compatibilidad PDF. Consulta las mesas de trabajo, salta de una a otra y amplía la ilustración sin subir el archivo.",
+      },
+      fr: {
+        name: "Visionneuse de fichiers AI compatibles PDF",
+        description:
+          "Ouvrez les fichiers Adobe Illustrator (.ai) enregistrés avec la compatibilité PDF. Parcourez les plans de travail et agrandissez l’illustration sans envoyer votre fichier.",
+      },
+      he: {
+        name: "מציג קובצי AI תואמי PDF",
+        description:
+          "פתחו קובצי Adobe Illustrator ‏(.ai) שנשמרו עם תאימות ל-PDF. הציגו את לוחות היצירה, עברו בין עמודים והגדילו את התצוגה בלי להעלות את הקובץ.",
+      },
+      hi: {
+        name: "PDF-संगत AI व्यूअर",
+        description:
+          "PDF संगतता के साथ सेव की गई Adobe Illustrator (.ai) फ़ाइलें खोलें। अपनी डिज़ाइन अपलोड किए बिना आर्टबोर्ड देखें, पेजों के बीच जाएँ और ज़ूम इन करें।",
+      },
+      id: {
+        name: "Penampil AI yang Kompatibel dengan PDF",
+        description:
+          "Buka file Adobe Illustrator (.ai) yang disimpan dengan kompatibilitas PDF. Lihat artboard, lompat ke halaman lain, dan perbesar desain tanpa mengunggahnya.",
+      },
+      it: {
+        name: "Visualizzatore di file AI compatibili con PDF",
+        description:
+          "Apri i file Adobe Illustrator (.ai) salvati con compatibilità PDF. Sfoglia le tavole da disegno e ingrandisci la grafica senza caricare il file online.",
+      },
+      ja: {
+        name: "PDF 互換 AI ビューアー",
+        description:
+          "PDF 互換で保存された Adobe Illustrator（.ai）ファイルを開きます。アートワークをアップロードせずに、アートボードのプレビュー、ページ移動、拡大表示ができます。",
+      },
+      ko: {
+        name: "PDF 호환 AI 뷰어",
+        description:
+          "PDF 호환으로 저장된 Adobe Illustrator (.ai) 파일을 엽니다. 아트워크를 업로드하지 않고 대지를 미리 보고 페이지를 이동하며 확대할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar AI Serasi PDF",
+        description:
+          "Buka fail Adobe Illustrator (.ai) yang disimpan dengan keserasian PDF. Pratonton artboard, lompat ke halaman lain dan zum masuk tanpa memuat naik karya anda.",
+      },
+      nl: {
+        name: "Viewer voor PDF-compatibele AI-bestanden",
+        description:
+          "Open Adobe Illustrator-bestanden (.ai) die met PDF-compatibiliteit zijn opgeslagen. Bekijk tekengebieden, spring naar een pagina en zoom in zonder je illustratie te uploaden.",
+      },
+      no: {
+        name: "Viser for PDF-kompatible AI-filer",
+        description:
+          "Åpne Adobe Illustrator-filer (.ai) som er lagret med PDF-kompatibilitet. Bla mellom tegnebrett og zoom inn på detaljer uten å laste opp illustrasjonen.",
+      },
+      pl: {
+        name: "Przeglądarka plików AI zgodnych z PDF",
+        description:
+          "Otwieraj pliki Adobe Illustrator (.ai) zapisane w trybie zgodności z PDF. Przeglądaj obszary robocze, przechodź między stronami i powiększaj widok bez przesyłania pliku na serwer.",
+      },
+      pt: {
+        name: "Visualizador de arquivos AI compatíveis com PDF",
+        description:
+          "Abra arquivos do Adobe Illustrator (.ai) salvos com a opção de compatibilidade com PDF ativada. Navegue pelas pranchetas e amplie a arte sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Просмотр PDF-совместимых файлов AI",
+        description:
+          "Открывайте файлы Adobe Illustrator (.ai), сохранённые с поддержкой PDF. Листайте монтажные области и меняйте масштаб прямо в браузере, без отправки файла на сервер.",
+      },
+      sv: {
+        name: "Visare för PDF-kompatibla AI-filer",
+        description:
+          "Öppna Adobe Illustrator-filer (.ai) som sparats med PDF-kompatibilitet. Bläddra mellan ritytor och zooma in utan att ladda upp illustrationen.",
+      },
+      th: {
+        name: "โปรแกรมดูไฟล์ AI ที่เข้ากันได้กับ PDF",
+        description:
+          "เปิดไฟล์ Adobe Illustrator (.ai) ที่บันทึกให้เข้ากันได้กับ PDF ดูตัวอย่างอาร์ตบอร์ด ข้ามไปยังหน้าที่ต้องการ และซูมดูงานออกแบบได้โดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "PDF Uyumlu AI Görüntüleyici",
+        description:
+          "PDF uyumlu olarak kaydedilmiş Adobe Illustrator (.ai) dosyalarını açın. Görselinizi yüklemeden çalışma yüzeylerini inceleyin, sayfalar arasında geçiş yapın ve yakınlaştırın.",
+      },
+      vi: {
+        name: "Trình xem AI tương thích PDF",
+        description:
+          "Mở tệp Adobe Illustrator (.ai) được lưu với tùy chọn tương thích PDF. Xem các bảng vẽ, chuyển trang và phóng to mà không cần tải thiết kế lên.",
+      },
+      "zh-CN": {
+        name: "PDF 兼容 AI 查看器",
+        description:
+          "打开以 PDF 兼容模式保存的 Adobe Illustrator (.ai) 文件。无需上传图稿，即可预览画板、切换页面和缩放查看。",
+      },
+      "zh-TW": {
+        name: "PDF 相容 AI 檢視器",
+        description:
+          "開啟以 PDF 相容模式儲存的 Adobe Illustrator (.ai) 檔案。無須上傳圖稿，即可預覽工作區域、切換頁面及縮放檢視。",
+      },
+    },
+    relatedTools: ["pdf-viewer", "svg-viewer"],
   },
   {
     slug: "pdf-compressor",
@@ -98986,6 +100856,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "usdz-viewer",
+    category: "3d-cad",
+    icon: "box",
+    tags: [
+      "usdz",
+      "usd",
+      "universal scene description",
+      "ar quick look",
+      "3d model",
+      "textures",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض USDZ",
+        description:
+          "افتح نماذج USDZ ثلاثية الأبعاد في متصفحك. دوّر النموذج وغيّر مستوى التكبير لفحص شكله الهندسي والمواد المدعومة وصور الخامات المضمّنة، من دون رفع الملف.",
+      },
+      de: {
+        name: "USDZ-Betrachter",
+        description:
+          "Öffne 3D-Modelle im USDZ-Format im Browser. Drehe das Modell und zoome, um die Geometrie, unterstützte Materialien und eingebettete Texturen ohne Upload zu prüfen.",
+      },
+      en: {
+        name: "USDZ Viewer",
+        description:
+          "Open USDZ 3D models in your browser. Rotate and zoom to inspect geometry, supported materials and embedded textures without uploading the file.",
+      },
+      es: {
+        name: "Visor de USDZ",
+        description:
+          "Abre modelos 3D en formato USDZ en tu navegador. Gira el modelo y ajusta el zoom para examinar la geometría, los materiales compatibles y las texturas incrustadas sin subir el archivo.",
+      },
+      fr: {
+        name: "Visionneuse USDZ",
+        description:
+          "Ouvrez vos modèles 3D USDZ dans le navigateur. Faites-les pivoter et zoomez pour examiner leur géométrie, les matériaux pris en charge et les textures intégrées sans envoyer de fichier.",
+      },
+      he: {
+        name: "מציג USDZ",
+        description:
+          "פתחו מודלים תלת־ממדיים של USDZ בדפדפן. סובבו את המודל ושנו את הזום כדי לבדוק את הגאומטריה, החומרים הנתמכים והמרקמים המוטמעים, בלי להעלות את הקובץ.",
+      },
+      hi: {
+        name: "USDZ व्यूअर",
+        description:
+          "अपने ब्राउज़र में USDZ 3D मॉडल खोलें। फ़ाइल अपलोड किए बिना मॉडल को घुमाएँ और ज़ूम करके उसकी ज्यामिति, समर्थित मटीरियल और फ़ाइल में शामिल टेक्सचर देखें।",
+      },
+      id: {
+        name: "Penampil USDZ",
+        description:
+          "Buka model 3D USDZ di browser. Putar dan ubah skala tampilan untuk memeriksa geometri, material yang didukung, dan tekstur yang disematkan tanpa mengunggah file.",
+      },
+      it: {
+        name: "Visualizzatore USDZ",
+        description:
+          "Apri modelli 3D in formato USDZ nel browser. Ruota il modello e usa lo zoom per esaminare geometria, materiali supportati e texture incorporate senza inviare il file a un server.",
+      },
+      ja: {
+        name: "USDZ ビューアー",
+        description:
+          "ブラウザーで USDZ 形式の 3D モデルを開きます。ファイルをアップロードせずに、回転や拡大縮小で形状、対応するマテリアル、埋め込みテクスチャを確認できます。",
+      },
+      ko: {
+        name: "USDZ 뷰어",
+        description:
+          "브라우저에서 USDZ 3D 모델을 열어 보세요. 파일을 업로드하지 않고 회전과 확대/축소로 형상, 지원되는 재질 및 내장 텍스처를 살펴볼 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar USDZ",
+        description:
+          "Buka model 3D USDZ dalam pelayar. Putar dan zum untuk memeriksa geometri, bahan yang disokong dan tekstur yang dibenamkan tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "USDZ-viewer",
+        description:
+          "Open 3D-modellen in USDZ-formaat in je browser. Draai en zoom om de geometrie, ondersteunde materialen en ingesloten texturen te bekijken zonder het bestand te uploaden.",
+      },
+      no: {
+        name: "USDZ-viser",
+        description:
+          "Åpne 3D-modeller i USDZ-format i nettleseren. Roter og zoom for å undersøke geometrien, materialene som støttes, og innebygde teksturer uten å laste opp filen.",
+      },
+      pl: {
+        name: "Przeglądarka plików USDZ",
+        description:
+          "Otwieraj modele 3D w formacie USDZ w przeglądarce. Obracaj je i powiększaj, aby sprawdzić geometrię, obsługiwane materiały i osadzone tekstury bez przesyłania pliku.",
+      },
+      pt: {
+        name: "Visualizador de USDZ",
+        description:
+          "Abra modelos 3D em formato USDZ no navegador. Gire o modelo e use o zoom para conferir a geometria, os materiais compatíveis e as texturas incorporadas sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Просмотр USDZ",
+        description:
+          "Открывайте 3D-модели USDZ в браузере. Поворачивайте модель и меняйте масштаб, чтобы рассмотреть геометрию, поддерживаемые материалы и встроенные текстуры без отправки файла.",
+      },
+      sv: {
+        name: "USDZ-visare",
+        description:
+          "Öppna 3D-modeller i USDZ-format i webbläsaren. Rotera och zooma för att granska geometri, material som stöds och inbäddade texturer utan att ladda upp filen.",
+      },
+      th: {
+        name: "โปรแกรมดู USDZ",
+        description:
+          "เปิดโมเดล 3 มิติ USDZ ในเบราว์เซอร์ หมุนและซูมเพื่อตรวจสอบรูปทรง วัสดุที่รองรับ และเท็กซ์เจอร์ที่ฝังในไฟล์โดยไม่ต้องอัปโหลด",
+      },
+      tr: {
+        name: "USDZ Görüntüleyici",
+        description:
+          "USDZ 3B modellerini tarayıcınızda açın. Dosyayı yüklemeden modeli döndürün ve yakınlaştırarak geometrisini, desteklenen malzemelerini ve gömülü dokularını inceleyin.",
+      },
+      vi: {
+        name: "Trình xem USDZ",
+        description:
+          "Mở mô hình 3D USDZ trong trình duyệt. Xoay và thu phóng để kiểm tra hình học, vật liệu được hỗ trợ và họa tiết nhúng mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "USDZ 查看器",
+        description:
+          "在浏览器中打开 USDZ 3D 模型。旋转和缩放模型，查看几何结构、支持的材质和嵌入的纹理，无需上传文件。",
+      },
+      "zh-TW": {
+        name: "USDZ 檢視器",
+        description:
+          "在瀏覽器中開啟 USDZ 3D 模型。旋轉及縮放模型，查看幾何結構、支援的材質和內嵌貼圖，無須上傳檔案。",
+      },
+    },
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["gltf-viewer"],
+  },
+  {
     slug: "user-agent-parser",
     category: "web",
     icon: "globe",
@@ -113331,6 +115334,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["argon2-password-hashing"],
     relatedTools: ["argon2-hash-password", "password-strength-checker"],
   },
+  "arrow-ipc-viewer": {
+    slug: "arrow-ipc-viewer",
+    category: "developer",
+    icon: "table-2",
+    tags: [
+      "arrow",
+      "arrow ipc",
+      "apache arrow",
+      "feather",
+      "schema",
+      "data",
+      "table",
+    ],
+    locales: {
+      ar: {
+        name: "عارض Arrow وFeather",
+        description:
+          "افتح ملفات Apache Arrow IPC وFeather v2 في متصفحك. تصفح الصفوف، وتحقق من أنواع الأعمدة والمخططات المتداخلة، واقرأ البيانات المضغوطة باستخدام LZ4 وZstandard.",
+      },
+      de: {
+        name: "Arrow- und Feather-Viewer",
+        description:
+          "Apache Arrow IPC- und Feather-v2-Dateien im Browser öffnen. Zeilen durchsuchen, Spaltentypen und verschachtelte Schemas prüfen sowie LZ4- und Zstandard-komprimierte Daten lesen.",
+      },
+      en: {
+        name: "Arrow & Feather Viewer",
+        description:
+          "Open Apache Arrow IPC and Feather v2 files in your browser. Browse rows, check column types and nested schemas, and read LZ4 and Zstandard compressed data.",
+      },
+      es: {
+        name: "Visor de Arrow y Feather",
+        description:
+          "Abre archivos Apache Arrow IPC y Feather v2 en el navegador. Explora filas, consulta los tipos de columna y los esquemas anidados, y lee datos comprimidos con LZ4 y Zstandard.",
+      },
+      fr: {
+        name: "Visionneuse Arrow et Feather",
+        description:
+          "Ouvrez des fichiers Apache Arrow IPC et Feather v2 dans votre navigateur. Parcourez les lignes, vérifiez les types de colonnes et les schémas imbriqués, et lisez les données compressées avec LZ4 et Zstandard.",
+      },
+      he: {
+        name: "מציג Arrow ו-Feather",
+        description:
+          "פתיחת קובצי Apache Arrow IPC ו-Feather v2 בדפדפן. אפשר לעיין בשורות, לבדוק סוגי עמודות וסכימות מקוננות ולקרוא נתונים דחוסים באמצעות LZ4 ו-Zstandard.",
+      },
+      hi: {
+        name: "Arrow और Feather व्यूअर",
+        description:
+          "अपने ब्राउज़र में Apache Arrow IPC और Feather v2 फ़ाइलें खोलें। पंक्तियाँ देखें, कॉलम के प्रकार और नेस्टेड स्कीमा जाँचें और LZ4 तथा Zstandard से संपीड़ित डेटा पढ़ें।",
+      },
+      id: {
+        name: "Penampil Arrow & Feather",
+        description:
+          "Buka file Apache Arrow IPC dan Feather v2 di browser Anda. Jelajahi baris, periksa jenis kolom dan skema bertingkat, serta baca data yang dikompresi dengan LZ4 dan Zstandard.",
+      },
+      it: {
+        name: "Visualizzatore Arrow e Feather",
+        description:
+          "Apri file Apache Arrow IPC e Feather v2 nel browser. Esplora le righe, controlla i tipi di colonna e gli schemi annidati e leggi i dati compressi con LZ4 e Zstandard.",
+      },
+      ja: {
+        name: "Arrow & Feather ビューアー",
+        description:
+          "ブラウザーで Apache Arrow IPC および Feather v2 ファイルを開きます。行の閲覧、列の型や入れ子のスキーマの確認、LZ4 と Zstandard で圧縮されたデータの読み取りができます。",
+      },
+      ko: {
+        name: "Arrow 및 Feather 뷰어",
+        description:
+          "브라우저에서 Apache Arrow IPC 및 Feather v2 파일을 엽니다. 행을 탐색하고 열 형식과 중첩 스키마를 확인하며 LZ4 및 Zstandard로 압축된 데이터를 읽을 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Arrow & Feather",
+        description:
+          "Buka fail Apache Arrow IPC dan Feather v2 dalam pelayar anda. Semak imbas baris, periksa jenis lajur dan skema bersarang, serta baca data yang dimampatkan dengan LZ4 dan Zstandard.",
+      },
+      nl: {
+        name: "Arrow- en Feather-viewer",
+        description:
+          "Open Apache Arrow IPC- en Feather v2-bestanden in je browser. Blader door rijen, controleer kolomtypen en geneste schema’s en lees met LZ4 en Zstandard gecomprimeerde gegevens.",
+      },
+      no: {
+        name: "Arrow- og Feather-visning",
+        description:
+          "Åpne Apache Arrow IPC- og Feather v2-filer i nettleseren. Bla gjennom rader, kontroller kolonnetyper og nøstede skjemaer, og les data komprimert med LZ4 og Zstandard.",
+      },
+      pl: {
+        name: "Przeglądarka Arrow i Feather",
+        description:
+          "Otwieraj pliki Apache Arrow IPC i Feather v2 w przeglądarce. Przeglądaj wiersze, sprawdzaj typy kolumn i zagnieżdżone schematy oraz odczytuj dane skompresowane przy użyciu LZ4 i Zstandard.",
+      },
+      pt: {
+        name: "Visualizador de Arrow e Feather",
+        description:
+          "Abra arquivos Apache Arrow IPC e Feather v2 no navegador. Explore linhas, confira os tipos de coluna e esquemas aninhados e leia dados compactados com LZ4 e Zstandard.",
+      },
+      ru: {
+        name: "Просмотр Arrow и Feather",
+        description:
+          "Открывайте файлы Apache Arrow IPC и Feather v2 в браузере. Просматривайте строки, проверяйте типы столбцов и вложенные схемы, читайте данные, сжатые с помощью LZ4 и Zstandard.",
+      },
+      sv: {
+        name: "Arrow- och Feather-visare",
+        description:
+          "Öppna Apache Arrow IPC- och Feather v2-filer i webbläsaren. Bläddra bland rader, kontrollera kolumntyper och nästlade scheman och läs data som komprimerats med LZ4 och Zstandard.",
+      },
+      th: {
+        name: "ตัวดู Arrow และ Feather",
+        description:
+          "เปิดไฟล์ Apache Arrow IPC และ Feather v2 ในเบราว์เซอร์ เรียกดูแถว ตรวจสอบชนิดคอลัมน์และสคีมาที่ซ้อนกัน และอ่านข้อมูลที่บีบอัดด้วย LZ4 และ Zstandard",
+      },
+      tr: {
+        name: "Arrow ve Feather Görüntüleyici",
+        description:
+          "Apache Arrow IPC ve Feather v2 dosyalarını tarayıcınızda açın. Satırlara göz atın, sütun türlerini ve iç içe şemaları inceleyin, LZ4 ve Zstandard ile sıkıştırılmış verileri okuyun.",
+      },
+      vi: {
+        name: "Trình xem Arrow & Feather",
+        description:
+          "Mở tệp Apache Arrow IPC và Feather v2 trong trình duyệt. Duyệt các hàng, kiểm tra kiểu cột và lược đồ lồng nhau, đồng thời đọc dữ liệu nén bằng LZ4 và Zstandard.",
+      },
+      "zh-CN": {
+        name: "Arrow 与 Feather 查看器",
+        description:
+          "在浏览器中打开 Apache Arrow IPC 和 Feather v2 文件。浏览数据行、查看列类型和嵌套架构，并读取经过 LZ4 和 Zstandard 压缩的数据。",
+      },
+      "zh-TW": {
+        name: "Arrow 與 Feather 檢視器",
+        description:
+          "在瀏覽器中開啟 Apache Arrow IPC 和 Feather v2 檔案。瀏覽資料列、查看資料行類型及巢狀結構描述，並讀取經 LZ4 和 Zstandard 壓縮的資料。",
+      },
+    },
+    relatedGroups: ["columnar-data"],
+    relatedTools: ["parquet-viewer", "csv-editor"],
+  },
   "ascii-art-generator": {
     slug: "ascii-art-generator",
     category: "text",
@@ -120870,6 +123006,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["date-calculations"],
     relatedTools: ["date-age-calculator", "random-date-generator"],
   },
+  "bvh-viewer": {
+    slug: "bvh-viewer",
+    category: "3d-cad",
+    icon: "activity",
+    tags: [
+      "bvh",
+      "biovision hierarchy",
+      "motion capture",
+      "mocap",
+      "skeleton",
+      "animation",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض BVH",
+        description:
+          "شغّل ملفات التقاط الحركة BVH في متصفحك. تنقّل بين الإطارات على الخط الزمني، وتحقّق من عددها ومعدلها، ودوّر الهيكل العظمي ثلاثي الأبعاد أو كبّره.",
+      },
+      de: {
+        name: "BVH-Betrachter",
+        description:
+          "Spiele Motion-Capture-Dateien im BVH-Format im Browser ab. Prüfe Bildzahl und Bildrate, springe zu einzelnen Bildern und drehe oder zoome die Ansicht des 3D-Skeletts.",
+      },
+      en: {
+        name: "BVH Viewer",
+        description:
+          "Play BVH motion capture files in your browser. Scrub the frame timeline, check the frame count and rate, and rotate or zoom the 3D skeleton.",
+      },
+      es: {
+        name: "Visor de BVH",
+        description:
+          "Reproduce archivos BVH de captura de movimiento en tu navegador. Recorre la línea de tiempo, consulta el número de fotogramas y la frecuencia de reproducción, y gira el esqueleto 3D o ajusta el zoom.",
+      },
+      fr: {
+        name: "Visionneuse BVH",
+        description:
+          "Lisez vos fichiers BVH de capture de mouvement dans le navigateur. Parcourez la timeline, vérifiez le nombre d’images et la cadence, puis faites pivoter le squelette 3D ou zoomez.",
+      },
+      he: {
+        name: "מציג BVH",
+        description:
+          "הפעילו קובצי לכידת תנועה מסוג BVH בדפדפן. עברו בין פריימים בציר הזמן, בדקו את מספר הפריימים ואת הקצב שלהם, וסובבו או הגדילו את תצוגת השלד התלת־ממדי.",
+      },
+      hi: {
+        name: "BVH व्यूअर",
+        description:
+          "अपने ब्राउज़र में BVH मोशन कैप्चर फ़ाइलें चलाएँ। टाइमलाइन पर फ़्रेम बदलें, उनकी संख्या और दर देखें और 3D कंकाल को घुमाएँ या ज़ूम करें।",
+      },
+      id: {
+        name: "Penampil BVH",
+        description:
+          "Putar file tangkapan gerak BVH di browser. Geser lini masa untuk melihat tiap bingkai, periksa jumlah dan laju bingkai, serta putar kerangka 3D atau sesuaikan pembesarannya.",
+      },
+      it: {
+        name: "Visualizzatore BVH",
+        description:
+          "Riproduci file BVH di acquisizione del movimento nel browser. Scorri la timeline, controlla il numero di fotogrammi e la frequenza, ruota lo scheletro 3D e usa lo zoom.",
+      },
+      ja: {
+        name: "BVH ビューアー",
+        description:
+          "BVH モーションキャプチャファイルをブラウザーで再生します。タイムラインでフレームを移動し、フレーム数とフレームレートを確認できます。3D スケルトンの回転や拡大・縮小もできます。",
+      },
+      ko: {
+        name: "BVH 뷰어",
+        description:
+          "브라우저에서 BVH 모션 캡처 파일을 재생하세요. 타임라인에서 프레임을 이동하고 프레임 수와 프레임 속도를 확인하며 3D 스켈레톤을 회전하거나 확대할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar BVH",
+        description:
+          "Mainkan fail tangkapan gerakan BVH dalam pelayar. Leret garis masa untuk melihat setiap bingkai, semak jumlah dan kadar bingkai, serta putar atau zum rangka 3D.",
+      },
+      nl: {
+        name: "BVH-viewer",
+        description:
+          "Speel BVH-bestanden met motion capture af in je browser. Blader door frames, bekijk het aantal frames en de framerate, en draai het 3D-skelet of zoom erop in.",
+      },
+      no: {
+        name: "BVH-viser",
+        description:
+          "Spill av bevegelsesopptak i BVH-format i nettleseren. Bla mellom bilderuter, sjekk antall bilderuter og bildefrekvens, og roter eller zoom inn på 3D-skjelettet.",
+      },
+      pl: {
+        name: "Przeglądarka BVH",
+        description:
+          "Odtwarzaj w przeglądarce pliki przechwytywania ruchu BVH. Przeglądaj klatki na osi czasu, sprawdzaj ich liczbę i częstotliwość oraz obracaj i powiększaj szkielet 3D.",
+      },
+      pt: {
+        name: "Visualizador de BVH",
+        description:
+          "Reproduza arquivos BVH de captura de movimento no navegador. Percorra a linha do tempo, confira a contagem e a taxa de quadros e gire ou ajuste o zoom do esqueleto em 3D.",
+      },
+      ru: {
+        name: "Просмотр BVH",
+        description:
+          "Воспроизводите файлы захвата движения BVH в браузере. Просматривайте отдельные кадры на шкале времени, проверяйте их число и частоту, вращайте и масштабируйте 3D-скелет.",
+      },
+      sv: {
+        name: "BVH-visare",
+        description:
+          "Spela upp rörelseinspelningar i BVH-format i webbläsaren. Dra reglaget på tidslinjen, kontrollera antal bildrutor och bildfrekvens och rotera eller zooma in på 3D-skelettet.",
+      },
+      th: {
+        name: "โปรแกรมดูไฟล์ BVH",
+        description:
+          "เล่นไฟล์บันทึกการเคลื่อนไหว BVH ในเบราว์เซอร์ เลื่อนไทม์ไลน์เพื่อดูแต่ละเฟรม ตรวจสอบจำนวนเฟรมและอัตราเฟรม แล้วหมุนหรือซูมโครงกระดูก 3 มิติ",
+      },
+      tr: {
+        name: "BVH Görüntüleyici",
+        description:
+          "BVH hareket yakalama dosyalarını tarayıcınızda oynatın. Zaman çizelgesinde kareleri inceleyin, kare sayısını ve hızını kontrol edin, 3B iskeleti döndürün veya yakınlaştırın.",
+      },
+      vi: {
+        name: "Trình xem BVH",
+        description:
+          "Phát tệp ghi chuyển động BVH ngay trong trình duyệt. Tua đến từng khung hình, xem tổng số khung hình và tốc độ khung hình, và xoay hoặc thu phóng bộ xương 3D.",
+      },
+      "zh-CN": {
+        name: "BVH 查看器",
+        description:
+          "在浏览器中播放 BVH 运动捕捉文件。拖动帧时间轴，查看帧数和帧率，并旋转或缩放 3D 骨架。",
+      },
+      "zh-TW": {
+        name: "BVH 檢視器",
+        description:
+          "在瀏覽器中播放 BVH 動作捕捉檔案。拖曳畫格時間軸、查看畫格數和影格率，並旋轉或縮放 3D 骨架。",
+      },
+    },
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["gltf-viewer"],
+  },
   "cad-measurement": {
     slug: "cad-measurement",
     category: "3d-cad",
@@ -122952,6 +125221,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["public-key-inspection"],
+  },
+  "chd-to-bin-cue-converter": {
+    slug: "chd-to-bin-cue-converter",
+    category: "developer",
+    icon: "arrow-left-right",
+    tags: [
+      "chd",
+      "bin",
+      "cue",
+      "chdman",
+      "cd image",
+      "mixed-mode cd",
+      "converter",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل CHD إلى BIN/CUE",
+        description:
+          "حوّل صورة قرص مدمج بصيغة CHD إلى ملفَّي BIN وCUE مرتبطين في متصفحك. يحتفظ التحويل بمسارات البيانات والصوت وترتيبها وتوقيت الفواصل السابقة لها، وتبقى صورة القرص على جهازك.",
+      },
+      de: {
+        name: "CHD-zu-BIN/CUE-Konverter",
+        description:
+          "Konvertiere ein CHD-Abbild einer CD im Browser in eine BIN-Datei mit passender CUE-Datei. Daten- und Audiospuren, die Spurreihenfolge und die Vorlaufzeiten bleiben erhalten. Die Verarbeitung läuft lokal auf deinem Gerät.",
+      },
+      en: {
+        name: "CHD to BIN/CUE Converter",
+        description:
+          "Convert a CD CHD image to a matching BIN and CUE in your browser. Preserve data and audio tracks, track order, and pregap timing without uploading the disc image.",
+      },
+      es: {
+        name: "Conversor de CHD a BIN/CUE",
+        description:
+          "Convierte una imagen de CD en formato CHD en un par de archivos BIN y CUE desde el navegador. Conserva las pistas de datos y audio, su orden y la duración de las pausas previas. La imagen se procesa en tu dispositivo.",
+      },
+      fr: {
+        name: "Convertisseur CHD vers BIN/CUE",
+        description:
+          "Convertissez une image CHD de CD en fichiers BIN et CUE associés dans votre navigateur. Conservez les pistes audio et de données, leur ordre et les intervalles précédant les pistes. L’image reste sur votre appareil.",
+      },
+      he: {
+        name: "המרת CHD ל־BIN/CUE",
+        description:
+          "המירו דימוי תקליטור מסוג CHD לצמד קובצי BIN ו־CUE תואמים בדפדפן. רצועות הנתונים והשמע, סדר הרצועות ותזמון המרווחים שלפניהן נשמרים, ודימוי התקליטור נשאר במכשיר שלכם.",
+      },
+      hi: {
+        name: "CHD से BIN/CUE कन्वर्टर",
+        description:
+          "CD की CHD इमेज को अपने ब्राउज़र में BIN और उससे जुड़ी CUE फ़ाइल में बदलें। डिस्क इमेज अपलोड किए बिना डेटा और ऑडियो ट्रैक, उनका क्रम और ट्रैक से पहले के अंतराल का समय बनाए रखें।",
+      },
+      id: {
+        name: "Konverter CHD ke BIN/CUE",
+        description:
+          "Konversi citra CD berformat CHD menjadi sepasang berkas BIN dan CUE di browser. Pertahankan trek data dan audio, urutan trek, serta durasi jeda sebelum trek (pregap) tanpa mengunggah citra cakram.",
+      },
+      it: {
+        name: "Convertitore da CHD a BIN/CUE",
+        description:
+          "Converti direttamente nel browser un’immagine CD in formato CHD e ottieni i relativi file BIN e CUE. Conserva le tracce dati e audio, il loro ordine e la durata degli intervalli prima delle tracce (pregap). L’immagine del disco resta sul tuo dispositivo.",
+      },
+      ja: {
+        name: "CHD を BIN/CUE に変換",
+        description:
+          "CD の CHD イメージを、対応する BIN ファイルと CUE ファイルにブラウザーで変換します。データトラックと音声トラック、トラック順、プレギャップのタイミングを保持します。ディスクイメージは端末内で処理されます。",
+      },
+      ko: {
+        name: "CHD → BIN/CUE 변환기",
+        description:
+          "브라우저에서 CD로 만든 CHD 이미지를 한 쌍의 BIN 및 CUE 파일로 변환하세요. 데이터·오디오 트랙과 그 순서, 프리갭 시간 정보를 유지합니다. 디스크 이미지는 사용 중인 기기에서만 처리됩니다.",
+      },
+      ms: {
+        name: "Penukar CHD ke BIN/CUE",
+        description:
+          "Tukar imej CD berformat CHD kepada pasangan fail BIN dan CUE terus dalam penyemak imbas. Runut data dan audio, susunan runut serta tempoh sela awal dikekalkan. Imej cakera diproses pada peranti anda sahaja.",
+      },
+      nl: {
+        name: "CHD naar BIN/CUE converteren",
+        description:
+          "Zet een CHD-schijfkopie van een cd in je browser om naar bijbehorende BIN- en CUE-bestanden. Behoud de gegevens- en audiosporen, hun volgorde en de duur van de pauzes vóór de sporen. De schijfkopie blijft op je apparaat.",
+      },
+      no: {
+        name: "Konverterer fra CHD til BIN/CUE",
+        description:
+          "Konverter en CHD-avbildning av en CD til et filpar i BIN- og CUE-format direkte i nettleseren. Behold data- og lydspor i samme rekkefølge, med de samme tidsintervallene før sporene. Avbildningen blir værende på enheten din.",
+      },
+      pl: {
+        name: "Konwerter CHD na BIN/CUE",
+        description:
+          "Konwertuj obraz płyty CD w formacie CHD na parę plików BIN i CUE w przeglądarce. Zachowaj ścieżki danych i audio, ich kolejność oraz czasy przerw przed ścieżkami. Obraz płyty pozostaje na Twoim urządzeniu.",
+      },
+      pt: {
+        name: "Conversor de CHD para BIN/CUE",
+        description:
+          "Converta uma imagem CHD de CD em arquivos BIN e CUE correspondentes no navegador. Preserve as faixas de dados e áudio, a ordem das faixas e os intervalos que as antecedem. A imagem fica no seu dispositivo.",
+      },
+      ru: {
+        name: "Конвертер CHD в BIN/CUE",
+        description:
+          "Преобразуйте CHD-образ компакт-диска в пару файлов BIN и CUE прямо в браузере. Конвертер сохраняет дорожки данных и звука, их порядок и длительность промежутков перед дорожками. Образ обрабатывается на вашем устройстве.",
+      },
+      sv: {
+        name: "Konvertera CHD till BIN/CUE",
+        description:
+          "Konvertera en CD-avbild i CHD-format till en BIN-fil och en tillhörande CUE-fil i webbläsaren. Behåll data- och ljudspår, spårordning och längden på mellanrummen före spåren. Skivavbilden stannar på din enhet.",
+      },
+      th: {
+        name: "ตัวแปลง CHD เป็น BIN/CUE",
+        description:
+          "แปลงอิมเมจแผ่น CD แบบ CHD เป็นไฟล์ BIN และ CUE คู่กันในเบราว์เซอร์ คงแทร็กข้อมูล แทร็กเสียง ลำดับแทร็ก และช่วงเวลาก่อนแทร็กไว้ โดยประมวลผลไฟล์บนอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "CHD'den BIN/CUE'ya Dönüştürücü",
+        description:
+          "CHD biçimindeki CD kalıbını tarayıcınızda birbiriyle uyumlu BIN ve CUE dosyalarına dönüştürün. Veri ve ses izleri, iz sırası ve izlerin önündeki boşluk süreleri korunur. Disk kalıbı cihazınızda işlenir.",
+      },
+      vi: {
+        name: "Trình chuyển CHD sang BIN/CUE",
+        description:
+          "Chuyển ảnh đĩa CD định dạng CHD sang cặp tệp BIN và CUE ngay trong trình duyệt. Giữ nguyên các rãnh dữ liệu và âm thanh, thứ tự rãnh và thời lượng khoảng đệm trước rãnh. Ảnh đĩa được xử lý trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "CHD 转 BIN/CUE",
+        description:
+          "在浏览器中将 CD 的 CHD 镜像转换为配套的 BIN 和 CUE 文件，保留数据轨和音轨、轨道顺序及预间隙时长。镜像全程在本地处理。",
+      },
+      "zh-TW": {
+        name: "CHD 轉 BIN/CUE",
+        description:
+          "在瀏覽器中將 CD 的 CHD 映像檔轉成一組相對應的 BIN 與 CUE。保留資料軌、音軌、軌道順序與各軌前的間隔時間，無須上傳映像檔。",
+      },
+    },
+    relatedGroups: ["optical-disc-images"],
+    relatedTools: ["bin-cue-viewer", "bin-cue-to-iso-converter"],
   },
   "chemical-equation-balancer": {
     slug: "chemical-equation-balancer",
@@ -131469,6 +133871,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["media-inspection"],
     relatedTools: ["media-info-viewer", "subtitle-checker"],
+  },
+  "dds-ktx2-viewer": {
+    slug: "dds-ktx2-viewer",
+    category: "image",
+    icon: "image",
+    tags: [
+      "dds",
+      "ktx2",
+      "texture",
+      "viewer",
+      "alpha channel",
+      "basis universal",
+    ],
+    locales: {
+      ar: {
+        name: "عارض خامات DDS وKTX2",
+        description:
+          "افتح خامات DDS وKTX2 في متصفحك. تحقق من الأبعاد بالبكسل، وعاين الألوان على خلفية مربعات، وافحص قناة ألفا دون رفع ملفك.",
+      },
+      de: {
+        name: "DDS- und KTX2-Texturen anzeigen",
+        description:
+          "Öffne DDS- und KTX2-Texturen im Browser. Prüfe die Pixelmaße, betrachte Farben vor einem Schachbrettmuster und untersuche den Alphakanal, ohne die Datei hochzuladen.",
+      },
+      en: {
+        name: "DDS / KTX2 Texture Viewer",
+        description:
+          "Open DDS and KTX2 textures in your browser. Check pixel dimensions, preview color on a checkerboard, and inspect the alpha channel without uploading your file.",
+      },
+      es: {
+        name: "Visor de texturas DDS y KTX2",
+        description:
+          "Abre texturas DDS y KTX2 en el navegador. Consulta sus dimensiones en píxeles, previsualiza el color sobre un tablero de cuadros e inspecciona el canal alfa sin subir el archivo.",
+      },
+      fr: {
+        name: "Visionneuse de textures DDS et KTX2",
+        description:
+          "Ouvrez des textures DDS et KTX2 dans votre navigateur. Vérifiez leurs dimensions en pixels, prévisualisez leurs couleurs sur un damier et inspectez le canal alpha sans envoyer votre fichier.",
+      },
+      he: {
+        name: "מציג טקסטורות DDS ו-KTX2",
+        description:
+          "פתחו טקסטורות DDS ו-KTX2 בדפדפן. בדקו מידות בפיקסלים, הציגו צבע על רקע משובץ ובדקו את ערוץ האלפא בלי להעלות את הקובץ.",
+      },
+      hi: {
+        name: "DDS और KTX2 टेक्सचर व्यूअर",
+        description:
+          "अपने ब्राउज़र में DDS और KTX2 टेक्सचर खोलें। पिक्सल में आकार जाँचें, चेकबोर्ड पर रंग देखें और फ़ाइल अपलोड किए बिना अल्फ़ा चैनल जाँचें।",
+      },
+      id: {
+        name: "Penampil Tekstur DDS / KTX2",
+        description:
+          "Buka tekstur DDS dan KTX2 di browser. Periksa dimensi piksel, pratinjau warna pada pola papan catur, dan periksa saluran alfa tanpa mengunggah file.",
+      },
+      it: {
+        name: "Visualizzatore di texture DDS e KTX2",
+        description:
+          "Apri texture DDS e KTX2 nel browser. Controlla le dimensioni in pixel, visualizza il colore su una scacchiera e ispeziona il canale alfa senza caricare il file.",
+      },
+      ja: {
+        name: "DDS / KTX2 テクスチャビューアー",
+        description:
+          "ブラウザーで DDS と KTX2 のテクスチャを開きます。ファイルをアップロードせずに、ピクセル寸法、チェッカー模様上の色、アルファチャンネルを確認できます。",
+      },
+      ko: {
+        name: "DDS / KTX2 텍스처 뷰어",
+        description:
+          "브라우저에서 DDS 및 KTX2 텍스처를 열어 보세요. 파일을 업로드하지 않고 픽셀 크기를 확인하고, 바둑판 배경에서 색상을 미리 보며 알파 채널을 살펴볼 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Tekstur DDS / KTX2",
+        description:
+          "Buka tekstur DDS dan KTX2 dalam pelayar anda. Semak dimensi piksel, pratonton warna pada corak papan dam dan periksa saluran alfa tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "DDS- en KTX2-texturen bekijken",
+        description:
+          "Open DDS- en KTX2-texturen in je browser. Controleer de afmetingen in pixels, bekijk kleuren op een dambordpatroon en onderzoek het alfakanaal zonder je bestand te uploaden.",
+      },
+      no: {
+        name: "Vis DDS- og KTX2-teksturer",
+        description:
+          "Åpne DDS- og KTX2-teksturer i nettleseren. Kontroller pikselmål, forhåndsvis farger mot et sjakkbrettmønster og undersøk alfakanalen uten å laste opp filen.",
+      },
+      pl: {
+        name: "Przeglądarka tekstur DDS i KTX2",
+        description:
+          "Otwieraj tekstury DDS i KTX2 w przeglądarce. Sprawdzaj wymiary w pikselach, oglądaj kolory na tle szachownicy i analizuj kanał alfa bez przesyłania pliku na serwer.",
+      },
+      pt: {
+        name: "Visualizador de texturas DDS e KTX2",
+        description:
+          "Abra texturas DDS e KTX2 no navegador. Confira as dimensões em pixels, visualize as cores sobre um padrão quadriculado e inspecione o canal alfa sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Просмотр текстур DDS и KTX2",
+        description:
+          "Открывайте текстуры DDS и KTX2 в браузере. Проверяйте размеры в пикселях, просматривайте цвет на клетчатом фоне и изучайте альфа-канал без загрузки файла на сервер.",
+      },
+      sv: {
+        name: "Visa DDS- och KTX2-texturer",
+        description:
+          "Öppna DDS- och KTX2-texturer i webbläsaren. Kontrollera bildmått, förhandsvisa färger mot ett schackrutemönster och undersök alfakanalen utan att ladda upp filen.",
+      },
+      th: {
+        name: "โปรแกรมดูเท็กซ์เจอร์ DDS / KTX2",
+        description:
+          "เปิดเท็กซ์เจอร์ DDS และ KTX2 ในเบราว์เซอร์ ตรวจสอบขนาดพิกเซล ดูตัวอย่างสีบนพื้นลายตารางหมากรุก และตรวจสอบช่องอัลฟาโดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "DDS ve KTX2 Doku Görüntüleyici",
+        description:
+          "DDS ve KTX2 dokularını tarayıcınızda açın. Dosyanızı yüklemeden piksel boyutlarını kontrol edin, rengi dama tahtası üzerinde görüntüleyin ve alfa kanalını inceleyin.",
+      },
+      vi: {
+        name: "Trình xem kết cấu DDS / KTX2",
+        description:
+          "Mở kết cấu DDS và KTX2 trong trình duyệt. Kiểm tra kích thước pixel, xem trước màu trên nền bàn cờ và kiểm tra kênh alpha mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "DDS / KTX2 纹理查看器",
+        description:
+          "在浏览器中打开 DDS 和 KTX2 纹理。查看像素尺寸、在棋盘格上预览颜色，并检查 Alpha 通道，无需上传文件。",
+      },
+      "zh-TW": {
+        name: "DDS / KTX2 紋理檢視器",
+        description:
+          "在瀏覽器中開啟 DDS 和 KTX2 紋理。查看像素尺寸、在棋盤格上預覽色彩並檢查 Alpha 通道，不必上傳檔案。",
+      },
+    },
+    relatedGroups: ["image-inspection", "3d-model-viewing"],
+    relatedTools: ["image-viewer", "gltf-viewer"],
   },
   "dead-pixel-test": {
     slug: "dead-pixel-test",
@@ -141900,6 +144434,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["activity-track-viewing"],
     relatedTools: ["tcx-viewer"],
   },
+  "fits-viewer": {
+    slug: "fits-viewer",
+    category: "developer",
+    icon: "telescope",
+    tags: [
+      "fits",
+      "fit",
+      "fts",
+      "astronomy",
+      "fits header",
+      "hdu",
+      "grayscale",
+    ],
+    locales: {
+      ar: {
+        name: "عارض FITS",
+        description:
+          "افتح ملفات FITS الفلكية (.fits و.fit و.fts) في متصفحك. اعرض الصور ومستويات المكعبات، واضبط نطاق التدرج الرمادي، وابحث في ترويسات FITS حسب وحدة HDU.",
+      },
+      de: {
+        name: "FITS-Betrachter",
+        description:
+          "Astronomische FITS-Dateien (.fits, .fit, .fts) im Browser öffnen. Bilder und Ebenen von Datenwürfeln betrachten, den Graustufenbereich anpassen und FITS-Header nach HDU durchsuchen.",
+      },
+      en: {
+        name: "FITS Viewer",
+        description:
+          "Open astronomy FITS (.fits, .fit, .fts) files in your browser. View images and cube planes, adjust the grayscale range, and search FITS headers by HDU.",
+      },
+      es: {
+        name: "Visor FITS",
+        description:
+          "Abre archivos FITS astronómicos (.fits, .fit, .fts) en el navegador. Visualiza imágenes y planos de cubos, ajusta el rango de grises y busca en las cabeceras FITS por HDU.",
+      },
+      fr: {
+        name: "Visionneuse FITS",
+        description:
+          "Ouvrez des fichiers FITS astronomiques (.fits, .fit, .fts) dans votre navigateur. Affichez les images et les plans de cubes, ajustez la plage de gris et recherchez dans les en-têtes FITS par HDU.",
+      },
+      he: {
+        name: "מציג FITS",
+        description:
+          "פתיחת קובצי FITS אסטרונומיים (‎.fits, .fit, .fts) בדפדפן. הצגת תמונות ומישורי קובייה, התאמת טווח גווני האפור וחיפוש בכותרות FITS לפי HDU.",
+      },
+      hi: {
+        name: "FITS व्यूअर",
+        description:
+          "अपने ब्राउज़र में खगोलीय FITS (.fits, .fit, .fts) फ़ाइलें खोलें। चित्र और क्यूब के तल देखें, ग्रेस्केल रेंज समायोजित करें और HDU के अनुसार FITS हेडर खोजें।",
+      },
+      id: {
+        name: "Penampil FITS",
+        description:
+          "Buka berkas FITS astronomi (.fits, .fit, .fts) di browser. Lihat citra dan bidang kubus, atur rentang skala abu-abu, dan cari header FITS berdasarkan HDU.",
+      },
+      it: {
+        name: "Visualizzatore FITS",
+        description:
+          "Apri file FITS astronomici (.fits, .fit, .fts) nel browser. Visualizza immagini e piani dei cubi, regola l’intervallo di grigi e cerca nelle intestazioni FITS per HDU.",
+      },
+      ja: {
+        name: "FITS ビューアー",
+        description:
+          "天文観測用の FITS（.fits、.fit、.fts）ファイルをブラウザーで開きます。画像やデータキューブのスライスを表示し、階調範囲を調整して、HDU ごとに FITS ヘッダーを検索できます。",
+      },
+      ko: {
+        name: "FITS 뷰어",
+        description:
+          "브라우저에서 천문 FITS(.fits, .fit, .fts) 파일을 엽니다. 이미지와 데이터 큐브의 평면을 보고, 그레이스케일 범위를 조정하고, HDU별 FITS 헤더를 검색하세요.",
+      },
+      ms: {
+        name: "Pemapar FITS",
+        description:
+          "Buka fail FITS astronomi (.fits, .fit, .fts) dalam pelayar. Lihat imej dan satah kubus, laraskan julat skala kelabu dan cari pengepala FITS mengikut HDU.",
+      },
+      nl: {
+        name: "FITS-viewer",
+        description:
+          "Open astronomische FITS-bestanden (.fits, .fit, .fts) in je browser. Bekijk afbeeldingen en vlakken van beeldkubussen, pas het grijswaardebereik aan en doorzoek FITS-headers per HDU.",
+      },
+      no: {
+        name: "FITS-viser",
+        description:
+          "Åpne astronomiske FITS-filer (.fits, .fit, .fts) i nettleseren. Se bilder og plan i bildekuber, juster gråtoneområdet og søk i FITS-headere etter HDU.",
+      },
+      pl: {
+        name: "Przeglądarka FITS",
+        description:
+          "Otwieraj astronomiczne pliki FITS (.fits, .fit, .fts) w przeglądarce. Wyświetlaj obrazy i płaszczyzny kostek danych, dostosowuj zakres skali szarości i przeszukuj nagłówki FITS według HDU.",
+      },
+      pt: {
+        name: "Visualizador FITS",
+        description:
+          "Abra arquivos FITS astronômicos (.fits, .fit, .fts) no navegador. Visualize imagens e planos de cubos, ajuste o intervalo de tons de cinza e pesquise cabeçalhos FITS por HDU.",
+      },
+      ru: {
+        name: "Просмотр FITS",
+        description:
+          "Открывайте астрономические файлы FITS (.fits, .fit, .fts) в браузере. Просматривайте изображения и плоскости кубов данных, настраивайте диапазон оттенков серого и ищите данные в заголовках FITS по HDU.",
+      },
+      sv: {
+        name: "FITS-visare",
+        description:
+          "Öppna astronomiska FITS-filer (.fits, .fit, .fts) i webbläsaren. Visa bilder och plan i bildkuber, justera gråskaleområdet och sök i FITS-huvuden per HDU.",
+      },
+      th: {
+        name: "โปรแกรมดู FITS",
+        description:
+          "เปิดไฟล์ FITS ทางดาราศาสตร์ (.fits, .fit, .fts) ในเบราว์เซอร์ ดูภาพและระนาบของคิวบ์ ปรับช่วงระดับสีเทา และค้นหาส่วนหัว FITS ตาม HDU",
+      },
+      tr: {
+        name: "FITS Görüntüleyici",
+        description:
+          "Astronomi FITS (.fits, .fit, .fts) dosyalarını tarayıcınızda açın. Görüntüleri ve küp düzlemlerini inceleyin, gri tonlama aralığını ayarlayın ve FITS başlıklarında HDU’ya göre arama yapın.",
+      },
+      vi: {
+        name: "Trình xem FITS",
+        description:
+          "Mở tệp FITS thiên văn (.fits, .fit, .fts) trong trình duyệt. Xem ảnh và các mặt phẳng của khối dữ liệu, điều chỉnh dải thang xám và tìm kiếm tiêu đề FITS theo HDU.",
+      },
+      "zh-CN": {
+        name: "FITS 查看器",
+        description:
+          "在浏览器中打开天文 FITS（.fits、.fit、.fts）文件。查看图像和数据立方体平面，调整灰度范围，并按 HDU 搜索 FITS 文件头。",
+      },
+      "zh-TW": {
+        name: "FITS 檢視器",
+        description:
+          "在瀏覽器中開啟天文 FITS（.fits、.fit、.fts）檔案。檢視影像及資料立方體平面、調整灰階範圍，並依 HDU 搜尋 FITS 檔頭。",
+      },
+    },
+    relatedTools: ["hdf5-viewer", "netcdf-classic-viewer"],
+  },
   "floor-plan-measurement": {
     slug: "floor-plan-measurement",
     category: "3d-cad",
@@ -142423,6 +145089,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["archive-files"],
     relatedTools: ["text-diff", "ipfs-folder-diff"],
+  },
+  "font-file-viewer": {
+    slug: "font-file-viewer",
+    category: "web",
+    icon: "scan-text",
+    tags: [
+      "font viewer",
+      "ttf",
+      "otf",
+      "woff",
+      "woff2",
+      "glyphs",
+      "variable font",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ملفات الخطوط",
+        description:
+          "افتح ملفات TTF وOTF وWOFF وWOFF2 عبر الإنترنت. عاين نصك، وتصفح حروف Unicode الرسومية، وتحقق من أسماء الخطوط، واضبط محاور الخطوط المتغيرة في متصفحك.",
+      },
+      de: {
+        name: "Schriftdatei-Viewer",
+        description:
+          "TTF-, OTF-, WOFF- und WOFF2-Dateien online öffnen. Text in der Vorschau anzeigen, Unicode-Glyphen durchsuchen, Schriftnamen prüfen und Achsen variabler Schriften im Browser anpassen.",
+      },
+      en: {
+        name: "Font File Viewer",
+        description:
+          "Open TTF, OTF, WOFF, and WOFF2 files online. Preview your text, browse Unicode glyphs, check font names, and adjust variable font axes in your browser.",
+      },
+      es: {
+        name: "Visor de archivos de fuentes",
+        description:
+          "Abre archivos TTF, OTF, WOFF y WOFF2 en línea. Previsualiza texto, explora glifos Unicode, consulta los nombres de la fuente y ajusta los ejes de fuentes variables en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse de fichiers de police",
+        description:
+          "Ouvrez des fichiers TTF, OTF, WOFF et WOFF2 en ligne. Prévisualisez votre texte, parcourez les glyphes Unicode, consultez les noms de la police et ajustez les axes des polices variables dans votre navigateur.",
+      },
+      he: {
+        name: "מציג קובצי גופנים",
+        description:
+          "פתיחת קובצי TTF, OTF, WOFF ו-WOFF2 באינטרנט. הצגת הטקסט בתצוגה מקדימה, עיון בגליפים של Unicode, בדיקת שמות גופנים והתאמת צירים של גופן משתנה בדפדפן.",
+      },
+      hi: {
+        name: "फ़ॉन्ट फ़ाइल व्यूअर",
+        description:
+          "TTF, OTF, WOFF और WOFF2 फ़ाइलें ऑनलाइन खोलें। अपने टेक्स्ट का प्रीव्यू देखें, Unicode ग्लिफ़ ब्राउज़ करें, फ़ॉन्ट के नाम जाँचें और ब्राउज़र में वैरिएबल फ़ॉन्ट के अक्ष समायोजित करें।",
+      },
+      id: {
+        name: "Penampil File Font",
+        description:
+          "Buka file TTF, OTF, WOFF, dan WOFF2 secara online. Pratinjau teks, jelajahi glyph Unicode, periksa nama font, dan sesuaikan sumbu font variabel di browser.",
+      },
+      it: {
+        name: "Visualizzatore di file di font",
+        description:
+          "Apri file TTF, OTF, WOFF e WOFF2 online. Visualizza l’anteprima del testo, esplora i glifi Unicode, controlla i nomi del font e regola gli assi dei font variabili nel browser.",
+      },
+      ja: {
+        name: "フォントファイルビューアー",
+        description:
+          "TTF、OTF、WOFF、WOFF2 ファイルをオンラインで開けます。ブラウザーでテキストをプレビューし、Unicode の字形やフォント名を確認し、バリアブルフォントの軸を調整できます。",
+      },
+      ko: {
+        name: "글꼴 파일 뷰어",
+        description:
+          "TTF, OTF, WOFF, WOFF2 파일을 온라인에서 여세요. 브라우저에서 텍스트를 미리 보고 Unicode 글리프와 글꼴 이름을 확인하고 가변 글꼴 축을 조정할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Fail Fon",
+        description:
+          "Buka fail TTF, OTF, WOFF dan WOFF2 dalam talian. Pratonton teks, semak glif Unicode dan nama fon, serta laraskan paksi fon boleh ubah dalam pelayar.",
+      },
+      nl: {
+        name: "Lettertypebestand bekijken",
+        description:
+          "Open TTF-, OTF-, WOFF- en WOFF2-bestanden online. Bekijk een voorbeeld van je tekst, doorzoek Unicode-glyphs, controleer lettertypenamen en pas assen van variabele lettertypen aan in je browser.",
+      },
+      no: {
+        name: "Vis skriftfil",
+        description:
+          "Åpne TTF-, OTF-, WOFF- og WOFF2-filer på nettet. Forhåndsvis tekst, bla gjennom Unicode-glyfer, sjekk skriftnavn og juster akser i variable skrifter i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka plików czcionek",
+        description:
+          "Otwieraj pliki TTF, OTF, WOFF i WOFF2 online. Wyświetlaj podgląd własnego tekstu, przeglądaj glify Unicode, sprawdzaj nazwy czcionek i dostosowuj osie czcionek zmiennych w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de arquivos de fonte",
+        description:
+          "Abra arquivos TTF, OTF, WOFF e WOFF2 online. Visualize seu texto, explore glifos Unicode, confira os nomes da fonte e ajuste os eixos de fontes variáveis no navegador.",
+      },
+      ru: {
+        name: "Просмотр файлов шрифтов",
+        description:
+          "Открывайте файлы TTF, OTF, WOFF и WOFF2 онлайн. Просматривайте свой текст и глифы Unicode, проверяйте названия шрифта и настраивайте оси переменного шрифта в браузере.",
+      },
+      sv: {
+        name: "Visa teckensnittsfil",
+        description:
+          "Öppna TTF-, OTF-, WOFF- och WOFF2-filer online. Förhandsvisa text, bläddra bland Unicode-glyfer, kontrollera teckensnittsnamn och justera axlar i variabla teckensnitt i webbläsaren.",
+      },
+      th: {
+        name: "ตัวดูไฟล์แบบอักษร",
+        description:
+          "เปิดไฟล์ TTF, OTF, WOFF และ WOFF2 ออนไลน์ ดูตัวอย่างข้อความ เรียกดู glyph Unicode ตรวจสอบชื่อแบบอักษร และปรับแกนของแบบอักษรแปรผันในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Font Dosyası Görüntüleyici",
+        description:
+          "TTF, OTF, WOFF ve WOFF2 dosyalarını çevrimiçi açın. Metninizi önizleyin, Unicode gliflerine göz atın, font adlarını kontrol edin ve değişken font eksenlerini tarayıcınızda ayarlayın.",
+      },
+      vi: {
+        name: "Trình xem tệp phông chữ",
+        description:
+          "Mở tệp TTF, OTF, WOFF và WOFF2 trực tuyến. Xem trước văn bản, duyệt glyph Unicode, kiểm tra tên phông chữ và điều chỉnh các trục phông chữ biến đổi trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "字体文件查看器",
+        description:
+          "在线打开 TTF、OTF、WOFF 和 WOFF2 文件。在浏览器中预览文字、浏览 Unicode 字形、查看字体名称并调整可变字体轴。",
+      },
+      "zh-TW": {
+        name: "字型檔案檢視器",
+        description:
+          "線上開啟 TTF、OTF、WOFF 和 WOFF2 檔案。在瀏覽器中預覽文字、瀏覽 Unicode 字形、查看字型名稱及調整可變字型軸。",
+      },
+    },
+    relatedGroups: ["web-fonts"],
+    relatedTools: [
+      "font-glyph-checker",
+      "local-font-book",
+      "font-subset-generator",
+    ],
   },
   "font-glyph-checker": {
     slug: "font-glyph-checker",
@@ -143477,6 +146280,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["input-device-tests"],
+  },
+  "gcode-comparison": {
+    slug: "gcode-comparison",
+    category: "3d-cad",
+    icon: "file-diff",
+    tags: [
+      "g-code",
+      "gcode",
+      "comparison",
+      "slicer settings",
+      "3d printing",
+      "print time",
+      "filament",
+      "Cura",
+      "PrusaSlicer",
+      "OrcaSlicer",
+      "Bambu Studio",
+    ],
+    locales: {
+      ar: {
+        name: "مقارنة إعدادات التقطيع في ملفات ⁦G-code⁩",
+        description:
+          "قارن ملفي ⁦G-code⁩ للطباعة ثلاثية الأبعاد جنبًا إلى جنب. راجع الفروق في زمن الطباعة المقدّر واستهلاك الفتيل ودرجات الحرارة وسرعات الطباعة وارتفاع الطبقة في ملفات Cura وPrusaSlicer وOrcaSlicer و⁦Bambu Studio⁩.",
+      },
+      de: {
+        name: "Slicer-Einstellungen aus G-Code vergleichen",
+        description:
+          "Vergleiche zwei G-Code-Dateien für den 3D-Druck. Sieh Unterschiede bei geschätzter Druckzeit, Filamentverbrauch, Temperaturen, Druckgeschwindigkeiten und Schichthöhe in Exporten aus Cura, PrusaSlicer, OrcaSlicer und Bambu Studio.",
+      },
+      en: {
+        name: "G-code Slicer Settings Comparison",
+        description:
+          "Compare two 3D printing G-code files side by side. See differences in estimated print time, filament use, temperatures, print speeds, and layer height from Cura, PrusaSlicer, OrcaSlicer, and Bambu Studio.",
+      },
+      es: {
+        name: "Comparador de ajustes de laminado en G-code",
+        description:
+          "Compara dos archivos G-code de impresión 3D. Revisa lado a lado el tiempo estimado, el consumo de filamento, las temperaturas, las velocidades y la altura de capa en archivos de Cura, PrusaSlicer, OrcaSlicer y Bambu Studio.",
+      },
+      fr: {
+        name: "Comparer les paramètres de tranchage de fichiers G-code",
+        description:
+          "Comparez côte à côte deux fichiers G-code d’impression 3D. Repérez les écarts de durée estimée, de consommation de filament, de température, de vitesse et de hauteur de couche dans les fichiers de Cura, PrusaSlicer, OrcaSlicer et Bambu Studio.",
+      },
+      he: {
+        name: "השוואת הגדרות סלייסר בקובצי ⁦G-code⁩",
+        description:
+          "משווים שני קובצי ⁦G-code⁩ להדפסה תלת־ממדית זה לצד זה. אפשר לראות הבדלים במשך ההדפסה המשוער, בכמות הפילמנט, בטמפרטורות, במהירויות ההדפסה ובגובה השכבה בקובצי Cura,‏ PrusaSlicer,‏ OrcaSlicer ו־⁦Bambu Studio⁩.",
+      },
+      hi: {
+        name: "G-code स्लाइसर सेटिंग की तुलना",
+        description:
+          "3D प्रिंटिंग की दो G-code फ़ाइलों की साथ-साथ तुलना करें। Cura, PrusaSlicer, OrcaSlicer और Bambu Studio की फ़ाइलों में अनुमानित प्रिंट समय, फ़िलामेंट की खपत, तापमान, प्रिंट स्पीड और लेयर की ऊँचाई का फ़र्क देखें।",
+      },
+      id: {
+        name: "Bandingkan Pengaturan Slicer dari G-code",
+        description:
+          "Bandingkan dua file G-code untuk pencetakan 3D secara berdampingan. Lihat perbedaan estimasi waktu cetak, penggunaan filamen, suhu, kecepatan cetak, dan tinggi lapisan dari Cura, PrusaSlicer, OrcaSlicer, serta Bambu Studio.",
+      },
+      it: {
+        name: "Confronto delle impostazioni di slicing da G-code",
+        description:
+          "Confronta due file G-code per stampa 3D. Controlla le differenze di tempo di stampa stimato, consumo di filamento, temperature, velocità di stampa e altezza strato nei file generati da Cura, PrusaSlicer, OrcaSlicer e Bambu Studio.",
+      },
+      ja: {
+        name: "G-codeスライサー設定比較",
+        description:
+          "2つの3Dプリント用G-codeファイルを並べて比較。Cura、PrusaSlicer、OrcaSlicer、Bambu Studioの推定プリント時間、フィラメント使用量、温度、速度、レイヤー高さの違いを確認できます。",
+      },
+      ko: {
+        name: "G-code 슬라이서 설정 비교",
+        description:
+          "3D 프린팅 G-code 파일 두 개를 나란히 비교하세요. Cura, PrusaSlicer, OrcaSlicer 및 Bambu Studio의 예상 출력 시간, 필라멘트 사용량, 온도, 출력 속도와 레이어 높이 차이를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Bandingkan Tetapan Slicer daripada G-code",
+        description:
+          "Bandingkan dua fail G-code cetakan 3D secara bersebelahan. Lihat perbezaan anggaran masa cetakan, penggunaan filamen, suhu, kelajuan cetakan dan ketinggian lapisan daripada Cura, PrusaSlicer, OrcaSlicer dan Bambu Studio.",
+      },
+      nl: {
+        name: "Slicerinstellingen in G-code vergelijken",
+        description:
+          "Vergelijk twee G-codebestanden voor 3D-printen naast elkaar. Bekijk verschillen in geschatte printtijd, filamentverbruik, temperaturen, printsnelheden en laaghoogte uit Cura, PrusaSlicer, OrcaSlicer en Bambu Studio.",
+      },
+      no: {
+        name: "Sammenlign slicerinnstillinger i G-code",
+        description:
+          "Sammenlign to G-code-filer for 3D-utskrift side om side. Se forskjeller i beregnet utskriftstid, filamentforbruk, temperaturer, utskriftshastighet og laghøyde fra Cura, PrusaSlicer, OrcaSlicer og Bambu Studio.",
+      },
+      pl: {
+        name: "Porównanie ustawień slicera z plików G-code",
+        description:
+          "Porównaj dwa pliki G-code do druku 3D. Sprawdź różnice w szacowanym czasie druku, zużyciu filamentu, temperaturach, prędkościach druku i wysokości warstwy w plikach z Cura, PrusaSlicer, OrcaSlicer i Bambu Studio.",
+      },
+      pt: {
+        name: "Comparador de configurações de fatiamento no G-code",
+        description:
+          "Compare dois arquivos G-code de impressão 3D lado a lado. Veja diferenças no tempo estimado de impressão, no consumo de filamento, nas temperaturas, nas velocidades de impressão e na altura de camada em arquivos do Cura, PrusaSlicer, OrcaSlicer e Bambu Studio.",
+      },
+      ru: {
+        name: "Сравнение настроек слайсера по G-code",
+        description:
+          "Сравнивайте два файла G-code для 3D-печати. Узнайте, как различаются расчётное время печати, расход филамента, температуры, скорости и высота слоя в файлах Cura, PrusaSlicer, OrcaSlicer и Bambu Studio.",
+      },
+      sv: {
+        name: "Jämför slicerinställningar i G-code",
+        description:
+          "Jämför två G-code-filer för 3D-utskrift sida vid sida. Se skillnader i beräknad utskriftstid, filamentåtgång, temperaturer, utskriftshastighet och lagerhöjd från Cura, PrusaSlicer, OrcaSlicer och Bambu Studio.",
+      },
+      th: {
+        name: "เปรียบเทียบการตั้งค่าสไลเซอร์จาก G-code",
+        description:
+          "เปรียบเทียบไฟล์ G-code สำหรับการพิมพ์ 3 มิติสองไฟล์แบบเคียงข้างกัน ดูความต่างของเวลาพิมพ์โดยประมาณ ปริมาณเส้นพลาสติก อุณหภูมิ ความเร็วในการพิมพ์ และความสูงชั้นพิมพ์จาก Cura, PrusaSlicer, OrcaSlicer และ Bambu Studio",
+      },
+      tr: {
+        name: "G-code Dilimleyici Ayarlarını Karşılaştırma",
+        description:
+          "İki 3B baskı G-code dosyasını yan yana karşılaştırın. Cura, PrusaSlicer, OrcaSlicer ve Bambu Studio çıktılarındaki tahmini baskı süresi, filament kullanımı, sıcaklık, baskı hızı ve katman yüksekliği farklarını görün.",
+      },
+      vi: {
+        name: "So sánh thiết lập cắt lớp trong G-code",
+        description:
+          "So sánh hai tệp G-code in 3D cạnh nhau. Xem chênh lệch về thời gian in dự kiến, lượng sợi in, nhiệt độ, tốc độ in và chiều cao lớp từ Cura, PrusaSlicer, OrcaSlicer và Bambu Studio.",
+      },
+      "zh-CN": {
+        name: "G-code 切片设置比较",
+        description:
+          "并排比较两个 3D 打印 G-code 文件，查看 Cura、PrusaSlicer、OrcaSlicer 和 Bambu Studio 记录的预计打印时间、耗材用量、温度、打印速度和层高差异。",
+      },
+      "zh-TW": {
+        name: "G-code 切片設定比較",
+        description:
+          "並排比較兩個 3D 列印 G-code 檔案，查看 Cura、PrusaSlicer、OrcaSlicer 和 Bambu Studio 記錄的預估列印時間、耗材用量、溫度、列印速度與層高差異。",
+      },
+    },
+    relatedGroups: ["stl-printing"],
+    relatedTools: ["gcode-viewer", "3d-printing-cost-calculator"],
   },
   "gcode-viewer": {
     slug: "gcode-viewer",
@@ -149172,6 +152112,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["http-inspection"],
     relatedTools: ["har-analyzer"],
+  },
+  "hdf5-viewer": {
+    slug: "hdf5-viewer",
+    category: "developer",
+    icon: "database",
+    tags: [
+      "hdf5",
+      "h5",
+      "hdf",
+      "dataset",
+      "attributes",
+      "array",
+      "scientific data",
+    ],
+    locales: {
+      ar: {
+        name: "عارض HDF5",
+        description:
+          "افتح ملفات ‎.h5 و‎.hdf5 في متصفحك. استكشف المجموعات ومجموعات البيانات، واقرأ السمات، وعاين مقاطع من صفائف متعددة الأبعاد محليًا.",
+      },
+      de: {
+        name: "HDF5-Betrachter",
+        description:
+          "Öffnen Sie .h5- und .hdf5-Dateien im Browser. Erkunden Sie Gruppen und Datensätze, lesen Sie Attribute und betrachten Sie Ausschnitte mehrdimensionaler Arrays lokal.",
+      },
+      en: {
+        name: "HDF5 Viewer",
+        description:
+          "Open .h5 and .hdf5 files in your browser. Explore groups and datasets, read attributes, and preview slices of multidimensional arrays locally.",
+      },
+      es: {
+        name: "Visor HDF5",
+        description:
+          "Abre archivos .h5 y .hdf5 en el navegador. Explora grupos y conjuntos de datos, lee atributos y previsualiza secciones de matrices multidimensionales localmente.",
+      },
+      fr: {
+        name: "Visionneuse HDF5",
+        description:
+          "Ouvrez des fichiers .h5 et .hdf5 dans votre navigateur. Explorez les groupes et les jeux de données, consultez les attributs et prévisualisez localement des tranches de tableaux multidimensionnels.",
+      },
+      he: {
+        name: "מציג HDF5",
+        description:
+          "פתחו קובצי ‎.h5 ו־‎.hdf5 בדפדפן. סיירו בקבוצות ובערכות נתונים, קראו מאפיינים והציגו מקטעים ממערכים רב־ממדיים באופן מקומי.",
+      },
+      hi: {
+        name: "HDF5 व्यूअर",
+        description:
+          "अपने ब्राउज़र में .h5 और .hdf5 फ़ाइलें खोलें। समूह और डेटासेट देखें, विशेषताएँ पढ़ें और बहुआयामी सरणियों के स्लाइस का प्रीव्यू अपने डिवाइस पर देखें।",
+      },
+      id: {
+        name: "Penampil HDF5",
+        description:
+          "Buka file .h5 dan .hdf5 di browser. Jelajahi grup dan set data, baca atribut, dan pratinjau irisan array multidimensi secara lokal.",
+      },
+      it: {
+        name: "Visualizzatore HDF5",
+        description:
+          "Apri file .h5 e .hdf5 nel browser. Esplora gruppi e set di dati, leggi gli attributi e visualizza in anteprima sezioni di array multidimensionali in locale.",
+      },
+      ja: {
+        name: "HDF5 ビューアー",
+        description:
+          "ブラウザーで .h5 または .hdf5 ファイルを開きます。グループやデータセットを調べ、属性を読み取り、多次元配列のスライスをローカルでプレビューできます。",
+      },
+      ko: {
+        name: "HDF5 뷰어",
+        description:
+          "브라우저에서 .h5 및 .hdf5 파일을 엽니다. 그룹과 데이터셋을 살펴보고 특성을 읽으며 다차원 배열의 슬라이스를 기기에서 미리 봅니다.",
+      },
+      ms: {
+        name: "Pemapar HDF5",
+        description:
+          "Buka fail .h5 dan .hdf5 dalam pelayar anda. Terokai kumpulan dan set data, baca atribut dan pratonton hirisan tatasusunan berbilang dimensi secara setempat.",
+      },
+      nl: {
+        name: "HDF5-viewer",
+        description:
+          "Open .h5- en .hdf5-bestanden in je browser. Verken groepen en datasets, lees attributen en bekijk lokaal uitsneden van multidimensionale arrays.",
+      },
+      no: {
+        name: "HDF5-viser",
+        description:
+          "Åpne .h5- og .hdf5-filer i nettleseren. Utforsk grupper og datasett, les attributter og forhåndsvis utsnitt av flerdimensjonale arrayer lokalt.",
+      },
+      pl: {
+        name: "Przeglądarka HDF5",
+        description:
+          "Otwieraj pliki .h5 i .hdf5 w przeglądarce. Przeglądaj grupy i zbiory danych, odczytuj atrybuty i wyświetlaj fragmenty tablic wielowymiarowych na swoim urządzeniu.",
+      },
+      pt: {
+        name: "Visualizador HDF5",
+        description:
+          "Abra ficheiros .h5 e .hdf5 no navegador. Explore grupos e conjuntos de dados, leia atributos e pré-visualize secções de arrays multidimensionais localmente.",
+      },
+      ru: {
+        name: "Просмотр HDF5",
+        description:
+          "Открывайте файлы .h5 и .hdf5 в браузере. Изучайте группы и наборы данных, читайте атрибуты и просматривайте срезы многомерных массивов на своём устройстве.",
+      },
+      sv: {
+        name: "HDF5-visare",
+        description:
+          "Öppna .h5- och .hdf5-filer i webbläsaren. Utforska grupper och dataset, läs attribut och förhandsgranska utsnitt av flerdimensionella arrayer lokalt.",
+      },
+      th: {
+        name: "ตัวดู HDF5",
+        description:
+          "เปิดไฟล์ .h5 และ .hdf5 ในเบราว์เซอร์ สำรวจกลุ่มและชุดข้อมูล อ่านแอตทริบิวต์ และดูตัวอย่างส่วนตัดของอาร์เรย์หลายมิติบนอุปกรณ์",
+      },
+      tr: {
+        name: "HDF5 Görüntüleyici",
+        description:
+          "Tarayıcınızda .h5 ve .hdf5 dosyalarını açın. Grupları ve veri kümelerini inceleyin, öznitelikleri okuyun ve çok boyutlu dizilerin dilimlerini cihazınızda önizleyin.",
+      },
+      vi: {
+        name: "Trình xem HDF5",
+        description:
+          "Mở tệp .h5 và .hdf5 trong trình duyệt. Khám phá nhóm và tập dữ liệu, đọc thuộc tính và xem trước lát cắt của mảng đa chiều ngay trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "HDF5 查看器",
+        description:
+          "在浏览器中打开 .h5 和 .hdf5 文件。浏览组和数据集，读取属性，并在本地预览多维数组的切片。",
+      },
+      "zh-TW": {
+        name: "HDF5 檢視器",
+        description:
+          "在瀏覽器中開啟 .h5 和 .hdf5 檔案。瀏覽群組和資料集、讀取屬性，並在本機預覽多維陣列的切片。",
+      },
+    },
+    relatedGroups: ["columnar-data"],
+    relatedTools: ["arrow-ipc-viewer", "parquet-viewer"],
   },
   "hex-editor": {
     slug: "hex-editor",
@@ -171679,6 +174752,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["mobi-ebook"],
     relatedTools: ["mobi-reader", "mobi-to-epub-converter"],
   },
+  "modbus-rtu-decoder": {
+    slug: "modbus-rtu-decoder",
+    category: "developer",
+    icon: "workflow",
+    tags: [
+      "modbus",
+      "rtu",
+      "serial",
+      "rs-485",
+      "frame decoder",
+      "crc",
+      "register",
+      "coil",
+      "hex",
+      "log",
+    ],
+    locales: {
+      ar: {
+        name: "محلّل سجلات ⁦Modbus RTU⁩",
+        description:
+          "حلّل إطارات ⁦Modbus RTU⁩ المسجّلة بالنظام الست عشري في متصفحك. افحص عناوين الأجهزة وأكواد الوظائف وقيم السجلات واستجابات الاستثناء ونتائج التحقق من CRC.",
+      },
+      de: {
+        name: "Modbus-RTU-Logdecoder",
+        description:
+          "Dekodiere aufgezeichnete Modbus-RTU-Frames im Hexformat im Browser. Prüfe Geräteadressen, Funktionscodes, Registerwerte, Ausnahmeantworten und die CRC.",
+      },
+      en: {
+        name: "Modbus RTU Log Decoder",
+        description:
+          "Decode recorded Modbus RTU hex frames in your browser. Inspect device addresses, function codes, register values, exception responses, and CRC results.",
+      },
+      es: {
+        name: "Decodificador de tramas Modbus RTU",
+        description:
+          "Decodifica tramas hexadecimales de Modbus RTU en el navegador. Consulta las direcciones de los dispositivos, los códigos de función, los valores de los registros y las excepciones, y comprueba el CRC.",
+      },
+      fr: {
+        name: "Décodeur de journaux Modbus RTU",
+        description:
+          "Décodez les trames hexadécimales d’un journal Modbus RTU dans votre navigateur. Examinez les adresses, les codes de fonction, les valeurs des registres, les réponses d’exception et les résultats CRC.",
+      },
+      he: {
+        name: "מפענח יומני ⁦Modbus RTU⁩",
+        description:
+          "פענוח מסגרות ⁦Modbus RTU⁩ שתועדו בהקסדצימלי ישירות בדפדפן. אפשר לבדוק כתובות התקנים, קודי פונקציה, ערכי אוגרים, תגובות חריגה ותוצאות CRC.",
+      },
+      hi: {
+        name: "Modbus RTU लॉग डिकोडर",
+        description:
+          "रिकॉर्ड किए गए Modbus RTU हेक्स फ़्रेम ब्राउज़र में डिकोड करें। डिवाइस पते, फ़ंक्शन कोड, रजिस्टर वैल्यू, एक्सेप्शन रिस्पॉन्स और CRC जाँच के नतीजे देखें।",
+      },
+      id: {
+        name: "Pengurai Log Modbus RTU",
+        description:
+          "Uraikan frame heksadesimal Modbus RTU yang direkam langsung di browser. Periksa alamat perangkat, kode fungsi, nilai register, respons pengecualian, dan hasil CRC.",
+      },
+      it: {
+        name: "Decodificatore di log Modbus RTU",
+        description:
+          "Decodifica nel browser i frame Modbus RTU registrati in esadecimale. Esamina gli indirizzi dei dispositivi, i codici funzione, i valori dei registri, le risposte di eccezione e i risultati del CRC.",
+      },
+      ja: {
+        name: "Modbus RTUログデコーダー",
+        description:
+          "記録済みのModbus RTUの16進フレームをブラウザでデコードし、デバイスアドレス、ファンクションコード、レジスタ値、例外応答、CRC検査結果を確認できます。",
+      },
+      ko: {
+        name: "Modbus RTU 로그 디코더",
+        description:
+          "기록된 Modbus RTU 16진수 프레임을 브라우저에서 디코딩하고 장치 주소, 기능 코드, 레지스터 값, 예외 응답 및 CRC 검사 결과를 확인하세요.",
+      },
+      ms: {
+        name: "Penyahkod Log Modbus RTU",
+        description:
+          "Nyahkod bingkai perenambelasan Modbus RTU yang direkodkan dalam pelayar. Semak alamat peranti, kod fungsi, nilai daftar, respons pengecualian dan keputusan CRC.",
+      },
+      nl: {
+        name: "Modbus RTU-logdecoder",
+        description:
+          "Decodeer vastgelegde Modbus RTU-frames in hexformaat in je browser. Bekijk apparaatadressen, functiecodes, registerwaarden, uitzonderingsantwoorden en CRC-resultaten.",
+      },
+      no: {
+        name: "Dekoder for Modbus RTU-logger",
+        description:
+          "Dekod registrerte Modbus RTU-rammer i heksadesimalt format i nettleseren. Undersøk enhetsadresser, funksjonskoder, registerverdier, unntakssvar og CRC-resultater.",
+      },
+      pl: {
+        name: "Dekoder logów Modbus RTU",
+        description:
+          "Dekoduj zapisane ramki Modbus RTU w formacie szesnastkowym w przeglądarce. Sprawdzaj adresy urządzeń, kody funkcji, wartości rejestrów, odpowiedzi wyjątków i wyniki kontroli CRC.",
+      },
+      pt: {
+        name: "Decodificador de logs Modbus RTU",
+        description:
+          "Decodifique quadros Modbus RTU registrados em hexadecimal no navegador. Confira endereços de dispositivos, códigos de função, valores de registradores, respostas de exceção e resultados do CRC.",
+      },
+      ru: {
+        name: "Декодер журналов Modbus RTU",
+        description:
+          "Расшифровывайте записанные кадры Modbus RTU в шестнадцатеричном виде прямо в браузере. Проверяйте адреса устройств, коды функций, значения регистров, ответы с исключением и CRC.",
+      },
+      sv: {
+        name: "Avkodare för Modbus RTU-loggar",
+        description:
+          "Avkoda registrerade Modbus RTU-ramar i hexformat direkt i webbläsaren. Granska enhetsadresser, funktionskoder, registervärden, undantagssvar och CRC-resultat.",
+      },
+      th: {
+        name: "ตัวถอดรหัสบันทึก Modbus RTU",
+        description:
+          "ถอดรหัสเฟรมเลขฐานสิบหกของ Modbus RTU ที่บันทึกไว้ได้ในเบราว์เซอร์ ตรวจดูที่อยู่อุปกรณ์ รหัสฟังก์ชัน ค่ารีจิสเตอร์ การตอบกลับแบบข้อยกเว้น และผลตรวจสอบ CRC",
+      },
+      tr: {
+        name: "Modbus RTU Günlük Çözümleyicisi",
+        description:
+          "Kaydedilmiş onaltılık Modbus RTU çerçevelerini tarayıcınızda çözümleyin. Cihaz adreslerini, işlev kodlarını, yazmaç değerlerini, istisna yanıtlarını ve CRC sonuçlarını inceleyin.",
+      },
+      vi: {
+        name: "Trình giải mã nhật ký Modbus RTU",
+        description:
+          "Giải mã các khung Modbus RTU đã ghi ở dạng hex ngay trong trình duyệt. Xem địa chỉ thiết bị, mã hàm, giá trị thanh ghi, phản hồi ngoại lệ và kết quả kiểm tra CRC.",
+      },
+      "zh-CN": {
+        name: "Modbus RTU 日志解码器",
+        description:
+          "在浏览器中解码已记录的 Modbus RTU 十六进制帧，查看设备地址、功能码、寄存器值、异常响应和 CRC 校验结果。",
+      },
+      "zh-TW": {
+        name: "Modbus RTU 紀錄解碼器",
+        description:
+          "在瀏覽器中解碼已記錄的 Modbus RTU 十六進位訊框，檢視裝置位址、功能碼、暫存器值、例外回應和 CRC 檢查結果。",
+      },
+    },
+    relatedGroups: ["serial-protocol-analysis"],
+    relatedTools: ["crc-checksum-calculator", "text-log-viewer"],
+  },
   "molar-mass-calculator": {
     slug: "molar-mass-calculator",
     category: "science",
@@ -173424,6 +176633,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "murmurhash3-x64-128-hash-text-or-file",
     ],
   },
+  "musescore-viewer": {
+    slug: "musescore-viewer",
+    category: "music",
+    icon: "file-music",
+    tags: [
+      "musescore",
+      "mscz",
+      "mscx",
+      "sheet music",
+      "notation",
+      "score",
+      "parts",
+    ],
+    locales: {
+      ar: {
+        name: "عارض MuseScore",
+        description:
+          "افتح ملفات MuseScore بصيغتي .mscz و.mscx في متصفحك. اقرأ صفحات النوتة، وكبّر التدوين الموسيقي، وتصفّح الآلات والأجزاء المتاحة.",
+      },
+      de: {
+        name: "MuseScore-Betrachter",
+        description:
+          "Öffne MuseScore-Dateien im Format .mscz und .mscx im Browser. Lies Partiturseiten, vergrößere die Notation und sieh dir Instrumente und verfügbare Auszüge an.",
+      },
+      en: {
+        name: "MuseScore Viewer",
+        description:
+          "Open MuseScore .mscz and .mscx files in your browser. Read score pages, zoom in on notation, and browse instruments and available parts.",
+      },
+      es: {
+        name: "Visor de MuseScore",
+        description:
+          "Abre archivos .mscz y .mscx de MuseScore en el navegador. Lee las páginas de la partitura, amplía la notación y consulta los instrumentos y las partes disponibles.",
+      },
+      fr: {
+        name: "Visionneuse MuseScore",
+        description:
+          "Ouvrez des fichiers MuseScore .mscz et .mscx dans votre navigateur. Lisez les pages de la partition, zoomez sur la notation et consultez les instruments et les parties disponibles.",
+      },
+      he: {
+        name: "מציג MuseScore",
+        description:
+          "פתחו קובצי MuseScore בפורמט .mscz או .mscx בדפדפן. קראו את עמודי הפרטיטורה, הגדילו את התווים ועיינו בכלי הנגינה ובתפקידים הזמינים.",
+      },
+      hi: {
+        name: "MuseScore व्यूअर",
+        description:
+          "अपने ब्राउज़र में MuseScore की .mscz और .mscx फ़ाइलें खोलें। स्कोर के पेज पढ़ें, स्वरलिपि को ज़ूम करके देखें और वाद्य यंत्रों व उपलब्ध पार्ट्स को देखें।",
+      },
+      id: {
+        name: "Penampil MuseScore",
+        description:
+          "Buka file MuseScore .mscz dan .mscx di browser. Baca halaman partitur, perbesar notasi, serta telusuri instrumen dan part yang tersedia.",
+      },
+      it: {
+        name: "Visualizzatore MuseScore",
+        description:
+          "Apri file MuseScore .mscz e .mscx nel browser. Leggi le pagine della partitura, ingrandisci la notazione e consulta strumenti e parti disponibili.",
+      },
+      ja: {
+        name: "MuseScore ビューアー",
+        description:
+          "MuseScore の .mscz と .mscx ファイルをブラウザーで開きます。楽譜のページを読み、記譜を拡大し、楽器や利用可能なパートを確認できます。",
+      },
+      ko: {
+        name: "MuseScore 뷰어",
+        description:
+          "브라우저에서 MuseScore .mscz 및 .mscx 파일을 여세요. 악보 페이지를 읽고 기보를 확대하며 악기와 사용 가능한 파트를 살펴볼 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar MuseScore",
+        description:
+          "Buka fail MuseScore .mscz dan .mscx dalam pelayar anda. Baca halaman skor, zum masuk pada notasi dan lihat instrumen serta part yang tersedia.",
+      },
+      nl: {
+        name: "MuseScore-viewer",
+        description:
+          "Open MuseScore-bestanden in .mscz- en .mscx-formaat in je browser. Lees de pagina’s van de partituur, zoom in op de notatie en bekijk instrumenten en beschikbare partijen.",
+      },
+      no: {
+        name: "MuseScore-viser",
+        description:
+          "Åpne MuseScore-filer i .mscz- og .mscx-format i nettleseren. Les sidene i partituret, zoom inn på notene og se instrumenter og tilgjengelige stemmer.",
+      },
+      pl: {
+        name: "Przeglądarka MuseScore",
+        description:
+          "Otwieraj pliki MuseScore .mscz i .mscx w przeglądarce. Czytaj strony partytury, powiększaj zapis nutowy oraz przeglądaj instrumenty i dostępne partie.",
+      },
+      pt: {
+        name: "Visualizador MuseScore",
+        description:
+          "Abra arquivos .mscz e .mscx do MuseScore no navegador. Leia as páginas da partitura, amplie a notação e consulte os instrumentos e as partes disponíveis.",
+      },
+      ru: {
+        name: "Просмотр MuseScore",
+        description:
+          "Открывайте файлы MuseScore .mscz и .mscx в браузере. Просматривайте страницы партитуры, увеличивайте ноты и изучайте инструменты и доступные партии.",
+      },
+      sv: {
+        name: "MuseScore-visare",
+        description:
+          "Öppna MuseScore-filer i .mscz- och .mscx-format i webbläsaren. Läs partiturets sidor, zooma in på noterna och bläddra bland instrument och tillgängliga stämmor.",
+      },
+      th: {
+        name: "โปรแกรมดู MuseScore",
+        description:
+          "เปิดไฟล์ MuseScore .mscz และ .mscx ในเบราว์เซอร์ อ่านหน้าโน้ตเพลง ซูมดูสัญกรณ์ และดูเครื่องดนตรีกับพาร์ตที่มี",
+      },
+      tr: {
+        name: "MuseScore Görüntüleyici",
+        description:
+          "MuseScore .mscz ve .mscx dosyalarını tarayıcınızda açın. Partisyon sayfalarını okuyun, notaları yakınlaştırın ve çalgılara ve mevcut partilere göz atın.",
+      },
+      vi: {
+        name: "Trình xem MuseScore",
+        description:
+          "Mở tệp MuseScore .mscz và .mscx trong trình duyệt. Đọc các trang bản nhạc, phóng to ký hiệu và xem nhạc cụ cùng các bè có sẵn.",
+      },
+      "zh-CN": {
+        name: "MuseScore 查看器",
+        description:
+          "在浏览器中打开 MuseScore .mscz 和 .mscx 文件。阅读乐谱页面，放大查看记谱，并浏览乐器和可用分谱。",
+      },
+      "zh-TW": {
+        name: "MuseScore 檢視器",
+        description:
+          "在瀏覽器中開啟 MuseScore .mscz 和 .mscx 檔案。閱讀樂譜頁面、放大查看記譜，並瀏覽樂器和可用的分譜。",
+      },
+    },
+    relatedGroups: ["musicxml-notation"],
+    relatedTools: ["musicxml-viewer", "midi-player"],
+  },
   "musicxml-to-image-converter": {
     slug: "musicxml-to-image-converter",
     category: "image",
@@ -174355,6 +177697,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["unique-identifiers"],
     relatedTools: ["cuid2-generator", "uuid-v4-generator"],
   },
+  "netcdf-classic-viewer": {
+    slug: "netcdf-classic-viewer",
+    category: "developer",
+    icon: "database",
+    tags: [
+      "netcdf",
+      "netcdf classic",
+      "nc",
+      "cdf-1",
+      "cdf-2",
+      "climate data",
+      "dataset",
+    ],
+    locales: {
+      ar: {
+        name: "عارض NetCDF Classic",
+        description:
+          "افتح ملفات NetCDF Classic ذات الامتداد ‎.nc‎ في متصفحك. افحص متغيرات CDF-1 وCDF-2 وأبعادها وسماتها، وعاين أولى القيم المخزنة.",
+      },
+      de: {
+        name: "NetCDF Classic Viewer",
+        description:
+          "NetCDF-Classic-Dateien (.nc) im Browser öffnen. CDF-1- und CDF-2-Variablen, Dimensionen und Attribute untersuchen und eine Vorschau der zuerst gespeicherten Werte anzeigen.",
+      },
+      en: {
+        name: "NetCDF Classic Viewer",
+        description:
+          "Open NetCDF Classic .nc files in your browser. Inspect CDF-1 and CDF-2 variables, dimensions, and attributes, and preview the first stored values.",
+      },
+      es: {
+        name: "Visor de NetCDF Classic",
+        description:
+          "Abre archivos NetCDF Classic .nc en el navegador. Inspecciona las variables, dimensiones y atributos de CDF-1 y CDF-2 y previsualiza los primeros valores almacenados.",
+      },
+      fr: {
+        name: "Visionneuse NetCDF Classic",
+        description:
+          "Ouvrez des fichiers NetCDF Classic .nc dans votre navigateur. Examinez les variables, dimensions et attributs CDF-1 et CDF-2 et prévisualisez les premières valeurs stockées.",
+      },
+      he: {
+        name: "מציג NetCDF Classic",
+        description:
+          "פתיחת קובצי NetCDF Classic בסיומת ‎.nc‎ בדפדפן. אפשר לבחון משתנים, ממדים ומאפיינים בפורמטים CDF-1 ו־CDF-2 ולהציג תצוגה מקדימה של הערכים הראשונים המאוחסנים.",
+      },
+      hi: {
+        name: "NetCDF Classic व्यूअर",
+        description:
+          "ब्राउज़र में NetCDF Classic की .nc फ़ाइलें खोलें। CDF-1 और CDF-2 के चर, आयाम और एट्रिब्यूट देखें और शुरुआती संग्रहित मानों का पूर्वावलोकन करें।",
+      },
+      id: {
+        name: "Penampil NetCDF Classic",
+        description:
+          "Buka file NetCDF Classic .nc di browser. Periksa variabel, dimensi, dan atribut CDF-1 dan CDF-2, serta lihat pratinjau nilai tersimpan pertama.",
+      },
+      it: {
+        name: "Visualizzatore NetCDF Classic",
+        description:
+          "Apri i file NetCDF Classic .nc nel browser. Esamina variabili, dimensioni e attributi CDF-1 e CDF-2 e visualizza un’anteprima dei primi valori memorizzati.",
+      },
+      ja: {
+        name: "NetCDF Classic ビューアー",
+        description:
+          "ブラウザーで NetCDF Classic の .nc ファイルを開きます。CDF-1 と CDF-2 の変数、次元、属性を調べ、先頭に格納された値をプレビューできます。",
+      },
+      ko: {
+        name: "NetCDF Classic 뷰어",
+        description:
+          "브라우저에서 NetCDF Classic .nc 파일을 엽니다. CDF-1 및 CDF-2의 변수, 차원, 속성을 살펴보고 처음 저장된 값들을 미리 볼 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar NetCDF Classic",
+        description:
+          "Buka fail NetCDF Classic .nc dalam pelayar anda. Periksa pemboleh ubah, dimensi dan atribut CDF-1 dan CDF-2, serta pratonton nilai terawal yang disimpan.",
+      },
+      nl: {
+        name: "NetCDF Classic Viewer",
+        description:
+          "Open NetCDF Classic .nc-bestanden in je browser. Bekijk CDF-1- en CDF-2-variabelen, dimensies en attributen en bekijk een voorbeeld van de eerst opgeslagen waarden.",
+      },
+      no: {
+        name: "NetCDF Classic-visning",
+        description:
+          "Åpne NetCDF Classic-filer (.nc) i nettleseren. Undersøk CDF-1- og CDF-2-variabler, dimensjoner og attributter, og forhåndsvis de første lagrede verdiene.",
+      },
+      pl: {
+        name: "NetCDF Classic Viewer",
+        description:
+          "Otwieraj pliki NetCDF Classic .nc w przeglądarce. Przeglądaj zmienne, wymiary i atrybuty CDF-1 oraz CDF-2, a także pierwsze zapisane wartości.",
+      },
+      pt: {
+        name: "Visualizador NetCDF Classic",
+        description:
+          "Abra arquivos NetCDF Classic .nc no navegador. Inspecione variáveis, dimensões e atributos CDF-1 e CDF-2 e visualize os primeiros valores armazenados.",
+      },
+      ru: {
+        name: "NetCDF Classic Viewer",
+        description:
+          "Открывайте файлы NetCDF Classic .nc в браузере. Изучайте переменные, измерения и атрибуты CDF-1 и CDF-2 и просматривайте первые сохранённые значения.",
+      },
+      sv: {
+        name: "NetCDF Classic-visare",
+        description:
+          "Öppna NetCDF Classic-filer (.nc) i webbläsaren. Granska variabler, dimensioner och attribut i CDF-1 och CDF-2 och förhandsvisa de första lagrade värdena.",
+      },
+      th: {
+        name: "ตัวดู NetCDF Classic",
+        description:
+          "เปิดไฟล์ NetCDF Classic .nc ในเบราว์เซอร์ ตรวจสอบตัวแปร มิติ และแอตทริบิวต์ของ CDF-1 และ CDF-2 พร้อมดูตัวอย่างค่าแรกที่จัดเก็บไว้",
+      },
+      tr: {
+        name: "NetCDF Classic Viewer",
+        description:
+          "NetCDF Classic .nc dosyalarını tarayıcınızda açın. CDF-1 ve CDF-2 değişkenlerini, boyutlarını ve özniteliklerini inceleyin; ilk saklanan değerleri önizleyin.",
+      },
+      vi: {
+        name: "Trình xem NetCDF Classic",
+        description:
+          "Mở tệp NetCDF Classic .nc trong trình duyệt. Kiểm tra các biến, chiều và thuộc tính CDF-1 và CDF-2, đồng thời xem trước những giá trị đầu tiên được lưu.",
+      },
+      "zh-CN": {
+        name: "NetCDF Classic 查看器",
+        description:
+          "在浏览器中打开 NetCDF Classic .nc 文件。查看 CDF-1 和 CDF-2 文件中的变量、维度和属性，并预览开头存储的值。",
+      },
+      "zh-TW": {
+        name: "NetCDF Classic 檢視器",
+        description:
+          "在瀏覽器中開啟 NetCDF Classic .nc 檔案。查看 CDF-1 和 CDF-2 的變數、維度及屬性，並預覽開頭儲存的值。",
+      },
+    },
+    relatedGroups: ["columnar-data"],
+    relatedTools: ["hdf5-viewer", "arrow-ipc-viewer"],
+  },
   "nfo-viewer": {
     slug: "nfo-viewer",
     category: "document",
@@ -174747,6 +178222,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["nft-metadata"],
     relatedTools: ["nft-metadata-batch-checker", "ipfs-downloader"],
+  },
+  "nifti-viewer": {
+    slug: "nifti-viewer",
+    category: "image",
+    icon: "scan-line",
+    tags: [
+      "nifti",
+      "nii",
+      "nii.gz",
+      "mri",
+      "neuroimaging",
+      "volume",
+      "voxel",
+      "axial",
+    ],
+    locales: {
+      ar: {
+        name: "عارض NIfTI",
+        description:
+          "افتح حجوم NIfTI-1 وNIfTI-2 بامتداد .nii و.nii.gz في متصفحك. تصفح الشرائح المحورية والإكليلية والسهمية، وتحقق من الأبعاد والتباعد بين الفوكسلات.",
+      },
+      de: {
+        name: "NIfTI-Betrachter",
+        description:
+          "Öffne NIfTI-1- und NIfTI-2-Volumen als .nii- oder .nii.gz-Datei im Browser. Betrachte axiale, koronale und sagittale Schichten und prüfe Dimensionen und Voxelabstände.",
+      },
+      en: {
+        name: "NIfTI Viewer",
+        description:
+          "Open NIfTI-1 and NIfTI-2 .nii and .nii.gz volumes in your browser. Browse axial, coronal, and sagittal slices and check dimensions and voxel spacing.",
+      },
+      es: {
+        name: "Visor NIfTI",
+        description:
+          "Abre volúmenes NIfTI-1 y NIfTI-2 .nii o .nii.gz en el navegador. Recorre cortes axiales, coronales y sagitales y consulta las dimensiones y el espaciado entre vóxeles.",
+      },
+      fr: {
+        name: "Visionneuse NIfTI",
+        description:
+          "Ouvrez des volumes NIfTI-1 et NIfTI-2 .nii ou .nii.gz dans votre navigateur. Parcourez les coupes axiales, coronales et sagittales et vérifiez les dimensions et l’espacement des voxels.",
+      },
+      he: {
+        name: "מציג NIfTI",
+        description:
+          "פתיחת נפחי NIfTI-1 ו־NIfTI-2 מסוג ‎.nii ו־‎.nii.gz בדפדפן. עיון בחתכים אקסיאליים, קורונליים וסגיטליים ובדיקת ממדים ומרווחי ווקסלים.",
+      },
+      hi: {
+        name: "NIfTI व्यूअर",
+        description:
+          "अपने ब्राउज़र में NIfTI-1 और NIfTI-2 के .nii और .nii.gz वॉल्यूम खोलें। एक्सियल, कोरोनल और सैजिटल स्लाइस देखें तथा आयाम और वॉक्सेल के बीच की दूरी जाँचें।",
+      },
+      id: {
+        name: "Penampil NIfTI",
+        description:
+          "Buka volume NIfTI-1 dan NIfTI-2 .nii dan .nii.gz di browser. Telusuri irisan aksial, koronal, dan sagital serta periksa dimensi dan jarak antarvoksel.",
+      },
+      it: {
+        name: "Visualizzatore NIfTI",
+        description:
+          "Apri nel browser volumi NIfTI-1 e NIfTI-2 .nii o .nii.gz. Scorri le sezioni assiali, coronali e sagittali e controlla dimensioni e spaziatura dei voxel.",
+      },
+      ja: {
+        name: "NIfTI ビューアー",
+        description:
+          "NIfTI-1 と NIfTI-2 の .nii および .nii.gz ボリュームをブラウザーで開きます。横断・冠状断・矢状断のスライスを表示し、次元とボクセル間隔を確認できます。",
+      },
+      ko: {
+        name: "NIfTI 뷰어",
+        description:
+          "브라우저에서 NIfTI-1 및 NIfTI-2 .nii와 .nii.gz 볼륨을 엽니다. 축상면, 관상면, 시상면 슬라이스를 살펴보고 차원과 복셀 간격을 확인하세요.",
+      },
+      ms: {
+        name: "Pemapar NIfTI",
+        description:
+          "Buka volum NIfTI-1 dan NIfTI-2 .nii dan .nii.gz dalam pelayar. Lihat hirisan aksial, koronal dan sagital serta semak dimensi dan jarak antara voksel.",
+      },
+      nl: {
+        name: "NIfTI-viewer",
+        description:
+          "Open NIfTI-1- en NIfTI-2-volumes in .nii- of .nii.gz-formaat in je browser. Blader door axiale, coronale en sagittale doorsneden en bekijk de dimensies en voxelafstand.",
+      },
+      no: {
+        name: "NIfTI-viser",
+        description:
+          "Åpne NIfTI-1- og NIfTI-2-volumer i .nii- eller .nii.gz-format i nettleseren. Bla gjennom aksiale, koronale og sagittale snitt, og se dimensjoner og vokselavstand.",
+      },
+      pl: {
+        name: "Przeglądarka NIfTI",
+        description:
+          "Otwieraj woluminy NIfTI-1 i NIfTI-2 w plikach .nii i .nii.gz w przeglądarce. Przeglądaj przekroje osiowe, czołowe i strzałkowe oraz sprawdzaj wymiary i odstępy między wokselami.",
+      },
+      pt: {
+        name: "Visualizador NIfTI",
+        description:
+          "Abra volumes NIfTI-1 e NIfTI-2 .nii ou .nii.gz no navegador. Percorra cortes axiais, coronais e sagitais e confira as dimensões e o espaçamento entre voxels.",
+      },
+      ru: {
+        name: "Просмотр NIfTI",
+        description:
+          "Открывайте объёмы NIfTI-1 и NIfTI-2 в файлах .nii и .nii.gz в браузере. Просматривайте аксиальные, корональные и сагиттальные срезы, проверяйте размеры и расстояния между вокселами.",
+      },
+      sv: {
+        name: "NIfTI-visare",
+        description:
+          "Öppna NIfTI-1- och NIfTI-2-volymer i .nii- och .nii.gz-filer i webbläsaren. Bläddra bland axiala, koronala och sagittala snitt och kontrollera dimensioner och voxelavstånd.",
+      },
+      th: {
+        name: "โปรแกรมดู NIfTI",
+        description:
+          "เปิดข้อมูลปริมาตร NIfTI-1 และ NIfTI-2 ชนิด .nii และ .nii.gz ในเบราว์เซอร์ เลื่อนดูภาพตัดขวางแนว axial, coronal และ sagittal พร้อมตรวจสอบมิติและระยะห่างระหว่างวอกเซล",
+      },
+      tr: {
+        name: "NIfTI Görüntüleyici",
+        description:
+          "NIfTI-1 ve NIfTI-2 .nii ve .nii.gz hacimlerini tarayıcınızda açın. Aksiyel, koronal ve sagittal kesitleri inceleyin; boyutları ve voksel aralığını kontrol edin.",
+      },
+      vi: {
+        name: "Trình xem NIfTI",
+        description:
+          "Mở khối dữ liệu NIfTI-1 và NIfTI-2 dạng .nii và .nii.gz trong trình duyệt. Duyệt lát cắt axial, coronal, sagittal và kiểm tra kích thước cùng khoảng cách voxel.",
+      },
+      "zh-CN": {
+        name: "NIfTI 查看器",
+        description:
+          "在浏览器中打开 NIfTI-1 和 NIfTI-2 的 .nii 与 .nii.gz 三维数据。浏览轴位、冠状位和矢状位切片，查看维度和体素间距。",
+      },
+      "zh-TW": {
+        name: "NIfTI 檢視器",
+        description:
+          "在瀏覽器中開啟 NIfTI-1 和 NIfTI-2 的 .nii 與 .nii.gz 三維資料。瀏覽軸向、冠狀和矢狀切片，並查看維度與體素間距。",
+      },
+    },
+    relatedGroups: ["medical-image-inspection"],
+    relatedTools: ["dicom-viewer", "fits-viewer"],
   },
   "nmea-to-gpx-converter": {
     slug: "nmea-to-gpx-converter",
@@ -175668,6 +179277,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["3d-model-viewing"],
     relatedTools: ["obj-to-stl-converter", "mesh-inspector"],
+  },
+  "odp-viewer": {
+    slug: "odp-viewer",
+    category: "document",
+    icon: "monitor",
+    tags: [
+      "odp",
+      "opendocument",
+      "libreoffice",
+      "openoffice",
+      "impress",
+      "slides",
+      "presentation",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ODP",
+        description:
+          "افتح ملفات العروض التقديمية بتنسيق OpenDocument (.odp) من LibreOffice Impress وOpenOffice وغيرها من التطبيقات المكتبية. تنقّل بين الشرائح وكبّرها من دون رفع الملف.",
+      },
+      de: {
+        name: "ODP-Betrachter",
+        description:
+          "Öffnen Sie OpenDocument-Präsentationen (.odp) aus LibreOffice Impress, OpenOffice und anderen Office-Programmen. Blättern Sie durch die Folien und vergrößern Sie Details direkt im Browser.",
+      },
+      en: {
+        name: "ODP Viewer",
+        description:
+          "Open OpenDocument Presentation (.odp) files from LibreOffice Impress, OpenOffice, and other office apps. Browse slides and zoom in without uploading the file.",
+      },
+      es: {
+        name: "Visor de ODP",
+        description:
+          "Abre archivos de presentación OpenDocument (.odp) de LibreOffice Impress, OpenOffice y otras aplicaciones ofimáticas. Recorre las diapositivas y haz zoom sin subir el archivo.",
+      },
+      fr: {
+        name: "Visionneuse ODP",
+        description:
+          "Ouvrez les présentations OpenDocument (.odp) de LibreOffice Impress, d’OpenOffice et d’autres applications de bureautique. Parcourez les diapositives et agrandissez-les sans envoyer le fichier.",
+      },
+      he: {
+        name: "מציג ODP",
+        description:
+          "פתחו קובצי מצגת OpenDocument בסיומת .odp מ-LibreOffice Impress, מ-OpenOffice ומיישומי משרד אחרים. עברו בין השקופיות והגדילו את התצוגה בלי להעלות את הקובץ.",
+      },
+      hi: {
+        name: "ODP व्यूअर",
+        description:
+          "LibreOffice Impress, OpenOffice और अन्य ऑफ़िस ऐप की OpenDocument Presentation (.odp) फ़ाइलें खोलें। फ़ाइल अपलोड किए बिना स्लाइड देखें और ज़ूम करें।",
+      },
+      id: {
+        name: "Penampil ODP",
+        description:
+          "Buka file OpenDocument Presentation (.odp) dari LibreOffice Impress, OpenOffice, dan aplikasi perkantoran lainnya. Telusuri dan perbesar slide tanpa mengunggah file.",
+      },
+      it: {
+        name: "Visualizzatore ODP",
+        description:
+          "Apri i file di presentazione OpenDocument (.odp) di LibreOffice Impress, OpenOffice e altre applicazioni da ufficio. Sfoglia le diapositive e ingrandisci i dettagli senza caricare il file.",
+      },
+      ja: {
+        name: "ODP ビューアー",
+        description:
+          "LibreOffice Impress、OpenOffice などのオフィスアプリで作成した OpenDocument プレゼンテーション（.odp）ファイルを開きます。ファイルをアップロードせずにスライドを閲覧、拡大できます。",
+      },
+      ko: {
+        name: "ODP 뷰어",
+        description:
+          "LibreOffice Impress, OpenOffice 및 기타 오피스 앱의 OpenDocument 프레젠테이션(.odp) 파일을 엽니다. 파일을 업로드하지 않고 슬라이드를 둘러보고 확대할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar ODP",
+        description:
+          "Buka fail OpenDocument Presentation (.odp) daripada LibreOffice Impress, OpenOffice dan aplikasi pejabat lain. Semak dan zum slaid tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "ODP-viewer",
+        description:
+          "Open OpenDocument-presentaties (.odp) uit LibreOffice Impress, OpenOffice en andere kantoorprogramma’s. Blader door de dia’s en zoom in zonder het bestand te uploaden.",
+      },
+      no: {
+        name: "ODP-viser",
+        description:
+          "Åpne OpenDocument-presentasjoner (.odp) fra LibreOffice Impress, OpenOffice og andre kontorprogrammer. Bla gjennom lysbildene og zoom inn uten å laste opp filen.",
+      },
+      pl: {
+        name: "Przeglądarka ODP",
+        description:
+          "Otwieraj prezentacje OpenDocument (.odp) z LibreOffice Impress, OpenOffice i innych programów biurowych. Przeglądaj i powiększaj slajdy bez wysyłania pliku na serwer.",
+      },
+      pt: {
+        name: "Visualizador de ODP",
+        description:
+          "Abra arquivos de apresentação OpenDocument (.odp) do LibreOffice Impress, OpenOffice e outros aplicativos de escritório. Navegue pelos slides e amplie a visualização sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Просмотр ODP",
+        description:
+          "Открывайте презентации OpenDocument (.odp) из LibreOffice Impress, OpenOffice и других офисных приложений. Листайте и увеличивайте слайды без отправки файла на сервер.",
+      },
+      sv: {
+        name: "ODP-visare",
+        description:
+          "Öppna OpenDocument-presentationer (.odp) från LibreOffice Impress, OpenOffice och andra kontorsprogram. Bläddra bland bilderna och zooma in utan att ladda upp filen.",
+      },
+      th: {
+        name: "โปรแกรมดูไฟล์ ODP",
+        description:
+          "เปิดไฟล์ OpenDocument Presentation (.odp) จาก LibreOffice Impress, OpenOffice และแอปสำนักงานอื่น ๆ เลื่อนดูและซูมสไลด์ได้โดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "ODP Görüntüleyici",
+        description:
+          "LibreOffice Impress, OpenOffice ve diğer ofis uygulamalarında oluşturulan OpenDocument sunumlarını (.odp) açın. Dosyayı yüklemeden slaytlar arasında gezinin ve ayrıntıları yakınlaştırın.",
+      },
+      vi: {
+        name: "Trình xem ODP",
+        description:
+          "Mở tệp OpenDocument Presentation (.odp) từ LibreOffice Impress, OpenOffice và các ứng dụng văn phòng khác. Xem từng trang chiếu và phóng to mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "ODP 查看器",
+        description:
+          "打开来自 LibreOffice Impress、OpenOffice 和其他办公应用的 OpenDocument 演示文稿（.odp）文件。无需上传文件，即可浏览和放大幻灯片。",
+      },
+      "zh-TW": {
+        name: "ODP 檢視器",
+        description:
+          "開啟來自 LibreOffice Impress、OpenOffice 和其他辦公室應用程式的 OpenDocument 簡報（.odp）檔案。不需上傳檔案，即可瀏覽及放大投影片。",
+      },
+    },
+    relatedTools: ["ppt-viewer", "pptx-viewer", "pdf-viewer"],
   },
   "ods-to-xlsx-converter": {
     slug: "ods-to-xlsx-converter",
@@ -179110,6 +182852,137 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["pdf-page-editing"],
     relatedTools: ["pdf-viewer", "pdf-page-organizer", "pdf-merger"],
+  },
+  "pdf-compatible-ai-viewer": {
+    slug: "pdf-compatible-ai-viewer",
+    category: "image",
+    icon: "file-pen-line",
+    tags: [
+      "ai",
+      "adobe illustrator",
+      "artboard",
+      "pdf compatible",
+      "vector",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ملفات AI المتوافقة مع PDF",
+        description:
+          "افتح ملفات Adobe Illustrator ‏(.ai) المحفوظة بتوافق PDF. عاين اللوحات الفنية، وتنقّل بينها، وكبّر العمل الفني دون رفع الملف.",
+      },
+      de: {
+        name: "Betrachter für PDF-kompatible AI-Dateien",
+        description:
+          "Öffne Adobe-Illustrator-Dateien (.ai), die mit PDF-Kompatibilität gespeichert wurden. Blättere durch die Zeichenflächen und vergrößere Details direkt im Browser, ohne die Datei hochzuladen.",
+      },
+      en: {
+        name: "PDF-Compatible AI Viewer",
+        description:
+          "Open Adobe Illustrator (.ai) files saved with PDF compatibility. Preview artboards, jump between pages, and zoom in without uploading your artwork.",
+      },
+      es: {
+        name: "Visor de archivos AI compatibles con PDF",
+        description:
+          "Abre archivos de Adobe Illustrator (.ai) guardados con compatibilidad PDF. Consulta las mesas de trabajo, salta de una a otra y amplía la ilustración sin subir el archivo.",
+      },
+      fr: {
+        name: "Visionneuse de fichiers AI compatibles PDF",
+        description:
+          "Ouvrez les fichiers Adobe Illustrator (.ai) enregistrés avec la compatibilité PDF. Parcourez les plans de travail et agrandissez l’illustration sans envoyer votre fichier.",
+      },
+      he: {
+        name: "מציג קובצי AI תואמי PDF",
+        description:
+          "פתחו קובצי Adobe Illustrator ‏(.ai) שנשמרו עם תאימות ל-PDF. הציגו את לוחות היצירה, עברו בין עמודים והגדילו את התצוגה בלי להעלות את הקובץ.",
+      },
+      hi: {
+        name: "PDF-संगत AI व्यूअर",
+        description:
+          "PDF संगतता के साथ सेव की गई Adobe Illustrator (.ai) फ़ाइलें खोलें। अपनी डिज़ाइन अपलोड किए बिना आर्टबोर्ड देखें, पेजों के बीच जाएँ और ज़ूम इन करें।",
+      },
+      id: {
+        name: "Penampil AI yang Kompatibel dengan PDF",
+        description:
+          "Buka file Adobe Illustrator (.ai) yang disimpan dengan kompatibilitas PDF. Lihat artboard, lompat ke halaman lain, dan perbesar desain tanpa mengunggahnya.",
+      },
+      it: {
+        name: "Visualizzatore di file AI compatibili con PDF",
+        description:
+          "Apri i file Adobe Illustrator (.ai) salvati con compatibilità PDF. Sfoglia le tavole da disegno e ingrandisci la grafica senza caricare il file online.",
+      },
+      ja: {
+        name: "PDF 互換 AI ビューアー",
+        description:
+          "PDF 互換で保存された Adobe Illustrator（.ai）ファイルを開きます。アートワークをアップロードせずに、アートボードのプレビュー、ページ移動、拡大表示ができます。",
+      },
+      ko: {
+        name: "PDF 호환 AI 뷰어",
+        description:
+          "PDF 호환으로 저장된 Adobe Illustrator (.ai) 파일을 엽니다. 아트워크를 업로드하지 않고 대지를 미리 보고 페이지를 이동하며 확대할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar AI Serasi PDF",
+        description:
+          "Buka fail Adobe Illustrator (.ai) yang disimpan dengan keserasian PDF. Pratonton artboard, lompat ke halaman lain dan zum masuk tanpa memuat naik karya anda.",
+      },
+      nl: {
+        name: "Viewer voor PDF-compatibele AI-bestanden",
+        description:
+          "Open Adobe Illustrator-bestanden (.ai) die met PDF-compatibiliteit zijn opgeslagen. Bekijk tekengebieden, spring naar een pagina en zoom in zonder je illustratie te uploaden.",
+      },
+      no: {
+        name: "Viser for PDF-kompatible AI-filer",
+        description:
+          "Åpne Adobe Illustrator-filer (.ai) som er lagret med PDF-kompatibilitet. Bla mellom tegnebrett og zoom inn på detaljer uten å laste opp illustrasjonen.",
+      },
+      pl: {
+        name: "Przeglądarka plików AI zgodnych z PDF",
+        description:
+          "Otwieraj pliki Adobe Illustrator (.ai) zapisane w trybie zgodności z PDF. Przeglądaj obszary robocze, przechodź między stronami i powiększaj widok bez przesyłania pliku na serwer.",
+      },
+      pt: {
+        name: "Visualizador de arquivos AI compatíveis com PDF",
+        description:
+          "Abra arquivos do Adobe Illustrator (.ai) salvos com a opção de compatibilidade com PDF ativada. Navegue pelas pranchetas e amplie a arte sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Просмотр PDF-совместимых файлов AI",
+        description:
+          "Открывайте файлы Adobe Illustrator (.ai), сохранённые с поддержкой PDF. Листайте монтажные области и меняйте масштаб прямо в браузере, без отправки файла на сервер.",
+      },
+      sv: {
+        name: "Visare för PDF-kompatibla AI-filer",
+        description:
+          "Öppna Adobe Illustrator-filer (.ai) som sparats med PDF-kompatibilitet. Bläddra mellan ritytor och zooma in utan att ladda upp illustrationen.",
+      },
+      th: {
+        name: "โปรแกรมดูไฟล์ AI ที่เข้ากันได้กับ PDF",
+        description:
+          "เปิดไฟล์ Adobe Illustrator (.ai) ที่บันทึกให้เข้ากันได้กับ PDF ดูตัวอย่างอาร์ตบอร์ด ข้ามไปยังหน้าที่ต้องการ และซูมดูงานออกแบบได้โดยไม่ต้องอัปโหลดไฟล์",
+      },
+      tr: {
+        name: "PDF Uyumlu AI Görüntüleyici",
+        description:
+          "PDF uyumlu olarak kaydedilmiş Adobe Illustrator (.ai) dosyalarını açın. Görselinizi yüklemeden çalışma yüzeylerini inceleyin, sayfalar arasında geçiş yapın ve yakınlaştırın.",
+      },
+      vi: {
+        name: "Trình xem AI tương thích PDF",
+        description:
+          "Mở tệp Adobe Illustrator (.ai) được lưu với tùy chọn tương thích PDF. Xem các bảng vẽ, chuyển trang và phóng to mà không cần tải thiết kế lên.",
+      },
+      "zh-CN": {
+        name: "PDF 兼容 AI 查看器",
+        description:
+          "打开以 PDF 兼容模式保存的 Adobe Illustrator (.ai) 文件。无需上传图稿，即可预览画板、切换页面和缩放查看。",
+      },
+      "zh-TW": {
+        name: "PDF 相容 AI 檢視器",
+        description:
+          "開啟以 PDF 相容模式儲存的 Adobe Illustrator (.ai) 檔案。無須上傳圖稿，即可預覽工作區域、切換頁面及縮放檢視。",
+      },
+    },
+    relatedTools: ["pdf-viewer", "svg-viewer"],
   },
   "pdf-compressor": {
     slug: "pdf-compressor",
@@ -207409,6 +211282,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "serial-terminal",
       "bluetooth-le-explorer",
     ],
+  },
+  "usdz-viewer": {
+    slug: "usdz-viewer",
+    category: "3d-cad",
+    icon: "box",
+    tags: [
+      "usdz",
+      "usd",
+      "universal scene description",
+      "ar quick look",
+      "3d model",
+      "textures",
+      "viewer",
+    ],
+    locales: {
+      ar: {
+        name: "عارض USDZ",
+        description:
+          "افتح نماذج USDZ ثلاثية الأبعاد في متصفحك. دوّر النموذج وغيّر مستوى التكبير لفحص شكله الهندسي والمواد المدعومة وصور الخامات المضمّنة، من دون رفع الملف.",
+      },
+      de: {
+        name: "USDZ-Betrachter",
+        description:
+          "Öffne 3D-Modelle im USDZ-Format im Browser. Drehe das Modell und zoome, um die Geometrie, unterstützte Materialien und eingebettete Texturen ohne Upload zu prüfen.",
+      },
+      en: {
+        name: "USDZ Viewer",
+        description:
+          "Open USDZ 3D models in your browser. Rotate and zoom to inspect geometry, supported materials and embedded textures without uploading the file.",
+      },
+      es: {
+        name: "Visor de USDZ",
+        description:
+          "Abre modelos 3D en formato USDZ en tu navegador. Gira el modelo y ajusta el zoom para examinar la geometría, los materiales compatibles y las texturas incrustadas sin subir el archivo.",
+      },
+      fr: {
+        name: "Visionneuse USDZ",
+        description:
+          "Ouvrez vos modèles 3D USDZ dans le navigateur. Faites-les pivoter et zoomez pour examiner leur géométrie, les matériaux pris en charge et les textures intégrées sans envoyer de fichier.",
+      },
+      he: {
+        name: "מציג USDZ",
+        description:
+          "פתחו מודלים תלת־ממדיים של USDZ בדפדפן. סובבו את המודל ושנו את הזום כדי לבדוק את הגאומטריה, החומרים הנתמכים והמרקמים המוטמעים, בלי להעלות את הקובץ.",
+      },
+      hi: {
+        name: "USDZ व्यूअर",
+        description:
+          "अपने ब्राउज़र में USDZ 3D मॉडल खोलें। फ़ाइल अपलोड किए बिना मॉडल को घुमाएँ और ज़ूम करके उसकी ज्यामिति, समर्थित मटीरियल और फ़ाइल में शामिल टेक्सचर देखें।",
+      },
+      id: {
+        name: "Penampil USDZ",
+        description:
+          "Buka model 3D USDZ di browser. Putar dan ubah skala tampilan untuk memeriksa geometri, material yang didukung, dan tekstur yang disematkan tanpa mengunggah file.",
+      },
+      it: {
+        name: "Visualizzatore USDZ",
+        description:
+          "Apri modelli 3D in formato USDZ nel browser. Ruota il modello e usa lo zoom per esaminare geometria, materiali supportati e texture incorporate senza inviare il file a un server.",
+      },
+      ja: {
+        name: "USDZ ビューアー",
+        description:
+          "ブラウザーで USDZ 形式の 3D モデルを開きます。ファイルをアップロードせずに、回転や拡大縮小で形状、対応するマテリアル、埋め込みテクスチャを確認できます。",
+      },
+      ko: {
+        name: "USDZ 뷰어",
+        description:
+          "브라우저에서 USDZ 3D 모델을 열어 보세요. 파일을 업로드하지 않고 회전과 확대/축소로 형상, 지원되는 재질 및 내장 텍스처를 살펴볼 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar USDZ",
+        description:
+          "Buka model 3D USDZ dalam pelayar. Putar dan zum untuk memeriksa geometri, bahan yang disokong dan tekstur yang dibenamkan tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "USDZ-viewer",
+        description:
+          "Open 3D-modellen in USDZ-formaat in je browser. Draai en zoom om de geometrie, ondersteunde materialen en ingesloten texturen te bekijken zonder het bestand te uploaden.",
+      },
+      no: {
+        name: "USDZ-viser",
+        description:
+          "Åpne 3D-modeller i USDZ-format i nettleseren. Roter og zoom for å undersøke geometrien, materialene som støttes, og innebygde teksturer uten å laste opp filen.",
+      },
+      pl: {
+        name: "Przeglądarka plików USDZ",
+        description:
+          "Otwieraj modele 3D w formacie USDZ w przeglądarce. Obracaj je i powiększaj, aby sprawdzić geometrię, obsługiwane materiały i osadzone tekstury bez przesyłania pliku.",
+      },
+      pt: {
+        name: "Visualizador de USDZ",
+        description:
+          "Abra modelos 3D em formato USDZ no navegador. Gire o modelo e use o zoom para conferir a geometria, os materiais compatíveis e as texturas incorporadas sem enviar o arquivo.",
+      },
+      ru: {
+        name: "Просмотр USDZ",
+        description:
+          "Открывайте 3D-модели USDZ в браузере. Поворачивайте модель и меняйте масштаб, чтобы рассмотреть геометрию, поддерживаемые материалы и встроенные текстуры без отправки файла.",
+      },
+      sv: {
+        name: "USDZ-visare",
+        description:
+          "Öppna 3D-modeller i USDZ-format i webbläsaren. Rotera och zooma för att granska geometri, material som stöds och inbäddade texturer utan att ladda upp filen.",
+      },
+      th: {
+        name: "โปรแกรมดู USDZ",
+        description:
+          "เปิดโมเดล 3 มิติ USDZ ในเบราว์เซอร์ หมุนและซูมเพื่อตรวจสอบรูปทรง วัสดุที่รองรับ และเท็กซ์เจอร์ที่ฝังในไฟล์โดยไม่ต้องอัปโหลด",
+      },
+      tr: {
+        name: "USDZ Görüntüleyici",
+        description:
+          "USDZ 3B modellerini tarayıcınızda açın. Dosyayı yüklemeden modeli döndürün ve yakınlaştırarak geometrisini, desteklenen malzemelerini ve gömülü dokularını inceleyin.",
+      },
+      vi: {
+        name: "Trình xem USDZ",
+        description:
+          "Mở mô hình 3D USDZ trong trình duyệt. Xoay và thu phóng để kiểm tra hình học, vật liệu được hỗ trợ và họa tiết nhúng mà không cần tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "USDZ 查看器",
+        description:
+          "在浏览器中打开 USDZ 3D 模型。旋转和缩放模型，查看几何结构、支持的材质和嵌入的纹理，无需上传文件。",
+      },
+      "zh-TW": {
+        name: "USDZ 檢視器",
+        description:
+          "在瀏覽器中開啟 USDZ 3D 模型。旋轉及縮放模型，查看幾何結構、支援的材質和內嵌貼圖，無須上傳檔案。",
+      },
+    },
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["gltf-viewer"],
   },
   "user-agent-parser": {
     slug: "user-agent-parser",

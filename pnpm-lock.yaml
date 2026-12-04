@@ -275,6 +275,9 @@ catalogs:
     '@kenjiuno/msgreader':
       specifier: 1.29.0
       version: 1.29.0
+    '@kreijstal/webmscore-wasm':
+      specifier: 4.6.5-build.1
+      version: 4.6.5-build.1
     '@lhci/cli':
       specifier: ^0.16.1
       version: 0.16.1
@@ -314,6 +317,9 @@ catalogs:
     '@myriaddreamin/typst.ts':
       specifier: 0.7.0
       version: 0.7.0
+    '@niivue/niivue':
+      specifier: 0.69.0
+      version: 0.69.0
     '@noble/ed25519':
       specifier: ^3.2.0
       version: 3.2.0
@@ -761,6 +767,9 @@ catalogs:
     '@types/leaflet':
       specifier: ^1.9.22
       version: 1.9.22
+    '@types/lz4js':
+      specifier: 0.2.2
+      version: 0.2.2
     '@types/mime-db':
       specifier: ^1.43.6
       version: 1.43.6
@@ -860,6 +869,9 @@ catalogs:
     ajv-formats:
       specifier: ^3.0.1
       version: 3.0.1
+    apache-arrow:
+      specifier: 21.2.0
+      version: 21.2.0
     asn1js:
       specifier: 4.1.0
       version: 4.1.0
@@ -995,12 +1007,18 @@ catalogs:
     fit-file-parser:
       specifier: 6.2.10
       version: 6.2.10
+    flatbuffers:
+      specifier: 25.9.23
+      version: 25.9.23
     foliate-js:
       specifier: 1.0.1
       version: 1.0.1
     fsa-chunk-store:
       specifier: 1.3.0
       version: 1.3.0
+    fzstd:
+      specifier: 0.1.1
+      version: 0.1.1
     gcoord:
       specifier: 1.0.8
       version: 1.0.8
@@ -1031,6 +1049,9 @@ catalogs:
     gs1encoder:
       specifier: ^1.4.1
       version: 1.4.1
+    h5wasm:
+      specifier: 0.10.3
+      version: 0.10.3
     happy-dom:
       specifier: ^21.0.4
       version: 21.0.4
@@ -1148,6 +1169,9 @@ catalogs:
     lunar-typescript:
       specifier: 1.8.7
       version: 1.8.7
+    lz4js:
+      specifier: 0.2.0
+      version: 0.2.0
     manifold-3d:
       specifier: 3.5.5
       version: 3.5.5
@@ -1211,6 +1235,12 @@ catalogs:
     murmurhash3js-revisited:
       specifier: ^3.0.0
       version: 3.0.0
+    netcdfjs:
+      specifier: 4.0.0
+      version: 4.0.0
+    nifti-reader-js:
+      specifier: 0.8.1
+      version: 0.8.1
     occt-import-js:
       specifier: 0.0.23
       version: 0.0.23
@@ -1507,7 +1537,9 @@ patchedDependencies:
   '@extend-ai/react-pptx@0.6.0': d17f19e4e5a44fcf55c5938db46c36c97a92c20a367089e95a08fa6595a34cc8
   '@file-viewer/doc@3.3.4': 11f9feb663d021e371fd235095277e21e321dac4509c3b5a3b929d3feaf7b649
   '@file-viewer/renderer-chm@3.3.4': f3b152073e61239eac3ff1d13086cf8514bc9324f0a1a402af2e9c6cab39212c
+  '@kreijstal/webmscore-wasm@4.6.5-build.1': 0624399f397c77a42959cf389b78aa388d3e194f76e805094803dc5fe971257c
   '@matbee/libreoffice-converter@2.7.2': 952404a2b37db15a156290b4fe621c0fbc76f77277d91ab2d9f09a2145385dde
+  '@niivue/niivue@0.69.0': 792a5f7a8cdbbcf0507f921e1f21ba3d3f702a477f85054229781cd84b6e6a91
   '@rhwp/core@0.9.0': 38b71bed4e51265724c430febc998985144ef5ebd2979404eba8d1172d3be5f6
   '@silurus/ooxml@0.90.1': 400c1f4334834b8853bf7809a43a2542e9928923263fee700a90bb6a35a35226
   abcjs@6.7.3: b8770b78130deae366d775c3c9db023770a0a25ff30eda06b5a54256f1023683
@@ -1520,6 +1552,7 @@ patchedDependencies:
   foliate-js@1.0.1: d0bc6b9699dd4d50d9a64bc548f0687f1f0b92f3b2faa0141c75cb96ddb03236
   gdal3.js@2.8.1: 3f1c962b2c6d396b900fa52f4bfdb5e85088ebdf0eec614adb176dc346e5da62
   hyparquet@1.33.1: f8440c629287acafd8c426b011ccffd5bf88e0cb818750dcc80629f628594830
+  netcdfjs@4.0.0: 89f37df226967b8a75241310e9419b83559f20201ce9a1d0d8ecd392d6ddb514
   pst-extractor@1.12.0: ee34e8a5a1d302df017bcf193c98d8fc0315ecae3f0781bb5118ac2dcda4fe52
   rork-plist@0.7.0: 17092b8fe40b359a5cad6d863d254640c53b55418ef6d218b1685272ec20099c
   rtf-viewer@1.3.1: 734830adc8d033bcf48cd7b360822e1850f1818ebbd2c2582a7a52637a3d7f3d
@@ -2841,6 +2874,9 @@ importers:
       '@tool/argon2-hash-password-verifier':
         specifier: workspace:*
         version: link:../../tools/argon2-hash-password-verifier
+      '@tool/arrow-ipc-viewer':
+        specifier: workspace:*
+        version: link:../../tools/arrow-ipc-viewer
       '@tool/ascii-art-generator':
         specifier: workspace:*
         version: link:../../tools/ascii-art-generator
@@ -3012,6 +3048,9 @@ importers:
       '@tool/business-days-calculator':
         specifier: workspace:*
         version: link:../../tools/business-days-calculator
+      '@tool/bvh-viewer':
+        specifier: workspace:*
+        version: link:../../tools/bvh-viewer
       '@tool/cad-measurement':
         specifier: workspace:*
         version: link:../../tools/cad-measurement
@@ -3060,6 +3099,9 @@ importers:
       '@tool/certificate-public-key-parser':
         specifier: workspace:*
         version: link:../../tools/certificate-public-key-parser
+      '@tool/chd-to-bin-cue-converter':
+        specifier: workspace:*
+        version: link:../../tools/chd-to-bin-cue-converter
       '@tool/chemical-equation-balancer':
         specifier: workspace:*
         version: link:../../tools/chemical-equation-balancer
@@ -3255,6 +3297,9 @@ importers:
       '@tool/dcp-package-checker':
         specifier: workspace:*
         version: link:../../tools/dcp-package-checker
+      '@tool/dds-ktx2-viewer':
+        specifier: workspace:*
+        version: link:../../tools/dds-ktx2-viewer
       '@tool/dead-pixel-test':
         specifier: workspace:*
         version: link:../../tools/dead-pixel-test
@@ -3492,6 +3537,9 @@ importers:
       '@tool/fit-viewer':
         specifier: workspace:*
         version: link:../../tools/fit-viewer
+      '@tool/fits-viewer':
+        specifier: workspace:*
+        version: link:../../tools/fits-viewer
       '@tool/floor-plan-measurement':
         specifier: workspace:*
         version: link:../../tools/floor-plan-measurement
@@ -3504,6 +3552,9 @@ importers:
       '@tool/folder-compare':
         specifier: workspace:*
         version: link:../../tools/folder-compare
+      '@tool/font-file-viewer':
+        specifier: workspace:*
+        version: link:../../tools/font-file-viewer
       '@tool/font-glyph-checker':
         specifier: workspace:*
         version: link:../../tools/font-glyph-checker
@@ -3528,6 +3579,9 @@ importers:
       '@tool/gamepad-tester':
         specifier: workspace:*
         version: link:../../tools/gamepad-tester
+      '@tool/gcode-comparison':
+        specifier: workspace:*
+        version: link:../../tools/gcode-comparison
       '@tool/gcode-viewer':
         specifier: workspace:*
         version: link:../../tools/gcode-viewer
@@ -3657,6 +3711,9 @@ importers:
       '@tool/har-sanitizer':
         specifier: workspace:*
         version: link:../../tools/har-sanitizer
+      '@tool/hdf5-viewer':
+        specifier: workspace:*
+        version: link:../../tools/hdf5-viewer
       '@tool/hex-editor':
         specifier: workspace:*
         version: link:../../tools/hex-editor
@@ -4176,6 +4233,9 @@ importers:
       '@tool/mobi-to-pdf-converter':
         specifier: workspace:*
         version: link:../../tools/mobi-to-pdf-converter
+      '@tool/modbus-rtu-decoder':
+        specifier: workspace:*
+        version: link:../../tools/modbus-rtu-decoder
       '@tool/molar-mass-calculator':
         specifier: workspace:*
         version: link:../../tools/molar-mass-calculator
@@ -4215,6 +4275,9 @@ importers:
       '@tool/murmurhash3-x86-32-hash-text-or-file':
         specifier: workspace:*
         version: link:../../tools/murmurhash3-x86-32-hash-text-or-file
+      '@tool/musescore-viewer':
+        specifier: workspace:*
+        version: link:../../tools/musescore-viewer
       '@tool/musicxml-to-image-converter':
         specifier: workspace:*
         version: link:../../tools/musicxml-to-image-converter
@@ -4236,6 +4299,9 @@ importers:
       '@tool/nanoid-generator':
         specifier: workspace:*
         version: link:../../tools/nanoid-generator
+      '@tool/netcdf-classic-viewer':
+        specifier: workspace:*
+        version: link:../../tools/netcdf-classic-viewer
       '@tool/nfo-viewer':
         specifier: workspace:*
         version: link:../../tools/nfo-viewer
@@ -4245,6 +4311,9 @@ importers:
       '@tool/nft-metadata-viewer':
         specifier: workspace:*
         version: link:../../tools/nft-metadata-viewer
+      '@tool/nifti-viewer':
+        specifier: workspace:*
+        version: link:../../tools/nifti-viewer
       '@tool/nmea-to-gpx-converter':
         specifier: workspace:*
         version: link:../../tools/nmea-to-gpx-converter
@@ -4266,6 +4335,9 @@ importers:
       '@tool/obj-viewer':
         specifier: workspace:*
         version: link:../../tools/obj-viewer
+      '@tool/odp-viewer':
+        specifier: workspace:*
+        version: link:../../tools/odp-viewer
       '@tool/ods-to-xlsx-converter':
         specifier: workspace:*
         version: link:../../tools/ods-to-xlsx-converter
@@ -4344,6 +4416,9 @@ importers:
       '@tool/pdf-bookmark-editor':
         specifier: workspace:*
         version: link:../../tools/pdf-bookmark-editor
+      '@tool/pdf-compatible-ai-viewer':
+        specifier: workspace:*
+        version: link:../../tools/pdf-compatible-ai-viewer
       '@tool/pdf-compressor':
         specifier: workspace:*
         version: link:../../tools/pdf-compressor
@@ -4989,6 +5064,9 @@ importers:
       '@tool/usb-device-inspector':
         specifier: workspace:*
         version: link:../../tools/usb-device-inspector
+      '@tool/usdz-viewer':
+        specifier: workspace:*
+        version: link:../../tools/usdz-viewer
       '@tool/user-agent-parser':
         specifier: workspace:*
         version: link:../../tools/user-agent-parser
@@ -6320,6 +6398,43 @@ importers:
       '@testing-library/react':
         specifier: 'catalog:'
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+
+  tools/arrow-ipc-viewer:
+    dependencies:
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      apache-arrow:
+        specifier: 'catalog:'
+        version: 21.2.0
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      flatbuffers:
+        specifier: 'catalog:'
+        version: 25.9.23
+      fzstd:
+        specifier: 'catalog:'
+        version: 0.1.1
+      lz4js:
+        specifier: 'catalog:'
+        version: 0.2.0
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
+      '@types/lz4js':
+        specifier: 'catalog:'
+        version: 0.2.2
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -7899,6 +8014,37 @@ importers:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
 
+  tools/bvh-viewer:
+    dependencies:
+      '@workspace/model-mesh':
+        specifier: workspace:*
+        version: link:../../packages/lib/model-mesh
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
+      three:
+        specifier: 'catalog:'
+        version: 0.187.0
+    devDependencies:
+      '@types/three':
+        specifier: 'catalog:'
+        version: 0.187.0
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+
   tools/cad-measurement:
     dependencies:
       '@workspace/dwg-conversion':
@@ -8290,6 +8436,31 @@ importers:
       reflect-metadata:
         specifier: 'catalog:'
         version: 0.2.2
+    devDependencies:
+      '@testing-library/react':
+        specifier: 'catalog:'
+        version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+
+  tools/chd-to-bin-cue-converter:
+    dependencies:
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
     devDependencies:
       '@testing-library/react':
         specifier: 'catalog:'
@@ -10182,6 +10353,34 @@ importers:
       '@testing-library/react':
         specifier: 'catalog:'
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+
+  tools/dds-ktx2-viewer:
+    dependencies:
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
+      three:
+        specifier: 'catalog:'
+        version: 0.187.0
+    devDependencies:
+      '@types/three':
+        specifier: 'catalog:'
+        version: 0.187.0
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -12325,6 +12524,28 @@ importers:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
 
+  tools/fits-viewer:
+    dependencies:
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+
   tools/floor-plan-measurement:
     dependencies:
       '@workspace/pdf-reader':
@@ -12427,6 +12648,31 @@ importers:
       '@testing-library/react':
         specifier: 'catalog:'
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+
+  tools/font-file-viewer:
+    dependencies:
+      '@workspace/font-data':
+        specifier: workspace:*
+        version: link:../../packages/lib/font-data
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -12628,6 +12874,31 @@ importers:
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
 
   tools/gamepad-tester:
+    dependencies:
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
+      '@testing-library/react':
+        specifier: 'catalog:'
+        version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+
+  tools/gcode-comparison:
     dependencies:
       '@workspace/tool-sdk':
         specifier: workspace:*
@@ -13880,6 +14151,31 @@ importers:
       '@testing-library/react':
         specifier: 'catalog:'
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+
+  tools/hdf5-viewer:
+    dependencies:
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      h5wasm:
+        specifier: 'catalog:'
+        version: 0.10.3
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -17941,7 +18237,7 @@ importers:
     dependencies:
       '@loaders.gl/tiles':
         specifier: 'catalog:'
-        version: 5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(pako@2.2.0)
+        version: 5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(lz4js@0.2.0)(pako@2.2.0)
       '@workspace/geospatial':
         specifier: workspace:*
         version: link:../../packages/lib/geospatial
@@ -18900,6 +19196,31 @@ importers:
         specifier: 'catalog:'
         version: 19.3.1(react@19.3.1)
 
+  tools/modbus-rtu-decoder:
+    dependencies:
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
+      '@testing-library/react':
+        specifier: 'catalog:'
+        version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+
   tools/molar-mass-calculator:
     dependencies:
       '@workspace/chemical-formula':
@@ -19261,6 +19582,36 @@ importers:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
 
+  tools/musescore-viewer:
+    dependencies:
+      '@kreijstal/webmscore-wasm':
+        specifier: 'catalog:'
+        version: 4.6.5-build.1(patch_hash=0624399f397c77a42959cf389b78aa388d3e194f76e805094803dc5fe971257c)
+      '@workspace/libreoffice':
+        specifier: workspace:*
+        version: link:../../packages/lib/libreoffice
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      entities:
+        specifier: 'catalog:'
+        version: 9.0.0
+      fflate:
+        specifier: 'catalog:'
+        version: 0.8.3
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
+
   tools/musicxml-to-image-converter:
     dependencies:
       '@workspace/localized-number':
@@ -19469,6 +19820,31 @@ importers:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
 
+  tools/netcdf-classic-viewer:
+    dependencies:
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      netcdfjs:
+        specifier: 'catalog:'
+        version: 4.0.0(patch_hash=89f37df226967b8a75241310e9419b83559f20201ce9a1d0d8ecd392d6ddb514)
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+
   tools/nfo-viewer:
     dependencies:
       '@workspace/tool-sdk':
@@ -19533,6 +19909,34 @@ importers:
       astro:
         specifier: 'catalog:'
         version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+
+  tools/nifti-viewer:
+    dependencies:
+      '@niivue/niivue':
+        specifier: 'catalog:'
+        version: 0.69.0(patch_hash=792a5f7a8cdbbcf0507f921e1f21ba3d3f702a477f85054229781cd84b6e6a91)
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      nifti-reader-js:
+        specifier: 'catalog:'
+        version: 0.8.1
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -19713,6 +20117,30 @@ importers:
 
   tools/obj-viewer:
     dependencies:
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
+
+  tools/odp-viewer:
+    dependencies:
+      '@workspace/libreoffice':
+        specifier: workspace:*
+        version: link:../../packages/lib/libreoffice
+      '@workspace/pdf-reader':
+        specifier: workspace:*
+        version: link:../../packages/lib/pdf-reader
       '@workspace/tool-sdk':
         specifier: workspace:*
         version: link:../../packages/tool-sdk
@@ -20515,6 +20943,31 @@ importers:
       '@testing-library/react':
         specifier: 'catalog:'
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+
+  tools/pdf-compatible-ai-viewer:
+    dependencies:
+      '@workspace/pdf-reader':
+        specifier: workspace:*
+        version: link:../../packages/lib/pdf-reader
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -26626,6 +27079,24 @@ importers:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
 
+  tools/usdz-viewer:
+    dependencies:
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
+
   tools/user-agent-parser:
     dependencies:
       '@workspace/tool-sdk':
@@ -30237,6 +30708,9 @@ packages:
     resolution: {integrity: sha512-03kBR44FIO965Z2s/KpY7y6daBu+GOpK10/AmVEZ4e/iZqSdOfSTI8cfk+DJnO/iTVncUF2Y8j2l1pwJ7ZvEFA==}
     engines: {node: '>= 10'}
 
+  '@kreijstal/webmscore-wasm@4.6.5-build.1':
+    resolution: {integrity: sha512-FKTAQeL8K7XRkg6Tk2h/k+oVK4rJ5LLyE/Jr1zxg2q8ttPQZJWNx4HO3EvpW53zoTnl5J10O8RjNePytt+RQyw==}
+
   '@leichtgewicht/ip-codec@2.0.5':
     resolution: {integrity: sha512-Vo+PSpZG2/fmgmiNzYK9qWRh8h/CHrwD0mo1h1DzL4yzHNSfWYujGTYsWGreD000gcgmZ7K4Ys6Tx9TxtsKdDw==}
 
@@ -30353,6 +30827,14 @@ packages:
     resolution: {integrity: sha512-KJyw2nYwEZ78B14PSodBCjRlSUiT1MW8dfKaFu/qe8ccHvgCWg88/jfUgxHdcE3YHskhxnfdqqGCRMJnxFJfRw==}
     peerDependencies:
       '@loaders.gl/core': ~5.0.0-alpha.0
+
+  '@lukeed/csprng@1.1.0':
+    resolution: {integrity: sha512-Z7C/xXCiGWsg0KuKsHTKJxbWhpI3Vs5GwLfOean7MGyVFGqdRgBbAjOCh6u4bbjPc/8MJ2pZmK/0DLdCbivLDA==}
+    engines: {node: '>=8'}
+
+  '@lukeed/uuid@2.0.1':
+    resolution: {integrity: sha512-qC72D4+CDdjGqJvkFMMEAtancHUQ7/d/tAiHf64z8MopFDmcrtbcJuerDtFceuAfQJ2pDSfCKCtbqoGBNnwg0w==}
+    engines: {node: '>=8'}
 
   '@mapbox/jsonlint-lines-primitives@2.0.3':
     resolution: {integrity: sha512-0SElaV0uMxEnxzBhhX9WTuPyUeMsAN/SS0i16tjuba4/mio63MG9khjC1a0JAiPGXAwvwm4UfHJURCN7nyudQg==}
@@ -30615,6 +31097,9 @@ packages:
   '@ngageoint/geopackage@4.2.10':
     resolution: {integrity: sha512-+QV4/N0JDW0iXJAtdvYnvzYt5GXZWh/RqELjIg61FSXIxKE/fy+j+EIxlThF29KueP3mL9hEN3ijqDwAEIl6DQ==}
     hasBin: true
+
+  '@niivue/niivue@0.69.0':
+    resolution: {integrity: sha512-YMjQvJgD1W2b7DuoxkwlC4VxbrgIePRJ5qyQzXKxi2v2MBVg285P/CIQyg46oDDGDIcaNlbd+MhtO/edMbXJkA==}
 
   '@noble/ciphers@2.4.0':
     resolution: {integrity: sha512-AnjFn0Jv92laAkvMrghlFZq4qQCIN/4DxFV/eooqtC2YTjB7kBeLMS2T9KJX4Dn+ZVXLOwK0lSgqDtx9gvxtiw==}
@@ -33157,6 +33642,9 @@ packages:
   '@types/leaflet@1.9.22':
     resolution: {integrity: sha512-h3lhECYEKDasG7LFHu+GiHqAvsgLuQvlJvVZzJDGONo3sEL+wUOqSFLnwkZlK0qVxnxbuGFW8iBlJNYs5wgndA==}
 
+  '@types/lz4js@0.2.2':
+    resolution: {integrity: sha512-pqXfoJ2AwllcLTf1Nia0+HT1KHj8z4wWo3bBP6vn7Aen5ySywBqrh/u1TyBwWxuKDS+mPzVHkPbHivqZEfk6pA==}
+
   '@types/magnet-uri@7.0.0':
     resolution: {integrity: sha512-OMx8jat97jU6kCbBZt66d0IQ+AjGBv1nGS+u6MSS+yikaum9KrAalVtqFQAM4VYiprtkGa/cGZ6TLFGGa+Sypg==}
 
@@ -33421,6 +33909,9 @@ packages:
     resolution: {integrity: sha512-5AXjrcMClTryPe9LgZrygpB1lj7s0S9E0+W+AHaVKAVyHanafK86iPSvG5xHVSp/jC+VH1UXu0TAEmY279xH7A==}
     engines: {node: '>=14.6'}
 
+  '@zarrita/storage@0.1.4':
+    resolution: {integrity: sha512-qURfJAQcQGRfDQ4J9HaCjGaj3jlJKc66bnRk6G/IeLUsM7WKyG7Bzsuf1EZurSXyc0I4LVcu6HaeQQ4d3kZ16g==}
+
   '@zarrita/storage@0.2.1':
     resolution: {integrity: sha512-IdRYg9hFUXEvZ2KFtJktOMRtzCWIT7In0UU+LFSZejoeUBH/b89Ok9FodLM7Qx9cQGt1ASD9AK9LFogaNzLGhQ==}
 
@@ -33610,6 +34101,9 @@ packages:
   aria-query@5.3.2:
     resolution: {integrity: sha512-COROpnaoap1E2F000S62r6A60uHZnmlvomhfyT2DlTcrY1OrBKn2UhH7qn5wTC9zMvD0AY7csdPSNwKP+7WiQw==}
     engines: {node: '>= 0.4'}
+
+  array-equal@1.0.2:
+    resolution: {integrity: sha512-gUHx76KtnhEgB3HOuFYiCm3FIdEs6ocM2asHvNTkfu/Y09qQVrrVVaOKENmS2KkSaGoxgXNqC+ZVtR/n0MOkSA==}
 
   array-flatten@1.1.1:
     resolution: {integrity: sha512-PCVAQswWemu6UdxsDFFX/+gVeYqKAod3D3UVm91jHwynguOwAvYPhx8nNlM++NqRcK6CxxpUafjmhIdKiHibqg==}
@@ -35404,6 +35898,9 @@ packages:
   h3@1.15.11:
     resolution: {integrity: sha512-L3THSe2MPeBwgIZVSH5zLdBBU90TOxarvhK9d04IDY2AmVS8j2Jz2LIWtwsGOU3lu2I5jCN7FNvVfY2+XyF+mg==}
 
+  h5wasm@0.10.3:
+    resolution: {integrity: sha512-W4Jy5ExtX/VNbyD8GdOBckDuj6AL16TemppVNxZsV3rJZEWCv2sxlCzOttZLer3zkMttbDYsWHl0qt1z3Bln+Q==}
+
   hachure-fill@0.5.2:
     resolution: {integrity: sha512-3GKBOn+m2LX9iq+JC1064cSFprJY4jL1jCXTcpnfER5HYE2l/4EfWSGzkPa/ZDBmYI0ZOEj5VHV/eKnPGkHuOg==}
 
@@ -35653,6 +36150,9 @@ packages:
 
   iobuffer@5.4.0:
     resolution: {integrity: sha512-DRebOWuqDvxunfkNJAlc3IzWIPD5xVxwUNbHr7xKB8E6aLJxIPfNX3CoMJghcFjpv6RWQsrcJbghtEwSPoJqMA==}
+
+  iobuffer@6.0.1:
+    resolution: {integrity: sha512-SZWYkWNfjIXIBYSDpXDYIgshqtbOPsi4lviawAEceR1Kqk+sHDlcQjWrzNQsii80AyBY0q5c8HCTNjqo74ul+Q==}
 
   iota-array@1.0.0:
     resolution: {integrity: sha512-pZ2xT+LOHckCatGQ3DcG/a+QuEqvoxqkiL7tvE8nn3uuu+f6i1TtpB5/FtWFbxUuVr5PZCx8KskuGatbJDXOWA==}
@@ -36321,6 +36821,9 @@ packages:
     resolution: {integrity: sha512-h5bgJWpxJNswbU7qCrV0tIKQCaS3blPDrqKWx+QxzuzL1zGUzij9XCWLrSLsJPu5t+eWA/ycetzYAO5IOMcWAQ==}
     hasBin: true
 
+  lz4js@0.2.0:
+    resolution: {integrity: sha512-gY2Ia9Lm7Ep8qMiuGRhvUq0Q7qUereeldZPP1PMEJxPtEWHJLqw9pgX68oHajBH0nzJK4MaZEA/YNV3jT8u8Bg==}
+
   magic-bytes.js@1.13.1:
     resolution: {integrity: sha512-x5sn4UX2k5gCWlcfmoFwG4TPie8+dctESyqOBdhB5p6MsgWXdBKGmt9nXPObj/JI50TTL928lc5Yt1WntMn1bw==}
 
@@ -36731,12 +37234,18 @@ packages:
     resolution: {integrity: sha512-DLMUFnyCrRAncRJhDC2yNbSTcpEukp+nczID/na3XdIHQFokPveK69xel642cQHgUGszctsOSeCePqPpY25W6Q==}
     engines: {node: '>= 10'}
 
+  netcdfjs@4.0.0:
+    resolution: {integrity: sha512-98DBig9KmiCZC6kU0Y8OXR5Gj39KenMgp6sblpSdg+5oVscTjhm5r5oLiznlqBZyhRGQqlAMEyWjQnMh4/iPOA==}
+
   netmask@2.1.1:
     resolution: {integrity: sha512-eonl3sLUha+S1GzTPxychyhnUzKyeQkZ7jLjKrBagJgPla13F+uQ71HgpFefyHgqrjEbCPkDArxYsjY8/+gLKA==}
     engines: {node: '>= 0.4.0'}
 
   next-tick@1.1.0:
     resolution: {integrity: sha512-CXdUiJembsNjuToQvxayPZF9Vqht7hewsvy2sOWafLvi2awflj9mOC6bHIg50orX8IJvWKY9wYQ/zB2kogPslQ==}
+
+  nifti-reader-js@0.8.1:
+    resolution: {integrity: sha512-inWrhWVqjn39gtTbK3DadYrevsmOzGK2a2LsgnwkNtvVlPrXbazOS2I2lzhmQa7KEwiegX4htGbi1moB0k/msA==}
 
   nlcst-to-string@4.0.0:
     resolution: {integrity: sha512-YKLBCcUYKAg0FNlOBT6aI91qFmSiFKiluk655WzPF+DDMA02qIyy8uiRqI8QXtcFpEvll12LpL5MXqEmAZ+dcA==}
@@ -38608,6 +39117,10 @@ packages:
       uploadthing:
         optional: true
 
+  unzipit@1.4.3:
+    resolution: {integrity: sha512-gsq2PdJIWWGhx5kcdWStvNWit9FVdTewm4SEG7gFskWs+XCVaULt9+BwuoBtJiRE8eo3L1IPAOrbByNLtLtIlg==}
+    engines: {node: '>=12'}
+
   unzipit@2.1.1:
     resolution: {integrity: sha512-GNIM737c1VV8Z5VD2gSs3SERnqe7KS+dHAmqN9GzdXHB3k4NfXcgNv0+z0br7gJZdhJvv8+MCxBwLvRy7fOhyg==}
     engines: {node: '>=18'}
@@ -38679,6 +39192,9 @@ packages:
   uuid@14.0.3:
     resolution: {integrity: sha512-Sc5u1VVln93y1Xnz4R+CunOZc7R9LUcTmhj7Rc7Eg3HVcf7rVn2FOoa812fe0W8p3jD7xeoGSYbfqCGGH2B6xw==}
     hasBin: true
+
+  uzip-module@1.0.3:
+    resolution: {integrity: sha512-AMqwWZaknLM77G+VPYNZLEruMGWGzyigPK3/Whg99B3S6vGHuqsyl5ZrOv1UUF3paGK1U6PM0cnayioaryg/fA==}
 
   validate-npm-package-name@7.0.2:
     resolution: {integrity: sha512-hVDIBwsRruT73PbK7uP5ebUt+ezEtCmzZz3F59BSr2F6OVFnJ/6h8liuvdLrQ88Xmnk6/+xGGuq+pG9WwTuy3A==}
@@ -39201,6 +39717,9 @@ packages:
 
   youch@4.1.0-beta.10:
     resolution: {integrity: sha512-rLfVLB4FgQneDr0dv1oddCVZmKjcJ6yX6mS4pU82Mq/Dt9a3cLZQ62pDBL4AUO+uVrCvtWz3ZFUL2HFAFJ/BXQ==}
+
+  zarrita@0.5.4:
+    resolution: {integrity: sha512-i88iN2+HqIQ+uiCEWLfhjbYNXAJD7IrM4h3lFwFclfqEOOhxp10amRWtqmgN5jbuy3+h0LwdyLVVzk4y9rTLgg==}
 
   zarrita@0.7.7:
     resolution: {integrity: sha512-OxqPFBEHbqtupl3Y9ZX37nXrAbk0UljXdr6ykHiFaz/1vXnb9/EYHXCWjPQ3syc4Ssdu//s8INVgeJHThMF8dA==}
@@ -40878,6 +41397,8 @@ snapshots:
       '@kenjiuno/decompressrtf': 0.1.4
       iconv-lite: 0.6.3
 
+  '@kreijstal/webmscore-wasm@4.6.5-build.1(patch_hash=0624399f397c77a42959cf389b78aa388d3e194f76e805094803dc5fe971257c)': {}
+
   '@leichtgewicht/ip-codec@2.0.5': {}
 
   '@lhci/cli@0.16.1(@types/node@26.6.6)(ajv@8.20.0)(supports-color@10.2.2)':
@@ -40949,9 +41470,9 @@ snapshots:
       fflate: 0.8.3
       libxml2-wasm: 0.6.0
 
-  '@loaders.gl/archives@5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(pako@2.2.0)':
+  '@loaders.gl/archives@5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(lz4js@0.2.0)(pako@2.2.0)':
     dependencies:
-      '@loaders.gl/compression': 5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(pako@2.2.0)
+      '@loaders.gl/compression': 5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(lz4js@0.2.0)(pako@2.2.0)
       '@loaders.gl/core': 5.0.3(sharp@0.35.5(@types/node@26.6.6))
       '@loaders.gl/crypto': 5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))
     transitivePeerDependencies:
@@ -40963,7 +41484,7 @@ snapshots:
       - snappyjs
       - zstd-codec
 
-  '@loaders.gl/compression@5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(pako@2.2.0)':
+  '@loaders.gl/compression@5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(lz4js@0.2.0)(pako@2.2.0)':
     dependencies:
       '@loaders.gl/core': 5.0.3(sharp@0.35.5(@types/node@26.6.6))
       compress-utils: 0.12.4
@@ -40971,6 +41492,7 @@ snapshots:
       brotli: 1.3.3
       fzstd: 0.1.1
       hysnappy: 1.1.1
+      lz4js: 0.2.0
       pako: 2.2.0
 
   '@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6))':
@@ -41023,9 +41545,9 @@ snapshots:
     transitivePeerDependencies:
       - texture-compressor
 
-  '@loaders.gl/tables@5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(pako@2.2.0)':
+  '@loaders.gl/tables@5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(lz4js@0.2.0)(pako@2.2.0)':
     dependencies:
-      '@loaders.gl/compression': 5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(pako@2.2.0)
+      '@loaders.gl/compression': 5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(lz4js@0.2.0)(pako@2.2.0)
       '@loaders.gl/core': 5.0.3(sharp@0.35.5(@types/node@26.6.6))
       '@loaders.gl/documents': 5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))
       '@math.gl/core': 5.0.5(apache-arrow@21.2.0)
@@ -41041,10 +41563,10 @@ snapshots:
       - snappyjs
       - zstd-codec
 
-  '@loaders.gl/tiles-3d@5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(apache-arrow@21.2.0)(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(pako@2.2.0)':
+  '@loaders.gl/tiles-3d@5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(apache-arrow@21.2.0)(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(lz4js@0.2.0)(pako@2.2.0)':
     dependencies:
-      '@loaders.gl/archives': 5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(pako@2.2.0)
-      '@loaders.gl/compression': 5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(pako@2.2.0)
+      '@loaders.gl/archives': 5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(lz4js@0.2.0)(pako@2.2.0)
+      '@loaders.gl/compression': 5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(lz4js@0.2.0)(pako@2.2.0)
       '@loaders.gl/core': 5.0.3(sharp@0.35.5(@types/node@26.6.6))
       '@loaders.gl/images': 5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(apache-arrow@21.2.0)
       '@loaders.gl/pointclouds': 5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))
@@ -41067,13 +41589,13 @@ snapshots:
       - texture-compressor
       - zstd-codec
 
-  '@loaders.gl/tiles@5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(pako@2.2.0)':
+  '@loaders.gl/tiles@5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(lz4js@0.2.0)(pako@2.2.0)':
     dependencies:
-      '@loaders.gl/compression': 5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(pako@2.2.0)
+      '@loaders.gl/compression': 5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(lz4js@0.2.0)(pako@2.2.0)
       '@loaders.gl/core': 5.0.3(sharp@0.35.5(@types/node@26.6.6))
       '@loaders.gl/images': 5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(apache-arrow@21.2.0)
-      '@loaders.gl/tables': 5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(pako@2.2.0)
-      '@loaders.gl/tiles-3d': 5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(apache-arrow@21.2.0)(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(pako@2.2.0)
+      '@loaders.gl/tables': 5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(lz4js@0.2.0)(pako@2.2.0)
+      '@loaders.gl/tiles-3d': 5.0.3(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))(apache-arrow@21.2.0)(brotli@1.3.3)(fzstd@0.1.1)(hysnappy@1.1.1)(lz4js@0.2.0)(pako@2.2.0)
       '@maplibre/mlt': 1.4.0
       '@math.gl/core': 5.0.5(apache-arrow@21.2.0)
       '@math.gl/geometry': 5.0.5(apache-arrow@21.2.0)
@@ -41092,6 +41614,12 @@ snapshots:
       - snappyjs
       - texture-compressor
       - zstd-codec
+
+  '@lukeed/csprng@1.1.0': {}
+
+  '@lukeed/uuid@2.0.1':
+    dependencies:
+      '@lukeed/csprng': 1.1.0
 
   '@mapbox/jsonlint-lines-primitives@2.0.3': {}
 
@@ -41371,6 +41899,18 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
       - geotiff
+
+  '@niivue/niivue@0.69.0(patch_hash=792a5f7a8cdbbcf0507f921e1f21ba3d3f702a477f85054229781cd84b6e6a91)':
+    dependencies:
+      '@lukeed/uuid': 2.0.1
+      '@ungap/structured-clone': 1.4.0
+      array-equal: 1.0.2
+      fflate: 0.8.3
+      gl-matrix: 3.4.4
+      nifti-reader-js: 0.8.1
+      zarrita: 0.5.4
+    optionalDependencies:
+      '@rollup/rollup-linux-x64-gnu': 4.69.0
 
   '@noble/ciphers@2.4.0': {}
 
@@ -43606,6 +44146,8 @@ snapshots:
     dependencies:
       '@types/geojson': 7946.0.16
 
+  '@types/lz4js@0.2.2': {}
+
   '@types/magnet-uri@7.0.0': {}
 
   '@types/mdast@4.0.4':
@@ -43895,6 +44437,11 @@ snapshots:
 
   '@xmldom/xmldom@0.9.12': {}
 
+  '@zarrita/storage@0.1.4':
+    dependencies:
+      reference-spec-reader: 0.2.0
+      unzipit: 1.4.3
+
   '@zarrita/storage@0.2.1':
     dependencies:
       reference-spec-reader: 0.2.0
@@ -44057,6 +44604,8 @@ snapshots:
   aria-query@5.3.1: {}
 
   aria-query@5.3.2: {}
+
+  array-equal@1.0.2: {}
 
   array-flatten@1.1.1: {}
 
@@ -46154,6 +46703,8 @@ snapshots:
       ufo: 1.6.4
       uncrypto: 0.1.3
 
+  h5wasm@0.10.3: {}
+
   hachure-fill@0.5.2: {}
 
   hamt-sharding@3.0.8:
@@ -46417,6 +46968,8 @@ snapshots:
       tslib: 2.9.1
 
   iobuffer@5.4.0: {}
+
+  iobuffer@6.0.1: {}
 
   iota-array@1.0.0: {}
 
@@ -47044,6 +47597,8 @@ snapshots:
 
   lz-string@1.5.0: {}
 
+  lz4js@0.2.0: {}
+
   magic-bytes.js@1.13.1: {}
 
   magic-string@0.30.21:
@@ -47584,9 +48139,17 @@ snapshots:
 
   neotraverse@1.0.2: {}
 
+  netcdfjs@4.0.0(patch_hash=89f37df226967b8a75241310e9419b83559f20201ce9a1d0d8ecd392d6ddb514):
+    dependencies:
+      iobuffer: 6.0.1
+
   netmask@2.1.1: {}
 
   next-tick@1.1.0: {}
+
+  nifti-reader-js@0.8.1:
+    dependencies:
+      fflate: 0.8.3
 
   nlcst-to-string@4.0.0:
     dependencies:
@@ -47649,7 +48212,6 @@ snapshots:
   numcodecs@0.3.2:
     dependencies:
       fflate: 0.8.3
-    optional: true
 
   object-inspect@1.13.4: {}
 
@@ -48582,8 +49144,7 @@ snapshots:
     transitivePeerDependencies:
       - react-native-b4a
 
-  reference-spec-reader@0.2.0:
-    optional: true
+  reference-spec-reader@0.2.0: {}
 
   reflect-metadata@0.2.2: {}
 
@@ -49722,6 +50283,10 @@ snapshots:
     optionalDependencies:
       idb-keyval: 6.3.0
 
+  unzipit@1.4.3:
+    dependencies:
+      uzip-module: 1.0.3
+
   unzipit@2.1.1:
     optional: true
 
@@ -49791,6 +50356,8 @@ snapshots:
   uuid-random@1.3.2: {}
 
   uuid@14.0.3: {}
+
+  uzip-module@1.0.3: {}
 
   validate-npm-package-name@7.0.2: {}
 
@@ -50308,6 +50875,11 @@ snapshots:
       '@speed-highlight/core': 1.2.24
       cookie: 1.1.1
       youch-core: 0.3.3
+
+  zarrita@0.5.4:
+    dependencies:
+      '@zarrita/storage': 0.1.4
+      numcodecs: 0.3.2
 
   zarrita@0.7.7:
     dependencies:

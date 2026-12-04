@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de CHD a BIN/CUE",
+  "description": "Convierte una imagen de CD en formato CHD en un par de archivos BIN y CUE desde el navegador. Conserva las pistas de datos y audio, su orden y la duración de las pausas previas. La imagen se procesa en tu dispositivo."
+}

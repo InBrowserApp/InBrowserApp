@@ -1,0 +1,4 @@
+{
+  "name": "מציג Arrow ו-Feather",
+  "description": "פתיחת קובצי Apache Arrow IPC ו-Feather v2 בדפדפן. אפשר לעיין בשורות, לבדוק סוגי עמודות וסכימות מקוננות ולקרוא נתונים דחוסים באמצעות LZ4 ו-Zstandard."
+}

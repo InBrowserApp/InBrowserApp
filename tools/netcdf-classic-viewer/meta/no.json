@@ -1,0 +1,4 @@
+{
+  "name": "NetCDF Classic-visning",
+  "description": "Åpne NetCDF Classic-filer (.nc) i nettleseren. Undersøk CDF-1- og CDF-2-variabler, dimensjoner og attributter, og forhåndsvis de første lagrede verdiene."
+}

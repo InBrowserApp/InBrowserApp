@@ -1,0 +1,4 @@
+{
+  "name": "Przeglądarka HDF5",
+  "description": "Otwieraj pliki .h5 i .hdf5 w przeglądarce. Przeglądaj grupy i zbiory danych, odczytuj atrybuty i wyświetlaj fragmenty tablic wielowymiarowych na swoim urządzeniu."
+}

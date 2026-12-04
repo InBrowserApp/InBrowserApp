@@ -1,0 +1,4 @@
+{
+  "name": "HDF5-Betrachter",
+  "description": "Öffnen Sie .h5- und .hdf5-Dateien im Browser. Erkunden Sie Gruppen und Datensätze, lesen Sie Attribute und betrachten Sie Ausschnitte mehrdimensionaler Arrays lokal."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Arrow & Feather ビューアー",
+  "description": "ブラウザーで Apache Arrow IPC および Feather v2 ファイルを開きます。行の閲覧、列の型や入れ子のスキーマの確認、LZ4 と Zstandard で圧縮されたデータの読み取りができます。"
+}

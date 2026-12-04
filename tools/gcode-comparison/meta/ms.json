@@ -1,0 +1,4 @@
+{
+  "name": "Bandingkan Tetapan Slicer daripada G-code",
+  "description": "Bandingkan dua fail G-code cetakan 3D secara bersebelahan. Lihat perbezaan anggaran masa cetakan, penggunaan filamen, suhu, kelajuan cetakan dan ketinggian lapisan daripada Cura, PrusaSlicer, OrcaSlicer dan Bambu Studio."
+}

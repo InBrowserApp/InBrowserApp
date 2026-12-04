@@ -1,0 +1,14 @@
+{
+  "chooseFile": "CHD ファイルを選択",
+  "changeFile": "別の CHD を選択",
+  "dropHint": "または CD イメージをここにドロップ",
+  "convert": "BIN/CUE に変換",
+  "working": "CD イメージを変換中…",
+  "cancel": "キャンセル",
+  "ready": "ダウンロードの準備ができました",
+  "keepTogether": "両方のファイルを同じフォルダーに保存し、CUE ファイルを開いてください。",
+  "download": "ダウンロード",
+  "wrongExtension": "拡張子が .chd のファイルを選択してください。",
+  "conversionError": "この CHD を変換できませんでした。完全な CD イメージか確認し、もう一度お試しください。",
+  "engineLicenses": "変換エンジンのライセンス"
+}
