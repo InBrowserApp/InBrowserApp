@@ -4,6 +4,8 @@ Bir veya daha fazla ses dosyası seçin ya da buraya bırakın. İlk dosyayı di
 
 Dinlerken sıraya yeni dosyalar eklemek için **Dosya ekle** düğmesini kullanın. Tek tek dosyaları kaldırabilir veya baştan başlamak için **Sırayı temizle** düğmesine basabilirsiniz.
 
+Çalma sırasındaki parça ve sanatçı adları, MP3, FLAC ve M4A gibi dosyalardaki etiketlerden alınır. Çalar, seçili parçanın dosyasında kayıtlı kapak görselini de gösterebilir. Parça adı okunamazsa dosya adı gösterilir.
+
 ## Hangi ses biçimlerini çalabilirim?
 
 Yaygın biçimler arasında MP3, WAV, FLAC, AAC, M4A, Ogg Vorbis ve Opus bulunur. Çalar ayrıca AIFF, WMA, Monkey’s Audio (APE) ve WavPack (WV) dosyalarını da açar. Bir ses kaydını kontrol etmek, kayıpsız bir albüm dinlemek veya eski bir ses dosyasını açmak için kullanabilirsiniz.

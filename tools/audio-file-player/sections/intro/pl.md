@@ -4,6 +4,8 @@ Wybierz lub upuść jeden albo kilka plików audio. Naciśnij przycisk odtwarzan
 
 Wybierz **Dodaj pliki**, aby uzupełnić kolejkę w trakcie słuchania. Możesz usunąć pojedynczy plik lub wybrać **Wyczyść kolejkę**, aby zacząć od nowa.
 
+Kolejka odtwarzania wyświetla tytuły i nazwy wykonawców zapisane w plikach, takich jak MP3, FLAC czy M4A. Przy bieżącej ścieżce może się też pojawić zapisana w pliku okładka. Jeśli tytułu nie da się odczytać, odtwarzacz pokazuje nazwę pliku.
+
 ## Jakie formaty audio mogę odtworzyć?
 
 Popularne formaty to MP3, WAV, FLAC, AAC, M4A, Ogg Vorbis i Opus. Odtwarzacz otwiera także pliki AIFF, WMA, Monkey’s Audio (APE) oraz WavPack (WV). Przyda się, gdy chcesz sprawdzić nagranie głosowe, posłuchać albumu w bezstratnym formacie lub otworzyć starszy plik audio.

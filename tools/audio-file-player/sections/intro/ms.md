@@ -4,6 +4,8 @@ Pilih atau seret dan lepaskan satu atau beberapa fail audio. Tekan Main untuk me
 
 Pilih **Tambah fail** untuk memasukkan fail ke dalam baris gilir sambil mendengar. Anda boleh mengalih keluar fail satu demi satu atau memilih **Kosongkan baris gilir** untuk mula semula.
 
+Baris gilir main balik memaparkan tajuk runut dan nama artis yang terkandung dalam fail seperti MP3, FLAC dan M4A. Pemain boleh memaparkan imej kulit album yang terkandung dalam fail runut semasa. Jika tajuk runut tidak dapat dibaca, pemain menggunakan nama fail.
+
 ## Format audio manakah yang boleh dimainkan?
 
 Format yang lazim termasuk MP3, WAV, FLAC, AAC, M4A, Ogg Vorbis dan Opus. Pemain juga boleh membuka AIFF, WMA, Monkey’s Audio (APE) dan WavPack (WV). Gunakannya untuk menyemak rakaman suara, mendengar album tanpa kehilangan data audio atau membuka fail audio lama.

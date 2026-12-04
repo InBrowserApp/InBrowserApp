@@ -4,6 +4,8 @@ Sélectionnez ou déposez un ou plusieurs fichiers audio. Appuyez sur le bouton 
 
 Sélectionnez **Ajouter des fichiers** pour compléter la file d’attente pendant la lecture. Vous pouvez retirer un fichier ou sélectionner **Vider la file d’attente** pour repartir de zéro.
 
+La file d’attente affiche les titres et les artistes enregistrés dans les fichiers audio, par exemple MP3, FLAC ou M4A. Le lecteur peut aussi afficher la pochette intégrée à la piste en cours. Si le titre n’est pas lisible, le lecteur affiche le nom du fichier.
+
 ## Quels formats audio puis-je lire ?
 
 Le lecteur accepte les formats courants MP3, WAV, FLAC, AAC, M4A, Ogg Vorbis et Opus. Il peut aussi ouvrir les formats AIFF, WMA, Monkey’s Audio (APE) et WavPack (WV). Vous pouvez vous en servir pour vérifier un enregistrement vocal, écouter un album sans perte ou ouvrir un ancien fichier audio.

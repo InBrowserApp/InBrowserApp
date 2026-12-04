@@ -6,7 +6,6 @@ import {
 } from "@workspace/ui/components/tool/tool-panel-card"
 import { Button } from "@workspace/ui/components/ui/button"
 import {
-  AudioLines,
   LoaderCircle,
   Play,
   Plus,
@@ -17,7 +16,9 @@ import {
 } from "@workspace/ui/icons"
 import { cn } from "@workspace/ui/lib/utils"
 
+import { TrackArtwork } from "./track-artwork"
 import { usePlayback } from "./use-playback"
+import { useTrackMetadata } from "./use-track-metadata"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
@@ -35,6 +36,9 @@ export default function Client({ messages: m }: { messages: Messages }) {
   const nextId = useRef(0)
   const [tracks, setTracks] = useState<Track[]>([])
   const [selected, setSelected] = useState<Track | null>(null)
+  const metadata = useTrackMetadata(tracks)
+  const selectedTags = selected ? metadata.get(selected.file) : undefined
+  const selectedTitle = selectedTags?.title ?? selected?.file.name
   const index = selected ? tracks.indexOf(selected) : -1
   const previous = tracks[index - 1]
   const next = tracks[index + 1]
@@ -117,15 +121,20 @@ export default function Client({ messages: m }: { messages: Messages }) {
           <ToolPanelCardContent padding="none">
             <div className="grid min-w-0 gap-4 border-b bg-muted/20 p-4 sm:p-5">
               <div className="flex min-w-0 items-center gap-3">
-                <div className="grid size-12 shrink-0 place-items-center rounded-lg bg-muted">
-                  <AudioLines
-                    aria-hidden="true"
-                    className="size-6 text-muted-foreground"
-                  />
+                <TrackArtwork key={selected?.id} file={selected?.file} />
+                <div
+                  className="min-w-0 flex-1 wrap-anywhere"
+                  title={selected?.file.name}
+                >
+                  <h2 className="font-semibold">
+                    <bdi>{selectedTitle}</bdi>
+                  </h2>
+                  {selectedTags?.artist && (
+                    <p className="text-sm text-muted-foreground">
+                      <bdi>{selectedTags.artist}</bdi>
+                    </p>
+                  )}
                 </div>
-                <h2 className="min-w-0 flex-1 font-semibold wrap-anywhere">
-                  <bdi>{selected?.file.name}</bdi>
-                </h2>
                 <div className="flex shrink-0 gap-1" dir="ltr">
                   <Button
                     type="button"
@@ -158,7 +167,7 @@ export default function Client({ messages: m }: { messages: Messages }) {
                 ref={playback.audio}
                 controls
                 preload="metadata"
-                aria-label={selected?.file.name}
+                aria-label={selectedTitle}
                 className={cn(
                   "h-12 w-full scheme-light dark:scheme-dark",
                   playback.status ? "hidden" : "block"
@@ -217,44 +226,54 @@ export default function Client({ messages: m }: { messages: Messages }) {
                 </div>
               </div>
               <ul className="grid gap-1">
-                {tracks.map((track) => (
-                  <li
-                    key={track.id}
-                    className={cn(
-                      "flex min-w-0 items-center gap-1 rounded-md",
-                      track === selected && "bg-muted"
-                    )}
-                  >
-                    <button
-                      ref={track === selected ? selectedButton : undefined}
-                      type="button"
-                      aria-current={track === selected ? "true" : undefined}
-                      className="flex min-h-11 min-w-0 flex-1 items-center gap-3 rounded-md px-3 py-2 text-start text-sm hover:bg-muted focus-visible:outline-2 focus-visible:outline-ring"
-                      onClick={() => select(track)}
-                    >
-                      <Play
-                        aria-hidden="true"
-                        className="size-4 shrink-0 text-muted-foreground"
-                      />
-                      <bdi className="min-w-0 wrap-anywhere">
-                        {track.file.name}
-                      </bdi>
-                    </button>
-                    <Button
-                      type="button"
-                      variant="ghost"
-                      size="icon"
-                      className="size-11 shrink-0 text-muted-foreground"
-                      aria-label={m.removeFile.replace(
-                        "{name}",
-                        () => `\u2068${track.file.name}\u2069`
+                {tracks.map((track) => {
+                  const tags = metadata.get(track.file)
+                  const title = tags?.title ?? track.file.name
+                  return (
+                    <li
+                      key={track.id}
+                      className={cn(
+                        "flex min-w-0 items-center gap-1 rounded-md",
+                        track === selected && "bg-muted"
                       )}
-                      onClick={() => remove(track)}
                     >
-                      <X aria-hidden="true" />
-                    </Button>
-                  </li>
-                ))}
+                      <button
+                        ref={track === selected ? selectedButton : undefined}
+                        type="button"
+                        aria-current={track === selected ? "true" : undefined}
+                        className="flex min-h-11 min-w-0 flex-1 items-center gap-3 rounded-md px-3 py-2 text-start text-sm hover:bg-muted focus-visible:outline-2 focus-visible:outline-ring"
+                        title={track.file.name}
+                        onClick={() => select(track)}
+                      >
+                        <Play
+                          aria-hidden="true"
+                          className="size-4 shrink-0 text-muted-foreground"
+                        />
+                        <span className="grid min-w-0 gap-0.5 wrap-anywhere">
+                          <bdi>{title}</bdi>
+                          {tags?.artist && (
+                            <bdi className="text-xs text-muted-foreground">
+                              {tags.artist}
+                            </bdi>
+                          )}
+                        </span>
+                      </button>
+                      <Button
+                        type="button"
+                        variant="ghost"
+                        size="icon"
+                        className="size-11 shrink-0 text-muted-foreground"
+                        aria-label={m.removeFile.replace(
+                          "{name}",
+                          () => `\u2068${title}\u2069`
+                        )}
+                        onClick={() => remove(track)}
+                      >
+                        <X aria-hidden="true" />
+                      </Button>
+                    </li>
+                  )
+                })}
               </ul>
               <input
                 ref={input}

@@ -1,4 +1,4 @@
 {
   "name": "音訊檔案播放器",
-  "description": "在瀏覽器中播放本機的 MP3、WAV、FLAC、M4A、WMA、APE 等音訊檔案。拖入多個檔案即可建立待播清單，無須上傳。"
+  "description": "在本機播放 MP3、WAV、FLAC、M4A、WMA 和 APE 檔案。建立待播清單並查看內嵌的曲目標題、藝人和封面，無須上傳。"
 }

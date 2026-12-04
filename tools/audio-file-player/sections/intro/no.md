@@ -4,6 +4,8 @@ Velg én eller flere lydfiler, eller dra og slipp dem på siden. Trykk på avspi
 
 Velg **Legg til filer** for å fylle på køen mens du lytter. Du kan fjerne enkeltfiler eller velge **Tøm køen** for å begynne på nytt.
 
+Avspillingskøen viser titler og artister som er lagret i blant annet MP3-, FLAC- og M4A-filer. Spilleren kan vise det innebygde omslaget for sporet du har valgt. Hvis tittelen ikke kan leses, viser spilleren filnavnet.
+
 ## Hvilke lydformater kan jeg spille av?
 
 Vanlige formater er MP3, WAV, FLAC, AAC, M4A, Ogg Vorbis og Opus. Spilleren kan også åpne AIFF, WMA, Monkey’s Audio (APE) og WavPack (WV). Bruk den til å sjekke et stemmeopptak, lytte til et tapsfritt album eller åpne en eldre lydfil.

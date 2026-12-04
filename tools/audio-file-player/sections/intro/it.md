@@ -4,6 +4,8 @@ Seleziona o trascina uno o più file audio. Premi il pulsante di riproduzione pe
 
 Seleziona **Aggiungi file** per aggiungere elementi alla coda mentre ascolti. Puoi rimuovere un singolo file o selezionare **Svuota coda** per ricominciare.
 
+La coda di riproduzione mostra i titoli e gli artisti salvati in file come MP3, FLAC e M4A. Il lettore può mostrare anche la copertina incorporata nella traccia in riproduzione. Se il titolo non è leggibile, il lettore mostra il nome del file.
+
 ## Quali formati audio posso riprodurre?
 
 Tra i formati più comuni ci sono MP3, WAV, FLAC, AAC, M4A, Ogg Vorbis e Opus. Il lettore apre anche AIFF, WMA, Monkey’s Audio (APE) e WavPack (WV). Puoi usarlo per controllare una registrazione vocale, ascoltare un album senza perdita di qualità o aprire un vecchio file audio.

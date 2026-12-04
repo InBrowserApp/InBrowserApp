@@ -1,4 +1,4 @@
 {
   "name": "Audiodatei-Player",
-  "description": "Spiele MP3, WAV, FLAC, M4A, WMA, APE und weitere Formate im Browser ab. Ziehe mehrere Dateien auf die Seite, um sie der Warteschlange hinzuzufügen. Die Dateien bleiben auf deinem Gerät."
+  "description": "Spiele MP3, WAV, FLAC, M4A, WMA und APE lokal ab. Erstelle eine Warteschlange und zeige eingebettete Titelnamen, Interpreten und Cover ohne Upload an."
 }

@@ -4,6 +4,8 @@ Wähle eine oder mehrere Audiodateien aus oder ziehe sie auf die Seite. Drücke 
 
 Mit **Dateien hinzufügen** erweiterst du die Warteschlange während der Wiedergabe. Du kannst einzelne Dateien entfernen oder mit **Warteschlange leeren** von vorn beginnen.
 
+Die Warteschlange zeigt Titelnamen und Interpreten an, die beispielsweise in MP3-, FLAC- und M4A-Dateien gespeichert sind. Ist ein Cover eingebettet, kann der Player es für den aktuellen Titel anzeigen. Wenn er keinen Titelnamen auslesen kann, zeigt er den Dateinamen an.
+
 ## Welche Audioformate kann ich abspielen?
 
 Zu den gängigen Formaten gehören MP3, WAV, FLAC, AAC, M4A, Ogg Vorbis und Opus. Der Player öffnet auch AIFF, WMA, Monkey’s Audio (APE) und WavPack (WV). Damit kannst du etwa eine Sprachaufnahme prüfen, ein verlustfrei gespeichertes Album anhören oder eine ältere Audiodatei öffnen.

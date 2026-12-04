@@ -1,4 +1,4 @@
 {
   "name": "音频文件播放器",
-  "description": "在浏览器中播放本地 MP3、WAV、FLAC、M4A、WMA、APE 等音频文件。拖入多个文件即可创建待播清单，无需上传。"
+  "description": "在本地播放 MP3、WAV、FLAC、M4A、WMA 和 APE 文件。创建待播清单并查看内嵌的曲目标题、艺术家和封面，无需上传。"
 }

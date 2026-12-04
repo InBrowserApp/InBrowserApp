@@ -4,6 +4,8 @@ Kies een of meer audiobestanden of sleep ze naar de pagina. Druk op de afspeelkn
 
 Kies **Bestanden toevoegen** om de wachtrij tijdens het luisteren aan te vullen. Je kunt losse bestanden verwijderen of met **Wachtrij wissen** opnieuw beginnen.
 
+In de afspeelwachtrij zie je titels en artiesten die zijn opgeslagen in bijvoorbeeld MP3-, FLAC- en M4A-bestanden. De speler kan de ingesloten albumhoes van de huidige track tonen. Als de speler geen titel kan uitlezen, toont hij de bestandsnaam.
+
 ## Welke audioformaten kan ik afspelen?
 
 Met de speler kun je gangbare formaten zoals MP3, WAV, FLAC, AAC, M4A, Ogg Vorbis en Opus afspelen. Ook AIFF, WMA, Monkey’s Audio (APE) en WavPack (WV) werken. Gebruik de speler bijvoorbeeld om een stemopname te controleren, een verliesvrij opgeslagen album te beluisteren of een ouder audiobestand te openen.

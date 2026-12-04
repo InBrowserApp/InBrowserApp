@@ -4,6 +4,8 @@ Selecione ou solte um ou mais arquivos de áudio. Pressione o botão de reprodu�
 
 Use **Adicionar arquivos** para incluir mais faixas na fila enquanto ouve. Você pode remover um arquivo por vez ou usar **Limpar fila** para começar de novo.
 
+A fila de reprodução mostra os títulos e artistas gravados em arquivos como MP3, FLAC e M4A. O reprodutor também pode mostrar a capa incluída no arquivo da faixa atual. Se não for possível ler o título, o reprodutor exibe o nome do arquivo.
+
 ## Quais formatos de áudio posso reproduzir?
 
 Entre os formatos mais comuns estão MP3, WAV, FLAC, AAC, M4A, Ogg Vorbis e Opus. O reprodutor também abre AIFF, WMA, Monkey’s Audio (APE) e WavPack (WV). Você pode usá-lo para conferir uma gravação de voz, ouvir um álbum em formato sem perdas ou abrir um arquivo de áudio antigo.

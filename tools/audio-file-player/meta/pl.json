@@ -1,4 +1,4 @@
 {
   "name": "Odtwarzacz plików audio",
-  "description": "Odtwarzaj lokalne pliki MP3, WAV, FLAC, M4A, WMA, APE i inne w przeglądarce. Upuść kilka plików, aby utworzyć kolejkę bez wysyłania ich na serwer."
+  "description": "Odtwarzaj lokalnie MP3, WAV, FLAC, M4A, WMA i APE. Twórz kolejkę i wyświetlaj zapisane w plikach tytuły, wykonawców i okładki bez wysyłania plików na serwer."
 }

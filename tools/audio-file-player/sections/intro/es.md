@@ -4,6 +4,8 @@ Selecciona o arrastra uno o varios archivos de audio. Pulsa el botón de reprodu
 
 Pulsa **Añadir archivos** para ampliar la cola mientras escuchas. Puedes quitar un archivo de la cola o pulsar **Vaciar cola** para empezar de nuevo.
 
+La cola de reproducción muestra los títulos y artistas guardados en archivos como MP3, FLAC y M4A. El reproductor puede mostrar la carátula incluida en la pista actual. Si no puede leer el título de una pista, muestra el nombre del archivo.
+
 ## ¿Qué formatos de audio puedo reproducir?
 
 Entre los formatos habituales están MP3, WAV, FLAC, AAC, M4A, Ogg Vorbis y Opus. El reproductor también puede abrir AIFF, WMA, Monkey’s Audio (APE) y WavPack (WV). Puedes usarlo para revisar una grabación de voz, escuchar un álbum sin pérdida o abrir un archivo de audio antiguo.

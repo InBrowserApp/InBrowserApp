@@ -4,6 +4,8 @@ Välj en eller flera ljudfiler eller dra och släpp dem på sidan. Tryck på upp
 
 Välj **Lägg till filer** för att fylla på kön medan du lyssnar. Du kan ta bort enstaka filer eller välja **Töm kön** för att börja om.
 
+I uppspelningskön visas titlar och artister som finns inbäddade i till exempel MP3-, FLAC- och M4A-filer. Spelaren kan visa det inbäddade omslaget till det aktuella spåret. Om titeln inte går att läsa visas filnamnet.
+
 ## Vilka ljudformat kan jag spela upp?
 
 Vanliga format är MP3, WAV, FLAC, AAC, M4A, Ogg Vorbis och Opus. Spelaren kan även öppna AIFF, WMA, Monkey’s Audio (APE) och WavPack (WV). Använd den för att kontrollera en röstinspelning, lyssna på ett förlustfritt album eller öppna en äldre ljudfil.

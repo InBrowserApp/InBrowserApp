@@ -1,4 +1,5 @@
 import {
+  act,
   cleanup,
   fireEvent,
   render,
@@ -8,11 +9,14 @@ import {
 import { afterEach, beforeEach, expect, test, vi } from "vitest"
 import Client from "./client"
 import { preparePlayback } from "./compatibility"
+import { readTrackMetadata } from "./metadata"
 import messages from "./messages/en.json"
 
 vi.mock("./compatibility", () => ({ preparePlayback: vi.fn() }))
+vi.mock("./metadata", () => ({ readTrackMetadata: vi.fn() }))
 
 const prepare = vi.mocked(preparePlayback)
+const readMetadata = vi.mocked(readTrackMetadata)
 const track = (name: string, type = "audio/mpeg") =>
   new File(["audio"], name, { type })
 
@@ -43,6 +47,7 @@ beforeEach(() => {
   vi.spyOn(HTMLMediaElement.prototype, "load").mockImplementation(() => {})
   vi.spyOn(HTMLMediaElement.prototype, "play").mockResolvedValue(undefined)
   prepare.mockReset()
+  readMetadata.mockReset().mockResolvedValue(null)
 })
 
 afterEach(() => {
@@ -139,4 +144,59 @@ test("keeps the rest of the queue after an unsupported file and can clear it", a
   )
   expect(audio().getAttribute("src")).toBeNull()
   expect(URL.revokeObjectURL).toHaveBeenCalledWith("blob:audio-2")
+})
+
+test("shows embedded text and the selected cover without changing the audio source", async () => {
+  const tagged = track("Take 01.mp3")
+  const cover = new Blob(["art"], { type: "image/png" })
+  readMetadata.mockImplementation(async (file, _signal, includeCover) =>
+    file === tagged
+      ? {
+          title: "Blue Hour",
+          artist: "The Lantern Quartet",
+          cover: includeCover ? cover : undefined,
+        }
+      : null
+  )
+  render(<Client messages={messages} />)
+  add(tagged, track("Untagged.wav"))
+
+  expect(await screen.findByRole("heading", { name: "Blue Hour" })).toBeTruthy()
+  expect(
+    screen.getByRole("button", { name: /Blue Hour.*The Lantern Quartet/ })
+  ).toBeTruthy()
+  await waitFor(() => expect(document.querySelector("img")).not.toBeNull())
+  expect(audio().getAttribute("src")).toBe("blob:audio-1")
+  expect(audio().getAttribute("aria-label")).toBe("Blue Hour")
+
+  fireEvent.click(screen.getByRole("button", { name: "Untagged.wav" }))
+  expect(screen.getByRole("heading", { name: "Untagged.wav" })).toBeTruthy()
+  expect(document.querySelector("img")).toBeNull()
+  expect(URL.revokeObjectURL).toHaveBeenCalledWith("blob:audio-2")
+})
+
+test("ignores a late artwork read after changing the active track", async () => {
+  const first = track("First.mp3")
+  const second = track("Second.mp3")
+  let complete!: (tags: Awaited<ReturnType<typeof readTrackMetadata>>) => void
+  readMetadata.mockImplementation((file, _signal, includeCover) =>
+    file === first && includeCover
+      ? new Promise((resolve) => {
+          complete = resolve
+        })
+      : Promise.resolve(null)
+  )
+  render(<Client messages={messages} />)
+  add(first, second)
+  await waitFor(() => expect(complete).toBeTypeOf("function"))
+  fireEvent.click(screen.getByRole("button", { name: "Second.mp3" }))
+  const artworkRequest = readMetadata.mock.calls.find(
+    ([file, , artwork]) => file === first && artwork
+  )
+  expect(artworkRequest?.[1].aborted).toBe(true)
+  await act(async () =>
+    complete({ title: "Old", artist: undefined, cover: new Blob(["old"]) })
+  )
+  expect(screen.getByRole("heading", { name: "Second.mp3" })).toBeTruthy()
+  expect(document.querySelector("img")).toBeNull()
 })

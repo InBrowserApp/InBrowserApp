@@ -4,6 +4,8 @@ Chọn hoặc kéo thả một hay nhiều tệp âm thanh. Nhấn Phát để n
 
 Chọn **Thêm tệp** để bổ sung tệp vào hàng đợi trong khi nghe. Bạn có thể xóa từng tệp hoặc chọn **Xóa hàng đợi** để bắt đầu lại.
 
+Hàng đợi phát hiển thị tên bài và nghệ sĩ lưu trong các tệp như MP3, FLAC và M4A. Trình phát có thể hiện ảnh bìa đính kèm của bản đang phát. Nếu không đọc được tên bài, trình phát dùng tên tệp.
+
 ## Có thể phát những định dạng âm thanh nào?
 
 Các định dạng phổ biến gồm MP3, WAV, FLAC, AAC, M4A, Ogg Vorbis và Opus. Trình phát cũng mở được AIFF, WMA, Monkey’s Audio (APE) và WavPack (WV). Bạn có thể dùng công cụ để nghe lại bản ghi âm, nghe album nhạc không mất dữ liệu hoặc mở tệp âm thanh cũ.
