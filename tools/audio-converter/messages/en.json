@@ -1,0 +1,22 @@
+{
+  "chooseFiles": "Choose audio files",
+  "dropFiles": "Or drop them here",
+  "privacy": "Audio files stay on your device.",
+  "files": "Audio files",
+  "addFiles": "Add files",
+  "clearFiles": "Clear files",
+  "removeFile": "Remove {name}",
+  "outputFormat": "Output format",
+  "bitrate": "Bitrate",
+  "convert": "Convert",
+  "cancel": "Cancel",
+  "preparing": "Loading the audio converter…",
+  "converting": "Converting…",
+  "converted": "Conversion finished.",
+  "fileFailed": "This file could not be converted.",
+  "conversionFailed": "The converter could not run. Try again.",
+  "download": "Download",
+  "downloadZip": "Download ZIP",
+  "packaging": "Creating ZIP…",
+  "zipFailed": "The ZIP could not be created. You can still download individual files."
+}

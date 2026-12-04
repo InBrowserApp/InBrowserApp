@@ -219,6 +219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Konwerter audio",
+    slug: "audio-converter",
+  },
+  {
+    category: "audio",
     name: "Odtwarzacz plików audio",
     slug: "audio-file-player",
   },

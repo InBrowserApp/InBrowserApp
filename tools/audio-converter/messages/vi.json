@@ -1,0 +1,22 @@
+{
+  "chooseFiles": "Chọn tệp âm thanh",
+  "dropFiles": "Hoặc thả tệp vào đây",
+  "privacy": "Tệp âm thanh luôn ở trên thiết bị của bạn.",
+  "files": "Tệp âm thanh",
+  "addFiles": "Thêm tệp",
+  "clearFiles": "Xóa danh sách",
+  "removeFile": "Bỏ {name} khỏi danh sách",
+  "outputFormat": "Định dạng đầu ra",
+  "bitrate": "Tốc độ bit",
+  "convert": "Chuyển đổi",
+  "cancel": "Hủy",
+  "preparing": "Đang tải trình chuyển đổi âm thanh…",
+  "converting": "Đang chuyển đổi…",
+  "converted": "Đã chuyển đổi xong.",
+  "fileFailed": "Không thể chuyển đổi tệp này.",
+  "conversionFailed": "Không thể chạy trình chuyển đổi. Hãy thử lại.",
+  "download": "Tải xuống",
+  "downloadZip": "Tải ZIP",
+  "packaging": "Đang tạo tệp ZIP…",
+  "zipFailed": "Không thể tạo tệp ZIP. Bạn vẫn có thể tải từng tệp."
+}

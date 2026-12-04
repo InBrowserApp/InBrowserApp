@@ -1,0 +1,22 @@
+{
+  "chooseFiles": "Välj ljudfiler",
+  "dropFiles": "Eller släpp dem här",
+  "privacy": "Ljudfilerna stannar på din enhet.",
+  "files": "Ljudfiler",
+  "addFiles": "Lägg till filer",
+  "clearFiles": "Töm fillistan",
+  "removeFile": "Ta bort {name}",
+  "outputFormat": "Målformat",
+  "bitrate": "Bithastighet",
+  "convert": "Konvertera",
+  "cancel": "Avbryt",
+  "preparing": "Läser in ljudkonverteraren…",
+  "converting": "Konverterar…",
+  "converted": "Konverteringen är klar.",
+  "fileFailed": "Det gick inte att konvertera filen.",
+  "conversionFailed": "Det gick inte att starta ljudkonverteraren. Försök igen.",
+  "download": "Ladda ner",
+  "downloadZip": "Ladda ner ZIP",
+  "packaging": "Skapar ZIP-fil…",
+  "zipFailed": "Det gick inte att skapa ZIP-filen. Du kan fortfarande ladda ner filerna var för sig."
+}

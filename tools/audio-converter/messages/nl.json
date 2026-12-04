@@ -1,0 +1,22 @@
+{
+  "chooseFiles": "Audiobestanden kiezen",
+  "dropFiles": "Of sleep ze hierheen",
+  "privacy": "Audiobestanden blijven op je apparaat.",
+  "files": "Audiobestanden",
+  "addFiles": "Bestanden toevoegen",
+  "clearFiles": "Bestandslijst wissen",
+  "removeFile": "{name} verwijderen",
+  "outputFormat": "Uitvoerformaat",
+  "bitrate": "Bitrate",
+  "convert": "Converteren",
+  "cancel": "Annuleren",
+  "preparing": "Audioconverter laden…",
+  "converting": "Converteren…",
+  "converted": "Conversie voltooid.",
+  "fileFailed": "Dit bestand kan niet worden geconverteerd.",
+  "conversionFailed": "De audioconverter kon niet starten. Probeer het opnieuw.",
+  "download": "Downloaden",
+  "downloadZip": "ZIP downloaden",
+  "packaging": "ZIP maken…",
+  "zipFailed": "Het ZIP-bestand kan niet worden gemaakt. Je kunt de bestanden nog afzonderlijk downloaden."
+}

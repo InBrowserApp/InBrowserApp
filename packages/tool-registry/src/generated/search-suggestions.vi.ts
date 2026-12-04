@@ -219,6 +219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Trình chuyển đổi âm thanh",
+    slug: "audio-converter",
+  },
+  {
+    category: "audio",
     name: "Trình phát tệp âm thanh",
     slug: "audio-file-player",
   },

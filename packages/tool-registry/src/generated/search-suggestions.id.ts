@@ -219,6 +219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Konverter Audio",
+    slug: "audio-converter",
+  },
+  {
+    category: "audio",
     name: "Pemutar File Audio",
     slug: "audio-file-player",
   },

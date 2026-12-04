@@ -219,6 +219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "音频转换器",
+    slug: "audio-converter",
+  },
+  {
+    category: "audio",
     name: "音频文件播放器",
     slug: "audio-file-player",
   },

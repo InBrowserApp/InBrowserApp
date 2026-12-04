@@ -50,6 +50,7 @@
     "@tool/asciidoc-to-pdf-converter": "workspace:*",
     "@tool/asciidoc-viewer": "workspace:*",
     "@tool/ass-subtitle-preview": "workspace:*",
+    "@tool/audio-converter": "workspace:*",
     "@tool/audio-file-player": "workspace:*",
     "@tool/audio-loudness-normalizer": "workspace:*",
     "@tool/audio-noise-reduction": "workspace:*",

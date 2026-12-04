@@ -1,0 +1,22 @@
+{
+  "chooseFiles": "选择音频文件",
+  "dropFiles": "或将文件拖放到此处",
+  "privacy": "音频文件保留在你的设备上。",
+  "files": "音频文件",
+  "addFiles": "添加文件",
+  "clearFiles": "清空文件",
+  "removeFile": "移除 {name}",
+  "outputFormat": "输出格式",
+  "bitrate": "比特率",
+  "convert": "转换",
+  "cancel": "取消",
+  "preparing": "正在加载音频转换器…",
+  "converting": "正在转换…",
+  "converted": "转换完成。",
+  "fileFailed": "无法转换此文件。",
+  "conversionFailed": "转换器无法运行，请重试。",
+  "download": "下载",
+  "downloadZip": "下载 ZIP",
+  "packaging": "正在创建 ZIP…",
+  "zipFailed": "无法创建 ZIP。你仍可逐个下载文件。"
+}

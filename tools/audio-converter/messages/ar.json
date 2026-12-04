@@ -1,0 +1,22 @@
+{
+  "chooseFiles": "اختر ملفات صوتية",
+  "dropFiles": "أو أفلتها هنا",
+  "privacy": "تبقى ملفات الصوت على جهازك.",
+  "files": "ملفات الصوت",
+  "addFiles": "أضف ملفات",
+  "clearFiles": "امسح قائمة الملفات",
+  "removeFile": "أزل {name}",
+  "outputFormat": "صيغة الإخراج",
+  "bitrate": "معدل البت",
+  "convert": "تحويل",
+  "cancel": "إلغاء",
+  "preparing": "جارٍ تحميل محوّل الصوت…",
+  "converting": "جارٍ التحويل…",
+  "converted": "انتهى التحويل.",
+  "fileFailed": "تعذّر تحويل هذا الملف.",
+  "conversionFailed": "تعذّر تشغيل المحوّل. حاول مجددًا.",
+  "download": "تنزيل",
+  "downloadZip": "تنزيل ملف ZIP",
+  "packaging": "جارٍ إنشاء ملف ZIP…",
+  "zipFailed": "تعذّر إنشاء ملف ZIP. يمكنك تنزيل الملفات منفردة."
+}

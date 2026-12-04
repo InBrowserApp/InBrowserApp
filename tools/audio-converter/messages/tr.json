@@ -1,0 +1,22 @@
+{
+  "chooseFiles": "Ses dosyalarını seç",
+  "dropFiles": "Veya buraya bırakın",
+  "privacy": "Ses dosyaları cihazınızda kalır.",
+  "files": "Ses dosyaları",
+  "addFiles": "Dosya ekle",
+  "clearFiles": "Tüm dosyaları kaldır",
+  "removeFile": "{name} dosyasını kaldır",
+  "outputFormat": "Çıktı biçimi",
+  "bitrate": "Bit hızı",
+  "convert": "Dönüştür",
+  "cancel": "İptal et",
+  "preparing": "Ses dönüştürücü yükleniyor…",
+  "converting": "Dönüştürülüyor…",
+  "converted": "Dönüştürme tamamlandı.",
+  "fileFailed": "Bu dosya dönüştürülemedi.",
+  "conversionFailed": "Dönüştürücü başlatılamadı. Yeniden deneyin.",
+  "download": "İndir",
+  "downloadZip": "ZIP indir",
+  "packaging": "ZIP oluşturuluyor…",
+  "zipFailed": "ZIP oluşturulamadı. Dosyaları tek tek indirebilirsiniz."
+}

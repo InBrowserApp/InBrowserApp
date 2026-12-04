@@ -1,0 +1,22 @@
+{
+  "chooseFiles": "Scegli file audio",
+  "dropFiles": "Oppure trascinali qui",
+  "privacy": "I file audio restano sul tuo dispositivo.",
+  "files": "File audio",
+  "addFiles": "Aggiungi file",
+  "clearFiles": "Rimuovi tutti i file",
+  "removeFile": "Rimuovi {name}",
+  "outputFormat": "Formato di destinazione",
+  "bitrate": "Bitrate",
+  "convert": "Converti",
+  "cancel": "Annulla",
+  "preparing": "Caricamento del convertitore audio…",
+  "converting": "Conversione in corso…",
+  "converted": "Conversione completata.",
+  "fileFailed": "Impossibile convertire questo file.",
+  "conversionFailed": "Impossibile avviare il convertitore. Riprova.",
+  "download": "Scarica",
+  "downloadZip": "Scarica ZIP",
+  "packaging": "Creazione dello ZIP…",
+  "zipFailed": "Impossibile creare lo ZIP. Puoi comunque scaricare i singoli file."
+}

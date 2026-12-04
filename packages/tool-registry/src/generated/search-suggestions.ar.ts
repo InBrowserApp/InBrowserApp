@@ -219,6 +219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "محوّل صيغ الصوت",
+    slug: "audio-converter",
+  },
+  {
+    category: "audio",
     name: "مشغّل ملفات الصوت",
     slug: "audio-file-player",
   },
