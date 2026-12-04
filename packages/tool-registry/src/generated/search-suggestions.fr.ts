@@ -1564,6 +1564,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Visionneuse de partitions Guitar Pro",
+    slug: "guitar-pro-viewer",
+  },
+  {
+    category: "music",
     name: "Éditeur de tablatures de guitare",
     slug: "guitar-tab-editor",
   },

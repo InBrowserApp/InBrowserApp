@@ -1564,6 +1564,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "Pemapar Skor Guitar Pro",
+    slug: "guitar-pro-viewer",
+  },
+  {
+    category: "music",
     name: "Penyunting Tab Gitar",
     slug: "guitar-tab-editor",
   },

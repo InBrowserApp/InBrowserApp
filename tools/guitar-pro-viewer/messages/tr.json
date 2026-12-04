@@ -1,0 +1,21 @@
+{
+  "open": "Guitar Pro dosyası aç",
+  "replace": "Dosyayı değiştir",
+  "clear": "Partisyonu kapat",
+  "reader": "Guitar Pro Görüntüleyici",
+  "privacy": "Dosyanız bu tarayıcıda kalır.",
+  "focus": "Tam ekrana geç",
+  "exitFocus": "Tam ekrandan çık",
+  "releaseFile": "Dosyayı açmak için bırakın",
+  "dropHint": "Guitar Pro dosyasını buraya bırakın",
+  "example": "Bir örnek deneyin",
+  "loading": "Partisyon açılıyor…",
+  "invalidScore": "Bu Guitar Pro dosyası okunamadı.",
+  "preview": "Tablatür önizlemesi",
+  "track": "Kanal",
+  "play": "Oynat",
+  "pause": "Duraklat",
+  "stop": "Durdur",
+  "loadingAudio": "Ses hazırlanıyor…",
+  "audioError": "Ses çalınamıyor. Partisyonu okumaya devam edebilirsiniz."
+}

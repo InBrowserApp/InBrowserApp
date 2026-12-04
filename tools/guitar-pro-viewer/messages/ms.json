@@ -1,0 +1,21 @@
+{
+  "open": "Buka fail Guitar Pro",
+  "replace": "Tukar fail",
+  "clear": "Tutup fail",
+  "reader": "Pemapar Skor Guitar Pro",
+  "privacy": "Fail anda kekal dalam pelayar.",
+  "focus": "Masuk ke mod skrin penuh",
+  "exitFocus": "Keluar daripada mod skrin penuh",
+  "releaseFile": "Lepaskan fail untuk membukanya",
+  "dropHint": "Lepaskan fail Guitar Pro di sini",
+  "example": "Cuba contoh",
+  "loading": "Membuka skor…",
+  "invalidScore": "Fail Guitar Pro ini tidak dapat dibaca.",
+  "preview": "Pratonton tablatur",
+  "track": "Trek",
+  "play": "Main",
+  "pause": "Jeda",
+  "stop": "Henti",
+  "loadingAudio": "Menyediakan main balik…",
+  "audioError": "Audio tidak dapat dimainkan. Anda masih boleh membaca skor."
+}

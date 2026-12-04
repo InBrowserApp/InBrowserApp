@@ -40282,6 +40282,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "guitar-pro-viewer",
+    category: "music",
+    icon: "file-music",
+    tags: [
+      "guitar pro",
+      "tablature",
+      "guitar tabs",
+      "gp3",
+      "gp4",
+      "gp5",
+      "gpx",
+      "gp",
+      "sheet music",
+      "playback",
+    ],
+    locales: {
+      ar: {
+        name: "عارض نوتات Guitar Pro",
+        description:
+          "افتح ملفات Guitar Pro بامتدادات ‎.gp و‎.gpx و‎.gp5 و‎.gp4 و‎.gp3 عبر الإنترنت. اقرأ تابلتشر الغيتار، وتنقّل بين مسارات الآلات، واستمع إلى النوتة في متصفحك.",
+      },
+      de: {
+        name: "Guitar-Pro-Betrachter",
+        description:
+          "Öffne Guitar-Pro-Dateien (.gp, .gpx, .gp5, .gp4 und .gp3) online. Lies Gitarrentabulaturen, wechsle die Instrumentenspuren und höre die Partitur direkt im Browser an.",
+      },
+      en: {
+        name: "Guitar Pro Viewer",
+        description:
+          "Open Guitar Pro .gp, .gpx, .gp5, .gp4, and .gp3 files online. Read guitar tablature, switch instrument tracks, and listen to the score in your browser.",
+      },
+      es: {
+        name: "Visor de Guitar Pro",
+        description:
+          "Abre archivos Guitar Pro .gp, .gpx, .gp5, .gp4 y .gp3 en línea. Lee tablaturas de guitarra, cambia de pista y escucha la partitura en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse de partitions Guitar Pro",
+        description:
+          "Ouvrez les fichiers Guitar Pro .gp, .gpx, .gp5, .gp4 et .gp3 en ligne. Lisez les tablatures de guitare, changez de piste instrumentale et écoutez la partition dans votre navigateur.",
+      },
+      he: {
+        name: "מציג תווים של Guitar Pro",
+        description:
+          "פתחו קובצי Guitar Pro בסיומות ‎.gp,‏ ‎.gpx,‏ ‎.gp5,‏ ‎.gp4 ו־‎.gp3 באינטרנט. קראו טאבים לגיטרה, עברו בין ערוצי הכלים השונים והאזינו ליצירה בדפדפן.",
+      },
+      hi: {
+        name: "Guitar Pro व्यूअर",
+        description:
+          "Guitar Pro की .gp, .gpx, .gp5, .gp4 और .gp3 फ़ाइलें ऑनलाइन खोलें। गिटार टैब पढ़ें, वाद्ययंत्रों के ट्रैक बदलें और स्कोर अपने ब्राउज़र में सुनें।",
+      },
+      id: {
+        name: "Penampil Guitar Pro",
+        description:
+          "Buka file Guitar Pro .gp, .gpx, .gp5, .gp4, dan .gp3 secara online. Baca tablatur gitar, beralih antar trek instrumen, dan dengarkan partitur di browser.",
+      },
+      it: {
+        name: "Visualizzatore Guitar Pro",
+        description:
+          "Apri online file Guitar Pro .gp, .gpx, .gp5, .gp4 e .gp3. Leggi le tablature per chitarra, passa da una traccia strumentale all’altra e ascolta lo spartito nel browser.",
+      },
+      ja: {
+        name: "Guitar Pro ビューアー",
+        description:
+          "Guitar Pro の .gp、.gpx、.gp5、.gp4、.gp3 ファイルをオンラインで開き、ブラウザでギターのタブ譜を見たり、楽器のトラックを切り替えたり、楽譜を再生したりできます。",
+      },
+      ko: {
+        name: "Guitar Pro 뷰어",
+        description:
+          "Guitar Pro의 .gp, .gpx, .gp5, .gp4, .gp3 파일을 온라인으로 여세요. 브라우저에서 기타 타브 악보를 읽고 악기 트랙을 바꾸며 연주를 들어보세요.",
+      },
+      ms: {
+        name: "Pemapar Skor Guitar Pro",
+        description:
+          "Buka fail Guitar Pro .gp, .gpx, .gp5, .gp4 dan .gp3 dalam talian. Baca tablatur gitar, tukar trek alat muzik dan dengar skor dalam pelayar anda.",
+      },
+      nl: {
+        name: "Guitar Pro-viewer",
+        description:
+          "Open Guitar Pro-bestanden (.gp, .gpx, .gp5, .gp4 en .gp3) online. Lees gitaartabulatuur, wissel tussen instrumentsporen en luister naar de partituur in je browser.",
+      },
+      no: {
+        name: "Guitar Pro-viser",
+        description:
+          "Åpne Guitar Pro-filer (.gp, .gpx, .gp5, .gp4 og .gp3) på nett. Les gitartabulatur, bytt mellom instrumentspor og lytt til partituret i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka plików Guitar Pro",
+        description:
+          "Otwieraj pliki Guitar Pro (.gp, .gpx, .gp5, .gp4 i .gp3) online. Czytaj tabulatury gitarowe, przełączaj ścieżki instrumentów i odsłuchuj partyturę w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de Guitar Pro",
+        description:
+          "Abra arquivos Guitar Pro .gp, .gpx, .gp5, .gp4 e .gp3 online. Leia tablaturas, alterne entre as pistas dos instrumentos e ouça a partitura no navegador.",
+      },
+      ru: {
+        name: "Просмотр Guitar Pro",
+        description:
+          "Открывайте файлы Guitar Pro (.gp, .gpx, .gp5, .gp4 и .gp3) онлайн. Читайте гитарные табулатуры, переключайте дорожки инструментов и слушайте партитуру в браузере.",
+      },
+      sv: {
+        name: "Guitar Pro-visare",
+        description:
+          "Öppna Guitar Pro-filer i formaten .gp, .gpx, .gp5, .gp4 och .gp3 online. Läs gitarrtabulatur, byt instrumentspår och lyssna på partituret i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดู Guitar Pro",
+        description:
+          "เปิดไฟล์ Guitar Pro .gp, .gpx, .gp5, .gp4 และ .gp3 ออนไลน์ อ่านแท็บกีตาร์ สลับแทร็กเครื่องดนตรี และฟังโน้ตเพลงในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Guitar Pro Görüntüleyici",
+        description:
+          "Guitar Pro .gp, .gpx, .gp5, .gp4 ve .gp3 dosyalarını çevrimiçi açın. Gitar tablatürünü okuyun, enstrüman kanalları arasında geçiş yapın ve partisyonu tarayıcınızda dinleyin.",
+      },
+      vi: {
+        name: "Trình xem Guitar Pro",
+        description:
+          "Mở tệp Guitar Pro .gp, .gpx, .gp5, .gp4 và .gp3 trực tuyến. Đọc tab guitar, chuyển track nhạc cụ và nghe bản nhạc ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Guitar Pro 乐谱查看器",
+        description:
+          "在线打开 Guitar Pro 的 .gp、.gpx、.gp5、.gp4 和 .gp3 文件，在浏览器中查看吉他六线谱、切换乐器音轨并试听乐谱。",
+      },
+      "zh-TW": {
+        name: "Guitar Pro 檢視器",
+        description:
+          "在線上開啟 Guitar Pro 的 .gp、.gpx、.gp5、.gp4 和 .gp3 檔案。在瀏覽器中閱讀吉他六線譜、切換樂器音軌並聆聽樂譜。",
+      },
+    },
+  },
+  {
     slug: "guitar-tab-editor",
     category: "music",
     icon: "guitar",

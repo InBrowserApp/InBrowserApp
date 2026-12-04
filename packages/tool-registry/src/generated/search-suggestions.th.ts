@@ -1564,6 +1564,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "music",
+    name: "โปรแกรมดู Guitar Pro",
+    slug: "guitar-pro-viewer",
+  },
+  {
+    category: "music",
     name: "โปรแกรมเขียนแท็บกีตาร์",
     slug: "guitar-tab-editor",
   },
