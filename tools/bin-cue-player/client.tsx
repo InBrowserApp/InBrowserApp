@@ -223,7 +223,7 @@ function DiscPlayer({
             controls
             preload="metadata"
             aria-label={titleFor(track)}
-            className="block h-12 w-full"
+            className="block h-12 w-full scheme-light dark:scheme-dark"
             onEnded={() => {
               if (index + 1 < disc.tracks.length) play(index + 1)
             }}
