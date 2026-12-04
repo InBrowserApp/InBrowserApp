@@ -4,6 +4,8 @@ Choose or drop one or more audio files. Press Play to listen to the first file, 
 
 Use **Add files** to extend the queue while listening. You can remove an individual file or use **Clear queue** to start again.
 
+The playback queue shows embedded titles and artists from files such as MP3, FLAC, and M4A. The current track can show its embedded cover art. If a file has no readable title, the player uses its filename.
+
 ## Which audio formats can I play?
 
 Common formats include MP3, WAV, FLAC, AAC, M4A, Ogg Vorbis, and Opus. The player can also open AIFF, WMA, Monkey’s Audio (APE), and WavPack (WV). Try it when you need to check a voice recording, listen to a lossless album, or open an older audio file.

@@ -4,6 +4,8 @@ Pilih atau seret dan lepas satu atau beberapa file audio. Tekan Putar untuk mend
 
 Pilih **Tambahkan file** untuk menambah isi antrean sambil mendengarkan. Anda dapat menghapus file satu per satu atau memilih **Kosongkan antrean** untuk memulai lagi.
 
+Antrean putar menampilkan judul trek dan nama artis yang tersimpan dalam file seperti MP3, FLAC, dan M4A. Pemutar dapat menampilkan gambar sampul yang tersimpan dalam file trek yang sedang diputar. Jika judul trek tidak dapat dibaca, pemutar akan menggunakan nama file.
+
 ## Format audio apa saja yang dapat diputar?
 
 Format yang umum antara lain MP3, WAV, FLAC, AAC, M4A, Ogg Vorbis, dan Opus. Pemutar juga bisa membuka AIFF, WMA, Monkey’s Audio (APE), dan WavPack (WV). Gunakan untuk memeriksa rekaman suara, mendengarkan album lossless, atau membuka file audio lama.

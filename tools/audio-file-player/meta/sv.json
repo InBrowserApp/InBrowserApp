@@ -1,4 +1,4 @@
 {
   "name": "Ljudspelare",
-  "description": "Spela upp lokala MP3-, WAV-, FLAC-, M4A-, WMA- och APE-filer i webbläsaren. Släpp flera filer för att skapa en uppspelningskö utan att ladda upp dem."
+  "description": "Spela upp MP3, WAV, FLAC, M4A, WMA och APE lokalt. Skapa en uppspelningskö och se inbäddade spårtitlar, artister och omslag utan att ladda upp filerna."
 }

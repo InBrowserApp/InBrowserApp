@@ -8,6 +8,8 @@ export const tool = defineTool({
     "music player",
     "local audio",
     "playlist",
+    "cover art",
+    "audio tags",
     "mp3",
     "wav",
     "flac",
@@ -24,5 +26,6 @@ export const tool = defineTool({
     "bin-cue-player",
     "lossless-audio-converter",
     "media-info-viewer",
+    "mp3-tag-editor",
   ],
 })
