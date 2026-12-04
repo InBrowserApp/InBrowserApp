@@ -2,7 +2,7 @@ import { FloatType } from "three"
 import { EXRLoader } from "three/addons/loaders/EXRLoader.js"
 import { HDRLoader } from "three/addons/loaders/HDRLoader.js"
 
-export type ImageInfo = {
+type ImageInfo = {
   format: "OpenEXR" | "Radiance HDR"
   width: number
   height: number
