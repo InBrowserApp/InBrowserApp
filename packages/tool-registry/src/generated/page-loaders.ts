@@ -519,6 +519,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "knitting-crochet-chart-maker": () =>
     import("@tool/knitting-crochet-chart-maker/page"),
   "korean-romanization": () => import("@tool/korean-romanization/page"),
+  "kra-viewer": () => import("@tool/kra-viewer/page"),
   "ksuid-generator": () => import("@tool/ksuid-generator/page"),
   "kubernetes-yaml-validator": () =>
     import("@tool/kubernetes-yaml-validator/page"),

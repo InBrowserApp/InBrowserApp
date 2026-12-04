@@ -1,0 +1,19 @@
+{
+  "open": "Åpne KRA-fil",
+  "replace": "Bytt fil",
+  "clear": "Lukk fil",
+  "reader": "Krita KRA-viser",
+  "privacy": "Filen blir i nettleseren.",
+  "focus": "Vis i fullskjerm",
+  "exitFocus": "Avslutt fullskjerm",
+  "releaseFile": "Slipp for å åpne filen",
+  "dropHint": "Slipp en Krita-fil (.kra) her",
+  "example": "Prøv et eksempel",
+  "loading": "Åpner Krita-dokumentet…",
+  "invalid": "Kunne ikke lese det lagrede bildet. Sjekk at filen er et gyldig Krita-dokument.",
+  "missing": "Dokumentet mangler et lagret bilde med sammenslåtte lag. Åpne dokumentet i Krita og eksporter det som PNG.",
+  "artwork": "Lagret bilde med sammenslåtte lag",
+  "fit": "Tilpass til visningen",
+  "actualSize": "Faktisk størrelse",
+  "download": "Last ned PNG"
+}

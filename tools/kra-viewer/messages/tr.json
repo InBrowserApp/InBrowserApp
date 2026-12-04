@@ -1,0 +1,19 @@
+{
+  "open": "KRA dosyası aç",
+  "replace": "Dosyayı değiştir",
+  "clear": "Dosyayı kapat",
+  "reader": "Krita KRA Görüntüleyici",
+  "privacy": "Dosyanız bu tarayıcıda kalır.",
+  "focus": "Tam ekrana geç",
+  "exitFocus": "Tam ekrandan çık",
+  "releaseFile": "Dosyayı açmak için bırakın",
+  "dropHint": "Krita .kra dosyasını buraya bırakın",
+  "example": "Bir örnek deneyin",
+  "loading": "Krita belgesi açılıyor…",
+  "invalid": "Kaydedilen görsel okunamadı. Dosyanın geçerli bir Krita belgesi olduğundan emin olun.",
+  "missing": "Bu belgede birleştirilmiş görsel yok. Belgeyi Krita’da açın ve PNG olarak dışa aktarın.",
+  "artwork": "Birleştirilmiş görsel",
+  "fit": "Ekrana sığdır",
+  "actualSize": "Gerçek boyut",
+  "download": "PNG indir"
+}

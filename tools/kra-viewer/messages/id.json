@@ -1,0 +1,19 @@
+{
+  "open": "Buka file KRA",
+  "replace": "Ganti file",
+  "clear": "Tutup file",
+  "reader": "Penampil Krita KRA",
+  "privacy": "File tetap berada di browser Anda.",
+  "focus": "Masuk layar penuh",
+  "exitFocus": "Keluar dari layar penuh",
+  "releaseFile": "Lepaskan untuk membuka file",
+  "dropHint": "Letakkan file Krita .kra di sini",
+  "example": "Coba contoh",
+  "loading": "Membuka dokumen Krita…",
+  "invalid": "Gambar yang tersimpan tidak dapat dibaca. Pastikan file merupakan dokumen Krita yang valid.",
+  "missing": "Dokumen ini tidak memiliki gambar gabungan yang tersimpan. Buka kembali di Krita dan ekspor sebagai PNG.",
+  "artwork": "Gambar gabungan yang tersimpan",
+  "fit": "Sesuaikan tampilan",
+  "actualSize": "Ukuran sebenarnya",
+  "download": "Unduh PNG"
+}

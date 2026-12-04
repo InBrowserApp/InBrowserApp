@@ -1,0 +1,19 @@
+{
+  "open": "Otwórz plik KRA",
+  "replace": "Zastąp plik",
+  "clear": "Zamknij plik",
+  "reader": "Przeglądarka plików KRA (Krita)",
+  "privacy": "Plik pozostaje w przeglądarce.",
+  "focus": "Włącz pełny ekran",
+  "exitFocus": "Wyłącz pełny ekran",
+  "releaseFile": "Upuść, aby otworzyć plik",
+  "dropHint": "Upuść tutaj plik Krita (.kra)",
+  "example": "Wypróbuj przykład",
+  "loading": "Otwieranie dokumentu Krita…",
+  "invalid": "Nie udało się odczytać zapisanego obrazu. Sprawdź, czy plik jest poprawnym dokumentem Krita.",
+  "missing": "Dokument nie zawiera zapisanego obrazu z połączonymi warstwami. Otwórz go w programie Krita i wyeksportuj do PNG.",
+  "artwork": "Zapisany obraz z połączonymi warstwami",
+  "fit": "Dopasuj do widoku",
+  "actualSize": "Rzeczywisty rozmiar",
+  "download": "Pobierz PNG"
+}

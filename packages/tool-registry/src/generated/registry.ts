@@ -55158,6 +55158,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["chinese-to-pinyin", "slug-generator"],
   },
   {
+    slug: "kra-viewer",
+    category: "image",
+    icon: "file-image",
+    tags: [
+      "kra",
+      "krita",
+      "image",
+      "viewer",
+      "mergedimage",
+      "png",
+      "composite",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ملفات KRA من Krita",
+        description:
+          "افتح ملفات Krita بامتداد ‎.kra عبر الإنترنت. عاين الرسم المحفوظ، وتحقّق من أبعاده وشفافيته، ونزّل صورة PNG المدمجة الأصلية. تبقى الملفات في متصفحك.",
+      },
+      de: {
+        name: "Krita-KRA-Betrachter",
+        description:
+          "Öffne Krita-Dateien (.kra) online. Sieh dir das gespeicherte Bild an, prüfe seine Abmessungen und Transparenz und lade das eingebettete PNG herunter. Dateien bleiben in deinem Browser.",
+      },
+      en: {
+        name: "Krita KRA Viewer",
+        description:
+          "Open Krita .kra files online. Preview the saved artwork, check its dimensions and transparency, and download the original merged PNG. Files stay in your browser.",
+      },
+      es: {
+        name: "Visor KRA de Krita",
+        description:
+          "Abre archivos .kra de Krita en línea. Previsualiza la ilustración guardada, comprueba sus dimensiones y transparencias y descarga el PNG original con las capas combinadas. Los archivos se quedan en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse de fichiers KRA de Krita",
+        description:
+          "Ouvrez les fichiers .kra de Krita en ligne. Affichez l’image enregistrée, vérifiez ses dimensions et sa transparence, puis téléchargez le PNG fusionné d’origine. Vos fichiers restent dans votre navigateur.",
+      },
+      he: {
+        name: "מציג קובצי KRA של Krita",
+        description:
+          "פתחו קובצי Krita בסיומת ‎.kra באינטרנט. צפו ביצירה שנשמרה, בדקו את ממדיה ואת השקיפות שלה והורידו את תמונת ה־PNG הממוזגת המקורית. הקבצים נשארים בדפדפן.",
+      },
+      hi: {
+        name: "Krita KRA व्यूअर",
+        description:
+          "Krita की .kra फ़ाइलें ऑनलाइन खोलें। सेव किया गया चित्र देखें, उसके पिक्सेल आयाम और पारदर्शिता जाँचें, और दिखाई देने वाली लेयर को मिलाकर बनी मूल PNG डाउनलोड करें। फ़ाइलें आपके ब्राउज़र में ही रहती हैं।",
+      },
+      id: {
+        name: "Penampil Krita KRA",
+        description:
+          "Buka file Krita .kra secara online. Pratinjau karya yang tersimpan, periksa dimensi dan transparansi, lalu unduh PNG gabungan asli. File diproses di browser Anda.",
+      },
+      it: {
+        name: "Visualizzatore KRA di Krita",
+        description:
+          "Apri online i file .kra di Krita. Visualizza l’immagine salvata, controlla dimensioni e trasparenza e scarica il PNG composito originale. I file restano nel browser.",
+      },
+      ja: {
+        name: "Krita KRA ビューアー",
+        description:
+          "Krita の .kra ファイルをオンラインで開き、保存済みの作品をプレビュー。画像サイズや透明部分を確認し、結合済みの元の PNG をダウンロードできます。ファイルはブラウザ内で処理されます。",
+      },
+      ko: {
+        name: "Krita KRA 뷰어",
+        description:
+          "Krita .kra 파일을 온라인으로 여세요. 저장된 작품을 미리 보고 크기와 투명도를 확인한 뒤 원본 병합 PNG를 다운로드할 수 있습니다. 파일은 브라우저에서 처리됩니다.",
+      },
+      ms: {
+        name: "Pemapar Fail KRA Krita",
+        description:
+          "Buka fail .kra Krita dalam talian. Lihat karya yang disimpan, semak dimensi dan ketelusannya, serta muat turun PNG gabungan asal. Fail kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "Krita KRA-viewer",
+        description:
+          "Open .kra-bestanden van Krita online. Bekijk de opgeslagen afbeelding, controleer de afmetingen en transparantie en download het oorspronkelijke PNG-bestand met de samengevoegde lagen. Je bestanden blijven in je browser.",
+      },
+      no: {
+        name: "Krita KRA-viser",
+        description:
+          "Åpne Krita-filer (.kra) på nett. Se det lagrede bildet, sjekk bildestørrelsen og gjennomsiktigheten, og last ned den innebygde PNG-filen. Filene blir i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka plików KRA (Krita)",
+        description:
+          "Otwieraj pliki Krita (.kra) online. Oglądaj zapisaną grafikę, sprawdzaj jej wymiary i przezroczystość oraz pobieraj osadzony plik PNG. Pliki pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de KRA do Krita",
+        description:
+          "Abra arquivos .kra do Krita online. Confira a arte salva, suas dimensões e áreas transparentes e baixe o PNG original com as camadas combinadas. Os arquivos ficam no navegador.",
+      },
+      ru: {
+        name: "Просмотр KRA (Krita)",
+        description:
+          "Открывайте файлы Krita (.kra) онлайн. Просматривайте сохранённое изображение, проверяйте его размер и прозрачность и скачивайте встроенный PNG. Файлы остаются в браузере.",
+      },
+      sv: {
+        name: "Krita KRA-visare",
+        description:
+          "Öppna .kra-filer från Krita online. Förhandsvisa den sparade bilden, kontrollera mått och transparens och ladda ner den ursprungliga PNG-filen med sammanslagna lager. Filerna stannar i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดู Krita KRA",
+        description:
+          "เปิดไฟล์ Krita .kra ออนไลน์ ดูตัวอย่างผลงานที่บันทึกไว้ ตรวจสอบขนาดและความโปร่งใส และดาวน์โหลด PNG ที่รวมเลเยอร์แล้ว ไฟล์จะได้รับการประมวลผลในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Krita KRA Görüntüleyici",
+        description:
+          "Krita .kra dosyalarını çevrimiçi açın. Çizimin önizlemesine bakın, boyutlarını ve şeffaflığını kontrol edin, katmanların birleştirildiği özgün PNG’yi indirin. Dosyalarınız tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Trình xem Krita KRA",
+        description:
+          "Mở tệp Krita .kra trực tuyến. Xem trước tác phẩm đã lưu, kiểm tra kích thước và độ trong suốt, rồi tải ảnh PNG hợp nhất gốc. Tệp được xử lý trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Krita KRA 查看器",
+        description:
+          "在线打开 Krita .kra 文件，预览已保存的作品，检查尺寸和透明度，并下载原始合成 PNG。文件留在您的浏览器中处理。",
+      },
+      "zh-TW": {
+        name: "Krita KRA 檢視器",
+        description:
+          "在線上開啟 Krita .kra 檔案。預覽已儲存的作品、查看尺寸和透明區域，並下載原始合併 PNG。檔案只在瀏覽器內處理。",
+      },
+    },
+    relatedTools: ["psd-viewer", "image-viewer", "archive-viewer"],
+  },
+  {
     slug: "ksuid-generator",
     category: "developer",
     icon: "lock",
@@ -165857,6 +165989,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedTools: ["chinese-to-pinyin", "slug-generator"],
+  },
+  "kra-viewer": {
+    slug: "kra-viewer",
+    category: "image",
+    icon: "file-image",
+    tags: [
+      "kra",
+      "krita",
+      "image",
+      "viewer",
+      "mergedimage",
+      "png",
+      "composite",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ملفات KRA من Krita",
+        description:
+          "افتح ملفات Krita بامتداد ‎.kra عبر الإنترنت. عاين الرسم المحفوظ، وتحقّق من أبعاده وشفافيته، ونزّل صورة PNG المدمجة الأصلية. تبقى الملفات في متصفحك.",
+      },
+      de: {
+        name: "Krita-KRA-Betrachter",
+        description:
+          "Öffne Krita-Dateien (.kra) online. Sieh dir das gespeicherte Bild an, prüfe seine Abmessungen und Transparenz und lade das eingebettete PNG herunter. Dateien bleiben in deinem Browser.",
+      },
+      en: {
+        name: "Krita KRA Viewer",
+        description:
+          "Open Krita .kra files online. Preview the saved artwork, check its dimensions and transparency, and download the original merged PNG. Files stay in your browser.",
+      },
+      es: {
+        name: "Visor KRA de Krita",
+        description:
+          "Abre archivos .kra de Krita en línea. Previsualiza la ilustración guardada, comprueba sus dimensiones y transparencias y descarga el PNG original con las capas combinadas. Los archivos se quedan en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse de fichiers KRA de Krita",
+        description:
+          "Ouvrez les fichiers .kra de Krita en ligne. Affichez l’image enregistrée, vérifiez ses dimensions et sa transparence, puis téléchargez le PNG fusionné d’origine. Vos fichiers restent dans votre navigateur.",
+      },
+      he: {
+        name: "מציג קובצי KRA של Krita",
+        description:
+          "פתחו קובצי Krita בסיומת ‎.kra באינטרנט. צפו ביצירה שנשמרה, בדקו את ממדיה ואת השקיפות שלה והורידו את תמונת ה־PNG הממוזגת המקורית. הקבצים נשארים בדפדפן.",
+      },
+      hi: {
+        name: "Krita KRA व्यूअर",
+        description:
+          "Krita की .kra फ़ाइलें ऑनलाइन खोलें। सेव किया गया चित्र देखें, उसके पिक्सेल आयाम और पारदर्शिता जाँचें, और दिखाई देने वाली लेयर को मिलाकर बनी मूल PNG डाउनलोड करें। फ़ाइलें आपके ब्राउज़र में ही रहती हैं।",
+      },
+      id: {
+        name: "Penampil Krita KRA",
+        description:
+          "Buka file Krita .kra secara online. Pratinjau karya yang tersimpan, periksa dimensi dan transparansi, lalu unduh PNG gabungan asli. File diproses di browser Anda.",
+      },
+      it: {
+        name: "Visualizzatore KRA di Krita",
+        description:
+          "Apri online i file .kra di Krita. Visualizza l’immagine salvata, controlla dimensioni e trasparenza e scarica il PNG composito originale. I file restano nel browser.",
+      },
+      ja: {
+        name: "Krita KRA ビューアー",
+        description:
+          "Krita の .kra ファイルをオンラインで開き、保存済みの作品をプレビュー。画像サイズや透明部分を確認し、結合済みの元の PNG をダウンロードできます。ファイルはブラウザ内で処理されます。",
+      },
+      ko: {
+        name: "Krita KRA 뷰어",
+        description:
+          "Krita .kra 파일을 온라인으로 여세요. 저장된 작품을 미리 보고 크기와 투명도를 확인한 뒤 원본 병합 PNG를 다운로드할 수 있습니다. 파일은 브라우저에서 처리됩니다.",
+      },
+      ms: {
+        name: "Pemapar Fail KRA Krita",
+        description:
+          "Buka fail .kra Krita dalam talian. Lihat karya yang disimpan, semak dimensi dan ketelusannya, serta muat turun PNG gabungan asal. Fail kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "Krita KRA-viewer",
+        description:
+          "Open .kra-bestanden van Krita online. Bekijk de opgeslagen afbeelding, controleer de afmetingen en transparantie en download het oorspronkelijke PNG-bestand met de samengevoegde lagen. Je bestanden blijven in je browser.",
+      },
+      no: {
+        name: "Krita KRA-viser",
+        description:
+          "Åpne Krita-filer (.kra) på nett. Se det lagrede bildet, sjekk bildestørrelsen og gjennomsiktigheten, og last ned den innebygde PNG-filen. Filene blir i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka plików KRA (Krita)",
+        description:
+          "Otwieraj pliki Krita (.kra) online. Oglądaj zapisaną grafikę, sprawdzaj jej wymiary i przezroczystość oraz pobieraj osadzony plik PNG. Pliki pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de KRA do Krita",
+        description:
+          "Abra arquivos .kra do Krita online. Confira a arte salva, suas dimensões e áreas transparentes e baixe o PNG original com as camadas combinadas. Os arquivos ficam no navegador.",
+      },
+      ru: {
+        name: "Просмотр KRA (Krita)",
+        description:
+          "Открывайте файлы Krita (.kra) онлайн. Просматривайте сохранённое изображение, проверяйте его размер и прозрачность и скачивайте встроенный PNG. Файлы остаются в браузере.",
+      },
+      sv: {
+        name: "Krita KRA-visare",
+        description:
+          "Öppna .kra-filer från Krita online. Förhandsvisa den sparade bilden, kontrollera mått och transparens och ladda ner den ursprungliga PNG-filen med sammanslagna lager. Filerna stannar i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดู Krita KRA",
+        description:
+          "เปิดไฟล์ Krita .kra ออนไลน์ ดูตัวอย่างผลงานที่บันทึกไว้ ตรวจสอบขนาดและความโปร่งใส และดาวน์โหลด PNG ที่รวมเลเยอร์แล้ว ไฟล์จะได้รับการประมวลผลในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Krita KRA Görüntüleyici",
+        description:
+          "Krita .kra dosyalarını çevrimiçi açın. Çizimin önizlemesine bakın, boyutlarını ve şeffaflığını kontrol edin, katmanların birleştirildiği özgün PNG’yi indirin. Dosyalarınız tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Trình xem Krita KRA",
+        description:
+          "Mở tệp Krita .kra trực tuyến. Xem trước tác phẩm đã lưu, kiểm tra kích thước và độ trong suốt, rồi tải ảnh PNG hợp nhất gốc. Tệp được xử lý trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Krita KRA 查看器",
+        description:
+          "在线打开 Krita .kra 文件，预览已保存的作品，检查尺寸和透明度，并下载原始合成 PNG。文件留在您的浏览器中处理。",
+      },
+      "zh-TW": {
+        name: "Krita KRA 檢視器",
+        description:
+          "在線上開啟 Krita .kra 檔案。預覽已儲存的作品、查看尺寸和透明區域，並下載原始合併 PNG。檔案只在瀏覽器內處理。",
+      },
+    },
+    relatedTools: ["psd-viewer", "image-viewer", "archive-viewer"],
   },
   "ksuid-generator": {
     slug: "ksuid-generator",

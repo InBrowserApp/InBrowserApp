@@ -1,0 +1,19 @@
+{
+  "open": "Mở tệp KRA",
+  "replace": "Đổi tệp",
+  "clear": "Đóng tệp",
+  "reader": "Trình xem Krita KRA",
+  "privacy": "Tệp của bạn được giữ trong trình duyệt.",
+  "focus": "Bật toàn màn hình",
+  "exitFocus": "Thoát toàn màn hình",
+  "releaseFile": "Thả tệp để mở",
+  "dropHint": "Thả tệp Krita .kra vào đây",
+  "example": "Thử ví dụ",
+  "loading": "Đang mở tài liệu Krita…",
+  "invalid": "Không thể đọc ảnh đã lưu. Hãy kiểm tra xem tệp có phải là tài liệu Krita hợp lệ không.",
+  "missing": "Tài liệu này không có ảnh tổng hợp đã lưu. Hãy mở lại bằng Krita và xuất ảnh PNG.",
+  "artwork": "Ảnh tổng hợp đã lưu",
+  "fit": "Vừa khung xem",
+  "actualSize": "Kích thước thực",
+  "download": "Tải PNG xuống"
+}

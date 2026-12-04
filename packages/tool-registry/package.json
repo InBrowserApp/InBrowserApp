@@ -427,6 +427,7 @@
     "@tool/kml-viewer": "workspace:*",
     "@tool/knitting-crochet-chart-maker": "workspace:*",
     "@tool/korean-romanization": "workspace:*",
+    "@tool/kra-viewer": "workspace:*",
     "@tool/ksuid-generator": "workspace:*",
     "@tool/kubernetes-yaml-validator": "workspace:*",
     "@tool/las-laz-point-cloud-thinner": "workspace:*",

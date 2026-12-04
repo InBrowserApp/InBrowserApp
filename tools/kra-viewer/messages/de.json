@@ -1,0 +1,19 @@
+{
+  "open": "KRA-Datei öffnen",
+  "replace": "Datei ersetzen",
+  "clear": "Datei schließen",
+  "reader": "Krita-KRA-Betrachter",
+  "privacy": "Deine Datei bleibt in deinem Browser.",
+  "focus": "Vollbild öffnen",
+  "exitFocus": "Vollbild verlassen",
+  "releaseFile": "Zum Öffnen loslassen",
+  "dropHint": "Krita-Datei (.kra) hier ablegen",
+  "example": "Beispiel ausprobieren",
+  "loading": "Krita-Dokument wird geöffnet …",
+  "invalid": "Das gespeicherte Bild konnte nicht gelesen werden. Prüfe, ob die Datei ein gültiges Krita-Dokument ist.",
+  "missing": "Dieses Dokument enthält kein gespeichertes Gesamtbild. Öffne es erneut in Krita und exportiere es als PNG.",
+  "artwork": "Gespeichertes Gesamtbild",
+  "fit": "An Ansicht anpassen",
+  "actualSize": "Tatsächliche Größe",
+  "download": "PNG herunterladen"
+}

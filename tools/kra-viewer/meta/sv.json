@@ -1,0 +1,4 @@
+{
+  "name": "Krita KRA-visare",
+  "description": "Öppna .kra-filer från Krita online. Förhandsvisa den sparade bilden, kontrollera mått och transparens och ladda ner den ursprungliga PNG-filen med sammanslagna lager. Filerna stannar i webbläsaren."
+}
