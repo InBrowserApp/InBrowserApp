@@ -150,7 +150,14 @@ export function Player({
             playsInline
             preload="auto"
             className="block size-full object-contain"
-            onLoadedData={(event) => setLoaded(event.currentTarget.currentSrc)}
+            onLoadedData={({ currentTarget }) => {
+              if (
+                url &&
+                currentTarget.readyState >= currentTarget.HAVE_CURRENT_DATA
+              ) {
+                setLoaded(url)
+              }
+            }}
             onDurationChange={(event) => {
               const value = event.currentTarget.duration
               setDuration(Number.isFinite(value) ? value : 0)
