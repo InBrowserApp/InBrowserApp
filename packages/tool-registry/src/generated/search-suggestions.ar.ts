@@ -213,6 +213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "asciidoc-viewer",
   },
   {
+    category: "video",
+    name: "معاينة ترجمة ASS وSSA",
+    slug: "ass-subtitle-preview",
+  },
+  {
     category: "audio",
     name: "توحيد جهارة الصوت",
     slug: "audio-loudness-normalizer",

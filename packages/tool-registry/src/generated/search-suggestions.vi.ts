@@ -213,6 +213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "asciidoc-viewer",
   },
   {
+    category: "video",
+    name: "Xem trước phụ đề ASS & SSA",
+    slug: "ass-subtitle-preview",
+  },
+  {
     category: "audio",
     name: "Chuẩn hóa âm lượng (LUFS)",
     slug: "audio-loudness-normalizer",

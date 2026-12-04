@@ -213,6 +213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "asciidoc-viewer",
   },
   {
+    category: "video",
+    name: "ASS ve SSA Altyazı Önizleme",
+    slug: "ass-subtitle-preview",
+  },
+  {
     category: "audio",
     name: "Ses Yüksekliğini Normalleştirme",
     slug: "audio-loudness-normalizer",

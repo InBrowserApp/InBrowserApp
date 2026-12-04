@@ -1106,6 +1106,9 @@ catalogs:
     iso-639-1:
       specifier: 3.1.7
       version: 3.1.7
+    jassub:
+      specifier: 2.5.38
+      version: 2.5.38
     jmespath:
       specifier: ^0.16.0
       version: 0.16.0
@@ -1552,6 +1555,7 @@ patchedDependencies:
   foliate-js@1.0.1: d0bc6b9699dd4d50d9a64bc548f0687f1f0b92f3b2faa0141c75cb96ddb03236
   gdal3.js@2.8.1: 3f1c962b2c6d396b900fa52f4bfdb5e85088ebdf0eec614adb176dc346e5da62
   hyparquet@1.33.1: f8440c629287acafd8c426b011ccffd5bf88e0cb818750dcc80629f628594830
+  jassub@2.5.38: cce59fa04e6cbdb66db0dde2c1d360d43f0f36f2bcf22f0d3303e8eb4ed41bf6
   netcdfjs@4.0.0: 89f37df226967b8a75241310e9419b83559f20201ce9a1d0d8ecd392d6ddb514
   pst-extractor@1.12.0: ee34e8a5a1d302df017bcf193c98d8fc0315ecae3f0781bb5118ac2dcda4fe52
   rork-plist@0.7.0: 17092b8fe40b359a5cad6d863d254640c53b55418ef6d218b1685272ec20099c
@@ -2889,6 +2893,9 @@ importers:
       '@tool/asciidoc-viewer':
         specifier: workspace:*
         version: link:../../tools/asciidoc-viewer
+      '@tool/ass-subtitle-preview':
+        specifier: workspace:*
+        version: link:../../tools/ass-subtitle-preview
       '@tool/audio-loudness-normalizer':
         specifier: workspace:*
         version: link:../../tools/audio-loudness-normalizer
@@ -6562,6 +6569,33 @@ importers:
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+
+  tools/ass-subtitle-preview:
+    dependencies:
+      '@workspace/libreoffice':
+        specifier: workspace:*
+        version: link:../../packages/lib/libreoffice
+      '@workspace/subtitles':
+        specifier: workspace:*
+        version: link:../../packages/lib/subtitles
+      '@workspace/tool-sdk':
+        specifier: workspace:*
+        version: link:../../packages/tool-sdk
+      '@workspace/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      astro:
+        specifier: 'catalog:'
+        version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+      jassub:
+        specifier: 'catalog:'
+        version: 2.5.38(patch_hash=cce59fa04e6cbdb66db0dde2c1d360d43f0f36f2bcf22f0d3303e8eb4ed41bf6)
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
 
   tools/audio-loudness-normalizer:
     dependencies:
@@ -33927,6 +33961,9 @@ packages:
   abort-error@1.0.2:
     resolution: {integrity: sha512-lVgvB2NyPLqbXXhVmXcYFTC1x5K7CiVdPgdY7LGgFQWC8506oN01sPN3i9cl9ynuwF4iJ0TS9exnR7cZ9FuX4w==}
 
+  abslink@1.3.1:
+    resolution: {integrity: sha512-ukFoU6q/RBMjoC7fu0Zx2+eVH2QFMfV+aJ2cI3Ypl0Shm0ikGjZ0T2VN0xvLl0a8imhWqvfVrqu2n2Ml3eSMyQ==}
+
   accepts@1.3.8:
     resolution: {integrity: sha512-PYAthTa2m2VKxuvSD3DPC/Gy+U+sOA1LAuT8mkmRuvw+NACSaeXEQ+NHcVF7rONl6qcaxV3Uuemwawk+7+SJLw==}
     engines: {node: '>= 0.6'}
@@ -36386,6 +36423,9 @@ packages:
   it-to-buffer@5.0.0:
     resolution: {integrity: sha512-DyinWj+79wxFDQNiPZcmV8Fz2PJFOcM3KRRN4GiZiIdEfxO11cCkrZJMfUMrxryy+rLoNhAfh1bpoVUFHPR6pQ==}
 
+  jassub@2.5.38:
+    resolution: {integrity: sha512-JlWOEobmIPLlAquiD3kEdzkyNVh8HH9nFnMhBKHmh7ORPLuqBW9VPFpUDub0rwI7KvHXHF01t7EOWo96YfWsvg==}
+
   jiti@2.7.0:
     resolution: {integrity: sha512-AC/7JofJvZGrrneWNaEnJeOLUx+JlGt7tNa0wZiRPT4MY1wmfKjt2+6O2p2uz2+skll8OZZmJMNqeke7kKbNgQ==}
     hasBin: true
@@ -36568,6 +36608,9 @@ packages:
 
   lerc@3.0.0:
     resolution: {integrity: sha512-Rm4J/WaHhRa93nCN2mwWDZFoRVF18G1f47C+kvQWyHGEZxFpTUi73p7lMVSAndyxGt6lJ2/CFbOcf9ra5p8aww==}
+
+  lfa-ponyfill@1.1.1:
+    resolution: {integrity: sha512-Had4tsGEHtIj58MRtf6SlubNDltxinxMSdxIn1GdwrWbye8TD+pZ+D6qKETnJ9+vQOfG9q/Ds4WUPskhyAMp5Q==}
 
   lib-r-math.js@3.0.3:
     resolution: {integrity: sha512-K40leTAm+IkAD0UwG1PqFhQwPa5kDbhQgo5MzmKnsO6eBi8Efgc/lG4NFl/PlARWNGcBhw3VLlNAQgZC62uKmA==}
@@ -38210,6 +38253,9 @@ packages:
 
   run-series@1.1.9:
     resolution: {integrity: sha512-Arc4hUN896vjkqCYrUXquBFtRZdv1PfLbTYP71efP6butxyQ0kWpiNJyAgsxscmQg1cqvHY32/UCBzXedTpU2g==}
+
+  rvfc-polyfill@1.0.8:
+    resolution: {integrity: sha512-uA+0wwTkZ4OT8v45pfDfH+7Yq8mY6MvNngiF5Sq6VBgjJsvsfgt7Q18cyZqZjfAhW9rhkgXPX0cW0R9uw7yElA==}
 
   rw@1.3.3:
     resolution: {integrity: sha512-PdhdWy89SiZogBLaw42zdeqtRJ//zFd2PgQavcICDUgJT5oW10QCRKbJ6bg4r0/UY2M6BWd5tkxuGFRvCkgfHQ==}
@@ -44459,6 +44505,8 @@ snapshots:
 
   abort-error@1.0.2: {}
 
+  abslink@1.3.1: {}
+
   accepts@1.3.8:
     dependencies:
       mime-types: 2.1.35
@@ -47182,6 +47230,13 @@ snapshots:
     dependencies:
       uint8arrays: 6.1.1
 
+  jassub@2.5.38(patch_hash=cce59fa04e6cbdb66db0dde2c1d360d43f0f36f2bcf22f0d3303e8eb4ed41bf6):
+    dependencies:
+      abslink: 1.3.1
+      lfa-ponyfill: 1.1.1
+      rvfc-polyfill: 1.0.8
+      throughput: 1.0.2
+
   jiti@2.7.0: {}
 
   jmespath@0.16.0: {}
@@ -47363,6 +47418,8 @@ snapshots:
   leaflet@1.9.4: {}
 
   lerc@3.0.0: {}
+
+  lfa-ponyfill@1.1.1: {}
 
   lib-r-math.js@3.0.3: {}
 
@@ -49307,6 +49364,8 @@ snapshots:
       queue-microtask: 1.2.3
 
   run-series@1.1.9: {}
+
+  rvfc-polyfill@1.0.8: {}
 
   rw@1.3.3: {}
 

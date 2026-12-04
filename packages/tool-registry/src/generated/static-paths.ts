@@ -3866,6 +3866,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ass-subtitle-preview",
+    language: "ar",
+  },
+  {
+    slug: "ass-subtitle-preview",
+    language: "de",
+  },
+  {
+    slug: "ass-subtitle-preview",
+    language: "en",
+  },
+  {
+    slug: "ass-subtitle-preview",
+    language: "es",
+  },
+  {
+    slug: "ass-subtitle-preview",
+    language: "fr",
+  },
+  {
+    slug: "ass-subtitle-preview",
+    language: "he",
+  },
+  {
+    slug: "ass-subtitle-preview",
+    language: "hi",
+  },
+  {
+    slug: "ass-subtitle-preview",
+    language: "id",
+  },
+  {
+    slug: "ass-subtitle-preview",
+    language: "it",
+  },
+  {
+    slug: "ass-subtitle-preview",
+    language: "ja",
+  },
+  {
+    slug: "ass-subtitle-preview",
+    language: "ko",
+  },
+  {
+    slug: "ass-subtitle-preview",
+    language: "ms",
+  },
+  {
+    slug: "ass-subtitle-preview",
+    language: "nl",
+  },
+  {
+    slug: "ass-subtitle-preview",
+    language: "no",
+  },
+  {
+    slug: "ass-subtitle-preview",
+    language: "pl",
+  },
+  {
+    slug: "ass-subtitle-preview",
+    language: "pt",
+  },
+  {
+    slug: "ass-subtitle-preview",
+    language: "ru",
+  },
+  {
+    slug: "ass-subtitle-preview",
+    language: "sv",
+  },
+  {
+    slug: "ass-subtitle-preview",
+    language: "th",
+  },
+  {
+    slug: "ass-subtitle-preview",
+    language: "tr",
+  },
+  {
+    slug: "ass-subtitle-preview",
+    language: "vi",
+  },
+  {
+    slug: "ass-subtitle-preview",
+    language: "zh-CN",
+  },
+  {
+    slug: "ass-subtitle-preview",
+    language: "zh-TW",
+  },
+  {
     slug: "audio-loudness-normalizer",
     language: "ar",
   },

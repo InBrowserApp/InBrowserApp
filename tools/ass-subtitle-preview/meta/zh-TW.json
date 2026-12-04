@@ -1,0 +1,4 @@
+{
+  "name": "ASS 與 SSA 字幕預覽",
+  "description": "在瀏覽器中預覽影片上的 ASS 和 SSA 樣式字幕。使用 libass 檢查位置、字型、外框和動畫效果。"
+}

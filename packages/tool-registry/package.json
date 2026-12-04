@@ -49,6 +49,7 @@
     "@tool/asciidoc-to-html-converter": "workspace:*",
     "@tool/asciidoc-to-pdf-converter": "workspace:*",
     "@tool/asciidoc-viewer": "workspace:*",
+    "@tool/ass-subtitle-preview": "workspace:*",
     "@tool/audio-loudness-normalizer": "workspace:*",
     "@tool/audio-noise-reduction": "workspace:*",
     "@tool/audio-pitch-analyzer": "workspace:*",

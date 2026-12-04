@@ -213,6 +213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "asciidoc-viewer",
   },
   {
+    category: "video",
+    name: "Anteprima sottotitoli ASS e SSA",
+    slug: "ass-subtitle-preview",
+  },
+  {
     category: "audio",
     name: "Normalizza l’audio in LUFS",
     slug: "audio-loudness-normalizer",

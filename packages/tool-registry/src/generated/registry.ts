@@ -5541,6 +5541,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["asciidoc-to-html-converter", "asciidoc-to-pdf-converter"],
   },
   {
+    slug: "ass-subtitle-preview",
+    category: "video",
+    secondaryCategories: ["text"],
+    icon: "captions",
+    tags: [
+      "ass",
+      "ssa",
+      "substation alpha",
+      "subtitle",
+      "subtitle preview",
+      "libass",
+      "fonts",
+    ],
+    locales: {
+      ar: {
+        name: "معاينة ترجمة ASS وSSA",
+        description:
+          "عاين ترجمات .ass و.ssa المنسّقة على فيديو في متصفحك. تحقّق من المواضع والخطوط والحدود والتأثيرات المتحركة باستخدام libass.",
+      },
+      de: {
+        name: "ASS- und SSA-Untertitelvorschau",
+        description:
+          "Sieh dir gestaltete .ass- und .ssa-Untertitel auf einem Video im Browser an. Prüfe Position, Schriftarten, Konturen und animierte Effekte mit libass.",
+      },
+      en: {
+        name: "ASS & SSA Subtitle Preview",
+        description:
+          "Preview styled .ass and .ssa subtitles on a video in your browser. Check positioning, fonts, outlines, and animated effects with libass.",
+      },
+      es: {
+        name: "Vista previa de subtítulos ASS y SSA",
+        description:
+          "Previsualiza subtítulos .ass y .ssa con estilo sobre un vídeo en el navegador. Comprueba la posición, las fuentes, los contornos y los efectos animados con libass.",
+      },
+      fr: {
+        name: "Aperçu de sous-titres ASS et SSA",
+        description:
+          "Prévisualisez des sous-titres .ass et .ssa stylisés sur une vidéo dans votre navigateur. Vérifiez leur position, leurs polices, leurs contours et leurs effets animés avec libass.",
+      },
+      he: {
+        name: "תצוגה מקדימה של כתוביות ASS ו-SSA",
+        description:
+          "הציגו כתוביות .ass ו-.ssa מעוצבות על גבי וידאו בדפדפן. בדקו מיקום, גופנים, קווי מתאר ואפקטים מונפשים באמצעות libass.",
+      },
+      hi: {
+        name: "ASS और SSA उपशीर्षक प्रीव्यू",
+        description:
+          "अपने ब्राउज़र में वीडियो पर स्टाइल किए गए .ass और .ssa उपशीर्षकों का प्रीव्यू देखें। libass से स्थिति, फ़ॉन्ट, आउटलाइन और एनिमेटेड प्रभाव जाँचें।",
+      },
+      id: {
+        name: "Pratinjau Subtitle ASS & SSA",
+        description:
+          "Pratinjau subtitle .ass dan .ssa bergaya pada video di browser. Periksa posisi, font, garis tepi, dan efek animasi dengan libass.",
+      },
+      it: {
+        name: "Anteprima sottotitoli ASS e SSA",
+        description:
+          "Visualizza l’anteprima di sottotitoli .ass e .ssa con stile su un video nel browser. Controlla posizione, caratteri, contorni ed effetti animati con libass.",
+      },
+      ja: {
+        name: "ASS・SSA 字幕プレビュー",
+        description:
+          "ブラウザーで動画にスタイル付きの .ass・.ssa 字幕を表示します。libass で位置、フォント、縁取り、アニメーション効果を確認できます。",
+      },
+      ko: {
+        name: "ASS 및 SSA 자막 미리보기",
+        description:
+          "브라우저에서 스타일이 적용된 .ass 및 .ssa 자막을 영상과 함께 미리 보세요. libass로 위치, 글꼴, 테두리와 애니메이션 효과를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pratonton Sari Kata ASS & SSA",
+        description:
+          "Pratonton sari kata .ass dan .ssa bergaya pada video dalam pelayar anda. Semak kedudukan, fon, garis luar dan kesan animasi dengan libass.",
+      },
+      nl: {
+        name: "Voorvertoning van ASS- en SSA-ondertitels",
+        description:
+          "Bekijk vormgegeven .ass- en .ssa-ondertitels op een video in je browser. Controleer plaatsing, lettertypen, randen en geanimeerde effecten met libass.",
+      },
+      no: {
+        name: "Forhåndsvisning av ASS- og SSA-undertekster",
+        description:
+          "Forhåndsvis formaterte .ass- og .ssa-undertekster på en video i nettleseren. Kontroller plassering, skrifttyper, konturer og animerte effekter med libass.",
+      },
+      pl: {
+        name: "Podgląd napisów ASS i SSA",
+        description:
+          "Wyświetl podgląd stylizowanych napisów .ass i .ssa na wideo w przeglądarce. Sprawdź położenie, czcionki, obrysy i animowane efekty za pomocą libass.",
+      },
+      pt: {
+        name: "Prévia de legendas ASS e SSA",
+        description:
+          "Veja legendas .ass e .ssa estilizadas sobre um vídeo no navegador. Confira posicionamento, fontes, contornos e efeitos animados com libass.",
+      },
+      ru: {
+        name: "Предпросмотр субтитров ASS и SSA",
+        description:
+          "Просматривайте стилизованные субтитры .ass и .ssa поверх видео в браузере. Проверяйте положение, шрифты, контуры и анимированные эффекты с помощью libass.",
+      },
+      sv: {
+        name: "Förhandsvisning av ASS- och SSA-undertexter",
+        description:
+          "Förhandsvisa formaterade .ass- och .ssa-undertexter på en video i webbläsaren. Kontrollera placering, typsnitt, konturer och animerade effekter med libass.",
+      },
+      th: {
+        name: "ดูตัวอย่างคำบรรยาย ASS และ SSA",
+        description:
+          "ดูตัวอย่างคำบรรยาย .ass และ .ssa ที่จัดรูปแบบไว้บนวิดีโอในเบราว์เซอร์ ตรวจสอบตำแหน่ง ฟอนต์ เส้นขอบ และเอฟเฟกต์เคลื่อนไหวด้วย libass",
+      },
+      tr: {
+        name: "ASS ve SSA Altyazı Önizleme",
+        description:
+          "Stilli .ass ve .ssa altyazılarını tarayıcınızda bir video üzerinde önizleyin. Konumlandırmayı, yazı tiplerini, dış çizgileri ve hareketli efektleri libass ile kontrol edin.",
+      },
+      vi: {
+        name: "Xem trước phụ đề ASS & SSA",
+        description:
+          "Xem trước phụ đề .ass và .ssa có định dạng trên video trong trình duyệt. Kiểm tra vị trí, phông chữ, đường viền và hiệu ứng chuyển động bằng libass.",
+      },
+      "zh-CN": {
+        name: "ASS 和 SSA 字幕预览",
+        description:
+          "在浏览器中预览视频上的 ASS 和 SSA 样式字幕。使用 libass 检查位置、字体、描边和动画效果。",
+      },
+      "zh-TW": {
+        name: "ASS 與 SSA 字幕預覽",
+        description:
+          "在瀏覽器中預覽影片上的 ASS 和 SSA 樣式字幕。使用 libass 檢查位置、字型、外框和動畫效果。",
+      },
+    },
+    relatedGroups: ["video-subtitles"],
+    relatedTools: [
+      "subtitle-converter",
+      "subtitle-drift-fixer",
+      "subtitle-checker",
+    ],
+  },
+  {
     slug: "audio-loudness-normalizer",
     category: "audio",
     icon: "volume-2",
@@ -115842,6 +115980,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["asciidoc"],
     relatedTools: ["asciidoc-to-html-converter", "asciidoc-to-pdf-converter"],
+  },
+  "ass-subtitle-preview": {
+    slug: "ass-subtitle-preview",
+    category: "video",
+    secondaryCategories: ["text"],
+    icon: "captions",
+    tags: [
+      "ass",
+      "ssa",
+      "substation alpha",
+      "subtitle",
+      "subtitle preview",
+      "libass",
+      "fonts",
+    ],
+    locales: {
+      ar: {
+        name: "معاينة ترجمة ASS وSSA",
+        description:
+          "عاين ترجمات .ass و.ssa المنسّقة على فيديو في متصفحك. تحقّق من المواضع والخطوط والحدود والتأثيرات المتحركة باستخدام libass.",
+      },
+      de: {
+        name: "ASS- und SSA-Untertitelvorschau",
+        description:
+          "Sieh dir gestaltete .ass- und .ssa-Untertitel auf einem Video im Browser an. Prüfe Position, Schriftarten, Konturen und animierte Effekte mit libass.",
+      },
+      en: {
+        name: "ASS & SSA Subtitle Preview",
+        description:
+          "Preview styled .ass and .ssa subtitles on a video in your browser. Check positioning, fonts, outlines, and animated effects with libass.",
+      },
+      es: {
+        name: "Vista previa de subtítulos ASS y SSA",
+        description:
+          "Previsualiza subtítulos .ass y .ssa con estilo sobre un vídeo en el navegador. Comprueba la posición, las fuentes, los contornos y los efectos animados con libass.",
+      },
+      fr: {
+        name: "Aperçu de sous-titres ASS et SSA",
+        description:
+          "Prévisualisez des sous-titres .ass et .ssa stylisés sur une vidéo dans votre navigateur. Vérifiez leur position, leurs polices, leurs contours et leurs effets animés avec libass.",
+      },
+      he: {
+        name: "תצוגה מקדימה של כתוביות ASS ו-SSA",
+        description:
+          "הציגו כתוביות .ass ו-.ssa מעוצבות על גבי וידאו בדפדפן. בדקו מיקום, גופנים, קווי מתאר ואפקטים מונפשים באמצעות libass.",
+      },
+      hi: {
+        name: "ASS और SSA उपशीर्षक प्रीव्यू",
+        description:
+          "अपने ब्राउज़र में वीडियो पर स्टाइल किए गए .ass और .ssa उपशीर्षकों का प्रीव्यू देखें। libass से स्थिति, फ़ॉन्ट, आउटलाइन और एनिमेटेड प्रभाव जाँचें।",
+      },
+      id: {
+        name: "Pratinjau Subtitle ASS & SSA",
+        description:
+          "Pratinjau subtitle .ass dan .ssa bergaya pada video di browser. Periksa posisi, font, garis tepi, dan efek animasi dengan libass.",
+      },
+      it: {
+        name: "Anteprima sottotitoli ASS e SSA",
+        description:
+          "Visualizza l’anteprima di sottotitoli .ass e .ssa con stile su un video nel browser. Controlla posizione, caratteri, contorni ed effetti animati con libass.",
+      },
+      ja: {
+        name: "ASS・SSA 字幕プレビュー",
+        description:
+          "ブラウザーで動画にスタイル付きの .ass・.ssa 字幕を表示します。libass で位置、フォント、縁取り、アニメーション効果を確認できます。",
+      },
+      ko: {
+        name: "ASS 및 SSA 자막 미리보기",
+        description:
+          "브라우저에서 스타일이 적용된 .ass 및 .ssa 자막을 영상과 함께 미리 보세요. libass로 위치, 글꼴, 테두리와 애니메이션 효과를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pratonton Sari Kata ASS & SSA",
+        description:
+          "Pratonton sari kata .ass dan .ssa bergaya pada video dalam pelayar anda. Semak kedudukan, fon, garis luar dan kesan animasi dengan libass.",
+      },
+      nl: {
+        name: "Voorvertoning van ASS- en SSA-ondertitels",
+        description:
+          "Bekijk vormgegeven .ass- en .ssa-ondertitels op een video in je browser. Controleer plaatsing, lettertypen, randen en geanimeerde effecten met libass.",
+      },
+      no: {
+        name: "Forhåndsvisning av ASS- og SSA-undertekster",
+        description:
+          "Forhåndsvis formaterte .ass- og .ssa-undertekster på en video i nettleseren. Kontroller plassering, skrifttyper, konturer og animerte effekter med libass.",
+      },
+      pl: {
+        name: "Podgląd napisów ASS i SSA",
+        description:
+          "Wyświetl podgląd stylizowanych napisów .ass i .ssa na wideo w przeglądarce. Sprawdź położenie, czcionki, obrysy i animowane efekty za pomocą libass.",
+      },
+      pt: {
+        name: "Prévia de legendas ASS e SSA",
+        description:
+          "Veja legendas .ass e .ssa estilizadas sobre um vídeo no navegador. Confira posicionamento, fontes, contornos e efeitos animados com libass.",
+      },
+      ru: {
+        name: "Предпросмотр субтитров ASS и SSA",
+        description:
+          "Просматривайте стилизованные субтитры .ass и .ssa поверх видео в браузере. Проверяйте положение, шрифты, контуры и анимированные эффекты с помощью libass.",
+      },
+      sv: {
+        name: "Förhandsvisning av ASS- och SSA-undertexter",
+        description:
+          "Förhandsvisa formaterade .ass- och .ssa-undertexter på en video i webbläsaren. Kontrollera placering, typsnitt, konturer och animerade effekter med libass.",
+      },
+      th: {
+        name: "ดูตัวอย่างคำบรรยาย ASS และ SSA",
+        description:
+          "ดูตัวอย่างคำบรรยาย .ass และ .ssa ที่จัดรูปแบบไว้บนวิดีโอในเบราว์เซอร์ ตรวจสอบตำแหน่ง ฟอนต์ เส้นขอบ และเอฟเฟกต์เคลื่อนไหวด้วย libass",
+      },
+      tr: {
+        name: "ASS ve SSA Altyazı Önizleme",
+        description:
+          "Stilli .ass ve .ssa altyazılarını tarayıcınızda bir video üzerinde önizleyin. Konumlandırmayı, yazı tiplerini, dış çizgileri ve hareketli efektleri libass ile kontrol edin.",
+      },
+      vi: {
+        name: "Xem trước phụ đề ASS & SSA",
+        description:
+          "Xem trước phụ đề .ass và .ssa có định dạng trên video trong trình duyệt. Kiểm tra vị trí, phông chữ, đường viền và hiệu ứng chuyển động bằng libass.",
+      },
+      "zh-CN": {
+        name: "ASS 和 SSA 字幕预览",
+        description:
+          "在浏览器中预览视频上的 ASS 和 SSA 样式字幕。使用 libass 检查位置、字体、描边和动画效果。",
+      },
+      "zh-TW": {
+        name: "ASS 與 SSA 字幕預覽",
+        description:
+          "在瀏覽器中預覽影片上的 ASS 和 SSA 樣式字幕。使用 libass 檢查位置、字型、外框和動畫效果。",
+      },
+    },
+    relatedGroups: ["video-subtitles"],
+    relatedTools: [
+      "subtitle-converter",
+      "subtitle-drift-fixer",
+      "subtitle-checker",
+    ],
   },
   "audio-loudness-normalizer": {
     slug: "audio-loudness-normalizer",
