@@ -1,0 +1,4 @@
+{
+  "name": "KiCad 檢視器",
+  "description": "在線上開啟 KiCad PCB（.kicad_pcb）和原理圖（.kicad_sch）檔案。放大查看電路細節，並顯示或隱藏電路板圖層。檔案只在瀏覽器內處理。"
+}

@@ -1,0 +1,22 @@
+{
+  "open": "Open KiCad file",
+  "replace": "Change file",
+  "clear": "Close file",
+  "reader": "KiCad viewer",
+  "privacy": "Your file stays in your browser.",
+  "focus": "Enter full-screen view",
+  "exitFocus": "Exit full-screen view",
+  "releaseFile": "Drop the file to open it",
+  "dropHint": "Drop a .kicad_pcb or .kicad_sch file here",
+  "boardExample": "Try a PCB example",
+  "schematicExample": "Try a schematic example",
+  "loading": "Opening KiCad file…",
+  "invalid": "This KiCad file could not be opened. Choose a complete .kicad_pcb or .kicad_sch file saved by KiCad 6 or later.",
+  "webgl": "This browser needs WebGL 2 to display a PCB. Enable hardware acceleration or try a browser with WebGL 2 support.",
+  "board": "PCB layout",
+  "schematic": "Schematic",
+  "layers": "PCB layers",
+  "zoomIn": "Zoom in",
+  "zoomOut": "Zoom out",
+  "fit": "Fit to view"
+}

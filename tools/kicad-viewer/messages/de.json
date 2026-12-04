@@ -1,0 +1,22 @@
+{
+  "open": "KiCad-Datei öffnen",
+  "replace": "Datei wechseln",
+  "clear": "Datei schließen",
+  "reader": "KiCad-Betrachter",
+  "privacy": "Deine Datei bleibt in deinem Browser.",
+  "focus": "Vollbild öffnen",
+  "exitFocus": "Vollbild verlassen",
+  "releaseFile": "Zum Öffnen loslassen",
+  "dropHint": ".kicad_pcb- oder .kicad_sch-Datei hier ablegen",
+  "boardExample": "Platinenbeispiel ausprobieren",
+  "schematicExample": "Schaltplanbeispiel ausprobieren",
+  "loading": "KiCad-Datei wird geöffnet …",
+  "invalid": "Diese KiCad-Datei konnte nicht geöffnet werden. Wähle eine vollständige .kicad_pcb- oder .kicad_sch-Datei aus KiCad 6 oder neuer.",
+  "webgl": "Für die Anzeige einer Leiterplatte benötigt der Browser WebGL 2. Aktiviere die Hardwarebeschleunigung oder verwende einen Browser mit WebGL 2.",
+  "board": "Leiterplattenlayout",
+  "schematic": "Schaltplan",
+  "layers": "Leiterplattenlagen",
+  "zoomIn": "Vergrößern",
+  "zoomOut": "Verkleinern",
+  "fit": "An Ansicht anpassen"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "KiCad Viewer",
+  "description": "Open KiCad PCB (.kicad_pcb) and schematic (.kicad_sch) files online. Zoom in on circuit details and show or hide board layers. Files stay in your browser."
+}

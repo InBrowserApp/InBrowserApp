@@ -1,0 +1,4 @@
+{
+  "name": "Penampil KiCad",
+  "description": "Buka file PCB (.kicad_pcb) dan skematik (.kicad_sch) KiCad secara online. Perbesar detail rangkaian dan tampilkan atau sembunyikan lapisan PCB. File diproses di browser Anda."
+}

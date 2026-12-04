@@ -1,0 +1,4 @@
+{
+  "name": "KiCad-viewer",
+  "description": "Open KiCad-printplaten (.kicad_pcb) en schakelschema’s (.kicad_sch) online. Zoom in op details van de schakeling en toon of verberg printplaatlagen. Bestanden blijven in je browser."
+}

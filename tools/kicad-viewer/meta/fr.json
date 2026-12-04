@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse KiCad",
+  "description": "Ouvrez les fichiers de circuit imprimé (.kicad_pcb) et de schéma (.kicad_sch) de KiCad en ligne. Zoomez sur les détails du circuit et affichez ou masquez les couches du PCB. Vos fichiers restent dans votre navigateur."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore KiCad",
+  "description": "Apri online file PCB (.kicad_pcb) e schemi elettrici (.kicad_sch) di KiCad. Ingrandisci per esaminare i dettagli del circuito e mostra o nascondi gli strati della scheda. I file restano nel browser."
+}

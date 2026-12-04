@@ -1,0 +1,4 @@
+{
+  "name": "Visualizador de KiCad",
+  "description": "Abra arquivos de placas PCB do KiCad (.kicad_pcb) e esquemas elétricos (.kicad_sch) online. Amplie os detalhes do circuito e mostre ou oculte as camadas da placa. Os arquivos ficam no navegador."
+}

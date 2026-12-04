@@ -1,0 +1,4 @@
+{
+  "name": "KiCad Görüntüleyici",
+  "description": "KiCad PCB (.kicad_pcb) ve şematik (.kicad_sch) dosyalarını çevrimiçi açın. Devre ayrıntılarını yakınlaştırın ve kart katmanlarını açıp kapatın. Dosyalar tarayıcınızda kalır."
+}

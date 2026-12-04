@@ -1,0 +1,22 @@
+{
+  "open": "Åpne KiCad-fil",
+  "replace": "Bytt fil",
+  "clear": "Lukk fil",
+  "reader": "KiCad-viser",
+  "privacy": "Filen blir i nettleseren.",
+  "focus": "Vis i fullskjerm",
+  "exitFocus": "Avslutt fullskjerm",
+  "releaseFile": "Slipp for å åpne filen",
+  "dropHint": "Slipp en .kicad_pcb- eller .kicad_sch-fil her",
+  "boardExample": "Prøv et kretskorteksempel",
+  "schematicExample": "Prøv et skjemaeksempel",
+  "loading": "Åpner KiCad-filen…",
+  "invalid": "Kunne ikke åpne KiCad-filen. Velg en fullstendig .kicad_pcb- eller .kicad_sch-fil lagret i KiCad 6 eller nyere.",
+  "webgl": "Nettleseren trenger WebGL 2 for å vise kretskortet. Slå på maskinvareakselerasjon eller prøv en nettleser som støtter WebGL 2.",
+  "board": "Kretskortlayout",
+  "schematic": "Kretsskjema",
+  "layers": "Kretskortlag",
+  "zoomIn": "Zoom inn",
+  "zoomOut": "Zoom ut",
+  "fit": "Tilpass til visningen"
+}

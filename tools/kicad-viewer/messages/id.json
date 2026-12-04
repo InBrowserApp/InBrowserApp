@@ -1,0 +1,22 @@
+{
+  "open": "Buka file KiCad",
+  "replace": "Ganti file",
+  "clear": "Tutup file",
+  "reader": "Penampil KiCad",
+  "privacy": "File tetap berada di browser Anda.",
+  "focus": "Masuk layar penuh",
+  "exitFocus": "Keluar dari layar penuh",
+  "releaseFile": "Lepaskan untuk membuka file",
+  "dropHint": "Letakkan file .kicad_pcb atau .kicad_sch di sini",
+  "boardExample": "Coba contoh PCB",
+  "schematicExample": "Coba contoh skematik",
+  "loading": "Membuka file KiCad…",
+  "invalid": "File KiCad ini tidak dapat dibuka. Pilih file .kicad_pcb atau .kicad_sch lengkap yang disimpan dengan KiCad 6 atau versi lebih baru.",
+  "webgl": "Browser memerlukan WebGL 2 untuk menampilkan PCB. Aktifkan akselerasi perangkat keras atau coba browser yang mendukung WebGL 2.",
+  "board": "Tata letak PCB",
+  "schematic": "Skematik",
+  "layers": "Lapisan PCB",
+  "zoomIn": "Perbesar",
+  "zoomOut": "Perkecil",
+  "fit": "Sesuaikan tampilan"
+}

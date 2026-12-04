@@ -1,0 +1,22 @@
+{
+  "open": "KiCad ファイルを開く",
+  "replace": "ファイルを変更",
+  "clear": "ファイルを閉じる",
+  "reader": "KiCad ビューアー",
+  "privacy": "ファイルはブラウザ内で処理されます。",
+  "focus": "全画面表示",
+  "exitFocus": "全画面表示を終了",
+  "releaseFile": "ドロップしてファイルを開く",
+  "dropHint": ".kicad_pcb または .kicad_sch ファイルをここにドロップ",
+  "boardExample": "PCB のサンプルを試す",
+  "schematicExample": "回路図のサンプルを試す",
+  "loading": "KiCad ファイルを開いています…",
+  "invalid": "この KiCad ファイルを開けませんでした。KiCad 6 以降で保存された完全な .kicad_pcb または .kicad_sch ファイルを選択してください。",
+  "webgl": "基板の表示には WebGL 2 が必要です。ハードウェアアクセラレーションを有効にするか、WebGL 2 に対応したブラウザをお試しください。",
+  "board": "PCB レイアウト",
+  "schematic": "回路図",
+  "layers": "PCB レイヤー",
+  "zoomIn": "拡大",
+  "zoomOut": "縮小",
+  "fit": "画面に合わせる"
+}

@@ -1,0 +1,22 @@
+{
+  "open": "開啟 KiCad 檔案",
+  "replace": "更換檔案",
+  "clear": "關閉檔案",
+  "reader": "KiCad 檢視器",
+  "privacy": "檔案只會保留在瀏覽器中。",
+  "focus": "進入全螢幕檢視",
+  "exitFocus": "結束全螢幕檢視",
+  "releaseFile": "放開檔案即可開啟",
+  "dropHint": "將 .kicad_pcb 或 .kicad_sch 檔案拖放到這裡",
+  "boardExample": "試用 PCB 範例",
+  "schematicExample": "試用原理圖範例",
+  "loading": "正在開啟 KiCad 檔案…",
+  "invalid": "無法開啟此 KiCad 檔案。請選擇由 KiCad 6 或更新版本儲存的完整 .kicad_pcb 或 .kicad_sch 檔案。",
+  "webgl": "此瀏覽器需要 WebGL 2 才能顯示 PCB。請啟用硬體加速，或改用支援 WebGL 2 的瀏覽器。",
+  "board": "PCB 佈局",
+  "schematic": "原理圖",
+  "layers": "PCB 圖層",
+  "zoomIn": "放大",
+  "zoomOut": "縮小",
+  "fit": "符合檢視範圍"
+}

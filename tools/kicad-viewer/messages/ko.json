@@ -1,0 +1,22 @@
+{
+  "open": "KiCad 파일 열기",
+  "replace": "파일 변경",
+  "clear": "파일 닫기",
+  "reader": "KiCad 뷰어",
+  "privacy": "파일은 브라우저에 그대로 유지됩니다.",
+  "focus": "전체 화면 보기",
+  "exitFocus": "전체 화면 보기 종료",
+  "releaseFile": "파일을 놓아 열기",
+  "dropHint": ".kicad_pcb 또는 .kicad_sch 파일을 여기에 놓으세요",
+  "boardExample": "PCB 예제 사용해 보기",
+  "schematicExample": "회로도 예제 사용해 보기",
+  "loading": "KiCad 파일을 여는 중…",
+  "invalid": "이 KiCad 파일을 열 수 없습니다. KiCad 6 이상에서 저장한 완전한 .kicad_pcb 또는 .kicad_sch 파일을 선택하세요.",
+  "webgl": "PCB를 표시하려면 이 브라우저에 WebGL 2가 필요합니다. 하드웨어 가속을 켜거나 WebGL 2를 지원하는 브라우저를 사용하세요.",
+  "board": "PCB 레이아웃",
+  "schematic": "회로도",
+  "layers": "PCB 레이어",
+  "zoomIn": "확대",
+  "zoomOut": "축소",
+  "fit": "화면에 맞추기"
+}
