@@ -63,7 +63,7 @@ test("converts multiple formats, displays successes beside a failed source, and 
   expect(screen.queryByLabelText(messages.bitrate)).toBeNull()
   expect(screen.getByText(first.name)).toBeTruthy()
   fireEvent.click(
-    screen.getAllByRole("button", { name: messages.download, exact: true })[0]!
+    screen.getAllByRole("button", { name: messages.download })[0]!
   )
   expect(downloadBlob).toHaveBeenCalledWith(first, first.name)
 
