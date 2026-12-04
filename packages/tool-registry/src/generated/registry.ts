@@ -54631,6 +54631,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["mouse-tester"],
   },
   {
+    slug: "kicad-viewer",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "cpu",
+    tags: [
+      "kicad",
+      "kicad_pcb",
+      "kicad_sch",
+      "pcb",
+      "circuit board",
+      "schematic",
+      "ecad",
+      "copper layers",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ملفات KiCad",
+        description:
+          "افتح ملفات لوحات الدوائر المطبوعة (‎.kicad_pcb) والمخططات الكهربائية (‎.kicad_sch) من KiCad عبر الإنترنت. كبّر تفاصيل الدائرة وأظهر طبقات اللوحة أو أخفها. تبقى الملفات في متصفحك.",
+      },
+      de: {
+        name: "KiCad-Betrachter",
+        description:
+          "Öffne KiCad-Platinenlayouts (.kicad_pcb) und Schaltpläne (.kicad_sch) online. Prüfe Schaltungsdetails und blende Leiterplattenlagen ein oder aus. Dateien bleiben in deinem Browser.",
+      },
+      en: {
+        name: "KiCad Viewer",
+        description:
+          "Open KiCad PCB (.kicad_pcb) and schematic (.kicad_sch) files online. Zoom in on circuit details and show or hide board layers. Files stay in your browser.",
+      },
+      es: {
+        name: "Visor de KiCad",
+        description:
+          "Abre archivos de placas PCB de KiCad (.kicad_pcb) y esquemas (.kicad_sch) en línea. Amplía los detalles del circuito y muestra u oculta las capas de la placa. Los archivos se quedan en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse KiCad",
+        description:
+          "Ouvrez les fichiers de circuit imprimé (.kicad_pcb) et de schéma (.kicad_sch) de KiCad en ligne. Zoomez sur les détails du circuit et affichez ou masquez les couches du PCB. Vos fichiers restent dans votre navigateur.",
+      },
+      he: {
+        name: "מציג קובצי KiCad",
+        description:
+          "פתחו באינטרנט קובצי מעגל מודפס (‎.kicad_pcb) וסכמות חשמליות (‎.kicad_sch) של KiCad. הגדילו את תצוגת פרטי המעגל והציגו או הסתירו שכבות בלוח. הקבצים נשארים בדפדפן.",
+      },
+      hi: {
+        name: "KiCad व्यूअर",
+        description:
+          "KiCad की PCB (.kicad_pcb) और स्कीमैटिक (.kicad_sch) फ़ाइलें ऑनलाइन खोलें। सर्किट के बारीक हिस्से ज़ूम करके देखें और बोर्ड की लेयर दिखाएँ या छिपाएँ। फ़ाइलें आपके ब्राउज़र में ही रहती हैं।",
+      },
+      id: {
+        name: "Penampil KiCad",
+        description:
+          "Buka file PCB (.kicad_pcb) dan skematik (.kicad_sch) KiCad secara online. Perbesar detail rangkaian dan tampilkan atau sembunyikan lapisan PCB. File diproses di browser Anda.",
+      },
+      it: {
+        name: "Visualizzatore KiCad",
+        description:
+          "Apri online file PCB (.kicad_pcb) e schemi elettrici (.kicad_sch) di KiCad. Ingrandisci per esaminare i dettagli del circuito e mostra o nascondi gli strati della scheda. I file restano nel browser.",
+      },
+      ja: {
+        name: "KiCad ビューアー",
+        description:
+          "KiCad の PCB（.kicad_pcb）と回路図（.kicad_sch）ファイルをオンラインで開きます。回路の詳細を拡大し、基板レイヤーの表示を切り替えられます。ファイルはブラウザ内で処理されます。",
+      },
+      ko: {
+        name: "KiCad 뷰어",
+        description:
+          "KiCad PCB(.kicad_pcb)와 회로도(.kicad_sch) 파일을 온라인으로 여세요. 회로를 확대해 살펴보고 기판 레이어를 표시하거나 숨길 수 있습니다. 파일은 브라우저에서 처리됩니다.",
+      },
+      ms: {
+        name: "Pemapar KiCad",
+        description:
+          "Buka fail susun atur PCB (.kicad_pcb) dan skematik (.kicad_sch) KiCad dalam talian. Zum masuk untuk memeriksa butiran litar serta papar atau sembunyikan lapisan papan. Fail kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "KiCad-viewer",
+        description:
+          "Open KiCad-printplaten (.kicad_pcb) en schakelschema’s (.kicad_sch) online. Zoom in op details van de schakeling en toon of verberg printplaatlagen. Bestanden blijven in je browser.",
+      },
+      no: {
+        name: "KiCad-viser",
+        description:
+          "Åpne KiCad-kretskort (.kicad_pcb) og kretsskjemaer (.kicad_sch) på nett. Zoom inn på kretsdetaljer og vis eller skjul lag på kretskortet. Filene blir i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka KiCad",
+        description:
+          "Otwieraj projekty płytek KiCad (.kicad_pcb) i schematy (.kicad_sch) online. Przybliżaj szczegóły układu oraz pokazuj i ukrywaj warstwy płytki. Pliki pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de KiCad",
+        description:
+          "Abra arquivos de placas PCB do KiCad (.kicad_pcb) e esquemas elétricos (.kicad_sch) online. Amplie os detalhes do circuito e mostre ou oculte as camadas da placa. Os arquivos ficam no navegador.",
+      },
+      ru: {
+        name: "Просмотр KiCad",
+        description:
+          "Открывайте печатные платы KiCad (.kicad_pcb) и схемы (.kicad_sch) онлайн. Рассматривайте детали схем и включайте или выключайте слои платы. Файлы остаются в браузере.",
+      },
+      sv: {
+        name: "KiCad-visare",
+        description:
+          "Öppna KiCad-filer för kretskort (.kicad_pcb) och kretsscheman (.kicad_sch) online. Zooma in på kretsens detaljer och visa eller dölj kretskortets lager. Filerna stannar i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดู KiCad",
+        description:
+          "เปิดไฟล์ PCB (.kicad_pcb) และแผนผังวงจร (.kicad_sch) ของ KiCad ออนไลน์ ขยายดูรายละเอียดวงจรและแสดงหรือซ่อนเลเยอร์แผงวงจร ไฟล์จะได้รับการประมวลผลในเบราว์เซอร์",
+      },
+      tr: {
+        name: "KiCad Görüntüleyici",
+        description:
+          "KiCad PCB (.kicad_pcb) ve şematik (.kicad_sch) dosyalarını çevrimiçi açın. Devre ayrıntılarını yakınlaştırın ve kart katmanlarını açıp kapatın. Dosyalar tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Trình xem KiCad",
+        description:
+          "Mở tệp bố trí PCB KiCad (.kicad_pcb) và sơ đồ nguyên lý (.kicad_sch) trực tuyến. Phóng to để xem chi tiết mạch và bật hoặc tắt các lớp bo mạch. Tệp được xử lý trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "KiCad 查看器",
+        description:
+          "在线打开 KiCad PCB（.kicad_pcb）和原理图（.kicad_sch）文件。放大查看电路细节，显示或隐藏电路板图层。文件留在您的浏览器中处理。",
+      },
+      "zh-TW": {
+        name: "KiCad 檢視器",
+        description:
+          "在線上開啟 KiCad PCB（.kicad_pcb）和原理圖（.kicad_sch）檔案。放大查看電路細節，並顯示或隱藏電路板圖層。檔案只在瀏覽器內處理。",
+      },
+    },
+    relatedGroups: ["pcb-fabrication"],
+    relatedTools: ["gerber-viewer"],
+  },
+  {
     slug: "kml-geojson-converter",
     category: "geo",
     secondaryCategories: ["json"],
@@ -165595,6 +165730,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["input-device-tests"],
     relatedTools: ["mouse-tester"],
+  },
+  "kicad-viewer": {
+    slug: "kicad-viewer",
+    category: "3d-cad",
+    secondaryCategories: ["diagram"],
+    icon: "cpu",
+    tags: [
+      "kicad",
+      "kicad_pcb",
+      "kicad_sch",
+      "pcb",
+      "circuit board",
+      "schematic",
+      "ecad",
+      "copper layers",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ملفات KiCad",
+        description:
+          "افتح ملفات لوحات الدوائر المطبوعة (‎.kicad_pcb) والمخططات الكهربائية (‎.kicad_sch) من KiCad عبر الإنترنت. كبّر تفاصيل الدائرة وأظهر طبقات اللوحة أو أخفها. تبقى الملفات في متصفحك.",
+      },
+      de: {
+        name: "KiCad-Betrachter",
+        description:
+          "Öffne KiCad-Platinenlayouts (.kicad_pcb) und Schaltpläne (.kicad_sch) online. Prüfe Schaltungsdetails und blende Leiterplattenlagen ein oder aus. Dateien bleiben in deinem Browser.",
+      },
+      en: {
+        name: "KiCad Viewer",
+        description:
+          "Open KiCad PCB (.kicad_pcb) and schematic (.kicad_sch) files online. Zoom in on circuit details and show or hide board layers. Files stay in your browser.",
+      },
+      es: {
+        name: "Visor de KiCad",
+        description:
+          "Abre archivos de placas PCB de KiCad (.kicad_pcb) y esquemas (.kicad_sch) en línea. Amplía los detalles del circuito y muestra u oculta las capas de la placa. Los archivos se quedan en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse KiCad",
+        description:
+          "Ouvrez les fichiers de circuit imprimé (.kicad_pcb) et de schéma (.kicad_sch) de KiCad en ligne. Zoomez sur les détails du circuit et affichez ou masquez les couches du PCB. Vos fichiers restent dans votre navigateur.",
+      },
+      he: {
+        name: "מציג קובצי KiCad",
+        description:
+          "פתחו באינטרנט קובצי מעגל מודפס (‎.kicad_pcb) וסכמות חשמליות (‎.kicad_sch) של KiCad. הגדילו את תצוגת פרטי המעגל והציגו או הסתירו שכבות בלוח. הקבצים נשארים בדפדפן.",
+      },
+      hi: {
+        name: "KiCad व्यूअर",
+        description:
+          "KiCad की PCB (.kicad_pcb) और स्कीमैटिक (.kicad_sch) फ़ाइलें ऑनलाइन खोलें। सर्किट के बारीक हिस्से ज़ूम करके देखें और बोर्ड की लेयर दिखाएँ या छिपाएँ। फ़ाइलें आपके ब्राउज़र में ही रहती हैं।",
+      },
+      id: {
+        name: "Penampil KiCad",
+        description:
+          "Buka file PCB (.kicad_pcb) dan skematik (.kicad_sch) KiCad secara online. Perbesar detail rangkaian dan tampilkan atau sembunyikan lapisan PCB. File diproses di browser Anda.",
+      },
+      it: {
+        name: "Visualizzatore KiCad",
+        description:
+          "Apri online file PCB (.kicad_pcb) e schemi elettrici (.kicad_sch) di KiCad. Ingrandisci per esaminare i dettagli del circuito e mostra o nascondi gli strati della scheda. I file restano nel browser.",
+      },
+      ja: {
+        name: "KiCad ビューアー",
+        description:
+          "KiCad の PCB（.kicad_pcb）と回路図（.kicad_sch）ファイルをオンラインで開きます。回路の詳細を拡大し、基板レイヤーの表示を切り替えられます。ファイルはブラウザ内で処理されます。",
+      },
+      ko: {
+        name: "KiCad 뷰어",
+        description:
+          "KiCad PCB(.kicad_pcb)와 회로도(.kicad_sch) 파일을 온라인으로 여세요. 회로를 확대해 살펴보고 기판 레이어를 표시하거나 숨길 수 있습니다. 파일은 브라우저에서 처리됩니다.",
+      },
+      ms: {
+        name: "Pemapar KiCad",
+        description:
+          "Buka fail susun atur PCB (.kicad_pcb) dan skematik (.kicad_sch) KiCad dalam talian. Zum masuk untuk memeriksa butiran litar serta papar atau sembunyikan lapisan papan. Fail kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "KiCad-viewer",
+        description:
+          "Open KiCad-printplaten (.kicad_pcb) en schakelschema’s (.kicad_sch) online. Zoom in op details van de schakeling en toon of verberg printplaatlagen. Bestanden blijven in je browser.",
+      },
+      no: {
+        name: "KiCad-viser",
+        description:
+          "Åpne KiCad-kretskort (.kicad_pcb) og kretsskjemaer (.kicad_sch) på nett. Zoom inn på kretsdetaljer og vis eller skjul lag på kretskortet. Filene blir i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka KiCad",
+        description:
+          "Otwieraj projekty płytek KiCad (.kicad_pcb) i schematy (.kicad_sch) online. Przybliżaj szczegóły układu oraz pokazuj i ukrywaj warstwy płytki. Pliki pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de KiCad",
+        description:
+          "Abra arquivos de placas PCB do KiCad (.kicad_pcb) e esquemas elétricos (.kicad_sch) online. Amplie os detalhes do circuito e mostre ou oculte as camadas da placa. Os arquivos ficam no navegador.",
+      },
+      ru: {
+        name: "Просмотр KiCad",
+        description:
+          "Открывайте печатные платы KiCad (.kicad_pcb) и схемы (.kicad_sch) онлайн. Рассматривайте детали схем и включайте или выключайте слои платы. Файлы остаются в браузере.",
+      },
+      sv: {
+        name: "KiCad-visare",
+        description:
+          "Öppna KiCad-filer för kretskort (.kicad_pcb) och kretsscheman (.kicad_sch) online. Zooma in på kretsens detaljer och visa eller dölj kretskortets lager. Filerna stannar i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดู KiCad",
+        description:
+          "เปิดไฟล์ PCB (.kicad_pcb) และแผนผังวงจร (.kicad_sch) ของ KiCad ออนไลน์ ขยายดูรายละเอียดวงจรและแสดงหรือซ่อนเลเยอร์แผงวงจร ไฟล์จะได้รับการประมวลผลในเบราว์เซอร์",
+      },
+      tr: {
+        name: "KiCad Görüntüleyici",
+        description:
+          "KiCad PCB (.kicad_pcb) ve şematik (.kicad_sch) dosyalarını çevrimiçi açın. Devre ayrıntılarını yakınlaştırın ve kart katmanlarını açıp kapatın. Dosyalar tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Trình xem KiCad",
+        description:
+          "Mở tệp bố trí PCB KiCad (.kicad_pcb) và sơ đồ nguyên lý (.kicad_sch) trực tuyến. Phóng to để xem chi tiết mạch và bật hoặc tắt các lớp bo mạch. Tệp được xử lý trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "KiCad 查看器",
+        description:
+          "在线打开 KiCad PCB（.kicad_pcb）和原理图（.kicad_sch）文件。放大查看电路细节，显示或隐藏电路板图层。文件留在您的浏览器中处理。",
+      },
+      "zh-TW": {
+        name: "KiCad 檢視器",
+        description:
+          "在線上開啟 KiCad PCB（.kicad_pcb）和原理圖（.kicad_sch）檔案。放大查看電路細節，並顯示或隱藏電路板圖層。檔案只在瀏覽器內處理。",
+      },
+    },
+    relatedGroups: ["pcb-fabrication"],
+    relatedTools: ["gerber-viewer"],
   },
   "kml-geojson-converter": {
     slug: "kml-geojson-converter",

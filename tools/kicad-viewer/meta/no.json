@@ -1,0 +1,4 @@
+{
+  "name": "KiCad-viser",
+  "description": "Åpne KiCad-kretskort (.kicad_pcb) og kretsskjemaer (.kicad_sch) på nett. Zoom inn på kretsdetaljer og vis eller skjul lag på kretskortet. Filene blir i nettleseren."
+}

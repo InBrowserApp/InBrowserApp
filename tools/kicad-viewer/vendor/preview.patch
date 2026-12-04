@@ -1,0 +1,28 @@
+--- a/src/viewers/base/document-viewer.ts
++++ b/src/viewers/base/document-viewer.ts
+@@ -68,6 +68,8 @@
+         later(async () => {
+             log.info("Waiting for viewport");
+             await this.viewport.ready;
++            if (this.disposables.isDisposed) return;
++
+             this.viewport.bounds = this.drawing_sheet.page_bbox.grow(50);
+
+             // Position the camera and draw the scene.
+--- a/src/viewers/base/viewer.ts
++++ b/src/viewers/base/viewer.ts
+@@ -170,4 +170,4 @@
+         window.requestAnimationFrame(() => {
+-            this.on_draw();
++            if (!this.disposables.isDisposed) this.on_draw();
+         });
+     }
+--- a/src/viewers/schematic/painters/label.ts
++++ b/src/viewers/schematic/painters/label.ts
+@@ -69,5 +69,5 @@
+
+         const shape_pts = this.create_shape(l, schtext);
+-        if (shape_pts) {
++        if (shape_pts.length > 1) {
+             this.gfx.line(shape_pts, schtext.attributes.stroke_width / 10000);
+         }

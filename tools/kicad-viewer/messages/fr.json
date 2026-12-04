@@ -1,0 +1,22 @@
+{
+  "open": "Ouvrir un fichier KiCad",
+  "replace": "Changer de fichier",
+  "clear": "Fermer le fichier",
+  "reader": "Visionneuse KiCad",
+  "privacy": "Votre fichier reste dans votre navigateur.",
+  "focus": "Passer en plein écran",
+  "exitFocus": "Quitter le plein écran",
+  "releaseFile": "Déposez le fichier pour l’ouvrir",
+  "dropHint": "Déposez un fichier .kicad_pcb ou .kicad_sch ici",
+  "boardExample": "Essayer un exemple de PCB",
+  "schematicExample": "Essayer un exemple de schéma",
+  "loading": "Ouverture du fichier KiCad…",
+  "invalid": "Impossible d’ouvrir ce fichier KiCad. Choisissez un fichier .kicad_pcb ou .kicad_sch complet, enregistré avec KiCad 6 ou une version ultérieure.",
+  "webgl": "Le navigateur doit prendre en charge WebGL 2 pour afficher un PCB. Activez l’accélération matérielle ou essayez un navigateur compatible avec WebGL 2.",
+  "board": "Implantation du circuit imprimé",
+  "schematic": "Schéma électrique",
+  "layers": "Couches du circuit imprimé",
+  "zoomIn": "Zoom avant",
+  "zoomOut": "Zoom arrière",
+  "fit": "Ajuster à la vue"
+}

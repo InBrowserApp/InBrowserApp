@@ -1,0 +1,22 @@
+{
+  "open": "KiCad dosyası aç",
+  "replace": "Dosyayı değiştir",
+  "clear": "Dosyayı kapat",
+  "reader": "KiCad Görüntüleyici",
+  "privacy": "Dosyanız bu tarayıcıda kalır.",
+  "focus": "Tam ekrana geç",
+  "exitFocus": "Tam ekrandan çık",
+  "releaseFile": "Dosyayı açmak için bırakın",
+  "dropHint": ".kicad_pcb veya .kicad_sch dosyasını buraya bırakın",
+  "boardExample": "PCB örneğini dene",
+  "schematicExample": "Şematik örneğini dene",
+  "loading": "KiCad dosyası açılıyor…",
+  "invalid": "Bu KiCad dosyası açılamadı. KiCad 6 veya sonraki bir sürümde kaydedilmiş, eksiksiz bir .kicad_pcb veya .kicad_sch dosyası seçin.",
+  "webgl": "Tarayıcınızın PCB’yi görüntülemek için WebGL 2’ye ihtiyacı var. Donanım hızlandırmayı etkinleştirin veya WebGL 2’yi destekleyen bir tarayıcı deneyin.",
+  "board": "PCB yerleşimi",
+  "schematic": "Şematik",
+  "layers": "PCB katmanları",
+  "zoomIn": "Yakınlaştır",
+  "zoomOut": "Uzaklaştır",
+  "fit": "Görünüme sığdır"
+}

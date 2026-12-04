@@ -2083,6 +2083,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "keyboard-tester",
   },
   {
+    category: "3d-cad",
+    name: "KiCad-Betrachter",
+    slug: "kicad-viewer",
+  },
+  {
     category: "geo",
     name: "KML ↔ GeoJSON-Konverter",
     slug: "kml-geojson-converter",

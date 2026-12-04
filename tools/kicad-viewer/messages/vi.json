@@ -1,0 +1,22 @@
+{
+  "open": "Mở tệp KiCad",
+  "replace": "Đổi tệp",
+  "clear": "Đóng tệp",
+  "reader": "Trình xem KiCad",
+  "privacy": "Tệp của bạn được giữ trong trình duyệt.",
+  "focus": "Bật chế độ toàn màn hình",
+  "exitFocus": "Thoát chế độ toàn màn hình",
+  "releaseFile": "Thả tệp để mở",
+  "dropHint": "Thả tệp .kicad_pcb hoặc .kicad_sch vào đây",
+  "boardExample": "Thử ví dụ PCB",
+  "schematicExample": "Thử ví dụ sơ đồ nguyên lý",
+  "loading": "Đang mở tệp KiCad…",
+  "invalid": "Không thể mở tệp KiCad này. Hãy chọn tệp .kicad_pcb hoặc .kicad_sch đầy đủ được lưu bằng KiCad 6 trở lên.",
+  "webgl": "Trình duyệt này cần WebGL 2 để hiển thị PCB. Hãy bật tăng tốc phần cứng hoặc dùng trình duyệt hỗ trợ WebGL 2.",
+  "board": "Bố trí PCB",
+  "schematic": "Sơ đồ nguyên lý",
+  "layers": "Lớp PCB",
+  "zoomIn": "Phóng to",
+  "zoomOut": "Thu nhỏ",
+  "fit": "Vừa khung xem"
+}

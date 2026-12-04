@@ -1,0 +1,22 @@
+{
+  "open": "Otwórz plik KiCad",
+  "replace": "Zmień plik",
+  "clear": "Zamknij plik",
+  "reader": "Przeglądarka KiCad",
+  "privacy": "Plik pozostaje w przeglądarce.",
+  "focus": "Włącz pełny ekran",
+  "exitFocus": "Wyłącz pełny ekran",
+  "releaseFile": "Upuść, aby otworzyć plik",
+  "dropHint": "Upuść tutaj plik .kicad_pcb lub .kicad_sch",
+  "boardExample": "Otwórz przykładową płytkę",
+  "schematicExample": "Otwórz przykładowy schemat",
+  "loading": "Otwieranie pliku KiCad…",
+  "invalid": "Nie udało się otworzyć pliku KiCad. Wybierz kompletny plik .kicad_pcb lub .kicad_sch zapisany w KiCad 6 lub nowszej wersji.",
+  "webgl": "Wyświetlanie płytki w przeglądarce wymaga WebGL 2. Włącz przyspieszenie sprzętowe lub użyj przeglądarki obsługującej WebGL 2.",
+  "board": "Projekt płytki PCB",
+  "schematic": "Schemat ideowy",
+  "layers": "Warstwy płytki",
+  "zoomIn": "Przybliż",
+  "zoomOut": "Oddal",
+  "fit": "Dopasuj do widoku"
+}

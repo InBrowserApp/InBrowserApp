@@ -1,0 +1,4 @@
+{
+  "name": "KiCad 뷰어",
+  "description": "KiCad PCB(.kicad_pcb)와 회로도(.kicad_sch) 파일을 온라인으로 여세요. 회로를 확대해 살펴보고 기판 레이어를 표시하거나 숨길 수 있습니다. 파일은 브라우저에서 처리됩니다."
+}

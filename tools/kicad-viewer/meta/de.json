@@ -1,0 +1,4 @@
+{
+  "name": "KiCad-Betrachter",
+  "description": "Öffne KiCad-Platinenlayouts (.kicad_pcb) und Schaltpläne (.kicad_sch) online. Prüfe Schaltungsdetails und blende Leiterplattenlagen ein oder aus. Dateien bleiben in deinem Browser."
+}

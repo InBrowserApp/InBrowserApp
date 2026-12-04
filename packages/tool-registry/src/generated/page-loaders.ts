@@ -514,6 +514,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "keccak-hash-text-or-file": () =>
     import("@tool/keccak-hash-text-or-file/page"),
   "keyboard-tester": () => import("@tool/keyboard-tester/page"),
+  "kicad-viewer": () => import("@tool/kicad-viewer/page"),
   "kml-geojson-converter": () => import("@tool/kml-geojson-converter/page"),
   "kml-kmz-converter": () => import("@tool/kml-kmz-converter/page"),
   "kml-viewer": () => import("@tool/kml-viewer/page"),

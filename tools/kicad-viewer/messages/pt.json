@@ -1,0 +1,22 @@
+{
+  "open": "Abrir arquivo do KiCad",
+  "replace": "Trocar arquivo",
+  "clear": "Fechar arquivo",
+  "reader": "Visualizador de KiCad",
+  "privacy": "Seu arquivo fica no navegador.",
+  "focus": "Entrar em tela cheia",
+  "exitFocus": "Sair da tela cheia",
+  "releaseFile": "Solte para abrir o arquivo",
+  "dropHint": "Solte um arquivo .kicad_pcb ou .kicad_sch aqui",
+  "boardExample": "Testar um exemplo de PCB",
+  "schematicExample": "Testar um exemplo de esquema",
+  "loading": "Abrindo o arquivo do KiCad…",
+  "invalid": "Não foi possível abrir este arquivo do KiCad. Selecione um arquivo .kicad_pcb ou .kicad_sch completo, salvo no KiCad 6 ou posterior.",
+  "webgl": "Este navegador precisa de WebGL 2 para exibir uma placa PCB. Ative a aceleração de hardware ou tente um navegador compatível com WebGL 2.",
+  "board": "Layout da PCB",
+  "schematic": "Esquema elétrico",
+  "layers": "Camadas da PCB",
+  "zoomIn": "Aproximar",
+  "zoomOut": "Afastar",
+  "fit": "Ajustar à vista"
+}

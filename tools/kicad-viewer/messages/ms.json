@@ -1,0 +1,22 @@
+{
+  "open": "Buka fail KiCad",
+  "replace": "Tukar fail",
+  "clear": "Tutup fail",
+  "reader": "Pemapar KiCad",
+  "privacy": "Fail anda kekal dalam pelayar.",
+  "focus": "Masuk ke mod skrin penuh",
+  "exitFocus": "Keluar daripada mod skrin penuh",
+  "releaseFile": "Lepaskan fail untuk membukanya",
+  "dropHint": "Lepaskan fail .kicad_pcb atau .kicad_sch di sini",
+  "boardExample": "Cuba contoh PCB",
+  "schematicExample": "Cuba contoh skematik",
+  "loading": "Membuka fail KiCad…",
+  "invalid": "Fail KiCad ini tidak dapat dibuka. Pilih fail .kicad_pcb atau .kicad_sch yang lengkap dan disimpan dengan KiCad 6 atau versi yang lebih baharu.",
+  "webgl": "Pelayar ini memerlukan WebGL 2 untuk memaparkan PCB. Dayakan pecutan perkakasan atau cuba pelayar yang menyokong WebGL 2.",
+  "board": "Susun atur PCB",
+  "schematic": "Skematik",
+  "layers": "Lapisan PCB",
+  "zoomIn": "Zum masuk",
+  "zoomOut": "Zum keluar",
+  "fit": "Muatkan dalam paparan"
+}

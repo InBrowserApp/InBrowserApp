@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem KiCad",
+  "description": "Mở tệp bố trí PCB KiCad (.kicad_pcb) và sơ đồ nguyên lý (.kicad_sch) trực tuyến. Phóng to để xem chi tiết mạch và bật hoặc tắt các lớp bo mạch. Tệp được xử lý trong trình duyệt."
+}

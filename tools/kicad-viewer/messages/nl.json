@@ -1,0 +1,22 @@
+{
+  "open": "KiCad-bestand openen",
+  "replace": "Ander bestand kiezen",
+  "clear": "Bestand sluiten",
+  "reader": "KiCad-viewer",
+  "privacy": "Je bestand blijft in je browser.",
+  "focus": "Volledig scherm openen",
+  "exitFocus": "Volledig scherm verlaten",
+  "releaseFile": "Laat los om het bestand te openen",
+  "dropHint": "Sleep hier een .kicad_pcb- of .kicad_sch-bestand naartoe",
+  "boardExample": "Printplaatvoorbeeld proberen",
+  "schematicExample": "Schemavoorbeeld proberen",
+  "loading": "KiCad-bestand openen…",
+  "invalid": "Kan dit KiCad-bestand niet openen. Kies een volledig .kicad_pcb- of .kicad_sch-bestand dat is opgeslagen met KiCad 6 of later.",
+  "webgl": "Deze browser heeft WebGL 2 nodig om een printplaat weer te geven. Schakel hardwareversnelling in of probeer een browser met WebGL 2.",
+  "board": "Printplaatontwerp",
+  "schematic": "Schakelschema",
+  "layers": "Printplaatlagen",
+  "zoomIn": "Inzoomen",
+  "zoomOut": "Uitzoomen",
+  "fit": "Alles passend weergeven"
+}

@@ -14,6 +14,9 @@
     "tools/bip39-mnemonic-generator": {
       "ignoreDependencies": ["buffer"]
     },
+    "tools/kicad-viewer": {
+      "ignore": ["vendor/renderer.d.mts"]
+    },
     "tools/online-piano": {
       "ignoreBinaries": ["ffmpeg"]
     }

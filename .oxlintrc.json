@@ -81,6 +81,7 @@
     "tools/pdf-to-grayscale/engine/generated/grayscale.mjs",
     "tools/github-actions-workflow-validator/engine/vendor/wasm_exec.js",
     "tools/chd-to-bin-cue-converter/engine/vendor/chdman-worker.js",
+    "tools/kicad-viewer/vendor/renderer.mjs",
     "node_modules/**"
   ],
   "settings": {

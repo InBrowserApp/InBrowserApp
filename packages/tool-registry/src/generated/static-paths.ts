@@ -38274,6 +38274,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "kicad-viewer",
+    language: "ar",
+  },
+  {
+    slug: "kicad-viewer",
+    language: "de",
+  },
+  {
+    slug: "kicad-viewer",
+    language: "en",
+  },
+  {
+    slug: "kicad-viewer",
+    language: "es",
+  },
+  {
+    slug: "kicad-viewer",
+    language: "fr",
+  },
+  {
+    slug: "kicad-viewer",
+    language: "he",
+  },
+  {
+    slug: "kicad-viewer",
+    language: "hi",
+  },
+  {
+    slug: "kicad-viewer",
+    language: "id",
+  },
+  {
+    slug: "kicad-viewer",
+    language: "it",
+  },
+  {
+    slug: "kicad-viewer",
+    language: "ja",
+  },
+  {
+    slug: "kicad-viewer",
+    language: "ko",
+  },
+  {
+    slug: "kicad-viewer",
+    language: "ms",
+  },
+  {
+    slug: "kicad-viewer",
+    language: "nl",
+  },
+  {
+    slug: "kicad-viewer",
+    language: "no",
+  },
+  {
+    slug: "kicad-viewer",
+    language: "pl",
+  },
+  {
+    slug: "kicad-viewer",
+    language: "pt",
+  },
+  {
+    slug: "kicad-viewer",
+    language: "ru",
+  },
+  {
+    slug: "kicad-viewer",
+    language: "sv",
+  },
+  {
+    slug: "kicad-viewer",
+    language: "th",
+  },
+  {
+    slug: "kicad-viewer",
+    language: "tr",
+  },
+  {
+    slug: "kicad-viewer",
+    language: "vi",
+  },
+  {
+    slug: "kicad-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "kicad-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "kml-geojson-converter",
     language: "ar",
   },
