@@ -31,3 +31,21 @@ export function disposeModel(model: Object3D) {
   }
   for (const geometry of geometries) geometry.dispose()
 }
+
+export function clearUnavailableTextures(
+  material: Material,
+  placeholder: string
+) {
+  let cleared = false
+  for (const [key, value] of Object.entries(material)) {
+    if (
+      value instanceof Texture &&
+      (!value.image || value.image.src === placeholder)
+    ) {
+      Object.assign(material, { [key]: null })
+      value.dispose()
+      cleared = true
+    }
+  }
+  return cleared
+}

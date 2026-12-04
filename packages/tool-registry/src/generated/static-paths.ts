@@ -22818,6 +22818,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "fbx-viewer",
+    language: "ar",
+  },
+  {
+    slug: "fbx-viewer",
+    language: "de",
+  },
+  {
+    slug: "fbx-viewer",
+    language: "en",
+  },
+  {
+    slug: "fbx-viewer",
+    language: "es",
+  },
+  {
+    slug: "fbx-viewer",
+    language: "fr",
+  },
+  {
+    slug: "fbx-viewer",
+    language: "he",
+  },
+  {
+    slug: "fbx-viewer",
+    language: "hi",
+  },
+  {
+    slug: "fbx-viewer",
+    language: "id",
+  },
+  {
+    slug: "fbx-viewer",
+    language: "it",
+  },
+  {
+    slug: "fbx-viewer",
+    language: "ja",
+  },
+  {
+    slug: "fbx-viewer",
+    language: "ko",
+  },
+  {
+    slug: "fbx-viewer",
+    language: "ms",
+  },
+  {
+    slug: "fbx-viewer",
+    language: "nl",
+  },
+  {
+    slug: "fbx-viewer",
+    language: "no",
+  },
+  {
+    slug: "fbx-viewer",
+    language: "pl",
+  },
+  {
+    slug: "fbx-viewer",
+    language: "pt",
+  },
+  {
+    slug: "fbx-viewer",
+    language: "ru",
+  },
+  {
+    slug: "fbx-viewer",
+    language: "sv",
+  },
+  {
+    slug: "fbx-viewer",
+    language: "th",
+  },
+  {
+    slug: "fbx-viewer",
+    language: "tr",
+  },
+  {
+    slug: "fbx-viewer",
+    language: "vi",
+  },
+  {
+    slug: "fbx-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "fbx-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "file-checksum-verifier",
     language: "ar",
   },
