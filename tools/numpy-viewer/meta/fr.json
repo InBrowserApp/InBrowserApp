@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse NumPy NPY et NPZ",
+  "description": "Ouvrez les fichiers NumPy .npy et .npz en ligne. Consultez les dimensions, le type de données et un échantillon de valeurs de chaque tableau, y compris ceux des archives NPZ compressées."
+}

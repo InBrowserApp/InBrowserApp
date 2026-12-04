@@ -661,6 +661,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "number-base-converter": () => import("@tool/number-base-converter/page"),
   "numbers-to-xlsx-converter": () =>
     import("@tool/numbers-to-xlsx-converter/page"),
+  "numpy-viewer": () => import("@tool/numpy-viewer/page"),
   "obj-to-stl-converter": () => import("@tool/obj-to-stl-converter/page"),
   "obj-viewer": () => import("@tool/obj-viewer/page"),
   "odp-viewer": () => import("@tool/odp-viewer/page"),

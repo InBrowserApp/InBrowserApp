@@ -1,0 +1,4 @@
+{
+  "name": "NumPy NPY 和 NPZ 查看器",
+  "description": "在线打开 NumPy .npy 和 .npz 文件，查看各数组的形状、数据类型和部分数值，包括压缩 NPZ 文件中的数组。"
+}

@@ -2648,6 +2648,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "numbers-to-xlsx-converter",
   },
   {
+    category: "developer",
+    name: "โปรแกรมดู NumPy NPY และ NPZ",
+    slug: "numpy-viewer",
+  },
+  {
     category: "3d-cad",
     name: "โปรแกรมแปลง OBJ เป็น STL",
     slug: "obj-to-stl-converter",

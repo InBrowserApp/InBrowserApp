@@ -1,0 +1,4 @@
+{
+  "name": "Przeglądarka plików NumPy NPY i NPZ",
+  "description": "Otwieraj pliki NumPy .npy i .npz online. Sprawdzaj kształt, typ danych i przykładowe wartości każdej tablicy, także w skompresowanych archiwach NPZ."
+}

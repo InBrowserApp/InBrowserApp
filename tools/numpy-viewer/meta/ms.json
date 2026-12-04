@@ -1,0 +1,4 @@
+{
+  "name": "Pemapar NPY dan NPZ NumPy",
+  "description": "Buka fail NumPy .npy dan .npz dalam talian. Lihat bentuk, jenis data dan sampel nilai bagi setiap tatasusunan, termasuk tatasusunan dalam arkib NPZ termampat."
+}

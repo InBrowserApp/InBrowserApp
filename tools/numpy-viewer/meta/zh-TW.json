@@ -1,0 +1,4 @@
+{
+  "name": "NumPy NPY 與 NPZ 檢視器",
+  "description": "在線上開啟 NumPy .npy 和 .npz 檔案。查看每個陣列的形狀、資料型別和部分數值，包括壓縮 NPZ 檔案中的陣列。"
+}

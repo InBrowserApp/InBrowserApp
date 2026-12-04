@@ -1,0 +1,4 @@
+{
+  "name": "Penampil NumPy NPY & NPZ",
+  "description": "Buka file NumPy .npy dan .npz secara online. Lihat bentuk, tipe data, dan sampel nilai setiap array, termasuk array dalam arsip NPZ terkompresi."
+}

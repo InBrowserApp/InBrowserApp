@@ -536,6 +536,7 @@
     "@tool/notebook-viewer": "workspace:*",
     "@tool/number-base-converter": "workspace:*",
     "@tool/numbers-to-xlsx-converter": "workspace:*",
+    "@tool/numpy-viewer": "workspace:*",
     "@tool/obj-to-stl-converter": "workspace:*",
     "@tool/obj-viewer": "workspace:*",
     "@tool/odp-viewer": "workspace:*",
