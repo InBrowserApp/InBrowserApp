@@ -1,0 +1,19 @@
+{
+  "open": "KRA 파일 열기",
+  "replace": "파일 변경",
+  "clear": "파일 닫기",
+  "reader": "Krita KRA 뷰어",
+  "privacy": "파일은 브라우저에 그대로 유지됩니다.",
+  "focus": "전체 화면 시작",
+  "exitFocus": "전체 화면 종료",
+  "releaseFile": "파일을 놓아 열기",
+  "dropHint": "Krita .kra 파일을 여기에 끌어 놓으세요",
+  "example": "예제 사용해 보기",
+  "loading": "Krita 문서를 여는 중…",
+  "invalid": "저장된 이미지를 읽을 수 없습니다. 올바른 Krita 문서인지 확인하세요.",
+  "missing": "이 문서에는 저장된 합성 이미지가 없습니다. Krita에서 다시 열어 PNG로 내보내세요.",
+  "artwork": "저장된 합성 이미지",
+  "fit": "화면에 맞추기",
+  "actualSize": "실제 크기",
+  "download": "PNG 다운로드"
+}

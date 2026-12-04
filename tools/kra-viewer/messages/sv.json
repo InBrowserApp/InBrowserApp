@@ -1,0 +1,19 @@
+{
+  "open": "Öppna KRA-fil",
+  "replace": "Byt fil",
+  "clear": "Stäng fil",
+  "reader": "Krita KRA-visare",
+  "privacy": "Filen stannar i webbläsaren.",
+  "focus": "Visa i helskärm",
+  "exitFocus": "Avsluta helskärmsläget",
+  "releaseFile": "Släpp för att öppna filen",
+  "dropHint": "Släpp en .kra-fil från Krita här",
+  "example": "Prova ett exempel",
+  "loading": "Öppnar Krita-dokumentet…",
+  "invalid": "Det gick inte att läsa den sparade bilden. Kontrollera att filen är ett giltigt Krita-dokument.",
+  "missing": "Dokumentet saknar en sparad bild med sammanslagna lager. Öppna dokumentet i Krita igen och exportera en PNG-fil.",
+  "artwork": "Sparad bild",
+  "fit": "Anpassa till vyn",
+  "actualSize": "Verklig storlek",
+  "download": "Ladda ner PNG"
+}

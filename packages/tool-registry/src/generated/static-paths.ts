@@ -38550,6 +38550,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "kra-viewer",
+    language: "ar",
+  },
+  {
+    slug: "kra-viewer",
+    language: "de",
+  },
+  {
+    slug: "kra-viewer",
+    language: "en",
+  },
+  {
+    slug: "kra-viewer",
+    language: "es",
+  },
+  {
+    slug: "kra-viewer",
+    language: "fr",
+  },
+  {
+    slug: "kra-viewer",
+    language: "he",
+  },
+  {
+    slug: "kra-viewer",
+    language: "hi",
+  },
+  {
+    slug: "kra-viewer",
+    language: "id",
+  },
+  {
+    slug: "kra-viewer",
+    language: "it",
+  },
+  {
+    slug: "kra-viewer",
+    language: "ja",
+  },
+  {
+    slug: "kra-viewer",
+    language: "ko",
+  },
+  {
+    slug: "kra-viewer",
+    language: "ms",
+  },
+  {
+    slug: "kra-viewer",
+    language: "nl",
+  },
+  {
+    slug: "kra-viewer",
+    language: "no",
+  },
+  {
+    slug: "kra-viewer",
+    language: "pl",
+  },
+  {
+    slug: "kra-viewer",
+    language: "pt",
+  },
+  {
+    slug: "kra-viewer",
+    language: "ru",
+  },
+  {
+    slug: "kra-viewer",
+    language: "sv",
+  },
+  {
+    slug: "kra-viewer",
+    language: "th",
+  },
+  {
+    slug: "kra-viewer",
+    language: "tr",
+  },
+  {
+    slug: "kra-viewer",
+    language: "vi",
+  },
+  {
+    slug: "kra-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "kra-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "ksuid-generator",
     language: "ar",
   },

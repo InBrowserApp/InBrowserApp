@@ -1,0 +1,19 @@
+{
+  "open": "Buka fail KRA",
+  "replace": "Tukar fail",
+  "clear": "Tutup fail",
+  "reader": "Pemapar Fail KRA Krita",
+  "privacy": "Fail anda kekal dalam pelayar.",
+  "focus": "Masuk ke mod skrin penuh",
+  "exitFocus": "Keluar daripada mod skrin penuh",
+  "releaseFile": "Lepaskan fail untuk membukanya",
+  "dropHint": "Lepaskan fail .kra Krita di sini",
+  "example": "Cuba contoh",
+  "loading": "Membuka dokumen Krita…",
+  "invalid": "Imej yang disimpan tidak dapat dibaca. Pastikan fail ini ialah dokumen Krita yang sah.",
+  "missing": "Dokumen ini tidak mengandungi imej gabungan yang disimpan. Buka semula dalam Krita dan eksport sebagai PNG.",
+  "artwork": "Imej gabungan yang disimpan",
+  "fit": "Muatkan imej",
+  "actualSize": "Saiz sebenar",
+  "download": "Muat turun PNG"
+}

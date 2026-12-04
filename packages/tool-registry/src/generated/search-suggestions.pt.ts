@@ -2098,6 +2098,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "korean-romanization",
   },
   {
+    category: "image",
+    name: "Visualizador de KRA do Krita",
+    slug: "kra-viewer",
+  },
+  {
     category: "developer",
     name: "Gerador de KSUID",
     slug: "ksuid-generator",

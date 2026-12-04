@@ -1,0 +1,19 @@
+{
+  "open": "Abrir archivo KRA",
+  "replace": "Reemplazar archivo",
+  "clear": "Cerrar archivo",
+  "reader": "Visor KRA de Krita",
+  "privacy": "El archivo se queda en tu navegador.",
+  "focus": "Activar pantalla completa",
+  "exitFocus": "Salir de pantalla completa",
+  "releaseFile": "Suelta el archivo para abrirlo",
+  "dropHint": "Arrastra aquí un archivo .kra de Krita",
+  "example": "Probar un ejemplo",
+  "loading": "Abriendo el documento de Krita…",
+  "invalid": "No se pudo leer la imagen guardada. Comprueba que el archivo sea un documento válido de Krita.",
+  "missing": "Este documento no contiene una imagen con las capas combinadas. Vuelve a abrirlo en Krita y exporta un PNG.",
+  "artwork": "Imagen guardada",
+  "fit": "Ajustar a la vista",
+  "actualSize": "Tamaño real",
+  "download": "Descargar PNG"
+}
