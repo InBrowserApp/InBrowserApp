@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "Välj CUE- och BIN-filer",
+  "dropFiles": "Eller släpp dem här",
+  "openAnother": "Öppna en annan skiva",
+  "addFiles": "Lägg till filer",
+  "privacy": "Filerna stannar på din enhet.",
+  "tracks": "Spår",
+  "untitledTrack": "Spår {number}",
+  "missingCue": "Lägg till CUE-filen för den här skivan.",
+  "missingFiles": "Lägg till {files} för att börja lyssna.",
+  "oneDisc": "Välj en CUE-fil i taget.",
+  "noAudio": "Den här CUE-filen innehåller inga ljudspår.",
+  "unsupportedAudio": "Använd en CUE-fil där ljudspåren hänvisar till råa BIN-filer.",
+  "invalidImage": "Skivavbilden gick inte att läsa. Kontrollera CUE-filen och de tillhörande BIN-filerna.",
+  "playbackError": "Det gick inte att starta uppspelningen. Välj ett spår och försök igen.",
+  "unsupportedFile": "Välj en fil i något av formaten som anges."
+}

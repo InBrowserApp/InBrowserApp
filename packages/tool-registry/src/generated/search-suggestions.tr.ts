@@ -383,6 +383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bill-splitter",
   },
   {
+    category: "audio",
+    name: "BIN/CUE CD Çalar",
+    slug: "bin-cue-player",
+  },
+  {
     category: "developer",
     name: "BIN/CUE'dan ISO'ya Dönüştürücü",
     slug: "bin-cue-to-iso-converter",

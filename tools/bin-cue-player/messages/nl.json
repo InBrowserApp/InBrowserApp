@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "CUE- en BIN-bestanden kiezen",
+  "dropFiles": "Of sleep ze hierheen",
+  "openAnother": "Andere cd openen",
+  "addFiles": "Bestanden toevoegen",
+  "privacy": "Bestanden blijven op je apparaat.",
+  "tracks": "Tracks",
+  "untitledTrack": "Track {number}",
+  "missingCue": "Voeg het CUE-bestand van deze cd toe.",
+  "missingFiles": "Voeg {files} toe om te luisteren.",
+  "oneDisc": "Kies één CUE-bestand tegelijk.",
+  "noAudio": "Dit CUE-bestand bevat geen audiotracks.",
+  "unsupportedAudio": "Gebruik een CUE-bestand waarvan de audiotracks naar ruwe BIN-bestanden verwijzen.",
+  "invalidImage": "Deze schijfkopie kan niet worden gelezen. Controleer het CUE-bestand en de bijbehorende BIN-bestanden.",
+  "playbackError": "Afspelen lukt niet. Kies een track en probeer het opnieuw.",
+  "unsupportedFile": "Kies een bestand in een van de vermelde formaten."
+}

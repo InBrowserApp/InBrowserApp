@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "Elegir archivos CUE y BIN",
+  "dropFiles": "O arrástralos aquí",
+  "openAnother": "Abrir otro disco",
+  "addFiles": "Añadir archivos",
+  "privacy": "Tus archivos se quedan en tu dispositivo.",
+  "tracks": "Pistas",
+  "untitledTrack": "Pista {number}",
+  "missingCue": "Añade el archivo CUE de este disco.",
+  "missingFiles": "Añade estos archivos para empezar a escuchar: {files}",
+  "oneDisc": "Elige un solo archivo CUE cada vez.",
+  "noAudio": "Este archivo CUE no contiene pistas de audio.",
+  "unsupportedAudio": "Usa un archivo CUE cuyas pistas de audio estén en archivos BIN en bruto.",
+  "invalidImage": "No se pudo leer esta imagen de disco. Revisa el archivo CUE y los BIN correspondientes.",
+  "playbackError": "No se pudo iniciar la reproducción. Elige una pista y vuelve a intentarlo.",
+  "unsupportedFile": "Selecciona un archivo en uno de los formatos indicados."
+}

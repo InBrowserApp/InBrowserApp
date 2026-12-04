@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "CUE ve BIN dosyalarını seç",
+  "dropFiles": "Veya buraya bırakın",
+  "openAnother": "Başka bir disk aç",
+  "addFiles": "Dosya ekle",
+  "privacy": "Dosyalar cihazınızda kalır.",
+  "tracks": "Parçalar",
+  "untitledTrack": "Parça {number}",
+  "missingCue": "Bu diskin CUE dosyasını ekleyin.",
+  "missingFiles": "Dinlemeye başlamak için şu dosyaları ekleyin: {files}",
+  "oneDisc": "Bir seferde tek bir CUE dosyası seçin.",
+  "noAudio": "Bu CUE dosyasında ses parçası yok.",
+  "unsupportedAudio": "Ses parçaları ham BIN dosyalarında bulunan bir CUE dosyası seçin.",
+  "invalidImage": "Disk kalıbı okunamadı. CUE dosyasını ve ona ait BIN dosyalarını kontrol edin.",
+  "playbackError": "Çalma başlatılamadı. Bir parça seçip yeniden deneyin.",
+  "unsupportedFile": "Listelenen biçimlerden birinde dosya seçin."
+}

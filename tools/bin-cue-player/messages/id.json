@@ -1,0 +1,17 @@
+{
+  "chooseFiles": "Pilih berkas CUE dan BIN",
+  "dropFiles": "Atau seret dan lepas berkas di sini",
+  "openAnother": "Buka citra CD lain",
+  "addFiles": "Tambahkan berkas",
+  "privacy": "Berkas tetap di perangkat Anda.",
+  "tracks": "Daftar trek",
+  "untitledTrack": "Trek {number}",
+  "missingCue": "Tambahkan berkas CUE untuk cakram ini.",
+  "missingFiles": "Tambahkan {files} untuk mulai mendengarkan.",
+  "oneDisc": "Pilih satu berkas CUE saja setiap kali.",
+  "noAudio": "Berkas CUE ini tidak memiliki trek audio.",
+  "unsupportedAudio": "Gunakan berkas CUE yang merujuk ke berkas BIN mentah untuk trek audionya.",
+  "invalidImage": "Citra cakram ini tidak dapat dibaca. Periksa berkas CUE dan BIN yang sesuai.",
+  "playbackError": "Audio gagal diputar. Pilih trek, lalu coba lagi.",
+  "unsupportedFile": "Pilih berkas dalam salah satu format yang tercantum."
+}
