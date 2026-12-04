@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Chọn tệp âm thanh",
+  "dropFile": "Hoặc thả tệp vào đây",
+  "changeFile": "Đổi tệp",
+  "privacy": "Âm thanh luôn ở trên thiết bị của bạn.",
+  "speed": "Tốc độ phát",
+  "preservePitch": "Giữ nguyên cao độ",
+  "preview": "Nghe thử ở tốc độ đã chọn",
+  "previewUnavailable": "Trình duyệt này không phát thử được tệp gốc. Bạn vẫn có thể xuất tệp ở tốc độ đã chọn.",
+  "originalDuration": "Thời lượng gốc",
+  "estimatedDuration": "Thời lượng ước tính",
+  "outputFormat": "Định dạng đầu ra",
+  "export": "Xuất âm thanh",
+  "exporting": "Đang xuất âm thanh…",
+  "cancel": "Hủy",
+  "exportFailed": "Không thể xuất tệp này. Hãy thử một tệp âm thanh khác.",
+  "download": "Tải xuống"
+}

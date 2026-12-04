@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Velg en lydfil",
+  "dropFile": "Eller slipp den her",
+  "changeFile": "Bytt fil",
+  "privacy": "Lydfilen blir på enheten din.",
+  "speed": "Avspillingshastighet",
+  "preservePitch": "Behold tonehøyden",
+  "preview": "Lytt i valgt hastighet",
+  "previewUnavailable": "Nettleseren kan ikke spille av kildefilen. Du kan fortsatt eksportere filen med valgt hastighet.",
+  "originalDuration": "Opprinnelig varighet",
+  "estimatedDuration": "Anslått varighet",
+  "outputFormat": "Utdataformat",
+  "export": "Eksporter lyd",
+  "exporting": "Eksporterer lyd …",
+  "cancel": "Avbryt",
+  "exportFailed": "Kunne ikke eksportere filen. Prøv en annen lydfil.",
+  "download": "Last ned"
+}

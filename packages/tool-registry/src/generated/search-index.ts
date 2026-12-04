@@ -6721,6 +6721,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "audio-speed-changer",
+    category: "audio",
+    icon: "gauge",
+    tags: [
+      "audio speed",
+      "slow down audio",
+      "speed up audio",
+      "playback speed",
+      "change tempo",
+      "preserve pitch",
+      "time stretch",
+      "mp3",
+    ],
+    locales: {
+      ar: {
+        name: "تغيير سرعة الصوت",
+        description:
+          "أبطئ الصوت إلى نصف سرعته أو سرّعه إلى الضعف في متصفحك. استمع إلى النتيجة مع الحفاظ على طبقة الصوت، ثم صدّر التسجيل المعدّل بصيغة MP3 أو WAV.",
+      },
+      de: {
+        name: "Audiogeschwindigkeit ändern",
+        description:
+          "Verlangsame oder beschleunige Audio im Browser von 0,5× bis 2×. Höre die Aufnahme bei gleichbleibender Tonhöhe vor und exportiere sie als MP3 oder WAV.",
+      },
+      en: {
+        name: "Audio Speed Changer",
+        description:
+          "Slow down or speed up audio from 0.5× to 2× in your browser. Preview with pitch preserved, then export the adjusted recording as MP3 or WAV.",
+      },
+      es: {
+        name: "Cambiar la velocidad del audio",
+        description:
+          "Acelera o ralentiza el audio de 0,5× a 2× en tu navegador. Escúchalo manteniendo el tono original y exporta el resultado en MP3 o WAV.",
+      },
+      fr: {
+        name: "Modifier la vitesse d’un fichier audio",
+        description:
+          "Ralentissez ou accélérez un fichier audio de 0,5× à 2× dans votre navigateur. Écoutez le résultat en conservant la hauteur du son, puis exportez-le en MP3 ou en WAV.",
+      },
+      he: {
+        name: "שינוי מהירות השמע",
+        description:
+          "האטו קובצי שמע לחצי מהמהירות המקורית או האיצו אותם עד פי שניים בדפדפן. האזינו לתוצאה תוך שמירה על גובה הצליל, ואז ייצאו את ההקלטה כ־MP3 או WAV.",
+      },
+      hi: {
+        name: "ऑडियो की स्पीड बदलें",
+        description:
+          "अपने ब्राउज़र में ऑडियो की स्पीड 0.5× से 2× तक घटाएँ या बढ़ाएँ। पिच बरकरार रखते हुए सुनें, फिर रिकॉर्डिंग को MP3 या WAV में एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Pengubah Kecepatan Audio",
+        description:
+          "Perlambat atau percepat audio dari 0,5× hingga 2× di browser. Dengarkan dengan tinggi nada asli, lalu ekspor hasilnya sebagai MP3 atau WAV.",
+      },
+      it: {
+        name: "Modifica la velocità di un file audio",
+        description:
+          "Rallenta o accelera l’audio da 0,5× a 2× nel browser. Ascolta il risultato mantenendo l’altezza del suono, poi esportalo in MP3 o WAV.",
+      },
+      ja: {
+        name: "音声速度変更",
+        description:
+          "ブラウザーで音声を 0.5× から 2× の速度に変更します。ピッチを保ってプレビューし、調整後の録音を MP3 または WAV で書き出せます。",
+      },
+      ko: {
+        name: "오디오 속도 변경",
+        description:
+          "브라우저에서 오디오 속도를 0.5×부터 2×까지 조절하세요. 음높이를 유지하며 미리 듣고 조절한 녹음을 MP3 또는 WAV로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Pengubah Kelajuan Audio",
+        description:
+          "Perlahankan atau percepat audio daripada 0.5× hingga 2× dalam pelayar. Dengar pratonton dengan pic asal, kemudian eksport rakaman yang diselaraskan sebagai MP3 atau WAV.",
+      },
+      nl: {
+        name: "Afspeelsnelheid van audio aanpassen",
+        description:
+          "Vertraag of versnel audio in je browser van 0,5× tot 2×. Luister met behoud van toonhoogte en exporteer de aangepaste opname als MP3 of WAV.",
+      },
+      no: {
+        name: "Endre avspillingshastighet for lyd",
+        description:
+          "Spill av lyd saktere eller raskere, fra 0,5× til 2×, i nettleseren. Lytt med bevart tonehøyde, og eksporter det justerte opptaket som MP3 eller WAV.",
+      },
+      pl: {
+        name: "Zmiana prędkości audio",
+        description:
+          "Spowalniaj lub przyspieszaj nagrania w przeglądarce w zakresie od 0,5× do 2×. Posłuchaj nagrania z zachowaniem wysokości dźwięku, a następnie wyeksportuj je jako MP3 lub WAV.",
+      },
+      pt: {
+        name: "Alterar a velocidade do áudio",
+        description:
+          "Acelere ou desacelere o áudio de 0,5× a 2× no navegador. Ouça o resultado mantendo o tom original e exporte a gravação em MP3 ou WAV.",
+      },
+      ru: {
+        name: "Изменение скорости аудио",
+        description:
+          "Замедляйте и ускоряйте аудио в браузере от 0,5× до 2×. Прослушайте запись с сохранением высоты звука, затем экспортируйте её в MP3 или WAV.",
+      },
+      sv: {
+        name: "Ändra uppspelningshastighet för ljud",
+        description:
+          "Sänk eller höj uppspelningshastigheten från 0,5× till 2× i webbläsaren. Provlyssna med bibehållen tonhöjd och exportera som MP3 eller WAV.",
+      },
+      th: {
+        name: "เครื่องมือปรับความเร็วไฟล์เสียง",
+        description:
+          "เร่งหรือเล่นเสียงให้ช้าลงตั้งแต่ 0.5× ถึง 2× ในเบราว์เซอร์ ฟังตัวอย่างโดยคงระดับเสียงสูงต่ำเดิม แล้วส่งออกเป็น MP3 หรือ WAV",
+      },
+      tr: {
+        name: "Ses Hızını Değiştirme",
+        description:
+          "Tarayıcınızda ses kayıtlarını 0,5× ile 2× arasında yavaşlatın veya hızlandırın. Ses perdesini koruyarak sonucu dinleyin, ardından MP3 veya WAV olarak dışa aktarın.",
+      },
+      vi: {
+        name: "Thay đổi tốc độ âm thanh",
+        description:
+          "Làm chậm hoặc tăng tốc âm thanh từ 0,5× đến 2× ngay trong trình duyệt. Nghe thử với cao độ gốc, rồi xuất bản ghi đã chỉnh dưới dạng MP3 hoặc WAV.",
+      },
+      "zh-CN": {
+        name: "音频变速器",
+        description:
+          "在浏览器中将音频速度调整为 0.5× 至 2×。保持音高试听，然后将调整后的录音导出为 MP3 或 WAV。",
+      },
+      "zh-TW": {
+        name: "音訊變速工具",
+        description:
+          "在瀏覽器中將音訊速度調整為 0.5× 至 2×。保留音高預覽後，可將調整過的錄音匯出為 MP3 或 WAV。",
+      },
+    },
+  },
+  {
     slug: "audio-test-signal-generator",
     category: "audio",
     icon: "audio-lines",

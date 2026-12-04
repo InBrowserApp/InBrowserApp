@@ -59,6 +59,7 @@
     "@tool/audio-silence-remover": "workspace:*",
     "@tool/audio-spectrogram": "workspace:*",
     "@tool/audio-spectrum-analyzer": "workspace:*",
+    "@tool/audio-speed-changer": "workspace:*",
     "@tool/audio-test-signal-generator": "workspace:*",
     "@tool/audio-to-text": "workspace:*",
     "@tool/audio-trimmer-merger": "workspace:*",

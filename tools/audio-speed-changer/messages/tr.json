@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Ses dosyası seç",
+  "dropFile": "Veya buraya bırakın",
+  "changeFile": "Dosyayı değiştir",
+  "privacy": "Ses kaydınız cihazınızda kalır.",
+  "speed": "Oynatma hızı",
+  "preservePitch": "Ses perdesini koru",
+  "preview": "Seçilen hızda dinle",
+  "previewUnavailable": "Tarayıcınız kaynak dosyayı önizleyemiyor. Dosyayı yine de seçilen hızda dışa aktarabilirsiniz.",
+  "originalDuration": "Özgün süre",
+  "estimatedDuration": "Tahmini süre",
+  "outputFormat": "Çıktı biçimi",
+  "export": "Sesi dışa aktar",
+  "exporting": "Ses dışa aktarılıyor…",
+  "cancel": "İptal",
+  "exportFailed": "Bu dosya dışa aktarılamadı. Başka bir ses dosyası deneyin.",
+  "download": "İndir"
+}

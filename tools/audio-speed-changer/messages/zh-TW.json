@@ -1,0 +1,18 @@
+{
+  "chooseFile": "選擇音訊檔案",
+  "dropFile": "或將檔案拖放到這裡",
+  "changeFile": "更換檔案",
+  "privacy": "音訊會留在你的裝置上。",
+  "speed": "播放速度",
+  "preservePitch": "保持音高",
+  "preview": "以所選速度預覽",
+  "previewUnavailable": "此瀏覽器無法預覽來源檔案，但你仍可依所選速度匯出。",
+  "originalDuration": "原始長度",
+  "estimatedDuration": "預估長度",
+  "outputFormat": "輸出格式",
+  "export": "匯出音訊",
+  "exporting": "正在匯出音訊…",
+  "cancel": "取消",
+  "exportFailed": "無法匯出此檔案。請試試其他音訊檔案。",
+  "download": "下載"
+}

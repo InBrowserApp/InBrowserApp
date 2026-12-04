@@ -264,6 +264,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Thay đổi tốc độ âm thanh",
+    slug: "audio-speed-changer",
+  },
+  {
+    category: "audio",
     name: "Trình tạo tín hiệu kiểm tra âm thanh",
     slug: "audio-test-signal-generator",
   },

@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Audiodatei auswählen",
+  "dropFile": "Oder hier ablegen",
+  "changeFile": "Datei wechseln",
+  "privacy": "Deine Audiodatei bleibt auf deinem Gerät.",
+  "speed": "Wiedergabegeschwindigkeit",
+  "preservePitch": "Tonhöhe beibehalten",
+  "preview": "Mit gewählter Geschwindigkeit vorhören",
+  "previewUnavailable": "Dieser Browser kann die Quelldatei nicht abspielen. Du kannst sie mit der gewählten Geschwindigkeit exportieren.",
+  "originalDuration": "Ursprüngliche Dauer",
+  "estimatedDuration": "Geschätzte Dauer",
+  "outputFormat": "Ausgabeformat",
+  "export": "Audio exportieren",
+  "exporting": "Audio wird exportiert…",
+  "cancel": "Abbrechen",
+  "exportFailed": "Diese Datei konnte nicht exportiert werden. Versuche es mit einer anderen Audiodatei.",
+  "download": "Herunterladen"
+}

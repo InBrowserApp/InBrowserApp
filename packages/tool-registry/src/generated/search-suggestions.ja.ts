@@ -264,6 +264,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "音声速度変更",
+    slug: "audio-speed-changer",
+  },
+  {
+    category: "audio",
     name: "オーディオテスト信号ジェネレーター",
     slug: "audio-test-signal-generator",
   },

@@ -73,6 +73,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "audio-silence-remover": () => import("@tool/audio-silence-remover/page"),
   "audio-spectrogram": () => import("@tool/audio-spectrogram/page"),
   "audio-spectrum-analyzer": () => import("@tool/audio-spectrum-analyzer/page"),
+  "audio-speed-changer": () => import("@tool/audio-speed-changer/page"),
   "audio-test-signal-generator": () =>
     import("@tool/audio-test-signal-generator/page"),
   "audio-to-text": () => import("@tool/audio-to-text/page"),

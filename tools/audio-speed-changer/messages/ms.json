@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Pilih fail audio",
+  "dropFile": "Atau seret fail ke sini",
+  "changeFile": "Tukar fail",
+  "privacy": "Audio kekal pada peranti anda.",
+  "speed": "Kelajuan main balik",
+  "preservePitch": "Kekalkan pic",
+  "preview": "Dengar pada kelajuan yang dipilih",
+  "previewUnavailable": "Pelayar ini tidak dapat memainkan pratonton fail asal. Anda masih boleh mengeksportnya pada kelajuan yang dipilih.",
+  "originalDuration": "Tempoh asal",
+  "estimatedDuration": "Anggaran tempoh",
+  "outputFormat": "Format output",
+  "export": "Eksport audio",
+  "exporting": "Mengeksport audio…",
+  "cancel": "Batal",
+  "exportFailed": "Fail ini tidak dapat dieksport. Cuba fail audio lain.",
+  "download": "Muat turun"
+}
