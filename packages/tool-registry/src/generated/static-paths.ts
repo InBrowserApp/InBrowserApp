@@ -50878,6 +50878,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pcap-viewer",
+    language: "ar",
+  },
+  {
+    slug: "pcap-viewer",
+    language: "de",
+  },
+  {
+    slug: "pcap-viewer",
+    language: "en",
+  },
+  {
+    slug: "pcap-viewer",
+    language: "es",
+  },
+  {
+    slug: "pcap-viewer",
+    language: "fr",
+  },
+  {
+    slug: "pcap-viewer",
+    language: "he",
+  },
+  {
+    slug: "pcap-viewer",
+    language: "hi",
+  },
+  {
+    slug: "pcap-viewer",
+    language: "id",
+  },
+  {
+    slug: "pcap-viewer",
+    language: "it",
+  },
+  {
+    slug: "pcap-viewer",
+    language: "ja",
+  },
+  {
+    slug: "pcap-viewer",
+    language: "ko",
+  },
+  {
+    slug: "pcap-viewer",
+    language: "ms",
+  },
+  {
+    slug: "pcap-viewer",
+    language: "nl",
+  },
+  {
+    slug: "pcap-viewer",
+    language: "no",
+  },
+  {
+    slug: "pcap-viewer",
+    language: "pl",
+  },
+  {
+    slug: "pcap-viewer",
+    language: "pt",
+  },
+  {
+    slug: "pcap-viewer",
+    language: "ru",
+  },
+  {
+    slug: "pcap-viewer",
+    language: "sv",
+  },
+  {
+    slug: "pcap-viewer",
+    language: "th",
+  },
+  {
+    slug: "pcap-viewer",
+    language: "tr",
+  },
+  {
+    slug: "pcap-viewer",
+    language: "vi",
+  },
+  {
+    slug: "pcap-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "pcap-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "pcb-bom-cpl-checker",
     language: "ar",
   },

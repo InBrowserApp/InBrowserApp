@@ -1,0 +1,4 @@
+{
+  "name": "PCAP・PCAPNG ビューアー",
+  "description": "Wireshark や tcpdump の .pcap、.pcapng ファイルを開きます。ブラウザーでパケットの時刻、プロトコル、アドレス、ポート、長さを確認し、通信を比較できます。"
+}

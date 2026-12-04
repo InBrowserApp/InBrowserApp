@@ -2768,6 +2768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pbkdf2-key-derivation",
   },
   {
+    category: "network",
+    name: "PCAP 與 PCAPNG 檢視器",
+    slug: "pcap-viewer",
+  },
+  {
     category: "3d-cad",
     name: "PCB BOM 與貼片座標檢查器",
     slug: "pcb-bom-cpl-checker",

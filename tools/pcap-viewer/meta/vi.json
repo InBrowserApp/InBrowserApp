@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem PCAP & PCAPNG",
+  "description": "Mở tệp .pcap và .pcapng từ Wireshark hoặc tcpdump. Xem thời gian, giao thức, địa chỉ, cổng và độ dài gói tin, rồi so sánh các phiên giao tiếp ngay trong trình duyệt."
+}

@@ -72716,6 +72716,137 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["scrypt-key-derivation"],
   },
   {
+    slug: "pcap-viewer",
+    category: "network",
+    icon: "network",
+    tags: [
+      "pcap",
+      "pcapng",
+      "wireshark",
+      "tcpdump",
+      "packet capture",
+      "network",
+    ],
+    locales: {
+      ar: {
+        name: "عارض PCAP وPCAPNG",
+        description:
+          "افتح ملفات ‎.pcap و‎.pcapng من Wireshark أو tcpdump. استعرض أوقات الحزم والبروتوكولات والعناوين والمنافذ والأطوال، وقارن المحادثات في متصفحك.",
+      },
+      de: {
+        name: "PCAP- und PCAPNG-Viewer",
+        description:
+          "Öffne .pcap und .pcapng aus Wireshark oder tcpdump. Prüfe Paketzeiten, Protokolle, Adressen, Ports und Längen und vergleiche Verbindungen.",
+      },
+      en: {
+        name: "PCAP & PCAPNG Viewer",
+        description:
+          "Open .pcap and .pcapng files from Wireshark or tcpdump. Browse packet times, protocols, addresses, ports, and lengths, and compare conversations in your browser.",
+      },
+      es: {
+        name: "Visor de PCAP y PCAPNG",
+        description:
+          "Abre archivos .pcap y .pcapng de Wireshark o tcpdump. Consulta los tiempos, protocolos, direcciones, puertos y longitudes de los paquetes y compara conversaciones en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse PCAP et PCAPNG",
+        description:
+          "Ouvrez des fichiers .pcap et .pcapng issus de Wireshark ou de tcpdump. Consultez les temps, protocoles, adresses, ports et longueurs des paquets, et comparez les conversations dans votre navigateur.",
+      },
+      he: {
+        name: "מציג PCAP ו-PCAPNG",
+        description:
+          "פתיחת קובצי ‎.pcap ו-‎.pcapng מ-Wireshark או מ-tcpdump. אפשר לעיין בזמני מנות, פרוטוקולים, כתובות, יציאות ואורכים, ולהשוות שיחות בדפדפן.",
+      },
+      hi: {
+        name: "PCAP और PCAPNG व्यूअर",
+        description:
+          "Wireshark या tcpdump की .pcap और .pcapng फ़ाइलें खोलें। ब्राउज़र में पैकेट के समय, प्रोटोकॉल, पते, पोर्ट और लंबाई देखें और संचार की तुलना करें।",
+      },
+      id: {
+        name: "Penampil PCAP & PCAPNG",
+        description:
+          "Buka file .pcap dan .pcapng dari Wireshark atau tcpdump. Telusuri waktu, protokol, alamat, port, dan panjang paket, serta bandingkan percakapan di browser.",
+      },
+      it: {
+        name: "Visualizzatore PCAP e PCAPNG",
+        description:
+          "Apri file .pcap e .pcapng di Wireshark o tcpdump. Esamina tempi, protocolli, indirizzi, porte e lunghezze dei pacchetti e confronta le conversazioni nel browser.",
+      },
+      ja: {
+        name: "PCAP・PCAPNG ビューアー",
+        description:
+          "Wireshark や tcpdump の .pcap、.pcapng ファイルを開きます。ブラウザーでパケットの時刻、プロトコル、アドレス、ポート、長さを確認し、通信を比較できます。",
+      },
+      ko: {
+        name: "PCAP 및 PCAPNG 뷰어",
+        description:
+          "Wireshark 또는 tcpdump의 .pcap 및 .pcapng 파일을 엽니다. 브라우저에서 패킷 시간, 프로토콜, 주소, 포트와 길이를 살펴보고 대화를 비교하세요.",
+      },
+      ms: {
+        name: "Pemapar PCAP & PCAPNG",
+        description:
+          "Buka fail .pcap dan .pcapng daripada Wireshark atau tcpdump. Lihat masa, protokol, alamat, port dan panjang paket serta bandingkan perbualan dalam pelayar anda.",
+      },
+      nl: {
+        name: "PCAP- en PCAPNG-viewer",
+        description:
+          "Open .pcap- en .pcapng-bestanden uit Wireshark of tcpdump. Bekijk pakkettijden, protocollen, adressen, poorten en lengtes en vergelijk conversaties in je browser.",
+      },
+      no: {
+        name: "PCAP- og PCAPNG-visning",
+        description:
+          "Åpne .pcap- og .pcapng-filer fra Wireshark eller tcpdump. Se pakketider, protokoller, adresser, porter og lengder, og sammenlign samtaler i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka PCAP i PCAPNG",
+        description:
+          "Otwieraj pliki .pcap i .pcapng z Wireshark lub tcpdump. Przeglądaj czasy pakietów, protokoły, adresy, porty i długości oraz porównuj konwersacje w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de PCAP e PCAPNG",
+        description:
+          "Abra arquivos .pcap e .pcapng do Wireshark ou tcpdump. Consulte tempos, protocolos, endereços, portas e tamanhos dos pacotes e compare conversas no navegador.",
+      },
+      ru: {
+        name: "Просмотр PCAP и PCAPNG",
+        description:
+          "Открывайте файлы .pcap и .pcapng из Wireshark или tcpdump. Просматривайте время, протоколы, адреса, порты и длины пакетов и сравнивайте сеансы обмена в браузере.",
+      },
+      sv: {
+        name: "PCAP- och PCAPNG-visare",
+        description:
+          "Öppna .pcap- och .pcapng-filer från Wireshark eller tcpdump. Granska pakettider, protokoll, adresser, portar och längder och jämför konversationer i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดู PCAP และ PCAPNG",
+        description:
+          "เปิดไฟล์ .pcap และ .pcapng จาก Wireshark หรือ tcpdump ดูเวลา โปรโตคอล ที่อยู่ พอร์ต และความยาวแพ็กเก็ต พร้อมเปรียบเทียบการสื่อสารในเบราว์เซอร์",
+      },
+      tr: {
+        name: "PCAP ve PCAPNG Görüntüleyici",
+        description:
+          "Wireshark veya tcpdump ile oluşturulmuş .pcap ve .pcapng dosyalarını açın. Paket zamanlarını, protokolleri, adresleri, bağlantı noktalarını ve uzunlukları inceleyin; tarayıcınızda iletişimleri karşılaştırın.",
+      },
+      vi: {
+        name: "Trình xem PCAP & PCAPNG",
+        description:
+          "Mở tệp .pcap và .pcapng từ Wireshark hoặc tcpdump. Xem thời gian, giao thức, địa chỉ, cổng và độ dài gói tin, rồi so sánh các phiên giao tiếp ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "PCAP 和 PCAPNG 查看器",
+        description:
+          "打开 Wireshark 或 tcpdump 生成的 .pcap 和 .pcapng 文件。在浏览器中查看数据包的时间、协议、地址、端口和长度，并比较会话。",
+      },
+      "zh-TW": {
+        name: "PCAP 與 PCAPNG 檢視器",
+        description:
+          "開啟 Wireshark 或 tcpdump 產生的 .pcap 和 .pcapng 檔案。在瀏覽器中查看封包的時間、通訊協定、位址、連接埠及長度，並比較交談。",
+      },
+    },
+    relatedTools: ["har-analyzer", "dns-lookup"],
+  },
+  {
     slug: "pcb-bom-cpl-checker",
     category: "3d-cad",
     secondaryCategories: ["spreadsheet"],
@@ -184097,6 +184228,137 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["password-key-derivation"],
     relatedTools: ["scrypt-key-derivation"],
+  },
+  "pcap-viewer": {
+    slug: "pcap-viewer",
+    category: "network",
+    icon: "network",
+    tags: [
+      "pcap",
+      "pcapng",
+      "wireshark",
+      "tcpdump",
+      "packet capture",
+      "network",
+    ],
+    locales: {
+      ar: {
+        name: "عارض PCAP وPCAPNG",
+        description:
+          "افتح ملفات ‎.pcap و‎.pcapng من Wireshark أو tcpdump. استعرض أوقات الحزم والبروتوكولات والعناوين والمنافذ والأطوال، وقارن المحادثات في متصفحك.",
+      },
+      de: {
+        name: "PCAP- und PCAPNG-Viewer",
+        description:
+          "Öffne .pcap und .pcapng aus Wireshark oder tcpdump. Prüfe Paketzeiten, Protokolle, Adressen, Ports und Längen und vergleiche Verbindungen.",
+      },
+      en: {
+        name: "PCAP & PCAPNG Viewer",
+        description:
+          "Open .pcap and .pcapng files from Wireshark or tcpdump. Browse packet times, protocols, addresses, ports, and lengths, and compare conversations in your browser.",
+      },
+      es: {
+        name: "Visor de PCAP y PCAPNG",
+        description:
+          "Abre archivos .pcap y .pcapng de Wireshark o tcpdump. Consulta los tiempos, protocolos, direcciones, puertos y longitudes de los paquetes y compara conversaciones en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse PCAP et PCAPNG",
+        description:
+          "Ouvrez des fichiers .pcap et .pcapng issus de Wireshark ou de tcpdump. Consultez les temps, protocoles, adresses, ports et longueurs des paquets, et comparez les conversations dans votre navigateur.",
+      },
+      he: {
+        name: "מציג PCAP ו-PCAPNG",
+        description:
+          "פתיחת קובצי ‎.pcap ו-‎.pcapng מ-Wireshark או מ-tcpdump. אפשר לעיין בזמני מנות, פרוטוקולים, כתובות, יציאות ואורכים, ולהשוות שיחות בדפדפן.",
+      },
+      hi: {
+        name: "PCAP और PCAPNG व्यूअर",
+        description:
+          "Wireshark या tcpdump की .pcap और .pcapng फ़ाइलें खोलें। ब्राउज़र में पैकेट के समय, प्रोटोकॉल, पते, पोर्ट और लंबाई देखें और संचार की तुलना करें।",
+      },
+      id: {
+        name: "Penampil PCAP & PCAPNG",
+        description:
+          "Buka file .pcap dan .pcapng dari Wireshark atau tcpdump. Telusuri waktu, protokol, alamat, port, dan panjang paket, serta bandingkan percakapan di browser.",
+      },
+      it: {
+        name: "Visualizzatore PCAP e PCAPNG",
+        description:
+          "Apri file .pcap e .pcapng di Wireshark o tcpdump. Esamina tempi, protocolli, indirizzi, porte e lunghezze dei pacchetti e confronta le conversazioni nel browser.",
+      },
+      ja: {
+        name: "PCAP・PCAPNG ビューアー",
+        description:
+          "Wireshark や tcpdump の .pcap、.pcapng ファイルを開きます。ブラウザーでパケットの時刻、プロトコル、アドレス、ポート、長さを確認し、通信を比較できます。",
+      },
+      ko: {
+        name: "PCAP 및 PCAPNG 뷰어",
+        description:
+          "Wireshark 또는 tcpdump의 .pcap 및 .pcapng 파일을 엽니다. 브라우저에서 패킷 시간, 프로토콜, 주소, 포트와 길이를 살펴보고 대화를 비교하세요.",
+      },
+      ms: {
+        name: "Pemapar PCAP & PCAPNG",
+        description:
+          "Buka fail .pcap dan .pcapng daripada Wireshark atau tcpdump. Lihat masa, protokol, alamat, port dan panjang paket serta bandingkan perbualan dalam pelayar anda.",
+      },
+      nl: {
+        name: "PCAP- en PCAPNG-viewer",
+        description:
+          "Open .pcap- en .pcapng-bestanden uit Wireshark of tcpdump. Bekijk pakkettijden, protocollen, adressen, poorten en lengtes en vergelijk conversaties in je browser.",
+      },
+      no: {
+        name: "PCAP- og PCAPNG-visning",
+        description:
+          "Åpne .pcap- og .pcapng-filer fra Wireshark eller tcpdump. Se pakketider, protokoller, adresser, porter og lengder, og sammenlign samtaler i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka PCAP i PCAPNG",
+        description:
+          "Otwieraj pliki .pcap i .pcapng z Wireshark lub tcpdump. Przeglądaj czasy pakietów, protokoły, adresy, porty i długości oraz porównuj konwersacje w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de PCAP e PCAPNG",
+        description:
+          "Abra arquivos .pcap e .pcapng do Wireshark ou tcpdump. Consulte tempos, protocolos, endereços, portas e tamanhos dos pacotes e compare conversas no navegador.",
+      },
+      ru: {
+        name: "Просмотр PCAP и PCAPNG",
+        description:
+          "Открывайте файлы .pcap и .pcapng из Wireshark или tcpdump. Просматривайте время, протоколы, адреса, порты и длины пакетов и сравнивайте сеансы обмена в браузере.",
+      },
+      sv: {
+        name: "PCAP- och PCAPNG-visare",
+        description:
+          "Öppna .pcap- och .pcapng-filer från Wireshark eller tcpdump. Granska pakettider, protokoll, adresser, portar och längder och jämför konversationer i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดู PCAP และ PCAPNG",
+        description:
+          "เปิดไฟล์ .pcap และ .pcapng จาก Wireshark หรือ tcpdump ดูเวลา โปรโตคอล ที่อยู่ พอร์ต และความยาวแพ็กเก็ต พร้อมเปรียบเทียบการสื่อสารในเบราว์เซอร์",
+      },
+      tr: {
+        name: "PCAP ve PCAPNG Görüntüleyici",
+        description:
+          "Wireshark veya tcpdump ile oluşturulmuş .pcap ve .pcapng dosyalarını açın. Paket zamanlarını, protokolleri, adresleri, bağlantı noktalarını ve uzunlukları inceleyin; tarayıcınızda iletişimleri karşılaştırın.",
+      },
+      vi: {
+        name: "Trình xem PCAP & PCAPNG",
+        description:
+          "Mở tệp .pcap và .pcapng từ Wireshark hoặc tcpdump. Xem thời gian, giao thức, địa chỉ, cổng và độ dài gói tin, rồi so sánh các phiên giao tiếp ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "PCAP 和 PCAPNG 查看器",
+        description:
+          "打开 Wireshark 或 tcpdump 生成的 .pcap 和 .pcapng 文件。在浏览器中查看数据包的时间、协议、地址、端口和长度，并比较会话。",
+      },
+      "zh-TW": {
+        name: "PCAP 與 PCAPNG 檢視器",
+        description:
+          "開啟 Wireshark 或 tcpdump 產生的 .pcap 和 .pcapng 檔案。在瀏覽器中查看封包的時間、通訊協定、位址、連接埠及長度，並比較交談。",
+      },
+    },
+    relatedTools: ["har-analyzer", "dns-lookup"],
   },
   "pcb-bom-cpl-checker": {
     slug: "pcb-bom-cpl-checker",

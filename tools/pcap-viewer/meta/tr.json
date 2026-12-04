@@ -1,0 +1,4 @@
+{
+  "name": "PCAP ve PCAPNG Görüntüleyici",
+  "description": "Wireshark veya tcpdump ile oluşturulmuş .pcap ve .pcapng dosyalarını açın. Paket zamanlarını, protokolleri, adresleri, bağlantı noktalarını ve uzunlukları inceleyin; tarayıcınızda iletişimleri karşılaştırın."
+}

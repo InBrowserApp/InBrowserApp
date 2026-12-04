@@ -689,6 +689,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "password-strength-checker": () =>
     import("@tool/password-strength-checker/page"),
   "pbkdf2-key-derivation": () => import("@tool/pbkdf2-key-derivation/page"),
+  "pcap-viewer": () => import("@tool/pcap-viewer/page"),
   "pcb-bom-cpl-checker": () => import("@tool/pcb-bom-cpl-checker/page"),
   "pdf-bates-numbering": () => import("@tool/pdf-bates-numbering/page"),
   "pdf-bleed-checker": () => import("@tool/pdf-bleed-checker/page"),

@@ -1,0 +1,4 @@
+{
+  "name": "PCAP 및 PCAPNG 뷰어",
+  "description": "Wireshark 또는 tcpdump의 .pcap 및 .pcapng 파일을 엽니다. 브라우저에서 패킷 시간, 프로토콜, 주소, 포트와 길이를 살펴보고 대화를 비교하세요."
+}

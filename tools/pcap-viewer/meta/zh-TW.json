@@ -1,0 +1,4 @@
+{
+  "name": "PCAP 與 PCAPNG 檢視器",
+  "description": "開啟 Wireshark 或 tcpdump 產生的 .pcap 和 .pcapng 檔案。在瀏覽器中查看封包的時間、通訊協定、位址、連接埠及長度，並比較交談。"
+}

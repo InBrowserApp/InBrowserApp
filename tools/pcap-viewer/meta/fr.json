@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse PCAP et PCAPNG",
+  "description": "Ouvrez des fichiers .pcap et .pcapng issus de Wireshark ou de tcpdump. Consultez les temps, protocoles, adresses, ports et longueurs des paquets, et comparez les conversations dans votre navigateur."
+}
