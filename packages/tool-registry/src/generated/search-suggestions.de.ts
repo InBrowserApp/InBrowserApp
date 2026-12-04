@@ -2518,6 +2518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "murmurhash3-x86-32-hash-text-or-file",
   },
   {
+    category: "music",
+    name: "MuseScore-Betrachter",
+    slug: "musescore-viewer",
+  },
+  {
     category: "image",
     name: "MusicXML als Bild exportieren",
     slug: "musicxml-to-image-converter",

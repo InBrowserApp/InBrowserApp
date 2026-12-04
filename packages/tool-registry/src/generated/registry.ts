@@ -66081,6 +66081,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "musescore-viewer",
+    category: "music",
+    icon: "file-music",
+    tags: [
+      "musescore",
+      "mscz",
+      "mscx",
+      "sheet music",
+      "notation",
+      "score",
+      "parts",
+    ],
+    locales: {
+      ar: {
+        name: "عارض MuseScore",
+        description:
+          "افتح ملفات MuseScore بصيغتي .mscz و.mscx في متصفحك. اقرأ صفحات النوتة، وكبّر التدوين الموسيقي، وتصفّح الآلات والأجزاء المتاحة.",
+      },
+      de: {
+        name: "MuseScore-Betrachter",
+        description:
+          "Öffne MuseScore-Dateien im Format .mscz und .mscx im Browser. Lies Partiturseiten, vergrößere die Notation und sieh dir Instrumente und verfügbare Auszüge an.",
+      },
+      en: {
+        name: "MuseScore Viewer",
+        description:
+          "Open MuseScore .mscz and .mscx files in your browser. Read score pages, zoom in on notation, and browse instruments and available parts.",
+      },
+      es: {
+        name: "Visor de MuseScore",
+        description:
+          "Abre archivos .mscz y .mscx de MuseScore en el navegador. Lee las páginas de la partitura, amplía la notación y consulta los instrumentos y las partes disponibles.",
+      },
+      fr: {
+        name: "Visionneuse MuseScore",
+        description:
+          "Ouvrez des fichiers MuseScore .mscz et .mscx dans votre navigateur. Lisez les pages de la partition, zoomez sur la notation et consultez les instruments et les parties disponibles.",
+      },
+      he: {
+        name: "מציג MuseScore",
+        description:
+          "פתחו קובצי MuseScore בפורמט .mscz או .mscx בדפדפן. קראו את עמודי הפרטיטורה, הגדילו את התווים ועיינו בכלי הנגינה ובתפקידים הזמינים.",
+      },
+      hi: {
+        name: "MuseScore व्यूअर",
+        description:
+          "अपने ब्राउज़र में MuseScore की .mscz और .mscx फ़ाइलें खोलें। स्कोर के पेज पढ़ें, स्वरलिपि को ज़ूम करके देखें और वाद्य यंत्रों व उपलब्ध पार्ट्स को देखें।",
+      },
+      id: {
+        name: "Penampil MuseScore",
+        description:
+          "Buka file MuseScore .mscz dan .mscx di browser. Baca halaman partitur, perbesar notasi, serta telusuri instrumen dan part yang tersedia.",
+      },
+      it: {
+        name: "Visualizzatore MuseScore",
+        description:
+          "Apri file MuseScore .mscz e .mscx nel browser. Leggi le pagine della partitura, ingrandisci la notazione e consulta strumenti e parti disponibili.",
+      },
+      ja: {
+        name: "MuseScore ビューアー",
+        description:
+          "MuseScore の .mscz と .mscx ファイルをブラウザーで開きます。楽譜のページを読み、記譜を拡大し、楽器や利用可能なパートを確認できます。",
+      },
+      ko: {
+        name: "MuseScore 뷰어",
+        description:
+          "브라우저에서 MuseScore .mscz 및 .mscx 파일을 여세요. 악보 페이지를 읽고 기보를 확대하며 악기와 사용 가능한 파트를 살펴볼 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar MuseScore",
+        description:
+          "Buka fail MuseScore .mscz dan .mscx dalam pelayar anda. Baca halaman skor, zum masuk pada notasi dan lihat instrumen serta part yang tersedia.",
+      },
+      nl: {
+        name: "MuseScore-viewer",
+        description:
+          "Open MuseScore-bestanden in .mscz- en .mscx-formaat in je browser. Lees de pagina’s van de partituur, zoom in op de notatie en bekijk instrumenten en beschikbare partijen.",
+      },
+      no: {
+        name: "MuseScore-viser",
+        description:
+          "Åpne MuseScore-filer i .mscz- og .mscx-format i nettleseren. Les sidene i partituret, zoom inn på notene og se instrumenter og tilgjengelige stemmer.",
+      },
+      pl: {
+        name: "Przeglądarka MuseScore",
+        description:
+          "Otwieraj pliki MuseScore .mscz i .mscx w przeglądarce. Czytaj strony partytury, powiększaj zapis nutowy oraz przeglądaj instrumenty i dostępne partie.",
+      },
+      pt: {
+        name: "Visualizador MuseScore",
+        description:
+          "Abra arquivos .mscz e .mscx do MuseScore no navegador. Leia as páginas da partitura, amplie a notação e consulte os instrumentos e as partes disponíveis.",
+      },
+      ru: {
+        name: "Просмотр MuseScore",
+        description:
+          "Открывайте файлы MuseScore .mscz и .mscx в браузере. Просматривайте страницы партитуры, увеличивайте ноты и изучайте инструменты и доступные партии.",
+      },
+      sv: {
+        name: "MuseScore-visare",
+        description:
+          "Öppna MuseScore-filer i .mscz- och .mscx-format i webbläsaren. Läs partiturets sidor, zooma in på noterna och bläddra bland instrument och tillgängliga stämmor.",
+      },
+      th: {
+        name: "โปรแกรมดู MuseScore",
+        description:
+          "เปิดไฟล์ MuseScore .mscz และ .mscx ในเบราว์เซอร์ อ่านหน้าโน้ตเพลง ซูมดูสัญกรณ์ และดูเครื่องดนตรีกับพาร์ตที่มี",
+      },
+      tr: {
+        name: "MuseScore Görüntüleyici",
+        description:
+          "MuseScore .mscz ve .mscx dosyalarını tarayıcınızda açın. Partisyon sayfalarını okuyun, notaları yakınlaştırın ve çalgılara ve mevcut partilere göz atın.",
+      },
+      vi: {
+        name: "Trình xem MuseScore",
+        description:
+          "Mở tệp MuseScore .mscz và .mscx trong trình duyệt. Đọc các trang bản nhạc, phóng to ký hiệu và xem nhạc cụ cùng các bè có sẵn.",
+      },
+      "zh-CN": {
+        name: "MuseScore 查看器",
+        description:
+          "在浏览器中打开 MuseScore .mscz 和 .mscx 文件。阅读乐谱页面，放大查看记谱，并浏览乐器和可用分谱。",
+      },
+      "zh-TW": {
+        name: "MuseScore 檢視器",
+        description:
+          "在瀏覽器中開啟 MuseScore .mscz 和 .mscx 檔案。閱讀樂譜頁面、放大查看記譜，並瀏覽樂器和可用的分譜。",
+      },
+    },
+    relatedGroups: ["musicxml-notation"],
+    relatedTools: ["musicxml-viewer", "midi-player"],
+  },
+  {
     slug: "musicxml-to-image-converter",
     category: "image",
     secondaryCategories: ["music"],
@@ -176249,6 +176382,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "murmurhash3-x86-128-hash-text-or-file",
       "murmurhash3-x64-128-hash-text-or-file",
     ],
+  },
+  "musescore-viewer": {
+    slug: "musescore-viewer",
+    category: "music",
+    icon: "file-music",
+    tags: [
+      "musescore",
+      "mscz",
+      "mscx",
+      "sheet music",
+      "notation",
+      "score",
+      "parts",
+    ],
+    locales: {
+      ar: {
+        name: "عارض MuseScore",
+        description:
+          "افتح ملفات MuseScore بصيغتي .mscz و.mscx في متصفحك. اقرأ صفحات النوتة، وكبّر التدوين الموسيقي، وتصفّح الآلات والأجزاء المتاحة.",
+      },
+      de: {
+        name: "MuseScore-Betrachter",
+        description:
+          "Öffne MuseScore-Dateien im Format .mscz und .mscx im Browser. Lies Partiturseiten, vergrößere die Notation und sieh dir Instrumente und verfügbare Auszüge an.",
+      },
+      en: {
+        name: "MuseScore Viewer",
+        description:
+          "Open MuseScore .mscz and .mscx files in your browser. Read score pages, zoom in on notation, and browse instruments and available parts.",
+      },
+      es: {
+        name: "Visor de MuseScore",
+        description:
+          "Abre archivos .mscz y .mscx de MuseScore en el navegador. Lee las páginas de la partitura, amplía la notación y consulta los instrumentos y las partes disponibles.",
+      },
+      fr: {
+        name: "Visionneuse MuseScore",
+        description:
+          "Ouvrez des fichiers MuseScore .mscz et .mscx dans votre navigateur. Lisez les pages de la partition, zoomez sur la notation et consultez les instruments et les parties disponibles.",
+      },
+      he: {
+        name: "מציג MuseScore",
+        description:
+          "פתחו קובצי MuseScore בפורמט .mscz או .mscx בדפדפן. קראו את עמודי הפרטיטורה, הגדילו את התווים ועיינו בכלי הנגינה ובתפקידים הזמינים.",
+      },
+      hi: {
+        name: "MuseScore व्यूअर",
+        description:
+          "अपने ब्राउज़र में MuseScore की .mscz और .mscx फ़ाइलें खोलें। स्कोर के पेज पढ़ें, स्वरलिपि को ज़ूम करके देखें और वाद्य यंत्रों व उपलब्ध पार्ट्स को देखें।",
+      },
+      id: {
+        name: "Penampil MuseScore",
+        description:
+          "Buka file MuseScore .mscz dan .mscx di browser. Baca halaman partitur, perbesar notasi, serta telusuri instrumen dan part yang tersedia.",
+      },
+      it: {
+        name: "Visualizzatore MuseScore",
+        description:
+          "Apri file MuseScore .mscz e .mscx nel browser. Leggi le pagine della partitura, ingrandisci la notazione e consulta strumenti e parti disponibili.",
+      },
+      ja: {
+        name: "MuseScore ビューアー",
+        description:
+          "MuseScore の .mscz と .mscx ファイルをブラウザーで開きます。楽譜のページを読み、記譜を拡大し、楽器や利用可能なパートを確認できます。",
+      },
+      ko: {
+        name: "MuseScore 뷰어",
+        description:
+          "브라우저에서 MuseScore .mscz 및 .mscx 파일을 여세요. 악보 페이지를 읽고 기보를 확대하며 악기와 사용 가능한 파트를 살펴볼 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar MuseScore",
+        description:
+          "Buka fail MuseScore .mscz dan .mscx dalam pelayar anda. Baca halaman skor, zum masuk pada notasi dan lihat instrumen serta part yang tersedia.",
+      },
+      nl: {
+        name: "MuseScore-viewer",
+        description:
+          "Open MuseScore-bestanden in .mscz- en .mscx-formaat in je browser. Lees de pagina’s van de partituur, zoom in op de notatie en bekijk instrumenten en beschikbare partijen.",
+      },
+      no: {
+        name: "MuseScore-viser",
+        description:
+          "Åpne MuseScore-filer i .mscz- og .mscx-format i nettleseren. Les sidene i partituret, zoom inn på notene og se instrumenter og tilgjengelige stemmer.",
+      },
+      pl: {
+        name: "Przeglądarka MuseScore",
+        description:
+          "Otwieraj pliki MuseScore .mscz i .mscx w przeglądarce. Czytaj strony partytury, powiększaj zapis nutowy oraz przeglądaj instrumenty i dostępne partie.",
+      },
+      pt: {
+        name: "Visualizador MuseScore",
+        description:
+          "Abra arquivos .mscz e .mscx do MuseScore no navegador. Leia as páginas da partitura, amplie a notação e consulte os instrumentos e as partes disponíveis.",
+      },
+      ru: {
+        name: "Просмотр MuseScore",
+        description:
+          "Открывайте файлы MuseScore .mscz и .mscx в браузере. Просматривайте страницы партитуры, увеличивайте ноты и изучайте инструменты и доступные партии.",
+      },
+      sv: {
+        name: "MuseScore-visare",
+        description:
+          "Öppna MuseScore-filer i .mscz- och .mscx-format i webbläsaren. Läs partiturets sidor, zooma in på noterna och bläddra bland instrument och tillgängliga stämmor.",
+      },
+      th: {
+        name: "โปรแกรมดู MuseScore",
+        description:
+          "เปิดไฟล์ MuseScore .mscz และ .mscx ในเบราว์เซอร์ อ่านหน้าโน้ตเพลง ซูมดูสัญกรณ์ และดูเครื่องดนตรีกับพาร์ตที่มี",
+      },
+      tr: {
+        name: "MuseScore Görüntüleyici",
+        description:
+          "MuseScore .mscz ve .mscx dosyalarını tarayıcınızda açın. Partisyon sayfalarını okuyun, notaları yakınlaştırın ve çalgılara ve mevcut partilere göz atın.",
+      },
+      vi: {
+        name: "Trình xem MuseScore",
+        description:
+          "Mở tệp MuseScore .mscz và .mscx trong trình duyệt. Đọc các trang bản nhạc, phóng to ký hiệu và xem nhạc cụ cùng các bè có sẵn.",
+      },
+      "zh-CN": {
+        name: "MuseScore 查看器",
+        description:
+          "在浏览器中打开 MuseScore .mscz 和 .mscx 文件。阅读乐谱页面，放大查看记谱，并浏览乐器和可用分谱。",
+      },
+      "zh-TW": {
+        name: "MuseScore 檢視器",
+        description:
+          "在瀏覽器中開啟 MuseScore .mscz 和 .mscx 檔案。閱讀樂譜頁面、放大查看記譜，並瀏覽樂器和可用的分譜。",
+      },
+    },
+    relatedGroups: ["musicxml-notation"],
+    relatedTools: ["musicxml-viewer", "midi-player"],
   },
   "musicxml-to-image-converter": {
     slug: "musicxml-to-image-converter",

@@ -11,21 +11,25 @@ function PopoverContent({
   className,
   align = "center",
   sideOffset = 4,
+  portal = true,
   ...props
-}: ComponentProps<typeof PopoverPrimitive.Content>) {
-  return (
-    <PopoverPrimitive.Portal>
-      <PopoverPrimitive.Content
-        data-slot="popover-content"
-        align={align}
-        sideOffset={sideOffset}
-        className={cn(
-          "z-50 w-72 rounded-lg border bg-popover text-popover-foreground shadow-md outline-none",
-          className
-        )}
-        {...props}
-      />
-    </PopoverPrimitive.Portal>
+}: ComponentProps<typeof PopoverPrimitive.Content> & { portal?: boolean }) {
+  const content = (
+    <PopoverPrimitive.Content
+      data-slot="popover-content"
+      align={align}
+      sideOffset={sideOffset}
+      className={cn(
+        "z-50 w-72 rounded-lg border bg-popover text-popover-foreground shadow-md outline-none",
+        className
+      )}
+      {...props}
+    />
+  )
+  return portal ? (
+    <PopoverPrimitive.Portal>{content}</PopoverPrimitive.Portal>
+  ) : (
+    content
   )
 }
 
