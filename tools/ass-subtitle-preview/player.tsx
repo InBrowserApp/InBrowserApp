@@ -138,7 +138,7 @@ export function Player({
           className={
             fullscreen
               ? "relative min-h-0 flex-1 overflow-hidden"
-              : "relative aspect-video max-h-[min(66vh,44rem)] w-full overflow-hidden bg-black"
+              : "relative aspect-video max-h-[66vh] w-full overflow-hidden bg-black sm:max-h-[clamp(17rem,calc(100svh-29rem),44rem)]"
           }
         >
           {/* oxlint-disable-next-line jsx-a11y/media-has-caption -- The selected captions render through libass. */}
