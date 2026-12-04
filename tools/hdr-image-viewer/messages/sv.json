@@ -1,0 +1,17 @@
+{
+  "open": "Öppna EXR- eller HDR-fil",
+  "replace": "Byt fil",
+  "clear": "Stäng fil",
+  "reader": "OpenEXR- och HDR-visare",
+  "privacy": "Filen stannar i webbläsaren.",
+  "focus": "Visa i helskärm",
+  "exitFocus": "Avsluta helskärmsläget",
+  "releaseFile": "Släpp för att öppna filen",
+  "dropHint": "Släpp en .exr- eller .hdr-bild här",
+  "example": "Prova ett exempel",
+  "loading": "Öppnar HDR-bilden…",
+  "invalid": "Det gick inte att läsa bilden. Välj en OpenEXR- eller Radiance HDR-fil som stöds.",
+  "preview": "Förhandsvisning av HDR-bilden",
+  "exposure": "Exponering",
+  "reset": "Återställ exponering"
+}

@@ -1598,6 +1598,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdf5-viewer",
   },
   {
+    category: "image",
+    name: "عارض صور OpenEXR وHDR",
+    slug: "hdr-image-viewer",
+  },
+  {
     category: "developer",
     name: "محرّر سداسي عشري",
     slug: "hex-editor",

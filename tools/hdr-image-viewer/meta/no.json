@@ -1,0 +1,4 @@
+{
+  "name": "OpenEXR- og HDR-viser",
+  "description": "Åpne OpenEXR-bilder (.exr) og Radiance HDR-bilder (.hdr) på nett. Juster eksponeringen i trinn for å se detaljer i høylys, skygger og miljøkart. Filene blir i nettleseren."
+}

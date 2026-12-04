@@ -1,0 +1,4 @@
+{
+  "name": "OpenEXR 및 HDR 뷰어",
+  "description": "OpenEXR(.exr) 및 Radiance HDR(.hdr) 이미지를 온라인으로 여세요. 노출을 스톱 단위로 조절해 하이라이트, 그림자, 환경 맵을 살펴보세요. 파일은 브라우저에서 처리됩니다."
+}

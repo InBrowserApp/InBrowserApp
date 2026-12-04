@@ -1,0 +1,17 @@
+{
+  "open": "Abrir arquivo EXR ou HDR",
+  "replace": "Substituir arquivo",
+  "clear": "Fechar arquivo",
+  "reader": "Visualizador de OpenEXR e HDR",
+  "privacy": "Seu arquivo fica no navegador.",
+  "focus": "Entrar em tela cheia",
+  "exitFocus": "Sair da tela cheia",
+  "releaseFile": "Solte para abrir o arquivo",
+  "dropHint": "Solte uma imagem .exr ou .hdr aqui",
+  "example": "Testar um exemplo",
+  "loading": "Abrindo a imagem HDR…",
+  "invalid": "Não foi possível ler esta imagem. Selecione um arquivo OpenEXR ou Radiance HDR compatível.",
+  "preview": "Prévia da imagem HDR",
+  "exposure": "Exposição",
+  "reset": "Redefinir exposição"
+}

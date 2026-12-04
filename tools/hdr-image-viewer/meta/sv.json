@@ -1,0 +1,4 @@
+{
+  "name": "OpenEXR- och HDR-visare",
+  "description": "Öppna bilder i OpenEXR (.exr) och Radiance HDR (.hdr) online. Justera exponeringen i steg för att granska högdagrar, skuggor och miljökartor. Filerna stannar i webbläsaren."
+}

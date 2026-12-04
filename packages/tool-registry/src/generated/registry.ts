@@ -42092,6 +42092,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["arrow-ipc-viewer", "parquet-viewer"],
   },
   {
+    slug: "hdr-image-viewer",
+    category: "image",
+    icon: "image",
+    tags: [
+      "exr",
+      "openexr",
+      "hdr",
+      "radiance",
+      "rgbe",
+      "exposure",
+      "image viewer",
+      "environment map",
+    ],
+    locales: {
+      ar: {
+        name: "عارض صور OpenEXR وHDR",
+        description:
+          "افتح صور OpenEXR ‏(‎.exr) وRadiance HDR ‏(‎.hdr) عبر الإنترنت. اضبط التعريض بوحدات الوقفة لفحص المناطق الساطعة والظلال وخرائط البيئة. تبقى الملفات في متصفحك.",
+      },
+      de: {
+        name: "OpenEXR- und HDR-Betrachter",
+        description:
+          "Öffne OpenEXR- (.exr) und Radiance-HDR-Bilder (.hdr) online. Passe die Belichtung in Lichtwertstufen an, um Lichter, Schatten und Umgebungstexturen zu prüfen. Dateien bleiben in deinem Browser.",
+      },
+      en: {
+        name: "OpenEXR & HDR Viewer",
+        description:
+          "Open OpenEXR (.exr) and Radiance HDR (.hdr) images online. Adjust exposure in stops to inspect highlights, shadows, and environment maps. Files stay in your browser.",
+      },
+      es: {
+        name: "Visor de OpenEXR y HDR",
+        description:
+          "Abre imágenes OpenEXR (.exr) y Radiance HDR (.hdr) en línea. Ajusta la exposición en pasos para examinar luces, sombras y mapas de entorno. Los archivos se quedan en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse OpenEXR et HDR",
+        description:
+          "Ouvrez les images OpenEXR (.exr) et Radiance HDR (.hdr) en ligne. Réglez l’exposition en indices de lumination pour examiner les hautes lumières, les ombres et les cartes d’environnement. Vos fichiers restent dans votre navigateur.",
+      },
+      he: {
+        name: "מציג תמונות OpenEXR ו־HDR",
+        description:
+          "פתחו תמונות OpenEXR ‏(‎.exr) ו־Radiance HDR ‏(‎.hdr) באינטרנט. שנו את החשיפה ביחידות סטופ כדי לבדוק אזורים בהירים, צללים ומפות סביבה. הקבצים נשארים בדפדפן.",
+      },
+      hi: {
+        name: "OpenEXR और HDR व्यूअर",
+        description:
+          "OpenEXR (.exr) और Radiance HDR (.hdr) इमेज ऑनलाइन खोलें। चमकीले हिस्से, छायाएँ और एनवायरनमेंट मैप देखने के लिए एक्सपोज़र को स्टॉप में बदलें। फ़ाइलें आपके ब्राउज़र में ही रहती हैं।",
+      },
+      id: {
+        name: "Penampil OpenEXR & HDR",
+        description:
+          "Buka gambar OpenEXR (.exr) dan Radiance HDR (.hdr) secara online. Sesuaikan pencahayaan dalam stop untuk memeriksa area terang, bayangan, dan peta lingkungan. File diproses di browser Anda.",
+      },
+      it: {
+        name: "Visualizzatore OpenEXR e HDR",
+        description:
+          "Apri online immagini OpenEXR (.exr) e Radiance HDR (.hdr). Regola l’esposizione in stop per esaminare alte luci, ombre e mappe ambientali. I file restano nel browser.",
+      },
+      ja: {
+        name: "OpenEXR・HDR ビューアー",
+        description:
+          "OpenEXR（.exr）と Radiance HDR（.hdr）画像をオンラインで開き、露光量を段階的に調整してハイライト、シャドウ、環境マップを確認できます。ファイルはブラウザ内で処理されます。",
+      },
+      ko: {
+        name: "OpenEXR 및 HDR 뷰어",
+        description:
+          "OpenEXR(.exr) 및 Radiance HDR(.hdr) 이미지를 온라인으로 여세요. 노출을 스톱 단위로 조절해 하이라이트, 그림자, 환경 맵을 살펴보세요. 파일은 브라우저에서 처리됩니다.",
+      },
+      ms: {
+        name: "Pemapar OpenEXR dan HDR",
+        description:
+          "Buka imej OpenEXR (.exr) dan Radiance HDR (.hdr) dalam talian. Laraskan pendedahan dalam unit hentian untuk memeriksa bahagian cerah, bayang dan peta persekitaran. Fail kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "OpenEXR- en HDR-viewer",
+        description:
+          "Open OpenEXR- (.exr) en Radiance HDR-afbeeldingen (.hdr) online. Pas de belichting in stops aan om hooglichten, schaduwen en omgevingskaarten te bekijken. Bestanden blijven in je browser.",
+      },
+      no: {
+        name: "OpenEXR- og HDR-viser",
+        description:
+          "Åpne OpenEXR-bilder (.exr) og Radiance HDR-bilder (.hdr) på nett. Juster eksponeringen i trinn for å se detaljer i høylys, skygger og miljøkart. Filene blir i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka OpenEXR i HDR",
+        description:
+          "Otwieraj obrazy OpenEXR (.exr) i Radiance HDR (.hdr) online. Zmieniaj ekspozycję w stopniach EV, aby sprawdzać światła, cienie i mapy otoczenia. Pliki pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de OpenEXR e HDR",
+        description:
+          "Abra imagens OpenEXR (.exr) e Radiance HDR (.hdr) online. Ajuste a exposição em pontos para examinar realces, sombras e mapas de ambiente. Os arquivos ficam no navegador.",
+      },
+      ru: {
+        name: "Просмотр OpenEXR и HDR",
+        description:
+          "Открывайте изображения OpenEXR (.exr) и Radiance HDR (.hdr) онлайн. Настраивайте экспозицию в ступенях, чтобы рассмотреть детали в светах, тенях и картах окружения. Файлы остаются в браузере.",
+      },
+      sv: {
+        name: "OpenEXR- och HDR-visare",
+        description:
+          "Öppna bilder i OpenEXR (.exr) och Radiance HDR (.hdr) online. Justera exponeringen i steg för att granska högdagrar, skuggor och miljökartor. Filerna stannar i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดู OpenEXR และ HDR",
+        description:
+          "เปิดภาพ OpenEXR (.exr) และ Radiance HDR (.hdr) ออนไลน์ ปรับค่าแสงเป็นสต็อปเพื่อตรวจสอบส่วนสว่าง ส่วนมืด และแผนที่สภาพแวดล้อม ไฟล์จะได้รับการประมวลผลในเบราว์เซอร์",
+      },
+      tr: {
+        name: "OpenEXR ve HDR Görüntüleyici",
+        description:
+          "OpenEXR (.exr) ve Radiance HDR (.hdr) görsellerini çevrimiçi açın. Parlak alanları, gölgeleri ve ortam haritalarını incelemek için pozlamayı stop cinsinden ayarlayın. Dosyalarınız tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Trình xem OpenEXR và HDR",
+        description:
+          "Mở ảnh OpenEXR (.exr) và Radiance HDR (.hdr) trực tuyến. Điều chỉnh độ phơi sáng theo stop để kiểm tra vùng sáng, vùng tối và bản đồ môi trường. Tệp được xử lý trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "OpenEXR 和 HDR 查看器",
+        description:
+          "在线打开 OpenEXR（.exr）和 Radiance HDR（.hdr）图像，按曝光档位调整亮度，检查高光、阴影和环境贴图。文件留在您的浏览器中处理。",
+      },
+      "zh-TW": {
+        name: "OpenEXR 與 HDR 檢視器",
+        description:
+          "在線上開啟 OpenEXR（.exr）與 Radiance HDR（.hdr）影像。以曝光級數調整曝光度，檢查亮部、陰影與環境貼圖。檔案只在瀏覽器內處理。",
+      },
+    },
+    relatedTools: ["image-viewer", "image-histogram", "exif-viewer"],
+  },
+  {
     slug: "hex-editor",
     category: "developer",
     icon: "binary",
@@ -152923,6 +153056,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["columnar-data"],
     relatedTools: ["arrow-ipc-viewer", "parquet-viewer"],
+  },
+  "hdr-image-viewer": {
+    slug: "hdr-image-viewer",
+    category: "image",
+    icon: "image",
+    tags: [
+      "exr",
+      "openexr",
+      "hdr",
+      "radiance",
+      "rgbe",
+      "exposure",
+      "image viewer",
+      "environment map",
+    ],
+    locales: {
+      ar: {
+        name: "عارض صور OpenEXR وHDR",
+        description:
+          "افتح صور OpenEXR ‏(‎.exr) وRadiance HDR ‏(‎.hdr) عبر الإنترنت. اضبط التعريض بوحدات الوقفة لفحص المناطق الساطعة والظلال وخرائط البيئة. تبقى الملفات في متصفحك.",
+      },
+      de: {
+        name: "OpenEXR- und HDR-Betrachter",
+        description:
+          "Öffne OpenEXR- (.exr) und Radiance-HDR-Bilder (.hdr) online. Passe die Belichtung in Lichtwertstufen an, um Lichter, Schatten und Umgebungstexturen zu prüfen. Dateien bleiben in deinem Browser.",
+      },
+      en: {
+        name: "OpenEXR & HDR Viewer",
+        description:
+          "Open OpenEXR (.exr) and Radiance HDR (.hdr) images online. Adjust exposure in stops to inspect highlights, shadows, and environment maps. Files stay in your browser.",
+      },
+      es: {
+        name: "Visor de OpenEXR y HDR",
+        description:
+          "Abre imágenes OpenEXR (.exr) y Radiance HDR (.hdr) en línea. Ajusta la exposición en pasos para examinar luces, sombras y mapas de entorno. Los archivos se quedan en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse OpenEXR et HDR",
+        description:
+          "Ouvrez les images OpenEXR (.exr) et Radiance HDR (.hdr) en ligne. Réglez l’exposition en indices de lumination pour examiner les hautes lumières, les ombres et les cartes d’environnement. Vos fichiers restent dans votre navigateur.",
+      },
+      he: {
+        name: "מציג תמונות OpenEXR ו־HDR",
+        description:
+          "פתחו תמונות OpenEXR ‏(‎.exr) ו־Radiance HDR ‏(‎.hdr) באינטרנט. שנו את החשיפה ביחידות סטופ כדי לבדוק אזורים בהירים, צללים ומפות סביבה. הקבצים נשארים בדפדפן.",
+      },
+      hi: {
+        name: "OpenEXR और HDR व्यूअर",
+        description:
+          "OpenEXR (.exr) और Radiance HDR (.hdr) इमेज ऑनलाइन खोलें। चमकीले हिस्से, छायाएँ और एनवायरनमेंट मैप देखने के लिए एक्सपोज़र को स्टॉप में बदलें। फ़ाइलें आपके ब्राउज़र में ही रहती हैं।",
+      },
+      id: {
+        name: "Penampil OpenEXR & HDR",
+        description:
+          "Buka gambar OpenEXR (.exr) dan Radiance HDR (.hdr) secara online. Sesuaikan pencahayaan dalam stop untuk memeriksa area terang, bayangan, dan peta lingkungan. File diproses di browser Anda.",
+      },
+      it: {
+        name: "Visualizzatore OpenEXR e HDR",
+        description:
+          "Apri online immagini OpenEXR (.exr) e Radiance HDR (.hdr). Regola l’esposizione in stop per esaminare alte luci, ombre e mappe ambientali. I file restano nel browser.",
+      },
+      ja: {
+        name: "OpenEXR・HDR ビューアー",
+        description:
+          "OpenEXR（.exr）と Radiance HDR（.hdr）画像をオンラインで開き、露光量を段階的に調整してハイライト、シャドウ、環境マップを確認できます。ファイルはブラウザ内で処理されます。",
+      },
+      ko: {
+        name: "OpenEXR 및 HDR 뷰어",
+        description:
+          "OpenEXR(.exr) 및 Radiance HDR(.hdr) 이미지를 온라인으로 여세요. 노출을 스톱 단위로 조절해 하이라이트, 그림자, 환경 맵을 살펴보세요. 파일은 브라우저에서 처리됩니다.",
+      },
+      ms: {
+        name: "Pemapar OpenEXR dan HDR",
+        description:
+          "Buka imej OpenEXR (.exr) dan Radiance HDR (.hdr) dalam talian. Laraskan pendedahan dalam unit hentian untuk memeriksa bahagian cerah, bayang dan peta persekitaran. Fail kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "OpenEXR- en HDR-viewer",
+        description:
+          "Open OpenEXR- (.exr) en Radiance HDR-afbeeldingen (.hdr) online. Pas de belichting in stops aan om hooglichten, schaduwen en omgevingskaarten te bekijken. Bestanden blijven in je browser.",
+      },
+      no: {
+        name: "OpenEXR- og HDR-viser",
+        description:
+          "Åpne OpenEXR-bilder (.exr) og Radiance HDR-bilder (.hdr) på nett. Juster eksponeringen i trinn for å se detaljer i høylys, skygger og miljøkart. Filene blir i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka OpenEXR i HDR",
+        description:
+          "Otwieraj obrazy OpenEXR (.exr) i Radiance HDR (.hdr) online. Zmieniaj ekspozycję w stopniach EV, aby sprawdzać światła, cienie i mapy otoczenia. Pliki pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de OpenEXR e HDR",
+        description:
+          "Abra imagens OpenEXR (.exr) e Radiance HDR (.hdr) online. Ajuste a exposição em pontos para examinar realces, sombras e mapas de ambiente. Os arquivos ficam no navegador.",
+      },
+      ru: {
+        name: "Просмотр OpenEXR и HDR",
+        description:
+          "Открывайте изображения OpenEXR (.exr) и Radiance HDR (.hdr) онлайн. Настраивайте экспозицию в ступенях, чтобы рассмотреть детали в светах, тенях и картах окружения. Файлы остаются в браузере.",
+      },
+      sv: {
+        name: "OpenEXR- och HDR-visare",
+        description:
+          "Öppna bilder i OpenEXR (.exr) och Radiance HDR (.hdr) online. Justera exponeringen i steg för att granska högdagrar, skuggor och miljökartor. Filerna stannar i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดู OpenEXR และ HDR",
+        description:
+          "เปิดภาพ OpenEXR (.exr) และ Radiance HDR (.hdr) ออนไลน์ ปรับค่าแสงเป็นสต็อปเพื่อตรวจสอบส่วนสว่าง ส่วนมืด และแผนที่สภาพแวดล้อม ไฟล์จะได้รับการประมวลผลในเบราว์เซอร์",
+      },
+      tr: {
+        name: "OpenEXR ve HDR Görüntüleyici",
+        description:
+          "OpenEXR (.exr) ve Radiance HDR (.hdr) görsellerini çevrimiçi açın. Parlak alanları, gölgeleri ve ortam haritalarını incelemek için pozlamayı stop cinsinden ayarlayın. Dosyalarınız tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Trình xem OpenEXR và HDR",
+        description:
+          "Mở ảnh OpenEXR (.exr) và Radiance HDR (.hdr) trực tuyến. Điều chỉnh độ phơi sáng theo stop để kiểm tra vùng sáng, vùng tối và bản đồ môi trường. Tệp được xử lý trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "OpenEXR 和 HDR 查看器",
+        description:
+          "在线打开 OpenEXR（.exr）和 Radiance HDR（.hdr）图像，按曝光档位调整亮度，检查高光、阴影和环境贴图。文件留在您的浏览器中处理。",
+      },
+      "zh-TW": {
+        name: "OpenEXR 與 HDR 檢視器",
+        description:
+          "在線上開啟 OpenEXR（.exr）與 Radiance HDR（.hdr）影像。以曝光級數調整曝光度，檢查亮部、陰影與環境貼圖。檔案只在瀏覽器內處理。",
+      },
+    },
+    relatedTools: ["image-viewer", "image-histogram", "exif-viewer"],
   },
   "hex-editor": {
     slug: "hex-editor",

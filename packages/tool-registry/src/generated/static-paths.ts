@@ -29350,6 +29350,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "hdr-image-viewer",
+    language: "ar",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "de",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "en",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "es",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "fr",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "he",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "hi",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "id",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "it",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "ja",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "ko",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "ms",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "nl",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "no",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "pl",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "pt",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "ru",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "sv",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "th",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "tr",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "vi",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "hdr-image-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "hex-editor",
     language: "ar",
   },

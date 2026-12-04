@@ -1,0 +1,17 @@
+{
+  "open": "EXR veya HDR dosyası aç",
+  "replace": "Dosyayı değiştir",
+  "clear": "Dosyayı kapat",
+  "reader": "OpenEXR ve HDR Görüntüleyici",
+  "privacy": "Dosyanız bu tarayıcıda kalır.",
+  "focus": "Tam ekrana geç",
+  "exitFocus": "Tam ekrandan çık",
+  "releaseFile": "Dosyayı açmak için bırakın",
+  "dropHint": ".exr veya .hdr görselini buraya bırakın",
+  "example": "Bir örnek deneyin",
+  "loading": "HDR görseli açılıyor…",
+  "invalid": "Bu görsel okunamadı. Desteklenen bir OpenEXR veya Radiance HDR dosyası seçin.",
+  "preview": "HDR görsel önizlemesi",
+  "exposure": "Pozlama",
+  "reset": "Pozlamayı sıfırla"
+}

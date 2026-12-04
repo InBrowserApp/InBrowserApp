@@ -1,0 +1,17 @@
+{
+  "open": "EXR- of HDR-bestand openen",
+  "replace": "Bestand vervangen",
+  "clear": "Bestand sluiten",
+  "reader": "OpenEXR- en HDR-viewer",
+  "privacy": "Je bestand blijft in je browser.",
+  "focus": "Volledig scherm openen",
+  "exitFocus": "Volledig scherm verlaten",
+  "releaseFile": "Laat los om het bestand te openen",
+  "dropHint": "Sleep hier een .exr- of .hdr-afbeelding naartoe",
+  "example": "Voorbeeld proberen",
+  "loading": "HDR-afbeelding openen…",
+  "invalid": "Kan deze afbeelding niet lezen. Kies een ondersteund OpenEXR- of Radiance HDR-bestand.",
+  "preview": "Voorbeeldweergave van HDR-afbeelding",
+  "exposure": "Belichting",
+  "reset": "Belichting herstellen"
+}

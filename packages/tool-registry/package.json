@@ -326,6 +326,7 @@
     "@tool/har-compare": "workspace:*",
     "@tool/har-sanitizer": "workspace:*",
     "@tool/hdf5-viewer": "workspace:*",
+    "@tool/hdr-image-viewer": "workspace:*",
     "@tool/hex-editor": "workspace:*",
     "@tool/hid-report-viewer": "workspace:*",
     "@tool/highwayhash-hash-text-or-file": "workspace:*",

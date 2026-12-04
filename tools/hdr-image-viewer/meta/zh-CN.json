@@ -1,0 +1,4 @@
+{
+  "name": "OpenEXR 和 HDR 查看器",
+  "description": "在线打开 OpenEXR（.exr）和 Radiance HDR（.hdr）图像，按曝光档位调整亮度，检查高光、阴影和环境贴图。文件留在您的浏览器中处理。"
+}
