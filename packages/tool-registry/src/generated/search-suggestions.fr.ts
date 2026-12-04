@@ -669,6 +669,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "Visionneuse NetLog de Chrome",
+    slug: "chrome-netlog-viewer",
+  },
+  {
+    category: "network",
     name: "Analyseur CIDR",
     slug: "cidr-parser",
   },

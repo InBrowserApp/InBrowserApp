@@ -1,0 +1,172 @@
+{
+  "constants": {
+    "logEventTypes": {
+      "URL_REQUEST_START_JOB": 136,
+      "HTTP_TRANSACTION_READ_RESPONSE_HEADERS": 245,
+      "DNS_TRANSACTION": 484,
+      "TCP_CONNECT": 51,
+      "TCP_CONNECT_ATTEMPT": 52,
+      "HOST_RESOLVER_MANAGER_CREATE_JOB": 11
+    },
+    "logEventPhase": { "PHASE_BEGIN": 1, "PHASE_END": 2, "PHASE_NONE": 0 },
+    "logSourceType": { "URL_REQUEST": 1, "DNS_TRANSACTION": 45, "SOCKET": 10 },
+    "netError": {
+      "ERR_NAME_NOT_RESOLVED": -105,
+      "ERR_CONNECTION_REFUSED": -102
+    }
+  },
+  "events": [
+    {
+      "source": { "id": 11, "type": 1 },
+      "time": "1000",
+      "phase": 1,
+      "type": 136,
+      "params": { "url": "https://api.example.test/catalog", "method": "GET" }
+    },
+    {
+      "source": { "id": 11, "type": 1 },
+      "time": "1004",
+      "phase": 0,
+      "type": 245,
+      "params": {
+        "headers": ["HTTP/1.1 200 OK", "Content-Type: application/json"]
+      }
+    },
+    {
+      "source": { "id": 11, "type": 1 },
+      "time": "1008",
+      "phase": 2,
+      "type": 136
+    },
+    {
+      "source": { "id": 12, "type": 45 },
+      "time": "1012",
+      "phase": 1,
+      "type": 484,
+      "params": { "hostname": "api.example.test" }
+    },
+    {
+      "source": { "id": 12, "type": 45 },
+      "time": "1016",
+      "phase": 2,
+      "type": 484
+    },
+    {
+      "source": { "id": 13, "type": 10 },
+      "time": "1020",
+      "phase": 1,
+      "type": 51,
+      "params": { "address_list": ["192.0.2.28:443"] }
+    },
+    {
+      "source": { "id": 13, "type": 10 },
+      "time": "1024",
+      "phase": 1,
+      "type": 52,
+      "params": { "address": "192.0.2.28:443" }
+    },
+    {
+      "source": { "id": 13, "type": 10 },
+      "time": "1028",
+      "phase": 2,
+      "type": 52
+    },
+    {
+      "source": { "id": 13, "type": 10 },
+      "time": "1032",
+      "phase": 2,
+      "type": 51
+    },
+    {
+      "source": { "id": 14, "type": 1 },
+      "time": "1036",
+      "phase": 1,
+      "type": 136,
+      "params": { "url": "https://api.example.test/status", "method": "GET" }
+    },
+    {
+      "source": { "id": 14, "type": 1 },
+      "time": "1040",
+      "phase": 0,
+      "type": 245,
+      "params": {
+        "headers": [
+          "HTTP/1.1 503 Service Unavailable",
+          "Content-Type: application/json"
+        ]
+      }
+    },
+    {
+      "source": { "id": 14, "type": 1 },
+      "time": "1044",
+      "phase": 2,
+      "type": 136
+    },
+    {
+      "source": { "id": 15, "type": 1 },
+      "time": "1048",
+      "phase": 1,
+      "type": 136,
+      "params": { "url": "https://missing.example.test/", "method": "GET" }
+    },
+    {
+      "source": { "id": 16, "type": 45 },
+      "time": "1052",
+      "phase": 1,
+      "type": 484,
+      "params": { "hostname": "missing.example.test" }
+    },
+    {
+      "source": { "id": 16, "type": 45 },
+      "time": "1056",
+      "phase": 2,
+      "type": 484,
+      "params": { "net_error": -105 }
+    },
+    {
+      "source": { "id": 15, "type": 1 },
+      "time": "1060",
+      "phase": 0,
+      "type": 11,
+      "params": { "source_dependency": { "id": 16, "type": 45 } }
+    },
+    {
+      "source": { "id": 15, "type": 1 },
+      "time": "1064",
+      "phase": 2,
+      "type": 136,
+      "params": { "net_error": -105 }
+    },
+    {
+      "source": { "id": 17, "type": 1 },
+      "time": "1068",
+      "phase": 1,
+      "type": 136,
+      "params": {
+        "url": "https://offline.example.test/health",
+        "method": "GET"
+      }
+    },
+    {
+      "source": { "id": 17, "type": 1 },
+      "time": "1072",
+      "phase": 2,
+      "type": 136,
+      "params": { "net_error": -102 }
+    },
+    {
+      "source": { "id": 18, "type": 10 },
+      "time": "1076",
+      "phase": 1,
+      "type": 51,
+      "params": { "address_list": ["198.51.100.18:443"] }
+    },
+    {
+      "source": { "id": 18, "type": 10 },
+      "time": "1080",
+      "phase": 2,
+      "type": 51,
+      "params": { "net_error": -102 }
+    }
+  ]
+}

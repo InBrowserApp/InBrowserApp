@@ -1,0 +1,4 @@
+{
+  "name": "Chrome NetLog Görüntüleyici",
+  "description": "Chrome NetLog JSON dışa aktarımlarını tarayıcınızda açın. DNS aramalarını, bağlantı olaylarını ve başarısız istekleri bulun; zamanlamalarını ve hata ayrıntılarını inceleyin."
+}

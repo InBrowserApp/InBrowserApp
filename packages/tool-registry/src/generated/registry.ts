@@ -17613,6 +17613,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["metronome", "microphone-test"],
   },
   {
+    slug: "chrome-netlog-viewer",
+    category: "network",
+    icon: "activity",
+    tags: [
+      "chrome",
+      "chromium",
+      "netlog",
+      "net-export",
+      "dns",
+      "network log",
+      "connection",
+    ],
+    locales: {
+      ar: {
+        name: "عارض Chrome NetLog",
+        description:
+          "افتح ملفات JSON المصدّرة من Chrome NetLog في متصفحك. اعثر على عمليات بحث DNS وأحداث الاتصال والطلبات الفاشلة، ثم افحص توقيتها وتفاصيل أخطائها.",
+      },
+      de: {
+        name: "Chrome NetLog Viewer",
+        description:
+          "Öffnen Sie Chrome-NetLog-JSON-Exporte im Browser. Finden Sie DNS-Abfragen, Verbindungsereignisse und fehlgeschlagene Anfragen und prüfen Sie deren Zeit- und Fehlerdetails.",
+      },
+      en: {
+        name: "Chrome NetLog Viewer",
+        description:
+          "Open Chrome NetLog JSON exports in your browser. Find DNS lookups, connection events, and failed requests, then inspect their timing and error details.",
+      },
+      es: {
+        name: "Visor de NetLog de Chrome",
+        description:
+          "Abre exportaciones JSON de NetLog de Chrome en tu navegador. Encuentra consultas DNS, eventos de conexión y solicitudes fallidas, y examina sus tiempos y detalles de error.",
+      },
+      fr: {
+        name: "Visionneuse NetLog de Chrome",
+        description:
+          "Ouvrez les exports JSON NetLog de Chrome dans votre navigateur. Repérez les résolutions DNS, les événements de connexion et les requêtes en échec, puis examinez leur chronologie et les détails des erreurs.",
+      },
+      he: {
+        name: "מציג Chrome NetLog",
+        description:
+          "פתיחת קובצי JSON שיוצאו מ-Chrome NetLog בדפדפן. אפשר למצוא חיפושי DNS, אירועי חיבור ובקשות שנכשלו, ולבדוק את התזמון ופרטי השגיאות שלהם.",
+      },
+      hi: {
+        name: "Chrome NetLog व्यूअर",
+        description:
+          "Chrome NetLog के JSON एक्सपोर्ट अपने ब्राउज़र में खोलें। DNS लुकअप, कनेक्शन इवेंट और विफल अनुरोध खोजें, फिर उनका समय और त्रुटि विवरण देखें।",
+      },
+      id: {
+        name: "Penampil NetLog Chrome",
+        description:
+          "Buka ekspor JSON NetLog Chrome di browser Anda. Temukan pencarian DNS, peristiwa koneksi, dan permintaan yang gagal, lalu periksa waktu dan detail kesalahannya.",
+      },
+      it: {
+        name: "Visualizzatore NetLog di Chrome",
+        description:
+          "Apri nel browser le esportazioni JSON NetLog di Chrome. Trova le ricerche DNS, gli eventi di connessione e le richieste non riuscite, quindi esamina i tempi e i dettagli degli errori.",
+      },
+      ja: {
+        name: "Chrome NetLog ビューアー",
+        description:
+          "Chrome NetLog の JSON エクスポートをブラウザで開きます。DNS ルックアップ、接続イベント、失敗したリクエストを探し、時間やエラーの詳細を確認できます。",
+      },
+      ko: {
+        name: "Chrome NetLog 뷰어",
+        description:
+          "브라우저에서 Chrome NetLog JSON 내보내기 파일을 엽니다. DNS 조회, 연결 이벤트, 실패한 요청을 찾고 시간과 오류 상세 정보를 확인하세요.",
+      },
+      ms: {
+        name: "Pemapar NetLog Chrome",
+        description:
+          "Buka eksport JSON NetLog Chrome dalam pelayar anda. Cari carian DNS, peristiwa sambungan dan permintaan yang gagal, kemudian periksa masa dan butiran ralatnya.",
+      },
+      nl: {
+        name: "Chrome NetLog Viewer",
+        description:
+          "Open JSON-exporten van Chrome NetLog in je browser. Zoek DNS-opzoekingen, verbindingsgebeurtenissen en mislukte verzoeken en bekijk de tijds- en foutgegevens.",
+      },
+      no: {
+        name: "Chrome NetLog Viewer",
+        description:
+          "Åpne Chrome NetLog-eksporter i JSON-format i nettleseren. Finn DNS-oppslag, tilkoblingshendelser og mislykkede forespørsler, og undersøk tids- og feildetaljer.",
+      },
+      pl: {
+        name: "Chrome NetLog Viewer",
+        description:
+          "Otwieraj eksporty Chrome NetLog w formacie JSON w przeglądarce. Znajduj zapytania DNS, zdarzenia połączeń i nieudane żądania oraz sprawdzaj ich czas i szczegóły błędów.",
+      },
+      pt: {
+        name: "Visualizador de NetLog do Chrome",
+        description:
+          "Abra exportações JSON do NetLog do Chrome no navegador. Encontre consultas DNS, eventos de conexão e solicitações com falha e examine seus tempos e detalhes dos erros.",
+      },
+      ru: {
+        name: "Просмотр Chrome NetLog",
+        description:
+          "Открывайте экспортированные файлы Chrome NetLog в формате JSON в браузере. Находите DNS-запросы, события соединений и неудачные запросы, проверяйте их время и сведения об ошибках.",
+      },
+      sv: {
+        name: "Chrome NetLog Viewer",
+        description:
+          "Öppna Chrome NetLog-exporter i JSON-format i webbläsaren. Hitta DNS-sökningar, anslutningshändelser och misslyckade förfrågningar och granska tids- och felinformation.",
+      },
+      th: {
+        name: "โปรแกรมดู Chrome NetLog",
+        description:
+          "เปิดไฟล์ JSON ของ Chrome NetLog ที่ส่งออกในเบราว์เซอร์ ค้นหาการค้นหา DNS เหตุการณ์การเชื่อมต่อ และคำขอที่ล้มเหลว แล้วตรวจสอบเวลาและรายละเอียดข้อผิดพลาด",
+      },
+      tr: {
+        name: "Chrome NetLog Görüntüleyici",
+        description:
+          "Chrome NetLog JSON dışa aktarımlarını tarayıcınızda açın. DNS aramalarını, bağlantı olaylarını ve başarısız istekleri bulun; zamanlamalarını ve hata ayrıntılarını inceleyin.",
+      },
+      vi: {
+        name: "Trình xem NetLog Chrome",
+        description:
+          "Mở tệp JSON NetLog xuất từ Chrome trong trình duyệt. Tìm các lượt tra cứu DNS, sự kiện kết nối và yêu cầu thất bại, rồi kiểm tra thời gian và chi tiết lỗi.",
+      },
+      "zh-CN": {
+        name: "Chrome NetLog 查看器",
+        description:
+          "在浏览器中打开 Chrome NetLog JSON 导出文件。查找 DNS 查询、连接事件和失败的请求，查看其时间和错误详情。",
+      },
+      "zh-TW": {
+        name: "Chrome NetLog 檢視器",
+        description:
+          "在瀏覽器中開啟 Chrome NetLog JSON 匯出檔。尋找 DNS 查詢、連線事件和失敗的請求，並查看時間與錯誤詳情。",
+      },
+    },
+    relatedTools: ["har-analyzer", "pcap-viewer", "dns-lookup"],
+  },
+  {
     slug: "cidr-parser",
     category: "network",
     icon: "network",
@@ -129538,6 +129670,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["music-practice"],
     relatedTools: ["metronome", "microphone-test"],
+  },
+  "chrome-netlog-viewer": {
+    slug: "chrome-netlog-viewer",
+    category: "network",
+    icon: "activity",
+    tags: [
+      "chrome",
+      "chromium",
+      "netlog",
+      "net-export",
+      "dns",
+      "network log",
+      "connection",
+    ],
+    locales: {
+      ar: {
+        name: "عارض Chrome NetLog",
+        description:
+          "افتح ملفات JSON المصدّرة من Chrome NetLog في متصفحك. اعثر على عمليات بحث DNS وأحداث الاتصال والطلبات الفاشلة، ثم افحص توقيتها وتفاصيل أخطائها.",
+      },
+      de: {
+        name: "Chrome NetLog Viewer",
+        description:
+          "Öffnen Sie Chrome-NetLog-JSON-Exporte im Browser. Finden Sie DNS-Abfragen, Verbindungsereignisse und fehlgeschlagene Anfragen und prüfen Sie deren Zeit- und Fehlerdetails.",
+      },
+      en: {
+        name: "Chrome NetLog Viewer",
+        description:
+          "Open Chrome NetLog JSON exports in your browser. Find DNS lookups, connection events, and failed requests, then inspect their timing and error details.",
+      },
+      es: {
+        name: "Visor de NetLog de Chrome",
+        description:
+          "Abre exportaciones JSON de NetLog de Chrome en tu navegador. Encuentra consultas DNS, eventos de conexión y solicitudes fallidas, y examina sus tiempos y detalles de error.",
+      },
+      fr: {
+        name: "Visionneuse NetLog de Chrome",
+        description:
+          "Ouvrez les exports JSON NetLog de Chrome dans votre navigateur. Repérez les résolutions DNS, les événements de connexion et les requêtes en échec, puis examinez leur chronologie et les détails des erreurs.",
+      },
+      he: {
+        name: "מציג Chrome NetLog",
+        description:
+          "פתיחת קובצי JSON שיוצאו מ-Chrome NetLog בדפדפן. אפשר למצוא חיפושי DNS, אירועי חיבור ובקשות שנכשלו, ולבדוק את התזמון ופרטי השגיאות שלהם.",
+      },
+      hi: {
+        name: "Chrome NetLog व्यूअर",
+        description:
+          "Chrome NetLog के JSON एक्सपोर्ट अपने ब्राउज़र में खोलें। DNS लुकअप, कनेक्शन इवेंट और विफल अनुरोध खोजें, फिर उनका समय और त्रुटि विवरण देखें।",
+      },
+      id: {
+        name: "Penampil NetLog Chrome",
+        description:
+          "Buka ekspor JSON NetLog Chrome di browser Anda. Temukan pencarian DNS, peristiwa koneksi, dan permintaan yang gagal, lalu periksa waktu dan detail kesalahannya.",
+      },
+      it: {
+        name: "Visualizzatore NetLog di Chrome",
+        description:
+          "Apri nel browser le esportazioni JSON NetLog di Chrome. Trova le ricerche DNS, gli eventi di connessione e le richieste non riuscite, quindi esamina i tempi e i dettagli degli errori.",
+      },
+      ja: {
+        name: "Chrome NetLog ビューアー",
+        description:
+          "Chrome NetLog の JSON エクスポートをブラウザで開きます。DNS ルックアップ、接続イベント、失敗したリクエストを探し、時間やエラーの詳細を確認できます。",
+      },
+      ko: {
+        name: "Chrome NetLog 뷰어",
+        description:
+          "브라우저에서 Chrome NetLog JSON 내보내기 파일을 엽니다. DNS 조회, 연결 이벤트, 실패한 요청을 찾고 시간과 오류 상세 정보를 확인하세요.",
+      },
+      ms: {
+        name: "Pemapar NetLog Chrome",
+        description:
+          "Buka eksport JSON NetLog Chrome dalam pelayar anda. Cari carian DNS, peristiwa sambungan dan permintaan yang gagal, kemudian periksa masa dan butiran ralatnya.",
+      },
+      nl: {
+        name: "Chrome NetLog Viewer",
+        description:
+          "Open JSON-exporten van Chrome NetLog in je browser. Zoek DNS-opzoekingen, verbindingsgebeurtenissen en mislukte verzoeken en bekijk de tijds- en foutgegevens.",
+      },
+      no: {
+        name: "Chrome NetLog Viewer",
+        description:
+          "Åpne Chrome NetLog-eksporter i JSON-format i nettleseren. Finn DNS-oppslag, tilkoblingshendelser og mislykkede forespørsler, og undersøk tids- og feildetaljer.",
+      },
+      pl: {
+        name: "Chrome NetLog Viewer",
+        description:
+          "Otwieraj eksporty Chrome NetLog w formacie JSON w przeglądarce. Znajduj zapytania DNS, zdarzenia połączeń i nieudane żądania oraz sprawdzaj ich czas i szczegóły błędów.",
+      },
+      pt: {
+        name: "Visualizador de NetLog do Chrome",
+        description:
+          "Abra exportações JSON do NetLog do Chrome no navegador. Encontre consultas DNS, eventos de conexão e solicitações com falha e examine seus tempos e detalhes dos erros.",
+      },
+      ru: {
+        name: "Просмотр Chrome NetLog",
+        description:
+          "Открывайте экспортированные файлы Chrome NetLog в формате JSON в браузере. Находите DNS-запросы, события соединений и неудачные запросы, проверяйте их время и сведения об ошибках.",
+      },
+      sv: {
+        name: "Chrome NetLog Viewer",
+        description:
+          "Öppna Chrome NetLog-exporter i JSON-format i webbläsaren. Hitta DNS-sökningar, anslutningshändelser och misslyckade förfrågningar och granska tids- och felinformation.",
+      },
+      th: {
+        name: "โปรแกรมดู Chrome NetLog",
+        description:
+          "เปิดไฟล์ JSON ของ Chrome NetLog ที่ส่งออกในเบราว์เซอร์ ค้นหาการค้นหา DNS เหตุการณ์การเชื่อมต่อ และคำขอที่ล้มเหลว แล้วตรวจสอบเวลาและรายละเอียดข้อผิดพลาด",
+      },
+      tr: {
+        name: "Chrome NetLog Görüntüleyici",
+        description:
+          "Chrome NetLog JSON dışa aktarımlarını tarayıcınızda açın. DNS aramalarını, bağlantı olaylarını ve başarısız istekleri bulun; zamanlamalarını ve hata ayrıntılarını inceleyin.",
+      },
+      vi: {
+        name: "Trình xem NetLog Chrome",
+        description:
+          "Mở tệp JSON NetLog xuất từ Chrome trong trình duyệt. Tìm các lượt tra cứu DNS, sự kiện kết nối và yêu cầu thất bại, rồi kiểm tra thời gian và chi tiết lỗi.",
+      },
+      "zh-CN": {
+        name: "Chrome NetLog 查看器",
+        description:
+          "在浏览器中打开 Chrome NetLog JSON 导出文件。查找 DNS 查询、连接事件和失败的请求，查看其时间和错误详情。",
+      },
+      "zh-TW": {
+        name: "Chrome NetLog 檢視器",
+        description:
+          "在瀏覽器中開啟 Chrome NetLog JSON 匯出檔。尋找 DNS 查詢、連線事件和失敗的請求，並查看時間與錯誤詳情。",
+      },
+    },
+    relatedTools: ["har-analyzer", "pcap-viewer", "dns-lookup"],
   },
   "cidr-parser": {
     slug: "cidr-parser",

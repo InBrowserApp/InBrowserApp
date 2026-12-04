@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem NetLog Chrome",
+  "description": "Mở tệp JSON NetLog xuất từ Chrome trong trình duyệt. Tìm các lượt tra cứu DNS, sự kiện kết nối và yêu cầu thất bại, rồi kiểm tra thời gian và chi tiết lỗi."
+}

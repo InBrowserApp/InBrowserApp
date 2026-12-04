@@ -1,0 +1,4 @@
+{
+  "name": "Visualizador de NetLog do Chrome",
+  "description": "Abra exportações JSON do NetLog do Chrome no navegador. Encontre consultas DNS, eventos de conexão e solicitações com falha e examine seus tempos e detalhes dos erros."
+}

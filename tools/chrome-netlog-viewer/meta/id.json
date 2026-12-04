@@ -1,0 +1,4 @@
+{
+  "name": "Penampil NetLog Chrome",
+  "description": "Buka ekspor JSON NetLog Chrome di browser Anda. Temukan pencarian DNS, peristiwa koneksi, dan permintaan yang gagal, lalu periksa waktu dan detail kesalahannya."
+}

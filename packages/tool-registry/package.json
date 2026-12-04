@@ -140,6 +140,7 @@
     "@tool/chmod-calculator": "workspace:*",
     "@tool/chord-progression-builder": "workspace:*",
     "@tool/chromatic-tuner": "workspace:*",
+    "@tool/chrome-netlog-viewer": "workspace:*",
     "@tool/cidr-parser": "workspace:*",
     "@tool/cidrs-merger-excluder": "workspace:*",
     "@tool/cityhash64-hash-text-or-file": "workspace:*",
