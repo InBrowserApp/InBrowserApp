@@ -175,6 +175,7 @@ function etherPayload(
     }
     return { ...unknown, protocol: "ARP" }
   }
+  return undefined
 }
 
 function rawIp(bytes: DataView, start: number) {
