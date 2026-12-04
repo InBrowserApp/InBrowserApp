@@ -2648,6 +2648,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "numbers-to-xlsx-converter",
   },
   {
+    category: "developer",
+    name: "NumPy NPY ve NPZ Görüntüleyici",
+    slug: "numpy-viewer",
+  },
+  {
     category: "3d-cad",
     name: "OBJ’den STL’ye Dönüştürücü",
     slug: "obj-to-stl-converter",

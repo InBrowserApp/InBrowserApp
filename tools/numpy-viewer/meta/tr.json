@@ -1,0 +1,4 @@
+{
+  "name": "NumPy NPY ve NPZ Görüntüleyici",
+  "description": "NumPy .npy ve .npz dosyalarını çevrimiçi açın. Sıkıştırılmış NPZ arşivlerindekiler de dahil olmak üzere her dizinin şeklini, veri türünü ve örnek değerlerini inceleyin."
+}

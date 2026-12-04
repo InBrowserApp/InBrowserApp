@@ -1,0 +1,4 @@
+{
+  "name": "NumPy NPY・NPZ ビューアー",
+  "description": "NumPy の .npy・.npz ファイルをオンラインで開き、圧縮 NPZ 内の配列を含め、各配列の形状、データ型、値のサンプルを確認できます。"
+}

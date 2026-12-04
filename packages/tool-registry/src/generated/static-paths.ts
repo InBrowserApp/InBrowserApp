@@ -48670,6 +48670,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "numpy-viewer",
+    language: "ar",
+  },
+  {
+    slug: "numpy-viewer",
+    language: "de",
+  },
+  {
+    slug: "numpy-viewer",
+    language: "en",
+  },
+  {
+    slug: "numpy-viewer",
+    language: "es",
+  },
+  {
+    slug: "numpy-viewer",
+    language: "fr",
+  },
+  {
+    slug: "numpy-viewer",
+    language: "he",
+  },
+  {
+    slug: "numpy-viewer",
+    language: "hi",
+  },
+  {
+    slug: "numpy-viewer",
+    language: "id",
+  },
+  {
+    slug: "numpy-viewer",
+    language: "it",
+  },
+  {
+    slug: "numpy-viewer",
+    language: "ja",
+  },
+  {
+    slug: "numpy-viewer",
+    language: "ko",
+  },
+  {
+    slug: "numpy-viewer",
+    language: "ms",
+  },
+  {
+    slug: "numpy-viewer",
+    language: "nl",
+  },
+  {
+    slug: "numpy-viewer",
+    language: "no",
+  },
+  {
+    slug: "numpy-viewer",
+    language: "pl",
+  },
+  {
+    slug: "numpy-viewer",
+    language: "pt",
+  },
+  {
+    slug: "numpy-viewer",
+    language: "ru",
+  },
+  {
+    slug: "numpy-viewer",
+    language: "sv",
+  },
+  {
+    slug: "numpy-viewer",
+    language: "th",
+  },
+  {
+    slug: "numpy-viewer",
+    language: "tr",
+  },
+  {
+    slug: "numpy-viewer",
+    language: "vi",
+  },
+  {
+    slug: "numpy-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "numpy-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "obj-to-stl-converter",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Viser for NumPy NPY og NPZ",
+  "description": "Åpne NumPy-filer i formatene .npy og .npz på nett. Se form, datatype og et utvalg verdier for hver tabell, også i komprimerte NPZ-arkiver."
+}

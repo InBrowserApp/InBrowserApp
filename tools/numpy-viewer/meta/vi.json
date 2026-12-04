@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem NumPy NPY và NPZ",
+  "description": "Mở tệp NumPy .npy và .npz trực tuyến. Xem hình dạng, kiểu dữ liệu và một số giá trị của từng mảng, kể cả mảng trong tệp NPZ nén."
+}

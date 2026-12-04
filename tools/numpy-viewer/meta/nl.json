@@ -1,0 +1,4 @@
+{
+  "name": "NumPy NPY- en NPZ-viewer",
+  "description": "Open NumPy-bestanden (.npy en .npz) online. Bekijk de vorm, het gegevenstype en een selectie van waarden per array, ook in gecomprimeerde NPZ-archieven."
+}

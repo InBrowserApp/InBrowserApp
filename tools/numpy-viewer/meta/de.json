@@ -1,0 +1,4 @@
+{
+  "name": "NumPy-Betrachter für NPY und NPZ",
+  "description": "Öffne NumPy-Dateien im Format .npy oder .npz online. Prüfe Form, Datentyp und Beispielwerte jedes Arrays, auch in komprimierten NPZ-Archiven."
+}

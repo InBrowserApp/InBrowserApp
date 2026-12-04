@@ -69539,6 +69539,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["xlsx-viewer", "ods-to-xlsx-converter"],
   },
   {
+    slug: "numpy-viewer",
+    category: "developer",
+    icon: "table-2",
+    tags: [
+      "numpy",
+      "npy",
+      "npz",
+      "ndarray",
+      "matrix",
+      "array",
+      "shape",
+      "dtype",
+      "python",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ملفات NumPy ‏NPY وNPZ",
+        description:
+          "افتح ملفات NumPy بامتدادَي ‎.npy و‎.npz عبر الإنترنت. اعرض شكل كل مصفوفة ونوع بياناتها وعينة من قيمها، بما في ذلك المصفوفات في أرشيفات NPZ المضغوطة.",
+      },
+      de: {
+        name: "NumPy-Betrachter für NPY und NPZ",
+        description:
+          "Öffne NumPy-Dateien im Format .npy oder .npz online. Prüfe Form, Datentyp und Beispielwerte jedes Arrays, auch in komprimierten NPZ-Archiven.",
+      },
+      en: {
+        name: "NumPy NPY & NPZ Viewer",
+        description:
+          "Open NumPy .npy and .npz files online. View each array’s shape, data type, and a sample of values, including arrays in compressed NPZ archives.",
+      },
+      es: {
+        name: "Visor de archivos NumPy NPY y NPZ",
+        description:
+          "Abre archivos .npy y .npz de NumPy en línea. Consulta las dimensiones, el tipo de datos y una muestra de valores de cada array, incluso en archivos NPZ comprimidos.",
+      },
+      fr: {
+        name: "Visionneuse NumPy NPY et NPZ",
+        description:
+          "Ouvrez les fichiers NumPy .npy et .npz en ligne. Consultez les dimensions, le type de données et un échantillon de valeurs de chaque tableau, y compris ceux des archives NPZ compressées.",
+      },
+      he: {
+        name: "מציג קובצי NPY ו־NPZ של NumPy",
+        description:
+          "פתחו באינטרנט קובצי NumPy בסיומות ‎.npy ו־‎.npz. בדקו את צורת המערך, את טיפוס הנתונים ואת הערכים לדוגמה בכל מערך, גם בארכיוני NPZ דחוסים.",
+      },
+      hi: {
+        name: "NumPy NPY और NPZ व्यूअर",
+        description:
+          "NumPy की .npy और .npz फ़ाइलें ऑनलाइन खोलें। कंप्रेस किए गए NPZ आर्काइव समेत हर ऐरे की शेप, डेटा टाइप और कुछ वैल्यू देखें।",
+      },
+      id: {
+        name: "Penampil NumPy NPY & NPZ",
+        description:
+          "Buka file NumPy .npy dan .npz secara online. Lihat bentuk, tipe data, dan sampel nilai setiap array, termasuk array dalam arsip NPZ terkompresi.",
+      },
+      it: {
+        name: "Visualizzatore NumPy NPY e NPZ",
+        description:
+          "Apri online file NumPy .npy e .npz. Controlla le dimensioni, il tipo di dati e un campione dei valori di ogni array, anche negli archivi NPZ compressi.",
+      },
+      ja: {
+        name: "NumPy NPY・NPZ ビューアー",
+        description:
+          "NumPy の .npy・.npz ファイルをオンラインで開き、圧縮 NPZ 内の配列を含め、各配列の形状、データ型、値のサンプルを確認できます。",
+      },
+      ko: {
+        name: "NumPy NPY 및 NPZ 뷰어",
+        description:
+          "NumPy .npy 및 .npz 파일을 온라인으로 여세요. 압축된 NPZ의 배열을 포함해 각 배열의 모양, 자료형, 일부 값을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar NPY dan NPZ NumPy",
+        description:
+          "Buka fail NumPy .npy dan .npz dalam talian. Lihat bentuk, jenis data dan sampel nilai bagi setiap tatasusunan, termasuk tatasusunan dalam arkib NPZ termampat.",
+      },
+      nl: {
+        name: "NumPy NPY- en NPZ-viewer",
+        description:
+          "Open NumPy-bestanden (.npy en .npz) online. Bekijk de vorm, het gegevenstype en een selectie van waarden per array, ook in gecomprimeerde NPZ-archieven.",
+      },
+      no: {
+        name: "Viser for NumPy NPY og NPZ",
+        description:
+          "Åpne NumPy-filer i formatene .npy og .npz på nett. Se form, datatype og et utvalg verdier for hver tabell, også i komprimerte NPZ-arkiver.",
+      },
+      pl: {
+        name: "Przeglądarka plików NumPy NPY i NPZ",
+        description:
+          "Otwieraj pliki NumPy .npy i .npz online. Sprawdzaj kształt, typ danych i przykładowe wartości każdej tablicy, także w skompresowanych archiwach NPZ.",
+      },
+      pt: {
+        name: "Visualizador de NumPy NPY e NPZ",
+        description:
+          "Abra arquivos .npy e .npz do NumPy online. Confira as dimensões, o tipo de dados e uma amostra de valores de cada array, inclusive em arquivos NPZ compactados.",
+      },
+      ru: {
+        name: "Просмотр NPY и NPZ (NumPy)",
+        description:
+          "Открывайте файлы NumPy .npy и .npz онлайн. Смотрите форму, тип данных и примеры значений каждого массива, в том числе в сжатых архивах NPZ.",
+      },
+      sv: {
+        name: "NumPy NPY- och NPZ-visare",
+        description:
+          "Öppna NumPy-filer i formaten .npy och .npz online. Se form, datatyp och ett urval av värden för varje array, även i komprimerade NPZ-arkiv.",
+      },
+      th: {
+        name: "โปรแกรมดู NumPy NPY และ NPZ",
+        description:
+          "เปิดไฟล์ NumPy .npy และ .npz ออนไลน์ ดูรูปร่าง ชนิดข้อมูล และตัวอย่างค่าของแต่ละอาร์เรย์ รวมถึงอาร์เรย์ในไฟล์ NPZ ที่บีบอัด",
+      },
+      tr: {
+        name: "NumPy NPY ve NPZ Görüntüleyici",
+        description:
+          "NumPy .npy ve .npz dosyalarını çevrimiçi açın. Sıkıştırılmış NPZ arşivlerindekiler de dahil olmak üzere her dizinin şeklini, veri türünü ve örnek değerlerini inceleyin.",
+      },
+      vi: {
+        name: "Trình xem NumPy NPY và NPZ",
+        description:
+          "Mở tệp NumPy .npy và .npz trực tuyến. Xem hình dạng, kiểu dữ liệu và một số giá trị của từng mảng, kể cả mảng trong tệp NPZ nén.",
+      },
+      "zh-CN": {
+        name: "NumPy NPY 和 NPZ 查看器",
+        description:
+          "在线打开 NumPy .npy 和 .npz 文件，查看各数组的形状、数据类型和部分数值，包括压缩 NPZ 文件中的数组。",
+      },
+      "zh-TW": {
+        name: "NumPy NPY 與 NPZ 檢視器",
+        description:
+          "在線上開啟 NumPy .npy 和 .npz 檔案。查看每個陣列的形狀、資料型別和部分數值，包括壓縮 NPZ 檔案中的陣列。",
+      },
+    },
+    relatedGroups: ["file-inspection"],
+    relatedTools: ["safetensors-viewer", "xlsx-viewer", "hex-editor"],
+  },
+  {
     slug: "obj-to-stl-converter",
     category: "3d-cad",
     icon: "arrow-left-right",
@@ -180920,6 +181055,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["spreadsheet-conversion"],
     relatedTools: ["xlsx-viewer", "ods-to-xlsx-converter"],
+  },
+  "numpy-viewer": {
+    slug: "numpy-viewer",
+    category: "developer",
+    icon: "table-2",
+    tags: [
+      "numpy",
+      "npy",
+      "npz",
+      "ndarray",
+      "matrix",
+      "array",
+      "shape",
+      "dtype",
+      "python",
+    ],
+    locales: {
+      ar: {
+        name: "عارض ملفات NumPy ‏NPY وNPZ",
+        description:
+          "افتح ملفات NumPy بامتدادَي ‎.npy و‎.npz عبر الإنترنت. اعرض شكل كل مصفوفة ونوع بياناتها وعينة من قيمها، بما في ذلك المصفوفات في أرشيفات NPZ المضغوطة.",
+      },
+      de: {
+        name: "NumPy-Betrachter für NPY und NPZ",
+        description:
+          "Öffne NumPy-Dateien im Format .npy oder .npz online. Prüfe Form, Datentyp und Beispielwerte jedes Arrays, auch in komprimierten NPZ-Archiven.",
+      },
+      en: {
+        name: "NumPy NPY & NPZ Viewer",
+        description:
+          "Open NumPy .npy and .npz files online. View each array’s shape, data type, and a sample of values, including arrays in compressed NPZ archives.",
+      },
+      es: {
+        name: "Visor de archivos NumPy NPY y NPZ",
+        description:
+          "Abre archivos .npy y .npz de NumPy en línea. Consulta las dimensiones, el tipo de datos y una muestra de valores de cada array, incluso en archivos NPZ comprimidos.",
+      },
+      fr: {
+        name: "Visionneuse NumPy NPY et NPZ",
+        description:
+          "Ouvrez les fichiers NumPy .npy et .npz en ligne. Consultez les dimensions, le type de données et un échantillon de valeurs de chaque tableau, y compris ceux des archives NPZ compressées.",
+      },
+      he: {
+        name: "מציג קובצי NPY ו־NPZ של NumPy",
+        description:
+          "פתחו באינטרנט קובצי NumPy בסיומות ‎.npy ו־‎.npz. בדקו את צורת המערך, את טיפוס הנתונים ואת הערכים לדוגמה בכל מערך, גם בארכיוני NPZ דחוסים.",
+      },
+      hi: {
+        name: "NumPy NPY और NPZ व्यूअर",
+        description:
+          "NumPy की .npy और .npz फ़ाइलें ऑनलाइन खोलें। कंप्रेस किए गए NPZ आर्काइव समेत हर ऐरे की शेप, डेटा टाइप और कुछ वैल्यू देखें।",
+      },
+      id: {
+        name: "Penampil NumPy NPY & NPZ",
+        description:
+          "Buka file NumPy .npy dan .npz secara online. Lihat bentuk, tipe data, dan sampel nilai setiap array, termasuk array dalam arsip NPZ terkompresi.",
+      },
+      it: {
+        name: "Visualizzatore NumPy NPY e NPZ",
+        description:
+          "Apri online file NumPy .npy e .npz. Controlla le dimensioni, il tipo di dati e un campione dei valori di ogni array, anche negli archivi NPZ compressi.",
+      },
+      ja: {
+        name: "NumPy NPY・NPZ ビューアー",
+        description:
+          "NumPy の .npy・.npz ファイルをオンラインで開き、圧縮 NPZ 内の配列を含め、各配列の形状、データ型、値のサンプルを確認できます。",
+      },
+      ko: {
+        name: "NumPy NPY 및 NPZ 뷰어",
+        description:
+          "NumPy .npy 및 .npz 파일을 온라인으로 여세요. 압축된 NPZ의 배열을 포함해 각 배열의 모양, 자료형, 일부 값을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar NPY dan NPZ NumPy",
+        description:
+          "Buka fail NumPy .npy dan .npz dalam talian. Lihat bentuk, jenis data dan sampel nilai bagi setiap tatasusunan, termasuk tatasusunan dalam arkib NPZ termampat.",
+      },
+      nl: {
+        name: "NumPy NPY- en NPZ-viewer",
+        description:
+          "Open NumPy-bestanden (.npy en .npz) online. Bekijk de vorm, het gegevenstype en een selectie van waarden per array, ook in gecomprimeerde NPZ-archieven.",
+      },
+      no: {
+        name: "Viser for NumPy NPY og NPZ",
+        description:
+          "Åpne NumPy-filer i formatene .npy og .npz på nett. Se form, datatype og et utvalg verdier for hver tabell, også i komprimerte NPZ-arkiver.",
+      },
+      pl: {
+        name: "Przeglądarka plików NumPy NPY i NPZ",
+        description:
+          "Otwieraj pliki NumPy .npy i .npz online. Sprawdzaj kształt, typ danych i przykładowe wartości każdej tablicy, także w skompresowanych archiwach NPZ.",
+      },
+      pt: {
+        name: "Visualizador de NumPy NPY e NPZ",
+        description:
+          "Abra arquivos .npy e .npz do NumPy online. Confira as dimensões, o tipo de dados e uma amostra de valores de cada array, inclusive em arquivos NPZ compactados.",
+      },
+      ru: {
+        name: "Просмотр NPY и NPZ (NumPy)",
+        description:
+          "Открывайте файлы NumPy .npy и .npz онлайн. Смотрите форму, тип данных и примеры значений каждого массива, в том числе в сжатых архивах NPZ.",
+      },
+      sv: {
+        name: "NumPy NPY- och NPZ-visare",
+        description:
+          "Öppna NumPy-filer i formaten .npy och .npz online. Se form, datatyp och ett urval av värden för varje array, även i komprimerade NPZ-arkiv.",
+      },
+      th: {
+        name: "โปรแกรมดู NumPy NPY และ NPZ",
+        description:
+          "เปิดไฟล์ NumPy .npy และ .npz ออนไลน์ ดูรูปร่าง ชนิดข้อมูล และตัวอย่างค่าของแต่ละอาร์เรย์ รวมถึงอาร์เรย์ในไฟล์ NPZ ที่บีบอัด",
+      },
+      tr: {
+        name: "NumPy NPY ve NPZ Görüntüleyici",
+        description:
+          "NumPy .npy ve .npz dosyalarını çevrimiçi açın. Sıkıştırılmış NPZ arşivlerindekiler de dahil olmak üzere her dizinin şeklini, veri türünü ve örnek değerlerini inceleyin.",
+      },
+      vi: {
+        name: "Trình xem NumPy NPY và NPZ",
+        description:
+          "Mở tệp NumPy .npy và .npz trực tuyến. Xem hình dạng, kiểu dữ liệu và một số giá trị của từng mảng, kể cả mảng trong tệp NPZ nén.",
+      },
+      "zh-CN": {
+        name: "NumPy NPY 和 NPZ 查看器",
+        description:
+          "在线打开 NumPy .npy 和 .npz 文件，查看各数组的形状、数据类型和部分数值，包括压缩 NPZ 文件中的数组。",
+      },
+      "zh-TW": {
+        name: "NumPy NPY 與 NPZ 檢視器",
+        description:
+          "在線上開啟 NumPy .npy 和 .npz 檔案。查看每個陣列的形狀、資料型別和部分數值，包括壓縮 NPZ 檔案中的陣列。",
+      },
+    },
+    relatedGroups: ["file-inspection"],
+    relatedTools: ["safetensors-viewer", "xlsx-viewer", "hex-editor"],
   },
   "obj-to-stl-converter": {
     slug: "obj-to-stl-converter",

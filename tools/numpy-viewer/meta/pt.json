@@ -1,0 +1,4 @@
+{
+  "name": "Visualizador de NumPy NPY e NPZ",
+  "description": "Abra arquivos .npy e .npz do NumPy online. Confira as dimensões, o tipo de dados e uma amostra de valores de cada array, inclusive em arquivos NPZ compactados."
+}
