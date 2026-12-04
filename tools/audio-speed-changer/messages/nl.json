@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Audiobestand kiezen",
+  "dropFile": "Of sleep het hierheen",
+  "changeFile": "Ander bestand kiezen",
+  "privacy": "Je audiobestand blijft op je apparaat.",
+  "speed": "Afspeelsnelheid",
+  "preservePitch": "Toonhoogte behouden",
+  "preview": "Beluisteren op de gekozen snelheid",
+  "previewUnavailable": "Deze browser kan het bronbestand niet afspelen. Je kunt het wel exporteren op de gekozen snelheid.",
+  "originalDuration": "Oorspronkelijke duur",
+  "estimatedDuration": "Geschatte duur",
+  "outputFormat": "Uitvoerformaat",
+  "export": "Audio exporteren",
+  "exporting": "Audio exporteren…",
+  "cancel": "Annuleren",
+  "exportFailed": "Dit bestand kan niet worden geëxporteerd. Probeer een ander audiobestand.",
+  "download": "Downloaden"
+}

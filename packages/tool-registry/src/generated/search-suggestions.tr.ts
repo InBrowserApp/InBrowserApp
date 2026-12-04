@@ -264,6 +264,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Ses Hızını Değiştirme",
+    slug: "audio-speed-changer",
+  },
+  {
+    category: "audio",
     name: "Ses Test Sinyali Üreteci",
     slug: "audio-test-signal-generator",
   },

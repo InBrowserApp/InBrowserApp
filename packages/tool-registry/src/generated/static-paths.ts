@@ -4786,6 +4786,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "audio-speed-changer",
+    language: "ar",
+  },
+  {
+    slug: "audio-speed-changer",
+    language: "de",
+  },
+  {
+    slug: "audio-speed-changer",
+    language: "en",
+  },
+  {
+    slug: "audio-speed-changer",
+    language: "es",
+  },
+  {
+    slug: "audio-speed-changer",
+    language: "fr",
+  },
+  {
+    slug: "audio-speed-changer",
+    language: "he",
+  },
+  {
+    slug: "audio-speed-changer",
+    language: "hi",
+  },
+  {
+    slug: "audio-speed-changer",
+    language: "id",
+  },
+  {
+    slug: "audio-speed-changer",
+    language: "it",
+  },
+  {
+    slug: "audio-speed-changer",
+    language: "ja",
+  },
+  {
+    slug: "audio-speed-changer",
+    language: "ko",
+  },
+  {
+    slug: "audio-speed-changer",
+    language: "ms",
+  },
+  {
+    slug: "audio-speed-changer",
+    language: "nl",
+  },
+  {
+    slug: "audio-speed-changer",
+    language: "no",
+  },
+  {
+    slug: "audio-speed-changer",
+    language: "pl",
+  },
+  {
+    slug: "audio-speed-changer",
+    language: "pt",
+  },
+  {
+    slug: "audio-speed-changer",
+    language: "ru",
+  },
+  {
+    slug: "audio-speed-changer",
+    language: "sv",
+  },
+  {
+    slug: "audio-speed-changer",
+    language: "th",
+  },
+  {
+    slug: "audio-speed-changer",
+    language: "tr",
+  },
+  {
+    slug: "audio-speed-changer",
+    language: "vi",
+  },
+  {
+    slug: "audio-speed-changer",
+    language: "zh-CN",
+  },
+  {
+    slug: "audio-speed-changer",
+    language: "zh-TW",
+  },
+  {
     slug: "audio-test-signal-generator",
     language: "ar",
   },

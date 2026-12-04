@@ -1,0 +1,18 @@
+{
+  "chooseFile": "오디오 파일 선택",
+  "dropFile": "또는 여기에 파일 놓기",
+  "changeFile": "파일 변경",
+  "privacy": "오디오는 기기에 그대로 보관됩니다.",
+  "speed": "재생 속도",
+  "preservePitch": "음높이 유지",
+  "preview": "선택한 속도로 미리 듣기",
+  "previewUnavailable": "이 브라우저에서는 원본을 미리 들을 수 없습니다. 선택한 속도로 내보내기는 가능합니다.",
+  "originalDuration": "원래 길이",
+  "estimatedDuration": "예상 길이",
+  "outputFormat": "출력 형식",
+  "export": "오디오 내보내기",
+  "exporting": "오디오를 내보내는 중…",
+  "cancel": "취소",
+  "exportFailed": "이 파일을 내보낼 수 없습니다. 다른 오디오 파일을 사용해 보세요.",
+  "download": "다운로드"
+}

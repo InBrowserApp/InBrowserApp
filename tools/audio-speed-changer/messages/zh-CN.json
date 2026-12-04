@@ -1,0 +1,18 @@
+{
+  "chooseFile": "选择音频文件",
+  "dropFile": "或将文件拖放到此处",
+  "changeFile": "更换文件",
+  "privacy": "音频保留在你的设备上。",
+  "speed": "播放速度",
+  "preservePitch": "保持音高",
+  "preview": "按所选速度试听",
+  "previewUnavailable": "此浏览器无法试听源文件，但你仍可按所选速度导出。",
+  "originalDuration": "原始时长",
+  "estimatedDuration": "预计时长",
+  "outputFormat": "输出格式",
+  "export": "导出音频",
+  "exporting": "正在导出音频…",
+  "cancel": "取消",
+  "exportFailed": "无法导出此文件。请尝试其他音频文件。",
+  "download": "下载"
+}

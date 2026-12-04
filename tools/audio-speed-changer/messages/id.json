@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Pilih file audio",
+  "dropFile": "Atau seret dan lepas file di sini",
+  "changeFile": "Ganti file",
+  "privacy": "Audio tetap di perangkat Anda.",
+  "speed": "Kecepatan pemutaran",
+  "preservePitch": "Pertahankan tinggi nada",
+  "preview": "Dengarkan pada kecepatan yang dipilih",
+  "previewUnavailable": "Browser ini tidak dapat memutar file sumber. Anda masih bisa mengekspornya pada kecepatan yang dipilih.",
+  "originalDuration": "Durasi asli",
+  "estimatedDuration": "Perkiraan durasi",
+  "outputFormat": "Format keluaran",
+  "export": "Ekspor audio",
+  "exporting": "Mengekspor audio…",
+  "cancel": "Batal",
+  "exportFailed": "File ini tidak dapat diekspor. Coba file audio lain.",
+  "download": "Unduh"
+}

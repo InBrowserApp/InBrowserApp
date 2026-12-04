@@ -1,0 +1,18 @@
+{
+  "chooseFile": "音声ファイルを選択",
+  "dropFile": "またはここにドロップ",
+  "changeFile": "ファイルを変更",
+  "privacy": "音声はお使いのデバイス内に保存されたままです。",
+  "speed": "再生速度",
+  "preservePitch": "ピッチを保持",
+  "preview": "選択した速度でプレビュー",
+  "previewUnavailable": "このブラウザーでは元のファイルをプレビューできません。選択した速度で書き出すことはできます。",
+  "originalDuration": "元の長さ",
+  "estimatedDuration": "推定時間",
+  "outputFormat": "出力形式",
+  "export": "音声を書き出す",
+  "exporting": "音声を書き出し中…",
+  "cancel": "キャンセル",
+  "exportFailed": "このファイルを書き出せませんでした。別の音声ファイルをお試しください。",
+  "download": "ダウンロード"
+}

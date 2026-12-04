@@ -264,6 +264,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "เครื่องมือปรับความเร็วไฟล์เสียง",
+    slug: "audio-speed-changer",
+  },
+  {
+    category: "audio",
     name: "เครื่องสร้างสัญญาณทดสอบเสียง",
     slug: "audio-test-signal-generator",
   },
