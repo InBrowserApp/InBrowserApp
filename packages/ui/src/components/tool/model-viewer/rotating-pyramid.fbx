@@ -1,0 +1,48 @@
+; FBX 7.4.0 project file
+FBXHeaderExtension: {
+	FBXHeaderVersion: 1003
+	FBXVersion: 7400
+}
+Objects: {
+	Geometry: 1, "Geometry::Pyramid", "Mesh" {
+		Vertices: *15 {
+			a: -1,0,-1,1,0,-1,1,0,1,-1,0,1,0,1.6,0
+		}
+		PolygonVertexIndex: *16 {
+			a: 0,1,2,-4,1,0,-5,2,1,-5,3,2,-5,0,3,-5
+		}
+	}
+	Model: 2, "Model::Pyramid", "Mesh" {
+		Version: 232
+	}
+	Material: 3, "Material::Blue", "" {
+		Version: 102
+		ShadingModel: "lambert"
+		Properties70: {
+			P: "DiffuseColor", "Color", "", "A",0.12,0.43,0.83
+		}
+	}
+	AnimationCurve: 4, "AnimCurve::Y", "" {
+		KeyTime: *5 {
+			a: 0,23093079000,46186158000,69279237000,92372316000
+		}
+		KeyValueFloat: *5 {
+			a: 0,90,180,270,360
+		}
+	}
+	AnimationCurveNode: 5, "AnimCurveNode::R", "" {
+	}
+	AnimationLayer: 6, "AnimLayer::BaseLayer", "" {
+	}
+	AnimationStack: 7, "AnimStack::Turntable", "" {
+	}
+}
+Connections: {
+	C: "OO",1,2
+	C: "OO",2,0
+	C: "OO",3,2
+	C: "OP",4,5,"d|Y"
+	C: "OP",5,2,"Lcl Rotation"
+	C: "OO",5,6
+	C: "OO",6,7
+}

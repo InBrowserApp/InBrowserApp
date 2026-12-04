@@ -32700,6 +32700,131 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["fb2-reader", "fb2-to-epub-converter"],
   },
   {
+    slug: "fbx-viewer",
+    category: "3d-cad",
+    icon: "box",
+    tags: ["fbx", "autodesk", "3d", "model", "textures", "animation", "viewer"],
+    locales: {
+      ar: {
+        name: "عارض FBX",
+        description:
+          "افتح ملفات Autodesk FBX عبر الإنترنت. دوّر النموذج ثلاثي الأبعاد وكبّره أو صغّره، وافحص مواده وصور خاماته، وشغّل مقاطع الحركة. تبقى الملفات في متصفحك.",
+      },
+      de: {
+        name: "FBX-Betrachter",
+        description:
+          "Autodesk-FBX-Dateien online öffnen. Drehe und zoome das 3D-Modell, prüfe Materialien und Texturen und spiele Animationsclips ab. Dateien bleiben in deinem Browser.",
+      },
+      en: {
+        name: "FBX Viewer",
+        description:
+          "Open Autodesk FBX files online. Rotate and zoom the 3D model, inspect materials and textures, and play animation clips. Your files stay in your browser.",
+      },
+      es: {
+        name: "Visor de FBX",
+        description:
+          "Abre archivos Autodesk FBX en línea. Gira el modelo 3D, acerca la vista, inspecciona materiales y texturas y reproduce clips de animación. Los archivos se quedan en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse FBX",
+        description:
+          "Ouvrez vos fichiers Autodesk FBX en ligne. Faites pivoter le modèle 3D, zoomez, examinez les matériaux et les textures et lisez les séquences d’animation. Vos fichiers restent dans votre navigateur.",
+      },
+      he: {
+        name: "מציג FBX",
+        description:
+          "פתחו קובצי Autodesk FBX באינטרנט. סובבו את המודל התלת־ממדי ושנו את הזום, בדקו את החומרים והמרקמים והפעילו קטעי אנימציה. הקבצים נשארים בדפדפן.",
+      },
+      hi: {
+        name: "FBX व्यूअर",
+        description:
+          "Autodesk FBX फ़ाइलें ऑनलाइन खोलें। 3D मॉडल घुमाएँ, ज़ूम करें, मटीरियल और टेक्सचर देखें और ऐनिमेशन क्लिप चलाएँ। फ़ाइलें आपके ब्राउज़र में ही रहती हैं।",
+      },
+      id: {
+        name: "Penampil FBX",
+        description:
+          "Buka file Autodesk FBX secara online. Putar dan perbesar model 3D, periksa material dan tekstur, serta putar klip animasi. File diproses di browser Anda.",
+      },
+      it: {
+        name: "Visualizzatore FBX",
+        description:
+          "Apri file Autodesk FBX online. Ruota e ingrandisci il modello 3D, esamina materiali e texture e riproduci le clip di animazione. I file restano nel browser.",
+      },
+      ja: {
+        name: "FBX ビューアー",
+        description:
+          "Autodesk FBX ファイルをオンラインで開き、3D モデルの回転や拡大・縮小、マテリアルとテクスチャの確認、アニメーションクリップの再生ができます。ファイルはブラウザ内で処理されます。",
+      },
+      ko: {
+        name: "FBX 뷰어",
+        description:
+          "Autodesk FBX 파일을 온라인으로 여세요. 3D 모델을 회전하고 확대·축소하며 재질과 텍스처를 확인하고 애니메이션 클립을 재생할 수 있습니다. 파일은 브라우저에서 처리됩니다.",
+      },
+      ms: {
+        name: "Pemapar FBX",
+        description:
+          "Buka fail Autodesk FBX dalam talian. Putar dan zum model 3D, periksa bahan dan tekstur, serta mainkan klip animasi. Fail kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "FBX-viewer",
+        description:
+          "Open Autodesk FBX-bestanden online. Draai en zoom om het 3D-model te bekijken, inspecteer materialen en texturen en speel animatieclips af. Bestanden blijven in je browser.",
+      },
+      no: {
+        name: "FBX-viser",
+        description:
+          "Åpne Autodesk FBX-filer på nett. Roter og zoom inn på 3D-modellen, se på materialer og teksturer, og spill av animasjonsklipp. Filene blir i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka plików FBX",
+        description:
+          "Otwieraj pliki Autodesk FBX online. Obracaj i przybliżaj model 3D, sprawdzaj materiały i tekstury oraz odtwarzaj klipy animacji. Pliki pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de FBX",
+        description:
+          "Abra arquivos Autodesk FBX online. Gire a visualização do modelo 3D, ajuste o zoom, inspecione materiais e texturas e reproduza clipes de animação. Os arquivos ficam no navegador.",
+      },
+      ru: {
+        name: "Просмотр FBX",
+        description:
+          "Открывайте файлы Autodesk FBX онлайн. Вращайте 3D-модель, меняйте масштаб, проверяйте материалы и текстуры и воспроизводите анимационные клипы. Файлы остаются в браузере.",
+      },
+      sv: {
+        name: "FBX-visare",
+        description:
+          "Öppna Autodesk FBX-filer online. Rotera och zooma in på 3D-modellen, granska material och texturer och spela upp animationsklipp. Filerna stannar i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดู FBX",
+        description:
+          "เปิดไฟล์ Autodesk FBX ออนไลน์ หมุนและย่อขยายโมเดล 3 มิติ ตรวจสอบวัสดุและพื้นผิว พร้อมเล่นคลิปแอนิเมชัน ไฟล์จะได้รับการประมวลผลในเบราว์เซอร์",
+      },
+      tr: {
+        name: "FBX Görüntüleyici",
+        description:
+          "Autodesk FBX dosyalarını çevrimiçi açın. 3B modeli döndürüp yakınlaştırın, malzemeleri ve dokuları inceleyin, animasyon kliplerini oynatın. Dosyalarınız tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Trình xem FBX",
+        description:
+          "Mở tệp Autodesk FBX trực tuyến. Xoay và thu phóng mô hình 3D, kiểm tra vật liệu và ảnh họa tiết, rồi phát các đoạn hoạt ảnh. Tệp được xử lý trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "FBX 查看器",
+        description:
+          "在线打开 Autodesk FBX 文件，旋转和缩放三维模型，检查材质与纹理，并播放动画剪辑。文件留在您的浏览器中处理。",
+      },
+      "zh-TW": {
+        name: "FBX 檢視器",
+        description:
+          "在線上開啟 Autodesk FBX 檔案。旋轉及縮放 3D 模型、檢查材質和貼圖，並播放動畫片段。檔案只在瀏覽器內處理。",
+      },
+    },
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["gltf-viewer", "obj-viewer"],
+  },
+  {
     slug: "file-checksum-verifier",
     category: "crypto",
     icon: "file-check",
@@ -143139,6 +143264,131 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["fb2-ebook"],
     relatedTools: ["fb2-reader", "fb2-to-epub-converter"],
+  },
+  "fbx-viewer": {
+    slug: "fbx-viewer",
+    category: "3d-cad",
+    icon: "box",
+    tags: ["fbx", "autodesk", "3d", "model", "textures", "animation", "viewer"],
+    locales: {
+      ar: {
+        name: "عارض FBX",
+        description:
+          "افتح ملفات Autodesk FBX عبر الإنترنت. دوّر النموذج ثلاثي الأبعاد وكبّره أو صغّره، وافحص مواده وصور خاماته، وشغّل مقاطع الحركة. تبقى الملفات في متصفحك.",
+      },
+      de: {
+        name: "FBX-Betrachter",
+        description:
+          "Autodesk-FBX-Dateien online öffnen. Drehe und zoome das 3D-Modell, prüfe Materialien und Texturen und spiele Animationsclips ab. Dateien bleiben in deinem Browser.",
+      },
+      en: {
+        name: "FBX Viewer",
+        description:
+          "Open Autodesk FBX files online. Rotate and zoom the 3D model, inspect materials and textures, and play animation clips. Your files stay in your browser.",
+      },
+      es: {
+        name: "Visor de FBX",
+        description:
+          "Abre archivos Autodesk FBX en línea. Gira el modelo 3D, acerca la vista, inspecciona materiales y texturas y reproduce clips de animación. Los archivos se quedan en tu navegador.",
+      },
+      fr: {
+        name: "Visionneuse FBX",
+        description:
+          "Ouvrez vos fichiers Autodesk FBX en ligne. Faites pivoter le modèle 3D, zoomez, examinez les matériaux et les textures et lisez les séquences d’animation. Vos fichiers restent dans votre navigateur.",
+      },
+      he: {
+        name: "מציג FBX",
+        description:
+          "פתחו קובצי Autodesk FBX באינטרנט. סובבו את המודל התלת־ממדי ושנו את הזום, בדקו את החומרים והמרקמים והפעילו קטעי אנימציה. הקבצים נשארים בדפדפן.",
+      },
+      hi: {
+        name: "FBX व्यूअर",
+        description:
+          "Autodesk FBX फ़ाइलें ऑनलाइन खोलें। 3D मॉडल घुमाएँ, ज़ूम करें, मटीरियल और टेक्सचर देखें और ऐनिमेशन क्लिप चलाएँ। फ़ाइलें आपके ब्राउज़र में ही रहती हैं।",
+      },
+      id: {
+        name: "Penampil FBX",
+        description:
+          "Buka file Autodesk FBX secara online. Putar dan perbesar model 3D, periksa material dan tekstur, serta putar klip animasi. File diproses di browser Anda.",
+      },
+      it: {
+        name: "Visualizzatore FBX",
+        description:
+          "Apri file Autodesk FBX online. Ruota e ingrandisci il modello 3D, esamina materiali e texture e riproduci le clip di animazione. I file restano nel browser.",
+      },
+      ja: {
+        name: "FBX ビューアー",
+        description:
+          "Autodesk FBX ファイルをオンラインで開き、3D モデルの回転や拡大・縮小、マテリアルとテクスチャの確認、アニメーションクリップの再生ができます。ファイルはブラウザ内で処理されます。",
+      },
+      ko: {
+        name: "FBX 뷰어",
+        description:
+          "Autodesk FBX 파일을 온라인으로 여세요. 3D 모델을 회전하고 확대·축소하며 재질과 텍스처를 확인하고 애니메이션 클립을 재생할 수 있습니다. 파일은 브라우저에서 처리됩니다.",
+      },
+      ms: {
+        name: "Pemapar FBX",
+        description:
+          "Buka fail Autodesk FBX dalam talian. Putar dan zum model 3D, periksa bahan dan tekstur, serta mainkan klip animasi. Fail kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "FBX-viewer",
+        description:
+          "Open Autodesk FBX-bestanden online. Draai en zoom om het 3D-model te bekijken, inspecteer materialen en texturen en speel animatieclips af. Bestanden blijven in je browser.",
+      },
+      no: {
+        name: "FBX-viser",
+        description:
+          "Åpne Autodesk FBX-filer på nett. Roter og zoom inn på 3D-modellen, se på materialer og teksturer, og spill av animasjonsklipp. Filene blir i nettleseren.",
+      },
+      pl: {
+        name: "Przeglądarka plików FBX",
+        description:
+          "Otwieraj pliki Autodesk FBX online. Obracaj i przybliżaj model 3D, sprawdzaj materiały i tekstury oraz odtwarzaj klipy animacji. Pliki pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Visualizador de FBX",
+        description:
+          "Abra arquivos Autodesk FBX online. Gire a visualização do modelo 3D, ajuste o zoom, inspecione materiais e texturas e reproduza clipes de animação. Os arquivos ficam no navegador.",
+      },
+      ru: {
+        name: "Просмотр FBX",
+        description:
+          "Открывайте файлы Autodesk FBX онлайн. Вращайте 3D-модель, меняйте масштаб, проверяйте материалы и текстуры и воспроизводите анимационные клипы. Файлы остаются в браузере.",
+      },
+      sv: {
+        name: "FBX-visare",
+        description:
+          "Öppna Autodesk FBX-filer online. Rotera och zooma in på 3D-modellen, granska material och texturer och spela upp animationsklipp. Filerna stannar i webbläsaren.",
+      },
+      th: {
+        name: "โปรแกรมดู FBX",
+        description:
+          "เปิดไฟล์ Autodesk FBX ออนไลน์ หมุนและย่อขยายโมเดล 3 มิติ ตรวจสอบวัสดุและพื้นผิว พร้อมเล่นคลิปแอนิเมชัน ไฟล์จะได้รับการประมวลผลในเบราว์เซอร์",
+      },
+      tr: {
+        name: "FBX Görüntüleyici",
+        description:
+          "Autodesk FBX dosyalarını çevrimiçi açın. 3B modeli döndürüp yakınlaştırın, malzemeleri ve dokuları inceleyin, animasyon kliplerini oynatın. Dosyalarınız tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Trình xem FBX",
+        description:
+          "Mở tệp Autodesk FBX trực tuyến. Xoay và thu phóng mô hình 3D, kiểm tra vật liệu và ảnh họa tiết, rồi phát các đoạn hoạt ảnh. Tệp được xử lý trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "FBX 查看器",
+        description:
+          "在线打开 Autodesk FBX 文件，旋转和缩放三维模型，检查材质与纹理，并播放动画剪辑。文件留在您的浏览器中处理。",
+      },
+      "zh-TW": {
+        name: "FBX 檢視器",
+        description:
+          "在線上開啟 Autodesk FBX 檔案。旋轉及縮放 3D 模型、檢查材質和貼圖，並播放動畫片段。檔案只在瀏覽器內處理。",
+      },
+    },
+    relatedGroups: ["3d-model-viewing"],
+    relatedTools: ["gltf-viewer", "obj-viewer"],
   },
   "file-checksum-verifier": {
     slug: "file-checksum-verifier",
