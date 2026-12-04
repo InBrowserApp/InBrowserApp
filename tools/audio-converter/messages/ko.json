@@ -1,0 +1,22 @@
+{
+  "chooseFiles": "오디오 파일 선택",
+  "dropFiles": "또는 여기에 파일 놓기",
+  "privacy": "오디오 파일은 기기에 그대로 보관됩니다.",
+  "files": "오디오 파일",
+  "addFiles": "파일 추가",
+  "clearFiles": "파일 비우기",
+  "removeFile": "{name} 제거",
+  "outputFormat": "출력 형식",
+  "bitrate": "비트레이트",
+  "convert": "변환",
+  "cancel": "취소",
+  "preparing": "오디오 변환기를 불러오는 중…",
+  "converting": "변환 중…",
+  "converted": "변환이 완료되었습니다.",
+  "fileFailed": "이 파일을 변환할 수 없습니다.",
+  "conversionFailed": "변환기를 실행할 수 없습니다. 다시 시도하세요.",
+  "download": "다운로드",
+  "downloadZip": "ZIP 다운로드",
+  "packaging": "ZIP을 만드는 중…",
+  "zipFailed": "ZIP을 만들 수 없습니다. 파일을 개별적으로 다운로드할 수 있습니다."
+}

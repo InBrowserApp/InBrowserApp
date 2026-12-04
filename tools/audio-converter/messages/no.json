@@ -1,0 +1,22 @@
+{
+  "chooseFiles": "Velg lydfiler",
+  "dropFiles": "Eller slipp dem her",
+  "privacy": "Lydfilene blir på enheten din.",
+  "files": "Lydfiler",
+  "addFiles": "Legg til filer",
+  "clearFiles": "Tøm fillisten",
+  "removeFile": "Fjern {name}",
+  "outputFormat": "Utdataformat",
+  "bitrate": "Bithastighet",
+  "convert": "Konverter",
+  "cancel": "Avbryt",
+  "preparing": "Laster inn lydkonvertereren …",
+  "converting": "Konverterer …",
+  "converted": "Konverteringen er ferdig.",
+  "fileFailed": "Kunne ikke konvertere filen.",
+  "conversionFailed": "Kunne ikke starte lydkonvertereren. Prøv igjen.",
+  "download": "Last ned",
+  "downloadZip": "Last ned ZIP",
+  "packaging": "Oppretter ZIP-fil …",
+  "zipFailed": "Kunne ikke opprette ZIP-filen. Du kan fortsatt laste ned filene enkeltvis."
+}

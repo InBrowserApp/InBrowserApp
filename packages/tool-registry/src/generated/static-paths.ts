@@ -3958,6 +3958,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "audio-converter",
+    language: "ar",
+  },
+  {
+    slug: "audio-converter",
+    language: "de",
+  },
+  {
+    slug: "audio-converter",
+    language: "en",
+  },
+  {
+    slug: "audio-converter",
+    language: "es",
+  },
+  {
+    slug: "audio-converter",
+    language: "fr",
+  },
+  {
+    slug: "audio-converter",
+    language: "he",
+  },
+  {
+    slug: "audio-converter",
+    language: "hi",
+  },
+  {
+    slug: "audio-converter",
+    language: "id",
+  },
+  {
+    slug: "audio-converter",
+    language: "it",
+  },
+  {
+    slug: "audio-converter",
+    language: "ja",
+  },
+  {
+    slug: "audio-converter",
+    language: "ko",
+  },
+  {
+    slug: "audio-converter",
+    language: "ms",
+  },
+  {
+    slug: "audio-converter",
+    language: "nl",
+  },
+  {
+    slug: "audio-converter",
+    language: "no",
+  },
+  {
+    slug: "audio-converter",
+    language: "pl",
+  },
+  {
+    slug: "audio-converter",
+    language: "pt",
+  },
+  {
+    slug: "audio-converter",
+    language: "ru",
+  },
+  {
+    slug: "audio-converter",
+    language: "sv",
+  },
+  {
+    slug: "audio-converter",
+    language: "th",
+  },
+  {
+    slug: "audio-converter",
+    language: "tr",
+  },
+  {
+    slug: "audio-converter",
+    language: "vi",
+  },
+  {
+    slug: "audio-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "audio-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "audio-file-player",
     language: "ar",
   },

@@ -219,6 +219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Penukar Audio",
+    slug: "audio-converter",
+  },
+  {
+    category: "audio",
     name: "Pemain Fail Audio",
     slug: "audio-file-player",
   },

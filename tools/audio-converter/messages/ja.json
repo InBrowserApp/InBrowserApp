@@ -1,0 +1,22 @@
+{
+  "chooseFiles": "音声ファイルを選択",
+  "dropFiles": "またはここにドロップ",
+  "privacy": "音声ファイルはお使いのデバイス内に保存されたままです。",
+  "files": "音声ファイル",
+  "addFiles": "ファイルを追加",
+  "clearFiles": "ファイルを消去",
+  "removeFile": "{name}を削除",
+  "outputFormat": "出力形式",
+  "bitrate": "ビットレート",
+  "convert": "変換",
+  "cancel": "キャンセル",
+  "preparing": "音声変換ツールを読み込み中…",
+  "converting": "変換中…",
+  "converted": "変換が完了しました。",
+  "fileFailed": "このファイルを変換できませんでした。",
+  "conversionFailed": "変換ツールを実行できませんでした。もう一度お試しください。",
+  "download": "ダウンロード",
+  "downloadZip": "ZIPをダウンロード",
+  "packaging": "ZIPを作成中…",
+  "zipFailed": "ZIPを作成できませんでした。ファイルは個別にダウンロードできます。"
+}

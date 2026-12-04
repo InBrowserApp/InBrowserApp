@@ -1,0 +1,22 @@
+{
+  "chooseFiles": "選擇音訊檔案",
+  "dropFiles": "或將檔案拖放到這裡",
+  "privacy": "音訊檔案會留在你的裝置上。",
+  "files": "音訊檔案",
+  "addFiles": "加入檔案",
+  "clearFiles": "清空檔案",
+  "removeFile": "移除 {name}",
+  "outputFormat": "輸出格式",
+  "bitrate": "位元率",
+  "convert": "轉換",
+  "cancel": "取消",
+  "preparing": "正在載入音訊轉換器…",
+  "converting": "正在轉換…",
+  "converted": "轉換完成。",
+  "fileFailed": "無法轉換此檔案。",
+  "conversionFailed": "轉換器無法執行，請再試一次。",
+  "download": "下載",
+  "downloadZip": "下載 ZIP",
+  "packaging": "正在建立 ZIP…",
+  "zipFailed": "無法建立 ZIP。你仍可逐一下載檔案。"
+}

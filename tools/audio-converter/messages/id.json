@@ -1,0 +1,22 @@
+{
+  "chooseFiles": "Pilih file audio",
+  "dropFiles": "Atau seret dan lepas file di sini",
+  "privacy": "File audio tetap di perangkat Anda.",
+  "files": "File audio",
+  "addFiles": "Tambahkan file",
+  "clearFiles": "Kosongkan daftar",
+  "removeFile": "Hapus {name} dari daftar",
+  "outputFormat": "Format keluaran",
+  "bitrate": "Bitrate",
+  "convert": "Konversi",
+  "cancel": "Batal",
+  "preparing": "Memuat konverter audio…",
+  "converting": "Mengonversi…",
+  "converted": "Konversi selesai.",
+  "fileFailed": "File ini tidak dapat dikonversi.",
+  "conversionFailed": "Konverter gagal dijalankan. Coba lagi.",
+  "download": "Unduh",
+  "downloadZip": "Unduh ZIP",
+  "packaging": "Membuat ZIP…",
+  "zipFailed": "ZIP tidak dapat dibuat. Anda masih bisa mengunduh file satu per satu."
+}

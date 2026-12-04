@@ -1,0 +1,22 @@
+{
+  "chooseFiles": "Pilih fail audio",
+  "dropFiles": "Atau seret fail ke sini",
+  "privacy": "Fail audio kekal pada peranti anda.",
+  "files": "Fail audio",
+  "addFiles": "Tambah fail",
+  "clearFiles": "Kosongkan senarai",
+  "removeFile": "Alih keluar {name}",
+  "outputFormat": "Format output",
+  "bitrate": "Kadar bit",
+  "convert": "Tukar",
+  "cancel": "Batal",
+  "preparing": "Memuatkan penukar audio…",
+  "converting": "Sedang menukar fail…",
+  "converted": "Penukaran selesai.",
+  "fileFailed": "Fail ini tidak dapat ditukar.",
+  "conversionFailed": "Penukar tidak dapat dijalankan. Cuba lagi.",
+  "download": "Muat turun",
+  "downloadZip": "Muat turun ZIP",
+  "packaging": "Mencipta fail ZIP…",
+  "zipFailed": "Fail ZIP tidak dapat dicipta. Anda masih boleh memuat turun fail satu demi satu."
+}

@@ -1,0 +1,22 @@
+{
+  "chooseFiles": "בחרו קובצי שמע",
+  "dropFiles": "או גררו אותם לכאן",
+  "privacy": "קובצי השמע נשארים במכשיר שלכם.",
+  "files": "קובצי שמע",
+  "addFiles": "הוסיפו קבצים",
+  "clearFiles": "נקו את רשימת הקבצים",
+  "removeFile": "הסירו את {name}",
+  "outputFormat": "פורמט יעד",
+  "bitrate": "קצב סיביות",
+  "convert": "המרה",
+  "cancel": "ביטול",
+  "preparing": "ממיר השמע נטען…",
+  "converting": "ההמרה מתבצעת…",
+  "converted": "ההמרה הסתיימה.",
+  "fileFailed": "לא ניתן להמיר את הקובץ הזה.",
+  "conversionFailed": "לא ניתן להפעיל את הממיר. נסו שוב.",
+  "download": "הורדה",
+  "downloadZip": "הורדת ZIP",
+  "packaging": "קובץ ה־ZIP בהכנה…",
+  "zipFailed": "לא ניתן ליצור את קובץ ה־ZIP. עדיין אפשר להוריד את הקבצים בנפרד."
+}

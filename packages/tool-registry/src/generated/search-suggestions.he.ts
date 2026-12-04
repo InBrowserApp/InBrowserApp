@@ -219,6 +219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "ממיר קובצי שמע",
+    slug: "audio-converter",
+  },
+  {
+    category: "audio",
     name: "נגן קובצי שמע",
     slug: "audio-file-player",
   },

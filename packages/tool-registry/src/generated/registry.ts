@@ -5679,6 +5679,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "audio-converter",
+    category: "audio",
+    icon: "arrow-left-right",
+    tags: [
+      "audio converter",
+      "batch audio converter",
+      "m4a to mp3",
+      "wav to mp3",
+      "wma to wav",
+      "ape to wav",
+      "flac",
+      "opus",
+      "audio bitrate",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل صيغ الصوت",
+        description:
+          "حوّل ملفات MP3 وM4A وWAV وFLAC وWMA وAPE وغيرها في متصفحك. اختر صيغة الإخراج ومعدل البت، ثم نزّل الملفات الصوتية منفردة أو مجمّعة في ملف ZIP.",
+      },
+      de: {
+        name: "Audiokonverter",
+        description:
+          "Konvertiere MP3, M4A, WAV, FLAC, WMA, APE und weitere Audioformate im Browser. Wähle Format und Bitrate und lade die Dateien einzeln oder als ZIP herunter.",
+      },
+      en: {
+        name: "Audio Converter",
+        description:
+          "Convert MP3, M4A, WAV, FLAC, WMA, APE, and more in your browser. Choose a format and bitrate, then download audio files individually or as a ZIP.",
+      },
+      es: {
+        name: "Conversor de audio",
+        description:
+          "Convierte MP3, M4A, WAV, FLAC, WMA, APE y más en tu navegador. Elige el formato y la tasa de bits y descarga los archivos por separado o en un ZIP.",
+      },
+      fr: {
+        name: "Convertisseur audio",
+        description:
+          "Convertissez vos fichiers MP3, M4A, WAV, FLAC, WMA, APE et d’autres formats dans votre navigateur. Choisissez le format et le débit, puis téléchargez vos fichiers séparément ou en ZIP.",
+      },
+      he: {
+        name: "ממיר קובצי שמע",
+        description:
+          "המירו קובצי MP3, M4A, WAV, FLAC, WMA, APE ועוד בדפדפן. בחרו פורמט וקצב סיביות, ואז הורידו את קובצי השמע בנפרד או יחד בקובץ ZIP.",
+      },
+      hi: {
+        name: "ऑडियो कन्वर्टर",
+        description:
+          "MP3, M4A, WAV, FLAC, WMA, APE और अन्य ऑडियो फ़ाइलें अपने ब्राउज़र में कन्वर्ट करें। फ़ॉर्मैट और बिटरेट चुनें, फिर फ़ाइलें अलग-अलग या ZIP में डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter Audio",
+        description:
+          "Konversi MP3, M4A, WAV, FLAC, WMA, APE, dan format audio lainnya di browser. Pilih format dan bitrate, lalu unduh file satu per satu atau sebagai ZIP.",
+      },
+      it: {
+        name: "Convertitore audio",
+        description:
+          "Converti file MP3, M4A, WAV, FLAC, WMA, APE e altri formati nel browser. Scegli il formato e il bitrate, poi scarica i file singolarmente o in uno ZIP.",
+      },
+      ja: {
+        name: "音声変換",
+        description:
+          "MP3、M4A、WAV、FLAC、WMA、APE などをブラウザーで変換します。形式とビットレートを選び、ファイルを個別または ZIP でまとめてダウンロードできます。",
+      },
+      ko: {
+        name: "오디오 변환기",
+        description:
+          "MP3, M4A, WAV, FLAC, WMA, APE 등을 브라우저에서 변환하세요. 형식과 비트레이트를 선택하고 오디오 파일을 개별적으로 또는 ZIP으로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Audio",
+        description:
+          "Tukar fail MP3, M4A, WAV, FLAC, WMA, APE dan format audio lain dalam pelayar. Pilih format dan kadar bit, kemudian muat turun fail satu demi satu atau sebagai ZIP.",
+      },
+      nl: {
+        name: "Audioconverter",
+        description:
+          "Converteer MP3, M4A, WAV, FLAC, WMA, APE en meer in je browser. Kies een formaat en bitrate en download de audiobestanden afzonderlijk of als ZIP.",
+      },
+      no: {
+        name: "Lydkonverterer",
+        description:
+          "Konverter MP3, M4A, WAV, FLAC, WMA, APE og flere formater i nettleseren. Velg format og bithastighet, og last ned filene hver for seg eller som ZIP.",
+      },
+      pl: {
+        name: "Konwerter audio",
+        description:
+          "Konwertuj MP3, M4A, WAV, FLAC, WMA, APE i inne pliki w przeglądarce. Wybierz format i przepływność, a potem pobierz pliki osobno lub w archiwum ZIP.",
+      },
+      pt: {
+        name: "Conversor de áudio",
+        description:
+          "Converta arquivos MP3, M4A, WAV, FLAC, WMA, APE e outros formatos no navegador. Escolha o formato e a taxa de bits e baixe os áudios separadamente ou em um ZIP.",
+      },
+      ru: {
+        name: "Конвертер аудиофайлов",
+        description:
+          "Конвертируйте MP3, M4A, WAV, FLAC, WMA, APE и другие форматы в браузере. Выберите формат и битрейт, затем скачайте аудиофайлы по отдельности или в ZIP-архиве.",
+      },
+      sv: {
+        name: "Ljudkonverterare",
+        description:
+          "Konvertera MP3, M4A, WAV, FLAC, WMA, APE och fler format i webbläsaren. Välj format och bithastighet och ladda ner filerna var för sig eller som en ZIP-fil.",
+      },
+      th: {
+        name: "ตัวแปลงไฟล์เสียง",
+        description:
+          "แปลงไฟล์ MP3, M4A, WAV, FLAC, WMA, APE และไฟล์เสียงรูปแบบอื่น ๆ ในเบราว์เซอร์ เลือกรูปแบบและบิตเรต แล้วดาวน์โหลดทีละไฟล์หรือรวมเป็น ZIP",
+      },
+      tr: {
+        name: "Ses Dönüştürücü",
+        description:
+          "MP3, M4A, WAV, FLAC, WMA, APE ve diğer ses dosyalarını tarayıcınızda dönüştürün. Biçimi ve bit hızını seçip dosyaları tek tek veya ZIP olarak indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi âm thanh",
+        description:
+          "Chuyển đổi MP3, M4A, WAV, FLAC, WMA, APE và nhiều định dạng khác ngay trong trình duyệt. Chọn định dạng và tốc độ bit, rồi tải từng tệp âm thanh hoặc tải tất cả dưới dạng ZIP.",
+      },
+      "zh-CN": {
+        name: "音频转换器",
+        description:
+          "在浏览器中转换 MP3、M4A、WAV、FLAC、WMA、APE 等音频文件。选择格式和比特率，然后逐个下载或打包为 ZIP 下载。",
+      },
+      "zh-TW": {
+        name: "音訊轉換器",
+        description:
+          "在瀏覽器中轉換 MP3、M4A、WAV、FLAC、WMA、APE 等音訊檔案。選擇格式和位元率，再逐一下載或打包為 ZIP 下載。",
+      },
+    },
+    relatedGroups: ["audio-file-preparation"],
+    relatedTools: [
+      "lossless-audio-converter",
+      "audio-file-player",
+      "audio-trimmer-merger",
+    ],
+  },
+  {
     slug: "audio-file-player",
     category: "audio",
     icon: "audio-lines",
@@ -117059,6 +117198,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "subtitle-converter",
       "subtitle-drift-fixer",
       "subtitle-checker",
+    ],
+  },
+  "audio-converter": {
+    slug: "audio-converter",
+    category: "audio",
+    icon: "arrow-left-right",
+    tags: [
+      "audio converter",
+      "batch audio converter",
+      "m4a to mp3",
+      "wav to mp3",
+      "wma to wav",
+      "ape to wav",
+      "flac",
+      "opus",
+      "audio bitrate",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل صيغ الصوت",
+        description:
+          "حوّل ملفات MP3 وM4A وWAV وFLAC وWMA وAPE وغيرها في متصفحك. اختر صيغة الإخراج ومعدل البت، ثم نزّل الملفات الصوتية منفردة أو مجمّعة في ملف ZIP.",
+      },
+      de: {
+        name: "Audiokonverter",
+        description:
+          "Konvertiere MP3, M4A, WAV, FLAC, WMA, APE und weitere Audioformate im Browser. Wähle Format und Bitrate und lade die Dateien einzeln oder als ZIP herunter.",
+      },
+      en: {
+        name: "Audio Converter",
+        description:
+          "Convert MP3, M4A, WAV, FLAC, WMA, APE, and more in your browser. Choose a format and bitrate, then download audio files individually or as a ZIP.",
+      },
+      es: {
+        name: "Conversor de audio",
+        description:
+          "Convierte MP3, M4A, WAV, FLAC, WMA, APE y más en tu navegador. Elige el formato y la tasa de bits y descarga los archivos por separado o en un ZIP.",
+      },
+      fr: {
+        name: "Convertisseur audio",
+        description:
+          "Convertissez vos fichiers MP3, M4A, WAV, FLAC, WMA, APE et d’autres formats dans votre navigateur. Choisissez le format et le débit, puis téléchargez vos fichiers séparément ou en ZIP.",
+      },
+      he: {
+        name: "ממיר קובצי שמע",
+        description:
+          "המירו קובצי MP3, M4A, WAV, FLAC, WMA, APE ועוד בדפדפן. בחרו פורמט וקצב סיביות, ואז הורידו את קובצי השמע בנפרד או יחד בקובץ ZIP.",
+      },
+      hi: {
+        name: "ऑडियो कन्वर्टर",
+        description:
+          "MP3, M4A, WAV, FLAC, WMA, APE और अन्य ऑडियो फ़ाइलें अपने ब्राउज़र में कन्वर्ट करें। फ़ॉर्मैट और बिटरेट चुनें, फिर फ़ाइलें अलग-अलग या ZIP में डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter Audio",
+        description:
+          "Konversi MP3, M4A, WAV, FLAC, WMA, APE, dan format audio lainnya di browser. Pilih format dan bitrate, lalu unduh file satu per satu atau sebagai ZIP.",
+      },
+      it: {
+        name: "Convertitore audio",
+        description:
+          "Converti file MP3, M4A, WAV, FLAC, WMA, APE e altri formati nel browser. Scegli il formato e il bitrate, poi scarica i file singolarmente o in uno ZIP.",
+      },
+      ja: {
+        name: "音声変換",
+        description:
+          "MP3、M4A、WAV、FLAC、WMA、APE などをブラウザーで変換します。形式とビットレートを選び、ファイルを個別または ZIP でまとめてダウンロードできます。",
+      },
+      ko: {
+        name: "오디오 변환기",
+        description:
+          "MP3, M4A, WAV, FLAC, WMA, APE 등을 브라우저에서 변환하세요. 형식과 비트레이트를 선택하고 오디오 파일을 개별적으로 또는 ZIP으로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Audio",
+        description:
+          "Tukar fail MP3, M4A, WAV, FLAC, WMA, APE dan format audio lain dalam pelayar. Pilih format dan kadar bit, kemudian muat turun fail satu demi satu atau sebagai ZIP.",
+      },
+      nl: {
+        name: "Audioconverter",
+        description:
+          "Converteer MP3, M4A, WAV, FLAC, WMA, APE en meer in je browser. Kies een formaat en bitrate en download de audiobestanden afzonderlijk of als ZIP.",
+      },
+      no: {
+        name: "Lydkonverterer",
+        description:
+          "Konverter MP3, M4A, WAV, FLAC, WMA, APE og flere formater i nettleseren. Velg format og bithastighet, og last ned filene hver for seg eller som ZIP.",
+      },
+      pl: {
+        name: "Konwerter audio",
+        description:
+          "Konwertuj MP3, M4A, WAV, FLAC, WMA, APE i inne pliki w przeglądarce. Wybierz format i przepływność, a potem pobierz pliki osobno lub w archiwum ZIP.",
+      },
+      pt: {
+        name: "Conversor de áudio",
+        description:
+          "Converta arquivos MP3, M4A, WAV, FLAC, WMA, APE e outros formatos no navegador. Escolha o formato e a taxa de bits e baixe os áudios separadamente ou em um ZIP.",
+      },
+      ru: {
+        name: "Конвертер аудиофайлов",
+        description:
+          "Конвертируйте MP3, M4A, WAV, FLAC, WMA, APE и другие форматы в браузере. Выберите формат и битрейт, затем скачайте аудиофайлы по отдельности или в ZIP-архиве.",
+      },
+      sv: {
+        name: "Ljudkonverterare",
+        description:
+          "Konvertera MP3, M4A, WAV, FLAC, WMA, APE och fler format i webbläsaren. Välj format och bithastighet och ladda ner filerna var för sig eller som en ZIP-fil.",
+      },
+      th: {
+        name: "ตัวแปลงไฟล์เสียง",
+        description:
+          "แปลงไฟล์ MP3, M4A, WAV, FLAC, WMA, APE และไฟล์เสียงรูปแบบอื่น ๆ ในเบราว์เซอร์ เลือกรูปแบบและบิตเรต แล้วดาวน์โหลดทีละไฟล์หรือรวมเป็น ZIP",
+      },
+      tr: {
+        name: "Ses Dönüştürücü",
+        description:
+          "MP3, M4A, WAV, FLAC, WMA, APE ve diğer ses dosyalarını tarayıcınızda dönüştürün. Biçimi ve bit hızını seçip dosyaları tek tek veya ZIP olarak indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi âm thanh",
+        description:
+          "Chuyển đổi MP3, M4A, WAV, FLAC, WMA, APE và nhiều định dạng khác ngay trong trình duyệt. Chọn định dạng và tốc độ bit, rồi tải từng tệp âm thanh hoặc tải tất cả dưới dạng ZIP.",
+      },
+      "zh-CN": {
+        name: "音频转换器",
+        description:
+          "在浏览器中转换 MP3、M4A、WAV、FLAC、WMA、APE 等音频文件。选择格式和比特率，然后逐个下载或打包为 ZIP 下载。",
+      },
+      "zh-TW": {
+        name: "音訊轉換器",
+        description:
+          "在瀏覽器中轉換 MP3、M4A、WAV、FLAC、WMA、APE 等音訊檔案。選擇格式和位元率，再逐一下載或打包為 ZIP 下載。",
+      },
+    },
+    relatedGroups: ["audio-file-preparation"],
+    relatedTools: [
+      "lossless-audio-converter",
+      "audio-file-player",
+      "audio-trimmer-merger",
     ],
   },
   "audio-file-player": {
