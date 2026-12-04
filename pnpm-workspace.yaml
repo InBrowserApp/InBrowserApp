@@ -494,6 +494,8 @@ allowBuilds:
   core-js-pure: false
   es5-ext: false
   esbuild: true
+  # Subtitle Preview uses bundled and user-supplied fonts.
+  lfa-ponyfill: false
   msw: true
   protobufjs: false
   sharp: true
