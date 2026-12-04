@@ -1598,6 +1598,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdf5-viewer",
   },
   {
+    category: "image",
+    name: "โปรแกรมดู OpenEXR และ HDR",
+    slug: "hdr-image-viewer",
+  },
+  {
     category: "developer",
     name: "เครื่องมือแก้ไขไฟล์เลขฐานสิบหก",
     slug: "hex-editor",

@@ -1,0 +1,4 @@
+{
+  "name": "OpenEXR・HDR ビューアー",
+  "description": "OpenEXR（.exr）と Radiance HDR（.hdr）画像をオンラインで開き、露光量を段階的に調整してハイライト、シャドウ、環境マップを確認できます。ファイルはブラウザ内で処理されます。"
+}

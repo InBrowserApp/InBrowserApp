@@ -1,0 +1,17 @@
+{
+  "open": "Buka file EXR atau HDR",
+  "replace": "Ganti file",
+  "clear": "Tutup file",
+  "reader": "Penampil OpenEXR dan HDR",
+  "privacy": "File tetap berada di browser Anda.",
+  "focus": "Masuk layar penuh",
+  "exitFocus": "Keluar dari layar penuh",
+  "releaseFile": "Lepaskan untuk membuka file",
+  "dropHint": "Letakkan gambar .exr atau .hdr di sini",
+  "example": "Coba contoh",
+  "loading": "Membuka gambar HDR…",
+  "invalid": "Gambar ini tidak dapat dibaca. Pilih file OpenEXR atau Radiance HDR yang didukung.",
+  "preview": "Pratinjau gambar HDR",
+  "exposure": "Pencahayaan",
+  "reset": "Atur ulang pencahayaan"
+}

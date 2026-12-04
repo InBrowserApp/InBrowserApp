@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem OpenEXR và HDR",
+  "description": "Mở ảnh OpenEXR (.exr) và Radiance HDR (.hdr) trực tuyến. Điều chỉnh độ phơi sáng theo stop để kiểm tra vùng sáng, vùng tối và bản đồ môi trường. Tệp được xử lý trong trình duyệt."
+}

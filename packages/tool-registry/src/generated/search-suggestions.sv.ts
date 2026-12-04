@@ -1598,6 +1598,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hdf5-viewer",
   },
   {
+    category: "image",
+    name: "OpenEXR- och HDR-visare",
+    slug: "hdr-image-viewer",
+  },
+  {
     category: "developer",
     name: "Hexredigerare",
     slug: "hex-editor",

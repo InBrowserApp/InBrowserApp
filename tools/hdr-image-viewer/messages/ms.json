@@ -1,0 +1,17 @@
+{
+  "open": "Buka fail EXR atau HDR",
+  "replace": "Tukar fail",
+  "clear": "Tutup fail",
+  "reader": "Pemapar OpenEXR dan HDR",
+  "privacy": "Fail anda kekal dalam pelayar.",
+  "focus": "Masuk ke mod skrin penuh",
+  "exitFocus": "Keluar daripada mod skrin penuh",
+  "releaseFile": "Lepaskan fail untuk membukanya",
+  "dropHint": "Lepaskan imej .exr atau .hdr di sini",
+  "example": "Cuba contoh",
+  "loading": "Membuka imej HDR…",
+  "invalid": "Imej ini tidak dapat dibaca. Pilih fail OpenEXR atau Radiance HDR yang disokong.",
+  "preview": "Pratonton imej HDR",
+  "exposure": "Pendedahan",
+  "reset": "Tetapkan semula pendedahan"
+}

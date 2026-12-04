@@ -1,0 +1,17 @@
+{
+  "open": "EXR・HDR ファイルを開く",
+  "replace": "ファイルを変更",
+  "clear": "ファイルを閉じる",
+  "reader": "OpenEXR・HDR ビューアー",
+  "privacy": "ファイルはブラウザ内で処理されます。",
+  "focus": "全画面表示",
+  "exitFocus": "全画面表示を終了",
+  "releaseFile": "ドロップしてファイルを開く",
+  "dropHint": ".exr または .hdr 画像をここにドロップ",
+  "example": "サンプルを試す",
+  "loading": "HDR 画像を開いています…",
+  "invalid": "画像を読み込めませんでした。対応する OpenEXR または Radiance HDR ファイルを選択してください。",
+  "preview": "HDR 画像プレビュー",
+  "exposure": "露光量",
+  "reset": "露光量をリセット"
+}

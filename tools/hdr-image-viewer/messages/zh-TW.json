@@ -1,0 +1,17 @@
+{
+  "open": "開啟 EXR 或 HDR 檔案",
+  "replace": "更換檔案",
+  "clear": "關閉檔案",
+  "reader": "OpenEXR 與 HDR 檢視器",
+  "privacy": "檔案只會保留在瀏覽器中。",
+  "focus": "進入全螢幕",
+  "exitFocus": "結束全螢幕",
+  "releaseFile": "放開即可開啟檔案",
+  "dropHint": "將 .exr 或 .hdr 影像拖放到這裡",
+  "example": "試用範例",
+  "loading": "正在開啟 HDR 影像…",
+  "invalid": "無法讀取此影像。請選擇受支援的 OpenEXR 或 Radiance HDR 檔案。",
+  "preview": "HDR 影像預覽",
+  "exposure": "曝光度",
+  "reset": "重設曝光度"
+}
