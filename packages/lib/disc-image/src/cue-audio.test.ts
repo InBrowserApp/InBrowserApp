@@ -59,18 +59,18 @@ test("resolves indexes relative to each BIN and requires only audio companions",
 FILE data.bin BINARY
   TRACK 01 MODE1/2048
     INDEX 01 00:00:00
-FILE a.bin BINARY
+file\tA  File.bin\tBINARY
   TRACK 02 AUDIO
     INDEX 01 00:00:00
 FILE b.bin BINARY
   TRACK 03 AUDIO
     INDEX 01 00:00:01
 `)
-  await expect(openCueAudio([bin("a.bin", 1)], sheet)).rejects.toEqual(
+  await expect(openCueAudio([bin("a  file.bin", 1)], sheet)).rejects.toEqual(
     new MissingCueFiles(["b.bin"])
   )
   const disc = await openCueAudio(
-    [bin("a.bin", 1), bin("b.bin", 2, 3, 4)],
+    [bin("a  file.bin", 1), bin("b.bin", 2, 3, 4)],
     sheet
   )
   expect(disc).toMatchObject({

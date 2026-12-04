@@ -35,43 +35,35 @@ export async function readCue(blob: Blob) {
   const metadata: CueMetadata = {}
 
   for (const line of text.split(/\r\n?|\n/)) {
-    const leadOut = line
-      .trim()
-      .match(/^REM\s+LEAD-OUT\s+(\d+):(\d{2}):(\d{2})(?:\s+\(\*\))?$/i)
-    if (leadOut && track) {
-      track.end = cueFrames(leadOut.slice(1))
-      continue
-    }
-    const parts = line
-      .trim()
-      .match(/^(FILE|TRACK|INDEX|TITLE|PERFORMER)\s+(.+)$/i)
-    if (!parts) continue
-    const command = parts[1]!.toUpperCase()
-    const argumentsText = parts[2]!
+    const text = line.trim()
+    const separator = text.search(/\s/)
+    if (separator === -1) continue
+    const command = text.slice(0, separator).toUpperCase()
+    const argumentsText = text.slice(separator).trimStart()
     switch (command) {
+      case "REM": {
+        const match = argumentsText.match(
+          /^LEAD-OUT\s+(\d+):(\d{2}):(\d{2})(?:\s+\(\*\))?$/i
+        )
+        if (match && track) track.end = cueFrames(match.slice(1))
+        break
+      }
       case "FILE": {
-        const match = argumentsText.match(/^(?:"([^"]+)"|(.+?))\s+(\w+)\s*$/)
-        const path = (match?.[1] ?? match?.[2])?.replace(/\\/g, "/")
-        const name = path?.split("/").at(-1)
-        if (!path || !name || !match?.[3]) throw new DiscError("invalidImage")
-        group = { name, path, type: match[3].toUpperCase(), tracks: [] }
+        group = readCueFile(argumentsText)
         groups.push(group)
         track = undefined
         break
       }
       case "TRACK": {
-        const match = argumentsText.match(/^(\d{1,2})\s+(\S+)\s*$/)
-        if (!group || !match?.[1]) throw new DiscError("invalidImage")
+        const match = argumentsText.match(/^(\d{1,2})\s+(\S+)$/)
+        if (!group || !match) throw new DiscError("invalidImage")
         track = { number: Number(match[1]), mode: match[2]!.toUpperCase() }
         group.tracks.push(track)
         break
       }
       case "TITLE":
       case "PERFORMER": {
-        const value = argumentsText
-          .trim()
-          .replace(/^"(.*)"$/, "$1")
-          .trim()
+        const value = unquote(argumentsText).trim()
         if (value) {
           const target = track ?? metadata
           target[command === "TITLE" ? "title" : "performer"] = value
@@ -79,9 +71,7 @@ export async function readCue(blob: Blob) {
         break
       }
       case "INDEX": {
-        const match = argumentsText.match(
-          /^(\d{2})\s+(\d+):(\d{2}):(\d{2})\s*$/
-        )
+        const match = argumentsText.match(/^(\d{2})\s+(\d+):(\d{2}):(\d{2})$/)
         if (!track || !match) throw new DiscError("invalidImage")
         const time = cueFrames(match.slice(2))
         if (match[1] === "00") track.pregap = time
@@ -92,6 +82,23 @@ export async function readCue(blob: Blob) {
   }
   if (!groups.length) throw new DiscError("invalidImage")
   return { ...metadata, groups }
+}
+
+function readCueFile(text: string): CueFile {
+  // The final word is the file type. Keep spaces inside the filename intact.
+  let typeStart = text.length
+  while (typeStart > 0 && !/\s/.test(text[typeStart - 1]!)) typeStart--
+  const type = text.slice(typeStart).toUpperCase()
+  const path = unquote(text.slice(0, typeStart).trimEnd()).replaceAll("\\", "/")
+  const name = path.split("/").at(-1)
+  if (!name || !/^\w+$/.test(type)) throw new DiscError("invalidImage")
+  return { name, path, type, tracks: [] }
+}
+
+function unquote(text: string) {
+  return text.length > 1 && text.startsWith('"') && text.endsWith('"')
+    ? text.slice(1, -1)
+    : text
 }
 
 function cueFrames(parts: string[]) {
