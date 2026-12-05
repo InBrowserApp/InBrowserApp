@@ -982,7 +982,7 @@ catalogs:
       version: 9.16.0
     dompurify:
       specifier: ^3.4.18
-      version: 3.4.18
+      version: 3.5.0
     dxf-viewer:
       specifier: 1.0.51
       version: 1.0.51
@@ -1955,7 +1955,7 @@ importers:
     dependencies:
       dompurify:
         specifier: 'catalog:'
-        version: 3.4.18
+        version: 3.5.0
       html2canvas:
         specifier: 'catalog:'
         version: 1.4.1
@@ -1977,7 +1977,7 @@ importers:
         version: 1.2.2
       dompurify:
         specifier: 'catalog:'
-        version: 3.4.18
+        version: 3.5.0
       fflate:
         specifier: 'catalog:'
         version: 0.8.3
@@ -2029,7 +2029,7 @@ importers:
         version: 1.2.2
       dompurify:
         specifier: 'catalog:'
-        version: 3.4.18
+        version: 3.5.0
     devDependencies:
       jsdom:
         specifier: 'catalog:'
@@ -2102,7 +2102,7 @@ importers:
     dependencies:
       dompurify:
         specifier: 'catalog:'
-        version: 3.4.18
+        version: 3.5.0
       entities:
         specifier: 'catalog:'
         version: 9.0.0
@@ -2759,7 +2759,7 @@ importers:
         version: 3.2.1
       dompurify:
         specifier: 'catalog:'
-        version: 3.4.18
+        version: 3.5.0
       mhtml-to-html:
         specifier: 'catalog:'
         version: 2.2.1
@@ -5426,7 +5426,7 @@ importers:
         version: 2.1.1
       dompurify:
         specifier: 'catalog:'
-        version: 3.4.18
+        version: 3.5.0
       dxf-viewer:
         specifier: 'catalog:'
         version: 1.0.51(patch_hash=b365740b27318f0d316d99dd0ec321625c7ac8b8bfeb7a3d023a36bc701a1a42)
@@ -7550,7 +7550,7 @@ importers:
         version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
       dompurify:
         specifier: 'catalog:'
-        version: 3.4.18
+        version: 3.5.0
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -14163,7 +14163,7 @@ importers:
         version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
       dompurify:
         specifier: 'catalog:'
-        version: 3.4.18
+        version: 3.5.0
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -17566,7 +17566,7 @@ importers:
         version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
       dompurify:
         specifier: 'catalog:'
-        version: 3.4.18
+        version: 3.5.0
       faster-latex:
         specifier: 'catalog:'
         version: 0.1.0
@@ -18361,7 +18361,7 @@ importers:
         version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
       dompurify:
         specifier: 'catalog:'
-        version: 3.4.18
+        version: 3.5.0
       highlight.js:
         specifier: 'catalog:'
         version: 11.12.0
@@ -18835,7 +18835,7 @@ importers:
         version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
       dompurify:
         specifier: 'catalog:'
-        version: 3.4.18
+        version: 3.5.0
       mermaid:
         specifier: 'catalog:'
         version: 12.3.0
@@ -20631,7 +20631,7 @@ importers:
         version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
       dompurify:
         specifier: 'catalog:'
-        version: 3.4.18
+        version: 3.5.0
       fflate:
         specifier: 'catalog:'
         version: 0.8.3
@@ -23686,7 +23686,7 @@ importers:
         version: 7.4.12(@types/node@26.6.6)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
       dompurify:
         specifier: 'catalog:'
-        version: 3.4.18
+        version: 3.5.0
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -35680,8 +35680,8 @@ packages:
     resolution: {integrity: sha512-bs2yO68JDFOm6rKv8f0EnrM2cENduhRkpqOtt/s5l5JBA/eqGBZCzLPmdYoHtJ6utgLGgcBajFsEQbl12pT0lQ==}
     engines: {node: '>=20'}
 
-  dompurify@3.4.18:
-    resolution: {integrity: sha512-ofe3wI/uNm68HInABYFJYqQxRw1EaKAjNdrFVKqjUY+UZurvNd2L/HuQe097s/4RivWiZyP6tT7aoT8atjfhwg==}
+  dompurify@3.5.0:
+    resolution: {integrity: sha512-LYC0ZkE8P1V42JsRYTwMdme/2ET8SpOc5AA2eOFjP/IadvRd2fwiT4TVz5vkfy0XUx12aS2UaRkTnfVPNOv9vw==}
 
   domutils@3.2.2:
     resolution: {integrity: sha512-6kZKyUajlDuqlHKVX1w7gyslj9MPIXzIFiz/rGu35uC1wMi+kMhQwGhl4lt9unC9Vb9INnY9Z3/ZA3+FhASLaw==}
@@ -41309,11 +41309,11 @@ snapshots:
 
   '@file-viewer/core@3.3.4':
     dependencies:
-      dompurify: 3.4.18
+      dompurify: 3.5.0
 
   '@file-viewer/doc@3.3.4(patch_hash=11f9feb663d021e371fd235095277e21e321dac4509c3b5a3b929d3feaf7b649)':
     dependencies:
-      dompurify: 3.4.18
+      dompurify: 3.5.0
 
   '@file-viewer/renderer-chm@3.3.4(patch_hash=f3b152073e61239eac3ff1d13086cf8514bc9324f0a1a402af2e9c6cab39212c)':
     dependencies:
@@ -46363,7 +46363,7 @@ snapshots:
 
   domify@3.0.0: {}
 
-  dompurify@3.4.18:
+  dompurify@3.5.0:
     optionalDependencies:
       '@types/trusted-types': 2.0.7
 
@@ -47746,7 +47746,7 @@ snapshots:
     optionalDependencies:
       canvg: 3.0.11
       core-js: 3.51.0
-      dompurify: 3.4.18
+      dompurify: 3.5.0
       html2canvas: 1.4.1
 
   jsqr@1.4.0: {}
@@ -48222,7 +48222,7 @@ snapshots:
       d3-sankey: 0.12.3
       dagre-d3-es: 7.0.14
       dayjs: 1.11.23
-      dompurify: 3.4.18
+      dompurify: 3.5.0
       elkjs: 0.12.1
       es-toolkit: 1.53.2
       katex: 0.18.10
