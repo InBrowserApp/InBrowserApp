@@ -271,7 +271,7 @@ catalog:
   "@astrojs/check": ^0.9.12
   "@astrojs/mdx": ^8.1.6
   "@astrojs/react": ^7.1.9
-  "@astrojs/sitemap": ^3.7.5
+  "@astrojs/sitemap": ^3.7.7
   "@commitlint/cli": ^21.2.4
   "@commitlint/config-conventional": ^21.2.4
   "@faker-js/faker": ^10.6.0
@@ -312,7 +312,7 @@ catalog:
   age-encryption: 0.3.1
   ajv: ^8.20.0
   ajv-formats: ^3.0.1
-  astro: ^7.4.12
+  astro: ^7.4.14
   bcrypt-pbkdf: ^1.0.2
   bcrypt-ts: ^9.0.3
   bpmn-js: 18.33.1
