@@ -401,7 +401,7 @@ catalog:
   mhtml-to-html: 2.2.1
   midi-file: 1.2.4
   mime-db: ^1.54.0
-  minimatch: ^11.0.8
+  minimatch: ^11.0.10
   murmurhash3js-revisited: ^3.0.0
   openapi-typescript: ^7.13.0
   opencc-js: 1.4.2
