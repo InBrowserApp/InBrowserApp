@@ -261,8 +261,8 @@ catalogs:
       specifier: 3.8.1
       version: 3.8.1
     '@hugomrdias/commp-wasm':
-      specifier: 0.1.4
-      version: 0.1.4
+      specifier: 0.1.5
+      version: 0.1.5
     '@imagemagick/magick-wasm':
       specifier: 0.0.46
       version: 0.0.46
@@ -12638,7 +12638,7 @@ importers:
     dependencies:
       '@hugomrdias/commp-wasm':
         specifier: 'catalog:'
-        version: 0.1.4
+        version: 0.1.5
       '@workspace/tool-sdk':
         specifier: workspace:*
         version: link:../../packages/tool-sdk
@@ -30568,8 +30568,8 @@ packages:
   '@huggingface/transformers@3.8.1':
     resolution: {integrity: sha512-tsTk4zVjImqdqjS8/AOZg2yNLd1z9S5v+7oUPpXaasDRwEDhB+xnglK1k5cad26lL5/ZIaeREgWWy0bs9y9pPA==}
 
-  '@hugomrdias/commp-wasm@0.1.4':
-    resolution: {integrity: sha512-e2oiHAmjtFZ3cxalwqJQgxW8FHlFqj0cXN6PM4NPEhEH/Mf5wjLBzlslA11hUsyOMmMK9+WtWPPNycg5RdiBKg==}
+  '@hugomrdias/commp-wasm@0.1.5':
+    resolution: {integrity: sha512-9bnS88NaDFw4DHGftH1OmrbpqZd/zzDzmioSfe/SJ443EKBSKdj8fj9ZB6YzN1Kby5MrKMVo8J0qj6an7BxFiQ==}
 
   '@iconify/types@2.0.0':
     resolution: {integrity: sha512-+wluvCrRhXrhyOmRDJ3q8mux9JkKy5SJ/v8ol2tu4FVjyYvtEzkc/3pK15ET6RKg4b4w4BmTk1+gsCUhf21Ykg==}
@@ -41368,7 +41368,7 @@ snapshots:
       onnxruntime-web: 1.22.0-dev.20250409-89f8206ba4
       sharp: 0.34.5
 
-  '@hugomrdias/commp-wasm@0.1.4': {}
+  '@hugomrdias/commp-wasm@0.1.5': {}
 
   '@iconify/types@2.0.0': {}
 
