@@ -267,8 +267,8 @@ catalogs:
       specifier: 0.0.46
       version: 0.0.46
     '@ipld/car':
-      specifier: ^6.2.0
-      version: 6.2.0
+      specifier: ^6.2.1
+      version: 6.2.1
     '@jspawn/qpdf-wasm':
       specifier: ^0.0.2
       version: 0.0.2
@@ -16106,7 +16106,7 @@ importers:
     dependencies:
       '@ipld/car':
         specifier: 'catalog:'
-        version: 6.2.0
+        version: 6.2.1
       '@workspace/ipfs-files':
         specifier: workspace:*
         version: link:../../packages/lib/ipfs-files
@@ -16137,7 +16137,7 @@ importers:
     dependencies:
       '@ipld/car':
         specifier: 'catalog:'
-        version: 6.2.0
+        version: 6.2.1
       '@workspace/ipfs-files':
         specifier: workspace:*
         version: link:../../packages/lib/ipfs-files
@@ -31034,12 +31034,15 @@ packages:
       '@types/node':
         optional: true
 
-  '@ipld/car@6.2.0':
-    resolution: {integrity: sha512-rq7gu1qmVH99iMDLfUxBb+QqLvuosPvLKXtFl7kszTd9+ZdHDV1ufGldspXHfsZQb+Swo385OjhQT2IX5NI/zQ==}
+  '@ipld/car@6.2.1':
+    resolution: {integrity: sha512-F6vrUrVeAHNdWC53d5T0ZtzUcM7gQa+9sQZ1MiY71jlz1Af8hK+iqsu4qdLFqDIGnyI+MdMnTX0LOJf6thkWGw==}
     engines: {node: '>=16.0.0', npm: '>=7.0.0'}
 
   '@ipld/dag-cbor@10.0.2':
     resolution: {integrity: sha512-1eCD4YMTlkx5i36oQUmeAojLS/wu+XCd1Gs31BA0afk0TaVkhnyMofIAT/pi0wV3HS3/G7QSN/1NibhiksMyZQ==}
+
+  '@ipld/dag-cbor@11.0.0':
+    resolution: {integrity: sha512-acQ7PkMIvGvEiMr+Fksl1sLgJKXrTiaKWAEmH1OJZKXwPGttuX5W1evOmH89jyF57yzE7/UqGM/pT05bB3348w==}
 
   '@ipld/dag-json@11.0.1':
     resolution: {integrity: sha512-cMDD0yWkUruqhbLDwAWaV5q92hYKQDP2xP0n+yZp0oxsC68Pw+xFZNc9rj0v2n5m5m/Aa1A+Qlb2tY3NjQMsWg==}
@@ -41723,9 +41726,9 @@ snapshots:
       '@types/node': 26.6.6
     optional: true
 
-  '@ipld/car@6.2.0':
+  '@ipld/car@6.2.1':
     dependencies:
-      '@ipld/dag-cbor': 10.0.2
+      '@ipld/dag-cbor': 11.0.0
       cborg: 7.0.0
       multiformats: 14.0.7
       varint: 6.0.0
@@ -41733,6 +41736,11 @@ snapshots:
   '@ipld/dag-cbor@10.0.2':
     dependencies:
       cborg: 6.2.1
+      multiformats: 14.0.7
+
+  '@ipld/dag-cbor@11.0.0':
+    dependencies:
+      cborg: 7.0.0
       multiformats: 14.0.7
 
   '@ipld/dag-json@11.0.1':
