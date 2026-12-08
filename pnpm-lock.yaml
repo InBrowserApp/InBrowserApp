@@ -312,8 +312,8 @@ catalogs:
       specifier: 2.7.2
       version: 2.7.2
     '@mediabunny/flac-encoder':
-      specifier: 1.66.0
-      version: 1.66.0
+      specifier: 1.66.5
+      version: 1.66.5
     '@msgpack/msgpack':
       specifier: 3.1.3
       version: 3.1.3
@@ -25671,7 +25671,7 @@ importers:
     dependencies:
       '@mediabunny/flac-encoder':
         specifier: 'catalog:'
-        version: 1.66.0(mediabunny@1.66.0)
+        version: 1.66.5(mediabunny@1.66.0)
       '@workspace/tool-sdk':
         specifier: workspace:*
         version: link:../../packages/tool-sdk
@@ -31337,8 +31337,8 @@ packages:
   '@math.gl/tasks@5.0.6':
     resolution: {integrity: sha512-oHXoKalD7Crn5wQpYMSD7nA3ZLiA1fL7Cdm3mRWAgzKvoERk76HiXvFzKCtkHKr9ynlJG4NkbvySkN5dyn0zjg==}
 
-  '@mediabunny/flac-encoder@1.66.0':
-    resolution: {integrity: sha512-LbGOF9zz1u4uAsqV9v3RTbTKmfcGHVNKofqCPuJRrCU2PZcQtVd+M0GyZs5bPptauxcGUvWUaZIbUB0mMAa+Mw==}
+  '@mediabunny/flac-encoder@1.66.5':
+    resolution: {integrity: sha512-sqj9iTslEs7PNj6JekAR8s8mm3npAO96qhLvoTK0EOX5FQxXHVhtEauHFEDXD8l/glJooyUnZDe7pCEcOpA1iA==}
     peerDependencies:
       mediabunny: ^1.0.0
 
@@ -42162,7 +42162,7 @@ snapshots:
 
   '@math.gl/tasks@5.0.6': {}
 
-  '@mediabunny/flac-encoder@1.66.0(mediabunny@1.66.0)':
+  '@mediabunny/flac-encoder@1.66.5(mediabunny@1.66.0)':
     dependencies:
       mediabunny: 1.66.0
 
