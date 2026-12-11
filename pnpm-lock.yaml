@@ -264,8 +264,8 @@ catalogs:
       specifier: 0.1.5
       version: 0.1.5
     '@imagemagick/magick-wasm':
-      specifier: 0.0.46
-      version: 0.0.46
+      specifier: 0.0.47
+      version: 0.0.47
     '@ipld/car':
       specifier: ^6.2.1
       version: 6.2.1
@@ -2606,7 +2606,7 @@ importers:
         version: 0.4.2
       '@imagemagick/magick-wasm':
         specifier: 'catalog:'
-        version: 0.0.46
+        version: 0.0.47
       '@libwebp-wasm/img2webp':
         specifier: 'catalog:'
         version: 1.0.0
@@ -13531,7 +13531,7 @@ importers:
     dependencies:
       '@imagemagick/magick-wasm':
         specifier: 'catalog:'
-        version: 0.0.46
+        version: 0.0.47
       '@workspace/tool-sdk':
         specifier: workspace:*
         version: link:../../packages/tool-sdk
@@ -26585,7 +26585,7 @@ importers:
     dependencies:
       '@imagemagick/magick-wasm':
         specifier: 'catalog:'
-        version: 0.0.46
+        version: 0.0.47
       '@workspace/raster-image':
         specifier: workspace:*
         version: link:../../packages/lib/raster-image
@@ -30577,8 +30577,8 @@ packages:
   '@iconify/utils@3.1.7':
     resolution: {integrity: sha512-JZHlwdID+dy+lTgbYC8NEC4zeugqeYsc6jewvzb4c58kHauJn+X7rNwQjxz5p2qSjqaEeQoLkCIQ9v/H4PK0/w==}
 
-  '@imagemagick/magick-wasm@0.0.46':
-    resolution: {integrity: sha512-0HKJmmqUTFwXm6Z/1lGtOx7JE/FpZiJg8sXBnAho1NgzunEOkgUILU7rskUnYbtdG/hJiFe9viVatWuWDZ9S0g==}
+  '@imagemagick/magick-wasm@0.0.47':
+    resolution: {integrity: sha512-RaFsyqRNx2o6RfLEVdYLoj9HbEG3vO0boZjQoVPBvk4O8rQPjXzeh54ttLDW8RfTj9WGYshtCccs0D+khPsYGQ==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -41381,7 +41381,7 @@ snapshots:
       '@iconify/types': 2.0.0
       import-meta-resolve: 4.2.0
 
-  '@imagemagick/magick-wasm@0.0.46': {}
+  '@imagemagick/magick-wasm@0.0.47': {}
 
   '@img/colour@1.1.0': {}
 
