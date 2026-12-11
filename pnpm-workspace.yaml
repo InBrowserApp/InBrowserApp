@@ -230,7 +230,7 @@ catalog:
   pagedjs: 0.4.3
   html2canvas: 1.4.1
   iconv-lite: 0.7.3
-  "@imagemagick/magick-wasm": 0.0.46
+  "@imagemagick/magick-wasm": 0.0.47
   "@asciidoctor/core": 4.3.0
 
   faster-latex: 0.1.0
