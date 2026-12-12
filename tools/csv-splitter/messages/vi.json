@@ -14,5 +14,15 @@
   "noRows": "Hãy dùng CSV có hàng tiêu đề và ít nhất một hàng dữ liệu.",
   "invalidCsv": "Không thể đọc CSV này. Hãy kiểm tra dấu ngoặc kép và lưu tệp dưới dạng UTF-8 nếu cần.",
   "invalidLimit": "Nhập số nguyên lớn hơn 0 cho số hàng dữ liệu.",
-  "failed": "Không thể tách CSV. Hãy thử lại."
+  "failed": "Không thể tách CSV. Hãy thử lại.",
+  "splitBy": "Tách theo",
+  "byRows": "Số hàng",
+  "bySize": "Kích thước tệp",
+  "maxSize": "Kích thước tối đa mỗi CSV",
+  "unit": "Đơn vị kích thước",
+  "sizeHint": "Mỗi CSV đều có hàng tiêu đề. Giới hạn áp dụng trước khi nén ZIP. 1 MB = 1.000 KB.",
+  "invalidSize": "Nhập kích thước dương bằng KB hoặc MB, tối thiểu một byte.",
+  "tooLarge": "Hàng dữ liệu {row} cần {bytes} byte cùng với tiêu đề. Hãy tăng giới hạn hoặc rút ngắn hàng này.",
+  "largest": "CSV lớn nhất",
+  "bytes": "{bytes} byte"
 }

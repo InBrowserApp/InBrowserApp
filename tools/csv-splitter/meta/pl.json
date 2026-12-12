@@ -1,4 +1,4 @@
 {
   "name": "Dzielenie CSV według liczby wierszy",
-  "description": "Podziel plik CSV w przeglądarce według liczby wierszy danych. Zachowaj nagłówek w każdej części i treść komórek wielowierszowych. Pobierz wszystkie części w archiwum ZIP."
+  "description": "Podziel pliki CSV według rozmiaru w MB lub KB albo liczby wierszy. Zachowaj nagłówki i komórki wielowierszowe, a następnie pobierz ponumerowane pliki CSV jako ZIP."
 }

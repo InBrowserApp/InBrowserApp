@@ -859,7 +859,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
-    name: "CSV को पंक्तियों के हिसाब से बाँटें",
+    name: "CSV स्प्लिटर",
     slug: "csv-splitter",
   },
   {

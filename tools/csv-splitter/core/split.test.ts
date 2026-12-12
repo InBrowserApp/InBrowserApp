@@ -13,8 +13,7 @@ describe("CSV splitting", () => {
     })
     const source = [header, ...original].join("\r\n") + "\r\n"
     const result = splitCsv(utf8.encode(source), "orders.CSV", 1000)
-    expect(typeof result).toBe("object")
-    if (typeof result === "string") throw new Error(result)
+    if ("kind" in result) throw new Error("Expected CSV files")
     expect(result.totalRows).toBe(2500)
     expect(result.zipName).toBe("orders-split.zip")
     expect(result.files.map((file) => file.name)).toEqual([
@@ -44,8 +43,7 @@ describe("CSV splitting", () => {
     const source = 'sep=;\r\nid;note\r\n01;"acento\n中文"\r\n02;" lead "'
     const { format } = parseCsv("\uFEFF" + source, "input.csv", "utf-16le")
     const result = splitCsv(encodeCsv(source, format), ".csv", 1)
-    expect(typeof result).toBe("object")
-    if (typeof result === "string") throw new Error(result)
+    if ("kind" in result) throw new Error("Expected CSV files")
     expect(result.zipName).toBe("data-split.zip")
     const data = new Uint8Array(await result.files[0]!.arrayBuffer())
     expect(Array.from(data.subarray(0, 2))).toEqual([0xff, 0xfe])
@@ -68,8 +66,7 @@ describe("CSV splitting", () => {
       "dir\\records.csv",
       1
     )
-    expect(typeof result).toBe("object")
-    if (typeof result === "string") throw new Error(result)
+    if ("kind" in result) throw new Error("Expected CSV files")
     expect(result.files[0]!.name).toBe("dir_records-part-01.csv")
     expect(result.files[9]!.name).toBe("dir_records-part-10.csv")
   })
@@ -78,7 +75,7 @@ describe("CSV splitting", () => {
     const source =
       'id,label|kind|n\r\n1,"foo|bar|baz\r\nmore"\r\n\r\n2,one|two|three'
     const result = splitCsv(utf8.encode(source), "orders.csv", 2)
-    if (typeof result === "string") throw new Error(result)
+    if ("kind" in result) throw new Error("Expected CSV files")
     const parts = await Promise.all(result.files.map((file) => file.text()))
     expect(
       parts.map((part) => parseCsv(part, "part.csv", "utf-8", ",").rows)
@@ -97,11 +94,11 @@ describe("CSV splitting", () => {
       "data.csv",
       1
     )
-    if (typeof semicolon === "string") throw new Error(semicolon)
+    if ("kind" in semicolon) throw new Error("Expected CSV files")
     expect(await semicolon.files[0]!.text()).toBe('id;note\n1;"has;semicolon"')
 
     const ragged = splitCsv(utf8.encode("id,note\n1\n2,done"), "data.csv", 2)
-    if (typeof ragged === "string") throw new Error(ragged)
+    if ("kind" in ragged) throw new Error("Expected CSV files")
     expect(await ragged.files[0]!.text()).toBe("id,note\n1\n2,done")
   })
 
@@ -111,7 +108,7 @@ describe("CSV splitting", () => {
       "1,foo|bar|baz\n".repeat(25) +
       '3,"foo|""bar\n\n""|baz"'
     const result = splitCsv(utf8.encode(source), "records.csv", 25)
-    if (typeof result === "string") throw new Error(result)
+    if ("kind" in result) throw new Error("Expected CSV files")
     expect(result.totalRows).toBe(26)
     const tail = await result.files[1]!.text()
     expect(parseCsv(tail, "part.csv", "utf-8", ",").rows).toEqual([
@@ -123,22 +120,80 @@ describe("CSV splitting", () => {
   it.each([0, -1, 1.5, Infinity])(
     "rejects invalid limits such as %s",
     (limit) => {
-      expect(splitCsv(utf8.encode("id\n1"), "orders.csv", limit)).toBe(
-        "invalidLimit"
-      )
+      expect(splitCsv(utf8.encode("id\n1"), "orders.csv", limit)).toEqual({
+        kind: "invalidLimit",
+      })
     }
   )
 
   it.each(["", "id,note\n"])("reports missing data in %j", (csv) => {
-    expect(splitCsv(utf8.encode(csv), "orders.csv", 1)).toBe("noRows")
+    expect(splitCsv(utf8.encode(csv), "orders.csv", 1)).toEqual({
+      kind: "noRows",
+    })
   })
 
   it("rejects malformed quotation and bytes that cannot be decoded", () => {
     expect(
       splitCsv(utf8.encode('id,note\n1,"missing end'), "orders.csv", 1)
-    ).toBe("invalidCsv")
-    expect(splitCsv(new Uint8Array([0xc3, 0x28]), "orders.csv", 1)).toBe(
-      "invalidCsv"
-    )
+    ).toEqual({ kind: "invalidCsv" })
+    expect(splitCsv(new Uint8Array([0xc3, 0x28]), "orders.csv", 1)).toEqual({
+      kind: "invalidCsv",
+    })
+  })
+})
+
+describe("size limits", () => {
+  it("rejects a size below one byte", () => {
+    expect(splitCsv(utf8.encode("id\n1"), "a.csv", 0, "bytes")).toEqual({
+      kind: "invalidSize",
+    })
+  })
+  it.each(["utf-8", "utf-16le", "utf-16be"] as const)(
+    "fits the exact bytes including BOM, directive, CRLF, quoting and multiline records in %s",
+    async (encoding) => {
+      const heading = "sep=;\r\nid;note\r\n"
+      const row = '1;"📦 北京\r\n""fragile"""\r\n'
+      const sample = heading + row + "2;tail\r\n"
+      const { format } = parseCsv("\uFEFF" + sample, "input.csv", encoding)
+      const bytes = encodeCsv(sample, format)
+      const cap = encodeCsv(heading + row, format).length
+      const result = splitCsv(bytes, "input.csv", cap, "bytes")
+      if ("kind" in result) throw new Error("Expected CSV files")
+      expect(result.files.map((f) => f.size)).toEqual([
+        cap,
+        encodeCsv(heading + "2;tail\r\n", format).length,
+      ])
+      const tables = await Promise.all(
+        result.files.map(async (file) =>
+          readCsv(new Uint8Array(await file.arrayBuffer()), file.name)
+        )
+      )
+      expect(tables.flatMap((t) => t.rows.slice(1))).toEqual([
+        ["1", '📦 北京\r\n"fragile"'],
+        ["2", "tail"],
+      ])
+      expect(
+        tables.every((t) => t.format.encoding === encoding && t.format.bom)
+      ).toBe(true)
+      expect(splitCsv(bytes, "input.csv", cap - 1, "bytes")).toEqual({
+        kind: "tooLarge",
+        row: 1,
+        bytes: cap,
+      })
+    }
+  )
+  it("counts output quotes, omits a trailing newline when absent and avoids a partial result on oversized rows", async () => {
+    const bytes = utf8.encode("a,b\n1,a\n2,b\n3,c\n4,x|y1234")
+    const result = splitCsv(bytes, "a.csv", 15, "bytes")
+    if ("kind" in result) throw new Error("Expected CSV files")
+    expect(await Promise.all(result.files.map((f) => f.text()))).toEqual([
+      "a,b\n1,a\n2,b\n3,c",
+      'a,b\n4,"x|y1234"',
+    ])
+    expect(splitCsv(bytes, "a.csv", 14, "bytes")).toEqual({
+      kind: "tooLarge",
+      row: 4,
+      bytes: 15,
+    })
   })
 })

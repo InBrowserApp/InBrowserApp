@@ -1,8 +1,10 @@
 import { expect, it } from "vitest"
-import { limitInBytes } from "./numeric-input"
+import { limitInBytes } from "./file-size-input"
 
 it.each([
   ["zh-CN", "≤ 1,000 KB", 1_000_000],
+  ["en", ".3 MB", 300_000],
+  ["en", "1.001 KB", 1001],
   ["en", "2 MB", 2_000_000],
   ["en", "10,5 KB", 10_500],
   ["en", "0,001 MB", 1_000],

@@ -859,7 +859,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
-    name: "Pisahkan CSV Berdasarkan Baris",
+    name: "Pemisah CSV",
     slug: "csv-splitter",
   },
   {

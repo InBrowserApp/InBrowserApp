@@ -14,5 +14,15 @@
   "noRows": "Use um CSV com cabeçalho e pelo menos uma linha de dados.",
   "invalidCsv": "Não foi possível ler este CSV. Confira as aspas e, se necessário, salve o arquivo em UTF-8.",
   "invalidLimit": "Informe um número inteiro maior que zero para a quantidade de linhas de dados.",
-  "failed": "Não foi possível dividir o CSV. Tente novamente."
+  "failed": "Não foi possível dividir o CSV. Tente novamente.",
+  "splitBy": "Dividir por",
+  "byRows": "Número de linhas",
+  "bySize": "Tamanho do arquivo",
+  "maxSize": "Tamanho máximo por CSV",
+  "unit": "Unidade de tamanho",
+  "sizeHint": "Cada CSV inclui seu cabeçalho. O limite se aplica antes da compactação ZIP. 1 MB = 1.000 KB.",
+  "invalidSize": "Informe um tamanho positivo em KB ou MB, de pelo menos um byte.",
+  "tooLarge": "A linha de dados {row} precisa de {bytes} bytes com o cabeçalho. Aumente o limite ou reduza essa linha.",
+  "largest": "Maior CSV",
+  "bytes": "{bytes} bytes"
 }

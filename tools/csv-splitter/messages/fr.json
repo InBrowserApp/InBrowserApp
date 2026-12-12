@@ -14,5 +14,15 @@
   "noRows": "Utilisez un fichier CSV avec un en-tête et au moins une ligne de données.",
   "invalidCsv": "Impossible de lire ce fichier CSV. Vérifiez les guillemets et enregistrez le fichier en UTF-8 si nécessaire.",
   "invalidLimit": "Saisissez un nombre entier de lignes supérieur à zéro.",
-  "failed": "Impossible de découper ce fichier CSV. Réessayez."
+  "failed": "Impossible de découper ce fichier CSV. Réessayez.",
+  "splitBy": "Découper par",
+  "byRows": "Nombre de lignes",
+  "bySize": "Taille du fichier",
+  "maxSize": "Taille maximale par CSV",
+  "unit": "Unité de taille",
+  "sizeHint": "Chaque CSV contient son en-tête. La limite s’applique avant la compression ZIP. 1 MB = 1 000 KB.",
+  "invalidSize": "Saisissez une taille positive en KB ou MB, d’au moins un octet.",
+  "tooLarge": "La ligne de données {row} nécessite {bytes} octets avec l’en-tête. Augmentez la limite ou raccourcissez cette ligne.",
+  "largest": "Plus grand CSV",
+  "bytes": "{bytes} octets"
 }

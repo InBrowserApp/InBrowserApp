@@ -1,6 +1,12 @@
-## Zo splits je een CSV-bestand op aantal rijen
+## Een CSV-bestand splitsen op grootte of aantal rijen
 
-Splits je CSV-bestand als je importprogramma een limiet heeft voor het aantal rijen per bestand. Kies een CSV-bestand of sleep het naar de tool, voer de limiet in bij **Gegevensrijen per bestand** en klik op **CSV splitsen**. Download het ZIP-bestand en pak het uit. Importeer daarna de genummerde CSV-bestanden op volgorde.
+Kies **Bestandsgrootte** als een uploadformulier de grootte van elke CSV beperkt. Kies **Aantal rijen** als het importprogramma het aantal records beperkt. Kies **CSV splitsen**, download de ZIP en pak de genummerde bestanden uit voordat je ze op volgorde importeert.
+
+## Een CSV splitsen in bestanden van maximaal 5 MB
+
+Stel **Maximale grootte per CSV** in op `5` en kies **MB**. Elk uitgepakt bestand kan maximaal 5.000.000 bytes bevatten. Kies **KB** en voer `500` in voor een limiet van 500 KB. Eén KB is 1.000 bytes. De limiet geldt per CSV vóór compressie, dus de ZIP zelf kan groter of kleiner zijn.
+
+Elk deel bevat de koprij. De splitter telt de werkelijk gecodeerde bytes, inclusief aanhalingstekens, regeleinden, een eventuele bytevolgordemarkering en een eventuele scheidingstekeninstructie. Als het volgende record de limiet zou overschrijden, begint een nieuw bestand. Een lange notitie kan ervoor zorgen dat een deel minder rijen bevat dan een ander. Passen een record en de koprij niet in een leeg deel, dan vermeldt de melding de gegevensrij en het benodigde aantal bytes. Verhoog de limiet of bewerk de rij voordat je opnieuw probeert.
 
 ## Voorbeeld met 2.500 gegevensrijen
 
@@ -10,4 +16,4 @@ Stel de limiet in op 1.000 om `orders.csv` te splitsen in `orders-part-1.csv`, `
 
 Het eerste CSV-record is de koprij. De CSV-lezer houdt rekening met lege regels en met regeleinden in velden tussen aanhalingstekens. Een bezorgadres of notitie van meerdere regels in zo’n veld blijft in dezelfde gegevensrij. Waarden zoals `00123` blijven ongewijzigd als tekst, ook als een spreadsheetprogramma ze later als getallen weergeeft.
 
-Het oorspronkelijke scheidingsteken en de tekencodering blijven behouden voor UTF-8-bestanden en voor UTF-16-bestanden met een byte-order mark (BOM). Je browser verwerkt de CSV en maakt het ZIP-bestand. Gebruik de [CSV-editor](../csv-editor/) om kolomkoppen of de inhoud te controleren voordat je het bestand splitst. Gebruik [CSV-bestanden koppelen op kolom](../join-csv-files/) om tabellen te combineren op basis van overeenkomende waarden in een kolom.
+Het oorspronkelijke scheidingsteken en de tekencodering blijven behouden voor UTF-8-bestanden en voor UTF-16-bestanden met een byte-order mark (BOM). Je browser verwerkt de CSV en maakt het ZIP-bestand. Gebruik de [CSV-editor](../csv-editor/) om kolomkoppen te controleren of een lang record te bewerken. Gebruik [CSV-bestanden samenvoegen](../merge-csv-files/) om de delen weer samen te voegen en houd de bestanden in numerieke volgorde.

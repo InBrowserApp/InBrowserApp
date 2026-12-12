@@ -14,5 +14,15 @@
   "noRows": "Başlık satırı ve en az bir veri satırı olan bir CSV dosyası kullanın.",
   "invalidCsv": "Bu CSV dosyası okunamadı. Tırnak işaretlerini kontrol edin ve gerekirse dosyayı UTF-8 olarak kaydedin.",
   "invalidLimit": "Veri satırı sayısı için sıfırdan büyük bir tam sayı girin.",
-  "failed": "CSV dosyası bölünemedi. Yeniden deneyin."
+  "failed": "CSV dosyası bölünemedi. Yeniden deneyin.",
+  "splitBy": "Bölme ölçütü",
+  "byRows": "Satır sayısı",
+  "bySize": "Dosya boyutu",
+  "maxSize": "CSV başına en büyük boyut",
+  "unit": "Boyut birimi",
+  "sizeHint": "Her CSV başlık satırını içerir. Sınır ZIP sıkıştırmasından önce uygulanır. 1 MB = 1.000 KB.",
+  "invalidSize": "KB veya MB cinsinden en az bir bayt olan pozitif bir boyut girin.",
+  "tooLarge": "{row}. veri satırı başlıkla birlikte {bytes} bayt gerektiriyor. Sınırı artırın veya bu satırı kısaltın.",
+  "largest": "En büyük CSV",
+  "bytes": "{bytes} bayt"
 }

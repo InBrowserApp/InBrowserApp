@@ -14,5 +14,15 @@
   "noRows": "Gunakan fail CSV dengan baris tajuk dan sekurang-kurangnya satu baris data.",
   "invalidCsv": "Fail CSV ini tidak dapat dibaca. Semak tanda petik dan simpan fail dalam UTF-8 jika perlu.",
   "invalidLimit": "Masukkan bilangan baris data sebagai nombor bulat yang lebih besar daripada sifar.",
-  "failed": "Fail CSV tidak dapat dipisahkan. Cuba lagi."
+  "failed": "Fail CSV tidak dapat dipisahkan. Cuba lagi.",
+  "splitBy": "Pisahkan mengikut",
+  "byRows": "Bilangan baris",
+  "bySize": "Saiz fail",
+  "maxSize": "Saiz maksimum setiap CSV",
+  "unit": "Unit saiz",
+  "sizeHint": "Setiap CSV mengandungi tajuknya. Had terpakai sebelum pemampatan ZIP. 1 MB = 1,000 KB.",
+  "invalidSize": "Masukkan saiz positif dalam KB atau MB, sekurang-kurangnya satu bait.",
+  "tooLarge": "Baris data {row} memerlukan {bytes} bait bersama tajuk. Tingkatkan had atau pendekkan baris ini.",
+  "largest": "CSV terbesar",
+  "bytes": "{bytes} bait"
 }

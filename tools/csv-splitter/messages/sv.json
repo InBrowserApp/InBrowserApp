@@ -14,5 +14,15 @@
   "noRows": "Använd en CSV-fil med en rubrikrad och minst en datarad.",
   "invalidCsv": "CSV-filen gick inte att läsa. Kontrollera citattecknen och spara vid behov filen som UTF-8.",
   "invalidLimit": "Ange ett heltal större än noll för antalet datarader.",
-  "failed": "CSV-filen gick inte att dela upp. Försök igen."
+  "failed": "CSV-filen gick inte att dela upp. Försök igen.",
+  "splitBy": "Dela efter",
+  "byRows": "Antal rader",
+  "bySize": "Filstorlek",
+  "maxSize": "Största storlek per CSV",
+  "unit": "Storleksenhet",
+  "sizeHint": "Varje CSV innehåller sin rubrikrad. Gränsen gäller före ZIP-komprimering. 1 MB = 1 000 KB.",
+  "invalidSize": "Ange en positiv storlek i KB eller MB, minst en byte.",
+  "tooLarge": "Datarad {row} behöver {bytes} byte med rubrikraden. Höj gränsen eller korta raden.",
+  "largest": "Största CSV-fil",
+  "bytes": "{bytes} byte"
 }

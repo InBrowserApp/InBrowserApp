@@ -859,7 +859,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
-    name: "تقسيم ملفات CSV حسب الصفوف",
+    name: "مقسّم CSV",
     slug: "csv-splitter",
   },
   {

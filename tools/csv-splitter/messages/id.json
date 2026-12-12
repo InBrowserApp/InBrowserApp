@@ -14,5 +14,15 @@
   "noRows": "Gunakan CSV dengan header dan setidaknya satu baris data.",
   "invalidCsv": "CSV ini tidak dapat dibaca. Periksa tanda kutip dan simpan ulang file dalam format UTF-8 jika perlu.",
   "invalidLimit": "Masukkan jumlah baris data berupa bilangan bulat lebih dari nol.",
-  "failed": "CSV tidak dapat dipisahkan. Coba lagi."
+  "failed": "CSV tidak dapat dipisahkan. Coba lagi.",
+  "splitBy": "Pisahkan berdasarkan",
+  "byRows": "Jumlah baris",
+  "bySize": "Ukuran file",
+  "maxSize": "Ukuran maksimum per CSV",
+  "unit": "Satuan ukuran",
+  "sizeHint": "Setiap CSV menyertakan header. Batas berlaku sebelum kompresi ZIP. 1 MB = 1.000 KB.",
+  "invalidSize": "Masukkan ukuran positif dalam KB atau MB, minimal satu byte.",
+  "tooLarge": "Baris data {row} memerlukan {bytes} byte bersama header. Tingkatkan batas atau persingkat baris ini.",
+  "largest": "CSV terbesar",
+  "bytes": "{bytes} byte"
 }

@@ -1,4 +1,4 @@
 {
-  "name": "Dividir CSV por filas",
-  "description": "Divide un archivo CSV por filas desde tu navegador. Conserva el encabezado en cada parte y los saltos de línea de las celdas, y descarga todo en un ZIP."
+  "name": "Dividir archivos CSV",
+  "description": "Divide archivos CSV por tamaño en MB o KB, o por número de filas. Conserva los encabezados y las celdas de varias líneas y descarga los archivos CSV numerados en un ZIP."
 }

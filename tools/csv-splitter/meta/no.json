@@ -1,4 +1,4 @@
 {
   "name": "Del CSV etter antall rader",
-  "description": "Del en CSV-fil etter antall datarader i nettleseren. Behold overskriftsraden i hver fil og linjeskift i cellene. Last ned alle delene som ett ZIP-arkiv."
+  "description": "Del CSV-filer etter størrelse i MB eller KB eller etter antall rader. Behold overskriftsrader og celler med flere linjer, og last ned de nummererte CSV-filene som ZIP."
 }

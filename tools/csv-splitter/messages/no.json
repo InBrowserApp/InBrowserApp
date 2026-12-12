@@ -14,5 +14,15 @@
   "noRows": "Bruk en CSV-fil med en overskriftsrad og minst én datarad.",
   "invalidCsv": "Kunne ikke lese CSV-filen. Kontroller anførselstegnene, og lagre filen som UTF-8 om nødvendig.",
   "invalidLimit": "Skriv inn et heltall større enn null for antall datarader.",
-  "failed": "Kunne ikke dele CSV-filen. Prøv igjen."
+  "failed": "Kunne ikke dele CSV-filen. Prøv igjen.",
+  "splitBy": "Del etter",
+  "byRows": "Antall rader",
+  "bySize": "Filstørrelse",
+  "maxSize": "Maksimal størrelse per CSV",
+  "unit": "Størrelsesenhet",
+  "sizeHint": "Hver CSV inneholder overskriftsraden. Grensen gjelder før ZIP-komprimering. 1 MB = 1 000 KB.",
+  "invalidSize": "Angi en positiv størrelse i KB eller MB på minst én byte.",
+  "tooLarge": "Datarad {row} krever {bytes} byte med overskriftsraden. Øk grensen eller forkort raden.",
+  "largest": "Største CSV-fil",
+  "bytes": "{bytes} byte"
 }

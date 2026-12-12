@@ -1,4 +1,4 @@
 {
   "name": "CSV Dosyası Bölme Aracı",
-  "description": "CSV dosyanızı tarayıcınızda veri satırı sayısına göre bölün. Başlık satırı her parçada yinelenir, çok satırlı hücreler korunur ve tüm parçalar ZIP olarak indirilir."
+  "description": "CSV dosyalarını MB veya KB cinsinden boyuta ya da satır sayısına göre bölün. Başlıkları ve çok satırlı hücreleri koruyun, numaralı CSV dosyalarını ZIP olarak indirin."
 }
