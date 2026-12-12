@@ -12865,122 +12865,131 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     slug: "business-days-calculator",
     category: "time",
     icon: "calendar-days",
-    tags: ["time", "date", "business-day", "calculator", "holiday", "schedule"],
+    tags: [
+      "time",
+      "date",
+      "business-day",
+      "calculator",
+      "holiday",
+      "schedule",
+      "delivery-date",
+      "date-range",
+    ],
     locales: {
       ar: {
         name: "حاسبة أيام العمل",
         description:
-          "احسب أيام العمل أو أضفها إلى تاريخ أو اطرحها منه. خصّص أيام العطلة الأسبوعية وأدخل عطلات إضافية أو اختر تقويم بنك تايلاند للمؤسسات المالية.",
+          "احسب أيام العمل أو أضفها أو اطرحها، أو اعرف أقرب وأبعد تاريخ لنطاق مثل 5–7 أيام عمل. خصّص عطلات نهاية الأسبوع والعطلات الأخرى.",
       },
       de: {
         name: "Arbeitstage-Rechner",
         description:
-          "Zähle, addiere oder subtrahiere Arbeitstage. Lege Wochenendtage und Feiertage selbst fest oder wähle den Kalender der thailändischen Zentralbank für Finanzinstitute.",
+          "Zähle, addiere oder subtrahiere Arbeitstage oder ermittle das früheste und späteste Datum für einen Zeitraum wie 5–7 Arbeitstage. Lege Wochenenden und Feiertage selbst fest.",
       },
       en: {
         name: "Business Days Calculator",
         description:
-          "Count, add, or subtract business days. Exclude custom weekends, enter your own holidays, or choose the Bank of Thailand financial institution calendar.",
+          "Count, add or subtract business days, or find the earliest and latest dates for a range like 5–7 business days. Set your own weekends and holidays.",
       },
       es: {
         name: "Calculadora de días hábiles",
         description:
-          "Cuenta, suma o resta días hábiles. Personaliza los fines de semana, añade tus festivos o elige el calendario de entidades financieras del Banco de Tailandia.",
+          "Cuenta, suma o resta días hábiles, o calcula la primera y la última fecha de un plazo como 5–7 días hábiles. Define tus fines de semana y festivos.",
       },
       fr: {
         name: "Calculateur de jours ouvrés",
         description:
-          "Comptez, ajoutez ou soustrayez des jours ouvrés. Définissez vos week-ends et jours fériés ou choisissez le calendrier bancaire de la Banque de Thaïlande.",
+          "Comptez, ajoutez ou soustrayez des jours ouvrés, ou trouvez les dates minimale et maximale pour un délai de 5 à 7 jours ouvrés, par exemple. Définissez vos week-ends et jours fériés.",
       },
       he: {
         name: "מחשבון ימי עבודה",
         description:
-          "ספרו, הוסיפו או החסירו ימי עבודה. הגדירו סופי שבוע וחגים משלכם או בחרו בלוח החגים למוסדות פיננסיים של הבנק המרכזי של תאילנד.",
+          "ספרו, הוסיפו או החסירו ימי עבודה, או מצאו את התאריכים המוקדם והמאוחר ביותר לטווח כמו 5–7 ימי עבודה. הגדירו סופי שבוע וחגים משלכם.",
       },
       hi: {
         name: "कार्यदिवस कैलकुलेटर",
         description:
-          "कार्यदिवस गिनें, जोड़ें या घटाएं। सप्ताहांत तय करें, अपनी छुट्टियां जोड़ें या बैंक ऑफ थाईलैंड का वित्तीय संस्थानों के लिए जारी कैलेंडर चुनें।",
+          "कार्यदिवस गिनें, जोड़ें या घटाएं, या 5–7 कार्यदिवस जैसी अवधि के लिए सबसे शुरुआती और अंतिम तारीख जानें। सप्ताहांत और छुट्टियां अपनी जरूरत के अनुसार तय करें।",
       },
       id: {
         name: "Kalkulator hari kerja",
         description:
-          "Hitung, tambah, atau kurangi hari kerja. Atur akhir pekan dan hari libur sendiri atau gunakan kalender lembaga keuangan dari Bank Sentral Thailand.",
+          "Hitung, tambah, atau kurangi hari kerja, atau cari tanggal paling awal dan paling akhir untuk rentang seperti 5–7 hari kerja. Atur akhir pekan dan hari libur sendiri.",
       },
       it: {
         name: "Calcolatore di giorni lavorativi",
         description:
-          "Conta, aggiungi o sottrai giorni lavorativi. Personalizza weekend e festività o scegli il calendario della Banca di Thailandia per gli istituti finanziari.",
+          "Conta, aggiungi o sottrai giorni lavorativi oppure trova la prima e l’ultima data per un intervallo, ad esempio di 5–7 giorni lavorativi. Imposta weekend e festività.",
       },
       ja: {
         name: "営業日計算ツール",
         description:
-          "期間内の営業日数や、指定した営業日数の前後の日付を計算します。週末や休日を自分で設定でき、タイ中央銀行の金融機関向け休日カレンダーも使えます。",
+          "営業日数の計算や営業日の加減算に加え、5〜7営業日のような範囲の最も早い日付と遅い日付を求められます。週末や休日も設定できます。",
       },
       ko: {
         name: "영업일 계산기",
         description:
-          "기간 내 영업일 수를 세거나 기준일에 영업일을 더하고 빼세요. 주말과 휴일을 직접 지정하거나 태국 중앙은행의 금융기관 휴일 달력을 선택할 수 있습니다.",
+          "영업일을 세거나 더하고 빼고, 5~7영업일처럼 범위의 가장 빠른 날짜와 가장 늦은 날짜를 구하세요. 주말과 휴일을 직접 설정할 수 있습니다.",
       },
       ms: {
         name: "Pengira hari bekerja",
         description:
-          "Kira, tambah atau tolak hari bekerja. Tetapkan hujung minggu, masukkan cuti sendiri atau gunakan kalendar cuti institusi kewangan Bank of Thailand.",
+          "Kira, tambah atau tolak hari bekerja, atau cari tarikh paling awal dan paling lewat bagi julat seperti 5–7 hari bekerja. Tetapkan hujung minggu dan cuti sendiri.",
       },
       nl: {
         name: "Werkdagen-rekenmachine",
         description:
-          "Tel werkdagen, tel ze op of trek ze af. Stel je weekend in, voeg feestdagen toe of kies de Thaise feestdagenkalender voor financiële instellingen.",
+          "Tel werkdagen, voeg ze toe of trek ze af, of bereken de vroegste en laatste datum voor een periode zoals 5–7 werkdagen. Stel zelf je weekenden en feestdagen in.",
       },
       no: {
         name: "Kalkulator for arbeidsdager",
         description:
-          "Tell, legg til eller trekk fra arbeidsdager. Tilpass helger og fridager, eller velg Thailands sentralbanks kalender for finansinstitusjoner.",
+          "Tell, legg til eller trekk fra arbeidsdager, eller finn tidligste og seneste dato for et intervall som 5–7 arbeidsdager. Tilpass helger og fridager.",
       },
       pl: {
         name: "Kalkulator dni roboczych",
         description:
-          "Policz dni robocze między datami albo dodaj je lub odejmij. Ustaw własne weekendy i dni wolne lub wybierz kalendarz Banku Tajlandii dla instytucji finansowych.",
+          "Policz, dodaj lub odejmij dni robocze albo wyznacz najwcześniejszą i najpóźniejszą datę dla przedziału, np. 5–7 dni roboczych. Ustaw własne weekendy i dni wolne.",
       },
       pt: {
         name: "Calculadora de dias úteis",
         description:
-          "Conte, some ou subtraia dias úteis. Defina os fins de semana, adicione feriados ou escolha o calendário do Banco da Tailândia para instituições financeiras.",
+          "Conte, some ou subtraia dias úteis, ou encontre a primeira e a última data para um prazo como 5–7 dias úteis. Defina os seus fins de semana e feriados.",
       },
       ru: {
         name: "Калькулятор рабочих дней",
         description:
-          "Подсчитывайте, прибавляйте и вычитайте рабочие дни. Настройте выходные, добавьте свои нерабочие дни или выберите календарь Банка Таиланда для финансовых учреждений.",
+          "Подсчитывайте, прибавляйте и вычитайте рабочие дни или находите самую раннюю и позднюю даты для диапазона, например 5–7 рабочих дней. Настройте выходные и нерабочие дни.",
       },
       sv: {
         name: "Arbetsdagskalkylator",
         description:
-          "Räkna, lägg till eller dra ifrån arbetsdagar. Anpassa helger och helgdagar eller välj Thailands centralbanks kalender för finansinstitut.",
+          "Räkna, lägg till eller dra bort arbetsdagar, eller hitta tidigaste och senaste datum för ett intervall som 5–7 arbetsdagar. Anpassa helger och helgdagar.",
       },
       th: {
         name: "เครื่องคำนวณวันทำงาน",
         description:
-          "นับ บวก หรือลบวันทำการ กำหนดวันหยุดสุดสัปดาห์ เพิ่มวันหยุดเอง และเลือกใช้ปฏิทินวันหยุดสถาบันการเงินจากธนาคารแห่งประเทศไทยได้",
+          "นับ บวก หรือลบวันทำงาน หรือหาวันที่เร็วที่สุดและช้าที่สุดสำหรับช่วงอย่าง 5–7 วันทำงาน พร้อมกำหนดวันสุดสัปดาห์และวันหยุดเองได้",
       },
       tr: {
         name: "İş Günü Hesaplayıcı",
         description:
-          "İş günlerini sayın, ekleyin veya çıkarın. Hafta sonu günlerini seçin, tatil ekleyin veya Tayland Merkez Bankasının finans kuruluşları takvimini kullanın.",
+          "İş günlerini sayın, ekleyin veya çıkarın ya da 5–7 iş günü gibi bir aralık için en erken ve en geç tarihleri bulun. Hafta sonlarını ve tatilleri belirleyin.",
       },
       vi: {
         name: "Máy tính ngày làm việc",
         description:
-          "Đếm, cộng hoặc trừ ngày làm việc. Tùy chỉnh ngày cuối tuần, nhập ngày nghỉ riêng hoặc chọn lịch nghỉ của các tổ chức tài chính do Ngân hàng Trung ương Thái Lan công bố.",
+          "Đếm, cộng hoặc trừ ngày làm việc, hoặc tìm ngày sớm nhất và muộn nhất cho khoảng như 5–7 ngày làm việc. Tùy chỉnh ngày cuối tuần và ngày nghỉ.",
       },
       "zh-CN": {
         name: "工作日计算器",
         description:
-          "统计两个日期之间的工作日，或按工作日推算日期。可自定义周末、补充节假日，或选用泰国央行的金融机构节假日日历。",
+          "统计、加减工作日，或计算 5–7 个工作日等范围内的最早和最晚日期。可自定义周末和节假日。",
       },
       "zh-TW": {
         name: "工作日計算器",
         description:
-          "統計兩個日期之間的工作日，或加減工作日推算日期。可自訂週末、輸入假日，或套用泰國央行公布的金融機構假日行事曆。",
+          "統計、加減工作日，或計算 5–7 個工作日等範圍內最早和最晚的日期。可自訂週末和假日。",
       },
     },
   },

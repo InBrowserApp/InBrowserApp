@@ -1,10 +1,10 @@
 import {
-  parseISODateInput as parseCalendarDate,
-  toISODate as toCalendarISODate,
-  toLocalISODate as toISODate,
+  MAX_CALENDAR_DAY_OFFSET,
+  parseISODateInput,
+  toISODate,
 } from "@workspace/calendar-date"
 
-export { toISODate }
+export { parseISODateInput, toISODate }
 
 export type WeekdayIndex = 0 | 1 | 2 | 3 | 4 | 5 | 6
 
@@ -32,23 +32,12 @@ export function normalizeWeekdayList(values: ReadonlyArray<number>) {
   return Array.from(unique).sort((left, right) => left - right)
 }
 
-export function startOfLocalDay(date: Date) {
-  const next = new Date(date.getTime())
-  next.setHours(0, 0, 0, 0)
-  return next
-}
-
+// Inputs represent calendar dates. Midnight and skipped days in a local time
+// zone must not change which weekday or holiday a date represents.
 export function addDays(date: Date, days: number) {
-  const next = new Date(date.getTime())
-
-  next.setDate(next.getDate() + days)
-
+  const next = new Date(date)
+  next.setUTCDate(next.getUTCDate() + days)
   return next
-}
-
-export function parseISODateInput(value: string) {
-  const date = parseCalendarDate(value)
-  return date ? new Date(`${toCalendarISODate(date)}T00:00:00`) : null
 }
 
 export function parseHolidayList(input: string) {
@@ -80,7 +69,7 @@ export function isBusinessDay(
   weekendDays: ReadonlySet<number>,
   holidays: ReadonlySet<string>
 ) {
-  if (weekendDays.has(date.getDay())) {
+  if (weekendDays.has(date.getUTCDay())) {
     return false
   }
 
@@ -97,15 +86,13 @@ export function countBusinessDays(
   }>
 ): BusinessDayCountResult {
   const includeEndpoints = options.includeEndpoints ?? true
-  const normalizedStart = startOfLocalDay(start)
-  const normalizedEnd = startOfLocalDay(end)
-  let rangeStart = normalizedStart
-  let rangeEnd = normalizedEnd
+  let rangeStart = start
+  let rangeEnd = end
   let isReversed = false
 
   if (rangeStart.getTime() > rangeEnd.getTime()) {
-    rangeStart = normalizedEnd
-    rangeEnd = normalizedStart
+    rangeStart = end
+    rangeEnd = start
     isReversed = true
   }
 
@@ -128,7 +115,7 @@ export function countBusinessDays(
 
     totalDays += 1
 
-    if (options.weekendDays.has(cursor.getDay())) {
+    if (options.weekendDays.has(cursor.getUTCDay())) {
       weekendDays += 1
       continue
     }
@@ -159,7 +146,10 @@ export function shiftBusinessDays(
     includeStart?: boolean
   }>
 ) {
-  if (!Number.isFinite(offset)) {
+  if (
+    !Number.isFinite(offset) ||
+    Math.abs(offset) > MAX_CALENDAR_DAY_OFFSET + 1
+  ) {
     return null
   }
 
@@ -167,16 +157,14 @@ export function shiftBusinessDays(
     return null
   }
 
-  const normalizedBase = startOfLocalDay(baseDate)
-
   if (offset === 0) {
-    return normalizedBase
+    return baseDate
   }
 
   const includeStart = options.includeStart ?? false
   const direction = offset > 0 ? 1 : -1
   let remaining = Math.abs(Math.trunc(offset))
-  let cursor = new Date(normalizedBase.getTime())
+  let cursor = baseDate
 
   if (
     includeStart &&
@@ -189,6 +177,26 @@ export function shiftBusinessDays(
     }
   }
 
+  // Leave the final working day for the loop so the result never lands on a weekend.
+  const workdaysPerWeek = 7 - options.weekendDays.size
+  const weeks = Math.floor((remaining - 1) / workdaysPerWeek)
+  if (weeks > 0) {
+    cursor = addDays(cursor, weeks * 7 * direction)
+    remaining -= weeks * workdaysPerWeek
+    for (const value of options.holidays) {
+      const holiday = parseISODateInput(value)
+      if (
+        holiday &&
+        (direction > 0
+          ? holiday > baseDate && holiday <= cursor
+          : holiday < baseDate && holiday >= cursor) &&
+        !options.weekendDays.has(holiday.getUTCDay())
+      ) {
+        remaining += 1
+      }
+    }
+  }
+
   while (remaining > 0) {
     cursor = addDays(cursor, direction)
 
@@ -197,5 +205,7 @@ export function shiftBusinessDays(
     }
   }
 
-  return cursor
+  return cursor.getUTCFullYear() >= 1 && cursor.getUTCFullYear() <= 9999
+    ? cursor
+    : null
 }

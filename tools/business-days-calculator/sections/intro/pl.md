@@ -2,6 +2,12 @@
 
 Dzień roboczy to każdy dzień, który Twój zespół, firma lub klient traktuje jako normalny dzień pracy. W wielu przypadkach oznacza to poniedziałek-piątek bez świąt, ale to narzędzie obsługuje też kalendarze regionalne, niestandardowe weekendy i inne układy tygodnia pracy.
 
+## Ile trwa 5–7 dni roboczych?
+
+Wybierz **Zakres dat** i wpisz **5** oraz **7**. Jeśli zamówienie zostanie wysłane w poniedziałek 2 marca 2026 r., a liczenie rozpocznie się następnego dnia, dostawa jest przewidywana między **poniedziałkiem 9 marca** a **środą 11 marca**. W tym przykładzie pomijamy soboty i niedziele oraz zakładamy, że nie ma dni wolnych.
+
+Jeśli dzień wysyłki ma się liczyć, włącz opcję **Licz datę początkową jako dzień 1**. Ten sam przedział przesunie się na **6–10 marca**. Weekendy i dni wolne nadal nie są liczone, nawet jeśli przypadają w dniu początkowym.
+
 ## Zasady dni roboczych
 
 Zacznij od wyboru, czy chcesz bezpośrednio wskazać wykluczone dni weekendowe, czy dni robocze, które mają być liczone. Następnie dodaj opcjonalne święta w formacie YYYY-MM-DD, aby wynik odpowiadał Twojemu rzeczywistemu harmonogramowi.

@@ -2,6 +2,12 @@
 
 En arbeidsdag er en dag som teamet, virksomheten eller kunden din regner som en vanlig arbeidsdag. I mange tilfeller betyr det mandag til fredag uten helligdager, men dette verktøyet støtter også regionale kalendere, egendefinerte helger og alternative arbeidsuker.
 
+## Hvor lenge er 5–7 arbeidsdager?
+
+Velg **Datointervall** og skriv inn **5** og **7**. Hvis en bestilling sendes mandag 2. mars 2026 og tellingen starter dagen etter, forventes levering mellom **mandag 9. mars** og **onsdag 11. mars**. I eksemplet hoppes lørdager og søndager over, og det er ingen fridager.
+
+Hvis avsendelsesdagen skal telles med, slår du på **Tell startdato som dag 1**. Da flyttes intervallet til **6.–10. mars**. Helger og fridager regnes fortsatt som fridager, også når de faller på startdatoen.
+
 ## Regler for arbeidsdager
 
 Start med å velge om du vil definere hvilke helgedager som skal utelates, eller hvilke arbeidsdager som skal telles. Legg deretter til valgfrie helligdager i formatet YYYY-MM-DD slik at beregningen samsvarer med den faktiske planen din.

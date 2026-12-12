@@ -2,6 +2,12 @@
 
 Un giorno lavorativo è qualsiasi giorno che il tuo team, la tua azienda o il tuo cliente considera operativo. In molti casi significa dal lunedì al venerdì esclusi i festivi, ma questo strumento supporta anche calendari regionali, weekend personalizzati e settimane lavorative alternative.
 
+## Quanto durano 5–7 giorni lavorativi?
+
+Seleziona **Intervallo di date** e inserisci **5** e **7**. Se un ordine viene spedito lunedì 2 marzo 2026 e il conteggio inizia il giorno successivo, la consegna è prevista tra **lunedì 9 marzo** e **mercoledì 11 marzo**. Questo esempio esclude sabato e domenica e presuppone che non ci siano festività.
+
+Se il giorno di spedizione viene contato, attiva **Conta la data di inizio come giorno 1**. Lo stesso intervallo diventa **6–10 marzo**. Weekend e festività restano giorni non lavorativi anche quando coincidono con la data di inizio.
+
 ## Regole dei giorni lavorativi
 
 Inizia scegliendo se vuoi definire direttamente i giorni di weekend esclusi oppure i giorni lavorativi inclusi. Poi aggiungi eventuali festività nel formato YYYY-MM-DD, così il calcolo rispecchia il tuo calendario reale.

@@ -30,12 +30,19 @@ type BusinessDaysCalculatorMessages = Readonly<{
   weekendDaysCountLabel: string
   holidayDaysCountLabel: string
   offsetTitle: string
+  windowLabel: string
+  minimumDaysLabel: string
+  maximumDaysLabel: string
+  earliestDateLabel: string
+  latestDateLabel: string
+  invalidDaysLabel: string
+  reversedDaysLabel: string
+  outsideRangeLabel: string
   baseDateLabel: string
   businessDaysOffsetLabel: string
   includeStartLabel: string
   addLabel: string
   subtractLabel: string
-  resultDateLabel: string
   copyLabel: string
   copiedLabel: string
   weekdaySunShort: string

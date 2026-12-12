@@ -12,6 +12,12 @@ Hãy bắt đầu bằng cách chọn xem bạn muốn xác định trực tiế
 - Ngày nghỉ bổ sung: Nhập mỗi ngày cần bỏ qua trên một dòng. Dùng năm dương lịch, ví dụ `2026-10-16`.
 - Ngày lễ vào cuối tuần đã được loại trừ bởi thiết lập cuối tuần.
 
+## 5–7 ngày làm việc là bao lâu?
+
+Chọn **Khoảng ngày** và nhập **5** và **7**. Nếu đơn hàng được gửi vào thứ Hai, ngày 2 tháng 3 năm 2026, và bắt đầu tính từ ngày hôm sau, đơn hàng dự kiến đến từ **thứ Hai, ngày 9 tháng 3** đến **thứ Tư, ngày 11 tháng 3**. Ví dụ này bỏ qua thứ Bảy và Chủ nhật và giả định không có ngày nghỉ lễ.
+
+Nếu tính cả ngày gửi hàng, hãy bật **Tính ngày bắt đầu là ngày 1**. Khoảng thời gian đó sẽ chuyển thành **ngày 6–10 tháng 3**. Ngày cuối tuần và ngày nghỉ vẫn được coi là ngày nghỉ ngay cả khi trùng với ngày bắt đầu.
+
 ## Tính ngày làm việc theo lịch nghỉ của ngân hàng Thái Lan
 
 Trong mục **Lịch ngày nghỉ**, chọn **Tổ chức tài chính Thái Lan** để dùng những ngày nghỉ áp dụng trên toàn quốc do [Ngân hàng Trung ương Thái Lan](https://www.bot.or.th/en/financial-institutions-holiday.html) công bố cho năm 2026 và 2027. Lịch có sẵn này áp dụng cho các tổ chức tài chính và tổ chức tài chính chuyên biệt. Cơ quan nhà nước, người sử dụng lao động và từng chi nhánh có thể theo lịch khác. Nhập ngày nghỉ riêng trong mục **Ngày nghỉ bổ sung**. Nếu một ngày xuất hiện ở cả hai nơi, ngày đó chỉ bị loại trừ một lần.
