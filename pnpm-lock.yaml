@@ -771,8 +771,8 @@ catalogs:
       specifier: ^0.15.2
       version: 0.15.2
     '@types/leaflet':
-      specifier: ^1.9.22
-      version: 1.9.22
+      specifier: ^1.9.23
+      version: 1.9.23
     '@types/lz4js':
       specifier: 0.2.2
       version: 0.2.2
@@ -5372,7 +5372,7 @@ importers:
         version: 7946.0.16
       '@types/leaflet':
         specifier: 'catalog:'
-        version: 1.9.22
+        version: 1.9.23
       '@types/topojson-client':
         specifier: 'catalog:'
         version: 3.1.5
@@ -34140,8 +34140,8 @@ packages:
   '@types/jmespath@0.15.2':
     resolution: {integrity: sha512-pegh49FtNsC389Flyo9y8AfkVIZn9MMPE9yJrO9svhq6Fks2MwymULWjZqySuxmctd3ZH4/n7Mr98D+1Qo5vGA==}
 
-  '@types/leaflet@1.9.22':
-    resolution: {integrity: sha512-h3lhECYEKDasG7LFHu+GiHqAvsgLuQvlJvVZzJDGONo3sEL+wUOqSFLnwkZlK0qVxnxbuGFW8iBlJNYs5wgndA==}
+  '@types/leaflet@1.9.23':
+    resolution: {integrity: sha512-rpvCoR7fQ2I4tFGIDjuyRAXl25e9YiJ9eE7AdJY5aJF8tkgg4ph3fRb9zafM6ZB1YO5LYziZQwh/vW3IOat/+Q==}
 
   '@types/lz4js@0.2.2':
     resolution: {integrity: sha512-pqXfoJ2AwllcLTf1Nia0+HT1KHj8z4wWo3bBP6vn7Aen5ySywBqrh/u1TyBwWxuKDS+mPzVHkPbHivqZEfk6pA==}
@@ -44672,7 +44672,7 @@ snapshots:
 
   '@types/jmespath@0.15.2': {}
 
-  '@types/leaflet@1.9.22':
+  '@types/leaflet@1.9.23':
     dependencies:
       '@types/geojson': 7946.0.16
 
