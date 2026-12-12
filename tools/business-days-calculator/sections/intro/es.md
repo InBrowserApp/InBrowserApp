@@ -2,6 +2,12 @@
 
 Un día hábil es cualquier día que tu equipo, empresa o cliente considera laborable. En muchos casos eso significa de lunes a viernes sin festivos, pero esta herramienta también admite calendarios regionales, fines de semana personalizados y semanas laborales alternativas.
 
+## ¿Cuánto son 5–7 días hábiles?
+
+Selecciona **Intervalo de fechas** e introduce **5** y **7**. Si un pedido se envía el lunes 2 de marzo de 2026 y el cómputo comienza al día siguiente, se espera que llegue entre el **lunes 9 de marzo** y el **miércoles 11 de marzo**. Este ejemplo excluye sábados y domingos y supone que no hay festivos.
+
+Si se cuenta el día del envío, activa **Contar la fecha de inicio como día 1**. El mismo plazo pasa a ser del **6 al 10 de marzo**. Los fines de semana y festivos siguen siendo días no laborables, incluso si coinciden con la fecha de inicio.
+
 ## Reglas de días hábiles
 
 Empieza eligiendo si quieres definir directamente los días de fin de semana excluidos o los días laborables incluidos. Después añade festivos opcionales en formato YYYY-MM-DD para que el cálculo coincida con tu calendario real.

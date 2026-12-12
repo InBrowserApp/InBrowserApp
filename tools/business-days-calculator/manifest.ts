@@ -5,5 +5,14 @@ export const tool = defineTool({
   relatedGroups: ["date-calculations"],
   relatedTools: ["date-age-calculator", "random-date-generator"],
   icon: "calendar-days",
-  tags: ["time", "date", "business-day", "calculator", "holiday", "schedule"],
+  tags: [
+    "time",
+    "date",
+    "business-day",
+    "calculator",
+    "holiday",
+    "schedule",
+    "delivery-date",
+    "date-range",
+  ],
 })

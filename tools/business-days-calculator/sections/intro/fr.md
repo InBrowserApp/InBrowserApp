@@ -2,6 +2,12 @@
 
 Un jour ouvré est tout jour que votre équipe, votre entreprise ou votre client considère comme travaillé. Dans beaucoup de cas, cela correspond au lundi au vendredi hors jours fériés, mais cet outil prend aussi en charge les calendriers régionaux, les week-ends personnalisés et les semaines de travail alternatives.
 
+## Combien de temps représentent 5 à 7 jours ouvrés ?
+
+Sélectionnez **Plage de dates** et saisissez **5** et **7**. Si une commande est expédiée le lundi 2 mars 2026 et que le décompte commence le lendemain, sa livraison est prévue entre le **lundi 9 mars** et le **mercredi 11 mars**. Cet exemple exclut les samedis et dimanches et suppose qu’il n’y a pas de jours fériés.
+
+Si le jour d’expédition compte, activez **Compter la date de départ comme jour 1**. La même plage devient alors du **6 au 10 mars**. Les week-ends et jours fériés restent des jours non travaillés, même lorsqu’ils tombent à la date de départ.
+
 ## Règles des jours ouvrés
 
 Commencez par choisir si vous voulez définir directement les jours de week-end exclus ou les jours ouvrés inclus. Ajoutez ensuite des jours fériés facultatifs au format YYYY-MM-DD pour que le calcul reflète votre calendrier réel.

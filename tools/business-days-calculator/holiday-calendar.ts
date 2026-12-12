@@ -55,5 +55,7 @@ export function describeCalendarYears(lang: string) {
     calendar: lang === "th" ? "buddhist" : "gregory",
     timeZone: "UTC",
     year: "numeric",
-  }).formatRange(new Date(firstDate), new Date(lastDate))
+  })
+    .formatRange(new Date(firstDate), new Date(lastDate))
+    .replace(/\s+/gu, " ")
 }

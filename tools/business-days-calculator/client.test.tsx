@@ -314,6 +314,15 @@ describe("BusinessDaysCalculatorClient", () => {
       }
     )
 
+    expect(screen.getByRole("alert").textContent).toBe(
+      messages.invalidDaysLabel
+    )
+    fireEvent.change(
+      within(offsetCard).getByTestId("business-days-offset-input"),
+      {
+        target: { value: "0" },
+      }
+    )
     await waitFor(() => {
       expect(
         within(countCard).getByTestId("business-days-result").textContent
@@ -325,5 +334,81 @@ describe("BusinessDaysCalculatorClient", () => {
         within(offsetCard).getByTestId("subtract-date-result").textContent
       ).toBe("2026-04-23")
     })
+  })
+  test("shows both delivery dates using the same start and holiday rules", () => {
+    window.localStorage.setItem(STORAGE_KEYS.baseDate, "2026-03-02")
+    render(<BusinessDaysCalculatorClient lang="en" messages={messages} />)
+    fireEvent.click(screen.getByRole("radio", { name: messages.windowLabel }))
+    const earliest = screen.getByTestId("earliest-date-result")
+    const latest = screen.getByTestId("latest-date-result")
+    expect(earliest.textContent).toBe("2026-03-09")
+    expect(latest.textContent).toBe("2026-03-11")
+    fireEvent.click(
+      screen.getByRole("switch", { name: messages.includeStartLabel })
+    )
+    expect(earliest.textContent).toBe("2026-03-06")
+    expect(latest.textContent).toBe("2026-03-10")
+    fireEvent.change(screen.getByTestId("holiday-input"), {
+      target: { value: "2026-03-06" },
+    })
+    expect(earliest.textContent).toBe("2026-03-09")
+    expect(latest.textContent).toBe("2026-03-11")
+    fireEvent.click(screen.getByRole("radio", { name: messages.offsetTitle }))
+    expect(screen.getByTestId("subtract-date-result").textContent).toBe(
+      "2026-02-24"
+    )
+  })
+
+  test("warns when only the earliest result is available outside the preset years", () => {
+    window.localStorage.setItem(STORAGE_KEYS.thaiHolidayCalendar, "true")
+    window.localStorage.setItem(STORAGE_KEYS.baseDate, "2028-01-02")
+    render(<BusinessDaysCalculatorClient lang="en" messages={messages} />)
+    fireEvent.click(screen.getByRole("radio", { name: messages.windowLabel }))
+    fireEvent.change(screen.getByLabelText(messages.maximumDaysLabel), {
+      target: { value: "100000000" },
+    })
+    const card = within(screen.getByTestId("business-days-offset-card"))
+    expect(card.getByRole("status").textContent).toContain("extends beyond")
+    expect(
+      card.getByRole("button", { name: "Copy Earliest date" })
+    ).toHaveProperty("disabled", false)
+    expect(
+      card.getByRole("button", { name: "Copy Latest date" })
+    ).toHaveProperty("disabled", true)
+  })
+
+  test("recovers from invalid ranges and allows equal bounds, including zero", () => {
+    window.localStorage.setItem(STORAGE_KEYS.baseDate, "2026-03-02")
+    render(<BusinessDaysCalculatorClient lang="en" messages={messages} />)
+    fireEvent.click(screen.getByRole("radio", { name: messages.windowLabel }))
+    const low = screen.getByLabelText(messages.minimumDaysLabel)
+    const high = screen.getByLabelText(messages.maximumDaysLabel)
+    const earliest = screen.getByTestId("earliest-date-result")
+    const latest = screen.getByTestId("latest-date-result")
+    for (const value of ["", "0.5", "-1"]) {
+      fireEvent.change(high, { target: { value } })
+      expect(screen.getByRole("alert").textContent).toBe(
+        messages.invalidDaysLabel
+      )
+      expect(latest.textContent).toBe("—")
+    }
+    fireEvent.change(high, { target: { value: "0" } })
+    expect(screen.getByRole("alert").textContent).toBe(
+      messages.reversedDaysLabel
+    )
+    expect(earliest.textContent).toBe("—")
+    fireEvent.change(low, { target: { value: "0" } })
+    expect(screen.queryByRole("alert")).toBeNull()
+    expect(earliest.textContent).toBe("2026-03-02")
+    expect(latest.textContent).toBe("2026-03-02")
+    fireEvent.change(high, { target: { value: "999999999999" } })
+    expect(screen.getByRole("alert").textContent).toBe(
+      messages.outsideRangeLabel
+    )
+    expect(latest.textContent).toBe("—")
+    fireEvent.change(screen.getByTestId("base-date-input"), {
+      target: { value: "" },
+    })
+    expect(earliest.textContent).toBe("—")
   })
 })

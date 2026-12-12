@@ -12,6 +12,12 @@ Mulailah dengan memilih apakah Anda ingin langsung menentukan hari akhir pekan y
 - Hari libur tambahan: Masukkan tanggal lain yang ingin dilewati, satu per baris. Gunakan tahun Masehi, misalnya `2026-10-16`.
 - Hari libur pada akhir pekan sudah dikecualikan oleh pengaturan akhir pekan.
 
+## Berapa lama 5–7 hari kerja?
+
+Pilih **Rentang tanggal** dan masukkan **5** dan **7**. Jika pesanan dikirim pada Senin, 2 Maret 2026, dan penghitungan dimulai keesokan harinya, pesanan diperkirakan tiba antara **Senin, 9 Maret** dan **Rabu, 11 Maret**. Contoh ini melewati Sabtu dan Minggu serta mengasumsikan tidak ada hari libur.
+
+Jika hari pengiriman ikut dihitung, aktifkan **Hitung tanggal mulai sebagai hari ke-1**. Rentang yang sama bergeser menjadi **6–10 Maret**. Akhir pekan dan hari libur tetap dianggap hari libur, bahkan jika jatuh pada tanggal mulai.
+
 ## Menghitung hari kerja dengan kalender libur bank di Thailand
 
 Di **Kalender hari libur**, pilih **Lembaga keuangan Thailand** untuk menggunakan tanggal libur yang ditetapkan [Bank Sentral Thailand](https://www.bot.or.th/en/financial-institutions-holiday.html) untuk 2026 dan 2027. Kalender ini berlaku untuk lembaga keuangan dan lembaga keuangan khusus di seluruh Thailand. Kantor pemerintah, perusahaan, dan cabang tertentu mungkin memiliki jadwal berbeda. Masukkan tanggal tutup lainnya di **Hari libur tambahan**. Jika tanggal yang sama muncul di kedua daftar, tanggal tersebut hanya dikecualikan sekali.

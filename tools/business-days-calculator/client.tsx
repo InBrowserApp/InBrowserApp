@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useState } from "react"
 
+import { toLocalISODate } from "@workspace/calendar-date"
+
 import { RulesCard } from "./components/rules-card"
 import { RangeCard } from "./components/range-card"
 import { OffsetCard } from "./components/offset-card"
@@ -14,8 +16,6 @@ import {
   normalizeWeekdayList,
   parseHolidayList,
   parseISODateInput,
-  shiftBusinessDays,
-  startOfLocalDay,
   toISODate,
   weekdayOrder,
 } from "./core/business-days"
@@ -34,16 +34,6 @@ type BusinessDaysCalculatorClientProps = Readonly<{
   lang: string
   messages: BusinessDaysCalculatorMessages
 }>
-
-function parseNonNegativeInteger(value: string) {
-  const parsed = Number(value)
-
-  if (!Number.isFinite(parsed) || parsed < 0) {
-    return 0
-  }
-
-  return Math.trunc(parsed)
-}
 
 function BusinessDaysCalculatorClient({
   lang,
@@ -64,9 +54,8 @@ function BusinessDaysCalculatorClient({
   const [useThaiCalendar, setUseThaiCalendar] = useState(false)
 
   useEffect(() => {
-    const today = startOfLocalDay(new Date())
-    const defaultStartDate = toISODate(today)
-    const defaultEndDate = toISODate(addDays(today, 14))
+    const defaultStartDate = toLocalISODate(new Date())
+    const defaultEndDate = toISODate(addDays(new Date(defaultStartDate), 14))
 
     setStartDate(readStoredString(STORAGE_KEYS.startDate, defaultStartDate))
     setEndDate(readStoredString(STORAGE_KEYS.endDate, defaultEndDate))
@@ -159,9 +148,6 @@ function BusinessDaysCalculatorClient({
     [startDate]
   )
   const endDateValue = useMemo(() => parseISODateInput(endDate), [endDate])
-  const baseDateValue = useMemo(() => parseISODateInput(baseDate), [baseDate])
-  const offsetValue = parseNonNegativeInteger(dayOffset)
-
   const countResult = useMemo(() => {
     if (!startDateValue || !endDateValue) {
       return null
@@ -192,47 +178,6 @@ function BusinessDaysCalculatorClient({
     }
   }
 
-  const addDate = useMemo(() => {
-    if (!baseDateValue || !hasWorkingDays) {
-      return ""
-    }
-
-    const result = shiftBusinessDays(baseDateValue, offsetValue, {
-      weekendDays: weekendSet,
-      holidays,
-      includeStart,
-    })
-
-    return result ? toISODate(result) : ""
-  }, [
-    baseDateValue,
-    hasWorkingDays,
-    holidays,
-    includeStart,
-    offsetValue,
-    weekendSet,
-  ])
-  const subtractDate = useMemo(() => {
-    if (!baseDateValue || !hasWorkingDays) {
-      return ""
-    }
-
-    const result = shiftBusinessDays(baseDateValue, -offsetValue, {
-      weekendDays: weekendSet,
-      holidays,
-      includeStart,
-    })
-
-    return result ? toISODate(result) : ""
-  }, [
-    baseDateValue,
-    hasWorkingDays,
-    holidays,
-    includeStart,
-    offsetValue,
-    weekendSet,
-  ])
-
   function handleSelectedDaysChange(values: WeekdayIndex[]) {
     const normalized = normalizeWeekdayList(values)
 
@@ -245,6 +190,33 @@ function BusinessDaysCalculatorClient({
 
   return (
     <div className="grid gap-6 xl:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]">
+      <div className="grid gap-6">
+        <OffsetCard
+          messages={messages}
+          baseDate={baseDate}
+          dayOffset={dayOffset}
+          includeStart={includeStart}
+          weekendDays={weekendSet}
+          holidays={holidays}
+          calendarNotice={useThaiCalendar ? calendarNotice : undefined}
+          onBaseDateChange={setBaseDate}
+          onDayOffsetChange={setDayOffset}
+          onIncludeStartChange={setIncludeStart}
+        />
+
+        <RangeCard
+          messages={messages}
+          startDate={startDate}
+          endDate={endDate}
+          includeEndpoints={includeEndpoints}
+          result={countResult}
+          calendarNotice={rangeCalendarNotice}
+          onStartDateChange={setStartDate}
+          onEndDateChange={setEndDate}
+          onIncludeEndpointsChange={setIncludeEndpoints}
+        />
+      </div>
+
       <RulesCard
         lang={lang}
         messages={messages}
@@ -262,41 +234,6 @@ function BusinessDaysCalculatorClient({
         onHolidayInputChange={setHolidayInput}
         onCalendarChange={setUseThaiCalendar}
       />
-
-      <div className="grid gap-6">
-        <RangeCard
-          messages={messages}
-          startDate={startDate}
-          endDate={endDate}
-          includeEndpoints={includeEndpoints}
-          result={countResult}
-          calendarNotice={rangeCalendarNotice}
-          onStartDateChange={setStartDate}
-          onEndDateChange={setEndDate}
-          onIncludeEndpointsChange={setIncludeEndpoints}
-        />
-
-        <OffsetCard
-          messages={messages}
-          baseDate={baseDate}
-          dayOffset={dayOffset}
-          includeStart={includeStart}
-          hasWorkingDays={hasWorkingDays}
-          addDate={addDate}
-          subtractDate={subtractDate}
-          calendarNotice={
-            useThaiCalendar &&
-            addDate &&
-            subtractDate &&
-            [baseDate, addDate, subtractDate].some(isOutsideCalendar)
-              ? calendarNotice
-              : undefined
-          }
-          onBaseDateChange={setBaseDate}
-          onDayOffsetChange={setDayOffset}
-          onIncludeStartChange={setIncludeStart}
-        />
-      </div>
     </div>
   )
 }

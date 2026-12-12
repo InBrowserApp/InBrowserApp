@@ -2,6 +2,12 @@
 
 Um dia útil é qualquer dia que a sua equipa, empresa ou cliente considera como dia normal de trabalho. Em muitos casos isso significa de segunda a sexta, sem feriados, mas esta ferramenta também suporta calendários regionais, fins de semana personalizados e semanas de trabalho alternativas.
 
+## Quanto tempo são 5–7 dias úteis?
+
+Selecione **Intervalo de datas** e introduza **5** e **7**. Se uma encomenda for enviada na segunda-feira, 2 de março de 2026, e a contagem começar no dia seguinte, a entrega está prevista entre **segunda-feira, 9 de março** e **quarta-feira, 11 de março**. Este exemplo exclui sábados e domingos e pressupõe que não há feriados.
+
+Se o dia do envio contar, ative **Contar a data de início como dia 1**. O mesmo prazo passa a ser de **6 a 10 de março**. Os fins de semana e feriados continuam a ser dias não úteis, mesmo quando coincidem com a data de início.
+
 ## Regras de dias úteis
 
 Comece por escolher se quer definir diretamente os dias de fim de semana excluídos ou os dias úteis incluídos. Depois adicione feriados opcionais no formato YYYY-MM-DD para que o cálculo acompanhe o seu calendário real.

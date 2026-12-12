@@ -2,6 +2,12 @@
 
 A business day is any day your team, company, or client treats as a working day. For many schedules that means Monday through Friday without public holidays, but this calculator can also model regional calendars, custom weekends, or alternative workweeks.
 
+## How long is 5–7 business days?
+
+Select **Date range** and enter **5** and **7**. If an order ships on Monday, March 2, 2026, and counting starts the next day, delivery is expected between **Monday, March 9** and **Wednesday, March 11**. This example skips Saturdays and Sundays and assumes no holidays.
+
+If the shipping day counts, turn on **Count start date as day 1**. The same window moves to **March 6–10**. Weekends and holidays still count as days off, even when they fall on the start date.
+
 ## Business Day Rules
 
 Start by choosing whether you want to define excluded weekend days or included working days directly. Then add optional holidays in YYYY-MM-DD format so the calculation matches your actual operating schedule.

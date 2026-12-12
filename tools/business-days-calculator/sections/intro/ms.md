@@ -12,6 +12,12 @@ Mulakan dengan memilih sama ada anda mahu menetapkan hari hujung minggu yang dik
 - Cuti tambahan: Masukkan tarikh lain yang perlu dikecualikan, satu tarikh setiap baris. Gunakan tahun dalam kalendar Gregorius, contohnya `2026-10-16`.
 - Cuti hujung minggu sudah dikecualikan oleh tetapan hujung minggu.
 
+## Berapa lamakah 5–7 hari bekerja?
+
+Pilih **Julat tarikh** dan masukkan **5** dan **7**. Jika pesanan dihantar pada hari Isnin, 2 Mac 2026, dan kiraan bermula pada hari berikutnya, pesanan dijangka tiba antara **Isnin, 9 Mac** dan **Rabu, 11 Mac**. Contoh ini tidak mengira Sabtu dan Ahad serta mengandaikan tiada cuti.
+
+Jika hari penghantaran turut dikira, hidupkan **Kira tarikh mula sebagai hari 1**. Julat yang sama beralih kepada **6–10 Mac**. Hujung minggu dan cuti tetap dianggap hari tidak bekerja walaupun jatuh pada tarikh mula.
+
 ## Kira hari bekerja mengikut cuti bank di Thailand
 
 Di bawah **Kalendar cuti**, pilih **Institusi kewangan Thailand** untuk menggunakan tarikh cuti bagi seluruh negara yang diterbitkan oleh [Bank of Thailand](https://www.bot.or.th/en/financial-institutions-holiday.html) untuk tahun 2026 dan 2027. Kalendar ini terpakai kepada institusi kewangan dan institusi kewangan khusus. Pejabat kerajaan, majikan tertentu dan sesetengah cawangan mungkin mengikut jadual yang berbeza. Masukkan tarikh penutupan lain di bawah **Cuti tambahan**. Tarikh yang sama hanya dikecualikan sekali, walaupun tersenarai di kedua-dua tempat.

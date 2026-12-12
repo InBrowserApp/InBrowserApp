@@ -2,6 +2,12 @@
 
 İş günü, ekibinizin, şirketinizin veya müşterinizin normal çalışma günü olarak kabul ettiği herhangi bir gündür. Çoğu durumda bu, resmî tatiller hariç Pazartesi-Cuma anlamına gelir; ancak bu araç bölgesel takvimleri, özel hafta sonlarını ve alternatif çalışma haftalarını da destekler.
 
+## 5–7 iş günü ne kadar sürer?
+
+**Tarih aralığı** seçeneğini seçip **5** ve **7** girin. Bir sipariş 2 Mart 2026 Pazartesi günü gönderilir ve sayım ertesi gün başlarsa teslimatın **9 Mart Pazartesi** ile **11 Mart Çarşamba** arasında yapılması beklenir. Bu örnekte cumartesi ve pazar günleri atlanır ve tatil günü olmadığı varsayılır.
+
+Gönderim günü de sayılacaksa **Başlangıç tarihini 1. gün say** seçeneğini açın. Aynı aralık **6–10 Mart** olur. Hafta sonları ve tatiller, başlangıç tarihine denk gelseler bile iş günü olarak sayılmaz.
+
 ## İş günü kuralları
 
 Önce, hariç tutulacak hafta sonu günlerini mi yoksa sayılacak iş günlerini mi doğrudan tanımlamak istediğinizi seçin. Ardından YYYY-MM-DD biçiminde isteğe bağlı tatilleri ekleyin; böylece hesaplama gerçek çalışma takviminize uyar.

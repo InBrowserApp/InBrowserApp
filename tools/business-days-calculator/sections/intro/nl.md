@@ -2,6 +2,12 @@
 
 Een werkdag is elke dag die jouw team, bedrijf of klant als gewone werkdag beschouwt. In veel gevallen betekent dat maandag tot en met vrijdag zonder feestdagen, maar deze tool ondersteunt ook regionale kalenders, aangepaste weekenden en alternatieve werkweken.
 
+## Hoe lang is 5–7 werkdagen?
+
+Selecteer **Datumbereik** en voer **5** en **7** in. Als een bestelling op maandag 2 maart 2026 wordt verzonden en je vanaf de volgende dag telt, wordt de levering verwacht tussen **maandag 9 maart** en **woensdag 11 maart**. In dit voorbeeld tellen zaterdag en zondag niet mee en zijn er geen feestdagen.
+
+Telt de verzenddag mee, schakel dan **Startdatum als dag 1 tellen** in. Dezelfde periode verschuift dan naar **6–10 maart**. Weekenden en feestdagen blijven vrije dagen, ook als ze op de startdatum vallen.
+
 ## Werkdagenregels
 
 Begin met kiezen of je direct de uitgesloten weekenddagen of juist de mee te tellen werkdagen wilt definiëren. Voeg daarna optionele feestdagen toe in het formaat YYYY-MM-DD, zodat de berekening aansluit op je echte planning.

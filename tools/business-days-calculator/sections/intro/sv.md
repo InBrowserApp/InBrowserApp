@@ -2,6 +2,12 @@
 
 En arbetsdag är varje dag som ditt team, företag eller din kund räknar som en vanlig arbetsdag. I många fall betyder det måndag till fredag utan helgdagar, men det här verktyget stödjer också regionala kalendrar, anpassade helger och alternativa arbetsveckor.
 
+## Hur lång tid är 5–7 arbetsdagar?
+
+Välj **Datumintervall** och ange **5** och **7**. Om en beställning skickas måndagen den 2 mars 2026 och räkningen börjar nästa dag, väntas leveransen mellan **måndagen den 9 mars** och **onsdagen den 11 mars**. I exemplet hoppas lördagar och söndagar över och inga helgdagar infaller.
+
+Om avsändningsdagen ska räknas med, aktivera **Räkna startdatum som dag 1**. Då flyttas samma intervall till **6–10 mars**. Helger och helgdagar är fortfarande lediga dagar, även när de infaller på startdatumet.
+
 ## Regler för arbetsdagar
 
 Börja med att välja vilka veckodagar som ska räknas som helg eller arbetsdag. Lägg sedan till valfria helgdagar i formatet YYYY-MM-DD så att beräkningen matchar din verkliga planering.
