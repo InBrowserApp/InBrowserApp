@@ -26,7 +26,7 @@
   "totalDaysLabel": "Gesamttage",
   "weekendDaysCountLabel": "Wochenenden",
   "holidayDaysCountLabel": "Feiertage (Werktage)",
-  "offsetTitle": "Arbeitstage ±",
+  "offsetTitle": "Arbeitstage addieren oder abziehen",
   "windowLabel": "Zeitraum",
   "minimumDaysLabel": "Mindestanzahl an Arbeitstagen",
   "maximumDaysLabel": "Höchstanzahl an Arbeitstagen",

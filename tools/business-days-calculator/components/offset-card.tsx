@@ -158,7 +158,7 @@ function OffsetCard({
           }}
           aria-label={messages.meta.name}
           spacing={1}
-          className="grid w-full grid-cols-2 rounded-xl bg-muted/60 p-1"
+          className="grid w-full grid-cols-1 rounded-xl bg-muted/60 p-1 min-[380px]:grid-cols-2"
         >
           <ToggleGroupItem value="offset" className={modeStyle}>
             {messages.offsetTitle}

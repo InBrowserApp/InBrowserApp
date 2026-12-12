@@ -37,7 +37,7 @@ Nutze diesen Bereich, wenn du die Gesamtzahl der Arbeitstage in einem Zeitraum b
 - Wochenenden
 - Feiertage (Werktage)
 
-## Arbeitstage ±
+## Arbeitstage addieren oder abziehen
 
 Nutze diesen Bereich, wenn du bereits ein Basisdatum hast und ein Fälligkeitsdatum, Follow-up-Datum oder SLA-Ziel brauchst. Es gelten dieselben Regeln für Wochenenden und Feiertage wie im Bereichsrechner, damit beide Ergebnisse konsistent bleiben.
 
