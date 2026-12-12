@@ -23,7 +23,7 @@ export function useWorkerTask<Input, Output>(createWorker: () => Worker) {
         cancel()
         onReply(data)
       }
-      worker.onerror = () => {
+      worker.onerror = worker.onmessageerror = () => {
         if (active.current !== worker) return
         cancel()
         onError()

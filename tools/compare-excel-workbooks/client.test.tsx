@@ -16,6 +16,7 @@ class TestWorker {
   }
   onmessage!: (event: { data: Reply }) => void
   onerror!: () => void
+  onmessageerror!: () => void
   postMessage = vi.fn()
   terminate = vi.fn()
   respond(data: Reply) {
@@ -80,6 +81,9 @@ test("cancels stale comparisons and recovers from invalid files and worker error
   screen.getByText(m.invalid)
   select(1)
   act(() => TestWorker.latest.onerror())
+  screen.getByText(m.failed)
+  select(1)
+  act(() => TestWorker.latest.onmessageerror())
   screen.getByText(m.failed)
   select(0)
   TestWorker.latest.respond({ csv, differences: [] })
