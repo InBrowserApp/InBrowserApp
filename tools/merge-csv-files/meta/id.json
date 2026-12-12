@@ -1,0 +1,4 @@
+{
+  "name": "Gabungkan file CSV",
+  "description": "Gabungkan file CSV dan TSV menjadi satu CSV dengan satu baris header. Cocokkan kolom berdasarkan nama, atur urutan file, pratinjau baris, dan sertakan nama file sumber jika diperlukan."
+}

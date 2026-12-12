@@ -1,0 +1,4 @@
+{
+  "name": "CSV-Dateien zusammenführen",
+  "description": "CSV- und TSV-Dateien mit einer einzigen Kopfzeile zu einer CSV-Datei kombinieren. Spalten nach Namen zuordnen, Dateien sortieren, Zeilen prüfen und optional den Quelldateinamen aufnehmen."
+}

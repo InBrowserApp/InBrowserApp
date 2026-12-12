@@ -25,7 +25,8 @@ export type CsvDocument = {
 export function readCsv(
   bytes: Uint8Array,
   fileName: string,
-  separator?: string
+  separator?: string,
+  skipBlankLines = false
 ): CsvDocument {
   const encoding =
     bytes[0] === 0xff && bytes[1] === 0xfe
@@ -37,7 +38,32 @@ export function readCsv(
     fatal: true,
     ignoreBOM: true,
   }).decode(bytes)
-  return parseCsv(text, fileName, encoding, separator)
+  return parseCsv(text, fileName, encoding, separator, skipBlankLines)
+}
+
+export function readCsvTable(
+  bytes: Uint8Array,
+  filename: string,
+  { skipBlankLines = false } = {}
+) {
+  if (/\.tsv$/i.test(filename))
+    return readCsv(bytes, filename, undefined, skipBlankLines)
+  try {
+    const comma = readCsv(bytes, filename, ",", skipBlankLines)
+    const width = comma.rows[0]!.length
+    // Prefer a consistent comma-delimited table over a guess based on other punctuation.
+    if (
+      !comma.format.directive &&
+      width > 1 &&
+      comma.rows.every(
+        (row) => row.length === width || (row.length === 1 && row[0] === "")
+      )
+    )
+      return comma
+  } catch {
+    // A different delimiter can make valid quoted fields unparseable as comma CSV.
+  }
+  return readCsv(bytes, filename, undefined, skipBlankLines)
 }
 
 function detectDelimiter(body: string) {
@@ -74,7 +100,8 @@ export function parseCsv(
   text: string,
   fileName = "",
   encoding: Encoding = "utf-8",
-  separator?: string
+  separator?: string,
+  skipBlankLines = false
 ): CsvDocument {
   const bom = text.startsWith("\uFEFF")
   if (bom) text = text.slice(1)
@@ -86,7 +113,12 @@ export function parseCsv(
   const namedTsv = /\.tsv$/i.test(fileName)
   const delimiter =
     separator ?? directive?.[1] ?? (namedTsv ? "\t" : detectDelimiter(body))
-  const normalized = normalizeCsvRecordEndings(body, [delimiter])
+  const normalized = normalizeCsvRecordEndings(
+    body,
+    [delimiter],
+    skipBlankLines
+  )
+  if (!normalized.text) throw new Error("empty")
   const { linebreak } = normalized
   const result = Papa.parse<string[]>(normalized.text, {
     delimiter,

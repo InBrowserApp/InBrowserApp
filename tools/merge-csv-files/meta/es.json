@@ -1,0 +1,4 @@
+{
+  "name": "Combinar archivos CSV",
+  "description": "Combina archivos CSV y TSV en un solo CSV con una única fila de encabezados. Relaciona columnas por nombre, cambia el orden de los archivos, previsualiza las filas e incluye opcionalmente el nombre del archivo de origen."
+}

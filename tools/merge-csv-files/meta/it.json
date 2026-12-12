@@ -1,0 +1,4 @@
+{
+  "name": "Unire file CSV",
+  "description": "Combina file CSV e TSV in un unico CSV con una sola riga di intestazione. Abbina le colonne per nome, riordina i file, visualizza l’anteprima delle righe e includi facoltativamente il nome del file di origine."
+}

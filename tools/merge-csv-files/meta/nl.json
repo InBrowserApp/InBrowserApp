@@ -1,0 +1,4 @@
+{
+  "name": "CSV-bestanden samenvoegen",
+  "description": "Combineer CSV- en TSV-bestanden tot één CSV met één koprij. Koppel kolommen op naam, wijzig de bestandsvolgorde, bekijk de rijen en voeg eventueel de bronbestandsnaam toe."
+}

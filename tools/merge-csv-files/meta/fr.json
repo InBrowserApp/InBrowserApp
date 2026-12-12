@@ -1,0 +1,4 @@
+{
+  "name": "Fusionner des fichiers CSV",
+  "description": "Combinez des fichiers CSV et TSV en un seul CSV avec une ligne d’en-tête. Faites correspondre les colonnes par nom, réordonnez les fichiers, prévisualisez les lignes et incluez si besoin le nom du fichier source."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Gộp tệp CSV",
+  "description": "Gộp các tệp CSV và TSV thành một tệp CSV có một hàng tiêu đề. Khớp cột theo tên, sắp xếp lại tệp, xem trước các hàng và tùy chọn thêm tên tệp nguồn."
+}
