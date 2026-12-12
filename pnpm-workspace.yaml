@@ -410,7 +410,7 @@ catalog:
   openpgp: ^6.3.2
   otpauth: ^9.6.0
   oxfmt: ^0.79.0
-  oxlint: ^1.94.0
+  oxlint: ^1.97.0
   papaparse: ^5.7.1
   packageurl-js: 2.0.1
   parse5: ^8.1.1
