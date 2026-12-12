@@ -54,7 +54,7 @@ catalog:
   mapshaper: 0.8.14
   mproj: 0.1.6
   geographiclib-geodesic: 2.2.0
-  "@loaders.gl/pointclouds": 5.0.5
+  "@loaders.gl/pointclouds": 5.0.7
   topojson-client: ^3.1.0
   topojson-server: 3.0.1
   "@types/topojson-server": 3.0.4
