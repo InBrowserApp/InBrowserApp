@@ -28,9 +28,8 @@ import {
   type ParseError,
 } from "./core/checksum"
 
-export type ChecksumMessages = typeof import("./messages/en.json")
+import type { Props } from "./types"
 
-type Props = Readonly<{ lang: string; messages: ChecksumMessages }>
 type State =
   | { kind: "idle" }
   | { kind: "working"; progress: number }

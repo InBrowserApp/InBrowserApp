@@ -1,7 +1,7 @@
 import { hashFile, parseLine, type Checksum } from "./checksum"
 
 type Listed = Checksum & { path: string }
-export type Check = Listed & {
+type Check = Listed & {
   status: "matched" | "different" | "missing" | "unreadable"
   computed?: string
 }

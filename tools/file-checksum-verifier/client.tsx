@@ -5,11 +5,10 @@ import {
   TabsTrigger,
 } from "@workspace/ui/components/ui/tabs"
 import { FileCheck, Folder } from "@workspace/ui/icons"
-import SingleFile, { type ChecksumMessages } from "./single-file"
+import SingleFile from "./single-file"
 import { Batch } from "./batch"
 
-export type { ChecksumMessages }
-export type Props = { lang: string; messages: ChecksumMessages }
+import type { Props } from "./types"
 
 export default function ChecksumVerifier(props: Props) {
   const { messages: m } = props

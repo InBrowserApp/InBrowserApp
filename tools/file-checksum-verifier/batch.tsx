@@ -7,7 +7,7 @@ import { FolderInput, FileCheck, FileText, Upload } from "@workspace/ui/icons"
 
 import { verifyList } from "./core/list"
 import { BatchReport } from "./report"
-import type { Props } from "./client"
+import type { Props } from "./types"
 
 type State =
   | Awaited<ReturnType<typeof verifyList>>

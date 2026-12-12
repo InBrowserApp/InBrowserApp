@@ -4,7 +4,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Card, CardContent } from "@workspace/ui/components/ui/card"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { Check, TriangleAlert, Download } from "@workspace/ui/icons"
-import type { Props } from "./client"
+import type { Props } from "./types"
 import type { Report } from "./core/list"
 
 const pageSize = 40
