@@ -1,4 +1,4 @@
 {
   "name": "Verifikasi Checksum Berkas",
-  "description": "Verifikasi berkas yang diunduh dengan checksum MD5, SHA-1, SHA-256, SHA-384, atau SHA-512 yang diterbitkan. Bandingkan hash secara lokal di peramban."
+  "description": "Verifikasi satu berkas, beberapa unduhan, atau folder terhadap daftar checksum seperti SHA256SUMS. Temukan berkas hilang dan ketidakcocokan secara lokal lalu ekspor laporan CSV."
 }

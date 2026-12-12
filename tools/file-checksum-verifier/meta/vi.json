@@ -1,4 +1,4 @@
 {
   "name": "Xác minh mã kiểm tra tệp",
-  "description": "Xác minh tệp tải xuống bằng mã kiểm tra MD5, SHA-1, SHA-256, SHA-384 hoặc SHA-512 được công bố. So sánh mã băm ngay trong trình duyệt."
+  "description": "Xác minh một tệp, nhiều tệp tải xuống hoặc thư mục bằng danh sách mã kiểm tra như SHA256SUMS. Tìm tệp thiếu và mã không khớp ngay trên thiết bị, rồi xuất báo cáo CSV."
 }

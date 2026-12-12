@@ -33825,6 +33825,9 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       "integrity",
       "hash",
       "sha256",
+      "sha256sums",
+      "verify folder",
+      "checksum list",
       "sha512",
       "md5",
     ],
@@ -33832,117 +33835,117 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       ar: {
         name: "التحقق من المجموع الاختباري للملف",
         description:
-          "تحقق من ملف تم تنزيله بمقارنته بمجموع MD5 أو SHA-1 أو SHA-256 أو SHA-384 أو SHA-512 المنشور. تُقارن قيم التجزئة محليًا في متصفحك.",
+          "تحقق من ملف أو عدة ملفات منزّلة أو مجلد بمقارنتها بقائمة مجاميع اختبارية مثل SHA256SUMS. اكتشف الملفات المفقودة والاختلافات محليًا وصدّر تقرير CSV.",
       },
       de: {
         name: "Datei-Prüfsumme prüfen",
         description:
-          "Prüfe eine heruntergeladene Datei anhand ihrer veröffentlichten MD5-, SHA-1-, SHA-256-, SHA-384- oder SHA-512-Prüfsumme. Vergleiche Hashwerte lokal im Browser.",
+          "Prüfe eine Datei, mehrere Downloads oder einen Ordner anhand einer Prüfsummenliste wie SHA256SUMS. Finde fehlende Dateien und Abweichungen lokal und exportiere einen CSV-Bericht.",
       },
       en: {
         name: "File Checksum Verifier",
         description:
-          "Verify a downloaded file against its published MD5, SHA-1, SHA-256, SHA-384, or SHA-512 checksum. Compare the hashes locally in your browser.",
+          "Verify a file, multiple downloads or a folder against a checksum list such as SHA256SUMS. Find missing files and mismatches locally and export a CSV report.",
       },
       es: {
         name: "Verificador de sumas de comprobación de archivos",
         description:
-          "Comprueba un archivo descargado con su suma de comprobación MD5, SHA-1, SHA-256, SHA-384 o SHA-512 publicada. Compara los hashes localmente en el navegador.",
+          "Verifica un archivo, varias descargas o una carpeta con una lista de sumas como SHA256SUMS. Detecta archivos ausentes y discrepancias localmente y exporta un informe CSV.",
       },
       fr: {
         name: "Vérificateur de sommes de contrôle de fichiers",
         description:
-          "Vérifiez un fichier téléchargé avec sa somme de contrôle MD5, SHA-1, SHA-256, SHA-384 ou SHA-512 publiée. Comparez les empreintes localement dans votre navigateur.",
+          "Vérifiez un fichier, plusieurs téléchargements ou un dossier à partir d’une liste de sommes comme SHA256SUMS. Repérez localement les fichiers manquants et les différences, puis exportez un rapport CSV.",
       },
       he: {
         name: "אימות סכום ביקורת של קובץ",
         description:
-          "אימות קובץ שהורד מול סכום ביקורת מפורסם מסוג MD5, SHA-1, SHA-256, SHA-384 או SHA-512. ערכי הגיבוב מושווים מקומית בדפדפן.",
+          "אמתו קובץ, כמה קבצים שהורדו או תיקייה מול רשימת סכומי ביקורת כגון SHA256SUMS. מצאו קבצים חסרים ואי־התאמות מקומית וייצאו דוח CSV.",
       },
       hi: {
         name: "फ़ाइल चेकसम सत्यापन",
         description:
-          "डाउनलोड की गई फ़ाइल को प्रकाशित MD5, SHA-1, SHA-256, SHA-384 या SHA-512 चेकसम से सत्यापित करें। हैश की तुलना अपने ब्राउज़र में ही करें।",
+          "SHA256SUMS जैसी चेकसम सूची से एक फ़ाइल, कई डाउनलोड या फ़ोल्डर सत्यापित करें। स्थानीय रूप से गायब फ़ाइलें और बेमेल खोजें और CSV रिपोर्ट एक्सपोर्ट करें।",
       },
       id: {
         name: "Verifikasi Checksum Berkas",
         description:
-          "Verifikasi berkas yang diunduh dengan checksum MD5, SHA-1, SHA-256, SHA-384, atau SHA-512 yang diterbitkan. Bandingkan hash secara lokal di peramban.",
+          "Verifikasi satu berkas, beberapa unduhan, atau folder terhadap daftar checksum seperti SHA256SUMS. Temukan berkas hilang dan ketidakcocokan secara lokal lalu ekspor laporan CSV.",
       },
       it: {
         name: "Verifica checksum dei file",
         description:
-          "Verifica un file scaricato confrontandolo con il checksum MD5, SHA-1, SHA-256, SHA-384 o SHA-512 pubblicato. Confronta gli hash localmente nel browser.",
+          "Verifica un file, più download o una cartella rispetto a un elenco di checksum come SHA256SUMS. Trova file mancanti e discrepanze localmente ed esporta un rapporto CSV.",
       },
       ja: {
         name: "ファイルチェックサム検証",
         description:
-          "ダウンロードしたファイルを公開済みのMD5、SHA-1、SHA-256、SHA-384、SHA-512チェックサムと照合します。ブラウザー内でハッシュを比較します。",
+          "SHA256SUMSなどのチェックサムリストを使って、1つのファイル、複数のダウンロードファイル、またはフォルダーを検証します。端末内で不足や不一致を確認し、CSVレポートを出力できます。",
       },
       ko: {
         name: "파일 체크섬 검증기",
         description:
-          "다운로드한 파일을 공개된 MD5, SHA-1, SHA-256, SHA-384 또는 SHA-512 체크섬과 대조합니다. 브라우저에서 해시를 비교합니다.",
+          "SHA256SUMS 같은 체크섬 목록으로 파일 하나, 여러 다운로드 파일 또는 폴더를 검증하세요. 누락 및 불일치를 기기에서 찾고 CSV 보고서로 내보냅니다.",
       },
       ms: {
         name: "Pengesah Checksum Fail",
         description:
-          "Sahkan fail yang dimuat turun dengan checksum MD5, SHA-1, SHA-256, SHA-384 atau SHA-512 yang diterbitkan. Bandingkan hash secara setempat dalam pelayar anda.",
+          "Sahkan satu fail, beberapa muat turun atau folder dengan senarai checksum seperti SHA256SUMS. Cari fail yang tiada dan ketidakpadanan secara setempat serta eksport laporan CSV.",
       },
       nl: {
         name: "Bestandscontrolesom verifiëren",
         description:
-          "Controleer een gedownload bestand met de gepubliceerde MD5-, SHA-1-, SHA-256-, SHA-384- of SHA-512-controlesom. Vergelijk de hashes lokaal in je browser.",
+          "Controleer een bestand, meerdere downloads of een map met een controlesommenlijst zoals SHA256SUMS. Vind ontbrekende bestanden en afwijkingen lokaal en exporteer een CSV-rapport.",
       },
       no: {
         name: "Kontroller filens kontrollsum",
         description:
-          "Kontroller en nedlastet fil mot den publiserte MD5-, SHA-1-, SHA-256-, SHA-384- eller SHA-512-kontrollsummen. Sammenlign hashverdier lokalt i nettleseren.",
+          "Kontroller en fil, flere nedlastinger eller en mappe mot en kontrollsumliste som SHA256SUMS. Finn manglende filer og avvik lokalt og eksporter en CSV-rapport.",
       },
       pl: {
         name: "Weryfikator sum kontrolnych plików",
         description:
-          "Sprawdź pobrany plik za pomocą opublikowanej sumy kontrolnej MD5, SHA-1, SHA-256, SHA-384 lub SHA-512. Porównuj skróty lokalnie w przeglądarce.",
+          "Sprawdź plik, wiele pobranych plików lub folder względem listy sum kontrolnych, takiej jak SHA256SUMS. Znajdź lokalnie brakujące pliki i niezgodności oraz wyeksportuj raport CSV.",
       },
       pt: {
         name: "Verificador de somas de verificação de ficheiros",
         description:
-          "Verifique um ficheiro transferido com a soma de verificação MD5, SHA-1, SHA-256, SHA-384 ou SHA-512 publicada. Compare os hashes localmente no navegador.",
+          "Verifique um ficheiro, várias transferências ou uma pasta com uma lista de somas como SHA256SUMS. Identifique localmente ficheiros em falta e diferenças e exporte um relatório CSV.",
       },
       ru: {
         name: "Проверка контрольной суммы файла",
         description:
-          "Проверьте скачанный файл по опубликованной контрольной сумме MD5, SHA-1, SHA-256, SHA-384 или SHA-512. Хеши сравниваются локально в браузере.",
+          "Проверьте файл, несколько загрузок или папку по списку контрольных сумм, например SHA256SUMS. Найдите отсутствующие файлы и несовпадения локально и экспортируйте отчёт CSV.",
       },
       sv: {
         name: "Verifiera filens kontrollsumma",
         description:
-          "Kontrollera en nedladdad fil mot dess publicerade MD5-, SHA-1-, SHA-256-, SHA-384- eller SHA-512-kontrollsumma. Jämför hashvärden lokalt i webbläsaren.",
+          "Verifiera en fil, flera nedladdningar eller en mapp mot en kontrollsummelista som SHA256SUMS. Hitta saknade filer och avvikelser lokalt och exportera en CSV-rapport.",
       },
       th: {
         name: "ตรวจสอบเช็กซัมไฟล์",
         description:
-          "ตรวจสอบไฟล์ที่ดาวน์โหลดกับเช็กซัม MD5, SHA-1, SHA-256, SHA-384 หรือ SHA-512 ที่เผยแพร่ เปรียบเทียบแฮชภายในเบราว์เซอร์ของคุณ",
+          "ตรวจสอบไฟล์เดียว ไฟล์ดาวน์โหลดหลายไฟล์ หรือโฟลเดอร์กับรายการเช็กซัม เช่น SHA256SUMS ค้นหาไฟล์ที่หายไปและค่าที่ไม่ตรงกันในเครื่อง พร้อมส่งออกรายงาน CSV",
       },
       tr: {
         name: "Dosya Sağlama Toplamı Doğrulayıcı",
         description:
-          "İndirilen bir dosyayı yayımlanmış MD5, SHA-1, SHA-256, SHA-384 veya SHA-512 sağlama toplamıyla doğrulayın. Karma değerleri tarayıcınızda yerel olarak karşılaştırın.",
+          "Bir dosyayı, birden fazla indirmeyi veya klasörü SHA256SUMS gibi bir sağlama toplamı listesiyle doğrulayın. Eksik ve eşleşmeyen dosyaları yerel olarak bulun ve CSV raporu dışa aktarın.",
       },
       vi: {
         name: "Xác minh mã kiểm tra tệp",
         description:
-          "Xác minh tệp tải xuống bằng mã kiểm tra MD5, SHA-1, SHA-256, SHA-384 hoặc SHA-512 được công bố. So sánh mã băm ngay trong trình duyệt.",
+          "Xác minh một tệp, nhiều tệp tải xuống hoặc thư mục bằng danh sách mã kiểm tra như SHA256SUMS. Tìm tệp thiếu và mã không khớp ngay trên thiết bị, rồi xuất báo cáo CSV.",
       },
       "zh-CN": {
         name: "文件校验和验证",
         description:
-          "使用发布方提供的 MD5、SHA-1、SHA-256、SHA-384 或 SHA-512 校验和验证下载文件。校验和在浏览器本地计算和比对。",
+          "使用 SHA256SUMS 等校验和列表验证单个文件、多个下载文件或文件夹。在本地查找缺失文件和不匹配项，并导出 CSV 报告。",
       },
       "zh-TW": {
         name: "檔案校驗碼驗證器",
         description:
-          "使用發布的 MD5、SHA-1、SHA-256、SHA-384 或 SHA-512 校驗碼驗證下載的檔案，在瀏覽器本機比較雜湊值。",
+          "使用 SHA256SUMS 等校驗碼清單驗證單一檔案、多個下載檔案或資料夾。在本機找出遺失和不相符的檔案，並匯出 CSV 報表。",
       },
     },
     relatedGroups: ["sha-2-hashes"],
@@ -146490,6 +146493,9 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "integrity",
       "hash",
       "sha256",
+      "sha256sums",
+      "verify folder",
+      "checksum list",
       "sha512",
       "md5",
     ],
@@ -146497,117 +146503,117 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       ar: {
         name: "التحقق من المجموع الاختباري للملف",
         description:
-          "تحقق من ملف تم تنزيله بمقارنته بمجموع MD5 أو SHA-1 أو SHA-256 أو SHA-384 أو SHA-512 المنشور. تُقارن قيم التجزئة محليًا في متصفحك.",
+          "تحقق من ملف أو عدة ملفات منزّلة أو مجلد بمقارنتها بقائمة مجاميع اختبارية مثل SHA256SUMS. اكتشف الملفات المفقودة والاختلافات محليًا وصدّر تقرير CSV.",
       },
       de: {
         name: "Datei-Prüfsumme prüfen",
         description:
-          "Prüfe eine heruntergeladene Datei anhand ihrer veröffentlichten MD5-, SHA-1-, SHA-256-, SHA-384- oder SHA-512-Prüfsumme. Vergleiche Hashwerte lokal im Browser.",
+          "Prüfe eine Datei, mehrere Downloads oder einen Ordner anhand einer Prüfsummenliste wie SHA256SUMS. Finde fehlende Dateien und Abweichungen lokal und exportiere einen CSV-Bericht.",
       },
       en: {
         name: "File Checksum Verifier",
         description:
-          "Verify a downloaded file against its published MD5, SHA-1, SHA-256, SHA-384, or SHA-512 checksum. Compare the hashes locally in your browser.",
+          "Verify a file, multiple downloads or a folder against a checksum list such as SHA256SUMS. Find missing files and mismatches locally and export a CSV report.",
       },
       es: {
         name: "Verificador de sumas de comprobación de archivos",
         description:
-          "Comprueba un archivo descargado con su suma de comprobación MD5, SHA-1, SHA-256, SHA-384 o SHA-512 publicada. Compara los hashes localmente en el navegador.",
+          "Verifica un archivo, varias descargas o una carpeta con una lista de sumas como SHA256SUMS. Detecta archivos ausentes y discrepancias localmente y exporta un informe CSV.",
       },
       fr: {
         name: "Vérificateur de sommes de contrôle de fichiers",
         description:
-          "Vérifiez un fichier téléchargé avec sa somme de contrôle MD5, SHA-1, SHA-256, SHA-384 ou SHA-512 publiée. Comparez les empreintes localement dans votre navigateur.",
+          "Vérifiez un fichier, plusieurs téléchargements ou un dossier à partir d’une liste de sommes comme SHA256SUMS. Repérez localement les fichiers manquants et les différences, puis exportez un rapport CSV.",
       },
       he: {
         name: "אימות סכום ביקורת של קובץ",
         description:
-          "אימות קובץ שהורד מול סכום ביקורת מפורסם מסוג MD5, SHA-1, SHA-256, SHA-384 או SHA-512. ערכי הגיבוב מושווים מקומית בדפדפן.",
+          "אמתו קובץ, כמה קבצים שהורדו או תיקייה מול רשימת סכומי ביקורת כגון SHA256SUMS. מצאו קבצים חסרים ואי־התאמות מקומית וייצאו דוח CSV.",
       },
       hi: {
         name: "फ़ाइल चेकसम सत्यापन",
         description:
-          "डाउनलोड की गई फ़ाइल को प्रकाशित MD5, SHA-1, SHA-256, SHA-384 या SHA-512 चेकसम से सत्यापित करें। हैश की तुलना अपने ब्राउज़र में ही करें।",
+          "SHA256SUMS जैसी चेकसम सूची से एक फ़ाइल, कई डाउनलोड या फ़ोल्डर सत्यापित करें। स्थानीय रूप से गायब फ़ाइलें और बेमेल खोजें और CSV रिपोर्ट एक्सपोर्ट करें।",
       },
       id: {
         name: "Verifikasi Checksum Berkas",
         description:
-          "Verifikasi berkas yang diunduh dengan checksum MD5, SHA-1, SHA-256, SHA-384, atau SHA-512 yang diterbitkan. Bandingkan hash secara lokal di peramban.",
+          "Verifikasi satu berkas, beberapa unduhan, atau folder terhadap daftar checksum seperti SHA256SUMS. Temukan berkas hilang dan ketidakcocokan secara lokal lalu ekspor laporan CSV.",
       },
       it: {
         name: "Verifica checksum dei file",
         description:
-          "Verifica un file scaricato confrontandolo con il checksum MD5, SHA-1, SHA-256, SHA-384 o SHA-512 pubblicato. Confronta gli hash localmente nel browser.",
+          "Verifica un file, più download o una cartella rispetto a un elenco di checksum come SHA256SUMS. Trova file mancanti e discrepanze localmente ed esporta un rapporto CSV.",
       },
       ja: {
         name: "ファイルチェックサム検証",
         description:
-          "ダウンロードしたファイルを公開済みのMD5、SHA-1、SHA-256、SHA-384、SHA-512チェックサムと照合します。ブラウザー内でハッシュを比較します。",
+          "SHA256SUMSなどのチェックサムリストを使って、1つのファイル、複数のダウンロードファイル、またはフォルダーを検証します。端末内で不足や不一致を確認し、CSVレポートを出力できます。",
       },
       ko: {
         name: "파일 체크섬 검증기",
         description:
-          "다운로드한 파일을 공개된 MD5, SHA-1, SHA-256, SHA-384 또는 SHA-512 체크섬과 대조합니다. 브라우저에서 해시를 비교합니다.",
+          "SHA256SUMS 같은 체크섬 목록으로 파일 하나, 여러 다운로드 파일 또는 폴더를 검증하세요. 누락 및 불일치를 기기에서 찾고 CSV 보고서로 내보냅니다.",
       },
       ms: {
         name: "Pengesah Checksum Fail",
         description:
-          "Sahkan fail yang dimuat turun dengan checksum MD5, SHA-1, SHA-256, SHA-384 atau SHA-512 yang diterbitkan. Bandingkan hash secara setempat dalam pelayar anda.",
+          "Sahkan satu fail, beberapa muat turun atau folder dengan senarai checksum seperti SHA256SUMS. Cari fail yang tiada dan ketidakpadanan secara setempat serta eksport laporan CSV.",
       },
       nl: {
         name: "Bestandscontrolesom verifiëren",
         description:
-          "Controleer een gedownload bestand met de gepubliceerde MD5-, SHA-1-, SHA-256-, SHA-384- of SHA-512-controlesom. Vergelijk de hashes lokaal in je browser.",
+          "Controleer een bestand, meerdere downloads of een map met een controlesommenlijst zoals SHA256SUMS. Vind ontbrekende bestanden en afwijkingen lokaal en exporteer een CSV-rapport.",
       },
       no: {
         name: "Kontroller filens kontrollsum",
         description:
-          "Kontroller en nedlastet fil mot den publiserte MD5-, SHA-1-, SHA-256-, SHA-384- eller SHA-512-kontrollsummen. Sammenlign hashverdier lokalt i nettleseren.",
+          "Kontroller en fil, flere nedlastinger eller en mappe mot en kontrollsumliste som SHA256SUMS. Finn manglende filer og avvik lokalt og eksporter en CSV-rapport.",
       },
       pl: {
         name: "Weryfikator sum kontrolnych plików",
         description:
-          "Sprawdź pobrany plik za pomocą opublikowanej sumy kontrolnej MD5, SHA-1, SHA-256, SHA-384 lub SHA-512. Porównuj skróty lokalnie w przeglądarce.",
+          "Sprawdź plik, wiele pobranych plików lub folder względem listy sum kontrolnych, takiej jak SHA256SUMS. Znajdź lokalnie brakujące pliki i niezgodności oraz wyeksportuj raport CSV.",
       },
       pt: {
         name: "Verificador de somas de verificação de ficheiros",
         description:
-          "Verifique um ficheiro transferido com a soma de verificação MD5, SHA-1, SHA-256, SHA-384 ou SHA-512 publicada. Compare os hashes localmente no navegador.",
+          "Verifique um ficheiro, várias transferências ou uma pasta com uma lista de somas como SHA256SUMS. Identifique localmente ficheiros em falta e diferenças e exporte um relatório CSV.",
       },
       ru: {
         name: "Проверка контрольной суммы файла",
         description:
-          "Проверьте скачанный файл по опубликованной контрольной сумме MD5, SHA-1, SHA-256, SHA-384 или SHA-512. Хеши сравниваются локально в браузере.",
+          "Проверьте файл, несколько загрузок или папку по списку контрольных сумм, например SHA256SUMS. Найдите отсутствующие файлы и несовпадения локально и экспортируйте отчёт CSV.",
       },
       sv: {
         name: "Verifiera filens kontrollsumma",
         description:
-          "Kontrollera en nedladdad fil mot dess publicerade MD5-, SHA-1-, SHA-256-, SHA-384- eller SHA-512-kontrollsumma. Jämför hashvärden lokalt i webbläsaren.",
+          "Verifiera en fil, flera nedladdningar eller en mapp mot en kontrollsummelista som SHA256SUMS. Hitta saknade filer och avvikelser lokalt och exportera en CSV-rapport.",
       },
       th: {
         name: "ตรวจสอบเช็กซัมไฟล์",
         description:
-          "ตรวจสอบไฟล์ที่ดาวน์โหลดกับเช็กซัม MD5, SHA-1, SHA-256, SHA-384 หรือ SHA-512 ที่เผยแพร่ เปรียบเทียบแฮชภายในเบราว์เซอร์ของคุณ",
+          "ตรวจสอบไฟล์เดียว ไฟล์ดาวน์โหลดหลายไฟล์ หรือโฟลเดอร์กับรายการเช็กซัม เช่น SHA256SUMS ค้นหาไฟล์ที่หายไปและค่าที่ไม่ตรงกันในเครื่อง พร้อมส่งออกรายงาน CSV",
       },
       tr: {
         name: "Dosya Sağlama Toplamı Doğrulayıcı",
         description:
-          "İndirilen bir dosyayı yayımlanmış MD5, SHA-1, SHA-256, SHA-384 veya SHA-512 sağlama toplamıyla doğrulayın. Karma değerleri tarayıcınızda yerel olarak karşılaştırın.",
+          "Bir dosyayı, birden fazla indirmeyi veya klasörü SHA256SUMS gibi bir sağlama toplamı listesiyle doğrulayın. Eksik ve eşleşmeyen dosyaları yerel olarak bulun ve CSV raporu dışa aktarın.",
       },
       vi: {
         name: "Xác minh mã kiểm tra tệp",
         description:
-          "Xác minh tệp tải xuống bằng mã kiểm tra MD5, SHA-1, SHA-256, SHA-384 hoặc SHA-512 được công bố. So sánh mã băm ngay trong trình duyệt.",
+          "Xác minh một tệp, nhiều tệp tải xuống hoặc thư mục bằng danh sách mã kiểm tra như SHA256SUMS. Tìm tệp thiếu và mã không khớp ngay trên thiết bị, rồi xuất báo cáo CSV.",
       },
       "zh-CN": {
         name: "文件校验和验证",
         description:
-          "使用发布方提供的 MD5、SHA-1、SHA-256、SHA-384 或 SHA-512 校验和验证下载文件。校验和在浏览器本地计算和比对。",
+          "使用 SHA256SUMS 等校验和列表验证单个文件、多个下载文件或文件夹。在本地查找缺失文件和不匹配项，并导出 CSV 报告。",
       },
       "zh-TW": {
         name: "檔案校驗碼驗證器",
         description:
-          "使用發布的 MD5、SHA-1、SHA-256、SHA-384 或 SHA-512 校驗碼驗證下載的檔案，在瀏覽器本機比較雜湊值。",
+          "使用 SHA256SUMS 等校驗碼清單驗證單一檔案、多個下載檔案或資料夾。在本機找出遺失和不相符的檔案，並匯出 CSV 報表。",
       },
     },
     relatedGroups: ["sha-2-hashes"],

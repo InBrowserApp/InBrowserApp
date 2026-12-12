@@ -1,4 +1,4 @@
 {
   "name": "Datei-Prüfsumme prüfen",
-  "description": "Prüfe eine heruntergeladene Datei anhand ihrer veröffentlichten MD5-, SHA-1-, SHA-256-, SHA-384- oder SHA-512-Prüfsumme. Vergleiche Hashwerte lokal im Browser."
+  "description": "Prüfe eine Datei, mehrere Downloads oder einen Ordner anhand einer Prüfsummenliste wie SHA256SUMS. Finde fehlende Dateien und Abweichungen lokal und exportiere einen CSV-Bericht."
 }
