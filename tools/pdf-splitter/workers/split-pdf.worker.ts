@@ -1,30 +1,36 @@
 import {
-  PDF_DOCUMENT_ERROR,
   isEncryptedPdfError,
   splitPdfDocument,
+  type SplitPdfInput,
 } from "../core/pdf-document"
+import { createSingleResult, createZipResult } from "../client/result-builders"
+import type { SplitResult } from "../components/results-card"
 
-import type {
-  SplitWorkerRequest,
-  SplitWorkerResponse,
-} from "../client/split-pdf-worker"
+export type Request = Omit<SplitPdfInput, "sourceBytes"> & { file: File }
+export type Reply =
+  | SplitResult
+  | "encrypted-pdf"
+  | "split-failed"
+  | "zip-failed"
+  | "worker-not-supported"
 
-const workerScope = self as DedicatedWorkerGlobalScope
-
-workerScope.onmessage = async (event: MessageEvent<SplitWorkerRequest>) => {
+async function split({ file, ...options }: Request): Promise<Reply> {
   try {
-    const result = await splitPdfDocument(event.data)
-
-    workerScope.postMessage({
-      ok: true,
-      result,
-    } satisfies SplitWorkerResponse)
+    const outputs = await splitPdfDocument({
+      ...options,
+      sourceBytes: await file.arrayBuffer(),
+    })
+    if (options.outputMode === "single") return createSingleResult(outputs)
+    try {
+      return createZipResult(outputs, options.outputBaseName)
+    } catch {
+      return "zip-failed"
+    }
   } catch (error) {
-    workerScope.postMessage({
-      code: isEncryptedPdfError(error)
-        ? PDF_DOCUMENT_ERROR.Encrypted
-        : PDF_DOCUMENT_ERROR.SplitFailed,
-      ok: false,
-    } satisfies SplitWorkerResponse)
+    return isEncryptedPdfError(error) ? "encrypted-pdf" : "split-failed"
   }
+}
+
+self.onmessage = async ({ data }: MessageEvent<Request>) => {
+  self.postMessage(await split(data))
 }

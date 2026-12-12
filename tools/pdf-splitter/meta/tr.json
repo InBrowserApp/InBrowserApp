@@ -1,4 +1,4 @@
 {
   "name": "PDF Bölücü",
-  "description": "PDF sayfalarını aralığa göre bölün, seçili sayfaları tek bir PDF'ye çıkarın veya birden fazla bölünmüş dosyayı ZIP arşivi olarak indirin."
+  "description": "Bir PDF’yi yer imlerine, sayfa aralıklarına veya tek tek sayfalara göre bölün. Bölümleri önizleyin, seçili sayfaları tek PDF’ye çıkarın veya ayrı PDF’leri ZIP olarak indirin."
 }

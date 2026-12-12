@@ -1,59 +1,29 @@
-import { PDFDict, PDFDocument, PDFHexString, PDFNumber, PDFRef } from "pdf-lib"
-
-import type { Bookmark } from "./bookmarks"
 import {
-  createPageResolver,
-  pdfName,
-  readText,
-  setPage,
-} from "./pdf-destinations"
+  PDFDict,
+  PDFDocument,
+  PDFHexString,
+  PDFName,
+  PDFNumber,
+  PDFRef,
+  type PDFContext,
+} from "pdf-lib"
+import {
+  readBookmarkTree,
+  type Bookmark,
+} from "@workspace/pdf-reader/bookmarks"
 
-type SourceBookmark = {
-  bookmark: Bookmark
-  dictionary: PDFDict
-  reference: PDFRef | null
-}
+const pdfName = PDFName.of
+
 export type PdfBookmarks = Awaited<ReturnType<typeof readPdfBookmarks>>
 
 export async function readPdfBookmarks(bytes: ArrayBuffer) {
   const document = await PDFDocument.load(bytes, { updateMetadata: false })
-  const outline = document.catalog.lookup(pdfName("Outlines"))
-  const source = new Map<number, SourceBookmark>()
-  const resolvePage = createPageResolver(document)
-  const seen = new Set([outline])
-  const pending = [
-    {
-      reference:
-        outline instanceof PDFDict ? outline.get(pdfName("First")) : undefined,
-      depth: 0,
-    },
-  ]
-  while (pending.length) {
-    const { reference, depth } = pending.pop()!
-    const item = document.context.lookup(reference)
-    if (!(item instanceof PDFDict) || seen.has(item)) continue
-    seen.add(item)
-    const bookmark = {
-      id: source.size,
-      depth,
-      title: readText(item.lookup(pdfName("Title"))),
-      page: resolvePage(item),
-    }
-    source.set(bookmark.id, {
-      bookmark,
-      dictionary: item,
-      reference: reference instanceof PDFRef ? reference : null,
-    })
-    pending.push({ reference: item.get(pdfName("Next")), depth })
-    pending.push({ reference: item.get(pdfName("First")), depth: depth + 1 })
-  }
+  return readBookmarkTree(document)
+}
 
-  return {
-    document,
-    source,
-    bookmarks: Array.from(source.values(), ({ bookmark }) => bookmark),
-    pageCount: document.getPageCount(),
-  }
+function setPage(item: PDFDict, context: PDFContext, page: PDFRef) {
+  item.delete(pdfName("A"))
+  item.set(pdfName("Dest"), context.obj([page, pdfName("Fit")]))
 }
 
 type OutlineItem = {

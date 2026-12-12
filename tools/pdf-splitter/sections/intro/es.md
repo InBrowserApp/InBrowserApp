@@ -1,21 +1,16 @@
-## Qué hace esta herramienta
+## Divide un PDF en capítulos o extrae páginas seleccionadas
 
-PDF Splitter te permite abrir un PDF en tu browser, elegir páginas por rango o
-por número de página, y generar un documento más pequeño. Puedes extraer las
-páginas seleccionadas en un solo PDF, dividir cada rango escrito en un PDF
-separado, o dividir cada página seleccionada en su propio archivo y descargar
-los resultados como un archivo ZIP.
+Abre un PDF y elige **Dividir por marcadores** para convertir un manual, informe o libro con marcadores en archivos de capítulos separados. Para conservar solo algunas páginas, usa **Rangos de páginas** o la cuadrícula de páginas. Ambos métodos se ejecutan localmente en tu navegador.
 
-## Casos de uso adecuados
+## Cómo dividir un PDF por marcadores
 
-- Extraer unas pocas páginas de un contrato, informe, manual o escaneo largo
-  antes de compartirlo con otra persona.
-- Separar capítulos, facturas, formularios o secciones de adjuntos en archivos
-  PDF individuales.
-- Quitar páginas que no necesitas antes de enviar un documento a una imprenta,
-  mesa de soporte o flujo de aprobación.
-- Crear divisiones repetibles con sintaxis de rangos como `1-3,5,8-10` en vez
-  de hacer clic en cada página manualmente.
+1. Selecciona **Dividir por marcadores**. Empieza con el nivel 1 para los capítulos principales. Si el PDF tiene marcadores anidados, el nivel 2 incluye los capítulos y sus subsecciones.
+2. Comprueba los nombres de archivo y los rangos de páginas. Cada archivo termina justo antes de que comience el siguiente capítulo. Los números al principio de los nombres mantienen los archivos en el orden de las páginas, incluso si se repiten los títulos.
+3. Elige **Crear ZIP** y luego **Descargar ZIP** para guardar los PDF separados.
+
+Por ejemplo, si un informe de 20 páginas tiene marcadores de capítulo en las páginas 3, 8 y 15, el ZIP contiene las páginas preliminares 1–2 y tres capítulos en las páginas 3–7, 8–14 y 15–20. Los marcadores en una misma página generan una sola división. Un marcador a mitad de página inicia el capítulo al principio de esa página.
+
+Al copiar las páginas, se eliminan los enlaces directos a páginas fuera de cada archivo resultante. Un índice impreso puede no tener marcadores PDF. Se omiten los enlaces externos y los marcadores sin página de destino. Para definir el inicio de tus capítulos, añade marcadores en el [Editor de marcadores de PDF](../pdf-bookmark-editor/) o introduce los rangos tú mismo.
 
 ## Cómo funcionan los rangos de páginas
 

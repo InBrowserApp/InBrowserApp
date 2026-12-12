@@ -1,4 +1,4 @@
 {
   "name": "PDF-splitter",
-  "description": "Splits PDF-pagina's op bereik, extraheer geselecteerde pagina's naar één PDF of download meerdere gesplitste bestanden als ZIP-archief."
+  "description": "Splits een PDF op bladwijzers, paginabereiken of afzonderlijke pagina’s. Bekijk hoofdstukken, haal geselecteerde pagina’s uit naar één PDF of download afzonderlijke PDF’s als ZIP."
 }

@@ -31,7 +31,7 @@
   "downloadPdf": "Last ned PDF",
   "downloadZip": "Last ned ZIP",
   "resultReady": "Klar til nedlasting",
-  "resultFileCount": "{count} fil(er)",
+  "resultFileCount": "Filer: {count}",
   "noFileTitle": "Ingen PDF valgt",
   "noFileDescription": "Last opp en PDF for å velge sider og generere et delt resultat.",
   "loadingTitle": "Leser PDF",
@@ -54,5 +54,16 @@
   "rangeDuplicate": "Hver side kan bare forekomme én gang i områdeuttrykket.",
   "workerUnsupported": "Denne nettleseren kan ikke kjøre PDF-workeren som kreves for deling.",
   "splitFailed": "Kunne ikke generere de delte PDF-filene.",
-  "zipFailed": "PDF-filene ble generert, men ZIP-arkivet kunne ikke opprettes."
+  "zipFailed": "PDF-filene ble generert, men ZIP-arkivet kunne ikke opprettes.",
+  "splitMethod": "Delingsmetode",
+  "byBookmarks": "Del etter bokmerker",
+  "chapterTitle": "Forhåndsvis kapitler",
+  "chapterHint": "Hvert bokmerke starter en ny PDF. ZIP-filen inneholder hver side én gang i dokumentrekkefølge.",
+  "depth": "Ta med bokmerker til og med",
+  "level": "Nivå {level}",
+  "frontMatter": "Innledende sider",
+  "untitled": "Side {page}",
+  "noBookmarks": "Ingen bokmerker peker til sider i denne PDF-en. Bruk sideområder eller legg til bokmerker i PDF-bokmerkeredigering.",
+  "singleChapter": "Disse bokmerkene dekker ett kapittel. Bruk sideområder for å velge andre delingspunkter.",
+  "createZip": "Opprett ZIP"
 }

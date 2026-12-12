@@ -1,4 +1,4 @@
 {
   "name": "Pemisah PDF",
-  "description": "Pisahkan halaman PDF berdasarkan rentang, ekstrak halaman yang dipilih ke dalam satu PDF, atau unduh beberapa file hasil pemisahan sebagai arsip ZIP."
+  "description": "Pisahkan PDF berdasarkan markah, rentang halaman, atau halaman tersendiri. Pratinjau bab, ekstrak halaman pilihan ke satu PDF, atau unduh PDF terpisah sebagai ZIP."
 }

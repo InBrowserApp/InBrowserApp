@@ -1,20 +1,16 @@
-## What this tool does
+## Split a PDF into chapters or extract selected pages
 
-PDF Splitter lets you open a PDF in your browser, choose pages by range or by
-page number, and generate a smaller document. You can extract selected pages
-into one PDF, split each typed range into a separate PDF, or split every
-selected page into its own file and download the results as a ZIP archive.
+Open a PDF and choose **Split by bookmarks** to turn a bookmarked manual, report or book into separate chapter files. To keep just a few pages, use **Page ranges** or the page grid. Both methods run locally in your browser.
 
-## Good use cases
+## How to split a PDF by bookmarks
 
-- Pulling a few pages from a long contract, report, manual, or scan before
-  sharing it with someone else.
-- Separating chapters, invoices, forms, or attachment sections into individual
-  PDF files.
-- Removing pages you do not need before sending a document to a print shop,
-  support desk, or approval workflow.
-- Creating repeatable splits with range syntax such as `1-3,5,8-10` instead of
-  clicking every page manually.
+1. Select **Split by bookmarks**. Start with level 1 for the main chapters. If the PDF has nested bookmarks, choosing level 2 includes both chapters and their subsections.
+2. Check the filenames and page ranges. Each file ends just before the next chapter starts. Numbers at the start of filenames keep the files in page order, even when titles repeat.
+3. Choose **Create ZIP**, then **Download ZIP** to save the separate PDFs.
+
+For example, if a 20-page report has chapter bookmarks on pages 3, 8 and 15, the ZIP contains the front matter on pages 1–2 and three chapters on pages 3–7, 8–14 and 15–20. Bookmarks on the same page create only one split. A bookmark halfway down a page starts the chapter at the top of that page.
+
+Direct links to pages outside each output file are removed when pages are copied. A printed table of contents may have no PDF bookmarks. External links and bookmarks without a page destination are skipped. To set your own chapter starts, add bookmarks in the [PDF Bookmark Editor](../pdf-bookmark-editor/) or enter the ranges yourself.
 
 ## How page ranges work
 

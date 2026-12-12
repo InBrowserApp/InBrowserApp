@@ -1,4 +1,4 @@
 {
   "name": "Divisor de PDF",
-  "description": "Divide páginas de PDF por rango, extrae páginas seleccionadas en un solo PDF o descarga varios archivos divididos como un archivo ZIP."
+  "description": "Divide un PDF por marcadores, rangos de páginas o páginas individuales. Previsualiza capítulos, extrae las páginas seleccionadas en un PDF o descarga PDF separados como ZIP."
 }

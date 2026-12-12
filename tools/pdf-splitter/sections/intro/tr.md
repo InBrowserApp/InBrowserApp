@@ -1,21 +1,16 @@
-## Bu araç ne yapar
+## PDF’yi bölümlere ayırın veya seçili sayfaları çıkarın
 
-PDF Bölücü, tarayıcınızda bir PDF açmanızı, sayfaları aralığa veya sayfa
-numarasına göre seçmenizi ve daha küçük bir belge oluşturmanızı sağlar. Seçili
-sayfaları tek bir PDF'ye çıkarabilir, yazdığınız her aralığı ayrı bir PDF'ye
-bölebilir veya seçili her sayfayı kendi dosyasına ayırıp sonuçları ZIP arşivi
-olarak indirebilirsiniz.
+Bir PDF açın ve yer imleri içeren bir kılavuzu, raporu veya kitabı ayrı bölüm dosyalarına dönüştürmek için **Yer imlerine göre böl** seçeneğini seçin. Yalnızca birkaç sayfayı saklamak için **Sayfa aralıkları** veya sayfa ızgarasını kullanın. Her iki yöntem de tarayıcınızda yerel olarak çalışır.
 
-## İyi kullanım senaryoları
+## PDF yer imlerine göre nasıl bölünür?
 
-- Uzun bir sözleşme, rapor, kılavuz veya taramadan birkaç sayfayı başka biriyle
-  paylaşmadan önce çıkarmak.
-- Bölümleri, faturaları, formları veya ek kısımlarını ayrı PDF dosyalarına
-  ayırmak.
-- Bir belgeyi matbaaya, destek masasına veya onay iş akışına göndermeden önce
-  ihtiyacınız olmayan sayfaları kaldırmak.
-- Her sayfaya tek tek tıklamak yerine `1-3,5,8-10` gibi aralık söz dizimiyle
-  tekrarlanabilir bölmeler oluşturmak.
+1. **Yer imlerine göre böl** seçeneğini seçin. Ana bölümler için 1. düzeyle başlayın. PDF’de iç içe yer imleri varsa 2. düzey hem bölümleri hem de alt bölümlerini içerir.
+2. Dosya adlarını ve sayfa aralıklarını kontrol edin. Her dosya, sonraki bölüm başlamadan hemen önce biter. Dosya adlarının başındaki sayılar, başlıklar tekrarlansa bile dosyaları sayfa sırasına göre tutar.
+3. Ayrı PDF’leri kaydetmek için **ZIP oluştur**, ardından **ZIP'i indir** seçeneğini seçin.
+
+Örneğin 20 sayfalık bir raporda 3, 8 ve 15. sayfalarda bölüm yer imleri varsa ZIP, 1–2. sayfalardaki ön sayfaları ve 3–7, 8–14 ve 15–20. sayfalardaki üç bölümü içerir. Aynı sayfadaki yer imleri yalnızca bir bölme oluşturur. Sayfanın ortasındaki bir yer imi bölümü o sayfanın başından başlatır.
+
+Sayfalar kopyalanırken her çıktı dosyasının dışındaki sayfalara doğrudan bağlantılar kaldırılır. Basılı bir içindekiler tablosunun PDF yer imleri olmayabilir. Dış bağlantılar ve sayfa hedefi olmayan yer imleri atlanır. Bölüm başlangıçlarını kendiniz belirlemek için [PDF Yer İmi Düzenleyici](../pdf-bookmark-editor/) ile yer imi ekleyin veya aralıkları kendiniz girin.
 
 ## Sayfa aralıkları nasıl çalışır
 

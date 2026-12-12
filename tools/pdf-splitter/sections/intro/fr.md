@@ -1,22 +1,16 @@
-## Ce que fait cet outil
+## Diviser un PDF en chapitres ou extraire des pages sélectionnées
 
-Le séparateur de PDF vous permet d’ouvrir un PDF dans votre navigateur, de
-choisir des pages par plage ou par numéro de page, puis de générer un document
-plus léger. Vous pouvez extraire les pages sélectionnées dans un seul PDF,
-découper chaque plage saisie dans un PDF séparé ou placer chaque page
-sélectionnée dans son propre fichier et télécharger les résultats sous forme
-d’archive ZIP.
+Ouvrez un PDF et choisissez **Diviser par signets** pour séparer en chapitres un manuel, un rapport ou un livre muni de signets. Pour ne conserver que quelques pages, utilisez **Plages de pages** ou la grille de pages. Les deux méthodes fonctionnent localement dans votre navigateur.
 
-## Bons cas d’utilisation
+## Comment diviser un PDF par signets
 
-- Extraire quelques pages d’un long contrat, rapport, manuel ou scan avant de
-  les partager avec quelqu’un d’autre.
-- Séparer des chapitres, factures, formulaires ou sections de pièces jointes en
-  fichiers PDF individuels.
-- Retirer les pages dont vous n’avez pas besoin avant d’envoyer un document à
-  un imprimeur, un service d’assistance ou un circuit d’approbation.
-- Créer des découpes répétables avec une syntaxe de plage comme `1-3,5,8-10`
-  au lieu de cliquer manuellement sur chaque page.
+1. Sélectionnez **Diviser par signets**. Commencez par le niveau 1 pour les chapitres principaux. Si le PDF contient des signets imbriqués, le niveau 2 inclut les chapitres et leurs sous-sections.
+2. Vérifiez les noms de fichiers et les plages de pages. Chaque fichier se termine juste avant le début du chapitre suivant. Les numéros au début des noms conservent l’ordre des pages, même si les titres se répètent.
+3. Choisissez **Créer le ZIP**, puis **Télécharger le ZIP** pour enregistrer les PDF séparés.
+
+Par exemple, si un rapport de 20 pages contient des signets de chapitres aux pages 3, 8 et 15, le ZIP contient les pages préliminaires 1–2 et trois chapitres aux pages 3–7, 8–14 et 15–20. Plusieurs signets sur une même page ne créent qu’une seule coupure. Un signet au milieu d’une page fait commencer le chapitre en haut de cette page.
+
+Lors de la copie des pages, les liens directs vers des pages extérieures à chaque fichier obtenu sont supprimés. Une table des matières imprimée peut ne pas avoir de signets PDF. Les liens externes et les signets sans page de destination sont ignorés. Pour définir vos propres débuts de chapitres, ajoutez des signets dans l’[Éditeur de signets PDF](../pdf-bookmark-editor/) ou saisissez vous-même les plages.
 
 ## Fonctionnement des plages de pages
 

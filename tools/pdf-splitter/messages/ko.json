@@ -31,7 +31,7 @@
   "downloadPdf": "PDF 다운로드",
   "downloadZip": "ZIP 다운로드",
   "resultReady": "다운로드 준비 완료",
-  "resultFileCount": "{count}개 파일",
+  "resultFileCount": "파일 수: {count}",
   "noFileTitle": "선택한 PDF 없음",
   "noFileDescription": "페이지를 선택하고 분할 결과를 생성하려면 PDF를 업로드하세요.",
   "loadingTitle": "PDF 읽는 중",
@@ -54,5 +54,16 @@
   "rangeDuplicate": "범위 표현식에서 각 페이지는 한 번만 나타날 수 있습니다.",
   "workerUnsupported": "이 브라우저에서는 분할에 필요한 PDF 워커를 실행할 수 없습니다.",
   "splitFailed": "분할된 PDF 파일을 생성하지 못했습니다.",
-  "zipFailed": "PDF 파일은 생성되었지만 ZIP 아카이브를 만들 수 없습니다."
+  "zipFailed": "PDF 파일은 생성되었지만 ZIP 아카이브를 만들 수 없습니다.",
+  "splitMethod": "분할 방식",
+  "byBookmarks": "책갈피로 분할",
+  "chapterTitle": "장 미리 보기",
+  "chapterHint": "각 책갈피에서 새 PDF가 시작됩니다. ZIP에는 모든 페이지가 문서 순서대로 한 번씩 포함됩니다.",
+  "depth": "포함할 책갈피 깊이",
+  "level": "수준 {level}",
+  "frontMatter": "앞부분",
+  "untitled": "{page}페이지",
+  "noBookmarks": "이 PDF에는 페이지를 가리키는 책갈피가 없습니다. 페이지 범위를 사용하거나 PDF 책갈피 편집기에서 책갈피를 추가하세요.",
+  "singleChapter": "이 책갈피는 하나의 장만 포함합니다. 다른 분할 위치를 선택하려면 페이지 범위를 사용하세요.",
+  "createZip": "ZIP 만들기"
 }

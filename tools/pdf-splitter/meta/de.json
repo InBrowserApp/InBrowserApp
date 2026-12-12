@@ -1,4 +1,4 @@
 {
   "name": "PDF-Aufteilen",
-  "description": "PDF-Seiten nach Bereich aufteilen, ausgewählte Seiten in eine PDF-Datei extrahieren oder mehrere getrennte Dateien als ZIP-Archiv herunterladen."
+  "description": "Teile eine PDF nach Lesezeichen, Seitenbereichen oder einzelnen Seiten. Prüfe Kapitel in der Vorschau, extrahiere ausgewählte Seiten in eine PDF oder lade separate PDFs als ZIP herunter."
 }

@@ -1,20 +1,16 @@
-## Vad det här verktyget gör
+## Dela en PDF i kapitel eller extrahera valda sidor
 
-PDF-delaren låter dig öppna en PDF i webbläsaren, välja sidor efter intervall
-eller sidnummer och skapa ett mindre dokument. Du kan extrahera valda sidor
-till en PDF, dela upp varje angivet intervall till en separat PDF eller dela upp
-varje vald sida till en egen fil och ladda ned resultaten som ett ZIP-arkiv.
+Öppna en PDF och välj **Dela efter bokmärken** för att dela upp en handbok, rapport eller bok med bokmärken i separata kapitelfiler. Använd **Sidintervall** eller sidrutnätet för att behålla bara några sidor. Båda metoderna körs lokalt i webbläsaren.
 
-## Bra användningsfall
+## Dela en PDF efter bokmärken
 
-- Plocka ut några sidor från ett långt avtal, en rapport, manual eller skanning
-  innan du delar den med någon annan.
-- Dela upp kapitel, fakturor, formulär eller bilageavsnitt i separata
-  PDF-filer.
-- Ta bort sidor du inte behöver innan du skickar ett dokument till ett tryckeri,
-  en supportavdelning eller ett godkännandeflöde.
-- Skapa upprepningsbara delningar med intervallsyntax som `1-3,5,8-10` i
-  stället för att klicka på varje sida manuellt.
+1. Välj **Dela efter bokmärken**. Börja med nivå 1 för huvudkapitlen. Om PDF-filen har nästlade bokmärken omfattar nivå 2 både kapitel och deras underavsnitt.
+2. Kontrollera filnamn och sidintervall. Varje fil slutar precis innan nästa kapitel börjar. Siffror i början av filnamnen håller filerna i sidordning även när titlar upprepas.
+3. Välj **Skapa ZIP** och sedan **Ladda ned ZIP** för att spara de separata PDF-filerna.
+
+Om en rapport på 20 sidor exempelvis har kapitelbokmärken på sidorna 3, 8 och 15 innehåller ZIP-filen de inledande sidorna 1–2 och tre kapitel på sidorna 3–7, 8–14 och 15–20. Bokmärken på samma sida ger bara en delning. Ett bokmärke mitt på en sida startar kapitlet högst upp på den sidan.
+
+Direktlänkar till sidor utanför respektive utdatafil tas bort när sidorna kopieras. En tryckt innehållsförteckning behöver inte ha PDF-bokmärken. Externa länkar och bokmärken utan sidmål hoppas över. För att ange egna kapitelstarter kan du lägga till bokmärken i [PDF-bokmärkesredigeraren](../pdf-bookmark-editor/) eller ange intervallen själv.
 
 ## Så fungerar sidintervall
 

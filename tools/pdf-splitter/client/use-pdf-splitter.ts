@@ -1,9 +1,10 @@
-import { useRef, useState } from "react"
+import { useMemo, useRef, useState } from "react"
 
 import { toErrorCode, toPdfErrorMessage, toRangeErrorMessage } from "./errors"
 import { usePdfDragDrop } from "./use-pdf-drag"
-import { createSingleResult, createZipResult } from "./result-builders"
-import { splitPdfWithWorker } from "./split-pdf-worker"
+import type { Bookmark } from "@workspace/pdf-reader/bookmarks"
+import { bookmarkLevels, chapterFiles } from "../core/chapters"
+import { useSplitOutput } from "./use-split-output"
 import {
   createEvenPageList,
   createOddPageList,
@@ -11,16 +12,10 @@ import {
   formatPagesToRanges,
   parsePageRanges,
 } from "../core/page-ranges"
-import {
-  getOutputBaseName,
-  inspectPdfFile,
-  isPdfFile,
-} from "../core/pdf-document"
+import { inspectPdfFile, isPdfFile } from "../core/pdf-document"
 
 import type { PdfSplitterMessages } from "./types"
 import type { SplitMultipleMode, SplitOutputMode } from "../core/pdf-document"
-
-import type { SplitResult } from "../components/results-card"
 
 function usePdfSplitter(messages: PdfSplitterMessages) {
   const loadTokenRef = useRef(0)
@@ -34,9 +29,18 @@ function usePdfSplitter(messages: PdfSplitterMessages) {
   const [outputMode, setOutputMode] = useState<SplitOutputMode>("single")
   const [multipleMode, setMultipleMode] = useState<SplitMultipleMode>("ranges")
   const [isLoadingDocument, setIsLoadingDocument] = useState(false)
-  const [isGenerating, setIsGenerating] = useState(false)
+  const output = useSplitOutput(messages)
+  const [bookmarks, setBookmarks] = useState<Bookmark[]>([])
+  const [level, setLevel] = useState<number | null>(null)
+  const levels = useMemo(() => bookmarkLevels(bookmarks), [bookmarks])
+  const chapters = useMemo(
+    () =>
+      level === null
+        ? null
+        : chapterFiles(bookmarks, level, pageCount, messages),
+    [bookmarks, level, pageCount, messages]
+  )
   const [error, setError] = useState("")
-  const [result, setResult] = useState<SplitResult | null>(null)
   const { clearDragState, dragHandlers, isDraggingOver } = usePdfDragDrop(
     (file) => {
       void selectFile(file)
@@ -46,19 +50,20 @@ function usePdfSplitter(messages: PdfSplitterMessages) {
   function resetDocumentState() {
     lastInteractedPageRef.current = null
     setPageCount(0)
+    setBookmarks([])
+    setLevel(null)
     setRangeInput("")
     setRangeErrorCode("")
     setSelectedPages([])
     setOutputMode("single")
     setMultipleMode("ranges")
-    setResult(null)
+    output.reset()
   }
 
   function clearFile() {
     loadTokenRef.current += 1
     clearDragState()
     setIsLoadingDocument(false)
-    setIsGenerating(false)
     setSelectedFile(null)
     setError("")
     resetDocumentState()
@@ -76,8 +81,7 @@ function usePdfSplitter(messages: PdfSplitterMessages) {
     }
 
     setRangeErrorCode("")
-    setResult(null)
-    setError("")
+    output.reset()
   }
 
   async function selectFile(file: File | null) {
@@ -108,6 +112,7 @@ function usePdfSplitter(messages: PdfSplitterMessages) {
 
       const allPages = createPageList(inspection.pageCount)
       setPageCount(inspection.pageCount)
+      setBookmarks(inspection.bookmarks)
       setSelection(allPages)
     } catch (inspectionError) {
       if (loadToken !== loadTokenRef.current) {
@@ -126,8 +131,7 @@ function usePdfSplitter(messages: PdfSplitterMessages) {
 
   function handleRangeInputChange(value: string) {
     setRangeInput(value)
-    setResult(null)
-    setError("")
+    output.reset()
 
     if (!value.trim()) {
       setSelectedPages([])
@@ -167,19 +171,32 @@ function usePdfSplitter(messages: PdfSplitterMessages) {
 
   function handleOutputModeChange(mode: SplitOutputMode) {
     setOutputMode(mode)
-    setResult(null)
-    setError("")
+    output.reset()
   }
 
   function handleMultipleModeChange(mode: SplitMultipleMode) {
     setMultipleMode(mode)
-    setResult(null)
-    setError("")
+    output.reset()
   }
 
-  async function generateResult() {
-    if (!selectedFile || isGenerating) {
-      return
+  function changeLevel(next: number | null) {
+    setLevel(next)
+    output.reset()
+  }
+
+  function generateResult() {
+    if (!selectedFile || output.isGenerating) return
+    if (chapters) {
+      const segments = chapters.map(({ start, end }) =>
+        Array.from({ length: end - start + 1 }, (_, i) => start + i)
+      )
+      return output.generate(selectedFile, {
+        outputMode: "multiple",
+        multipleMode: "ranges",
+        pages: [],
+        segments,
+        segmentNames: chapters.map((chapter) => chapter.name),
+      })
     }
 
     let parsed
@@ -192,38 +209,12 @@ function usePdfSplitter(messages: PdfSplitterMessages) {
       return
     }
 
-    setIsGenerating(true)
-    setResult(null)
-    setError("")
-
-    const outputBaseName = getOutputBaseName(selectedFile.name, outputMode)
-
-    try {
-      const sourceBytes = await selectedFile.arrayBuffer()
-      const workerResult = await splitPdfWithWorker({
-        multipleMode,
-        outputBaseName,
-        outputMode,
-        pages: parsed.pagesInOrder,
-        segments: parsed.segments,
-        sourceBytes,
-      })
-
-      if (!workerResult.ok) {
-        setError(toPdfErrorMessage(workerResult.code, messages))
-        return
-      }
-
-      setResult(
-        outputMode === "single"
-          ? createSingleResult(workerResult.result)
-          : createZipResult(workerResult.result, outputBaseName)
-      )
-    } catch (generateError) {
-      setError(toPdfErrorMessage(generateError, messages))
-    } finally {
-      setIsGenerating(false)
-    }
+    return output.generate(selectedFile, {
+      outputMode,
+      multipleMode,
+      pages: parsed.pagesInOrder,
+      segments: parsed.segments,
+    })
   }
 
   const canGenerate = Boolean(
@@ -232,11 +223,12 @@ function usePdfSplitter(messages: PdfSplitterMessages) {
     selectedPages.length > 0 &&
     !rangeErrorCode &&
     !isLoadingDocument &&
-    !isGenerating
+    !output.isGenerating
   )
 
   return {
     actions: {
+      changeLevel,
       clearFile,
       generateResult,
       handleDragEnter: dragHandlers.handleDragEnter,
@@ -255,9 +247,12 @@ function usePdfSplitter(messages: PdfSplitterMessages) {
     },
     state: {
       canGenerate,
-      error,
+      chapters,
+      levels,
+      level,
+      error: error || output.error,
       isDraggingOver,
-      isGenerating,
+      isGenerating: output.isGenerating,
       isLoadingDocument,
       multipleMode,
       outputMode,
@@ -266,7 +261,7 @@ function usePdfSplitter(messages: PdfSplitterMessages) {
         ? toRangeErrorMessage(rangeErrorCode, messages)
         : "",
       rangeInput,
-      result,
+      result: output.result,
       selectedFile,
       selectedPages,
     },

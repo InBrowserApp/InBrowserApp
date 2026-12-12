@@ -31,7 +31,7 @@
   "downloadPdf": "PDF をダウンロード",
   "downloadZip": "ZIP をダウンロード",
   "resultReady": "ダウンロード準備完了",
-  "resultFileCount": "{count} 件のファイル",
+  "resultFileCount": "ファイル数: {count}",
   "noFileTitle": "PDF が選択されていません",
   "noFileDescription": "PDF をアップロードしてページを選択し、分割結果を生成します。",
   "loadingTitle": "PDF を読み込み中",
@@ -54,5 +54,16 @@
   "rangeDuplicate": "範囲式内で同じページを複数回指定することはできません。",
   "workerUnsupported": "このブラウザーでは、分割に必要な PDF ワーカーを実行できません。",
   "splitFailed": "分割 PDF ファイルの生成に失敗しました。",
-  "zipFailed": "PDF ファイルは生成されましたが、ZIP アーカイブを作成できませんでした。"
+  "zipFailed": "PDF ファイルは生成されましたが、ZIP アーカイブを作成できませんでした。",
+  "splitMethod": "分割方法",
+  "byBookmarks": "しおりで分割",
+  "chapterTitle": "章のプレビュー",
+  "chapterHint": "各しおりから新しい PDF が始まります。ZIP にはすべてのページが文書順に 1 回ずつ含まれます。",
+  "depth": "含めるしおりの階層",
+  "level": "レベル {level}",
+  "frontMatter": "前付け",
+  "untitled": "ページ {page}",
+  "noBookmarks": "この PDF にはページを指すしおりがありません。ページ範囲を使うか、PDF のしおり編集ツールでしおりを追加してください。",
+  "singleChapter": "これらのしおりは 1 つの章のみを対象としています。ほかの分割位置を選ぶにはページ範囲を使ってください。",
+  "createZip": "ZIP を作成"
 }

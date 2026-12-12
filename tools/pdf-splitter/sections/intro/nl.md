@@ -1,21 +1,16 @@
-## Wat deze tool doet
+## Een PDF in hoofdstukken splitsen of pagina’s selecteren
 
-Met PDF-splitter kun je een PDF in je browser openen, pagina's kiezen op bereik
-of paginanummer, en een kleiner document genereren. Je kunt geselecteerde
-pagina's naar één PDF extraheren, elk ingevoerd bereik naar een aparte PDF
-splitsen, of elke geselecteerde pagina naar een eigen bestand splitsen en de
-resultaten als ZIP-archief downloaden.
+Open een PDF en kies **Splitsen op bladwijzers** om een handleiding, rapport of boek met bladwijzers in afzonderlijke hoofdstukbestanden te verdelen. Gebruik **Paginabereiken** of het paginaraster om slechts enkele pagina’s te bewaren. Beide methoden werken lokaal in je browser.
 
-## Goede toepassingen
+## Een PDF splitsen op bladwijzers
 
-- Een paar pagina's uit een lang contract, rapport, handboek of scan halen
-  voordat je het met iemand anders deelt.
-- Hoofdstukken, facturen, formulieren of bijlagesecties scheiden in
-  afzonderlijke PDF-bestanden.
-- Pagina's die je niet nodig hebt verwijderen voordat je een document naar een
-  drukkerij, servicedesk of goedkeuringsproces stuurt.
-- Herhaalbare splitsingen maken met bereiksyntaxis zoals `1-3,5,8-10` in plaats
-  van elke pagina handmatig aan te klikken.
+1. Kies **Splitsen op bladwijzers**. Begin met niveau 1 voor de hoofdhoofdstukken. Bij geneste bladwijzers bevat niveau 2 zowel hoofdstukken als hun subhoofdstukken.
+2. Controleer de bestandsnamen en paginabereiken. Elk bestand eindigt vlak voor het volgende hoofdstuk begint. Nummers aan het begin van de bestandsnamen houden de bestanden in paginavolgorde, ook bij dubbele titels.
+3. Kies **ZIP maken** en daarna **ZIP downloaden** om de afzonderlijke PDF’s op te slaan.
+
+Heeft een rapport van 20 pagina’s bijvoorbeeld hoofdstukbladwijzers op pagina 3, 8 en 15, dan bevat de ZIP het voorwerk op pagina 1–2 en drie hoofdstukken op pagina 3–7, 8–14 en 15–20. Bladwijzers op dezelfde pagina leveren maar één splitsing op. Een bladwijzer halverwege een pagina laat het hoofdstuk bovenaan die pagina beginnen.
+
+Directe links naar pagina’s buiten elk uitvoerbestand worden verwijderd wanneer pagina’s worden gekopieerd. Een gedrukte inhoudsopgave bevat niet altijd PDF-bladwijzers. Externe links en bladwijzers zonder doelpagina worden overgeslagen. Voeg voor eigen hoofdstukbeginnen bladwijzers toe in de [PDF-bladwijzereditor](../pdf-bookmark-editor/) of voer zelf de bereiken in.
 
 ## Hoe paginabereiken werken
 

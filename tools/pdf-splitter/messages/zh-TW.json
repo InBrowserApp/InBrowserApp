@@ -31,7 +31,7 @@
   "downloadPdf": "下載 PDF",
   "downloadZip": "下載 ZIP",
   "resultReady": "可下載",
-  "resultFileCount": "{count} 個檔案",
+  "resultFileCount": "檔案數：{count}",
   "noFileTitle": "尚未選取 PDF",
   "noFileDescription": "上傳 PDF 以選擇頁面並產生分割結果。",
   "loadingTitle": "正在讀取 PDF",
@@ -54,5 +54,16 @@
   "rangeDuplicate": "每一頁在範圍表示式中只能出現一次。",
   "workerUnsupported": "此瀏覽器無法執行分割所需的 PDF worker。",
   "splitFailed": "無法產生分割後的 PDF 檔案。",
-  "zipFailed": "PDF 檔案已產生，但無法建立 ZIP 壓縮檔。"
+  "zipFailed": "PDF 檔案已產生，但無法建立 ZIP 壓縮檔。",
+  "splitMethod": "分割方式",
+  "byBookmarks": "依書籤分割",
+  "chapterTitle": "預覽章節",
+  "chapterHint": "每一章從書籤所在的頁面開始。ZIP 內的檔案依頁碼排序，每一頁只會出現一次。",
+  "depth": "分割至",
+  "level": "第 {level} 層",
+  "frontMatter": "前置內容",
+  "untitled": "第 {page} 頁",
+  "noBookmarks": "此 PDF 沒有指向頁面的書籤。請使用頁面範圍，或在 PDF 書籤編輯器中新增書籤。",
+  "singleChapter": "這些書籤只涵蓋一個章節。請使用頁面範圍選擇其他分割位置。",
+  "createZip": "建立 ZIP"
 }

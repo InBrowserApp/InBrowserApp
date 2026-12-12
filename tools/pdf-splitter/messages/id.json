@@ -31,7 +31,7 @@
   "downloadPdf": "Unduh PDF",
   "downloadZip": "Unduh ZIP",
   "resultReady": "Siap diunduh",
-  "resultFileCount": "{count} file",
+  "resultFileCount": "File: {count}",
   "noFileTitle": "Belum ada PDF yang dipilih",
   "noFileDescription": "Unggah PDF untuk memilih halaman dan membuat hasil pemisahan.",
   "loadingTitle": "Membaca PDF",
@@ -54,5 +54,16 @@
   "rangeDuplicate": "Setiap halaman hanya boleh muncul satu kali dalam ekspresi rentang.",
   "workerUnsupported": "Browser ini tidak dapat menjalankan worker PDF yang diperlukan untuk pemisahan.",
   "splitFailed": "Gagal membuat file PDF hasil pemisahan.",
-  "zipFailed": "File PDF berhasil dibuat, tetapi arsip ZIP tidak dapat dibuat."
+  "zipFailed": "File PDF berhasil dibuat, tetapi arsip ZIP tidak dapat dibuat.",
+  "splitMethod": "Metode pemisahan",
+  "byBookmarks": "Pisahkan berdasarkan markah",
+  "chapterTitle": "Pratinjau bab",
+  "chapterHint": "Setiap markah memulai PDF baru. ZIP memuat setiap halaman satu kali sesuai urutan dokumen.",
+  "depth": "Sertakan markah hingga",
+  "level": "Tingkat {level}",
+  "frontMatter": "Halaman awal",
+  "untitled": "Halaman {page}",
+  "noBookmarks": "Tidak ada markah yang mengarah ke halaman dalam PDF ini. Gunakan rentang halaman atau tambahkan markah di Editor Markah PDF.",
+  "singleChapter": "Markah ini mencakup satu bab. Gunakan rentang halaman untuk memilih titik pemisahan lain.",
+  "createZip": "Buat ZIP"
 }

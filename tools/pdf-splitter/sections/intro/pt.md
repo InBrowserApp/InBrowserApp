@@ -1,21 +1,16 @@
-## O que esta ferramenta faz
+## Divida um PDF em capítulos ou extraia páginas selecionadas
 
-O Divisor de PDF permite abrir um PDF no navegador, escolher páginas por
-intervalo ou por número de página e gerar um documento menor. Você pode extrair
-páginas selecionadas para um único PDF, dividir cada intervalo digitado em um
-PDF separado ou dividir cada página selecionada em seu próprio arquivo e baixar
-os resultados como um arquivo ZIP.
+Abra um PDF e escolha **Dividir por marcadores** para transformar um manual, relatório ou livro com marcadores em arquivos separados por capítulo. Para manter apenas algumas páginas, use **Intervalos de páginas** ou a grade de páginas. Ambos os métodos funcionam localmente no navegador.
 
-## Bons casos de uso
+## Como dividir um PDF por marcadores
 
-- Retirar algumas páginas de um contrato, relatório, manual ou digitalização
-  longa antes de compartilhar com outra pessoa.
-- Separar capítulos, faturas, formulários ou seções de anexos em arquivos PDF
-  individuais.
-- Remover páginas desnecessárias antes de enviar um documento para uma gráfica,
-  central de suporte ou fluxo de aprovação.
-- Criar divisões repetíveis com sintaxe de intervalos como `1-3,5,8-10` em vez
-  de clicar manualmente em cada página.
+1. Selecione **Dividir por marcadores**. Comece pelo nível 1 para os capítulos principais. Se o PDF tiver marcadores aninhados, o nível 2 incluirá os capítulos e suas subseções.
+2. Confira os nomes dos arquivos e os intervalos de páginas. Cada arquivo termina logo antes do início do próximo capítulo. Os números no início dos nomes mantêm os arquivos na ordem das páginas, mesmo quando os títulos se repetem.
+3. Escolha **Criar ZIP** e depois **Baixar ZIP** para salvar os PDFs separados.
+
+Por exemplo, se um relatório de 20 páginas tiver marcadores de capítulo nas páginas 3, 8 e 15, o ZIP conterá as páginas preliminares 1–2 e três capítulos nas páginas 3–7, 8–14 e 15–20. Marcadores na mesma página geram apenas uma divisão. Um marcador no meio de uma página inicia o capítulo no topo dessa página.
+
+Ao copiar as páginas, os links diretos para páginas fora de cada arquivo resultante são removidos. Um sumário impresso pode não ter marcadores PDF. Links externos e marcadores sem página de destino são ignorados. Para definir o início dos seus capítulos, adicione marcadores no [Editor de marcadores de PDF](../pdf-bookmark-editor/) ou insira os intervalos manualmente.
 
 ## Como os intervalos de páginas funcionam
 

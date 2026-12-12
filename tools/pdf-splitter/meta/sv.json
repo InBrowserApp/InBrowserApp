@@ -1,4 +1,4 @@
 {
   "name": "PDF-delare",
-  "description": "Dela PDF-sidor efter intervall, extrahera valda sidor till en PDF eller ladda ned flera delade filer som ett ZIP-arkiv."
+  "description": "Dela en PDF efter bokmärken, sidintervall eller enskilda sidor. Förhandsgranska kapitel, extrahera valda sidor till en PDF eller ladda ned separata PDF-filer som ZIP."
 }

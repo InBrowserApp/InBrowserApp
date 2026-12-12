@@ -1,4 +1,4 @@
 {
   "name": "Divisor de PDF",
-  "description": "Divida páginas de PDF por intervalo, extraia páginas selecionadas em um único PDF ou baixe vários arquivos divididos como um arquivo ZIP."
+  "description": "Divida um PDF por marcadores, intervalos de páginas ou páginas individuais. Visualize os capítulos, extraia páginas selecionadas em um PDF ou baixe PDFs separados em um ZIP."
 }

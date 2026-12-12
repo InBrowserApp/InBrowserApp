@@ -1,20 +1,16 @@
-## Cosa fa questo strumento
+## Dividi un PDF in capitoli o estrai le pagine selezionate
 
-PDF Splitter ti consente di aprire un PDF nel browser, scegliere le pagine per
-intervallo o per numero di pagina e generare un documento più piccolo. Puoi
-estrarre le pagine selezionate in un unico PDF, dividere ogni intervallo
-inserito in un PDF separato oppure dividere ogni pagina selezionata nel proprio
-file e scaricare i risultati come archivio ZIP.
+Apri un PDF e scegli **Dividi per segnalibri** per trasformare un manuale, un rapporto o un libro con segnalibri in file separati per capitolo. Per conservare solo alcune pagine, usa **Intervalli di pagine** o la griglia delle pagine. Entrambi i metodi funzionano localmente nel browser.
 
-## Casi d'uso adatti
+## Come dividere un PDF per segnalibri
 
-- Estrarre alcune pagine da un contratto, report, manuale o scansione lungo
-  prima di condividerle con qualcun altro.
-- Separare capitoli, fatture, moduli o sezioni di allegati in singoli file PDF.
-- Rimuovere le pagine che non ti servono prima di inviare un documento a una
-  copisteria, a un help desk o a un flusso di approvazione.
-- Creare divisioni ripetibili con una sintassi di intervalli come
-  `1-3,5,8-10` invece di fare clic manualmente su ogni pagina.
+1. Seleziona **Dividi per segnalibri**. Inizia dal livello 1 per i capitoli principali. Se il PDF contiene segnalibri annidati, il livello 2 include i capitoli e le relative sottosezioni.
+2. Controlla i nomi dei file e gli intervalli di pagine. Ogni file termina subito prima dell’inizio del capitolo successivo. I numeri all’inizio dei nomi mantengono i file nell’ordine delle pagine, anche quando i titoli si ripetono.
+3. Scegli **Crea ZIP**, poi **Scarica ZIP** per salvare i PDF separati.
+
+Ad esempio, se un rapporto di 20 pagine ha segnalibri di capitolo alle pagine 3, 8 e 15, lo ZIP contiene le pagine preliminari 1–2 e tre capitoli alle pagine 3–7, 8–14 e 15–20. Segnalibri sulla stessa pagina producono una sola divisione. Un segnalibro a metà pagina fa iniziare il capitolo all’inizio di quella pagina.
+
+Quando le pagine vengono copiate, i link diretti a pagine esterne a ciascun file risultante vengono rimossi. Un indice stampato può non avere segnalibri PDF. I link esterni e i segnalibri senza una pagina di destinazione vengono ignorati. Per definire l’inizio dei capitoli, aggiungi segnalibri nell’[Editor di segnalibri PDF](../pdf-bookmark-editor/) oppure inserisci tu gli intervalli.
 
 ## Come funzionano gli intervalli di pagine
 

@@ -31,7 +31,7 @@
   "downloadPdf": "PDF'yi indir",
   "downloadZip": "ZIP'i indir",
   "resultReady": "İndirmeye hazır",
-  "resultFileCount": "{count} dosya",
+  "resultFileCount": "Dosyalar: {count}",
   "noFileTitle": "PDF seçilmedi",
   "noFileDescription": "Sayfaları seçip bölme sonucu oluşturmak için bir PDF yükleyin.",
   "loadingTitle": "PDF okunuyor",
@@ -54,5 +54,16 @@
   "rangeDuplicate": "Aralık ifadesinde her sayfa yalnızca bir kez yer alabilir.",
   "workerUnsupported": "Bu tarayıcı, bölme için gereken PDF worker'ını çalıştıramıyor.",
   "splitFailed": "Bölünmüş PDF dosyaları oluşturulamadı.",
-  "zipFailed": "PDF dosyaları oluşturuldu, ancak ZIP arşivi oluşturulamadı."
+  "zipFailed": "PDF dosyaları oluşturuldu, ancak ZIP arşivi oluşturulamadı.",
+  "splitMethod": "Bölme yöntemi",
+  "byBookmarks": "Yer imlerine göre böl",
+  "chapterTitle": "Bölümleri önizle",
+  "chapterHint": "Her yer imi yeni bir PDF başlatır. ZIP, her sayfayı belge sırasına göre bir kez içerir.",
+  "depth": "Yer imlerini şu düzeye kadar dahil et",
+  "level": "Düzey {level}",
+  "frontMatter": "Ön sayfalar",
+  "untitled": "Sayfa {page}",
+  "noBookmarks": "Bu PDF’deki hiçbir yer imi bir sayfayı göstermiyor. Sayfa aralıklarını kullanın veya PDF Yer İmi Düzenleyici’de yer imi ekleyin.",
+  "singleChapter": "Bu yer imleri tek bir bölümü kapsıyor. Başka bölme noktaları seçmek için sayfa aralıklarını kullanın.",
+  "createZip": "ZIP oluştur"
 }

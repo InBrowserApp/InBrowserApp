@@ -1,21 +1,16 @@
-## Apa fungsi alat ini
+## Pisahkan PDF menjadi bab atau ekstrak halaman pilihan
 
-Pemisah PDF memungkinkan Anda membuka PDF di browser, memilih halaman
-berdasarkan rentang atau nomor halaman, dan membuat dokumen yang lebih kecil.
-Anda dapat mengekstrak halaman yang dipilih menjadi satu PDF, memisahkan setiap
-rentang yang diketik menjadi PDF terpisah, atau memisahkan setiap halaman yang
-dipilih menjadi file tersendiri dan mengunduh hasilnya sebagai arsip ZIP.
+Buka PDF dan pilih **Pisahkan berdasarkan markah** untuk memisahkan panduan, laporan, atau buku yang memiliki markah menjadi file per bab. Untuk menyimpan beberapa halaman saja, gunakan **Rentang halaman** atau kisi halaman. Kedua metode berjalan secara lokal di browser Anda.
 
-## Kasus penggunaan yang baik
+## Cara memisahkan PDF berdasarkan markah
 
-- Mengambil beberapa halaman dari kontrak, laporan, panduan, atau pindaian
-  panjang sebelum membagikannya kepada orang lain.
-- Memisahkan bab, faktur, formulir, atau bagian lampiran menjadi file PDF
-  tersendiri.
-- Menghapus halaman yang tidak Anda perlukan sebelum mengirim dokumen ke
-  percetakan, meja dukungan, atau alur persetujuan.
-- Membuat pemisahan yang dapat diulang dengan sintaks rentang seperti
-  `1-3,5,8-10` alih-alih mengeklik setiap halaman secara manual.
+1. Pilih **Pisahkan berdasarkan markah**. Mulai dengan tingkat 1 untuk bab utama. Jika PDF memiliki markah bertingkat, tingkat 2 mencakup bab dan subbagiannya.
+2. Periksa nama file dan rentang halaman. Setiap file berakhir tepat sebelum bab berikutnya dimulai. Angka di awal nama file menjaga urutan halaman meskipun judul berulang.
+3. Pilih **Buat ZIP**, lalu **Unduh ZIP** untuk menyimpan PDF terpisah.
+
+Misalnya, jika laporan 20 halaman memiliki markah bab pada halaman 3, 8, dan 15, ZIP berisi halaman awal 1–2 dan tiga bab pada halaman 3–7, 8–14, dan 15–20. Markah pada halaman yang sama hanya menghasilkan satu pemisahan. Markah di tengah halaman memulai bab dari bagian atas halaman itu.
+
+Tautan langsung ke halaman di luar setiap file hasil akan dihapus saat halaman disalin. Daftar isi tercetak mungkin tidak memiliki markah PDF. Tautan eksternal dan markah tanpa tujuan halaman dilewati. Untuk menentukan awal bab sendiri, tambahkan markah di [Editor Markah PDF](../pdf-bookmark-editor/) atau masukkan rentangnya sendiri.
 
 ## Cara kerja rentang halaman
 

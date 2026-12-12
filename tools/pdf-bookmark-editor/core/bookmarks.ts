@@ -1,9 +1,5 @@
-export type Bookmark = {
-  id: number
-  depth: number
-  title: string
-  page: number | null
-}
+import type { Bookmark } from "@workspace/pdf-reader/bookmarks"
+export type { Bookmark }
 
 export type Move = "up" | "down" | "indent" | "outdent"
 

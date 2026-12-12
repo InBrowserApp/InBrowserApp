@@ -1,10 +1,21 @@
-import { PDFDocument } from "pdf-lib"
+import {
+  readBookmarkTree,
+  type Bookmark,
+} from "@workspace/pdf-reader/bookmarks"
+import {
+  PDFDocument,
+  PDFArray,
+  PDFDict,
+  PDFName,
+  type PDFObject,
+} from "pdf-lib"
 
 type SplitOutputMode = "single" | "multiple"
 type SplitMultipleMode = "ranges" | "pages"
 
 type PdfInspectionResult = Readonly<{
   pageCount: number
+  bookmarks: Bookmark[]
 }>
 
 type SplitPdfInput = Readonly<{
@@ -12,6 +23,7 @@ type SplitPdfInput = Readonly<{
   outputBaseName: string
   outputMode: SplitOutputMode
   pages: readonly number[]
+  segmentNames?: readonly string[]
   segments: readonly (readonly number[])[]
   sourceBytes: ArrayBuffer | Uint8Array
 }>
@@ -112,7 +124,13 @@ async function inspectPdfFile(file: File): Promise<PdfInspectionResult> {
     const sourceBytes = await file.arrayBuffer()
     const document = await PDFDocument.load(sourceBytes)
 
-    return { pageCount: document.getPageCount() }
+    const pageCount = document.getPageCount()
+    try {
+      return { pageCount, bookmarks: readBookmarkTree(document).bookmarks }
+    } catch {
+      // A malformed outline should not block manual page selection.
+      return { pageCount, bookmarks: [] }
+    }
   } catch (error) {
     throw new Error(
       isEncryptedPdfError(error)
@@ -155,10 +173,12 @@ async function splitBySegments(
 
     outputs.push({
       bytes: await createPdfFromPages(sourceDocument, segment),
-      name: `${input.outputBaseName}-part-${String(index + 1).padStart(
-        indexWidth,
-        "0"
-      )}.pdf`,
+      name:
+        input.segmentNames?.[index] ??
+        `${input.outputBaseName}-part-${String(index + 1).padStart(
+          indexWidth,
+          "0"
+        )}.pdf`,
     })
   }
 
@@ -188,6 +208,31 @@ async function createPdfFromPages(
 ) {
   const targetDocument = await PDFDocument.create()
   const pageIndices = pages.map((page) => page - 1)
+  // pdf-lib recursively copies link targets, which can embed another
+  // chapter's pages in a file even though they are not in its page tree.
+  const selected = new Set<PDFObject>(
+    pageIndices.map((i) => sourceDocument.getPage(i).ref)
+  )
+  const key = PDFName.of
+  for (const index of pageIndices) {
+    const page = sourceDocument.getPage(index).node
+    const annotations = page.Annots()
+    if (!annotations) continue
+    const kept = annotations.asArray().filter((ref) => {
+      const annotation = sourceDocument.context.lookup(ref)
+      if (!(annotation instanceof PDFDict)) return true
+      const action = annotation.lookup(key("A"))
+      const destination =
+        action instanceof PDFDict && action.lookup(key("S")) === key("GoTo")
+          ? action.lookup(key("D"))
+          : annotation.lookup(key("Dest"))
+      return (
+        !(destination instanceof PDFArray) || selected.has(destination.get(0))
+      )
+    })
+    if (kept.length !== annotations.size())
+      page.set(key("Annots"), sourceDocument.context.obj(kept))
+  }
   const copiedPages = await targetDocument.copyPages(
     sourceDocument,
     pageIndices
@@ -213,4 +258,4 @@ export {
   splitPdfDocument,
   withPdfExtension,
 }
-export type { SplitMultipleMode, SplitOutputMode }
+export type { SplitMultipleMode, SplitOutputMode, SplitPdfInput }

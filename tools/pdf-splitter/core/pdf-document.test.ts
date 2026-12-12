@@ -1,4 +1,5 @@
-import { PDFDocument } from "pdf-lib"
+import { PDFDocument, PDFDict, PDFName, PDFString } from "pdf-lib"
+import * as outline from "@workspace/pdf-reader/bookmarks"
 import { describe, expect, test, vi } from "vitest"
 
 import {
@@ -91,6 +92,7 @@ describe("inspectPdfFile", () => {
   test("returns the page count for a valid PDF", async () => {
     await expect(inspectPdfFile(await createPdfFile(3))).resolves.toEqual({
       pageCount: 3,
+      bookmarks: [],
     })
   })
 
@@ -166,4 +168,83 @@ describe("splitPdfDocument", () => {
     await expect(readPageCount(outputs[0]!.bytes)).resolves.toBe(1)
     await expect(readPageCount(outputs[1]!.bytes)).resolves.toBe(1)
   })
+})
+
+test("malformed outlines still allow manual selection", async () => {
+  const fail = vi
+    .spyOn(outline, "readBookmarkTree")
+    .mockImplementationOnce(() => {
+      throw new Error("broken destinations")
+    })
+  await expect(inspectPdfFile(await createPdfFile(2))).resolves.toEqual({
+    pageCount: 2,
+    bookmarks: [],
+  })
+  fail.mockRestore()
+})
+
+test("inspects distinct legacy names and string destinations and exports chapters without copying linked pages", async () => {
+  const doc = await PDFDocument.load(await createPdf(4))
+  const { catalog, context } = doc
+  const name = PDFName.of
+  const dest = (n: number) => [doc.getPage(n - 1).ref, name("Fit")]
+  catalog.set(name("Dests"), context.obj({ A: dest(2) }))
+  catalog.set(
+    name("Names"),
+    context.obj({ Dests: { Names: [PDFString.of("A"), dest(4)] } })
+  )
+  const second = context.register(
+    context.obj({ Title: PDFString.of("Second"), Dest: PDFString.of("A") })
+  )
+  const first = context.register(
+    context.obj({ Title: PDFString.of("First"), Dest: name("A"), Next: second })
+  )
+  catalog.set(name("Outlines"), context.obj({ First: first, Last: second }))
+  doc.getPage(0).node.set(
+    name("Annots"),
+    context.obj([
+      { Subtype: "Link", Dest: dest(3) },
+      { Subtype: "Link", A: { S: "GoTo", D: dest(4) } },
+      {
+        Subtype: "Link",
+        A: { S: "URI", URI: PDFString.of("https://example.com") },
+      },
+      { Subtype: "Text" },
+      42,
+    ])
+  )
+  doc
+    .getPage(1)
+    .node.set(name("Annots"), context.obj([{ Subtype: "Link", Dest: dest(3) }]))
+  const sourceBytes = await doc.save()
+  const info = await inspectPdfFile(
+    new File([new Uint8Array(sourceBytes)], "manual.pdf")
+  )
+  expect(info.bookmarks.map((b) => b.page)).toEqual([2, 4])
+  const outputs = await splitPdfDocument({
+    sourceBytes,
+    outputBaseName: "manual",
+    outputMode: "multiple",
+    multipleMode: "ranges",
+    pages: [],
+    segments: [[1], [2, 3], [4]],
+    segmentNames: ["intro.pdf", "first.pdf", "second.pdf"],
+  })
+  expect(outputs.map((o) => o.name)).toEqual([
+    "intro.pdf",
+    "first.pdf",
+    "second.pdf",
+  ])
+  const intro = await PDFDocument.load(outputs[0]!.bytes)
+  expect(intro.getPage(0).node.Annots()!.size()).toBe(3)
+  expect(
+    intro.context
+      .enumerateIndirectObjects()
+      .filter(
+        ([, value]) =>
+          value instanceof PDFDict && value.get(name("Type")) === name("Page")
+      )
+  ).toHaveLength(1)
+  const chapter = await PDFDocument.load(outputs[1]!.bytes)
+  expect(chapter.getPage(0).node.Annots()!.size()).toBe(1)
 })
