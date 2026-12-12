@@ -32175,122 +32175,133 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     category: "pdf",
     secondaryCategories: ["spreadsheet"],
     icon: "table-2",
-    tags: ["pdf", "table", "extract", "excel", "xlsx", "csv", "spreadsheet"],
+    tags: [
+      "pdf",
+      "table",
+      "extract",
+      "combine pages",
+      "multipage table",
+      "repeated headers",
+      "excel",
+      "xlsx",
+      "csv",
+      "spreadsheet",
+    ],
     locales: {
       ar: {
         name: "استخراج الجداول من PDF",
         description:
-          "استخرج جدولًا من PDF إلى Excel (.xlsx) أو CSV. حدّد منطقة الجدول وعاين صفوفه وأعمدته، ثم نزّل البيانات مباشرةً من متصفحك.",
+          "استخرج جداول PDF إلى Excel أو CSV في متصفحك. حدّد جدولًا واجمع صفوفه عبر الصفحات وراجع العناوين المتكررة قبل التنزيل.",
       },
       de: {
         name: "Tabellen aus PDF extrahieren",
         description:
-          "Extrahiere eine Tabelle aus einer PDF als Excel-Datei (.xlsx) oder CSV. Wähle den Tabellenbereich aus, prüfe Zeilen und Spalten in der Vorschau und lade die Daten direkt im Browser herunter.",
+          "Extrahiere PDF-Tabellen im Browser nach Excel oder CSV. Wähle eine Tabelle, kombiniere Zeilen über mehrere Seiten und prüfe wiederholte Kopfzeilen vor dem Download.",
       },
       en: {
         name: "Extract PDF Tables",
         description:
-          "Extract a table from a PDF to Excel (.xlsx) or CSV. Select the table area, preview its rows and columns, and download the data directly in your browser.",
+          "Extract PDF tables to Excel or CSV in your browser. Select a table, combine rows across pages and review repeated headers before downloading.",
       },
       es: {
         name: "Extraer tablas de PDF",
         description:
-          "Extrae una tabla de un PDF y guárdala en Excel (.xlsx) o CSV. Selecciona el área de la tabla, revisa las filas y columnas y descarga los datos desde tu navegador.",
+          "Extrae tablas PDF a Excel o CSV en tu navegador. Selecciona una tabla, combina filas de varias páginas y revisa los encabezados repetidos antes de descargar.",
       },
       fr: {
         name: "Extraire les tableaux d’un PDF",
         description:
-          "Extrayez un tableau d’un PDF au format Excel (.xlsx) ou CSV. Sélectionnez le tableau, vérifiez les lignes et les colonnes, puis téléchargez les données depuis votre navigateur.",
+          "Extrayez des tableaux PDF vers Excel ou CSV dans votre navigateur. Sélectionnez un tableau, combinez les lignes de plusieurs pages et vérifiez les en-têtes répétés avant le téléchargement.",
       },
       he: {
         name: "חילוץ טבלאות מ־PDF",
         description:
-          "חלצו טבלה מקובץ PDF ל־Excel (.xlsx) או ל־CSV. סמנו את שטח הטבלה, בדקו את השורות והעמודות בתצוגה מקדימה והורידו את הנתונים ישירות מהדפדפן.",
+          "חלצו טבלאות PDF ל־Excel או ל־CSV בדפדפן. סמנו טבלה, שלבו שורות מעמודים שונים ובדקו כותרות חוזרות לפני ההורדה.",
       },
       hi: {
         name: "PDF से टेबल निकालें",
         description:
-          "PDF से टेबल का डेटा Excel (.xlsx) या CSV में निकालें। टेबल का हिस्सा चुनें, उसकी पंक्तियों और कॉलम का प्रीव्यू देखें और सीधे अपने ब्राउज़र में डेटा डाउनलोड करें।",
+          "अपने ब्राउज़र में PDF टेबल को Excel या CSV में निकालें। टेबल चुनें, कई पेजों की पंक्तियाँ जोड़ें और डाउनलोड से पहले दोहराए गए शीर्षक जाँचें।",
       },
       id: {
         name: "Ekstrak Tabel dari PDF",
         description:
-          "Ekstrak tabel dari PDF ke Excel (.xlsx) atau CSV. Pilih area tabel, lihat pratinjau baris dan kolomnya, lalu unduh data langsung dari browser.",
+          "Ekstrak tabel PDF ke Excel atau CSV di browser. Pilih tabel, gabungkan baris lintas halaman, dan periksa header berulang sebelum mengunduh.",
       },
       it: {
         name: "Estrai tabelle da PDF",
         description:
-          "Estrai una tabella da un PDF in formato Excel (.xlsx) o CSV. Seleziona l’area della tabella, controlla righe e colonne nell’anteprima e scarica i dati dal browser.",
+          "Estrai tabelle PDF in Excel o CSV nel browser. Seleziona una tabella, combina le righe di più pagine e controlla le intestazioni ripetute prima del download.",
       },
       ja: {
         name: "PDFから表を抽出",
         description:
-          "PDFから表を抽出してExcel（.xlsx）またはCSVに変換できます。表の範囲を選び、行と列をプレビューして、ブラウザーからデータを直接ダウンロードできます。",
+          "PDFの表をブラウザーでExcelやCSVに抽出します。表を選択し、複数ページの行を結合して、重複する見出しを確認してからダウンロードできます。",
       },
       ko: {
         name: "PDF에서 표 추출",
         description:
-          "PDF에서 표를 추출해 Excel(.xlsx) 또는 CSV로 저장하세요. 브라우저에서 표 영역을 선택하고 행과 열을 미리 본 뒤 데이터를 다운로드할 수 있습니다.",
+          "브라우저에서 PDF 표를 Excel 또는 CSV로 추출하세요. 표를 선택하고 여러 페이지의 행을 합친 뒤 반복 머리글을 확인하고 다운로드합니다.",
       },
       ms: {
         name: "Ekstrak Jadual daripada PDF",
         description:
-          "Ekstrak jadual daripada PDF ke Excel (.xlsx) atau CSV. Pilih kawasan jadual, pratonton baris dan lajurnya, kemudian muat turun data terus dari pelayar.",
+          "Ekstrak jadual PDF ke Excel atau CSV dalam pelayar. Pilih jadual, gabungkan baris merentas halaman dan semak tajuk berulang sebelum memuat turun.",
       },
       nl: {
         name: "Tabellen uit PDF halen",
         description:
-          "Haal een tabel uit een PDF en sla die op als Excel-bestand (.xlsx) of CSV. Selecteer het tabelgebied, controleer de rijen en kolommen en download de gegevens rechtstreeks in je browser.",
+          "Haal PDF-tabellen in je browser naar Excel of CSV. Selecteer een tabel, combineer rijen over meerdere pagina’s en controleer herhaalde koprijen vóór het downloaden.",
       },
       no: {
         name: "Hent ut tabeller fra PDF",
         description:
-          "Hent ut en tabell fra en PDF til Excel (.xlsx) eller CSV. Velg tabellområdet, forhåndsvis radene og kolonnene og last ned dataene direkte i nettleseren.",
+          "Trekk ut PDF-tabeller til Excel eller CSV i nettleseren. Velg en tabell, kombiner rader på tvers av sider og kontroller gjentatte overskriftsrader før nedlasting.",
       },
       pl: {
         name: "Wyodrębnij tabele z PDF",
         description:
-          "Przenieś tabelę z PDF do Excela (.xlsx) lub CSV. Zaznacz obszar tabeli, sprawdź wiersze i kolumny, a następnie pobierz dane bezpośrednio w przeglądarce.",
+          "Wyodrębnij tabele PDF do Excela lub CSV w przeglądarce. Wybierz tabelę, połącz wiersze z wielu stron i sprawdź powtarzające się nagłówki przed pobraniem.",
       },
       pt: {
         name: "Extrair tabelas de PDF",
         description:
-          "Extraia uma tabela de um PDF para Excel (.xlsx) ou CSV. Selecione a área da tabela, confira as linhas e colunas na prévia e baixe os dados no navegador.",
+          "Extraia tabelas PDF para Excel ou CSV no navegador. Selecione uma tabela, combine linhas de várias páginas e confira os cabeçalhos repetidos antes de baixar.",
       },
       ru: {
         name: "Извлечь таблицы из PDF",
         description:
-          "Перенесите таблицу из PDF в Excel (.xlsx) или CSV. Выделите область таблицы, проверьте строки и столбцы и скачайте данные прямо в браузере.",
+          "Извлекайте таблицы PDF в Excel или CSV в браузере. Выберите таблицу, объедините строки с нескольких страниц и проверьте повторяющиеся заголовки перед скачиванием.",
       },
       sv: {
         name: "Extrahera tabeller från PDF",
         description:
-          "Extrahera en tabell från en PDF till Excel (.xlsx) eller CSV. Markera tabellområdet, förhandsgranska raderna och kolumnerna och ladda ner data direkt i webbläsaren.",
+          "Extrahera PDF-tabeller till Excel eller CSV i webbläsaren. Välj en tabell, kombinera rader över flera sidor och granska upprepade rubrikrader före nedladdning.",
       },
       th: {
         name: "ดึงตารางจาก PDF",
         description:
-          "ดึงข้อมูลตารางจาก PDF เป็น Excel (.xlsx) หรือ CSV เลือกพื้นที่ตาราง ดูตัวอย่างแถวและคอลัมน์ แล้วดาวน์โหลดข้อมูลได้โดยตรงจากเบราว์เซอร์",
+          "ดึงตาราง PDF เป็น Excel หรือ CSV ในเบราว์เซอร์ เลือกตาราง รวมแถวข้ามหน้า และตรวจสอบหัวตารางที่ซ้ำก่อนดาวน์โหลด",
       },
       tr: {
         name: "PDF’den Tablo Çıkar",
         description:
-          "PDF’deki bir tabloyu Excel (.xlsx) veya CSV’ye aktarın. Tablo alanını seçin, satır ve sütunları önizleyin ve verileri doğrudan tarayıcınızda indirin.",
+          "PDF tablolarını tarayıcınızda Excel veya CSV’ye çıkarın. Bir tablo seçin, sayfalar arasındaki satırları birleştirin ve indirmeden önce tekrarlanan başlıkları inceleyin.",
       },
       vi: {
         name: "Trích xuất bảng từ PDF",
         description:
-          "Trích xuất bảng từ tệp PDF sang Excel (.xlsx) hoặc CSV. Chọn vùng bảng, xem trước các hàng và cột rồi tải dữ liệu xuống ngay trong trình duyệt.",
+          "Trích xuất bảng PDF sang Excel hoặc CSV trong trình duyệt. Chọn bảng, gộp các hàng qua nhiều trang và kiểm tra tiêu đề lặp trước khi tải xuống.",
       },
       "zh-CN": {
         name: "从 PDF 提取表格",
         description:
-          "从 PDF 提取表格并导出为 Excel（.xlsx）或 CSV。在浏览器中框选表格区域、预览行列并下载数据。",
+          "在浏览器中将 PDF 表格提取为 Excel 或 CSV。选择表格、合并跨页数据行，并在下载前检查重复表头。",
       },
       "zh-TW": {
         name: "從 PDF 擷取表格",
         description:
-          "從 PDF 擷取表格並匯出為 Excel（.xlsx）或 CSV。在瀏覽器中框選表格、預覽各列與各欄，再下載資料。",
+          "在瀏覽器中將 PDF 表格擷取為 Excel 或 CSV。選取表格、合併跨頁資料列，並在下載前檢查重複表頭。",
       },
     },
   },

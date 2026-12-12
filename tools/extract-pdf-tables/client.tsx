@@ -3,12 +3,11 @@ import type { PDFDocumentProxy } from "pdfjs-dist"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
 import { FileText, LoaderCircle } from "@workspace/ui/icons"
-import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { readGrid } from "./core/grid"
-import { buildTable, suggestColumns, tokensInArea } from "./core/table"
+import { tableArea } from "./pages"
+import { buildTable, suggestColumns } from "./core/table"
 import { openPdf, readPage, type TablePage } from "./pdf"
 import { Preview } from "./preview"
-import { TablePanel, type Format } from "./table-panel"
+import { TablePanel } from "./table-panel"
 import type { Area, Grid, Messages, TextBox } from "./types"
 
 type Session = { key: number; file: File; pdf: PDFDocumentProxy }
@@ -105,8 +104,6 @@ function Editor({
   }>()
   const [selection, setSelection] = useState<Selection>()
   const [custom, setCustom] = useState<number[]>()
-  const [saving, setSaving] = useState<Format | null>(null)
-  const [exportError, setExportError] = useState(false)
   const current = result?.page === page ? result.value : undefined
   const columns = custom ?? selection?.suggested ?? []
   const rows = selection
@@ -128,21 +125,11 @@ function Editor({
     setPage(number)
     setSelection(undefined)
     setCustom(undefined)
-    setExportError(false)
   }
 
   function select(area: Area) {
     if (!current) return
-    const { canvas } = current
-    const boxes = tokensInArea(current.boxes, area)
-    const grid = boxes.length
-      ? readGrid(
-          canvas
-            .getContext("2d")!
-            .getImageData(0, 0, canvas.width, canvas.height),
-          area
-        )
-      : { rows: [], columns: [] }
+    const { boxes, grid } = tableArea(current, area)
     setSelection({
       area,
       boxes,
@@ -150,22 +137,6 @@ function Editor({
       suggested: suggestColumns(boxes, area, grid),
     })
     setCustom(undefined)
-    setExportError(false)
-  }
-
-  async function download(format: Format) {
-    setSaving(format)
-    setExportError(false)
-    try {
-      const { exportTable } = await import("./core/export")
-      const blob = await exportTable(rows, format)
-      const stem = file.name.replace(/\.pdf$/i, "")
-      downloadBlob(blob, `${stem}-page-${page}-table.${format}`)
-    } catch {
-      setExportError(true)
-    } finally {
-      setSaving(null)
-    }
   }
 
   return (
@@ -185,11 +156,11 @@ function Editor({
         area={selection?.area}
         columns={columns}
         noText={current?.boxes.length === 0}
-        saving={saving}
-        exportError={exportError}
+        pdf={pdf}
+        fileName={file.name}
+        page={page}
         messages={messages}
         onColumns={setCustom}
-        onExport={(format) => void download(format)}
       />
     </div>
   )

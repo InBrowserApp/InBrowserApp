@@ -1,4 +1,4 @@
 {
   "name": "Estrai tabelle da PDF",
-  "description": "Estrai una tabella da un PDF in formato Excel (.xlsx) o CSV. Seleziona l’area della tabella, controlla righe e colonne nell’anteprima e scarica i dati dal browser."
+  "description": "Estrai tabelle PDF in Excel o CSV nel browser. Seleziona una tabella, combina le righe di più pagine e controlla le intestazioni ripetute prima del download."
 }

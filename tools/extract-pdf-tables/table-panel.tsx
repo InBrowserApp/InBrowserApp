@@ -1,4 +1,5 @@
-import { CopyTableButton } from "@workspace/ui/components/tool/copy-table-button"
+import type { PDFDocumentProxy } from "pdfjs-dist"
+import { TableOutput } from "./table-output"
 import { Button } from "@workspace/ui/components/ui/button"
 import {
   Card,
@@ -6,38 +7,31 @@ import {
   CardHeader,
   CardTitle,
 } from "@workspace/ui/components/ui/card"
-import { Download, LoaderCircle, Plus, Trash2 } from "@workspace/ui/icons"
+import { Plus, Trash2 } from "@workspace/ui/icons"
 import { insertDivider } from "./core/table"
 import type { Area, Messages } from "./types"
-
-export type Format = "csv" | "xlsx"
 
 export function TablePanel({
   rows,
   area,
   columns,
   noText,
-  saving,
-  exportError,
+  pdf,
+  fileName,
+  page,
   messages,
   onColumns,
-  onExport,
 }: {
   rows: string[][]
   area: Area | undefined
   columns: number[]
   noText: boolean
-  saving: Format | null
-  exportError: boolean
+  pdf: PDFDocumentProxy
+  fileName: string
+  page: number
   messages: Messages
   onColumns: (columns: number[] | undefined) => void
-  onExport: (format: Format) => void
 }) {
-  const downloads = [
-    { format: "xlsx", label: messages.downloadExcel, variant: "default" },
-    { format: "csv", label: messages.downloadCsv, variant: "outline" },
-  ] as const
-
   return (
     <Card className="min-w-0 gap-4 py-4">
       <CardHeader className="px-4">
@@ -46,57 +40,16 @@ export function TablePanel({
       <CardContent className="flex flex-col gap-4 px-4">
         {area && rows.length ? (
           <>
-            <div
-              role="region"
-              aria-label={messages.tablePreview}
-              // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling in the table preview.
-              tabIndex={0}
-              dir="ltr"
-              className="max-h-[34rem] overflow-auto rounded-lg border focus-visible:outline-2 focus-visible:outline-ring"
-            >
-              <table className="min-w-full border-separate border-spacing-0 text-sm">
-                <tbody>
-                  {rows.map((row, index) => (
-                    <tr key={index} className="odd:bg-muted/35">
-                      {row.map((cell, column) => (
-                        <td
-                          key={column}
-                          dir="auto"
-                          className="min-w-20 border-e border-b px-3 py-2 align-top whitespace-pre-wrap last:border-e-0"
-                        >
-                          {cell}
-                        </td>
-                      ))}
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-            <div className="flex flex-wrap gap-2">
-              <CopyTableButton rows={() => rows} messages={messages} />
-              {downloads.map(({ format, label, variant }) => (
-                <Button
-                  key={format}
-                  type="button"
-                  variant={variant}
-                  disabled={Boolean(saving)}
-                  onClick={() => onExport(format)}
-                  className="min-h-10"
-                >
-                  {saving === format ? (
-                    <LoaderCircle className="animate-spin" aria-hidden="true" />
-                  ) : (
-                    <Download data-icon="inline-start" aria-hidden="true" />
-                  )}
-                  {label}
-                </Button>
-              ))}
-            </div>
-            {exportError && (
-              <p role="alert" className="text-sm text-destructive">
-                {messages.exportError}
-              </p>
-            )}
+            <TableOutput
+              key={page}
+              pdf={pdf}
+              fileName={fileName}
+              page={page}
+              area={area}
+              rows={rows}
+              columns={columns}
+              messages={messages}
+            />
             <details className="rounded-lg border px-3 py-2.5">
               <summary className="cursor-pointer text-sm font-medium">
                 {messages.adjustColumns}

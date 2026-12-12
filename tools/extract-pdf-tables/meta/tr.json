@@ -1,4 +1,4 @@
 {
   "name": "PDF’den Tablo Çıkar",
-  "description": "PDF’deki bir tabloyu Excel (.xlsx) veya CSV’ye aktarın. Tablo alanını seçin, satır ve sütunları önizleyin ve verileri doğrudan tarayıcınızda indirin."
+  "description": "PDF tablolarını tarayıcınızda Excel veya CSV’ye çıkarın. Bir tablo seçin, sayfalar arasındaki satırları birleştirin ve indirmeden önce tekrarlanan başlıkları inceleyin."
 }

@@ -1,4 +1,4 @@
 {
   "name": "Ekstrak Tabel dari PDF",
-  "description": "Ekstrak tabel dari PDF ke Excel (.xlsx) atau CSV. Pilih area tabel, lihat pratinjau baris dan kolomnya, lalu unduh data langsung dari browser."
+  "description": "Ekstrak tabel PDF ke Excel atau CSV di browser. Pilih tabel, gabungkan baris lintas halaman, dan periksa header berulang sebelum mengunduh."
 }

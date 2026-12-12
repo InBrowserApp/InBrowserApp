@@ -1,7 +1,7 @@
 {
   "copyData": "Copiar dados",
   "dataCopied": "Copiado",
-  "dataCopyFailed": "Não foi possível copiar os dados. Selecione-os no resultado ou baixe o arquivo exportado.",
+  "dataCopyFailed": "Não foi possível copiar os dados. Baixe o Excel ou CSV para obter a tabela completa.",
   "choosePdf": "Escolher PDF",
   "changePdf": "Trocar PDF",
   "dropPdf": "ou arraste para cá",
@@ -31,5 +31,18 @@
   "removeDivider": "Remover separador {number}",
   "downloadExcel": "Baixar Excel",
   "downloadCsv": "Baixar CSV",
-  "exportError": "Não foi possível exportar a tabela. Sua seleção foi preservada."
+  "exportError": "Não foi possível exportar a tabela. Sua seleção foi preservada.",
+  "combine": "Combinar páginas",
+  "rangeHint": "Use esta área e estes separadores de colunas a partir da página {page}. Confira se o layout permanece igual.",
+  "lastPage": "Última página",
+  "previewRange": "Visualizar tabela combinada",
+  "singlePage": "Voltar à página {page}",
+  "readingRange": "Lendo página {page} de {last}…",
+  "cancel": "Cancelar",
+  "emptyPage": "Não há texto selecionável nesta área da página {page}. Confira a seleção ou reduza o intervalo.",
+  "failedPage": "Não foi possível ler a página {page}. Tente novamente ou reduza o intervalo.",
+  "combined": "Páginas {first}–{last} · Linhas para exportar: {rows}",
+  "removeHeaders": "Ignorar primeiras linhas iguais ({count})",
+  "headerHint": "Somente a primeira linha de cada página posterior é comparada. Mantenha todas as linhas se a primeira contiver dados.",
+  "showMore": "Mostrar mais linhas"
 }

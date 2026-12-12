@@ -1,7 +1,7 @@
 {
   "copyData": "데이터 복사",
   "dataCopied": "복사됨",
-  "dataCopyFailed": "데이터를 복사할 수 없습니다. 결과 영역에서 데이터를 선택하거나 내보낸 파일을 다운로드하세요.",
+  "dataCopyFailed": "데이터를 복사할 수 없습니다. 전체 표를 받으려면 Excel 또는 CSV를 다운로드하세요.",
   "choosePdf": "PDF 선택",
   "changePdf": "PDF 바꾸기",
   "dropPdf": "또는 여기에 끌어다 놓기",
@@ -31,5 +31,18 @@
   "removeDivider": "구분선 {number} 삭제",
   "downloadExcel": "Excel 다운로드",
   "downloadCsv": "CSV 다운로드",
-  "exportError": "표를 내보낼 수 없습니다. 선택한 영역은 그대로 있습니다."
+  "exportError": "표를 내보낼 수 없습니다. 선택한 영역은 그대로 있습니다.",
+  "combine": "페이지 합치기",
+  "rangeHint": "{page}페이지부터 이 영역과 열 구분선을 사용합니다. 레이아웃이 같은지 확인하세요.",
+  "lastPage": "마지막 페이지",
+  "previewRange": "합친 표 미리 보기",
+  "singlePage": "{page}페이지로 돌아가기",
+  "readingRange": "{last}페이지 중 {page}페이지를 읽는 중…",
+  "cancel": "취소",
+  "emptyPage": "{page}페이지의 이 영역에 선택할 수 있는 텍스트가 없습니다. 선택 영역을 확인하거나 범위를 줄이세요.",
+  "failedPage": "{page}페이지를 읽을 수 없습니다. 다시 시도하거나 범위를 줄이세요.",
+  "combined": "{first}–{last}페이지 · 내보낼 행: {rows}",
+  "removeHeaders": "일치하는 첫 행 건너뛰기 ({count})",
+  "headerHint": "이후 각 페이지의 첫 행만 비교합니다. 첫 행에 데이터가 있다면 모든 행을 유지하세요.",
+  "showMore": "행 더 보기"
 }
