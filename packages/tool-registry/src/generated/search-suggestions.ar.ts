@@ -498,6 +498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-barcode-scanner",
   },
   {
+    category: "video",
+    name: "دمج الترجمة في الفيديو",
+    slug: "burn-subtitles-into-video",
+  },
+  {
     category: "time",
     name: "حاسبة أيام العمل",
     slug: "business-days-calculator",

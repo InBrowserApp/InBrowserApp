@@ -498,6 +498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-barcode-scanner",
   },
   {
+    category: "video",
+    name: "Brenn inn undertekster i video",
+    slug: "burn-subtitles-into-video",
+  },
+  {
     category: "time",
     name: "Kalkulator for arbeidsdager",
     slug: "business-days-calculator",

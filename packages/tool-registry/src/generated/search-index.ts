@@ -12862,6 +12862,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "burn-subtitles-into-video",
+    category: "video",
+    icon: "captions",
+    tags: [
+      "video",
+      "hardcode subtitles",
+      "burn captions",
+      "open captions",
+      "srt",
+      "vtt",
+      "webvtt",
+      "mp4",
+      "webm",
+    ],
+    locales: {
+      ar: {
+        name: "دمج الترجمة في الفيديو",
+        description:
+          "أضف ترجمة SRT أو WebVTT دائمة إلى فيديو MP4 أو WebM. عاين التوقيت وحدّد حجم النص وموضعه، ثم صدّر الفيديو المترجم في متصفحك.",
+      },
+      de: {
+        name: "Untertitel fest in Video einbrennen",
+        description:
+          "Füge dauerhaft sichtbare SRT- oder WebVTT-Untertitel zu MP4- oder WebM-Videos hinzu. Prüfe das Timing, stelle Textgröße und Position ein und exportiere das Video im Browser.",
+      },
+      en: {
+        name: "Burn Subtitles into Video",
+        description:
+          "Add permanent SRT or WebVTT subtitles to MP4 or WebM video. Preview the timing, set the text size and position, then export a captioned video in your browser.",
+      },
+      es: {
+        name: "Incrustar subtítulos en un vídeo",
+        description:
+          "Añade subtítulos SRT o WebVTT permanentes a un vídeo MP4 o WebM. Comprueba la sincronización, ajusta el tamaño y la posición del texto y exporta el vídeo subtitulado en el navegador.",
+      },
+      fr: {
+        name: "Incruster des sous-titres dans une vidéo",
+        description:
+          "Ajoutez des sous-titres SRT ou WebVTT permanents à une vidéo MP4 ou WebM. Vérifiez leur synchronisation, réglez la taille et la position du texte, puis exportez la vidéo sous-titrée dans votre navigateur.",
+      },
+      he: {
+        name: "הטמעת כתוביות בווידאו",
+        description:
+          "הוסיפו כתוביות SRT או WebVTT קבועות לסרטון MP4 או WebM. בדקו את התזמון, הגדירו גודל ומיקום לטקסט וייצאו סרטון עם כתוביות בדפדפן.",
+      },
+      hi: {
+        name: "वीडियो में सबटाइटल स्थायी रूप से जोड़ें",
+        description:
+          "MP4 या WebM वीडियो में स्थायी SRT या WebVTT सबटाइटल जोड़ें। टाइमिंग का प्रीव्यू देखें, टेक्स्ट का आकार और स्थान तय करें, फिर ब्राउज़र में सबटाइटल वाला वीडियो एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Sematkan subtitle ke video",
+        description:
+          "Tambahkan subtitle SRT atau WebVTT permanen ke video MP4 atau WebM. Pratinjau waktunya, atur ukuran dan posisi teks, lalu ekspor video bersubtitle di browser.",
+      },
+      it: {
+        name: "Imprimi sottotitoli nel video",
+        description:
+          "Aggiungi sottotitoli SRT o WebVTT permanenti a un video MP4 o WebM. Controlla i tempi, imposta dimensione e posizione del testo ed esporta il video sottotitolato nel browser.",
+      },
+      ja: {
+        name: "動画に字幕を焼き込む",
+        description:
+          "SRTまたはWebVTT字幕をMP4・WebM動画に焼き込みます。タイミングを確認し、文字サイズと位置を設定して、ブラウザーで字幕付き動画を書き出せます。",
+      },
+      ko: {
+        name: "동영상에 자막 입히기",
+        description:
+          "SRT 또는 WebVTT 자막을 MP4나 WebM 동영상에 영구적으로 입힙니다. 타이밍을 미리 보고 글자 크기와 위치를 설정한 뒤 브라우저에서 내보내세요.",
+      },
+      ms: {
+        name: "Benamkan sari kata dalam video",
+        description:
+          "Tambahkan sari kata SRT atau WebVTT kekal pada video MP4 atau WebM. Pratonton masa, tetapkan saiz dan kedudukan teks, kemudian eksport video bersari kata dalam pelayar anda.",
+      },
+      nl: {
+        name: "Ondertitels in video branden",
+        description:
+          "Voeg permanente SRT- of WebVTT-ondertitels toe aan MP4- of WebM-video. Controleer de timing, stel tekstgrootte en positie in en exporteer de ondertitelde video in je browser.",
+      },
+      no: {
+        name: "Brenn inn undertekster i video",
+        description:
+          "Legg til permanente SRT- eller WebVTT-undertekster i MP4- eller WebM-video. Forhåndsvis timingen, velg tekststørrelse og plassering, og eksporter videoen i nettleseren.",
+      },
+      pl: {
+        name: "Wypalanie napisów w wideo",
+        description:
+          "Dodaj trwałe napisy SRT lub WebVTT do wideo MP4 lub WebM. Sprawdź synchronizację, ustaw rozmiar i położenie tekstu, a następnie wyeksportuj wideo w przeglądarce.",
+      },
+      pt: {
+        name: "Incorporar legendas no vídeo",
+        description:
+          "Adicione legendas SRT ou WebVTT permanentes a um vídeo MP4 ou WebM. Verifique a sincronização, ajuste o tamanho e a posição do texto e exporte o vídeo legendado no navegador.",
+      },
+      ru: {
+        name: "Вшить субтитры в видео",
+        description:
+          "Добавьте постоянные субтитры SRT или WebVTT в видео MP4 или WebM. Проверьте синхронизацию, настройте размер и положение текста и экспортируйте видео в браузере.",
+      },
+      sv: {
+        name: "Bränn in undertexter i video",
+        description:
+          "Lägg till permanenta SRT- eller WebVTT-undertexter i MP4- eller WebM-video. Förhandsgranska tiderna, ställ in textstorlek och placering och exportera videon i webbläsaren.",
+      },
+      th: {
+        name: "ฝังคำบรรยายลงในวิดีโอ",
+        description:
+          "ฝังคำบรรยาย SRT หรือ WebVTT แบบถาวรลงในวิดีโอ MP4 หรือ WebM ดูตัวอย่างเวลา ตั้งขนาดและตำแหน่งข้อความ แล้วส่งออกวิดีโอพร้อมคำบรรยายในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Altyazıları Videoya Göm",
+        description:
+          "MP4 veya WebM videoya kalıcı SRT ya da WebVTT altyazıları ekleyin. Zamanlamayı önizleyin, metin boyutunu ve konumunu ayarlayın, ardından altyazılı videoyu tarayıcınızda dışa aktarın.",
+      },
+      vi: {
+        name: "Gắn phụ đề cứng vào video",
+        description:
+          "Thêm phụ đề SRT hoặc WebVTT cố định vào video MP4 hoặc WebM. Xem trước thời gian, đặt cỡ chữ và vị trí, rồi xuất video có phụ đề trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "将字幕烧录到视频",
+        description:
+          "将 SRT 或 WebVTT 字幕永久烧录到 MP4 或 WebM 视频中。预览时间、设置文字大小和位置，然后在浏览器中导出带字幕的视频。",
+      },
+      "zh-TW": {
+        name: "將字幕燒錄至影片",
+        description:
+          "將 SRT 或 WebVTT 字幕永久燒錄至 MP4 或 WebM 影片。預覽時間、設定文字大小和位置，再於瀏覽器中匯出附字幕的影片。",
+      },
+    },
+  },
+  {
     slug: "business-days-calculator",
     category: "time",
     icon: "calendar-days",

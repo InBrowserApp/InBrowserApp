@@ -21,5 +21,9 @@ export const tool = defineTool({
     "soft subtitles",
   ],
   relatedGroups: ["video-subtitles", "speech-transcription"],
-  relatedTools: ["subtitle-converter", "audio-to-text"],
+  relatedTools: [
+    "burn-subtitles-into-video",
+    "subtitle-converter",
+    "audio-to-text",
+  ],
 })
