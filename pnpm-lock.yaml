@@ -336,8 +336,8 @@ catalogs:
       specifier: ^0.7.1
       version: 0.7.1
     '@ofdjs/viewer':
-      specifier: 0.1.1
-      version: 0.1.1
+      specifier: 0.1.2
+      version: 0.1.2
     '@osmix/pbf':
       specifier: 0.0.10
       version: 0.0.10
@@ -20894,7 +20894,7 @@ importers:
     dependencies:
       '@ofdjs/viewer':
         specifier: 'catalog:'
-        version: 0.1.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 0.1.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@workspace/pdf-reader':
         specifier: workspace:*
         version: link:../../packages/lib/pdf-reader
@@ -20931,7 +20931,7 @@ importers:
     dependencies:
       '@ofdjs/viewer':
         specifier: 'catalog:'
-        version: 0.1.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 0.1.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@workspace/tool-sdk':
         specifier: workspace:*
         version: link:../../packages/tool-sdk
@@ -31757,8 +31757,8 @@ packages:
     resolution: {integrity: sha512-oGB+UxlgWcgQkgwo8GcEGwemoTFt3FIO9ababBmaGwXIoBKZ+GTy0pP185beGg7Llih/NSHSV2XAs1lnznocSg==}
     engines: {node: '>= 8'}
 
-  '@ofdjs/viewer@0.1.1':
-    resolution: {integrity: sha512-NxNH3Kp6AYO+MLnHxVV8v+Y81z4B/gmGtzJv/oXmLHWgy30uY3o4a24TgFjT3LL/T2gPlaArrCuF/wDe36k2wQ==}
+  '@ofdjs/viewer@0.1.2':
+    resolution: {integrity: sha512-DOw18piS7OXSlG1mXbQB3a5MkzvQJGhdoGZqfmZe+IptYzL+R1uCcuFzSgloyvTdazSwtubHc7XR5DAnpC+AFA==}
     peerDependencies:
       react: '>=18'
       react-dom: '>=18'
@@ -42598,7 +42598,7 @@ snapshots:
       '@nodelib/fs.scandir': 2.1.5
       fastq: 1.20.3
 
-  '@ofdjs/viewer@0.1.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@ofdjs/viewer@0.1.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       fflate: 0.8.3
     optionalDependencies:
