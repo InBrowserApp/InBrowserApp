@@ -83,7 +83,7 @@ catalog:
   djvu-rs: 0.46.0
   mediabunny: 1.66.0
   mp3tag.js: 3.17.1
-  "@mediabunny/flac-encoder": 1.66.5
+  "@mediabunny/flac-encoder": 1.66.7
   onnxruntime-web: 1.31.1
   "@sherpaw/asr": 0.3.0
   "@sherpaw/vad": 0.3.0
