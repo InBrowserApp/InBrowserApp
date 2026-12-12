@@ -320,7 +320,7 @@ catalog:
   bidi-js: 1.0.3
   bip39: ^3.1.2
   # v3 depends on the unpublished @c4312/blake3-internal@2.1.7.
-  blake3-wasm: 2.1.5
+  blake3-wasm: 3.0.0
   blakejs: ^1.2.1
   buffer: ^6.0.3
   class-variance-authority: ^0.7.1
