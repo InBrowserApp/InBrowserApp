@@ -1,5 +1,22 @@
 # Changelog
 
+## [2.21.0](https://github.com/InBrowserApp/InBrowserApp/compare/v2.20.0...v2.21.0) (2026-12-12)
+
+
+### Features
+
+* burn SRT and WebVTT captions into video ([#2611](https://github.com/InBrowserApp/InBrowserApp/issues/2611)) ([d0f17e2](https://github.com/InBrowserApp/InBrowserApp/commit/d0f17e2e24375d116840c11ba8c865d4f6657be4)), closes [#2610](https://github.com/InBrowserApp/InBrowserApp/issues/2610)
+* calculate date ranges for business day estimates ([#2602](https://github.com/InBrowserApp/InBrowserApp/issues/2602)) ([afe64dd](https://github.com/InBrowserApp/InBrowserApp/commit/afe64dd63d24180a02f8060e1094fdfc3efe935a)), closes [#2601](https://github.com/InBrowserApp/InBrowserApp/issues/2601)
+* combine PDF tables across consecutive pages ([#2625](https://github.com/InBrowserApp/InBrowserApp/issues/2625)) ([1243455](https://github.com/InBrowserApp/InBrowserApp/commit/1243455d4cf985341e43e92109cbfce590c59198)), closes [#2624](https://github.com/InBrowserApp/InBrowserApp/issues/2624)
+* compare Excel workbooks by cell address ([#2614](https://github.com/InBrowserApp/InBrowserApp/issues/2614)) ([8c7cffa](https://github.com/InBrowserApp/InBrowserApp/commit/8c7cffa672be7d1115f7e5a01965d602b9322329)), closes [#2612](https://github.com/InBrowserApp/InBrowserApp/issues/2612)
+* convert animated GIF, WebP and APNG to MP4 ([#2629](https://github.com/InBrowserApp/InBrowserApp/issues/2629)) ([0aefdb9](https://github.com/InBrowserApp/InBrowserApp/commit/0aefdb9910c7978abacaef28e6610bd33c3cf459)), closes [#2628](https://github.com/InBrowserApp/InBrowserApp/issues/2628)
+* merge CSV and TSV files by column name ([#2607](https://github.com/InBrowserApp/InBrowserApp/issues/2607)) ([bbef968](https://github.com/InBrowserApp/InBrowserApp/commit/bbef968e18173e8b216495f40049f22e0ec33254)), closes [#2606](https://github.com/InBrowserApp/InBrowserApp/issues/2606)
+* redact JSON values by field name ([#2627](https://github.com/InBrowserApp/InBrowserApp/issues/2627)) ([c8d1ebe](https://github.com/InBrowserApp/InBrowserApp/commit/c8d1ebecf918be6d5d81440d05cc435486a57f0c)), closes [#2626](https://github.com/InBrowserApp/InBrowserApp/issues/2626)
+* repair invalid JSON and preview text changes ([#2623](https://github.com/InBrowserApp/InBrowserApp/issues/2623)) ([8769eb5](https://github.com/InBrowserApp/InBrowserApp/commit/8769eb5a49367aa10e0c58f0e369956613602fdf)), closes [#2622](https://github.com/InBrowserApp/InBrowserApp/issues/2622)
+* split CSV files by maximum file size ([#2619](https://github.com/InBrowserApp/InBrowserApp/issues/2619)) ([ff88d2c](https://github.com/InBrowserApp/InBrowserApp/commit/ff88d2cf384786b258b3d310648aedc29573de26)), closes [#2618](https://github.com/InBrowserApp/InBrowserApp/issues/2618)
+* split PDFs into chapters by bookmark level ([#2617](https://github.com/InBrowserApp/InBrowserApp/issues/2617)) ([28c8986](https://github.com/InBrowserApp/InBrowserApp/commit/28c8986178ea15ac3bc243c05eaad7ba166fad9b)), closes [#2615](https://github.com/InBrowserApp/InBrowserApp/issues/2615)
+* verify folders against checksum lists ([#2621](https://github.com/InBrowserApp/InBrowserApp/issues/2621)) ([8980ae5](https://github.com/InBrowserApp/InBrowserApp/commit/8980ae5bb92cf259ead14dfcb49dc24292dbaf77)), closes [#2620](https://github.com/InBrowserApp/InBrowserApp/issues/2620)
+
 ## [2.20.0](https://github.com/InBrowserApp/InBrowserApp/compare/v2.19.0...v2.20.0) (2026-12-04)
 
 
