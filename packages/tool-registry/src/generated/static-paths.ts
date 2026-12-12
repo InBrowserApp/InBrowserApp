@@ -9110,6 +9110,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "burn-subtitles-into-video",
+    language: "ar",
+  },
+  {
+    slug: "burn-subtitles-into-video",
+    language: "de",
+  },
+  {
+    slug: "burn-subtitles-into-video",
+    language: "en",
+  },
+  {
+    slug: "burn-subtitles-into-video",
+    language: "es",
+  },
+  {
+    slug: "burn-subtitles-into-video",
+    language: "fr",
+  },
+  {
+    slug: "burn-subtitles-into-video",
+    language: "he",
+  },
+  {
+    slug: "burn-subtitles-into-video",
+    language: "hi",
+  },
+  {
+    slug: "burn-subtitles-into-video",
+    language: "id",
+  },
+  {
+    slug: "burn-subtitles-into-video",
+    language: "it",
+  },
+  {
+    slug: "burn-subtitles-into-video",
+    language: "ja",
+  },
+  {
+    slug: "burn-subtitles-into-video",
+    language: "ko",
+  },
+  {
+    slug: "burn-subtitles-into-video",
+    language: "ms",
+  },
+  {
+    slug: "burn-subtitles-into-video",
+    language: "nl",
+  },
+  {
+    slug: "burn-subtitles-into-video",
+    language: "no",
+  },
+  {
+    slug: "burn-subtitles-into-video",
+    language: "pl",
+  },
+  {
+    slug: "burn-subtitles-into-video",
+    language: "pt",
+  },
+  {
+    slug: "burn-subtitles-into-video",
+    language: "ru",
+  },
+  {
+    slug: "burn-subtitles-into-video",
+    language: "sv",
+  },
+  {
+    slug: "burn-subtitles-into-video",
+    language: "th",
+  },
+  {
+    slug: "burn-subtitles-into-video",
+    language: "tr",
+  },
+  {
+    slug: "burn-subtitles-into-video",
+    language: "vi",
+  },
+  {
+    slug: "burn-subtitles-into-video",
+    language: "zh-CN",
+  },
+  {
+    slug: "burn-subtitles-into-video",
+    language: "zh-TW",
+  },
+  {
     slug: "business-days-calculator",
     language: "ar",
   },

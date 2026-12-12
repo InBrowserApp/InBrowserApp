@@ -498,6 +498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-barcode-scanner",
   },
   {
+    category: "video",
+    name: "動画に字幕を焼き込む",
+    slug: "burn-subtitles-into-video",
+  },
+  {
     category: "time",
     name: "営業日計算ツール",
     slug: "business-days-calculator",

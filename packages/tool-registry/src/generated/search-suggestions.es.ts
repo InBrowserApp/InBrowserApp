@@ -498,6 +498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-barcode-scanner",
   },
   {
+    category: "video",
+    name: "Incrustar subtítulos en un vídeo",
+    slug: "burn-subtitles-into-video",
+  },
+  {
     category: "time",
     name: "Calculadora de días hábiles",
     slug: "business-days-calculator",

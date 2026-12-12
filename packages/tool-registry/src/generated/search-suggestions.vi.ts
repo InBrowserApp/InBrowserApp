@@ -498,6 +498,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-barcode-scanner",
   },
   {
+    category: "video",
+    name: "Gắn phụ đề cứng vào video",
+    slug: "burn-subtitles-into-video",
+  },
+  {
     category: "time",
     name: "Máy tính ngày làm việc",
     slug: "business-days-calculator",
