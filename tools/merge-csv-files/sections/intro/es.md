@@ -14,6 +14,6 @@ Añade filas cuando cada archivo contenga otro lote del mismo tipo de registros,
 
 ## ¿Qué formatos CSV son compatibles?
 
-Usa UTF-8 o UTF-16 con marca de orden de bytes. La herramienta detecta separadores habituales, como comas, puntos y coma, tabulaciones y barras verticales. Conserva los saltos de línea entrecomillados dentro de una celda y omite las líneas vacías. El archivo descargado es CSV separado por comas en UTF-8 con marca de orden de bytes. Los valores como `00123` conservan sus ceros en el CSV. Importa esa columna como texto para que los ceros sigan visibles en una hoja de cálculo.
+Usa UTF-8 o UTF-16 con marca de orden de bytes. La herramienta detecta separadores habituales, como comas, puntos y coma, tabulaciones y barras verticales. Si las comas decimales confunden la detección, escribe `sep=;` en una línea independiente encima del encabezado para forzar el uso del punto y coma como separador. Conserva los saltos de línea entrecomillados dentro de una celda y omite las líneas vacías. El archivo descargado es CSV separado por comas en UTF-8 con marca de orden de bytes. Los valores como `00123` conservan sus ceros en el CSV. Importa esa columna como texto para que los ceros sigan visibles en una hoja de cálculo.
 
 La combinación se realiza en tu navegador. Se conservan los valores de las celdas, incluido el texto que una hoja de cálculo podría ejecutar como fórmula. Revisa los archivos de fuentes desconocidas antes de abrir el resultado en una hoja de cálculo.

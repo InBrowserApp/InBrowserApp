@@ -14,6 +14,6 @@ Tambah baris apabila setiap fail mengandungi kumpulan lain bagi jenis rekod yang
 
 ## Format CSV manakah yang disokong?
 
-Gunakan UTF-8 atau UTF-16 dengan tanda susunan bait. Alat ini mengesan pemisah biasa termasuk koma, koma bertitik, tab dan garis menegak. Pemisah baris dalam tanda petikan dikekalkan dalam sel dan baris kosong dilangkau. Fail muat turun ialah fail UTF-8 yang dipisahkan dengan koma dan mempunyai tanda susunan bait. Nilai seperti `00123` mengekalkan sifarnya dalam CSV. Import lajur itu sebagai teks supaya sifar kekal kelihatan dalam hamparan.
+Gunakan UTF-8 atau UTF-16 dengan tanda susunan bait. Alat ini mengesan pemisah biasa termasuk koma, koma bertitik, tab dan garis menegak. Jika koma perpuluhan mengganggu pengesanan, letakkan `sep=;` pada baris tersendiri di atas pengepala untuk menetapkan koma bertitik sebagai pemisah. Pemisah baris dalam tanda petikan dikekalkan dalam sel dan baris kosong dilangkau. Fail muat turun ialah fail UTF-8 yang dipisahkan dengan koma dan mempunyai tanda susunan bait. Nilai seperti `00123` mengekalkan sifarnya dalam CSV. Import lajur itu sebagai teks supaya sifar kekal kelihatan dalam hamparan.
 
 Gabungan dilakukan dalam pelayar anda. Nilai sel dikekalkan, termasuk teks yang mungkin dijalankan sebagai formula oleh hamparan. Semak fail daripada sumber yang tidak dikenali sebelum membuka hasil dalam hamparan.

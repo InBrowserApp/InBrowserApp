@@ -14,6 +14,6 @@ Tambahkan baris jika setiap file berisi kumpulan lain dari jenis rekaman yang sa
 
 ## Format CSV apa yang didukung?
 
-Gunakan UTF-8 atau UTF-16 dengan tanda urutan byte. Alat ini mendeteksi pemisah umum termasuk koma, titik koma, tab, dan garis vertikal. Pemisah baris dalam tanda kutip dipertahankan di dalam sel dan baris kosong dilewati. File unduhan menggunakan UTF-8, dipisahkan koma, dan memiliki tanda urutan byte. Nilai seperti `00123` mempertahankan angka nolnya dalam CSV. Impor kolom tersebut sebagai teks agar angka nol tetap terlihat di spreadsheet.
+Gunakan UTF-8 atau UTF-16 dengan tanda urutan byte. Alat ini mendeteksi pemisah umum termasuk koma, titik koma, tab, dan garis vertikal. Jika koma desimal mengacaukan deteksi, tulis `sep=;` pada baris tersendiri di atas header untuk menggunakan titik koma sebagai pemisah. Pemisah baris dalam tanda kutip dipertahankan di dalam sel dan baris kosong dilewati. File unduhan menggunakan UTF-8, dipisahkan koma, dan memiliki tanda urutan byte. Nilai seperti `00123` mempertahankan angka nolnya dalam CSV. Impor kolom tersebut sebagai teks agar angka nol tetap terlihat di spreadsheet.
 
 Penggabungan berlangsung di browser Anda. Nilai sel dipertahankan, termasuk teks yang mungkin dijalankan sebagai rumus oleh spreadsheet. Periksa file dari sumber yang tidak dikenal sebelum membuka hasilnya di spreadsheet.

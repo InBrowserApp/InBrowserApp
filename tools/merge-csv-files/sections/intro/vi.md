@@ -14,6 +14,6 @@ Nối hàng khi mỗi tệp chứa một nhóm bản ghi khác cùng loại, ch�
 
 ## Những định dạng CSV nào được hỗ trợ?
 
-Dùng UTF-8 hoặc UTF-16 có dấu thứ tự byte. Công cụ nhận diện các dấu phân cách phổ biến gồm dấu phẩy, dấu chấm phẩy, tab và dấu gạch đứng. Công cụ giữ ngắt dòng trong dấu ngoặc kép bên trong một ô và bỏ qua dòng trống. Tệp tải xuống dùng UTF-8, phân cách bằng dấu phẩy và có dấu thứ tự byte. Các giá trị như `00123` giữ nguyên số 0 trong CSV. Hãy nhập cột đó dưới dạng văn bản để các số 0 vẫn hiển thị trong bảng tính.
+Dùng UTF-8 hoặc UTF-16 có dấu thứ tự byte. Công cụ nhận diện các dấu phân cách phổ biến gồm dấu phẩy, dấu chấm phẩy, tab và dấu gạch đứng. Nếu dấu phẩy thập phân làm việc nhận diện bị nhầm, hãy đặt `sep=;` trên một dòng riêng phía trên hàng tiêu đề để dùng dấu chấm phẩy làm dấu phân cách. Công cụ giữ ngắt dòng trong dấu ngoặc kép bên trong một ô và bỏ qua dòng trống. Tệp tải xuống dùng UTF-8, phân cách bằng dấu phẩy và có dấu thứ tự byte. Các giá trị như `00123` giữ nguyên số 0 trong CSV. Hãy nhập cột đó dưới dạng văn bản để các số 0 vẫn hiển thị trong bảng tính.
 
 Việc gộp diễn ra trong trình duyệt. Giá trị ô được giữ nguyên, kể cả văn bản mà bảng tính có thể chạy như công thức. Hãy kiểm tra các tệp từ nguồn lạ trước khi mở kết quả trong bảng tính.

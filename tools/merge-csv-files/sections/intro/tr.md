@@ -14,6 +14,6 @@ Her dosya, farklı aylara ait siparişler gibi aynı türden başka bir kayıt g
 
 ## Hangi CSV biçimleri desteklenir?
 
-UTF-8 veya bayt sırası işaretli UTF-16 kullanın. Araç virgül, noktalı virgül, sekme ve dikey çizgi gibi yaygın ayırıcıları algılar. Tırnak içindeki satır sonlarını hücre içinde korur ve boş satırları atlar. İndirilen dosya, bayt sırası işareti içeren ve virgülle ayrılmış UTF-8 biçimindedir. `00123` gibi değerlerdeki sıfırlar CSV dosyasında korunur. Sıfırların elektronik tabloda görünmeye devam etmesi için bu sütunu metin olarak içe aktarın.
+UTF-8 veya bayt sırası işaretli UTF-16 kullanın. Araç virgül, noktalı virgül, sekme ve dikey çizgi gibi yaygın ayırıcıları algılar. Ondalık virgüller algılamayı yanıltırsa noktalı virgülü ayırıcı olarak zorunlu kılmak için başlığın üstüne, ayrı bir satıra `sep=;` yazın. Tırnak içindeki satır sonlarını hücre içinde korur ve boş satırları atlar. İndirilen dosya, bayt sırası işareti içeren ve virgülle ayrılmış UTF-8 biçimindedir. `00123` gibi değerlerdeki sıfırlar CSV dosyasında korunur. Sıfırların elektronik tabloda görünmeye devam etmesi için bu sütunu metin olarak içe aktarın.
 
 Birleştirme tarayıcınızda yapılır. Elektronik tablonun formül olarak çalıştırabileceği metinler dahil hücre değerleri korunur. Sonucu elektronik tabloda açmadan önce kaynağını bilmediğiniz dosyaları kontrol edin.

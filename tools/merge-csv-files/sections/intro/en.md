@@ -14,6 +14,6 @@ Append rows when each file contains another batch of the same kind of record, su
 
 ## Which CSV formats work?
 
-Use UTF-8 or UTF-16 with a byte-order mark. The tool detects common separators including commas, semicolons, tabs and vertical bars. It keeps quoted line breaks inside a cell and skips empty lines. The download is a comma-separated UTF-8 file with a byte-order mark. Values such as `00123` keep their zeros in the CSV. Import that column as text to keep the zeros visible in a spreadsheet.
+Use UTF-8 or UTF-16 with a byte-order mark. The tool detects common separators including commas, semicolons, tabs and vertical bars. If decimal commas confuse detection, put `sep=;` on its own line above the header to force a semicolon separator. It keeps quoted line breaks inside a cell and skips empty lines. The download is a comma-separated UTF-8 file with a byte-order mark. Values such as `00123` keep their zeros in the CSV. Import that column as text to keep the zeros visible in a spreadsheet.
 
 The merge runs in your browser. Cell values are preserved, including text that a spreadsheet might run as a formula. Review files from unfamiliar sources before opening the result in a spreadsheet.

@@ -6,20 +6,27 @@ export type Problem =
   | { kind: "wide"; row: number }
 
 export async function readTable(file: File): Promise<Table | Problem> {
-  let records: string[][]
+  let csv
   try {
     const bytes = new Uint8Array(await file.arrayBuffer())
-    records = readCsvTable(bytes, file.name, { skipBlankLines: true }).rows
+    csv = readCsvTable(bytes, file.name)
   } catch {
     return { kind: "invalid" }
   }
-  const headers = records.shift()!.map((cell) => cell.trim())
+  const start = csv.rows.findIndex((_, i) => !csv.blankRows?.has(i))
+  if (start < 0) return { kind: "invalid" }
+  const headers = csv.rows[start]!.map((cell) => cell.trim())
   if (headers.includes("") || new Set(headers).size !== headers.length) {
     return { kind: "header" }
   }
-  const wide = records.findIndex((row) => row.length > headers.length)
-  if (wide >= 0) return { kind: "wide", row: wide + 2 }
-  return { name: file.name, headers, rows: records }
+  const rows: string[][] = []
+  for (let i = start + 1; i < csv.rows.length; i++) {
+    if (csv.blankRows?.has(i)) continue
+    const row = csv.rows[i]!
+    if (row.length > headers.length) return { kind: "wide", row: i + 1 }
+    rows.push(row)
+  }
+  return { name: file.name, headers, rows }
 }
 
 const previewLimit = 12

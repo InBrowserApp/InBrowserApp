@@ -14,6 +14,6 @@ Lägg till rader när varje fil innehåller ytterligare poster av samma typ, til
 
 ## Vilka CSV-format fungerar?
 
-Använd UTF-8 eller UTF-16 med en byteordningsmarkering. Verktyget identifierar vanliga avgränsare som komma, semikolon, tabbar och lodstreck. Radbrytningar inom citattecken behålls i cellen och tomma rader hoppas över. Den nedladdade filen är en kommaseparerad UTF-8-fil med byteordningsmarkering. Värden som `00123` behåller sina nollor i CSV-filen. Importera kolumnen som text för att behålla nollorna synliga i ett kalkylblad.
+Använd UTF-8 eller UTF-16 med en byteordningsmarkering. Verktyget identifierar vanliga avgränsare som komma, semikolon, tabbar och lodstreck. Om decimalkomman stör identifieringen, skriv `sep=;` på en egen rad ovanför rubrikraden för att använda semikolon som avgränsare. Radbrytningar inom citattecken behålls i cellen och tomma rader hoppas över. Den nedladdade filen är en kommaseparerad UTF-8-fil med byteordningsmarkering. Värden som `00123` behåller sina nollor i CSV-filen. Importera kolumnen som text för att behålla nollorna synliga i ett kalkylblad.
 
 Sammanfogningen sker i webbläsaren. Cellvärden bevaras, även text som ett kalkylprogram kan köra som en formel. Granska filer från okända källor innan du öppnar resultatet i ett kalkylprogram.

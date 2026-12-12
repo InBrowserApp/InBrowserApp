@@ -14,6 +14,6 @@ Legg til rader når hver fil inneholder flere poster av samme type, for eksempel
 
 ## Hvilke CSV-formater fungerer?
 
-Bruk UTF-8 eller UTF-16 med byteordremarkering. Verktøyet gjenkjenner vanlige skilletegn som komma, semikolon, tabulator og loddrett strek. Linjeskift innenfor anførselstegn beholdes i cellen, og tomme linjer hoppes over. Den nedlastede filen er en kommaseparert UTF-8-fil med byteordremarkering. Verdier som `00123` beholder nullene i CSV-filen. Importer kolonnen som tekst for å beholde synlige nuller i et regneark.
+Bruk UTF-8 eller UTF-16 med byteordremarkering. Verktøyet gjenkjenner vanlige skilletegn som komma, semikolon, tabulator og loddrett strek. Hvis desimalkommaer forstyrrer gjenkjenningen, setter du `sep=;` på en egen linje over overskriftsraden for å bruke semikolon som skilletegn. Linjeskift innenfor anførselstegn beholdes i cellen, og tomme linjer hoppes over. Den nedlastede filen er en kommaseparert UTF-8-fil med byteordremarkering. Verdier som `00123` beholder nullene i CSV-filen. Importer kolonnen som tekst for å beholde synlige nuller i et regneark.
 
 Sammenslåingen skjer i nettleseren. Celleverdier beholdes, også tekst som et regnearkprogram kan kjøre som en formel. Kontroller filer fra ukjente kilder før du åpner resultatet i et regnearkprogram.

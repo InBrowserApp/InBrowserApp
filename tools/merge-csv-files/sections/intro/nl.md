@@ -14,6 +14,6 @@ Voeg rijen toe als elk bestand een nieuwe reeks records van dezelfde soort bevat
 
 ## Welke CSV-formaten werken?
 
-Gebruik UTF-8 of UTF-16 met een bytevolgordemarkering. De tool herkent gangbare scheidingstekens, zoals komma's, puntkomma's, tabs en verticale strepen. Regeleinden tussen aanhalingstekens blijven binnen een cel behouden en lege regels worden overgeslagen. De download is een kommagescheiden UTF-8-bestand met een bytevolgordemarkering. Waarden zoals `00123` behouden hun nullen in de CSV. Importeer die kolom als tekst om de nullen zichtbaar te houden in een spreadsheet.
+Gebruik UTF-8 of UTF-16 met een bytevolgordemarkering. De tool herkent gangbare scheidingstekens, zoals komma's, puntkomma's, tabs en verticale strepen. Als decimale komma’s de herkenning verstoren, zet dan `sep=;` op een aparte regel boven de koprij om een puntkomma als scheidingsteken af te dwingen. Regeleinden tussen aanhalingstekens blijven binnen een cel behouden en lege regels worden overgeslagen. De download is een kommagescheiden UTF-8-bestand met een bytevolgordemarkering. Waarden zoals `00123` behouden hun nullen in de CSV. Importeer die kolom als tekst om de nullen zichtbaar te houden in een spreadsheet.
 
 Het samenvoegen gebeurt in je browser. Celwaarden blijven behouden, inclusief tekst die een spreadsheet als formule kan uitvoeren. Controleer bestanden van onbekende bronnen voordat je het resultaat in een spreadsheet opent.

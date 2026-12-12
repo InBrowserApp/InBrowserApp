@@ -14,6 +14,6 @@ Hängen Sie Zeilen an, wenn jede Datei weitere Datensätze derselben Art enthäl
 
 ## Welche CSV-Formate funktionieren?
 
-Verwenden Sie UTF-8 oder UTF-16 mit Byte-Reihenfolge-Markierung. Das Tool erkennt gängige Trennzeichen wie Kommas, Semikolons, Tabulatoren und senkrechte Striche. Zeilenumbrüche innerhalb einer zitierten Zelle bleiben erhalten, leere Zeilen werden übersprungen. Der Download ist eine kommagetrennte UTF-8-Datei mit Byte-Reihenfolge-Markierung. Werte wie `00123` behalten ihre Nullen in der CSV-Datei. Importieren Sie die Spalte als Text, damit die Nullen in einer Tabellenkalkulation sichtbar bleiben.
+Verwenden Sie UTF-8 oder UTF-16 mit Byte-Reihenfolge-Markierung. Das Tool erkennt gängige Trennzeichen wie Kommas, Semikolons, Tabulatoren und senkrechte Striche. Wenn Dezimalkommas die Erkennung stören, setzen Sie `sep=;` in eine eigene Zeile über der Kopfzeile, um ein Semikolon als Trennzeichen festzulegen. Zeilenumbrüche innerhalb einer zitierten Zelle bleiben erhalten, leere Zeilen werden übersprungen. Der Download ist eine kommagetrennte UTF-8-Datei mit Byte-Reihenfolge-Markierung. Werte wie `00123` behalten ihre Nullen in der CSV-Datei. Importieren Sie die Spalte als Text, damit die Nullen in einer Tabellenkalkulation sichtbar bleiben.
 
 Die Zusammenführung erfolgt im Browser. Zellwerte bleiben erhalten, auch Text, den eine Tabellenkalkulation als Formel ausführen könnte. Prüfen Sie Dateien aus unbekannten Quellen, bevor Sie das Ergebnis in einer Tabellenkalkulation öffnen.

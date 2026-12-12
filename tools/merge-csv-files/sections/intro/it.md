@@ -14,6 +14,6 @@ Aggiungi righe quando ogni file contiene un altro gruppo di record dello stesso 
 
 ## Quali formati CSV sono supportati?
 
-Usa UTF-8 o UTF-16 con indicatore dell’ordine dei byte. Lo strumento rileva i separatori comuni, tra cui virgole, punti e virgola, tabulazioni e barre verticali. Mantiene le interruzioni di riga tra virgolette all’interno di una cella e ignora le righe vuote. Il download è un file UTF-8 separato da virgole con indicatore dell’ordine dei byte. Valori come `00123` mantengono gli zeri nel CSV. Importa la colonna come testo per mantenere visibili gli zeri in un foglio di calcolo.
+Usa UTF-8 o UTF-16 con indicatore dell’ordine dei byte. Lo strumento rileva i separatori comuni, tra cui virgole, punti e virgola, tabulazioni e barre verticali. Se le virgole decimali confondono il rilevamento, inserisci `sep=;` su una riga a sé sopra l’intestazione per imporre il punto e virgola come separatore. Mantiene le interruzioni di riga tra virgolette all’interno di una cella e ignora le righe vuote. Il download è un file UTF-8 separato da virgole con indicatore dell’ordine dei byte. Valori come `00123` mantengono gli zeri nel CSV. Importa la colonna come testo per mantenere visibili gli zeri in un foglio di calcolo.
 
 L’unione avviene nel browser. I valori delle celle vengono conservati, incluso il testo che un foglio di calcolo potrebbe eseguire come formula. Controlla i file provenienti da fonti sconosciute prima di aprire il risultato in un foglio di calcolo.

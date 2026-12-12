@@ -19,14 +19,14 @@ export type CsvFormat = {
 
 export type CsvDocument = {
   rows: string[][]
+  blankRows?: ReadonlySet<number>
   format: CsvFormat
 }
 
 export function readCsv(
   bytes: Uint8Array,
   fileName: string,
-  separator?: string,
-  skipBlankLines = false
+  separator?: string
 ): CsvDocument {
   const encoding =
     bytes[0] === 0xff && bytes[1] === 0xfe
@@ -38,18 +38,13 @@ export function readCsv(
     fatal: true,
     ignoreBOM: true,
   }).decode(bytes)
-  return parseCsv(text, fileName, encoding, separator, skipBlankLines)
+  return parseCsv(text, fileName, encoding, separator)
 }
 
-export function readCsvTable(
-  bytes: Uint8Array,
-  filename: string,
-  { skipBlankLines = false } = {}
-) {
-  if (/\.tsv$/i.test(filename))
-    return readCsv(bytes, filename, undefined, skipBlankLines)
+export function readCsvTable(bytes: Uint8Array, filename: string) {
+  if (/\.tsv$/i.test(filename)) return readCsv(bytes, filename)
   try {
-    const comma = readCsv(bytes, filename, ",", skipBlankLines)
+    const comma = readCsv(bytes, filename, ",")
     const width = comma.rows[0]!.length
     // Prefer a consistent comma-delimited table over a guess based on other punctuation.
     if (
@@ -63,7 +58,7 @@ export function readCsvTable(
   } catch {
     // A different delimiter can make valid quoted fields unparseable as comma CSV.
   }
-  return readCsv(bytes, filename, undefined, skipBlankLines)
+  return readCsv(bytes, filename)
 }
 
 function detectDelimiter(body: string) {
@@ -100,8 +95,7 @@ export function parseCsv(
   text: string,
   fileName = "",
   encoding: Encoding = "utf-8",
-  separator?: string,
-  skipBlankLines = false
+  separator?: string
 ): CsvDocument {
   const bom = text.startsWith("\uFEFF")
   if (bom) text = text.slice(1)
@@ -113,12 +107,7 @@ export function parseCsv(
   const namedTsv = /\.tsv$/i.test(fileName)
   const delimiter =
     separator ?? directive?.[1] ?? (namedTsv ? "\t" : detectDelimiter(body))
-  const normalized = normalizeCsvRecordEndings(
-    body,
-    [delimiter],
-    skipBlankLines
-  )
-  if (!normalized.text) throw new Error("empty")
+  const normalized = normalizeCsvRecordEndings(body, [delimiter])
   const { linebreak } = normalized
   const result = Papa.parse<string[]>(normalized.text, {
     delimiter,
@@ -132,6 +121,7 @@ export function parseCsv(
 
   return {
     rows: result.data,
+    ...(normalized.blankRows.size && { blankRows: normalized.blankRows }),
     format: {
       delimiter,
       linebreak,

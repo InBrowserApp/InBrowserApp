@@ -14,6 +14,6 @@ Dopisz wiersze, gdy każdy plik zawiera kolejną partię rekordów tego samego r
 
 ## Jakie formaty CSV są obsługiwane?
 
-Użyj UTF-8 lub UTF-16 ze znacznikiem kolejności bajtów. Narzędzie wykrywa typowe separatory, w tym przecinki, średniki, tabulatory i pionowe kreski. Zachowuje podziały wierszy ujęte w cudzysłów wewnątrz komórki i pomija puste wiersze. Pobrany plik używa kodowania UTF-8 ze znacznikiem kolejności bajtów i przecinków jako separatorów. Wartości takie jak `00123` zachowują zera w pliku CSV. Zaimportuj tę kolumnę jako tekst, aby zera były widoczne w arkuszu kalkulacyjnym.
+Użyj UTF-8 lub UTF-16 ze znacznikiem kolejności bajtów. Narzędzie wykrywa typowe separatory, w tym przecinki, średniki, tabulatory i pionowe kreski. Jeśli przecinki dziesiętne zakłócają wykrywanie, umieść `sep=;` w osobnym wierszu nad nagłówkiem, aby wymusić średnik jako separator. Zachowuje podziały wierszy ujęte w cudzysłów wewnątrz komórki i pomija puste wiersze. Pobrany plik używa kodowania UTF-8 ze znacznikiem kolejności bajtów i przecinków jako separatorów. Wartości takie jak `00123` zachowują zera w pliku CSV. Zaimportuj tę kolumnę jako tekst, aby zera były widoczne w arkuszu kalkulacyjnym.
 
 Łączenie odbywa się w przeglądarce. Wartości komórek są zachowywane, także tekst, który arkusz kalkulacyjny może wykonać jako formułę. Sprawdź pliki z nieznanych źródeł przed otwarciem wyniku w arkuszu kalkulacyjnym.

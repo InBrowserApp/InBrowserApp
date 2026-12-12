@@ -14,6 +14,6 @@ Acrescente linhas quando cada ficheiro contiver outro conjunto do mesmo tipo de 
 
 ## Que formatos CSV são suportados?
 
-Use UTF-8 ou UTF-16 com marca de ordem de bytes. A ferramenta deteta separadores comuns, incluindo vírgulas, pontos e vírgulas, tabulações e barras verticais. Mantém as quebras de linha entre aspas dentro de uma célula e ignora linhas vazias. O ficheiro descarregado é separado por vírgulas e usa UTF-8 com marca de ordem de bytes. Valores como `00123` mantêm os zeros no CSV. Importe essa coluna como texto para manter os zeros visíveis numa folha de cálculo.
+Use UTF-8 ou UTF-16 com marca de ordem de bytes. A ferramenta deteta separadores comuns, incluindo vírgulas, pontos e vírgulas, tabulações e barras verticais. Se as vírgulas decimais confundirem a deteção, coloque `sep=;` numa linha separada acima do cabeçalho para impor o ponto e vírgula como separador. Mantém as quebras de linha entre aspas dentro de uma célula e ignora linhas vazias. O ficheiro descarregado é separado por vírgulas e usa UTF-8 com marca de ordem de bytes. Valores como `00123` mantêm os zeros no CSV. Importe essa coluna como texto para manter os zeros visíveis numa folha de cálculo.
 
 A combinação é feita no navegador. Os valores das células são preservados, incluindo texto que uma folha de cálculo possa executar como fórmula. Reveja ficheiros de fontes desconhecidas antes de abrir o resultado numa folha de cálculo.

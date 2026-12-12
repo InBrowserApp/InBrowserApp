@@ -73,6 +73,7 @@ describe("stacking CSV files", () => {
     ["x, ,y\n1,2,3", { kind: "header" }],
     ["a, a\n1,2", { kind: "header" }],
     ["a,b\n1,2\n3,4,5", { kind: "wide", row: 3 }],
+    ["a,b\n1,2\n\n3,4,5", { kind: "wide", row: 4 }],
   ])(
     "identifies an ambiguous or malformed input %s",
     async (input, problem) => {
