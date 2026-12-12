@@ -29,6 +29,7 @@
     "@tool/android-app-bundle-viewer": "workspace:*",
     "@tool/android-r8-retrace": "workspace:*",
     "@tool/animated-avif-converter": "workspace:*",
+    "@tool/animated-image-to-mp4": "workspace:*",
     "@tool/animated-webp-maker": "workspace:*",
     "@tool/animated-webp-to-apng-converter": "workspace:*",
     "@tool/animated-webp-to-gif-converter": "workspace:*",

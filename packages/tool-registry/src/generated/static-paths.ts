@@ -2026,6 +2026,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "animated-image-to-mp4",
+    language: "ar",
+  },
+  {
+    slug: "animated-image-to-mp4",
+    language: "de",
+  },
+  {
+    slug: "animated-image-to-mp4",
+    language: "en",
+  },
+  {
+    slug: "animated-image-to-mp4",
+    language: "es",
+  },
+  {
+    slug: "animated-image-to-mp4",
+    language: "fr",
+  },
+  {
+    slug: "animated-image-to-mp4",
+    language: "he",
+  },
+  {
+    slug: "animated-image-to-mp4",
+    language: "hi",
+  },
+  {
+    slug: "animated-image-to-mp4",
+    language: "id",
+  },
+  {
+    slug: "animated-image-to-mp4",
+    language: "it",
+  },
+  {
+    slug: "animated-image-to-mp4",
+    language: "ja",
+  },
+  {
+    slug: "animated-image-to-mp4",
+    language: "ko",
+  },
+  {
+    slug: "animated-image-to-mp4",
+    language: "ms",
+  },
+  {
+    slug: "animated-image-to-mp4",
+    language: "nl",
+  },
+  {
+    slug: "animated-image-to-mp4",
+    language: "no",
+  },
+  {
+    slug: "animated-image-to-mp4",
+    language: "pl",
+  },
+  {
+    slug: "animated-image-to-mp4",
+    language: "pt",
+  },
+  {
+    slug: "animated-image-to-mp4",
+    language: "ru",
+  },
+  {
+    slug: "animated-image-to-mp4",
+    language: "sv",
+  },
+  {
+    slug: "animated-image-to-mp4",
+    language: "th",
+  },
+  {
+    slug: "animated-image-to-mp4",
+    language: "tr",
+  },
+  {
+    slug: "animated-image-to-mp4",
+    language: "vi",
+  },
+  {
+    slug: "animated-image-to-mp4",
+    language: "zh-CN",
+  },
+  {
+    slug: "animated-image-to-mp4",
+    language: "zh-TW",
+  },
+  {
     slug: "animated-webp-maker",
     language: "ar",
   },

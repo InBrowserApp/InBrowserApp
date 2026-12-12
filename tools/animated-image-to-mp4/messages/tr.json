@@ -1,0 +1,21 @@
+{
+  "choose": "Animasyon seç",
+  "change": "Dosyayı değiştir",
+  "drop": "veya buraya bırakın",
+  "local": "Dosyalarınız bu tarayıcıda kalır.",
+  "opening": "Animasyon okunuyor…",
+  "invalid": "En az iki kare içeren hareketli bir GIF, WebP veya APNG seçin.",
+  "unsupported": "Bu tarayıcı bu boyutta H.264 video kodlayamıyor. Daha küçük bir animasyon veya başka bir tarayıcı deneyin.",
+  "failed": "Video oluşturulamadı. Daha küçük bir animasyon veya daha az oynatma sayısı deneyin.",
+  "source": "İlk kare",
+  "frames": "Kare sayısı: {count}",
+  "plays": "Toplam oynatma sayısı",
+  "playsHint": "Görüntü sonsuz döngüde olsa bile video bu toplam oynatma sayısından sonra biter.",
+  "background": "Arka plan rengi",
+  "backgroundHint": "Bu renk MP4’teki saydam alanları doldurur.",
+  "convert": "MP4’e dönüştür",
+  "working": "MP4 oluşturuluyor…",
+  "cancel": "İptal",
+  "result": "MP4 önizlemesi",
+  "download": "MP4’ü indir"
+}

@@ -1,0 +1,21 @@
+{
+  "choose": "选择动画",
+  "change": "更换文件",
+  "drop": "或将文件拖到此处",
+  "local": "文件保留在此浏览器中。",
+  "opening": "正在读取动画…",
+  "invalid": "请选择至少包含两帧的动态 GIF、WebP 或 APNG。",
+  "unsupported": "此浏览器无法以该尺寸编码 H.264 视频。请尝试较小的动画或其他浏览器。",
+  "failed": "无法创建视频。请尝试较小的动画或减少播放次数。",
+  "source": "第一帧",
+  "frames": "帧数：{count}",
+  "plays": "总播放次数",
+  "playsHint": "即使图片无限循环，视频也会在播放指定次数后结束。",
+  "background": "背景颜色",
+  "backgroundHint": "此颜色会填充 MP4 中的透明区域。",
+  "convert": "转为 MP4",
+  "working": "正在创建 MP4…",
+  "cancel": "取消",
+  "result": "MP4 预览",
+  "download": "下载 MP4"
+}

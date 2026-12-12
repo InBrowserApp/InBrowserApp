@@ -1,0 +1,21 @@
+{
+  "choose": "Animatie kiezen",
+  "change": "Bestand wijzigen",
+  "drop": "of zet het hier neer",
+  "local": "Je bestanden blijven in deze browser.",
+  "opening": "Animatie lezen…",
+  "invalid": "Kies een geanimeerde GIF, WebP of APNG met minstens twee frames.",
+  "unsupported": "Deze browser kan geen H.264-video op dit formaat coderen. Probeer een kleinere animatie of een andere browser.",
+  "failed": "De video kon niet worden gemaakt. Probeer een kleinere animatie of minder afspeelbeurten.",
+  "source": "Eerste frame",
+  "frames": "Frames: {count}",
+  "plays": "Aantal afspeelbeurten",
+  "playsHint": "De video stopt na dit aantal afspeelbeurten, ook als de afbeelding eindeloos wordt herhaald.",
+  "background": "Achtergrondkleur",
+  "backgroundHint": "Deze kleur vult transparante delen in de MP4.",
+  "convert": "Naar MP4 converteren",
+  "working": "MP4 maken…",
+  "cancel": "Annuleren",
+  "result": "MP4-voorbeeld",
+  "download": "MP4 downloaden"
+}

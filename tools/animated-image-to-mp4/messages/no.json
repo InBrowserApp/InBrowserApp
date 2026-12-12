@@ -1,0 +1,21 @@
+{
+  "choose": "Velg animasjon",
+  "change": "Bytt fil",
+  "drop": "eller slipp den her",
+  "local": "Filene dine blir i nettleseren.",
+  "opening": "Leser animasjon…",
+  "invalid": "Velg en animert GIF, WebP eller APNG med minst to bilderuter.",
+  "unsupported": "Denne nettleseren kan ikke kode H.264-video i denne størrelsen. Prøv en mindre animasjon eller en annen nettleser.",
+  "failed": "Kunne ikke opprette videoen. Prøv en mindre animasjon eller færre avspillinger.",
+  "source": "Første bilderute",
+  "frames": "Bilderuter: {count}",
+  "plays": "Antall avspillinger",
+  "playsHint": "Videoen slutter etter dette antallet avspillinger, selv om bildet går i løkke uten slutt.",
+  "background": "Bakgrunnsfarge",
+  "backgroundHint": "Fargen fyller gjennomsiktige områder i MP4-filen.",
+  "convert": "Konverter til MP4",
+  "working": "Oppretter MP4…",
+  "cancel": "Avbryt",
+  "result": "Forhåndsvisning av MP4",
+  "download": "Last ned MP4"
+}

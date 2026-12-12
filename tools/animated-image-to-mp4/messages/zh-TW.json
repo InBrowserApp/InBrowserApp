@@ -1,0 +1,21 @@
+{
+  "choose": "選擇動畫",
+  "change": "更換檔案",
+  "drop": "或將檔案拖放至此",
+  "local": "檔案會留在此瀏覽器中。",
+  "opening": "正在讀取動畫…",
+  "invalid": "請選擇至少包含兩個影格的動態 GIF、WebP 或 APNG。",
+  "unsupported": "此瀏覽器無法以這個尺寸編碼 H.264 影片。請試用較小的動畫或其他瀏覽器。",
+  "failed": "無法建立影片。請試用較小的動畫或減少播放次數。",
+  "source": "第一個影格",
+  "frames": "影格數：{count}",
+  "plays": "總播放次數",
+  "playsHint": "即使圖片無限循環，影片也會在播放指定次數後結束。",
+  "background": "背景顏色",
+  "backgroundHint": "此顏色會填滿 MP4 中的透明區域。",
+  "convert": "轉換為 MP4",
+  "working": "正在建立 MP4…",
+  "cancel": "取消",
+  "result": "MP4 預覽",
+  "download": "下載 MP4"
+}

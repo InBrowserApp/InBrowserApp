@@ -1,0 +1,21 @@
+{
+  "choose": "Choose animation",
+  "change": "Change file",
+  "drop": "or drop it here",
+  "local": "Your files stay in this browser.",
+  "opening": "Reading animation…",
+  "invalid": "Choose an animated GIF, WebP or APNG with at least two frames.",
+  "unsupported": "This browser cannot encode H.264 video at this size. Try a smaller animation or another browser.",
+  "failed": "Could not create this video. Try a smaller animation or fewer plays.",
+  "source": "First frame",
+  "frames": "Frames: {count}",
+  "plays": "Times to play",
+  "playsHint": "The video ends after this many plays, even if the image loops forever.",
+  "background": "Background color",
+  "backgroundHint": "This color fills transparent areas in the MP4.",
+  "convert": "Convert to MP4",
+  "working": "Creating MP4…",
+  "cancel": "Cancel",
+  "result": "MP4 preview",
+  "download": "Download MP4"
+}
