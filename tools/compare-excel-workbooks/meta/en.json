@@ -1,0 +1,4 @@
+{
+  "name": "Compare Excel Workbooks",
+  "description": "Compare two Excel workbooks across all worksheets. Find changed formulas and cell values, spot added or removed sheets and download a CSV report by cell address."
+}

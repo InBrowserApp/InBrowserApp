@@ -5,7 +5,7 @@ import type { WorkSheet } from "xlsx"
 import { zipSync, unzipSync, strToU8, strFromU8 } from "fflate"
 import Papa from "papaparse"
 import { marked } from "marked"
-import { readWorkbook } from "./read-workbook"
+import { readWorkbook, readWorkbookFile } from "./read-workbook"
 import { exportWorksheet } from "./export-worksheet"
 import { cellValue, markdownCell } from "./values"
 import { parseRange, rangeAddress } from "./range"
@@ -335,4 +335,20 @@ test("preserves cell errors and typed values, and classifies real failures", () 
     [new Error("invalidRange"), "invalidRange"],
   ])
     expect(failure(reason)).toBe(expected)
+})
+
+test("can keep literal _xlfn. text for a formula comparison", async () => {
+  const book = utils.book_new()
+  const formula = 'COUNTIF(A2:A9,"_xlfn.test")'
+  utils.book_append_sheet(
+    book,
+    { A1: { t: "n", v: 0, f: formula }, "!ref": "A1" },
+    "Sheet"
+  )
+  const file = new File(
+    [write(book, { type: "array", bookType: "xlsx" })],
+    "test.xlsx"
+  )
+  const parsed = await readWorkbookFile(file, true)
+  expect(parsed.Sheets.Sheet!.A1.f).toBe(formula)
 })

@@ -1,0 +1,4 @@
+{
+  "name": "Bandingkan Buku Kerja Excel",
+  "description": "Bandingkan dua buku kerja Excel merentas semua lembaran kerja. Cari perubahan formula dan nilai sel, lembaran yang ditambah atau dibuang dan muat turun laporan CSV mengikut alamat sel."
+}

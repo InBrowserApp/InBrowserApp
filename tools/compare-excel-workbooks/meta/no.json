@@ -1,0 +1,4 @@
+{
+  "name": "Sammenlign Excel-arbeidsbøker",
+  "description": "Sammenlign to Excel-arbeidsbøker på tvers av alle regneark. Finn endrede formler og celleverdier, se ark som er lagt til eller fjernet, og last ned en CSV-rapport etter celleadresse."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Porównywanie skoroszytów Excel",
+  "description": "Porównaj dwa skoroszyty Excel we wszystkich arkuszach. Znajdź zmienione formuły i wartości komórek, wykryj dodane lub usunięte arkusze i pobierz raport CSV według adresów komórek."
+}

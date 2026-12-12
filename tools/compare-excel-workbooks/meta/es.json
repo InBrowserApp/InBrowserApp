@@ -1,0 +1,4 @@
+{
+  "name": "Comparar libros de Excel",
+  "description": "Compara dos libros de Excel en todas sus hojas. Encuentra cambios en fórmulas y valores de celdas, detecta hojas añadidas o eliminadas y descarga un informe CSV por dirección de celda."
+}

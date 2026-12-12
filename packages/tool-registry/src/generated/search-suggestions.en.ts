@@ -743,6 +743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "compare-excel-csv",
   },
   {
+    category: "spreadsheet",
+    name: "Compare Excel Workbooks",
+    slug: "compare-excel-workbooks",
+  },
+  {
     category: "pdf",
     name: "Compare PDFs",
     slug: "compare-pdf",
