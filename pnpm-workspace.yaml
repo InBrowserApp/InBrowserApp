@@ -384,7 +384,7 @@ catalog:
   jsonpath-plus: ^11.3.0
   jsqr: ^1.4.0
   jspdf: ^4.2.1
-  knip: ^6.45.1
+  knip: ^6.55.0
   lib-r-math.js: 3.0.3
   libbitsub: 1.13.2
   libphonenumber-js: 1.13.17
