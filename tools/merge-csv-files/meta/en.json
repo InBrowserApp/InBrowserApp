@@ -1,0 +1,4 @@
+{
+  "name": "Merge CSV Files",
+  "description": "Combine CSV and TSV files into one CSV with a single header. Match columns by name, reorder files, preview the rows and optionally include each source filename."
+}

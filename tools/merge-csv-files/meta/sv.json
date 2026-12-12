@@ -1,0 +1,4 @@
+{
+  "name": "Sammanfoga CSV-filer",
+  "description": "Kombinera CSV- och TSV-filer till en CSV-fil med en rubrikrad. Matcha kolumner efter namn, ändra filernas ordning, förhandsgranska rader och inkludera källfilens namn om du vill."
+}

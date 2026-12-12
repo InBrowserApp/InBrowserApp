@@ -11,5 +11,10 @@ export const tool = defineTool({
     "header",
     "zip",
   ],
-  relatedTools: ["join-csv-files", "csv-editor", "csv-random-sampler"],
+  relatedTools: [
+    "merge-csv-files",
+    "join-csv-files",
+    "csv-editor",
+    "csv-random-sampler",
+  ],
 })

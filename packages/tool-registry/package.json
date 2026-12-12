@@ -483,6 +483,7 @@
     "@tool/mdf-viewer": "workspace:*",
     "@tool/media-info-viewer": "workspace:*",
     "@tool/meeting-time-planner": "workspace:*",
+    "@tool/merge-csv-files": "workspace:*",
     "@tool/mermaid-previewer": "workspace:*",
     "@tool/mermaid-to-image-converter": "workspace:*",
     "@tool/mermaid-to-pdf-converter": "workspace:*",

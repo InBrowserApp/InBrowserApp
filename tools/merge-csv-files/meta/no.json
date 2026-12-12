@@ -1,0 +1,4 @@
+{
+  "name": "Slå sammen CSV-filer",
+  "description": "Kombiner CSV- og TSV-filer til én CSV-fil med én overskriftsrad. Match kolonner etter navn, endre rekkefølgen på filene, forhåndsvis radene og ta eventuelt med kildefilnavnet."
+}

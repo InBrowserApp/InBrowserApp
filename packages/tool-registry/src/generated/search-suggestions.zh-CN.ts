@@ -2383,6 +2383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "meeting-time-planner",
   },
   {
+    category: "spreadsheet",
+    name: "合并 CSV 文件",
+    slug: "merge-csv-files",
+  },
+  {
     category: "diagram",
     name: "Mermaid 预览器",
     slug: "mermaid-previewer",

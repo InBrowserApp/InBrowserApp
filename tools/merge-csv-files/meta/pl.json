@@ -1,0 +1,4 @@
+{
+  "name": "Łączenie plików CSV",
+  "description": "Połącz pliki CSV i TSV w jeden plik CSV z jednym wierszem nagłówka. Dopasuj kolumny według nazw, zmień kolejność plików, sprawdź wiersze i opcjonalnie dodaj nazwę pliku źródłowego."
+}

@@ -19,6 +19,7 @@ export type CsvFormat = {
 
 export type CsvDocument = {
   rows: string[][]
+  blankRows?: ReadonlySet<number>
   format: CsvFormat
 }
 
@@ -38,6 +39,26 @@ export function readCsv(
     ignoreBOM: true,
   }).decode(bytes)
   return parseCsv(text, fileName, encoding, separator)
+}
+
+export function readCsvTable(bytes: Uint8Array, filename: string) {
+  if (/\.tsv$/i.test(filename)) return readCsv(bytes, filename)
+  try {
+    const comma = readCsv(bytes, filename, ",")
+    const width = comma.rows[0]!.length
+    // Prefer a consistent comma-delimited table over a guess based on other punctuation.
+    if (
+      !comma.format.directive &&
+      width > 1 &&
+      comma.rows.every(
+        (row) => row.length === width || (row.length === 1 && row[0] === "")
+      )
+    )
+      return comma
+  } catch {
+    // A different delimiter can make valid quoted fields unparseable as comma CSV.
+  }
+  return readCsv(bytes, filename)
 }
 
 function detectDelimiter(body: string) {
@@ -100,6 +121,7 @@ export function parseCsv(
 
   return {
     rows: result.data,
+    ...(normalized.blankRows.size && { blankRows: normalized.blankRows }),
     format: {
       delimiter,
       linebreak,

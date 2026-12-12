@@ -43794,6 +43794,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "merge-csv-files",
+    language: "ar",
+  },
+  {
+    slug: "merge-csv-files",
+    language: "de",
+  },
+  {
+    slug: "merge-csv-files",
+    language: "en",
+  },
+  {
+    slug: "merge-csv-files",
+    language: "es",
+  },
+  {
+    slug: "merge-csv-files",
+    language: "fr",
+  },
+  {
+    slug: "merge-csv-files",
+    language: "he",
+  },
+  {
+    slug: "merge-csv-files",
+    language: "hi",
+  },
+  {
+    slug: "merge-csv-files",
+    language: "id",
+  },
+  {
+    slug: "merge-csv-files",
+    language: "it",
+  },
+  {
+    slug: "merge-csv-files",
+    language: "ja",
+  },
+  {
+    slug: "merge-csv-files",
+    language: "ko",
+  },
+  {
+    slug: "merge-csv-files",
+    language: "ms",
+  },
+  {
+    slug: "merge-csv-files",
+    language: "nl",
+  },
+  {
+    slug: "merge-csv-files",
+    language: "no",
+  },
+  {
+    slug: "merge-csv-files",
+    language: "pl",
+  },
+  {
+    slug: "merge-csv-files",
+    language: "pt",
+  },
+  {
+    slug: "merge-csv-files",
+    language: "ru",
+  },
+  {
+    slug: "merge-csv-files",
+    language: "sv",
+  },
+  {
+    slug: "merge-csv-files",
+    language: "th",
+  },
+  {
+    slug: "merge-csv-files",
+    language: "tr",
+  },
+  {
+    slug: "merge-csv-files",
+    language: "vi",
+  },
+  {
+    slug: "merge-csv-files",
+    language: "zh-CN",
+  },
+  {
+    slug: "merge-csv-files",
+    language: "zh-TW",
+  },
+  {
     slug: "mermaid-previewer",
     language: "ar",
   },

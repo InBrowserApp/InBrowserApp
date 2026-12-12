@@ -5,5 +5,10 @@ export const tool = defineTool({
   icon: "merge",
   tags: ["csv", "join", "merge", "lookup", "key", "column", "sku", "unmatched"],
   relatedGroups: ["spreadsheet-comparison"],
-  relatedTools: ["compare-excel-csv", "csv-editor", "csv-excel-to-sqlite"],
+  relatedTools: [
+    "merge-csv-files",
+    "compare-excel-csv",
+    "csv-editor",
+    "csv-excel-to-sqlite",
+  ],
 })

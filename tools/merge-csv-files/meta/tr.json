@@ -1,0 +1,4 @@
+{
+  "name": "CSV Dosyalarını Birleştir",
+  "description": "CSV ve TSV dosyalarını tek başlıklı bir CSV dosyasında birleştirin. Sütunları adlarına göre eşleştirin, dosyaları sıralayın, satırları önizleyin ve isterseniz kaynak dosya adını ekleyin."
+}

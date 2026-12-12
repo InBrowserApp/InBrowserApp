@@ -61207,6 +61207,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "merge-csv-files",
+    category: "spreadsheet",
+    icon: "merge",
+    tags: [
+      "csv",
+      "tsv",
+      "merge csv files",
+      "append rows",
+      "combine csv",
+      "column headers",
+      "concatenate",
+    ],
+    locales: {
+      ar: {
+        name: "دمج ملفات CSV",
+        description:
+          "اجمع ملفات CSV وTSV في ملف CSV واحد بصف عناوين واحد. طابِق الأعمدة حسب الاسم، وأعد ترتيب الملفات، وعاين الصفوف وأضف اسم الملف المصدر اختياريًا.",
+      },
+      de: {
+        name: "CSV-Dateien zusammenführen",
+        description:
+          "CSV- und TSV-Dateien mit einer einzigen Kopfzeile zu einer CSV-Datei kombinieren. Spalten nach Namen zuordnen, Dateien sortieren, Zeilen prüfen und optional den Quelldateinamen aufnehmen.",
+      },
+      en: {
+        name: "Merge CSV Files",
+        description:
+          "Combine CSV and TSV files into one CSV with a single header. Match columns by name, reorder files, preview the rows and optionally include each source filename.",
+      },
+      es: {
+        name: "Combinar archivos CSV",
+        description:
+          "Combina archivos CSV y TSV en un solo CSV con una única fila de encabezados. Relaciona columnas por nombre, cambia el orden de los archivos, previsualiza las filas e incluye opcionalmente el nombre del archivo de origen.",
+      },
+      fr: {
+        name: "Fusionner des fichiers CSV",
+        description:
+          "Combinez des fichiers CSV et TSV en un seul CSV avec une ligne d’en-tête. Faites correspondre les colonnes par nom, réordonnez les fichiers, prévisualisez les lignes et incluez si besoin le nom du fichier source.",
+      },
+      he: {
+        name: "מיזוג קובצי CSV",
+        description:
+          "שלבו קובצי CSV ו־TSV לקובץ CSV אחד עם שורת כותרת אחת. התאימו עמודות לפי שם, שנו את סדר הקבצים, צפו בשורות ואפשר גם לכלול את שם קובץ המקור.",
+      },
+      hi: {
+        name: "CSV फ़ाइलें मर्ज करें",
+        description:
+          "CSV और TSV फ़ाइलों को एक हेडर वाली CSV में जोड़ें। नाम से कॉलम मिलाएं, फ़ाइलों का क्रम बदलें, पंक्तियों का प्रीव्यू देखें और चाहें तो स्रोत फ़ाइल का नाम शामिल करें।",
+      },
+      id: {
+        name: "Gabungkan file CSV",
+        description:
+          "Gabungkan file CSV dan TSV menjadi satu CSV dengan satu baris header. Cocokkan kolom berdasarkan nama, atur urutan file, pratinjau baris, dan sertakan nama file sumber jika diperlukan.",
+      },
+      it: {
+        name: "Unire file CSV",
+        description:
+          "Combina file CSV e TSV in un unico CSV con una sola riga di intestazione. Abbina le colonne per nome, riordina i file, visualizza l’anteprima delle righe e includi facoltativamente il nome del file di origine.",
+      },
+      ja: {
+        name: "CSVファイルを結合",
+        description:
+          "CSV・TSVファイルを1行のヘッダーを持つCSVにまとめます。列名で照合し、ファイル順の変更や行のプレビュー、元のファイル名の追加ができます。",
+      },
+      ko: {
+        name: "CSV 파일 합치기",
+        description:
+          "CSV와 TSV 파일을 하나의 머리글이 있는 CSV로 합칩니다. 열 이름을 맞추고 파일 순서와 행을 확인하며 각 행에 원본 파일 이름을 추가할 수 있습니다.",
+      },
+      ms: {
+        name: "Gabungkan fail CSV",
+        description:
+          "Gabungkan fail CSV dan TSV menjadi satu CSV dengan satu baris pengepala. Padankan lajur mengikut nama, susun semula fail, pratonton baris dan sertakan nama fail sumber jika mahu.",
+      },
+      nl: {
+        name: "CSV-bestanden samenvoegen",
+        description:
+          "Combineer CSV- en TSV-bestanden tot één CSV met één koprij. Koppel kolommen op naam, wijzig de bestandsvolgorde, bekijk de rijen en voeg eventueel de bronbestandsnaam toe.",
+      },
+      no: {
+        name: "Slå sammen CSV-filer",
+        description:
+          "Kombiner CSV- og TSV-filer til én CSV-fil med én overskriftsrad. Match kolonner etter navn, endre rekkefølgen på filene, forhåndsvis radene og ta eventuelt med kildefilnavnet.",
+      },
+      pl: {
+        name: "Łączenie plików CSV",
+        description:
+          "Połącz pliki CSV i TSV w jeden plik CSV z jednym wierszem nagłówka. Dopasuj kolumny według nazw, zmień kolejność plików, sprawdź wiersze i opcjonalnie dodaj nazwę pliku źródłowego.",
+      },
+      pt: {
+        name: "Combinar ficheiros CSV",
+        description:
+          "Combine ficheiros CSV e TSV num único CSV com uma linha de cabeçalho. Faça corresponder colunas pelo nome, reordene os ficheiros, veja as linhas e inclua opcionalmente o nome do ficheiro de origem.",
+      },
+      ru: {
+        name: "Объединение файлов CSV",
+        description:
+          "Объедините файлы CSV и TSV в один CSV с одной строкой заголовков. Сопоставьте столбцы по имени, измените порядок файлов, просмотрите строки и при необходимости добавьте имя исходного файла.",
+      },
+      sv: {
+        name: "Sammanfoga CSV-filer",
+        description:
+          "Kombinera CSV- och TSV-filer till en CSV-fil med en rubrikrad. Matcha kolumner efter namn, ändra filernas ordning, förhandsgranska rader och inkludera källfilens namn om du vill.",
+      },
+      th: {
+        name: "รวมไฟล์ CSV",
+        description:
+          "รวมไฟล์ CSV และ TSV เป็น CSV ไฟล์เดียวที่มีหัวตารางชุดเดียว จับคู่คอลัมน์ตามชื่อ จัดลำดับไฟล์ ดูตัวอย่างแถว และเลือกเพิ่มชื่อไฟล์ต้นทางได้",
+      },
+      tr: {
+        name: "CSV Dosyalarını Birleştir",
+        description:
+          "CSV ve TSV dosyalarını tek başlıklı bir CSV dosyasında birleştirin. Sütunları adlarına göre eşleştirin, dosyaları sıralayın, satırları önizleyin ve isterseniz kaynak dosya adını ekleyin.",
+      },
+      vi: {
+        name: "Gộp tệp CSV",
+        description:
+          "Gộp các tệp CSV và TSV thành một tệp CSV có một hàng tiêu đề. Khớp cột theo tên, sắp xếp lại tệp, xem trước các hàng và tùy chọn thêm tên tệp nguồn.",
+      },
+      "zh-CN": {
+        name: "合并 CSV 文件",
+        description:
+          "按列名对齐多份 CSV 或 TSV 文件，合并为一份 CSV，只保留一行表头。支持调整文件顺序、预览合并结果，也可以为每行添加来源文件名。",
+      },
+      "zh-TW": {
+        name: "合併 CSV 檔案",
+        description:
+          "將 CSV 和 TSV 檔案合併成只有一個標題列的 CSV。依名稱比對欄位、調整檔案順序、預覽資料列，也可加入各列的來源檔名。",
+      },
+    },
+  },
+  {
     slug: "mermaid-previewer",
     category: "diagram",
     secondaryCategories: ["developer"],
