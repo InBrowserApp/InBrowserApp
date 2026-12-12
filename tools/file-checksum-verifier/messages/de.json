@@ -33,7 +33,7 @@
   "conflict": "Zeile {line} enthält eine andere Prüfsumme für denselben Pfad und Algorithmus. Behalte den richtigen Eintrag.",
   "listError": "Die Prüfsummenliste konnte nicht gelesen werden. Wähle eine UTF-8-Textdatei oder füge ihren Inhalt ein.",
   "duplicateName": "Einige ausgewählte Dateien haben denselben Pfad. Wähle ihren übergeordneten Ordner, um sie zu unterscheiden.",
-  "matched": "Übereinstimmend",
+  "matched": "Stimmt überein",
   "different": "Abweichend",
   "missing": "Fehlt",
   "unreadable": "Nicht lesbar",
