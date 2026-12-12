@@ -1,4 +1,4 @@
 {
   "name": "Wyodrębnij tabele z PDF",
-  "description": "Przenieś tabelę z PDF do Excela (.xlsx) lub CSV. Zaznacz obszar tabeli, sprawdź wiersze i kolumny, a następnie pobierz dane bezpośrednio w przeglądarce."
+  "description": "Wyodrębnij tabele PDF do Excela lub CSV w przeglądarce. Wybierz tabelę, połącz wiersze z wielu stron i sprawdź powtarzające się nagłówki przed pobraniem."
 }

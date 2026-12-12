@@ -1,4 +1,4 @@
 {
   "name": "Ekstrak Jadual daripada PDF",
-  "description": "Ekstrak jadual daripada PDF ke Excel (.xlsx) atau CSV. Pilih kawasan jadual, pratonton baris dan lajurnya, kemudian muat turun data terus dari pelayar."
+  "description": "Ekstrak jadual PDF ke Excel atau CSV dalam pelayar. Pilih jadual, gabungkan baris merentas halaman dan semak tajuk berulang sebelum memuat turun."
 }

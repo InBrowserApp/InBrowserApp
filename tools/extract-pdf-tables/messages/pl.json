@@ -1,7 +1,7 @@
 {
   "copyData": "Kopiuj dane",
   "dataCopied": "Skopiowano",
-  "dataCopyFailed": "Nie można skopiować danych. Zaznacz je w obszarze wyniku lub pobierz wyeksportowany plik.",
+  "dataCopyFailed": "Nie udało się skopiować danych. Pobierz Excel lub CSV, aby uzyskać pełną tabelę.",
   "choosePdf": "Wybierz PDF",
   "changePdf": "Zmień PDF",
   "dropPdf": "lub upuść plik tutaj",
@@ -31,5 +31,18 @@
   "removeDivider": "Usuń granicę {number}",
   "downloadExcel": "Pobierz plik Excel",
   "downloadCsv": "Pobierz CSV",
-  "exportError": "Nie udało się wyeksportować tabeli. Zaznaczenie pozostało bez zmian."
+  "exportError": "Nie udało się wyeksportować tabeli. Zaznaczenie pozostało bez zmian.",
+  "combine": "Połącz strony",
+  "rangeHint": "Użyj tego obszaru i tych granic kolumn od strony {page}. Sprawdź, czy układ pozostaje taki sam.",
+  "lastPage": "Ostatnia strona",
+  "previewRange": "Podgląd połączonej tabeli",
+  "singlePage": "Wróć do strony {page}",
+  "readingRange": "Odczytywanie strony {page} z {last}…",
+  "cancel": "Anuluj",
+  "emptyPage": "Brak tekstu do zaznaczenia w tym obszarze na stronie {page}. Sprawdź zaznaczenie lub skróć zakres.",
+  "failedPage": "Nie udało się odczytać strony {page}. Spróbuj ponownie lub skróć zakres.",
+  "combined": "Strony {first}–{last} · Wiersze do eksportu: {rows}",
+  "removeHeaders": "Pomiń pasujące pierwsze wiersze ({count})",
+  "headerHint": "Porównywany jest tylko pierwszy wiersz każdej kolejnej strony. Zachowaj wszystkie wiersze, jeśli pierwszy zawiera dane.",
+  "showMore": "Pokaż więcej wierszy"
 }

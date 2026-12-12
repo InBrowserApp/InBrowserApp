@@ -1,7 +1,7 @@
 {
   "copyData": "Verileri kopyala",
   "dataCopied": "Kopyalandı",
-  "dataCopyFailed": "Veriler kopyalanamadı. Çıktı alanında verileri seçin veya dışa aktarılan dosyayı indirin.",
+  "dataCopyFailed": "Veriler kopyalanamadı. Tablonun tamamı için Excel veya CSV dosyasını indirin.",
   "choosePdf": "PDF seç",
   "changePdf": "PDF’yi değiştir",
   "dropPdf": "veya buraya sürükleyip bırakın",
@@ -31,5 +31,18 @@
   "removeDivider": "{number}. ayırıcıyı kaldır",
   "downloadExcel": "Excel olarak indir",
   "downloadCsv": "CSV olarak indir",
-  "exportError": "Tablo dışa aktarılamadı. Seçtiğiniz alan korunuyor."
+  "exportError": "Tablo dışa aktarılamadı. Seçtiğiniz alan korunuyor.",
+  "combine": "Sayfaları birleştir",
+  "rangeHint": "{page}. sayfadan itibaren bu alanı ve sütun ayırıcılarını kullanın. Düzenin aynı kaldığını kontrol edin.",
+  "lastPage": "Son sayfa",
+  "previewRange": "Birleştirilmiş tabloyu önizle",
+  "singlePage": "{page}. sayfaya dön",
+  "readingRange": "{page}. sayfa okunuyor / {last}…",
+  "cancel": "İptal",
+  "emptyPage": "{page}. sayfanın bu alanında seçilebilir metin yok. Seçimi kontrol edin veya aralığı kısaltın.",
+  "failedPage": "{page}. sayfa okunamadı. Yeniden deneyin veya aralığı kısaltın.",
+  "combined": "{first}–{last}. sayfalar · Dışa aktarılacak satır: {rows}",
+  "removeHeaders": "Eşleşen ilk satırları atla ({count})",
+  "headerHint": "Yalnızca sonraki her sayfanın ilk satırı karşılaştırılır. İlk satır veri içeriyorsa tüm satırları koruyun.",
+  "showMore": "Daha fazla satır göster"
 }

@@ -1,7 +1,7 @@
 {
   "copyData": "Kopier data",
   "dataCopied": "Kopiert",
-  "dataCopyFailed": "Dataene kunne ikke kopieres. Marker dem i resultatet eller last ned den eksporterte filen.",
+  "dataCopyFailed": "Kunne ikke kopiere dataene. Last ned Excel eller CSV for hele tabellen.",
   "choosePdf": "Velg PDF",
   "changePdf": "Bytt PDF",
   "dropPdf": "eller slipp filen her",
@@ -31,5 +31,18 @@
   "removeDivider": "Fjern kolonneskille {number}",
   "downloadExcel": "Last ned Excel",
   "downloadCsv": "Last ned CSV",
-  "exportError": "Tabellen kunne ikke eksporteres. Markeringen din er beholdt."
+  "exportError": "Tabellen kunne ikke eksporteres. Markeringen din er beholdt.",
+  "combine": "Kombiner sider",
+  "rangeHint": "Bruk dette området og disse kolonneskillene fra side {page} og videre. Kontroller at oppsettet er likt.",
+  "lastPage": "Siste side",
+  "previewRange": "Forhåndsvis kombinert tabell",
+  "singlePage": "Tilbake til side {page}",
+  "readingRange": "Leser side {page} av {last}…",
+  "cancel": "Avbryt",
+  "emptyPage": "Ingen markerbar tekst i dette området på side {page}. Kontroller utvalget eller forkort intervallet.",
+  "failedPage": "Kunne ikke lese side {page}. Prøv igjen eller forkort intervallet.",
+  "combined": "Sider {first}–{last} · Rader som skal eksporteres: {rows}",
+  "removeHeaders": "Hopp over samsvarende første rader ({count})",
+  "headerHint": "Bare første rad på hver påfølgende side sammenlignes. Behold alle rader hvis første rad inneholder data.",
+  "showMore": "Vis flere rader"
 }

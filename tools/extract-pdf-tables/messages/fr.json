@@ -1,7 +1,7 @@
 {
   "copyData": "Copier les données",
   "dataCopied": "Copié",
-  "dataCopyFailed": "Impossible de copier les données. Sélectionnez-les dans la zone de résultat ou téléchargez le fichier exporté.",
+  "dataCopyFailed": "Impossible de copier les données. Téléchargez le fichier Excel ou CSV pour obtenir le tableau complet.",
   "choosePdf": "Choisir un PDF",
   "changePdf": "Changer de PDF",
   "dropPdf": "ou déposez-le ici",
@@ -31,5 +31,18 @@
   "removeDivider": "Retirer le séparateur {number}",
   "downloadExcel": "Télécharger le fichier Excel",
   "downloadCsv": "Télécharger le CSV",
-  "exportError": "Impossible d’exporter le tableau. Votre sélection est conservée."
+  "exportError": "Impossible d’exporter le tableau. Votre sélection est conservée.",
+  "combine": "Combiner les pages",
+  "rangeHint": "Utilisez cette zone et ces séparateurs de colonnes à partir de la page {page}. Vérifiez que la disposition reste identique.",
+  "lastPage": "Dernière page",
+  "previewRange": "Prévisualiser le tableau combiné",
+  "singlePage": "Retour à la page {page}",
+  "readingRange": "Lecture de la page {page} sur {last}…",
+  "cancel": "Annuler",
+  "emptyPage": "Aucun texte sélectionnable dans cette zone à la page {page}. Vérifiez la sélection ou réduisez la plage.",
+  "failedPage": "Impossible de lire la page {page}. Réessayez ou réduisez la plage.",
+  "combined": "Pages {first}–{last} · Lignes à exporter : {rows}",
+  "removeHeaders": "Ignorer les premières lignes identiques ({count})",
+  "headerHint": "Seule la première ligne de chaque page suivante est comparée. Conservez toutes les lignes si la première contient des données.",
+  "showMore": "Afficher plus de lignes"
 }

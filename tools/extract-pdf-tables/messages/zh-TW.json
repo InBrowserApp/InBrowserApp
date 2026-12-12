@@ -1,7 +1,7 @@
 {
   "copyData": "複製資料",
   "dataCopied": "已複製",
-  "dataCopyFailed": "無法複製資料。請在輸出區域選取資料，或下載匯出的檔案。",
+  "dataCopyFailed": "無法複製資料。請下載 Excel 或 CSV 以取得完整表格。",
   "choosePdf": "選擇 PDF",
   "changePdf": "更換 PDF",
   "dropPdf": "或拖放到這裡",
@@ -31,5 +31,18 @@
   "removeDivider": "移除分隔線 {number}",
   "downloadExcel": "下載 Excel",
   "downloadCsv": "下載 CSV",
-  "exportError": "無法匯出表格。選取範圍已保留。"
+  "exportError": "無法匯出表格。選取範圍已保留。",
+  "combine": "合併頁面",
+  "rangeHint": "從第 {page} 頁起使用此範圍和欄分隔線。請確認版面配置保持一致。",
+  "lastPage": "最後一頁",
+  "previewRange": "預覽合併後的表格",
+  "singlePage": "返回第 {page} 頁",
+  "readingRange": "正在讀取第 {page} 頁，共至第 {last} 頁…",
+  "cancel": "取消",
+  "emptyPage": "第 {page} 頁的此範圍沒有可選取的文字。請檢查選取範圍或縮短頁面範圍。",
+  "failedPage": "無法讀取第 {page} 頁。請再試一次或縮短頁面範圍。",
+  "combined": "第 {first}–{last} 頁 · 待匯出列數：{rows}",
+  "removeHeaders": "略過相符的首列（{count}）",
+  "headerHint": "只比較後續每頁的第一列。如果第一列包含資料，請保留所有列。",
+  "showMore": "顯示更多列"
 }

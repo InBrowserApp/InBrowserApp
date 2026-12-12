@@ -1,7 +1,7 @@
 {
   "copyData": "Salin data",
   "dataCopied": "Disalin",
-  "dataCopyFailed": "Data tidak dapat disalin. Pilih data dalam ruang hasil atau muat turun fail yang dieksport.",
+  "dataCopyFailed": "Data tidak dapat disalin. Muat turun Excel atau CSV untuk mendapatkan jadual lengkap.",
   "choosePdf": "Pilih PDF",
   "changePdf": "Ganti PDF",
   "dropPdf": "atau lepaskan fail di sini",
@@ -31,5 +31,18 @@
   "removeDivider": "Buang pemisah {number}",
   "downloadExcel": "Muat turun Excel",
   "downloadCsv": "Muat turun CSV",
-  "exportError": "Jadual tidak dapat dieksport. Kawasan yang anda pilih masih ada."
+  "exportError": "Jadual tidak dapat dieksport. Kawasan yang anda pilih masih ada.",
+  "combine": "Gabungkan halaman",
+  "rangeHint": "Gunakan kawasan dan pemisah lajur ini mulai halaman {page}. Pastikan reka letak kekal sama.",
+  "lastPage": "Halaman terakhir",
+  "previewRange": "Pratonton jadual gabungan",
+  "singlePage": "Kembali ke halaman {page}",
+  "readingRange": "Membaca halaman {page} daripada {last}…",
+  "cancel": "Batal",
+  "emptyPage": "Tiada teks yang boleh dipilih dalam kawasan ini pada halaman {page}. Semak pilihan atau pendekkan julat.",
+  "failedPage": "Halaman {page} tidak dapat dibaca. Cuba lagi atau pendekkan julat.",
+  "combined": "Halaman {first}–{last} · Baris untuk dieksport: {rows}",
+  "removeHeaders": "Langkau baris pertama yang sepadan ({count})",
+  "headerHint": "Hanya baris pertama setiap halaman berikutnya dibandingkan. Kekalkan semua baris jika baris pertama mengandungi data.",
+  "showMore": "Tunjukkan lebih banyak baris"
 }

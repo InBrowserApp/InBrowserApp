@@ -1,7 +1,7 @@
 {
   "copyData": "Copiar datos",
   "dataCopied": "Copiado",
-  "dataCopyFailed": "No se pueden copiar los datos. Selecciónalos en el área de salida o descarga el archivo exportado.",
+  "dataCopyFailed": "No se pudieron copiar los datos. Descarga el Excel o el CSV para obtener la tabla completa.",
   "choosePdf": "Elegir PDF",
   "changePdf": "Cambiar PDF",
   "dropPdf": "o arrástralo aquí",
@@ -31,5 +31,18 @@
   "removeDivider": "Quitar separador {number}",
   "downloadExcel": "Descargar Excel",
   "downloadCsv": "Descargar CSV",
-  "exportError": "No se pudo exportar la tabla. Se ha conservado tu selección."
+  "exportError": "No se pudo exportar la tabla. Se ha conservado tu selección.",
+  "combine": "Combinar páginas",
+  "rangeHint": "Usa esta área y estos separadores de columnas a partir de la página {page}. Comprueba que la estructura sea la misma.",
+  "lastPage": "Última página",
+  "previewRange": "Previsualizar tabla combinada",
+  "singlePage": "Volver a la página {page}",
+  "readingRange": "Leyendo página {page} de {last}…",
+  "cancel": "Cancelar",
+  "emptyPage": "No hay texto seleccionable en esta área de la página {page}. Revisa la selección o acorta el intervalo.",
+  "failedPage": "No se pudo leer la página {page}. Vuelve a intentarlo o acorta el intervalo.",
+  "combined": "Páginas {first}–{last} · Filas para exportar: {rows}",
+  "removeHeaders": "Omitir primeras filas coincidentes ({count})",
+  "headerHint": "Solo se compara la primera fila de cada página posterior. Conserva todas las filas si la primera contiene datos.",
+  "showMore": "Mostrar más filas"
 }

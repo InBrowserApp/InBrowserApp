@@ -1,7 +1,7 @@
 {
   "copyData": "Sao chép dữ liệu",
   "dataCopied": "Đã sao chép",
-  "dataCopyFailed": "Không thể sao chép dữ liệu. Chọn dữ liệu trong vùng kết quả hoặc tải tệp đã xuất xuống.",
+  "dataCopyFailed": "Không thể sao chép dữ liệu. Hãy tải Excel hoặc CSV để lấy toàn bộ bảng.",
   "choosePdf": "Chọn tệp PDF",
   "changePdf": "Thay tệp PDF",
   "dropPdf": "hoặc thả tệp vào đây",
@@ -31,5 +31,18 @@
   "removeDivider": "Xóa vạch phân cách {number}",
   "downloadExcel": "Tải xuống Excel",
   "downloadCsv": "Tải xuống CSV",
-  "exportError": "Không xuất được bảng. Vùng chọn vẫn được giữ nguyên."
+  "exportError": "Không xuất được bảng. Vùng chọn vẫn được giữ nguyên.",
+  "combine": "Gộp các trang",
+  "rangeHint": "Dùng vùng và các vạch phân cách cột này từ trang {page} trở đi. Hãy kiểm tra bố cục có giữ nguyên không.",
+  "lastPage": "Trang cuối",
+  "previewRange": "Xem trước bảng đã gộp",
+  "singlePage": "Quay lại trang {page}",
+  "readingRange": "Đang đọc trang {page} trên {last}…",
+  "cancel": "Hủy",
+  "emptyPage": "Không có văn bản có thể chọn trong vùng này trên trang {page}. Hãy kiểm tra vùng chọn hoặc rút ngắn phạm vi.",
+  "failedPage": "Không thể đọc trang {page}. Hãy thử lại hoặc rút ngắn phạm vi.",
+  "combined": "Trang {first}–{last} · Số hàng xuất: {rows}",
+  "removeHeaders": "Bỏ qua các hàng đầu tiên trùng khớp ({count})",
+  "headerHint": "Chỉ hàng đầu tiên của mỗi trang sau được so sánh. Giữ tất cả hàng nếu hàng đầu chứa dữ liệu.",
+  "showMore": "Hiện thêm hàng"
 }

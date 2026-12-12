@@ -1,7 +1,7 @@
 {
   "copyData": "Kopiera data",
   "dataCopied": "Kopierat",
-  "dataCopyFailed": "Det går inte att kopiera data. Markera dem i resultatområdet eller ladda ner den exporterade filen.",
+  "dataCopyFailed": "Det gick inte att kopiera data. Ladda ned Excel eller CSV för hela tabellen.",
   "choosePdf": "Välj PDF",
   "changePdf": "Byt PDF",
   "dropPdf": "eller släpp filen här",
@@ -31,5 +31,18 @@
   "removeDivider": "Ta bort kolumngräns {number}",
   "downloadExcel": "Ladda ner Excel",
   "downloadCsv": "Ladda ner CSV",
-  "exportError": "Det gick inte att exportera tabellen. Markeringen finns kvar."
+  "exportError": "Det gick inte att exportera tabellen. Markeringen finns kvar.",
+  "combine": "Kombinera sidor",
+  "rangeHint": "Använd området och kolumngränserna från sida {page} och framåt. Kontrollera att layouten är densamma.",
+  "lastPage": "Sista sidan",
+  "previewRange": "Förhandsgranska kombinerad tabell",
+  "singlePage": "Tillbaka till sida {page}",
+  "readingRange": "Läser sida {page} av {last}…",
+  "cancel": "Avbryt",
+  "emptyPage": "Ingen markerbar text i området på sida {page}. Kontrollera markeringen eller förkorta intervallet.",
+  "failedPage": "Sida {page} kunde inte läsas. Försök igen eller förkorta intervallet.",
+  "combined": "Sidor {first}–{last} · Rader att exportera: {rows}",
+  "removeHeaders": "Hoppa över matchande första rader ({count})",
+  "headerHint": "Endast första raden på varje efterföljande sida jämförs. Behåll alla rader om första raden innehåller data.",
+  "showMore": "Visa fler rader"
 }

@@ -1,4 +1,4 @@
 {
   "name": "從 PDF 擷取表格",
-  "description": "從 PDF 擷取表格並匯出為 Excel（.xlsx）或 CSV。在瀏覽器中框選表格、預覽各列與各欄，再下載資料。"
+  "description": "在瀏覽器中將 PDF 表格擷取為 Excel 或 CSV。選取表格、合併跨頁資料列，並在下載前檢查重複表頭。"
 }

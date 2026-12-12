@@ -1,7 +1,7 @@
 {
   "copyData": "复制数据",
   "dataCopied": "已复制",
-  "dataCopyFailed": "无法复制数据。请在输出区域中选择数据，或下载导出的文件。",
+  "dataCopyFailed": "无法复制数据。请下载 Excel 或 CSV 以获取完整表格。",
   "choosePdf": "选择 PDF",
   "changePdf": "更换 PDF",
   "dropPdf": "或拖放到此处",
@@ -31,5 +31,18 @@
   "removeDivider": "移除分隔线 {number}",
   "downloadExcel": "下载 Excel",
   "downloadCsv": "下载 CSV",
-  "exportError": "无法导出表格。你的选区仍在。"
+  "exportError": "无法导出表格。你的选区仍在。",
+  "combine": "合并页面",
+  "rangeHint": "从第 {page} 页开始使用此区域和列分隔线。请检查布局是否保持一致。",
+  "lastPage": "最后一页",
+  "previewRange": "预览合并后的表格",
+  "singlePage": "返回第 {page} 页",
+  "readingRange": "正在读取第 {page} 页，共到第 {last} 页…",
+  "cancel": "取消",
+  "emptyPage": "第 {page} 页的此区域内没有可选中的文字。请检查选区或缩小页面范围。",
+  "failedPage": "无法读取第 {page} 页。请重试或缩小页面范围。",
+  "combined": "第 {first}–{last} 页 · 待导出行数：{rows}",
+  "removeHeaders": "跳过匹配的首行（{count}）",
+  "headerHint": "只比较后续每页的第一行。如果首行包含数据，请保留所有行。",
+  "showMore": "显示更多行"
 }

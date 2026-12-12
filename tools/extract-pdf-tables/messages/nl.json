@@ -1,7 +1,7 @@
 {
   "copyData": "Gegevens kopiëren",
   "dataCopied": "Gekopieerd",
-  "dataCopyFailed": "De gegevens kunnen niet worden gekopieerd. Selecteer ze in de uitvoer of download het geëxporteerde bestand.",
+  "dataCopyFailed": "De gegevens konden niet worden gekopieerd. Download Excel of CSV voor de volledige tabel.",
   "choosePdf": "PDF kiezen",
   "changePdf": "PDF vervangen",
   "dropPdf": "of sleep het bestand hierheen",
@@ -31,5 +31,18 @@
   "removeDivider": "Kolomgrens {number} verwijderen",
   "downloadExcel": "Excel downloaden",
   "downloadCsv": "CSV downloaden",
-  "exportError": "De tabel kan niet worden geëxporteerd. Je selectie is behouden."
+  "exportError": "De tabel kan niet worden geëxporteerd. Je selectie is behouden.",
+  "combine": "Pagina’s combineren",
+  "rangeHint": "Gebruik dit gebied en deze kolomgrenzen vanaf pagina {page}. Controleer of de indeling gelijk blijft.",
+  "lastPage": "Laatste pagina",
+  "previewRange": "Gecombineerde tabel bekijken",
+  "singlePage": "Terug naar pagina {page}",
+  "readingRange": "Pagina {page} van {last} lezen…",
+  "cancel": "Annuleren",
+  "emptyPage": "Geen selecteerbare tekst in dit gebied op pagina {page}. Controleer de selectie of verkort het bereik.",
+  "failedPage": "Pagina {page} kon niet worden gelezen. Probeer opnieuw of verkort het bereik.",
+  "combined": "Pagina’s {first}–{last} · Rijen voor export: {rows}",
+  "removeHeaders": "Overeenkomende eerste rijen overslaan ({count})",
+  "headerHint": "Alleen de eerste rij van elke volgende pagina wordt vergeleken. Behoud alle rijen als de eerste rij gegevens bevat.",
+  "showMore": "Meer rijen tonen"
 }

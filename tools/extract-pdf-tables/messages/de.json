@@ -1,7 +1,7 @@
 {
   "copyData": "Daten kopieren",
   "dataCopied": "Kopiert",
-  "dataCopyFailed": "Die Daten können nicht kopiert werden. Markieren Sie sie im Ausgabebereich oder laden Sie die exportierte Datei herunter.",
+  "dataCopyFailed": "Die Daten konnten nicht kopiert werden. Lade Excel oder CSV für die vollständige Tabelle herunter.",
   "choosePdf": "PDF auswählen",
   "changePdf": "PDF wechseln",
   "dropPdf": "oder hierher ziehen",
@@ -31,5 +31,18 @@
   "removeDivider": "Spaltengrenze {number} entfernen",
   "downloadExcel": "Excel herunterladen",
   "downloadCsv": "CSV herunterladen",
-  "exportError": "Die Tabelle konnte nicht exportiert werden. Deine Auswahl ist noch da."
+  "exportError": "Die Tabelle konnte nicht exportiert werden. Deine Auswahl ist noch da.",
+  "combine": "Seiten kombinieren",
+  "rangeHint": "Diesen Bereich und diese Spaltengrenzen ab Seite {page} verwenden. Prüfe, ob das Layout gleich bleibt.",
+  "lastPage": "Letzte Seite",
+  "previewRange": "Kombinierte Tabelle anzeigen",
+  "singlePage": "Zurück zu Seite {page}",
+  "readingRange": "Seite {page} von {last} wird gelesen…",
+  "cancel": "Abbrechen",
+  "emptyPage": "Kein auswählbarer Text in diesem Bereich auf Seite {page}. Prüfe die Auswahl oder verkürze den Bereich.",
+  "failedPage": "Seite {page} konnte nicht gelesen werden. Versuche es erneut oder verkürze den Bereich.",
+  "combined": "Seiten {first}–{last} · Zu exportierende Zeilen: {rows}",
+  "removeHeaders": "Übereinstimmende erste Zeilen überspringen ({count})",
+  "headerHint": "Nur die erste Zeile jeder folgenden Seite wird verglichen. Behalte alle Zeilen, wenn die erste Zeile Daten enthält.",
+  "showMore": "Mehr Zeilen anzeigen"
 }

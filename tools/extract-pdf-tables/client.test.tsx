@@ -207,3 +207,148 @@ test("jumps directly from a failed page and keeps the intended file when a previ
   fireEvent.blur(number)
   expect(screen.getByRole("table")).toBeTruthy()
 })
+
+async function startRange() {
+  const { container } = render(<ExtractPdfTables messages={messages} />)
+  pick(container)
+  await screen.findByRole("img", { name: "Page 1" })
+  click("Choose table bounds")
+  click(messages.combine)
+  expect(screen.queryByText(messages.downloadCsv)).toBeNull()
+  return screen.getByRole("spinbutton", { name: messages.lastPage })
+}
+function nextPage(nextBoxes: TextBox[]) {
+  mocks.page.mockResolvedValueOnce({
+    canvas: document.createElement("canvas"),
+    boxes: nextBoxes,
+  })
+}
+const header = ["Product", "Qty"]
+const record = ["Filter", "28"]
+test("combines identical selections in order and can restore only the matching first rows", async () => {
+  const last = await startRange()
+  nextPage(boxes)
+  nextPage(boxes.map((b) => (b.text === "Qty" ? { ...b, text: "Total" } : b)))
+  click(messages.previewRange)
+  const checkbox = await screen.findByRole("checkbox", {
+    name: "Skip matching first rows (1)",
+  })
+  expect(screen.getByText("Pages 1–3 · Rows to export: 5")).toBeTruthy()
+  expect(screen.queryByText("Footnote")).toBeNull()
+  click(messages.downloadExcel)
+  await waitFor(() =>
+    expect(mocks.download).toHaveBeenCalledWith(
+      expect.any(Blob),
+      "Statement-pages-1-3-table.xlsx"
+    )
+  )
+  expect(mocks.export).toHaveBeenCalledWith(
+    [header, record, record, ["Product", "Total"], record],
+    "xlsx"
+  )
+  fireEvent.click(checkbox)
+  click(messages.downloadCsv)
+  await waitFor(() =>
+    expect(mocks.export).toHaveBeenCalledWith(
+      [header, record, header, record, ["Product", "Total"], record],
+      "csv"
+    )
+  )
+  fireEvent.change(last, { target: { value: "2" } })
+  expect(screen.queryByRole("checkbox")).toBeNull()
+  expect(screen.queryByText(messages.downloadCsv)).toBeNull()
+  click(messages.previewRange)
+  await screen.findByText("Pages 1–2 · Rows to export: 4")
+  expect(screen.getByRole("checkbox")).toHaveProperty("checked", false)
+  click("Back to page 1")
+  expect(screen.getAllByRole("row")).toHaveLength(2)
+})
+test("blocks partial downloads on empty or failed pages and retries", async () => {
+  await startRange()
+  nextPage(boxes)
+  nextPage([])
+  click(messages.previewRange)
+  expect((await screen.findByRole("alert")).textContent).toBe(
+    messages.emptyPage.replace("{page}", "3")
+  )
+  expect(screen.queryByText(messages.downloadExcel)).toBeNull()
+  mocks.page.mockRejectedValueOnce(new Error("cannot read"))
+  click(messages.previewRange)
+  await screen.findByText(messages.failedPage.replace("{page}", "2"))
+  click(messages.previewRange)
+  await screen.findByText("Pages 1–3 · Rows to export: 4")
+})
+test("cancels a pending range, ignores late pages and clears the result on divider changes", async () => {
+  await startRange()
+  let release!: () => void
+  mocks.page.mockReturnValueOnce(
+    new Promise((resolve) => {
+      release = () =>
+        resolve({ canvas: document.createElement("canvas"), boxes })
+    })
+  )
+  click(messages.previewRange)
+  click(messages.cancel)
+  const signal = mocks.page.mock.calls[1]![2] as AbortSignal
+  expect(signal.aborted).toBe(true)
+  release()
+  await screen.findByRole("button", { name: messages.previewRange })
+  expect(mocks.page).toHaveBeenCalledTimes(2)
+  click(messages.previewRange)
+  await screen.findByRole("checkbox")
+  screen.getByText(messages.adjustColumns).closest("details")!.open = true
+  click("Remove divider 1")
+  expect(screen.queryByRole("checkbox")).toBeNull()
+  expect(screen.queryByText(messages.downloadCsv)).toBeNull()
+  expect(
+    screen.getByRole("spinbutton", { name: messages.lastPage })
+  ).toHaveProperty("value", "3")
+  click(messages.previewRange)
+  await screen.findByRole("cell", { name: "Product Qty" })
+})
+test("exports the full table including rows beyond the initial preview", async () => {
+  const last = await startRange()
+  fireEvent.change(last, { target: { value: "2" } })
+  nextPage(
+    Array.from({ length: 105 }, (_, i) => ({
+      text: "Item" + i,
+      left: 8,
+      right: 16,
+      y: 6 + i * 0.4,
+      height: 0.2,
+    }))
+  )
+  click(messages.previewRange)
+  await screen.findByRole("button", { name: messages.showMore })
+  expect(screen.queryByText("Item104")).toBeNull()
+  click(messages.downloadCsv)
+  await waitFor(() => expect(mocks.export).toHaveBeenCalledOnce())
+  expect(mocks.export.mock.calls[0]![0]).toHaveLength(107)
+  click(messages.showMore)
+  screen.getByText("Item104")
+})
+
+test("aborts late downloads and resets errors after leaving the combined preview", async () => {
+  await startRange()
+  click(messages.previewRange)
+  await screen.findByRole("checkbox")
+  mocks.export.mockRejectedValueOnce(new Error())
+  click(messages.downloadCsv)
+  await screen.findByRole("alert")
+  click("Back to page 1")
+  expect(screen.queryByRole("alert")).toBeNull()
+  click(messages.combine)
+  click(messages.previewRange)
+  await screen.findByRole("checkbox")
+  let finish!: () => void
+  const next = new Promise((resolve) => {
+    finish = () => resolve(new Blob())
+  })
+  mocks.export.mockReturnValueOnce(next)
+  click(messages.downloadExcel)
+  await waitFor(() => expect(mocks.export).toHaveBeenCalledTimes(2))
+  click("Back to page 1")
+  finish()
+  await next
+  expect(mocks.download).not.toHaveBeenCalled()
+})

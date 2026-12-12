@@ -1,4 +1,4 @@
 {
   "name": "Trích xuất bảng từ PDF",
-  "description": "Trích xuất bảng từ tệp PDF sang Excel (.xlsx) hoặc CSV. Chọn vùng bảng, xem trước các hàng và cột rồi tải dữ liệu xuống ngay trong trình duyệt."
+  "description": "Trích xuất bảng PDF sang Excel hoặc CSV trong trình duyệt. Chọn bảng, gộp các hàng qua nhiều trang và kiểm tra tiêu đề lặp trước khi tải xuống."
 }

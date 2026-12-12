@@ -1,7 +1,7 @@
 {
   "copyData": "Copy data",
   "dataCopied": "Copied",
-  "dataCopyFailed": "Unable to copy the data. Select it in the output area or download the exported file.",
+  "dataCopyFailed": "Could not copy the data. Download Excel or CSV for the complete table.",
   "choosePdf": "Choose PDF",
   "changePdf": "Change PDF",
   "dropPdf": "or drop it here",
@@ -31,5 +31,18 @@
   "removeDivider": "Remove divider {number}",
   "downloadExcel": "Download Excel",
   "downloadCsv": "Download CSV",
-  "exportError": "Could not export the table. Your selection is still here."
+  "exportError": "Could not export the table. Your selection is still here.",
+  "combine": "Combine pages",
+  "rangeHint": "Use this area and these column dividers from page {page} onward. Check that the layout stays the same.",
+  "lastPage": "Last page",
+  "previewRange": "Preview combined table",
+  "singlePage": "Back to page {page}",
+  "readingRange": "Reading page {page} of {last}…",
+  "cancel": "Cancel",
+  "emptyPage": "No selectable text in this area on page {page}. Check the selection or shorten the range.",
+  "failedPage": "Could not read page {page}. Try again or shorten the range.",
+  "combined": "Pages {first}–{last} · Rows to export: {rows}",
+  "removeHeaders": "Skip matching first rows ({count})",
+  "headerHint": "Only the first row of each later page is compared. Keep all rows if the first row contains data.",
+  "showMore": "Show more rows"
 }

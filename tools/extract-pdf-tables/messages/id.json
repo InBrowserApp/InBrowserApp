@@ -1,7 +1,7 @@
 {
   "copyData": "Salin data",
   "dataCopied": "Disalin",
-  "dataCopyFailed": "Data tidak dapat disalin. Pilih data di area hasil atau unduh file hasil ekspor.",
+  "dataCopyFailed": "Data tidak dapat disalin. Unduh Excel atau CSV untuk mendapatkan tabel lengkap.",
   "choosePdf": "Pilih PDF",
   "changePdf": "Ganti PDF",
   "dropPdf": "atau letakkan file di sini",
@@ -31,5 +31,18 @@
   "removeDivider": "Hapus pemisah {number}",
   "downloadExcel": "Unduh Excel",
   "downloadCsv": "Unduh CSV",
-  "exportError": "Tabel gagal diekspor. Area yang Anda pilih masih ada."
+  "exportError": "Tabel gagal diekspor. Area yang Anda pilih masih ada.",
+  "combine": "Gabungkan halaman",
+  "rangeHint": "Gunakan area dan pemisah kolom ini mulai halaman {page}. Pastikan tata letaknya tetap sama.",
+  "lastPage": "Halaman terakhir",
+  "previewRange": "Pratinjau tabel gabungan",
+  "singlePage": "Kembali ke halaman {page}",
+  "readingRange": "Membaca halaman {page} dari {last}…",
+  "cancel": "Batal",
+  "emptyPage": "Tidak ada teks yang dapat dipilih di area ini pada halaman {page}. Periksa pilihan atau pendekkan rentang.",
+  "failedPage": "Halaman {page} tidak dapat dibaca. Coba lagi atau pendekkan rentang.",
+  "combined": "Halaman {first}–{last} · Baris untuk diekspor: {rows}",
+  "removeHeaders": "Lewati baris pertama yang cocok ({count})",
+  "headerHint": "Hanya baris pertama pada setiap halaman berikutnya yang dibandingkan. Pertahankan semua baris jika baris pertama berisi data.",
+  "showMore": "Tampilkan lebih banyak baris"
 }

@@ -1,7 +1,7 @@
 {
   "copyData": "Copia dati",
   "dataCopied": "Copiato",
-  "dataCopyFailed": "Impossibile copiare i dati. Selezionali nell’area del risultato o scarica il file esportato.",
+  "dataCopyFailed": "Impossibile copiare i dati. Scarica il file Excel o CSV per ottenere la tabella completa.",
   "choosePdf": "Scegli PDF",
   "changePdf": "Cambia PDF",
   "dropPdf": "o trascinalo qui",
@@ -31,5 +31,18 @@
   "removeDivider": "Rimuovi separatore {number}",
   "downloadExcel": "Scarica Excel",
   "downloadCsv": "Scarica CSV",
-  "exportError": "Impossibile esportare la tabella. La selezione è stata conservata."
+  "exportError": "Impossibile esportare la tabella. La selezione è stata conservata.",
+  "combine": "Combina pagine",
+  "rangeHint": "Usa quest’area e questi separatori di colonna dalla pagina {page} in poi. Controlla che il layout rimanga invariato.",
+  "lastPage": "Ultima pagina",
+  "previewRange": "Anteprima tabella combinata",
+  "singlePage": "Torna alla pagina {page}",
+  "readingRange": "Lettura pagina {page} di {last}…",
+  "cancel": "Annulla",
+  "emptyPage": "Nessun testo selezionabile in quest’area a pagina {page}. Controlla la selezione o riduci l’intervallo.",
+  "failedPage": "Impossibile leggere la pagina {page}. Riprova o riduci l’intervallo.",
+  "combined": "Pagine {first}–{last} · Righe da esportare: {rows}",
+  "removeHeaders": "Salta prime righe corrispondenti ({count})",
+  "headerHint": "Viene confrontata solo la prima riga di ogni pagina successiva. Mantieni tutte le righe se la prima contiene dati.",
+  "showMore": "Mostra altre righe"
 }
