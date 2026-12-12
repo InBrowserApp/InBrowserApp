@@ -1,0 +1,21 @@
+{
+  "choose": "Pilih animasi",
+  "change": "Tukar fail",
+  "drop": "atau lepaskan di sini",
+  "local": "Fail anda kekal dalam pelayar ini.",
+  "opening": "Membaca animasi…",
+  "invalid": "Pilih GIF, WebP atau APNG animasi dengan sekurang-kurangnya dua bingkai.",
+  "unsupported": "Pelayar ini tidak dapat mengekod video H.264 pada saiz ini. Cuba animasi yang lebih kecil atau pelayar lain.",
+  "failed": "Video tidak dapat dihasilkan. Cuba animasi yang lebih kecil atau kurangkan jumlah mainan.",
+  "source": "Bingkai pertama",
+  "frames": "Bingkai: {count}",
+  "plays": "Jumlah mainan",
+  "playsHint": "Video tamat selepas jumlah mainan ini, walaupun imej berulang tanpa henti.",
+  "background": "Warna latar",
+  "backgroundHint": "Warna ini mengisi kawasan telus dalam MP4.",
+  "convert": "Tukar kepada MP4",
+  "working": "Menghasilkan MP4…",
+  "cancel": "Batal",
+  "result": "Pratonton MP4",
+  "download": "Muat turun MP4"
+}

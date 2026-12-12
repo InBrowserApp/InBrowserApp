@@ -34,6 +34,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/android-app-bundle-viewer/page"),
   "android-r8-retrace": () => import("@tool/android-r8-retrace/page"),
   "animated-avif-converter": () => import("@tool/animated-avif-converter/page"),
+  "animated-image-to-mp4": () => import("@tool/animated-image-to-mp4/page"),
   "animated-webp-maker": () => import("@tool/animated-webp-maker/page"),
   "animated-webp-to-apng-converter": () =>
     import("@tool/animated-webp-to-apng-converter/page"),

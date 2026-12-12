@@ -2938,6 +2938,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["gif-to-animated-webp-converter", "apng-maker"],
   },
   {
+    slug: "animated-image-to-mp4",
+    category: "video",
+    secondaryCategories: ["image"],
+    icon: "film",
+    tags: [
+      "gif to mp4",
+      "animated webp to mp4",
+      "apng to mp4",
+      "gif to video",
+      "animation",
+      "h264",
+      "transparent background",
+      "loop",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل GIF وWebP وAPNG إلى MP4",
+        description:
+          "حوّل صورة GIF أو WebP أو PNG متحركة إلى MP4 في متصفحك. اختر عدد مرات التشغيل وحدّد خلفية للشفافية وعاين الفيديو.",
+      },
+      de: {
+        name: "GIF, WebP und APNG in MP4 umwandeln",
+        description:
+          "Wandle animierte GIF-, WebP- oder PNG-Dateien im Browser in MP4 um. Wähle die Gesamtzahl der Wiedergaben, lege einen Hintergrund für Transparenz fest und prüfe die Videovorschau.",
+      },
+      en: {
+        name: "GIF, WebP and APNG to MP4",
+        description:
+          "Convert an animated GIF, WebP or PNG to MP4 in your browser. Choose how many times it plays, set a background for transparency and preview the video.",
+      },
+      es: {
+        name: "Convertir GIF, WebP y APNG a MP4",
+        description:
+          "Convierte un GIF, WebP o PNG animado a MP4 en el navegador. Elige cuántas veces se reproduce, define un fondo para la transparencia y previsualiza el vídeo.",
+      },
+      fr: {
+        name: "Convertir GIF, WebP et APNG en MP4",
+        description:
+          "Convertissez une image GIF, WebP ou PNG animée en MP4 dans votre navigateur. Choisissez son nombre de lectures, définissez un fond pour la transparence et prévisualisez la vidéo.",
+      },
+      he: {
+        name: "המרת GIF, WebP ו־APNG ל־MP4",
+        description:
+          "המירו GIF, WebP או PNG מונפש ל־MP4 בדפדפן. בחרו כמה פעמים לנגן אותו, הגדירו רקע לאזורים שקופים וצפו בתוצאה.",
+      },
+      hi: {
+        name: "GIF, WebP और APNG से MP4",
+        description:
+          "एनिमेटेड GIF, WebP या PNG को ब्राउज़र में MP4 में बदलें। कुल चलने की संख्या और पारदर्शिता के लिए बैकग्राउंड चुनें, फिर वीडियो का प्रीव्यू देखें।",
+      },
+      id: {
+        name: "GIF, WebP, dan APNG ke MP4",
+        description:
+          "Ubah GIF, WebP, atau PNG animasi menjadi MP4 di browser. Pilih jumlah total pemutaran, atur latar untuk transparansi, dan lihat pratinjau video.",
+      },
+      it: {
+        name: "Converti GIF, WebP e APNG in MP4",
+        description:
+          "Converti una GIF, WebP o PNG animata in MP4 nel browser. Scegli quante volte riprodurla, imposta uno sfondo per la trasparenza e visualizza l’anteprima del video.",
+      },
+      ja: {
+        name: "GIF・アニメーションWebP・APNGをMP4に変換",
+        description:
+          "アニメーションGIF、WebP、PNGをブラウザーでMP4に変換します。総再生回数を選び、透明部分の背景を設定して動画をプレビューできます。",
+      },
+      ko: {
+        name: "GIF, 움직이는 WebP 및 APNG를 MP4로 변환",
+        description:
+          "움직이는 GIF, WebP 또는 PNG를 브라우저에서 MP4로 변환하세요. 총 재생 횟수와 투명 영역의 배경색을 정하고 동영상을 미리 볼 수 있습니다.",
+      },
+      ms: {
+        name: "GIF, WebP dan APNG ke MP4",
+        description:
+          "Tukar GIF, WebP atau PNG animasi kepada MP4 dalam pelayar anda. Pilih jumlah mainan, tetapkan latar untuk ketelusan dan pratonton video.",
+      },
+      nl: {
+        name: "GIF, WebP en APNG naar MP4",
+        description:
+          "Converteer een geanimeerde GIF, WebP of PNG naar MP4 in je browser. Kies het totale aantal afspeelbeurten, stel een achtergrond voor transparantie in en bekijk de video.",
+      },
+      no: {
+        name: "GIF, WebP og APNG til MP4",
+        description:
+          "Konverter animert GIF, WebP eller PNG til MP4 i nettleseren. Velg totalt antall avspillinger, angi en bakgrunn for gjennomsiktighet og forhåndsvis videoen.",
+      },
+      pl: {
+        name: "GIF, WebP i APNG na MP4",
+        description:
+          "Konwertuj animowany GIF, WebP lub PNG do MP4 w przeglądarce. Wybierz łączną liczbę odtworzeń, ustaw tło dla przezroczystości i sprawdź podgląd wideo.",
+      },
+      pt: {
+        name: "Converter GIF, WebP e APNG em MP4",
+        description:
+          "Converta um GIF, WebP ou PNG animado em MP4 no navegador. Escolha quantas vezes reproduzir, defina um fundo para a transparência e visualize o vídeo.",
+      },
+      ru: {
+        name: "GIF, WebP и APNG в MP4",
+        description:
+          "Преобразуйте анимированный GIF, WebP или PNG в MP4 в браузере. Выберите общее число воспроизведений, задайте фон для прозрачных областей и просмотрите видео.",
+      },
+      sv: {
+        name: "GIF, WebP och APNG till MP4",
+        description:
+          "Konvertera animerad GIF, WebP eller PNG till MP4 i webbläsaren. Välj totalt antal uppspelningar, ange en bakgrund för transparens och förhandsgranska videon.",
+      },
+      th: {
+        name: "แปลง GIF, WebP เคลื่อนไหว และ APNG เป็น MP4",
+        description:
+          "แปลง GIF, WebP หรือ PNG แบบเคลื่อนไหวเป็น MP4 ในเบราว์เซอร์ เลือกจำนวนรอบที่เล่นทั้งหมด ตั้งพื้นหลังสำหรับส่วนโปร่งใส และดูตัวอย่างวิดีโอ",
+      },
+      tr: {
+        name: "GIF, WebP ve APNG’yi MP4’e Dönüştür",
+        description:
+          "Hareketli GIF, WebP veya PNG’yi tarayıcınızda MP4’e dönüştürün. Toplam oynatma sayısını ve saydamlık için arka planı seçin, videoyu önizleyin.",
+      },
+      vi: {
+        name: "Chuyển GIF, WebP và APNG thành MP4",
+        description:
+          "Chuyển GIF, WebP hoặc PNG động thành MP4 trong trình duyệt. Chọn tổng số lần phát, đặt màu nền cho vùng trong suốt và xem trước video.",
+      },
+      "zh-CN": {
+        name: "GIF、动态 WebP 和 APNG 转 MP4",
+        description:
+          "在浏览器中将动态 GIF、WebP 或 PNG 转为 MP4。选择总播放次数，为透明区域设置背景并预览视频。",
+      },
+      "zh-TW": {
+        name: "GIF、動態 WebP 和 APNG 轉 MP4",
+        description:
+          "在瀏覽器中將動態 GIF、WebP 或 PNG 轉為 MP4。選擇總播放次數、設定透明區域的背景，並預覽影片。",
+      },
+    },
+    relatedGroups: ["animated-image-conversion"],
+    relatedTools: [
+      "video-to-gif",
+      "animation-frame-extractor",
+      "video-trimmer",
+    ],
+  },
+  {
     slug: "animated-webp-maker",
     category: "image",
     icon: "film",
@@ -107816,7 +107955,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["animated-image-creation"],
-    relatedTools: ["gif-maker", "video-trimmer"],
+    relatedTools: ["animated-image-to-mp4", "gif-maker", "video-trimmer"],
   },
   {
     slug: "video-trimmer",
@@ -115892,6 +116031,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["animated-image-conversion"],
     relatedTools: ["gif-to-animated-webp-converter", "apng-maker"],
+  },
+  "animated-image-to-mp4": {
+    slug: "animated-image-to-mp4",
+    category: "video",
+    secondaryCategories: ["image"],
+    icon: "film",
+    tags: [
+      "gif to mp4",
+      "animated webp to mp4",
+      "apng to mp4",
+      "gif to video",
+      "animation",
+      "h264",
+      "transparent background",
+      "loop",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل GIF وWebP وAPNG إلى MP4",
+        description:
+          "حوّل صورة GIF أو WebP أو PNG متحركة إلى MP4 في متصفحك. اختر عدد مرات التشغيل وحدّد خلفية للشفافية وعاين الفيديو.",
+      },
+      de: {
+        name: "GIF, WebP und APNG in MP4 umwandeln",
+        description:
+          "Wandle animierte GIF-, WebP- oder PNG-Dateien im Browser in MP4 um. Wähle die Gesamtzahl der Wiedergaben, lege einen Hintergrund für Transparenz fest und prüfe die Videovorschau.",
+      },
+      en: {
+        name: "GIF, WebP and APNG to MP4",
+        description:
+          "Convert an animated GIF, WebP or PNG to MP4 in your browser. Choose how many times it plays, set a background for transparency and preview the video.",
+      },
+      es: {
+        name: "Convertir GIF, WebP y APNG a MP4",
+        description:
+          "Convierte un GIF, WebP o PNG animado a MP4 en el navegador. Elige cuántas veces se reproduce, define un fondo para la transparencia y previsualiza el vídeo.",
+      },
+      fr: {
+        name: "Convertir GIF, WebP et APNG en MP4",
+        description:
+          "Convertissez une image GIF, WebP ou PNG animée en MP4 dans votre navigateur. Choisissez son nombre de lectures, définissez un fond pour la transparence et prévisualisez la vidéo.",
+      },
+      he: {
+        name: "המרת GIF, WebP ו־APNG ל־MP4",
+        description:
+          "המירו GIF, WebP או PNG מונפש ל־MP4 בדפדפן. בחרו כמה פעמים לנגן אותו, הגדירו רקע לאזורים שקופים וצפו בתוצאה.",
+      },
+      hi: {
+        name: "GIF, WebP और APNG से MP4",
+        description:
+          "एनिमेटेड GIF, WebP या PNG को ब्राउज़र में MP4 में बदलें। कुल चलने की संख्या और पारदर्शिता के लिए बैकग्राउंड चुनें, फिर वीडियो का प्रीव्यू देखें।",
+      },
+      id: {
+        name: "GIF, WebP, dan APNG ke MP4",
+        description:
+          "Ubah GIF, WebP, atau PNG animasi menjadi MP4 di browser. Pilih jumlah total pemutaran, atur latar untuk transparansi, dan lihat pratinjau video.",
+      },
+      it: {
+        name: "Converti GIF, WebP e APNG in MP4",
+        description:
+          "Converti una GIF, WebP o PNG animata in MP4 nel browser. Scegli quante volte riprodurla, imposta uno sfondo per la trasparenza e visualizza l’anteprima del video.",
+      },
+      ja: {
+        name: "GIF・アニメーションWebP・APNGをMP4に変換",
+        description:
+          "アニメーションGIF、WebP、PNGをブラウザーでMP4に変換します。総再生回数を選び、透明部分の背景を設定して動画をプレビューできます。",
+      },
+      ko: {
+        name: "GIF, 움직이는 WebP 및 APNG를 MP4로 변환",
+        description:
+          "움직이는 GIF, WebP 또는 PNG를 브라우저에서 MP4로 변환하세요. 총 재생 횟수와 투명 영역의 배경색을 정하고 동영상을 미리 볼 수 있습니다.",
+      },
+      ms: {
+        name: "GIF, WebP dan APNG ke MP4",
+        description:
+          "Tukar GIF, WebP atau PNG animasi kepada MP4 dalam pelayar anda. Pilih jumlah mainan, tetapkan latar untuk ketelusan dan pratonton video.",
+      },
+      nl: {
+        name: "GIF, WebP en APNG naar MP4",
+        description:
+          "Converteer een geanimeerde GIF, WebP of PNG naar MP4 in je browser. Kies het totale aantal afspeelbeurten, stel een achtergrond voor transparantie in en bekijk de video.",
+      },
+      no: {
+        name: "GIF, WebP og APNG til MP4",
+        description:
+          "Konverter animert GIF, WebP eller PNG til MP4 i nettleseren. Velg totalt antall avspillinger, angi en bakgrunn for gjennomsiktighet og forhåndsvis videoen.",
+      },
+      pl: {
+        name: "GIF, WebP i APNG na MP4",
+        description:
+          "Konwertuj animowany GIF, WebP lub PNG do MP4 w przeglądarce. Wybierz łączną liczbę odtworzeń, ustaw tło dla przezroczystości i sprawdź podgląd wideo.",
+      },
+      pt: {
+        name: "Converter GIF, WebP e APNG em MP4",
+        description:
+          "Converta um GIF, WebP ou PNG animado em MP4 no navegador. Escolha quantas vezes reproduzir, defina um fundo para a transparência e visualize o vídeo.",
+      },
+      ru: {
+        name: "GIF, WebP и APNG в MP4",
+        description:
+          "Преобразуйте анимированный GIF, WebP или PNG в MP4 в браузере. Выберите общее число воспроизведений, задайте фон для прозрачных областей и просмотрите видео.",
+      },
+      sv: {
+        name: "GIF, WebP och APNG till MP4",
+        description:
+          "Konvertera animerad GIF, WebP eller PNG till MP4 i webbläsaren. Välj totalt antal uppspelningar, ange en bakgrund för transparens och förhandsgranska videon.",
+      },
+      th: {
+        name: "แปลง GIF, WebP เคลื่อนไหว และ APNG เป็น MP4",
+        description:
+          "แปลง GIF, WebP หรือ PNG แบบเคลื่อนไหวเป็น MP4 ในเบราว์เซอร์ เลือกจำนวนรอบที่เล่นทั้งหมด ตั้งพื้นหลังสำหรับส่วนโปร่งใส และดูตัวอย่างวิดีโอ",
+      },
+      tr: {
+        name: "GIF, WebP ve APNG’yi MP4’e Dönüştür",
+        description:
+          "Hareketli GIF, WebP veya PNG’yi tarayıcınızda MP4’e dönüştürün. Toplam oynatma sayısını ve saydamlık için arka planı seçin, videoyu önizleyin.",
+      },
+      vi: {
+        name: "Chuyển GIF, WebP và APNG thành MP4",
+        description:
+          "Chuyển GIF, WebP hoặc PNG động thành MP4 trong trình duyệt. Chọn tổng số lần phát, đặt màu nền cho vùng trong suốt và xem trước video.",
+      },
+      "zh-CN": {
+        name: "GIF、动态 WebP 和 APNG 转 MP4",
+        description:
+          "在浏览器中将动态 GIF、WebP 或 PNG 转为 MP4。选择总播放次数，为透明区域设置背景并预览视频。",
+      },
+      "zh-TW": {
+        name: "GIF、動態 WebP 和 APNG 轉 MP4",
+        description:
+          "在瀏覽器中將動態 GIF、WebP 或 PNG 轉為 MP4。選擇總播放次數、設定透明區域的背景，並預覽影片。",
+      },
+    },
+    relatedGroups: ["animated-image-conversion"],
+    relatedTools: [
+      "video-to-gif",
+      "animation-frame-extractor",
+      "video-trimmer",
+    ],
   },
   "animated-webp-maker": {
     slug: "animated-webp-maker",
@@ -220772,7 +221050,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["animated-image-creation"],
-    relatedTools: ["gif-maker", "video-trimmer"],
+    relatedTools: ["animated-image-to-mp4", "gif-maker", "video-trimmer"],
   },
   "video-trimmer": {
     slug: "video-trimmer",

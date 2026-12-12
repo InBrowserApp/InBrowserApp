@@ -1,0 +1,21 @@
+{
+  "choose": "Wybierz animację",
+  "change": "Zmień plik",
+  "drop": "lub upuść go tutaj",
+  "local": "Pliki pozostają w tej przeglądarce.",
+  "opening": "Odczytywanie animacji…",
+  "invalid": "Wybierz animowany GIF, WebP lub APNG z co najmniej dwiema klatkami.",
+  "unsupported": "Ta przeglądarka nie może kodować wideo H.264 w tym rozmiarze. Spróbuj mniejszej animacji lub innej przeglądarki.",
+  "failed": "Nie udało się utworzyć wideo. Spróbuj mniejszej animacji lub mniejszej liczby odtworzeń.",
+  "source": "Pierwsza klatka",
+  "frames": "Klatki: {count}",
+  "plays": "Liczba odtworzeń",
+  "playsHint": "Wideo kończy się po tej liczbie odtworzeń, nawet jeśli obraz jest zapętlony bez końca.",
+  "background": "Kolor tła",
+  "backgroundHint": "Ten kolor wypełnia przezroczyste obszary w MP4.",
+  "convert": "Konwertuj do MP4",
+  "working": "Tworzenie MP4…",
+  "cancel": "Anuluj",
+  "result": "Podgląd MP4",
+  "download": "Pobierz MP4"
+}

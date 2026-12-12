@@ -1,0 +1,21 @@
+{
+  "choose": "Animation auswählen",
+  "change": "Datei wechseln",
+  "drop": "oder hier ablegen",
+  "local": "Deine Dateien bleiben in diesem Browser.",
+  "opening": "Animation wird gelesen…",
+  "invalid": "Wähle ein animiertes GIF, WebP oder APNG mit mindestens zwei Einzelbildern.",
+  "unsupported": "Dieser Browser kann H.264-Videos in dieser Größe nicht kodieren. Versuche eine kleinere Animation oder einen anderen Browser.",
+  "failed": "Das Video konnte nicht erstellt werden. Versuche eine kleinere Animation oder weniger Wiedergaben.",
+  "source": "Erstes Einzelbild",
+  "frames": "Einzelbilder: {count}",
+  "plays": "Anzahl der Wiedergaben",
+  "playsHint": "Das Video endet nach dieser Anzahl an Wiedergaben, auch wenn das Bild endlos wiederholt wird.",
+  "background": "Hintergrundfarbe",
+  "backgroundHint": "Diese Farbe füllt transparente Bereiche im MP4.",
+  "convert": "In MP4 umwandeln",
+  "working": "MP4 wird erstellt…",
+  "cancel": "Abbrechen",
+  "result": "MP4-Vorschau",
+  "download": "MP4 herunterladen"
+}

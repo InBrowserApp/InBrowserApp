@@ -1,0 +1,21 @@
+{
+  "choose": "Pilih animasi",
+  "change": "Ganti file",
+  "drop": "atau letakkan di sini",
+  "local": "File Anda tetap berada di browser ini.",
+  "opening": "Membaca animasi…",
+  "invalid": "Pilih GIF, WebP, atau APNG animasi dengan setidaknya dua bingkai.",
+  "unsupported": "Browser ini tidak dapat mengodekan video H.264 pada ukuran ini. Coba animasi yang lebih kecil atau browser lain.",
+  "failed": "Video tidak dapat dibuat. Coba animasi yang lebih kecil atau jumlah pemutaran lebih sedikit.",
+  "source": "Bingkai pertama",
+  "frames": "Bingkai: {count}",
+  "plays": "Jumlah pemutaran",
+  "playsHint": "Video berakhir setelah jumlah pemutaran ini, meskipun gambar berulang tanpa henti.",
+  "background": "Warna latar",
+  "backgroundHint": "Warna ini mengisi area transparan dalam MP4.",
+  "convert": "Konversi ke MP4",
+  "working": "Membuat MP4…",
+  "cancel": "Batal",
+  "result": "Pratinjau MP4",
+  "download": "Unduh MP4"
+}

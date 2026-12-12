@@ -1,0 +1,21 @@
+{
+  "choose": "Chọn ảnh động",
+  "change": "Thay tệp",
+  "drop": "hoặc thả vào đây",
+  "local": "Tệp của bạn ở lại trong trình duyệt này.",
+  "opening": "Đang đọc ảnh động…",
+  "invalid": "Chọn GIF, WebP hoặc APNG động có ít nhất hai khung hình.",
+  "unsupported": "Trình duyệt này không thể mã hóa video H.264 ở kích thước này. Hãy thử ảnh động nhỏ hơn hoặc trình duyệt khác.",
+  "failed": "Không thể tạo video. Hãy thử ảnh động nhỏ hơn hoặc giảm số lần phát.",
+  "source": "Khung hình đầu tiên",
+  "frames": "Số khung hình: {count}",
+  "plays": "Tổng số lần phát",
+  "playsHint": "Video kết thúc sau số lần phát này, ngay cả khi ảnh lặp vô hạn.",
+  "background": "Màu nền",
+  "backgroundHint": "Màu này lấp các vùng trong suốt trong MP4.",
+  "convert": "Chuyển thành MP4",
+  "working": "Đang tạo MP4…",
+  "cancel": "Hủy",
+  "result": "Xem trước MP4",
+  "download": "Tải MP4 xuống"
+}

@@ -1,0 +1,21 @@
+{
+  "choose": "Escolher animação",
+  "change": "Trocar arquivo",
+  "drop": "ou solte aqui",
+  "local": "Seus arquivos ficam neste navegador.",
+  "opening": "Lendo animação…",
+  "invalid": "Escolha um GIF, WebP ou APNG animado com pelo menos dois quadros.",
+  "unsupported": "Este navegador não consegue codificar vídeo H.264 neste tamanho. Tente uma animação menor ou outro navegador.",
+  "failed": "Não foi possível criar o vídeo. Tente uma animação menor ou menos reproduções.",
+  "source": "Primeiro quadro",
+  "frames": "Quadros: {count}",
+  "plays": "Número de reproduções",
+  "playsHint": "O vídeo termina após esse número total de reproduções, mesmo que a imagem se repita indefinidamente.",
+  "background": "Cor de fundo",
+  "backgroundHint": "Essa cor preenche as áreas transparentes no MP4.",
+  "convert": "Converter em MP4",
+  "working": "Criando MP4…",
+  "cancel": "Cancelar",
+  "result": "Prévia do MP4",
+  "download": "Baixar MP4"
+}

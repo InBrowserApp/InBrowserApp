@@ -113,6 +113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "animated-avif-converter",
   },
   {
+    category: "video",
+    name: "GIF, 움직이는 WebP 및 APNG를 MP4로 변환",
+    slug: "animated-image-to-mp4",
+  },
+  {
     category: "image",
     name: "움직이는 WebP 만들기",
     slug: "animated-webp-maker",

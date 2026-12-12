@@ -113,6 +113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "animated-avif-converter",
   },
   {
+    category: "video",
+    name: "Converter GIF, WebP e APNG em MP4",
+    slug: "animated-image-to-mp4",
+  },
+  {
     category: "image",
     name: "Criador de WebP animado",
     slug: "animated-webp-maker",

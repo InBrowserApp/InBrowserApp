@@ -1,0 +1,21 @@
+{
+  "choose": "Välj animation",
+  "change": "Byt fil",
+  "drop": "eller släpp den här",
+  "local": "Dina filer stannar i webbläsaren.",
+  "opening": "Läser animation…",
+  "invalid": "Välj en animerad GIF, WebP eller APNG med minst två bildrutor.",
+  "unsupported": "Webbläsaren kan inte koda H.264-video i den här storleken. Prova en mindre animation eller en annan webbläsare.",
+  "failed": "Videon kunde inte skapas. Prova en mindre animation eller färre uppspelningar.",
+  "source": "Första bildrutan",
+  "frames": "Bildrutor: {count}",
+  "plays": "Antal uppspelningar",
+  "playsHint": "Videon slutar efter detta antal uppspelningar, även om bilden loopar för alltid.",
+  "background": "Bakgrundsfärg",
+  "backgroundHint": "Färgen fyller genomskinliga områden i MP4-filen.",
+  "convert": "Konvertera till MP4",
+  "working": "Skapar MP4…",
+  "cancel": "Avbryt",
+  "result": "Förhandsvisning av MP4",
+  "download": "Ladda ned MP4"
+}

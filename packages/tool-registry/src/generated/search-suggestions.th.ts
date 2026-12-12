@@ -113,6 +113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "animated-avif-converter",
   },
   {
+    category: "video",
+    name: "แปลง GIF, WebP เคลื่อนไหว และ APNG เป็น MP4",
+    slug: "animated-image-to-mp4",
+  },
+  {
     category: "image",
     name: "เครื่องมือสร้าง WebP แบบเคลื่อนไหว",
     slug: "animated-webp-maker",

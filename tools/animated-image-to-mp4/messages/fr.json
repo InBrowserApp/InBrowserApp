@@ -1,0 +1,21 @@
+{
+  "choose": "Choisir une animation",
+  "change": "Changer de fichier",
+  "drop": "ou déposez-le ici",
+  "local": "Vos fichiers restent dans ce navigateur.",
+  "opening": "Lecture de l’animation…",
+  "invalid": "Choisissez un GIF, WebP ou APNG animé contenant au moins deux images.",
+  "unsupported": "Ce navigateur ne peut pas encoder de vidéo H.264 à cette taille. Essayez une animation plus petite ou un autre navigateur.",
+  "failed": "Impossible de créer cette vidéo. Essayez une animation plus petite ou moins de lectures.",
+  "source": "Première image",
+  "frames": "Images : {count}",
+  "plays": "Nombre de lectures",
+  "playsHint": "La vidéo se termine après ce nombre total de lectures, même si l’image tourne en boucle indéfiniment.",
+  "background": "Couleur de fond",
+  "backgroundHint": "Cette couleur remplit les zones transparentes dans le MP4.",
+  "convert": "Convertir en MP4",
+  "working": "Création du MP4…",
+  "cancel": "Annuler",
+  "result": "Aperçu du MP4",
+  "download": "Télécharger le MP4"
+}

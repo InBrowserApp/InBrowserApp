@@ -1,0 +1,21 @@
+{
+  "choose": "Elegir animación",
+  "change": "Cambiar archivo",
+  "drop": "o suéltalo aquí",
+  "local": "Tus archivos permanecen en este navegador.",
+  "opening": "Leyendo animación…",
+  "invalid": "Elige un GIF, WebP o APNG animado con al menos dos fotogramas.",
+  "unsupported": "Este navegador no puede codificar vídeo H.264 con este tamaño. Prueba una animación más pequeña u otro navegador.",
+  "failed": "No se pudo crear el vídeo. Prueba una animación más pequeña o menos reproducciones.",
+  "source": "Primer fotograma",
+  "frames": "Fotogramas: {count}",
+  "plays": "Número de reproducciones",
+  "playsHint": "El vídeo termina después de este número total de reproducciones, aunque la imagen se repita indefinidamente.",
+  "background": "Color de fondo",
+  "backgroundHint": "Este color rellena las áreas transparentes en el MP4.",
+  "convert": "Convertir a MP4",
+  "working": "Creando MP4…",
+  "cancel": "Cancelar",
+  "result": "Vista previa del MP4",
+  "download": "Descargar MP4"
+}
