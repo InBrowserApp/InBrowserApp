@@ -1,0 +1,4 @@
+{
+  "name": "Skjul verdier i JSON",
+  "description": "Masker JSON-verdier etter feltnavn i nestede objekter og arrayer. Kontroller den maskerte JSON-teksten og kopier eller last den ned lokalt før du deler en logg eller et API-svar."
+}

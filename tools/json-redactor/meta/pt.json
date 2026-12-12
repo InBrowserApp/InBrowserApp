@@ -1,0 +1,4 @@
+{
+  "name": "Ocultar dados sensíveis em JSON",
+  "description": "Oculte valores JSON por nome de campo em objetos e matrizes aninhados. Reveja o JSON com dados ocultos e copie-o ou descarregue-o localmente antes de partilhar um registo ou uma resposta de API."
+}

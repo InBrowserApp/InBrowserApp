@@ -37078,6 +37078,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "json-redactor",
+    language: "ar",
+  },
+  {
+    slug: "json-redactor",
+    language: "de",
+  },
+  {
+    slug: "json-redactor",
+    language: "en",
+  },
+  {
+    slug: "json-redactor",
+    language: "es",
+  },
+  {
+    slug: "json-redactor",
+    language: "fr",
+  },
+  {
+    slug: "json-redactor",
+    language: "he",
+  },
+  {
+    slug: "json-redactor",
+    language: "hi",
+  },
+  {
+    slug: "json-redactor",
+    language: "id",
+  },
+  {
+    slug: "json-redactor",
+    language: "it",
+  },
+  {
+    slug: "json-redactor",
+    language: "ja",
+  },
+  {
+    slug: "json-redactor",
+    language: "ko",
+  },
+  {
+    slug: "json-redactor",
+    language: "ms",
+  },
+  {
+    slug: "json-redactor",
+    language: "nl",
+  },
+  {
+    slug: "json-redactor",
+    language: "no",
+  },
+  {
+    slug: "json-redactor",
+    language: "pl",
+  },
+  {
+    slug: "json-redactor",
+    language: "pt",
+  },
+  {
+    slug: "json-redactor",
+    language: "ru",
+  },
+  {
+    slug: "json-redactor",
+    language: "sv",
+  },
+  {
+    slug: "json-redactor",
+    language: "th",
+  },
+  {
+    slug: "json-redactor",
+    language: "tr",
+  },
+  {
+    slug: "json-redactor",
+    language: "vi",
+  },
+  {
+    slug: "json-redactor",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-redactor",
+    language: "zh-TW",
+  },
+  {
     slug: "json-repair",
     language: "ar",
   },

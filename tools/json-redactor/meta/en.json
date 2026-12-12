@@ -1,0 +1,4 @@
+{
+  "name": "JSON Redactor",
+  "description": "Mask JSON values by field name in nested objects and arrays. Review the redacted JSON and copy or download it locally before sharing a log or API response."
+}

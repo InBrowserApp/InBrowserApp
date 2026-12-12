@@ -14,5 +14,10 @@ export const tool = defineTool({
     "IP address",
   ],
   relatedGroups: ["text-cleanup"],
-  relatedTools: ["pdf-redactor", "image-redactor", "regex-tester-replacer"],
+  relatedTools: [
+    "json-redactor",
+    "pdf-redactor",
+    "image-redactor",
+    "regex-tester-replacer",
+  ],
 })

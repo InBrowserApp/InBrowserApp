@@ -1,0 +1,4 @@
+{
+  "name": "Oscura dati sensibili nel JSON",
+  "description": "Oscura valori JSON in base al nome del campo in oggetti e array annidati. Controlla il JSON oscurato e copialo o scaricalo localmente prima di condividere un log o una risposta API."
+}

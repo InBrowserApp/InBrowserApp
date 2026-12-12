@@ -53049,6 +53049,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["json-diff-path", "json-formatter"],
   },
   {
+    slug: "json-redactor",
+    category: "json",
+    secondaryCategories: ["text"],
+    icon: "eye-off",
+    tags: [
+      "json",
+      "redact",
+      "mask fields",
+      "privacy",
+      "sensitive data",
+      "sanitize JSON",
+      "nested objects",
+    ],
+    locales: {
+      ar: {
+        name: "إخفاء القيم الحساسة في JSON",
+        description:
+          "أخفِ قيم JSON حسب اسم الحقل داخل الكائنات والمصفوفات المتداخلة. راجع JSON بعد إخفاء القيم وانسخه أو نزّله محليًا قبل مشاركة سجل أو استجابة API.",
+      },
+      de: {
+        name: "JSON-Werte schwärzen",
+        description:
+          "Maskiere JSON-Werte nach Feldnamen in verschachtelten Objekten und Arrays. Prüfe das geschwärzte JSON und kopiere oder lade es lokal herunter, bevor du ein Protokoll oder eine API-Antwort teilst.",
+      },
+      en: {
+        name: "JSON Redactor",
+        description:
+          "Mask JSON values by field name in nested objects and arrays. Review the redacted JSON and copy or download it locally before sharing a log or API response.",
+      },
+      es: {
+        name: "Ocultar datos sensibles en JSON",
+        description:
+          "Oculta valores JSON por nombre de campo en objetos y matrices anidados. Revisa el JSON protegido y cópialo o descárgalo localmente antes de compartir un registro o una respuesta de API.",
+      },
+      fr: {
+        name: "Masquer les données sensibles dans du JSON",
+        description:
+          "Masquez les valeurs JSON par nom de champ dans les objets et tableaux imbriqués. Vérifiez le JSON masqué, puis copiez-le ou téléchargez-le localement avant de partager un journal ou une réponse d’API.",
+      },
+      he: {
+        name: "הסתרת מידע רגיש ב־JSON",
+        description:
+          "הסתירו ערכי JSON לפי שם שדה באובייקטים ובמערכים מקוננים. בדקו את ה־JSON לאחר ההסתרה והעתיקו או הורידו אותו מקומית לפני שיתוף יומן או תגובת API.",
+      },
+      hi: {
+        name: "JSON में संवेदनशील जानकारी छिपाएँ",
+        description:
+          "नेस्टेड ऑब्जेक्ट और ऐरे में फ़ील्ड नाम के आधार पर JSON मान छिपाएँ। लॉग या API रिस्पॉन्स साझा करने से पहले परिणाम जाँचें और स्थानीय रूप से कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Penyamaran JSON",
+        description:
+          "Samarkan nilai JSON berdasarkan nama bidang dalam objek dan array bertingkat. Tinjau JSON yang disamarkan, lalu salin atau unduh secara lokal sebelum membagikan log atau respons API.",
+      },
+      it: {
+        name: "Oscura dati sensibili nel JSON",
+        description:
+          "Oscura valori JSON in base al nome del campo in oggetti e array annidati. Controlla il JSON oscurato e copialo o scaricalo localmente prima di condividere un log o una risposta API.",
+      },
+      ja: {
+        name: "JSONの機密情報マスキング",
+        description:
+          "入れ子のオブジェクトや配列内のJSONの値をフィールド名でマスキングします。ログやAPI応答を共有する前に、結果を端末内で確認し、コピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "JSON 민감 정보 마스킹",
+        description:
+          "중첩된 객체와 배열의 JSON 값을 필드 이름으로 가립니다. 로그나 API 응답을 공유하기 전에 기기에서 결과를 확인하고 복사하거나 다운로드하세요.",
+      },
+      ms: {
+        name: "Penyamaran JSON",
+        description:
+          "Samarkan nilai JSON mengikut nama medan dalam objek dan tatasusunan bersarang. Semak JSON yang disamarkan dan salin atau muat turun secara setempat sebelum berkongsi log atau respons API.",
+      },
+      nl: {
+        name: "JSON-waarden afschermen",
+        description:
+          "Maskeer JSON-waarden op veldnaam in geneste objecten en arrays. Controleer de afgeschermde JSON en kopieer of download deze lokaal voordat je een log of API-antwoord deelt.",
+      },
+      no: {
+        name: "Skjul verdier i JSON",
+        description:
+          "Masker JSON-verdier etter feltnavn i nestede objekter og arrayer. Kontroller den maskerte JSON-teksten og kopier eller last den ned lokalt før du deler en logg eller et API-svar.",
+      },
+      pl: {
+        name: "Ukrywanie wartości w JSON",
+        description:
+          "Maskuj wartości JSON według nazw pól w zagnieżdżonych obiektach i tablicach. Sprawdź wynik i skopiuj go lub pobierz lokalnie przed udostępnieniem dziennika albo odpowiedzi API.",
+      },
+      pt: {
+        name: "Ocultar dados sensíveis em JSON",
+        description:
+          "Oculte valores JSON por nome de campo em objetos e matrizes aninhados. Reveja o JSON com dados ocultos e copie-o ou descarregue-o localmente antes de partilhar um registo ou uma resposta de API.",
+      },
+      ru: {
+        name: "Скрытие значений JSON",
+        description:
+          "Маскируйте значения JSON по имени поля во вложенных объектах и массивах. Проверьте результат и скопируйте или скачайте его локально перед публикацией журнала или ответа API.",
+      },
+      sv: {
+        name: "Dölj värden i JSON",
+        description:
+          "Maskera JSON-värden efter fältnamn i nästlade objekt och arrayer. Granska den maskerade JSON-texten och kopiera eller ladda ned den lokalt innan du delar en logg eller ett API-svar.",
+      },
+      th: {
+        name: "ซ่อนข้อมูลอ่อนไหวใน JSON",
+        description:
+          "ซ่อนค่า JSON ตามชื่อฟิลด์ในออบเจ็กต์และอาร์เรย์ที่ซ้อนกัน ตรวจสอบแล้วคัดลอกหรือดาวน์โหลด JSON ที่ซ่อนข้อมูลในเครื่องก่อนแชร์ล็อกหรือคำตอบ API",
+      },
+      tr: {
+        name: "JSON’daki Hassas Verileri Maskele",
+        description:
+          "İç içe nesnelerdeki ve dizilerdeki JSON değerlerini alan adına göre maskeleyin. Bir günlük veya API yanıtını paylaşmadan önce maskelenmiş JSON’u inceleyin ve yerel olarak kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Ẩn thông tin nhạy cảm trong JSON",
+        description:
+          "Ẩn giá trị JSON theo tên trường trong các đối tượng và mảng lồng nhau. Xem lại JSON đã ẩn rồi sao chép hoặc tải xuống trên thiết bị trước khi chia sẻ nhật ký hay phản hồi API.",
+      },
+      "zh-CN": {
+        name: "JSON 脱敏工具",
+        description:
+          "按字段名遮蔽嵌套对象和数组中的 JSON 值。分享日志或 API 响应前，在本地检查并复制或下载脱敏后的 JSON。",
+      },
+      "zh-TW": {
+        name: "JSON 敏感資料遮蔽工具",
+        description:
+          "依欄位名稱遮蔽巢狀物件和陣列中的 JSON 值。分享紀錄或 API 回應前，在本機檢查並複製或下載遮蔽後的 JSON。",
+      },
+    },
+    relatedGroups: ["json-inspection"],
+    relatedTools: [
+      "text-redactor",
+      "json-formatter",
+      "json-repair",
+      "har-sanitizer",
+    ],
+  },
+  {
     slug: "json-repair",
     category: "json",
     icon: "braces",
@@ -98931,7 +99070,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["text-cleanup"],
-    relatedTools: ["pdf-redactor", "image-redactor", "regex-tester-replacer"],
+    relatedTools: [
+      "json-redactor",
+      "pdf-redactor",
+      "image-redactor",
+      "regex-tester-replacer",
+    ],
   },
   {
     slug: "text-statistics",
@@ -165860,6 +166004,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["json-inspection"],
     relatedTools: ["json-diff-path", "json-formatter"],
   },
+  "json-redactor": {
+    slug: "json-redactor",
+    category: "json",
+    secondaryCategories: ["text"],
+    icon: "eye-off",
+    tags: [
+      "json",
+      "redact",
+      "mask fields",
+      "privacy",
+      "sensitive data",
+      "sanitize JSON",
+      "nested objects",
+    ],
+    locales: {
+      ar: {
+        name: "إخفاء القيم الحساسة في JSON",
+        description:
+          "أخفِ قيم JSON حسب اسم الحقل داخل الكائنات والمصفوفات المتداخلة. راجع JSON بعد إخفاء القيم وانسخه أو نزّله محليًا قبل مشاركة سجل أو استجابة API.",
+      },
+      de: {
+        name: "JSON-Werte schwärzen",
+        description:
+          "Maskiere JSON-Werte nach Feldnamen in verschachtelten Objekten und Arrays. Prüfe das geschwärzte JSON und kopiere oder lade es lokal herunter, bevor du ein Protokoll oder eine API-Antwort teilst.",
+      },
+      en: {
+        name: "JSON Redactor",
+        description:
+          "Mask JSON values by field name in nested objects and arrays. Review the redacted JSON and copy or download it locally before sharing a log or API response.",
+      },
+      es: {
+        name: "Ocultar datos sensibles en JSON",
+        description:
+          "Oculta valores JSON por nombre de campo en objetos y matrices anidados. Revisa el JSON protegido y cópialo o descárgalo localmente antes de compartir un registro o una respuesta de API.",
+      },
+      fr: {
+        name: "Masquer les données sensibles dans du JSON",
+        description:
+          "Masquez les valeurs JSON par nom de champ dans les objets et tableaux imbriqués. Vérifiez le JSON masqué, puis copiez-le ou téléchargez-le localement avant de partager un journal ou une réponse d’API.",
+      },
+      he: {
+        name: "הסתרת מידע רגיש ב־JSON",
+        description:
+          "הסתירו ערכי JSON לפי שם שדה באובייקטים ובמערכים מקוננים. בדקו את ה־JSON לאחר ההסתרה והעתיקו או הורידו אותו מקומית לפני שיתוף יומן או תגובת API.",
+      },
+      hi: {
+        name: "JSON में संवेदनशील जानकारी छिपाएँ",
+        description:
+          "नेस्टेड ऑब्जेक्ट और ऐरे में फ़ील्ड नाम के आधार पर JSON मान छिपाएँ। लॉग या API रिस्पॉन्स साझा करने से पहले परिणाम जाँचें और स्थानीय रूप से कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Penyamaran JSON",
+        description:
+          "Samarkan nilai JSON berdasarkan nama bidang dalam objek dan array bertingkat. Tinjau JSON yang disamarkan, lalu salin atau unduh secara lokal sebelum membagikan log atau respons API.",
+      },
+      it: {
+        name: "Oscura dati sensibili nel JSON",
+        description:
+          "Oscura valori JSON in base al nome del campo in oggetti e array annidati. Controlla il JSON oscurato e copialo o scaricalo localmente prima di condividere un log o una risposta API.",
+      },
+      ja: {
+        name: "JSONの機密情報マスキング",
+        description:
+          "入れ子のオブジェクトや配列内のJSONの値をフィールド名でマスキングします。ログやAPI応答を共有する前に、結果を端末内で確認し、コピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "JSON 민감 정보 마스킹",
+        description:
+          "중첩된 객체와 배열의 JSON 값을 필드 이름으로 가립니다. 로그나 API 응답을 공유하기 전에 기기에서 결과를 확인하고 복사하거나 다운로드하세요.",
+      },
+      ms: {
+        name: "Penyamaran JSON",
+        description:
+          "Samarkan nilai JSON mengikut nama medan dalam objek dan tatasusunan bersarang. Semak JSON yang disamarkan dan salin atau muat turun secara setempat sebelum berkongsi log atau respons API.",
+      },
+      nl: {
+        name: "JSON-waarden afschermen",
+        description:
+          "Maskeer JSON-waarden op veldnaam in geneste objecten en arrays. Controleer de afgeschermde JSON en kopieer of download deze lokaal voordat je een log of API-antwoord deelt.",
+      },
+      no: {
+        name: "Skjul verdier i JSON",
+        description:
+          "Masker JSON-verdier etter feltnavn i nestede objekter og arrayer. Kontroller den maskerte JSON-teksten og kopier eller last den ned lokalt før du deler en logg eller et API-svar.",
+      },
+      pl: {
+        name: "Ukrywanie wartości w JSON",
+        description:
+          "Maskuj wartości JSON według nazw pól w zagnieżdżonych obiektach i tablicach. Sprawdź wynik i skopiuj go lub pobierz lokalnie przed udostępnieniem dziennika albo odpowiedzi API.",
+      },
+      pt: {
+        name: "Ocultar dados sensíveis em JSON",
+        description:
+          "Oculte valores JSON por nome de campo em objetos e matrizes aninhados. Reveja o JSON com dados ocultos e copie-o ou descarregue-o localmente antes de partilhar um registo ou uma resposta de API.",
+      },
+      ru: {
+        name: "Скрытие значений JSON",
+        description:
+          "Маскируйте значения JSON по имени поля во вложенных объектах и массивах. Проверьте результат и скопируйте или скачайте его локально перед публикацией журнала или ответа API.",
+      },
+      sv: {
+        name: "Dölj värden i JSON",
+        description:
+          "Maskera JSON-värden efter fältnamn i nästlade objekt och arrayer. Granska den maskerade JSON-texten och kopiera eller ladda ned den lokalt innan du delar en logg eller ett API-svar.",
+      },
+      th: {
+        name: "ซ่อนข้อมูลอ่อนไหวใน JSON",
+        description:
+          "ซ่อนค่า JSON ตามชื่อฟิลด์ในออบเจ็กต์และอาร์เรย์ที่ซ้อนกัน ตรวจสอบแล้วคัดลอกหรือดาวน์โหลด JSON ที่ซ่อนข้อมูลในเครื่องก่อนแชร์ล็อกหรือคำตอบ API",
+      },
+      tr: {
+        name: "JSON’daki Hassas Verileri Maskele",
+        description:
+          "İç içe nesnelerdeki ve dizilerdeki JSON değerlerini alan adına göre maskeleyin. Bir günlük veya API yanıtını paylaşmadan önce maskelenmiş JSON’u inceleyin ve yerel olarak kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Ẩn thông tin nhạy cảm trong JSON",
+        description:
+          "Ẩn giá trị JSON theo tên trường trong các đối tượng và mảng lồng nhau. Xem lại JSON đã ẩn rồi sao chép hoặc tải xuống trên thiết bị trước khi chia sẻ nhật ký hay phản hồi API.",
+      },
+      "zh-CN": {
+        name: "JSON 脱敏工具",
+        description:
+          "按字段名遮蔽嵌套对象和数组中的 JSON 值。分享日志或 API 响应前，在本地检查并复制或下载脱敏后的 JSON。",
+      },
+      "zh-TW": {
+        name: "JSON 敏感資料遮蔽工具",
+        description:
+          "依欄位名稱遮蔽巢狀物件和陣列中的 JSON 值。分享紀錄或 API 回應前，在本機檢查並複製或下載遮蔽後的 JSON。",
+      },
+    },
+    relatedGroups: ["json-inspection"],
+    relatedTools: [
+      "text-redactor",
+      "json-formatter",
+      "json-repair",
+      "har-sanitizer",
+    ],
+  },
   "json-repair": {
     slug: "json-repair",
     category: "json",
@@ -211743,7 +212026,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["text-cleanup"],
-    relatedTools: ["pdf-redactor", "image-redactor", "regex-tester-replacer"],
+    relatedTools: [
+      "json-redactor",
+      "pdf-redactor",
+      "image-redactor",
+      "regex-tester-replacer",
+    ],
   },
   "text-statistics": {
     slug: "text-statistics",

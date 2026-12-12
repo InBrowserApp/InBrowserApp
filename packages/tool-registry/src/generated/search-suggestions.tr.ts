@@ -2019,6 +2019,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON’daki Hassas Verileri Maskele",
+    slug: "json-redactor",
+  },
+  {
+    category: "json",
     name: "JSON Onar",
     slug: "json-repair",
   },

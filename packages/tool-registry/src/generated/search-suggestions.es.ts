@@ -2019,6 +2019,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Ocultar datos sensibles en JSON",
+    slug: "json-redactor",
+  },
+  {
+    category: "json",
     name: "Reparar JSON",
     slug: "json-repair",
   },
