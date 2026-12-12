@@ -1,4 +1,4 @@
 {
   "name": "CSV Splitter",
-  "description": "Split a CSV file by data rows in your browser. Repeat the header in every part, keep multiline cells intact, and download all parts as a ZIP."
+  "description": "Split CSV files by size in MB or KB, or by row count. Keep headers and multiline cells intact, then download the numbered CSV files as a ZIP."
 }

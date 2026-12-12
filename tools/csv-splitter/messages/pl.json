@@ -14,5 +14,15 @@
   "noRows": "Użyj pliku CSV z nagłówkiem i co najmniej jednym wierszem danych.",
   "invalidCsv": "Nie udało się odczytać pliku CSV. Sprawdź cudzysłowy i w razie potrzeby zapisz plik w kodowaniu UTF-8.",
   "invalidLimit": "Podaj liczbę całkowitą większą od zera.",
-  "failed": "Nie udało się podzielić pliku CSV. Spróbuj ponownie."
+  "failed": "Nie udało się podzielić pliku CSV. Spróbuj ponownie.",
+  "splitBy": "Podziel według",
+  "byRows": "Liczba wierszy",
+  "bySize": "Rozmiar pliku",
+  "maxSize": "Maksymalny rozmiar pliku CSV",
+  "unit": "Jednostka rozmiaru",
+  "sizeHint": "Każdy CSV zawiera nagłówek. Limit dotyczy rozmiaru przed kompresją ZIP. 1 MB = 1 000 KB.",
+  "invalidSize": "Podaj dodatni rozmiar w KB lub MB, wynoszący co najmniej jeden bajt.",
+  "tooLarge": "Wiersz danych {row} z nagłówkiem wymaga {bytes} bajtów. Zwiększ limit lub skróć ten wiersz.",
+  "largest": "Największy CSV",
+  "bytes": "Bajty: {bytes}"
 }

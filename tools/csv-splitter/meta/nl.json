@@ -1,4 +1,4 @@
 {
   "name": "CSV-bestand splitsen op aantal rijen",
-  "description": "Splits een CSV-bestand in je browser op het aantal gegevensrijen. Behoud meerregelige cellen, herhaal de koprij in elk deel en download alle delen als ZIP."
+  "description": "Splits CSV-bestanden op grootte in MB of KB, of op aantal rijen. Behoud koprijen en meerregelige cellen en download de genummerde CSV-bestanden als ZIP."
 }

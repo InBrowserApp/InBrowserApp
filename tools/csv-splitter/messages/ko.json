@@ -14,5 +14,15 @@
   "noRows": "머리글과 하나 이상의 데이터 행이 있는 CSV를 사용하세요.",
   "invalidCsv": "이 CSV를 읽을 수 없습니다. 따옴표를 확인하고 필요한 경우 파일을 UTF-8로 저장하세요.",
   "invalidLimit": "0보다 큰 정수로 데이터 행 수를 입력하세요.",
-  "failed": "CSV를 분할하지 못했습니다. 다시 시도하세요."
+  "failed": "CSV를 분할하지 못했습니다. 다시 시도하세요.",
+  "splitBy": "분할 기준",
+  "byRows": "행 수",
+  "bySize": "파일 크기",
+  "maxSize": "CSV당 최대 크기",
+  "unit": "크기 단위",
+  "sizeHint": "각 CSV에는 머리글이 포함됩니다. 제한은 ZIP 압축 전에 적용됩니다. 1 MB = 1,000 KB.",
+  "invalidSize": "KB 또는 MB 단위로 1바이트 이상의 양수를 입력하세요.",
+  "tooLarge": "데이터 행 {row}에는 머리글을 포함해 {bytes}바이트가 필요합니다. 제한을 늘리거나 이 행을 줄이세요.",
+  "largest": "가장 큰 CSV",
+  "bytes": "{bytes}바이트"
 }

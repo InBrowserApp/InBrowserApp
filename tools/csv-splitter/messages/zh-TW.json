@@ -14,5 +14,15 @@
   "noRows": "請使用含有標題列和至少一列資料的 CSV 檔案。",
   "invalidCsv": "無法讀取這個 CSV 檔案。請檢查引號，必要時將檔案另存為 UTF-8 編碼。",
   "invalidLimit": "請輸入大於零的整數作為資料列數。",
-  "failed": "無法分割 CSV。請再試一次。"
+  "failed": "無法分割 CSV。請再試一次。",
+  "splitBy": "分割依據",
+  "byRows": "資料列數",
+  "bySize": "檔案大小",
+  "maxSize": "每個 CSV 的大小上限",
+  "unit": "大小單位",
+  "sizeHint": "每個 CSV 都包含標題列。上限適用於 ZIP 壓縮前的檔案。1 MB = 1,000 KB。",
+  "invalidSize": "請輸入以 KB 或 MB 為單位的正數，至少為一個位元組。",
+  "tooLarge": "資料列 {row} 連同標題列需要 {bytes} 位元組。請提高上限或縮短該列。",
+  "largest": "最大的 CSV",
+  "bytes": "{bytes} 位元組"
 }

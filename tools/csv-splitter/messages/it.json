@@ -14,5 +14,15 @@
   "noRows": "Usa un file CSV con un’intestazione e almeno una riga di dati.",
   "invalidCsv": "Impossibile leggere questo CSV. Controlla le virgolette e, se necessario, salva il file in UTF-8.",
   "invalidLimit": "Inserisci un numero intero di righe di dati maggiore di zero.",
-  "failed": "Impossibile dividere il CSV. Riprova."
+  "failed": "Impossibile dividere il CSV. Riprova.",
+  "splitBy": "Dividi per",
+  "byRows": "Numero di righe",
+  "bySize": "Dimensione file",
+  "maxSize": "Dimensione massima per CSV",
+  "unit": "Unità di misura",
+  "sizeHint": "Ogni CSV include la propria intestazione. Il limite si applica prima della compressione ZIP. 1 MB = 1.000 KB.",
+  "invalidSize": "Inserisci una dimensione positiva in KB o MB, pari ad almeno un byte.",
+  "tooLarge": "La riga di dati {row} richiede {bytes} byte con l’intestazione. Aumenta il limite o accorcia questa riga.",
+  "largest": "CSV più grande",
+  "bytes": "{bytes} byte"
 }

@@ -1,4 +1,4 @@
 {
-  "name": "Pisahkan CSV Berdasarkan Baris",
-  "description": "Pisahkan CSV berdasarkan jumlah baris data langsung di browser. Pertahankan header di setiap bagian dan baris baru di dalam sel, lalu unduh semua hasilnya sebagai ZIP."
+  "name": "Pemisah CSV",
+  "description": "Pisahkan file CSV berdasarkan ukuran dalam MB atau KB, atau jumlah baris. Pertahankan header dan sel multibaris, lalu unduh file CSV bernomor sebagai ZIP."
 }

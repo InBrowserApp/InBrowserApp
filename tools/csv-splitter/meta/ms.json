@@ -1,4 +1,4 @@
 {
-  "name": "Pisahkan Fail CSV Mengikut Bilangan Baris",
-  "description": "Pisahkan fail CSV mengikut bilangan baris data dalam pelayar. Kekalkan sel berbilang baris dan ulang baris tajuk dalam setiap fail. Muat turun semua bahagian sebagai ZIP."
+  "name": "Pemisah CSV",
+  "description": "Pisahkan fail CSV mengikut saiz dalam MB atau KB, atau bilangan baris. Kekalkan tajuk dan sel berbilang baris, kemudian muat turun fail CSV bernombor sebagai ZIP."
 }

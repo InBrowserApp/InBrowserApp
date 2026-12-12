@@ -1,4 +1,4 @@
 {
-  "name": "Dividi CSV per righe",
-  "description": "Dividi un file CSV per numero di righe nel browser. Il risultato ripete l’intestazione in ogni parte, mantiene intatte le celle su più righe e si scarica in uno ZIP."
+  "name": "Dividi file CSV",
+  "description": "Dividi file CSV per dimensione in MB o KB oppure per numero di righe. Conserva intestazioni e celle su più righe, poi scarica i file CSV numerati in uno ZIP."
 }

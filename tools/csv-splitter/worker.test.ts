@@ -21,7 +21,9 @@ afterEach(() => {
 })
 
 async function split(limit: number) {
-  const event = new MessageEvent<Request>("message", { data: { file, limit } })
+  const event = new MessageEvent<Request>("message", {
+    data: { file, mode: "rows", limit },
+  })
   await self.onmessage?.(event)
 }
 
@@ -40,6 +42,7 @@ test("packages the parts and reports row and file counts", async () => {
     filename: "orders-split.zip",
     rows: 2,
     count: 2,
+    largest: 15,
   })
 })
 
@@ -53,4 +56,15 @@ test("reports ZIP creation failure without returning a partial archive", async (
   createZip.mockRejectedValue(new Error("ZIP failure"))
   await split(1)
   expect(postMessage).toHaveBeenCalledWith({ kind: "failed" })
+})
+
+test("does not create a ZIP if a data row with the header would exceed the limit", async () => {
+  const data: Request = { file, limit: 14, mode: "bytes" }
+  await self.onmessage?.(new MessageEvent("message", { data }))
+  expect(createZip).not.toHaveBeenCalled()
+  expect(postMessage).toHaveBeenCalledWith({
+    kind: "tooLarge",
+    row: 1,
+    bytes: 15,
+  })
 })

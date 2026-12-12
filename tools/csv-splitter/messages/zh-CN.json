@@ -14,5 +14,15 @@
   "noRows": "请选择包含表头和至少一行数据的 CSV 文件。",
   "invalidCsv": "无法读取此 CSV。请检查字段的引号，必要时将文件另存为 UTF-8 编码。",
   "invalidLimit": "请输入大于 0 的整数作为数据行数。",
-  "failed": "无法拆分此 CSV，请重试。"
+  "failed": "无法拆分此 CSV，请重试。",
+  "splitBy": "拆分依据",
+  "byRows": "行数",
+  "bySize": "文件大小",
+  "maxSize": "单个 CSV 文件大小上限",
+  "unit": "文件大小单位",
+  "sizeHint": "每个 CSV 都包含表头。大小上限适用于 ZIP 压缩前的文件。1 MB = 1,000 KB。",
+  "invalidSize": "请输入以 KB 或 MB 为单位的正数，至少为一个字节。",
+  "tooLarge": "第 {row} 条数据连同表头共需 {bytes} 字节。请调大上限，或缩短这条记录。",
+  "largest": "最大文件",
+  "bytes": "{bytes} 字节"
 }

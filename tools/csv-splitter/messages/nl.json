@@ -14,5 +14,15 @@
   "noRows": "Gebruik een CSV-bestand met een koprij en minstens één gegevensrij.",
   "invalidCsv": "Kan dit CSV-bestand niet lezen. Controleer de aanhalingstekens en sla het bestand zo nodig op als UTF-8.",
   "invalidLimit": "Voer voor het aantal gegevensrijen een geheel getal groter dan nul in.",
-  "failed": "Kan het CSV-bestand niet splitsen. Probeer het opnieuw."
+  "failed": "Kan het CSV-bestand niet splitsen. Probeer het opnieuw.",
+  "splitBy": "Splitsen op",
+  "byRows": "Aantal rijen",
+  "bySize": "Bestandsgrootte",
+  "maxSize": "Maximale grootte per CSV",
+  "unit": "Grootte-eenheid",
+  "sizeHint": "Elke CSV bevat de koprij. De limiet geldt vóór ZIP-compressie. 1 MB = 1.000 KB.",
+  "invalidSize": "Voer een positieve grootte in KB of MB in van minstens één byte.",
+  "tooLarge": "Gegevensrij {row} heeft met de koprij {bytes} bytes nodig. Verhoog de limiet of kort deze rij in.",
+  "largest": "Grootste CSV",
+  "bytes": "{bytes} bytes"
 }

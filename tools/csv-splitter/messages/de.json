@@ -14,5 +14,15 @@
   "noRows": "Verwenden Sie eine CSV-Datei mit Kopfzeile und mindestens einer Datenzeile.",
   "invalidCsv": "Diese CSV-Datei konnte nicht gelesen werden. Prüfen Sie die Anführungszeichen und speichern Sie die Datei bei Bedarf in UTF-8.",
   "invalidLimit": "Geben Sie für die Anzahl der Datenzeilen eine ganze Zahl größer als null ein.",
-  "failed": "Die CSV-Datei konnte nicht aufgeteilt werden. Versuchen Sie es erneut."
+  "failed": "Die CSV-Datei konnte nicht aufgeteilt werden. Versuchen Sie es erneut.",
+  "splitBy": "Aufteilen nach",
+  "byRows": "Zeilenanzahl",
+  "bySize": "Dateigröße",
+  "maxSize": "Maximale Größe pro CSV",
+  "unit": "Größeneinheit",
+  "sizeHint": "Jede CSV enthält ihre Kopfzeile. Das Limit gilt vor der ZIP-Komprimierung. 1 MB = 1.000 KB.",
+  "invalidSize": "Geben Sie eine positive Größe in KB oder MB von mindestens einem Byte ein.",
+  "tooLarge": "Datenzeile {row} benötigt mit Kopfzeile {bytes} Byte. Erhöhen Sie das Limit oder kürzen Sie diese Zeile.",
+  "largest": "Größte CSV",
+  "bytes": "{bytes} Byte"
 }

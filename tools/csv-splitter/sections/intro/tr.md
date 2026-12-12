@@ -1,6 +1,12 @@
-## CSV dosyasını satır sayısına göre bölme
+## CSV dosyasını boyuta veya satır sayısına göre bölme
 
-İçe aktarma aracınız dosya başına belirli sayıda satır kabul ediyorsa bu araçla CSV dosyanızı parçalara ayırabilirsiniz. Bir CSV dosyası seçin veya sürükleyip bırakın. **Dosya başına veri satırı** alanına sınırı yazıp **CSV'yi böl** düğmesine tıklayın. ZIP'i indirin ve içindeki numaralı CSV dosyalarını sırayla içe aktarmadan önce arşivden çıkarın.
+Bir yükleme formu her CSV’nin boyutunu sınırlıyorsa **Dosya boyutu**, içe aktarma aracı kayıt sayısını sınırlıyorsa **Satır sayısı** seçeneğini seçin. **CSV'yi böl** seçeneğini seçin, ZIP’i indirin ve numaralı dosyaları sırayla içe aktarmadan önce arşivden çıkarın.
+
+## CSV dosyasını en fazla 5 MB’lık dosyalara bölme
+
+**CSV başına en büyük boyut** değerini `5` olarak ayarlayın ve **MB** seçin. Arşivden çıkarılan her dosya en fazla 5.000.000 bayt içerebilir. 500 KB sınırı için **KB** seçin ve `500` girin. Bir KB 1.000 bayttır. Sınır her CSV’ye sıkıştırmadan önce uygulanır; bu nedenle ZIP’in kendisi daha büyük veya küçük olabilir.
+
+Her parça başlık satırını içerir. Araç, tırnak işaretleri, satır sonları, varsa bayt sırası işareti ve ayırıcı yönergesi dahil gerçekten kodlanmış baytları sayar. Sonraki kayıt sınırı aşacaksa yeni bir dosya başlatır. Uzun bir not, bir parçanın diğerinden daha az satır içermesine neden olabilir. Bir kayıt ve başlığı boş bir parçaya sığmazsa mesaj, veri satırını ve gereken bayt sayısını belirtir. Yeniden denemeden önce sınırı artırın veya o satırı düzenleyin.
 
 ## 2.500 veri satırlı örnek
 
@@ -10,4 +16,4 @@
 
 İlk kayıt, başlık satırı olarak kullanılır. Boş satırlar ve tırnak içindeki alanlarda bulunan satır sonları, CSV kurallarına göre işlenir. Tırnak içindeki çok satırlı bir teslimat adresi veya not, aynı veri satırında kalır. Bir elektronik tablo uygulaması `00123` gibi değerleri daha sonra sayı olarak gösterse bile bu değerler dosyada metin olarak aynen korunur.
 
-Araç, UTF-8 dosyalarının ve bayt sırası işareti (BOM) içeren UTF-16 dosyalarının özgün ayırıcısını ve karakter kodlamasını korur. CSV işleme ve ZIP oluşturma tarayıcınızda gerçekleşir. Bölmeden önce sütun başlıklarını veya dosya içeriğini incelemek için [CSV Düzenleyici](../csv-editor/) aracını, bir sütundaki değerleri eşleştirerek tabloları birleştirmek için [CSV Dosyalarını Sütuna Göre Birleştirme](../join-csv-files/) aracını kullanabilirsiniz.
+Araç, UTF-8 dosyalarının ve bayt sırası işareti (BOM) içeren UTF-16 dosyalarının özgün ayırıcısını ve karakter kodlamasını korur. CSV işleme ve ZIP oluşturma tarayıcınızda gerçekleşir. Sütun başlıklarını kontrol etmek veya uzun bir kaydı düzenlemek için [CSV Düzenleyici](../csv-editor/) aracını kullanın. Parçaları yeniden birleştirmek için [CSV Dosyalarını Birleştir](../merge-csv-files/) aracını kullanın ve dosyaları sayısal sırada tutun.

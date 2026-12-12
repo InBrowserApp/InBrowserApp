@@ -1,19 +1,28 @@
 import { createZip } from "@workspace/archive/write-zip"
-import { splitCsv, type SplitError } from "./core/split"
+import { splitCsv, type SplitError, type SplitMode } from "./core/split"
 
-export type Request = { file: File; limit: number }
+export type Request = { file: File; limit: number; mode: SplitMode }
 export type Reply =
-  | { kind: "ready"; zip: Blob; filename: string; rows: number; count: number }
-  | { kind: SplitError | "failed" }
+  | {
+      kind: "ready"
+      zip: Blob
+      filename: string
+      rows: number
+      count: number
+      largest: number
+    }
+  | SplitError
+  | { kind: "failed" }
 
-async function splitAndZip({ file, limit }: Request): Promise<Reply> {
+async function splitAndZip({ file, limit, mode }: Request): Promise<Reply> {
   const parts = splitCsv(
     new Uint8Array(await file.arrayBuffer()),
     file.name,
-    limit
+    limit,
+    mode
   )
-  if (typeof parts === "string") return { kind: parts }
 
+  if ("kind" in parts) return parts
   const zip = await createZip(
     parts.files.map((part) => ({ path: part.name, file: part })),
     3,
@@ -26,6 +35,7 @@ async function splitAndZip({ file, limit }: Request): Promise<Reply> {
     filename: parts.zipName,
     rows: parts.totalRows,
     count: parts.files.length,
+    largest: parts.files.reduce((max, file) => Math.max(max, file.size), 0),
   }
 }
 

@@ -13,7 +13,8 @@ import { message } from "./messages"
 import type { Messages } from "./messages"
 import { CompressionSettings } from "./settings"
 import type { Settings } from "./settings"
-import { limitInBytes, pixels } from "./numeric-input"
+import { limitInBytes } from "@workspace/ui/lib/file-size-input"
+import { pixels } from "./numeric-input"
 
 type Batch = {
   request: CompressionRequest
