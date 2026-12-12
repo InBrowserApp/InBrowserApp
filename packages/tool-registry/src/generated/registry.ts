@@ -74634,7 +74634,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["pdf-page-editing"],
-    relatedTools: ["pdf-viewer", "pdf-page-organizer", "pdf-merger"],
+    relatedTools: [
+      "pdf-splitter",
+      "pdf-viewer",
+      "pdf-page-organizer",
+      "pdf-merger",
+    ],
   },
   {
     slug: "pdf-compatible-ai-viewer",
@@ -76192,127 +76197,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "pdf-splitter",
     category: "pdf",
-    icon: "file-text",
-    tags: ["pdf", "split", "extract", "pages", "document", "offline"],
+    icon: "scissors",
+    tags: [
+      "pdf",
+      "split",
+      "split by bookmarks",
+      "chapters",
+      "extract",
+      "pages",
+      "document",
+      "offline",
+    ],
     locales: {
       ar: {
         name: "مقسّم PDF",
         description:
-          "قسّم صفحات PDF حسب النطاق، أو استخرج الصفحات المحددة في ملف PDF واحد، أو نزّل عدة ملفات مقسّمة كأرشيف ZIP.",
+          "قسّم ملف PDF حسب الإشارات المرجعية أو نطاقات الصفحات أو الصفحات الفردية. عاين الفصول، واستخرج صفحات محددة في ملف PDF واحد أو نزّل ملفات منفصلة في ZIP.",
       },
       de: {
         name: "PDF-Aufteilen",
         description:
-          "PDF-Seiten nach Bereich aufteilen, ausgewählte Seiten in eine PDF-Datei extrahieren oder mehrere getrennte Dateien als ZIP-Archiv herunterladen.",
+          "Teile eine PDF nach Lesezeichen, Seitenbereichen oder einzelnen Seiten. Prüfe Kapitel in der Vorschau, extrahiere ausgewählte Seiten in eine PDF oder lade separate PDFs als ZIP herunter.",
       },
       en: {
         name: "PDF Splitter",
         description:
-          "Split PDF pages by range, extract selected pages into one PDF, or download multiple split files as a ZIP archive.",
+          "Split a PDF by bookmarks, page ranges or individual pages. Preview chapters, extract selected pages into one PDF or download separate PDFs as a ZIP.",
       },
       es: {
         name: "Divisor de PDF",
         description:
-          "Divide páginas de PDF por rango, extrae páginas seleccionadas en un solo PDF o descarga varios archivos divididos como un archivo ZIP.",
+          "Divide un PDF por marcadores, rangos de páginas o páginas individuales. Previsualiza capítulos, extrae las páginas seleccionadas en un PDF o descarga PDF separados como ZIP.",
       },
       fr: {
         name: "Séparateur de PDF",
         description:
-          "Divisez les pages d’un PDF par plage, extrayez les pages sélectionnées dans un seul PDF ou téléchargez plusieurs fichiers découpés sous forme d’archive ZIP.",
+          "Divisez un PDF par signets, plages de pages ou pages individuelles. Prévisualisez les chapitres, extrayez les pages sélectionnées dans un PDF ou téléchargez des PDF séparés dans un ZIP.",
       },
       he: {
         name: "מפצל PDF",
         description:
-          "פצלו עמודי PDF לפי טווח, חלצו עמודים נבחרים ל-PDF אחד, או הורידו כמה קבצים מפוצלים כארכיון ZIP.",
+          "פצלו PDF לפי סימניות, טווחי עמודים או עמודים בודדים. הציגו פרקים בתצוגה מקדימה, חלצו עמודים נבחרים ל־PDF אחד או הורידו קובצי PDF נפרדים כ־ZIP.",
       },
       hi: {
         name: "PDF विभाजक",
         description:
-          "PDF पेजों को रेंज के अनुसार विभाजित करें, चुने गए पेजों को एक PDF में निकालें, या कई विभाजित फ़ाइलों को ZIP आर्काइव के रूप में डाउनलोड करें।",
+          "PDF को बुकमार्क, पेज रेंज या अलग-अलग पेजों से विभाजित करें। अध्यायों का प्रीव्यू देखें, चुने पेज एक PDF में निकालें या अलग PDF फ़ाइलें ZIP के रूप में डाउनलोड करें।",
       },
       id: {
         name: "Pemisah PDF",
         description:
-          "Pisahkan halaman PDF berdasarkan rentang, ekstrak halaman yang dipilih ke dalam satu PDF, atau unduh beberapa file hasil pemisahan sebagai arsip ZIP.",
+          "Pisahkan PDF berdasarkan markah, rentang halaman, atau halaman tersendiri. Pratinjau bab, ekstrak halaman pilihan ke satu PDF, atau unduh PDF terpisah sebagai ZIP.",
       },
       it: {
         name: "Divisore PDF",
         description:
-          "Dividi le pagine PDF per intervallo, estrai le pagine selezionate in un unico PDF oppure scarica più file divisi come archivio ZIP.",
+          "Dividi un PDF per segnalibri, intervalli di pagine o singole pagine. Visualizza l’anteprima dei capitoli, estrai le pagine selezionate in un PDF o scarica PDF separati in uno ZIP.",
       },
       ja: {
         name: "PDF 分割ツール",
         description:
-          "PDF ページを範囲で分割したり、選択したページを 1 つの PDF に抽出したり、複数の分割ファイルを ZIP アーカイブとしてダウンロードしたりできます。",
+          "PDF をしおり、ページ範囲、またはページごとに分割します。章をプレビューし、選択したページを 1 つの PDF に抽出するか、個別の PDF を ZIP でダウンロードできます。",
       },
       ko: {
         name: "PDF 분할기",
         description:
-          "PDF 페이지를 범위별로 나누고, 선택한 페이지를 하나의 PDF로 추출하거나, 여러 분할 파일을 ZIP 아카이브로 다운로드하세요.",
+          "책갈피, 페이지 범위 또는 개별 페이지로 PDF를 분할하세요. 장을 미리 보고 선택한 페이지를 하나의 PDF로 추출하거나 개별 PDF를 ZIP으로 다운로드할 수 있습니다.",
       },
       ms: {
         name: "Pemisah PDF",
         description:
-          "Pisahkan halaman PDF mengikut julat, ekstrak halaman yang dipilih ke dalam satu PDF, atau muat turun beberapa fail pecahan sebagai arkib ZIP.",
+          "Pisahkan PDF mengikut penanda buku, julat halaman atau halaman individu. Pratonton bab, ekstrak halaman terpilih ke dalam satu PDF atau muat turun PDF berasingan sebagai ZIP.",
       },
       nl: {
         name: "PDF-splitter",
         description:
-          "Splits PDF-pagina's op bereik, extraheer geselecteerde pagina's naar één PDF of download meerdere gesplitste bestanden als ZIP-archief.",
+          "Splits een PDF op bladwijzers, paginabereiken of afzonderlijke pagina’s. Bekijk hoofdstukken, haal geselecteerde pagina’s uit naar één PDF of download afzonderlijke PDF’s als ZIP.",
       },
       no: {
         name: "PDF-deler",
         description:
-          "Del PDF-sider etter område, trekk ut valgte sider til én PDF, eller last ned flere delte filer som et ZIP-arkiv.",
+          "Del en PDF etter bokmerker, sideområder eller enkeltsider. Forhåndsvis kapitler, trekk ut valgte sider til én PDF eller last ned separate PDF-filer som ZIP.",
       },
       pl: {
         name: "Narzędzie do dzielenia PDF",
         description:
-          "Dziel strony PDF według zakresu, wyodrębniaj wybrane strony do jednego pliku PDF albo pobieraj wiele podzielonych plików jako archiwum ZIP.",
+          "Podziel PDF według zakładek, zakresów lub pojedynczych stron. Sprawdź podgląd rozdziałów, wyodrębnij wybrane strony do jednego PDF lub pobierz osobne pliki PDF jako ZIP.",
       },
       pt: {
         name: "Divisor de PDF",
         description:
-          "Divida páginas de PDF por intervalo, extraia páginas selecionadas em um único PDF ou baixe vários arquivos divididos como um arquivo ZIP.",
+          "Divida um PDF por marcadores, intervalos de páginas ou páginas individuais. Visualize os capítulos, extraia páginas selecionadas em um PDF ou baixe PDFs separados em um ZIP.",
       },
       ru: {
         name: "Разделитель PDF",
         description:
-          "Разделяйте страницы PDF по диапазонам, извлекайте выбранные страницы в один PDF или скачивайте несколько разделенных файлов в ZIP-архиве.",
+          "Разделите PDF по закладкам, диапазонам или отдельным страницам. Просмотрите главы, извлеките выбранные страницы в один PDF или скачайте отдельные PDF в ZIP.",
       },
       sv: {
         name: "PDF-delare",
         description:
-          "Dela PDF-sidor efter intervall, extrahera valda sidor till en PDF eller ladda ned flera delade filer som ett ZIP-arkiv.",
+          "Dela en PDF efter bokmärken, sidintervall eller enskilda sidor. Förhandsgranska kapitel, extrahera valda sidor till en PDF eller ladda ned separata PDF-filer som ZIP.",
       },
       th: {
         name: "ตัวแยก PDF",
         description:
-          "แยกหน้า PDF ตามช่วงหน้า แยกหน้าที่เลือกออกเป็น PDF เดียว หรือดาวน์โหลดไฟล์ที่แยกหลายไฟล์เป็นไฟล์ ZIP",
+          "แยก PDF ตามบุ๊กมาร์ก ช่วงหน้า หรือทีละหน้า ดูตัวอย่างบท แยกหน้าที่เลือกเป็น PDF เดียว หรือดาวน์โหลด PDF แยกเป็นไฟล์ ZIP",
       },
       tr: {
         name: "PDF Bölücü",
         description:
-          "PDF sayfalarını aralığa göre bölün, seçili sayfaları tek bir PDF'ye çıkarın veya birden fazla bölünmüş dosyayı ZIP arşivi olarak indirin.",
+          "Bir PDF’yi yer imlerine, sayfa aralıklarına veya tek tek sayfalara göre bölün. Bölümleri önizleyin, seçili sayfaları tek PDF’ye çıkarın veya ayrı PDF’leri ZIP olarak indirin.",
       },
       vi: {
         name: "Trình tách PDF",
         description:
-          "Tách các trang PDF theo phạm vi, trích xuất các trang đã chọn thành một PDF, hoặc tải nhiều tệp đã tách xuống dưới dạng kho lưu trữ ZIP.",
+          "Tách PDF theo dấu trang, phạm vi trang hoặc từng trang. Xem trước các chương, trích xuất trang đã chọn thành một PDF hoặc tải các PDF riêng dưới dạng ZIP.",
       },
       "zh-CN": {
         name: "PDF 拆分器",
         description:
-          "按范围拆分 PDF 页面，将选定页面提取为一个 PDF，或将多个拆分文件作为 ZIP 归档下载。",
+          "按书签、页面范围或单页拆分 PDF。预览章节，将选定页面提取为一个 PDF，或将多个 PDF 作为 ZIP 下载。",
       },
       "zh-TW": {
         name: "PDF 分割器",
         description:
-          "依頁面範圍分割 PDF、將選取的頁面擷取成一個 PDF，或將多個分割檔案下載為 ZIP 壓縮檔。",
+          "依書籤、頁面範圍或個別頁面分割 PDF。預覽章節、將選取的頁面擷取成一個 PDF，或將個別 PDF 下載為 ZIP。",
       },
     },
     relatedGroups: ["pdf-page-editing"],
-    relatedTools: ["pdf-page-organizer", "pdf-merger", "pdf-page-number-adder"],
+    relatedTools: [
+      "pdf-bookmark-editor",
+      "pdf-page-organizer",
+      "pdf-merger",
+      "pdf-page-number-adder",
+    ],
   },
   {
     slug: "pdf-text-extractor",
@@ -187277,7 +187296,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["pdf-page-editing"],
-    relatedTools: ["pdf-viewer", "pdf-page-organizer", "pdf-merger"],
+    relatedTools: [
+      "pdf-splitter",
+      "pdf-viewer",
+      "pdf-page-organizer",
+      "pdf-merger",
+    ],
   },
   "pdf-compatible-ai-viewer": {
     slug: "pdf-compatible-ai-viewer",
@@ -188835,127 +188859,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "pdf-splitter": {
     slug: "pdf-splitter",
     category: "pdf",
-    icon: "file-text",
-    tags: ["pdf", "split", "extract", "pages", "document", "offline"],
+    icon: "scissors",
+    tags: [
+      "pdf",
+      "split",
+      "split by bookmarks",
+      "chapters",
+      "extract",
+      "pages",
+      "document",
+      "offline",
+    ],
     locales: {
       ar: {
         name: "مقسّم PDF",
         description:
-          "قسّم صفحات PDF حسب النطاق، أو استخرج الصفحات المحددة في ملف PDF واحد، أو نزّل عدة ملفات مقسّمة كأرشيف ZIP.",
+          "قسّم ملف PDF حسب الإشارات المرجعية أو نطاقات الصفحات أو الصفحات الفردية. عاين الفصول، واستخرج صفحات محددة في ملف PDF واحد أو نزّل ملفات منفصلة في ZIP.",
       },
       de: {
         name: "PDF-Aufteilen",
         description:
-          "PDF-Seiten nach Bereich aufteilen, ausgewählte Seiten in eine PDF-Datei extrahieren oder mehrere getrennte Dateien als ZIP-Archiv herunterladen.",
+          "Teile eine PDF nach Lesezeichen, Seitenbereichen oder einzelnen Seiten. Prüfe Kapitel in der Vorschau, extrahiere ausgewählte Seiten in eine PDF oder lade separate PDFs als ZIP herunter.",
       },
       en: {
         name: "PDF Splitter",
         description:
-          "Split PDF pages by range, extract selected pages into one PDF, or download multiple split files as a ZIP archive.",
+          "Split a PDF by bookmarks, page ranges or individual pages. Preview chapters, extract selected pages into one PDF or download separate PDFs as a ZIP.",
       },
       es: {
         name: "Divisor de PDF",
         description:
-          "Divide páginas de PDF por rango, extrae páginas seleccionadas en un solo PDF o descarga varios archivos divididos como un archivo ZIP.",
+          "Divide un PDF por marcadores, rangos de páginas o páginas individuales. Previsualiza capítulos, extrae las páginas seleccionadas en un PDF o descarga PDF separados como ZIP.",
       },
       fr: {
         name: "Séparateur de PDF",
         description:
-          "Divisez les pages d’un PDF par plage, extrayez les pages sélectionnées dans un seul PDF ou téléchargez plusieurs fichiers découpés sous forme d’archive ZIP.",
+          "Divisez un PDF par signets, plages de pages ou pages individuelles. Prévisualisez les chapitres, extrayez les pages sélectionnées dans un PDF ou téléchargez des PDF séparés dans un ZIP.",
       },
       he: {
         name: "מפצל PDF",
         description:
-          "פצלו עמודי PDF לפי טווח, חלצו עמודים נבחרים ל-PDF אחד, או הורידו כמה קבצים מפוצלים כארכיון ZIP.",
+          "פצלו PDF לפי סימניות, טווחי עמודים או עמודים בודדים. הציגו פרקים בתצוגה מקדימה, חלצו עמודים נבחרים ל־PDF אחד או הורידו קובצי PDF נפרדים כ־ZIP.",
       },
       hi: {
         name: "PDF विभाजक",
         description:
-          "PDF पेजों को रेंज के अनुसार विभाजित करें, चुने गए पेजों को एक PDF में निकालें, या कई विभाजित फ़ाइलों को ZIP आर्काइव के रूप में डाउनलोड करें।",
+          "PDF को बुकमार्क, पेज रेंज या अलग-अलग पेजों से विभाजित करें। अध्यायों का प्रीव्यू देखें, चुने पेज एक PDF में निकालें या अलग PDF फ़ाइलें ZIP के रूप में डाउनलोड करें।",
       },
       id: {
         name: "Pemisah PDF",
         description:
-          "Pisahkan halaman PDF berdasarkan rentang, ekstrak halaman yang dipilih ke dalam satu PDF, atau unduh beberapa file hasil pemisahan sebagai arsip ZIP.",
+          "Pisahkan PDF berdasarkan markah, rentang halaman, atau halaman tersendiri. Pratinjau bab, ekstrak halaman pilihan ke satu PDF, atau unduh PDF terpisah sebagai ZIP.",
       },
       it: {
         name: "Divisore PDF",
         description:
-          "Dividi le pagine PDF per intervallo, estrai le pagine selezionate in un unico PDF oppure scarica più file divisi come archivio ZIP.",
+          "Dividi un PDF per segnalibri, intervalli di pagine o singole pagine. Visualizza l’anteprima dei capitoli, estrai le pagine selezionate in un PDF o scarica PDF separati in uno ZIP.",
       },
       ja: {
         name: "PDF 分割ツール",
         description:
-          "PDF ページを範囲で分割したり、選択したページを 1 つの PDF に抽出したり、複数の分割ファイルを ZIP アーカイブとしてダウンロードしたりできます。",
+          "PDF をしおり、ページ範囲、またはページごとに分割します。章をプレビューし、選択したページを 1 つの PDF に抽出するか、個別の PDF を ZIP でダウンロードできます。",
       },
       ko: {
         name: "PDF 분할기",
         description:
-          "PDF 페이지를 범위별로 나누고, 선택한 페이지를 하나의 PDF로 추출하거나, 여러 분할 파일을 ZIP 아카이브로 다운로드하세요.",
+          "책갈피, 페이지 범위 또는 개별 페이지로 PDF를 분할하세요. 장을 미리 보고 선택한 페이지를 하나의 PDF로 추출하거나 개별 PDF를 ZIP으로 다운로드할 수 있습니다.",
       },
       ms: {
         name: "Pemisah PDF",
         description:
-          "Pisahkan halaman PDF mengikut julat, ekstrak halaman yang dipilih ke dalam satu PDF, atau muat turun beberapa fail pecahan sebagai arkib ZIP.",
+          "Pisahkan PDF mengikut penanda buku, julat halaman atau halaman individu. Pratonton bab, ekstrak halaman terpilih ke dalam satu PDF atau muat turun PDF berasingan sebagai ZIP.",
       },
       nl: {
         name: "PDF-splitter",
         description:
-          "Splits PDF-pagina's op bereik, extraheer geselecteerde pagina's naar één PDF of download meerdere gesplitste bestanden als ZIP-archief.",
+          "Splits een PDF op bladwijzers, paginabereiken of afzonderlijke pagina’s. Bekijk hoofdstukken, haal geselecteerde pagina’s uit naar één PDF of download afzonderlijke PDF’s als ZIP.",
       },
       no: {
         name: "PDF-deler",
         description:
-          "Del PDF-sider etter område, trekk ut valgte sider til én PDF, eller last ned flere delte filer som et ZIP-arkiv.",
+          "Del en PDF etter bokmerker, sideområder eller enkeltsider. Forhåndsvis kapitler, trekk ut valgte sider til én PDF eller last ned separate PDF-filer som ZIP.",
       },
       pl: {
         name: "Narzędzie do dzielenia PDF",
         description:
-          "Dziel strony PDF według zakresu, wyodrębniaj wybrane strony do jednego pliku PDF albo pobieraj wiele podzielonych plików jako archiwum ZIP.",
+          "Podziel PDF według zakładek, zakresów lub pojedynczych stron. Sprawdź podgląd rozdziałów, wyodrębnij wybrane strony do jednego PDF lub pobierz osobne pliki PDF jako ZIP.",
       },
       pt: {
         name: "Divisor de PDF",
         description:
-          "Divida páginas de PDF por intervalo, extraia páginas selecionadas em um único PDF ou baixe vários arquivos divididos como um arquivo ZIP.",
+          "Divida um PDF por marcadores, intervalos de páginas ou páginas individuais. Visualize os capítulos, extraia páginas selecionadas em um PDF ou baixe PDFs separados em um ZIP.",
       },
       ru: {
         name: "Разделитель PDF",
         description:
-          "Разделяйте страницы PDF по диапазонам, извлекайте выбранные страницы в один PDF или скачивайте несколько разделенных файлов в ZIP-архиве.",
+          "Разделите PDF по закладкам, диапазонам или отдельным страницам. Просмотрите главы, извлеките выбранные страницы в один PDF или скачайте отдельные PDF в ZIP.",
       },
       sv: {
         name: "PDF-delare",
         description:
-          "Dela PDF-sidor efter intervall, extrahera valda sidor till en PDF eller ladda ned flera delade filer som ett ZIP-arkiv.",
+          "Dela en PDF efter bokmärken, sidintervall eller enskilda sidor. Förhandsgranska kapitel, extrahera valda sidor till en PDF eller ladda ned separata PDF-filer som ZIP.",
       },
       th: {
         name: "ตัวแยก PDF",
         description:
-          "แยกหน้า PDF ตามช่วงหน้า แยกหน้าที่เลือกออกเป็น PDF เดียว หรือดาวน์โหลดไฟล์ที่แยกหลายไฟล์เป็นไฟล์ ZIP",
+          "แยก PDF ตามบุ๊กมาร์ก ช่วงหน้า หรือทีละหน้า ดูตัวอย่างบท แยกหน้าที่เลือกเป็น PDF เดียว หรือดาวน์โหลด PDF แยกเป็นไฟล์ ZIP",
       },
       tr: {
         name: "PDF Bölücü",
         description:
-          "PDF sayfalarını aralığa göre bölün, seçili sayfaları tek bir PDF'ye çıkarın veya birden fazla bölünmüş dosyayı ZIP arşivi olarak indirin.",
+          "Bir PDF’yi yer imlerine, sayfa aralıklarına veya tek tek sayfalara göre bölün. Bölümleri önizleyin, seçili sayfaları tek PDF’ye çıkarın veya ayrı PDF’leri ZIP olarak indirin.",
       },
       vi: {
         name: "Trình tách PDF",
         description:
-          "Tách các trang PDF theo phạm vi, trích xuất các trang đã chọn thành một PDF, hoặc tải nhiều tệp đã tách xuống dưới dạng kho lưu trữ ZIP.",
+          "Tách PDF theo dấu trang, phạm vi trang hoặc từng trang. Xem trước các chương, trích xuất trang đã chọn thành một PDF hoặc tải các PDF riêng dưới dạng ZIP.",
       },
       "zh-CN": {
         name: "PDF 拆分器",
         description:
-          "按范围拆分 PDF 页面，将选定页面提取为一个 PDF，或将多个拆分文件作为 ZIP 归档下载。",
+          "按书签、页面范围或单页拆分 PDF。预览章节，将选定页面提取为一个 PDF，或将多个 PDF 作为 ZIP 下载。",
       },
       "zh-TW": {
         name: "PDF 分割器",
         description:
-          "依頁面範圍分割 PDF、將選取的頁面擷取成一個 PDF，或將多個分割檔案下載為 ZIP 壓縮檔。",
+          "依書籤、頁面範圍或個別頁面分割 PDF。預覽章節、將選取的頁面擷取成一個 PDF，或將個別 PDF 下載為 ZIP。",
       },
     },
     relatedGroups: ["pdf-page-editing"],
-    relatedTools: ["pdf-page-organizer", "pdf-merger", "pdf-page-number-adder"],
+    relatedTools: [
+      "pdf-bookmark-editor",
+      "pdf-page-organizer",
+      "pdf-merger",
+      "pdf-page-number-adder",
+    ],
   },
   "pdf-text-extractor": {
     slug: "pdf-text-extractor",

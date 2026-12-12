@@ -31,7 +31,7 @@
   "downloadPdf": "Descargar PDF",
   "downloadZip": "Descargar ZIP",
   "resultReady": "Listo para descargar",
-  "resultFileCount": "{count} archivo(s)",
+  "resultFileCount": "Archivos: {count}",
   "noFileTitle": "No hay PDF seleccionado",
   "noFileDescription": "Sube un PDF para elegir páginas y generar un resultado dividido.",
   "loadingTitle": "Leyendo PDF",
@@ -54,5 +54,16 @@
   "rangeDuplicate": "Cada página solo puede aparecer una vez en la expresión de rangos.",
   "workerUnsupported": "Este browser no puede ejecutar el worker de PDF necesario para dividirlo.",
   "splitFailed": "No se pudieron generar los archivos PDF divididos.",
-  "zipFailed": "Los archivos PDF se generaron, pero no se pudo crear el archivo ZIP."
+  "zipFailed": "Los archivos PDF se generaron, pero no se pudo crear el archivo ZIP.",
+  "splitMethod": "Método de división",
+  "byBookmarks": "Dividir por marcadores",
+  "chapterTitle": "Vista previa de capítulos",
+  "chapterHint": "Cada marcador inicia un nuevo PDF. El ZIP incluye cada página una vez, en el orden del documento.",
+  "depth": "Incluir marcadores hasta",
+  "level": "Nivel {level}",
+  "frontMatter": "Páginas preliminares",
+  "untitled": "Página {page}",
+  "noBookmarks": "Ningún marcador apunta a una página de este PDF. Usa rangos de páginas o añade marcadores en el Editor de marcadores de PDF.",
+  "singleChapter": "Estos marcadores abarcan un solo capítulo. Usa rangos de páginas para elegir otros puntos de división.",
+  "createZip": "Crear ZIP"
 }

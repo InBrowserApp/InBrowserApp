@@ -31,7 +31,7 @@
   "downloadPdf": "Télécharger le PDF",
   "downloadZip": "Télécharger le ZIP",
   "resultReady": "Prêt à télécharger",
-  "resultFileCount": "{count} fichier(s)",
+  "resultFileCount": "Fichiers : {count}",
   "noFileTitle": "Aucun PDF sélectionné",
   "noFileDescription": "Importez un PDF pour choisir des pages et générer un résultat découpé.",
   "loadingTitle": "Lecture du PDF",
@@ -54,5 +54,16 @@
   "rangeDuplicate": "Chaque page ne peut apparaître qu’une seule fois dans l’expression de plage.",
   "workerUnsupported": "Ce navigateur ne peut pas exécuter le worker PDF requis pour le découpage.",
   "splitFailed": "Échec de la génération des fichiers PDF découpés.",
-  "zipFailed": "Les fichiers PDF ont été générés, mais l’archive ZIP n’a pas pu être créée."
+  "zipFailed": "Les fichiers PDF ont été générés, mais l’archive ZIP n’a pas pu être créée.",
+  "splitMethod": "Méthode de découpage",
+  "byBookmarks": "Diviser par signets",
+  "chapterTitle": "Aperçu des chapitres",
+  "chapterHint": "Chaque signet commence un nouveau PDF. Le ZIP inclut chaque page une fois, dans l’ordre du document.",
+  "depth": "Inclure les signets jusqu’au",
+  "level": "Niveau {level}",
+  "frontMatter": "Pages préliminaires",
+  "untitled": "Page {page}",
+  "noBookmarks": "Aucun signet ne pointe vers une page de ce PDF. Utilisez des plages de pages ou ajoutez des signets dans l’Éditeur de signets PDF.",
+  "singleChapter": "Ces signets ne couvrent qu’un seul chapitre. Utilisez des plages de pages pour choisir d’autres points de découpage.",
+  "createZip": "Créer le ZIP"
 }

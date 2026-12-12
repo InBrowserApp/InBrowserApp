@@ -31,7 +31,7 @@
   "downloadPdf": "Muat turun PDF",
   "downloadZip": "Muat turun ZIP",
   "resultReady": "Sedia untuk dimuat turun",
-  "resultFileCount": "{count} fail",
+  "resultFileCount": "Fail: {count}",
   "noFileTitle": "Tiada PDF dipilih",
   "noFileDescription": "Muat naik PDF untuk memilih halaman dan menjana hasil pecahan.",
   "loadingTitle": "Membaca PDF",
@@ -54,5 +54,16 @@
   "rangeDuplicate": "Setiap halaman hanya boleh muncul sekali dalam ungkapan julat.",
   "workerUnsupported": "Pelayar ini tidak dapat menjalankan pekerja PDF yang diperlukan untuk pemisahan.",
   "splitFailed": "Gagal menjana fail PDF pecahan.",
-  "zipFailed": "Fail PDF telah dijana, tetapi arkib ZIP tidak dapat dibuat."
+  "zipFailed": "Fail PDF telah dijana, tetapi arkib ZIP tidak dapat dibuat.",
+  "splitMethod": "Kaedah pemisahan",
+  "byBookmarks": "Pisahkan mengikut penanda buku",
+  "chapterTitle": "Pratonton bab",
+  "chapterHint": "Setiap penanda buku memulakan PDF baharu. ZIP mengandungi setiap halaman sekali mengikut urutan dokumen.",
+  "depth": "Sertakan penanda buku hingga",
+  "level": "Aras {level}",
+  "frontMatter": "Halaman pendahuluan",
+  "untitled": "Halaman {page}",
+  "noBookmarks": "Tiada penanda buku yang menunjuk ke halaman dalam PDF ini. Gunakan julat halaman atau tambah penanda buku dalam Penyunting Penanda Buku PDF.",
+  "singleChapter": "Penanda buku ini meliputi satu bab. Gunakan julat halaman untuk memilih titik pemisahan lain.",
+  "createZip": "Cipta ZIP"
 }

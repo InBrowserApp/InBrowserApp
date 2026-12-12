@@ -31,7 +31,7 @@
   "downloadPdf": "PDF downloaden",
   "downloadZip": "ZIP downloaden",
   "resultReady": "Klaar om te downloaden",
-  "resultFileCount": "{count} bestand(en)",
+  "resultFileCount": "Bestanden: {count}",
   "noFileTitle": "Geen PDF geselecteerd",
   "noFileDescription": "Upload een PDF om pagina's te kiezen en een gesplitst resultaat te genereren.",
   "loadingTitle": "PDF lezen",
@@ -54,5 +54,16 @@
   "rangeDuplicate": "Elke pagina mag maar één keer in de bereikexpressie voorkomen.",
   "workerUnsupported": "Deze browser kan de PDF-worker die nodig is voor splitsen niet uitvoeren.",
   "splitFailed": "Het genereren van de gesplitste PDF-bestanden is mislukt.",
-  "zipFailed": "De PDF-bestanden zijn gegenereerd, maar het ZIP-archief kon niet worden gemaakt."
+  "zipFailed": "De PDF-bestanden zijn gegenereerd, maar het ZIP-archief kon niet worden gemaakt.",
+  "splitMethod": "Splitsmethode",
+  "byBookmarks": "Splitsen op bladwijzers",
+  "chapterTitle": "Hoofdstukken bekijken",
+  "chapterHint": "Elke bladwijzer begint een nieuwe PDF. De ZIP bevat elke pagina één keer, in documentvolgorde.",
+  "depth": "Bladwijzers opnemen tot en met",
+  "level": "Niveau {level}",
+  "frontMatter": "Voorwerk",
+  "untitled": "Pagina {page}",
+  "noBookmarks": "Geen bladwijzers verwijzen naar pagina’s in deze PDF. Gebruik paginabereiken of voeg bladwijzers toe in de PDF-bladwijzereditor.",
+  "singleChapter": "Deze bladwijzers omvatten één hoofdstuk. Gebruik paginabereiken om andere splitsingspunten te kiezen.",
+  "createZip": "ZIP maken"
 }

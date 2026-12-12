@@ -31,7 +31,7 @@
   "downloadPdf": "Tải PDF xuống",
   "downloadZip": "Tải ZIP xuống",
   "resultReady": "Sẵn sàng tải xuống",
-  "resultFileCount": "{count} tệp",
+  "resultFileCount": "Tệp: {count}",
   "noFileTitle": "Chưa chọn PDF",
   "noFileDescription": "Tải lên một PDF để chọn trang và tạo kết quả tách.",
   "loadingTitle": "Đang đọc PDF",
@@ -54,5 +54,16 @@
   "rangeDuplicate": "Mỗi trang chỉ được xuất hiện một lần trong biểu thức phạm vi.",
   "workerUnsupported": "Trình duyệt này không thể chạy PDF worker cần thiết để tách.",
   "splitFailed": "Không tạo được các tệp PDF đã tách.",
-  "zipFailed": "Các tệp PDF đã được tạo, nhưng không thể tạo kho lưu trữ ZIP."
+  "zipFailed": "Các tệp PDF đã được tạo, nhưng không thể tạo kho lưu trữ ZIP.",
+  "splitMethod": "Cách tách",
+  "byBookmarks": "Tách theo dấu trang",
+  "chapterTitle": "Xem trước các chương",
+  "chapterHint": "Mỗi dấu trang bắt đầu một PDF mới. ZIP chứa mỗi trang một lần theo thứ tự tài liệu.",
+  "depth": "Bao gồm dấu trang đến",
+  "level": "Cấp {level}",
+  "frontMatter": "Phần mở đầu",
+  "untitled": "Trang {page}",
+  "noBookmarks": "Không có dấu trang nào dẫn đến trang trong PDF này. Hãy dùng phạm vi trang hoặc thêm dấu trang trong Trình chỉnh sửa dấu trang PDF.",
+  "singleChapter": "Các dấu trang này chỉ tạo một chương. Hãy dùng phạm vi trang để chọn các điểm tách khác.",
+  "createZip": "Tạo ZIP"
 }

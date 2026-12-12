@@ -31,7 +31,7 @@
   "downloadPdf": "הורד PDF",
   "downloadZip": "הורד ZIP",
   "resultReady": "מוכן להורדה",
-  "resultFileCount": "{count} קבצים",
+  "resultFileCount": "קבצים: {count}",
   "noFileTitle": "לא נבחר PDF",
   "noFileDescription": "העלו PDF כדי לבחור עמודים וליצור תוצאת פיצול.",
   "loadingTitle": "קורא PDF",
@@ -54,5 +54,16 @@
   "rangeDuplicate": "כל עמוד יכול להופיע רק פעם אחת בביטוי הטווח.",
   "workerUnsupported": "הדפדפן הזה לא יכול להפעיל את רכיב ה-worker של PDF הדרוש לפיצול.",
   "splitFailed": "יצירת קובצי ה-PDF המפוצלים נכשלה.",
-  "zipFailed": "קובצי ה-PDF נוצרו, אך לא ניתן היה ליצור את ארכיון ה-ZIP."
+  "zipFailed": "קובצי ה-PDF נוצרו, אך לא ניתן היה ליצור את ארכיון ה-ZIP.",
+  "splitMethod": "שיטת פיצול",
+  "byBookmarks": "פיצול לפי סימניות",
+  "chapterTitle": "תצוגה מקדימה של פרקים",
+  "chapterHint": "כל סימנייה מתחילה קובץ PDF חדש. ה־ZIP כולל כל עמוד פעם אחת, לפי סדר המסמך.",
+  "depth": "כלול סימניות עד",
+  "level": "רמה {level}",
+  "frontMatter": "עמודי פתיחה",
+  "untitled": "עמוד {page}",
+  "noBookmarks": "אין סימניות המפנות לעמודים ב־PDF הזה. השתמשו בטווחי עמודים או הוסיפו סימניות בעורך סימניות PDF.",
+  "singleChapter": "הסימניות האלה מכסות פרק אחד. השתמשו בטווחי עמודים כדי לבחור נקודות פיצול אחרות.",
+  "createZip": "יצירת ZIP"
 }

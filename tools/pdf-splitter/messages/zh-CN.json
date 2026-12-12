@@ -31,7 +31,7 @@
   "downloadPdf": "下载 PDF",
   "downloadZip": "下载 ZIP",
   "resultReady": "已准备好下载",
-  "resultFileCount": "{count} 个文件",
+  "resultFileCount": "文件数：{count}",
   "noFileTitle": "未选择 PDF",
   "noFileDescription": "上传 PDF 以选择页面并生成拆分结果。",
   "loadingTitle": "正在读取 PDF",
@@ -54,5 +54,16 @@
   "rangeDuplicate": "范围表达式中的每一页只能出现一次。",
   "workerUnsupported": "此浏览器无法运行拆分所需的 PDF worker。",
   "splitFailed": "无法生成拆分后的 PDF 文件。",
-  "zipFailed": "PDF 文件已生成，但无法创建 ZIP 归档。"
+  "zipFailed": "PDF 文件已生成，但无法创建 ZIP 归档。",
+  "splitMethod": "拆分方式",
+  "byBookmarks": "按书签拆分",
+  "chapterTitle": "预览章节",
+  "chapterHint": "从书签所在页开始新章节。ZIP 中的文件按页码排序，每页只保留一次。",
+  "depth": "拆分到",
+  "level": "第 {level} 级",
+  "frontMatter": "卷首部分",
+  "untitled": "第 {page} 页",
+  "noBookmarks": "此 PDF 没有指向页面的书签。请使用页面范围，或在 PDF 书签编辑器中添加书签。",
+  "singleChapter": "当前只能生成一份 PDF。请改用页面范围指定拆分位置。",
+  "createZip": "创建 ZIP"
 }

@@ -1,21 +1,16 @@
-## Co robi to narzędzie
+## Podziel PDF na rozdziały lub wyodrębnij wybrane strony
 
-Narzędzie do dzielenia PDF pozwala otworzyć plik PDF w przeglądarce, wybrać strony według
-zakresu albo numeru strony i wygenerować mniejszy dokument. Możesz wyodrębnić
-wybrane strony do jednego pliku PDF, podzielić każdy wpisany zakres na osobny
-plik PDF albo podzielić każdą wybraną stronę do osobnego pliku i pobrać wyniki
-jako archiwum ZIP.
+Otwórz PDF i wybierz **Podziel według zakładek**, aby podzielić podręcznik, raport lub książkę z zakładkami na osobne pliki rozdziałów. Aby zachować tylko kilka stron, użyj opcji **Zakresy stron** lub siatki stron. Obie metody działają lokalnie w przeglądarce.
 
-## Dobre zastosowania
+## Jak podzielić PDF według zakładek
 
-- Wyciąganie kilku stron z długiej umowy, raportu, instrukcji albo skanu przed
-  udostępnieniem ich komuś innemu.
-- Rozdzielanie rozdziałów, faktur, formularzy albo sekcji załączników na
-  osobne pliki PDF.
-- Usuwanie stron, których nie potrzebujesz, przed wysłaniem dokumentu do
-  drukarni, działu pomocy albo procesu zatwierdzania.
-- Tworzenie powtarzalnych podziałów ze składnią zakresów, taką jak `1-3,5,8-10`,
-  zamiast ręcznego klikania każdej strony.
+1. Wybierz **Podziel według zakładek**. Zacznij od poziomu 1 dla głównych rozdziałów. Jeśli PDF ma zagnieżdżone zakładki, poziom 2 obejmuje zarówno rozdziały, jak i ich podrozdziały.
+2. Sprawdź nazwy plików i zakresy stron. Każdy plik kończy się tuż przed początkiem następnego rozdziału. Numery na początku nazw zachowują kolejność stron nawet przy powtarzających się tytułach.
+3. Wybierz **Utwórz ZIP**, a następnie **Pobierz ZIP**, aby zapisać osobne pliki PDF.
+
+Na przykład jeśli 20-stronicowy raport ma zakładki rozdziałów na stronach 3, 8 i 15, ZIP zawiera strony wstępne 1–2 oraz trzy rozdziały na stronach 3–7, 8–14 i 15–20. Zakładki na tej samej stronie tworzą tylko jeden podział. Zakładka w połowie strony rozpoczyna rozdział od jej początku.
+
+Bezpośrednie linki do stron poza danym plikiem wynikowym są usuwane podczas kopiowania stron. Drukowany spis treści nie musi mieć zakładek PDF. Linki zewnętrzne i zakładki bez strony docelowej są pomijane. Aby ustalić własne początki rozdziałów, dodaj zakładki w [edytorze zakładek PDF](../pdf-bookmark-editor/) lub samodzielnie wpisz zakresy.
 
 ## Jak działają zakresy stron
 

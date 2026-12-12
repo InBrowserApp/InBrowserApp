@@ -31,7 +31,7 @@
   "downloadPdf": "Pobierz PDF",
   "downloadZip": "Pobierz ZIP",
   "resultReady": "Gotowe do pobrania",
-  "resultFileCount": "{count} plik(i)",
+  "resultFileCount": "Pliki: {count}",
   "noFileTitle": "Nie wybrano pliku PDF",
   "noFileDescription": "Prześlij PDF, aby wybrać strony i wygenerować podzielony wynik.",
   "loadingTitle": "Odczytywanie PDF",
@@ -54,5 +54,16 @@
   "rangeDuplicate": "Każda strona może wystąpić tylko raz w wyrażeniu zakresu.",
   "workerUnsupported": "Ta przeglądarka nie może uruchomić workera PDF wymaganego do dzielenia.",
   "splitFailed": "Nie udało się wygenerować podzielonych plików PDF.",
-  "zipFailed": "Pliki PDF zostały wygenerowane, ale nie udało się utworzyć archiwum ZIP."
+  "zipFailed": "Pliki PDF zostały wygenerowane, ale nie udało się utworzyć archiwum ZIP.",
+  "splitMethod": "Metoda dzielenia",
+  "byBookmarks": "Podziel według zakładek",
+  "chapterTitle": "Podgląd rozdziałów",
+  "chapterHint": "Każda zakładka rozpoczyna nowy PDF. ZIP zawiera każdą stronę raz, w kolejności dokumentu.",
+  "depth": "Uwzględnij zakładki do poziomu",
+  "level": "Poziom {level}",
+  "frontMatter": "Strony wstępne",
+  "untitled": "Strona {page}",
+  "noBookmarks": "Żadne zakładki nie wskazują stron w tym PDF. Użyj zakresów stron lub dodaj zakładki w edytorze zakładek PDF.",
+  "singleChapter": "Te zakładki obejmują jeden rozdział. Użyj zakresów stron, aby wybrać inne miejsca podziału.",
+  "createZip": "Utwórz ZIP"
 }

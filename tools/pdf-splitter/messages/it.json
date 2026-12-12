@@ -31,7 +31,7 @@
   "downloadPdf": "Scarica PDF",
   "downloadZip": "Scarica ZIP",
   "resultReady": "Pronto per il download",
-  "resultFileCount": "{count} file",
+  "resultFileCount": "File: {count}",
   "noFileTitle": "Nessun PDF selezionato",
   "noFileDescription": "Carica un PDF per scegliere le pagine e generare un risultato di divisione.",
   "loadingTitle": "Lettura PDF",
@@ -54,5 +54,16 @@
   "rangeDuplicate": "Ogni pagina può comparire una sola volta nell'espressione dell'intervallo.",
   "workerUnsupported": "Questo browser non può eseguire il worker PDF richiesto per la divisione.",
   "splitFailed": "Impossibile generare i file PDF divisi.",
-  "zipFailed": "I file PDF sono stati generati, ma non è stato possibile creare l'archivio ZIP."
+  "zipFailed": "I file PDF sono stati generati, ma non è stato possibile creare l'archivio ZIP.",
+  "splitMethod": "Metodo di divisione",
+  "byBookmarks": "Dividi per segnalibri",
+  "chapterTitle": "Anteprima capitoli",
+  "chapterHint": "Ogni segnalibro avvia un nuovo PDF. Lo ZIP include ogni pagina una volta, nell’ordine del documento.",
+  "depth": "Includi segnalibri fino al",
+  "level": "Livello {level}",
+  "frontMatter": "Pagine preliminari",
+  "untitled": "Pagina {page}",
+  "noBookmarks": "Nessun segnalibro punta a pagine di questo PDF. Usa gli intervalli di pagine o aggiungi segnalibri nell’Editor di segnalibri PDF.",
+  "singleChapter": "Questi segnalibri coprono un solo capitolo. Usa gli intervalli di pagine per scegliere altri punti di divisione.",
+  "createZip": "Crea ZIP"
 }

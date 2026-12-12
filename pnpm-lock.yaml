@@ -21826,6 +21826,9 @@ importers:
 
   tools/pdf-splitter:
     dependencies:
+      '@workspace/pdf-reader':
+        specifier: workspace:*
+        version: link:../../packages/lib/pdf-reader
       '@workspace/tool-sdk':
         specifier: workspace:*
         version: link:../../packages/tool-sdk

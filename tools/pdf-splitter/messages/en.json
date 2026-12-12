@@ -31,7 +31,7 @@
   "downloadPdf": "Download PDF",
   "downloadZip": "Download ZIP",
   "resultReady": "Ready to download",
-  "resultFileCount": "{count} file(s)",
+  "resultFileCount": "Files: {count}",
   "noFileTitle": "No PDF selected",
   "noFileDescription": "Upload a PDF to choose pages and generate a split result.",
   "loadingTitle": "Reading PDF",
@@ -54,5 +54,16 @@
   "rangeDuplicate": "Each page can only appear once in the range expression.",
   "workerUnsupported": "This browser cannot run the PDF worker required for splitting.",
   "splitFailed": "Failed to generate the split PDF files.",
-  "zipFailed": "The PDF files were generated, but the ZIP archive could not be created."
+  "zipFailed": "The PDF files were generated, but the ZIP archive could not be created.",
+  "splitMethod": "Split method",
+  "byBookmarks": "Split by bookmarks",
+  "chapterTitle": "Preview chapters",
+  "chapterHint": "Each bookmark starts a new PDF. The ZIP includes every page once, in document order.",
+  "depth": "Include bookmarks through",
+  "level": "Level {level}",
+  "frontMatter": "Front matter",
+  "untitled": "Page {page}",
+  "noBookmarks": "No bookmarks point to pages in this PDF. Use page ranges or add bookmarks in the PDF Bookmark Editor.",
+  "singleChapter": "These bookmarks cover a single chapter. Use page ranges to choose other split points.",
+  "createZip": "Create ZIP"
 }

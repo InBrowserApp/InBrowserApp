@@ -1,10 +1,24 @@
-import { PDFDocument } from "pdf-lib"
+import {
+  readBookmarkTree,
+  type Bookmark,
+} from "@workspace/pdf-reader/bookmarks"
+import {
+  PDFDocument,
+  PDFObjectCopier,
+  PDFPage,
+  type PDFPageLeaf,
+  PDFArray,
+  PDFDict,
+  PDFName,
+  type PDFObject,
+} from "pdf-lib"
 
 type SplitOutputMode = "single" | "multiple"
 type SplitMultipleMode = "ranges" | "pages"
 
 type PdfInspectionResult = Readonly<{
   pageCount: number
+  bookmarks: Bookmark[]
 }>
 
 type SplitPdfInput = Readonly<{
@@ -12,6 +26,7 @@ type SplitPdfInput = Readonly<{
   outputBaseName: string
   outputMode: SplitOutputMode
   pages: readonly number[]
+  segmentNames?: readonly string[]
   segments: readonly (readonly number[])[]
   sourceBytes: ArrayBuffer | Uint8Array
 }>
@@ -112,7 +127,13 @@ async function inspectPdfFile(file: File): Promise<PdfInspectionResult> {
     const sourceBytes = await file.arrayBuffer()
     const document = await PDFDocument.load(sourceBytes)
 
-    return { pageCount: document.getPageCount() }
+    const pageCount = document.getPageCount()
+    try {
+      return { pageCount, bookmarks: readBookmarkTree(document).bookmarks }
+    } catch {
+      // A malformed outline should not block manual page selection.
+      return { pageCount, bookmarks: [] }
+    }
   } catch (error) {
     throw new Error(
       isEncryptedPdfError(error)
@@ -155,10 +176,12 @@ async function splitBySegments(
 
     outputs.push({
       bytes: await createPdfFromPages(sourceDocument, segment),
-      name: `${input.outputBaseName}-part-${String(index + 1).padStart(
-        indexWidth,
-        "0"
-      )}.pdf`,
+      name:
+        input.segmentNames?.[index] ??
+        `${input.outputBaseName}-part-${String(index + 1).padStart(
+          indexWidth,
+          "0"
+        )}.pdf`,
     })
   }
 
@@ -187,16 +210,48 @@ async function createPdfFromPages(
   pages: readonly number[]
 ) {
   const targetDocument = await PDFDocument.create()
-  const pageIndices = pages.map((page) => page - 1)
-  const copiedPages = await targetDocument.copyPages(
-    sourceDocument,
-    pageIndices
-  )
-
-  for (const page of copiedPages) {
-    targetDocument.addPage(page)
+  const selectedPages = pages.map((n) => sourceDocument.getPage(n - 1))
+  const selected = new Set<PDFObject>(selectedPages.map((page) => page.ref))
+  const key = PDFName.of
+  // Temporarily detach jumps to omitted pages. Keep the widget or annotation
+  // itself, including any visible appearance. The source may share annotations.
+  const restore: (() => void)[] = []
+  for (const { node } of selectedPages) {
+    const annotations = node.lookup(key("Annots"))
+    if (!(annotations instanceof PDFArray)) continue
+    for (const ref of annotations.asArray()) {
+      const annotation = sourceDocument.context.lookup(ref)
+      if (!(annotation instanceof PDFDict)) continue
+      const action = annotation.lookup(key("A"))
+      const goTo =
+        action instanceof PDFDict && action.lookup(key("S")) === key("GoTo")
+      const destination = goTo
+        ? action.lookup(key("D"))
+        : annotation.lookup(key("Dest"))
+      if (
+        destination instanceof PDFArray &&
+        !selected.has(destination.get(0))
+      ) {
+        const entry = key(goTo ? "A" : "Dest")
+        const saved = annotation.get(entry)!
+        annotation.delete(entry)
+        restore.push(() => annotation.set(entry, saved))
+      }
+    }
   }
 
+  // Copy page references through the same map as the links. Copying bare
+  // page dictionaries can leave internal links pointing to orphaned copies.
+  const copier = PDFObjectCopier.for(
+    sourceDocument.context,
+    targetDocument.context
+  )
+  for (const page of selectedPages) {
+    const ref = copier.copy(page.ref)
+    const node = targetDocument.context.lookup(ref) as PDFPageLeaf
+    targetDocument.addPage(PDFPage.of(node, ref, targetDocument))
+  }
+  for (const undo of restore) undo()
   return targetDocument.save()
 }
 
@@ -213,4 +268,4 @@ export {
   splitPdfDocument,
   withPdfExtension,
 }
-export type { SplitMultipleMode, SplitOutputMode }
+export type { SplitMultipleMode, SplitOutputMode, SplitPdfInput }

@@ -31,7 +31,7 @@
   "downloadPdf": "Ladda ned PDF",
   "downloadZip": "Ladda ned ZIP",
   "resultReady": "Klar att ladda ned",
-  "resultFileCount": "{count} fil(er)",
+  "resultFileCount": "Filer: {count}",
   "noFileTitle": "Ingen PDF vald",
   "noFileDescription": "Ladda upp en PDF för att välja sidor och skapa ett delat resultat.",
   "loadingTitle": "Läser PDF",
@@ -54,5 +54,16 @@
   "rangeDuplicate": "Varje sida får bara förekomma en gång i intervalluttrycket.",
   "workerUnsupported": "Den här webbläsaren kan inte köra PDF-workern som krävs för delning.",
   "splitFailed": "Det gick inte att skapa de delade PDF-filerna.",
-  "zipFailed": "PDF-filerna skapades, men ZIP-arkivet kunde inte skapas."
+  "zipFailed": "PDF-filerna skapades, men ZIP-arkivet kunde inte skapas.",
+  "splitMethod": "Delningsmetod",
+  "byBookmarks": "Dela efter bokmärken",
+  "chapterTitle": "Förhandsgranska kapitel",
+  "chapterHint": "Varje bokmärke börjar en ny PDF. ZIP-filen innehåller varje sida en gång i dokumentordning.",
+  "depth": "Inkludera bokmärken till och med",
+  "level": "Nivå {level}",
+  "frontMatter": "Inledande sidor",
+  "untitled": "Sida {page}",
+  "noBookmarks": "Inga bokmärken pekar på sidor i denna PDF. Använd sidintervall eller lägg till bokmärken i PDF-bokmärkesredigeraren.",
+  "singleChapter": "Dessa bokmärken omfattar ett enda kapitel. Använd sidintervall för att välja andra delningspunkter.",
+  "createZip": "Skapa ZIP"
 }

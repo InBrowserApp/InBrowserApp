@@ -1,21 +1,16 @@
-## Công cụ này làm gì
+## Tách PDF thành các chương hoặc trích xuất trang đã chọn
 
-Trình tách PDF cho phép bạn mở một PDF trong trình duyệt, chọn trang theo phạm
-vi hoặc theo số trang, rồi tạo một tài liệu nhỏ hơn. Bạn có thể trích xuất các
-trang đã chọn vào một PDF, tách từng phạm vi đã nhập thành một PDF riêng, hoặc
-tách từng trang đã chọn thành tệp riêng và tải kết quả xuống dưới dạng kho lưu
-trữ ZIP.
+Mở PDF và chọn **Tách theo dấu trang** để chia sổ tay, báo cáo hoặc sách có dấu trang thành các tệp chương riêng. Để chỉ giữ vài trang, hãy dùng **Phạm vi trang** hoặc lưới trang. Cả hai cách đều chạy cục bộ trong trình duyệt.
 
-## Trường hợp sử dụng phù hợp
+## Cách tách PDF theo dấu trang
 
-- Lấy một vài trang từ hợp đồng, báo cáo, sổ tay hoặc bản quét dài trước khi
-  chia sẻ với người khác.
-- Tách chương, hóa đơn, biểu mẫu hoặc các phần đính kèm thành từng tệp PDF
-  riêng.
-- Loại bỏ các trang bạn không cần trước khi gửi tài liệu đến tiệm in, bộ phận
-  hỗ trợ hoặc quy trình phê duyệt.
-- Tạo các lần tách có thể lặp lại bằng cú pháp phạm vi như `1-3,5,8-10` thay
-  vì nhấp thủ công vào từng trang.
+1. Chọn **Tách theo dấu trang**. Bắt đầu với cấp 1 cho các chương chính. Nếu PDF có dấu trang lồng nhau, chọn cấp 2 sẽ bao gồm cả chương và các mục con.
+2. Kiểm tra tên tệp và phạm vi trang. Mỗi tệp kết thúc ngay trước khi chương tiếp theo bắt đầu. Các số ở đầu tên tệp giữ thứ tự trang ngay cả khi tiêu đề trùng nhau.
+3. Chọn **Tạo ZIP**, rồi **Tải ZIP xuống** để lưu các PDF riêng.
+
+Ví dụ, nếu báo cáo 20 trang có dấu trang chương tại trang 3, 8 và 15, ZIP sẽ chứa phần mở đầu ở trang 1–2 và ba chương ở trang 3–7, 8–14 và 15–20. Các dấu trang trên cùng một trang chỉ tạo một lần tách. Dấu trang ở giữa trang sẽ bắt đầu chương từ đầu trang đó.
+
+Các liên kết trực tiếp đến trang nằm ngoài từng tệp đầu ra sẽ bị xóa khi sao chép trang. Mục lục được in có thể không có dấu trang PDF. Liên kết bên ngoài và dấu trang không có trang đích sẽ bị bỏ qua. Để tự đặt điểm bắt đầu chương, hãy thêm dấu trang trong [Trình chỉnh sửa dấu trang PDF](../pdf-bookmark-editor/) hoặc tự nhập phạm vi.
 
 ## Cách hoạt động của phạm vi trang
 

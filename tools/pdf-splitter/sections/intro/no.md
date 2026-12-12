@@ -1,20 +1,16 @@
-## Hva dette verktøyet gjør
+## Del en PDF i kapitler eller trekk ut valgte sider
 
-PDF-deleren lar deg åpne en PDF i nettleseren, velge sider etter område eller
-sidetall og generere et mindre dokument. Du kan trekke ut valgte sider til én
-PDF, dele hvert angitte område til en separat PDF, eller dele hver valgte side
-til sin egen fil og laste ned resultatene som et ZIP-arkiv.
+Åpne en PDF og velg **Del etter bokmerker** for å dele en håndbok, rapport eller bok med bokmerker i separate kapittelfiler. Bruk **Sideområder** eller siderutenettet for å beholde bare noen få sider. Begge metodene kjører lokalt i nettleseren.
 
-## Gode bruksområder
+## Del en PDF etter bokmerker
 
-- Trekke ut noen sider fra en lang kontrakt, rapport, håndbok eller skanning før
-  du deler den med noen andre.
-- Skille kapitler, fakturaer, skjemaer eller vedleggsdeler ut i individuelle
-  PDF-filer.
-- Fjerne sider du ikke trenger før du sender et dokument til et trykkeri, en
-  brukerstøtte eller en godkjenningsflyt.
-- Lage gjentakbare delinger med områdesyntaks som `1-3,5,8-10` i stedet for å
-  klikke på hver side manuelt.
+1. Velg **Del etter bokmerker**. Start med nivå 1 for hovedkapitlene. Hvis PDF-en har nestede bokmerker, inkluderer nivå 2 både kapitler og underkapitler.
+2. Kontroller filnavn og sideområder. Hver fil slutter rett før neste kapittel begynner. Tall først i filnavnene holder filene i siderekkefølge, også når titler gjentas.
+3. Velg **Opprett ZIP** og deretter **Last ned ZIP** for å lagre de separate PDF-filene.
+
+Hvis en rapport på 20 sider for eksempel har kapittelbokmerker på side 3, 8 og 15, inneholder ZIP-filen de innledende sidene 1–2 og tre kapitler på sidene 3–7, 8–14 og 15–20. Bokmerker på samme side gir bare én deling. Et bokmerke midt på en side starter kapitlet øverst på siden.
+
+Direktelenker til sider utenfor hver resultatfil fjernes når sidene kopieres. En trykt innholdsfortegnelse trenger ikke å ha PDF-bokmerker. Eksterne lenker og bokmerker uten en målside hoppes over. For å angi egne kapittelstarter kan du legge til bokmerker i [PDF-bokmerkeredigering](../pdf-bookmark-editor/) eller angi områdene selv.
 
 ## Slik fungerer sideområder
 

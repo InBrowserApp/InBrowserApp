@@ -31,7 +31,7 @@
   "downloadPdf": "تنزيل PDF",
   "downloadZip": "تنزيل ZIP",
   "resultReady": "جاهز للتنزيل",
-  "resultFileCount": "{count} ملف",
+  "resultFileCount": "الملفات: {count}",
   "noFileTitle": "لم يتم تحديد PDF",
   "noFileDescription": "ارفع ملف PDF لاختيار الصفحات وإنشاء نتيجة تقسيم.",
   "loadingTitle": "جارٍ قراءة PDF",
@@ -54,5 +54,16 @@
   "rangeDuplicate": "يمكن أن تظهر كل صفحة مرة واحدة فقط في تعبير النطاق.",
   "workerUnsupported": "لا يمكن لهذا المتصفح تشغيل عامل PDF المطلوب للتقسيم.",
   "splitFailed": "فشل إنشاء ملفات PDF المقسّمة.",
-  "zipFailed": "تم إنشاء ملفات PDF، لكن تعذر إنشاء أرشيف ZIP."
+  "zipFailed": "تم إنشاء ملفات PDF، لكن تعذر إنشاء أرشيف ZIP.",
+  "splitMethod": "طريقة التقسيم",
+  "byBookmarks": "التقسيم حسب الإشارات المرجعية",
+  "chapterTitle": "معاينة الفصول",
+  "chapterHint": "تبدأ كل إشارة مرجعية ملف PDF جديدًا. يتضمن ZIP كل صفحة مرة واحدة بترتيب المستند.",
+  "depth": "تضمين الإشارات المرجعية حتى",
+  "level": "المستوى {level}",
+  "frontMatter": "الصفحات التمهيدية",
+  "untitled": "الصفحة {page}",
+  "noBookmarks": "لا توجد إشارات مرجعية تشير إلى صفحات في ملف PDF هذا. استخدم نطاقات الصفحات أو أضف إشارات في محرر الإشارات المرجعية لملفات PDF.",
+  "singleChapter": "تغطي هذه الإشارات فصلًا واحدًا. استخدم نطاقات الصفحات لاختيار مواضع تقسيم أخرى.",
+  "createZip": "إنشاء ZIP"
 }

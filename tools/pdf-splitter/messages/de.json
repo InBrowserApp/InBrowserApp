@@ -31,7 +31,7 @@
   "downloadPdf": "PDF herunterladen",
   "downloadZip": "ZIP herunterladen",
   "resultReady": "Bereit zum Herunterladen",
-  "resultFileCount": "{count} Datei(en)",
+  "resultFileCount": "Dateien: {count}",
   "noFileTitle": "Keine PDF ausgewählt",
   "noFileDescription": "PDF hochladen, um Seiten auszuwählen und ein geteiltes Ergebnis zu erstellen.",
   "loadingTitle": "PDF wird gelesen",
@@ -54,5 +54,16 @@
   "rangeDuplicate": "Jede Seite darf im Bereichsausdruck nur einmal vorkommen.",
   "workerUnsupported": "Dieser Browser kann den zum Aufteilen erforderlichen PDF-Worker nicht ausführen.",
   "splitFailed": "Die geteilten PDF-Dateien konnten nicht erstellt werden.",
-  "zipFailed": "Die PDF-Dateien wurden erstellt, aber das ZIP-Archiv konnte nicht erstellt werden."
+  "zipFailed": "Die PDF-Dateien wurden erstellt, aber das ZIP-Archiv konnte nicht erstellt werden.",
+  "splitMethod": "Aufteilungsmethode",
+  "byBookmarks": "Nach Lesezeichen aufteilen",
+  "chapterTitle": "Kapitelvorschau",
+  "chapterHint": "Jedes Lesezeichen beginnt eine neue PDF. Das ZIP enthält jede Seite einmal in Dokumentreihenfolge.",
+  "depth": "Lesezeichen einbeziehen bis",
+  "level": "Ebene {level}",
+  "frontMatter": "Vorspann",
+  "untitled": "Seite {page}",
+  "noBookmarks": "Keine Lesezeichen verweisen auf Seiten in dieser PDF. Verwende Seitenbereiche oder füge Lesezeichen im PDF-Lesezeichen-Editor hinzu.",
+  "singleChapter": "Diese Lesezeichen umfassen nur ein Kapitel. Verwende Seitenbereiche, um andere Trennstellen zu wählen.",
+  "createZip": "ZIP erstellen"
 }

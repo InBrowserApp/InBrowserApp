@@ -33,6 +33,8 @@ function toPdfErrorMessage(error: unknown, messages: PdfSplitterMessages) {
       return messages.invalidPdf
     case WORKER_UNSUPPORTED_ERROR:
       return messages.workerUnsupported
+    case "zip-failed":
+      return messages.zipFailed
     case PDF_DOCUMENT_ERROR.SplitFailed:
       return messages.splitFailed
     default:

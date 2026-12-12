@@ -1,21 +1,16 @@
-## Perkara yang dilakukan oleh alat ini
+## Pisahkan PDF kepada bab atau ekstrak halaman terpilih
 
-Pemisah PDF membolehkan anda membuka PDF dalam pelayar anda, memilih halaman
-mengikut julat atau nombor halaman, dan menjana dokumen yang lebih kecil. Anda
-boleh mengekstrak halaman yang dipilih ke dalam satu PDF, memisahkan setiap
-julat yang ditaip ke dalam PDF berasingan, atau memisahkan setiap halaman yang
-dipilih ke dalam fail sendiri dan memuat turun hasilnya sebagai arkib ZIP.
+Buka PDF dan pilih **Pisahkan mengikut penanda buku** untuk memisahkan manual, laporan atau buku yang mempunyai penanda buku kepada fail bab berasingan. Untuk menyimpan beberapa halaman sahaja, gunakan **Julat halaman** atau grid halaman. Kedua-dua kaedah berjalan secara setempat dalam pelayar anda.
 
-## Kes penggunaan yang sesuai
+## Cara memisahkan PDF mengikut penanda buku
 
-- Mengambil beberapa halaman daripada kontrak, laporan, manual, atau imbasan
-  yang panjang sebelum berkongsi dengan orang lain.
-- Mengasingkan bab, invois, borang, atau bahagian lampiran ke dalam fail PDF
-  individu.
-- Mengalih keluar halaman yang tidak diperlukan sebelum menghantar dokumen ke
-  kedai cetak, meja sokongan, atau aliran kerja kelulusan.
-- Mencipta pecahan yang boleh diulang dengan sintaks julat seperti
-  `1-3,5,8-10` dan bukannya mengklik setiap halaman secara manual.
+1. Pilih **Pisahkan mengikut penanda buku**. Mulakan dengan aras 1 untuk bab utama. Jika PDF mempunyai penanda buku bersarang, aras 2 merangkumi bab dan subseksyennya.
+2. Semak nama fail dan julat halaman. Setiap fail berakhir sejurus sebelum bab berikutnya bermula. Nombor pada awal nama fail mengekalkan urutan halaman walaupun tajuk berulang.
+3. Pilih **Cipta ZIP**, kemudian **Muat turun ZIP** untuk menyimpan PDF berasingan.
+
+Contohnya, jika laporan 20 halaman mempunyai penanda buku bab pada halaman 3, 8 dan 15, ZIP mengandungi halaman pendahuluan 1–2 dan tiga bab pada halaman 3–7, 8–14 dan 15–20. Penanda buku pada halaman yang sama menghasilkan satu pemisahan sahaja. Penanda buku di tengah halaman memulakan bab di bahagian atas halaman itu.
+
+Pautan terus ke halaman di luar setiap fail output dibuang apabila halaman disalin. Jadual kandungan bercetak mungkin tidak mempunyai penanda buku PDF. Pautan luaran dan penanda buku tanpa destinasi halaman dilangkau. Untuk menetapkan permulaan bab sendiri, tambah penanda buku dalam [Penyunting Penanda Buku PDF](../pdf-bookmark-editor/) atau masukkan julat sendiri.
 
 ## Cara julat halaman berfungsi
 

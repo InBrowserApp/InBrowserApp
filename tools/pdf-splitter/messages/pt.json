@@ -31,7 +31,7 @@
   "downloadPdf": "Baixar PDF",
   "downloadZip": "Baixar ZIP",
   "resultReady": "Pronto para baixar",
-  "resultFileCount": "{count} arquivo(s)",
+  "resultFileCount": "Arquivos: {count}",
   "noFileTitle": "Nenhum PDF selecionado",
   "noFileDescription": "Selecione um PDF para escolher páginas e gerar um resultado dividido.",
   "loadingTitle": "Lendo PDF",
@@ -54,5 +54,16 @@
   "rangeDuplicate": "Cada página só pode aparecer uma vez na expressão de intervalo.",
   "workerUnsupported": "Este navegador não consegue executar o worker de PDF necessário para dividir o arquivo.",
   "splitFailed": "Falha ao gerar os arquivos PDF divididos.",
-  "zipFailed": "Os arquivos PDF foram gerados, mas o arquivo ZIP não pôde ser criado."
+  "zipFailed": "Os arquivos PDF foram gerados, mas o arquivo ZIP não pôde ser criado.",
+  "splitMethod": "Método de divisão",
+  "byBookmarks": "Dividir por marcadores",
+  "chapterTitle": "Prévia dos capítulos",
+  "chapterHint": "Cada marcador inicia um novo PDF. O ZIP inclui cada página uma vez, na ordem do documento.",
+  "depth": "Incluir marcadores até o",
+  "level": "Nível {level}",
+  "frontMatter": "Páginas preliminares",
+  "untitled": "Página {page}",
+  "noBookmarks": "Nenhum marcador aponta para páginas neste PDF. Use intervalos de páginas ou adicione marcadores no Editor de marcadores de PDF.",
+  "singleChapter": "Estes marcadores abrangem apenas um capítulo. Use intervalos de páginas para escolher outros pontos de divisão.",
+  "createZip": "Criar ZIP"
 }

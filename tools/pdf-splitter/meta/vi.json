@@ -1,4 +1,4 @@
 {
   "name": "Trình tách PDF",
-  "description": "Tách các trang PDF theo phạm vi, trích xuất các trang đã chọn thành một PDF, hoặc tải nhiều tệp đã tách xuống dưới dạng kho lưu trữ ZIP."
+  "description": "Tách PDF theo dấu trang, phạm vi trang hoặc từng trang. Xem trước các chương, trích xuất trang đã chọn thành một PDF hoặc tải các PDF riêng dưới dạng ZIP."
 }
