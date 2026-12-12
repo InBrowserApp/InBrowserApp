@@ -1,0 +1,4 @@
+{
+  "name": "JSON-Werte schwärzen",
+  "description": "Maskiere JSON-Werte nach Feldnamen in verschachtelten Objekten und Arrays. Prüfe das geschwärzte JSON und kopiere oder lade es lokal herunter, bevor du ein Protokoll oder eine API-Antwort teilst."
+}

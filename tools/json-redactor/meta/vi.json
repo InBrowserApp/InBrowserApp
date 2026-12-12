@@ -1,0 +1,4 @@
+{
+  "name": "Ẩn thông tin nhạy cảm trong JSON",
+  "description": "Ẩn giá trị JSON theo tên trường trong các đối tượng và mảng lồng nhau. Xem lại JSON đã ẩn rồi sao chép hoặc tải xuống trên thiết bị trước khi chia sẻ nhật ký hay phản hồi API."
+}

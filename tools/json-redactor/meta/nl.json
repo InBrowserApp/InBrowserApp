@@ -1,0 +1,4 @@
+{
+  "name": "JSON-waarden afschermen",
+  "description": "Maskeer JSON-waarden op veldnaam in geneste objecten en arrays. Controleer de afgeschermde JSON en kopieer of download deze lokaal voordat je een log of API-antwoord deelt."
+}

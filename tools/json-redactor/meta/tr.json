@@ -1,0 +1,4 @@
+{
+  "name": "JSON’daki Hassas Verileri Maskele",
+  "description": "İç içe nesnelerdeki ve dizilerdeki JSON değerlerini alan adına göre maskeleyin. Bir günlük veya API yanıtını paylaşmadan önce maskelenmiş JSON’u inceleyin ve yerel olarak kopyalayın veya indirin."
+}

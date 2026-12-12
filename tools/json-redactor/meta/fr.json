@@ -1,0 +1,4 @@
+{
+  "name": "Masquer les données sensibles dans du JSON",
+  "description": "Masquez les valeurs JSON par nom de champ dans les objets et tableaux imbriqués. Vérifiez le JSON masqué, puis copiez-le ou téléchargez-le localement avant de partager un journal ou une réponse d’API."
+}

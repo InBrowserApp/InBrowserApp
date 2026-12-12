@@ -1,0 +1,4 @@
+{
+  "name": "Penyamaran JSON",
+  "description": "Samarkan nilai JSON berdasarkan nama bidang dalam objek dan array bertingkat. Tinjau JSON yang disamarkan, lalu salin atau unduh secara lokal sebelum membagikan log atau respons API."
+}

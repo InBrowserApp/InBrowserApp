@@ -1,0 +1,4 @@
+{
+  "name": "Penyamaran JSON",
+  "description": "Samarkan nilai JSON mengikut nama medan dalam objek dan tatasusunan bersarang. Semak JSON yang disamarkan dan salin atau muat turun secara setempat sebelum berkongsi log atau respons API."
+}

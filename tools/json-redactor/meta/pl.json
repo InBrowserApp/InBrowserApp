@@ -1,0 +1,4 @@
+{
+  "name": "Ukrywanie wartości w JSON",
+  "description": "Maskuj wartości JSON według nazw pól w zagnieżdżonych obiektach i tablicach. Sprawdź wynik i skopiuj go lub pobierz lokalnie przed udostępnieniem dziennika albo odpowiedzi API."
+}
