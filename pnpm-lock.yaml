@@ -297,8 +297,8 @@ catalogs:
       specifier: 0.7.1
       version: 0.7.1
     '@loaders.gl/pointclouds':
-      specifier: 5.0.5
-      version: 5.0.5
+      specifier: 5.0.7
+      version: 5.0.7
     '@loaders.gl/tiles':
       specifier: 5.0.5
       version: 5.0.5
@@ -2150,7 +2150,7 @@ importers:
     dependencies:
       '@loaders.gl/pointclouds':
         specifier: 'catalog:'
-        version: 5.0.5(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))
+        version: 5.0.7(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))
       fflate:
         specifier: 'catalog:'
         version: 0.8.3
@@ -17659,7 +17659,7 @@ importers:
     dependencies:
       '@loaders.gl/pointclouds':
         specifier: 'catalog:'
-        version: 5.0.5(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))
+        version: 5.0.7(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))
       '@workspace/localized-number':
         specifier: workspace:*
         version: link:../../packages/lib/localized-number
@@ -31419,6 +31419,11 @@ packages:
     peerDependencies:
       '@loaders.gl/core': ~5.0.0-alpha.0
 
+  '@loaders.gl/pointclouds@5.0.7':
+    resolution: {integrity: sha512-c/AI7YKBejU3FY9M1PoeVZFv62a6I/83jt4RSC3r4TyHVkLxfN2j6gbrUguNV5Vw2+FsIOGZNKJihm52XvoFqQ==}
+    peerDependencies:
+      '@loaders.gl/core': ~5.0.0-alpha.0
+
   '@loaders.gl/scene@5.0.5':
     resolution: {integrity: sha512-56hoOZfCNmpYzP/bBuPM+xbUAsqZltwoBUH1LDD3cG7gJ3fFkJxOXb5P7iE/CtiWgcEmhgTLz6xvaZ5qIAPUfQ==}
     peerDependencies:
@@ -42176,6 +42181,12 @@ snapshots:
       - apache-arrow
 
   '@loaders.gl/pointclouds@5.0.5(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))':
+    dependencies:
+      '@loaders.gl/core': 5.0.3(sharp@0.35.5(@types/node@26.6.6))
+      '@math.gl/geospatial': 5.0.6(apache-arrow@21.2.0)
+      apache-arrow: 21.2.0
+
+  '@loaders.gl/pointclouds@5.0.7(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.6)))':
     dependencies:
       '@loaders.gl/core': 5.0.3(sharp@0.35.5(@types/node@26.6.6))
       '@math.gl/geospatial': 5.0.6(apache-arrow@21.2.0)
