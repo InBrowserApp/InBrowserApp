@@ -1,0 +1,4 @@
+{
+  "name": "Excel Çalışma Kitaplarını Karşılaştır",
+  "description": "İki Excel çalışma kitabının tüm çalışma sayfalarını karşılaştırın. Değişen formülleri ve hücre değerlerini, eklenen veya kaldırılan sayfaları bulun ve hücre adresine göre CSV raporu indirin."
+}

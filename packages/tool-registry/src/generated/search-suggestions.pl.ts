@@ -743,6 +743,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "compare-excel-csv",
   },
   {
+    category: "spreadsheet",
+    name: "Porównywanie skoroszytów Excel",
+    slug: "compare-excel-workbooks",
+  },
+  {
     category: "pdf",
     name: "Porównaj pliki PDF",
     slug: "compare-pdf",

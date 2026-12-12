@@ -155,6 +155,7 @@
     "@tool/color-picker": "workspace:*",
     "@tool/comic-image-extractor": "workspace:*",
     "@tool/compare-excel-csv": "workspace:*",
+    "@tool/compare-excel-workbooks": "workspace:*",
     "@tool/compare-pdf": "workspace:*",
     "@tool/compare-word-documents": "workspace:*",
     "@tool/compound-interest-calculator": "workspace:*",

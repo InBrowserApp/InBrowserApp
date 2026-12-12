@@ -1,0 +1,4 @@
+{
+  "name": "Excel-Arbeitsmappen vergleichen",
+  "description": "Vergleiche zwei Excel-Arbeitsmappen über alle Arbeitsblätter hinweg. Finde geänderte Formeln und Zellwerte, erkenne hinzugefügte oder entfernte Blätter und lade einen CSV-Bericht nach Zelladresse herunter."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Jämför Excel-arbetsböcker",
+  "description": "Jämför två Excel-arbetsböcker över alla kalkylblad. Hitta ändrade formler och cellvärden, se tillagda eller borttagna blad och ladda ned en CSV-rapport efter celladress."
+}

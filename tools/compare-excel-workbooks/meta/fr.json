@@ -1,0 +1,4 @@
+{
+  "name": "Comparer des classeurs Excel",
+  "description": "Comparez deux classeurs Excel sur toutes leurs feuilles. Repérez les changements de formules et de valeurs, les feuilles ajoutées ou supprimées et téléchargez un rapport CSV par adresse de cellule."
+}

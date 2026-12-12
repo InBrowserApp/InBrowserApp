@@ -13618,6 +13618,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "compare-excel-workbooks",
+    language: "ar",
+  },
+  {
+    slug: "compare-excel-workbooks",
+    language: "de",
+  },
+  {
+    slug: "compare-excel-workbooks",
+    language: "en",
+  },
+  {
+    slug: "compare-excel-workbooks",
+    language: "es",
+  },
+  {
+    slug: "compare-excel-workbooks",
+    language: "fr",
+  },
+  {
+    slug: "compare-excel-workbooks",
+    language: "he",
+  },
+  {
+    slug: "compare-excel-workbooks",
+    language: "hi",
+  },
+  {
+    slug: "compare-excel-workbooks",
+    language: "id",
+  },
+  {
+    slug: "compare-excel-workbooks",
+    language: "it",
+  },
+  {
+    slug: "compare-excel-workbooks",
+    language: "ja",
+  },
+  {
+    slug: "compare-excel-workbooks",
+    language: "ko",
+  },
+  {
+    slug: "compare-excel-workbooks",
+    language: "ms",
+  },
+  {
+    slug: "compare-excel-workbooks",
+    language: "nl",
+  },
+  {
+    slug: "compare-excel-workbooks",
+    language: "no",
+  },
+  {
+    slug: "compare-excel-workbooks",
+    language: "pl",
+  },
+  {
+    slug: "compare-excel-workbooks",
+    language: "pt",
+  },
+  {
+    slug: "compare-excel-workbooks",
+    language: "ru",
+  },
+  {
+    slug: "compare-excel-workbooks",
+    language: "sv",
+  },
+  {
+    slug: "compare-excel-workbooks",
+    language: "th",
+  },
+  {
+    slug: "compare-excel-workbooks",
+    language: "tr",
+  },
+  {
+    slug: "compare-excel-workbooks",
+    language: "vi",
+  },
+  {
+    slug: "compare-excel-workbooks",
+    language: "zh-CN",
+  },
+  {
+    slug: "compare-excel-workbooks",
+    language: "zh-TW",
+  },
+  {
     slug: "compare-pdf",
     language: "ar",
   },

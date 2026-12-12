@@ -29,8 +29,11 @@ function dataRange(sheet: WorkSheet): string {
   return range ? rangeAddress(range) : ""
 }
 
-export async function readWorkbook(source: Source): Promise<Workbook> {
-  const data = new Uint8Array(await source.file.arrayBuffer())
+export async function readWorkbookFile(
+  file: File,
+  preserveFormulaText = false
+) {
+  const data = new Uint8Array(await file.arrayBuffer())
   if (data[0] === 0xd0 && data[1] === 0xcf) throw new Error("protected")
   if (data[0] !== 0x50 || data[1] !== 0x4b) throw new Error("invalid")
   const entries = new Set<string>()
@@ -48,6 +51,7 @@ export async function readWorkbook(source: Source): Promise<Workbook> {
     cellNF: true,
     cellText: true,
     cellFormula: true,
+    xlfn: preserveFormulaText,
     cellHTML: false,
     cellStyles: false,
     sheetStubs: true,
@@ -55,6 +59,11 @@ export async function readWorkbook(source: Source): Promise<Workbook> {
     WTF: true,
   })
   if (!book.SheetNames.length) throw new Error("invalid")
+  return book
+}
+
+export async function readWorkbook(source: Source): Promise<Workbook> {
+  const book = await readWorkbookFile(source.file)
   const sheets = book.SheetNames.map((name, index) => {
     const sheet = book.Sheets[name]
     if (!sheet) throw new Error("invalid")

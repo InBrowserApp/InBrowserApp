@@ -1,0 +1,4 @@
+{
+  "name": "Confronta cartelle di lavoro Excel",
+  "description": "Confronta due cartelle di lavoro Excel su tutti i fogli. Trova modifiche a formule e valori delle celle, individua fogli aggiunti o rimossi e scarica un rapporto CSV per indirizzo di cella."
+}

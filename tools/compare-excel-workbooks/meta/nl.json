@@ -1,0 +1,4 @@
+{
+  "name": "Excel-werkmappen vergelijken",
+  "description": "Vergelijk twee Excel-werkmappen op alle werkbladen. Vind gewijzigde formules en celwaarden, zie toegevoegde of verwijderde bladen en download een CSV-rapport op celadres."
+}

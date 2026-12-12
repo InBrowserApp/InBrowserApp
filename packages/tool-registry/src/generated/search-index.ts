@@ -19186,6 +19186,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "compare-excel-workbooks",
+    category: "spreadsheet",
+    icon: "file-diff",
+    tags: [
+      "excel",
+      "compare workbooks",
+      "xlsx",
+      "xlsm",
+      "spreadsheet diff",
+      "formulas",
+      "cell changes",
+      "worksheets",
+    ],
+    locales: {
+      ar: {
+        name: "مقارنة مصنفات Excel",
+        description:
+          "قارن مصنفَي Excel عبر جميع أوراق العمل. اكتشف الصيغ وقيم الخلايا المتغيرة والأوراق المضافة أو المحذوفة، ونزّل تقرير CSV حسب عنوان الخلية.",
+      },
+      de: {
+        name: "Excel-Arbeitsmappen vergleichen",
+        description:
+          "Vergleiche zwei Excel-Arbeitsmappen über alle Arbeitsblätter hinweg. Finde geänderte Formeln und Zellwerte, erkenne hinzugefügte oder entfernte Blätter und lade einen CSV-Bericht nach Zelladresse herunter.",
+      },
+      en: {
+        name: "Compare Excel Workbooks",
+        description:
+          "Compare two Excel workbooks across all worksheets. Find changed formulas and cell values, spot added or removed sheets and download a CSV report by cell address.",
+      },
+      es: {
+        name: "Comparar libros de Excel",
+        description:
+          "Compara dos libros de Excel en todas sus hojas. Encuentra cambios en fórmulas y valores de celdas, detecta hojas añadidas o eliminadas y descarga un informe CSV por dirección de celda.",
+      },
+      fr: {
+        name: "Comparer des classeurs Excel",
+        description:
+          "Comparez deux classeurs Excel sur toutes leurs feuilles. Repérez les changements de formules et de valeurs, les feuilles ajoutées ou supprimées et téléchargez un rapport CSV par adresse de cellule.",
+      },
+      he: {
+        name: "השוואת חוברות עבודה של Excel",
+        description:
+          "השוו שתי חוברות עבודה של Excel בכל גליונות העבודה. מצאו נוסחאות וערכי תאים שהשתנו, גליונות שנוספו או הוסרו והורידו דוח CSV לפי כתובת תא.",
+      },
+      hi: {
+        name: "Excel वर्कबुक की तुलना",
+        description:
+          "दो Excel वर्कबुक की सभी वर्कशीट की तुलना करें। बदले हुए फ़ॉर्मूले और सेल मान, जोड़ी या हटाई गई शीट देखें और सेल पते के आधार पर CSV रिपोर्ट डाउनलोड करें।",
+      },
+      id: {
+        name: "Bandingkan Buku Kerja Excel",
+        description:
+          "Bandingkan dua buku kerja Excel di semua lembar kerja. Temukan perubahan rumus dan nilai sel, lembar yang ditambahkan atau dihapus, dan unduh laporan CSV berdasarkan alamat sel.",
+      },
+      it: {
+        name: "Confronta cartelle di lavoro Excel",
+        description:
+          "Confronta due cartelle di lavoro Excel su tutti i fogli. Trova modifiche a formule e valori delle celle, individua fogli aggiunti o rimossi e scarica un rapporto CSV per indirizzo di cella.",
+      },
+      ja: {
+        name: "Excelブックを比較",
+        description:
+          "2つのExcelブックの全ワークシートを比較します。数式やセルの値の変更、シートの追加・削除を確認し、セル番地ごとのCSVレポートをダウンロードできます。",
+      },
+      ko: {
+        name: "Excel 통합 문서 비교",
+        description:
+          "두 Excel 통합 문서의 모든 워크시트를 비교하세요. 수식과 셀 값의 변경, 시트 추가 및 제거를 확인하고 셀 주소별 CSV 보고서를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Bandingkan Buku Kerja Excel",
+        description:
+          "Bandingkan dua buku kerja Excel merentas semua lembaran kerja. Cari perubahan formula dan nilai sel, lembaran yang ditambah atau dibuang dan muat turun laporan CSV mengikut alamat sel.",
+      },
+      nl: {
+        name: "Excel-werkmappen vergelijken",
+        description:
+          "Vergelijk twee Excel-werkmappen op alle werkbladen. Vind gewijzigde formules en celwaarden, zie toegevoegde of verwijderde bladen en download een CSV-rapport op celadres.",
+      },
+      no: {
+        name: "Sammenlign Excel-arbeidsbøker",
+        description:
+          "Sammenlign to Excel-arbeidsbøker på tvers av alle regneark. Finn endrede formler og celleverdier, se ark som er lagt til eller fjernet, og last ned en CSV-rapport etter celleadresse.",
+      },
+      pl: {
+        name: "Porównywanie skoroszytów Excel",
+        description:
+          "Porównaj dwa skoroszyty Excel we wszystkich arkuszach. Znajdź zmienione formuły i wartości komórek, wykryj dodane lub usunięte arkusze i pobierz raport CSV według adresów komórek.",
+      },
+      pt: {
+        name: "Comparar livros do Excel",
+        description:
+          "Compare dois livros do Excel em todas as folhas. Encontre alterações em fórmulas e valores de células, identifique folhas adicionadas ou removidas e descarregue um relatório CSV por endereço de célula.",
+      },
+      ru: {
+        name: "Сравнение книг Excel",
+        description:
+          "Сравните две книги Excel по всем листам. Найдите изменённые формулы и значения ячеек, добавленные или удалённые листы и скачайте CSV-отчёт по адресам ячеек.",
+      },
+      sv: {
+        name: "Jämför Excel-arbetsböcker",
+        description:
+          "Jämför två Excel-arbetsböcker över alla kalkylblad. Hitta ändrade formler och cellvärden, se tillagda eller borttagna blad och ladda ned en CSV-rapport efter celladress.",
+      },
+      th: {
+        name: "เปรียบเทียบเวิร์กบุ๊ก Excel",
+        description:
+          "เปรียบเทียบเวิร์กชีตทั้งหมดในเวิร์กบุ๊ก Excel สองไฟล์ ค้นหาสูตรและค่าเซลล์ที่เปลี่ยน ดูชีตที่เพิ่มหรือลบ และดาวน์โหลดรายงาน CSV ตามตำแหน่งเซลล์",
+      },
+      tr: {
+        name: "Excel Çalışma Kitaplarını Karşılaştır",
+        description:
+          "İki Excel çalışma kitabının tüm çalışma sayfalarını karşılaştırın. Değişen formülleri ve hücre değerlerini, eklenen veya kaldırılan sayfaları bulun ve hücre adresine göre CSV raporu indirin.",
+      },
+      vi: {
+        name: "So sánh sổ làm việc Excel",
+        description:
+          "So sánh hai sổ làm việc Excel trên tất cả trang tính. Tìm công thức và giá trị ô thay đổi, trang tính được thêm hoặc xóa, rồi tải báo cáo CSV theo địa chỉ ô.",
+      },
+      "zh-CN": {
+        name: "对比 Excel 工作簿",
+        description:
+          "对比两个 Excel 工作簿中的所有工作表。查找公式和单元格值的变化、查看新增或删除的工作表，并下载按单元格地址列出的 CSV 报告。",
+      },
+      "zh-TW": {
+        name: "比較 Excel 活頁簿",
+        description:
+          "比較兩個 Excel 活頁簿中的所有工作表，找出公式與儲存格值的變更、查看新增或移除的工作表，並下載依儲存格位址列出的 CSV 報表。",
+      },
+    },
+  },
+  {
     slug: "compare-pdf",
     category: "pdf",
     icon: "file-diff",
