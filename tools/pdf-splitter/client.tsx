@@ -27,7 +27,9 @@ const ACCEPTED_PDF_TYPES = "application/pdf,.pdf"
 function PdfSplitterClient({ messages }: PdfSplitterClientProps) {
   const inputRef = useRef<HTMLInputElement | null>(null)
   const { actions, state } = usePdfSplitter(messages)
-  const resultUrl = useObjectUrl(state.result?.blob ?? null)
+  const resultUrl = useObjectUrl(
+    state.chapters ? null : (state.result?.blob ?? null)
+  )
   const hasLoadedPdf = Boolean(state.selectedFile && state.pageCount)
 
   function openFilePicker() {
@@ -94,8 +96,7 @@ function PdfSplitterClient({ messages }: PdfSplitterClientProps) {
                   <ChapterCard
                     messages={messages}
                     chapters={state.chapters}
-                    filename={state.result?.filename}
-                    resultUrl={resultUrl}
+                    result={state.result}
                     levels={state.levels}
                     level={state.level!}
                     onLevel={actions.changeLevel}

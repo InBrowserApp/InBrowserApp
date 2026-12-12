@@ -10,8 +10,10 @@ import {
   ToggleGroup,
   ToggleGroupItem,
 } from "@workspace/ui/components/ui/toggle-group"
-import { Bookmark, Download, FileText, Scissors } from "@workspace/ui/icons"
+import { Bookmark, FileText, Scissors } from "@workspace/ui/icons"
 import type { PdfSplitterMessages } from "../client/types"
+import { DocumentDownload } from "@workspace/ui/components/tool/document-download"
+import type { SplitResult } from "./results-card"
 import type { Chapter } from "../core/chapters"
 import { formatTemplate } from "./page-grid"
 
@@ -54,8 +56,7 @@ export function SplitMethod({
 export function ChapterCard({
   messages: m,
   chapters,
-  filename,
-  resultUrl,
+  result,
   levels,
   level,
   onLevel,
@@ -64,8 +65,7 @@ export function ChapterCard({
 }: {
   messages: PdfSplitterMessages
   chapters: Chapter[]
-  filename?: string
-  resultUrl: string | null
+  result: SplitResult | null
   levels: number[]
   level: number
   onLevel: (value: number) => void
@@ -126,16 +126,15 @@ export function ChapterCard({
               ))}
             </ol>
           </div>
-          {filename && resultUrl ? (
-            <Button
-              asChild
-              className="h-auto min-h-11 whitespace-normal sm:min-h-9"
-            >
-              <a href={resultUrl} download={filename}>
-                <Download aria-hidden="true" />
-                {m.downloadZip}
-              </a>
-            </Button>
+          {result ? (
+            <div className="grid [&_a]:h-auto [&_a]:min-h-11 [&_a]:whitespace-normal sm:[&_a]:min-h-9">
+              <DocumentDownload
+                file={result.blob}
+                filename={result.filename}
+                label={m.downloadZip}
+                focusOnReady
+              />
+            </div>
           ) : chapters.length > 1 ? (
             <Button
               onClick={onGenerate}

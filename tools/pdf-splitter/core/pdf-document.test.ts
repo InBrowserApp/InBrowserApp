@@ -1,4 +1,4 @@
-import { PDFDocument, PDFDict, PDFName, PDFString } from "pdf-lib"
+import { PDFArray, PDFDocument, PDFDict, PDFName, PDFString } from "pdf-lib"
 import * as outline from "@workspace/pdf-reader/bookmarks"
 import { describe, expect, test, vi } from "vitest"
 
@@ -204,7 +204,12 @@ test("inspects distinct legacy names and string destinations and exports chapter
     name("Annots"),
     context.obj([
       { Subtype: "Link", Dest: dest(3) },
-      { Subtype: "Link", A: { S: "GoTo", D: dest(4) } },
+      {
+        Subtype: "Widget",
+        FT: "Btn",
+        Rect: [10, 10, 80, 60],
+        A: { S: "GoTo", D: dest(4) },
+      },
       {
         Subtype: "Link",
         A: { S: "URI", URI: PDFString.of("https://example.com") },
@@ -236,7 +241,14 @@ test("inspects distinct legacy names and string destinations and exports chapter
     "second.pdf",
   ])
   const intro = await PDFDocument.load(outputs[0]!.bytes)
-  expect(intro.getPage(0).node.Annots()!.size()).toBe(3)
+  const annotations = intro.getPage(0).node.Annots()!
+  expect(annotations.size()).toBe(5)
+  expect(annotations.lookup(0, PDFDict).has(name("Dest"))).toBe(false)
+  const button = annotations.lookup(1, PDFDict)
+  expect(button.get(name("Subtype"))).toBe(name("Widget"))
+  expect(button.has(name("A"))).toBe(false)
+  expect(button.has(name("Rect"))).toBe(true)
+  expect(annotations.lookup(2, PDFDict).has(name("A"))).toBe(true)
   expect(
     intro.context
       .enumerateIndirectObjects()
@@ -246,5 +258,22 @@ test("inspects distinct legacy names and string destinations and exports chapter
       )
   ).toHaveLength(1)
   const chapter = await PDFDocument.load(outputs[1]!.bytes)
-  expect(chapter.getPage(0).node.Annots()!.size()).toBe(1)
+  const link = chapter.getPage(0).node.Annots()!.lookup(0, PDFDict)
+  expect(link.lookup(name("Dest"), PDFArray).get(0)).toBe(
+    chapter.getPage(1).ref
+  )
+})
+
+test("ignores malformed annotation dictionaries during extraction", async () => {
+  const doc = await PDFDocument.load(await createPdf(2))
+  doc.getPage(0).node.set(PDFName.of("Annots"), doc.context.obj({}))
+  const [result] = await splitPdfDocument({
+    sourceBytes: await doc.save(),
+    multipleMode: "ranges",
+    outputMode: "single",
+    outputBaseName: "guide",
+    pages: [2, 1],
+    segments: [[2, 1]],
+  })
+  expect(await readPageCount(result!.bytes)).toBe(2)
 })

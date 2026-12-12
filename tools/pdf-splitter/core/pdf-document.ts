@@ -4,6 +4,9 @@ import {
 } from "@workspace/pdf-reader/bookmarks"
 import {
   PDFDocument,
+  PDFObjectCopier,
+  PDFPage,
+  type PDFPageLeaf,
   PDFArray,
   PDFDict,
   PDFName,
@@ -207,41 +210,48 @@ async function createPdfFromPages(
   pages: readonly number[]
 ) {
   const targetDocument = await PDFDocument.create()
-  const pageIndices = pages.map((page) => page - 1)
-  // pdf-lib recursively copies link targets, which can embed another
-  // chapter's pages in a file even though they are not in its page tree.
-  const selected = new Set<PDFObject>(
-    pageIndices.map((i) => sourceDocument.getPage(i).ref)
-  )
+  const selectedPages = pages.map((n) => sourceDocument.getPage(n - 1))
+  const selected = new Set<PDFObject>(selectedPages.map((page) => page.ref))
   const key = PDFName.of
-  for (const index of pageIndices) {
-    const page = sourceDocument.getPage(index).node
-    const annotations = page.Annots()
-    if (!annotations) continue
-    const kept = annotations.asArray().filter((ref) => {
+  // Temporarily detach jumps to omitted pages. Keep the widget or annotation
+  // itself, including any visible appearance. The source may share annotations.
+  const restore: (() => void)[] = []
+  for (const { node } of selectedPages) {
+    const annotations = node.lookup(key("Annots"))
+    if (!(annotations instanceof PDFArray)) continue
+    for (const ref of annotations.asArray()) {
       const annotation = sourceDocument.context.lookup(ref)
-      if (!(annotation instanceof PDFDict)) return true
+      if (!(annotation instanceof PDFDict)) continue
       const action = annotation.lookup(key("A"))
-      const destination =
+      const goTo =
         action instanceof PDFDict && action.lookup(key("S")) === key("GoTo")
-          ? action.lookup(key("D"))
-          : annotation.lookup(key("Dest"))
-      return (
-        !(destination instanceof PDFArray) || selected.has(destination.get(0))
-      )
-    })
-    if (kept.length !== annotations.size())
-      page.set(key("Annots"), sourceDocument.context.obj(kept))
+      const destination = goTo
+        ? action.lookup(key("D"))
+        : annotation.lookup(key("Dest"))
+      if (
+        destination instanceof PDFArray &&
+        !selected.has(destination.get(0))
+      ) {
+        const entry = key(goTo ? "A" : "Dest")
+        const saved = annotation.get(entry)!
+        annotation.delete(entry)
+        restore.push(() => annotation.set(entry, saved))
+      }
+    }
   }
-  const copiedPages = await targetDocument.copyPages(
-    sourceDocument,
-    pageIndices
+
+  // Copy page references through the same map as the links. Copying bare
+  // page dictionaries can leave internal links pointing to orphaned copies.
+  const copier = PDFObjectCopier.for(
+    sourceDocument.context,
+    targetDocument.context
   )
-
-  for (const page of copiedPages) {
-    targetDocument.addPage(page)
+  for (const page of selectedPages) {
+    const ref = copier.copy(page.ref)
+    const node = targetDocument.context.lookup(ref) as PDFPageLeaf
+    targetDocument.addPage(PDFPage.of(node, ref, targetDocument))
   }
-
+  for (const undo of restore) undo()
   return targetDocument.save()
 }
 
