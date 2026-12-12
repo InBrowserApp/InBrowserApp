@@ -37078,6 +37078,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "json-repair",
+    language: "ar",
+  },
+  {
+    slug: "json-repair",
+    language: "de",
+  },
+  {
+    slug: "json-repair",
+    language: "en",
+  },
+  {
+    slug: "json-repair",
+    language: "es",
+  },
+  {
+    slug: "json-repair",
+    language: "fr",
+  },
+  {
+    slug: "json-repair",
+    language: "he",
+  },
+  {
+    slug: "json-repair",
+    language: "hi",
+  },
+  {
+    slug: "json-repair",
+    language: "id",
+  },
+  {
+    slug: "json-repair",
+    language: "it",
+  },
+  {
+    slug: "json-repair",
+    language: "ja",
+  },
+  {
+    slug: "json-repair",
+    language: "ko",
+  },
+  {
+    slug: "json-repair",
+    language: "ms",
+  },
+  {
+    slug: "json-repair",
+    language: "nl",
+  },
+  {
+    slug: "json-repair",
+    language: "no",
+  },
+  {
+    slug: "json-repair",
+    language: "pl",
+  },
+  {
+    slug: "json-repair",
+    language: "pt",
+  },
+  {
+    slug: "json-repair",
+    language: "ru",
+  },
+  {
+    slug: "json-repair",
+    language: "sv",
+  },
+  {
+    slug: "json-repair",
+    language: "th",
+  },
+  {
+    slug: "json-repair",
+    language: "tr",
+  },
+  {
+    slug: "json-repair",
+    language: "vi",
+  },
+  {
+    slug: "json-repair",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-repair",
+    language: "zh-TW",
+  },
+  {
     slug: "json-schema-diff",
     language: "ar",
   },

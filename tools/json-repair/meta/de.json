@@ -1,0 +1,4 @@
+{
+  "name": "JSON reparieren",
+  "description": "Repariere ungültiges JSON mit fehlenden Anführungszeichen, abschließenden Kommas, Kommentaren oder nicht geschlossenen Klammern. Prüfe die Änderungen und kopiere oder lade gültiges JSON im Browser herunter."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "JSON Repair",
+  "description": "Fix invalid JSON with missing quotes, trailing commas, comments or unclosed brackets. Review the changes and copy or download valid JSON in your browser."
+}

@@ -52778,7 +52778,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["json-inspection", "code-formatting"],
-    relatedTools: ["json-schema-validator", "jsonpath-tester"],
+    relatedTools: ["json-repair", "json-schema-validator", "jsonpath-tester"],
   },
   {
     slug: "json-ld-generator",
@@ -53036,6 +53036,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["json-inspection"],
     relatedTools: ["json-diff-path", "json-formatter"],
+  },
+  {
+    slug: "json-repair",
+    category: "json",
+    icon: "braces",
+    tags: [
+      "json",
+      "repair",
+      "fix invalid json",
+      "trailing comma",
+      "missing quotes",
+      "json syntax",
+      "jsonrepair",
+    ],
+    locales: {
+      ar: {
+        name: "إصلاح JSON",
+        description:
+          "أصلح JSON غير الصالح بسبب علامات اقتباس مفقودة أو فواصل زائدة أو تعليقات أو أقواس غير مغلقة. راجع التغييرات وانسخ JSON صالحًا أو نزّله في متصفحك.",
+      },
+      de: {
+        name: "JSON reparieren",
+        description:
+          "Repariere ungültiges JSON mit fehlenden Anführungszeichen, abschließenden Kommas, Kommentaren oder nicht geschlossenen Klammern. Prüfe die Änderungen und kopiere oder lade gültiges JSON im Browser herunter.",
+      },
+      en: {
+        name: "JSON Repair",
+        description:
+          "Fix invalid JSON with missing quotes, trailing commas, comments or unclosed brackets. Review the changes and copy or download valid JSON in your browser.",
+      },
+      es: {
+        name: "Reparar JSON",
+        description:
+          "Corrige JSON no válido con comillas ausentes, comas finales, comentarios o corchetes sin cerrar. Revisa los cambios y copia o descarga JSON válido en tu navegador.",
+      },
+      fr: {
+        name: "Réparer du JSON",
+        description:
+          "Corrigez du JSON invalide contenant des guillemets manquants, des virgules finales, des commentaires ou des crochets non fermés. Vérifiez les changements et copiez ou téléchargez le JSON valide dans votre navigateur.",
+      },
+      he: {
+        name: "תיקון JSON",
+        description:
+          "תקנו JSON לא תקין עם מירכאות חסרות, פסיקים מיותרים בסוף, הערות או סוגריים שלא נסגרו. בדקו את השינויים והעתיקו או הורידו JSON תקין בדפדפן.",
+      },
+      hi: {
+        name: "JSON सुधारें",
+        description:
+          "गुम उद्धरण चिह्न, अंतिम अतिरिक्त कॉमा, टिप्पणियों या खुले ब्रैकेट वाले अमान्य JSON को ठीक करें। बदलाव जाँचें और ब्राउज़र में मान्य JSON कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Perbaiki JSON",
+        description:
+          "Perbaiki JSON tidak valid dengan tanda kutip yang hilang, koma di akhir, komentar, atau kurung yang belum ditutup. Tinjau perubahan lalu salin atau unduh JSON valid di peramban.",
+      },
+      it: {
+        name: "Ripara JSON",
+        description:
+          "Correggi JSON non valido con virgolette mancanti, virgole finali, commenti o parentesi non chiuse. Controlla le modifiche e copia o scarica JSON valido nel browser.",
+      },
+      ja: {
+        name: "JSON修復ツール",
+        description:
+          "引用符の不足、末尾のカンマ、コメント、閉じられていない括弧を含む無効なJSONを修復します。変更を確認し、ブラウザーで有効なJSONをコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "JSON 복구",
+        description:
+          "따옴표 누락, 끝 쉼표, 주석 또는 닫히지 않은 괄호가 있는 잘못된 JSON을 복구하세요. 변경 사항을 확인하고 브라우저에서 유효한 JSON을 복사하거나 다운로드합니다.",
+      },
+      ms: {
+        name: "Baiki JSON",
+        description:
+          "Baiki JSON tidak sah yang mempunyai tanda petikan hilang, koma di hujung, komen atau kurungan tidak ditutup. Semak perubahan dan salin atau muat turun JSON sah dalam pelayar.",
+      },
+      nl: {
+        name: "JSON herstellen",
+        description:
+          "Herstel ongeldige JSON met ontbrekende aanhalingstekens, afsluitende komma’s, opmerkingen of niet-gesloten haakjes. Bekijk de wijzigingen en kopieer of download geldige JSON in je browser.",
+      },
+      no: {
+        name: "Reparer JSON",
+        description:
+          "Rett ugyldig JSON med manglende anførselstegn, etterfølgende kommaer, kommentarer eller uavsluttede parenteser. Se gjennom endringene og kopier eller last ned gyldig JSON i nettleseren.",
+      },
+      pl: {
+        name: "Naprawa JSON",
+        description:
+          "Napraw nieprawidłowy JSON z brakującymi cudzysłowami, końcowymi przecinkami, komentarzami lub niedomkniętymi nawiasami. Sprawdź zmiany i skopiuj lub pobierz poprawny JSON w przeglądarce.",
+      },
+      pt: {
+        name: "Reparar JSON",
+        description:
+          "Corrija JSON inválido com aspas em falta, vírgulas finais, comentários ou parênteses não fechados. Reveja as alterações e copie ou descarregue JSON válido no navegador.",
+      },
+      ru: {
+        name: "Исправление JSON",
+        description:
+          "Исправьте некорректный JSON с пропущенными кавычками, завершающими запятыми, комментариями или незакрытыми скобками. Проверьте изменения и скопируйте или скачайте корректный JSON в браузере.",
+      },
+      sv: {
+        name: "Reparera JSON",
+        description:
+          "Rätta ogiltig JSON med saknade citattecken, avslutande kommatecken, kommentarer eller oavslutade parenteser. Granska ändringarna och kopiera eller ladda ned giltig JSON i webbläsaren.",
+      },
+      th: {
+        name: "ซ่อมแซม JSON",
+        description:
+          "แก้ JSON ที่ไม่ถูกต้องจากเครื่องหมายอัญประกาศที่ขาด จุลภาคท้ายรายการ ความคิดเห็น หรือวงเล็บที่ไม่ปิด ตรวจสอบการเปลี่ยนแปลง แล้วคัดลอกหรือดาวน์โหลด JSON ที่ถูกต้องในเบราว์เซอร์",
+      },
+      tr: {
+        name: "JSON Onar",
+        description:
+          "Eksik tırnak işaretleri, sondaki virgüller, yorumlar veya kapatılmamış parantezler içeren geçersiz JSON’u düzeltin. Değişiklikleri inceleyin ve geçerli JSON’u tarayıcınızda kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Sửa JSON",
+        description:
+          "Sửa JSON không hợp lệ do thiếu dấu ngoặc kép, thừa dấu phẩy cuối, có chú thích hoặc ngoặc chưa đóng. Xem lại thay đổi rồi sao chép hoặc tải JSON hợp lệ trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "JSON 修复工具",
+        description:
+          "修复缺少引号、有尾随逗号、注释或未闭合括号的无效 JSON。检查更改后，在浏览器中复制或下载有效的 JSON。",
+      },
+      "zh-TW": {
+        name: "JSON 修復工具",
+        description:
+          "修復缺少引號、尾隨逗號、註解或括號未閉合的無效 JSON。檢查變更後，在瀏覽器中複製或下載有效的 JSON。",
+      },
+    },
+    relatedGroups: ["json-inspection"],
+    relatedTools: ["json-formatter", "json-schema-validator", "json-diff-path"],
   },
   {
     slug: "json-schema-diff",
@@ -165446,7 +165579,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["json-inspection", "code-formatting"],
-    relatedTools: ["json-schema-validator", "jsonpath-tester"],
+    relatedTools: ["json-repair", "json-schema-validator", "jsonpath-tester"],
   },
   "json-ld-generator": {
     slug: "json-ld-generator",
@@ -165704,6 +165837,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["json-inspection"],
     relatedTools: ["json-diff-path", "json-formatter"],
+  },
+  "json-repair": {
+    slug: "json-repair",
+    category: "json",
+    icon: "braces",
+    tags: [
+      "json",
+      "repair",
+      "fix invalid json",
+      "trailing comma",
+      "missing quotes",
+      "json syntax",
+      "jsonrepair",
+    ],
+    locales: {
+      ar: {
+        name: "إصلاح JSON",
+        description:
+          "أصلح JSON غير الصالح بسبب علامات اقتباس مفقودة أو فواصل زائدة أو تعليقات أو أقواس غير مغلقة. راجع التغييرات وانسخ JSON صالحًا أو نزّله في متصفحك.",
+      },
+      de: {
+        name: "JSON reparieren",
+        description:
+          "Repariere ungültiges JSON mit fehlenden Anführungszeichen, abschließenden Kommas, Kommentaren oder nicht geschlossenen Klammern. Prüfe die Änderungen und kopiere oder lade gültiges JSON im Browser herunter.",
+      },
+      en: {
+        name: "JSON Repair",
+        description:
+          "Fix invalid JSON with missing quotes, trailing commas, comments or unclosed brackets. Review the changes and copy or download valid JSON in your browser.",
+      },
+      es: {
+        name: "Reparar JSON",
+        description:
+          "Corrige JSON no válido con comillas ausentes, comas finales, comentarios o corchetes sin cerrar. Revisa los cambios y copia o descarga JSON válido en tu navegador.",
+      },
+      fr: {
+        name: "Réparer du JSON",
+        description:
+          "Corrigez du JSON invalide contenant des guillemets manquants, des virgules finales, des commentaires ou des crochets non fermés. Vérifiez les changements et copiez ou téléchargez le JSON valide dans votre navigateur.",
+      },
+      he: {
+        name: "תיקון JSON",
+        description:
+          "תקנו JSON לא תקין עם מירכאות חסרות, פסיקים מיותרים בסוף, הערות או סוגריים שלא נסגרו. בדקו את השינויים והעתיקו או הורידו JSON תקין בדפדפן.",
+      },
+      hi: {
+        name: "JSON सुधारें",
+        description:
+          "गुम उद्धरण चिह्न, अंतिम अतिरिक्त कॉमा, टिप्पणियों या खुले ब्रैकेट वाले अमान्य JSON को ठीक करें। बदलाव जाँचें और ब्राउज़र में मान्य JSON कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Perbaiki JSON",
+        description:
+          "Perbaiki JSON tidak valid dengan tanda kutip yang hilang, koma di akhir, komentar, atau kurung yang belum ditutup. Tinjau perubahan lalu salin atau unduh JSON valid di peramban.",
+      },
+      it: {
+        name: "Ripara JSON",
+        description:
+          "Correggi JSON non valido con virgolette mancanti, virgole finali, commenti o parentesi non chiuse. Controlla le modifiche e copia o scarica JSON valido nel browser.",
+      },
+      ja: {
+        name: "JSON修復ツール",
+        description:
+          "引用符の不足、末尾のカンマ、コメント、閉じられていない括弧を含む無効なJSONを修復します。変更を確認し、ブラウザーで有効なJSONをコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "JSON 복구",
+        description:
+          "따옴표 누락, 끝 쉼표, 주석 또는 닫히지 않은 괄호가 있는 잘못된 JSON을 복구하세요. 변경 사항을 확인하고 브라우저에서 유효한 JSON을 복사하거나 다운로드합니다.",
+      },
+      ms: {
+        name: "Baiki JSON",
+        description:
+          "Baiki JSON tidak sah yang mempunyai tanda petikan hilang, koma di hujung, komen atau kurungan tidak ditutup. Semak perubahan dan salin atau muat turun JSON sah dalam pelayar.",
+      },
+      nl: {
+        name: "JSON herstellen",
+        description:
+          "Herstel ongeldige JSON met ontbrekende aanhalingstekens, afsluitende komma’s, opmerkingen of niet-gesloten haakjes. Bekijk de wijzigingen en kopieer of download geldige JSON in je browser.",
+      },
+      no: {
+        name: "Reparer JSON",
+        description:
+          "Rett ugyldig JSON med manglende anførselstegn, etterfølgende kommaer, kommentarer eller uavsluttede parenteser. Se gjennom endringene og kopier eller last ned gyldig JSON i nettleseren.",
+      },
+      pl: {
+        name: "Naprawa JSON",
+        description:
+          "Napraw nieprawidłowy JSON z brakującymi cudzysłowami, końcowymi przecinkami, komentarzami lub niedomkniętymi nawiasami. Sprawdź zmiany i skopiuj lub pobierz poprawny JSON w przeglądarce.",
+      },
+      pt: {
+        name: "Reparar JSON",
+        description:
+          "Corrija JSON inválido com aspas em falta, vírgulas finais, comentários ou parênteses não fechados. Reveja as alterações e copie ou descarregue JSON válido no navegador.",
+      },
+      ru: {
+        name: "Исправление JSON",
+        description:
+          "Исправьте некорректный JSON с пропущенными кавычками, завершающими запятыми, комментариями или незакрытыми скобками. Проверьте изменения и скопируйте или скачайте корректный JSON в браузере.",
+      },
+      sv: {
+        name: "Reparera JSON",
+        description:
+          "Rätta ogiltig JSON med saknade citattecken, avslutande kommatecken, kommentarer eller oavslutade parenteser. Granska ändringarna och kopiera eller ladda ned giltig JSON i webbläsaren.",
+      },
+      th: {
+        name: "ซ่อมแซม JSON",
+        description:
+          "แก้ JSON ที่ไม่ถูกต้องจากเครื่องหมายอัญประกาศที่ขาด จุลภาคท้ายรายการ ความคิดเห็น หรือวงเล็บที่ไม่ปิด ตรวจสอบการเปลี่ยนแปลง แล้วคัดลอกหรือดาวน์โหลด JSON ที่ถูกต้องในเบราว์เซอร์",
+      },
+      tr: {
+        name: "JSON Onar",
+        description:
+          "Eksik tırnak işaretleri, sondaki virgüller, yorumlar veya kapatılmamış parantezler içeren geçersiz JSON’u düzeltin. Değişiklikleri inceleyin ve geçerli JSON’u tarayıcınızda kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Sửa JSON",
+        description:
+          "Sửa JSON không hợp lệ do thiếu dấu ngoặc kép, thừa dấu phẩy cuối, có chú thích hoặc ngoặc chưa đóng. Xem lại thay đổi rồi sao chép hoặc tải JSON hợp lệ trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "JSON 修复工具",
+        description:
+          "修复缺少引号、有尾随逗号、注释或未闭合括号的无效 JSON。检查更改后，在浏览器中复制或下载有效的 JSON。",
+      },
+      "zh-TW": {
+        name: "JSON 修復工具",
+        description:
+          "修復缺少引號、尾隨逗號、註解或括號未閉合的無效 JSON。檢查變更後，在瀏覽器中複製或下載有效的 JSON。",
+      },
+    },
+    relatedGroups: ["json-inspection"],
+    relatedTools: ["json-formatter", "json-schema-validator", "json-diff-path"],
   },
   "json-schema-diff": {
     slug: "json-schema-diff",

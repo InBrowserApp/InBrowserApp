@@ -1,0 +1,4 @@
+{
+  "name": "Réparer du JSON",
+  "description": "Corrigez du JSON invalide contenant des guillemets manquants, des virgules finales, des commentaires ou des crochets non fermés. Vérifiez les changements et copiez ou téléchargez le JSON valide dans votre navigateur."
+}

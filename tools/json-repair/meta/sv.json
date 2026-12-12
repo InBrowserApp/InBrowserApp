@@ -1,0 +1,4 @@
+{
+  "name": "Reparera JSON",
+  "description": "Rätta ogiltig JSON med saknade citattecken, avslutande kommatecken, kommentarer eller oavslutade parenteser. Granska ändringarna och kopiera eller ladda ned giltig JSON i webbläsaren."
+}

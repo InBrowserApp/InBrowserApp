@@ -1,0 +1,4 @@
+{
+  "name": "Ripara JSON",
+  "description": "Correggi JSON non valido con virgolette mancanti, virgole finali, commenti o parentesi non chiuse. Controlla le modifiche e copia o scarica JSON valido nel browser."
+}
