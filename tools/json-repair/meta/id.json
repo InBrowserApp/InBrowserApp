@@ -1,0 +1,4 @@
+{
+  "name": "Perbaiki JSON",
+  "description": "Perbaiki JSON tidak valid dengan tanda kutip yang hilang, koma di akhir, komentar, atau kurung yang belum ditutup. Tinjau perubahan lalu salin atau unduh JSON valid di peramban."
+}

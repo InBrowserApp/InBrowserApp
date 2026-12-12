@@ -5,5 +5,5 @@ export const tool = defineTool({
   icon: "file-json-2",
   tags: ["code", "json", "formatter", "prettifier"],
   relatedGroups: ["json-inspection", "code-formatting"],
-  relatedTools: ["json-schema-validator", "jsonpath-tester"],
+  relatedTools: ["json-repair", "json-schema-validator", "jsonpath-tester"],
 })

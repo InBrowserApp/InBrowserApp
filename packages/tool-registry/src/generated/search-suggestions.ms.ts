@@ -2019,6 +2019,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Baiki JSON",
+    slug: "json-repair",
+  },
+  {
+    category: "json",
     name: "Bandingkan JSON Schema",
     slug: "json-schema-diff",
   },

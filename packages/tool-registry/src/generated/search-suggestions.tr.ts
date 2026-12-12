@@ -2019,6 +2019,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON Onar",
+    slug: "json-repair",
+  },
+  {
+    category: "json",
     name: "JSON Schema Sürümlerini Karşılaştır",
     slug: "json-schema-diff",
   },

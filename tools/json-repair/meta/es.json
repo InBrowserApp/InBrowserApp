@@ -1,0 +1,4 @@
+{
+  "name": "Reparar JSON",
+  "description": "Corrige JSON no válido con comillas ausentes, comas finales, comentarios o corchetes sin cerrar. Revisa los cambios y copia o descarga JSON válido en tu navegador."
+}

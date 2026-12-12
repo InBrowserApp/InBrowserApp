@@ -410,6 +410,7 @@
     "@tool/json-formatter": "workspace:*",
     "@tool/json-ld-generator": "workspace:*",
     "@tool/json-patch-applier": "workspace:*",
+    "@tool/json-repair": "workspace:*",
     "@tool/json-schema-diff": "workspace:*",
     "@tool/json-schema-example-generator": "workspace:*",
     "@tool/json-schema-generator": "workspace:*",

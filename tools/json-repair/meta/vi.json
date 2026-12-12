@@ -1,0 +1,4 @@
+{
+  "name": "Sửa JSON",
+  "description": "Sửa JSON không hợp lệ do thiếu dấu ngoặc kép, thừa dấu phẩy cuối, có chú thích hoặc ngoặc chưa đóng. Xem lại thay đổi rồi sao chép hoặc tải JSON hợp lệ trong trình duyệt."
+}
