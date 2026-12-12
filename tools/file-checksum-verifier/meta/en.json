@@ -1,4 +1,4 @@
 {
   "name": "File Checksum Verifier",
-  "description": "Verify a downloaded file against its published MD5, SHA-1, SHA-256, SHA-384, or SHA-512 checksum. Compare the hashes locally in your browser."
+  "description": "Verify a file, multiple downloads or a folder against a checksum list such as SHA256SUMS. Find missing files and mismatches locally and export a CSV report."
 }

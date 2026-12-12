@@ -11,7 +11,7 @@ export type Checksum = Readonly<{ algorithm: Algorithm; hex: string }>
 type Entry = Checksum & { filename?: string }
 export type ParseError = "invalidChecksum" | "missingEntry" | "ambiguousEntry"
 
-function parseLine(line: string): Entry | undefined {
+export function parseLine(line: string): Entry | undefined {
   const escaped = line.startsWith("\\")
   const text = escaped ? line.slice(1) : line
   const tagged =

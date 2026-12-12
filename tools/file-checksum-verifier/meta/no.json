@@ -1,4 +1,4 @@
 {
   "name": "Kontroller filens kontrollsum",
-  "description": "Kontroller en nedlastet fil mot den publiserte MD5-, SHA-1-, SHA-256-, SHA-384- eller SHA-512-kontrollsummen. Sammenlign hashverdier lokalt i nettleseren."
+  "description": "Kontroller en fil, flere nedlastinger eller en mappe mot en kontrollsumliste som SHA256SUMS. Finn manglende filer og avvik lokalt og eksporter en CSV-rapport."
 }

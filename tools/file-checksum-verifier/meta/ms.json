@@ -1,4 +1,4 @@
 {
   "name": "Pengesah Checksum Fail",
-  "description": "Sahkan fail yang dimuat turun dengan checksum MD5, SHA-1, SHA-256, SHA-384 atau SHA-512 yang diterbitkan. Bandingkan hash secara setempat dalam pelayar anda."
+  "description": "Sahkan satu fail, beberapa muat turun atau folder dengan senarai checksum seperti SHA256SUMS. Cari fail yang tiada dan ketidakpadanan secara setempat serta eksport laporan CSV."
 }

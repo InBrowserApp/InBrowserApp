@@ -1,4 +1,4 @@
 {
   "name": "Dosya Sağlama Toplamı Doğrulayıcı",
-  "description": "İndirilen bir dosyayı yayımlanmış MD5, SHA-1, SHA-256, SHA-384 veya SHA-512 sağlama toplamıyla doğrulayın. Karma değerleri tarayıcınızda yerel olarak karşılaştırın."
+  "description": "Bir dosyayı, birden fazla indirmeyi veya klasörü SHA256SUMS gibi bir sağlama toplamı listesiyle doğrulayın. Eksik ve eşleşmeyen dosyaları yerel olarak bulun ve CSV raporu dışa aktarın."
 }
