@@ -1,4 +1,3 @@
-/* eslint-disable max-lines */
 import { formatNumerals } from "./numerals"
 import {
   CURRENCY_SIMPLIFIED,
@@ -149,8 +148,9 @@ export function convertNumberToUppercase(
   return {
     isEmpty: false,
     isValid: true,
-    normalized: parsed.normalized,
-    ...formatNumerals(parsed, variant),
+    // Copy the ungrouped number without losing positions in codes such as 007.
+    normalized: parsed.normalized.replace(/\d+/, parsed.integerRaw),
+    ...formatNumerals(parsed, variant, signText),
     value: uppercase,
     error: null,
   }

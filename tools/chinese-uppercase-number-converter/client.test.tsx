@@ -244,6 +244,9 @@ test("converts edits in all fields, keeping the source during corrections", () =
   fireEvent.change(ordinary, { target: { value: "一萬零五" } })
   expect(getNumberInput().value).toBe("10005")
   expect(digits.value).toBe("一〇〇〇五")
+  fireEvent.change(ordinary, { target: { value: "一点二三四" } })
+  expect(getNumberInput().value).toBe("")
+  expect(ordinary.value).toBe("一点二三四")
   fireEvent.change(ordinary, { target: { value: "一百二" } })
   expect(screen.getByRole("alert").textContent).toBe(messages.ordinaryInvalid)
   expect(digits.value).toBe("")
@@ -255,4 +258,23 @@ test("converts edits in all fields, keeping the source during corrections", () =
   expect(screen.getByRole("alert").textContent).toBe(messages.digitsInvalid)
   fireEvent.change(digits, { target: { value: "" } })
   expect(screen.queryByRole("alert")).toBeNull()
+})
+
+test("copies a code with leading zeros before and after switching scripts", async () => {
+  const writeText = vi
+    .spyOn(navigator.clipboard, "writeText")
+    .mockResolvedValue()
+  render(<ChineseUppercaseNumberConverterClient {...props} />)
+  fireEvent.change(screen.getByLabelText(messages.digitsLabel), {
+    target: { value: "〇〇七" },
+  })
+  const copy = screen.getByRole("button", { name: messages.copyNumberLabel })
+  fireEvent.click(copy)
+  await waitFor(() => expect(writeText).toHaveBeenNthCalledWith(1, "007"))
+  fireEvent.click(
+    screen.getByRole("radio", { name: messages.traditionalLabel })
+  )
+  expect(getNumberInput().value).toBe("007")
+  fireEvent.click(copy)
+  await waitFor(() => expect(writeText).toHaveBeenNthCalledWith(2, "007"))
 })

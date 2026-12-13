@@ -24,15 +24,10 @@ function ordinaryInteger(integer: string, traditional: boolean) {
 
 export function formatNumerals(
   parsed: NumberParseResult,
-  variant: UppercaseVariant
+  variant: UppercaseVariant,
+  sign: string
 ) {
   const traditional = variant === "traditional"
-  const sign =
-    parsed.isNegative && (parsed.integer !== "0" || parsed.fraction !== "00")
-      ? traditional
-        ? "負"
-        : "负"
-      : ""
   const decimal = parsed.fractionRaw
     ? (traditional ? "點" : "点") +
       parsed.fractionRaw.replace(/\d/g, (n) => digits[Number(n)]!)

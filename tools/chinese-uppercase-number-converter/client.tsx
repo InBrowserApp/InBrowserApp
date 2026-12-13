@@ -84,7 +84,7 @@ function ChineseUppercaseNumberConverterClient({
       messages.numberLabel,
       messages.numberPlaceholder,
       messages.copyNumberLabel,
-      numberValue,
+      result.normalized,
     ],
     [
       "uppercase",
@@ -184,9 +184,7 @@ function ChineseUppercaseNumberConverterClient({
                 <div className="flex items-center justify-between gap-2">
                   <FieldLabel htmlFor={fieldId}>{label}</FieldLabel>
                   <ToolCopyButton
-                    value={
-                      field === "number" && active ? result.normalized : value
-                    }
+                    value={field === "number" ? result.normalized : value}
                     copyLabel={copyLabel}
                     copiedLabel={messages.copiedLabel}
                     disabled={!result.isValid}
