@@ -94,3 +94,17 @@ test("joins recognized text lines into reflowable paragraphs", () => {
   expect(joinWrappedText("soft\u00ad", "wrap")).toBe("softwrap")
   expect(joinWrappedText("well-", "known")).toBe("well-known")
 })
+
+test("keeps successive list items separate and rejoins a hanging indent when requested", () => {
+  const items = [
+    item("Notes", 20),
+    item("• Long", 34),
+    item("item", 48, 12, true, 70),
+    item("• Second", 62),
+  ]
+  expect(
+    reflowPdfText({ items, styles: {}, lang: null }, viewport, (text) =>
+      text.startsWith("•")
+    ).map((block) => block.text)
+  ).toEqual(["Notes", "• Long item", "• Second"])
+})

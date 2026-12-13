@@ -54374,6 +54374,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pdf-to-markdown-converter",
+    language: "ar",
+  },
+  {
+    slug: "pdf-to-markdown-converter",
+    language: "de",
+  },
+  {
+    slug: "pdf-to-markdown-converter",
+    language: "en",
+  },
+  {
+    slug: "pdf-to-markdown-converter",
+    language: "es",
+  },
+  {
+    slug: "pdf-to-markdown-converter",
+    language: "fr",
+  },
+  {
+    slug: "pdf-to-markdown-converter",
+    language: "he",
+  },
+  {
+    slug: "pdf-to-markdown-converter",
+    language: "hi",
+  },
+  {
+    slug: "pdf-to-markdown-converter",
+    language: "id",
+  },
+  {
+    slug: "pdf-to-markdown-converter",
+    language: "it",
+  },
+  {
+    slug: "pdf-to-markdown-converter",
+    language: "ja",
+  },
+  {
+    slug: "pdf-to-markdown-converter",
+    language: "ko",
+  },
+  {
+    slug: "pdf-to-markdown-converter",
+    language: "ms",
+  },
+  {
+    slug: "pdf-to-markdown-converter",
+    language: "nl",
+  },
+  {
+    slug: "pdf-to-markdown-converter",
+    language: "no",
+  },
+  {
+    slug: "pdf-to-markdown-converter",
+    language: "pl",
+  },
+  {
+    slug: "pdf-to-markdown-converter",
+    language: "pt",
+  },
+  {
+    slug: "pdf-to-markdown-converter",
+    language: "ru",
+  },
+  {
+    slug: "pdf-to-markdown-converter",
+    language: "sv",
+  },
+  {
+    slug: "pdf-to-markdown-converter",
+    language: "th",
+  },
+  {
+    slug: "pdf-to-markdown-converter",
+    language: "tr",
+  },
+  {
+    slug: "pdf-to-markdown-converter",
+    language: "vi",
+  },
+  {
+    slug: "pdf-to-markdown-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "pdf-to-markdown-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "pdf-to-pdfa-converter",
     language: "ar",
   },

@@ -83,7 +83,11 @@ export function normalizeGlyphs(text: string) {
   )
 }
 
-export function reflowPdfText({ items }: TextContent, viewport: PageViewport) {
+export function reflowPdfText(
+  { items }: TextContent,
+  viewport: PageViewport,
+  startsItem?: (line: string) => boolean
+) {
   const lines: Line[] = []
   let current: Line | undefined
   let vertical = false
@@ -136,12 +140,15 @@ export function reflowPdfText({ items }: TextContent, viewport: PageViewport) {
     if (
       !last ||
       heading ||
+      startsItem?.(text) ||
       last.kind === "heading" ||
       (previous &&
         !vertical &&
         (line.y - previous.y > bodyHeight * 1.7 ||
           line.rtl !== previous.rtl ||
-          (!line.rtl && line.x - previous.x > bodyHeight)))
+          (!line.rtl &&
+            line.x - previous.x > bodyHeight &&
+            !startsItem?.(last.text))))
     )
       blocks.push({ kind: heading ? "heading" : "paragraph", text })
     else last.text = joinWrappedText(last.text, text)

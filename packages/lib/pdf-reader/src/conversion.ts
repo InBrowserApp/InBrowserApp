@@ -1,4 +1,4 @@
-import { AnnotationMode } from "pdfjs-dist"
+import { AnnotationMode, OPS } from "pdfjs-dist"
 import type {
   PDFDocumentLoadingTask,
   PDFDocumentProxy,
@@ -31,6 +31,29 @@ export async function withLoadedPdf<T>(
     signal.removeEventListener("abort", stop)
     await (stopping ?? task.destroy())
   }
+}
+
+const scanImageOps = new Set<number>([
+  OPS.paintImageXObject,
+  OPS.paintInlineImageXObject,
+  OPS.paintInlineImageXObjectGroup,
+  OPS.paintImageXObjectRepeat,
+  OPS.paintImageMaskXObject,
+])
+
+// Some scanners add a page number as the only selectable text.
+export async function isNumberedScan(
+  page: PDFPageProxy,
+  blocks: { text: string }[],
+  wait: WaitForRead
+) {
+  return (
+    blocks.length === 1 &&
+    /^\p{Nd}{1,6}$/u.test(blocks[0]!.text) &&
+    (await wait(page.getOperatorList())).fnArray.some((op) =>
+      scanImageOps.has(op)
+    )
+  )
 }
 
 export async function renderPdfScan(

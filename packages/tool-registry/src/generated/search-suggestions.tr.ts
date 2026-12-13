@@ -2959,6 +2959,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "PDF’den Markdown’a Dönüştürücü",
+    slug: "pdf-to-markdown-converter",
+  },
+  {
+    category: "pdf",
     name: "PDF'yi PDF/A'ya dönüştürün",
     slug: "pdf-to-pdfa-converter",
   },

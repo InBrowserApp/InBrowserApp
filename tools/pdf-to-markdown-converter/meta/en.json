@@ -1,0 +1,4 @@
+{
+  "name": "PDF to Markdown Converter",
+  "description": "Convert selectable PDF text to Markdown in your browser. Recover headings, paragraphs and simple lists, then copy the result or download a .md file."
+}

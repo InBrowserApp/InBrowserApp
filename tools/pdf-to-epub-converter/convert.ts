@@ -5,13 +5,16 @@ import {
 import { writeEpub } from "@workspace/ebook/write-epub"
 import { withOcrWorker } from "@workspace/ocr-models/worker"
 import type { Language } from "@workspace/ocr-models/languages"
-import { renderPdfScan, withLoadedPdf } from "@workspace/pdf-reader/conversion"
+import {
+  renderPdfScan,
+  withLoadedPdf,
+  isNumberedScan,
+} from "@workspace/pdf-reader/conversion"
 import { openPdfDocument } from "@workspace/pdf-reader/document"
 import {
   reflowPdfText,
   reflowRecognizedText,
 } from "@workspace/pdf-reader/text-layout"
-import { OPS } from "pdfjs-dist"
 import { makeBook, readPdfBookmarks, type ReflowPage } from "./book"
 import { pdfExtension, type Messages, type Progress } from "./types"
 
@@ -23,14 +26,6 @@ type Options = {
   messages: Messages
   onProgress: (progress: Progress) => void
 }
-
-const scanImageOps = new Set<number>([
-  OPS.paintImageXObject,
-  OPS.paintInlineImageXObject,
-  OPS.paintInlineImageXObjectGroup,
-  OPS.paintImageXObjectRepeat,
-  OPS.paintImageMaskXObject,
-])
 
 function metadataText(value: unknown): string {
   const first = Array.isArray(value) ? value[0] : value
@@ -81,13 +76,7 @@ export async function convertPdf(
             const text = await wait(page.getTextContent())
             const viewport = page.getViewport({ scale: 1 })
             const blocks = reflowPdfText(text, viewport)
-            const pageNumber =
-              blocks.length === 1 && /^\p{Nd}{1,6}$/u.test(blocks[0]!.text)
-            const scanWithNumber =
-              pageNumber &&
-              (await wait(page.getOperatorList())).fnArray.some((op) =>
-                scanImageOps.has(op)
-              )
+            const scanWithNumber = await isNumberedScan(page, blocks, wait)
             if (blocks.length && !scanWithNumber) {
               pages.push({ number, blocks })
             } else {

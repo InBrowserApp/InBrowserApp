@@ -1,0 +1,4 @@
+{
+  "name": "PDF 转 Markdown",
+  "description": "将 PDF 中可选中的文字转为 Markdown。浏览器会自动整理标题、段落和列表，方便复制或下载 .md 文件。"
+}

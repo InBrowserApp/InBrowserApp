@@ -76136,6 +76136,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pdf-to-markdown-converter",
+    category: "pdf",
+    secondaryCategories: ["document"],
+    icon: "file-text",
+    tags: [
+      "pdf",
+      "markdown",
+      "md",
+      "text",
+      "converter",
+      "notes",
+      "headings",
+      "local",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل PDF إلى Markdown",
+        description:
+          "حوّل نص PDF القابل للتحديد إلى Markdown في المتصفح. استعد العناوين والفقرات والقوائم البسيطة، ثم انسخ النتيجة أو نزّل ملف .md.",
+      },
+      de: {
+        name: "PDF in Markdown umwandeln",
+        description:
+          "Wandle auswählbaren PDF-Text im Browser in Markdown um. Stelle Überschriften, Absätze und einfache Listen wieder her und kopiere das Ergebnis oder lade eine .md-Datei herunter.",
+      },
+      en: {
+        name: "PDF to Markdown Converter",
+        description:
+          "Convert selectable PDF text to Markdown in your browser. Recover headings, paragraphs and simple lists, then copy the result or download a .md file.",
+      },
+      es: {
+        name: "Conversor de PDF a Markdown",
+        description:
+          "Convierte texto seleccionable de PDF a Markdown en tu navegador. Recupera encabezados, párrafos y listas sencillas, y copia el resultado o descarga un archivo .md.",
+      },
+      fr: {
+        name: "Convertisseur PDF en Markdown",
+        description:
+          "Convertissez le texte sélectionnable d’un PDF en Markdown dans votre navigateur. Récupérez titres, paragraphes et listes simples, puis copiez le résultat ou téléchargez un fichier .md.",
+      },
+      he: {
+        name: "המרת PDF ל־Markdown",
+        description:
+          "המירו טקסט PDF שניתן לבחור ל־Markdown בדפדפן. שחזרו כותרות, פסקאות ורשימות פשוטות, ואז העתיקו או הורידו קובץ .md.",
+      },
+      hi: {
+        name: "PDF से Markdown कन्वर्टर",
+        description:
+          "ब्राउज़र में चयन योग्य PDF टेक्स्ट को Markdown में बदलें। शीर्षक, पैराग्राफ़ और सरल सूचियाँ प्राप्त करें, फिर परिणाम कॉपी करें या .md फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter PDF ke Markdown",
+        description:
+          "Ubah teks PDF yang dapat dipilih menjadi Markdown di browser. Pulihkan judul, paragraf, dan daftar sederhana, lalu salin hasil atau unduh file .md.",
+      },
+      it: {
+        name: "Convertitore da PDF a Markdown",
+        description:
+          "Converti il testo selezionabile di un PDF in Markdown nel browser. Recupera titoli, paragrafi ed elenchi semplici, poi copia il risultato o scarica un file .md.",
+      },
+      ja: {
+        name: "PDFをMarkdownに変換",
+        description:
+          "PDFの選択可能なテキストをブラウザーでMarkdownに変換。見出し、段落、簡単なリストを復元し、コピーまたは .md ファイルで保存できます。",
+      },
+      ko: {
+        name: "PDF Markdown 변환기",
+        description:
+          "PDF에서 선택할 수 있는 텍스트를 브라우저에서 Markdown으로 변환합니다. 제목, 문단과 간단한 목록을 복원한 뒤 복사하거나 .md 파일로 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar PDF kepada Markdown",
+        description:
+          "Tukar teks PDF yang boleh dipilih kepada Markdown dalam pelayar. Dapatkan semula tajuk, perenggan dan senarai ringkas, kemudian salin hasil atau muat turun fail .md.",
+      },
+      nl: {
+        name: "PDF naar Markdown converteren",
+        description:
+          "Converteer selecteerbare PDF-tekst naar Markdown in je browser. Herstel koppen, alinea’s en eenvoudige lijsten en kopieer het resultaat of download een .md-bestand.",
+      },
+      no: {
+        name: "Konverter PDF til Markdown",
+        description:
+          "Konverter markerbar PDF-tekst til Markdown i nettleseren. Gjenskap overskrifter, avsnitt og enkle lister, og kopier resultatet eller last ned en .md-fil.",
+      },
+      pl: {
+        name: "Konwerter PDF na Markdown",
+        description:
+          "Konwertuj tekst PDF możliwy do zaznaczenia na Markdown w przeglądarce. Odtwórz nagłówki, akapity i proste listy, a następnie skopiuj wynik lub pobierz plik .md.",
+      },
+      pt: {
+        name: "Conversor de PDF para Markdown",
+        description:
+          "Converta texto selecionável de PDF em Markdown no navegador. Recupere títulos, parágrafos e listas simples e copie o resultado ou baixe um arquivo .md.",
+      },
+      ru: {
+        name: "Конвертер PDF в Markdown",
+        description:
+          "Преобразуйте выделяемый текст PDF в Markdown в браузере. Восстановите заголовки, абзацы и простые списки, затем скопируйте результат или скачайте файл .md.",
+      },
+      sv: {
+        name: "Konvertera PDF till Markdown",
+        description:
+          "Konvertera markerbar PDF-text till Markdown i webbläsaren. Återskapa rubriker, stycken och enkla listor och kopiera resultatet eller ladda ned en .md-fil.",
+      },
+      th: {
+        name: "แปลง PDF เป็น Markdown",
+        description:
+          "แปลงข้อความที่เลือกได้ใน PDF เป็น Markdown ในเบราว์เซอร์ คืนหัวเรื่อง ย่อหน้า และรายการอย่างง่าย แล้วคัดลอกหรือดาวน์โหลดไฟล์ .md",
+      },
+      tr: {
+        name: "PDF’den Markdown’a Dönüştürücü",
+        description:
+          "Seçilebilir PDF metnini tarayıcınızda Markdown’a dönüştürün. Başlıkları, paragrafları ve basit listeleri çıkarın; sonucu kopyalayın veya .md dosyası indirin.",
+      },
+      vi: {
+        name: "Chuyển PDF sang Markdown",
+        description:
+          "Chuyển văn bản PDF có thể chọn sang Markdown trong trình duyệt. Khôi phục tiêu đề, đoạn văn và danh sách đơn giản, rồi sao chép hoặc tải tệp .md.",
+      },
+      "zh-CN": {
+        name: "PDF 转 Markdown",
+        description:
+          "将 PDF 中可选中的文字转为 Markdown。浏览器会自动整理标题、段落和列表，方便复制或下载 .md 文件。",
+      },
+      "zh-TW": {
+        name: "PDF 轉 Markdown",
+        description:
+          "在瀏覽器中將 PDF 可選取的文字轉成 Markdown。還原標題、段落和簡單清單，再複製結果或下載 .md 檔案。",
+      },
+    },
+  },
+  {
     slug: "pdf-to-pdfa-converter",
     category: "pdf",
     icon: "archive",
