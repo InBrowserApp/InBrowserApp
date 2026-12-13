@@ -14975,6 +14975,9 @@ importers:
       '@tool/pptx-to-image-converter':
         specifier: workspace:*
         version: link:../pptx-to-image-converter
+      '@workspace/document-reader':
+        specifier: workspace:*
+        version: link:../../packages/lib/document-reader
       '@workspace/tool-sdk':
         specifier: workspace:*
         version: link:../../packages/tool-sdk

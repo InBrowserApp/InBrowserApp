@@ -103,3 +103,47 @@ it("stops before exporting an incomplete page and releases SVG URLs on encoding 
   await expect(convert()).rejects.toThrow("encoding")
   expect(URL.revokeObjectURL).toHaveBeenCalledTimes(2)
 })
+
+it("prevents incomplete exports and clears a previous failure on navigation", async () => {
+  render(<Client messages={m} />)
+  upload(new File(["sample"], "record.hwp"))
+  await screen.findByRole("img")
+  mocks.page.mockResolvedValueOnce({ width: 6000, height: 6000 })
+  const save = screen.getByRole("button", {
+    name: m.download,
+  }) as HTMLButtonElement
+  fireEvent.click(save)
+  await screen.findByText(m.downloadError)
+  mocks.page.mockResolvedValueOnce({ limited: true })
+  fireEvent.click(screen.getByLabelText(m.next))
+  await screen.findByText(m.unsupported)
+  expect(screen.queryByText(m.downloadError)).toBeNull()
+  expect(save.disabled).toBe(true)
+  fireEvent.change(screen.getByLabelText(m.scope), {
+    target: { value: "range" },
+  })
+  fireEvent.change(screen.getByLabelText(m.last), { target: { value: "1" } })
+  expect(save.disabled).toBe(false)
+})
+
+it("lets a new export finish independently of a cancelled request", async () => {
+  render(<Client messages={m} />)
+  upload(new File(["sample"], "record.hwp"))
+  await screen.findByRole("img")
+  let resolve!: (page: object) => void
+  mocks.page.mockReturnValueOnce(
+    new Promise((done) => {
+      resolve = done
+    })
+  )
+  const save = screen.getByRole("button", {
+    name: m.download,
+  }) as HTMLButtonElement
+  fireEvent.click(save)
+  fireEvent.click(screen.getByRole("button", { name: m.cancel }))
+  expect(save.disabled).toBe(false)
+  fireEvent.click(save)
+  resolve({})
+  await waitFor(() => expect(mocks.downloadBlob).toHaveBeenCalledTimes(1))
+  expect(screen.queryByText(m.downloadError)).toBeNull()
+})

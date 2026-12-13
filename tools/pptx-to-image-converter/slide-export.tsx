@@ -1,5 +1,9 @@
 import { useEffect, useId, useRef, useState } from "react"
-import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
+import {
+  Alert,
+  AlertDescription,
+  AlertTitle,
+} from "@workspace/ui/components/ui/alert"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Label } from "@workspace/ui/components/ui/label"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -40,7 +44,7 @@ export function SlideExport({
   const [start, setStart] = useState("1")
   const [end, setEnd] = useState(String(total))
   const [busy, setBusy] = useState<string | null>(null)
-  const [failed, setFailed] = useState(false)
+  const [failed, setFailed] = useState<number | null>(null)
   const current = preview?.slide === slide ? preview : null
   const exporting = busy !== null
   const [first, last]: [number, number] =
@@ -56,7 +60,10 @@ export function SlideExport({
     first <= last &&
     last <= total
 
+  const blocked =
+    current && "error" in current && slide >= first && slide <= last
   useEffect(() => {
+    setFailed(null)
     const task = new AbortController()
     let url: string | undefined
     void render(slide, "png", 1, task.signal).then(
@@ -78,11 +85,18 @@ export function SlideExport({
 
   useEffect(() => () => job.current?.abort(), [])
 
+  function cancel() {
+    job.current?.abort()
+    job.current = null
+    setBusy(null)
+  }
+
   async function download() {
     if (!valid || job.current) return
     const task = new AbortController()
     job.current = task
-    setFailed(false)
+    setFailed(null)
+    let page = first
     try {
       const output = await exportSlides(render, {
         first,
@@ -92,19 +106,23 @@ export function SlideExport({
         format,
         scale,
         signal: task.signal,
-        progress: (done, total) =>
+        progress: (done, total) => {
+          page = first + done - 1
           setBusy(
             m.exporting
               .replace("{done}", String(done))
               .replace("{total}", String(total))
-          ),
+          )
+        },
       })
       if (!task.signal.aborted) downloadBlob(output.blob, output.name)
     } catch {
-      if (!task.signal.aborted) setFailed(true)
+      if (!task.signal.aborted) setFailed(page)
     } finally {
-      job.current = null
-      setBusy(null)
+      if (job.current === task) {
+        job.current = null
+        setBusy(null)
+      }
     }
   }
 
@@ -172,7 +190,11 @@ export function SlideExport({
         </div>
       </div>
       <div className="space-y-3 self-start rounded-md border p-3">
-        <fieldset disabled={exporting} className="space-y-3">
+        <fieldset
+          onChange={() => setFailed(null)}
+          disabled={exporting}
+          className="space-y-3"
+        >
           <div className="grid grid-cols-2 gap-2 [&_label]:break-words">
             <div className="space-y-1">
               <Label htmlFor={id + "-format"}>{m.format}</Label>
@@ -251,7 +273,7 @@ export function SlideExport({
         ) : null}
         <Button
           className="h-auto min-h-11 w-full whitespace-normal sm:min-h-9"
-          disabled={!valid || exporting}
+          disabled={!valid || exporting || Boolean(blocked)}
           aria-busy={exporting}
           onClick={() => void download()}
         >
@@ -263,11 +285,7 @@ export function SlideExport({
             <p role="status" className="text-sm text-muted-foreground">
               {busy}
             </p>
-            <Button
-              variant="ghost"
-              size="sm"
-              onClick={() => job.current?.abort()}
-            >
+            <Button variant="ghost" size="sm" onClick={cancel}>
               {m.cancel}
             </Button>
           </div>
@@ -277,6 +295,9 @@ export function SlideExport({
         ) : null}
         {failed ? (
           <Alert variant="destructive">
+            <AlertTitle>
+              {m.page} {failed}
+            </AlertTitle>
             <AlertDescription>{m.downloadError}</AlertDescription>
           </Alert>
         ) : null}

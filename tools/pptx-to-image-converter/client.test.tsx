@@ -97,6 +97,9 @@ it("validates a range, downloads multiple slides, and recovers after a render fa
   mocked.renderSlideImage.mockRejectedValueOnce(new Error("render"))
   fireEvent.click(screen.getByRole("button", { name: m.downloadZip }))
   await screen.findByText(m.downloadError)
+  expect(
+    screen.getByText(m.page + " 2", { selector: "[data-slot=alert-title]" })
+  ).toBeTruthy()
   fireEvent.click(screen.getByRole("button", { name: m.downloadZip }))
   await waitFor(() =>
     expect(mocked.downloadBlob).toHaveBeenCalledWith(
@@ -142,6 +145,7 @@ it("jumps to a slide and can cancel and retry an all-slide export", async () => 
   fireEvent.click(save)
   await waitFor(() => expect(finish).toBeTypeOf("function"))
   fireEvent.click(screen.getByRole("button", { name: m.cancel }))
+  expect((save as HTMLButtonElement).disabled).toBe(false)
   await act(async () => finish(new Blob(["slide"], { type: "image/png" })))
   expect(mocked.downloadBlob).not.toHaveBeenCalled()
   fireEvent.click(save)

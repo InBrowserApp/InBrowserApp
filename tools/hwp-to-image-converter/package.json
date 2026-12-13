@@ -10,6 +10,7 @@
   "dependencies": {
     "@tool/hwp-viewer": "workspace:*",
     "@tool/pptx-to-image-converter": "workspace:*",
+    "@workspace/document-reader": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*"
   },
