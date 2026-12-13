@@ -1,3 +1,4 @@
+import { prepareNumbersTable } from "@workspace/spreadsheet-conversion/numbers"
 import { readFileSync } from "node:fs"
 import { unzipSync, strFromU8 } from "fflate"
 import { expect, test } from "vitest"
@@ -59,5 +60,29 @@ test("rejects encrypted or incomplete archives", async () => {
   await expect(numbers("protected")).rejects.toThrow("protected")
   await expect(numbers("partial-tile")).rejects.toThrow(
     "incomplete row tile index"
+  )
+})
+
+test("keeps large numbers, pre-1904 dates and whole-day durations in formatted CSV", async () => {
+  const workbook = await numbers("typed")
+  const sheet = workbook.book.Sheets[workbook.book.SheetNames[0]!]!
+  sheet.B1.v = 123456789012
+  sheet.A2 = { t: "n", v: 0.5, z: "0%" }
+  sheet.B2.v = -0.5
+  sheet.A4.v = 1
+  prepareNumbersTable(sheet, "text")
+  const output = await exportWorksheet(
+    workbook,
+    {
+      sheet: 0,
+      range: "A1:B4",
+      format: "csv",
+      values: "formatted",
+      firstRowHeader: true,
+    },
+    signal
+  )
+  expect(output.text).toBe(
+    "00123,123456789012\r\n50%,1903-12-31 12:00:00\r\n=literal,中文 🚀 العربية\r\n1,\r\n"
   )
 })

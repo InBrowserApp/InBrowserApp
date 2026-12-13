@@ -76,7 +76,7 @@ export async function readWorkbook(source: Source): Promise<Workbook> {
     if (!sheet) throw new Error("invalid")
     let label = source.names?.[index] ?? name
     if (source.format === "numbers") {
-      const table = prepareNumbersTable(book, sheet, "text")
+      const table = prepareNumbersTable(sheet, "text")
       label = `${table.sheet} - ${table.table}`
     }
     return {

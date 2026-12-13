@@ -40,7 +40,7 @@ export function prepare(book: WorkBook) {
   const sheets: WorkBook["Sheets"] = Object.create(null)
   const names = book.SheetNames.map((key) => {
     const sheet = book.Sheets[key]!
-    const source = prepareNumbersTable(book, sheet, "xlsx")
+    const source = prepareNumbersTable(sheet, "xlsx")
     const bounds = utils.decode_range(sheet["!ref"] ?? "A1")
     if (bounds.e.r >= 1048576 || bounds.e.c >= 16384)
       throw new Error("unsupported")

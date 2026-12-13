@@ -1,5 +1,5 @@
-import { CFB, read, SSF } from "xlsx"
-import type { ParsingOptions, WorkBook, WorkSheet } from "xlsx"
+import { CFB, read } from "xlsx"
+import type { ParsingOptions, WorkSheet } from "xlsx"
 
 export type Source = { sheet: string; table: string }
 
@@ -28,11 +28,7 @@ export function readNumbers(bytes: Uint8Array) {
 }
 
 // Numbers encodes dates and durations as numbers with different display rules.
-export function prepareNumbersTable(
-  book: WorkBook,
-  sheet: WorkSheet,
-  target: "xlsx" | "text"
-) {
+export function prepareNumbersTable(sheet: WorkSheet, target: "xlsx" | "text") {
   const source: Source | undefined = sheet["!numbers"]
   if (!source) throw new Error("unsupported")
   for (const [address, cell] of Object.entries(sheet)) {
@@ -45,14 +41,20 @@ export function prepareNumbersTable(
     delete cell.c
     delete cell.w
     if (cell.t === "e") cell.v = 15
-    if (cell.t === "n" && !Number.isFinite(cell.v))
-      throw new Error("unsupported")
-    if (cell.t === "n" && cell.numbersType === 7) cell.z = "0.###############"
-    if (cell.t === "n" && cell.numbersType === 5) {
+    if (cell.t !== "n") continue
+    if (!Number.isFinite(cell.v)) throw new Error("unsupported")
+    // Excel's General formatter can round long identifiers to six digits.
+    if (!cell.z || cell.z === "General") cell.w = String(cell.v)
+    if (cell.numbersType === 7) {
+      cell.z = "0.###############"
+      cell.w = String(cell.v)
+    } else if (cell.numbersType === 5) {
       cell.z = "yyyy-mm-dd hh:mm:ss"
-      cell.w = SSF.format(cell.z, cell.v as number, {
-        date1904: Boolean(book.Workbook?.WBProps?.date1904),
-      })
+      // SheetJS returns Numbers dates as days from 1904, but its Excel
+      // formatter emits an empty string for negative serials.
+      const seconds = Math.round(Number(cell.v) * 86400)
+      const date = new Date(Date.UTC(1904, 0, 1) + seconds * 1000)
+      cell.w = date.toISOString().replace("T", " ").replace(".000Z", "")
     }
   }
   return source
