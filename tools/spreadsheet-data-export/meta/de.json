@@ -1,4 +1,4 @@
 {
-  "name": "Tabellendaten-Exporter",
-  "description": "Exportieren Sie ein Excel-Arbeitsblatt als CSV, TSV, JSON oder Markdown oder laden Sie alle Arbeitsblätter als einzelne CSV-Dateien in einem ZIP herunter. Sehen Sie ein Blatt oder einen Bereich lokal im Browser an."
+  "name": "Daten aus Excel und Apple Numbers exportieren",
+  "description": "Konvertieren Sie Excel-Arbeitsblätter oder Apple-Numbers-Tabellen in CSV, TSV, JSON oder Markdown. Prüfen Sie einen Bereich oder laden Sie jede Tabelle als separate CSV in einem ZIP herunter."
 }

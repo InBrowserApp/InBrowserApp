@@ -1,4 +1,4 @@
 {
-  "name": "Pengeksport Data Hamparan",
-  "description": "Eksport lembaran kerja Excel kepada CSV, TSV, JSON atau Markdown, atau muat turun semua lembaran kerja sebagai fail CSV berasingan dalam satu ZIP. Pratonton lembaran atau julat sel dalam pelayar anda."
+  "name": "Pengeksport Data Excel dan Apple Numbers",
+  "description": "Tukar lembaran Excel atau jadual Apple Numbers kepada CSV, TSV, JSON atau Markdown. Pratonton satu julat atau muat turun setiap jadual sebagai CSV berasingan dalam ZIP."
 }

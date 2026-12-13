@@ -1,4 +1,4 @@
 {
-  "name": "Eksporter danych arkuszy kalkulacyjnych",
-  "description": "Eksportuj arkusz Excela do CSV, TSV, JSON lub Markdown albo pobierz wszystkie arkusze jako oddzielne pliki CSV w jednym ZIP-ie. Podgląd arkusza lub zakresu działa lokalnie w przeglądarce."
+  "name": "Eksport danych Excel i Apple Numbers",
+  "description": "Konwertuj arkusze Excel lub tabele Apple Numbers do CSV, TSV, JSON albo Markdown. Podejrzyj zakres lub pobierz każdą tabelę jako osobny CSV w archiwum ZIP."
 }

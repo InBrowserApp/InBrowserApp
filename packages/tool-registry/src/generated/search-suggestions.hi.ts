@@ -3564,7 +3564,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
-    name: "स्प्रेडशीट डेटा निर्यातक",
+    name: "Excel और Apple Numbers डेटा एक्सपोर्टर",
     slug: "spreadsheet-data-export",
   },
   {

@@ -50,7 +50,7 @@ export function AllSheetsDownload({
       <Button
         type="button"
         variant="outline"
-        className="min-h-11 whitespace-normal sm:min-h-0 sm:justify-self-start"
+        className="h-auto min-h-11 whitespace-normal sm:min-h-8 sm:justify-self-start"
         disabled={pending}
         aria-busy={pending}
         onClick={() => void download()}

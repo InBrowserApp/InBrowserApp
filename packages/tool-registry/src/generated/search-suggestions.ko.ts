@@ -3564,7 +3564,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
-    name: "스프레드시트 데이터 내보내기",
+    name: "Excel 및 Apple Numbers 데이터 내보내기",
     slug: "spreadsheet-data-export",
   },
   {

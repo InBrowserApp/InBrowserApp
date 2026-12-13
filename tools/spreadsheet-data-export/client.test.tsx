@@ -290,3 +290,19 @@ test("downloads the archive independent of the preview and clears it on replacem
   await act(async () => complete(archive))
   expect(click).toHaveBeenCalledOnce()
 })
+
+test("opens Numbers directly, labels tables and defaults to CSV", async () => {
+  render(<Client messages={m} />)
+  upload("Budget.NUMBERS")
+  await screen.findByRole("link", { name: m.download })
+  expect(mock.open).toHaveBeenCalledWith(
+    {
+      file: expect.objectContaining({ name: "Budget.NUMBERS" }),
+      format: "numbers",
+    },
+    expect.any(AbortSignal)
+  )
+  expect(screen.getByRole("button", { name: m.downloadTables })).toBeTruthy()
+  expect(screen.getByRole("combobox", { name: m.numbersTable })).toBeTruthy()
+  expect(mock.export.mock.calls[0]![0].format).toBe("csv")
+})

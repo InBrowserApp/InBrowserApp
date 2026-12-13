@@ -1,4 +1,4 @@
 {
-  "name": "試算表資料匯出工具",
-  "description": "將單張 Excel 工作表匯出為 CSV、TSV、JSON 或 Markdown，也可將所有工作表各自匯出為 CSV，打包成一個 ZIP 檔。在瀏覽器中預覽工作表或儲存格範圍。"
+  "name": "Excel 與 Apple Numbers 資料匯出工具",
+  "description": "將 Excel 工作表或 Apple Numbers 表格轉成 CSV、TSV、JSON 或 Markdown。預覽單一範圍，或將每個表格分別匯出為 CSV 並打包成 ZIP。"
 }

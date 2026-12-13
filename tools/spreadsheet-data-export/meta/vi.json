@@ -1,4 +1,4 @@
 {
-  "name": "Trình xuất dữ liệu bảng tính",
-  "description": "Xuất một trang tính Excel sang CSV, TSV, JSON hoặc Markdown, hoặc tải mọi trang tính thành các tệp CSV riêng trong một tệp ZIP. Xem trước trang tính hoặc phạm vi ô ngay trong trình duyệt."
+  "name": "Công cụ xuất dữ liệu Excel và Apple Numbers",
+  "description": "Chuyển trang tính Excel hoặc bảng Apple Numbers sang CSV, TSV, JSON hoặc Markdown. Xem trước một phạm vi hoặc tải mỗi bảng thành CSV riêng trong ZIP."
 }

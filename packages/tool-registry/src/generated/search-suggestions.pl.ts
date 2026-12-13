@@ -3564,7 +3564,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
-    name: "Eksporter danych arkuszy kalkulacyjnych",
+    name: "Eksport danych Excel i Apple Numbers",
     slug: "spreadsheet-data-export",
   },
   {

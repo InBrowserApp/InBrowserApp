@@ -5,5 +5,9 @@ export const tool = defineTool({
   icon: "file-text",
   tags: ["numbers", "xlsx", "apple", "excel", "spreadsheet", "converter"],
   relatedGroups: ["spreadsheet-conversion"],
-  relatedTools: ["xlsx-viewer", "ods-to-xlsx-converter"],
+  relatedTools: [
+    "spreadsheet-data-export",
+    "xlsx-viewer",
+    "ods-to-xlsx-converter",
+  ],
 })

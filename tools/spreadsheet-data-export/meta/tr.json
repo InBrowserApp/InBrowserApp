@@ -1,4 +1,4 @@
 {
-  "name": "Elektronik Tablo Verilerini Dışa Aktarma Aracı",
-  "description": "Bir Excel çalışma sayfasını CSV, TSV, JSON veya Markdown olarak dışa aktarın ya da tüm sayfaları ayrı CSV dosyaları hâlinde tek bir ZIP içinde indirin. Sayfayı veya hücre aralığını tarayıcınızda önizleyin."
+  "name": "Excel ve Apple Numbers Veri Dışa Aktarıcı",
+  "description": "Excel sayfalarını veya Apple Numbers tablolarını CSV, TSV, JSON ya da Markdown’a dönüştürün. Bir aralığı önizleyin veya her tabloyu ayrı CSV olarak ZIP içinde indirin."
 }

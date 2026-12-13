@@ -1,3 +1,7 @@
+import {
+  readNumbers,
+  prepareNumbersTable,
+} from "@workspace/spreadsheet-conversion/numbers"
 import { unzipSync } from "fflate"
 import { read } from "xlsx"
 import type { WorkBook, WorkSheet, CellObject } from "xlsx"
@@ -63,12 +67,20 @@ export async function readWorkbookFile(
 }
 
 export async function readWorkbook(source: Source): Promise<Workbook> {
-  const book = await readWorkbookFile(source.file)
+  const book =
+    source.format === "numbers"
+      ? readNumbers(new Uint8Array(await source.file.arrayBuffer()))
+      : await readWorkbookFile(source.file)
   const sheets = book.SheetNames.map((name, index) => {
     const sheet = book.Sheets[name]
     if (!sheet) throw new Error("invalid")
+    let label = source.names?.[index] ?? name
+    if (source.format === "numbers") {
+      const table = prepareNumbersTable(book, sheet, "text")
+      label = `${table.sheet} - ${table.table}`
+    }
     return {
-      name: source.names?.[index] ?? name,
+      name: label,
       hidden: Boolean(book.Workbook?.Sheets?.[index]?.Hidden),
       range: dataRange(sheet),
     }
