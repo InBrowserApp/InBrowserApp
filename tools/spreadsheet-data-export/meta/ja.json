@@ -1,4 +1,4 @@
 {
-  "name": "スプレッドシートデータエクスポートツール",
-  "description": "ExcelワークシートをCSV、TSV、JSON、Markdownにエクスポートするか、すべてのシートを個別のCSVとして1つのZIPでダウンロードできます。シートや範囲をブラウザー内でプレビューできます。"
+  "name": "Excel・Apple Numbersデータ出力",
+  "description": "ExcelのシートやApple Numbersの表をCSV、TSV、JSON、Markdownに変換。範囲をプレビューしたり、各表のCSVをZIPでまとめてダウンロードできます。"
 }

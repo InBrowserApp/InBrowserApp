@@ -1,4 +1,4 @@
 {
-  "name": "Exporttool voor spreadsheetgegevens",
-  "description": "Exporteer een Excel-werkblad naar CSV, TSV, JSON of Markdown, of download alle werkbladen als afzonderlijke CSV-bestanden in één ZIP. Bekijk een werkblad of celbereik in je browser."
+  "name": "Excel- en Apple Numbers-gegevens exporteren",
+  "description": "Converteer Excel-werkbladen of Apple Numbers-tabellen naar CSV, TSV, JSON of Markdown. Bekijk een bereik of download elke tabel als apart CSV-bestand in een ZIP."
 }

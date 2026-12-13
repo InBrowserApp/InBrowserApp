@@ -3564,7 +3564,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
-    name: "Trình xuất dữ liệu bảng tính",
+    name: "Công cụ xuất dữ liệu Excel và Apple Numbers",
     slug: "spreadsheet-data-export",
   },
   {

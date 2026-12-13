@@ -1,4 +1,4 @@
 {
-  "name": "مصدّر بيانات جداول البيانات",
-  "description": "صدّر ورقة عمل Excel إلى CSV أو TSV أو JSON أو Markdown، أو نزّل جميع أوراق العمل كملفات CSV منفصلة في ملف ZIP واحد. عاين ورقة عمل أو نطاق خلايا محليًا في متصفحك."
+  "name": "مصدّر بيانات Excel وApple Numbers",
+  "description": "حوّل أوراق Excel أو جداول Apple Numbers إلى CSV أو TSV أو JSON أو Markdown. عاين نطاقًا واحدًا أو نزّل كل جدول كملف CSV منفصل في ZIP."
 }

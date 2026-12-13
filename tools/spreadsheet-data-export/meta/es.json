@@ -1,4 +1,4 @@
 {
-  "name": "Exportador de datos de hojas de cálculo",
-  "description": "Exporta una hoja de Excel a CSV, TSV, JSON o Markdown, o descarga todas las hojas como archivos CSV separados en un ZIP. Previsualiza una hoja o un rango en tu navegador."
+  "name": "Exportador de datos de Excel y Apple Numbers",
+  "description": "Convierte hojas de Excel o tablas de Apple Numbers a CSV, TSV, JSON o Markdown. Previsualiza un rango o descarga cada tabla como CSV separado en un ZIP."
 }

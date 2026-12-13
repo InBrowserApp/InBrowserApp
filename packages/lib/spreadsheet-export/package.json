@@ -12,6 +12,7 @@
     "./range": "./src/range.ts"
   },
   "dependencies": {
+    "@workspace/spreadsheet-conversion": "workspace:*",
     "fflate": "catalog:",
     "xlsx": "catalog:"
   },

@@ -46,14 +46,20 @@ export function WorkbookControls({
           value={String(sheet)}
           onValueChange={(value) => onSheet(Number(value))}
         >
-          <SelectTrigger id={`${id}-sheet`} className="w-full">
+          <SelectTrigger
+            id={`${id}-sheet`}
+            className="min-h-8 w-full py-1 text-start whitespace-normal data-[size=default]:h-auto"
+          >
             <SelectValue />
           </SelectTrigger>
-          <SelectContent container={portal}>
+          <SelectContent
+            container={portal}
+            className="max-w-[calc(100vw-2rem)]"
+          >
             <SelectGroup>
               {sheets.map((item, index) => (
                 <SelectItem key={index} value={String(index)}>
-                  {item.name}
+                  <bdi className="wrap-anywhere">{item.name}</bdi>
                   {item.hidden ? ` (${m.hidden})` : ""}
                 </SelectItem>
               ))}

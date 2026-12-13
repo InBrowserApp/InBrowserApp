@@ -3564,7 +3564,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
-    name: "Elektronik Tablo Verilerini Dışa Aktarma Aracı",
+    name: "Excel ve Apple Numbers Veri Dışa Aktarıcı",
     slug: "spreadsheet-data-export",
   },
   {

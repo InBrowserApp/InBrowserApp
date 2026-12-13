@@ -1,4 +1,4 @@
 {
-  "name": "Exportverktyg för kalkylbladsdata",
-  "description": "Exportera ett Excel-kalkylblad till CSV, TSV, JSON eller Markdown, eller ladda ner alla blad som separata CSV-filer i en ZIP-fil. Förhandsvisa ett kalkylblad eller cellområde direkt i webbläsaren."
+  "name": "Exportera data från Excel och Apple Numbers",
+  "description": "Konvertera Excel-kalkylblad eller Apple Numbers-tabeller till CSV, TSV, JSON eller Markdown. Förhandsvisa ett område eller ladda ned varje tabell som en separat CSV-fil i en ZIP-fil."
 }

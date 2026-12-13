@@ -1,4 +1,4 @@
 {
-  "name": "Spreadsheet Data Exporter",
-  "description": "Export an Excel worksheet to CSV, TSV, JSON, or Markdown, or download all worksheets as separate CSV files in one ZIP. Preview a sheet or range locally in your browser."
+  "name": "Excel & Apple Numbers Data Exporter",
+  "description": "Convert Excel sheets or Apple Numbers tables to CSV, TSV, JSON or Markdown. Preview one range or download every table as a separate CSV in a ZIP."
 }

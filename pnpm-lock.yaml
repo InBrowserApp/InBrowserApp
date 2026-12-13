@@ -2676,6 +2676,9 @@ importers:
 
   packages/lib/spreadsheet-export:
     dependencies:
+      '@workspace/spreadsheet-conversion':
+        specifier: workspace:*
+        version: link:../spreadsheet-conversion
       fflate:
         specifier: 'catalog:'
         version: 0.8.3

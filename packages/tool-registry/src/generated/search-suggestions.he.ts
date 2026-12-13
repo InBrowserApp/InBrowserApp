@@ -3564,7 +3564,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
-    name: "כלי לייצוא נתוני גיליונות אלקטרוניים",
+    name: "ייצוא נתונים מ־Excel ו־Apple Numbers",
     slug: "spreadsheet-data-export",
   },
   {

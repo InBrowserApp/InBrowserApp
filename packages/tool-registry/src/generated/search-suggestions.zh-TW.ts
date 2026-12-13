@@ -3564,7 +3564,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
-    name: "試算表資料匯出工具",
+    name: "Excel 與 Apple Numbers 資料匯出工具",
     slug: "spreadsheet-data-export",
   },
   {

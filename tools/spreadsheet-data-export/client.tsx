@@ -13,20 +13,20 @@ import {
   EmptyDescription,
 } from "@workspace/ui/components/ui/empty"
 import { Spinner } from "@workspace/ui/components/ui/spinner"
-import { FileText } from "@workspace/ui/icons"
+import { Table2 } from "@workspace/ui/icons"
 import { useWorkbook } from "./use-workbook"
 import { ExportPanel } from "./export-panel"
 import type { Messages } from "./types"
 
 export default function Client({ messages: m }: { messages: Messages }) {
   const [file, setFile] = useState<File | null>(null)
-  const { session, loading, error } = useWorkbook(file, m)
+  const { session, loading, error, numbers } = useWorkbook(file, m)
   return (
     <DocumentWorkspace
       tool="spreadsheet-data-export"
       file={file}
       onFile={setFile}
-      accept=".xlsx,.xlsm,.xltx,.xltm"
+      accept=".xlsx,.xlsm,.xltx,.xltm,.numbers"
       active={Boolean(file && !error)}
       fitContent
       messages={m}
@@ -41,7 +41,7 @@ export default function Client({ messages: m }: { messages: Messages }) {
         <Empty className="min-h-80">
           <EmptyHeader>
             <EmptyMedia variant="icon">
-              <FileText />
+              <Table2 aria-hidden="true" />
             </EmptyMedia>
             <EmptyTitle>{m.drop}</EmptyTitle>
             <EmptyDescription>{m.privacy}</EmptyDescription>
@@ -54,7 +54,20 @@ export default function Client({ messages: m }: { messages: Messages }) {
           {m.opening}
         </p>
       ) : null}
-      {session ? <ExportPanel session={session} messages={m} /> : null}
+      {session ? (
+        <ExportPanel
+          session={session}
+          messages={
+            numbers
+              ? {
+                  ...m,
+                  sheet: m.numbersTable,
+                  downloadAllCsv: m.downloadTables,
+                }
+              : m
+          }
+        />
+      ) : null}
     </DocumentWorkspace>
   )
 }

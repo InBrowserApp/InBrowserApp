@@ -1,4 +1,4 @@
 {
-  "name": "Exportador de dados de planilhas",
-  "description": "Exporte uma planilha do Excel para CSV, TSV, JSON ou Markdown, ou baixe todas as planilhas como arquivos CSV separados em um ZIP. Visualize uma planilha ou um intervalo no navegador."
+  "name": "Exportador de dados do Excel e Apple Numbers",
+  "description": "Converta planilhas do Excel ou tabelas do Apple Numbers em CSV, TSV, JSON ou Markdown. Visualize um intervalo ou baixe cada tabela como CSV separado em um ZIP."
 }

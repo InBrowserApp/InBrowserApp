@@ -1,8 +1,14 @@
 ## Exportera ett kalkylblad till ett överförbart format
 
-Öppna en lokal .xlsx-, .xlsm-, .xltx- eller .xltm-fil eller släpp den i exportverktyget. Välj ett kalkylblad efter dess ursprungliga namn, även bland dolda kalkylblad, och välj CSV, TSV, JSON eller Markdown. Förhandsvisa resultatet, kopiera det eller ladda ner en UTF-8-fil som namnges efter arbetsboken och kalkylbladet. Om du byter eller stänger filen avbryts pågående arbete och tidigare nedladdningar tas bort. XLSX-visaren erbjuder också åtgärden Exportera kalkylblad för det aktuella bladet.
+Öppna en lokal .xlsx-, .xlsm-, .xltx-, .xltm- eller .numbers-fil eller släpp den i exportverktyget. Välj ett kalkylblad efter dess ursprungliga namn, även bland dolda kalkylblad, och välj CSV, TSV, JSON eller Markdown. Förhandsvisa resultatet, kopiera det eller ladda ner en UTF-8-fil som namnges efter arbetsboken och kalkylbladet. Om du byter eller stänger filen avbryts pågående arbete och tidigare nedladdningar tas bort. XLSX-visaren erbjuder också åtgärden Exportera kalkylblad för det aktuella bladet.
 
 Standardområdet är den minsta rektangel som innehåller sparade värden eller formler. Tomma celler och rader inom rektangeln finns kvar i resultatet. Du kan ange ett annat område, till exempel A1:D20, och välja Tillämpa område. Ett tomt blad ger en tom textfil eller en tom JSON-array, om du inte uttryckligen väljer ett område.
+
+## Konvertera Apple Numbers till CSV
+
+Öppna ett okrypterat `.numbers`-arkiv från Numbers 3 eller senare. Varje tabell visas separat med bladets och tabellens namn. Ett blad Budget med tabellerna Income och Expenses ger exempelvis två CSV-filer när du laddar ned alla tabeller som ZIP. För att kopiera en tabell väljer du den i listan och behåller CSV valt. Du kan också ange ett mindre område som `A1:D20`.
+
+Formaterade datum inkluderar tiden. Tidslängder uttrycks i dagar, så 12 timmar är 0,5. Formler använder sparade resultat. CSV utelämnar ursprunglig layout, diagram och format. För att behålla flera tabeller tillsammans i en arbetsbok, använd [Numbers till Excel-konverteraren](../numbers-to-xlsx-converter/).
 
 ## Exportera alla Excel-blad till CSV i en ZIP-fil
 
@@ -12,9 +18,9 @@ Arkivet innehåller även dolda och tomma kalkylblad. Varje CSV-fil använder si
 
 ## Välj hur värden och rubriker ska återges
 
-Formaterad text följer talformat som stöds och bevarar visade datum och talformat med inledande nollor där det är möjligt. Format som beror på regionala inställningar kan skilja sig från Excel. Lagrade värden bevarar tal och booleska värden; datum förblir Excels serienummer utan att tilldelas en tidszon. Textceller behåller sin text i båda lägena. Formler använder sina sparade resultat utan omberäkning. Ett saknat sparat resultat blir en tom cell, med en notis i gränssnittet. Kalkylbladsfel förblir läsbara strängar som #DIV/0!.
+Formaterad text följer talformat som stöds och bevarar visade datum och talformat med inledande nollor där det är möjligt. Format som beror på regionala inställningar kan skilja sig från Excel. Lagrade värden bevarar tal och booleska värden; datum förblir arbetsbokens serienummer utan att tilldelas en tidszon. Textceller behåller sin text i båda lägena. Formler använder sina sparade resultat utan omberäkning. Ett saknat sparat resultat blir en tom cell, med en notis i gränssnittet. Kalkylbladsfel förblir läsbara strängar som #DIV/0!.
 
-CSV och TSV omger fält som innehåller avgränsare, citattecken eller radbrytningar med citattecken. JSON är en array med radarrayer: första raden finns kvar i data, dubbla eller tomma rubriker blir inte objektnycklar och tomma celler använder null. Markdown kan använda första raden som rubrikrad eller lägga till en tom rubrikrad ovanför alla datarader. Markdown-tecken, HTML, lodstreck och radbrytningar i celler skyddas med escape-tecken eller återges på ett säkert sätt. Nedladdningar använder UTF-8 utan byteordningsmarkering; välj UTF-8 när du importerar till ett annat program.
+CSV och TSV omger fält som innehåller avgränsare, citattecken eller radbrytningar med citattecken. JSON är en array med radarrayer: första raden finns kvar i data, dubbla eller tomma rubriker blir inte objektnycklar och tomma celler använder null. Markdown kan använda första raden som rubrikrad eller lägga till en tom rubrikrad ovanför alla datarader. Markdown-tecken, HTML, lodstreck och radbrytningar i celler skyddas med escape-tecken eller återges på ett säkert sätt. Importera kolumner som text när du vill bevara ID:n som `00123` eller strängar som börjar med `=`. Nedladdningar använder UTF-8 utan byteordningsmarkering; välj UTF-8 när du importerar till ett annat program.
 
 ## Lokal behandling och kompatibilitet
 

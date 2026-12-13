@@ -8,7 +8,7 @@ export type Options = {
   firstRowHeader: boolean
 }
 export type Sheet = { name: string; hidden: boolean; range: string }
-export type Source = { file: File; names?: string[] }
+export type Source = { file: File; names?: string[]; format?: "numbers" }
 export type Output = {
   text: string
   filename: string

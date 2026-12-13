@@ -3,13 +3,15 @@ import { defineTool } from "@workspace/tool-sdk"
 export const tool = defineTool({
   category: "spreadsheet",
   secondaryCategories: ["json"],
-  icon: "file-text",
+  icon: "table-2",
   tags: [
     "xlsx",
     "xlsm",
     "xltx",
     "xltm",
     "excel",
+    "apple",
+    "numbers",
     "spreadsheet",
     "csv",
     "tsv",
@@ -21,5 +23,10 @@ export const tool = defineTool({
     "local",
   ],
   relatedGroups: ["spreadsheet-data"],
-  relatedTools: ["xlsx-viewer", "csv-editor", "csv-to-json-converter"],
+  relatedTools: [
+    "numbers-to-xlsx-converter",
+    "xlsx-viewer",
+    "csv-editor",
+    "csv-to-json-converter",
+  ],
 })

@@ -1,4 +1,4 @@
 {
-  "name": "Pengekspor Data Lembar Bentang",
-  "description": "Ekspor lembar kerja Excel ke CSV, TSV, JSON, atau Markdown, atau unduh semua lembar kerja sebagai file CSV terpisah dalam satu ZIP. Pratinjau lembar atau rentang sel di browser Anda."
+  "name": "Pengekspor Data Excel dan Apple Numbers",
+  "description": "Ubah lembar Excel atau tabel Apple Numbers menjadi CSV, TSV, JSON, atau Markdown. Pratinjau satu rentang atau unduh setiap tabel sebagai CSV terpisah dalam ZIP."
 }

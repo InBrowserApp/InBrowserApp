@@ -91767,13 +91767,15 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     slug: "spreadsheet-data-export",
     category: "spreadsheet",
     secondaryCategories: ["json"],
-    icon: "file-text",
+    icon: "table-2",
     tags: [
       "xlsx",
       "xlsm",
       "xltx",
       "xltm",
       "excel",
+      "apple",
+      "numbers",
       "spreadsheet",
       "csv",
       "tsv",
@@ -91786,119 +91788,119 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     ],
     locales: {
       ar: {
-        name: "مصدّر بيانات جداول البيانات",
+        name: "مصدّر بيانات Excel وApple Numbers",
         description:
-          "صدّر ورقة عمل Excel إلى CSV أو TSV أو JSON أو Markdown، أو نزّل جميع أوراق العمل كملفات CSV منفصلة في ملف ZIP واحد. عاين ورقة عمل أو نطاق خلايا محليًا في متصفحك.",
+          "حوّل أوراق Excel أو جداول Apple Numbers إلى CSV أو TSV أو JSON أو Markdown. عاين نطاقًا واحدًا أو نزّل كل جدول كملف CSV منفصل في ZIP.",
       },
       de: {
-        name: "Tabellendaten-Exporter",
+        name: "Daten aus Excel und Apple Numbers exportieren",
         description:
-          "Exportieren Sie ein Excel-Arbeitsblatt als CSV, TSV, JSON oder Markdown oder laden Sie alle Arbeitsblätter als einzelne CSV-Dateien in einem ZIP herunter. Sehen Sie ein Blatt oder einen Bereich lokal im Browser an.",
+          "Konvertieren Sie Excel-Arbeitsblätter oder Apple-Numbers-Tabellen in CSV, TSV, JSON oder Markdown. Prüfen Sie einen Bereich oder laden Sie jede Tabelle als separate CSV in einem ZIP herunter.",
       },
       en: {
-        name: "Spreadsheet Data Exporter",
+        name: "Excel & Apple Numbers Data Exporter",
         description:
-          "Export an Excel worksheet to CSV, TSV, JSON, or Markdown, or download all worksheets as separate CSV files in one ZIP. Preview a sheet or range locally in your browser.",
+          "Convert Excel sheets or Apple Numbers tables to CSV, TSV, JSON or Markdown. Preview one range or download every table as a separate CSV in a ZIP.",
       },
       es: {
-        name: "Exportador de datos de hojas de cálculo",
+        name: "Exportador de datos de Excel y Apple Numbers",
         description:
-          "Exporta una hoja de Excel a CSV, TSV, JSON o Markdown, o descarga todas las hojas como archivos CSV separados en un ZIP. Previsualiza una hoja o un rango en tu navegador.",
+          "Convierte hojas de Excel o tablas de Apple Numbers a CSV, TSV, JSON o Markdown. Previsualiza un rango o descarga cada tabla como CSV separado en un ZIP.",
       },
       fr: {
-        name: "Exportateur de données de feuilles de calcul",
+        name: "Exportateur de données Excel et Apple Numbers",
         description:
-          "Exportez une feuille Excel en CSV, TSV, JSON ou Markdown, ou téléchargez toutes les feuilles en fichiers CSV séparés dans un ZIP. Prévisualisez une feuille ou une plage de cellules dans votre navigateur.",
+          "Convertissez des feuilles Excel ou des tableaux Apple Numbers en CSV, TSV, JSON ou Markdown. Prévisualisez une plage ou téléchargez chaque tableau en CSV distinct dans un ZIP.",
       },
       he: {
-        name: "כלי לייצוא נתוני גיליונות אלקטרוניים",
+        name: "ייצוא נתונים מ־Excel ו־Apple Numbers",
         description:
-          "ייצאו גיליון עבודה של Excel ל־CSV,‏ TSV,‏ JSON או Markdown, או הורידו את כל הגיליונות כקובצי CSV נפרדים בארכיון ZIP אחד. בדקו גיליון או טווח תאים ישירות בדפדפן.",
+          "המירו גיליונות Excel או טבלאות Apple Numbers ל־CSV, TSV, JSON או Markdown. הציגו טווח אחד או הורידו כל טבלה כקובץ CSV נפרד ב־ZIP.",
       },
       hi: {
-        name: "स्प्रेडशीट डेटा निर्यातक",
+        name: "Excel और Apple Numbers डेटा एक्सपोर्टर",
         description:
-          "Excel वर्कशीट को CSV, TSV, JSON या Markdown में निर्यात करें, या सभी वर्कशीट की अलग-अलग CSV फ़ाइलें एक ZIP में डाउनलोड करें। अपने ब्राउज़र में शीट या सेल क्षेत्र का पूर्वावलोकन करें।",
+          "Excel शीट या Apple Numbers तालिकाओं को CSV, TSV, JSON या Markdown में बदलें। एक सीमा का पूर्वावलोकन करें या हर तालिका अलग CSV के रूप में ZIP में डाउनलोड करें।",
       },
       id: {
-        name: "Pengekspor Data Lembar Bentang",
+        name: "Pengekspor Data Excel dan Apple Numbers",
         description:
-          "Ekspor lembar kerja Excel ke CSV, TSV, JSON, atau Markdown, atau unduh semua lembar kerja sebagai file CSV terpisah dalam satu ZIP. Pratinjau lembar atau rentang sel di browser Anda.",
+          "Ubah lembar Excel atau tabel Apple Numbers menjadi CSV, TSV, JSON, atau Markdown. Pratinjau satu rentang atau unduh setiap tabel sebagai CSV terpisah dalam ZIP.",
       },
       it: {
-        name: "Esportatore di dati da fogli di calcolo",
+        name: "Esportatore di dati Excel e Apple Numbers",
         description:
-          "Esporta un foglio di lavoro Excel in CSV, TSV, JSON o Markdown, oppure scarica tutti i fogli come file CSV separati in un unico ZIP. Visualizza in anteprima un foglio o un intervallo localmente nel browser.",
+          "Converti fogli Excel o tabelle Apple Numbers in CSV, TSV, JSON o Markdown. Visualizza un intervallo o scarica ogni tabella come CSV separato in uno ZIP.",
       },
       ja: {
-        name: "スプレッドシートデータエクスポートツール",
+        name: "Excel・Apple Numbersデータ出力",
         description:
-          "ExcelワークシートをCSV、TSV、JSON、Markdownにエクスポートするか、すべてのシートを個別のCSVとして1つのZIPでダウンロードできます。シートや範囲をブラウザー内でプレビューできます。",
+          "ExcelのシートやApple Numbersの表をCSV、TSV、JSON、Markdownに変換。範囲をプレビューしたり、各表のCSVをZIPでまとめてダウンロードできます。",
       },
       ko: {
-        name: "스프레드시트 데이터 내보내기",
+        name: "Excel 및 Apple Numbers 데이터 내보내기",
         description:
-          "Excel 워크시트를 CSV, TSV, JSON 또는 Markdown으로 내보내거나 모든 워크시트를 각각의 CSV 파일로 만들어 하나의 ZIP으로 다운로드하세요. 시트나 범위를 브라우저에서 로컬로 미리 볼 수 있습니다.",
+          "Excel 시트나 Apple Numbers 표를 CSV, TSV, JSON 또는 Markdown으로 변환하세요. 한 범위를 미리 보거나 모든 표를 별도 CSV로 만들어 ZIP으로 다운로드합니다.",
       },
       ms: {
-        name: "Pengeksport Data Hamparan",
+        name: "Pengeksport Data Excel dan Apple Numbers",
         description:
-          "Eksport lembaran kerja Excel kepada CSV, TSV, JSON atau Markdown, atau muat turun semua lembaran kerja sebagai fail CSV berasingan dalam satu ZIP. Pratonton lembaran atau julat sel dalam pelayar anda.",
+          "Tukar lembaran Excel atau jadual Apple Numbers kepada CSV, TSV, JSON atau Markdown. Pratonton satu julat atau muat turun setiap jadual sebagai CSV berasingan dalam ZIP.",
       },
       nl: {
-        name: "Exporttool voor spreadsheetgegevens",
+        name: "Excel- en Apple Numbers-gegevens exporteren",
         description:
-          "Exporteer een Excel-werkblad naar CSV, TSV, JSON of Markdown, of download alle werkbladen als afzonderlijke CSV-bestanden in één ZIP. Bekijk een werkblad of celbereik in je browser.",
+          "Converteer Excel-werkbladen of Apple Numbers-tabellen naar CSV, TSV, JSON of Markdown. Bekijk een bereik of download elke tabel als apart CSV-bestand in een ZIP.",
       },
       no: {
-        name: "Eksportverktøy for regnearkdata",
+        name: "Eksporter data fra Excel og Apple Numbers",
         description:
-          "Eksporter ett Excel-regneark til CSV, TSV, JSON eller Markdown, eller last ned alle arkene som separate CSV-filer i én ZIP-fil. Forhåndsvis et ark eller celleområde lokalt i nettleseren.",
+          "Konverter Excel-regneark eller Apple Numbers-tabeller til CSV, TSV, JSON eller Markdown. Forhåndsvis et område eller last ned hver tabell som en egen CSV-fil i en ZIP-fil.",
       },
       pl: {
-        name: "Eksporter danych arkuszy kalkulacyjnych",
+        name: "Eksport danych Excel i Apple Numbers",
         description:
-          "Eksportuj arkusz Excela do CSV, TSV, JSON lub Markdown albo pobierz wszystkie arkusze jako oddzielne pliki CSV w jednym ZIP-ie. Podgląd arkusza lub zakresu działa lokalnie w przeglądarce.",
+          "Konwertuj arkusze Excel lub tabele Apple Numbers do CSV, TSV, JSON albo Markdown. Podejrzyj zakres lub pobierz każdą tabelę jako osobny CSV w archiwum ZIP.",
       },
       pt: {
-        name: "Exportador de dados de planilhas",
+        name: "Exportador de dados do Excel e Apple Numbers",
         description:
-          "Exporte uma planilha do Excel para CSV, TSV, JSON ou Markdown, ou baixe todas as planilhas como arquivos CSV separados em um ZIP. Visualize uma planilha ou um intervalo no navegador.",
+          "Converta planilhas do Excel ou tabelas do Apple Numbers em CSV, TSV, JSON ou Markdown. Visualize um intervalo ou baixe cada tabela como CSV separado em um ZIP.",
       },
       ru: {
-        name: "Экспорт данных таблиц",
+        name: "Экспорт данных Excel и Apple Numbers",
         description:
-          "Экспортируйте лист Excel в CSV, TSV, JSON или Markdown либо скачайте все листы отдельными файлами CSV в одном архиве ZIP. Просматривайте лист или диапазон ячеек прямо в браузере.",
+          "Преобразуйте листы Excel или таблицы Apple Numbers в CSV, TSV, JSON или Markdown. Просмотрите диапазон или скачайте каждую таблицу отдельным CSV в ZIP.",
       },
       sv: {
-        name: "Exportverktyg för kalkylbladsdata",
+        name: "Exportera data från Excel och Apple Numbers",
         description:
-          "Exportera ett Excel-kalkylblad till CSV, TSV, JSON eller Markdown, eller ladda ner alla blad som separata CSV-filer i en ZIP-fil. Förhandsvisa ett kalkylblad eller cellområde direkt i webbläsaren.",
+          "Konvertera Excel-kalkylblad eller Apple Numbers-tabeller till CSV, TSV, JSON eller Markdown. Förhandsvisa ett område eller ladda ned varje tabell som en separat CSV-fil i en ZIP-fil.",
       },
       th: {
-        name: "โปรแกรมส่งออกข้อมูลสเปรดชีต",
+        name: "ส่งออกข้อมูล Excel และ Apple Numbers",
         description:
-          "ส่งออกเวิร์กชีต Excel เป็น CSV, TSV, JSON หรือ Markdown หรือดาวน์โหลดเวิร์กชีตทั้งหมดเป็นไฟล์ CSV แยกกันใน ZIP เดียว ดูตัวอย่างเวิร์กชีตหรือช่วงเซลล์ได้ในเบราว์เซอร์",
+          "แปลงชีต Excel หรือตาราง Apple Numbers เป็น CSV, TSV, JSON หรือ Markdown ดูตัวอย่างช่วงที่เลือก หรือดาวน์โหลดทุกตารางเป็น CSV แยกกันใน ZIP",
       },
       tr: {
-        name: "Elektronik Tablo Verilerini Dışa Aktarma Aracı",
+        name: "Excel ve Apple Numbers Veri Dışa Aktarıcı",
         description:
-          "Bir Excel çalışma sayfasını CSV, TSV, JSON veya Markdown olarak dışa aktarın ya da tüm sayfaları ayrı CSV dosyaları hâlinde tek bir ZIP içinde indirin. Sayfayı veya hücre aralığını tarayıcınızda önizleyin.",
+          "Excel sayfalarını veya Apple Numbers tablolarını CSV, TSV, JSON ya da Markdown’a dönüştürün. Bir aralığı önizleyin veya her tabloyu ayrı CSV olarak ZIP içinde indirin.",
       },
       vi: {
-        name: "Trình xuất dữ liệu bảng tính",
+        name: "Công cụ xuất dữ liệu Excel và Apple Numbers",
         description:
-          "Xuất một trang tính Excel sang CSV, TSV, JSON hoặc Markdown, hoặc tải mọi trang tính thành các tệp CSV riêng trong một tệp ZIP. Xem trước trang tính hoặc phạm vi ô ngay trong trình duyệt.",
+          "Chuyển trang tính Excel hoặc bảng Apple Numbers sang CSV, TSV, JSON hoặc Markdown. Xem trước một phạm vi hoặc tải mỗi bảng thành CSV riêng trong ZIP.",
       },
       "zh-CN": {
-        name: "电子表格数据导出器",
+        name: "Excel 和 Apple Numbers 数据导出器",
         description:
-          "将单个 Excel 工作表导出为 CSV、TSV、JSON 或 Markdown，也可以把所有工作表分别导出为 CSV，打包到一个 ZIP 中。在浏览器中预览工作表或单元格区域。",
+          "将 Excel 工作表或 Apple Numbers 表格转换为 CSV、TSV、JSON 或 Markdown。预览单个区域，或将每个表格分别导出为 CSV 并打包为 ZIP。",
       },
       "zh-TW": {
-        name: "試算表資料匯出工具",
+        name: "Excel 與 Apple Numbers 資料匯出工具",
         description:
-          "將單張 Excel 工作表匯出為 CSV、TSV、JSON 或 Markdown，也可將所有工作表各自匯出為 CSV，打包成一個 ZIP 檔。在瀏覽器中預覽工作表或儲存格範圍。",
+          "將 Excel 工作表或 Apple Numbers 表格轉成 CSV、TSV、JSON 或 Markdown。預覽單一範圍，或將每個表格分別匯出為 CSV 並打包成 ZIP。",
       },
     },
   },

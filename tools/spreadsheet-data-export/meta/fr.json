@@ -1,4 +1,4 @@
 {
-  "name": "Exportateur de données de feuilles de calcul",
-  "description": "Exportez une feuille Excel en CSV, TSV, JSON ou Markdown, ou téléchargez toutes les feuilles en fichiers CSV séparés dans un ZIP. Prévisualisez une feuille ou une plage de cellules dans votre navigateur."
+  "name": "Exportateur de données Excel et Apple Numbers",
+  "description": "Convertissez des feuilles Excel ou des tableaux Apple Numbers en CSV, TSV, JSON ou Markdown. Prévisualisez une plage ou téléchargez chaque tableau en CSV distinct dans un ZIP."
 }

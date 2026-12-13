@@ -3564,7 +3564,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
-    name: "Pengeksport Data Hamparan",
+    name: "Pengeksport Data Excel dan Apple Numbers",
     slug: "spreadsheet-data-export",
   },
   {
