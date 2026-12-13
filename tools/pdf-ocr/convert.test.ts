@@ -8,7 +8,7 @@ import type { Worker } from "tesseract.js"
 
 vi.mock("@workspace/ocr-models/worker", () => ({ withOcrWorker: vi.fn() }))
 vi.mock("@workspace/pdf-reader/document", () => ({ openPdfDocument: vi.fn() }))
-vi.mock("pdfjs-dist", () => ({ AnnotationMode: { DISABLE: 0 } }))
+vi.mock("pdfjs-dist", () => ({ AnnotationMode: { DISABLE: 0 }, OPS: {} }))
 
 const open = vi.mocked(openPdfDocument)
 const startOcr = vi.mocked(withOcrWorker)
