@@ -3174,6 +3174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "random",
+    name: "גלגל בחירת שמות אקראית",
+    slug: "random-name-picker",
+  },
+  {
+    category: "random",
     name: "מחולל מספרים אקראיים",
     slug: "random-number-generator",
   },

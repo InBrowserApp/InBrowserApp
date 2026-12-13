@@ -3174,6 +3174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "random",
+    name: "Zufällige Namen auslosen – Glücksrad",
+    slug: "random-name-picker",
+  },
+  {
+    category: "random",
     name: "Zufallszahlengenerator",
     slug: "random-number-generator",
   },

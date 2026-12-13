@@ -3174,6 +3174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "random",
+    name: "랜덤 이름 뽑기 룰렛",
+    slug: "random-name-picker",
+  },
+  {
+    category: "random",
     name: "난수 생성기",
     slug: "random-number-generator",
   },

@@ -3174,6 +3174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "random",
+    name: "Rastgele İsim Çekme Çarkı",
+    slug: "random-name-picker",
+  },
+  {
+    category: "random",
     name: "Rastgele Sayı Üretici",
     slug: "random-number-generator",
   },

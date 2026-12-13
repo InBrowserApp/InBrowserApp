@@ -3174,6 +3174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "random",
+    name: "Roda Pemilih Nama Rawak",
+    slug: "random-name-picker",
+  },
+  {
+    category: "random",
     name: "Penjana nombor rawak",
     slug: "random-number-generator",
   },

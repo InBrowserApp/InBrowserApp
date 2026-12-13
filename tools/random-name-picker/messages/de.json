@@ -1,0 +1,16 @@
+{
+  "names": "Namen oder Optionen",
+  "count": "Einträge: {count}",
+  "hint": "Ein Eintrag pro Zeile. Jede Zeile hat dieselbe Chance, auch bei wiederholten Namen.",
+  "example": "Beispiel verwenden",
+  "clear": "Leeren",
+  "spin": "Rad drehen",
+  "again": "Erneut drehen",
+  "spinning": "Rad dreht sich…",
+  "selected": "Ausgewählt",
+  "remove": "Vom Rad entfernen",
+  "undo": "Entfernen rückgängig machen",
+  "copy": "Auswahl kopieren",
+  "copied": "Kopiert",
+  "empty": "Gib Namen ein oder probiere das Beispiel."
+}

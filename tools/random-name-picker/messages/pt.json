@@ -1,0 +1,16 @@
+{
+  "names": "Nomes ou opções",
+  "count": "Entradas: {count}",
+  "hint": "Uma entrada por linha. Cada linha tem a mesma chance, inclusive nomes repetidos.",
+  "example": "Usar exemplo",
+  "clear": "Limpar",
+  "spin": "Girar a roleta",
+  "again": "Girar novamente",
+  "spinning": "Girando…",
+  "selected": "Selecionado",
+  "remove": "Remover da roleta",
+  "undo": "Desfazer remoção",
+  "copy": "Copiar seleção",
+  "copied": "Copiado",
+  "empty": "Digite nomes ou experimente o exemplo."
+}

@@ -3174,6 +3174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "random",
+    name: "随机点名与抽奖转盘",
+    slug: "random-name-picker",
+  },
+  {
+    category: "random",
     name: "随机数生成器",
     slug: "random-number-generator",
   },

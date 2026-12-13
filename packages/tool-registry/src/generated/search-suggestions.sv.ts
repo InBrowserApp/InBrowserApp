@@ -3174,6 +3174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "random",
+    name: "Slumpa namn med ett snurrhjul",
+    slug: "random-name-picker",
+  },
+  {
+    category: "random",
     name: "Slumptalsgenerator",
     slug: "random-number-generator",
   },

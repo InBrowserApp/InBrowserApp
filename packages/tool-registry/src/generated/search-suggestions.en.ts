@@ -3174,6 +3174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "random",
+    name: "Random Name Picker Wheel",
+    slug: "random-name-picker",
+  },
+  {
+    category: "random",
     name: "Random Number Generator",
     slug: "random-number-generator",
   },

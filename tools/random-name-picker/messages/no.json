@@ -1,0 +1,16 @@
+{
+  "names": "Navn eller alternativer",
+  "count": "Oppføringer: {count}",
+  "hint": "Én oppføring per linje. Hver linje har lik sjanse, også gjentatte navn.",
+  "example": "Bruk eksempel",
+  "clear": "Tøm",
+  "spin": "Snurr hjulet",
+  "again": "Snurr på nytt",
+  "spinning": "Hjulet snurrer…",
+  "selected": "Valgt",
+  "remove": "Fjern fra hjulet",
+  "undo": "Angre fjerning",
+  "copy": "Kopier valget",
+  "copied": "Kopiert",
+  "empty": "Skriv inn navn eller prøv eksemplet."
+}

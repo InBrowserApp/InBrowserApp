@@ -58330,6 +58330,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "random-name-picker",
+    language: "ar",
+  },
+  {
+    slug: "random-name-picker",
+    language: "de",
+  },
+  {
+    slug: "random-name-picker",
+    language: "en",
+  },
+  {
+    slug: "random-name-picker",
+    language: "es",
+  },
+  {
+    slug: "random-name-picker",
+    language: "fr",
+  },
+  {
+    slug: "random-name-picker",
+    language: "he",
+  },
+  {
+    slug: "random-name-picker",
+    language: "hi",
+  },
+  {
+    slug: "random-name-picker",
+    language: "id",
+  },
+  {
+    slug: "random-name-picker",
+    language: "it",
+  },
+  {
+    slug: "random-name-picker",
+    language: "ja",
+  },
+  {
+    slug: "random-name-picker",
+    language: "ko",
+  },
+  {
+    slug: "random-name-picker",
+    language: "ms",
+  },
+  {
+    slug: "random-name-picker",
+    language: "nl",
+  },
+  {
+    slug: "random-name-picker",
+    language: "no",
+  },
+  {
+    slug: "random-name-picker",
+    language: "pl",
+  },
+  {
+    slug: "random-name-picker",
+    language: "pt",
+  },
+  {
+    slug: "random-name-picker",
+    language: "ru",
+  },
+  {
+    slug: "random-name-picker",
+    language: "sv",
+  },
+  {
+    slug: "random-name-picker",
+    language: "th",
+  },
+  {
+    slug: "random-name-picker",
+    language: "tr",
+  },
+  {
+    slug: "random-name-picker",
+    language: "vi",
+  },
+  {
+    slug: "random-name-picker",
+    language: "zh-CN",
+  },
+  {
+    slug: "random-name-picker",
+    language: "zh-TW",
+  },
+  {
     slug: "random-number-generator",
     language: "ar",
   },

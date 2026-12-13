@@ -1,0 +1,16 @@
+{
+  "names": "İsimler veya seçenekler",
+  "count": "Girdi: {count}",
+  "hint": "Her satıra bir girdi yazın. Tekrarlanan isimler dahil her satır eşit şansa sahiptir.",
+  "example": "Örneği kullan",
+  "clear": "Temizle",
+  "spin": "Çarkı çevir",
+  "again": "Yeniden çevir",
+  "spinning": "Çark dönüyor…",
+  "selected": "Seçilen",
+  "remove": "Çarktan kaldır",
+  "undo": "Kaldırmayı geri al",
+  "copy": "Seçimi kopyala",
+  "copied": "Kopyalandı",
+  "empty": "İsim girin veya örneği deneyin."
+}

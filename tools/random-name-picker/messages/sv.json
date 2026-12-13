@@ -1,0 +1,16 @@
+{
+  "names": "Namn eller alternativ",
+  "count": "Alternativ: {count}",
+  "hint": "Ett alternativ per rad. Varje rad har samma chans, även upprepade namn.",
+  "example": "Använd exempel",
+  "clear": "Rensa",
+  "spin": "Snurra hjulet",
+  "again": "Snurra igen",
+  "spinning": "Hjulet snurrar…",
+  "selected": "Valt",
+  "remove": "Ta bort från hjulet",
+  "undo": "Ångra borttagning",
+  "copy": "Kopiera valet",
+  "copied": "Kopierat",
+  "empty": "Ange namn eller prova exemplet."
+}
