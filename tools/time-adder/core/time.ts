@@ -29,7 +29,8 @@ export function sumDurations(input: string): Sum {
     if (!line) continue
     for (const piece of line.split(/(?=[+-])/)) {
       const value = parseTerm(piece.replace(/^[+-]/, "").trim())
-      if (value === null) return { status: "invalid", line: index + 1 }
+      if (value === null || !Number.isSafeInteger(value))
+        return { status: "invalid", line: index + 1 }
       seconds += piece.startsWith("-") ? -value : value
       if (!Number.isSafeInteger(seconds))
         return { status: "invalid", line: index + 1 }

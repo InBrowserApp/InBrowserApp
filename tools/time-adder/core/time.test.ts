@@ -35,6 +35,7 @@ describe("adding durations", () => {
     "12:",
     "3min",
     "9007199254740991s+1s",
+    "-9007199254740991s + 9007199254740993s",
   ])("preserves the line number for %s", (bad) => {
     expect(sumDurations("0s\n\n" + bad + "\n2:00")).toEqual({
       status: "invalid",

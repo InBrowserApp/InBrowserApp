@@ -30,25 +30,32 @@ test("loads a replaceable example and clears it without leaving stale results", 
   expect(copy.disabled).toBe(true)
 })
 
-test("blocks copying a partial sum and copies a corrected signed total with local decimals", async () => {
-  const clipboard = vi
-    .spyOn(navigator.clipboard, "writeText")
-    .mockResolvedValue()
-  render(<TimeAdder lang="de" messages={messages} />)
-  const field = screen.getByLabelText<HTMLTextAreaElement>(messages.input)
-  fireEvent.change(field, { target: { value: "1:30\n-27:75" } })
-  expect(screen.getByRole("alert").textContent).toContain("line 2")
-  expect(field.value).toBe("1:30\n-27:75")
-  expect(
-    screen.getByRole<HTMLButtonElement>("button", {
-      name: messages.copyDecimal,
-    }).disabled
-  ).toBe(true)
-  fireEvent.change(field, { target: { value: "1:30\n-27:45" } })
-  expect(screen.queryByRole("alert")).toBeNull()
-  fireEvent.click(screen.getByRole("button", { name: messages.copy }))
-  fireEvent.click(screen.getByRole("button", { name: messages.copyDecimal }))
-  await waitFor(() =>
-    expect(clipboard.mock.calls).toEqual([["-26:15:00"], ["-26,25"]])
-  )
-})
+test.each([
+  ["de", "-26,25"],
+  ["sv", "-26,25"],
+  ["he", "-26.25"],
+])(
+  "blocks a partial sum and copies a spreadsheet-ready signed total in %s",
+  async (lang, expected) => {
+    const clipboard = vi
+      .spyOn(navigator.clipboard, "writeText")
+      .mockResolvedValue()
+    render(<TimeAdder lang={lang} messages={messages} />)
+    const field = screen.getByLabelText<HTMLTextAreaElement>(messages.input)
+    fireEvent.change(field, { target: { value: "1:30\n-27:75" } })
+    expect(screen.getByRole("alert").textContent).toContain("line 2")
+    expect(field.value).toBe("1:30\n-27:75")
+    expect(
+      screen.getByRole<HTMLButtonElement>("button", {
+        name: messages.copyDecimal,
+      }).disabled
+    ).toBe(true)
+    fireEvent.change(field, { target: { value: "1:30\n-27:45" } })
+    expect(screen.queryByRole("alert")).toBeNull()
+    fireEvent.click(screen.getByRole("button", { name: messages.copy }))
+    fireEvent.click(screen.getByRole("button", { name: messages.copyDecimal }))
+    await waitFor(() =>
+      expect(clipboard.mock.calls).toEqual([["-26:15:00"], [expected]])
+    )
+  }
+)

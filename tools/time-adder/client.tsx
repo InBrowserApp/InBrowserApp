@@ -38,7 +38,11 @@ export default function TimeAdder({
   })
   const total = seconds === null ? "" : formatDuration(seconds)
   const hours = seconds === null ? "" : decimal.format(seconds / 3600)
-  const minutes = seconds === null ? "" : decimal.format(seconds / 60)
+  const values = {
+    decimal: hours,
+    minutes: seconds === null ? "" : decimal.format(seconds / 60),
+    seconds: seconds === null ? "" : decimal.format(seconds),
+  }
 
   return (
     <ToolPanelCard>
@@ -46,7 +50,7 @@ export default function TimeAdder({
         <div className="flex min-w-0 flex-col gap-2">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <FieldLabel htmlFor={id}>{m.input}</FieldLabel>
-            {text.trim() ? (
+            {result.status !== "empty" ? (
               <Button size="sm" variant="ghost" onClick={() => setText("")}>
                 <Eraser data-icon="inline-start" />
                 {m.clear}
@@ -104,24 +108,19 @@ export default function TimeAdder({
             className="w-fit"
           />
           <dl className="grid gap-2 border-t pt-3 text-sm tabular-nums">
-            {[
-              [m.decimal, hours],
-              [m.minutes, minutes],
-              [
-                m.seconds,
-                seconds?.toLocaleString(lang, { useGrouping: false }),
-              ],
-            ].map(([label, value]) => (
+            {(["decimal", "minutes", "seconds"] as const).map((key) => (
               <div
-                key={label}
+                key={key}
                 className="flex flex-wrap items-center justify-between gap-x-2"
               >
-                <dt className="text-muted-foreground">{label}</dt>
+                <dt className="text-muted-foreground">{m[key]}</dt>
                 <dd className="flex items-center gap-1 font-medium">
-                  <bdi>{value || "—"}</bdi>
-                  {label === m.decimal && (
+                  <bdi>{values[key] || "—"}</bdi>
+                  {key === "decimal" && (
                     <ToolCopyButton
-                      value={hours}
+                      value={hours
+                        .replace(/[\u061c\u200e\u200f]/g, "")
+                        .replace("−", "-")}
                       copyLabel={m.copyDecimal}
                       copiedLabel={m.copied}
                       size="icon-sm"
