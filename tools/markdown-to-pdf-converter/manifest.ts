@@ -7,6 +7,7 @@ export const tool = defineTool({
   tags: ["markdown", "md", "pdf", "document", "converter"],
   relatedGroups: ["markdown-publishing"],
   relatedTools: [
+    "pdf-to-markdown-converter",
     "markdown-previewer",
     "markdown-html-to-epub-converter",
     "pdf-viewer",

@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de PDF a Markdown",
+  "description": "Convierte texto seleccionable de PDF a Markdown en tu navegador. Recupera encabezados, párrafos y listas sencillas, y copia el resultado o descarga un archivo .md."
+}
