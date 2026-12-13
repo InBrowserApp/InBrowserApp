@@ -3174,6 +3174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "random",
+    name: "วงล้อสุ่มชื่อ",
+    slug: "random-name-picker",
+  },
+  {
+    category: "random",
     name: "ตัวสร้างตัวเลขสุ่ม",
     slug: "random-number-generator",
   },

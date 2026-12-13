@@ -1,0 +1,16 @@
+{
+  "names": "Nama atau pilihan",
+  "count": "Entri: {count}",
+  "hint": "Satu entri setiap baris. Setiap baris mempunyai peluang yang sama, termasuk nama berulang.",
+  "example": "Gunakan contoh",
+  "clear": "Kosongkan",
+  "spin": "Putar roda",
+  "again": "Putar lagi",
+  "spinning": "Sedang berputar…",
+  "selected": "Dipilih",
+  "remove": "Keluarkan daripada roda",
+  "undo": "Buat asal pembuangan",
+  "copy": "Salin pilihan",
+  "copied": "Disalin",
+  "empty": "Masukkan nama atau cuba contoh."
+}

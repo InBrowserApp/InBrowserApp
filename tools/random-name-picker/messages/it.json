@@ -1,0 +1,16 @@
+{
+  "names": "Nomi o opzioni",
+  "count": "Voci: {count}",
+  "hint": "Una voce per riga. Ogni riga ha la stessa probabilità, anche con nomi ripetuti.",
+  "example": "Usa esempio",
+  "clear": "Cancella",
+  "spin": "Gira la ruota",
+  "again": "Gira di nuovo",
+  "spinning": "La ruota gira…",
+  "selected": "Selezionato",
+  "remove": "Rimuovi dalla ruota",
+  "undo": "Annulla rimozione",
+  "copy": "Copia selezione",
+  "copied": "Copiato",
+  "empty": "Inserisci dei nomi o prova l’esempio."
+}

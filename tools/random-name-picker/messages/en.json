@@ -1,0 +1,16 @@
+{
+  "names": "Names or choices",
+  "count": "Entries: {count}",
+  "hint": "One entry per line. Each line has the same chance, including repeated names.",
+  "example": "Use example",
+  "clear": "Clear",
+  "spin": "Spin the wheel",
+  "again": "Spin again",
+  "spinning": "Spinning…",
+  "selected": "Selected",
+  "remove": "Remove from wheel",
+  "undo": "Undo removal",
+  "copy": "Copy selection",
+  "copied": "Copied",
+  "empty": "Enter names or try the example."
+}

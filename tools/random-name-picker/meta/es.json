@@ -1,0 +1,4 @@
+{
+  "name": "Ruleta de nombres aleatoria",
+  "description": "Pega nombres u opciones, gira la ruleta y consulta la opción elegida. Conserva todas las opciones para el siguiente sorteo o elimina la ganadora para no repetirla."
+}

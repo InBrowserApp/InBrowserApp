@@ -783,6 +783,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "random-date-generator": () => import("@tool/random-date-generator/page"),
   "random-isbn-generator": () => import("@tool/random-isbn-generator/page"),
   "random-name-generator": () => import("@tool/random-name-generator/page"),
+  "random-name-picker": () => import("@tool/random-name-picker/page"),
   "random-number-generator": () => import("@tool/random-number-generator/page"),
   "random-password-generator": () =>
     import("@tool/random-password-generator/page"),

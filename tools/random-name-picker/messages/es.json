@@ -1,0 +1,16 @@
+{
+  "names": "Nombres u opciones",
+  "count": "Opciones: {count}",
+  "hint": "Una opción por línea. Cada línea tiene la misma probabilidad, incluidos los nombres repetidos.",
+  "example": "Usar ejemplo",
+  "clear": "Borrar",
+  "spin": "Girar la ruleta",
+  "again": "Girar de nuevo",
+  "spinning": "Girando…",
+  "selected": "Seleccionado",
+  "remove": "Quitar de la ruleta",
+  "undo": "Deshacer eliminación",
+  "copy": "Copiar selección",
+  "copied": "Copiado",
+  "empty": "Introduce nombres o prueba el ejemplo."
+}

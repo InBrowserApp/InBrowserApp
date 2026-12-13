@@ -6,6 +6,7 @@ export const tool = defineTool({
   icon: "users-round",
   relatedGroups: ["random-selection"],
   relatedTools: [
+    "random-name-picker",
     "tournament-bracket-scheduler",
     "random-name-generator",
     "random-number-generator",

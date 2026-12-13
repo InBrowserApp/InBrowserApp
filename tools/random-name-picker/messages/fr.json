@@ -1,0 +1,16 @@
+{
+  "names": "Noms ou choix",
+  "count": "Entrées : {count}",
+  "hint": "Une entrée par ligne. Chaque ligne a la même chance, y compris les noms répétés.",
+  "example": "Utiliser l’exemple",
+  "clear": "Effacer",
+  "spin": "Tourner la roue",
+  "again": "Tourner à nouveau",
+  "spinning": "La roue tourne…",
+  "selected": "Sélection",
+  "remove": "Retirer de la roue",
+  "undo": "Annuler le retrait",
+  "copy": "Copier la sélection",
+  "copied": "Copié",
+  "empty": "Saisissez des noms ou essayez l’exemple."
+}

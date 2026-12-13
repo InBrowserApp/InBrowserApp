@@ -4,6 +4,7 @@ export const tool = defineTool({
   category: "random",
   relatedGroups: ["identity-test-data"],
   relatedTools: [
+    "random-name-picker",
     "random-team-generator",
     "test-email-address-generator",
     "random-phone-number-generator",

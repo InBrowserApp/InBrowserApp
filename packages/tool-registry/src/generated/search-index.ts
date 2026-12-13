@@ -81701,6 +81701,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "random-name-picker",
+    category: "random",
+    secondaryCategories: ["games"],
+    icon: "disc",
+    tags: [
+      "random name picker",
+      "spinning wheel",
+      "name wheel",
+      "random choice",
+      "raffle",
+      "classroom",
+      "draw names",
+    ],
+    locales: {
+      ar: {
+        name: "عجلة اختيار الأسماء العشوائية",
+        description:
+          "الصق أسماء أو خيارات وأدر العجلة لترى الاختيار. أبقِ الجميع في القرعة التالية أو أزل الفائز للاختيار دون تكرار.",
+      },
+      de: {
+        name: "Zufällige Namen auslosen – Glücksrad",
+        description:
+          "Füge Namen oder Optionen ein, drehe das Glücksrad und sieh die Auswahl. Belasse alle im nächsten Los oder entferne den Gewinner für eine Ziehung ohne Wiederholung.",
+      },
+      en: {
+        name: "Random Name Picker Wheel",
+        description:
+          "Paste names or choices, spin the wheel and see the selected entry. Keep everyone in the next draw or remove the winner to pick without repeats.",
+      },
+      es: {
+        name: "Ruleta de nombres aleatoria",
+        description:
+          "Pega nombres u opciones, gira la ruleta y consulta la opción elegida. Conserva todas las opciones para el siguiente sorteo o elimina la ganadora para no repetirla.",
+      },
+      fr: {
+        name: "Roue de tirage au sort de noms",
+        description:
+          "Collez des noms ou des choix, faites tourner la roue et découvrez l’entrée sélectionnée. Gardez toutes les options pour le prochain tirage ou retirez le gagnant pour éviter les répétitions.",
+      },
+      he: {
+        name: "גלגל בחירת שמות אקראית",
+        description:
+          "הדביקו שמות או אפשרויות, סובבו את הגלגל וראו מה נבחר. אפשר להשאיר את כולם להגרלה הבאה או להסיר את הזוכה כדי לבחור ללא חזרות.",
+      },
+      hi: {
+        name: "यादृच्छिक नाम चुनने का पहिया",
+        description:
+          "नाम या विकल्प चिपकाएँ, पहिया घुमाएँ और चुना गया नाम देखें। अगली बार सबको रखें या बिना दोहराव चुनने के लिए विजेता हटाएँ।",
+      },
+      id: {
+        name: "Roda Pengacak Nama",
+        description:
+          "Tempel nama atau pilihan, putar roda, dan lihat hasilnya. Pertahankan semua pilihan untuk putaran berikutnya atau hapus pemenang agar tidak terpilih lagi.",
+      },
+      it: {
+        name: "Ruota dei nomi casuale",
+        description:
+          "Incolla nomi o opzioni, gira la ruota e scopri la voce selezionata. Mantieni tutte le opzioni per il prossimo sorteggio oppure rimuovi il vincitore per evitare ripetizioni.",
+      },
+      ja: {
+        name: "名前ルーレット・ランダム抽選",
+        description:
+          "名前や選択肢を貼り付けてルーレットを回し、ランダムに抽選。全員を残して再抽選することも、当選した項目を除いて重複を防ぐこともできます。",
+      },
+      ko: {
+        name: "랜덤 이름 뽑기 룰렛",
+        description:
+          "이름이나 선택지를 붙여 넣고 룰렛을 돌려 무작위로 뽑으세요. 모두 남겨 다시 뽑거나 당첨 항목을 제거해 중복을 피할 수 있습니다.",
+      },
+      ms: {
+        name: "Roda Pemilih Nama Rawak",
+        description:
+          "Tampal nama atau pilihan, putar roda dan lihat pilihan yang terpilih. Kekalkan semua untuk cabutan seterusnya atau keluarkan pemenang supaya tidak dipilih lagi.",
+      },
+      nl: {
+        name: "Willekeurige naam kiezen met een rad",
+        description:
+          "Plak namen of opties, draai aan het rad en bekijk de keuze. Laat iedereen meedoen aan de volgende trekking of verwijder de winnaar om zonder herhaling te kiezen.",
+      },
+      no: {
+        name: "Trekk tilfeldige navn med lykkehjul",
+        description:
+          "Lim inn navn eller alternativer, snurr hjulet og se hva som ble valgt. Behold alle i neste trekning eller fjern vinneren for å trekke uten gjentakelser.",
+      },
+      pl: {
+        name: "Koło losujące imiona",
+        description:
+          "Wklej imiona lub opcje, zakręć kołem i zobacz wynik. Pozostaw wszystkich w kolejnym losowaniu lub usuń zwycięzcę, aby losować bez powtórzeń.",
+      },
+      pt: {
+        name: "Roleta de nomes aleatórios",
+        description:
+          "Cole nomes ou opções, gire a roleta e veja a opção selecionada. Mantenha todos no próximo sorteio ou remova o vencedor para não repeti-lo.",
+      },
+      ru: {
+        name: "Колесо случайного выбора имени",
+        description:
+          "Вставьте имена или варианты, вращайте колесо и смотрите результат. Оставьте всех для следующего розыгрыша или удалите победителя, чтобы выбирать без повторов.",
+      },
+      sv: {
+        name: "Slumpa namn med ett snurrhjul",
+        description:
+          "Klistra in namn eller alternativ, snurra hjulet och se vad som valts. Behåll alla i nästa dragning eller ta bort vinnaren för att välja utan upprepningar.",
+      },
+      th: {
+        name: "วงล้อสุ่มชื่อ",
+        description:
+          "วางรายชื่อหรือตัวเลือกแล้วหมุนวงล้อเพื่อสุ่มเลือก เก็บทุกตัวเลือกไว้สุ่มต่อหรือนำรายการที่เลือกออกเพื่อไม่ให้ซ้ำ",
+      },
+      tr: {
+        name: "Rastgele İsim Çekme Çarkı",
+        description:
+          "İsimleri veya seçenekleri yapıştırın, çarkı çevirin ve seçilen girdiyi görün. Sonraki çekilişte herkesi tutun veya tekrar çıkmaması için kazananı kaldırın.",
+      },
+      vi: {
+        name: "Vòng quay chọn tên ngẫu nhiên",
+        description:
+          "Dán tên hoặc lựa chọn, quay vòng và xem kết quả. Giữ mọi người cho lượt tiếp theo hoặc xóa người được chọn để tránh lặp lại.",
+      },
+      "zh-CN": {
+        name: "随机点名与抽奖转盘",
+        description:
+          "粘贴名单即可随机点名、抽奖或决定出场顺序。每轮可保留或移除抽中的名字，误删也能撤销。",
+      },
+      "zh-TW": {
+        name: "隨機抽籤轉盤",
+        description:
+          "貼上姓名或選項，轉動轉盤隨機抽取。可保留所有選項繼續抽籤，或移除抽中項目以避免重複抽取。",
+      },
+    },
+  },
+  {
     slug: "random-number-generator",
     category: "random",
     secondaryCategories: ["math"],

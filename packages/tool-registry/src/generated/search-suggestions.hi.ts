@@ -3174,6 +3174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "random",
+    name: "यादृच्छिक नाम चुनने का पहिया",
+    slug: "random-name-picker",
+  },
+  {
+    category: "random",
     name: "रैंडम नंबर जनरेटर",
     slug: "random-number-generator",
   },

@@ -3174,6 +3174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "random",
+    name: "Roda Pengacak Nama",
+    slug: "random-name-picker",
+  },
+  {
+    category: "random",
     name: "Generator angka acak",
     slug: "random-number-generator",
   },

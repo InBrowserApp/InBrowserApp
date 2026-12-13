@@ -3174,6 +3174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "random",
+    name: "Trekk tilfeldige navn med lykkehjul",
+    slug: "random-name-picker",
+  },
+  {
+    category: "random",
     name: "Tilfeldig tallgenerator",
     slug: "random-number-generator",
   },

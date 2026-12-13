@@ -1,0 +1,16 @@
+{
+  "names": "Namen of opties",
+  "count": "Items: {count}",
+  "hint": "Eén item per regel. Elke regel heeft evenveel kans, ook bij herhaalde namen.",
+  "example": "Voorbeeld gebruiken",
+  "clear": "Wissen",
+  "spin": "Draai aan het rad",
+  "again": "Opnieuw draaien",
+  "spinning": "Rad draait…",
+  "selected": "Gekozen",
+  "remove": "Van het rad verwijderen",
+  "undo": "Verwijderen ongedaan maken",
+  "copy": "Keuze kopiëren",
+  "copied": "Gekopieerd",
+  "empty": "Voer namen in of probeer het voorbeeld."
+}

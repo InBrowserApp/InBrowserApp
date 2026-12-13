@@ -1,0 +1,16 @@
+{
+  "names": "Tên hoặc lựa chọn",
+  "count": "Mục: {count}",
+  "hint": "Mỗi dòng một mục. Mỗi dòng có cơ hội như nhau, kể cả các tên lặp lại.",
+  "example": "Dùng ví dụ",
+  "clear": "Xóa",
+  "spin": "Quay vòng",
+  "again": "Quay lại",
+  "spinning": "Đang quay…",
+  "selected": "Đã chọn",
+  "remove": "Xóa khỏi vòng quay",
+  "undo": "Hoàn tác xóa",
+  "copy": "Sao chép lựa chọn",
+  "copied": "Đã sao chép",
+  "empty": "Nhập tên hoặc thử ví dụ."
+}

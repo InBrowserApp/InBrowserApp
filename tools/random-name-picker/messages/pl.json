@@ -1,0 +1,16 @@
+{
+  "names": "Imiona lub opcje",
+  "count": "Wpisy: {count}",
+  "hint": "Jeden wpis w wierszu. Każdy wiersz ma taką samą szansę, również powtórzone imiona.",
+  "example": "Użyj przykładu",
+  "clear": "Wyczyść",
+  "spin": "Zakręć kołem",
+  "again": "Zakręć ponownie",
+  "spinning": "Koło się kręci…",
+  "selected": "Wylosowano",
+  "remove": "Usuń z koła",
+  "undo": "Cofnij usunięcie",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "empty": "Wpisz imiona lub wypróbuj przykład."
+}
