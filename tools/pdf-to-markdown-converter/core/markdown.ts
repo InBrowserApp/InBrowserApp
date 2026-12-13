@@ -1,6 +1,6 @@
 import type { PdfReflowBlock } from "@workspace/pdf-reader/text-layout"
 
-const marker = /^(?:[•◦▪‣●*+-]|(\d{1,3})[.)])\s+/
+const marker = /^(?:[•◦▪‣●*]|[+-](?!\s+[\p{Nd}\p{Sc}])|(\d{1,3})[.)])\s+/u
 export function startsItem(line: string) {
   return marker.test(line)
 }
@@ -9,8 +9,11 @@ function literal(text: string) {
   return text
     .replace(/[\r\n]+/g, " ")
     .replace(/&(?=#?\w+;)/g, "&amp;")
-    .replace(/[\\`*_[\]<>|~]/g, "\\$&")
-    .replace(/^([#+=-])/, "\\$1")
+    .replace(/[\\`*_[\]<>|~#]/g, "\\$&")
+    .replace(/\b(https?|ftp):/gi, "$1&#58;")
+    .replace(/\b(www)\./gi, "$1&#46;")
+    .replace(/@/g, "&#64;")
+    .replace(/^([+=-])/, "\\$1")
     .replace(/^(\d+)([.)])(?=\s)/, "$1\\$2")
 }
 
@@ -37,12 +40,15 @@ export function pageMarkdown(blocks: PdfReflowBlock[], firstPage: boolean) {
 }
 
 export function markdown(pages: string[], markers: boolean) {
-  return (
-    pages
-      .map((page, i) =>
-        markers ? `<!-- page: ${i + 1} -->\n\n${page}`.trimEnd() : page
-      )
-      .filter(Boolean)
-      .join("\n\n") + "\n"
-  )
+  const parts: string[] = []
+  let endsOrdered = false
+  for (const [i, page] of pages.entries()) {
+    if (markers) parts.push(`<!-- page: ${i + 1} -->`)
+    if (!page) continue
+    // A blank line alone continues the preceding ordered list in CommonMark.
+    if (!markers && endsOrdered && /^\d+\. /.test(page)) parts.push("<!-- -->")
+    parts.push(page)
+    endsOrdered = /^\d+\. /.test(page.slice(page.lastIndexOf("\n") + 1))
+  }
+  return parts.join("\n\n") + "\n"
 }

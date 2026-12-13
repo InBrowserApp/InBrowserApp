@@ -9,22 +9,32 @@ vi.mock("pdfjs-dist", () => ({
   OPS: { paintImageXObject: 42 },
 }))
 
-function page(str: string, image = false) {
+function page(str: string, image = false, y = 0) {
   return {
     cleanup: vi.fn(),
     getTextContent: async () => ({
-      items: [{ str, dir: "ltr", height: 12, transform: [12, 0, 0, 12, 0, 0] }],
+      items: [
+        { str: "", height: 0, transform: [1, 0, 0, 1, 0, 0] },
+        { type: "tag" },
+        { str, dir: "ltr", height: 12, transform: [12, 0, 0, 12, 0, 0] },
+      ],
     }),
-    getViewport: () => ({ convertToViewportPoint: () => [0, 0] }),
+    getViewport: () => ({ height: 800, convertToViewportPoint: () => [0, y] }),
     getOperatorList: async () => ({ fnArray: image ? [42] : [] }),
   } as unknown as PDFPageProxy
 }
 it("flags scans, preserves a numeric page without images and releases each page", async () => {
-  const pages = [page(""), page("2", true), page("42"), page("正文")]
+  const pages = [
+    page(""),
+    page("2", true, 780),
+    page("2026", true, 400),
+    page("42"),
+    page("正文"),
+  ]
   const destroy = vi.fn(async () => {})
   open.mockReturnValue({
     promise: Promise.resolve({
-      numPages: 4,
+      numPages: 5,
       getPage: async (n: number) => pages[n - 1],
     }),
     destroy,
@@ -35,8 +45,11 @@ it("flags scans, preserves a numeric page without images and releases each page"
     new AbortController().signal,
     progress
   )
-  expect(result).toEqual({ pages: ["", "", "42", "正文"], skipped: [1, 2] })
-  expect(progress).toHaveBeenLastCalledWith(4, 4)
+  expect(result).toEqual({
+    pages: ["", "", "2026", "42", "正文"],
+    skipped: [1, 2],
+  })
+  expect(progress).toHaveBeenLastCalledWith(5, 5)
   for (const p of pages) expect(p.cleanup).toHaveBeenCalledOnce()
   expect(destroy).toHaveBeenCalledOnce()
 })

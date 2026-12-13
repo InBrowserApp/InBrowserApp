@@ -20,12 +20,20 @@ export async function convert(
       const page = await wait(pdf.getPage(i))
       try {
         const content = await wait(page.getTextContent())
-        const blocks = reflowPdfText(
-          content,
-          page.getViewport({ scale: 1 }),
-          startsItem
-        )
-        if (!blocks.length || (await isNumberedScan(page, blocks, wait))) {
+        const viewport = page.getViewport({ scale: 1 })
+        const blocks = reflowPdfText(content, viewport, startsItem)
+        // A solitary year on a cover with a logo is still meaningful text.
+        const numberedScan =
+          (await isNumberedScan(page, blocks, wait)) &&
+          content.items.some((item) => {
+            if (!("str" in item) || !item.str.trim()) return false
+            const y = viewport.convertToViewportPoint(
+              item.transform[4]!,
+              item.transform[5]!
+            )[1]!
+            return y < viewport.height * 0.12 || y > viewport.height * 0.88
+          })
+        if (!blocks.length || numberedScan) {
           skipped.push(i)
           pages.push("")
         } else pages.push(pageMarkdown(blocks, pages.length === skipped.length))

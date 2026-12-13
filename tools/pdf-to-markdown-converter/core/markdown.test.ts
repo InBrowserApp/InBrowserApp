@@ -52,3 +52,31 @@ it("separates different list styles", () => {
     )
   ).toBe("- Red\n\n1. Green")
 })
+
+it("keeps signed amounts, hashes, URLs and email addresses literal after rendering", () => {
+  const md = pageMarkdown(
+    [
+      { kind: "heading", text: "Rates ###" },
+      { kind: "paragraph", text: "+ 25" },
+      { kind: "paragraph", text: "- 40" },
+      {
+        kind: "paragraph",
+        text: "<https://example.com/a_b> www.example.com hi@example.com",
+      },
+    ],
+    true
+  )
+  const html = marked.parse(md, { async: false })
+  expect(html).toContain("<h1>Rates ###</h1>")
+  expect(html).toContain("+ 25")
+  expect(html).toContain("- 40")
+  expect(html).toContain("https://example.com/a_b")
+  expect(html).toContain("www.example.com hi@example.com")
+  expect(html).not.toMatch(/<li>|<a /)
+})
+it("separates ordered lists across pages, even with a blank page between them", () => {
+  const page = "1. One\n2. Two"
+  const result = markdown([page, "", page], false)
+  expect(marked.parse(result, { async: false }).match(/<ol>/g)).toHaveLength(2)
+  expect(markdown([page, "Closing remarks"], false)).not.toContain("<!--")
+})
