@@ -3789,6 +3789,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Tijdcalculator – tijdsduren optellen en aftrekken",
+    slug: "time-adder",
+  },
+  {
+    category: "time",
     name: "Tijdsverschilcalculator",
     slug: "time-diff-calculator",
   },

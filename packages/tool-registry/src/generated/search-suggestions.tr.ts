@@ -3789,6 +3789,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Süre Hesaplayıcı: Süreleri Topla ve Çıkar",
+    slug: "time-adder",
+  },
+  {
+    category: "time",
     name: "Zaman farkı hesaplayıcısı",
     slug: "time-diff-calculator",
   },

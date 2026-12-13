@@ -3789,6 +3789,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Tidsräknare – addera och subtrahera tidslängder",
+    slug: "time-adder",
+  },
+  {
+    category: "time",
     name: "Tidsdifferenskalkylator",
     slug: "time-diff-calculator",
   },

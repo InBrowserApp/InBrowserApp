@@ -3789,6 +3789,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Kalkulator Masa: Tambah dan Tolak Tempoh",
+    slug: "time-adder",
+  },
+  {
+    category: "time",
     name: "Kalkulator perbezaan masa",
     slug: "time-diff-calculator",
   },

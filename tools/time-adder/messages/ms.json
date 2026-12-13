@@ -1,0 +1,14 @@
+{
+  "input": "Tempoh",
+  "hint": "Masukkan satu tempoh setiap baris atau gunakan + dan −. Tulis 1:30 untuk 1 jam 30 minit, atau 90s untuk 90 saat.",
+  "example": "Gunakan contoh",
+  "clear": "Kosongkan",
+  "invalid": "Semak baris {line}. Cuba 1:30, 0:01:30 atau 90s. Minit dan saat selepas titik bertindih mesti kurang daripada 60.",
+  "total": "Jumlah masa",
+  "decimal": "Jam perpuluhan",
+  "minutes": "Jumlah minit",
+  "seconds": "Jumlah saat",
+  "copy": "Salin jumlah",
+  "copyDecimal": "Salin jam perpuluhan",
+  "copied": "Disalin"
+}

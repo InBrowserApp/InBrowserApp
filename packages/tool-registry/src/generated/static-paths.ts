@@ -69646,6 +69646,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "time-adder",
+    language: "ar",
+  },
+  {
+    slug: "time-adder",
+    language: "de",
+  },
+  {
+    slug: "time-adder",
+    language: "en",
+  },
+  {
+    slug: "time-adder",
+    language: "es",
+  },
+  {
+    slug: "time-adder",
+    language: "fr",
+  },
+  {
+    slug: "time-adder",
+    language: "he",
+  },
+  {
+    slug: "time-adder",
+    language: "hi",
+  },
+  {
+    slug: "time-adder",
+    language: "id",
+  },
+  {
+    slug: "time-adder",
+    language: "it",
+  },
+  {
+    slug: "time-adder",
+    language: "ja",
+  },
+  {
+    slug: "time-adder",
+    language: "ko",
+  },
+  {
+    slug: "time-adder",
+    language: "ms",
+  },
+  {
+    slug: "time-adder",
+    language: "nl",
+  },
+  {
+    slug: "time-adder",
+    language: "no",
+  },
+  {
+    slug: "time-adder",
+    language: "pl",
+  },
+  {
+    slug: "time-adder",
+    language: "pt",
+  },
+  {
+    slug: "time-adder",
+    language: "ru",
+  },
+  {
+    slug: "time-adder",
+    language: "sv",
+  },
+  {
+    slug: "time-adder",
+    language: "th",
+  },
+  {
+    slug: "time-adder",
+    language: "tr",
+  },
+  {
+    slug: "time-adder",
+    language: "vi",
+  },
+  {
+    slug: "time-adder",
+    language: "zh-CN",
+  },
+  {
+    slug: "time-adder",
+    language: "zh-TW",
+  },
+  {
     slug: "time-diff-calculator",
     language: "ar",
   },

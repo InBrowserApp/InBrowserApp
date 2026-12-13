@@ -3789,6 +3789,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Kalkulator czasu – dodawanie i odejmowanie okresów",
+    slug: "time-adder",
+  },
+  {
+    category: "time",
     name: "Kalkulator różnicy czasu",
     slug: "time-diff-calculator",
   },

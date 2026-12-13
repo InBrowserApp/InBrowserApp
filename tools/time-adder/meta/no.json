@@ -1,0 +1,4 @@
+{
+  "name": "Tidskalkulator – legg sammen og trekk fra tidslengder",
+  "description": "Legg sammen timer, minutter og sekunder eller trekk fra pauser. Lim inn en liste med tidslengder og kopier summen som timer, minutter og sekunder eller desimaltimer, også over 24 timer."
+}

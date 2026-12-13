@@ -3789,6 +3789,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Zeitrechner – Zeiten addieren und subtrahieren",
+    slug: "time-adder",
+  },
+  {
+    category: "time",
     name: "Zeitdifferenz-Rechner",
     slug: "time-diff-calculator",
   },

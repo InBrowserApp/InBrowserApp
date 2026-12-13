@@ -3789,6 +3789,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "시간 더하기·빼기 계산기",
+    slug: "time-adder",
+  },
+  {
+    category: "time",
     name: "시간 차이 계산기",
     slug: "time-diff-calculator",
   },

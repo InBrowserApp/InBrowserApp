@@ -1,0 +1,14 @@
+{
+  "input": "Tijdsduren",
+  "hint": "Voer één tijdsduur per regel in of gebruik + en −. Schrijf 1:30 voor 1 uur en 30 minuten of 90s voor 90 seconden.",
+  "example": "Voorbeeld gebruiken",
+  "clear": "Wissen",
+  "invalid": "Controleer regel {line}. Probeer 1:30, 0:01:30 of 90s. Minuten en seconden na een dubbele punt moeten kleiner zijn dan 60.",
+  "total": "Totale tijd",
+  "decimal": "Decimale uren",
+  "minutes": "Totaal minuten",
+  "seconds": "Totaal seconden",
+  "copy": "Totaal kopiëren",
+  "copyDecimal": "Decimale uren kopiëren",
+  "copied": "Gekopieerd"
+}

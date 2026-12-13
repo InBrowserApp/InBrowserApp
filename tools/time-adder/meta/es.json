@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de tiempo: sumar y restar duraciones",
+  "description": "Suma horas, minutos y segundos o resta pausas. Pega una lista de duraciones y copia el total en horas, minutos y segundos o en horas decimales, incluso si supera las 24 horas."
+}

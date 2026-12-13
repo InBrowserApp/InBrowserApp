@@ -1,0 +1,14 @@
+{
+  "input": "Czas trwania",
+  "hint": "Wpisz jeden czas trwania w wierszu lub użyj + i −. Wpisz 1:30 dla 1 godziny i 30 minut albo 90s dla 90 sekund.",
+  "example": "Użyj przykładu",
+  "clear": "Wyczyść",
+  "invalid": "Sprawdź wiersz {line}. Spróbuj 1:30, 0:01:30 lub 90s. Minuty i sekundy po dwukropku muszą być mniejsze niż 60.",
+  "total": "Łączny czas",
+  "decimal": "Godziny dziesiętne",
+  "minutes": "Łącznie minut",
+  "seconds": "Łącznie sekund",
+  "copy": "Kopiuj sumę",
+  "copyDecimal": "Kopiuj godziny dziesiętne",
+  "copied": "Skopiowano"
+}

@@ -3789,6 +3789,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Time Calculator – Add and Subtract Durations",
+    slug: "time-adder",
+  },
+  {
+    category: "time",
     name: "Time Difference Calculator",
     slug: "time-diff-calculator",
   },

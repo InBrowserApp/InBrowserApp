@@ -1,0 +1,14 @@
+{
+  "input": "Zeitspannen",
+  "hint": "Gib eine Zeitspanne pro Zeile ein oder verwende + und −. Schreibe 1:30 für 1 Stunde 30 Minuten oder 90s für 90 Sekunden.",
+  "example": "Beispiel verwenden",
+  "clear": "Leeren",
+  "invalid": "Prüfe Zeile {line}. Versuche 1:30, 0:01:30 oder 90s. Minuten und Sekunden nach einem Doppelpunkt müssen kleiner als 60 sein.",
+  "total": "Gesamtzeit",
+  "decimal": "Dezimalstunden",
+  "minutes": "Minuten insgesamt",
+  "seconds": "Sekunden insgesamt",
+  "copy": "Summe kopieren",
+  "copyDecimal": "Dezimalstunden kopieren",
+  "copied": "Kopiert"
+}

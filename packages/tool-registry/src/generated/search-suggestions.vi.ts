@@ -3789,6 +3789,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Máy tính cộng trừ thời gian",
+    slug: "time-adder",
+  },
+  {
+    category: "time",
     name: "Trình tính chênh lệch thời gian",
     slug: "time-diff-calculator",
   },

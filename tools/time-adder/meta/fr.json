@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de temps : additionner et soustraire des durées",
+  "description": "Additionnez des heures, minutes et secondes ou déduisez des pauses. Collez une liste de durées et copiez le total en heures, minutes et secondes ou en heures décimales, même au-delà de 24 heures."
+}

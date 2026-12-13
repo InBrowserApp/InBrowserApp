@@ -1,0 +1,14 @@
+{
+  "input": "Thời lượng",
+  "hint": "Nhập một thời lượng mỗi dòng hoặc dùng + và −. Nhập 1:30 cho 1 giờ 30 phút hoặc 90s cho 90 giây.",
+  "example": "Dùng ví dụ",
+  "clear": "Xóa",
+  "invalid": "Kiểm tra dòng {line}. Thử 1:30, 0:01:30 hoặc 90s. Phút và giây sau dấu hai chấm phải nhỏ hơn 60.",
+  "total": "Tổng thời gian",
+  "decimal": "Giờ thập phân",
+  "minutes": "Tổng số phút",
+  "seconds": "Tổng số giây",
+  "copy": "Sao chép tổng",
+  "copyDecimal": "Sao chép giờ thập phân",
+  "copied": "Đã sao chép"
+}

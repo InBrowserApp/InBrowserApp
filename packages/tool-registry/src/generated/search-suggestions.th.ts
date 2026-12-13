@@ -3789,6 +3789,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "เครื่องคำนวณบวกและลบเวลา",
+    slug: "time-adder",
+  },
+  {
+    category: "time",
     name: "เครื่องคำนวณความต่างของเวลา",
     slug: "time-diff-calculator",
   },

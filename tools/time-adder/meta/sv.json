@@ -1,0 +1,4 @@
+{
+  "name": "Tidsräknare – addera och subtrahera tidslängder",
+  "description": "Addera timmar, minuter och sekunder eller dra av raster. Klistra in en lista med tidslängder och kopiera summan som timmar, minuter och sekunder eller decimaltimmar, även över 24 timmar."
+}

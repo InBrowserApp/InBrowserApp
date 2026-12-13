@@ -3789,6 +3789,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Калькулятор времени — сложение и вычитание длительностей",
+    slug: "time-adder",
+  },
+  {
+    category: "time",
     name: "Калькулятор разницы во времени",
     slug: "time-diff-calculator",
   },

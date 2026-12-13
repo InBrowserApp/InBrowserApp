@@ -1,0 +1,14 @@
+{
+  "input": "Durate",
+  "hint": "Inserisci una durata per riga o usa + e −. Scrivi 1:30 per 1 ora e 30 minuti oppure 90s per 90 secondi.",
+  "example": "Usa esempio",
+  "clear": "Cancella",
+  "invalid": "Controlla la riga {line}. Prova 1:30, 0:01:30 o 90s. Minuti e secondi dopo i due punti devono essere inferiori a 60.",
+  "total": "Tempo totale",
+  "decimal": "Ore decimali",
+  "minutes": "Minuti totali",
+  "seconds": "Secondi totali",
+  "copy": "Copia totale",
+  "copyDecimal": "Copia ore decimali",
+  "copied": "Copiato"
+}

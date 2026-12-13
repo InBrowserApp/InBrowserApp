@@ -3789,6 +3789,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "時間の足し算・引き算計算ツール",
+    slug: "time-adder",
+  },
+  {
+    category: "time",
     name: "時間差計算ツール",
     slug: "time-diff-calculator",
   },
