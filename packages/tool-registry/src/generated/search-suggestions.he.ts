@@ -1714,6 +1714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "חילוץ טקסט מ־HWP ו־HWPX",
+    slug: "hwp-text-extractor",
+  },
+  {
+    category: "document",
     name: "המרת HWP ו־HWPX לתמונות",
     slug: "hwp-to-image-converter",
   },

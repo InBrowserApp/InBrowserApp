@@ -24,6 +24,20 @@ test.each(["hwp", "hwpx"])(
     const doc = new HwpDocument(bytes)
     try {
       expect(doc.pageCount()).toBe(2)
+      const extracted = JSON.parse(doc.getTextFileUnicode()) as string
+      expect(extracted.split(/\r?\n/)).toEqual([
+        "강변 현장 기록 · River survey",
+        "한글과 English — 2026년 10월 9일",
+        "현장 측정 / Field measurements",
+        "지점 / Site",
+        "기온 / °C",
+        "상류 North",
+        "18.4",
+        "하류 South",
+        "19.2",
+        "",
+        "원본 테스트 문서. Embedded illustration.",
+      ])
       const svg = doc.renderPageSvg(0)
       const text = [...svg.matchAll(/<text\b[^>]*>(.*?)<\/text>/gs)]
         .map((match) => match[1])
@@ -53,6 +67,7 @@ test("actual WASM retains all 1001 explicit HWPX pages", () => {
   const doc = new HwpDocument(zipSync(files))
   try {
     expect(doc.pageCount()).toBe(1001)
+    expect(JSON.parse(doc.getTextFileUnicode())).toContain("Page 1001")
     expect(doc.renderPageSvg(1000)).toContain("<text")
   } finally {
     doc.free()

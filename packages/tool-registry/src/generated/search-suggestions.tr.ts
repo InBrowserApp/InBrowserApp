@@ -1714,6 +1714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "HWP / HWPX Metin Çıkarıcı",
+    slug: "hwp-text-extractor",
+  },
+  {
+    category: "document",
     name: "HWP / HWPX’ten Görsele Dönüştürücü",
     slug: "hwp-to-image-converter",
   },

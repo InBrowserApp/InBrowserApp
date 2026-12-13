@@ -1,0 +1,4 @@
+{
+  "name": "Text aus HWP und HWPX extrahieren",
+  "description": "Extrahiere koreanischen und mehrsprachigen Text aus Hangul-Dokumenten im Browser. Prüfe und kopiere den Text oder lade eine UTF-8-TXT-Datei herunter."
+}

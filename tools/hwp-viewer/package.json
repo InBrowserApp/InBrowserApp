@@ -5,6 +5,7 @@
   "type": "module",
   "exports": {
     "./manifest": "./manifest.ts",
+    "./engine": "./engine.ts",
     "./document": "./use-document.ts",
     "./page": "./index.astro"
   },
