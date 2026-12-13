@@ -2593,6 +2593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mp3-tag-editor",
   },
   {
+    category: "video",
+    name: "MP4 字幕擷取工具",
+    slug: "mp4-subtitle-extractor",
+  },
+  {
     category: "audio",
     name: "MP4 轉 MP3",
     slug: "mp4-to-mp3-converter",

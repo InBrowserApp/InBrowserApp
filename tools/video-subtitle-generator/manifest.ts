@@ -22,6 +22,7 @@ export const tool = defineTool({
   ],
   relatedGroups: ["video-subtitles", "speech-transcription"],
   relatedTools: [
+    "mp4-subtitle-extractor",
     "burn-subtitles-into-video",
     "subtitle-converter",
     "audio-to-text",

@@ -2593,6 +2593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mp3-tag-editor",
   },
   {
+    category: "video",
+    name: "Untertitel aus MP4 extrahieren",
+    slug: "mp4-subtitle-extractor",
+  },
+  {
     category: "audio",
     name: "MP4 in MP3 umwandeln",
     slug: "mp4-to-mp3-converter",

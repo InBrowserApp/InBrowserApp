@@ -47658,6 +47658,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mp4-subtitle-extractor",
+    language: "ar",
+  },
+  {
+    slug: "mp4-subtitle-extractor",
+    language: "de",
+  },
+  {
+    slug: "mp4-subtitle-extractor",
+    language: "en",
+  },
+  {
+    slug: "mp4-subtitle-extractor",
+    language: "es",
+  },
+  {
+    slug: "mp4-subtitle-extractor",
+    language: "fr",
+  },
+  {
+    slug: "mp4-subtitle-extractor",
+    language: "he",
+  },
+  {
+    slug: "mp4-subtitle-extractor",
+    language: "hi",
+  },
+  {
+    slug: "mp4-subtitle-extractor",
+    language: "id",
+  },
+  {
+    slug: "mp4-subtitle-extractor",
+    language: "it",
+  },
+  {
+    slug: "mp4-subtitle-extractor",
+    language: "ja",
+  },
+  {
+    slug: "mp4-subtitle-extractor",
+    language: "ko",
+  },
+  {
+    slug: "mp4-subtitle-extractor",
+    language: "ms",
+  },
+  {
+    slug: "mp4-subtitle-extractor",
+    language: "nl",
+  },
+  {
+    slug: "mp4-subtitle-extractor",
+    language: "no",
+  },
+  {
+    slug: "mp4-subtitle-extractor",
+    language: "pl",
+  },
+  {
+    slug: "mp4-subtitle-extractor",
+    language: "pt",
+  },
+  {
+    slug: "mp4-subtitle-extractor",
+    language: "ru",
+  },
+  {
+    slug: "mp4-subtitle-extractor",
+    language: "sv",
+  },
+  {
+    slug: "mp4-subtitle-extractor",
+    language: "th",
+  },
+  {
+    slug: "mp4-subtitle-extractor",
+    language: "tr",
+  },
+  {
+    slug: "mp4-subtitle-extractor",
+    language: "vi",
+  },
+  {
+    slug: "mp4-subtitle-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "mp4-subtitle-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "mp4-to-mp3-converter",
     language: "ar",
   },

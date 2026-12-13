@@ -66712,6 +66712,143 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "mp4-subtitle-extractor",
+    category: "video",
+    secondaryCategories: ["text"],
+    icon: "captions",
+    tags: [
+      "mp4",
+      "mov",
+      "m4v",
+      "subtitles",
+      "extract",
+      "soft subtitles",
+      "closed captions",
+      "srt",
+      "webvtt",
+      "vtt",
+      "tx3g",
+      "mov_text",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج الترجمة من MP4",
+        description:
+          "استخرج مسارات الترجمة النصية المضمّنة في فيديو MP4 أو M4V أو MOV. اختر اللغة وعاين الترجمة ونزّل ملف SRT أو WebVTT في المتصفح.",
+      },
+      de: {
+        name: "Untertitel aus MP4 extrahieren",
+        description:
+          "Extrahiere eingebettete Textuntertitel aus MP4-, M4V- oder MOV-Videos. Wähle eine Sprache, prüfe die Untertitel und lade SRT- oder WebVTT-Dateien im Browser herunter.",
+      },
+      en: {
+        name: "MP4 Subtitle Extractor",
+        description:
+          "Extract embedded text subtitles from MP4, M4V or MOV videos. Choose a language, preview the captions and download SRT or WebVTT files in your browser.",
+      },
+      es: {
+        name: "Extraer subtítulos de MP4",
+        description:
+          "Extrae subtítulos de texto integrados en vídeos MP4, M4V o MOV. Elige un idioma, previsualiza los subtítulos y descarga archivos SRT o WebVTT en tu navegador.",
+      },
+      fr: {
+        name: "Extraire les sous-titres d’un MP4",
+        description:
+          "Extrayez les sous-titres textuels intégrés aux vidéos MP4, M4V ou MOV. Choisissez une langue, prévisualisez les sous-titres et téléchargez des fichiers SRT ou WebVTT dans votre navigateur.",
+      },
+      he: {
+        name: "חילוץ כתוביות מ־MP4",
+        description:
+          "חלצו כתוביות טקסט מוטמעות מסרטוני MP4, M4V או MOV. בחרו שפה, צפו בכתוביות והורידו קובצי SRT או WebVTT בדפדפן.",
+      },
+      hi: {
+        name: "MP4 सबटाइटल एक्सट्रैक्टर",
+        description:
+          "MP4, M4V या MOV वीडियो से एम्बेड किए गए टेक्स्ट सबटाइटल निकालें। भाषा चुनें, कैप्शन देखें और ब्राउज़र में SRT या WebVTT फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstraktor Subtitle MP4",
+        description:
+          "Ekstrak subtitle teks tertanam dari video MP4, M4V, atau MOV. Pilih bahasa, pratinjau teks, dan unduh file SRT atau WebVTT di browser.",
+      },
+      it: {
+        name: "Estrai sottotitoli da MP4",
+        description:
+          "Estrai sottotitoli testuali incorporati in video MP4, M4V o MOV. Scegli una lingua, controlla l’anteprima e scarica file SRT o WebVTT nel browser.",
+      },
+      ja: {
+        name: "MP4字幕抽出ツール",
+        description:
+          "MP4、M4V、MOV動画に埋め込まれたテキスト字幕を抽出。言語を選んでプレビューし、SRTまたはWebVTTをブラウザーでダウンロードできます。",
+      },
+      ko: {
+        name: "MP4 자막 추출기",
+        description:
+          "MP4, M4V 또는 MOV 동영상에 포함된 텍스트 자막을 추출합니다. 언어를 선택하고 미리 본 뒤 브라우저에서 SRT 또는 WebVTT로 다운로드하세요.",
+      },
+      ms: {
+        name: "Pengekstrak Sarikata MP4",
+        description:
+          "Ekstrak sarikata teks terbenam daripada video MP4, M4V atau MOV. Pilih bahasa, pratonton sarikata dan muat turun fail SRT atau WebVTT dalam pelayar.",
+      },
+      nl: {
+        name: "Ondertitels uit MP4 halen",
+        description:
+          "Haal ingesloten tekstondertitels uit MP4-, M4V- of MOV-video’s. Kies een taal, bekijk de ondertitels en download SRT- of WebVTT-bestanden in je browser.",
+      },
+      no: {
+        name: "Trekk ut undertekster fra MP4",
+        description:
+          "Trekk ut innebygde tekstundertekster fra MP4-, M4V- eller MOV-videoer. Velg språk, forhåndsvis undertekstene og last ned SRT- eller WebVTT-filer i nettleseren.",
+      },
+      pl: {
+        name: "Wyodrębnianie napisów z MP4",
+        description:
+          "Wyodrębnij osadzone napisy tekstowe z filmów MP4, M4V lub MOV. Wybierz język, sprawdź podgląd napisów i pobierz pliki SRT lub WebVTT w przeglądarce.",
+      },
+      pt: {
+        name: "Extrair legendas de MP4",
+        description:
+          "Extraia legendas de texto incorporadas em vídeos MP4, M4V ou MOV. Escolha um idioma, confira a prévia e baixe arquivos SRT ou WebVTT no navegador.",
+      },
+      ru: {
+        name: "Извлечение субтитров из MP4",
+        description:
+          "Извлекайте встроенные текстовые субтитры из видео MP4, M4V или MOV. Выберите язык, просмотрите субтитры и скачайте файлы SRT или WebVTT в браузере.",
+      },
+      sv: {
+        name: "Extrahera undertexter från MP4",
+        description:
+          "Extrahera inbäddade textundertexter från MP4-, M4V- eller MOV-video. Välj språk, förhandsgranska undertexterna och ladda ned SRT- eller WebVTT-filer i webbläsaren.",
+      },
+      th: {
+        name: "แยกซับไตเติลจาก MP4",
+        description:
+          "แยกซับไตเติลข้อความที่ฝังในวิดีโอ MP4, M4V หรือ MOV เลือกภาษา ดูตัวอย่าง แล้วดาวน์โหลดไฟล์ SRT หรือ WebVTT ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "MP4 Altyazı Çıkarıcı",
+        description:
+          "MP4, M4V veya MOV videolardaki gömülü metin altyazılarını çıkarın. Bir dil seçin, altyazıları önizleyin ve SRT veya WebVTT dosyalarını tarayıcınızda indirin.",
+      },
+      vi: {
+        name: "Trích xuất phụ đề MP4",
+        description:
+          "Trích xuất phụ đề văn bản nhúng trong video MP4, M4V hoặc MOV. Chọn ngôn ngữ, xem trước phụ đề và tải tệp SRT hoặc WebVTT trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "MP4 字幕提取器",
+        description:
+          "从 MP4、M4V 或 MOV 视频中提取内嵌文本字幕。选择语言、预览字幕，并在浏览器中下载 SRT 或 WebVTT 文件。",
+      },
+      "zh-TW": {
+        name: "MP4 字幕擷取工具",
+        description:
+          "從 MP4、M4V 或 MOV 影片擷取內嵌文字字幕。選擇語言、預覽字幕，並在瀏覽器中下載 SRT 或 WebVTT 檔案。",
+      },
+    },
+  },
+  {
     slug: "mp4-to-mp3-converter",
     category: "audio",
     secondaryCategories: ["video"],
