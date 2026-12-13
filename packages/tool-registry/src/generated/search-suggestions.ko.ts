@@ -1714,6 +1714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "HWP·HWPX 이미지 변환기",
+    slug: "hwp-to-image-converter",
+  },
+  {
+    category: "document",
     name: "한글 HWP / HWPX PDF 변환기",
     slug: "hwp-to-pdf-converter",
   },

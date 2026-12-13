@@ -1714,6 +1714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "แปลง HWP และ HWPX เป็นรูปภาพ",
+    slug: "hwp-to-image-converter",
+  },
+  {
+    category: "document",
     name: "โปรแกรมแปลง HWP / HWPX เป็น PDF",
     slug: "hwp-to-pdf-converter",
   },

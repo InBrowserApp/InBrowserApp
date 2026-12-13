@@ -31466,6 +31466,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "hwp-to-image-converter",
+    language: "ar",
+  },
+  {
+    slug: "hwp-to-image-converter",
+    language: "de",
+  },
+  {
+    slug: "hwp-to-image-converter",
+    language: "en",
+  },
+  {
+    slug: "hwp-to-image-converter",
+    language: "es",
+  },
+  {
+    slug: "hwp-to-image-converter",
+    language: "fr",
+  },
+  {
+    slug: "hwp-to-image-converter",
+    language: "he",
+  },
+  {
+    slug: "hwp-to-image-converter",
+    language: "hi",
+  },
+  {
+    slug: "hwp-to-image-converter",
+    language: "id",
+  },
+  {
+    slug: "hwp-to-image-converter",
+    language: "it",
+  },
+  {
+    slug: "hwp-to-image-converter",
+    language: "ja",
+  },
+  {
+    slug: "hwp-to-image-converter",
+    language: "ko",
+  },
+  {
+    slug: "hwp-to-image-converter",
+    language: "ms",
+  },
+  {
+    slug: "hwp-to-image-converter",
+    language: "nl",
+  },
+  {
+    slug: "hwp-to-image-converter",
+    language: "no",
+  },
+  {
+    slug: "hwp-to-image-converter",
+    language: "pl",
+  },
+  {
+    slug: "hwp-to-image-converter",
+    language: "pt",
+  },
+  {
+    slug: "hwp-to-image-converter",
+    language: "ru",
+  },
+  {
+    slug: "hwp-to-image-converter",
+    language: "sv",
+  },
+  {
+    slug: "hwp-to-image-converter",
+    language: "th",
+  },
+  {
+    slug: "hwp-to-image-converter",
+    language: "tr",
+  },
+  {
+    slug: "hwp-to-image-converter",
+    language: "vi",
+  },
+  {
+    slug: "hwp-to-image-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "hwp-to-image-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "hwp-to-pdf-converter",
     language: "ar",
   },

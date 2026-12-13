@@ -1714,6 +1714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Convertisseur HWP / HWPX en image",
+    slug: "hwp-to-image-converter",
+  },
+  {
+    category: "document",
     name: "Convertisseur HWP / HWPX en PDF",
     slug: "hwp-to-pdf-converter",
   },

@@ -1,5 +1,9 @@
 import { useEffect, useId, useRef, useState } from "react"
-import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
+import {
+  Alert,
+  AlertDescription,
+  AlertTitle,
+} from "@workspace/ui/components/ui/alert"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Label } from "@workspace/ui/components/ui/label"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -7,7 +11,9 @@ import { Spinner } from "@workspace/ui/components/ui/spinner"
 import { ChevronLeft, ChevronRight, Download } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { exportSlides, type Format, type Render } from "./export-slides"
-import type { Messages } from "./types"
+import type { ExportMessages } from "./types"
+
+export { formats, type Render } from "./export-slides"
 
 type Scope = "current" | "whole" | "range"
 type Preview = { slide: number } & ({ url: string } | { error: true })
@@ -15,14 +21,18 @@ const selectClass = "h-9 w-full rounded-md border bg-background px-2 text-sm"
 
 export function SlideExport({
   file,
+  unit,
+  notice,
   render,
   total,
   messages: m,
 }: {
   file: File
+  unit?: "page" | "slide"
+  notice?: string
   render: Render
   total: number
-  messages: Messages
+  messages: ExportMessages
 }) {
   const id = useId()
   const job = useRef<AbortController | null>(null)
@@ -34,7 +44,7 @@ export function SlideExport({
   const [start, setStart] = useState("1")
   const [end, setEnd] = useState(String(total))
   const [busy, setBusy] = useState<string | null>(null)
-  const [failed, setFailed] = useState(false)
+  const [failed, setFailed] = useState<number | null>(null)
   const current = preview?.slide === slide ? preview : null
   const exporting = busy !== null
   const [first, last]: [number, number] =
@@ -50,7 +60,10 @@ export function SlideExport({
     first <= last &&
     last <= total
 
+  const blocked =
+    current && "error" in current && slide >= first && slide <= last
   useEffect(() => {
+    setFailed(null)
     const task = new AbortController()
     let url: string | undefined
     void render(slide, "png", 1, task.signal).then(
@@ -72,32 +85,44 @@ export function SlideExport({
 
   useEffect(() => () => job.current?.abort(), [])
 
+  function cancel() {
+    job.current?.abort()
+    job.current = null
+    setBusy(null)
+  }
+
   async function download() {
     if (!valid || job.current) return
     const task = new AbortController()
     job.current = task
-    setFailed(false)
+    setFailed(null)
+    let page = first
     try {
       const output = await exportSlides(render, {
         first,
         last,
         name: file.name,
+        unit,
         format,
         scale,
         signal: task.signal,
-        progress: (done, total) =>
+        progress: (done, total) => {
+          page = first + done - 1
           setBusy(
             m.exporting
               .replace("{done}", String(done))
               .replace("{total}", String(total))
-          ),
+          )
+        },
       })
       if (!task.signal.aborted) downloadBlob(output.blob, output.name)
     } catch {
-      if (!task.signal.aborted) setFailed(true)
+      if (!task.signal.aborted) setFailed(page)
     } finally {
-      job.current = null
-      setBusy(null)
+      if (job.current === task) {
+        job.current = null
+        setBusy(null)
+      }
     }
   }
 
@@ -106,7 +131,7 @@ export function SlideExport({
       <div className="min-w-0 space-y-2">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <span className="text-sm font-medium">{m.preview}</span>
-          <div className="flex items-center gap-2">
+          <div className="flex min-w-0 flex-wrap items-center gap-2">
             <Button
               variant="outline"
               size="icon-sm"
@@ -154,7 +179,7 @@ export function SlideExport({
             <img
               src={current.url}
               alt={m.preview}
-              className="max-h-[54vh] w-full object-contain"
+              className="max-h-[32vh] w-full object-contain sm:max-h-[54vh]"
             />
           ) : null}
           {current && "error" in current ? (
@@ -165,8 +190,12 @@ export function SlideExport({
         </div>
       </div>
       <div className="space-y-3 self-start rounded-md border p-3">
-        <fieldset disabled={exporting} className="space-y-3">
-          <div className="grid grid-cols-2 gap-2">
+        <fieldset
+          onChange={() => setFailed(null)}
+          disabled={exporting}
+          className="space-y-3"
+        >
+          <div className="grid grid-cols-2 gap-2 [&_label]:break-words">
             <div className="space-y-1">
               <Label htmlFor={id + "-format"}>{m.format}</Label>
               <select
@@ -211,7 +240,7 @@ export function SlideExport({
             </select>
           </div>
           {scope === "range" ? (
-            <div className="grid grid-cols-2 gap-2">
+            <div className="grid grid-cols-2 gap-2 [&_label]:break-words">
               <div className="space-y-1">
                 <Label htmlFor={id + "-first"}>{m.first}</Label>
                 <Input
@@ -243,8 +272,8 @@ export function SlideExport({
           </p>
         ) : null}
         <Button
-          className="min-h-11 w-full sm:min-h-9"
-          disabled={!valid || exporting}
+          className="h-auto min-h-11 w-full whitespace-normal sm:min-h-9"
+          disabled={!valid || exporting || Boolean(blocked)}
           aria-busy={exporting}
           onClick={() => void download()}
         >
@@ -256,17 +285,19 @@ export function SlideExport({
             <p role="status" className="text-sm text-muted-foreground">
               {busy}
             </p>
-            <Button
-              variant="ghost"
-              size="sm"
-              onClick={() => job.current?.abort()}
-            >
+            <Button variant="ghost" size="sm" onClick={cancel}>
               {m.cancel}
             </Button>
           </div>
         ) : null}
+        {notice ? (
+          <p className="text-sm text-muted-foreground">{notice}</p>
+        ) : null}
         {failed ? (
           <Alert variant="destructive">
+            <AlertTitle>
+              {m.page} {failed}
+            </AlertTitle>
             <AlertDescription>{m.downloadError}</AlertDescription>
           </Alert>
         ) : null}

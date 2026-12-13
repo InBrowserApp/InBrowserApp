@@ -349,6 +349,7 @@
     "@tool/html-viewer": "workspace:*",
     "@tool/http-cache-header-analyzer": "workspace:*",
     "@tool/http-status-code-lookup": "workspace:*",
+    "@tool/hwp-to-image-converter": "workspace:*",
     "@tool/hwp-to-pdf-converter": "workspace:*",
     "@tool/hwp-viewer": "workspace:*",
     "@tool/iban-validator": "workspace:*",

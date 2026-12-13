@@ -430,6 +430,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "http-cache-header-analyzer": () =>
     import("@tool/http-cache-header-analyzer/page"),
   "http-status-code-lookup": () => import("@tool/http-status-code-lookup/page"),
+  "hwp-to-image-converter": () => import("@tool/hwp-to-image-converter/page"),
   "hwp-to-pdf-converter": () => import("@tool/hwp-to-pdf-converter/page"),
   "hwp-viewer": () => import("@tool/hwp-viewer/page"),
   "iban-validator": () => import("@tool/iban-validator/page"),

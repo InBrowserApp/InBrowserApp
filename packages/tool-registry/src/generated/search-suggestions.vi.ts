@@ -1714,6 +1714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Chuyển HWP và HWPX sang ảnh",
+    slug: "hwp-to-image-converter",
+  },
+  {
+    category: "document",
     name: "Trình chuyển đổi HWP / HWPX sang PDF",
     slug: "hwp-to-pdf-converter",
   },

@@ -5,6 +5,7 @@
   "type": "module",
   "exports": {
     "./manifest": "./manifest.ts",
+    "./page-export": "./slide-export.tsx",
     "./page": "./index.astro"
   },
   "dependencies": {

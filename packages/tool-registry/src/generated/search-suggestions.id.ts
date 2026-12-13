@@ -1714,6 +1714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Konverter HWP dan HWPX ke Gambar",
+    slug: "hwp-to-image-converter",
+  },
+  {
+    category: "document",
     name: "Konverter HWP / HWPX ke PDF",
     slug: "hwp-to-pdf-converter",
   },

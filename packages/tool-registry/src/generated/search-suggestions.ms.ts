@@ -1714,6 +1714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Penukar HWP dan HWPX kepada Imej",
+    slug: "hwp-to-image-converter",
+  },
+  {
+    category: "document",
     name: "Penukar HWP dan HWPX kepada PDF",
     slug: "hwp-to-pdf-converter",
   },
