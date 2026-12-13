@@ -29,6 +29,7 @@ export default function RandomTeamGenerator({
   const [mode, setMode] = useState<Mode>("count")
   const [value, setValue] = useState("2")
   const [teams, setTeams] = useState<string[][]>([])
+  const [drawNumber, setDrawNumber] = useState(0)
   const names = readNames(roster)
   const plan = planTeams(names.length, mode, value)
   const number = new Intl.NumberFormat(lang).format
@@ -104,7 +105,9 @@ export default function RandomTeamGenerator({
             noValidate
             onSubmit={(event) => {
               event.preventDefault()
-              if (!plan.error) setTeams(makeTeams(names, plan.count))
+              if (plan.error) return
+              setTeams(makeTeams(names, plan.count))
+              setDrawNumber((previous) => previous + 1)
             }}
           >
             <div className="flex items-center gap-2 font-medium">
@@ -174,6 +177,7 @@ export default function RandomTeamGenerator({
               {m.result}
             </h2>
             <ToolCopyButton
+              key={drawNumber}
               value={() =>
                 teams
                   .map((team, index) => [heading(index), ...team].join("\n"))
