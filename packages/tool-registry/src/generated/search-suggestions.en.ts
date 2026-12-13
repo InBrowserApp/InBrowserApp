@@ -654,7 +654,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "Number ↔ Chinese Uppercase Converter",
+    name: "Chinese Numeral and Currency Converter",
     slug: "chinese-uppercase-number-converter",
   },
   {

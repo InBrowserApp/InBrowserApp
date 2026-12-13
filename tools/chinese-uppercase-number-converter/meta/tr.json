@@ -1,4 +1,4 @@
 {
-  "name": "Sayı ↔ Çince Finansal Yazım Dönüştürücü",
-  "description": "Sayılar ile Çince finansal rakamlarla yazılan tutarlar arasında çift yönlü dönüştürücü. RMB tarzı birimleri ve en fazla 2 ondalık basamağı destekler."
+  "name": "Çince Sayı ve Tutar Dönüştürücü",
+  "description": "Sayıları Çince sayı yazımına, rakam rakam yazıma veya finansal tutara dönüştürün. Tersine çevirmek için herhangi bir alanı düzenleyin, basitleştirilmiş veya geleneksel Çinceyi seçin ve sonucu kopyalayın."
 }

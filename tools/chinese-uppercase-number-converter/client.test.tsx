@@ -232,3 +232,49 @@ describe("ChineseUppercaseNumberConverterClient", () => {
     expect(window.localStorage.getItem(STORAGE_KEYS.variant)).toBeNull()
   })
 })
+
+test("converts edits in all fields, keeping the source during corrections", () => {
+  render(<ChineseUppercaseNumberConverterClient {...props} />)
+  const ordinary = screen.getByLabelText<HTMLTextAreaElement>(
+    messages.ordinaryLabel
+  )
+  const digits = screen.getByLabelText<HTMLTextAreaElement>(
+    messages.digitsLabel
+  )
+  fireEvent.change(ordinary, { target: { value: "一萬零五" } })
+  expect(getNumberInput().value).toBe("10005")
+  expect(digits.value).toBe("一〇〇〇五")
+  fireEvent.change(ordinary, { target: { value: "一点二三四" } })
+  expect(getNumberInput().value).toBe("")
+  expect(ordinary.value).toBe("一点二三四")
+  fireEvent.change(ordinary, { target: { value: "一百二" } })
+  expect(screen.getByRole("alert").textContent).toBe(messages.ordinaryInvalid)
+  expect(digits.value).toBe("")
+  fireEvent.change(digits, { target: { value: "〇〇七" } })
+  expect(getNumberInput().value).toBe("007")
+  expect(ordinary.value).toBe("七")
+  expect(getUppercaseInput().value).toBe("柒元整")
+  fireEvent.change(digits, { target: { value: "十" } })
+  expect(screen.getByRole("alert").textContent).toBe(messages.digitsInvalid)
+  fireEvent.change(digits, { target: { value: "" } })
+  expect(screen.queryByRole("alert")).toBeNull()
+})
+
+test("copies a code with leading zeros before and after switching scripts", async () => {
+  const writeText = vi
+    .spyOn(navigator.clipboard, "writeText")
+    .mockResolvedValue()
+  render(<ChineseUppercaseNumberConverterClient {...props} />)
+  fireEvent.change(screen.getByLabelText(messages.digitsLabel), {
+    target: { value: "〇〇七" },
+  })
+  const copy = screen.getByRole("button", { name: messages.copyNumberLabel })
+  fireEvent.click(copy)
+  await waitFor(() => expect(writeText).toHaveBeenNthCalledWith(1, "007"))
+  fireEvent.click(
+    screen.getByRole("radio", { name: messages.traditionalLabel })
+  )
+  expect(getNumberInput().value).toBe("007")
+  fireEvent.click(copy)
+  await waitFor(() => expect(writeText).toHaveBeenNthCalledWith(2, "007"))
+})

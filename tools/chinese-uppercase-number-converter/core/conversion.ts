@@ -1,4 +1,4 @@
-/* eslint-disable max-lines */
+import { formatNumerals } from "./numerals"
 import {
   CURRENCY_SIMPLIFIED,
   CURRENCY_TRADITIONAL,
@@ -30,6 +30,7 @@ export type NumberParseResult = {
   isEmpty: boolean
   isValid: boolean
   normalized: string
+  integerRaw: string
   integer: string
   fraction: string
   fractionRaw: string
@@ -56,18 +57,20 @@ type ConversionResult = {
 
 export function parseNumberInput(input: string): NumberParseResult {
   const trimmed = input.trim()
-  if (!trimmed) {
+  function invalid(error: NumberParseError | null): NumberParseResult {
     return {
-      isEmpty: true,
+      isEmpty: !trimmed,
       isValid: false,
       normalized: "",
       integer: "",
+      integerRaw: "",
       fraction: "",
       fractionRaw: "",
-      isNegative: false,
-      error: null,
+      isNegative: trimmed.startsWith("-"),
+      error,
     }
   }
+  if (!trimmed) return invalid(null)
 
   const amount = trimmed
     .replace(/[０-９＋－．，]/g, (char) =>
@@ -82,50 +85,13 @@ export function parseNumberInput(input: string): NumberParseResult {
       amount
     )
   const { whole, decimal } = match?.groups ?? {}
-  if (!whole && !decimal) {
-    return {
-      isEmpty: false,
-      isValid: false,
-      normalized: "",
-      integer: "",
-      fraction: "",
-      fractionRaw: "",
-      isNegative,
-      error: "invalidFormat",
-    }
-  }
-
+  if (!whole && !decimal) return invalid("invalidFormat")
   const rawFraction = decimal ?? ""
+  if (rawFraction.length > 2) return invalid("tooManyDecimals")
 
-  if (rawFraction.length > 2) {
-    return {
-      isEmpty: false,
-      isValid: false,
-      normalized: "",
-      integer: "",
-      fraction: "",
-      fractionRaw: "",
-      isNegative,
-      error: "tooManyDecimals",
-    }
-  }
-
-  const integer = (whole || "0")
-    .replace(/[,_ \u00a0\u202f]/g, "")
-    .replace(/^0+(?=\d)/, "")
-
-  if (integer.length > MAX_INTEGER_LENGTH) {
-    return {
-      isEmpty: false,
-      isValid: false,
-      normalized: "",
-      integer: "",
-      fraction: "",
-      fractionRaw: "",
-      isNegative,
-      error: "outOfRange",
-    }
-  }
+  const integerRaw = (whole || "0").replace(/[,_ \u00a0\u202f]/g, "")
+  const integer = integerRaw.replace(/^0+(?=\d)/, "")
+  if (integer.length > MAX_INTEGER_LENGTH) return invalid("outOfRange")
 
   const fraction = rawFraction.padEnd(2, "0")
   const unsigned = rawFraction ? `${integer}.${rawFraction}` : integer
@@ -135,6 +101,7 @@ export function parseNumberInput(input: string): NumberParseResult {
     isEmpty: false,
     isValid: true,
     normalized,
+    integerRaw,
     integer,
     fraction,
     fractionRaw: rawFraction,
@@ -146,11 +113,13 @@ export function parseNumberInput(input: string): NumberParseResult {
 export function convertNumberToUppercase(
   input: string,
   variant: UppercaseVariant
-): ConversionResult {
+): ConversionResult & { ordinary: string; digits: string } {
   const parsed = parseNumberInput(input)
 
   if (!parsed.isValid) {
     return {
+      ordinary: "",
+      digits: "",
       isEmpty: parsed.isEmpty,
       isValid: false,
       normalized: parsed.normalized,
@@ -179,7 +148,9 @@ export function convertNumberToUppercase(
   return {
     isEmpty: false,
     isValid: true,
-    normalized: parsed.normalized,
+    // Copy the ungrouped number without losing positions in codes such as 007.
+    normalized: parsed.normalized.replace(/\d+/, parsed.integerRaw),
+    ...formatNumerals(parsed, variant, signText),
     value: uppercase,
     error: null,
   }

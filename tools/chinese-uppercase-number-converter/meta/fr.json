@@ -1,4 +1,4 @@
 {
-  "name": "Convertisseur de nombres ↔ chiffres financiers chinois",
-  "description": "Convertisseur bidirectionnel entre nombres et montants en chiffres financiers chinois. Prend en charge les unités monétaires du RMB et jusqu’à 2 décimales."
+  "name": "Convertisseur de nombres et montants chinois",
+  "description": "Convertissez des nombres en chiffres chinois, chiffre par chiffre ou en montants financiers. Modifiez un champ pour convertir dans l’autre sens, choisissez le chinois simplifié ou traditionnel et copiez le résultat."
 }

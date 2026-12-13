@@ -4,6 +4,15 @@ export const tool = defineTool({
   category: "math",
   relatedGroups: ["number-notation"],
   relatedTools: ["roman-numeral-converter"],
-  icon: "binary",
-  tags: ["converter", "number", "chinese", "uppercase", "currency", "rmb"],
+  icon: "languages",
+  tags: [
+    "converter",
+    "number",
+    "chinese",
+    "numerals",
+    "digits",
+    "uppercase",
+    "currency",
+    "rmb",
+  ],
 })

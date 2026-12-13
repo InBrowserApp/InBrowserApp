@@ -1,4 +1,4 @@
 {
-  "name": "Zahlenkonverter für chinesische Finanzziffern",
-  "description": "Bidirektionaler Konverter zwischen Zahlen und Beträgen in chinesischer Finanzschreibweise. Unterstützt Einheiten im RMB-Stil und bis zu zwei Nachkommastellen."
+  "name": "Chinesische Zahlen und Geldbeträge umrechnen",
+  "description": "Wandle Zahlen in chinesische Zahlzeichen, einzelne Ziffern oder Finanzbeträge um. Gib in einem beliebigen Feld etwas ein, um zurückzurechnen, wechsle zwischen vereinfachtem und traditionellem Chinesisch und kopiere das Ergebnis."
 }

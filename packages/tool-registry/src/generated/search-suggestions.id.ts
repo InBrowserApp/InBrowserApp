@@ -654,7 +654,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "Konverter Angka ↔ Angka Finansial Tionghoa",
+    name: "Konverter Angka dan Mata Uang Tionghoa",
     slug: "chinese-uppercase-number-converter",
   },
   {

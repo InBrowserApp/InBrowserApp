@@ -1,30 +1,11 @@
-## Apakah nombor besar Cina?
+## Cara menulis nombor dalam bahasa Cina
 
-Jumlah wang Cina dalam huruf besar ialah bentuk penulisan rasmi yang
-digunakan pada invois, resit dan dokumen bank untuk mengurangkan risiko
-pengubahan. Angka biasa digantikan dengan aksara kewangan seperti 壹,
-贰, 叁, 拾, 佰 dan 仟.
+Edit mana-mana daripada empat medan. Untuk kuantiti, masukkan `12` untuk mendapat `十二` (sepuluh tambah dua). Untuk tahun atau kod, bentuk digit demi digit mengekalkan setiap kedudukan. Contohnya, `2026` menjadi `二〇二六` dan `007` menjadi `〇〇七`. Tahun yang sama sebagai kuantiti ditulis `二千零二十六`.
 
-Penukar ini berfungsi dua hala: ia boleh menukar nombor biasa kepada
-jumlah huruf besar gaya RMB, atau mentafsir jumlah huruf besar kembali
-kepada nombor. Ia menyokong nilai negatif, unit tetap 元/角/分, dan
-sehingga dua tempat perpuluhan.
+## Angka kewangan pada resit dan cek
 
-### Peraturan penulisan biasa
+Angka kewangan menggunakan aksara seperti 壹, 贰 dan 拾 supaya amaun lebih sukar diubah. Bagi `12.50`, tulisan Cina ringkas menghasilkan `壹拾贰元伍角` dan tulisan tradisional menghasilkan `壹拾貳圓伍角`. Amaun bulat berakhir dengan 整. Pilih tulisan dan aksara mata wang yang diperlukan oleh borang anda sebelum menyalin.
 
-Jumlah penuh biasanya mengandungi bahagian integer, unit 元, dan bahagian
-pecahan pilihan yang ditulis dengan 角 dan 分. Jumlah bulat selalunya
-berakhir dengan 整, dan sifar hanya dimasukkan di tempat yang diperlukan
-supaya frasa kekal jelas.
+## Tukar angka Cina kembali kepada nombor
 
-Contohnya, `1024.50` boleh ditulis sebagai `壹仟零贰拾肆元伍角` dalam
-output Ringkas, atau `壹仟零貳拾肆圓伍角` dalam output Tradisional.
-
-### Ringkas vs Tradisional
-
-Output Ringkas menggunakan bentuk seperti 贰, 叁, 陆, 万 dan 亿. Output
-Tradisional menggunakan 貳, 參, 陸, 萬 dan 億, tetapi mengekalkan
-struktur kewangan yang sama.
-
-Pilih gaya yang sepadan dengan piawaian dokumen anda, kemudian salin
-hasilnya terus ke kontrak, invois atau borang perakaunan.
+Tampal `一萬零五` dalam medan angka Cina untuk mendapat `10005`, atau tampal `壹拾貳圓整` dalam medan amaun untuk mendapat `12`. Gunakan 点 atau 點 sebelum digit perpuluhan dalam tulisan Cina biasa. Nombor boleh mempunyai tanda negatif, sehingga 15 digit integer dan dua tempat perpuluhan. Apabila menggunakan koma, kumpulkan digit bertiga seperti `-12,345.60`.

@@ -654,7 +654,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "Omzetter getal ↔ Chinese financiële cijfers",
+    name: "Chinese cijfers en bedragen omzetten",
     slug: "chinese-uppercase-number-converter",
   },
   {

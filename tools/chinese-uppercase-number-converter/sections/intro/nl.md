@@ -1,31 +1,11 @@
-## Wat zijn bedragen in Chinese financiële cijfers?
+## Getallen in het Chinees schrijven
 
-Bedragen in Chinese financiële cijfers vormen de formele schrijfwijze die op
-facturen, kwitanties en bankdocumenten wordt gebruikt om vervalsing
-moeilijker te maken. Gewone cijfers worden vervangen door financiële
-tekens zoals 壹, 贰, 叁, 拾, 佰 en 仟.
+Bewerk een van de vier velden. Voer voor een hoeveelheid `12` in om `十二` (tien plus twee) te krijgen. Voor een jaartal of code behoudt de cijfer-voor-cijfervorm elke positie. Zo wordt `2026` omgezet in `二〇二六` en `007` in `〇〇七`. Hetzelfde jaar als hoeveelheid geschreven is `二千零二十六`.
 
-Deze converter werkt in twee richtingen: hij kan een gewoon getal
-omzetten naar een RMB-bedrag in financiële cijfers, of zo’n bedrag weer
-teruglezen als getal. Negatieve waarden, vaste eenheden 元/角/分 en
-maximaal twee decimalen worden ondersteund.
+## Financiële cijfers op kwitanties en cheques
 
-### Gebruikelijke schrijfregels
+Financiële cijfers gebruiken tekens zoals 壹, 贰 en 拾 om bedragen moeilijker te wijzigen. Voor `12.50` geeft vereenvoudigd Chinees `壹拾贰元伍角` en traditioneel Chinees `壹拾貳圓伍角`. Hele bedragen eindigen op 整. Kies vóór het kopiëren het schrift en valutateken dat je formulier vereist.
 
-Een volledig bedrag bestaat meestal uit een geheel deel, de eenheid 元
-en een optioneel fractioneel deel met 角 en 分. Gehele bedragen eindigen
-vaak op 整, en nullen worden alleen toegevoegd waar dat nodig is om de
-schrijfwijze duidelijk te houden.
+## Chinese telwoorden terug omzetten naar getallen
 
-Bijvoorbeeld, `1024.50` kan in vereenvoudigde uitvoer worden geschreven
-als `壹仟零贰拾肆元伍角`, of in traditionele uitvoer als
-`壹仟零貳拾肆圓伍角`.
-
-### Vereenvoudigd versus traditioneel
-
-De vereenvoudigde uitvoer gebruikt vormen zoals 贰, 叁, 陆, 万 en 亿.
-De traditionele uitvoer gebruikt 貳, 參, 陸, 萬 en 億, maar behoudt
-zelfde financiële structuur.
-
-Kies de stijl die past bij de documentstandaard en kopieer het resultaat
-direct naar contracten, facturen of boekhoudformulieren.
+Plak `一萬零五` in het veld voor Chinese telwoorden om `10005` te krijgen, of plak `壹拾貳圓整` in het bedragveld voor `12`. Gebruik 点 of 點 vóór de decimale cijfers in gewoon Chinees. Getallen mogen een minteken, maximaal 15 cijfers vóór de decimale punt en twee decimalen hebben. Groepeer cijfers bij komma’s per drie, zoals in `-12,345.60`.

@@ -654,7 +654,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "숫자 ↔ 중국어 대자 변환기",
+    name: "중국어 숫자·금액 대자 변환기",
     slug: "chinese-uppercase-number-converter",
   },
   {

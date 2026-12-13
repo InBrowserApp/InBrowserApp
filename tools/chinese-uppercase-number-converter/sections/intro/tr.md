@@ -1,29 +1,11 @@
-## Çince finansal sayı yazımı nedir?
+## Sayılar Çince nasıl yazılır?
 
-Çince finansal sayı yazımı, tahrifatı azaltmak için fatura, makbuz ve banka
-belgelerinde kullanılan resmî yazım biçimidir. Normal rakamların yerine
-壹, 贰, 叁, 拾, 佰 ve 仟 gibi finansal karakterler kullanılır.
+Dört alandan herhangi birini düzenleyin. Bir miktar için `12` girerek `十二` (on artı iki) elde edin. Yıl veya kod için rakam rakam yazım her basamağı korur. Örneğin `2026`, `二〇二六`; `007` ise `〇〇七` olur. Aynı yıl miktar olarak `二千零二十六` şeklinde yazılır.
 
-Bu dönüştürücü iki yönlü çalışır: normal bir sayıyı RMB tarzı finansal
-rakamlarla yazılan tutara veya finansal rakamlarla yazılan tutarı tekrar
-sayıya çevirebilir. Negatif değerleri, sabit 元/角/分 birimlerini ve en fazla
-iki ondalık basamağı destekler.
+## Makbuz ve çeklerde finansal sayı yazımı
 
-### Yaygın yazım kuralları
+Finansal sayı yazımı, tutarların değiştirilmesini zorlaştırmak için 壹, 贰 ve 拾 gibi karakterler kullanır. `12.50` için basitleştirilmiş Çince `壹拾贰元伍角`, geleneksel Çince ise `壹拾貳圓伍角` verir. Tam tutarlar 整 ile biter. Kopyalamadan önce formunuzun gerektirdiği yazıyı ve para birimi karakterini seçin.
 
-Tam bir tutar genellikle tam sayı kısmını, 元 birimini ve isteğe bağlı
-olarak 角 ile 分 kullanılarak yazılan kesirli kısmı içerir. Tam tutarlar
-çoğu zaman 整 ile biter ve sıfırlar yalnızca ifadeyi açık tutmak için
-gereken yerlere eklenir.
+## Çince sayıları tekrar rakama dönüştürme
 
-Örneğin `1024.50`, sadeleştirilmiş çıktıda `壹仟零贰拾肆元伍角`,
-geleneksel çıktıda ise `壹仟零貳拾肆圓伍角` olarak yazılabilir.
-
-### Basitleştirilmiş ve Geleneksel
-
-Basitleştirilmiş çıktı 贰, 叁, 陆, 万 ve 亿 gibi biçimleri kullanır.
-Geleneksel çıktı ise 貳, 參, 陸, 萬 ve 億 kullanır, ancak finansal yapı
-aynıdır.
-
-Belgenizin standardına uyan stili seçin ve sonucu doğrudan sözleşmelere,
-faturalara veya muhasebe formlarına kopyalayın.
+`10005` elde etmek için Çince sayılar alanına `一萬零五` yapıştırın veya `12` elde etmek için tutar alanına `壹拾貳圓整` yapıştırın. Normal Çince yazımda ondalık basamaklardan önce 点 veya 點 kullanın. Sayılar eksi işareti, en fazla 15 tam sayı basamağı ve iki ondalık basamak içerebilir. Virgül kullanırken rakamları `-12,345.60` örneğindeki gibi üçlü gruplandırın.

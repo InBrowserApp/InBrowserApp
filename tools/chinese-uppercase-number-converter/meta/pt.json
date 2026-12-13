@@ -1,4 +1,4 @@
 {
-  "name": "Conversor de números ↔ numeração financeira chinesa",
-  "description": "Conversor bidirecional entre números e valores em numeração financeira chinesa. Suporta unidades no estilo RMB e até 2 casas decimais."
+  "name": "Conversor de números e valores em chinês",
+  "description": "Converta números em numerais chineses, dígito por dígito ou em valores financeiros. Digite em qualquer campo para converter no sentido inverso, escolha chinês simplificado ou tradicional e copie o resultado."
 }

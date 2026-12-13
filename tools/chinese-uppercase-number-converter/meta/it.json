@@ -1,4 +1,4 @@
 {
-  "name": "Convertitore di numeri ↔ numeri cinesi finanziari",
-  "description": "Convertitore bidirezionale tra numeri e importi nella numerazione cinese finanziaria. Supporta le unità in stile RMB e fino a 2 cifre decimali."
+  "name": "Convertitore di numeri e importi cinesi",
+  "description": "Converti numeri in numerazione cinese, cifra per cifra o in importi finanziari. Scrivi in qualsiasi campo per convertire al contrario, scegli il cinese semplificato o tradizionale e copia il risultato."
 }

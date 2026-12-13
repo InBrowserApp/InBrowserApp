@@ -1,4 +1,4 @@
 {
-  "name": "Omvandlare för tal ↔ kinesiska finansiella siffror",
-  "description": "Omvandla mellan tal och belopp skrivna med kinesiska finansiella siffror i båda riktningarna. Stöder RMB-enheter och upp till 2 decimaler."
+  "name": "Omvandla kinesiska tal och belopp",
+  "description": "Omvandla tal till kinesiska taltecken, enskilda siffror eller finansiella belopp. Skriv i valfritt fält för att omvandla tillbaka, växla mellan förenklad och traditionell kinesiska och kopiera resultatet."
 }

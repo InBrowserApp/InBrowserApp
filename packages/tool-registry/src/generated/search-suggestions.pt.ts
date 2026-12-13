@@ -654,7 +654,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "Conversor de números ↔ numeração financeira chinesa",
+    name: "Conversor de números e valores em chinês",
     slug: "chinese-uppercase-number-converter",
   },
   {

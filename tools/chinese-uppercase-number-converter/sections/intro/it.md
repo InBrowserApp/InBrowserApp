@@ -1,32 +1,11 @@
-## Che cosa sono i numeri cinesi in maiuscolo?
+## Come scrivere i numeri in cinese
 
-Gli importi cinesi in maiuscolo sono la forma ufficiale usata su
-fatture, ricevute e documenti bancari per ridurre le manomissioni.
-Sostituiscono le cifre normali con caratteri finanziari come 壹, 贰, 叁,
-拾, 佰 e 仟.
+Modifica uno qualsiasi dei quattro campi. Per una quantità, inserisci `12` per ottenere `十二` (dieci più due). Per un anno o un codice, la forma cifra per cifra mantiene ogni posizione. Ad esempio, `2026` diventa `二〇二六` e `007` diventa `〇〇七`. Lo stesso anno scritto come quantità è `二千零二十六`.
 
-Questo convertitore funziona in entrambe le direzioni: può trasformare
-un numero normale in un importo in maiuscolo in stile RMB, oppure
-convertire un importo in maiuscolo di nuovo in numero. Supporta valori
-negativi, le unità fisse 元/角/分 e fino a due decimali.
+## Numeri finanziari su ricevute e assegni
 
-### Regole di formattazione comuni
+La numerazione finanziaria usa caratteri come 壹, 贰 e 拾 per rendere più difficile alterare gli importi. Per `12.50`, il cinese semplificato dà `壹拾贰元伍角` e quello tradizionale `壹拾貳圓伍角`. Gli importi interi terminano con 整. Prima di copiare, scegli la scrittura e il carattere monetario richiesti dal modulo.
 
-Un importo completo di solito include una parte intera, l'unità 元 e una
-parte frazionaria opzionale scritta con 角 e 分. Gli importi interi
-spesso terminano con 整, mentre gli zeri vengono inseriti solo dove
-servono per evitare ambiguità.
+## Convertire i numeri cinesi in cifre
 
-Per esempio, `1024.50` può essere reso come `壹仟零贰拾肆元伍角`
-nell'output semplificato, oppure come `壹仟零貳拾肆圓伍角`
-nell'output tradizionale.
-
-### Semplificato vs Tradizionale
-
-L'output semplificato usa forme come 贰, 叁, 陆, 万 ed 亿. L'output
-tradizionale usa 貳, 參, 陸, 萬 ed 億, mantenendo però la stessa
-struttura finanziaria.
-
-Scegli lo stile che corrisponde allo standard del tuo documento, poi
-copia il risultato direttamente in contratti, fatture o moduli
-contabili.
+Incolla `一萬零五` nel campo dei numeri cinesi per ottenere `10005`, oppure `壹拾貳圓整` nel campo dell’importo per ottenere `12`. Usa 点 o 點 prima delle cifre decimali nella numerazione cinese ordinaria. I numeri possono avere il segno meno, fino a 15 cifre intere e due decimali. Quando usi le virgole, raggruppa le cifre a tre a tre, come in `-12,345.60`.

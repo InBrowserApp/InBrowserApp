@@ -1,27 +1,11 @@
-## Số chữ hoa tiếng Trung là gì?
+## Cách viết số bằng tiếng Trung
 
-Số tiền chữ hoa tiếng Trung là cách viết trang trọng dùng trên hóa đơn,
-biên lai và chứng từ ngân hàng để giảm nguy cơ sửa đổi. Nó thay các chữ
-số thông thường bằng ký tự tài chính như 壹, 贰, 叁, 拾, 佰 và 仟.
+Chỉnh sửa bất kỳ trường nào trong bốn trường. Với số lượng, nhập `12` để nhận `十二` (mười cộng hai). Với năm hoặc mã, cách viết từng chữ số giữ nguyên từng vị trí. Ví dụ, `2026` thành `二〇二六` và `007` thành `〇〇七`. Cùng năm đó nếu viết như số lượng sẽ là `二千零二十六`.
 
-Công cụ này hoạt động hai chiều: nó có thể đổi một số thông thường thành
-số tiền chữ hoa kiểu RMB, hoặc phân tích số tiền chữ hoa trở lại thành
-số. Công cụ hỗ trợ số âm, các đơn vị cố định 元/角/分 và tối đa hai chữ
-số thập phân.
+## Chữ số tài chính trên biên lai và séc
 
-### Quy tắc viết phổ biến
+Chữ số tài chính dùng các ký tự như 壹, 贰 và 拾 để khó sửa đổi số tiền hơn. Với `12.50`, chữ giản thể cho kết quả `壹拾贰元伍角`, còn chữ phồn thể cho `壹拾貳圓伍角`. Số tiền tròn kết thúc bằng 整. Chọn kiểu chữ và ký tự tiền tệ mà biểu mẫu yêu cầu trước khi sao chép.
 
-Một số tiền đầy đủ thường gồm phần nguyên, đơn vị 元 và phần lẻ tùy chọn
-viết bằng 角 và 分. Các số tiền tròn thường kết thúc bằng 整, còn số 0
-chỉ được chèn vào những vị trí cần thiết để câu chữ rõ ràng.
+## Chuyển số tiếng Trung trở lại dạng số
 
-Ví dụ, `1024.50` có thể được viết là `壹仟零贰拾肆元伍角` ở đầu ra
-giản thể, hoặc `壹仟零貳拾肆圓伍角` ở đầu ra phồn thể.
-
-### Giản thể và phồn thể
-
-Đầu ra giản thể dùng các dạng như 贰, 叁, 陆, 万 và 亿. Đầu ra phồn thể
-dùng 貳, 參, 陸, 萬 và 億, nhưng vẫn giữ cùng một cấu trúc tài chính.
-
-Hãy chọn kiểu phù hợp với chuẩn tài liệu của bạn rồi sao chép kết quả
-trực tiếp vào hợp đồng, hóa đơn hoặc biểu mẫu kế toán.
+Dán `一萬零五` vào trường số tiếng Trung để nhận `10005`, hoặc dán `壹拾貳圓整` vào trường số tiền để nhận `12`. Trong cách viết tiếng Trung thông thường, dùng 点 hoặc 點 trước các chữ số thập phân. Số có thể có dấu trừ, tối đa 15 chữ số phần nguyên và hai chữ số thập phân. Khi dùng dấu phẩy, hãy nhóm ba chữ số như `-12,345.60`.

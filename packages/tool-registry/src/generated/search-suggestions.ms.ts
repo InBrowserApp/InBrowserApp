@@ -654,7 +654,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "Penukar Nombor ↔ Angka Kewangan Cina",
+    name: "Penukar Angka dan Mata Wang Cina",
     slug: "chinese-uppercase-number-converter",
   },
   {

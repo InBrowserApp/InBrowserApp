@@ -1,4 +1,4 @@
 {
-  "name": "Omzetter getal ↔ Chinese financiële cijfers",
-  "description": "Zet getallen om naar bedragen in Chinese financiële cijfers en omgekeerd. Ondersteunt RMB-eenheden en maximaal 2 decimalen."
+  "name": "Chinese cijfers en bedragen omzetten",
+  "description": "Zet getallen om naar Chinese telwoorden, afzonderlijke cijfers of financiële bedragen. Typ in een veld om terug te rekenen, wissel tussen vereenvoudigd en traditioneel Chinees en kopieer het resultaat."
 }
