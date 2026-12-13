@@ -2593,6 +2593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mp3-tag-editor",
   },
   {
+    category: "video",
+    name: "Trích xuất phụ đề MP4",
+    slug: "mp4-subtitle-extractor",
+  },
+  {
     category: "audio",
     name: "Trình chuyển đổi MP4 sang MP3",
     slug: "mp4-to-mp3-converter",

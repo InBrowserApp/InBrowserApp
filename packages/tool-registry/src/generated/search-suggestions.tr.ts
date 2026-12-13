@@ -2593,6 +2593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mp3-tag-editor",
   },
   {
+    category: "video",
+    name: "MP4 Altyazı Çıkarıcı",
+    slug: "mp4-subtitle-extractor",
+  },
+  {
     category: "audio",
     name: "MP4'ten MP3'e Dönüştürme",
     slug: "mp4-to-mp3-converter",

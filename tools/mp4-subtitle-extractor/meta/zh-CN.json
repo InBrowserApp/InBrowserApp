@@ -1,0 +1,4 @@
+{
+  "name": "MP4 字幕提取器",
+  "description": "从 MP4、M4V 或 MOV 视频中提取内嵌文本字幕。选择语言、预览字幕，并在浏览器中下载 SRT 或 WebVTT 文件。"
+}

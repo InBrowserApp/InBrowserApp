@@ -2593,6 +2593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mp3-tag-editor",
   },
   {
+    category: "video",
+    name: "Extrair legendas de MP4",
+    slug: "mp4-subtitle-extractor",
+  },
+  {
     category: "audio",
     name: "Converter MP4 para MP3",
     slug: "mp4-to-mp3-converter",
