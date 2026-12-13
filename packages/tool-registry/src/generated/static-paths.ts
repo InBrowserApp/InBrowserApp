@@ -31466,6 +31466,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "hwp-text-extractor",
+    language: "ar",
+  },
+  {
+    slug: "hwp-text-extractor",
+    language: "de",
+  },
+  {
+    slug: "hwp-text-extractor",
+    language: "en",
+  },
+  {
+    slug: "hwp-text-extractor",
+    language: "es",
+  },
+  {
+    slug: "hwp-text-extractor",
+    language: "fr",
+  },
+  {
+    slug: "hwp-text-extractor",
+    language: "he",
+  },
+  {
+    slug: "hwp-text-extractor",
+    language: "hi",
+  },
+  {
+    slug: "hwp-text-extractor",
+    language: "id",
+  },
+  {
+    slug: "hwp-text-extractor",
+    language: "it",
+  },
+  {
+    slug: "hwp-text-extractor",
+    language: "ja",
+  },
+  {
+    slug: "hwp-text-extractor",
+    language: "ko",
+  },
+  {
+    slug: "hwp-text-extractor",
+    language: "ms",
+  },
+  {
+    slug: "hwp-text-extractor",
+    language: "nl",
+  },
+  {
+    slug: "hwp-text-extractor",
+    language: "no",
+  },
+  {
+    slug: "hwp-text-extractor",
+    language: "pl",
+  },
+  {
+    slug: "hwp-text-extractor",
+    language: "pt",
+  },
+  {
+    slug: "hwp-text-extractor",
+    language: "ru",
+  },
+  {
+    slug: "hwp-text-extractor",
+    language: "sv",
+  },
+  {
+    slug: "hwp-text-extractor",
+    language: "th",
+  },
+  {
+    slug: "hwp-text-extractor",
+    language: "tr",
+  },
+  {
+    slug: "hwp-text-extractor",
+    language: "vi",
+  },
+  {
+    slug: "hwp-text-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "hwp-text-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "hwp-to-image-converter",
     language: "ar",
   },

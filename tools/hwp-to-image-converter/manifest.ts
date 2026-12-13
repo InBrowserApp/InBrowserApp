@@ -17,5 +17,5 @@ export const tool = defineTool({
     "zip",
   ],
   relatedGroups: ["hwp"],
-  relatedTools: ["hwp-viewer", "hwp-to-pdf-converter"],
+  relatedTools: ["hwp-text-extractor", "hwp-viewer", "hwp-to-pdf-converter"],
 })

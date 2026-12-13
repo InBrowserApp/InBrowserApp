@@ -1714,6 +1714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Text aus HWP und HWPX extrahieren",
+    slug: "hwp-text-extractor",
+  },
+  {
+    category: "document",
     name: "HWP und HWPX in Bilder umwandeln",
     slug: "hwp-to-image-converter",
   },

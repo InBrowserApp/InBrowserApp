@@ -6,5 +6,5 @@ export const tool = defineTool({
   icon: "file-text",
   tags: ["hwp", "hwpx", "hangul", "hancom", "pdf", "document", "converter"],
   relatedGroups: ["hwp"],
-  relatedTools: ["hwp-to-image-converter", "hwp-viewer"],
+  relatedTools: ["hwp-text-extractor", "hwp-to-image-converter", "hwp-viewer"],
 })

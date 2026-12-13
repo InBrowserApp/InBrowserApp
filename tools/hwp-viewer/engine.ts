@@ -2,6 +2,8 @@ import init, { HwpDocument } from "@rhwp/core"
 import wasmUrl from "@rhwp/core/rhwp_bg.wasm?gzip-url"
 import { loadWasmSource } from "@workspace/hwp/wasm"
 import { preflight } from "./preflight"
+export { failure } from "./failure"
+export type { Failure } from "./types"
 
 export async function openEngine(bytes: Uint8Array) {
   preflight(bytes)

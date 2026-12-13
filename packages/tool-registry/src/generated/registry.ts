@@ -45176,6 +45176,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["har-analyzer", "mime-type-lookup"],
   },
   {
+    slug: "hwp-text-extractor",
+    category: "document",
+    secondaryCategories: ["text"],
+    icon: "file-text",
+    tags: [
+      "hwp",
+      "hwpx",
+      "hangul",
+      "hancom",
+      "txt",
+      "text",
+      "extractor",
+      "copy",
+      "unicode",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج النص من HWP وHWPX",
+        description:
+          "استخرج النص الكوري ومتعدد اللغات من مستندات Hangul في المتصفح. عاين النص وانسخه أو نزّله كملف TXT بترميز UTF-8.",
+      },
+      de: {
+        name: "Text aus HWP und HWPX extrahieren",
+        description:
+          "Extrahiere koreanischen und mehrsprachigen Text aus Hangul-Dokumenten im Browser. Prüfe und kopiere den Text oder lade eine UTF-8-TXT-Datei herunter.",
+      },
+      en: {
+        name: "HWP / HWPX Text Extractor",
+        description:
+          "Extract Korean and multilingual text from Hangul documents in your browser. Preview and copy the text or download a UTF-8 TXT file.",
+      },
+      es: {
+        name: "Extractor de texto de HWP / HWPX",
+        description:
+          "Extrae texto coreano y multilingüe de documentos Hangul en tu navegador. Revisa y copia el texto o descarga un archivo TXT en UTF-8.",
+      },
+      fr: {
+        name: "Extracteur de texte HWP / HWPX",
+        description:
+          "Extrayez le texte coréen et multilingue de documents Hangul dans votre navigateur. Vérifiez et copiez le texte ou téléchargez un fichier TXT en UTF-8.",
+      },
+      he: {
+        name: "חילוץ טקסט מ־HWP ו־HWPX",
+        description:
+          "חלצו טקסט קוריאני ורב־לשוני ממסמכי Hangul בדפדפן. הציגו והעתיקו את הטקסט או הורידו קובץ TXT בקידוד UTF-8.",
+      },
+      hi: {
+        name: "HWP और HWPX से टेक्स्ट निकालें",
+        description:
+          "ब्राउज़र में Hangul दस्तावेज़ों से कोरियाई और बहुभाषी टेक्स्ट निकालें। टेक्स्ट देखें और कॉपी करें या UTF-8 TXT फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstrak Teks HWP dan HWPX",
+        description:
+          "Ekstrak teks Korea dan multibahasa dari dokumen Hangul di browser. Pratinjau dan salin teks atau unduh file TXT UTF-8.",
+      },
+      it: {
+        name: "Estrattore di testo HWP / HWPX",
+        description:
+          "Estrai testo coreano e multilingue dai documenti Hangul nel browser. Controlla e copia il testo o scarica un file TXT in UTF-8.",
+      },
+      ja: {
+        name: "HWP・HWPXテキスト抽出",
+        description:
+          "Hangul文書から韓国語や多言語のテキストをブラウザーで抽出。プレビュー、コピー、UTF-8のTXTファイルとして保存できます。",
+      },
+      ko: {
+        name: "HWP·HWPX 텍스트 추출기",
+        description:
+          "한글 문서에서 한국어와 다국어 텍스트를 브라우저에서 추출하세요. 미리 보고 복사하거나 UTF-8 TXT 파일로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Ekstrak Teks HWP dan HWPX",
+        description:
+          "Ekstrak teks Korea dan pelbagai bahasa daripada dokumen Hangul dalam pelayar. Pratonton dan salin teks atau muat turun fail TXT UTF-8.",
+      },
+      nl: {
+        name: "Tekst uit HWP en HWPX halen",
+        description:
+          "Haal Koreaanse en meertalige tekst uit Hangul-documenten in je browser. Bekijk en kopieer de tekst of download een UTF-8-TXT-bestand.",
+      },
+      no: {
+        name: "Trekk ut tekst fra HWP og HWPX",
+        description:
+          "Trekk ut koreansk og flerspråklig tekst fra Hangul-dokumenter i nettleseren. Forhåndsvis og kopier teksten eller last ned en UTF-8-kodet TXT-fil.",
+      },
+      pl: {
+        name: "Wyodrębnianie tekstu z HWP i HWPX",
+        description:
+          "Wyodrębnij koreański i wielojęzyczny tekst z dokumentów Hangul w przeglądarce. Sprawdź i skopiuj tekst lub pobierz plik TXT w UTF-8.",
+      },
+      pt: {
+        name: "Extrator de texto HWP / HWPX",
+        description:
+          "Extraia texto em coreano e outros idiomas de documentos Hangul no navegador. Revise e copie o texto ou baixe um arquivo TXT em UTF-8.",
+      },
+      ru: {
+        name: "Извлечение текста из HWP и HWPX",
+        description:
+          "Извлекайте корейский и многоязычный текст из документов Hangul в браузере. Просмотрите и скопируйте текст или скачайте TXT в UTF-8.",
+      },
+      sv: {
+        name: "Extrahera text från HWP och HWPX",
+        description:
+          "Extrahera koreansk och flerspråkig text från Hangul-dokument i webbläsaren. Förhandsgranska och kopiera texten eller ladda ned en UTF-8-kodad TXT-fil.",
+      },
+      th: {
+        name: "ดึงข้อความจาก HWP และ HWPX",
+        description:
+          "ดึงข้อความภาษาเกาหลีและหลายภาษาจากเอกสาร Hangul ในเบราว์เซอร์ ดูตัวอย่าง คัดลอก หรือดาวน์โหลดไฟล์ TXT แบบ UTF-8",
+      },
+      tr: {
+        name: "HWP / HWPX Metin Çıkarıcı",
+        description:
+          "Hangul belgelerindeki Korece ve çok dilli metinleri tarayıcınızda çıkarın. Metni inceleyip kopyalayın veya UTF-8 TXT dosyası olarak indirin.",
+      },
+      vi: {
+        name: "Trích xuất văn bản HWP và HWPX",
+        description:
+          "Trích xuất văn bản tiếng Hàn và nhiều ngôn ngữ từ tài liệu Hangul trong trình duyệt. Xem trước, sao chép hoặc tải xuống tệp TXT UTF-8.",
+      },
+      "zh-CN": {
+        name: "HWP / HWPX 文本提取器",
+        description:
+          "在浏览器中提取 Hangul 文档中的韩文和多语言文本。预览、复制文本或下载 UTF-8 TXT 文件。",
+      },
+      "zh-TW": {
+        name: "HWP / HWPX 文字擷取工具",
+        description:
+          "在瀏覽器中擷取 Hangul 文件的韓文與多語文字。預覽並複製文字，或下載 UTF-8 TXT 檔。",
+      },
+    },
+    relatedGroups: ["hwp"],
+    relatedTools: [
+      "hwp-viewer",
+      "hwp-to-pdf-converter",
+      "hwp-to-image-converter",
+      "image-to-text-converter",
+    ],
+  },
+  {
     slug: "hwp-to-image-converter",
     category: "document",
     secondaryCategories: ["image"],
@@ -45310,7 +45451,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["hwp"],
-    relatedTools: ["hwp-viewer", "hwp-to-pdf-converter"],
+    relatedTools: ["hwp-text-extractor", "hwp-viewer", "hwp-to-pdf-converter"],
   },
   {
     slug: "hwp-to-pdf-converter",
@@ -45436,7 +45577,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["hwp"],
-    relatedTools: ["hwp-to-image-converter", "hwp-viewer"],
+    relatedTools: [
+      "hwp-text-extractor",
+      "hwp-to-image-converter",
+      "hwp-viewer",
+    ],
   },
   {
     slug: "hwp-viewer",
@@ -45561,7 +45706,11 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["hwp"],
-    relatedTools: ["hwp-to-image-converter", "hwp-to-pdf-converter"],
+    relatedTools: [
+      "hwp-text-extractor",
+      "hwp-to-image-converter",
+      "hwp-to-pdf-converter",
+    ],
   },
   {
     slug: "iban-validator",
@@ -158844,6 +158993,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["http-inspection"],
     relatedTools: ["har-analyzer", "mime-type-lookup"],
   },
+  "hwp-text-extractor": {
+    slug: "hwp-text-extractor",
+    category: "document",
+    secondaryCategories: ["text"],
+    icon: "file-text",
+    tags: [
+      "hwp",
+      "hwpx",
+      "hangul",
+      "hancom",
+      "txt",
+      "text",
+      "extractor",
+      "copy",
+      "unicode",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج النص من HWP وHWPX",
+        description:
+          "استخرج النص الكوري ومتعدد اللغات من مستندات Hangul في المتصفح. عاين النص وانسخه أو نزّله كملف TXT بترميز UTF-8.",
+      },
+      de: {
+        name: "Text aus HWP und HWPX extrahieren",
+        description:
+          "Extrahiere koreanischen und mehrsprachigen Text aus Hangul-Dokumenten im Browser. Prüfe und kopiere den Text oder lade eine UTF-8-TXT-Datei herunter.",
+      },
+      en: {
+        name: "HWP / HWPX Text Extractor",
+        description:
+          "Extract Korean and multilingual text from Hangul documents in your browser. Preview and copy the text or download a UTF-8 TXT file.",
+      },
+      es: {
+        name: "Extractor de texto de HWP / HWPX",
+        description:
+          "Extrae texto coreano y multilingüe de documentos Hangul en tu navegador. Revisa y copia el texto o descarga un archivo TXT en UTF-8.",
+      },
+      fr: {
+        name: "Extracteur de texte HWP / HWPX",
+        description:
+          "Extrayez le texte coréen et multilingue de documents Hangul dans votre navigateur. Vérifiez et copiez le texte ou téléchargez un fichier TXT en UTF-8.",
+      },
+      he: {
+        name: "חילוץ טקסט מ־HWP ו־HWPX",
+        description:
+          "חלצו טקסט קוריאני ורב־לשוני ממסמכי Hangul בדפדפן. הציגו והעתיקו את הטקסט או הורידו קובץ TXT בקידוד UTF-8.",
+      },
+      hi: {
+        name: "HWP और HWPX से टेक्स्ट निकालें",
+        description:
+          "ब्राउज़र में Hangul दस्तावेज़ों से कोरियाई और बहुभाषी टेक्स्ट निकालें। टेक्स्ट देखें और कॉपी करें या UTF-8 TXT फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstrak Teks HWP dan HWPX",
+        description:
+          "Ekstrak teks Korea dan multibahasa dari dokumen Hangul di browser. Pratinjau dan salin teks atau unduh file TXT UTF-8.",
+      },
+      it: {
+        name: "Estrattore di testo HWP / HWPX",
+        description:
+          "Estrai testo coreano e multilingue dai documenti Hangul nel browser. Controlla e copia il testo o scarica un file TXT in UTF-8.",
+      },
+      ja: {
+        name: "HWP・HWPXテキスト抽出",
+        description:
+          "Hangul文書から韓国語や多言語のテキストをブラウザーで抽出。プレビュー、コピー、UTF-8のTXTファイルとして保存できます。",
+      },
+      ko: {
+        name: "HWP·HWPX 텍스트 추출기",
+        description:
+          "한글 문서에서 한국어와 다국어 텍스트를 브라우저에서 추출하세요. 미리 보고 복사하거나 UTF-8 TXT 파일로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Ekstrak Teks HWP dan HWPX",
+        description:
+          "Ekstrak teks Korea dan pelbagai bahasa daripada dokumen Hangul dalam pelayar. Pratonton dan salin teks atau muat turun fail TXT UTF-8.",
+      },
+      nl: {
+        name: "Tekst uit HWP en HWPX halen",
+        description:
+          "Haal Koreaanse en meertalige tekst uit Hangul-documenten in je browser. Bekijk en kopieer de tekst of download een UTF-8-TXT-bestand.",
+      },
+      no: {
+        name: "Trekk ut tekst fra HWP og HWPX",
+        description:
+          "Trekk ut koreansk og flerspråklig tekst fra Hangul-dokumenter i nettleseren. Forhåndsvis og kopier teksten eller last ned en UTF-8-kodet TXT-fil.",
+      },
+      pl: {
+        name: "Wyodrębnianie tekstu z HWP i HWPX",
+        description:
+          "Wyodrębnij koreański i wielojęzyczny tekst z dokumentów Hangul w przeglądarce. Sprawdź i skopiuj tekst lub pobierz plik TXT w UTF-8.",
+      },
+      pt: {
+        name: "Extrator de texto HWP / HWPX",
+        description:
+          "Extraia texto em coreano e outros idiomas de documentos Hangul no navegador. Revise e copie o texto ou baixe um arquivo TXT em UTF-8.",
+      },
+      ru: {
+        name: "Извлечение текста из HWP и HWPX",
+        description:
+          "Извлекайте корейский и многоязычный текст из документов Hangul в браузере. Просмотрите и скопируйте текст или скачайте TXT в UTF-8.",
+      },
+      sv: {
+        name: "Extrahera text från HWP och HWPX",
+        description:
+          "Extrahera koreansk och flerspråkig text från Hangul-dokument i webbläsaren. Förhandsgranska och kopiera texten eller ladda ned en UTF-8-kodad TXT-fil.",
+      },
+      th: {
+        name: "ดึงข้อความจาก HWP และ HWPX",
+        description:
+          "ดึงข้อความภาษาเกาหลีและหลายภาษาจากเอกสาร Hangul ในเบราว์เซอร์ ดูตัวอย่าง คัดลอก หรือดาวน์โหลดไฟล์ TXT แบบ UTF-8",
+      },
+      tr: {
+        name: "HWP / HWPX Metin Çıkarıcı",
+        description:
+          "Hangul belgelerindeki Korece ve çok dilli metinleri tarayıcınızda çıkarın. Metni inceleyip kopyalayın veya UTF-8 TXT dosyası olarak indirin.",
+      },
+      vi: {
+        name: "Trích xuất văn bản HWP và HWPX",
+        description:
+          "Trích xuất văn bản tiếng Hàn và nhiều ngôn ngữ từ tài liệu Hangul trong trình duyệt. Xem trước, sao chép hoặc tải xuống tệp TXT UTF-8.",
+      },
+      "zh-CN": {
+        name: "HWP / HWPX 文本提取器",
+        description:
+          "在浏览器中提取 Hangul 文档中的韩文和多语言文本。预览、复制文本或下载 UTF-8 TXT 文件。",
+      },
+      "zh-TW": {
+        name: "HWP / HWPX 文字擷取工具",
+        description:
+          "在瀏覽器中擷取 Hangul 文件的韓文與多語文字。預覽並複製文字，或下載 UTF-8 TXT 檔。",
+      },
+    },
+    relatedGroups: ["hwp"],
+    relatedTools: [
+      "hwp-viewer",
+      "hwp-to-pdf-converter",
+      "hwp-to-image-converter",
+      "image-to-text-converter",
+    ],
+  },
   "hwp-to-image-converter": {
     slug: "hwp-to-image-converter",
     category: "document",
@@ -158979,7 +159269,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["hwp"],
-    relatedTools: ["hwp-viewer", "hwp-to-pdf-converter"],
+    relatedTools: ["hwp-text-extractor", "hwp-viewer", "hwp-to-pdf-converter"],
   },
   "hwp-to-pdf-converter": {
     slug: "hwp-to-pdf-converter",
@@ -159105,7 +159395,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["hwp"],
-    relatedTools: ["hwp-to-image-converter", "hwp-viewer"],
+    relatedTools: [
+      "hwp-text-extractor",
+      "hwp-to-image-converter",
+      "hwp-viewer",
+    ],
   },
   "hwp-viewer": {
     slug: "hwp-viewer",
@@ -159230,7 +159524,11 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["hwp"],
-    relatedTools: ["hwp-to-image-converter", "hwp-to-pdf-converter"],
+    relatedTools: [
+      "hwp-text-extractor",
+      "hwp-to-image-converter",
+      "hwp-to-pdf-converter",
+    ],
   },
   "iban-validator": {
     slug: "iban-validator",

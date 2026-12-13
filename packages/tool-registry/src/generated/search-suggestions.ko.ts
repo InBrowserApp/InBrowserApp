@@ -1714,6 +1714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "HWP·HWPX 텍스트 추출기",
+    slug: "hwp-text-extractor",
+  },
+  {
+    category: "document",
     name: "HWP·HWPX 이미지 변환기",
     slug: "hwp-to-image-converter",
   },

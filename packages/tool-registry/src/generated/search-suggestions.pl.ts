@@ -1714,6 +1714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Wyodrębnianie tekstu z HWP i HWPX",
+    slug: "hwp-text-extractor",
+  },
+  {
+    category: "document",
     name: "Konwerter HWP i HWPX na obrazy",
     slug: "hwp-to-image-converter",
   },
