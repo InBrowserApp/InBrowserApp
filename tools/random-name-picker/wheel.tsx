@@ -29,8 +29,8 @@ export default function Wheel({
   wheelRef: Ref<HTMLSpanElement>
 }) {
   const step = 360 / (names.length || colors.length)
-  // At the inner end of a label, leave enough arc for a readable line of text.
-  const fontSize = Math.min(17, Math.floor(340 / names.length))
+  // On a 216px wheel the inner edge of the labels has about 200px of circumference.
+  const fontSize = Math.min(17, Math.floor(190 / names.length))
   return (
     <span
       dir="ltr"
@@ -53,7 +53,7 @@ export default function Wheel({
             >
               <span
                 dir="auto"
-                className="absolute top-1/2 left-[61%] block w-[34%] -translate-y-1/2 truncate text-center font-semibold text-white"
+                className="absolute top-1/2 left-[65%] block w-[29%] -translate-y-1/2 truncate text-center leading-tight font-semibold text-white"
                 style={{ fontSize }}
               >
                 {name}

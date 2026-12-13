@@ -49,6 +49,13 @@ test("locks the roster until the wheel lands, then supports another draw", () =>
     expect(screen.getByText(messages.selected)).toBeTruthy()
     fireEvent.click(button(messages.again))
     act(() => animation.oncancel())
+    animate.mockImplementationOnce(() => {
+      throw new Error("Animation unavailable")
+    })
+    fireEvent.click(button(messages.again))
+    expect(button(messages.again).disabled).toBe(false)
+    expect(roster().readOnly).toBe(false)
+    expect(screen.getByText(messages.selected)).toBeTruthy()
     fireEvent.click(button(messages.clear))
     expect(roster().value).toBe("")
     expect(screen.queryByText(messages.selected)).toBeNull()

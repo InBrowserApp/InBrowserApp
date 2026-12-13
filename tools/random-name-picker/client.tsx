@@ -64,14 +64,21 @@ export default function RandomNamePicker({
       return
     }
     const end = 360 * 5 - (360 * index) / names.length
+    let animation: Animation
+    try {
+      animation = wheel.current!.animate(
+        [
+          { transform: "rotate(" + angle + "deg)" },
+          { transform: "rotate(" + end + "deg)" },
+        ],
+        { duration: 2600, easing: "cubic-bezier(0.16,0.75,0.16,1)" }
+      )
+    } catch {
+      // The draw is complete even if the browser cannot start the animation.
+      finish()
+      return
+    }
     setDraw({ index, spinning: true })
-    const animation = wheel.current!.animate(
-      [
-        { transform: "rotate(" + angle + "deg)" },
-        { transform: "rotate(" + end + "deg)" },
-      ],
-      { duration: 2600, easing: "cubic-bezier(0.16,0.75,0.16,1)" }
-    )
     animation.onfinish = finish
     animation.oncancel = finish
   }
