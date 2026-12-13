@@ -6,6 +6,7 @@
   "exports": {
     ".": "./src/open-workbook.ts",
     "./types": "./src/types.ts",
+    "./filenames": "./src/filenames.ts",
     "./errors": "./src/errors.ts",
     "./read-workbook": "./src/read-workbook.ts",
     "./values": "./src/values.ts",

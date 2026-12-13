@@ -1,5 +1,5 @@
 import { CFB, read, utils } from "xlsx"
-import type { WorkBook } from "xlsx"
+import type { WorkBook, ParsingOptions } from "xlsx"
 import { strToU8, unzipSync, zipSync } from "fflate"
 import { SaxesParser } from "saxes"
 import { describe } from "@workspace/spreadsheet-conversion"
@@ -14,7 +14,10 @@ const sheetNamespaces = new Set([
 const xlsxMime =
   "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"
 
-export function readXlsx(bytes: Uint8Array) {
+export function readXlsx(
+  bytes: Uint8Array,
+  options: Pick<ParsingOptions, "cellStyles" | "nodim"> = {}
+) {
   if (bytes[0] === 0xd0 && bytes[1] === 0xcf) {
     const cfb = CFB.read(bytes, { type: "buffer" })
     if (CFB.find(cfb, "EncryptedPackage") || CFB.find(cfb, "EncryptionInfo"))
@@ -139,6 +142,7 @@ export function readXlsx(bytes: Uint8Array) {
   if (workbookType !== xlsxMime) throw new Error("unsupported")
   const book = read(bytes, {
     type: "array",
+    ...options,
     cellFormula: true,
     cellNF: true,
     cellText: true,

@@ -22,6 +22,7 @@ export const tool = defineTool({
   ],
   relatedGroups: ["spreadsheet-data"],
   relatedTools: [
+    "excel-workbook-splitter",
     "spreadsheet-data-export",
     "csv-editor",
     "xlsx-to-ods-converter",

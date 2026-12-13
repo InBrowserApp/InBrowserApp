@@ -1,0 +1,4 @@
+{
+  "name": "Excel 活頁簿分割工具",
+  "description": "在瀏覽器中依工作表分割 XLSX 檔案。將單張工作表下載為 Excel 活頁簿，或將多張工作表分別存成 XLSX 並打包成 ZIP。"
+}
