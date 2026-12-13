@@ -3194,6 +3194,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "random",
+    name: "Slumpa lag och grupper",
+    slug: "random-team-generator",
+  },
+  {
+    category: "random",
     name: "Generator för slumpmässiga UPC-koder",
     slug: "random-upc-generator",
   },

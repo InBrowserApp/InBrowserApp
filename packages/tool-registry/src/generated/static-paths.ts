@@ -58698,6 +58698,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "random-team-generator",
+    language: "ar",
+  },
+  {
+    slug: "random-team-generator",
+    language: "de",
+  },
+  {
+    slug: "random-team-generator",
+    language: "en",
+  },
+  {
+    slug: "random-team-generator",
+    language: "es",
+  },
+  {
+    slug: "random-team-generator",
+    language: "fr",
+  },
+  {
+    slug: "random-team-generator",
+    language: "he",
+  },
+  {
+    slug: "random-team-generator",
+    language: "hi",
+  },
+  {
+    slug: "random-team-generator",
+    language: "id",
+  },
+  {
+    slug: "random-team-generator",
+    language: "it",
+  },
+  {
+    slug: "random-team-generator",
+    language: "ja",
+  },
+  {
+    slug: "random-team-generator",
+    language: "ko",
+  },
+  {
+    slug: "random-team-generator",
+    language: "ms",
+  },
+  {
+    slug: "random-team-generator",
+    language: "nl",
+  },
+  {
+    slug: "random-team-generator",
+    language: "no",
+  },
+  {
+    slug: "random-team-generator",
+    language: "pl",
+  },
+  {
+    slug: "random-team-generator",
+    language: "pt",
+  },
+  {
+    slug: "random-team-generator",
+    language: "ru",
+  },
+  {
+    slug: "random-team-generator",
+    language: "sv",
+  },
+  {
+    slug: "random-team-generator",
+    language: "th",
+  },
+  {
+    slug: "random-team-generator",
+    language: "tr",
+  },
+  {
+    slug: "random-team-generator",
+    language: "vi",
+  },
+  {
+    slug: "random-team-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "random-team-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "random-upc-generator",
     language: "ar",
   },

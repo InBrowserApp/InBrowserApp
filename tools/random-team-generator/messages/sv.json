@@ -1,0 +1,21 @@
+{
+  "names": "Namn",
+  "count": "Deltagare: {count}",
+  "hint": "Ett namn per rad. Upprepade namn räknas som separata personer.",
+  "example": "Använd exempel",
+  "clear": "Rensa",
+  "byCount": "Antal lag",
+  "bySize": "Största lagstorlek",
+  "mode": "Gruppera efter",
+  "size": "Personer per lag",
+  "preview": "Lag: {teams} · Personer per lag: {size}",
+  "needNames": "Ange minst två namn för att skapa lag.",
+  "invalidCount": "Ange ett heltal mellan 1 och {count}.",
+  "invalidSize": "Ange ett heltal som är minst 1.",
+  "generate": "Skapa lag",
+  "shuffle": "Blanda igen",
+  "result": "Lag",
+  "team": "Lag {number}",
+  "copy": "Kopiera alla lag",
+  "copied": "Kopierat"
+}

@@ -3194,6 +3194,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "random",
+    name: "Rastgele Takım Oluşturucu",
+    slug: "random-team-generator",
+  },
+  {
+    category: "random",
     name: "Rastgele UPC Oluşturucu",
     slug: "random-upc-generator",
   },

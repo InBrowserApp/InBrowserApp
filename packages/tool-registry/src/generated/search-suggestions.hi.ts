@@ -3194,6 +3194,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "random",
+    name: "यादृच्छिक टीम बनाने वाला टूल",
+    slug: "random-team-generator",
+  },
+  {
+    category: "random",
     name: "रैंडम UPC जनरेटर",
     slug: "random-upc-generator",
   },

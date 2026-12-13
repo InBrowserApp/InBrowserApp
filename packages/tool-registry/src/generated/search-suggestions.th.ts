@@ -3194,6 +3194,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "random",
+    name: "สุ่มแบ่งกลุ่มและจัดทีม",
+    slug: "random-team-generator",
+  },
+  {
+    category: "random",
     name: "ตัวสร้างรหัส UPC แบบสุ่ม",
     slug: "random-upc-generator",
   },

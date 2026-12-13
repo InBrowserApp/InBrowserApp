@@ -3194,6 +3194,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "random",
+    name: "랜덤 팀 나누기",
+    slug: "random-team-generator",
+  },
+  {
+    category: "random",
     name: "무작위 UPC 생성기",
     slug: "random-upc-generator",
   },

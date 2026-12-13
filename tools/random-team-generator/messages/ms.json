@@ -1,0 +1,21 @@
+{
+  "names": "Nama",
+  "count": "Peserta: {count}",
+  "hint": "Satu nama setiap baris. Nama berulang dikira sebagai orang berasingan.",
+  "example": "Gunakan contoh",
+  "clear": "Kosongkan",
+  "byCount": "Bilangan pasukan",
+  "bySize": "Saiz maksimum pasukan",
+  "mode": "Kumpulkan mengikut",
+  "size": "Orang setiap pasukan",
+  "preview": "Pasukan: {teams} · Orang setiap pasukan: {size}",
+  "needNames": "Masukkan sekurang-kurangnya dua nama untuk membentuk pasukan.",
+  "invalidCount": "Masukkan nombor bulat antara 1 hingga {count}.",
+  "invalidSize": "Masukkan nombor bulat 1 atau lebih.",
+  "generate": "Bentuk pasukan",
+  "shuffle": "Rawakkan semula",
+  "result": "Pasukan",
+  "team": "Pasukan {number}",
+  "copy": "Salin semua pasukan",
+  "copied": "Disalin"
+}

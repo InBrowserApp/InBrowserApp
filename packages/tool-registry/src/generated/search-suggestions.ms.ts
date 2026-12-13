@@ -3194,6 +3194,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "random",
+    name: "Pembahagi Kumpulan Rawak",
+    slug: "random-team-generator",
+  },
+  {
+    category: "random",
     name: "Penjana UPC Rawak",
     slug: "random-upc-generator",
   },

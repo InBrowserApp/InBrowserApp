@@ -790,6 +790,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/random-phone-number-generator/page"),
   "random-postal-code-generator": () =>
     import("@tool/random-postal-code-generator/page"),
+  "random-team-generator": () => import("@tool/random-team-generator/page"),
   "random-upc-generator": () => import("@tool/random-upc-generator/page"),
   "random-vin-generator": () => import("@tool/random-vin-generator/page"),
   "rar-to-zip-converter": () => import("@tool/rar-to-zip-converter/page"),

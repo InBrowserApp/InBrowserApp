@@ -3194,6 +3194,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "random",
+    name: "Lag tilfeldige lag og grupper",
+    slug: "random-team-generator",
+  },
+  {
+    category: "random",
     name: "Tilfeldig UPC-generator",
     slug: "random-upc-generator",
   },

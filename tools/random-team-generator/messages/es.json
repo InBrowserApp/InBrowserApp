@@ -1,0 +1,21 @@
+{
+  "names": "Nombres",
+  "count": "Participantes: {count}",
+  "hint": "Un nombre por línea. Los nombres repetidos cuentan como personas distintas.",
+  "example": "Usar ejemplo",
+  "clear": "Borrar",
+  "byCount": "Número de equipos",
+  "bySize": "Tamaño máximo del equipo",
+  "mode": "Agrupar por",
+  "size": "Personas por equipo",
+  "preview": "Equipos: {teams} · Personas por equipo: {size}",
+  "needNames": "Introduce al menos dos nombres para formar equipos.",
+  "invalidCount": "Introduce un número entero entre 1 y {count}.",
+  "invalidSize": "Introduce un número entero igual o mayor que 1.",
+  "generate": "Formar equipos",
+  "shuffle": "Mezclar de nuevo",
+  "result": "Equipos",
+  "team": "Equipo {number}",
+  "copy": "Copiar todos los equipos",
+  "copied": "Copiado"
+}

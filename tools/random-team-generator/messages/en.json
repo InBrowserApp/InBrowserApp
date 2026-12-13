@@ -1,0 +1,21 @@
+{
+  "names": "Names",
+  "count": "Participants: {count}",
+  "hint": "One name per line. Repeated names count as separate people.",
+  "example": "Use example",
+  "clear": "Clear",
+  "byCount": "Number of teams",
+  "bySize": "Maximum team size",
+  "mode": "Group by",
+  "size": "People per team",
+  "preview": "Teams: {teams} · People per team: {size}",
+  "needNames": "Enter at least two names to make teams.",
+  "invalidCount": "Enter a whole number between 1 and {count}.",
+  "invalidSize": "Enter a whole number of 1 or more.",
+  "generate": "Make teams",
+  "shuffle": "Shuffle again",
+  "result": "Teams",
+  "team": "Team {number}",
+  "copy": "Copy all teams",
+  "copied": "Copied"
+}

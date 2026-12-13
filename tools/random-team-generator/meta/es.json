@@ -1,0 +1,4 @@
+{
+  "name": "Generador de equipos aleatorios",
+  "description": "Pega una lista de nombres para formar equipos aleatorios para una clase, juego o taller. Elige el número de equipos o el tamaño máximo, mezcla y copia los grupos."
+}

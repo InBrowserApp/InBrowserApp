@@ -1,0 +1,21 @@
+{
+  "names": "Navn",
+  "count": "Deltakere: {count}",
+  "hint": "Ett navn per linje. Gjentatte navn telles som ulike personer.",
+  "example": "Bruk eksempel",
+  "clear": "Tøm",
+  "byCount": "Antall lag",
+  "bySize": "Maksimal lagstørrelse",
+  "mode": "Grupper etter",
+  "size": "Personer per lag",
+  "preview": "Lag: {teams} · Personer per lag: {size}",
+  "needNames": "Skriv inn minst to navn for å lage lag.",
+  "invalidCount": "Skriv inn et heltall mellom 1 og {count}.",
+  "invalidSize": "Skriv inn et heltall på minst 1.",
+  "generate": "Lag lag",
+  "shuffle": "Bland på nytt",
+  "result": "Lag",
+  "team": "Lag {number}",
+  "copy": "Kopier alle lag",
+  "copied": "Kopiert"
+}

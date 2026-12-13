@@ -3194,6 +3194,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "random",
+    name: "ランダムチーム分けツール",
+    slug: "random-team-generator",
+  },
+  {
+    category: "random",
     name: "ランダム UPC ジェネレーター",
     slug: "random-upc-generator",
   },

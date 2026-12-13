@@ -1,0 +1,21 @@
+{
+  "names": "姓名",
+  "count": "參與人數：{count}",
+  "hint": "每行一個姓名。重複姓名會視為不同的人。",
+  "example": "使用範例",
+  "clear": "清除",
+  "byCount": "依組數分組",
+  "bySize": "依人數上限分組",
+  "mode": "分組方式",
+  "size": "每組人數",
+  "preview": "組數：{teams} · 每組人數：{size}",
+  "needNames": "請至少輸入兩個姓名再分組。",
+  "invalidCount": "請輸入 1 到 {count} 之間的整數。",
+  "invalidSize": "請輸入大於或等於 1 的整數。",
+  "generate": "產生分組",
+  "shuffle": "重新打亂",
+  "result": "分組結果",
+  "team": "第 {number} 組",
+  "copy": "複製所有分組",
+  "copied": "已複製"
+}

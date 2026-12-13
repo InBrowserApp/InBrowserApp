@@ -1,0 +1,21 @@
+{
+  "names": "姓名",
+  "count": "参与人数：{count}",
+  "hint": "每行一个姓名。重复姓名按不同的人计算。",
+  "example": "使用示例",
+  "clear": "清空",
+  "byCount": "按组数分组",
+  "bySize": "按人数上限分组",
+  "mode": "分组方式",
+  "size": "每组人数",
+  "preview": "组数：{teams} · 每组人数：{size}",
+  "needNames": "请至少输入两个姓名再分组。",
+  "invalidCount": "请输入 1 到 {count} 之间的整数。",
+  "invalidSize": "请输入大于或等于 1 的整数。",
+  "generate": "生成分组",
+  "shuffle": "重新打乱",
+  "result": "分组结果",
+  "team": "第 {number} 组",
+  "copy": "复制全部分组",
+  "copied": "已复制"
+}

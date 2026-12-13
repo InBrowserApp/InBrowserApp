@@ -1,0 +1,21 @@
+{
+  "names": "Tên",
+  "count": "Người tham gia: {count}",
+  "hint": "Mỗi dòng một tên. Tên trùng được tính là những người riêng biệt.",
+  "example": "Dùng ví dụ",
+  "clear": "Xóa",
+  "byCount": "Số nhóm",
+  "bySize": "Số người tối đa mỗi nhóm",
+  "mode": "Chia nhóm theo",
+  "size": "Số người mỗi nhóm",
+  "preview": "Nhóm: {teams} · Số người mỗi nhóm: {size}",
+  "needNames": "Nhập ít nhất hai tên để tạo nhóm.",
+  "invalidCount": "Nhập số nguyên từ 1 đến {count}.",
+  "invalidSize": "Nhập số nguyên từ 1 trở lên.",
+  "generate": "Tạo nhóm",
+  "shuffle": "Xáo trộn lại",
+  "result": "Các nhóm",
+  "team": "Nhóm {number}",
+  "copy": "Sao chép tất cả nhóm",
+  "copied": "Đã sao chép"
+}

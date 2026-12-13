@@ -3194,6 +3194,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "random",
+    name: "מחולל קבוצות אקראיות",
+    slug: "random-team-generator",
+  },
+  {
+    category: "random",
     name: "מחולל קודי UPC אקראיים",
     slug: "random-upc-generator",
   },

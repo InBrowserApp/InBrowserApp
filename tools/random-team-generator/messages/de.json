@@ -1,0 +1,21 @@
+{
+  "names": "Namen",
+  "count": "Teilnehmende: {count}",
+  "hint": "Ein Name pro Zeile. Wiederholte Namen zählen als unterschiedliche Personen.",
+  "example": "Beispiel verwenden",
+  "clear": "Leeren",
+  "byCount": "Anzahl der Teams",
+  "bySize": "Maximale Teamgröße",
+  "mode": "Gruppieren nach",
+  "size": "Personen pro Team",
+  "preview": "Teams: {teams} · Personen pro Team: {size}",
+  "needNames": "Gib mindestens zwei Namen ein, um Teams zu bilden.",
+  "invalidCount": "Gib eine ganze Zahl zwischen 1 und {count} ein.",
+  "invalidSize": "Gib eine ganze Zahl ab 1 ein.",
+  "generate": "Teams bilden",
+  "shuffle": "Erneut mischen",
+  "result": "Teams",
+  "team": "Team {number}",
+  "copy": "Alle Teams kopieren",
+  "copied": "Kopiert"
+}

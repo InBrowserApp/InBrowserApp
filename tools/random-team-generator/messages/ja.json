@@ -1,0 +1,21 @@
+{
+  "names": "名前",
+  "count": "参加者：{count}人",
+  "hint": "1行に1名ずつ入力してください。同じ名前も別の人として数えます。",
+  "example": "例を使う",
+  "clear": "クリア",
+  "byCount": "チーム数",
+  "bySize": "1チームの人数上限",
+  "mode": "分け方",
+  "size": "1チームの人数",
+  "preview": "チーム数：{teams} · 1チームの人数：{size}",
+  "needNames": "チーム分けには2名以上の名前を入力してください。",
+  "invalidCount": "1以上{count}以下の整数を入力してください。",
+  "invalidSize": "1以上の整数を入力してください。",
+  "generate": "チームを作る",
+  "shuffle": "もう一度シャッフル",
+  "result": "チーム",
+  "team": "チーム {number}",
+  "copy": "全チームをコピー",
+  "copied": "コピーしました"
+}

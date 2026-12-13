@@ -1,0 +1,21 @@
+{
+  "names": "이름",
+  "count": "참가자: {count}명",
+  "hint": "한 줄에 이름 하나씩 입력하세요. 같은 이름도 별도의 사람으로 셉니다.",
+  "example": "예제 사용",
+  "clear": "지우기",
+  "byCount": "팀 수",
+  "bySize": "팀당 최대 인원",
+  "mode": "나누는 기준",
+  "size": "팀당 인원",
+  "preview": "팀: {teams}개 · 팀당 인원: {size}명",
+  "needNames": "팀을 나누려면 이름을 두 개 이상 입력하세요.",
+  "invalidCount": "1부터 {count} 사이의 정수를 입력하세요.",
+  "invalidSize": "1 이상의 정수를 입력하세요.",
+  "generate": "팀 만들기",
+  "shuffle": "다시 섞기",
+  "result": "팀",
+  "team": "팀 {number}",
+  "copy": "모든 팀 복사",
+  "copied": "복사됨"
+}

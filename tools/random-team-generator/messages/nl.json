@@ -1,0 +1,21 @@
+{
+  "names": "Namen",
+  "count": "Deelnemers: {count}",
+  "hint": "Eén naam per regel. Herhaalde namen tellen als afzonderlijke personen.",
+  "example": "Voorbeeld gebruiken",
+  "clear": "Wissen",
+  "byCount": "Aantal teams",
+  "bySize": "Maximale teamgrootte",
+  "mode": "Groeperen op",
+  "size": "Personen per team",
+  "preview": "Teams: {teams} · Personen per team: {size}",
+  "needNames": "Voer minstens twee namen in om teams te maken.",
+  "invalidCount": "Voer een geheel getal in tussen 1 en {count}.",
+  "invalidSize": "Voer een geheel getal van 1 of hoger in.",
+  "generate": "Teams maken",
+  "shuffle": "Opnieuw schudden",
+  "result": "Teams",
+  "team": "Team {number}",
+  "copy": "Alle teams kopiëren",
+  "copied": "Gekopieerd"
+}
