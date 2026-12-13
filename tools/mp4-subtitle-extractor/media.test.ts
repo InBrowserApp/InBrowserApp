@@ -12,9 +12,9 @@ const sub = { codec_type: "subtitle", codec_name: "mov_text", index: 4 }
 const report = (streams: unknown[], format = "mov,mp4,m4a") =>
   JSON.stringify({ format: { format_name: format }, streams })
 const srt =
-  "1\n00:00:01,250 --> 00:00:03,400\nOne.\r\nTwo.\n\n2\n00:00:05,000 --> 00:00:07,100\n三。\n"
+  "1\n00:00:01,250 --> 00:00:03,400\nOne.\r\nTwo.\n\n2\n00:00:05,000 --> 00:00:07,100\n三。\r\n四。\n"
 const vtt =
-  "WEBVTT\n\n00:00:01.250 --> 00:00:03.400\nOne.\nTwo.\n\n00:00:05.000 --> 00:00:07.100\n三。\n"
+  "WEBVTT\n\n00:00:01.250 --> 00:00:03.400\nOne.\nTwo.\n\n00:00:05.000 --> 00:00:07.100\n三。\n四。\n"
 
 beforeEach(() => {
   vi.resetAllMocks()
@@ -44,7 +44,7 @@ it("uses the actual stream index for both timed outputs and labels only supporte
   ])
   expect(await session.extract(session.tracks[1]!)).toEqual({
     count: 2,
-    srt: srt.replace("\r", ""),
+    srt: "1\n00:00:01,250 --> 00:00:03,400\nOne.\nTwo.\n\n2\n00:00:05,000 --> 00:00:07,100\n三。\n四。\n",
     vtt,
   })
   const [args] = ffmpeg.exec.mock.calls[0]!
@@ -96,7 +96,7 @@ it("keeps multiline text in one cue and escapes literal WebVTT markup without lo
     .mockResolvedValueOnce(
       srt
         .replace("One.\r\nTwo.", "<b> </b>")
-        .replace("三。", "<i>Hello</i>\n\n<applause> & a --> b")
+        .replace("三。\r\n四。", "<i>Hello</i>\n\n<applause> & a --> b")
     )
   const videoFile = await openVideo(file, signal)
   if (typeof videoFile === "string") throw Error(videoFile)
