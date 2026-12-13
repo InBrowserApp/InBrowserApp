@@ -1,4 +1,4 @@
 {
-  "name": "Konwerter liczb ↔ chiński zapis finansowy",
-  "description": "Dwukierunkowy konwerter liczb i kwot w chińskim zapisie finansowym. Obsługuje jednostki stosowane dla RMB i maksymalnie 2 miejsca po przecinku."
+  "name": "Konwerter chińskich liczb i kwot",
+  "description": "Zamieniaj liczby na chińskie liczebniki, pojedyncze cyfry lub kwoty w zapisie finansowym. Wpisz wartość w dowolnym polu, aby wykonać konwersję odwrotną, wybierz pismo uproszczone lub tradycyjne i skopiuj wynik."
 }

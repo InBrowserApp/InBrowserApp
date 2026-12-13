@@ -1,31 +1,11 @@
-## Que sont les nombres chinois en majuscules ?
+## Comment écrire les nombres en chinois
 
-Les montants chinois en majuscules sont la forme officielle utilisée sur
-les factures, reçus et documents bancaires pour limiter les
-falsifications. Ils remplacent les chiffres ordinaires par des
-caractères financiers comme 壹, 贰, 叁, 拾, 佰 et 仟.
+Modifiez l’un des quatre champs. Pour une quantité, saisissez `12` pour obtenir `十二` (dix plus deux). Pour une année ou un code, la forme chiffre par chiffre conserve chaque position. Par exemple, `2026` devient `二〇二六` et `007` devient `〇〇七`. La même année écrite comme quantité est `二千零二十六`.
 
-Ce convertisseur fonctionne dans les deux sens : il peut transformer un
-nombre classique en montant en majuscules de style RMB, ou convertir un
-montant en majuscules en nombre. Il prend en charge les valeurs
-négatives, les unités fixes 元/角/分 et jusqu'à deux décimales.
+## Chiffres financiers sur les reçus et les chèques
 
-### Règles d'écriture courantes
+Les chiffres financiers utilisent des caractères comme 壹, 贰 et 拾 pour rendre les montants plus difficiles à modifier. Pour `12.50`, le chinois simplifié donne `壹拾贰元伍角` et le traditionnel donne `壹拾貳圓伍角`. Les montants entiers se terminent par 整. Choisissez l’écriture et le caractère monétaire requis par votre formulaire avant de copier.
 
-Un montant complet contient généralement une partie entière, l'unité 元
-et une partie fractionnaire optionnelle écrite avec 角 et 分. Les
-montants entiers se terminent souvent par 整, et les zéros ne sont
-ajoutés qu'aux endroits nécessaires pour éviter toute ambiguïté.
+## Reconvertir les nombres chinois en chiffres
 
-Par exemple, `1024.50` peut être rendu comme `壹仟零贰拾肆元伍角` en
-sortie simplifiée, ou `壹仟零貳拾肆圓伍角` en sortie traditionnelle.
-
-### Simplifié ou traditionnel
-
-La sortie simplifiée utilise des formes comme 贰, 叁, 陆, 万 et 亿. La
-sortie traditionnelle utilise 貳, 參, 陸, 萬 et 億, tout en conservant
-la même structure financière.
-
-Choisissez le style qui correspond au standard de votre document, puis
-copiez le résultat directement dans vos contrats, factures ou formulaires
-comptables.
+Collez `一萬零五` dans le champ des nombres chinois pour obtenir `10005`, ou `壹拾貳圓整` dans le champ du montant pour obtenir `12`. Utilisez 点 ou 點 avant les décimales en chinois ordinaire. Les nombres peuvent être négatifs et comporter jusqu’à 15 chiffres entiers et deux décimales. Avec des virgules, regroupez les chiffres par trois comme dans `-12,345.60`.

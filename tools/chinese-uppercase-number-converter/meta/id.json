@@ -1,4 +1,4 @@
 {
-  "name": "Konverter Angka ↔ Angka Finansial Tionghoa",
-  "description": "Konverter dua arah antara angka dan jumlah dalam angka finansial Tionghoa. Mendukung satuan bergaya RMB dan hingga 2 angka desimal."
+  "name": "Konverter Angka dan Mata Uang Tionghoa",
+  "description": "Ubah angka menjadi bilangan Tionghoa, digit satu per satu, atau jumlah finansial. Ketik di bidang mana pun untuk konversi balik, pilih aksara sederhana atau tradisional, lalu salin hasilnya."
 }

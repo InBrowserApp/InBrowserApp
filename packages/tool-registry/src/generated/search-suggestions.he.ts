@@ -654,7 +654,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "ממיר מספרים ↔ ספרות סיניות פיננסיות",
+    name: "ממיר מספרים וסכומים לסינית",
     slug: "chinese-uppercase-number-converter",
   },
   {

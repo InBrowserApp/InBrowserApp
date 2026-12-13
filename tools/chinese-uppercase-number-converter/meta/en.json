@@ -1,4 +1,4 @@
 {
-  "name": "Number ↔ Chinese Uppercase Converter",
-  "description": "Bidirectional converter between numbers and Chinese uppercase amounts. Supports RMB-style units and up to 2 decimal places."
+  "name": "Chinese Numeral and Currency Converter",
+  "description": "Convert numbers to Chinese numerals, individual digits or financial amounts. Type in any field to convert back, switch between simplified and traditional Chinese and copy the result."
 }

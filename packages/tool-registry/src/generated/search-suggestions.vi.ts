@@ -654,7 +654,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "Trình chuyển đổi số ↔ chữ số tài chính tiếng Trung",
+    name: "Công cụ chuyển đổi số và tiền tệ tiếng Trung",
     slug: "chinese-uppercase-number-converter",
   },
   {

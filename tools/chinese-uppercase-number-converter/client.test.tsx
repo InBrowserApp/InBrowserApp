@@ -232,3 +232,27 @@ describe("ChineseUppercaseNumberConverterClient", () => {
     expect(window.localStorage.getItem(STORAGE_KEYS.variant)).toBeNull()
   })
 })
+
+test("converts edits in all fields, keeping the source during corrections", () => {
+  render(<ChineseUppercaseNumberConverterClient {...props} />)
+  const ordinary = screen.getByLabelText<HTMLTextAreaElement>(
+    messages.ordinaryLabel
+  )
+  const digits = screen.getByLabelText<HTMLTextAreaElement>(
+    messages.digitsLabel
+  )
+  fireEvent.change(ordinary, { target: { value: "一萬零五" } })
+  expect(getNumberInput().value).toBe("10005")
+  expect(digits.value).toBe("一〇〇〇五")
+  fireEvent.change(ordinary, { target: { value: "一百二" } })
+  expect(screen.getByRole("alert").textContent).toBe(messages.ordinaryInvalid)
+  expect(digits.value).toBe("")
+  fireEvent.change(digits, { target: { value: "〇〇七" } })
+  expect(getNumberInput().value).toBe("007")
+  expect(ordinary.value).toBe("七")
+  expect(getUppercaseInput().value).toBe("柒元整")
+  fireEvent.change(digits, { target: { value: "十" } })
+  expect(screen.getByRole("alert").textContent).toBe(messages.digitsInvalid)
+  fireEvent.change(digits, { target: { value: "" } })
+  expect(screen.queryByRole("alert")).toBeNull()
+})

@@ -1,31 +1,11 @@
-## Czym są chińskie wielkie liczebniki?
+## Jak zapisywać liczby po chińsku
 
-Chińskie kwoty zapisywane wielkimi liczebnikami to formalna forma
-używana na fakturach, paragonach i dokumentach bankowych, aby utrudnić
-fałszerstwa. Zwykłe cyfry zastępuje się znakami finansowymi takimi jak
-壹, 贰, 叁, 拾, 佰 i 仟.
+Edytuj dowolne z czterech pól. Aby zapisać ilość, wpisz `12`, a otrzymasz `十二` (dziesięć plus dwa). W przypadku roku lub kodu zapis cyfra po cyfrze zachowuje każdą pozycję. Na przykład `2026` zmienia się w `二〇二六`, a `007` w `〇〇七`. Ten sam rok zapisany jako ilość to `二千零二十六`.
 
-Ten konwerter działa w obie strony: może zamienić zwykłą liczbę na kwotę
-pisaną wielkimi znakami w stylu RMB albo odczytać taki zapis z powrotem
-jako liczbę. Obsługuje wartości ujemne, stałe jednostki 元/角/分 i
-maksymalnie dwa miejsca po przecinku.
+## Liczebniki finansowe na pokwitowaniach i czekach
 
-### Typowe zasady zapisu
+Liczebniki finansowe używają znaków takich jak 壹, 贰 i 拾, aby utrudnić zmianę kwot. Dla `12.50` zapis uproszczony daje `壹拾贰元伍角`, a tradycyjny `壹拾貳圓伍角`. Pełne kwoty kończą się znakiem 整. Przed skopiowaniem wybierz pismo i znak waluty wymagane w formularzu.
 
-Pełna kwota zwykle zawiera część całkowitą, jednostkę 元 oraz opcjonalną
-część ułamkową zapisywaną za pomocą 角 i 分. Kwoty całkowite często
-kończą się znakiem 整, a zera są dodawane tylko tam, gdzie są potrzebne
-dla jednoznaczności.
+## Zamiana chińskich liczebników z powrotem na liczby
 
-Na przykład `1024.50` może zostać zapisane jako `壹仟零贰拾肆元伍角` w
-wersji uproszczonej albo jako `壹仟零貳拾肆圓伍角` w wersji
-tradycyjnej.
-
-### Uproszczony a tradycyjny
-
-Wersja uproszczona używa form takich jak 贰, 叁, 陆, 万 i 亿. Wersja
-tradycyjna używa 貳, 參, 陸, 萬 i 億, ale zachowuje tę samą strukturę
-finansową.
-
-Wybierz styl zgodny ze standardem dokumentu, a następnie skopiuj wynik
-bezpośrednio do umowy, faktury lub formularza księgowego.
+Wklej `一萬零五` w polu chińskich liczebników, aby otrzymać `10005`, lub `壹拾貳圓整` w polu kwoty, aby otrzymać `12`. W zwykłym zapisie chińskim użyj 点 lub 點 przed cyframi dziesiętnymi. Liczby mogą zawierać znak minus, do 15 cyfr części całkowitej i dwa miejsca dziesiętne. Przy użyciu przecinków grupuj cyfry po trzy, jak w `-12,345.60`.

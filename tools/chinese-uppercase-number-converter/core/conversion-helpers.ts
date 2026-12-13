@@ -28,7 +28,8 @@ export function normalizeUppercaseInput(input: string): string {
 export function convertIntegerPart(
   integer: string,
   digits: string[],
-  groupUnits: string[]
+  groupUnits: string[],
+  smallUnits = SMALL_UNITS
 ): string {
   if (integer === "0") {
     return digits[0] as string
@@ -52,7 +53,7 @@ export function convertIntegerPart(
       return
     }
 
-    const groupText = convertGroup(group, digits)
+    const groupText = convertGroup(group, digits, smallUnits)
     const needsZero = result && (zeroBetweenGroups || groupValue < 1000)
 
     if (needsZero) {
@@ -66,7 +67,11 @@ export function convertIntegerPart(
   return result || (digits[0] ?? "")
 }
 
-function convertGroup(group: string, digits: string[]): string {
+function convertGroup(
+  group: string,
+  digits: string[],
+  smallUnits: string[]
+): string {
   let result = ""
   let zeroPending = false
 
@@ -83,7 +88,7 @@ function convertGroup(group: string, digits: string[]): string {
       result += digits[0]
     }
 
-    result += digits[digit]! + SMALL_UNITS[unitIndex]!
+    result += digits[digit]! + smallUnits[unitIndex]!
     zeroPending = false
   }
 

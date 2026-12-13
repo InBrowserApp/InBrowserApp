@@ -654,7 +654,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "Sayı ↔ Çince Finansal Yazım Dönüştürücü",
+    name: "Çince Sayı ve Tutar Dönüştürücü",
     slug: "chinese-uppercase-number-converter",
   },
   {

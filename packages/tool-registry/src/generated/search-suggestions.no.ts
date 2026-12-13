@@ -654,7 +654,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "Tall ↔ kinesiske finanstall-konverterer",
+    name: "Konverter kinesiske tall og beløp",
     slug: "chinese-uppercase-number-converter",
   },
   {

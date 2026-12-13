@@ -16886,123 +16886,132 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "chinese-uppercase-number-converter",
     category: "math",
-    icon: "binary",
-    tags: ["converter", "number", "chinese", "uppercase", "currency", "rmb"],
+    icon: "languages",
+    tags: [
+      "converter",
+      "number",
+      "chinese",
+      "numerals",
+      "digits",
+      "uppercase",
+      "currency",
+      "rmb",
+    ],
     locales: {
       ar: {
-        name: "محوّل الأعداد ↔ الأرقام الصينية المالية",
+        name: "محوّل الأرقام والمبالغ الصينية",
         description:
-          "تحويل ثنائي الاتجاه بين الأعداد والمبالغ المكتوبة بالأرقام الصينية المالية. يدعم وحدات الرنمينبي وما يصل إلى منزلتين عشريتين.",
+          "حوّل الأعداد إلى أرقام صينية أو أرقام منفردة أو مبالغ مالية. اكتب في أي حقل للتحويل العكسي، واختر الصينية المبسطة أو التقليدية وانسخ النتيجة.",
       },
       de: {
-        name: "Zahlenkonverter für chinesische Finanzziffern",
+        name: "Chinesische Zahlen und Geldbeträge umrechnen",
         description:
-          "Bidirektionaler Konverter zwischen Zahlen und Beträgen in chinesischer Finanzschreibweise. Unterstützt Einheiten im RMB-Stil und bis zu zwei Nachkommastellen.",
+          "Wandle Zahlen in chinesische Zahlzeichen, einzelne Ziffern oder Finanzbeträge um. Gib in einem beliebigen Feld etwas ein, um zurückzurechnen, wechsle zwischen vereinfachtem und traditionellem Chinesisch und kopiere das Ergebnis.",
       },
       en: {
-        name: "Number ↔ Chinese Uppercase Converter",
+        name: "Chinese Numeral and Currency Converter",
         description:
-          "Bidirectional converter between numbers and Chinese uppercase amounts. Supports RMB-style units and up to 2 decimal places.",
+          "Convert numbers to Chinese numerals, individual digits or financial amounts. Type in any field to convert back, switch between simplified and traditional Chinese and copy the result.",
       },
       es: {
-        name: "Conversor de números ↔ numeración financiera china",
+        name: "Conversor de números y cantidades chinas",
         description:
-          "Conversor bidireccional entre números y cantidades en numeración financiera china. Admite unidades de estilo RMB y hasta 2 decimales.",
+          "Convierte números a numeración china, dígito por dígito o a importes financieros. Escribe en cualquier campo para convertir a la inversa, elige chino simplificado o tradicional y copia el resultado.",
       },
       fr: {
-        name: "Convertisseur de nombres ↔ chiffres financiers chinois",
+        name: "Convertisseur de nombres et montants chinois",
         description:
-          "Convertisseur bidirectionnel entre nombres et montants en chiffres financiers chinois. Prend en charge les unités monétaires du RMB et jusqu’à 2 décimales.",
+          "Convertissez des nombres en chiffres chinois, chiffre par chiffre ou en montants financiers. Modifiez un champ pour convertir dans l’autre sens, choisissez le chinois simplifié ou traditionnel et copiez le résultat.",
       },
       he: {
-        name: "ממיר מספרים ↔ ספרות סיניות פיננסיות",
+        name: "ממיר מספרים וסכומים לסינית",
         description:
-          "המרה דו־כיוונית בין מספרים לסכומים בספרות סיניות פיננסיות. תומך ביחידות בסגנון RMB ובעד 2 ספרות אחרי הנקודה העשרונית.",
+          "המרת מספרים לספרות סיניות, ספרה אחר ספרה או לסכומים פיננסיים. אפשר להקליד בכל שדה להמרה חזרה, לבחור כתב מפושט או מסורתי ולהעתיק את התוצאה.",
       },
       hi: {
-        name: "संख्या ↔ चीनी वित्तीय अंक कन्वर्टर",
+        name: "चीनी अंक और मुद्रा कन्वर्टर",
         description:
-          "संख्याओं और चीनी वित्तीय अंकों में लिखी राशियों के बीच दोनों दिशाओं में रूपांतरण करें। RMB शैली की इकाइयों और अधिकतम 2 दशमलव स्थानों का समर्थन करता है।",
+          "संख्याओं को चीनी अंकों, अलग-अलग अंकों या वित्तीय राशि में बदलें। वापस बदलने के लिए किसी भी फ़ील्ड में लिखें, सरलीकृत या पारंपरिक चीनी चुनें और परिणाम कॉपी करें।",
       },
       id: {
-        name: "Konverter Angka ↔ Angka Finansial Tionghoa",
+        name: "Konverter Angka dan Mata Uang Tionghoa",
         description:
-          "Konverter dua arah antara angka dan jumlah dalam angka finansial Tionghoa. Mendukung satuan bergaya RMB dan hingga 2 angka desimal.",
+          "Ubah angka menjadi bilangan Tionghoa, digit satu per satu, atau jumlah finansial. Ketik di bidang mana pun untuk konversi balik, pilih aksara sederhana atau tradisional, lalu salin hasilnya.",
       },
       it: {
-        name: "Convertitore di numeri ↔ numeri cinesi finanziari",
+        name: "Convertitore di numeri e importi cinesi",
         description:
-          "Convertitore bidirezionale tra numeri e importi nella numerazione cinese finanziaria. Supporta le unità in stile RMB e fino a 2 cifre decimali.",
+          "Converti numeri in numerazione cinese, cifra per cifra o in importi finanziari. Scrivi in qualsiasi campo per convertire al contrario, scegli il cinese semplificato o tradizionale e copia il risultato.",
       },
       ja: {
-        name: "数値・中国語大字変換ツール",
+        name: "中国語数字・金額大写変換",
         description:
-          "数値と中国語の大字を相互変換します。人民元形式の単位と小数点以下2桁までに対応しています。",
+          "数値を中国語の漢数字、数字の逐字表記、金額の大写に相互変換。どの欄からでも入力でき、簡体字・繁体字を切り替えてコピーできます。",
       },
       ko: {
-        name: "숫자 ↔ 중국어 대자 변환기",
+        name: "중국어 숫자·금액 대자 변환기",
         description:
-          "숫자와 중국어 대자 금액을 양방향으로 변환합니다. 위안화 단위와 소수점 이하 2자리까지 지원합니다.",
+          "숫자를 중국어 숫자, 한 자리씩 읽는 표기, 금액 대자로 변환하거나 다시 숫자로 바꿉니다. 어느 칸에서든 입력하고 간체와 번체를 선택해 복사하세요.",
       },
       ms: {
-        name: "Penukar Nombor ↔ Angka Kewangan Cina",
+        name: "Penukar Angka dan Mata Wang Cina",
         description:
-          "Penukar dua hala antara nombor dan amaun dalam angka kewangan Cina. Menyokong unit gaya RMB dan sehingga 2 tempat perpuluhan.",
+          "Tukar nombor kepada angka Cina, digit satu demi satu atau amaun kewangan. Taip dalam mana-mana medan untuk menukar semula, pilih tulisan ringkas atau tradisional dan salin hasilnya.",
       },
       nl: {
-        name: "Omzetter getal ↔ Chinese financiële cijfers",
+        name: "Chinese cijfers en bedragen omzetten",
         description:
-          "Zet getallen om naar bedragen in Chinese financiële cijfers en omgekeerd. Ondersteunt RMB-eenheden en maximaal 2 decimalen.",
+          "Zet getallen om naar Chinese telwoorden, afzonderlijke cijfers of financiële bedragen. Typ in een veld om terug te rekenen, wissel tussen vereenvoudigd en traditioneel Chinees en kopieer het resultaat.",
       },
       no: {
-        name: "Tall ↔ kinesiske finanstall-konverterer",
+        name: "Konverter kinesiske tall og beløp",
         description:
-          "Toveis konverterer mellom tall og beløp skrevet med kinesiske finanstall. Støtter enheter i RMB-stil og opptil 2 desimaler.",
+          "Konverter tall til kinesiske talltegn, enkeltsifre eller finansielle beløp. Skriv i et hvilket som helst felt for å konvertere tilbake, bytt mellom forenklet og tradisjonell kinesisk og kopier resultatet.",
       },
       pl: {
-        name: "Konwerter liczb ↔ chiński zapis finansowy",
+        name: "Konwerter chińskich liczb i kwot",
         description:
-          "Dwukierunkowy konwerter liczb i kwot w chińskim zapisie finansowym. Obsługuje jednostki stosowane dla RMB i maksymalnie 2 miejsca po przecinku.",
+          "Zamieniaj liczby na chińskie liczebniki, pojedyncze cyfry lub kwoty w zapisie finansowym. Wpisz wartość w dowolnym polu, aby wykonać konwersję odwrotną, wybierz pismo uproszczone lub tradycyjne i skopiuj wynik.",
       },
       pt: {
-        name: "Conversor de números ↔ numeração financeira chinesa",
+        name: "Conversor de números e valores em chinês",
         description:
-          "Conversor bidirecional entre números e valores em numeração financeira chinesa. Suporta unidades no estilo RMB e até 2 casas decimais.",
+          "Converta números em numerais chineses, dígito por dígito ou em valores financeiros. Digite em qualquer campo para converter no sentido inverso, escolha chinês simplificado ou tradicional e copie o resultado.",
       },
       ru: {
-        name: "Конвертер: числа ↔ китайская финансовая запись",
+        name: "Конвертер китайских чисел и денежных сумм",
         description:
-          "Двустороннее преобразование чисел и сумм, записанных китайскими финансовыми иероглифами. Поддерживает единицы RMB и до 2 знаков после точки.",
+          "Преобразуйте числа в китайские числительные, отдельные цифры или суммы в финансовой записи. Введите значение в любое поле для обратного преобразования, выберите упрощённое или традиционное письмо и скопируйте результат.",
       },
       sv: {
-        name: "Omvandlare för tal ↔ kinesiska finansiella siffror",
+        name: "Omvandla kinesiska tal och belopp",
         description:
-          "Omvandla mellan tal och belopp skrivna med kinesiska finansiella siffror i båda riktningarna. Stöder RMB-enheter och upp till 2 decimaler.",
+          "Omvandla tal till kinesiska taltecken, enskilda siffror eller finansiella belopp. Skriv i valfritt fält för att omvandla tillbaka, växla mellan förenklad och traditionell kinesiska och kopiera resultatet.",
       },
       th: {
-        name: "ตัวแปลงตัวเลข ↔ ตัวเลขจีนแบบการเงิน",
+        name: "แปลงตัวเลขจีนและจำนวนเงินตัวอักษรจีน",
         description:
-          "แปลงตัวเลขและจำนวนเงินที่เขียนด้วยตัวเลขจีนแบบการเงินได้ทั้งสองทิศทาง รองรับหน่วยแบบ RMB และทศนิยมไม่เกิน 2 ตำแหน่ง",
+          "แปลงตัวเลขเป็นเลขจีน เลขจีนทีละหลัก หรือจำนวนเงินแบบการเงิน และแปลงกลับได้จากทุกช่อง เลือกจีนตัวย่อหรือตัวเต็มแล้วคัดลอกผลลัพธ์",
       },
       tr: {
-        name: "Sayı ↔ Çince Finansal Yazım Dönüştürücü",
+        name: "Çince Sayı ve Tutar Dönüştürücü",
         description:
-          "Sayılar ile Çince finansal rakamlarla yazılan tutarlar arasında çift yönlü dönüştürücü. RMB tarzı birimleri ve en fazla 2 ondalık basamağı destekler.",
+          "Sayıları Çince sayı yazımına, rakam rakam yazıma veya finansal tutara dönüştürün. Tersine çevirmek için herhangi bir alanı düzenleyin, basitleştirilmiş veya geleneksel Çinceyi seçin ve sonucu kopyalayın.",
       },
       vi: {
-        name: "Trình chuyển đổi số ↔ chữ số tài chính tiếng Trung",
+        name: "Công cụ chuyển đổi số và tiền tệ tiếng Trung",
         description:
-          "Chuyển đổi hai chiều giữa số và số tiền bằng chữ số tài chính tiếng Trung. Hỗ trợ đơn vị theo kiểu RMB và tối đa 2 chữ số thập phân.",
+          "Chuyển số thành số tiếng Trung, từng chữ số hoặc số tiền tài chính. Nhập vào bất kỳ trường nào để chuyển ngược, chọn chữ giản thể hoặc phồn thể và sao chép kết quả.",
       },
       "zh-CN": {
-        name: "数字 ↔ 中文大写数字转换器",
+        name: "中文数字与金额大写转换器",
         description:
-          "数字与中文金额大写双向转换，支持元/角/分、负数与两位小数。",
+          "输入 12 即可得到十二、一二和壹拾贰元整。支持简繁切换，可将中文数字或金额大写转回阿拉伯数字。",
       },
       "zh-TW": {
-        name: "金額大寫轉換器｜數字轉國字",
+        name: "數字轉國字與金額大寫轉換器",
         description:
-          "輸入金額即可轉成繁體國字大寫，例如 1,250 → 壹仟貳佰伍拾圓整。也可將國字大寫轉回數字，支援負數與最多兩位小數。",
+          "輸入 12 即可得到十二、一二和壹拾貳圓整。支援繁簡切換，也能將國字或金額大寫轉回阿拉伯數字。",
       },
     },
   },

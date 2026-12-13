@@ -1,4 +1,4 @@
 {
-  "name": "Tall ↔ kinesiske finanstall-konverterer",
-  "description": "Toveis konverterer mellom tall og beløp skrevet med kinesiske finanstall. Støtter enheter i RMB-stil og opptil 2 desimaler."
+  "name": "Konverter kinesiske tall og beløp",
+  "description": "Konverter tall til kinesiske talltegn, enkeltsifre eller finansielle beløp. Skriv i et hvilket som helst felt for å konvertere tilbake, bytt mellom forenklet og tradisjonell kinesisk og kopier resultatet."
 }

@@ -1,31 +1,11 @@
-## Was sind chinesische Großbuchstaben-Zahlen?
+## Zahlen auf Chinesisch schreiben
 
-Chinesische Großbeträge sind die formale Schreibweise auf Rechnungen,
-Quittungen und Bankdokumenten, um Manipulationen zu erschweren. Dabei
-werden normale Ziffern durch Finanzzeichen wie 壹, 贰, 叁, 拾, 佰 und 仟
-ersetzt.
+Bearbeite eines der vier Felder. Gib für eine Menge `12` ein, um `十二` (zehn plus zwei) zu erhalten. Bei Jahreszahlen oder Codes bewahrt die ziffernweise Schreibweise jede Stelle. So wird `2026` zu `二〇二六` und `007` zu `〇〇七`. Dasselbe Jahr als Mengenangabe lautet `二千零二十六`.
 
-Dieser Konverter arbeitet in beide Richtungen: Er wandelt eine normale
-Zahl in einen RMB-artigen Großbetrag um oder liest einen Großbetrag
-wieder als Zahl ein. Unterstützt werden negative Werte, feste Einheiten
-元/角/分 und bis zu zwei Nachkommastellen.
+## Finanzziffern auf Quittungen und Schecks
 
-### Übliche Schreibregeln
+Finanzziffern verwenden Zeichen wie 壹, 贰 und 拾, damit Beträge schwerer zu verändern sind. Für `12.50` ergibt vereinfachtes Chinesisch `壹拾贰元伍角` und traditionelles Chinesisch `壹拾貳圓伍角`. Ganze Beträge enden mit 整. Wähle vor dem Kopieren die Schrift und das Währungszeichen, die dein Formular verlangt.
 
-Ein vollständiger Betrag enthält normalerweise einen Ganzzahlteil, die
-Einheit 元 und optional einen Bruchteil mit 角 und 分. Ganze Beträge
-enden oft mit 整, und Nullen werden nur dort eingefügt, wo sie für eine
-eindeutige Schreibweise nötig sind.
+## Chinesische Zahlzeichen in Zahlen umwandeln
 
-Zum Beispiel kann `1024.50` als `壹仟零贰拾肆元伍角` in der
-vereinfachten Ausgabe oder als `壹仟零貳拾肆圓伍角` in der
-traditionellen Ausgabe erscheinen.
-
-### Vereinfacht vs. Traditionell
-
-Die vereinfachte Ausgabe verwendet Formen wie 贰, 叁, 陆, 万 und 亿. Die
-traditionelle Ausgabe verwendet 貳, 參, 陸, 萬 und 億, behält aber
-dieselbe Finanzstruktur bei.
-
-Wähle den Stil, der zum Dokumentstandard passt, und kopiere das Ergebnis
-direkt in Verträge, Rechnungen oder Buchhaltungsformulare.
+Füge `一萬零五` in das Feld für chinesische Zahlzeichen ein, um `10005` zu erhalten, oder `壹拾貳圓整` in das Betragsfeld, um `12` zu erhalten. Verwende 点 oder 點 vor den Dezimalziffern in der gewöhnlichen chinesischen Schreibweise. Zahlen dürfen ein Minuszeichen, bis zu 15 Stellen vor dem Dezimalpunkt und zwei Nachkommastellen haben. Bei Kommas gruppiere die Ziffern zu Dreiergruppen wie in `-12,345.60`.

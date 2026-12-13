@@ -1,31 +1,11 @@
-## Vad är kinesiska versala belopp?
+## Skriv tal på kinesiska
 
-Kinesiska versala belopp är den formella skrivformen som används på
-fakturor, kvitton och bankdokument för att minska risken för
-manipulation. Vanliga siffror ersätts med finansiella tecken som 壹, 贰,
-叁, 拾, 佰 och 仟.
+Redigera valfritt av de fyra fälten. För en mängd anger du `12` för att få `十二` (tio plus två). För ett årtal eller en kod behåller formen siffra för siffra varje position. Till exempel blir `2026` till `二〇二六` och `007` till `〇〇七`. Samma årtal skrivet som en mängd är `二千零二十六`.
 
-Den här konverteraren fungerar åt båda håll: den kan omvandla ett vanligt
-tal till ett RMB-liknande versalt belopp, eller tolka ett versalt belopp
-tillbaka till ett tal. Den stöder negativa värden, fasta enheter 元/角/分
-och upp till två decimaler.
+## Finansiella taltecken på kvitton och checkar
 
-### Vanliga skrivregler
+Finansiella taltecken använder tecken som 壹, 贰 och 拾 för att göra belopp svårare att ändra. För `12.50` ger förenklad kinesiska `壹拾贰元伍角` och traditionell kinesiska `壹拾貳圓伍角`. Hela belopp slutar med 整. Välj den skrift och det valutatecken som formuläret kräver innan du kopierar.
 
-Ett fullständigt belopp innehåller vanligtvis en heltalsdel, enheten 元
-och en valfri decimaldel som skrivs med 角 och 分. Hela belopp slutar
-ofta med 整, och nollor läggs bara in där de behövs för att
-formuleringen ska vara tydlig.
+## Omvandla kinesiska taltecken tillbaka till tal
 
-Till exempel kan `1024.50` skrivas som `壹仟零贰拾肆元伍角` i
-förenklad utmatning, eller som `壹仟零貳拾肆圓伍角` i traditionell
-utmatning.
-
-### Förenklad kontra traditionell
-
-Förenklad utmatning använder former som 贰, 叁, 陆, 万 och 亿.
-Traditionell utmatning använder 貳, 參, 陸, 萬 och 億, men behåller
-samma finansiella struktur.
-
-Välj den stil som passar dokumentstandarden och kopiera sedan resultatet
-direkt till avtal, fakturor eller bokföringsformulär.
+Klistra in `一萬零五` i fältet för kinesiska taltecken för att få `10005`, eller `壹拾貳圓整` i beloppsfältet för att få `12`. Använd 点 eller 點 före decimalsiffror i vanlig kinesisk skrift. Tal kan ha ett minustecken, högst 15 heltalssiffror och två decimaler. När du använder kommatecken grupperar du siffrorna tre och tre, som i `-12,345.60`.

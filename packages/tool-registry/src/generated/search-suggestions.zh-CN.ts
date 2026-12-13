@@ -654,7 +654,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "数字 ↔ 中文大写数字转换器",
+    name: "中文数字与金额大写转换器",
     slug: "chinese-uppercase-number-converter",
   },
   {
