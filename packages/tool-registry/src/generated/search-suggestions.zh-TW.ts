@@ -1714,6 +1714,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "HWP / HWPX 轉圖片",
+    slug: "hwp-to-image-converter",
+  },
+  {
+    category: "document",
     name: "HWP / HWPX 轉 PDF 轉換器",
     slug: "hwp-to-pdf-converter",
   },

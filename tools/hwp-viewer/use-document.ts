@@ -1,8 +1,12 @@
 import { useEffect, useState } from "react"
-import type { Document, Messages } from "./types"
+import type { Document, Failure, Messages } from "./types"
 import { failure } from "./failure"
+export type { Document } from "./types"
 
-export function useDocument(file: File | null, messages: Messages) {
+export function useDocument(
+  file: File | null,
+  messages: Pick<Messages, Failure>
+) {
   const [state, setState] = useState<{
     file: File
     document?: Document

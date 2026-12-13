@@ -7,7 +7,9 @@ import { Spinner } from "@workspace/ui/components/ui/spinner"
 import { ChevronLeft, ChevronRight, Download } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { exportSlides, type Format, type Render } from "./export-slides"
-import type { Messages } from "./types"
+import type { ExportMessages } from "./types"
+
+export { formats, type Render } from "./export-slides"
 
 type Scope = "current" | "whole" | "range"
 type Preview = { slide: number } & ({ url: string } | { error: true })
@@ -15,14 +17,18 @@ const selectClass = "h-9 w-full rounded-md border bg-background px-2 text-sm"
 
 export function SlideExport({
   file,
+  unit,
+  notice,
   render,
   total,
   messages: m,
 }: {
   file: File
+  unit?: "page" | "slide"
+  notice?: string
   render: Render
   total: number
-  messages: Messages
+  messages: ExportMessages
 }) {
   const id = useId()
   const job = useRef<AbortController | null>(null)
@@ -82,6 +88,7 @@ export function SlideExport({
         first,
         last,
         name: file.name,
+        unit,
         format,
         scale,
         signal: task.signal,
@@ -106,7 +113,7 @@ export function SlideExport({
       <div className="min-w-0 space-y-2">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <span className="text-sm font-medium">{m.preview}</span>
-          <div className="flex items-center gap-2">
+          <div className="flex min-w-0 flex-wrap items-center gap-2">
             <Button
               variant="outline"
               size="icon-sm"
@@ -154,7 +161,7 @@ export function SlideExport({
             <img
               src={current.url}
               alt={m.preview}
-              className="max-h-[54vh] w-full object-contain"
+              className="max-h-[32vh] w-full object-contain sm:max-h-[54vh]"
             />
           ) : null}
           {current && "error" in current ? (
@@ -166,7 +173,7 @@ export function SlideExport({
       </div>
       <div className="space-y-3 self-start rounded-md border p-3">
         <fieldset disabled={exporting} className="space-y-3">
-          <div className="grid grid-cols-2 gap-2">
+          <div className="grid grid-cols-2 gap-2 [&_label]:break-words">
             <div className="space-y-1">
               <Label htmlFor={id + "-format"}>{m.format}</Label>
               <select
@@ -211,7 +218,7 @@ export function SlideExport({
             </select>
           </div>
           {scope === "range" ? (
-            <div className="grid grid-cols-2 gap-2">
+            <div className="grid grid-cols-2 gap-2 [&_label]:break-words">
               <div className="space-y-1">
                 <Label htmlFor={id + "-first"}>{m.first}</Label>
                 <Input
@@ -243,7 +250,7 @@ export function SlideExport({
           </p>
         ) : null}
         <Button
-          className="min-h-11 w-full sm:min-h-9"
+          className="h-auto min-h-11 w-full whitespace-normal sm:min-h-9"
           disabled={!valid || exporting}
           aria-busy={exporting}
           onClick={() => void download()}
@@ -264,6 +271,9 @@ export function SlideExport({
               {m.cancel}
             </Button>
           </div>
+        ) : null}
+        {notice ? (
+          <p className="text-sm text-muted-foreground">{notice}</p>
         ) : null}
         {failed ? (
           <Alert variant="destructive">

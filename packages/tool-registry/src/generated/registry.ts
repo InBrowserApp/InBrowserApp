@@ -45176,6 +45176,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["har-analyzer", "mime-type-lookup"],
   },
   {
+    slug: "hwp-to-image-converter",
+    category: "document",
+    secondaryCategories: ["image"],
+    icon: "file-image",
+    tags: [
+      "hwp",
+      "hwpx",
+      "hangul",
+      "hancom",
+      "image",
+      "png",
+      "jpg",
+      "jpeg",
+      "webp",
+      "zip",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل HWP وHWPX إلى صور",
+        description:
+          "حوّل صفحات مستند Hangul إلى PNG أو JPG أو WebP في المتصفح. نزّل صفحة واحدة أو احفظ نطاقًا من الصفحات في ملف ZIP.",
+      },
+      de: {
+        name: "HWP und HWPX in Bilder umwandeln",
+        description:
+          "Wandle Seiten aus Hangul-Dokumenten im Browser in PNG, JPG oder WebP um. Lade eine Seite herunter oder speichere einen Seitenbereich als ZIP.",
+      },
+      en: {
+        name: "HWP / HWPX to Image Converter",
+        description:
+          "Convert Hangul document pages to PNG, JPG or WebP in your browser. Download one page or save a range of pages as a ZIP.",
+      },
+      es: {
+        name: "Conversor de HWP / HWPX a imagen",
+        description:
+          "Convierte páginas de documentos Hangul a PNG, JPG o WebP en tu navegador. Descarga una página o guarda un intervalo de páginas en un ZIP.",
+      },
+      fr: {
+        name: "Convertisseur HWP / HWPX en image",
+        description:
+          "Convertissez les pages de documents Hangul en PNG, JPG ou WebP dans votre navigateur. Téléchargez une page ou enregistrez une plage de pages dans un ZIP.",
+      },
+      he: {
+        name: "המרת HWP ו־HWPX לתמונות",
+        description:
+          "המירו עמודי מסמך Hangul ל־PNG, JPG או WebP בדפדפן. הורידו עמוד אחד או שמרו טווח עמודים בקובץ ZIP.",
+      },
+      hi: {
+        name: "HWP और HWPX से इमेज कन्वर्टर",
+        description:
+          "Hangul दस्तावेज़ के पृष्ठों को ब्राउज़र में PNG, JPG या WebP में बदलें। एक पृष्ठ डाउनलोड करें या पृष्ठों की सीमा ZIP में सहेजें।",
+      },
+      id: {
+        name: "Konverter HWP dan HWPX ke Gambar",
+        description:
+          "Ubah halaman dokumen Hangul menjadi PNG, JPG, atau WebP di browser. Unduh satu halaman atau simpan rentang halaman sebagai ZIP.",
+      },
+      it: {
+        name: "Convertitore da HWP / HWPX a immagine",
+        description:
+          "Converti pagine di documenti Hangul in PNG, JPG o WebP nel browser. Scarica una pagina o salva un intervallo di pagine in uno ZIP.",
+      },
+      ja: {
+        name: "HWP・HWPXを画像に変換",
+        description:
+          "ハングル文書のページをブラウザーでPNG・JPG・WebPに変換。1ページをダウンロードするか、複数ページをZIPで保存できます。",
+      },
+      ko: {
+        name: "HWP·HWPX 이미지 변환기",
+        description:
+          "한글 문서 페이지를 브라우저에서 PNG, JPG 또는 WebP로 변환하세요. 한 페이지를 받거나 여러 페이지를 ZIP으로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar HWP dan HWPX kepada Imej",
+        description:
+          "Tukar halaman dokumen Hangul kepada PNG, JPG atau WebP dalam pelayar. Muat turun satu halaman atau simpan julat halaman sebagai ZIP.",
+      },
+      nl: {
+        name: "HWP en HWPX naar afbeeldingen",
+        description:
+          "Converteer pagina’s uit Hangul-documenten naar PNG, JPG of WebP in je browser. Download één pagina of sla een paginabereik op als ZIP.",
+      },
+      no: {
+        name: "HWP og HWPX til bilder",
+        description:
+          "Konverter sider fra Hangul-dokumenter til PNG, JPG eller WebP i nettleseren. Last ned én side eller lagre et sideområde som ZIP.",
+      },
+      pl: {
+        name: "Konwerter HWP i HWPX na obrazy",
+        description:
+          "Konwertuj strony dokumentów Hangul do PNG, JPG lub WebP w przeglądarce. Pobierz jedną stronę albo zapisz zakres stron jako ZIP.",
+      },
+      pt: {
+        name: "Conversor de HWP / HWPX para imagem",
+        description:
+          "Converta páginas de documentos Hangul em PNG, JPG ou WebP no navegador. Baixe uma página ou salve um intervalo de páginas em um ZIP.",
+      },
+      ru: {
+        name: "Конвертер HWP и HWPX в изображения",
+        description:
+          "Преобразуйте страницы документов Hangul в PNG, JPG или WebP в браузере. Скачайте одну страницу или сохраните диапазон страниц в ZIP.",
+      },
+      sv: {
+        name: "HWP och HWPX till bilder",
+        description:
+          "Konvertera sidor i Hangul-dokument till PNG, JPG eller WebP i webbläsaren. Ladda ned en sida eller spara ett sidintervall som ZIP.",
+      },
+      th: {
+        name: "แปลง HWP และ HWPX เป็นรูปภาพ",
+        description:
+          "แปลงหน้าเอกสาร Hangul เป็น PNG, JPG หรือ WebP ในเบราว์เซอร์ ดาวน์โหลดหน้าเดียวหรือบันทึกช่วงหน้าเป็น ZIP",
+      },
+      tr: {
+        name: "HWP / HWPX’ten Görsele Dönüştürücü",
+        description:
+          "Hangul belge sayfalarını tarayıcınızda PNG, JPG veya WebP’ye dönüştürün. Tek sayfa indirin ya da bir sayfa aralığını ZIP olarak kaydedin.",
+      },
+      vi: {
+        name: "Chuyển HWP và HWPX sang ảnh",
+        description:
+          "Chuyển các trang tài liệu Hangul sang PNG, JPG hoặc WebP trong trình duyệt. Tải một trang hoặc lưu một khoảng trang dưới dạng ZIP.",
+      },
+      "zh-CN": {
+        name: "HWP / HWPX 转图片",
+        description:
+          "在浏览器中将韩文文档页面转换为 PNG、JPG 或 WebP。下载单页图片，或将指定页面打包为 ZIP。",
+      },
+      "zh-TW": {
+        name: "HWP / HWPX 轉圖片",
+        description:
+          "在瀏覽器中將韓文文件頁面轉成 PNG、JPG 或 WebP。下載單頁圖片，或將指定頁面打包成 ZIP。",
+      },
+    },
+    relatedGroups: ["hwp"],
+    relatedTools: ["hwp-viewer", "hwp-to-pdf-converter"],
+  },
+  {
     slug: "hwp-to-pdf-converter",
     category: "document",
     secondaryCategories: ["pdf"],
@@ -45299,7 +45436,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["hwp"],
-    relatedTools: ["hwp-viewer"],
+    relatedTools: ["hwp-to-image-converter", "hwp-viewer"],
   },
   {
     slug: "hwp-viewer",
@@ -45424,7 +45561,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["hwp"],
-    relatedTools: ["hwp-to-pdf-converter"],
+    relatedTools: ["hwp-to-image-converter", "hwp-to-pdf-converter"],
   },
   {
     slug: "iban-validator",
@@ -158696,6 +158833,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["http-inspection"],
     relatedTools: ["har-analyzer", "mime-type-lookup"],
   },
+  "hwp-to-image-converter": {
+    slug: "hwp-to-image-converter",
+    category: "document",
+    secondaryCategories: ["image"],
+    icon: "file-image",
+    tags: [
+      "hwp",
+      "hwpx",
+      "hangul",
+      "hancom",
+      "image",
+      "png",
+      "jpg",
+      "jpeg",
+      "webp",
+      "zip",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل HWP وHWPX إلى صور",
+        description:
+          "حوّل صفحات مستند Hangul إلى PNG أو JPG أو WebP في المتصفح. نزّل صفحة واحدة أو احفظ نطاقًا من الصفحات في ملف ZIP.",
+      },
+      de: {
+        name: "HWP und HWPX in Bilder umwandeln",
+        description:
+          "Wandle Seiten aus Hangul-Dokumenten im Browser in PNG, JPG oder WebP um. Lade eine Seite herunter oder speichere einen Seitenbereich als ZIP.",
+      },
+      en: {
+        name: "HWP / HWPX to Image Converter",
+        description:
+          "Convert Hangul document pages to PNG, JPG or WebP in your browser. Download one page or save a range of pages as a ZIP.",
+      },
+      es: {
+        name: "Conversor de HWP / HWPX a imagen",
+        description:
+          "Convierte páginas de documentos Hangul a PNG, JPG o WebP en tu navegador. Descarga una página o guarda un intervalo de páginas en un ZIP.",
+      },
+      fr: {
+        name: "Convertisseur HWP / HWPX en image",
+        description:
+          "Convertissez les pages de documents Hangul en PNG, JPG ou WebP dans votre navigateur. Téléchargez une page ou enregistrez une plage de pages dans un ZIP.",
+      },
+      he: {
+        name: "המרת HWP ו־HWPX לתמונות",
+        description:
+          "המירו עמודי מסמך Hangul ל־PNG, JPG או WebP בדפדפן. הורידו עמוד אחד או שמרו טווח עמודים בקובץ ZIP.",
+      },
+      hi: {
+        name: "HWP और HWPX से इमेज कन्वर्टर",
+        description:
+          "Hangul दस्तावेज़ के पृष्ठों को ब्राउज़र में PNG, JPG या WebP में बदलें। एक पृष्ठ डाउनलोड करें या पृष्ठों की सीमा ZIP में सहेजें।",
+      },
+      id: {
+        name: "Konverter HWP dan HWPX ke Gambar",
+        description:
+          "Ubah halaman dokumen Hangul menjadi PNG, JPG, atau WebP di browser. Unduh satu halaman atau simpan rentang halaman sebagai ZIP.",
+      },
+      it: {
+        name: "Convertitore da HWP / HWPX a immagine",
+        description:
+          "Converti pagine di documenti Hangul in PNG, JPG o WebP nel browser. Scarica una pagina o salva un intervallo di pagine in uno ZIP.",
+      },
+      ja: {
+        name: "HWP・HWPXを画像に変換",
+        description:
+          "ハングル文書のページをブラウザーでPNG・JPG・WebPに変換。1ページをダウンロードするか、複数ページをZIPで保存できます。",
+      },
+      ko: {
+        name: "HWP·HWPX 이미지 변환기",
+        description:
+          "한글 문서 페이지를 브라우저에서 PNG, JPG 또는 WebP로 변환하세요. 한 페이지를 받거나 여러 페이지를 ZIP으로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar HWP dan HWPX kepada Imej",
+        description:
+          "Tukar halaman dokumen Hangul kepada PNG, JPG atau WebP dalam pelayar. Muat turun satu halaman atau simpan julat halaman sebagai ZIP.",
+      },
+      nl: {
+        name: "HWP en HWPX naar afbeeldingen",
+        description:
+          "Converteer pagina’s uit Hangul-documenten naar PNG, JPG of WebP in je browser. Download één pagina of sla een paginabereik op als ZIP.",
+      },
+      no: {
+        name: "HWP og HWPX til bilder",
+        description:
+          "Konverter sider fra Hangul-dokumenter til PNG, JPG eller WebP i nettleseren. Last ned én side eller lagre et sideområde som ZIP.",
+      },
+      pl: {
+        name: "Konwerter HWP i HWPX na obrazy",
+        description:
+          "Konwertuj strony dokumentów Hangul do PNG, JPG lub WebP w przeglądarce. Pobierz jedną stronę albo zapisz zakres stron jako ZIP.",
+      },
+      pt: {
+        name: "Conversor de HWP / HWPX para imagem",
+        description:
+          "Converta páginas de documentos Hangul em PNG, JPG ou WebP no navegador. Baixe uma página ou salve um intervalo de páginas em um ZIP.",
+      },
+      ru: {
+        name: "Конвертер HWP и HWPX в изображения",
+        description:
+          "Преобразуйте страницы документов Hangul в PNG, JPG или WebP в браузере. Скачайте одну страницу или сохраните диапазон страниц в ZIP.",
+      },
+      sv: {
+        name: "HWP och HWPX till bilder",
+        description:
+          "Konvertera sidor i Hangul-dokument till PNG, JPG eller WebP i webbläsaren. Ladda ned en sida eller spara ett sidintervall som ZIP.",
+      },
+      th: {
+        name: "แปลง HWP และ HWPX เป็นรูปภาพ",
+        description:
+          "แปลงหน้าเอกสาร Hangul เป็น PNG, JPG หรือ WebP ในเบราว์เซอร์ ดาวน์โหลดหน้าเดียวหรือบันทึกช่วงหน้าเป็น ZIP",
+      },
+      tr: {
+        name: "HWP / HWPX’ten Görsele Dönüştürücü",
+        description:
+          "Hangul belge sayfalarını tarayıcınızda PNG, JPG veya WebP’ye dönüştürün. Tek sayfa indirin ya da bir sayfa aralığını ZIP olarak kaydedin.",
+      },
+      vi: {
+        name: "Chuyển HWP và HWPX sang ảnh",
+        description:
+          "Chuyển các trang tài liệu Hangul sang PNG, JPG hoặc WebP trong trình duyệt. Tải một trang hoặc lưu một khoảng trang dưới dạng ZIP.",
+      },
+      "zh-CN": {
+        name: "HWP / HWPX 转图片",
+        description:
+          "在浏览器中将韩文文档页面转换为 PNG、JPG 或 WebP。下载单页图片，或将指定页面打包为 ZIP。",
+      },
+      "zh-TW": {
+        name: "HWP / HWPX 轉圖片",
+        description:
+          "在瀏覽器中將韓文文件頁面轉成 PNG、JPG 或 WebP。下載單頁圖片，或將指定頁面打包成 ZIP。",
+      },
+    },
+    relatedGroups: ["hwp"],
+    relatedTools: ["hwp-viewer", "hwp-to-pdf-converter"],
+  },
   "hwp-to-pdf-converter": {
     slug: "hwp-to-pdf-converter",
     category: "document",
@@ -158820,7 +159094,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["hwp"],
-    relatedTools: ["hwp-viewer"],
+    relatedTools: ["hwp-to-image-converter", "hwp-viewer"],
   },
   "hwp-viewer": {
     slug: "hwp-viewer",
@@ -158945,7 +159219,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["hwp"],
-    relatedTools: ["hwp-to-pdf-converter"],
+    relatedTools: ["hwp-to-image-converter", "hwp-to-pdf-converter"],
   },
   "iban-validator": {
     slug: "iban-validator",
