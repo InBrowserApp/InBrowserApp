@@ -1,6 +1,11 @@
 diff --git a/xlsx.js b/xlsx.js
 --- a/xlsx.js
 +++ b/xlsx.js
+@@ -3850,3 +3850,3 @@
+ 		var s = text + '', i = s.indexOf("<![CDATA[");
+-		if(i == -1) return s.replace(encregex, function($$, $1) { return encodings[$$]||String.fromCharCode(parseInt($1,$$.indexOf("x")>-1?16:10))||$$; }).replace(coderegex,function(m,c) {return String.fromCharCode(parseInt(c,16));});
++		if(i == -1) return s.replace(encregex, function($$, $1) { return encodings[$$]||String.fromCodePoint(parseInt($1,$$.indexOf("x")>-1?16:10))||$$; }).replace(coderegex,function(m,c) {return String.fromCharCode(parseInt(c,16));});
+ 		var j = s.indexOf("]]>");
 @@ -4188,10 +4188,11 @@
  			while((w=__readUInt16LE(this,this.l +size))!==0){oo.push(_getchar(w));size+=2;}
  			size+=2; o = oo.join(""); break;
@@ -56,6 +61,10 @@ diff --git a/xlsx.js b/xlsx.js
  	/* TODO: cell style */
  	var os = get_cell_style(opts.cellXfs, cell, opts);
  	if(os !== 0) o.s = os;
+@@ -16164,2 +16171,2 @@
+-			if((cref=str_match_xml_ns(d, "v"))!= null && cref[1] !== '') p.v=unescapexml(cref[1]);
++			if((cref=str_match_xml_ns(d, "v"))!= null && cref[1] !== '') p.v=tag.t == "str" ? cref[1] : unescapexml(cref[1]);
+ 			if(opts.cellFormula) {
 @@ -16292,7 +16299,8 @@
  		r = [];
  		rr = encode_row(R);
@@ -157,6 +166,11 @@ diff --git a/xlsx.js b/xlsx.js
 diff --git a/xlsx.mjs b/xlsx.mjs
 --- a/xlsx.mjs
 +++ b/xlsx.mjs
+@@ -3923,3 +3923,3 @@
+ 		var s = text + '', i = s.indexOf("<![CDATA[");
+-		if(i == -1) return s.replace(encregex, function($$, $1) { return encodings[$$]||String.fromCharCode(parseInt($1,$$.indexOf("x")>-1?16:10))||$$; }).replace(coderegex,function(m,c) {return String.fromCharCode(parseInt(c,16));});
++		if(i == -1) return s.replace(encregex, function($$, $1) { return encodings[$$]||String.fromCodePoint(parseInt($1,$$.indexOf("x")>-1?16:10))||$$; }).replace(coderegex,function(m,c) {return String.fromCharCode(parseInt(c,16));});
+ 		var j = s.indexOf("]]>");
 @@ -4261,10 +4261,11 @@
  			while((w=__readUInt16LE(this,this.l +size))!==0){oo.push(_getchar(w));size+=2;}
  			size+=2; o = oo.join(""); break;
@@ -212,6 +226,10 @@ diff --git a/xlsx.mjs b/xlsx.mjs
  	/* TODO: cell style */
  	var os = get_cell_style(opts.cellXfs, cell, opts);
  	if(os !== 0) o.s = os;
+@@ -16253,2 +16260,2 @@
+-			if((cref=str_match_xml_ns(d, "v"))!= null && /*::cref != null && */cref[1] !== '') p.v=unescapexml(cref[1]);
++			if((cref=str_match_xml_ns(d, "v"))!= null && /*::cref != null && */cref[1] !== '') p.v=tag.t == "str" ? cref[1] : unescapexml(cref[1]);
+ 			if(opts.cellFormula) {
 @@ -16381,7 +16388,8 @@
  		r = [];
  		rr = encode_row(R);

@@ -38,11 +38,14 @@ export default function ExcelSplitter({
   const [error, setError] = useState("")
   const [sheets, setSheets] = useState<Sheet[]>([])
   const [selection, setSelection] = useState<string[]>([])
-  useEffect(() => () => worker.current?.terminate(), [])
-
-  function select(next: File | null) {
+  function stop() {
     worker.current?.terminate()
     worker.current = null
+  }
+  useEffect(() => stop, [])
+
+  function select(next: File | null) {
+    stop()
     setSheets([])
     setSelection([])
     setFile(next)
@@ -54,6 +57,7 @@ export default function ExcelSplitter({
       return
     }
     const failed = () => {
+      stop()
       setBusy(false)
       setSheets([])
       setError(m.engineUnavailable)

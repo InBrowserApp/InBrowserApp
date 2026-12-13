@@ -1,5 +1,5 @@
 import { zipSync } from "fflate"
-import type { WorkBook, WorkSheet } from "xlsx"
+import { utils, type WorkBook, type WorkSheet } from "xlsx"
 import { readXlsx } from "@tool/xlsx-to-ods-converter/reader"
 import { writeXlsx } from "@workspace/spreadsheet-conversion"
 import {
@@ -18,10 +18,17 @@ function snapshot(sheet: WorkSheet) {
   let missing = 0
   for (const [address, cell] of Object.entries(sheet)) {
     if (address.startsWith("!")) continue
+    // An array formula may declare results with no corresponding cell in the file.
+    // Count its range once and subtract only the cached values we actually see.
+    if (cell.F && cell.f) {
+      const { s, e } = utils.decode_range(cell.F)
+      missing += (e.r - s.r + 1) * (e.c - s.c + 1)
+    }
     if (cell.v == null || cell.t === "z") {
-      if (cell.f || cell.F) missing++
+      if (cell.f && !cell.F) missing++
       continue
     }
+    if (cell.F) missing--
     data[address] = { t: cell.t, v: cell.v, z: cell.z }
   }
   return { data, missing }
@@ -44,11 +51,15 @@ export function split(book: WorkBook, filename: string, names: string[]) {
   const titles = uniqueSheetNames(names)
   const date1904 = book.Workbook?.WBProps?.date1904
   for (const [index, name] of names.entries()) {
-    const bytes = writeXlsx({
+    // Otherwise SheetJS inherits custom formats (including literal text)
+    // from other worksheets via its module-wide format table.
+    const output = {
+      SSF: { 0: "General" },
       SheetNames: [name],
       Sheets: { [name]: book.Sheets[name]! },
       Workbook: { WBProps: { date1904 } },
-    })
+    }
+    const bytes = writeXlsx(output)
     const title = titles[index] + ".xlsx"
     if (names.length === 1)
       return { filename: title, blob: new Blob([bytes], { type: xlsx }) }

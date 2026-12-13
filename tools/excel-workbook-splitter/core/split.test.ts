@@ -126,3 +126,54 @@ it("includes values outside a stale worksheet dimension", async () => {
     workbook(new Uint8Array(await blob.arrayBuffer())).Sheets["Data 中文"]!.C6.v
   ).toBe("https://example.invalid/literal")
 })
+it("does not include other sheets' custom formats in any exported file", async () => {
+  const source = utils.book_new()
+  for (const name of ["Summary", "Hidden", "Other"]) {
+    const sheet = utils.aoa_to_sheet([[42]])
+    sheet.A1.z = '0.00 "' + name + ' reference"'
+    utils.book_append_sheet(source, sheet, name)
+  }
+  utils.book_set_sheet_visibility(source, "Hidden", 2)
+  const { book } = openWorkbook(
+    new Uint8Array(write(source, { type: "array", bookType: "xlsx" }))
+  )
+  expect(book.Sheets.Hidden!.A1.z).toContain("Hidden reference")
+  const { blob } = split(book, "book.xlsx", ["Summary", "Other"])
+  const files = unzipSync(new Uint8Array(await blob.arrayBuffer()))
+  for (const [own, other] of [
+    ["Summary", "Other"],
+    ["Other", "Summary"],
+  ]) {
+    const xml = Object.values(unzipSync(files[own + ".xlsx"]!))
+      .map((b) => strFromU8(b))
+      .join("")
+    expect(xml).toContain(own + " reference")
+    expect(xml).not.toContain(other + " reference")
+    expect(xml).not.toContain("Hidden reference")
+  }
+})
+it("preserves numeric Unicode references, escaped text and counts omitted array cells", async () => {
+  const files = unzipSync(
+    new Uint8Array(
+      readFileSync("tools/xlsx-to-ods-converter/fixtures/typed.xlsx")
+    )
+  )
+  const path = "xl/worksheets/sheet1.xml"
+  files[path] = strToU8(
+    strFromU8(files[path]!)
+      .replace("00123", "&#128512; &#x20BB7;田")
+      .replace("<v>cached text</v>", "<v>&#30000; &amp;lt;abc&amp;gt;</v>")
+      .replace(
+        /<c r="D4".*?<\/row>/,
+        '<c r="D4"><f t="array" ref="D4:E10004">A1:A2</f><v>3</v></c></row>'
+      )
+  )
+  const { book, sheets } = openWorkbook(zipSync(files))
+  expect(sheets[0]!.missing).toBe(20001)
+  const { blob } = split(book, "source.xlsx", ["Data 中文"])
+  const sheet = workbook(new Uint8Array(await blob.arrayBuffer())).Sheets[
+    "Data 中文"
+  ]!
+  expect(sheet.B1.v).toBe("😀 𠮷田")
+  expect(sheet.C4.v).toBe("田 &lt;abc&gt;")
+})
