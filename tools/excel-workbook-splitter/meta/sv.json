@@ -1,0 +1,4 @@
+{
+  "name": "Dela upp Excel-arbetsbok efter blad",
+  "description": "Dela upp en XLSX-fil efter kalkylblad i webbläsaren. Ladda ned ett blad som Excel-arbetsbok eller flera blad som separata XLSX-filer i en ZIP-fil."
+}

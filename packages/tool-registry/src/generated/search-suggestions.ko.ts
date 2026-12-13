@@ -1238,6 +1238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "excel-to-ofx-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Excel 시트 분리기",
+    slug: "excel-workbook-splitter",
+  },
+  {
     category: "image",
     name: "EXIF 뷰어",
     slug: "exif-viewer",

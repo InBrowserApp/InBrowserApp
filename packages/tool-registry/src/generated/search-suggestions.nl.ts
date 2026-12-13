@@ -1238,6 +1238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "excel-to-ofx-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Excel-werkmap splitsen per werkblad",
+    slug: "excel-workbook-splitter",
+  },
+  {
     category: "image",
     name: "EXIF-viewer",
     slug: "exif-viewer",

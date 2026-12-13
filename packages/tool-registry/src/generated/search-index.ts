@@ -31927,6 +31927,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "excel-workbook-splitter",
+    category: "spreadsheet",
+    icon: "table-2",
+    tags: [
+      "excel",
+      "xlsx",
+      "split",
+      "workbook",
+      "worksheet",
+      "sheets",
+      "tabs",
+      "zip",
+    ],
+    locales: {
+      ar: {
+        name: "تقسيم مصنف Excel",
+        description:
+          "قسّم ملف XLSX حسب ورقة العمل في المتصفح. نزّل ورقة واحدة كمصنف Excel أو احفظ أوراقًا متعددة كملفات XLSX منفصلة في ZIP.",
+      },
+      de: {
+        name: "Excel-Arbeitsmappe nach Blättern aufteilen",
+        description:
+          "Teilen Sie eine XLSX-Datei im Browser nach Arbeitsblättern auf. Laden Sie ein Blatt als Excel-Arbeitsmappe oder mehrere Blätter als separate XLSX-Dateien in einem ZIP herunter.",
+      },
+      en: {
+        name: "Excel Workbook Splitter",
+        description:
+          "Split an XLSX file by worksheet in your browser. Download one sheet as an Excel workbook or save multiple sheets as separate XLSX files in a ZIP.",
+      },
+      es: {
+        name: "Dividir libros de Excel por hojas",
+        description:
+          "Divide un archivo XLSX por hojas en tu navegador. Descarga una hoja como libro de Excel o guarda varias hojas como archivos XLSX separados en un ZIP.",
+      },
+      fr: {
+        name: "Diviser un classeur Excel par feuille",
+        description:
+          "Divisez un fichier XLSX par feuille dans votre navigateur. Téléchargez une feuille comme classeur Excel ou plusieurs feuilles en fichiers XLSX distincts dans un ZIP.",
+      },
+      he: {
+        name: "פיצול חוברת עבודה של Excel",
+        description:
+          "פצלו קובץ XLSX לפי גיליונות בדפדפן. הורידו גיליון אחד כחוברת Excel או שמרו כמה גיליונות כקובצי XLSX נפרדים ב־ZIP.",
+      },
+      hi: {
+        name: "Excel वर्कबुक स्प्लिटर",
+        description:
+          "ब्राउज़र में XLSX फ़ाइल को वर्कशीट के अनुसार बाँटें। एक शीट Excel वर्कबुक के रूप में डाउनलोड करें या कई शीट अलग XLSX फ़ाइलों के रूप में ZIP में सहेजें।",
+      },
+      id: {
+        name: "Pemecah Buku Kerja Excel",
+        description:
+          "Pisahkan file XLSX berdasarkan lembar kerja di browser. Unduh satu lembar sebagai buku kerja Excel atau simpan beberapa lembar sebagai file XLSX terpisah dalam ZIP.",
+      },
+      it: {
+        name: "Dividi cartelle di lavoro Excel per foglio",
+        description:
+          "Dividi un file XLSX per foglio nel browser. Scarica un foglio come cartella di lavoro Excel oppure salva più fogli come file XLSX separati in uno ZIP.",
+      },
+      ja: {
+        name: "Excelシート分割ツール",
+        description:
+          "XLSXファイルをワークシートごとにブラウザーで分割。1シートをExcelブックとして、複数シートを別々のXLSXを含むZIPとして保存できます。",
+      },
+      ko: {
+        name: "Excel 시트 분리기",
+        description:
+          "브라우저에서 XLSX 파일을 워크시트별로 분리하세요. 한 시트는 Excel 통합 문서로, 여러 시트는 별도 XLSX 파일이 담긴 ZIP으로 다운로드합니다.",
+      },
+      ms: {
+        name: "Pemecah Buku Kerja Excel",
+        description:
+          "Pisahkan fail XLSX mengikut lembaran kerja dalam pelayar. Muat turun satu lembaran sebagai buku kerja Excel atau simpan beberapa lembaran sebagai fail XLSX berasingan dalam ZIP.",
+      },
+      nl: {
+        name: "Excel-werkmap splitsen per werkblad",
+        description:
+          "Splits een XLSX-bestand per werkblad in je browser. Download één blad als Excel-werkmap of meerdere bladen als aparte XLSX-bestanden in een ZIP.",
+      },
+      no: {
+        name: "Del Excel-arbeidsbok etter ark",
+        description:
+          "Del en XLSX-fil etter regneark i nettleseren. Last ned ett ark som en Excel-arbeidsbok eller flere ark som separate XLSX-filer i en ZIP-fil.",
+      },
+      pl: {
+        name: "Dzielenie skoroszytu Excel na arkusze",
+        description:
+          "Podziel plik XLSX według arkuszy w przeglądarce. Pobierz jeden arkusz jako skoroszyt Excel lub wiele arkuszy jako osobne pliki XLSX w archiwum ZIP.",
+      },
+      pt: {
+        name: "Dividir pasta de trabalho do Excel por planilha",
+        description:
+          "Divida um arquivo XLSX por planilha no navegador. Baixe uma planilha como pasta de trabalho do Excel ou salve várias como arquivos XLSX separados em um ZIP.",
+      },
+      ru: {
+        name: "Разделение книги Excel по листам",
+        description:
+          "Разделите файл XLSX по листам в браузере. Скачайте один лист как книгу Excel или несколько листов как отдельные файлы XLSX в ZIP.",
+      },
+      sv: {
+        name: "Dela upp Excel-arbetsbok efter blad",
+        description:
+          "Dela upp en XLSX-fil efter kalkylblad i webbläsaren. Ladda ned ett blad som Excel-arbetsbok eller flera blad som separata XLSX-filer i en ZIP-fil.",
+      },
+      th: {
+        name: "แยกชีต Excel เป็นไฟล์",
+        description:
+          "แยกไฟล์ XLSX ตามเวิร์กชีตในเบราว์เซอร์ ดาวน์โหลดชีตเดียวเป็นเวิร์กบุ๊ก Excel หรือหลายชีตเป็นไฟล์ XLSX แยกกันใน ZIP",
+      },
+      tr: {
+        name: "Excel Çalışma Kitabını Sayfalara Böl",
+        description:
+          "Bir XLSX dosyasını tarayıcınızda çalışma sayfalarına göre bölün. Bir sayfayı Excel çalışma kitabı olarak indirin veya birden fazla sayfayı ayrı XLSX dosyaları olarak ZIP içinde kaydedin.",
+      },
+      vi: {
+        name: "Tách sổ làm việc Excel",
+        description:
+          "Tách tệp XLSX theo trang tính trong trình duyệt. Tải một trang thành sổ làm việc Excel hoặc lưu nhiều trang thành các tệp XLSX riêng trong ZIP.",
+      },
+      "zh-CN": {
+        name: "Excel 工作簿拆分器",
+        description:
+          "在浏览器中按工作表拆分 XLSX 文件。将单张工作表下载为 Excel 工作簿，或将多张工作表分别保存为 XLSX 并打包为 ZIP。",
+      },
+      "zh-TW": {
+        name: "Excel 活頁簿分割工具",
+        description:
+          "在瀏覽器中依工作表分割 XLSX 檔案。將單張工作表下載為 Excel 活頁簿，或將多張工作表分別存成 XLSX 並打包成 ZIP。",
+      },
+    },
+  },
+  {
     slug: "exif-viewer",
     category: "image",
     secondaryCategories: ["geo"],

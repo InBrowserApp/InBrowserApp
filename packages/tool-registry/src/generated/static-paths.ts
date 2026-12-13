@@ -22726,6 +22726,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "excel-workbook-splitter",
+    language: "ar",
+  },
+  {
+    slug: "excel-workbook-splitter",
+    language: "de",
+  },
+  {
+    slug: "excel-workbook-splitter",
+    language: "en",
+  },
+  {
+    slug: "excel-workbook-splitter",
+    language: "es",
+  },
+  {
+    slug: "excel-workbook-splitter",
+    language: "fr",
+  },
+  {
+    slug: "excel-workbook-splitter",
+    language: "he",
+  },
+  {
+    slug: "excel-workbook-splitter",
+    language: "hi",
+  },
+  {
+    slug: "excel-workbook-splitter",
+    language: "id",
+  },
+  {
+    slug: "excel-workbook-splitter",
+    language: "it",
+  },
+  {
+    slug: "excel-workbook-splitter",
+    language: "ja",
+  },
+  {
+    slug: "excel-workbook-splitter",
+    language: "ko",
+  },
+  {
+    slug: "excel-workbook-splitter",
+    language: "ms",
+  },
+  {
+    slug: "excel-workbook-splitter",
+    language: "nl",
+  },
+  {
+    slug: "excel-workbook-splitter",
+    language: "no",
+  },
+  {
+    slug: "excel-workbook-splitter",
+    language: "pl",
+  },
+  {
+    slug: "excel-workbook-splitter",
+    language: "pt",
+  },
+  {
+    slug: "excel-workbook-splitter",
+    language: "ru",
+  },
+  {
+    slug: "excel-workbook-splitter",
+    language: "sv",
+  },
+  {
+    slug: "excel-workbook-splitter",
+    language: "th",
+  },
+  {
+    slug: "excel-workbook-splitter",
+    language: "tr",
+  },
+  {
+    slug: "excel-workbook-splitter",
+    language: "vi",
+  },
+  {
+    slug: "excel-workbook-splitter",
+    language: "zh-CN",
+  },
+  {
+    slug: "excel-workbook-splitter",
+    language: "zh-TW",
+  },
+  {
     slug: "exif-viewer",
     language: "ar",
   },

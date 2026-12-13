@@ -1238,6 +1238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "excel-to-ofx-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Excel-Arbeitsmappe nach Blättern aufteilen",
+    slug: "excel-workbook-splitter",
+  },
+  {
     category: "image",
     name: "EXIF-Betrachter",
     slug: "exif-viewer",

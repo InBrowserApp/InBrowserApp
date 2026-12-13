@@ -254,6 +254,7 @@
     "@tool/error-bar-graph-maker": "workspace:*",
     "@tool/eu-vat-number-validator": "workspace:*",
     "@tool/excel-to-ofx-converter": "workspace:*",
+    "@tool/excel-workbook-splitter": "workspace:*",
     "@tool/exif-viewer": "workspace:*",
     "@tool/exposure-triangle-practice": "workspace:*",
     "@tool/extract-pdf-attachments": "workspace:*",

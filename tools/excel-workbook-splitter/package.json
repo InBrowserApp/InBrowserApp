@@ -1,0 +1,28 @@
+{
+  "name": "@tool/excel-workbook-splitter",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./manifest": "./manifest.ts",
+    "./page": "./index.astro"
+  },
+  "dependencies": {
+    "@tool/xlsx-to-ods-converter": "workspace:*",
+    "@workspace/spreadsheet-conversion": "workspace:*",
+    "@workspace/spreadsheet-export": "workspace:*",
+    "xlsx": "catalog:",
+    "fflate": "catalog:",
+    "@workspace/tool-sdk": "workspace:*",
+    "@workspace/ui": "workspace:*"
+  },
+  "peerDependencies": {
+    "astro": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:"
+  },
+  "devDependencies": {
+    "@testing-library/react": "catalog:",
+    "vitest": "catalog:"
+  }
+}

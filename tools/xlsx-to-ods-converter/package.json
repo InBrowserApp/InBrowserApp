@@ -5,6 +5,7 @@
   "type": "module",
   "exports": {
     "./manifest": "./manifest.ts",
+    "./reader": "./core/workbook.ts",
     "./page": "./index.astro"
   },
   "dependencies": {
