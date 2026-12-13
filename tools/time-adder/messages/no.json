@@ -1,0 +1,14 @@
+{
+  "input": "Tidslengder",
+  "hint": "Skriv inn én tidslengde per linje eller bruk + og −. Skriv 1:30 for 1 time og 30 minutter eller 90s for 90 sekunder.",
+  "example": "Bruk eksempel",
+  "clear": "Tøm",
+  "invalid": "Kontroller linje {line}. Prøv 1:30, 0:01:30 eller 90s. Minutter og sekunder etter kolon må være under 60.",
+  "total": "Total tid",
+  "decimal": "Desimaltimer",
+  "minutes": "Totalt antall minutter",
+  "seconds": "Totalt antall sekunder",
+  "copy": "Kopier summen",
+  "copyDecimal": "Kopier desimaltimer",
+  "copied": "Kopiert"
+}

@@ -1,0 +1,14 @@
+{
+  "input": "Durations",
+  "hint": "Enter one duration per line or use + and −. Write 1:30 for 1 hour 30 minutes, or 90s for 90 seconds.",
+  "example": "Use example",
+  "clear": "Clear",
+  "invalid": "Check line {line}. Try 1:30, 0:01:30 or 90s. Minutes and seconds after a colon must be below 60.",
+  "total": "Total time",
+  "decimal": "Decimal hours",
+  "minutes": "Total minutes",
+  "seconds": "Total seconds",
+  "copy": "Copy total",
+  "copyDecimal": "Copy decimal hours",
+  "copied": "Copied"
+}

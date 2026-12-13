@@ -3789,6 +3789,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Kalkulator Waktu: Tambah dan Kurangi Durasi",
+    slug: "time-adder",
+  },
+  {
+    category: "time",
     name: "Kalkulator selisih waktu",
     slug: "time-diff-calculator",
   },

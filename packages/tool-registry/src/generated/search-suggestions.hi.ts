@@ -3789,6 +3789,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "समय कैलकुलेटर: अवधियाँ जोड़ें और घटाएँ",
+    slug: "time-adder",
+  },
+  {
+    category: "time",
     name: "समय अंतर कैलकुलेटर",
     slug: "time-diff-calculator",
   },

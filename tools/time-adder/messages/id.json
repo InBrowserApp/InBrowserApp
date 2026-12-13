@@ -1,0 +1,14 @@
+{
+  "input": "Durasi",
+  "hint": "Masukkan satu durasi per baris atau gunakan + dan −. Tulis 1:30 untuk 1 jam 30 menit, atau 90s untuk 90 detik.",
+  "example": "Gunakan contoh",
+  "clear": "Bersihkan",
+  "invalid": "Periksa baris {line}. Coba 1:30, 0:01:30, atau 90s. Menit dan detik setelah titik dua harus kurang dari 60.",
+  "total": "Total waktu",
+  "decimal": "Jam desimal",
+  "minutes": "Total menit",
+  "seconds": "Total detik",
+  "copy": "Salin total",
+  "copyDecimal": "Salin jam desimal",
+  "copied": "Tersalin"
+}

@@ -97556,6 +97556,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "time-adder",
+    category: "time",
+    icon: "calculator",
+    tags: [
+      "time adder",
+      "time calculator",
+      "hours",
+      "minutes",
+      "seconds",
+      "duration",
+      "subtract time",
+      "decimal hours",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الوقت: جمع وطرح المدد",
+        description:
+          "اجمع الساعات والدقائق والثواني أو اطرح الاستراحات. الصق قائمة مدد وانسخ المجموع بالساعات والدقائق والثواني أو بالساعات العشرية، حتى لو تجاوز 24 ساعة.",
+      },
+      de: {
+        name: "Zeitrechner – Zeiten addieren und subtrahieren",
+        description:
+          "Addiere Stunden, Minuten und Sekunden und ziehe Pausen ab. Kopiere die Summe auch bei mehr als 24 Stunden als Dezimalstunden.",
+      },
+      en: {
+        name: "Time Calculator – Add and Subtract Durations",
+        description:
+          "Add hours, minutes and seconds or subtract breaks. Paste a list of durations and copy the total as hours, minutes and seconds or decimal hours, even past 24 hours.",
+      },
+      es: {
+        name: "Calculadora de tiempo: sumar y restar duraciones",
+        description:
+          "Suma horas, minutos y segundos o resta pausas. Pega una lista de duraciones y copia el total en horas, minutos y segundos o en horas decimales, incluso si supera las 24 horas.",
+      },
+      fr: {
+        name: "Calculateur de temps : additionner et soustraire des durées",
+        description:
+          "Additionnez des heures, minutes et secondes ou déduisez des pauses. Collez une liste de durées et copiez le total en heures, minutes et secondes ou en heures décimales, même au-delà de 24 heures.",
+      },
+      he: {
+        name: "מחשבון זמן: חיבור וחיסור משכי זמן",
+        description:
+          "חברו שעות, דקות ושניות או חסרו הפסקות. הדביקו רשימת משכים והעתיקו את הסכום כשעות, דקות ושניות או כשעות עשרוניות, גם מעל 24 שעות.",
+      },
+      hi: {
+        name: "समय कैलकुलेटर: अवधियाँ जोड़ें और घटाएँ",
+        description:
+          "घंटे, मिनट और सेकंड जोड़ें या ब्रेक घटाएँ। अवधियों की सूची चिपकाएँ और कुल समय या दशमलव घंटों में परिणाम कॉपी करें, 24 घंटे से अधिक होने पर भी।",
+      },
+      id: {
+        name: "Kalkulator Waktu: Tambah dan Kurangi Durasi",
+        description:
+          "Tambahkan jam, menit, dan detik atau kurangi waktu istirahat. Tempel daftar durasi dan salin total sebagai jam, menit, detik atau jam desimal, bahkan lebih dari 24 jam.",
+      },
+      it: {
+        name: "Calcolatore di tempo: somma e sottrai durate",
+        description:
+          "Somma ore, minuti e secondi o sottrai le pause. Incolla un elenco di durate e copia il totale in ore, minuti e secondi o in ore decimali, anche oltre 24 ore.",
+      },
+      ja: {
+        name: "時間の足し算・引き算計算ツール",
+        description:
+          "時間・分・秒を合計し、休憩時間を差し引きます。複数の時間を入力して、24時間を超える合計も時分秒または小数の時間でコピーできます。",
+      },
+      ko: {
+        name: "시간 더하기·빼기 계산기",
+        description:
+          "시간, 분, 초를 더하고 휴식 시간을 빼세요. 시간 길이 목록을 입력하고 24시간이 넘는 합계도 시분초 또는 소수 시간으로 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Masa: Tambah dan Tolak Tempoh",
+        description:
+          "Tambah jam, minit dan saat atau tolak waktu rehat. Tampal senarai tempoh dan salin jumlah sebagai jam, minit dan saat atau jam perpuluhan, walaupun melebihi 24 jam.",
+      },
+      nl: {
+        name: "Tijdcalculator – tijdsduren optellen en aftrekken",
+        description:
+          "Tel uren, minuten en seconden op of trek pauzes af. Plak een lijst met tijdsduren en kopieer het totaal als uren, minuten en seconden of decimale uren, ook boven 24 uur.",
+      },
+      no: {
+        name: "Tidskalkulator – legg sammen og trekk fra tidslengder",
+        description:
+          "Legg sammen timer, minutter og sekunder eller trekk fra pauser. Lim inn en liste med tidslengder og kopier summen som timer, minutter og sekunder eller desimaltimer, også over 24 timer.",
+      },
+      pl: {
+        name: "Kalkulator czasu – dodawanie i odejmowanie okresów",
+        description:
+          "Dodawaj godziny, minuty i sekundy lub odejmuj przerwy. Wklej listę okresów i skopiuj sumę jako godziny, minuty i sekundy albo godziny dziesiętne, również powyżej 24 godzin.",
+      },
+      pt: {
+        name: "Calculadora de tempo: somar e subtrair durações",
+        description:
+          "Some horas, minutos e segundos ou subtraia pausas. Cole uma lista de durações e copie o total em horas, minutos e segundos ou em horas decimais, mesmo acima de 24 horas.",
+      },
+      ru: {
+        name: "Калькулятор времени — сложение и вычитание длительностей",
+        description:
+          "Складывайте часы, минуты и секунды или вычитайте перерывы. Вставьте список длительностей и скопируйте итог в часах, минутах и секундах или десятичных часах, даже если он больше 24 часов.",
+      },
+      sv: {
+        name: "Tidsräknare – addera och subtrahera tidslängder",
+        description:
+          "Addera timmar, minuter och sekunder eller dra av raster. Klistra in en lista med tidslängder och kopiera summan som timmar, minuter och sekunder eller decimaltimmar, även över 24 timmar.",
+      },
+      th: {
+        name: "เครื่องคำนวณบวกและลบเวลา",
+        description:
+          "บวกชั่วโมง นาที และวินาที หรือลบเวลาพัก วางรายการระยะเวลาแล้วคัดลอกผลรวมเป็นชั่วโมง นาที วินาที หรือชั่วโมงทศนิยมได้ แม้เกิน 24 ชั่วโมง",
+      },
+      tr: {
+        name: "Süre Hesaplayıcı: Süreleri Topla ve Çıkar",
+        description:
+          "Saat, dakika ve saniyeleri toplayın veya molaları çıkarın. Süre listesini yapıştırın; toplamı 24 saati aşsa bile saat, dakika ve saniye ya da ondalık saat olarak kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính cộng trừ thời gian",
+        description:
+          "Cộng giờ, phút, giây hoặc trừ thời gian nghỉ. Dán danh sách thời lượng và sao chép tổng dưới dạng giờ, phút, giây hoặc giờ thập phân, kể cả khi vượt 24 giờ.",
+      },
+      "zh-CN": {
+        name: "时间加减计算器",
+        description:
+          "把多段时长相加，或减去休息时间。支持累计超过 24 小时，可复制时分秒或小数形式的总工时。",
+      },
+      "zh-TW": {
+        name: "時間加減計算器",
+        description:
+          "加總多段時間，也能扣除休息時間。總時數可超過 24 小時，結果可複製為時分秒或小數時數。",
+      },
+    },
+  },
+  {
     slug: "time-diff-calculator",
     category: "time",
     icon: "clock3",

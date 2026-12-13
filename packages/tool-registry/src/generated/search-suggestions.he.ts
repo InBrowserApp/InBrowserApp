@@ -3789,6 +3789,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "מחשבון זמן: חיבור וחיסור משכי זמן",
+    slug: "time-adder",
+  },
+  {
+    category: "time",
     name: "מחשבון הפרש זמן",
     slug: "time-diff-calculator",
   },

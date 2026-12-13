@@ -3789,6 +3789,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Tidskalkulator – legg sammen og trekk fra tidslengder",
+    slug: "time-adder",
+  },
+  {
+    category: "time",
     name: "Kalkulator for tidsforskjell",
     slug: "time-diff-calculator",
   },

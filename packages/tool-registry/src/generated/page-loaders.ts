@@ -944,6 +944,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "textgrid-editor": () => import("@tool/textgrid-editor/page"),
   "tiff-merger-splitter": () => import("@tool/tiff-merger-splitter/page"),
   "tile-layout-planner": () => import("@tool/tile-layout-planner/page"),
+  "time-adder": () => import("@tool/time-adder/page"),
   "time-diff-calculator": () => import("@tool/time-diff-calculator/page"),
   "time-zone-converter": () => import("@tool/time-zone-converter/page"),
   "timecode-calculator": () => import("@tool/timecode-calculator/page"),

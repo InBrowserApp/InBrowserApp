@@ -1,0 +1,14 @@
+{
+  "input": "Süreler",
+  "hint": "Her satıra bir süre girin veya + ve − kullanın. 1 saat 30 dakika için 1:30, 90 saniye için 90s yazın.",
+  "example": "Örneği kullan",
+  "clear": "Temizle",
+  "invalid": "{line}. satırı kontrol edin. 1:30, 0:01:30 veya 90s deneyin. İki noktadan sonraki dakika ve saniyeler 60’tan küçük olmalıdır.",
+  "total": "Toplam süre",
+  "decimal": "Ondalık saat",
+  "minutes": "Toplam dakika",
+  "seconds": "Toplam saniye",
+  "copy": "Toplamı kopyala",
+  "copyDecimal": "Ondalık saati kopyala",
+  "copied": "Kopyalandı"
+}

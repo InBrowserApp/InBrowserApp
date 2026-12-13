@@ -1,0 +1,14 @@
+{
+  "input": "Tidslängder",
+  "hint": "Ange en tidslängd per rad eller använd + och −. Skriv 1:30 för 1 timme och 30 minuter eller 90s för 90 sekunder.",
+  "example": "Använd exempel",
+  "clear": "Rensa",
+  "invalid": "Kontrollera rad {line}. Prova 1:30, 0:01:30 eller 90s. Minuter och sekunder efter ett kolon måste vara mindre än 60.",
+  "total": "Total tid",
+  "decimal": "Decimaltimmar",
+  "minutes": "Totalt antal minuter",
+  "seconds": "Totalt antal sekunder",
+  "copy": "Kopiera summan",
+  "copyDecimal": "Kopiera decimaltimmar",
+  "copied": "Kopierat"
+}

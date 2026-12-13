@@ -3789,6 +3789,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "حاسبة الوقت: جمع وطرح المدد",
+    slug: "time-adder",
+  },
+  {
+    category: "time",
     name: "حاسبة فرق الوقت",
     slug: "time-diff-calculator",
   },

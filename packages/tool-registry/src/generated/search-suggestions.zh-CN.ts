@@ -3789,6 +3789,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "时间加减计算器",
+    slug: "time-adder",
+  },
+  {
+    category: "time",
     name: "时间差计算器",
     slug: "time-diff-calculator",
   },
