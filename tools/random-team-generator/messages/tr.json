@@ -1,0 +1,21 @@
+{
+  "names": "İsimler",
+  "count": "Katılımcılar: {count}",
+  "hint": "Her satıra bir isim girin. Tekrarlanan isimler ayrı kişiler olarak sayılır.",
+  "example": "Örneği kullan",
+  "clear": "Temizle",
+  "byCount": "Takım sayısı",
+  "bySize": "En büyük takım boyutu",
+  "mode": "Gruplama ölçütü",
+  "size": "Takım başına kişi",
+  "preview": "Takımlar: {teams} · Takım başına kişi: {size}",
+  "needNames": "Takım oluşturmak için en az iki isim girin.",
+  "invalidCount": "1 ile {count} arasında bir tam sayı girin.",
+  "invalidSize": "1 veya daha büyük bir tam sayı girin.",
+  "generate": "Takımları oluştur",
+  "shuffle": "Yeniden karıştır",
+  "result": "Takımlar",
+  "team": "Takım {number}",
+  "copy": "Tüm takımları kopyala",
+  "copied": "Kopyalandı"
+}

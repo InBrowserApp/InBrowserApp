@@ -1,0 +1,21 @@
+{
+  "names": "Imiona",
+  "count": "Uczestnicy: {count}",
+  "hint": "Jedno imię w wierszu. Powtórzone imiona liczą się jako osobne osoby.",
+  "example": "Użyj przykładu",
+  "clear": "Wyczyść",
+  "byCount": "Liczba drużyn",
+  "bySize": "Maks. osób w drużynie",
+  "mode": "Grupuj według",
+  "size": "Osoby w drużynie",
+  "preview": "Drużyny: {teams} · Osoby w drużynie: {size}",
+  "needNames": "Wpisz co najmniej dwa imiona, aby utworzyć drużyny.",
+  "invalidCount": "Wpisz liczbę całkowitą od 1 do {count}.",
+  "invalidSize": "Wpisz liczbę całkowitą nie mniejszą niż 1.",
+  "generate": "Utwórz drużyny",
+  "shuffle": "Losuj ponownie",
+  "result": "Drużyny",
+  "team": "Drużyna {number}",
+  "copy": "Kopiuj wszystkie drużyny",
+  "copied": "Skopiowano"
+}

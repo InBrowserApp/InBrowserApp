@@ -1,0 +1,21 @@
+{
+  "names": "Nama",
+  "count": "Peserta: {count}",
+  "hint": "Satu nama per baris. Nama yang berulang dihitung sebagai orang berbeda.",
+  "example": "Gunakan contoh",
+  "clear": "Bersihkan",
+  "byCount": "Jumlah tim",
+  "bySize": "Ukuran maksimal tim",
+  "mode": "Kelompokkan berdasarkan",
+  "size": "Orang per tim",
+  "preview": "Tim: {teams} · Orang per tim: {size}",
+  "needNames": "Masukkan setidaknya dua nama untuk membuat tim.",
+  "invalidCount": "Masukkan bilangan bulat antara 1 dan {count}.",
+  "invalidSize": "Masukkan bilangan bulat minimal 1.",
+  "generate": "Buat tim",
+  "shuffle": "Acak lagi",
+  "result": "Tim",
+  "team": "Tim {number}",
+  "copy": "Salin semua tim",
+  "copied": "Tersalin"
+}

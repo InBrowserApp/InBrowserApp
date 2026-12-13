@@ -82206,6 +82206,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "random-team-generator",
+    category: "random",
+    secondaryCategories: ["games"],
+    icon: "users-round",
+    tags: [
+      "random teams",
+      "random group generator",
+      "team maker",
+      "team picker",
+      "classroom",
+      "group splitter",
+      "shuffle names",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد فرق عشوائية",
+        description:
+          "الصق قائمة أسماء لتكوين فرق عشوائية للفصل أو اللعبة أو ورشة العمل. اختر عدد الفرق أو الحد الأقصى لحجم الفريق، ثم اخلط المجموعات وانسخها.",
+      },
+      de: {
+        name: "Zufällige Teams und Gruppen bilden",
+        description:
+          "Füge eine Namensliste ein und bilde zufällige Teams für Unterricht, Spiele oder Workshops. Wähle die Teamanzahl oder maximale Teamgröße und mische und kopiere die Gruppen.",
+      },
+      en: {
+        name: "Random Team Generator",
+        description:
+          "Paste a list of names to make random teams for a class, game or workshop. Choose the number of teams or the maximum team size, then shuffle and copy the groups.",
+      },
+      es: {
+        name: "Generador de equipos aleatorios",
+        description:
+          "Pega una lista de nombres para formar equipos aleatorios para una clase, juego o taller. Elige el número de equipos o el tamaño máximo, mezcla y copia los grupos.",
+      },
+      fr: {
+        name: "Générateur d’équipes aléatoires",
+        description:
+          "Collez une liste de noms pour créer des équipes aléatoires pour un cours, un jeu ou un atelier. Choisissez le nombre d’équipes ou leur taille maximale, puis mélangez et copiez les groupes.",
+      },
+      he: {
+        name: "מחולל קבוצות אקראיות",
+        description:
+          "הדביקו רשימת שמות ליצירת קבוצות אקראיות לכיתה, למשחק או לסדנה. בחרו מספר קבוצות או גודל מרבי, ערבבו והעתיקו את התוצאות.",
+      },
+      hi: {
+        name: "यादृच्छिक टीम बनाने वाला टूल",
+        description:
+          "कक्षा, खेल या कार्यशाला के लिए नामों की सूची से यादृच्छिक टीमें बनाएँ। टीमों की संख्या या अधिकतम आकार चुनें, फिर समूह शफ़ल करके कॉपी करें।",
+      },
+      id: {
+        name: "Pembagi Kelompok Acak",
+        description:
+          "Tempel daftar nama untuk membuat tim acak bagi kelas, permainan, atau lokakarya. Pilih jumlah tim atau ukuran maksimal, lalu acak dan salin kelompoknya.",
+      },
+      it: {
+        name: "Generatore di squadre casuali",
+        description:
+          "Incolla un elenco di nomi per creare squadre casuali per una classe, un gioco o un laboratorio. Scegli il numero di squadre o la dimensione massima, poi mescola e copia i gruppi.",
+      },
+      ja: {
+        name: "ランダムチーム分けツール",
+        description:
+          "名前の一覧から、授業やゲーム、ワークショップのチームをランダムに作成。チーム数または1チームの人数上限を選び、組み分けてコピーできます。",
+      },
+      ko: {
+        name: "랜덤 팀 나누기",
+        description:
+          "이름 목록을 붙여 넣어 수업, 게임, 워크숍의 팀을 무작위로 나눕니다. 팀 수 또는 팀당 최대 인원을 선택한 뒤 섞어서 결과를 복사하세요.",
+      },
+      ms: {
+        name: "Pembahagi Kumpulan Rawak",
+        description:
+          "Tampal senarai nama untuk membentuk pasukan rawak bagi kelas, permainan atau bengkel. Pilih bilangan pasukan atau saiz maksimum, kemudian rawakkan dan salin kumpulan.",
+      },
+      nl: {
+        name: "Willekeurige teams en groepen maken",
+        description:
+          "Plak een lijst met namen en maak willekeurige teams voor een klas, spel of workshop. Kies het aantal teams of de maximale teamgrootte, schud en kopieer de groepen.",
+      },
+      no: {
+        name: "Lag tilfeldige lag og grupper",
+        description:
+          "Lim inn en navneliste og lag tilfeldige lag til klassen, spillet eller workshopen. Velg antall lag eller maksimal lagstørrelse, bland og kopier gruppene.",
+      },
+      pl: {
+        name: "Losowanie drużyn i grup",
+        description:
+          "Wklej listę imion i utwórz losowe drużyny do klasy, gry lub warsztatów. Wybierz liczbę drużyn albo maksymalną liczbę osób w drużynie, wylosuj i skopiuj grupy.",
+      },
+      pt: {
+        name: "Gerador de equipes aleatórias",
+        description:
+          "Cole uma lista de nomes para criar equipes aleatórias para uma aula, jogo ou oficina. Escolha o número de equipes ou o tamanho máximo, embaralhe e copie os grupos.",
+      },
+      ru: {
+        name: "Случайное распределение по командам и группам",
+        description:
+          "Вставьте список имён, чтобы случайно сформировать команды для класса, игры или семинара. Выберите число команд или максимальный размер команды, перемешайте и скопируйте группы.",
+      },
+      sv: {
+        name: "Slumpa lag och grupper",
+        description:
+          "Klistra in en namnlista och skapa slumpmässiga lag för klassen, spelet eller workshopen. Välj antal lag eller största lagstorlek, blanda och kopiera grupperna.",
+      },
+      th: {
+        name: "สุ่มแบ่งกลุ่มและจัดทีม",
+        description:
+          "วางรายชื่อเพื่อสุ่มแบ่งทีมสำหรับห้องเรียน เกม หรือเวิร์กช็อป เลือกจำนวนทีมหรือจำนวนคนสูงสุดต่อทีม แล้วสุ่มและคัดลอกผล",
+      },
+      tr: {
+        name: "Rastgele Takım Oluşturucu",
+        description:
+          "Bir sınıf, oyun veya atölye için rastgele takımlar oluşturmak üzere isim listesini yapıştırın. Takım sayısını veya en büyük takım boyutunu seçin, ardından grupları karıştırıp kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ chia nhóm ngẫu nhiên",
+        description:
+          "Dán danh sách tên để tạo nhóm ngẫu nhiên cho lớp học, trò chơi hoặc buổi hội thảo. Chọn số nhóm hoặc số người tối đa mỗi nhóm, rồi xáo trộn và sao chép kết quả.",
+      },
+      "zh-CN": {
+        name: "随机分组生成器",
+        description:
+          "粘贴姓名列表，为课堂、游戏或工作坊随机分组。选择组数或每组人数上限，打乱后复制分组结果。",
+      },
+      "zh-TW": {
+        name: "隨機分組產生器",
+        description:
+          "貼上姓名清單，為課堂、遊戲或工作坊隨機分組。選擇組數或每組人數上限，打亂後複製分組結果。",
+      },
+    },
+  },
+  {
     slug: "random-upc-generator",
     category: "random",
     icon: "barcode",

@@ -3194,6 +3194,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "random",
+    name: "مولّد فرق عشوائية",
+    slug: "random-team-generator",
+  },
+  {
+    category: "random",
     name: "مولّد رموز UPC عشوائية",
     slug: "random-upc-generator",
   },

@@ -1,0 +1,21 @@
+{
+  "names": "Noms",
+  "count": "Participants : {count}",
+  "hint": "Un nom par ligne. Les noms répétés comptent comme des personnes distinctes.",
+  "example": "Utiliser l’exemple",
+  "clear": "Effacer",
+  "byCount": "Nombre d’équipes",
+  "bySize": "Taille maximale par équipe",
+  "mode": "Regrouper par",
+  "size": "Personnes par équipe",
+  "preview": "Équipes : {teams} · Personnes par équipe : {size}",
+  "needNames": "Saisissez au moins deux noms pour former des équipes.",
+  "invalidCount": "Saisissez un nombre entier entre 1 et {count}.",
+  "invalidSize": "Saisissez un nombre entier supérieur ou égal à 1.",
+  "generate": "Former les équipes",
+  "shuffle": "Mélanger à nouveau",
+  "result": "Équipes",
+  "team": "Équipe {number}",
+  "copy": "Copier toutes les équipes",
+  "copied": "Copié"
+}

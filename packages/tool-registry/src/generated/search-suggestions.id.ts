@@ -3194,6 +3194,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "random",
+    name: "Pembagi Kelompok Acak",
+    slug: "random-team-generator",
+  },
+  {
+    category: "random",
     name: "Generator UPC Acak",
     slug: "random-upc-generator",
   },
