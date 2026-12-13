@@ -19,6 +19,7 @@ it("reads the whole Unicode string, frees the document and reports missing or un
   const run = () =>
     self.onmessage!({ data: new File(["test"], "test.hwp") } as MessageEvent)
   await run()
+  expect(engine.openEngine).toHaveBeenCalledWith(expect.any(Uint8Array), "text")
   expect(post).toHaveBeenLastCalledWith({ text: "한글\r\n18.4" })
   await run()
   expect(post).toHaveBeenLastCalledWith({ error: "noText" })

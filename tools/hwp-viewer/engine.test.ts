@@ -103,3 +103,13 @@ test.each([new Response(null, { status: 503 }), new Response(null)])(
     expect(mock.init).not.toHaveBeenCalled()
   }
 )
+
+test("text extraction preflights files without requiring a rendering canvas", async () => {
+  vi.stubGlobal("OffscreenCanvas", undefined)
+  const bytes = new Uint8Array([1, 2])
+  const doc = await openEngine(bytes, "text")
+  expect(mock.preflight).toHaveBeenCalledWith(bytes)
+  expect(mock.construct).toHaveBeenCalledWith(bytes)
+  expect(Reflect.has(globalThis, "measureTextWidth")).toBe(false)
+  doc.free()
+})

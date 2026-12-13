@@ -6,7 +6,10 @@ export type Reply =
 
 async function extract(file: File): Promise<Reply> {
   try {
-    const doc = await openEngine(new Uint8Array(await file.arrayBuffer()))
+    const doc = await openEngine(
+      new Uint8Array(await file.arrayBuffer()),
+      "text"
+    )
     try {
       // The per-page API can omit table cells or split a paragraph mid-word.
       const text: string = JSON.parse(doc.getTextFileUnicode())
