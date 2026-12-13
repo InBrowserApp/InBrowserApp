@@ -6,7 +6,7 @@ Semak perkataan dan cap masa dalam pratonton. Pilih **SRT** untuk kebanyakan pem
 
 ## Mengapa tiada trek sarikata?
 
-Alat ini membaca sarikata MPEG-4 Timed Text yang boleh dipilih (tx3g, juga dikenali sebagai mov_text). Cuba matikan sarikata dalam pemain. Jika perkataan masih pada skrin, ia mungkin dibakar ke dalam gambar. Pemain juga boleh memuatkan sarikata daripada fail berasingan atau perkhidmatan penstriman. Sarikata itu berada di luar MP4.
+Alat ini membaca sarikata MPEG-4 Timed Text yang boleh dipilih (tx3g / UTF-8, juga dikenali sebagai mov_text). Cuba matikan sarikata dalam pemain. Jika perkataan masih pada skrin, ia mungkin dibakar ke dalam gambar. Pemain juga boleh memuatkan sarikata daripada fail berasingan atau perkhidmatan penstriman. Sarikata itu berada di luar MP4.
 
 Sarikata imej, trek dilindungi dan format lain yang tidak disokong tidak boleh diekstrak di sini. Untuk menghasilkan sarikata baharu daripada pertuturan, cuba [penjana sarikata video](../video-subtitle-generator/). Untuk video Matroska, gunakan [pengekstrak trek MKV](../mkv-track-extractor/).
 

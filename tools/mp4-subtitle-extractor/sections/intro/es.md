@@ -6,7 +6,7 @@ Comprueba las palabras y las marcas de tiempo en la vista previa. Elige **SRT** 
 
 ## ¿Por qué no hay pistas de subtítulos?
 
-Esta herramienta lee subtítulos seleccionables MPEG-4 Timed Text (tx3g, también llamado mov_text). Prueba a desactivar los subtítulos en tu reproductor. Si las palabras siguen en pantalla, puede que estén incrustadas en la imagen. Un reproductor también puede cargar subtítulos desde un archivo aparte o un servicio de streaming. Esos subtítulos están fuera del MP4.
+Esta herramienta lee subtítulos seleccionables MPEG-4 Timed Text (tx3g / UTF-8, también llamado mov_text). Prueba a desactivar los subtítulos en tu reproductor. Si las palabras siguen en pantalla, puede que estén incrustadas en la imagen. Un reproductor también puede cargar subtítulos desde un archivo aparte o un servicio de streaming. Esos subtítulos están fuera del MP4.
 
 Los subtítulos de imagen, las pistas protegidas y otros formatos no compatibles no se pueden extraer aquí. Para crear subtítulos nuevos a partir de la voz, prueba el [generador de subtítulos para vídeos](../video-subtitle-generator/). Para vídeos Matroska, usa el [extractor de pistas MKV](../mkv-track-extractor/).
 

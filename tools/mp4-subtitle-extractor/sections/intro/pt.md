@@ -6,7 +6,7 @@ Confira as palavras e as marcas de tempo na prévia. Escolha **SRT** para a maio
 
 ## Por que não há faixas de legendas?
 
-Esta ferramenta lê legendas selecionáveis MPEG-4 Timed Text (tx3g, também chamado mov_text). Tente desativar as legendas no reprodutor. Se as palavras continuarem na tela, elas podem estar gravadas na imagem. Um reprodutor também pode carregar legendas de um arquivo separado ou de um serviço de streaming. Essas legendas ficam fora do MP4.
+Esta ferramenta lê legendas selecionáveis MPEG-4 Timed Text (tx3g / UTF-8, também chamado mov_text). Tente desativar as legendas no reprodutor. Se as palavras continuarem na tela, elas podem estar gravadas na imagem. Um reprodutor também pode carregar legendas de um arquivo separado ou de um serviço de streaming. Essas legendas ficam fora do MP4.
 
 Legendas em imagem, faixas protegidas e outros formatos não compatíveis não podem ser extraídos aqui. Para criar novas legendas a partir da fala, experimente o [gerador de legendas para vídeo](../video-subtitle-generator/). Para vídeos Matroska, use o [extrator de faixas MKV](../mkv-track-extractor/).
 

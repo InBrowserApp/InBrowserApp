@@ -6,7 +6,7 @@ Vérifiez les mots et les horodatages dans l’aperçu. Choisissez **SRT** pour 
 
 ## Pourquoi n’y a-t-il aucune piste de sous-titres ?
 
-Cet outil lit les sous-titres sélectionnables MPEG-4 Timed Text (tx3g, aussi appelé mov_text). Essayez de désactiver les sous-titres dans votre lecteur. Si les mots restent à l’écran, ils sont peut-être incrustés dans l’image. Un lecteur peut aussi charger des sous-titres depuis un fichier séparé ou un service de streaming. Ces sous-titres sont extérieurs au MP4.
+Cet outil lit les sous-titres sélectionnables MPEG-4 Timed Text (tx3g / UTF-8, aussi appelé mov_text). Essayez de désactiver les sous-titres dans votre lecteur. Si les mots restent à l’écran, ils sont peut-être incrustés dans l’image. Un lecteur peut aussi charger des sous-titres depuis un fichier séparé ou un service de streaming. Ces sous-titres sont extérieurs au MP4.
 
 Les sous-titres sous forme d’image, les pistes protégées et les autres formats non pris en charge ne peuvent pas être extraits ici. Pour créer des sous-titres à partir de la parole, essayez le [générateur de sous-titres vidéo](../video-subtitle-generator/). Pour les vidéos Matroska, utilisez l’[extracteur de pistes MKV](../mkv-track-extractor/).
 

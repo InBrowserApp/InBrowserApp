@@ -6,7 +6,7 @@ Check the words and timestamps in the preview. Choose **SRT** for most video pla
 
 ## Why are there no subtitle tracks?
 
-This tool reads selectable MPEG-4 Timed Text subtitles (tx3g, also called mov_text). Try turning captions off in your player. If the words stay on screen, they may be burned into the picture. A player can also load subtitles from a separate file or a streaming service. Those captions are outside the MP4.
+This tool reads selectable MPEG-4 Timed Text subtitles (tx3g, also called mov_text) encoded in UTF-8. A track needs valid start and end times for its captions to play. Try turning captions off in your player. If the words stay on screen, they may be burned into the picture. A player can also load subtitles from a separate file or a streaming service. Those captions are outside the MP4.
 
 Image subtitles, protected tracks and other unsupported formats cannot be extracted here. To create new captions from speech, try the [video subtitle generator](../video-subtitle-generator/). For Matroska videos, use the [MKV track extractor](../mkv-track-extractor/).
 

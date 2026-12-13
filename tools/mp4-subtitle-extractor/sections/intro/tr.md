@@ -6,7 +6,7 @@ Yerel bir MP4, M4V veya MOV dosyası seçin. Desteklenen ilk altyazı izi otomat
 
 ## Neden altyazı izi yok?
 
-Bu araç seçilebilir MPEG-4 Timed Text altyazılarını (tx3g, diğer adıyla mov_text) okur. Oynatıcınızda altyazıları kapatmayı deneyin. Sözcükler ekranda kalıyorsa görüntüye gömülmüş olabilir. Bir oynatıcı altyazıları ayrı bir dosyadan veya akış hizmetinden de yükleyebilir. Bu altyazılar MP4’ün dışındadır.
+Bu araç seçilebilir MPEG-4 Timed Text altyazılarını (tx3g / UTF-8, diğer adıyla mov_text) okur. Oynatıcınızda altyazıları kapatmayı deneyin. Sözcükler ekranda kalıyorsa görüntüye gömülmüş olabilir. Bir oynatıcı altyazıları ayrı bir dosyadan veya akış hizmetinden de yükleyebilir. Bu altyazılar MP4’ün dışındadır.
 
 Görsel altyazılar, korumalı izler ve desteklenmeyen diğer biçimler burada çıkarılamaz. Konuşmadan yeni altyazı oluşturmak için [video altyazı oluşturucuyu](../video-subtitle-generator/) deneyin. Matroska videolar için [MKV iz çıkarıcıyı](../mkv-track-extractor/) kullanın.
 

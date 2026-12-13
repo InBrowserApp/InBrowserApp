@@ -6,7 +6,7 @@ Controleer de tekst en tijdcodes in het voorbeeld. Kies **SRT** voor de meeste v
 
 ## Waarom zijn er geen ondertitelsporen?
 
-Deze tool leest selecteerbare MPEG-4 Timed Text-ondertitels (tx3g, ook mov_text genoemd). Schakel de ondertitels in je speler eens uit. Blijven de woorden zichtbaar, dan zijn ze mogelijk in het beeld gebrand. Een speler kan ook ondertitels uit een apart bestand of een streamingdienst laden. Die ondertitels staan buiten de MP4.
+Deze tool leest selecteerbare MPEG-4 Timed Text-ondertitels (tx3g / UTF-8, ook mov_text genoemd). Schakel de ondertitels in je speler eens uit. Blijven de woorden zichtbaar, dan zijn ze mogelijk in het beeld gebrand. Een speler kan ook ondertitels uit een apart bestand of een streamingdienst laden. Die ondertitels staan buiten de MP4.
 
 Afbeeldingsondertitels, beveiligde sporen en andere niet-ondersteunde formaten kunnen hier niet worden geëxtraheerd. Probeer de [ondertitelgenerator voor video](../video-subtitle-generator/) om nieuwe ondertitels uit spraak te maken. Gebruik voor Matroska-video’s de [MKV-sporenextractor](../mkv-track-extractor/).
 

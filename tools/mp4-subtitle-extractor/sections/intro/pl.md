@@ -6,7 +6,7 @@ Sprawdź tekst i znaczniki czasu w podglądzie. Wybierz **SRT** dla większości
 
 ## Dlaczego nie ma ścieżek napisów?
 
-Narzędzie odczytuje napisy MPEG-4 Timed Text możliwe do wybrania (tx3g, zwane też mov_text). Spróbuj wyłączyć napisy w odtwarzaczu. Jeśli tekst pozostaje na ekranie, może być wypalony w obrazie. Odtwarzacz może też wczytywać napisy z osobnego pliku lub serwisu streamingowego. Takie napisy znajdują się poza plikiem MP4.
+Narzędzie odczytuje napisy MPEG-4 Timed Text możliwe do wybrania (tx3g / UTF-8, zwane też mov_text). Spróbuj wyłączyć napisy w odtwarzaczu. Jeśli tekst pozostaje na ekranie, może być wypalony w obrazie. Odtwarzacz może też wczytywać napisy z osobnego pliku lub serwisu streamingowego. Takie napisy znajdują się poza plikiem MP4.
 
 Napisy obrazowe, chronione ścieżki i inne nieobsługiwane formaty nie mogą być tutaj wyodrębnione. Aby utworzyć nowe napisy z mowy, wypróbuj [generator napisów do wideo](../video-subtitle-generator/). Dla filmów Matroska użyj [narzędzia do wyodrębniania ścieżek MKV](../mkv-track-extractor/).
 

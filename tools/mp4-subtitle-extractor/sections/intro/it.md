@@ -6,7 +6,7 @@ Controlla parole e tempi nell’anteprima. Scegli **SRT** per la maggior parte d
 
 ## Perché non ci sono tracce di sottotitoli?
 
-Questo strumento legge sottotitoli selezionabili MPEG-4 Timed Text (tx3g, chiamato anche mov_text). Prova a disattivare i sottotitoli nel lettore. Se le parole rimangono sullo schermo, potrebbero essere impresse nell’immagine. Un lettore può anche caricare sottotitoli da un file separato o da un servizio di streaming. Questi sottotitoli sono esterni all’MP4.
+Questo strumento legge sottotitoli selezionabili MPEG-4 Timed Text (tx3g / UTF-8, chiamato anche mov_text). Prova a disattivare i sottotitoli nel lettore. Se le parole rimangono sullo schermo, potrebbero essere impresse nell’immagine. Un lettore può anche caricare sottotitoli da un file separato o da un servizio di streaming. Questi sottotitoli sono esterni all’MP4.
 
 I sottotitoli grafici, le tracce protette e altri formati non supportati non possono essere estratti qui. Per creare nuovi sottotitoli dal parlato, prova il [generatore di sottotitoli video](../video-subtitle-generator/). Per i video Matroska usa l’[estrattore di tracce MKV](../mkv-track-extractor/).
 

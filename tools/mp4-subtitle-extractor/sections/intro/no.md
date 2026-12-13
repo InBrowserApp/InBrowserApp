@@ -6,7 +6,7 @@ Kontroller tekst og tidskoder i forhåndsvisningen. Velg **SRT** for de fleste v
 
 ## Hvorfor finnes det ingen undertekstspor?
 
-Verktøyet leser valgbare MPEG-4 Timed Text-undertekster (tx3g, også kalt mov_text). Prøv å slå av undertekstene i spilleren. Hvis teksten fortsatt vises, kan den være innbrent i bildet. En spiller kan også laste undertekster fra en separat fil eller en strømmetjeneste. Disse undertekstene ligger utenfor MP4-filen.
+Verktøyet leser valgbare MPEG-4 Timed Text-undertekster (tx3g / UTF-8, også kalt mov_text). Prøv å slå av undertekstene i spilleren. Hvis teksten fortsatt vises, kan den være innbrent i bildet. En spiller kan også laste undertekster fra en separat fil eller en strømmetjeneste. Disse undertekstene ligger utenfor MP4-filen.
 
 Bildebaserte undertekster, beskyttede spor og andre formater som ikke støttes, kan ikke trekkes ut her. For å lage nye undertekster fra tale, prøv [undertekstgeneratoren for video](../video-subtitle-generator/). For Matroska-videoer bruker du [MKV-sporuttrekkeren](../mkv-track-extractor/).
 

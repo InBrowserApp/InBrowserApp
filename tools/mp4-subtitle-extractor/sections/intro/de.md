@@ -6,7 +6,7 @@ Prüfe Text und Zeitstempel in der Vorschau. Wähle **SRT** für die meisten Vid
 
 ## Warum gibt es keine Untertitelspuren?
 
-Dieses Tool liest auswählbare MPEG-4 Timed Text-Untertitel (tx3g, auch mov_text genannt). Schalte versuchsweise die Untertitel im Player aus. Bleibt der Text sichtbar, ist er möglicherweise ins Bild eingebrannt. Ein Player kann Untertitel auch aus einer separaten Datei oder einem Streamingdienst laden. Diese Untertitel liegen außerhalb der MP4-Datei.
+Dieses Tool liest auswählbare MPEG-4 Timed Text-Untertitel (tx3g / UTF-8, auch mov_text genannt). Schalte versuchsweise die Untertitel im Player aus. Bleibt der Text sichtbar, ist er möglicherweise ins Bild eingebrannt. Ein Player kann Untertitel auch aus einer separaten Datei oder einem Streamingdienst laden. Diese Untertitel liegen außerhalb der MP4-Datei.
 
 Bildbasierte Untertitel, geschützte Spuren und andere nicht unterstützte Formate lassen sich hier nicht extrahieren. Um neue Untertitel aus Sprache zu erstellen, verwende [Untertitel für Videos erstellen](../video-subtitle-generator/). Für Matroska-Videos nutze den [MKV-Spurextraktor](../mkv-track-extractor/).
 

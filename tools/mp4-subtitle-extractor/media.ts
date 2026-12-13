@@ -22,7 +22,6 @@ async function extract(
   { ffmpeg, input }: Engine,
   index: number
 ): Promise<Captions> {
-  const map = ["-map", "0:" + index, "-map_chapters", "-1"]
   const code = await ffmpeg.exec([
     "-v",
     "error",
@@ -31,23 +30,57 @@ async function extract(
     "empty_output",
     "-i",
     input,
-    ...map,
+    "-map",
+    "0:" + index,
+    "-map_chapters",
+    "-1",
     "-c:s",
     "srt",
     "track.srt",
-    ...map,
-    "-c:s",
-    "webvtt",
-    "track.vtt",
   ])
   if (code !== 0) throw new Error("Cannot decode subtitles")
-  const read = async (path: string) =>
-    ((await ffmpeg.readFile(path, "utf8")) as string).replace(/\r\n?/g, "\n")
-  const srt = await read("track.srt")
-  const vtt = await read("track.vtt")
-  const count = srt.match(/^\d+:\d\d:\d\d,\d{3} --> /gm)?.length
-  if (!count || !vtt.startsWith("WEBVTT")) throw new Error("No timed text")
-  return { srt, vtt, count }
+  return formatCaptions((await ffmpeg.readFile("track.srt", "utf8")) as string)
+}
+
+// FFmpeg emits numbered SRT records. A blank line inside the original text
+// is not a new cue, so split only at the next record header.
+function formatCaptions(source: string): Captions {
+  const srt: string[] = []
+  const vtt: string[] = []
+  const records = source
+    .replace(/\r\n?/g, "\n")
+    .split(/\n\n(?=\d+\n\d+:\d\d:\d\d,\d{3} --> )/)
+  for (const record of records) {
+    const header =
+      /^\d+\n(\d+:\d\d:\d\d,\d{3}) --> (\d+:\d\d:\d\d,\d{3})\n/.exec(record)
+    if (!header) throw new Error("No timed text")
+    const text = record
+      .slice(header[0].length)
+      .split("\n")
+      .filter((line) => line.trim())
+      .join("\n")
+    const payload = text.replace(/<font [^>]*>|<\/font>/gi, "")
+    if (!payload.replace(/<\/?[ibu]>/gi, "").trim()) continue
+    // Some fragmented files decode successfully with zero-duration cues.
+    const start = header[1]!,
+      end = header[2]!
+    if (Number(end.replace(/\D/g, "")) <= Number(start.replace(/\D/g, "")))
+      throw new Error("Invalid subtitle timing")
+    const timing = start + " --> " + end
+    srt.push(srt.length + 1 + "\n" + timing + "\n" + text + "\n")
+    const escaped = payload
+      .replaceAll("&", "&amp;")
+      .replaceAll("<", "&lt;")
+      .replaceAll(">", "&gt;")
+      .replace(/&lt;(\/?[ibu])&gt;/g, "<$1>")
+    vtt.push(timing.replaceAll(",", ".") + "\n" + escaped + "\n")
+  }
+  if (!srt.length) throw new Error("No timed text")
+  return {
+    srt: srt.join("\n"),
+    vtt: "WEBVTT\n\n" + vtt.join("\n"),
+    count: srt.length,
+  }
 }
 
 export async function openVideo(file: File, signal: AbortSignal) {

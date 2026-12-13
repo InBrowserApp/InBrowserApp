@@ -6,7 +6,7 @@ Kiểm tra lời và dấu thời gian trong bản xem trước. Chọn **SRT** 
 
 ## Vì sao không có luồng phụ đề?
 
-Công cụ đọc phụ đề MPEG-4 Timed Text có thể chọn (tx3g, còn gọi là mov_text). Hãy thử tắt phụ đề trong trình phát. Nếu chữ vẫn xuất hiện, phụ đề có thể đã được gắn cố định vào hình. Trình phát cũng có thể tải phụ đề từ tệp riêng hoặc dịch vụ phát trực tuyến; các phụ đề đó nằm ngoài MP4.
+Công cụ đọc phụ đề MPEG-4 Timed Text có thể chọn (tx3g / UTF-8, còn gọi là mov_text). Hãy thử tắt phụ đề trong trình phát. Nếu chữ vẫn xuất hiện, phụ đề có thể đã được gắn cố định vào hình. Trình phát cũng có thể tải phụ đề từ tệp riêng hoặc dịch vụ phát trực tuyến; các phụ đề đó nằm ngoài MP4.
 
 Không thể trích xuất phụ đề dạng ảnh, luồng được bảo vệ và các định dạng khác không được hỗ trợ tại đây. Để tạo phụ đề mới từ lời nói, hãy thử [công cụ tạo phụ đề video](../video-subtitle-generator/). Với video Matroska, hãy dùng [công cụ trích xuất luồng MKV](../mkv-track-extractor/).
 

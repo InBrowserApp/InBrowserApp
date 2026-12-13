@@ -6,7 +6,7 @@ Periksa kata dan cap waktu di pratinjau. Pilih **SRT** untuk sebagian besar pemu
 
 ## Mengapa tidak ada trek subtitle?
 
-Alat ini membaca subtitle MPEG-4 Timed Text yang dapat dipilih (tx3g, juga disebut mov_text). Coba matikan subtitle di pemutar. Jika teks tetap terlihat, mungkin subtitle menyatu dengan gambar. Pemutar juga dapat memuat subtitle dari file terpisah atau layanan streaming. Subtitle tersebut berada di luar MP4.
+Alat ini membaca subtitle MPEG-4 Timed Text yang dapat dipilih (tx3g / UTF-8, juga disebut mov_text). Coba matikan subtitle di pemutar. Jika teks tetap terlihat, mungkin subtitle menyatu dengan gambar. Pemutar juga dapat memuat subtitle dari file terpisah atau layanan streaming. Subtitle tersebut berada di luar MP4.
 
 Subtitle gambar, trek terlindungi, dan format lain yang tidak didukung tidak dapat diekstrak di sini. Untuk membuat subtitle baru dari ucapan, coba [pembuat subtitle video](../video-subtitle-generator/). Untuk video Matroska, gunakan [ekstraktor trek MKV](../mkv-track-extractor/).
 

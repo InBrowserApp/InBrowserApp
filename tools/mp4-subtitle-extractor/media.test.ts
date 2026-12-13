@@ -14,7 +14,7 @@ const report = (streams: unknown[], format = "mov,mp4,m4a") =>
 const srt =
   "1\n00:00:01,250 --> 00:00:03,400\nOne.\r\nTwo.\n\n2\n00:00:05,000 --> 00:00:07,100\n三。\n"
 const vtt =
-  "WEBVTT\n\n00:01.250 --> 00:03.400\nOne.\nTwo.\n\n00:05.000 --> 00:07.100\n三。\n"
+  "WEBVTT\n\n00:00:01.250 --> 00:00:03.400\nOne.\nTwo.\n\n00:00:05.000 --> 00:00:07.100\n三。\n"
 
 beforeEach(() => {
   vi.resetAllMocks()
@@ -35,7 +35,6 @@ it("uses the actual stream index for both timed outputs and labels only supporte
       ])
     )
     .mockResolvedValueOnce(srt)
-    .mockResolvedValueOnce(vtt)
   const session = await openVideo(file, signal)
   if (typeof session === "string") throw Error(session)
   expect(session.partial).toBe(true)
@@ -49,7 +48,7 @@ it("uses the actual stream index for both timed outputs and labels only supporte
     vtt,
   })
   const [args] = ffmpeg.exec.mock.calls[0]!
-  expect(args.filter((s: string) => s === "0:6")).toHaveLength(2)
+  expect(args[args.indexOf("-map") + 1]).toBe("0:6")
   expect(args).toEqual(
     expect.arrayContaining([
       "-i",
@@ -58,7 +57,6 @@ it("uses the actual stream index for both timed outputs and labels only supporte
       "-abort_on",
       "empty_output",
       "srt",
-      "webvtt",
     ])
   )
   expect(media.close).not.toHaveBeenCalled()
@@ -81,9 +79,8 @@ it("never offers an empty, partial or stale download after failure", async () =>
   ffmpeg.readFile
     .mockResolvedValueOnce(report([video, sub]))
     .mockResolvedValueOnce("")
-    .mockResolvedValueOnce("WEBVTT")
-    .mockResolvedValueOnce(srt)
-    .mockResolvedValueOnce("")
+    .mockResolvedValueOnce("1\n00:00:01,000 --> 00:00:02,000\n<i>   </i>\n")
+    .mockResolvedValueOnce(srt.replace("03,400", "01,250"))
   const session = await openVideo(file, signal)
   if (typeof session === "string") throw Error(session)
   ffmpeg.exec.mockResolvedValueOnce(1)
@@ -91,4 +88,28 @@ it("never offers an empty, partial or stale download after failure", async () =>
   await expect(run()).rejects.toThrow("decode")
   await expect(run()).rejects.toThrow("timed text")
   await expect(run()).rejects.toThrow("timed text")
+  await expect(run()).rejects.toThrow("timing")
+})
+it("keeps multiline text in one cue and escapes literal WebVTT markup without losing basic styles", async () => {
+  ffmpeg.readFile
+    .mockResolvedValueOnce(report([video, sub]))
+    .mockResolvedValueOnce(
+      srt
+        .replace("One.\r\nTwo.", "<b> </b>")
+        .replace("三。", "<i>Hello</i>\n\n<applause> & a --> b")
+    )
+  const videoFile = await openVideo(file, signal)
+  if (typeof videoFile === "string") throw Error(videoFile)
+  const {
+    count,
+    srt: subtitle,
+    vtt: web,
+  } = await videoFile.extract(videoFile.tracks[0]!)
+  expect(count).toBe(1)
+  expect(subtitle).toBe(
+    "1\n00:00:05,000 --> 00:00:07,100\n<i>Hello</i>\n<applause> & a --> b\n"
+  )
+  expect(web).toBe(
+    "WEBVTT\n\n00:00:05.000 --> 00:00:07.100\n<i>Hello</i>\n&lt;applause&gt; &amp; a --&gt; b\n"
+  )
 })
