@@ -786,8 +786,8 @@ catalogs:
       specifier: ^26.6.12
       version: 26.6.12
     '@types/papaparse':
-      specifier: ^5.5.2
-      version: 5.5.2
+      specifier: ^5.5.3
+      version: 5.5.3
     '@types/parse-torrent':
       specifier: 11.0.1
       version: 11.0.1
@@ -1296,8 +1296,8 @@ catalogs:
       specifier: 0.4.3
       version: 0.4.3
     papaparse:
-      specifier: ^5.7.1
-      version: 5.7.1
+      specifier: ^5.7.2
+      version: 5.7.2
     parse-torrent:
       specifier: 11.0.24
       version: 11.0.24
@@ -2631,11 +2631,11 @@ importers:
     dependencies:
       papaparse:
         specifier: 'catalog:'
-        version: 5.7.1
+        version: 5.7.2
     devDependencies:
       '@types/papaparse':
         specifier: 'catalog:'
-        version: 5.5.2
+        version: 5.5.3
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -2688,13 +2688,13 @@ importers:
     devDependencies:
       '@types/papaparse':
         specifier: 'catalog:'
-        version: 5.5.2
+        version: 5.5.3
       marked:
         specifier: 'catalog:'
         version: 18.2.1
       papaparse:
         specifier: 'catalog:'
-        version: 5.7.1
+        version: 5.7.2
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -8306,10 +8306,10 @@ importers:
     devDependencies:
       '@types/papaparse':
         specifier: 'catalog:'
-        version: 5.5.2
+        version: 5.5.3
       papaparse:
         specifier: 'catalog:'
-        version: 5.7.1
+        version: 5.7.2
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -10218,7 +10218,7 @@ importers:
         version: 7.4.14(@types/node@26.6.12)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
       papaparse:
         specifier: 'catalog:'
-        version: 5.7.1
+        version: 5.7.2
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -10234,7 +10234,7 @@ importers:
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@types/papaparse':
         specifier: 'catalog:'
-        version: 5.5.2
+        version: 5.5.3
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -10252,7 +10252,7 @@ importers:
         version: 7.4.14(@types/node@26.6.12)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
       papaparse:
         specifier: 'catalog:'
-        version: 5.7.1
+        version: 5.7.2
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -10271,7 +10271,7 @@ importers:
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@types/papaparse':
         specifier: 'catalog:'
-        version: 5.5.2
+        version: 5.5.3
       '@types/sql.js':
         specifier: 'catalog:'
         version: 1.4.11
@@ -10305,10 +10305,10 @@ importers:
     devDependencies:
       '@types/papaparse':
         specifier: 'catalog:'
-        version: 5.5.2
+        version: 5.5.3
       papaparse:
         specifier: 'catalog:'
-        version: 5.7.1
+        version: 5.7.2
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -10360,7 +10360,7 @@ importers:
         version: 11.12.0
       papaparse:
         specifier: 'catalog:'
-        version: 5.7.1
+        version: 5.7.2
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -10373,7 +10373,7 @@ importers:
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@types/papaparse':
         specifier: 'catalog:'
-        version: 5.5.2
+        version: 5.5.3
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -10391,7 +10391,7 @@ importers:
         version: 7.4.14(@types/node@26.6.12)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
       papaparse:
         specifier: 'catalog:'
-        version: 5.7.1
+        version: 5.7.2
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -10404,7 +10404,7 @@ importers:
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@types/papaparse':
         specifier: 'catalog:'
-        version: 5.5.2
+        version: 5.5.3
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -10425,7 +10425,7 @@ importers:
         version: 0.18.1
       papaparse:
         specifier: 'catalog:'
-        version: 5.7.1
+        version: 5.7.2
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -10438,7 +10438,7 @@ importers:
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@types/papaparse':
         specifier: 'catalog:'
-        version: 5.5.2
+        version: 5.5.3
       hyparquet:
         specifier: 'catalog:'
         version: 1.33.1(patch_hash=f8440c629287acafd8c426b011ccffd5bf88e0cb818750dcc80629f628594830)
@@ -10465,7 +10465,7 @@ importers:
         version: 7.4.14(@types/node@26.6.12)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
       papaparse:
         specifier: 'catalog:'
-        version: 5.7.1
+        version: 5.7.2
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -10478,7 +10478,7 @@ importers:
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@types/papaparse':
         specifier: 'catalog:'
-        version: 5.5.2
+        version: 5.5.3
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -10499,7 +10499,7 @@ importers:
         version: 7.4.14(@types/node@26.6.12)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
       papaparse:
         specifier: 'catalog:'
-        version: 5.7.1
+        version: 5.7.2
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -10515,7 +10515,7 @@ importers:
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@types/papaparse':
         specifier: 'catalog:'
-        version: 5.5.2
+        version: 5.5.3
       fflate:
         specifier: 'catalog:'
         version: 0.8.3
@@ -10838,7 +10838,7 @@ importers:
         version: 7.4.14(@types/node@26.6.12)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
       papaparse:
         specifier: 'catalog:'
-        version: 5.7.1
+        version: 5.7.2
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -10848,7 +10848,7 @@ importers:
     devDependencies:
       '@types/papaparse':
         specifier: 'catalog:'
-        version: 5.5.2
+        version: 5.5.3
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -14135,7 +14135,7 @@ importers:
         version: 7.4.14(@types/node@26.6.12)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
       papaparse:
         specifier: 'catalog:'
-        version: 5.7.1
+        version: 5.7.2
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -14145,7 +14145,7 @@ importers:
     devDependencies:
       '@types/papaparse':
         specifier: 'catalog:'
-        version: 5.5.2
+        version: 5.5.3
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -14508,7 +14508,7 @@ importers:
         version: 7946.0.16
       '@types/papaparse':
         specifier: 'catalog:'
-        version: 5.5.2
+        version: 5.5.3
       '@workspace/tool-sdk':
         specifier: workspace:*
         version: link:../../packages/tool-sdk
@@ -14523,7 +14523,7 @@ importers:
         version: 7.4.14(@types/node@26.6.12)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
       papaparse:
         specifier: 'catalog:'
-        version: 5.7.1
+        version: 5.7.2
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -17174,7 +17174,7 @@ importers:
         version: 7.4.14(@types/node@26.6.12)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
       papaparse:
         specifier: 'catalog:'
-        version: 5.7.1
+        version: 5.7.2
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -17187,7 +17187,7 @@ importers:
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@types/papaparse':
         specifier: 'catalog:'
-        version: 5.5.2
+        version: 5.5.3
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -17360,7 +17360,7 @@ importers:
         version: 3.3.1
       papaparse:
         specifier: 'catalog:'
-        version: 5.7.1
+        version: 5.7.2
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -17373,7 +17373,7 @@ importers:
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@types/papaparse':
         specifier: 'catalog:'
-        version: 5.5.2
+        version: 5.5.3
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -18749,7 +18749,7 @@ importers:
         version: 18.2.1
       papaparse:
         specifier: 'catalog:'
-        version: 5.7.1
+        version: 5.7.2
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -18762,7 +18762,7 @@ importers:
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@types/papaparse':
         specifier: 'catalog:'
-        version: 5.5.2
+        version: 5.5.3
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -25616,7 +25616,7 @@ importers:
         version: 7.4.14(@types/node@26.6.12)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
       papaparse:
         specifier: 'catalog:'
-        version: 5.7.1
+        version: 5.7.2
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -25626,7 +25626,7 @@ importers:
     devDependencies:
       '@types/papaparse':
         specifier: 'catalog:'
-        version: 5.5.2
+        version: 5.5.3
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -26640,7 +26640,7 @@ importers:
         version: 0.8.3
       papaparse:
         specifier: 'catalog:'
-        version: 5.7.1
+        version: 5.7.2
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -26653,7 +26653,7 @@ importers:
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@types/papaparse':
         specifier: 'catalog:'
-        version: 5.5.2
+        version: 5.5.3
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -29507,7 +29507,7 @@ importers:
         version: 0.8.3
       papaparse:
         specifier: 'catalog:'
-        version: 5.7.1
+        version: 5.7.2
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -29520,7 +29520,7 @@ importers:
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@types/papaparse':
         specifier: 'catalog:'
-        version: 5.5.2
+        version: 5.5.3
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -29795,7 +29795,7 @@ importers:
         version: 0.8.3
       papaparse:
         specifier: 'catalog:'
-        version: 5.7.1
+        version: 5.7.2
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -29814,7 +29814,7 @@ importers:
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@types/papaparse':
         specifier: 'catalog:'
-        version: 5.5.2
+        version: 5.5.3
       vitest:
         specifier: 'catalog:'
         version: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/coverage-v8@5.1.0)(happy-dom@21.0.4)(jsdom@31.0.1(@napi-rs/canvas@1.1.1)(@noble/hashes@2.4.0))(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -34788,8 +34788,8 @@ packages:
   '@types/pako@2.0.4':
     resolution: {integrity: sha512-VWDCbrLeVXJM9fihYodcLiIv0ku+AlOa/TQ1SvYOaBuyrSKgEcro95LJyIsJ4vSo6BXIxOKxiJAat04CmST9Fw==}
 
-  '@types/papaparse@5.5.2':
-    resolution: {integrity: sha512-gFnFp/JMzLHCwRf7tQHrNnfhN4eYBVYYI897CGX4MY1tzY9l2aLkVyx2IlKZ/SAqDbB3I1AOZW5gTMGGsqWliA==}
+  '@types/papaparse@5.5.3':
+    resolution: {integrity: sha512-sIPjMQNgLRk4ZaZHRDv89N9h3017DEVqSLqwjbkvh5Jdv+hgotdaT2U/wRSDbNCqWKOFm8pPWYPBJe3UaxV2mQ==}
 
   '@types/parse-torrent@11.0.1':
     resolution: {integrity: sha512-rzk5O1sk/Fbu8grskEEbFb0FZyDdVIkreRs2br90Y5BNcExSAEeRJftqxvyniJcJzI1xRK4fWxS0PJfxVvVRVQ==}
@@ -38696,8 +38696,8 @@ packages:
   pako@2.2.0:
     resolution: {integrity: sha512-zJq6RP/5q+TO2OpFV3FHzlPnFjmkb7Nc99a5SNjJE+uu/PkpChs+NIZSSzbBoD+6kjiISXjfYdwj1ZRQ81dz/w==}
 
-  papaparse@5.7.1:
-    resolution: {integrity: sha512-qOR+UDWv6D3hMxnWWOk0ZpBdCkd+kw5Yh7aXOaNSQU8A+73EA2bhW7EiUix/hY0yulUi5FRvt7PpYSI2VDvY0g==}
+  papaparse@5.7.2:
+    resolution: {integrity: sha512-yRPSoKeuvndaxIyK7YYBQ0ZA9OvF7DkDIH4PYB5Ro7lUi3nB8hQhqELHlJ1DwyrTa25jORyhyiG0OsN1RbBdhA==}
 
   parent-module@1.0.1:
     resolution: {integrity: sha512-GQ2EWRpQV8/o+Aw8YqtfZZPfNRWZYkbidE9k5rpl/hC3vtHHBfGm2Ifi6qWV+coDGkrUKZAxE3Lot5kcsRlh+g==}
@@ -45319,7 +45319,7 @@ snapshots:
 
   '@types/pako@2.0.4': {}
 
-  '@types/papaparse@5.5.2':
+  '@types/papaparse@5.5.3':
     dependencies:
       '@types/node': 26.6.12
 
@@ -49735,7 +49735,7 @@ snapshots:
 
   pako@2.2.0: {}
 
-  papaparse@5.7.1: {}
+  papaparse@5.7.2: {}
 
   parent-module@1.0.1:
     dependencies:
