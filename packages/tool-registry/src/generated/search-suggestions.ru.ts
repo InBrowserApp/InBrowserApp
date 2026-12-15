@@ -754,6 +754,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Генератор цветовой палитры",
+    slug: "color-palette-generator",
+  },
+  {
+    category: "web",
     name: "Пипетка Цвета",
     slug: "color-picker",
   },

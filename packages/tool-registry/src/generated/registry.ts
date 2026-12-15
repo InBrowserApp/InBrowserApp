@@ -19912,6 +19912,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "color-palette-generator",
+    category: "web",
+    icon: "palette",
+    tags: [
+      "color palette generator",
+      "color scheme",
+      "color harmony",
+      "complementary colors",
+      "analogous colors",
+      "triadic colors",
+      "monochromatic",
+      "HEX palette",
+      "CSS variables",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد لوحات الألوان",
+        description:
+          "أنشئ لوحة من لون HEX واحد. قارن ستة تنسيقات لونية، منها المتكاملة والمتجاورة، وانسخ رموز HEX أو متغيرات CSS.",
+      },
+      de: {
+        name: "Farbpaletten-Generator",
+        description:
+          "Erstelle eine Farbpalette aus einer HEX-Farbe. Vergleiche sechs Farbschemata, darunter Komplementär- und Analogfarben, und kopiere HEX-Codes oder CSS-Variablen.",
+      },
+      en: {
+        name: "Color Palette Generator",
+        description:
+          "Build a color palette from one HEX color. Compare six color schemes, including complementary and analogous colors, then copy HEX codes or CSS variables.",
+      },
+      es: {
+        name: "Generador de paletas de colores",
+        description:
+          "Crea una paleta a partir de un color HEX. Compara seis esquemas, incluidos colores complementarios y análogos, y copia códigos HEX o variables CSS.",
+      },
+      fr: {
+        name: "Générateur de palettes de couleurs",
+        description:
+          "Créez une palette à partir d’une couleur HEX. Comparez six harmonies, notamment les couleurs complémentaires et analogues, puis copiez les codes HEX ou les variables CSS.",
+      },
+      he: {
+        name: "מחולל פלטות צבעים",
+        description:
+          "צרו פלטת צבעים מצבע HEX אחד. השוו שש סכמות צבעים, כולל צבעים משלימים וסמוכים, והעתיקו קודי HEX או משתני CSS.",
+      },
+      hi: {
+        name: "कलर पैलेट जनरेटर",
+        description:
+          "एक HEX रंग से पैलेट बनाएँ। पूरक और निकटवर्ती रंगों सहित छह रंग योजनाओं की तुलना करें और HEX कोड या CSS वेरिएबल कॉपी करें।",
+      },
+      id: {
+        name: "Generator Palet Warna",
+        description:
+          "Buat palet dari satu warna HEX. Bandingkan enam skema, termasuk warna komplementer dan analog, lalu salin kode HEX atau variabel CSS.",
+      },
+      it: {
+        name: "Generatore di palette di colori",
+        description:
+          "Crea una palette da un colore HEX. Confronta sei schemi, tra cui colori complementari e analoghi, e copia codici HEX o variabili CSS.",
+      },
+      ja: {
+        name: "カラーパレット生成ツール",
+        description:
+          "1つのHEXカラーからパレットを作成します。補色や類似色など6種類の配色を比較し、HEXコードやCSS変数をコピーできます。",
+      },
+      ko: {
+        name: "색상 팔레트 생성기",
+        description:
+          "하나의 HEX 색상으로 팔레트를 만드세요. 보색과 유사색 등 여섯 가지 배색을 비교하고 HEX 코드나 CSS 변수를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Palet Warna",
+        description:
+          "Bina palet daripada satu warna HEX. Bandingkan enam skema termasuk warna pelengkap dan analog, kemudian salin kod HEX atau pemboleh ubah CSS.",
+      },
+      nl: {
+        name: "Kleurenpaletgenerator",
+        description:
+          "Maak een kleurenpalet van één HEX-kleur. Vergelijk zes kleurenschema’s, waaronder complementaire en analoge kleuren, en kopieer HEX-codes of CSS-variabelen.",
+      },
+      no: {
+        name: "Fargepalettgenerator",
+        description:
+          "Lag en fargepalett fra én HEX-farge. Sammenlign seks fargeskjemaer, blant annet komplementære og analoge farger, og kopier HEX-koder eller CSS-variabler.",
+      },
+      pl: {
+        name: "Generator palety kolorów",
+        description:
+          "Utwórz paletę z jednego koloru HEX. Porównaj sześć schematów, w tym kolory dopełniające i analogiczne, a następnie skopiuj kody HEX lub zmienne CSS.",
+      },
+      pt: {
+        name: "Gerador de paleta de cores",
+        description:
+          "Crie uma paleta a partir de uma cor HEX. Compare seis esquemas, incluindo cores complementares e análogas, e copie códigos HEX ou variáveis CSS.",
+      },
+      ru: {
+        name: "Генератор цветовой палитры",
+        description:
+          "Создайте палитру из одного цвета HEX. Сравните шесть цветовых схем, включая дополнительные и аналогичные цвета, и скопируйте коды HEX или переменные CSS.",
+      },
+      sv: {
+        name: "Färgpalettgenerator",
+        description:
+          "Skapa en färgpalett från en HEX-färg. Jämför sex färgscheman, bland annat komplementära och analoga färger, och kopiera HEX-koder eller CSS-variabler.",
+      },
+      th: {
+        name: "เครื่องสร้างชุดสี",
+        description:
+          "สร้างชุดสีจากสี HEX หนึ่งสี เปรียบเทียบการจับคู่สีหกแบบ รวมถึงสีคู่ตรงข้ามและสีข้างเคียง แล้วคัดลอกรหัส HEX หรือตัวแปร CSS",
+      },
+      tr: {
+        name: "Renk Paleti Oluşturucu",
+        description:
+          "Tek bir HEX renginden renk paleti oluşturun. Tamamlayıcı ve benzer renkler dahil altı renk şemasını karşılaştırın, HEX kodlarını veya CSS değişkenlerini kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo bảng màu",
+        description:
+          "Tạo bảng màu từ một màu HEX. So sánh sáu kiểu phối màu, gồm màu bổ túc và tương đồng, rồi sao chép mã HEX hoặc biến CSS.",
+      },
+      "zh-CN": {
+        name: "配色方案生成器",
+        description:
+          "从一个 HEX 颜色生成配色方案。比较互补色、类似色等六种方案，复制 HEX 色值或 CSS 变量。",
+      },
+      "zh-TW": {
+        name: "配色方案產生器",
+        description:
+          "從一個 HEX 色彩建立配色方案。比較互補色、類似色等六種方案，複製 HEX 色碼或 CSS 變數。",
+      },
+    },
+    relatedGroups: ["web-colors"],
+    relatedTools: [
+      "color-contrast-checker",
+      "image-palette-extractor",
+      "color-picker",
+      "color-converter",
+    ],
+  },
+  {
     slug: "color-picker",
     category: "web",
     icon: "image",
@@ -138131,6 +138271,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "color-picker",
       "color-contrast-checker",
       "html-color-names",
+    ],
+  },
+  "color-palette-generator": {
+    slug: "color-palette-generator",
+    category: "web",
+    icon: "palette",
+    tags: [
+      "color palette generator",
+      "color scheme",
+      "color harmony",
+      "complementary colors",
+      "analogous colors",
+      "triadic colors",
+      "monochromatic",
+      "HEX palette",
+      "CSS variables",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد لوحات الألوان",
+        description:
+          "أنشئ لوحة من لون HEX واحد. قارن ستة تنسيقات لونية، منها المتكاملة والمتجاورة، وانسخ رموز HEX أو متغيرات CSS.",
+      },
+      de: {
+        name: "Farbpaletten-Generator",
+        description:
+          "Erstelle eine Farbpalette aus einer HEX-Farbe. Vergleiche sechs Farbschemata, darunter Komplementär- und Analogfarben, und kopiere HEX-Codes oder CSS-Variablen.",
+      },
+      en: {
+        name: "Color Palette Generator",
+        description:
+          "Build a color palette from one HEX color. Compare six color schemes, including complementary and analogous colors, then copy HEX codes or CSS variables.",
+      },
+      es: {
+        name: "Generador de paletas de colores",
+        description:
+          "Crea una paleta a partir de un color HEX. Compara seis esquemas, incluidos colores complementarios y análogos, y copia códigos HEX o variables CSS.",
+      },
+      fr: {
+        name: "Générateur de palettes de couleurs",
+        description:
+          "Créez une palette à partir d’une couleur HEX. Comparez six harmonies, notamment les couleurs complémentaires et analogues, puis copiez les codes HEX ou les variables CSS.",
+      },
+      he: {
+        name: "מחולל פלטות צבעים",
+        description:
+          "צרו פלטת צבעים מצבע HEX אחד. השוו שש סכמות צבעים, כולל צבעים משלימים וסמוכים, והעתיקו קודי HEX או משתני CSS.",
+      },
+      hi: {
+        name: "कलर पैलेट जनरेटर",
+        description:
+          "एक HEX रंग से पैलेट बनाएँ। पूरक और निकटवर्ती रंगों सहित छह रंग योजनाओं की तुलना करें और HEX कोड या CSS वेरिएबल कॉपी करें।",
+      },
+      id: {
+        name: "Generator Palet Warna",
+        description:
+          "Buat palet dari satu warna HEX. Bandingkan enam skema, termasuk warna komplementer dan analog, lalu salin kode HEX atau variabel CSS.",
+      },
+      it: {
+        name: "Generatore di palette di colori",
+        description:
+          "Crea una palette da un colore HEX. Confronta sei schemi, tra cui colori complementari e analoghi, e copia codici HEX o variabili CSS.",
+      },
+      ja: {
+        name: "カラーパレット生成ツール",
+        description:
+          "1つのHEXカラーからパレットを作成します。補色や類似色など6種類の配色を比較し、HEXコードやCSS変数をコピーできます。",
+      },
+      ko: {
+        name: "색상 팔레트 생성기",
+        description:
+          "하나의 HEX 색상으로 팔레트를 만드세요. 보색과 유사색 등 여섯 가지 배색을 비교하고 HEX 코드나 CSS 변수를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Palet Warna",
+        description:
+          "Bina palet daripada satu warna HEX. Bandingkan enam skema termasuk warna pelengkap dan analog, kemudian salin kod HEX atau pemboleh ubah CSS.",
+      },
+      nl: {
+        name: "Kleurenpaletgenerator",
+        description:
+          "Maak een kleurenpalet van één HEX-kleur. Vergelijk zes kleurenschema’s, waaronder complementaire en analoge kleuren, en kopieer HEX-codes of CSS-variabelen.",
+      },
+      no: {
+        name: "Fargepalettgenerator",
+        description:
+          "Lag en fargepalett fra én HEX-farge. Sammenlign seks fargeskjemaer, blant annet komplementære og analoge farger, og kopier HEX-koder eller CSS-variabler.",
+      },
+      pl: {
+        name: "Generator palety kolorów",
+        description:
+          "Utwórz paletę z jednego koloru HEX. Porównaj sześć schematów, w tym kolory dopełniające i analogiczne, a następnie skopiuj kody HEX lub zmienne CSS.",
+      },
+      pt: {
+        name: "Gerador de paleta de cores",
+        description:
+          "Crie uma paleta a partir de uma cor HEX. Compare seis esquemas, incluindo cores complementares e análogas, e copie códigos HEX ou variáveis CSS.",
+      },
+      ru: {
+        name: "Генератор цветовой палитры",
+        description:
+          "Создайте палитру из одного цвета HEX. Сравните шесть цветовых схем, включая дополнительные и аналогичные цвета, и скопируйте коды HEX или переменные CSS.",
+      },
+      sv: {
+        name: "Färgpalettgenerator",
+        description:
+          "Skapa en färgpalett från en HEX-färg. Jämför sex färgscheman, bland annat komplementära och analoga färger, och kopiera HEX-koder eller CSS-variabler.",
+      },
+      th: {
+        name: "เครื่องสร้างชุดสี",
+        description:
+          "สร้างชุดสีจากสี HEX หนึ่งสี เปรียบเทียบการจับคู่สีหกแบบ รวมถึงสีคู่ตรงข้ามและสีข้างเคียง แล้วคัดลอกรหัส HEX หรือตัวแปร CSS",
+      },
+      tr: {
+        name: "Renk Paleti Oluşturucu",
+        description:
+          "Tek bir HEX renginden renk paleti oluşturun. Tamamlayıcı ve benzer renkler dahil altı renk şemasını karşılaştırın, HEX kodlarını veya CSS değişkenlerini kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo bảng màu",
+        description:
+          "Tạo bảng màu từ một màu HEX. So sánh sáu kiểu phối màu, gồm màu bổ túc và tương đồng, rồi sao chép mã HEX hoặc biến CSS.",
+      },
+      "zh-CN": {
+        name: "配色方案生成器",
+        description:
+          "从一个 HEX 颜色生成配色方案。比较互补色、类似色等六种方案，复制 HEX 色值或 CSS 变量。",
+      },
+      "zh-TW": {
+        name: "配色方案產生器",
+        description:
+          "從一個 HEX 色彩建立配色方案。比較互補色、類似色等六種方案，複製 HEX 色碼或 CSS 變數。",
+      },
+    },
+    relatedGroups: ["web-colors"],
+    relatedTools: [
+      "color-contrast-checker",
+      "image-palette-extractor",
+      "color-picker",
+      "color-converter",
     ],
   },
   "color-picker": {

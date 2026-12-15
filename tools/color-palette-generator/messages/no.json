@@ -1,0 +1,19 @@
+{
+  "base": "Grunnfarge",
+  "picker": "Velg en grunnfarge",
+  "random": "Tilfeldig farge",
+  "scheme": "Fargeskjema",
+  "analogous": "Analogt",
+  "complementary": "Komplementært",
+  "split": "Delt komplementært",
+  "triadic": "Triadisk",
+  "square": "Kvadratisk",
+  "mono": "Monokromatisk",
+  "invalid": "Skriv inn 3 eller 6 heksadesimale sifre, for eksempel #3366CC.",
+  "merged": "Noen farger faller sammen ved denne metningen eller lysheten. Prøv en sterkere grunnfarge eller en monokromatisk palett.",
+  "copy": "Kopier farge",
+  "copyHex": "Kopier HEX-liste",
+  "copyCSS": "Kopier CSS-variabler",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

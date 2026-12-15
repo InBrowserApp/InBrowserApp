@@ -754,6 +754,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Công cụ tạo bảng màu",
+    slug: "color-palette-generator",
+  },
+  {
+    category: "web",
     name: "Bộ Chọn Màu",
     slug: "color-picker",
   },

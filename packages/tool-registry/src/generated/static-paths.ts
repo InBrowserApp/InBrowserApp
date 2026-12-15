@@ -13802,6 +13802,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "color-palette-generator",
+    language: "ar",
+  },
+  {
+    slug: "color-palette-generator",
+    language: "de",
+  },
+  {
+    slug: "color-palette-generator",
+    language: "en",
+  },
+  {
+    slug: "color-palette-generator",
+    language: "es",
+  },
+  {
+    slug: "color-palette-generator",
+    language: "fr",
+  },
+  {
+    slug: "color-palette-generator",
+    language: "he",
+  },
+  {
+    slug: "color-palette-generator",
+    language: "hi",
+  },
+  {
+    slug: "color-palette-generator",
+    language: "id",
+  },
+  {
+    slug: "color-palette-generator",
+    language: "it",
+  },
+  {
+    slug: "color-palette-generator",
+    language: "ja",
+  },
+  {
+    slug: "color-palette-generator",
+    language: "ko",
+  },
+  {
+    slug: "color-palette-generator",
+    language: "ms",
+  },
+  {
+    slug: "color-palette-generator",
+    language: "nl",
+  },
+  {
+    slug: "color-palette-generator",
+    language: "no",
+  },
+  {
+    slug: "color-palette-generator",
+    language: "pl",
+  },
+  {
+    slug: "color-palette-generator",
+    language: "pt",
+  },
+  {
+    slug: "color-palette-generator",
+    language: "ru",
+  },
+  {
+    slug: "color-palette-generator",
+    language: "sv",
+  },
+  {
+    slug: "color-palette-generator",
+    language: "th",
+  },
+  {
+    slug: "color-palette-generator",
+    language: "tr",
+  },
+  {
+    slug: "color-palette-generator",
+    language: "vi",
+  },
+  {
+    slug: "color-palette-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "color-palette-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "color-picker",
     language: "ar",
   },

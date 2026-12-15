@@ -1,0 +1,19 @@
+{
+  "base": "Warna dasar",
+  "picker": "Pilih warna dasar",
+  "random": "Warna acak",
+  "scheme": "Skema warna",
+  "analogous": "Analog",
+  "complementary": "Komplementer",
+  "split": "Komplementer terpisah",
+  "triadic": "Triadik",
+  "square": "Persegi",
+  "mono": "Monokromatik",
+  "invalid": "Masukkan 3 atau 6 digit heksadesimal, misalnya #3366CC.",
+  "merged": "Beberapa warna sama pada saturasi atau kecerahan ini. Coba warna dasar lebih cerah atau palet monokromatik.",
+  "copy": "Salin warna",
+  "copyHex": "Salin daftar HEX",
+  "copyCSS": "Salin variabel CSS",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

@@ -1,0 +1,19 @@
+{
+  "base": "Cor base",
+  "picker": "Escolher cor base",
+  "random": "Cor aleatória",
+  "scheme": "Esquema de cores",
+  "analogous": "Análogas",
+  "complementary": "Complementares",
+  "split": "Complementares divididas",
+  "triadic": "Triádico",
+  "square": "Quadrado",
+  "mono": "Monocromático",
+  "invalid": "Digite 3 ou 6 dígitos hexadecimais, por exemplo #3366CC.",
+  "merged": "Algumas cores coincidem nessa saturação ou luminosidade. Experimente uma cor base mais viva ou uma paleta monocromática.",
+  "copy": "Copiar cor",
+  "copyHex": "Copiar lista HEX",
+  "copyCSS": "Copiar variáveis CSS",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

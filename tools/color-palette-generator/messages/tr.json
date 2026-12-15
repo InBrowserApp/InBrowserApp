@@ -1,0 +1,19 @@
+{
+  "base": "Temel renk",
+  "picker": "Temel renk seç",
+  "random": "Rastgele renk",
+  "scheme": "Renk şeması",
+  "analogous": "Benzer",
+  "complementary": "Tamamlayıcı",
+  "split": "Ayrık tamamlayıcı",
+  "triadic": "Üçlü",
+  "square": "Kare",
+  "mono": "Tek renkli",
+  "invalid": "3 veya 6 onaltılık basamak girin, örneğin #3366CC.",
+  "merged": "Bu doygunluk veya açıklıkta bazı renkler çakışıyor. Daha canlı bir temel renk veya tek renkli palet deneyin.",
+  "copy": "Rengi kopyala",
+  "copyHex": "HEX listesini kopyala",
+  "copyCSS": "CSS değişkenlerini kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

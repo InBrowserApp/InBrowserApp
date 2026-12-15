@@ -1,0 +1,19 @@
+{
+  "base": "Grundfärg",
+  "picker": "Välj en grundfärg",
+  "random": "Slumpmässig färg",
+  "scheme": "Färgschema",
+  "analogous": "Analogt",
+  "complementary": "Komplementärt",
+  "split": "Delat komplementärt",
+  "triadic": "Triadiskt",
+  "square": "Kvadratiskt",
+  "mono": "Monokromatiskt",
+  "invalid": "Ange 3 eller 6 hexadecimala siffror, till exempel #3366CC.",
+  "merged": "Vissa färger sammanfaller vid denna mättnad eller ljushet. Prova en starkare grundfärg eller en monokromatisk palett.",
+  "copy": "Kopiera färg",
+  "copyHex": "Kopiera HEX-lista",
+  "copyCSS": "Kopiera CSS-variabler",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

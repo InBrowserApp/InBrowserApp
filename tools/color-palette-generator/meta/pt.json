@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de paleta de cores",
+  "description": "Crie uma paleta a partir de uma cor HEX. Compare seis esquemas, incluindo cores complementares e análogas, e copie códigos HEX ou variáveis CSS."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Färgpalettgenerator",
+  "description": "Skapa en färgpalett från en HEX-färg. Jämför sex färgscheman, bland annat komplementära och analoga färger, och kopiera HEX-koder eller CSS-variabler."
+}

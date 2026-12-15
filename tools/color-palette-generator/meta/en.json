@@ -1,0 +1,4 @@
+{
+  "name": "Color Palette Generator",
+  "description": "Build a color palette from one HEX color. Compare six color schemes, including complementary and analogous colors, then copy HEX codes or CSS variables."
+}

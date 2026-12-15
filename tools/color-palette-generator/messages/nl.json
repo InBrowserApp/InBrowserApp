@@ -1,0 +1,19 @@
+{
+  "base": "Basiskleur",
+  "picker": "Kies een basiskleur",
+  "random": "Willekeurige kleur",
+  "scheme": "Kleurenschema",
+  "analogous": "Analoog",
+  "complementary": "Complementair",
+  "split": "Gesplitst-complementair",
+  "triadic": "Drietonig",
+  "square": "Vierkant",
+  "mono": "Monochroom",
+  "invalid": "Voer 3 of 6 hexadecimale cijfers in, bijvoorbeeld #3366CC.",
+  "merged": "Sommige kleuren vallen samen bij deze verzadiging of lichtheid. Probeer een levendigere basiskleur of een monochroom palet.",
+  "copy": "Kleur kopiëren",
+  "copyHex": "HEX-lijst kopiëren",
+  "copyCSS": "CSS-variabelen kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}
