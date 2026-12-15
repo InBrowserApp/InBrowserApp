@@ -1,0 +1,16 @@
+{
+  "price": "Ursprungspreis",
+  "discount": "Rabatt (%)",
+  "extra": "Zusatzrabatt (%)",
+  "optional": "Optional",
+  "hint": "Der Zusatzrabatt wird vom bereits reduzierten Preis abgezogen.",
+  "places": "Dezimalstellen",
+  "pay": "Du zahlst",
+  "save": "Du sparst",
+  "combined": "Gesamtrabatt",
+  "priceError": "Gib einen Preis von null oder mehr ein.",
+  "rateError": "Gib einen Prozentsatz von 0 bis 100 ein.",
+  "copy": "Preis kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen"
+}

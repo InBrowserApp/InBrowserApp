@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de descuentos",
+  "description": "Introduce el precio original y el porcentaje de descuento para calcular el precio rebajado y el ahorro. Añade un segundo descuento para ver la rebaja total y cuánto pagarás en caja."
+}

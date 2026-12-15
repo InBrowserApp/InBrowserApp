@@ -983,6 +983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dicom-viewer",
   },
   {
+    category: "finance",
+    name: "할인율 계산기",
+    slug: "discount-calculator",
+  },
+  {
     category: "ebook",
     name: "DjVu PDF 변환기",
     slug: "djvu-to-pdf-converter",

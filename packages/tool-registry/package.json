@@ -203,6 +203,7 @@
     "@tool/depth-of-field-simulator": "workspace:*",
     "@tool/device-information": "workspace:*",
     "@tool/dicom-viewer": "workspace:*",
+    "@tool/discount-calculator": "workspace:*",
     "@tool/djvu-to-pdf-converter": "workspace:*",
     "@tool/djvu-viewer": "workspace:*",
     "@tool/dmarc-record-generator": "workspace:*",

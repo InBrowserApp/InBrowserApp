@@ -21,6 +21,7 @@ export {
   ArrowRight,
   AudioLines,
   BadgeCheck,
+  BadgePercent,
   Barcode,
   Binary,
   Bluetooth,

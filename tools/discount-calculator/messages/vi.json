@@ -1,0 +1,16 @@
+{
+  "price": "Giá gốc",
+  "discount": "Mức giảm (%)",
+  "extra": "Giảm thêm (%)",
+  "optional": "Tùy chọn",
+  "hint": "Mức giảm thêm được tính trên giá sau lần giảm đầu tiên.",
+  "places": "Số chữ số thập phân",
+  "pay": "Bạn phải trả",
+  "save": "Bạn tiết kiệm",
+  "combined": "Tổng mức giảm",
+  "priceError": "Nhập giá từ 0 trở lên.",
+  "rateError": "Nhập tỷ lệ từ 0% đến 100%.",
+  "copy": "Sao chép giá",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không sao chép được"
+}

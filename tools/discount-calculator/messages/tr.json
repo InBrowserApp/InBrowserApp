@@ -1,0 +1,16 @@
+{
+  "price": "Normal fiyat",
+  "discount": "İndirim (%)",
+  "extra": "Ek indirim (%)",
+  "optional": "İsteğe bağlı",
+  "hint": "Ek indirim, ilk indirimden sonraki fiyata uygulanır.",
+  "places": "Ondalık basamak",
+  "pay": "Ödeyeceğiniz tutar",
+  "save": "Tasarrufunuz",
+  "combined": "Toplam indirim oranı",
+  "priceError": "Sıfır veya daha yüksek bir fiyat girin.",
+  "rateError": "0 ile 100 arasında bir yüzde girin.",
+  "copy": "Fiyatı kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı"
+}

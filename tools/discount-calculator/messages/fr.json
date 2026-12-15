@@ -1,0 +1,16 @@
+{
+  "price": "Prix initial",
+  "discount": "Remise (%)",
+  "extra": "Seconde remise (%)",
+  "optional": "Facultatif",
+  "hint": "La seconde remise s’applique au prix déjà réduit.",
+  "places": "Décimales",
+  "pay": "Vous payez",
+  "save": "Vous économisez",
+  "combined": "Remise totale",
+  "priceError": "Saisissez un prix supérieur ou égal à zéro.",
+  "rateError": "Saisissez un pourcentage entre 0 et 100.",
+  "copy": "Copier le prix",
+  "copied": "Prix copié",
+  "copyFailed": "Copie impossible"
+}

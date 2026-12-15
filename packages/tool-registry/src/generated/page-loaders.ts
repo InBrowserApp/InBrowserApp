@@ -256,6 +256,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/depth-of-field-simulator/page"),
   "device-information": () => import("@tool/device-information/page"),
   "dicom-viewer": () => import("@tool/dicom-viewer/page"),
+  "discount-calculator": () => import("@tool/discount-calculator/page"),
   "djvu-to-pdf-converter": () => import("@tool/djvu-to-pdf-converter/page"),
   "djvu-viewer": () => import("@tool/djvu-viewer/page"),
   "dmarc-record-generator": () => import("@tool/dmarc-record-generator/page"),

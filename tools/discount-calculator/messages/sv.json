@@ -1,0 +1,16 @@
+{
+  "price": "Ursprungspris",
+  "discount": "Rabatt (%)",
+  "extra": "Extra rabatt (%)",
+  "optional": "Valfritt",
+  "hint": "Den extra rabatten beräknas på det nedsatta priset.",
+  "places": "Decimaler",
+  "pay": "Du betalar",
+  "save": "Du sparar",
+  "combined": "Total rabatt",
+  "priceError": "Ange ett pris på noll eller mer.",
+  "rateError": "Ange en procentsats från 0 till 100.",
+  "copy": "Kopiera pris",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera"
+}

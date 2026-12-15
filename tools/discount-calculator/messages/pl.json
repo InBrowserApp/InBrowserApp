@@ -1,0 +1,16 @@
+{
+  "price": "Cena początkowa",
+  "discount": "Rabat (%)",
+  "extra": "Dodatkowy rabat (%)",
+  "optional": "Opcjonalnie",
+  "hint": "Dodatkowy rabat jest naliczany od obniżonej ceny.",
+  "places": "Miejsca po przecinku",
+  "pay": "Zapłacisz",
+  "save": "Zaoszczędzisz",
+  "combined": "Łączny rabat",
+  "priceError": "Wpisz cenę równą 0 lub wyższą.",
+  "rateError": "Wpisz wartość procentową od 0 do 100.",
+  "copy": "Kopiuj cenę",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować"
+}

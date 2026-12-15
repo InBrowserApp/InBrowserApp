@@ -1,0 +1,16 @@
+{
+  "price": "Oorspronkelijke prijs",
+  "discount": "Korting (%)",
+  "extra": "Extra korting (%)",
+  "optional": "Optioneel",
+  "hint": "De extra korting wordt berekend over de verlaagde prijs.",
+  "places": "Decimalen",
+  "pay": "Je betaalt",
+  "save": "Je bespaart",
+  "combined": "Totale korting",
+  "priceError": "Vul een prijs van nul of hoger in.",
+  "rateError": "Vul een percentage van 0 tot en met 100 in.",
+  "copy": "Prijs kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt"
+}
