@@ -1,0 +1,15 @@
+{
+  "current": "Purata semasa sebelum peperiksaan akhir",
+  "target": "Sasaran gred kursus",
+  "weight": "Wajaran peperiksaan akhir",
+  "required": "Markah peperiksaan minimum",
+  "zero": "Gred kursus dengan 0% dalam peperiksaan",
+  "full": "Gred kursus dengan 100% dalam peperiksaan",
+  "met": "Markah sifar pun mencapai sasaran. Semak sama ada peperiksaan wajib.",
+  "unreachable": "Sasaran tidak dapat dicapai",
+  "shortfall": "Markah penuh peperiksaan pun tidak mencapai sasaran.",
+  "invalid": "Masukkan 0 hingga 100 dengan sehingga dua tempat perpuluhan.",
+  "weightError": "Masukkan wajaran lebih daripada 0 hingga 100 dengan sehingga dua tempat perpuluhan.",
+  "clear": "Kosongkan semua",
+  "example": "Cuba contoh"
+}

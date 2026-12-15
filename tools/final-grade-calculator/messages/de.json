@@ -1,0 +1,15 @@
+{
+  "current": "Bisheriger Durchschnitt vor der Abschlussprüfung",
+  "target": "Angestrebte Kursnote",
+  "weight": "Gewichtung der Abschlussprüfung",
+  "required": "Erforderliches Mindestergebnis",
+  "zero": "Kursnote bei 0 % in der Prüfung",
+  "full": "Kursnote bei 100 % in der Prüfung",
+  "met": "Selbst null Punkte reichen für dein Ziel. Prüfe, ob die Prüfung verpflichtend ist.",
+  "unreachable": "Nicht erreichbar",
+  "shortfall": "Selbst ein perfektes Prüfungsergebnis reicht für dein Ziel nicht aus.",
+  "invalid": "Gib einen Wert von 0 bis 100 mit höchstens zwei Nachkommastellen ein.",
+  "weightError": "Gib eine Gewichtung über 0 bis 100 mit höchstens zwei Nachkommastellen ein.",
+  "clear": "Alles löschen",
+  "example": "Beispiel ausprobieren"
+}

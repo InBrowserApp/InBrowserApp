@@ -1,0 +1,15 @@
+{
+  "current": "Média atual antes do exame final",
+  "target": "Nota desejada no curso",
+  "weight": "Peso do exame final",
+  "required": "Nota mínima no exame",
+  "zero": "Nota do curso com 0% no exame",
+  "full": "Nota do curso com 100% no exame",
+  "met": "Mesmo um zero atinge sua meta. Verifique se o exame é obrigatório.",
+  "unreachable": "Meta fora de alcance",
+  "shortfall": "Mesmo a nota máxima no exame não atinge sua meta.",
+  "invalid": "Digite um valor de 0 a 100 com até duas casas decimais.",
+  "weightError": "Digite um peso maior que 0 e até 100, com no máximo duas casas decimais.",
+  "clear": "Limpar tudo",
+  "example": "Testar exemplo"
+}

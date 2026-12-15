@@ -1,0 +1,15 @@
+{
+  "current": "Media attuale prima dell’esame finale",
+  "target": "Voto obiettivo del corso",
+  "weight": "Peso dell’esame finale",
+  "required": "Punteggio minimo all’esame",
+  "zero": "Voto del corso con 0% all’esame",
+  "full": "Voto del corso con 100% all’esame",
+  "met": "Anche uno zero raggiunge l’obiettivo. Verifica se l’esame è obbligatorio.",
+  "unreachable": "Obiettivo non raggiungibile",
+  "shortfall": "Anche il punteggio massimo all’esame non basta per raggiungere l’obiettivo.",
+  "invalid": "Inserisci un valore da 0 a 100 con al massimo due decimali.",
+  "weightError": "Inserisci un peso maggiore di 0 e fino a 100, con al massimo due decimali.",
+  "clear": "Cancella tutto",
+  "example": "Prova un esempio"
+}

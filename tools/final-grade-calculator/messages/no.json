@@ -1,0 +1,15 @@
+{
+  "current": "Nåværende snitt før eksamen",
+  "target": "Ønsket sluttresultat",
+  "weight": "Eksamensvekt",
+  "required": "Minste eksamensresultat",
+  "zero": "Sluttresultat med 0 % på eksamen",
+  "full": "Sluttresultat med 100 % på eksamen",
+  "met": "Selv null når målet. Sjekk om eksamen er obligatorisk.",
+  "unreachable": "Kan ikke nås",
+  "shortfall": "Selv full skår på eksamen er ikke nok til å nå målet.",
+  "invalid": "Skriv inn 0 til 100 med opptil to desimaler.",
+  "weightError": "Skriv inn en vekt over 0 og opptil 100 med høyst to desimaler.",
+  "clear": "Tøm alt",
+  "example": "Prøv eksempel"
+}

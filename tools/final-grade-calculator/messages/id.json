@@ -1,0 +1,15 @@
+{
+  "current": "Rata-rata saat ini sebelum ujian akhir",
+  "target": "Target nilai mata kuliah",
+  "weight": "Bobot ujian akhir",
+  "required": "Nilai ujian minimum",
+  "zero": "Nilai mata kuliah jika ujian 0%",
+  "full": "Nilai mata kuliah jika ujian 100%",
+  "met": "Nilai nol pun memenuhi target. Periksa apakah ujian wajib diikuti.",
+  "unreachable": "Target tidak tercapai",
+  "shortfall": "Nilai ujian sempurna pun belum mencapai target.",
+  "invalid": "Masukkan nilai 0 hingga 100 dengan maksimal dua angka desimal.",
+  "weightError": "Masukkan bobot lebih dari 0 hingga 100 dengan maksimal dua angka desimal.",
+  "clear": "Hapus semua",
+  "example": "Coba contoh"
+}

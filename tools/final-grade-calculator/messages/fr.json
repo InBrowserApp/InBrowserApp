@@ -1,0 +1,15 @@
+{
+  "current": "Moyenne actuelle avant l’examen final",
+  "target": "Note finale visée",
+  "weight": "Pondération de l’examen final",
+  "required": "Note minimale à l’examen",
+  "zero": "Note du cours avec 0 % à l’examen",
+  "full": "Note du cours avec 100 % à l’examen",
+  "met": "Même un zéro suffit pour atteindre votre objectif. Vérifiez si l’examen est obligatoire.",
+  "unreachable": "Objectif hors de portée",
+  "shortfall": "Même une note parfaite à l’examen ne suffit pas à atteindre votre objectif.",
+  "invalid": "Saisissez une valeur de 0 à 100 avec deux décimales au maximum.",
+  "weightError": "Saisissez une pondération supérieure à 0 et au plus égale à 100, avec deux décimales au maximum.",
+  "clear": "Tout effacer",
+  "example": "Essayer un exemple"
+}

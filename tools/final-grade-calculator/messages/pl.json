@@ -1,0 +1,15 @@
+{
+  "current": "Obecna średnia przed egzaminem",
+  "target": "Docelowy wynik kursu",
+  "weight": "Waga egzaminu końcowego",
+  "required": "Minimalny wynik egzaminu",
+  "zero": "Wynik kursu przy 0% z egzaminu",
+  "full": "Wynik kursu przy 100% z egzaminu",
+  "met": "Nawet zero wystarczy do osiągnięcia celu. Sprawdź, czy egzamin jest obowiązkowy.",
+  "unreachable": "Cel nieosiągalny",
+  "shortfall": "Nawet maksymalny wynik egzaminu nie wystarczy do osiągnięcia celu.",
+  "invalid": "Wpisz liczbę od 0 do 100 z maksymalnie dwoma miejscami po przecinku.",
+  "weightError": "Wpisz wagę większą od 0 i nie większą niż 100, z maksymalnie dwoma miejscami po przecinku.",
+  "clear": "Wyczyść wszystko",
+  "example": "Wypróbuj przykład"
+}

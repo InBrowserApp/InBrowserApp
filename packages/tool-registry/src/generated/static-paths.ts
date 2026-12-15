@@ -25210,6 +25210,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "final-grade-calculator",
+    language: "ar",
+  },
+  {
+    slug: "final-grade-calculator",
+    language: "de",
+  },
+  {
+    slug: "final-grade-calculator",
+    language: "en",
+  },
+  {
+    slug: "final-grade-calculator",
+    language: "es",
+  },
+  {
+    slug: "final-grade-calculator",
+    language: "fr",
+  },
+  {
+    slug: "final-grade-calculator",
+    language: "he",
+  },
+  {
+    slug: "final-grade-calculator",
+    language: "hi",
+  },
+  {
+    slug: "final-grade-calculator",
+    language: "id",
+  },
+  {
+    slug: "final-grade-calculator",
+    language: "it",
+  },
+  {
+    slug: "final-grade-calculator",
+    language: "ja",
+  },
+  {
+    slug: "final-grade-calculator",
+    language: "ko",
+  },
+  {
+    slug: "final-grade-calculator",
+    language: "ms",
+  },
+  {
+    slug: "final-grade-calculator",
+    language: "nl",
+  },
+  {
+    slug: "final-grade-calculator",
+    language: "no",
+  },
+  {
+    slug: "final-grade-calculator",
+    language: "pl",
+  },
+  {
+    slug: "final-grade-calculator",
+    language: "pt",
+  },
+  {
+    slug: "final-grade-calculator",
+    language: "ru",
+  },
+  {
+    slug: "final-grade-calculator",
+    language: "sv",
+  },
+  {
+    slug: "final-grade-calculator",
+    language: "th",
+  },
+  {
+    slug: "final-grade-calculator",
+    language: "tr",
+  },
+  {
+    slug: "final-grade-calculator",
+    language: "vi",
+  },
+  {
+    slug: "final-grade-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "final-grade-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "finger-joint-box-generator",
     language: "ar",
   },

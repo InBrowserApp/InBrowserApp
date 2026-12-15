@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del voto dell’esame finale",
+  "description": "Trova il punteggio minimo da ottenere all’esame finale per raggiungere il voto desiderato nel corso. Inserisci la media attuale, l’obiettivo e il peso dell’esame."
+}

@@ -35447,6 +35447,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "final-grade-calculator",
+    category: "math",
+    icon: "book-open",
+    tags: [
+      "final grade calculator",
+      "final exam",
+      "required score",
+      "course grade",
+      "exam weight",
+      "target grade",
+      "what do I need on my final",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة درجة الاختبار النهائي",
+        description:
+          "احسب أدنى درجة تحتاجها في الاختبار النهائي للوصول إلى الدرجة المستهدفة في المقرر. أدخل معدلك الحالي والهدف ووزن الاختبار.",
+      },
+      de: {
+        name: "Endnoten-Rechner",
+        description:
+          "Berechne, welche Mindestpunktzahl du in der Abschlussprüfung für deine angestrebte Kursnote brauchst. Gib deinen bisherigen Durchschnitt, dein Ziel und die Prüfungsgewichtung ein.",
+      },
+      en: {
+        name: "Final Grade Calculator",
+        description:
+          "Find the minimum score you need on your final exam to reach your target course grade. Enter your current average, target and exam weight to see what's possible.",
+      },
+      es: {
+        name: "Calculadora de nota del examen final",
+        description:
+          "Calcula la nota mínima que necesitas en el examen final para alcanzar tu objetivo en el curso. Introduce tu promedio actual, la nota deseada y el peso del examen para ver qué es posible.",
+      },
+      fr: {
+        name: "Calculateur de note à l’examen final",
+        description:
+          "Trouvez la note minimale à obtenir à l’examen final pour atteindre votre objectif dans le cours. Saisissez votre moyenne actuelle, votre objectif et le coefficient de l’examen.",
+      },
+      he: {
+        name: "מחשבון ציון מבחן סופי",
+        description:
+          "חשבו את הציון המזערי במבחן הסופי הדרוש להשגת ציון היעד בקורס. הזינו ממוצע נוכחי, יעד ומשקל מבחן.",
+      },
+      hi: {
+        name: "अंतिम परीक्षा अंक कैलकुलेटर",
+        description:
+          "लक्षित पाठ्यक्रम अंक पाने के लिए अंतिम परीक्षा में आवश्यक न्यूनतम अंक जानें। वर्तमान औसत, लक्ष्य और परीक्षा का भार दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Nilai Ujian Akhir",
+        description:
+          "Cari nilai minimum ujian akhir untuk mencapai target nilai mata kuliah. Masukkan rata-rata saat ini, target, dan bobot ujian.",
+      },
+      it: {
+        name: "Calcolatore del voto dell’esame finale",
+        description:
+          "Trova il punteggio minimo da ottenere all’esame finale per raggiungere il voto desiderato nel corso. Inserisci la media attuale, l’obiettivo e il peso dell’esame.",
+      },
+      ja: {
+        name: "期末試験の必要点数計算機",
+        description:
+          "現在の平均点、目標成績、期末試験の配点割合から、目標達成に必要な最低点を計算します。",
+      },
+      ko: {
+        name: "기말고사 필요 점수 계산기",
+        description:
+          "현재 평균, 목표 성적, 기말고사 반영 비율을 입력해 목표 달성에 필요한 최소 시험 점수를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Markah Peperiksaan Akhir",
+        description:
+          "Cari markah minimum peperiksaan akhir untuk mencapai sasaran gred kursus. Masukkan purata semasa, sasaran dan wajaran peperiksaan.",
+      },
+      nl: {
+        name: "Eindcijfercalculator",
+        description:
+          "Bereken de minimale score die je op je afsluitende examen nodig hebt voor je gewenste eindcijfer. Voer je huidige gemiddelde, doel en examengewicht in.",
+      },
+      no: {
+        name: "Kalkulator for sluttkarakter",
+        description:
+          "Finn minste poengsum du trenger på avsluttende eksamen for å nå ønsket sluttresultat. Oppgi nåværende snitt, mål og eksamensvekt.",
+      },
+      pl: {
+        name: "Kalkulator oceny końcowej",
+        description:
+          "Oblicz minimalny wynik egzaminu końcowego potrzebny do osiągnięcia celu. Wpisz obecną średnią, docelowy wynik i wagę egzaminu.",
+      },
+      pt: {
+        name: "Calculadora de nota do exame final",
+        description:
+          "Descubra a nota mínima necessária no exame final para atingir sua meta no curso. Digite sua média atual, a meta e o peso do exame para ver o que é possível.",
+      },
+      ru: {
+        name: "Калькулятор итоговой оценки",
+        description:
+          "Рассчитайте минимальный результат итогового экзамена для достижения цели. Введите текущий средний балл, желаемый результат и вес экзамена.",
+      },
+      sv: {
+        name: "Kalkylator för slutbetyg",
+        description:
+          "Beräkna minsta resultat på slutprovet som krävs för ditt mål. Ange ditt nuvarande snitt, mål och provets vikt.",
+      },
+      th: {
+        name: "เครื่องคำนวณคะแนนสอบปลายภาค",
+        description:
+          "ป้อนคะแนนเฉลี่ยปัจจุบัน คะแนนเป้าหมาย และน้ำหนักสอบปลายภาค เพื่อหาคะแนนสอบขั้นต่ำที่ต้องได้",
+      },
+      tr: {
+        name: "Final Notu Hesaplayıcı",
+        description:
+          "Ders için hedeflediğiniz nota ulaşmak üzere final sınavından almanız gereken en düşük notu bulun. Mevcut ortalamanızı, hedefinizi ve sınav ağırlığını girin.",
+      },
+      vi: {
+        name: "Máy tính điểm thi cuối kỳ",
+        description:
+          "Nhập điểm trung bình hiện tại, điểm mục tiêu và trọng số thi cuối kỳ để tìm điểm thi tối thiểu cần đạt.",
+      },
+      "zh-CN": {
+        name: "期末成绩计算器",
+        description:
+          "输入当前平均分、目标成绩和期末考试权重，计算达到课程目标所需的最低考试成绩。",
+      },
+      "zh-TW": {
+        name: "期末成績計算機",
+        description:
+          "輸入目前平均分數、目標成績與期末考權重，計算達成課程目標所需的最低考試成績。",
+      },
+    },
+  },
+  {
     slug: "finger-joint-box-generator",
     category: "3d-cad",
     icon: "box",

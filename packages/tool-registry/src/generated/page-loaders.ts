@@ -350,6 +350,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/filecoin-piece-cid-calculator/page"),
   "filecoin-storage-cost-calculator": () =>
     import("@tool/filecoin-storage-cost-calculator/page"),
+  "final-grade-calculator": () => import("@tool/final-grade-calculator/page"),
   "finger-joint-box-generator": () =>
     import("@tool/finger-joint-box-generator/page"),
   "fit-viewer": () => import("@tool/fit-viewer/page"),

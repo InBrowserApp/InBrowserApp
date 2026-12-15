@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Nilai Ujian Akhir",
+  "description": "Cari nilai minimum ujian akhir untuk mencapai target nilai mata kuliah. Masukkan rata-rata saat ini, target, dan bobot ujian."
+}

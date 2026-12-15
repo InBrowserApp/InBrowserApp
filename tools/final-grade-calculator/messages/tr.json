@@ -1,0 +1,15 @@
+{
+  "current": "Final öncesi mevcut ortalama",
+  "target": "Hedef ders notu",
+  "weight": "Final sınavı ağırlığı",
+  "required": "Gerekli en düşük sınav notu",
+  "zero": "Sınavdan %0 ile ders notu",
+  "full": "Sınavdan %100 ile ders notu",
+  "met": "Sıfır alsanız bile hedefe ulaşırsınız. Sınavın zorunlu olup olmadığını kontrol edin.",
+  "unreachable": "Hedefe ulaşılamıyor",
+  "shortfall": "Sınavdan tam not alsanız bile hedefin altında kalırsınız.",
+  "invalid": "İki ondalık basamağa kadar 0 ile 100 arasında bir değer girin.",
+  "weightError": "En fazla iki ondalık basamakla 0’dan büyük ve en fazla 100 olan bir ağırlık girin.",
+  "clear": "Tümünü temizle",
+  "example": "Örneği dene"
+}
