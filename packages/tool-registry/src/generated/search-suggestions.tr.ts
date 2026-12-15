@@ -3243,6 +3243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "qr-code-reader",
   },
   {
+    category: "math",
+    name: "İkinci Dereceden Denklem Çözücü",
+    slug: "quadratic-equation-solver",
+  },
+  {
     category: "image",
     name: "Kırkyama yorgan düzeni tasarım aracı",
     slug: "quilt-layout-designer",

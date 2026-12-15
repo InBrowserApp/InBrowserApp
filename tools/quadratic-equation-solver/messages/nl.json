@@ -1,0 +1,18 @@
+{
+  "coefficients": "Coëfficiënten",
+  "hint": "Gebruik 0 voor een ontbrekende term. Voer gehele getallen of decimale getallen in.",
+  "invalid": "Voer een getal van maximaal 16 tekens zonder exponenten in.",
+  "zero": "Voer een waarde anders dan nul in voor a. Anders is de vergelijking niet kwadratisch.",
+  "sign": "Teken van {term} wijzigen",
+  "roots": "Oplossingen",
+  "real": "Twee reële oplossingen",
+  "double": "Eén dubbele reële oplossing",
+  "complex": "Twee complex geconjugeerde oplossingen",
+  "discriminant": "Discriminant",
+  "formula": "abc-formule",
+  "copy": "Oplossingen kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "clear": "Wissen",
+  "example": "Voorbeeld proberen"
+}

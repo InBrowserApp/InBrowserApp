@@ -1,0 +1,4 @@
+{
+  "name": "Resolutor de ecuaciones cuadráticas",
+  "description": "Introduce a, b y c para resolver ax² + bx + c = 0. Consulta el discriminante, sigue la fórmula y copia las raíces reales o complejas."
+}

@@ -3243,6 +3243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "qr-code-reader",
   },
   {
+    category: "math",
+    name: "เครื่องแก้สมการกำลังสอง",
+    slug: "quadratic-equation-solver",
+  },
+  {
     category: "image",
     name: "ออกแบบลายผ้าควิลต์แบบผ้าต่อ",
     slug: "quilt-layout-designer",

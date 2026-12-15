@@ -1,0 +1,18 @@
+{
+  "coefficients": "Koeffisienter",
+  "hint": "Bruk 0 for et manglende ledd. Skriv inn heltall eller desimaltall.",
+  "invalid": "Skriv inn et tall med opptil 16 tegn uten eksponenter.",
+  "zero": "Skriv inn en verdi ulik null for a. Ellers er ikke ligningen av andre grad.",
+  "sign": "Endre fortegnet til {term}",
+  "roots": "Løsninger",
+  "real": "To reelle løsninger",
+  "double": "Én dobbeltrot",
+  "complex": "To komplekskonjugerte løsninger",
+  "discriminant": "Diskriminant",
+  "formula": "abc-formelen",
+  "copy": "Kopier løsninger",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere",
+  "clear": "Tøm",
+  "example": "Prøv eksempel"
+}

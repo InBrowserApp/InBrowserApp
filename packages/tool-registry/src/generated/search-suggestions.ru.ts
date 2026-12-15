@@ -3243,6 +3243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "qr-code-reader",
   },
   {
+    category: "math",
+    name: "Решение квадратных уравнений",
+    slug: "quadratic-equation-solver",
+  },
+  {
     category: "image",
     name: "Конструктор раскладки лоскутного одеяла",
     slug: "quilt-layout-designer",

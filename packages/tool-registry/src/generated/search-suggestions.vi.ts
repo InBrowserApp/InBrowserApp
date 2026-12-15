@@ -3243,6 +3243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "qr-code-reader",
   },
   {
+    category: "math",
+    name: "Giải phương trình bậc hai",
+    slug: "quadratic-equation-solver",
+  },
+  {
     category: "image",
     name: "Thiết kế bố cục chăn ghép vải",
     slug: "quilt-layout-designer",

@@ -1,0 +1,18 @@
+{
+  "coefficients": "Koefisien",
+  "hint": "Gunakan 0 untuk suku yang tidak ada. Masukkan bilangan bulat atau desimal.",
+  "invalid": "Masukkan angka hingga 16 karakter tanpa notasi eksponen.",
+  "zero": "Masukkan nilai a yang bukan nol. Jika tidak, persamaan bukan persamaan kuadrat.",
+  "sign": "Ubah tanda {term}",
+  "roots": "Akar",
+  "real": "Dua akar real",
+  "double": "Satu akar real kembar",
+  "complex": "Dua akar kompleks konjugat",
+  "discriminant": "Diskriminan",
+  "formula": "Rumus kuadrat",
+  "copy": "Salin akar",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "clear": "Hapus",
+  "example": "Coba contoh"
+}

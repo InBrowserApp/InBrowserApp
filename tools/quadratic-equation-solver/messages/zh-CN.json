@@ -1,0 +1,18 @@
+{
+  "coefficients": "系数",
+  "hint": "缺少的项填 0。请输入整数或小数。",
+  "invalid": "请输入不超过 16 个字符的数字，不使用指数形式。",
+  "zero": "请输入非零的 a，否则方程不是二次方程。",
+  "sign": "改变 {term} 的符号",
+  "roots": "根",
+  "real": "两个不相等的实数根",
+  "double": "两个相等的实数根",
+  "complex": "两个共轭复数根",
+  "discriminant": "判别式",
+  "formula": "求根公式",
+  "copy": "复制根",
+  "copied": "已复制",
+  "failed": "复制失败",
+  "clear": "清除",
+  "example": "填入示例"
+}

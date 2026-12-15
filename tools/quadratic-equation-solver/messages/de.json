@@ -1,0 +1,18 @@
+{
+  "coefficients": "Koeffizienten",
+  "hint": "Verwende 0 für einen fehlenden Term. Gib ganze Zahlen oder Dezimalzahlen ein.",
+  "invalid": "Gib eine Zahl mit höchstens 16 Zeichen ohne Exponenten ein.",
+  "zero": "Gib für a einen Wert ungleich null ein. Sonst ist die Gleichung nicht quadratisch.",
+  "sign": "Vorzeichen von {term} ändern",
+  "roots": "Lösungen",
+  "real": "Zwei reelle Lösungen",
+  "double": "Eine doppelte reelle Lösung",
+  "complex": "Zwei konjugiert komplexe Lösungen",
+  "discriminant": "Diskriminante",
+  "formula": "Lösungsformel",
+  "copy": "Lösungen kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "clear": "Löschen",
+  "example": "Beispiel ausprobieren"
+}

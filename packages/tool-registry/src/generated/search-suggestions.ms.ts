@@ -3243,6 +3243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "qr-code-reader",
   },
   {
+    category: "math",
+    name: "Kalkulator Persamaan Kuadratik",
+    slug: "quadratic-equation-solver",
+  },
+  {
     category: "image",
     name: "Pereka Susun Atur Kuilt Tampal Cantum",
     slug: "quilt-layout-designer",

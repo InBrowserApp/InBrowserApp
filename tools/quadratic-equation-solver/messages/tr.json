@@ -1,0 +1,18 @@
+{
+  "coefficients": "Katsayılar",
+  "hint": "Eksik terim için 0 kullanın. Tam sayı veya ondalık sayı girin.",
+  "invalid": "Üs kullanmadan en fazla 16 karakterli bir sayı girin.",
+  "zero": "a için sıfırdan farklı bir değer girin. Aksi hâlde denklem ikinci dereceden olmaz.",
+  "sign": "{term} teriminin işaretini değiştir",
+  "roots": "Kökler",
+  "real": "İki gerçek kök",
+  "double": "Bir çift katlı gerçek kök",
+  "complex": "İki eşlenik karmaşık kök",
+  "discriminant": "Diskriminant",
+  "formula": "İkinci dereceden denklem formülü",
+  "copy": "Kökleri kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "clear": "Temizle",
+  "example": "Örneği dene"
+}

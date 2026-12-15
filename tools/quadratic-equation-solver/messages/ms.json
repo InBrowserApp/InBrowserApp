@@ -1,0 +1,18 @@
+{
+  "coefficients": "Pekali",
+  "hint": "Gunakan 0 untuk sebutan yang tiada. Masukkan integer atau perpuluhan.",
+  "invalid": "Masukkan nombor sehingga 16 aksara tanpa tatatanda eksponen.",
+  "zero": "Masukkan nilai bukan sifar untuk a. Jika tidak, persamaan itu bukan kuadratik.",
+  "sign": "Tukar tanda {term}",
+  "roots": "Punca",
+  "real": "Dua punca nyata",
+  "double": "Satu punca nyata berulang",
+  "complex": "Dua punca kompleks konjugat",
+  "discriminant": "Diskriminan",
+  "formula": "Rumus kuadratik",
+  "copy": "Salin punca",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin",
+  "clear": "Kosongkan",
+  "example": "Cuba contoh"
+}

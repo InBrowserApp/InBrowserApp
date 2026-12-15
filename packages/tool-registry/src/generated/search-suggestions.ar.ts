@@ -3243,6 +3243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "qr-code-reader",
   },
   {
+    category: "math",
+    name: "حاسبة المعادلة التربيعية",
+    slug: "quadratic-equation-solver",
+  },
+  {
     category: "image",
     name: "أداة تصميم مخطط لحاف الباتشورك",
     slug: "quilt-layout-designer",

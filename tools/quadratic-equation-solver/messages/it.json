@@ -1,0 +1,18 @@
+{
+  "coefficients": "Coefficienti",
+  "hint": "Usa 0 per un termine mancante. Inserisci numeri interi o decimali.",
+  "invalid": "Inserisci un numero di massimo 16 caratteri senza esponenti.",
+  "zero": "Inserisci un valore diverso da zero per a. Altrimenti l’equazione non è di secondo grado.",
+  "sign": "Cambia il segno di {term}",
+  "roots": "Radici",
+  "real": "Due radici reali",
+  "double": "Una radice reale doppia",
+  "complex": "Due radici complesse coniugate",
+  "discriminant": "Discriminante",
+  "formula": "Formula risolutiva",
+  "copy": "Copia radici",
+  "copied": "Copiato",
+  "failed": "Impossibile copiare",
+  "clear": "Cancella",
+  "example": "Prova un esempio"
+}
