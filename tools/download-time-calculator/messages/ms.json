@@ -1,0 +1,15 @@
+{
+  "size": "Saiz fail",
+  "sizeUnit": "Unit saiz fail",
+  "speed": "Kelajuan pemindahan",
+  "speedUnit": "Unit kelajuan",
+  "hint": "Untuk memuat naik fail, masukkan kelajuan muat naik. Gunakan kelajuan purata jika diketahui.",
+  "error": "Masukkan nombor yang lebih besar daripada 0.",
+  "estimate": "Anggaran masa",
+  "underSecond": "Kurang daripada 1 saat",
+  "tooLong": "Tempoh terlalu panjang untuk dipaparkan. Semak unit saiz fail dan unit kelajuan.",
+  "equivalent": "Kelajuan dalam dua unit",
+  "copy": "Salin masa",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin"
+}

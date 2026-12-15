@@ -1,0 +1,4 @@
+{
+  "name": "Downloadzeit berechnen",
+  "description": "Schätze die Download- oder Uploadzeit anhand von Dateigröße und Übertragungsrate. Vergleiche Mbps und MB/s und wähle dezimale oder binäre Einheiten."
+}

@@ -1,0 +1,15 @@
+{
+  "size": "Dimensioni del file",
+  "sizeUnit": "Unità di misura del file",
+  "speed": "Velocità di trasferimento",
+  "speedUnit": "Unità di misura della velocità",
+  "hint": "Per caricare un file, inserisci la velocità di upload. Se conosci la velocità media, usa quella.",
+  "error": "Inserisci un numero maggiore di zero.",
+  "estimate": "Tempo stimato",
+  "underSecond": "Meno di un secondo",
+  "tooLong": "La durata è troppo lunga per essere visualizzata. Verifica le unità di misura del file e della velocità.",
+  "equivalent": "Velocità equivalenti",
+  "copy": "Copia durata",
+  "copied": "Copiato",
+  "copyFailed": "Impossibile copiare"
+}

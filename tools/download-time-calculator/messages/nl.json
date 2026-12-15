@@ -1,0 +1,15 @@
+{
+  "size": "Bestandsgrootte",
+  "sizeUnit": "Eenheid voor de bestandsgrootte",
+  "speed": "Overdrachtssnelheid",
+  "speedUnit": "Eenheid voor de snelheid",
+  "hint": "Vul voor uploads je uploadsnelheid in. Gebruik de gemiddelde snelheid als je die kent.",
+  "error": "Vul een getal groter dan nul in.",
+  "estimate": "Geschatte duur",
+  "underSecond": "Minder dan een seconde",
+  "tooLong": "Deze tijdsduur is te lang om weer te geven. Controleer de eenheden voor bestandsgrootte en snelheid.",
+  "equivalent": "Snelheid in twee eenheden",
+  "copy": "Tijd kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt"
+}

@@ -1,0 +1,15 @@
+{
+  "size": "Ukuran file",
+  "sizeUnit": "Satuan ukuran file",
+  "speed": "Kecepatan transfer",
+  "speedUnit": "Satuan kecepatan",
+  "hint": "Untuk mengunggah file, masukkan kecepatan unggah. Gunakan kecepatan rata-rata jika diketahui.",
+  "error": "Masukkan angka yang lebih besar dari 0.",
+  "estimate": "Perkiraan waktu",
+  "underSecond": "Kurang dari 1 detik",
+  "tooLong": "Durasi terlalu panjang untuk ditampilkan. Periksa satuan ukuran file dan satuan kecepatan.",
+  "equivalent": "Kecepatan dalam dua satuan",
+  "copy": "Salin waktu",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin"
+}

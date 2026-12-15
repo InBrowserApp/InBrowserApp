@@ -1,0 +1,4 @@
+{
+  "name": "Dosya İndirme Süresi Hesaplayıcı",
+  "description": "Dosya boyutuna ve aktarım hızına göre indirme veya yükleme süresini hesaplayın. Mbps ile MB/s değerlerini karşılaştırın ve ondalık veya ikili dosya boyutu birimlerini seçin."
+}

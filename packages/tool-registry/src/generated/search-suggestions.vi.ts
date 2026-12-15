@@ -1058,6 +1058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "docx-to-markdown-converter",
   },
   {
+    category: "network",
+    name: "Tính thời gian tải xuống",
+    slug: "download-time-calculator",
+  },
+  {
     category: "music",
     name: "Máy tạo nhịp trống trực tuyến",
     slug: "drum-machine",

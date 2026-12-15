@@ -1,0 +1,15 @@
+{
+  "size": "Dateigröße",
+  "sizeUnit": "Einheit der Dateigröße",
+  "speed": "Übertragungsrate",
+  "speedUnit": "Einheit der Übertragungsrate",
+  "hint": "Gib für Uploads die Uploadgeschwindigkeit ein. Nutze den Durchschnittswert, falls du ihn kennst.",
+  "error": "Gib eine Zahl größer als null ein.",
+  "estimate": "Geschätzte Dauer",
+  "underSecond": "Weniger als eine Sekunde",
+  "tooLong": "Die Dauer ist zu lang für die Anzeige. Prüfe die Einheiten für Dateigröße und Übertragungsrate.",
+  "equivalent": "Geschwindigkeit in zwei Einheiten",
+  "copy": "Zeit kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen"
+}

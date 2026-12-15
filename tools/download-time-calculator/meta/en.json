@@ -1,0 +1,4 @@
+{
+  "name": "Download Time Calculator",
+  "description": "Estimate how long a download or upload will take from the file size and transfer speed. Compare Mbps and MB/s and choose decimal or binary file sizes."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de temps de téléchargement",
+  "description": "Estimez le temps de téléchargement ou d’envoi d’un fichier selon sa taille et le débit. Comparez les débits en Mbps et en MB/s (Mo/s) et choisissez des unités décimales ou binaires."
+}

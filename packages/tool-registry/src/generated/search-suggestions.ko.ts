@@ -1058,6 +1058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "docx-to-markdown-converter",
   },
   {
+    category: "network",
+    name: "다운로드 시간 계산기",
+    slug: "download-time-calculator",
+  },
+  {
     category: "music",
     name: "온라인 드럼 머신",
     slug: "drum-machine",

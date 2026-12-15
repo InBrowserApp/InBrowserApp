@@ -1,0 +1,15 @@
+{
+  "size": "Dung lượng tệp",
+  "sizeUnit": "Đơn vị dung lượng",
+  "speed": "Tốc độ truyền",
+  "speedUnit": "Đơn vị tốc độ",
+  "hint": "Nếu tải lên, hãy nhập tốc độ tải lên. Dùng tốc độ trung bình nếu bạn biết thông số này.",
+  "error": "Nhập một số lớn hơn 0.",
+  "estimate": "Thời gian ước tính",
+  "underSecond": "Dưới 1 giây",
+  "tooLong": "Thời gian quá dài để hiển thị. Hãy kiểm tra đơn vị dung lượng và đơn vị tốc độ.",
+  "equivalent": "Tốc độ theo hai đơn vị",
+  "copy": "Sao chép thời gian",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không sao chép được"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Downloadtijd berekenen",
+  "description": "Bereken de download- of uploadtijd op basis van bestandsgrootte en snelheid. Vergelijk Mbps en MB/s en kies decimale of binaire eenheden."
+}

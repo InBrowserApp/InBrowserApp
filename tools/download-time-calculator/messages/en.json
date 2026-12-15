@@ -1,0 +1,15 @@
+{
+  "size": "File size",
+  "sizeUnit": "File size unit",
+  "speed": "Transfer speed",
+  "speedUnit": "Speed unit",
+  "hint": "Use your average download or upload speed.",
+  "error": "Enter a number greater than zero.",
+  "estimate": "Estimated time",
+  "underSecond": "Less than a second",
+  "tooLong": "This time is too long to display. Check the file size and speed units.",
+  "equivalent": "Equivalent speeds",
+  "copy": "Copy time",
+  "copied": "Copied",
+  "copyFailed": "Copy failed"
+}

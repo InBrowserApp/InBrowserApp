@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator czasu pobierania pliku",
+  "description": "Oszacuj czas pobierania lub wysyłania pliku na podstawie jego rozmiaru i prędkości transferu. Porównaj Mbps i MB/s oraz wybierz dziesiętne lub binarne jednostki rozmiaru."
+}
