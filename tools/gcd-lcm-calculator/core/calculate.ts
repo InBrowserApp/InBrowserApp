@@ -35,7 +35,8 @@ export function calculate(input: string) {
     const previousLcm = multiple
     factor = gcd(previousGcd, next)
     // The running LCM and GCD can have different factors in common with next.
-    const divisor = gcd(previousLcm, next)
+    const divisor =
+      previousGcd === previousLcm ? factor : gcd(previousLcm, next)
     multiple = divisor === 0n ? 0n : (previousLcm / divisor) * next
     steps.push({
       next,

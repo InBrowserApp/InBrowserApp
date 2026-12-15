@@ -87,21 +87,23 @@ export default function GcdLcmCalculator({
       <div className="grid min-w-0 content-center gap-4 divide-y rounded-xl border bg-muted/40 p-4 [overflow-wrap:anywhere] tabular-nums sm:p-5">
         {(["gcd", "lcm"] as const).map((key) => {
           const value = result?.[key].toString() ?? ""
+          const long = value.length > 12
           return (
             <div className="grid gap-2 first:pb-4" key={key}>
               <span className="font-medium">{m[key]}</span>
               <div className="flex flex-wrap items-start justify-between gap-2">
                 <div
                   role="status"
-                  className="max-h-48 min-w-0 overflow-y-auto font-semibold"
+                  // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Long answers need keyboard scrolling.
+                  tabIndex={long ? 0 : undefined}
+                  className={
+                    long
+                      ? "max-h-48 min-w-0 overflow-y-auto text-xl/9 font-semibold focus-visible:outline-ring"
+                      : "text-3xl font-semibold"
+                  }
                 >
                   <span className="sr-only">{m[key]} </span>
-                  <bdi
-                    dir="ltr"
-                    className={value.length > 12 ? "text-xl/9" : "text-3xl"}
-                  >
-                    {value || "—"}
-                  </bdi>
+                  <bdi dir="ltr">{value || "—"}</bdi>
                 </div>
                 <ToolCopyButton
                   key={value}
@@ -133,7 +135,10 @@ export default function GcdLcmCalculator({
           {expanded && (
             <ol
               dir="ltr"
-              className="max-h-96 divide-y overflow-y-auto border-t font-mono text-sm leading-6 [overflow-wrap:anywhere]"
+              // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- The steps scroll independently of the page.
+              tabIndex={0}
+              aria-label={m.steps}
+              className="max-h-96 divide-y overflow-y-auto border-t font-mono text-sm leading-6 [overflow-wrap:anywhere] focus-visible:outline-ring"
             >
               {result.steps.map(
                 (
@@ -145,22 +150,20 @@ export default function GcdLcmCalculator({
                     className="py-3 [contain-intrinsic-size:auto_5rem] [content-visibility:auto]"
                   >
                     <p>
-                      <bdi>{m.gcdSymbol}</bdi>({String(previousGcd)},{" "}
-                      {String(next)}) = {String(gcd)}
+                      <bdi>{m.gcdSymbol}</bdi>({previousGcd}, {next}) = {gcd}
                     </p>
                     {previousGcd !== previousLcm && lcm !== 0n && (
                       <p>
-                        <bdi>{m.gcdSymbol}</bdi>({String(previousLcm)},{" "}
-                        {String(next)}) = {String(divisor)}
+                        <bdi>{m.gcdSymbol}</bdi>({previousLcm}, {next}) ={" "}
+                        {divisor}
                       </p>
                     )}
                     <p>
-                      <bdi>{m.lcmSymbol}</bdi>({String(previousLcm)},{" "}
-                      {String(next)}) ={" "}
+                      <bdi>{m.lcmSymbol}</bdi>({previousLcm}, {next}) ={" "}
                       <span className="inline-block max-w-full">
                         {lcm !== 0n &&
                           `${previousLcm} ÷ ${divisor} × ${next} = `}
-                        {String(lcm)}
+                        {lcm}
                       </span>
                     </p>
                   </li>

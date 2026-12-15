@@ -70,3 +70,13 @@ test("updates the steps, including zero, and removes stale answers on invalid in
   expect(field().hasAttribute("aria-invalid")).toBe(false)
   expect(screen.getByText("18014398509481986")).toBeTruthy()
 })
+
+test("keeps long answers and their calculation steps reachable by keyboard", () => {
+  render(<GcdLcmCalculator messages={m} />)
+  enter("9".repeat(250) + " 3 6")
+  const [gcd, lcm] = screen.getAllByRole("status")
+  expect(gcd!.tabIndex).toBe(-1)
+  expect(lcm!.tabIndex).toBe(0)
+  fireEvent.click(button(m.steps))
+  expect(screen.getByRole("list", { name: m.steps }).tabIndex).toBe(0)
+})
