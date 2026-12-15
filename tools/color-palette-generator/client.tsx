@@ -18,7 +18,9 @@ export default function ColorPaletteGenerator({
   const [text, setText] = useState(initial)
   const [scheme, setScheme] = useState<Scheme>("analogous")
   const hydrate = useCallback((node: HTMLInputElement | null) => {
-    if (node && node.value !== node.defaultValue) setText(node.value)
+    if (!node) return
+    const value = node.type === "color" ? node.value.toUpperCase() : node.value
+    if (value !== initial) setText(value)
   }, [])
   const result = palette(text, scheme)
   const feedback = { copiedLabel: m.copied, failedLabel: m.failed }
@@ -29,6 +31,7 @@ export default function ColorPaletteGenerator({
           <Label htmlFor={id}>{m.base}</Label>
           <div className="flex flex-wrap items-center gap-2">
             <input
+              ref={hydrate}
               type="color"
               value={result?.base ?? initial}
               onChange={(e) => setText(e.currentTarget.value.toUpperCase())}

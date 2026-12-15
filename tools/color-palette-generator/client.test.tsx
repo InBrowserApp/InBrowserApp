@@ -79,3 +79,13 @@ test("keeps a short HEX code typed before hydration", () => {
   render(ui, { container, hydrate: true })
   expect(screen.getByText("#AABBCC")).toBeTruthy()
 })
+test("keeps a native color selected before hydration", () => {
+  const container = document.body.appendChild(document.createElement("div"))
+  container.innerHTML = renderToString(ui)
+  fireEvent.change(screen.getByLabelText(m.picker), {
+    target: { value: "#bd3456" },
+  })
+  render(ui, { container, hydrate: true })
+  expect(screen.getByLabelText(m.base)).toHaveProperty("value", "#BD3456")
+  expect(screen.getByText("#BD3456")).toBeTruthy()
+})

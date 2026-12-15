@@ -20,8 +20,9 @@ function fromHSL(h: number, s: number, l: number) {
 export function palette(text: string, scheme: Scheme) {
   const hex = text.trim()
   if (!/^#?(?:[a-f\d]{3}|[a-f\d]{6})$/i.test(hex)) return null
-  const base = "#" + convert.rgb.hex(convert.hex.rgb(hex))
-  const [h, s, l] = convert.hex.hsl.raw(base)
+  const rgb = convert.hex.rgb(hex)
+  const base = "#" + convert.rgb.hex(rgb)
+  const [h, s, l] = convert.rgb.hsl.raw(rgb)
   let colors: string[]
   if (scheme === "mono") {
     // Replace the nearest lightness stop so even black and white give five steps.
