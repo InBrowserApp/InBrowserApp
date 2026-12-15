@@ -1438,6 +1438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "math",
+    name: "ggT und kgV berechnen",
+    slug: "gcd-lcm-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Slicer-Einstellungen aus G-Code vergleichen",
     slug: "gcode-comparison",

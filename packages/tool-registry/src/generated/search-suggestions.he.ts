@@ -1438,6 +1438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "math",
+    name: "מחשבון מחלק משותף מרבי וכפולה משותפת מינימלית",
+    slug: "gcd-lcm-calculator",
+  },
+  {
     category: "3d-cad",
     name: "השוואת הגדרות סלייסר בקובצי ⁦G-code⁩",
     slug: "gcode-comparison",

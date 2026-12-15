@@ -1438,6 +1438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "math",
+    name: "Kalkulator FSTB dan GSTK",
+    slug: "gcd-lcm-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Bandingkan Tetapan Slicer daripada G-code",
     slug: "gcode-comparison",

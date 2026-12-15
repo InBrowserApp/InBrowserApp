@@ -1,0 +1,17 @@
+{
+  "numbers": "Liczby całkowite",
+  "example": "Przykład",
+  "clear": "Wyczyść",
+  "hint": "Wpisz co najmniej dwie liczby całkowite. Oddziel je spacjami, przecinkami lub znakami nowego wiersza.",
+  "invalid": "Sprawdź pozycję {index}. Wpisz liczbę całkowitą bez części ułamkowej i separatorów tysięcy.",
+  "tooLong": "Skróć listę do maksymalnie 2048 znaków.",
+  "gcd": "Największy wspólny dzielnik (NWD)",
+  "lcm": "Najmniejsza wspólna wielokrotność (NWW)",
+  "gcdSymbol": "NWD",
+  "lcmSymbol": "NWW",
+  "copyGcd": "Kopiuj NWD",
+  "copyLcm": "Kopiuj NWW",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować",
+  "steps": "Kroki obliczeń"
+}

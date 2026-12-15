@@ -1,0 +1,17 @@
+{
+  "numbers": "Integer",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "hint": "Masukkan sekurang-kurangnya dua integer. Pisahkan dengan ruang, koma atau baris baharu.",
+  "invalid": "Semak entri ke-{index}. Gunakan integer tanpa titik perpuluhan atau pemisah ribuan.",
+  "tooLong": "Pendekkan senarai kepada 2048 aksara atau kurang.",
+  "gcd": "Faktor sepunya terbesar (FSTB)",
+  "lcm": "Gandaan sepunya terkecil (GSTK)",
+  "gcdSymbol": "FSTB",
+  "lcmSymbol": "GSTK",
+  "copyGcd": "Salin FSTB",
+  "copyLcm": "Salin GSTK",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin",
+  "steps": "Langkah pengiraan"
+}

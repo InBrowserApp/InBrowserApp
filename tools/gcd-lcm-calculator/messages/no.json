@@ -1,0 +1,17 @@
+{
+  "numbers": "Heltall",
+  "example": "Prøv eksempel",
+  "clear": "Tøm",
+  "hint": "Skriv inn minst to heltall. Skill dem med mellomrom, komma eller linjeskift.",
+  "invalid": "Sjekk tall nummer {index}. Bruk et heltall uten desimaler eller tusenskilletegn.",
+  "tooLong": "Kort ned listen til maks 2048 tegn.",
+  "gcd": "Største felles divisor (SFD)",
+  "lcm": "Minste felles multiplum (MFM)",
+  "gcdSymbol": "SFD",
+  "lcmSymbol": "MFM",
+  "copyGcd": "Kopier SFD",
+  "copyLcm": "Kopier MFM",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere",
+  "steps": "Utregning trinn for trinn"
+}

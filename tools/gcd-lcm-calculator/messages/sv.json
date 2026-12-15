@@ -1,0 +1,17 @@
+{
+  "numbers": "Heltal",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "hint": "Ange minst två heltal. Skilj dem åt med mellanslag, kommatecken eller radbrytningar.",
+  "invalid": "Kontrollera tal nummer {index}. Använd ett heltal utan decimaler eller tusentalsavgränsare.",
+  "tooLong": "Korta listan till högst 2048 tecken.",
+  "gcd": "Största gemensamma delare (SGD)",
+  "lcm": "Minsta gemensamma multipel (MGM)",
+  "gcdSymbol": "SGD",
+  "lcmSymbol": "MGM",
+  "copyGcd": "Kopiera SGD",
+  "copyLcm": "Kopiera MGM",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera",
+  "steps": "Uträkning steg för steg"
+}

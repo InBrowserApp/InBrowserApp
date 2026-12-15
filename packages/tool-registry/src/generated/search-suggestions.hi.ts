@@ -1438,6 +1438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "math",
+    name: "HCF और LCM कैलकुलेटर",
+    slug: "gcd-lcm-calculator",
+  },
+  {
     category: "3d-cad",
     name: "G-code स्लाइसर सेटिंग की तुलना",
     slug: "gcode-comparison",

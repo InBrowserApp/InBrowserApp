@@ -1,0 +1,17 @@
+{
+  "numbers": "정수",
+  "example": "예제 불러오기",
+  "clear": "지우기",
+  "hint": "정수를 두 개 이상 입력하세요. 공백, 쉼표 또는 줄바꿈으로 구분하세요.",
+  "invalid": "{index}번째 수를 확인하세요. 소수점이나 자릿수 구분 기호 없이 정수를 입력하세요.",
+  "tooLong": "입력 내용을 2048자 이내로 줄이세요.",
+  "gcd": "최대공약수(GCD)",
+  "lcm": "최소공배수(LCM)",
+  "gcdSymbol": "GCD",
+  "lcmSymbol": "LCM",
+  "copyGcd": "최대공약수 복사",
+  "copyLcm": "최소공배수 복사",
+  "copied": "복사됨",
+  "copyFailed": "복사하지 못했습니다",
+  "steps": "계산 과정"
+}

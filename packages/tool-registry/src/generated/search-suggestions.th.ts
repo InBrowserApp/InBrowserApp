@@ -1438,6 +1438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณ ห.ร.ม. และ ค.ร.น.",
+    slug: "gcd-lcm-calculator",
+  },
+  {
     category: "3d-cad",
     name: "เปรียบเทียบการตั้งค่าสไลเซอร์จาก G-code",
     slug: "gcode-comparison",

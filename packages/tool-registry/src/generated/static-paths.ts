@@ -26406,6 +26406,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gcd-lcm-calculator",
+    language: "ar",
+  },
+  {
+    slug: "gcd-lcm-calculator",
+    language: "de",
+  },
+  {
+    slug: "gcd-lcm-calculator",
+    language: "en",
+  },
+  {
+    slug: "gcd-lcm-calculator",
+    language: "es",
+  },
+  {
+    slug: "gcd-lcm-calculator",
+    language: "fr",
+  },
+  {
+    slug: "gcd-lcm-calculator",
+    language: "he",
+  },
+  {
+    slug: "gcd-lcm-calculator",
+    language: "hi",
+  },
+  {
+    slug: "gcd-lcm-calculator",
+    language: "id",
+  },
+  {
+    slug: "gcd-lcm-calculator",
+    language: "it",
+  },
+  {
+    slug: "gcd-lcm-calculator",
+    language: "ja",
+  },
+  {
+    slug: "gcd-lcm-calculator",
+    language: "ko",
+  },
+  {
+    slug: "gcd-lcm-calculator",
+    language: "ms",
+  },
+  {
+    slug: "gcd-lcm-calculator",
+    language: "nl",
+  },
+  {
+    slug: "gcd-lcm-calculator",
+    language: "no",
+  },
+  {
+    slug: "gcd-lcm-calculator",
+    language: "pl",
+  },
+  {
+    slug: "gcd-lcm-calculator",
+    language: "pt",
+  },
+  {
+    slug: "gcd-lcm-calculator",
+    language: "ru",
+  },
+  {
+    slug: "gcd-lcm-calculator",
+    language: "sv",
+  },
+  {
+    slug: "gcd-lcm-calculator",
+    language: "th",
+  },
+  {
+    slug: "gcd-lcm-calculator",
+    language: "tr",
+  },
+  {
+    slug: "gcd-lcm-calculator",
+    language: "vi",
+  },
+  {
+    slug: "gcd-lcm-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "gcd-lcm-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "gcode-comparison",
     language: "ar",
   },

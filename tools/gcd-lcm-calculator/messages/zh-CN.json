@@ -1,0 +1,17 @@
+{
+  "numbers": "整数",
+  "example": "加载示例",
+  "clear": "清空",
+  "hint": "请至少输入两个整数，用空格、逗号或换行分隔。",
+  "invalid": "请检查第 {index} 个数。请输入整数，不要加小数点或千位分隔符。",
+  "tooLong": "请将输入内容缩短至 2048 个字符以内。",
+  "gcd": "最大公约数（GCD）",
+  "lcm": "最小公倍数（LCM）",
+  "gcdSymbol": "GCD",
+  "lcmSymbol": "LCM",
+  "copyGcd": "复制最大公约数",
+  "copyLcm": "复制最小公倍数",
+  "copied": "已复制",
+  "copyFailed": "复制失败",
+  "steps": "计算步骤"
+}

@@ -1,0 +1,17 @@
+{
+  "numbers": "Integers",
+  "example": "Try example",
+  "clear": "Clear",
+  "hint": "Enter at least two integers. Separate them with spaces, commas or line breaks.",
+  "invalid": "Check entry {index}. Use an integer without decimal places or thousands separators.",
+  "tooLong": "Shorten the list to 2048 characters or fewer.",
+  "gcd": "Greatest common divisor (GCD)",
+  "lcm": "Least common multiple (LCM)",
+  "gcdSymbol": "GCD",
+  "lcmSymbol": "LCM",
+  "copyGcd": "Copy GCD",
+  "copyLcm": "Copy LCM",
+  "copied": "Copied",
+  "copyFailed": "Could not copy",
+  "steps": "Calculation steps"
+}

@@ -1,0 +1,17 @@
+{
+  "numbers": "Inteiros",
+  "example": "Usar exemplo",
+  "clear": "Limpar",
+  "hint": "Digite pelo menos dois números inteiros. Separe os valores com espaços, vírgulas ou quebras de linha.",
+  "invalid": "Confira o valor na posição {index}. Use um número inteiro sem casas decimais nem separadores de milhar.",
+  "tooLong": "Reduza a lista para no máximo 2.048 caracteres.",
+  "gcd": "Máximo divisor comum (MDC)",
+  "lcm": "Mínimo múltiplo comum (MMC)",
+  "gcdSymbol": "MDC",
+  "lcmSymbol": "MMC",
+  "copyGcd": "Copiar MDC",
+  "copyLcm": "Copiar MMC",
+  "copied": "Copiado",
+  "copyFailed": "Não foi possível copiar",
+  "steps": "Passo a passo"
+}

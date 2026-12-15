@@ -1438,6 +1438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "math",
+    name: "EBOB ve EKOK Hesaplama",
+    slug: "gcd-lcm-calculator",
+  },
+  {
     category: "3d-cad",
     name: "G-code Dilimleyici Ayarlarını Karşılaştırma",
     slug: "gcode-comparison",

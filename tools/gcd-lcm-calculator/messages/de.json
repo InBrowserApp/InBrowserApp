@@ -1,0 +1,17 @@
+{
+  "numbers": "Ganze Zahlen",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "hint": "Gib mindestens zwei ganze Zahlen ein. Trenne sie durch Leerzeichen, Kommas oder Zeilenumbrüche.",
+  "invalid": "Prüfe den Eintrag an Position {index}. Gib eine ganze Zahl ohne Nachkommastellen oder Tausendertrennzeichen ein.",
+  "tooLong": "Kürze die Liste auf höchstens 2048 Zeichen.",
+  "gcd": "Größter gemeinsamer Teiler (ggT)",
+  "lcm": "Kleinstes gemeinsames Vielfaches (kgV)",
+  "gcdSymbol": "ggT",
+  "lcmSymbol": "kgV",
+  "copyGcd": "ggT kopieren",
+  "copyLcm": "kgV kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "steps": "Rechenweg"
+}

@@ -1,0 +1,17 @@
+{
+  "numbers": "Tam sayılar",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "hint": "En az iki tam sayı girin. Sayıları boşlukla veya virgülle ayırın ya da her birini ayrı bir satıra yazın.",
+  "invalid": "{index}. değeri kontrol edin. Ondalık kısım ve binlik ayırıcı kullanmadan bir tam sayı girin.",
+  "tooLong": "Listeyi en fazla 2048 karakter olacak şekilde kısaltın.",
+  "gcd": "En büyük ortak bölen (EBOB)",
+  "lcm": "En küçük ortak kat (EKOK)",
+  "gcdSymbol": "EBOB",
+  "lcmSymbol": "EKOK",
+  "copyGcd": "EBOB’u kopyala",
+  "copyLcm": "EKOK’u kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı",
+  "steps": "İşlem adımları"
+}

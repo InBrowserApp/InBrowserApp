@@ -365,6 +365,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "fuel-cost-calculator": () => import("@tool/fuel-cost-calculator/page"),
   "fuse-bead-pattern-maker": () => import("@tool/fuse-bead-pattern-maker/page"),
   "gamepad-tester": () => import("@tool/gamepad-tester/page"),
+  "gcd-lcm-calculator": () => import("@tool/gcd-lcm-calculator/page"),
   "gcode-comparison": () => import("@tool/gcode-comparison/page"),
   "gcode-viewer": () => import("@tool/gcode-viewer/page"),
   "geojson-geometry-editor": () => import("@tool/geojson-geometry-editor/page"),

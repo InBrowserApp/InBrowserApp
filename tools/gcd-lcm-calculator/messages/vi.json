@@ -1,0 +1,17 @@
+{
+  "numbers": "Số nguyên",
+  "example": "Dùng ví dụ",
+  "clear": "Xóa",
+  "hint": "Nhập ít nhất hai số nguyên. Dùng dấu cách, dấu phẩy hoặc xuống dòng để tách các số.",
+  "invalid": "Kiểm tra số thứ {index}. Hãy nhập số nguyên, không dùng phần thập phân hay dấu phân cách hàng nghìn.",
+  "tooLong": "Rút gọn danh sách còn tối đa 2048 ký tự.",
+  "gcd": "Ước chung lớn nhất (ƯCLN)",
+  "lcm": "Bội chung nhỏ nhất (BCNN)",
+  "gcdSymbol": "ƯCLN",
+  "lcmSymbol": "BCNN",
+  "copyGcd": "Sao chép ƯCLN",
+  "copyLcm": "Sao chép BCNN",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không sao chép được",
+  "steps": "Các bước tính"
+}

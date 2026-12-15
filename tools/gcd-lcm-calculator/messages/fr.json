@@ -1,0 +1,17 @@
+{
+  "numbers": "Entiers",
+  "example": "Essayer l’exemple",
+  "clear": "Effacer",
+  "hint": "Saisissez au moins deux entiers. Séparez-les par des espaces, des virgules ou des retours à la ligne.",
+  "invalid": "Vérifiez la valeur en position {index}. Saisissez un entier sans décimales ni séparateur de milliers.",
+  "tooLong": "Limitez la liste à 2 048 caractères.",
+  "gcd": "Plus grand commun diviseur (PGCD)",
+  "lcm": "Plus petit commun multiple (PPCM)",
+  "gcdSymbol": "PGCD",
+  "lcmSymbol": "PPCM",
+  "copyGcd": "Copier le PGCD",
+  "copyLcm": "Copier le PPCM",
+  "copied": "Copié",
+  "copyFailed": "Copie impossible",
+  "steps": "Étapes du calcul"
+}

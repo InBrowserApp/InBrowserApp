@@ -294,6 +294,7 @@
     "@tool/fuel-cost-calculator": "workspace:*",
     "@tool/fuse-bead-pattern-maker": "workspace:*",
     "@tool/gamepad-tester": "workspace:*",
+    "@tool/gcd-lcm-calculator": "workspace:*",
     "@tool/gcode-comparison": "workspace:*",
     "@tool/gcode-viewer": "workspace:*",
     "@tool/geojson-geometry-editor": "workspace:*",
