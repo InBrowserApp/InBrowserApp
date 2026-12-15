@@ -143,7 +143,7 @@ export default function AspectRatioCalculator({
                   key={preset}
                   type="button"
                   size="sm"
-                  className="h-9 px-0"
+                  className="h-9 px-0 transition-transform"
                   variant={selected ? "default" : "outline"}
                   dir="ltr"
                   aria-pressed={selected}
