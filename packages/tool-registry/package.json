@@ -414,6 +414,7 @@
     "@tool/join-csv-files": "workspace:*",
     "@tool/json-diff-path": "workspace:*",
     "@tool/json-formatter": "workspace:*",
+    "@tool/json-jsonl-converter": "workspace:*",
     "@tool/json-ld-generator": "workspace:*",
     "@tool/json-patch-applier": "workspace:*",
     "@tool/json-redactor": "workspace:*",

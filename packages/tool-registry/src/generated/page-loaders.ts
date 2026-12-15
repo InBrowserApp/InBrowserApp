@@ -503,6 +503,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "join-csv-files": () => import("@tool/join-csv-files/page"),
   "json-diff-path": () => import("@tool/json-diff-path/page"),
   "json-formatter": () => import("@tool/json-formatter/page"),
+  "json-jsonl-converter": () => import("@tool/json-jsonl-converter/page"),
   "json-ld-generator": () => import("@tool/json-ld-generator/page"),
   "json-patch-applier": () => import("@tool/json-patch-applier/page"),
   "json-redactor": () => import("@tool/json-redactor/page"),

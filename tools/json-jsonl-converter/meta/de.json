@@ -1,0 +1,4 @@
+{
+  "name": "JSON in JSONL umwandeln und umgekehrt",
+  "description": "Wandle ein JSON-Array in JSON Lines (NDJSON) um oder fasse JSONL zu einem JSON-Array zusammen. Lange numerische IDs bleiben erhalten. Finde Fehler anhand der Zeilennummer und lade die Datei herunter."
+}

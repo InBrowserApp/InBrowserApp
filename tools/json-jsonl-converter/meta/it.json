@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore JSON ↔ JSONL",
+  "description": "Converti un array JSON in JSON Lines (NDJSON) o un file JSONL in un array JSON. Conserva tutte le cifre degli ID, individua le righe con errori e scarica il file convertito."
+}

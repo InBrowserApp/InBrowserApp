@@ -2038,6 +2038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "json-formatter",
   },
   {
+    category: "json",
+    name: "محوّل JSON ↔ JSONL",
+    slug: "json-jsonl-converter",
+  },
+  {
     category: "web",
     name: "مولّد البيانات المنظَّمة بصيغة JSON-LD",
     slug: "json-ld-generator",

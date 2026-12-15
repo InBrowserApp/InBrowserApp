@@ -2038,6 +2038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "json-formatter",
   },
   {
+    category: "json",
+    name: "JSON 与 JSONL 互转工具",
+    slug: "json-jsonl-converter",
+  },
+  {
     category: "web",
     name: "JSON-LD 结构化数据生成器",
     slug: "json-ld-generator",

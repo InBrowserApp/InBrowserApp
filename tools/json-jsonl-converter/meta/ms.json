@@ -1,0 +1,4 @@
+{
+  "name": "Penukar JSON ↔ JSONL",
+  "description": "Tukar tatasusunan JSON kepada JSON Lines (NDJSON) atau JSONL kepada tatasusunan JSON. Kekalkan ID integer besar, semak ralat mengikut baris dan muat turun fail hasil penukaran."
+}

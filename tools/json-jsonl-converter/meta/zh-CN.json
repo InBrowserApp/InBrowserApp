@@ -1,0 +1,4 @@
+{
+  "name": "JSON 与 JSONL 互转工具",
+  "description": "将 JSON 数组转换为每行一条记录的 JSON Lines（NDJSON），或将 JSONL 合并为 JSON 数组。转换时保留大整数 ID，可按行号定位错误并下载结果。"
+}
