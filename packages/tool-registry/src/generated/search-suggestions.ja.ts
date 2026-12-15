@@ -898,6 +898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-xlsx-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSVの行と列の入れ替え",
+    slug: "csv-transposer",
+  },
+  {
     category: "audio",
     name: "CUEシートで音声分割",
     slug: "cue-audio-splitter",

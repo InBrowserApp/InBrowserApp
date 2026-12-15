@@ -898,6 +898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-xlsx-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV 행과 열 바꾸기",
+    slug: "csv-transposer",
+  },
+  {
     category: "audio",
     name: "CUE 오디오 분할기",
     slug: "cue-audio-splitter",

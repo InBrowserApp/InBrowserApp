@@ -898,6 +898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-xlsx-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Transponer en CSV-fil",
+    slug: "csv-transposer",
+  },
+  {
     category: "audio",
     name: "Del lyd i spor med CUE-fil",
     slug: "cue-audio-splitter",

@@ -1,0 +1,4 @@
+{
+  "name": "Transponer filas y columnas de un CSV",
+  "description": "Intercambia filas y columnas en archivos CSV y TSV o en datos de una hoja de cálculo. Revisa la tabla transpuesta y descárgala o cópiala en Excel o Google Sheets."
+}

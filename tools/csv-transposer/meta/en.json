@@ -1,0 +1,4 @@
+{
+  "name": "CSV Transposer",
+  "description": "Swap rows and columns in CSV, TSV or pasted spreadsheet data. Preview the transposed table, copy it into Excel or Google Sheets, or download the result."
+}

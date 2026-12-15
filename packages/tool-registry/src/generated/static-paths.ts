@@ -16470,6 +16470,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "csv-transposer",
+    language: "ar",
+  },
+  {
+    slug: "csv-transposer",
+    language: "de",
+  },
+  {
+    slug: "csv-transposer",
+    language: "en",
+  },
+  {
+    slug: "csv-transposer",
+    language: "es",
+  },
+  {
+    slug: "csv-transposer",
+    language: "fr",
+  },
+  {
+    slug: "csv-transposer",
+    language: "he",
+  },
+  {
+    slug: "csv-transposer",
+    language: "hi",
+  },
+  {
+    slug: "csv-transposer",
+    language: "id",
+  },
+  {
+    slug: "csv-transposer",
+    language: "it",
+  },
+  {
+    slug: "csv-transposer",
+    language: "ja",
+  },
+  {
+    slug: "csv-transposer",
+    language: "ko",
+  },
+  {
+    slug: "csv-transposer",
+    language: "ms",
+  },
+  {
+    slug: "csv-transposer",
+    language: "nl",
+  },
+  {
+    slug: "csv-transposer",
+    language: "no",
+  },
+  {
+    slug: "csv-transposer",
+    language: "pl",
+  },
+  {
+    slug: "csv-transposer",
+    language: "pt",
+  },
+  {
+    slug: "csv-transposer",
+    language: "ru",
+  },
+  {
+    slug: "csv-transposer",
+    language: "sv",
+  },
+  {
+    slug: "csv-transposer",
+    language: "th",
+  },
+  {
+    slug: "csv-transposer",
+    language: "tr",
+  },
+  {
+    slug: "csv-transposer",
+    language: "vi",
+  },
+  {
+    slug: "csv-transposer",
+    language: "zh-CN",
+  },
+  {
+    slug: "csv-transposer",
+    language: "zh-TW",
+  },
+  {
     slug: "cue-audio-splitter",
     language: "ar",
   },

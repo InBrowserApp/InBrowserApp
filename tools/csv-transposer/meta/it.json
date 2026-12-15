@@ -1,0 +1,4 @@
+{
+  "name": "Trasponi righe e colonne di un CSV",
+  "description": "Scambia righe e colonne nei file CSV e TSV o nei dati incollati da un foglio di calcolo. Controlla l’anteprima, poi scarica la tabella o copiala in Excel o Fogli Google."
+}
