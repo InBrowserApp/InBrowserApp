@@ -297,8 +297,8 @@ catalogs:
       specifier: 0.7.1
       version: 0.7.1
     '@loaders.gl/pointclouds':
-      specifier: 5.0.5
-      version: 5.0.5
+      specifier: 5.0.10
+      version: 5.0.10
     '@loaders.gl/tiles':
       specifier: 5.0.5
       version: 5.0.5
@@ -2150,7 +2150,7 @@ importers:
     dependencies:
       '@loaders.gl/pointclouds':
         specifier: 'catalog:'
-        version: 5.0.5(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.12)))
+        version: 5.0.10(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.12)))
       fflate:
         specifier: 'catalog:'
         version: 0.8.3
@@ -17791,7 +17791,7 @@ importers:
     dependencies:
       '@loaders.gl/pointclouds':
         specifier: 'catalog:'
-        version: 5.0.5(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.12)))
+        version: 5.0.10(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.12)))
       '@workspace/localized-number':
         specifier: workspace:*
         version: link:../../packages/lib/localized-number
@@ -31708,6 +31708,11 @@ packages:
       texture-compressor:
         optional: true
 
+  '@loaders.gl/pointclouds@5.0.10':
+    resolution: {integrity: sha512-1cNA91M7tPkYwefnz08AFHUL2HYNY11yVdyFk41TBWBJlPPE2AUKgQJZeZcuaSA+sBBZddax3/GAez5bz6y3Pw==}
+    peerDependencies:
+      '@loaders.gl/core': ~5.0.0-alpha.0
+
   '@loaders.gl/pointclouds@5.0.5':
     resolution: {integrity: sha512-2bkRKDVXUtbrPSCMujhq2ckzVqgZkqp+VVO9BdmbZ01CFd7fV0RErpCg0vYUFHXtRcJT9fRUyuNfqZV2axdKKQ==}
     peerDependencies:
@@ -42468,6 +42473,12 @@ snapshots:
       zod: 4.6.7
     transitivePeerDependencies:
       - apache-arrow
+
+  '@loaders.gl/pointclouds@5.0.10(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.12)))':
+    dependencies:
+      '@loaders.gl/core': 5.0.3(sharp@0.35.5(@types/node@26.6.12))
+      '@math.gl/geospatial': 5.0.6(apache-arrow@21.2.0)
+      apache-arrow: 21.2.0
 
   '@loaders.gl/pointclouds@5.0.5(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.12)))':
     dependencies:
