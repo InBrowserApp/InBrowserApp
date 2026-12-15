@@ -1,0 +1,16 @@
+{
+  "source": "Ausgangsgröße oder Seitenverhältnis",
+  "width": "Breite",
+  "height": "Höhe",
+  "swap": "Breite und Höhe vertauschen",
+  "target": "Neue Größe",
+  "newWidth": "Neue Breite (px)",
+  "newHeight": "Neue Höhe (px)",
+  "hint": "Ändere einen Wert, um den anderen zu berechnen.",
+  "ratio": "Seitenverhältnis",
+  "invalid": "Gib eine positive ganze Zahl ein.",
+  "rounded": "Der berechnete Wert wird auf ganze Pixel gerundet und beträgt mindestens 1 px.",
+  "copy": "Maße kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen"
+}

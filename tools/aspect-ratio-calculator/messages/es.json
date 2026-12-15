@@ -1,0 +1,16 @@
+{
+  "source": "Tamaño o proporción original",
+  "width": "Ancho",
+  "height": "Alto",
+  "swap": "Intercambiar ancho y alto",
+  "target": "Nuevo tamaño",
+  "newWidth": "Nuevo ancho (px)",
+  "newHeight": "Nuevo alto (px)",
+  "hint": "Cambia una medida para calcular la otra.",
+  "ratio": "Relación de aspecto",
+  "invalid": "Introduce un número entero mayor que cero.",
+  "rounded": "La medida calculada se redondea al píxel más cercano, con un mínimo de 1 px.",
+  "copy": "Copiar dimensiones",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar"
+}

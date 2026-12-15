@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de rapport largeur/hauteur",
+  "description": "Calculez le rapport largeur/hauteur d’une image ou d’une vidéo à partir de ses dimensions. Modifiez la largeur ou la hauteur pour obtenir l’autre dimension en pixels et un aperçu du format."
+}

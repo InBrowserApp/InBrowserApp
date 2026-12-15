@@ -1,0 +1,16 @@
+{
+  "source": "Orijinal boyut veya oran",
+  "width": "Genişlik",
+  "height": "Yükseklik",
+  "swap": "Genişlik ve yüksekliği birbiriyle değiştir",
+  "target": "Yeni boyut",
+  "newWidth": "Yeni genişlik (px)",
+  "newHeight": "Yeni yükseklik (px)",
+  "hint": "Bir değeri değiştirdiğinizde diğeri otomatik olarak hesaplanır.",
+  "ratio": "En boy oranı",
+  "invalid": "Pozitif bir tam sayı girin.",
+  "rounded": "Hesaplanan değer en yakın tam piksele yuvarlanır. En küçük değer 1 pikseldir.",
+  "copy": "Boyutları kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı"
+}

@@ -1,0 +1,16 @@
+{
+  "source": "Opprinnelig størrelse eller sideforhold",
+  "width": "Bredde",
+  "height": "Høyde",
+  "swap": "Bytt om på bredde og høyde",
+  "target": "Ny størrelse",
+  "newWidth": "Ny bredde (px)",
+  "newHeight": "Ny høyde (px)",
+  "hint": "Endre ett mål, så beregnes det andre.",
+  "ratio": "Sideforhold",
+  "invalid": "Skriv inn et positivt heltall.",
+  "rounded": "Det beregnede målet rundes av til nærmeste hele piksel og blir minst 1 px.",
+  "copy": "Kopier mål",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere"
+}

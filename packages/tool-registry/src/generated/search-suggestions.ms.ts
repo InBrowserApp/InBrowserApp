@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "asciidoc-viewer",
   },
   {
+    category: "image",
+    name: "Kalkulator Nisbah Aspek",
+    slug: "aspect-ratio-calculator",
+  },
+  {
     category: "video",
     name: "Pratonton Sari Kata ASS & SSA",
     slug: "ass-subtitle-preview",

@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "asciidoc-viewer",
   },
   {
+    category: "image",
+    name: "เครื่องคำนวณอัตราส่วนภาพ",
+    slug: "aspect-ratio-calculator",
+  },
+  {
     category: "video",
     name: "ดูตัวอย่างคำบรรยาย ASS และ SSA",
     slug: "ass-subtitle-preview",

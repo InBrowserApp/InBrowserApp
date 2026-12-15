@@ -1,0 +1,16 @@
+{
+  "source": "Kích thước hoặc tỷ lệ gốc",
+  "width": "Chiều rộng",
+  "height": "Chiều cao",
+  "swap": "Đổi chỗ chiều rộng và chiều cao",
+  "target": "Kích thước mới",
+  "newWidth": "Chiều rộng mới (px)",
+  "newHeight": "Chiều cao mới (px)",
+  "hint": "Thay đổi một chiều để tính chiều còn lại.",
+  "ratio": "Tỷ lệ khung hình",
+  "invalid": "Hãy nhập số nguyên dương.",
+  "rounded": "Kết quả được làm tròn đến điểm ảnh gần nhất, tối thiểu là 1 px.",
+  "copy": "Sao chép kích thước",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không thể sao chép"
+}

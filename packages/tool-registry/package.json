@@ -50,6 +50,7 @@
     "@tool/asciidoc-to-html-converter": "workspace:*",
     "@tool/asciidoc-to-pdf-converter": "workspace:*",
     "@tool/asciidoc-viewer": "workspace:*",
+    "@tool/aspect-ratio-calculator": "workspace:*",
     "@tool/ass-subtitle-preview": "workspace:*",
     "@tool/audio-converter": "workspace:*",
     "@tool/audio-file-player": "workspace:*",

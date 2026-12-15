@@ -1,0 +1,16 @@
+{
+  "source": "Tamanho ou proporção original",
+  "width": "Largura",
+  "height": "Altura",
+  "swap": "Inverter largura e altura",
+  "target": "Novo tamanho",
+  "newWidth": "Nova largura (px)",
+  "newHeight": "Nova altura (px)",
+  "hint": "Altere uma medida para calcular a outra.",
+  "ratio": "Proporção",
+  "invalid": "Digite um número inteiro maior que zero.",
+  "rounded": "A medida calculada é arredondada para o pixel mais próximo, com um mínimo de 1 px.",
+  "copy": "Copiar dimensões",
+  "copied": "Copiado",
+  "copyFailed": "Não foi possível copiar"
+}

@@ -1,0 +1,16 @@
+{
+  "source": "Original size or ratio",
+  "width": "Width",
+  "height": "Height",
+  "swap": "Swap width and height",
+  "target": "New size",
+  "newWidth": "New width (px)",
+  "newHeight": "New height (px)",
+  "hint": "Edit either side to calculate the other.",
+  "ratio": "Aspect ratio",
+  "invalid": "Enter a positive whole number.",
+  "rounded": "Rounded to the nearest pixel (minimum 1 px).",
+  "copy": "Copy size",
+  "copied": "Copied",
+  "copyFailed": "Copy failed"
+}

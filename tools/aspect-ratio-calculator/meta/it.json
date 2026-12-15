@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del rapporto d’aspetto",
+  "description": "Calcola il rapporto d’aspetto di un’immagine o di un video dalle sue dimensioni. Modifica la larghezza o l’altezza per ottenere l’altra misura in pixel e vedere le proporzioni in anteprima."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Aspect Ratio Calculator",
+  "description": "Find the aspect ratio of an image or video from its dimensions. Enter a new width or height to calculate the other side in pixels and preview the proportions."
+}

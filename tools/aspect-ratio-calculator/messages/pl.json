@@ -1,0 +1,16 @@
+{
+  "source": "Oryginalne wymiary lub proporcje",
+  "width": "Szerokość",
+  "height": "Wysokość",
+  "swap": "Zamień szerokość z wysokością",
+  "target": "Nowe wymiary",
+  "newWidth": "Nowa szerokość (px)",
+  "newHeight": "Nowa wysokość (px)",
+  "hint": "Zmień jeden wymiar, aby obliczyć drugi.",
+  "ratio": "Proporcje obrazu",
+  "invalid": "Wpisz dodatnią liczbę całkowitą.",
+  "rounded": "Kalkulator zaokrągla wynik do najbliższego pełnego piksela. Minimalna wartość to 1 px.",
+  "copy": "Kopiuj wymiary",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować"
+}

@@ -160,6 +160,7 @@ export {
   Ruler,
   Rss,
   Save,
+  Ratio,
   ReceiptText,
   Route,
   Rows2,

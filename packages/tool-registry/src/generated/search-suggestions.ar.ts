@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "asciidoc-viewer",
   },
   {
+    category: "image",
+    name: "حاسبة نسبة العرض إلى الارتفاع",
+    slug: "aspect-ratio-calculator",
+  },
+  {
     category: "video",
     name: "معاينة ترجمة ASS وSSA",
     slug: "ass-subtitle-preview",
