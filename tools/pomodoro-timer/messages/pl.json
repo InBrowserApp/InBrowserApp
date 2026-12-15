@@ -1,0 +1,17 @@
+{
+  "focus": "Skupienie",
+  "shortBreak": "Krótka przerwa",
+  "longBreak": "Długa przerwa",
+  "start": "Start",
+  "pause": "Pauza",
+  "resume": "Wznów",
+  "reset": "Resetuj",
+  "completed": "Ukończone sesje skupienia",
+  "focusDone": "Koniec sesji skupienia",
+  "breakDone": "Koniec przerwy",
+  "durations": "Czas w minutach",
+  "durationError": "Wpisz liczbę całkowitą od 1 do 99.",
+  "locked": "Aby zmienić tryb lub czas trwania, zresetuj timer.",
+  "sound": "Dźwięk po upływie czasu",
+  "silent": "Dźwięk jest niedostępny. Sprawdzaj czas w tytule karty."
+}

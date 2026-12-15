@@ -1,0 +1,17 @@
+{
+  "focus": "Travail",
+  "shortBreak": "Pause courte",
+  "longBreak": "Pause longue",
+  "start": "Démarrer",
+  "pause": "Pause",
+  "resume": "Reprendre",
+  "reset": "Réinitialiser",
+  "completed": "Pomodoros terminés",
+  "focusDone": "Pomodoro terminé",
+  "breakDone": "Pause terminée",
+  "durations": "Durées en minutes",
+  "durationError": "Saisissez un nombre entier de 1 à 99.",
+  "locked": "Réinitialisez le minuteur pour changer d’intervalle ou modifier sa durée.",
+  "sound": "Son à la fin du décompte",
+  "silent": "Le son est indisponible. Consultez le temps restant dans le titre de l’onglet."
+}

@@ -1,0 +1,17 @@
+{
+  "focus": "Focus",
+  "shortBreak": "Korte pauze",
+  "longBreak": "Lange pauze",
+  "start": "Start",
+  "pause": "Pauze",
+  "resume": "Hervatten",
+  "reset": "Reset",
+  "completed": "Voltooide focussessies",
+  "focusDone": "Focussessie afgerond",
+  "breakDone": "Pauze voorbij",
+  "durations": "Duur in minuten",
+  "durationError": "Vul een geheel getal van 1 tot en met 99 in.",
+  "locked": "Reset de timer om een ander interval te kiezen of de duur aan te passen.",
+  "sound": "Geluid als de tijd om is",
+  "silent": "Geen geluid beschikbaar. Bekijk de resterende tijd in de titel van het tabblad."
+}

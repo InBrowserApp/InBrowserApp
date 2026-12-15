@@ -1,0 +1,17 @@
+{
+  "focus": "Fokus",
+  "shortBreak": "Rehat pendek",
+  "longBreak": "Rehat panjang",
+  "start": "Mula",
+  "pause": "Jeda",
+  "resume": "Sambung",
+  "reset": "Set semula",
+  "completed": "Sesi fokus selesai",
+  "focusDone": "Sesi fokus tamat",
+  "breakDone": "Waktu rehat tamat",
+  "durations": "Tempoh dalam minit",
+  "durationError": "Masukkan nombor bulat dari 1 hingga 99.",
+  "locked": "Set semula pemasa untuk menukar sesi atau tempohnya.",
+  "sound": "Bunyikan penggera apabila masa tamat",
+  "silent": "Bunyi tidak tersedia. Semak pemasa pada tajuk tab."
+}

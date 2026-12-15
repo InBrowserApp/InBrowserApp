@@ -1,0 +1,17 @@
+{
+  "focus": "집중",
+  "shortBreak": "짧은 휴식",
+  "longBreak": "긴 휴식",
+  "start": "시작",
+  "pause": "일시정지",
+  "resume": "재개",
+  "reset": "초기화",
+  "completed": "집중 완료 횟수",
+  "focusDone": "집중 시간이 끝났습니다",
+  "breakDone": "휴식 시간이 끝났습니다",
+  "durations": "시간 설정(분)",
+  "durationError": "1부터 99까지의 정수를 입력하세요.",
+  "locked": "모드나 시간을 바꾸려면 타이머를 초기화하세요.",
+  "sound": "시간이 끝나면 알림음 재생",
+  "silent": "알림음을 재생할 수 없습니다. 브라우저 탭 제목에서 남은 시간을 확인하세요."
+}

@@ -80082,6 +80082,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pomodoro-timer",
+    category: "time",
+    icon: "timer",
+    tags: [
+      "pomodoro",
+      "focus timer",
+      "study timer",
+      "short break",
+      "long break",
+      "productivity",
+      "time management",
+    ],
+    locales: {
+      ar: {
+        name: "مؤقّت بومودورو",
+        description:
+          "ابدأ جلسة تركيز مدتها 25 دقيقة للدراسة أو العمل. اضبط مدة الجلسات والاستراحات القصيرة، وخذ استراحة طويلة بعد إكمال أربع جلسات تركيز.",
+      },
+      de: {
+        name: "Pomodoro-Timer",
+        description:
+          "Lerne oder arbeite 25 Minuten konzentriert und mach dann 5 Minuten Pause. Nach vier Fokusphasen hast du 15 Minuten frei. Alle Zeiten sind einstellbar.",
+      },
+      en: {
+        name: "Pomodoro Timer",
+        description:
+          "Start a 25-minute focus timer for study or work. Set your own session lengths, take short breaks and get a long break after four completed focus sessions.",
+      },
+      es: {
+        name: "Temporizador Pomodoro",
+        description:
+          "Estudia o trabaja en sesiones de 25 minutos con descansos cortos y uno largo después de cuatro sesiones. Ajusta la duración de cada intervalo a tu ritmo.",
+      },
+      fr: {
+        name: "Minuteur Pomodoro",
+        description:
+          "Étudiez ou travaillez par séances de 25 minutes avec de courtes pauses et une pause longue après quatre séances. Adaptez la durée des séances et des pauses à votre rythme.",
+      },
+      he: {
+        name: "טיימר פומודורו",
+        description:
+          "התחילו ב־25 דקות של ריכוז בלימודים או בעבודה. כוונו את משך הסבבים וההפסקות הקצרות וצאו להפסקה ארוכה אחרי ארבעה סבבים מלאים.",
+      },
+      hi: {
+        name: "पोमोडोरो टाइमर",
+        description:
+          "पढ़ाई या काम पर ध्यान लगाने के लिए 25 मिनट का टाइमर शुरू करें। फ़ोकस सेशन और ब्रेक की अवधि तय करें। बीच में छोटे ब्रेक लें और चार सेशन पूरे होने पर लंबा ब्रेक लें।",
+      },
+      id: {
+        name: "Timer Pomodoro",
+        description:
+          "Mulai sesi fokus 25 menit untuk belajar atau bekerja. Atur durasi tiap sesi, ambil rehat singkat di antaranya, lalu nikmati rehat panjang setelah empat sesi fokus selesai.",
+      },
+      it: {
+        name: "Timer Pomodoro",
+        description:
+          "Studia o lavora in sessioni di 25 minuti con pause brevi e una pausa lunga dopo quattro sessioni. Personalizza la durata delle sessioni e delle pause.",
+      },
+      ja: {
+        name: "ポモドーロタイマー",
+        description:
+          "勉強や仕事に25分集中したら、5分間の小休憩。4回集中したあとは15分間の長い休憩が取れます。集中時間と休憩時間を自由に設定できるオンラインタイマーです。",
+      },
+      ko: {
+        name: "포모도로 타이머",
+        description:
+          "공부나 업무에 25분간 집중하고 5분간 쉬어 보세요. 집중을 4회 마치면 15분간 긴 휴식을 갖습니다. 집중 시간과 짧은 휴식, 긴 휴식 시간을 각각 조절할 수 있습니다.",
+      },
+      ms: {
+        name: "Pemasa Pomodoro",
+        description:
+          "Mulakan sesi fokus 25 minit untuk belajar atau bekerja. Tetapkan tempoh setiap sesi, berehat sebentar antara sesi dan ambil rehat panjang selepas empat sesi fokus.",
+      },
+      nl: {
+        name: "Pomodoro-timer",
+        description:
+          "Werk of studeer 25 minuten en neem 5 minuten pauze. Na vier focussessies krijg je een lange pauze van 15 minuten. Pas de tijden zelf aan.",
+      },
+      no: {
+        name: "Pomodoro-timer",
+        description:
+          "Jobb eller studer i 25 minutter og ta 5 minutter pause. Etter fire arbeidsøkter får du en lang pause på 15 minutter. Du kan justere alle tidene.",
+      },
+      pl: {
+        name: "Timer Pomodoro",
+        description:
+          "Ustaw 25 minut na naukę lub pracę w skupieniu. Dostosuj czas sesji i krótkich przerw. Po czterech ukończonych sesjach zrób długą przerwę.",
+      },
+      pt: {
+        name: "Temporizador Pomodoro",
+        description:
+          "Estude ou trabalhe em sessões de foco de 25 minutos, com pausas curtas e uma pausa longa após quatro sessões. Ajuste a duração das sessões e das pausas.",
+      },
+      ru: {
+        name: "Таймер Помодоро",
+        description:
+          "Запустите таймер на 25 минут для работы или учёбы. Настройте длительность сессий и коротких перерывов. После четырёх рабочих сессий сделайте длинный перерыв.",
+      },
+      sv: {
+        name: "Pomodorotimer",
+        description:
+          "Plugga eller arbeta i 25 minuter och ta 5 minuters paus. Efter fyra fokuspass får du en lång paus på 15 minuter. Du kan ändra alla tider.",
+      },
+      th: {
+        name: "ตัวจับเวลา Pomodoro",
+        description:
+          "จับเวลาอ่านหนังสือหรือทำงานรอบละ 25 นาที สลับกับพักสั้น 5 นาที เมื่อโฟกัสครบ 4 รอบจะได้พักยาว 15 นาที ปรับเวลาโฟกัสและเวลาพักได้ตามต้องการ",
+      },
+      tr: {
+        name: "Pomodoro Sayacı",
+        description:
+          "Ders veya iş için 25 dakikalık Pomodoro sayacını başlatın. Çalışma ve mola sürelerini ayarlayın. Dört seansı tamamladıktan sonra uzun bir mola verin.",
+      },
+      vi: {
+        name: "Đồng hồ Pomodoro",
+        description:
+          "Bắt đầu phiên tập trung 25 phút để học tập hoặc làm việc. Tùy chỉnh thời lượng từng phiên, nghỉ ngắn giữa các phiên và nghỉ dài sau khi hoàn thành bốn phiên tập trung.",
+      },
+      "zh-CN": {
+        name: "番茄钟",
+        description:
+          "用在线番茄钟专注学习或工作 25 分钟，再休息 5 分钟。每完成 4 轮专注，就可以休息 15 分钟。专注和休息时长都能自定义。",
+      },
+      "zh-TW": {
+        name: "番茄鐘",
+        description:
+          "用線上番茄鐘專心讀書或工作 25 分鐘，再休息 5 分鐘。每完成 4 回合就能休息 15 分鐘，也可以自訂專注和休息時間。",
+      },
+    },
+  },
+  {
     slug: "port-number-lookup",
     category: "network",
     icon: "network",

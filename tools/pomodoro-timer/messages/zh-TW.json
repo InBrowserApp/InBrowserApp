@@ -1,0 +1,17 @@
+{
+  "focus": "專注",
+  "shortBreak": "短休息",
+  "longBreak": "長休息",
+  "start": "開始",
+  "pause": "暫停",
+  "resume": "繼續",
+  "reset": "重置",
+  "completed": "已完成的專注回合",
+  "focusDone": "本回合專注完成",
+  "breakDone": "休息結束",
+  "durations": "時間設定（分鐘）",
+  "durationError": "請輸入 1 到 99 之間的整數。",
+  "locked": "請先重置計時器，再切換模式或調整時間。",
+  "sound": "時間到時播放提示音",
+  "silent": "無法播放提示音。請查看瀏覽器分頁標題中的倒數時間。"
+}

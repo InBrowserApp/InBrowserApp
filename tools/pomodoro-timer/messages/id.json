@@ -1,0 +1,17 @@
+{
+  "focus": "Fokus",
+  "shortBreak": "Rehat singkat",
+  "longBreak": "Rehat panjang",
+  "start": "Mulai",
+  "pause": "Jeda",
+  "resume": "Lanjutkan",
+  "reset": "Atur ulang",
+  "completed": "Sesi fokus selesai",
+  "focusDone": "Waktu fokus habis",
+  "breakDone": "Waktu rehat selesai",
+  "durations": "Durasi dalam menit",
+  "durationError": "Masukkan bilangan bulat dari 1 hingga 99.",
+  "locked": "Atur ulang timer untuk mengganti sesi atau mengubah durasinya.",
+  "sound": "Bunyikan alarm saat waktu habis",
+  "silent": "Suara tidak tersedia. Lihat timer di judul tab."
+}

@@ -189,6 +189,7 @@ export {
   SunMoon,
   Text,
   TextWrap,
+  Timer,
   Trash2,
   TriangleAlert,
   Video,

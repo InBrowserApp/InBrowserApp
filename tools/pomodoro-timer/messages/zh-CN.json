@@ -1,0 +1,17 @@
+{
+  "focus": "专注",
+  "shortBreak": "短休息",
+  "longBreak": "长休息",
+  "start": "开始",
+  "pause": "暂停",
+  "resume": "继续",
+  "reset": "重置",
+  "completed": "已完成的专注轮数",
+  "focusDone": "本轮专注已完成",
+  "breakDone": "休息结束",
+  "durations": "时长（分钟）",
+  "durationError": "请输入 1 到 99 之间的整数。",
+  "locked": "请先重置计时器，再切换模式或调整时长。",
+  "sound": "时间到时播放提示音",
+  "silent": "无法播放提示音。请查看浏览器标签页标题中的倒计时。"
+}

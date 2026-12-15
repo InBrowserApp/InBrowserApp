@@ -57134,6 +57134,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pomodoro-timer",
+    language: "ar",
+  },
+  {
+    slug: "pomodoro-timer",
+    language: "de",
+  },
+  {
+    slug: "pomodoro-timer",
+    language: "en",
+  },
+  {
+    slug: "pomodoro-timer",
+    language: "es",
+  },
+  {
+    slug: "pomodoro-timer",
+    language: "fr",
+  },
+  {
+    slug: "pomodoro-timer",
+    language: "he",
+  },
+  {
+    slug: "pomodoro-timer",
+    language: "hi",
+  },
+  {
+    slug: "pomodoro-timer",
+    language: "id",
+  },
+  {
+    slug: "pomodoro-timer",
+    language: "it",
+  },
+  {
+    slug: "pomodoro-timer",
+    language: "ja",
+  },
+  {
+    slug: "pomodoro-timer",
+    language: "ko",
+  },
+  {
+    slug: "pomodoro-timer",
+    language: "ms",
+  },
+  {
+    slug: "pomodoro-timer",
+    language: "nl",
+  },
+  {
+    slug: "pomodoro-timer",
+    language: "no",
+  },
+  {
+    slug: "pomodoro-timer",
+    language: "pl",
+  },
+  {
+    slug: "pomodoro-timer",
+    language: "pt",
+  },
+  {
+    slug: "pomodoro-timer",
+    language: "ru",
+  },
+  {
+    slug: "pomodoro-timer",
+    language: "sv",
+  },
+  {
+    slug: "pomodoro-timer",
+    language: "th",
+  },
+  {
+    slug: "pomodoro-timer",
+    language: "tr",
+  },
+  {
+    slug: "pomodoro-timer",
+    language: "vi",
+  },
+  {
+    slug: "pomodoro-timer",
+    language: "zh-CN",
+  },
+  {
+    slug: "pomodoro-timer",
+    language: "zh-TW",
+  },
+  {
     slug: "port-number-lookup",
     language: "ar",
   },
