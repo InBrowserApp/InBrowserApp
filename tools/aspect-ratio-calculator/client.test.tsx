@@ -16,9 +16,12 @@ function edit(name: string, value: string) {
 test("preserves the last edited side through presets, rounding and swaps", () => {
   render(<AspectRatioCalculator lang="en" messages={m} />)
   expect(screen.getByText("1280 × 720 px")).toBeTruthy()
+  fireEvent.click(screen.getByRole("button", { name: "16:9" }))
+  expect(input(m.width).value).toBe("1920")
+  expect(input(m.height).value).toBe("1080")
   edit(m.newWidth, "1000")
   expect(input(m.newHeight).value).toBe("563")
-  expect(screen.getByText(m.rounded)).toBeTruthy()
+  expect(screen.getByText(m.rounded).getAttribute("role")).toBe("status")
   fireEvent.click(screen.getByRole("button", { name: "1:1" }))
   expect(input(m.newHeight).value).toBe("1000")
   expect(screen.queryByText(m.rounded)).toBeNull()

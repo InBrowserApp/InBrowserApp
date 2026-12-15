@@ -9,7 +9,14 @@ import type english from "./messages/en.json"
 
 export type Messages = typeof english
 
-const presets = ["16:9", "4:3", "3:2", "1:1", "4:5", "9:16"] as const
+const presets = [
+  ["16", "9"],
+  ["4", "3"],
+  ["3", "2"],
+  ["1", "1"],
+  ["4", "5"],
+  ["9", "16"],
+] as const
 type Side = "width" | "height"
 
 function Frame({ width, height }: { width: bigint; height: bigint }) {
@@ -107,8 +114,8 @@ export default function AspectRatioCalculator({
 
   return (
     <div className="grid gap-4 md:grid-cols-2">
-      <div className="grid min-w-0 content-start gap-5 rounded-xl border bg-card p-4 sm:p-5">
-        <fieldset className="min-w-0">
+      <div className="grid min-w-0 content-start gap-4 rounded-xl border bg-card p-4 sm:p-5">
+        <fieldset className="min-w-0 border-b pb-5">
           <legend className="mb-3 font-medium">{m.source}</legend>
           <div className="grid grid-cols-[1fr_auto_1fr] gap-2">
             {field("width")}
@@ -128,30 +135,31 @@ export default function AspectRatioCalculator({
             {field("height")}
           </div>
           <div className="mt-3 grid max-w-xs grid-cols-6 gap-1 sm:gap-2">
-            {presets.map((preset) => (
-              <Button
-                key={preset}
-                type="button"
-                size="sm"
-                className="h-9 px-0"
-                variant={label === preset ? "default" : "outline"}
-                dir="ltr"
-                aria-pressed={label === preset}
-                onClick={() => {
-                  const [w, h] = preset.split(":")
-                  setSource({ width: w!, height: h! })
-                }}
-              >
-                {preset}
-              </Button>
-            ))}
+            {presets.map(([width, height]) => {
+              const preset = `${width}:${height}`
+              const selected = label === preset
+              return (
+                <Button
+                  key={preset}
+                  type="button"
+                  size="sm"
+                  className="h-9 px-0"
+                  variant={selected ? "default" : "outline"}
+                  dir="ltr"
+                  aria-pressed={selected}
+                  onClick={() => {
+                    if (!selected) setSource({ width, height })
+                  }}
+                >
+                  {preset}
+                </Button>
+              )
+            })}
           </div>
         </fieldset>
-        <fieldset className="min-w-0 border-t pt-4">
-          <legend className="float-start mb-3 w-full font-medium">
-            {m.target}
-          </legend>
-          <div className="clear-both grid grid-cols-[1fr_auto_1fr] gap-2">
+        <fieldset className="min-w-0">
+          <legend className="mb-3 font-medium">{m.target}</legend>
+          <div className="grid grid-cols-[1fr_auto_1fr] gap-2">
             {field("width", true)}
             <X
               aria-hidden="true"
@@ -159,7 +167,9 @@ export default function AspectRatioCalculator({
             />
             {field("height", true)}
           </div>
-          <p className="mt-2 text-sm text-muted-foreground">{m.hint}</p>
+          <p role="status" className="mt-2 text-sm text-muted-foreground">
+            {size?.rounded ? m.rounded : m.hint}
+          </p>
         </fieldset>
       </div>
       <div className="flex min-w-0 flex-col gap-3 rounded-xl border bg-card p-4 sm:p-5">
@@ -195,9 +205,6 @@ export default function AspectRatioCalculator({
             failedLabel={m.copyFailed}
           />
         </div>
-        {size?.rounded && (
-          <p className="text-sm text-muted-foreground">{m.rounded}</p>
-        )}
       </div>
     </div>
   )
