@@ -615,6 +615,7 @@
     "@tool/pdf-to-pdfa-converter": "workspace:*",
     "@tool/pdf-viewer": "workspace:*",
     "@tool/pdf-watermark": "workspace:*",
+    "@tool/percentage-calculator": "workspace:*",
     "@tool/percentage-change-calculator": "workspace:*",
     "@tool/periodic-table": "workspace:*",
     "@tool/pgp-key-generator": "workspace:*",

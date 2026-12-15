@@ -3044,6 +3044,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Калькулятор процентов",
+    slug: "percentage-calculator",
+  },
+  {
+    category: "math",
     name: "Калькулятор изменения в процентах",
     slug: "percentage-change-calculator",
   },

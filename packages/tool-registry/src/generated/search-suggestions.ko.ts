@@ -3044,6 +3044,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "퍼센트 계산기",
+    slug: "percentage-calculator",
+  },
+  {
+    category: "math",
     name: "증감률 계산기",
     slug: "percentage-change-calculator",
   },

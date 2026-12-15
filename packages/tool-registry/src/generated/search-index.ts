@@ -78374,6 +78374,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "percentage-calculator",
+    category: "math",
+    secondaryCategories: ["finance"],
+    icon: "percent",
+    tags: [
+      "percentage",
+      "percent calculator",
+      "percent of",
+      "what percentage",
+      "part of a whole",
+      "reverse percentage",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة النسبة المئوية",
+        description:
+          "احسب النسبة المئوية لعدد من عدد آخر، أو أوجد قيمة نسبة مئوية من عدد، أو احسب الكل من الجزء ونسبته. اطّلع على طريقة الحساب وانسخ النتيجة.",
+      },
+      de: {
+        name: "Prozentrechner",
+        description:
+          "Berechne den Prozentsatz, den Prozentwert oder den Grundwert aus den beiden anderen Werten. Sieh dir den Rechenweg an und kopiere das Ergebnis.",
+      },
+      en: {
+        name: "Percentage Calculator",
+        description:
+          "Calculate a percentage of a number or find what percent one number is of another. Use the reverse percentage formula to find the original total.",
+      },
+      es: {
+        name: "Calculadora de porcentajes",
+        description:
+          "Calcula qué porcentaje representa un número respecto a otro. Si ya conoces el porcentaje, halla la parte o el total. Consulta la fórmula y copia el resultado.",
+      },
+      fr: {
+        name: "Calculateur de pourcentage",
+        description:
+          "Calculez un pourcentage à partir de deux nombres ou utilisez un pourcentage connu pour retrouver la part ou le total. Consultez la formule et copiez le résultat.",
+      },
+      he: {
+        name: "מחשבון אחוזים",
+        description:
+          "בדקו כמה אחוזים מספר אחד מהווה מתוך מספר אחר, חשבו אחוז ממספר או מצאו את השלם לפי החלק והאחוז. הציגו את הנוסחה והעתיקו את התוצאה.",
+      },
+      hi: {
+        name: "प्रतिशत कैलकुलेटर",
+        description:
+          "जानें कि एक संख्या दूसरी संख्या का कितने प्रतिशत है। किसी संख्या का दिया हुआ प्रतिशत निकालें या हिस्से और उसके प्रतिशत से कुल मान पता करें। फ़ॉर्मूला देखें और नतीजा कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Persen",
+        description:
+          "Hitung berapa persen suatu bagian dari total, cari nilai bagian, atau tentukan total dari bagian dan persentasenya. Lihat rumus dan salin hasilnya.",
+      },
+      it: {
+        name: "Calcolo percentuale",
+        description:
+          "Calcola quale percentuale del totale rappresenta una parte. Se conosci la percentuale, puoi trovare la parte o il totale. Controlla la formula e copia il risultato.",
+      },
+      ja: {
+        name: "パーセント計算ツール",
+        description:
+          "全体に占める割合や、指定した割合に当たる値を計算します。部分の値と割合から全体を逆算することもできます。計算式を確認して結果をコピーできます。",
+      },
+      ko: {
+        name: "퍼센트 계산기",
+        description:
+          "한 수가 다른 수의 몇 퍼센트인지 계산하세요. 전체 값과 백분율로 부분 값을 구하거나, 부분 값과 백분율로 전체 값을 역산하세요. 계산식 확인과 결과 복사도 가능합니다.",
+      },
+      ms: {
+        name: "Kalkulator Peratus",
+        description:
+          "Kira peratusan sesuatu bahagian daripada jumlah keseluruhan, nilai bahagian atau jumlah asal berdasarkan peratusan. Lihat formula dan salin hasilnya.",
+      },
+      nl: {
+        name: "Procenten berekenen",
+        description:
+          "Bereken hoeveel procent het ene getal van het andere is, welk deel bij een percentage hoort of hoe groot het totaal is. Bekijk de formule en kopieer de uitkomst.",
+      },
+      no: {
+        name: "Prosentkalkulator",
+        description:
+          "Finn ut hvor mange prosent et tall utgjør av et annet, regn ut en prosentandel av et tall eller finn totalen. Se formelen og kopier resultatet.",
+      },
+      pl: {
+        name: "Kalkulator procentowy",
+        description:
+          "Sprawdź, jakim procentem jednej liczby jest druga. Oblicz procent z liczby lub znajdź całość na podstawie części i jej udziału procentowego. Zobacz wzór i skopiuj wynik.",
+      },
+      pt: {
+        name: "Calculadora de porcentagem",
+        description:
+          "Calcule a porcentagem que uma parte representa do total. Se já souber a porcentagem, descubra a parte ou o total. Confira a fórmula e copie o resultado.",
+      },
+      ru: {
+        name: "Калькулятор процентов",
+        description:
+          "Узнайте, сколько процентов одно число составляет от другого, найдите процент от числа или целое по части и её проценту. Посмотрите формулу и скопируйте результат.",
+      },
+      sv: {
+        name: "Procenträknare",
+        description:
+          "Räkna ut hur många procent ett tal är av ett annat. Du kan också beräkna delen eller det hela om du vet andelen i procent. Se formeln och kopiera resultatet.",
+      },
+      th: {
+        name: "เครื่องคำนวณเปอร์เซ็นต์",
+        description:
+          "คำนวณว่าจำนวนหนึ่งคิดเป็นกี่เปอร์เซ็นต์ของอีกจำนวนหนึ่ง หาส่วนย่อยจากร้อยละ หรือหาจำนวนทั้งหมดจากส่วนย่อยและร้อยละ ดูสูตรและคัดลอกผลลัพธ์ได้",
+      },
+      tr: {
+        name: "Yüzde Hesaplayıcı",
+        description:
+          "Bir sayının diğerinin yüzde kaçı olduğunu bulun. Bir sayının belirli bir yüzdesini veya parça ve yüzdeden bütünü hesaplayın. Formülü görün ve sonucu kopyalayın.",
+      },
+      vi: {
+        name: "Tính phần trăm",
+        description:
+          "Tính xem một số chiếm bao nhiêu phần trăm của số khác, tìm giá trị của một phần hoặc tính tổng khi biết tỷ lệ phần trăm. Xem công thức và sao chép kết quả.",
+      },
+      "zh-CN": {
+        name: "百分比计算器",
+        description:
+          "计算一个数占另一个数的百分之几，或根据百分比求出部分量、反推总量。可查看计算公式并复制结果。",
+      },
+      "zh-TW": {
+        name: "百分比計算機",
+        description:
+          "計算一個數佔另一個數的百分之幾，或根據百分比求出部分量、回推總量。可查看計算公式並複製結果。",
+      },
+    },
+  },
+  {
     slug: "percentage-change-calculator",
     category: "math",
     secondaryCategories: ["finance"],

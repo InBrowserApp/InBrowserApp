@@ -1,0 +1,14 @@
+{
+  "find": "Finn",
+  "percent": "Prosent",
+  "part": "Delen",
+  "whole": "Totalen",
+  "rate": "Prosentsats (%)",
+  "invalid": "Skriv inn et gyldig tall.",
+  "tooLong": "Maks {limit} tegn per verdi.",
+  "zeroWhole": "Du kan ikke finne prosenten når totalen er null.",
+  "zeroPercent": "Du kan ikke finne totalen når prosentsatsen er null.",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere"
+}

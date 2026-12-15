@@ -3044,6 +3044,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Tính phần trăm",
+    slug: "percentage-calculator",
+  },
+  {
+    category: "math",
     name: "Tính phần trăm tăng giảm",
     slug: "percentage-change-calculator",
   },

@@ -1,0 +1,14 @@
+{
+  "find": "Cần tính",
+  "percent": "Phần trăm",
+  "part": "Một phần",
+  "whole": "Tổng",
+  "rate": "Tỷ lệ (%)",
+  "invalid": "Nhập một số hợp lệ.",
+  "tooLong": "Nhập tối đa {limit} ký tự cho mỗi giá trị.",
+  "zeroWhole": "Nhập tổng khác 0 để tính tỷ lệ phần trăm.",
+  "zeroPercent": "Nhập tỷ lệ khác 0% để tính tổng.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không sao chép được"
+}

@@ -3044,6 +3044,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณเปอร์เซ็นต์",
+    slug: "percentage-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณเปอร์เซ็นต์การเปลี่ยนแปลง",
     slug: "percentage-change-calculator",
   },

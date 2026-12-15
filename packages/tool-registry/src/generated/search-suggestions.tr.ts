@@ -3044,6 +3044,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Yüzde Hesaplayıcı",
+    slug: "percentage-calculator",
+  },
+  {
+    category: "math",
     name: "Yüzde Değişim Hesaplayıcı",
     slug: "percentage-change-calculator",
   },

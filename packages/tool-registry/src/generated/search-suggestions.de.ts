@@ -3044,6 +3044,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Prozentrechner",
+    slug: "percentage-calculator",
+  },
+  {
+    category: "math",
     name: "Prozentuale Veränderung berechnen",
     slug: "percentage-change-calculator",
   },

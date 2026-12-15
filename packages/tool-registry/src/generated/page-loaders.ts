@@ -751,6 +751,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pdf-to-pdfa-converter": () => import("@tool/pdf-to-pdfa-converter/page"),
   "pdf-viewer": () => import("@tool/pdf-viewer/page"),
   "pdf-watermark": () => import("@tool/pdf-watermark/page"),
+  "percentage-calculator": () => import("@tool/percentage-calculator/page"),
   "percentage-change-calculator": () =>
     import("@tool/percentage-change-calculator/page"),
   "periodic-table": () => import("@tool/periodic-table/page"),

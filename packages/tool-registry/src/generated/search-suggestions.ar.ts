@@ -3044,6 +3044,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة النسبة المئوية",
+    slug: "percentage-calculator",
+  },
+  {
+    category: "math",
     name: "حاسبة التغيّر المئوي",
     slug: "percentage-change-calculator",
   },
