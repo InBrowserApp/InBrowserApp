@@ -154,6 +154,7 @@ export {
   Pause,
   Percent,
   Piano,
+  Palette,
   Paintbrush,
   PaintBucket,
   Phone,

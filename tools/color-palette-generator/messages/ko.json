@@ -1,0 +1,19 @@
+{
+  "base": "기본 색상",
+  "picker": "기본 색상 선택",
+  "random": "무작위 색상",
+  "scheme": "배색",
+  "analogous": "유사색",
+  "complementary": "보색",
+  "split": "분할 보색",
+  "triadic": "삼각 배색",
+  "square": "사각 배색",
+  "mono": "단색",
+  "invalid": "3자리 또는 6자리 16진수를 입력하세요. 예: #3366CC",
+  "merged": "현재 채도나 명도에서 일부 색상이 같습니다. 더 선명한 기본 색상이나 단색 팔레트를 사용해 보세요.",
+  "copy": "색상 복사",
+  "copyHex": "HEX 목록 복사",
+  "copyCSS": "CSS 변수 복사",
+  "copied": "복사됨",
+  "failed": "복사 실패"
+}

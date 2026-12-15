@@ -1,0 +1,19 @@
+{
+  "base": "基礎色",
+  "picker": "選擇基礎色",
+  "random": "隨機色彩",
+  "scheme": "配色方案",
+  "analogous": "類似色",
+  "complementary": "互補色",
+  "split": "分裂互補色",
+  "triadic": "三角配色",
+  "square": "正方形配色",
+  "mono": "單色",
+  "invalid": "請輸入 3 位或 6 位十六進位數字，例如 #3366CC。",
+  "merged": "在目前飽和度或明度下，部分色彩相同。請嘗試更鮮豔的基礎色或單色方案。",
+  "copy": "複製色彩",
+  "copyHex": "複製 HEX 清單",
+  "copyCSS": "複製 CSS 變數",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}

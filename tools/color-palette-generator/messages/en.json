@@ -1,0 +1,19 @@
+{
+  "base": "Base color",
+  "picker": "Pick a base color",
+  "random": "Random color",
+  "scheme": "Color scheme",
+  "analogous": "Analogous",
+  "complementary": "Complementary",
+  "split": "Split complementary",
+  "triadic": "Triadic",
+  "square": "Square",
+  "mono": "Monochromatic",
+  "invalid": "Enter 3 or 6 hexadecimal digits, for example #3366CC.",
+  "merged": "Some colors coincide at this saturation or lightness. Try a more vivid base or a monochromatic palette.",
+  "copy": "Copy color",
+  "copyHex": "Copy HEX list",
+  "copyCSS": "Copy CSS variables",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

@@ -1,0 +1,19 @@
+{
+  "base": "Màu cơ sở",
+  "picker": "Chọn màu cơ sở",
+  "random": "Màu ngẫu nhiên",
+  "scheme": "Kiểu phối màu",
+  "analogous": "Tương đồng",
+  "complementary": "Bổ túc",
+  "split": "Bổ túc xen kẽ",
+  "triadic": "Bộ ba",
+  "square": "Hình vuông",
+  "mono": "Đơn sắc",
+  "invalid": "Nhập 3 hoặc 6 chữ số thập lục phân, ví dụ #3366CC.",
+  "merged": "Một số màu trùng nhau ở độ bão hòa hoặc độ sáng này. Hãy thử màu cơ sở rực hơn hoặc bảng màu đơn sắc.",
+  "copy": "Sao chép màu",
+  "copyHex": "Sao chép danh sách HEX",
+  "copyCSS": "Sao chép biến CSS",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép không thành công"
+}

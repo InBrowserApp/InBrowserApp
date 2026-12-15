@@ -1,0 +1,19 @@
+{
+  "base": "Grundfarbe",
+  "picker": "Grundfarbe auswählen",
+  "random": "Zufallsfarbe",
+  "scheme": "Farbschema",
+  "analogous": "Analog",
+  "complementary": "Komplementär",
+  "split": "Geteilt komplementär",
+  "triadic": "Triadisch",
+  "square": "Quadratisch",
+  "mono": "Monochromatisch",
+  "invalid": "Gib 3 oder 6 Hexadezimalziffern ein, zum Beispiel #3366CC.",
+  "merged": "Einige Farben fallen bei dieser Sättigung oder Helligkeit zusammen. Probiere eine kräftigere Grundfarbe oder eine monochromatische Palette.",
+  "copy": "Farbe kopieren",
+  "copyHex": "HEX-Liste kopieren",
+  "copyCSS": "CSS-Variablen kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

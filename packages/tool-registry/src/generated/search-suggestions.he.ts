@@ -754,6 +754,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "מחולל פלטות צבעים",
+    slug: "color-palette-generator",
+  },
+  {
+    category: "web",
     name: "בוחר צבעים",
     slug: "color-picker",
   },

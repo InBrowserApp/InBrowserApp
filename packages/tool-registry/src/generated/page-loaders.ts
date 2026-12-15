@@ -199,6 +199,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "color-contrast-checker": () => import("@tool/color-contrast-checker/page"),
   "color-contrast-matrix": () => import("@tool/color-contrast-matrix/page"),
   "color-converter": () => import("@tool/color-converter/page"),
+  "color-palette-generator": () => import("@tool/color-palette-generator/page"),
   "color-picker": () => import("@tool/color-picker/page"),
   "comic-image-extractor": () => import("@tool/comic-image-extractor/page"),
   "compare-excel-csv": () => import("@tool/compare-excel-csv/page"),

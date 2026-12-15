@@ -1,0 +1,19 @@
+{
+  "base": "Warna asas",
+  "picker": "Pilih warna asas",
+  "random": "Warna rawak",
+  "scheme": "Skema warna",
+  "analogous": "Analog",
+  "complementary": "Pelengkap",
+  "split": "Pelengkap terpisah",
+  "triadic": "Triadik",
+  "square": "Segi empat sama",
+  "mono": "Monokromatik",
+  "invalid": "Masukkan 3 atau 6 digit perenambelasan, contohnya #3366CC.",
+  "merged": "Sesetengah warna sama pada ketepuan atau kecerahan ini. Cuba warna asas lebih terang atau palet monokromatik.",
+  "copy": "Salin warna",
+  "copyHex": "Salin senarai HEX",
+  "copyCSS": "Salin pemboleh ubah CSS",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

@@ -754,6 +754,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "색상 팔레트 생성기",
+    slug: "color-palette-generator",
+  },
+  {
+    category: "web",
     name: "색상 선택기",
     slug: "color-picker",
   },
