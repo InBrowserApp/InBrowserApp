@@ -1,0 +1,15 @@
+{
+  "estimate": "Skala anggaran. Tentukur dahulu untuk ukuran yang lebih tepat.",
+  "calibrated": "Skala kad telah digunakan. Tentukur semula selepas menukar zum atau skrin.",
+  "calibrate": "Tentukur dengan kad",
+  "reset": "Tetapkan semula skala",
+  "measure": "Sejajarkan satu hujung dengan sifar. Seret penanda ke hujung yang satu lagi.",
+  "marker": "Penanda ukuran",
+  "align": "Sejajarkan sisi pendek kad bank standard dengan sifar. Gerakkan penanda ke hujung satu lagi sisi itu (53.98 mm).",
+  "edge": "Sisi kad",
+  "apply": "Gunakan skala",
+  "cancel": "Batal",
+  "short": "Rujukan terlalu pendek. Sejajarkan seluruh sisi pendek kad atau kecilkan zum pelayar.",
+  "less": "Gerak satu piksel ke kiri",
+  "more": "Gerak satu piksel ke kanan"
+}

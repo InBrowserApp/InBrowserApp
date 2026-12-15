@@ -2868,6 +2868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-piano",
   },
   {
+    category: "device",
+    name: "Çevrimiçi Cetvel",
+    slug: "online-ruler",
+  },
+  {
     category: "video",
     name: "Çevrimiçi Teleprompter",
     slug: "online-teleprompter",

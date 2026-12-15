@@ -2868,6 +2868,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-piano",
   },
   {
+    category: "device",
+    name: "مسطرة على الإنترنت",
+    slug: "online-ruler",
+  },
+  {
     category: "video",
     name: "ملقّن النصوص عبر الإنترنت",
     slug: "online-teleprompter",

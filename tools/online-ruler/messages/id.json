@@ -1,0 +1,15 @@
+{
+  "estimate": "Skala perkiraan. Kalibrasi dahulu agar pengukuran lebih mendekati ukuran sebenarnya.",
+  "calibrated": "Skala kartu diterapkan. Kalibrasi ulang setelah mengubah zoom atau layar.",
+  "calibrate": "Kalibrasi dengan kartu",
+  "reset": "Atur ulang skala",
+  "measure": "Sejajarkan satu ujung dengan nol. Seret penanda ke ujung lainnya.",
+  "marker": "Penanda pengukuran",
+  "align": "Sejajarkan sisi pendek kartu bank standar dengan nol. Pindahkan penanda ke ujung lain sisi tersebut (53.98 mm).",
+  "edge": "Sisi kartu",
+  "apply": "Terapkan skala",
+  "cancel": "Batal",
+  "short": "Acuan terlalu pendek. Sejajarkan seluruh sisi pendek kartu atau perkecil zoom browser.",
+  "less": "Geser satu piksel ke kiri",
+  "more": "Geser satu piksel ke kanan"
+}

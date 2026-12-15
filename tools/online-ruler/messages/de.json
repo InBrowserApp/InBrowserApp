@@ -1,0 +1,15 @@
+{
+  "estimate": "Ungefähre Skala. Kalibriere zuerst für eine genauere Messung.",
+  "calibrated": "Kartenskala angewendet. Nach Zoom- oder Bildschirmwechsel erneut kalibrieren.",
+  "calibrate": "Mit Karte kalibrieren",
+  "reset": "Skala zurücksetzen",
+  "measure": "Richte ein Ende an null aus. Ziehe die Markierung zum anderen Ende.",
+  "marker": "Messmarkierung",
+  "align": "Richte die kurze Kante einer üblichen Bankkarte an null aus. Bewege die Markierung zum anderen Ende dieser Kante (53,98 mm).",
+  "edge": "Kartenkante",
+  "apply": "Skala anwenden",
+  "cancel": "Abbrechen",
+  "short": "Die Referenz ist zu kurz. Richte die gesamte kurze Kartenkante aus oder verringere den Browser-Zoom.",
+  "less": "Ein Pixel nach links",
+  "more": "Ein Pixel nach rechts"
+}

@@ -73889,6 +73889,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "online-ruler",
+    category: "device",
+    icon: "ruler",
+    tags: [
+      "online ruler",
+      "actual size ruler",
+      "screen ruler",
+      "virtual ruler",
+      "centimeter",
+      "millimeter",
+      "inches",
+      "card calibration",
+    ],
+    locales: {
+      ar: {
+        name: "مسطرة على الإنترنت",
+        description:
+          "قس الأشياء الصغيرة على الشاشة بالسنتيمتر والمليمتر والبوصة. عاير المسطرة بالحافة القصيرة لبطاقة قياسية، ثم اسحب المؤشر لقراءة الطول.",
+      },
+      de: {
+        name: "Online-Lineal",
+        description:
+          "Miss kleine Gegenstände auf dem Bildschirm in Zentimetern, Millimetern und Zoll. Kalibriere mit der kurzen Kante einer Standardkarte und ziehe die Markierung, um die Länge abzulesen.",
+      },
+      en: {
+        name: "Online Ruler",
+        description:
+          "Measure small objects on screen in centimeters, millimeters and inches. Calibrate with the short edge of a standard card, then drag the marker to read the length.",
+      },
+      es: {
+        name: "Regla online",
+        description:
+          "Mide objetos pequeños en pantalla en centímetros, milímetros y pulgadas. Calibra con el borde corto de una tarjeta estándar y arrastra el marcador para leer la longitud.",
+      },
+      fr: {
+        name: "Règle en ligne",
+        description:
+          "Mesurez de petits objets à l’écran en centimètres, millimètres et pouces. Étalonnez avec le petit côté d’une carte standard, puis déplacez le marqueur pour lire la longueur.",
+      },
+      he: {
+        name: "סרגל מקוון",
+        description:
+          "מדדו חפצים קטנים על המסך בסנטימטרים, מילימטרים ואינצ׳ים. כיילו באמצעות הצלע הקצרה של כרטיס תקני וגררו את הסמן לקריאת האורך.",
+      },
+      hi: {
+        name: "ऑनलाइन रूलर",
+        description:
+          "स्क्रीन पर छोटी वस्तुएँ सेंटीमीटर, मिलीमीटर और इंच में मापें। मानक कार्ड के छोटे किनारे से कैलिब्रेट करें और लंबाई पढ़ने के लिए मार्कर खींचें।",
+      },
+      id: {
+        name: "Penggaris Online",
+        description:
+          "Ukur benda kecil di layar dalam sentimeter, milimeter, dan inci. Kalibrasi dengan sisi pendek kartu standar, lalu seret penanda untuk membaca panjang.",
+      },
+      it: {
+        name: "Righello online",
+        description:
+          "Misura piccoli oggetti sullo schermo in centimetri, millimetri e pollici. Calibra con il lato corto di una carta standard, poi trascina il cursore per leggere la lunghezza.",
+      },
+      ja: {
+        name: "オンライン定規",
+        description:
+          "画面上で小さな物をセンチメートル、ミリメートル、インチで測れます。標準カードの短辺で校正し、マーカーをドラッグして長さを読み取ります。",
+      },
+      ko: {
+        name: "온라인 자",
+        description:
+          "화면에서 작은 물체를 센티미터, 밀리미터, 인치로 측정하세요. 표준 카드의 짧은 변으로 보정한 뒤 표시기를 드래그해 길이를 읽습니다.",
+      },
+      ms: {
+        name: "Pembaris Dalam Talian",
+        description:
+          "Ukur objek kecil pada skrin dalam sentimeter, milimeter dan inci. Tentukur dengan sisi pendek kad standard, kemudian seret penanda untuk membaca panjang.",
+      },
+      nl: {
+        name: "Online liniaal",
+        description:
+          "Meet kleine voorwerpen op het scherm in centimeters, millimeters en inches. Kalibreer met de korte zijde van een standaardpas en versleep de markering om de lengte af te lezen.",
+      },
+      no: {
+        name: "Linjal på nett",
+        description:
+          "Mål små gjenstander på skjermen i centimeter, millimeter og tommer. Kalibrer med kortsiden på et standardkort og dra markøren for å lese av lengden.",
+      },
+      pl: {
+        name: "Linijka online",
+        description:
+          "Mierz małe przedmioty na ekranie w centymetrach, milimetrach i calach. Skalibruj linijkę krótszą krawędzią standardowej karty, a następnie przeciągnij znacznik, aby odczytać długość.",
+      },
+      pt: {
+        name: "Régua online",
+        description:
+          "Meça objetos pequenos na tela em centímetros, milímetros e polegadas. Calibre com o lado curto de um cartão padrão e arraste o marcador para ler o comprimento.",
+      },
+      ru: {
+        name: "Линейка онлайн",
+        description:
+          "Измеряйте небольшие предметы на экране в сантиметрах, миллиметрах и дюймах. Откалибруйте линейку по короткой стороне стандартной карты и перетащите маркер, чтобы узнать длину.",
+      },
+      sv: {
+        name: "Linjal online",
+        description:
+          "Mät små föremål på skärmen i centimeter, millimeter och tum. Kalibrera med kortsidan på ett standardkort och dra markören för att läsa av längden.",
+      },
+      th: {
+        name: "ไม้บรรทัดออนไลน์",
+        description:
+          "วัดสิ่งของขนาดเล็กบนหน้าจอเป็นเซนติเมตร มิลลิเมตร และนิ้ว ปรับเทียบด้วยด้านสั้นของบัตรมาตรฐาน แล้วลากตัวบอกตำแหน่งเพื่ออ่านความยาว",
+      },
+      tr: {
+        name: "Çevrimiçi Cetvel",
+        description:
+          "Küçük nesneleri ekranda santimetre, milimetre ve inç cinsinden ölçün. Standart bir kartın kısa kenarıyla kalibre edin, ardından uzunluğu okumak için işaretçiyi sürükleyin.",
+      },
+      vi: {
+        name: "Thước kẻ trực tuyến",
+        description:
+          "Đo vật nhỏ trên màn hình theo xentimét, milimét và inch. Hiệu chỉnh bằng cạnh ngắn của thẻ chuẩn, rồi kéo điểm đánh dấu để đọc chiều dài.",
+      },
+      "zh-CN": {
+        name: "在线尺子",
+        description:
+          "在屏幕上以厘米、毫米和英寸测量小物件。用标准卡片的短边校准，然后拖动标记读取长度。",
+      },
+      "zh-TW": {
+        name: "線上尺",
+        description:
+          "在螢幕上以公分、毫米和英吋測量小物件。用標準卡片的短邊校準，再拖曳標記讀取長度。",
+      },
+    },
+  },
+  {
     slug: "online-teleprompter",
     category: "video",
     secondaryCategories: ["text"],

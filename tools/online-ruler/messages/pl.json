@@ -1,0 +1,15 @@
+{
+  "estimate": "Skala przybliżona. Najpierw skalibruj linijkę, aby uzyskać dokładniejszy pomiar.",
+  "calibrated": "Zastosowano skalę karty. Skalibruj ponownie po zmianie powiększenia lub ekranu.",
+  "calibrate": "Kalibruj kartą",
+  "reset": "Zresetuj skalę",
+  "measure": "Ustaw jeden koniec przy zerze. Przeciągnij znacznik do drugiego końca.",
+  "marker": "Znacznik pomiaru",
+  "align": "Ustaw krótszą krawędź standardowej karty bankowej przy zerze. Przesuń znacznik do drugiego końca tej krawędzi (53,98 mm).",
+  "edge": "Krawędź karty",
+  "apply": "Zastosuj skalę",
+  "cancel": "Anuluj",
+  "short": "Wzorzec jest za krótki. Wyrównaj całą krótszą krawędź karty lub zmniejsz powiększenie przeglądarki.",
+  "less": "Przesuń o piksel w lewo",
+  "more": "Przesuń o piksel w prawo"
+}
