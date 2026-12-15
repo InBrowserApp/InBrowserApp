@@ -1,0 +1,16 @@
+{
+  "pairs": "Valori e pesi",
+  "hint": "Inserisci un valore e il suo peso per riga, separati da uno spazio o da una tabulazione. Puoi incollare due colonne da un foglio di calcolo.",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "average": "Media ponderata",
+  "sum": "Somma ponderata",
+  "total": "Peso totale",
+  "count": "Righe",
+  "invalid": "Controlla la riga {line}. Inserisci due numeri, prima il valore e poi il peso.",
+  "negative": "Il peso alla riga {line} deve essere maggiore o uguale a zero.",
+  "zero": "Almeno un peso deve essere maggiore di zero.",
+  "copy": "Copia risultato",
+  "copied": "Copiato",
+  "copyFailed": "Impossibile copiare"
+}

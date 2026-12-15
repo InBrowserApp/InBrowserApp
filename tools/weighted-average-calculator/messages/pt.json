@@ -1,0 +1,16 @@
+{
+  "pairs": "Valores e pesos",
+  "hint": "Digite um valor e seu peso em cada linha, separados por um espaço ou uma tabulação. Você pode colar duas colunas de uma planilha.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "average": "Média ponderada",
+  "sum": "Soma ponderada",
+  "total": "Peso total",
+  "count": "Linhas",
+  "invalid": "Confira a linha {line}. Digite dois números, primeiro o valor e depois o peso.",
+  "negative": "O peso na linha {line} deve ser maior ou igual a zero.",
+  "zero": "Pelo menos um peso deve ser maior que zero.",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "copyFailed": "Não foi possível copiar"
+}

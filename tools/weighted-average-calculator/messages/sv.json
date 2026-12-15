@@ -1,0 +1,16 @@
+{
+  "pairs": "Värden och vikter",
+  "hint": "Ange ett värde och dess vikt på varje rad med ett mellanslag eller en tabb emellan. Du kan också klistra in två kolumner från ett kalkylblad.",
+  "example": "Läs in exempel",
+  "clear": "Rensa",
+  "average": "Viktat medelvärde",
+  "sum": "Viktad summa",
+  "total": "Summa av vikterna",
+  "count": "Antal rader",
+  "invalid": "Kontrollera rad {line}. Ange två tal, först värdet och sedan vikten.",
+  "negative": "Vikten på rad {line} måste vara noll eller större.",
+  "zero": "Minst en vikt måste vara större än noll.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera"
+}

@@ -4218,6 +4218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wedding-seating-chart-maker",
   },
   {
+    category: "math",
+    name: "Tính trung bình có trọng số",
+    slug: "weighted-average-calculator",
+  },
+  {
     category: "geo",
     name: "Trình chuyển đổi tọa độ WGS84 ↔ GCJ‑02",
     slug: "wgs84-gcj02-converter",

@@ -111227,6 +111227,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "weighted-average-calculator",
+    category: "math",
+    icon: "calculator",
+    tags: [
+      "weighted average",
+      "weighted mean",
+      "weighted grade",
+      "grade calculator",
+      "course credits",
+      "weighted price",
+      "weighted sum",
+      "statistics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المتوسط الموزون",
+        description:
+          "احسب المتوسط الموزون للدرجات أو الأسعار أو التقييمات. ألصق القيم وأوزانها من جدول بيانات لمعرفة المتوسط الموزون والمجموع الموزون ومجموع الأوزان.",
+      },
+      de: {
+        name: "Gewichteten Durchschnitt berechnen",
+        description:
+          "Berechne den gewichteten Durchschnitt von Noten, Preisen oder Bewertungen. Füge Werte und Gewichtungen aus einer Tabelle ein. Du siehst auch die gewichtete Summe und die Summe der Gewichtungen.",
+      },
+      en: {
+        name: "Weighted Average Calculator",
+        description:
+          "Calculate a weighted average for grades, prices or ratings. Paste values and weights from a spreadsheet to see the weighted mean, weighted sum and total weight.",
+      },
+      es: {
+        name: "Calculadora de media ponderada",
+        description:
+          "Calcula la media ponderada de notas, precios o valoraciones. Pega los valores y sus pesos desde una hoja de cálculo para ver la media, la suma ponderada y el peso total.",
+      },
+      fr: {
+        name: "Calculateur de moyenne pondérée",
+        description:
+          "Calculez la moyenne pondérée de notes, de prix ou d’évaluations. Collez les valeurs et leurs coefficients depuis un tableur pour obtenir la moyenne, la somme pondérée et le total des coefficients.",
+      },
+      he: {
+        name: "מחשבון ממוצע משוקלל",
+        description:
+          "חשבו ממוצע משוקלל של ציונים, מחירים או דירוגים. הדביקו ערכים ומשקלים מגיליון אלקטרוני כדי לראות את הממוצע המשוקלל, הסכום המשוקלל וסכום המשקלים.",
+      },
+      hi: {
+        name: "भारित औसत कैलकुलेटर",
+        description:
+          "अंकों, कीमतों या रेटिंग का भारित औसत निकालें। स्प्रेडशीट से मान और उनके भार पेस्ट करके भारित औसत, भारित योग और कुल भार देखें।",
+      },
+      id: {
+        name: "Kalkulator Rata-Rata Tertimbang",
+        description:
+          "Hitung rata-rata tertimbang untuk nilai, harga, atau peringkat. Tempel dua kolom dari spreadsheet untuk melihat rata-rata tertimbang, jumlah tertimbang, dan total bobot.",
+      },
+      it: {
+        name: "Calcolatore di media ponderata",
+        description:
+          "Calcola la media ponderata di voti, prezzi o valutazioni. Incolla valori e pesi da un foglio di calcolo per ottenere la media, la somma ponderata e il peso totale.",
+      },
+      ja: {
+        name: "加重平均計算ツール",
+        description:
+          "成績、単価、評価点の加重平均を計算します。スプレッドシートから値と重みの2列を貼り付けると、加重平均、加重和、重みの合計を確認できます。",
+      },
+      ko: {
+        name: "가중평균 계산기",
+        description:
+          "성적, 단가, 평점의 가중평균을 계산하세요. 스프레드시트에서 값과 가중치 두 열을 붙여넣으면 가중평균, 가중합, 가중치 합계를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Purata Berwajaran",
+        description:
+          "Kira purata berwajaran untuk markah, harga atau penilaian. Tampal nilai dan wajaran daripada hamparan untuk melihat purata berwajaran, jumlah berwajaran dan jumlah wajaran.",
+      },
+      nl: {
+        name: "Gewogen gemiddelde berekenen",
+        description:
+          "Bereken het gewogen gemiddelde van cijfers, prijzen of beoordelingen. Plak waarden en gewichten uit een spreadsheet. Je ziet ook de gewogen som en de som van de gewichten.",
+      },
+      no: {
+        name: "Beregn vektet gjennomsnitt",
+        description:
+          "Regn ut vektet gjennomsnitt for karakterer, priser eller vurderinger. Lim inn verdier og vekter fra et regneark for å se gjennomsnittet, den vektede summen og summen av vektene.",
+      },
+      pl: {
+        name: "Kalkulator średniej ważonej",
+        description:
+          "Oblicz średnią ważoną ocen, cen lub wyników. Wklej wartości i ich wagi z arkusza kalkulacyjnego, aby sprawdzić średnią ważoną, sumę ważoną i sumę wag.",
+      },
+      pt: {
+        name: "Calculadora de média ponderada",
+        description:
+          "Calcule a média ponderada de notas, preços ou avaliações. Cole os valores e os pesos de uma planilha para ver a média, a soma ponderada e o peso total.",
+      },
+      ru: {
+        name: "Калькулятор средневзвешенного значения",
+        description:
+          "Рассчитайте средневзвешенный балл, цену или рейтинг. Вставьте значения и их веса из электронной таблицы, чтобы узнать взвешенное среднее, взвешенную сумму и сумму весов.",
+      },
+      sv: {
+        name: "Beräkna viktat medelvärde",
+        description:
+          "Räkna ut ett viktat medelvärde för betyg, priser eller omdömen. Klistra in värden och vikter från ett kalkylblad för att se medelvärdet, den viktade summan och summan av vikterna.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าเฉลี่ยถ่วงน้ำหนัก",
+        description:
+          "คำนวณค่าเฉลี่ยถ่วงน้ำหนักของคะแนนเรียน ราคาสินค้า หรือคะแนนรีวิว วางข้อมูลสองคอลัมน์จากสเปรดชีตเพื่อดูค่าเฉลี่ยถ่วงน้ำหนัก ผลรวมถ่วงน้ำหนัก และผลรวมของน้ำหนัก",
+      },
+      tr: {
+        name: "Ağırlıklı Ortalama Hesaplayıcı",
+        description:
+          "Notların, fiyatların veya puanların ağırlıklı ortalamasını hesaplayın. Değerleri ve ağırlıkları bir elektronik tablodan yapıştırıp ağırlıklı ortalamayı, ağırlıklı toplamı ve ağırlıkların toplamını görün.",
+      },
+      vi: {
+        name: "Tính trung bình có trọng số",
+        description:
+          "Tính trung bình có trọng số cho điểm học tập, giá cả hoặc điểm đánh giá. Dán giá trị và trọng số từ bảng tính để xem trung bình có trọng số, tổng có trọng số và tổng trọng số.",
+      },
+      "zh-CN": {
+        name: "加权平均数计算器",
+        description:
+          "粘贴数值和权重两列数据，计算成绩、单价或评分的加权平均数，同时查看加权和与权重总和。",
+      },
+      "zh-TW": {
+        name: "加權平均數計算機",
+        description:
+          "貼上數值和權重兩欄資料，計算成績、單價或評分的加權平均數，並查看加權總和與權重總和。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "standard-deviation-percentile-calculator",
+      "unit-price-calculator",
+      "percentage-change-calculator",
+    ],
+  },
+  {
     slug: "wgs84-gcj02-converter",
     category: "geo",
     icon: "arrow-left-right",
@@ -226304,6 +226442,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "csv-editor",
       "csv-to-xlsx-converter",
       "ical-event-generator",
+    ],
+  },
+  "weighted-average-calculator": {
+    slug: "weighted-average-calculator",
+    category: "math",
+    icon: "calculator",
+    tags: [
+      "weighted average",
+      "weighted mean",
+      "weighted grade",
+      "grade calculator",
+      "course credits",
+      "weighted price",
+      "weighted sum",
+      "statistics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المتوسط الموزون",
+        description:
+          "احسب المتوسط الموزون للدرجات أو الأسعار أو التقييمات. ألصق القيم وأوزانها من جدول بيانات لمعرفة المتوسط الموزون والمجموع الموزون ومجموع الأوزان.",
+      },
+      de: {
+        name: "Gewichteten Durchschnitt berechnen",
+        description:
+          "Berechne den gewichteten Durchschnitt von Noten, Preisen oder Bewertungen. Füge Werte und Gewichtungen aus einer Tabelle ein. Du siehst auch die gewichtete Summe und die Summe der Gewichtungen.",
+      },
+      en: {
+        name: "Weighted Average Calculator",
+        description:
+          "Calculate a weighted average for grades, prices or ratings. Paste values and weights from a spreadsheet to see the weighted mean, weighted sum and total weight.",
+      },
+      es: {
+        name: "Calculadora de media ponderada",
+        description:
+          "Calcula la media ponderada de notas, precios o valoraciones. Pega los valores y sus pesos desde una hoja de cálculo para ver la media, la suma ponderada y el peso total.",
+      },
+      fr: {
+        name: "Calculateur de moyenne pondérée",
+        description:
+          "Calculez la moyenne pondérée de notes, de prix ou d’évaluations. Collez les valeurs et leurs coefficients depuis un tableur pour obtenir la moyenne, la somme pondérée et le total des coefficients.",
+      },
+      he: {
+        name: "מחשבון ממוצע משוקלל",
+        description:
+          "חשבו ממוצע משוקלל של ציונים, מחירים או דירוגים. הדביקו ערכים ומשקלים מגיליון אלקטרוני כדי לראות את הממוצע המשוקלל, הסכום המשוקלל וסכום המשקלים.",
+      },
+      hi: {
+        name: "भारित औसत कैलकुलेटर",
+        description:
+          "अंकों, कीमतों या रेटिंग का भारित औसत निकालें। स्प्रेडशीट से मान और उनके भार पेस्ट करके भारित औसत, भारित योग और कुल भार देखें।",
+      },
+      id: {
+        name: "Kalkulator Rata-Rata Tertimbang",
+        description:
+          "Hitung rata-rata tertimbang untuk nilai, harga, atau peringkat. Tempel dua kolom dari spreadsheet untuk melihat rata-rata tertimbang, jumlah tertimbang, dan total bobot.",
+      },
+      it: {
+        name: "Calcolatore di media ponderata",
+        description:
+          "Calcola la media ponderata di voti, prezzi o valutazioni. Incolla valori e pesi da un foglio di calcolo per ottenere la media, la somma ponderata e il peso totale.",
+      },
+      ja: {
+        name: "加重平均計算ツール",
+        description:
+          "成績、単価、評価点の加重平均を計算します。スプレッドシートから値と重みの2列を貼り付けると、加重平均、加重和、重みの合計を確認できます。",
+      },
+      ko: {
+        name: "가중평균 계산기",
+        description:
+          "성적, 단가, 평점의 가중평균을 계산하세요. 스프레드시트에서 값과 가중치 두 열을 붙여넣으면 가중평균, 가중합, 가중치 합계를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Purata Berwajaran",
+        description:
+          "Kira purata berwajaran untuk markah, harga atau penilaian. Tampal nilai dan wajaran daripada hamparan untuk melihat purata berwajaran, jumlah berwajaran dan jumlah wajaran.",
+      },
+      nl: {
+        name: "Gewogen gemiddelde berekenen",
+        description:
+          "Bereken het gewogen gemiddelde van cijfers, prijzen of beoordelingen. Plak waarden en gewichten uit een spreadsheet. Je ziet ook de gewogen som en de som van de gewichten.",
+      },
+      no: {
+        name: "Beregn vektet gjennomsnitt",
+        description:
+          "Regn ut vektet gjennomsnitt for karakterer, priser eller vurderinger. Lim inn verdier og vekter fra et regneark for å se gjennomsnittet, den vektede summen og summen av vektene.",
+      },
+      pl: {
+        name: "Kalkulator średniej ważonej",
+        description:
+          "Oblicz średnią ważoną ocen, cen lub wyników. Wklej wartości i ich wagi z arkusza kalkulacyjnego, aby sprawdzić średnią ważoną, sumę ważoną i sumę wag.",
+      },
+      pt: {
+        name: "Calculadora de média ponderada",
+        description:
+          "Calcule a média ponderada de notas, preços ou avaliações. Cole os valores e os pesos de uma planilha para ver a média, a soma ponderada e o peso total.",
+      },
+      ru: {
+        name: "Калькулятор средневзвешенного значения",
+        description:
+          "Рассчитайте средневзвешенный балл, цену или рейтинг. Вставьте значения и их веса из электронной таблицы, чтобы узнать взвешенное среднее, взвешенную сумму и сумму весов.",
+      },
+      sv: {
+        name: "Beräkna viktat medelvärde",
+        description:
+          "Räkna ut ett viktat medelvärde för betyg, priser eller omdömen. Klistra in värden och vikter från ett kalkylblad för att se medelvärdet, den viktade summan och summan av vikterna.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าเฉลี่ยถ่วงน้ำหนัก",
+        description:
+          "คำนวณค่าเฉลี่ยถ่วงน้ำหนักของคะแนนเรียน ราคาสินค้า หรือคะแนนรีวิว วางข้อมูลสองคอลัมน์จากสเปรดชีตเพื่อดูค่าเฉลี่ยถ่วงน้ำหนัก ผลรวมถ่วงน้ำหนัก และผลรวมของน้ำหนัก",
+      },
+      tr: {
+        name: "Ağırlıklı Ortalama Hesaplayıcı",
+        description:
+          "Notların, fiyatların veya puanların ağırlıklı ortalamasını hesaplayın. Değerleri ve ağırlıkları bir elektronik tablodan yapıştırıp ağırlıklı ortalamayı, ağırlıklı toplamı ve ağırlıkların toplamını görün.",
+      },
+      vi: {
+        name: "Tính trung bình có trọng số",
+        description:
+          "Tính trung bình có trọng số cho điểm học tập, giá cả hoặc điểm đánh giá. Dán giá trị và trọng số từ bảng tính để xem trung bình có trọng số, tổng có trọng số và tổng trọng số.",
+      },
+      "zh-CN": {
+        name: "加权平均数计算器",
+        description:
+          "粘贴数值和权重两列数据，计算成绩、单价或评分的加权平均数，同时查看加权和与权重总和。",
+      },
+      "zh-TW": {
+        name: "加權平均數計算機",
+        description:
+          "貼上數值和權重兩欄資料，計算成績、單價或評分的加權平均數，並查看加權總和與權重總和。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "standard-deviation-percentile-calculator",
+      "unit-price-calculator",
+      "percentage-change-calculator",
     ],
   },
   "wgs84-gcj02-converter": {

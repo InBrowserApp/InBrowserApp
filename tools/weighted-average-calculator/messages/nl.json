@@ -1,0 +1,16 @@
+{
+  "pairs": "Waarden en gewichten",
+  "hint": "Zet op elke regel een waarde en het bijbehorende gewicht, gescheiden door een spatie of tab. Je kunt ook twee kolommen uit een spreadsheet plakken.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "average": "Gewogen gemiddelde",
+  "sum": "Gewogen som",
+  "total": "Som van de gewichten",
+  "count": "Rijen",
+  "invalid": "Controleer regel {line}. Vul twee getallen in, eerst de waarde en dan het gewicht.",
+  "negative": "Het gewicht op regel {line} moet nul of hoger zijn.",
+  "zero": "Minstens één gewicht moet groter zijn dan nul.",
+  "copy": "Resultaat kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt"
+}

@@ -1,0 +1,16 @@
+{
+  "pairs": "Valores y pesos",
+  "hint": "Escribe un valor y su peso en cada línea, separados por un espacio o una tabulación. Puedes pegar dos columnas de una hoja de cálculo.",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "average": "Media ponderada",
+  "sum": "Suma ponderada",
+  "total": "Peso total",
+  "count": "Filas",
+  "invalid": "Revisa la línea {line}. Introduce dos números, primero el valor y luego el peso.",
+  "negative": "El peso de la línea {line} debe ser igual o superior a cero.",
+  "zero": "Al menos un peso debe ser mayor que cero.",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar"
+}

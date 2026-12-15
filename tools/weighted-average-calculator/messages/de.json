@@ -1,0 +1,16 @@
+{
+  "pairs": "Werte und Gewichtungen",
+  "hint": "Gib pro Zeile einen Wert und seine Gewichtung ein, getrennt durch ein Leerzeichen oder einen Tabulator. Du kannst auch zwei Tabellenspalten einfügen.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "average": "Gewichteter Durchschnitt",
+  "sum": "Gewichtete Summe",
+  "total": "Summe der Gewichtungen",
+  "count": "Zeilen",
+  "invalid": "Prüfe Zeile {line}. Gib zwei Zahlen ein, zuerst den Wert und dann die Gewichtung.",
+  "negative": "Die Gewichtung in Zeile {line} muss mindestens null sein.",
+  "zero": "Mindestens eine Gewichtung muss größer als null sein.",
+  "copy": "Ergebnis kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen"
+}

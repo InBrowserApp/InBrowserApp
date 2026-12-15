@@ -1,0 +1,16 @@
+{
+  "pairs": "Giá trị và trọng số",
+  "hint": "Trên mỗi dòng, nhập giá trị và trọng số, cách nhau bằng dấu cách hoặc tab. Bạn cũng có thể dán hai cột từ bảng tính.",
+  "example": "Dùng dữ liệu mẫu",
+  "clear": "Xóa",
+  "average": "Trung bình có trọng số",
+  "sum": "Tổng có trọng số",
+  "total": "Tổng trọng số",
+  "count": "Số dòng",
+  "invalid": "Kiểm tra dòng {line}. Nhập hai số, giá trị trước và trọng số sau.",
+  "negative": "Trọng số ở dòng {line} phải lớn hơn hoặc bằng 0.",
+  "zero": "Ít nhất một trọng số phải lớn hơn 0.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không sao chép được"
+}

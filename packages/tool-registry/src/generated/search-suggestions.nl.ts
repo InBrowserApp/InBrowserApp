@@ -4218,6 +4218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wedding-seating-chart-maker",
   },
   {
+    category: "math",
+    name: "Gewogen gemiddelde berekenen",
+    slug: "weighted-average-calculator",
+  },
+  {
     category: "geo",
     name: "Coördinaten omrekenen tussen WGS84 en GCJ‑02",
     slug: "wgs84-gcj02-converter",

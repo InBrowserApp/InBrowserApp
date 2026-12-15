@@ -1,0 +1,16 @@
+{
+  "pairs": "Valeurs et coefficients",
+  "hint": "Saisissez une valeur et son coefficient par ligne, séparés par un espace ou une tabulation. Vous pouvez coller deux colonnes d’un tableur.",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "average": "Moyenne pondérée",
+  "sum": "Somme pondérée",
+  "total": "Total des coefficients",
+  "count": "Lignes",
+  "invalid": "Vérifiez la ligne {line}. Saisissez deux nombres, d’abord la valeur, puis son coefficient.",
+  "negative": "Le coefficient de la ligne {line} doit être supérieur ou égal à zéro.",
+  "zero": "Au moins un coefficient doit être supérieur à zéro.",
+  "copy": "Copier le résultat",
+  "copied": "Copié",
+  "copyFailed": "Copie impossible"
+}

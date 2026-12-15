@@ -77558,6 +77558,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "weighted-average-calculator",
+    language: "ar",
+  },
+  {
+    slug: "weighted-average-calculator",
+    language: "de",
+  },
+  {
+    slug: "weighted-average-calculator",
+    language: "en",
+  },
+  {
+    slug: "weighted-average-calculator",
+    language: "es",
+  },
+  {
+    slug: "weighted-average-calculator",
+    language: "fr",
+  },
+  {
+    slug: "weighted-average-calculator",
+    language: "he",
+  },
+  {
+    slug: "weighted-average-calculator",
+    language: "hi",
+  },
+  {
+    slug: "weighted-average-calculator",
+    language: "id",
+  },
+  {
+    slug: "weighted-average-calculator",
+    language: "it",
+  },
+  {
+    slug: "weighted-average-calculator",
+    language: "ja",
+  },
+  {
+    slug: "weighted-average-calculator",
+    language: "ko",
+  },
+  {
+    slug: "weighted-average-calculator",
+    language: "ms",
+  },
+  {
+    slug: "weighted-average-calculator",
+    language: "nl",
+  },
+  {
+    slug: "weighted-average-calculator",
+    language: "no",
+  },
+  {
+    slug: "weighted-average-calculator",
+    language: "pl",
+  },
+  {
+    slug: "weighted-average-calculator",
+    language: "pt",
+  },
+  {
+    slug: "weighted-average-calculator",
+    language: "ru",
+  },
+  {
+    slug: "weighted-average-calculator",
+    language: "sv",
+  },
+  {
+    slug: "weighted-average-calculator",
+    language: "th",
+  },
+  {
+    slug: "weighted-average-calculator",
+    language: "tr",
+  },
+  {
+    slug: "weighted-average-calculator",
+    language: "vi",
+  },
+  {
+    slug: "weighted-average-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "weighted-average-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "wgs84-gcj02-converter",
     language: "ar",
   },

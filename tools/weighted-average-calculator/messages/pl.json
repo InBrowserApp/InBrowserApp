@@ -1,0 +1,16 @@
+{
+  "pairs": "Wartości i wagi",
+  "hint": "W każdym wierszu wpisz wartość i jej wagę. Oddziel je spacją lub tabulatorem. Możesz też wkleić dwie kolumny z arkusza.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "average": "Średnia ważona",
+  "sum": "Suma ważona",
+  "total": "Suma wag",
+  "count": "Liczba wierszy",
+  "invalid": "Sprawdź wiersz {line}. Wpisz dwie liczby, najpierw wartość, a potem wagę.",
+  "negative": "Waga w wierszu {line} nie może być ujemna.",
+  "zero": "Co najmniej jedna waga musi być większa od zera.",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować"
+}
