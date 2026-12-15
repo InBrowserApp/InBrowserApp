@@ -23,11 +23,13 @@ export default function ListRandomizer({
 }: Readonly<{ lang: string; messages: Messages }>) {
   const id = useId()
   const inputRef = useRef<HTMLTextAreaElement>(null)
+  const outputRef = useRef<HTMLTextAreaElement>(null)
   const [text, setText] = useState("")
   const [draw, setDraw] = useState<{ items: string[]; round: number } | null>(
     null
   )
   const [numbered, setNumbered] = useState(false)
+  const ActionIcon = text ? Eraser : BookOpen
   const entries = useMemo(() => readList(text), [text])
   const output = useMemo(() => {
     if (!draw) return ""
@@ -60,11 +62,7 @@ export default function ListRandomizer({
               inputRef.current?.focus()
             }}
           >
-            {text ? (
-              <Eraser data-icon="inline-start" />
-            ) : (
-              <BookOpen data-icon="inline-start" />
-            )}
+            <ActionIcon data-icon="inline-start" />
             {text ? m.clear : m.example}
           </Button>
         </div>
@@ -72,7 +70,7 @@ export default function ListRandomizer({
           id={id + "input"}
           ref={inputRef}
           className={areaClass}
-          dir="auto"
+          dir={text ? "auto" : undefined}
           placeholder={m.items}
           autoComplete="off"
           spellCheck={false}
@@ -90,9 +88,10 @@ export default function ListRandomizer({
           type="button"
           className={actionClass + " self-end"}
           disabled={entries.length < 2}
-          onClick={() =>
+          onClick={() => {
             setDraw({ items: shuffle(entries), round: (draw?.round ?? 0) + 1 })
-          }
+            outputRef.current?.scrollTo(0, 0)
+          }}
         >
           <Shuffle data-icon="inline-start" />
           {draw ? m.again : m.shuffle}
@@ -110,10 +109,10 @@ export default function ListRandomizer({
           </span>
         </div>
         <Textarea
-          key={draw?.round}
+          ref={outputRef}
           id={id + "output"}
           className={areaClass}
-          dir="auto"
+          dir={output ? "auto" : undefined}
           placeholder={m.empty}
           readOnly
           spellCheck={false}

@@ -31,7 +31,11 @@ test("requires two entries and clears the old order on edit", () => {
   fireEvent.click(button(m.shuffle))
   expect(output().value).toBe("Sam\nSam")
   expect(input(2).value).toBe("Sam\n\nSam")
+  output().style.height = "340px"
+  output().scrollTop = 120
   fireEvent.click(button(m.again))
+  expect(output().style.height).toBe("340px")
+  expect(output().scrollTop).toBe(0)
   expect(screen.getByRole("status").textContent).toBe("Shuffle 2")
   fireEvent.change(input(2), { target: { value: "Sam\nBen" } })
   expect(output().value).toBe("")
