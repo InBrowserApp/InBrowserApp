@@ -5,7 +5,13 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Maximize2, Minimize2 } from "@workspace/ui/icons"
 import { useFullscreenDialog } from "@workspace/ui/lib/use-fullscreen-dialog"
-import { fromHash, localTarget, remaining, type Target } from "./core/countdown"
+import {
+  fromHash,
+  localFields,
+  localTarget,
+  remaining,
+  type Target,
+} from "./core/countdown"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 
@@ -20,7 +26,9 @@ export default function CountdownToDate({
   const fullscreen = useFullscreenDialog()
   const [target, setTarget] = useState<Target>()
   const [now, setNow] = useState(0)
-  const instant = target?.instant
+  const instant = target instanceof Date ? target : undefined
+  const fields = target instanceof Date ? localFields(target) : target
+  const invalid = target !== undefined && !instant
   const end = instant?.getTime()
   useEffect(() => {
     function load(event?: Event) {
@@ -105,13 +113,20 @@ export default function CountdownToDate({
               type={key}
               className="h-11 scheme-light md:text-base dark:scheme-dark"
               disabled={!target}
-              value={target?.[key] ?? ""}
+              value={fields?.[key] ?? ""}
               min={key === "date" ? "0001-01-01" : undefined}
               max={key === "date" ? "9999-12-31" : undefined}
-              aria-invalid={instant === null}
-              aria-describedby={instant === null ? id + "error" : undefined}
+              aria-invalid={invalid}
+              aria-describedby={invalid ? id + "error" : undefined}
               onChange={(e) => {
-                const next = { ...target!, [key]: e.currentTarget.value }
+                if (location.hash.startsWith("#until=")) {
+                  history.replaceState(
+                    history.state,
+                    "",
+                    location.pathname + location.search
+                  )
+                }
+                const next = { ...fields!, [key]: e.currentTarget.value }
                 setTarget(localTarget(next.date, next.time))
               }}
             />
@@ -124,7 +139,7 @@ export default function CountdownToDate({
           </bdi>
         </div>
       </div>
-      {instant === null && (
+      {invalid && (
         <p id={id + "error"} role="alert" className="text-sm text-destructive">
           {m.invalid}
         </p>

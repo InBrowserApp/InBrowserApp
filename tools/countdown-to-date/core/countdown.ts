@@ -1,9 +1,9 @@
-export type Target = { date: string; time: string; instant: Date | null }
+export type Target = Date | { date: string; time: string }
 
 function two(n: number) {
   return String(n).padStart(2, "0")
 }
-function localFields(d: Date) {
+export function localFields(d: Date) {
   return {
     date: [
       String(d.getFullYear()).padStart(4, "0"),
@@ -23,12 +23,11 @@ export function localTarget(date: string, time: string): Target {
     local.date !== date ||
     local.time !== time
   )
-    return { date, time, instant: null }
-  return { date, time, instant }
+    return { date, time }
+  return instant
 }
 
 export function fromHash(hash: string): Target {
-  const instant = new Date()
   if (hash.startsWith("#until=")) {
     const iso = hash.slice(7)
     const target = new Date(iso)
@@ -40,12 +39,13 @@ export function fromHash(hash: string): Target {
       target.getFullYear() < 1 ||
       target.getFullYear() > 9999
     )
-      return { date: "", time: "", instant: null }
+      return { date: "", time: "" }
     // Keep the exact instant if a shared time is in the second repeated hour.
-    return { ...localFields(target), instant: target }
+    return target
   }
+  const instant = new Date()
   instant.setHours(24, 0, 0, 0)
-  return { ...localFields(instant), instant }
+  return instant
 }
 
 export function remaining(end: number, now: number) {

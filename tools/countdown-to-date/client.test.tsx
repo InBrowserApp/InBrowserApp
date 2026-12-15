@@ -10,6 +10,7 @@ afterEach(() => {
   vi.useRealTimers()
   vi.restoreAllMocks()
   vi.unstubAllGlobals()
+  vi.unstubAllEnvs()
 })
 function setup() {
   vi.useFakeTimers()
@@ -76,14 +77,16 @@ test("shares the instant without query parameters and follows a changed fragment
     true
   )
   edit(m.date, "2027-07-01")
+  expect(location.hash).toBe("")
+  expect(location.search).toBe("?ref=test")
   edit(m.time, "14:25")
   expect(screen.queryByRole("alert")).toBeNull()
   edit(m.time, "")
   expect(screen.getByRole("alert")).toBeTruthy()
 })
 test("rejects normalized calendar dates and noncanonical instants", () => {
-  expect(localTarget("2027-02-29", "10:00").instant).toBeNull()
-  expect(localTarget("", "").instant).toBeNull()
+  expect(localTarget("2027-02-29", "10:00")).not.toBeInstanceOf(Date)
+  expect(localTarget("", "")).not.toBeInstanceOf(Date)
   for (const iso of [
     "2027-01-01",
     "2030-01-01T05:00:30.000Z",
@@ -91,5 +94,19 @@ test("rejects normalized calendar dates and noncanonical instants", () => {
     "-000001-01-01T15:00:00.000Z",
     "+010001-01-01T00:00:00.000Z",
   ])
-    expect(fromHash("#until=" + iso).instant).toBeNull()
+    expect(fromHash("#until=" + iso)).not.toBeInstanceOf(Date)
+})
+
+test("keeps the shared instant and edits the current local time after a zone change", () => {
+  vi.stubEnv("TZ", "America/New_York")
+  history.replaceState(null, "", "#until=2027-03-15T13:00:00.000Z")
+  setup()
+  expect(screen.getByLabelText(m.time)).toHaveProperty("value", "09:00")
+  vi.stubEnv("TZ", "America/Los_Angeles")
+  act(() => vi.advanceTimersByTime(1000))
+  expect(screen.getByLabelText(m.time)).toHaveProperty("value", "06:00")
+  edit(m.date, "2027-03-16")
+  expect(document.querySelector("time")?.dateTime).toBe(
+    "2027-03-16T13:00:00.000Z"
+  )
 })
