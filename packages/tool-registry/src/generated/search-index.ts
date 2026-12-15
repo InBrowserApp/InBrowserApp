@@ -82371,7 +82371,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Uraikan nombor kepada faktor perdana, lihat hasil darab dengan kuasa dan semak sama ada nombor itu perdana. Senaraikan dan salin semua pembahagi positif.",
       },
       nl: {
-        name: "Priemfactorencalculator",
+        name: "Ontbinden in priemfactoren",
         description:
           "Ontbind een getal in priemfactoren, bekijk het product met exponenten en controleer of het een priemgetal is. Toon en kopieer alle positieve delers.",
       },
