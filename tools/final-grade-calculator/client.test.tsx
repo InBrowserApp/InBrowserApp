@@ -79,3 +79,24 @@ test.each(["-1", "1e2", "85.012", "%85%", "oops", "100.01"])(
     ).toBe("invalid")
   }
 )
+
+test.each([
+  ["en", "0,050"],
+  ["de", "0.010"],
+  ["fr", "0 050"],
+])("rejects ambiguous grouped percentages in %s", (lang, weight) => {
+  expect(
+    calculate({ current: "85", target: "90", weight }, lang).errors.weight
+  ).toBe("weightError")
+})
+test("keeps native digits and decimal marks", () => {
+  expect(
+    calculate({ current: "٨٥٪", target: "٩٠", weight: "٤٠٫٠٠" }, "ar").result
+      ?.required
+  ).toBe(
+    new Intl.NumberFormat("ar", {
+      style: "percent",
+      maximumFractionDigits: 2,
+    }).format(0.975)
+  )
+})

@@ -1,4 +1,4 @@
-import { parseDecimalText } from "@workspace/localized-number"
+import { parseNumber } from "@workspace/localized-number"
 
 export const fields = ["current", "target", "weight"] as const
 export type Field = (typeof fields)[number]
@@ -12,12 +12,14 @@ export function calculate(input: Record<Field, string>, lang: string) {
       .replace(/\p{Bidi_Control}/gu, "")
       .replace(/[０-９．，％＋－]/g, (ch) => ch.normalize("NFKC"))
       .replace(/^[%٪]|[%٪]$/u, "")
-    const parsed = parseDecimalText(text, lang)
+      .trim()
+    // Check the original decimal places before locale parsing can turn 0,050 into 50.
+    const parsed = parseNumber(text, lang)
     if (
       parsed.kind === "valid" &&
-      /^[+]?\d*(?:\.\d{0,2})?$/.test(parsed.value)
+      /^\+?\p{Nd}*(?:[.,٫]\p{Nd}{0,2})?$/u.test(text)
     ) {
-      const value = Number(parsed.value)
+      const value = parsed.value
       if (value <= 100 && (key !== "weight" || value > 0))
         return Math.round(value * 100)
     }
