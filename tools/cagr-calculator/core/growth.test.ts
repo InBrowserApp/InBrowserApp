@@ -31,6 +31,9 @@ test("handles losses, flat values, localized decimals and extreme changes", () =
     growth("10000000000000000000", "10000000000000000001", "1").result?.annual
       .text
   ).toBe("1e-17%")
+  expect(
+    growth("1000000000", "999999999", "1", "", "tr").result?.annual.text
+  ).toBe("-%1e-7")
   expect(growth("1", "1000", "3").result?.annual.display).toBe("900%")
   expect(growth("1", "1000000", "", "1").result?.annual.display).toBe(
     "≈ 1e+74%"

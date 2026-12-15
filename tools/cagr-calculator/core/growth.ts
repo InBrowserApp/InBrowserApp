@@ -85,7 +85,7 @@ function percentage(factor: Decimal, formatter: Intl.NumberFormat) {
 
 // The full exponent can exceed the finite range of a JavaScript number.
 function scientificPercent(value: Decimal, formatter: Intl.NumberFormat) {
-  const [mantissa, exponent] = value.toExponential().split("e")
+  const [mantissa, exponent] = value.abs().toExponential().split("e")
   const digits = Number(mantissa).toLocaleString(
     formatter.resolvedOptions().locale,
     {
@@ -93,7 +93,7 @@ function scientificPercent(value: Decimal, formatter: Intl.NumberFormat) {
     }
   )
   return formatter
-    .formatToParts(0.01)
+    .formatToParts(value.isNegative() ? -0.01 : 0.01)
     .map((part) =>
       part.type === "integer" ? digits + "e" + exponent : part.value
     )
