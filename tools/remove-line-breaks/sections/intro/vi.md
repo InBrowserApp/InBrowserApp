@@ -4,7 +4,7 @@ Khi bạn sao chép văn bản từ PDF hoặc email vào ghi chú, câu có th�
 
 ## Giữ các đoạn riêng biệt hoặc gộp thành một dòng
 
-Nếu giữa hai đoạn có một hoặc nhiều dòng trống, kết quả sẽ chỉ giữ lại một dòng trống. Dòng chỉ chứa dấu cách hoặc ký tự tab cũng được coi là dòng trống. Nếu tiêu đề bị nối liền với câu tiếp theo, hãy chèn một dòng trống sau tiêu đề trong văn bản gốc. Để dán toàn bộ văn bản vào một ô trong bảng tính mà không xuống dòng, hãy tắt **Giữ dấu ngắt đoạn**.
+Nếu giữa hai đoạn có một hoặc nhiều dòng trống, kết quả sẽ chỉ giữ lại một dòng trống. Dòng chỉ chứa dấu cách hoặc ký tự tab cũng được coi là dòng trống. Nếu tiêu đề bị nối liền với câu tiếp theo, hãy chèn một dòng trống sau tiêu đề trong văn bản gốc. Để gộp toàn bộ văn bản thành một dòng, hãy tắt **Giữ dấu ngắt đoạn**.
 
 ## Khi nào nên nối dòng mà không thêm dấu cách?
 

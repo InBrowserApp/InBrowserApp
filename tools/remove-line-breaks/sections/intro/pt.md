@@ -4,7 +4,7 @@ Ao copiar um trecho de um PDF ou e-mail para suas anotações, você pode acabar
 
 ## Manter os parágrafos ou colocar tudo em uma só linha
 
-Se houver uma ou mais linhas em branco entre dois parágrafos, apenas uma será mantida. Linhas que contêm apenas espaços ou tabulações também contam como linhas em branco. Se um título ficar na mesma linha da frase seguinte, insira uma linha em branco depois do título no texto original. Para colar o trecho inteiro em uma célula de uma planilha sem quebras de linha, desative **Manter os parágrafos separados**.
+Se houver uma ou mais linhas em branco entre dois parágrafos, apenas uma será mantida. Linhas que contêm apenas espaços ou tabulações também contam como linhas em branco. Se um título ficar na mesma linha da frase seguinte, insira uma linha em branco depois do título no texto original. Para deixar o texto inteiro em uma única linha, desative **Manter os parágrafos separados**.
 
 ## Quando juntar as linhas sem espaços
 

@@ -4,7 +4,7 @@ When you copy a passage from a PDF or email, each printed line can end up on a s
 
 ## Keep paragraphs or make one line
 
-One or more blank lines, even those containing spaces or tabs, leave one blank line between paragraphs. If a heading runs into the next sentence, insert a blank line after it in the original. To fit the whole passage into one spreadsheet cell without line breaks, turn off **Keep paragraph breaks**.
+One or more blank lines, even those containing spaces or tabs, leave one blank line between paragraphs. If a heading runs into the next sentence, insert a blank line after it in the original. To put the whole passage on one line, turn off **Keep paragraph breaks**.
 
 ## When to join without spaces
 

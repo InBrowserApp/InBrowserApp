@@ -4,7 +4,7 @@ Quand vous copiez un passage d’un PDF ou d’un e-mail dans vos notes, les phr
 
 ## Conserver les paragraphes ou tout mettre sur une seule ligne
 
-S’il y a une ou plusieurs lignes vides entre deux paragraphes, une seule est conservée. Les lignes qui ne contiennent que des espaces ou des tabulations comptent aussi comme des lignes vides. Si un titre se retrouve sur la même ligne que la phrase suivante, ajoutez une ligne vide après le titre dans le texte d’origine. Pour coller tout le passage dans une cellule de tableur sans saut de ligne, désactivez **Conserver les paragraphes**.
+S’il y a une ou plusieurs lignes vides entre deux paragraphes, une seule est conservée. Les lignes qui ne contiennent que des espaces ou des tabulations comptent aussi comme des lignes vides. Si un titre se retrouve sur la même ligne que la phrase suivante, ajoutez une ligne vide après le titre dans le texte d’origine. Pour réunir tout le texte sur une seule ligne, désactivez **Conserver les paragraphes**.
 
 ## Quand réunir les lignes sans ajouter d’espace
 

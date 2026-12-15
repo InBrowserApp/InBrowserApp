@@ -4,7 +4,7 @@ Al pegar en tus notas un texto copiado de un PDF o de un correo electrónico, pu
 
 ## Conservar los párrafos o dejar todo en una sola línea
 
-Si hay una o varias líneas en blanco entre dos párrafos, solo se conserva una. Las líneas que solo contienen espacios o tabulaciones también cuentan como líneas en blanco. Si un título se une a la frase siguiente, añade una línea en blanco después del título en el texto original. Para pegar todo el fragmento en una celda de una hoja de cálculo sin saltos de línea, desactiva **Mantener los párrafos separados**.
+Si hay una o varias líneas en blanco entre dos párrafos, solo se conserva una. Las líneas que solo contienen espacios o tabulaciones también cuentan como líneas en blanco. Si un título se une a la frase siguiente, añade una línea en blanco después del título en el texto original. Para unir todo el texto en una sola línea, desactiva **Mantener los párrafos separados**.
 
 ## Cuándo unir líneas sin espacios
 

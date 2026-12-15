@@ -4,7 +4,7 @@ Po wklejeniu tekstu z pliku PDF lub e-maila do notatek nowy wiersz może się za
 
 ## Jak zachować akapity lub połączyć tekst w jeden wiersz
 
-Jeśli akapity oddziela jeden lub kilka pustych wierszy, w wyniku pozostanie jeden pusty wiersz. Wiersze zawierające tylko spacje lub znaki tabulacji też są traktowane jako puste. Jeśli nagłówek połączył się z następnym zdaniem, wstaw po nim pusty wiersz w tekście źródłowym. Aby wkleić cały fragment do jednej komórki arkusza kalkulacyjnego bez podziałów wierszy, wyłącz opcję **Zachowaj podział na akapity**.
+Jeśli akapity oddziela jeden lub kilka pustych wierszy, w wyniku pozostanie jeden pusty wiersz. Wiersze zawierające tylko spacje lub znaki tabulacji też są traktowane jako puste. Jeśli nagłówek połączył się z następnym zdaniem, wstaw po nim pusty wiersz w tekście źródłowym. Aby połączyć cały tekst w jeden wiersz, wyłącz opcję **Zachowaj podział na akapity**.
 
 ## Kiedy łączyć wiersze bez spacji
 

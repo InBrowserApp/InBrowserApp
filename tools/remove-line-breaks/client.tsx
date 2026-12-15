@@ -1,4 +1,4 @@
-import { useId, useMemo, useRef, useState } from "react"
+import { useId, useRef, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Card, CardContent } from "@workspace/ui/components/ui/card"
@@ -9,6 +9,8 @@ import { joinLines } from "./core/join-lines"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
+
+const editorClass = "field-sizing-fixed h-40 resize-y md:h-56"
 
 export default function RemoveLineBreaks({
   messages,
@@ -21,10 +23,7 @@ export default function RemoveLineBreaks({
   const [addSpaces, setAddSpaces] = useState(
     !["zh-CN", "zh-TW", "ja", "th"].includes(lang)
   )
-  const result = useMemo(
-    () => joinLines(text, { keepParagraphs, addSpaces }),
-    [text, keepParagraphs, addSpaces]
-  )
+  const result = joinLines(text, { keepParagraphs, addSpaces })
   const ActionIcon = text ? Eraser : FileText
 
   return (
@@ -53,7 +52,7 @@ export default function RemoveLineBreaks({
             ref={source}
             dir="auto"
             spellCheck={false}
-            className="field-sizing-fixed h-40 resize-y md:h-56"
+            className={editorClass}
             placeholder={messages.paste}
             value={text}
             onChange={(event) => setText(event.target.value)}
@@ -95,7 +94,7 @@ export default function RemoveLineBreaks({
             dir="auto"
             readOnly
             spellCheck={false}
-            className="field-sizing-fixed h-40 resize-y md:h-56"
+            className={editorClass}
             placeholder={messages.preview}
             value={result}
           />

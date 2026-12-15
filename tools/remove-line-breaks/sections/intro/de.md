@@ -4,7 +4,7 @@ Wenn du Text aus einer PDF-Datei oder E-Mail in deine Notizen kopierst, bleiben 
 
 ## Absätze beibehalten oder alles in einer Zeile zusammenfassen
 
-Aus einer oder mehreren Leerzeilen zwischen Absätzen wird eine einzige Leerzeile. Auch Zeilen, die nur Leerzeichen oder Tabulatoren enthalten, zählen als leer. Wenn eine Überschrift mit dem nächsten Satz zusammenläuft, füge im Ausgangstext nach der Überschrift eine Leerzeile ein. Deaktiviere **Absätze beibehalten**, um den gesamten Text ohne Zeilenumbrüche in eine einzelne Tabellenzelle einzufügen.
+Aus einer oder mehreren Leerzeilen zwischen Absätzen wird eine einzige Leerzeile. Auch Zeilen, die nur Leerzeichen oder Tabulatoren enthalten, zählen als leer. Wenn eine Überschrift mit dem nächsten Satz zusammenläuft, füge im Ausgangstext nach der Überschrift eine Leerzeile ein. Deaktiviere **Absätze beibehalten**, um den gesamten Text in einer Zeile zusammenzufassen.
 
 ## Wann ist es sinnvoll, Zeilen ohne Leerzeichen zu verbinden?
 

@@ -4,7 +4,7 @@ Bir PDF’den veya e-postadan kopyaladığınız metni notlarınıza yapıştır
 
 ## Paragrafları koruma veya metni tek satırda birleştirme
 
-Paragraflar arasında bir veya daha fazla boş satır varsa sonuçta tek bir boş satır kalır. Yalnızca boşluk veya sekme karakterleri içeren satırlar da boş sayılır. Başlık bir sonraki cümleyle birleşirse özgün metinde başlıktan sonra boş bir satır bırakın. Metnin tamamını bir elektronik tablo hücresine tek satır olarak yapıştırmak için **Paragrafları koru** seçeneğini kapatın.
+Paragraflar arasında bir veya daha fazla boş satır varsa sonuçta tek bir boş satır kalır. Yalnızca boşluk veya sekme karakterleri içeren satırlar da boş sayılır. Başlık bir sonraki cümleyle birleşirse özgün metinde başlıktan sonra boş bir satır bırakın. Metnin tamamını tek satırda birleştirmek için **Paragrafları koru** seçeneğini kapatın.
 
 ## Satırları ne zaman boşluksuz birleştirmeli?
 

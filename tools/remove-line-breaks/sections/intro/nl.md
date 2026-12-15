@@ -4,7 +4,7 @@ Als je tekst uit een PDF of e-mail naar je notities kopieert, kan er midden in e
 
 ## Alinea’s behouden of alles op één regel zetten
 
-Een of meer witregels tussen alinea’s worden één witregel. Regels met alleen spaties of tabs tellen ook als witregels. Komt een kop op dezelfde regel te staan als de volgende zin? Voeg dan in de oorspronkelijke tekst een witregel toe na de kop. Schakel **Alinea’s behouden** uit om de hele tekst zonder regeleinden in één cel van een spreadsheet te plakken.
+Een of meer witregels tussen alinea’s worden één witregel. Regels met alleen spaties of tabs tellen ook als witregels. Komt een kop op dezelfde regel te staan als de volgende zin? Voeg dan in de oorspronkelijke tekst een witregel toe na de kop. Schakel **Alinea’s behouden** uit om de hele tekst op één regel te zetten.
 
 ## Wanneer voeg je regels samen zonder spaties?
 

@@ -4,7 +4,7 @@ När du kopierar text från en PDF-fil eller ett mejl till dina anteckningar kan
 
 ## Behåll styckeindelningen eller samla allt på en rad
 
-En eller flera tomma rader mellan stycken blir en enda tom rad. Även rader som bara innehåller mellanslag eller tabbar räknas som tomma. Om en rubrik hamnar på samma rad som nästa mening kan du lägga in en tom rad efter rubriken i originaltexten. Avmarkera **Behåll styckeindelningen** om du vill klistra in hela texten utan radbrytningar i en enda cell i ett kalkylblad.
+En eller flera tomma rader mellan stycken blir en enda tom rad. Även rader som bara innehåller mellanslag eller tabbar räknas som tomma. Om en rubrik hamnar på samma rad som nästa mening kan du lägga in en tom rad efter rubriken i originaltexten. Avmarkera **Behåll styckeindelningen** om du vill samla hela texten på en rad.
 
 ## När ska du slå ihop rader utan mellanslag?
 

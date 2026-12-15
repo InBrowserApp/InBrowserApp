@@ -4,7 +4,7 @@ Saat Anda menyalin teks dari PDF atau email ke catatan, kalimat bisa terpotong d
 
 ## Pertahankan paragraf atau jadikan teks satu baris
 
-Jika ada satu atau beberapa baris kosong di antara dua paragraf, hasilnya hanya menyisakan satu baris kosong. Baris yang hanya berisi spasi atau tab juga dihitung sebagai baris kosong. Jika judul menyatu dengan kalimat berikutnya, sisipkan satu baris kosong setelah judul di teks asli. Untuk menempelkan seluruh teks dalam satu baris di satu sel spreadsheet, nonaktifkan **Pertahankan pemisah paragraf**.
+Jika ada satu atau beberapa baris kosong di antara dua paragraf, hasilnya hanya menyisakan satu baris kosong. Baris yang hanya berisi spasi atau tab juga dihitung sebagai baris kosong. Jika judul menyatu dengan kalimat berikutnya, sisipkan satu baris kosong setelah judul di teks asli. Untuk menggabungkan seluruh teks menjadi satu baris, nonaktifkan **Pertahankan pemisah paragraf**.
 
 ## Kapan sebaiknya menggabungkan baris tanpa spasi?
 

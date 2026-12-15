@@ -4,7 +4,7 @@ Når du kopierer tekst fra en PDF-fil eller en e-post til notatene dine, kan det
 
 ## Behold avsnittene eller samle alt på én linje
 
-Én eller flere tomme linjer mellom avsnitt blir til én tom linje. Linjer med bare mellomrom eller tabulatortegn regnes også som tomme. Hvis en overskrift havner på samme linje som neste setning, kan du legge inn en tom linje etter overskriften i den opprinnelige teksten. Fjern avmerkingen for **Behold avsnitt** hvis du vil lime inn hele teksten uten linjeskift i én celle i et regneark.
+Én eller flere tomme linjer mellom avsnitt blir til én tom linje. Linjer med bare mellomrom eller tabulatortegn regnes også som tomme. Hvis en overskrift havner på samme linje som neste setning, kan du legge inn en tom linje etter overskriften i den opprinnelige teksten. Fjern avmerkingen for **Behold avsnitt** hvis du vil samle hele teksten på én linje.
 
 ## Når bør du slå sammen linjer uten mellomrom?
 

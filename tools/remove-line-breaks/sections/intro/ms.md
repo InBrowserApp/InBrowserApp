@@ -4,7 +4,7 @@ Apabila anda menyalin teks daripada PDF atau e-mel ke dalam nota, ayat mungkin t
 
 ## Kekalkan perenggan atau jadikan teks satu baris
 
-Jika terdapat satu atau beberapa baris kosong antara dua perenggan, hanya satu baris kosong dikekalkan. Baris yang hanya mengandungi ruang atau tab juga dikira sebagai baris kosong. Jika tajuk bercantum dengan ayat seterusnya, sisipkan satu baris kosong selepas tajuk dalam teks asal. Untuk menampal keseluruhan teks sebagai satu baris dalam satu sel hamparan, nyahaktifkan **Kekalkan pemisah perenggan**.
+Jika terdapat satu atau beberapa baris kosong antara dua perenggan, hanya satu baris kosong dikekalkan. Baris yang hanya mengandungi ruang atau tab juga dikira sebagai baris kosong. Jika tajuk bercantum dengan ayat seterusnya, sisipkan satu baris kosong selepas tajuk dalam teks asal. Untuk menggabungkan seluruh teks menjadi satu baris, nyahaktifkan **Kekalkan pemisah perenggan**.
 
 ## Bila perlu mencantumkan baris tanpa ruang?
 

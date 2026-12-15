@@ -4,7 +4,7 @@ Quando incolli nelle tue note un brano copiato da un PDF o da un’email, il tes
 
 ## Mantenere i paragrafi o mettere tutto su una sola riga
 
-Se due paragrafi sono separati da una o più righe vuote, ne rimane una sola. Anche le righe che contengono solo spazi o tabulazioni sono considerate vuote. Se un titolo finisce sulla stessa riga della frase successiva, aggiungi una riga vuota dopo il titolo nel testo originale. Per incollare l’intero brano in una cella di un foglio di calcolo senza andare a capo, disattiva **Mantieni i paragrafi separati**.
+Se due paragrafi sono separati da una o più righe vuote, ne rimane una sola. Anche le righe che contengono solo spazi o tabulazioni sono considerate vuote. Se un titolo finisce sulla stessa riga della frase successiva, aggiungi una riga vuota dopo il titolo nel testo originale. Per unire tutto il testo in una sola riga, disattiva **Mantieni i paragrafi separati**.
 
 ## Quando unire le righe senza spazi
 
