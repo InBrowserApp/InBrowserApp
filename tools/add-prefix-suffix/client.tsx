@@ -31,7 +31,7 @@ export default function AddPrefixSuffix({
     if (!node) return
     const fields = node.querySelectorAll<
       HTMLInputElement | HTMLTextAreaElement
-    >("[data-entry]")
+    >("textarea[name], input[name]")
     for (const field of fields) {
       if (field.value)
         setInput((current) => ({ ...current, [field.name]: field.value }))
@@ -68,7 +68,8 @@ export default function AddPrefixSuffix({
             ref={source}
             id={id + "source"}
             name="source"
-            data-entry=""
+            autoCapitalize="none"
+            autoCorrect="off"
             dir="auto"
             spellCheck={false}
             className={editor}
@@ -87,7 +88,8 @@ export default function AddPrefixSuffix({
                 <Label htmlFor={id + key}>{m[key]}</Label>
                 <Input
                   name={key}
-                  data-entry=""
+                  autoCapitalize="none"
+                  autoCorrect="off"
                   id={id + key}
                   dir="auto"
                   autoComplete="off"
@@ -116,6 +118,7 @@ export default function AddPrefixSuffix({
               {m.result}
             </Label>
             <ToolCopyButton
+              key={result}
               className="min-h-10"
               variant="default"
               value={result ?? ""}

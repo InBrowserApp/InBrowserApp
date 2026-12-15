@@ -15,6 +15,7 @@ test("treats replacement syntax literally and supports either side", () => {
   expect(wrapLines("a", "- ", "", true)).toBe("- a")
   expect(wrapLines("a", "", ".txt", true)).toBe("a.txt")
   expect(wrapLines("a", "", "", true)).toBe("a")
+  expect(wrapLines(" \n\t", "[", "]", true)).toBe(" \n\t")
   expect(wrapLines("", "[", "]", false)).toBe("")
 })
 

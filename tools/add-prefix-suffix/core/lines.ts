@@ -8,7 +8,7 @@ export function wrapLines(
   skipBlank: boolean
 ) {
   if (text.length > maxLength) return null
-  if (!text || (!prefix && !suffix)) return text
+  if (!text || (!prefix && !suffix) || (skipBlank && !text.trim())) return text
 
   // Keep separators in odd slots. The empty tail after a final newline is not a row.
   const parts = text.split(/(\r\n|[\r\n\u2028\u2029])/)

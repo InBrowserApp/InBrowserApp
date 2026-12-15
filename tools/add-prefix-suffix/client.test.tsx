@@ -14,7 +14,7 @@ const edit = (label: string, value: string) =>
 const button = (name: string) => screen.getByRole("button", { name })
 const result = () => screen.getByLabelText<HTMLTextAreaElement>(m.result).value
 
-test("previews an example, clears all text and copies literal wrapped rows", () => {
+test("previews an example, clears all text and copies literal wrapped rows", async () => {
   const writeText = vi.fn()
   vi.stubGlobal("navigator", { clipboard: { writeText } })
   render(tool)
@@ -29,6 +29,9 @@ test("previews an example, clears all text and copies literal wrapped rows", () 
   expect(result()).toBe("[cat]\n\n[dog]\n")
   fireEvent.click(screen.getByRole("checkbox", { name: m.skip }))
   fireEvent.click(button(m.copy))
+  await screen.findByRole("button", { name: m.copied })
+  edit(m.suffix, "!")
+  expect(button(m.copy)).toBeTruthy()
   expect(writeText).toHaveBeenCalledWith("[cat]\n[]\n[dog]\n")
   fireEvent.click(button(m.clear))
   expect(screen.getByRole("checkbox").getAttribute("aria-checked")).toBe("true")
