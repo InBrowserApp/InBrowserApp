@@ -983,6 +983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dicom-viewer",
   },
   {
+    category: "finance",
+    name: "Calculadora de descuentos",
+    slug: "discount-calculator",
+  },
+  {
     category: "ebook",
     name: "Convertidor de DjVu a PDF",
     slug: "djvu-to-pdf-converter",

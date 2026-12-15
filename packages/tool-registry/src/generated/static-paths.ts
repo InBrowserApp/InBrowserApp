@@ -18034,6 +18034,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "discount-calculator",
+    language: "ar",
+  },
+  {
+    slug: "discount-calculator",
+    language: "de",
+  },
+  {
+    slug: "discount-calculator",
+    language: "en",
+  },
+  {
+    slug: "discount-calculator",
+    language: "es",
+  },
+  {
+    slug: "discount-calculator",
+    language: "fr",
+  },
+  {
+    slug: "discount-calculator",
+    language: "he",
+  },
+  {
+    slug: "discount-calculator",
+    language: "hi",
+  },
+  {
+    slug: "discount-calculator",
+    language: "id",
+  },
+  {
+    slug: "discount-calculator",
+    language: "it",
+  },
+  {
+    slug: "discount-calculator",
+    language: "ja",
+  },
+  {
+    slug: "discount-calculator",
+    language: "ko",
+  },
+  {
+    slug: "discount-calculator",
+    language: "ms",
+  },
+  {
+    slug: "discount-calculator",
+    language: "nl",
+  },
+  {
+    slug: "discount-calculator",
+    language: "no",
+  },
+  {
+    slug: "discount-calculator",
+    language: "pl",
+  },
+  {
+    slug: "discount-calculator",
+    language: "pt",
+  },
+  {
+    slug: "discount-calculator",
+    language: "ru",
+  },
+  {
+    slug: "discount-calculator",
+    language: "sv",
+  },
+  {
+    slug: "discount-calculator",
+    language: "th",
+  },
+  {
+    slug: "discount-calculator",
+    language: "tr",
+  },
+  {
+    slug: "discount-calculator",
+    language: "vi",
+  },
+  {
+    slug: "discount-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "discount-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "djvu-to-pdf-converter",
     language: "ar",
   },

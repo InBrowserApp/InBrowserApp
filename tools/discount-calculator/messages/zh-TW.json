@@ -1,0 +1,16 @@
+{
+  "price": "原價",
+  "discount": "降價幅度（%）",
+  "extra": "額外折扣（%）",
+  "optional": "選填",
+  "hint": "打七五折請填 25。額外折扣以折後價計算。",
+  "places": "小數位數",
+  "pay": "折後價",
+  "save": "共省下",
+  "combined": "整體折扣幅度",
+  "priceError": "請輸入大於或等於零的價格。",
+  "rateError": "請輸入 0 到 100 之間的百分比。",
+  "copy": "複製折後價",
+  "copied": "已複製",
+  "copyFailed": "複製失敗"
+}

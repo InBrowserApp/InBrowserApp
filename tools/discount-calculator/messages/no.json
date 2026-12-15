@@ -1,0 +1,16 @@
+{
+  "price": "Opprinnelig pris",
+  "discount": "Rabatt (%)",
+  "extra": "Ekstra rabatt (%)",
+  "optional": "Valgfritt",
+  "hint": "Den ekstra rabatten beregnes av den nedsatte prisen.",
+  "places": "Desimaler",
+  "pay": "Du betaler",
+  "save": "Du sparer",
+  "combined": "Samlet rabatt",
+  "priceError": "Oppgi en pris på null eller mer.",
+  "rateError": "Oppgi en prosentsats fra 0 til 100.",
+  "copy": "Kopier pris",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere"
+}

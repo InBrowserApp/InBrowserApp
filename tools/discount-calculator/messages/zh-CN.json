@@ -1,0 +1,16 @@
+{
+  "price": "原价",
+  "discount": "优惠比例（%）",
+  "extra": "额外优惠（%）",
+  "optional": "选填",
+  "hint": "打七五折填 25。额外优惠按折后价计算。",
+  "places": "小数位数",
+  "pay": "折后价",
+  "save": "共省",
+  "combined": "总优惠比例",
+  "priceError": "请输入大于或等于零的价格。",
+  "rateError": "请输入 0 到 100 之间的百分比。",
+  "copy": "复制折后价",
+  "copied": "已复制",
+  "copyFailed": "复制失败"
+}

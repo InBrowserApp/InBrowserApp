@@ -1,0 +1,16 @@
+{
+  "price": "Harga asal",
+  "discount": "Diskaun (%)",
+  "extra": "Diskaun tambahan (%)",
+  "optional": "Pilihan",
+  "hint": "Diskaun tambahan dikira berdasarkan harga selepas diskaun pertama.",
+  "places": "Tempat perpuluhan",
+  "pay": "Anda bayar",
+  "save": "Anda jimat",
+  "combined": "Jumlah diskaun",
+  "priceError": "Masukkan harga sifar atau lebih.",
+  "rateError": "Masukkan peratusan dari 0% hingga 100%.",
+  "copy": "Salin harga",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin"
+}

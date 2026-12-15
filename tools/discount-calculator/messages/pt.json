@@ -1,0 +1,16 @@
+{
+  "price": "Preço original",
+  "discount": "Desconto (%)",
+  "extra": "Desconto extra (%)",
+  "optional": "Opcional",
+  "hint": "O desconto extra é aplicado ao preço já reduzido.",
+  "places": "Casas decimais",
+  "pay": "Você paga",
+  "save": "Você economiza",
+  "combined": "Desconto total",
+  "priceError": "Informe um preço igual ou maior que zero.",
+  "rateError": "Informe uma porcentagem de 0 a 100.",
+  "copy": "Copiar preço",
+  "copied": "Preço copiado",
+  "copyFailed": "Não foi possível copiar"
+}

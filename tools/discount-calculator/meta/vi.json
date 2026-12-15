@@ -1,0 +1,4 @@
+{
+  "name": "Tính giá sau khi giảm",
+  "description": "Nhập giá gốc và phần trăm giảm giá để tính số tiền phải trả, số tiền tiết kiệm được và tổng mức giảm. Nếu có ưu đãi thứ hai, nhập mức giảm thêm để xem giá cuối cùng."
+}

@@ -1,0 +1,16 @@
+{
+  "price": "Original price",
+  "discount": "Discount (%)",
+  "extra": "Extra discount (%)",
+  "optional": "Optional",
+  "hint": "An extra discount applies to the reduced price.",
+  "places": "Decimal places",
+  "pay": "You pay",
+  "save": "You save",
+  "combined": "Total discount",
+  "priceError": "Enter a price of zero or more.",
+  "rateError": "Enter a percentage from 0 to 100.",
+  "copy": "Copy price",
+  "copied": "Copied",
+  "copyFailed": "Could not copy"
+}

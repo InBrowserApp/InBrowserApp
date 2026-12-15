@@ -25353,6 +25353,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "discount-calculator",
+    category: "finance",
+    secondaryCategories: ["math"],
+    icon: "badge-percent",
+    tags: [
+      "discount",
+      "sale price",
+      "percent off",
+      "savings",
+      "double discount",
+      "stacked discounts",
+      "shopping",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الخصم",
+        description:
+          "أدخل السعر الأصلي ونسبة الخصم لحساب السعر بعد الخصم ومقدار التوفير. أضف خصمًا ثانيًا لمعرفة نسبة الخصم الإجمالية والمبلغ الذي ستدفعه.",
+      },
+      de: {
+        name: "Rabattrechner",
+        description:
+          "Gib den Ursprungspreis und den Rabatt in Prozent ein. Berechne den reduzierten Preis, deine Ersparnis und den Gesamtrabatt. Mit einem zweiten Rabatt siehst du, was du an der Kasse zahlst.",
+      },
+      en: {
+        name: "Discount Calculator",
+        description:
+          "Calculate the sale price, savings and total discount from the original price and percent off. Add a second discount to see what you’ll pay at checkout.",
+      },
+      es: {
+        name: "Calculadora de descuentos",
+        description:
+          "Introduce el precio original y el porcentaje de descuento para calcular el precio rebajado y el ahorro. Añade un segundo descuento para ver la rebaja total y cuánto pagarás en caja.",
+      },
+      fr: {
+        name: "Calculateur de remise",
+        description:
+          "Saisissez le prix initial et le pourcentage de remise pour calculer le prix réduit et vos économies. Ajoutez une seconde remise pour connaître la réduction totale et le montant à payer en caisse.",
+      },
+      he: {
+        name: "מחשבון הנחה",
+        description:
+          "הזינו את המחיר המקורי ואת אחוז ההנחה כדי לחשב את המחיר אחרי ההנחה וכמה תחסכו. הוסיפו הנחה שנייה כדי לראות את אחוז ההנחה הכולל וכמה תשלמו בקופה.",
+      },
+      hi: {
+        name: "डिस्काउंट कैलकुलेटर",
+        description:
+          "मूल कीमत और छूट का प्रतिशत दर्ज करके छूट के बाद की कीमत, बचत और कुल छूट जानें। अतिरिक्त छूट भी दर्ज करें और देखें कि आपको कितना चुकाना होगा।",
+      },
+      id: {
+        name: "Kalkulator Diskon",
+        description:
+          "Hitung harga setelah diskon, jumlah yang Anda hemat, dan total diskon dari harga awal dan persentase diskon. Masukkan diskon tambahan untuk mengetahui harga akhir yang harus dibayar.",
+      },
+      it: {
+        name: "Calcolatore di sconti",
+        description:
+          "Inserisci il prezzo originale e la percentuale di sconto per calcolare il prezzo scontato e il risparmio. Aggiungi un secondo sconto per vedere lo sconto totale e quanto pagherai alla cassa.",
+      },
+      ja: {
+        name: "割引計算ツール",
+        description:
+          "元の価格と割引率から、割引後の価格、割引額、実質割引率を計算します。セール価格からさらに割引になる場合も、レジでの支払額を確認できます。",
+      },
+      ko: {
+        name: "할인율 계산기",
+        description:
+          "정가와 할인율을 입력하면 할인가, 할인 금액, 최종 할인율을 계산합니다. 추가 할인율을 입력해 중복 할인 후 결제 금액도 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Diskaun",
+        description:
+          "Masukkan harga asal dan peratus diskaun untuk mengira harga selepas diskaun, penjimatan dan jumlah diskaun. Masukkan diskaun tambahan untuk melihat jumlah yang perlu dibayar.",
+      },
+      nl: {
+        name: "Korting berekenen",
+        description:
+          "Vul de oorspronkelijke prijs en het kortingspercentage in om de actieprijs, je besparing en de totale korting te berekenen. Voeg een tweede korting toe en zie wat je aan de kassa betaalt.",
+      },
+      no: {
+        name: "Rabattkalkulator",
+        description:
+          "Oppgi opprinnelig pris og rabatt i prosent for å se tilbudsprisen, hvor mye du sparer og den samlede rabatten. Legg til en ekstra rabatt for å se hva du betaler i kassen.",
+      },
+      pl: {
+        name: "Kalkulator rabatów",
+        description:
+          "Wpisz cenę początkową i rabat w procentach, aby obliczyć cenę po obniżce i kwotę oszczędności. Dodaj drugi rabat, by sprawdzić łączny rabat i kwotę do zapłaty.",
+      },
+      pt: {
+        name: "Calculadora de descontos",
+        description:
+          "Informe o preço original e o percentual de desconto para ver o preço promocional e quanto você economiza. Aplique um segundo desconto para ver o desconto total e quanto vai pagar no caixa.",
+      },
+      ru: {
+        name: "Калькулятор скидок",
+        description:
+          "Введите исходную цену и процент скидки, чтобы узнать, сколько вы заплатите и сэкономите. Добавьте вторую скидку, чтобы рассчитать общую скидку в процентах.",
+      },
+      sv: {
+        name: "Räkna ut rabatt",
+        description:
+          "Ange ursprungspriset och rabatten i procent för att se reapriset, hur mycket du sparar och den totala rabatten. Lägg till en extra rabatt för att se vad du betalar i kassan.",
+      },
+      th: {
+        name: "เครื่องคำนวณส่วนลด",
+        description:
+          "กรอกราคาปกติและเปอร์เซ็นต์ส่วนลดเพื่อดูราคาหลังหักส่วนลด จำนวนเงินที่ประหยัดได้ และอัตราส่วนลดรวม หากได้ส่วนลด 2 ต่อ ให้กรอกส่วนลดครั้งที่สองเพื่อดูยอดที่ต้องจ่าย",
+      },
+      tr: {
+        name: "İndirim Hesaplayıcı",
+        description:
+          "Normal fiyatı ve indirim oranını girip indirimli fiyatı ve tasarrufunuzu hesaplayın. Ek indirimle toplam indirim oranını ve kasada ödeyeceğiniz tutarı görün.",
+      },
+      vi: {
+        name: "Tính giá sau khi giảm",
+        description:
+          "Nhập giá gốc và phần trăm giảm giá để tính số tiền phải trả, số tiền tiết kiệm được và tổng mức giảm. Nếu có ưu đãi thứ hai, nhập mức giảm thêm để xem giá cuối cùng.",
+      },
+      "zh-CN": {
+        name: "折扣计算器",
+        description:
+          "输入原价和优惠比例，计算折后价、省下的金额和总优惠比例。还可以叠加一次优惠，算出折上折的到手价。",
+      },
+      "zh-TW": {
+        name: "折扣計算機",
+        description:
+          "輸入原價和降價百分比，算出折後價、省下的金額和整體折扣幅度。還能加上第二次折扣，看看折上折後要付多少錢。",
+      },
+    },
+  },
+  {
     slug: "djvu-to-pdf-converter",
     category: "ebook",
     secondaryCategories: ["pdf"],

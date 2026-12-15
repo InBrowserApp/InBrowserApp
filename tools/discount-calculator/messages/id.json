@@ -1,0 +1,16 @@
+{
+  "price": "Harga awal",
+  "discount": "Diskon (%)",
+  "extra": "Diskon tambahan (%)",
+  "optional": "Opsional",
+  "hint": "Diskon tambahan dihitung dari harga setelah diskon pertama.",
+  "places": "Jumlah angka desimal",
+  "pay": "Anda bayar",
+  "save": "Anda hemat",
+  "combined": "Total diskon",
+  "priceError": "Masukkan harga 0 atau lebih.",
+  "rateError": "Masukkan persentase dari 0% hingga 100%.",
+  "copy": "Salin harga",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin"
+}
