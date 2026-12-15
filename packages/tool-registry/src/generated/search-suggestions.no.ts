@@ -2104,6 +2104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Legg til og tolk escape-sekvenser i JSON-strenger",
+    slug: "json-string-escape-unescape",
+  },
+  {
+    category: "json",
     name: "JSON → CSV-omformer",
     slug: "json-to-csv-converter",
   },

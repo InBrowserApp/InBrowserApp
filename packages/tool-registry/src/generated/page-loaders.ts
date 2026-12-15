@@ -518,6 +518,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/json-schema-example-generator/page"),
   "json-schema-generator": () => import("@tool/json-schema-generator/page"),
   "json-schema-validator": () => import("@tool/json-schema-validator/page"),
+  "json-string-escape-unescape": () =>
+    import("@tool/json-string-escape-unescape/page"),
   "json-to-csv-converter": () => import("@tool/json-to-csv-converter/page"),
   "json-to-excel-converter": () => import("@tool/json-to-excel-converter/page"),
   "json-to-toml-converter": () => import("@tool/json-to-toml-converter/page"),

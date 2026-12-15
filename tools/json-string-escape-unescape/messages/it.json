@@ -1,0 +1,17 @@
+{
+  "hint": "Modifica un campo per aggiornare l’altro.",
+  "plain": "Testo semplice",
+  "plainPlaceholder": "Incolla il testo da convertire in una stringa JSON",
+  "json": "Stringa JSON",
+  "jsonPlaceholder": "Incolla la stringa da decodificare, con o senza le virgolette esterne",
+  "example": "Usa l’esempio",
+  "sample": "Ha detto \"Ciao\".\nC:\\notes\\plan.txt",
+  "clear": "Cancella",
+  "copyPlain": "Copia testo",
+  "copyJson": "Copia stringa",
+  "copied": "Copiato",
+  "copyFailed": "Impossibile copiare",
+  "invalid": "Controlla le virgolette e le barre rovesciate. Per eseguire l’escape di un intero documento, incollalo in Testo semplice.",
+  "unpaired": "Una coppia di surrogati Unicode è incompleta. Controlla le sequenze \\u prima di copiare.",
+  "empty": "La stringa è vuota."
+}

@@ -2104,6 +2104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON Dizelerinde Kaçış Karakteri Ekleme ve Kaldırma",
+    slug: "json-string-escape-unescape",
+  },
+  {
+    category: "json",
     name: "JSON → CSV Dönüştürücü",
     slug: "json-to-csv-converter",
   },

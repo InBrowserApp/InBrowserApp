@@ -1,0 +1,17 @@
+{
+  "hint": "Sunting satu ruangan untuk mengemas kini yang lain.",
+  "plain": "Teks biasa",
+  "plainPlaceholder": "Tampal teks untuk ditukar kepada rentetan JSON",
+  "json": "Rentetan JSON",
+  "jsonPlaceholder": "Tampal rentetan dengan atau tanpa tanda petikan berganda di kedua-dua hujung",
+  "example": "Cuba contoh",
+  "sample": "Dia menyapa kami dengan \"Hai\".\nC:\\notes\\plan.txt",
+  "clear": "Kosongkan",
+  "copyPlain": "Salin teks",
+  "copyJson": "Salin rentetan",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "invalid": "Semak tanda petikan dan garis miring terbalik. Untuk menukar seluruh dokumen kepada rentetan JSON, tampal dokumen dalam ruangan Teks biasa.",
+  "unpaired": "Pasangan pengganti Unicode tidak lengkap. Semak jujukan lepasan \\u sebelum menyalin.",
+  "empty": "Rentetan ini kosong."
+}

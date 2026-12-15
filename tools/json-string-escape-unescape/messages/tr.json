@@ -1,0 +1,17 @@
+{
+  "hint": "Bir alanı düzenleyince diğeri güncellenir.",
+  "plain": "Düz metin",
+  "plainPlaceholder": "JSON dizesine dönüştürülecek metni yapıştırın",
+  "json": "JSON dizesi",
+  "jsonPlaceholder": "Kaçış karakterlerini kaldırmak için dizeyi dış tırnaklarla veya tırnaksız yapıştırın",
+  "example": "Örneği dene",
+  "sample": "Bana \"Merhaba\" dedi.\nC:\\notes\\plan.txt",
+  "clear": "Temizle",
+  "copyPlain": "Metni kopyala",
+  "copyJson": "Dizeyi kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı",
+  "invalid": "Tırnakları ve ters eğik çizgileri kontrol edin. Bir belgenin tamamını JSON dizesine dönüştürmek için belgeyi Düz metin alanına yapıştırın.",
+  "unpaired": "Unicode vekil çiftinin bir parçası eksik. Kopyalamadan önce \\u kaçış dizilerini kontrol edin.",
+  "empty": "Bu dize boş."
+}

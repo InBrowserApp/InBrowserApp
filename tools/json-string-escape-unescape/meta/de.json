@@ -1,0 +1,4 @@
+{
+  "name": "JSON-Strings maskieren und demaskieren",
+  "description": "Maskiere Anführungszeichen, Backslashes, Tabs und Zeilenumbrüche für JSON. Wandle Strings aus Logs oder API-Antworten direkt im Browser in Klartext um."
+}

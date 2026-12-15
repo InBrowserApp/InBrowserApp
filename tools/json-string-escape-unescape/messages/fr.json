@@ -1,0 +1,17 @@
+{
+  "hint": "Modifiez un champ pour mettre l’autre à jour.",
+  "plain": "Texte brut",
+  "plainPlaceholder": "Collez le texte à échapper pour JSON",
+  "json": "Chaîne JSON",
+  "jsonPlaceholder": "Collez la chaîne à déséchapper, avec ou sans les guillemets qui l’entourent",
+  "example": "Voir l’exemple",
+  "sample": "Elle a dit \"Bonjour\".\nC:\\notes\\plan.txt",
+  "clear": "Effacer",
+  "copyPlain": "Copier le texte",
+  "copyJson": "Copier la chaîne",
+  "copied": "Copié",
+  "copyFailed": "Copie impossible",
+  "invalid": "Vérifiez les guillemets et les barres obliques inverses. Pour échapper un document entier, collez-le dans Texte brut.",
+  "unpaired": "Une paire de substitution Unicode est incomplète. Vérifiez les séquences \\u avant de copier.",
+  "empty": "Cette chaîne est vide."
+}

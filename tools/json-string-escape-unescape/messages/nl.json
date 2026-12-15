@@ -1,0 +1,17 @@
+{
+  "hint": "Pas een van de velden aan om het andere bij te werken.",
+  "plain": "Platte tekst",
+  "plainPlaceholder": "Plak de tekst die je voor JSON wilt escapen",
+  "json": "JSON-string",
+  "jsonPlaceholder": "Plak een JSON-string met of zonder de buitenste aanhalingstekens",
+  "example": "Voorbeeld laden",
+  "sample": "Ze zei \"Hoi\".\nC:\\notes\\plan.txt",
+  "clear": "Wissen",
+  "copyPlain": "Tekst kopiëren",
+  "copyJson": "String kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt",
+  "invalid": "Controleer de aanhalingstekens en backslashes. Wil je een heel document escapen? Plak het dan in het veld ‘Platte tekst’.",
+  "unpaired": "Een Unicode-surrogaatpaar is onvolledig. Controleer de \\u-escapes voordat je kopieert.",
+  "empty": "Deze string is leeg."
+}

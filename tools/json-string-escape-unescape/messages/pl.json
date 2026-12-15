@@ -1,0 +1,17 @@
+{
+  "hint": "Zmiana w jednym polu aktualizuje drugie.",
+  "plain": "Zwykły tekst",
+  "plainPlaceholder": "Wklej tekst, który chcesz zapisać jako ciąg JSON",
+  "json": "Ciąg JSON",
+  "jsonPlaceholder": "Wklej ciąg do odkodowania z zewnętrznymi cudzysłowami lub bez nich",
+  "example": "Przykład",
+  "sample": "Powiedziała \"Cześć\".\nC:\\notes\\plan.txt",
+  "clear": "Wyczyść",
+  "copyPlain": "Kopiuj tekst",
+  "copyJson": "Kopiuj ciąg",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować",
+  "invalid": "Sprawdź cudzysłowy i ukośniki odwrotne. Aby zapisać cały dokument jako ciąg JSON, wklej go w polu „Zwykły tekst”.",
+  "unpaired": "Para zastępcza Unicode jest niepełna. Przed skopiowaniem sprawdź sekwencje \\u.",
+  "empty": "Ten ciąg jest pusty."
+}

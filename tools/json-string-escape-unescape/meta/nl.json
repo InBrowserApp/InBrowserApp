@@ -1,0 +1,4 @@
+{
+  "name": "JSON-strings escapen en unescapen",
+  "description": "Voeg escapetekens toe voor aanhalingstekens, backslashes, tabs en regeleinden in JSON. Zet strings uit logs of API-antwoorden in je browser om in platte tekst."
+}

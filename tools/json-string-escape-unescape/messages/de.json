@@ -1,0 +1,17 @@
+{
+  "hint": "Änderst du ein Feld, aktualisiert sich das andere.",
+  "plain": "Klartext",
+  "plainPlaceholder": "Text zum Maskieren für JSON einfügen",
+  "json": "JSON-String",
+  "jsonPlaceholder": "JSON-String mit oder ohne äußere Anführungszeichen einfügen",
+  "example": "Beispiel laden",
+  "sample": "Sie sagte \"Hallo\".\nC:\\notes\\plan.txt",
+  "clear": "Leeren",
+  "copyPlain": "Text kopieren",
+  "copyJson": "String kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "invalid": "Prüfe die Anführungszeichen und Backslashes. Um ein ganzes Dokument zu maskieren, füge es ins Feld „Klartext“ ein.",
+  "unpaired": "Ein Unicode-Surrogatpaar ist unvollständig. Prüfe vor dem Kopieren die \\u-Sequenzen.",
+  "empty": "Dieser String ist leer."
+}

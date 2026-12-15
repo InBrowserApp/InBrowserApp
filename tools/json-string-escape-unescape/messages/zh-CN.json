@@ -1,0 +1,17 @@
+{
+  "hint": "编辑一栏，另一栏同步更新。",
+  "plain": "纯文本",
+  "plainPlaceholder": "粘贴要转义为 JSON 字符串的文本",
+  "json": "JSON 字符串",
+  "jsonPlaceholder": "粘贴要反转义的字符串，最外层的双引号可省略",
+  "example": "试用示例",
+  "sample": "她说了声\"你好\"。\nC:\\notes\\plan.txt",
+  "clear": "清空",
+  "copyPlain": "复制文本",
+  "copyJson": "复制字符串",
+  "copied": "已复制",
+  "copyFailed": "复制失败",
+  "invalid": "请检查双引号和反斜杠。要转义整个文档，请将内容粘贴到“纯文本”框中。",
+  "unpaired": "Unicode 代理对不完整。复制前请检查 \\u 转义序列。",
+  "empty": "这是一个空字符串。"
+}

@@ -1,0 +1,17 @@
+{
+  "hint": "Edita un campo para actualizar el otro.",
+  "plain": "Texto plano",
+  "plainPlaceholder": "Pega el texto que quieras escapar para JSON",
+  "json": "Cadena JSON",
+  "jsonPlaceholder": "Pega una cadena para desescaparla, con o sin las comillas exteriores",
+  "example": "Usar ejemplo",
+  "sample": "Ana dijo \"Hola\".\nC:\\notes\\plan.txt",
+  "clear": "Borrar",
+  "copyPlain": "Copiar texto",
+  "copyJson": "Copiar cadena",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar",
+  "invalid": "Revisa las comillas y las barras invertidas. Para escapar un documento completo, pégalo en Texto plano.",
+  "unpaired": "Hay un par suplente Unicode incompleto. Revisa las secuencias \\u antes de copiar.",
+  "empty": "La cadena está vacía."
+}

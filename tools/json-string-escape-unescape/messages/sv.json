@@ -1,0 +1,17 @@
+{
+  "hint": "När du ändrar i ett fält uppdateras det andra.",
+  "plain": "Vanlig text",
+  "plainPlaceholder": "Klistra in text som du vill göra om till en JSON-sträng",
+  "json": "JSON-sträng",
+  "jsonPlaceholder": "Klistra in en sträng med eller utan omgivande citattecken",
+  "example": "Prova exempel",
+  "sample": "Hon sa \"Hej\".\nC:\\notes\\plan.txt",
+  "clear": "Rensa",
+  "copyPlain": "Kopiera text",
+  "copyJson": "Kopiera sträng",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera",
+  "invalid": "Kontrollera citattecknen och de omvända snedstrecken. Klistra in hela dokumentet i fältet ”Vanlig text” om du vill göra om det till en sträng.",
+  "unpaired": "Ett Unicode-surrogatpar är ofullständigt. Kontrollera \\u-sekvenserna innan du kopierar.",
+  "empty": "Strängen är tom."
+}

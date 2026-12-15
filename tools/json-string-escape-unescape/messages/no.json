@@ -1,0 +1,17 @@
+{
+  "hint": "Når du endrer ett felt, oppdateres det andre.",
+  "plain": "Ren tekst",
+  "plainPlaceholder": "Lim inn tekst du vil gjøre om til en JSON-streng",
+  "json": "JSON-streng",
+  "jsonPlaceholder": "Lim inn en streng med eller uten anførselstegn rundt",
+  "example": "Prøv eksempel",
+  "sample": "Hun sa \"Hei\".\nC:\\notes\\plan.txt",
+  "clear": "Tøm",
+  "copyPlain": "Kopier tekst",
+  "copyJson": "Kopier streng",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere",
+  "invalid": "Sjekk anførselstegn og bakstreker. Vil du gjøre et helt dokument om til en streng, limer du det inn i feltet «Ren tekst».",
+  "unpaired": "Et Unicode-surrogatpar er ufullstendig. Sjekk \\u-sekvensene før du kopierer.",
+  "empty": "Strengen er tom."
+}

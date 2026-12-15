@@ -1,0 +1,4 @@
+{
+  "name": "Escape e unescape de strings JSON",
+  "description": "Faça o escape de aspas, barras invertidas, tabulações e quebras de linha para JSON. Recupere no navegador o texto original de um log ou de uma resposta de API."
+}

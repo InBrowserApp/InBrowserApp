@@ -1,0 +1,17 @@
+{
+  "hint": "Edit either field to update the other.",
+  "plain": "Plain text",
+  "plainPlaceholder": "Paste text to escape for JSON",
+  "json": "JSON string",
+  "jsonPlaceholder": "Paste a string to unescape, with or without outer quotes",
+  "example": "Try example",
+  "sample": "She said \"Hi\".\nC:\\notes\\plan.txt",
+  "clear": "Clear",
+  "copyPlain": "Copy text",
+  "copyJson": "Copy string",
+  "copied": "Copied",
+  "copyFailed": "Copy failed",
+  "invalid": "Check the quotes and backslashes. To escape a whole document, paste it in Plain text.",
+  "unpaired": "A Unicode surrogate is missing its pair. Check the \\u escapes before copying.",
+  "empty": "This string is empty."
+}

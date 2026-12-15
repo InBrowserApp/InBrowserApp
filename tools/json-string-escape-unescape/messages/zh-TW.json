@@ -1,0 +1,17 @@
+{
+  "hint": "編輯一欄，另一欄同步更新。",
+  "plain": "純文字",
+  "plainPlaceholder": "貼上要轉成 JSON 字串的文字",
+  "json": "JSON 字串",
+  "jsonPlaceholder": "貼上要還原的字串，最外層的雙引號可省略",
+  "example": "試用範例",
+  "sample": "她說了聲\"你好\"。\nC:\\notes\\plan.txt",
+  "clear": "清除",
+  "copyPlain": "複製文字",
+  "copyJson": "複製字串",
+  "copied": "已複製",
+  "copyFailed": "無法複製",
+  "invalid": "請檢查雙引號和反斜線。若要跳脫整份文件，請將內容貼到「純文字」欄位。",
+  "unpaired": "Unicode 代理對不完整。複製前請檢查 \\u 跳脫序列。",
+  "empty": "這是空字串。"
+}
