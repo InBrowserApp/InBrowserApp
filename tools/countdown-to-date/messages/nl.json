@@ -1,0 +1,17 @@
+{
+  "date": "Doeldatum",
+  "time": "Lokale tijd",
+  "zone": "Tijdzone",
+  "days": "Dagen",
+  "hours": "Uren",
+  "minutes": "Minuten",
+  "seconds": "Seconden",
+  "invalid": "Kies een geldige lokale datum en tijd. Als de klok vooruitgaat, kan er een uur wegvallen.",
+  "complete": "Aftelling voltooid",
+  "copy": "Aftellink kopiëren",
+  "copied": "Link gekopieerd",
+  "failed": "Link kopiëren mislukt",
+  "open": "Volledig scherm",
+  "close": "Volledig scherm afsluiten",
+  "countdown": "Resterende tijd"
+}

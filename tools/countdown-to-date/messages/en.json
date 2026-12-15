@@ -1,0 +1,17 @@
+{
+  "date": "Target date",
+  "time": "Local time",
+  "zone": "Time zone",
+  "days": "Days",
+  "hours": "Hours",
+  "minutes": "Minutes",
+  "seconds": "Seconds",
+  "invalid": "Choose a valid local date and time. Clock changes can skip an hour.",
+  "complete": "Countdown complete",
+  "copy": "Copy countdown link",
+  "copied": "Link copied",
+  "failed": "Could not copy link",
+  "open": "Fullscreen",
+  "close": "Exit fullscreen",
+  "countdown": "Time remaining"
+}

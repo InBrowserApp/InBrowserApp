@@ -1,0 +1,17 @@
+{
+  "date": "Tanggal tujuan",
+  "time": "Waktu setempat",
+  "zone": "Zona waktu",
+  "days": "Hari",
+  "hours": "Jam",
+  "minutes": "Menit",
+  "seconds": "Detik",
+  "invalid": "Pilih tanggal dan waktu setempat yang valid. Perubahan jam dapat melewati satu jam.",
+  "complete": "Hitung mundur selesai",
+  "copy": "Salin tautan hitung mundur",
+  "copied": "Tautan disalin",
+  "failed": "Gagal menyalin tautan",
+  "open": "Layar penuh",
+  "close": "Keluar dari layar penuh",
+  "countdown": "Waktu tersisa"
+}

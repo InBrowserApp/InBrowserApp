@@ -798,6 +798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cookie-parser",
   },
   {
+    category: "time",
+    name: "Đếm ngược đến một ngày",
+    slug: "countdown-to-date",
+  },
+  {
     category: "crypto",
     name: "Trình tính checksum CRC",
     slug: "crc-checksum-calculator",

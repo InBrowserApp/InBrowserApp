@@ -31,6 +31,7 @@ export {
   Box,
   Braces,
   Building2,
+  CalendarClock,
   CalendarDays,
   Calculator,
   Camera,

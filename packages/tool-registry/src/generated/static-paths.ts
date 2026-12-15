@@ -14630,6 +14630,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "countdown-to-date",
+    language: "ar",
+  },
+  {
+    slug: "countdown-to-date",
+    language: "de",
+  },
+  {
+    slug: "countdown-to-date",
+    language: "en",
+  },
+  {
+    slug: "countdown-to-date",
+    language: "es",
+  },
+  {
+    slug: "countdown-to-date",
+    language: "fr",
+  },
+  {
+    slug: "countdown-to-date",
+    language: "he",
+  },
+  {
+    slug: "countdown-to-date",
+    language: "hi",
+  },
+  {
+    slug: "countdown-to-date",
+    language: "id",
+  },
+  {
+    slug: "countdown-to-date",
+    language: "it",
+  },
+  {
+    slug: "countdown-to-date",
+    language: "ja",
+  },
+  {
+    slug: "countdown-to-date",
+    language: "ko",
+  },
+  {
+    slug: "countdown-to-date",
+    language: "ms",
+  },
+  {
+    slug: "countdown-to-date",
+    language: "nl",
+  },
+  {
+    slug: "countdown-to-date",
+    language: "no",
+  },
+  {
+    slug: "countdown-to-date",
+    language: "pl",
+  },
+  {
+    slug: "countdown-to-date",
+    language: "pt",
+  },
+  {
+    slug: "countdown-to-date",
+    language: "ru",
+  },
+  {
+    slug: "countdown-to-date",
+    language: "sv",
+  },
+  {
+    slug: "countdown-to-date",
+    language: "th",
+  },
+  {
+    slug: "countdown-to-date",
+    language: "tr",
+  },
+  {
+    slug: "countdown-to-date",
+    language: "vi",
+  },
+  {
+    slug: "countdown-to-date",
+    language: "zh-CN",
+  },
+  {
+    slug: "countdown-to-date",
+    language: "zh-TW",
+  },
+  {
     slug: "crc-checksum-calculator",
     language: "ar",
   },

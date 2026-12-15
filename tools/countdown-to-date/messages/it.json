@@ -1,0 +1,17 @@
+{
+  "date": "Data di destinazione",
+  "time": "Ora locale",
+  "zone": "Fuso orario",
+  "days": "Giorni",
+  "hours": "Ore",
+  "minutes": "Minuti",
+  "seconds": "Secondi",
+  "invalid": "Scegli una data e un’ora locale valide. Il cambio dell’ora può saltare un’ora.",
+  "complete": "Conto alla rovescia terminato",
+  "copy": "Copia link del conto alla rovescia",
+  "copied": "Link copiato",
+  "failed": "Impossibile copiare il link",
+  "open": "Schermo intero",
+  "close": "Esci da schermo intero",
+  "countdown": "Tempo rimanente"
+}

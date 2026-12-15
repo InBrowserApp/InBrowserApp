@@ -1,0 +1,17 @@
+{
+  "date": "Tarikh sasaran",
+  "time": "Waktu tempatan",
+  "zone": "Zon waktu",
+  "days": "Hari",
+  "hours": "Jam",
+  "minutes": "Minit",
+  "seconds": "Saat",
+  "invalid": "Pilih tarikh dan waktu tempatan yang sah. Perubahan jam boleh melangkau satu jam.",
+  "complete": "Kira detik selesai",
+  "copy": "Salin pautan kira detik",
+  "copied": "Pautan disalin",
+  "failed": "Tidak dapat menyalin pautan",
+  "open": "Skrin penuh",
+  "close": "Keluar skrin penuh",
+  "countdown": "Masa berbaki"
+}

@@ -1,0 +1,17 @@
+{
+  "date": "Hedef tarih",
+  "time": "Yerel saat",
+  "zone": "Saat dilimi",
+  "days": "Gün",
+  "hours": "Saat",
+  "minutes": "Dakika",
+  "seconds": "Saniye",
+  "invalid": "Geçerli bir yerel tarih ve saat seçin. Saat değişiklikleri bir saati atlayabilir.",
+  "complete": "Geri sayım tamamlandı",
+  "copy": "Geri sayım bağlantısını kopyala",
+  "copied": "Bağlantı kopyalandı",
+  "failed": "Bağlantı kopyalanamadı",
+  "open": "Tam ekran",
+  "close": "Tam ekrandan çık",
+  "countdown": "Kalan süre"
+}

@@ -1,0 +1,17 @@
+{
+  "date": "Data desejada",
+  "time": "Hora local",
+  "zone": "Fuso horário",
+  "days": "Dias",
+  "hours": "Horas",
+  "minutes": "Minutos",
+  "seconds": "Segundos",
+  "invalid": "Escolha uma data e hora local válidas. Mudanças no relógio podem pular uma hora.",
+  "complete": "Contagem regressiva concluída",
+  "copy": "Copiar link da contagem regressiva",
+  "copied": "Link copiado",
+  "failed": "Não foi possível copiar o link",
+  "open": "Tela cheia",
+  "close": "Sair da tela cheia",
+  "countdown": "Tempo restante"
+}

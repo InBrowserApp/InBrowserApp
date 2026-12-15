@@ -798,6 +798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cookie-parser",
   },
   {
+    category: "time",
+    name: "Nedräkning till ett datum",
+    slug: "countdown-to-date",
+  },
+  {
     category: "crypto",
     name: "CRC-kontrollsummekalkylator",
     slug: "crc-checksum-calculator",

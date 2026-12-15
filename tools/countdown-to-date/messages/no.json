@@ -1,0 +1,17 @@
+{
+  "date": "Måldato",
+  "time": "Lokal tid",
+  "zone": "Tidssone",
+  "days": "Dager",
+  "hours": "Timer",
+  "minutes": "Minutter",
+  "seconds": "Sekunder",
+  "invalid": "Velg en gyldig lokal dato og tid. Ved klokkeomstilling kan en time bli hoppet over.",
+  "complete": "Nedtellingen er ferdig",
+  "copy": "Kopier nedtellingslenke",
+  "copied": "Lenke kopiert",
+  "failed": "Kunne ikke kopiere lenken",
+  "open": "Fullskjerm",
+  "close": "Avslutt fullskjerm",
+  "countdown": "Gjenstående tid"
+}

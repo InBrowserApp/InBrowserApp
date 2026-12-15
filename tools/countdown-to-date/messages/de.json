@@ -1,0 +1,17 @@
+{
+  "date": "Zieldatum",
+  "time": "Ortszeit",
+  "zone": "Zeitzone",
+  "days": "Tage",
+  "hours": "Stunden",
+  "minutes": "Minuten",
+  "seconds": "Sekunden",
+  "invalid": "Wähle ein gültiges lokales Datum und eine gültige Uhrzeit. Bei Zeitumstellungen kann eine Stunde entfallen.",
+  "complete": "Countdown beendet",
+  "copy": "Countdown-Link kopieren",
+  "copied": "Link kopiert",
+  "failed": "Link konnte nicht kopiert werden",
+  "open": "Vollbild",
+  "close": "Vollbild beenden",
+  "countdown": "Verbleibende Zeit"
+}
