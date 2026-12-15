@@ -47,18 +47,23 @@ export function calculate(input: Record<Field, string>, lang: string) {
   }
   if (!start || !end || duration.isZero() || Object.keys(errors).length)
     return { errors, result: null }
+  const formatter = new Intl.NumberFormat(lang, {
+    style: "percent",
+    maximumFractionDigits: 4,
+    useGrouping: false,
+  })
   const ratio = end.div(start)
   const annual = ratio.pow(new Amount(12).div(duration))
   return {
     errors,
     result: {
-      annual: percentage(annual, lang),
-      total: percentage(ratio, lang),
+      annual: percentage(annual, formatter),
+      total: percentage(ratio, formatter),
     },
   }
 }
 
-function percentage(factor: Decimal, lang: string) {
+function percentage(factor: Decimal, formatter: Intl.NumberFormat) {
   const percent = factor.minus(1).times(100)
   const scientific =
     percent.abs().gte("1e10") ||
@@ -66,18 +71,31 @@ function percentage(factor: Decimal, lang: string) {
   const rounded = scientific
     ? percent.toSignificantDigits(7)
     : percent.toDecimalPlaces(4)
-  const formatter = new Intl.NumberFormat(lang, {
-    style: "percent",
-    maximumFractionDigits: 4,
-    useGrouping: false,
-  })
   const text = scientific
-    ? rounded.toExponential() + "%"
-    : (formatter.format as (n: string | number) => string)(
-        rounded.div(100).toString()
-      )
-  // A small positive ending value may round to an apparent total loss.
+    ? scientificPercent(rounded, formatter)
+    : formatter.format(rounded.div(100).toNumber())
+  // Ignore root calculation noise, but mark changes where subtracting
+  // one loses the starting value or a tiny positive ending balance.
   const approximate =
-    !rounded.eq(percent) || (rounded.eq(-100) && !factor.isZero())
+    !rounded.eq(percent.toSignificantDigits(50)) ||
+    factor.gte("1e64") ||
+    (rounded.eq(-100) && !factor.isZero())
   return { text, display: approximate ? "≈ " + text : text }
+}
+
+// The full exponent can exceed the finite range of a JavaScript number.
+function scientificPercent(value: Decimal, formatter: Intl.NumberFormat) {
+  const [mantissa, exponent] = value.toExponential().split("e")
+  const digits = Number(mantissa).toLocaleString(
+    formatter.resolvedOptions().locale,
+    {
+      maximumSignificantDigits: 7,
+    }
+  )
+  return formatter
+    .formatToParts(0.01)
+    .map((part) =>
+      part.type === "integer" ? digits + "e" + exponent : part.value
+    )
+    .join("")
 }

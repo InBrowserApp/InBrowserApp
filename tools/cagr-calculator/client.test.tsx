@@ -1,3 +1,4 @@
+import { renderToString } from "react-dom/server"
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import Calculator from "./client"
@@ -30,4 +31,14 @@ test("edits an example, copies the annual rate, and removes stale results", () =
   input(m.years, "")
   input(m.months, "36")
   expect(screen.getByText("10%")).toBeTruthy()
+})
+
+test("keeps values entered before hydration", () => {
+  const calculator = <Calculator lang="en" messages={m} />
+  const container = document.body.appendChild(document.createElement("div"))
+  container.innerHTML = renderToString(calculator)
+  fireEvent.change(screen.getByLabelText(m.end), { target: { value: "80000" } })
+  render(calculator, { container, hydrate: true })
+  expect(screen.getByText("100%")).toBeTruthy()
+  expect(screen.getByText("700%")).toBeTruthy()
 })

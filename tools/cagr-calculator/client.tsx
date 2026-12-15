@@ -20,9 +20,10 @@ export default function CagrCalculator({
   const hydrate = useCallback((node: HTMLDivElement | null) => {
     form.current = node
     if (!node) return
+    const inputs = Array.from(node.querySelectorAll("input"))
+    if (inputs.every((field) => field.value === field.defaultValue)) return
     const initial = { ...example }
-    for (const field of node.querySelectorAll("input"))
-      initial[field.name as Field] = field.value
+    for (const field of inputs) initial[field.name as Field] = field.value
     setInput(initial)
   }, [])
   const empty = fields.every((key) => !input[key].trim())
