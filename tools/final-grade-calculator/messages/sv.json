@@ -1,0 +1,15 @@
+{
+  "current": "Nuvarande snitt före slutprovet",
+  "target": "Önskat slutresultat",
+  "weight": "Slutprovets vikt",
+  "required": "Minsta provresultat",
+  "zero": "Slutresultat med 0 % på provet",
+  "full": "Slutresultat med 100 % på provet",
+  "met": "Även noll räcker för målet. Kontrollera om provet är obligatoriskt.",
+  "unreachable": "Kan inte nås",
+  "shortfall": "Inte ens full poäng på provet räcker till målet.",
+  "invalid": "Ange 0 till 100 med högst två decimaler.",
+  "weightError": "Ange en vikt över 0 och högst 100 med högst två decimaler.",
+  "clear": "Rensa allt",
+  "example": "Prova exempel"
+}

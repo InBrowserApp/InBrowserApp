@@ -1,0 +1,15 @@
+{
+  "current": "Promedio actual antes del examen final",
+  "target": "Nota objetivo del curso",
+  "weight": "Peso del examen final",
+  "required": "Nota mínima del examen",
+  "zero": "Nota del curso con 0 % en el examen",
+  "full": "Nota del curso con 100 % en el examen",
+  "met": "Incluso con cero alcanzas tu objetivo. Comprueba si el examen es obligatorio.",
+  "unreachable": "Fuera de alcance",
+  "shortfall": "Incluso una nota perfecta en el examen queda por debajo de tu objetivo.",
+  "invalid": "Introduce un valor de 0 a 100 con hasta dos decimales.",
+  "weightError": "Introduce un peso mayor que 0 y hasta 100, con dos decimales como máximo.",
+  "clear": "Borrar todo",
+  "example": "Probar ejemplo"
+}

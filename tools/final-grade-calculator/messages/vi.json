@@ -1,0 +1,15 @@
+{
+  "current": "Điểm trung bình trước kỳ thi cuối kỳ",
+  "target": "Điểm môn học mục tiêu",
+  "weight": "Tỷ trọng bài thi cuối kỳ",
+  "required": "Điểm thi cuối kỳ tối thiểu cần đạt",
+  "zero": "Điểm môn học khi thi được 0%",
+  "full": "Điểm môn học khi thi được 100%",
+  "met": "Ngay cả điểm 0 cũng đạt mục tiêu. Hãy kiểm tra xem kỳ thi có bắt buộc không.",
+  "unreachable": "Không thể đạt",
+  "shortfall": "Ngay cả điểm thi tuyệt đối cũng không đạt mục tiêu.",
+  "invalid": "Nhập số từ 0 đến 100 với tối đa hai chữ số thập phân.",
+  "weightError": "Nhập trọng số lớn hơn 0 và không quá 100, với tối đa hai chữ số thập phân.",
+  "clear": "Xóa tất cả",
+  "example": "Thử ví dụ"
+}

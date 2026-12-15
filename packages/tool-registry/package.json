@@ -281,6 +281,7 @@
     "@tool/filecoin-deal-lookup": "workspace:*",
     "@tool/filecoin-piece-cid-calculator": "workspace:*",
     "@tool/filecoin-storage-cost-calculator": "workspace:*",
+    "@tool/final-grade-calculator": "workspace:*",
     "@tool/finger-joint-box-generator": "workspace:*",
     "@tool/fit-viewer": "workspace:*",
     "@tool/fits-viewer": "workspace:*",

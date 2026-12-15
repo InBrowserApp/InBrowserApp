@@ -1,0 +1,15 @@
+{
+  "current": "Current average before the final",
+  "target": "Target course grade",
+  "weight": "Final exam weight",
+  "required": "Minimum exam score",
+  "zero": "Course grade with 0% on the exam",
+  "full": "Course grade with 100% on the exam",
+  "met": "Even a zero meets your target. Check whether the exam is mandatory.",
+  "unreachable": "Out of reach",
+  "shortfall": "Even a perfect exam score falls short of your target.",
+  "invalid": "Enter 0 to 100 with up to two decimal places.",
+  "weightError": "Enter a weight above 0 and up to 100 with at most two decimal places.",
+  "clear": "Clear all",
+  "example": "Try example"
+}

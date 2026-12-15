@@ -1,0 +1,15 @@
+{
+  "current": "Huidig gemiddelde vóór het examen",
+  "target": "Gewenst eindcijfer",
+  "weight": "Weging van het afsluitende examen",
+  "required": "Minimale examenscore",
+  "zero": "Eindcijfer bij 0% op het examen",
+  "full": "Eindcijfer bij 100% op het examen",
+  "met": "Zelfs met nul haal je je doel. Controleer of het examen verplicht is.",
+  "unreachable": "Niet haalbaar",
+  "shortfall": "Zelfs een perfecte examenscore is onvoldoende voor je doel.",
+  "invalid": "Voer 0 tot 100 in met maximaal twee decimalen.",
+  "weightError": "Voer een weging groter dan 0 en maximaal 100 in met maximaal twee decimalen.",
+  "clear": "Alles wissen",
+  "example": "Voorbeeld proberen"
+}

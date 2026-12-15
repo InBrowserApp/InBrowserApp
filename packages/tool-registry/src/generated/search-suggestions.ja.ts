@@ -1373,6 +1373,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "filecoin-storage-cost-calculator",
   },
   {
+    category: "math",
+    name: "期末試験の必要点数計算機",
+    slug: "final-grade-calculator",
+  },
+  {
     category: "3d-cad",
     name: "指組みボックス生成ツール",
     slug: "finger-joint-box-generator",

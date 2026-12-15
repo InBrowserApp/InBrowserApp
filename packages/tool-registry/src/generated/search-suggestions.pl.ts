@@ -1373,6 +1373,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "filecoin-storage-cost-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator oceny końcowej",
+    slug: "final-grade-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Generator pudełek na wczepy proste",
     slug: "finger-joint-box-generator",
