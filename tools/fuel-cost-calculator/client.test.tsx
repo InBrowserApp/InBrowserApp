@@ -1,7 +1,9 @@
+import { renderToString } from "react-dom/server"
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import FuelCostCalculator from "./client"
 import m from "./messages/en.json"
+import he from "./messages/he.json"
 
 afterEach(() => {
   cleanup()
@@ -10,6 +12,15 @@ afterEach(() => {
 
 function change(name: string, value: string) {
   fireEvent.change(screen.getByLabelText(name), { target: { value } })
+}
+
+function enterUsTrip() {
+  change(m.distance, "240")
+  change(m.distanceUnit, "mi")
+  change(m.economy, "30")
+  change(m.economyUnit, "mpg (US)")
+  change(m.price, "3.50")
+  change(m.priceUnit, "US gal")
 }
 
 const estimate = () =>
@@ -21,12 +32,7 @@ test("copies an updated return trip breakdown with the selected distance and pum
   vi.stubGlobal("navigator", { clipboard: { writeText } })
   render(<FuelCostCalculator lang="en" messages={m} />)
   expect(estimate()).toBe("36.00")
-  change(m.distance, "240")
-  change(m.distanceUnit, "mi")
-  change(m.economy, "30")
-  change(m.economyUnit, "mpg (US)")
-  change(m.price, "3.50")
-  change(m.priceUnit, "US gal")
+  enterUsTrip()
   expect(estimate()).toBe("28.00")
   fireEvent.click(screen.getByRole("checkbox", { name: m.roundTrip }))
   expect(estimate()).toBe("56.00")
@@ -66,4 +72,26 @@ test("localizes the example and accepts decimal commas", () => {
   expect(screen.getByLabelText(m.price)).toHaveProperty("value", "1,60")
   change(m.economy, "5,5")
   expect(estimate()).toBe("26,40")
+})
+
+test("uses edits made before the calculator loads, including unit changes", () => {
+  const calculator = <FuelCostCalculator lang="en" messages={m} />
+  const container = document.body.appendChild(document.createElement("div"))
+  container.innerHTML = renderToString(calculator)
+  enterUsTrip()
+  render(calculator, { container, hydrate: true })
+  expect(estimate()).toBe("28.00")
+  fireEvent.click(screen.getByRole("checkbox"))
+  expect(estimate()).toBe("56.00")
+})
+
+test("keeps numbers and units together in a right-to-left clipboard", async () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<FuelCostCalculator lang="he" messages={he} />)
+  fireEvent.click(screen.getByRole("button", { name: he.copy }))
+  expect(await screen.findByRole("button", { name: he.copied })).toBeTruthy()
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining(he.fuel + ": \u206622.5 L\u2069")
+  )
 })

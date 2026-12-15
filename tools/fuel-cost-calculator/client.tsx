@@ -1,4 +1,4 @@
-import { useId, useState } from "react"
+import { useCallback, useId, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Checkbox } from "@workspace/ui/components/ui/checkbox"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -22,6 +22,21 @@ export default function FuelCostCalculator({
     price: (1.6).toLocaleString(lang, { minimumFractionDigits: 2 }),
     priceUnit: "L",
   }))
+  // Preserve edits made in the server-rendered fields before hydration.
+  const readField = useCallback(
+    (field: HTMLInputElement | HTMLSelectElement | null) => {
+      if (!field) return
+      const key = field.name as keyof Trip
+      const value = field.value
+      setTrip((current) =>
+        current[key] === value ? current : { ...current, [key]: value }
+      )
+    },
+    []
+  )
+
+  const isolate = (text: string) =>
+    lang === "ar" || lang === "he" ? "\u2066" + text + "\u2069" : text
   const { values, result } = estimate(trip, lang)
   const cost = result ? formatAmount(result.cost, lang, 2, 2) : "—"
   const rows = [
@@ -38,13 +53,13 @@ export default function FuelCostCalculator({
         : "—",
     ],
     [
-      m.costPerUnit.replace("{unit}", trip.distanceUnit),
+      m.costPerUnit.replace("{unit}", isolate(trip.distanceUnit)),
       result ? formatAmount(result.costPerUnit, lang, 2) : "—",
     ],
   ] as const
   const summary = result
     ? [[m.estimate, cost], ...rows]
-        .map(([label, value]) => label + ": " + value)
+        .map(([label, value]) => label + ": " + isolate(value))
         .join("\n")
     : ""
 
@@ -63,21 +78,21 @@ export default function FuelCostCalculator({
             dir="ltr"
             inputMode="decimal"
             autoComplete="off"
+            name={key}
+            ref={readField}
             value={trip[key]}
             aria-invalid={invalid || undefined}
             aria-describedby={invalid ? id + key + "Error" : undefined}
-            onChange={(event) =>
-              setTrip({ ...trip, [key]: event.currentTarget.value })
-            }
+            onChange={(event) => readField(event.currentTarget)}
           />
           <select
             aria-label={m[unit]}
             dir="ltr"
             className="h-11 w-32 shrink-0 rounded-lg border border-input bg-background px-2.5 text-base outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 md:text-sm dark:scheme-dark"
+            name={unit}
+            ref={readField}
             value={trip[unit]}
-            onChange={(event) =>
-              setTrip({ ...trip, [unit]: event.currentTarget.value })
-            }
+            onChange={(event) => readField(event.currentTarget)}
           >
             {units[key].map((name) => (
               <option key={name} value={name}>
@@ -119,13 +134,13 @@ export default function FuelCostCalculator({
             {m.estimate}
           </span>
           <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
-            <div
-              role="status"
+            <output
+              dir="ltr"
               aria-labelledby={id + "estimate"}
               className="text-3xl font-semibold"
             >
-              <bdi dir="ltr">{cost}</bdi>
-            </div>
+              {cost}
+            </output>
             <ToolCopyButton
               key={summary}
               value={summary}
@@ -144,8 +159,8 @@ export default function FuelCostCalculator({
               className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1"
             >
               <dt className="text-muted-foreground">{label}</dt>
-              <dd className="font-medium">
-                <bdi dir="ltr">{value}</bdi>
+              <dd dir="ltr" className="font-medium">
+                {value}
               </dd>
             </div>
           ))}
