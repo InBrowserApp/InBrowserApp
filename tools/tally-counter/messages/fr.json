@@ -1,0 +1,12 @@
+{
+  "count": "Compte actuel",
+  "add": "Ajouter un",
+  "subtract": "Retirer un",
+  "reset": "Remettre à zéro",
+  "undo": "Annuler la remise à zéro",
+  "copy": "Copier le compte",
+  "copied": "Copié",
+  "failed": "Copie impossible",
+  "keys": "Lorsque le compteur est sélectionné, appuyez sur Espace ou ↑ pour ajouter une unité et sur ↓ pour en retirer une.",
+  "noStorage": "Le stockage de l’onglet est indisponible. Copiez votre compte avant de quitter ou d’actualiser."
+}

@@ -1,0 +1,12 @@
+{
+  "count": "Geçerli sayı",
+  "add": "Bir ekle",
+  "subtract": "Bir çıkar",
+  "reset": "Sıfırla",
+  "undo": "Sıfırlamayı geri al",
+  "copy": "Sayıyı kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "keys": "Sayaç odaktayken bir eklemek için Boşluk veya ↑, bir çıkarmak için ↓ tuşuna basın.",
+  "noStorage": "Sekme depolaması kullanılamıyor. Ayrılmadan veya yenilemeden önce sayıyı kopyalayın."
+}

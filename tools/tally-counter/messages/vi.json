@@ -1,0 +1,12 @@
+{
+  "count": "Số đếm hiện tại",
+  "add": "Thêm một",
+  "subtract": "Bớt một",
+  "reset": "Đặt lại",
+  "undo": "Hoàn tác đặt lại",
+  "copy": "Sao chép số đếm",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép",
+  "keys": "Khi bộ đếm được chọn, nhấn Space hoặc ↑ để thêm một và ↓ để bớt một.",
+  "noStorage": "Không thể dùng bộ nhớ của thẻ. Hãy sao chép số đếm trước khi rời đi hoặc tải lại."
+}

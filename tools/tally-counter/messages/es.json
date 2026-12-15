@@ -1,0 +1,12 @@
+{
+  "count": "Cuenta actual",
+  "add": "Sumar uno",
+  "subtract": "Restar uno",
+  "reset": "Reiniciar",
+  "undo": "Deshacer reinicio",
+  "copy": "Copiar cuenta",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "keys": "Con el contador seleccionado, pulsa Espacio o ↑ para sumar uno y ↓ para restar uno.",
+  "noStorage": "El almacenamiento de la pestaña no está disponible. Copia la cuenta antes de salir o recargar."
+}

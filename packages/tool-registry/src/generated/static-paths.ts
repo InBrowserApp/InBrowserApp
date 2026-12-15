@@ -70934,6 +70934,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "tally-counter",
+    language: "ar",
+  },
+  {
+    slug: "tally-counter",
+    language: "de",
+  },
+  {
+    slug: "tally-counter",
+    language: "en",
+  },
+  {
+    slug: "tally-counter",
+    language: "es",
+  },
+  {
+    slug: "tally-counter",
+    language: "fr",
+  },
+  {
+    slug: "tally-counter",
+    language: "he",
+  },
+  {
+    slug: "tally-counter",
+    language: "hi",
+  },
+  {
+    slug: "tally-counter",
+    language: "id",
+  },
+  {
+    slug: "tally-counter",
+    language: "it",
+  },
+  {
+    slug: "tally-counter",
+    language: "ja",
+  },
+  {
+    slug: "tally-counter",
+    language: "ko",
+  },
+  {
+    slug: "tally-counter",
+    language: "ms",
+  },
+  {
+    slug: "tally-counter",
+    language: "nl",
+  },
+  {
+    slug: "tally-counter",
+    language: "no",
+  },
+  {
+    slug: "tally-counter",
+    language: "pl",
+  },
+  {
+    slug: "tally-counter",
+    language: "pt",
+  },
+  {
+    slug: "tally-counter",
+    language: "ru",
+  },
+  {
+    slug: "tally-counter",
+    language: "sv",
+  },
+  {
+    slug: "tally-counter",
+    language: "th",
+  },
+  {
+    slug: "tally-counter",
+    language: "tr",
+  },
+  {
+    slug: "tally-counter",
+    language: "vi",
+  },
+  {
+    slug: "tally-counter",
+    language: "zh-CN",
+  },
+  {
+    slug: "tally-counter",
+    language: "zh-TW",
+  },
+  {
     slug: "tcx-viewer",
     language: "ar",
   },

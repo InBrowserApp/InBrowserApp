@@ -3858,6 +3858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "syntax-tree-generator",
   },
   {
+    category: "math",
+    name: "Online-Klickzähler",
+    slug: "tally-counter",
+  },
+  {
     category: "geo",
     name: "TCX-Betrachter mit GPX-Konverter",
     slug: "tcx-viewer",

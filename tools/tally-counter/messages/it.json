@@ -1,0 +1,12 @@
+{
+  "count": "Conteggio attuale",
+  "add": "Aggiungi uno",
+  "subtract": "Sottrai uno",
+  "reset": "Azzera",
+  "undo": "Annulla azzeramento",
+  "copy": "Copia conteggio",
+  "copied": "Copiato",
+  "failed": "Impossibile copiare",
+  "keys": "Con il contatore selezionato, premi Spazio o ↑ per aggiungere uno e ↓ per sottrarre uno.",
+  "noStorage": "L’archiviazione della scheda non è disponibile. Copia il conteggio prima di uscire o ricaricare."
+}

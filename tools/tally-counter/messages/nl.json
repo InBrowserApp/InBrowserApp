@@ -1,0 +1,12 @@
+{
+  "count": "Huidige stand",
+  "add": "Eén erbij",
+  "subtract": "Eén eraf",
+  "reset": "Opnieuw instellen",
+  "undo": "Reset ongedaan maken",
+  "copy": "Stand kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "keys": "Druk met de teller geselecteerd op de spatiebalk of ↑ voor één erbij en op ↓ voor één eraf.",
+  "noStorage": "Tabbladopslag is niet beschikbaar. Kopieer de stand voordat je de pagina verlaat of vernieuwt."
+}

@@ -101800,6 +101800,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["linguistics-diagrams", "text-diagram-preview"],
   },
   {
+    slug: "tally-counter",
+    category: "math",
+    secondaryCategories: ["misc"],
+    icon: "hash",
+    tags: [
+      "tally counter",
+      "click counter",
+      "online counter",
+      "hand counter",
+      "headcount",
+      "count clicks",
+      "repetition counter",
+      "inventory count",
+    ],
+    locales: {
+      ar: {
+        name: "عداد رقمي",
+        description:
+          "انقر لعد الأشخاص أو العناصر أو التكرارات. اطرح نقرة وتراجع عن التصفير وانسخ المجموع. يبقى العدد في علامة التبويب هذه عند إعادة التحميل.",
+      },
+      de: {
+        name: "Online-Klickzähler",
+        description:
+          "Zähle Personen, Gegenstände oder Wiederholungen per Klick. Ziehe einen Klick ab, mache das Zurücksetzen rückgängig und kopiere den Zählerstand. Beim Neuladen bleibt er in diesem Browser-Tab erhalten.",
+      },
+      en: {
+        name: "Online Tally Counter",
+        description:
+          "Tap to count people, items or reps. Subtract a tap, undo a reset and copy the total. Your count stays in this browser tab when you reload.",
+      },
+      es: {
+        name: "Contador online",
+        description:
+          "Cuenta personas, objetos o repeticiones con un toque. Resta un toque, deshaz un reinicio y copia el total. Tu cuenta se conserva en esta pestaña al recargar.",
+      },
+      fr: {
+        name: "Compteur en ligne",
+        description:
+          "Comptez des personnes, des objets ou des répétitions d’un geste. Retirez une unité, annulez une remise à zéro et copiez le total. Le compte reste dans cet onglet après actualisation.",
+      },
+      he: {
+        name: "מונה לחיצות מקוון",
+        description:
+          "לחצו כדי לספור אנשים, פריטים או חזרות. הפחיתו לחיצה, בטלו איפוס והעתיקו את הסכום. הספירה נשמרת בלשונית זו גם לאחר רענון.",
+      },
+      hi: {
+        name: "ऑनलाइन टैली काउंटर",
+        description:
+          "लोगों, वस्तुओं या दोहरावों को टैप करके गिनें। एक घटाएँ, रीसेट पूर्ववत करें और कुल कॉपी करें। दोबारा लोड करने पर गिनती इसी टैब में रहती है।",
+      },
+      id: {
+        name: "Penghitung Klik Online",
+        description:
+          "Ketuk untuk menghitung orang, barang, atau repetisi. Kurangi satu, batalkan reset, dan salin total. Hitungan tetap ada di tab ini saat dimuat ulang.",
+      },
+      it: {
+        name: "Contatore online",
+        description:
+          "Conta persone, oggetti o ripetizioni con un tocco. Sottrai un tocco, annulla l’azzeramento e copia il totale. Il conteggio rimane in questa scheda quando ricarichi.",
+      },
+      ja: {
+        name: "オンラインカウンター",
+        description:
+          "人数、物、回数をタップで数えます。1つ減らす、リセットを元に戻す、合計をコピーすることもできます。再読み込み後もこのタブにカウントが残ります。",
+      },
+      ko: {
+        name: "온라인 계수기",
+        description:
+          "사람, 물건 또는 반복 횟수를 눌러 세세요. 한 번 빼거나 초기화를 취소하고 총계를 복사할 수 있습니다. 새로고침해도 현재 브라우저 탭에 횟수가 유지됩니다.",
+      },
+      ms: {
+        name: "Pembilang Klik Dalam Talian",
+        description:
+          "Ketik untuk mengira orang, barang atau ulangan. Tolak satu, buat asal set semula dan salin jumlah. Kiraan kekal dalam tab ini apabila dimuat semula.",
+      },
+      nl: {
+        name: "Online klikker",
+        description:
+          "Tel mensen, voorwerpen of herhalingen met een klik. Trek een klik af, maak het resetten ongedaan en kopieer de stand. De stand blijft bij het vernieuwen in dit browsertabblad bewaard.",
+      },
+      no: {
+        name: "Klikkteller på nett",
+        description:
+          "Trykk for å telle personer, ting eller repetisjoner. Trekk fra et trykk, angre nullstilling og kopier tallet. Tallet beholdes i denne nettleserfanen når du laster inn på nytt.",
+      },
+      pl: {
+        name: "Licznik kliknięć online",
+        description:
+          "Klikaj, aby liczyć osoby, przedmioty lub powtórzenia. Odejmij kliknięcie, cofnij zerowanie i skopiuj wynik. Po odświeżeniu licznik pozostanie w tej karcie przeglądarki.",
+      },
+      pt: {
+        name: "Contador online",
+        description:
+          "Conte pessoas, itens ou repetições com um toque. Subtraia um toque, desfaça uma reinicialização e copie o total. A contagem permanece nesta aba ao recarregar.",
+      },
+      ru: {
+        name: "Счётчик нажатий онлайн",
+        description:
+          "Нажимайте, чтобы считать людей, предметы или повторения. Уменьшайте счёт, отменяйте сброс и копируйте результат. При обновлении страницы счёт сохранится в этой вкладке.",
+      },
+      sv: {
+        name: "Klickräknare online",
+        description:
+          "Tryck för att räkna personer, saker eller repetitioner. Dra av ett tryck, ångra en nollställning och kopiera antalet. Antalet finns kvar i webbläsarfliken när du laddar om.",
+      },
+      th: {
+        name: "เครื่องนับจำนวนออนไลน์",
+        description:
+          "แตะเพื่อนับคน สิ่งของ หรือจำนวนครั้ง ลบทีละหนึ่ง ยกเลิกการรีเซ็ต และคัดลอกยอดรวมได้ จำนวนจะคงอยู่ในแท็บนี้เมื่อโหลดหน้าใหม่",
+      },
+      tr: {
+        name: "Çevrimiçi sayaç",
+        description:
+          "Kişileri, nesneleri veya tekrarları dokunarak sayın. Bir sayıyı çıkarın, sıfırlamayı geri alın ve toplamı kopyalayın. Sayfayı yenilediğinizde sayım bu sekmede kalır.",
+      },
+      vi: {
+        name: "Bộ đếm trực tuyến",
+        description:
+          "Nhấn để đếm người, đồ vật hoặc số lần lặp. Giảm một, hoàn tác đặt lại và sao chép tổng. Số đếm vẫn ở trong thẻ trình duyệt này khi tải lại.",
+      },
+      "zh-CN": {
+        name: "在线计数器",
+        description:
+          "点一下记一次，适合统计人数、清点物品或记录训练次数。支持减一、撤销重置和复制总数，刷新当前标签页后可继续计数。",
+      },
+      "zh-TW": {
+        name: "線上計數器",
+        description:
+          "點一下就能計數，適合統計人數、清點物品或記錄訓練次數。可減一、復原重設或複製總數，重新整理分頁後也能接著計數。",
+      },
+    },
+    relatedTools: ["stopwatch", "timer", "percentage-calculator"],
+  },
+  {
     slug: "tcx-viewer",
     category: "geo",
     icon: "route",
@@ -218807,6 +218941,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["linguistics-diagrams", "text-diagram-preview"],
+  },
+  "tally-counter": {
+    slug: "tally-counter",
+    category: "math",
+    secondaryCategories: ["misc"],
+    icon: "hash",
+    tags: [
+      "tally counter",
+      "click counter",
+      "online counter",
+      "hand counter",
+      "headcount",
+      "count clicks",
+      "repetition counter",
+      "inventory count",
+    ],
+    locales: {
+      ar: {
+        name: "عداد رقمي",
+        description:
+          "انقر لعد الأشخاص أو العناصر أو التكرارات. اطرح نقرة وتراجع عن التصفير وانسخ المجموع. يبقى العدد في علامة التبويب هذه عند إعادة التحميل.",
+      },
+      de: {
+        name: "Online-Klickzähler",
+        description:
+          "Zähle Personen, Gegenstände oder Wiederholungen per Klick. Ziehe einen Klick ab, mache das Zurücksetzen rückgängig und kopiere den Zählerstand. Beim Neuladen bleibt er in diesem Browser-Tab erhalten.",
+      },
+      en: {
+        name: "Online Tally Counter",
+        description:
+          "Tap to count people, items or reps. Subtract a tap, undo a reset and copy the total. Your count stays in this browser tab when you reload.",
+      },
+      es: {
+        name: "Contador online",
+        description:
+          "Cuenta personas, objetos o repeticiones con un toque. Resta un toque, deshaz un reinicio y copia el total. Tu cuenta se conserva en esta pestaña al recargar.",
+      },
+      fr: {
+        name: "Compteur en ligne",
+        description:
+          "Comptez des personnes, des objets ou des répétitions d’un geste. Retirez une unité, annulez une remise à zéro et copiez le total. Le compte reste dans cet onglet après actualisation.",
+      },
+      he: {
+        name: "מונה לחיצות מקוון",
+        description:
+          "לחצו כדי לספור אנשים, פריטים או חזרות. הפחיתו לחיצה, בטלו איפוס והעתיקו את הסכום. הספירה נשמרת בלשונית זו גם לאחר רענון.",
+      },
+      hi: {
+        name: "ऑनलाइन टैली काउंटर",
+        description:
+          "लोगों, वस्तुओं या दोहरावों को टैप करके गिनें। एक घटाएँ, रीसेट पूर्ववत करें और कुल कॉपी करें। दोबारा लोड करने पर गिनती इसी टैब में रहती है।",
+      },
+      id: {
+        name: "Penghitung Klik Online",
+        description:
+          "Ketuk untuk menghitung orang, barang, atau repetisi. Kurangi satu, batalkan reset, dan salin total. Hitungan tetap ada di tab ini saat dimuat ulang.",
+      },
+      it: {
+        name: "Contatore online",
+        description:
+          "Conta persone, oggetti o ripetizioni con un tocco. Sottrai un tocco, annulla l’azzeramento e copia il totale. Il conteggio rimane in questa scheda quando ricarichi.",
+      },
+      ja: {
+        name: "オンラインカウンター",
+        description:
+          "人数、物、回数をタップで数えます。1つ減らす、リセットを元に戻す、合計をコピーすることもできます。再読み込み後もこのタブにカウントが残ります。",
+      },
+      ko: {
+        name: "온라인 계수기",
+        description:
+          "사람, 물건 또는 반복 횟수를 눌러 세세요. 한 번 빼거나 초기화를 취소하고 총계를 복사할 수 있습니다. 새로고침해도 현재 브라우저 탭에 횟수가 유지됩니다.",
+      },
+      ms: {
+        name: "Pembilang Klik Dalam Talian",
+        description:
+          "Ketik untuk mengira orang, barang atau ulangan. Tolak satu, buat asal set semula dan salin jumlah. Kiraan kekal dalam tab ini apabila dimuat semula.",
+      },
+      nl: {
+        name: "Online klikker",
+        description:
+          "Tel mensen, voorwerpen of herhalingen met een klik. Trek een klik af, maak het resetten ongedaan en kopieer de stand. De stand blijft bij het vernieuwen in dit browsertabblad bewaard.",
+      },
+      no: {
+        name: "Klikkteller på nett",
+        description:
+          "Trykk for å telle personer, ting eller repetisjoner. Trekk fra et trykk, angre nullstilling og kopier tallet. Tallet beholdes i denne nettleserfanen når du laster inn på nytt.",
+      },
+      pl: {
+        name: "Licznik kliknięć online",
+        description:
+          "Klikaj, aby liczyć osoby, przedmioty lub powtórzenia. Odejmij kliknięcie, cofnij zerowanie i skopiuj wynik. Po odświeżeniu licznik pozostanie w tej karcie przeglądarki.",
+      },
+      pt: {
+        name: "Contador online",
+        description:
+          "Conte pessoas, itens ou repetições com um toque. Subtraia um toque, desfaça uma reinicialização e copie o total. A contagem permanece nesta aba ao recarregar.",
+      },
+      ru: {
+        name: "Счётчик нажатий онлайн",
+        description:
+          "Нажимайте, чтобы считать людей, предметы или повторения. Уменьшайте счёт, отменяйте сброс и копируйте результат. При обновлении страницы счёт сохранится в этой вкладке.",
+      },
+      sv: {
+        name: "Klickräknare online",
+        description:
+          "Tryck för att räkna personer, saker eller repetitioner. Dra av ett tryck, ångra en nollställning och kopiera antalet. Antalet finns kvar i webbläsarfliken när du laddar om.",
+      },
+      th: {
+        name: "เครื่องนับจำนวนออนไลน์",
+        description:
+          "แตะเพื่อนับคน สิ่งของ หรือจำนวนครั้ง ลบทีละหนึ่ง ยกเลิกการรีเซ็ต และคัดลอกยอดรวมได้ จำนวนจะคงอยู่ในแท็บนี้เมื่อโหลดหน้าใหม่",
+      },
+      tr: {
+        name: "Çevrimiçi sayaç",
+        description:
+          "Kişileri, nesneleri veya tekrarları dokunarak sayın. Bir sayıyı çıkarın, sıfırlamayı geri alın ve toplamı kopyalayın. Sayfayı yenilediğinizde sayım bu sekmede kalır.",
+      },
+      vi: {
+        name: "Bộ đếm trực tuyến",
+        description:
+          "Nhấn để đếm người, đồ vật hoặc số lần lặp. Giảm một, hoàn tác đặt lại và sao chép tổng. Số đếm vẫn ở trong thẻ trình duyệt này khi tải lại.",
+      },
+      "zh-CN": {
+        name: "在线计数器",
+        description:
+          "点一下记一次，适合统计人数、清点物品或记录训练次数。支持减一、撤销重置和复制总数，刷新当前标签页后可继续计数。",
+      },
+      "zh-TW": {
+        name: "線上計數器",
+        description:
+          "點一下就能計數，適合統計人數、清點物品或記錄訓練次數。可減一、復原重設或複製總數，重新整理分頁後也能接著計數。",
+      },
+    },
+    relatedTools: ["stopwatch", "timer", "percentage-calculator"],
   },
   "tcx-viewer": {
     slug: "tcx-viewer",

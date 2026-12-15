@@ -1,0 +1,12 @@
+{
+  "count": "Contagem atual",
+  "add": "Adicionar um",
+  "subtract": "Subtrair um",
+  "reset": "Zerar",
+  "undo": "Desfazer reinício",
+  "copy": "Copiar contagem",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar",
+  "keys": "Com o contador selecionado, pressione Espaço ou ↑ para adicionar um e ↓ para subtrair um.",
+  "noStorage": "O armazenamento da aba está indisponível. Copie a contagem antes de sair ou recarregar."
+}

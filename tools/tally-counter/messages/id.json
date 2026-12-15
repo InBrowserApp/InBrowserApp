@@ -1,0 +1,12 @@
+{
+  "count": "Hitungan saat ini",
+  "add": "Tambah satu",
+  "subtract": "Kurangi satu",
+  "reset": "Reset",
+  "undo": "Batalkan reset",
+  "copy": "Salin hitungan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "keys": "Saat penghitung terfokus, tekan Space atau ↑ untuk menambah dan ↓ untuk mengurangi.",
+  "noStorage": "Penyimpanan tab tidak tersedia. Salin hitungan sebelum meninggalkan atau memuat ulang halaman."
+}

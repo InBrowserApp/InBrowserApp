@@ -1,0 +1,12 @@
+{
+  "count": "Aktuellt antal",
+  "add": "Lägg till ett",
+  "subtract": "Dra av ett",
+  "reset": "Nollställ",
+  "undo": "Ångra nollställning",
+  "copy": "Kopiera antal",
+  "copied": "Kopierat",
+  "failed": "Det gick inte att kopiera",
+  "keys": "När räknaren har fokus, tryck på mellanslag eller ↑ för att lägga till ett och ↓ för att dra av ett.",
+  "noStorage": "Flikens lagring är inte tillgänglig. Kopiera antalet innan du lämnar eller laddar om sidan."
+}
