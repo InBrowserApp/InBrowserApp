@@ -1,0 +1,16 @@
+{
+  "number": "Positive integer",
+  "hint": "Enter up to 12 digits without separators.",
+  "invalid": "Enter a whole number from 1 to 999999999999 without separators.",
+  "prime": "Prime number",
+  "composite": "Composite number",
+  "one": "1 is neither prime nor composite. It has no prime factors.",
+  "factors": "Prime factorization",
+  "divisors": "Positive divisors",
+  "copyFactors": "Copy prime factorization",
+  "copyDivisors": "Copy divisors",
+  "copied": "Copied",
+  "copyFailed": "Could not copy",
+  "clear": "Clear",
+  "example": "Try example"
+}

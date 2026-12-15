@@ -3193,6 +3193,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "math",
+    name: "Калькулятор разложения на простые множители",
+    slug: "prime-factorization-calculator",
+  },
+  {
     category: "pdf",
     name: "Генератор тестовой страницы для принтера",
     slug: "printer-test-page-generator",

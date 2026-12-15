@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de fatoração em números primos",
+  "description": "Decomponha um número em fatores primos, veja o produto com expoentes e verifique se ele é primo. Liste e copie todos os divisores positivos."
+}

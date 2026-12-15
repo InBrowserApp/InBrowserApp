@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de factorización prima",
+  "description": "Descompón un número en factores primos, consulta el producto con exponentes y comprueba si es primo. Lista y copia todos sus divisores positivos."
+}

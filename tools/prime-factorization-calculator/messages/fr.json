@@ -1,0 +1,16 @@
+{
+  "number": "Entier positif",
+  "hint": "Saisissez jusqu’à 12 chiffres sans séparateur.",
+  "invalid": "Saisissez un entier entre 1 et 999999999999 sans séparateur.",
+  "prime": "Nombre premier",
+  "composite": "Nombre composé",
+  "one": "1 n’est ni premier ni composé. Il n’a pas de facteurs premiers.",
+  "factors": "Décomposition en facteurs premiers",
+  "divisors": "Diviseurs positifs",
+  "copyFactors": "Copier la décomposition",
+  "copyDivisors": "Copier les diviseurs",
+  "copied": "Copié",
+  "copyFailed": "Copie impossible",
+  "clear": "Effacer",
+  "example": "Essayer un exemple"
+}

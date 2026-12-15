@@ -3193,6 +3193,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "math",
+    name: "Asal Çarpanlara Ayırma Hesaplayıcı",
+    slug: "prime-factorization-calculator",
+  },
+  {
     category: "pdf",
     name: "Yazıcı Test Sayfası Oluşturucu",
     slug: "printer-test-page-generator",

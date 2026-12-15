@@ -1,0 +1,16 @@
+{
+  "number": "Bilangan bulat positif",
+  "hint": "Masukkan hingga 12 digit tanpa pemisah.",
+  "invalid": "Masukkan bilangan bulat dari 1 hingga 999999999999 tanpa pemisah.",
+  "prime": "Bilangan prima",
+  "composite": "Bilangan komposit",
+  "one": "1 bukan bilangan prima maupun komposit. Bilangan ini tidak memiliki faktor prima.",
+  "factors": "Faktorisasi prima",
+  "divisors": "Pembagi positif",
+  "copyFactors": "Salin faktorisasi prima",
+  "copyDivisors": "Salin pembagi",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "clear": "Hapus",
+  "example": "Coba contoh"
+}

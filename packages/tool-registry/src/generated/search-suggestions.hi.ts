@@ -3193,6 +3193,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "math",
+    name: "अभाज्य गुणनखंड कैलकुलेटर",
+    slug: "prime-factorization-calculator",
+  },
+  {
     category: "pdf",
     name: "प्रिंटर टेस्ट पेज जनरेटर",
     slug: "printer-test-page-generator",

@@ -3193,6 +3193,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "math",
+    name: "Calculadora de fatoração em números primos",
+    slug: "prime-factorization-calculator",
+  },
+  {
     category: "pdf",
     name: "Gerador de página de teste para impressora",
     slug: "printer-test-page-generator",

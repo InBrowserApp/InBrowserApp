@@ -58698,6 +58698,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "prime-factorization-calculator",
+    language: "ar",
+  },
+  {
+    slug: "prime-factorization-calculator",
+    language: "de",
+  },
+  {
+    slug: "prime-factorization-calculator",
+    language: "en",
+  },
+  {
+    slug: "prime-factorization-calculator",
+    language: "es",
+  },
+  {
+    slug: "prime-factorization-calculator",
+    language: "fr",
+  },
+  {
+    slug: "prime-factorization-calculator",
+    language: "he",
+  },
+  {
+    slug: "prime-factorization-calculator",
+    language: "hi",
+  },
+  {
+    slug: "prime-factorization-calculator",
+    language: "id",
+  },
+  {
+    slug: "prime-factorization-calculator",
+    language: "it",
+  },
+  {
+    slug: "prime-factorization-calculator",
+    language: "ja",
+  },
+  {
+    slug: "prime-factorization-calculator",
+    language: "ko",
+  },
+  {
+    slug: "prime-factorization-calculator",
+    language: "ms",
+  },
+  {
+    slug: "prime-factorization-calculator",
+    language: "nl",
+  },
+  {
+    slug: "prime-factorization-calculator",
+    language: "no",
+  },
+  {
+    slug: "prime-factorization-calculator",
+    language: "pl",
+  },
+  {
+    slug: "prime-factorization-calculator",
+    language: "pt",
+  },
+  {
+    slug: "prime-factorization-calculator",
+    language: "ru",
+  },
+  {
+    slug: "prime-factorization-calculator",
+    language: "sv",
+  },
+  {
+    slug: "prime-factorization-calculator",
+    language: "th",
+  },
+  {
+    slug: "prime-factorization-calculator",
+    language: "tr",
+  },
+  {
+    slug: "prime-factorization-calculator",
+    language: "vi",
+  },
+  {
+    slug: "prime-factorization-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "prime-factorization-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "printer-test-page-generator",
     language: "ar",
   },

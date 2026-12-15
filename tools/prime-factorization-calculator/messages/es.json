@@ -1,0 +1,16 @@
+{
+  "number": "Entero positivo",
+  "hint": "Introduce hasta 12 cifras sin separadores.",
+  "invalid": "Introduce un entero entre 1 y 999999999999 sin separadores.",
+  "prime": "Número primo",
+  "composite": "Número compuesto",
+  "one": "1 no es primo ni compuesto. No tiene factores primos.",
+  "factors": "Factorización prima",
+  "divisors": "Divisores positivos",
+  "copyFactors": "Copiar factorización prima",
+  "copyDivisors": "Copiar divisores",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar",
+  "clear": "Borrar",
+  "example": "Probar ejemplo"
+}

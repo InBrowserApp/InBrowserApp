@@ -1,0 +1,16 @@
+{
+  "number": "Số nguyên dương",
+  "hint": "Nhập tối đa 12 chữ số, không dùng dấu phân cách.",
+  "invalid": "Nhập số nguyên từ 1 đến 999999999999, không dùng dấu phân cách.",
+  "prime": "Số nguyên tố",
+  "composite": "Hợp số",
+  "one": "1 không phải số nguyên tố hay hợp số và không có thừa số nguyên tố.",
+  "factors": "Phân tích thừa số nguyên tố",
+  "divisors": "Ước dương",
+  "copyFactors": "Sao chép kết quả phân tích",
+  "copyDivisors": "Sao chép các ước",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không thể sao chép",
+  "clear": "Xóa",
+  "example": "Thử ví dụ"
+}

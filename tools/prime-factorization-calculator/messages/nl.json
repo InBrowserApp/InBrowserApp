@@ -1,0 +1,16 @@
+{
+  "number": "Positief geheel getal",
+  "hint": "Voer maximaal 12 cijfers zonder scheidingstekens in.",
+  "invalid": "Voer een geheel getal van 1 tot 999999999999 zonder scheidingstekens in.",
+  "prime": "Priemgetal",
+  "composite": "Samengesteld getal",
+  "one": "1 is geen priemgetal en geen samengesteld getal. Het heeft geen priemfactoren.",
+  "factors": "Priemfactorontbinding",
+  "divisors": "Positieve delers",
+  "copyFactors": "Priemfactorontbinding kopiëren",
+  "copyDivisors": "Delers kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt",
+  "clear": "Wissen",
+  "example": "Voorbeeld proberen"
+}

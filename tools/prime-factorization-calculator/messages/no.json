@@ -1,0 +1,16 @@
+{
+  "number": "Positivt heltall",
+  "hint": "Skriv inn opptil 12 sifre uten skilletegn.",
+  "invalid": "Skriv inn et heltall fra 1 til 999999999999 uten skilletegn.",
+  "prime": "Primtall",
+  "composite": "Sammensatt tall",
+  "one": "1 er verken et primtall eller et sammensatt tall. Det har ingen primtallsfaktorer.",
+  "factors": "Primtallsfaktorisering",
+  "divisors": "Positive divisorer",
+  "copyFactors": "Kopier primtallsfaktorisering",
+  "copyDivisors": "Kopier divisorer",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere",
+  "clear": "Tøm",
+  "example": "Prøv eksempel"
+}

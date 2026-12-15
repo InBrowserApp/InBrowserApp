@@ -84211,6 +84211,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["json-formatter", "code-screenshot-generator"],
   },
   {
+    slug: "prime-factorization-calculator",
+    category: "math",
+    icon: "network",
+    tags: [
+      "prime factors",
+      "prime decomposition",
+      "factorization",
+      "factorisation",
+      "divisors",
+      "prime number",
+      "factor tree",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التحليل إلى العوامل الأولية",
+        description:
+          "حلّل العدد إلى عوامله الأولية واعرض حاصل الضرب بالأسس وتحقق مما إذا كان أوليًا. اعرض جميع القواسم الموجبة وانسخها.",
+      },
+      de: {
+        name: "Rechner für die Primfaktorzerlegung",
+        description:
+          "Zerlege eine Zahl in Primfaktoren und prüfe, ob sie eine Primzahl ist. Kopiere die Potenzschreibweise oder die Liste aller positiven Teiler.",
+      },
+      en: {
+        name: "Prime Factorization Calculator",
+        description:
+          "Break a number into prime factors, see the product with exponents and check whether it’s prime. List and copy all positive divisors.",
+      },
+      es: {
+        name: "Calculadora de factorización prima",
+        description:
+          "Descompón un número en factores primos, consulta el producto con exponentes y comprueba si es primo. Lista y copia todos sus divisores positivos.",
+      },
+      fr: {
+        name: "Calculateur de décomposition en facteurs premiers",
+        description:
+          "Décomposez un nombre en facteurs premiers, affichez le produit sous forme de puissances et vérifiez s’il est premier. Listez et copiez tous ses diviseurs positifs.",
+      },
+      he: {
+        name: "מחשבון פירוק לגורמים ראשוניים",
+        description:
+          "פרקו מספר לגורמים ראשוניים, הציגו מכפלה בחזקות ובדקו אם הוא ראשוני. הציגו והעתיקו את כל המחלקים החיוביים.",
+      },
+      hi: {
+        name: "अभाज्य गुणनखंड कैलकुलेटर",
+        description:
+          "संख्या के अभाज्य गुणनखंड, घातों वाला गुणनफल और अभाज्य होने की जाँच देखें। सभी धनात्मक भाजक सूचीबद्ध करके कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Faktorisasi Prima",
+        description:
+          "Uraikan bilangan menjadi faktor prima, lihat hasil kali berpangkat, dan periksa apakah bilangan itu prima. Tampilkan dan salin semua pembagi positif.",
+      },
+      it: {
+        name: "Calcolatore di scomposizione in fattori primi",
+        description:
+          "Scomponi un numero in fattori primi, visualizza il prodotto con gli esponenti e verifica se è primo. Elenca e copia tutti i divisori positivi.",
+      },
+      ja: {
+        name: "素因数分解計算機",
+        description:
+          "整数を素因数分解し、指数を使った積と素数かどうかを表示します。正の約数を一覧表示してコピーできます。",
+      },
+      ko: {
+        name: "소인수분해 계산기",
+        description:
+          "정수를 소인수분해하고 거듭제곱을 사용한 곱과 소수 여부를 확인하세요. 모든 양의 약수를 나열하고 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pemfaktoran Perdana",
+        description:
+          "Uraikan nombor kepada faktor perdana, lihat hasil darab dengan kuasa dan semak sama ada nombor itu perdana. Senaraikan dan salin semua pembahagi positif.",
+      },
+      nl: {
+        name: "Priemfactoren calculator",
+        description:
+          "Ontbind een getal in priemfactoren, bekijk het product met exponenten en controleer of het een priemgetal is. Toon en kopieer alle positieve delers.",
+      },
+      no: {
+        name: "Primtallsfaktorisering kalkulator",
+        description:
+          "Del opp et tall i primtallsfaktorer, se produktet med eksponenter og sjekk om tallet er et primtall. Vis og kopier alle positive divisorer.",
+      },
+      pl: {
+        name: "Kalkulator rozkładu na czynniki pierwsze",
+        description:
+          "Rozłóż liczbę na czynniki pierwsze, zobacz iloczyn z potęgami i sprawdź, czy jest pierwsza. Wyświetl i skopiuj wszystkie dodatnie dzielniki.",
+      },
+      pt: {
+        name: "Calculadora de fatoração em números primos",
+        description:
+          "Decomponha um número em fatores primos, veja o produto com expoentes e verifique se ele é primo. Liste e copie todos os divisores positivos.",
+      },
+      ru: {
+        name: "Калькулятор разложения на простые множители",
+        description:
+          "Разложите число на простые множители, посмотрите произведение со степенями и проверьте, является ли число простым. Выведите и скопируйте все положительные делители.",
+      },
+      sv: {
+        name: "Primtalsfaktorisering kalkylator",
+        description:
+          "Dela upp ett tal i primtalsfaktorer, se produkten med exponenter och kontrollera om det är ett primtal. Visa och kopiera alla positiva delare.",
+      },
+      th: {
+        name: "เครื่องคำนวณแยกตัวประกอบเฉพาะ",
+        description:
+          "แยกจำนวนเป็นตัวประกอบเฉพาะ ดูผลคูณในรูปเลขยกกำลังและตรวจสอบว่าเป็นจำนวนเฉพาะหรือไม่ พร้อมแสดงและคัดลอกตัวหารบวกทั้งหมด",
+      },
+      tr: {
+        name: "Asal Çarpanlara Ayırma Hesaplayıcı",
+        description:
+          "Bir sayıyı asal çarpanlarına ayırın, üslü çarpımı görün ve asal olup olmadığını kontrol edin. Tüm pozitif bölenleri listeleyip kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính phân tích thừa số nguyên tố",
+        description:
+          "Phân tích một số thành thừa số nguyên tố, xem tích dưới dạng lũy thừa và kiểm tra số nguyên tố. Liệt kê và sao chép các ước dương.",
+      },
+      "zh-CN": {
+        name: "质因数分解计算器",
+        description:
+          "将整数分解为质因数，以幂的形式显示乘积并判断是否为质数。列出并复制所有正因数。",
+      },
+      "zh-TW": {
+        name: "質因數分解計算機",
+        description:
+          "將整數分解為質因數，以次方顯示乘積並判斷是否為質數。列出並複製所有正因數。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: ["gcd-lcm-calculator", "fraction-calculator"],
+  },
+  {
     slug: "printer-test-page-generator",
     category: "pdf",
     secondaryCategories: ["device"],
@@ -200948,6 +201081,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["code-formatting"],
     relatedTools: ["json-formatter", "code-screenshot-generator"],
+  },
+  "prime-factorization-calculator": {
+    slug: "prime-factorization-calculator",
+    category: "math",
+    icon: "network",
+    tags: [
+      "prime factors",
+      "prime decomposition",
+      "factorization",
+      "factorisation",
+      "divisors",
+      "prime number",
+      "factor tree",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التحليل إلى العوامل الأولية",
+        description:
+          "حلّل العدد إلى عوامله الأولية واعرض حاصل الضرب بالأسس وتحقق مما إذا كان أوليًا. اعرض جميع القواسم الموجبة وانسخها.",
+      },
+      de: {
+        name: "Rechner für die Primfaktorzerlegung",
+        description:
+          "Zerlege eine Zahl in Primfaktoren und prüfe, ob sie eine Primzahl ist. Kopiere die Potenzschreibweise oder die Liste aller positiven Teiler.",
+      },
+      en: {
+        name: "Prime Factorization Calculator",
+        description:
+          "Break a number into prime factors, see the product with exponents and check whether it’s prime. List and copy all positive divisors.",
+      },
+      es: {
+        name: "Calculadora de factorización prima",
+        description:
+          "Descompón un número en factores primos, consulta el producto con exponentes y comprueba si es primo. Lista y copia todos sus divisores positivos.",
+      },
+      fr: {
+        name: "Calculateur de décomposition en facteurs premiers",
+        description:
+          "Décomposez un nombre en facteurs premiers, affichez le produit sous forme de puissances et vérifiez s’il est premier. Listez et copiez tous ses diviseurs positifs.",
+      },
+      he: {
+        name: "מחשבון פירוק לגורמים ראשוניים",
+        description:
+          "פרקו מספר לגורמים ראשוניים, הציגו מכפלה בחזקות ובדקו אם הוא ראשוני. הציגו והעתיקו את כל המחלקים החיוביים.",
+      },
+      hi: {
+        name: "अभाज्य गुणनखंड कैलकुलेटर",
+        description:
+          "संख्या के अभाज्य गुणनखंड, घातों वाला गुणनफल और अभाज्य होने की जाँच देखें। सभी धनात्मक भाजक सूचीबद्ध करके कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Faktorisasi Prima",
+        description:
+          "Uraikan bilangan menjadi faktor prima, lihat hasil kali berpangkat, dan periksa apakah bilangan itu prima. Tampilkan dan salin semua pembagi positif.",
+      },
+      it: {
+        name: "Calcolatore di scomposizione in fattori primi",
+        description:
+          "Scomponi un numero in fattori primi, visualizza il prodotto con gli esponenti e verifica se è primo. Elenca e copia tutti i divisori positivi.",
+      },
+      ja: {
+        name: "素因数分解計算機",
+        description:
+          "整数を素因数分解し、指数を使った積と素数かどうかを表示します。正の約数を一覧表示してコピーできます。",
+      },
+      ko: {
+        name: "소인수분해 계산기",
+        description:
+          "정수를 소인수분해하고 거듭제곱을 사용한 곱과 소수 여부를 확인하세요. 모든 양의 약수를 나열하고 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pemfaktoran Perdana",
+        description:
+          "Uraikan nombor kepada faktor perdana, lihat hasil darab dengan kuasa dan semak sama ada nombor itu perdana. Senaraikan dan salin semua pembahagi positif.",
+      },
+      nl: {
+        name: "Priemfactoren calculator",
+        description:
+          "Ontbind een getal in priemfactoren, bekijk het product met exponenten en controleer of het een priemgetal is. Toon en kopieer alle positieve delers.",
+      },
+      no: {
+        name: "Primtallsfaktorisering kalkulator",
+        description:
+          "Del opp et tall i primtallsfaktorer, se produktet med eksponenter og sjekk om tallet er et primtall. Vis og kopier alle positive divisorer.",
+      },
+      pl: {
+        name: "Kalkulator rozkładu na czynniki pierwsze",
+        description:
+          "Rozłóż liczbę na czynniki pierwsze, zobacz iloczyn z potęgami i sprawdź, czy jest pierwsza. Wyświetl i skopiuj wszystkie dodatnie dzielniki.",
+      },
+      pt: {
+        name: "Calculadora de fatoração em números primos",
+        description:
+          "Decomponha um número em fatores primos, veja o produto com expoentes e verifique se ele é primo. Liste e copie todos os divisores positivos.",
+      },
+      ru: {
+        name: "Калькулятор разложения на простые множители",
+        description:
+          "Разложите число на простые множители, посмотрите произведение со степенями и проверьте, является ли число простым. Выведите и скопируйте все положительные делители.",
+      },
+      sv: {
+        name: "Primtalsfaktorisering kalkylator",
+        description:
+          "Dela upp ett tal i primtalsfaktorer, se produkten med exponenter och kontrollera om det är ett primtal. Visa och kopiera alla positiva delare.",
+      },
+      th: {
+        name: "เครื่องคำนวณแยกตัวประกอบเฉพาะ",
+        description:
+          "แยกจำนวนเป็นตัวประกอบเฉพาะ ดูผลคูณในรูปเลขยกกำลังและตรวจสอบว่าเป็นจำนวนเฉพาะหรือไม่ พร้อมแสดงและคัดลอกตัวหารบวกทั้งหมด",
+      },
+      tr: {
+        name: "Asal Çarpanlara Ayırma Hesaplayıcı",
+        description:
+          "Bir sayıyı asal çarpanlarına ayırın, üslü çarpımı görün ve asal olup olmadığını kontrol edin. Tüm pozitif bölenleri listeleyip kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính phân tích thừa số nguyên tố",
+        description:
+          "Phân tích một số thành thừa số nguyên tố, xem tích dưới dạng lũy thừa và kiểm tra số nguyên tố. Liệt kê và sao chép các ước dương.",
+      },
+      "zh-CN": {
+        name: "质因数分解计算器",
+        description:
+          "将整数分解为质因数，以幂的形式显示乘积并判断是否为质数。列出并复制所有正因数。",
+      },
+      "zh-TW": {
+        name: "質因數分解計算機",
+        description:
+          "將整數分解為質因數，以次方顯示乘積並判斷是否為質數。列出並複製所有正因數。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: ["gcd-lcm-calculator", "fraction-calculator"],
   },
   "printer-test-page-generator": {
     slug: "printer-test-page-generator",
