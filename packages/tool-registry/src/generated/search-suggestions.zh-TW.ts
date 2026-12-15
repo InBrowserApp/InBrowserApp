@@ -2398,6 +2398,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "markdown-to-pdf-converter",
   },
   {
+    category: "text",
+    name: "Markdown 轉純文字工具",
+    slug: "markdown-to-text-converter",
+  },
+  {
     category: "document",
     name: "Markdown 轉 Word 轉換器",
     slug: "markdown-to-word-converter",

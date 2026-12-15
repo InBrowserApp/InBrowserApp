@@ -1,0 +1,19 @@
+{
+  "input": "Markdown",
+  "placeholder": "Plak Markdown of open een .md-bestand",
+  "example": "Voorbeeld laden",
+  "sample": "# Dagje uit\n\nWe spreken **vrijdag** af bij het [museum](https://example.org/map).\n\n- [x] Kaartjes boeken\n- [ ] Lunch inpakken",
+  "clear": "Wissen",
+  "openFile": "Bestand openen",
+  "readError": "Het bestand kon niet worden gelezen. Plak de Markdown rechtstreeks in het tekstvak.",
+  "includeUrls": "Met URL’s",
+  "output": "Platte tekst",
+  "empty": "Hier verschijnt de tekst zonder Markdown-opmaak",
+  "none": "Na het verwijderen van de opmaak blijft er geen tekst over.",
+  "working": "Bezig met omzetten…",
+  "error": "De Markdown kon niet worden omgezet. Probeer een korter stuk tekst.",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt",
+  "download": "TXT opslaan"
+}

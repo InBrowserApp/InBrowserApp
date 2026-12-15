@@ -1,0 +1,19 @@
+{
+  "input": "Markdown",
+  "placeholder": "貼上 Markdown 或開啟 .md 檔案",
+  "example": "試用範例",
+  "sample": "# 出遊計畫\n\n集合時間是**星期五**，地點在[博物館](https://example.org/map)。\n\n- [x] 訂門票\n- [ ] 準備午餐",
+  "clear": "清除",
+  "openFile": "開啟檔案",
+  "readError": "無法讀取這個檔案。請試著直接貼上 Markdown 內容。",
+  "includeUrls": "保留連結網址",
+  "output": "純文字",
+  "empty": "移除 Markdown 格式後的文字會顯示在這裡",
+  "none": "移除格式標記後沒有留下任何文字。",
+  "working": "正在轉換…",
+  "error": "無法轉換這段 Markdown。請選取較短的段落再試一次。",
+  "copy": "複製文字",
+  "copied": "已複製",
+  "copyFailed": "無法複製",
+  "download": "下載 TXT"
+}

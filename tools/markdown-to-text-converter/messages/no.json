@@ -1,0 +1,19 @@
+{
+  "input": "Markdown",
+  "placeholder": "Lim inn Markdown eller åpne en .md-fil",
+  "example": "Prøv eksempel",
+  "sample": "# Turplan\n\nVi møtes **fredag** ved [museet](https://example.org/map).\n\n- [x] Bestill billetter\n- [ ] Smør matpakke",
+  "clear": "Tøm",
+  "openFile": "Åpne fil",
+  "readError": "Kunne ikke lese filen. Prøv å lime inn Markdown-teksten.",
+  "includeUrls": "Ta med URL-er",
+  "output": "Ren tekst",
+  "empty": "Her vises teksten uten Markdown-formatering",
+  "none": "Det er ingen tekst igjen når formateringen er fjernet.",
+  "working": "Konverterer…",
+  "error": "Kunne ikke konvertere Markdown-teksten. Prøv et kortere avsnitt.",
+  "copy": "Kopier tekst",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere",
+  "download": "Last ned TXT"
+}

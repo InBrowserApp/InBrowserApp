@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter Markdown na zwykły tekst",
+  "description": "Usuń formatowanie Markdown z notatek lub pliku .md. Zachowaj listy, kod i opcjonalnie adresy URL. Skopiuj tekst lub pobierz plik TXT w kodowaniu UTF-8."
+}

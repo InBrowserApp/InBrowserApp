@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera Markdown till ren text",
+  "description": "Gör om Markdown till ren text med listor och kod. Välj om länkadresser ska följa med. Kopiera texten eller spara den som en TXT-fil i UTF-8."
+}

@@ -63093,6 +63093,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "markdown-to-text-converter",
+    category: "text",
+    secondaryCategories: ["document"],
+    icon: "remove-formatting",
+    tags: [
+      "markdown",
+      "markdown to text",
+      "md to txt",
+      "plain text",
+      "strip markdown",
+      "remove formatting",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل Markdown إلى نص عادي",
+        description:
+          "أزل تنسيق Markdown من ملاحظاتك أو من ملف بامتداد ⁦.md⁩. احتفظ بالقوائم والكود وأضف عناوين الروابط إن شئت. انسخ النص أو نزّله في ملف TXT بترميز UTF-8.",
+      },
+      de: {
+        name: "Markdown in reinen Text umwandeln",
+        description:
+          "Entferne Markdown-Formatierungen aus Notizen oder .md-Dateien. Behalte Listen, Code und auf Wunsch URLs. Kopiere den Text oder speichere eine TXT-Datei in UTF-8.",
+      },
+      en: {
+        name: "Markdown to Plain Text Converter",
+        description:
+          "Remove Markdown formatting from notes or an .md file. Keep lists, code and optional link URLs, then copy plain text or download a UTF-8 TXT file in your browser.",
+      },
+      es: {
+        name: "Conversor de Markdown a texto sin formato",
+        description:
+          "Quita el formato Markdown de tus notas o de un archivo .md. Conserva las listas, el código y, si quieres, las URL. Copia el texto o descarga un TXT en UTF-8 desde el navegador.",
+      },
+      fr: {
+        name: "Convertisseur Markdown en texte brut",
+        description:
+          "Supprimez la mise en forme Markdown de vos notes ou d’un fichier .md. Gardez les listes, le code et, au choix, les URL. Copiez le texte ou téléchargez un fichier TXT en UTF-8.",
+      },
+      he: {
+        name: "ממיר Markdown לטקסט פשוט",
+        description:
+          "הסירו עיצוב Markdown מהערות או מקובץ ⁦.md⁩. שמרו על הרשימות והקוד ובחרו אם לכלול את כתובות הקישורים. העתיקו את הטקסט או הורידו קובץ TXT בקידוד UTF-8.",
+      },
+      hi: {
+        name: "Markdown को सादे टेक्स्ट में बदलें",
+        description:
+          "नोट्स या .md फ़ाइल से Markdown फ़ॉर्मैटिंग हटाएँ। सूचियाँ और कोड बनाए रखें, चाहें तो लिंक के URL भी रखें। ब्राउज़र में टेक्स्ट कॉपी करें या UTF-8 में TXT फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter Markdown ke Teks Biasa",
+        description:
+          "Hapus format Markdown dari catatan atau file .md. Pertahankan daftar, kode, dan URL jika perlu. Salin teks biasa atau unduh file TXT UTF-8 langsung di browser.",
+      },
+      it: {
+        name: "Convertitore da Markdown a testo semplice",
+        description:
+          "Rimuovi la formattazione Markdown dagli appunti o da un file .md. Mantieni gli elenchi, il codice e, se vuoi, gli URL. Copia il testo o scarica un file TXT in UTF-8.",
+      },
+      ja: {
+        name: "Markdownからプレーンテキストへの変換ツール",
+        description:
+          "メモや .md ファイルからMarkdownの書式を取り除き、リストやコードを残します。リンク先のURLも残せます。ブラウザー上でプレーンテキストをコピーしたり、UTF-8のTXTファイルとして保存したりできます。",
+      },
+      ko: {
+        name: "Markdown → 일반 텍스트 변환기",
+        description:
+          "메모나 .md 파일에서 Markdown 서식을 제거하고 목록과 코드는 그대로 유지합니다. 링크 주소도 남길 수 있습니다. 브라우저에서 일반 텍스트를 복사하거나 UTF-8로 인코딩된 TXT 파일로 저장하세요.",
+      },
+      ms: {
+        name: "Penukar Markdown kepada Teks Biasa",
+        description:
+          "Buang pemformatan Markdown daripada nota atau fail .md. Kekalkan senarai, kod dan URL jika perlu. Salin teks biasa atau muat turun fail TXT UTF-8 dalam pelayar.",
+      },
+      nl: {
+        name: "Markdown omzetten naar platte tekst",
+        description:
+          "Zet Markdown uit notities of een .md-bestand om naar platte tekst. Behoud lijsten, code en desgewenst URL’s. Kopieer de tekst of download een TXT-bestand in UTF-8.",
+      },
+      no: {
+        name: "Konverter Markdown til ren tekst",
+        description:
+          "Fjern Markdown-formatering fra notater eller en .md-fil. Behold lister, kode og eventuelt lenkeadresser. Kopier teksten eller last ned en TXT-fil i UTF-8.",
+      },
+      pl: {
+        name: "Konwerter Markdown na zwykły tekst",
+        description:
+          "Usuń formatowanie Markdown z notatek lub pliku .md. Zachowaj listy, kod i opcjonalnie adresy URL. Skopiuj tekst lub pobierz plik TXT w kodowaniu UTF-8.",
+      },
+      pt: {
+        name: "Conversor de Markdown para texto simples",
+        description:
+          "Remova a formatação Markdown de anotações ou de um arquivo .md. Mantenha listas, código e, se quiser, URLs. Copie o texto ou baixe um arquivo TXT em UTF-8 pelo navegador.",
+      },
+      ru: {
+        name: "Конвертер Markdown в обычный текст",
+        description:
+          "Уберите разметку из заметок или файла .md. Сохраните списки, код и при желании адреса ссылок. Скопируйте текст или скачайте файл TXT в кодировке UTF-8.",
+      },
+      sv: {
+        name: "Konvertera Markdown till ren text",
+        description:
+          "Gör om Markdown till ren text med listor och kod. Välj om länkadresser ska följa med. Kopiera texten eller spara den som en TXT-fil i UTF-8.",
+      },
+      th: {
+        name: "โปรแกรมแปลง Markdown เป็นข้อความธรรมดา",
+        description:
+          "ลบการจัดรูปแบบ Markdown ออกจากบันทึกหรือไฟล์ .md โดยเก็บรายการและโค้ดไว้ เลือกเก็บ URL ของลิงก์ได้ แล้วคัดลอกข้อความธรรมดาหรือดาวน์โหลดไฟล์ TXT ที่เข้ารหัสแบบ UTF-8 ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Markdown’ı Düz Metne Dönüştürme",
+        description:
+          "Markdown notlarınızı veya .md dosyanızı düz metne çevirin. Listeleri, kodu ve isterseniz URL’leri koruyun. Metni kopyalayın veya UTF-8 kodlu TXT dosyasını indirin.",
+      },
+      vi: {
+        name: "Chuyển Markdown sang văn bản thuần túy",
+        description:
+          "Xóa định dạng Markdown trong ghi chú hoặc tệp .md. Giữ lại danh sách, mã và URL nếu cần. Sao chép văn bản thuần túy hoặc tải tệp TXT mã hóa UTF-8 ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Markdown 转纯文本工具",
+        description:
+          "粘贴 Markdown 笔记或打开 .md 文件，去掉格式标记，保留列表和代码，也可保留链接地址。直接在浏览器中复制纯文本或下载 UTF-8 编码的 TXT 文件。",
+      },
+      "zh-TW": {
+        name: "Markdown 轉純文字工具",
+        description:
+          "貼上 Markdown 筆記或開啟 .md 檔案，移除格式標記，保留清單和程式碼，也可選擇保留連結網址。直接在瀏覽器中複製純文字或下載 UTF-8 編碼的 TXT 檔。",
+      },
+    },
+    relatedGroups: ["markdown-publishing", "markdown-authoring"],
+    relatedTools: [
+      "markdown-previewer",
+      "markdown-to-word-converter",
+      "rich-text-cleaner",
+    ],
+  },
+  {
     slug: "markdown-to-word-converter",
     category: "document",
     icon: "file-pen-line",
@@ -179420,6 +179557,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "markdown-previewer",
       "markdown-html-to-epub-converter",
       "pdf-viewer",
+    ],
+  },
+  "markdown-to-text-converter": {
+    slug: "markdown-to-text-converter",
+    category: "text",
+    secondaryCategories: ["document"],
+    icon: "remove-formatting",
+    tags: [
+      "markdown",
+      "markdown to text",
+      "md to txt",
+      "plain text",
+      "strip markdown",
+      "remove formatting",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل Markdown إلى نص عادي",
+        description:
+          "أزل تنسيق Markdown من ملاحظاتك أو من ملف بامتداد ⁦.md⁩. احتفظ بالقوائم والكود وأضف عناوين الروابط إن شئت. انسخ النص أو نزّله في ملف TXT بترميز UTF-8.",
+      },
+      de: {
+        name: "Markdown in reinen Text umwandeln",
+        description:
+          "Entferne Markdown-Formatierungen aus Notizen oder .md-Dateien. Behalte Listen, Code und auf Wunsch URLs. Kopiere den Text oder speichere eine TXT-Datei in UTF-8.",
+      },
+      en: {
+        name: "Markdown to Plain Text Converter",
+        description:
+          "Remove Markdown formatting from notes or an .md file. Keep lists, code and optional link URLs, then copy plain text or download a UTF-8 TXT file in your browser.",
+      },
+      es: {
+        name: "Conversor de Markdown a texto sin formato",
+        description:
+          "Quita el formato Markdown de tus notas o de un archivo .md. Conserva las listas, el código y, si quieres, las URL. Copia el texto o descarga un TXT en UTF-8 desde el navegador.",
+      },
+      fr: {
+        name: "Convertisseur Markdown en texte brut",
+        description:
+          "Supprimez la mise en forme Markdown de vos notes ou d’un fichier .md. Gardez les listes, le code et, au choix, les URL. Copiez le texte ou téléchargez un fichier TXT en UTF-8.",
+      },
+      he: {
+        name: "ממיר Markdown לטקסט פשוט",
+        description:
+          "הסירו עיצוב Markdown מהערות או מקובץ ⁦.md⁩. שמרו על הרשימות והקוד ובחרו אם לכלול את כתובות הקישורים. העתיקו את הטקסט או הורידו קובץ TXT בקידוד UTF-8.",
+      },
+      hi: {
+        name: "Markdown को सादे टेक्स्ट में बदलें",
+        description:
+          "नोट्स या .md फ़ाइल से Markdown फ़ॉर्मैटिंग हटाएँ। सूचियाँ और कोड बनाए रखें, चाहें तो लिंक के URL भी रखें। ब्राउज़र में टेक्स्ट कॉपी करें या UTF-8 में TXT फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter Markdown ke Teks Biasa",
+        description:
+          "Hapus format Markdown dari catatan atau file .md. Pertahankan daftar, kode, dan URL jika perlu. Salin teks biasa atau unduh file TXT UTF-8 langsung di browser.",
+      },
+      it: {
+        name: "Convertitore da Markdown a testo semplice",
+        description:
+          "Rimuovi la formattazione Markdown dagli appunti o da un file .md. Mantieni gli elenchi, il codice e, se vuoi, gli URL. Copia il testo o scarica un file TXT in UTF-8.",
+      },
+      ja: {
+        name: "Markdownからプレーンテキストへの変換ツール",
+        description:
+          "メモや .md ファイルからMarkdownの書式を取り除き、リストやコードを残します。リンク先のURLも残せます。ブラウザー上でプレーンテキストをコピーしたり、UTF-8のTXTファイルとして保存したりできます。",
+      },
+      ko: {
+        name: "Markdown → 일반 텍스트 변환기",
+        description:
+          "메모나 .md 파일에서 Markdown 서식을 제거하고 목록과 코드는 그대로 유지합니다. 링크 주소도 남길 수 있습니다. 브라우저에서 일반 텍스트를 복사하거나 UTF-8로 인코딩된 TXT 파일로 저장하세요.",
+      },
+      ms: {
+        name: "Penukar Markdown kepada Teks Biasa",
+        description:
+          "Buang pemformatan Markdown daripada nota atau fail .md. Kekalkan senarai, kod dan URL jika perlu. Salin teks biasa atau muat turun fail TXT UTF-8 dalam pelayar.",
+      },
+      nl: {
+        name: "Markdown omzetten naar platte tekst",
+        description:
+          "Zet Markdown uit notities of een .md-bestand om naar platte tekst. Behoud lijsten, code en desgewenst URL’s. Kopieer de tekst of download een TXT-bestand in UTF-8.",
+      },
+      no: {
+        name: "Konverter Markdown til ren tekst",
+        description:
+          "Fjern Markdown-formatering fra notater eller en .md-fil. Behold lister, kode og eventuelt lenkeadresser. Kopier teksten eller last ned en TXT-fil i UTF-8.",
+      },
+      pl: {
+        name: "Konwerter Markdown na zwykły tekst",
+        description:
+          "Usuń formatowanie Markdown z notatek lub pliku .md. Zachowaj listy, kod i opcjonalnie adresy URL. Skopiuj tekst lub pobierz plik TXT w kodowaniu UTF-8.",
+      },
+      pt: {
+        name: "Conversor de Markdown para texto simples",
+        description:
+          "Remova a formatação Markdown de anotações ou de um arquivo .md. Mantenha listas, código e, se quiser, URLs. Copie o texto ou baixe um arquivo TXT em UTF-8 pelo navegador.",
+      },
+      ru: {
+        name: "Конвертер Markdown в обычный текст",
+        description:
+          "Уберите разметку из заметок или файла .md. Сохраните списки, код и при желании адреса ссылок. Скопируйте текст или скачайте файл TXT в кодировке UTF-8.",
+      },
+      sv: {
+        name: "Konvertera Markdown till ren text",
+        description:
+          "Gör om Markdown till ren text med listor och kod. Välj om länkadresser ska följa med. Kopiera texten eller spara den som en TXT-fil i UTF-8.",
+      },
+      th: {
+        name: "โปรแกรมแปลง Markdown เป็นข้อความธรรมดา",
+        description:
+          "ลบการจัดรูปแบบ Markdown ออกจากบันทึกหรือไฟล์ .md โดยเก็บรายการและโค้ดไว้ เลือกเก็บ URL ของลิงก์ได้ แล้วคัดลอกข้อความธรรมดาหรือดาวน์โหลดไฟล์ TXT ที่เข้ารหัสแบบ UTF-8 ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Markdown’ı Düz Metne Dönüştürme",
+        description:
+          "Markdown notlarınızı veya .md dosyanızı düz metne çevirin. Listeleri, kodu ve isterseniz URL’leri koruyun. Metni kopyalayın veya UTF-8 kodlu TXT dosyasını indirin.",
+      },
+      vi: {
+        name: "Chuyển Markdown sang văn bản thuần túy",
+        description:
+          "Xóa định dạng Markdown trong ghi chú hoặc tệp .md. Giữ lại danh sách, mã và URL nếu cần. Sao chép văn bản thuần túy hoặc tải tệp TXT mã hóa UTF-8 ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Markdown 转纯文本工具",
+        description:
+          "粘贴 Markdown 笔记或打开 .md 文件，去掉格式标记，保留列表和代码，也可保留链接地址。直接在浏览器中复制纯文本或下载 UTF-8 编码的 TXT 文件。",
+      },
+      "zh-TW": {
+        name: "Markdown 轉純文字工具",
+        description:
+          "貼上 Markdown 筆記或開啟 .md 檔案，移除格式標記，保留清單和程式碼，也可選擇保留連結網址。直接在瀏覽器中複製純文字或下載 UTF-8 編碼的 TXT 檔。",
+      },
+    },
+    relatedGroups: ["markdown-publishing", "markdown-authoring"],
+    relatedTools: [
+      "markdown-previewer",
+      "markdown-to-word-converter",
+      "rich-text-cleaner",
     ],
   },
   "markdown-to-word-converter": {

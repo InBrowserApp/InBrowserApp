@@ -1,0 +1,4 @@
+{
+  "name": "Konverter Markdown til ren tekst",
+  "description": "Fjern Markdown-formatering fra notater eller en .md-fil. Behold lister, kode og eventuelt lenkeadresser. Kopier teksten eller last ned en TXT-fil i UTF-8."
+}
