@@ -488,6 +488,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpmn-viewer",
   },
   {
+    category: "finance",
+    name: "Başabaş Noktası Hesaplayıcı",
+    slug: "break-even-calculator",
+  },
+  {
     category: "games",
     name: "Briç Eli Düzenleyicisi",
     slug: "bridge-hand-editor",

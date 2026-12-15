@@ -1,0 +1,21 @@
+{
+  "fixed": "Chi phí cố định",
+  "price": "Giá bán mỗi đơn vị",
+  "cost": "Chi phí biến đổi mỗi đơn vị",
+  "planned": "Số lượng bán dự kiến (không bắt buộc)",
+  "inputs": "Chi phí và doanh số",
+  "minimum": "Số lượng hòa vốn tối thiểu",
+  "revenue": "Doanh thu tại mức này",
+  "contribution": "Số dư đảm phí mỗi đơn vị",
+  "profit": "Lãi hoặc lỗ dự kiến",
+  "impossible": "Mỗi lần bán làm tăng lỗ hoặc không góp phần bù chi phí cố định. Hãy tăng giá hoặc giảm chi phí biến đổi.",
+  "loss": "Khi không có chi phí cố định, mức bán bằng 0 là hòa vốn. Mỗi lần bán làm tăng lỗ.",
+  "flat": "Doanh thu bằng chi phí ở mọi mức bán.",
+  "invalid": "Nhập số không âm tối đa 20 ký tự, không dùng ký hiệu số mũ.",
+  "quantity": "Nhập số lượng nguyên từ 0 trở lên.",
+  "copy": "Sao chép số lượng tối thiểu",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép không thành công",
+  "clear": "Xóa tất cả",
+  "example": "Thử ví dụ"
+}

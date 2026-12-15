@@ -488,6 +488,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpmn-viewer",
   },
   {
+    category: "finance",
+    name: "손익분기점 계산기",
+    slug: "break-even-calculator",
+  },
+  {
     category: "games",
     name: "브리지 핸드·딜 편집기",
     slug: "bridge-hand-editor",

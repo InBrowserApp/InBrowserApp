@@ -1,0 +1,21 @@
+{
+  "fixed": "Fixkosten",
+  "price": "Verkaufspreis pro Einheit",
+  "cost": "Variable Kosten pro Einheit",
+  "planned": "Geplante Verkaufsmenge (optional)",
+  "inputs": "Kosten und Absatz",
+  "minimum": "Mindestmenge zum Erreichen der Gewinnschwelle",
+  "revenue": "Umsatz bei dieser Menge",
+  "contribution": "Deckungsbeitrag pro Einheit",
+  "profit": "Erwarteter Gewinn oder Verlust",
+  "impossible": "Jeder Verkauf verursacht einen Verlust oder trägt nichts zur Deckung der Fixkosten bei. Erhöhe den Preis oder senke die variablen Kosten.",
+  "loss": "Ohne Fixkosten liegt die Gewinnschwelle bei null Verkäufen. Jeder Verkauf verursacht einen Verlust.",
+  "flat": "Umsatz und Kosten sind bei jeder Verkaufsmenge gleich.",
+  "invalid": "Gib eine nicht negative Zahl mit höchstens 20 Zeichen ohne Exponenten ein.",
+  "quantity": "Gib eine ganze Anzahl von Einheiten ein, null oder mehr.",
+  "copy": "Mindestmenge kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "clear": "Alles löschen",
+  "example": "Beispiel ausprobieren"
+}

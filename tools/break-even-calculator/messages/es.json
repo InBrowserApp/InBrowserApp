@@ -1,0 +1,21 @@
+{
+  "fixed": "Costos fijos",
+  "price": "Precio de venta por unidad",
+  "cost": "Costo variable por unidad",
+  "planned": "Unidades previstas (opcional)",
+  "inputs": "Costos y ventas",
+  "minimum": "Unidades mínimas para el equilibrio",
+  "revenue": "Ingresos a este volumen",
+  "contribution": "Contribución por unidad",
+  "profit": "Ganancia o pérdida prevista",
+  "impossible": "Cada venta genera una pérdida o no contribuye a cubrir los costos fijos. Sube el precio o reduce el costo variable.",
+  "loss": "Sin costos fijos, alcanzas el equilibrio con cero ventas. Cada venta genera una pérdida.",
+  "flat": "Los ingresos igualan los costos a cualquier volumen de ventas.",
+  "invalid": "Introduce un número no negativo de hasta 20 caracteres, sin exponentes.",
+  "quantity": "Introduce un número entero de unidades igual o mayor que cero.",
+  "copy": "Copiar unidades mínimas",
+  "copied": "Copiado",
+  "failed": "Error al copiar",
+  "clear": "Borrar todo",
+  "example": "Probar ejemplo"
+}

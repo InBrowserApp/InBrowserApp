@@ -1,0 +1,21 @@
+{
+  "fixed": "Costi fissi",
+  "price": "Prezzo di vendita unitario",
+  "cost": "Costo variabile unitario",
+  "planned": "Unità previste (facoltativo)",
+  "inputs": "Costi e vendite",
+  "minimum": "Unità minime per il pareggio",
+  "revenue": "Ricavi a questo volume",
+  "contribution": "Margine di contribuzione unitario",
+  "profit": "Utile o perdita previsti",
+  "impossible": "Ogni vendita genera una perdita o non contribuisce ai costi fissi. Aumenta il prezzo o riduci il costo variabile.",
+  "loss": "Senza costi fissi, il pareggio si raggiunge con zero vendite. Ogni vendita genera una perdita.",
+  "flat": "I ricavi sono uguali ai costi a qualsiasi volume di vendita.",
+  "invalid": "Inserisci un numero non negativo di massimo 20 caratteri, senza esponenti.",
+  "quantity": "Inserisci un numero intero di unità pari o superiore a zero.",
+  "copy": "Copia unità minime",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "clear": "Cancella tutto",
+  "example": "Prova un esempio"
+}

@@ -1,0 +1,21 @@
+{
+  "fixed": "Kos tetap",
+  "price": "Harga jualan seunit",
+  "cost": "Kos berubah seunit",
+  "planned": "Unit yang dirancang untuk dijual (pilihan)",
+  "inputs": "Kos dan jualan",
+  "minimum": "Unit minimum untuk pulang modal",
+  "revenue": "Hasil pada jumlah ini",
+  "contribution": "Sumbangan seunit",
+  "profit": "Anggaran untung atau rugi",
+  "impossible": "Setiap jualan menambah kerugian atau tidak menyumbang kepada kos tetap. Naikkan harga atau kurangkan kos berubah.",
+  "loss": "Tanpa kos tetap, pulang modal berlaku pada sifar jualan. Setiap jualan menambah kerugian.",
+  "flat": "Hasil sama dengan kos pada setiap jumlah jualan.",
+  "invalid": "Masukkan nombor bukan negatif sehingga 20 aksara tanpa tatatanda eksponen.",
+  "quantity": "Masukkan bilangan unit bulat sifar atau lebih.",
+  "copy": "Salin unit minimum",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "clear": "Kosongkan semua",
+  "example": "Cuba contoh"
+}

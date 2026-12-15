@@ -488,6 +488,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpmn-viewer",
   },
   {
+    category: "finance",
+    name: "Calculateur de seuil de rentabilité",
+    slug: "break-even-calculator",
+  },
+  {
     category: "games",
     name: "Éditeur de donnes de bridge",
     slug: "bridge-hand-editor",

@@ -1,0 +1,21 @@
+{
+  "fixed": "Custos fixos",
+  "price": "Preço de venda por unidade",
+  "cost": "Custo variável por unidade",
+  "planned": "Unidades previstas (opcional)",
+  "inputs": "Custos e vendas",
+  "minimum": "Unidades mínimas para o equilíbrio",
+  "revenue": "Receita nesse volume",
+  "contribution": "Margem de contribuição unitária",
+  "profit": "Lucro ou prejuízo previsto",
+  "impossible": "Cada venda gera prejuízo ou não contribui para os custos fixos. Aumente o preço ou reduza o custo variável.",
+  "loss": "Sem custos fixos, o equilíbrio ocorre com zero vendas. Cada venda gera prejuízo.",
+  "flat": "A receita é igual aos custos em qualquer volume de vendas.",
+  "invalid": "Digite um número não negativo de até 20 caracteres, sem expoentes.",
+  "quantity": "Digite um número inteiro de unidades igual ou maior que zero.",
+  "copy": "Copiar unidades mínimas",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "clear": "Limpar tudo",
+  "example": "Testar exemplo"
+}

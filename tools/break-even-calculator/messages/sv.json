@@ -1,0 +1,21 @@
+{
+  "fixed": "Fasta kostnader",
+  "price": "Försäljningspris per enhet",
+  "cost": "Rörlig kostnad per enhet",
+  "planned": "Planerat antal sålda (valfritt)",
+  "inputs": "Kostnader och försäljning",
+  "minimum": "Minsta antal för att nå nollpunkten",
+  "revenue": "Omsättning vid detta antal",
+  "contribution": "Täckningsbidrag per enhet",
+  "profit": "Beräknad vinst eller förlust",
+  "impossible": "Varje försäljning ger en förlust eller bidrar inte till de fasta kostnaderna. Höj priset eller sänk den rörliga kostnaden.",
+  "loss": "Utan fasta kostnader nås nollpunkten vid noll försäljningar. Varje försäljning ger en förlust.",
+  "flat": "Intäkter och kostnader är lika vid alla försäljningsvolymer.",
+  "invalid": "Ange ett icke-negativt tal med högst 20 tecken utan exponenter.",
+  "quantity": "Ange ett helt antal enheter, noll eller fler.",
+  "copy": "Kopiera minsta antal",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades",
+  "clear": "Rensa allt",
+  "example": "Prova exempel"
+}

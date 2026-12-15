@@ -8926,6 +8926,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "break-even-calculator",
+    language: "ar",
+  },
+  {
+    slug: "break-even-calculator",
+    language: "de",
+  },
+  {
+    slug: "break-even-calculator",
+    language: "en",
+  },
+  {
+    slug: "break-even-calculator",
+    language: "es",
+  },
+  {
+    slug: "break-even-calculator",
+    language: "fr",
+  },
+  {
+    slug: "break-even-calculator",
+    language: "he",
+  },
+  {
+    slug: "break-even-calculator",
+    language: "hi",
+  },
+  {
+    slug: "break-even-calculator",
+    language: "id",
+  },
+  {
+    slug: "break-even-calculator",
+    language: "it",
+  },
+  {
+    slug: "break-even-calculator",
+    language: "ja",
+  },
+  {
+    slug: "break-even-calculator",
+    language: "ko",
+  },
+  {
+    slug: "break-even-calculator",
+    language: "ms",
+  },
+  {
+    slug: "break-even-calculator",
+    language: "nl",
+  },
+  {
+    slug: "break-even-calculator",
+    language: "no",
+  },
+  {
+    slug: "break-even-calculator",
+    language: "pl",
+  },
+  {
+    slug: "break-even-calculator",
+    language: "pt",
+  },
+  {
+    slug: "break-even-calculator",
+    language: "ru",
+  },
+  {
+    slug: "break-even-calculator",
+    language: "sv",
+  },
+  {
+    slug: "break-even-calculator",
+    language: "th",
+  },
+  {
+    slug: "break-even-calculator",
+    language: "tr",
+  },
+  {
+    slug: "break-even-calculator",
+    language: "vi",
+  },
+  {
+    slug: "break-even-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "break-even-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "bridge-hand-editor",
     language: "ar",
   },

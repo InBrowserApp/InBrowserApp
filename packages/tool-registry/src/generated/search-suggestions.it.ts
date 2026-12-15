@@ -488,6 +488,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpmn-viewer",
   },
   {
+    category: "finance",
+    name: "Calcolatore del punto di pareggio",
+    slug: "break-even-calculator",
+  },
+  {
     category: "games",
     name: "Editor di smazzate di bridge",
     slug: "bridge-hand-editor",

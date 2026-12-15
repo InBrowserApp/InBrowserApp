@@ -1,0 +1,21 @@
+{
+  "fixed": "Faste kostnader",
+  "price": "Salgspris per enhet",
+  "cost": "Variabel kostnad per enhet",
+  "planned": "Planlagt antall solgt (valgfritt)",
+  "inputs": "Kostnader og salg",
+  "minimum": "Minste antall for å nå dekningspunktet",
+  "revenue": "Omsetning ved dette antallet",
+  "contribution": "Dekningsbidrag per enhet",
+  "profit": "Forventet overskudd eller underskudd",
+  "impossible": "Hvert salg gir tap eller bidrar ikke til faste kostnader. Øk prisen eller reduser den variable kostnaden.",
+  "loss": "Uten faste kostnader er dekningspunktet ved null salg. Hvert salg gir tap.",
+  "flat": "Inntekter og kostnader er like ved alle salgsvolumer.",
+  "invalid": "Skriv inn et ikke-negativt tall med opptil 20 tegn uten eksponenter.",
+  "quantity": "Skriv inn et helt antall enheter, null eller mer.",
+  "copy": "Kopier minste antall",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "clear": "Tøm alt",
+  "example": "Prøv eksempel"
+}
