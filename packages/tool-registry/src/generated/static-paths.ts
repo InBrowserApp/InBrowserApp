@@ -62194,6 +62194,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "running-pace-calculator",
+    language: "ar",
+  },
+  {
+    slug: "running-pace-calculator",
+    language: "de",
+  },
+  {
+    slug: "running-pace-calculator",
+    language: "en",
+  },
+  {
+    slug: "running-pace-calculator",
+    language: "es",
+  },
+  {
+    slug: "running-pace-calculator",
+    language: "fr",
+  },
+  {
+    slug: "running-pace-calculator",
+    language: "he",
+  },
+  {
+    slug: "running-pace-calculator",
+    language: "hi",
+  },
+  {
+    slug: "running-pace-calculator",
+    language: "id",
+  },
+  {
+    slug: "running-pace-calculator",
+    language: "it",
+  },
+  {
+    slug: "running-pace-calculator",
+    language: "ja",
+  },
+  {
+    slug: "running-pace-calculator",
+    language: "ko",
+  },
+  {
+    slug: "running-pace-calculator",
+    language: "ms",
+  },
+  {
+    slug: "running-pace-calculator",
+    language: "nl",
+  },
+  {
+    slug: "running-pace-calculator",
+    language: "no",
+  },
+  {
+    slug: "running-pace-calculator",
+    language: "pl",
+  },
+  {
+    slug: "running-pace-calculator",
+    language: "pt",
+  },
+  {
+    slug: "running-pace-calculator",
+    language: "ru",
+  },
+  {
+    slug: "running-pace-calculator",
+    language: "sv",
+  },
+  {
+    slug: "running-pace-calculator",
+    language: "th",
+  },
+  {
+    slug: "running-pace-calculator",
+    language: "tr",
+  },
+  {
+    slug: "running-pace-calculator",
+    language: "vi",
+  },
+  {
+    slug: "running-pace-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "running-pace-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "s3-file-manager",
     language: "ar",
   },

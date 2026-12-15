@@ -683,6 +683,7 @@
     "@tool/rtf-to-pdf-converter": "workspace:*",
     "@tool/rtf-viewer": "workspace:*",
     "@tool/rubiks-cube-algorithm-animator": "workspace:*",
+    "@tool/running-pace-calculator": "workspace:*",
     "@tool/s3-file-manager": "workspace:*",
     "@tool/safetensors-viewer": "workspace:*",
     "@tool/sales-tax-calculator": "workspace:*",

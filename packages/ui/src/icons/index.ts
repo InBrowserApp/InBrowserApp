@@ -97,6 +97,7 @@ export {
   Folder,
   FolderInput,
   FolderPlus,
+  Footprints,
   FormInput,
   Gamepad2,
   Gauge,
