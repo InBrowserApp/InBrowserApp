@@ -1290,6 +1290,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "add-prefix-suffix",
+    language: "ar",
+  },
+  {
+    slug: "add-prefix-suffix",
+    language: "de",
+  },
+  {
+    slug: "add-prefix-suffix",
+    language: "en",
+  },
+  {
+    slug: "add-prefix-suffix",
+    language: "es",
+  },
+  {
+    slug: "add-prefix-suffix",
+    language: "fr",
+  },
+  {
+    slug: "add-prefix-suffix",
+    language: "he",
+  },
+  {
+    slug: "add-prefix-suffix",
+    language: "hi",
+  },
+  {
+    slug: "add-prefix-suffix",
+    language: "id",
+  },
+  {
+    slug: "add-prefix-suffix",
+    language: "it",
+  },
+  {
+    slug: "add-prefix-suffix",
+    language: "ja",
+  },
+  {
+    slug: "add-prefix-suffix",
+    language: "ko",
+  },
+  {
+    slug: "add-prefix-suffix",
+    language: "ms",
+  },
+  {
+    slug: "add-prefix-suffix",
+    language: "nl",
+  },
+  {
+    slug: "add-prefix-suffix",
+    language: "no",
+  },
+  {
+    slug: "add-prefix-suffix",
+    language: "pl",
+  },
+  {
+    slug: "add-prefix-suffix",
+    language: "pt",
+  },
+  {
+    slug: "add-prefix-suffix",
+    language: "ru",
+  },
+  {
+    slug: "add-prefix-suffix",
+    language: "sv",
+  },
+  {
+    slug: "add-prefix-suffix",
+    language: "th",
+  },
+  {
+    slug: "add-prefix-suffix",
+    language: "tr",
+  },
+  {
+    slug: "add-prefix-suffix",
+    language: "vi",
+  },
+  {
+    slug: "add-prefix-suffix",
+    language: "zh-CN",
+  },
+  {
+    slug: "add-prefix-suffix",
+    language: "zh-TW",
+  },
+  {
     slug: "adler32-hash-text-or-file",
     language: "ar",
   },

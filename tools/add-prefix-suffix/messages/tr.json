@@ -1,0 +1,15 @@
+{
+  "source": "Özgün metin",
+  "paste": "Her satıra bir öğe yapıştırın",
+  "prefix": "Ön ek",
+  "suffix": "Son ek",
+  "skip": "Boş satırları değiştirme",
+  "example": "Örneği dene",
+  "clear": "Tümünü temizle",
+  "result": "Sonuç",
+  "preview": "Biçimlendirilmiş satırlarınız burada görünecek",
+  "large": "Sonuç çok büyük. Ön eki veya son eki kısaltın ya da bir seferde daha az satır işleyin.",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

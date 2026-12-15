@@ -1,0 +1,15 @@
+{
+  "source": "Teks asli",
+  "paste": "Tempel satu item per baris",
+  "prefix": "Awalan",
+  "suffix": "Akhiran",
+  "skip": "Biarkan baris kosong tidak berubah",
+  "example": "Coba contoh",
+  "clear": "Hapus semua",
+  "result": "Hasil",
+  "preview": "Baris yang diformat akan muncul di sini",
+  "large": "Hasil terlalu besar. Persingkat awalan atau akhiran, atau proses lebih sedikit baris sekaligus.",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

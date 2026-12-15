@@ -73,6 +73,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "acid-base-titration-curve",
   },
   {
+    category: "text",
+    name: "Tambahkan Awalan dan Akhiran pada Baris",
+    slug: "add-prefix-suffix",
+  },
+  {
     category: "crypto",
     name: "Hash Adler-32 Teks atau File",
     slug: "adler32-hash-text-or-file",

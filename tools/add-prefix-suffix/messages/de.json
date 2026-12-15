@@ -1,0 +1,15 @@
+{
+  "source": "Originaltext",
+  "paste": "Ein Eintrag pro Zeile einfügen",
+  "prefix": "Präfix",
+  "suffix": "Suffix",
+  "skip": "Leere Zeilen unverändert lassen",
+  "example": "Beispiel ausprobieren",
+  "clear": "Alles löschen",
+  "result": "Ergebnis",
+  "preview": "Hier erscheinen die formatierten Zeilen",
+  "large": "Das Ergebnis ist zu groß. Kürze Präfix oder Suffix oder verarbeite weniger Zeilen auf einmal.",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

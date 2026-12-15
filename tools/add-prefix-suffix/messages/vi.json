@@ -1,0 +1,15 @@
+{
+  "source": "Văn bản gốc",
+  "paste": "Dán mỗi mục trên một dòng",
+  "prefix": "Tiền tố",
+  "suffix": "Hậu tố",
+  "skip": "Giữ nguyên dòng trống",
+  "example": "Thử ví dụ",
+  "clear": "Xóa tất cả",
+  "result": "Kết quả",
+  "preview": "Các dòng đã định dạng sẽ xuất hiện ở đây",
+  "large": "Kết quả quá lớn. Hãy rút ngắn tiền tố hoặc hậu tố, hoặc xử lý ít dòng hơn mỗi lần.",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép không thành công"
+}

@@ -1,0 +1,15 @@
+{
+  "source": "Testo originale",
+  "paste": "Incolla un elemento per riga",
+  "prefix": "Prefisso",
+  "suffix": "Suffisso",
+  "skip": "Lascia invariate le righe vuote",
+  "example": "Prova un esempio",
+  "clear": "Cancella tutto",
+  "result": "Risultato",
+  "preview": "Le righe formattate appariranno qui",
+  "large": "Il risultato è troppo grande. Accorcia il prefisso o il suffisso oppure elabora meno righe alla volta.",
+  "copy": "Copia",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

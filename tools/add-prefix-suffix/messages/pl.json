@@ -1,0 +1,15 @@
+{
+  "source": "Tekst źródłowy",
+  "paste": "Wklej jeden element w każdym wierszu",
+  "prefix": "Prefiks",
+  "suffix": "Sufiks",
+  "skip": "Pozostaw puste wiersze bez zmian",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść wszystko",
+  "result": "Wynik",
+  "preview": "Tutaj pojawią się sformatowane wiersze",
+  "large": "Wynik jest za duży. Skróć prefiks lub sufiks albo przetwarzaj mniej wierszy naraz.",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

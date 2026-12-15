@@ -1,0 +1,15 @@
+{
+  "source": "Texto original",
+  "paste": "Cole um item por linha",
+  "prefix": "Prefixo",
+  "suffix": "Sufixo",
+  "skip": "Manter linhas em branco",
+  "example": "Testar exemplo",
+  "clear": "Limpar tudo",
+  "result": "Resultado",
+  "preview": "As linhas formatadas aparecerão aqui",
+  "large": "O resultado é grande demais. Encurte o prefixo ou o sufixo, ou processe menos linhas por vez.",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

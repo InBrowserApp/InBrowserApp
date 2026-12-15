@@ -1,0 +1,15 @@
+{
+  "source": "Ursprunglig text",
+  "paste": "Klistra in ett objekt per rad",
+  "prefix": "Prefix",
+  "suffix": "Suffix",
+  "skip": "Lämna tomma rader oförändrade",
+  "example": "Prova exempel",
+  "clear": "Rensa allt",
+  "result": "Resultat",
+  "preview": "Dina formaterade rader visas här",
+  "large": "Resultatet är för stort. Förkorta prefixet eller suffixet, eller bearbeta färre rader åt gången.",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

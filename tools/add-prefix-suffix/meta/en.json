@@ -1,0 +1,4 @@
+{
+  "name": "Add Prefix and Suffix to Lines",
+  "description": "Add text to the beginning or end of each line. Wrap a list in quotes, add bullets or build URLs, then copy the result. Keep blank lines unchanged if needed."
+}
