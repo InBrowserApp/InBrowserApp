@@ -55938,6 +55938,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "percentage-calculator",
+    language: "ar",
+  },
+  {
+    slug: "percentage-calculator",
+    language: "de",
+  },
+  {
+    slug: "percentage-calculator",
+    language: "en",
+  },
+  {
+    slug: "percentage-calculator",
+    language: "es",
+  },
+  {
+    slug: "percentage-calculator",
+    language: "fr",
+  },
+  {
+    slug: "percentage-calculator",
+    language: "he",
+  },
+  {
+    slug: "percentage-calculator",
+    language: "hi",
+  },
+  {
+    slug: "percentage-calculator",
+    language: "id",
+  },
+  {
+    slug: "percentage-calculator",
+    language: "it",
+  },
+  {
+    slug: "percentage-calculator",
+    language: "ja",
+  },
+  {
+    slug: "percentage-calculator",
+    language: "ko",
+  },
+  {
+    slug: "percentage-calculator",
+    language: "ms",
+  },
+  {
+    slug: "percentage-calculator",
+    language: "nl",
+  },
+  {
+    slug: "percentage-calculator",
+    language: "no",
+  },
+  {
+    slug: "percentage-calculator",
+    language: "pl",
+  },
+  {
+    slug: "percentage-calculator",
+    language: "pt",
+  },
+  {
+    slug: "percentage-calculator",
+    language: "ru",
+  },
+  {
+    slug: "percentage-calculator",
+    language: "sv",
+  },
+  {
+    slug: "percentage-calculator",
+    language: "th",
+  },
+  {
+    slug: "percentage-calculator",
+    language: "tr",
+  },
+  {
+    slug: "percentage-calculator",
+    language: "vi",
+  },
+  {
+    slug: "percentage-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "percentage-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "percentage-change-calculator",
     language: "ar",
   },

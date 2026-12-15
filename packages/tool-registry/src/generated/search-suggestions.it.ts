@@ -3044,6 +3044,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calcolo percentuale",
+    slug: "percentage-calculator",
+  },
+  {
+    category: "math",
     name: "Calcolatore della variazione percentuale",
     slug: "percentage-change-calculator",
   },

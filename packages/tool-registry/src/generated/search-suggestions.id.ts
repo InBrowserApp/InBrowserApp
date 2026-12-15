@@ -3044,6 +3044,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Persen",
+    slug: "percentage-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Perubahan Persentase",
     slug: "percentage-change-calculator",
   },

@@ -1,0 +1,13 @@
+{
+  "find": "Gesucht",
+  "percent": "Prozent",
+  "part": "Anteil",
+  "whole": "Grundwert",
+  "rate": "Prozentsatz (%)",
+  "invalid": "Gib eine gültige Zahl ein.",
+  "zeroWhole": "Gib einen Grundwert ungleich null ein, um den Prozentsatz zu berechnen.",
+  "zeroPercent": "Gib einen Prozentsatz ungleich null ein, um den Grundwert zu berechnen.",
+  "copy": "Ergebnis kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen"
+}

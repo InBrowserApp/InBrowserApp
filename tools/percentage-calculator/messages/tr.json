@@ -1,0 +1,13 @@
+{
+  "find": "Ne hesaplansın?",
+  "percent": "Yüzde",
+  "part": "Parça",
+  "whole": "Bütün",
+  "rate": "Yüzde (%)",
+  "invalid": "Geçerli bir sayı girin.",
+  "zeroWhole": "Yüzdeyi hesaplamak için Bütün alanına sıfırdan farklı bir sayı girin.",
+  "zeroPercent": "Bütünü hesaplamak için sıfırdan farklı bir yüzde girin.",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı"
+}

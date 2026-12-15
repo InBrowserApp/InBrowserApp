@@ -1,0 +1,13 @@
+{
+  "find": "Bereken",
+  "percent": "Percentage",
+  "part": "Deel",
+  "whole": "Totaal",
+  "rate": "Percentage (%)",
+  "invalid": "Vul een geldig getal in.",
+  "zeroWhole": "Het totaal mag niet nul zijn als je het percentage berekent.",
+  "zeroPercent": "Het percentage mag niet nul zijn als je het totaal berekent.",
+  "copy": "Uitkomst kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt"
+}

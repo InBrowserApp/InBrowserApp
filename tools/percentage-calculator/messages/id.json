@@ -1,0 +1,13 @@
+{
+  "find": "Hitung",
+  "percent": "Persen",
+  "part": "Bagian",
+  "whole": "Total",
+  "rate": "Persentase (%)",
+  "invalid": "Masukkan angka yang valid.",
+  "zeroWhole": "Untuk menghitung persentase, masukkan total selain nol.",
+  "zeroPercent": "Untuk menghitung total, masukkan persentase selain nol.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin"
+}

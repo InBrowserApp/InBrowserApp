@@ -3044,6 +3044,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Peratus",
+    slug: "percentage-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Perubahan Peratusan",
     slug: "percentage-change-calculator",
   },

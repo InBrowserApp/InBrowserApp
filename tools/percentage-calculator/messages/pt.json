@@ -1,0 +1,13 @@
+{
+  "find": "O que você quer calcular?",
+  "percent": "Porcentagem",
+  "part": "Parte",
+  "whole": "Total",
+  "rate": "Porcentagem (%)",
+  "invalid": "Informe um número válido.",
+  "zeroWhole": "Para calcular a porcentagem, informe um total diferente de zero.",
+  "zeroPercent": "Para calcular o total, informe uma porcentagem diferente de zero.",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "copyFailed": "Não foi possível copiar"
+}

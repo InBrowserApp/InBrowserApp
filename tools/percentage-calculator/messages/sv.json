@@ -1,0 +1,13 @@
+{
+  "find": "Beräkna",
+  "percent": "Procent",
+  "part": "Delen",
+  "whole": "Det hela",
+  "rate": "Andel (%)",
+  "invalid": "Ange ett giltigt tal.",
+  "zeroWhole": "Du kan inte beräkna andelen när det hela är noll.",
+  "zeroPercent": "Du kan inte beräkna det hela när andelen är noll.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "copyFailed": "Kunde inte kopiera"
+}

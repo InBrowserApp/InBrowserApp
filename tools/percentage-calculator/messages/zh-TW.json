@@ -1,0 +1,13 @@
+{
+  "find": "要計算的值",
+  "percent": "百分比",
+  "part": "部分量",
+  "whole": "總量",
+  "rate": "百分比（%）",
+  "invalid": "請輸入有效的數值。",
+  "zeroWhole": "計算百分比時，總量不能是 0。",
+  "zeroPercent": "回推總量時，百分比不能是 0%。",
+  "copy": "複製結果",
+  "copied": "已複製",
+  "copyFailed": "無法複製"
+}

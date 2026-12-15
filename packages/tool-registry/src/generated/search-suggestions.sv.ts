@@ -3044,6 +3044,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Procenträknare",
+    slug: "percentage-calculator",
+  },
+  {
+    category: "math",
     name: "Räkna ut procentuell förändring",
     slug: "percentage-change-calculator",
   },

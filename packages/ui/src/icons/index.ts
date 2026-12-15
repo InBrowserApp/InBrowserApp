@@ -152,6 +152,7 @@ export {
   MonitorDown,
   Network,
   Pause,
+  Percent,
   Piano,
   Paintbrush,
   PaintBucket,

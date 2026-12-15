@@ -1,0 +1,13 @@
+{
+  "find": "Co obliczyć?",
+  "percent": "Procent",
+  "part": "Część",
+  "whole": "Całość",
+  "rate": "Procent (%)",
+  "invalid": "Wpisz poprawną liczbę.",
+  "zeroWhole": "Aby obliczyć procent, w polu „Całość” wpisz liczbę różną od zera.",
+  "zeroPercent": "Aby obliczyć całość, podaj procent różny od zera.",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować"
+}
