@@ -62,7 +62,12 @@ export function readCsvTable(bytes: Uint8Array, filename: string) {
 }
 
 function detectDelimiter(body: string) {
-  const { text, linebreak } = normalizeCsvRecordEndings(body, delimiters)
+  const { text, linebreak, quotedDelimiter } = normalizeCsvRecordEndings(
+    body,
+    delimiters
+  )
+  // Respect quoted field boundaries before scoring punctuation such as decimal commas.
+  if (quotedDelimiter) return quotedDelimiter
   let detected = ","
   let best = 0
   let bestWidth = 1
@@ -148,6 +153,8 @@ export function serializeCsvRow(
       // Quoting other common separators also keeps dialect detection stable on reimport.
       const quote =
         (fields.length === 1 && field === "") ||
+        // A literal "sep=" followed by an empty cell can look like an Excel directive.
+        /^sep=$/i.test(field) ||
         /[,;|\t"\r\n]/.test(field) ||
         field !== field.trim()
       return quote ? `"${field.replaceAll('"', '""')}"` : field

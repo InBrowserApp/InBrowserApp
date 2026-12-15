@@ -30,6 +30,20 @@ const actions =
   "flex flex-wrap items-center gap-2 [&_button]:h-auto [&_button]:min-h-10 [&_button]:max-w-full [&_button]:whitespace-normal"
 type State = Result | { kind: "busy" }
 
+function tablePreview(rows: string[][]) {
+  const size = 8
+  const chars = 160
+  let clipped = rows.length > size || (rows[0]?.length ?? 0) > size
+  const preview = rows.slice(0, size).map((row) =>
+    row.slice(0, size).map((cell) => {
+      if (cell.length <= chars) return cell
+      clipped = true
+      return cell.slice(0, chars).replace(/[\ud800-\udbff]$/, "") + "…"
+    })
+  )
+  return { preview, clipped }
+}
+
 export default function CsvTransposer({
   lang,
   messages: m,
@@ -68,11 +82,7 @@ export default function CsvTransposer({
         : m[state.kind]
       : ""
   const rows = result?.rows ?? []
-  const preview = rows.slice(0, 8).map((row) => row.slice(0, 8))
-  const clipped =
-    rows.length > 8 ||
-    (rows[0]?.length ?? 0) > 8 ||
-    preview.some((row) => row.some((cell) => cell.length > 160))
+  const { preview, clipped } = tablePreview(rows)
   const inputColumns = rows.length.toLocaleString(lang)
   const inputRows = rows[0]?.length.toLocaleString(lang)
   const format = result?.delimiter === "\t" ? "TSV" : "CSV"
@@ -220,11 +230,7 @@ export default function CsvTransposer({
                             dir="auto"
                             className="block max-w-52 [overflow-wrap:anywhere]"
                           >
-                            {cell.length > 160
-                              ? cell
-                                  .slice(0, 160)
-                                  .replace(/[\ud800-\udbff]$/, "") + "…"
-                              : cell}
+                            {cell}
                           </span>
                         </td>
                       ))}

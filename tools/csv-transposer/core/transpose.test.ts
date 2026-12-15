@@ -96,3 +96,38 @@ test("reports empty, malformed and oversized inputs without padding sparse table
     limit: 1_000_000,
   })
 })
+
+test.each([",", ";", "|", "\t"])(
+  "auto-detects %j next to quoted fields and preserves literal sep= rows",
+  async (sep) => {
+    const source =
+      ['"sEp="', "Paris", '"1,20"'].join(sep) +
+      "\n" +
+      ["", "London", '"1,25"'].join(sep)
+    const expected = [
+      ["sEp=", ""],
+      ["Paris", "London"],
+      ["1,20", "1,25"],
+    ]
+    for (const input of [source, new File([source], "prices.csv")]) {
+      const result = await convert(input)
+      expect(result.delimiter).toBe(sep)
+      expect(result.rows).toEqual(expected)
+      expect((await convert(await result.blob.text())).rows).toEqual([
+        ["sEp=", "Paris", "1,20"],
+        ["", "London", "1,25"],
+      ])
+    }
+  }
+)
+
+test("does not count punctuation inside quoted prices or lists when guessing the separator", async () => {
+  expect((await convert('Paris;"1,20"\nLondon;"1,25"')).rows).toEqual([
+    ["Paris", "London"],
+    ["1,20", "1,25"],
+  ])
+  expect((await convert('1,"A;B;C"\n2,"X;Y;Z"')).rows).toEqual([
+    ["1", "2"],
+    ["A;B;C", "X;Y;Z"],
+  ])
+})

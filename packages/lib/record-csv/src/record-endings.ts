@@ -6,6 +6,7 @@ export function normalizeCsvRecordEndings(
   separators: readonly string[]
 ) {
   let linebreak: CsvLinebreak | undefined
+  let quotedDelimiter: string | undefined
   let quoted = false
   let fieldStart = true
   let start = 0
@@ -18,9 +19,14 @@ export function normalizeCsvRecordEndings(
     if (quoted) {
       if (char === '"') {
         if (text[index + 1] === '"') index++
-        else quoted = false
+        else {
+          quoted = false
+          const next = text.charAt(index + 1)
+          if (separators.includes(next)) quotedDelimiter ??= next
+        }
       }
     } else if (char === '"' && fieldStart) {
+      if (index > recordStart) quotedDelimiter ??= text[index - 1]
       quoted = true
       fieldStart = false
     } else if (char === "\r" || char === "\n") {
@@ -44,6 +50,7 @@ export function normalizeCsvRecordEndings(
   }
   return {
     blankRows,
+    quotedDelimiter,
     text: chunks.length ? chunks.join("") + text.slice(start) : text,
     linebreak: linebreak || "\n",
   }
