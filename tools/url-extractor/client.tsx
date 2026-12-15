@@ -1,0 +1,137 @@
+import { useCallback, useId, useMemo, useRef, useState } from "react"
+
+import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
+import { Button } from "@workspace/ui/components/ui/button"
+import { Checkbox } from "@workspace/ui/components/ui/checkbox"
+import { Label } from "@workspace/ui/components/ui/label"
+import { Textarea } from "@workspace/ui/components/ui/textarea"
+import { BookOpen, Download, Eraser } from "@workspace/ui/icons"
+import { downloadBlob } from "@workspace/ui/lib/download-blob"
+import { extractUrls } from "./core/extract"
+import type english from "./messages/en.json"
+
+export type Messages = typeof english
+
+const panel =
+  "grid min-w-0 gap-3 rounded-xl border bg-card p-4 sm:p-5 md:row-span-3 md:grid-rows-subgrid"
+const editor =
+  "field-sizing-fixed h-40 resize-y overflow-auto leading-relaxed md:h-60"
+const action =
+  "h-auto min-h-10 max-w-full whitespace-normal max-[360px]:gap-1 max-[360px]:px-1"
+
+export default function UrlExtractor({
+  lang,
+  messages: m,
+}: Readonly<{ lang: string; messages: Messages }>) {
+  const id = useId()
+  const area = useRef<HTMLTextAreaElement>(null)
+  const [input, setInput] = useState("")
+  const [unique, setUnique] = useState(true)
+  const readInput = useCallback((node: HTMLTextAreaElement | null) => {
+    area.current = node
+    // Include text pasted before hydration.
+    if (node) setInput(node.value)
+  }, [])
+  const matches = useMemo(() => extractUrls(input), [input])
+  const urls = unique ? [...new Set(matches)] : matches
+  const output = urls.join("\n")
+  const status = matches.length
+    ? m.counts
+        .replace("{total}", matches.length.toLocaleString(lang))
+        .replace("{count}", urls.length.toLocaleString(lang))
+    : input.trim()
+      ? m.none
+      : ""
+  const Action = input ? Eraser : BookOpen
+
+  return (
+    <div className="grid gap-4 md:grid-cols-2 md:gap-y-3">
+      <div className={panel}>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <Label htmlFor={id} className="text-base leading-snug">
+            {m.input}
+          </Label>
+          <Button
+            type="button"
+            variant={input ? "ghost" : "outline"}
+            size="sm"
+            className={action}
+            onClick={() => {
+              setInput(input ? "" : m.sample)
+              area.current?.focus()
+            }}
+          >
+            <Action data-icon="inline-start" />
+            {input ? m.clear : m.example}
+          </Button>
+        </div>
+        <Textarea
+          ref={readInput}
+          id={id}
+          dir={input ? "auto" : undefined}
+          autoComplete="off"
+          autoCapitalize="off"
+          autoCorrect="off"
+          spellCheck={false}
+          className={editor}
+          placeholder={m.placeholder}
+          value={input}
+          onChange={(event) => setInput(event.currentTarget.value)}
+        />
+        <Label className="min-h-9 cursor-pointer justify-self-start leading-snug">
+          <Checkbox
+            checked={unique}
+            onCheckedChange={(checked) => setUnique(checked === true)}
+          />
+          {m.unique}
+        </Label>
+      </div>
+      <div className={panel}>
+        <div className="flex min-h-10 flex-wrap items-center justify-between gap-2">
+          <Label htmlFor={id + "-output"} className="text-base leading-snug">
+            {m.output}
+          </Label>
+          <span role="status" className="text-sm text-muted-foreground">
+            {status}
+          </span>
+        </div>
+        <Textarea
+          id={id + "-output"}
+          readOnly
+          dir={output ? "ltr" : undefined}
+          spellCheck={false}
+          className={editor + " font-mono text-sm"}
+          placeholder={m.empty}
+          value={output}
+        />
+        <div className="flex flex-wrap items-center gap-2">
+          <ToolCopyButton
+            key={output}
+            value={output}
+            variant="default"
+            size="default"
+            copyLabel={m.copy}
+            copiedLabel={m.copied}
+            failedLabel={m.copyFailed}
+            className={action + " grow"}
+          />
+          <Button
+            type="button"
+            variant="outline"
+            className={action + " grow"}
+            disabled={!output}
+            onClick={() =>
+              downloadBlob(
+                new Blob([output], { type: "text/plain;charset=utf-8" }),
+                "urls.txt"
+              )
+            }
+          >
+            <Download data-icon="inline-start" />
+            {m.download}
+          </Button>
+        </div>
+      </div>
+    </div>
+  )
+}

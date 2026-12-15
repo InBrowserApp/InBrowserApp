@@ -1,0 +1,16 @@
+{
+  "input": "Teks sumber",
+  "placeholder": "Tempel pesan, catatan, atau Markdown di sini",
+  "example": "Coba contoh",
+  "sample": "Baca [panduan ini](https://example.org/guide).\nBerita lainnya di www.example.org/news?id=7#today.\nKembali ke https://example.org/guide",
+  "clear": "Kosongkan",
+  "unique": "Hapus duplikat",
+  "output": "Daftar URL",
+  "empty": "Satu URL per baris",
+  "none": "Tidak ada tautan yang ditemukan. Cari alamat yang diawali http://, https://, atau www.",
+  "counts": "Ditemukan {total} · Tampil {count}",
+  "copy": "Salin URL",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "download": "Unduh TXT"
+}

@@ -1,0 +1,16 @@
+{
+  "input": "النص الأصلي",
+  "placeholder": "ألصق هنا رسالة أو ملاحظات أو نصًا بتنسيق Markdown",
+  "example": "تجربة مثال",
+  "sample": "[اقرأ الدليل](https://example.org/guide).\nالمزيد من الأخبار على www.example.org/news?id=7#today.\nللعودة إلى الدليل، استخدم الرابط https://example.org/guide",
+  "clear": "مسح",
+  "unique": "إزالة الروابط المكررة",
+  "output": "الروابط",
+  "empty": "رابط واحد في كل سطر",
+  "none": "لم يُعثر على روابط. تحقّق من وجود عناوين تبدأ بـ \u2066http://\u2069 أو \u2066https://\u2069 أو \u2066www.\u2069",
+  "counts": "في النص \u2066{total}\u2069 · في القائمة \u2066{count}\u2069",
+  "copy": "نسخ الروابط",
+  "copied": "تم النسخ",
+  "copyFailed": "تعذّر النسخ",
+  "download": "تنزيل TXT"
+}

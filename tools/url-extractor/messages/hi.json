@@ -1,0 +1,16 @@
+{
+  "input": "मूल टेक्स्ट",
+  "placeholder": "यहाँ कोई मैसेज, नोट्स या Markdown पेस्ट करें",
+  "example": "उदाहरण आज़माएँ",
+  "sample": "हमारी [गाइड](https://example.org/guide) पढ़ें।\nआज की ख़बरों के लिए www.example.org/news?id=7#today पर जाएँ।\nफिर https://example.org/guide पर लौटें।",
+  "clear": "साफ़ करें",
+  "unique": "डुप्लिकेट हटाएँ",
+  "output": "निकाले गए URL",
+  "empty": "हर लाइन पर एक URL",
+  "none": "कोई लिंक नहीं मिला। देखें कि टेक्स्ट में http://, https:// या www. से शुरू होने वाले पते हैं या नहीं।",
+  "counts": "कुल {total} · सूची में {count}",
+  "copy": "कॉपी करें",
+  "copied": "कॉपी हो गई",
+  "copyFailed": "कॉपी नहीं हुई",
+  "download": "TXT डाउनलोड करें"
+}

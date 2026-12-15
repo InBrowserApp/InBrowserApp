@@ -1,0 +1,16 @@
+{
+  "input": "Teks asal",
+  "placeholder": "Tampal mesej, nota atau Markdown di sini",
+  "example": "Cuba contoh",
+  "sample": "Baca [panduan ini](https://example.org/guide).\nBerita lanjut di www.example.org/news?id=7#today.\nKembali ke https://example.org/guide",
+  "clear": "Kosongkan",
+  "unique": "Buang pendua",
+  "output": "Senarai URL",
+  "empty": "Satu URL setiap baris",
+  "none": "Tiada pautan ditemui. Cari alamat yang bermula dengan http://, https:// atau www.",
+  "counts": "{total} ditemui · {count} dipapar",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin",
+  "download": "Muat turun TXT"
+}

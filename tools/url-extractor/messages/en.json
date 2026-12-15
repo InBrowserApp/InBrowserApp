@@ -1,0 +1,16 @@
+{
+  "input": "Source text",
+  "placeholder": "Paste a message, notes or Markdown here",
+  "example": "Try example",
+  "sample": "Read [the guide](https://example.org/guide).\nMore at www.example.org/news?id=7#today.\nBack to https://example.org/guide",
+  "clear": "Clear",
+  "unique": "Remove duplicates",
+  "output": "Extracted URLs",
+  "empty": "One URL per line",
+  "none": "No links found. Look for addresses starting with http://, https:// or www.",
+  "counts": "Found {total} · Listed {count}",
+  "copy": "Copy URLs",
+  "copied": "Copied",
+  "copyFailed": "Copy failed",
+  "download": "Download TXT"
+}

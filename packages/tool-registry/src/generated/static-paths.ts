@@ -73970,6 +73970,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "url-extractor",
+    language: "ar",
+  },
+  {
+    slug: "url-extractor",
+    language: "de",
+  },
+  {
+    slug: "url-extractor",
+    language: "en",
+  },
+  {
+    slug: "url-extractor",
+    language: "es",
+  },
+  {
+    slug: "url-extractor",
+    language: "fr",
+  },
+  {
+    slug: "url-extractor",
+    language: "he",
+  },
+  {
+    slug: "url-extractor",
+    language: "hi",
+  },
+  {
+    slug: "url-extractor",
+    language: "id",
+  },
+  {
+    slug: "url-extractor",
+    language: "it",
+  },
+  {
+    slug: "url-extractor",
+    language: "ja",
+  },
+  {
+    slug: "url-extractor",
+    language: "ko",
+  },
+  {
+    slug: "url-extractor",
+    language: "ms",
+  },
+  {
+    slug: "url-extractor",
+    language: "nl",
+  },
+  {
+    slug: "url-extractor",
+    language: "no",
+  },
+  {
+    slug: "url-extractor",
+    language: "pl",
+  },
+  {
+    slug: "url-extractor",
+    language: "pt",
+  },
+  {
+    slug: "url-extractor",
+    language: "ru",
+  },
+  {
+    slug: "url-extractor",
+    language: "sv",
+  },
+  {
+    slug: "url-extractor",
+    language: "th",
+  },
+  {
+    slug: "url-extractor",
+    language: "tr",
+  },
+  {
+    slug: "url-extractor",
+    language: "vi",
+  },
+  {
+    slug: "url-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "url-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "url-parser-builder",
     language: "ar",
   },

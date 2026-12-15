@@ -811,6 +811,7 @@
     "@tool/unit-price-calculator": "workspace:*",
     "@tool/unix-timestamp-converter": "workspace:*",
     "@tool/url-component-encoder-decoder": "workspace:*",
+    "@tool/url-extractor": "workspace:*",
     "@tool/url-parser-builder": "workspace:*",
     "@tool/url-tracking-cleaner": "workspace:*",
     "@tool/usb-device-inspector": "workspace:*",

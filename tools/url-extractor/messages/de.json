@@ -1,0 +1,16 @@
+{
+  "input": "Ausgangstext",
+  "placeholder": "Nachricht, Notizen oder Markdown hier einfügen",
+  "example": "Beispiel laden",
+  "sample": "Lies [die Anleitung](https://example.org/guide).\nMehr unter www.example.org/news?id=7#today.\nZurück zu https://example.org/guide",
+  "clear": "Leeren",
+  "unique": "Duplikate entfernen",
+  "output": "URL-Liste",
+  "empty": "Eine URL pro Zeile",
+  "none": "Keine Links gefunden. Prüfe, ob die Adressen mit http://, https:// oder www. beginnen.",
+  "counts": "{total} Treffer · {count} in der Liste",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "download": "TXT speichern"
+}

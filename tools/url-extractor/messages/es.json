@@ -1,0 +1,16 @@
+{
+  "input": "Texto original",
+  "placeholder": "Pega aquí un mensaje, notas o texto en Markdown",
+  "example": "Usar ejemplo",
+  "sample": "Lee [la guía](https://example.org/guide).\nMás información en www.example.org/news?id=7#today.\nVolver a https://example.org/guide",
+  "clear": "Borrar",
+  "unique": "Eliminar duplicados",
+  "output": "URL extraídas",
+  "empty": "Una URL por línea",
+  "none": "No se encontraron enlaces. Comprueba que las direcciones empiecen por http://, https:// o www.",
+  "counts": "{count} de {total} en la lista",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar",
+  "download": "Descargar TXT"
+}

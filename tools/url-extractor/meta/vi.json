@@ -1,0 +1,4 @@
+{
+  "name": "Trích xuất URL từ văn bản",
+  "description": "Dán ghi chú, email hoặc Markdown để lấy các liên kết HTTP, HTTPS và www mà không mở chúng. Loại bỏ URL trùng lặp, sao chép mỗi URL một dòng hoặc tải tệp văn bản xuống."
+}

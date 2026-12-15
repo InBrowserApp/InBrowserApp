@@ -1,0 +1,4 @@
+{
+  "name": "URLs aus Text extrahieren",
+  "description": "Extrahiere HTTP-, HTTPS- und www-Links aus Notizen, E-Mails oder Markdown, ohne sie zu öffnen. Entferne Duplikate und kopiere die Liste oder speichere sie als TXT."
+}
