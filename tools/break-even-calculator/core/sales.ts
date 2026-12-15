@@ -33,15 +33,15 @@ export function calculate(input: Record<Field, string>, lang: string) {
   if (!fixed || !price || !cost) return { errors, result: null }
 
   const contribution = price.minus(cost)
-  const minimum = contribution.gt(0)
-    ? fixed.div(contribution).ceil()
-    : fixed.isZero()
-      ? new Amount(0)
+  const minimum = fixed.isZero()
+    ? fixed
+    : contribution.gt(0)
+      ? fixed.div(contribution).ceil()
       : null
   const revenue = minimum?.times(price)
   const profit = planned?.times(contribution).minus(fixed)
   let note: "impossible" | "flat" | "loss" | undefined
-  if (!minimum) note = "impossible"
+  if (minimum === null) note = "impossible"
   else if (contribution.isZero()) note = "flat"
   else if (contribution.lt(0)) note = "loss"
   return { errors, result: { minimum, revenue, contribution, profit, note } }
