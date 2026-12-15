@@ -1,0 +1,18 @@
+{
+  "input": "Listen din ({count})",
+  "example": "Bruk eksempel",
+  "items": "Ingrid\nSondre\nNora\nEmil\nÅse",
+  "clear": "Tøm",
+  "hint": "Én oppføring per linje. Tomme linjer hoppes over. Duplikater beholdes.",
+  "needMore": "Skriv en ny oppføring på neste linje for å blande listen.",
+  "shuffle": "Bland listen",
+  "again": "Bland på nytt",
+  "output": "Tilfeldig rekkefølge",
+  "round": "Runde {number}",
+  "empty": "Her vises den nye rekkefølgen.",
+  "numbered": "Nummerer linjene",
+  "copy": "Kopier listen",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere",
+  "download": "Last ned TXT"
+}

@@ -1,0 +1,18 @@
+{
+  "input": "Senarai anda ({count})",
+  "example": "Gunakan contoh",
+  "items": "Aina\nAmir\nMei Ling\nKumar\nFarah",
+  "clear": "Kosongkan",
+  "hint": "Satu entri setiap baris. Baris kosong dilangkau dan entri berulang dikekalkan.",
+  "needMore": "Tambah baris kedua untuk merawakkan senarai.",
+  "shuffle": "Rawakkan senarai",
+  "again": "Rawakkan semula",
+  "output": "Senarai rawak",
+  "round": "Pusingan {number}",
+  "empty": "Susunan baharu akan dipaparkan di sini.",
+  "numbered": "Nomborkan setiap baris",
+  "copy": "Salin senarai",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin",
+  "download": "Muat turun TXT"
+}

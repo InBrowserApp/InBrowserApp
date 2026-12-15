@@ -1,0 +1,18 @@
+{
+  "input": "La tua lista ({count})",
+  "example": "Usa l’esempio",
+  "items": "Giulia\nMarco\nSofia\nLuca\nChiara",
+  "clear": "Cancella",
+  "hint": "Una voce per riga. Le righe vuote vengono ignorate e i duplicati vengono mantenuti.",
+  "needMore": "Aggiungi una seconda riga per mescolare la lista.",
+  "shuffle": "Mescola la lista",
+  "again": "Mescola di nuovo",
+  "output": "Lista mescolata",
+  "round": "Sorteggio {number}",
+  "empty": "Il nuovo ordine apparirà qui.",
+  "numbered": "Numera le righe",
+  "copy": "Copia la lista",
+  "copied": "Copiato",
+  "copyFailed": "Impossibile copiare",
+  "download": "Scarica TXT"
+}

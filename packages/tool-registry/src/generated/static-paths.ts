@@ -41586,6 +41586,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "list-randomizer",
+    language: "ar",
+  },
+  {
+    slug: "list-randomizer",
+    language: "de",
+  },
+  {
+    slug: "list-randomizer",
+    language: "en",
+  },
+  {
+    slug: "list-randomizer",
+    language: "es",
+  },
+  {
+    slug: "list-randomizer",
+    language: "fr",
+  },
+  {
+    slug: "list-randomizer",
+    language: "he",
+  },
+  {
+    slug: "list-randomizer",
+    language: "hi",
+  },
+  {
+    slug: "list-randomizer",
+    language: "id",
+  },
+  {
+    slug: "list-randomizer",
+    language: "it",
+  },
+  {
+    slug: "list-randomizer",
+    language: "ja",
+  },
+  {
+    slug: "list-randomizer",
+    language: "ko",
+  },
+  {
+    slug: "list-randomizer",
+    language: "ms",
+  },
+  {
+    slug: "list-randomizer",
+    language: "nl",
+  },
+  {
+    slug: "list-randomizer",
+    language: "no",
+  },
+  {
+    slug: "list-randomizer",
+    language: "pl",
+  },
+  {
+    slug: "list-randomizer",
+    language: "pt",
+  },
+  {
+    slug: "list-randomizer",
+    language: "ru",
+  },
+  {
+    slug: "list-randomizer",
+    language: "sv",
+  },
+  {
+    slug: "list-randomizer",
+    language: "th",
+  },
+  {
+    slug: "list-randomizer",
+    language: "tr",
+  },
+  {
+    slug: "list-randomizer",
+    language: "vi",
+  },
+  {
+    slug: "list-randomizer",
+    language: "zh-CN",
+  },
+  {
+    slug: "list-randomizer",
+    language: "zh-TW",
+  },
+  {
     slug: "lithophane-maker",
     language: "ar",
   },

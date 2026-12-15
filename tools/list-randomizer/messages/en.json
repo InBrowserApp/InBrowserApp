@@ -1,0 +1,18 @@
+{
+  "input": "Your list ({count})",
+  "example": "Use example",
+  "items": "Alex\nMaya\nSam\nNoah\nElena",
+  "clear": "Clear",
+  "hint": "One item per line. Blank lines are skipped. Repeated items are kept.",
+  "needMore": "Add a second line to shuffle the list.",
+  "shuffle": "Shuffle list",
+  "again": "Shuffle again",
+  "output": "Shuffled list",
+  "round": "Shuffle {number}",
+  "empty": "The new order will appear here.",
+  "numbered": "Number the lines",
+  "copy": "Copy list",
+  "copied": "Copied",
+  "copyFailed": "Copy failed",
+  "download": "Download TXT"
+}

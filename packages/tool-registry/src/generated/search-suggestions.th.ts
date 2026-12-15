@@ -2263,6 +2263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "random",
+    name: "เครื่องมือสุ่มลำดับรายการ",
+    slug: "list-randomizer",
+  },
+  {
     category: "3d-cad",
     name: "สร้างลิโทเฟนจากรูปถ่าย",
     slug: "lithophane-maker",

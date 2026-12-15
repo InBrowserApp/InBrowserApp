@@ -1,0 +1,18 @@
+{
+  "input": "Din lista ({count})",
+  "example": "Använd exempel",
+  "items": "Elsa\nViktor\nAlma\nHugo\nLinnea",
+  "clear": "Rensa",
+  "hint": "En post per rad. Tomma rader hoppas över. Dubbletter behålls.",
+  "needMore": "Lägg till en andra rad med innehåll för att blanda listan.",
+  "shuffle": "Blanda listan",
+  "again": "Blanda igen",
+  "output": "Blandad lista",
+  "round": "Omgång {number}",
+  "empty": "Den nya ordningen visas här.",
+  "numbered": "Numrera raderna",
+  "copy": "Kopiera listan",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera",
+  "download": "Ladda ner TXT"
+}

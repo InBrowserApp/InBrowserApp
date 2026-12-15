@@ -1,0 +1,18 @@
+{
+  "input": "원본 목록({count}개)",
+  "example": "예제 사용",
+  "items": "민준\n서연\n지후\n수아\n도윤",
+  "clear": "지우기",
+  "hint": "한 줄에 항목을 하나씩 입력하세요. 빈 줄은 건너뛰고 중복 항목은 그대로 둡니다.",
+  "needMore": "한 줄 더 입력하면 순서를 섞을 수 있습니다.",
+  "shuffle": "순서 섞기",
+  "again": "다시 섞기",
+  "output": "섞은 목록",
+  "round": "{number}회차",
+  "empty": "새로운 순서가 여기에 표시됩니다.",
+  "numbered": "줄 번호 표시",
+  "copy": "목록 복사",
+  "copied": "복사됨",
+  "copyFailed": "복사 실패",
+  "download": "TXT 다운로드"
+}

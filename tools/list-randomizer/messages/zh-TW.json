@@ -1,0 +1,18 @@
+{
+  "input": "原始清單（{count} 項）",
+  "example": "使用範例",
+  "items": "怡君\n家豪\n雅婷\n冠廷\n佩珊",
+  "clear": "清除",
+  "hint": "每行一個項目。略過空白行，保留重複項目。",
+  "needMore": "再輸入一行即可隨機排序。",
+  "shuffle": "隨機排序",
+  "again": "重新打亂",
+  "output": "排序結果",
+  "round": "第 {number} 輪",
+  "empty": "新的順序會顯示在這裡。",
+  "numbered": "加上編號",
+  "copy": "複製清單",
+  "copied": "已複製",
+  "copyFailed": "複製失敗",
+  "download": "下載 TXT"
+}

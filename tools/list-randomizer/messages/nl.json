@@ -1,0 +1,18 @@
+{
+  "input": "Je lijst ({count})",
+  "example": "Voorbeeld gebruiken",
+  "items": "Sanne\nDaan\nNoor\nBram\nFleur",
+  "clear": "Wissen",
+  "hint": "Eén item per regel. Lege regels worden overgeslagen. Dubbele regels blijven behouden.",
+  "needMore": "Zet een tweede item op een nieuwe regel om de lijst te schudden.",
+  "shuffle": "Lijst schudden",
+  "again": "Opnieuw schudden",
+  "output": "Willekeurige volgorde",
+  "round": "Ronde {number}",
+  "empty": "Hier verschijnt de nieuwe volgorde.",
+  "numbered": "Regels nummeren",
+  "copy": "Lijst kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt",
+  "download": "TXT downloaden"
+}
