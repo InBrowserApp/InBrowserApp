@@ -21,6 +21,7 @@ function useLocalTime(seconds: boolean) {
     let timeout: number
     function refresh() {
       window.clearTimeout(timeout)
+      if (document.hidden) return
       const time = new Date()
       setNow(time)
       timeout = window.setTimeout(

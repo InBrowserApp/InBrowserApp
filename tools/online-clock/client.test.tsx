@@ -6,6 +6,7 @@ import m from "./messages/en.json"
 afterEach(() => {
   cleanup()
   vi.useRealTimers()
+  vi.restoreAllMocks()
 })
 
 function setup(hour: number) {
@@ -38,6 +39,11 @@ test("updates on minute boundaries and resyncs after the tab resumes", () => {
   expect(time()).toBe("11:59AM")
   act(() => vi.advanceTimersByTime(100))
   expect(time()).toBe("12:00PM")
+  const hidden = vi.spyOn(document, "hidden", "get").mockReturnValue(true)
+  fireEvent(document, new Event("visibilitychange"))
+  act(() => vi.advanceTimersByTime(60000))
+  expect(time()).toBe("12:00PM")
+  hidden.mockReturnValue(false)
   vi.setSystemTime(new Date(2027, 0, 4, 15, 45, 12))
   fireEvent(document, new Event("visibilitychange"))
   expect(time()).toBe("3:45PM")
