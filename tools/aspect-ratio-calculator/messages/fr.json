@@ -1,0 +1,16 @@
+{
+  "source": "Dimensions ou format d’origine",
+  "width": "Largeur",
+  "height": "Hauteur",
+  "swap": "Inverser la largeur et la hauteur",
+  "target": "Nouvelles dimensions",
+  "newWidth": "Nouvelle largeur (px)",
+  "newHeight": "Nouvelle hauteur (px)",
+  "hint": "Modifiez une dimension pour calculer l’autre.",
+  "ratio": "Rapport largeur/hauteur",
+  "invalid": "Saisissez un nombre entier supérieur à zéro.",
+  "rounded": "La dimension calculée est arrondie au pixel le plus proche, avec un minimum de 1 px.",
+  "copy": "Copier les dimensions",
+  "copied": "Copié",
+  "copyFailed": "Échec de la copie"
+}

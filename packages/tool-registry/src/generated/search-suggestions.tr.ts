@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "asciidoc-viewer",
   },
   {
+    category: "image",
+    name: "En Boy Oranı Hesaplayıcı",
+    slug: "aspect-ratio-calculator",
+  },
+  {
     category: "video",
     name: "ASS ve SSA Altyazı Önizleme",
     slug: "ass-subtitle-preview",

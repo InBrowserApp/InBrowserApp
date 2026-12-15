@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de relación de aspecto",
+  "description": "Calcula la relación de aspecto de una imagen o un vídeo a partir de sus dimensiones. Cambia el ancho o el alto para obtener la otra medida en píxeles y ver las proporciones."
+}

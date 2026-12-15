@@ -1,0 +1,16 @@
+{
+  "source": "Ursprunglig storlek eller bildförhållande",
+  "width": "Bredd",
+  "height": "Höjd",
+  "swap": "Byt plats på bredd och höjd",
+  "target": "Ny storlek",
+  "newWidth": "Ny bredd (px)",
+  "newHeight": "Ny höjd (px)",
+  "hint": "Ändra ett mått så beräknas det andra.",
+  "ratio": "Bildförhållande",
+  "invalid": "Ange ett positivt heltal.",
+  "rounded": "Det beräknade måttet avrundas till närmaste hela pixel och blir minst 1 px.",
+  "copy": "Kopiera mått",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera"
+}

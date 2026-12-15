@@ -3958,6 +3958,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "aspect-ratio-calculator",
+    language: "ar",
+  },
+  {
+    slug: "aspect-ratio-calculator",
+    language: "de",
+  },
+  {
+    slug: "aspect-ratio-calculator",
+    language: "en",
+  },
+  {
+    slug: "aspect-ratio-calculator",
+    language: "es",
+  },
+  {
+    slug: "aspect-ratio-calculator",
+    language: "fr",
+  },
+  {
+    slug: "aspect-ratio-calculator",
+    language: "he",
+  },
+  {
+    slug: "aspect-ratio-calculator",
+    language: "hi",
+  },
+  {
+    slug: "aspect-ratio-calculator",
+    language: "id",
+  },
+  {
+    slug: "aspect-ratio-calculator",
+    language: "it",
+  },
+  {
+    slug: "aspect-ratio-calculator",
+    language: "ja",
+  },
+  {
+    slug: "aspect-ratio-calculator",
+    language: "ko",
+  },
+  {
+    slug: "aspect-ratio-calculator",
+    language: "ms",
+  },
+  {
+    slug: "aspect-ratio-calculator",
+    language: "nl",
+  },
+  {
+    slug: "aspect-ratio-calculator",
+    language: "no",
+  },
+  {
+    slug: "aspect-ratio-calculator",
+    language: "pl",
+  },
+  {
+    slug: "aspect-ratio-calculator",
+    language: "pt",
+  },
+  {
+    slug: "aspect-ratio-calculator",
+    language: "ru",
+  },
+  {
+    slug: "aspect-ratio-calculator",
+    language: "sv",
+  },
+  {
+    slug: "aspect-ratio-calculator",
+    language: "th",
+  },
+  {
+    slug: "aspect-ratio-calculator",
+    language: "tr",
+  },
+  {
+    slug: "aspect-ratio-calculator",
+    language: "vi",
+  },
+  {
+    slug: "aspect-ratio-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "aspect-ratio-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "ass-subtitle-preview",
     language: "ar",
   },

@@ -5680,6 +5680,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["asciidoc-to-html-converter", "asciidoc-to-pdf-converter"],
   },
   {
+    slug: "aspect-ratio-calculator",
+    category: "image",
+    secondaryCategories: ["video", "math"],
+    icon: "ratio",
+    tags: [
+      "aspect ratio",
+      "pixel dimensions",
+      "resolution",
+      "width",
+      "height",
+      "16:9",
+      "9:16",
+      "proportions",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة العرض إلى الارتفاع",
+        description:
+          "احسب نسبة العرض إلى الارتفاع من أبعاد الصورة أو الفيديو. أدخل عرضًا أو ارتفاعًا جديدًا لحساب البعد الآخر بالبكسل ومعاينة شكل الإطار.",
+      },
+      de: {
+        name: "Seitenverhältnis berechnen",
+        description:
+          "Berechne das Seitenverhältnis eines Bildes oder Videos aus Breite und Höhe. Gib ein neues Maß ein, um das andere in Pixeln zu berechnen und die Proportionen in der Vorschau zu prüfen.",
+      },
+      en: {
+        name: "Aspect Ratio Calculator",
+        description:
+          "Find the aspect ratio of an image or video from its dimensions. Enter a new width or height to calculate the other side in pixels and preview the proportions.",
+      },
+      es: {
+        name: "Calculadora de relación de aspecto",
+        description:
+          "Calcula la relación de aspecto de una imagen o un vídeo a partir de sus dimensiones. Cambia el ancho o el alto para obtener la otra medida en píxeles y ver las proporciones.",
+      },
+      fr: {
+        name: "Calculateur de rapport largeur/hauteur",
+        description:
+          "Calculez le rapport largeur/hauteur d’une image ou d’une vidéo à partir de ses dimensions. Modifiez la largeur ou la hauteur pour obtenir l’autre dimension en pixels et un aperçu du format.",
+      },
+      he: {
+        name: "מחשבון יחס גובה-רוחב",
+        description:
+          "חשבו את יחס הגובה-רוחב של תמונה או סרטון לפי הממדים שלהם. הזינו רוחב או גובה חדש כדי לחשב את הממד השני בפיקסלים ולראות תצוגה מקדימה של הפרופורציות.",
+      },
+      hi: {
+        name: "आस्पेक्ट रेशियो कैलकुलेटर",
+        description:
+          "इमेज या वीडियो की चौड़ाई और ऊँचाई से उसका आस्पेक्ट रेशियो निकालें। नई चौड़ाई या ऊँचाई दर्ज करें और दूसरा माप पिक्सेल में जानें। फ़्रेम का प्रीव्यू भी देखें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Aspek",
+        description:
+          "Hitung rasio aspek gambar atau video dari lebar dan tingginya. Masukkan lebar atau tinggi baru untuk menghitung sisi lainnya dalam piksel dan melihat pratinjau proporsinya.",
+      },
+      it: {
+        name: "Calcolatore del rapporto d’aspetto",
+        description:
+          "Calcola il rapporto d’aspetto di un’immagine o di un video dalle sue dimensioni. Modifica la larghezza o l’altezza per ottenere l’altra misura in pixel e vedere le proporzioni in anteprima.",
+      },
+      ja: {
+        name: "アスペクト比計算ツール",
+        description:
+          "画像や動画の幅と高さからアスペクト比を計算し、画面の形をプレビューできます。新しい幅か高さを入力すると、もう一方のピクセル数を同じ比率で計算します。",
+      },
+      ko: {
+        name: "가로세로 비율 계산기",
+        description:
+          "이미지나 동영상의 너비와 높이로 가로세로 비율을 계산하고 화면 모양을 미리 확인하세요. 새 너비나 높이를 입력하면 같은 비율로 다른 쪽의 픽셀 수를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Aspek",
+        description:
+          "Kira nisbah aspek imej atau video daripada lebar dan tingginya. Masukkan lebar atau tinggi baharu untuk mengira ukuran satu lagi sisi dalam piksel dan melihat pratonton bingkai.",
+      },
+      nl: {
+        name: "Beeldverhouding berekenen",
+        description:
+          "Bereken de beeldverhouding van een afbeelding of video op basis van de afmetingen. Vul een nieuwe breedte of hoogte in om de andere maat in pixels te berekenen en bekijk het voorbeeld.",
+      },
+      no: {
+        name: "Beregn sideforhold",
+        description:
+          "Finn sideforholdet til et bilde eller en video ut fra bredden og høyden. Angi en ny bredde eller høyde for å beregne det andre målet i piksler og se proporsjonene i forhåndsvisningen.",
+      },
+      pl: {
+        name: "Kalkulator proporcji obrazu",
+        description:
+          "Oblicz proporcje obrazu lub filmu na podstawie jego wymiarów. Wpisz nową szerokość lub wysokość, aby obliczyć drugi wymiar w pikselach i zobaczyć podgląd kadru.",
+      },
+      pt: {
+        name: "Calculadora de proporção de imagem",
+        description:
+          "Calcule a proporção de uma imagem ou de um vídeo a partir das dimensões. Altere a largura ou a altura para obter a outra medida em pixels e visualizar as proporções.",
+      },
+      ru: {
+        name: "Калькулятор соотношения сторон",
+        description:
+          "Узнайте соотношение сторон изображения или видео по его размерам. Введите новую ширину или высоту, чтобы рассчитать второй размер в пикселях и увидеть пропорции кадра.",
+      },
+      sv: {
+        name: "Beräkna bildförhållande",
+        description:
+          "Beräkna bildförhållandet för en bild eller video utifrån bredd och höjd. Ange en ny bredd eller höjd för att räkna ut det andra måttet i pixlar och förhandsgranska proportionerna.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วนภาพ",
+        description:
+          "คำนวณอัตราส่วนภาพจากขนาดของรูปภาพหรือวิดีโอ พร้อมดูตัวอย่างสัดส่วนของกรอบภาพ ป้อนความกว้างหรือความสูงใหม่เพื่อหาขนาดอีกด้านเป็นพิกเซล",
+      },
+      tr: {
+        name: "En Boy Oranı Hesaplayıcı",
+        description:
+          "Görselin veya videonun boyutlarından en boy oranını bulun. Yeni genişliği ya da yüksekliği girerek diğer boyutu piksel cinsinden hesaplayın ve çerçevenin önizlemesini görün.",
+      },
+      vi: {
+        name: "Tính tỷ lệ khung hình",
+        description:
+          "Tính tỷ lệ khung hình của ảnh hoặc video từ chiều rộng và chiều cao. Nhập chiều rộng hoặc chiều cao mới để tính chiều còn lại theo điểm ảnh và xem trước khung hình.",
+      },
+      "zh-CN": {
+        name: "宽高比计算器",
+        description:
+          "根据图片或视频的尺寸计算宽高比，预览画面比例。输入新的宽度或高度，自动算出另一边的像素数。",
+      },
+      "zh-TW": {
+        name: "長寬比計算機",
+        description:
+          "依圖片或影片的尺寸計算長寬比，預覽畫面比例。輸入新的寬度或高度，就能自動算出另一邊的像素數。",
+      },
+    },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: [
+      "image-resizer",
+      "image-cropper",
+      "video-cropper",
+      "screen-size-ppi-calculator",
+    ],
+  },
+  {
     slug: "ass-subtitle-preview",
     category: "video",
     secondaryCategories: ["text"],
@@ -120066,6 +120206,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["asciidoc"],
     relatedTools: ["asciidoc-to-html-converter", "asciidoc-to-pdf-converter"],
+  },
+  "aspect-ratio-calculator": {
+    slug: "aspect-ratio-calculator",
+    category: "image",
+    secondaryCategories: ["video", "math"],
+    icon: "ratio",
+    tags: [
+      "aspect ratio",
+      "pixel dimensions",
+      "resolution",
+      "width",
+      "height",
+      "16:9",
+      "9:16",
+      "proportions",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة العرض إلى الارتفاع",
+        description:
+          "احسب نسبة العرض إلى الارتفاع من أبعاد الصورة أو الفيديو. أدخل عرضًا أو ارتفاعًا جديدًا لحساب البعد الآخر بالبكسل ومعاينة شكل الإطار.",
+      },
+      de: {
+        name: "Seitenverhältnis berechnen",
+        description:
+          "Berechne das Seitenverhältnis eines Bildes oder Videos aus Breite und Höhe. Gib ein neues Maß ein, um das andere in Pixeln zu berechnen und die Proportionen in der Vorschau zu prüfen.",
+      },
+      en: {
+        name: "Aspect Ratio Calculator",
+        description:
+          "Find the aspect ratio of an image or video from its dimensions. Enter a new width or height to calculate the other side in pixels and preview the proportions.",
+      },
+      es: {
+        name: "Calculadora de relación de aspecto",
+        description:
+          "Calcula la relación de aspecto de una imagen o un vídeo a partir de sus dimensiones. Cambia el ancho o el alto para obtener la otra medida en píxeles y ver las proporciones.",
+      },
+      fr: {
+        name: "Calculateur de rapport largeur/hauteur",
+        description:
+          "Calculez le rapport largeur/hauteur d’une image ou d’une vidéo à partir de ses dimensions. Modifiez la largeur ou la hauteur pour obtenir l’autre dimension en pixels et un aperçu du format.",
+      },
+      he: {
+        name: "מחשבון יחס גובה-רוחב",
+        description:
+          "חשבו את יחס הגובה-רוחב של תמונה או סרטון לפי הממדים שלהם. הזינו רוחב או גובה חדש כדי לחשב את הממד השני בפיקסלים ולראות תצוגה מקדימה של הפרופורציות.",
+      },
+      hi: {
+        name: "आस्पेक्ट रेशियो कैलकुलेटर",
+        description:
+          "इमेज या वीडियो की चौड़ाई और ऊँचाई से उसका आस्पेक्ट रेशियो निकालें। नई चौड़ाई या ऊँचाई दर्ज करें और दूसरा माप पिक्सेल में जानें। फ़्रेम का प्रीव्यू भी देखें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Aspek",
+        description:
+          "Hitung rasio aspek gambar atau video dari lebar dan tingginya. Masukkan lebar atau tinggi baru untuk menghitung sisi lainnya dalam piksel dan melihat pratinjau proporsinya.",
+      },
+      it: {
+        name: "Calcolatore del rapporto d’aspetto",
+        description:
+          "Calcola il rapporto d’aspetto di un’immagine o di un video dalle sue dimensioni. Modifica la larghezza o l’altezza per ottenere l’altra misura in pixel e vedere le proporzioni in anteprima.",
+      },
+      ja: {
+        name: "アスペクト比計算ツール",
+        description:
+          "画像や動画の幅と高さからアスペクト比を計算し、画面の形をプレビューできます。新しい幅か高さを入力すると、もう一方のピクセル数を同じ比率で計算します。",
+      },
+      ko: {
+        name: "가로세로 비율 계산기",
+        description:
+          "이미지나 동영상의 너비와 높이로 가로세로 비율을 계산하고 화면 모양을 미리 확인하세요. 새 너비나 높이를 입력하면 같은 비율로 다른 쪽의 픽셀 수를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Aspek",
+        description:
+          "Kira nisbah aspek imej atau video daripada lebar dan tingginya. Masukkan lebar atau tinggi baharu untuk mengira ukuran satu lagi sisi dalam piksel dan melihat pratonton bingkai.",
+      },
+      nl: {
+        name: "Beeldverhouding berekenen",
+        description:
+          "Bereken de beeldverhouding van een afbeelding of video op basis van de afmetingen. Vul een nieuwe breedte of hoogte in om de andere maat in pixels te berekenen en bekijk het voorbeeld.",
+      },
+      no: {
+        name: "Beregn sideforhold",
+        description:
+          "Finn sideforholdet til et bilde eller en video ut fra bredden og høyden. Angi en ny bredde eller høyde for å beregne det andre målet i piksler og se proporsjonene i forhåndsvisningen.",
+      },
+      pl: {
+        name: "Kalkulator proporcji obrazu",
+        description:
+          "Oblicz proporcje obrazu lub filmu na podstawie jego wymiarów. Wpisz nową szerokość lub wysokość, aby obliczyć drugi wymiar w pikselach i zobaczyć podgląd kadru.",
+      },
+      pt: {
+        name: "Calculadora de proporção de imagem",
+        description:
+          "Calcule a proporção de uma imagem ou de um vídeo a partir das dimensões. Altere a largura ou a altura para obter a outra medida em pixels e visualizar as proporções.",
+      },
+      ru: {
+        name: "Калькулятор соотношения сторон",
+        description:
+          "Узнайте соотношение сторон изображения или видео по его размерам. Введите новую ширину или высоту, чтобы рассчитать второй размер в пикселях и увидеть пропорции кадра.",
+      },
+      sv: {
+        name: "Beräkna bildförhållande",
+        description:
+          "Beräkna bildförhållandet för en bild eller video utifrån bredd och höjd. Ange en ny bredd eller höjd för att räkna ut det andra måttet i pixlar och förhandsgranska proportionerna.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วนภาพ",
+        description:
+          "คำนวณอัตราส่วนภาพจากขนาดของรูปภาพหรือวิดีโอ พร้อมดูตัวอย่างสัดส่วนของกรอบภาพ ป้อนความกว้างหรือความสูงใหม่เพื่อหาขนาดอีกด้านเป็นพิกเซล",
+      },
+      tr: {
+        name: "En Boy Oranı Hesaplayıcı",
+        description:
+          "Görselin veya videonun boyutlarından en boy oranını bulun. Yeni genişliği ya da yüksekliği girerek diğer boyutu piksel cinsinden hesaplayın ve çerçevenin önizlemesini görün.",
+      },
+      vi: {
+        name: "Tính tỷ lệ khung hình",
+        description:
+          "Tính tỷ lệ khung hình của ảnh hoặc video từ chiều rộng và chiều cao. Nhập chiều rộng hoặc chiều cao mới để tính chiều còn lại theo điểm ảnh và xem trước khung hình.",
+      },
+      "zh-CN": {
+        name: "宽高比计算器",
+        description:
+          "根据图片或视频的尺寸计算宽高比，预览画面比例。输入新的宽度或高度，自动算出另一边的像素数。",
+      },
+      "zh-TW": {
+        name: "長寬比計算機",
+        description:
+          "依圖片或影片的尺寸計算長寬比，預覽畫面比例。輸入新的寬度或高度，就能自動算出另一邊的像素數。",
+      },
+    },
+    relatedGroups: ["image-dimensions"],
+    relatedTools: [
+      "image-resizer",
+      "image-cropper",
+      "video-cropper",
+      "screen-size-ppi-calculator",
+    ],
   },
   "ass-subtitle-preview": {
     slug: "ass-subtitle-preview",

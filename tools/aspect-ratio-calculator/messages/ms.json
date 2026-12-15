@@ -1,0 +1,16 @@
+{
+  "source": "Saiz atau nisbah asal",
+  "width": "Lebar",
+  "height": "Tinggi",
+  "swap": "Tukar kedudukan lebar dan tinggi",
+  "target": "Saiz baharu",
+  "newWidth": "Lebar baharu (px)",
+  "newHeight": "Tinggi baharu (px)",
+  "hint": "Ubah satu nilai untuk mengira nilai yang satu lagi.",
+  "ratio": "Nisbah aspek",
+  "invalid": "Masukkan integer positif.",
+  "rounded": "Hasil pengiraan dibundarkan kepada piksel terdekat dengan nilai minimum 1 px.",
+  "copy": "Salin saiz",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin"
+}

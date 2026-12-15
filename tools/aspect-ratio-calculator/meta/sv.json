@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna bildförhållande",
+  "description": "Beräkna bildförhållandet för en bild eller video utifrån bredd och höjd. Ange en ny bredd eller höjd för att räkna ut det andra måttet i pixlar och förhandsgranska proportionerna."
+}

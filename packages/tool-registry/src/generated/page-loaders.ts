@@ -63,6 +63,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "asciidoc-to-pdf-converter": () =>
     import("@tool/asciidoc-to-pdf-converter/page"),
   "asciidoc-viewer": () => import("@tool/asciidoc-viewer/page"),
+  "aspect-ratio-calculator": () => import("@tool/aspect-ratio-calculator/page"),
   "ass-subtitle-preview": () => import("@tool/ass-subtitle-preview/page"),
   "audio-converter": () => import("@tool/audio-converter/page"),
   "audio-file-player": () => import("@tool/audio-file-player/page"),

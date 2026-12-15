@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "asciidoc-viewer",
   },
   {
+    category: "image",
+    name: "Tính tỷ lệ khung hình",
+    slug: "aspect-ratio-calculator",
+  },
+  {
     category: "video",
     name: "Xem trước phụ đề ASS & SSA",
     slug: "ass-subtitle-preview",

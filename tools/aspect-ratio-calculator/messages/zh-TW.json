@@ -1,0 +1,16 @@
+{
+  "source": "原始尺寸或比例",
+  "width": "寬度",
+  "height": "高度",
+  "swap": "互換寬度與高度",
+  "target": "新尺寸",
+  "newWidth": "新寬度（px）",
+  "newHeight": "新高度（px）",
+  "hint": "修改寬度或高度，另一邊會自動依比例調整。",
+  "ratio": "長寬比",
+  "invalid": "請輸入正整數。",
+  "rounded": "另一邊的像素數已四捨五入為整數，最小為 1 像素。",
+  "copy": "複製尺寸",
+  "copied": "已複製",
+  "copyFailed": "無法複製"
+}

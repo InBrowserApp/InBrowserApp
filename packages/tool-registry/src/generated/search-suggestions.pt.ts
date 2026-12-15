@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "asciidoc-viewer",
   },
   {
+    category: "image",
+    name: "Calculadora de proporção de imagem",
+    slug: "aspect-ratio-calculator",
+  },
+  {
     category: "video",
     name: "Prévia de legendas ASS e SSA",
     slug: "ass-subtitle-preview",

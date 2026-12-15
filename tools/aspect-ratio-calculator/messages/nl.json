@@ -1,0 +1,16 @@
+{
+  "source": "Oorspronkelijke afmetingen of verhouding",
+  "width": "Breedte",
+  "height": "Hoogte",
+  "swap": "Breedte en hoogte omwisselen",
+  "target": "Nieuwe afmetingen",
+  "newWidth": "Nieuwe breedte (px)",
+  "newHeight": "Nieuwe hoogte (px)",
+  "hint": "Wijzig één maat om de andere te berekenen.",
+  "ratio": "Beeldverhouding",
+  "invalid": "Vul een positief geheel getal in.",
+  "rounded": "De berekende maat wordt afgerond op de dichtstbijzijnde hele pixel, met een minimum van 1 px.",
+  "copy": "Afmetingen kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt"
+}

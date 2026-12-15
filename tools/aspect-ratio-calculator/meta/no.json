@@ -1,0 +1,4 @@
+{
+  "name": "Beregn sideforhold",
+  "description": "Finn sideforholdet til et bilde eller en video ut fra bredden og høyden. Angi en ny bredde eller høyde for å beregne det andre målet i piksler og se proporsjonene i forhåndsvisningen."
+}

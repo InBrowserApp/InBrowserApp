@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "asciidoc-viewer",
   },
   {
+    category: "image",
+    name: "가로세로 비율 계산기",
+    slug: "aspect-ratio-calculator",
+  },
+  {
     category: "video",
     name: "ASS 및 SSA 자막 미리보기",
     slug: "ass-subtitle-preview",

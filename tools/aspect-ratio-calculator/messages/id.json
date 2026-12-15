@@ -1,0 +1,16 @@
+{
+  "source": "Ukuran atau rasio asli",
+  "width": "Lebar",
+  "height": "Tinggi",
+  "swap": "Tukar lebar dan tinggi",
+  "target": "Ukuran baru",
+  "newWidth": "Lebar baru (px)",
+  "newHeight": "Tinggi baru (px)",
+  "hint": "Ubah salah satu nilai untuk menghitung nilai lainnya.",
+  "ratio": "Rasio aspek",
+  "invalid": "Masukkan bilangan bulat positif.",
+  "rounded": "Hasil perhitungan dibulatkan ke piksel terdekat, minimal 1 px.",
+  "copy": "Salin ukuran",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin"
+}

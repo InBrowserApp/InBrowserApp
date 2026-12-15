@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "asciidoc-viewer",
   },
   {
+    category: "image",
+    name: "宽高比计算器",
+    slug: "aspect-ratio-calculator",
+  },
+  {
     category: "video",
     name: "ASS 和 SSA 字幕预览",
     slug: "ass-subtitle-preview",
