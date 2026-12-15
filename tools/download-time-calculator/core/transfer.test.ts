@@ -3,7 +3,7 @@ import {
   durationText,
   formatRate,
   readAmount,
-  sizes,
+  sizeBits,
   speeds,
   transferSeconds,
 } from "./transfer"
@@ -23,7 +23,7 @@ test.each([
 ] as const)(
   "estimates %s %s at %s %s",
   (size, sizeUnit, speed, speedUnit, expected) => {
-    const bits = readAmount(size, sizes[sizeUnit] * 8, "en")!
+    const bits = readAmount(size, sizeBits[sizeUnit], "en")!
     const rate = readAmount(speed, speeds[speedUnit], "en")!
     expect(transferSeconds(bits, rate)).toBe(expected)
   }

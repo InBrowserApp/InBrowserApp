@@ -6,7 +6,7 @@ import {
   durationText,
   formatRate,
   readAmount,
-  sizes,
+  sizeBits,
   speeds,
   transferSeconds,
 } from "./core/transfer"
@@ -21,11 +21,11 @@ export default function DownloadTimeCalculator({
   const id = useId()
   const [fields, setFields] = useState({
     size: "10",
-    sizeUnit: "GB" as keyof typeof sizes,
+    sizeUnit: "GB" as keyof typeof sizeBits,
     speed: "100",
     speedUnit: "Mbps" as keyof typeof speeds,
   })
-  const bits = readAmount(fields.size, sizes[fields.sizeUnit] * 8, lang)
+  const bits = readAmount(fields.size, sizeBits[fields.sizeUnit], lang)
   const rate = readAmount(fields.speed, speeds[fields.speedUnit], lang)
   const seconds = bits && rate ? transferSeconds(bits, rate) : null
   const estimate =
@@ -37,13 +37,9 @@ export default function DownloadTimeCalculator({
 
   function field(key: "size" | "speed") {
     const unit = key === "size" ? "sizeUnit" : "speedUnit"
-    const units = key === "size" ? sizes : speeds
+    const units = key === "size" ? sizeBits : speeds
     const invalid = !!fields[key].trim() && !(key === "size" ? bits : rate)
-    const hint = invalid
-      ? id + key + "Error"
-      : key === "speed"
-        ? id + "hint"
-        : undefined
+    const hint = invalid || key === "speed" ? id + key + "Hint" : undefined
     return (
       <div className="grid min-w-0 gap-2">
         <Label htmlFor={id + key} className="text-base leading-snug">
@@ -76,15 +72,18 @@ export default function DownloadTimeCalculator({
             ))}
           </select>
         </div>
-        {invalid ? (
-          <p id={hint} className="text-sm text-destructive">
-            {m.error}
+        {hint && (
+          <p
+            id={hint}
+            className={
+              invalid
+                ? "text-sm text-destructive"
+                : "text-sm text-muted-foreground"
+            }
+          >
+            {invalid ? m.error : m.hint}
           </p>
-        ) : key === "speed" ? (
-          <p id={hint} className="text-sm text-muted-foreground">
-            {m.hint}
-          </p>
-        ) : null}
+        )}
       </div>
     )
   }

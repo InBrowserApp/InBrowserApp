@@ -1,29 +1,29 @@
 import { Decimal } from "decimal.js"
 import { parseDecimalText } from "@workspace/localized-number"
 
-export const sizes = {
-  B: 1,
-  kB: 1e3,
-  MB: 1e6,
-  GB: 1e9,
-  TB: 1e12,
-  KiB: 2 ** 10,
-  MiB: 2 ** 20,
-  GiB: 2 ** 30,
-  TiB: 2 ** 40,
+// File sizes in bits and transfer rates in bits per second.
+export const sizeBits = {
+  B: 8,
+  kB: 8e3,
+  MB: 8e6,
+  GB: 8e9,
+  TB: 8e12,
+  KiB: 8 * 2 ** 10,
+  MiB: 8 * 2 ** 20,
+  GiB: 8 * 2 ** 30,
+  TiB: 8 * 2 ** 40,
 }
 
-// All rates are in bits per second.
 export const speeds = {
   kbps: 1e3,
   Mbps: 1e6,
   Gbps: 1e9,
-  "kB/s": 8e3,
-  "MB/s": 8e6,
-  "GB/s": 8e9,
-  "KiB/s": 8 * sizes.KiB,
-  "MiB/s": 8 * sizes.MiB,
-  "GiB/s": 8 * sizes.GiB,
+  "kB/s": sizeBits.kB,
+  "MB/s": sizeBits.MB,
+  "GB/s": sizeBits.GB,
+  "KiB/s": sizeBits.KiB,
+  "MiB/s": sizeBits.MiB,
+  "GiB/s": sizeBits.GiB,
 }
 
 export function readAmount(text: string, factor: number, lang: string) {
