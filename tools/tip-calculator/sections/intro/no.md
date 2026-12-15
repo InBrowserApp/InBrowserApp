@@ -1,6 +1,6 @@
 ## Hvor mye bør jeg gi i tips?
 
-Skriv inn totalbeløpet på kvitteringen før tips. Velg en prosent eller skriv inn din egen. Knappene er snarveier. Tipsskikker varierer etter sted og tjeneste, så sjekk om tips eller servicegebyr allerede er inkludert.
+Skriv inn totalbeløpet på kvitteringen før tips. Velg en prosent eller skriv inn din egen. Tipsskikker varierer etter sted og tjeneste, så sjekk om tips eller servicegebyr allerede er inkludert.
 
 Bruk samme valuta hele veien og utelat valutasymboler og tusenskilletegn. Kalkulatoren regner i hundredeler av en valutaenhet. Sett antall personer til **1** hvis du betaler hele regningen.
 
@@ -8,7 +8,7 @@ Bruk samme valuta hele veien og utelat valutasymboler og tusenskilletegn. Kalkul
 
 Multipliser beløpet du vil gi tips på med prosentandelen delt på 100. For en regning på **108,00** som inkluderer **8,00** i skatt, gir 18 % tips på hele regningen **19,44**, og totalen blir **127,44**.
 
-For å gi tips på beløpet før skatt skriver du **8,00** i det valgfrie skattefeltet. Tipsen blir da `(108 − 8) × 0.18 = 18`. Skatten blir værende i regningen, så totalen blir **126,00**, eller **42,00** per person for tre personer. Hvis kvitteringen bare viser en skattesats, kan [avgiftskalkulatoren](/no/tools/sales-tax-calculator/) hjelpe deg med å finne beløpet som er inkludert.
+For å gi tips på beløpet før skatt skriver du **8,00** i det valgfrie skattefeltet. Tipsen blir da `(108 − 8) × 0,18 = 18`. Skatten blir værende i regningen, så totalen blir **126,00**, eller **42,00** per person for tre personer. Hvis kvitteringen bare viser en skattesats, kan [avgiftskalkulatoren](/no/tools/sales-tax-calculator/) hjelpe deg med å finne beløpet som er inkludert.
 
 ## Hvorfor betaler noen ett øre mer?
 

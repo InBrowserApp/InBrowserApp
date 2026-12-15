@@ -1,6 +1,6 @@
 ## Berapa tip yang patut diberikan?
 
-Masukkan jumlah pada resit sebelum tip ditambah. Pilih peratus atau masukkan sendiri; butang ialah jalan pintas. Amalan tip berbeza mengikut tempat dan perkhidmatan, jadi semak resit untuk tip atau caj perkhidmatan yang sudah disertakan sebelum menambah tip.
+Masukkan jumlah pada resit sebelum tip ditambah. Pilih peratus atau masukkan sendiri. Amalan tip berbeza mengikut tempat dan perkhidmatan, jadi semak resit untuk tip atau caj perkhidmatan yang sudah disertakan sebelum menambah tip.
 
 Gunakan mata wang yang sama dan jangan masukkan simbol mata wang atau pemisah ribu. Kalkulator menggunakan perseratus unit mata wang. Tetapkan bilangan orang kepada **1** jika anda membayar seluruh bil.
 

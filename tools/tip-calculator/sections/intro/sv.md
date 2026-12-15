@@ -1,6 +1,6 @@
 ## Hur mycket ska jag ge i dricks?
 
-Ange totalbeloppet på kvittot före dricks. Välj en procentsats eller skriv in en egen. Knapparna är genvägar. Dricksseder varierar mellan platser och tjänster, så kontrollera om dricks eller serviceavgift redan ingår.
+Ange totalbeloppet på kvittot före dricks. Välj en procentsats eller skriv in en egen. Dricksseder varierar mellan platser och tjänster, så kontrollera om dricks eller serviceavgift redan ingår.
 
 Använd samma valuta genomgående och utelämna valutasymboler och tusentalsavgränsare. Kalkylatorn räknar i hundradelar av en valutaenhet. Ange **1** person om du betalar hela notan.
 
@@ -8,7 +8,7 @@ Använd samma valuta genomgående och utelämna valutasymboler och tusentalsavgr
 
 Multiplicera beloppet som du vill ge dricks på med procentsatsen delad med 100. För en nota på **108,00** som innehåller **8,00** i skatt ger 18 % dricks på hela notan **19,44**, och totalen blir **127,44**.
 
-För dricks på beloppet före skatt anger du **8,00** i det valfria skattefältet. Dricksen blir då `(108 − 8) × 0.18 = 18`. Skatten finns kvar i notan, så totalen blir **126,00**, eller **42,00** per person för tre personer. Om kvittot bara visar en skattesats kan [skattekalkylatorn](/sv/tools/sales-tax-calculator/) hjälpa dig att hitta det inkluderade beloppet.
+För dricks på beloppet före skatt anger du **8,00** i det valfria skattefältet. Dricksen blir då `(108 − 8) × 0,18 = 18`. Skatten finns kvar i notan, så totalen blir **126,00**, eller **42,00** per person för tre personer. Om kvittot bara visar en skattesats kan [skattekalkylatorn](/sv/tools/sales-tax-calculator/) hjälpa dig att hitta det inkluderade beloppet.
 
 ## Varför betalar vissa ett öre mer?
 

@@ -1,6 +1,6 @@
 ## How much should I tip?
 
-Enter the total on the receipt before adding a tip. Choose a percentage or type your own. The buttons are shortcuts. Tipping customs vary by location and service, so check the receipt for an included gratuity or service charge before adding another tip.
+Enter the total on the receipt before adding a tip. Choose a percentage or type your own. Tipping customs vary by location and service, so check the receipt for an included gratuity or service charge before adding another tip.
 
 Use the same currency throughout and omit currency symbols and thousands separators. The calculator works in hundredths of a currency unit. Set the number of people to **1** if you are paying the entire bill.
 

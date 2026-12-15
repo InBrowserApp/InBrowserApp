@@ -59,6 +59,5 @@ export function moneyFormatter(lang: string) {
     minimumFractionDigits: 2,
     maximumFractionDigits: 2,
   }).format as (value: string | number) => string
-  return (cents: bigint) =>
-    format(String(cents / 100n) + "." + String(cents % 100n).padStart(2, "0"))
+  return (cents: bigint) => format(`${cents}e-2`)
 }

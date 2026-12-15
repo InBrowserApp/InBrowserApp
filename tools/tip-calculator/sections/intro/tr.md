@@ -1,6 +1,6 @@
 ## Ne kadar bahşiş bırakmalıyım?
 
-Fişteki toplamı bahşiş eklemeden önce girin. Bir yüzde seçin veya kendiniz yazın. Düğmeler kısayoldur. Bahşiş alışkanlıkları yere ve hizmete göre değişir; tekrar bahşiş eklemeden önce fişte bahşiş veya servis ücreti bulunup bulunmadığını kontrol edin.
+Fişteki toplamı bahşiş eklemeden önce girin. Bir yüzde seçin veya kendiniz yazın. Bahşiş alışkanlıkları yere ve hizmete göre değişir; tekrar bahşiş eklemeden önce fişte bahşiş veya servis ücreti bulunup bulunmadığını kontrol edin.
 
 Tüm tutarlarda aynı para birimini kullanın; para birimi simgelerini ve binlik ayırıcıları yazmayın. Hesaplayıcı para biriminin yüzde biriyle çalışır. Hesabın tamamını ödüyorsanız kişi sayısını **1** yapın.
 
@@ -8,7 +8,7 @@ Tüm tutarlarda aynı para birimini kullanın; para birimi simgelerini ve binlik
 
 Bahşiş hesaplamak istediğiniz tutarı, yüzdenin 100’e bölümüyle çarpın. **8,00** vergi içeren **108,00** tutarındaki hesabın tamamı üzerinden %18 bahşiş **19,44**, toplam ise **127,44** olur.
 
-Bahşişi vergi öncesi ara toplam üzerinden hesaplamak için isteğe bağlı vergi alanına **8,00** girin. Bahşiş `(108 − 8) × 0.18 = 18` olur. Vergi hesapta kalır; böylece toplam **126,00**, üç kişi için kişi başı **42,00** ödersiniz. Fişte yalnızca vergi oranı varsa [satış vergisi hesaplayıcı](/tr/tools/sales-tax-calculator/) dahil edilen tutarı bulmanıza yardımcı olabilir.
+Bahşişi vergi öncesi ara toplam üzerinden hesaplamak için isteğe bağlı vergi alanına **8,00** girin. Bahşiş `(108 − 8) × 0,18 = 18` olur. Vergi hesapta kalır; böylece toplam **126,00**, üç kişi için kişi başı **42,00** ödersiniz. Fişte yalnızca vergi oranı varsa [satış vergisi hesaplayıcı](/tr/tools/sales-tax-calculator/) dahil edilen tutarı bulmanıza yardımcı olabilir.
 
 ## Neden bazı kişiler bir kuruş fazla öder?
 

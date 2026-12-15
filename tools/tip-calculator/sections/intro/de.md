@@ -1,6 +1,6 @@
 ## Wie viel Trinkgeld soll ich geben?
 
-Gib den Gesamtbetrag auf der Rechnung vor dem Trinkgeld ein. Wähle einen Prozentsatz oder gib einen eigenen ein. Die Schaltflächen sind Abkürzungen. Trinkgeldgewohnheiten unterscheiden sich je nach Ort und Service. Prüfe daher, ob bereits Trinkgeld oder eine Servicegebühr enthalten ist.
+Gib den Gesamtbetrag auf der Rechnung vor dem Trinkgeld ein. Wähle einen der vorgeschlagenen Prozentsätze oder gib einen eigenen ein. Trinkgeldgewohnheiten unterscheiden sich je nach Ort und Service. Prüfe daher, ob bereits Trinkgeld oder eine Servicegebühr enthalten ist.
 
 Verwende durchgehend dieselbe Währung und lasse Währungssymbole und Tausendertrennzeichen weg. Der Rechner arbeitet mit Hundertsteln einer Währungseinheit. Setze die Personenzahl auf **1**, wenn du die ganze Rechnung bezahlst.
 
@@ -8,7 +8,7 @@ Verwende durchgehend dieselbe Währung und lasse Währungssymbole und Tausendert
 
 Multipliziere den Betrag, auf den du Trinkgeld geben möchtest, mit dem Prozentsatz geteilt durch 100. Bei einer Rechnung von **108,00**, die **8,00** Steuer enthält, ergeben 18 % auf die ganze Rechnung **19,44** Trinkgeld und insgesamt **127,44**.
 
-Für Trinkgeld auf den Betrag vor Steuern gib **8,00** im optionalen Steuerfeld ein. Das Trinkgeld beträgt nun `(108 − 8) × 0.18 = 18`. Die Steuer bleibt in der Rechnung, also zahlst du insgesamt **126,00** oder bei drei Personen je **42,00**. Steht nur ein Steuersatz auf der Rechnung, hilft der [Umsatzsteuerrechner](/de/tools/sales-tax-calculator/) beim Ermitteln des enthaltenen Betrags.
+Für Trinkgeld auf den Betrag vor Steuern gib **8,00** im optionalen Steuerfeld ein. Das Trinkgeld beträgt nun `(108 − 8) × 0,18 = 18`. Die Steuer bleibt in der Rechnung, also zahlst du insgesamt **126,00** oder bei drei Personen je **42,00**. Steht nur ein Steuersatz auf der Rechnung, hilft der [Umsatzsteuerrechner](/de/tools/sales-tax-calculator/) beim Ermitteln des enthaltenen Betrags.
 
 ## Warum zahlen manche einen Cent mehr?
 
