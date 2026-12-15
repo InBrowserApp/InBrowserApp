@@ -1,7 +1,7 @@
-import { useEffect, useRef, useState } from "react"
+import { useEffect, useMemo, useRef, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { CreditCard, Minus, Plus, RotateCcw } from "@workspace/ui/icons"
-import { cardMM, inchMM, initialScale, Scale } from "./scale"
+import { cardMM, inchMM, Scale } from "./scale"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 
@@ -24,19 +24,27 @@ export default function OnlineRuler({
     observer.observe(track.current!)
     return () => observer.disconnect()
   }, [])
-  const scale = reference === undefined ? initialScale : reference / cardMM
+  const referenceMM = reference ? cardMM : inchMM
+  const pixels = reference ?? 96
+  const scale = pixels / referenceMM
   const adjusting = draft !== undefined
   const x = Math.min(width, draft ?? position)
   // Below two pixels per millimeter the smallest marks are hard to distinguish.
   const tooShort = adjusting && x < Math.ceil(cardMM * 2)
-  const mm = x / scale
-  const number = new Intl.NumberFormat(lang, { maximumFractionDigits: 2 })
+  // Start with integer hundredths of a millimeter so half-step ties round
+  // consistently in both metric units (120 CSS px gives exactly 31.75 mm).
+  const hundredths = (x * (referenceMM * 100)) / pixels
+  const tenths = Math.round(hundredths / 10)
+  const number = useMemo(
+    () => new Intl.NumberFormat(lang, { maximumFractionDigits: 2 }),
+    [lang]
+  )
   const readings = adjusting
     ? [[String(x), "px"]]
     : [
-        [number.format(mm / 10), "cm"],
-        [number.format(Math.round(mm * 10) / 10), "mm"],
-        [number.format(mm / inchMM), "in"],
+        [number.format(tenths / 100), "cm"],
+        [number.format(tenths / 10), "mm"],
+        [number.format(hundredths / (inchMM * 100)), "in"],
       ]
   function move(next: number) {
     if (adjusting) setDraft(next)

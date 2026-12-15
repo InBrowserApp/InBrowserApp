@@ -79,3 +79,11 @@ test("calibrates both scales from the same card edge and can restore the estimat
   click(m.reset)
   expect(ticks(1)[16]).toBe(96)
 })
+
+test("rounds metric halfway values consistently without changing inches", () => {
+  const { move, read } = setup()
+  move(120)
+  expect(read()).toContain("3.18 cm")
+  expect(read()).toContain("31.8 mm")
+  expect(read()).toContain("1.25 in")
+})

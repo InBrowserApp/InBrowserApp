@@ -2,7 +2,6 @@ import { memo } from "react"
 
 export const cardMM = 53.98
 export const inchMM = 25.4
-export const initialScale = 96 / inchMM
 
 // Keep SVG units equal to CSS pixels. A viewBox would rescale the markings on resize.
 export const Scale = memo(function Scale({
