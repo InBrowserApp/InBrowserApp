@@ -1,10 +1,6 @@
-import { useEffect, useEffectEvent, useRef, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 
-export function useChime(
-  enabled: boolean,
-  running: boolean,
-  finished: boolean
-) {
+export function useChime(enabled: boolean, running: boolean) {
   const audio = useRef<AudioContext | null>(null)
   const [unavailable, setUnavailable] = useState(false)
 
@@ -25,7 +21,7 @@ export function useChime(
     if (enabled && running && !audio.current) void prepare()
   }, [enabled, running])
 
-  const ring = useEffectEvent(() => {
+  function ring() {
     const context = audio.current
     if (!enabled || !context) return
     if (context.state !== "running") {
@@ -44,11 +40,7 @@ export function useChime(
     gain.connect(context.destination)
     tone.start(now)
     tone.stop(now + 0.8)
-  })
-
-  useEffect(() => {
-    if (finished) ring()
-  }, [finished])
+  }
 
   useEffect(
     () => () => {
@@ -57,5 +49,5 @@ export function useChime(
     []
   )
 
-  return { prepare, unavailable }
+  return { prepare, unavailable, ring }
 }

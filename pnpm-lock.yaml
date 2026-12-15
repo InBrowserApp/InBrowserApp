@@ -23147,9 +23147,6 @@ importers:
 
   tools/pomodoro-timer:
     dependencies:
-      '@workspace/localized-number':
-        specifier: workspace:*
-        version: link:../../packages/lib/localized-number
       '@workspace/tool-sdk':
         specifier: workspace:*
         version: link:../../packages/tool-sdk

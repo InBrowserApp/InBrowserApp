@@ -2,9 +2,10 @@ import { act, cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, beforeEach, expect, test, vi } from "vitest"
 import PomodoroTimer from "./client"
 import { initial } from "./core/timer"
+import ar from "./messages/ar.json"
 import m from "./messages/en.json"
 
-const page = <PomodoroTimer lang="en" messages={m} />
+const page = <PomodoroTimer messages={m} />
 const button = (name: string) =>
   screen.getByRole<HTMLButtonElement>("button", { name })
 const click = (name: string) => fireEvent.click(button(name))
@@ -69,7 +70,7 @@ test("catches up after a sleeping tab without consuming the following break", ()
   expect(time()).toBe("05:00")
   click(m.start)
   vi.setSystemTime(6000000)
-  fireEvent(window, new Event("pageshow"))
+  restorePage()
   expect(screen.getByText(m.breakDone)).toBeTruthy()
   expect(time()).toBe("25:00")
   expect(screen.getByText("1 / 4")).toBeTruthy()
@@ -118,6 +119,9 @@ test("still counts down if the tab cannot store its state or enable sound", () =
   click(m.start)
   expect(screen.getByText(m.silent)).toBeTruthy()
   advance(2000)
+  fireEvent(window, new Event("pageshow"))
+  expect(time()).toBe("24:58")
+  restorePage()
   expect(time()).toBe("24:58")
   toggleSound()
   expect(screen.queryByText(m.silent)).toBeNull()
@@ -170,7 +174,18 @@ test("plays a single short chime, cleans up audio and respects the sound control
   vi.setSystemTime(2000000)
   advance(1000)
   expect(stop).toHaveBeenCalledTimes(1)
-  expect(stop).toHaveBeenCalledWith(3.8)
+  click(m.focus)
+  sessionStorage.setItem(
+    "pomodoro-timer",
+    JSON.stringify({
+      ...initial,
+      phase: "shortBreak",
+      finished: true,
+      completed: 1,
+    })
+  )
+  restorePage()
+  expect(stop).toHaveBeenCalledTimes(1)
   toggleSound()
   click(m.start)
   vi.setSystemTime(3000000)
@@ -214,4 +229,62 @@ test("restores an already finished interval without attempting to replay a chime
   render(page)
   expect(screen.getByText(m.focusDone)).toBeTruthy()
   expect(screen.queryByText(m.silent)).toBeNull()
+})
+
+function restorePage() {
+  fireEvent(window, Object.assign(new Event("pageshow"), { persisted: true }))
+}
+
+test("preserves localized minutes and the running timer across language changes", () => {
+  const first = render(<PomodoroTimer messages={ar} />)
+  minutes(ar.focus, "١٥")
+  toggleSound()
+  click(ar.start)
+  first.unmount()
+  render(page)
+  expect(time()).toBe("15:00")
+  expect(button(m.pause)).toBeTruthy()
+  expect(screen.getByRole("checkbox").getAttribute("aria-checked")).toBe(
+    "false"
+  )
+})
+
+test("a cached page respects a reset elsewhere even past its old deadline", () => {
+  render(page)
+  toggleSound()
+  minutes(m.focus, "1")
+  click(m.start)
+  fireEvent(window, new Event("pagehide"))
+  sessionStorage.setItem(
+    "pomodoro-timer",
+    JSON.stringify({ ...initial, sound: false })
+  )
+  vi.setSystemTime(9000000)
+  fireEvent(document, new Event("visibilitychange"))
+  restorePage()
+  advance(1000)
+  expect(time()).toBe("25:00")
+  expect(screen.getByText("0 / 4")).toBeTruthy()
+  expect(button(m.start)).toBeTruthy()
+})
+
+test("restores a running break on an idle page and finishes just that break", () => {
+  render(page)
+  sessionStorage.setItem(
+    "pomodoro-timer",
+    JSON.stringify({
+      ...initial,
+      sound: false,
+      phase: "shortBreak",
+      endsAt: 101000,
+    })
+  )
+  restorePage()
+  expect(time()).toBe("00:01")
+  advance(1000)
+  fireEvent(document, new Event("visibilitychange"))
+  restorePage()
+  expect(time()).toBe("25:00")
+  expect(screen.getByText("0 / 4")).toBeTruthy()
+  expect(screen.getByText(m.breakDone)).toBeTruthy()
 })

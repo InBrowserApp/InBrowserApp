@@ -1,5 +1,3 @@
-import { parseNumber } from "@workspace/localized-number"
-
 export const phases = ["focus", "shortBreak", "longBreak"] as const
 type Phase = (typeof phases)[number]
 export type Timer = {
@@ -22,14 +20,17 @@ export const initial: Timer = {
   sound: true,
 }
 
-export function duration(text: string, lang: string) {
-  const parsed = parseNumber(
-    text.replace(/[０-９]/g, (ch) => ch.normalize("NFKC")),
-    lang
-  )
-  if (parsed.kind !== "valid") return 0
-  const n = parsed.value
-  return Number.isInteger(n) && n >= 1 && n <= 99 ? n * 60000 : 0
+// A tab can change language while a session is running.
+const digits = "０１２３４５６７８９٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹०१२३४५६७८९๐๑๒๓๔๕๖๗๘๙"
+
+export function duration(text: string) {
+  const raw = text
+    .trim()
+    .replace(/[０-９٠-٩۰-۹०-९๐-๙]/g, (digit) =>
+      String(digits.indexOf(digit) % 10)
+    )
+  const n = Number(raw)
+  return /^\d+$/.test(raw) && n >= 1 && n <= 99 ? n * 60000 : 0
 }
 
 export function formatTime(ms: number) {
@@ -57,7 +58,8 @@ export function start(timer: Timer, now: number, durationMs: number): Timer {
 }
 
 // A late wake-up ends just one interval. The next one needs a fresh Start.
-export function finish(timer: Timer): Timer {
+export function catchUp(timer: Timer, now: number): Timer {
+  if (!timer.endsAt || now < timer.endsAt) return timer
   const focus = timer.phase === "focus"
   const completed = timer.completed + (focus ? 1 : 0)
   const phase = !focus ? "focus" : completed === 4 ? "longBreak" : "shortBreak"
@@ -65,6 +67,6 @@ export function finish(timer: Timer): Timer {
 }
 
 export function pause(timer: Timer, now: number): Timer {
-  if (now >= timer.endsAt) return finish(timer)
+  if (now >= timer.endsAt) return catchUp(timer, now)
   return { ...timer, pausedMs: timer.endsAt - now, endsAt: 0 }
 }

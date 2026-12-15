@@ -1,11 +1,11 @@
-import { duration, finish, initial, phases, type Timer } from "./core/timer"
+import { duration, phases, type Timer } from "./core/timer"
 
 const key = "pomodoro-timer"
 
-export function restore(lang: string, now: number): Timer {
+export function restore(): Timer | null {
   try {
     const data = sessionStorage.getItem(key)
-    if (!data) return initial
+    if (!data) return null
     const timer: Timer = JSON.parse(data)
     if (
       !phases.includes(timer.phase) ||
@@ -18,13 +18,13 @@ export function restore(lang: string, now: number): Timer {
       timer.pausedMs < 0 ||
       typeof timer.finished !== "boolean" ||
       typeof timer.sound !== "boolean" ||
-      !phases.every((phase) => duration(timer.minutes[phase], lang))
+      !phases.every((phase) => duration(timer.minutes[phase]))
     )
-      return initial
-    return timer.endsAt && timer.endsAt <= now ? finish(timer) : timer
+      return null
+    return timer
   } catch {
     // Storage can be blocked or contain an unreadable previous session.
-    return initial
+    return null
   }
 }
 

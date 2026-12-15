@@ -1,4 +1,4 @@
-import { useEffect, useEffectEvent, useId, useState } from "react"
+import { useEffect, useEffectEvent, useId, useRef, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Checkbox } from "@workspace/ui/components/ui/checkbox"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -6,7 +6,7 @@ import { Label } from "@workspace/ui/components/ui/label"
 import { Pause, Play, RotateCcw } from "@workspace/ui/icons"
 import {
   duration,
-  finish,
+  catchUp,
   formatTime,
   initial,
   pause,
@@ -22,48 +22,71 @@ import type english from "./messages/en.json"
 export type Messages = typeof english
 
 export default function PomodoroTimer({
-  lang,
   messages: m,
-}: Readonly<{ lang: string; messages: Messages }>) {
+}: Readonly<{ messages: Messages }>) {
   const id = useId()
   const [session, setSession] = useState<Timer | null>(null)
   const [now, setNow] = useState(0)
   const timer = session ?? initial
   const { phase, minutes, completed, endsAt, pausedMs, finished, sound } = timer
   const running = endsAt > 0
-  const { prepare, unavailable } = useChime(sound, running, finished)
+  const { prepare, unavailable, ring } = useChime(sound, running)
   const locked = running || pausedMs > 0
-  const valid = phases.every((key) => duration(minutes[key], lang))
-  const full = duration(minutes[phase], lang)
+  const valid = phases.every((key) => duration(minutes[key]))
+  const full = duration(minutes[phase])
   const remaining = running ? Math.max(0, endsAt - now) : pausedMs || full
   const time = full ? formatTime(remaining) : "–:––"
   const notice = finished ? (phase === "focus" ? m.breakDone : m.focusDone) : ""
 
+  const cached = useRef(false)
+  const lastSession = useRef<Timer | null>(null)
   useEffect(() => {
-    const current = Date.now()
-    setSession(restore(lang, current))
-    setNow(current)
-  }, [lang])
+    // Another language page can pause, reset or finish this tab's timer
+    // while the browser keeps this page in its back-forward cache.
+    function load() {
+      const current = Date.now()
+      const saved = restore()
+      cached.current = false
+      lastSession.current = saved
+      setSession((previous) => catchUp(saved ?? previous ?? initial, current))
+      setNow(current)
+    }
+    function hide() {
+      cached.current = true
+    }
+    function show(event: PageTransitionEvent) {
+      if (event.persisted) load()
+    }
+    load()
+    window.addEventListener("pagehide", hide)
+    window.addEventListener("pageshow", show)
+    return () => {
+      window.removeEventListener("pagehide", hide)
+      window.removeEventListener("pageshow", show)
+    }
+  }, [])
 
+  const chime = useEffectEvent(ring)
   useEffect(() => {
-    if (session && valid) save(session)
+    if (!session || !valid) return
+    if (session.finished && !lastSession.current?.finished) chime()
+    lastSession.current = session
+    save(session)
   }, [session, valid])
-
-  const tick = useEffectEvent(() => {
-    const current = Date.now()
-    if (current >= endsAt) setSession(finish(timer))
-    else setNow(current)
-  })
 
   useEffect(() => {
     if (!running) return
+    function tick() {
+      if (cached.current) return
+      const current = Date.now()
+      setSession((previous) => previous && catchUp(previous, current))
+      setNow(current)
+    }
     const interval = window.setInterval(tick, 250)
     document.addEventListener("visibilitychange", tick)
-    window.addEventListener("pageshow", tick)
     return () => {
       window.clearInterval(interval)
       document.removeEventListener("visibilitychange", tick)
-      window.removeEventListener("pageshow", tick)
     }
   }, [running])
 
@@ -168,7 +191,7 @@ export default function PomodoroTimer({
             {m.durations}
           </legend>
           {phases.map((key) => {
-            const error = !duration(minutes[key], lang)
+            const error = !duration(minutes[key])
             return (
               <div key={key} className="grid gap-1">
                 <div className="flex items-center justify-between gap-3">

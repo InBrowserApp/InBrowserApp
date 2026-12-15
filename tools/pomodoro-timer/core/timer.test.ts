@@ -1,7 +1,7 @@
 import { expect, it } from "vitest"
 import {
   duration,
-  finish,
+  catchUp,
   formatTime,
   initial,
   pause,
@@ -12,11 +12,11 @@ import {
 it("offers three short breaks, then a long break before a new set", () => {
   let timer = initial
   for (let i = 1; i <= 4; i++) {
-    timer = finish(start(timer, 100, 1500000))
+    timer = catchUp(start(timer, 100, 1500000), 1500100)
     expect(timer.phase).toBe(i === 4 ? "longBreak" : "shortBreak")
     expect(timer.completed).toBe(i)
     expect(timer.endsAt).toBe(0)
-    timer = finish(start(timer, 200, i === 4 ? 900000 : 300000))
+    timer = catchUp(start(timer, 200, i === 4 ? 900000 : 300000), 900200)
     expect(timer.phase).toBe("focus")
     expect(timer.completed).toBe(i)
   }
@@ -30,26 +30,39 @@ it("resumes from the exact remainder and rounds only the display", () => {
   expect(formatTime(paused.pausedMs)).toBe("00:02")
   const resumed = start(paused, 70000, 60000)
   expect(resumed.endsAt).toBe(71877)
-  expect(pause(resumed, 71877)).toEqual(finish(resumed))
+  expect(pause(resumed, 71877)).toEqual(catchUp(resumed, 71877))
 })
 
-it("does not count a reset, a manual change or a break as a focus session", () => {
-  const paused = pause(start(initial, 1000, 60000), 2000)
-  expect(selectPhase(paused, "focus")).toEqual(initial)
-  expect(finish(selectPhase(initial, "longBreak")).completed).toBe(0)
+it("does not count a reset or manual change", () => {
+  const timer = { ...initial, completed: 2 }
+  const paused = pause(start(timer, 1000, 60000), 2000)
+  expect(selectPhase(paused, "focus")).toEqual(timer)
+  expect(selectPhase(paused, "longBreak").completed).toBe(2)
+})
+
+it("ignores duplicate wake events until the next phase starts", () => {
+  const active = start(selectPhase(initial, "shortBreak"), 1000, 60000)
+  expect(catchUp(active, 1200)).toBe(active)
+  const done = catchUp(active, 100000)
+  expect(done.phase).toBe("focus")
+  expect(catchUp(done, 200000)).toBe(done)
+  expect(done.completed).toBe(0)
 })
 
 it.each([
-  ["１", "ja", 1],
-  ["९९", "hi", 99],
-  ["٢٥", "ar", 25],
-  ["0", "en", 0],
-  ["100", "en", 0],
-  ["2,5", "de", 0],
-  ["", "en", 0],
-  ["-5", "en", 0],
-])("reads %s minutes in %s", (text, lang, minutes) => {
-  expect(duration(text, lang)).toBe(minutes * 60000)
+  ["１", 1],
+  ["९९", 99],
+  ["٢٥", 25],
+  ["๕", 5],
+  ["۱۵", 15],
+  ["0", 0],
+  ["100", 0],
+  ["2,5", 0],
+  ["", 0],
+  ["-5", 0],
+  ["2e1", 0],
+])("reads whole minutes from %s", (text, minutes) => {
+  expect(duration(text)).toBe(minutes * 60000)
 })
 
 it("shows two-digit minutes even for intervals longer than an hour", () => {
