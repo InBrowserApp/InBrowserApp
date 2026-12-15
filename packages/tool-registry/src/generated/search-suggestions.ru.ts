@@ -2104,6 +2104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Экранирование и деэкранирование строк JSON",
+    slug: "json-string-escape-unescape",
+  },
+  {
+    category: "json",
     name: "Конвертер JSON → CSV",
     slug: "json-to-csv-converter",
   },

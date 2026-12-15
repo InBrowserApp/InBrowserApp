@@ -1,0 +1,4 @@
+{
+  "name": "JSON Dizelerinde Kaçış Karakteri Ekleme ve Kaldırma",
+  "description": "JSON için çift tırnak, ters eğik çizgi, sekme ve satır sonlarını kaçış dizileriyle yazın. Günlükteki veya API yanıtındaki bir JSON dizesini tarayıcınızda düz metne çevirin."
+}

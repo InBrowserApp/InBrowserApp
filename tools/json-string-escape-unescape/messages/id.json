@@ -1,0 +1,17 @@
+{
+  "hint": "Edit satu kolom untuk memperbarui kolom lainnya.",
+  "plain": "Teks biasa",
+  "plainPlaceholder": "Tempel teks yang ingin di-escape untuk JSON",
+  "json": "String JSON",
+  "jsonPlaceholder": "Tempel string dengan atau tanpa tanda kutip ganda di kedua ujungnya",
+  "example": "Coba contoh",
+  "sample": "Dia menyapa dengan \"Halo\".\nC:\\notes\\plan.txt",
+  "clear": "Kosongkan",
+  "copyPlain": "Salin teks",
+  "copyJson": "Salin string",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "invalid": "Periksa tanda kutip dan garis miring terbalik. Untuk melakukan escape pada seluruh dokumen, tempel dokumen di kolom Teks biasa.",
+  "unpaired": "Ada surrogate Unicode yang tidak berpasangan. Periksa urutan escape \\u sebelum menyalin.",
+  "empty": "String ini kosong."
+}

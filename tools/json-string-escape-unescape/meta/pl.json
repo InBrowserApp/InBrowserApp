@@ -1,0 +1,4 @@
+{
+  "name": "Dodawanie i usuwanie znaków ucieczki w JSON",
+  "description": "Zapisz cudzysłowy, ukośniki odwrotne, tabulatory i znaki nowego wiersza w ciągu JSON. Zamień wartość z logu lub odpowiedzi API na zwykły tekst w przeglądarce."
+}

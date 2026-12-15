@@ -1,0 +1,17 @@
+{
+  "hint": "Sửa một ô để tự động cập nhật ô còn lại.",
+  "plain": "Văn bản thuần túy",
+  "plainPlaceholder": "Dán văn bản cần chuyển thành chuỗi JSON",
+  "json": "Chuỗi JSON",
+  "jsonPlaceholder": "Dán chuỗi có hoặc không có dấu ngoặc kép ở hai đầu",
+  "example": "Thử ví dụ",
+  "sample": "Cô ấy nói \"Xin chào\".\nC:\\notes\\plan.txt",
+  "clear": "Xóa",
+  "copyPlain": "Sao chép",
+  "copyJson": "Sao chép chuỗi",
+  "copied": "Đã sao chép",
+  "copyFailed": "Lỗi sao chép",
+  "invalid": "Kiểm tra dấu ngoặc kép và dấu gạch chéo ngược. Để chuyển cả tài liệu thành chuỗi JSON, hãy dán vào ô Văn bản thuần túy.",
+  "unpaired": "Cặp mã đại diện Unicode chưa đầy đủ. Hãy kiểm tra các chuỗi escape \\u trước khi sao chép.",
+  "empty": "Chuỗi này rỗng."
+}

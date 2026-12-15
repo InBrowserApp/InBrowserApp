@@ -1,0 +1,4 @@
+{
+  "name": "Lägg till och tolka escape-sekvenser i JSON-strängar",
+  "description": "Hantera citattecken, omvända snedstreck, tabbar och radbrytningar i JSON. Omvandla en sträng från en logg eller ett API-svar till vanlig text i webbläsaren."
+}

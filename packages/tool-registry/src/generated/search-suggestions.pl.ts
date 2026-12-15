@@ -2104,6 +2104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Dodawanie i usuwanie znaków ucieczki w JSON",
+    slug: "json-string-escape-unescape",
+  },
+  {
+    category: "json",
     name: "Konwerter JSON → CSV",
     slug: "json-to-csv-converter",
   },

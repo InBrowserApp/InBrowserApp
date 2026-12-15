@@ -2104,6 +2104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Échapper et déséchapper une chaîne JSON",
+    slug: "json-string-escape-unescape",
+  },
+  {
+    category: "json",
     name: "Convertisseur JSON → CSV",
     slug: "json-to-csv-converter",
   },

@@ -1,0 +1,17 @@
+{
+  "hint": "Edite um campo para atualizar o outro.",
+  "plain": "Texto simples",
+  "plainPlaceholder": "Cole o texto que deseja converter em uma string JSON",
+  "json": "String JSON",
+  "jsonPlaceholder": "Cole a string para remover os escapes, com ou sem as aspas externas",
+  "example": "Usar exemplo",
+  "sample": "Ela disse \"Oi\".\nC:\\notes\\plan.txt",
+  "clear": "Limpar",
+  "copyPlain": "Copiar texto",
+  "copyJson": "Copiar string",
+  "copied": "Copiado",
+  "copyFailed": "Falha ao copiar",
+  "invalid": "Confira as aspas e as barras invertidas. Para fazer o escape de um documento inteiro, cole o conteúdo em Texto simples.",
+  "unpaired": "Há um par substituto Unicode incompleto. Confira as sequências \\u antes de copiar.",
+  "empty": "A string está vazia."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Échapper et déséchapper une chaîne JSON",
+  "description": "Échappez les guillemets, barres obliques inverses, tabulations et sauts de ligne pour JSON. Retrouvez le texte brut d’un journal ou d’une réponse d’API dans votre navigateur."
+}

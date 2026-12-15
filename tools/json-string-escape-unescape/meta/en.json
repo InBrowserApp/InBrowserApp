@@ -1,0 +1,4 @@
+{
+  "name": "JSON String Escape and Unescape",
+  "description": "Escape quotes, backslashes, tabs and line breaks for a JSON string. Unescape a value from a log or API response back to plain text, locally in your browser."
+}

@@ -2104,6 +2104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "הוספה והסרה של תווי מילוט במחרוזת JSON",
+    slug: "json-string-escape-unescape",
+  },
+  {
+    category: "json",
     name: "ממיר JSON → CSV",
     slug: "json-to-csv-converter",
   },

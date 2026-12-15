@@ -54116,6 +54116,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "json-string-escape-unescape",
+    category: "json",
+    secondaryCategories: ["developer"],
+    icon: "quote",
+    tags: [
+      "json",
+      "json escape",
+      "json unescape",
+      "escape quotes",
+      "unescape string",
+      "stringify",
+      "backslash",
+      "newline",
+    ],
+    locales: {
+      ar: {
+        name: "تهريب المحارف في سلاسل JSON وفكّ التهريب",
+        description:
+          "اكتب علامات الاقتباس والشرطات المائلة العكسية وعلامات الجدولة وفواصل الأسطر بصيغة JSON. حوّل سلسلة من سجل أو استجابة API إلى نص عادي في متصفحك.",
+      },
+      de: {
+        name: "JSON-Strings maskieren und demaskieren",
+        description:
+          "Maskiere Anführungszeichen, Backslashes, Tabs und Zeilenumbrüche für JSON. Wandle Strings aus Logs oder API-Antworten direkt im Browser in Klartext um.",
+      },
+      en: {
+        name: "JSON String Escape and Unescape",
+        description:
+          "Escape quotes, backslashes, tabs and line breaks for a JSON string. Unescape a value from a log or API response back to plain text, locally in your browser.",
+      },
+      es: {
+        name: "Escapar y desescapar cadenas JSON",
+        description:
+          "Escapa comillas, barras invertidas, tabulaciones y saltos de línea para JSON. Recupera en tu navegador el texto original de una cadena de un registro o una respuesta de API.",
+      },
+      fr: {
+        name: "Échapper et déséchapper une chaîne JSON",
+        description:
+          "Échappez les guillemets, barres obliques inverses, tabulations et sauts de ligne pour JSON. Retrouvez le texte brut d’un journal ou d’une réponse d’API dans votre navigateur.",
+      },
+      he: {
+        name: "הוספה והסרה של תווי מילוט במחרוזת JSON",
+        description:
+          "הוסיפו תווי מילוט למירכאות, ללוכסנים הפוכים, לטאבים ולמעברי שורה במחרוזת JSON. המירו ערך מקובץ יומן או מתשובת API לטקסט רגיל בדפדפן.",
+      },
+      hi: {
+        name: "JSON स्ट्रिंग को एस्केप और अनएस्केप करें",
+        description:
+          "JSON स्ट्रिंग के लिए उद्धरण चिह्न, बैकस्लैश, टैब और लाइन ब्रेक एस्केप करें। लॉग या API के जवाब से मिली स्ट्रिंग को अपने ब्राउज़र में वापस सादे टेक्स्ट में बदलें।",
+      },
+      id: {
+        name: "Escape dan Unescape String JSON",
+        description:
+          "Lakukan escape pada tanda kutip, garis miring terbalik, tab, dan baris baru dalam string JSON. Ubah string dari log atau respons API kembali menjadi teks biasa di browser.",
+      },
+      it: {
+        name: "Escape e unescape di stringhe JSON",
+        description:
+          "Esegui l’escape di virgolette, barre rovesciate, tabulazioni e interruzioni di riga per JSON. Recupera nel browser il testo originale da un log o da una risposta API.",
+      },
+      ja: {
+        name: "JSON文字列のエスケープ・アンエスケープ",
+        description:
+          "二重引用符、バックスラッシュ、タブ、改行をJSON文字列用にエスケープします。ログやAPIレスポンス内のJSON文字列をブラウザー上でプレーンテキストに戻すこともできます。",
+      },
+      ko: {
+        name: "JSON 문자열 이스케이프 및 해제",
+        description:
+          "브라우저에서 큰따옴표, 백슬래시, 탭, 줄바꿈을 JSON 문자열에 맞게 이스케이프하세요. 로그나 API 응답에 있는 JSON 문자열을 일반 텍스트로 되돌릴 수도 있습니다.",
+      },
+      ms: {
+        name: "Pelepasan dan Nyahlepasan Rentetan JSON",
+        description:
+          "Tukar tanda petikan, garis miring terbalik, tab dan baris baharu kepada jujukan lepasan JSON. Tukar rentetan daripada log atau respons API kembali kepada teks biasa dalam pelayar.",
+      },
+      nl: {
+        name: "JSON-strings escapen en unescapen",
+        description:
+          "Voeg escapetekens toe voor aanhalingstekens, backslashes, tabs en regeleinden in JSON. Zet strings uit logs of API-antwoorden in je browser om in platte tekst.",
+      },
+      no: {
+        name: "Legg til og tolk escape-sekvenser i JSON-strenger",
+        description:
+          "Bruk escape-sekvenser for anførselstegn, bakstreker, tabulatorer og linjeskift i JSON. Gjør strenger fra logger og API-svar om til ren tekst i nettleseren.",
+      },
+      pl: {
+        name: "Dodawanie i usuwanie znaków ucieczki w JSON",
+        description:
+          "Zapisz cudzysłowy, ukośniki odwrotne, tabulatory i znaki nowego wiersza w ciągu JSON. Zamień wartość z logu lub odpowiedzi API na zwykły tekst w przeglądarce.",
+      },
+      pt: {
+        name: "Escape e unescape de strings JSON",
+        description:
+          "Faça o escape de aspas, barras invertidas, tabulações e quebras de linha para JSON. Recupere no navegador o texto original de um log ou de uma resposta de API.",
+      },
+      ru: {
+        name: "Экранирование и деэкранирование строк JSON",
+        description:
+          "Экранируйте кавычки, обратные косые черты, табуляцию и переносы строк для JSON. Преобразуйте строку из лога или ответа API в обычный текст прямо в браузере.",
+      },
+      sv: {
+        name: "Lägg till och tolka escape-sekvenser i JSON-strängar",
+        description:
+          "Hantera citattecken, omvända snedstreck, tabbar och radbrytningar i JSON. Omvandla en sträng från en logg eller ett API-svar till vanlig text i webbläsaren.",
+      },
+      th: {
+        name: "Escape และ Unescape สตริง JSON",
+        description:
+          "แปลงเครื่องหมายคำพูดคู่ แบ็กสแลช แท็บ และการขึ้นบรรทัดใหม่ให้ใช้ในสตริง JSON ได้ หรือแปลงสตริงจากบันทึกระบบหรือผลตอบกลับของ API กลับเป็นข้อความธรรมดาในเบราว์เซอร์",
+      },
+      tr: {
+        name: "JSON Dizelerinde Kaçış Karakteri Ekleme ve Kaldırma",
+        description:
+          "JSON için çift tırnak, ters eğik çizgi, sekme ve satır sonlarını kaçış dizileriyle yazın. Günlükteki veya API yanıtındaki bir JSON dizesini tarayıcınızda düz metne çevirin.",
+      },
+      vi: {
+        name: "Escape và unescape chuỗi JSON",
+        description:
+          "Chuyển dấu ngoặc kép, dấu gạch chéo ngược, tab và ký tự xuống dòng sang dạng escape trong JSON. Khôi phục văn bản từ chuỗi trong nhật ký hoặc phản hồi API ngay trên trình duyệt.",
+      },
+      "zh-CN": {
+        name: "JSON 字符串转义与反转义",
+        description:
+          "将文本转成 JSON 字符串时，自动转义双引号、反斜杠、制表符和换行符。也可在浏览器中将日志或 API 响应中的字符串还原为纯文本。",
+      },
+      "zh-TW": {
+        name: "JSON 字串跳脫與還原",
+        description:
+          "將文字轉成 JSON 字串時，自動跳脫雙引號、反斜線、定位字元和換行字元。也能在瀏覽器中將記錄檔或 API 回應中的字串還原成純文字。",
+      },
+    },
+  },
+  {
     slug: "json-to-csv-converter",
     category: "json",
     secondaryCategories: ["spreadsheet"],

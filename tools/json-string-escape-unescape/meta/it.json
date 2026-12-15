@@ -1,0 +1,4 @@
+{
+  "name": "Escape e unescape di stringhe JSON",
+  "description": "Esegui l’escape di virgolette, barre rovesciate, tabulazioni e interruzioni di riga per JSON. Recupera nel browser il testo originale da un log o da una risposta API."
+}

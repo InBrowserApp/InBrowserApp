@@ -1,0 +1,4 @@
+{
+  "name": "Escapar y desescapar cadenas JSON",
+  "description": "Escapa comillas, barras invertidas, tabulaciones y saltos de línea para JSON. Recupera en tu navegador el texto original de una cadena de un registro o una respuesta de API."
+}

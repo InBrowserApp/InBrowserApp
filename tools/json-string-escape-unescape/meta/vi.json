@@ -1,0 +1,4 @@
+{
+  "name": "Escape và unescape chuỗi JSON",
+  "description": "Chuyển dấu ngoặc kép, dấu gạch chéo ngược, tab và ký tự xuống dòng sang dạng escape trong JSON. Khôi phục văn bản từ chuỗi trong nhật ký hoặc phản hồi API ngay trên trình duyệt."
+}

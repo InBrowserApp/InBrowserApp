@@ -161,6 +161,7 @@ export {
   Pencil,
   Presentation,
   Printer,
+  Quote,
   RefreshCcw,
   RectangleHorizontal,
   Ruler,

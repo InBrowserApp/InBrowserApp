@@ -1,0 +1,4 @@
+{
+  "name": "Legg til og tolk escape-sekvenser i JSON-strenger",
+  "description": "Bruk escape-sekvenser for anførselstegn, bakstreker, tabulatorer og linjeskift i JSON. Gjør strenger fra logger og API-svar om til ren tekst i nettleseren."
+}

@@ -2104,6 +2104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "تهريب المحارف في سلاسل JSON وفكّ التهريب",
+    slug: "json-string-escape-unescape",
+  },
+  {
+    category: "json",
     name: "محول JSON → CSV",
     slug: "json-to-csv-converter",
   },

@@ -2104,6 +2104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON 字符串转义与反转义",
+    slug: "json-string-escape-unescape",
+  },
+  {
+    category: "json",
     name: "JSON 转 CSV 转换器",
     slug: "json-to-csv-converter",
   },

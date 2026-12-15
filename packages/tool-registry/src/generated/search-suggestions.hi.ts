@@ -2104,6 +2104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON स्ट्रिंग को एस्केप और अनएस्केप करें",
+    slug: "json-string-escape-unescape",
+  },
+  {
+    category: "json",
     name: "JSON → CSV परिवर्तक",
     slug: "json-to-csv-converter",
   },

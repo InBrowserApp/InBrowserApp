@@ -2104,6 +2104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Pelepasan dan Nyahlepasan Rentetan JSON",
+    slug: "json-string-escape-unescape",
+  },
+  {
+    category: "json",
     name: "Penukar JSON → CSV",
     slug: "json-to-csv-converter",
   },

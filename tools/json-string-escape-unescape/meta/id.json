@@ -1,0 +1,4 @@
+{
+  "name": "Escape dan Unescape String JSON",
+  "description": "Lakukan escape pada tanda kutip, garis miring terbalik, tab, dan baris baru dalam string JSON. Ubah string dari log atau respons API kembali menjadi teks biasa di browser."
+}
