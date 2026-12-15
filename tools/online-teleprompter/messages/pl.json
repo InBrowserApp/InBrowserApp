@@ -1,0 +1,17 @@
+{
+  "script": "Tekst do odczytania",
+  "placeholder": "Wpisz lub wklej tekst. W miejscu, w którym chcesz zrobić pauzę, zostaw pusty wiersz.",
+  "example": "Wczytaj przykład",
+  "sample": "Witajcie ponownie! Dziś pokażę wam, jak zrobić lepsze zdjęcie. Wystarczy światło z okna i kartka białego papieru.\n\nPostawcie kubek na stole przy oknie. Zwróćcie uwagę na cień po drugiej stronie kubka.\n\nTeraz przytrzymajcie kartkę naprzeciwko okna, po zacienionej stronie kubka. Widzicie, jak światło odbija się od kartki i oświetla kubek?\n\nZróbcie jedno zdjęcie z kartką i drugie bez niej. Porównajcie cienie.",
+  "clear": "Wyczyść",
+  "open": "Otwórz teleprompter",
+  "hint": "Na początku tekst się nie przewija. Naciśnij „Odtwórz”, aby zacząć.",
+  "reader": "Teleprompter",
+  "play": "Odtwórz",
+  "pause": "Wstrzymaj",
+  "restart": "Wróć na początek",
+  "mirror": "Odbicie lustrzane",
+  "exit": "Wróć do edytora",
+  "speed": "Tempo",
+  "size": "Rozmiar tekstu"
+}

@@ -1,0 +1,17 @@
+{
+  "script": "Manus",
+  "placeholder": "Skriv eller klistra in ditt manus här. Lägg in en tom rad där du vill göra en paus.",
+  "example": "Använd exempel",
+  "sample": "Välkommen tillbaka. I dag ska jag visa hur du kan ta en bättre bild med bara ljuset från ett fönster och ett vitt pappersark.\n\nStäll en kopp på bordet vid fönstret. Lägg märke till skuggan. Den sida av koppen som är vänd bort från fönstret är mycket mörkare.\n\nHåll nu upp papperet intill koppens mörka sida. Ser du hur papperet reflekterar ljuset tillbaka på koppen?\n\nTa en bild med papperet och en utan. Jämför skuggorna.",
+  "clear": "Rensa",
+  "open": "Öppna telepromptern",
+  "hint": "Texten står stilla när du öppnar manuset. Tryck på ”Spela upp” när du är redo.",
+  "reader": "Teleprompter",
+  "play": "Spela upp",
+  "pause": "Pausa",
+  "restart": "Till början",
+  "mirror": "Spegelvänd text",
+  "exit": "Tillbaka till redigering",
+  "speed": "Tempo",
+  "size": "Textstorlek"
+}

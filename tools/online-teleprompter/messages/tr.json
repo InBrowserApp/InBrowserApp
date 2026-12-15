@@ -1,0 +1,17 @@
+{
+  "script": "Konuşma metni",
+  "placeholder": "Metninizi buraya yazın veya yapıştırın. Duraklamak istediğiniz yerde boş bir satır bırakın.",
+  "example": "Örneği yükle",
+  "sample": "Tekrar hoş geldiniz. Bugün pencere ışığı ve bir yaprak beyaz kâğıtla nasıl daha iyi fotoğraf çekilir, birlikte görelim.\n\nÖnce pencerenin yanındaki masaya bir fincan koyun. Fincanın diğer tarafındaki gölgeye dikkat edin.\n\nŞimdi kâğıdı pencerenin karşısında, fincanın gölgede kalan tarafında tutun. Işığın kâğıttan yansıyıp fincanı nasıl aydınlattığını görüyor musunuz?\n\nKâğıt yerindeyken bir fotoğraf çekin. Sonra kâğıdı kaldırıp bir fotoğraf daha çekin. Gölgeleri karşılaştırın.",
+  "clear": "Temizle",
+  "open": "Teleprompteri aç",
+  "hint": "Metin duraklatılmış olarak açılır. Hazır olduğunuzda Oynat düğmesine basın.",
+  "reader": "Teleprompter",
+  "play": "Oynat",
+  "pause": "Duraklat",
+  "restart": "Başa dön",
+  "mirror": "Ayna modu",
+  "exit": "Düzenleyiciye dön",
+  "speed": "Hız",
+  "size": "Yazı boyutu"
+}

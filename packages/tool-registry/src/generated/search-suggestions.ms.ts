@@ -2818,6 +2818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-piano",
   },
   {
+    category: "video",
+    name: "Teleprompter Dalam Talian",
+    slug: "online-teleprompter",
+  },
+  {
     category: "developer",
     name: "Kalkulator Gandaan Penguat Kendalian",
     slug: "op-amp-gain-calculator",

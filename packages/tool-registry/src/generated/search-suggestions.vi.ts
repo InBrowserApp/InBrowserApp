@@ -2818,6 +2818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-piano",
   },
   {
+    category: "video",
+    name: "Máy nhắc chữ trực tuyến",
+    slug: "online-teleprompter",
+  },
+  {
     category: "developer",
     name: "Công cụ tính độ lợi op-amp",
     slug: "op-amp-gain-calculator",

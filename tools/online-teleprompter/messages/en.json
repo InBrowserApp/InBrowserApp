@@ -1,0 +1,17 @@
+{
+  "script": "Script",
+  "placeholder": "Type or paste your script here. Leave a blank line where you want to pause.",
+  "example": "Use example",
+  "sample": "Welcome back. Today we’re going to take a better photo with just a window and a sheet of white paper.\n\nFirst, put a cup on the table next to the window. Notice the shadow on the far side of the cup.\n\nNow hold the paper opposite the window. See how the light bounces back onto the cup?\n\nTake one photo with the paper and one without. Compare the shadows.",
+  "clear": "Clear",
+  "open": "Open teleprompter",
+  "hint": "The script opens paused. Press play when you’re ready.",
+  "reader": "Teleprompter",
+  "play": "Play",
+  "pause": "Pause",
+  "restart": "Back to the start",
+  "mirror": "Mirror text",
+  "exit": "Back to editor",
+  "speed": "Speed",
+  "size": "Text size"
+}

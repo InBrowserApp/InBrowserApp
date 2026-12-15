@@ -157,6 +157,7 @@ export {
   Play,
   Plus,
   Pencil,
+  Presentation,
   Printer,
   RefreshCcw,
   RectangleHorizontal,

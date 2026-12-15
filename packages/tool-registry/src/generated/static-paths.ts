@@ -51798,6 +51798,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "online-teleprompter",
+    language: "ar",
+  },
+  {
+    slug: "online-teleprompter",
+    language: "de",
+  },
+  {
+    slug: "online-teleprompter",
+    language: "en",
+  },
+  {
+    slug: "online-teleprompter",
+    language: "es",
+  },
+  {
+    slug: "online-teleprompter",
+    language: "fr",
+  },
+  {
+    slug: "online-teleprompter",
+    language: "he",
+  },
+  {
+    slug: "online-teleprompter",
+    language: "hi",
+  },
+  {
+    slug: "online-teleprompter",
+    language: "id",
+  },
+  {
+    slug: "online-teleprompter",
+    language: "it",
+  },
+  {
+    slug: "online-teleprompter",
+    language: "ja",
+  },
+  {
+    slug: "online-teleprompter",
+    language: "ko",
+  },
+  {
+    slug: "online-teleprompter",
+    language: "ms",
+  },
+  {
+    slug: "online-teleprompter",
+    language: "nl",
+  },
+  {
+    slug: "online-teleprompter",
+    language: "no",
+  },
+  {
+    slug: "online-teleprompter",
+    language: "pl",
+  },
+  {
+    slug: "online-teleprompter",
+    language: "pt",
+  },
+  {
+    slug: "online-teleprompter",
+    language: "ru",
+  },
+  {
+    slug: "online-teleprompter",
+    language: "sv",
+  },
+  {
+    slug: "online-teleprompter",
+    language: "th",
+  },
+  {
+    slug: "online-teleprompter",
+    language: "tr",
+  },
+  {
+    slug: "online-teleprompter",
+    language: "vi",
+  },
+  {
+    slug: "online-teleprompter",
+    language: "zh-CN",
+  },
+  {
+    slug: "online-teleprompter",
+    language: "zh-TW",
+  },
+  {
     slug: "op-amp-gain-calculator",
     language: "ar",
   },

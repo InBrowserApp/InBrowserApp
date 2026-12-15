@@ -570,6 +570,7 @@
     "@tool/office-media-extractor": "workspace:*",
     "@tool/ofx-to-excel": "workspace:*",
     "@tool/online-piano": "workspace:*",
+    "@tool/online-teleprompter": "workspace:*",
     "@tool/op-amp-gain-calculator": "workspace:*",
     "@tool/openapi-diff": "workspace:*",
     "@tool/openapi-to-typescript-converter": "workspace:*",

@@ -1,0 +1,17 @@
+{
+  "script": "Script",
+  "placeholder": "Typ of plak hier je script. Laat een regel leeg waar je even wilt pauzeren.",
+  "example": "Voorbeeld laden",
+  "sample": "Welkom terug. Vandaag laat ik je zien hoe je met alleen het licht van een raam en een vel wit papier een betere foto maakt.\n\nZet een kopje op tafel bij het raam. Let eens op de schaduw. De kant van het kopje waar het daglicht niet op valt, is een stuk donkerder.\n\nHoud nu het papier naast het kopje, aan de donkere kant. Zie je hoe het papier het licht terugkaatst op het kopje?\n\nMaak een foto met het papier en eentje zonder. Vergelijk de schaduwen.",
+  "clear": "Wissen",
+  "open": "Teleprompter openen",
+  "hint": "De tekst staat eerst stil. Druk op ‘Afspelen’ als je er klaar voor bent.",
+  "reader": "Teleprompter",
+  "play": "Afspelen",
+  "pause": "Pauzeren",
+  "restart": "Terug naar het begin",
+  "mirror": "Tekst spiegelen",
+  "exit": "Terug naar de editor",
+  "speed": "Tempo",
+  "size": "Lettergrootte"
+}

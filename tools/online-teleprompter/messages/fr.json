@@ -1,0 +1,17 @@
+{
+  "script": "Texte",
+  "placeholder": "Saisissez ou collez votre texte ici. Laissez une ligne vide à chaque pause souhaitée.",
+  "example": "Utiliser l’exemple",
+  "sample": "Bonjour ! On se retrouve aujourd’hui pour une astuce photo. Il suffit d’une fenêtre et d’une feuille de papier blanc.\n\nPosez d’abord une tasse sur la table, près de la fenêtre. Observez l’ombre du côté opposé à la fenêtre.\n\nMaintenant, tenez la feuille face à la fenêtre, avec la tasse entre les deux. Vous voyez comme le papier renvoie la lumière sur la tasse ?\n\nPrenez une photo avec la feuille, puis retirez-la et prenez une deuxième photo. Comparez les ombres.",
+  "clear": "Effacer",
+  "open": "Ouvrir le téléprompteur",
+  "hint": "Le texte s’ouvre en pause. Appuyez sur Lecture pour commencer.",
+  "reader": "Téléprompteur",
+  "play": "Lecture",
+  "pause": "Pause",
+  "restart": "Retour au début",
+  "mirror": "Mode miroir",
+  "exit": "Retour à l’éditeur",
+  "speed": "Vitesse",
+  "size": "Taille"
+}

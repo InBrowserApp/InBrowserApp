@@ -1,0 +1,17 @@
+{
+  "script": "Skrip",
+  "placeholder": "Taip atau tampal skrip di sini. Tinggalkan satu baris kosong jika anda mahu berhenti sejenak.",
+  "example": "Cuba contoh",
+  "sample": "Selamat kembali! Hari ini kita akan belajar cara mengambil gambar yang lebih menarik dengan hanya menggunakan cahaya dari tingkap dan sehelai kertas putih.\n\nMula-mula, letakkan sebuah cawan di atas meja berhampiran tingkap. Perhatikan bayang pada bahagian cawan yang membelakangi tingkap.\n\nSekarang, pegang kertas di sisi cawan yang gelap tadi. Halakan kertas itu ke arah tingkap. Nampak bagaimana kertas itu memantulkan cahaya ke arah cawan?\n\nAmbil satu gambar dengan kertas dan satu lagi tanpa kertas. Bandingkan bayang dalam kedua-dua gambar.",
+  "clear": "Kosongkan",
+  "open": "Buka teleprompter",
+  "hint": "Skrip belum bergerak apabila dibuka. Tekan Main apabila anda sudah bersedia.",
+  "reader": "Teleprompter",
+  "play": "Main",
+  "pause": "Jeda",
+  "restart": "Kembali ke awal",
+  "mirror": "Cerminkan teks",
+  "exit": "Kembali ke penyunting",
+  "speed": "Kelajuan",
+  "size": "Saiz teks"
+}

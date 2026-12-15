@@ -1,0 +1,17 @@
+{
+  "script": "Kịch bản",
+  "placeholder": "Nhập hoặc dán kịch bản vào đây. Chừa một dòng trống ở chỗ bạn muốn ngắt nhịp.",
+  "example": "Dùng ví dụ",
+  "sample": "Chào mừng các bạn trở lại! Hôm nay, mình sẽ chỉ cho các bạn cách chụp ảnh đẹp hơn chỉ với ánh sáng từ cửa sổ và một tờ giấy trắng.\n\nĐầu tiên, đặt một chiếc cốc lên bàn gần cửa sổ. Hãy để ý phần bóng ở phía khuất sáng của chiếc cốc.\n\nBây giờ, giữ tờ giấy ở phía đó, hướng về cửa sổ. Các bạn có thấy ánh sáng từ tờ giấy hắt ngược lại chiếc cốc không?\n\nHãy chụp một tấm có dùng giấy và một tấm không dùng giấy. So sánh phần bóng trong hai bức ảnh nhé.",
+  "clear": "Xóa",
+  "open": "Mở máy nhắc chữ",
+  "hint": "Khi mới mở, chữ sẽ đứng yên. Nhấn Phát khi bạn đã sẵn sàng.",
+  "reader": "Máy nhắc chữ",
+  "play": "Phát",
+  "pause": "Tạm dừng",
+  "restart": "Về đầu kịch bản",
+  "mirror": "Lật ngang chữ",
+  "exit": "Quay lại trình soạn thảo",
+  "speed": "Tốc độ",
+  "size": "Cỡ chữ"
+}
