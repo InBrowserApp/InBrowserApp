@@ -3983,6 +3983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "timing-diagram-editor",
   },
   {
+    category: "finance",
+    name: "Calculadora de propinas",
+    slug: "tip-calculator",
+  },
+  {
     category: "developer",
     name: "Consulta de comandos tldr",
     slug: "tldr",

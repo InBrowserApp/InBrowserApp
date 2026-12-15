@@ -1,0 +1,15 @@
+{
+  "bill": "Regning inkludert skatt",
+  "rate": "Tipsprosent",
+  "people": "Antall personer",
+  "tax": "Skatt utenfor tipsgrunnlaget (valgfritt)",
+  "base": "Grunnlag for tips",
+  "tip": "Tips",
+  "total": "Totalt med tips",
+  "each": "Per person",
+  "split": "Fordeling: personer × beløp",
+  "invalid": "Skriv inn et ikke-negativt tall med opptil 12 heltallssifre og to desimaler. Ikke bruk tusenskilletegn.",
+  "taxError": "Skatten kan ikke overstige regningen.",
+  "peopleError": "Skriv inn et heltall fra 1 til 100.",
+  "clear": "Tøm regningen"
+}

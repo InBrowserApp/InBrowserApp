@@ -102690,6 +102690,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "tip-calculator",
+    category: "finance",
+    icon: "receipt-text",
+    tags: [
+      "tip calculator",
+      "gratuity",
+      "restaurant tip",
+      "tip percentage",
+      "pre-tax tip",
+      "split the bill",
+      "restaurant bill",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الإكرامية",
+        description:
+          "احسب الإكرامية والإجمالي وحصة كل شخص من الفاتورة. اختر نسبة أو أدخلها، ويمكنك استبعاد الضريبة من حساب الإكرامية.",
+      },
+      de: {
+        name: "Trinkgeldrechner",
+        description:
+          "Berechne Trinkgeld, Gesamtbetrag und Anteil pro Person. Wähle einen Prozentsatz oder gib einen eigenen ein und nimm bei Bedarf die Steuer aus der Trinkgeldberechnung heraus.",
+      },
+      en: {
+        name: "Tip Calculator",
+        description:
+          "Calculate the tip, total and each person’s share of a bill. Choose a tip percentage or enter your own, and optionally exclude tax from the tip calculation.",
+      },
+      es: {
+        name: "Calculadora de propinas",
+        description:
+          "Calcula la propina, el total y la parte de cada persona. Elige un porcentaje o introduce otro y, si quieres, excluye el impuesto del cálculo de la propina.",
+      },
+      fr: {
+        name: "Calculateur de pourboire",
+        description:
+          "Calculez le pourboire, le total et la part de chaque personne. Choisissez un pourcentage ou saisissez le vôtre et excluez éventuellement la taxe du calcul du pourboire.",
+      },
+      he: {
+        name: "מחשבון תשר",
+        description:
+          "חשבו את התשר, הסכום הכולל וחלקו של כל אדם בחשבון. בחרו אחוז תשר או הזינו אחוז משלכם, ואפשר גם להחריג מס מחישוב התשר.",
+      },
+      hi: {
+        name: "टिप कैलकुलेटर",
+        description:
+          "टिप, कुल बिल और हर व्यक्ति का हिस्सा निकालें। टिप प्रतिशत चुनें या दर्ज करें और चाहें तो टिप की गणना से टैक्स हटाएँ।",
+      },
+      id: {
+        name: "Kalkulator Tip",
+        description:
+          "Hitung tip, total, dan bagian setiap orang. Pilih atau masukkan persentase tip, serta pilih apakah pajak dikecualikan dari perhitungan tip.",
+      },
+      it: {
+        name: "Calcolatore di mancia",
+        description:
+          "Calcola la mancia, il totale e la quota di ciascuno. Scegli una percentuale o inseriscine una e, se vuoi, escludi le imposte dal calcolo della mancia.",
+      },
+      ja: {
+        name: "チップ計算機",
+        description:
+          "チップ、合計金額、一人あたりの支払額を計算します。チップ率を選択または入力でき、税額をチップの計算対象から除くこともできます。",
+      },
+      ko: {
+        name: "팁 계산기",
+        description:
+          "팁과 총액, 1인당 부담액을 계산하세요. 팁 비율을 선택하거나 직접 입력하고 팁 계산에서 세금을 제외할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Tip",
+        description:
+          "Kira tip, jumlah dan bahagian setiap orang. Pilih atau masukkan peratus tip dan pilih sama ada cukai dikecualikan daripada pengiraan tip.",
+      },
+      nl: {
+        name: "Fooiencalculator",
+        description:
+          "Bereken de fooi, het totaal en ieders deel van de rekening. Kies een percentage of voer er zelf een in en sluit eventueel belasting uit van de fooiberekening.",
+      },
+      no: {
+        name: "Tipskalkulator",
+        description:
+          "Beregn tips, totalbeløp og hver persons andel av regningen. Velg en tipsprosent eller skriv inn din egen, og hold eventuelt skatt utenfor tipsgrunnlaget.",
+      },
+      pl: {
+        name: "Kalkulator napiwków",
+        description:
+          "Oblicz napiwek, sumę i udział każdej osoby w rachunku. Wybierz procent lub wpisz własny, a w razie potrzeby wyłącz podatek z podstawy napiwku.",
+      },
+      pt: {
+        name: "Calculadora de gorjeta",
+        description:
+          "Calcule a gorjeta, o total e a parte de cada pessoa na conta. Escolha uma porcentagem ou digite outra e, se quiser, exclua o imposto do cálculo da gorjeta.",
+      },
+      ru: {
+        name: "Калькулятор чаевых",
+        description:
+          "Рассчитайте чаевые, итог и долю каждого человека в счёте. Выберите процент или введите свой и при необходимости исключите налог из базы для чаевых.",
+      },
+      sv: {
+        name: "Drickskalkylator",
+        description:
+          "Beräkna dricks, totalbelopp och varje persons andel av notan. Välj en procentsats eller ange en egen och undanta vid behov skatt från dricksunderlaget.",
+      },
+      th: {
+        name: "เครื่องคำนวณทิป",
+        description:
+          "คำนวณทิป ยอดรวม และจำนวนที่แต่ละคนจ่าย เลือกหรือป้อนเปอร์เซ็นต์ทิปเอง และเลือกหักภาษีออกจากฐานคำนวณทิปได้",
+      },
+      tr: {
+        name: "Bahşiş Hesaplayıcı",
+        description:
+          "Bahşişi, toplamı ve kişi başına düşen hesap payını hesaplayın. Bir bahşiş yüzdesi seçin veya kendiniz girin; isterseniz vergiyi bahşiş hesabından çıkarın.",
+      },
+      vi: {
+        name: "Máy tính tiền tip",
+        description:
+          "Tính tiền tip, tổng hóa đơn và phần mỗi người trả. Chọn hoặc nhập tỷ lệ tip, và có thể loại thuế khỏi số tiền dùng để tính tip.",
+      },
+      "zh-CN": {
+        name: "小费计算器",
+        description:
+          "计算账单的小费、总额和每人应付金额。选择或输入小费比例，还可以选择在计算小费时扣除税额。",
+      },
+      "zh-TW": {
+        name: "小費計算機",
+        description:
+          "計算帳單的小費、總額和每人應付金額。選擇或輸入小費比例，也可選擇在計算小費時扣除稅額。",
+      },
+    },
+  },
+  {
     slug: "tldr",
     category: "developer",
     icon: "book-open",

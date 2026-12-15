@@ -1,0 +1,15 @@
+{
+  "bill": "Hóa đơn đã gồm thuế",
+  "rate": "Tỷ lệ tip",
+  "people": "Số người",
+  "tax": "Thuế loại khỏi tiền tính tip (không bắt buộc)",
+  "base": "Số tiền tính tip",
+  "tip": "Tiền tip",
+  "total": "Tổng gồm tiền tip",
+  "each": "Mỗi người",
+  "split": "Số người × số tiền mỗi người",
+  "invalid": "Nhập số không âm có tối đa 12 chữ số phần nguyên và hai chữ số thập phân. Không dùng dấu phân cách hàng nghìn.",
+  "taxError": "Thuế không được vượt quá hóa đơn.",
+  "peopleError": "Nhập số nguyên từ 1 đến 100.",
+  "clear": "Xóa hóa đơn"
+}

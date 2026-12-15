@@ -1,0 +1,15 @@
+{
+  "bill": "Conta com imposto",
+  "rate": "Porcentagem de gorjeta",
+  "people": "Número de pessoas",
+  "tax": "Imposto a excluir da gorjeta (opcional)",
+  "base": "Valor usado para a gorjeta",
+  "tip": "Gorjeta",
+  "total": "Total com gorjeta",
+  "each": "Por pessoa",
+  "split": "Pessoas × valor por pessoa",
+  "invalid": "Digite um número não negativo com até 12 algarismos inteiros e duas casas decimais, sem separadores de milhar.",
+  "taxError": "O imposto não pode exceder a conta.",
+  "peopleError": "Digite um número inteiro de 1 a 100.",
+  "clear": "Limpar conta"
+}

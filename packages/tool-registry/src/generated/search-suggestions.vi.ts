@@ -3983,6 +3983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "timing-diagram-editor",
   },
   {
+    category: "finance",
+    name: "Máy tính tiền tip",
+    slug: "tip-calculator",
+  },
+  {
     category: "developer",
     name: "Tra cứu lệnh tldr",
     slug: "tldr",
