@@ -83,3 +83,9 @@ test("keeps cell content in a single column and row without dropping blank rows"
   expect(text("|x|\n|--|\n||\n|after|")).toBe("x\n\nafter")
   expect(text("one<br>two")).toBe("one\ntwo")
 })
+
+test("keeps a caption above the rows of an embedded HTML table", () => {
+  const source =
+    "<table><caption>Week <b>one</b></caption><tr><td>Tea</td><td>4</td></tr></table>"
+  expect(text(source)).toBe("Week one\nTea\t4")
+})

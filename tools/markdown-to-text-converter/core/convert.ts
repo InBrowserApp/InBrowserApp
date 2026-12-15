@@ -59,6 +59,17 @@ export function convert({ source, includeUrls }: Request) {
     return blocks.join(separator)
   }
 
+  function tableLines(group: Element) {
+    if (group.tagName === "caption") return [flow(group)]
+    return children(group)
+      .filter((row) => row.tagName === "tr")
+      .map((row) =>
+        children(row)
+          .map((cell) => flow(cell).replace(/[\r\n\t]+/g, " "))
+          .join("\t")
+      )
+  }
+
   function element(node: Element): string {
     switch (node.tagName) {
       case "script":
@@ -98,15 +109,7 @@ export function convert({ source, includeUrls }: Request) {
           .join("\n")
       }
       case "table":
-        return children(node)
-          .flatMap(children)
-          .filter((row) => row.tagName === "tr")
-          .map((row) =>
-            children(row)
-              .map((cell) => flow(cell).replace(/[\r\n\t]+/g, " "))
-              .join("\t")
-          )
-          .join("\n")
+        return children(node).flatMap(tableLines).join("\n")
       default:
         return block.test(node.tagName) ? flow(node) : flow(node, "")
     }
