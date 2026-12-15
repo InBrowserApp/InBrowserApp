@@ -73,6 +73,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "acid-base-titration-curve",
   },
   {
+    category: "text",
+    name: "為每行加入前綴和後綴",
+    slug: "add-prefix-suffix",
+  },
+  {
     category: "crypto",
     name: "Adler-32 雜湊文字或檔案",
     slug: "adler32-hash-text-or-file",

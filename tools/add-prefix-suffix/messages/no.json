@@ -1,0 +1,15 @@
+{
+  "source": "Originaltekst",
+  "paste": "Lim inn ett element per linje",
+  "prefix": "Prefiks",
+  "suffix": "Suffiks",
+  "skip": "La tomme linjer være uendret",
+  "example": "Prøv eksempel",
+  "clear": "Tøm alt",
+  "result": "Resultat",
+  "preview": "De formaterte linjene vises her",
+  "large": "Resultatet er for stort. Forkort prefikset eller suffikset, eller behandle færre linjer om gangen.",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

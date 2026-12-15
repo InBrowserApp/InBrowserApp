@@ -73,6 +73,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "acid-base-titration-curve",
   },
   {
+    category: "text",
+    name: "Thêm tiền tố và hậu tố cho từng dòng",
+    slug: "add-prefix-suffix",
+  },
+  {
     category: "crypto",
     name: "Hash Adler-32 văn bản hoặc tệp",
     slug: "adler32-hash-text-or-file",

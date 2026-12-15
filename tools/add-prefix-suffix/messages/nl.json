@@ -1,0 +1,15 @@
+{
+  "source": "Oorspronkelijke tekst",
+  "paste": "Plak één item per regel",
+  "prefix": "Prefix",
+  "suffix": "Suffix",
+  "skip": "Lege regels ongewijzigd laten",
+  "example": "Voorbeeld proberen",
+  "clear": "Alles wissen",
+  "result": "Resultaat",
+  "preview": "Hier verschijnen je opgemaakte regels",
+  "large": "Het resultaat is te groot. Maak de prefix of suffix korter of verwerk minder regels tegelijk.",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

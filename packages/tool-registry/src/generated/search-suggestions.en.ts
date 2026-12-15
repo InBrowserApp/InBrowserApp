@@ -73,6 +73,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "acid-base-titration-curve",
   },
   {
+    category: "text",
+    name: "Add Prefix and Suffix to Lines",
+    slug: "add-prefix-suffix",
+  },
+  {
     category: "crypto",
     name: "Adler-32 Hash Text or File",
     slug: "adler32-hash-text-or-file",

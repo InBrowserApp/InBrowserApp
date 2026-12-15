@@ -1832,6 +1832,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "add-prefix-suffix",
+    category: "text",
+    icon: "braces",
+    tags: [
+      "add text to each line",
+      "prefix",
+      "suffix",
+      "prepend",
+      "append",
+      "wrap lines",
+      "quote list",
+    ],
+    locales: {
+      ar: {
+        name: "إضافة نص إلى بداية الأسطر ونهايتها",
+        description:
+          "أضف نصًا إلى بداية كل سطر أو نهايته. أحط قائمة بعلامات اقتباس أو أضف تعدادًا أو أنشئ روابط، ثم انسخ النتيجة.",
+      },
+      de: {
+        name: "Präfix und Suffix zu Zeilen hinzufügen",
+        description:
+          "Füge Text am Anfang oder Ende jeder Zeile hinzu. Setze eine Liste in Anführungszeichen, ergänze Aufzählungszeichen oder erstelle URLs und kopiere das Ergebnis. Leere Zeilen können unverändert bleiben.",
+      },
+      en: {
+        name: "Add Prefix and Suffix to Lines",
+        description:
+          "Add text to the beginning or end of each line. Wrap a list in quotes, add bullets or build URLs, then copy the result. Keep blank lines unchanged if needed.",
+      },
+      es: {
+        name: "Añadir prefijo y sufijo a líneas",
+        description:
+          "Añade texto al principio o al final de cada línea. Pon una lista entre comillas, añade viñetas o crea URL y copia el resultado. Puedes dejar las líneas vacías sin cambios.",
+      },
+      fr: {
+        name: "Ajouter un préfixe et un suffixe aux lignes",
+        description:
+          "Ajoutez du texte au début ou à la fin de chaque ligne. Entourez une liste de guillemets, ajoutez des puces ou créez des URL, puis copiez le résultat. Vous pouvez conserver les lignes vides.",
+      },
+      he: {
+        name: "הוספת קידומת וסיומת לשורות",
+        description:
+          "הוסיפו טקסט לתחילת כל שורה או לסופה. הקיפו רשימה במירכאות, הוסיפו תבליטים או בנו קישורים והעתיקו את התוצאה.",
+      },
+      hi: {
+        name: "पंक्तियों में प्रीफ़िक्स और सफ़िक्स जोड़ें",
+        description:
+          "हर पंक्ति की शुरुआत या अंत में टेक्स्ट जोड़ें। सूची को उद्धरण चिह्नों में रखें, बुलेट या URL बनाएँ और परिणाम कॉपी करें।",
+      },
+      id: {
+        name: "Tambahkan Awalan dan Akhiran pada Baris",
+        description:
+          "Tambahkan teks di awal atau akhir setiap baris. Apit daftar dengan tanda kutip, tambahkan bullet atau buat URL, lalu salin hasilnya.",
+      },
+      it: {
+        name: "Aggiungi prefisso e suffisso alle righe",
+        description:
+          "Aggiungi testo all’inizio o alla fine di ogni riga. Racchiudi un elenco tra virgolette, aggiungi punti elenco o crea URL, poi copia il risultato. Puoi lasciare invariate le righe vuote.",
+      },
+      ja: {
+        name: "各行に接頭辞・接尾辞を追加",
+        description:
+          "各行の先頭や末尾にテキストを追加します。リストを引用符で囲む、箇条書きにする、URLを作るなどして結果をコピーできます。空行を変更しない設定もできます。",
+      },
+      ko: {
+        name: "각 줄에 접두사와 접미사 추가",
+        description:
+          "각 줄의 앞이나 뒤에 텍스트를 추가하세요. 목록을 따옴표로 감싸거나 글머리 기호와 URL을 만든 다음 결과를 복사할 수 있습니다. 빈 줄은 그대로 둘 수도 있습니다.",
+      },
+      ms: {
+        name: "Tambah Awalan dan Akhiran pada Baris",
+        description:
+          "Tambah teks pada awal atau akhir setiap baris. Apit senarai dengan tanda petikan, tambah butir atau bina URL, kemudian salin hasilnya.",
+      },
+      nl: {
+        name: "Prefix en suffix aan regels toevoegen",
+        description:
+          "Voeg tekst toe aan het begin of einde van elke regel. Zet een lijst tussen aanhalingstekens, voeg opsommingstekens toe of maak URL’s en kopieer het resultaat. Lege regels kun je ongewijzigd laten.",
+      },
+      no: {
+        name: "Legg til prefiks og suffiks på linjer",
+        description:
+          "Legg til tekst i starten eller slutten av hver linje. Sett en liste i anførselstegn, legg til punkttegn eller lag URL-er og kopier resultatet. Behold tomme linjer uendret ved behov.",
+      },
+      pl: {
+        name: "Dodaj prefiks i sufiks do wierszy",
+        description:
+          "Dodaj tekst na początku lub końcu każdego wiersza. Ujmij listę w cudzysłowy, dodaj punktory lub utwórz adresy URL i skopiuj wynik. W razie potrzeby pozostaw puste wiersze bez zmian.",
+      },
+      pt: {
+        name: "Adicionar prefixo e sufixo às linhas",
+        description:
+          "Adicione texto ao início ou ao fim de cada linha. Coloque uma lista entre aspas, adicione marcadores ou crie URLs e copie o resultado. Mantenha as linhas em branco se necessário.",
+      },
+      ru: {
+        name: "Добавить префикс и суффикс к строкам",
+        description:
+          "Добавьте текст в начало или конец каждой строки. Заключите список в кавычки, добавьте маркеры или создайте URL-адреса и скопируйте результат. При необходимости оставьте пустые строки без изменений.",
+      },
+      sv: {
+        name: "Lägg till prefix och suffix på rader",
+        description:
+          "Lägg till text i början eller slutet av varje rad. Sätt en lista inom citattecken, lägg till punktlistetecken eller skapa webbadresser och kopiera resultatet. Behåll tomma rader oförändrade vid behov.",
+      },
+      th: {
+        name: "เพิ่มข้อความต้นและท้ายแต่ละบรรทัด",
+        description:
+          "เพิ่มข้อความที่ต้นหรือท้ายแต่ละบรรทัด ใส่เครื่องหมายอัญประกาศ เพิ่มสัญลักษณ์แสดงหัวข้อ หรือสร้าง URL แล้วคัดลอกผลลัพธ์ โดยเลือกเก็บบรรทัดว่างไว้ได้",
+      },
+      tr: {
+        name: "Satırlara Ön Ek ve Son Ek Ekle",
+        description:
+          "Her satırın başına veya sonuna metin ekleyin. Listeyi tırnak içine alın, madde işaretleri ekleyin veya URL oluşturun ve sonucu kopyalayın. Gerekirse boş satırları değiştirmeyin.",
+      },
+      vi: {
+        name: "Thêm tiền tố và hậu tố cho từng dòng",
+        description:
+          "Thêm văn bản vào đầu hoặc cuối mỗi dòng. Đặt danh sách trong dấu ngoặc kép, thêm dấu đầu dòng hoặc tạo URL rồi sao chép kết quả. Có thể giữ nguyên dòng trống.",
+      },
+      "zh-CN": {
+        name: "为每行添加前缀和后缀",
+        description:
+          "在每行开头或末尾添加文本。为列表加引号、添加项目符号或构建网址，然后复制结果。需要时可保留空行不变。",
+      },
+      "zh-TW": {
+        name: "為每行加入前綴和後綴",
+        description:
+          "在每行開頭或結尾加入文字。為清單加上引號、加入項目符號或建立網址，再複製結果。需要時可保留空行不變。",
+      },
+    },
+  },
+  {
     slug: "adler32-hash-text-or-file",
     category: "crypto",
     icon: "lock",

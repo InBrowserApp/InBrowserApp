@@ -1,0 +1,4 @@
+{
+  "name": "Legg til prefiks og suffiks på linjer",
+  "description": "Legg til tekst i starten eller slutten av hver linje. Sett en liste i anførselstegn, legg til punkttegn eller lag URL-er og kopier resultatet. Behold tomme linjer uendret ved behov."
+}

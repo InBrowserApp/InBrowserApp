@@ -1,0 +1,15 @@
+{
+  "source": "Original text",
+  "paste": "Paste one item per line",
+  "prefix": "Prefix",
+  "suffix": "Suffix",
+  "skip": "Leave blank lines unchanged",
+  "example": "Try example",
+  "clear": "Clear all",
+  "result": "Result",
+  "preview": "Your formatted lines will appear here",
+  "large": "The result is too large. Shorten the prefix or suffix, or process fewer lines at a time.",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}
