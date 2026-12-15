@@ -52718,6 +52718,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "online-ruler",
+    language: "ar",
+  },
+  {
+    slug: "online-ruler",
+    language: "de",
+  },
+  {
+    slug: "online-ruler",
+    language: "en",
+  },
+  {
+    slug: "online-ruler",
+    language: "es",
+  },
+  {
+    slug: "online-ruler",
+    language: "fr",
+  },
+  {
+    slug: "online-ruler",
+    language: "he",
+  },
+  {
+    slug: "online-ruler",
+    language: "hi",
+  },
+  {
+    slug: "online-ruler",
+    language: "id",
+  },
+  {
+    slug: "online-ruler",
+    language: "it",
+  },
+  {
+    slug: "online-ruler",
+    language: "ja",
+  },
+  {
+    slug: "online-ruler",
+    language: "ko",
+  },
+  {
+    slug: "online-ruler",
+    language: "ms",
+  },
+  {
+    slug: "online-ruler",
+    language: "nl",
+  },
+  {
+    slug: "online-ruler",
+    language: "no",
+  },
+  {
+    slug: "online-ruler",
+    language: "pl",
+  },
+  {
+    slug: "online-ruler",
+    language: "pt",
+  },
+  {
+    slug: "online-ruler",
+    language: "ru",
+  },
+  {
+    slug: "online-ruler",
+    language: "sv",
+  },
+  {
+    slug: "online-ruler",
+    language: "th",
+  },
+  {
+    slug: "online-ruler",
+    language: "tr",
+  },
+  {
+    slug: "online-ruler",
+    language: "vi",
+  },
+  {
+    slug: "online-ruler",
+    language: "zh-CN",
+  },
+  {
+    slug: "online-ruler",
+    language: "zh-TW",
+  },
+  {
     slug: "online-teleprompter",
     language: "ar",
   },

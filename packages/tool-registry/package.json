@@ -580,6 +580,7 @@
     "@tool/ofx-to-excel": "workspace:*",
     "@tool/online-clock": "workspace:*",
     "@tool/online-piano": "workspace:*",
+    "@tool/online-ruler": "workspace:*",
     "@tool/online-teleprompter": "workspace:*",
     "@tool/op-amp-gain-calculator": "workspace:*",
     "@tool/openapi-diff": "workspace:*",

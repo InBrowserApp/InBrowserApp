@@ -1,0 +1,15 @@
+{
+  "estimate": "Scala approssimativa. Calibra prima per una misura più precisa.",
+  "calibrated": "Scala della carta applicata. Ricalibra dopo aver cambiato zoom o schermo.",
+  "calibrate": "Calibra con una carta",
+  "reset": "Reimposta scala",
+  "measure": "Allinea un’estremità allo zero. Trascina il cursore fino all’altra estremità.",
+  "marker": "Cursore di misura",
+  "align": "Allinea il lato corto di una carta bancaria standard allo zero. Sposta il cursore all’altra estremità di quel lato (53,98 mm).",
+  "edge": "Lato della carta",
+  "apply": "Applica scala",
+  "cancel": "Annulla",
+  "short": "Il riferimento è troppo corto. Allinea tutto il lato corto della carta o riduci lo zoom del browser.",
+  "less": "Sposta un pixel a sinistra",
+  "more": "Sposta un pixel a destra"
+}

@@ -1,0 +1,15 @@
+{
+  "estimate": "Omtrentlig skala. Kalibrer først for en mer nøyaktig måling.",
+  "calibrated": "Kortskala er brukt. Kalibrer på nytt etter zoom eller skjermbytte.",
+  "calibrate": "Kalibrer med kort",
+  "reset": "Tilbakestill skala",
+  "measure": "Plasser den ene enden ved null. Dra markøren til den andre enden.",
+  "marker": "Målemarkør",
+  "align": "Plasser kortsiden på et standard bankkort ved null. Flytt markøren til den andre enden av kortsiden (53,98 mm).",
+  "edge": "Kortkant",
+  "apply": "Bruk skala",
+  "cancel": "Avbryt",
+  "short": "Referansen er for kort. Juster hele kortsiden etter linjalen eller reduser nettleserzoomen.",
+  "less": "Flytt ett piksel til venstre",
+  "more": "Flytt ett piksel til høyre"
+}

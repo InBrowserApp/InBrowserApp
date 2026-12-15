@@ -1,0 +1,15 @@
+{
+  "estimate": "Échelle approximative. Étalonnez d’abord pour une mesure plus précise.",
+  "calibrated": "Échelle de la carte appliquée. Réétalonnez après un changement de zoom ou d’écran.",
+  "calibrate": "Étalonner avec une carte",
+  "reset": "Réinitialiser l’échelle",
+  "measure": "Alignez une extrémité sur zéro. Déplacez le marqueur jusqu’à l’autre extrémité.",
+  "marker": "Marqueur de mesure",
+  "align": "Alignez le petit côté d’une carte bancaire standard sur zéro. Déplacez le marqueur à l’autre extrémité de ce côté (53,98 mm).",
+  "edge": "Côté de la carte",
+  "apply": "Appliquer l’échelle",
+  "cancel": "Annuler",
+  "short": "La référence est trop courte. Alignez tout le petit côté de la carte ou réduisez le zoom du navigateur.",
+  "less": "Déplacer d’un pixel à gauche",
+  "more": "Déplacer d’un pixel à droite"
+}

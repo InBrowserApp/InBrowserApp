@@ -1,0 +1,15 @@
+{
+  "estimate": "Yaklaşık ölçek. Daha yakın bir ölçüm için önce kalibre edin.",
+  "calibrated": "Kart ölçeği uygulandı. Yakınlaştırmayı veya ekranı değiştirdikten sonra yeniden kalibre edin.",
+  "calibrate": "Kartla kalibre et",
+  "reset": "Ölçeği sıfırla",
+  "measure": "Bir ucu sıfıra hizalayın. İşaretçiyi diğer uca sürükleyin.",
+  "marker": "Ölçüm işaretçisi",
+  "align": "Standart bir banka kartının kısa kenarını sıfıra hizalayın. İşaretçiyi bu kenarın diğer ucuna (53,98 mm) taşıyın.",
+  "edge": "Kart kenarı",
+  "apply": "Ölçeği uygula",
+  "cancel": "İptal",
+  "short": "Referans çok kısa. Kartın kısa kenarının tamamını hizalayın veya tarayıcı yakınlaştırmasını azaltın.",
+  "less": "Bir piksel sola taşı",
+  "more": "Bir piksel sağa taşı"
+}

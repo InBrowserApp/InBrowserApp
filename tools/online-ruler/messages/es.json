@@ -1,0 +1,15 @@
+{
+  "estimate": "Escala aproximada. Calibra primero para obtener una medida más precisa.",
+  "calibrated": "Escala de tarjeta aplicada. Vuelve a calibrar después de cambiar el zoom o la pantalla.",
+  "calibrate": "Calibrar con una tarjeta",
+  "reset": "Restablecer escala",
+  "measure": "Alinea un extremo con el cero. Arrastra el marcador hasta el otro extremo.",
+  "marker": "Marcador de medición",
+  "align": "Alinea el borde corto de una tarjeta bancaria estándar con el cero. Mueve el marcador al otro extremo de ese borde (53,98 mm).",
+  "edge": "Borde de la tarjeta",
+  "apply": "Aplicar escala",
+  "cancel": "Cancelar",
+  "short": "La referencia es demasiado corta. Alinea todo el borde corto de la tarjeta o reduce el zoom del navegador.",
+  "less": "Mover un píxel a la izquierda",
+  "more": "Mover un píxel a la derecha"
+}

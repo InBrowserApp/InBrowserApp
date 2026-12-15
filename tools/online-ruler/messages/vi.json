@@ -1,0 +1,15 @@
+{
+  "estimate": "Tỷ lệ gần đúng. Hãy hiệu chỉnh trước để đo sát hơn.",
+  "calibrated": "Đã áp dụng tỷ lệ theo thẻ. Hãy hiệu chỉnh lại sau khi thu phóng hoặc đổi màn hình.",
+  "calibrate": "Hiệu chỉnh bằng thẻ",
+  "reset": "Đặt lại tỷ lệ",
+  "measure": "Căn một đầu với số 0. Kéo điểm đánh dấu đến đầu kia.",
+  "marker": "Điểm đánh dấu đo",
+  "align": "Căn một đầu cạnh ngắn của thẻ ngân hàng chuẩn với số 0. Di chuyển điểm đánh dấu đến đầu kia của cạnh đó (53,98 mm).",
+  "edge": "Cạnh thẻ",
+  "apply": "Áp dụng tỷ lệ",
+  "cancel": "Hủy",
+  "short": "Độ dài tham chiếu quá ngắn. Hãy căn toàn bộ cạnh ngắn của thẻ hoặc thu nhỏ trang trong trình duyệt.",
+  "less": "Sang trái một pixel",
+  "more": "Sang phải một pixel"
+}

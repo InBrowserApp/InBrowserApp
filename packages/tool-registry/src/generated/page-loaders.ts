@@ -710,6 +710,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "ofx-to-excel": () => import("@tool/ofx-to-excel/page"),
   "online-clock": () => import("@tool/online-clock/page"),
   "online-piano": () => import("@tool/online-piano/page"),
+  "online-ruler": () => import("@tool/online-ruler/page"),
   "online-teleprompter": () => import("@tool/online-teleprompter/page"),
   "op-amp-gain-calculator": () => import("@tool/op-amp-gain-calculator/page"),
   "openapi-diff": () => import("@tool/openapi-diff/page"),

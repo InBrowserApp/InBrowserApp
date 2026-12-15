@@ -1,0 +1,15 @@
+{
+  "estimate": "Approximate scale. Calibrate first for a closer measurement.",
+  "calibrated": "Card scale applied. Recalibrate after zooming or changing screens.",
+  "calibrate": "Calibrate with a card",
+  "reset": "Reset scale",
+  "measure": "Align one end with zero. Drag the marker to the other end.",
+  "marker": "Measurement marker",
+  "align": "Line up the short edge of a standard bank card with zero. Move the marker to the other end of that edge (53.98 mm).",
+  "edge": "Card edge",
+  "apply": "Apply scale",
+  "cancel": "Cancel",
+  "short": "The reference is too short. Align the full short edge of the card or reduce browser zoom.",
+  "less": "Move left one pixel",
+  "more": "Move right one pixel"
+}

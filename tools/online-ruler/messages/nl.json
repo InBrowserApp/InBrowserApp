@@ -1,0 +1,15 @@
+{
+  "estimate": "Geschatte schaal. Kalibreer eerst voor een nauwkeurigere meting.",
+  "calibrated": "Passchaal toegepast. Kalibreer opnieuw na zoomen of wisselen van scherm.",
+  "calibrate": "Kalibreren met een pas",
+  "reset": "Schaal resetten",
+  "measure": "Leg één uiteinde bij nul. Sleep de markering naar het andere uiteinde.",
+  "marker": "Meetmarkering",
+  "align": "Leg de korte zijde van een standaardbankpas bij nul. Verplaats de markering naar het andere uiteinde van die zijde (53,98 mm).",
+  "edge": "Zijde van de pas",
+  "apply": "Schaal toepassen",
+  "cancel": "Annuleren",
+  "short": "De referentie is te kort. Lijn de volledige korte zijde van de pas uit of verlaag de browserzoom.",
+  "less": "Eén pixel naar links",
+  "more": "Eén pixel naar rechts"
+}

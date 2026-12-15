@@ -1,0 +1,15 @@
+{
+  "estimate": "Escala aproximada. Calibre primeiro para uma medida mais precisa.",
+  "calibrated": "Escala do cartão aplicada. Calibre novamente após mudar o zoom ou a tela.",
+  "calibrate": "Calibrar com cartão",
+  "reset": "Redefinir escala",
+  "measure": "Alinhe uma ponta com o zero. Arraste o marcador até a outra ponta.",
+  "marker": "Marcador de medição",
+  "align": "Alinhe o lado curto de um cartão bancário padrão com o zero. Mova o marcador até a outra extremidade desse lado (53,98 mm).",
+  "edge": "Lado do cartão",
+  "apply": "Aplicar escala",
+  "cancel": "Cancelar",
+  "short": "A referência é curta demais. Alinhe todo o lado curto do cartão ou reduza o zoom do navegador.",
+  "less": "Mover um pixel à esquerda",
+  "more": "Mover um pixel à direita"
+}
