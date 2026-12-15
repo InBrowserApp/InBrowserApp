@@ -13972,6 +13972,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["dxf-viewer", "dwg-viewer", "dxf-drawing-comparison"],
   },
   {
+    slug: "cagr-calculator",
+    category: "finance",
+    icon: "chart-no-axes-column-increasing",
+    tags: [
+      "CAGR",
+      "compound annual growth rate",
+      "annualized return",
+      "annualised growth",
+      "revenue growth",
+      "yearly growth",
+      "total return",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معدل النمو السنوي المركب",
+        description:
+          "احسب معدل النمو السنوي المركب (CAGR) من القيمتين الابتدائية والنهائية خلال سنوات وأشهر، وقارن المعدل السنوي بالنمو الإجمالي.",
+      },
+      de: {
+        name: "CAGR-Rechner",
+        description:
+          "Berechne die durchschnittliche jährliche Wachstumsrate (CAGR) aus Anfangs- und Endwert über Jahre und Monate. Vergleiche die Jahresrate mit dem gesamten Wachstum.",
+      },
+      en: {
+        name: "CAGR Calculator",
+        description:
+          "Calculate the compound annual growth rate (CAGR) from starting and ending values over years and months. Compare the annualized rate with total growth.",
+      },
+      es: {
+        name: "Calculadora de tasa de crecimiento anual compuesta",
+        description:
+          "Calcula la tasa de crecimiento anual compuesta (TCAC o CAGR) a partir de los valores inicial y final durante años y meses. Compara la tasa anualizada con el crecimiento total.",
+      },
+      fr: {
+        name: "Calculateur de taux de croissance annuel composé",
+        description:
+          "Calculez le taux de croissance annuel composé (TCAC ou CAGR) à partir des valeurs initiale et finale sur une durée en années et mois. Comparez le taux annualisé à la croissance totale.",
+      },
+      he: {
+        name: "מחשבון שיעור צמיחה שנתי מורכב",
+        description:
+          "חשבו שיעור צמיחה שנתי מורכב (CAGR) מערכי התחלה וסיום לאורך שנים וחודשים, והשוו את השיעור השנתי לשינוי הכולל.",
+      },
+      hi: {
+        name: "CAGR कैलकुलेटर",
+        description:
+          "शुरुआती और अंतिम मूल्यों तथा वर्षों और महीनों से चक्रवृद्धि वार्षिक वृद्धि दर (CAGR) निकालें। वार्षिक दर की तुलना कुल वृद्धि से करें।",
+      },
+      id: {
+        name: "Kalkulator CAGR",
+        description:
+          "Hitung tingkat pertumbuhan tahunan majemuk (CAGR) dari nilai awal dan akhir selama tahun dan bulan. Bandingkan tingkat tahunan dengan pertumbuhan total.",
+      },
+      it: {
+        name: "Calcolatore CAGR",
+        description:
+          "Calcola il tasso annuo di crescita composto (CAGR) dai valori iniziale e finale su un periodo in anni e mesi. Confronta il tasso annualizzato con la crescita totale.",
+      },
+      ja: {
+        name: "CAGR計算機",
+        description:
+          "開始値と終了値、経過年数・月数から年平均成長率（CAGR）を計算し、年率と期間全体の変化率を比較します。",
+      },
+      ko: {
+        name: "CAGR 계산기",
+        description:
+          "시작값과 종료값, 경과한 연수와 개월 수로 연평균 복합 성장률(CAGR)을 계산하고 연율과 전체 변화율을 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator CAGR",
+        description:
+          "Kira kadar pertumbuhan tahunan kompaun (CAGR) daripada nilai awal dan akhir sepanjang tahun dan bulan. Bandingkan kadar tahunan dengan pertumbuhan keseluruhan.",
+      },
+      nl: {
+        name: "CAGR-calculator",
+        description:
+          "Bereken het samengestelde jaarlijkse groeipercentage (CAGR) uit begin- en eindwaarden over jaren en maanden. Vergelijk het jaarlijkse percentage met de totale groei.",
+      },
+      no: {
+        name: "CAGR-kalkulator",
+        description:
+          "Beregn sammensatt årlig vekstrate (CAGR) fra start- og sluttverdi over år og måneder. Sammenlign årlig vekstrate med samlet vekst.",
+      },
+      pl: {
+        name: "Kalkulator CAGR",
+        description:
+          "Oblicz składaną roczną stopę wzrostu (CAGR) na podstawie wartości początkowej i końcowej oraz czasu w latach i miesiącach. Porównaj stopę roczną ze zmianą całkowitą.",
+      },
+      pt: {
+        name: "Calculadora de CAGR",
+        description:
+          "Calcule a taxa composta de crescimento anual (CAGR) a partir dos valores inicial e final em anos e meses. Compare a taxa anualizada com o crescimento total.",
+      },
+      ru: {
+        name: "Калькулятор CAGR",
+        description:
+          "Рассчитайте среднегодовой темп роста (CAGR) по начальному и конечному значениям за период в годах и месяцах. Сравните годовой темп с общим изменением.",
+      },
+      sv: {
+        name: "CAGR-kalkylator",
+        description:
+          "Beräkna den sammansatta årliga tillväxttakten (CAGR) från start- och slutvärde över år och månader. Jämför årstakten med den totala tillväxten.",
+      },
+      th: {
+        name: "เครื่องคำนวณ CAGR",
+        description:
+          "คำนวณอัตราการเติบโตเฉลี่ยต่อปีแบบทบต้น (CAGR) จากค่าเริ่มต้น ค่าสุดท้าย และระยะเวลาเป็นปีและเดือน แล้วเปรียบเทียบอัตรารายปีกับการเติบโตทั้งหมด",
+      },
+      tr: {
+        name: "Bileşik Yıllık Büyüme Oranı Hesaplayıcı",
+        description:
+          "Başlangıç ve bitiş değerlerinden, yıl ve ay cinsinden süre için bileşik yıllık büyüme oranını (CAGR) hesaplayın. Yıllıklandırılmış oranı toplam büyümeyle karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính CAGR",
+        description:
+          "Tính tốc độ tăng trưởng kép hàng năm (CAGR) từ giá trị đầu, giá trị cuối và thời gian theo năm, tháng. So sánh tốc độ hàng năm với mức tăng tổng thể.",
+      },
+      "zh-CN": {
+        name: "复合年增长率计算器",
+        description:
+          "输入期初值、期末值和相隔的年数与月数，计算复合年增长率（CAGR），对比年化增长率和累计增长率。",
+      },
+      "zh-TW": {
+        name: "年複合成長率計算機",
+        description:
+          "根據期初值、期末值及經過的年數和月數計算年複合成長率（CAGR），並將年化成長率與總成長率比較。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "percentage-change-calculator",
+      "compound-interest-calculator",
+    ],
+  },
+  {
     slug: "caj-to-pdf-converter",
     category: "document",
     secondaryCategories: ["pdf"],
@@ -131113,6 +131249,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["cad-drawings"],
     relatedTools: ["dxf-viewer", "dwg-viewer", "dxf-drawing-comparison"],
+  },
+  "cagr-calculator": {
+    slug: "cagr-calculator",
+    category: "finance",
+    icon: "chart-no-axes-column-increasing",
+    tags: [
+      "CAGR",
+      "compound annual growth rate",
+      "annualized return",
+      "annualised growth",
+      "revenue growth",
+      "yearly growth",
+      "total return",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معدل النمو السنوي المركب",
+        description:
+          "احسب معدل النمو السنوي المركب (CAGR) من القيمتين الابتدائية والنهائية خلال سنوات وأشهر، وقارن المعدل السنوي بالنمو الإجمالي.",
+      },
+      de: {
+        name: "CAGR-Rechner",
+        description:
+          "Berechne die durchschnittliche jährliche Wachstumsrate (CAGR) aus Anfangs- und Endwert über Jahre und Monate. Vergleiche die Jahresrate mit dem gesamten Wachstum.",
+      },
+      en: {
+        name: "CAGR Calculator",
+        description:
+          "Calculate the compound annual growth rate (CAGR) from starting and ending values over years and months. Compare the annualized rate with total growth.",
+      },
+      es: {
+        name: "Calculadora de tasa de crecimiento anual compuesta",
+        description:
+          "Calcula la tasa de crecimiento anual compuesta (TCAC o CAGR) a partir de los valores inicial y final durante años y meses. Compara la tasa anualizada con el crecimiento total.",
+      },
+      fr: {
+        name: "Calculateur de taux de croissance annuel composé",
+        description:
+          "Calculez le taux de croissance annuel composé (TCAC ou CAGR) à partir des valeurs initiale et finale sur une durée en années et mois. Comparez le taux annualisé à la croissance totale.",
+      },
+      he: {
+        name: "מחשבון שיעור צמיחה שנתי מורכב",
+        description:
+          "חשבו שיעור צמיחה שנתי מורכב (CAGR) מערכי התחלה וסיום לאורך שנים וחודשים, והשוו את השיעור השנתי לשינוי הכולל.",
+      },
+      hi: {
+        name: "CAGR कैलकुलेटर",
+        description:
+          "शुरुआती और अंतिम मूल्यों तथा वर्षों और महीनों से चक्रवृद्धि वार्षिक वृद्धि दर (CAGR) निकालें। वार्षिक दर की तुलना कुल वृद्धि से करें।",
+      },
+      id: {
+        name: "Kalkulator CAGR",
+        description:
+          "Hitung tingkat pertumbuhan tahunan majemuk (CAGR) dari nilai awal dan akhir selama tahun dan bulan. Bandingkan tingkat tahunan dengan pertumbuhan total.",
+      },
+      it: {
+        name: "Calcolatore CAGR",
+        description:
+          "Calcola il tasso annuo di crescita composto (CAGR) dai valori iniziale e finale su un periodo in anni e mesi. Confronta il tasso annualizzato con la crescita totale.",
+      },
+      ja: {
+        name: "CAGR計算機",
+        description:
+          "開始値と終了値、経過年数・月数から年平均成長率（CAGR）を計算し、年率と期間全体の変化率を比較します。",
+      },
+      ko: {
+        name: "CAGR 계산기",
+        description:
+          "시작값과 종료값, 경과한 연수와 개월 수로 연평균 복합 성장률(CAGR)을 계산하고 연율과 전체 변화율을 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator CAGR",
+        description:
+          "Kira kadar pertumbuhan tahunan kompaun (CAGR) daripada nilai awal dan akhir sepanjang tahun dan bulan. Bandingkan kadar tahunan dengan pertumbuhan keseluruhan.",
+      },
+      nl: {
+        name: "CAGR-calculator",
+        description:
+          "Bereken het samengestelde jaarlijkse groeipercentage (CAGR) uit begin- en eindwaarden over jaren en maanden. Vergelijk het jaarlijkse percentage met de totale groei.",
+      },
+      no: {
+        name: "CAGR-kalkulator",
+        description:
+          "Beregn sammensatt årlig vekstrate (CAGR) fra start- og sluttverdi over år og måneder. Sammenlign årlig vekstrate med samlet vekst.",
+      },
+      pl: {
+        name: "Kalkulator CAGR",
+        description:
+          "Oblicz składaną roczną stopę wzrostu (CAGR) na podstawie wartości początkowej i końcowej oraz czasu w latach i miesiącach. Porównaj stopę roczną ze zmianą całkowitą.",
+      },
+      pt: {
+        name: "Calculadora de CAGR",
+        description:
+          "Calcule a taxa composta de crescimento anual (CAGR) a partir dos valores inicial e final em anos e meses. Compare a taxa anualizada com o crescimento total.",
+      },
+      ru: {
+        name: "Калькулятор CAGR",
+        description:
+          "Рассчитайте среднегодовой темп роста (CAGR) по начальному и конечному значениям за период в годах и месяцах. Сравните годовой темп с общим изменением.",
+      },
+      sv: {
+        name: "CAGR-kalkylator",
+        description:
+          "Beräkna den sammansatta årliga tillväxttakten (CAGR) från start- och slutvärde över år och månader. Jämför årstakten med den totala tillväxten.",
+      },
+      th: {
+        name: "เครื่องคำนวณ CAGR",
+        description:
+          "คำนวณอัตราการเติบโตเฉลี่ยต่อปีแบบทบต้น (CAGR) จากค่าเริ่มต้น ค่าสุดท้าย และระยะเวลาเป็นปีและเดือน แล้วเปรียบเทียบอัตรารายปีกับการเติบโตทั้งหมด",
+      },
+      tr: {
+        name: "Bileşik Yıllık Büyüme Oranı Hesaplayıcı",
+        description:
+          "Başlangıç ve bitiş değerlerinden, yıl ve ay cinsinden süre için bileşik yıllık büyüme oranını (CAGR) hesaplayın. Yıllıklandırılmış oranı toplam büyümeyle karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính CAGR",
+        description:
+          "Tính tốc độ tăng trưởng kép hàng năm (CAGR) từ giá trị đầu, giá trị cuối và thời gian theo năm, tháng. So sánh tốc độ hàng năm với mức tăng tổng thể.",
+      },
+      "zh-CN": {
+        name: "复合年增长率计算器",
+        description:
+          "输入期初值、期末值和相隔的年数与月数，计算复合年增长率（CAGR），对比年化增长率和累计增长率。",
+      },
+      "zh-TW": {
+        name: "年複合成長率計算機",
+        description:
+          "根據期初值、期末值及經過的年數和月數計算年複合成長率（CAGR），並將年化成長率與總成長率比較。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "percentage-change-calculator",
+      "compound-interest-calculator",
+    ],
   },
   "caj-to-pdf-converter": {
     slug: "caj-to-pdf-converter",

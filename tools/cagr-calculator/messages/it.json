@@ -1,0 +1,18 @@
+{
+  "start": "Valore iniziale",
+  "end": "Valore finale",
+  "years": "Anni",
+  "months": "Mesi",
+  "duration": "Tempo trascorso",
+  "annual": "Tasso annuo di crescita composto (CAGR)",
+  "total": "Variazione totale",
+  "startError": "Inserisci un valore iniziale maggiore di zero.",
+  "endError": "Inserisci un valore finale pari o superiore a zero.",
+  "timeError": "Usa anni e mesi interi, per un totale di almeno un mese.",
+  "invalid": "Inserisci un numero di massimo 20 caratteri senza esponenti.",
+  "copy": "Copia CAGR",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "clear": "Cancella",
+  "example": "Prova un esempio"
+}

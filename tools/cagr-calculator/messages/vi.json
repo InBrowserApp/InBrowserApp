@@ -1,0 +1,18 @@
+{
+  "start": "Giá trị đầu",
+  "end": "Giá trị cuối",
+  "years": "Năm",
+  "months": "Tháng",
+  "duration": "Thời gian đã qua",
+  "annual": "Tốc độ tăng trưởng kép hàng năm (CAGR)",
+  "total": "Thay đổi tổng thể",
+  "startError": "Nhập giá trị đầu lớn hơn 0.",
+  "endError": "Nhập giá trị cuối bằng 0 hoặc lớn hơn.",
+  "timeError": "Nhập số năm và tháng nguyên, với tổng thời gian ít nhất một tháng.",
+  "invalid": "Nhập số tối đa 20 ký tự, không dùng ký hiệu số mũ.",
+  "copy": "Sao chép CAGR",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép không thành công",
+  "clear": "Xóa",
+  "example": "Thử ví dụ"
+}

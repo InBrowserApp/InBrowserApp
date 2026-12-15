@@ -1,0 +1,18 @@
+{
+  "start": "Valor inicial",
+  "end": "Valor final",
+  "years": "Anos",
+  "months": "Meses",
+  "duration": "Tempo decorrido",
+  "annual": "Taxa composta de crescimento anual (CAGR)",
+  "total": "Variação total",
+  "startError": "Digite um valor inicial maior que zero.",
+  "endError": "Digite um valor final igual ou maior que zero.",
+  "timeError": "Use anos e meses inteiros, com pelo menos um mês no total.",
+  "invalid": "Digite um número de até 20 caracteres sem expoentes.",
+  "copy": "Copiar CAGR",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "clear": "Limpar",
+  "example": "Testar exemplo"
+}

@@ -528,6 +528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "finance",
+    name: "Калькулятор CAGR",
+    slug: "cagr-calculator",
+  },
+  {
     category: "document",
     name: "Конвертер CAJ в PDF",
     slug: "caj-to-pdf-converter",

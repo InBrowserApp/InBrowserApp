@@ -1,0 +1,18 @@
+{
+  "start": "Başlangıç değeri",
+  "end": "Bitiş değeri",
+  "years": "Yıl",
+  "months": "Ay",
+  "duration": "Geçen süre",
+  "annual": "Bileşik yıllık büyüme oranı (CAGR)",
+  "total": "Toplam değişim",
+  "startError": "Sıfırdan büyük bir başlangıç değeri girin.",
+  "endError": "Sıfır veya daha büyük bir bitiş değeri girin.",
+  "timeError": "Tam yıl ve ay girin; toplam süre en az bir ay olmalıdır.",
+  "invalid": "Üs kullanmadan en fazla 20 karakterli bir sayı girin.",
+  "copy": "CAGR değerini kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "clear": "Temizle",
+  "example": "Örneği dene"
+}

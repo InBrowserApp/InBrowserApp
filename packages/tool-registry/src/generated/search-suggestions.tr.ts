@@ -528,6 +528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "finance",
+    name: "Bileşik Yıllık Büyüme Oranı Hesaplayıcı",
+    slug: "cagr-calculator",
+  },
+  {
     category: "document",
     name: "CAJ’den PDF’ye Dönüştürücü",
     slug: "caj-to-pdf-converter",

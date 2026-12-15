@@ -1,0 +1,18 @@
+{
+  "start": "Wartość początkowa",
+  "end": "Wartość końcowa",
+  "years": "Lata",
+  "months": "Miesiące",
+  "duration": "Upływ czasu",
+  "annual": "Składana roczna stopa wzrostu (CAGR)",
+  "total": "Zmiana całkowita",
+  "startError": "Wpisz wartość początkową większą od zera.",
+  "endError": "Wpisz wartość końcową równą zero lub większą.",
+  "timeError": "Podaj pełne lata i miesiące, łącznie co najmniej jeden miesiąc.",
+  "invalid": "Wpisz liczbę o maksymalnie 20 znakach, bez wykładników.",
+  "copy": "Kopiuj CAGR",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "clear": "Wyczyść",
+  "example": "Wypróbuj przykład"
+}

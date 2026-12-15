@@ -528,6 +528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "finance",
+    name: "מחשבון שיעור צמיחה שנתי מורכב",
+    slug: "cagr-calculator",
+  },
+  {
     category: "document",
     name: "ממיר CAJ ל־PDF",
     slug: "caj-to-pdf-converter",

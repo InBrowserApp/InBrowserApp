@@ -528,6 +528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "finance",
+    name: "حاسبة معدل النمو السنوي المركب",
+    slug: "cagr-calculator",
+  },
+  {
     category: "document",
     name: "محوّل CAJ إلى PDF",
     slug: "caj-to-pdf-converter",

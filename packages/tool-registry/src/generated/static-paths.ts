@@ -9662,6 +9662,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cagr-calculator",
+    language: "ar",
+  },
+  {
+    slug: "cagr-calculator",
+    language: "de",
+  },
+  {
+    slug: "cagr-calculator",
+    language: "en",
+  },
+  {
+    slug: "cagr-calculator",
+    language: "es",
+  },
+  {
+    slug: "cagr-calculator",
+    language: "fr",
+  },
+  {
+    slug: "cagr-calculator",
+    language: "he",
+  },
+  {
+    slug: "cagr-calculator",
+    language: "hi",
+  },
+  {
+    slug: "cagr-calculator",
+    language: "id",
+  },
+  {
+    slug: "cagr-calculator",
+    language: "it",
+  },
+  {
+    slug: "cagr-calculator",
+    language: "ja",
+  },
+  {
+    slug: "cagr-calculator",
+    language: "ko",
+  },
+  {
+    slug: "cagr-calculator",
+    language: "ms",
+  },
+  {
+    slug: "cagr-calculator",
+    language: "nl",
+  },
+  {
+    slug: "cagr-calculator",
+    language: "no",
+  },
+  {
+    slug: "cagr-calculator",
+    language: "pl",
+  },
+  {
+    slug: "cagr-calculator",
+    language: "pt",
+  },
+  {
+    slug: "cagr-calculator",
+    language: "ru",
+  },
+  {
+    slug: "cagr-calculator",
+    language: "sv",
+  },
+  {
+    slug: "cagr-calculator",
+    language: "th",
+  },
+  {
+    slug: "cagr-calculator",
+    language: "tr",
+  },
+  {
+    slug: "cagr-calculator",
+    language: "vi",
+  },
+  {
+    slug: "cagr-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "cagr-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "caj-to-pdf-converter",
     language: "ar",
   },
