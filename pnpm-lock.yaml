@@ -31747,11 +31747,6 @@ packages:
     peerDependencies:
       '@loaders.gl/core': ~5.0.0-alpha.0
 
-  '@loaders.gl/pointclouds@5.0.5':
-    resolution: {integrity: sha512-2bkRKDVXUtbrPSCMujhq2ckzVqgZkqp+VVO9BdmbZ01CFd7fV0RErpCg0vYUFHXtRcJT9fRUyuNfqZV2axdKKQ==}
-    peerDependencies:
-      '@loaders.gl/core': ~5.0.0-alpha.0
-
   '@loaders.gl/scene@5.0.10':
     resolution: {integrity: sha512-bRKfjtPI/52ZNGjjpfWDaeckQ1ZH9lxrweqt4man5JUOLaFYDlj3iiA/aSIwotOE8f7wOHSzMbdC6OAu2rNyQg==}
     peerDependencies:
@@ -42509,12 +42504,6 @@ snapshots:
       - apache-arrow
 
   '@loaders.gl/pointclouds@5.0.10(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.12)))':
-    dependencies:
-      '@loaders.gl/core': 5.0.3(sharp@0.35.5(@types/node@26.6.12))
-      '@math.gl/geospatial': 5.0.6(apache-arrow@21.2.0)
-      apache-arrow: 21.2.0
-
-  '@loaders.gl/pointclouds@5.0.5(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.12)))':
     dependencies:
       '@loaders.gl/core': 5.0.3(sharp@0.35.5(@types/node@26.6.12))
       '@math.gl/geospatial': 5.0.6(apache-arrow@21.2.0)
