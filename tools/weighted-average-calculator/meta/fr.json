@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de moyenne pondérée",
+  "description": "Calculez la moyenne pondérée de notes, de prix ou d’évaluations. Collez les valeurs et leurs coefficients depuis un tableur pour obtenir la moyenne, la somme pondérée et le total des coefficients."
+}

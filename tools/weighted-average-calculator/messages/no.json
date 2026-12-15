@@ -1,0 +1,16 @@
+{
+  "pairs": "Verdier og vekter",
+  "hint": "Skriv én verdi og tilhørende vekt på hver linje med mellomrom eller tabulator imellom. Du kan også lime inn to kolonner fra et regneark.",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "average": "Vektet gjennomsnitt",
+  "sum": "Vektet sum",
+  "total": "Sum av vektene",
+  "count": "Antall rader",
+  "invalid": "Sjekk linje {line}. Skriv inn to tall, først verdien og deretter vekten.",
+  "negative": "Vekten på linje {line} må være null eller større.",
+  "zero": "Minst én vekt må være større enn null.",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere"
+}

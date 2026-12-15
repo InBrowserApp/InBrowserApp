@@ -1,0 +1,16 @@
+{
+  "pairs": "Values and weights",
+  "hint": "Enter a value and its weight on each line, separated by a space or tab. You can paste two spreadsheet columns.",
+  "example": "Load example",
+  "clear": "Clear",
+  "average": "Weighted average",
+  "sum": "Weighted sum",
+  "total": "Total weight",
+  "count": "Rows",
+  "invalid": "Check line {line}. Enter two numbers, value first and weight second.",
+  "negative": "The weight on line {line} must be zero or greater.",
+  "zero": "At least one weight must be greater than zero.",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "copyFailed": "Copy failed"
+}

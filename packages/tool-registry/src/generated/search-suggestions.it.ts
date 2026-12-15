@@ -4218,6 +4218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wedding-seating-chart-maker",
   },
   {
+    category: "math",
+    name: "Calcolatore di media ponderata",
+    slug: "weighted-average-calculator",
+  },
+  {
     category: "geo",
     name: "Convertitore di coordinate WGS84 ↔ GCJ‑02",
     slug: "wgs84-gcj02-converter",

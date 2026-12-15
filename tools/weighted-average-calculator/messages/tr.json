@@ -1,0 +1,16 @@
+{
+  "pairs": "Değerler ve ağırlıklar",
+  "hint": "Her satıra önce değeri, ardından ağırlığını yazın. Araya boşluk veya sekme koyun. Elektronik tablodan iki sütun da yapıştırabilirsiniz.",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "average": "Ağırlıklı ortalama",
+  "sum": "Ağırlıklı toplam",
+  "total": "Ağırlıkların toplamı",
+  "count": "Satır sayısı",
+  "invalid": "{line}. satırı kontrol edin. Önce değer, sonra ağırlık olmak üzere iki sayı girin.",
+  "negative": "{line}. satırdaki ağırlık sıfır veya daha büyük olmalıdır.",
+  "zero": "En az bir ağırlık sıfırdan büyük olmalıdır.",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı"
+}

@@ -1,0 +1,16 @@
+{
+  "pairs": "Nilai dan bobot",
+  "hint": "Masukkan nilai dan bobotnya pada setiap baris, dipisahkan dengan spasi atau tab. Anda juga bisa menempelkan dua kolom dari spreadsheet.",
+  "example": "Muat contoh",
+  "clear": "Kosongkan",
+  "average": "Rata-rata tertimbang",
+  "sum": "Jumlah tertimbang",
+  "total": "Total bobot",
+  "count": "Jumlah baris",
+  "invalid": "Periksa baris {line}. Masukkan dua angka, yaitu nilai lalu bobotnya.",
+  "negative": "Bobot pada baris {line} harus 0 atau lebih.",
+  "zero": "Setidaknya satu bobot harus lebih dari 0.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin"
+}

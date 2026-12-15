@@ -1,0 +1,16 @@
+{
+  "pairs": "Nilai dan wajaran",
+  "hint": "Masukkan nilai dan wajarannya pada setiap baris. Pisahkan kedua-duanya dengan ruang atau tab. Anda juga boleh menampal dua lajur daripada hamparan.",
+  "example": "Guna contoh",
+  "clear": "Kosongkan",
+  "average": "Purata berwajaran",
+  "sum": "Jumlah berwajaran",
+  "total": "Jumlah wajaran",
+  "count": "Bilangan baris",
+  "invalid": "Semak baris {line}. Masukkan dua nombor, iaitu nilai diikuti dengan wajaran.",
+  "negative": "Wajaran pada baris {line} mestilah sifar atau lebih.",
+  "zero": "Sekurang-kurangnya satu wajaran mesti melebihi sifar.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin"
+}

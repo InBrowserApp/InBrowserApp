@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna viktat medelvärde",
+  "description": "Räkna ut ett viktat medelvärde för betyg, priser eller omdömen. Klistra in värden och vikter från ett kalkylblad för att se medelvärdet, den viktade summan och summan av vikterna."
+}
