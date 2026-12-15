@@ -1,0 +1,4 @@
+{
+  "name": "JSON ↔ JSONL Dönüştürücü",
+  "description": "JSON dizisini JSON Lines (NDJSON) biçimine veya JSONL verilerini JSON dizisine dönüştürün. Büyük sayısal kimlikleri koruyun, hatalı satırları bulun ve dosyayı indirin."
+}

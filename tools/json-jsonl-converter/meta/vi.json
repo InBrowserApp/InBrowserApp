@@ -1,0 +1,4 @@
+{
+  "name": "Trình chuyển đổi JSON ↔ JSONL",
+  "description": "Chuyển mảng JSON sang JSON Lines (NDJSON) hoặc chuyển JSONL thành mảng JSON. Giữ nguyên các ID là số nguyên lớn, xem lỗi theo từng dòng và tải tệp kết quả."
+}

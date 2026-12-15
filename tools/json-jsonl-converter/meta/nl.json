@@ -1,0 +1,4 @@
+{
+  "name": "JSON naar JSONL converteren en omgekeerd",
+  "description": "Zet een JSON-array om naar JSON Lines (NDJSON) of maak van JSONL één JSON-array. Grote numerieke ID’s blijven intact. Vind fouten aan de hand van regelnummers en download het omgezette bestand."
+}

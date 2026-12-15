@@ -1,0 +1,4 @@
+{
+  "name": "JSON と JSONL の相互変換ツール",
+  "description": "JSON 配列を JSON Lines（NDJSON）に変換したり、JSONL を 1 つの JSON 配列にまとめたりできます。桁数の多い整数 ID も正確に保持し、エラーの行番号を確認して変換結果をダウンロードできます。"
+}

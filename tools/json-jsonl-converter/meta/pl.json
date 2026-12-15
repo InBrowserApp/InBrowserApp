@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter JSON ↔ JSONL",
+  "description": "Konwertuj tablicę JSON na JSON Lines (NDJSON) lub JSONL na tablicę JSON. Zachowaj dokładne wartości dużych identyfikatorów liczbowych, znajdź błędy według numerów wierszy i pobierz plik."
+}

@@ -2038,6 +2038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "json-formatter",
   },
   {
+    category: "json",
+    name: "Penukar JSON ↔ JSONL",
+    slug: "json-jsonl-converter",
+  },
+  {
     category: "web",
     name: "Penjana Data Berstruktur JSON-LD",
     slug: "json-ld-generator",

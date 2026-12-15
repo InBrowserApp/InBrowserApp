@@ -53644,6 +53644,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["json-repair", "json-schema-validator", "jsonpath-tester"],
   },
   {
+    slug: "json-jsonl-converter",
+    category: "json",
+    secondaryCategories: ["developer"],
+    icon: "arrow-left-right",
+    tags: [
+      "JSON to JSONL",
+      "JSONL to JSON",
+      "JSON Lines",
+      "NDJSON",
+      "newline-delimited JSON",
+      "JSON array",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل JSON ↔ JSONL",
+        description:
+          "حوّل مصفوفة JSON إلى JSON Lines ‏(NDJSON) أو بيانات JSONL إلى مصفوفة JSON مع الحفاظ على دقة المعرّفات الرقمية الكبيرة. حدّد الأخطاء بأرقام الأسطر ونزّل الملف.",
+      },
+      de: {
+        name: "JSON in JSONL umwandeln und umgekehrt",
+        description:
+          "Wandle ein JSON-Array in JSON Lines (NDJSON) um oder fasse JSONL zu einem JSON-Array zusammen. Lange numerische IDs bleiben erhalten. Finde Fehler anhand der Zeilennummer und lade die Datei herunter.",
+      },
+      en: {
+        name: "JSON ↔ JSONL Converter",
+        description:
+          "Convert a JSON array to JSON Lines (NDJSON) or turn JSONL into a JSON array. Keep large IDs intact, check errors by line and download the converted file.",
+      },
+      es: {
+        name: "Convertidor JSON ↔ JSONL",
+        description:
+          "Convierte un array JSON a JSON Lines (NDJSON) o un archivo JSONL a un array JSON. Conserva todos los dígitos de los ID, localiza errores por línea y descarga el archivo convertido.",
+      },
+      fr: {
+        name: "Convertisseur JSON ↔ JSONL",
+        description:
+          "Convertissez un tableau JSON en JSON Lines (NDJSON) ou du JSONL en tableau JSON. Préservez tous les chiffres des identifiants, repérez les lignes en erreur et téléchargez le fichier converti.",
+      },
+      he: {
+        name: "ממיר JSON ↔ JSONL",
+        description:
+          "המירו מערך JSON לפורמט JSON Lines‏ (NDJSON) או קובץ JSONL למערך JSON. מזהים מספריים גדולים נשמרים במדויק. אתרו שגיאות לפי מספרי שורות והורידו את הקובץ.",
+      },
+      hi: {
+        name: "JSON ↔ JSONL कन्वर्टर",
+        description:
+          "JSON ऐरे को JSON Lines (NDJSON) में या JSONL को JSON ऐरे में बदलें। बड़े संख्यात्मक आईडी ज्यों के त्यों रहते हैं। पंक्ति नंबर से गड़बड़ियाँ ढूँढें और फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter JSON ↔ JSONL",
+        description:
+          "Ubah array JSON menjadi JSON Lines (NDJSON) atau JSONL menjadi array JSON. ID berupa bilangan bulat besar tetap utuh. Temukan kesalahan per baris dan unduh hasilnya.",
+      },
+      it: {
+        name: "Convertitore JSON ↔ JSONL",
+        description:
+          "Converti un array JSON in JSON Lines (NDJSON) o un file JSONL in un array JSON. Conserva tutte le cifre degli ID, individua le righe con errori e scarica il file convertito.",
+      },
+      ja: {
+        name: "JSON と JSONL の相互変換ツール",
+        description:
+          "JSON 配列を JSON Lines（NDJSON）に変換したり、JSONL を 1 つの JSON 配列にまとめたりできます。桁数の多い整数 ID も正確に保持し、エラーの行番号を確認して変換結果をダウンロードできます。",
+      },
+      ko: {
+        name: "JSON ↔ JSONL 변환기",
+        description:
+          "JSON 배열을 JSON Lines(NDJSON)로 변환하거나 JSONL 레코드를 하나의 JSON 배열로 합치세요. 자릿수가 긴 정수 ID를 그대로 유지하고 오류가 발생한 줄 번호를 확인한 뒤 변환한 파일을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar JSON ↔ JSONL",
+        description:
+          "Tukar tatasusunan JSON kepada JSON Lines (NDJSON) atau JSONL kepada tatasusunan JSON. Kekalkan ID integer besar, semak ralat mengikut baris dan muat turun fail hasil penukaran.",
+      },
+      nl: {
+        name: "JSON naar JSONL converteren en omgekeerd",
+        description:
+          "Zet een JSON-array om naar JSON Lines (NDJSON) of maak van JSONL één JSON-array. Grote numerieke ID’s blijven intact. Vind fouten aan de hand van regelnummers en download het omgezette bestand.",
+      },
+      no: {
+        name: "Konverter mellom JSON og JSONL",
+        description:
+          "Konverter en JSON-array til JSON Lines (NDJSON) eller samle JSONL-oppføringer i én JSON-array. Store numeriske ID-er bevares. Finn feil ved hjelp av linjenumre og last ned den konverterte filen.",
+      },
+      pl: {
+        name: "Konwerter JSON ↔ JSONL",
+        description:
+          "Konwertuj tablicę JSON na JSON Lines (NDJSON) lub JSONL na tablicę JSON. Zachowaj dokładne wartości dużych identyfikatorów liczbowych, znajdź błędy według numerów wierszy i pobierz plik.",
+      },
+      pt: {
+        name: "Conversor JSON ↔ JSONL",
+        description:
+          "Converta um array JSON em JSON Lines (NDJSON) ou um arquivo JSONL em um array JSON. Preserve todos os dígitos dos IDs, localize erros por linha e baixe o arquivo convertido.",
+      },
+      ru: {
+        name: "Конвертер JSON ↔ JSONL",
+        description:
+          "Преобразуйте массив JSON в JSON Lines (NDJSON) или JSONL в массив JSON без потери точности больших числовых идентификаторов. Найдите ошибки по номерам строк и скачайте файл.",
+      },
+      sv: {
+        name: "Omvandla mellan JSON och JSONL",
+        description:
+          "Omvandla en JSON-array till JSON Lines (NDJSON) eller samla JSONL-poster i en JSON-array. Stora id-nummer bevaras exakt. Hitta fel med hjälp av radnummer och ladda ner den omvandlade filen.",
+      },
+      th: {
+        name: "ตัวแปลง JSON ↔ JSONL",
+        description:
+          "แปลงอาร์เรย์ JSON เป็น JSON Lines (NDJSON) หรือรวมข้อมูล JSONL เป็นอาร์เรย์ JSON โดยคงค่า ID ที่เป็นจำนวนเต็มหลายหลัก ตรวจสอบบรรทัดที่มีข้อผิดพลาดและดาวน์โหลดไฟล์ที่แปลงแล้วได้",
+      },
+      tr: {
+        name: "JSON ↔ JSONL Dönüştürücü",
+        description:
+          "JSON dizisini JSON Lines (NDJSON) biçimine veya JSONL verilerini JSON dizisine dönüştürün. Büyük sayısal kimlikleri koruyun, hatalı satırları bulun ve dosyayı indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi JSON ↔ JSONL",
+        description:
+          "Chuyển mảng JSON sang JSON Lines (NDJSON) hoặc chuyển JSONL thành mảng JSON. Giữ nguyên các ID là số nguyên lớn, xem lỗi theo từng dòng và tải tệp kết quả.",
+      },
+      "zh-CN": {
+        name: "JSON 与 JSONL 互转工具",
+        description:
+          "将 JSON 数组转换为每行一条记录的 JSON Lines（NDJSON），或将 JSONL 合并为 JSON 数组。转换时保留大整数 ID，可按行号定位错误并下载结果。",
+      },
+      "zh-TW": {
+        name: "JSON 與 JSONL 雙向轉換器",
+        description:
+          "將 JSON 陣列轉成每行一筆記錄的 JSON Lines（NDJSON），也能將 JSONL 合併成 JSON 陣列。轉換時保留大整數 ID，可依行號找出錯誤並下載結果。",
+      },
+    },
+    relatedGroups: ["json-inspection"],
+    relatedTools: [
+      "jsonl-viewer",
+      "jsonl-to-csv-converter",
+      "json-formatter",
+      "json-repair",
+    ],
+  },
+  {
     slug: "json-ld-generator",
     category: "web",
     icon: "braces",
@@ -168443,6 +168581,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["json-inspection", "code-formatting"],
     relatedTools: ["json-repair", "json-schema-validator", "jsonpath-tester"],
+  },
+  "json-jsonl-converter": {
+    slug: "json-jsonl-converter",
+    category: "json",
+    secondaryCategories: ["developer"],
+    icon: "arrow-left-right",
+    tags: [
+      "JSON to JSONL",
+      "JSONL to JSON",
+      "JSON Lines",
+      "NDJSON",
+      "newline-delimited JSON",
+      "JSON array",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل JSON ↔ JSONL",
+        description:
+          "حوّل مصفوفة JSON إلى JSON Lines ‏(NDJSON) أو بيانات JSONL إلى مصفوفة JSON مع الحفاظ على دقة المعرّفات الرقمية الكبيرة. حدّد الأخطاء بأرقام الأسطر ونزّل الملف.",
+      },
+      de: {
+        name: "JSON in JSONL umwandeln und umgekehrt",
+        description:
+          "Wandle ein JSON-Array in JSON Lines (NDJSON) um oder fasse JSONL zu einem JSON-Array zusammen. Lange numerische IDs bleiben erhalten. Finde Fehler anhand der Zeilennummer und lade die Datei herunter.",
+      },
+      en: {
+        name: "JSON ↔ JSONL Converter",
+        description:
+          "Convert a JSON array to JSON Lines (NDJSON) or turn JSONL into a JSON array. Keep large IDs intact, check errors by line and download the converted file.",
+      },
+      es: {
+        name: "Convertidor JSON ↔ JSONL",
+        description:
+          "Convierte un array JSON a JSON Lines (NDJSON) o un archivo JSONL a un array JSON. Conserva todos los dígitos de los ID, localiza errores por línea y descarga el archivo convertido.",
+      },
+      fr: {
+        name: "Convertisseur JSON ↔ JSONL",
+        description:
+          "Convertissez un tableau JSON en JSON Lines (NDJSON) ou du JSONL en tableau JSON. Préservez tous les chiffres des identifiants, repérez les lignes en erreur et téléchargez le fichier converti.",
+      },
+      he: {
+        name: "ממיר JSON ↔ JSONL",
+        description:
+          "המירו מערך JSON לפורמט JSON Lines‏ (NDJSON) או קובץ JSONL למערך JSON. מזהים מספריים גדולים נשמרים במדויק. אתרו שגיאות לפי מספרי שורות והורידו את הקובץ.",
+      },
+      hi: {
+        name: "JSON ↔ JSONL कन्वर्टर",
+        description:
+          "JSON ऐरे को JSON Lines (NDJSON) में या JSONL को JSON ऐरे में बदलें। बड़े संख्यात्मक आईडी ज्यों के त्यों रहते हैं। पंक्ति नंबर से गड़बड़ियाँ ढूँढें और फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter JSON ↔ JSONL",
+        description:
+          "Ubah array JSON menjadi JSON Lines (NDJSON) atau JSONL menjadi array JSON. ID berupa bilangan bulat besar tetap utuh. Temukan kesalahan per baris dan unduh hasilnya.",
+      },
+      it: {
+        name: "Convertitore JSON ↔ JSONL",
+        description:
+          "Converti un array JSON in JSON Lines (NDJSON) o un file JSONL in un array JSON. Conserva tutte le cifre degli ID, individua le righe con errori e scarica il file convertito.",
+      },
+      ja: {
+        name: "JSON と JSONL の相互変換ツール",
+        description:
+          "JSON 配列を JSON Lines（NDJSON）に変換したり、JSONL を 1 つの JSON 配列にまとめたりできます。桁数の多い整数 ID も正確に保持し、エラーの行番号を確認して変換結果をダウンロードできます。",
+      },
+      ko: {
+        name: "JSON ↔ JSONL 변환기",
+        description:
+          "JSON 배열을 JSON Lines(NDJSON)로 변환하거나 JSONL 레코드를 하나의 JSON 배열로 합치세요. 자릿수가 긴 정수 ID를 그대로 유지하고 오류가 발생한 줄 번호를 확인한 뒤 변환한 파일을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar JSON ↔ JSONL",
+        description:
+          "Tukar tatasusunan JSON kepada JSON Lines (NDJSON) atau JSONL kepada tatasusunan JSON. Kekalkan ID integer besar, semak ralat mengikut baris dan muat turun fail hasil penukaran.",
+      },
+      nl: {
+        name: "JSON naar JSONL converteren en omgekeerd",
+        description:
+          "Zet een JSON-array om naar JSON Lines (NDJSON) of maak van JSONL één JSON-array. Grote numerieke ID’s blijven intact. Vind fouten aan de hand van regelnummers en download het omgezette bestand.",
+      },
+      no: {
+        name: "Konverter mellom JSON og JSONL",
+        description:
+          "Konverter en JSON-array til JSON Lines (NDJSON) eller samle JSONL-oppføringer i én JSON-array. Store numeriske ID-er bevares. Finn feil ved hjelp av linjenumre og last ned den konverterte filen.",
+      },
+      pl: {
+        name: "Konwerter JSON ↔ JSONL",
+        description:
+          "Konwertuj tablicę JSON na JSON Lines (NDJSON) lub JSONL na tablicę JSON. Zachowaj dokładne wartości dużych identyfikatorów liczbowych, znajdź błędy według numerów wierszy i pobierz plik.",
+      },
+      pt: {
+        name: "Conversor JSON ↔ JSONL",
+        description:
+          "Converta um array JSON em JSON Lines (NDJSON) ou um arquivo JSONL em um array JSON. Preserve todos os dígitos dos IDs, localize erros por linha e baixe o arquivo convertido.",
+      },
+      ru: {
+        name: "Конвертер JSON ↔ JSONL",
+        description:
+          "Преобразуйте массив JSON в JSON Lines (NDJSON) или JSONL в массив JSON без потери точности больших числовых идентификаторов. Найдите ошибки по номерам строк и скачайте файл.",
+      },
+      sv: {
+        name: "Omvandla mellan JSON och JSONL",
+        description:
+          "Omvandla en JSON-array till JSON Lines (NDJSON) eller samla JSONL-poster i en JSON-array. Stora id-nummer bevaras exakt. Hitta fel med hjälp av radnummer och ladda ner den omvandlade filen.",
+      },
+      th: {
+        name: "ตัวแปลง JSON ↔ JSONL",
+        description:
+          "แปลงอาร์เรย์ JSON เป็น JSON Lines (NDJSON) หรือรวมข้อมูล JSONL เป็นอาร์เรย์ JSON โดยคงค่า ID ที่เป็นจำนวนเต็มหลายหลัก ตรวจสอบบรรทัดที่มีข้อผิดพลาดและดาวน์โหลดไฟล์ที่แปลงแล้วได้",
+      },
+      tr: {
+        name: "JSON ↔ JSONL Dönüştürücü",
+        description:
+          "JSON dizisini JSON Lines (NDJSON) biçimine veya JSONL verilerini JSON dizisine dönüştürün. Büyük sayısal kimlikleri koruyun, hatalı satırları bulun ve dosyayı indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi JSON ↔ JSONL",
+        description:
+          "Chuyển mảng JSON sang JSON Lines (NDJSON) hoặc chuyển JSONL thành mảng JSON. Giữ nguyên các ID là số nguyên lớn, xem lỗi theo từng dòng và tải tệp kết quả.",
+      },
+      "zh-CN": {
+        name: "JSON 与 JSONL 互转工具",
+        description:
+          "将 JSON 数组转换为每行一条记录的 JSON Lines（NDJSON），或将 JSONL 合并为 JSON 数组。转换时保留大整数 ID，可按行号定位错误并下载结果。",
+      },
+      "zh-TW": {
+        name: "JSON 與 JSONL 雙向轉換器",
+        description:
+          "將 JSON 陣列轉成每行一筆記錄的 JSON Lines（NDJSON），也能將 JSONL 合併成 JSON 陣列。轉換時保留大整數 ID，可依行號找出錯誤並下載結果。",
+      },
+    },
+    relatedGroups: ["json-inspection"],
+    relatedTools: [
+      "jsonl-viewer",
+      "jsonl-to-csv-converter",
+      "json-formatter",
+      "json-repair",
+    ],
   },
   "json-ld-generator": {
     slug: "json-ld-generator",

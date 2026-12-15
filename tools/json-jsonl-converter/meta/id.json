@@ -1,0 +1,4 @@
+{
+  "name": "Konverter JSON ↔ JSONL",
+  "description": "Ubah array JSON menjadi JSON Lines (NDJSON) atau JSONL menjadi array JSON. ID berupa bilangan bulat besar tetap utuh. Temukan kesalahan per baris dan unduh hasilnya."
+}

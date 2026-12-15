@@ -1,0 +1,4 @@
+{
+  "name": "Omvandla mellan JSON och JSONL",
+  "description": "Omvandla en JSON-array till JSON Lines (NDJSON) eller samla JSONL-poster i en JSON-array. Stora id-nummer bevaras exakt. Hitta fel med hjälp av radnummer och ladda ner den omvandlade filen."
+}

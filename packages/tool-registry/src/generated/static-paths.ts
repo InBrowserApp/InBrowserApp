@@ -37446,6 +37446,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "json-jsonl-converter",
+    language: "ar",
+  },
+  {
+    slug: "json-jsonl-converter",
+    language: "de",
+  },
+  {
+    slug: "json-jsonl-converter",
+    language: "en",
+  },
+  {
+    slug: "json-jsonl-converter",
+    language: "es",
+  },
+  {
+    slug: "json-jsonl-converter",
+    language: "fr",
+  },
+  {
+    slug: "json-jsonl-converter",
+    language: "he",
+  },
+  {
+    slug: "json-jsonl-converter",
+    language: "hi",
+  },
+  {
+    slug: "json-jsonl-converter",
+    language: "id",
+  },
+  {
+    slug: "json-jsonl-converter",
+    language: "it",
+  },
+  {
+    slug: "json-jsonl-converter",
+    language: "ja",
+  },
+  {
+    slug: "json-jsonl-converter",
+    language: "ko",
+  },
+  {
+    slug: "json-jsonl-converter",
+    language: "ms",
+  },
+  {
+    slug: "json-jsonl-converter",
+    language: "nl",
+  },
+  {
+    slug: "json-jsonl-converter",
+    language: "no",
+  },
+  {
+    slug: "json-jsonl-converter",
+    language: "pl",
+  },
+  {
+    slug: "json-jsonl-converter",
+    language: "pt",
+  },
+  {
+    slug: "json-jsonl-converter",
+    language: "ru",
+  },
+  {
+    slug: "json-jsonl-converter",
+    language: "sv",
+  },
+  {
+    slug: "json-jsonl-converter",
+    language: "th",
+  },
+  {
+    slug: "json-jsonl-converter",
+    language: "tr",
+  },
+  {
+    slug: "json-jsonl-converter",
+    language: "vi",
+  },
+  {
+    slug: "json-jsonl-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-jsonl-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "json-ld-generator",
     language: "ar",
   },

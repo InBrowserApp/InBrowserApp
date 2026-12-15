@@ -1,0 +1,4 @@
+{
+  "name": "JSON 與 JSONL 雙向轉換器",
+  "description": "將 JSON 陣列轉成每行一筆記錄的 JSON Lines（NDJSON），也能將 JSONL 合併成 JSON 陣列。轉換時保留大整數 ID，可依行號找出錯誤並下載結果。"
+}
