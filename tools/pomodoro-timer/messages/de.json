@@ -1,0 +1,17 @@
+{
+  "focus": "Fokus",
+  "shortBreak": "Kurze Pause",
+  "longBreak": "Lange Pause",
+  "start": "Start",
+  "pause": "Pause",
+  "resume": "Weiter",
+  "reset": "Reset",
+  "completed": "Abgeschlossene Fokusphasen",
+  "focusDone": "Fokusphase beendet",
+  "breakDone": "Pause beendet",
+  "durations": "Dauer in Minuten",
+  "durationError": "Gib eine ganze Zahl von 1 bis 99 ein.",
+  "locked": "Drücke auf „Reset“, um die Phase oder ihre Dauer zu ändern.",
+  "sound": "Signalton bei Ablauf",
+  "silent": "Kein Ton verfügbar. Die Restzeit siehst du im Titel des Tabs."
+}

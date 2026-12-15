@@ -1,0 +1,17 @@
+{
+  "focus": "Lavoro",
+  "shortBreak": "Pausa breve",
+  "longBreak": "Pausa lunga",
+  "start": "Avvia",
+  "pause": "Pausa",
+  "resume": "Riprendi",
+  "reset": "Reimposta",
+  "completed": "Pomodori completati",
+  "focusDone": "Pomodoro completato",
+  "breakDone": "Pausa terminata",
+  "durations": "Durate in minuti",
+  "durationError": "Inserisci un numero intero da 1 a 99.",
+  "locked": "Reimposta il timer per cambiare intervallo o modificarne la durata.",
+  "sound": "Suono a fine intervallo",
+  "silent": "Audio non disponibile. Controlla il tempo rimasto nel titolo della scheda."
+}

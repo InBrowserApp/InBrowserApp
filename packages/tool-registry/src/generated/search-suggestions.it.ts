@@ -3108,6 +3108,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "polygon-area-perimeter-calculator",
   },
   {
+    category: "time",
+    name: "Timer Pomodoro",
+    slug: "pomodoro-timer",
+  },
+  {
     category: "network",
     name: "Ricerca Porte",
     slug: "port-number-lookup",

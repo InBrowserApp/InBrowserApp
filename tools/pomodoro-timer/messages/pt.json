@@ -1,0 +1,17 @@
+{
+  "focus": "Foco",
+  "shortBreak": "Pausa curta",
+  "longBreak": "Pausa longa",
+  "start": "Iniciar",
+  "pause": "Pausar",
+  "resume": "Retomar",
+  "reset": "Redefinir",
+  "completed": "Sessões de foco concluídas",
+  "focusDone": "Sessão de foco concluída",
+  "breakDone": "Fim da pausa",
+  "durations": "Duração em minutos",
+  "durationError": "Informe um número inteiro de 1 a 99.",
+  "locked": "Redefina o temporizador para mudar de sessão ou ajustar a duração.",
+  "sound": "Som ao terminar",
+  "silent": "Som indisponível. Confira o tempo restante no título da aba."
+}

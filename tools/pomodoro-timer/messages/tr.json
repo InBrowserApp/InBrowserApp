@@ -1,0 +1,17 @@
+{
+  "focus": "Odak",
+  "shortBreak": "Kısa mola",
+  "longBreak": "Uzun mola",
+  "start": "Başlat",
+  "pause": "Duraklat",
+  "resume": "Devam et",
+  "reset": "Sıfırla",
+  "completed": "Tamamlanan seanslar",
+  "focusDone": "Odaklanma seansı bitti",
+  "breakDone": "Mola bitti",
+  "durations": "Süreler (dakika)",
+  "durationError": "1 ile 99 arasında bir tam sayı girin.",
+  "locked": "Seans türünü veya süresini değiştirmek için sayacı sıfırlayın.",
+  "sound": "Süre bitince ses çal",
+  "silent": "Ses çalınamıyor. Kalan süreyi sekme başlığından takip edin."
+}

@@ -1,0 +1,17 @@
+{
+  "focus": "Trabajo",
+  "shortBreak": "Descanso corto",
+  "longBreak": "Descanso largo",
+  "start": "Iniciar",
+  "pause": "Pausar",
+  "resume": "Reanudar",
+  "reset": "Restablecer",
+  "completed": "Pomodoros completados",
+  "focusDone": "Pomodoro completado",
+  "breakDone": "Descanso terminado",
+  "durations": "Duración en minutos",
+  "durationError": "Introduce un número entero del 1 al 99.",
+  "locked": "Restablece el temporizador para cambiar de intervalo o ajustar su duración.",
+  "sound": "Sonido al terminar",
+  "silent": "El sonido no está disponible. Consulta el tiempo restante en el título de la pestaña."
+}

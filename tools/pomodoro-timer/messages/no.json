@@ -1,0 +1,17 @@
+{
+  "focus": "Fokus",
+  "shortBreak": "Kort pause",
+  "longBreak": "Lang pause",
+  "start": "Start",
+  "pause": "Pause",
+  "resume": "Fortsett",
+  "reset": "Nullstill",
+  "completed": "Fullførte arbeidsøkter",
+  "focusDone": "Arbeidsøkten er fullført",
+  "breakDone": "Pausen er over",
+  "durations": "Varighet i minutter",
+  "durationError": "Skriv inn et heltall fra 1 til 99.",
+  "locked": "Nullstill timeren for å bytte økt eller endre varigheten.",
+  "sound": "Lyd når tiden er ute",
+  "silent": "Lyd er ikke tilgjengelig. Se tiden som gjenstår i fanetittelen."
+}

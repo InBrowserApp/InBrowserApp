@@ -1,0 +1,17 @@
+{
+  "focus": "Focus",
+  "shortBreak": "Short break",
+  "longBreak": "Long break",
+  "start": "Start",
+  "pause": "Pause",
+  "resume": "Resume",
+  "reset": "Reset",
+  "completed": "Focus sessions completed",
+  "focusDone": "Focus session complete",
+  "breakDone": "Break complete",
+  "durations": "Durations in minutes",
+  "durationError": "Enter a whole number from 1 to 99.",
+  "locked": "Reset the timer to change the session or its length.",
+  "sound": "Sound when time is up",
+  "silent": "Sound is unavailable. Check the timer in the tab title."
+}

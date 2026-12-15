@@ -1,0 +1,17 @@
+{
+  "focus": "Fokus",
+  "shortBreak": "Kort paus",
+  "longBreak": "Lång paus",
+  "start": "Starta",
+  "pause": "Pausa",
+  "resume": "Fortsätt",
+  "reset": "Återställ",
+  "completed": "Slutförda fokuspass",
+  "focusDone": "Fokuspasset är klart",
+  "breakDone": "Pausen är slut",
+  "durations": "Tider i minuter",
+  "durationError": "Ange ett heltal från 1 till 99.",
+  "locked": "Återställ timern för att byta pass eller ändra tiden.",
+  "sound": "Ljud när tiden är ute",
+  "silent": "Ljud är inte tillgängligt. Se återstående tid i flikens titel."
+}

@@ -1,0 +1,17 @@
+{
+  "focus": "Tập trung",
+  "shortBreak": "Nghỉ ngắn",
+  "longBreak": "Nghỉ dài",
+  "start": "Bắt đầu",
+  "pause": "Tạm dừng",
+  "resume": "Tiếp tục",
+  "reset": "Đặt lại",
+  "completed": "Phiên tập trung đã hoàn thành",
+  "focusDone": "Đã hoàn thành phiên tập trung",
+  "breakDone": "Hết giờ nghỉ",
+  "durations": "Thời lượng (phút)",
+  "durationError": "Nhập số nguyên từ 1 đến 99.",
+  "locked": "Đặt lại đồng hồ để đổi phiên hoặc chỉnh thời lượng.",
+  "sound": "Phát âm báo khi hết giờ",
+  "silent": "Không phát được âm báo. Hãy xem đồng hồ trên tiêu đề thẻ."
+}
