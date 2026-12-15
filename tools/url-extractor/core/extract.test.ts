@@ -83,3 +83,51 @@ test("keeps apostrophes in names and separates Markdown table cells", () => {
     "https://example.org",
   ])
 })
+
+test("keeps international path characters including joiners and in-word apostrophes", () => {
+  expect(extractUrls("'https://example.org/abc'")).toEqual([
+    "https://example.org/abc",
+  ])
+  const urls = [
+    "https://example.org/👩‍💻?lang=zh#chapter",
+    "https://example.org/l’amour?x=%20#chapter",
+    "https://example.org/می\u200cروم",
+    "https://example.org/词条（数学）#简介",
+  ]
+  expect(
+    extractUrls(urls.map((url) => "[link](" + url + ")").join(" "))
+  ).toEqual(urls)
+  expect(
+    extractUrls(
+      "‘https://example.org/guide’ و \u2066https://example.org/a\u2069。"
+    )
+  ).toEqual(["https://example.org/guide", "https://example.org/a"])
+})
+
+test("keeps neighboring email addresses and possessives out of the hostname", () => {
+  expect(
+    extractUrls(
+      "https://example.org,alice@example.com;www.example.org;name@host.org"
+    )
+  ).toEqual(["https://example.org", "www.example.org"])
+  expect(
+    extractUrls("See https://example.org's guide, https://example.org（网站）.")
+  ).toEqual(["https://example.org", "https://example.org"])
+  expect(extractUrls("https://example.org/guide,jane@example.org")).toEqual([
+    "https://example.org/guide",
+  ])
+})
+
+test("keeps address lists in query parameters together", () => {
+  const url = "https://example.org/?sites=www.one.org,www.two.org&lang=de"
+  expect(extractUrls("[Report](" + url + ")")).toEqual([url])
+})
+
+test("distinguishes quoted URLs from quotes within the URL itself", () => {
+  const url = "https://example.org/search?tag='foo'&q=2"
+  expect(extractUrls(url)).toEqual([url])
+  expect(extractUrls("'https://a.example/x','https://b.example/y'")).toEqual([
+    "https://a.example/x",
+    "https://b.example/y",
+  ])
+})

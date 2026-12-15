@@ -25,6 +25,7 @@ export default function UrlExtractor({
 }: Readonly<{ lang: string; messages: Messages }>) {
   const id = useId()
   const area = useRef<HTMLTextAreaElement>(null)
+  const list = useRef<HTMLTextAreaElement>(null)
   const [input, setInput] = useState("")
   const [unique, setUnique] = useState(true)
   const readInput = useCallback((node: HTMLTextAreaElement | null) => {
@@ -77,11 +78,15 @@ export default function UrlExtractor({
           placeholder={m.placeholder}
           value={input}
           onChange={(event) => setInput(event.currentTarget.value)}
+          onPaste={() => list.current?.scrollTo(0, 0)}
         />
         <Label className="min-h-9 cursor-pointer justify-self-start leading-snug">
           <Checkbox
             checked={unique}
-            onCheckedChange={(checked) => setUnique(checked === true)}
+            onCheckedChange={(checked) => {
+              setUnique(checked === true)
+              list.current?.scrollTo(0, 0)
+            }}
           />
           {m.unique}
         </Label>
@@ -96,11 +101,12 @@ export default function UrlExtractor({
           </span>
         </div>
         <Textarea
+          ref={list}
           id={id + "-output"}
           readOnly
           dir={output ? "ltr" : undefined}
           spellCheck={false}
-          className={editor + " font-mono text-sm"}
+          className={editor + " text-sm"}
           placeholder={m.empty}
           value={output}
         />

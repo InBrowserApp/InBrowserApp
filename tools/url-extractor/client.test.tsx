@@ -23,6 +23,9 @@ test("extracts as you type and clears stale results without losing the source", 
   const input = field(m.input)
   const output = field(m.output)
   expect(button(m.copy).disabled).toBe(true)
+  output.scrollTop = 80
+  fireEvent.paste(input)
+  expect(output.scrollTop).toBe(0)
   const text = "See <https://example.org> and https://example.org/."
   fireEvent.change(input, { target: { value: text } })
   expect(output.value).toBe("https://example.org\nhttps://example.org/")
@@ -47,7 +50,11 @@ test("keeps the first occurrence and exports exactly the displayed list in eithe
   const first = "https://example.org/guide"
   const list = first + "\nwww.example.org/news?id=7#today"
   for (const [index, expected] of [list, list + "\n" + first].entries()) {
-    if (index) fireEvent.click(toggle)
+    if (index) {
+      field(m.output).scrollTop = 80
+      fireEvent.click(toggle)
+      expect(field(m.output).scrollTop).toBe(0)
+    }
     expect(field(m.input).value).toBe(m.sample)
     expect(field(m.output).value).toBe(expected)
     expect(screen.getByRole("status").textContent).toBe(
