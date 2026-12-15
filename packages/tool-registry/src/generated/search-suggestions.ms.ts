@@ -898,6 +898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-xlsx-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Tukar Baris dan Lajur CSV",
+    slug: "csv-transposer",
+  },
+  {
     category: "audio",
     name: "Pemisah Audio Mengikut CUE",
     slug: "cue-audio-splitter",

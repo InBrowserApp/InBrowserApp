@@ -186,6 +186,7 @@
     "@tool/csv-to-parquet-converter": "workspace:*",
     "@tool/csv-to-sql-insert-converter": "workspace:*",
     "@tool/csv-to-xlsx-converter": "workspace:*",
+    "@tool/csv-transposer": "workspace:*",
     "@tool/cue-audio-splitter": "workspace:*",
     "@tool/cuid2-generator": "workspace:*",
     "@tool/curl-converter": "workspace:*",

@@ -23687,6 +23687,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["xlsx-viewer", "csv-editor"],
   },
   {
+    slug: "csv-transposer",
+    category: "spreadsheet",
+    icon: "table-2",
+    tags: [
+      "transpose CSV",
+      "transpose TSV",
+      "transpose table",
+      "swap rows and columns",
+      "columns to rows",
+      "rows to columns",
+      "spreadsheet",
+      "Excel",
+    ],
+    locales: {
+      ar: {
+        name: "تبديل الصفوف والأعمدة في ملفات CSV",
+        description:
+          "بدّل الصفوف والأعمدة في ملف CSV أو TSV أو في بيانات تلصقها من جدول بيانات. عاين النتيجة وانسخها إلى Excel أو «جداول بيانات Google» أو نزّلها كملف.",
+      },
+      de: {
+        name: "CSV-Datei transponieren",
+        description:
+          "Vertausche Zeilen und Spalten in CSV, TSV oder eingefügten Tabellen. Prüfe die Vorschau, kopiere das Ergebnis in Excel oder Google Tabellen oder lade es herunter.",
+      },
+      en: {
+        name: "CSV Transposer",
+        description:
+          "Swap rows and columns in CSV, TSV or pasted spreadsheet data. Preview the transposed table, copy it into Excel or Google Sheets, or download the result.",
+      },
+      es: {
+        name: "Transponer filas y columnas de un CSV",
+        description:
+          "Intercambia filas y columnas en archivos CSV y TSV o en datos de una hoja de cálculo. Revisa la tabla transpuesta y descárgala o cópiala en Excel o Google Sheets.",
+      },
+      fr: {
+        name: "Transposer un tableau CSV",
+        description:
+          "Intervertissez les lignes et les colonnes de fichiers CSV et TSV ou de données collées depuis un tableur. Vérifiez l’aperçu, puis téléchargez le tableau ou copiez-le dans Excel ou Google Sheets.",
+      },
+      he: {
+        name: "החלפת שורות ועמודות בקובץ CSV",
+        description:
+          "החליפו בין שורות לעמודות בקובץ CSV או TSV או בנתונים שהדבקתם מגיליון. בדקו את התוצאה בתצוגה המקדימה, העתיקו אותה ל־Excel או ל־Google Sheets או הורידו קובץ.",
+      },
+      hi: {
+        name: "CSV में पंक्तियों और कॉलम की अदला-बदली",
+        description:
+          "CSV, TSV या स्प्रेडशीट से पेस्ट किए गए डेटा में पंक्तियों को कॉलम और कॉलम को पंक्तियाँ बनाएँ। नतीजा देखें, Excel या Google Sheets में कॉपी करें या फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Tukar Baris dan Kolom CSV",
+        description:
+          "Tukar baris dan kolom pada file CSV, TSV, atau data yang ditempel dari spreadsheet. Tinjau hasilnya, salin ke Excel atau Google Sheets, atau unduh sebagai file.",
+      },
+      it: {
+        name: "Trasponi righe e colonne di un CSV",
+        description:
+          "Scambia righe e colonne nei file CSV e TSV o nei dati incollati da un foglio di calcolo. Controlla l’anteprima, poi scarica la tabella o copiala in Excel o Fogli Google.",
+      },
+      ja: {
+        name: "CSVの行と列の入れ替え",
+        description:
+          "CSVやTSV、表計算ソフトから貼り付けたデータの行と列を入れ替えます。転置した表をプレビューし、ExcelやGoogle スプレッドシートにコピーしたり、ファイルとしてダウンロードしたりできます。",
+      },
+      ko: {
+        name: "CSV 행과 열 바꾸기",
+        description:
+          "CSV, TSV 파일이나 스프레드시트에서 붙여넣은 데이터의 행과 열을 바꿉니다. 결과를 미리 보고 Excel이나 Google 스프레드시트에 복사하거나 파일로 다운로드하세요.",
+      },
+      ms: {
+        name: "Tukar Baris dan Lajur CSV",
+        description:
+          "Tukar baris dengan lajur dalam fail CSV, TSV atau data yang ditampal daripada hamparan. Semak hasilnya, salin ke Excel atau Google Sheets atau muat turun fail.",
+      },
+      nl: {
+        name: "CSV-bestand transponeren",
+        description:
+          "Verwissel rijen en kolommen in CSV, TSV of geplakte cellen. Bekijk het voorbeeld, kopieer de tabel naar Excel of Google Spreadsheets of download het resultaat.",
+      },
+      no: {
+        name: "Transponer en CSV-fil",
+        description:
+          "Bytt om rader og kolonner i CSV, TSV eller innlimte celler. Se en forhåndsvisning, kopier tabellen til Excel eller Google Regneark, eller last ned filen.",
+      },
+      pl: {
+        name: "Transpozycja CSV",
+        description:
+          "Zamień wiersze z kolumnami w pliku CSV, TSV lub we wklejonych danych. Sprawdź wynik, skopiuj tabelę do Excela lub Arkuszy Google albo pobierz plik.",
+      },
+      pt: {
+        name: "Transpor linhas e colunas de um CSV",
+        description:
+          "Troque linhas e colunas de arquivos CSV e TSV ou de dados colados de uma planilha. Confira a prévia, depois baixe a tabela ou copie os dados para o Excel ou o Planilhas Google.",
+      },
+      ru: {
+        name: "Транспонирование CSV",
+        description:
+          "Поменяйте местами строки и столбцы в CSV, TSV или вставленной таблице. Проверьте результат, скопируйте его в Excel или Google Таблицы либо скачайте файл.",
+      },
+      sv: {
+        name: "Transponera en CSV-fil",
+        description:
+          "Byt plats på rader och kolumner i CSV, TSV eller inklistrade celler. Förhandsgranska tabellen, kopiera den till Excel eller Google Kalkylark eller ladda ner filen.",
+      },
+      th: {
+        name: "เครื่องมือสลับแถวและคอลัมน์ CSV",
+        description:
+          "สลับแถวและคอลัมน์ในไฟล์ CSV, TSV หรือข้อมูลที่วางจากสเปรดชีต ดูตัวอย่างผลลัพธ์แล้วคัดลอกไปวางใน Excel หรือ Google ชีต หรือดาวน์โหลดเป็นไฟล์",
+      },
+      tr: {
+        name: "CSV’de Satırları Sütunlara Çevirme",
+        description:
+          "CSV, TSV veya yapıştırdığınız tabloda satırlarla sütunların yerini değiştirin. Sonucu önizleyip Excel’e veya Google E-Tablolar’a kopyalayın ya da dosyayı indirin.",
+      },
+      vi: {
+        name: "Hoán đổi hàng và cột trong CSV",
+        description:
+          "Đổi hàng thành cột và cột thành hàng trong tệp CSV, TSV hoặc dữ liệu dán từ bảng tính. Xem trước kết quả, sao chép sang Excel hoặc Google Sheets hay tải tệp xuống.",
+      },
+      "zh-CN": {
+        name: "CSV 行列转置工具",
+        description:
+          "打开 CSV 或 TSV 文件，或粘贴电子表格数据，即可互换行和列。预览转置后的表格，复制到 Excel 或 Google 表格，也可以下载结果。",
+      },
+      "zh-TW": {
+        name: "CSV 欄列互換工具",
+        description:
+          "開啟 CSV 或 TSV 檔，或貼上試算表資料，即可互換列與欄。預覽轉置後的表格，複製到 Excel 或 Google 試算表，也可以下載檔案。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "csv-editor",
+      "csv-to-xlsx-converter",
+      "spreadsheet-data-export",
+      "matrix-calculator",
+    ],
+  },
+  {
     slug: "cue-audio-splitter",
     category: "audio",
     icon: "list-music",
@@ -139183,6 +139322,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["spreadsheet-conversion"],
     relatedTools: ["xlsx-viewer", "csv-editor"],
+  },
+  "csv-transposer": {
+    slug: "csv-transposer",
+    category: "spreadsheet",
+    icon: "table-2",
+    tags: [
+      "transpose CSV",
+      "transpose TSV",
+      "transpose table",
+      "swap rows and columns",
+      "columns to rows",
+      "rows to columns",
+      "spreadsheet",
+      "Excel",
+    ],
+    locales: {
+      ar: {
+        name: "تبديل الصفوف والأعمدة في ملفات CSV",
+        description:
+          "بدّل الصفوف والأعمدة في ملف CSV أو TSV أو في بيانات تلصقها من جدول بيانات. عاين النتيجة وانسخها إلى Excel أو «جداول بيانات Google» أو نزّلها كملف.",
+      },
+      de: {
+        name: "CSV-Datei transponieren",
+        description:
+          "Vertausche Zeilen und Spalten in CSV, TSV oder eingefügten Tabellen. Prüfe die Vorschau, kopiere das Ergebnis in Excel oder Google Tabellen oder lade es herunter.",
+      },
+      en: {
+        name: "CSV Transposer",
+        description:
+          "Swap rows and columns in CSV, TSV or pasted spreadsheet data. Preview the transposed table, copy it into Excel or Google Sheets, or download the result.",
+      },
+      es: {
+        name: "Transponer filas y columnas de un CSV",
+        description:
+          "Intercambia filas y columnas en archivos CSV y TSV o en datos de una hoja de cálculo. Revisa la tabla transpuesta y descárgala o cópiala en Excel o Google Sheets.",
+      },
+      fr: {
+        name: "Transposer un tableau CSV",
+        description:
+          "Intervertissez les lignes et les colonnes de fichiers CSV et TSV ou de données collées depuis un tableur. Vérifiez l’aperçu, puis téléchargez le tableau ou copiez-le dans Excel ou Google Sheets.",
+      },
+      he: {
+        name: "החלפת שורות ועמודות בקובץ CSV",
+        description:
+          "החליפו בין שורות לעמודות בקובץ CSV או TSV או בנתונים שהדבקתם מגיליון. בדקו את התוצאה בתצוגה המקדימה, העתיקו אותה ל־Excel או ל־Google Sheets או הורידו קובץ.",
+      },
+      hi: {
+        name: "CSV में पंक्तियों और कॉलम की अदला-बदली",
+        description:
+          "CSV, TSV या स्प्रेडशीट से पेस्ट किए गए डेटा में पंक्तियों को कॉलम और कॉलम को पंक्तियाँ बनाएँ। नतीजा देखें, Excel या Google Sheets में कॉपी करें या फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Tukar Baris dan Kolom CSV",
+        description:
+          "Tukar baris dan kolom pada file CSV, TSV, atau data yang ditempel dari spreadsheet. Tinjau hasilnya, salin ke Excel atau Google Sheets, atau unduh sebagai file.",
+      },
+      it: {
+        name: "Trasponi righe e colonne di un CSV",
+        description:
+          "Scambia righe e colonne nei file CSV e TSV o nei dati incollati da un foglio di calcolo. Controlla l’anteprima, poi scarica la tabella o copiala in Excel o Fogli Google.",
+      },
+      ja: {
+        name: "CSVの行と列の入れ替え",
+        description:
+          "CSVやTSV、表計算ソフトから貼り付けたデータの行と列を入れ替えます。転置した表をプレビューし、ExcelやGoogle スプレッドシートにコピーしたり、ファイルとしてダウンロードしたりできます。",
+      },
+      ko: {
+        name: "CSV 행과 열 바꾸기",
+        description:
+          "CSV, TSV 파일이나 스프레드시트에서 붙여넣은 데이터의 행과 열을 바꿉니다. 결과를 미리 보고 Excel이나 Google 스프레드시트에 복사하거나 파일로 다운로드하세요.",
+      },
+      ms: {
+        name: "Tukar Baris dan Lajur CSV",
+        description:
+          "Tukar baris dengan lajur dalam fail CSV, TSV atau data yang ditampal daripada hamparan. Semak hasilnya, salin ke Excel atau Google Sheets atau muat turun fail.",
+      },
+      nl: {
+        name: "CSV-bestand transponeren",
+        description:
+          "Verwissel rijen en kolommen in CSV, TSV of geplakte cellen. Bekijk het voorbeeld, kopieer de tabel naar Excel of Google Spreadsheets of download het resultaat.",
+      },
+      no: {
+        name: "Transponer en CSV-fil",
+        description:
+          "Bytt om rader og kolonner i CSV, TSV eller innlimte celler. Se en forhåndsvisning, kopier tabellen til Excel eller Google Regneark, eller last ned filen.",
+      },
+      pl: {
+        name: "Transpozycja CSV",
+        description:
+          "Zamień wiersze z kolumnami w pliku CSV, TSV lub we wklejonych danych. Sprawdź wynik, skopiuj tabelę do Excela lub Arkuszy Google albo pobierz plik.",
+      },
+      pt: {
+        name: "Transpor linhas e colunas de um CSV",
+        description:
+          "Troque linhas e colunas de arquivos CSV e TSV ou de dados colados de uma planilha. Confira a prévia, depois baixe a tabela ou copie os dados para o Excel ou o Planilhas Google.",
+      },
+      ru: {
+        name: "Транспонирование CSV",
+        description:
+          "Поменяйте местами строки и столбцы в CSV, TSV или вставленной таблице. Проверьте результат, скопируйте его в Excel или Google Таблицы либо скачайте файл.",
+      },
+      sv: {
+        name: "Transponera en CSV-fil",
+        description:
+          "Byt plats på rader och kolumner i CSV, TSV eller inklistrade celler. Förhandsgranska tabellen, kopiera den till Excel eller Google Kalkylark eller ladda ner filen.",
+      },
+      th: {
+        name: "เครื่องมือสลับแถวและคอลัมน์ CSV",
+        description:
+          "สลับแถวและคอลัมน์ในไฟล์ CSV, TSV หรือข้อมูลที่วางจากสเปรดชีต ดูตัวอย่างผลลัพธ์แล้วคัดลอกไปวางใน Excel หรือ Google ชีต หรือดาวน์โหลดเป็นไฟล์",
+      },
+      tr: {
+        name: "CSV’de Satırları Sütunlara Çevirme",
+        description:
+          "CSV, TSV veya yapıştırdığınız tabloda satırlarla sütunların yerini değiştirin. Sonucu önizleyip Excel’e veya Google E-Tablolar’a kopyalayın ya da dosyayı indirin.",
+      },
+      vi: {
+        name: "Hoán đổi hàng và cột trong CSV",
+        description:
+          "Đổi hàng thành cột và cột thành hàng trong tệp CSV, TSV hoặc dữ liệu dán từ bảng tính. Xem trước kết quả, sao chép sang Excel hoặc Google Sheets hay tải tệp xuống.",
+      },
+      "zh-CN": {
+        name: "CSV 行列转置工具",
+        description:
+          "打开 CSV 或 TSV 文件，或粘贴电子表格数据，即可互换行和列。预览转置后的表格，复制到 Excel 或 Google 表格，也可以下载结果。",
+      },
+      "zh-TW": {
+        name: "CSV 欄列互換工具",
+        description:
+          "開啟 CSV 或 TSV 檔，或貼上試算表資料，即可互換列與欄。預覽轉置後的表格，複製到 Excel 或 Google 試算表，也可以下載檔案。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "csv-editor",
+      "csv-to-xlsx-converter",
+      "spreadsheet-data-export",
+      "matrix-calculator",
+    ],
   },
   "cue-audio-splitter": {
     slug: "cue-audio-splitter",
