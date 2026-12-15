@@ -1,0 +1,18 @@
+{
+  "coefficients": "Coefficients",
+  "hint": "Use 0 for a missing term. Enter integers or decimals.",
+  "invalid": "Use a number of up to 16 characters without exponents.",
+  "zero": "Enter a nonzero value for a. Otherwise the equation is not quadratic.",
+  "sign": "Change the sign of {term}",
+  "roots": "Roots",
+  "real": "Two real roots",
+  "double": "One repeated real root",
+  "complex": "Two complex conjugate roots",
+  "discriminant": "Discriminant",
+  "formula": "Quadratic formula",
+  "copy": "Copy roots",
+  "copied": "Copied",
+  "failed": "Could not copy",
+  "clear": "Clear",
+  "example": "Try example"
+}

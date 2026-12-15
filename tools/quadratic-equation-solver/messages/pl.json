@@ -1,0 +1,18 @@
+{
+  "coefficients": "Współczynniki",
+  "hint": "Użyj 0 dla brakującego wyrazu. Wpisz liczby całkowite lub dziesiętne.",
+  "invalid": "Wpisz liczbę o maksymalnie 16 znakach, bez wykładników.",
+  "zero": "Wpisz niezerową wartość a. W przeciwnym razie równanie nie jest kwadratowe.",
+  "sign": "Zmień znak wyrazu {term}",
+  "roots": "Pierwiastki",
+  "real": "Dwa pierwiastki rzeczywiste",
+  "double": "Jeden podwójny pierwiastek rzeczywisty",
+  "complex": "Dwa sprzężone pierwiastki zespolone",
+  "discriminant": "Delta",
+  "formula": "Wzór na pierwiastki",
+  "copy": "Kopiuj pierwiastki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "clear": "Wyczyść",
+  "example": "Wypróbuj przykład"
+}

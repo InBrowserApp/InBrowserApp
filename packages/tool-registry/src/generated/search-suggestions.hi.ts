@@ -3243,6 +3243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "qr-code-reader",
   },
   {
+    category: "math",
+    name: "द्विघात समीकरण हलकर्ता",
+    slug: "quadratic-equation-solver",
+  },
+  {
     category: "image",
     name: "पैचवर्क रजाई लेआउट डिज़ाइनर",
     slug: "quilt-layout-designer",

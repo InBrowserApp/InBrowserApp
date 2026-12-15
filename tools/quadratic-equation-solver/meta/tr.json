@@ -1,0 +1,4 @@
+{
+  "name": "İkinci Dereceden Denklem Çözücü",
+  "description": "ax² + bx + c = 0 denklemini çözmek için a, b ve c değerlerini girin. Diskriminantı ve çözüm formülünü görün, gerçek veya karmaşık kökleri kopyalayın."
+}

@@ -1,0 +1,18 @@
+{
+  "coefficients": "Koefficienter",
+  "hint": "Använd 0 för en term som saknas. Ange heltal eller decimaltal.",
+  "invalid": "Ange ett tal med högst 16 tecken utan exponenter.",
+  "zero": "Ange ett värde som inte är noll för a. Annars är ekvationen inte av andra graden.",
+  "sign": "Ändra tecken på {term}",
+  "roots": "Lösningar",
+  "real": "Två reella lösningar",
+  "double": "En dubbelrot",
+  "complex": "Två komplexkonjugerade lösningar",
+  "discriminant": "Diskriminant",
+  "formula": "Lösningsformel",
+  "copy": "Kopiera lösningar",
+  "copied": "Kopierat",
+  "failed": "Det gick inte att kopiera",
+  "clear": "Rensa",
+  "example": "Prova exempel"
+}

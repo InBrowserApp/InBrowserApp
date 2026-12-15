@@ -1,0 +1,18 @@
+{
+  "coefficients": "Coefficients",
+  "hint": "Utilisez 0 pour un terme absent. Saisissez des entiers ou des décimaux.",
+  "invalid": "Saisissez un nombre de 16 caractères maximum, sans exposant.",
+  "zero": "Saisissez une valeur non nulle pour a. Sinon, l’équation n’est pas du second degré.",
+  "sign": "Changer le signe de {term}",
+  "roots": "Racines",
+  "real": "Deux racines réelles",
+  "double": "Une racine réelle double",
+  "complex": "Deux racines complexes conjuguées",
+  "discriminant": "Discriminant",
+  "formula": "Formule du second degré",
+  "copy": "Copier les racines",
+  "copied": "Copié",
+  "failed": "Copie impossible",
+  "clear": "Effacer",
+  "example": "Essayer un exemple"
+}

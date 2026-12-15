@@ -1,0 +1,18 @@
+{
+  "coefficients": "Hệ số",
+  "hint": "Nhập 0 cho số hạng không có. Nhập số nguyên hoặc số thập phân.",
+  "invalid": "Nhập số tối đa 16 ký tự, không dùng ký hiệu số mũ.",
+  "zero": "Nhập giá trị a khác 0. Nếu không, đây không phải phương trình bậc hai.",
+  "sign": "Đổi dấu của {term}",
+  "roots": "Nghiệm",
+  "real": "Hai nghiệm thực",
+  "double": "Một nghiệm thực kép",
+  "complex": "Hai nghiệm phức liên hợp",
+  "discriminant": "Biệt thức",
+  "formula": "Công thức nghiệm",
+  "copy": "Sao chép nghiệm",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép",
+  "clear": "Xóa",
+  "example": "Thử ví dụ"
+}

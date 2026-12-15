@@ -1,0 +1,18 @@
+{
+  "coefficients": "Coeficientes",
+  "hint": "Use 0 para um termo ausente. Digite números inteiros ou decimais.",
+  "invalid": "Digite um número de até 16 caracteres sem expoentes.",
+  "zero": "Digite um valor diferente de zero para a. Caso contrário, a equação não é do segundo grau.",
+  "sign": "Alterar o sinal de {term}",
+  "roots": "Raízes",
+  "real": "Duas raízes reais",
+  "double": "Uma raiz real dupla",
+  "complex": "Duas raízes complexas conjugadas",
+  "discriminant": "Discriminante",
+  "formula": "Fórmula de Bhaskara",
+  "copy": "Copiar raízes",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar",
+  "clear": "Limpar",
+  "example": "Testar exemplo"
+}

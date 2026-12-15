@@ -85535,6 +85535,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["qr-code-generator", "barcode-reader"],
   },
   {
+    slug: "quadratic-equation-solver",
+    category: "math",
+    icon: "calculator",
+    tags: [
+      "quadratic formula",
+      "quadratic equation",
+      "discriminant",
+      "parabola",
+      "complex roots",
+      "second degree equation",
+      "polynomial roots",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المعادلة التربيعية",
+        description:
+          "أدخل a وb وc لحل ax² + bx + c = 0. اعرض المميز وتابع القانون العام وانسخ الجذور الحقيقية أو المركبة.",
+      },
+      de: {
+        name: "Quadratische Gleichung lösen",
+        description:
+          "Gib a, b und c ein, um ax² + bx + c = 0 zu lösen. Sieh die Diskriminante und die Lösungsformel und kopiere die reellen oder komplexen Lösungen.",
+      },
+      en: {
+        name: "Quadratic Equation Solver",
+        description:
+          "Enter a, b and c to solve ax² + bx + c = 0. See the discriminant, follow the quadratic formula and copy the real or complex roots.",
+      },
+      es: {
+        name: "Resolutor de ecuaciones cuadráticas",
+        description:
+          "Introduce a, b y c para resolver ax² + bx + c = 0. Consulta el discriminante, sigue la fórmula y copia las raíces reales o complejas.",
+      },
+      fr: {
+        name: "Résolveur d’équations du second degré",
+        description:
+          "Saisissez a, b et c pour résoudre ax² + bx + c = 0. Consultez le discriminant, suivez la formule et copiez les racines réelles ou complexes.",
+      },
+      he: {
+        name: "מחשבון משוואה ריבועית",
+        description:
+          "הזינו a, b ו־c לפתרון ax² + bx + c = 0. הציגו את הדיסקרימיננטה ונוסחת השורשים והעתיקו את השורשים הממשיים או המרוכבים.",
+      },
+      hi: {
+        name: "द्विघात समीकरण हलकर्ता",
+        description:
+          "ax² + bx + c = 0 हल करने के लिए a, b और c दर्ज करें। विविक्तकर और द्विघात सूत्र देखें और वास्तविक या सम्मिश्र मूल कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Persamaan Kuadrat",
+        description:
+          "Masukkan a, b, dan c untuk menyelesaikan ax² + bx + c = 0. Lihat diskriminan dan rumus kuadrat, lalu salin akar real atau kompleks.",
+      },
+      it: {
+        name: "Risolutore di equazioni di secondo grado",
+        description:
+          "Inserisci a, b e c per risolvere ax² + bx + c = 0. Visualizza il discriminante, segui la formula e copia le radici reali o complesse.",
+      },
+      ja: {
+        name: "二次方程式ソルバー",
+        description:
+          "a、b、c を入力して ax² + bx + c = 0 を解きます。判別式と解の公式を確認し、実数解や複素数解をコピーできます。",
+      },
+      ko: {
+        name: "이차방정식 계산기",
+        description:
+          "a, b, c를 입력해 ax² + bx + c = 0을 푸세요. 판별식과 근의 공식을 확인하고 실근 또는 복소근을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Persamaan Kuadratik",
+        description:
+          "Masukkan a, b dan c untuk menyelesaikan ax² + bx + c = 0. Lihat diskriminan dan rumus kuadratik, kemudian salin punca nyata atau kompleks.",
+      },
+      nl: {
+        name: "Kwadratische vergelijking oplossen",
+        description:
+          "Voer a, b en c in om ax² + bx + c = 0 op te lossen. Bekijk de discriminant en de abc-formule en kopieer de reële of complexe oplossingen.",
+      },
+      no: {
+        name: "Løs andregradsligning",
+        description:
+          "Skriv inn a, b og c for å løse ax² + bx + c = 0. Se diskriminanten og abc-formelen, og kopier de reelle eller komplekse løsningene.",
+      },
+      pl: {
+        name: "Rozwiązywanie równań kwadratowych",
+        description:
+          "Wpisz a, b i c, aby rozwiązać ax² + bx + c = 0. Zobacz deltę i wzór na pierwiastki oraz skopiuj rozwiązania rzeczywiste lub zespolone.",
+      },
+      pt: {
+        name: "Resolvedor de equações do segundo grau",
+        description:
+          "Digite a, b e c para resolver ax² + bx + c = 0. Veja o discriminante, acompanhe a fórmula e copie as raízes reais ou complexas.",
+      },
+      ru: {
+        name: "Решение квадратных уравнений",
+        description:
+          "Введите a, b и c для решения ax² + bx + c = 0. Посмотрите дискриминант и формулу и скопируйте действительные или комплексные корни.",
+      },
+      sv: {
+        name: "Lös andragradsekvation",
+        description:
+          "Ange a, b och c för att lösa ax² + bx + c = 0. Se diskriminanten och lösningsformeln och kopiera de reella eller komplexa lösningarna.",
+      },
+      th: {
+        name: "เครื่องแก้สมการกำลังสอง",
+        description:
+          "ป้อน a, b และ c เพื่อแก้ ax² + bx + c = 0 ดูดิสคริมิแนนต์และสูตรกำลังสอง พร้อมคัดลอกรากจริงหรือรากเชิงซ้อน",
+      },
+      tr: {
+        name: "İkinci Dereceden Denklem Çözücü",
+        description:
+          "ax² + bx + c = 0 denklemini çözmek için a, b ve c değerlerini girin. Diskriminantı ve çözüm formülünü görün, gerçek veya karmaşık kökleri kopyalayın.",
+      },
+      vi: {
+        name: "Giải phương trình bậc hai",
+        description:
+          "Nhập a, b và c để giải ax² + bx + c = 0. Xem biệt thức, theo dõi công thức nghiệm và sao chép nghiệm thực hoặc phức.",
+      },
+      "zh-CN": {
+        name: "一元二次方程求解器",
+        description:
+          "输入 a、b 和 c，求解 ax² + bx + c = 0。查看判别式和求根公式，并复制实数根或复数根。",
+      },
+      "zh-TW": {
+        name: "一元二次方程式求解器",
+        description:
+          "輸入 a、b 和 c，求解 ax² + bx + c = 0。查看判別式與求根公式，並複製實數根或複數根。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "dynamic-geometry",
+      "equation-editor",
+      "fraction-calculator",
+    ],
+  },
+  {
     slug: "quilt-layout-designer",
     category: "image",
     icon: "layout-grid",
@@ -202405,6 +202542,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["qr-code"],
     relatedTools: ["qr-code-generator", "barcode-reader"],
+  },
+  "quadratic-equation-solver": {
+    slug: "quadratic-equation-solver",
+    category: "math",
+    icon: "calculator",
+    tags: [
+      "quadratic formula",
+      "quadratic equation",
+      "discriminant",
+      "parabola",
+      "complex roots",
+      "second degree equation",
+      "polynomial roots",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المعادلة التربيعية",
+        description:
+          "أدخل a وb وc لحل ax² + bx + c = 0. اعرض المميز وتابع القانون العام وانسخ الجذور الحقيقية أو المركبة.",
+      },
+      de: {
+        name: "Quadratische Gleichung lösen",
+        description:
+          "Gib a, b und c ein, um ax² + bx + c = 0 zu lösen. Sieh die Diskriminante und die Lösungsformel und kopiere die reellen oder komplexen Lösungen.",
+      },
+      en: {
+        name: "Quadratic Equation Solver",
+        description:
+          "Enter a, b and c to solve ax² + bx + c = 0. See the discriminant, follow the quadratic formula and copy the real or complex roots.",
+      },
+      es: {
+        name: "Resolutor de ecuaciones cuadráticas",
+        description:
+          "Introduce a, b y c para resolver ax² + bx + c = 0. Consulta el discriminante, sigue la fórmula y copia las raíces reales o complejas.",
+      },
+      fr: {
+        name: "Résolveur d’équations du second degré",
+        description:
+          "Saisissez a, b et c pour résoudre ax² + bx + c = 0. Consultez le discriminant, suivez la formule et copiez les racines réelles ou complexes.",
+      },
+      he: {
+        name: "מחשבון משוואה ריבועית",
+        description:
+          "הזינו a, b ו־c לפתרון ax² + bx + c = 0. הציגו את הדיסקרימיננטה ונוסחת השורשים והעתיקו את השורשים הממשיים או המרוכבים.",
+      },
+      hi: {
+        name: "द्विघात समीकरण हलकर्ता",
+        description:
+          "ax² + bx + c = 0 हल करने के लिए a, b और c दर्ज करें। विविक्तकर और द्विघात सूत्र देखें और वास्तविक या सम्मिश्र मूल कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Persamaan Kuadrat",
+        description:
+          "Masukkan a, b, dan c untuk menyelesaikan ax² + bx + c = 0. Lihat diskriminan dan rumus kuadrat, lalu salin akar real atau kompleks.",
+      },
+      it: {
+        name: "Risolutore di equazioni di secondo grado",
+        description:
+          "Inserisci a, b e c per risolvere ax² + bx + c = 0. Visualizza il discriminante, segui la formula e copia le radici reali o complesse.",
+      },
+      ja: {
+        name: "二次方程式ソルバー",
+        description:
+          "a、b、c を入力して ax² + bx + c = 0 を解きます。判別式と解の公式を確認し、実数解や複素数解をコピーできます。",
+      },
+      ko: {
+        name: "이차방정식 계산기",
+        description:
+          "a, b, c를 입력해 ax² + bx + c = 0을 푸세요. 판별식과 근의 공식을 확인하고 실근 또는 복소근을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Persamaan Kuadratik",
+        description:
+          "Masukkan a, b dan c untuk menyelesaikan ax² + bx + c = 0. Lihat diskriminan dan rumus kuadratik, kemudian salin punca nyata atau kompleks.",
+      },
+      nl: {
+        name: "Kwadratische vergelijking oplossen",
+        description:
+          "Voer a, b en c in om ax² + bx + c = 0 op te lossen. Bekijk de discriminant en de abc-formule en kopieer de reële of complexe oplossingen.",
+      },
+      no: {
+        name: "Løs andregradsligning",
+        description:
+          "Skriv inn a, b og c for å løse ax² + bx + c = 0. Se diskriminanten og abc-formelen, og kopier de reelle eller komplekse løsningene.",
+      },
+      pl: {
+        name: "Rozwiązywanie równań kwadratowych",
+        description:
+          "Wpisz a, b i c, aby rozwiązać ax² + bx + c = 0. Zobacz deltę i wzór na pierwiastki oraz skopiuj rozwiązania rzeczywiste lub zespolone.",
+      },
+      pt: {
+        name: "Resolvedor de equações do segundo grau",
+        description:
+          "Digite a, b e c para resolver ax² + bx + c = 0. Veja o discriminante, acompanhe a fórmula e copie as raízes reais ou complexas.",
+      },
+      ru: {
+        name: "Решение квадратных уравнений",
+        description:
+          "Введите a, b и c для решения ax² + bx + c = 0. Посмотрите дискриминант и формулу и скопируйте действительные или комплексные корни.",
+      },
+      sv: {
+        name: "Lös andragradsekvation",
+        description:
+          "Ange a, b och c för att lösa ax² + bx + c = 0. Se diskriminanten och lösningsformeln och kopiera de reella eller komplexa lösningarna.",
+      },
+      th: {
+        name: "เครื่องแก้สมการกำลังสอง",
+        description:
+          "ป้อน a, b และ c เพื่อแก้ ax² + bx + c = 0 ดูดิสคริมิแนนต์และสูตรกำลังสอง พร้อมคัดลอกรากจริงหรือรากเชิงซ้อน",
+      },
+      tr: {
+        name: "İkinci Dereceden Denklem Çözücü",
+        description:
+          "ax² + bx + c = 0 denklemini çözmek için a, b ve c değerlerini girin. Diskriminantı ve çözüm formülünü görün, gerçek veya karmaşık kökleri kopyalayın.",
+      },
+      vi: {
+        name: "Giải phương trình bậc hai",
+        description:
+          "Nhập a, b và c để giải ax² + bx + c = 0. Xem biệt thức, theo dõi công thức nghiệm và sao chép nghiệm thực hoặc phức.",
+      },
+      "zh-CN": {
+        name: "一元二次方程求解器",
+        description:
+          "输入 a、b 和 c，求解 ax² + bx + c = 0。查看判别式和求根公式，并复制实数根或复数根。",
+      },
+      "zh-TW": {
+        name: "一元二次方程式求解器",
+        description:
+          "輸入 a、b 和 c，求解 ax² + bx + c = 0。查看判別式與求根公式，並複製實數根或複數根。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "dynamic-geometry",
+      "equation-editor",
+      "fraction-calculator",
+    ],
   },
   "quilt-layout-designer": {
     slug: "quilt-layout-designer",

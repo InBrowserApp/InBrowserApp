@@ -3243,6 +3243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "qr-code-reader",
   },
   {
+    category: "math",
+    name: "Résolveur d’équations du second degré",
+    slug: "quadratic-equation-solver",
+  },
+  {
     category: "image",
     name: "Concepteur de quilts en patchwork",
     slug: "quilt-layout-designer",

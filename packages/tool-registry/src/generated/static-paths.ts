@@ -59618,6 +59618,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "quadratic-equation-solver",
+    language: "ar",
+  },
+  {
+    slug: "quadratic-equation-solver",
+    language: "de",
+  },
+  {
+    slug: "quadratic-equation-solver",
+    language: "en",
+  },
+  {
+    slug: "quadratic-equation-solver",
+    language: "es",
+  },
+  {
+    slug: "quadratic-equation-solver",
+    language: "fr",
+  },
+  {
+    slug: "quadratic-equation-solver",
+    language: "he",
+  },
+  {
+    slug: "quadratic-equation-solver",
+    language: "hi",
+  },
+  {
+    slug: "quadratic-equation-solver",
+    language: "id",
+  },
+  {
+    slug: "quadratic-equation-solver",
+    language: "it",
+  },
+  {
+    slug: "quadratic-equation-solver",
+    language: "ja",
+  },
+  {
+    slug: "quadratic-equation-solver",
+    language: "ko",
+  },
+  {
+    slug: "quadratic-equation-solver",
+    language: "ms",
+  },
+  {
+    slug: "quadratic-equation-solver",
+    language: "nl",
+  },
+  {
+    slug: "quadratic-equation-solver",
+    language: "no",
+  },
+  {
+    slug: "quadratic-equation-solver",
+    language: "pl",
+  },
+  {
+    slug: "quadratic-equation-solver",
+    language: "pt",
+  },
+  {
+    slug: "quadratic-equation-solver",
+    language: "ru",
+  },
+  {
+    slug: "quadratic-equation-solver",
+    language: "sv",
+  },
+  {
+    slug: "quadratic-equation-solver",
+    language: "th",
+  },
+  {
+    slug: "quadratic-equation-solver",
+    language: "tr",
+  },
+  {
+    slug: "quadratic-equation-solver",
+    language: "vi",
+  },
+  {
+    slug: "quadratic-equation-solver",
+    language: "zh-CN",
+  },
+  {
+    slug: "quadratic-equation-solver",
+    language: "zh-TW",
+  },
+  {
     slug: "quilt-layout-designer",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Résolveur d’équations du second degré",
+  "description": "Saisissez a, b et c pour résoudre ax² + bx + c = 0. Consultez le discriminant, suivez la formule et copiez les racines réelles ou complexes."
+}

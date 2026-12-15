@@ -1,0 +1,18 @@
+{
+  "coefficients": "係數",
+  "hint": "缺少的項填 0。請輸入整數或小數。",
+  "invalid": "請輸入不超過 16 個字元的數字，不使用指數形式。",
+  "zero": "請輸入非零的 a，否則方程式不是二次方程式。",
+  "sign": "變更 {term} 的正負號",
+  "roots": "根",
+  "real": "兩個實數根",
+  "double": "一個重實根",
+  "complex": "兩個共軛複數根",
+  "discriminant": "判別式",
+  "formula": "求根公式",
+  "copy": "複製根",
+  "copied": "已複製",
+  "failed": "複製失敗",
+  "clear": "清除",
+  "example": "試用範例"
+}
