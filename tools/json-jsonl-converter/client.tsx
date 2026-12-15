@@ -28,7 +28,7 @@ const target = { JSON: "JSONL", JSONL: "JSON" } as const
 const icons = { JSON: Braces, JSONL: ListTree }
 const previewLimit = 32_000
 const editor =
-  "h-44 min-w-0 field-sizing-fixed resize-y font-mono leading-6 placeholder:whitespace-normal sm:h-60 rtl:placeholder:text-right"
+  "h-44 min-w-0 field-sizing-fixed resize-y font-mono leading-6 placeholder:whitespace-normal sm:h-60"
 const panel =
   "grid min-w-0 grid-cols-1 content-start gap-3 rounded-xl border bg-card p-4 sm:p-5"
 
@@ -93,19 +93,17 @@ export default function JsonJsonlConverter({
   const result = state?.kind === "success" ? state : null
   const busy = state?.kind === "working"
   const hasSource = !!(input || filename)
-  const numbers = new Intl.NumberFormat(lang)
   const error =
     state && state.kind !== "success" && state.kind !== "working"
       ? "line" in state
-        ? m[state.kind].replace("{line}", numbers.format(state.line))
+        ? m[state.kind].replace("{line}", state.line.toLocaleString(lang))
         : m[state.kind]
       : ""
   const summary = result
     ? result.text
-      ? m.summary.replace("{count}", numbers.format(result.count))
+      ? m.summary.replace("{count}", result.count.toLocaleString(lang))
       : m.zero
     : ""
-  const emptyFile = result?.text === ""
 
   function download(text: string) {
     const name = filename.replace(/\.[^.]+$/, "") || "converted"
@@ -181,7 +179,7 @@ export default function JsonJsonlConverter({
           </div>
           <Textarea
             id={id}
-            dir="ltr"
+            dir={input ? "ltr" : undefined}
             wrap="off"
             className={editor}
             spellCheck={false}
@@ -205,7 +203,7 @@ export default function JsonJsonlConverter({
           <Button
             type="button"
             className="min-h-9 justify-self-start"
-            disabled={busy || !input.trim()}
+            disabled={busy || (from === "JSON" ? !input.trim() : !hasSource)}
             onClick={() => run()}
           >
             {m.convert.replace("{format}", to)}
@@ -231,11 +229,11 @@ export default function JsonJsonlConverter({
           <Textarea
             id={id + "-output"}
             className={editor}
-            dir="ltr"
+            dir={result ? "ltr" : undefined}
             wrap="off"
             readOnly
             value={result?.text.slice(0, previewLimit) ?? ""}
-            placeholder={emptyFile ? "" : m.empty.replace("{format}", to)}
+            placeholder={result ? "" : m.empty.replace("{format}", to)}
           />
           {result && result.text.length > previewLimit && (
             <p className="text-sm text-muted-foreground">{m.preview}</p>

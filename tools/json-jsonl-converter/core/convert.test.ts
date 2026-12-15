@@ -58,3 +58,10 @@ test("reports the original line and never returns partial output", () => {
   expect(json("[1,]")).toMatchObject({ kind: "invalidJson" })
   expect(json("{}\n{}")).toEqual({ kind: "invalidJson", line: 2 })
 })
+
+test("keeps the earliest error line when a JSON file has several mistakes", () => {
+  expect(json('[\r\n  {"a":},\r\n  {"b":}\r\n]')).toEqual({
+    kind: "invalidJson",
+    line: 2,
+  })
+})

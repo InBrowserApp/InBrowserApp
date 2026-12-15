@@ -145,3 +145,18 @@ test("uses the file extension, keeps the full download and rejects invalid UTF-8
   TestWorker.current.finish()
   expect(output().value).toBe("null\n")
 })
+
+test("pasted blank lines give zero records and only code forces LTR order", () => {
+  setup()
+  click("JSONL → JSON")
+  expect(button("Convert to JSON").disabled).toBe(true)
+  expect(input().hasAttribute("dir")).toBe(false)
+  expect(output().hasAttribute("dir")).toBe(false)
+  edit(" \t\n\n")
+  click("Convert to JSON")
+  TestWorker.current.finish()
+  expect(input().dir).toBe("ltr")
+  expect(output().dir).toBe("ltr")
+  expect(output().value).toBe("[]\n")
+  expect(screen.getByRole("status").textContent).toBe("Records converted: 0")
+})

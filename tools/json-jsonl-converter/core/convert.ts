@@ -11,17 +11,19 @@ function toJsonl(input: string): Result {
   try {
     JSON.parse(input)
   } catch {
-    let firstError = input.length
+    let line = 1
+    let found = false
     visit(
       input,
       {
-        onError: (_, offset) => {
-          firstError = Math.min(firstError, offset)
+        onError: (_, _offset, _length, startLine) => {
+          if (found) return
+          line = startLine + 1
+          found = true
         },
       },
       { disallowComments: true }
     )
-    const line = input.slice(0, firstError).split(/\r\n?|\n/).length
     return { kind: "invalidJson", line }
   }
 
