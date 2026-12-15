@@ -1,4 +1,4 @@
-import { useCallback, useId, useState } from "react"
+import { useCallback, useId, useRef, useState } from "react"
 
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -6,6 +6,7 @@ import { Label } from "@workspace/ui/components/ui/label"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
 import { convert, type Side } from "./core/convert"
+import { display, editedText } from "./core/edit"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
@@ -14,6 +15,7 @@ export default function JsonStringEscapeUnescape({
   messages: m,
 }: Readonly<{ messages: Messages }>) {
   const id = useId()
+  const pasted = useRef("")
   const [{ side, input }, setEdit] = useState<{ side: Side; input: string }>({
     side: "plain",
     input: "",
@@ -60,7 +62,7 @@ export default function JsonStringEscapeUnescape({
           id={id + field}
           name={field}
           ref={readInitial}
-          value={value}
+          value={display(value)}
           autoComplete="off"
           autoCapitalize="off"
           autoCorrect="off"
@@ -72,9 +74,20 @@ export default function JsonStringEscapeUnescape({
           wrap={value && value.length <= 32_000 ? "soft" : "off"}
           dir={!plain && value ? "ltr" : undefined}
           placeholder={plain ? m.plainPlaceholder : m.jsonPlaceholder}
-          onChange={(event) =>
-            setEdit({ side: field, input: event.currentTarget.value })
-          }
+          onPaste={(event) => {
+            pasted.current = event.clipboardData.getData("text/plain")
+          }}
+          onInput={(event) => {
+            const area = event.currentTarget
+            const next = editedText(
+              value,
+              area.value,
+              area.selectionStart,
+              pasted.current
+            )
+            pasted.current = ""
+            setEdit({ side: field, input: next })
+          }}
         />
       </div>
     )

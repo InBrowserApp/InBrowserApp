@@ -15,7 +15,7 @@ const button = (name: string) =>
 const field = (name: string) =>
   screen.getByRole<HTMLTextAreaElement>("textbox", { name })
 const edit = (name: string, value: string) =>
-  fireEvent.change(field(name), { target: { value } })
+  fireEvent.input(field(name), { target: { value } })
 
 test("edits either field and copies the current value", async () => {
   const write = vi
@@ -95,4 +95,20 @@ test("keeps long strings complete and disables copying a broken Unicode pair", (
   edit(m.json, '"\\uD83D\\uDE80"')
   expect(field(m.plain).value).toBe("🚀")
   expect(button(m.copyPlain).disabled).toBe(false)
+})
+
+test("keeps the actual line endings when pasting and editing a Windows document", async () => {
+  const write = vi
+    .spyOn(navigator.clipboard, "writeText")
+    .mockResolvedValue(undefined)
+  render(<JsonStringEscapeUnescape messages={m} />)
+  const raw = '{\r\n  "id": 42\r\n}'
+  fireEvent.paste(field(m.plain), { clipboardData: { getData: () => raw } })
+  edit(m.plain, raw.replaceAll("\r\n", "\n"))
+  expect(field(m.json).value).toBe(JSON.stringify(raw))
+  edit(m.plain, field(m.plain).value + "!")
+  expect(field(m.json).value).toBe(JSON.stringify(raw + "!"))
+  fireEvent.click(button(m.copyPlain))
+  await screen.findByText(m.copied)
+  expect(write).toHaveBeenCalledWith(raw + "!")
 })
