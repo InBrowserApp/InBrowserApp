@@ -1,0 +1,18 @@
+{
+  "start": "Nilai awal",
+  "end": "Nilai akhir",
+  "years": "Tahun",
+  "months": "Bulan",
+  "duration": "Tempoh berlalu",
+  "annual": "Kadar pertumbuhan tahunan kompaun (CAGR)",
+  "total": "Perubahan keseluruhan",
+  "startError": "Masukkan nilai awal yang lebih besar daripada sifar.",
+  "endError": "Masukkan nilai akhir sifar atau lebih.",
+  "timeError": "Gunakan tahun dan bulan dalam nombor bulat, dengan jumlah sekurang-kurangnya satu bulan.",
+  "invalid": "Masukkan nombor sehingga 20 aksara tanpa tatatanda eksponen.",
+  "copy": "Salin CAGR",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "clear": "Kosongkan semua",
+  "example": "Cuba contoh"
+}

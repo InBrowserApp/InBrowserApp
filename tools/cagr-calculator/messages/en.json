@@ -1,0 +1,18 @@
+{
+  "start": "Starting value",
+  "end": "Ending value",
+  "years": "Years",
+  "months": "Months",
+  "duration": "Elapsed time",
+  "annual": "Compound annual growth rate (CAGR)",
+  "total": "Total change",
+  "startError": "Enter a starting value greater than zero.",
+  "endError": "Enter an ending value of zero or more.",
+  "timeError": "Use whole years and months, with at least one month in total.",
+  "invalid": "Enter a number of up to 20 characters without exponents.",
+  "copy": "Copy CAGR",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "clear": "Clear all",
+  "example": "Try example"
+}

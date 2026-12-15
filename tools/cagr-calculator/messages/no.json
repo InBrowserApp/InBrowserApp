@@ -1,0 +1,18 @@
+{
+  "start": "Startverdi",
+  "end": "Sluttverdi",
+  "years": "År",
+  "months": "Måneder",
+  "duration": "Forløpt tid",
+  "annual": "Sammensatt årlig vekstrate (CAGR)",
+  "total": "Samlet endring",
+  "startError": "Skriv inn en startverdi større enn null.",
+  "endError": "Skriv inn en sluttverdi på null eller mer.",
+  "timeError": "Bruk hele år og måneder, med minst én måned totalt.",
+  "invalid": "Skriv inn et tall med opptil 20 tegn uten eksponenter.",
+  "copy": "Kopier CAGR",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere",
+  "clear": "Tøm alt",
+  "example": "Prøv eksempel"
+}

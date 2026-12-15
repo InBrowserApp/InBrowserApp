@@ -1,0 +1,18 @@
+{
+  "start": "Nilai awal",
+  "end": "Nilai akhir",
+  "years": "Tahun",
+  "months": "Bulan",
+  "duration": "Waktu berlalu",
+  "annual": "Tingkat pertumbuhan tahunan majemuk (CAGR)",
+  "total": "Perubahan total",
+  "startError": "Masukkan nilai awal lebih besar dari nol.",
+  "endError": "Masukkan nilai akhir nol atau lebih.",
+  "timeError": "Gunakan tahun dan bulan bulat, dengan total waktu setidaknya satu bulan.",
+  "invalid": "Masukkan angka hingga 20 karakter tanpa notasi eksponen.",
+  "copy": "Salin CAGR",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "clear": "Hapus semua",
+  "example": "Coba contoh"
+}

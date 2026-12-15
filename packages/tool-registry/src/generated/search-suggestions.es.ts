@@ -528,6 +528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "finance",
+    name: "Calculadora de tasa de crecimiento anual compuesta",
+    slug: "cagr-calculator",
+  },
+  {
     category: "document",
     name: "Conversor de CAJ a PDF",
     slug: "caj-to-pdf-converter",

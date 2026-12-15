@@ -140,6 +140,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/business-days-calculator/page"),
   "bvh-viewer": () => import("@tool/bvh-viewer/page"),
   "cad-measurement": () => import("@tool/cad-measurement/page"),
+  "cagr-calculator": () => import("@tool/cagr-calculator/page"),
   "caj-to-pdf-converter": () => import("@tool/caj-to-pdf-converter/page"),
   "caj-viewer": () => import("@tool/caj-viewer/page"),
   camera: () => import("@tool/camera/page"),

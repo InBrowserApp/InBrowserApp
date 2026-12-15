@@ -528,6 +528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "finance",
+    name: "Máy tính CAGR",
+    slug: "cagr-calculator",
+  },
+  {
     category: "document",
     name: "Trình chuyển đổi CAJ sang PDF",
     slug: "caj-to-pdf-converter",

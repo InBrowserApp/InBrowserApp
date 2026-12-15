@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de taux de croissance annuel composé",
+  "description": "Calculez le taux de croissance annuel composé (TCAC ou CAGR) à partir des valeurs initiale et finale sur une durée en années et mois. Comparez le taux annualisé à la croissance totale."
+}

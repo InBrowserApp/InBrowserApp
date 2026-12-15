@@ -1,0 +1,18 @@
+{
+  "start": "Valeur initiale",
+  "end": "Valeur finale",
+  "years": "Années",
+  "months": "Mois",
+  "duration": "Durée écoulée",
+  "annual": "Taux de croissance annuel composé (TCAC)",
+  "total": "Variation totale",
+  "startError": "Saisissez une valeur initiale supérieure à zéro.",
+  "endError": "Saisissez une valeur finale supérieure ou égale à zéro.",
+  "timeError": "Utilisez des années et des mois entiers, avec au moins un mois au total.",
+  "invalid": "Saisissez un nombre de 20 caractères maximum, sans exposant.",
+  "copy": "Copier le TCAC",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "clear": "Tout effacer",
+  "example": "Essayer un exemple"
+}

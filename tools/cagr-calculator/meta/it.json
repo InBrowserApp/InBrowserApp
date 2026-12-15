@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore CAGR",
+  "description": "Calcola il tasso annuo di crescita composto (CAGR) dai valori iniziale e finale su un periodo in anni e mesi. Confronta il tasso annualizzato con la crescita totale."
+}

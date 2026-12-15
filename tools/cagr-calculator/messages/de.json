@@ -1,0 +1,18 @@
+{
+  "start": "Anfangswert",
+  "end": "Endwert",
+  "years": "Jahre",
+  "months": "Monate",
+  "duration": "Zeitraum",
+  "annual": "Durchschnittliche jährliche Wachstumsrate (CAGR)",
+  "total": "Gesamtänderung",
+  "startError": "Gib einen Anfangswert größer als null ein.",
+  "endError": "Gib einen Endwert von null oder mehr ein.",
+  "timeError": "Gib ganze Jahre und Monate mit insgesamt mindestens einem Monat ein.",
+  "invalid": "Gib eine Zahl mit höchstens 20 Zeichen ohne Exponenten ein.",
+  "copy": "CAGR kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "clear": "Alles löschen",
+  "example": "Beispiel ausprobieren"
+}

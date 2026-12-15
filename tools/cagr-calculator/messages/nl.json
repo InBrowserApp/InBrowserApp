@@ -1,0 +1,18 @@
+{
+  "start": "Beginwaarde",
+  "end": "Eindwaarde",
+  "years": "Jaren",
+  "months": "Maanden",
+  "duration": "Verstreken tijd",
+  "annual": "Samengesteld jaarlijks groeipercentage (CAGR)",
+  "total": "Totale verandering",
+  "startError": "Voer een beginwaarde groter dan nul in.",
+  "endError": "Voer een eindwaarde van nul of hoger in.",
+  "timeError": "Gebruik hele jaren en maanden, met in totaal minstens één maand.",
+  "invalid": "Voer een getal van maximaal 20 tekens zonder exponenten in.",
+  "copy": "CAGR kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "clear": "Alles wissen",
+  "example": "Voorbeeld proberen"
+}

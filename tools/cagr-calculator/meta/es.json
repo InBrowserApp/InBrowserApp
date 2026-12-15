@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de tasa de crecimiento anual compuesta",
+  "description": "Calcula la tasa de crecimiento anual compuesta (TCAC o CAGR) a partir de los valores inicial y final durante años y meses. Compara la tasa anualizada con el crecimiento total."
+}

@@ -528,6 +528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cad-measurement",
   },
   {
+    category: "finance",
+    name: "年複合成長率計算機",
+    slug: "cagr-calculator",
+  },
+  {
     category: "document",
     name: "CAJ 轉 PDF 轉換器",
     slug: "caj-to-pdf-converter",

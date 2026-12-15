@@ -1,0 +1,18 @@
+{
+  "start": "Startvärde",
+  "end": "Slutvärde",
+  "years": "År",
+  "months": "Månader",
+  "duration": "Förfluten tid",
+  "annual": "Sammansatt årlig tillväxttakt (CAGR)",
+  "total": "Total förändring",
+  "startError": "Ange ett startvärde större än noll.",
+  "endError": "Ange ett slutvärde som är noll eller större.",
+  "timeError": "Använd hela år och månader, med minst en månad totalt.",
+  "invalid": "Ange ett tal med högst 20 tecken utan exponenter.",
+  "copy": "Kopiera CAGR",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades",
+  "clear": "Rensa allt",
+  "example": "Prova exempel"
+}

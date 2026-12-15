@@ -1,0 +1,18 @@
+{
+  "start": "期初值",
+  "end": "期末值",
+  "years": "年",
+  "months": "月",
+  "duration": "计算周期",
+  "annual": "复合年增长率（CAGR）",
+  "total": "累计增长率",
+  "startError": "请输入大于零的期初值。",
+  "endError": "请输入大于或等于零的期末值。",
+  "timeError": "请输入整数年数和月数，总时长至少为一个月。",
+  "invalid": "请输入不超过 20 个字符的数字，不使用指数形式。",
+  "copy": "复制 CAGR",
+  "copied": "已复制",
+  "failed": "复制失败",
+  "clear": "全部清除",
+  "example": "填入示例"
+}
