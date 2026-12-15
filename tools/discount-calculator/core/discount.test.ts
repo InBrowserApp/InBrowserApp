@@ -12,7 +12,11 @@ function calculate(price: string, rate: string, extra: string, places = 2) {
 }
 
 test("applies the next percentage to the reduced price", () => {
-  expect(calculate("80", "25", "10")).toEqual(["54.00", "26.00", "32.5"])
+  expect(calculate("19.99", "12.5", "7.5")).toEqual([
+    "16.18",
+    "3.81",
+    "19.0625",
+  ])
   expect(calculate("100000", "50", "20", 0)).toEqual(["40000", "60000", "60"])
   expect(calculate("12", "10", "3", 3)).toEqual(["10.476", "1.524", "12.7"])
 })

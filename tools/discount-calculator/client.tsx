@@ -53,6 +53,12 @@ export default function DiscountCalculator({
   function field(key: keyof typeof input, value: Decimal | null) {
     const fieldId = id + key
     const invalid = !!input[key].trim() && !value
+    const description = [
+      invalid && fieldId + "-error",
+      key !== "price" && id + "-hint",
+    ]
+      .filter(Boolean)
+      .join(" ")
     return (
       <div className="row-span-2 grid min-w-0 grid-rows-subgrid gap-2">
         <Label
@@ -68,12 +74,13 @@ export default function DiscountCalculator({
             dir="ltr"
             inputMode="decimal"
             value={input[key]}
+            required={key !== "extra"}
             placeholder={key === "extra" ? m.optional : undefined}
             onChange={(event) =>
               setInput({ ...input, [key]: event.currentTarget.value })
             }
             aria-invalid={invalid || undefined}
-            aria-describedby={invalid ? fieldId + "-error" : undefined}
+            aria-describedby={description || undefined}
           />
           {invalid && (
             <p
@@ -97,7 +104,9 @@ export default function DiscountCalculator({
             {field("discount", discount)}
             {field("extra", extra)}
           </div>
-          <p className="mt-2 text-sm text-muted-foreground">{m.hint}</p>
+          <p id={id + "-hint"} className="mt-2 text-sm text-muted-foreground">
+            {m.hint}
+          </p>
         </div>
         <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
           <Label htmlFor={id + "places"}>{m.places}</Label>
