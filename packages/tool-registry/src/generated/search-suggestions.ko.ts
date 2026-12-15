@@ -2263,6 +2263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-comparer",
   },
   {
+    category: "random",
+    name: "랜덤 순서 뽑기",
+    slug: "list-randomizer",
+  },
+  {
     category: "3d-cad",
     name: "리소페인 만들기",
     slug: "lithophane-maker",

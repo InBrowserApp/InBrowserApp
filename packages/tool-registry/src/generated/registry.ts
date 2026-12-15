@@ -59541,6 +59541,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["text-diff", "text-line-sorter"],
   },
   {
+    slug: "list-randomizer",
+    category: "random",
+    secondaryCategories: ["text"],
+    icon: "shuffle",
+    tags: [
+      "list randomizer",
+      "shuffle list",
+      "random order",
+      "shuffle lines",
+      "randomize names",
+      "draft order",
+      "speaking order",
+      "random permutation",
+    ],
+    locales: {
+      ar: {
+        name: "ترتيب القائمة عشوائيًا",
+        description:
+          "رتّب الأسماء أو المهام أو أسطر النص عشوائيًا مع الاحتفاظ بالعناصر المكرّرة. يمكنك ترقيم الأسطر ثم نسخ القائمة أو تنزيلها مباشرة من المتصفح.",
+      },
+      de: {
+        name: "Liste zufällig mischen",
+        description:
+          "Bringe Namen, Aufgaben oder Textzeilen im Browser in eine zufällige Reihenfolge. Doppelte Einträge bleiben erhalten. Kopiere die Liste oder lade sie mit oder ohne Nummerierung herunter.",
+      },
+      en: {
+        name: "List Randomizer",
+        description:
+          "Shuffle names, tasks or lines of text into a random order. Keep repeated entries, add optional numbering and copy or download the shuffled list in your browser.",
+      },
+      es: {
+        name: "Ordenar una lista al azar",
+        description:
+          "Mezcla nombres, tareas o líneas de texto al azar en tu navegador. Los elementos repetidos se conservan. Puedes numerar las líneas y copiar o descargar la lista.",
+      },
+      fr: {
+        name: "Mélanger une liste au hasard",
+        description:
+          "Mélangez des noms, des tâches ou des lignes de texte dans votre navigateur. Les doublons sont conservés. Vous pouvez numéroter les lignes, puis copier ou télécharger la liste.",
+      },
+      he: {
+        name: "ערבוב רשימה בסדר אקראי",
+        description:
+          "סדרו שמות, משימות או שורות טקסט בסדר אקראי. פריטים חוזרים נשמרים. אפשר להוסיף מספור, להעתיק את הרשימה או להוריד אותה ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "सूची शफ़ल करें",
+        description:
+          "नाम, काम या टेक्स्ट की पंक्तियाँ अपने ब्राउज़र में रैंडम क्रम में लगाएँ। दोहराई गई पंक्तियाँ बनी रहती हैं। चाहें तो नंबर जोड़ें, फिर सूची कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Pengacak Daftar",
+        description:
+          "Acak urutan nama, tugas, atau baris teks di browser Anda. Entri yang berulang tetap ada. Tambahkan nomor jika perlu, lalu salin atau unduh daftar yang sudah diacak.",
+      },
+      it: {
+        name: "Ordina una lista in modo casuale",
+        description:
+          "Mescola nomi, attività o righe di testo nel browser. Le voci ripetute restano nella lista. Puoi numerare le righe e copiare o scaricare la lista in ordine casuale.",
+      },
+      ja: {
+        name: "リストシャッフルツール",
+        description:
+          "名簿、タスク、テキストの行をランダムに並べ替えます。重複した項目もそのまま残ります。必要に応じて通し番号を付け、ブラウザーで結果をコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "랜덤 순서 뽑기",
+        description:
+          "이름, 할 일, 텍스트를 줄 단위로 무작위로 섞습니다. 중복 항목도 그대로 남습니다. 필요하면 줄마다 번호를 붙이고 브라우저에서 결과를 복사하거나 다운로드하세요.",
+      },
+      ms: {
+        name: "Susun Senarai Secara Rawak",
+        description:
+          "Susun nama, tugasan atau baris teks secara rawak dalam pelayar anda. Entri berulang dikekalkan. Tambah nombor jika perlu, kemudian salin atau muat turun senarai.",
+      },
+      nl: {
+        name: "Lijst in willekeurige volgorde zetten",
+        description:
+          "Schud namen, taken of tekstregels door elkaar in je browser. Dubbele regels blijven behouden. Kopieer of download de lijst met of zonder regelnummers.",
+      },
+      no: {
+        name: "Sett en liste i tilfeldig rekkefølge",
+        description:
+          "Sett navn, oppgaver eller tekstlinjer i tilfeldig rekkefølge i nettleseren. Duplikater beholdes. Kopier eller last ned listen med eller uten linjenumre.",
+      },
+      pl: {
+        name: "Losowanie kolejności na liście",
+        description:
+          "Ułóż imiona, zadania lub wiersze tekstu w losowej kolejności. Powtórzenia zostaną zachowane. Dodaj numerację, jeśli chcesz, i skopiuj lub pobierz listę w przeglądarce.",
+      },
+      pt: {
+        name: "Embaralhar lista",
+        description:
+          "Coloque nomes, tarefas ou linhas de texto em ordem aleatória no navegador. A lista mantém os itens repetidos. Você pode numerar as linhas e copiar ou baixar a lista embaralhada.",
+      },
+      ru: {
+        name: "Перемешивание списка",
+        description:
+          "Расположите имена, задачи или строки текста в случайном порядке. Повторы сохраняются. При желании добавьте нумерацию, затем скопируйте или скачайте список прямо в браузере.",
+      },
+      sv: {
+        name: "Slumpa ordningen i en lista",
+        description:
+          "Blanda namn, uppgifter eller textrader i slumpmässig ordning direkt i webbläsaren. Dubbletter behålls. Kopiera eller ladda ner listan med eller utan radnummer.",
+      },
+      th: {
+        name: "เครื่องมือสุ่มลำดับรายการ",
+        description:
+          "สุ่มลำดับรายชื่อ งาน หรือข้อความทีละบรรทัด โดยเก็บรายการที่ซ้ำไว้ครบ เลือกใส่เลขลำดับ แล้วคัดลอกหรือดาวน์โหลดรายการที่สุ่มได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Liste Karıştırıcı",
+        description:
+          "İsimleri, görevleri veya metin satırlarını rastgele sıralayın. Tekrarlanan öğeler listede kalır. İsterseniz satırları numaralandırın, ardından listeyi tarayıcınızda kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Xáo trộn danh sách",
+        description:
+          "Sắp xếp tên, công việc hoặc các dòng văn bản theo thứ tự ngẫu nhiên ngay trong trình duyệt. Giữ lại các mục trùng nhau, đánh số nếu cần rồi sao chép hoặc tải danh sách xuống.",
+      },
+      "zh-CN": {
+        name: "列表随机排序工具",
+        description:
+          "随机打乱名单、任务列表或多行文本的顺序，保留重复项。可为每行添加序号，在浏览器中复制排序结果或下载 TXT 文件。",
+      },
+      "zh-TW": {
+        name: "清單隨機排序工具",
+        description:
+          "隨機打亂名單、待辦事項或多行文字的順序，保留重複項目。可為每行加上編號，直接在瀏覽器中複製結果或下載 TXT 檔。",
+      },
+    },
+    relatedGroups: ["random-selection"],
+    relatedTools: [
+      "random-name-picker",
+      "random-team-generator",
+      "text-line-sorter",
+      "list-comparer",
+    ],
+  },
+  {
     slug: "lithophane-maker",
     category: "3d-cad",
     icon: "layers",
@@ -174757,6 +174897,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["text-comparison"],
     relatedTools: ["text-diff", "text-line-sorter"],
+  },
+  "list-randomizer": {
+    slug: "list-randomizer",
+    category: "random",
+    secondaryCategories: ["text"],
+    icon: "shuffle",
+    tags: [
+      "list randomizer",
+      "shuffle list",
+      "random order",
+      "shuffle lines",
+      "randomize names",
+      "draft order",
+      "speaking order",
+      "random permutation",
+    ],
+    locales: {
+      ar: {
+        name: "ترتيب القائمة عشوائيًا",
+        description:
+          "رتّب الأسماء أو المهام أو أسطر النص عشوائيًا مع الاحتفاظ بالعناصر المكرّرة. يمكنك ترقيم الأسطر ثم نسخ القائمة أو تنزيلها مباشرة من المتصفح.",
+      },
+      de: {
+        name: "Liste zufällig mischen",
+        description:
+          "Bringe Namen, Aufgaben oder Textzeilen im Browser in eine zufällige Reihenfolge. Doppelte Einträge bleiben erhalten. Kopiere die Liste oder lade sie mit oder ohne Nummerierung herunter.",
+      },
+      en: {
+        name: "List Randomizer",
+        description:
+          "Shuffle names, tasks or lines of text into a random order. Keep repeated entries, add optional numbering and copy or download the shuffled list in your browser.",
+      },
+      es: {
+        name: "Ordenar una lista al azar",
+        description:
+          "Mezcla nombres, tareas o líneas de texto al azar en tu navegador. Los elementos repetidos se conservan. Puedes numerar las líneas y copiar o descargar la lista.",
+      },
+      fr: {
+        name: "Mélanger une liste au hasard",
+        description:
+          "Mélangez des noms, des tâches ou des lignes de texte dans votre navigateur. Les doublons sont conservés. Vous pouvez numéroter les lignes, puis copier ou télécharger la liste.",
+      },
+      he: {
+        name: "ערבוב רשימה בסדר אקראי",
+        description:
+          "סדרו שמות, משימות או שורות טקסט בסדר אקראי. פריטים חוזרים נשמרים. אפשר להוסיף מספור, להעתיק את הרשימה או להוריד אותה ישירות מהדפדפן.",
+      },
+      hi: {
+        name: "सूची शफ़ल करें",
+        description:
+          "नाम, काम या टेक्स्ट की पंक्तियाँ अपने ब्राउज़र में रैंडम क्रम में लगाएँ। दोहराई गई पंक्तियाँ बनी रहती हैं। चाहें तो नंबर जोड़ें, फिर सूची कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Pengacak Daftar",
+        description:
+          "Acak urutan nama, tugas, atau baris teks di browser Anda. Entri yang berulang tetap ada. Tambahkan nomor jika perlu, lalu salin atau unduh daftar yang sudah diacak.",
+      },
+      it: {
+        name: "Ordina una lista in modo casuale",
+        description:
+          "Mescola nomi, attività o righe di testo nel browser. Le voci ripetute restano nella lista. Puoi numerare le righe e copiare o scaricare la lista in ordine casuale.",
+      },
+      ja: {
+        name: "リストシャッフルツール",
+        description:
+          "名簿、タスク、テキストの行をランダムに並べ替えます。重複した項目もそのまま残ります。必要に応じて通し番号を付け、ブラウザーで結果をコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "랜덤 순서 뽑기",
+        description:
+          "이름, 할 일, 텍스트를 줄 단위로 무작위로 섞습니다. 중복 항목도 그대로 남습니다. 필요하면 줄마다 번호를 붙이고 브라우저에서 결과를 복사하거나 다운로드하세요.",
+      },
+      ms: {
+        name: "Susun Senarai Secara Rawak",
+        description:
+          "Susun nama, tugasan atau baris teks secara rawak dalam pelayar anda. Entri berulang dikekalkan. Tambah nombor jika perlu, kemudian salin atau muat turun senarai.",
+      },
+      nl: {
+        name: "Lijst in willekeurige volgorde zetten",
+        description:
+          "Schud namen, taken of tekstregels door elkaar in je browser. Dubbele regels blijven behouden. Kopieer of download de lijst met of zonder regelnummers.",
+      },
+      no: {
+        name: "Sett en liste i tilfeldig rekkefølge",
+        description:
+          "Sett navn, oppgaver eller tekstlinjer i tilfeldig rekkefølge i nettleseren. Duplikater beholdes. Kopier eller last ned listen med eller uten linjenumre.",
+      },
+      pl: {
+        name: "Losowanie kolejności na liście",
+        description:
+          "Ułóż imiona, zadania lub wiersze tekstu w losowej kolejności. Powtórzenia zostaną zachowane. Dodaj numerację, jeśli chcesz, i skopiuj lub pobierz listę w przeglądarce.",
+      },
+      pt: {
+        name: "Embaralhar lista",
+        description:
+          "Coloque nomes, tarefas ou linhas de texto em ordem aleatória no navegador. A lista mantém os itens repetidos. Você pode numerar as linhas e copiar ou baixar a lista embaralhada.",
+      },
+      ru: {
+        name: "Перемешивание списка",
+        description:
+          "Расположите имена, задачи или строки текста в случайном порядке. Повторы сохраняются. При желании добавьте нумерацию, затем скопируйте или скачайте список прямо в браузере.",
+      },
+      sv: {
+        name: "Slumpa ordningen i en lista",
+        description:
+          "Blanda namn, uppgifter eller textrader i slumpmässig ordning direkt i webbläsaren. Dubbletter behålls. Kopiera eller ladda ner listan med eller utan radnummer.",
+      },
+      th: {
+        name: "เครื่องมือสุ่มลำดับรายการ",
+        description:
+          "สุ่มลำดับรายชื่อ งาน หรือข้อความทีละบรรทัด โดยเก็บรายการที่ซ้ำไว้ครบ เลือกใส่เลขลำดับ แล้วคัดลอกหรือดาวน์โหลดรายการที่สุ่มได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Liste Karıştırıcı",
+        description:
+          "İsimleri, görevleri veya metin satırlarını rastgele sıralayın. Tekrarlanan öğeler listede kalır. İsterseniz satırları numaralandırın, ardından listeyi tarayıcınızda kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Xáo trộn danh sách",
+        description:
+          "Sắp xếp tên, công việc hoặc các dòng văn bản theo thứ tự ngẫu nhiên ngay trong trình duyệt. Giữ lại các mục trùng nhau, đánh số nếu cần rồi sao chép hoặc tải danh sách xuống.",
+      },
+      "zh-CN": {
+        name: "列表随机排序工具",
+        description:
+          "随机打乱名单、任务列表或多行文本的顺序，保留重复项。可为每行添加序号，在浏览器中复制排序结果或下载 TXT 文件。",
+      },
+      "zh-TW": {
+        name: "清單隨機排序工具",
+        description:
+          "隨機打亂名單、待辦事項或多行文字的順序，保留重複項目。可為每行加上編號，直接在瀏覽器中複製結果或下載 TXT 檔。",
+      },
+    },
+    relatedGroups: ["random-selection"],
+    relatedTools: [
+      "random-name-picker",
+      "random-team-generator",
+      "text-line-sorter",
+      "list-comparer",
+    ],
   },
   "lithophane-maker": {
     slug: "lithophane-maker",

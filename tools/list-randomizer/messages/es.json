@@ -1,0 +1,18 @@
+{
+  "input": "Tu lista ({count})",
+  "example": "Usar ejemplo",
+  "items": "Lucía\nMateo\nInés\nPablo\nSara",
+  "clear": "Borrar",
+  "hint": "Un elemento por línea. Se omiten las líneas en blanco y se conservan los elementos repetidos.",
+  "needMore": "Añade una segunda línea para mezclar la lista.",
+  "shuffle": "Mezclar lista",
+  "again": "Mezclar de nuevo",
+  "output": "Lista mezclada",
+  "round": "Sorteo {number}",
+  "empty": "Aquí aparecerá el nuevo orden.",
+  "numbered": "Numerar las líneas",
+  "copy": "Copiar lista",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar",
+  "download": "Descargar TXT"
+}

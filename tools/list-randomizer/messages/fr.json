@@ -1,0 +1,18 @@
+{
+  "input": "Votre liste ({count})",
+  "example": "Utiliser l’exemple",
+  "items": "Léa\nHugo\nInès\nLouis\nManon",
+  "clear": "Effacer",
+  "hint": "Un élément par ligne. Les lignes vides sont ignorées et les doublons sont conservés.",
+  "needMore": "Ajoutez une deuxième ligne pour mélanger la liste.",
+  "shuffle": "Mélanger la liste",
+  "again": "Mélanger à nouveau",
+  "output": "Liste mélangée",
+  "round": "Tirage {number}",
+  "empty": "Le nouvel ordre s’affichera ici.",
+  "numbered": "Numéroter les lignes",
+  "copy": "Copier la liste",
+  "copied": "Copié",
+  "copyFailed": "Copie impossible",
+  "download": "Télécharger le TXT"
+}

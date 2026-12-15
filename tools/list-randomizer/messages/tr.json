@@ -1,0 +1,18 @@
+{
+  "input": "Listeniz ({count})",
+  "example": "Örneği kullan",
+  "items": "Elif\nMert\nZeynep\nCan\nİpek",
+  "clear": "Temizle",
+  "hint": "Her satıra bir öğe girin. Boş satırlar atlanır, tekrarlanan öğeler korunur.",
+  "needMore": "Listeyi karıştırmak için ikinci bir satır ekleyin.",
+  "shuffle": "Listeyi karıştır",
+  "again": "Yeniden karıştır",
+  "output": "Karıştırılmış liste",
+  "round": "{number}. tur",
+  "empty": "Yeni sıralama burada görünecek.",
+  "numbered": "Satırları numaralandır",
+  "copy": "Listeyi kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı",
+  "download": "TXT indir"
+}

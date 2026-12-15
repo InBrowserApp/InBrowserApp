@@ -1,0 +1,18 @@
+{
+  "input": "Daftar Anda ({count})",
+  "example": "Gunakan contoh",
+  "items": "Dewi\nBudi\nAyu\nRizky\nSinta",
+  "clear": "Kosongkan",
+  "hint": "Satu entri per baris. Baris kosong dilewati dan entri yang berulang tetap dipertahankan.",
+  "needMore": "Tambahkan baris kedua untuk mengacak daftar.",
+  "shuffle": "Acak daftar",
+  "again": "Acak lagi",
+  "output": "Daftar yang sudah diacak",
+  "round": "Putaran {number}",
+  "empty": "Urutan baru akan muncul di sini.",
+  "numbered": "Beri nomor baris",
+  "copy": "Salin daftar",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "download": "Unduh TXT"
+}

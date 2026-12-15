@@ -1,0 +1,18 @@
+{
+  "input": "Twoja lista ({count})",
+  "example": "Użyj przykładu",
+  "items": "Kasia\nPiotr\nMaja\nJan\nOla",
+  "clear": "Wyczyść",
+  "hint": "Jeden element w każdym wierszu. Puste wiersze są pomijane, a powtórzenia zostają na liście.",
+  "needMore": "Dodaj drugi wiersz, aby wylosować kolejność.",
+  "shuffle": "Losuj kolejność",
+  "again": "Losuj ponownie",
+  "output": "Wylosowana kolejność",
+  "round": "Losowanie {number}",
+  "empty": "Tutaj pojawi się lista w nowej kolejności.",
+  "numbered": "Numeruj wiersze",
+  "copy": "Kopiuj listę",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować",
+  "download": "Pobierz TXT"
+}

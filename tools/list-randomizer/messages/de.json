@@ -1,0 +1,18 @@
+{
+  "input": "Deine Liste ({count})",
+  "example": "Beispiel verwenden",
+  "items": "Lena\nJonas\nMia\nEmil\nHannah",
+  "clear": "Leeren",
+  "hint": "Ein Eintrag pro Zeile. Leerzeilen werden übersprungen. Doppelte Einträge bleiben erhalten.",
+  "needMore": "Füge einen zweiten Eintrag in einer neuen Zeile hinzu, um die Liste zu mischen.",
+  "shuffle": "Liste mischen",
+  "again": "Erneut mischen",
+  "output": "Gemischte Liste",
+  "round": "Runde {number}",
+  "empty": "Hier erscheint die neue Reihenfolge.",
+  "numbered": "Zeilen nummerieren",
+  "copy": "Liste kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "download": "TXT herunterladen"
+}

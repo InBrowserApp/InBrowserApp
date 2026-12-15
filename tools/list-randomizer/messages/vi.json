@@ -1,0 +1,18 @@
+{
+  "input": "Danh sách của bạn ({count})",
+  "example": "Dùng ví dụ",
+  "items": "Linh\nMinh\nAn\nHuy\nThảo",
+  "clear": "Xóa",
+  "hint": "Mỗi dòng một mục. Công cụ bỏ qua dòng trống và giữ lại các mục trùng nhau.",
+  "needMore": "Thêm dòng thứ hai để xáo trộn danh sách.",
+  "shuffle": "Xáo trộn danh sách",
+  "again": "Xáo trộn lại",
+  "output": "Danh sách đã xáo trộn",
+  "round": "Lượt {number}",
+  "empty": "Thứ tự mới sẽ hiển thị ở đây.",
+  "numbered": "Đánh số từng dòng",
+  "copy": "Sao chép danh sách",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không sao chép được",
+  "download": "Tải tệp TXT"
+}

@@ -1,0 +1,18 @@
+{
+  "input": "Sua lista ({count})",
+  "example": "Usar exemplo",
+  "items": "Luísa\nPedro\nJoão\nAna\nRafael",
+  "clear": "Limpar",
+  "hint": "Um item por linha. As linhas em branco são ignoradas e os itens repetidos são mantidos.",
+  "needMore": "Adicione uma segunda linha para embaralhar a lista.",
+  "shuffle": "Embaralhar lista",
+  "again": "Embaralhar novamente",
+  "output": "Lista embaralhada",
+  "round": "Sorteio {number}",
+  "empty": "A nova ordem aparecerá aqui.",
+  "numbered": "Numerar as linhas",
+  "copy": "Copiar lista",
+  "copied": "Copiado",
+  "copyFailed": "Não foi possível copiar",
+  "download": "Baixar TXT"
+}

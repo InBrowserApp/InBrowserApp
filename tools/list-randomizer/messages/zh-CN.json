@@ -1,0 +1,18 @@
+{
+  "input": "原始列表（{count} 项）",
+  "example": "使用示例",
+  "items": "子涵\n小宇\n晓彤\n明轩\n佳宁",
+  "clear": "清空",
+  "hint": "每行一项。跳过空白行，保留重复项。",
+  "needMore": "再输入一行即可随机排序。",
+  "shuffle": "随机排序",
+  "again": "重新打乱",
+  "output": "排序结果",
+  "round": "第 {number} 轮",
+  "empty": "新的顺序会显示在这里。",
+  "numbered": "添加序号",
+  "copy": "复制列表",
+  "copied": "已复制",
+  "copyFailed": "复制失败",
+  "download": "下载 TXT"
+}
