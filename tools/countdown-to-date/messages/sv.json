@@ -1,0 +1,17 @@
+{
+  "date": "Måldatum",
+  "time": "Lokal tid",
+  "zone": "Tidszon",
+  "days": "Dagar",
+  "hours": "Timmar",
+  "minutes": "Minuter",
+  "seconds": "Sekunder",
+  "invalid": "Välj ett giltigt lokalt datum och klockslag. Vid tidsomställning kan en timme hoppas över.",
+  "complete": "Nedräkningen är klar",
+  "copy": "Kopiera nedräkningslänk",
+  "copied": "Länken kopierad",
+  "failed": "Det gick inte att kopiera länken",
+  "open": "Helskärm",
+  "close": "Avsluta helskärm",
+  "countdown": "Återstående tid"
+}

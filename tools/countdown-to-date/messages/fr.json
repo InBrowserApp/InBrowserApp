@@ -1,0 +1,17 @@
+{
+  "date": "Date cible",
+  "time": "Heure locale",
+  "zone": "Fuseau horaire",
+  "days": "Jours",
+  "hours": "Heures",
+  "minutes": "Minutes",
+  "seconds": "Secondes",
+  "invalid": "Choisissez une date et une heure locale valides. Un changement d’heure peut supprimer une heure.",
+  "complete": "Compte à rebours terminé",
+  "copy": "Copier le lien du compte à rebours",
+  "copied": "Lien copié",
+  "failed": "Impossible de copier le lien",
+  "open": "Plein écran",
+  "close": "Quitter le plein écran",
+  "countdown": "Temps restant"
+}

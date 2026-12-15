@@ -1,0 +1,17 @@
+{
+  "date": "Data docelowa",
+  "time": "Czas lokalny",
+  "zone": "Strefa czasowa",
+  "days": "Dni",
+  "hours": "Godziny",
+  "minutes": "Minuty",
+  "seconds": "Sekundy",
+  "invalid": "Wybierz prawidłową lokalną datę i godzinę. Zmiana czasu może pomijać jedną godzinę.",
+  "complete": "Odliczanie zakończone",
+  "copy": "Kopiuj link do odliczania",
+  "copied": "Link skopiowany",
+  "failed": "Nie udało się skopiować linku",
+  "open": "Pełny ekran",
+  "close": "Zamknij pełny ekran",
+  "countdown": "Pozostały czas"
+}

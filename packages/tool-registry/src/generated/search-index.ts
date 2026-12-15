@@ -20623,6 +20623,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "countdown-to-date",
+    category: "time",
+    icon: "calendar-clock",
+    tags: [
+      "countdown to a date",
+      "event countdown",
+      "days until",
+      "countdown clock",
+      "deadline",
+      "countdown link",
+      "fullscreen countdown",
+    ],
+    locales: {
+      ar: {
+        name: "العد التنازلي إلى تاريخ",
+        description:
+          "عدّ الوقت المتبقي حتى حدث بالأيام والساعات والدقائق والثواني. حدد التاريخ والوقت المحلي واعرض العد بملء الشاشة أو انسخ رابط اللحظة نفسها.",
+      },
+      de: {
+        name: "Countdown bis zu einem Datum",
+        description:
+          "Zähle Tage, Stunden, Minuten und Sekunden bis zu einem Ereignis herunter. Wähle Datum und Ortszeit, öffne den Live-Countdown im Vollbild oder kopiere einen Link zum selben Zeitpunkt.",
+      },
+      en: {
+        name: "Countdown to a Date",
+        description:
+          "Count down to an event in days, hours, minutes and seconds. Set a date and local time, open the live countdown in fullscreen or copy a link to the same moment.",
+      },
+      es: {
+        name: "Cuenta regresiva hasta una fecha",
+        description:
+          "Cuenta el tiempo hasta un evento en días, horas, minutos y segundos. Elige una fecha y hora local, abre la cuenta regresiva en pantalla completa o copia un enlace al mismo instante.",
+      },
+      fr: {
+        name: "Compte à rebours jusqu’à une date",
+        description:
+          "Décomptez les jours, heures, minutes et secondes avant un événement. Choisissez une date et une heure locale, affichez le compte à rebours en plein écran ou copiez un lien vers le même instant.",
+      },
+      he: {
+        name: "ספירה לאחור לתאריך",
+        description:
+          "ספרו לאחור לאירוע בימים, שעות, דקות ושניות. הגדירו תאריך ושעה מקומית, הציגו במסך מלא או העתיקו קישור לאותו רגע.",
+      },
+      hi: {
+        name: "तारीख तक उलटी गिनती",
+        description:
+          "किसी घटना तक बचे दिन, घंटे, मिनट और सेकंड गिनें। तारीख और स्थानीय समय चुनें, फ़ुल स्क्रीन में देखें या उसी क्षण का लिंक कॉपी करें।",
+      },
+      id: {
+        name: "Hitung Mundur ke Tanggal",
+        description:
+          "Hitung mundur ke acara dalam hari, jam, menit, dan detik. Atur tanggal dan waktu setempat, tampilkan layar penuh, atau salin tautan ke saat yang sama.",
+      },
+      it: {
+        name: "Conto alla rovescia fino a una data",
+        description:
+          "Conta giorni, ore, minuti e secondi fino a un evento. Imposta data e ora locale, apri il conto alla rovescia a schermo intero o copia un link allo stesso istante.",
+      },
+      ja: {
+        name: "日付までのカウントダウン",
+        description:
+          "イベントまでの日数、時間、分、秒をカウントダウンします。日時を現地時間で設定し、全画面で表示したり、同じ時刻へのリンクをコピーしたりできます。",
+      },
+      ko: {
+        name: "날짜까지 카운트다운",
+        description:
+          "이벤트까지 남은 시간을 일, 시간, 분, 초로 확인하세요. 날짜와 현지 시간을 설정하고 전체 화면으로 보거나 같은 순간을 가리키는 링크를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kira Detik ke Tarikh",
+        description:
+          "Kira detik ke acara dalam hari, jam, minit dan saat. Tetapkan tarikh dan waktu tempatan, paparkan dalam skrin penuh atau salin pautan ke saat yang sama.",
+      },
+      nl: {
+        name: "Aftellen naar een datum",
+        description:
+          "Tel af naar een gebeurtenis in dagen, uren, minuten en seconden. Stel een datum en lokale tijd in, open de live aftelling op volledig scherm of kopieer een link naar hetzelfde moment.",
+      },
+      no: {
+        name: "Nedtelling til en dato",
+        description:
+          "Tell ned til en hendelse i dager, timer, minutter og sekunder. Velg dato og lokal tid, åpne nedtellingen i fullskjerm eller kopier en lenke til samme tidspunkt.",
+      },
+      pl: {
+        name: "Odliczanie do daty",
+        description:
+          "Odliczaj dni, godziny, minuty i sekundy do wydarzenia. Ustaw datę i czas lokalny, otwórz odliczanie na pełnym ekranie lub skopiuj link do tej samej chwili.",
+      },
+      pt: {
+        name: "Contagem regressiva para uma data",
+        description:
+          "Conte dias, horas, minutos e segundos até um evento. Defina a data e a hora local, abra a contagem regressiva em tela cheia ou copie um link para o mesmo instante.",
+      },
+      ru: {
+        name: "Обратный отсчёт до даты",
+        description:
+          "Отсчитывайте дни, часы, минуты и секунды до события. Укажите дату и местное время, откройте отсчёт на весь экран или скопируйте ссылку на тот же момент.",
+      },
+      sv: {
+        name: "Nedräkning till ett datum",
+        description:
+          "Räkna ned till en händelse i dagar, timmar, minuter och sekunder. Ange datum och lokal tid, öppna nedräkningen i helskärm eller kopiera en länk till samma tidpunkt.",
+      },
+      th: {
+        name: "นับถอยหลังถึงวันที่",
+        description:
+          "นับถอยหลังถึงกิจกรรมเป็นวัน ชั่วโมง นาที และวินาที ตั้งวันที่และเวลาท้องถิ่น เปิดเต็มหน้าจอ หรือคัดลอกลิงก์ไปยังช่วงเวลาเดียวกัน",
+      },
+      tr: {
+        name: "Bir Tarihe Geri Sayım",
+        description:
+          "Bir etkinliğe kalan gün, saat, dakika ve saniyeleri sayın. Tarih ve yerel saati belirleyin, canlı geri sayımı tam ekranda açın veya aynı ana ait bağlantıyı kopyalayın.",
+      },
+      vi: {
+        name: "Đếm ngược đến một ngày",
+        description:
+          "Đếm ngược đến sự kiện theo ngày, giờ, phút và giây. Đặt ngày và giờ địa phương, xem toàn màn hình hoặc sao chép liên kết đến cùng thời điểm.",
+      },
+      "zh-CN": {
+        name: "日期倒计时",
+        description:
+          "以天、小时、分钟和秒倒数至活动开始。设置日期和本地时间，全屏查看实时倒计时，或复制指向同一时刻的链接。",
+      },
+      "zh-TW": {
+        name: "日期倒數計時",
+        description:
+          "以天、小時、分鐘和秒倒數至活動開始。設定日期和本地時間，全螢幕查看即時倒數，或複製指向同一時刻的連結。",
+      },
+    },
+  },
+  {
     slug: "crc-checksum-calculator",
     category: "crypto",
     icon: "lock",

@@ -1,0 +1,17 @@
+{
+  "date": "Ngày mục tiêu",
+  "time": "Giờ địa phương",
+  "zone": "Múi giờ",
+  "days": "Ngày",
+  "hours": "Giờ",
+  "minutes": "Phút",
+  "seconds": "Giây",
+  "invalid": "Chọn ngày và giờ địa phương hợp lệ. Việc đổi giờ có thể bỏ qua một giờ.",
+  "complete": "Đếm ngược hoàn tất",
+  "copy": "Sao chép liên kết đếm ngược",
+  "copied": "Đã sao chép liên kết",
+  "failed": "Không thể sao chép liên kết",
+  "open": "Toàn màn hình",
+  "close": "Thoát toàn màn hình",
+  "countdown": "Thời gian còn lại"
+}
