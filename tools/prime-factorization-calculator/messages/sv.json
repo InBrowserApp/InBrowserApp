@@ -1,0 +1,16 @@
+{
+  "number": "Positivt heltal",
+  "hint": "Ange högst 12 siffror utan avgränsare.",
+  "invalid": "Ange ett heltal från 1 till 999999999999 utan avgränsare.",
+  "prime": "Primtal",
+  "composite": "Sammansatt tal",
+  "one": "1 är varken ett primtal eller ett sammansatt tal. Det har inga primtalsfaktorer.",
+  "factors": "Primtalsfaktorisering",
+  "divisors": "Positiva delare",
+  "copyFactors": "Kopiera primtalsfaktorisering",
+  "copyDivisors": "Kopiera delare",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera",
+  "clear": "Rensa",
+  "example": "Prova exempel"
+}

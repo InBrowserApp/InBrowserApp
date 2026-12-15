@@ -1,0 +1,16 @@
+{
+  "number": "Integer positif",
+  "hint": "Masukkan sehingga 12 digit tanpa pemisah.",
+  "invalid": "Masukkan integer dari 1 hingga 999999999999 tanpa pemisah.",
+  "prime": "Nombor perdana",
+  "composite": "Nombor gubahan",
+  "one": "1 bukan nombor perdana atau gubahan. Ia tidak mempunyai faktor perdana.",
+  "factors": "Pemfaktoran perdana",
+  "divisors": "Pembahagi positif",
+  "copyFactors": "Salin pemfaktoran perdana",
+  "copyDivisors": "Salin pembahagi",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin",
+  "clear": "Kosongkan",
+  "example": "Cuba contoh"
+}

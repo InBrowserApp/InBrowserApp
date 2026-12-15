@@ -1,0 +1,16 @@
+{
+  "number": "Positive ganze Zahl",
+  "hint": "Gib bis zu 12 Ziffern ohne Trennzeichen ein.",
+  "invalid": "Gib eine ganze Zahl von 1 bis 999999999999 ohne Trennzeichen ein.",
+  "prime": "Primzahl",
+  "composite": "Zusammengesetzte Zahl",
+  "one": "1 ist weder eine Primzahl noch eine zusammengesetzte Zahl. Sie hat keine Primfaktoren.",
+  "factors": "Primfaktorzerlegung",
+  "divisors": "Positive Teiler",
+  "copyFactors": "Primfaktorzerlegung kopieren",
+  "copyDivisors": "Teiler kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "clear": "Löschen",
+  "example": "Beispiel ausprobieren"
+}

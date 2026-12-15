@@ -3193,6 +3193,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "math",
+    name: "Calcolatore di scomposizione in fattori primi",
+    slug: "prime-factorization-calculator",
+  },
+  {
     category: "pdf",
     name: "Generatore di pagine di prova per stampanti",
     slug: "printer-test-page-generator",

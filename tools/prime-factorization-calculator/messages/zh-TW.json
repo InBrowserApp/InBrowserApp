@@ -1,0 +1,16 @@
+{
+  "number": "正整數",
+  "hint": "請輸入不含分隔符號的整數，最多 12 位。",
+  "invalid": "請輸入 1 到 999999999999 之間不含分隔符號的整數。",
+  "prime": "質數",
+  "composite": "合數",
+  "one": "1 既不是質數也不是合數，沒有質因數。",
+  "factors": "質因數分解",
+  "divisors": "正因數",
+  "copyFactors": "複製質因數分解",
+  "copyDivisors": "複製因數",
+  "copied": "已複製",
+  "copyFailed": "複製失敗",
+  "clear": "清除",
+  "example": "試用範例"
+}

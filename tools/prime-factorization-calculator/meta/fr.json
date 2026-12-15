@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de décomposition en facteurs premiers",
+  "description": "Décomposez un nombre en facteurs premiers, affichez le produit sous forme de puissances et vérifiez s’il est premier. Listez et copiez tous ses diviseurs positifs."
+}

@@ -1,0 +1,16 @@
+{
+  "number": "Intero positivo",
+  "hint": "Inserisci fino a 12 cifre senza separatori.",
+  "invalid": "Inserisci un intero da 1 a 999999999999 senza separatori.",
+  "prime": "Numero primo",
+  "composite": "Numero composto",
+  "one": "1 non è né primo né composto. Non ha fattori primi.",
+  "factors": "Scomposizione in fattori primi",
+  "divisors": "Divisori positivi",
+  "copyFactors": "Copia scomposizione",
+  "copyDivisors": "Copia divisori",
+  "copied": "Copiato",
+  "copyFailed": "Impossibile copiare",
+  "clear": "Cancella",
+  "example": "Prova un esempio"
+}

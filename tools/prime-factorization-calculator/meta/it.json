@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di scomposizione in fattori primi",
+  "description": "Scomponi un numero in fattori primi, visualizza il prodotto con gli esponenti e verifica se è primo. Elenca e copia tutti i divisori positivi."
+}

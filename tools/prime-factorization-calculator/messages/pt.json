@@ -1,0 +1,16 @@
+{
+  "number": "Número inteiro positivo",
+  "hint": "Digite até 12 algarismos sem separadores.",
+  "invalid": "Digite um número inteiro de 1 a 999999999999 sem separadores.",
+  "prime": "Número primo",
+  "composite": "Número composto",
+  "one": "1 não é primo nem composto. Ele não tem fatores primos.",
+  "factors": "Fatoração em números primos",
+  "divisors": "Divisores positivos",
+  "copyFactors": "Copiar fatoração",
+  "copyDivisors": "Copiar divisores",
+  "copied": "Copiado",
+  "copyFailed": "Não foi possível copiar",
+  "clear": "Limpar",
+  "example": "Testar exemplo"
+}

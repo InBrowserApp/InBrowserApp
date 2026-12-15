@@ -3193,6 +3193,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "math",
+    name: "Rechner für die Primfaktorzerlegung",
+    slug: "prime-factorization-calculator",
+  },
+  {
     category: "pdf",
     name: "Generator für Druckertestseiten",
     slug: "printer-test-page-generator",

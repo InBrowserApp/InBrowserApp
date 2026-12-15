@@ -1,0 +1,16 @@
+{
+  "number": "Pozitif tam sayı",
+  "hint": "Ayırıcı kullanmadan en fazla 12 basamak girin.",
+  "invalid": "Ayırıcı kullanmadan 1 ile 999999999999 arasında bir tam sayı girin.",
+  "prime": "Asal sayı",
+  "composite": "Bileşik sayı",
+  "one": "1 ne asal ne de bileşik sayıdır. Asal çarpanı yoktur.",
+  "factors": "Asal çarpanlara ayırma",
+  "divisors": "Pozitif bölenler",
+  "copyFactors": "Asal çarpanlara ayırmayı kopyala",
+  "copyDivisors": "Bölenleri kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı",
+  "clear": "Temizle",
+  "example": "Örneği dene"
+}

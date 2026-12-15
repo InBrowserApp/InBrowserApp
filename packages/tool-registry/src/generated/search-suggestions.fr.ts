@@ -3193,6 +3193,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "math",
+    name: "Calculateur de décomposition en facteurs premiers",
+    slug: "prime-factorization-calculator",
+  },
+  {
     category: "pdf",
     name: "Générateur de page de test d’imprimante",
     slug: "printer-test-page-generator",

@@ -3193,6 +3193,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "math",
+    name: "Kalkulator Faktorisasi Prima",
+    slug: "prime-factorization-calculator",
+  },
+  {
     category: "pdf",
     name: "Pembuat Halaman Uji Printer",
     slug: "printer-test-page-generator",

@@ -3193,6 +3193,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "math",
+    name: "Ontbinden in priemfactoren",
+    slug: "prime-factorization-calculator",
+  },
+  {
     category: "pdf",
     name: "Printertestpagina maken",
     slug: "printer-test-page-generator",

@@ -1,0 +1,16 @@
+{
+  "number": "Dodatnia liczba całkowita",
+  "hint": "Wpisz maksymalnie 12 cyfr bez separatorów.",
+  "invalid": "Wpisz liczbę całkowitą od 1 do 999999999999 bez separatorów.",
+  "prime": "Liczba pierwsza",
+  "composite": "Liczba złożona",
+  "one": "1 nie jest ani liczbą pierwszą, ani złożoną. Nie ma czynników pierwszych.",
+  "factors": "Rozkład na czynniki pierwsze",
+  "divisors": "Dodatnie dzielniki",
+  "copyFactors": "Kopiuj rozkład na czynniki pierwsze",
+  "copyDivisors": "Kopiuj dzielniki",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować",
+  "clear": "Wyczyść",
+  "example": "Wypróbuj przykład"
+}

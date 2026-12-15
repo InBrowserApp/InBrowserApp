@@ -3193,6 +3193,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "math",
+    name: "Kalkulator rozkładu na czynniki pierwsze",
+    slug: "prime-factorization-calculator",
+  },
+  {
     category: "pdf",
     name: "Generator strony testowej drukarki",
     slug: "printer-test-page-generator",
