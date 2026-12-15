@@ -45,7 +45,7 @@ export function CurvePlot({
       role="img"
       aria-label={m.curve}
       className="mx-auto w-full max-w-[28rem] touch-none select-none"
-      dir="ltr"
+      direction="ltr"
     >
       <rect
         x={x(0)}
