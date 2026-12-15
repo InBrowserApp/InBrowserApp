@@ -173,6 +173,7 @@ export {
   RemoveFormatting,
   Route,
   Rows2,
+  Scale,
   Scan,
   ScanLine,
   ScanText,

@@ -488,6 +488,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpmn-viewer",
   },
   {
+    category: "finance",
+    name: "حاسبة نقطة التعادل",
+    slug: "break-even-calculator",
+  },
+  {
     category: "games",
     name: "محرّر توزيعات البريدج",
     slug: "bridge-hand-editor",

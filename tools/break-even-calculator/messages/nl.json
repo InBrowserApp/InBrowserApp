@@ -1,0 +1,21 @@
+{
+  "fixed": "Vaste kosten",
+  "price": "Verkoopprijs per eenheid",
+  "cost": "Variabele kosten per eenheid",
+  "planned": "Geplande afzet (optioneel)",
+  "inputs": "Kosten en verkoop",
+  "minimum": "Minimumaantal voor break-even",
+  "revenue": "Omzet bij dit aantal",
+  "contribution": "Dekkingsbijdrage per eenheid",
+  "profit": "Verwachte winst of verlies",
+  "impossible": "Elke verkoop levert verlies op of draagt niets bij aan de vaste kosten. Verhoog de prijs of verlaag de variabele kosten.",
+  "loss": "Zonder vaste kosten speel je quitte bij nul verkopen. Elke verkoop levert verlies op.",
+  "flat": "Omzet en kosten zijn gelijk bij elk verkoopvolume.",
+  "invalid": "Voer een niet-negatief getal van maximaal 20 tekens zonder exponenten in.",
+  "quantity": "Voer een geheel aantal eenheden van nul of meer in.",
+  "copy": "Minimumaantal kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "clear": "Alles wissen",
+  "example": "Voorbeeld proberen"
+}

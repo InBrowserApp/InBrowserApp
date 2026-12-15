@@ -488,6 +488,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpmn-viewer",
   },
   {
+    category: "finance",
+    name: "損益兩平計算機",
+    slug: "break-even-calculator",
+  },
+  {
     category: "games",
     name: "橋牌牌例編輯器",
     slug: "bridge-hand-editor",

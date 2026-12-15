@@ -488,6 +488,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpmn-viewer",
   },
   {
+    category: "finance",
+    name: "Kalkulator Titik Pulang Modal",
+    slug: "break-even-calculator",
+  },
+  {
     category: "games",
     name: "Penyunting Kad Bridge",
     slug: "bridge-hand-editor",

@@ -1,0 +1,21 @@
+{
+  "fixed": "Coûts fixes",
+  "price": "Prix de vente unitaire",
+  "cost": "Coût variable unitaire",
+  "planned": "Unités vendues prévues (facultatif)",
+  "inputs": "Coûts et ventes",
+  "minimum": "Unités minimales pour atteindre le seuil",
+  "revenue": "Chiffre d’affaires à ce volume",
+  "contribution": "Marge sur coût variable unitaire",
+  "profit": "Bénéfice ou perte estimé",
+  "impossible": "Chaque vente génère une perte ou ne contribue pas aux coûts fixes. Augmentez le prix ou réduisez le coût variable.",
+  "loss": "Sans coûts fixes, le seuil est atteint à zéro vente. Chaque vente génère une perte.",
+  "flat": "Le chiffre d’affaires est égal aux coûts à tout volume de vente.",
+  "invalid": "Saisissez un nombre positif ou nul de 20 caractères maximum, sans exposant.",
+  "quantity": "Saisissez un nombre entier d’unités positif ou nul.",
+  "copy": "Copier le nombre minimal",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "clear": "Tout effacer",
+  "example": "Essayer un exemple"
+}

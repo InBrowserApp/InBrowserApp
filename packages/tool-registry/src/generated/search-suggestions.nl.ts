@@ -488,6 +488,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpmn-viewer",
   },
   {
+    category: "finance",
+    name: "Break-even calculator",
+    slug: "break-even-calculator",
+  },
+  {
     category: "games",
     name: "Bridgehanden bewerken",
     slug: "bridge-hand-editor",

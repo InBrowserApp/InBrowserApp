@@ -1,0 +1,21 @@
+{
+  "fixed": "Koszty stałe",
+  "price": "Cena sprzedaży za jednostkę",
+  "cost": "Koszt zmienny na jednostkę",
+  "planned": "Planowana liczba sprzedanych jednostek (opcjonalnie)",
+  "inputs": "Koszty i sprzedaż",
+  "minimum": "Minimalna liczba jednostek do osiągnięcia progu rentowności",
+  "revenue": "Przychód przy tej liczbie",
+  "contribution": "Marża pokrycia na jednostkę",
+  "profit": "Prognozowany zysk lub strata",
+  "impossible": "Każda sprzedaż przynosi stratę lub nie pokrywa kosztów stałych. Zwiększ cenę albo obniż koszt zmienny.",
+  "loss": "Bez kosztów stałych próg rentowności wynosi zero sprzedanych jednostek. Każda sprzedaż przynosi stratę.",
+  "flat": "Przychody są równe kosztom przy każdej wielkości sprzedaży.",
+  "invalid": "Wpisz nieujemną liczbę o maksymalnie 20 znakach, bez wykładników.",
+  "quantity": "Wpisz całkowitą liczbę jednostek, równą zero lub większą.",
+  "copy": "Kopiuj minimalną liczbę",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "clear": "Wyczyść wszystko",
+  "example": "Wypróbuj przykład"
+}

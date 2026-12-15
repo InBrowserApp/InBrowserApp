@@ -488,6 +488,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpmn-viewer",
   },
   {
+    category: "finance",
+    name: "Kalkulator progu rentowności",
+    slug: "break-even-calculator",
+  },
+  {
     category: "games",
     name: "Edytor rozdań brydżowych",
     slug: "bridge-hand-editor",

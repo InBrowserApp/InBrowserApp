@@ -1,0 +1,21 @@
+{
+  "fixed": "Biaya tetap",
+  "price": "Harga jual per unit",
+  "cost": "Biaya variabel per unit",
+  "planned": "Unit yang direncanakan terjual (opsional)",
+  "inputs": "Biaya dan penjualan",
+  "minimum": "Unit minimum untuk impas",
+  "revenue": "Pendapatan pada jumlah ini",
+  "contribution": "Kontribusi per unit",
+  "profit": "Perkiraan laba atau rugi",
+  "impossible": "Setiap penjualan menambah rugi atau tidak berkontribusi pada biaya tetap. Naikkan harga atau turunkan biaya variabel.",
+  "loss": "Tanpa biaya tetap, titik impas tercapai pada nol penjualan. Setiap penjualan menambah rugi.",
+  "flat": "Pendapatan sama dengan biaya pada setiap volume penjualan.",
+  "invalid": "Masukkan angka nonnegatif hingga 20 karakter tanpa notasi eksponen.",
+  "quantity": "Masukkan jumlah unit bulat yang tidak negatif.",
+  "copy": "Salin unit minimum",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "clear": "Hapus semua",
+  "example": "Coba contoh"
+}

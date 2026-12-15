@@ -12881,6 +12881,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["bpmn-to-pdf-converter"],
   },
   {
+    slug: "break-even-calculator",
+    category: "finance",
+    icon: "scale",
+    tags: [
+      "break-even point",
+      "breakeven analysis",
+      "break even sales",
+      "fixed costs",
+      "variable cost",
+      "contribution margin",
+      "sales volume",
+      "profit",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نقطة التعادل",
+        description:
+          "احسب الحد الأدنى للوحدات اللازمة لتغطية التكاليف، وإيرادات البيع والربح أو الخسارة المتوقعة.",
+      },
+      de: {
+        name: "Break-even-Rechner",
+        description:
+          "Berechne die Mindestmenge, die du zur Deckung fixer und variabler Kosten verkaufen musst. Sieh den Umsatz bei dieser Menge und den Gewinn oder Verlust bei deinem geplanten Absatz.",
+      },
+      en: {
+        name: "Break-Even Calculator",
+        description:
+          "Find the minimum units you need to sell to cover fixed and variable costs. See sales revenue at that volume and profit or loss at your planned sales.",
+      },
+      es: {
+        name: "Calculadora del punto de equilibrio",
+        description:
+          "Calcula las unidades mínimas que debes vender para cubrir los costos fijos y variables. Consulta los ingresos a ese volumen y la ganancia o pérdida de tus ventas previstas.",
+      },
+      fr: {
+        name: "Calculateur de seuil de rentabilité",
+        description:
+          "Trouvez le nombre minimal d’unités à vendre pour couvrir les coûts fixes et variables. Consultez le chiffre d’affaires correspondant et le bénéfice ou la perte pour vos ventes prévues.",
+      },
+      he: {
+        name: "מחשבון נקודת איזון",
+        description:
+          "מצאו את מספר היחידות המזערי לכיסוי העלויות, את ההכנסות בהיקף זה ואת הרווח או ההפסד במכירות המתוכננות.",
+      },
+      hi: {
+        name: "ब्रेक-ईवन कैलकुलेटर",
+        description:
+          "लागत पूरी करने के लिए आवश्यक न्यूनतम इकाइयाँ, उस मात्रा की बिक्री आय और नियोजित बिक्री का लाभ या हानि जानें।",
+      },
+      id: {
+        name: "Kalkulator Titik Impas",
+        description:
+          "Temukan jumlah minimum unit untuk menutup biaya, pendapatan pada jumlah tersebut, serta laba atau rugi pada penjualan yang direncanakan.",
+      },
+      it: {
+        name: "Calcolatore del punto di pareggio",
+        description:
+          "Trova il numero minimo di unità da vendere per coprire i costi fissi e variabili. Visualizza i ricavi a quel volume e l’utile o la perdita sulle vendite previste.",
+      },
+      ja: {
+        name: "損益分岐点計算機",
+        description:
+          "固定費と変動費をまかなうために必要な最低販売数を計算し、その売上高と販売予定数での損益を確認します。",
+      },
+      ko: {
+        name: "손익분기점 계산기",
+        description:
+          "고정비와 변동비를 충당하는 데 필요한 최소 판매량과 해당 매출, 계획 판매량의 손익을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Titik Pulang Modal",
+        description:
+          "Cari unit minimum untuk menampung kos, hasil jualan pada jumlah itu dan untung atau rugi pada jualan yang dirancang.",
+      },
+      nl: {
+        name: "Break-even calculator",
+        description:
+          "Bereken hoeveel eenheden je minimaal moet verkopen om vaste en variabele kosten te dekken. Bekijk de omzet bij dat aantal en de winst of het verlies bij je geplande afzet.",
+      },
+      no: {
+        name: "Beregn dekningspunktet",
+        description:
+          "Finn minste antall du må selge for å dekke faste og variable kostnader. Se omsetningen ved dette antallet og resultatet ved planlagt salg.",
+      },
+      pl: {
+        name: "Kalkulator progu rentowności",
+        description:
+          "Oblicz minimalną liczbę jednostek, które trzeba sprzedać, aby pokryć koszty stałe i zmienne. Sprawdź przychód przy tej sprzedaży oraz zysk lub stratę przy planowanej sprzedaży.",
+      },
+      pt: {
+        name: "Calculadora de ponto de equilíbrio",
+        description:
+          "Encontre o mínimo de unidades que precisa vender para cobrir os custos fixos e variáveis. Veja a receita nesse volume e o lucro ou prejuízo nas vendas previstas.",
+      },
+      ru: {
+        name: "Калькулятор точки безубыточности",
+        description:
+          "Рассчитайте минимальное число продаж для покрытия постоянных и переменных затрат. Узнайте выручку при этом объёме и прибыль или убыток при планируемых продажах.",
+      },
+      sv: {
+        name: "Nollpunktskalkylator",
+        description:
+          "Beräkna hur många enheter du minst behöver sälja för att täcka fasta och rörliga kostnader. Se omsättningen vid den volymen och resultatet vid planerad försäljning.",
+      },
+      th: {
+        name: "เครื่องคำนวณจุดคุ้มทุน",
+        description:
+          "หาจำนวนขั้นต่ำที่ต้องขายเพื่อครอบคลุมต้นทุนคงที่และต้นทุนผันแปร พร้อมดูรายได้และกำไรหรือขาดทุนตามยอดขายที่วางแผน",
+      },
+      tr: {
+        name: "Başabaş Noktası Hesaplayıcı",
+        description:
+          "Sabit ve değişken maliyetleri karşılamak için satmanız gereken asgari birim sayısını bulun. Bu hacimdeki geliri ve planlanan satışlarınızdaki kâr veya zararı görün.",
+      },
+      vi: {
+        name: "Máy tính điểm hòa vốn",
+        description:
+          "Tìm số lượng bán tối thiểu để bù chi phí cố định và biến đổi. Xem doanh thu tại mức đó và lãi hoặc lỗ theo lượng bán dự kiến.",
+      },
+      "zh-CN": {
+        name: "盈亏平衡计算器",
+        description:
+          "计算覆盖固定成本和变动成本所需的最低销量，查看该销量下的收入和计划销量下的利润或亏损。",
+      },
+      "zh-TW": {
+        name: "損益兩平計算機",
+        description:
+          "計算支付固定成本及變動成本所需的最低銷量，查看該銷量的營收以及計畫銷量的損益。",
+      },
+    },
+    relatedGroups: ["pricing-calculations"],
+    relatedTools: ["gross-margin-markup-calculator", "unit-price-calculator"],
+  },
+  {
     slug: "bridge-hand-editor",
     category: "games",
     icon: "spade",
@@ -130158,6 +130292,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["bpmn"],
     relatedTools: ["bpmn-to-pdf-converter"],
+  },
+  "break-even-calculator": {
+    slug: "break-even-calculator",
+    category: "finance",
+    icon: "scale",
+    tags: [
+      "break-even point",
+      "breakeven analysis",
+      "break even sales",
+      "fixed costs",
+      "variable cost",
+      "contribution margin",
+      "sales volume",
+      "profit",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نقطة التعادل",
+        description:
+          "احسب الحد الأدنى للوحدات اللازمة لتغطية التكاليف، وإيرادات البيع والربح أو الخسارة المتوقعة.",
+      },
+      de: {
+        name: "Break-even-Rechner",
+        description:
+          "Berechne die Mindestmenge, die du zur Deckung fixer und variabler Kosten verkaufen musst. Sieh den Umsatz bei dieser Menge und den Gewinn oder Verlust bei deinem geplanten Absatz.",
+      },
+      en: {
+        name: "Break-Even Calculator",
+        description:
+          "Find the minimum units you need to sell to cover fixed and variable costs. See sales revenue at that volume and profit or loss at your planned sales.",
+      },
+      es: {
+        name: "Calculadora del punto de equilibrio",
+        description:
+          "Calcula las unidades mínimas que debes vender para cubrir los costos fijos y variables. Consulta los ingresos a ese volumen y la ganancia o pérdida de tus ventas previstas.",
+      },
+      fr: {
+        name: "Calculateur de seuil de rentabilité",
+        description:
+          "Trouvez le nombre minimal d’unités à vendre pour couvrir les coûts fixes et variables. Consultez le chiffre d’affaires correspondant et le bénéfice ou la perte pour vos ventes prévues.",
+      },
+      he: {
+        name: "מחשבון נקודת איזון",
+        description:
+          "מצאו את מספר היחידות המזערי לכיסוי העלויות, את ההכנסות בהיקף זה ואת הרווח או ההפסד במכירות המתוכננות.",
+      },
+      hi: {
+        name: "ब्रेक-ईवन कैलकुलेटर",
+        description:
+          "लागत पूरी करने के लिए आवश्यक न्यूनतम इकाइयाँ, उस मात्रा की बिक्री आय और नियोजित बिक्री का लाभ या हानि जानें।",
+      },
+      id: {
+        name: "Kalkulator Titik Impas",
+        description:
+          "Temukan jumlah minimum unit untuk menutup biaya, pendapatan pada jumlah tersebut, serta laba atau rugi pada penjualan yang direncanakan.",
+      },
+      it: {
+        name: "Calcolatore del punto di pareggio",
+        description:
+          "Trova il numero minimo di unità da vendere per coprire i costi fissi e variabili. Visualizza i ricavi a quel volume e l’utile o la perdita sulle vendite previste.",
+      },
+      ja: {
+        name: "損益分岐点計算機",
+        description:
+          "固定費と変動費をまかなうために必要な最低販売数を計算し、その売上高と販売予定数での損益を確認します。",
+      },
+      ko: {
+        name: "손익분기점 계산기",
+        description:
+          "고정비와 변동비를 충당하는 데 필요한 최소 판매량과 해당 매출, 계획 판매량의 손익을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Titik Pulang Modal",
+        description:
+          "Cari unit minimum untuk menampung kos, hasil jualan pada jumlah itu dan untung atau rugi pada jualan yang dirancang.",
+      },
+      nl: {
+        name: "Break-even calculator",
+        description:
+          "Bereken hoeveel eenheden je minimaal moet verkopen om vaste en variabele kosten te dekken. Bekijk de omzet bij dat aantal en de winst of het verlies bij je geplande afzet.",
+      },
+      no: {
+        name: "Beregn dekningspunktet",
+        description:
+          "Finn minste antall du må selge for å dekke faste og variable kostnader. Se omsetningen ved dette antallet og resultatet ved planlagt salg.",
+      },
+      pl: {
+        name: "Kalkulator progu rentowności",
+        description:
+          "Oblicz minimalną liczbę jednostek, które trzeba sprzedać, aby pokryć koszty stałe i zmienne. Sprawdź przychód przy tej sprzedaży oraz zysk lub stratę przy planowanej sprzedaży.",
+      },
+      pt: {
+        name: "Calculadora de ponto de equilíbrio",
+        description:
+          "Encontre o mínimo de unidades que precisa vender para cobrir os custos fixos e variáveis. Veja a receita nesse volume e o lucro ou prejuízo nas vendas previstas.",
+      },
+      ru: {
+        name: "Калькулятор точки безубыточности",
+        description:
+          "Рассчитайте минимальное число продаж для покрытия постоянных и переменных затрат. Узнайте выручку при этом объёме и прибыль или убыток при планируемых продажах.",
+      },
+      sv: {
+        name: "Nollpunktskalkylator",
+        description:
+          "Beräkna hur många enheter du minst behöver sälja för att täcka fasta och rörliga kostnader. Se omsättningen vid den volymen och resultatet vid planerad försäljning.",
+      },
+      th: {
+        name: "เครื่องคำนวณจุดคุ้มทุน",
+        description:
+          "หาจำนวนขั้นต่ำที่ต้องขายเพื่อครอบคลุมต้นทุนคงที่และต้นทุนผันแปร พร้อมดูรายได้และกำไรหรือขาดทุนตามยอดขายที่วางแผน",
+      },
+      tr: {
+        name: "Başabaş Noktası Hesaplayıcı",
+        description:
+          "Sabit ve değişken maliyetleri karşılamak için satmanız gereken asgari birim sayısını bulun. Bu hacimdeki geliri ve planlanan satışlarınızdaki kâr veya zararı görün.",
+      },
+      vi: {
+        name: "Máy tính điểm hòa vốn",
+        description:
+          "Tìm số lượng bán tối thiểu để bù chi phí cố định và biến đổi. Xem doanh thu tại mức đó và lãi hoặc lỗ theo lượng bán dự kiến.",
+      },
+      "zh-CN": {
+        name: "盈亏平衡计算器",
+        description:
+          "计算覆盖固定成本和变动成本所需的最低销量，查看该销量下的收入和计划销量下的利润或亏损。",
+      },
+      "zh-TW": {
+        name: "損益兩平計算機",
+        description:
+          "計算支付固定成本及變動成本所需的最低銷量，查看該銷量的營收以及計畫銷量的損益。",
+      },
+    },
+    relatedGroups: ["pricing-calculations"],
+    relatedTools: ["gross-margin-markup-calculator", "unit-price-calculator"],
   },
   "bridge-hand-editor": {
     slug: "bridge-hand-editor",

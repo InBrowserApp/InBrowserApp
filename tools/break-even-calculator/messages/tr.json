@@ -1,0 +1,21 @@
+{
+  "fixed": "Sabit maliyetler",
+  "price": "Birim satış fiyatı",
+  "cost": "Birim değişken maliyet",
+  "planned": "Planlanan satış adedi (isteğe bağlı)",
+  "inputs": "Maliyetler ve satışlar",
+  "minimum": "Başabaş için asgari birim",
+  "revenue": "Bu hacimdeki gelir",
+  "contribution": "Birim katkı payı",
+  "profit": "Öngörülen kâr veya zarar",
+  "impossible": "Her satış zarar yaratıyor veya sabit maliyetlere katkı sağlamıyor. Fiyatı artırın ya da değişken maliyeti azaltın.",
+  "loss": "Sabit maliyet yoksa sıfır satışta başabaş noktasına ulaşılır. Her satış zarar yaratır.",
+  "flat": "Her satış hacminde gelir maliyetlere eşittir.",
+  "invalid": "Üs kullanmadan en fazla 20 karakterli, negatif olmayan bir sayı girin.",
+  "quantity": "Sıfır veya daha büyük bir tam birim sayısı girin.",
+  "copy": "Asgari birimi kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "clear": "Tümünü temizle",
+  "example": "Örneği dene"
+}

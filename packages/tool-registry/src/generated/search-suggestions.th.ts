@@ -488,6 +488,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpmn-viewer",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณจุดคุ้มทุน",
+    slug: "break-even-calculator",
+  },
+  {
     category: "games",
     name: "เครื่องมือจัดไพ่บริดจ์",
     slug: "bridge-hand-editor",

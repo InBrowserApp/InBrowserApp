@@ -488,6 +488,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpmn-viewer",
   },
   {
+    category: "finance",
+    name: "Máy tính điểm hòa vốn",
+    slug: "break-even-calculator",
+  },
+  {
     category: "games",
     name: "Trình chỉnh sửa ván bài Bridge",
     slug: "bridge-hand-editor",

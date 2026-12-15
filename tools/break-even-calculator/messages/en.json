@@ -1,0 +1,21 @@
+{
+  "fixed": "Fixed costs",
+  "price": "Selling price per unit",
+  "cost": "Variable cost per unit",
+  "planned": "Planned units sold (optional)",
+  "inputs": "Costs and sales",
+  "minimum": "Minimum units to break even",
+  "revenue": "Revenue at this volume",
+  "contribution": "Contribution per unit",
+  "profit": "Projected profit or loss",
+  "impossible": "Each sale adds a loss or contributes nothing toward fixed costs. Raise the price or lower the variable cost.",
+  "loss": "With no fixed costs, you break even at zero sales. Each sale adds a loss.",
+  "flat": "Revenue equals costs at every sales volume.",
+  "invalid": "Enter a nonnegative number with up to 20 characters, without exponents.",
+  "quantity": "Enter a whole number of units, zero or more.",
+  "copy": "Copy minimum units",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "clear": "Clear all",
+  "example": "Try example"
+}
