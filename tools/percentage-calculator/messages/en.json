@@ -5,6 +5,7 @@
   "whole": "Total",
   "rate": "Percentage (%)",
   "invalid": "Enter a valid number.",
+  "tooLong": "Use at most {limit} characters per value.",
   "zeroWhole": "Use a nonzero total to find the percentage.",
   "zeroPercent": "Use a nonzero percentage to find the total.",
   "copy": "Copy result",

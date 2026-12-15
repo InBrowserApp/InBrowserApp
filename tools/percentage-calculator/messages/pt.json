@@ -5,6 +5,7 @@
   "whole": "Total",
   "rate": "Porcentagem (%)",
   "invalid": "Informe um número válido.",
+  "tooLong": "Use no máximo {limit} caracteres por valor.",
   "zeroWhole": "Para calcular a porcentagem, informe um total diferente de zero.",
   "zeroPercent": "Para calcular o total, informe uma porcentagem diferente de zero.",
   "copy": "Copiar resultado",

@@ -14,6 +14,13 @@ test.each([
   expect(readNumber(text, lang, "percent")?.toString()).toBe(expected)
 })
 
+test("accepts a signed percentage copied from a Turkish result", () => {
+  const { copy } = formatAnswer(new Decimal("-12.5"), "tr", "percent")
+  expect(copy).toBe("-%12,5")
+  expect(readNumber(copy, "tr", "percent")?.toString()).toBe("-12.5")
+  expect(readNumber("-%-12,5", "tr", "percent")).toBe("invalid")
+})
+
 test("allows incomplete signs and rejects malformed numbers or stray percent signs", () => {
   expect(readNumber(" ", "en", "part")).toBeNull()
   expect(readNumber("−", "en", "whole")).toBeNull()

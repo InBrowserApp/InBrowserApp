@@ -4,7 +4,13 @@ import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
-import { calculate, fields, formatAnswer, readNumber } from "./core/percentage"
+import {
+  calculate,
+  fields,
+  formatAnswer,
+  inputLimit,
+  readNumber,
+} from "./core/percentage"
 import type { Target } from "./core/percentage"
 import type english from "./messages/en.json"
 
@@ -29,39 +35,38 @@ export default function PercentageCalculator({
   })
   const hydrate = useCallback((node: HTMLDivElement | null) => {
     if (!node) return
-    const inputs = Array.from(
-      node.querySelectorAll("input"),
-      (field) => field.value
-    )
+    // Preserve edits made before the island loaded.
+    const elements = Array.from(node.querySelectorAll("input"))
+    if (elements.every((field) => field.value === field.defaultValue)) return
+    const inputs = elements.map((field) => field.value)
     setDrafts((previous) => ({ ...previous, percent: inputs }))
   }, [])
   const input = drafts[target]
   const [a, b] = fields[target]
   const first = readNumber(input[0]!, lang, a)
   const second = readNumber(input[1]!, lang, b)
+  const invalid = typeof first === "string" || typeof second === "string"
   const result =
-    first && first !== "invalid" && second && second !== "invalid"
-      ? calculate(target, first, second)
-      : null
+    !invalid && first && second ? calculate(target, first, second) : null
   const answer = result && formatAnswer(result, lang, target)
-  const invalid = first === "invalid" || second === "invalid"
   const zero = !invalid && target !== "part" && second?.isZero()
-  const error = invalid
-    ? m.invalid
-    : zero
-      ? target === "whole"
-        ? m.zeroPercent
-        : m.zeroWhole
-      : null
-  const [left, right] = input.map((text) =>
-    text.replace(/[％%٪\p{Bidi_Control}]/gu, "").trim()
-  )
-  const formula =
-    target === "percent"
-      ? `${left} ÷ ${right} × 100`
-      : target === "part"
-        ? `${right} × ${left} ÷ 100`
-        : `${left} × 100 ÷ ${right}`
+  let error
+  if (first === "tooLong" || second === "tooLong") {
+    error = m.tooLong.replace("{limit}", inputLimit.toLocaleString(lang))
+  } else if (invalid) {
+    error = m.invalid
+  } else if (zero) {
+    error = target === "whole" ? m.zeroPercent : m.zeroWhole
+  }
+
+  function formula() {
+    const [left, right] = input.map((text) =>
+      text.replace(/[％%٪\p{Bidi_Control}]/gu, "").trim()
+    )
+    if (target === "percent") return `${left} ÷ ${right} × 100`
+    if (target === "part") return `${right} × ${left} ÷ 100`
+    return `${left} × 100 ÷ ${right}`
+  }
 
   return (
     <div className="grid gap-4 md:grid-cols-2">
@@ -86,7 +91,9 @@ export default function PercentageCalculator({
         <div ref={hydrate} className="grid grid-cols-2 gap-x-3 gap-y-2">
           {fields[target].map((key, index) => {
             const hasError =
-              index === 0 ? first === "invalid" : second === "invalid" || zero
+              index === 0
+                ? typeof first === "string"
+                : typeof second === "string" || zero
             const fieldId = id + key
             return (
               <div
@@ -151,7 +158,7 @@ export default function PercentageCalculator({
           </div>
           {answer && (
             <p className="text-muted-foreground">
-              <bdi dir="ltr">{formula}</bdi>
+              <bdi dir="ltr">{formula()}</bdi>
             </p>
           )}
         </div>

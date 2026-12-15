@@ -5,6 +5,7 @@
   "whole": "Total",
   "rate": "Persentase (%)",
   "invalid": "Masukkan angka yang valid.",
+  "tooLong": "Gunakan maksimal {limit} karakter per nilai.",
   "zeroWhole": "Untuk menghitung persentase, masukkan total selain nol.",
   "zeroPercent": "Untuk menghitung total, masukkan persentase selain nol.",
   "copy": "Salin hasil",

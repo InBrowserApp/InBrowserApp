@@ -5,6 +5,7 @@
   "whole": "Jumlah",
   "rate": "Peratus (%)",
   "invalid": "Masukkan nombor yang sah.",
+  "tooLong": "Gunakan maksimum {limit} aksara bagi setiap nilai.",
   "zeroWhole": "Untuk mengira peratusan, masukkan jumlah selain sifar.",
   "zeroPercent": "Untuk mengira jumlah, masukkan peratusan selain sifar.",
   "copy": "Salin hasil",

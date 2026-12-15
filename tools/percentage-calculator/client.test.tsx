@@ -1,3 +1,4 @@
+import { renderToString } from "react-dom/server"
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import PercentageCalculator from "./client"
@@ -80,4 +81,27 @@ test("copies the ungrouped percentage and resets feedback on changes", async () 
   expect(writeText).toHaveBeenCalledWith("7500%")
   edit(m.part, "123")
   expect(button(m.copy)).toBeTruthy()
+})
+
+test("leaves a long number intact for correction and recovers after editing", () => {
+  render(<PercentageCalculator lang="en" messages={m} />)
+  const long = "1." + "2".repeat(499)
+  edit(m.part, long)
+  expect(screen.getByRole("alert").textContent).toBe(
+    m.tooLong.replace("{limit}", "500")
+  )
+  expect(screen.getByDisplayValue(long)).toBeTruthy()
+  expect(button(m.copy).disabled).toBe(true)
+  edit(m.part, long.slice(0, -1))
+  expect(button(m.copy).disabled).toBe(false)
+})
+
+test("uses both numbers entered before hydration", () => {
+  const calculator = <PercentageCalculator lang="en" messages={m} />
+  const container = document.body.appendChild(document.createElement("div"))
+  container.innerHTML = renderToString(calculator)
+  edit(m.part, "3")
+  edit(m.whole, "8")
+  render(calculator, { container, hydrate: true })
+  expect(screen.getByText("37.5%")).toBeTruthy()
 })

@@ -5,6 +5,7 @@
   "whole": "Całość",
   "rate": "Procent (%)",
   "invalid": "Wpisz poprawną liczbę.",
+  "tooLong": "Maksymalnie {limit} znaków w każdym polu.",
   "zeroWhole": "Aby obliczyć procent, w polu „Całość” wpisz liczbę różną od zera.",
   "zeroPercent": "Aby obliczyć całość, podaj procent różny od zera.",
   "copy": "Kopiuj wynik",

@@ -5,6 +5,7 @@
   "whole": "Grundwert",
   "rate": "Prozentsatz (%)",
   "invalid": "Gib eine gültige Zahl ein.",
+  "tooLong": "Pro Wert höchstens {limit} Zeichen.",
   "zeroWhole": "Gib einen Grundwert ungleich null ein, um den Prozentsatz zu berechnen.",
   "zeroPercent": "Gib einen Prozentsatz ungleich null ein, um den Grundwert zu berechnen.",
   "copy": "Ergebnis kopieren",

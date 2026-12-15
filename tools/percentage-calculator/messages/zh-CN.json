@@ -5,6 +5,7 @@
   "whole": "总量",
   "rate": "百分比（%）",
   "invalid": "请输入有效的数值。",
+  "tooLong": "每个数值最多 {limit} 个字符。",
   "zeroWhole": "计算百分比时，总量不能为 0。",
   "zeroPercent": "反推总量时，百分比不能为 0%。",
   "copy": "复制结果",
