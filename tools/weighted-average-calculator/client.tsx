@@ -99,25 +99,23 @@ export default function WeightedAverageCalculator({
             className="h-auto min-h-9 max-w-full whitespace-normal"
           />
         </div>
-        <div role="status">
-          <div className="border-b pb-4 text-3xl font-semibold">
-            <span className="sr-only">{m.average} </span>
-            <bdi dir="ltr">{average || "—"}</bdi>
-          </div>
-          <dl className="mt-4 grid gap-3">
-            {rows.map(([label, value]) => (
-              <div
-                key={label}
-                className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1"
-              >
-                <dt className="text-muted-foreground">{label}</dt>
-                <dd className="text-lg font-semibold">
-                  <bdi dir="ltr">{value}</bdi>
-                </dd>
-              </div>
-            ))}
-          </dl>
+        <div role="status" className="border-b pb-4 text-3xl font-semibold">
+          <span className="sr-only">{m.average} </span>
+          <bdi dir="ltr">{average || "—"}</bdi>
         </div>
+        <dl className="grid gap-3">
+          {rows.map(([label, value]) => (
+            <div
+              key={label}
+              className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1"
+            >
+              <dt className="text-muted-foreground">{label}</dt>
+              <dd className="text-lg font-semibold">
+                <bdi dir="ltr">{value}</bdi>
+              </dd>
+            </div>
+          ))}
+        </dl>
       </div>
     </div>
   )

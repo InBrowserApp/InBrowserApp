@@ -13,6 +13,7 @@ test.each([
   ["80;2\n95;3", "en", "5"],
   ["80 0,4\n95 0,6", "de", "1"],
   ["８０　４０％\n９５；６０％", "ja", "100"],
+  ["% 80 % 40\n% 95 % 60", "tr", "100"],
   ["80 %40\n95 %60", "tr", "100"],
   ["٨٠؛٤٠٪\n٩٥؛٦٠٪\u061c", "ar", "100"],
   ["80 % 40 %\n95 % 60 %", "fr", "100"],
@@ -25,9 +26,21 @@ test.each([
   expect(result.sum.eq(result.total.times(89))).toBe(true)
 })
 
-test("retains grouped spreadsheet cells and formats the local decimal separator", () => {
-  const result = calculate("1\u202f200,5\t3\n2,5\t1", "fr")
-  expect(formatResult(result.average, "fr")).toBe("901")
+test.each([" ", "\u00a0", "\u2009", "\u202f"])(
+  "preserves valid French grouping inside spreadsheet cells (%j)",
+  (space) => {
+    const result = calculate("1" + space + "200,5\t3\n2,5\t1", "fr")
+    expect(formatResult(result.average, "fr")).toBe("901")
+  }
+)
+
+test("rejects ambiguous rows and misplaced group separators", () => {
+  expect(weightedAverage("1 200 3", "fr").kind).toBe("invalid")
+  expect(weightedAverage("1 20,5\t3", "fr").kind).toBe("invalid")
+  expect(weightedAverage("1 200\t3", "en").kind).toBe("invalid")
+})
+
+test("formats the local decimal separator", () => {
   expect(formatResult(calculate("12 3\n9 7").average, "de")).toBe("9,9")
   expect(formatResult(calculate("1 2\n0 1").average, "en")).toBe(
     "0.666666666666667"
@@ -50,6 +63,10 @@ test.each([
   "1 2 3",
   "invalid 2",
   "1 20%%",
+  "80 40% %",
+  "80 40 % %",
+  "80 % % % 40",
+  "%80% 40",
   "4\t",
   "1;2;3",
   "1\t\t2",

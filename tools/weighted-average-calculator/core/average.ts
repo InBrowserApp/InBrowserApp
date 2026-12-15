@@ -1,14 +1,37 @@
 import { parseDecimalText } from "@workspace/localized-number"
 import { Decimal } from "decimal.js"
 
-function number(text: string, lang: string) {
-  // A percentage label denotes points, so 40% and 40 have the same weight.
-  const cell = text.trim().replace(/^%|%$/u, "")
-  const parsed = parseDecimalText(cell, lang)
-  return parsed.kind === "valid" ? new Decimal(parsed.value) : null
+function splitRow(row: string) {
+  // A tab or semicolon preserves spaces inside formatted spreadsheet cells.
+  const columns = row.split(/[\t;؛]/)
+  if (columns.length > 1) return columns
+
+  const cells: string[] = []
+  for (const token of row.trim().split(/[ 　]+/u)) {
+    const last = cells.at(-1)
+    if (last === "%" || (token === "%" && last && !last.includes("%"))) {
+      cells[cells.length - 1] += token
+    } else {
+      cells.push(token)
+    }
+  }
+  return cells
 }
 
 export function weightedAverage(input: string, lang: string) {
+  const group = new Intl.NumberFormat(lang)
+    .formatToParts(10000)
+    .find((part) => part.type === "group")!.value
+  function number(text: string) {
+    // A percentage label denotes points, so 40% and 40 have the same weight.
+    const cell = text.trim().replace(/^%|%$/u, "")
+    const normalized = group.trim()
+      ? cell
+      : cell.replace(/[ \u00a0\u2009\u202f]/g, group)
+    const parsed = parseDecimalText(normalized, lang)
+    return parsed.kind === "valid" ? new Decimal(parsed.value) : null
+  }
+
   const pairs: [Decimal, Decimal][] = []
   let high = 0
   let low = 0
@@ -20,16 +43,10 @@ export function weightedAverage(input: string, lang: string) {
   for (const [index, row] of text.split(/\r\n?|\n/).entries()) {
     if (!row.trim()) continue
     const line = index + 1
-    // Keep grouped numbers intact when pasting spreadsheet cells.
-    const cells = /[\t;؛]/.test(row)
-      ? row.split(/[\t;؛]/)
-      : row
-          .trim()
-          .split(/[ 　]+/)
-          .filter((cell) => cell !== "%")
+    const cells = splitRow(row)
     if (cells.length !== 2) return { kind: "invalid", line } as const
-    const value = number(cells[0]!, lang)
-    const weight = number(cells[1]!, lang)
+    const value = number(cells[0]!)
+    const weight = number(cells[1]!)
     if (!value || !weight) return { kind: "invalid", line } as const
     if (weight.lt(0)) return { kind: "negative", line } as const
     pairs.push([value, weight])
