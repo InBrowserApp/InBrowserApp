@@ -6,6 +6,7 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { Eraser } from "@workspace/ui/icons"
 import {
+  cleanInput,
   clock,
   readDuration,
   units,
@@ -25,19 +26,17 @@ function FinishTime({
 }: Readonly<{ lang: string; seconds: number }>) {
   const [finish, setFinish] = useState("—")
   useEffect(() => {
-    const format = new Intl.DateTimeFormat(lang, {
-      dateStyle: "medium",
-      timeStyle: "short",
-    })
     let timer: number
     function update() {
-      const end = Date.now() + seconds * 1000
-      if (Number.isNaN(new Date(end).getTime())) {
+      const end = new Date(Date.now() + seconds * 1000)
+      if (Number.isNaN(end.getTime())) {
         setFinish("—")
         return
       }
-      setFinish(format.format(end))
-      timer = window.setTimeout(update, 60000 - (end % 60000))
+      setFinish(
+        end.toLocaleString(lang, { dateStyle: "medium", timeStyle: "short" })
+      )
+      timer = window.setTimeout(update, 60000 - (end.getTime() % 60000))
     }
     update()
     return () => window.clearTimeout(timer)
@@ -114,6 +113,10 @@ export default function PlaybackSpeedCalculator({
                   onChange={(event) =>
                     setFields({ ...fields, [unit]: event.currentTarget.value })
                   }
+                  onBlur={(event) => {
+                    const corrected = timestamp(event.currentTarget.value)
+                    if (corrected) setFields(corrected)
+                  }}
                   onPaste={(event) => {
                     const pasted = timestamp(
                       event.clipboardData.getData("text/plain")
@@ -153,8 +156,7 @@ export default function PlaybackSpeedCalculator({
               aria-describedby={invalidSpeed ? id + "error" : undefined}
               onChange={(event) =>
                 setRate(
-                  event.currentTarget.value
-                    .trimEnd()
+                  cleanInput(event.currentTarget.value)
                     .replace(/[x×]$/i, "")
                     .trimEnd()
                 )

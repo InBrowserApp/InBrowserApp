@@ -89,3 +89,18 @@ test("uses the local calendar across midnight and refreshes at the next displaye
   fireEvent.change(field(m.hours), { target: { value: "4500000000" } })
   expect(screen.getByText("—")).toBeTruthy()
 })
+
+test("accepts speed labels copied with RTL text and corrected timestamps on blur", () => {
+  render(<PlaybackSpeedCalculator lang="en" messages={m} />)
+  fireEvent.change(field(m.speed), { target: { value: "\u20662×\u2069" } })
+  expect(field(m.speed).value).toBe("2")
+  expect(button("2×").getAttribute("aria-pressed")).toBe("true")
+  const hours = field(m.hours)
+  fireEvent.change(hours, { target: { value: "1:61:20" } })
+  fireEvent.blur(hours)
+  expect(screen.getByText(m.durationError)).toBeTruthy()
+  fireEvent.change(hours, { target: { value: "1:51:20" } })
+  fireEvent.blur(hours)
+  expect(field(m.minutes).value).toBe("51")
+  expect(screen.getAllByText("0:55:40")).toHaveLength(2)
+})

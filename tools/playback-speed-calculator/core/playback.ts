@@ -2,10 +2,12 @@ import { Decimal } from "decimal.js"
 
 export type Duration = { hours: string; minutes: string; seconds: string }
 
+export function cleanInput(text: string) {
+  return text.replace(/\p{Bidi_Control}/gu, "").trim()
+}
+
 function digits(text: string) {
-  return text
-    .trim()
-    .replace(/[\u2066\u2069]/g, "")
+  return cleanInput(text)
     .replace(/[０-９．，：]/g, (ch) => ch.normalize("NFKC"))
     .replace(/[٠-٩۰-۹๐-๙]/g, (ch) => String(ch.charCodeAt(0) % 16))
     .replace(/[०-९]/g, (ch) => String(ch.charCodeAt(0) - 0x966))
@@ -47,8 +49,15 @@ export function readSpeed(text: string) {
   return rate.gt(0) ? rate : null
 }
 
+// Truncate the intermediate quotient so a value just below half a second
+// cannot round up to a tie before we round to whole seconds.
+const Seconds = Decimal.clone({ rounding: Decimal.ROUND_DOWN })
+
 export function playbackTime(duration: number, speed: Decimal) {
-  const seconds = new Decimal(duration).div(speed).round().toNumber()
+  const seconds = new Seconds(duration)
+    .div(speed)
+    .toDecimalPlaces(0, Decimal.ROUND_HALF_UP)
+    .toNumber()
   return Number.isSafeInteger(seconds) ? seconds : null
 }
 
