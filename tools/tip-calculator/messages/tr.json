@@ -1,0 +1,15 @@
+{
+  "bill": "Vergi dahil hesap",
+  "rate": "Bahşiş yüzdesi",
+  "people": "Kişi sayısı",
+  "tax": "Bahşiş hesabına katılmayan vergi (isteğe bağlı)",
+  "base": "Bahşişin hesaplandığı tutar",
+  "tip": "Bahşiş",
+  "total": "Bahşiş dahil toplam",
+  "each": "Kişi başı",
+  "split": "Kişi sayısı × kişi başı tutar",
+  "invalid": "Binlik ayırıcı kullanmadan, en fazla 12 tam sayı ve iki ondalık basamaklı, negatif olmayan bir sayı girin.",
+  "taxError": "Vergi hesap tutarını aşamaz.",
+  "peopleError": "1 ile 100 arasında bir tam sayı girin.",
+  "clear": "Hesabı temizle"
+}

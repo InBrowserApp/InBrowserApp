@@ -1,0 +1,15 @@
+{
+  "bill": "Conto comprensivo di imposte",
+  "rate": "Percentuale di mancia",
+  "people": "Numero di persone",
+  "tax": "Imposta da escludere dalla mancia (facoltativa)",
+  "base": "Importo su cui calcolare la mancia",
+  "tip": "Mancia",
+  "total": "Totale con mancia",
+  "each": "Per persona",
+  "split": "Persone × importo a persona",
+  "invalid": "Inserisci un numero non negativo con al massimo 12 cifre intere e due decimali, senza separatori delle migliaia.",
+  "taxError": "L’imposta non può superare il conto.",
+  "peopleError": "Inserisci un numero intero da 1 a 100.",
+  "clear": "Cancella conto"
+}

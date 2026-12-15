@@ -73234,6 +73234,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "tip-calculator",
+    language: "ar",
+  },
+  {
+    slug: "tip-calculator",
+    language: "de",
+  },
+  {
+    slug: "tip-calculator",
+    language: "en",
+  },
+  {
+    slug: "tip-calculator",
+    language: "es",
+  },
+  {
+    slug: "tip-calculator",
+    language: "fr",
+  },
+  {
+    slug: "tip-calculator",
+    language: "he",
+  },
+  {
+    slug: "tip-calculator",
+    language: "hi",
+  },
+  {
+    slug: "tip-calculator",
+    language: "id",
+  },
+  {
+    slug: "tip-calculator",
+    language: "it",
+  },
+  {
+    slug: "tip-calculator",
+    language: "ja",
+  },
+  {
+    slug: "tip-calculator",
+    language: "ko",
+  },
+  {
+    slug: "tip-calculator",
+    language: "ms",
+  },
+  {
+    slug: "tip-calculator",
+    language: "nl",
+  },
+  {
+    slug: "tip-calculator",
+    language: "no",
+  },
+  {
+    slug: "tip-calculator",
+    language: "pl",
+  },
+  {
+    slug: "tip-calculator",
+    language: "pt",
+  },
+  {
+    slug: "tip-calculator",
+    language: "ru",
+  },
+  {
+    slug: "tip-calculator",
+    language: "sv",
+  },
+  {
+    slug: "tip-calculator",
+    language: "th",
+  },
+  {
+    slug: "tip-calculator",
+    language: "tr",
+  },
+  {
+    slug: "tip-calculator",
+    language: "vi",
+  },
+  {
+    slug: "tip-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "tip-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "tldr",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Tip Calculator",
+  "description": "Calculate the tip, total and each person’s share of a bill. Choose a tip percentage or enter your own, and optionally exclude tax from the tip calculation."
+}

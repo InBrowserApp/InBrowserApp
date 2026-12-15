@@ -1,0 +1,15 @@
+{
+  "bill": "Bil termasuk cukai",
+  "rate": "Peratus tip",
+  "people": "Bilangan orang",
+  "tax": "Cukai yang dikecualikan daripada tip (pilihan)",
+  "base": "Amaun asas tip",
+  "tip": "Tip",
+  "total": "Jumlah termasuk tip",
+  "each": "Setiap orang",
+  "split": "Bilangan orang × amaun",
+  "invalid": "Masukkan nombor bukan negatif dengan sehingga 12 digit bulat dan dua tempat perpuluhan tanpa pemisah ribu.",
+  "taxError": "Cukai tidak boleh melebihi bil.",
+  "peopleError": "Masukkan nombor bulat dari 1 hingga 100.",
+  "clear": "Kosongkan bil"
+}

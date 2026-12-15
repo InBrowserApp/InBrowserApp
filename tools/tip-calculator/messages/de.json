@@ -1,0 +1,15 @@
+{
+  "bill": "Rechnungsbetrag einschließlich Steuer",
+  "rate": "Trinkgeld in Prozent",
+  "people": "Anzahl der Personen",
+  "tax": "Steuerbetrag, auf den du kein Trinkgeld gibst (optional)",
+  "base": "Betrag für die Trinkgeldberechnung",
+  "tip": "Trinkgeld",
+  "total": "Gesamtbetrag mit Trinkgeld",
+  "each": "Pro Person",
+  "split": "Aufteilung: Personen × Betrag",
+  "invalid": "Gib eine nicht negative Zahl mit höchstens 12 Vorkommastellen und zwei Nachkommastellen ein. Verwende keine Tausendertrennzeichen.",
+  "taxError": "Die Steuer darf den Rechnungsbetrag nicht übersteigen.",
+  "peopleError": "Gib eine ganze Zahl von 1 bis 100 ein.",
+  "clear": "Rechnung löschen"
+}

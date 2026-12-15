@@ -1,0 +1,15 @@
+{
+  "bill": "Rachunek z podatkiem",
+  "rate": "Napiwek w procentach",
+  "people": "Liczba osób",
+  "tax": "Podatek pomijany przy obliczaniu napiwku (opcjonalnie)",
+  "base": "Podstawa napiwku",
+  "tip": "Napiwek",
+  "total": "Suma z napiwkiem",
+  "each": "Na osobę",
+  "split": "Podział: osoby × kwota",
+  "invalid": "Wpisz nieujemną liczbę z maksymalnie 12 cyframi przed przecinkiem i dwoma po przecinku. Pomiń separatory tysięcy.",
+  "taxError": "Podatek nie może przekraczać rachunku.",
+  "peopleError": "Wpisz liczbę całkowitą od 1 do 100.",
+  "clear": "Wyczyść rachunek"
+}

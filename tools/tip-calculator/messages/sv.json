@@ -1,0 +1,15 @@
+{
+  "bill": "Nota inklusive skatt",
+  "rate": "Dricks i procent",
+  "people": "Antal personer",
+  "tax": "Skatt som undantas från dricks (valfritt)",
+  "base": "Underlag för dricks",
+  "tip": "Dricks",
+  "total": "Totalt med dricks",
+  "each": "Per person",
+  "split": "Fördelning: personer × belopp",
+  "invalid": "Ange ett icke-negativt tal med högst 12 heltalssiffror och två decimaler. Utelämna tusentalsavgränsare.",
+  "taxError": "Skatten får inte överstiga notan.",
+  "peopleError": "Ange ett heltal från 1 till 100.",
+  "clear": "Rensa notan"
+}

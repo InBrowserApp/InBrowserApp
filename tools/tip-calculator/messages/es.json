@@ -1,0 +1,15 @@
+{
+  "bill": "Cuenta con impuestos",
+  "rate": "Porcentaje de propina",
+  "people": "Número de personas",
+  "tax": "Impuesto que se excluye del cálculo de la propina (opcional)",
+  "base": "Importe para calcular la propina",
+  "tip": "Propina",
+  "total": "Total con propina",
+  "each": "Por persona",
+  "split": "Personas × importe por persona",
+  "invalid": "Introduce un número no negativo con hasta 12 cifras enteras y dos decimales, sin separadores de miles.",
+  "taxError": "El impuesto no puede superar la cuenta.",
+  "peopleError": "Introduce un número entero del 1 al 100.",
+  "clear": "Borrar cuenta"
+}

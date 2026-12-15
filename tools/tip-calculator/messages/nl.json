@@ -1,0 +1,15 @@
+{
+  "bill": "Rekening inclusief belasting",
+  "rate": "Fooipercentage",
+  "people": "Aantal personen",
+  "tax": "Belasting uitsluiten van fooi (optioneel)",
+  "base": "Bedrag voor fooiberekening",
+  "tip": "Fooi",
+  "total": "Totaal met fooi",
+  "each": "Per persoon",
+  "split": "Verdeling: personen × bedrag",
+  "invalid": "Voer een niet-negatief getal met maximaal 12 cijfers vóór en twee cijfers na de komma in. Laat duizendtalscheidingstekens weg.",
+  "taxError": "De belasting mag niet hoger zijn dan de rekening.",
+  "peopleError": "Voer een geheel getal van 1 tot 100 in.",
+  "clear": "Rekening wissen"
+}

@@ -1,0 +1,15 @@
+{
+  "bill": "Tagihan termasuk pajak",
+  "rate": "Persentase tip",
+  "people": "Jumlah orang",
+  "tax": "Pajak yang dikecualikan dari tip (opsional)",
+  "base": "Jumlah dasar tip",
+  "tip": "Tip",
+  "total": "Total termasuk tip",
+  "each": "Per orang",
+  "split": "Jumlah orang × jumlah bayar",
+  "invalid": "Masukkan angka nonnegatif dengan maksimal 12 digit bulat dan dua desimal tanpa pemisah ribuan.",
+  "taxError": "Pajak tidak boleh melebihi tagihan.",
+  "peopleError": "Masukkan bilangan bulat dari 1 hingga 100.",
+  "clear": "Hapus tagihan"
+}

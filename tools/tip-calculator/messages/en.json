@@ -1,0 +1,15 @@
+{
+  "bill": "Bill including tax",
+  "rate": "Tip percentage",
+  "people": "Number of people",
+  "tax": "Tax to exclude from tip calculation (optional)",
+  "base": "Amount used for tip",
+  "tip": "Tip",
+  "total": "Total with tip",
+  "each": "Per person",
+  "split": "People × amount per person",
+  "invalid": "Enter a nonnegative number with up to 12 whole digits and two decimal places. Omit thousands separators.",
+  "taxError": "Tax cannot exceed the bill.",
+  "peopleError": "Enter a whole number from 1 to 100.",
+  "clear": "Clear bill"
+}

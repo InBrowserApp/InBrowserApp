@@ -1,0 +1,15 @@
+{
+  "bill": "Addition taxes comprises",
+  "rate": "Pourcentage de pourboire",
+  "people": "Nombre de personnes",
+  "tax": "Taxe à exclure du calcul du pourboire (facultatif)",
+  "base": "Montant servant au calcul du pourboire",
+  "tip": "Pourboire",
+  "total": "Total avec pourboire",
+  "each": "Par personne",
+  "split": "Personnes × montant par personne",
+  "invalid": "Saisissez un nombre positif ou nul avec 12 chiffres entiers et deux décimales au maximum, sans séparateur de milliers.",
+  "taxError": "La taxe ne peut pas dépasser l’addition.",
+  "peopleError": "Saisissez un entier de 1 à 100.",
+  "clear": "Effacer l’addition"
+}
