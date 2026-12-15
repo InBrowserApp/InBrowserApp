@@ -3383,6 +3383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rubiks-cube-algorithm-animator",
   },
   {
+    category: "time",
+    name: "Koşu Temposu Hesaplayıcı",
+    slug: "running-pace-calculator",
+  },
+  {
     category: "developer",
     name: "S3 Dosya Yöneticisi",
     slug: "s3-file-manager",

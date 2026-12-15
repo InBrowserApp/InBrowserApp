@@ -87127,6 +87127,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "running-pace-calculator",
+    category: "time",
+    secondaryCategories: ["games"],
+    icon: "footprints",
+    tags: [
+      "running pace",
+      "finish time",
+      "5K",
+      "10K",
+      "marathon",
+      "race splits",
+      "min/km",
+      "min/mile",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة وتيرة الجري",
+        description:
+          "احسب وتيرة الجري لكل كيلومتر ولكل ميل، أو قدّر زمن إنهاء السباق من الوتيرة المستهدفة. انسخ جدول الأزمنة بوتيرة ثابتة لسباق 5 كم أو 10 كم أو نصف ماراثون أو أي مسافة.",
+      },
+      de: {
+        name: "Pace-Rechner fürs Laufen",
+        description:
+          "Berechne deine Pace pro Kilometer und Meile oder deine Zielzeit aus dem geplanten Lauftempo. Kopiere die Zwischenzeiten bei gleichmäßigem Tempo für 5 km, 10 km, einen Halbmarathon oder jede andere Distanz.",
+      },
+      en: {
+        name: "Running Pace Calculator",
+        description:
+          "Calculate running pace per kilometer and mile, or find your finish time from a target pace. Copy even splits for a 5K, 10K, half marathon or any distance.",
+      },
+      es: {
+        name: "Calculadora de ritmo de carrera",
+        description:
+          "Calcula tu ritmo por kilómetro y por milla o estima tu tiempo final a partir de un ritmo objetivo. Copia los tiempos de paso a ritmo constante para 5 km, 10 km, una media maratón o cualquier distancia.",
+      },
+      fr: {
+        name: "Calculateur d’allure de course à pied",
+        description:
+          "Calculez votre allure au kilomètre et au mile ou estimez votre temps final à partir d’une allure cible. Copiez vos temps de passage à allure régulière pour un 5 km, un 10 km, un semi-marathon ou toute autre distance.",
+      },
+      he: {
+        name: "מחשבון קצב ריצה",
+        description:
+          "חשבו את קצב הריצה לקילומטר ולמייל או העריכו את זמן הסיום לפי קצב היעד. העתיקו זמני ביניים בקצב אחיד לריצת 5 ק״מ, 10 ק״מ, חצי מרתון או כל מרחק אחר.",
+      },
+      hi: {
+        name: "रनिंग पेस कैलकुलेटर",
+        description:
+          "प्रति किमी और प्रति मील अपना पेस निकालें या तय पेस से दौड़ पूरी करने का समय जानें। 5 किमी, 10 किमी, हाफ मैराथन या किसी भी दूरी के लिए एक ही पेस पर हर पड़ाव का समय कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Pace Lari",
+        description:
+          "Hitung pace lari per km dan per mil atau perkirakan waktu finis dari target pace. Salin tabel waktu untuk pace konstan pada lari 5K, 10K, half marathon, atau jarak lainnya.",
+      },
+      it: {
+        name: "Calcolatore del passo di corsa",
+        description:
+          "Calcola il passo al chilometro e al miglio o stima il tempo finale in base al passo che vuoi tenere. Copia i tempi di passaggio a ritmo costante per una 5 km, una 10 km, una mezza maratona o qualsiasi altra distanza.",
+      },
+      ja: {
+        name: "ランニングペース計算ツール",
+        description:
+          "距離と完走タイムから1km・1マイルあたりのペースを計算し、目標ペースから完走タイムも予測できます。5km、10km、ハーフマラソンなど、好きな距離でイーブンペースの通過タイム表を作成してコピーできます。",
+      },
+      ko: {
+        name: "러닝 페이스 계산기",
+        description:
+          "거리와 완주 시간으로 1km당, 1마일당 페이스를 계산하거나 목표 페이스로 완주 시간을 예상하세요. 5km, 10km, 하프 마라톤 등 원하는 거리를 일정한 페이스로 달릴 때의 지점별 통과 시간을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pace Larian",
+        description:
+          "Kira pace larian bagi setiap km dan batu atau anggarkan masa tamat berdasarkan pace sasaran. Salin jadual masa untuk larian 5K, 10K, separuh maraton atau jarak lain pada pace tetap.",
+      },
+      nl: {
+        name: "Hardlooptempo berekenen",
+        description:
+          "Bereken je hardlooptempo per kilometer en per mijl of je eindtijd bij een gekozen tempo. Kopieer de tussentijden bij een gelijkmatig tempo voor 5 km, 10 km, een halve marathon of een andere afstand.",
+      },
+      no: {
+        name: "Løpekalkulator",
+        description:
+          "Beregn løpstempoet per kilometer og per engelsk mil eller finn sluttiden ut fra ønsket tempo. Kopier passeringstider ved jevnt tempo for 5 km, 10 km, halvmaraton eller en valgfri distanse.",
+      },
+      pl: {
+        name: "Kalkulator tempa biegu",
+        description:
+          "Oblicz tempo na kilometr i na milę lub czas na mecie na podstawie planowanego tempa. Skopiuj międzyczasy dla równego tempa na 5 km, 10 km, półmaraton lub dowolny dystans.",
+      },
+      pt: {
+        name: "Calculadora de pace para corrida",
+        description:
+          "Calcule seu pace por quilômetro e por milha ou estime o tempo final com base no ritmo desejado. Copie as parciais em ritmo constante para 5 km, 10 km, uma meia maratona ou qualquer distância.",
+      },
+      ru: {
+        name: "Калькулятор темпа бега",
+        description:
+          "Рассчитайте темп бега на километр и на милю или время на финише по заданному темпу. Скопируйте таблицу отсечек для бега в ровном темпе на 5 км, 10 км, полумарафона или другой дистанции.",
+      },
+      sv: {
+        name: "Beräkna löptempo",
+        description:
+          "Räkna ut ditt löptempo per kilometer och per engelsk mil eller din sluttid vid ett visst tempo. Kopiera mellantider för 5 km, 10 km, ett halvmaraton eller valfri distans i jämnt tempo.",
+      },
+      th: {
+        name: "เครื่องคำนวณเพซวิ่ง",
+        description:
+          "คำนวณเพซต่อกิโลเมตรและต่อไมล์ หรือประมาณเวลาเข้าเส้นชัยจากเพซเป้าหมาย คัดลอกตารางเวลาสะสมสำหรับการวิ่งด้วยเพซคงที่ได้ทั้งระยะ 5 กม. 10 กม. ฮาล์ฟมาราธอน หรือระยะที่กำหนดเอง",
+      },
+      tr: {
+        name: "Koşu Temposu Hesaplayıcı",
+        description:
+          "Kilometre ve mil başına koşu temponuzu veya hedef temponuza göre bitiş sürenizi hesaplayın. 5 km, 10 km, yarı maraton ya da istediğiniz mesafe için sabit tempoda geçiş sürelerini kopyalayın.",
+      },
+      vi: {
+        name: "Tính pace chạy bộ",
+        description:
+          "Tính pace theo km và dặm hoặc ước tính thời gian về đích từ pace mục tiêu. Sao chép bảng thời gian qua từng mốc khi chạy đều cho cự ly 5K, 10K, bán marathon hoặc bất kỳ cự ly nào.",
+      },
+      "zh-CN": {
+        name: "跑步配速计算器",
+        description:
+          "根据距离和完赛时间计算每公里和每英里的配速，或用目标配速估算完赛时间。选择 5 公里、10 公里、半马或自定义距离，复制全程匀速跑的配速表。",
+      },
+      "zh-TW": {
+        name: "跑步配速計算機",
+        description:
+          "輸入距離和完賽時間，換算每公里與每英里的配速，也能用目標配速推算完賽時間。選擇 5 公里、10 公里、半馬或自訂距離，即可複製全程等速跑的配速表。",
+      },
+    },
+  },
+  {
     slug: "s3-file-manager",
     category: "developer",
     icon: "database",
