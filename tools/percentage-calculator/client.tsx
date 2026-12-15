@@ -49,15 +49,13 @@ export default function PercentageCalculator({
   const result =
     !invalid && first && second ? calculate(target, first, second) : null
   const answer = result && formatAnswer(result, lang, target)
-  const zero = !invalid && target !== "part" && second?.isZero()
-  let error
-  if (first === "tooLong" || second === "tooLong") {
-    error = m.tooLong.replace("{limit}", inputLimit.toLocaleString(lang))
-  } else if (invalid) {
-    error = m.invalid
-  } else if (zero) {
-    error = target === "whole" ? m.zeroPercent : m.zeroWhole
-  }
+  const errors = [first, second].map((value, index) => {
+    if (typeof value === "string") return value
+    if (index === 1 && target !== "part" && value?.isZero()) {
+      return target === "whole" ? "zeroPercent" : "zeroWhole"
+    }
+    return null
+  })
 
   function formula() {
     const [left, right] = input.map((text) =>
@@ -90,10 +88,7 @@ export default function PercentageCalculator({
         </fieldset>
         <div ref={hydrate} className="grid grid-cols-2 gap-x-3 gap-y-2">
           {fields[target].map((key, index) => {
-            const hasError =
-              index === 0
-                ? typeof first === "string"
-                : typeof second === "string" || zero
+            const error = errors[index]
             const fieldId = id + key
             return (
               <div
@@ -121,20 +116,29 @@ export default function PercentageCalculator({
                       ),
                     })
                   }
-                  aria-invalid={hasError || undefined}
-                  aria-describedby={hasError ? id + "-error" : undefined}
+                  aria-invalid={!!error || undefined}
+                  aria-describedby={error ? id + error : undefined}
                 />
               </div>
             )
           })}
-          {error && (
-            <p
-              role="alert"
-              id={id + "-error"}
-              className="col-span-2 text-sm [overflow-wrap:anywhere] text-destructive"
-            >
-              {error}
-            </p>
+          {[...new Set(errors)].map(
+            (error) =>
+              error && (
+                <p
+                  key={error}
+                  role="alert"
+                  id={id + error}
+                  className="col-span-2 text-sm [overflow-wrap:anywhere] text-destructive"
+                >
+                  {error === "tooLong"
+                    ? m.tooLong.replace(
+                        "{limit}",
+                        inputLimit.toLocaleString(lang)
+                      )
+                    : m[error]}
+                </p>
+              )
           )}
         </div>
       </div>

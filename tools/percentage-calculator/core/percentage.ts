@@ -13,7 +13,11 @@ export const fields = {
 
 export type Target = keyof typeof fields
 
-export function readNumber(raw: string, lang: string, key: Target) {
+export function readNumber(
+  raw: string,
+  lang: string,
+  key: Target
+): Decimal | "tooLong" | "invalid" | null {
   if (raw.length > inputLimit) return "tooLong"
   let text = raw
     .replace(/\p{Bidi_Control}/gu, "")

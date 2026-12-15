@@ -105,3 +105,20 @@ test("uses both numbers entered before hydration", () => {
   render(calculator, { container, hydrate: true })
   expect(screen.getByText("37.5%")).toBeTruthy()
 })
+
+test("associates each error with its field and shows identical errors once", () => {
+  render(<PercentageCalculator lang="en" messages={m} />)
+  edit(m.part, "1".repeat(501))
+  edit(m.whole, "abc")
+  expect(
+    screen.getByRole("textbox", {
+      name: m.part,
+      description: m.tooLong.replace("{limit}", "500"),
+    })
+  ).toBeTruthy()
+  expect(
+    screen.getByRole("textbox", { name: m.whole, description: m.invalid })
+  ).toBeTruthy()
+  edit(m.part, "abc")
+  expect(screen.getByRole("alert").textContent).toBe(m.invalid)
+})
