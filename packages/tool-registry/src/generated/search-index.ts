@@ -99533,7 +99533,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Ketik untuk mengira orang, barang atau ulangan. Tolak satu, buat asal set semula dan salin jumlah. Kiraan kekal dalam tab ini apabila dimuat semula.",
       },
       nl: {
-        name: "Online klikker",
+        name: "Online klikteller",
         description:
           "Tel mensen, voorwerpen of herhalingen met een klik. Trek een klik af, maak het resetten ongedaan en kopieer de stand. De stand blijft bij het vernieuwen in dit browsertabblad bewaard.",
       },

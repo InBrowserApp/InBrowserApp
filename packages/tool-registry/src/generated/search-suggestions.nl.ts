@@ -3859,7 +3859,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "Online klikker",
+    name: "Online klikteller",
     slug: "tally-counter",
   },
   {

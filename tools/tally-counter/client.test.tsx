@@ -82,3 +82,29 @@ test.each(["getItem", "setItem"])(
     expect(total()).toBe("Current count 1")
   }
 )
+
+test("protects a live tally from stale storage after a failed write", () => {
+  sessionStorage.setItem(key, "1")
+  mount()
+  vi.stubGlobal("sessionStorage", {
+    getItem: () => "1",
+    setItem: () => {
+      throw Error("blocked")
+    },
+  })
+  click(m.add)
+  click(m.add)
+  expect(screen.getByRole("alert").textContent).toBe(m.noStorage)
+  fireEvent(window, Object.assign(new Event("pageshow"), { persisted: true }))
+  expect(total()).toBe("Current count 3")
+  expect(
+    fireEvent.keyDown(button(m.reset), { key: "Enter", repeat: true })
+  ).toBe(false)
+  expect(
+    fireEvent.keyDown(button(m.add), {
+      key: "Enter",
+      shiftKey: true,
+      repeat: true,
+    })
+  ).toBe(false)
+})

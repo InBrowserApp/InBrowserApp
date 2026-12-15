@@ -16,6 +16,7 @@ export default function TallyCounter({
   const [unavailable, setUnavailable] = useState(false)
 
   useEffect(() => {
+    if (unavailable) return
     function restore() {
       try {
         const saved = Number(sessionStorage.getItem(key))
@@ -23,7 +24,7 @@ export default function TallyCounter({
         setPrevious(0)
       } catch {
         setUnavailable(true)
-        setCount(0)
+        setCount((current) => current ?? 0)
       }
     }
     restore()
@@ -32,7 +33,7 @@ export default function TallyCounter({
     }
     window.addEventListener("pageshow", resume)
     return () => window.removeEventListener("pageshow", resume)
-  }, [])
+  }, [unavailable])
 
   useEffect(() => {
     if (count === null || unavailable) return
@@ -52,7 +53,13 @@ export default function TallyCounter({
   }
   const total = (count ?? 0).toLocaleString(lang)
   return (
-    <div className="mx-auto grid max-w-2xl gap-4 [overflow-wrap:anywhere]">
+    <div
+      className="mx-auto grid max-w-2xl gap-4 [overflow-wrap:anywhere]"
+      onKeyDownCapture={(event) => {
+        if (event.repeat && (event.key === "Enter" || event.key === " "))
+          event.preventDefault()
+      }}
+    >
       <Button
         type="button"
         variant="outline"
@@ -66,11 +73,6 @@ export default function TallyCounter({
           if (event.key === "ArrowUp" || event.key === "ArrowDown") {
             event.preventDefault()
             if (!event.repeat) step(event.key === "ArrowUp" ? 1 : -1)
-          } else if (
-            event.repeat &&
-            (event.key === "Enter" || event.key === " ")
-          ) {
-            event.preventDefault()
           }
         }}
       >
@@ -97,10 +99,6 @@ export default function TallyCounter({
           className="h-auto min-h-11 max-w-full touch-manipulation whitespace-normal"
           disabled={!count}
           onClick={() => step(-1)}
-          onKeyDown={(event) => {
-            if (event.repeat && (event.key === "Enter" || event.key === " "))
-              event.preventDefault()
-          }}
         >
           <Minus />
           {m.subtract}
