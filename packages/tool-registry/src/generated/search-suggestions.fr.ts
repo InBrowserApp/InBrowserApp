@@ -849,6 +849,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Générateur de courbes de Bézier cubiques CSS",
+    slug: "css-cubic-bezier-generator",
+  },
+  {
+    category: "web",
     name: "Générateur de Dégradés CSS",
     slug: "css-gradient-generator",
   },

@@ -849,6 +849,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS cubic-bezier 생성기",
+    slug: "css-cubic-bezier-generator",
+  },
+  {
+    category: "web",
     name: "CSS 그라디언트 생성기",
     slug: "css-gradient-generator",
   },

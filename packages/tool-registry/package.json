@@ -176,6 +176,7 @@
     "@tool/csr-generator": "workspace:*",
     "@tool/css-box-shadow-generator": "workspace:*",
     "@tool/css-clamp-calculator": "workspace:*",
+    "@tool/css-cubic-bezier-generator": "workspace:*",
     "@tool/css-gradient-generator": "workspace:*",
     "@tool/css-grid-generator": "workspace:*",
     "@tool/css-specificity-calculator": "workspace:*",

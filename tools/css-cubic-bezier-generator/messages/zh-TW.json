@@ -1,0 +1,18 @@
+{
+  "curve": "緩動曲線",
+  "drag": "拖曳控制點或編輯其座標。",
+  "time": "時間",
+  "progress": "進度",
+  "presets": "預設",
+  "first": "第一個控制點",
+  "second": "第二個控制點",
+  "invalid": "請輸入十進位數字。X 值必須介於 0 和 1 之間。",
+  "value": "CSS 值",
+  "copy": "複製",
+  "copied": "已複製",
+  "failed": "複製失敗",
+  "preview": "動作預覽",
+  "play": "播放",
+  "custom": "你的曲線",
+  "linear": "線性"
+}

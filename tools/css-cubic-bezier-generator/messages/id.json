@@ -1,0 +1,18 @@
+{
+  "curve": "Kurva easing",
+  "drag": "Seret titik kontrol atau ubah koordinatnya.",
+  "time": "Waktu",
+  "progress": "Progres",
+  "presets": "Prasetel",
+  "first": "Titik kontrol pertama",
+  "second": "Titik kontrol kedua",
+  "invalid": "Masukkan angka desimal. Nilai X harus antara 0 dan 1.",
+  "value": "Nilai CSS",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "preview": "Pratinjau gerak",
+  "play": "Putar",
+  "custom": "Kurva Anda",
+  "linear": "Linear"
+}

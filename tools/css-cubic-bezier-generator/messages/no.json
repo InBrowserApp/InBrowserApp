@@ -1,0 +1,18 @@
+{
+  "curve": "Easingkurve",
+  "drag": "Dra kontrollpunktene eller rediger koordinatene.",
+  "time": "Tid",
+  "progress": "Fremdrift",
+  "presets": "Forhåndsvalg",
+  "first": "Første kontrollpunkt",
+  "second": "Andre kontrollpunkt",
+  "invalid": "Skriv inn desimaltall. X-verdier må være mellom 0 og 1.",
+  "value": "CSS-verdi",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "preview": "Forhåndsvisning av bevegelse",
+  "play": "Spill av",
+  "custom": "Din kurve",
+  "linear": "Lineær"
+}

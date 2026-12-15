@@ -849,6 +849,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Generator krzywej Béziera CSS",
+    slug: "css-cubic-bezier-generator",
+  },
+  {
+    category: "web",
     name: "Generator Gradientów CSS",
     slug: "css-gradient-generator",
   },

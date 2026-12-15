@@ -223,6 +223,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "css-box-shadow-generator": () =>
     import("@tool/css-box-shadow-generator/page"),
   "css-clamp-calculator": () => import("@tool/css-clamp-calculator/page"),
+  "css-cubic-bezier-generator": () =>
+    import("@tool/css-cubic-bezier-generator/page"),
   "css-gradient-generator": () => import("@tool/css-gradient-generator/page"),
   "css-grid-generator": () => import("@tool/css-grid-generator/page"),
   "css-specificity-calculator": () =>

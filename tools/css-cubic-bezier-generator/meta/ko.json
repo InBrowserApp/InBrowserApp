@@ -1,0 +1,4 @@
+{
+  "name": "CSS cubic-bezier 생성기",
+  "description": "두 제어점을 드래그하거나 좌표를 수정해 CSS cubic-bezier() 이징 곡선을 만드세요. 선형 움직임과 비교하고 CSS 값을 복사할 수 있습니다."
+}

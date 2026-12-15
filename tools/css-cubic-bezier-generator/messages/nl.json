@@ -1,0 +1,18 @@
+{
+  "curve": "Versnellingscurve",
+  "drag": "Sleep de controlepunten of bewerk hun coördinaten.",
+  "time": "Tijd",
+  "progress": "Voortgang",
+  "presets": "Voorinstellingen",
+  "first": "Eerste controlepunt",
+  "second": "Tweede controlepunt",
+  "invalid": "Voer decimale getallen in. X-waarden moeten tussen 0 en 1 liggen.",
+  "value": "CSS-waarde",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "preview": "Bewegingsvoorbeeld",
+  "play": "Afspelen",
+  "custom": "Jouw curve",
+  "linear": "Lineair"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Generador CSS de curvas Bézier cúbicas",
+  "description": "Arrastra dos puntos de control o edita sus coordenadas para crear una curva de aceleración CSS cubic-bezier(). Compárala con el movimiento lineal y copia el valor CSS."
+}

@@ -1,0 +1,18 @@
+{
+  "curve": "Courbe de progression",
+  "drag": "Déplacez les points de contrôle ou modifiez leurs coordonnées.",
+  "time": "Temps",
+  "progress": "Progression",
+  "presets": "Préréglages",
+  "first": "Premier point de contrôle",
+  "second": "Deuxième point de contrôle",
+  "invalid": "Saisissez des nombres décimaux. Les valeurs X doivent être comprises entre 0 et 1.",
+  "value": "Valeur CSS",
+  "copy": "Copier",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "preview": "Aperçu du mouvement",
+  "play": "Lire",
+  "custom": "Votre courbe",
+  "linear": "Linéaire"
+}

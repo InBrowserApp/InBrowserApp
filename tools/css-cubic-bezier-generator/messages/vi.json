@@ -1,0 +1,18 @@
+{
+  "curve": "Đường cong easing",
+  "drag": "Kéo các điểm điều khiển hoặc sửa tọa độ.",
+  "time": "Thời gian",
+  "progress": "Tiến độ",
+  "presets": "Mẫu có sẵn",
+  "first": "Điểm điều khiển thứ nhất",
+  "second": "Điểm điều khiển thứ hai",
+  "invalid": "Nhập số thập phân. Giá trị X phải nằm giữa 0 và 1.",
+  "value": "Giá trị CSS",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép không thành công",
+  "preview": "Xem trước chuyển động",
+  "play": "Phát",
+  "custom": "Đường cong của bạn",
+  "linear": "Tuyến tính"
+}

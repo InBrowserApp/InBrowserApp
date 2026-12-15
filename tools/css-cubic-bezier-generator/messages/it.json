@@ -1,0 +1,18 @@
+{
+  "curve": "Curva di andamento",
+  "drag": "Trascina i punti di controllo o modifica le coordinate.",
+  "time": "Tempo",
+  "progress": "Avanzamento",
+  "presets": "Predefiniti",
+  "first": "Primo punto di controllo",
+  "second": "Secondo punto di controllo",
+  "invalid": "Inserisci numeri decimali. I valori X devono essere compresi tra 0 e 1.",
+  "value": "Valore CSS",
+  "copy": "Copia",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "preview": "Anteprima del movimento",
+  "play": "Riproduci",
+  "custom": "La tua curva",
+  "linear": "Lineare"
+}

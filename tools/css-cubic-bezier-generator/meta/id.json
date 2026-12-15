@@ -1,0 +1,4 @@
+{
+  "name": "Generator Kurva Bézier Kubik CSS",
+  "description": "Seret dua titik kontrol atau ubah koordinatnya untuk membuat kurva easing CSS cubic-bezier(). Bandingkan dengan gerak linear dan salin nilai CSS."
+}

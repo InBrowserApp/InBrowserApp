@@ -1,0 +1,18 @@
+{
+  "curve": "Geçiş eğrisi",
+  "drag": "Kontrol noktalarını sürükleyin veya koordinatlarını düzenleyin.",
+  "time": "Zaman",
+  "progress": "İlerleme",
+  "presets": "Hazır ayarlar",
+  "first": "Birinci kontrol noktası",
+  "second": "İkinci kontrol noktası",
+  "invalid": "Ondalık sayılar girin. X değerleri 0 ile 1 arasında olmalıdır.",
+  "value": "CSS değeri",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "preview": "Hareket önizlemesi",
+  "play": "Oynat",
+  "custom": "Eğriniz",
+  "linear": "Doğrusal"
+}
