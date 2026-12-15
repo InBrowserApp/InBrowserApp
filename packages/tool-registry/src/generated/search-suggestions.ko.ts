@@ -3038,6 +3038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "time",
+    name: "배속 재생 시간 계산기",
+    slug: "playback-speed-calculator",
+  },
+  {
     category: "image",
     name: "그래프 데이터 추출",
     slug: "plot-digitizer",

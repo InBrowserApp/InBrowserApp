@@ -1,0 +1,19 @@
+{
+  "duration": "原始長度",
+  "hours": "小時",
+  "minutes": "分鐘",
+  "seconds": "秒",
+  "hint": "任一欄皆可貼上 45:30 或 1:20:00。",
+  "speed": "播放速度",
+  "playback": "播放所需時間",
+  "saved": "省下的時間",
+  "added": "多花的時間",
+  "difference": "時間差",
+  "finish": "預計結束時間（現在開始）",
+  "copy": "複製播放時間",
+  "copied": "已複製",
+  "copyFailed": "複製失敗",
+  "clear": "清除",
+  "durationError": "各欄請填 0 或正整數，總時間須大於 0。",
+  "speedError": "請輸入大於 0 的播放速度。"
+}

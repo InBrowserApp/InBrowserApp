@@ -3038,6 +3038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "time",
+    name: "Beräkna uppspelningstid",
+    slug: "playback-speed-calculator",
+  },
+  {
     category: "image",
     name: "Digitalisera diagram",
     slug: "plot-digitizer",

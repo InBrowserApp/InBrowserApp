@@ -80024,6 +80024,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-resizer", "color-picker"],
   },
   {
+    slug: "playback-speed-calculator",
+    category: "time",
+    secondaryCategories: ["video", "audio"],
+    icon: "fast-forward",
+    tags: [
+      "playback speed",
+      "video duration",
+      "watch time",
+      "audiobook speed",
+      "podcast",
+      "listening time",
+      "time saved",
+      "1.5x",
+      "2x",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مدة التشغيل حسب السرعة",
+        description:
+          "احسب مدة مشاهدة فيديو أو الاستماع إلى بودكاست أو كتاب صوتي بسرعة ⁦1.5×⁩ أو ⁦2×⁩ أو أي سرعة أخرى. قارن المدة قبل تغيير السرعة وبعده، واعرف متى ستنتهي إذا بدأت الآن.",
+      },
+      de: {
+        name: "Wiedergabezeit berechnen",
+        description:
+          "Wie lange dauert ein Video, Podcast oder Hörbuch bei 1,5×, 2× oder einem anderen Tempo? Berechne, wie viel Zeit du sparst oder zusätzlich brauchst und wann du fertig bist, wenn du jetzt startest.",
+      },
+      en: {
+        name: "Playback Speed Calculator",
+        description:
+          "Calculate how long a video, podcast or audiobook takes at 1.5×, 2× or any playback speed. See time saved or added and when you’ll finish if you start now.",
+      },
+      es: {
+        name: "Calculadora de velocidad de reproducción",
+        description:
+          "Calcula cuánto dura un video, un pódcast o un audiolibro a 1,5×, 2× o cualquier otra velocidad. Descubre cuánto tiempo ahorras o tardas de más y a qué hora terminarás si empiezas ahora.",
+      },
+      fr: {
+        name: "Calculateur de vitesse de lecture",
+        description:
+          "Calculez la durée d’une vidéo, d’un podcast ou d’un livre audio à 1,5×, 2× ou toute autre vitesse. Consultez le temps gagné ou ajouté et l’heure de fin si vous commencez maintenant.",
+      },
+      he: {
+        name: "מחשבון זמן צפייה והאזנה לפי מהירות",
+        description:
+          "חשבו כמה זמן יימשכו סרטון, פודקאסט או ספר שמע במהירות ⁦1.5×⁩, ⁦2×⁩ או כל מהירות אחרת. בדקו כמה זמן תחסכו או תוסיפו ומתי תסיימו אם תתחילו עכשיו.",
+      },
+      hi: {
+        name: "प्लेबैक स्पीड कैलकुलेटर",
+        description:
+          "1.5×, 2× या अपनी चुनी हुई स्पीड पर वीडियो, पॉडकास्ट या ऑडियोबुक की अवधि निकालें। जानें कि कितना समय बचेगा या बढ़ेगा और अभी शुरू करने पर प्लेबैक कब खत्म होगा।",
+      },
+      id: {
+        name: "Kalkulator Kecepatan Pemutaran",
+        description:
+          "Hitung durasi video, podcast, atau buku audio pada kecepatan 1,5×, 2×, atau kecepatan lain. Lihat waktu yang dihemat atau waktu tambahan serta jam selesai jika Anda mulai sekarang.",
+      },
+      it: {
+        name: "Calcolatore della velocità di riproduzione",
+        description:
+          "Calcola quanto dura un video, un podcast o un audiolibro a 1,5×, 2× o a qualsiasi altra velocità. Scopri quanto tempo risparmi o impieghi in più e a che ora finirai se inizi adesso.",
+      },
+      ja: {
+        name: "倍速再生の時間計算ツール",
+        description:
+          "動画、ポッドキャスト、オーディオブックを1.5倍速や2倍速など、好きな速度で再生したときの所要時間を計算します。通常速度との差や、今から再生した場合の終了時刻もわかります。",
+      },
+      ko: {
+        name: "배속 재생 시간 계산기",
+        description:
+          "동영상, 팟캐스트, 오디오북을 1.5배속이나 2배속 등 원하는 속도로 재생할 때 걸리는 시간을 계산하세요. 절약되는 시간이나 더 걸리는 시간, 지금 시작할 때의 종료 시각도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kelajuan Main Balik",
+        description:
+          "Kira tempoh video, podcast atau buku audio pada kelajuan 1.5×, 2× atau kelajuan lain. Semak masa yang dijimatkan atau masa tambahan serta waktu tamat jika anda mula sekarang.",
+      },
+      nl: {
+        name: "Afspeeltijd berekenen",
+        description:
+          "Bereken hoelang een video, podcast of luisterboek duurt op 1,5×, 2× of een andere snelheid. Bekijk hoeveel tijd je bespaart of extra nodig hebt en wanneer je klaar bent als je nu begint.",
+      },
+      no: {
+        name: "Beregn avspillingstid",
+        description:
+          "Beregn hvor lang tid en video, podkast eller lydbok tar ved 1,5×, 2× eller en annen hastighet. Se hvor mye tid du sparer eller trenger ekstra, og når du er ferdig hvis du starter nå.",
+      },
+      pl: {
+        name: "Kalkulator czasu odtwarzania",
+        description:
+          "Sprawdź, ile potrwa film, podcast lub audiobook przy prędkości 1,5×, 2× lub innej. Porównaj czas odtwarzania i sprawdź, o której skończysz, jeśli zaczniesz teraz.",
+      },
+      pt: {
+        name: "Calculadora de velocidade de reprodução",
+        description:
+          "Calcule quanto dura um vídeo, podcast ou audiolivro a 1,5×, 2× ou qualquer outra velocidade. Veja quanto tempo você economiza ou leva a mais e a que horas vai terminar se começar agora.",
+      },
+      ru: {
+        name: "Калькулятор времени воспроизведения",
+        description:
+          "Рассчитайте длительность видео, подкаста или аудиокниги на скорости 1,5×, 2× или любой другой. Узнайте, как изменится время и когда вы закончите, если начнёте сейчас.",
+      },
+      sv: {
+        name: "Beräkna uppspelningstid",
+        description:
+          "Räkna ut hur lång tid en video, podd eller ljudbok tar vid 1,5×, 2× eller valfri hastighet. Se hur mycket tid du sparar eller behöver extra och när du är klar om du börjar nu.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาเล่นตามความเร็ว",
+        description:
+          "คำนวณเวลาที่ใช้ดูวิดีโอ ฟังพอดแคสต์ หรือฟังหนังสือเสียงที่ความเร็ว 1.5 เท่า 2 เท่า หรือความเร็วที่กำหนดเอง ดูว่าใช้เวลาน้อยลงหรือมากขึ้นเท่าไร และถ้าเริ่มตอนนี้จะจบกี่โมง",
+      },
+      tr: {
+        name: "Oynatma Süresi Hesaplayıcı",
+        description:
+          "Bir videonun, podcast’in veya sesli kitabın 1,5×, 2× ya da seçtiğiniz hızda ne kadar süreceğini hesaplayın. Süre farkını ve şimdi başlarsanız kaçta bitireceğinizi görün.",
+      },
+      vi: {
+        name: "Tính thời lượng theo tốc độ phát",
+        description:
+          "Tính thời gian xem video, nghe podcast hoặc sách nói ở tốc độ 1,5×, 2× hay bất kỳ tốc độ nào. Xem thời gian tiết kiệm được hoặc tăng thêm và giờ kết thúc nếu bắt đầu ngay.",
+      },
+      "zh-CN": {
+        name: "倍速播放时长计算器",
+        description:
+          "计算视频、播客或有声书在 1.5 倍速、2 倍速或自定义倍速下的播放时长，查看能省下或多花多少时间，以及现在开始播放会在几点结束。",
+      },
+      "zh-TW": {
+        name: "倍速播放時間計算機",
+        description:
+          "計算影片、Podcast 或有聲書以 1.5 倍速、2 倍速或自訂速度播放需要多久，看看能省下或多花多少時間，以及現在開始播放會在幾點結束。",
+      },
+    },
+    relatedGroups: ["time-calculations"],
+    relatedTools: [
+      "time-adder",
+      "video-speed-changer",
+      "audio-speed-changer",
+      "timer",
+    ],
+  },
+  {
     slug: "plot-digitizer",
     category: "image",
     secondaryCategories: ["math"],
@@ -194961,6 +195102,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["image-dimensions"],
     relatedTools: ["image-resizer", "color-picker"],
+  },
+  "playback-speed-calculator": {
+    slug: "playback-speed-calculator",
+    category: "time",
+    secondaryCategories: ["video", "audio"],
+    icon: "fast-forward",
+    tags: [
+      "playback speed",
+      "video duration",
+      "watch time",
+      "audiobook speed",
+      "podcast",
+      "listening time",
+      "time saved",
+      "1.5x",
+      "2x",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مدة التشغيل حسب السرعة",
+        description:
+          "احسب مدة مشاهدة فيديو أو الاستماع إلى بودكاست أو كتاب صوتي بسرعة ⁦1.5×⁩ أو ⁦2×⁩ أو أي سرعة أخرى. قارن المدة قبل تغيير السرعة وبعده، واعرف متى ستنتهي إذا بدأت الآن.",
+      },
+      de: {
+        name: "Wiedergabezeit berechnen",
+        description:
+          "Wie lange dauert ein Video, Podcast oder Hörbuch bei 1,5×, 2× oder einem anderen Tempo? Berechne, wie viel Zeit du sparst oder zusätzlich brauchst und wann du fertig bist, wenn du jetzt startest.",
+      },
+      en: {
+        name: "Playback Speed Calculator",
+        description:
+          "Calculate how long a video, podcast or audiobook takes at 1.5×, 2× or any playback speed. See time saved or added and when you’ll finish if you start now.",
+      },
+      es: {
+        name: "Calculadora de velocidad de reproducción",
+        description:
+          "Calcula cuánto dura un video, un pódcast o un audiolibro a 1,5×, 2× o cualquier otra velocidad. Descubre cuánto tiempo ahorras o tardas de más y a qué hora terminarás si empiezas ahora.",
+      },
+      fr: {
+        name: "Calculateur de vitesse de lecture",
+        description:
+          "Calculez la durée d’une vidéo, d’un podcast ou d’un livre audio à 1,5×, 2× ou toute autre vitesse. Consultez le temps gagné ou ajouté et l’heure de fin si vous commencez maintenant.",
+      },
+      he: {
+        name: "מחשבון זמן צפייה והאזנה לפי מהירות",
+        description:
+          "חשבו כמה זמן יימשכו סרטון, פודקאסט או ספר שמע במהירות ⁦1.5×⁩, ⁦2×⁩ או כל מהירות אחרת. בדקו כמה זמן תחסכו או תוסיפו ומתי תסיימו אם תתחילו עכשיו.",
+      },
+      hi: {
+        name: "प्लेबैक स्पीड कैलकुलेटर",
+        description:
+          "1.5×, 2× या अपनी चुनी हुई स्पीड पर वीडियो, पॉडकास्ट या ऑडियोबुक की अवधि निकालें। जानें कि कितना समय बचेगा या बढ़ेगा और अभी शुरू करने पर प्लेबैक कब खत्म होगा।",
+      },
+      id: {
+        name: "Kalkulator Kecepatan Pemutaran",
+        description:
+          "Hitung durasi video, podcast, atau buku audio pada kecepatan 1,5×, 2×, atau kecepatan lain. Lihat waktu yang dihemat atau waktu tambahan serta jam selesai jika Anda mulai sekarang.",
+      },
+      it: {
+        name: "Calcolatore della velocità di riproduzione",
+        description:
+          "Calcola quanto dura un video, un podcast o un audiolibro a 1,5×, 2× o a qualsiasi altra velocità. Scopri quanto tempo risparmi o impieghi in più e a che ora finirai se inizi adesso.",
+      },
+      ja: {
+        name: "倍速再生の時間計算ツール",
+        description:
+          "動画、ポッドキャスト、オーディオブックを1.5倍速や2倍速など、好きな速度で再生したときの所要時間を計算します。通常速度との差や、今から再生した場合の終了時刻もわかります。",
+      },
+      ko: {
+        name: "배속 재생 시간 계산기",
+        description:
+          "동영상, 팟캐스트, 오디오북을 1.5배속이나 2배속 등 원하는 속도로 재생할 때 걸리는 시간을 계산하세요. 절약되는 시간이나 더 걸리는 시간, 지금 시작할 때의 종료 시각도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kelajuan Main Balik",
+        description:
+          "Kira tempoh video, podcast atau buku audio pada kelajuan 1.5×, 2× atau kelajuan lain. Semak masa yang dijimatkan atau masa tambahan serta waktu tamat jika anda mula sekarang.",
+      },
+      nl: {
+        name: "Afspeeltijd berekenen",
+        description:
+          "Bereken hoelang een video, podcast of luisterboek duurt op 1,5×, 2× of een andere snelheid. Bekijk hoeveel tijd je bespaart of extra nodig hebt en wanneer je klaar bent als je nu begint.",
+      },
+      no: {
+        name: "Beregn avspillingstid",
+        description:
+          "Beregn hvor lang tid en video, podkast eller lydbok tar ved 1,5×, 2× eller en annen hastighet. Se hvor mye tid du sparer eller trenger ekstra, og når du er ferdig hvis du starter nå.",
+      },
+      pl: {
+        name: "Kalkulator czasu odtwarzania",
+        description:
+          "Sprawdź, ile potrwa film, podcast lub audiobook przy prędkości 1,5×, 2× lub innej. Porównaj czas odtwarzania i sprawdź, o której skończysz, jeśli zaczniesz teraz.",
+      },
+      pt: {
+        name: "Calculadora de velocidade de reprodução",
+        description:
+          "Calcule quanto dura um vídeo, podcast ou audiolivro a 1,5×, 2× ou qualquer outra velocidade. Veja quanto tempo você economiza ou leva a mais e a que horas vai terminar se começar agora.",
+      },
+      ru: {
+        name: "Калькулятор времени воспроизведения",
+        description:
+          "Рассчитайте длительность видео, подкаста или аудиокниги на скорости 1,5×, 2× или любой другой. Узнайте, как изменится время и когда вы закончите, если начнёте сейчас.",
+      },
+      sv: {
+        name: "Beräkna uppspelningstid",
+        description:
+          "Räkna ut hur lång tid en video, podd eller ljudbok tar vid 1,5×, 2× eller valfri hastighet. Se hur mycket tid du sparar eller behöver extra och när du är klar om du börjar nu.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาเล่นตามความเร็ว",
+        description:
+          "คำนวณเวลาที่ใช้ดูวิดีโอ ฟังพอดแคสต์ หรือฟังหนังสือเสียงที่ความเร็ว 1.5 เท่า 2 เท่า หรือความเร็วที่กำหนดเอง ดูว่าใช้เวลาน้อยลงหรือมากขึ้นเท่าไร และถ้าเริ่มตอนนี้จะจบกี่โมง",
+      },
+      tr: {
+        name: "Oynatma Süresi Hesaplayıcı",
+        description:
+          "Bir videonun, podcast’in veya sesli kitabın 1,5×, 2× ya da seçtiğiniz hızda ne kadar süreceğini hesaplayın. Süre farkını ve şimdi başlarsanız kaçta bitireceğinizi görün.",
+      },
+      vi: {
+        name: "Tính thời lượng theo tốc độ phát",
+        description:
+          "Tính thời gian xem video, nghe podcast hoặc sách nói ở tốc độ 1,5×, 2× hay bất kỳ tốc độ nào. Xem thời gian tiết kiệm được hoặc tăng thêm và giờ kết thúc nếu bắt đầu ngay.",
+      },
+      "zh-CN": {
+        name: "倍速播放时长计算器",
+        description:
+          "计算视频、播客或有声书在 1.5 倍速、2 倍速或自定义倍速下的播放时长，查看能省下或多花多少时间，以及现在开始播放会在几点结束。",
+      },
+      "zh-TW": {
+        name: "倍速播放時間計算機",
+        description:
+          "計算影片、Podcast 或有聲書以 1.5 倍速、2 倍速或自訂速度播放需要多久，看看能省下或多花多少時間，以及現在開始播放會在幾點結束。",
+      },
+    },
+    relatedGroups: ["time-calculations"],
+    relatedTools: [
+      "time-adder",
+      "video-speed-changer",
+      "audio-speed-changer",
+      "timer",
+    ],
   },
   "plot-digitizer": {
     slug: "plot-digitizer",

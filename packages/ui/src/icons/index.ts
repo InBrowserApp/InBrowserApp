@@ -76,6 +76,7 @@ export {
   Eraser,
   Eye,
   EyeOff,
+  FastForward,
   Flag,
   Maximize2,
   Minimize2,

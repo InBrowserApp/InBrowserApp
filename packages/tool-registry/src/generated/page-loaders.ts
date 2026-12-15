@@ -750,6 +750,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pixel-art-editor": () => import("@tool/pixel-art-editor/page"),
   "placeholder-image-generator": () =>
     import("@tool/placeholder-image-generator/page"),
+  "playback-speed-calculator": () =>
+    import("@tool/playback-speed-calculator/page"),
   "plot-digitizer": () => import("@tool/plot-digitizer/page"),
   "ply-to-stl-obj-converter": () =>
     import("@tool/ply-to-stl-obj-converter/page"),

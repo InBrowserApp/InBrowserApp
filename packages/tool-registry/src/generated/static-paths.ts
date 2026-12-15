@@ -55846,6 +55846,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "playback-speed-calculator",
+    language: "ar",
+  },
+  {
+    slug: "playback-speed-calculator",
+    language: "de",
+  },
+  {
+    slug: "playback-speed-calculator",
+    language: "en",
+  },
+  {
+    slug: "playback-speed-calculator",
+    language: "es",
+  },
+  {
+    slug: "playback-speed-calculator",
+    language: "fr",
+  },
+  {
+    slug: "playback-speed-calculator",
+    language: "he",
+  },
+  {
+    slug: "playback-speed-calculator",
+    language: "hi",
+  },
+  {
+    slug: "playback-speed-calculator",
+    language: "id",
+  },
+  {
+    slug: "playback-speed-calculator",
+    language: "it",
+  },
+  {
+    slug: "playback-speed-calculator",
+    language: "ja",
+  },
+  {
+    slug: "playback-speed-calculator",
+    language: "ko",
+  },
+  {
+    slug: "playback-speed-calculator",
+    language: "ms",
+  },
+  {
+    slug: "playback-speed-calculator",
+    language: "nl",
+  },
+  {
+    slug: "playback-speed-calculator",
+    language: "no",
+  },
+  {
+    slug: "playback-speed-calculator",
+    language: "pl",
+  },
+  {
+    slug: "playback-speed-calculator",
+    language: "pt",
+  },
+  {
+    slug: "playback-speed-calculator",
+    language: "ru",
+  },
+  {
+    slug: "playback-speed-calculator",
+    language: "sv",
+  },
+  {
+    slug: "playback-speed-calculator",
+    language: "th",
+  },
+  {
+    slug: "playback-speed-calculator",
+    language: "tr",
+  },
+  {
+    slug: "playback-speed-calculator",
+    language: "vi",
+  },
+  {
+    slug: "playback-speed-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "playback-speed-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "plot-digitizer",
     language: "ar",
   },

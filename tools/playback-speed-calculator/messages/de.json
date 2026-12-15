@@ -1,0 +1,19 @@
+{
+  "duration": "Ursprüngliche Dauer",
+  "hours": "Stunden",
+  "minutes": "Minuten",
+  "seconds": "Sekunden",
+  "hint": "Du kannst eine Zeitangabe wie 45:30 oder 1:20:00 in jedes der drei Felder einfügen.",
+  "speed": "Wiedergabegeschwindigkeit",
+  "playback": "Wiedergabezeit",
+  "saved": "Zeitersparnis",
+  "added": "Zusätzliche Zeit",
+  "difference": "Zeitunterschied",
+  "finish": "Endzeit, wenn du jetzt startest",
+  "copy": "Zeit kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "clear": "Leeren",
+  "durationError": "Gib nur ganze Zahlen ein. Die Gesamtdauer muss größer als null sein.",
+  "speedError": "Gib eine Wiedergabegeschwindigkeit größer als null ein."
+}

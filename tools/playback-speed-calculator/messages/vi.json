@@ -1,0 +1,19 @@
+{
+  "duration": "Thời lượng gốc",
+  "hours": "Giờ",
+  "minutes": "Phút",
+  "seconds": "Giây",
+  "hint": "Bạn cũng có thể dán mốc thời gian như 45:30 hoặc 1:20:00 vào bất kỳ ô thời lượng nào.",
+  "speed": "Tốc độ phát",
+  "playback": "Thời lượng phát",
+  "saved": "Thời gian tiết kiệm được",
+  "added": "Thời gian tăng thêm",
+  "difference": "Chênh lệch thời gian",
+  "finish": "Giờ kết thúc nếu bắt đầu ngay",
+  "copy": "Sao chép thời lượng",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không sao chép được",
+  "clear": "Xóa",
+  "durationError": "Nhập số nguyên vào các ô sao cho tổng thời lượng lớn hơn 0.",
+  "speedError": "Nhập tốc độ phát lớn hơn 0."
+}

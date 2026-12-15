@@ -1,0 +1,19 @@
+{
+  "duration": "原始时长",
+  "hours": "小时",
+  "minutes": "分钟",
+  "seconds": "秒",
+  "hint": "任一栏都可粘贴 45:30 或 1:20:00。",
+  "speed": "播放速度",
+  "playback": "播放时长",
+  "saved": "节省时间",
+  "added": "额外用时",
+  "difference": "时长差",
+  "finish": "预计结束时间（现在开始）",
+  "copy": "复制时长",
+  "copied": "已复制",
+  "copyFailed": "复制失败",
+  "clear": "清空",
+  "durationError": "各栏请填非负整数，总时长须大于 0。",
+  "speedError": "请输入大于 0 的播放速度。"
+}

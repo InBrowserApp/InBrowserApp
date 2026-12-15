@@ -1,0 +1,19 @@
+{
+  "duration": "Pierwotny czas trwania",
+  "hours": "Godziny",
+  "minutes": "Minuty",
+  "seconds": "Sekundy",
+  "hint": "W dowolnym polu możesz też wkleić czas, np. 45:30 lub 1:20:00.",
+  "speed": "Prędkość odtwarzania",
+  "playback": "Czas odtwarzania",
+  "saved": "Zaoszczędzony czas",
+  "added": "Dodatkowy czas",
+  "difference": "Różnica czasu",
+  "finish": "Koniec, jeśli zaczniesz teraz",
+  "copy": "Kopiuj czas",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować",
+  "clear": "Wyczyść",
+  "durationError": "Podaj czas trwania większy od zera. Użyj liczb całkowitych.",
+  "speedError": "Podaj prędkość odtwarzania większą od zera."
+}

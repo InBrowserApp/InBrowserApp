@@ -1,0 +1,19 @@
+{
+  "duration": "Durasi asli",
+  "hours": "Jam",
+  "minutes": "Menit",
+  "seconds": "Detik",
+  "hint": "Anda juga bisa menempelkan penanda waktu seperti 45:30 atau 1:20:00 di kolom durasi mana pun.",
+  "speed": "Kecepatan pemutaran",
+  "playback": "Durasi pemutaran",
+  "saved": "Waktu yang dihemat",
+  "added": "Waktu tambahan",
+  "difference": "Selisih waktu",
+  "finish": "Jam selesai jika mulai sekarang",
+  "copy": "Salin durasi",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "clear": "Kosongkan",
+  "durationError": "Gunakan bilangan bulat dengan total durasi lebih dari 0.",
+  "speedError": "Masukkan kecepatan pemutaran yang lebih dari 0."
+}

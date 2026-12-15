@@ -3038,6 +3038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "time",
+    name: "Tính thời lượng theo tốc độ phát",
+    slug: "playback-speed-calculator",
+  },
+  {
     category: "image",
     name: "Số hóa biểu đồ",
     slug: "plot-digitizer",

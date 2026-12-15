@@ -3038,6 +3038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "time",
+    name: "Playback Speed Calculator",
+    slug: "playback-speed-calculator",
+  },
+  {
     category: "image",
     name: "Plot Digitizer",
     slug: "plot-digitizer",
