@@ -209,7 +209,7 @@ export default function RunningPaceCalculator({
           {(["km", "mi"] as const).map((key) => (
             <div
               key={key}
-              className="flex flex-col justify-between rounded-lg bg-muted/60 px-3 py-2.5 [overflow-wrap:anywhere]"
+              className="flex flex-col items-start justify-between rounded-lg bg-muted/60 px-3 py-2.5 [overflow-wrap:anywhere]"
             >
               <div className="text-sm text-muted-foreground">
                 {key === "km" ? m.perKm : m.perMi}
