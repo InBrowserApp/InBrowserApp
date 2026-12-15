@@ -300,7 +300,7 @@ catalog:
   "@types/papaparse": ^5.5.3
   "@types/punycode": ^2.1.4
   "@types/qrcode": ^1.5.6
-  "@types/react": ^19.3.3
+  "@types/react": ^19.3.4
   "@types/react-dom": ^19.3.0
   "@types/turndown": ^5.0.6
   "@vitest/coverage-v8": ^5.1.0
