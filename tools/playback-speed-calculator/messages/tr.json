@@ -1,0 +1,19 @@
+{
+  "duration": "Orijinal süre",
+  "hours": "Saat",
+  "minutes": "Dakika",
+  "seconds": "Saniye",
+  "hint": "Herhangi bir alana 45:30 veya 1:20:00 gibi bir süre de yapıştırabilirsiniz.",
+  "speed": "Oynatma hızı",
+  "playback": "Oynatma süresi",
+  "saved": "Kazanılan süre",
+  "added": "Ek süre",
+  "difference": "Süre farkı",
+  "finish": "Şimdi başlarsanız bitiş saati",
+  "copy": "Süreyi kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı",
+  "clear": "Temizle",
+  "durationError": "Tam sayılarla sıfırdan büyük bir süre girin.",
+  "speedError": "Sıfırdan büyük bir oynatma hızı girin."
+}

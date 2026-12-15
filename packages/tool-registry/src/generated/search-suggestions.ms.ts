@@ -3038,6 +3038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "time",
+    name: "Kalkulator Kelajuan Main Balik",
+    slug: "playback-speed-calculator",
+  },
+  {
     category: "image",
     name: "Pendigitalan Graf",
     slug: "plot-digitizer",

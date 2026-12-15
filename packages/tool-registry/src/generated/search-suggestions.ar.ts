@@ -3038,6 +3038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "time",
+    name: "حاسبة مدة التشغيل حسب السرعة",
+    slug: "playback-speed-calculator",
+  },
+  {
     category: "image",
     name: "رقمنة الرسوم البيانية",
     slug: "plot-digitizer",

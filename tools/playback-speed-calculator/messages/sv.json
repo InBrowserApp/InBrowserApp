@@ -1,0 +1,19 @@
+{
+  "duration": "Ursprunglig längd",
+  "hours": "Timmar",
+  "minutes": "Minuter",
+  "seconds": "Sekunder",
+  "hint": "Du kan också klistra in en tid som 45:30 eller 1:20:00 i valfritt tidsfält.",
+  "speed": "Uppspelningshastighet",
+  "playback": "Uppspelningstid",
+  "saved": "Sparad tid",
+  "added": "Extra tid",
+  "difference": "Tidsskillnad",
+  "finish": "Sluttid om du börjar nu",
+  "copy": "Kopiera tid",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera",
+  "clear": "Rensa",
+  "durationError": "Ange bara heltal. Den totala tiden måste vara längre än noll sekunder.",
+  "speedError": "Ange en uppspelningshastighet större än noll."
+}

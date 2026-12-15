@@ -1,0 +1,19 @@
+{
+  "duration": "Tempoh asal",
+  "hours": "Jam",
+  "minutes": "Minit",
+  "seconds": "Saat",
+  "hint": "Anda juga boleh menampal cap masa seperti 45:30 atau 1:20:00 dalam mana-mana ruangan tempoh.",
+  "speed": "Kelajuan main balik",
+  "playback": "Tempoh main balik",
+  "saved": "Masa yang dijimatkan",
+  "added": "Masa tambahan",
+  "difference": "Beza masa",
+  "finish": "Waktu tamat jika mula sekarang",
+  "copy": "Salin tempoh",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin",
+  "clear": "Kosongkan",
+  "durationError": "Gunakan nombor bulat dengan jumlah tempoh melebihi 0.",
+  "speedError": "Masukkan kelajuan main balik yang melebihi 0."
+}

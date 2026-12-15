@@ -3038,6 +3038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "time",
+    name: "เครื่องคำนวณเวลาเล่นตามความเร็ว",
+    slug: "playback-speed-calculator",
+  },
+  {
     category: "image",
     name: "แปลงกราฟเป็นข้อมูล",
     slug: "plot-digitizer",

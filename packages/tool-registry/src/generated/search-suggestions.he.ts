@@ -3038,6 +3038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "time",
+    name: "מחשבון זמן צפייה והאזנה לפי מהירות",
+    slug: "playback-speed-calculator",
+  },
+  {
     category: "image",
     name: "חילוץ נתונים מגרפים",
     slug: "plot-digitizer",

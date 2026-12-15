@@ -1,0 +1,19 @@
+{
+  "duration": "Opprinnelig varighet",
+  "hours": "Timer",
+  "minutes": "Minutter",
+  "seconds": "Sekunder",
+  "hint": "Du kan også lime inn en tid som 45:30 eller 1:20:00 i et av de tre tidsfeltene.",
+  "speed": "Avspillingshastighet",
+  "playback": "Avspillingstid",
+  "saved": "Tid spart",
+  "added": "Ekstra tid",
+  "difference": "Tidsforskjell",
+  "finish": "Sluttid hvis du starter nå",
+  "copy": "Kopier tid",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere",
+  "clear": "Tøm",
+  "durationError": "Bruk hele tall. Den samlede varigheten må være over null sekunder.",
+  "speedError": "Oppgi en avspillingshastighet større enn null."
+}

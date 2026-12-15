@@ -3038,6 +3038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "placeholder-image-generator",
   },
   {
+    category: "time",
+    name: "倍速播放時間計算機",
+    slug: "playback-speed-calculator",
+  },
+  {
     category: "image",
     name: "圖表資料擷取",
     slug: "plot-digitizer",

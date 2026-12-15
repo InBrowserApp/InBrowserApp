@@ -1,0 +1,19 @@
+{
+  "duration": "Original duration",
+  "hours": "Hours",
+  "minutes": "Minutes",
+  "seconds": "Seconds",
+  "hint": "Paste 45:30 or 1:20:00 into any duration field.",
+  "speed": "Playback speed",
+  "playback": "Playback time",
+  "saved": "Time saved",
+  "added": "Extra time",
+  "difference": "Time difference",
+  "finish": "Finish if you start now",
+  "copy": "Copy time",
+  "copied": "Copied",
+  "copyFailed": "Copy failed",
+  "clear": "Clear",
+  "durationError": "Enter a duration above zero using whole numbers.",
+  "speedError": "Enter a playback speed greater than zero."
+}

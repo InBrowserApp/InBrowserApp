@@ -1,0 +1,19 @@
+{
+  "duration": "Oorspronkelijke duur",
+  "hours": "Uren",
+  "minutes": "Minuten",
+  "seconds": "Seconden",
+  "hint": "Je kunt ook een tijd zoals 45:30 of 1:20:00 in een van de drie velden plakken.",
+  "speed": "Afspeelsnelheid",
+  "playback": "Afspeeltijd",
+  "saved": "Bespaarde tijd",
+  "added": "Extra tijd",
+  "difference": "Tijdsverschil",
+  "finish": "Eindtijd als je nu begint",
+  "copy": "Tijd kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt",
+  "clear": "Wissen",
+  "durationError": "Vul alleen hele getallen in. De totale duur moet groter zijn dan nul.",
+  "speedError": "Vul een afspeelsnelheid groter dan nul in."
+}

@@ -1,0 +1,19 @@
+{
+  "duration": "Duración original",
+  "hours": "Horas",
+  "minutes": "Minutos",
+  "seconds": "Segundos",
+  "hint": "También puedes pegar una duración como 45:30 o 1:20:00 en cualquiera de los tres campos.",
+  "speed": "Velocidad de reproducción",
+  "playback": "Tiempo de reproducción",
+  "saved": "Tiempo ahorrado",
+  "added": "Tiempo extra",
+  "difference": "Diferencia de tiempo",
+  "finish": "Hora de fin si empiezas ahora",
+  "copy": "Copiar duración",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar",
+  "clear": "Borrar",
+  "durationError": "Introduce una duración mayor que cero con números enteros.",
+  "speedError": "Introduce una velocidad de reproducción mayor que cero."
+}
