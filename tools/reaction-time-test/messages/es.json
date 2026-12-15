@@ -1,0 +1,16 @@
+{
+  "start": "Iniciar test",
+  "instruction": "Haz clic, toca o pulsa Espacio cuando aparezca el rayo.",
+  "wait": "Espera al rayo…",
+  "go": "¡Ahora!",
+  "early": "Demasiado pronto",
+  "paused": "Intento interrumpido",
+  "retry": "Volver a intentar",
+  "next": "Siguiente intento",
+  "again": "Iniciar una nueva serie",
+  "trials": "Intentos",
+  "median": "Mediana",
+  "best": "Más rápido",
+  "reset": "Reiniciar",
+  "unit": "ms"
+}

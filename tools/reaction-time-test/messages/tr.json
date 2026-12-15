@@ -1,0 +1,16 @@
+{
+  "start": "Testi başlat",
+  "instruction": "Şimşek göründüğünde tıklayın, dokunun veya Boşluk tuşuna basın.",
+  "wait": "Şimşeği bekleyin…",
+  "go": "Şimdi!",
+  "early": "Çok erken",
+  "paused": "Deneme kesintiye uğradı",
+  "retry": "Tekrar dene",
+  "next": "Sonraki deneme",
+  "again": "Yeni seri başlat",
+  "trials": "Denemeler",
+  "median": "Medyan",
+  "best": "En hızlı",
+  "reset": "Sıfırla",
+  "unit": "ms"
+}

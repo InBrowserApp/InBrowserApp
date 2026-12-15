@@ -1,0 +1,16 @@
+{
+  "start": "Starta test",
+  "instruction": "Klicka, tryck eller tryck på mellanslag när blixtsymbolen visas.",
+  "wait": "Vänta på blixten …",
+  "go": "Nu!",
+  "early": "För tidigt",
+  "paused": "Försöket avbröts",
+  "retry": "Försök igen",
+  "next": "Nästa försök",
+  "again": "Starta en ny omgång",
+  "trials": "Försök",
+  "median": "Median",
+  "best": "Snabbast",
+  "reset": "Återställ",
+  "unit": "ms"
+}

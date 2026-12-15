@@ -1,0 +1,16 @@
+{
+  "start": "Start test",
+  "instruction": "Klikk, trykk eller trykk mellomrom når lynsymbolet vises.",
+  "wait": "Vent på lynet …",
+  "go": "Nå!",
+  "early": "For tidlig",
+  "paused": "Forsøket ble avbrutt",
+  "retry": "Prøv igjen",
+  "next": "Neste forsøk",
+  "again": "Start en ny serie",
+  "trials": "Forsøk",
+  "median": "Median",
+  "best": "Raskeste",
+  "reset": "Nullstill",
+  "unit": "ms"
+}

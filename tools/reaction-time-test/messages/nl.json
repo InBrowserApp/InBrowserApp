@@ -1,0 +1,16 @@
+{
+  "start": "Test starten",
+  "instruction": "Klik, tik of druk op de spatiebalk zodra de bliksemschicht verschijnt.",
+  "wait": "Wacht op de bliksemschicht …",
+  "go": "Nu!",
+  "early": "Te vroeg",
+  "paused": "Poging onderbroken",
+  "retry": "Opnieuw proberen",
+  "next": "Volgende poging",
+  "again": "Nieuwe reeks starten",
+  "trials": "Pogingen",
+  "median": "Mediaan",
+  "best": "Snelste",
+  "reset": "Resetten",
+  "unit": "ms"
+}

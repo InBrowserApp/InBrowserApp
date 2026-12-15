@@ -62102,6 +62102,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "reaction-time-test",
+    language: "ar",
+  },
+  {
+    slug: "reaction-time-test",
+    language: "de",
+  },
+  {
+    slug: "reaction-time-test",
+    language: "en",
+  },
+  {
+    slug: "reaction-time-test",
+    language: "es",
+  },
+  {
+    slug: "reaction-time-test",
+    language: "fr",
+  },
+  {
+    slug: "reaction-time-test",
+    language: "he",
+  },
+  {
+    slug: "reaction-time-test",
+    language: "hi",
+  },
+  {
+    slug: "reaction-time-test",
+    language: "id",
+  },
+  {
+    slug: "reaction-time-test",
+    language: "it",
+  },
+  {
+    slug: "reaction-time-test",
+    language: "ja",
+  },
+  {
+    slug: "reaction-time-test",
+    language: "ko",
+  },
+  {
+    slug: "reaction-time-test",
+    language: "ms",
+  },
+  {
+    slug: "reaction-time-test",
+    language: "nl",
+  },
+  {
+    slug: "reaction-time-test",
+    language: "no",
+  },
+  {
+    slug: "reaction-time-test",
+    language: "pl",
+  },
+  {
+    slug: "reaction-time-test",
+    language: "pt",
+  },
+  {
+    slug: "reaction-time-test",
+    language: "ru",
+  },
+  {
+    slug: "reaction-time-test",
+    language: "sv",
+  },
+  {
+    slug: "reaction-time-test",
+    language: "th",
+  },
+  {
+    slug: "reaction-time-test",
+    language: "tr",
+  },
+  {
+    slug: "reaction-time-test",
+    language: "vi",
+  },
+  {
+    slug: "reaction-time-test",
+    language: "zh-CN",
+  },
+  {
+    slug: "reaction-time-test",
+    language: "zh-TW",
+  },
+  {
     slug: "refresh-rate-test",
     language: "ar",
   },

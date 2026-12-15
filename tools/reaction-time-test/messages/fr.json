@@ -1,0 +1,16 @@
+{
+  "start": "Démarrer le test",
+  "instruction": "Cliquez, touchez ou appuyez sur Espace lorsque l’éclair apparaît.",
+  "wait": "Attendez l’éclair…",
+  "go": "Maintenant !",
+  "early": "Trop tôt",
+  "paused": "Essai interrompu",
+  "retry": "Réessayer",
+  "next": "Essai suivant",
+  "again": "Commencer une nouvelle série",
+  "trials": "Essais",
+  "median": "Médiane",
+  "best": "Plus rapide",
+  "reset": "Réinitialiser",
+  "unit": "ms"
+}
