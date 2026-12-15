@@ -13,7 +13,7 @@
   "covered": "Ditt sparade belopp och den beräknade räntan täcker målet.",
   "goalError": "Ange ett mål större än noll.",
   "amountError": "Ange icke-negativa belopp med högst 12 heltalssiffror och 2 decimaler.",
-  "rateError": "Ange en ränta från 0 till 100 % med högst 4 decimaler.",
+  "rateError": "Ange en ränta från 0 till 100 % med högst 4 decimaler. Till exempel 4,25.",
   "timeError": "Ange hela, icke-negativa år och månader som tillsammans är 1 till 1 200 månader.",
   "invalid": "Ange ett tal utan valutasymboler, procenttecken eller exponenter.",
   "copy": "Kopiera månadsbelopp",

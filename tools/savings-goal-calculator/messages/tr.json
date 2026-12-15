@@ -13,7 +13,7 @@
   "covered": "Mevcut birikiminiz ve öngörülen faiz hedefi karşılıyor.",
   "goalError": "Sıfırdan büyük bir hedef girin.",
   "amountError": "En fazla 12 tam sayı ve 2 ondalık basamaklı, negatif olmayan tutarlar kullanın.",
-  "rateError": "En fazla 4 ondalık basamakla %0 ile %100 arasında bir oran girin.",
+  "rateError": "En fazla 4 ondalık basamakla %0 ile %100 arasında bir oran girin. Örneğin 4,25.",
   "timeError": "Toplamı 1 ile 1.200 ay arasında olan, negatif olmayan tam yıl ve ay girin.",
   "invalid": "Para birimi simgesi, yüzde işareti veya üs içermeyen bir sayı girin.",
   "copy": "Aylık tutarı kopyala",

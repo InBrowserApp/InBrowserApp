@@ -244,7 +244,10 @@ function parseWithSyntax(
 function parseDecimalText(
   raw: string,
   locale = "en",
-  { allowOutOfRange = false }: { allowOutOfRange?: boolean } = {}
+  {
+    allowOutOfRange = false,
+    allowGrouping = true,
+  }: { allowOutOfRange?: boolean; allowGrouping?: boolean } = {}
 ): DecimalTextResult {
   const trimmed = raw.trim()
 
@@ -259,6 +262,7 @@ function parseDecimalText(
   }
 
   for (const syntax of localeSyntaxes(locale)) {
+    if (!allowGrouping && trimmed.includes(syntax.group)) continue
     const value = parseWithSyntax(trimmed, syntax)
 
     if (

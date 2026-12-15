@@ -13,7 +13,7 @@
   "covered": "Suas economias atuais e os juros projetados cobrem a meta.",
   "goalError": "Digite uma meta maior que zero.",
   "amountError": "Use valores não negativos com até 12 algarismos inteiros e 2 casas decimais.",
-  "rateError": "Digite uma taxa de 0 a 100% com até 4 casas decimais.",
+  "rateError": "Digite uma taxa de 0 a 100% com até 4 casas decimais. Por exemplo, 4,25.",
   "timeError": "Use anos e meses inteiros não negativos que totalizem de 1 a 1.200 meses.",
   "invalid": "Digite um número sem símbolos monetários, sinais de porcentagem ou expoentes.",
   "copy": "Copiar valor mensal",

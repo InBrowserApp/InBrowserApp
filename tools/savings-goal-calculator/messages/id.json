@@ -13,7 +13,7 @@
   "covered": "Tabungan saat ini dan perkiraan bunga sudah mencakup target.",
   "goalError": "Masukkan target lebih dari nol.",
   "amountError": "Gunakan jumlah nonnegatif dengan maksimal 12 digit bulat dan 2 desimal.",
-  "rateError": "Masukkan suku bunga 0 hingga 100% dengan maksimal 4 desimal.",
+  "rateError": "Masukkan suku bunga 0 hingga 100% dengan maksimal 4 desimal. Contohnya 4,25.",
   "timeError": "Gunakan tahun dan bulan bulat nonnegatif dengan total 1 hingga 1.200 bulan.",
   "invalid": "Masukkan angka tanpa simbol mata uang, tanda persen, atau notasi eksponen.",
   "copy": "Salin jumlah bulanan",

@@ -133,3 +133,13 @@ describe("parseDecimalText", () => {
     })
   })
 })
+
+test("can disable grouping without changing localized decimal parsing", () => {
+  const options = { allowGrouping: false }
+  expect(parseDecimalText("0,025.1", "en", options).kind).toBe("invalid")
+  expect(parseDecimalText("٠٬٠٢٥", "ar", options).kind).toBe("invalid")
+  expect(parseDecimalText("٠٫٠٢٥", "ar", options)).toEqual({
+    kind: "valid",
+    value: "0.025",
+  })
+})

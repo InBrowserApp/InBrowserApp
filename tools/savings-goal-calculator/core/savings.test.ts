@@ -81,3 +81,10 @@ test("accepts localized amounts and gives field errors without stale results", (
   expect(plan({ years: "", months: "0" }).errors.months).toBe("timeError")
   expect(plan({ years: "", months: "-1" }).errors.months).toBe("timeError")
 })
+
+test("does not misread a decimal rate as a grouped integer", () => {
+  expect(plan({ rate: "0,025" }).result).toBeNull()
+  expect(plan({ rate: "0.025" }, "de").result).toBeNull()
+  expect(plan({ rate: "0.025" }).result?.monthly).toBe("333.22")
+  expect(plan({ rate: "0,025" }, "de").result?.monthly).toBe("333,22")
+})

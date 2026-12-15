@@ -13,7 +13,7 @@
   "covered": "Simpanan semasa dan anggaran faedah sudah memenuhi matlamat.",
   "goalError": "Masukkan matlamat lebih daripada sifar.",
   "amountError": "Gunakan amaun bukan negatif dengan sehingga 12 digit bulat dan 2 tempat perpuluhan.",
-  "rateError": "Masukkan kadar 0 hingga 100% dengan sehingga 4 tempat perpuluhan.",
+  "rateError": "Masukkan kadar 0 hingga 100% dengan sehingga 4 tempat perpuluhan. Contohnya 4.25.",
   "timeError": "Gunakan tahun dan bulan bulat bukan negatif dengan jumlah 1 hingga 1,200 bulan.",
   "invalid": "Masukkan nombor tanpa simbol mata wang, tanda peratus atau tatatanda eksponen.",
   "copy": "Salin amaun bulanan",

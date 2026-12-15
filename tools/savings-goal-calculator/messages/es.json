@@ -13,7 +13,7 @@
   "covered": "Tus ahorros actuales y el interés previsto cubren el objetivo.",
   "goalError": "Introduce un objetivo mayor que cero.",
   "amountError": "Usa importes no negativos con hasta 12 cifras enteras y 2 decimales.",
-  "rateError": "Introduce una tasa de 0 a 100 % con hasta 4 decimales.",
+  "rateError": "Introduce una tasa de 0 a 100 % con hasta 4 decimales. Por ejemplo, 4,25.",
   "timeError": "Usa años y meses enteros no negativos que sumen entre 1 y 1.200 meses.",
   "invalid": "Introduce un número sin símbolos monetarios, signos de porcentaje ni exponentes.",
   "copy": "Copiar importe mensual",

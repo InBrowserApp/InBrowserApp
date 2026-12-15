@@ -15,9 +15,11 @@ export function calculate(input: Record<Field, string>, lang: string) {
   function read(key: Field, places: number, maximum: number, error: ErrorKey) {
     const text = input[key].trim().replaceAll("−", "-")
     if (!text) return 0n
-    const parsed = /[eE]/.test(text) ? null : parseDecimalText(text, lang)
+    const parsed = /[eE]/.test(text)
+      ? null
+      : parseDecimalText(text, lang, { allowGrouping: key !== "rate" })
     if (parsed?.kind !== "valid") {
-      errors[key] = "invalid"
+      errors[key] = key === "rate" ? "rateError" : "invalid"
       return 0n
     }
     const [whole, fraction = ""] = parsed.value.split(".")
@@ -52,11 +54,9 @@ export function calculate(input: Record<Field, string>, lang: string) {
   // Keep both growth factors over a shared denominator. Exact cents avoid
   // rounding a deposit up by another cent at an exact annuity boundary.
   const scale = 1200n * 10000n // annual percent with four fractional digits
-  const denominator = scale ** n
-  const growth = (scale + rate) ** n
-  const annuity = rate
-    ? ((growth - denominator) * scale) / rate
-    : n * denominator
+  const denominator = rate ? scale ** n : 1n
+  const growth = rate ? (scale + rate) ** n : 1n
+  const annuity = rate ? ((growth - denominator) * scale) / rate : n
   const gap = goal * denominator - start * growth
   const monthly = gap > 0n ? (gap + annuity - 1n) / annuity : 0n
   const deposits = monthly * n
