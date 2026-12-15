@@ -92938,6 +92938,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "savings-goal-calculator",
+    category: "finance",
+    icon: "piggy-bank",
+    tags: [
+      "savings goal",
+      "monthly savings",
+      "savings target",
+      "monthly deposit",
+      "savings plan",
+      "compound interest",
+      "emergency fund",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة هدف الادخار",
+        description:
+          "اعرف المبلغ الذي تدخره شهريًا لتحقيق هدفك. أدخل مدخراتك الحالية والمدة ومعدل الفائدة لعرض الإيداعات والفائدة والرصيد النهائي.",
+      },
+      de: {
+        name: "Sparziel-Rechner",
+        description:
+          "Berechne, wie viel du monatlich für dein Sparziel zurücklegen musst. Gib Erspartes, Zeitraum und Zinssatz ein und sieh Einzahlungen, Zinsen und Endbetrag.",
+      },
+      en: {
+        name: "Savings Goal Calculator",
+        description:
+          "Find how much to save each month to reach a goal. Enter your current savings, time frame and interest rate to see monthly deposits, interest and final balance.",
+      },
+      es: {
+        name: "Calculadora de objetivo de ahorro",
+        description:
+          "Calcula cuánto ahorrar cada mes para alcanzar una meta. Introduce tus ahorros actuales, el plazo y la tasa de interés para ver los depósitos mensuales, intereses y saldo final.",
+      },
+      fr: {
+        name: "Calculateur d’objectif d’épargne",
+        description:
+          "Trouvez combien épargner chaque mois pour atteindre un objectif. Saisissez votre épargne actuelle, la durée et le taux d’intérêt pour voir les versements mensuels, les intérêts et le solde final.",
+      },
+      he: {
+        name: "מחשבון יעד חיסכון",
+        description:
+          "גלו כמה לחסוך בכל חודש כדי להגיע ליעד. הזינו חיסכון קיים, תקופה וריבית כדי לראות הפקדות, ריבית ויתרה סופית.",
+      },
+      hi: {
+        name: "बचत लक्ष्य कैलकुलेटर",
+        description:
+          "लक्ष्य तक पहुँचने के लिए मासिक बचत जानें। वर्तमान बचत, अवधि और ब्याज दर से जमा, ब्याज और अंतिम शेष देखें।",
+      },
+      id: {
+        name: "Kalkulator Target Tabungan",
+        description:
+          "Cari jumlah tabungan bulanan untuk mencapai target. Masukkan tabungan awal, jangka waktu, dan suku bunga untuk melihat setoran, bunga, dan saldo akhir.",
+      },
+      it: {
+        name: "Calcolatore obiettivo di risparmio",
+        description:
+          "Scopri quanto risparmiare ogni mese per raggiungere un obiettivo. Inserisci risparmi attuali, durata e tasso di interesse per vedere versamenti mensili, interessi e saldo finale.",
+      },
+      ja: {
+        name: "貯蓄目標計算機",
+        description:
+          "目標額を達成するための毎月の積立額を計算します。現在の貯蓄額、期間、金利を入力して、積立額、利息、最終残高を確認できます。",
+      },
+      ko: {
+        name: "저축 목표 계산기",
+        description:
+          "목표를 달성하려면 매월 얼마를 저축해야 하는지 계산하세요. 현재 저축액, 기간, 이율을 입력해 월 적립액과 이자, 최종 잔액을 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Matlamat Simpanan",
+        description:
+          "Ketahui jumlah simpanan bulanan untuk mencapai matlamat. Masukkan simpanan semasa, tempoh dan kadar faedah untuk melihat deposit, faedah dan baki akhir.",
+      },
+      nl: {
+        name: "Spaardoelcalculator",
+        description:
+          "Bereken hoeveel je per maand moet sparen voor je doel. Voer je huidige spaargeld, looptijd en rente in en bekijk de maandelijkse inleg, rente en eindstand.",
+      },
+      no: {
+        name: "Sparemålskalkulator",
+        description:
+          "Finn ut hvor mye du må spare hver måned for å nå et mål. Oppgi oppspart beløp, tidsrom og rente for å se innskudd, renter og sluttsaldo.",
+      },
+      pl: {
+        name: "Kalkulator celu oszczędnościowego",
+        description:
+          "Oblicz, ile odkładać co miesiąc, aby osiągnąć cel. Wpisz dotychczasowe oszczędności, czas i oprocentowanie, aby zobaczyć wpłaty, odsetki i saldo końcowe.",
+      },
+      pt: {
+        name: "Calculadora de meta de economia",
+        description:
+          "Descubra quanto guardar por mês para atingir uma meta. Informe suas economias atuais, o prazo e a taxa de juros para ver depósitos mensais, juros e saldo final.",
+      },
+      ru: {
+        name: "Калькулятор цели сбережений",
+        description:
+          "Рассчитайте, сколько откладывать ежемесячно для достижения цели. Укажите имеющиеся сбережения, срок и ставку, чтобы узнать взносы, проценты и итоговый баланс.",
+      },
+      sv: {
+        name: "Sparmålskalkylator",
+        description:
+          "Beräkna hur mycket du behöver spara varje månad för att nå ett mål. Ange sparat belopp, tid och ränta för att se insättningar, ränta och slutsaldo.",
+      },
+      th: {
+        name: "เครื่องคำนวณเป้าหมายเงินออม",
+        description:
+          "หาจำนวนเงินที่ต้องออมต่อเดือนเพื่อให้ถึงเป้าหมาย ป้อนเงินออมปัจจุบัน ระยะเวลา และอัตราดอกเบี้ยเพื่อดูเงินฝาก ดอกเบี้ย และยอดสุดท้าย",
+      },
+      tr: {
+        name: "Birikim Hedefi Hesaplayıcı",
+        description:
+          "Bir hedefe ulaşmak için her ay ne kadar biriktirmeniz gerektiğini bulun. Aylık yatırımları, faizi ve son bakiyeyi görmek için mevcut birikiminizi, süreyi ve faiz oranını girin.",
+      },
+      vi: {
+        name: "Máy tính mục tiêu tiết kiệm",
+        description:
+          "Tìm số tiền cần tiết kiệm mỗi tháng để đạt mục tiêu. Nhập tiền đã tiết kiệm, thời hạn và lãi suất để xem tiền gửi, tiền lãi và số dư cuối kỳ.",
+      },
+      "zh-CN": {
+        name: "储蓄目标计算器",
+        description:
+          "计算达到储蓄目标每月需要存多少钱。输入已有存款、储蓄期限和利率，查看每月存款、利息和最终余额。",
+      },
+      "zh-TW": {
+        name: "儲蓄目標計算機",
+        description:
+          "計算達到儲蓄目標每月需要存多少錢。輸入已有存款、儲蓄期限和利率，查看每月存款、利息和最終餘額。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: ["compound-interest-calculator", "cagr-calculator"],
+  },
+  {
     slug: "sbom-diff",
     category: "developer",
     icon: "file-diff",
@@ -211436,6 +211569,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "base64-encoder-decoder",
       "xml-to-json-converter",
     ],
+  },
+  "savings-goal-calculator": {
+    slug: "savings-goal-calculator",
+    category: "finance",
+    icon: "piggy-bank",
+    tags: [
+      "savings goal",
+      "monthly savings",
+      "savings target",
+      "monthly deposit",
+      "savings plan",
+      "compound interest",
+      "emergency fund",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة هدف الادخار",
+        description:
+          "اعرف المبلغ الذي تدخره شهريًا لتحقيق هدفك. أدخل مدخراتك الحالية والمدة ومعدل الفائدة لعرض الإيداعات والفائدة والرصيد النهائي.",
+      },
+      de: {
+        name: "Sparziel-Rechner",
+        description:
+          "Berechne, wie viel du monatlich für dein Sparziel zurücklegen musst. Gib Erspartes, Zeitraum und Zinssatz ein und sieh Einzahlungen, Zinsen und Endbetrag.",
+      },
+      en: {
+        name: "Savings Goal Calculator",
+        description:
+          "Find how much to save each month to reach a goal. Enter your current savings, time frame and interest rate to see monthly deposits, interest and final balance.",
+      },
+      es: {
+        name: "Calculadora de objetivo de ahorro",
+        description:
+          "Calcula cuánto ahorrar cada mes para alcanzar una meta. Introduce tus ahorros actuales, el plazo y la tasa de interés para ver los depósitos mensuales, intereses y saldo final.",
+      },
+      fr: {
+        name: "Calculateur d’objectif d’épargne",
+        description:
+          "Trouvez combien épargner chaque mois pour atteindre un objectif. Saisissez votre épargne actuelle, la durée et le taux d’intérêt pour voir les versements mensuels, les intérêts et le solde final.",
+      },
+      he: {
+        name: "מחשבון יעד חיסכון",
+        description:
+          "גלו כמה לחסוך בכל חודש כדי להגיע ליעד. הזינו חיסכון קיים, תקופה וריבית כדי לראות הפקדות, ריבית ויתרה סופית.",
+      },
+      hi: {
+        name: "बचत लक्ष्य कैलकुलेटर",
+        description:
+          "लक्ष्य तक पहुँचने के लिए मासिक बचत जानें। वर्तमान बचत, अवधि और ब्याज दर से जमा, ब्याज और अंतिम शेष देखें।",
+      },
+      id: {
+        name: "Kalkulator Target Tabungan",
+        description:
+          "Cari jumlah tabungan bulanan untuk mencapai target. Masukkan tabungan awal, jangka waktu, dan suku bunga untuk melihat setoran, bunga, dan saldo akhir.",
+      },
+      it: {
+        name: "Calcolatore obiettivo di risparmio",
+        description:
+          "Scopri quanto risparmiare ogni mese per raggiungere un obiettivo. Inserisci risparmi attuali, durata e tasso di interesse per vedere versamenti mensili, interessi e saldo finale.",
+      },
+      ja: {
+        name: "貯蓄目標計算機",
+        description:
+          "目標額を達成するための毎月の積立額を計算します。現在の貯蓄額、期間、金利を入力して、積立額、利息、最終残高を確認できます。",
+      },
+      ko: {
+        name: "저축 목표 계산기",
+        description:
+          "목표를 달성하려면 매월 얼마를 저축해야 하는지 계산하세요. 현재 저축액, 기간, 이율을 입력해 월 적립액과 이자, 최종 잔액을 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Matlamat Simpanan",
+        description:
+          "Ketahui jumlah simpanan bulanan untuk mencapai matlamat. Masukkan simpanan semasa, tempoh dan kadar faedah untuk melihat deposit, faedah dan baki akhir.",
+      },
+      nl: {
+        name: "Spaardoelcalculator",
+        description:
+          "Bereken hoeveel je per maand moet sparen voor je doel. Voer je huidige spaargeld, looptijd en rente in en bekijk de maandelijkse inleg, rente en eindstand.",
+      },
+      no: {
+        name: "Sparemålskalkulator",
+        description:
+          "Finn ut hvor mye du må spare hver måned for å nå et mål. Oppgi oppspart beløp, tidsrom og rente for å se innskudd, renter og sluttsaldo.",
+      },
+      pl: {
+        name: "Kalkulator celu oszczędnościowego",
+        description:
+          "Oblicz, ile odkładać co miesiąc, aby osiągnąć cel. Wpisz dotychczasowe oszczędności, czas i oprocentowanie, aby zobaczyć wpłaty, odsetki i saldo końcowe.",
+      },
+      pt: {
+        name: "Calculadora de meta de economia",
+        description:
+          "Descubra quanto guardar por mês para atingir uma meta. Informe suas economias atuais, o prazo e a taxa de juros para ver depósitos mensais, juros e saldo final.",
+      },
+      ru: {
+        name: "Калькулятор цели сбережений",
+        description:
+          "Рассчитайте, сколько откладывать ежемесячно для достижения цели. Укажите имеющиеся сбережения, срок и ставку, чтобы узнать взносы, проценты и итоговый баланс.",
+      },
+      sv: {
+        name: "Sparmålskalkylator",
+        description:
+          "Beräkna hur mycket du behöver spara varje månad för att nå ett mål. Ange sparat belopp, tid och ränta för att se insättningar, ränta och slutsaldo.",
+      },
+      th: {
+        name: "เครื่องคำนวณเป้าหมายเงินออม",
+        description:
+          "หาจำนวนเงินที่ต้องออมต่อเดือนเพื่อให้ถึงเป้าหมาย ป้อนเงินออมปัจจุบัน ระยะเวลา และอัตราดอกเบี้ยเพื่อดูเงินฝาก ดอกเบี้ย และยอดสุดท้าย",
+      },
+      tr: {
+        name: "Birikim Hedefi Hesaplayıcı",
+        description:
+          "Bir hedefe ulaşmak için her ay ne kadar biriktirmeniz gerektiğini bulun. Aylık yatırımları, faizi ve son bakiyeyi görmek için mevcut birikiminizi, süreyi ve faiz oranını girin.",
+      },
+      vi: {
+        name: "Máy tính mục tiêu tiết kiệm",
+        description:
+          "Tìm số tiền cần tiết kiệm mỗi tháng để đạt mục tiêu. Nhập tiền đã tiết kiệm, thời hạn và lãi suất để xem tiền gửi, tiền lãi và số dư cuối kỳ.",
+      },
+      "zh-CN": {
+        name: "储蓄目标计算器",
+        description:
+          "计算达到储蓄目标每月需要存多少钱。输入已有存款、储蓄期限和利率，查看每月存款、利息和最终余额。",
+      },
+      "zh-TW": {
+        name: "儲蓄目標計算機",
+        description:
+          "計算達到儲蓄目標每月需要存多少錢。輸入已有存款、儲蓄期限和利率，查看每月存款、利息和最終餘額。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: ["compound-interest-calculator", "cagr-calculator"],
   },
   "sbom-diff": {
     slug: "sbom-diff",
