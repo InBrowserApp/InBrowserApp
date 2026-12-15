@@ -96,7 +96,7 @@ test("cancels stale conversions and keeps input on worker failure", async () => 
   expect(old.terminate).toHaveBeenCalled()
   old.finish()
   expect(field(m.output).value).toBe("")
-  expect(screen.getByRole("status").textContent).toBe(m.working)
+  await screen.findByText(m.working)
   const current = await nextWorker()
   act(() => current.onerror())
   expect(field(m.input).value).toBe("**new**")

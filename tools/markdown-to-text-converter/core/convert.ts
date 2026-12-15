@@ -26,7 +26,7 @@ function link(label: string, href: string | undefined) {
 }
 
 const block =
-  /^(p|h[1-6]|div|article|section|aside|header|footer|blockquote|details|summary|hr|pre|ul|ol|table|tr|thead|tbody|tfoot|dl|dd|dt)$/
+  /^(p|h[1-6]|div|article|section|aside|header|footer|blockquote|details|summary|hr|pre|ul|ol|table|dl|dd|dt)$/
 
 // An inert tree preserves block boundaries and decodes entities without creating
 // a browser document that might load resources referenced by the input.
@@ -35,11 +35,17 @@ export function convert({ source, includeUrls }: Request) {
     const blocks: string[] = []
     let line = ""
     function flush() {
-      if (line.trim()) blocks.push(line.trim())
+      if (line) blocks.push(line)
       line = ""
     }
     for (const child of node.childNodes) {
-      if ("value" in child) line += child.value
+      if ("value" in child) {
+        // Trim the Markdown around inline code without trimming the code itself.
+        const text = separator && !line ? child.value.trimStart() : child.value
+        line +=
+          separator && child === node.childNodes.at(-1) ? text.trimEnd() : text
+        continue
+      }
       if (!("tagName" in child)) continue
       if (block.test(child.tagName)) {
         flush()
@@ -49,7 +55,6 @@ export function convert({ source, includeUrls }: Request) {
         line += element(child)
       }
     }
-    if (!blocks.length && separator === "") return line
     flush()
     return blocks.join(separator)
   }
@@ -93,14 +98,15 @@ export function convert({ source, includeUrls }: Request) {
           .join("\n")
       }
       case "table":
-      case "thead":
-      case "tbody":
-      case "tfoot":
-        return flow(node, "\n")
-      case "tr":
         return children(node)
-          .map((cell) => flow(cell))
-          .join("\t")
+          .flatMap(children)
+          .filter((row) => row.tagName === "tr")
+          .map((row) =>
+            children(row)
+              .map((cell) => flow(cell).replace(/[\r\n\t]+/g, " "))
+              .join("\t")
+          )
+          .join("\n")
       default:
         return block.test(node.tagName) ? flow(node) : flow(node, "")
     }

@@ -22,11 +22,12 @@ import type { Request } from "./core/convert"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
+type Result = { text: string } | "working" | "error" | "none"
 
 const panel =
   "grid min-w-0 gap-3 rounded-xl border bg-card p-4 sm:p-5 md:row-span-3 md:grid-rows-subgrid"
 const editor =
-  "max-h-72 min-h-44 resize-y overflow-auto leading-6 md:h-64 md:max-h-none md:field-sizing-fixed"
+  "max-h-72 min-h-44 resize-y overflow-auto leading-6 [unicode-bidi:plaintext] md:h-64 md:max-h-none md:field-sizing-fixed"
 const action =
   "h-auto min-h-10 max-w-full whitespace-normal max-[360px]:gap-1 max-[360px]:px-1"
 
@@ -38,7 +39,7 @@ export default function MarkdownToTextConverter({
   const [source, setSource] = useState("")
   const [includeUrls, setIncludeUrls] = useState(false)
   const [readError, setReadError] = useState(false)
-  const [result, setResult] = useState<string | null>()
+  const [result, setResult] = useState<Result>()
   const importer = useTextFileImport(async (file) =>
     new TextDecoder("utf-8", { fatal: true }).decode(await file.arrayBuffer())
   )
@@ -55,13 +56,22 @@ export default function MarkdownToTextConverter({
     if (node) setSource(node.value)
   }, [])
   const convert = useEffectEvent(() => {
-    run({ source, includeUrls }, setResult, () => setResult(null))
+    run(
+      { source, includeUrls },
+      (text) => setResult(text ? { text } : "none"),
+      () => setResult("error")
+    )
   })
   useEffect(() => {
     if (!source.trim()) return
     const timer = window.setTimeout(() => convert(), 120)
+    // Only announce progress when a conversion outlasts an ordinary edit.
+    const notice = window.setTimeout(() => {
+      setResult((current) => current ?? "working")
+    }, 500)
     return () => {
       window.clearTimeout(timer)
+      window.clearTimeout(notice)
       cancel()
     }
   }, [source, includeUrls, cancel])
@@ -75,16 +85,7 @@ export default function MarkdownToTextConverter({
     }
   }
 
-  const output = result ?? ""
-  const status = !source.trim()
-    ? ""
-    : result === undefined
-      ? m.working
-      : result === null
-        ? m.error
-        : result === ""
-          ? m.none
-          : ""
+  const output = typeof result === "object" ? result.text : ""
   const Action = source ? Eraser : BookOpen
 
   return (
@@ -111,7 +112,6 @@ export default function MarkdownToTextConverter({
         <Textarea
           ref={readSource}
           id={id}
-          dir={source ? "auto" : undefined}
           autoComplete="off"
           autoCapitalize="off"
           autoCorrect="off"
@@ -162,21 +162,20 @@ export default function MarkdownToTextConverter({
           <span
             role="status"
             className={
-              result === null
+              result === "error"
                 ? "text-sm text-destructive"
                 : "text-sm text-muted-foreground"
             }
           >
-            {status}
+            {typeof result === "string" && m[result]}
           </span>
         </div>
         <Textarea
           id={id + "-output"}
           readOnly
-          dir={output ? "auto" : undefined}
           spellCheck={false}
           className={editor}
-          placeholder={m.empty}
+          placeholder={source ? undefined : m.empty}
           value={output}
         />
         <div className="flex flex-wrap items-center gap-2">

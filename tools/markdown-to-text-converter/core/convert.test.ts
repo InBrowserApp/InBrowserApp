@@ -67,3 +67,19 @@ test("only extracts readable content from embedded HTML", () => {
   ].join("\n\n")
   expect(text(source)).toBe("red and blue\n😀\n\nmap")
 })
+
+test("retains whitespace inside inline code at the edges of a paragraph", () => {
+  expect(text("  `  return x` ")).toBe("  return x")
+  expect(text("`x  `")).toBe("x  ")
+  expect(text("` `")).toBe(" ")
+})
+
+test("keeps cell content in a single column and row without dropping blank rows", () => {
+  const source =
+    "|item|size|price|\n|--|--|--|\n|Tea|hot<br>iced|$4|\n|Coffee|small\tlarge||"
+  expect(text(source)).toBe(
+    "item\tsize\tprice\nTea\thot iced\t$4\nCoffee\tsmall large\t"
+  )
+  expect(text("|x|\n|--|\n||\n|after|")).toBe("x\n\nafter")
+  expect(text("one<br>two")).toBe("one\ntwo")
+})
