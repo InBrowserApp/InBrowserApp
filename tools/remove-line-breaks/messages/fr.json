@@ -1,0 +1,14 @@
+{
+  "source": "Texte d’origine",
+  "paste": "Collez le texte contenant les sauts de ligne à supprimer",
+  "example": "Exemple",
+  "sample": "Jeudi, la bibliothèque restera ouverte\njusqu’à 20 h.\n\nMerci de rendre vos livres\nà l’accueil.",
+  "clear": "Effacer",
+  "keepParagraphs": "Conserver les paragraphes",
+  "addSpaces": "Insérer un espace entre les lignes",
+  "result": "Lignes réunies",
+  "preview": "Le résultat s’affichera ici au fil de la saisie",
+  "copy": "Copier",
+  "copied": "Copié",
+  "copyFailed": "Échec de la copie"
+}

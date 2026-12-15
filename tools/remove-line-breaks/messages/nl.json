@@ -1,0 +1,14 @@
+{
+  "source": "Oorspronkelijke tekst",
+  "paste": "Plak hier tekst met ongewenste regeleinden",
+  "example": "Voorbeeld",
+  "sample": "De bibliotheek blijft donderdag\ntot 20.00 uur open.\n\nLever je boeken in\nbij de balie.",
+  "clear": "Wissen",
+  "keepParagraphs": "Alinea’s behouden",
+  "addSpaces": "Spatie tussen regels invoegen",
+  "result": "Samengevoegde tekst",
+  "preview": "Je tekst verschijnt hier terwijl je typt",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Eliminar saltos de línea",
+  "description": "Une las líneas de un texto copiado de un PDF o correo electrónico, con o sin espacios. Conserva los párrafos o deja todo en una sola línea y copia el resultado."
+}

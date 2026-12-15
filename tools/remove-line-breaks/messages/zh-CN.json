@@ -1,0 +1,14 @@
+{
+  "source": "原文",
+  "paste": "粘贴含有多余换行符的文本",
+  "example": "试用示例",
+  "sample": "图书馆本周四\n开放至晚上八点。\n\n请到服务台\n还书。",
+  "clear": "清空",
+  "keepParagraphs": "保留段落",
+  "addSpaces": "在换行处加空格",
+  "result": "合并后的文本",
+  "preview": "输入时，这里会显示合并后的文本",
+  "copy": "复制",
+  "copied": "已复制",
+  "copyFailed": "复制失败"
+}

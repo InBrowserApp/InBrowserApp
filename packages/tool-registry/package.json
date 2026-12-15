@@ -659,6 +659,7 @@
     "@tool/rc-rlc-bode-plot": "workspace:*",
     "@tool/refresh-rate-test": "workspace:*",
     "@tool/regex-tester-replacer": "workspace:*",
+    "@tool/remove-line-breaks": "workspace:*",
     "@tool/remove-pdf-owner-password": "workspace:*",
     "@tool/resize-pdf-pages": "workspace:*",
     "@tool/reverberation-time-calculator": "workspace:*",

@@ -3263,6 +3263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "text",
+    name: "Satır Sonlarını Kaldırma",
+    slug: "remove-line-breaks",
+  },
+  {
     category: "pdf",
     name: "PDF Sahip Parolasını Kaldır",
     slug: "remove-pdf-owner-password",

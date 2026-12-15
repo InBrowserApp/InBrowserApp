@@ -85938,6 +85938,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["text-diff", "text-line-sorter"],
   },
   {
+    slug: "remove-line-breaks",
+    category: "text",
+    icon: "text-wrap",
+    tags: [
+      "remove line breaks",
+      "join lines",
+      "newlines",
+      "unwrap",
+      "paragraphs",
+      "pdf",
+    ],
+    locales: {
+      ar: {
+        name: "إزالة فواصل الأسطر",
+        description:
+          "ادمج أسطر النص المنسوخ من ملف PDF أو رسالة بريد إلكتروني مع إضافة مسافات بينها أو بدونها. احتفظ بالفقرات أو اجمع النص في سطر واحد، ثم انسخ النتيجة.",
+      },
+      de: {
+        name: "Zeilenumbrüche entfernen",
+        description:
+          "Füge Zeilen aus einer PDF-Datei oder E-Mail mit oder ohne Leerzeichen zusammen. Kopiere den Text mit Absätzen oder als eine einzige Zeile.",
+      },
+      en: {
+        name: "Remove Line Breaks",
+        description:
+          "Join lines copied from a PDF or email. Keep paragraph breaks or turn the text into one line, with or without spaces, then copy the result.",
+      },
+      es: {
+        name: "Eliminar saltos de línea",
+        description:
+          "Une las líneas de un texto copiado de un PDF o correo electrónico, con o sin espacios. Conserva los párrafos o deja todo en una sola línea y copia el resultado.",
+      },
+      fr: {
+        name: "Supprimer les sauts de ligne",
+        description:
+          "Réunissez les lignes copiées depuis un PDF ou un e-mail, avec ou sans espaces. Conservez les paragraphes ou mettez tout sur une seule ligne, puis copiez le résultat.",
+      },
+      he: {
+        name: "הסרת מעברי שורה",
+        description:
+          "חברו שורות שהעתקתם מקובץ PDF או מהודעת דוא״ל, עם רווחים ביניהן או בלעדיהם. שמרו על החלוקה לפסקאות או אחדו את הטקסט לשורה אחת והעתיקו את התוצאה.",
+      },
+      hi: {
+        name: "लाइन ब्रेक हटाएँ",
+        description:
+          "PDF या ईमेल से कॉपी किए गए टेक्स्ट की लाइनें जोड़ें। पैराग्राफ़ अलग रखें या पूरे टेक्स्ट को एक लाइन में लाएँ। स्पेस जोड़ना है या नहीं, चुनें और नतीजा कॉपी करें।",
+      },
+      id: {
+        name: "Hapus Pemisah Baris",
+        description:
+          "Gabungkan baris teks yang disalin dari PDF atau email. Pertahankan paragraf atau jadikan seluruh teks satu baris, dengan atau tanpa spasi, lalu salin hasilnya.",
+      },
+      it: {
+        name: "Rimuovi le interruzioni di riga",
+        description:
+          "Unisci le righe copiate da un PDF o da un’email, con o senza spazi. Mantieni i paragrafi o metti tutto su una sola riga, poi copia il risultato.",
+      },
+      ja: {
+        name: "改行削除ツール",
+        description:
+          "PDFやメールからコピーした文章の余分な改行を削除します。段落を残すか、全文を1行にまとめるかを選べます。行のつなぎ目にスペースを入れるかどうかも指定でき、結果をそのままコピーできます。",
+      },
+      ko: {
+        name: "줄바꿈 제거",
+        description:
+          "PDF나 이메일에서 복사한 글의 줄바꿈을 제거하세요. 문단을 유지하거나 글 전체를 한 줄로 합칠 수 있습니다. 줄을 이을 때 띄어쓸지 선택한 뒤 결과를 복사하세요.",
+      },
+      ms: {
+        name: "Buang Pemisah Baris",
+        description:
+          "Cantumkan baris teks yang disalin daripada PDF atau e-mel. Kekalkan perenggan atau jadikan seluruh teks satu baris, dengan atau tanpa ruang, kemudian salin hasilnya.",
+      },
+      nl: {
+        name: "Regeleinden verwijderen",
+        description:
+          "Voeg regels uit een PDF of e-mail samen met of zonder spaties. Kopieer de tekst met behoud van de alinea’s of als één lange regel.",
+      },
+      no: {
+        name: "Fjern linjeskift",
+        description:
+          "Slå sammen linjer fra en PDF-fil eller en e-post med eller uten mellomrom. Behold avsnittene eller samle alt på én linje, og kopier resultatet.",
+      },
+      pl: {
+        name: "Usuwanie podziałów wierszy",
+        description:
+          "Połącz wiersze tekstu z pliku PDF lub e-maila. Zachowaj podział na akapity lub umieść cały tekst w jednym wierszu. Wybierz, czy wstawiać spacje, i skopiuj wynik.",
+      },
+      pt: {
+        name: "Remover quebras de linha",
+        description:
+          "Junte as linhas de um texto copiado de um PDF ou e-mail, com ou sem espaços. Mantenha os parágrafos ou coloque tudo em uma só linha e copie o resultado.",
+      },
+      ru: {
+        name: "Удаление разрывов строк",
+        description:
+          "Соедините строки из PDF или письма с пробелами или без них. Сохраните абзацы или соберите весь текст в одну строку, затем скопируйте результат.",
+      },
+      sv: {
+        name: "Ta bort radbrytningar",
+        description:
+          "Slå ihop rader från en PDF-fil eller ett mejl med eller utan mellanslag. Kopiera texten med styckeindelningen kvar eller som en enda rad.",
+      },
+      th: {
+        name: "ลบการขึ้นบรรทัดใหม่",
+        description:
+          "รวมบรรทัดในข้อความที่คัดลอกจาก PDF หรืออีเมล เลือกคงย่อหน้าเดิมหรือรวมทั้งหมดเป็นบรรทัดเดียว กำหนดว่าจะเว้นวรรคตรงรอยต่อหรือไม่ แล้วคัดลอกผลลัพธ์",
+      },
+      tr: {
+        name: "Satır Sonlarını Kaldırma",
+        description:
+          "PDF’den veya e-postadan kopyaladığınız satırları boşluk bırakarak ya da boşluksuz birleştirin. Paragrafları koruyun veya metni tek satıra dönüştürün, ardından sonucu kopyalayın.",
+      },
+      vi: {
+        name: "Xóa dấu ngắt dòng",
+        description:
+          "Nối các dòng văn bản sao chép từ PDF hoặc email. Giữ các đoạn riêng biệt hoặc gộp thành một dòng, có hoặc không có dấu cách, rồi sao chép kết quả.",
+      },
+      "zh-CN": {
+        name: "去除换行符",
+        description:
+          "去掉从 PDF 或邮件复制文字时多出的换行，可保留段落、在换行处加空格或合并成一行。",
+      },
+      "zh-TW": {
+        name: "移除換行符號",
+        description:
+          "合併從 PDF 或電子郵件複製的多行文字。可保留段落或將全文合併成一行，選擇是否在換行處加空格，再複製結果。",
+      },
+    },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: [
+      "pdf-text-extractor",
+      "rich-text-cleaner",
+      "text-line-sorter",
+    ],
+  },
+  {
     slug: "remove-pdf-owner-password",
     category: "pdf",
     icon: "lock",
@@ -200188,6 +200324,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["text-cleanup"],
     relatedTools: ["text-diff", "text-line-sorter"],
+  },
+  "remove-line-breaks": {
+    slug: "remove-line-breaks",
+    category: "text",
+    icon: "text-wrap",
+    tags: [
+      "remove line breaks",
+      "join lines",
+      "newlines",
+      "unwrap",
+      "paragraphs",
+      "pdf",
+    ],
+    locales: {
+      ar: {
+        name: "إزالة فواصل الأسطر",
+        description:
+          "ادمج أسطر النص المنسوخ من ملف PDF أو رسالة بريد إلكتروني مع إضافة مسافات بينها أو بدونها. احتفظ بالفقرات أو اجمع النص في سطر واحد، ثم انسخ النتيجة.",
+      },
+      de: {
+        name: "Zeilenumbrüche entfernen",
+        description:
+          "Füge Zeilen aus einer PDF-Datei oder E-Mail mit oder ohne Leerzeichen zusammen. Kopiere den Text mit Absätzen oder als eine einzige Zeile.",
+      },
+      en: {
+        name: "Remove Line Breaks",
+        description:
+          "Join lines copied from a PDF or email. Keep paragraph breaks or turn the text into one line, with or without spaces, then copy the result.",
+      },
+      es: {
+        name: "Eliminar saltos de línea",
+        description:
+          "Une las líneas de un texto copiado de un PDF o correo electrónico, con o sin espacios. Conserva los párrafos o deja todo en una sola línea y copia el resultado.",
+      },
+      fr: {
+        name: "Supprimer les sauts de ligne",
+        description:
+          "Réunissez les lignes copiées depuis un PDF ou un e-mail, avec ou sans espaces. Conservez les paragraphes ou mettez tout sur une seule ligne, puis copiez le résultat.",
+      },
+      he: {
+        name: "הסרת מעברי שורה",
+        description:
+          "חברו שורות שהעתקתם מקובץ PDF או מהודעת דוא״ל, עם רווחים ביניהן או בלעדיהם. שמרו על החלוקה לפסקאות או אחדו את הטקסט לשורה אחת והעתיקו את התוצאה.",
+      },
+      hi: {
+        name: "लाइन ब्रेक हटाएँ",
+        description:
+          "PDF या ईमेल से कॉपी किए गए टेक्स्ट की लाइनें जोड़ें। पैराग्राफ़ अलग रखें या पूरे टेक्स्ट को एक लाइन में लाएँ। स्पेस जोड़ना है या नहीं, चुनें और नतीजा कॉपी करें।",
+      },
+      id: {
+        name: "Hapus Pemisah Baris",
+        description:
+          "Gabungkan baris teks yang disalin dari PDF atau email. Pertahankan paragraf atau jadikan seluruh teks satu baris, dengan atau tanpa spasi, lalu salin hasilnya.",
+      },
+      it: {
+        name: "Rimuovi le interruzioni di riga",
+        description:
+          "Unisci le righe copiate da un PDF o da un’email, con o senza spazi. Mantieni i paragrafi o metti tutto su una sola riga, poi copia il risultato.",
+      },
+      ja: {
+        name: "改行削除ツール",
+        description:
+          "PDFやメールからコピーした文章の余分な改行を削除します。段落を残すか、全文を1行にまとめるかを選べます。行のつなぎ目にスペースを入れるかどうかも指定でき、結果をそのままコピーできます。",
+      },
+      ko: {
+        name: "줄바꿈 제거",
+        description:
+          "PDF나 이메일에서 복사한 글의 줄바꿈을 제거하세요. 문단을 유지하거나 글 전체를 한 줄로 합칠 수 있습니다. 줄을 이을 때 띄어쓸지 선택한 뒤 결과를 복사하세요.",
+      },
+      ms: {
+        name: "Buang Pemisah Baris",
+        description:
+          "Cantumkan baris teks yang disalin daripada PDF atau e-mel. Kekalkan perenggan atau jadikan seluruh teks satu baris, dengan atau tanpa ruang, kemudian salin hasilnya.",
+      },
+      nl: {
+        name: "Regeleinden verwijderen",
+        description:
+          "Voeg regels uit een PDF of e-mail samen met of zonder spaties. Kopieer de tekst met behoud van de alinea’s of als één lange regel.",
+      },
+      no: {
+        name: "Fjern linjeskift",
+        description:
+          "Slå sammen linjer fra en PDF-fil eller en e-post med eller uten mellomrom. Behold avsnittene eller samle alt på én linje, og kopier resultatet.",
+      },
+      pl: {
+        name: "Usuwanie podziałów wierszy",
+        description:
+          "Połącz wiersze tekstu z pliku PDF lub e-maila. Zachowaj podział na akapity lub umieść cały tekst w jednym wierszu. Wybierz, czy wstawiać spacje, i skopiuj wynik.",
+      },
+      pt: {
+        name: "Remover quebras de linha",
+        description:
+          "Junte as linhas de um texto copiado de um PDF ou e-mail, com ou sem espaços. Mantenha os parágrafos ou coloque tudo em uma só linha e copie o resultado.",
+      },
+      ru: {
+        name: "Удаление разрывов строк",
+        description:
+          "Соедините строки из PDF или письма с пробелами или без них. Сохраните абзацы или соберите весь текст в одну строку, затем скопируйте результат.",
+      },
+      sv: {
+        name: "Ta bort radbrytningar",
+        description:
+          "Slå ihop rader från en PDF-fil eller ett mejl med eller utan mellanslag. Kopiera texten med styckeindelningen kvar eller som en enda rad.",
+      },
+      th: {
+        name: "ลบการขึ้นบรรทัดใหม่",
+        description:
+          "รวมบรรทัดในข้อความที่คัดลอกจาก PDF หรืออีเมล เลือกคงย่อหน้าเดิมหรือรวมทั้งหมดเป็นบรรทัดเดียว กำหนดว่าจะเว้นวรรคตรงรอยต่อหรือไม่ แล้วคัดลอกผลลัพธ์",
+      },
+      tr: {
+        name: "Satır Sonlarını Kaldırma",
+        description:
+          "PDF’den veya e-postadan kopyaladığınız satırları boşluk bırakarak ya da boşluksuz birleştirin. Paragrafları koruyun veya metni tek satıra dönüştürün, ardından sonucu kopyalayın.",
+      },
+      vi: {
+        name: "Xóa dấu ngắt dòng",
+        description:
+          "Nối các dòng văn bản sao chép từ PDF hoặc email. Giữ các đoạn riêng biệt hoặc gộp thành một dòng, có hoặc không có dấu cách, rồi sao chép kết quả.",
+      },
+      "zh-CN": {
+        name: "去除换行符",
+        description:
+          "去掉从 PDF 或邮件复制文字时多出的换行，可保留段落、在换行处加空格或合并成一行。",
+      },
+      "zh-TW": {
+        name: "移除換行符號",
+        description:
+          "合併從 PDF 或電子郵件複製的多行文字。可保留段落或將全文合併成一行，選擇是否在換行處加空格，再複製結果。",
+      },
+    },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: [
+      "pdf-text-extractor",
+      "rich-text-cleaner",
+      "text-line-sorter",
+    ],
   },
   "remove-pdf-owner-password": {
     slug: "remove-pdf-owner-password",

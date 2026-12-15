@@ -1,0 +1,14 @@
+{
+  "source": "Texto original",
+  "paste": "Cole o texto com as quebras de linha que deseja remover",
+  "example": "Ver exemplo",
+  "sample": "Na quinta-feira, a biblioteca ficará aberta\naté as 20h.\n\nPor favor, devolva os livros\nno balcão de atendimento.",
+  "clear": "Limpar",
+  "keepParagraphs": "Manter os parágrafos separados",
+  "addSpaces": "Adicionar um espaço entre as linhas",
+  "result": "Linhas unidas",
+  "preview": "O resultado aparecerá aqui enquanto você digita",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "copyFailed": "Não foi possível copiar"
+}

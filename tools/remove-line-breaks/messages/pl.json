@@ -1,0 +1,14 @@
+{
+  "source": "Tekst źródłowy",
+  "paste": "Wklej tekst ze zbędnymi podziałami wierszy",
+  "example": "Przykład",
+  "sample": "W czwartek biblioteka będzie czynna\ndo godziny 20.00.\n\nProsimy o zwrot książek\nprzy stanowisku wypożyczeń.",
+  "clear": "Wyczyść",
+  "keepParagraphs": "Zachowaj podział na akapity",
+  "addSpaces": "Wstaw spację między wierszami",
+  "result": "Połączony tekst",
+  "preview": "Wynik będzie się tu pojawiał w trakcie pisania",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować"
+}

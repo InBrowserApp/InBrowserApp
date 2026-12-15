@@ -1,0 +1,14 @@
+{
+  "source": "Özgün metin",
+  "paste": "Gereksiz satır sonları içeren metni yapıştırın",
+  "example": "Örneği dene",
+  "sample": "Kütüphane perşembe günü\nsaat 20.00’ye kadar açık olacak.\n\nLütfen kitapları\ndanışma masasına iade edin.",
+  "clear": "Temizle",
+  "keepParagraphs": "Paragrafları koru",
+  "addSpaces": "Satırların arasına bir boşluk ekle",
+  "result": "Birleştirilmiş metin",
+  "preview": "Siz yazdıkça sonuç burada görünecek",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı"
+}

@@ -1,0 +1,14 @@
+{
+  "source": "Opprinnelig tekst",
+  "paste": "Lim inn tekst med uønskede linjeskift",
+  "example": "Eksempel",
+  "sample": "Biblioteket holder åpent\ntil klokken 20 på torsdag.\n\nLever bøkene tilbake\ni skranken.",
+  "clear": "Tøm",
+  "keepParagraphs": "Behold avsnitt",
+  "addSpaces": "Sett inn mellomrom mellom linjene",
+  "result": "Sammenslått tekst",
+  "preview": "Teksten vises her mens du skriver",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere"
+}

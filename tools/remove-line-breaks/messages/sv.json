@@ -1,0 +1,14 @@
+{
+  "source": "Originaltext",
+  "paste": "Klistra in text med oönskade radbrytningar",
+  "example": "Exempel",
+  "sample": "Biblioteket har öppet\ntill klockan 20 på torsdag.\n\nLämna tillbaka böckerna\nvid lånedisken.",
+  "clear": "Rensa",
+  "keepParagraphs": "Behåll styckeindelningen",
+  "addSpaces": "Infoga ett mellanslag mellan raderna",
+  "result": "Sammanfogad text",
+  "preview": "Din text visas här medan du skriver",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera"
+}

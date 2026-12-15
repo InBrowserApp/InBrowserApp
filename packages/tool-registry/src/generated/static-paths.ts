@@ -59986,6 +59986,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "remove-line-breaks",
+    language: "ar",
+  },
+  {
+    slug: "remove-line-breaks",
+    language: "de",
+  },
+  {
+    slug: "remove-line-breaks",
+    language: "en",
+  },
+  {
+    slug: "remove-line-breaks",
+    language: "es",
+  },
+  {
+    slug: "remove-line-breaks",
+    language: "fr",
+  },
+  {
+    slug: "remove-line-breaks",
+    language: "he",
+  },
+  {
+    slug: "remove-line-breaks",
+    language: "hi",
+  },
+  {
+    slug: "remove-line-breaks",
+    language: "id",
+  },
+  {
+    slug: "remove-line-breaks",
+    language: "it",
+  },
+  {
+    slug: "remove-line-breaks",
+    language: "ja",
+  },
+  {
+    slug: "remove-line-breaks",
+    language: "ko",
+  },
+  {
+    slug: "remove-line-breaks",
+    language: "ms",
+  },
+  {
+    slug: "remove-line-breaks",
+    language: "nl",
+  },
+  {
+    slug: "remove-line-breaks",
+    language: "no",
+  },
+  {
+    slug: "remove-line-breaks",
+    language: "pl",
+  },
+  {
+    slug: "remove-line-breaks",
+    language: "pt",
+  },
+  {
+    slug: "remove-line-breaks",
+    language: "ru",
+  },
+  {
+    slug: "remove-line-breaks",
+    language: "sv",
+  },
+  {
+    slug: "remove-line-breaks",
+    language: "th",
+  },
+  {
+    slug: "remove-line-breaks",
+    language: "tr",
+  },
+  {
+    slug: "remove-line-breaks",
+    language: "vi",
+  },
+  {
+    slug: "remove-line-breaks",
+    language: "zh-CN",
+  },
+  {
+    slug: "remove-line-breaks",
+    language: "zh-TW",
+  },
+  {
     slug: "remove-pdf-owner-password",
     language: "ar",
   },

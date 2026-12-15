@@ -3263,6 +3263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "text",
+    name: "Xóa dấu ngắt dòng",
+    slug: "remove-line-breaks",
+  },
+  {
     category: "pdf",
     name: "Gỡ mật khẩu chủ sở hữu PDF",
     slug: "remove-pdf-owner-password",

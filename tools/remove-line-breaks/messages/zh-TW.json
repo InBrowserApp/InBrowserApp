@@ -1,0 +1,14 @@
+{
+  "source": "原文",
+  "paste": "貼上含有多餘換行符號的文字",
+  "example": "試用範例",
+  "sample": "圖書館本週四\n開放至晚上八點。\n\n還書請至\n服務台。",
+  "clear": "清空",
+  "keepParagraphs": "保留段落",
+  "addSpaces": "在換行處加空格",
+  "result": "合併後的文字",
+  "preview": "輸入時，這裡會顯示合併後的文字",
+  "copy": "複製",
+  "copied": "已複製",
+  "copyFailed": "無法複製"
+}
