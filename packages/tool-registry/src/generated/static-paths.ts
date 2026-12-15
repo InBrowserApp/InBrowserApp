@@ -52258,6 +52258,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "online-clock",
+    language: "ar",
+  },
+  {
+    slug: "online-clock",
+    language: "de",
+  },
+  {
+    slug: "online-clock",
+    language: "en",
+  },
+  {
+    slug: "online-clock",
+    language: "es",
+  },
+  {
+    slug: "online-clock",
+    language: "fr",
+  },
+  {
+    slug: "online-clock",
+    language: "he",
+  },
+  {
+    slug: "online-clock",
+    language: "hi",
+  },
+  {
+    slug: "online-clock",
+    language: "id",
+  },
+  {
+    slug: "online-clock",
+    language: "it",
+  },
+  {
+    slug: "online-clock",
+    language: "ja",
+  },
+  {
+    slug: "online-clock",
+    language: "ko",
+  },
+  {
+    slug: "online-clock",
+    language: "ms",
+  },
+  {
+    slug: "online-clock",
+    language: "nl",
+  },
+  {
+    slug: "online-clock",
+    language: "no",
+  },
+  {
+    slug: "online-clock",
+    language: "pl",
+  },
+  {
+    slug: "online-clock",
+    language: "pt",
+  },
+  {
+    slug: "online-clock",
+    language: "ru",
+  },
+  {
+    slug: "online-clock",
+    language: "sv",
+  },
+  {
+    slug: "online-clock",
+    language: "th",
+  },
+  {
+    slug: "online-clock",
+    language: "tr",
+  },
+  {
+    slug: "online-clock",
+    language: "vi",
+  },
+  {
+    slug: "online-clock",
+    language: "zh-CN",
+  },
+  {
+    slug: "online-clock",
+    language: "zh-TW",
+  },
+  {
     slug: "online-piano",
     language: "ar",
   },
