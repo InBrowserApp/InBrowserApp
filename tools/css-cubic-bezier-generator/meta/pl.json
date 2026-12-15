@@ -1,0 +1,4 @@
+{
+  "name": "Generator krzywej Béziera CSS",
+  "description": "Przeciągnij dwa punkty kontrolne lub edytuj ich współrzędne, aby utworzyć krzywą łagodzenia CSS cubic-bezier(). Porównaj ją z ruchem liniowym i skopiuj wartość CSS."
+}

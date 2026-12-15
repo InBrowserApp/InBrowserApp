@@ -1,0 +1,18 @@
+{
+  "curve": "Easingkurva",
+  "drag": "Dra kontrollpunkterna eller redigera deras koordinater.",
+  "time": "Tid",
+  "progress": "Förlopp",
+  "presets": "Förinställningar",
+  "first": "Första kontrollpunkten",
+  "second": "Andra kontrollpunkten",
+  "invalid": "Ange decimaltal. X-värden måste ligga mellan 0 och 1.",
+  "value": "CSS-värde",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades",
+  "preview": "Förhandsvisning av rörelse",
+  "play": "Spela upp",
+  "custom": "Din kurva",
+  "linear": "Linjär"
+}

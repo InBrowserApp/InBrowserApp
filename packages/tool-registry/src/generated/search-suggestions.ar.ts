@@ -849,6 +849,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "مولّد منحنى بيزييه التكعيبي في CSS",
+    slug: "css-cubic-bezier-generator",
+  },
+  {
+    category: "web",
     name: "مولد تدرجات CSS",
     slug: "css-gradient-generator",
   },

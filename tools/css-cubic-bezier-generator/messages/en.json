@@ -1,0 +1,18 @@
+{
+  "curve": "Easing curve",
+  "drag": "Drag the control points or edit their coordinates.",
+  "time": "Time",
+  "progress": "Progress",
+  "presets": "Presets",
+  "first": "First control point",
+  "second": "Second control point",
+  "invalid": "Enter decimal numbers. X values must be between 0 and 1.",
+  "value": "CSS value",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "preview": "Motion preview",
+  "play": "Play",
+  "custom": "Your curve",
+  "linear": "Linear"
+}

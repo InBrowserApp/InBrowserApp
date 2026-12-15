@@ -849,6 +849,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "מחולל עקומת בזייה מעוקבת ב־CSS",
+    slug: "css-cubic-bezier-generator",
+  },
+  {
+    category: "web",
     name: "מחולל גרדיאנטים CSS",
     slug: "css-gradient-generator",
   },

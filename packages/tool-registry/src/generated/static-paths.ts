@@ -15550,6 +15550,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "css-cubic-bezier-generator",
+    language: "ar",
+  },
+  {
+    slug: "css-cubic-bezier-generator",
+    language: "de",
+  },
+  {
+    slug: "css-cubic-bezier-generator",
+    language: "en",
+  },
+  {
+    slug: "css-cubic-bezier-generator",
+    language: "es",
+  },
+  {
+    slug: "css-cubic-bezier-generator",
+    language: "fr",
+  },
+  {
+    slug: "css-cubic-bezier-generator",
+    language: "he",
+  },
+  {
+    slug: "css-cubic-bezier-generator",
+    language: "hi",
+  },
+  {
+    slug: "css-cubic-bezier-generator",
+    language: "id",
+  },
+  {
+    slug: "css-cubic-bezier-generator",
+    language: "it",
+  },
+  {
+    slug: "css-cubic-bezier-generator",
+    language: "ja",
+  },
+  {
+    slug: "css-cubic-bezier-generator",
+    language: "ko",
+  },
+  {
+    slug: "css-cubic-bezier-generator",
+    language: "ms",
+  },
+  {
+    slug: "css-cubic-bezier-generator",
+    language: "nl",
+  },
+  {
+    slug: "css-cubic-bezier-generator",
+    language: "no",
+  },
+  {
+    slug: "css-cubic-bezier-generator",
+    language: "pl",
+  },
+  {
+    slug: "css-cubic-bezier-generator",
+    language: "pt",
+  },
+  {
+    slug: "css-cubic-bezier-generator",
+    language: "ru",
+  },
+  {
+    slug: "css-cubic-bezier-generator",
+    language: "sv",
+  },
+  {
+    slug: "css-cubic-bezier-generator",
+    language: "th",
+  },
+  {
+    slug: "css-cubic-bezier-generator",
+    language: "tr",
+  },
+  {
+    slug: "css-cubic-bezier-generator",
+    language: "vi",
+  },
+  {
+    slug: "css-cubic-bezier-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "css-cubic-bezier-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "css-gradient-generator",
     language: "ar",
   },

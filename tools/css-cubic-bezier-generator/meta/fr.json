@@ -1,0 +1,4 @@
+{
+  "name": "Générateur de courbes de Bézier cubiques CSS",
+  "description": "Déplacez deux points de contrôle ou modifiez leurs coordonnées pour créer une courbe de progression CSS cubic-bezier(). Comparez-la à un mouvement linéaire et copiez la valeur CSS."
+}

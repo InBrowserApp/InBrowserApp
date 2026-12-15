@@ -849,6 +849,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS Kübik Bézier Oluşturucu",
+    slug: "css-cubic-bezier-generator",
+  },
+  {
+    category: "web",
     name: "CSS Gradyan Oluşturucu",
     slug: "css-gradient-generator",
   },

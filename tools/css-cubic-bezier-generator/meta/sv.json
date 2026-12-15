@@ -1,0 +1,4 @@
+{
+  "name": "CSS cubic Bézier-generator",
+  "description": "Dra två kontrollpunkter eller redigera deras koordinater för att skapa en CSS-easingkurva med cubic-bezier(). Jämför den med linjär rörelse och kopiera CSS-värdet."
+}

@@ -1,0 +1,18 @@
+{
+  "curve": "Krzywa łagodzenia",
+  "drag": "Przeciągnij punkty kontrolne lub edytuj ich współrzędne.",
+  "time": "Czas",
+  "progress": "Postęp",
+  "presets": "Ustawienia wstępne",
+  "first": "Pierwszy punkt kontrolny",
+  "second": "Drugi punkt kontrolny",
+  "invalid": "Wpisz liczby dziesiętne. Wartości X muszą mieścić się między 0 a 1.",
+  "value": "Wartość CSS",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "preview": "Podgląd ruchu",
+  "play": "Odtwórz",
+  "custom": "Twoja krzywa",
+  "linear": "Liniowa"
+}

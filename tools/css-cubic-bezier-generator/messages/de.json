@@ -1,0 +1,18 @@
+{
+  "curve": "Easingkurve",
+  "drag": "Ziehe die Kontrollpunkte oder bearbeite ihre Koordinaten.",
+  "time": "Zeit",
+  "progress": "Fortschritt",
+  "presets": "Vorlagen",
+  "first": "Erster Kontrollpunkt",
+  "second": "Zweiter Kontrollpunkt",
+  "invalid": "Gib Dezimalzahlen ein. X-Werte müssen zwischen 0 und 1 liegen.",
+  "value": "CSS-Wert",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "preview": "Bewegungsvorschau",
+  "play": "Abspielen",
+  "custom": "Deine Kurve",
+  "linear": "Linear"
+}

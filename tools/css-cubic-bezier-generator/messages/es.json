@@ -1,0 +1,18 @@
+{
+  "curve": "Curva de aceleración",
+  "drag": "Arrastra los puntos de control o edita sus coordenadas.",
+  "time": "Tiempo",
+  "progress": "Progreso",
+  "presets": "Valores predefinidos",
+  "first": "Primer punto de control",
+  "second": "Segundo punto de control",
+  "invalid": "Introduce números decimales. Los valores X deben estar entre 0 y 1.",
+  "value": "Valor CSS",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Error al copiar",
+  "preview": "Vista previa del movimiento",
+  "play": "Reproducir",
+  "custom": "Tu curva",
+  "linear": "Lineal"
+}

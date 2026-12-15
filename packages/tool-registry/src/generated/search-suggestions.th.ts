@@ -849,6 +849,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "เครื่องสร้าง CSS cubic-bezier",
+    slug: "css-cubic-bezier-generator",
+  },
+  {
+    category: "web",
     name: "ตัวสร้างไล่สี CSS",
     slug: "css-gradient-generator",
   },

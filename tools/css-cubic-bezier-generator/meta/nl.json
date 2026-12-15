@@ -1,0 +1,4 @@
+{
+  "name": "CSS cubic Bézier-generator",
+  "description": "Sleep twee controlepunten of bewerk hun coördinaten om een CSS-versnellingscurve met cubic-bezier() te maken. Vergelijk deze met lineaire beweging en kopieer de CSS-waarde."
+}

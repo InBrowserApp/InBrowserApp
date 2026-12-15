@@ -1,0 +1,4 @@
+{
+  "name": "CSS 三次貝茲曲線產生器",
+  "description": "拖曳兩個控制點或編輯座標，建立 CSS cubic-bezier() 緩動曲線。與線性運動比較並複製 CSS 值。"
+}

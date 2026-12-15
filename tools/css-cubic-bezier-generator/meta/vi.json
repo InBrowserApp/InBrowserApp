@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tạo CSS cubic-bezier",
+  "description": "Kéo hai điểm điều khiển hoặc sửa tọa độ để tạo đường cong easing CSS cubic-bezier(). So sánh với chuyển động tuyến tính và sao chép giá trị CSS."
+}

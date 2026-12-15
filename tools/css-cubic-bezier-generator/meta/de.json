@@ -1,0 +1,4 @@
+{
+  "name": "CSS-Bézierkurven-Generator",
+  "description": "Ziehe zwei Kontrollpunkte oder bearbeite ihre Koordinaten, um eine CSS-Easingkurve mit cubic-bezier() zu erstellen. Vergleiche sie mit einer linearen Bewegung und kopiere den CSS-Wert."
+}

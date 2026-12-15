@@ -1,0 +1,4 @@
+{
+  "name": "CSS Cubic Bézier Generator",
+  "description": "Drag two control points or edit their coordinates to create a CSS cubic-bezier() easing curve. Compare it with linear motion and copy the CSS value."
+}

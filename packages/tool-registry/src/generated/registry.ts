@@ -22380,6 +22380,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["css-grid-generator"],
   },
   {
+    slug: "css-cubic-bezier-generator",
+    category: "web",
+    icon: "chart-spline",
+    tags: [
+      "CSS",
+      "cubic-bezier",
+      "bezier curve",
+      "easing",
+      "timing function",
+      "transition",
+      "animation",
+      "ease-in-out",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد منحنى بيزييه التكعيبي في CSS",
+        description:
+          "اسحب نقطتي تحكم أو عدّل إحداثياتهما لإنشاء منحنى تسارع CSS باستخدام cubic-bezier(). قارن الحركة بالحركة الخطية وانسخ قيمة CSS.",
+      },
+      de: {
+        name: "CSS-Bézierkurven-Generator",
+        description:
+          "Ziehe zwei Kontrollpunkte oder bearbeite ihre Koordinaten, um eine CSS-Easingkurve mit cubic-bezier() zu erstellen. Vergleiche sie mit einer linearen Bewegung und kopiere den CSS-Wert.",
+      },
+      en: {
+        name: "CSS Cubic Bézier Generator",
+        description:
+          "Drag two control points or edit their coordinates to create a CSS cubic-bezier() easing curve. Compare it with linear motion and copy the CSS value.",
+      },
+      es: {
+        name: "Generador CSS de curvas Bézier cúbicas",
+        description:
+          "Arrastra dos puntos de control o edita sus coordenadas para crear una curva de aceleración CSS cubic-bezier(). Compárala con el movimiento lineal y copia el valor CSS.",
+      },
+      fr: {
+        name: "Générateur de courbes de Bézier cubiques CSS",
+        description:
+          "Déplacez deux points de contrôle ou modifiez leurs coordonnées pour créer une courbe de progression CSS cubic-bezier(). Comparez-la à un mouvement linéaire et copiez la valeur CSS.",
+      },
+      he: {
+        name: "מחולל עקומת בזייה מעוקבת ב־CSS",
+        description:
+          "גררו שתי נקודות בקרה או ערכו את הקואורדינטות שלהן ליצירת עקומת ריכוך CSS מסוג cubic-bezier(). השוו לתנועה ליניארית והעתיקו את הערך.",
+      },
+      hi: {
+        name: "CSS क्यूबिक बेज़ियर जनरेटर",
+        description:
+          "दो नियंत्रण बिंदु खींचें या उनके निर्देशांक बदलकर CSS cubic-bezier() ईजिंग कर्व बनाएँ। रैखिक गति से तुलना करें और CSS मान कॉपी करें।",
+      },
+      id: {
+        name: "Generator Kurva Bézier Kubik CSS",
+        description:
+          "Seret dua titik kontrol atau ubah koordinatnya untuk membuat kurva easing CSS cubic-bezier(). Bandingkan dengan gerak linear dan salin nilai CSS.",
+      },
+      it: {
+        name: "Generatore CSS di curve Bézier cubiche",
+        description:
+          "Trascina due punti di controllo o modifica le coordinate per creare una curva di andamento CSS cubic-bezier(). Confrontala con un movimento lineare e copia il valore CSS.",
+      },
+      ja: {
+        name: "CSS cubic-bezier ジェネレーター",
+        description:
+          "2つの制御点をドラッグするか座標を編集して、CSS cubic-bezier() のイージング曲線を作成します。等速の動きと比較し、CSS値をコピーできます。",
+      },
+      ko: {
+        name: "CSS cubic-bezier 생성기",
+        description:
+          "두 제어점을 드래그하거나 좌표를 수정해 CSS cubic-bezier() 이징 곡선을 만드세요. 선형 움직임과 비교하고 CSS 값을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Bézier Kubik CSS",
+        description:
+          "Seret dua titik kawalan atau ubah koordinatnya untuk mencipta lengkung easing CSS cubic-bezier(). Bandingkan dengan gerakan linear dan salin nilai CSS.",
+      },
+      nl: {
+        name: "CSS cubic Bézier-generator",
+        description:
+          "Sleep twee controlepunten of bewerk hun coördinaten om een CSS-versnellingscurve met cubic-bezier() te maken. Vergelijk deze met lineaire beweging en kopieer de CSS-waarde.",
+      },
+      no: {
+        name: "CSS cubic Bézier-generator",
+        description:
+          "Dra to kontrollpunkter eller rediger koordinatene for å lage en CSS-easingkurve med cubic-bezier(). Sammenlign med lineær bevegelse og kopier CSS-verdien.",
+      },
+      pl: {
+        name: "Generator krzywej Béziera CSS",
+        description:
+          "Przeciągnij dwa punkty kontrolne lub edytuj ich współrzędne, aby utworzyć krzywą łagodzenia CSS cubic-bezier(). Porównaj ją z ruchem liniowym i skopiuj wartość CSS.",
+      },
+      pt: {
+        name: "Gerador CSS de curva Bézier cúbica",
+        description:
+          "Arraste dois pontos de controle ou edite suas coordenadas para criar uma curva de aceleração CSS cubic-bezier(). Compare com o movimento linear e copie o valor CSS.",
+      },
+      ru: {
+        name: "Генератор кривой Безье CSS",
+        description:
+          "Перетащите две контрольные точки или измените их координаты, чтобы создать кривую плавности CSS cubic-bezier(). Сравните её с линейным движением и скопируйте значение CSS.",
+      },
+      sv: {
+        name: "CSS cubic Bézier-generator",
+        description:
+          "Dra två kontrollpunkter eller redigera deras koordinater för att skapa en CSS-easingkurva med cubic-bezier(). Jämför den med linjär rörelse och kopiera CSS-värdet.",
+      },
+      th: {
+        name: "เครื่องสร้าง CSS cubic-bezier",
+        description:
+          "ลากจุดควบคุมสองจุดหรือแก้ไขพิกัดเพื่อสร้างเส้นโค้ง easing ของ CSS cubic-bezier() เปรียบเทียบกับการเคลื่อนที่เชิงเส้นและคัดลอกค่า CSS",
+      },
+      tr: {
+        name: "CSS Kübik Bézier Oluşturucu",
+        description:
+          "CSS cubic-bezier() geçiş eğrisi oluşturmak için iki kontrol noktasını sürükleyin veya koordinatlarını düzenleyin. Doğrusal hareketle karşılaştırın ve CSS değerini kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo CSS cubic-bezier",
+        description:
+          "Kéo hai điểm điều khiển hoặc sửa tọa độ để tạo đường cong easing CSS cubic-bezier(). So sánh với chuyển động tuyến tính và sao chép giá trị CSS.",
+      },
+      "zh-CN": {
+        name: "CSS 三次贝塞尔曲线生成器",
+        description:
+          "拖动两个控制点或编辑坐标，创建 CSS cubic-bezier() 缓动曲线。与线性运动比较并复制 CSS 值。",
+      },
+      "zh-TW": {
+        name: "CSS 三次貝茲曲線產生器",
+        description:
+          "拖曳兩個控制點或編輯座標，建立 CSS cubic-bezier() 緩動曲線。與線性運動比較並複製 CSS 值。",
+      },
+    },
+    relatedGroups: ["css-effects"],
+    relatedTools: ["css-gradient-generator", "css-box-shadow-generator"],
+  },
+  {
     slug: "css-gradient-generator",
     category: "web",
     icon: "image",
@@ -140062,6 +140196,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["css-effects", "css-sizing"],
     relatedTools: ["css-grid-generator"],
+  },
+  "css-cubic-bezier-generator": {
+    slug: "css-cubic-bezier-generator",
+    category: "web",
+    icon: "chart-spline",
+    tags: [
+      "CSS",
+      "cubic-bezier",
+      "bezier curve",
+      "easing",
+      "timing function",
+      "transition",
+      "animation",
+      "ease-in-out",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد منحنى بيزييه التكعيبي في CSS",
+        description:
+          "اسحب نقطتي تحكم أو عدّل إحداثياتهما لإنشاء منحنى تسارع CSS باستخدام cubic-bezier(). قارن الحركة بالحركة الخطية وانسخ قيمة CSS.",
+      },
+      de: {
+        name: "CSS-Bézierkurven-Generator",
+        description:
+          "Ziehe zwei Kontrollpunkte oder bearbeite ihre Koordinaten, um eine CSS-Easingkurve mit cubic-bezier() zu erstellen. Vergleiche sie mit einer linearen Bewegung und kopiere den CSS-Wert.",
+      },
+      en: {
+        name: "CSS Cubic Bézier Generator",
+        description:
+          "Drag two control points or edit their coordinates to create a CSS cubic-bezier() easing curve. Compare it with linear motion and copy the CSS value.",
+      },
+      es: {
+        name: "Generador CSS de curvas Bézier cúbicas",
+        description:
+          "Arrastra dos puntos de control o edita sus coordenadas para crear una curva de aceleración CSS cubic-bezier(). Compárala con el movimiento lineal y copia el valor CSS.",
+      },
+      fr: {
+        name: "Générateur de courbes de Bézier cubiques CSS",
+        description:
+          "Déplacez deux points de contrôle ou modifiez leurs coordonnées pour créer une courbe de progression CSS cubic-bezier(). Comparez-la à un mouvement linéaire et copiez la valeur CSS.",
+      },
+      he: {
+        name: "מחולל עקומת בזייה מעוקבת ב־CSS",
+        description:
+          "גררו שתי נקודות בקרה או ערכו את הקואורדינטות שלהן ליצירת עקומת ריכוך CSS מסוג cubic-bezier(). השוו לתנועה ליניארית והעתיקו את הערך.",
+      },
+      hi: {
+        name: "CSS क्यूबिक बेज़ियर जनरेटर",
+        description:
+          "दो नियंत्रण बिंदु खींचें या उनके निर्देशांक बदलकर CSS cubic-bezier() ईजिंग कर्व बनाएँ। रैखिक गति से तुलना करें और CSS मान कॉपी करें।",
+      },
+      id: {
+        name: "Generator Kurva Bézier Kubik CSS",
+        description:
+          "Seret dua titik kontrol atau ubah koordinatnya untuk membuat kurva easing CSS cubic-bezier(). Bandingkan dengan gerak linear dan salin nilai CSS.",
+      },
+      it: {
+        name: "Generatore CSS di curve Bézier cubiche",
+        description:
+          "Trascina due punti di controllo o modifica le coordinate per creare una curva di andamento CSS cubic-bezier(). Confrontala con un movimento lineare e copia il valore CSS.",
+      },
+      ja: {
+        name: "CSS cubic-bezier ジェネレーター",
+        description:
+          "2つの制御点をドラッグするか座標を編集して、CSS cubic-bezier() のイージング曲線を作成します。等速の動きと比較し、CSS値をコピーできます。",
+      },
+      ko: {
+        name: "CSS cubic-bezier 생성기",
+        description:
+          "두 제어점을 드래그하거나 좌표를 수정해 CSS cubic-bezier() 이징 곡선을 만드세요. 선형 움직임과 비교하고 CSS 값을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Bézier Kubik CSS",
+        description:
+          "Seret dua titik kawalan atau ubah koordinatnya untuk mencipta lengkung easing CSS cubic-bezier(). Bandingkan dengan gerakan linear dan salin nilai CSS.",
+      },
+      nl: {
+        name: "CSS cubic Bézier-generator",
+        description:
+          "Sleep twee controlepunten of bewerk hun coördinaten om een CSS-versnellingscurve met cubic-bezier() te maken. Vergelijk deze met lineaire beweging en kopieer de CSS-waarde.",
+      },
+      no: {
+        name: "CSS cubic Bézier-generator",
+        description:
+          "Dra to kontrollpunkter eller rediger koordinatene for å lage en CSS-easingkurve med cubic-bezier(). Sammenlign med lineær bevegelse og kopier CSS-verdien.",
+      },
+      pl: {
+        name: "Generator krzywej Béziera CSS",
+        description:
+          "Przeciągnij dwa punkty kontrolne lub edytuj ich współrzędne, aby utworzyć krzywą łagodzenia CSS cubic-bezier(). Porównaj ją z ruchem liniowym i skopiuj wartość CSS.",
+      },
+      pt: {
+        name: "Gerador CSS de curva Bézier cúbica",
+        description:
+          "Arraste dois pontos de controle ou edite suas coordenadas para criar uma curva de aceleração CSS cubic-bezier(). Compare com o movimento linear e copie o valor CSS.",
+      },
+      ru: {
+        name: "Генератор кривой Безье CSS",
+        description:
+          "Перетащите две контрольные точки или измените их координаты, чтобы создать кривую плавности CSS cubic-bezier(). Сравните её с линейным движением и скопируйте значение CSS.",
+      },
+      sv: {
+        name: "CSS cubic Bézier-generator",
+        description:
+          "Dra två kontrollpunkter eller redigera deras koordinater för att skapa en CSS-easingkurva med cubic-bezier(). Jämför den med linjär rörelse och kopiera CSS-värdet.",
+      },
+      th: {
+        name: "เครื่องสร้าง CSS cubic-bezier",
+        description:
+          "ลากจุดควบคุมสองจุดหรือแก้ไขพิกัดเพื่อสร้างเส้นโค้ง easing ของ CSS cubic-bezier() เปรียบเทียบกับการเคลื่อนที่เชิงเส้นและคัดลอกค่า CSS",
+      },
+      tr: {
+        name: "CSS Kübik Bézier Oluşturucu",
+        description:
+          "CSS cubic-bezier() geçiş eğrisi oluşturmak için iki kontrol noktasını sürükleyin veya koordinatlarını düzenleyin. Doğrusal hareketle karşılaştırın ve CSS değerini kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo CSS cubic-bezier",
+        description:
+          "Kéo hai điểm điều khiển hoặc sửa tọa độ để tạo đường cong easing CSS cubic-bezier(). So sánh với chuyển động tuyến tính và sao chép giá trị CSS.",
+      },
+      "zh-CN": {
+        name: "CSS 三次贝塞尔曲线生成器",
+        description:
+          "拖动两个控制点或编辑坐标，创建 CSS cubic-bezier() 缓动曲线。与线性运动比较并复制 CSS 值。",
+      },
+      "zh-TW": {
+        name: "CSS 三次貝茲曲線產生器",
+        description:
+          "拖曳兩個控制點或編輯座標，建立 CSS cubic-bezier() 緩動曲線。與線性運動比較並複製 CSS 值。",
+      },
+    },
+    relatedGroups: ["css-effects"],
+    relatedTools: ["css-gradient-generator", "css-box-shadow-generator"],
   },
   "css-gradient-generator": {
     slug: "css-gradient-generator",

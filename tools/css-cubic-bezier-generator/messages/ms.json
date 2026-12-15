@@ -1,0 +1,18 @@
+{
+  "curve": "Lengkung easing",
+  "drag": "Seret titik kawalan atau ubah koordinatnya.",
+  "time": "Masa",
+  "progress": "Kemajuan",
+  "presets": "Pratetap",
+  "first": "Titik kawalan pertama",
+  "second": "Titik kawalan kedua",
+  "invalid": "Masukkan nombor perpuluhan. Nilai X mesti antara 0 dan 1.",
+  "value": "Nilai CSS",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "preview": "Pratonton gerakan",
+  "play": "Main",
+  "custom": "Lengkung anda",
+  "linear": "Linear"
+}

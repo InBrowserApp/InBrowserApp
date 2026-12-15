@@ -1,0 +1,4 @@
+{
+  "name": "CSS cubic-bezier ジェネレーター",
+  "description": "2つの制御点をドラッグするか座標を編集して、CSS cubic-bezier() のイージング曲線を作成します。等速の動きと比較し、CSS値をコピーできます。"
+}
