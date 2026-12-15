@@ -3194,7 +3194,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "Primtallsfaktorisering kalkulator",
+    name: "Kalkulator for primtallsfaktorisering",
     slug: "prime-factorization-calculator",
   },
   {

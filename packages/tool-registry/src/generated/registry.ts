@@ -84285,12 +84285,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Uraikan nombor kepada faktor perdana, lihat hasil darab dengan kuasa dan semak sama ada nombor itu perdana. Senaraikan dan salin semua pembahagi positif.",
       },
       nl: {
-        name: "Priemfactoren calculator",
+        name: "Priemfactorencalculator",
         description:
           "Ontbind een getal in priemfactoren, bekijk het product met exponenten en controleer of het een priemgetal is. Toon en kopieer alle positieve delers.",
       },
       no: {
-        name: "Primtallsfaktorisering kalkulator",
+        name: "Kalkulator for primtallsfaktorisering",
         description:
           "Del opp et tall i primtallsfaktorer, se produktet med eksponenter og sjekk om tallet er et primtall. Vis og kopier alle positive divisorer.",
       },
@@ -84310,7 +84310,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Разложите число на простые множители, посмотрите произведение со степенями и проверьте, является ли число простым. Выведите и скопируйте все положительные делители.",
       },
       sv: {
-        name: "Primtalsfaktorisering kalkylator",
+        name: "Kalkylator för primtalsfaktorisering",
         description:
           "Dela upp ett tal i primtalsfaktorer, se produkten med exponenter och kontrollera om det är ett primtal. Visa och kopiera alla positiva delare.",
       },
@@ -201157,12 +201157,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Uraikan nombor kepada faktor perdana, lihat hasil darab dengan kuasa dan semak sama ada nombor itu perdana. Senaraikan dan salin semua pembahagi positif.",
       },
       nl: {
-        name: "Priemfactoren calculator",
+        name: "Priemfactorencalculator",
         description:
           "Ontbind een getal in priemfactoren, bekijk het product met exponenten en controleer of het een priemgetal is. Toon en kopieer alle positieve delers.",
       },
       no: {
-        name: "Primtallsfaktorisering kalkulator",
+        name: "Kalkulator for primtallsfaktorisering",
         description:
           "Del opp et tall i primtallsfaktorer, se produktet med eksponenter og sjekk om tallet er et primtall. Vis og kopier alle positive divisorer.",
       },
@@ -201182,7 +201182,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Разложите число на простые множители, посмотрите произведение со степенями и проверьте, является ли число простым. Выведите и скопируйте все положительные делители.",
       },
       sv: {
-        name: "Primtalsfaktorisering kalkylator",
+        name: "Kalkylator för primtalsfaktorisering",
         description:
           "Dela upp ett tal i primtalsfaktorer, se produkten med exponenter och kontrollera om det är ett primtal. Visa och kopiera alla positiva delare.",
       },

@@ -1,16 +1,15 @@
 const superscripts = "⁰¹²³⁴⁵⁶⁷⁸⁹"
 
+const localizedDigits =
+  "٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹०१२३४५६७८९０１２３４５６７８９๐๑๒๓๔๕๖๗๘๙"
+
 export function factor(input: string) {
-  const digits = input
-    .trim()
-    .replace(/[٠-٩۰-۹०-९０-９๐-๙]/g, (digit) =>
-      String(
-        "٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹०१२३४५६७८९０１２３４５６７８９๐๑๒๓๔๕๖๗๘๙".indexOf(
-          digit
-        ) % 10
-      )
-    )
-  if (!/^\d{1,12}$/.test(digits) || Number(digits) === 0) return null
+  const trimmed = input.trim()
+  if (trimmed.length > 12) return null
+  const digits = trimmed.replace(/[٠-٩۰-۹०-९０-９๐-๙]/g, (digit) =>
+    String(localizedDigits.indexOf(digit) % 10)
+  )
+  if (!/^\d+$/.test(digits) || Number(digits) === 0) return null
 
   let rest = Number(digits)
   const powers: string[] = []

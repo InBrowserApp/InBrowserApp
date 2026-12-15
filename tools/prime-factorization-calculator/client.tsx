@@ -20,7 +20,8 @@ export default function PrimeFactorizationCalculator({
     if (node) setInput(node.value)
   }, [])
   const result = factor(input)
-  const invalid = !!input.trim() && !result
+  const empty = !input.trim()
+  const invalid = !empty && !result
   const list = result?.divisors.join(", ") ?? ""
 
   return (
@@ -36,12 +37,12 @@ export default function PrimeFactorizationCalculator({
             size="sm"
             className="min-h-9"
             onClick={() => {
-              setInput(input ? "" : "360")
+              setInput(empty ? "360" : "")
               field.current?.focus()
             }}
           >
-            {input ? <Eraser /> : <BookOpen />}
-            {input ? m.clear : m.example}
+            {empty ? <BookOpen /> : <Eraser />}
+            {empty ? m.example : m.clear}
           </Button>
         </div>
         <Input
@@ -96,13 +97,15 @@ export default function PrimeFactorizationCalculator({
         </div>
       </div>
       {result && (
-        <div className="grid min-w-0 gap-2 rounded-xl border bg-card p-4 sm:p-5 md:col-span-2">
+        <div
+          key={result.product}
+          className="grid min-w-0 gap-2 rounded-xl border bg-card p-4 sm:p-5 md:col-span-2"
+        >
           <div className="flex items-center justify-between gap-2">
             <span className="font-medium">
               {m.divisors} ({result.divisors.length})
             </span>
             <ToolCopyButton
-              key={list}
               size="icon-sm"
               value={list}
               copyLabel={m.copyDivisors}
