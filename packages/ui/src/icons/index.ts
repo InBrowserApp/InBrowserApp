@@ -154,6 +154,7 @@ export {
   Network,
   Pause,
   Percent,
+  PiggyBank,
   Piano,
   Palette,
   Paintbrush,

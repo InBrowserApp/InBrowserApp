@@ -3523,6 +3523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "saml-response-viewer",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณเป้าหมายเงินออม",
+    slug: "savings-goal-calculator",
+  },
+  {
     category: "developer",
     name: "เปรียบเทียบ SBOM",
     slug: "sbom-diff",

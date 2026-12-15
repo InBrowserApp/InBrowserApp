@@ -64770,6 +64770,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "savings-goal-calculator",
+    language: "ar",
+  },
+  {
+    slug: "savings-goal-calculator",
+    language: "de",
+  },
+  {
+    slug: "savings-goal-calculator",
+    language: "en",
+  },
+  {
+    slug: "savings-goal-calculator",
+    language: "es",
+  },
+  {
+    slug: "savings-goal-calculator",
+    language: "fr",
+  },
+  {
+    slug: "savings-goal-calculator",
+    language: "he",
+  },
+  {
+    slug: "savings-goal-calculator",
+    language: "hi",
+  },
+  {
+    slug: "savings-goal-calculator",
+    language: "id",
+  },
+  {
+    slug: "savings-goal-calculator",
+    language: "it",
+  },
+  {
+    slug: "savings-goal-calculator",
+    language: "ja",
+  },
+  {
+    slug: "savings-goal-calculator",
+    language: "ko",
+  },
+  {
+    slug: "savings-goal-calculator",
+    language: "ms",
+  },
+  {
+    slug: "savings-goal-calculator",
+    language: "nl",
+  },
+  {
+    slug: "savings-goal-calculator",
+    language: "no",
+  },
+  {
+    slug: "savings-goal-calculator",
+    language: "pl",
+  },
+  {
+    slug: "savings-goal-calculator",
+    language: "pt",
+  },
+  {
+    slug: "savings-goal-calculator",
+    language: "ru",
+  },
+  {
+    slug: "savings-goal-calculator",
+    language: "sv",
+  },
+  {
+    slug: "savings-goal-calculator",
+    language: "th",
+  },
+  {
+    slug: "savings-goal-calculator",
+    language: "tr",
+  },
+  {
+    slug: "savings-goal-calculator",
+    language: "vi",
+  },
+  {
+    slug: "savings-goal-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "savings-goal-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "sbom-diff",
     language: "ar",
   },

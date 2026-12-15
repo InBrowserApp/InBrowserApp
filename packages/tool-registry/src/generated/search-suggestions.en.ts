@@ -3523,6 +3523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "saml-response-viewer",
   },
   {
+    category: "finance",
+    name: "Savings Goal Calculator",
+    slug: "savings-goal-calculator",
+  },
+  {
     category: "developer",
     name: "SBOM Diff",
     slug: "sbom-diff",

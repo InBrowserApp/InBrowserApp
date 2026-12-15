@@ -3523,6 +3523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "saml-response-viewer",
   },
   {
+    category: "finance",
+    name: "Calcolatore obiettivo di risparmio",
+    slug: "savings-goal-calculator",
+  },
+  {
     category: "developer",
     name: "Confronto SBOM",
     slug: "sbom-diff",
