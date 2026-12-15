@@ -26130,6 +26130,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "fuel-cost-calculator",
+    language: "ar",
+  },
+  {
+    slug: "fuel-cost-calculator",
+    language: "de",
+  },
+  {
+    slug: "fuel-cost-calculator",
+    language: "en",
+  },
+  {
+    slug: "fuel-cost-calculator",
+    language: "es",
+  },
+  {
+    slug: "fuel-cost-calculator",
+    language: "fr",
+  },
+  {
+    slug: "fuel-cost-calculator",
+    language: "he",
+  },
+  {
+    slug: "fuel-cost-calculator",
+    language: "hi",
+  },
+  {
+    slug: "fuel-cost-calculator",
+    language: "id",
+  },
+  {
+    slug: "fuel-cost-calculator",
+    language: "it",
+  },
+  {
+    slug: "fuel-cost-calculator",
+    language: "ja",
+  },
+  {
+    slug: "fuel-cost-calculator",
+    language: "ko",
+  },
+  {
+    slug: "fuel-cost-calculator",
+    language: "ms",
+  },
+  {
+    slug: "fuel-cost-calculator",
+    language: "nl",
+  },
+  {
+    slug: "fuel-cost-calculator",
+    language: "no",
+  },
+  {
+    slug: "fuel-cost-calculator",
+    language: "pl",
+  },
+  {
+    slug: "fuel-cost-calculator",
+    language: "pt",
+  },
+  {
+    slug: "fuel-cost-calculator",
+    language: "ru",
+  },
+  {
+    slug: "fuel-cost-calculator",
+    language: "sv",
+  },
+  {
+    slug: "fuel-cost-calculator",
+    language: "th",
+  },
+  {
+    slug: "fuel-cost-calculator",
+    language: "tr",
+  },
+  {
+    slug: "fuel-cost-calculator",
+    language: "vi",
+  },
+  {
+    slug: "fuel-cost-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "fuel-cost-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "fuse-bead-pattern-maker",
     language: "ar",
   },

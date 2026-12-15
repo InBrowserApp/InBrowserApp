@@ -1,0 +1,19 @@
+{
+  "distance": "Kjørelengde én vei",
+  "distanceUnit": "Enhet for kjørelengde",
+  "roundTrip": "Ta med returen",
+  "economy": "Drivstofforbruk",
+  "economyUnit": "Enhet for drivstofforbruk",
+  "price": "Drivstoffpris",
+  "priceUnit": "Enhet for drivstoffpris",
+  "error": "Skriv inn et tall som er større enn null.",
+  "priceError": "Skriv inn en pris på null eller mer.",
+  "estimate": "Anslått drivstoffkostnad",
+  "currency": "I samme valuta som drivstoffprisen.",
+  "totalDistance": "Total kjørelengde",
+  "fuel": "Drivstoffbehov",
+  "costPerUnit": "Kostnad per {unit}",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere"
+}

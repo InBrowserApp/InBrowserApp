@@ -1423,6 +1423,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "finance",
+    name: "Calculadora de gasto de combustible",
+    slug: "fuel-cost-calculator",
+  },
+  {
     category: "image",
     name: "Creador de patrones de cuentas termofusibles",
     slug: "fuse-bead-pattern-maker",

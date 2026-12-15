@@ -1,0 +1,19 @@
+{
+  "distance": "One-way distance",
+  "distanceUnit": "Distance unit",
+  "roundTrip": "Include the return trip",
+  "economy": "Fuel economy",
+  "economyUnit": "Fuel economy unit",
+  "price": "Fuel price",
+  "priceUnit": "Fuel price unit",
+  "error": "Enter a number greater than zero.",
+  "priceError": "Enter a price of zero or more.",
+  "estimate": "Estimated fuel cost",
+  "currency": "In the same currency as your fuel price.",
+  "totalDistance": "Total distance",
+  "fuel": "Fuel needed",
+  "costPerUnit": "Cost per {unit}",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "copyFailed": "Copy failed"
+}

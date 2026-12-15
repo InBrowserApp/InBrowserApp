@@ -1423,6 +1423,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "finance",
+    name: "Calcul du coût du carburant",
+    slug: "fuel-cost-calculator",
+  },
+  {
     category: "image",
     name: "Créateur de modèles de perles à repasser",
     slug: "fuse-bead-pattern-maker",

@@ -1423,6 +1423,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "finance",
+    name: "Калькулятор расхода и стоимости топлива",
+    slug: "fuel-cost-calculator",
+  },
+  {
     category: "image",
     name: "Редактор схем для термомозаики",
     slug: "fuse-bead-pattern-maker",

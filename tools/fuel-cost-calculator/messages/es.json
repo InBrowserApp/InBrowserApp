@@ -1,0 +1,19 @@
+{
+  "distance": "Distancia de ida",
+  "distanceUnit": "Unidad de distancia",
+  "roundTrip": "Incluir la vuelta",
+  "economy": "Consumo medio",
+  "economyUnit": "Unidad de consumo",
+  "price": "Precio del combustible",
+  "priceUnit": "Precio por litro o galón",
+  "error": "Introduce un número mayor que cero.",
+  "priceError": "Introduce un precio igual o superior a cero.",
+  "estimate": "Coste estimado del combustible",
+  "currency": "En la misma moneda que el precio del combustible.",
+  "totalDistance": "Distancia total",
+  "fuel": "Combustible necesario",
+  "costPerUnit": "Coste por {unit}",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar"
+}

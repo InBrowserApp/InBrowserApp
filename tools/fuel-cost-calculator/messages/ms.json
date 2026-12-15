@@ -1,0 +1,19 @@
+{
+  "distance": "Jarak sehala",
+  "distanceUnit": "Unit jarak",
+  "roundTrip": "Sertakan perjalanan pulang",
+  "economy": "Penggunaan bahan api",
+  "economyUnit": "Unit penggunaan bahan api",
+  "price": "Harga bahan api",
+  "priceUnit": "Unit harga bahan api",
+  "error": "Masukkan nombor yang lebih besar daripada 0.",
+  "priceError": "Masukkan harga 0 atau lebih.",
+  "estimate": "Anggaran kos bahan api",
+  "currency": "Kos ini dalam mata wang yang sama dengan harga bahan api yang anda masukkan.",
+  "totalDistance": "Jumlah jarak",
+  "fuel": "Bahan api diperlukan",
+  "costPerUnit": "Kos setiap {unit}",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin"
+}

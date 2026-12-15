@@ -1423,6 +1423,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "finance",
+    name: "מחשבון עלות דלק",
+    slug: "fuel-cost-calculator",
+  },
+  {
     category: "image",
     name: "יוצר דגמים לחרוזי גיהוץ",
     slug: "fuse-bead-pattern-maker",

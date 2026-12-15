@@ -1,0 +1,19 @@
+{
+  "distance": "Quãng đường một chiều",
+  "distanceUnit": "Đơn vị quãng đường",
+  "roundTrip": "Tính cả lượt về",
+  "economy": "Mức tiêu hao nhiên liệu",
+  "economyUnit": "Đơn vị đo mức tiêu hao",
+  "price": "Giá nhiên liệu",
+  "priceUnit": "Đơn vị tính giá nhiên liệu",
+  "error": "Nhập một số lớn hơn 0.",
+  "priceError": "Nhập giá từ 0 trở lên.",
+  "estimate": "Chi phí xăng dầu dự kiến",
+  "currency": "Chi phí được tính bằng cùng loại tiền bạn dùng để nhập giá nhiên liệu.",
+  "totalDistance": "Tổng quãng đường",
+  "fuel": "Lượng nhiên liệu cần dùng",
+  "costPerUnit": "Chi phí mỗi {unit}",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không sao chép được"
+}

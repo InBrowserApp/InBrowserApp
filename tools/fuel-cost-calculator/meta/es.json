@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de gasto de combustible",
+  "description": "Estima el gasto de gasolina o diésel de tu viaje, con o sin la vuelta. Introduce la distancia, el consumo y el precio para ver cuánto combustible necesitas y el coste por km o milla."
+}
