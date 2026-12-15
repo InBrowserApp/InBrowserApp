@@ -182,6 +182,7 @@ export {
   Sun,
   SunMoon,
   Text,
+  TextWrap,
   Trash2,
   TriangleAlert,
   Video,

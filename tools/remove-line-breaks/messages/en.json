@@ -1,0 +1,14 @@
+{
+  "source": "Original text",
+  "paste": "Paste text with unwanted line breaks",
+  "example": "Try example",
+  "sample": "The library will stay open\nuntil 8 pm on Thursday.\n\nPlease return books\nat the front desk.",
+  "clear": "Clear",
+  "keepParagraphs": "Keep paragraph breaks",
+  "addSpaces": "Add a space between lines",
+  "result": "Joined text",
+  "preview": "Your text will appear here as you type",
+  "copy": "Copy",
+  "copied": "Copied",
+  "copyFailed": "Copy failed"
+}

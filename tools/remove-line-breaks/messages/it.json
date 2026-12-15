@@ -1,0 +1,14 @@
+{
+  "source": "Testo originale",
+  "paste": "Incolla il testo con le interruzioni di riga da rimuovere",
+  "example": "Esempio",
+  "sample": "Giovedì la biblioteca resterà aperta\nfino alle 20.\n\nSi prega di restituire i libri\nal banco prestiti.",
+  "clear": "Cancella",
+  "keepParagraphs": "Mantieni i paragrafi separati",
+  "addSpaces": "Aggiungi uno spazio tra le righe",
+  "result": "Testo unito",
+  "preview": "Il risultato apparirà qui mentre scrivi",
+  "copy": "Copia",
+  "copied": "Copiato",
+  "copyFailed": "Impossibile copiare"
+}

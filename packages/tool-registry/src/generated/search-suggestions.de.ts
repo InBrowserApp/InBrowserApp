@@ -3263,6 +3263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "text",
+    name: "Zeilenumbrüche entfernen",
+    slug: "remove-line-breaks",
+  },
+  {
     category: "pdf",
     name: "PDF-Besitzerpasswort entfernen",
     slug: "remove-pdf-owner-password",

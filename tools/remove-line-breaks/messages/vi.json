@@ -1,0 +1,14 @@
+{
+  "source": "Văn bản gốc",
+  "paste": "Dán văn bản có dấu ngắt dòng cần xóa",
+  "example": "Thử ví dụ",
+  "sample": "Thứ Năm này, thư viện sẽ mở cửa\nđến 8 giờ tối.\n\nVui lòng trả sách\ntại quầy lễ tân.",
+  "clear": "Xóa nội dung",
+  "keepParagraphs": "Giữ dấu ngắt đoạn",
+  "addSpaces": "Thêm dấu cách giữa các dòng",
+  "result": "Văn bản đã nối",
+  "preview": "Kết quả sẽ hiện ở đây khi bạn nhập văn bản",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không thể sao chép"
+}

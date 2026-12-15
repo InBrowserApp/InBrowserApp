@@ -3263,6 +3263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "text",
+    name: "Usuwanie podziałów wierszy",
+    slug: "remove-line-breaks",
+  },
+  {
     category: "pdf",
     name: "Usuń hasło właściciela PDF",
     slug: "remove-pdf-owner-password",

@@ -3263,6 +3263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "regex-tester-replacer",
   },
   {
+    category: "text",
+    name: "改行削除ツール",
+    slug: "remove-line-breaks",
+  },
+  {
     category: "pdf",
     name: "PDF 所有者パスワード制限解除ツール",
     slug: "remove-pdf-owner-password",

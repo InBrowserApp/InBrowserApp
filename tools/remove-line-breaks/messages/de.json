@@ -1,0 +1,14 @@
+{
+  "source": "Ausgangstext",
+  "paste": "Text mit unerwünschten Zeilenumbrüchen hier einfügen",
+  "example": "Beispiel",
+  "sample": "Die Bibliothek bleibt am Donnerstag\nbis 20 Uhr geöffnet.\n\nBitte gib deine Bücher\nan der Ausleihe zurück.",
+  "clear": "Leeren",
+  "keepParagraphs": "Absätze beibehalten",
+  "addSpaces": "Mit Leerzeichen verbinden",
+  "result": "Ergebnis",
+  "preview": "Hier erscheint dein Text, während du schreibst",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen"
+}

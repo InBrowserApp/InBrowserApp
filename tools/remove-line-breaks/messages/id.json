@@ -1,0 +1,14 @@
+{
+  "source": "Teks asli",
+  "paste": "Tempel teks yang barisnya ingin Anda gabungkan",
+  "example": "Coba contoh",
+  "sample": "Perpustakaan tetap buka\nhingga pukul 20.00 pada hari Kamis.\n\nHarap kembalikan buku\ndi meja layanan.",
+  "clear": "Kosongkan",
+  "keepParagraphs": "Pertahankan pemisah paragraf",
+  "addSpaces": "Sisipkan spasi antarbaris",
+  "result": "Teks gabungan",
+  "preview": "Hasil akan muncul di sini saat Anda mengetik",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin"
+}

@@ -1,0 +1,14 @@
+{
+  "source": "Teks asal",
+  "paste": "Tampal teks yang mengandungi pemisah baris yang tidak diperlukan",
+  "example": "Cuba contoh",
+  "sample": "Pada hari Khamis, perpustakaan dibuka\nhingga pukul 8 malam.\n\nSila pulangkan buku\ndi kaunter utama.",
+  "clear": "Kosongkan",
+  "keepParagraphs": "Kekalkan pemisah perenggan",
+  "addSpaces": "Tambah satu ruang antara baris",
+  "result": "Teks yang dicantumkan",
+  "preview": "Hasilnya akan dipaparkan di sini semasa anda menaip",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin"
+}

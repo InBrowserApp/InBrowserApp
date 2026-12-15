@@ -1,0 +1,14 @@
+{
+  "source": "Texto original",
+  "paste": "Pega el texto con los saltos de línea que quieras quitar",
+  "example": "Ver ejemplo",
+  "sample": "El jueves la biblioteca seguirá abierta\nhasta las 20:00.\n\nPor favor, devuelve los libros\nen el mostrador de préstamo.",
+  "clear": "Borrar",
+  "keepParagraphs": "Mantener los párrafos separados",
+  "addSpaces": "Añadir un espacio al unir las líneas",
+  "result": "Texto unido",
+  "preview": "Aquí verás el resultado a medida que escribas",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar"
+}
