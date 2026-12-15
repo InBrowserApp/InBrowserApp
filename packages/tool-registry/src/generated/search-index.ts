@@ -87155,7 +87155,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       en: {
         name: "Running Pace Calculator",
         description:
-          "Calculate running pace per kilometer and mile, or find your finish time from a target pace. Copy even splits for a 5K, 10K, half marathon or any distance.",
+          "Calculate running pace per kilometer and mile, or find your finish time from a target pace. Copy race splits for a 5K, 10K, half marathon or any distance.",
       },
       es: {
         name: "Calculadora de ritmo de carrera",
@@ -87250,12 +87250,12 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       "zh-CN": {
         name: "跑步配速计算器",
         description:
-          "根据距离和完赛时间计算每公里和每英里的配速，或用目标配速估算完赛时间。选择 5 公里、10 公里、半马或自定义距离，复制全程匀速跑的配速表。",
+          "根据距离和完赛时间计算每公里和每英里的配速，或用目标配速估算完赛时间。可生成并复制 5 公里、10 公里、半马和全程马拉松配速表，也支持自定义距离。",
       },
       "zh-TW": {
         name: "跑步配速計算機",
         description:
-          "輸入距離和完賽時間，換算每公里與每英里的配速，也能用目標配速推算完賽時間。選擇 5 公里、10 公里、半馬或自訂距離，即可複製全程等速跑的配速表。",
+          "輸入距離和完賽時間，換算每公里與每英里的配速，也能用目標配速推算完賽時間。可產生並複製 5 公里、10 公里、半馬和全程馬拉松配速表，也支援自訂距離。",
       },
     },
   },

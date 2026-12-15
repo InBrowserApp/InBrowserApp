@@ -5,11 +5,14 @@ export type Unit = "km" | "mi"
 export type TimeFields = { hours: string; minutes: string; seconds: string }
 export type Source = "time" | Unit
 
+export const distancePrecision = 4
 const km = { km: 1, mi: 1.609344 }
 
 export function readNumber(text: string, lang: string) {
   const parsed = parseDecimalText(
-    text.replace(/[０-９．，]/g, (ch) => ch.normalize("NFKC")),
+    text
+      .replace(/[０-９．，]/g, (ch) => ch.normalize("NFKC"))
+      .replace(/[٠-٩]/g, (ch) => String(ch.charCodeAt(0) - 0x660)),
     lang
   )
   return parsed.kind === "valid" ? new Decimal(parsed.value) : null
@@ -41,9 +44,14 @@ export function timeFields(seconds: number, pace = false): TimeFields {
   }
 }
 
-export function clock(seconds: number, pace = false) {
-  const fields = timeFields(seconds, pace)
-  const prefix = fields.hours && fields.hours !== "0" ? fields.hours + ":" : ""
+export function clock(
+  seconds: number,
+  format: "elapsed" | "pace" | "clipboard" = "elapsed"
+) {
+  const fields = timeFields(seconds, format === "pace")
+  const showHours =
+    format === "clipboard" || (fields.hours && fields.hours !== "0")
+  const prefix = showHours ? fields.hours + ":" : ""
   return (
     prefix + fields.minutes.padStart(prefix ? 2 : 1, "0") + ":" + fields.seconds
   )
@@ -69,7 +77,8 @@ export function calculatePlan(
   const finish = at(course)
   if (!Number.isSafeInteger(finish)) return null
 
-  const length = course.div(km[basis])
+  // A finish that displays as a whole marker replaces that marker.
+  const length = course.div(km[basis]).toDecimalPlaces(distancePrecision)
   // Group long courses so the table and clipboard stay manageable.
   const step = length.div(100).ceil()
   const splits = []

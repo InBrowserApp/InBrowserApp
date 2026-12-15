@@ -43,6 +43,8 @@ test("calculates from either pace without accumulating rounded seconds", () => {
 })
 
 test("keeps long courses bounded and short runs a single finish", () => {
+  expect(plan(4.971, 360, "km", "mi", "km").splits).toHaveLength(8)
+  expect(plan(100.000001, 300, "km").splits).toHaveLength(100)
   expect(plan(250, 300, "km").splits.length).toBeLessThanOrEqual(100)
   expect(plan(0.4, 70).splits).toEqual([{ distance: 0.4, seconds: 70 }])
   expect(plan(1e-25, 300)).toBeNull()
@@ -50,30 +52,30 @@ test("keeps long courses bounded and short runs a single finish", () => {
 })
 
 test("displays total minutes for pace and hours in elapsed time", () => {
-  expect(clock(483, true)).toBe("8:03")
-  expect(clock(3659, true)).toBe("60:59")
+  expect(clock(483, "pace")).toBe("8:03")
+  expect(clock(3659, "pace")).toBe("60:59")
   expect(clock(3659)).toBe("1:00:59")
   expect(clock(3600)).toBe("1:00:00")
   expect(clock(59)).toBe("0:59")
 })
 
 test("reads local distance and partial time inputs in whole units", () => {
+  expect(readNumber("٢١.٠٩٧٥", "ar")?.toNumber()).toBe(21.0975)
+  expect(readNumber("٢١٫٠٩٧٥", "ar")?.toNumber()).toBe(21.0975)
   expect(readNumber("２１，０９７５", "de")?.toString()).toBe("21.0975")
   expect(
     readTime({ hours: "", minutes: "٩٠", seconds: "٢" }, "ar")?.toNumber()
   ).toBe(5402)
-  for (const bad of [
-    "0:0:0",
-    "-1:2:3",
-    "x:2:3",
-    "1:y:3",
-    "1:2:x",
-    "0:1:60",
-    "0:1.5:00",
-  ]) {
-    const [hours, minutes, seconds] = bad.split(":")
-    expect(
-      readTime({ hours: hours!, minutes: minutes!, seconds: seconds! }, "en")
-    ).toBeNull()
-  }
+})
+
+test.each([
+  ["0", "0", "0"],
+  ["-1", "2", "3"],
+  ["x", "2", "3"],
+  ["1", "y", "3"],
+  ["1", "2", "x"],
+  ["0", "1", "60"],
+  ["0", "1.5", "00"],
+])("rejects %s:%s:%s as elapsed time", (hours, minutes, seconds) => {
+  expect(readTime({ hours, minutes, seconds }, "en")).toBeNull()
 })

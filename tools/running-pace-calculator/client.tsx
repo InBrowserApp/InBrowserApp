@@ -7,6 +7,7 @@ import { Label } from "@workspace/ui/components/ui/label"
 import {
   calculatePlan,
   clock,
+  distancePrecision,
   readNumber,
   readTime,
   timeFields,
@@ -32,7 +33,7 @@ export default function RunningPaceCalculator({
 }: Readonly<{ lang: string; messages: Messages }>) {
   const id = useId()
   const number = new Intl.NumberFormat(lang, {
-    maximumFractionDigits: 4,
+    maximumFractionDigits: distancePrecision,
     useGrouping: false,
   })
   const [distance, setDistance] = useState("5")
@@ -50,22 +51,20 @@ export default function RunningPaceCalculator({
   const distanceError = !!distance.trim() && !length?.gt(0)
   const timeError =
     !seconds && Object.values(input.fields).some((v) => v.trim())
-  const rows = plan?.splits.length
-    ? plan.splits.map((split, index) => {
-        const marker = `${number.format(split.distance)} ${m[basis]}`
-        return {
-          label:
-            index === plan.splits.length - 1
-              ? `${m.finish} · ${marker}`
-              : marker,
-          time: clock(split.seconds),
-        }
-      })
-    : null
-  const copy = rows
-    ? [[m.distance, m.elapsed], ...rows.map(({ label, time }) => [label, time])]
-        .map((row) => row.join("\t"))
-        .join("\n")
+  const splits = plan?.splits ?? []
+  const rows = splits.map(({ distance, seconds }, index) => {
+    const marker = `${number.format(distance)} ${m[basis]}`
+    const label =
+      index === splits.length - 1 ? `${m.finish} · ${marker}` : marker
+    return { label, seconds }
+  })
+  const copy = rows.length
+    ? [
+        `${m.distance}\t${m.elapsed}`,
+        ...rows.map(
+          ({ label, seconds }) => `${label}\t${clock(seconds, "clipboard")}`
+        ),
+      ].join("\n")
     : ""
 
   function duration(source: Source) {
@@ -105,7 +104,7 @@ export default function RunningPaceCalculator({
                   value={fields[part]}
                   aria-invalid={invalid || undefined}
                   aria-describedby={invalid ? id + "error" : id + "hint"}
-                  onChange={(event) =>
+                  onInput={(event) =>
                     setInput({
                       source,
                       fields: { ...fields, [part]: event.currentTarget.value },
@@ -216,7 +215,7 @@ export default function RunningPaceCalculator({
                 {key === "km" ? m.perKm : m.perMi}
               </div>
               <bdi dir="ltr" className="text-2xl font-semibold tabular-nums">
-                {plan ? clock(plan[key], true) : "—"}
+                {plan ? clock(plan[key], "pace") : "—"}
               </bdi>
             </div>
           ))}
@@ -234,12 +233,15 @@ export default function RunningPaceCalculator({
             className="min-h-9"
           />
         </div>
-        {rows ? (
-          <div className="max-h-72 overflow-auto">
-            <table
-              className="w-full text-sm tabular-nums"
-              aria-labelledby={id + "splits"}
-            >
+        {rows.length ? (
+          <div
+            className="max-h-72 overflow-auto rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
+            role="region"
+            aria-labelledby={id + "splits"}
+            // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Keep long split tables keyboard-scrollable.
+            tabIndex={0}
+          >
+            <table className="w-full text-sm tabular-nums">
               <thead className="sticky top-0 bg-card text-muted-foreground">
                 <tr className="border-b">
                   <th scope="col" className="pb-2 text-start font-medium">
@@ -251,14 +253,14 @@ export default function RunningPaceCalculator({
                 </tr>
               </thead>
               <tbody>
-                {rows.map(({ label, time }, index) => (
+                {rows.map(({ label, seconds }, index) => (
                   <tr
                     key={index}
                     className="border-b last:border-0 last:font-semibold"
                   >
                     <td className="py-2">{label}</td>
                     <td className="py-2 text-end">
-                      <bdi dir="ltr">{time}</bdi>
+                      <bdi dir="ltr">{clock(seconds)}</bdi>
                     </td>
                   </tr>
                 ))}
