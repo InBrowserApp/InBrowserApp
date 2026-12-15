@@ -575,6 +575,7 @@
     "@tool/ofd-viewer": "workspace:*",
     "@tool/office-media-extractor": "workspace:*",
     "@tool/ofx-to-excel": "workspace:*",
+    "@tool/online-clock": "workspace:*",
     "@tool/online-piano": "workspace:*",
     "@tool/online-teleprompter": "workspace:*",
     "@tool/op-amp-gain-calculator": "workspace:*",

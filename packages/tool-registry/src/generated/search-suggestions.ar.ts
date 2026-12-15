@@ -2843,6 +2843,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ofx-to-excel",
   },
   {
+    category: "time",
+    name: "ساعة رقمية على الإنترنت",
+    slug: "online-clock",
+  },
+  {
     category: "music",
     name: "بيانو على الإنترنت",
     slug: "online-piano",

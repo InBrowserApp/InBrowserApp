@@ -73232,6 +73232,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "online-clock",
+    category: "time",
+    icon: "clock3",
+    tags: [
+      "digital clock",
+      "online clock",
+      "fullscreen clock",
+      "local time",
+      "current time",
+      "24 hour clock",
+      "desk clock",
+      "seconds",
+    ],
+    locales: {
+      ar: {
+        name: "ساعة رقمية على الإنترنت",
+        description:
+          "اعرض الوقت المحلي على ساعة رقمية كبيرة. انتقل إلى ملء الشاشة واختر نظام 12 أو 24 ساعة وأظهر الثواني والتاريخ أو أخفهما.",
+      },
+      de: {
+        name: "Online-Uhr",
+        description:
+          "Zeige die aktuelle Ortszeit auf einer großen Digitaluhr. Wechsle zum Vollbild, wähle das 12- oder 24-Stunden-Format und blende Sekunden und Datum ein oder aus.",
+      },
+      en: {
+        name: "Online Clock",
+        description:
+          "Show the current local time on a large digital clock. Switch to fullscreen, choose 12 or 24 hours, and show or hide seconds and the date.",
+      },
+      es: {
+        name: "Reloj online",
+        description:
+          "Consulta la hora local en un reloj digital grande. Activa la pantalla completa, elige el formato de 12 o 24 horas y muestra u oculta los segundos y la fecha.",
+      },
+      fr: {
+        name: "Horloge en ligne",
+        description:
+          "Affichez l’heure locale sur une grande horloge numérique. Passez en plein écran, choisissez le format 12 ou 24 heures et affichez ou masquez les secondes et la date.",
+      },
+      he: {
+        name: "שעון מקוון",
+        description:
+          "הציגו את השעה המקומית בשעון דיגיטלי גדול. עברו למסך מלא, בחרו תצוגה של 12 או 24 שעות והציגו או הסתירו שניות ותאריך.",
+      },
+      hi: {
+        name: "ऑनलाइन घड़ी",
+        description:
+          "बड़ी डिजिटल घड़ी पर स्थानीय समय देखें। फ़ुल स्क्रीन, 12 या 24 घंटे का प्रारूप चुनें और सेकंड व तारीख दिखाएँ या छिपाएँ।",
+      },
+      id: {
+        name: "Jam Online",
+        description:
+          "Tampilkan waktu setempat pada jam digital besar. Pilih layar penuh, format 12 atau 24 jam, serta tampilkan atau sembunyikan detik dan tanggal.",
+      },
+      it: {
+        name: "Orologio online",
+        description:
+          "Visualizza l’ora locale su un grande orologio digitale. Passa a schermo intero, scegli il formato a 12 o 24 ore e mostra o nascondi secondi e data.",
+      },
+      ja: {
+        name: "オンライン時計",
+        description:
+          "現在のローカル時刻を大きなデジタル時計で表示します。全画面表示、12時間・24時間表示の切り替え、秒と日付の表示設定ができます。",
+      },
+      ko: {
+        name: "온라인 시계",
+        description:
+          "큰 디지털 시계로 현재 현지 시간을 확인하세요. 전체 화면으로 전환하고 12시간제 또는 24시간제를 선택하며 초와 날짜를 표시하거나 숨길 수 있습니다.",
+      },
+      ms: {
+        name: "Jam Dalam Talian",
+        description:
+          "Paparkan waktu tempatan pada jam digital yang besar. Pilih skrin penuh, format 12 atau 24 jam, dan paparkan atau sembunyikan saat serta tarikh.",
+      },
+      nl: {
+        name: "Online klok",
+        description:
+          "Bekijk de huidige lokale tijd op een grote digitale klok. Schakel naar volledig scherm, kies 12 of 24 uur en toon of verberg seconden en de datum.",
+      },
+      no: {
+        name: "Klokke på nett",
+        description:
+          "Vis gjeldende lokal tid på en stor digital klokke. Bytt til fullskjerm, velg 12- eller 24-timersvisning og vis eller skjul sekunder og dato.",
+      },
+      pl: {
+        name: "Zegar online",
+        description:
+          "Wyświetl aktualny czas lokalny na dużym zegarze cyfrowym. Włącz pełny ekran, wybierz format 12- lub 24-godzinny oraz pokaż lub ukryj sekundy i datę.",
+      },
+      pt: {
+        name: "Relógio online",
+        description:
+          "Veja a hora local em um relógio digital grande. Use a tela cheia, escolha o formato de 12 ou 24 horas e mostre ou oculte os segundos e a data.",
+      },
+      ru: {
+        name: "Часы онлайн",
+        description:
+          "Показывайте текущее местное время на больших цифровых часах. Включайте полный экран, выбирайте 12- или 24-часовой формат, показывайте или скрывайте секунды и дату.",
+      },
+      sv: {
+        name: "Klocka online",
+        description:
+          "Visa aktuell lokal tid på en stor digital klocka. Växla till helskärm, välj 12- eller 24-timmarsformat och visa eller dölj sekunder och datum.",
+      },
+      th: {
+        name: "นาฬิกาออนไลน์",
+        description:
+          "แสดงเวลาท้องถิ่นปัจจุบันบนนาฬิกาดิจิทัลขนาดใหญ่ เปิดเต็มหน้าจอ เลือกรูปแบบ 12 หรือ 24 ชั่วโมง และแสดงหรือซ่อนวินาทีและวันที่ได้",
+      },
+      tr: {
+        name: "Çevrimiçi Saat",
+        description:
+          "Büyük bir dijital saatte yerel saati görün. Tam ekrana geçin, 12 veya 24 saat biçimini seçin ve saniye ile tarihi gösterin veya gizleyin.",
+      },
+      vi: {
+        name: "Đồng hồ trực tuyến",
+        description:
+          "Hiển thị giờ địa phương hiện tại trên đồng hồ kỹ thuật số lớn. Bật toàn màn hình, chọn định dạng 12 hoặc 24 giờ, và hiện hoặc ẩn giây và ngày.",
+      },
+      "zh-CN": {
+        name: "在线时钟",
+        description:
+          "在大型数字时钟上显示当前本地时间。切换全屏、选择 12 小时制或 24 小时制，并显示或隐藏秒数和日期。",
+      },
+      "zh-TW": {
+        name: "線上時鐘",
+        description:
+          "在大型數位時鐘上顯示目前的本地時間。切換全螢幕、選擇 12 小時制或 24 小時制，並顯示或隱藏秒數和日期。",
+      },
+    },
+  },
+  {
     slug: "online-piano",
     category: "music",
     icon: "piano",
