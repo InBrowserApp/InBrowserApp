@@ -1,0 +1,17 @@
+{
+  "numbers": "Enteros",
+  "example": "Usar ejemplo",
+  "clear": "Borrar",
+  "hint": "Introduce al menos dos enteros. Sepáralos con espacios, comas o saltos de línea.",
+  "invalid": "Revisa el valor en la posición {index}. Usa un número entero sin decimales ni separadores de miles.",
+  "tooLong": "Reduce la lista a un máximo de 2048 caracteres.",
+  "gcd": "Máximo común divisor (MCD)",
+  "lcm": "Mínimo común múltiplo (MCM)",
+  "gcdSymbol": "MCD",
+  "lcmSymbol": "MCM",
+  "copyGcd": "Copiar MCD",
+  "copyLcm": "Copiar MCM",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar",
+  "steps": "Pasos del cálculo"
+}

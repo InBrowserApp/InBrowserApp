@@ -1438,6 +1438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "math",
+    name: "Calculadora de MDC e MMC",
+    slug: "gcd-lcm-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Comparador de configurações de fatiamento no G-code",
     slug: "gcode-comparison",

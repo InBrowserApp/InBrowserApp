@@ -1438,6 +1438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "math",
+    name: "Calcolo di MCD e mcm",
+    slug: "gcd-lcm-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Confronto delle impostazioni di slicing da G-code",
     slug: "gcode-comparison",

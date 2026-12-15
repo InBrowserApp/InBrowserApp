@@ -1438,6 +1438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "math",
+    name: "GGD en KGV berekenen",
+    slug: "gcd-lcm-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Slicerinstellingen in G-code vergelijken",
     slug: "gcode-comparison",

@@ -1438,6 +1438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "math",
+    name: "最大公因數與最小公倍數計算機",
+    slug: "gcd-lcm-calculator",
+  },
+  {
     category: "3d-cad",
     name: "G-code 切片設定比較",
     slug: "gcode-comparison",

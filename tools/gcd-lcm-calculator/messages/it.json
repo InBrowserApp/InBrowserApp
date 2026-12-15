@@ -1,0 +1,17 @@
+{
+  "numbers": "Interi",
+  "example": "Prova l’esempio",
+  "clear": "Cancella",
+  "hint": "Inserisci almeno due numeri interi. Separali con spazi o virgole oppure scrivi un numero per riga.",
+  "invalid": "Controlla il valore in posizione {index}. Inserisci un numero intero senza decimali né separatori delle migliaia.",
+  "tooLong": "Riduci l’elenco a un massimo di 2048 caratteri.",
+  "gcd": "Massimo comune divisore (MCD)",
+  "lcm": "Minimo comune multiplo (mcm)",
+  "gcdSymbol": "MCD",
+  "lcmSymbol": "mcm",
+  "copyGcd": "Copia MCD",
+  "copyLcm": "Copia mcm",
+  "copied": "Copiato",
+  "copyFailed": "Impossibile copiare",
+  "steps": "Passaggi del calcolo"
+}

@@ -1438,6 +1438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "math",
+    name: "최대공약수·최소공배수 계산기",
+    slug: "gcd-lcm-calculator",
+  },
+  {
     category: "3d-cad",
     name: "G-code 슬라이서 설정 비교",
     slug: "gcode-comparison",

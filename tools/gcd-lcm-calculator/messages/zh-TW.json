@@ -1,0 +1,17 @@
+{
+  "numbers": "整數",
+  "example": "載入範例",
+  "clear": "清除",
+  "hint": "請輸入至少兩個整數，用空格、逗號或換行分隔。",
+  "invalid": "請檢查第 {index} 個數。請輸入整數，不要加小數點或千分位符號。",
+  "tooLong": "請將輸入內容縮短至 2048 個字元以內。",
+  "gcd": "最大公因數（GCD）",
+  "lcm": "最小公倍數（LCM）",
+  "gcdSymbol": "GCD",
+  "lcmSymbol": "LCM",
+  "copyGcd": "複製最大公因數",
+  "copyLcm": "複製最小公倍數",
+  "copied": "已複製",
+  "copyFailed": "複製失敗",
+  "steps": "計算步驟"
+}

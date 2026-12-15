@@ -37127,6 +37127,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "gcd-lcm-calculator",
+    category: "math",
+    icon: "divide",
+    tags: [
+      "gcd",
+      "lcm",
+      "gcf",
+      "hcf",
+      "greatest common divisor",
+      "greatest common factor",
+      "highest common factor",
+      "least common multiple",
+      "lowest common multiple",
+      "common denominator",
+      "Euclidean algorithm",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة القاسم المشترك الأكبر والمضاعف المشترك الأصغر",
+        description:
+          "احسب القاسم المشترك الأكبر والمضاعف المشترك الأصغر لعددين صحيحين أو أكثر. راجع خطوات الحساب وانسخ أيًا من الناتجين بكل أرقامه.",
+      },
+      de: {
+        name: "ggT und kgV berechnen",
+        description:
+          "Berechne den größten gemeinsamen Teiler und das kleinste gemeinsame Vielfache von zwei oder mehr ganzen Zahlen. Prüfe den Rechenweg und kopiere die exakten Ergebnisse.",
+      },
+      en: {
+        name: "GCD and LCM Calculator",
+        description:
+          "Find the greatest common divisor (GCF or HCF) and least common multiple of two or more integers. Check the steps and copy either exact result.",
+      },
+      es: {
+        name: "Calculadora de MCD y MCM",
+        description:
+          "Calcula el máximo común divisor y el mínimo común múltiplo de dos o más números enteros. Consulta los pasos y copia cualquiera de los dos resultados exactos.",
+      },
+      fr: {
+        name: "Calcul du PGCD et du PPCM",
+        description:
+          "Trouvez le plus grand commun diviseur et le plus petit commun multiple de deux entiers ou plus. Consultez les étapes du calcul et copiez chaque résultat exact.",
+      },
+      he: {
+        name: "מחשבון מחלק משותף מרבי וכפולה משותפת מינימלית",
+        description:
+          "מצאו את המחלק המשותף הגדול ביותר ואת הכפולה המשותפת הקטנה ביותר של שני מספרים שלמים או יותר. בדקו את שלבי החישוב והעתיקו כל תוצאה במדויק.",
+      },
+      hi: {
+        name: "HCF और LCM कैलकुलेटर",
+        description:
+          "दो या अधिक पूर्णांकों का महत्तम समापवर्तक (HCF या GCD) और लघुत्तम समापवर्त्य (LCM) निकालें। गणना के चरण देखें और किसी भी सटीक नतीजे को कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator FPB dan KPK",
+        description:
+          "Cari faktor persekutuan terbesar (FPB) dan kelipatan persekutuan terkecil (KPK) dari dua bilangan bulat atau lebih. Lihat langkah perhitungan dan salin hasil eksaknya.",
+      },
+      it: {
+        name: "Calcolo di MCD e mcm",
+        description:
+          "Calcola il massimo comune divisore e il minimo comune multiplo di due o più numeri interi. Controlla i passaggi e copia il risultato esatto che ti serve.",
+      },
+      ja: {
+        name: "最大公約数・最小公倍数計算機",
+        description:
+          "2つ以上の整数の最大公約数と最小公倍数を求めます。計算過程を確認でき、それぞれの答えを全桁コピーできます。",
+      },
+      ko: {
+        name: "최대공약수·최소공배수 계산기",
+        description:
+          "정수를 두 개 이상 입력해 최대공약수와 최소공배수를 구하세요. 계산 과정을 확인하고 각 결과를 반올림 없이 그대로 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator FSTB dan GSTK",
+        description:
+          "Cari faktor sepunya terbesar (FSTB) dan gandaan sepunya terkecil (GSTK) bagi dua atau lebih integer. Semak langkah pengiraan dan salin jawapan tepat bagi setiap satu.",
+      },
+      nl: {
+        name: "GGD en KGV berekenen",
+        description:
+          "Bereken de grootste gemene deler en het kleinste gemene veelvoud van twee of meer gehele getallen. Bekijk de rekenstappen en kopieer de exacte uitkomsten.",
+      },
+      no: {
+        name: "Kalkulator for SFD og MFM",
+        description:
+          "Finn største felles divisor og minste felles multiplum for to eller flere heltall. Se utregningen trinn for trinn og kopier de nøyaktige svarene.",
+      },
+      pl: {
+        name: "Kalkulator NWD i NWW",
+        description:
+          "Oblicz największy wspólny dzielnik i najmniejszą wspólną wielokrotność dwóch lub więcej liczb całkowitych. Sprawdź kroki obliczeń i skopiuj dokładny wynik.",
+      },
+      pt: {
+        name: "Calculadora de MDC e MMC",
+        description:
+          "Calcule o máximo divisor comum e o mínimo múltiplo comum de dois ou mais números inteiros. Veja o passo a passo e copie qualquer um dos resultados exatos.",
+      },
+      ru: {
+        name: "Калькулятор НОД и НОК",
+        description:
+          "Найдите наибольший общий делитель и наименьшее общее кратное двух или нескольких целых чисел. Проверьте ход вычислений и скопируйте любой из точных результатов.",
+      },
+      sv: {
+        name: "Beräkna SGD och MGM",
+        description:
+          "Beräkna största gemensamma delare och minsta gemensamma multipel för två eller fler heltal. Följ uträkningen steg för steg och kopiera de exakta svaren.",
+      },
+      th: {
+        name: "เครื่องคำนวณ ห.ร.ม. และ ค.ร.น.",
+        description:
+          "หาตัวหารร่วมมากและตัวคูณร่วมน้อยของจำนวนเต็มตั้งแต่ 2 จำนวนขึ้นไป ดูวิธีทำทีละขั้นและคัดลอกคำตอบแต่ละค่าได้ครบทุกหลัก",
+      },
+      tr: {
+        name: "EBOB ve EKOK Hesaplama",
+        description:
+          "İki veya daha fazla tam sayının en büyük ortak bölenini ve en küçük ortak katını bulun. İşlem adımlarını inceleyin ve istediğiniz sonucu tüm basamaklarıyla kopyalayın.",
+      },
+      vi: {
+        name: "Tính ƯCLN và BCNN",
+        description:
+          "Tìm ước chung lớn nhất (ƯCLN) và bội chung nhỏ nhất (BCNN) của hai hay nhiều số nguyên. Xem từng bước tính và sao chép chính xác từng kết quả.",
+      },
+      "zh-CN": {
+        name: "最大公约数和最小公倍数计算器",
+        description:
+          "输入两个或多个整数，计算最大公约数（最大公因数）和最小公倍数。可查看计算步骤，单独复制任一精确结果。",
+      },
+      "zh-TW": {
+        name: "最大公因數與最小公倍數計算機",
+        description:
+          "輸入兩個以上的整數，求出最大公因數（最大公約數）與最小公倍數。可查看計算步驟，分別複製兩個精確值。",
+      },
+    },
+  },
+  {
     slug: "gcode-comparison",
     category: "3d-cad",
     icon: "file-diff",

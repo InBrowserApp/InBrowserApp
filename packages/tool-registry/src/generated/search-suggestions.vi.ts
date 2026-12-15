@@ -1438,6 +1438,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gamepad-tester",
   },
   {
+    category: "math",
+    name: "Tính ƯCLN và BCNN",
+    slug: "gcd-lcm-calculator",
+  },
+  {
     category: "3d-cad",
     name: "So sánh thiết lập cắt lớp trong G-code",
     slug: "gcode-comparison",

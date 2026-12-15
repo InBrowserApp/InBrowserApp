@@ -1,0 +1,17 @@
+{
+  "numbers": "Bilangan bulat",
+  "example": "Coba contoh",
+  "clear": "Kosongkan",
+  "hint": "Masukkan minimal dua bilangan bulat. Pisahkan dengan spasi, koma, atau baris baru.",
+  "invalid": "Periksa entri ke-{index}. Gunakan bilangan bulat tanpa desimal atau pemisah ribuan.",
+  "tooLong": "Persingkat daftar hingga maksimal 2048 karakter.",
+  "gcd": "Faktor persekutuan terbesar (FPB)",
+  "lcm": "Kelipatan persekutuan terkecil (KPK)",
+  "gcdSymbol": "FPB",
+  "lcmSymbol": "KPK",
+  "copyGcd": "Salin FPB",
+  "copyLcm": "Salin KPK",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "steps": "Langkah perhitungan"
+}

@@ -1,0 +1,17 @@
+{
+  "numbers": "Gehele getallen",
+  "example": "Voorbeeld",
+  "clear": "Wissen",
+  "hint": "Vul minstens twee gehele getallen in. Scheid ze met spaties, komma’s of regeleinden.",
+  "invalid": "Controleer getal {index}. Gebruik een geheel getal zonder decimalen of scheidingstekens voor duizendtallen.",
+  "tooLong": "Kort de lijst in tot maximaal 2048 tekens.",
+  "gcd": "Grootste gemene deler (GGD)",
+  "lcm": "Kleinste gemene veelvoud (KGV)",
+  "gcdSymbol": "GGD",
+  "lcmSymbol": "KGV",
+  "copyGcd": "GGD kopiëren",
+  "copyLcm": "KGV kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt",
+  "steps": "Rekenstappen"
+}

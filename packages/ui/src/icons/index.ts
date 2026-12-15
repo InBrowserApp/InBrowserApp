@@ -70,6 +70,7 @@ export {
   Compass,
   Copy,
   Disc3,
+  Divide,
   Download,
   Drum,
   Ear,
