@@ -297,8 +297,8 @@ catalogs:
       specifier: 0.7.1
       version: 0.7.1
     '@loaders.gl/pointclouds':
-      specifier: 5.0.5
-      version: 5.0.5
+      specifier: 5.0.10
+      version: 5.0.10
     '@loaders.gl/tiles':
       specifier: 5.0.10
       version: 5.0.10
@@ -2150,7 +2150,7 @@ importers:
     dependencies:
       '@loaders.gl/pointclouds':
         specifier: 'catalog:'
-        version: 5.0.5(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.12)))
+        version: 5.0.10(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.12)))
       fflate:
         specifier: 'catalog:'
         version: 0.8.3
@@ -17791,7 +17791,7 @@ importers:
     dependencies:
       '@loaders.gl/pointclouds':
         specifier: 'catalog:'
-        version: 5.0.5(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.12)))
+        version: 5.0.10(@loaders.gl/core@5.0.3(sharp@0.35.5(@types/node@26.6.12)))
       '@workspace/localized-number':
         specifier: workspace:*
         version: link:../../packages/lib/localized-number
