@@ -1,0 +1,19 @@
+{
+  "input": "Markdown",
+  "placeholder": "Markdown을 붙여 넣거나 .md 파일을 여세요",
+  "example": "예제 사용",
+  "sample": "# 여행 계획\n\n모임은 **금요일**에 [박물관](https://example.org/map)에서 열립니다.\n\n- [x] 입장권 예매하기\n- [ ] 도시락 챙기기",
+  "clear": "지우기",
+  "openFile": "파일 열기",
+  "readError": "파일을 읽을 수 없습니다. Markdown을 직접 붙여 넣어 보세요.",
+  "includeUrls": "링크 주소 포함",
+  "output": "일반 텍스트",
+  "empty": "Markdown 서식을 제거한 텍스트가 여기에 표시됩니다",
+  "none": "서식을 제거한 후 남은 텍스트가 없습니다.",
+  "working": "변환 중…",
+  "error": "Markdown을 변환할 수 없습니다. 더 짧게 나누어 다시 시도하세요.",
+  "copy": "텍스트 복사",
+  "copied": "복사됨",
+  "copyFailed": "복사 실패",
+  "download": "TXT 저장"
+}

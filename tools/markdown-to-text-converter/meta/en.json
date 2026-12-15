@@ -1,0 +1,4 @@
+{
+  "name": "Markdown to Plain Text Converter",
+  "description": "Remove Markdown formatting from notes or an .md file. Keep lists, code and optional link URLs, then copy plain text or download a UTF-8 TXT file in your browser."
+}

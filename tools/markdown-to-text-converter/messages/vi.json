@@ -1,0 +1,19 @@
+{
+  "input": "Markdown",
+  "placeholder": "Dán Markdown hoặc mở tệp .md",
+  "example": "Thử ví dụ",
+  "sample": "# Kế hoạch đi chơi\n\nHẹn gặp nhau vào **thứ Sáu** tại [bảo tàng](https://example.org/map).\n\n- [x] Đặt vé\n- [ ] Chuẩn bị cơm trưa mang theo",
+  "clear": "Xóa",
+  "openFile": "Mở tệp",
+  "readError": "Không đọc được tệp này. Hãy thử dán nội dung Markdown.",
+  "includeUrls": "Giữ cả URL",
+  "output": "Văn bản thuần túy",
+  "empty": "Văn bản sau khi bỏ định dạng Markdown sẽ hiện ở đây",
+  "none": "Không còn văn bản sau khi bỏ định dạng.",
+  "working": "Đang xử lý…",
+  "error": "Không chuyển đổi được nội dung Markdown này. Hãy thử một đoạn ngắn hơn.",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "copyFailed": "Lỗi sao chép",
+  "download": "Tải TXT"
+}

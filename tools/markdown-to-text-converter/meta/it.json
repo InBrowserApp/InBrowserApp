@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da Markdown a testo semplice",
+  "description": "Rimuovi la formattazione Markdown dagli appunti o da un file .md. Mantieni gli elenchi, il codice e, se vuoi, gli URL. Copia il testo o scarica un file TXT in UTF-8."
+}

@@ -1,0 +1,19 @@
+{
+  "input": "Markdown",
+  "placeholder": "Pega texto Markdown o abre un archivo .md",
+  "example": "Ejemplo",
+  "sample": "# Plan de viaje\n\nNos vemos el **viernes** en el [museo](https://example.org/map).\n\n- [x] Reservar entradas\n- [ ] Preparar el almuerzo",
+  "clear": "Borrar",
+  "openFile": "Abrir archivo",
+  "readError": "No se pudo leer el archivo. Prueba a pegar el texto Markdown.",
+  "includeUrls": "Incluir URL",
+  "output": "Texto sin formato",
+  "empty": "Aquí verás el texto sin formato Markdown",
+  "none": "No queda texto después de quitar el formato.",
+  "working": "Convirtiendo…",
+  "error": "No se pudo convertir el texto Markdown. Prueba con un fragmento más corto.",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar",
+  "download": "Descargar TXT"
+}

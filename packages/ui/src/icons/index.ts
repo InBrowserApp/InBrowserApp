@@ -168,6 +168,7 @@ export {
   Save,
   Ratio,
   ReceiptText,
+  RemoveFormatting,
   Route,
   Rows2,
   Scan,

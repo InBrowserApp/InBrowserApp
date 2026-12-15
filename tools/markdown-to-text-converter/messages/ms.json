@@ -1,0 +1,19 @@
+{
+  "input": "Markdown",
+  "placeholder": "Tampal Markdown atau buka fail .md",
+  "example": "Cuba contoh",
+  "sample": "# Rancangan lawatan\n\nKita jumpa pada hari **Jumaat** di [muzium](https://example.org/map).\n\n- [x] Tempah tiket\n- [ ] Sediakan bekal makan tengah hari",
+  "clear": "Kosongkan",
+  "openFile": "Buka fail",
+  "readError": "Fail ini tidak dapat dibaca. Cuba tampal teks Markdown.",
+  "includeUrls": "Sertakan URL",
+  "output": "Teks biasa",
+  "empty": "Teks tanpa pemformatan Markdown akan dipaparkan di sini",
+  "none": "Tiada teks yang tinggal selepas pemformatan dibuang.",
+  "working": "Sedang menukar…",
+  "error": "Markdown ini tidak dapat ditukar. Cuba bahagian yang lebih pendek.",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin",
+  "download": "Muat turun TXT"
+}

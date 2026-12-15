@@ -1,0 +1,19 @@
+{
+  "input": "Markdown",
+  "placeholder": "Klistra in Markdown eller öppna en .md-fil",
+  "example": "Prova exempel",
+  "sample": "# Plan för utflykten\n\nVi ses på **fredag** vid [museet](https://example.org/map).\n\n- [x] Boka biljetter\n- [ ] Packa matsäck",
+  "clear": "Rensa",
+  "openFile": "Öppna fil",
+  "readError": "Det gick inte att läsa filen. Prova att klistra in Markdown-texten.",
+  "includeUrls": "Ta med URL:er",
+  "output": "Ren text",
+  "empty": "Här visas texten utan Markdown-formatering",
+  "none": "Ingen text finns kvar när formateringen har tagits bort.",
+  "working": "Konverterar…",
+  "error": "Det gick inte att konvertera Markdown-texten. Prova med ett kortare avsnitt.",
+  "copy": "Kopiera text",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera",
+  "download": "Spara TXT"
+}

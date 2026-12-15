@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de Markdown a texto sin formato",
+  "description": "Quita el formato Markdown de tus notas o de un archivo .md. Conserva las listas, el código y, si quieres, las URL. Copia el texto o descarga un TXT en UTF-8 desde el navegador."
+}

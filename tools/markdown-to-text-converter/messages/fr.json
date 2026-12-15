@@ -1,0 +1,19 @@
+{
+  "input": "Markdown",
+  "placeholder": "Collez du texte Markdown ou ouvrez un fichier .md",
+  "example": "Exemple",
+  "sample": "# Programme de la sortie\n\nRendez-vous **vendredi** au [musée](https://example.org/map).\n\n- [x] Réserver les billets\n- [ ] Préparer le pique-nique",
+  "clear": "Effacer",
+  "openFile": "Ouvrir",
+  "readError": "Impossible de lire ce fichier. Essayez de coller le texte Markdown.",
+  "includeUrls": "Inclure les URL",
+  "output": "Texte brut",
+  "empty": "Le texte sans mise en forme Markdown apparaîtra ici",
+  "none": "Il ne reste aucun texte après suppression de la mise en forme.",
+  "working": "Conversion en cours…",
+  "error": "Impossible de convertir ce texte Markdown. Essayez avec un extrait plus court.",
+  "copy": "Copier",
+  "copied": "Copié",
+  "copyFailed": "Copie impossible",
+  "download": "Télécharger TXT"
+}

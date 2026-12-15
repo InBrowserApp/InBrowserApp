@@ -1,0 +1,19 @@
+{
+  "input": "Markdown",
+  "placeholder": "Markdown einfügen oder eine .md-Datei öffnen",
+  "example": "Beispiel laden",
+  "sample": "# Ausflugsplan\n\nWir treffen uns am **Freitag** vor dem [Museum](https://example.org/map).\n\n- [x] Eintrittskarten buchen\n- [ ] Proviant einpacken",
+  "clear": "Leeren",
+  "openFile": "Datei öffnen",
+  "readError": "Die Datei konnte nicht gelesen werden. Füge den Markdown-Text direkt ein.",
+  "includeUrls": "Mit URLs",
+  "output": "Reiner Text",
+  "empty": "Hier erscheint der Text ohne Markdown-Formatierung",
+  "none": "Nach dem Entfernen der Formatierung bleibt kein Text übrig.",
+  "working": "Wird umgewandelt…",
+  "error": "Der Markdown-Text konnte nicht umgewandelt werden. Versuche es mit einem kürzeren Abschnitt.",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "download": "TXT speichern"
+}

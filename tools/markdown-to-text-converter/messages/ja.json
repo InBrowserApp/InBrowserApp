@@ -1,0 +1,19 @@
+{
+  "input": "Markdown",
+  "placeholder": "Markdownを貼り付けるか、.md ファイルを開いてください",
+  "example": "例を試す",
+  "sample": "# 旅行の計画\n\n集合は**金曜日**、場所は[博物館](https://example.org/map)です。\n\n- [x] チケットを予約する\n- [ ] お弁当を用意する",
+  "clear": "クリア",
+  "openFile": "ファイル選択",
+  "readError": "ファイルを読み込めませんでした。Markdownを直接貼り付けてください。",
+  "includeUrls": "URLを残す",
+  "output": "プレーンテキスト",
+  "empty": "Markdownの書式を取り除いたテキストがここに表示されます",
+  "none": "書式を取り除くと、テキストが残りません。",
+  "working": "変換中…",
+  "error": "Markdownを変換できませんでした。短く区切ってもう一度お試しください。",
+  "copy": "コピー",
+  "copied": "コピーしました",
+  "copyFailed": "コピーできませんでした",
+  "download": "TXTで保存"
+}

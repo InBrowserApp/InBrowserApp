@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur Markdown en texte brut",
+  "description": "Supprimez la mise en forme Markdown de vos notes ou d’un fichier .md. Gardez les listes, le code et, au choix, les URL. Copiez le texte ou téléchargez un fichier TXT en UTF-8."
+}

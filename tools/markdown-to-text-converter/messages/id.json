@@ -1,0 +1,19 @@
+{
+  "input": "Markdown",
+  "placeholder": "Tempel Markdown atau buka file .md",
+  "example": "Coba contoh",
+  "sample": "# Rencana perjalanan\n\nKita bertemu hari **Jumat** di [museum](https://example.org/map).\n\n- [x] Pesan tiket\n- [ ] Siapkan bekal makan siang",
+  "clear": "Kosongkan",
+  "openFile": "Buka file",
+  "readError": "File ini tidak bisa dibaca. Coba tempel teks Markdown.",
+  "includeUrls": "Sertakan URL",
+  "output": "Teks biasa",
+  "empty": "Teks tanpa format Markdown akan muncul di sini",
+  "none": "Tidak ada teks yang tersisa setelah format dihapus.",
+  "working": "Mengonversi…",
+  "error": "Markdown ini tidak bisa dikonversi. Coba bagian yang lebih pendek.",
+  "copy": "Salin teks",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "download": "Unduh TXT"
+}

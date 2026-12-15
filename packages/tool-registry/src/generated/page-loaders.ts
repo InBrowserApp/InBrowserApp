@@ -597,6 +597,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/markdown-to-html-converter/page"),
   "markdown-to-pdf-converter": () =>
     import("@tool/markdown-to-pdf-converter/page"),
+  "markdown-to-text-converter": () =>
+    import("@tool/markdown-to-text-converter/page"),
   "markdown-to-word-converter": () =>
     import("@tool/markdown-to-word-converter/page"),
   "markdown-toc-generator": () => import("@tool/markdown-toc-generator/page"),

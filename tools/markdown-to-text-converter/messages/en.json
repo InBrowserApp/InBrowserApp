@@ -1,0 +1,19 @@
+{
+  "input": "Markdown",
+  "placeholder": "Paste Markdown or open an .md file",
+  "example": "Try example",
+  "sample": "# Trip plan\n\nMeet **Friday** at the [museum](https://example.org/map).\n\n- [x] Book tickets\n- [ ] Pack lunch",
+  "clear": "Clear",
+  "openFile": "Open file",
+  "readError": "Couldn’t read this file. Try pasting the Markdown instead.",
+  "includeUrls": "Include link URLs",
+  "output": "Plain text",
+  "empty": "Text without Markdown formatting appears here",
+  "none": "No text remains after removing the formatting.",
+  "working": "Converting…",
+  "error": "Couldn’t convert this Markdown. Try a shorter section.",
+  "copy": "Copy text",
+  "copied": "Copied",
+  "copyFailed": "Copy failed",
+  "download": "Download TXT"
+}

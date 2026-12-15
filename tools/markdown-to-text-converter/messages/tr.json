@@ -1,0 +1,19 @@
+{
+  "input": "Markdown",
+  "placeholder": "Markdown metnini yapıştırın veya bir .md dosyası açın",
+  "example": "Örneği dene",
+  "sample": "# Gezi planı\n\nBu **cuma** buluşma noktamız [müze](https://example.org/map).\n\n- [x] Biletleri ayırt\n- [ ] Öğle yemeğini hazırla",
+  "clear": "Temizle",
+  "openFile": "Dosya aç",
+  "readError": "Dosya okunamadı. Markdown metnini yapıştırmayı deneyin.",
+  "includeUrls": "URL’leri ekle",
+  "output": "Düz metin",
+  "empty": "Markdown biçimlendirmesi kaldırılan metin burada görünür",
+  "none": "Biçimlendirme kaldırıldığında geriye metin kalmadı.",
+  "working": "Dönüştürülüyor…",
+  "error": "Markdown metni dönüştürülemedi. Daha kısa bir bölüm deneyin.",
+  "copy": "Metni kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı",
+  "download": "TXT indir"
+}
