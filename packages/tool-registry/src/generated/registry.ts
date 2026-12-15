@@ -106075,6 +106075,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["url-parser-builder", "html-entity-encoder-decoder"],
   },
   {
+    slug: "url-extractor",
+    category: "text",
+    secondaryCategories: ["web"],
+    icon: "link-2",
+    tags: [
+      "url extractor",
+      "link extractor",
+      "extract URLs from text",
+      "extract links",
+      "web addresses",
+      "Markdown",
+      "unique URLs",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج الروابط من النص",
+        description:
+          "استخرج روابط HTTP وHTTPS وwww من الملاحظات ورسائل البريد ونصوص Markdown. احذف التكرارات، ثم انسخ القائمة أو نزّلها كملف TXT من دون فتح الروابط.",
+      },
+      de: {
+        name: "URLs aus Text extrahieren",
+        description:
+          "Extrahiere HTTP-, HTTPS- und www-Links aus Notizen, E-Mails oder Markdown, ohne sie zu öffnen. Entferne Duplikate und kopiere die Liste oder speichere sie als TXT.",
+      },
+      en: {
+        name: "Extract URLs from Text",
+        description:
+          "Paste notes, emails or Markdown to extract HTTP, HTTPS and www links. Remove duplicates, copy one URL per line or download a text file without opening any links.",
+      },
+      es: {
+        name: "Extraer URL de un texto",
+        description:
+          "Pega notas, correos o texto en Markdown para extraer enlaces HTTP, HTTPS y www sin abrirlos. Elimina duplicados y copia una URL por línea o descarga un archivo TXT.",
+      },
+      fr: {
+        name: "Extraire les URL d’un texte",
+        description:
+          "Collez des notes, des e-mails ou du Markdown pour extraire les liens HTTP, HTTPS et www sans les ouvrir. Supprimez les doublons, copiez une URL par ligne ou téléchargez un fichier TXT.",
+      },
+      he: {
+        name: "חילוץ קישורים מטקסט",
+        description:
+          "חלצו קישורי HTTP, HTTPS ו־www מהודעות דוא״ל, מהערות ומטקסט בפורמט Markdown. הסירו כפילויות, העתיקו את הרשימה או הורידו קובץ TXT בלי לפתוח את הקישורים.",
+      },
+      hi: {
+        name: "टेक्स्ट से URL निकालें",
+        description:
+          "नोट्स, ईमेल या Markdown पेस्ट करके HTTP, HTTPS और www वाले लिंक निकालें। बिना लिंक खोले डुप्लिकेट हटाएँ, हर लाइन पर एक URL कॉपी करें या सूची को टेक्स्ट फ़ाइल में डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstrak URL dari Teks",
+        description:
+          "Tempel catatan, email, atau Markdown untuk mengambil tautan HTTP, HTTPS, dan www tanpa membukanya. Hapus duplikat, salin satu URL per baris, atau unduh file teks.",
+      },
+      it: {
+        name: "Estrai URL da un testo",
+        description:
+          "Incolla appunti, email o testo in Markdown per estrarre i link HTTP, HTTPS e www senza aprirli. Rimuovi i duplicati, copia un URL per riga o scarica un file TXT.",
+      },
+      ja: {
+        name: "テキストからURLを抽出",
+        description:
+          "メモやメール、Markdownを貼り付けて、http://、https://、www. で始まるURLを抽出します。リンクを開かずに重複を除き、1行に1件ずつ並べた一覧をコピーしたり、テキストファイルに保存したりできます。",
+      },
+      ko: {
+        name: "텍스트에서 URL 추출",
+        description:
+          "메모, 이메일, Markdown을 붙여넣어 http://, https:// 또는 www.로 시작하는 링크를 추출하세요. 링크를 열지 않고도 중복을 제거하고 한 줄에 하나씩 정리된 URL 목록을 복사하거나 텍스트 파일로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Ekstrak URL daripada Teks",
+        description:
+          "Tampal nota, e-mel atau Markdown untuk mengekstrak pautan HTTP, HTTPS dan www tanpa membukanya. Buang pendua, salin satu URL setiap baris atau muat turun fail teks.",
+      },
+      nl: {
+        name: "URL’s uit tekst halen",
+        description:
+          "Haal HTTP-, HTTPS- en www-links uit notities, e-mails of Markdown zonder ze te openen. Verwijder dubbele links, kopieer de lijst of download een tekstbestand.",
+      },
+      no: {
+        name: "Trekk ut URL-er fra tekst",
+        description:
+          "Finn HTTP-, HTTPS- og www-lenker i notater, e-post eller Markdown uten å åpne dem. Fjern duplikater, kopier listen eller last den ned som tekstfil.",
+      },
+      pl: {
+        name: "Wyodrębnianie linków z tekstu",
+        description:
+          "Wklej notatki, e-maile lub tekst w Markdown, aby wyodrębnić linki HTTP, HTTPS i www. Usuń duplikaty, skopiuj listę lub pobierz plik TXT bez otwierania linków.",
+      },
+      pt: {
+        name: "Extrair URLs de um texto",
+        description:
+          "Cole anotações, e-mails ou texto em Markdown para extrair links HTTP, HTTPS e www sem abri-los. Remova duplicatas, copie uma URL por linha ou baixe um arquivo TXT.",
+      },
+      ru: {
+        name: "Извлечение ссылок из текста",
+        description:
+          "Извлеките ссылки HTTP, HTTPS и www из заметок, писем или Markdown. Уберите повторы, скопируйте список или скачайте файл TXT, не открывая ссылки.",
+      },
+      sv: {
+        name: "Extrahera URL:er ur text",
+        description:
+          "Hitta HTTP-, HTTPS- och www-länkar i anteckningar, mejl eller Markdown utan att öppna dem. Ta bort dubbletter, kopiera listan eller spara den som textfil.",
+      },
+      th: {
+        name: "ดึง URL จากข้อความ",
+        description:
+          "วางบันทึก อีเมล หรือ Markdown เพื่อดึงลิงก์ที่ขึ้นต้นด้วย http://, https:// หรือ www. ลบลิงก์ซ้ำ คัดลอกรายการแบบหนึ่ง URL ต่อบรรทัด หรือดาวน์โหลดเป็นไฟล์ข้อความได้โดยไม่ต้องเปิดลิงก์",
+      },
+      tr: {
+        name: "Metinden URL Çıkarma",
+        description:
+          "Notlardan, e-postalardan veya Markdown metninden HTTP, HTTPS ve www bağlantılarını çıkarın. Tekrarları kaldırıp listeyi kopyalayın veya TXT olarak indirin.",
+      },
+      vi: {
+        name: "Trích xuất URL từ văn bản",
+        description:
+          "Dán ghi chú, email hoặc Markdown để lấy các liên kết HTTP, HTTPS và www mà không mở chúng. Loại bỏ URL trùng lặp, sao chép mỗi URL một dòng hoặc tải tệp văn bản xuống.",
+      },
+      "zh-CN": {
+        name: "从文本中提取网址",
+        description:
+          "粘贴笔记、邮件或 Markdown 文本，提取以 http://、https:// 或 www. 开头的网址。可去重，将每行一个网址的列表复制或下载为文本文件。全程不会打开链接。",
+      },
+      "zh-TW": {
+        name: "從文字中擷取網址",
+        description:
+          "貼上筆記、電子郵件或 Markdown 文字，擷取以 http://、https:// 或 www. 開頭的網址。可移除重複網址，將每行一個網址的清單複製或下載成文字檔。過程中不會開啟連結。",
+      },
+    },
+    relatedGroups: ["urls", "text-cleanup"],
+    relatedTools: [
+      "url-tracking-cleaner",
+      "url-parser-builder",
+      "text-line-sorter",
+    ],
+  },
+  {
     slug: "url-parser-builder",
     category: "web",
     icon: "globe",
@@ -222265,6 +222403,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["urls"],
     relatedTools: ["url-parser-builder", "html-entity-encoder-decoder"],
+  },
+  "url-extractor": {
+    slug: "url-extractor",
+    category: "text",
+    secondaryCategories: ["web"],
+    icon: "link-2",
+    tags: [
+      "url extractor",
+      "link extractor",
+      "extract URLs from text",
+      "extract links",
+      "web addresses",
+      "Markdown",
+      "unique URLs",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج الروابط من النص",
+        description:
+          "استخرج روابط HTTP وHTTPS وwww من الملاحظات ورسائل البريد ونصوص Markdown. احذف التكرارات، ثم انسخ القائمة أو نزّلها كملف TXT من دون فتح الروابط.",
+      },
+      de: {
+        name: "URLs aus Text extrahieren",
+        description:
+          "Extrahiere HTTP-, HTTPS- und www-Links aus Notizen, E-Mails oder Markdown, ohne sie zu öffnen. Entferne Duplikate und kopiere die Liste oder speichere sie als TXT.",
+      },
+      en: {
+        name: "Extract URLs from Text",
+        description:
+          "Paste notes, emails or Markdown to extract HTTP, HTTPS and www links. Remove duplicates, copy one URL per line or download a text file without opening any links.",
+      },
+      es: {
+        name: "Extraer URL de un texto",
+        description:
+          "Pega notas, correos o texto en Markdown para extraer enlaces HTTP, HTTPS y www sin abrirlos. Elimina duplicados y copia una URL por línea o descarga un archivo TXT.",
+      },
+      fr: {
+        name: "Extraire les URL d’un texte",
+        description:
+          "Collez des notes, des e-mails ou du Markdown pour extraire les liens HTTP, HTTPS et www sans les ouvrir. Supprimez les doublons, copiez une URL par ligne ou téléchargez un fichier TXT.",
+      },
+      he: {
+        name: "חילוץ קישורים מטקסט",
+        description:
+          "חלצו קישורי HTTP, HTTPS ו־www מהודעות דוא״ל, מהערות ומטקסט בפורמט Markdown. הסירו כפילויות, העתיקו את הרשימה או הורידו קובץ TXT בלי לפתוח את הקישורים.",
+      },
+      hi: {
+        name: "टेक्स्ट से URL निकालें",
+        description:
+          "नोट्स, ईमेल या Markdown पेस्ट करके HTTP, HTTPS और www वाले लिंक निकालें। बिना लिंक खोले डुप्लिकेट हटाएँ, हर लाइन पर एक URL कॉपी करें या सूची को टेक्स्ट फ़ाइल में डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstrak URL dari Teks",
+        description:
+          "Tempel catatan, email, atau Markdown untuk mengambil tautan HTTP, HTTPS, dan www tanpa membukanya. Hapus duplikat, salin satu URL per baris, atau unduh file teks.",
+      },
+      it: {
+        name: "Estrai URL da un testo",
+        description:
+          "Incolla appunti, email o testo in Markdown per estrarre i link HTTP, HTTPS e www senza aprirli. Rimuovi i duplicati, copia un URL per riga o scarica un file TXT.",
+      },
+      ja: {
+        name: "テキストからURLを抽出",
+        description:
+          "メモやメール、Markdownを貼り付けて、http://、https://、www. で始まるURLを抽出します。リンクを開かずに重複を除き、1行に1件ずつ並べた一覧をコピーしたり、テキストファイルに保存したりできます。",
+      },
+      ko: {
+        name: "텍스트에서 URL 추출",
+        description:
+          "메모, 이메일, Markdown을 붙여넣어 http://, https:// 또는 www.로 시작하는 링크를 추출하세요. 링크를 열지 않고도 중복을 제거하고 한 줄에 하나씩 정리된 URL 목록을 복사하거나 텍스트 파일로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Ekstrak URL daripada Teks",
+        description:
+          "Tampal nota, e-mel atau Markdown untuk mengekstrak pautan HTTP, HTTPS dan www tanpa membukanya. Buang pendua, salin satu URL setiap baris atau muat turun fail teks.",
+      },
+      nl: {
+        name: "URL’s uit tekst halen",
+        description:
+          "Haal HTTP-, HTTPS- en www-links uit notities, e-mails of Markdown zonder ze te openen. Verwijder dubbele links, kopieer de lijst of download een tekstbestand.",
+      },
+      no: {
+        name: "Trekk ut URL-er fra tekst",
+        description:
+          "Finn HTTP-, HTTPS- og www-lenker i notater, e-post eller Markdown uten å åpne dem. Fjern duplikater, kopier listen eller last den ned som tekstfil.",
+      },
+      pl: {
+        name: "Wyodrębnianie linków z tekstu",
+        description:
+          "Wklej notatki, e-maile lub tekst w Markdown, aby wyodrębnić linki HTTP, HTTPS i www. Usuń duplikaty, skopiuj listę lub pobierz plik TXT bez otwierania linków.",
+      },
+      pt: {
+        name: "Extrair URLs de um texto",
+        description:
+          "Cole anotações, e-mails ou texto em Markdown para extrair links HTTP, HTTPS e www sem abri-los. Remova duplicatas, copie uma URL por linha ou baixe um arquivo TXT.",
+      },
+      ru: {
+        name: "Извлечение ссылок из текста",
+        description:
+          "Извлеките ссылки HTTP, HTTPS и www из заметок, писем или Markdown. Уберите повторы, скопируйте список или скачайте файл TXT, не открывая ссылки.",
+      },
+      sv: {
+        name: "Extrahera URL:er ur text",
+        description:
+          "Hitta HTTP-, HTTPS- och www-länkar i anteckningar, mejl eller Markdown utan att öppna dem. Ta bort dubbletter, kopiera listan eller spara den som textfil.",
+      },
+      th: {
+        name: "ดึง URL จากข้อความ",
+        description:
+          "วางบันทึก อีเมล หรือ Markdown เพื่อดึงลิงก์ที่ขึ้นต้นด้วย http://, https:// หรือ www. ลบลิงก์ซ้ำ คัดลอกรายการแบบหนึ่ง URL ต่อบรรทัด หรือดาวน์โหลดเป็นไฟล์ข้อความได้โดยไม่ต้องเปิดลิงก์",
+      },
+      tr: {
+        name: "Metinden URL Çıkarma",
+        description:
+          "Notlardan, e-postalardan veya Markdown metninden HTTP, HTTPS ve www bağlantılarını çıkarın. Tekrarları kaldırıp listeyi kopyalayın veya TXT olarak indirin.",
+      },
+      vi: {
+        name: "Trích xuất URL từ văn bản",
+        description:
+          "Dán ghi chú, email hoặc Markdown để lấy các liên kết HTTP, HTTPS và www mà không mở chúng. Loại bỏ URL trùng lặp, sao chép mỗi URL một dòng hoặc tải tệp văn bản xuống.",
+      },
+      "zh-CN": {
+        name: "从文本中提取网址",
+        description:
+          "粘贴笔记、邮件或 Markdown 文本，提取以 http://、https:// 或 www. 开头的网址。可去重，将每行一个网址的列表复制或下载为文本文件。全程不会打开链接。",
+      },
+      "zh-TW": {
+        name: "從文字中擷取網址",
+        description:
+          "貼上筆記、電子郵件或 Markdown 文字，擷取以 http://、https:// 或 www. 開頭的網址。可移除重複網址，將每行一個網址的清單複製或下載成文字檔。過程中不會開啟連結。",
+      },
+    },
+    relatedGroups: ["urls", "text-cleanup"],
+    relatedTools: [
+      "url-tracking-cleaner",
+      "url-parser-builder",
+      "text-line-sorter",
+    ],
   },
   "url-parser-builder": {
     slug: "url-parser-builder",

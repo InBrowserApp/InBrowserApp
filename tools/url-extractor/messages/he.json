@@ -1,0 +1,16 @@
+{
+  "input": "טקסט המקור",
+  "placeholder": "הדביקו כאן הודעה, הערות או טקסט בפורמט Markdown",
+  "example": "טעינת דוגמה",
+  "sample": "[קראו את המדריך](https://example.org/guide).\nחדשות נוספות באתר www.example.org/news?id=7#today.\nאפשר לחזור למדריך דרך הקישור https://example.org/guide",
+  "clear": "ניקוי",
+  "unique": "הסרת כפילויות",
+  "output": "קישורים",
+  "empty": "כתובת אחת בכל שורה",
+  "none": "לא נמצאו קישורים. בדקו אם יש בטקסט כתובות שמתחילות ב־\u2066http://\u2069, ב־\u2066https://\u2069 או ב־\u2066www.\u2069",
+  "counts": "בטקסט \u2066{total}\u2069 · ברשימה \u2066{count}\u2069",
+  "copy": "העתקת קישורים",
+  "copied": "הועתק",
+  "copyFailed": "ההעתקה נכשלה",
+  "download": "הורדת TXT"
+}

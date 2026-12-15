@@ -1,0 +1,16 @@
+{
+  "input": "Kaynak metin",
+  "placeholder": "Buraya bir mesaj, notlarınızı veya Markdown metnini yapıştırın",
+  "example": "Örneği dene",
+  "sample": "Önce [kılavuzu](https://example.org/guide) okuyun.\nHaberler için www.example.org/news?id=7#today adresine bakın.\nKılavuza dönmek için https://example.org/guide adresini açın.",
+  "clear": "Temizle",
+  "unique": "Yinelenenleri kaldır",
+  "output": "Bağlantılar",
+  "empty": "Her satırda bir URL",
+  "none": "Bağlantı bulunamadı. Metinde http://, https:// veya www. ile başlayan adresler olup olmadığını kontrol edin.",
+  "counts": "Bulunan {total} · Listede {count}",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı",
+  "download": "TXT indir"
+}

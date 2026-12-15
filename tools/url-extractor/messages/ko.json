@@ -1,0 +1,16 @@
+{
+  "input": "원문",
+  "placeholder": "메시지, 메모 또는 Markdown을 붙여넣으세요",
+  "example": "예제 사용",
+  "sample": "[안내서 읽기](https://example.org/guide)\n새 소식 더 보기 www.example.org/news?id=7#today\n안내서로 돌아가기 https://example.org/guide",
+  "clear": "지우기",
+  "unique": "중복 제거",
+  "output": "추출한 URL",
+  "empty": "한 줄에 URL 하나씩",
+  "none": "링크를 찾지 못했습니다. http://, https:// 또는 www.로 시작하는 주소가 있는지 확인하세요.",
+  "counts": "발견 {total}개 · 표시 {count}개",
+  "copy": "URL 복사",
+  "copied": "복사됨",
+  "copyFailed": "복사 실패",
+  "download": "TXT 저장"
+}

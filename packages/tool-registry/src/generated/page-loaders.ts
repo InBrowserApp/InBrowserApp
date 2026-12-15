@@ -1002,6 +1002,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/unix-timestamp-converter/page"),
   "url-component-encoder-decoder": () =>
     import("@tool/url-component-encoder-decoder/page"),
+  "url-extractor": () => import("@tool/url-extractor/page"),
   "url-parser-builder": () => import("@tool/url-parser-builder/page"),
   "url-tracking-cleaner": () => import("@tool/url-tracking-cleaner/page"),
   "usb-device-inspector": () => import("@tool/usb-device-inspector/page"),

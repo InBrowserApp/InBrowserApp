@@ -1,0 +1,16 @@
+{
+  "input": "原文",
+  "placeholder": "在此粘贴消息、笔记或 Markdown 文本",
+  "example": "试用示例",
+  "sample": "请阅读[使用指南](https://example.org/guide)。\n更多消息见 www.example.org/news?id=7#today\n返回指南 https://example.org/guide",
+  "clear": "清空",
+  "unique": "去除重复网址",
+  "output": "提取的网址",
+  "empty": "每行一个网址",
+  "none": "未找到链接。请检查原文中是否有以 http://、https:// 或 www. 开头的网址。",
+  "counts": "找到 {total} 个 · 列出 {count} 个",
+  "copy": "复制网址",
+  "copied": "已复制",
+  "copyFailed": "复制失败",
+  "download": "下载 TXT"
+}

@@ -1,0 +1,16 @@
+{
+  "input": "ข้อความต้นฉบับ",
+  "placeholder": "วางข้อความ บันทึก หรือ Markdown ที่นี่",
+  "example": "ลองตัวอย่าง",
+  "sample": "อ่าน[คู่มือ](https://example.org/guide)\nดูข่าวเพิ่มเติมที่ www.example.org/news?id=7#today\nกลับไปที่คู่มือ https://example.org/guide",
+  "clear": "ล้าง",
+  "unique": "ลบลิงก์ซ้ำ",
+  "output": "รายการ URL",
+  "empty": "หนึ่ง URL ต่อบรรทัด",
+  "none": "ไม่พบลิงก์ โปรดตรวจสอบว่ามีที่อยู่ที่ขึ้นต้นด้วย http://, https:// หรือ www. ในข้อความ",
+  "counts": "พบ {total} · แสดง {count}",
+  "copy": "คัดลอก URL",
+  "copied": "คัดลอกแล้ว",
+  "copyFailed": "คัดลอกไม่สำเร็จ",
+  "download": "บันทึก TXT"
+}

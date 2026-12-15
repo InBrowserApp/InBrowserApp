@@ -4023,6 +4023,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "url-component-encoder-decoder",
   },
   {
+    category: "text",
+    name: "חילוץ קישורים מטקסט",
+    slug: "url-extractor",
+  },
+  {
     category: "web",
     name: "מנתח ובונה URL",
     slug: "url-parser-builder",

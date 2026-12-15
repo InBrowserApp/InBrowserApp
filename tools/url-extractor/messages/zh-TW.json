@@ -1,0 +1,16 @@
+{
+  "input": "原文",
+  "placeholder": "在這裡貼上訊息、筆記或 Markdown 文字",
+  "example": "試用範例",
+  "sample": "請參閱[使用指南](https://example.org/guide)。\n更多消息請見 www.example.org/news?id=7#today\n回到指南 https://example.org/guide",
+  "clear": "清除",
+  "unique": "移除重複網址",
+  "output": "擷取的網址",
+  "empty": "每行一個網址",
+  "none": "找不到連結。請確認原文中有以 http://、https:// 或 www. 開頭的網址。",
+  "counts": "找到 {total} 個 · 列出 {count} 個",
+  "copy": "複製網址",
+  "copied": "已複製",
+  "copyFailed": "無法複製",
+  "download": "下載 TXT"
+}

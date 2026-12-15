@@ -1,0 +1,16 @@
+{
+  "input": "Källtext",
+  "placeholder": "Klistra in ett meddelande, anteckningar eller Markdown här",
+  "example": "Prova exempel",
+  "sample": "Läs [guiden](https://example.org/guide).\nMer på www.example.org/news?id=7#today.\nTillbaka till https://example.org/guide",
+  "clear": "Rensa",
+  "unique": "Ta bort dubbletter",
+  "output": "URL-lista",
+  "empty": "En URL per rad",
+  "none": "Inga länkar hittades. Kontrollera att adresserna börjar med http://, https:// eller www.",
+  "counts": "Hittade {total} · Visar {count}",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera",
+  "download": "Spara TXT"
+}

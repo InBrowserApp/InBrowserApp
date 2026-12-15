@@ -1,0 +1,4 @@
+{
+  "name": "Extraer URL de un texto",
+  "description": "Pega notas, correos o texto en Markdown para extraer enlaces HTTP, HTTPS y www sin abrirlos. Elimina duplicados y copia una URL por línea o descarga un archivo TXT."
+}

@@ -1,0 +1,16 @@
+{
+  "input": "元のテキスト",
+  "placeholder": "メッセージやメモ、Markdownを貼り付けてください",
+  "example": "例を試す",
+  "sample": "[ガイドを読む](https://example.org/guide)\n最新情報はこちら www.example.org/news?id=7#today\nガイドに戻る https://example.org/guide",
+  "clear": "クリア",
+  "unique": "重複を除く",
+  "output": "抽出したURL",
+  "empty": "1行に1件のURL",
+  "none": "リンクが見つかりません。http://、https://、www. のいずれかで始まるURLがあるか確認してください。",
+  "counts": "検出 {total}件 · 表示 {count}件",
+  "copy": "URLをコピー",
+  "copied": "コピーしました",
+  "copyFailed": "コピーできませんでした",
+  "download": "TXTで保存"
+}

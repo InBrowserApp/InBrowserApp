@@ -1,0 +1,4 @@
+{
+  "name": "Extraire les URL d’un texte",
+  "description": "Collez des notes, des e-mails ou du Markdown pour extraire les liens HTTP, HTTPS et www sans les ouvrir. Supprimez les doublons, copiez une URL par ligne ou téléchargez un fichier TXT."
+}

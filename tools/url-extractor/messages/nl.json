@@ -1,0 +1,16 @@
+{
+  "input": "Brontekst",
+  "placeholder": "Plak hier een bericht, notities of Markdown",
+  "example": "Voorbeeld laden",
+  "sample": "Lees [de handleiding](https://example.org/guide).\nMeer op www.example.org/news?id=7#today.\nTerug naar https://example.org/guide",
+  "clear": "Wissen",
+  "unique": "Dubbele links verwijderen",
+  "output": "URL-lijst",
+  "empty": "Eén URL per regel",
+  "none": "Geen links gevonden. Controleer of de adressen beginnen met http://, https:// of www.",
+  "counts": "{total} gevonden · {count} in de lijst",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt",
+  "download": "TXT opslaan"
+}

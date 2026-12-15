@@ -1,0 +1,16 @@
+{
+  "input": "Kildetekst",
+  "placeholder": "Lim inn en melding, notater eller Markdown her",
+  "example": "Prøv eksempel",
+  "sample": "Les [veiledningen](https://example.org/guide).\nMer på www.example.org/news?id=7#today.\nTilbake til https://example.org/guide",
+  "clear": "Tøm",
+  "unique": "Fjern duplikater",
+  "output": "URL-liste",
+  "empty": "Én URL per linje",
+  "none": "Ingen lenker funnet. Sjekk om adressene begynner med http://, https:// eller www.",
+  "counts": "{total} treff · {count} i listen",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere",
+  "download": "Last ned TXT"
+}

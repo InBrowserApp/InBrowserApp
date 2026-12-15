@@ -1,0 +1,16 @@
+{
+  "input": "Tekst źródłowy",
+  "placeholder": "Wklej wiadomość, notatki lub tekst w formacie Markdown",
+  "example": "Przykład",
+  "sample": "Przeczytaj [poradnik](https://example.org/guide).\nWięcej na www.example.org/news?id=7#today.\nDo poradnika wrócisz przez ten link https://example.org/guide",
+  "clear": "Wyczyść",
+  "unique": "Usuń duplikaty",
+  "output": "Linki",
+  "empty": "Jeden adres URL w każdym wierszu",
+  "none": "Nie znaleziono linków. Sprawdź, czy adresy zaczynają się od http://, https:// lub www.",
+  "counts": "W tekście {total} · Na liście {count}",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować",
+  "download": "Pobierz TXT"
+}

@@ -1,0 +1,16 @@
+{
+  "input": "Văn bản gốc",
+  "placeholder": "Dán tin nhắn, ghi chú hoặc Markdown vào đây",
+  "example": "Thử ví dụ",
+  "sample": "Đọc [hướng dẫn](https://example.org/guide).\nXem thêm tin tại www.example.org/news?id=7#today.\nQuay lại https://example.org/guide",
+  "clear": "Xóa",
+  "unique": "Loại bỏ URL trùng lặp",
+  "output": "URL đã lấy",
+  "empty": "Mỗi URL một dòng",
+  "none": "Không tìm thấy liên kết. Hãy kiểm tra xem có địa chỉ nào bắt đầu bằng http://, https:// hoặc www. không.",
+  "counts": "Tìm thấy {total} · Hiển thị {count}",
+  "copy": "Sao chép URL",
+  "copied": "Đã sao chép",
+  "copyFailed": "Lỗi sao chép",
+  "download": "Tải TXT"
+}

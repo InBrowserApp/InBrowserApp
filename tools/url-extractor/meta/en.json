@@ -1,0 +1,4 @@
+{
+  "name": "Extract URLs from Text",
+  "description": "Paste notes, emails or Markdown to extract HTTP, HTTPS and www links. Remove duplicates, copy one URL per line or download a text file without opening any links."
+}
