@@ -9,7 +9,7 @@
     <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="ACadSharp" Version="3.8.35" />
+    <PackageReference Include="ACadSharp" Version="3.8.67" />
     <TrimmerRootAssembly Include="ACadSharp" />
   </ItemGroup>
 </Project>
