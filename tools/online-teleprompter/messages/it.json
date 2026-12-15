@@ -1,0 +1,17 @@
+{
+  "script": "Copione",
+  "placeholder": "Scrivi o incolla qui il copione. Lascia una riga vuota dove vuoi fare una pausa.",
+  "example": "Usa l’esempio",
+  "sample": "Ciao! Oggi vediamo come migliorare una foto usando solo una finestra e un foglio di carta bianca.\n\nPer prima cosa, appoggia una tazza sul tavolo vicino alla finestra. Osserva l’ombra sul lato opposto alla finestra.\n\nOra tieni il foglio di fronte alla finestra, con la tazza in mezzo. Vedi come il foglio riflette la luce sulla tazza?\n\nScatta una foto con il foglio e una senza. Confronta le ombre.",
+  "clear": "Cancella",
+  "open": "Apri teleprompter",
+  "hint": "Il copione si apre in pausa. Premi Avvia per iniziare.",
+  "reader": "Teleprompter",
+  "play": "Avvia",
+  "pause": "Pausa",
+  "restart": "Torna all’inizio",
+  "mirror": "Modalità specchio",
+  "exit": "Torna all’editor",
+  "speed": "Velocità",
+  "size": "Dimensione"
+}

@@ -1,0 +1,17 @@
+{
+  "script": "Manus",
+  "placeholder": "Skriv eller lim inn manuset her. Legg inn en tom linje der du vil ta en pause.",
+  "example": "Bruk eksempel",
+  "sample": "Velkommen tilbake. I dag skal jeg vise deg hvordan du kan ta et bedre bilde med bare lys fra et vindu og et ark hvitt papir.\n\nSett en kopp på bordet ved vinduet. Legg merke til skyggen. Siden av koppen som vender bort fra vinduet, er mye mørkere.\n\nHold nå arket et lite stykke fra den mørke siden av koppen. Ser du hvordan papiret kaster lyset tilbake på koppen?\n\nTa ett bilde med arket og ett uten. Sammenlign skyggene.",
+  "clear": "Tøm",
+  "open": "Åpne teleprompteren",
+  "hint": "Teksten står stille når du åpner manuset. Trykk på «Spill av» når du er klar.",
+  "reader": "Teleprompter",
+  "play": "Spill av",
+  "pause": "Pause",
+  "restart": "Til starten",
+  "mirror": "Speilvend tekst",
+  "exit": "Tilbake til redigering",
+  "speed": "Tempo",
+  "size": "Tekststørrelse"
+}

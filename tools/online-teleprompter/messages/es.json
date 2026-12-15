@@ -1,0 +1,17 @@
+{
+  "script": "Guion",
+  "placeholder": "Escribe o pega tu guion aquí. Deja una línea en blanco donde quieras hacer una pausa.",
+  "example": "Usar ejemplo",
+  "sample": "¡Hola de nuevo! Hoy vamos a mejorar una foto con solo una ventana y una hoja de papel blanco.\n\nPrimero, pon una taza sobre la mesa junto a la ventana. Fíjate en la sombra del lado opuesto a la ventana.\n\nAhora sostén la hoja frente a la ventana, con la taza en medio. ¿Ves cómo la luz se refleja en el papel e ilumina la taza?\n\nHaz una foto con la hoja y otra sin ella. Compara las sombras.",
+  "clear": "Borrar",
+  "open": "Abrir teleprompter",
+  "hint": "El guion se abre en pausa. Pulsa Reproducir cuando quieras empezar.",
+  "reader": "Teleprompter",
+  "play": "Reproducir",
+  "pause": "Pausar",
+  "restart": "Volver al inicio",
+  "mirror": "Modo espejo",
+  "exit": "Volver al editor",
+  "speed": "Velocidad",
+  "size": "Tamaño"
+}

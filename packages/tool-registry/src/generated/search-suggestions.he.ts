@@ -2818,6 +2818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-piano",
   },
   {
+    category: "video",
+    name: "טלפרומפטר אונליין",
+    slug: "online-teleprompter",
+  },
+  {
     category: "developer",
     name: "מחשבון הגבר למגבר שרת",
     slug: "op-amp-gain-calculator",

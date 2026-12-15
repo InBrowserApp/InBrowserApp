@@ -1,0 +1,17 @@
+{
+  "script": "Roteiro",
+  "placeholder": "Digite ou cole seu roteiro aqui. Deixe uma linha em branco onde quiser fazer uma pausa.",
+  "example": "Usar exemplo",
+  "sample": "Bom ter você de volta! Hoje vamos melhorar uma foto usando só uma janela e uma folha de papel branco.\n\nPrimeiro, coloque uma xícara na mesa, perto da janela. Repare na sombra do lado oposto à janela.\n\nAgora segure a folha de frente para a janela, com a xícara no meio. Viu como o papel reflete a luz na xícara?\n\nTire uma foto com a folha e outra sem ela. Compare as sombras.",
+  "clear": "Limpar",
+  "open": "Abrir teleprompter",
+  "hint": "O roteiro abre em pausa. Pressione Iniciar quando quiser começar.",
+  "reader": "Teleprompter",
+  "play": "Iniciar",
+  "pause": "Pausar",
+  "restart": "Voltar ao início",
+  "mirror": "Espelhar texto",
+  "exit": "Voltar ao editor",
+  "speed": "Velocidade",
+  "size": "Tamanho"
+}

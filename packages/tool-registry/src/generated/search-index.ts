@@ -72568,6 +72568,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "online-teleprompter",
+    category: "video",
+    secondaryCategories: ["text"],
+    icon: "presentation",
+    tags: [
+      "teleprompter",
+      "autocue",
+      "scrolling script",
+      "script reader",
+      "mirror text",
+      "presentation",
+      "speech",
+      "video recording",
+    ],
+    locales: {
+      ar: {
+        name: "ملقّن النصوص عبر الإنترنت",
+        description:
+          "ألصق نصّك واقرأه أثناء تمريره تلقائيًا على الشاشة. اضبط السرعة وحجم الخط، وأوقف التمرير مؤقتًا لإعادة التصوير، أو اعكس النص للقراءة من زجاج الملقّن.",
+      },
+      de: {
+        name: "Online-Teleprompter",
+        description:
+          "Füge dein Skript ein und lies den laufenden Text ab. Passe Tempo und Schriftgröße an, pausiere für eine zweite Aufnahme oder spiegle den Text fürs Prompterglas.",
+      },
+      en: {
+        name: "Online Teleprompter",
+        description:
+          "Paste a script and use your screen as an autocue. Set the scrolling speed and text size, pause for retakes or mirror the text for teleprompter glass.",
+      },
+      es: {
+        name: "Teleprompter en línea",
+        description:
+          "Pega tu guion y léelo mientras se desplaza por la pantalla. Ajusta la velocidad y el tamaño de letra, pausa para repetir una toma o activa el modo espejo.",
+      },
+      fr: {
+        name: "Téléprompteur en ligne",
+        description:
+          "Collez votre texte et lisez-le pendant qu’il défile à l’écran. Réglez la vitesse et la taille des caractères, faites une pause ou activez le mode miroir.",
+      },
+      he: {
+        name: "טלפרומפטר אונליין",
+        description:
+          "הדביקו טקסט וקראו אותו בזמן שהוא נגלל על המסך. כוונו את המהירות ואת גודל הכתב, השהו את הגלילה לצילום חוזר או הפעילו מצב מראה לזכוכית הטלפרומפטר.",
+      },
+      hi: {
+        name: "ऑनलाइन टेलीप्रॉम्प्टर",
+        description:
+          "स्क्रिप्ट पेस्ट करें और स्क्रीन पर स्क्रॉल होते हुए पढ़ें। स्पीड और टेक्स्ट साइज़ बदलें, दोबारा शॉट लेने के लिए रुकें या टेलीप्रॉम्प्टर के शीशे के लिए टेक्स्ट पलटें।",
+      },
+      id: {
+        name: "Teleprompter Online",
+        description:
+          "Tempel naskah dan baca sambil teks bergulir di layar. Atur kecepatan dan ukuran teks, jeda untuk mengulang adegan, atau cerminkan teks untuk kaca teleprompter.",
+      },
+      it: {
+        name: "Teleprompter online",
+        description:
+          "Incolla il copione e leggilo mentre scorre sullo schermo. Regola la velocità e la dimensione del testo, metti in pausa per rifare una ripresa o attiva la modalità specchio.",
+      },
+      ja: {
+        name: "オンラインテレプロンプター",
+        description:
+          "原稿を貼り付けて、画面を自動でスクロールする文字をカメラ目線で読めます。速度や文字サイズの調整、撮り直しのための一時停止、ハーフミラー用の左右反転ができます。",
+      },
+      ko: {
+        name: "온라인 텔레프롬프터",
+        description:
+          "대본을 붙여넣고 화면에서 자동으로 올라오는 글을 읽어 보세요. 스크롤 속도와 글자 크기를 조절하고, 다시 찍을 때 잠시 멈추거나 반사 유리에 맞게 글자를 좌우로 뒤집을 수 있습니다.",
+      },
+      ms: {
+        name: "Teleprompter Dalam Talian",
+        description:
+          "Tampal skrip dan baca teks yang bergerak pada skrin. Laraskan kelajuan dan saiz teks, jeda untuk merakam semula atau cerminkan teks pada kaca teleprompter.",
+      },
+      nl: {
+        name: "Online teleprompter",
+        description:
+          "Plak je script en lees mee terwijl de tekst over het scherm schuift. Pas het tempo en de lettergrootte aan, pauzeer of spiegel de tekst voor een autocue.",
+      },
+      no: {
+        name: "Teleprompter på nett",
+        description:
+          "Lim inn manuset og les mens teksten ruller på skjermen. Juster tempo og tekststørrelse, ta en pause eller speilvend teksten for bruk med prompterglass.",
+      },
+      pl: {
+        name: "Teleprompter online",
+        description:
+          "Wklej tekst i czytaj go z ekranu. Ustaw tempo przewijania i rozmiar tekstu, zrób pauzę przed kolejnym ujęciem lub włącz odbicie lustrzane.",
+      },
+      pt: {
+        name: "Teleprompter online",
+        description:
+          "Cole seu roteiro e leia enquanto o texto rola na tela. Ajuste a velocidade e o tamanho da fonte, pause para repetir uma cena ou espelhe o texto.",
+      },
+      ru: {
+        name: "Телесуфлёр онлайн",
+        description:
+          "Вставьте текст и читайте его с экрана с автоматической прокруткой. Настройте скорость и размер шрифта, сделайте паузу для нового дубля или включите зеркальный режим.",
+      },
+      sv: {
+        name: "Teleprompter online",
+        description:
+          "Klistra in ditt manus och läs medan texten rullar på skärmen. Justera tempo och textstorlek, pausa för en omtagning eller spegelvänd texten för prompterglas.",
+      },
+      th: {
+        name: "เทเลพรอมพ์เตอร์ออนไลน์",
+        description:
+          "วางสคริปต์แล้วอ่านตามข้อความที่เลื่อนบนหน้าจอ ปรับความเร็วและขนาดตัวอักษร หยุดชั่วคราวเพื่อถ่ายใหม่ หรือกลับข้อความซ้ายขวาเพื่ออ่านผ่านกระจกสะท้อน",
+      },
+      tr: {
+        name: "Çevrimiçi Teleprompter",
+        description:
+          "Metninizi yapıştırıp ekranda kayarken okuyun. Kaydırma hızını ve yazı boyutunu ayarlayın, çekimi tekrarlamak için duraklatın veya prompter camı için ayna modunu açın.",
+      },
+      vi: {
+        name: "Máy nhắc chữ trực tuyến",
+        description:
+          "Dán kịch bản và đọc theo dòng chữ cuộn trên màn hình. Chỉnh tốc độ và cỡ chữ, tạm dừng để quay lại một đoạn hoặc lật ngang chữ để đọc qua kính phản chiếu.",
+      },
+      "zh-CN": {
+        name: "在线提词器",
+        description:
+          "粘贴稿件，跟着屏幕上自动滚动的文字读稿。调节滚动速度和字号，随时暂停重拍。搭配提词器反射玻璃时，可开启文字镜像。",
+      },
+      "zh-TW": {
+        name: "線上提詞器",
+        description:
+          "貼上講稿，跟著螢幕上自動捲動的文字讀稿。可調整捲動速度和字級，隨時暫停重拍。搭配提詞機的反射玻璃時，可開啟文字鏡像。",
+      },
+    },
+  },
+  {
     slug: "op-amp-gain-calculator",
     category: "developer",
     secondaryCategories: ["science"],

@@ -697,6 +697,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "office-media-extractor": () => import("@tool/office-media-extractor/page"),
   "ofx-to-excel": () => import("@tool/ofx-to-excel/page"),
   "online-piano": () => import("@tool/online-piano/page"),
+  "online-teleprompter": () => import("@tool/online-teleprompter/page"),
   "op-amp-gain-calculator": () => import("@tool/op-amp-gain-calculator/page"),
   "openapi-diff": () => import("@tool/openapi-diff/page"),
   "openapi-to-typescript-converter": () =>

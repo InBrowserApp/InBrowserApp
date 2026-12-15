@@ -1,0 +1,17 @@
+{
+  "script": "Naskah",
+  "placeholder": "Ketik atau tempel naskah di sini. Sisipkan satu baris kosong jika ingin berhenti sejenak.",
+  "example": "Coba contoh",
+  "sample": "Selamat datang kembali! Hari ini kita akan belajar membuat foto yang lebih bagus hanya dengan cahaya dari jendela dan selembar kertas putih.\n\nPertama, taruh cangkir di meja dekat jendela. Perhatikan bayangan di sisi cangkir yang membelakangi jendela.\n\nSekarang, pegang kertas di sisi itu, menghadap ke jendela. Terlihat, kan, bagaimana kertas itu memantulkan cahaya ke cangkir?\n\nAmbil satu foto dengan kertas dan satu lagi tanpa kertas. Bandingkan bayangan di kedua foto itu.",
+  "clear": "Kosongkan",
+  "open": "Buka teleprompter",
+  "hint": "Naskah belum bergulir saat dibuka. Tekan Putar jika sudah siap.",
+  "reader": "Teleprompter",
+  "play": "Putar",
+  "pause": "Jeda",
+  "restart": "Kembali ke awal",
+  "mirror": "Cerminkan teks",
+  "exit": "Kembali ke editor",
+  "speed": "Kecepatan",
+  "size": "Ukuran teks"
+}

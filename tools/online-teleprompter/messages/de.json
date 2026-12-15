@@ -1,0 +1,17 @@
+{
+  "script": "Skript",
+  "placeholder": "Schreibe hier dein Skript oder füge es ein. Lass für jede Sprechpause eine Zeile frei.",
+  "example": "Beispiel laden",
+  "sample": "Schön, dass du wieder dabei bist. Heute zeige ich dir, wie du mit Fensterlicht und einem weißen Blatt Papier ein besseres Foto machst.\n\nStell eine Tasse am Fenster auf den Tisch. Achte auf den Schatten. Die Seite der Tasse, die vom Fenster wegzeigt, ist deutlich dunkler.\n\nHalte jetzt das Papier auf der dunklen Seite neben die Tasse. Siehst du, wie es das Licht auf die Tasse zurückwirft?\n\nMach ein Foto mit dem Papier und eins ohne. Vergleiche die Schatten.",
+  "clear": "Leeren",
+  "open": "Teleprompter öffnen",
+  "hint": "Der Text steht zunächst still. Drücke auf „Start“, wenn du bereit bist.",
+  "reader": "Teleprompter",
+  "play": "Start",
+  "pause": "Pause",
+  "restart": "Zum Anfang",
+  "mirror": "Text spiegeln",
+  "exit": "Zurück zum Editor",
+  "speed": "Tempo",
+  "size": "Schriftgröße"
+}

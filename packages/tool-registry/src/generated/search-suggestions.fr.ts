@@ -2818,6 +2818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-piano",
   },
   {
+    category: "video",
+    name: "Téléprompteur en ligne",
+    slug: "online-teleprompter",
+  },
+  {
     category: "developer",
     name: "Calculateur de gain pour amplificateur opérationnel",
     slug: "op-amp-gain-calculator",

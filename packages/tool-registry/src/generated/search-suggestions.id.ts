@@ -2818,6 +2818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-piano",
   },
   {
+    category: "video",
+    name: "Teleprompter Online",
+    slug: "online-teleprompter",
+  },
+  {
     category: "developer",
     name: "Kalkulator Penguatan Op-Amp",
     slug: "op-amp-gain-calculator",
