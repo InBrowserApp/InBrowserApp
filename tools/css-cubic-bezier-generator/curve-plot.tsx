@@ -1,4 +1,4 @@
-import type { PointerEvent } from "react"
+import { useState, type PointerEvent } from "react"
 
 import type { Messages } from "./client"
 
@@ -12,8 +12,15 @@ export function CurvePlot({
   onMove: (index: number, x: string, y: string) => void
 }>) {
   const [x1, y1, x2, y2] = points
-  const top = Math.max(1.6, y1 || 0, y2 || 0)
-  const bottom = Math.min(-0.6, y1 || 0, y2 || 0)
+  // Freeze the axes until release so moving horizontally cannot change Y.
+  const [dragBounds, setDragBounds] = useState<{
+    top: number
+    bottom: number
+  }>()
+  const { top, bottom } = dragBounds ?? {
+    top: Math.max(1.6, y1 || 0, y2 || 0),
+    bottom: Math.min(-0.6, y1 || 0, y2 || 0),
+  }
   const x = (value: number) => 32 + value * 300
   const y = (value: number) => 20 + ((top - value) / (top - bottom)) * 280
 
@@ -37,7 +44,7 @@ export function CurvePlot({
       viewBox="0 0 360 334"
       role="img"
       aria-label={m.curve}
-      className="mx-auto w-full max-w-[28rem] select-none"
+      className="mx-auto w-full max-w-[28rem] touch-none select-none"
       dir="ltr"
     >
       <rect
@@ -126,10 +133,12 @@ export function CurvePlot({
                   cy={cy}
                   r="19"
                   fill="transparent"
-                  className="cursor-grab touch-none active:cursor-grabbing"
-                  onPointerDown={(event) =>
+                  className="cursor-grab active:cursor-grabbing"
+                  onPointerDown={(event) => {
                     event.currentTarget.setPointerCapture(event.pointerId)
-                  }
+                    setDragBounds({ top, bottom })
+                  }}
+                  onLostPointerCapture={() => setDragBounds(undefined)}
                   onPointerMove={(event) => move(event, i)}
                 />
               </g>

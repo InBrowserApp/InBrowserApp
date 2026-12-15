@@ -50,6 +50,13 @@ test("drags a control point in SVG coordinates and clamps to the plot", () => {
   expect(screen.getByText("cubic-bezier(0.5, 1.6, 0.58, 1)")).toBeTruthy()
   fireEvent.pointerMove(handle, { pointerId: 1, clientX: 370, clientY: 320 })
   expect(screen.getByText("cubic-bezier(1, -0.6, 0.58, 1)")).toBeTruthy()
+  fireEvent.lostPointerCapture(handle)
+  edit("Y1", "3")
+  fireEvent.pointerDown(handle, { pointerId: 2 })
+  fireEvent.pointerMove(handle, { pointerId: 2, clientX: 80, clientY: 90 })
+  fireEvent.pointerMove(handle, { pointerId: 2, clientX: 90, clientY: 90 })
+  expect(screen.getByLabelText("Y1")).toHaveProperty("value", "2.1")
+  fireEvent.lostPointerCapture(handle)
 })
 
 test("restarts a matched pair of previews only on request", () => {

@@ -27,6 +27,14 @@ export default function CssCubicBezierGenerator({
   const css = points.every(Number.isFinite)
     ? `cubic-bezier(${points.join(", ")})`
     : ""
+  // Both runners share the same scale. A Bézier curve stays inside
+  // the bounds of its endpoints and control points.
+  const low = Math.min(-0.15, points[1] || 0, points[3] || 0)
+  const high = Math.max(1.15, points[1] || 0, points[3] || 0)
+  const track = {
+    marginLeft: `${(-low * 100) / (high - low)}%`,
+    width: `${100 / (high - low)}%`,
+  }
   function play() {
     tracks.current!.querySelectorAll("[data-runner]").forEach((runner, i) => {
       runner.getAnimations().forEach((animation) => animation.cancel())
@@ -150,8 +158,12 @@ export default function CssCubicBezierGenerator({
           {[m.custom, m.linear].map((label, i) => (
             <div key={label} className="contents">
               <span>{label}</span>
-              <div className="overflow-hidden" dir="ltr" aria-hidden="true">
-                <div className="relative mx-[14%] flex h-6 items-center">
+              <div
+                className="overflow-hidden px-2"
+                dir="ltr"
+                aria-hidden="true"
+              >
+                <div className="relative flex h-6 items-center" style={track}>
                   <div className="absolute h-0.5 w-full bg-border" />
                   <div className="absolute -end-px h-4 w-0.5 bg-muted-foreground/50" />
                   <div data-runner="" className="w-full">
