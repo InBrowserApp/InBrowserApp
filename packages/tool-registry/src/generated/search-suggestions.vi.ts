@@ -1423,6 +1423,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "finance",
+    name: "Tính chi phí xăng dầu",
+    slug: "fuel-cost-calculator",
+  },
+  {
     category: "image",
     name: "Công cụ tạo mẫu hạt nhựa ủi",
     slug: "fuse-bead-pattern-maker",

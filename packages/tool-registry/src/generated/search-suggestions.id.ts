@@ -1423,6 +1423,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Biaya BBM",
+    slug: "fuel-cost-calculator",
+  },
+  {
     category: "image",
     name: "Pembuat Pola Manik-Manik Setrika",
     slug: "fuse-bead-pattern-maker",

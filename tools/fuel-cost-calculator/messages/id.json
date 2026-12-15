@@ -1,0 +1,19 @@
+{
+  "distance": "Jarak sekali jalan",
+  "distanceUnit": "Satuan jarak",
+  "roundTrip": "Sertakan perjalanan pulang",
+  "economy": "Konsumsi BBM",
+  "economyUnit": "Satuan konsumsi BBM",
+  "price": "Harga BBM",
+  "priceUnit": "Satuan harga BBM",
+  "error": "Masukkan angka yang lebih besar dari 0.",
+  "priceError": "Masukkan harga 0 atau lebih.",
+  "estimate": "Perkiraan biaya BBM",
+  "currency": "Biaya menggunakan mata uang yang sama dengan harga BBM yang Anda masukkan.",
+  "totalDistance": "Jarak total",
+  "fuel": "Kebutuhan BBM",
+  "costPerUnit": "Biaya per {unit}",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin"
+}

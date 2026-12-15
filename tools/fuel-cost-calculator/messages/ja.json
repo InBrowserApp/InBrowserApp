@@ -1,0 +1,19 @@
+{
+  "distance": "片道の距離",
+  "distanceUnit": "距離の単位",
+  "roundTrip": "往復で計算",
+  "economy": "平均燃費",
+  "economyUnit": "燃費の単位",
+  "price": "燃料単価",
+  "priceUnit": "燃料単価の単位",
+  "error": "0より大きい数値を入力してください。",
+  "priceError": "0以上の単価を入力してください。",
+  "estimate": "燃料代の目安",
+  "currency": "燃料単価と同じ通貨で表示します。",
+  "totalDistance": "総走行距離",
+  "fuel": "必要な燃料の量",
+  "costPerUnit": "1 {unit} あたりの燃料代",
+  "copy": "結果をコピー",
+  "copied": "コピーしました",
+  "copyFailed": "コピーできませんでした"
+}

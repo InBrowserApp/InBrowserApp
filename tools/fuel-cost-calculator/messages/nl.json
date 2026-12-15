@@ -1,0 +1,19 @@
+{
+  "distance": "Afstand enkele reis",
+  "distanceUnit": "Eenheid voor de afstand",
+  "roundTrip": "Terugrit meetellen",
+  "economy": "Brandstofverbruik",
+  "economyUnit": "Eenheid voor het verbruik",
+  "price": "Brandstofprijs",
+  "priceUnit": "Eenheid voor de brandstofprijs",
+  "error": "Vul een getal groter dan nul in.",
+  "priceError": "Vul een prijs van nul of hoger in.",
+  "estimate": "Geschatte brandstofkosten",
+  "currency": "In dezelfde valuta als de brandstofprijs.",
+  "totalDistance": "Totale afstand",
+  "fuel": "Benodigde brandstof",
+  "costPerUnit": "Kosten per {unit}",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt"
+}

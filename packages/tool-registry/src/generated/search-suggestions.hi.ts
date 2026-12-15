@@ -1423,6 +1423,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "finance",
+    name: "ईंधन लागत कैलकुलेटर",
+    slug: "fuel-cost-calculator",
+  },
+  {
     category: "image",
     name: "फ़्यूज़ बीड्स के पैटर्न बनाएँ",
     slug: "fuse-bead-pattern-maker",

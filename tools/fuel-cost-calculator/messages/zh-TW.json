@@ -1,0 +1,19 @@
+{
+  "distance": "單程距離",
+  "distanceUnit": "距離單位",
+  "roundTrip": "計入回程",
+  "economy": "平均油耗",
+  "economyUnit": "油耗單位",
+  "price": "油價",
+  "priceUnit": "油價單位",
+  "error": "請輸入大於 0 的數字。",
+  "priceError": "請輸入大於或等於 0 的油價。",
+  "estimate": "預估油費",
+  "currency": "油費與輸入的油價使用相同幣別。",
+  "totalDistance": "總里程",
+  "fuel": "所需油量",
+  "costPerUnit": "每 {unit} 油費",
+  "copy": "複製結果",
+  "copied": "已複製",
+  "copyFailed": "複製失敗"
+}

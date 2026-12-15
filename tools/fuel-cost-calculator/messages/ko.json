@@ -1,0 +1,19 @@
+{
+  "distance": "편도 거리",
+  "distanceUnit": "거리 단위",
+  "roundTrip": "왕복으로 계산",
+  "economy": "평균 연비",
+  "economyUnit": "연비 단위",
+  "price": "연료 단가",
+  "priceUnit": "연료 가격 단위",
+  "error": "0보다 큰 숫자를 입력하세요.",
+  "priceError": "단가는 0 이상으로 입력하세요.",
+  "estimate": "예상 유류비",
+  "currency": "입력한 연료 단가와 같은 통화로 표시됩니다.",
+  "totalDistance": "총 주행 거리",
+  "fuel": "필요한 연료량",
+  "costPerUnit": "{unit}당 유류비",
+  "copy": "결과 복사",
+  "copied": "복사됨",
+  "copyFailed": "복사 실패"
+}

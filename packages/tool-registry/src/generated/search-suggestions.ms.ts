@@ -1423,6 +1423,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Kos Bahan Api",
+    slug: "fuel-cost-calculator",
+  },
+  {
     category: "image",
     name: "Pembuat Corak Manik Seterika",
     slug: "fuse-bead-pattern-maker",

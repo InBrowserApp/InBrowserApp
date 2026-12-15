@@ -1423,6 +1423,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "finance",
+    name: "Beräkna bränslekostnad",
+    slug: "fuel-cost-calculator",
+  },
+  {
     category: "image",
     name: "Skapa mönster för rörpärlor",
     slug: "fuse-bead-pattern-maker",

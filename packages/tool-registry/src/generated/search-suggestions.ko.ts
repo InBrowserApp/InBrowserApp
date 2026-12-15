@@ -1423,6 +1423,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "finance",
+    name: "기름값 계산기",
+    slug: "fuel-cost-calculator",
+  },
+  {
     category: "image",
     name: "퓨즈비즈 도안 만들기",
     slug: "fuse-bead-pattern-maker",

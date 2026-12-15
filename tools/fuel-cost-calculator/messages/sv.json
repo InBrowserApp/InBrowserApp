@@ -1,0 +1,19 @@
+{
+  "distance": "Körsträcka enkel väg",
+  "distanceUnit": "Enhet för körsträcka",
+  "roundTrip": "Räkna med hemresan",
+  "economy": "Bränsleförbrukning",
+  "economyUnit": "Enhet för bränsleförbrukning",
+  "price": "Bränslepris",
+  "priceUnit": "Enhet för bränslepris",
+  "error": "Ange ett tal som är större än noll.",
+  "priceError": "Ange ett pris på noll eller mer.",
+  "estimate": "Beräknad bränslekostnad",
+  "currency": "I samma valuta som bränslepriset.",
+  "totalDistance": "Total körsträcka",
+  "fuel": "Bränsleåtgång",
+  "costPerUnit": "Kostnad per {unit}",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera"
+}

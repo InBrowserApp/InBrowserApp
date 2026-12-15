@@ -1423,6 +1423,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "finance",
+    name: "油費計算機",
+    slug: "fuel-cost-calculator",
+  },
+  {
     category: "image",
     name: "拼豆圖紙產生器",
     slug: "fuse-bead-pattern-maker",

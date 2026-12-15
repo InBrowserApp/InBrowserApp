@@ -1,0 +1,19 @@
+{
+  "distance": "Dystans w jedną stronę",
+  "distanceUnit": "Jednostka odległości",
+  "roundTrip": "Uwzględnij drogę powrotną",
+  "economy": "Średnie spalanie",
+  "economyUnit": "Jednostka spalania",
+  "price": "Cena paliwa",
+  "priceUnit": "Jednostka objętości dla ceny",
+  "error": "Wpisz liczbę większą od zera.",
+  "priceError": "Wpisz zero lub dodatnią cenę paliwa.",
+  "estimate": "Szacowany koszt paliwa",
+  "currency": "Kwota w tej samej walucie co cena paliwa.",
+  "totalDistance": "Łączny dystans",
+  "fuel": "Potrzebne paliwo",
+  "costPerUnit": "Koszt za 1 {unit}",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować"
+}

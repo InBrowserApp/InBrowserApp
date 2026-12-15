@@ -99,6 +99,7 @@ export {
   FolderInput,
   FolderPlus,
   Footprints,
+  Fuel,
   FormInput,
   Gamepad2,
   Gauge,

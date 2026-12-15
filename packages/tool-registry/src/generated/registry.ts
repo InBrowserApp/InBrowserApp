@@ -37585,6 +37585,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["numeric-calculations"],
   },
   {
+    slug: "fuel-cost-calculator",
+    category: "finance",
+    icon: "fuel",
+    tags: [
+      "fuel cost",
+      "gas cost",
+      "road trip",
+      "gasoline",
+      "petrol",
+      "diesel",
+      "fuel economy",
+      "mpg",
+      "cost per mile",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تكلفة الوقود",
+        description:
+          "احسب تكلفة البنزين أو الديزل لرحلة ذهاب أو ذهاب وعودة. أدخل المسافة ومعدل استهلاك الوقود وسعره لمعرفة الكمية المطلوبة والتكلفة لكل كيلومتر أو ميل.",
+      },
+      de: {
+        name: "Spritkostenrechner",
+        description:
+          "Wie viel Benzin oder Diesel brauchst du für deine Fahrt? Berechne die Spritkosten pro Kilometer oder Meile und für die ganze Strecke mit oder ohne Rückfahrt.",
+      },
+      en: {
+        name: "Fuel Cost Calculator",
+        description:
+          "Estimate gas or diesel costs for a one-way or round trip. Enter distance, fuel economy and fuel price to see fuel needed and cost per mile or kilometer.",
+      },
+      es: {
+        name: "Calculadora de gasto de combustible",
+        description:
+          "Estima el gasto de gasolina o diésel de tu viaje, con o sin la vuelta. Introduce la distancia, el consumo y el precio para ver cuánto combustible necesitas y el coste por km o milla.",
+      },
+      fr: {
+        name: "Calcul du coût du carburant",
+        description:
+          "Estimez vos frais d’essence ou de gazole pour un aller simple ou un aller-retour. Indiquez la distance, la consommation et le prix pour obtenir le volume nécessaire et le coût par km ou par mile.",
+      },
+      he: {
+        name: "מחשבון עלות דלק",
+        description:
+          "חשבו כמה יעלה בנזין או סולר לנסיעה בכיוון אחד או הלוך ושוב. הזינו מרחק, צריכת דלק ומחיר כדי לדעת כמה דלק תצטרכו ומה העלות לקילומטר או למייל.",
+      },
+      hi: {
+        name: "ईंधन लागत कैलकुलेटर",
+        description:
+          "दूरी, माइलेज और कीमत से एक तरफ़ या आने-जाने के सफ़र का पेट्रोल या डीज़ल खर्च निकालें। जानें कि कितना ईंधन लगेगा और प्रति किमी या मील कितना खर्च आएगा।",
+      },
+      id: {
+        name: "Kalkulator Biaya BBM",
+        description:
+          "Hitung biaya bensin atau solar untuk sekali jalan atau pulang pergi. Masukkan jarak, konsumsi, dan harga BBM untuk melihat kebutuhan BBM dan biaya per km atau mil.",
+      },
+      it: {
+        name: "Calcolo del costo del carburante",
+        description:
+          "Stima la spesa per benzina o gasolio, anche per il ritorno. Inserisci distanza, consumo e prezzo per conoscere il carburante necessario e il costo per km o miglio.",
+      },
+      ja: {
+        name: "ガソリン代計算ツール",
+        description:
+          "片道の走行距離、平均燃費、燃料単価から、片道または往復のガソリン代や軽油代を計算します。必要な燃料の量と、1 kmまたは1マイルあたりの燃料代もわかります。",
+      },
+      ko: {
+        name: "기름값 계산기",
+        description:
+          "편도 거리와 차량의 평균 연비, 휘발유나 경유 가격을 입력해 편도 또는 왕복 기름값을 계산하세요. 필요한 연료량과 km당 또는 마일당 유류비도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kos Bahan Api",
+        description:
+          "Kira kos petrol atau diesel untuk perjalanan sehala atau pergi balik. Masukkan jarak, penggunaan dan harga bahan api untuk melihat jumlah bahan api serta kos setiap km atau batu.",
+      },
+      nl: {
+        name: "Brandstofkosten berekenen",
+        description:
+          "Bereken wat benzine of diesel kost voor een enkele reis of retour. Bekijk hoeveel brandstof je nodig hebt en wat je per kilometer of mijl betaalt.",
+      },
+      no: {
+        name: "Drivstoffkalkulator",
+        description:
+          "Beregn hva bensin eller diesel koster én vei eller tur-retur. Se hvor mye drivstoff du trenger og hva du betaler per kilometer eller engelsk mil.",
+      },
+      pl: {
+        name: "Kalkulator kosztów paliwa",
+        description:
+          "Oblicz, ile benzyny lub oleju napędowego zużyjesz w jedną lub obie strony. Sprawdź koszt paliwa na całej trasie i w przeliczeniu na kilometr lub milę.",
+      },
+      pt: {
+        name: "Calculadora de gasto com combustível",
+        description:
+          "Estime o gasto com gasolina ou diesel na viagem, com ou sem a volta. Informe a distância, o consumo e o preço para ver o combustível necessário e o custo por km ou milha.",
+      },
+      ru: {
+        name: "Калькулятор расхода и стоимости топлива",
+        description:
+          "Узнайте, сколько бензина или дизтоплива нужно на поездку в одну сторону или туда и обратно. Рассчитайте затраты на весь маршрут и на километр или милю.",
+      },
+      sv: {
+        name: "Beräkna bränslekostnad",
+        description:
+          "Räkna ut vad bensin eller diesel kostar enkel väg eller tur och retur. Se hur mycket bränsle som går åt och kostnaden per kilometer eller engelsk mil.",
+      },
+      th: {
+        name: "โปรแกรมคำนวณค่าน้ำมัน",
+        description:
+          "คำนวณค่าน้ำมันเบนซินหรือดีเซลสำหรับเที่ยวเดียวหรือไปกลับจากระยะทาง อัตราสิ้นเปลือง และราคาน้ำมัน ดูปริมาณน้ำมันที่ต้องใช้และค่าใช้จ่ายต่อกิโลเมตรหรือไมล์",
+      },
+      tr: {
+        name: "Yakıt Maliyeti Hesaplama",
+        description:
+          "Tek yön veya gidiş dönüş için benzin ya da motorin masrafını hesaplayın. Gereken yakıt miktarını ve kilometre veya mil başına maliyeti görün.",
+      },
+      vi: {
+        name: "Tính chi phí xăng dầu",
+        description:
+          "Ước tính tiền xăng hoặc dầu diesel cho chuyến đi một chiều hay khứ hồi. Nhập quãng đường, mức tiêu hao và giá nhiên liệu để xem lượng cần dùng và chi phí mỗi km hoặc dặm.",
+      },
+      "zh-CN": {
+        name: "油费计算器",
+        description:
+          "根据行驶距离、油耗和汽油或柴油价格，估算单程或往返油费，查看所需油量以及每公里或每英里的油费。",
+      },
+      "zh-TW": {
+        name: "油費計算機",
+        description:
+          "輸入行駛距離、平均油耗和汽油或柴油價格，估算單程或來回油費，查看所需油量及每公里或每英里的油費。",
+      },
+    },
+    relatedGroups: ["pricing-calculations", "unit-conversion"],
+    relatedTools: [
+      "bill-splitter",
+      "unit-converter",
+      "electricity-cost-calculator",
+      "unit-price-calculator",
+    ],
+  },
+  {
     slug: "fuse-bead-pattern-maker",
     category: "image",
     icon: "layout-grid",
@@ -153360,6 +153500,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["numeric-calculations"],
+  },
+  "fuel-cost-calculator": {
+    slug: "fuel-cost-calculator",
+    category: "finance",
+    icon: "fuel",
+    tags: [
+      "fuel cost",
+      "gas cost",
+      "road trip",
+      "gasoline",
+      "petrol",
+      "diesel",
+      "fuel economy",
+      "mpg",
+      "cost per mile",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تكلفة الوقود",
+        description:
+          "احسب تكلفة البنزين أو الديزل لرحلة ذهاب أو ذهاب وعودة. أدخل المسافة ومعدل استهلاك الوقود وسعره لمعرفة الكمية المطلوبة والتكلفة لكل كيلومتر أو ميل.",
+      },
+      de: {
+        name: "Spritkostenrechner",
+        description:
+          "Wie viel Benzin oder Diesel brauchst du für deine Fahrt? Berechne die Spritkosten pro Kilometer oder Meile und für die ganze Strecke mit oder ohne Rückfahrt.",
+      },
+      en: {
+        name: "Fuel Cost Calculator",
+        description:
+          "Estimate gas or diesel costs for a one-way or round trip. Enter distance, fuel economy and fuel price to see fuel needed and cost per mile or kilometer.",
+      },
+      es: {
+        name: "Calculadora de gasto de combustible",
+        description:
+          "Estima el gasto de gasolina o diésel de tu viaje, con o sin la vuelta. Introduce la distancia, el consumo y el precio para ver cuánto combustible necesitas y el coste por km o milla.",
+      },
+      fr: {
+        name: "Calcul du coût du carburant",
+        description:
+          "Estimez vos frais d’essence ou de gazole pour un aller simple ou un aller-retour. Indiquez la distance, la consommation et le prix pour obtenir le volume nécessaire et le coût par km ou par mile.",
+      },
+      he: {
+        name: "מחשבון עלות דלק",
+        description:
+          "חשבו כמה יעלה בנזין או סולר לנסיעה בכיוון אחד או הלוך ושוב. הזינו מרחק, צריכת דלק ומחיר כדי לדעת כמה דלק תצטרכו ומה העלות לקילומטר או למייל.",
+      },
+      hi: {
+        name: "ईंधन लागत कैलकुलेटर",
+        description:
+          "दूरी, माइलेज और कीमत से एक तरफ़ या आने-जाने के सफ़र का पेट्रोल या डीज़ल खर्च निकालें। जानें कि कितना ईंधन लगेगा और प्रति किमी या मील कितना खर्च आएगा।",
+      },
+      id: {
+        name: "Kalkulator Biaya BBM",
+        description:
+          "Hitung biaya bensin atau solar untuk sekali jalan atau pulang pergi. Masukkan jarak, konsumsi, dan harga BBM untuk melihat kebutuhan BBM dan biaya per km atau mil.",
+      },
+      it: {
+        name: "Calcolo del costo del carburante",
+        description:
+          "Stima la spesa per benzina o gasolio, anche per il ritorno. Inserisci distanza, consumo e prezzo per conoscere il carburante necessario e il costo per km o miglio.",
+      },
+      ja: {
+        name: "ガソリン代計算ツール",
+        description:
+          "片道の走行距離、平均燃費、燃料単価から、片道または往復のガソリン代や軽油代を計算します。必要な燃料の量と、1 kmまたは1マイルあたりの燃料代もわかります。",
+      },
+      ko: {
+        name: "기름값 계산기",
+        description:
+          "편도 거리와 차량의 평균 연비, 휘발유나 경유 가격을 입력해 편도 또는 왕복 기름값을 계산하세요. 필요한 연료량과 km당 또는 마일당 유류비도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kos Bahan Api",
+        description:
+          "Kira kos petrol atau diesel untuk perjalanan sehala atau pergi balik. Masukkan jarak, penggunaan dan harga bahan api untuk melihat jumlah bahan api serta kos setiap km atau batu.",
+      },
+      nl: {
+        name: "Brandstofkosten berekenen",
+        description:
+          "Bereken wat benzine of diesel kost voor een enkele reis of retour. Bekijk hoeveel brandstof je nodig hebt en wat je per kilometer of mijl betaalt.",
+      },
+      no: {
+        name: "Drivstoffkalkulator",
+        description:
+          "Beregn hva bensin eller diesel koster én vei eller tur-retur. Se hvor mye drivstoff du trenger og hva du betaler per kilometer eller engelsk mil.",
+      },
+      pl: {
+        name: "Kalkulator kosztów paliwa",
+        description:
+          "Oblicz, ile benzyny lub oleju napędowego zużyjesz w jedną lub obie strony. Sprawdź koszt paliwa na całej trasie i w przeliczeniu na kilometr lub milę.",
+      },
+      pt: {
+        name: "Calculadora de gasto com combustível",
+        description:
+          "Estime o gasto com gasolina ou diesel na viagem, com ou sem a volta. Informe a distância, o consumo e o preço para ver o combustível necessário e o custo por km ou milha.",
+      },
+      ru: {
+        name: "Калькулятор расхода и стоимости топлива",
+        description:
+          "Узнайте, сколько бензина или дизтоплива нужно на поездку в одну сторону или туда и обратно. Рассчитайте затраты на весь маршрут и на километр или милю.",
+      },
+      sv: {
+        name: "Beräkna bränslekostnad",
+        description:
+          "Räkna ut vad bensin eller diesel kostar enkel väg eller tur och retur. Se hur mycket bränsle som går åt och kostnaden per kilometer eller engelsk mil.",
+      },
+      th: {
+        name: "โปรแกรมคำนวณค่าน้ำมัน",
+        description:
+          "คำนวณค่าน้ำมันเบนซินหรือดีเซลสำหรับเที่ยวเดียวหรือไปกลับจากระยะทาง อัตราสิ้นเปลือง และราคาน้ำมัน ดูปริมาณน้ำมันที่ต้องใช้และค่าใช้จ่ายต่อกิโลเมตรหรือไมล์",
+      },
+      tr: {
+        name: "Yakıt Maliyeti Hesaplama",
+        description:
+          "Tek yön veya gidiş dönüş için benzin ya da motorin masrafını hesaplayın. Gereken yakıt miktarını ve kilometre veya mil başına maliyeti görün.",
+      },
+      vi: {
+        name: "Tính chi phí xăng dầu",
+        description:
+          "Ước tính tiền xăng hoặc dầu diesel cho chuyến đi một chiều hay khứ hồi. Nhập quãng đường, mức tiêu hao và giá nhiên liệu để xem lượng cần dùng và chi phí mỗi km hoặc dặm.",
+      },
+      "zh-CN": {
+        name: "油费计算器",
+        description:
+          "根据行驶距离、油耗和汽油或柴油价格，估算单程或往返油费，查看所需油量以及每公里或每英里的油费。",
+      },
+      "zh-TW": {
+        name: "油費計算機",
+        description:
+          "輸入行駛距離、平均油耗和汽油或柴油價格，估算單程或來回油費，查看所需油量及每公里或每英里的油費。",
+      },
+    },
+    relatedGroups: ["pricing-calculations", "unit-conversion"],
+    relatedTools: [
+      "bill-splitter",
+      "unit-converter",
+      "electricity-cost-calculator",
+      "unit-price-calculator",
+    ],
   },
   "fuse-bead-pattern-maker": {
     slug: "fuse-bead-pattern-maker",

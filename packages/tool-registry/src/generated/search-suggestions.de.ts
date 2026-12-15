@@ -1423,6 +1423,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "finance",
+    name: "Spritkostenrechner",
+    slug: "fuel-cost-calculator",
+  },
+  {
     category: "image",
     name: "Bügelperlen-Vorlagen erstellen",
     slug: "fuse-bead-pattern-maker",

@@ -1423,6 +1423,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "finance",
+    name: "Fuel Cost Calculator",
+    slug: "fuel-cost-calculator",
+  },
+  {
     category: "image",
     name: "Fuse Bead Pattern Maker",
     slug: "fuse-bead-pattern-maker",

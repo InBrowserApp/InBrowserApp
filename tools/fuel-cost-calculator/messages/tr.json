@@ -1,0 +1,19 @@
+{
+  "distance": "Tek yön mesafesi",
+  "distanceUnit": "Mesafe birimi",
+  "roundTrip": "Dönüş yolunu dahil et",
+  "economy": "Yakıt tüketimi",
+  "economyUnit": "Yakıt tüketimi birimi",
+  "price": "Yakıt fiyatı",
+  "priceUnit": "Yakıt fiyatı için hacim birimi",
+  "error": "Sıfırdan büyük bir sayı girin.",
+  "priceError": "Yakıt fiyatı için sıfır veya daha büyük bir değer girin.",
+  "estimate": "Tahmini yakıt maliyeti",
+  "currency": "Tutar, yakıt fiyatıyla aynı para birimindedir.",
+  "totalDistance": "Toplam mesafe",
+  "fuel": "Gereken yakıt",
+  "costPerUnit": "{unit} başına maliyet",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı"
+}

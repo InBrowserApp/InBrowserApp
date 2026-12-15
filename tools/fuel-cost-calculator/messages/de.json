@@ -1,0 +1,19 @@
+{
+  "distance": "Einfache Strecke",
+  "distanceUnit": "Einheit für die Strecke",
+  "roundTrip": "Rückfahrt einrechnen",
+  "economy": "Kraftstoffverbrauch",
+  "economyUnit": "Einheit für den Verbrauch",
+  "price": "Spritpreis",
+  "priceUnit": "Einheit für den Spritpreis",
+  "error": "Gib eine Zahl größer als null ein.",
+  "priceError": "Gib einen Preis von null oder mehr ein.",
+  "estimate": "Geschätzte Spritkosten",
+  "currency": "In derselben Währung wie der Spritpreis.",
+  "totalDistance": "Gesamtstrecke",
+  "fuel": "Benötigter Kraftstoff",
+  "costPerUnit": "Kosten pro {unit}",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen"
+}

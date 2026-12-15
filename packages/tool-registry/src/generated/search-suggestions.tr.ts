@@ -1423,6 +1423,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "finance",
+    name: "Yakıt Maliyeti Hesaplama",
+    slug: "fuel-cost-calculator",
+  },
+  {
     category: "image",
     name: "Ütü Boncuğu Deseni Oluştur",
     slug: "fuse-bead-pattern-maker",

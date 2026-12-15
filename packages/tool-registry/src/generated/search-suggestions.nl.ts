@@ -1423,6 +1423,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fraction-calculator",
   },
   {
+    category: "finance",
+    name: "Brandstofkosten berekenen",
+    slug: "fuel-cost-calculator",
+  },
+  {
     category: "image",
     name: "Strijkkralenpatroon maken",
     slug: "fuse-bead-pattern-maker",
