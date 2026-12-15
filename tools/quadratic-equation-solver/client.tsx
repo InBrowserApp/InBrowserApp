@@ -28,19 +28,10 @@ export default function QuadraticEquationSolver({
   const empty = input.every((value) => !value.trim())
   const values = input.map((value) => coefficient(value, lang))
   const [a, b, c] = values
-  const invalid = values.includes("invalid")
-  const zero = a && a !== "invalid" && a.isZero()
+  const invalid = a === "invalid" || b === "invalid" || c === "invalid"
+  const zero = a !== "invalid" && a?.isZero()
   const error = invalid ? m.invalid : zero ? m.zero : null
-  const result =
-    a &&
-    b &&
-    c &&
-    a !== "invalid" &&
-    b !== "invalid" &&
-    c !== "invalid" &&
-    !zero
-      ? solve(a, b, c, lang)
-      : null
+  const result = !invalid && !zero && a && b && c ? solve(a, b, c, lang) : null
   const copy = result?.roots.map((r) => r.value).join("\n") ?? ""
   function change(index: number, value: string) {
     setInput(input.map((old, i) => (i === index ? value : old)))
@@ -95,7 +86,9 @@ export default function QuadraticEquationSolver({
                     className="absolute top-1/2 right-0 -translate-y-1/2 text-base"
                     aria-label={m.sign.replace("{term}", term)}
                     onClick={() => {
-                      const text = value.trim()
+                      const text = value
+                        .replace(/\p{Bidi_Control}/gu, "")
+                        .trim()
                       change(
                         i,
                         /^[-−]/.test(text)

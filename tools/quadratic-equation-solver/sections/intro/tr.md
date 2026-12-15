@@ -7,7 +7,7 @@ Hesaplayıcı `x = (−b ± √Δ) / (2a)` çözüm formülünü kullanır. İlk
 ## Diskriminant neyi gösterir?
 
 - **Δ > 0** iki farklı gerçek kök verir. Parabol x eksenini iki kez keser.
-- **Δ = 0** çift katlı bir kök verir. Örneğin `x² + 2x + 1 = (x + 1)²`, eksene `x = −1` noktasında teğettir.
+- **Δ = 0** çift katlı bir kök verir. Örneğin `y = x² + 2x + 1 = (x + 1)²`, eksene `x = −1` noktasında teğettir.
 - **Δ < 0** iki eşlenik karmaşık kök verir. `x² + 1 = 0` için kökler `i` ve `−i` olup `i² = −1` eşitliği geçerlidir. Gerçek eksen kesişimi yoktur.
 
 Kesişimleri görmek için sol tarafı [Dinamik geometri](/tr/tools/dynamic-geometry/) aracında fonksiyon olarak çizin.

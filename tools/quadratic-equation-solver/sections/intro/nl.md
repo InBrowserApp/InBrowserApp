@@ -7,7 +7,7 @@ De calculator gebruikt de abc-formule `x = (−b ± √Δ) / (2a)`. In het eerst
 ## Wat vertelt de discriminant?
 
 - **Δ > 0** geeft twee verschillende reële oplossingen. De parabool snijdt de x-as tweemaal.
-- **Δ = 0** geeft een dubbele oplossing. Bijvoorbeeld: `x² + 2x + 1 = (x + 1)²` raakt de as bij `x = −1`.
+- **Δ = 0** geeft een dubbele oplossing. Bijvoorbeeld: `y = x² + 2x + 1 = (x + 1)²` raakt de as bij `x = −1`.
 - **Δ < 0** geeft twee complex geconjugeerde oplossingen. Voor `x² + 1 = 0` zijn de oplossingen `i` en `−i`, waarbij `i² = −1`. Er is geen reëel snijpunt met de as.
 
 Teken de linkerkant als functie in [Meetkunde tekenen](/nl/tools/dynamic-geometry/) om de snijpunten te zien.

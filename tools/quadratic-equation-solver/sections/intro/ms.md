@@ -7,7 +7,7 @@ Kalkulator menggunakan rumus kuadratik `x = (−b ± √Δ) / (2a)`. Dalam conto
 ## Apakah yang ditunjukkan oleh diskriminan?
 
 - **Δ > 0** memberikan dua punca nyata yang berbeza. Parabola memotong paksi x dua kali.
-- **Δ = 0** memberikan punca berulang. Contohnya, `x² + 2x + 1 = (x + 1)²` menyentuh paksi pada `x = −1`.
+- **Δ = 0** memberikan punca berulang. Contohnya, `y = x² + 2x + 1 = (x + 1)²` menyentuh paksi pada `x = −1`.
 - **Δ < 0** memberikan dua punca kompleks konjugat. Bagi `x² + 1 = 0`, puncanya ialah `i` dan `−i`, dengan `i² = −1`. Tiada pintasan nyata.
 
 Untuk melihat titik persilangan, plotkan sebelah kiri sebagai fungsi dalam [Papan Lakaran Geometri](/ms/tools/dynamic-geometry/).

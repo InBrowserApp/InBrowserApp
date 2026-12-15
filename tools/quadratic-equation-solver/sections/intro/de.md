@@ -7,7 +7,7 @@ Der Rechner verwendet die Lösungsformel `x = (−b ± √Δ) / (2a)`. Im ersten
 ## Was sagt die Diskriminante aus?
 
 - **Δ > 0** ergibt zwei verschiedene reelle Lösungen. Die Parabel schneidet die x-Achse zweimal.
-- **Δ = 0** ergibt eine doppelte Lösung. Beispielsweise berührt `x² + 2x + 1 = (x + 1)²` die Achse bei `x = −1`.
+- **Δ = 0** ergibt eine doppelte Lösung. Beispielsweise berührt `y = x² + 2x + 1 = (x + 1)²` die Achse bei `x = −1`.
 - **Δ < 0** ergibt zwei konjugiert komplexe Lösungen. Für `x² + 1 = 0` sind die Lösungen `i` und `−i`, wobei `i² = −1` gilt. Es gibt keinen reellen Schnittpunkt mit der Achse.
 
 Um die Schnittpunkte zu sehen, zeichne die linke Seite als Funktion im [Geometrie-Zeichenprogramm](/de/tools/dynamic-geometry/).

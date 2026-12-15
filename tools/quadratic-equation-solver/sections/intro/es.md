@@ -7,7 +7,7 @@ La calculadora usa la fórmula cuadrática `x = (−b ± √Δ) / (2a)`. En el p
 ## ¿Qué indica el discriminante?
 
 - **Δ > 0** da dos raíces reales distintas. La parábola cruza el eje x dos veces.
-- **Δ = 0** da una raíz doble. Por ejemplo, `x² + 2x + 1 = (x + 1)²` toca el eje en `x = −1`.
+- **Δ = 0** da una raíz doble. Por ejemplo, `y = x² + 2x + 1 = (x + 1)²` toca el eje en `x = −1`.
 - **Δ < 0** da dos raíces complejas conjugadas. Para `x² + 1 = 0`, las raíces son `i` y `−i`, donde `i² = −1`. No hay intersección real con el eje.
 
 Para ver las intersecciones, representa el lado izquierdo como función en [Geometría dinámica](/es/tools/dynamic-geometry/).

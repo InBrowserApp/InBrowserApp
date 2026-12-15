@@ -7,7 +7,7 @@ The calculator uses the quadratic formula `x = (−b ± √Δ) / (2a)`. In the f
 ## What does the discriminant tell you?
 
 - **Δ > 0** gives two distinct real roots. The parabola crosses the x-axis twice.
-- **Δ = 0** gives a double root. For example, `x² + 2x + 1 = (x + 1)²` touches the axis at `x = −1`.
+- **Δ = 0** gives a double root. For example, `y = x² + 2x + 1 = (x + 1)²` touches the axis at `x = −1`.
 - **Δ < 0** gives two complex conjugates. For `x² + 1 = 0` the roots are `i` and `−i`, where `i² = −1`. There is no real intercept.
 
 To see the intersections, plot the left side as a function in [Geometry Sketchpad](/tools/dynamic-geometry/).

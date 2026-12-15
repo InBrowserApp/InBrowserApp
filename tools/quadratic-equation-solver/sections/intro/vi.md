@@ -7,7 +7,7 @@ Máy tính dùng công thức nghiệm `x = (−b ± √Δ) / (2a)`. Trong ví d
 ## Biệt thức cho biết điều gì?
 
 - **Δ > 0** cho hai nghiệm thực phân biệt. Parabol cắt trục x tại hai điểm.
-- **Δ = 0** cho một nghiệm kép. Ví dụ, `x² + 2x + 1 = (x + 1)²` tiếp xúc với trục tại `x = −1`.
+- **Δ = 0** cho một nghiệm kép. Ví dụ, `y = x² + 2x + 1 = (x + 1)²` tiếp xúc với trục tại `x = −1`.
 - **Δ < 0** cho hai nghiệm phức liên hợp. Với `x² + 1 = 0`, các nghiệm là `i` và `−i`, trong đó `i² = −1`. Đồ thị không cắt trục trong tập số thực.
 
 Để xem các giao điểm, hãy vẽ vế trái như một hàm số trong [bảng vẽ hình học](/vi/tools/dynamic-geometry/).

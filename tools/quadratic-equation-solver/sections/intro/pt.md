@@ -7,7 +7,7 @@ A calculadora usa a fórmula de Bhaskara `x = (−b ± √Δ) / (2a)`. No primei
 ## O que o discriminante indica?
 
 - **Δ > 0** dá duas raízes reais distintas. A parábola cruza o eixo x duas vezes.
-- **Δ = 0** dá uma raiz dupla. Por exemplo, `x² + 2x + 1 = (x + 1)²` toca o eixo em `x = −1`.
+- **Δ = 0** dá uma raiz dupla. Por exemplo, `y = x² + 2x + 1 = (x + 1)²` toca o eixo em `x = −1`.
 - **Δ < 0** dá duas raízes complexas conjugadas. Para `x² + 1 = 0`, as raízes são `i` e `−i`, onde `i² = −1`. Não há interseção real com o eixo.
 
 Para ver as interseções, trace o lado esquerdo como função em [Geometria dinâmica](/pt/tools/dynamic-geometry/).

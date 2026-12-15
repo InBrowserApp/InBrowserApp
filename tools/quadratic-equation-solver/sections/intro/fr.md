@@ -7,7 +7,7 @@ Le calculateur utilise la formule `x = (−b ± √Δ) / (2a)`. Dans le premier 
 ## Que vous indique le discriminant ?
 
 - **Δ > 0** donne deux racines réelles distinctes. La parabole coupe l’axe des abscisses deux fois.
-- **Δ = 0** donne une racine double. Par exemple, `x² + 2x + 1 = (x + 1)²` touche l’axe en `x = −1`.
+- **Δ = 0** donne une racine double. Par exemple, `y = x² + 2x + 1 = (x + 1)²` touche l’axe en `x = −1`.
 - **Δ < 0** donne deux racines complexes conjuguées. Pour `x² + 1 = 0`, les racines sont `i` et `−i`, avec `i² = −1`. La courbe ne coupe pas l’axe réel.
 
 Pour voir les intersections, tracez le membre de gauche comme fonction dans [Géométrie dynamique](/fr/tools/dynamic-geometry/).

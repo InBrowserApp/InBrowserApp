@@ -64,7 +64,8 @@ export function solve(a: Decimal, b: Decimal, c: Decimal, lang: string) {
     } as const
   }
   // Compute the larger magnitude numerator first to avoid subtracting near-equals.
-  const q = b.plus(b.isNegative() ? delta.sqrt().neg() : delta.sqrt()).div(-2)
+  const sqrt = delta.sqrt()
+  const q = b.plus(b.isNegative() ? sqrt.neg() : sqrt).div(-2)
   const roots = [root(q.div(a)), root(c.div(q))]
   // Keep distinct solutions distinguishable even when both round to the same value.
   if (roots[0]!.value === roots[1]!.value) {

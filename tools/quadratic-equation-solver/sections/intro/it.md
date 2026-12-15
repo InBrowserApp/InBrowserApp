@@ -7,7 +7,7 @@ Il calcolatore usa la formula risolutiva `x = (−b ± √Δ) / (2a)`. Nel primo
 ## Cosa indica il discriminante?
 
 - **Δ > 0** dà due radici reali distinte. La parabola interseca l’asse x due volte.
-- **Δ = 0** dà una radice doppia. Per esempio, `x² + 2x + 1 = (x + 1)²` tocca l’asse in `x = −1`.
+- **Δ = 0** dà una radice doppia. Per esempio, `y = x² + 2x + 1 = (x + 1)²` tocca l’asse in `x = −1`.
 - **Δ < 0** dà due radici complesse coniugate. Per `x² + 1 = 0` le radici sono `i` e `−i`, dove `i² = −1`. Non c’è intersezione reale con l’asse.
 
 Per vedere le intersezioni, traccia il primo membro come funzione in [Geometria dinamica](/it/tools/dynamic-geometry/).

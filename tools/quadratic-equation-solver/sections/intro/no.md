@@ -7,7 +7,7 @@ Kalkulatoren bruker abc-formelen `x = (−b ± √Δ) / (2a)`. I det første eks
 ## Hva forteller diskriminanten?
 
 - **Δ > 0** gir to ulike reelle løsninger. Parabelen krysser x-aksen to ganger.
-- **Δ = 0** gir en dobbeltrot. For eksempel tangerer `x² + 2x + 1 = (x + 1)²` aksen ved `x = −1`.
+- **Δ = 0** gir en dobbeltrot. For eksempel tangerer `y = x² + 2x + 1 = (x + 1)²` aksen ved `x = −1`.
 - **Δ < 0** gir to komplekskonjugerte løsninger. For `x² + 1 = 0` er løsningene `i` og `−i`, der `i² = −1`. Det finnes ikke noe reelt skjæringspunkt med aksen.
 
 For å se skjæringspunktene kan du tegne venstresiden som en funksjon i [geometriverktøyet](/no/tools/dynamic-geometry/).

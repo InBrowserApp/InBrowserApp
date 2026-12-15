@@ -7,7 +7,7 @@ Kalkylatorn använder lösningsformeln `x = (−b ± √Δ) / (2a)`. I det förs
 ## Vad visar diskriminanten?
 
 - **Δ > 0** ger två olika reella lösningar. Parabeln skär x-axeln två gånger.
-- **Δ = 0** ger en dubbelrot. Till exempel tangerar `x² + 2x + 1 = (x + 1)²` axeln vid `x = −1`.
+- **Δ = 0** ger en dubbelrot. Till exempel tangerar `y = x² + 2x + 1 = (x + 1)²` axeln vid `x = −1`.
 - **Δ < 0** ger två komplexkonjugerade lösningar. För `x² + 1 = 0` är lösningarna `i` och `−i`, där `i² = −1`. Det finns ingen reell skärningspunkt med axeln.
 
 För att se skärningspunkterna kan du rita vänsterledet som en funktion i [geometriverktyget](/sv/tools/dynamic-geometry/).

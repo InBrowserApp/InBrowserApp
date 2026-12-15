@@ -7,7 +7,7 @@ Kalkulator menggunakan rumus kuadrat `x = (−b ± √Δ) / (2a)`. Pada contoh p
 ## Apa arti diskriminan?
 
 - **Δ > 0** menghasilkan dua akar real berbeda. Parabola memotong sumbu x dua kali.
-- **Δ = 0** menghasilkan akar kembar. Misalnya, `x² + 2x + 1 = (x + 1)²` menyentuh sumbu di `x = −1`.
+- **Δ = 0** menghasilkan akar kembar. Misalnya, `y = x² + 2x + 1 = (x + 1)²` menyentuh sumbu di `x = −1`.
 - **Δ < 0** menghasilkan dua akar kompleks konjugat. Untuk `x² + 1 = 0`, akarnya adalah `i` dan `−i`, dengan `i² = −1`. Tidak ada titik potong real.
 
 Untuk melihat titik potongnya, gambarkan sisi kiri sebagai fungsi di [Papan Sketsa Geometri](/id/tools/dynamic-geometry/).

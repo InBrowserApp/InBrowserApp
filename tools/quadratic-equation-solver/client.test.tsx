@@ -38,3 +38,12 @@ test("copies both roots, edits signs and clears for a new equation", () => {
   enter("c", "0")
   expect(screen.getByText(m.double)).toBeTruthy()
 })
+
+test("changes the sign of a pasted Arabic coefficient with a direction mark", () => {
+  render(<Solver messages={m} lang="ar" />)
+  const field = screen.getByLabelText("b")
+  fireEvent.change(field, { target: { value: "\u061c-٥" } })
+  fireEvent.click(screen.getByRole("button", { name: "Change the sign of b" }))
+  expect(field).toHaveProperty("value", "٥")
+  expect(screen.getByText("x₁ = -3")).toBeTruthy()
+})
