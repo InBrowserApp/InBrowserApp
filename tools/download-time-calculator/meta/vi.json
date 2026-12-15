@@ -1,0 +1,4 @@
+{
+  "name": "Tính thời gian tải xuống",
+  "description": "Ước tính thời gian tải xuống hoặc tải lên theo dung lượng tệp và tốc độ truyền. So sánh Mbps với MB/s và chọn đơn vị dung lượng thập phân hoặc nhị phân."
+}

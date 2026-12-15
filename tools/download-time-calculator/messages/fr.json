@@ -1,0 +1,15 @@
+{
+  "size": "Taille du fichier",
+  "sizeUnit": "Unité de taille du fichier",
+  "speed": "Débit de transfert",
+  "speedUnit": "Unité de débit",
+  "hint": "Pour envoyer un fichier, indiquez le débit montant. Utilisez le débit moyen si vous le connaissez.",
+  "error": "Saisissez un nombre supérieur à zéro.",
+  "estimate": "Durée estimée",
+  "underSecond": "Moins d’une seconde",
+  "tooLong": "Cette durée est trop longue pour être affichée. Vérifiez les unités de taille et de débit.",
+  "equivalent": "Débits équivalents",
+  "copy": "Copier la durée",
+  "copied": "Copié",
+  "copyFailed": "Copie impossible"
+}

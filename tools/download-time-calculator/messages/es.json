@@ -1,0 +1,15 @@
+{
+  "size": "Tamaño del archivo",
+  "sizeUnit": "Unidad de tamaño del archivo",
+  "speed": "Velocidad de transferencia",
+  "speedUnit": "Unidad de velocidad",
+  "hint": "Para subir un archivo, introduce la velocidad de subida. Usa la velocidad media si la conoces.",
+  "error": "Introduce un número mayor que cero.",
+  "estimate": "Tiempo estimado",
+  "underSecond": "Menos de un segundo",
+  "tooLong": "La duración es demasiado larga para mostrarla. Comprueba las unidades de tamaño y velocidad.",
+  "equivalent": "Velocidades equivalentes",
+  "copy": "Copiar tiempo",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar"
+}

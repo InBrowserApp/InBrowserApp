@@ -1,0 +1,15 @@
+{
+  "size": "Filstørrelse",
+  "sizeUnit": "Enhet for filstørrelse",
+  "speed": "Overføringshastighet",
+  "speedUnit": "Enhet for hastighet",
+  "hint": "Oppgi opplastingshastigheten hvis du skal laste opp en fil. Bruk gjennomsnittshastigheten hvis du kjenner den.",
+  "error": "Skriv inn et tall som er større enn null.",
+  "estimate": "Anslått tid",
+  "underSecond": "Under ett sekund",
+  "tooLong": "Tiden er for lang til å vises. Sjekk enhetene for filstørrelse og hastighet.",
+  "equivalent": "Hastighet i to enheter",
+  "copy": "Kopier tid",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere"
+}

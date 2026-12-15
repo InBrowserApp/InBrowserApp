@@ -1,0 +1,4 @@
+{
+  "name": "Beregn nedlastingstid",
+  "description": "Se hvor lang tid en nedlasting eller opplasting tar ut fra filstørrelse og hastighet. Sammenlign Mbps og MB/s og velg mellom desimale og binære enheter."
+}

@@ -1,0 +1,15 @@
+{
+  "size": "Filstorlek",
+  "sizeUnit": "Enhet för filstorlek",
+  "speed": "Överföringshastighet",
+  "speedUnit": "Enhet för hastighet",
+  "hint": "Ange uppladdningshastigheten om du ska ladda upp en fil. Använd medelhastigheten om du känner till den.",
+  "error": "Ange ett tal som är större än noll.",
+  "estimate": "Beräknad tid",
+  "underSecond": "Mindre än en sekund",
+  "tooLong": "Tiden är för lång för att visas. Kontrollera enheterna för filstorlek och hastighet.",
+  "equivalent": "Hastighet i två enheter",
+  "copy": "Kopiera tid",
+  "copied": "Kopierat",
+  "copyFailed": "Det gick inte att kopiera"
+}

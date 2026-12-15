@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna nedladdningstid",
+  "description": "Se hur lång tid det tar att ladda ner eller upp en fil utifrån filstorlek och hastighet. Jämför Mbps och MB/s och välj mellan decimala och binära enheter."
+}

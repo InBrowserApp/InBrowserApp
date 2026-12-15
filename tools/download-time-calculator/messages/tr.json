@@ -1,0 +1,15 @@
+{
+  "size": "Dosya boyutu",
+  "sizeUnit": "Dosya boyutu birimi",
+  "speed": "Aktarım hızı",
+  "speedUnit": "Hız birimi",
+  "hint": "Dosya yükleyecekseniz yükleme hızınızı girin. Biliyorsanız ortalama hızı kullanın.",
+  "error": "Sıfırdan büyük bir sayı girin.",
+  "estimate": "Tahmini süre",
+  "underSecond": "Bir saniyeden kısa",
+  "tooLong": "Bu süre görüntülenemeyecek kadar uzun. Dosya boyutu ve hız birimlerini kontrol edin.",
+  "equivalent": "İki farklı birimde aynı hız",
+  "copy": "Süreyi kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı"
+}

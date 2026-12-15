@@ -19414,6 +19414,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "download-time-calculator",
+    language: "ar",
+  },
+  {
+    slug: "download-time-calculator",
+    language: "de",
+  },
+  {
+    slug: "download-time-calculator",
+    language: "en",
+  },
+  {
+    slug: "download-time-calculator",
+    language: "es",
+  },
+  {
+    slug: "download-time-calculator",
+    language: "fr",
+  },
+  {
+    slug: "download-time-calculator",
+    language: "he",
+  },
+  {
+    slug: "download-time-calculator",
+    language: "hi",
+  },
+  {
+    slug: "download-time-calculator",
+    language: "id",
+  },
+  {
+    slug: "download-time-calculator",
+    language: "it",
+  },
+  {
+    slug: "download-time-calculator",
+    language: "ja",
+  },
+  {
+    slug: "download-time-calculator",
+    language: "ko",
+  },
+  {
+    slug: "download-time-calculator",
+    language: "ms",
+  },
+  {
+    slug: "download-time-calculator",
+    language: "nl",
+  },
+  {
+    slug: "download-time-calculator",
+    language: "no",
+  },
+  {
+    slug: "download-time-calculator",
+    language: "pl",
+  },
+  {
+    slug: "download-time-calculator",
+    language: "pt",
+  },
+  {
+    slug: "download-time-calculator",
+    language: "ru",
+  },
+  {
+    slug: "download-time-calculator",
+    language: "sv",
+  },
+  {
+    slug: "download-time-calculator",
+    language: "th",
+  },
+  {
+    slug: "download-time-calculator",
+    language: "tr",
+  },
+  {
+    slug: "download-time-calculator",
+    language: "vi",
+  },
+  {
+    slug: "download-time-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "download-time-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "drum-machine",
     language: "ar",
   },

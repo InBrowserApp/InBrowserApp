@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de tempo de download",
+  "description": "Estime o tempo de download ou upload com base no tamanho do arquivo e na velocidade de transferência. Compare Mbps e MB/s e escolha entre unidades decimais e binárias."
+}

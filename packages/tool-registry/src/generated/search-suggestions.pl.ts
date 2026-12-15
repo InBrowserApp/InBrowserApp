@@ -1058,6 +1058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "docx-to-markdown-converter",
   },
   {
+    category: "network",
+    name: "Kalkulator czasu pobierania pliku",
+    slug: "download-time-calculator",
+  },
+  {
     category: "music",
     name: "Automat perkusyjny online",
     slug: "drum-machine",

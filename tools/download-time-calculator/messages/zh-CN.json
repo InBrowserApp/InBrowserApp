@@ -1,0 +1,15 @@
+{
+  "size": "文件大小",
+  "sizeUnit": "文件大小单位",
+  "speed": "传输速度",
+  "speedUnit": "速度单位",
+  "hint": "建议填写实际下载或上传的平均速度。",
+  "error": "请输入大于 0 的数值。",
+  "estimate": "预计用时",
+  "underSecond": "不到 1 秒",
+  "tooLong": "预计用时过长，无法显示。请检查文件大小和传输速度的单位。",
+  "equivalent": "速度换算",
+  "copy": "复制用时",
+  "copied": "已复制",
+  "copyFailed": "复制失败"
+}

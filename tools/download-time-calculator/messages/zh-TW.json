@@ -1,0 +1,15 @@
+{
+  "size": "檔案大小",
+  "sizeUnit": "檔案大小單位",
+  "speed": "傳輸速度",
+  "speedUnit": "速度單位",
+  "hint": "建議輸入實際下載或上傳的平均速度。",
+  "error": "請輸入大於 0 的數值。",
+  "estimate": "預估所需時間",
+  "underSecond": "不到 1 秒",
+  "tooLong": "預估時間過長，無法顯示。請確認檔案大小和傳輸速度的單位。",
+  "equivalent": "速度換算",
+  "copy": "複製時間",
+  "copied": "已複製",
+  "copyFailed": "複製失敗"
+}

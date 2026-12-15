@@ -27887,6 +27887,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "download-time-calculator",
+    category: "network",
+    secondaryCategories: ["time"],
+    icon: "download",
+    tags: [
+      "download time",
+      "upload time",
+      "file transfer time",
+      "internet speed",
+      "bandwidth",
+      "Mbps to MB/s",
+      "gigabytes",
+      "data transfer",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة وقت تنزيل الملفات",
+        description:
+          "قدّر وقت تنزيل ملف أو رفعه من حجمه وسرعة نقل البيانات. قارن السرعة بوحدتَي Mbps وMB/s واختر وحدات عشرية أو ثنائية لحجم الملف.",
+      },
+      de: {
+        name: "Downloadzeit berechnen",
+        description:
+          "Schätze die Download- oder Uploadzeit anhand von Dateigröße und Übertragungsrate. Vergleiche Mbps und MB/s und wähle dezimale oder binäre Einheiten.",
+      },
+      en: {
+        name: "Download Time Calculator",
+        description:
+          "Estimate how long a download or upload will take from the file size and transfer speed. Compare Mbps and MB/s and choose decimal or binary file sizes.",
+      },
+      es: {
+        name: "Calculadora de tiempo de descarga",
+        description:
+          "Estima cuánto tardarás en descargar o subir un archivo según su tamaño y la velocidad de transferencia. Compara Mbps y MB/s y elige entre unidades decimales y binarias.",
+      },
+      fr: {
+        name: "Calculateur de temps de téléchargement",
+        description:
+          "Estimez le temps de téléchargement ou d’envoi d’un fichier selon sa taille et le débit. Comparez les débits en Mbps et en MB/s (Mo/s) et choisissez des unités décimales ou binaires.",
+      },
+      he: {
+        name: "מחשבון זמן הורדת קבצים",
+        description:
+          "העריכו כמה זמן תימשך הורדה או העלאה לפי גודל הקובץ ומהירות ההעברה. השוו בין Mbps ל־MB/s ובחרו יחידות עשרוניות או בינאריות לגודל הקובץ.",
+      },
+      hi: {
+        name: "डाउनलोड टाइम कैलकुलेटर",
+        description:
+          "फ़ाइल के साइज़ और ट्रांसफ़र स्पीड से जानें कि डाउनलोड या अपलोड में कितना समय लगेगा। Mbps और MB/s की तुलना करें और साइज़ के लिए दशमलव या बाइनरी इकाइयाँ चुनें।",
+      },
+      id: {
+        name: "Kalkulator Waktu Unduh",
+        description:
+          "Perkirakan waktu unduh atau unggah dari ukuran file dan kecepatan transfer. Bandingkan Mbps dengan MB/s dan pilih satuan ukuran file desimal atau biner.",
+      },
+      it: {
+        name: "Calcolatore del tempo di download",
+        description:
+          "Stima il tempo di download o di upload in base alle dimensioni del file e alla velocità di trasferimento. Confronta Mbps e MB/s e scegli tra unità decimali e binarie.",
+      },
+      ja: {
+        name: "ダウンロード時間計算ツール",
+        description:
+          "ファイルサイズと転送速度から、ダウンロードやアップロードにかかる時間を計算します。同じ速度を Mbps と MB/s で表示します。ファイルサイズは10進単位（GB など）と2進単位（GiB など）から選べます。",
+      },
+      ko: {
+        name: "다운로드 시간 계산기",
+        description:
+          "파일 크기와 전송 속도로 다운로드나 업로드에 걸리는 시간을 계산하세요. 같은 속도를 Mbps와 MB/s로 비교할 수 있습니다. 파일 크기는 GB 같은 10진 단위나 GiB 같은 2진 단위로 입력하세요.",
+      },
+      ms: {
+        name: "Kalkulator Masa Muat Turun",
+        description:
+          "Anggarkan masa muat turun atau muat naik berdasarkan saiz fail dan kelajuan pemindahan. Bandingkan Mbps dengan MB/s dan pilih unit saiz fail perpuluhan atau perduaan.",
+      },
+      nl: {
+        name: "Downloadtijd berekenen",
+        description:
+          "Bereken de download- of uploadtijd op basis van bestandsgrootte en snelheid. Vergelijk Mbps en MB/s en kies decimale of binaire eenheden.",
+      },
+      no: {
+        name: "Beregn nedlastingstid",
+        description:
+          "Se hvor lang tid en nedlasting eller opplasting tar ut fra filstørrelse og hastighet. Sammenlign Mbps og MB/s og velg mellom desimale og binære enheter.",
+      },
+      pl: {
+        name: "Kalkulator czasu pobierania pliku",
+        description:
+          "Oszacuj czas pobierania lub wysyłania pliku na podstawie jego rozmiaru i prędkości transferu. Porównaj Mbps i MB/s oraz wybierz dziesiętne lub binarne jednostki rozmiaru.",
+      },
+      pt: {
+        name: "Calculadora de tempo de download",
+        description:
+          "Estime o tempo de download ou upload com base no tamanho do arquivo e na velocidade de transferência. Compare Mbps e MB/s e escolha entre unidades decimais e binárias.",
+      },
+      ru: {
+        name: "Калькулятор времени скачивания файла",
+        description:
+          "Рассчитайте время скачивания или отправки файла по его размеру и скорости передачи. Сравните Mbps и MB/s и выберите десятичные или двоичные единицы размера.",
+      },
+      sv: {
+        name: "Beräkna nedladdningstid",
+        description:
+          "Se hur lång tid det tar att ladda ner eller upp en fil utifrån filstorlek och hastighet. Jämför Mbps och MB/s och välj mellan decimala och binära enheter.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาดาวน์โหลด",
+        description:
+          "คำนวณเวลาดาวน์โหลดหรืออัปโหลดจากขนาดไฟล์และความเร็วในการรับส่งข้อมูล เปรียบเทียบความเร็วในหน่วย Mbps กับ MB/s และเลือกหน่วยขนาดไฟล์แบบฐานสิบหรือฐานสองได้",
+      },
+      tr: {
+        name: "Dosya İndirme Süresi Hesaplayıcı",
+        description:
+          "Dosya boyutuna ve aktarım hızına göre indirme veya yükleme süresini hesaplayın. Mbps ile MB/s değerlerini karşılaştırın ve ondalık veya ikili dosya boyutu birimlerini seçin.",
+      },
+      vi: {
+        name: "Tính thời gian tải xuống",
+        description:
+          "Ước tính thời gian tải xuống hoặc tải lên theo dung lượng tệp và tốc độ truyền. So sánh Mbps với MB/s và chọn đơn vị dung lượng thập phân hoặc nhị phân.",
+      },
+      "zh-CN": {
+        name: "下载时间计算器",
+        description:
+          "输入文件大小和传输速度，估算下载或上传需要多久。可对照查看 Mbps 和 MB/s，文件大小支持 GB、GiB 等十进制和二进制单位。",
+      },
+      "zh-TW": {
+        name: "下載時間計算機",
+        description:
+          "輸入檔案大小和傳輸速度，估算下載或上傳需要多久。可對照 Mbps 和 MB/s，檔案大小可選用 GB、GiB 等十進位和二進位單位。",
+      },
+    },
+    relatedGroups: ["time-calculations"],
+    relatedTools: [
+      "unit-converter",
+      "time-adder",
+      "timer",
+      "file-splitter-joiner",
+    ],
+  },
+  {
     slug: "drum-machine",
     category: "music",
     icon: "drum",
@@ -143242,6 +143382,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "microsoft-word-viewer",
       "microsoft-word-to-pdf-converter",
       "docx-to-epub-converter",
+    ],
+  },
+  "download-time-calculator": {
+    slug: "download-time-calculator",
+    category: "network",
+    secondaryCategories: ["time"],
+    icon: "download",
+    tags: [
+      "download time",
+      "upload time",
+      "file transfer time",
+      "internet speed",
+      "bandwidth",
+      "Mbps to MB/s",
+      "gigabytes",
+      "data transfer",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة وقت تنزيل الملفات",
+        description:
+          "قدّر وقت تنزيل ملف أو رفعه من حجمه وسرعة نقل البيانات. قارن السرعة بوحدتَي Mbps وMB/s واختر وحدات عشرية أو ثنائية لحجم الملف.",
+      },
+      de: {
+        name: "Downloadzeit berechnen",
+        description:
+          "Schätze die Download- oder Uploadzeit anhand von Dateigröße und Übertragungsrate. Vergleiche Mbps und MB/s und wähle dezimale oder binäre Einheiten.",
+      },
+      en: {
+        name: "Download Time Calculator",
+        description:
+          "Estimate how long a download or upload will take from the file size and transfer speed. Compare Mbps and MB/s and choose decimal or binary file sizes.",
+      },
+      es: {
+        name: "Calculadora de tiempo de descarga",
+        description:
+          "Estima cuánto tardarás en descargar o subir un archivo según su tamaño y la velocidad de transferencia. Compara Mbps y MB/s y elige entre unidades decimales y binarias.",
+      },
+      fr: {
+        name: "Calculateur de temps de téléchargement",
+        description:
+          "Estimez le temps de téléchargement ou d’envoi d’un fichier selon sa taille et le débit. Comparez les débits en Mbps et en MB/s (Mo/s) et choisissez des unités décimales ou binaires.",
+      },
+      he: {
+        name: "מחשבון זמן הורדת קבצים",
+        description:
+          "העריכו כמה זמן תימשך הורדה או העלאה לפי גודל הקובץ ומהירות ההעברה. השוו בין Mbps ל־MB/s ובחרו יחידות עשרוניות או בינאריות לגודל הקובץ.",
+      },
+      hi: {
+        name: "डाउनलोड टाइम कैलकुलेटर",
+        description:
+          "फ़ाइल के साइज़ और ट्रांसफ़र स्पीड से जानें कि डाउनलोड या अपलोड में कितना समय लगेगा। Mbps और MB/s की तुलना करें और साइज़ के लिए दशमलव या बाइनरी इकाइयाँ चुनें।",
+      },
+      id: {
+        name: "Kalkulator Waktu Unduh",
+        description:
+          "Perkirakan waktu unduh atau unggah dari ukuran file dan kecepatan transfer. Bandingkan Mbps dengan MB/s dan pilih satuan ukuran file desimal atau biner.",
+      },
+      it: {
+        name: "Calcolatore del tempo di download",
+        description:
+          "Stima il tempo di download o di upload in base alle dimensioni del file e alla velocità di trasferimento. Confronta Mbps e MB/s e scegli tra unità decimali e binarie.",
+      },
+      ja: {
+        name: "ダウンロード時間計算ツール",
+        description:
+          "ファイルサイズと転送速度から、ダウンロードやアップロードにかかる時間を計算します。同じ速度を Mbps と MB/s で表示します。ファイルサイズは10進単位（GB など）と2進単位（GiB など）から選べます。",
+      },
+      ko: {
+        name: "다운로드 시간 계산기",
+        description:
+          "파일 크기와 전송 속도로 다운로드나 업로드에 걸리는 시간을 계산하세요. 같은 속도를 Mbps와 MB/s로 비교할 수 있습니다. 파일 크기는 GB 같은 10진 단위나 GiB 같은 2진 단위로 입력하세요.",
+      },
+      ms: {
+        name: "Kalkulator Masa Muat Turun",
+        description:
+          "Anggarkan masa muat turun atau muat naik berdasarkan saiz fail dan kelajuan pemindahan. Bandingkan Mbps dengan MB/s dan pilih unit saiz fail perpuluhan atau perduaan.",
+      },
+      nl: {
+        name: "Downloadtijd berekenen",
+        description:
+          "Bereken de download- of uploadtijd op basis van bestandsgrootte en snelheid. Vergelijk Mbps en MB/s en kies decimale of binaire eenheden.",
+      },
+      no: {
+        name: "Beregn nedlastingstid",
+        description:
+          "Se hvor lang tid en nedlasting eller opplasting tar ut fra filstørrelse og hastighet. Sammenlign Mbps og MB/s og velg mellom desimale og binære enheter.",
+      },
+      pl: {
+        name: "Kalkulator czasu pobierania pliku",
+        description:
+          "Oszacuj czas pobierania lub wysyłania pliku na podstawie jego rozmiaru i prędkości transferu. Porównaj Mbps i MB/s oraz wybierz dziesiętne lub binarne jednostki rozmiaru.",
+      },
+      pt: {
+        name: "Calculadora de tempo de download",
+        description:
+          "Estime o tempo de download ou upload com base no tamanho do arquivo e na velocidade de transferência. Compare Mbps e MB/s e escolha entre unidades decimais e binárias.",
+      },
+      ru: {
+        name: "Калькулятор времени скачивания файла",
+        description:
+          "Рассчитайте время скачивания или отправки файла по его размеру и скорости передачи. Сравните Mbps и MB/s и выберите десятичные или двоичные единицы размера.",
+      },
+      sv: {
+        name: "Beräkna nedladdningstid",
+        description:
+          "Se hur lång tid det tar att ladda ner eller upp en fil utifrån filstorlek och hastighet. Jämför Mbps och MB/s och välj mellan decimala och binära enheter.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาดาวน์โหลด",
+        description:
+          "คำนวณเวลาดาวน์โหลดหรืออัปโหลดจากขนาดไฟล์และความเร็วในการรับส่งข้อมูล เปรียบเทียบความเร็วในหน่วย Mbps กับ MB/s และเลือกหน่วยขนาดไฟล์แบบฐานสิบหรือฐานสองได้",
+      },
+      tr: {
+        name: "Dosya İndirme Süresi Hesaplayıcı",
+        description:
+          "Dosya boyutuna ve aktarım hızına göre indirme veya yükleme süresini hesaplayın. Mbps ile MB/s değerlerini karşılaştırın ve ondalık veya ikili dosya boyutu birimlerini seçin.",
+      },
+      vi: {
+        name: "Tính thời gian tải xuống",
+        description:
+          "Ước tính thời gian tải xuống hoặc tải lên theo dung lượng tệp và tốc độ truyền. So sánh Mbps với MB/s và chọn đơn vị dung lượng thập phân hoặc nhị phân.",
+      },
+      "zh-CN": {
+        name: "下载时间计算器",
+        description:
+          "输入文件大小和传输速度，估算下载或上传需要多久。可对照查看 Mbps 和 MB/s，文件大小支持 GB、GiB 等十进制和二进制单位。",
+      },
+      "zh-TW": {
+        name: "下載時間計算機",
+        description:
+          "輸入檔案大小和傳輸速度，估算下載或上傳需要多久。可對照 Mbps 和 MB/s，檔案大小可選用 GB、GiB 等十進位和二進位單位。",
+      },
+    },
+    relatedGroups: ["time-calculations"],
+    relatedTools: [
+      "unit-converter",
+      "time-adder",
+      "timer",
+      "file-splitter-joiner",
     ],
   },
   "drum-machine": {
