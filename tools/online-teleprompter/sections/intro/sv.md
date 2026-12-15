@@ -2,7 +2,7 @@
 
 Klistra in ditt manus eller välj **Använd exempel** för att prova med ett kort fototips. Välj **Öppna telepromptern**. Den första raden står stilla mellan två gula pilar. Placera skärmen nära kamerans objektiv, titta mellan pilarna och tryck på **Spela upp**. Telepromptern visas i helskärmsläge om webbläsaren tillåter det. Annars fyller den webbläsarfönstret.
 
-Vill du ta om en mening? Tryck på **Pausa** och rulla tillbaka till meningen. Tryck på **Spela upp** för att fortsätta. När textområdet har fokus kan du pausa och fortsätta med mellanslagstangenten. Med **Till början** går du tillbaka till första raden och pausar uppspelningen. Välj **Tillbaka till redigering** för att ändra texten. Manuset finns kvar på den här sidan tills du rensar textfältet, laddar om sidan eller lämnar den.
+Vill du ta om en mening? Tryck på **Pausa** och rulla tillbaka till meningen. Tryck på **Spela upp** för att fortsätta. När textområdet har fokus kan du pausa och fortsätta med mellanslagstangenten. Med **Till början** går du tillbaka till första raden och pausar uppspelningen. Välj **Tillbaka till redigering** för att ändra texten.
 
 ## Ställ in tempo och textstorlek
 

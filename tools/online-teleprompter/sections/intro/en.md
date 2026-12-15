@@ -2,7 +2,7 @@
 
 Paste your script, or choose **Use example** to try a short photography tutorial. Select **Open teleprompter**. The first line waits at the reading markers. Place the screen close to your camera lens, look at the markers and press **Play**. The reader uses fullscreen when the browser allows it and fills the browser window otherwise.
 
-For a retake, pause and scroll back to the sentence you want. Press **Play** to resume. With the script in focus, the space bar toggles playback. The back-to-start button returns to the first line and pauses. Return to the editor to change the wording. Your script stays on this page until you clear it, reload or leave.
+For a retake, pause and scroll back to the sentence you want. Press **Play** to resume. With the script in focus, the space bar toggles playback. The back-to-start button returns to the first line and pauses. Return to the editor to change the wording.
 
 ## Set a comfortable scrolling speed and text size
 

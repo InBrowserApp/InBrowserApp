@@ -2,7 +2,7 @@
 
 Lim inn manuset eller velg **Bruk eksempel** for å prøve et kort fototips. Velg **Åpne teleprompteren**. Den første linjen står stille mellom to gule piler. Plasser skjermen nær kameraobjektivet, se mellom pilene og trykk på **Spill av**. Teleprompteren bruker fullskjerm hvis nettleseren tillater det. Ellers fyller den nettleservinduet.
 
-Vil du ta opp en setning på nytt? Trykk på **Pause** og rull tilbake til setningen. Trykk på **Spill av** for å fortsette. Når manuset i teleprompteren har fokus, kan du stoppe og starte rullingen med mellomromstasten. **Til starten** tar deg tilbake til første linje og setter avspillingen på pause. Velg **Tilbake til redigering** for å endre teksten. Manuset blir på denne siden til du tømmer tekstfeltet, laster siden på nytt eller forlater den.
+Vil du ta opp en setning på nytt? Trykk på **Pause** og rull tilbake til setningen. Trykk på **Spill av** for å fortsette. Når manuset i teleprompteren har fokus, kan du stoppe og starte rullingen med mellomromstasten. **Til starten** tar deg tilbake til første linje og setter avspillingen på pause. Velg **Tilbake til redigering** for å endre teksten.
 
 ## Still inn tempo og tekststørrelse
 

@@ -2,7 +2,7 @@
 
 Tampal skrip anda atau pilih **Cuba contoh** untuk mencuba tutorial ringkas tentang fotografi. Pilih **Buka teleprompter**. Baris pertama kekal di antara dua penanda berbentuk anak panah. Letakkan skrin berhampiran kanta kamera, pandang ke arah penanda dan tekan **Main**. Teleprompter menggunakan mod skrin penuh jika pelayar membenarkannya. Jika tidak, paparan skrip memenuhi tetingkap pelayar.
 
-Untuk merakam semula, tekan **Jeda** dan tatal kembali ke ayat yang ingin anda ulang. Tekan **Main** untuk menyambung bacaan. Apabila fokus berada pada ruang skrip, tekan bar ruang untuk menjeda atau menyambung tatalan. Butang **Kembali ke awal** membawa anda ke baris pertama dan menjeda tatalan. Pilih **Kembali ke penyunting** untuk mengubah teks. Skrip kekal pada halaman ini sehingga anda mengosongkan ruang skrip, memuatkan semula halaman atau meninggalkannya.
+Untuk merakam semula, tekan **Jeda** dan tatal kembali ke ayat yang ingin anda ulang. Tekan **Main** untuk menyambung bacaan. Apabila fokus berada pada ruang skrip, tekan bar ruang untuk menjeda atau menyambung tatalan. Butang **Kembali ke awal** membawa anda ke baris pertama dan menjeda tatalan. Pilih **Kembali ke penyunting** untuk mengubah teks.
 
 ## Laraskan kelajuan tatalan dan saiz teks supaya selesa dibaca
 

@@ -1,4 +1,4 @@
-import { useId, useState } from "react"
+import { useCallback, useId, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Label } from "@workspace/ui/components/ui/label"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
@@ -20,7 +20,7 @@ import { usePlayback } from "./use-playback"
 import type English from "./messages/en.json"
 
 const control =
-  "size-11 rounded-full hover:bg-white/15 hover:text-white focus-visible:ring-white/80 dark:hover:bg-white/15 "
+  "size-11 rounded-full hover:bg-white/15 hover:text-white focus-visible:ring-white/80 dark:hover:bg-white/15 aria-pressed:bg-amber-400 aria-pressed:text-black"
 
 export default function OnlineTeleprompter({
   language,
@@ -28,6 +28,11 @@ export default function OnlineTeleprompter({
 }: Readonly<{ language: string; messages: typeof English }>) {
   const id = useId()
   const [script, setScript] = useState("")
+  const text = script.trim()
+  // A draft can be pasted into the server-rendered editor before hydration.
+  const readDraft = useCallback((input: HTMLTextAreaElement | null) => {
+    if (input) setScript(input.value)
+  }, [])
   const [size, setSize] = useState<number>()
   const [speed, setSpeed] = useState(5)
   const [mirror, setMirror] = useState(false)
@@ -57,6 +62,8 @@ export default function OnlineTeleprompter({
       </div>
       <Textarea
         id={id}
+        ref={readDraft}
+        autoComplete="off"
         dir={script ? "auto" : undefined}
         placeholder={m.placeholder}
         value={script}
@@ -68,7 +75,7 @@ export default function OnlineTeleprompter({
         <Button
           type="button"
           className="h-auto min-h-11 max-w-full px-4 whitespace-normal sm:max-w-1/2"
-          disabled={!script.trim()}
+          disabled={!text}
           onClick={(event) => {
             if (size === undefined && window.innerWidth < 640) setSize(32)
             fullscreen.open(event.currentTarget)
@@ -128,11 +135,12 @@ export default function OnlineTeleprompter({
                 className="mx-auto max-w-[22em] font-medium [overflow-wrap:anywhere] whitespace-pre-wrap [unicode-bidi:plaintext]"
                 style={{ transform: mirror ? "scaleX(-1)" : undefined }}
               >
-                {script.trim()}
+                {text}
               </div>
               <div className="h-[calc(70%_-_0.75em)]" />
             </div>
             <div
+              ref={reader.marker}
               aria-hidden="true"
               dir="ltr"
               className="pointer-events-none absolute inset-x-0 top-[30%] mx-auto flex h-[1.5em] max-w-[calc(22em_+_5rem)] items-center justify-between text-amber-400"
@@ -168,9 +176,7 @@ export default function OnlineTeleprompter({
                 type="button"
                 size="icon"
                 variant="ghost"
-                className={
-                  control + " aria-pressed:bg-amber-400 aria-pressed:text-black"
-                }
+                className={control}
                 aria-label={m.mirror}
                 title={m.mirror}
                 aria-pressed={mirror}

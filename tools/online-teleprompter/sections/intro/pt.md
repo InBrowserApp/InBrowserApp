@@ -2,7 +2,7 @@
 
 Cole seu roteiro ou escolha **Usar exemplo** para testar o teleprompter com uma breve aula de fotografia. Selecione **Abrir teleprompter**. A primeira linha fica parada entre os marcadores de leitura. Posicione a tela perto da lente da câmera, olhe para os marcadores e pressione **Iniciar**. Se o navegador permitir, o teleprompter abre em tela cheia. Caso contrário, ocupa toda a janela do navegador.
 
-Para refazer uma cena, pause a rolagem e volte até a frase que quer repetir. Pressione **Iniciar** para continuar. Clique no roteiro para poder pausar ou retomar a rolagem com a barra de espaço. O botão de voltar ao início leva o texto até a primeira linha e pausa a rolagem. Para mudar o texto, volte ao editor. O roteiro fica nesta página até você apagá-lo, recarregar a página ou sair dela.
+Para refazer uma cena, pause a rolagem e volte até a frase que quer repetir. Pressione **Iniciar** para continuar. Clique no roteiro para poder pausar ou retomar a rolagem com a barra de espaço. O botão de voltar ao início leva o texto até a primeira linha e pausa a rolagem. Para mudar o texto, volte ao editor.
 
 ## Ajuste a velocidade de rolagem e o tamanho da fonte
 

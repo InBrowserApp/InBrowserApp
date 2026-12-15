@@ -2,7 +2,7 @@
 
 Wklej własny tekst lub wybierz **Wczytaj przykład**, aby poćwiczyć na krótkiej lekcji fotografii. Kliknij **Otwórz teleprompter**. Pierwszy wiersz pojawi się między dwiema strzałkami i poczeka na start. Ustaw ekran blisko obiektywu kamery, spójrz na tekst między strzałkami i naciśnij **Odtwórz**. Jeśli przeglądarka pozwala na tryb pełnoekranowy, teleprompter zajmie cały ekran. W przeciwnym razie wypełni okno przeglądarki.
 
-Aby powtórzyć ujęcie, wstrzymaj przewijanie i cofnij tekst do wybranego zdania. Naciśnij **Odtwórz**, aby wznowić przewijanie. Gdy aktywny jest obszar z tekstem, spacja uruchamia i wstrzymuje przewijanie. Przycisk „Wróć na początek” zatrzymuje tekst na pierwszym wierszu. Żeby zmienić treść, wróć do edytora. Tekst pozostanie na stronie, dopóki go nie wyczyścisz, nie odświeżysz strony lub jej nie opuścisz.
+Aby powtórzyć ujęcie, wstrzymaj przewijanie i cofnij tekst do wybranego zdania. Naciśnij **Odtwórz**, aby wznowić przewijanie. Gdy aktywny jest obszar z tekstem, spacja uruchamia i wstrzymuje przewijanie. Przycisk „Wróć na początek” zatrzymuje tekst na pierwszym wierszu. Żeby zmienić treść, wróć do edytora.
 
 ## Jak dobrać tempo przewijania i rozmiar tekstu?
 

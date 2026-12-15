@@ -231,3 +231,49 @@ test("releases a late screen wake lock after pausing and plays if a request is d
     Reflect.deleteProperty(navigator, "wakeLock")
   }
 })
+
+test("keeps the cued passage in place when later paragraphs wrap differently", () => {
+  const { open, resize } = setup()
+  const view = open()
+  const node = view.querySelector("[dir=auto]")!.firstChild!
+  const offset = m.sample.indexOf("Notice the shadow")
+  const caret = vi.fn(() => ({ offsetNode: node, offset }))
+  Object.defineProperty(document, "caretPositionFromPoint", {
+    value: caret,
+    configurable: true,
+  })
+  const marker = view.nextElementSibling!
+  vi.spyOn(marker, "getBoundingClientRect").mockReturnValue(
+    new DOMRect(0, 180, 400, 40)
+  )
+  const measure = vi.fn(function (this: Range) {
+    expect(this.startContainer).toBe(node)
+    expect(this.startOffset).toBe(offset)
+    expect(this.endOffset).toBe(offset + 1)
+    return new DOMRect(80, 230, 16, 20)
+  })
+  Object.defineProperty(Range.prototype, "getBoundingClientRect", {
+    value: measure,
+    configurable: true,
+  })
+  try {
+    view.scrollTop = 240
+    fireEvent.scroll(view)
+    fireEvent.scroll(view)
+    expect(caret).toHaveBeenCalledTimes(1)
+    expect(caret).toHaveBeenCalledWith(200, 200)
+    Object.defineProperty(view, "scrollHeight", { value: 1600 })
+    resize()
+    expect(view.scrollTop).toBe(280)
+    measure.mockReturnValueOnce(new DOMRect())
+    Object.defineProperty(view, "scrollHeight", { value: 1100 })
+    resize()
+    expect(view.scrollTop).toBe(140)
+    click(m.restart)
+    resize()
+    expect(view.scrollTop).toBe(0)
+  } finally {
+    Reflect.deleteProperty(document, "caretPositionFromPoint")
+    Reflect.deleteProperty(Range.prototype, "getBoundingClientRect")
+  }
+})

@@ -7,6 +7,8 @@ function distance(view: HTMLElement) {
 export function usePlayback(speed: number, size: number) {
   const viewport = useRef<HTMLDivElement>(null)
   const text = useRef<HTMLDivElement>(null)
+  const marker = useRef<HTMLDivElement>(null)
+  const anchor = useRef<{ line: number; offset: number } | null>(null)
   const progress = useRef(0)
   const extent = useRef(0)
   const [playing, setPlaying] = useState(false)
@@ -18,6 +20,7 @@ export function usePlayback(speed: number, size: number) {
   function restart() {
     pause()
     progress.current = 0
+    anchor.current = null
     viewport.current!.scrollTop = 0
   }
 
@@ -31,16 +34,51 @@ export function usePlayback(speed: number, size: number) {
     const view = viewport.current!
     const length = distance(view)
     // A narrower scroll range can trigger a scroll event before ResizeObserver runs.
-    if (!playing && length && length === extent.current)
-      progress.current = view.scrollTop / length
+    if (!length || length !== extent.current) return
+    if (!playing) progress.current = view.scrollTop / length
+
+    // Hit-test once per line. A percentage alone can lose the sentence on rotation.
+    const line = Math.round(view.scrollTop / (size * 1.5))
+    if (anchor.current?.line === line) return
+    const cue = marker.current!.getBoundingClientRect()
+    const caret = document.caretPositionFromPoint?.(
+      cue.left + cue.width / 2,
+      cue.top + cue.height / 2
+    )
+    anchor.current =
+      caret && caret.offsetNode === text.current!.firstChild
+        ? { line, offset: caret.offset }
+        : null
   }
 
   useEffect(() => {
     const view = viewport.current!
-    // Reflow changes the number of lines. Keep the reader near the same passage.
     const observer = new ResizeObserver(() => {
-      extent.current = distance(view)
-      view.scrollTop = progress.current * extent.current
+      const length = distance(view)
+      extent.current = length
+      const node = text.current!.firstChild
+      if (
+        length &&
+        node &&
+        anchor.current &&
+        progress.current > 0 &&
+        progress.current < 1
+      ) {
+        // Include the character so a blank line has a measurable rectangle too.
+        const range = document.createRange()
+        const offset = anchor.current.offset
+        range.setStart(node, offset)
+        range.setEnd(node, Math.min(offset + 1, node.textContent!.length))
+        const rect = range.getBoundingClientRect()
+        if (rect.height) {
+          const cue = marker.current!.getBoundingClientRect()
+          view.scrollTop +=
+            rect.top + rect.height / 2 - (cue.top + cue.height / 2)
+          progress.current = view.scrollTop / length
+          return
+        }
+      }
+      view.scrollTop = progress.current * length
     })
     observer.observe(view)
     observer.observe(text.current!)
@@ -89,5 +127,14 @@ export function usePlayback(speed: number, size: number) {
     }
   }, [playing, speed, size])
 
-  return { viewport, text, playing, toggle, pause, restart, rememberPosition }
+  return {
+    viewport,
+    text,
+    marker,
+    playing,
+    toggle,
+    pause,
+    restart,
+    rememberPosition,
+  }
 }

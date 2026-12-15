@@ -2,7 +2,7 @@
 
 Pega tu guion o elige **Usar ejemplo** para probar con una breve clase de fotografía. Pulsa **Abrir teleprompter**. La primera línea se queda fija entre las marcas de lectura. Coloca la pantalla cerca del objetivo de la cámara, mira las marcas y pulsa **Reproducir**. Si el navegador lo permite, el teleprompter se abre a pantalla completa. En caso contrario, ocupa toda la ventana del navegador.
 
-Para repetir una toma, pausa el desplazamiento y retrocede hasta la frase que quieras repetir. Pulsa **Reproducir** para continuar. Haz clic en el guion para poder pausar y reanudar el desplazamiento con la barra espaciadora. El botón para volver al inicio te lleva a la primera línea y deja el guion en pausa. Vuelve al editor para cambiar el texto. El guion permanece en esta página hasta que lo borres, recargues la página o salgas de ella.
+Para repetir una toma, pausa el desplazamiento y retrocede hasta la frase que quieras repetir. Pulsa **Reproducir** para continuar. Haz clic en el guion para poder pausar y reanudar el desplazamiento con la barra espaciadora. El botón para volver al inicio te lleva a la primera línea y deja el guion en pausa. Vuelve al editor para cambiar el texto.
 
 ## Ajusta la velocidad de desplazamiento y el tamaño de letra
 

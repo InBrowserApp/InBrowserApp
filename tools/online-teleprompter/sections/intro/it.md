@@ -2,7 +2,7 @@
 
 Incolla il copione o scegli **Usa l’esempio** per fare una prova con una breve lezione di fotografia. Seleziona **Apri teleprompter**. La prima riga resta ferma tra gli indicatori di lettura. Posiziona lo schermo vicino all’obiettivo della videocamera, guarda gli indicatori e premi **Avvia**. Se il browser lo consente, il teleprompter si apre a schermo intero. Altrimenti occupa tutta la finestra del browser.
 
-Per rifare una ripresa, metti in pausa lo scorrimento e torna alla frase che vuoi ripetere. Premi **Avvia** per riprendere. Fai clic sul copione per poter sospendere e riprendere lo scorrimento con la barra spaziatrice. Il pulsante per tornare all’inizio riporta il copione alla prima riga e lo mette in pausa. Per modificare il testo, torna all’editor. Il copione rimane su questa pagina finché non lo cancelli, ricarichi la pagina o la lasci.
+Per rifare una ripresa, metti in pausa lo scorrimento e torna alla frase che vuoi ripetere. Premi **Avvia** per riprendere. Fai clic sul copione per poter sospendere e riprendere lo scorrimento con la barra spaziatrice. Il pulsante per tornare all’inizio riporta il copione alla prima riga e lo mette in pausa. Per modificare il testo, torna all’editor.
 
 ## Regolare la velocità di scorrimento e la dimensione del testo
 

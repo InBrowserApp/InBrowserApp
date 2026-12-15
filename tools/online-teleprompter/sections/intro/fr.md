@@ -2,7 +2,7 @@
 
 Collez votre texte ou choisissez **Utiliser l’exemple** pour essayer le téléprompteur avec un court tutoriel photo. Sélectionnez **Ouvrir le téléprompteur**. La première ligne reste immobile entre les repères de lecture. Placez l’écran près de l’objectif de la caméra, regardez les repères et appuyez sur **Lecture**. Le téléprompteur passe en plein écran si le navigateur le permet. Sinon, il occupe toute la fenêtre du navigateur.
 
-Pour refaire une prise, mettez le défilement en pause et remontez jusqu’à la phrase voulue. Appuyez sur **Lecture** pour reprendre. Cliquez dans la zone de lecture pour pouvoir suspendre et reprendre le défilement avec la barre d’espace. Le bouton de retour au début ramène le texte à la première ligne et le met en pause. Pour modifier le texte, revenez à l’éditeur. Votre texte reste sur cette page jusqu’à ce que vous l’effaciez, rechargiez la page ou la quittiez.
+Pour refaire une prise, mettez le défilement en pause et remontez jusqu’à la phrase voulue. Appuyez sur **Lecture** pour reprendre. Cliquez dans la zone de lecture pour pouvoir suspendre et reprendre le défilement avec la barre d’espace. Le bouton de retour au début ramène le texte à la première ligne et le met en pause. Pour modifier le texte, revenez à l’éditeur.
 
 ## Régler la vitesse de défilement et la taille des caractères
 

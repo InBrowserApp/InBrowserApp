@@ -2,7 +2,7 @@
 
 Füge dein Skript ein oder wähle **Beispiel laden**, um einen kurzen Fototipp auszuprobieren. Wähle **Teleprompter öffnen**. Zwei gelbe Pfeile markieren die erste Zeile. Stelle den Bildschirm möglichst nah ans Kameraobjektiv, schau zwischen die Pfeile und drücke auf **Start**. Wenn der Browser es erlaubt, öffnet sich der Teleprompter im Vollbildmodus. Sonst füllt er das Browserfenster aus.
 
-Für eine zweite Aufnahme drücke auf **Pause** und scrolle zum gewünschten Satz zurück. Mit **Start** geht es weiter. Wenn der Textbereich den Fokus hat, kannst du den Text mit der Leertaste anhalten und weiterlaufen lassen. **Zum Anfang** bringt dich zur ersten Zeile zurück und hält den Text an. Mit **Zurück zum Editor** kannst du dein Skript überarbeiten. Es bleibt auf dieser Seite, bis du es löschst, die Seite neu lädst oder sie verlässt.
+Für eine zweite Aufnahme drücke auf **Pause** und scrolle zum gewünschten Satz zurück. Mit **Start** geht es weiter. Wenn der Textbereich den Fokus hat, kannst du den Text mit der Leertaste anhalten und weiterlaufen lassen. **Zum Anfang** bringt dich zur ersten Zeile zurück und hält den Text an. Mit **Zurück zum Editor** kannst du dein Skript überarbeiten.
 
 ## Tempo und Schriftgröße einstellen
 

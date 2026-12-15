@@ -2,7 +2,7 @@
 
 Kendi metninizi yapıştırın veya kısa bir fotoğrafçılık dersiyle deneme yapmak için **Örneği yükle** seçeneğini kullanın. **Teleprompteri aç** düğmesine basın. İlk satır iki ok arasında sabit durur. Ekranı kameranın objektifine yakın bir yere yerleştirin, okların arasındaki satıra bakın ve **Oynat** düğmesine basın. Tarayıcı izin verirse teleprompter tam ekranda açılır. Aksi hâlde tarayıcı penceresini kaplar.
 
-Bir bölümü yeniden çekmek için kaydırmayı duraklatın ve metni istediğiniz cümleye kadar geri kaydırın. Devam etmek için **Oynat** düğmesine basın. Metin alanı odaktayken boşluk tuşuyla kaydırmayı başlatabilir veya duraklatabilirsiniz. Başa dön düğmesi metni ilk satıra getirip duraklatır. Metinde değişiklik yapmak için düzenleyiciye dönün. Metniniz siz temizleyene, sayfayı yenileyene veya sayfadan ayrılana kadar burada kalır.
+Bir bölümü yeniden çekmek için kaydırmayı duraklatın ve metni istediğiniz cümleye kadar geri kaydırın. Devam etmek için **Oynat** düğmesine basın. Metin alanı odaktayken boşluk tuşuyla kaydırmayı başlatabilir veya duraklatabilirsiniz. Başa dön düğmesi metni ilk satıra getirip duraklatır. Metinde değişiklik yapmak için düzenleyiciye dönün.
 
 ## Kaydırma hızı ve yazı boyutu nasıl ayarlanır?
 

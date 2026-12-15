@@ -2,7 +2,7 @@
 
 Dán kịch bản của bạn hoặc chọn **Dùng ví dụ** để đọc thử một đoạn hướng dẫn chụp ảnh. Chọn **Mở máy nhắc chữ**. Dòng đầu tiên sẽ đứng yên giữa hai mũi tên. Đặt màn hình gần ống kính máy quay, nhìn vào dòng chữ giữa hai mũi tên rồi nhấn **Phát**. Máy nhắc chữ sẽ mở ở chế độ toàn màn hình nếu trình duyệt cho phép. Nếu không, kịch bản sẽ chiếm toàn bộ cửa sổ trình duyệt.
 
-Để quay lại một đoạn, nhấn **Tạm dừng** rồi cuộn ngược đến câu bạn muốn đọc lại. Nhấn **Phát** để tiếp tục. Để dùng bàn phím, hãy chuyển tiêu điểm vào vùng kịch bản rồi nhấn phím cách để tạm dừng hoặc tiếp tục cuộn chữ. Nút **Về đầu kịch bản** đưa bạn về dòng đầu tiên và tạm dừng cuộn. Chọn **Quay lại trình soạn thảo** để sửa lời thoại. Kịch bản vẫn ở trên trang này cho đến khi bạn xóa nội dung, tải lại trang hoặc rời trang.
+Để quay lại một đoạn, nhấn **Tạm dừng** rồi cuộn ngược đến câu bạn muốn đọc lại. Nhấn **Phát** để tiếp tục. Để dùng bàn phím, hãy chuyển tiêu điểm vào vùng kịch bản rồi nhấn phím cách để tạm dừng hoặc tiếp tục cuộn chữ. Nút **Về đầu kịch bản** đưa bạn về dòng đầu tiên và tạm dừng cuộn. Chọn **Quay lại trình soạn thảo** để sửa lời thoại.
 
 ## Chỉnh tốc độ cuộn và cỡ chữ cho dễ đọc
 

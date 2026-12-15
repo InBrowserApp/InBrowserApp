@@ -2,7 +2,7 @@
 
 Tempel naskah Anda atau pilih **Coba contoh** untuk membaca panduan singkat tentang fotografi. Pilih **Buka teleprompter**. Baris pertama tetap di antara dua penanda berbentuk panah. Letakkan layar di dekat lensa kamera, lihat teks di antara kedua penanda, lalu tekan **Putar**. Teleprompter menggunakan mode layar penuh jika browser mengizinkannya. Jika tidak, tampilan naskah memenuhi jendela browser.
 
-Untuk mengulang rekaman, tekan **Jeda** lalu gulir kembali ke kalimat yang ingin Anda ulangi. Tekan **Putar** untuk melanjutkan. Saat fokus berada di area naskah, tekan tombol spasi untuk menjeda atau melanjutkan guliran. Tombol **Kembali ke awal** mengembalikan naskah ke baris pertama dan menghentikan guliran. Pilih **Kembali ke editor** untuk mengubah teks. Naskah tetap di halaman ini sampai Anda menghapus isinya, memuat ulang halaman, atau meninggalkannya.
+Untuk mengulang rekaman, tekan **Jeda** lalu gulir kembali ke kalimat yang ingin Anda ulangi. Tekan **Putar** untuk melanjutkan. Saat fokus berada di area naskah, tekan tombol spasi untuk menjeda atau melanjutkan guliran. Tombol **Kembali ke awal** mengembalikan naskah ke baris pertama dan menghentikan guliran. Pilih **Kembali ke editor** untuk mengubah teks.
 
 ## Mengatur kecepatan gulir dan ukuran teks agar nyaman dibaca
 
