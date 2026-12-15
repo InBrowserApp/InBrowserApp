@@ -1,0 +1,12 @@
+{
+  "count": "Gjeldende antall",
+  "add": "Legg til én",
+  "subtract": "Trekk fra én",
+  "reset": "Nullstill",
+  "undo": "Angre nullstilling",
+  "copy": "Kopier antall",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere",
+  "keys": "Når telleren har fokus, trykk mellomrom eller ↑ for å legge til én og ↓ for å trekke fra én.",
+  "noStorage": "Fanelagring er ikke tilgjengelig. Kopier antallet før du forlater eller laster inn siden på nytt."
+}

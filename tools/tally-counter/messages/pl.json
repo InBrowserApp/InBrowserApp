@@ -1,0 +1,12 @@
+{
+  "count": "Aktualny stan",
+  "add": "Dodaj jeden",
+  "subtract": "Odejmij jeden",
+  "reset": "Zeruj",
+  "undo": "Cofnij zerowanie",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "keys": "Gdy licznik jest aktywny, naciśnij spację lub ↑, aby dodać jeden, albo ↓, aby odjąć jeden.",
+  "noStorage": "Pamięć karty jest niedostępna. Skopiuj wynik przed opuszczeniem lub odświeżeniem strony."
+}

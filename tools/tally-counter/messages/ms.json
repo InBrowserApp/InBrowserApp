@@ -1,0 +1,12 @@
+{
+  "count": "Kiraan semasa",
+  "add": "Tambah satu",
+  "subtract": "Tolak satu",
+  "reset": "Set semula",
+  "undo": "Buat asal set semula",
+  "copy": "Salin kiraan",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin",
+  "keys": "Apabila pembilang difokuskan, tekan Space atau ↑ untuk menambah dan ↓ untuk menolak.",
+  "noStorage": "Storan tab tidak tersedia. Salin kiraan sebelum meninggalkan atau memuat semula halaman."
+}

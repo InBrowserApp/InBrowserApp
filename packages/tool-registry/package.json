@@ -778,6 +778,7 @@
     "@tool/svg-to-react-converter": "workspace:*",
     "@tool/svg-viewer": "workspace:*",
     "@tool/syntax-tree-generator": "workspace:*",
+    "@tool/tally-counter": "workspace:*",
     "@tool/tcx-viewer": "workspace:*",
     "@tool/test-email-address-generator": "workspace:*",
     "@tool/text-diff": "workspace:*",

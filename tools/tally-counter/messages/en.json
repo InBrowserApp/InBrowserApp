@@ -1,0 +1,12 @@
+{
+  "count": "Current count",
+  "add": "Add one",
+  "subtract": "Subtract one",
+  "reset": "Reset",
+  "undo": "Undo reset",
+  "copy": "Copy count",
+  "copied": "Copied",
+  "failed": "Could not copy",
+  "keys": "With the counter focused, press Space or ↑ to add one and ↓ to subtract one.",
+  "noStorage": "Tab storage is unavailable. Copy your count before leaving or reloading."
+}

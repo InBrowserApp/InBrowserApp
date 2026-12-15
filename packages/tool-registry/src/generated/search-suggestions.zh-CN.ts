@@ -3858,6 +3858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "syntax-tree-generator",
   },
   {
+    category: "math",
+    name: "在线计数器",
+    slug: "tally-counter",
+  },
+  {
     category: "geo",
     name: "TCX 查看器与 GPX 转换器",
     slug: "tcx-viewer",

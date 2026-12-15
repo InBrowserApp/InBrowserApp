@@ -1,0 +1,12 @@
+{
+  "count": "Aktueller Zählerstand",
+  "add": "Eins dazu",
+  "subtract": "Eins weniger",
+  "reset": "Zurücksetzen",
+  "undo": "Rückgängig",
+  "copy": "Zählerstand kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "keys": "Wenn der Zähler fokussiert ist, füge mit der Leertaste oder ↑ eins hinzu und ziehe mit ↓ eins ab.",
+  "noStorage": "Der Tab-Speicher ist nicht verfügbar. Kopiere den Zählerstand, bevor du die Seite verlässt oder neu lädst."
+}
