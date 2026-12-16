@@ -49,14 +49,20 @@ test("keeps names and points together through swaps, reset, undo and reload", ()
 
 test("shares the active score with the fullscreen dialog", () => {
   mount()
+  const name = screen.getByRole("textbox", { name: "Team name · Team A" })
+  fireEvent.change(name, { target: { value: "  " } })
+  expect(name).toHaveProperty("value", "")
+  fireEvent.change(name, { target: { value: "Blue Jays" } })
   click(m.open)
   const dialog = screen.getByRole("dialog")
   fireEvent.click(
     within(dialog).getByRole("button", { name: "Add one point · Team B · 0" })
   )
+  for (const key of [m.reset, m.swap, m.undo])
+    fireEvent.click(within(dialog).getByRole("button", { name: key }))
   click(m.close)
   expect(dialog).toHaveProperty("open", false)
-  expect(score()).toBe("Team A 0 – Team B 1")
+  expect(score()).toBe("Team B 1 – Blue Jays 0")
 })
 
 test("rejects malformed snapshots and restores changes on back navigation", () => {

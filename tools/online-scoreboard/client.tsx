@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react"
+import { useEffect, useMemo, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
@@ -86,9 +86,11 @@ export default function OnlineScoreboard({
   const order = board.swapped ? [1, 0] : [0, 1]
   const labels = [m.first, m.second]
   const names = board.names.map((name, i) => name.trim() || labels[i])
-  const scores = board.scores.map((n) =>
-    n.toLocaleString(lang, { useGrouping: false })
+  const formatter = useMemo(
+    () => new Intl.NumberFormat(lang, { useGrouping: false }),
+    [lang]
   )
+  const scores = board.scores.map(formatter.format)
   const result = order.map((i) => names[i] + " " + scores[i]).join(" – ")
   const width = Math.min(
     78,
@@ -132,10 +134,10 @@ export default function OnlineScoreboard({
             return (
               <div
                 key={i}
-                className={`flex min-w-0 flex-col items-center gap-2 rounded-2xl border p-2 sm:p-4 ${i === 0 ? "border-blue-500/30 bg-blue-500/10 text-blue-800 dark:text-blue-200" : "border-orange-500/40 bg-orange-500/10 text-orange-900 dark:text-orange-200"}`}
+                className={`flex min-w-0 flex-col items-center gap-2 rounded-2xl border p-2 sm:[@media(min-height:28rem)]:p-4 ${i === 0 ? "border-blue-500/30 bg-blue-500/10 text-blue-800 dark:text-blue-200" : "border-orange-500/40 bg-orange-500/10 text-orange-900 dark:text-orange-200"}`}
               >
                 {expanded ? (
-                  <bdi className="text-center text-xl font-semibold sm:text-3xl">
+                  <bdi className="text-center text-xl font-semibold sm:text-3xl [@media(max-height:28rem)]:text-base">
                     {names[i]}
                   </bdi>
                 ) : (
@@ -151,7 +153,7 @@ export default function OnlineScoreboard({
                       set({
                         ...board,
                         names: board.names.map((name, j) =>
-                          i === j ? e.currentTarget.value : name
+                          i === j ? e.currentTarget.value.trimStart() : name
                         ),
                       })
                     }
@@ -258,7 +260,7 @@ export default function OnlineScoreboard({
       >
         <div
           ref={full.surface}
-          className="size-full overflow-auto bg-background p-2 text-foreground sm:p-4"
+          className="size-full overflow-auto bg-background p-2 text-foreground sm:[@media(min-height:28rem)]:p-4"
         >
           {display(true)}
         </div>
