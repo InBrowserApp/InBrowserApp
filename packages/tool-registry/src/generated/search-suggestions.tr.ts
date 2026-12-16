@@ -1929,6 +1929,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Görselden ASCII Sanatına Dönüştürücü",
+    slug: "image-to-ascii-art",
+  },
+  {
+    category: "image",
     name: "Görselden AVIF'ye Dönüştürücü",
     slug: "image-to-avif-converter",
   },

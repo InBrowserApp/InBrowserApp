@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Elegir imagen",
+  "changeFile": "Cambiar imagen",
+  "dropHint": "o arrastra aquí una imagen fija",
+  "privacy": "Tu imagen permanece en este navegador.",
+  "example": "Probar un ejemplo",
+  "sampleName": "Atardecer en el desierto",
+  "loading": "Leyendo imagen…",
+  "failed": "No se pudo leer la imagen. Prueba un archivo PNG, JPEG o WebP sin animación.",
+  "width": "Ancho en caracteres",
+  "dark": "Invertir para fondo oscuro",
+  "preview": "Arte ASCII",
+  "rows": "Filas",
+  "copy": "Copiar texto",
+  "copied": "Copiado",
+  "copyFailed": "Error al copiar",
+  "download": "Descargar TXT",
+  "hint": "Usa una fuente monoespaciada y desactiva el ajuste de línea al pegar.",
+  "tall": "Esta imagen es muy alta. Recórtala o reduce el ancho para no superar 320 filas.",
+  "blank": "No se ve ningún carácter. Prueba a cambiar el fondo o comprueba si la imagen es completamente transparente."
+}

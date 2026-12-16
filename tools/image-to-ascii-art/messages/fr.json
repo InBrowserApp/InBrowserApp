@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choisir une image",
+  "changeFile": "Changer d’image",
+  "dropHint": "ou déposez une image fixe ici",
+  "privacy": "Votre image reste dans ce navigateur.",
+  "example": "Essayer un exemple",
+  "sampleName": "Coucher de soleil dans le désert",
+  "loading": "Lecture de l’image…",
+  "failed": "Impossible de lire cette image. Essayez un fichier PNG, JPEG ou WebP fixe.",
+  "width": "Largeur en caractères",
+  "dark": "Inverser pour un fond sombre",
+  "preview": "Art ASCII",
+  "rows": "Lignes",
+  "copy": "Copier le texte",
+  "copied": "Copié",
+  "copyFailed": "Échec de la copie",
+  "download": "Télécharger en TXT",
+  "hint": "Utilisez une police à chasse fixe et désactivez le retour à la ligne lors du collage.",
+  "tall": "Cette image est très haute. Recadrez-la ou réduisez la largeur pour rester sous 320 lignes.",
+  "blank": "Aucun caractère n’est visible. Essayez de changer le fond ou vérifiez si l’image est entièrement transparente."
+}

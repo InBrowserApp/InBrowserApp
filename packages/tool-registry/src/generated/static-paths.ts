@@ -35422,6 +35422,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "image-to-ascii-art",
+    language: "ar",
+  },
+  {
+    slug: "image-to-ascii-art",
+    language: "de",
+  },
+  {
+    slug: "image-to-ascii-art",
+    language: "en",
+  },
+  {
+    slug: "image-to-ascii-art",
+    language: "es",
+  },
+  {
+    slug: "image-to-ascii-art",
+    language: "fr",
+  },
+  {
+    slug: "image-to-ascii-art",
+    language: "he",
+  },
+  {
+    slug: "image-to-ascii-art",
+    language: "hi",
+  },
+  {
+    slug: "image-to-ascii-art",
+    language: "id",
+  },
+  {
+    slug: "image-to-ascii-art",
+    language: "it",
+  },
+  {
+    slug: "image-to-ascii-art",
+    language: "ja",
+  },
+  {
+    slug: "image-to-ascii-art",
+    language: "ko",
+  },
+  {
+    slug: "image-to-ascii-art",
+    language: "ms",
+  },
+  {
+    slug: "image-to-ascii-art",
+    language: "nl",
+  },
+  {
+    slug: "image-to-ascii-art",
+    language: "no",
+  },
+  {
+    slug: "image-to-ascii-art",
+    language: "pl",
+  },
+  {
+    slug: "image-to-ascii-art",
+    language: "pt",
+  },
+  {
+    slug: "image-to-ascii-art",
+    language: "ru",
+  },
+  {
+    slug: "image-to-ascii-art",
+    language: "sv",
+  },
+  {
+    slug: "image-to-ascii-art",
+    language: "th",
+  },
+  {
+    slug: "image-to-ascii-art",
+    language: "tr",
+  },
+  {
+    slug: "image-to-ascii-art",
+    language: "vi",
+  },
+  {
+    slug: "image-to-ascii-art",
+    language: "zh-CN",
+  },
+  {
+    slug: "image-to-ascii-art",
+    language: "zh-TW",
+  },
+  {
     slug: "image-to-avif-converter",
     language: "ar",
   },

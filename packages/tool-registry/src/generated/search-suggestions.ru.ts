@@ -1929,6 +1929,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Изображение в ASCII-арт",
+    slug: "image-to-ascii-art",
+  },
+  {
+    category: "image",
     name: "Конвертер изображений в AVIF",
     slug: "image-to-avif-converter",
   },

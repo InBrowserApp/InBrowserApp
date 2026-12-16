@@ -1929,6 +1929,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Konverter Gambar ke Seni ASCII",
+    slug: "image-to-ascii-art",
+  },
+  {
+    category: "image",
     name: "Konverter Gambar ke AVIF",
     slug: "image-to-avif-converter",
   },

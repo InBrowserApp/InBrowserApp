@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Choose an image",
+  "changeFile": "Change image",
+  "dropHint": "or drop a still image here",
+  "privacy": "Your image stays in this browser.",
+  "example": "Try an example",
+  "sampleName": "Desert sunset",
+  "loading": "Reading image…",
+  "failed": "Could not read this image. Try a still PNG, JPEG or WebP file.",
+  "width": "Width in characters",
+  "dark": "Invert for a dark background",
+  "preview": "ASCII art",
+  "rows": "Rows",
+  "copy": "Copy text",
+  "copied": "Copied",
+  "copyFailed": "Copy failed",
+  "download": "Download TXT",
+  "hint": "Use a monospaced font and turn off line wrapping when pasting.",
+  "tall": "This image is very tall. Crop it or reduce the width to stay within 320 rows.",
+  "blank": "No characters are visible. Try switching the background or check whether the image is fully transparent."
+}

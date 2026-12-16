@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih gambar",
+  "changeFile": "Ganti gambar",
+  "dropHint": "atau letakkan gambar diam di sini",
+  "privacy": "Gambar Anda tetap di browser ini.",
+  "example": "Coba contoh",
+  "sampleName": "Matahari terbenam di gurun",
+  "loading": "Membaca gambar…",
+  "failed": "Gambar tidak dapat dibaca. Coba berkas PNG, JPEG, atau WebP diam.",
+  "width": "Lebar dalam karakter",
+  "dark": "Balik untuk latar gelap",
+  "preview": "Seni ASCII",
+  "rows": "Baris",
+  "copy": "Salin teks",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "download": "Unduh TXT",
+  "hint": "Gunakan font monospace dan matikan pembungkusan baris saat menempel.",
+  "tall": "Gambar ini sangat tinggi. Pangkas atau kurangi lebar agar tidak melebihi 320 baris.",
+  "blank": "Tidak ada karakter yang terlihat. Coba ganti latar atau periksa apakah gambar sepenuhnya transparan."
+}

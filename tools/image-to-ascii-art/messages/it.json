@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Scegli immagine",
+  "changeFile": "Cambia immagine",
+  "dropHint": "oppure trascina qui un’immagine statica",
+  "privacy": "L’immagine rimane in questo browser.",
+  "example": "Prova un esempio",
+  "sampleName": "Tramonto nel deserto",
+  "loading": "Lettura immagine…",
+  "failed": "Impossibile leggere l’immagine. Prova un file PNG, JPEG o WebP statico.",
+  "width": "Larghezza in caratteri",
+  "dark": "Inverti per sfondo scuro",
+  "preview": "Arte ASCII",
+  "rows": "Righe",
+  "copy": "Copia testo",
+  "copied": "Copiato",
+  "copyFailed": "Copia non riuscita",
+  "download": "Scarica TXT",
+  "hint": "Usa un font a spaziatura fissa e disattiva l’a capo automatico quando incolli.",
+  "tall": "L’immagine è molto alta. Ritagliala o riduci la larghezza per restare entro 320 righe.",
+  "blank": "Nessun carattere è visibile. Prova a cambiare lo sfondo o verifica se l’immagine è completamente trasparente."
+}

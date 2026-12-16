@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Wybierz obraz",
+  "changeFile": "Zmień obraz",
+  "dropHint": "lub upuść tutaj obraz nieruchomy",
+  "privacy": "Obraz pozostaje w tej przeglądarce.",
+  "example": "Wypróbuj przykład",
+  "sampleName": "Zachód słońca na pustyni",
+  "loading": "Odczytywanie obrazu…",
+  "failed": "Nie udało się odczytać obrazu. Wypróbuj nieruchomy plik PNG, JPEG lub WebP.",
+  "width": "Szerokość w znakach",
+  "dark": "Odwróć dla ciemnego tła",
+  "preview": "Grafika ASCII",
+  "rows": "Wiersze",
+  "copy": "Kopiuj tekst",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować",
+  "download": "Pobierz TXT",
+  "hint": "Podczas wklejania użyj czcionki o stałej szerokości i wyłącz zawijanie wierszy.",
+  "tall": "Obraz jest bardzo wysoki. Przytnij go lub zmniejsz szerokość, aby zmieścić się w 320 wierszach.",
+  "blank": "Nie widać żadnych znaków. Spróbuj zmienić tło lub sprawdź, czy obraz jest całkowicie przezroczysty."
+}

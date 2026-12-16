@@ -1,0 +1,21 @@
+{
+  "chooseFile": "選擇圖片",
+  "changeFile": "更換圖片",
+  "dropHint": "或將靜態圖片拖放到此處",
+  "privacy": "圖片留在此瀏覽器中。",
+  "example": "試用範例",
+  "sampleName": "沙漠日落",
+  "loading": "正在讀取圖片……",
+  "failed": "無法讀取圖片。請嘗試靜態 PNG、JPEG 或 WebP 檔案。",
+  "width": "寬度（字元數）",
+  "dark": "反轉以適應深色背景",
+  "preview": "ASCII 字元畫",
+  "rows": "行數",
+  "copy": "複製文字",
+  "copied": "已複製",
+  "copyFailed": "複製失敗",
+  "download": "下載 TXT",
+  "hint": "貼上時使用等寬字型並關閉自動換行。",
+  "tall": "圖片非常高。請裁剪圖片或減小寬度，使輸出不超過 320 行。",
+  "blank": "沒有可見字元。請嘗試切換背景，或檢查圖片是否完全透明。"
+}

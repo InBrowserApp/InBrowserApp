@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Chọn ảnh",
+  "changeFile": "Đổi ảnh",
+  "dropHint": "hoặc thả ảnh tĩnh vào đây",
+  "privacy": "Ảnh của bạn ở lại trong trình duyệt này.",
+  "example": "Thử ví dụ",
+  "sampleName": "Hoàng hôn sa mạc",
+  "loading": "Đang đọc ảnh…",
+  "failed": "Không thể đọc ảnh. Hãy thử tệp PNG, JPEG hoặc WebP tĩnh.",
+  "width": "Chiều rộng theo ký tự",
+  "dark": "Đảo cho nền tối",
+  "preview": "Hình ASCII",
+  "rows": "Số dòng",
+  "copy": "Sao chép văn bản",
+  "copied": "Đã sao chép",
+  "copyFailed": "Sao chép không thành công",
+  "download": "Tải TXT",
+  "hint": "Dùng phông chữ đơn cách và tắt tự động ngắt dòng khi dán.",
+  "tall": "Ảnh quá cao. Hãy cắt ảnh hoặc giảm chiều rộng để không vượt quá 320 dòng.",
+  "blank": "Không có ký tự nào hiển thị. Hãy thử đổi nền hoặc kiểm tra xem ảnh có hoàn toàn trong suốt không."
+}

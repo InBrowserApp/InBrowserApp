@@ -1,0 +1,21 @@
+{
+  "chooseFile": "选择图片",
+  "changeFile": "更换图片",
+  "dropHint": "或将静态图片拖放到此处",
+  "privacy": "图片保留在此浏览器中。",
+  "example": "试用示例",
+  "sampleName": "沙漠日落",
+  "loading": "正在读取图片……",
+  "failed": "无法读取图片。请尝试静态 PNG、JPEG 或 WebP 文件。",
+  "width": "宽度（字符数）",
+  "dark": "反转以适应深色背景",
+  "preview": "ASCII 字符画",
+  "rows": "行数",
+  "copy": "复制文本",
+  "copied": "已复制",
+  "copyFailed": "复制失败",
+  "download": "下载 TXT",
+  "hint": "粘贴时使用等宽字体并关闭自动换行。",
+  "tall": "图片非常高。请裁剪图片或减小宽度，使输出不超过 320 行。",
+  "blank": "没有可见字符。请尝试切换背景，或检查图片是否完全透明。"
+}

@@ -1929,6 +1929,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "이미지를 ASCII 아트로 변환",
+    slug: "image-to-ascii-art",
+  },
+  {
+    category: "image",
     name: "이미지 AVIF 변환기",
     slug: "image-to-avif-converter",
   },

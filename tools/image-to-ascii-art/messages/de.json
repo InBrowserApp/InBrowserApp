@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Bild auswählen",
+  "changeFile": "Bild ändern",
+  "dropHint": "oder ein Einzelbild hier ablegen",
+  "privacy": "Dein Bild bleibt in diesem Browser.",
+  "example": "Beispiel ausprobieren",
+  "sampleName": "Wüstensonnenuntergang",
+  "loading": "Bild wird gelesen …",
+  "failed": "Das Bild konnte nicht gelesen werden. Versuche ein einzelnes PNG-, JPEG- oder WebP-Bild.",
+  "width": "Breite in Zeichen",
+  "dark": "Für dunklen Hintergrund umkehren",
+  "preview": "ASCII-Kunst",
+  "rows": "Zeilen",
+  "copy": "Text kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "download": "TXT herunterladen",
+  "hint": "Verwende beim Einfügen eine nichtproportionale Schrift und deaktiviere den Zeilenumbruch.",
+  "tall": "Dieses Bild ist sehr hoch. Schneide es zu oder reduziere die Breite, um innerhalb von 320 Zeilen zu bleiben.",
+  "blank": "Keine Zeichen sichtbar. Wechsle den Hintergrund oder prüfe, ob das Bild vollständig transparent ist."
+}

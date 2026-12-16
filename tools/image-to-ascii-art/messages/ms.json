@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih imej",
+  "changeFile": "Tukar imej",
+  "dropHint": "atau lepaskan imej pegun di sini",
+  "privacy": "Imej anda kekal dalam pelayar ini.",
+  "example": "Cuba contoh",
+  "sampleName": "Matahari terbenam di gurun",
+  "loading": "Membaca imej…",
+  "failed": "Imej tidak dapat dibaca. Cuba fail PNG, JPEG atau WebP pegun.",
+  "width": "Lebar dalam aksara",
+  "dark": "Songsangkan untuk latar gelap",
+  "preview": "Seni ASCII",
+  "rows": "Baris",
+  "copy": "Salin teks",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "download": "Muat turun TXT",
+  "hint": "Gunakan fon lebar tetap dan matikan pembalutan baris apabila menampal.",
+  "tall": "Imej ini sangat tinggi. Pangkas atau kurangkan lebar supaya tidak melebihi 320 baris.",
+  "blank": "Tiada aksara kelihatan. Cuba tukar latar atau semak sama ada imej lutsinar sepenuhnya."
+}
