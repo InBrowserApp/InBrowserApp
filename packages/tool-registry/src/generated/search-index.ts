@@ -67050,6 +67050,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "meta-tag-generator",
+    category: "web",
+    icon: "search",
+    tags: [
+      "SEO",
+      "meta tags",
+      "meta description",
+      "title tag",
+      "Open Graph",
+      "Twitter card",
+      "canonical URL",
+      "search preview",
+      "HTML head",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد العلامات الوصفية",
+        description:
+          "أنشئ عنوان HTML ووصفًا تعريفيًا ورابطًا أساسيًا لتحسين الظهور في البحث. عاين مقتطف البحث وانسخ علامات Open Graph وX للمشاركة.",
+      },
+      de: {
+        name: "Meta-Tag-Generator",
+        description:
+          "Erstelle einen HTML-Titel, eine Meta-Beschreibung und einen kanonischen Link für SEO. Sieh eine Suchvorschau und kopiere Open-Graph- und X-Tags (Twitter) zum Teilen.",
+      },
+      en: {
+        name: "Meta Tag Generator",
+        description:
+          "Generate an HTML title, meta description and canonical link for SEO. Preview your search snippet and copy Open Graph and X (Twitter) tags for social sharing.",
+      },
+      es: {
+        name: "Generador de metaetiquetas",
+        description:
+          "Genera un título HTML, una metadescripción y un enlace canónico para SEO. Previsualiza el resultado de búsqueda y copia etiquetas Open Graph y X (Twitter) para compartir.",
+      },
+      fr: {
+        name: "Générateur de balises méta",
+        description:
+          "Générez un titre HTML, une méta-description et un lien canonique pour le SEO. Prévisualisez l’extrait de recherche et copiez les balises Open Graph et X (Twitter) pour le partage.",
+      },
+      he: {
+        name: "מחולל תגי מטא",
+        description:
+          "צרו כותרת HTML, תיאור מטא וקישור קנוני לקידום בחיפוש. הציגו תצוגה מקדימה והעתיקו תגי Open Graph ו־X לשיתוף.",
+      },
+      hi: {
+        name: "मेटा टैग जनरेटर",
+        description:
+          "SEO के लिए HTML शीर्षक, मेटा विवरण और कैननिकल लिंक बनाएँ। खोज स्निपेट देखें और सोशल शेयरिंग के लिए Open Graph और X टैग कॉपी करें।",
+      },
+      id: {
+        name: "Generator Meta Tag",
+        description:
+          "Buat judul HTML, deskripsi meta, dan tautan kanonis untuk SEO. Pratinjau cuplikan pencarian serta salin tag Open Graph dan X untuk berbagi.",
+      },
+      it: {
+        name: "Generatore di meta tag",
+        description:
+          "Genera un titolo HTML, una meta description e un link canonico per la SEO. Visualizza l’anteprima nei risultati di ricerca e copia i tag Open Graph e X (Twitter) per la condivisione.",
+      },
+      ja: {
+        name: "メタタグ生成ツール",
+        description:
+          "SEO向けのHTMLタイトル、メタディスクリプション、正規URLリンクを生成します。検索スニペットをプレビューし、SNS共有用のOpen GraphとX（Twitter）タグをコピーできます。",
+      },
+      ko: {
+        name: "메타 태그 생성기",
+        description:
+          "SEO용 HTML 제목, 메타 설명과 정규 링크를 생성하세요. 검색 스니펫을 미리 보고 소셜 공유용 Open Graph 및 X(Twitter) 태그를 복사합니다.",
+      },
+      ms: {
+        name: "Penjana Tag Meta",
+        description:
+          "Jana tajuk HTML, perihalan meta dan pautan kanonik untuk SEO. Pratonton petikan carian dan salin tag Open Graph serta X untuk perkongsian.",
+      },
+      nl: {
+        name: "Metataggenerator",
+        description:
+          "Genereer een HTML-titel, metabeschrijving en canonieke link voor SEO. Bekijk een zoekvoorbeeld en kopieer Open Graph- en X-tags (Twitter) om te delen.",
+      },
+      no: {
+        name: "Meta-tag-generator",
+        description:
+          "Lag en HTML-tittel, metabeskrivelse og kanonisk lenke for SEO. Forhåndsvis søkeresultatet og kopier Open Graph- og X-tagger (Twitter) for deling.",
+      },
+      pl: {
+        name: "Generator metatagów",
+        description:
+          "Wygeneruj tytuł HTML, metaopis i link kanoniczny dla SEO. Zobacz podgląd wyniku wyszukiwania i skopiuj tagi Open Graph oraz X (Twitter) do udostępniania.",
+      },
+      pt: {
+        name: "Gerador de meta tags",
+        description:
+          "Gere um título HTML, uma meta descrição e um link canônico para SEO. Veja a prévia do resultado de pesquisa e copie tags Open Graph e X (Twitter) para compartilhamento.",
+      },
+      ru: {
+        name: "Генератор метатегов",
+        description:
+          "Создайте HTML-заголовок, метаописание и каноническую ссылку для SEO. Посмотрите предпросмотр поиска и скопируйте теги Open Graph и X (Twitter) для публикации.",
+      },
+      sv: {
+        name: "Metatagggenerator",
+        description:
+          "Skapa en HTML-titel, metabeskrivning och kanonisk länk för SEO. Förhandsvisa sökresultatet och kopiera Open Graph- och X-taggar (Twitter) för delning.",
+      },
+      th: {
+        name: "เครื่องสร้างเมตาแท็ก",
+        description:
+          "สร้างชื่อ HTML คำอธิบายเมตา และลิงก์ canonical สำหรับ SEO ดูตัวอย่างข้อมูลในผลการค้นหาและคัดลอกแท็ก Open Graph และ X (Twitter) สำหรับแชร์",
+      },
+      tr: {
+        name: "Meta Etiket Oluşturucu",
+        description:
+          "SEO için HTML başlığı, meta açıklaması ve kanonik bağlantı oluşturun. Arama snippet’ini önizleyin ve sosyal paylaşım için Open Graph ve X (Twitter) etiketlerini kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo thẻ meta",
+        description:
+          "Tạo tiêu đề HTML, đoạn mô tả meta và liên kết chuẩn cho SEO. Xem trước đoạn trích tìm kiếm và sao chép thẻ Open Graph, X (Twitter) để chia sẻ.",
+      },
+      "zh-CN": {
+        name: "Meta 标签生成器",
+        description:
+          "为 SEO 生成 HTML 标题、元描述和规范链接。预览搜索摘要，并复制用于社交分享的 Open Graph 和 X（Twitter）标签。",
+      },
+      "zh-TW": {
+        name: "Meta 標籤產生器",
+        description:
+          "為 SEO 產生 HTML 標題、中繼說明和標準網址連結。預覽搜尋摘要，並複製供社群分享使用的 Open Graph 和 X（Twitter）標籤。",
+      },
+    },
+  },
+  {
     slug: "metronome",
     category: "music",
     icon: "music",

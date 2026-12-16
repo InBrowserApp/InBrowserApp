@@ -2603,6 +2603,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mesh-simplifier",
   },
   {
+    category: "web",
+    name: "مولّد العلامات الوصفية",
+    slug: "meta-tag-generator",
+  },
+  {
     category: "music",
     name: "مترونوم على الإنترنت",
     slug: "metronome",

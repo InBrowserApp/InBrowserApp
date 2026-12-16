@@ -2603,6 +2603,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mesh-simplifier",
   },
   {
+    category: "web",
+    name: "Meta Etiket Oluşturucu",
+    slug: "meta-tag-generator",
+  },
+  {
     category: "music",
     name: "Çevrimiçi Metronom",
     slug: "metronome",
