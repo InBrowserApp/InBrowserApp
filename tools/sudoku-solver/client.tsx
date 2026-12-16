@@ -8,6 +8,7 @@ import {
   Eraser,
   Eye,
   Lightbulb,
+  Trash2,
   Undo2,
 } from "@workspace/ui/icons"
 import { cn } from "@workspace/ui/lib/utils"
@@ -35,7 +36,7 @@ export default function SudokuSolver({ messages: m }: { messages: Messages }) {
   const message = bad.size ? m.duplicate : status
   function select(i: number) {
     setSelected(i)
-    board.current!.querySelectorAll("button")[i]!.focus({ preventScroll: true })
+    board.current!.querySelectorAll("button")[i]!.focus()
   }
   function reset(next: string) {
     setGrid(next)
@@ -46,6 +47,7 @@ export default function SudokuSolver({ messages: m }: { messages: Messages }) {
     const next = normalize(value)
     if (!/^\d{81}$/.test(next)) {
       pastePanel.current!.open = true
+      pastePanel.current!.querySelector("textarea")!.focus()
       setDraft(value)
       setInvalid(true)
       return
@@ -68,18 +70,20 @@ export default function SudokuSolver({ messages: m }: { messages: Messages }) {
   }
   function keydown(e: KeyboardEvent<HTMLButtonElement>) {
     if (e.altKey || e.ctrlKey || e.metaKey) return
-    const digit = normalize(e.key)
     const next = arrowTarget(selected, e.key)
     if (next !== undefined) {
       e.preventDefault()
       select(next)
-    } else if (
-      !locked &&
-      (/^\d$/.test(digit) || e.key === "Delete" || e.key === "Backspace")
-    ) {
+      return
+    }
+    if (locked) return
+    const digit = normalize(e.key)
+    if (/^\d$/.test(digit)) {
       e.preventDefault()
-      if (digit.length === 1) enter(digit)
-      else erase(e.key === "Backspace")
+      enter(digit)
+    } else if (e.key === "Delete" || e.key === "Backspace") {
+      e.preventDefault()
+      erase(e.key === "Backspace")
     }
   }
   function run(action: "check" | "reveal" | "solve") {
@@ -93,6 +97,7 @@ export default function SudokuSolver({ messages: m }: { messages: Messages }) {
       setStatus(full ? m.complete : m.unique)
       return
     }
+    board.current!.scrollIntoView({ block: "nearest" })
     if (action === "solve") {
       setAnswer(solution)
       setStatus(m.solved)
@@ -184,12 +189,9 @@ export default function SudokuSolver({ messages: m }: { messages: Messages }) {
           ) : (
             <>
               <Button
-                disabled={
-                  !ready ||
-                  (grid[selected] === "0" && !Number(grid[selected - 1]))
-                }
+                disabled={!ready || grid[selected] === "0"}
                 variant="outline"
-                onClick={() => erase(true)}
+                onClick={() => erase(false)}
               >
                 <Eraser />
                 {m.erase}
@@ -202,7 +204,7 @@ export default function SudokuSolver({ messages: m }: { messages: Messages }) {
                   select(0)
                 }}
               >
-                {grid === empty ? <BookOpen /> : <Eraser />}
+                {grid === empty ? <BookOpen /> : <Trash2 />}
                 {grid === empty ? m.example : m.clear}
               </Button>
             </>

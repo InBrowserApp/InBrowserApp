@@ -7,13 +7,13 @@ export function put(grid: string, index: number, digit: string) {
   return grid.slice(0, index) + digit + grid.slice(index + 1)
 }
 
+const offsets: Record<string, number> = {
+  ArrowUp: -9,
+  ArrowDown: 9,
+  ArrowLeft: -1,
+  ArrowRight: 1,
+}
 export function arrowTarget(selected: number, key: string) {
-  const offsets: Record<string, number> = {
-    ArrowUp: -9,
-    ArrowDown: 9,
-    ArrowLeft: -1,
-    ArrowRight: 1,
-  }
   const delta = offsets[key]
   if (!delta) return
   const next = selected + delta

@@ -38,6 +38,7 @@ const click = (name: string) =>
 function setup() {
   render(<Solver messages={m} />)
   const board = screen.getByRole("group", { name: m.grid })
+  board.scrollIntoView = vi.fn()
   const cells = within(board).getAllByRole("button")
   const status = () => screen.getByRole("status").textContent
   const key = (i: number, key: string, ctrlKey = false) =>
@@ -51,6 +52,10 @@ test("checks without spoiling and restores the original after a hint or solution
   vi.stubGlobal("navigator", { clipboard: { writeText } })
   const { board, cells, status, key } = setup()
   click(m.example)
+  fireEvent.click(cells[2]!)
+  expect(
+    screen.getByRole("button", { name: m.erase }).hasAttribute("disabled")
+  ).toBe(true)
   click(m.check)
   expect(status()).toBe(m.unique)
   expect(board.textContent).toBe(example.replaceAll("0", ""))
@@ -101,6 +106,7 @@ test("validates pasted text and handles completed and impossible grids", () => {
   paste("invalid")
   expect(screen.getByRole("alert").textContent).toBe(m.invalid)
   const area = screen.getByRole("textbox")
+  expect(document.activeElement).toBe(area)
   fireEvent.change(area, {
     target: { value: solution.match(/.{9}/g)!.join("\n") },
   })
