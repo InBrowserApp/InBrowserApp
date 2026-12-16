@@ -64770,6 +64770,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "resistor-color-code-calculator",
+    language: "ar",
+  },
+  {
+    slug: "resistor-color-code-calculator",
+    language: "de",
+  },
+  {
+    slug: "resistor-color-code-calculator",
+    language: "en",
+  },
+  {
+    slug: "resistor-color-code-calculator",
+    language: "es",
+  },
+  {
+    slug: "resistor-color-code-calculator",
+    language: "fr",
+  },
+  {
+    slug: "resistor-color-code-calculator",
+    language: "he",
+  },
+  {
+    slug: "resistor-color-code-calculator",
+    language: "hi",
+  },
+  {
+    slug: "resistor-color-code-calculator",
+    language: "id",
+  },
+  {
+    slug: "resistor-color-code-calculator",
+    language: "it",
+  },
+  {
+    slug: "resistor-color-code-calculator",
+    language: "ja",
+  },
+  {
+    slug: "resistor-color-code-calculator",
+    language: "ko",
+  },
+  {
+    slug: "resistor-color-code-calculator",
+    language: "ms",
+  },
+  {
+    slug: "resistor-color-code-calculator",
+    language: "nl",
+  },
+  {
+    slug: "resistor-color-code-calculator",
+    language: "no",
+  },
+  {
+    slug: "resistor-color-code-calculator",
+    language: "pl",
+  },
+  {
+    slug: "resistor-color-code-calculator",
+    language: "pt",
+  },
+  {
+    slug: "resistor-color-code-calculator",
+    language: "ru",
+  },
+  {
+    slug: "resistor-color-code-calculator",
+    language: "sv",
+  },
+  {
+    slug: "resistor-color-code-calculator",
+    language: "th",
+  },
+  {
+    slug: "resistor-color-code-calculator",
+    language: "tr",
+  },
+  {
+    slug: "resistor-color-code-calculator",
+    language: "vi",
+  },
+  {
+    slug: "resistor-color-code-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "resistor-color-code-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "resize-pdf-pages",
     language: "ar",
   },

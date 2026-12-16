@@ -3523,6 +3523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-pdf-owner-password",
   },
   {
+    category: "science",
+    name: "Kalkulator kodu paskowego rezystora",
+    slug: "resistor-color-code-calculator",
+  },
+  {
     category: "pdf",
     name: "Zmień rozmiar stron PDF",
     slug: "resize-pdf-pages",

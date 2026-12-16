@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de código de colores de resistencias",
+  "description": "Lee 3, 4, 5 o 6 bandas de colores de una resistencia. Consulta la resistencia en ohmios, la tolerancia, los valores mínimo y máximo y el coeficiente de temperatura de la sexta banda."
+}

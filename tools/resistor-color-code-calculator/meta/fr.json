@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de code couleur des résistances",
+  "description": "Lisez les 3, 4, 5 ou 6 anneaux colorés d’une résistance. Consultez la résistance en ohms, la tolérance, les valeurs minimale et maximale et le coefficient de température du sixième anneau."
+}

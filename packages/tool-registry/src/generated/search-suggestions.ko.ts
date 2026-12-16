@@ -3523,6 +3523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-pdf-owner-password",
   },
   {
+    category: "science",
+    name: "저항 색띠 계산기",
+    slug: "resistor-color-code-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF 페이지 크기 변경",
     slug: "resize-pdf-pages",

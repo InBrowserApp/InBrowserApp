@@ -3523,6 +3523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-pdf-owner-password",
   },
   {
+    category: "science",
+    name: "Weerstandskleurcode calculator",
+    slug: "resistor-color-code-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF-paginaformaat wijzigen",
     slug: "resize-pdf-pages",

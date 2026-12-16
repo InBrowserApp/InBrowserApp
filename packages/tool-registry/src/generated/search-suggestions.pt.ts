@@ -3523,6 +3523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-pdf-owner-password",
   },
   {
+    category: "science",
+    name: "Calculadora de código de cores de resistores",
+    slug: "resistor-color-code-calculator",
+  },
+  {
     category: "pdf",
     name: "Alterar tamanho das páginas do PDF",
     slug: "resize-pdf-pages",

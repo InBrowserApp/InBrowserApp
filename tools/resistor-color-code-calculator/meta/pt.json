@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de código de cores de resistores",
+  "description": "Leia 3, 4, 5 ou 6 faixas coloridas em um resistor. Veja a resistência em ohms, a tolerância, os valores mínimo e máximo e o coeficiente de temperatura da sexta faixa."
+}

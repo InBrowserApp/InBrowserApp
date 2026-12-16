@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för motståndets färgkod",
+  "description": "Läs av 3, 4, 5 eller 6 färgringar på ett motstånd. Se resistans i ohm, tolerans, lägsta och högsta värde samt temperaturkoefficienten från den sjätte ringen."
+}

@@ -3523,6 +3523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-pdf-owner-password",
   },
   {
+    category: "science",
+    name: "Kalkulator Kod Warna Perintang",
+    slug: "resistor-color-code-calculator",
+  },
+  {
     category: "pdf",
     name: "Ubah Saiz Halaman PDF",
     slug: "resize-pdf-pages",

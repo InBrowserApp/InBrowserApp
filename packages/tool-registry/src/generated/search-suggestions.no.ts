@@ -3523,6 +3523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-pdf-owner-password",
   },
   {
+    category: "science",
+    name: "Kalkulator for motstandens fargekode",
+    slug: "resistor-color-code-calculator",
+  },
+  {
     category: "pdf",
     name: "Endre sidestørrelse i PDF",
     slug: "resize-pdf-pages",
