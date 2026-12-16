@@ -32202,6 +32202,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "hourly-to-salary-calculator",
+    language: "ar",
+  },
+  {
+    slug: "hourly-to-salary-calculator",
+    language: "de",
+  },
+  {
+    slug: "hourly-to-salary-calculator",
+    language: "en",
+  },
+  {
+    slug: "hourly-to-salary-calculator",
+    language: "es",
+  },
+  {
+    slug: "hourly-to-salary-calculator",
+    language: "fr",
+  },
+  {
+    slug: "hourly-to-salary-calculator",
+    language: "he",
+  },
+  {
+    slug: "hourly-to-salary-calculator",
+    language: "hi",
+  },
+  {
+    slug: "hourly-to-salary-calculator",
+    language: "id",
+  },
+  {
+    slug: "hourly-to-salary-calculator",
+    language: "it",
+  },
+  {
+    slug: "hourly-to-salary-calculator",
+    language: "ja",
+  },
+  {
+    slug: "hourly-to-salary-calculator",
+    language: "ko",
+  },
+  {
+    slug: "hourly-to-salary-calculator",
+    language: "ms",
+  },
+  {
+    slug: "hourly-to-salary-calculator",
+    language: "nl",
+  },
+  {
+    slug: "hourly-to-salary-calculator",
+    language: "no",
+  },
+  {
+    slug: "hourly-to-salary-calculator",
+    language: "pl",
+  },
+  {
+    slug: "hourly-to-salary-calculator",
+    language: "pt",
+  },
+  {
+    slug: "hourly-to-salary-calculator",
+    language: "ru",
+  },
+  {
+    slug: "hourly-to-salary-calculator",
+    language: "sv",
+  },
+  {
+    slug: "hourly-to-salary-calculator",
+    language: "th",
+  },
+  {
+    slug: "hourly-to-salary-calculator",
+    language: "tr",
+  },
+  {
+    slug: "hourly-to-salary-calculator",
+    language: "vi",
+  },
+  {
+    slug: "hourly-to-salary-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "hourly-to-salary-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "hreflang-checker",
     language: "ar",
   },

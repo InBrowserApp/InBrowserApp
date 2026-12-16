@@ -438,6 +438,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "highwayhash-hash-text-or-file": () =>
     import("@tool/highwayhash-hash-text-or-file/page"),
   "hmac-generator": () => import("@tool/hmac-generator/page"),
+  "hourly-to-salary-calculator": () =>
+    import("@tool/hourly-to-salary-calculator/page"),
   "hreflang-checker": () => import("@tool/hreflang-checker/page"),
   "html-color-names": () => import("@tool/html-color-names/page"),
   "html-entity-encoder-decoder": () =>

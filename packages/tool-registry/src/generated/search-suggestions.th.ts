@@ -1753,6 +1753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "hmac-generator",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณแปลงค่าจ้างรายชั่วโมงเป็นรายปี",
+    slug: "hourly-to-salary-calculator",
+  },
+  {
     category: "web",
     name: "ตัวตรวจสอบ hreflang",
     slug: "hreflang-checker",
