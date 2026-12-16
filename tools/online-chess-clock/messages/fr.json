@@ -1,0 +1,19 @@
+{
+  "board": "Pendule d’échecs",
+  "white": "Blancs",
+  "black": "Noirs",
+  "start": "Démarrer la pendule des blancs",
+  "pause": "Pause",
+  "resume": "Reprendre",
+  "reset": "Réinitialiser",
+  "open": "Plein écran",
+  "close": "Quitter le plein écran",
+  "minutes": "Minutes par joueur",
+  "increment": "Secondes par coup",
+  "invalid": "Saisissez des nombres entiers de 1 à 180 pour les minutes et de 0 à 60 pour les secondes par coup.",
+  "active": "À votre tour",
+  "move": "Terminer le tour",
+  "paused": "En pause",
+  "expired": "Temps écoulé",
+  "hint": "Démarrez la pendule et touchez le temps qui vous reste après chaque coup. Mettez en pause avant de réinitialiser."
+}

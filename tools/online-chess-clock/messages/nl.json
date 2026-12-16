@@ -1,0 +1,19 @@
+{
+  "board": "Schaakklok",
+  "white": "Wit",
+  "black": "Zwart",
+  "start": "Klok van wit starten",
+  "pause": "Pauzeren",
+  "resume": "Hervatten",
+  "reset": "Opnieuw instellen",
+  "open": "Volledig scherm",
+  "close": "Volledig scherm sluiten",
+  "minutes": "Minuten per speler",
+  "increment": "Extra seconden per zet",
+  "invalid": "Vul hele getallen in van 1 tot 180 minuten en van 0 tot 60 extra seconden per zet.",
+  "active": "Je bent aan zet",
+  "move": "Beurt beëindigen",
+  "paused": "Gepauzeerd",
+  "expired": "Tijd is om",
+  "hint": "Start de klok en tik na elke zet op je eigen tijd. Pauzeer eerst om de klokken opnieuw in te stellen."
+}

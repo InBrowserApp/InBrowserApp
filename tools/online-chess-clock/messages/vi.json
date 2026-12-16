@@ -1,0 +1,19 @@
+{
+  "board": "Đồng hồ cờ vua",
+  "white": "Trắng",
+  "black": "Đen",
+  "start": "Bắt đầu tính giờ bên Trắng",
+  "pause": "Tạm dừng",
+  "resume": "Tiếp tục",
+  "reset": "Đặt lại",
+  "open": "Toàn màn hình",
+  "close": "Thoát toàn màn hình",
+  "minutes": "Số phút mỗi bên",
+  "increment": "Số giây cộng thêm mỗi nước",
+  "invalid": "Nhập số nguyên từ 1 đến 180 phút mỗi bên và từ 0 đến 60 giây cộng thêm mỗi nước.",
+  "active": "Đến lượt bạn",
+  "move": "Kết thúc lượt",
+  "paused": "Đã tạm dừng",
+  "expired": "Hết giờ",
+  "hint": "Bắt đầu tính giờ rồi chạm vào thời gian của mình sau mỗi nước đi. Hãy tạm dừng trước khi đặt lại."
+}

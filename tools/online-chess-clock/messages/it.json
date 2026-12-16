@@ -1,0 +1,19 @@
+{
+  "board": "Orologio per scacchi",
+  "white": "Bianco",
+  "black": "Nero",
+  "start": "Avvia l’orologio del Bianco",
+  "pause": "Pausa",
+  "resume": "Riprendi",
+  "reset": "Reimposta",
+  "open": "Schermo intero",
+  "close": "Esci da schermo intero",
+  "minutes": "Minuti per giocatore",
+  "increment": "Secondi per mossa",
+  "invalid": "Inserisci numeri interi da 1 a 180 per i minuti e da 0 a 60 per i secondi per mossa.",
+  "active": "Tocca a te",
+  "move": "Passa il turno",
+  "paused": "In pausa",
+  "expired": "Tempo scaduto",
+  "hint": "Avvia l’orologio e tocca il tuo tempo dopo ogni mossa. Metti in pausa prima di reimpostare."
+}

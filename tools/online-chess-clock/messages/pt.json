@@ -1,0 +1,19 @@
+{
+  "board": "Relógio de xadrez",
+  "white": "Brancas",
+  "black": "Pretas",
+  "start": "Iniciar relógio das brancas",
+  "pause": "Pausar",
+  "resume": "Retomar",
+  "reset": "Reiniciar",
+  "open": "Tela cheia",
+  "close": "Sair da tela cheia",
+  "minutes": "Minutos por jogador",
+  "increment": "Segundos por lance",
+  "invalid": "Use números inteiros de 1 a 180 para os minutos e de 0 a 60 para os segundos por lance.",
+  "active": "Sua vez",
+  "move": "Passar a vez",
+  "paused": "Em pausa",
+  "expired": "Tempo esgotado",
+  "hint": "Inicie o relógio e toque no seu tempo após cada lance. Pause antes de reiniciar."
+}

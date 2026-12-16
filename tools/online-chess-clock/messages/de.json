@@ -1,0 +1,19 @@
+{
+  "board": "Schachuhr",
+  "white": "Weiß",
+  "black": "Schwarz",
+  "start": "Uhr für Weiß starten",
+  "pause": "Pause",
+  "resume": "Fortsetzen",
+  "reset": "Zurücksetzen",
+  "open": "Vollbild",
+  "close": "Vollbild verlassen",
+  "minutes": "Minuten pro Spieler",
+  "increment": "Zusatzsekunden pro Zug",
+  "invalid": "Gib 1–180 Minuten und 0–60 Zusatzsekunden pro Zug als ganze Zahlen ein.",
+  "active": "Du bist am Zug",
+  "move": "Zug beenden",
+  "paused": "Pausiert",
+  "expired": "Zeit abgelaufen",
+  "hint": "Starte die Uhr und tippe nach jedem Zug auf deine eigene Zeitanzeige. Pausiere die Partie vor dem Zurücksetzen."
+}
