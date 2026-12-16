@@ -1,0 +1,16 @@
+{
+  "duration": "时长",
+  "unit": "秒",
+  "start": "点击或轻触开始",
+  "hint": "第一次点击也计数。",
+  "active": "继续点击",
+  "done": "时间到",
+  "interrupted": "测试中断",
+  "lost": "页面失去焦点，本次尝试未计分。",
+  "retry": "再试一次",
+  "remaining": "剩余时间",
+  "count": "点击次数",
+  "best": "最佳 CPS",
+  "pace": "每秒点击次数",
+  "second": "秒"
+}

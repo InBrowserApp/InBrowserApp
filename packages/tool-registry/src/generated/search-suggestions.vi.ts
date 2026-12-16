@@ -728,6 +728,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cityhash64-hash-text-or-file",
   },
   {
+    category: "games",
+    name: "Kiểm tra tốc độ nhấp chuột (CPS)",
+    slug: "click-speed-test",
+  },
+  {
     category: "developer",
     name: "Công cụ rút gọn HTML, CSS và JavaScript",
     slug: "code-minifier",

@@ -1,0 +1,4 @@
+{
+  "name": "Klikkehastighetstest (CPS)",
+  "description": "Test klikk per sekund over 1, 5, 10 eller 30 sekunder. Klikk eller trykk for å starte, se tempoet hvert sekund og sammenlign beste resultat for samme varighet."
+}

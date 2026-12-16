@@ -1,0 +1,16 @@
+{
+  "duration": "Duración",
+  "unit": "s",
+  "start": "Haz clic o toca para empezar",
+  "hint": "El primer clic cuenta.",
+  "active": "Sigue haciendo clic",
+  "done": "Se acabó el tiempo",
+  "interrupted": "Test interrumpido",
+  "lost": "La página perdió el foco. Este intento no se puntuó.",
+  "retry": "Intentar de nuevo",
+  "remaining": "Tiempo restante",
+  "count": "Clics",
+  "best": "Mejor CPS",
+  "pace": "Clics por segundo",
+  "second": "Segundo"
+}

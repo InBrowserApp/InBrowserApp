@@ -1,0 +1,16 @@
+{
+  "duration": "Thời lượng",
+  "unit": "giây",
+  "start": "Nhấp hoặc chạm để bắt đầu",
+  "hint": "Lần nhấp đầu tiên được tính.",
+  "active": "Tiếp tục nhấp",
+  "done": "Hết giờ",
+  "interrupted": "Bài kiểm tra bị gián đoạn",
+  "lost": "Trang mất tiêu điểm. Lần thử này không được tính điểm.",
+  "retry": "Thử lại",
+  "remaining": "Thời gian còn lại",
+  "count": "Lượt nhấp",
+  "best": "CPS tốt nhất",
+  "pace": "Lượt nhấp mỗi giây",
+  "second": "Giây"
+}

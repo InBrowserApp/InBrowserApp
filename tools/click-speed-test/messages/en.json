@@ -1,0 +1,16 @@
+{
+  "duration": "Duration",
+  "unit": "s",
+  "start": "Click or tap to start",
+  "hint": "Your first click counts.",
+  "active": "Keep clicking",
+  "done": "Time’s up",
+  "interrupted": "Test interrupted",
+  "lost": "The page lost focus. This attempt was not scored.",
+  "retry": "Try again",
+  "remaining": "Time left",
+  "count": "Clicks",
+  "best": "Best CPS",
+  "pace": "Clicks each second",
+  "second": "Second"
+}

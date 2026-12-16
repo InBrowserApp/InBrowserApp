@@ -18832,6 +18832,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "click-speed-test",
+    category: "games",
+    secondaryCategories: ["device"],
+    icon: "mouse",
+    tags: [
+      "CPS test",
+      "click speed test",
+      "clicks per second",
+      "click test",
+      "mouse click speed",
+      "tapping speed",
+      "click counter",
+    ],
+    locales: {
+      ar: {
+        name: "اختبار سرعة النقر (CPS)",
+        description:
+          "اختبر عدد نقراتك في الثانية خلال 1 أو 5 أو 10 أو 30 ثانية. انقر أو المس للبدء، وتابع سرعتك كل ثانية وقارن أفضل نتيجة للمدة نفسها.",
+      },
+      de: {
+        name: "CPS-Test – Klicks pro Sekunde",
+        description:
+          "Teste deine Klicks pro Sekunde über 1, 5, 10 oder 30 Sekunden. Klicke oder tippe zum Starten, sieh dein Tempo pro Sekunde und vergleiche deine Bestleistung bei gleicher Dauer.",
+      },
+      en: {
+        name: "Click Speed Test (CPS)",
+        description:
+          "Test your clicks per second over 1, 5, 10 or 30 seconds. Click or tap to start, see your pace each second and compare your best score for the same duration.",
+      },
+      es: {
+        name: "Test de velocidad de clics (CPS)",
+        description:
+          "Mide tus clics por segundo durante 1, 5, 10 o 30 segundos. Haz clic o toca para empezar, consulta tu ritmo por segundo y compara tu mejor resultado para la misma duración.",
+      },
+      fr: {
+        name: "Test de vitesse de clic (CPS)",
+        description:
+          "Testez vos clics par seconde pendant 1, 5, 10 ou 30 secondes. Cliquez ou touchez pour commencer, consultez votre rythme par seconde et comparez votre meilleur score pour la même durée.",
+      },
+      he: {
+        name: "מבחן מהירות קליקים (CPS)",
+        description:
+          "בדקו קליקים בשנייה במשך 1, 5, 10 או 30 שניות. לחצו או הקישו להתחלה, ראו את הקצב בכל שנייה והשוו לשיא באותו משך.",
+      },
+      hi: {
+        name: "क्लिक स्पीड टेस्ट (CPS)",
+        description:
+          "1, 5, 10 या 30 सेकंड में प्रति सेकंड क्लिक जाँचें। शुरू करने के लिए क्लिक या टैप करें, हर सेकंड की गति देखें और उसी अवधि के सर्वश्रेष्ठ स्कोर से तुलना करें।",
+      },
+      id: {
+        name: "Tes Kecepatan Klik (CPS)",
+        description:
+          "Uji klik per detik selama 1, 5, 10, atau 30 detik. Klik atau ketuk untuk mulai, lihat kecepatan tiap detik, dan bandingkan skor terbaik untuk durasi sama.",
+      },
+      it: {
+        name: "Test velocità di clic (CPS)",
+        description:
+          "Misura i clic al secondo per 1, 5, 10 o 30 secondi. Fai clic o tocca per iniziare, guarda il ritmo per ogni secondo e confronta il miglior risultato per la stessa durata.",
+      },
+      ja: {
+        name: "クリック速度テスト（CPS）",
+        description:
+          "1、5、10、30秒間の1秒あたりのクリック数を測ります。クリックまたはタップで開始し、秒ごとのペースと同じ時間の自己ベストを確認できます。",
+      },
+      ko: {
+        name: "클릭 속도 테스트 (CPS)",
+        description:
+          "1, 5, 10 또는 30초 동안 초당 클릭 수를 측정하세요. 클릭하거나 터치해 시작하고 초별 속도와 같은 시간의 최고 기록을 비교합니다.",
+      },
+      ms: {
+        name: "Ujian Kelajuan Klik (CPS)",
+        description:
+          "Uji klik sesaat selama 1, 5, 10 atau 30 saat. Klik atau ketik untuk mula, lihat kadar setiap saat dan bandingkan skor terbaik bagi tempoh yang sama.",
+      },
+      nl: {
+        name: "Kliksnelheidstest (CPS)",
+        description:
+          "Test je klikken per seconde gedurende 1, 5, 10 of 30 seconden. Klik of tik om te starten, bekijk je tempo per seconde en vergelijk je beste score voor dezelfde duur.",
+      },
+      no: {
+        name: "Klikkehastighetstest (CPS)",
+        description:
+          "Test klikk per sekund over 1, 5, 10 eller 30 sekunder. Klikk eller trykk for å starte, se tempoet hvert sekund og sammenlign beste resultat for samme varighet.",
+      },
+      pl: {
+        name: "Test szybkości klikania (CPS)",
+        description:
+          "Sprawdź liczbę kliknięć na sekundę przez 1, 5, 10 lub 30 sekund. Kliknij lub dotknij, aby zacząć, zobacz tempo w każdej sekundzie i porównaj najlepszy wynik dla tego samego czasu.",
+      },
+      pt: {
+        name: "Teste de velocidade de clique (CPS)",
+        description:
+          "Teste seus cliques por segundo durante 1, 5, 10 ou 30 segundos. Clique ou toque para começar, veja o ritmo por segundo e compare seu melhor resultado para a mesma duração.",
+      },
+      ru: {
+        name: "Тест скорости кликов (CPS)",
+        description:
+          "Проверьте число кликов в секунду за 1, 5, 10 или 30 секунд. Щёлкните или коснитесь для старта, посмотрите темп по секундам и сравните лучший результат для той же длительности.",
+      },
+      sv: {
+        name: "Klickhastighetstest (CPS)",
+        description:
+          "Testa antal klick per sekund under 1, 5, 10 eller 30 sekunder. Klicka eller tryck för att starta, se takten varje sekund och jämför ditt bästa resultat för samma längd.",
+      },
+      th: {
+        name: "ทดสอบความเร็วคลิก (CPS)",
+        description:
+          "ทดสอบจำนวนคลิกต่อวินาทีใน 1, 5, 10 หรือ 30 วินาที คลิกหรือแตะเพื่อเริ่ม ดูความเร็วแต่ละวินาทีและเปรียบเทียบสถิติที่ดีที่สุดในระยะเวลาเดียวกัน",
+      },
+      tr: {
+        name: "Tıklama Hızı Testi (CPS)",
+        description:
+          "1, 5, 10 veya 30 saniye boyunca saniyedeki tıklamanızı test edin. Başlamak için tıklayın veya dokunun, her saniyedeki hızınızı görün ve aynı süredeki en iyi sonucunuzu karşılaştırın.",
+      },
+      vi: {
+        name: "Kiểm tra tốc độ nhấp chuột (CPS)",
+        description:
+          "Kiểm tra số lần nhấp mỗi giây trong 1, 5, 10 hoặc 30 giây. Nhấp hoặc chạm để bắt đầu, xem nhịp từng giây và so sánh kỷ lục cùng thời lượng.",
+      },
+      "zh-CN": {
+        name: "点击速度测试（CPS）",
+        description:
+          "测试 1、5、10 或 30 秒内的每秒点击次数。点击或轻触开始，查看每秒速度，并比较相同时长的最佳成绩。",
+      },
+      "zh-TW": {
+        name: "點擊速度測試（CPS）",
+        description:
+          "測試 1、5、10 或 30 秒內的每秒點擊次數。點擊或輕觸開始，查看每秒速度，並比較相同時長的最佳成績。",
+      },
+    },
+  },
+  {
     slug: "code-minifier",
     category: "developer",
     icon: "minimize-2",

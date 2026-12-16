@@ -728,6 +728,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cityhash64-hash-text-or-file",
   },
   {
+    category: "games",
+    name: "點擊速度測試（CPS）",
+    slug: "click-speed-test",
+  },
+  {
     category: "developer",
     name: "HTML、CSS 與 JavaScript 壓縮工具",
     slug: "code-minifier",
