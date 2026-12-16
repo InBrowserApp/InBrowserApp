@@ -81,6 +81,13 @@ export function calculate(count: number, choice: Selection, lang: string) {
   if (count >= 4) bands.push("tolerance")
   if (count === 6) bands.push("coefficient")
   const format = new Intl.NumberFormat(lang, { maximumSignificantDigits: 8 })
+  function meaning(band: Band, n: number) {
+    const text = format.format(n)
+    if (band === "multiplier") return "×" + text
+    if (band === "tolerance") return "±" + text + "%"
+    if (band === "coefficient") return "±" + text + " ppm/K"
+    return text
+  }
   function value(band: Band) {
     const values: Record<string, number> = options[band]
     return values[choice[band]]!
@@ -89,25 +96,25 @@ export function calculate(count: number, choice: Selection, lang: string) {
   const significant = count >= 5 ? pair * 10 + value("third") : pair
   const resistance = significant * value("multiplier")
   const tolerance = count === 3 ? 20 : value("tolerance")
-  const scale =
-    resistance >= 1e9
-      ? 1e9
-      : resistance >= 1e6
-        ? 1e6
-        : resistance >= 1e3
-          ? 1e3
-          : 1
-  const unit = { 1: "Ω", 1000: "kΩ", 1000000: "MΩ", 1000000000: "GΩ" }[scale]
+  const scales = [
+    [1e9, "GΩ"],
+    [1e6, "MΩ"],
+    [1e3, "kΩ"],
+  ] as const
+  const [scale, unit] = scales.find(
+    ([threshold]) => resistance >= threshold
+  ) ?? [1, "Ω"]
   const ohms = (percent: number) =>
     format.format((resistance * percent) / (100 * scale)) + " " + unit
   return {
     bands,
+    meaning,
     nominal: ohms(100),
-    tolerance: "±" + format.format(tolerance) + "%",
+    tolerance: meaning("tolerance", tolerance),
     minimum: ohms(100 - tolerance),
     maximum: ohms(100 + tolerance),
     coefficient:
-      count === 6 ? format.format(value("coefficient")) + " ppm/K" : "",
+      count === 6 ? meaning("coefficient", value("coefficient")) : "",
     formula:
       format.format(significant) +
       " × " +

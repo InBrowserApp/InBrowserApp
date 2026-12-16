@@ -34,7 +34,7 @@ test("supports three significant digits and distinguishes TCR from tolerance", (
     nominal: "2.26 kΩ",
     minimum: "2.2374 kΩ",
     maximum: "2.2826 kΩ",
-    coefficient: "10 ppm/K",
+    coefficient: "±10 ppm/K",
   })
 })
 test("covers the full multiplier range and small IEC 60062:2016 tolerances", () => {

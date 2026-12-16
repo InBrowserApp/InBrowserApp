@@ -5,7 +5,6 @@ import {
   colors,
   initial,
   options,
-  type Band,
   type Color,
 } from "./core/resistor"
 import type english from "./messages/en.json"
@@ -14,9 +13,9 @@ export type Messages = typeof english
 
 const positions: Record<number, number[]> = {
   3: [100, 164, 228],
-  4: [100, 151, 202, 300],
-  5: [100, 145, 190, 235, 300],
-  6: [100, 139, 178, 217, 268, 308],
+  4: [100, 150, 200, 290],
+  5: [100, 142, 184, 226, 290],
+  6: [100, 134, 168, 202, 256, 290],
 }
 
 function Diagram({ stripes }: { stripes: Color[] }) {
@@ -119,14 +118,6 @@ export default function ResistorColorCodeCalculator({
     summary,
     ...rows.map((k) => m[k] + " " + result[k]),
   ].join("\n")
-  const format = new Intl.NumberFormat(lang)
-  function meaning(band: Band, n: number) {
-    const text = format.format(n)
-    if (band === "multiplier") return "×" + text
-    if (band === "tolerance") return "±" + text + "%"
-    if (band === "coefficient") return text + " ppm/K"
-    return text
-  }
   return (
     <div className="grid min-w-0 gap-4 [overflow-wrap:anywhere] md:grid-cols-2 md:grid-rows-[auto_1fr]">
       <fieldset disabled={!ready} className="grid min-w-0 gap-2">
@@ -179,7 +170,7 @@ export default function ResistorColorCodeCalculator({
                 {Object.entries(options[band]).map(([color, value]) => (
                   <option key={color} value={color}>
                     {m[color as Color]} — {"\u2066"}
-                    {meaning(band, value)}
+                    {result.meaning(band, value)}
                     {"\u2069"}
                   </option>
                 ))}
