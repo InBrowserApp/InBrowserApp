@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de consommation de carburant",
+  "description": "Calculez la consommation à partir du carburant utilisé et de la distance parcourue ou des relevés du compteur. Comparez L/100 km, km/L, MPG américain et MPG impérial après un plein."
+}

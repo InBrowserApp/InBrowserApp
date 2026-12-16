@@ -1513,6 +1513,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-cost-calculator",
   },
   {
+    category: "math",
+    name: "연비 계산기",
+    slug: "fuel-economy-calculator",
+  },
+  {
     category: "image",
     name: "퓨즈비즈 도안 만들기",
     slug: "fuse-bead-pattern-maker",

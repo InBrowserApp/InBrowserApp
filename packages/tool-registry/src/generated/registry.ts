@@ -40029,6 +40029,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "fuel-economy-calculator",
+    category: "math",
+    secondaryCategories: ["finance"],
+    icon: "fuel",
+    tags: [
+      "fuel economy",
+      "fuel consumption",
+      "gas mileage",
+      "MPG calculator",
+      "miles per gallon",
+      "odometer",
+      "diesel",
+      "petrol",
+      "L/100 km",
+      "km/L",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة استهلاك الوقود",
+        description:
+          "احسب كفاءة الوقود من الكمية المستخدمة ومسافة الرحلة أو قراءات عداد المسافة. قارن L/100 km وkm/L وMPG الأمريكي والإمبراطوري بعد التعبئة.",
+      },
+      de: {
+        name: "Kraftstoffverbrauch-Rechner",
+        description:
+          "Berechne den Kraftstoffverbrauch aus getankter Menge und Fahrtstrecke oder Kilometerständen. Vergleiche L/100 km, km/L, US-MPG und britische MPG nach dem Tanken.",
+      },
+      en: {
+        name: "Fuel Economy Calculator",
+        description:
+          "Calculate gas mileage from fuel used and trip distance or odometer readings. Compare L/100 km, km/L, US MPG and imperial MPG after a fill-up.",
+      },
+      es: {
+        name: "Calculadora de consumo de combustible",
+        description:
+          "Calcula el consumo a partir del combustible utilizado y la distancia del viaje o las lecturas del odómetro. Compara L/100 km, km/L, MPG estadounidense y MPG imperial tras repostar.",
+      },
+      fr: {
+        name: "Calculateur de consommation de carburant",
+        description:
+          "Calculez la consommation à partir du carburant utilisé et de la distance parcourue ou des relevés du compteur. Comparez L/100 km, km/L, MPG américain et MPG impérial après un plein.",
+      },
+      he: {
+        name: "מחשבון צריכת דלק",
+        description:
+          "חשבו צריכת דלק לפי הכמות ומרחק הנסיעה או קריאות מד המרחק. השוו L/100 km, ‏km/L, ‏MPG אמריקאי ו־MPG אימפריאלי לאחר תדלוק.",
+      },
+      hi: {
+        name: "ईंधन दक्षता कैलकुलेटर",
+        description:
+          "ईंधन उपयोग और यात्रा दूरी या ओडोमीटर रीडिंग से माइलेज निकालें। टंकी भरने के बाद L/100 km, km/L, अमेरिकी MPG और इंपीरियल MPG की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Konsumsi BBM",
+        description:
+          "Hitung konsumsi bahan bakar dari jumlah yang digunakan dan jarak perjalanan atau angka odometer. Bandingkan L/100 km, km/L, MPG AS, dan MPG imperial setelah mengisi tangki.",
+      },
+      it: {
+        name: "Calcolatore del consumo di carburante",
+        description:
+          "Calcola il consumo dal carburante usato e dalla distanza percorsa o dalle letture del contachilometri. Confronta L/100 km, km/L, MPG USA e MPG imperiali dopo un pieno.",
+      },
+      ja: {
+        name: "燃費計算機",
+        description:
+          "使用燃料と走行距離、またはオドメーターの読取値から燃費を計算します。給油後にL/100 km、km/L、米国MPG、英国MPGを比較できます。",
+      },
+      ko: {
+        name: "연비 계산기",
+        description:
+          "사용한 연료와 주행 거리 또는 주행거리계 수치로 연비를 계산하세요. 주유 후 L/100 km, km/L, 미국 MPG와 영국 MPG를 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Ekonomi Bahan Api",
+        description:
+          "Kira penggunaan bahan api daripada jumlah digunakan dan jarak perjalanan atau bacaan odometer. Bandingkan L/100 km, km/L, MPG AS dan MPG imperial selepas mengisi tangki.",
+      },
+      nl: {
+        name: "Brandstofverbruik calculator",
+        description:
+          "Bereken brandstofverbruik uit verbruikte brandstof en ritafstand of kilometerstanden. Vergelijk L/100 km, km/L, Amerikaanse MPG en Britse MPG na het tanken.",
+      },
+      no: {
+        name: "Beregn drivstofforbruk",
+        description:
+          "Beregn drivstofforbruk fra mengde og kjørelengde eller kilometerteller. Sammenlign L/100 km, km/L, US MPG og britisk MPG etter fylling.",
+      },
+      pl: {
+        name: "Kalkulator zużycia paliwa",
+        description:
+          "Oblicz spalanie z ilości paliwa i dystansu lub wskazań licznika. Porównaj L/100 km, km/L, MPG amerykańskie i brytyjskie po tankowaniu.",
+      },
+      pt: {
+        name: "Calculadora de consumo de combustível",
+        description:
+          "Calcule o consumo a partir do combustível usado e da distância percorrida ou das leituras do hodômetro. Compare L/100 km, km/L, MPG americano e MPG imperial após abastecer.",
+      },
+      ru: {
+        name: "Калькулятор расхода топлива",
+        description:
+          "Рассчитайте расход топлива по количеству и расстоянию поездки или показаниям одометра. Сравните л/100 км, км/л, американские и британские MPG после заправки.",
+      },
+      sv: {
+        name: "Beräkna bränsleförbrukning",
+        description:
+          "Beräkna bränsleförbrukning från använd mängd och körsträcka eller mätarställning. Jämför L/100 km, km/L, US MPG och brittisk MPG efter tankning.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราสิ้นเปลืองเชื้อเพลิง",
+        description:
+          "คำนวณอัตราสิ้นเปลืองจากเชื้อเพลิงที่ใช้และระยะทางหรือเลขไมล์ เปรียบเทียบ L/100 km, km/L, MPG สหรัฐ และ MPG อังกฤษหลังเติมเต็มถัง",
+      },
+      tr: {
+        name: "Yakıt Tüketimi Hesaplayıcı",
+        description:
+          "Kullanılan yakıt ve yolculuk mesafesi veya kilometre sayacı okumalarından yakıt tüketimini hesaplayın. Depoyu doldurduktan sonra L/100 km, km/L, ABD MPG ve İngiliz MPG değerlerini karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính mức tiêu thụ nhiên liệu",
+        description:
+          "Tính mức tiêu thụ nhiên liệu từ lượng nhiên liệu và quãng đường hoặc số công tơ mét. So sánh L/100 km, km/L, MPG Mỹ và MPG Anh sau khi đổ đầy.",
+      },
+      "zh-CN": {
+        name: "油耗计算器",
+        description:
+          "根据燃油用量与行程距离或里程表读数计算油耗。加满油后比较 L/100 km、km/L、美制 MPG 和英制 MPG。",
+      },
+      "zh-TW": {
+        name: "油耗計算機",
+        description:
+          "根據燃油用量與行程距離或里程表讀數計算油耗。加滿油後比較 L/100 km、km/L、美制 MPG 和英制 MPG。",
+      },
+    },
+    relatedGroups: ["unit-conversion"],
+    relatedTools: ["fuel-cost-calculator", "unit-converter"],
+  },
+  {
     slug: "fuse-bead-pattern-maker",
     category: "image",
     icon: "layout-grid",
@@ -163160,6 +163297,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "electricity-cost-calculator",
       "unit-price-calculator",
     ],
+  },
+  "fuel-economy-calculator": {
+    slug: "fuel-economy-calculator",
+    category: "math",
+    secondaryCategories: ["finance"],
+    icon: "fuel",
+    tags: [
+      "fuel economy",
+      "fuel consumption",
+      "gas mileage",
+      "MPG calculator",
+      "miles per gallon",
+      "odometer",
+      "diesel",
+      "petrol",
+      "L/100 km",
+      "km/L",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة استهلاك الوقود",
+        description:
+          "احسب كفاءة الوقود من الكمية المستخدمة ومسافة الرحلة أو قراءات عداد المسافة. قارن L/100 km وkm/L وMPG الأمريكي والإمبراطوري بعد التعبئة.",
+      },
+      de: {
+        name: "Kraftstoffverbrauch-Rechner",
+        description:
+          "Berechne den Kraftstoffverbrauch aus getankter Menge und Fahrtstrecke oder Kilometerständen. Vergleiche L/100 km, km/L, US-MPG und britische MPG nach dem Tanken.",
+      },
+      en: {
+        name: "Fuel Economy Calculator",
+        description:
+          "Calculate gas mileage from fuel used and trip distance or odometer readings. Compare L/100 km, km/L, US MPG and imperial MPG after a fill-up.",
+      },
+      es: {
+        name: "Calculadora de consumo de combustible",
+        description:
+          "Calcula el consumo a partir del combustible utilizado y la distancia del viaje o las lecturas del odómetro. Compara L/100 km, km/L, MPG estadounidense y MPG imperial tras repostar.",
+      },
+      fr: {
+        name: "Calculateur de consommation de carburant",
+        description:
+          "Calculez la consommation à partir du carburant utilisé et de la distance parcourue ou des relevés du compteur. Comparez L/100 km, km/L, MPG américain et MPG impérial après un plein.",
+      },
+      he: {
+        name: "מחשבון צריכת דלק",
+        description:
+          "חשבו צריכת דלק לפי הכמות ומרחק הנסיעה או קריאות מד המרחק. השוו L/100 km, ‏km/L, ‏MPG אמריקאי ו־MPG אימפריאלי לאחר תדלוק.",
+      },
+      hi: {
+        name: "ईंधन दक्षता कैलकुलेटर",
+        description:
+          "ईंधन उपयोग और यात्रा दूरी या ओडोमीटर रीडिंग से माइलेज निकालें। टंकी भरने के बाद L/100 km, km/L, अमेरिकी MPG और इंपीरियल MPG की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Konsumsi BBM",
+        description:
+          "Hitung konsumsi bahan bakar dari jumlah yang digunakan dan jarak perjalanan atau angka odometer. Bandingkan L/100 km, km/L, MPG AS, dan MPG imperial setelah mengisi tangki.",
+      },
+      it: {
+        name: "Calcolatore del consumo di carburante",
+        description:
+          "Calcola il consumo dal carburante usato e dalla distanza percorsa o dalle letture del contachilometri. Confronta L/100 km, km/L, MPG USA e MPG imperiali dopo un pieno.",
+      },
+      ja: {
+        name: "燃費計算機",
+        description:
+          "使用燃料と走行距離、またはオドメーターの読取値から燃費を計算します。給油後にL/100 km、km/L、米国MPG、英国MPGを比較できます。",
+      },
+      ko: {
+        name: "연비 계산기",
+        description:
+          "사용한 연료와 주행 거리 또는 주행거리계 수치로 연비를 계산하세요. 주유 후 L/100 km, km/L, 미국 MPG와 영국 MPG를 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Ekonomi Bahan Api",
+        description:
+          "Kira penggunaan bahan api daripada jumlah digunakan dan jarak perjalanan atau bacaan odometer. Bandingkan L/100 km, km/L, MPG AS dan MPG imperial selepas mengisi tangki.",
+      },
+      nl: {
+        name: "Brandstofverbruik calculator",
+        description:
+          "Bereken brandstofverbruik uit verbruikte brandstof en ritafstand of kilometerstanden. Vergelijk L/100 km, km/L, Amerikaanse MPG en Britse MPG na het tanken.",
+      },
+      no: {
+        name: "Beregn drivstofforbruk",
+        description:
+          "Beregn drivstofforbruk fra mengde og kjørelengde eller kilometerteller. Sammenlign L/100 km, km/L, US MPG og britisk MPG etter fylling.",
+      },
+      pl: {
+        name: "Kalkulator zużycia paliwa",
+        description:
+          "Oblicz spalanie z ilości paliwa i dystansu lub wskazań licznika. Porównaj L/100 km, km/L, MPG amerykańskie i brytyjskie po tankowaniu.",
+      },
+      pt: {
+        name: "Calculadora de consumo de combustível",
+        description:
+          "Calcule o consumo a partir do combustível usado e da distância percorrida ou das leituras do hodômetro. Compare L/100 km, km/L, MPG americano e MPG imperial após abastecer.",
+      },
+      ru: {
+        name: "Калькулятор расхода топлива",
+        description:
+          "Рассчитайте расход топлива по количеству и расстоянию поездки или показаниям одометра. Сравните л/100 км, км/л, американские и британские MPG после заправки.",
+      },
+      sv: {
+        name: "Beräkna bränsleförbrukning",
+        description:
+          "Beräkna bränsleförbrukning från använd mängd och körsträcka eller mätarställning. Jämför L/100 km, km/L, US MPG och brittisk MPG efter tankning.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราสิ้นเปลืองเชื้อเพลิง",
+        description:
+          "คำนวณอัตราสิ้นเปลืองจากเชื้อเพลิงที่ใช้และระยะทางหรือเลขไมล์ เปรียบเทียบ L/100 km, km/L, MPG สหรัฐ และ MPG อังกฤษหลังเติมเต็มถัง",
+      },
+      tr: {
+        name: "Yakıt Tüketimi Hesaplayıcı",
+        description:
+          "Kullanılan yakıt ve yolculuk mesafesi veya kilometre sayacı okumalarından yakıt tüketimini hesaplayın. Depoyu doldurduktan sonra L/100 km, km/L, ABD MPG ve İngiliz MPG değerlerini karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính mức tiêu thụ nhiên liệu",
+        description:
+          "Tính mức tiêu thụ nhiên liệu từ lượng nhiên liệu và quãng đường hoặc số công tơ mét. So sánh L/100 km, km/L, MPG Mỹ và MPG Anh sau khi đổ đầy.",
+      },
+      "zh-CN": {
+        name: "油耗计算器",
+        description:
+          "根据燃油用量与行程距离或里程表读数计算油耗。加满油后比较 L/100 km、km/L、美制 MPG 和英制 MPG。",
+      },
+      "zh-TW": {
+        name: "油耗計算機",
+        description:
+          "根據燃油用量與行程距離或里程表讀數計算油耗。加滿油後比較 L/100 km、km/L、美制 MPG 和英制 MPG。",
+      },
+    },
+    relatedGroups: ["unit-conversion"],
+    relatedTools: ["fuel-cost-calculator", "unit-converter"],
   },
   "fuse-bead-pattern-maker": {
     slug: "fuse-bead-pattern-maker",

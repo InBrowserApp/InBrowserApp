@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de consumo de combustible",
+  "description": "Calcula el consumo a partir del combustible utilizado y la distancia del viaje o las lecturas del odómetro. Compara L/100 km, km/L, MPG estadounidense y MPG imperial tras repostar."
+}

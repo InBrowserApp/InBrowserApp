@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de consumo de combustível",
+  "description": "Calcule o consumo a partir do combustível usado e da distância percorrida ou das leituras do hodômetro. Compare L/100 km, km/L, MPG americano e MPG imperial após abastecer."
+}

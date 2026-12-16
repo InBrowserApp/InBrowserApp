@@ -1513,6 +1513,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-cost-calculator",
   },
   {
+    category: "math",
+    name: "Máy tính mức tiêu thụ nhiên liệu",
+    slug: "fuel-economy-calculator",
+  },
+  {
     category: "image",
     name: "Công cụ tạo mẫu hạt nhựa ủi",
     slug: "fuse-bead-pattern-maker",
