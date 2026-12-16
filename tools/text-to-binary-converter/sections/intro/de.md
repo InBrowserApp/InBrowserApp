@@ -8,7 +8,7 @@ Beispielsweise wird `Hi` zu `01001000 01101001`. Das erste Byte entspricht dezim
 
 ASCII-Zeichen benötigen in UTF-8 jeweils ein Byte. Andere Unicode-Zeichen können mehr benötigen. Beispielsweise wird `é` zu `11000011 10101001`, und `😀` benötigt vier Bytes oder 32 Bits. Ein sichtbares Symbol kann auch mehrere Unicode-Codepunkte enthalten.
 
-Ein Leerzeichen im Text ist ein Datum und wird zu `00100000`. Leerzeichen, Tabulatoren und Zeilenumbrüche im Binärfeld sind Trennzeichen und werden beim Dekodieren ignoriert.
+Ein Leerzeichen im Text ist ein Datum und wird zu `00100000`. Leerzeichen, Tabulatoren und Zeilenumbrüche im Binärfeld sind Trennzeichen und werden beim Dekodieren ignoriert. Beim Bearbeiten des Textes werden CRLF- und CR-Zeilenumbrüche zu LF vereinheitlicht.
 
 ## Warum lässt sich eine Binärfolge nicht dekodieren?
 

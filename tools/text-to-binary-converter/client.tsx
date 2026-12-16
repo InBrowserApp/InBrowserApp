@@ -23,7 +23,7 @@ export default function TextToBinaryConverter({
   const { text, binary, bits, error } = data
   const empty = !text && !binary
   const format = new Intl.NumberFormat(lang)
-  const compact = error ? "" : binary.replace(/\s/g, "")
+  const compact = error ? "" : binary.replace(/[ \t\r\n]/g, "")
   const grouped = compact.replace(/(.{8})(?=.)/g, "$1 ")
   return (
     <fieldset
@@ -48,7 +48,7 @@ export default function TextToBinaryConverter({
       <div className="grid min-w-0 gap-4 md:grid-cols-2">
         {(["text", "binary"] as const).map((k) => {
           const plain = k === "text"
-          const invalid = !!error && !!data[k]
+          const issue = data[k] ? error : undefined
           return (
             <div
               key={k}
@@ -70,18 +70,19 @@ export default function TextToBinaryConverter({
                 ref={plain ? first : undefined}
                 value={data[k]}
                 placeholder={
-                  invalid ? undefined : plain ? m.textHint : m.binaryHint
+                  error ? undefined : plain ? m.textHint : m.binaryHint
                 }
                 dir={plain ? "auto" : "ltr"}
                 spellCheck={false}
                 autoCapitalize="off"
+                autoCorrect="off"
                 autoComplete="off"
                 className={
                   "field-sizing-fixed h-36 min-w-0 resize-y leading-relaxed md:h-64 " +
                   (plain ? "" : "font-mono wrap-anywhere")
                 }
-                aria-invalid={invalid}
-                aria-describedby={invalid ? id + "error" : undefined}
+                aria-invalid={!!issue}
+                aria-describedby={issue ? id + "error" : undefined}
                 onChange={(e) =>
                   setData(
                     plain
@@ -90,13 +91,13 @@ export default function TextToBinaryConverter({
                   )
                 }
               />
-              {invalid && error && (
+              {issue && (
                 <p
                   role="alert"
                   id={id + "error"}
                   className="text-sm text-destructive"
                 >
-                  {m[error]}
+                  {m[issue]}
                 </p>
               )}
               {plain ? (

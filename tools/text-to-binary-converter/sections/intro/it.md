@@ -8,7 +8,7 @@ Per esempio, `Hi` diventa `01001000 01101001`. Il primo byte è 72 in decimale, 
 
 Ogni carattere ASCII usa un byte in UTF-8. Altri caratteri Unicode possono richiederne di più. Per esempio, `é` diventa `11000011 10101001` e `😀` occupa quattro byte, cioè 32 bit. Un simbolo visibile può anche contenere più punti di codice Unicode.
 
-Uno spazio nel testo è un dato e diventa `00100000`. Spazi, tabulazioni e interruzioni di riga nel campo binario sono separatori ignorati durante la decodifica.
+Uno spazio nel testo è un dato e diventa `00100000`. Spazi, tabulazioni e interruzioni di riga nel campo binario sono separatori ignorati durante la decodifica. Modificando il testo, le interruzioni di riga CRLF e CR vengono normalizzate in LF.
 
 ## Perché una stringa binaria non viene decodificata?
 

@@ -8,7 +8,7 @@ For eksempel blir `Hi` til `01001000 01101001`. Den første byten er 72 i titall
 
 ASCII-tegn bruker én byte hver i UTF-8. Andre Unicode-tegn kan trenge mer. For eksempel blir `é` til `11000011 10101001`, og `😀` bruker fire byte, eller 32 biter. Et synlig symbol kan også inneholde flere Unicode-kodepunkter.
 
-Et mellomrom i teksten er data og blir til `00100000`. Mellomrom, tabulatorer og linjeskift i binærfeltet er skilletegn og ignoreres ved dekoding.
+Et mellomrom i teksten er data og blir til `00100000`. Mellomrom, tabulatorer og linjeskift i binærfeltet er skilletegn og ignoreres ved dekoding. Når du redigerer teksten, normaliseres linjeskift med CRLF og CR til LF.
 
 ## Hvorfor kan ikke en binærstreng dekodes?
 

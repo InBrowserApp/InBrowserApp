@@ -8,7 +8,7 @@
 
 ASCII karakterlerinin her biri UTF-8’de bir bayt kullanır. Diğer Unicode karakterleri daha fazlasını gerektirebilir. Örneğin `é`, `11000011 10101001` olur ve `😀` dört bayt, yani 32 bit kaplar. Görünen bir simge birden fazla Unicode kod noktası da içerebilir.
 
-Metindeki boşluk bir veridir ve `00100000` olur. İkili alandaki boşluklar, sekmeler ve satır sonları ayırıcıdır ve çözme sırasında göz ardı edilir.
+Metindeki boşluk bir veridir ve `00100000` olur. İkili alandaki boşluklar, sekmeler ve satır sonları ayırıcıdır ve çözme sırasında göz ardı edilir. Metin düzenlendiğinde CRLF ve CR satır sonları LF olarak normalleştirilir.
 
 ## İkili bir dize neden çözülemez?
 

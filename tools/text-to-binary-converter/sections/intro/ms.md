@@ -8,7 +8,7 @@ Contohnya, `Hi` menjadi `01001000 01101001`. Bait pertama ialah 72 dalam perpulu
 
 Setiap aksara ASCII menggunakan satu bait dalam UTF-8. Aksara Unicode lain mungkin memerlukan lebih banyak. Contohnya, `é` menjadi `11000011 10101001` dan `😀` memerlukan empat bait, atau 32 bit. Satu simbol yang kelihatan juga boleh mengandungi beberapa titik kod Unicode.
 
-Ruang dalam teks ialah data dan menjadi `00100000`. Ruang, tab dan pemisah baris dalam medan perduaan ialah pemisah yang diabaikan semasa penyahkodan.
+Ruang dalam teks ialah data dan menjadi `00100000`. Ruang, tab dan pemisah baris dalam medan perduaan ialah pemisah yang diabaikan semasa penyahkodan. Mengedit teks menormalkan pemisah baris CRLF dan CR kepada LF.
 
 ## Mengapa rentetan perduaan gagal dinyahkod?
 

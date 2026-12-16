@@ -8,7 +8,7 @@ Misalnya, `Hi` menjadi `01001000 01101001`. Byte pertama adalah 72 dalam desimal
 
 Setiap karakter ASCII menggunakan satu byte dalam UTF-8. Karakter Unicode lain dapat memerlukan lebih banyak. Misalnya, `é` menjadi `11000011 10101001` dan `😀` memerlukan empat byte, atau 32 bit. Satu simbol yang terlihat juga dapat mengandung beberapa titik kode Unicode.
 
-Spasi dalam teks adalah data dan menjadi `00100000`. Spasi, tab, dan baris baru pada kolom biner adalah pemisah dan diabaikan saat dekode.
+Spasi dalam teks adalah data dan menjadi `00100000`. Spasi, tab, dan baris baru pada kolom biner adalah pemisah dan diabaikan saat dekode. Mengedit teks menormalkan pemisah baris CRLF dan CR menjadi LF.
 
 ## Mengapa string biner gagal didekode?
 

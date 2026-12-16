@@ -8,7 +8,7 @@ For example, `Hi` becomes `01001000 01101001`. The first byte is 72 in decimal, 
 
 ASCII characters use one byte each in UTF-8. Other Unicode characters may need more. For example, `é` becomes `11000011 10101001` and `😀` takes four bytes, or 32 bits. A visible symbol can also contain several Unicode code points.
 
-A space in the text is data and becomes `00100000`. Spaces, tabs and line breaks in the binary field are separators and are ignored when decoding.
+A space in the text is data and becomes `00100000`. Spaces, tabs and line breaks in the binary field are separators and are ignored when decoding. Editing the text normalizes CRLF and CR line breaks to LF.
 
 ## Why does a binary string fail to decode?
 

@@ -8,7 +8,7 @@ Ví dụ, `Hi` trở thành `01001000 01101001`. Byte đầu là 72 ở hệ th�
 
 Mỗi ký tự ASCII dùng một byte trong UTF-8. Các ký tự Unicode khác có thể cần nhiều hơn. Ví dụ, `é` trở thành `11000011 10101001` và `😀` dùng bốn byte, tức 32 bit. Một ký hiệu nhìn thấy cũng có thể chứa nhiều điểm mã Unicode.
 
-Dấu cách trong văn bản là dữ liệu và trở thành `00100000`. Dấu cách, tab và xuống dòng trong ô nhị phân là dấu phân cách và được bỏ qua khi giải mã.
+Dấu cách trong văn bản là dữ liệu và trở thành `00100000`. Dấu cách, tab và xuống dòng trong ô nhị phân là dấu phân cách và được bỏ qua khi giải mã. Khi chỉnh sửa văn bản, dấu xuống dòng CRLF và CR được chuẩn hóa thành LF.
 
 ## Vì sao không giải mã được chuỗi nhị phân?
 

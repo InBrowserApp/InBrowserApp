@@ -8,7 +8,7 @@ Bijvoorbeeld: `Hi` wordt `01001000 01101001`. De eerste byte is decimaal 72, de 
 
 ASCII-tekens gebruiken elk één byte in UTF-8. Andere Unicode-tekens kunnen meer nodig hebben. Zo wordt `é` omgezet in `11000011 10101001` en neemt `😀` vier bytes, oftewel 32 bits, in. Een zichtbaar symbool kan ook meerdere Unicode-codepunten bevatten.
 
-Een spatie in de tekst is data en wordt `00100000`. Spaties, tabs en regeleinden in het binaire veld zijn scheidingstekens en worden bij het decoderen genegeerd.
+Een spatie in de tekst is data en wordt `00100000`. Spaties, tabs en regeleinden in het binaire veld zijn scheidingstekens en worden bij het decoderen genegeerd. Bij het bewerken van tekst worden CRLF- en CR-regeleinden omgezet naar LF.
 
 ## Waarom kan een binaire reeks niet worden gedecodeerd?
 

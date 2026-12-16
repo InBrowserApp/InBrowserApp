@@ -8,7 +8,7 @@ Par exemple, `Hi` devient `01001000 01101001`. Le premier octet vaut 72 en déci
 
 Chaque caractère ASCII utilise un octet en UTF-8. D’autres caractères Unicode peuvent en nécessiter plus. Par exemple, `é` devient `11000011 10101001` et `😀` occupe quatre octets, soit 32 bits. Un symbole visible peut aussi contenir plusieurs points de code Unicode.
 
-Une espace dans le texte est une donnée et devient `00100000`. Les espaces, tabulations et sauts de ligne du champ binaire sont des séparateurs ignorés lors du décodage.
+Une espace dans le texte est une donnée et devient `00100000`. Les espaces, tabulations et sauts de ligne du champ binaire sont des séparateurs ignorés lors du décodage. Modifier le texte normalise les sauts de ligne CRLF et CR en LF.
 
 ## Pourquoi une chaîne binaire ne se décode-t-elle pas ?
 

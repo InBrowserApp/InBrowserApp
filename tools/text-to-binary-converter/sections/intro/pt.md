@@ -8,7 +8,7 @@ Por exemplo, `Hi` se torna `01001000 01101001`. O primeiro byte é 72 em decimal
 
 Cada caractere ASCII usa um byte em UTF-8. Outros caracteres Unicode podem precisar de mais. Por exemplo, `é` se torna `11000011 10101001` e `😀` ocupa quatro bytes, ou 32 bits. Um símbolo visível também pode conter vários pontos de código Unicode.
 
-Um espaço no texto é um dado e se torna `00100000`. Espaços, tabulações e quebras de linha no campo binário são separadores ignorados na decodificação.
+Um espaço no texto é um dado e se torna `00100000`. Espaços, tabulações e quebras de linha no campo binário são separadores ignorados na decodificação. Ao editar o texto, as quebras de linha CRLF e CR são normalizadas para LF.
 
 ## Por que uma sequência binária falha ao decodificar?
 

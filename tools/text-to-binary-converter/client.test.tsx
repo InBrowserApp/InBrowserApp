@@ -38,3 +38,20 @@ test("edits either field, formats bytes and clears stale output", async () => {
   expect(text).toHaveProperty("value", "A")
   expect(screen.queryByRole("alert")).toBeNull()
 })
+
+test("keeps decoded CRLF when regrouping and uses LF after a text edit", async () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Converter lang="en" messages={m} />)
+  const binary = screen.getByLabelText(m.binary)
+  const text = screen.getByLabelText(m.text)
+  fireEvent.change(binary, {
+    target: { value: "01000001 00001101 00001010 01000010" },
+  })
+  fireEvent.click(screen.getByRole("button", { name: m.compact }))
+  fireEvent.click(screen.getByRole("button", { name: m.copyText }))
+  expect(await screen.findByText(m.copied)).toBeTruthy()
+  expect(writeText).toHaveBeenCalledWith("A\r\nB")
+  fireEvent.change(text, { target: { value: "A\nBC" } })
+  expect(binary).toHaveProperty("value", "01000001 00001010 01000010 01000011")
+})

@@ -8,7 +8,7 @@ Na przykład `Hi` zmienia się w `01001000 01101001`. Pierwszy bajt to dziesięt
 
 Każdy znak ASCII zajmuje jeden bajt w UTF-8. Inne znaki Unicode mogą wymagać więcej. Na przykład `é` staje się `11000011 10101001`, a `😀` zajmuje cztery bajty, czyli 32 bity. Widoczny symbol może też zawierać kilka punktów kodowych Unicode.
 
-Spacja w tekście jest daną i staje się `00100000`. Spacje, tabulatory i znaki nowego wiersza w polu binarnym są separatorami i są pomijane podczas dekodowania.
+Spacja w tekście jest daną i staje się `00100000`. Spacje, tabulatory i znaki nowego wiersza w polu binarnym są separatorami i są pomijane podczas dekodowania. Podczas edycji tekstu znaki końca wiersza CRLF i CR są normalizowane do LF.
 
 ## Dlaczego nie można zdekodować ciągu binarnego?
 
