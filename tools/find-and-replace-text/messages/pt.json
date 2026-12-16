@@ -1,0 +1,21 @@
+{
+  "source": "Texto original",
+  "paste": "Cole seu texto aqui",
+  "example": "Testar exemplo",
+  "clear": "Limpar tudo",
+  "find": "Localizar",
+  "query": "Texto a localizar",
+  "replace": "Substituir por",
+  "remove": "Deixe vazio para excluir ocorrências",
+  "match": "Diferenciar maiúsculas de minúsculas",
+  "result": "Resultado",
+  "preview": "Digite o texto original e o que deseja localizar",
+  "matches": "Ocorrências: {count}",
+  "none": "Nenhuma ocorrência. Confira a ortografia e as maiúsculas.",
+  "deleted": "Todo o texto foi removido.",
+  "large": "A prévia é grande demais. Encurte o texto original ou a substituição.",
+  "long": "Para buscas longas, ative Diferenciar maiúsculas de minúsculas ou encurte o texto de busca.",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

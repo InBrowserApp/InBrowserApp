@@ -1,0 +1,21 @@
+{
+  "source": "Teks asal",
+  "paste": "Tampal teks anda di sini",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan semua",
+  "find": "Cari",
+  "query": "Teks untuk dicari",
+  "replace": "Ganti dengan",
+  "remove": "Biarkan kosong untuk memadam padanan",
+  "match": "Padankan huruf besar kecil",
+  "result": "Hasil",
+  "preview": "Masukkan teks asal dan teks carian",
+  "matches": "Padanan: {count}",
+  "none": "Tiada padanan. Semak ejaan dan huruf besar kecil.",
+  "deleted": "Semua teks dibuang.",
+  "large": "Pratonton terlalu besar. Pendekkan teks asal atau pengganti.",
+  "long": "Untuk carian panjang, hidupkan padanan huruf besar kecil atau pendekkan teks carian.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

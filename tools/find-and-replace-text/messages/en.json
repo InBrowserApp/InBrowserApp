@@ -1,0 +1,21 @@
+{
+  "source": "Original text",
+  "paste": "Paste your text here",
+  "example": "Try example",
+  "clear": "Clear all",
+  "find": "Find",
+  "query": "Text to find",
+  "replace": "Replace with",
+  "remove": "Leave empty to delete matches",
+  "match": "Match case",
+  "result": "Result",
+  "preview": "Enter the original text and what to find",
+  "matches": "Matches: {count}",
+  "none": "No matches. Check spelling and case.",
+  "deleted": "All text removed.",
+  "large": "The preview is too large. Shorten the original text or the replacement.",
+  "long": "For long searches, turn on Match case or shorten the search text.",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

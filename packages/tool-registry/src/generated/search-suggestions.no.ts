@@ -1418,6 +1418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "final-grade-calculator",
   },
   {
+    category: "text",
+    name: "Finn og erstatt tekst",
+    slug: "find-and-replace-text",
+  },
+  {
     category: "3d-cad",
     name: "Malgenerator for kasser med fingerskjøter",
     slug: "finger-joint-box-generator",

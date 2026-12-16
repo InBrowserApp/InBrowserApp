@@ -1,0 +1,21 @@
+{
+  "source": "Özgün metin",
+  "paste": "Metninizi buraya yapıştırın",
+  "example": "Örneği dene",
+  "clear": "Tümünü temizle",
+  "find": "Bul",
+  "query": "Aranacak metin",
+  "replace": "Şununla değiştir",
+  "remove": "Eşleşmeleri silmek için boş bırakın",
+  "match": "Büyük küçük harf duyarlı",
+  "result": "Sonuç",
+  "preview": "Özgün metni ve aranacak ifadeyi girin",
+  "matches": "Eşleşmeler: {count}",
+  "none": "Eşleşme yok. Yazımı ve harflerin büyüklüğünü kontrol edin.",
+  "deleted": "Tüm metin kaldırıldı.",
+  "large": "Önizleme çok büyük. Özgün metni veya değiştirme metnini kısaltın.",
+  "long": "Uzun aramalarda Büyük küçük harf duyarlı seçeneğini açın veya arama metnini kısaltın.",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

@@ -1,0 +1,21 @@
+{
+  "source": "Teks asli",
+  "paste": "Tempel teks di sini",
+  "example": "Coba contoh",
+  "clear": "Hapus semua",
+  "find": "Cari",
+  "query": "Teks yang dicari",
+  "replace": "Ganti dengan",
+  "remove": "Kosongkan untuk menghapus kecocokan",
+  "match": "Cocokkan huruf besar kecil",
+  "result": "Hasil",
+  "preview": "Masukkan teks asli dan yang dicari",
+  "matches": "Kecocokan: {count}",
+  "none": "Tidak ada kecocokan. Periksa ejaan dan huruf besar kecil.",
+  "deleted": "Semua teks dihapus.",
+  "large": "Pratinjau terlalu besar. Persingkat teks asli atau pengganti.",
+  "long": "Untuk pencarian panjang, aktifkan pencocokan huruf besar kecil atau persingkat teks pencarian.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

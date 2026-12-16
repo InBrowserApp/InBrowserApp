@@ -1,0 +1,21 @@
+{
+  "source": "Ursprunglig text",
+  "paste": "Klistra in texten här",
+  "example": "Prova exempel",
+  "clear": "Rensa allt",
+  "find": "Sök",
+  "query": "Text att söka efter",
+  "replace": "Ersätt med",
+  "remove": "Lämna tomt för att ta bort träffar",
+  "match": "Matcha skiftläge",
+  "result": "Resultat",
+  "preview": "Ange ursprungstext och söktext",
+  "matches": "Träffar: {count}",
+  "none": "Inga träffar. Kontrollera stavning och skiftläge.",
+  "deleted": "All text har tagits bort.",
+  "large": "Förhandsvisningen är för stor. Förkorta ursprungstexten eller ersättningen.",
+  "long": "För långa sökningar, aktivera Matcha skiftläge eller förkorta söktexten.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

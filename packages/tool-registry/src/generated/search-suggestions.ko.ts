@@ -1418,6 +1418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "final-grade-calculator",
   },
   {
+    category: "text",
+    name: "텍스트 찾기 및 바꾸기",
+    slug: "find-and-replace-text",
+  },
+  {
     category: "3d-cad",
     name: "핑거 조인트 상자 생성기",
     slug: "finger-joint-box-generator",

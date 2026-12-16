@@ -1,0 +1,21 @@
+{
+  "source": "Originaltext",
+  "paste": "Füge deinen Text hier ein",
+  "example": "Beispiel ausprobieren",
+  "clear": "Alles löschen",
+  "find": "Suchen",
+  "query": "Suchtext",
+  "replace": "Ersetzen durch",
+  "remove": "Leer lassen, um Treffer zu löschen",
+  "match": "Groß-/Kleinschreibung beachten",
+  "result": "Ergebnis",
+  "preview": "Gib den Originaltext und den Suchtext ein",
+  "matches": "Treffer: {count}",
+  "none": "Keine Treffer. Prüfe Schreibweise und Groß-/Kleinschreibung.",
+  "deleted": "Gesamter Text entfernt.",
+  "large": "Die Vorschau ist zu groß. Kürze den Originaltext oder die Ersetzung.",
+  "long": "Aktiviere bei langen Suchtexten die Beachtung der Groß-/Kleinschreibung oder kürze den Suchtext.",
+  "copy": "Ergebnis kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

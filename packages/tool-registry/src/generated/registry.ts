@@ -37495,6 +37495,138 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["weighted-average-calculator", "percentage-calculator"],
   },
   {
+    slug: "find-and-replace-text",
+    category: "text",
+    icon: "search",
+    tags: [
+      "find and replace",
+      "search and replace",
+      "replace all",
+      "remove text",
+      "multiline",
+      "literal text",
+    ],
+    locales: {
+      ar: {
+        name: "بحث واستبدال النص",
+        description:
+          "استبدل كل ظهور لكلمة أو عبارة أو كتلة نصية. طابق حالة الأحرف وأزل النص غير المرغوب وانسخ النتيجة المباشرة. يبقى النص في متصفحك.",
+      },
+      de: {
+        name: "Text suchen und ersetzen",
+        description:
+          "Ersetze alle Vorkommen eines Wortes, Ausdrucks oder Textblocks online. Beachte Groß- und Kleinschreibung, entferne unerwünschten Text und kopiere das Live-Ergebnis. Dein Text bleibt im Browser.",
+      },
+      en: {
+        name: "Find and Replace Text",
+        description:
+          "Replace every occurrence of a word, phrase or block of text online. Match case, remove unwanted text and copy the live result. Your text stays in your browser.",
+      },
+      es: {
+        name: "Buscar y reemplazar texto",
+        description:
+          "Reemplaza todas las apariciones de una palabra, frase o bloque de texto online. Distingue mayúsculas, elimina texto no deseado y copia el resultado en directo. Tu texto permanece en el navegador.",
+      },
+      fr: {
+        name: "Rechercher et remplacer du texte",
+        description:
+          "Remplacez toutes les occurrences d’un mot, d’une phrase ou d’un bloc de texte en ligne. Respectez la casse, supprimez le texte indésirable et copiez le résultat en direct. Votre texte reste dans votre navigateur.",
+      },
+      he: {
+        name: "חיפוש והחלפת טקסט",
+        description:
+          "החליפו כל מופע של מילה, ביטוי או קטע טקסט. התאימו רישיות, הסירו טקסט לא רצוי והעתיקו את התוצאה המתעדכנת. הטקסט נשאר בדפדפן.",
+      },
+      hi: {
+        name: "टेक्स्ट ढूँढ़ें और बदलें",
+        description:
+          "किसी शब्द, वाक्यांश या टेक्स्ट खंड की हर आवृत्ति बदलें। अक्षरों का केस मिलाएँ, अवांछित टेक्स्ट हटाएँ और लाइव परिणाम कॉपी करें। टेक्स्ट ब्राउज़र में रहता है।",
+      },
+      id: {
+        name: "Cari dan Ganti Teks",
+        description:
+          "Ganti setiap kemunculan kata, frasa, atau blok teks. Cocokkan huruf besar kecil, hapus teks yang tidak diinginkan, dan salin hasil langsung. Teks tetap di browser.",
+      },
+      it: {
+        name: "Trova e sostituisci testo",
+        description:
+          "Sostituisci tutte le occorrenze di una parola, frase o blocco di testo online. Distingui maiuscole e minuscole, rimuovi testo indesiderato e copia il risultato in tempo reale. Il testo rimane nel browser.",
+      },
+      ja: {
+        name: "テキストの検索と置換",
+        description:
+          "単語、フレーズ、複数行のテキストをまとめて置換します。大文字・小文字の区別や不要な文字の削除ができ、更新される結果をコピーできます。テキストはブラウザー内に残ります。",
+      },
+      ko: {
+        name: "텍스트 찾기 및 바꾸기",
+        description:
+          "단어, 구절 또는 여러 줄의 모든 항목을 온라인에서 바꾸세요. 대소문자를 구분하거나 불필요한 텍스트를 제거하고 실시간 결과를 복사할 수 있습니다. 텍스트는 브라우저에 남습니다.",
+      },
+      ms: {
+        name: "Cari dan Ganti Teks",
+        description:
+          "Gantikan setiap kemunculan perkataan, frasa atau blok teks. Padankan huruf besar kecil, buang teks yang tidak diingini dan salin hasil langsung. Teks kekal dalam pelayar.",
+      },
+      nl: {
+        name: "Tekst zoeken en vervangen",
+        description:
+          "Vervang online elke keer dat een woord, zinsdeel of tekstblok voorkomt. Houd rekening met hoofdletters, verwijder ongewenste tekst en kopieer het directe resultaat. Je tekst blijft in je browser.",
+      },
+      no: {
+        name: "Finn og erstatt tekst",
+        description:
+          "Erstatt alle forekomster av et ord, en frase eller en tekstblokk på nett. Skill mellom store og små bokstaver, fjern uønsket tekst og kopier resultatet direkte. Teksten blir i nettleseren.",
+      },
+      pl: {
+        name: "Znajdź i zamień tekst",
+        description:
+          "Zamień wszystkie wystąpienia słowa, frazy lub bloku tekstu online. Uwzględnij wielkość liter, usuń niechciany tekst i skopiuj wynik na żywo. Tekst pozostaje w przeglądarce.",
+      },
+      pt: {
+        name: "Localizar e substituir texto",
+        description:
+          "Substitua todas as ocorrências de uma palavra, frase ou bloco de texto online. Diferencie maiúsculas de minúsculas, remova texto indesejado e copie o resultado em tempo real. Seu texto permanece no navegador.",
+      },
+      ru: {
+        name: "Поиск и замена текста",
+        description:
+          "Заменяйте все вхождения слова, фразы или блока текста онлайн. Учитывайте регистр, удаляйте ненужный текст и копируйте результат сразу. Текст остаётся в браузере.",
+      },
+      sv: {
+        name: "Sök och ersätt text",
+        description:
+          "Ersätt alla förekomster av ett ord, en fras eller ett textblock online. Skilj på stora och små bokstäver, ta bort oönskad text och kopiera resultatet direkt. Texten stannar i webbläsaren.",
+      },
+      th: {
+        name: "ค้นหาและแทนที่ข้อความ",
+        description:
+          "แทนที่คำ วลี หรือข้อความหลายบรรทัดทุกตำแหน่งออนไลน์ เลือกแยกตัวพิมพ์เล็กใหญ่ ลบข้อความที่ไม่ต้องการ และคัดลอกผลลัพธ์ที่อัปเดตทันที ข้อความอยู่ในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "Metinde Bul ve Değiştir",
+        description:
+          "Bir kelimenin, ifadenin veya metin bloğunun tüm eşleşmelerini çevrimiçi değiştirin. Büyük küçük harfleri eşleştirin, istenmeyen metni kaldırın ve anlık sonucu kopyalayın. Metniniz tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Tìm và thay thế văn bản",
+        description:
+          "Thay mọi lần xuất hiện của từ, cụm từ hoặc khối văn bản trực tuyến. Phân biệt chữ hoa thường, xóa nội dung không cần và sao chép kết quả trực tiếp. Văn bản ở lại trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "查找和替换文本",
+        description:
+          "在线替换所有出现的单词、短语或文本块。可区分大小写、删除不需要的文本并复制实时结果。文本留在浏览器中。",
+      },
+      "zh-TW": {
+        name: "尋找與取代文字",
+        description:
+          "在線上取代所有出現的單字、片語或文字區塊。可區分大小寫、移除不需要的文字並複製即時結果。文字留在瀏覽器中。",
+      },
+    },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: ["regex-tester-replacer", "text-diff", "add-prefix-suffix"],
+  },
+  {
     slug: "finger-joint-box-generator",
     category: "3d-cad",
     icon: "box",
@@ -158706,6 +158838,138 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["numeric-calculations", "data-statistics"],
     relatedTools: ["weighted-average-calculator", "percentage-calculator"],
+  },
+  "find-and-replace-text": {
+    slug: "find-and-replace-text",
+    category: "text",
+    icon: "search",
+    tags: [
+      "find and replace",
+      "search and replace",
+      "replace all",
+      "remove text",
+      "multiline",
+      "literal text",
+    ],
+    locales: {
+      ar: {
+        name: "بحث واستبدال النص",
+        description:
+          "استبدل كل ظهور لكلمة أو عبارة أو كتلة نصية. طابق حالة الأحرف وأزل النص غير المرغوب وانسخ النتيجة المباشرة. يبقى النص في متصفحك.",
+      },
+      de: {
+        name: "Text suchen und ersetzen",
+        description:
+          "Ersetze alle Vorkommen eines Wortes, Ausdrucks oder Textblocks online. Beachte Groß- und Kleinschreibung, entferne unerwünschten Text und kopiere das Live-Ergebnis. Dein Text bleibt im Browser.",
+      },
+      en: {
+        name: "Find and Replace Text",
+        description:
+          "Replace every occurrence of a word, phrase or block of text online. Match case, remove unwanted text and copy the live result. Your text stays in your browser.",
+      },
+      es: {
+        name: "Buscar y reemplazar texto",
+        description:
+          "Reemplaza todas las apariciones de una palabra, frase o bloque de texto online. Distingue mayúsculas, elimina texto no deseado y copia el resultado en directo. Tu texto permanece en el navegador.",
+      },
+      fr: {
+        name: "Rechercher et remplacer du texte",
+        description:
+          "Remplacez toutes les occurrences d’un mot, d’une phrase ou d’un bloc de texte en ligne. Respectez la casse, supprimez le texte indésirable et copiez le résultat en direct. Votre texte reste dans votre navigateur.",
+      },
+      he: {
+        name: "חיפוש והחלפת טקסט",
+        description:
+          "החליפו כל מופע של מילה, ביטוי או קטע טקסט. התאימו רישיות, הסירו טקסט לא רצוי והעתיקו את התוצאה המתעדכנת. הטקסט נשאר בדפדפן.",
+      },
+      hi: {
+        name: "टेक्स्ट ढूँढ़ें और बदलें",
+        description:
+          "किसी शब्द, वाक्यांश या टेक्स्ट खंड की हर आवृत्ति बदलें। अक्षरों का केस मिलाएँ, अवांछित टेक्स्ट हटाएँ और लाइव परिणाम कॉपी करें। टेक्स्ट ब्राउज़र में रहता है।",
+      },
+      id: {
+        name: "Cari dan Ganti Teks",
+        description:
+          "Ganti setiap kemunculan kata, frasa, atau blok teks. Cocokkan huruf besar kecil, hapus teks yang tidak diinginkan, dan salin hasil langsung. Teks tetap di browser.",
+      },
+      it: {
+        name: "Trova e sostituisci testo",
+        description:
+          "Sostituisci tutte le occorrenze di una parola, frase o blocco di testo online. Distingui maiuscole e minuscole, rimuovi testo indesiderato e copia il risultato in tempo reale. Il testo rimane nel browser.",
+      },
+      ja: {
+        name: "テキストの検索と置換",
+        description:
+          "単語、フレーズ、複数行のテキストをまとめて置換します。大文字・小文字の区別や不要な文字の削除ができ、更新される結果をコピーできます。テキストはブラウザー内に残ります。",
+      },
+      ko: {
+        name: "텍스트 찾기 및 바꾸기",
+        description:
+          "단어, 구절 또는 여러 줄의 모든 항목을 온라인에서 바꾸세요. 대소문자를 구분하거나 불필요한 텍스트를 제거하고 실시간 결과를 복사할 수 있습니다. 텍스트는 브라우저에 남습니다.",
+      },
+      ms: {
+        name: "Cari dan Ganti Teks",
+        description:
+          "Gantikan setiap kemunculan perkataan, frasa atau blok teks. Padankan huruf besar kecil, buang teks yang tidak diingini dan salin hasil langsung. Teks kekal dalam pelayar.",
+      },
+      nl: {
+        name: "Tekst zoeken en vervangen",
+        description:
+          "Vervang online elke keer dat een woord, zinsdeel of tekstblok voorkomt. Houd rekening met hoofdletters, verwijder ongewenste tekst en kopieer het directe resultaat. Je tekst blijft in je browser.",
+      },
+      no: {
+        name: "Finn og erstatt tekst",
+        description:
+          "Erstatt alle forekomster av et ord, en frase eller en tekstblokk på nett. Skill mellom store og små bokstaver, fjern uønsket tekst og kopier resultatet direkte. Teksten blir i nettleseren.",
+      },
+      pl: {
+        name: "Znajdź i zamień tekst",
+        description:
+          "Zamień wszystkie wystąpienia słowa, frazy lub bloku tekstu online. Uwzględnij wielkość liter, usuń niechciany tekst i skopiuj wynik na żywo. Tekst pozostaje w przeglądarce.",
+      },
+      pt: {
+        name: "Localizar e substituir texto",
+        description:
+          "Substitua todas as ocorrências de uma palavra, frase ou bloco de texto online. Diferencie maiúsculas de minúsculas, remova texto indesejado e copie o resultado em tempo real. Seu texto permanece no navegador.",
+      },
+      ru: {
+        name: "Поиск и замена текста",
+        description:
+          "Заменяйте все вхождения слова, фразы или блока текста онлайн. Учитывайте регистр, удаляйте ненужный текст и копируйте результат сразу. Текст остаётся в браузере.",
+      },
+      sv: {
+        name: "Sök och ersätt text",
+        description:
+          "Ersätt alla förekomster av ett ord, en fras eller ett textblock online. Skilj på stora och små bokstäver, ta bort oönskad text och kopiera resultatet direkt. Texten stannar i webbläsaren.",
+      },
+      th: {
+        name: "ค้นหาและแทนที่ข้อความ",
+        description:
+          "แทนที่คำ วลี หรือข้อความหลายบรรทัดทุกตำแหน่งออนไลน์ เลือกแยกตัวพิมพ์เล็กใหญ่ ลบข้อความที่ไม่ต้องการ และคัดลอกผลลัพธ์ที่อัปเดตทันที ข้อความอยู่ในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "Metinde Bul ve Değiştir",
+        description:
+          "Bir kelimenin, ifadenin veya metin bloğunun tüm eşleşmelerini çevrimiçi değiştirin. Büyük küçük harfleri eşleştirin, istenmeyen metni kaldırın ve anlık sonucu kopyalayın. Metniniz tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Tìm và thay thế văn bản",
+        description:
+          "Thay mọi lần xuất hiện của từ, cụm từ hoặc khối văn bản trực tuyến. Phân biệt chữ hoa thường, xóa nội dung không cần và sao chép kết quả trực tiếp. Văn bản ở lại trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "查找和替换文本",
+        description:
+          "在线替换所有出现的单词、短语或文本块。可区分大小写、删除不需要的文本并复制实时结果。文本留在浏览器中。",
+      },
+      "zh-TW": {
+        name: "尋找與取代文字",
+        description:
+          "在線上取代所有出現的單字、片語或文字區塊。可區分大小寫、移除不需要的文字並複製即時結果。文字留在瀏覽器中。",
+      },
+    },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: ["regex-tester-replacer", "text-diff", "add-prefix-suffix"],
   },
   "finger-joint-box-generator": {
     slug: "finger-joint-box-generator",
