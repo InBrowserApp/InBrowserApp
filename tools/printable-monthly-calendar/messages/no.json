@@ -1,0 +1,11 @@
+{
+  "month": "Måned",
+  "year": "År",
+  "start": "Uken starter på",
+  "paper": "Papirstørrelse",
+  "previous": "Forrige måned",
+  "next": "Neste måned",
+  "today": "Denne måneden",
+  "print": "Skriv ut eller lagre PDF",
+  "invalid": "Skriv inn et år fra 1 til 9999."
+}

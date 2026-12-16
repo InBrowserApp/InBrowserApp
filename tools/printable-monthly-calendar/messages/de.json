@@ -1,0 +1,11 @@
+{
+  "month": "Monat",
+  "year": "Jahr",
+  "start": "Wochenbeginn",
+  "paper": "Papierformat",
+  "previous": "Vorheriger Monat",
+  "next": "Nächster Monat",
+  "today": "Dieser Monat",
+  "print": "Drucken oder als PDF speichern",
+  "invalid": "Gib ein Jahr von 1 bis 9999 ein."
+}

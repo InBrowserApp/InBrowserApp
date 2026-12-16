@@ -1,0 +1,11 @@
+{
+  "month": "Bulan",
+  "year": "Tahun",
+  "start": "Minggu bermula pada",
+  "paper": "Saiz kertas",
+  "previous": "Bulan sebelumnya",
+  "next": "Bulan seterusnya",
+  "today": "Bulan ini",
+  "print": "Cetak atau simpan PDF",
+  "invalid": "Masukkan tahun dari 1 hingga 9999."
+}

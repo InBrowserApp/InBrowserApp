@@ -3333,6 +3333,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prime-factorization-calculator",
   },
   {
+    category: "time",
+    name: "可打印月历",
+    slug: "printable-monthly-calendar",
+  },
+  {
     category: "pdf",
     name: "打印机测试页生成器",
     slug: "printer-test-page-generator",

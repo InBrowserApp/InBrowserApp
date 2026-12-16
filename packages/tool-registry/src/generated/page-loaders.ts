@@ -822,6 +822,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "prettier-code-formatter": () => import("@tool/prettier-code-formatter/page"),
   "prime-factorization-calculator": () =>
     import("@tool/prime-factorization-calculator/page"),
+  "printable-monthly-calendar": () =>
+    import("@tool/printable-monthly-calendar/page"),
   "printer-test-page-generator": () =>
     import("@tool/printer-test-page-generator/page"),
   "probability-distribution-calculator": () =>

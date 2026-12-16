@@ -85986,6 +85986,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "printable-monthly-calendar",
+    category: "time",
+    secondaryCategories: ["pdf"],
+    icon: "calendar-days",
+    tags: [
+      "printable calendar",
+      "blank calendar",
+      "monthly planner",
+      "calendar maker",
+      "month grid",
+      "A4",
+      "US Letter",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "تقويم شهري للطباعة",
+        description:
+          "أنشئ تقويمًا شهريًا فارغًا بمساحة للملاحظات المكتوبة. اختر الشهر والسنة وأول أيام الأسبوع، ثم اطبع على A4 أو US Letter أو احفظ PDF.",
+      },
+      de: {
+        name: "Monatskalender zum Ausdrucken",
+        description:
+          "Erstelle einen leeren Monatskalender mit Platz für handschriftliche Notizen. Wähle Monat, Jahr und Wochenbeginn und drucke auf A4 oder US Letter oder speichere als PDF.",
+      },
+      en: {
+        name: "Printable Monthly Calendar",
+        description:
+          "Make a blank monthly calendar with space for handwritten notes. Choose the month, year and first day of the week, then print on A4 or US Letter or save as PDF.",
+      },
+      es: {
+        name: "Calendario mensual para imprimir",
+        description:
+          "Crea un calendario mensual en blanco con espacio para notas manuscritas. Elige mes, año y primer día de la semana y luego imprime en A4 o Carta estadounidense o guarda como PDF.",
+      },
+      fr: {
+        name: "Calendrier mensuel à imprimer",
+        description:
+          "Créez un calendrier mensuel vierge avec de la place pour des notes manuscrites. Choisissez le mois, l’année et le premier jour de la semaine, puis imprimez sur A4 ou US Letter ou enregistrez en PDF.",
+      },
+      he: {
+        name: "לוח שנה חודשי להדפסה",
+        description:
+          "צרו לוח שנה חודשי ריק עם מקום להערות בכתב יד. בחרו חודש, שנה ויום ראשון בשבוע, והדפיסו על A4 או US Letter או שמרו כ־PDF.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य मासिक कैलेंडर",
+        description:
+          "हाथ से नोट लिखने की जगह वाला खाली मासिक कैलेंडर बनाएँ। महीना, वर्ष और सप्ताह का पहला दिन चुनें, फिर A4 या US Letter पर प्रिंट करें या PDF सहेजें।",
+      },
+      id: {
+        name: "Kalender Bulanan Siap Cetak",
+        description:
+          "Buat kalender bulanan kosong dengan ruang catatan tulisan tangan. Pilih bulan, tahun, dan awal minggu, lalu cetak pada A4 atau US Letter atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Calendario mensile da stampare",
+        description:
+          "Crea un calendario mensile vuoto con spazio per appunti scritti a mano. Scegli mese, anno e primo giorno della settimana, poi stampa su A4 o US Letter oppure salva in PDF.",
+      },
+      ja: {
+        name: "印刷用月間カレンダー",
+        description:
+          "手書きのメモ欄がある空白の月間カレンダーを作成します。年月と週の開始曜日を選び、A4またはUS Letterに印刷するかPDFで保存できます。",
+      },
+      ko: {
+        name: "인쇄용 월간 달력",
+        description:
+          "손으로 메모할 공간이 있는 빈 월간 달력을 만드세요. 월, 연도와 한 주의 시작 요일을 선택해 A4 또는 US Letter에 인쇄하거나 PDF로 저장합니다.",
+      },
+      ms: {
+        name: "Kalendar Bulanan Boleh Cetak",
+        description:
+          "Buat kalendar bulanan kosong dengan ruang untuk nota tulisan tangan. Pilih bulan, tahun dan hari pertama minggu, kemudian cetak pada A4 atau US Letter atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Maandkalender om af te drukken",
+        description:
+          "Maak een lege maandkalender met ruimte voor handgeschreven notities. Kies maand, jaar en eerste dag van de week en druk af op A4 of US Letter of sla op als pdf.",
+      },
+      no: {
+        name: "Månedskalender til utskrift",
+        description:
+          "Lag en tom månedskalender med plass til håndskrevne notater. Velg måned, år og første ukedag, og skriv ut på A4 eller US Letter eller lagre som PDF.",
+      },
+      pl: {
+        name: "Kalendarz miesięczny do druku",
+        description:
+          "Utwórz pusty kalendarz miesięczny z miejscem na odręczne notatki. Wybierz miesiąc, rok i pierwszy dzień tygodnia, a następnie wydrukuj na A4 lub US Letter albo zapisz jako PDF.",
+      },
+      pt: {
+        name: "Calendário mensal para imprimir",
+        description:
+          "Crie um calendário mensal em branco com espaço para notas manuscritas. Escolha mês, ano e primeiro dia da semana e imprima em A4 ou Carta dos EUA ou salve em PDF.",
+      },
+      ru: {
+        name: "Месячный календарь для печати",
+        description:
+          "Создайте пустой месячный календарь с местом для заметок от руки. Выберите месяц, год и первый день недели, затем распечатайте на A4 или US Letter либо сохраните в PDF.",
+      },
+      sv: {
+        name: "Månadskalender att skriva ut",
+        description:
+          "Skapa en tom månadskalender med plats för handskrivna anteckningar. Välj månad, år och första veckodag och skriv ut på A4 eller US Letter eller spara som PDF.",
+      },
+      th: {
+        name: "ปฏิทินรายเดือนสำหรับพิมพ์",
+        description:
+          "สร้างปฏิทินรายเดือนเปล่าพร้อมพื้นที่เขียนบันทึก เลือกเดือน ปี และวันแรกของสัปดาห์ แล้วพิมพ์บน A4 หรือ US Letter หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Yazdırılabilir Aylık Takvim",
+        description:
+          "El yazısı notlar için alan içeren boş bir aylık takvim oluşturun. Ayı, yılı ve haftanın ilk gününü seçin; A4 veya US Letter üzerine yazdırın ya da PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Lịch tháng có thể in",
+        description:
+          "Tạo lịch tháng trống có chỗ ghi chú bằng tay. Chọn tháng, năm và ngày bắt đầu tuần, rồi in trên A4 hoặc US Letter hoặc lưu thành PDF.",
+      },
+      "zh-CN": {
+        name: "可打印月历",
+        description:
+          "制作留有手写空间的空白月历。选择月份、年份和每周起始日，然后在 A4 或 US Letter 上打印或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印月曆",
+        description:
+          "製作留有手寫空間的空白月曆。選擇月份、年份和每週起始日，然後在 A4 或 US Letter 上列印或儲存為 PDF。",
+      },
+    },
+  },
+  {
     slug: "printer-test-page-generator",
     category: "pdf",
     secondaryCategories: ["device"],
