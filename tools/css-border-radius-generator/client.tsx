@@ -23,7 +23,9 @@ export default function CssBorderRadiusGenerator({
       linked ? Array<number>(4).fill(a[0]!) : a.slice(0, 1)
     setShape({ unit, x: resize(x), y: y && resize(y) })
   }
-  function sliders(axis: "x" | "y", values: number[]) {
+  function sliders(axis: "x" | "y") {
+    const values = shape[axis]
+    if (!values) return null
     const title = axis === "x" ? m.horizontal : m.vertical
     const labels = linked ? [m.all] : [m.tl, m.tr, m.br, m.bl]
     return (
@@ -146,8 +148,8 @@ export default function CssBorderRadiusGenerator({
           {m.separate}
         </label>
         <div className={y ? "grid grid-cols-2 gap-4" : "grid"}>
-          {sliders("x", x)}
-          {y && sliders("y", y)}
+          {sliders("x")}
+          {sliders("y")}
         </div>
       </fieldset>
     </div>
