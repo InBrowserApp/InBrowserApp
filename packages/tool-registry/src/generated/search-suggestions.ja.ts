@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "loan-amortization-calculator",
   },
   {
+    category: "finance",
+    name: "ローン完済期間計算機",
+    slug: "loan-payoff-calculator",
+  },
+  {
     category: "web",
     name: "ローカルフォントカタログ",
     slug: "local-font-book",

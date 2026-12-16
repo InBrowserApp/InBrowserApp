@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "loan-amortization-calculator",
   },
   {
+    category: "finance",
+    name: "Kredi Borcu Kapatma Hesaplayıcı",
+    slug: "loan-payoff-calculator",
+  },
+  {
     category: "web",
     name: "Yerel Yazı Tipi Kataloğu",
     slug: "local-font-book",

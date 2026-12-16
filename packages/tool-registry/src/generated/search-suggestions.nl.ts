@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "loan-amortization-calculator",
   },
   {
+    category: "finance",
+    name: "Lening vervroegd aflossen calculator",
+    slug: "loan-payoff-calculator",
+  },
+  {
     category: "web",
     name: "Lokale lettertypecatalogus",
     slug: "local-font-book",

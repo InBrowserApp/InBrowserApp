@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "loan-amortization-calculator",
   },
   {
+    category: "finance",
+    name: "Calculateur de remboursement anticipé de prêt",
+    slug: "loan-payoff-calculator",
+  },
+  {
     category: "web",
     name: "Catalogue des polices locales",
     slug: "local-font-book",

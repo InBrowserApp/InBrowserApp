@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "loan-amortization-calculator",
   },
   {
+    category: "finance",
+    name: "Rechner für Sondertilgungen",
+    slug: "loan-payoff-calculator",
+  },
+  {
     category: "web",
     name: "Lokales Schriftartenbuch",
     slug: "local-font-book",

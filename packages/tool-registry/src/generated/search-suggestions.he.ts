@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "loan-amortization-calculator",
   },
   {
+    category: "finance",
+    name: "מחשבון סילוק הלוואה",
+    slug: "loan-payoff-calculator",
+  },
+  {
     category: "web",
     name: "קטלוג גופנים מקומיים",
     slug: "local-font-book",

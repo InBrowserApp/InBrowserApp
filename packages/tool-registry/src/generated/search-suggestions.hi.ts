@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "loan-amortization-calculator",
   },
   {
+    category: "finance",
+    name: "लोन जल्दी चुकाने का कैलकुलेटर",
+    slug: "loan-payoff-calculator",
+  },
+  {
     category: "web",
     name: "लोकल फ़ॉन्ट कैटलॉग",
     slug: "local-font-book",

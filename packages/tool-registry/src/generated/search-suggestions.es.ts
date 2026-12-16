@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "loan-amortization-calculator",
   },
   {
+    category: "finance",
+    name: "Calculadora de liquidación de préstamos",
+    slug: "loan-payoff-calculator",
+  },
+  {
     category: "web",
     name: "Catálogo de fuentes locales",
     slug: "local-font-book",

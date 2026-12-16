@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "loan-amortization-calculator",
   },
   {
+    category: "finance",
+    name: "Calcolatore di estinzione del prestito",
+    slug: "loan-payoff-calculator",
+  },
+  {
     category: "web",
     name: "Catalogo dei font locali",
     slug: "local-font-book",

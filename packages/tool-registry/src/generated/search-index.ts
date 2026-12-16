@@ -62319,6 +62319,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "loan-payoff-calculator",
+    category: "finance",
+    icon: "landmark",
+    tags: [
+      "loan payoff",
+      "early repayment",
+      "extra monthly payment",
+      "debt payoff",
+      "loan repayment",
+      "interest savings",
+      "overpayment",
+      "remaining loan term",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة السداد المبكر للقرض",
+        description:
+          "اعرف عدد الأشهر المتبقية لسداد قرضك. قارن دفعتك الحالية بالدفعات الشهرية الإضافية لمعرفة الفائدة والوقت الموفرين والدفعة الأخيرة.",
+      },
+      de: {
+        name: "Rechner für Sondertilgungen",
+        description:
+          "Berechne, wie viele Monate dein Kredit noch läuft. Vergleiche deine aktuelle Rate mit monatlichen Sonderzahlungen und sieh gesparte Zinsen, Zeit und Schlussrate.",
+      },
+      en: {
+        name: "Loan Payoff Calculator",
+        description:
+          "Find how many months remain on your loan. Compare your current payment with extra monthly payments to see interest saved, time saved and the final payment.",
+      },
+      es: {
+        name: "Calculadora de liquidación de préstamos",
+        description:
+          "Calcula cuántos meses faltan para liquidar tu préstamo. Compara tu pago actual con pagos mensuales adicionales y consulta el ahorro en intereses, el tiempo ahorrado y el pago final.",
+      },
+      fr: {
+        name: "Calculateur de remboursement anticipé de prêt",
+        description:
+          "Estimez le nombre de mois restants de votre prêt. Comparez votre mensualité actuelle à des versements supplémentaires pour voir les intérêts et le temps économisés ainsi que le dernier paiement.",
+      },
+      he: {
+        name: "מחשבון סילוק הלוואה",
+        description:
+          "גלו כמה חודשים נותרו להלוואה. השוו את התשלום הנוכחי לתוספת חודשית וראו חיסכון בריבית ובזמן ואת התשלום האחרון.",
+      },
+      hi: {
+        name: "लोन जल्दी चुकाने का कैलकुलेटर",
+        description:
+          "ऋण चुकाने में बचे महीने जानें। वर्तमान भुगतान की अतिरिक्त मासिक भुगतान से तुलना करके बचा ब्याज, समय और अंतिम भुगतान देखें।",
+      },
+      id: {
+        name: "Kalkulator Pelunasan Pinjaman",
+        description:
+          "Ketahui sisa bulan untuk melunasi pinjaman. Bandingkan pembayaran saat ini dengan tambahan bulanan untuk melihat penghematan bunga, waktu, dan pembayaran terakhir.",
+      },
+      it: {
+        name: "Calcolatore di estinzione del prestito",
+        description:
+          "Scopri quanti mesi restano per estinguere il prestito. Confronta la rata attuale con versamenti mensili extra per vedere interessi e tempo risparmiati e rata finale.",
+      },
+      ja: {
+        name: "ローン完済期間計算機",
+        description:
+          "ローンの完済までの月数を求めます。現在の返済額と毎月の追加返済を比較し、節約できる利息、短縮期間、最終返済額を確認できます。",
+      },
+      ko: {
+        name: "대출 완납 계산기",
+        description:
+          "대출을 갚는 데 남은 개월 수를 구하세요. 현재 납입액과 매월 추가 납입을 비교해 절약 이자, 단축 기간과 마지막 납입액을 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Pelunasan Pinjaman",
+        description:
+          "Ketahui baki bulan untuk melunaskan pinjaman. Bandingkan bayaran semasa dengan bayaran tambahan bulanan untuk melihat faedah dan masa dijimatkan serta bayaran akhir.",
+      },
+      nl: {
+        name: "Lening vervroegd aflossen calculator",
+        description:
+          "Bereken hoeveel maanden je lening nog loopt. Vergelijk je huidige betaling met extra maandelijkse aflossingen en bekijk bespaarde rente, tijd en de laatste betaling.",
+      },
+      no: {
+        name: "Kalkulator for nedbetaling av lån",
+        description:
+          "Finn hvor mange måneder som gjenstår på lånet. Sammenlign dagens betaling med ekstra månedlige innbetalinger og se sparte renter, spart tid og siste betaling.",
+      },
+      pl: {
+        name: "Kalkulator wcześniejszej spłaty kredytu",
+        description:
+          "Sprawdź, ile miesięcy pozostało do spłaty kredytu. Porównaj obecną ratę z dodatkowymi wpłatami i zobacz oszczędność odsetek, czasu oraz ostatnią płatność.",
+      },
+      pt: {
+        name: "Calculadora de quitação de empréstimo",
+        description:
+          "Descubra quantos meses faltam para quitar seu empréstimo. Compare a parcela atual com pagamentos extras mensais para ver juros e tempo economizados e o pagamento final.",
+      },
+      ru: {
+        name: "Калькулятор досрочного погашения кредита",
+        description:
+          "Узнайте, сколько месяцев осталось платить по кредиту. Сравните текущий платёж с дополнительными ежемесячными взносами и посмотрите экономию процентов, времени и последний платёж.",
+      },
+      sv: {
+        name: "Kalkylator för återbetalning av lån",
+        description:
+          "Se hur många månader som återstår på lånet. Jämför din nuvarande betalning med extra månadsbetalningar och se sparad ränta, sparad tid och slutbetalningen.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาปิดหนี้เงินกู้",
+        description:
+          "หาจำนวนเดือนที่เหลือจนปิดหนี้ เปรียบเทียบยอดจ่ายปัจจุบันกับการจ่ายเพิ่มรายเดือนเพื่อดูดอกเบี้ยและเวลาที่ประหยัด รวมถึงยอดงวดสุดท้าย",
+      },
+      tr: {
+        name: "Kredi Borcu Kapatma Hesaplayıcı",
+        description:
+          "Kredinizi kapatmanıza kaç ay kaldığını bulun. Faiz ve zaman tasarrufunu ve son ödemeyi görmek için mevcut ödemenizi aylık ek ödemelerle karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính thời gian trả hết khoản vay",
+        description:
+          "Tìm số tháng còn lại để trả hết khoản vay. So sánh khoản trả hiện tại với khoản trả thêm hàng tháng để xem lãi và thời gian tiết kiệm cùng khoản trả cuối.",
+      },
+      "zh-CN": {
+        name: "贷款提前还款计算器",
+        description:
+          "计算贷款还需多少个月还清。比较当前月供和每月额外还款，查看节省的利息、时间及最后一期还款。",
+      },
+      "zh-TW": {
+        name: "貸款提前還款試算",
+        description:
+          "計算貸款還需多少個月還清。比較目前月付和每月額外還款，查看節省的利息、時間及最後一期還款。",
+      },
+    },
+  },
+  {
     slug: "local-font-book",
     category: "web",
     icon: "globe",

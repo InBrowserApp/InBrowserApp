@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "loan-amortization-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator for nedbetaling av lån",
+    slug: "loan-payoff-calculator",
+  },
+  {
     category: "web",
     name: "Katalog over lokale fonter",
     slug: "local-font-book",
