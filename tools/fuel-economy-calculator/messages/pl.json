@@ -20,5 +20,6 @@
   "order": "Stan końcowy musi być wyższy od początkowego.",
   "copy": "Kopiuj wyniki",
   "copied": "Skopiowano",
-  "failed": "Nie udało się skopiować"
+  "failed": "Nie udało się skopiować",
+  "fuelFormat": "Wpisz dodatnią ilość bez separatorów tysięcy, na przykład {amount}."
 }

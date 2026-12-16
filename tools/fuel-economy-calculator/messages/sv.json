@@ -20,5 +20,6 @@
   "order": "Slutvärdet måste vara högre än startvärdet.",
   "copy": "Kopiera resultat",
   "copied": "Kopierat",
-  "failed": "Kopiering misslyckades"
+  "failed": "Kopiering misslyckades",
+  "fuelFormat": "Ange ett positivt belopp utan tusentalsavgränsare, till exempel {amount}."
 }

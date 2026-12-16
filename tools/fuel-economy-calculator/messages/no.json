@@ -20,5 +20,6 @@
   "order": "Sluttstanden må være høyere enn startstanden.",
   "copy": "Kopier resultater",
   "copied": "Kopiert",
-  "failed": "Kopiering mislyktes"
+  "failed": "Kopiering mislyktes",
+  "fuelFormat": "Skriv inn et positivt beløp uten tusenskilletegn, for eksempel {amount}."
 }

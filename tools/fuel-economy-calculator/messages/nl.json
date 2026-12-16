@@ -20,5 +20,6 @@
   "order": "De eindstand moet hoger zijn dan de beginstand.",
   "copy": "Resultaten kopiëren",
   "copied": "Gekopieerd",
-  "failed": "Kopiëren mislukt"
+  "failed": "Kopiëren mislukt",
+  "fuelFormat": "Voer een positief bedrag zonder duizendtalscheidingstekens in, bijvoorbeeld {amount}."
 }

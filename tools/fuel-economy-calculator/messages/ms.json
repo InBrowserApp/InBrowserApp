@@ -20,5 +20,6 @@
   "order": "Bacaan akhir mesti lebih tinggi daripada bacaan awal.",
   "copy": "Salin hasil",
   "copied": "Disalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "fuelFormat": "Masukkan amaun positif tanpa pemisah ribu, contohnya {amount}."
 }

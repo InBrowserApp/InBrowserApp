@@ -1,19 +1,7 @@
 import { expect, test } from "vitest"
-import { calculate, type Trip } from "./economy"
+import { calculate, example, type Trip } from "./economy"
 const drive = (values: Partial<Trip> = {}, lang = "en") =>
-  calculate(
-    {
-      mode: "trip",
-      trip: "500",
-      start: "12000",
-      end: "12500",
-      distanceUnit: "km",
-      fuel: "40",
-      fuelUnit: "L",
-      ...values,
-    },
-    lang
-  )
+  calculate({ ...example, ...values }, lang)
 
 test("matches a full tank and keeps imperial and US gallons distinct", () => {
   expect(drive().result).toEqual({
@@ -81,4 +69,11 @@ test("does not round a positive consumption to zero", () => {
   expect(drive({ trip: "1000000000000", fuel: "1" }).result?.consumption).toBe(
     "1.0000e-10"
   )
+})
+
+test("never treats a three-place pump decimal as a grouped integer", () => {
+  expect(drive({ fuel: "34.567" }, "de").errors.fuel).toBe("fuelFormat")
+  expect(drive({ fuel: "34,567" }, "en").errors.fuel).toBe("fuelFormat")
+  expect(drive({ fuel: "34,567" }, "de").result?.consumption).toBe("6,91")
+  expect(drive({ fuel: "34.567" }, "en").result?.consumption).toBe("6.91")
 })

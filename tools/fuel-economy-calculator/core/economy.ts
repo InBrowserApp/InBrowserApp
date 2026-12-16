@@ -16,9 +16,20 @@ export type Trip = Record<Field, string> & {
   fuelUnit: keyof typeof liters
 }
 
+export const example: Trip = {
+  trip: "500",
+  start: "12000",
+  end: "12500",
+  fuel: "40",
+  distanceUnit: "km",
+  fuelUnit: "L",
+  mode: "trip",
+}
+
 export function calculate(input: Trip, lang: string) {
-  const errors: Partial<Record<Field, "positive" | "nonnegative" | "order">> =
-    {}
+  const errors: Partial<
+    Record<Field, "positive" | "nonnegative" | "order" | "fuelFormat">
+  > = {}
   function read(k: Field) {
     const text = input[k]
       .trim()
@@ -27,10 +38,15 @@ export function calculate(input: Trip, lang: string) {
     const parsed =
       text.length > 32 || /[eE]/.test(text)
         ? null
-        : parseDecimalText(text, lang)
+        : parseDecimalText(text, lang, { allowGrouping: k !== "fuel" })
     const n = parsed?.kind === "valid" ? new Amount(parsed.value) : null
     if (!n || n.lt(0) || (k !== "start" && n.isZero())) {
-      errors[k] = k === "start" ? "nonnegative" : "positive"
+      errors[k] =
+        !n && k === "fuel"
+          ? "fuelFormat"
+          : k === "start"
+            ? "nonnegative"
+            : "positive"
       return
     }
     return n

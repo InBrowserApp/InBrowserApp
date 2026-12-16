@@ -20,5 +20,6 @@
   "order": "Bitiş değeri başlangıç değerinden büyük olmalıdır.",
   "copy": "Sonuçları kopyala",
   "copied": "Kopyalandı",
-  "failed": "Kopyalama başarısız"
+  "failed": "Kopyalama başarısız",
+  "fuelFormat": "Binlik ayırıcı kullanmadan pozitif bir miktar girin, örneğin {amount}."
 }

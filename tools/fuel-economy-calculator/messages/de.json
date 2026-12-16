@@ -20,5 +20,6 @@
   "order": "Der Endstand muss höher als der Anfangsstand sein.",
   "copy": "Ergebnisse kopieren",
   "copied": "Kopiert",
-  "failed": "Kopieren fehlgeschlagen"
+  "failed": "Kopieren fehlgeschlagen",
+  "fuelFormat": "Gib einen positiven Betrag ohne Tausendertrennzeichen ein, zum Beispiel {amount}."
 }

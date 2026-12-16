@@ -4,19 +4,10 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
-import { calculate, units, type Trip, type Field } from "./core/economy"
+import { calculate, units, example, type Field } from "./core/economy"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 
-const example: Trip = {
-  trip: "500",
-  start: "12000",
-  end: "12500",
-  fuel: "40",
-  distanceUnit: "km",
-  fuelUnit: "L",
-  mode: "trip",
-}
 const blank = { trip: "", start: "", end: "", fuel: "" }
 
 export default function FuelEconomyCalculator({
@@ -35,16 +26,15 @@ export default function FuelEconomyCalculator({
   const empty =
     !input.fuel && (direct ? !input.trip : !input.start && !input.end)
   const { errors, result } = calculate(input, lang)
-  const labels = {
-    consumption: "L/100 km",
-    efficiency: "km/L",
-    us: m.us,
-    uk: m.uk,
-    distance: m.distance,
-  }
-  const rows = ["consumption", "efficiency", "us", "uk", "distance"] as const
+  const rows = [
+    ["consumption", "L/100 km"],
+    ["efficiency", "km/L"],
+    ["us", m.us],
+    ["uk", m.uk],
+    ["distance", m.distance],
+  ] as const
   const copy = result
-    ? rows.map((k) => labels[k] + " — " + result[k]).join("\n")
+    ? rows.map(([k, label]) => label + " — " + result[k]).join("\n")
     : ""
   function field(k: Field) {
     const unit = k === "fuel" ? "fuelUnit" : "distanceUnit"
@@ -88,7 +78,7 @@ export default function FuelEconomyCalculator({
             role="alert"
             className="text-sm text-destructive"
           >
-            {m[error]}
+            {m[error].replace("{amount}", (34.567).toLocaleString(lang))}
           </p>
         )}
       </div>
@@ -165,13 +155,13 @@ export default function FuelEconomyCalculator({
           />
         </div>
         <dl aria-live="polite" className="grid divide-y">
-          {rows.map((k) => (
+          {rows.map(([k, label]) => (
             <div
               className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 py-3"
               key={k}
             >
               <dt className="text-muted-foreground">
-                <bdi>{labels[k]}</bdi>
+                <bdi>{label}</bdi>
               </dt>
               <dd
                 className={

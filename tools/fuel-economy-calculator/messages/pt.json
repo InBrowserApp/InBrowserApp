@@ -20,5 +20,6 @@
   "order": "A leitura final deve ser maior que a inicial.",
   "copy": "Copiar resultados",
   "copied": "Copiado",
-  "failed": "Falha ao copiar"
+  "failed": "Falha ao copiar",
+  "fuelFormat": "Digite uma quantidade positiva sem separadores de milhar, por exemplo {amount}."
 }

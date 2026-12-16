@@ -20,5 +20,6 @@
   "order": "Le relevé final doit être supérieur au relevé initial.",
   "copy": "Copier les résultats",
   "copied": "Copié",
-  "failed": "Échec de la copie"
+  "failed": "Échec de la copie",
+  "fuelFormat": "Saisissez une quantité positive sans séparateur de milliers, par exemple {amount}."
 }

@@ -20,5 +20,6 @@
   "order": "Số kết thúc phải lớn hơn số ban đầu.",
   "copy": "Sao chép kết quả",
   "copied": "Đã sao chép",
-  "failed": "Sao chép không thành công"
+  "failed": "Sao chép không thành công",
+  "fuelFormat": "Nhập số dương không có dấu phân cách hàng nghìn, ví dụ {amount}."
 }

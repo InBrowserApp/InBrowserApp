@@ -20,5 +20,6 @@
   "order": "Angka akhir harus lebih besar daripada angka awal.",
   "copy": "Salin hasil",
   "copied": "Disalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "fuelFormat": "Masukkan jumlah positif tanpa pemisah ribuan, misalnya {amount}."
 }

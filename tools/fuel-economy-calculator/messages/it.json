@@ -20,5 +20,6 @@
   "order": "La lettura finale deve essere maggiore di quella iniziale.",
   "copy": "Copia risultati",
   "copied": "Copiato",
-  "failed": "Copia non riuscita"
+  "failed": "Copia non riuscita",
+  "fuelFormat": "Inserisci una quantità positiva senza separatori delle migliaia, per esempio {amount}."
 }

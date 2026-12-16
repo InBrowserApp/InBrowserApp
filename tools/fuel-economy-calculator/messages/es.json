@@ -20,5 +20,6 @@
   "order": "La lectura final debe ser mayor que la inicial.",
   "copy": "Copiar resultados",
   "copied": "Copiado",
-  "failed": "Error al copiar"
+  "failed": "Error al copiar",
+  "fuelFormat": "Introduce un importe positivo sin separadores de miles, por ejemplo {amount}."
 }
