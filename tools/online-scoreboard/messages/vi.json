@@ -1,0 +1,18 @@
+{
+  "board": "Bảng điểm",
+  "first": "Đội A",
+  "second": "Đội B",
+  "name": "Tên đội",
+  "add": "Cộng một điểm",
+  "subtract": "Trừ một điểm",
+  "swap": "Đổi bên",
+  "reset": "Đặt lại điểm",
+  "undo": "Hoàn tác đặt lại",
+  "copy": "Sao chép điểm",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép không thành công",
+  "open": "Toàn màn hình",
+  "close": "Thoát toàn màn hình",
+  "hint": "Chạm vào điểm để cộng một. Dùng − để sửa lỗi.",
+  "noStorage": "Không thể dùng bộ nhớ của thẻ. Hãy sao chép điểm trước khi tải lại hoặc rời đi."
+}

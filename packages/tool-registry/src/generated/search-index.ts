@@ -77465,6 +77465,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "online-scoreboard",
+    category: "games",
+    icon: "goal",
+    tags: [
+      "online scoreboard",
+      "score counter",
+      "score keeper",
+      "two teams",
+      "keep score",
+      "fullscreen",
+      "sports",
+      "classroom quiz",
+      "table tennis",
+    ],
+    locales: {
+      ar: {
+        name: "لوحة نتائج على الإنترنت",
+        description:
+          "سجّل النقاط لفريقين أو لاعبين. المس لإضافة نقاط أو تصحيح الأخطاء أو تبديل الجانبين واعرض النتيجة بملء الشاشة للألعاب والرياضة والمسابقات الصفية.",
+      },
+      de: {
+        name: "Online-Anzeigetafel",
+        description:
+          "Zähle Punkte für zwei Teams oder Spieler. Tippe zum Hinzufügen, korrigiere Fehler, tausche Seiten und zeige den Spielstand bei Spielen, Sport oder Quiz im Vollbild.",
+      },
+      en: {
+        name: "Online Scoreboard",
+        description:
+          "Keep score for two teams or players. Tap to add points, correct mistakes, swap sides and show the score full screen for games, sports or classroom quizzes.",
+      },
+      es: {
+        name: "Marcador online",
+        description:
+          "Lleva la puntuación de dos equipos o jugadores. Toca para sumar puntos, corregir errores, intercambiar lados y mostrar el marcador a pantalla completa en juegos, deportes o concursos.",
+      },
+      fr: {
+        name: "Tableau de score en ligne",
+        description:
+          "Comptez les points de deux équipes ou joueurs. Touchez pour ajouter des points, corrigez les erreurs, échangez les côtés et affichez le score en plein écran pour les jeux, sports ou quiz.",
+      },
+      he: {
+        name: "לוח תוצאות מקוון",
+        description:
+          "נהלו ניקוד לשתי קבוצות או שני שחקנים. הקישו להוספת נקודות, תקנו טעויות, החליפו צדדים והציגו את התוצאה במסך מלא.",
+      },
+      hi: {
+        name: "ऑनलाइन स्कोरबोर्ड",
+        description:
+          "दो टीमों या खिलाड़ियों का स्कोर रखें। अंक जोड़ें, गलती सुधारें, पक्ष बदलें और खेल या कक्षा क्विज़ के लिए स्कोर फ़ुल स्क्रीन दिखाएँ।",
+      },
+      id: {
+        name: "Papan Skor Online",
+        description:
+          "Catat skor dua tim atau pemain. Ketuk untuk menambah poin, memperbaiki kesalahan, bertukar sisi, dan menampilkan skor layar penuh.",
+      },
+      it: {
+        name: "Tabellone segnapunti online",
+        description:
+          "Tieni il punteggio di due squadre o giocatori. Tocca per aggiungere punti, correggere errori, scambiare i lati e mostrare il punteggio a schermo intero per giochi, sport o quiz.",
+      },
+      ja: {
+        name: "オンラインスコアボード",
+        description:
+          "2チームまたは2人の得点を記録します。タップで加点し、修正や左右の入れ替えを行い、試合やクイズの得点を全画面で表示できます。",
+      },
+      ko: {
+        name: "온라인 점수판",
+        description:
+          "두 팀이나 선수의 점수를 기록하세요. 눌러서 점수를 더하고 실수를 수정하거나 좌우를 바꾸고 경기, 스포츠 또는 수업 퀴즈 점수를 전체 화면으로 보여 줍니다.",
+      },
+      ms: {
+        name: "Papan Skor Dalam Talian",
+        description:
+          "Catat skor untuk dua pasukan atau pemain. Ketik untuk menambah mata, betulkan kesilapan, tukar sisi dan paparkan skor skrin penuh.",
+      },
+      nl: {
+        name: "Online scorebord",
+        description:
+          "Houd de score bij voor twee teams of spelers. Tik om punten toe te voegen, herstel fouten, wissel van kant en toon de score schermvullend bij spellen, sport of quizzen.",
+      },
+      no: {
+        name: "Resultattavle på nett",
+        description:
+          "Hold poeng for to lag eller spillere. Trykk for å legge til poeng, rett feil, bytt sider og vis resultatet i fullskjerm for spill, sport eller klassequiz.",
+      },
+      pl: {
+        name: "Tablica wyników online",
+        description:
+          "Licz punkty dwóch drużyn lub graczy. Dotknij, aby dodać punkty, popraw błędy, zamień strony i wyświetl wynik na pełnym ekranie podczas gier, sportu lub quizów.",
+      },
+      pt: {
+        name: "Placar online",
+        description:
+          "Marque pontos para duas equipes ou jogadores. Toque para adicionar pontos, corrigir erros, trocar lados e mostrar o placar em tela cheia em jogos, esportes ou quizzes.",
+      },
+      ru: {
+        name: "Табло счёта онлайн",
+        description:
+          "Ведите счёт для двух команд или игроков. Нажимайте для добавления очков, исправляйте ошибки, меняйте стороны и показывайте счёт на весь экран для игр, спорта или викторин.",
+      },
+      sv: {
+        name: "Resultattavla online",
+        description:
+          "Håll poäng för två lag eller spelare. Tryck för att lägga till poäng, rätta misstag, byt sida och visa resultatet i helskärm för spel, sport eller klassquiz.",
+      },
+      th: {
+        name: "กระดานคะแนนออนไลน์",
+        description:
+          "นับคะแนนสำหรับสองทีมหรือผู้เล่นสองคน แตะเพื่อเพิ่มคะแนน แก้ข้อผิดพลาด สลับข้าง และแสดงคะแนนเต็มหน้าจอสำหรับเกม กีฬา หรือคำถามในชั้นเรียน",
+      },
+      tr: {
+        name: "Çevrimiçi Skor Tablosu",
+        description:
+          "İki takımın veya oyuncunun skorunu tutun. Oyunlarda, sporda veya sınıf yarışmalarında puan eklemek, hataları düzeltmek, tarafları değiştirmek ve skoru tam ekranda göstermek için dokunun.",
+      },
+      vi: {
+        name: "Bảng điểm trực tuyến",
+        description:
+          "Ghi điểm cho hai đội hoặc người chơi. Chạm để cộng điểm, sửa lỗi, đổi bên và hiển thị toàn màn hình cho trò chơi, thể thao hoặc câu đố trong lớp.",
+      },
+      "zh-CN": {
+        name: "在线计分板",
+        description:
+          "为两支队伍或两名选手计分。点击加分、修正错误、换边，并全屏显示比赛、运动或课堂问答的比分。",
+      },
+      "zh-TW": {
+        name: "線上計分板",
+        description:
+          "為兩支隊伍或兩名選手計分。點擊加分、修正錯誤、交換兩側，並全螢幕顯示比賽、運動或課堂問答的比分。",
+      },
+    },
+  },
+  {
     slug: "online-teleprompter",
     category: "video",
     secondaryCategories: ["text"],

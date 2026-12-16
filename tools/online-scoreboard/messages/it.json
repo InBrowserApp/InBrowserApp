@@ -1,0 +1,18 @@
+{
+  "board": "Tabellone",
+  "first": "Squadra A",
+  "second": "Squadra B",
+  "name": "Nome squadra",
+  "add": "Aggiungi un punto",
+  "subtract": "Sottrai un punto",
+  "swap": "Scambia lati",
+  "reset": "Azzera punteggi",
+  "undo": "Annulla azzeramento",
+  "copy": "Copia punteggio",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "open": "Schermo intero",
+  "close": "Esci da schermo intero",
+  "hint": "Tocca un punteggio per aggiungere un punto. Usa − per correggere un errore.",
+  "noStorage": "L’archiviazione della scheda non è disponibile. Copia il punteggio prima di ricaricare o uscire."
+}

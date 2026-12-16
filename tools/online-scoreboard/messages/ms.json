@@ -1,0 +1,18 @@
+{
+  "board": "Papan skor",
+  "first": "Pasukan A",
+  "second": "Pasukan B",
+  "name": "Nama pasukan",
+  "add": "Tambah satu mata",
+  "subtract": "Tolak satu mata",
+  "swap": "Tukar sisi",
+  "reset": "Set semula skor",
+  "undo": "Buat asal set semula",
+  "copy": "Salin skor",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "open": "Skrin penuh",
+  "close": "Keluar skrin penuh",
+  "hint": "Ketik skor untuk menambah mata. Gunakan − untuk membetulkan kesilapan.",
+  "noStorage": "Storan tab tidak tersedia. Salin skor sebelum memuat semula atau meninggalkan halaman."
+}

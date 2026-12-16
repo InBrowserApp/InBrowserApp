@@ -55202,6 +55202,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "online-scoreboard",
+    language: "ar",
+  },
+  {
+    slug: "online-scoreboard",
+    language: "de",
+  },
+  {
+    slug: "online-scoreboard",
+    language: "en",
+  },
+  {
+    slug: "online-scoreboard",
+    language: "es",
+  },
+  {
+    slug: "online-scoreboard",
+    language: "fr",
+  },
+  {
+    slug: "online-scoreboard",
+    language: "he",
+  },
+  {
+    slug: "online-scoreboard",
+    language: "hi",
+  },
+  {
+    slug: "online-scoreboard",
+    language: "id",
+  },
+  {
+    slug: "online-scoreboard",
+    language: "it",
+  },
+  {
+    slug: "online-scoreboard",
+    language: "ja",
+  },
+  {
+    slug: "online-scoreboard",
+    language: "ko",
+  },
+  {
+    slug: "online-scoreboard",
+    language: "ms",
+  },
+  {
+    slug: "online-scoreboard",
+    language: "nl",
+  },
+  {
+    slug: "online-scoreboard",
+    language: "no",
+  },
+  {
+    slug: "online-scoreboard",
+    language: "pl",
+  },
+  {
+    slug: "online-scoreboard",
+    language: "pt",
+  },
+  {
+    slug: "online-scoreboard",
+    language: "ru",
+  },
+  {
+    slug: "online-scoreboard",
+    language: "sv",
+  },
+  {
+    slug: "online-scoreboard",
+    language: "th",
+  },
+  {
+    slug: "online-scoreboard",
+    language: "tr",
+  },
+  {
+    slug: "online-scoreboard",
+    language: "vi",
+  },
+  {
+    slug: "online-scoreboard",
+    language: "zh-CN",
+  },
+  {
+    slug: "online-scoreboard",
+    language: "zh-TW",
+  },
+  {
     slug: "online-teleprompter",
     language: "ar",
   },

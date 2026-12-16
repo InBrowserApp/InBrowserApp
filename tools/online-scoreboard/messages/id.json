@@ -1,0 +1,18 @@
+{
+  "board": "Papan skor",
+  "first": "Tim A",
+  "second": "Tim B",
+  "name": "Nama tim",
+  "add": "Tambah satu poin",
+  "subtract": "Kurangi satu poin",
+  "swap": "Tukar sisi",
+  "reset": "Reset skor",
+  "undo": "Batalkan reset",
+  "copy": "Salin skor",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "open": "Layar penuh",
+  "close": "Keluar layar penuh",
+  "hint": "Ketuk skor untuk menambah poin. Gunakan − untuk memperbaiki kesalahan.",
+  "noStorage": "Penyimpanan tab tidak tersedia. Salin skor sebelum memuat ulang atau meninggalkan halaman."
+}

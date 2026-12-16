@@ -1,0 +1,18 @@
+{
+  "board": "Resultattavle",
+  "first": "Lag A",
+  "second": "Lag B",
+  "name": "Lagnavn",
+  "add": "Legg til ett poeng",
+  "subtract": "Trekk fra ett poeng",
+  "swap": "Bytt sider",
+  "reset": "Nullstill poeng",
+  "undo": "Angre nullstilling",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "open": "Fullskjerm",
+  "close": "Avslutt fullskjerm",
+  "hint": "Trykk på en poengsum for å legge til et poeng. Bruk − for å rette en feil.",
+  "noStorage": "Fanelagring er ikke tilgjengelig. Kopier resultatet før du laster inn på nytt eller forlater siden."
+}

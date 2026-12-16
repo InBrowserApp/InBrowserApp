@@ -1,0 +1,18 @@
+{
+  "board": "Resultattavla",
+  "first": "Lag A",
+  "second": "Lag B",
+  "name": "Lagnamn",
+  "add": "Lägg till en poäng",
+  "subtract": "Dra av en poäng",
+  "swap": "Byt sida",
+  "reset": "Nollställ poäng",
+  "undo": "Ångra nollställning",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades",
+  "open": "Helskärm",
+  "close": "Avsluta helskärm",
+  "hint": "Tryck på en poängsumma för att lägga till en poäng. Använd − för att rätta ett misstag.",
+  "noStorage": "Flikens lagring är inte tillgänglig. Kopiera resultatet innan du laddar om eller lämnar sidan."
+}
