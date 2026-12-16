@@ -70,6 +70,7 @@ test("accepts individual keyboard presses and ignores repeated keys and secondar
   fireEvent.click(pad)
   wait(3900)
   expect(screen.getByText("0.8 CPS")).toBeTruthy()
+  click("5 s")
   expect(screen.getAllByRole("listitem")).toHaveLength(5)
   click("30 s")
   click(m.start)

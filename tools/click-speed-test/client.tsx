@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react"
+import { useEffect, useId, useMemo, useRef, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Hand, RotateCcw, Zap } from "@workspace/ui/icons"
 import { advance, durations, ready, total } from "./core/test-run"
@@ -11,6 +11,9 @@ export default function ClickSpeedTest({
   language: string
   messages: typeof english
 }) {
+  const hintId = useId()
+  const [mounted, setMounted] = useState(false)
+  useEffect(() => setMounted(true), [])
   const target = useRef<HTMLButtonElement>(null)
   const [run, setRun] = useState(() => ready(5))
   const { phase, duration, best, counts, left } = run
@@ -18,9 +21,12 @@ export default function ClickSpeedTest({
   const done = phase === "done"
   const stopped = done || phase === "interrupted"
   const count = total(counts)
-  const number = new Intl.NumberFormat(language, { maximumFractionDigits: 2 })
+  const number = useMemo(
+    () => new Intl.NumberFormat(language, { maximumFractionDigits: 2 }),
+    [language]
+  )
   const seconds = (n: number) => number.format(n) + " " + m.unit
-  const score = number.format(count / duration) + " CPS"
+  const score = done ? number.format(count / duration) + " CPS" : ""
   function send(action: Parameters<typeof advance>[2]) {
     const now = performance.now()
     setRun((previous) => advance(previous, now, action))
@@ -52,9 +58,11 @@ export default function ClickSpeedTest({
               key={d}
               className="min-h-10 min-w-0 px-2 sm:px-5"
               variant={duration === d ? "default" : "ghost"}
-              disabled={active}
+              disabled={!mounted || active}
               aria-pressed={duration === d}
-              onClick={() => setRun(ready(d, best))}
+              onClick={() => {
+                if (d !== duration) setRun(ready(d, best))
+              }}
             >
               {seconds(d)}
             </Button>
@@ -64,7 +72,9 @@ export default function ClickSpeedTest({
       <button
         ref={target}
         type="button"
-        aria-disabled={stopped}
+        disabled={!mounted}
+        aria-disabled={!mounted || stopped}
+        aria-describedby={active || done ? undefined : hintId}
         aria-label={m[phase]}
         className={
           "relative flex min-h-64 w-full touch-manipulation flex-col items-center justify-center gap-3 overflow-hidden rounded-xl border p-5 text-center outline-none select-none focus-visible:ring-3 focus-visible:ring-ring sm:min-h-72 " +
@@ -96,7 +106,7 @@ export default function ClickSpeedTest({
             {done ? score : number.format(count)}
           </bdi>
         ) : (
-          <span className="text-muted-foreground">
+          <span id={hintId} className="text-muted-foreground">
             {stopped ? m.lost : m.hint}
           </span>
         )}
@@ -109,12 +119,16 @@ export default function ClickSpeedTest({
         )}
       </button>
       <div role="status" className="sr-only">
-        {done ? m.done + " " + score : m[phase]}
+        {done
+          ? m.done + " " + score
+          : stopped
+            ? m.interrupted + " " + m.lost
+            : m[phase]}
       </div>
       <dl className="grid grid-cols-3 gap-2 rounded-xl border p-3 text-center">
         {(
           [
-            ["remaining", stopped && !done ? "—" : seconds(left)],
+            ["remaining", phase === "interrupted" ? "—" : seconds(left)],
             ["count", number.format(count)],
             [
               "best",
