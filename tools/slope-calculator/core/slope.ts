@@ -1,5 +1,6 @@
 import {
   abs,
+  addFractions,
   divideFractions,
   formatFraction,
   multiplyFractions,
@@ -37,29 +38,17 @@ function numeric(value: Fraction) {
 }
 
 export function solve(values: ReturnType<typeof coordinate>[]) {
+  if (!values.every((value) => value !== "invalid")) return null
   const [x, y, u, v] = values
-  if (
-    !x ||
-    !y ||
-    !u ||
-    !v ||
-    x === "invalid" ||
-    y === "invalid" ||
-    u === "invalid" ||
-    v === "invalid"
-  )
-    return null
+  if (!x || !y || !u || !v) return null
   const dx = subtractFractions(u, x)
   const dy = subtractFractions(v, y)
   if (!dx.numerator && !dy.numerator) return "same"
   const m = dx.numerator ? divideFractions(dy, dx) : null
-  // Center the plot on the segment. Subtract before converting to pixels so close points stay distinct.
-  const scale = Math.min(
-    112 / Math.abs(numeric(dx)),
-    68 / Math.abs(numeric(dy))
-  )
-  const a = numeric(dx) * scale,
-    b = -numeric(dy) * scale
+  // Plot relative to the midpoint. Both the half-span and midpoint use half the pixel scale.
+  const run = numeric(dx)
+  const rise = numeric(dy)
+  const halfScale = Math.min(112 / Math.abs(run), 68 / Math.abs(rise))
   return {
     slope: m ? formatFraction(m) : null,
     equation: m
@@ -68,10 +57,10 @@ export function solve(values: ReturnType<typeof coordinate>[]) {
     rise: formatFraction(dy),
     run: formatFraction(dx),
     plot: {
-      a,
-      b,
-      originX: -a - numeric(x) * scale,
-      originY: -b + numeric(y) * scale,
+      a: run * halfScale,
+      b: -rise * halfScale,
+      originX: -numeric(addFractions(x, u)) * halfScale,
+      originY: numeric(addFractions(y, v)) * halfScale,
     },
   }
 }

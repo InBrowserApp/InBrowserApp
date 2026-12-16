@@ -61,6 +61,8 @@ test("clears, restores and corrects the example", () => {
   expect(screen.getByText(m.empty)).toBeTruthy()
   click(m.example)
   expect(screen.getByText("y = (2/3)x + 4/3")).toBeTruthy()
+  change("")
+  expect(first.hasAttribute("placeholder")).toBe(false)
   change("1/0")
   expect(first.getAttribute("aria-describedby")).toBe(
     screen.getByRole("alert").id
@@ -86,4 +88,23 @@ test("clears, restores and corrects the example", () => {
     target: { value: "-6" },
   })
   expect(screen.getByText("-12")).toBeTruthy()
+})
+
+test("centers the axes on symmetric points and preserves the origin when reversed", () => {
+  for (const values of [
+    ["-1", "-1", "1", "1"],
+    ["1", "1", "-1", "-1"],
+  ]) {
+    expect(calculate(...values)).toMatchObject({
+      plot: { originX: expect.closeTo(0), originY: expect.closeTo(0) },
+    })
+  }
+  for (const values of [
+    ["0", "0", "3", "4"],
+    ["3", "4", "0", "0"],
+  ]) {
+    expect(calculate(...values)).toMatchObject({
+      plot: { originX: -51, originY: 68 },
+    })
+  }
 })

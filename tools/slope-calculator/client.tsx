@@ -32,7 +32,7 @@ function Plot({
       className="max-h-64 w-full rounded-xl bg-muted/50"
     >
       <g className="stroke-muted-foreground/50">
-        {Math.abs(originX) < 160 && <path d={`M${originX} -100v200`} />}
+        {Math.abs(originX) < 320 && <path d={`M${originX} -100v200`} />}
         {Math.abs(originY) < 100 && <path d={`M-320 ${originY}h640`} />}
       </g>
       <path
@@ -123,7 +123,7 @@ export default function SlopeCalculator({
                 className="h-11 min-w-0 font-mono"
                 autoComplete="off"
                 spellCheck={false}
-                placeholder={example[i]}
+                placeholder={empty ? example[i] : undefined}
                 aria-invalid={points[i] === "invalid"}
                 aria-describedby={
                   points[i] === "invalid" ? hint + "-error" : hint
