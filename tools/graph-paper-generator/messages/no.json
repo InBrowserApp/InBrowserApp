@@ -1,0 +1,19 @@
+{
+  "paper": "Papirstørrelse",
+  "letter": "US Letter",
+  "style": "Rutenettstil",
+  "square": "Ruter",
+  "major": "Tykkere hver femte linje",
+  "dots": "Prikker",
+  "spacing": "Ruteavstand",
+  "mm": "mm",
+  "inch": "tommer",
+  "color": "Rutenettfarge",
+  "gray": "Grå",
+  "blue": "Blå",
+  "preview": "Sideforhåndsvisning",
+  "download": "Last ned PDF",
+  "preparing": "Klargjør PDF …",
+  "failed": "Kunne ikke lage PDF-en. Prøv igjen.",
+  "hint": "Skriv ut i faktisk størrelse (100 %) for å beholde valgt avstand."
+}

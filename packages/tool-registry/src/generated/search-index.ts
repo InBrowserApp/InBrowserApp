@@ -42855,6 +42855,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "graph-paper-generator",
+    category: "pdf",
+    secondaryCategories: ["math"],
+    icon: "grid-3x3",
+    tags: [
+      "graph paper",
+      "printable grid paper",
+      "squared paper",
+      "dot grid paper",
+      "quad paper",
+      "5 mm",
+      "quarter inch",
+      "PDF generator",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد ورق الرسم البياني",
+        description:
+          "أنشئ ورق مربعات أو ورق شبكة نقطية للطباعة على A4 أو US Letter. اختر التباعد ونمط سماكة الخط ولونه، ثم نزّل ملف PDF من صفحة واحدة.",
+      },
+      de: {
+        name: "Generator für Karopapier",
+        description:
+          "Erstelle druckbares Karopapier oder Punktrasterpapier auf A4 oder US Letter. Wähle Rasterabstand, Linienmuster und Farbe und lade ein einseitiges PDF herunter.",
+      },
+      en: {
+        name: "Graph Paper Generator",
+        description:
+          "Make printable graph paper or dot grid paper on A4 or US Letter. Choose grid spacing, line weight pattern and color, then download a one-page PDF.",
+      },
+      es: {
+        name: "Generador de papel cuadriculado",
+        description:
+          "Crea papel cuadriculado o punteado para imprimir en A4 o Carta. Elige la separación, el patrón de líneas y el color, y descarga un PDF de una página.",
+      },
+      fr: {
+        name: "Générateur de papier quadrillé",
+        description:
+          "Créez du papier quadrillé ou pointillé à imprimer sur A4 ou US Letter. Choisissez l’espacement, le motif des lignes et la couleur, puis téléchargez un PDF d’une page.",
+      },
+      he: {
+        name: "מחולל נייר משבצות",
+        description:
+          "צרו נייר משבצות או רשת נקודות להדפסה על A4 או US Letter. בחרו מרווח, דפוס עובי קווים וצבע והורידו PDF בן עמוד אחד.",
+      },
+      hi: {
+        name: "ग्राफ़ पेपर जनरेटर",
+        description:
+          "A4 या US Letter पर प्रिंट करने योग्य ग्राफ़ पेपर या डॉट ग्रिड बनाएँ। ग्रिड का अंतर, रेखा पैटर्न और रंग चुनें तथा एक पृष्ठ का PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Generator Kertas Grafik",
+        description:
+          "Buat kertas grafik atau kisi titik yang dapat dicetak pada A4 atau US Letter. Pilih jarak kisi, pola ketebalan garis, dan warna, lalu unduh PDF satu halaman.",
+      },
+      it: {
+        name: "Generatore di carta quadrettata",
+        description:
+          "Crea carta quadrettata o puntinata da stampare su A4 o US Letter. Scegli spaziatura, motivo delle linee e colore, poi scarica un PDF di una pagina.",
+      },
+      ja: {
+        name: "方眼紙ジェネレーター",
+        description:
+          "A4またはUS Letterの印刷用方眼紙やドット方眼紙を作成します。間隔、線のパターン、色を選び、1ページのPDFをダウンロードできます。",
+      },
+      ko: {
+        name: "모눈종이 생성기",
+        description:
+          "A4 또는 US Letter 크기의 인쇄용 모눈종이와 점 격자 용지를 만드세요. 간격, 선 패턴, 색상을 선택하고 한 페이지 PDF를 다운로드합니다.",
+      },
+      ms: {
+        name: "Penjana Kertas Graf",
+        description:
+          "Buat kertas graf atau grid titik untuk dicetak pada A4 atau US Letter. Pilih jarak grid, corak ketebalan garisan dan warna, kemudian muat turun PDF satu halaman.",
+      },
+      nl: {
+        name: "Ruitjespapier maken",
+        description:
+          "Maak afdrukbaar ruitjespapier of stippenpapier op A4 of US Letter. Kies rasterafstand, lijnenpatroon en kleur en download een pdf van één pagina.",
+      },
+      no: {
+        name: "Rutearkgenerator",
+        description:
+          "Lag utskrivbart ruteark eller prikkark på A4 eller US Letter. Velg ruteavstand, linjemønster og farge, og last ned en PDF på én side.",
+      },
+      pl: {
+        name: "Generator papieru w kratkę",
+        description:
+          "Utwórz papier w kratkę lub kropki do druku na A4 albo US Letter. Wybierz odstęp siatki, wzór linii i kolor, a następnie pobierz jednostronicowy PDF.",
+      },
+      pt: {
+        name: "Gerador de papel quadriculado",
+        description:
+          "Crie papel quadriculado ou pontilhado para imprimir em A4 ou Carta. Escolha o espaçamento, o padrão de linhas e a cor e baixe um PDF de uma página.",
+      },
+      ru: {
+        name: "Генератор бумаги в клетку",
+        description:
+          "Создайте бумагу в клетку или точку для печати на A4 или US Letter. Выберите шаг сетки, рисунок линий и цвет, затем скачайте одностраничный PDF.",
+      },
+      sv: {
+        name: "Rutpappergenerator",
+        description:
+          "Skapa utskrivbart rutpapper eller prickpapper på A4 eller US Letter. Välj rutavstånd, linjemönster och färg och ladda ned en PDF på en sida.",
+      },
+      th: {
+        name: "เครื่องสร้างกระดาษกราฟ",
+        description:
+          "สร้างกระดาษกราฟหรือกระดาษจุดสำหรับพิมพ์บน A4 หรือ US Letter เลือกระยะตาราง รูปแบบเส้น และสี แล้วดาวน์โหลด PDF หนึ่งหน้า",
+      },
+      tr: {
+        name: "Kareli Kâğıt Oluşturucu",
+        description:
+          "A4 veya US Letter boyutunda yazdırılabilir kareli ya da noktalı kâğıt oluşturun. Izgara aralığını, çizgi desenini ve rengini seçip tek sayfalık PDF indirin.",
+      },
+      vi: {
+        name: "Công cụ tạo giấy ô ly",
+        description:
+          "Tạo giấy ô vuông hoặc giấy chấm để in trên A4 hoặc US Letter. Chọn khoảng cách, kiểu nét và màu rồi tải PDF một trang.",
+      },
+      "zh-CN": {
+        name: "方格纸生成器",
+        description:
+          "制作可打印的 A4 或 US Letter 方格纸、点阵纸。选择网格间距、线条样式和颜色，下载单页 PDF。",
+      },
+      "zh-TW": {
+        name: "方格紙產生器",
+        description:
+          "製作可列印的 A4 或 US Letter 方格紙、點陣紙。選擇網格間距、線條樣式和顏色，下載單頁 PDF。",
+      },
+    },
+  },
+  {
     slug: "graphql-schema-explorer",
     category: "developer",
     icon: "network",

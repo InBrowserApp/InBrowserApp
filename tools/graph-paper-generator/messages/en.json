@@ -1,0 +1,19 @@
+{
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "style": "Grid style",
+  "square": "Squares",
+  "major": "Bold every fifth line",
+  "dots": "Dots",
+  "spacing": "Grid spacing",
+  "mm": "mm",
+  "inch": "in",
+  "color": "Grid color",
+  "gray": "Gray",
+  "blue": "Blue",
+  "preview": "Page preview",
+  "download": "Download PDF",
+  "preparing": "Preparing PDF…",
+  "failed": "Could not create the PDF. Try again.",
+  "hint": "Print at actual size (100%) to keep the selected spacing."
+}

@@ -1658,6 +1658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gpx-viewer",
   },
   {
+    category: "pdf",
+    name: "מחולל נייר משבצות",
+    slug: "graph-paper-generator",
+  },
+  {
     category: "developer",
     name: "סייר סכמות GraphQL",
     slug: "graphql-schema-explorer",

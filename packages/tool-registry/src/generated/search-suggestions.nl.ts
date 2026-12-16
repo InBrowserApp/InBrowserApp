@@ -1658,6 +1658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gpx-viewer",
   },
   {
+    category: "pdf",
+    name: "Ruitjespapier maken",
+    slug: "graph-paper-generator",
+  },
+  {
     category: "developer",
     name: "GraphQL-schemaverkenner",
     slug: "graphql-schema-explorer",

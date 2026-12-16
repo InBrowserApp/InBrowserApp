@@ -1,0 +1,19 @@
+{
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "style": "Gaya grid",
+  "square": "Petak",
+  "major": "Garis tebal setiap 5 petak",
+  "dots": "Titik",
+  "spacing": "Jarak grid",
+  "mm": "mm",
+  "inch": "in",
+  "color": "Warna grid",
+  "gray": "Kelabu",
+  "blue": "Biru",
+  "preview": "Pratonton halaman",
+  "download": "Muat turun PDF",
+  "preparing": "Menyediakan PDF…",
+  "failed": "PDF tidak dapat dibuat. Cuba lagi.",
+  "hint": "Cetak pada saiz sebenar (100%) untuk mengekalkan jarak yang dipilih."
+}

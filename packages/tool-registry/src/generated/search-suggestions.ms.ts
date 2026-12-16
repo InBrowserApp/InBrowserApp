@@ -1658,6 +1658,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gpx-viewer",
   },
   {
+    category: "pdf",
+    name: "Penjana Kertas Graf",
+    slug: "graph-paper-generator",
+  },
+  {
     category: "developer",
     name: "Peneroka Skema GraphQL",
     slug: "graphql-schema-explorer",

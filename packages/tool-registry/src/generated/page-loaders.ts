@@ -416,6 +416,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gpx-track-merge-split": () => import("@tool/gpx-track-merge-split/page"),
   "gpx-track-trimmer": () => import("@tool/gpx-track-trimmer/page"),
   "gpx-viewer": () => import("@tool/gpx-viewer/page"),
+  "graph-paper-generator": () => import("@tool/graph-paper-generator/page"),
   "graphql-schema-explorer": () => import("@tool/graphql-schema-explorer/page"),
   "graphviz-dot-previewer": () => import("@tool/graphviz-dot-previewer/page"),
   "gross-margin-markup-calculator": () =>
