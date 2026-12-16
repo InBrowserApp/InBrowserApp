@@ -2,7 +2,7 @@
 
 Wybierz ocenę literową i wpisz liczbę punktów za każdy kurs. Pomnóż wartość punktową każdej oceny przez punkty kursu, a sumę iloczynów podziel przez łączną liczbę punktów. Kurs za cztery punkty ma dwukrotnie większy wpływ niż kurs za dwa.
 
-Na przykład A z kursu za trzy punkty, B+ z kursu za cztery i B z kursu za dwa dają `4 × 3 + 3.3 × 4 + 3 × 2 = 31.2` punktów ocen. Po podzieleniu przez 9 punktów GPA semestru wynosi **3,47**.
+Na przykład A z kursu za trzy punkty, B+ z kursu za cztery i B z kursu za dwa dają `4 × 3 + 3,3 × 4 + 3 × 2 = 31,2` punktów ocen. Po podzieleniu przez 9 punktów GPA semestru wynosi **3,47**.
 
 ## Które oceny liczą się w tej skali 4,0?
 
@@ -12,6 +12,6 @@ Sprawdź zasady uczelni dotyczące powtarzanych kursów i ocen z plusem lub minu
 
 ## Jak ten semestr zmienia łączne GPA?
 
-Wpisz wcześniejsze GPA i punkty użyte do jego obliczenia. Przy wcześniejszym GPA 3,20 za 30 punktów zaczynasz od 96 punktów ocen. Po dodaniu przykładowego semestru otrzymujesz `(96 + 31.2) / (30 + 9)`, czyli **3,26**. Bezpośrednia średnia dwóch wartości GPA nadałaby obu okresom równą wagę.
+Wpisz wcześniejsze GPA i punkty użyte do jego obliczenia. Przy wcześniejszym GPA 3,20 za 30 punktów zaczynasz od 96 punktów ocen. Po dodaniu przykładowego semestru otrzymujesz `(96 + 31,2) / (30 + 9)`, czyli **3,26**. Bezpośrednia średnia dwóch wartości GPA nadałaby obu okresom równą wagę.
 
-Wyniki są zaokrąglane do dwóch miejsc po przecinku. Zaokrąglone wcześniejsze GPA lub obcinanie cyfr przez uczelnię może sprawić, że oficjalny wynik będzie nieco inny.
+Semestralna i skumulowana średnia GPA są zaokrąglane do dwóch miejsc po przecinku. Zaokrąglone wcześniejsze GPA lub obcinanie cyfr przez uczelnię może sprawić, że oficjalny wynik będzie nieco inny.

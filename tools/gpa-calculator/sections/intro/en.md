@@ -14,4 +14,4 @@ Check your school's rules for repeated courses and plus or minus grades. If your
 
 Enter your earlier GPA and the credits used to calculate it. With a previous GPA of 3.20 over 30 credits, you start with 96 grade points. Adding the example semester gives `(96 + 31.2) / (30 + 9)`, or **3.26**. Averaging the two GPAs directly would give both periods equal weight.
 
-Results are rounded to two decimal places. A rounded prior GPA or a school that truncates grades can make your official result slightly different.
+Semester and cumulative GPAs are rounded to two decimal places. A rounded prior GPA or a school that truncates grades can make your official result slightly different.

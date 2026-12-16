@@ -2,7 +2,7 @@
 
 Välj bokstavsbetyg och ange antalet kurspoäng för varje kurs. Multiplicera varje betygs poängvärde med kurspoängen och dela summan av produkterna med de totala kurspoängen. En kurs på fyra poäng väger dubbelt så mycket som en på två.
 
-Till exempel ger A i en kurs på tre poäng, B+ i en på fyra och B i en på två `4 × 3 + 3.3 × 4 + 3 × 2 = 31.2` betygspoäng. Delat med 9 kurspoäng ger det en termins-GPA på **3,47**.
+Till exempel ger A i en kurs på tre poäng, B+ i en på fyra och B i en på två `4 × 3 + 3,3 × 4 + 3 × 2 = 31,2` betygspoäng. Delat med 9 kurspoäng ger det en termins-GPA på **3,47**.
 
 ## Vilka betyg räknas på denna 4,0-skala?
 
@@ -12,6 +12,6 @@ Kontrollera lärosätets regler för upprepade kurser och plus- eller minusbetyg
 
 ## Hur ändrar terminen min sammanlagda GPA?
 
-Ange din tidigare GPA och de kurspoäng som användes för den. Med tidigare GPA 3,20 över 30 poäng börjar du med 96 betygspoäng. Med exempelterminen blir det `(96 + 31.2) / (30 + 9)`, eller **3,26**. Ett direkt medelvärde av de två GPA-värdena skulle ge perioderna lika vikt.
+Ange din tidigare GPA och de kurspoäng som användes för den. Med tidigare GPA 3,20 över 30 poäng börjar du med 96 betygspoäng. Med exempelterminen blir det `(96 + 31,2) / (30 + 9)`, eller **3,26**. Ett direkt medelvärde av de två GPA-värdena skulle ge perioderna lika vikt.
 
-Resultaten avrundas till två decimaler. En avrundad tidigare GPA eller ett lärosäte som kapar decimaler kan ge ett något annorlunda officiellt resultat.
+Terminens GPA och sammanlagt GPA avrundas till två decimaler. En avrundad tidigare GPA eller ett lärosäte som kapar decimaler kan ge ett något annorlunda officiellt resultat.

@@ -19,10 +19,10 @@ test("includes F credits and combines points before rounding", () => {
     { grade: "F", credits: "2" },
   ] as const
   expect(
-    calculate([...courses], { gpa: "2.98", credits: "1" }, "en").result
+    calculate(courses, { gpa: "2.98", credits: "1" }, "en").result
   ).toEqual({ semester: "1.33", cumulative: "1.75", total: "3", points: "4" })
   expect(
-    calculate([...courses], { gpa: "0", credits: "5" }, "en").result?.cumulative
+    calculate(courses, { gpa: "0", credits: "5" }, "en").result?.cumulative
   ).toBe("0.50")
   expect(
     calculate(
@@ -89,6 +89,8 @@ test("edits courses, recovers from errors, copies a cumulative result and resets
   expect(
     screen.getByRole("button", { name: m.copy }).hasAttribute("disabled")
   ).toBe(true)
+  change("Grade 1", "F")
+  click(m.clear)
   click(m.example)
   expect(screen.getByText("3.47")).toBeTruthy()
 })

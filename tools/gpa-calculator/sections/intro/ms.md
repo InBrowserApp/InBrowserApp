@@ -14,4 +14,4 @@ Semak peraturan institusi untuk kursus berulang dan gred tambah atau tolak. Jika
 
 Masukkan GPA terdahulu dan kredit yang digunakan untuk mengiranya. Dengan GPA terdahulu 3.20 bagi 30 kredit, anda bermula dengan 96 mata gred. Menambah semester contoh memberikan `(96 + 31.2) / (30 + 9)`, atau **3.26**. Memuratakan kedua-dua GPA secara langsung akan memberikan wajaran sama kepada kedua-dua tempoh.
 
-Hasil dibundarkan kepada dua tempat perpuluhan. GPA terdahulu yang dibundarkan atau institusi yang memotong gred boleh menyebabkan hasil rasmi sedikit berbeza.
+GPA semester dan GPA kumulatif dibundarkan kepada dua tempat perpuluhan. GPA terdahulu yang dibundarkan atau institusi yang memotong gred boleh menyebabkan hasil rasmi sedikit berbeza.

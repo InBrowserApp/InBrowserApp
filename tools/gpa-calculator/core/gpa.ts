@@ -19,7 +19,11 @@ export const grades = {
 export type Course = { grade: keyof typeof grades; credits: string }
 export type Previous = { gpa: string; credits: string }
 
-export function calculate(courses: Course[], previous: Previous, lang: string) {
+export function calculate(
+  courses: readonly Course[],
+  previous: Previous,
+  lang: string
+) {
   function read(text: string, gpa = false) {
     const raw = text.trim()
     if (!raw) return

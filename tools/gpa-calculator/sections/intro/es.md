@@ -2,7 +2,7 @@
 
 Elige la calificación con letra e introduce los créditos de cada curso. Multiplica el valor en puntos de cada calificación por sus créditos y divide la suma de esos productos entre los créditos totales. Un curso de cuatro créditos influye el doble que uno de dos créditos.
 
-Por ejemplo, una A en un curso de tres créditos, una B+ en uno de cuatro y una B en uno de dos dan `4 × 3 + 3.3 × 4 + 3 × 2 = 31.2` puntos de calificación. Divide entre 9 créditos para obtener un GPA semestral de **3,47**.
+Por ejemplo, una A en un curso de tres créditos, una B+ en uno de cuatro y una B en uno de dos dan `4 × 3 + 3,3 × 4 + 3 × 2 = 31,2` puntos de calificación. Divide entre 9 créditos para obtener un GPA semestral de **3,47**.
 
 ## ¿Qué calificaciones cuentan en esta escala de 4,0?
 
@@ -12,6 +12,6 @@ Consulta las reglas de tu institución para cursos repetidos y calificaciones co
 
 ## ¿Cómo cambia este semestre mi GPA acumulado?
 
-Introduce tu GPA anterior y los créditos usados para calcularlo. Con un GPA previo de 3,20 sobre 30 créditos, partes de 96 puntos de calificación. Al añadir el semestre del ejemplo se obtiene `(96 + 31.2) / (30 + 9)`, o **3,26**. Promediar directamente los dos GPA daría el mismo peso a ambos periodos.
+Introduce tu GPA anterior y los créditos usados para calcularlo. Con un GPA previo de 3,20 sobre 30 créditos, partes de 96 puntos de calificación. Al añadir el semestre del ejemplo se obtiene `(96 + 31,2) / (30 + 9)`, o **3,26**. Promediar directamente los dos GPA daría el mismo peso a ambos periodos.
 
-Los resultados se redondean a dos decimales. Un GPA anterior redondeado o una institución que trunque las notas pueden hacer que el resultado oficial sea ligeramente diferente.
+El GPA semestral y el acumulado se redondean a dos decimales. Un GPA anterior redondeado o una institución que trunque las notas pueden hacer que el resultado oficial sea ligeramente diferente.

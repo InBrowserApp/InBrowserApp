@@ -31,7 +31,16 @@ export default function GpaCalculator({
   const [previous, setPrevious] = useState(empty)
   const { result, errors } = calculate(rows, previous, lang)
   const blank =
-    rows.length === 1 && !rows[0]!.credits && !previous.credits && !previous.gpa
+    rows.length === 1 &&
+    rows[0]!.grade === "A" &&
+    !rows[0]!.credits &&
+    !previous.credits &&
+    !previous.gpa
+  const options = Object.entries(grades).map(([grade, value]) => (
+    <option key={grade} value={grade}>
+      {grade} · {value.toLocaleString(lang, { minimumFractionDigits: 1 })}
+    </option>
+  ))
   const output = ["semester", "cumulative", "total", "points"] as const
   const copy = result
     ? output
@@ -89,12 +98,7 @@ export default function GpaCalculator({
                     update(row, { grade: e.target.value as Course["grade"] })
                   }
                 >
-                  {Object.entries(grades).map(([grade, value]) => (
-                    <option key={grade} value={grade}>
-                      {grade} ·{" "}
-                      {value.toLocaleString(lang, { minimumFractionDigits: 1 })}
-                    </option>
-                  ))}
+                  {options}
                 </select>
                 <Input
                   dir="ltr"

@@ -42259,7 +42259,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       id: {
         name: "Kalkulator IPK",
         description:
-          "Hitung IP semester pada skala 4,0 dari nilai huruf dan SKS. Tambahkan IPK dan SKS sebelumnya untuk memperkirakan IPK kumulatif.",
+          "Hitung IP semester pada skala 4,0 dari nilai huruf dan SKS. Tambahkan IPK dan SKS sebelumnya untuk memperkirakan IPK.",
       },
       it: {
         name: "Calcolatore GPA",
