@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ giải Sudoku",
+  "description": "Nhập hoặc dán bảng Sudoku 9×9 để tìm số trùng và kiểm tra xem đề có nghiệm duy nhất hay không. Xem gợi ý cho một ô hoặc giải cả bảng và sao chép đáp án."
+}

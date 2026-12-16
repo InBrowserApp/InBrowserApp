@@ -107068,6 +107068,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "sudoku-solver",
+    category: "games",
+    secondaryCategories: ["math"],
+    icon: "grid-3x3",
+    tags: [
+      "sudoku solver",
+      "sudoku checker",
+      "sudoku solution",
+      "9x9 sudoku",
+      "sudoku hint",
+      "unique solution",
+      "number puzzle",
+    ],
+    locales: {
+      ar: {
+        name: "أداة حل السودوكو",
+        description:
+          "أدخل شبكة سودوكو 9×9 أو الصقها لاكتشاف الأرقام المكررة والتحقق من وجود حل وحيد. اكشف رقم خانة واحدة أو حلّ الشبكة كاملة وانسخ الحل.",
+      },
+      de: {
+        name: "Sudoku-Löser",
+        description:
+          "Gib ein 9×9-Sudoku ein oder füge es als Text ein. Finde doppelte Ziffern, prüfe die Eindeutigkeit und lass dir ein Feld oder die ganze Lösung anzeigen.",
+      },
+      en: {
+        name: "Sudoku Solver",
+        description:
+          "Enter or paste a 9×9 Sudoku to find duplicates and check for a unique solution. Reveal one cell or solve the whole grid and copy the answer.",
+      },
+      es: {
+        name: "Solucionador de sudokus",
+        description:
+          "Introduce o pega un sudoku de 9×9 para detectar números repetidos y comprobar si tiene una única solución. Revela una casilla o resuélvelo entero y copia la solución.",
+      },
+      fr: {
+        name: "Solveur de sudoku",
+        description:
+          "Saisissez ou collez une grille de sudoku 9×9 pour repérer les doublons et vérifier si la solution est unique. Révélez une case ou résolvez la grille et copiez la solution.",
+      },
+      he: {
+        name: "פותר סודוקו",
+        description:
+          "הזינו או הדביקו לוח סודוקו 9×9 כדי לאתר ספרות כפולות ולבדוק אם יש פתרון יחיד. חשפו ספרה אחת או פתרו את הלוח כולו והעתיקו את הפתרון.",
+      },
+      hi: {
+        name: "सुडोकू सॉल्वर",
+        description:
+          "9×9 की सुडोकू पहेली भरें या पेस्ट करें। दोहराए गए अंक खोजें और जाँचें कि हल सिर्फ़ एक है या नहीं। किसी एक खाने का अंक देखें या पूरा हल कॉपी करें।",
+      },
+      id: {
+        name: "Pemecah Sudoku",
+        description:
+          "Masukkan atau tempel Sudoku 9×9 untuk menemukan angka berulang dan memeriksa apakah solusinya tunggal. Buka satu sel atau selesaikan seluruh papan dan salin solusinya.",
+      },
+      it: {
+        name: "Risolutore di sudoku",
+        description:
+          "Inserisci o incolla un sudoku 9×9 per trovare i duplicati e verificare se la soluzione è unica. Scopri una casella o risolvi tutta la griglia e copia la soluzione.",
+      },
+      ja: {
+        name: "ナンプレ解答ツール",
+        description:
+          "9×9のナンプレ（数独）を入力または貼り付けて、数字の重複や解が1通りかどうかを確認できます。1マスだけ答えを見たり、解答全体を表示してコピーしたりできます。",
+      },
+      ko: {
+        name: "스도쿠 풀이기",
+        description:
+          "9×9 스도쿠를 입력하거나 붙여넣어 중복된 숫자를 찾고 정답이 하나뿐인지 확인하세요. 한 칸만 힌트로 보거나 전체 정답을 확인하고 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyelesai Sudoku",
+        description:
+          "Masukkan atau tampal Sudoku 9×9 untuk mengesan angka berulang dan menyemak sama ada hanya ada satu penyelesaian. Dedahkan satu petak atau salin penyelesaian penuh.",
+      },
+      nl: {
+        name: "Sudoku-oplosser",
+        description:
+          "Voer een sudoku van 9×9 in of plak de puzzel. Spoor dubbele cijfers op en controleer of er één oplossing is. Onthul één vakje of kopieer de hele oplossing.",
+      },
+      no: {
+        name: "Sudokuløser",
+        description:
+          "Skriv inn eller lim inn en sudoku på 9×9 ruter. Finn gjentatte tall og sjekk om oppgaven har én løsning. Vis én rute eller løs hele brettet og kopier svaret.",
+      },
+      pl: {
+        name: "Rozwiązywanie sudoku online",
+        description:
+          "Wpisz lub wklej sudoku 9×9. Znajdź powtarzające się cyfry i sprawdź, czy rozwiązanie jest jednoznaczne. Odkryj jedno pole lub skopiuj całe rozwiązanie.",
+      },
+      pt: {
+        name: "Solucionador de sudoku",
+        description:
+          "Digite ou cole um sudoku 9×9 para encontrar números repetidos e verificar se há uma única solução. Revele uma casa ou resolva a grade inteira e copie a solução.",
+      },
+      ru: {
+        name: "Решатель судоку онлайн",
+        description:
+          "Введите или вставьте судоку 9×9. Найдите повторы и проверьте, единственно ли решение. Откройте одну клетку или решите судоку целиком и скопируйте ответ.",
+      },
+      sv: {
+        name: "Sudokulösare",
+        description:
+          "Skriv in eller klistra in ett sudoku med 9×9 rutor. Hitta dubbletter och kontrollera om lösningen är unik. Visa en ruta eller lös hela sudokut och kopiera svaret.",
+      },
+      th: {
+        name: "เครื่องมือเฉลยซูโดกุ",
+        description:
+          "กรอกหรือวางโจทย์ซูโดกุ 9×9 เพื่อหาตัวเลขซ้ำและตรวจว่ามีคำตอบเดียวหรือไม่ เลือกดูเฉลยทีละช่องหรือดูและคัดลอกคำตอบทั้งตารางได้",
+      },
+      tr: {
+        name: "Sudoku Çözücü",
+        description:
+          "9×9 Sudoku tablosunu girin veya yapıştırın. Tekrarlanan rakamları bulun, çözümün tek olup olmadığını kontrol edin. Bir hücreyi açın ya da tüm çözümü kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ giải Sudoku",
+        description:
+          "Nhập hoặc dán bảng Sudoku 9×9 để tìm số trùng và kiểm tra xem đề có nghiệm duy nhất hay không. Xem gợi ý cho một ô hoặc giải cả bảng và sao chép đáp án.",
+      },
+      "zh-CN": {
+        name: "数独求解器",
+        description:
+          "输入或粘贴 9×9 数独，找出重复数字，检查题目是否有唯一解。可以只看一格提示，也可以查看并复制完整答案。",
+      },
+      "zh-TW": {
+        name: "數獨解題器",
+        description:
+          "輸入或貼上 9×9 數獨，找出重複的數字，檢查是否只有一組解答。可以只看一格提示，也能查看並複製完整解答。",
+      },
+    },
+    relatedTools: ["stopwatch", "chess-board-editor"],
+  },
+  {
     slug: "sup-to-srt-converter",
     category: "video",
     icon: "captions",
@@ -231300,6 +231433,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "bilingual-subtitle-merger",
       "mkv-track-extractor",
     ],
+  },
+  "sudoku-solver": {
+    slug: "sudoku-solver",
+    category: "games",
+    secondaryCategories: ["math"],
+    icon: "grid-3x3",
+    tags: [
+      "sudoku solver",
+      "sudoku checker",
+      "sudoku solution",
+      "9x9 sudoku",
+      "sudoku hint",
+      "unique solution",
+      "number puzzle",
+    ],
+    locales: {
+      ar: {
+        name: "أداة حل السودوكو",
+        description:
+          "أدخل شبكة سودوكو 9×9 أو الصقها لاكتشاف الأرقام المكررة والتحقق من وجود حل وحيد. اكشف رقم خانة واحدة أو حلّ الشبكة كاملة وانسخ الحل.",
+      },
+      de: {
+        name: "Sudoku-Löser",
+        description:
+          "Gib ein 9×9-Sudoku ein oder füge es als Text ein. Finde doppelte Ziffern, prüfe die Eindeutigkeit und lass dir ein Feld oder die ganze Lösung anzeigen.",
+      },
+      en: {
+        name: "Sudoku Solver",
+        description:
+          "Enter or paste a 9×9 Sudoku to find duplicates and check for a unique solution. Reveal one cell or solve the whole grid and copy the answer.",
+      },
+      es: {
+        name: "Solucionador de sudokus",
+        description:
+          "Introduce o pega un sudoku de 9×9 para detectar números repetidos y comprobar si tiene una única solución. Revela una casilla o resuélvelo entero y copia la solución.",
+      },
+      fr: {
+        name: "Solveur de sudoku",
+        description:
+          "Saisissez ou collez une grille de sudoku 9×9 pour repérer les doublons et vérifier si la solution est unique. Révélez une case ou résolvez la grille et copiez la solution.",
+      },
+      he: {
+        name: "פותר סודוקו",
+        description:
+          "הזינו או הדביקו לוח סודוקו 9×9 כדי לאתר ספרות כפולות ולבדוק אם יש פתרון יחיד. חשפו ספרה אחת או פתרו את הלוח כולו והעתיקו את הפתרון.",
+      },
+      hi: {
+        name: "सुडोकू सॉल्वर",
+        description:
+          "9×9 की सुडोकू पहेली भरें या पेस्ट करें। दोहराए गए अंक खोजें और जाँचें कि हल सिर्फ़ एक है या नहीं। किसी एक खाने का अंक देखें या पूरा हल कॉपी करें।",
+      },
+      id: {
+        name: "Pemecah Sudoku",
+        description:
+          "Masukkan atau tempel Sudoku 9×9 untuk menemukan angka berulang dan memeriksa apakah solusinya tunggal. Buka satu sel atau selesaikan seluruh papan dan salin solusinya.",
+      },
+      it: {
+        name: "Risolutore di sudoku",
+        description:
+          "Inserisci o incolla un sudoku 9×9 per trovare i duplicati e verificare se la soluzione è unica. Scopri una casella o risolvi tutta la griglia e copia la soluzione.",
+      },
+      ja: {
+        name: "ナンプレ解答ツール",
+        description:
+          "9×9のナンプレ（数独）を入力または貼り付けて、数字の重複や解が1通りかどうかを確認できます。1マスだけ答えを見たり、解答全体を表示してコピーしたりできます。",
+      },
+      ko: {
+        name: "스도쿠 풀이기",
+        description:
+          "9×9 스도쿠를 입력하거나 붙여넣어 중복된 숫자를 찾고 정답이 하나뿐인지 확인하세요. 한 칸만 힌트로 보거나 전체 정답을 확인하고 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyelesai Sudoku",
+        description:
+          "Masukkan atau tampal Sudoku 9×9 untuk mengesan angka berulang dan menyemak sama ada hanya ada satu penyelesaian. Dedahkan satu petak atau salin penyelesaian penuh.",
+      },
+      nl: {
+        name: "Sudoku-oplosser",
+        description:
+          "Voer een sudoku van 9×9 in of plak de puzzel. Spoor dubbele cijfers op en controleer of er één oplossing is. Onthul één vakje of kopieer de hele oplossing.",
+      },
+      no: {
+        name: "Sudokuløser",
+        description:
+          "Skriv inn eller lim inn en sudoku på 9×9 ruter. Finn gjentatte tall og sjekk om oppgaven har én løsning. Vis én rute eller løs hele brettet og kopier svaret.",
+      },
+      pl: {
+        name: "Rozwiązywanie sudoku online",
+        description:
+          "Wpisz lub wklej sudoku 9×9. Znajdź powtarzające się cyfry i sprawdź, czy rozwiązanie jest jednoznaczne. Odkryj jedno pole lub skopiuj całe rozwiązanie.",
+      },
+      pt: {
+        name: "Solucionador de sudoku",
+        description:
+          "Digite ou cole um sudoku 9×9 para encontrar números repetidos e verificar se há uma única solução. Revele uma casa ou resolva a grade inteira e copie a solução.",
+      },
+      ru: {
+        name: "Решатель судоку онлайн",
+        description:
+          "Введите или вставьте судоку 9×9. Найдите повторы и проверьте, единственно ли решение. Откройте одну клетку или решите судоку целиком и скопируйте ответ.",
+      },
+      sv: {
+        name: "Sudokulösare",
+        description:
+          "Skriv in eller klistra in ett sudoku med 9×9 rutor. Hitta dubbletter och kontrollera om lösningen är unik. Visa en ruta eller lös hela sudokut och kopiera svaret.",
+      },
+      th: {
+        name: "เครื่องมือเฉลยซูโดกุ",
+        description:
+          "กรอกหรือวางโจทย์ซูโดกุ 9×9 เพื่อหาตัวเลขซ้ำและตรวจว่ามีคำตอบเดียวหรือไม่ เลือกดูเฉลยทีละช่องหรือดูและคัดลอกคำตอบทั้งตารางได้",
+      },
+      tr: {
+        name: "Sudoku Çözücü",
+        description:
+          "9×9 Sudoku tablosunu girin veya yapıştırın. Tekrarlanan rakamları bulun, çözümün tek olup olmadığını kontrol edin. Bir hücreyi açın ya da tüm çözümü kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ giải Sudoku",
+        description:
+          "Nhập hoặc dán bảng Sudoku 9×9 để tìm số trùng và kiểm tra xem đề có nghiệm duy nhất hay không. Xem gợi ý cho một ô hoặc giải cả bảng và sao chép đáp án.",
+      },
+      "zh-CN": {
+        name: "数独求解器",
+        description:
+          "输入或粘贴 9×9 数独，找出重复数字，检查题目是否有唯一解。可以只看一格提示，也可以查看并复制完整答案。",
+      },
+      "zh-TW": {
+        name: "數獨解題器",
+        description:
+          "輸入或貼上 9×9 數獨，找出重複的數字，檢查是否只有一組解答。可以只看一格提示，也能查看並複製完整解答。",
+      },
+    },
+    relatedTools: ["stopwatch", "chess-board-editor"],
   },
   "sup-to-srt-converter": {
     slug: "sup-to-srt-converter",

@@ -1,0 +1,4 @@
+{
+  "name": "Solucionador de sudokus",
+  "description": "Introduce o pega un sudoku de 9×9 para detectar números repetidos y comprobar si tiene una única solución. Revela una casilla o resuélvelo entero y copia la solución."
+}

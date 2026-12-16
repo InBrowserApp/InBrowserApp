@@ -4048,6 +4048,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "subtitle-drift-fixer",
   },
   {
+    category: "games",
+    name: "ナンプレ解答ツール",
+    slug: "sudoku-solver",
+  },
+  {
     category: "video",
     name: "SUP・PGS 字幕を SRT に変換",
     slug: "sup-to-srt-converter",

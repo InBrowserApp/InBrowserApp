@@ -1,0 +1,4 @@
+{
+  "name": "Sudoku Solver",
+  "description": "Enter or paste a 9×9 Sudoku to find duplicates and check for a unique solution. Reveal one cell or solve the whole grid and copy the answer."
+}
