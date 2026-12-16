@@ -912,8 +912,8 @@ catalogs:
       specifier: 0.8.1
       version: 0.8.1
     cborg:
-      specifier: 7.0.0
-      version: 7.0.0
+      specifier: 7.0.1
+      version: 7.0.1
     cfb:
       specifier: 1.2.2
       version: 1.2.2
@@ -8777,7 +8777,7 @@ importers:
         version: 7.4.14(@types/node@26.6.12)(esbuild@0.28.2)(idb-keyval@6.3.0)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
       cborg:
         specifier: 'catalog:'
-        version: 7.0.0
+        version: 7.0.1
       lossless-json:
         specifier: 'catalog:'
         version: 4.3.3
@@ -36330,8 +36330,8 @@ packages:
     resolution: {integrity: sha512-DwiF3Jd5RW6kJuTQMzQb/sdZD03utp15EcQNOMTvE/ZYCdDPzETsGOY5lj8imKxbsEuYvOzcMSiKLiT4C2/2Lw==}
     hasBin: true
 
-  cborg@7.0.0:
-    resolution: {integrity: sha512-YYXJ+ozY26INm46oz2P+iOww/LhrfgPz2CuHaskDcitt0rKyh6LlWhNCfMlxxcdD+k7m0TspkRvcPPXAGYzZ8w==}
+  cborg@7.0.1:
+    resolution: {integrity: sha512-R4sMyRyL6ks4QsQBE4KD+NJFavdZO6zGLxJKxZuodUbzdv6PY492rUSMS8nMobEByDqS+geDCNGIGbaWvHEK3A==}
     hasBin: true
 
   ccount@2.0.1:
@@ -43219,7 +43219,7 @@ snapshots:
   '@ipld/car@6.2.1':
     dependencies:
       '@ipld/dag-cbor': 11.0.0
-      cborg: 7.0.0
+      cborg: 7.0.1
       multiformats: 14.0.7
       varint: 6.0.0
 
@@ -43230,7 +43230,7 @@ snapshots:
 
   '@ipld/dag-cbor@11.0.0':
     dependencies:
-      cborg: 7.0.0
+      cborg: 7.0.1
       multiformats: 14.0.7
 
   '@ipld/dag-json@11.0.1':
@@ -46999,7 +46999,7 @@ snapshots:
 
   cborg@6.2.1: {}
 
-  cborg@7.0.0: {}
+  cborg@7.0.1: {}
 
   ccount@2.0.1: {}
 
