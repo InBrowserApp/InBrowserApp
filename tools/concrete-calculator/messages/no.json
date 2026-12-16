@@ -21,5 +21,6 @@
   "example": "Last eksempel",
   "copy": "Kopier anslag",
   "copied": "Kopiert",
-  "failed": "Kopiering mislyktes"
+  "failed": "Kopiering mislyktes",
+  "invalid": "Skriv inn et tall med opptil 12 tegn uten grupperingsskilletegn."
 }

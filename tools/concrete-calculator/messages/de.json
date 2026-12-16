@@ -21,5 +21,6 @@
   "example": "Beispiel laden",
   "copy": "Schätzung kopieren",
   "copied": "Kopiert",
-  "failed": "Kopieren fehlgeschlagen"
+  "failed": "Kopieren fehlgeschlagen",
+  "invalid": "Gib eine Zahl mit höchstens 12 Zeichen ohne Gruppierungstrennzeichen ein."
 }

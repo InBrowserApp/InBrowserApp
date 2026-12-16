@@ -21,5 +21,6 @@
   "example": "Tải ví dụ",
   "copy": "Sao chép ước tính",
   "copied": "Đã sao chép",
-  "failed": "Sao chép không thành công"
+  "failed": "Sao chép không thành công",
+  "invalid": "Nhập số tối đa 12 ký tự, không dùng dấu phân cách hàng nghìn."
 }

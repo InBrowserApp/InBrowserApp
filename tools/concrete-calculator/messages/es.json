@@ -21,5 +21,6 @@
   "example": "Cargar ejemplo",
   "copy": "Copiar estimación",
   "copied": "Copiado",
-  "failed": "Error al copiar"
+  "failed": "Error al copiar",
+  "invalid": "Introduce un número de hasta 12 caracteres sin separadores de miles."
 }

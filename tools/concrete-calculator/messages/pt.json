@@ -21,5 +21,6 @@
   "example": "Carregar exemplo",
   "copy": "Copiar estimativa",
   "copied": "Copiado",
-  "failed": "Falha ao copiar"
+  "failed": "Falha ao copiar",
+  "invalid": "Digite um número de até 12 caracteres sem separadores de milhar."
 }

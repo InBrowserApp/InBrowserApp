@@ -21,5 +21,6 @@
   "example": "Load example",
   "copy": "Copy estimate",
   "copied": "Copied",
-  "failed": "Copy failed"
+  "failed": "Copy failed",
+  "invalid": "Enter a number of up to 12 characters without grouping separators."
 }

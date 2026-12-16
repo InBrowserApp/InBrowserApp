@@ -21,5 +21,6 @@
   "example": "Ladda exempel",
   "copy": "Kopiera uppskattning",
   "copied": "Kopierat",
-  "failed": "Kopiering misslyckades"
+  "failed": "Kopiering misslyckades",
+  "invalid": "Ange ett tal med högst 12 tecken utan grupperingsavgränsare."
 }

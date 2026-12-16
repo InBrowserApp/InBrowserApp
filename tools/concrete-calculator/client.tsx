@@ -29,30 +29,21 @@ export default function ConcreteCalculator({
   const [input, setInput] = useState(example)
   const { errors, result } = calculate(input, lang)
   const rectangle = input.shape === "rectangle"
-  const blank = !(
-    input.depth ||
-    input.yield ||
-    (rectangle ? input.length || input.width : input.diameter)
-  )
-  const copy = result
-    ? [
-        ...result.rows.map(
-          (r) =>
-            m.net +
-            ": " +
-            r.net +
-            " " +
-            r.unit +
-            " · " +
-            m.order +
-            ": " +
-            r.order +
-            " " +
-            r.unit
-        ),
-        ...(result.bags ? [m.bags + ": " + result.bags] : []),
-      ].join("\n")
-    : ""
+  const blank =
+    input.quantity === "1" &&
+    input.extra === "0" &&
+    !(
+      input.depth ||
+      input.yield ||
+      (rectangle ? input.length || input.width : input.diameter)
+    )
+  const lines =
+    result?.rows.map(
+      ({ unit, net, order }) =>
+        `${m.net}: ${net} ${unit} · ${m.order}: ${order} ${unit}`
+    ) ?? []
+  if (result?.bags) lines.push(m.bags + ": " + result.bags)
+  const copy = lines.join("\n")
   function field(key: Field) {
     const error = errors[key]
     const unit = key === "quantity" || key === "extra" ? null : input.units[key]
@@ -186,16 +177,16 @@ export default function ConcreteCalculator({
           <table className="w-full table-fixed text-start tabular-nums">
             <thead>
               <tr>
-                {[m.unit, m.net, m.order].map((s, i) => (
+                <th scope="col" className="w-12 sm:w-16">
+                  <span className="sr-only">{m.unit}</span>
+                </th>
+                {[m.net, m.order].map((label) => (
                   <th
-                    key={s}
+                    key={label}
                     scope="col"
-                    className={
-                      "pb-3 text-start text-xs font-medium sm:text-sm " +
-                      (i === 0 ? "w-12 sm:w-16" : "ps-2")
-                    }
+                    className="ps-2 pb-3 text-start text-xs font-medium sm:text-sm"
                   >
-                    {i === 0 ? <span className="sr-only">{s}</span> : s}
+                    {label}
                   </th>
                 ))}
               </tr>

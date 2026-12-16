@@ -37,7 +37,9 @@ const D = Decimal.clone({ precision: 96 })
 const pi = D.acos(-1)
 
 export function calculate(input: Input, lang: string) {
-  const errors: Partial<Record<Field, "positive" | "integer" | "percent">> = {}
+  const errors: Partial<
+    Record<Field, "invalid" | "positive" | "integer" | "percent">
+  > = {}
   function read(key: Field) {
     const raw = input[key].trim()
     if (!raw) return
@@ -45,12 +47,16 @@ export function calculate(input: Input, lang: string) {
       raw.length > 12 || /[eE]/.test(raw)
         ? null
         : parseDecimalText(raw, lang, { allowGrouping: false })
-    const n = parsed?.kind === "valid" ? new D(parsed.value) : null
+    if (parsed?.kind !== "valid") {
+      errors[key] = "invalid"
+      return
+    }
+    const n = new D(parsed.value)
     if (key === "quantity") {
-      if (!n || n.lte(0) || !n.isInteger()) errors[key] = "integer"
+      if (n.lte(0) || !n.isInteger()) errors[key] = "integer"
     } else if (key === "extra") {
-      if (!n || n.lt(0) || n.gt(100)) errors[key] = "percent"
-    } else if (!n || n.lte(0)) errors[key] = "positive"
+      if (n.lt(0) || n.gt(100)) errors[key] = "percent"
+    } else if (n.lte(0)) errors[key] = "positive"
     return errors[key] ? undefined : n
   }
   function dimension(key: Dimension) {

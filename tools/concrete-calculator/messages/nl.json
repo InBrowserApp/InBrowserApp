@@ -21,5 +21,6 @@
   "example": "Voorbeeld laden",
   "copy": "Schatting kopiëren",
   "copied": "Gekopieerd",
-  "failed": "Kopiëren mislukt"
+  "failed": "Kopiëren mislukt",
+  "invalid": "Voer een getal van maximaal 12 tekens zonder groeperingsscheidingstekens in."
 }

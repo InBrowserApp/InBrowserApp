@@ -21,5 +21,6 @@
   "example": "Wczytaj przykład",
   "copy": "Kopiuj szacunek",
   "copied": "Skopiowano",
-  "failed": "Nie udało się skopiować"
+  "failed": "Nie udało się skopiować",
+  "invalid": "Wpisz liczbę o maksymalnie 12 znakach bez separatorów grupowania."
 }

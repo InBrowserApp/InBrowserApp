@@ -21,5 +21,6 @@
   "example": "Carica esempio",
   "copy": "Copia stima",
   "copied": "Copiato",
-  "failed": "Copia non riuscita"
+  "failed": "Copia non riuscita",
+  "invalid": "Inserisci un numero di massimo 12 caratteri senza separatori delle migliaia."
 }

@@ -21,5 +21,6 @@
   "example": "Muat contoh",
   "copy": "Salin anggaran",
   "copied": "Disalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "invalid": "Masukkan nombor sehingga 12 aksara tanpa pemisah kumpulan."
 }

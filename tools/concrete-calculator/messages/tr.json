@@ -21,5 +21,6 @@
   "example": "Örneği yükle",
   "copy": "Tahmini kopyala",
   "copied": "Kopyalandı",
-  "failed": "Kopyalama başarısız"
+  "failed": "Kopyalama başarısız",
+  "invalid": "Gruplama ayırıcıları olmadan en fazla 12 karakterli bir sayı girin."
 }
