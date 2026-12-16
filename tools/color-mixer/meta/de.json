@@ -1,0 +1,4 @@
+{
+  "name": "Farbmischer",
+  "description": "Mische zwei HEX-Farben in jedem Verhältnis. Vergleiche sRGB und lineares sRGB, probiere Zwischentöne aus und kopiere HEX, RGB oder color-mix() für CSS."
+}

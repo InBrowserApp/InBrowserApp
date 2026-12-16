@@ -14078,6 +14078,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "color-mixer",
+    language: "ar",
+  },
+  {
+    slug: "color-mixer",
+    language: "de",
+  },
+  {
+    slug: "color-mixer",
+    language: "en",
+  },
+  {
+    slug: "color-mixer",
+    language: "es",
+  },
+  {
+    slug: "color-mixer",
+    language: "fr",
+  },
+  {
+    slug: "color-mixer",
+    language: "he",
+  },
+  {
+    slug: "color-mixer",
+    language: "hi",
+  },
+  {
+    slug: "color-mixer",
+    language: "id",
+  },
+  {
+    slug: "color-mixer",
+    language: "it",
+  },
+  {
+    slug: "color-mixer",
+    language: "ja",
+  },
+  {
+    slug: "color-mixer",
+    language: "ko",
+  },
+  {
+    slug: "color-mixer",
+    language: "ms",
+  },
+  {
+    slug: "color-mixer",
+    language: "nl",
+  },
+  {
+    slug: "color-mixer",
+    language: "no",
+  },
+  {
+    slug: "color-mixer",
+    language: "pl",
+  },
+  {
+    slug: "color-mixer",
+    language: "pt",
+  },
+  {
+    slug: "color-mixer",
+    language: "ru",
+  },
+  {
+    slug: "color-mixer",
+    language: "sv",
+  },
+  {
+    slug: "color-mixer",
+    language: "th",
+  },
+  {
+    slug: "color-mixer",
+    language: "tr",
+  },
+  {
+    slug: "color-mixer",
+    language: "vi",
+  },
+  {
+    slug: "color-mixer",
+    language: "zh-CN",
+  },
+  {
+    slug: "color-mixer",
+    language: "zh-TW",
+  },
+  {
     slug: "color-palette-generator",
     language: "ar",
   },

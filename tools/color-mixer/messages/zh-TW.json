@@ -1,0 +1,17 @@
+{
+  "first": "第一個顏色",
+  "second": "第二個顏色",
+  "pickFirst": "選取第一個顏色",
+  "pickSecond": "選取第二個顏色",
+  "invalid": "請輸入 3 碼或 6 碼的十六進位色碼，例如 #09F 或 #0099FF。",
+  "ratio": "第二個顏色的比例",
+  "space": "混色方式",
+  "standard": "sRGB",
+  "linear": "線性 sRGB",
+  "result": "混合後的顏色",
+  "steps": "混色比例",
+  "choose": "將第二個顏色的比例設為 {percent}%",
+  "copy": "複製 {format}",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}

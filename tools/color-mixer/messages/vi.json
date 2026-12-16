@@ -1,0 +1,17 @@
+{
+  "first": "Màu thứ nhất",
+  "second": "Màu thứ hai",
+  "pickFirst": "Chọn màu thứ nhất",
+  "pickSecond": "Chọn màu thứ hai",
+  "invalid": "Nhập mã HEX gồm 3 hoặc 6 chữ số thập lục phân, ví dụ #09F hoặc #0099FF.",
+  "ratio": "Tỷ lệ màu thứ hai",
+  "space": "Cách trộn màu",
+  "standard": "sRGB",
+  "linear": "sRGB tuyến tính",
+  "result": "Màu sau khi trộn",
+  "steps": "Tỷ lệ trộn",
+  "choose": "Đặt tỷ lệ màu thứ hai là {percent}%",
+  "copy": "Sao chép {format}",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

@@ -1,0 +1,17 @@
+{
+  "first": "Warna pertama",
+  "second": "Warna kedua",
+  "pickFirst": "Pilih warna pertama",
+  "pickSecond": "Pilih warna kedua",
+  "invalid": "Masukkan 3 atau 6 digit HEX, contohnya #09F atau #0099FF.",
+  "ratio": "Peratus warna kedua",
+  "space": "Kaedah campuran",
+  "standard": "sRGB",
+  "linear": "sRGB linear",
+  "result": "Warna hasil campuran",
+  "steps": "Nisbah campuran",
+  "choose": "Gunakan {percent}% warna kedua",
+  "copy": "Salin {format}",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

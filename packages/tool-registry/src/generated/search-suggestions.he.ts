@@ -769,6 +769,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "ערבוב צבעים",
+    slug: "color-mixer",
+  },
+  {
+    category: "web",
     name: "מחולל פלטות צבעים",
     slug: "color-palette-generator",
   },

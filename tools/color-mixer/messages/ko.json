@@ -1,0 +1,17 @@
+{
+  "first": "첫 번째 색상",
+  "second": "두 번째 색상",
+  "pickFirst": "첫 번째 색상 선택",
+  "pickSecond": "두 번째 색상 선택",
+  "invalid": "#09F 또는 #0099FF처럼 3자리나 6자리 16진수 색상 코드를 입력하세요.",
+  "ratio": "두 번째 색상 비율",
+  "space": "혼합 방식",
+  "standard": "sRGB",
+  "linear": "선형 sRGB",
+  "result": "혼합 색상",
+  "steps": "혼합 비율",
+  "choose": "두 번째 색상 비율을 {percent}%로 설정",
+  "copy": "{format} 복사",
+  "copied": "복사됨",
+  "failed": "복사 실패"
+}

@@ -769,6 +769,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "เครื่องผสมสีออนไลน์",
+    slug: "color-mixer",
+  },
+  {
+    category: "web",
     name: "เครื่องสร้างชุดสี",
     slug: "color-palette-generator",
   },

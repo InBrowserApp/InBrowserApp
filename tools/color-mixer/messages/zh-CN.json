@@ -1,0 +1,17 @@
+{
+  "first": "第一种颜色",
+  "second": "第二种颜色",
+  "pickFirst": "选择第一种颜色",
+  "pickSecond": "选择第二种颜色",
+  "invalid": "请输入 3 位或 6 位十六进制色值，例如 #09F 或 #0099FF。",
+  "ratio": "第二种颜色占比",
+  "space": "混色方式",
+  "standard": "sRGB",
+  "linear": "线性 sRGB",
+  "result": "混合后的颜色",
+  "steps": "混色比例",
+  "choose": "将第二种颜色的占比设为 {percent}%",
+  "copy": "复制 {format}",
+  "copied": "已复制",
+  "failed": "复制失败"
+}

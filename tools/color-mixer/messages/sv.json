@@ -1,0 +1,17 @@
+{
+  "first": "Första färgen",
+  "second": "Andra färgen",
+  "pickFirst": "Välj den första färgen",
+  "pickSecond": "Välj den andra färgen",
+  "invalid": "Ange 3 eller 6 hexadecimala siffror, till exempel #09F eller #0099FF.",
+  "ratio": "Andel av den andra färgen",
+  "space": "Blandningsmetod",
+  "standard": "sRGB",
+  "linear": "Linjärt sRGB",
+  "result": "Blandad färg",
+  "steps": "Blandningsförhållanden",
+  "choose": "Använd {percent} % av den andra färgen",
+  "copy": "Kopiera {format}",
+  "copied": "Kopierat",
+  "failed": "Det gick inte att kopiera"
+}

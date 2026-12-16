@@ -1,0 +1,4 @@
+{
+  "name": "Misturador de cores",
+  "description": "Misture duas cores HEX na proporção que quiser. Compare sRGB e sRGB linear, teste tons intermediários e copie o código HEX, RGB ou a função CSS color-mix()."
+}

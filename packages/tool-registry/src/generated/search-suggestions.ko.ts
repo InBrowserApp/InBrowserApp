@@ -769,6 +769,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "색상 혼합기",
+    slug: "color-mixer",
+  },
+  {
+    category: "web",
     name: "색상 팔레트 생성기",
     slug: "color-palette-generator",
   },

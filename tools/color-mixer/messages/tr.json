@@ -1,0 +1,17 @@
+{
+  "first": "Birinci renk",
+  "second": "İkinci renk",
+  "pickFirst": "Birinci rengi seç",
+  "pickSecond": "İkinci rengi seç",
+  "invalid": "#09F veya #0099FF gibi 3 ya da 6 haneli bir HEX kodu girin.",
+  "ratio": "İkinci rengin oranı",
+  "space": "Karıştırma yöntemi",
+  "standard": "sRGB",
+  "linear": "Doğrusal sRGB",
+  "result": "Elde edilen renk",
+  "steps": "Karışım oranları",
+  "choose": "İkinci rengi %{percent} oranında kullan",
+  "copy": "{format} değerini kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}
