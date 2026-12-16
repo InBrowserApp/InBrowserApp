@@ -82986,6 +82986,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "volume-calculator",
+    language: "ar",
+  },
+  {
+    slug: "volume-calculator",
+    language: "de",
+  },
+  {
+    slug: "volume-calculator",
+    language: "en",
+  },
+  {
+    slug: "volume-calculator",
+    language: "es",
+  },
+  {
+    slug: "volume-calculator",
+    language: "fr",
+  },
+  {
+    slug: "volume-calculator",
+    language: "he",
+  },
+  {
+    slug: "volume-calculator",
+    language: "hi",
+  },
+  {
+    slug: "volume-calculator",
+    language: "id",
+  },
+  {
+    slug: "volume-calculator",
+    language: "it",
+  },
+  {
+    slug: "volume-calculator",
+    language: "ja",
+  },
+  {
+    slug: "volume-calculator",
+    language: "ko",
+  },
+  {
+    slug: "volume-calculator",
+    language: "ms",
+  },
+  {
+    slug: "volume-calculator",
+    language: "nl",
+  },
+  {
+    slug: "volume-calculator",
+    language: "no",
+  },
+  {
+    slug: "volume-calculator",
+    language: "pl",
+  },
+  {
+    slug: "volume-calculator",
+    language: "pt",
+  },
+  {
+    slug: "volume-calculator",
+    language: "ru",
+  },
+  {
+    slug: "volume-calculator",
+    language: "sv",
+  },
+  {
+    slug: "volume-calculator",
+    language: "th",
+  },
+  {
+    slug: "volume-calculator",
+    language: "tr",
+  },
+  {
+    slug: "volume-calculator",
+    language: "vi",
+  },
+  {
+    slug: "volume-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "volume-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "warc-viewer",
     language: "ar",
   },

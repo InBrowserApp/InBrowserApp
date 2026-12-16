@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de volumen",
+  "description": "Calcula el volumen de una caja, un cubo, un cilindro, una esfera, un cono o una pirámide de base cuadrada. Consulta el resultado en m³, litros y galones."
+}
