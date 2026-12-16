@@ -1,0 +1,17 @@
+{
+  "points": "Två punkter",
+  "hint": "Ange heltal, decimaltal eller bråk som -3/4.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "invalid": "Använd ett tal eller bråk med nämnare skild från noll, högst 40 tecken.",
+  "same": "Punkterna sammanfaller. Ändra en koordinat för att definiera en linje.",
+  "empty": "Ange alla fyra koordinater för att visa linjen.",
+  "slope": "Lutning",
+  "rise": "Höjdändring (Δy)",
+  "run": "Horisontell ändring (Δx)",
+  "equation": "Linjens ekvation",
+  "vertical": "Odefinierad",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

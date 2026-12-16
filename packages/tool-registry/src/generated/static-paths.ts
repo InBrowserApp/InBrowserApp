@@ -71026,6 +71026,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "slope-calculator",
+    language: "ar",
+  },
+  {
+    slug: "slope-calculator",
+    language: "de",
+  },
+  {
+    slug: "slope-calculator",
+    language: "en",
+  },
+  {
+    slug: "slope-calculator",
+    language: "es",
+  },
+  {
+    slug: "slope-calculator",
+    language: "fr",
+  },
+  {
+    slug: "slope-calculator",
+    language: "he",
+  },
+  {
+    slug: "slope-calculator",
+    language: "hi",
+  },
+  {
+    slug: "slope-calculator",
+    language: "id",
+  },
+  {
+    slug: "slope-calculator",
+    language: "it",
+  },
+  {
+    slug: "slope-calculator",
+    language: "ja",
+  },
+  {
+    slug: "slope-calculator",
+    language: "ko",
+  },
+  {
+    slug: "slope-calculator",
+    language: "ms",
+  },
+  {
+    slug: "slope-calculator",
+    language: "nl",
+  },
+  {
+    slug: "slope-calculator",
+    language: "no",
+  },
+  {
+    slug: "slope-calculator",
+    language: "pl",
+  },
+  {
+    slug: "slope-calculator",
+    language: "pt",
+  },
+  {
+    slug: "slope-calculator",
+    language: "ru",
+  },
+  {
+    slug: "slope-calculator",
+    language: "sv",
+  },
+  {
+    slug: "slope-calculator",
+    language: "th",
+  },
+  {
+    slug: "slope-calculator",
+    language: "tr",
+  },
+  {
+    slug: "slope-calculator",
+    language: "vi",
+  },
+  {
+    slug: "slope-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "slope-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "slug-generator",
     language: "ar",
   },

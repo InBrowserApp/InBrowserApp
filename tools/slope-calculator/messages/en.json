@@ -1,0 +1,17 @@
+{
+  "points": "Two points",
+  "hint": "Enter integers, decimals or fractions such as -3/4.",
+  "clear": "Clear",
+  "example": "Load example",
+  "invalid": "Use a number or fraction with a nonzero denominator, up to 40 characters.",
+  "same": "These points coincide. Change one coordinate to define a line.",
+  "empty": "Enter all four coordinates to see the line.",
+  "slope": "Slope",
+  "rise": "Rise (Δy)",
+  "run": "Run (Δx)",
+  "equation": "Line equation",
+  "vertical": "Undefined",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

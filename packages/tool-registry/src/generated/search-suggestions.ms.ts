@@ -3863,6 +3863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sitemap-xml-generator",
   },
   {
+    category: "math",
+    name: "Kalkulator Kecerunan",
+    slug: "slope-calculator",
+  },
+  {
     category: "web",
     name: "Penjana Slug",
     slug: "slug-generator",

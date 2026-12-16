@@ -1,0 +1,17 @@
+{
+  "points": "Dois pontos",
+  "hint": "Digite inteiros, decimais ou frações como -3/4.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "invalid": "Use um número ou fração com denominador diferente de zero, de até 40 caracteres.",
+  "same": "Os pontos coincidem. Altere uma coordenada para definir uma reta.",
+  "empty": "Digite as quatro coordenadas para ver a reta.",
+  "slope": "Coeficiente angular",
+  "rise": "Variação vertical (Δy)",
+  "run": "Variação horizontal (Δx)",
+  "equation": "Equação da reta",
+  "vertical": "Indefinido",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

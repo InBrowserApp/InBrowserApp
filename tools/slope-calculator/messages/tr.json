@@ -1,0 +1,17 @@
+{
+  "points": "İki nokta",
+  "hint": "-3/4 gibi tam sayı, ondalık sayı veya kesir girin.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "invalid": "Paydası sıfır olmayan, en fazla 40 karakterli bir sayı veya kesir kullanın.",
+  "same": "Bu noktalar çakışıyor. Doğru belirlemek için bir koordinatı değiştirin.",
+  "empty": "Doğruyu görmek için dört koordinatın tamamını girin.",
+  "slope": "Eğim",
+  "rise": "Düşey değişim (Δy)",
+  "run": "Yatay değişim (Δx)",
+  "equation": "Doğru denklemi",
+  "vertical": "Tanımsız",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

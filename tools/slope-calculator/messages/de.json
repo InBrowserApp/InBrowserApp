@@ -1,0 +1,17 @@
+{
+  "points": "Zwei Punkte",
+  "hint": "Gib ganze Zahlen, Dezimalzahlen oder Brüche wie -3/4 ein.",
+  "clear": "Löschen",
+  "example": "Beispiel laden",
+  "invalid": "Verwende eine Zahl oder einen Bruch mit Nenner ungleich null und höchstens 40 Zeichen.",
+  "same": "Die Punkte fallen zusammen. Ändere eine Koordinate, um eine Gerade festzulegen.",
+  "empty": "Gib alle vier Koordinaten ein, um die Gerade zu sehen.",
+  "slope": "Steigung",
+  "rise": "Höhenänderung (Δy)",
+  "run": "Horizontaländerung (Δx)",
+  "equation": "Geradengleichung",
+  "vertical": "Nicht definiert",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

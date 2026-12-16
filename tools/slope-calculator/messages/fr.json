@@ -1,0 +1,17 @@
+{
+  "points": "Deux points",
+  "hint": "Saisissez des entiers, décimaux ou fractions comme -3/4.",
+  "clear": "Effacer",
+  "example": "Charger l’exemple",
+  "invalid": "Utilisez un nombre ou une fraction à dénominateur non nul, de 40 caractères maximum.",
+  "same": "Ces points coïncident. Modifiez une coordonnée pour définir une droite.",
+  "empty": "Saisissez les quatre coordonnées pour voir la droite.",
+  "slope": "Pente",
+  "rise": "Variation verticale (Δy)",
+  "run": "Variation horizontale (Δx)",
+  "equation": "Équation de la droite",
+  "vertical": "Non définie",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

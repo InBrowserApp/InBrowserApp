@@ -3863,6 +3863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sitemap-xml-generator",
   },
   {
+    category: "math",
+    name: "Калькулятор углового коэффициента",
+    slug: "slope-calculator",
+  },
+  {
     category: "web",
     name: "Генератор Slug",
     slug: "slug-generator",

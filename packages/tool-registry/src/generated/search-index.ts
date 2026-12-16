@@ -99727,6 +99727,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "slope-calculator",
+    category: "math",
+    icon: "triangle-right",
+    tags: [
+      "slope calculator",
+      "gradient of a line",
+      "rise over run",
+      "two points",
+      "slope intercept form",
+      "line equation",
+      "coordinate geometry",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ميل المستقيم",
+        description:
+          "أوجد ميل ومعادلة مستقيم يمر بنقطتين. أدخل أعدادًا صحيحة أو عشرية أو كسورًا لعرض الميل الدقيق والتغير الرأسي والأفقي والرسم.",
+      },
+      de: {
+        name: "Steigungsrechner",
+        description:
+          "Berechne Steigung und Gleichung einer Geraden durch zwei Punkte. Gib ganze Zahlen, Dezimalzahlen oder Brüche ein und sieh die exakte Steigung, Höhen- und Horizontaländerung sowie den Graphen.",
+      },
+      en: {
+        name: "Slope Calculator",
+        description:
+          "Find the slope and equation of a line through two points. Enter integers, decimals or fractions to see the exact slope, rise, run and graph.",
+      },
+      es: {
+        name: "Calculadora de pendiente",
+        description:
+          "Calcula la pendiente y la ecuación de la recta que pasa por dos puntos. Introduce enteros, decimales o fracciones para ver la pendiente exacta, los cambios vertical y horizontal y la gráfica.",
+      },
+      fr: {
+        name: "Calculateur de pente",
+        description:
+          "Trouvez la pente et l’équation d’une droite passant par deux points. Saisissez des entiers, décimaux ou fractions pour voir la pente exacte, les variations verticale et horizontale et le graphique.",
+      },
+      he: {
+        name: "מחשבון שיפוע",
+        description:
+          "מצאו שיפוע ומשוואת ישר העובר בשתי נקודות. הזינו מספרים שלמים, עשרוניים או שברים לקבלת שיפוע מדויק, שינוי אנכי ואופקי וגרף.",
+      },
+      hi: {
+        name: "ढाल कैलकुलेटर",
+        description:
+          "दो बिंदुओं से गुजरने वाली रेखा की ढाल और समीकरण निकालें। सटीक ढाल, ऊर्ध्वाधर और क्षैतिज बदलाव तथा ग्राफ़ के लिए पूर्णांक, दशमलव या भिन्न दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Gradien",
+        description:
+          "Cari gradien dan persamaan garis melalui dua titik. Masukkan bilangan bulat, desimal, atau pecahan untuk melihat gradien tepat, perubahan vertikal dan horizontal, serta grafik.",
+      },
+      it: {
+        name: "Calcolatore del coefficiente angolare",
+        description:
+          "Trova il coefficiente angolare e l’equazione di una retta passante per due punti. Inserisci interi, decimali o frazioni per vedere pendenza esatta, variazioni verticale e orizzontale e grafico.",
+      },
+      ja: {
+        name: "傾き計算機",
+        description:
+          "2点を通る直線の傾きと方程式を求めます。整数、小数、分数を入力し、正確な傾き、縦横の変化量、グラフを確認できます。",
+      },
+      ko: {
+        name: "기울기 계산기",
+        description:
+          "두 점을 지나는 직선의 기울기와 방정식을 구하세요. 정수, 소수 또는 분수를 입력해 정확한 기울기, 세로·가로 변화량과 그래프를 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kecerunan",
+        description:
+          "Cari kecerunan dan persamaan garis melalui dua titik. Masukkan integer, perpuluhan atau pecahan untuk melihat kecerunan tepat, perubahan menegak dan mendatar serta graf.",
+      },
+      nl: {
+        name: "Richtingscoëfficiënt berekenen",
+        description:
+          "Bereken de richtingscoëfficiënt en vergelijking van een lijn door twee punten. Voer gehele getallen, decimalen of breuken in voor de exacte helling, verticale en horizontale verandering en grafiek.",
+      },
+      no: {
+        name: "Stigningstallkalkulator",
+        description:
+          "Finn stigningstallet og ligningen til en rett linje gjennom to punkter. Skriv inn heltall, desimaltall eller brøker for å se eksakt stigningstall, vertikal og horisontal endring og graf.",
+      },
+      pl: {
+        name: "Kalkulator współczynnika kierunkowego",
+        description:
+          "Oblicz współczynnik kierunkowy i równanie prostej przechodzącej przez dwa punkty. Wpisz liczby całkowite, dziesiętne lub ułamki, aby zobaczyć dokładny wynik i wykres.",
+      },
+      pt: {
+        name: "Calculadora de coeficiente angular",
+        description:
+          "Encontre o coeficiente angular e a equação de uma reta que passa por dois pontos. Digite inteiros, decimais ou frações para ver o valor exato, as variações vertical e horizontal e o gráfico.",
+      },
+      ru: {
+        name: "Калькулятор углового коэффициента",
+        description:
+          "Найдите угловой коэффициент и уравнение прямой через две точки. Вводите целые, десятичные числа или дроби, чтобы увидеть точный наклон, изменения координат и график.",
+      },
+      sv: {
+        name: "Lutningskalkylator",
+        description:
+          "Beräkna lutningen och ekvationen för en linje genom två punkter. Ange heltal, decimaltal eller bråk för att se exakt lutning, höjdändring, horisontell ändring och graf.",
+      },
+      th: {
+        name: "เครื่องคำนวณความชัน",
+        description:
+          "หาความชันและสมการเส้นตรงผ่านสองจุด ป้อนจำนวนเต็ม ทศนิยม หรือเศษส่วนเพื่อดูความชัน ระยะเปลี่ยนแนวตั้งและแนวนอนที่แน่นอนพร้อมกราฟ",
+      },
+      tr: {
+        name: "Eğim Hesaplayıcı",
+        description:
+          "İki noktadan geçen doğrunun eğimini ve denklemini bulun. Kesin eğimi, düşey ve yatay değişimi ve grafiği görmek için tam sayı, ondalık sayı veya kesir girin.",
+      },
+      vi: {
+        name: "Máy tính hệ số góc",
+        description:
+          "Tìm hệ số góc và phương trình đường thẳng qua hai điểm. Nhập số nguyên, số thập phân hoặc phân số để xem hệ số góc chính xác, độ thay đổi đứng, ngang và đồ thị.",
+      },
+      "zh-CN": {
+        name: "斜率计算器",
+        description:
+          "根据两点求直线的斜率和方程。输入整数、小数或分数，查看精确斜率、纵向变化、横向变化及图形。",
+      },
+      "zh-TW": {
+        name: "斜率計算機",
+        description:
+          "根據兩點求直線的斜率和方程式。輸入整數、小數或分數，查看精確斜率、縱向變化、橫向變化及圖形。",
+      },
+    },
+  },
+  {
     slug: "slug-generator",
     category: "web",
     icon: "globe",

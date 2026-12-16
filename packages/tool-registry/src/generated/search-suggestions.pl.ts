@@ -3863,6 +3863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sitemap-xml-generator",
   },
   {
+    category: "math",
+    name: "Kalkulator współczynnika kierunkowego",
+    slug: "slope-calculator",
+  },
+  {
     category: "web",
     name: "Generator Slug",
     slug: "slug-generator",

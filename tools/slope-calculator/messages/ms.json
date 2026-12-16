@@ -1,0 +1,17 @@
+{
+  "points": "Dua titik",
+  "hint": "Masukkan integer, perpuluhan atau pecahan seperti -3/4.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "invalid": "Gunakan nombor atau pecahan dengan penyebut bukan sifar, sehingga 40 aksara.",
+  "same": "Titik ini bertepatan. Ubah satu koordinat untuk menentukan garis.",
+  "empty": "Masukkan keempat-empat koordinat untuk melihat garis.",
+  "slope": "Kecerunan",
+  "rise": "Perubahan menegak (Δy)",
+  "run": "Perubahan mendatar (Δx)",
+  "equation": "Persamaan garis",
+  "vertical": "Tidak ditakrifkan",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

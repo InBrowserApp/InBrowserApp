@@ -1,0 +1,17 @@
+{
+  "points": "Twee punten",
+  "hint": "Voer gehele getallen, decimalen of breuken in zoals -3/4.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "invalid": "Gebruik een getal of breuk met een noemer anders dan nul, maximaal 40 tekens.",
+  "same": "Deze punten vallen samen. Wijzig een coördinaat om een lijn te bepalen.",
+  "empty": "Voer alle vier coördinaten in om de lijn te zien.",
+  "slope": "Richtingscoëfficiënt",
+  "rise": "Verticale verandering (Δy)",
+  "run": "Horizontale verandering (Δx)",
+  "equation": "Lijnvergelijking",
+  "vertical": "Niet gedefinieerd",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

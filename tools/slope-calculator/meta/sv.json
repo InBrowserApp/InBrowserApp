@@ -1,0 +1,4 @@
+{
+  "name": "Lutningskalkylator",
+  "description": "Beräkna lutningen och ekvationen för en linje genom två punkter. Ange heltal, decimaltal eller bråk för att se exakt lutning, höjdändring, horisontell ändring och graf."
+}

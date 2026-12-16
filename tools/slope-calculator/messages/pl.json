@@ -1,0 +1,17 @@
+{
+  "points": "Dwa punkty",
+  "hint": "Wpisz liczby całkowite, dziesiętne lub ułamki, np. -3/4.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "invalid": "Użyj liczby lub ułamka z niezerowym mianownikiem, do 40 znaków.",
+  "same": "Punkty pokrywają się. Zmień jedną współrzędną, aby wyznaczyć prostą.",
+  "empty": "Wpisz wszystkie cztery współrzędne, aby zobaczyć prostą.",
+  "slope": "Współczynnik kierunkowy",
+  "rise": "Zmiana pionowa (Δy)",
+  "run": "Zmiana pozioma (Δx)",
+  "equation": "Równanie prostej",
+  "vertical": "Nieokreślony",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

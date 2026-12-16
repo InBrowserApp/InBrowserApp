@@ -3863,6 +3863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sitemap-xml-generator",
   },
   {
+    category: "math",
+    name: "ढाल कैलकुलेटर",
+    slug: "slope-calculator",
+  },
+  {
     category: "web",
     name: "Slug जेनरेटर",
     slug: "slug-generator",

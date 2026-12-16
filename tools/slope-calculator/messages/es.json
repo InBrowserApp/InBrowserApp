@@ -1,0 +1,17 @@
+{
+  "points": "Dos puntos",
+  "hint": "Introduce enteros, decimales o fracciones como -3/4.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "invalid": "Usa un número o fracción con denominador distinto de cero y hasta 40 caracteres.",
+  "same": "Los puntos coinciden. Cambia una coordenada para definir una recta.",
+  "empty": "Introduce las cuatro coordenadas para ver la recta.",
+  "slope": "Pendiente",
+  "rise": "Cambio vertical (Δy)",
+  "run": "Cambio horizontal (Δx)",
+  "equation": "Ecuación de la recta",
+  "vertical": "Indefinida",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Error al copiar"
+}
