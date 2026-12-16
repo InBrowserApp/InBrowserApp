@@ -24120,6 +24120,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["css-grid-generator", "css-clamp-calculator"],
   },
   {
+    slug: "css-transform-generator",
+    category: "web",
+    icon: "rotate-cw",
+    tags: [
+      "CSS",
+      "CSS transform",
+      "transform-origin",
+      "rotate",
+      "translate",
+      "scale",
+      "skew",
+      "2D transform",
+      "generator",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد تحويلات CSS",
+        description:
+          "عاين تحويلات CSS ثنائية الأبعاد أثناء تدوير عنصر وتغيير حجمه وإمالته وتحريكه. اختر أصل التحويل وانسخ تصريحات CSS لورقة الأنماط.",
+      },
+      de: {
+        name: "CSS-Transform-Generator",
+        description:
+          "Sieh 2D-CSS-Transformationen in der Vorschau, während du ein Element drehst, skalierst, neigst und verschiebst. Wähle den Transformationsursprung und kopiere die CSS-Deklarationen.",
+      },
+      en: {
+        name: "CSS Transform Generator",
+        description:
+          "Preview 2D CSS transforms as you rotate, scale, skew and move an element. Choose the transform origin and copy the CSS declarations for your stylesheet.",
+      },
+      es: {
+        name: "Generador CSS transform",
+        description:
+          "Previsualiza transformaciones CSS 2D al girar, escalar, sesgar y mover un elemento. Elige el origen de transformación y copia las declaraciones CSS para tu hoja de estilos.",
+      },
+      fr: {
+        name: "Générateur CSS transform",
+        description:
+          "Prévisualisez les transformations CSS 2D en faisant pivoter, redimensionner, incliner et déplacer un élément. Choisissez l’origine de transformation et copiez les déclarations CSS dans votre feuille de style.",
+      },
+      he: {
+        name: "מחולל טרנספורמציות CSS",
+        description:
+          "הציגו טרנספורמציות CSS דו־ממדיות בזמן סיבוב, שינוי גודל, הטיה והזזה של אלמנט. בחרו נקודת מוצא והעתיקו הצהרות CSS לגיליון הסגנון.",
+      },
+      hi: {
+        name: "CSS ट्रांसफ़ॉर्म जनरेटर",
+        description:
+          "तत्व को घुमाते, स्केल, तिरछा और स्थानांतरित करते हुए 2D CSS ट्रांसफ़ॉर्म देखें। ट्रांसफ़ॉर्म मूल चुनें और स्टाइलशीट के लिए CSS डिक्लेरेशन कॉपी करें।",
+      },
+      id: {
+        name: "Generator Transformasi CSS",
+        description:
+          "Pratinjau transformasi CSS 2D saat memutar, mengubah skala, memiringkan, dan menggeser elemen. Pilih titik asal transformasi dan salin deklarasi CSS.",
+      },
+      it: {
+        name: "Generatore CSS transform",
+        description:
+          "Visualizza le trasformazioni CSS 2D mentre ruoti, ridimensioni, inclini e sposti un elemento. Scegli l’origine della trasformazione e copia le dichiarazioni CSS nel foglio di stile.",
+      },
+      ja: {
+        name: "CSS transform ジェネレーター",
+        description:
+          "要素の回転、拡大縮小、傾斜、移動を操作しながら2D CSS変形をプレビューします。変形原点を選び、スタイルシート用のCSS宣言をコピーできます。",
+      },
+      ko: {
+        name: "CSS transform 생성기",
+        description:
+          "요소를 회전, 크기 조절, 기울이기, 이동하면서 2D CSS 변형을 미리 보세요. 변형 원점을 선택하고 스타일시트에 넣을 CSS 선언을 복사합니다.",
+      },
+      ms: {
+        name: "Penjana Transformasi CSS",
+        description:
+          "Pratonton transformasi CSS 2D sambil memutar, menskala, menyerongkan dan menggerakkan elemen. Pilih titik asal transformasi dan salin deklarasi CSS.",
+      },
+      nl: {
+        name: "CSS transform-generator",
+        description:
+          "Bekijk 2D-CSS-transformaties terwijl je een element draait, schaalt, schuintrekt en verplaatst. Kies het transformatiepunt en kopieer de CSS-declaraties voor je stylesheet.",
+      },
+      no: {
+        name: "CSS transform-generator",
+        description:
+          "Forhåndsvis 2D-transformasjoner i CSS mens du roterer, skalerer, skråstiller og flytter et element. Velg transformasjonens origo og kopier CSS-deklarasjonene.",
+      },
+      pl: {
+        name: "Generator CSS transform",
+        description:
+          "Podejrzyj dwuwymiarowe transformacje CSS podczas obracania, skalowania, pochylania i przesuwania elementu. Wybierz punkt transformacji i skopiuj deklaracje CSS.",
+      },
+      pt: {
+        name: "Gerador CSS transform",
+        description:
+          "Visualize transformações CSS 2D ao girar, redimensionar, inclinar e mover um elemento. Escolha a origem da transformação e copie as declarações CSS para sua folha de estilo.",
+      },
+      ru: {
+        name: "Генератор CSS transform",
+        description:
+          "Просматривайте двумерные CSS-трансформации при повороте, масштабировании, наклоне и перемещении элемента. Выберите начало трансформации и скопируйте CSS-декларации.",
+      },
+      sv: {
+        name: "CSS transform-generator",
+        description:
+          "Förhandsvisa 2D-transformationer i CSS medan du roterar, skalar, snedställer och flyttar ett element. Välj transformationsursprung och kopiera CSS-deklarationerna.",
+      },
+      th: {
+        name: "เครื่องสร้าง CSS transform",
+        description:
+          "ดูตัวอย่างการแปลง CSS แบบ 2 มิติขณะหมุน ปรับขนาด เอียง และเลื่อนองค์ประกอบ เลือกจุดกำเนิดการแปลงแล้วคัดลอกคำประกาศ CSS ไปยังสไตล์ชีต",
+      },
+      tr: {
+        name: "CSS Transform Oluşturucu",
+        description:
+          "Bir öğeyi döndürürken, ölçeklerken, eğip taşırken 2B CSS dönüşümlerini önizleyin. Dönüşüm başlangıç noktasını seçin ve CSS bildirimlerini stil sayfanız için kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo CSS transform",
+        description:
+          "Xem trước biến đổi CSS 2D khi xoay, đổi tỷ lệ, nghiêng và di chuyển phần tử. Chọn gốc biến đổi và sao chép khai báo CSS cho biểu định kiểu.",
+      },
+      "zh-CN": {
+        name: "CSS 变换生成器",
+        description:
+          "旋转、缩放、倾斜和平移元素时实时预览二维 CSS 变换。选择变换原点并复制 CSS 声明到样式表。",
+      },
+      "zh-TW": {
+        name: "CSS 變形產生器",
+        description:
+          "旋轉、縮放、傾斜和平移元素時即時預覽二維 CSS 變形。選擇變形原點並複製 CSS 宣告到樣式表。",
+      },
+    },
+    relatedGroups: ["css-effects"],
+    relatedTools: [
+      "css-cubic-bezier-generator",
+      "css-clip-path-generator",
+      "css-border-radius-generator",
+    ],
+  },
+  {
     slug: "csv-editor",
     category: "spreadsheet",
     icon: "table-2",
@@ -147112,6 +147251,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["css-effects"],
     relatedTools: ["css-grid-generator", "css-clamp-calculator"],
+  },
+  "css-transform-generator": {
+    slug: "css-transform-generator",
+    category: "web",
+    icon: "rotate-cw",
+    tags: [
+      "CSS",
+      "CSS transform",
+      "transform-origin",
+      "rotate",
+      "translate",
+      "scale",
+      "skew",
+      "2D transform",
+      "generator",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد تحويلات CSS",
+        description:
+          "عاين تحويلات CSS ثنائية الأبعاد أثناء تدوير عنصر وتغيير حجمه وإمالته وتحريكه. اختر أصل التحويل وانسخ تصريحات CSS لورقة الأنماط.",
+      },
+      de: {
+        name: "CSS-Transform-Generator",
+        description:
+          "Sieh 2D-CSS-Transformationen in der Vorschau, während du ein Element drehst, skalierst, neigst und verschiebst. Wähle den Transformationsursprung und kopiere die CSS-Deklarationen.",
+      },
+      en: {
+        name: "CSS Transform Generator",
+        description:
+          "Preview 2D CSS transforms as you rotate, scale, skew and move an element. Choose the transform origin and copy the CSS declarations for your stylesheet.",
+      },
+      es: {
+        name: "Generador CSS transform",
+        description:
+          "Previsualiza transformaciones CSS 2D al girar, escalar, sesgar y mover un elemento. Elige el origen de transformación y copia las declaraciones CSS para tu hoja de estilos.",
+      },
+      fr: {
+        name: "Générateur CSS transform",
+        description:
+          "Prévisualisez les transformations CSS 2D en faisant pivoter, redimensionner, incliner et déplacer un élément. Choisissez l’origine de transformation et copiez les déclarations CSS dans votre feuille de style.",
+      },
+      he: {
+        name: "מחולל טרנספורמציות CSS",
+        description:
+          "הציגו טרנספורמציות CSS דו־ממדיות בזמן סיבוב, שינוי גודל, הטיה והזזה של אלמנט. בחרו נקודת מוצא והעתיקו הצהרות CSS לגיליון הסגנון.",
+      },
+      hi: {
+        name: "CSS ट्रांसफ़ॉर्म जनरेटर",
+        description:
+          "तत्व को घुमाते, स्केल, तिरछा और स्थानांतरित करते हुए 2D CSS ट्रांसफ़ॉर्म देखें। ट्रांसफ़ॉर्म मूल चुनें और स्टाइलशीट के लिए CSS डिक्लेरेशन कॉपी करें।",
+      },
+      id: {
+        name: "Generator Transformasi CSS",
+        description:
+          "Pratinjau transformasi CSS 2D saat memutar, mengubah skala, memiringkan, dan menggeser elemen. Pilih titik asal transformasi dan salin deklarasi CSS.",
+      },
+      it: {
+        name: "Generatore CSS transform",
+        description:
+          "Visualizza le trasformazioni CSS 2D mentre ruoti, ridimensioni, inclini e sposti un elemento. Scegli l’origine della trasformazione e copia le dichiarazioni CSS nel foglio di stile.",
+      },
+      ja: {
+        name: "CSS transform ジェネレーター",
+        description:
+          "要素の回転、拡大縮小、傾斜、移動を操作しながら2D CSS変形をプレビューします。変形原点を選び、スタイルシート用のCSS宣言をコピーできます。",
+      },
+      ko: {
+        name: "CSS transform 생성기",
+        description:
+          "요소를 회전, 크기 조절, 기울이기, 이동하면서 2D CSS 변형을 미리 보세요. 변형 원점을 선택하고 스타일시트에 넣을 CSS 선언을 복사합니다.",
+      },
+      ms: {
+        name: "Penjana Transformasi CSS",
+        description:
+          "Pratonton transformasi CSS 2D sambil memutar, menskala, menyerongkan dan menggerakkan elemen. Pilih titik asal transformasi dan salin deklarasi CSS.",
+      },
+      nl: {
+        name: "CSS transform-generator",
+        description:
+          "Bekijk 2D-CSS-transformaties terwijl je een element draait, schaalt, schuintrekt en verplaatst. Kies het transformatiepunt en kopieer de CSS-declaraties voor je stylesheet.",
+      },
+      no: {
+        name: "CSS transform-generator",
+        description:
+          "Forhåndsvis 2D-transformasjoner i CSS mens du roterer, skalerer, skråstiller og flytter et element. Velg transformasjonens origo og kopier CSS-deklarasjonene.",
+      },
+      pl: {
+        name: "Generator CSS transform",
+        description:
+          "Podejrzyj dwuwymiarowe transformacje CSS podczas obracania, skalowania, pochylania i przesuwania elementu. Wybierz punkt transformacji i skopiuj deklaracje CSS.",
+      },
+      pt: {
+        name: "Gerador CSS transform",
+        description:
+          "Visualize transformações CSS 2D ao girar, redimensionar, inclinar e mover um elemento. Escolha a origem da transformação e copie as declarações CSS para sua folha de estilo.",
+      },
+      ru: {
+        name: "Генератор CSS transform",
+        description:
+          "Просматривайте двумерные CSS-трансформации при повороте, масштабировании, наклоне и перемещении элемента. Выберите начало трансформации и скопируйте CSS-декларации.",
+      },
+      sv: {
+        name: "CSS transform-generator",
+        description:
+          "Förhandsvisa 2D-transformationer i CSS medan du roterar, skalar, snedställer och flyttar ett element. Välj transformationsursprung och kopiera CSS-deklarationerna.",
+      },
+      th: {
+        name: "เครื่องสร้าง CSS transform",
+        description:
+          "ดูตัวอย่างการแปลง CSS แบบ 2 มิติขณะหมุน ปรับขนาด เอียง และเลื่อนองค์ประกอบ เลือกจุดกำเนิดการแปลงแล้วคัดลอกคำประกาศ CSS ไปยังสไตล์ชีต",
+      },
+      tr: {
+        name: "CSS Transform Oluşturucu",
+        description:
+          "Bir öğeyi döndürürken, ölçeklerken, eğip taşırken 2B CSS dönüşümlerini önizleyin. Dönüşüm başlangıç noktasını seçin ve CSS bildirimlerini stil sayfanız için kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo CSS transform",
+        description:
+          "Xem trước biến đổi CSS 2D khi xoay, đổi tỷ lệ, nghiêng và di chuyển phần tử. Chọn gốc biến đổi và sao chép khai báo CSS cho biểu định kiểu.",
+      },
+      "zh-CN": {
+        name: "CSS 变换生成器",
+        description:
+          "旋转、缩放、倾斜和平移元素时实时预览二维 CSS 变换。选择变换原点并复制 CSS 声明到样式表。",
+      },
+      "zh-TW": {
+        name: "CSS 變形產生器",
+        description:
+          "旋轉、縮放、傾斜和平移元素時即時預覽二維 CSS 變形。選擇變形原點並複製 CSS 宣告到樣式表。",
+      },
+    },
+    relatedGroups: ["css-effects"],
+    relatedTools: [
+      "css-cubic-bezier-generator",
+      "css-clip-path-generator",
+      "css-border-radius-generator",
+    ],
   },
   "csv-editor": {
     slug: "csv-editor",

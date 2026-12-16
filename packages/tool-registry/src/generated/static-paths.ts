@@ -16746,6 +16746,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "css-transform-generator",
+    language: "ar",
+  },
+  {
+    slug: "css-transform-generator",
+    language: "de",
+  },
+  {
+    slug: "css-transform-generator",
+    language: "en",
+  },
+  {
+    slug: "css-transform-generator",
+    language: "es",
+  },
+  {
+    slug: "css-transform-generator",
+    language: "fr",
+  },
+  {
+    slug: "css-transform-generator",
+    language: "he",
+  },
+  {
+    slug: "css-transform-generator",
+    language: "hi",
+  },
+  {
+    slug: "css-transform-generator",
+    language: "id",
+  },
+  {
+    slug: "css-transform-generator",
+    language: "it",
+  },
+  {
+    slug: "css-transform-generator",
+    language: "ja",
+  },
+  {
+    slug: "css-transform-generator",
+    language: "ko",
+  },
+  {
+    slug: "css-transform-generator",
+    language: "ms",
+  },
+  {
+    slug: "css-transform-generator",
+    language: "nl",
+  },
+  {
+    slug: "css-transform-generator",
+    language: "no",
+  },
+  {
+    slug: "css-transform-generator",
+    language: "pl",
+  },
+  {
+    slug: "css-transform-generator",
+    language: "pt",
+  },
+  {
+    slug: "css-transform-generator",
+    language: "ru",
+  },
+  {
+    slug: "css-transform-generator",
+    language: "sv",
+  },
+  {
+    slug: "css-transform-generator",
+    language: "th",
+  },
+  {
+    slug: "css-transform-generator",
+    language: "tr",
+  },
+  {
+    slug: "css-transform-generator",
+    language: "vi",
+  },
+  {
+    slug: "css-transform-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "css-transform-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "csv-editor",
     language: "ar",
   },

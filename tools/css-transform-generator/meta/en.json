@@ -1,0 +1,4 @@
+{
+  "name": "CSS Transform Generator",
+  "description": "Preview 2D CSS transforms as you rotate, scale, skew and move an element. Choose the transform origin and copy the CSS declarations for your stylesheet."
+}
