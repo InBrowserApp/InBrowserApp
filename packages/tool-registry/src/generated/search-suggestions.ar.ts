@@ -3988,6 +3988,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-statistics",
   },
   {
+    category: "text",
+    name: "محول النص إلى ثنائي",
+    slug: "text-to-binary-converter",
+  },
+  {
     category: "audio",
     name: "محرّر TextGrid",
     slug: "textgrid-editor",

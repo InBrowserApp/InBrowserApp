@@ -3988,6 +3988,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-statistics",
   },
   {
+    category: "text",
+    name: "Chuyển đổi văn bản và mã nhị phân",
+    slug: "text-to-binary-converter",
+  },
+  {
     category: "audio",
     name: "Trình chỉnh sửa TextGrid",
     slug: "textgrid-editor",

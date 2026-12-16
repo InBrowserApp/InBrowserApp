@@ -1,0 +1,22 @@
+{
+  "text": "Teks",
+  "binary": "Perduaan",
+  "textHint": "Taip atau tampal teks",
+  "binaryHint": "Masukkan bit, contohnya 01001000 01101001",
+  "hint": "Edit mana-mana sisi untuk menukar. Setiap kumpulan 8 bit mewakili satu bait UTF-8.",
+  "bytes": "Bait",
+  "bits": "Bit",
+  "group": "Kumpulkan bait",
+  "compact": "Buang ruang",
+  "copyText": "Salin teks",
+  "copyBinary": "Salin perduaan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "clear": "Kosongkan",
+  "example": "Contoh",
+  "digits": "Gunakan 0 dan 1 sahaja, dengan ruang, tab atau pemisah baris jika perlu.",
+  "incomplete": "Satu bait memerlukan 8 bit. Lengkapkan bait terakhir atau buang bit berlebihan.",
+  "utf8": "Bait ini bukan UTF-8 yang sah. Semak bait yang hilang atau pengekodan lain.",
+  "unicode": "Teks mengandungi aksara Unicode yang tidak lengkap.",
+  "limit": "Tukar sehingga 65,536 bait pada satu masa. Pendekkan input atau buang pemisah berlebihan."
+}

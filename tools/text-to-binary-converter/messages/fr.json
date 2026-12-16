@@ -1,0 +1,22 @@
+{
+  "text": "Texte",
+  "binary": "Binaire",
+  "textHint": "Saisissez ou collez du texte",
+  "binaryHint": "Saisissez des bits, par exemple 01001000 01101001",
+  "hint": "Modifiez l’un ou l’autre côté pour convertir. Chaque groupe de 8 bits représente un octet UTF-8.",
+  "bytes": "Octets",
+  "bits": "Bits",
+  "group": "Grouper les octets",
+  "compact": "Supprimer les espaces",
+  "copyText": "Copier le texte",
+  "copyBinary": "Copier le binaire",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "clear": "Effacer",
+  "example": "Exemple",
+  "digits": "Utilisez uniquement 0 et 1, avec éventuellement des espaces, tabulations ou sauts de ligne.",
+  "incomplete": "Un octet nécessite 8 bits. Complétez le dernier octet ou supprimez les bits en trop.",
+  "utf8": "Ces octets ne forment pas un UTF-8 valide. Vérifiez s’il manque un octet ou si un autre encodage est utilisé.",
+  "unicode": "Le texte contient un caractère Unicode incomplet.",
+  "limit": "Convertissez jusqu’à 65 536 octets à la fois. Raccourcissez la saisie ou supprimez les séparateurs en trop."
+}

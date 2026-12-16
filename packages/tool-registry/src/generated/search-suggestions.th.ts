@@ -3988,6 +3988,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-statistics",
   },
   {
+    category: "text",
+    name: "เครื่องแปลงข้อความเป็นเลขฐานสอง",
+    slug: "text-to-binary-converter",
+  },
+  {
     category: "audio",
     name: "เครื่องมือแก้ไข TextGrid",
     slug: "textgrid-editor",

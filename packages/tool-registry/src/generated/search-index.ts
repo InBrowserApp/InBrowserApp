@@ -102855,6 +102855,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "text-to-binary-converter",
+    category: "text",
+    icon: "binary",
+    tags: [
+      "text to binary",
+      "binary to text",
+      "binary translator",
+      "ASCII",
+      "UTF-8",
+      "Unicode",
+      "binary code",
+      "bits",
+      "bytes",
+    ],
+    locales: {
+      ar: {
+        name: "محول النص إلى ثنائي",
+        description:
+          "حوّل النص إلى ثنائي أو أعد تحويل الشيفرة الثنائية إلى نص. اعرض بايتات UTF-8 ذات 8 بت لأحرف ASCII واللغات الأخرى والرموز التعبيرية، بمسافات أو دونها.",
+      },
+      de: {
+        name: "Text-Binär-Umrechner",
+        description:
+          "Wandle Text in Binärcode oder Binärcode zurück in Text um. Zeige UTF-8-Bytes mit 8 Bit für ASCII, andere Sprachen und Emojis mit oder ohne Leerzeichen.",
+      },
+      en: {
+        name: "Text to Binary Converter",
+        description:
+          "Convert text to binary or translate binary code back to text. See 8-bit UTF-8 bytes for ASCII, other languages and emoji, with or without spaces.",
+      },
+      es: {
+        name: "Conversor de texto a binario",
+        description:
+          "Convierte texto a binario o código binario a texto. Consulta los bytes UTF-8 de 8 bits de caracteres ASCII, otros idiomas y emojis, con o sin espacios.",
+      },
+      fr: {
+        name: "Convertisseur de texte en binaire",
+        description:
+          "Convertissez du texte en binaire ou du code binaire en texte. Affichez les octets UTF-8 de 8 bits pour ASCII, d’autres langues et les émojis, avec ou sans espaces.",
+      },
+      he: {
+        name: "ממיר טקסט לבינארי",
+        description:
+          "המירו טקסט לבינארי או קוד בינארי בחזרה לטקסט. הציגו בתים של UTF-8 בני 8 סיביות עבור ASCII, שפות אחרות ואימוג׳י, עם רווחים או בלעדיהם.",
+      },
+      hi: {
+        name: "टेक्स्ट से बाइनरी परिवर्तक",
+        description:
+          "टेक्स्ट को बाइनरी या बाइनरी को वापस टेक्स्ट में बदलें। ASCII, अन्य भाषाओं और इमोजी के 8-बिट UTF-8 बाइट स्पेस के साथ या बिना देखें।",
+      },
+      id: {
+        name: "Konverter Teks ke Biner",
+        description:
+          "Konversi teks ke biner atau kode biner kembali ke teks. Lihat byte UTF-8 8-bit untuk ASCII, bahasa lain, dan emoji, dengan atau tanpa spasi.",
+      },
+      it: {
+        name: "Convertitore da testo a binario",
+        description:
+          "Converti testo in binario o codice binario in testo. Visualizza i byte UTF-8 da 8 bit per ASCII, altre lingue ed emoji, con o senza spazi.",
+      },
+      ja: {
+        name: "テキスト・バイナリ変換",
+        description:
+          "テキストをバイナリに、またはバイナリをテキストに変換します。ASCII、他の言語、絵文字のUTF-8バイトを8ビットずつ、スペースあり・なしで表示できます。",
+      },
+      ko: {
+        name: "텍스트 이진수 변환기",
+        description:
+          "텍스트를 이진수로 변환하거나 이진 코드를 다시 텍스트로 변환하세요. ASCII, 다른 언어와 이모지의 8비트 UTF-8 바이트를 공백 유무에 따라 표시합니다.",
+      },
+      ms: {
+        name: "Penukar Teks kepada Perduaan",
+        description:
+          "Tukar teks kepada perduaan atau kod perduaan kembali kepada teks. Lihat bait UTF-8 8-bit untuk ASCII, bahasa lain dan emoji, dengan atau tanpa ruang.",
+      },
+      nl: {
+        name: "Tekst naar binair omzetten",
+        description:
+          "Zet tekst om naar binair of binaire code terug naar tekst. Bekijk UTF-8-bytes van 8 bits voor ASCII, andere talen en emoji, met of zonder spaties.",
+      },
+      no: {
+        name: "Tekst til binær-konverterer",
+        description:
+          "Konverter tekst til binærkode eller binærkode tilbake til tekst. Se UTF-8-byte på 8 biter for ASCII, andre språk og emoji, med eller uten mellomrom.",
+      },
+      pl: {
+        name: "Konwerter tekstu na kod binarny",
+        description:
+          "Konwertuj tekst na kod binarny lub kod binarny z powrotem na tekst. Zobacz 8-bitowe bajty UTF-8 dla ASCII, innych języków i emoji, ze spacjami lub bez.",
+      },
+      pt: {
+        name: "Conversor de texto para binário",
+        description:
+          "Converta texto em binário ou código binário em texto. Veja bytes UTF-8 de 8 bits para ASCII, outros idiomas e emojis, com ou sem espaços.",
+      },
+      ru: {
+        name: "Конвертер текста в двоичный код",
+        description:
+          "Преобразуйте текст в двоичный код и обратно. Просматривайте 8-битные байты UTF-8 для ASCII, других языков и эмодзи с пробелами или без них.",
+      },
+      sv: {
+        name: "Text till binärt",
+        description:
+          "Omvandla text till binärkod eller binärkod tillbaka till text. Se UTF-8-byte med 8 bitar för ASCII, andra språk och emoji, med eller utan mellanslag.",
+      },
+      th: {
+        name: "เครื่องแปลงข้อความเป็นเลขฐานสอง",
+        description:
+          "แปลงข้อความเป็นเลขฐานสองหรือแปลงรหัสฐานสองกลับเป็นข้อความ ดูไบต์ UTF-8 ขนาด 8 บิตสำหรับ ASCII ภาษาอื่น และอีโมจิ โดยเลือกแสดงแบบมีหรือไม่มีช่องว่าง",
+      },
+      tr: {
+        name: "Metinden İkiliye Dönüştürücü",
+        description:
+          "Metni ikiliye veya ikili kodu metne dönüştürün. ASCII, diğer diller ve emojiler için 8 bitlik UTF-8 baytlarını boşluklu veya boşluksuz görün.",
+      },
+      vi: {
+        name: "Chuyển đổi văn bản và mã nhị phân",
+        description:
+          "Chuyển văn bản sang nhị phân hoặc giải mã nhị phân thành văn bản. Xem các byte UTF-8 8 bit của ASCII, ngôn ngữ khác và emoji, có hoặc không có dấu cách.",
+      },
+      "zh-CN": {
+        name: "文本与二进制转换器",
+        description:
+          "将文本转换为二进制，或将二进制代码转换回文本。支持中文、ASCII 和表情符号，可按 UTF-8 字节分组或输出连续的 0 和 1。",
+      },
+      "zh-TW": {
+        name: "文字與二進位轉換器",
+        description:
+          "將文字轉換為二進位，或將二進位碼轉換回文字。查看 ASCII、其他語言和表情符號的 8 位元 UTF-8 位元組，可選擇是否加入空格。",
+      },
+    },
+  },
+  {
     slug: "textgrid-editor",
     category: "audio",
     icon: "audio-lines",

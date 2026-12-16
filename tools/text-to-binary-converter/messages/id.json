@@ -1,0 +1,22 @@
+{
+  "text": "Teks",
+  "binary": "Biner",
+  "textHint": "Ketik atau tempel teks",
+  "binaryHint": "Masukkan bit, misalnya 01001000 01101001",
+  "hint": "Edit salah satu sisi untuk mengonversi. Setiap kelompok 8 bit mewakili satu byte UTF-8.",
+  "bytes": "Byte",
+  "bits": "Bit",
+  "group": "Kelompokkan byte",
+  "compact": "Hapus spasi",
+  "copyText": "Salin teks",
+  "copyBinary": "Salin biner",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "clear": "Hapus",
+  "example": "Contoh",
+  "digits": "Gunakan hanya 0 dan 1, dengan spasi, tab, atau baris baru opsional.",
+  "incomplete": "Satu byte memerlukan 8 bit. Lengkapi byte terakhir atau hapus bit berlebih.",
+  "utf8": "Byte ini bukan UTF-8 yang valid. Periksa apakah ada byte yang hilang atau pengodean berbeda.",
+  "unicode": "Teks mengandung karakter Unicode yang tidak lengkap.",
+  "limit": "Konversi maksimal 65.536 byte sekaligus. Persingkat input atau hapus pemisah berlebih."
+}

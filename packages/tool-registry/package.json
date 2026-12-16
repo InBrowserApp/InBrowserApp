@@ -804,6 +804,7 @@
     "@tool/text-log-viewer": "workspace:*",
     "@tool/text-redactor": "workspace:*",
     "@tool/text-statistics": "workspace:*",
+    "@tool/text-to-binary-converter": "workspace:*",
     "@tool/textgrid-editor": "workspace:*",
     "@tool/tiff-merger-splitter": "workspace:*",
     "@tool/tile-layout-planner": "workspace:*",

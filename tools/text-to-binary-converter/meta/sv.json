@@ -1,0 +1,4 @@
+{
+  "name": "Text till binärt",
+  "description": "Omvandla text till binärkod eller binärkod tillbaka till text. Se UTF-8-byte med 8 bitar för ASCII, andra språk och emoji, med eller utan mellanslag."
+}

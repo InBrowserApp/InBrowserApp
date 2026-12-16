@@ -1,0 +1,22 @@
+{
+  "text": "Text",
+  "binary": "Binär",
+  "textHint": "Text eingeben oder einfügen",
+  "binaryHint": "Bits eingeben, zum Beispiel 01001000 01101001",
+  "hint": "Bearbeite eine Seite zum Umrechnen. Jede Gruppe aus 8 Bits entspricht einem UTF-8-Byte.",
+  "bytes": "Bytes",
+  "bits": "Bits",
+  "group": "Bytes gruppieren",
+  "compact": "Leerzeichen entfernen",
+  "copyText": "Text kopieren",
+  "copyBinary": "Binärcode kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "clear": "Löschen",
+  "example": "Beispiel",
+  "digits": "Verwende nur 0 und 1 sowie optional Leerzeichen, Tabulatoren oder Zeilenumbrüche.",
+  "incomplete": "Ein Byte benötigt 8 Bits. Vervollständige das letzte Byte oder entferne die überzähligen Bits.",
+  "utf8": "Diese Bytes sind kein gültiges UTF-8. Prüfe, ob ein Byte fehlt oder eine andere Kodierung verwendet wird.",
+  "unicode": "Der Text enthält ein unvollständiges Unicode-Zeichen.",
+  "limit": "Wandle höchstens 65.536 Bytes auf einmal um. Kürze die Eingabe oder entferne überzählige Trennzeichen."
+}

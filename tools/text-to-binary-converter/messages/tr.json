@@ -1,0 +1,22 @@
+{
+  "text": "Metin",
+  "binary": "İkili",
+  "textHint": "Metin yazın veya yapıştırın",
+  "binaryHint": "Bit girin, örneğin 01001000 01101001",
+  "hint": "Dönüştürmek için iki taraftan birini düzenleyin. Her 8 bitlik grup bir UTF-8 baytını temsil eder.",
+  "bytes": "Bayt",
+  "bits": "Bit",
+  "group": "Baytları grupla",
+  "compact": "Boşlukları kaldır",
+  "copyText": "Metni kopyala",
+  "copyBinary": "İkiliyi kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "clear": "Temizle",
+  "example": "Örnek",
+  "digits": "Yalnızca 0 ve 1 kullanın; isteğe bağlı olarak boşluk, sekme veya satır sonu ekleyin.",
+  "incomplete": "Bir bayt 8 bit gerektirir. Son baytı tamamlayın veya fazla bitleri kaldırın.",
+  "utf8": "Bu baytlar geçerli UTF-8 değil. Eksik bayt veya farklı kodlama olup olmadığını kontrol edin.",
+  "unicode": "Metin eksik bir Unicode karakteri içeriyor.",
+  "limit": "Bir seferde en fazla 65.536 bayt dönüştürün. Girdiyi kısaltın veya fazla ayırıcıları kaldırın."
+}

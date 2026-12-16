@@ -1,0 +1,22 @@
+{
+  "text": "Văn bản",
+  "binary": "Nhị phân",
+  "textHint": "Nhập hoặc dán văn bản",
+  "binaryHint": "Nhập bit, ví dụ 01001000 01101001",
+  "hint": "Sửa một trong hai bên để chuyển đổi. Mỗi nhóm 8 bit biểu thị một byte UTF-8.",
+  "bytes": "Byte",
+  "bits": "Bit",
+  "group": "Nhóm theo byte",
+  "compact": "Bỏ dấu cách",
+  "copyText": "Sao chép văn bản",
+  "copyBinary": "Sao chép nhị phân",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép không thành công",
+  "clear": "Xóa",
+  "example": "Ví dụ",
+  "digits": "Chỉ dùng 0 và 1, có thể kèm dấu cách, tab hoặc xuống dòng.",
+  "incomplete": "Một byte cần 8 bit. Hãy hoàn thành byte cuối hoặc xóa các bit thừa.",
+  "utf8": "Các byte này không phải UTF-8 hợp lệ. Kiểm tra byte bị thiếu hoặc mã hóa khác.",
+  "unicode": "Văn bản chứa ký tự Unicode chưa hoàn chỉnh.",
+  "limit": "Chuyển đổi tối đa 65.536 byte mỗi lần. Hãy rút ngắn đầu vào hoặc xóa dấu phân cách thừa."
+}

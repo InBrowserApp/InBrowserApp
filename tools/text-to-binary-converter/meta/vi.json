@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển đổi văn bản và mã nhị phân",
+  "description": "Chuyển văn bản sang nhị phân hoặc giải mã nhị phân thành văn bản. Xem các byte UTF-8 8 bit của ASCII, ngôn ngữ khác và emoji, có hoặc không có dấu cách."
+}

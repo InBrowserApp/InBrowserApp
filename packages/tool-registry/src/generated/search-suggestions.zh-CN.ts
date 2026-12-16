@@ -3988,6 +3988,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "text-statistics",
   },
   {
+    category: "text",
+    name: "文本与二进制转换器",
+    slug: "text-to-binary-converter",
+  },
+  {
     category: "audio",
     name: "TextGrid 编辑器",
     slug: "textgrid-editor",
