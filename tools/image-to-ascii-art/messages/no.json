@@ -16,5 +16,6 @@
   "copyFailed": "Kopiering mislyktes",
   "download": "Last ned TXT",
   "hint": "Bruk en skrifttype med fast tegnbredde og slå av linjebryting når du limer inn.",
-  "tall": "Bildet er svært høyt. Beskjær det eller reduser bredden for å holde deg innenfor 320 linjer."
+  "tall": "Bildet er svært høyt. Beskjær det eller reduser bredden for å holde deg innenfor 320 linjer.",
+  "blank": "Ingen tegn er synlige. Prøv å bytte bakgrunn eller sjekk om bildet er helt gjennomsiktig."
 }

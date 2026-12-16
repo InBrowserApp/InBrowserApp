@@ -16,5 +16,6 @@
   "copyFailed": "Kopiëren mislukt",
   "download": "TXT downloaden",
   "hint": "Gebruik bij het plakken een monospacelettertype en schakel regelterugloop uit.",
-  "tall": "Deze afbeelding is erg hoog. Snijd haar bij of verklein de breedte om binnen 320 regels te blijven."
+  "tall": "Deze afbeelding is erg hoog. Snijd haar bij of verklein de breedte om binnen 320 regels te blijven.",
+  "blank": "Er zijn geen tekens zichtbaar. Wissel van achtergrond of controleer of de afbeelding volledig transparant is."
 }

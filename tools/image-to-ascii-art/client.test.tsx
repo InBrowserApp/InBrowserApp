@@ -22,11 +22,13 @@ const source = {
   cleanup: vi.fn(),
 }
 const load = vi.mocked(loadStillPhotoSource)
+let shade: number
 beforeEach(() => {
+  shade = 128
   vi.spyOn(HTMLCanvasElement.prototype, "getContext").mockReturnValue({
     drawImage: vi.fn(),
     getImageData: (_x: number, _y: number, w: number, h: number) => ({
-      data: new Uint8ClampedArray(w * h * 4).fill(255),
+      data: new Uint8ClampedArray(w * h * 4).fill(shade),
     }),
   } as unknown as CanvasRenderingContext2D)
   load.mockResolvedValue(source)
@@ -75,12 +77,16 @@ function setup() {
 }
 test("loads the example, adjusts the width and exports exactly the preview", async () => {
   vi.stubGlobal("fetch", vi.fn().mockResolvedValue({ blob: async () => file }))
+  shade = 255
   setup()
   fireEvent.click(screen.getByText(m.example))
-  const art = await screen.findByRole("img", { name: m.preview })
+  expect((await screen.findByRole("alert")).textContent).toBe(m.blank)
+  expect(screen.queryByText(m.download)).toBeNull()
+  expect(screen.queryByText(m.copy)).toBeNull()
   expect(source.cleanup).toHaveBeenCalled()
-  expect(art.textContent).toBe(Array(40).fill(" ".repeat(80)).join("\n"))
   fireEvent.click(screen.getByLabelText(m.dark))
+  const art = screen.getByRole("img", { name: m.preview })
+  expect(art.textContent).toBe(Array(40).fill("@".repeat(80)).join("\n"))
   fireEvent.change(screen.getByRole("slider"), { target: { value: "20" } })
   expect(art.textContent).toBe(Array(10).fill("@".repeat(20)).join("\n"))
   fireEvent.click(screen.getByText(m.download))
@@ -120,9 +126,11 @@ test("ignores stale success and failure after replacement", async () => {
   pick()
   await screen.findByText(file.name)
   await act(async () => {
-    resolve(source)
+    resolve({ ...source, width: 10, height: 100 })
     reject(new Error())
   })
   expect(screen.queryByRole("alert")).toBeNull()
-  expect(screen.getByText(file.name)).toBeTruthy()
+  expect(
+    screen.getByRole("img", { name: m.preview }).textContent?.split("\n")
+  ).toHaveLength(40)
 })

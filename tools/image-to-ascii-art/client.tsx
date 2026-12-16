@@ -18,11 +18,10 @@ export default function ImageToAsciiArt({
   messages: Messages
 }) {
   const job = useRef(0)
-  const [source, setSource] = useState<{
-    canvas: HTMLCanvasElement
-    name: string
-  } | null>(null)
-  const [status, setStatus] = useState<"idle" | "loading" | "failed">("idle")
+  const [state, setState] = useState<
+    "idle" | "loading" | "failed" | { canvas: HTMLCanvasElement; name: string }
+  >("idle")
+  const source = typeof state === "object" ? state : null
   const [columns, setColumns] = useState(80)
   const [dark, setDark] = useState(false)
   useEffect(
@@ -33,15 +32,13 @@ export default function ImageToAsciiArt({
   )
   async function open(file?: File) {
     const id = ++job.current
-    setSource(null)
-    setStatus("loading")
+    setState("loading")
     try {
       const canvas = await readImage(file)
       if (job.current !== id) return
-      setSource({ canvas, name: file?.name ?? m.sampleName })
-      setStatus("idle")
+      setState({ canvas, name: file?.name ?? m.sampleName })
     } catch {
-      if (job.current === id) setStatus("failed")
+      if (job.current === id) setState("failed")
     }
   }
   const art = source && renderArt(source.canvas, columns, dark)
@@ -58,19 +55,19 @@ export default function ImageToAsciiArt({
         onFile={open}
         example={{ label: m.example, onClick: () => open() }}
       />
-      {status === "loading" && (
+      {state === "loading" && (
         <p role="status" className="text-sm">
           {m.loading}
         </p>
       )}
-      {status === "failed" && (
+      {state === "failed" && (
         <p role="alert" className="text-sm text-destructive">
           {m.failed}
         </p>
       )}
       {source && (
         <>
-          <div className="grid min-w-0 items-center gap-3 rounded-xl border bg-card p-4 sm:grid-cols-[1fr_1fr] sm:gap-6">
+          <div className="grid min-w-0 items-center gap-3 rounded-xl border bg-card p-4 sm:grid-cols-2 sm:gap-6">
             <label className="grid min-w-0 gap-1 text-sm font-medium">
               <span className="flex flex-wrap justify-between gap-2">
                 {m.width}
@@ -96,7 +93,7 @@ export default function ImageToAsciiArt({
               {m.dark}
             </label>
           </div>
-          {art ? (
+          {art?.text.trim() ? (
             <div className="grid min-w-0 gap-3 rounded-xl border bg-card p-4">
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <div className="flex flex-wrap items-baseline gap-x-3">
@@ -154,7 +151,7 @@ export default function ImageToAsciiArt({
             </div>
           ) : (
             <p role="alert" className="text-sm text-destructive">
-              {m.tall}
+              {art ? m.blank : m.tall}
             </p>
           )}
         </>

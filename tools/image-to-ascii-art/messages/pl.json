@@ -16,5 +16,6 @@
   "copyFailed": "Nie udało się skopiować",
   "download": "Pobierz TXT",
   "hint": "Podczas wklejania użyj czcionki o stałej szerokości i wyłącz zawijanie wierszy.",
-  "tall": "Obraz jest bardzo wysoki. Przytnij go lub zmniejsz szerokość, aby zmieścić się w 320 wierszach."
+  "tall": "Obraz jest bardzo wysoki. Przytnij go lub zmniejsz szerokość, aby zmieścić się w 320 wierszach.",
+  "blank": "Nie widać żadnych znaków. Spróbuj zmienić tło lub sprawdź, czy obraz jest całkowicie przezroczysty."
 }

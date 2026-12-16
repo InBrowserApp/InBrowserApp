@@ -16,5 +16,6 @@
   "copyFailed": "Kopiering misslyckades",
   "download": "Ladda ned TXT",
   "hint": "Använd ett typsnitt med fast teckenbredd och stäng av radbrytning när du klistrar in.",
-  "tall": "Bilden är mycket hög. Beskär den eller minska bredden för att hålla dig inom 320 rader."
+  "tall": "Bilden är mycket hög. Beskär den eller minska bredden för att hålla dig inom 320 rader.",
+  "blank": "Inga tecken syns. Prova att byta bakgrund eller kontrollera om bilden är helt genomskinlig."
 }

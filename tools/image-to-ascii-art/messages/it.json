@@ -16,5 +16,6 @@
   "copyFailed": "Copia non riuscita",
   "download": "Scarica TXT",
   "hint": "Usa un font a spaziatura fissa e disattiva l’a capo automatico quando incolli.",
-  "tall": "L’immagine è molto alta. Ritagliala o riduci la larghezza per restare entro 320 righe."
+  "tall": "L’immagine è molto alta. Ritagliala o riduci la larghezza per restare entro 320 righe.",
+  "blank": "Nessun carattere è visibile. Prova a cambiare lo sfondo o verifica se l’immagine è completamente trasparente."
 }

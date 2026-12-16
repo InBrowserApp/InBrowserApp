@@ -16,5 +16,6 @@
   "copyFailed": "Sao chép không thành công",
   "download": "Tải TXT",
   "hint": "Dùng phông chữ đơn cách và tắt tự động ngắt dòng khi dán.",
-  "tall": "Ảnh quá cao. Hãy cắt ảnh hoặc giảm chiều rộng để không vượt quá 320 dòng."
+  "tall": "Ảnh quá cao. Hãy cắt ảnh hoặc giảm chiều rộng để không vượt quá 320 dòng.",
+  "blank": "Không có ký tự nào hiển thị. Hãy thử đổi nền hoặc kiểm tra xem ảnh có hoàn toàn trong suốt không."
 }

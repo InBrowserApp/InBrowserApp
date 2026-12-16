@@ -16,5 +16,6 @@
   "copyFailed": "Échec de la copie",
   "download": "Télécharger en TXT",
   "hint": "Utilisez une police à chasse fixe et désactivez le retour à la ligne lors du collage.",
-  "tall": "Cette image est très haute. Recadrez-la ou réduisez la largeur pour rester sous 320 lignes."
+  "tall": "Cette image est très haute. Recadrez-la ou réduisez la largeur pour rester sous 320 lignes.",
+  "blank": "Aucun caractère n’est visible. Essayez de changer le fond ou vérifiez si l’image est entièrement transparente."
 }

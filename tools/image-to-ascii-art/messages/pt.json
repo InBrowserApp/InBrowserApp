@@ -16,5 +16,6 @@
   "copyFailed": "Falha ao copiar",
   "download": "Baixar TXT",
   "hint": "Use uma fonte monoespaçada e desative a quebra automática de linha ao colar.",
-  "tall": "Esta imagem é muito alta. Recorte-a ou reduza a largura para ficar dentro de 320 linhas."
+  "tall": "Esta imagem é muito alta. Recorte-a ou reduza a largura para ficar dentro de 320 linhas.",
+  "blank": "Nenhum caractere está visível. Tente mudar o fundo ou verifique se a imagem é totalmente transparente."
 }

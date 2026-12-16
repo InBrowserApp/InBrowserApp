@@ -16,5 +16,6 @@
   "copyFailed": "Gagal menyalin",
   "download": "Unduh TXT",
   "hint": "Gunakan font monospace dan matikan pembungkusan baris saat menempel.",
-  "tall": "Gambar ini sangat tinggi. Pangkas atau kurangi lebar agar tidak melebihi 320 baris."
+  "tall": "Gambar ini sangat tinggi. Pangkas atau kurangi lebar agar tidak melebihi 320 baris.",
+  "blank": "Tidak ada karakter yang terlihat. Coba ganti latar atau periksa apakah gambar sepenuhnya transparan."
 }

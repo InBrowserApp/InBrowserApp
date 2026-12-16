@@ -16,5 +16,6 @@
   "copyFailed": "Gagal menyalin",
   "download": "Muat turun TXT",
   "hint": "Gunakan fon lebar tetap dan matikan pembalutan baris apabila menampal.",
-  "tall": "Imej ini sangat tinggi. Pangkas atau kurangkan lebar supaya tidak melebihi 320 baris."
+  "tall": "Imej ini sangat tinggi. Pangkas atau kurangkan lebar supaya tidak melebihi 320 baris.",
+  "blank": "Tiada aksara kelihatan. Cuba tukar latar atau semak sama ada imej lutsinar sepenuhnya."
 }

@@ -16,5 +16,6 @@
   "copyFailed": "Kopyalama başarısız",
   "download": "TXT indir",
   "hint": "Yapıştırırken eş aralıklı yazı tipi kullanın ve satır kaydırmayı kapatın.",
-  "tall": "Bu görsel çok uzun. 320 satırı aşmamak için kırpın veya genişliği azaltın."
+  "tall": "Bu görsel çok uzun. 320 satırı aşmamak için kırpın veya genişliği azaltın.",
+  "blank": "Hiçbir karakter görünmüyor. Arka planı değiştirmeyi deneyin veya görselin tamamen saydam olup olmadığını kontrol edin."
 }

@@ -16,5 +16,6 @@
   "copyFailed": "Copy failed",
   "download": "Download TXT",
   "hint": "Use a monospaced font and turn off line wrapping when pasting.",
-  "tall": "This image is very tall. Crop it or reduce the width to stay within 320 rows."
+  "tall": "This image is very tall. Crop it or reduce the width to stay within 320 rows.",
+  "blank": "No characters are visible. Try switching the background or check whether the image is fully transparent."
 }
