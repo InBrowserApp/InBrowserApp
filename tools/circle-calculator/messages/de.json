@@ -1,0 +1,18 @@
+{
+  "known": "Bekanntes Maß",
+  "radius": "Radius",
+  "diameter": "Durchmesser",
+  "circumference": "Umfang",
+  "area": "Fläche",
+  "unit": "Einheit",
+  "none": "Keine Einheit",
+  "diagram": "Der Radius verläuft vom Mittelpunkt zum Rand. Der Durchmesser verläuft von Rand zu Rand durch den Mittelpunkt.",
+  "results": "Ergebnisse",
+  "rounding": "Bis zu 12 signifikante Stellen. Ein Wechsel der Einheit ändert nur die Beschriftung.",
+  "clear": "Löschen",
+  "example": "Beispiel",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "invalid": "Gib eine positive Dezimalzahl mit höchstens 16 Zeichen ohne Gruppierungstrennzeichen ein."
+}

@@ -1,0 +1,18 @@
+{
+  "known": "Số đo đã biết",
+  "radius": "Bán kính",
+  "diameter": "Đường kính",
+  "circumference": "Chu vi",
+  "area": "Diện tích",
+  "unit": "Đơn vị",
+  "none": "Không có đơn vị",
+  "diagram": "Bán kính nối tâm với đường tròn. Đường kính đi qua tâm và nối hai điểm trên đường tròn.",
+  "results": "Kết quả",
+  "rounding": "Tối đa 12 chữ số có nghĩa. Đổi đơn vị chỉ thay đổi nhãn.",
+  "clear": "Xóa",
+  "example": "Ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép không thành công",
+  "invalid": "Nhập số thập phân dương tối đa 16 ký tự, không dùng dấu phân cách hàng nghìn."
+}

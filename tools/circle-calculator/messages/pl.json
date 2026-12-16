@@ -1,0 +1,18 @@
+{
+  "known": "Znany pomiar",
+  "radius": "Promień",
+  "diameter": "Średnica",
+  "circumference": "Obwód",
+  "area": "Pole",
+  "unit": "Jednostka",
+  "none": "Bez jednostki",
+  "diagram": "Promień biegnie od środka do brzegu. Średnica przechodzi przez środek od brzegu do brzegu.",
+  "results": "Wyniki",
+  "rounding": "Do 12 cyfr znaczących. Zmiana jednostki zmienia tylko etykietę.",
+  "clear": "Wyczyść",
+  "example": "Przykład",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "invalid": "Wpisz dodatnią liczbę dziesiętną o maksymalnie 16 znakach bez separatorów grupowania."
+}

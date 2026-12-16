@@ -189,6 +189,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "chrome-netlog-viewer": () => import("@tool/chrome-netlog-viewer/page"),
   "cidr-parser": () => import("@tool/cidr-parser/page"),
   "cidrs-merger-excluder": () => import("@tool/cidrs-merger-excluder/page"),
+  "circle-calculator": () => import("@tool/circle-calculator/page"),
   "cityhash64-hash-text-or-file": () =>
     import("@tool/cityhash64-hash-text-or-file/page"),
   "code-minifier": () => import("@tool/code-minifier/page"),

@@ -1,0 +1,18 @@
+{
+  "known": "Mesure connue",
+  "radius": "Rayon",
+  "diameter": "Diamètre",
+  "circumference": "Circonférence",
+  "area": "Aire",
+  "unit": "Unité",
+  "none": "Sans unité",
+  "diagram": "Le rayon va du centre au bord. Le diamètre traverse le centre d’un bord à l’autre.",
+  "results": "Résultats",
+  "rounding": "Jusqu’à 12 chiffres significatifs. Changer d’unité ne modifie que le libellé.",
+  "clear": "Effacer",
+  "example": "Exemple",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "invalid": "Saisissez un nombre décimal positif de 16 caractères maximum, sans séparateur de milliers."
+}

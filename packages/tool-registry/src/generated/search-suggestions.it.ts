@@ -718,6 +718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cidrs-merger-excluder",
   },
   {
+    category: "math",
+    name: "Calcolatore del cerchio",
+    slug: "circle-calculator",
+  },
+  {
     category: "crypto",
     name: "Hash CityHash64 di Testo o File",
     slug: "cityhash64-hash-text-or-file",

@@ -1,0 +1,18 @@
+{
+  "known": "Bilinen ölçüm",
+  "radius": "Yarıçap",
+  "diameter": "Çap",
+  "circumference": "Çevre",
+  "area": "Alan",
+  "unit": "Birim",
+  "none": "Birimsiz",
+  "diagram": "Yarıçap merkezden kenara uzanır. Çap merkezden geçerek iki kenarı birleştirir.",
+  "results": "Sonuçlar",
+  "rounding": "En fazla 12 anlamlı basamak. Birimi değiştirmek yalnızca etiketi değiştirir.",
+  "clear": "Temizle",
+  "example": "Örnek",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "invalid": "Gruplama ayırıcıları olmadan en fazla 16 karakterli pozitif bir ondalık sayı girin."
+}

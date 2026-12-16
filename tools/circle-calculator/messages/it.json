@@ -1,0 +1,18 @@
+{
+  "known": "Misura nota",
+  "radius": "Raggio",
+  "diameter": "Diametro",
+  "circumference": "Circonferenza",
+  "area": "Area",
+  "unit": "Unità",
+  "none": "Nessuna unità",
+  "diagram": "Il raggio va dal centro al bordo. Il diametro attraversa il centro da un bordo all’altro.",
+  "results": "Risultati",
+  "rounding": "Fino a 12 cifre significative. Cambiare unità modifica solo l’etichetta.",
+  "clear": "Cancella",
+  "example": "Esempio",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "invalid": "Inserisci un numero decimale positivo di massimo 16 caratteri senza separatori delle migliaia."
+}

@@ -1,0 +1,18 @@
+{
+  "known": "Medida conhecida",
+  "radius": "Raio",
+  "diameter": "Diâmetro",
+  "circumference": "Circunferência",
+  "area": "Área",
+  "unit": "Unidade",
+  "none": "Sem unidade",
+  "diagram": "O raio vai do centro à borda. O diâmetro cruza o centro de uma borda à outra.",
+  "results": "Resultados",
+  "rounding": "Até 12 algarismos significativos. Alterar a unidade muda apenas o rótulo.",
+  "clear": "Limpar",
+  "example": "Exemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "invalid": "Digite um número decimal positivo de até 16 caracteres sem separadores de milhar."
+}

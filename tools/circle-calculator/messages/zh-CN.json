@@ -1,0 +1,18 @@
+{
+  "known": "已知量",
+  "radius": "半径",
+  "diameter": "直径",
+  "circumference": "周长",
+  "area": "面积",
+  "unit": "单位",
+  "none": "无单位",
+  "diagram": "半径从圆心延伸到圆周；直径穿过圆心连接圆周两端。",
+  "results": "结果",
+  "rounding": "最多显示 12 位有效数字。更改单位只改变标签。",
+  "clear": "清除",
+  "example": "示例",
+  "copy": "复制结果",
+  "copied": "已复制",
+  "failed": "复制失败",
+  "invalid": "请输入不超过 16 个字符的正十进制数，不使用分组分隔符。"
+}

@@ -1,0 +1,18 @@
+{
+  "known": "Känt mått",
+  "radius": "Radie",
+  "diameter": "Diameter",
+  "circumference": "Omkrets",
+  "area": "Area",
+  "unit": "Enhet",
+  "none": "Ingen enhet",
+  "diagram": "Radien går från centrum till kanten. Diametern går från kant till kant genom centrum.",
+  "results": "Resultat",
+  "rounding": "Upp till 12 värdesiffror. Enhetsbyte ändrar bara etiketten.",
+  "clear": "Rensa",
+  "example": "Exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades",
+  "invalid": "Ange ett positivt decimaltal med högst 16 tecken utan grupperingsavgränsare."
+}
