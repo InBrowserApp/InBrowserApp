@@ -1,0 +1,18 @@
+{
+  "known": "Ukuran diketahui",
+  "radius": "Jari-jari",
+  "diameter": "Diameter",
+  "circumference": "Keliling",
+  "area": "Luas",
+  "unit": "Satuan",
+  "none": "Tanpa satuan",
+  "diagram": "Jari-jari menghubungkan pusat ke tepi. Diameter melewati pusat dari tepi ke tepi.",
+  "results": "Hasil",
+  "rounding": "Hingga 12 angka penting. Mengubah satuan hanya mengubah label.",
+  "clear": "Hapus",
+  "example": "Contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "invalid": "Masukkan angka desimal positif hingga 16 karakter tanpa pemisah kelompok."
+}

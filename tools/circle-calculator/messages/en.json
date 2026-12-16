@@ -1,0 +1,18 @@
+{
+  "known": "Known measurement",
+  "radius": "Radius",
+  "diameter": "Diameter",
+  "circumference": "Circumference",
+  "area": "Area",
+  "unit": "Unit",
+  "none": "No unit",
+  "diagram": "The radius runs from the center to the edge. The diameter crosses the center from edge to edge.",
+  "results": "Results",
+  "rounding": "Up to 12 significant digits. Changing the unit changes the label only.",
+  "clear": "Clear",
+  "example": "Example",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "invalid": "Enter a positive decimal number of up to 16 characters without grouping separators."
+}

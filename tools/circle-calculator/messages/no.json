@@ -1,0 +1,18 @@
+{
+  "known": "Kjent mål",
+  "radius": "Radius",
+  "diameter": "Diameter",
+  "circumference": "Omkrets",
+  "area": "Areal",
+  "unit": "Enhet",
+  "none": "Ingen enhet",
+  "diagram": "Radiusen går fra sentrum til kanten. Diameteren går fra kant til kant gjennom sentrum.",
+  "results": "Resultater",
+  "rounding": "Opptil 12 gjeldende sifre. Endring av enhet endrer bare etiketten.",
+  "clear": "Tøm",
+  "example": "Eksempel",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "invalid": "Skriv inn et positivt desimaltall med opptil 16 tegn uten grupperingsskilletegn."
+}

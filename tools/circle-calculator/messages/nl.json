@@ -1,0 +1,18 @@
+{
+  "known": "Bekende maat",
+  "radius": "Straal",
+  "diameter": "Diameter",
+  "circumference": "Omtrek",
+  "area": "Oppervlakte",
+  "unit": "Eenheid",
+  "none": "Geen eenheid",
+  "diagram": "De straal loopt van het middelpunt naar de rand. De diameter loopt door het middelpunt van rand tot rand.",
+  "results": "Resultaten",
+  "rounding": "Maximaal 12 significante cijfers. Een andere eenheid wijzigt alleen het label.",
+  "clear": "Wissen",
+  "example": "Voorbeeld",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "invalid": "Voer een positief decimaal getal van maximaal 16 tekens zonder duizendtalscheidingstekens in."
+}

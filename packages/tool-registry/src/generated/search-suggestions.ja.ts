@@ -718,6 +718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cidrs-merger-excluder",
   },
   {
+    category: "math",
+    name: "円の計算機",
+    slug: "circle-calculator",
+  },
+  {
     category: "crypto",
     name: "CityHash64 テキストまたはファイルのハッシュ",
     slug: "cityhash64-hash-text-or-file",

@@ -18568,6 +18568,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "circle-calculator",
+    category: "math",
+    icon: "radius",
+    tags: [
+      "circle",
+      "circle area",
+      "radius",
+      "diameter",
+      "circumference",
+      "perimeter",
+      "pi",
+      "geometry",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الدائرة",
+        description:
+          "احسب نصف قطر الدائرة وقطرها ومحيطها ومساحتها من قياس واحد. اعرض الصيغ ورسمًا موضحًا والنتائج بوحدات مربعة للمساحة.",
+      },
+      de: {
+        name: "Kreisrechner",
+        description:
+          "Berechne Radius, Durchmesser, Umfang und Fläche eines Kreises aus einem einzigen Maß. Sieh Formeln, eine beschriftete Skizze und Flächenergebnisse in Quadrateinheiten.",
+      },
+      en: {
+        name: "Circle Calculator",
+        description:
+          "Find the radius, diameter, circumference and area of a circle from any one measurement. See the formulas, a labeled diagram and results in square units for area.",
+      },
+      es: {
+        name: "Calculadora de círculos",
+        description:
+          "Calcula el radio, diámetro, circunferencia y área de un círculo a partir de una medida. Consulta las fórmulas, un diagrama y el área en unidades cuadradas.",
+      },
+      fr: {
+        name: "Calculateur de cercle",
+        description:
+          "Calculez le rayon, le diamètre, la circonférence et l’aire d’un cercle à partir d’une seule mesure. Consultez les formules, un schéma légendé et l’aire en unités carrées.",
+      },
+      he: {
+        name: "מחשבון מעגל",
+        description:
+          "מצאו רדיוס, קוטר, היקף ושטח ממידה אחת. הציגו נוסחאות, תרשים מסומן ותוצאות ביחידות ריבועיות לשטח.",
+      },
+      hi: {
+        name: "वृत्त कैलकुलेटर",
+        description:
+          "किसी एक माप से वृत्त की त्रिज्या, व्यास, परिधि और क्षेत्रफल निकालें। सूत्र, नामांकित चित्र और क्षेत्रफल वर्ग इकाइयों में देखें।",
+      },
+      id: {
+        name: "Kalkulator Lingkaran",
+        description:
+          "Cari jari-jari, diameter, keliling, dan luas lingkaran dari satu ukuran. Lihat rumus, diagram berlabel, dan hasil luas dalam satuan persegi.",
+      },
+      it: {
+        name: "Calcolatore del cerchio",
+        description:
+          "Trova raggio, diametro, circonferenza e area di un cerchio partendo da una misura. Visualizza formule, diagramma e area in unità quadrate.",
+      },
+      ja: {
+        name: "円の計算機",
+        description:
+          "半径、直径、円周、面積のいずれか1つから他の値を求めます。公式、ラベル付きの図、平方単位の面積を確認できます。",
+      },
+      ko: {
+        name: "원 계산기",
+        description:
+          "하나의 측정값으로 원의 반지름, 지름, 둘레와 넓이를 구하세요. 공식과 기호가 표시된 그림, 제곱 단위의 넓이를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Bulatan",
+        description:
+          "Cari jejari, diameter, lilitan dan luas bulatan daripada satu ukuran. Lihat rumus, rajah berlabel dan hasil luas dalam unit persegi.",
+      },
+      nl: {
+        name: "Cirkelcalculator",
+        description:
+          "Bereken straal, diameter, omtrek en oppervlakte van een cirkel uit één maat. Bekijk formules, een diagram met labels en oppervlakte in vierkante eenheden.",
+      },
+      no: {
+        name: "Sirkelkalkulator",
+        description:
+          "Finn radius, diameter, omkrets og areal fra ett mål. Se formlene, en merket figur og arealresultater i kvadratenheter.",
+      },
+      pl: {
+        name: "Kalkulator koła",
+        description:
+          "Oblicz promień, średnicę, obwód i pole koła na podstawie jednego pomiaru. Zobacz wzory, opisany rysunek i pole w jednostkach kwadratowych.",
+      },
+      pt: {
+        name: "Calculadora de círculo",
+        description:
+          "Encontre raio, diâmetro, circunferência e área de um círculo a partir de uma medida. Veja as fórmulas, um diagrama e a área em unidades quadradas.",
+      },
+      ru: {
+        name: "Калькулятор круга",
+        description:
+          "Найдите радиус, диаметр, длину окружности и площадь круга по одному измерению. Посмотрите формулы, схему с обозначениями и площадь в квадратных единицах.",
+      },
+      sv: {
+        name: "Cirkelkalkylator",
+        description:
+          "Beräkna radie, diameter, omkrets och area från ett enda mått. Se formler, en märkt figur och arearesultat i kvadratenheter.",
+      },
+      th: {
+        name: "เครื่องคำนวณวงกลม",
+        description:
+          "หารัศมี เส้นผ่านศูนย์กลาง เส้นรอบวง และพื้นที่ของวงกลมจากค่าที่ทราบหนึ่งค่า พร้อมดูสูตร แผนภาพ และพื้นที่ในหน่วยกำลังสอง",
+      },
+      tr: {
+        name: "Çember ve Daire Hesaplayıcı",
+        description:
+          "Tek bir ölçümden çemberin yarıçapını, çapını, çevresini ve dairenin alanını bulun. Formülleri, etiketli şemayı ve alanı kare birimlerle görün.",
+      },
+      vi: {
+        name: "Máy tính hình tròn",
+        description:
+          "Tìm bán kính, đường kính, chu vi và diện tích hình tròn từ một số đo. Xem công thức, hình có nhãn và diện tích theo đơn vị vuông.",
+      },
+      "zh-CN": {
+        name: "圆计算器",
+        description:
+          "根据任一已知量求圆的半径、直径、周长和面积，查看公式、标注图及以平方单位表示的面积。",
+      },
+      "zh-TW": {
+        name: "圓形計算機",
+        description:
+          "根據任一已知量求圓的半徑、直徑、圓周長和面積，查看公式、標註圖及以平方單位表示的面積。",
+      },
+    },
+  },
+  {
     slug: "cityhash64-hash-text-or-file",
     category: "crypto",
     icon: "lock",

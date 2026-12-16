@@ -13158,6 +13158,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "circle-calculator",
+    language: "ar",
+  },
+  {
+    slug: "circle-calculator",
+    language: "de",
+  },
+  {
+    slug: "circle-calculator",
+    language: "en",
+  },
+  {
+    slug: "circle-calculator",
+    language: "es",
+  },
+  {
+    slug: "circle-calculator",
+    language: "fr",
+  },
+  {
+    slug: "circle-calculator",
+    language: "he",
+  },
+  {
+    slug: "circle-calculator",
+    language: "hi",
+  },
+  {
+    slug: "circle-calculator",
+    language: "id",
+  },
+  {
+    slug: "circle-calculator",
+    language: "it",
+  },
+  {
+    slug: "circle-calculator",
+    language: "ja",
+  },
+  {
+    slug: "circle-calculator",
+    language: "ko",
+  },
+  {
+    slug: "circle-calculator",
+    language: "ms",
+  },
+  {
+    slug: "circle-calculator",
+    language: "nl",
+  },
+  {
+    slug: "circle-calculator",
+    language: "no",
+  },
+  {
+    slug: "circle-calculator",
+    language: "pl",
+  },
+  {
+    slug: "circle-calculator",
+    language: "pt",
+  },
+  {
+    slug: "circle-calculator",
+    language: "ru",
+  },
+  {
+    slug: "circle-calculator",
+    language: "sv",
+  },
+  {
+    slug: "circle-calculator",
+    language: "th",
+  },
+  {
+    slug: "circle-calculator",
+    language: "tr",
+  },
+  {
+    slug: "circle-calculator",
+    language: "vi",
+  },
+  {
+    slug: "circle-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "circle-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "cityhash64-hash-text-or-file",
     language: "ar",
   },

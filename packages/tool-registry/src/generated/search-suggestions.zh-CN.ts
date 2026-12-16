@@ -718,6 +718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cidrs-merger-excluder",
   },
   {
+    category: "math",
+    name: "圆计算器",
+    slug: "circle-calculator",
+  },
+  {
     category: "crypto",
     name: "CityHash64 文本或文件哈希",
     slug: "cityhash64-hash-text-or-file",

@@ -150,6 +150,7 @@
     "@tool/chrome-netlog-viewer": "workspace:*",
     "@tool/cidr-parser": "workspace:*",
     "@tool/cidrs-merger-excluder": "workspace:*",
+    "@tool/circle-calculator": "workspace:*",
     "@tool/cityhash64-hash-text-or-file": "workspace:*",
     "@tool/code-minifier": "workspace:*",
     "@tool/code-screenshot-generator": "workspace:*",
