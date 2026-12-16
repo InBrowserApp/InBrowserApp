@@ -1,0 +1,44 @@
+---
+import type { AstroComponentFactory } from "astro/runtime/server/index.js"
+import { resolveLocale } from "@workspace/tool-sdk"
+import type { ToolMeta } from "@workspace/tool-sdk"
+import { ToolArticle } from "@workspace/ui/components/tool/tool-article"
+import { ToolPageShell } from "@workspace/ui/components/tool/tool-page-shell"
+import license from "./assets/OFL.txt?url"
+import OnlineSignatureMaker from "./client"
+import type { Messages } from "./client"
+
+interface Props {
+  lang: string
+}
+
+const { lang } = Astro.props
+const meta = resolveLocale<ToolMeta>(
+  import.meta.glob("./meta/*.json", { eager: true, import: "default" }),
+  lang
+)!
+const messages = resolveLocale<Messages>(
+  import.meta.glob("./messages/*.json", { eager: true, import: "default" }),
+  lang
+)!
+const Intro = resolveLocale<AstroComponentFactory>(
+  import.meta.glob("./sections/intro/*.md", { eager: true, import: "default" }),
+  lang
+)!
+---
+
+<ToolPageShell title={meta.name} description={meta.description}>
+  <OnlineSignatureMaker client:load messages={messages} />
+  <ToolArticle className="[overflow-wrap:anywhere] [&_code]:[direction:ltr] [&_code]:[unicode-bidi:isolate]">
+    <Intro />
+    <p class="text-sm text-muted-foreground"><a href={license}>Dancing Script · SIL OFL 1.1</a></p>
+  </ToolArticle>
+</ToolPageShell>
+
+<style is:global>
+  @font-face {
+    font-family: DancingScript;
+    src: url("./assets/DancingScript.ttf") format("truetype");
+    font-display: swap;
+  }
+</style>

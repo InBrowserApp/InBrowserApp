@@ -79679,6 +79679,139 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "online-signature-maker",
+    category: "image",
+    secondaryCategories: ["document"],
+    icon: "signature",
+    tags: [
+      "online signature maker",
+      "signature generator",
+      "draw signature",
+      "type signature",
+      "handwritten signature",
+      "transparent PNG",
+      "signature image",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء توقيع بخلفية شفافة",
+        description:
+          "ارسم توقيعك أو اكتب اسمك، وغيّر لون الحبر وسُمك الخط، ثم نزّل التوقيع كصورة PNG بخلفية شفافة لاستخدامها في المستندات والنماذج.",
+      },
+      de: {
+        name: "Unterschrift online erstellen",
+        description:
+          "Zeichne deine Unterschrift oder tippe deinen Namen ein. Wähle Farbe und Strichstärke und lade die Unterschrift als PNG mit transparentem Hintergrund herunter.",
+      },
+      en: {
+        name: "Online Signature Maker",
+        description:
+          "Draw your signature or type your name and download a transparent PNG. Adjust the ink color and pen width, then use the image in documents and forms.",
+      },
+      es: {
+        name: "Generador de firmas en línea",
+        description:
+          "Dibuja tu firma o escribe tu nombre y descarga un PNG con fondo transparente. Ajusta el color y el grosor del trazo para usar la firma en documentos y formularios.",
+      },
+      fr: {
+        name: "Générateur de signature en ligne",
+        description:
+          "Dessinez votre signature ou saisissez votre nom. Réglez la couleur et l’épaisseur du trait, puis téléchargez un PNG à fond transparent pour vos documents.",
+      },
+      he: {
+        name: "יצירת חתימה אונליין",
+        description:
+          "ציירו חתימה או הקלידו את שמכם, בחרו את צבע הדיו ואת עובי הקו והורידו תמונת PNG עם רקע שקוף לשילוב במסמכים ובטפסים.",
+      },
+      hi: {
+        name: "ऑनलाइन हस्ताक्षर बनाएँ",
+        description:
+          "हाथ से हस्ताक्षर बनाएँ या अपना नाम टाइप करें। स्याही का रंग और पेन की मोटाई चुनें और फ़ॉर्म या दस्तावेज़ के लिए पारदर्शी बैकग्राउंड वाली PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Tanda Tangan Online",
+        description:
+          "Buat tanda tangan dengan menggambar atau mengetik nama. Atur warna tinta dan ketebalan pena, lalu unduh PNG berlatar transparan untuk dokumen dan formulir.",
+      },
+      it: {
+        name: "Generatore di firme online",
+        description:
+          "Disegna la tua firma o digita il tuo nome. Regola il colore e lo spessore del tratto e scarica un PNG con sfondo trasparente da usare in documenti e moduli.",
+      },
+      ja: {
+        name: "オンライン署名画像作成ツール",
+        description:
+          "手書きのサインやキーボードで入力した名前から、背景が透明な署名画像を作成。インクの色やペンの太さを調整し、書類や申込書に使えるPNG形式でダウンロードできます。",
+      },
+      ko: {
+        name: "온라인 서명 만들기",
+        description:
+          "직접 서명을 그리거나 이름을 입력해 배경이 투명한 PNG 이미지를 만드세요. 잉크 색과 펜 굵기를 조절한 뒤 내려받아 문서나 신청서에 넣을 수 있습니다.",
+      },
+      ms: {
+        name: "Buat Tandatangan Dalam Talian",
+        description:
+          "Lukis tandatangan atau taip nama anda. Laraskan warna dakwat dan ketebalan pen, kemudian muat turun PNG berlatar belakang lutsinar untuk dokumen dan borang.",
+      },
+      nl: {
+        name: "Online handtekening maken",
+        description:
+          "Teken je handtekening of typ je naam. Kies de inktkleur en lijndikte en download een PNG met transparante achtergrond voor documenten en formulieren.",
+      },
+      no: {
+        name: "Lag en signatur på nett",
+        description:
+          "Tegn signaturen din eller skriv inn navnet ditt. Velg farge og strektykkelse, og last ned en PNG-fil med gjennomsiktig bakgrunn til dokumenter og skjemaer.",
+      },
+      pl: {
+        name: "Generator podpisu online",
+        description:
+          "Narysuj podpis lub wpisz imię i nazwisko. Wybierz kolor i grubość linii, a następnie pobierz podpis w formacie PNG z przezroczystym tłem do dokumentów i formularzy.",
+      },
+      pt: {
+        name: "Gerador de assinaturas online",
+        description:
+          "Desenhe sua assinatura ou digite seu nome. Ajuste a cor e a espessura do traço e baixe um PNG com fundo transparente para usar em documentos e formulários.",
+      },
+      ru: {
+        name: "Создать подпись онлайн",
+        description:
+          "Нарисуйте подпись или введите имя и фамилию. Выберите цвет и толщину линии и скачайте подпись в формате PNG с прозрачным фоном для документов и бланков.",
+      },
+      sv: {
+        name: "Skapa en signatur online",
+        description:
+          "Rita din signatur eller skriv ditt namn. Välj färg och linjetjocklek och ladda ner en PNG-bild med genomskinlig bakgrund för dokument och formulär.",
+      },
+      th: {
+        name: "สร้างลายเซ็นออนไลน์",
+        description:
+          "วาดลายเซ็นหรือพิมพ์ชื่อ ปรับสีหมึกและความหนาของเส้น แล้วดาวน์โหลดลายเซ็นเป็นไฟล์ PNG พื้นหลังโปร่งใสสำหรับใช้ในเอกสารและแบบฟอร์ม",
+      },
+      tr: {
+        name: "Çevrimiçi İmza Oluşturucu",
+        description:
+          "İmzanızı çizin veya adınızı yazın. Kalem rengini ve çizgi kalınlığını ayarlayıp imzanızı belge ve formlarda kullanmak için şeffaf arka planlı PNG olarak indirin.",
+      },
+      vi: {
+        name: "Tạo chữ ký online",
+        description:
+          "Vẽ chữ ký hoặc nhập tên, chỉnh màu mực và độ dày nét bút rồi tải ảnh chữ ký PNG nền trong suốt để chèn vào văn bản và biểu mẫu.",
+      },
+      "zh-CN": {
+        name: "在线签名生成器",
+        description:
+          "手写签名或输入姓名，调整笔画粗细和墨水颜色，下载透明背景的 PNG 签名图片，方便插入文档和表单。",
+      },
+      "zh-TW": {
+        name: "線上簽名產生器",
+        description:
+          "手寫簽名或輸入姓名，調整筆畫粗細與墨水顏色，下載透明背景的 PNG 簽名圖檔，方便插入文件或表單。",
+      },
+    },
+    relatedTools: ["sign-pdf", "transparent-image-trimmer", "image-resizer"],
+  },
+  {
     slug: "online-teleprompter",
     category: "video",
     secondaryCategories: ["text"],
@@ -203778,6 +203911,139 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "timer",
       "tally-counter",
     ],
+  },
+  "online-signature-maker": {
+    slug: "online-signature-maker",
+    category: "image",
+    secondaryCategories: ["document"],
+    icon: "signature",
+    tags: [
+      "online signature maker",
+      "signature generator",
+      "draw signature",
+      "type signature",
+      "handwritten signature",
+      "transparent PNG",
+      "signature image",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء توقيع بخلفية شفافة",
+        description:
+          "ارسم توقيعك أو اكتب اسمك، وغيّر لون الحبر وسُمك الخط، ثم نزّل التوقيع كصورة PNG بخلفية شفافة لاستخدامها في المستندات والنماذج.",
+      },
+      de: {
+        name: "Unterschrift online erstellen",
+        description:
+          "Zeichne deine Unterschrift oder tippe deinen Namen ein. Wähle Farbe und Strichstärke und lade die Unterschrift als PNG mit transparentem Hintergrund herunter.",
+      },
+      en: {
+        name: "Online Signature Maker",
+        description:
+          "Draw your signature or type your name and download a transparent PNG. Adjust the ink color and pen width, then use the image in documents and forms.",
+      },
+      es: {
+        name: "Generador de firmas en línea",
+        description:
+          "Dibuja tu firma o escribe tu nombre y descarga un PNG con fondo transparente. Ajusta el color y el grosor del trazo para usar la firma en documentos y formularios.",
+      },
+      fr: {
+        name: "Générateur de signature en ligne",
+        description:
+          "Dessinez votre signature ou saisissez votre nom. Réglez la couleur et l’épaisseur du trait, puis téléchargez un PNG à fond transparent pour vos documents.",
+      },
+      he: {
+        name: "יצירת חתימה אונליין",
+        description:
+          "ציירו חתימה או הקלידו את שמכם, בחרו את צבע הדיו ואת עובי הקו והורידו תמונת PNG עם רקע שקוף לשילוב במסמכים ובטפסים.",
+      },
+      hi: {
+        name: "ऑनलाइन हस्ताक्षर बनाएँ",
+        description:
+          "हाथ से हस्ताक्षर बनाएँ या अपना नाम टाइप करें। स्याही का रंग और पेन की मोटाई चुनें और फ़ॉर्म या दस्तावेज़ के लिए पारदर्शी बैकग्राउंड वाली PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Tanda Tangan Online",
+        description:
+          "Buat tanda tangan dengan menggambar atau mengetik nama. Atur warna tinta dan ketebalan pena, lalu unduh PNG berlatar transparan untuk dokumen dan formulir.",
+      },
+      it: {
+        name: "Generatore di firme online",
+        description:
+          "Disegna la tua firma o digita il tuo nome. Regola il colore e lo spessore del tratto e scarica un PNG con sfondo trasparente da usare in documenti e moduli.",
+      },
+      ja: {
+        name: "オンライン署名画像作成ツール",
+        description:
+          "手書きのサインやキーボードで入力した名前から、背景が透明な署名画像を作成。インクの色やペンの太さを調整し、書類や申込書に使えるPNG形式でダウンロードできます。",
+      },
+      ko: {
+        name: "온라인 서명 만들기",
+        description:
+          "직접 서명을 그리거나 이름을 입력해 배경이 투명한 PNG 이미지를 만드세요. 잉크 색과 펜 굵기를 조절한 뒤 내려받아 문서나 신청서에 넣을 수 있습니다.",
+      },
+      ms: {
+        name: "Buat Tandatangan Dalam Talian",
+        description:
+          "Lukis tandatangan atau taip nama anda. Laraskan warna dakwat dan ketebalan pen, kemudian muat turun PNG berlatar belakang lutsinar untuk dokumen dan borang.",
+      },
+      nl: {
+        name: "Online handtekening maken",
+        description:
+          "Teken je handtekening of typ je naam. Kies de inktkleur en lijndikte en download een PNG met transparante achtergrond voor documenten en formulieren.",
+      },
+      no: {
+        name: "Lag en signatur på nett",
+        description:
+          "Tegn signaturen din eller skriv inn navnet ditt. Velg farge og strektykkelse, og last ned en PNG-fil med gjennomsiktig bakgrunn til dokumenter og skjemaer.",
+      },
+      pl: {
+        name: "Generator podpisu online",
+        description:
+          "Narysuj podpis lub wpisz imię i nazwisko. Wybierz kolor i grubość linii, a następnie pobierz podpis w formacie PNG z przezroczystym tłem do dokumentów i formularzy.",
+      },
+      pt: {
+        name: "Gerador de assinaturas online",
+        description:
+          "Desenhe sua assinatura ou digite seu nome. Ajuste a cor e a espessura do traço e baixe um PNG com fundo transparente para usar em documentos e formulários.",
+      },
+      ru: {
+        name: "Создать подпись онлайн",
+        description:
+          "Нарисуйте подпись или введите имя и фамилию. Выберите цвет и толщину линии и скачайте подпись в формате PNG с прозрачным фоном для документов и бланков.",
+      },
+      sv: {
+        name: "Skapa en signatur online",
+        description:
+          "Rita din signatur eller skriv ditt namn. Välj färg och linjetjocklek och ladda ner en PNG-bild med genomskinlig bakgrund för dokument och formulär.",
+      },
+      th: {
+        name: "สร้างลายเซ็นออนไลน์",
+        description:
+          "วาดลายเซ็นหรือพิมพ์ชื่อ ปรับสีหมึกและความหนาของเส้น แล้วดาวน์โหลดลายเซ็นเป็นไฟล์ PNG พื้นหลังโปร่งใสสำหรับใช้ในเอกสารและแบบฟอร์ม",
+      },
+      tr: {
+        name: "Çevrimiçi İmza Oluşturucu",
+        description:
+          "İmzanızı çizin veya adınızı yazın. Kalem rengini ve çizgi kalınlığını ayarlayıp imzanızı belge ve formlarda kullanmak için şeffaf arka planlı PNG olarak indirin.",
+      },
+      vi: {
+        name: "Tạo chữ ký online",
+        description:
+          "Vẽ chữ ký hoặc nhập tên, chỉnh màu mực và độ dày nét bút rồi tải ảnh chữ ký PNG nền trong suốt để chèn vào văn bản và biểu mẫu.",
+      },
+      "zh-CN": {
+        name: "在线签名生成器",
+        description:
+          "手写签名或输入姓名，调整笔画粗细和墨水颜色，下载透明背景的 PNG 签名图片，方便插入文档和表单。",
+      },
+      "zh-TW": {
+        name: "線上簽名產生器",
+        description:
+          "手寫簽名或輸入姓名，調整筆畫粗細與墨水顏色，下載透明背景的 PNG 簽名圖檔，方便插入文件或表單。",
+      },
+    },
+    relatedTools: ["sign-pdf", "transparent-image-trimmer", "image-resizer"],
   },
   "online-teleprompter": {
     slug: "online-teleprompter",

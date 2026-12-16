@@ -743,6 +743,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "online-protractor": () => import("@tool/online-protractor/page"),
   "online-ruler": () => import("@tool/online-ruler/page"),
   "online-scoreboard": () => import("@tool/online-scoreboard/page"),
+  "online-signature-maker": () => import("@tool/online-signature-maker/page"),
   "online-teleprompter": () => import("@tool/online-teleprompter/page"),
   "op-amp-gain-calculator": () => import("@tool/op-amp-gain-calculator/page"),
   "openapi-diff": () => import("@tool/openapi-diff/page"),
