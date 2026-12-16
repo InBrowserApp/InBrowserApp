@@ -10,7 +10,7 @@
   "linear": "sRGB الخطي",
   "result": "اللون الناتج",
   "steps": "نسب المزج",
-  "choose": "استخدم اللون الثاني بنسبة {percent}%",
+  "choose": "استخدم اللون الثاني بنسبة {percent}",
   "copy": "نسخ {format}",
   "copied": "تم النسخ",
   "failed": "تعذّر النسخ"

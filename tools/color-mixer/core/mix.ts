@@ -24,11 +24,11 @@ export function mix(
   percent: number,
   linear: boolean
 ) {
+  const blend = (x: number, y: number) =>
+    (x * (100 - percent) + y * percent) / 100
   function channel(i: 0 | 1 | 2) {
     const a = first.rgb[i],
       b = second.rgb[i]
-    const blend = (x: number, y: number) =>
-      (x * (100 - percent) + y * percent) / 100
     // Bytes 0–10 already lie on the linear segment. Avoid round-trip drift at half steps.
     const value =
       linear && (a > 10 || b > 10)

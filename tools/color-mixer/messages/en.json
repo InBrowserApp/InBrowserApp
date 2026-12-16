@@ -10,7 +10,7 @@
   "linear": "Linear sRGB",
   "result": "Mixed color",
   "steps": "Mix ratios",
-  "choose": "Use {percent}% of the second color",
+  "choose": "Use {percent} of the second color",
   "copy": "Copy {format}",
   "copied": "Copied",
   "failed": "Copy failed"

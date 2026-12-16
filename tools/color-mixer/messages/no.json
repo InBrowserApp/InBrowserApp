@@ -10,7 +10,7 @@
   "linear": "Lineær sRGB",
   "result": "Blandet farge",
   "steps": "Blandingsforhold",
-  "choose": "Bruk {percent} % av den andre fargen",
+  "choose": "Bruk {percent} av den andre fargen",
   "copy": "Kopier {format}",
   "copied": "Kopiert",
   "failed": "Kunne ikke kopiere"

@@ -10,7 +10,7 @@
   "linear": "선형 sRGB",
   "result": "혼합 색상",
   "steps": "혼합 비율",
-  "choose": "두 번째 색상 비율을 {percent}%로 설정",
+  "choose": "두 번째 색상 비율을 {percent}로 설정",
   "copy": "{format} 복사",
   "copied": "복사됨",
   "failed": "복사 실패"

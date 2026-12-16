@@ -33,7 +33,7 @@ const click = (name: string) =>
 test("copies the displayed mix and updates ratios and methods", async () => {
   const writeText = vi.fn()
   vi.stubGlobal("navigator", { clipboard: { writeText } })
-  render(<Mixer messages={m} />)
+  render(<Mixer lang="en" messages={m} />)
   change(m.first, "f00")
   change(m.pickSecond, "#0000ff")
   expect(screen.getByText("#800080", { selector: "code" })).toBeTruthy()
@@ -56,7 +56,7 @@ test("copies the displayed mix and updates ratios and methods", async () => {
 })
 
 test("preserves invalid edits and hides outdated values until corrected", () => {
-  render(<Mixer messages={m} />)
+  render(<Mixer lang="en" messages={m} />)
   change(m.first, "zz")
   change(m.pickFirst, "#00bbcc")
   change(m.second, "#abcd")
@@ -65,4 +65,10 @@ test("preserves invalid edits and hides outdated values until corrected", () => 
   expect(screen.queryByText("Copy HEX")).toBeNull()
   change(m.second, "abc")
   expect(screen.getByText("rgb(85, 187, 204)")).toBeTruthy()
+})
+
+test("localizes the displayed share while preserving CSS percent syntax", () => {
+  render(<Mixer lang="tr" messages={m} />)
+  expect(screen.getByRole("slider").getAttribute("aria-valuetext")).toBe("%50")
+  expect(screen.getByText(/^color-mix/).textContent).toContain("50%")
 })

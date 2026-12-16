@@ -10,7 +10,7 @@
   "linear": "sRGB linear",
   "result": "Hasil campuran",
   "steps": "Rasio campuran",
-  "choose": "Gunakan {percent}% warna kedua",
+  "choose": "Gunakan {percent} warna kedua",
   "copy": "Salin {format}",
   "copied": "Disalin",
   "failed": "Gagal menyalin"

@@ -10,7 +10,7 @@
   "linear": "线性 sRGB",
   "result": "混合后的颜色",
   "steps": "混色比例",
-  "choose": "将第二种颜色的占比设为 {percent}%",
+  "choose": "将第二种颜色的占比设为 {percent}",
   "copy": "复制 {format}",
   "copied": "已复制",
   "failed": "复制失败"

@@ -10,7 +10,7 @@
   "linear": "Doğrusal sRGB",
   "result": "Elde edilen renk",
   "steps": "Karışım oranları",
-  "choose": "İkinci rengi %{percent} oranında kullan",
+  "choose": "İkinci rengi {percent} oranında kullan",
   "copy": "{format} değerini kopyala",
   "copied": "Kopyalandı",
   "failed": "Kopyalama başarısız"

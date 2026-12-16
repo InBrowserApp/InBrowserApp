@@ -10,7 +10,7 @@
   "linear": "sRGB tuyến tính",
   "result": "Màu sau khi trộn",
   "steps": "Tỷ lệ trộn",
-  "choose": "Đặt tỷ lệ màu thứ hai là {percent}%",
+  "choose": "Đặt tỷ lệ màu thứ hai là {percent}",
   "copy": "Sao chép {format}",
   "copied": "Đã sao chép",
   "failed": "Không thể sao chép"

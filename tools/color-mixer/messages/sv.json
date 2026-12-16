@@ -10,7 +10,7 @@
   "linear": "Linjärt sRGB",
   "result": "Blandad färg",
   "steps": "Blandningsförhållanden",
-  "choose": "Använd {percent} % av den andra färgen",
+  "choose": "Använd {percent} av den andra färgen",
   "copy": "Kopiera {format}",
   "copied": "Kopierat",
   "failed": "Det gick inte att kopiera"

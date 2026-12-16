@@ -10,7 +10,7 @@
   "linear": "リニアsRGB",
   "result": "混ぜた色",
   "steps": "混色比率",
-  "choose": "2色目の割合を {percent}% にする",
+  "choose": "2色目の割合を {percent} にする",
   "copy": "{format} をコピー",
   "copied": "コピーしました",
   "failed": "コピーできませんでした"

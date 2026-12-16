@@ -9,8 +9,16 @@ import type english from "./messages/en.json"
 export type Messages = typeof english
 const defaults = ["#2563EB", "#EC4899"] as const
 
-export default function ColorMixer({ messages: m }: { messages: Messages }) {
+export default function ColorMixer({
+  lang,
+  messages: m,
+}: {
+  lang: string
+  messages: Messages
+}) {
   const id = useId()
+  const formatter = new Intl.NumberFormat(lang, { style: "percent" })
+  const share = (value: number) => formatter.format(value / 100)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [first, setFirst] = useState<string>(defaults[0])
@@ -21,16 +29,18 @@ export default function ColorMixer({ messages: m }: { messages: Messages }) {
     b = parseHex(second)
   const result = a && b && mix(a, b, percent, linear)
   function field(index: 0 | 1) {
-    const color = index === 0 ? a : b
-    const change = index === 0 ? setFirst : setSecond
+    const [value, color, change, label, picker] =
+      index === 0
+        ? ([first, a, setFirst, m.first, m.pickFirst] as const)
+        : ([second, b, setSecond, m.second, m.pickSecond] as const)
     const inputId = id + index
     return (
       <div className="grid min-w-0 gap-2">
-        <Label htmlFor={inputId}>{index === 0 ? m.first : m.second}</Label>
+        <Label htmlFor={inputId}>{label}</Label>
         <div className="flex items-center gap-2">
           <input
             type="color"
-            aria-label={index === 0 ? m.pickFirst : m.pickSecond}
+            aria-label={picker}
             className="h-11 w-16 cursor-pointer rounded-md border bg-background p-1"
             value={color?.hex ?? defaults[index]}
             disabled={!ready}
@@ -40,7 +50,7 @@ export default function ColorMixer({ messages: m }: { messages: Messages }) {
             dir="ltr"
             id={inputId}
             disabled={!ready}
-            value={index === 0 ? first : second}
+            value={value}
             placeholder={defaults[index]}
             spellCheck={false}
             autoComplete="off"
@@ -71,7 +81,7 @@ export default function ColorMixer({ messages: m }: { messages: Messages }) {
           <div className="flex justify-between gap-2">
             <Label htmlFor={id}>{m.ratio}</Label>
             <span dir="ltr" className="text-sm font-medium tabular-nums">
-              {percent}%
+              {share(percent)}
             </span>
           </div>
           <input
@@ -80,7 +90,7 @@ export default function ColorMixer({ messages: m }: { messages: Messages }) {
             min={0}
             max={100}
             value={percent}
-            aria-valuetext={percent + "%"}
+            aria-valuetext={share(percent)}
             disabled={!ready}
             className="h-8 w-full min-w-0 cursor-pointer accent-primary"
             onChange={(e) => setPercent(e.currentTarget.valueAsNumber)}
@@ -154,7 +164,7 @@ export default function ColorMixer({ messages: m }: { messages: Messages }) {
                   key={step}
                   aria-pressed={step === percent}
                   aria-label={
-                    m.choose.replace("{percent}", String(step)) + " · " + hex
+                    m.choose.replace("{percent}", share(step)) + " · " + hex
                   }
                   onClick={() => setPercent(step)}
                   disabled={!ready}
@@ -164,7 +174,9 @@ export default function ColorMixer({ messages: m }: { messages: Messages }) {
                     className="h-14 rounded-md border"
                     style={{ backgroundColor: hex }}
                   />
-                  <span dir="ltr">{step}%</span>
+                  <span className="text-xs whitespace-nowrap sm:text-sm">
+                    {share(step)}
+                  </span>
                   <span dir="ltr" className="hidden font-mono sm:block">
                     {hex}
                   </span>

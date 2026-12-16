@@ -10,7 +10,7 @@
   "linear": "sRGB linear",
   "result": "Cor resultante",
   "steps": "Proporções da mistura",
-  "choose": "Usar {percent}% da segunda cor",
+  "choose": "Usar {percent} da segunda cor",
   "copy": "Copiar {format}",
   "copied": "Copiado",
   "failed": "Falha ao copiar"

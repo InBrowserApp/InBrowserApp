@@ -10,7 +10,7 @@
   "linear": "Lineair sRGB",
   "result": "Mengkleur",
   "steps": "Mengverhoudingen",
-  "choose": "Gebruik {percent}% van de tweede kleur",
+  "choose": "Gebruik {percent} van de tweede kleur",
   "copy": "{format} kopiëren",
   "copied": "Gekopieerd",
   "failed": "Kopiëren mislukt"

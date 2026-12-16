@@ -10,7 +10,7 @@
   "linear": "sRGB ליניארי",
   "result": "הצבע שהתקבל",
   "steps": "יחסי ערבוב",
-  "choose": "שימוש ב־{percent}% מהצבע השני",
+  "choose": "שימוש ב־{percent} מהצבע השני",
   "copy": "העתקת {format}",
   "copied": "הועתק",
   "failed": "ההעתקה נכשלה"
