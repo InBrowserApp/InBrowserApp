@@ -1,7 +1,14 @@
-import { useEffect, useId, useLayoutEffect, useRef, useState } from "react"
+import {
+  useCallback,
+  useEffect,
+  useId,
+  useLayoutEffect,
+  useRef,
+  useState,
+} from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
-import { RotateCcw } from "@workspace/ui/icons"
+import { Minus, Plus, RotateCcw } from "@workspace/ui/icons"
 import { compose, controls, origins, reset } from "./core/transform"
 import type english from "./messages/en.json"
 
@@ -11,46 +18,43 @@ function Preview({
   settings,
   label,
 }: {
-  settings: typeof reset
+  settings: ReturnType<typeof compose>
   label: string
 }) {
   const viewport = useRef<HTMLDivElement>(null)
   const scene = useRef<HTMLDivElement>(null)
   const card = useRef<HTMLDivElement>(null)
-  const { transform, transformOrigin, left, top } = compose(settings)
-  useLayoutEffect(() => {
+  const { transform, transformOrigin, pivot } = settings
+  const fit = useCallback(() => {
     const stage = viewport.current!
     const group = scene.current!
-    function fit() {
-      // Scale the scene, leaving the CSS on the example itself untouched.
-      group.style.scale = "1"
-      const frame = stage.getBoundingClientRect()
-      const box = card.current!.getBoundingClientRect()
-      const cx = frame.left + frame.width / 2
-      const cy = frame.top + frame.height / 2
-      const width = Math.max(
-        cx - box.left,
-        box.right - cx,
-        group.offsetWidth / 2
-      )
-      const height = Math.max(
-        cy - box.top,
-        box.bottom - cy,
-        group.offsetHeight / 2
-      )
-      const zoom = Math.min(
-        1,
-        (frame.width / 2 - 12) / width,
-        (frame.height / 2 - 12) / height
-      )
-      group.style.scale = String(zoom)
-      group.style.setProperty("--inverse", String(1 / zoom))
-    }
-    fit()
+
+    // Scale the scene, leaving the CSS on the example itself untouched.
+    group.style.scale = "1"
+    const frame = stage.getBoundingClientRect()
+    const box = card.current!.getBoundingClientRect()
+    const cx = frame.left + frame.width / 2
+    const cy = frame.top + frame.height / 2
+    const width = Math.max(cx - box.left, box.right - cx, group.offsetWidth / 2)
+    const height = Math.max(
+      cy - box.top,
+      box.bottom - cy,
+      group.offsetHeight / 2
+    )
+    const zoom = Math.min(
+      1,
+      (frame.width / 2 - 12) / width,
+      (frame.height / 2 - 12) / height
+    )
+    group.style.scale = String(zoom)
+    group.style.setProperty("--inverse", String(1 / zoom))
+  }, [])
+  useLayoutEffect(fit, [fit, transform, transformOrigin])
+  useEffect(() => {
     const observer = new ResizeObserver(fit)
-    observer.observe(stage)
+    observer.observe(viewport.current!)
     return () => observer.disconnect()
-  }, [transform, transformOrigin])
+  }, [fit])
   return (
     <div
       ref={viewport}
@@ -62,7 +66,7 @@ function Preview({
       <div ref={scene} className="relative h-24 w-36">
         <div
           ref={card}
-          className="absolute inset-0 overflow-hidden rounded-xl bg-linear-to-b from-indigo-600 via-violet-400 to-orange-200 shadow-md"
+          className="absolute inset-0 overflow-hidden rounded-xl bg-linear-to-b from-indigo-600 via-violet-400 to-orange-200 shadow-md [forced-color-adjust:none]"
           style={{ transform, transformOrigin }}
         >
           <svg viewBox="0 0 144 96" className="size-full" aria-hidden="true">
@@ -75,10 +79,7 @@ function Preview({
         <div className="absolute inset-0 rounded-xl [border-width:calc(2px*var(--inverse,1))] border-dashed border-foreground/60" />
         <div
           className="absolute size-3 -translate-x-1/2 -translate-y-1/2 [scale:var(--inverse,1)] rounded-full border-2 border-white bg-rose-500 shadow-sm ring-1 ring-black/50"
-          style={{
-            left: `calc(${left} + ${settings.x}px)`,
-            top: `calc(${top} + ${settings.y}px)`,
-          }}
+          style={pivot}
         />
       </div>
     </div>
@@ -94,7 +95,8 @@ export default function CssTransformGenerator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [settings, set] = useState({ ...reset, rotate: 15, x: 24 })
-  const { css, transformOrigin } = compose(settings)
+  const transform = compose(settings)
+  const { css, transformOrigin } = transform
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] md:grid-cols-2">
       <fieldset
@@ -114,31 +116,65 @@ export default function CssTransformGenerator({
           </Button>
         </div>
         {controls.map(([key, min, max, step, unit]) => (
-          <label key={key} className="grid min-w-0 gap-1 text-sm">
-            <span className="flex flex-wrap justify-between gap-x-1">
+          <div key={key} className="grid min-w-0 gap-1 text-sm">
+            <label
+              htmlFor={name + key}
+              className="flex flex-wrap justify-between gap-x-1"
+            >
               <span>{m[key]}</span>
               <span dir="ltr" className="font-mono">
                 {settings[key]}
                 {unit}
               </span>
-            </span>
-            <input
-              type="range"
-              aria-label={m[key]}
-              aria-valuetext={settings[key] + unit}
-              dir="ltr"
-              min={min}
-              max={max}
-              step={step}
-              value={settings[key]}
-              className="h-8 w-full min-w-0 cursor-pointer accent-primary max-md:scroll-mt-52"
-              onChange={(e) =>
-                set({ ...settings, [key]: e.currentTarget.valueAsNumber })
-              }
-            />
-          </label>
+            </label>
+            <div dir="ltr" className="flex items-center gap-2">
+              {key === "rotate" && (
+                <Button
+                  aria-label={m.rotate + " −1°"}
+                  variant="outline"
+                  size="icon"
+                  className="shrink-0 max-md:scroll-mt-52"
+                  disabled={settings.rotate === min}
+                  onClick={() =>
+                    set({ ...settings, rotate: settings.rotate - 1 })
+                  }
+                >
+                  <Minus />
+                </Button>
+              )}
+              <input
+                id={name + key}
+                type="range"
+                aria-label={m[key]}
+                aria-valuetext={settings[key] + unit}
+                dir="ltr"
+                min={min}
+                max={max}
+                step={step}
+                value={settings[key]}
+                className="h-8 w-full min-w-0 cursor-pointer accent-primary max-md:scroll-mt-52"
+                onChange={(e) =>
+                  set({ ...settings, [key]: e.currentTarget.valueAsNumber })
+                }
+              />
+              {key === "rotate" && (
+                <Button
+                  aria-label={m.rotate + " +1°"}
+                  variant="outline"
+                  size="icon"
+                  className="shrink-0 max-md:scroll-mt-52"
+                  disabled={settings.rotate === max}
+                  onClick={() =>
+                    set({ ...settings, rotate: settings.rotate + 1 })
+                  }
+                >
+                  <Plus />
+                </Button>
+              )}
+            </div>
+          </div>
         ))}
-        <fieldset className="flex min-w-0 flex-wrap items-center justify-between gap-2 border-t pt-3">
+        <div className="flex min-w-0 flex-wrap items-center justify-between gap-2 border-t pt-3">
           <div className="grid gap-1 text-sm">
             <span id={name}>{m.origin}</span>
             <span dir="ltr" className="font-mono text-muted-foreground">
@@ -155,7 +191,7 @@ export default function CssTransformGenerator({
               <label
                 key={key}
                 title={m[key]}
-                className="grid size-9 cursor-pointer place-items-center rounded-md hover:bg-background/60 has-checked:bg-background has-checked:shadow-sm has-focus-visible:ring-2 has-focus-visible:ring-ring"
+                className="grid size-9 cursor-pointer place-items-center rounded-md hover:bg-background/60 has-checked:bg-background has-checked:shadow-sm has-focus-visible:ring-2 has-focus-visible:ring-ring forced-colors:has-focus-visible:outline"
               >
                 <input
                   name={name}
@@ -165,14 +201,14 @@ export default function CssTransformGenerator({
                   checked={settings.origin === i}
                   onChange={() => set({ ...settings, origin: i })}
                 />
-                <span className="size-2 rounded-full bg-muted-foreground/60 peer-checked:size-3 peer-checked:bg-primary" />
+                <span className="size-2 rounded-full bg-muted-foreground/60 peer-checked:size-3 peer-checked:bg-primary forced-colors:border forced-colors:border-current forced-colors:peer-checked:outline-2 forced-colors:peer-checked:outline-offset-2" />
               </label>
             ))}
           </div>
-        </fieldset>
+        </div>
       </fieldset>
       <div className="contents md:col-start-1 md:row-start-1 md:grid md:min-w-0 md:gap-4 md:rounded-xl md:border md:bg-card md:p-5">
-        <Preview settings={settings} label={m.preview} />
+        <Preview settings={transform} label={m.preview} />
         <p className="text-sm text-muted-foreground">{m.hint}</p>
         <code
           dir="ltr"

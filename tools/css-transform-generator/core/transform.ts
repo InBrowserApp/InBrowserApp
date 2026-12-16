@@ -52,7 +52,6 @@ export function compose({
     transform,
     transformOrigin,
     css: `transform: ${transform};\ntransform-origin: ${transformOrigin};`,
-    left,
-    top,
+    pivot: { left: `calc(${left} + ${x}px)`, top: `calc(${top} + ${y}px)` },
   }
 }

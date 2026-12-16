@@ -35,6 +35,10 @@ test("copies the preview declarations and resets the pivot and sliders", async (
   const writeText = vi.fn()
   vi.stubGlobal("navigator", { clipboard: { writeText } })
   render(<Generator messages={m} />)
+  fireEvent.click(screen.getByRole("button", { name: m.rotate + " +1°" }))
+  screen.getByText("16°")
+  fireEvent.click(screen.getByRole("button", { name: m.rotate + " −1°" }))
+  screen.getByText("15°")
   const image = screen
     .getByRole("img")
     .querySelector<HTMLElement>("[style*='transform:']")!
