@@ -1,0 +1,18 @@
+{
+  "known": "Kjente verdier",
+  "hint": "Skriv inn to positive verdier og la de andre to feltene stå tomme.",
+  "V": "Spenning",
+  "I": "Strøm",
+  "R": "Motstand",
+  "P": "Effekt",
+  "unit": "Enhet",
+  "results": "Resultater",
+  "clear": "Tøm",
+  "example": "Eksempel",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "invalid": "Bruk positive tall på opptil 20 tegn uten tusenskilletegn.",
+  "excess": "Tøm et felt slik at bare to verdier gjenstår.",
+  "rounding": "Resultatene bruker valgte enheter og opptil 10 gjeldende sifre."
+}

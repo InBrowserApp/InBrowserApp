@@ -2943,6 +2943,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ofx-to-excel",
   },
   {
+    category: "science",
+    name: "옴의 법칙 계산기",
+    slug: "ohms-law-calculator",
+  },
+  {
     category: "time",
     name: "온라인 시계",
     slug: "online-clock",

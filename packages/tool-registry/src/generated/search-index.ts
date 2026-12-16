@@ -75870,6 +75870,143 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "ohms-law-calculator",
+    category: "science",
+    secondaryCategories: ["developer"],
+    icon: "zap",
+    tags: [
+      "ohms law",
+      "ohm's law",
+      "voltage",
+      "current",
+      "resistance",
+      "power",
+      "volts",
+      "amps",
+      "watts",
+      "ohms",
+      "electrical calculator",
+      "DC circuit",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قانون أوم",
+        description:
+          "أدخل أي قيمتين من الجهد والتيار والمقاومة والقدرة لإيجاد القيمتين الأخريين. بدّل بين الفولت والملي أمبير والكيلو أوم وغيرها، واطلع على الصيغ.",
+      },
+      de: {
+        name: "Ohmsches-Gesetz-Rechner",
+        description:
+          "Gib zwei Werte für Spannung, Strom, Widerstand und Leistung ein, um die anderen zu berechnen. Wechsle zwischen Volt, Milliampere, Kiloohm und weiteren Einheiten und sieh die Formeln.",
+      },
+      en: {
+        name: "Ohm’s Law Calculator",
+        description:
+          "Enter any two of voltage, current, resistance and power to find the other two. Switch between volts, milliamps, kilohms and more, and see the formulas.",
+      },
+      es: {
+        name: "Calculadora de la ley de Ohm",
+        description:
+          "Introduce dos valores de tensión, corriente, resistencia y potencia para hallar los otros dos. Cambia entre voltios, miliamperios, kiloohmios y más, y consulta las fórmulas.",
+      },
+      fr: {
+        name: "Calculateur de la loi d’Ohm",
+        description:
+          "Saisissez deux valeurs parmi tension, courant, résistance et puissance pour trouver les deux autres. Changez d’unité entre volts, milliampères, kiloohms et autres, et consultez les formules.",
+      },
+      he: {
+        name: "מחשבון חוק אוהם",
+        description:
+          "הזינו שניים מבין מתח, זרם, התנגדות והספק למציאת השניים האחרים. החליפו בין וולט, מיליאמפר, קילו־אוהם ועוד וצפו בנוסחאות.",
+      },
+      hi: {
+        name: "ओम का नियम कैलकुलेटर",
+        description:
+          "वोल्टेज, धारा, प्रतिरोध और शक्ति में से कोई दो दर्ज करके बाकी दो निकालें। वोल्ट, मिलीएम्पियर, किलोओम आदि इकाइयाँ बदलें और सूत्र देखें।",
+      },
+      id: {
+        name: "Kalkulator Hukum Ohm",
+        description:
+          "Masukkan dua dari tegangan, arus, hambatan, dan daya untuk mencari dua lainnya. Ganti satuan volt, miliampere, kiloohm, dan lainnya serta lihat rumusnya.",
+      },
+      it: {
+        name: "Calcolatore della legge di Ohm",
+        description:
+          "Inserisci due valori tra tensione, corrente, resistenza e potenza per trovare gli altri due. Passa tra volt, milliampere, kiloohm e altre unità e consulta le formule.",
+      },
+      ja: {
+        name: "オームの法則計算機",
+        description:
+          "電圧、電流、抵抗、電力のうち2つを入力して残りを求めます。ボルト、ミリアンペア、キロオームなどの単位を切り替え、公式を確認できます。",
+      },
+      ko: {
+        name: "옴의 법칙 계산기",
+        description:
+          "전압, 전류, 저항, 전력 중 두 값을 입력해 나머지를 구하세요. 볼트, 밀리암페어, 킬로옴 등의 단위를 바꾸고 공식을 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Hukum Ohm",
+        description:
+          "Masukkan mana-mana dua daripada voltan, arus, rintangan dan kuasa untuk mencari dua yang lain. Tukar antara volt, miliampere, kiloohm dan lain-lain serta lihat rumus.",
+      },
+      nl: {
+        name: "Wet van Ohm calculator",
+        description:
+          "Voer twee waarden voor spanning, stroom, weerstand en vermogen in om de andere twee te berekenen. Wissel tussen volt, milliampère, kilo-ohm en meer en bekijk de formules.",
+      },
+      no: {
+        name: "Ohms lov-kalkulator",
+        description:
+          "Skriv inn to av spenning, strøm, motstand og effekt for å finne de to andre. Bytt mellom volt, milliampere, kiloohm og mer, og se formlene.",
+      },
+      pl: {
+        name: "Kalkulator prawa Ohma",
+        description:
+          "Wpisz dwie wartości napięcia, prądu, oporu i mocy, aby obliczyć pozostałe. Przełączaj wolty, miliampery, kiloomy i inne jednostki oraz zobacz wzory.",
+      },
+      pt: {
+        name: "Calculadora da lei de Ohm",
+        description:
+          "Digite dois valores entre tensão, corrente, resistência e potência para encontrar os outros dois. Alterne entre volts, miliamperes, quilo-ohms e outras unidades e veja as fórmulas.",
+      },
+      ru: {
+        name: "Калькулятор закона Ома",
+        description:
+          "Введите любые два значения напряжения, тока, сопротивления и мощности, чтобы найти остальные. Переключайте вольты, миллиамперы, килоомы и другие единицы и смотрите формулы.",
+      },
+      sv: {
+        name: "Kalkylator för Ohms lag",
+        description:
+          "Ange två av spänning, ström, resistans och effekt för att hitta de andra två. Växla mellan volt, milliampere, kiloohm med mera och se formlerna.",
+      },
+      th: {
+        name: "เครื่องคำนวณกฎของโอห์ม",
+        description:
+          "ป้อนสองค่าจากแรงดัน กระแส ความต้านทาน และกำลังไฟฟ้าเพื่อหาอีกสองค่า เปลี่ยนหน่วยโวลต์ มิลลิแอมแปร์ กิโลโอห์ม และดูสูตรได้",
+      },
+      tr: {
+        name: "Ohm Kanunu Hesaplayıcı",
+        description:
+          "Gerilim, akım, direnç ve güçten herhangi ikisini girerek diğer ikisini bulun. Volt, miliamper, kiloohm ve diğer birimler arasında geçiş yapın ve formülleri görün.",
+      },
+      vi: {
+        name: "Máy tính định luật Ohm",
+        description:
+          "Nhập hai trong bốn giá trị điện áp, dòng điện, điện trở và công suất để tìm hai giá trị còn lại. Chuyển đổi vôn, miliampe, kilôôm và xem công thức.",
+      },
+      "zh-CN": {
+        name: "欧姆定律计算器",
+        description:
+          "输入电压、电流、电阻和功率中的任意两个值，求出另外两个值。可切换伏特、毫安、千欧等单位并查看公式。",
+      },
+      "zh-TW": {
+        name: "歐姆定律計算機",
+        description:
+          "輸入電壓、電流、電阻和功率中的任意兩個值，求出另外兩個值。可切換伏特、毫安培、千歐姆等單位並查看公式。",
+      },
+    },
+  },
+  {
     slug: "online-clock",
     category: "time",
     icon: "clock3",

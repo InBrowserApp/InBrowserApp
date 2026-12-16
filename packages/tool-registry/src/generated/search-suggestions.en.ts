@@ -2943,6 +2943,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ofx-to-excel",
   },
   {
+    category: "science",
+    name: "Ohm’s Law Calculator",
+    slug: "ohms-law-calculator",
+  },
+  {
     category: "time",
     name: "Online Clock",
     slug: "online-clock",

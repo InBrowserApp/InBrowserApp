@@ -1,0 +1,18 @@
+{
+  "known": "Nilai diketahui",
+  "hint": "Masukkan dua nilai positif dan biarkan dua kolom lainnya kosong.",
+  "V": "Tegangan",
+  "I": "Arus",
+  "R": "Hambatan",
+  "P": "Daya",
+  "unit": "Satuan",
+  "results": "Hasil",
+  "clear": "Hapus",
+  "example": "Contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "invalid": "Gunakan angka positif hingga 20 karakter tanpa pemisah ribuan.",
+  "excess": "Kosongkan satu kolom agar hanya dua nilai tersisa.",
+  "rounding": "Hasil menggunakan satuan terpilih dan hingga 10 angka penting."
+}

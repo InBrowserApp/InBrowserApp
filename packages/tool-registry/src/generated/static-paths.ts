@@ -54098,6 +54098,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ohms-law-calculator",
+    language: "ar",
+  },
+  {
+    slug: "ohms-law-calculator",
+    language: "de",
+  },
+  {
+    slug: "ohms-law-calculator",
+    language: "en",
+  },
+  {
+    slug: "ohms-law-calculator",
+    language: "es",
+  },
+  {
+    slug: "ohms-law-calculator",
+    language: "fr",
+  },
+  {
+    slug: "ohms-law-calculator",
+    language: "he",
+  },
+  {
+    slug: "ohms-law-calculator",
+    language: "hi",
+  },
+  {
+    slug: "ohms-law-calculator",
+    language: "id",
+  },
+  {
+    slug: "ohms-law-calculator",
+    language: "it",
+  },
+  {
+    slug: "ohms-law-calculator",
+    language: "ja",
+  },
+  {
+    slug: "ohms-law-calculator",
+    language: "ko",
+  },
+  {
+    slug: "ohms-law-calculator",
+    language: "ms",
+  },
+  {
+    slug: "ohms-law-calculator",
+    language: "nl",
+  },
+  {
+    slug: "ohms-law-calculator",
+    language: "no",
+  },
+  {
+    slug: "ohms-law-calculator",
+    language: "pl",
+  },
+  {
+    slug: "ohms-law-calculator",
+    language: "pt",
+  },
+  {
+    slug: "ohms-law-calculator",
+    language: "ru",
+  },
+  {
+    slug: "ohms-law-calculator",
+    language: "sv",
+  },
+  {
+    slug: "ohms-law-calculator",
+    language: "th",
+  },
+  {
+    slug: "ohms-law-calculator",
+    language: "tr",
+  },
+  {
+    slug: "ohms-law-calculator",
+    language: "vi",
+  },
+  {
+    slug: "ohms-law-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "ohms-law-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "online-clock",
     language: "ar",
   },

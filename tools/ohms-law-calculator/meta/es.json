@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de la ley de Ohm",
+  "description": "Introduce dos valores de tensión, corriente, resistencia y potencia para hallar los otros dos. Cambia entre voltios, miliamperios, kiloohmios y más, y consulta las fórmulas."
+}

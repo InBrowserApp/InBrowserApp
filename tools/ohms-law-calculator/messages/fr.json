@@ -1,0 +1,18 @@
+{
+  "known": "Valeurs connues",
+  "hint": "Saisissez deux valeurs positives et laissez les deux autres champs vides.",
+  "V": "Tension",
+  "I": "Courant",
+  "R": "Résistance",
+  "P": "Puissance",
+  "unit": "Unité",
+  "results": "Résultats",
+  "clear": "Effacer",
+  "example": "Exemple",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "invalid": "Utilisez des nombres positifs de 20 caractères maximum, sans séparateur de milliers.",
+  "excess": "Effacez un champ pour ne garder que deux valeurs.",
+  "rounding": "Les résultats utilisent les unités choisies et jusqu’à 10 chiffres significatifs."
+}

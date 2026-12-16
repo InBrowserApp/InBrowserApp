@@ -1,0 +1,18 @@
+{
+  "known": "Znane wartości",
+  "hint": "Wpisz dwie dodatnie wartości i pozostaw pozostałe pola puste.",
+  "V": "Napięcie",
+  "I": "Natężenie prądu",
+  "R": "Opór",
+  "P": "Moc",
+  "unit": "Jednostka",
+  "results": "Wyniki",
+  "clear": "Wyczyść",
+  "example": "Przykład",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "invalid": "Użyj dodatnich liczb o maksymalnie 20 znakach bez separatorów tysięcy.",
+  "excess": "Wyczyść pole, aby pozostały tylko dwie wartości.",
+  "rounding": "Wyniki używają wybranych jednostek i do 10 cyfr znaczących."
+}

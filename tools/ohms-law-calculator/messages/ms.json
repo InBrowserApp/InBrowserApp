@@ -1,0 +1,18 @@
+{
+  "known": "Nilai diketahui",
+  "hint": "Masukkan dua nilai positif dan biarkan dua medan lain kosong.",
+  "V": "Voltan",
+  "I": "Arus",
+  "R": "Rintangan",
+  "P": "Kuasa",
+  "unit": "Unit",
+  "results": "Hasil",
+  "clear": "Kosongkan",
+  "example": "Contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "invalid": "Gunakan nombor positif sehingga 20 aksara tanpa pemisah ribu.",
+  "excess": "Kosongkan satu medan supaya hanya dua nilai tinggal.",
+  "rounding": "Hasil menggunakan unit yang dipilih dan sehingga 10 angka bererti."
+}

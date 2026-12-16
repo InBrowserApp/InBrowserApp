@@ -1,0 +1,18 @@
+{
+  "known": "Known values",
+  "hint": "Enter two positive values and leave the other two fields blank.",
+  "V": "Voltage",
+  "I": "Current",
+  "R": "Resistance",
+  "P": "Power",
+  "unit": "Unit",
+  "results": "Results",
+  "clear": "Clear",
+  "example": "Example",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "invalid": "Use positive numbers up to 20 characters long, without thousands separators.",
+  "excess": "Clear a field so that only two values remain.",
+  "rounding": "Results use the selected units and up to 10 significant digits."
+}

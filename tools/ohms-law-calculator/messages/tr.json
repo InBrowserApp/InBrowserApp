@@ -1,0 +1,18 @@
+{
+  "known": "Bilinen değerler",
+  "hint": "İki pozitif değer girin ve diğer iki alanı boş bırakın.",
+  "V": "Gerilim",
+  "I": "Akım",
+  "R": "Direnç",
+  "P": "Güç",
+  "unit": "Birim",
+  "results": "Sonuçlar",
+  "clear": "Temizle",
+  "example": "Örnek",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "invalid": "Binlik ayırıcı olmadan en fazla 20 karakterli pozitif sayılar kullanın.",
+  "excess": "Yalnızca iki değer kalması için bir alanı temizleyin.",
+  "rounding": "Sonuçlar seçilen birimleri ve en fazla 10 anlamlı basamağı kullanır."
+}
