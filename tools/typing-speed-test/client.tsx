@@ -1,4 +1,11 @@
-import { useEffect, useId, useMemo, useRef, useState } from "react"
+import {
+  type SyntheticEvent,
+  useEffect,
+  useId,
+  useMemo,
+  useRef,
+  useState,
+} from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { RotateCcw, SkipForward } from "@workspace/ui/icons"
@@ -36,15 +43,25 @@ export default function TypingSpeedTest({
     return () => clearInterval(timer)
   }, [start, done])
 
-  function begin() {
-    if (start === null) setStart(performance.now())
+  function begin(time: number) {
+    if (start === null) setStart(time)
     setBlocked(false)
   }
-  function commit(text: string) {
+  function commit(input: HTMLTextAreaElement) {
     if (done || composing.current) return
-    begin()
-    setNow(performance.now())
-    setTyped(characters(text))
+    const time = performance.now()
+    begin(time)
+    setNow(time)
+    const next = characters(input.value)
+    if (next.length > target.length) {
+      next.length = target.length
+      input.value = next.join("")
+    }
+    setTyped(next)
+  }
+  function block(event: SyntheticEvent) {
+    event.preventDefault()
+    setBlocked(true)
   }
   function reset(next: number) {
     composing.current = false
@@ -56,6 +73,27 @@ export default function TypingSpeedTest({
     editor.current!.focus()
   }
 
+  const highlighted = useMemo(
+    () =>
+      target.map((char, i) => (
+        <span
+          key={i}
+          className={
+            i < typed.length
+              ? typed[i] === char
+                ? "bg-emerald-500/15 text-emerald-800 dark:text-emerald-300"
+                : "bg-destructive/15 text-destructive underline decoration-2 underline-offset-4 [text-decoration-skip-ink:none]"
+              : i === typed.length
+                ? "bg-primary text-primary-foreground"
+                : ""
+          }
+        >
+          {char}
+        </span>
+      )),
+    [target, typed]
+  )
+  const showRates = done && elapsed >= 50
   const metrics = [
     [
       m.elapsed,
@@ -81,8 +119,8 @@ export default function TypingSpeedTest({
             maximumFractionDigits: 1,
           }),
     ],
-    ["CPM", done ? cpm.toLocaleString(lang) : "—"],
-    ["WPM", done ? wpm.toLocaleString(lang) : "—"],
+    ["CPM", showRates ? cpm.toLocaleString(lang) : "—"],
+    ["WPM", showRates ? wpm.toLocaleString(lang) : "—"],
   ]
   return (
     <div className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 [overflow-wrap:anywhere] sm:p-5">
@@ -108,22 +146,7 @@ export default function TypingSpeedTest({
         id={id}
         className="rounded-lg bg-muted/60 p-3 text-base leading-relaxed whitespace-pre-wrap sm:p-4 sm:text-lg sm:leading-loose"
       >
-        {target.map((char, i) => (
-          <span
-            key={i}
-            className={
-              i < typed.length
-                ? typed[i] === char
-                  ? "bg-emerald-500/15 text-emerald-800 dark:text-emerald-300"
-                  : "bg-destructive/15 text-destructive underline decoration-2 underline-offset-4 [text-decoration-skip-ink:none]"
-                : i === typed.length
-                  ? "bg-primary text-primary-foreground"
-                  : ""
-            }
-          >
-            {char}
-          </span>
-        ))}
+        {highlighted}
       </p>
       <Textarea
         ref={editor}
@@ -139,21 +162,15 @@ export default function TypingSpeedTest({
         autoCorrect="off"
         onCompositionStart={() => {
           composing.current = true
-          begin()
+          begin(performance.now())
         }}
         onCompositionEnd={(e) => {
           composing.current = false
-          commit(e.currentTarget.value)
+          commit(e.currentTarget)
         }}
-        onChange={(e) => commit(e.currentTarget.value)}
-        onPaste={(e) => {
-          e.preventDefault()
-          setBlocked(true)
-        }}
-        onDrop={(e) => {
-          e.preventDefault()
-          setBlocked(true)
-        }}
+        onChange={(e) => commit(e.currentTarget)}
+        onPaste={block}
+        onDrop={block}
       />
       {blocked && (
         <p role="alert" className="text-sm text-destructive">

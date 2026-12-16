@@ -108704,12 +108704,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       "zh-CN": {
         name: "打字速度测试",
         description:
-          "通过一段短文测试打字速度，查看准确率、每分钟字数（WPM）和每分钟正确字符数（CPM），还可以换一段再试。",
+          "通过一段短文测试打字速度，查看准确率、每分钟标准词数（WPM）和每分钟正确字符数（CPM），还可以换一段再试。",
       },
       "zh-TW": {
         name: "打字速度測試",
         description:
-          "透過一段短文測試打字速度，查看準確率、每分鐘字數（WPM）和每分鐘正確字元數（CPM），還可以換一段再試。",
+          "透過一段短文測試打字速度，查看準確率、每分鐘標準詞數（WPM）和每分鐘正確字元數（CPM），還可以換一段再試。",
       },
     },
     relatedGroups: ["input-device-tests"],
@@ -229102,12 +229102,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "zh-CN": {
         name: "打字速度测试",
         description:
-          "通过一段短文测试打字速度，查看准确率、每分钟字数（WPM）和每分钟正确字符数（CPM），还可以换一段再试。",
+          "通过一段短文测试打字速度，查看准确率、每分钟标准词数（WPM）和每分钟正确字符数（CPM），还可以换一段再试。",
       },
       "zh-TW": {
         name: "打字速度測試",
         description:
-          "透過一段短文測試打字速度，查看準確率、每分鐘字數（WPM）和每分鐘正確字元數（CPM），還可以換一段再試。",
+          "透過一段短文測試打字速度，查看準確率、每分鐘標準詞數（WPM）和每分鐘正確字元數（CPM），還可以換一段再試。",
       },
     },
     relatedGroups: ["input-device-tests"],
