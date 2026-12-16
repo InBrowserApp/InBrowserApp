@@ -1914,6 +1914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Helderheid en contrast van afbeeldingen aanpassen",
+    slug: "image-brightness-contrast",
+  },
+  {
+    category: "image",
     name: "Afbeeldingen combineren",
     slug: "image-combiner",
   },

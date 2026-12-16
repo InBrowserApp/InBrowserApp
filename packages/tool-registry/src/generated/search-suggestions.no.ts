@@ -1914,6 +1914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Juster lysstyrke og kontrast i bilder",
+    slug: "image-brightness-contrast",
+  },
+  {
+    category: "image",
     name: "Sett sammen bilder",
     slug: "image-combiner",
   },

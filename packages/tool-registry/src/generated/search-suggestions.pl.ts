@@ -1914,6 +1914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Regulacja jasności i kontrastu obrazu",
+    slug: "image-brightness-contrast",
+  },
+  {
+    category: "image",
     name: "Łączenie obrazów",
     slug: "image-combiner",
   },

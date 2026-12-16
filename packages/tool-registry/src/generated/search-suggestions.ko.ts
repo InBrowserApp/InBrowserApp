@@ -1914,6 +1914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "이미지 밝기 및 대비 조정기",
+    slug: "image-brightness-contrast",
+  },
+  {
+    category: "image",
     name: "이미지 합치기",
     slug: "image-combiner",
   },

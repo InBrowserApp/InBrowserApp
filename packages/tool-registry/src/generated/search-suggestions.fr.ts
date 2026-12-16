@@ -1914,6 +1914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Ajuster la luminosité et le contraste d’une image",
+    slug: "image-brightness-contrast",
+  },
+  {
+    category: "image",
     name: "Assemblage d’images",
     slug: "image-combiner",
   },

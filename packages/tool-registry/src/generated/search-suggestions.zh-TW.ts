@@ -1914,6 +1914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "圖片亮度與對比度調整器",
+    slug: "image-brightness-contrast",
+  },
+  {
+    category: "image",
     name: "圖片拼接器",
     slug: "image-combiner",
   },

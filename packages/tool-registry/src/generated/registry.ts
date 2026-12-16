@@ -50531,6 +50531,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-cropper", "image-to-png-converter"],
   },
   {
+    slug: "image-brightness-contrast",
+    category: "image",
+    icon: "palette",
+    tags: [
+      "brighten image",
+      "darken photo",
+      "brightness",
+      "contrast",
+      "saturation",
+      "grayscale",
+      "black and white",
+      "photo adjustments",
+      "image editor",
+    ],
+    locales: {
+      ar: {
+        name: "ضبط سطوع الصور وتباينها",
+        description:
+          "افتح صورة أو أغمقها واضبط التباين والتشبع وقارنها بالأصل. نزّل PNG بالحجم الكامل دون رفع الصورة.",
+      },
+      de: {
+        name: "Bildhelligkeit und Kontrast anpassen",
+        description:
+          "Helle ein Foto auf oder dunkle es ab, passe Kontrast und Sättigung an und vergleiche mit dem Original. Lade ein PNG in voller Größe herunter, ohne dein Bild hochzuladen.",
+      },
+      en: {
+        name: "Image Brightness and Contrast Adjuster",
+        description:
+          "Brighten or darken a photo, adjust contrast and saturation, and compare with the original. Download a full-size PNG without uploading your image.",
+      },
+      es: {
+        name: "Ajustar brillo y contraste de imagen",
+        description:
+          "Aclara u oscurece una foto, ajusta el contraste y la saturación y compárala con el original. Descarga un PNG a tamaño completo sin subir la imagen.",
+      },
+      fr: {
+        name: "Ajuster la luminosité et le contraste d’une image",
+        description:
+          "Éclaircissez ou assombrissez une photo, réglez le contraste et la saturation et comparez avec l’original. Téléchargez un PNG en taille réelle sans téléverser l’image.",
+      },
+      he: {
+        name: "התאמת בהירות וניגודיות לתמונה",
+        description:
+          "הבהירו או הכהו תמונה, התאימו ניגודיות ורוויה והשוו למקור. הורידו PNG בגודל מלא בלי להעלות את התמונה.",
+      },
+      hi: {
+        name: "इमेज की चमक और कंट्रास्ट समायोजक",
+        description:
+          "फ़ोटो हल्की या गहरी करें, कंट्रास्ट और सैचुरेशन बदलें और मूल से तुलना करें। इमेज अपलोड किए बिना पूरे आकार का PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pengatur Kecerahan dan Kontras Gambar",
+        description:
+          "Terangkan atau gelapkan foto, atur kontras dan saturasi, lalu bandingkan dengan aslinya. Unduh PNG ukuran penuh tanpa mengunggah gambar.",
+      },
+      it: {
+        name: "Regola luminosità e contrasto delle immagini",
+        description:
+          "Schiarisci o scurisci una foto, regola contrasto e saturazione e confrontala con l’originale. Scarica un PNG alle dimensioni originali senza caricare l’immagine.",
+      },
+      ja: {
+        name: "画像の明るさ・コントラスト調整",
+        description:
+          "写真の明暗、コントラスト、彩度を調整し、元画像と比較できます。画像をアップロードせず、元のサイズのPNGをダウンロードできます。",
+      },
+      ko: {
+        name: "이미지 밝기 및 대비 조정기",
+        description:
+          "사진을 밝게 하거나 어둡게 하고 대비와 채도를 조정해 원본과 비교하세요. 이미지를 업로드하지 않고 원래 크기의 PNG를 다운로드합니다.",
+      },
+      ms: {
+        name: "Pelarasan Kecerahan dan Kontras Imej",
+        description:
+          "Cerahkan atau gelapkan foto, laraskan kontras dan ketepuan, serta bandingkan dengan asal. Muat turun PNG saiz penuh tanpa memuat naik imej.",
+      },
+      nl: {
+        name: "Helderheid en contrast van afbeeldingen aanpassen",
+        description:
+          "Maak een foto lichter of donkerder, pas contrast en verzadiging aan en vergelijk met het origineel. Download een PNG op volledige grootte zonder de afbeelding te uploaden.",
+      },
+      no: {
+        name: "Juster lysstyrke og kontrast i bilder",
+        description:
+          "Gjør et bilde lysere eller mørkere, juster kontrast og metning og sammenlign med originalen. Last ned en PNG i full størrelse uten å laste opp bildet.",
+      },
+      pl: {
+        name: "Regulacja jasności i kontrastu obrazu",
+        description:
+          "Rozjaśnij lub przyciemnij zdjęcie, dostosuj kontrast i nasycenie oraz porównaj z oryginałem. Pobierz PNG w pełnym rozmiarze bez przesyłania obrazu.",
+      },
+      pt: {
+        name: "Ajustar brilho e contraste de imagem",
+        description:
+          "Clareie ou escureça uma foto, ajuste contraste e saturação e compare com a original. Baixe um PNG em tamanho integral sem enviar a imagem.",
+      },
+      ru: {
+        name: "Настройка яркости и контраста изображения",
+        description:
+          "Осветлите или затемните фотографию, настройте контраст и насыщенность и сравните с оригиналом. Скачайте PNG в полном размере без загрузки изображения на сервер.",
+      },
+      sv: {
+        name: "Justera bildens ljusstyrka och kontrast",
+        description:
+          "Gör ett foto ljusare eller mörkare, justera kontrast och mättnad och jämför med originalet. Ladda ned en PNG i full storlek utan att ladda upp bilden.",
+      },
+      th: {
+        name: "ปรับความสว่างและคอนทราสต์ของภาพ",
+        description:
+          "ปรับภาพให้สว่างหรือมืด ปรับคอนทราสต์และความอิ่มตัว แล้วเปรียบเทียบกับต้นฉบับ ดาวน์โหลด PNG ขนาดเต็มโดยไม่ต้องอัปโหลดภาพ",
+      },
+      tr: {
+        name: "Görsel Parlaklık ve Kontrast Ayarlayıcı",
+        description:
+          "Bir fotoğrafı aydınlatın veya karartın, kontrast ve doygunluğu ayarlayıp orijinaliyle karşılaştırın. Görseli yüklemeden tam boyutlu PNG indirin.",
+      },
+      vi: {
+        name: "Điều chỉnh độ sáng và tương phản ảnh",
+        description:
+          "Làm sáng hoặc tối ảnh, điều chỉnh độ tương phản và độ bão hòa rồi so sánh với bản gốc. Tải PNG kích thước gốc mà không tải ảnh lên máy chủ.",
+      },
+      "zh-CN": {
+        name: "图片亮度和对比度调节器",
+        description:
+          "调亮或调暗照片，调整对比度和饱和度，并与原图比较。无需上传图片，即可下载原始尺寸的 PNG。",
+      },
+      "zh-TW": {
+        name: "圖片亮度與對比度調整器",
+        description:
+          "調亮或調暗照片，調整對比度和飽和度，並與原圖比較。無須上傳圖片，即可下載原始尺寸的 PNG。",
+      },
+    },
+    relatedGroups: ["image-color-analysis"],
+    relatedTools: ["image-histogram", "image-cropper", "image-resizer"],
+  },
+  {
     slug: "image-combiner",
     category: "image",
     icon: "layout-grid",
@@ -172979,6 +173114,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["image-composition"],
     relatedTools: ["image-cropper", "image-to-png-converter"],
+  },
+  "image-brightness-contrast": {
+    slug: "image-brightness-contrast",
+    category: "image",
+    icon: "palette",
+    tags: [
+      "brighten image",
+      "darken photo",
+      "brightness",
+      "contrast",
+      "saturation",
+      "grayscale",
+      "black and white",
+      "photo adjustments",
+      "image editor",
+    ],
+    locales: {
+      ar: {
+        name: "ضبط سطوع الصور وتباينها",
+        description:
+          "افتح صورة أو أغمقها واضبط التباين والتشبع وقارنها بالأصل. نزّل PNG بالحجم الكامل دون رفع الصورة.",
+      },
+      de: {
+        name: "Bildhelligkeit und Kontrast anpassen",
+        description:
+          "Helle ein Foto auf oder dunkle es ab, passe Kontrast und Sättigung an und vergleiche mit dem Original. Lade ein PNG in voller Größe herunter, ohne dein Bild hochzuladen.",
+      },
+      en: {
+        name: "Image Brightness and Contrast Adjuster",
+        description:
+          "Brighten or darken a photo, adjust contrast and saturation, and compare with the original. Download a full-size PNG without uploading your image.",
+      },
+      es: {
+        name: "Ajustar brillo y contraste de imagen",
+        description:
+          "Aclara u oscurece una foto, ajusta el contraste y la saturación y compárala con el original. Descarga un PNG a tamaño completo sin subir la imagen.",
+      },
+      fr: {
+        name: "Ajuster la luminosité et le contraste d’une image",
+        description:
+          "Éclaircissez ou assombrissez une photo, réglez le contraste et la saturation et comparez avec l’original. Téléchargez un PNG en taille réelle sans téléverser l’image.",
+      },
+      he: {
+        name: "התאמת בהירות וניגודיות לתמונה",
+        description:
+          "הבהירו או הכהו תמונה, התאימו ניגודיות ורוויה והשוו למקור. הורידו PNG בגודל מלא בלי להעלות את התמונה.",
+      },
+      hi: {
+        name: "इमेज की चमक और कंट्रास्ट समायोजक",
+        description:
+          "फ़ोटो हल्की या गहरी करें, कंट्रास्ट और सैचुरेशन बदलें और मूल से तुलना करें। इमेज अपलोड किए बिना पूरे आकार का PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pengatur Kecerahan dan Kontras Gambar",
+        description:
+          "Terangkan atau gelapkan foto, atur kontras dan saturasi, lalu bandingkan dengan aslinya. Unduh PNG ukuran penuh tanpa mengunggah gambar.",
+      },
+      it: {
+        name: "Regola luminosità e contrasto delle immagini",
+        description:
+          "Schiarisci o scurisci una foto, regola contrasto e saturazione e confrontala con l’originale. Scarica un PNG alle dimensioni originali senza caricare l’immagine.",
+      },
+      ja: {
+        name: "画像の明るさ・コントラスト調整",
+        description:
+          "写真の明暗、コントラスト、彩度を調整し、元画像と比較できます。画像をアップロードせず、元のサイズのPNGをダウンロードできます。",
+      },
+      ko: {
+        name: "이미지 밝기 및 대비 조정기",
+        description:
+          "사진을 밝게 하거나 어둡게 하고 대비와 채도를 조정해 원본과 비교하세요. 이미지를 업로드하지 않고 원래 크기의 PNG를 다운로드합니다.",
+      },
+      ms: {
+        name: "Pelarasan Kecerahan dan Kontras Imej",
+        description:
+          "Cerahkan atau gelapkan foto, laraskan kontras dan ketepuan, serta bandingkan dengan asal. Muat turun PNG saiz penuh tanpa memuat naik imej.",
+      },
+      nl: {
+        name: "Helderheid en contrast van afbeeldingen aanpassen",
+        description:
+          "Maak een foto lichter of donkerder, pas contrast en verzadiging aan en vergelijk met het origineel. Download een PNG op volledige grootte zonder de afbeelding te uploaden.",
+      },
+      no: {
+        name: "Juster lysstyrke og kontrast i bilder",
+        description:
+          "Gjør et bilde lysere eller mørkere, juster kontrast og metning og sammenlign med originalen. Last ned en PNG i full størrelse uten å laste opp bildet.",
+      },
+      pl: {
+        name: "Regulacja jasności i kontrastu obrazu",
+        description:
+          "Rozjaśnij lub przyciemnij zdjęcie, dostosuj kontrast i nasycenie oraz porównaj z oryginałem. Pobierz PNG w pełnym rozmiarze bez przesyłania obrazu.",
+      },
+      pt: {
+        name: "Ajustar brilho e contraste de imagem",
+        description:
+          "Clareie ou escureça uma foto, ajuste contraste e saturação e compare com a original. Baixe um PNG em tamanho integral sem enviar a imagem.",
+      },
+      ru: {
+        name: "Настройка яркости и контраста изображения",
+        description:
+          "Осветлите или затемните фотографию, настройте контраст и насыщенность и сравните с оригиналом. Скачайте PNG в полном размере без загрузки изображения на сервер.",
+      },
+      sv: {
+        name: "Justera bildens ljusstyrka och kontrast",
+        description:
+          "Gör ett foto ljusare eller mörkare, justera kontrast och mättnad och jämför med originalet. Ladda ned en PNG i full storlek utan att ladda upp bilden.",
+      },
+      th: {
+        name: "ปรับความสว่างและคอนทราสต์ของภาพ",
+        description:
+          "ปรับภาพให้สว่างหรือมืด ปรับคอนทราสต์และความอิ่มตัว แล้วเปรียบเทียบกับต้นฉบับ ดาวน์โหลด PNG ขนาดเต็มโดยไม่ต้องอัปโหลดภาพ",
+      },
+      tr: {
+        name: "Görsel Parlaklık ve Kontrast Ayarlayıcı",
+        description:
+          "Bir fotoğrafı aydınlatın veya karartın, kontrast ve doygunluğu ayarlayıp orijinaliyle karşılaştırın. Görseli yüklemeden tam boyutlu PNG indirin.",
+      },
+      vi: {
+        name: "Điều chỉnh độ sáng và tương phản ảnh",
+        description:
+          "Làm sáng hoặc tối ảnh, điều chỉnh độ tương phản và độ bão hòa rồi so sánh với bản gốc. Tải PNG kích thước gốc mà không tải ảnh lên máy chủ.",
+      },
+      "zh-CN": {
+        name: "图片亮度和对比度调节器",
+        description:
+          "调亮或调暗照片，调整对比度和饱和度，并与原图比较。无需上传图片，即可下载原始尺寸的 PNG。",
+      },
+      "zh-TW": {
+        name: "圖片亮度與對比度調整器",
+        description:
+          "調亮或調暗照片，調整對比度和飽和度，並與原圖比較。無須上傳圖片，即可下載原始尺寸的 PNG。",
+      },
+    },
+    relatedGroups: ["image-color-analysis"],
+    relatedTools: ["image-histogram", "image-cropper", "image-resizer"],
   },
   "image-combiner": {
     slug: "image-combiner",

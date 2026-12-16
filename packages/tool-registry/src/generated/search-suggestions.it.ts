@@ -1914,6 +1914,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "image",
+    name: "Regola luminosità e contrasto delle immagini",
+    slug: "image-brightness-contrast",
+  },
+  {
+    category: "image",
     name: "Unisci immagini",
     slug: "image-combiner",
   },

@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Chọn ảnh",
+  "changeFile": "Đổi ảnh",
+  "dropHint": "hoặc thả ảnh tĩnh vào đây",
+  "privacy": "Ảnh của bạn ở lại trong trình duyệt này.",
+  "example": "Thử ví dụ",
+  "sampleName": "Hoàng hôn sa mạc",
+  "loading": "Đang đọc ảnh…",
+  "failed": "Không thể mở ảnh. Hãy thử ảnh PNG, JPEG hoặc WebP tĩnh tối đa 24 megapixel.",
+  "brightness": "Độ sáng",
+  "contrast": "Độ tương phản",
+  "saturation": "Độ bão hòa",
+  "original": "Bản gốc",
+  "adjusted": "Đã chỉnh",
+  "reset": "Đặt lại",
+  "download": "Tải PNG",
+  "saving": "Đang chuẩn bị PNG…",
+  "saveError": "Không thể tạo PNG. Hãy thử ảnh nhỏ hơn."
+}
