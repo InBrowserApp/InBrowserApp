@@ -1119,6 +1119,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "vlsm-calculator": () => import("@tool/vlsm-calculator/page"),
   "volleyball-rotation-diagram": () =>
     import("@tool/volleyball-rotation-diagram/page"),
+  "volume-calculator": () => import("@tool/volume-calculator/page"),
   "warc-viewer": () => import("@tool/warc-viewer/page"),
   "webarchive-to-html-converter": () =>
     import("@tool/webarchive-to-html-converter/page"),

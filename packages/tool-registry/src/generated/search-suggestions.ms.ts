@@ -4513,6 +4513,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volleyball-rotation-diagram",
   },
   {
+    category: "math",
+    name: "Kalkulator Isi Padu",
+    slug: "volume-calculator",
+  },
+  {
     category: "document",
     name: "Pemapar WARC",
     slug: "warc-viewer",

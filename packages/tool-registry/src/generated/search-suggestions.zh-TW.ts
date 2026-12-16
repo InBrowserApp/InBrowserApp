@@ -4513,6 +4513,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volleyball-rotation-diagram",
   },
   {
+    category: "math",
+    name: "體積計算機",
+    slug: "volume-calculator",
+  },
+  {
     category: "document",
     name: "WARC 檢視器",
     slug: "warc-viewer",

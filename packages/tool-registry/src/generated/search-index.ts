@@ -116533,6 +116533,143 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "volume-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "box",
+    tags: [
+      "volume calculator",
+      "box volume",
+      "rectangular prism",
+      "cube",
+      "cylinder",
+      "cone",
+      "square pyramid",
+      "sphere",
+      "capacity",
+      "liters",
+      "gallons",
+      "cubic feet",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الحجم",
+        description:
+          "احسب حجم متوازي المستطيلات والمكعب والأسطوانة والكرة والمخروط والهرم بقاعدة مربعة. اختر وحدة لكل بُعد واعرض القانون والنتائج بوحدات مكعبة وباللتر والغالون.",
+      },
+      de: {
+        name: "Volumenrechner",
+        description:
+          "Berechne das Volumen von Quader, Würfel, Zylinder, Kugel, Kegel oder quadratischer Pyramide. Kombiniere Maßeinheiten und erhalte das Ergebnis in Kubikeinheiten, Litern und Gallonen.",
+      },
+      en: {
+        name: "Volume Calculator",
+        description:
+          "Calculate the volume of a box, cube, cylinder, sphere, cone or square pyramid. Mix length units and see the formula, cubic units, liters and gallons.",
+      },
+      es: {
+        name: "Calculadora de volumen",
+        description:
+          "Calcula el volumen de una caja, un cubo, un cilindro, una esfera, un cono o una pirámide de base cuadrada. Consulta el resultado en m³, litros y galones.",
+      },
+      fr: {
+        name: "Calculateur de volume",
+        description:
+          "Calculez le volume d’un pavé droit, d’un cube, d’un cylindre, d’une sphère, d’un cône ou d’une pyramide à base carrée en m³, en litres et en gallons.",
+      },
+      he: {
+        name: "מחשבון נפח",
+        description:
+          "חשבו נפח של תיבה, קובייה, גליל, כדור, חרוט או פירמידה בעלת בסיס ריבועי. שלבו יחידות אורך שונות וקבלו את הנוסחה ואת הנפח ביחידות מעוקבות, בליטרים ובגלונים.",
+      },
+      hi: {
+        name: "आयतन कैलकुलेटर",
+        description:
+          "घनाभ, घन, बेलन, गोले, शंकु या वर्गाकार आधार वाले पिरामिड का आयतन निकालें। हर माप की इकाई अलग चुनें और सूत्र के साथ घन इकाइयों, लीटर और गैलन में नतीजे देखें।",
+      },
+      id: {
+        name: "Kalkulator Volume",
+        description:
+          "Hitung volume balok, kubus, tabung, bola, kerucut, atau limas persegi. Lihat rumus serta hasil dalam liter, galon, dan satuan kubik.",
+      },
+      it: {
+        name: "Calcolatore del volume",
+        description:
+          "Calcola il volume di un parallelepipedo rettangolo, un cubo, un cilindro, una sfera, un cono o una piramide a base quadrata in m³, litri e galloni.",
+      },
+      ja: {
+        name: "体積計算機",
+        description:
+          "直方体、立方体、円柱、球、円錐、正四角錐の体積を計算します。寸法ごとに単位を選べます。公式とともに、立方メートル、リットル、ガロンなどで結果を表示します。",
+      },
+      ko: {
+        name: "부피 계산기",
+        description:
+          "직육면체, 정육면체, 원기둥, 구, 원뿔, 정사각뿔의 부피를 계산하세요. 치수마다 다른 단위를 선택하고 공식과 함께 세제곱미터, 리터, 갤런 등으로 결과를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Isi Padu",
+        description:
+          "Kira isi padu kuboid, kubus, silinder, sfera, kon atau piramid bertapak segi empat sama. Lihat rumus serta hasil dalam unit padu, liter dan gelen.",
+      },
+      nl: {
+        name: "Volume berekenen",
+        description:
+          "Bereken de inhoud van een balk, kubus, cilinder, bol, kegel of piramide met vierkant grondvlak. Combineer lengtematen en bekijk het volume in kubieke eenheden, liters en gallons.",
+      },
+      no: {
+        name: "Volumkalkulator",
+        description:
+          "Beregn volumet av en kasse, kube, sylinder, kule, kjegle eller pyramide med kvadratisk grunnflate. Bland lengdeenheter og se volumet i kubikkenheter, liter og gallon.",
+      },
+      pl: {
+        name: "Kalkulator objętości",
+        description:
+          "Oblicz objętość prostopadłościanu, sześcianu, walca, kuli, stożka lub ostrosłupa o podstawie kwadratu. Podaj wymiary w różnych jednostkach i sprawdź pojemność w litrach i galonach.",
+      },
+      pt: {
+        name: "Calculadora de volume",
+        description:
+          "Calcule o volume de uma caixa, cubo, cilindro, esfera, cone ou pirâmide de base quadrada. Combine unidades e veja o resultado em m³, litros e galões.",
+      },
+      ru: {
+        name: "Калькулятор объёма",
+        description:
+          "Рассчитайте объём прямоугольного параллелепипеда, куба, цилиндра, шара, конуса или пирамиды с квадратным основанием. Задайте размеры в разных единицах и узнайте вместимость в литрах и галлонах.",
+      },
+      sv: {
+        name: "Volymkalkylator",
+        description:
+          "Beräkna volymen av ett rätblock, en kub, en cylinder, ett klot, en kon eller en pyramid med kvadratisk bas. Blanda längdenheter och se volymen i kubikenheter, liter och gallon.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาตร",
+        description:
+          "คำนวณปริมาตรทรงสี่เหลี่ยมมุมฉาก ลูกบาศก์ ทรงกระบอก ทรงกลม กรวย และพีระมิดฐานสี่เหลี่ยมจัตุรัส เลือกหน่วยแยกตามมิติ ดูสูตรและผลลัพธ์เป็นลูกบาศก์เมตร ลิตร และแกลลอน",
+      },
+      tr: {
+        name: "Hacim Hesaplama",
+        description:
+          "Dikdörtgenler prizması, küp, silindir, küre, koni veya kare piramidin hacmini hesaplayın. Farklı birimler kullanın, sonucu m³, litre ve galon cinsinden görün.",
+      },
+      vi: {
+        name: "Máy tính thể tích",
+        description:
+          "Tính thể tích hình hộp chữ nhật, hình lập phương, hình trụ, khối cầu, hình nón và hình chóp đáy vuông. Chọn đơn vị cho từng kích thước, xem công thức và kết quả theo mét khối, lít và gallon.",
+      },
+      "zh-CN": {
+        name: "体积计算器",
+        description:
+          "计算长方体、正方体、圆柱、球体、圆锥和正四棱锥的体积。各项尺寸可使用不同单位，查看计算公式及以立方米、升和加仑表示的结果。",
+      },
+      "zh-TW": {
+        name: "體積計算機",
+        description:
+          "計算長方體、正方體、圓柱體、球體、圓錐體與正四角錐的體積。各項尺寸可分別選擇單位，並可查看公式及以立方公尺、公升和加侖表示的結果。",
+      },
+    },
+  },
+  {
     slug: "warc-viewer",
     category: "document",
     icon: "globe",
