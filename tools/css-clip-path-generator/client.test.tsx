@@ -44,8 +44,15 @@ test("moves a focused point and clamps at the edges", () => {
   render(tool)
   const point = button("Point 2")
   fireEvent.focus(point)
+  expect(point.getAttribute("aria-pressed")).toBe("false")
+  for (const key of ["altKey", "ctrlKey", "metaKey"]) {
+    expect(fireEvent.keyDown(point, { key: "ArrowRight", [key]: true })).toBe(
+      true
+    )
+  }
   for (const key of ["Tab", "ArrowRight", "ArrowUp", "ArrowDown"])
     fireEvent.keyDown(point, { key })
+  fireEvent.focus(button("Point 3"))
   expect(css()).toContain("76% 1%")
   expect(point.getAttribute("aria-pressed")).toBe("true")
 })
@@ -78,4 +85,14 @@ test("keeps grab offset and restricts captured drags to the preview", () => {
   expect(css()).toContain("50% 25%")
   fireEvent.pointerMove(handle, { ...pointer, clientX: 250, clientY: -40 })
   expect(css()).toContain("polygon(100% 0%")
+})
+
+test("can separate coincident points with the selector and slider", () => {
+  render(tool)
+  const x = screen.getByRole("slider", { name: "X" })
+  fireEvent.change(x, { target: { value: "75" } })
+  expect(css()).toContain("75% 0%, 75% 0%")
+  fireEvent.change(screen.getByRole("combobox"), { target: { value: "1" } })
+  fireEvent.change(x, { target: { value: "90" } })
+  expect(css()).toContain("75% 0%, 90% 0%")
 })

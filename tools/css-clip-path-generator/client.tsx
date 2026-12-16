@@ -5,6 +5,14 @@ import { percent, polygon, presets, type Point } from "./core/polygon"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 
+const shapes = (Object.keys(presets) as (keyof typeof presets)[]).map(
+  (key) => ({
+    key,
+    shape: presets[key],
+    path: polygon(presets[key]),
+  })
+)
+
 const arrows: Record<string, Point> = {
   ArrowLeft: [-1, 0],
   ArrowRight: [1, 0],
@@ -25,8 +33,10 @@ export default function CssClipPathGenerator({
   const name = (i: number) => m.point.replace("{n}", String(i + 1))
   const offset = useRef<Point>([0, 0])
   function move(i: number, x: number, y: number) {
+    const point: Point = [percent(x), percent(y)]
+    if (points[i]![0] === point[0] && points[i]![1] === point[1]) return
     const next = points.slice()
-    next[i] = [percent(x), percent(y)]
+    next[i] = point
     setPoints(next)
   }
   function add() {
@@ -70,11 +80,10 @@ export default function CssClipPathGenerator({
                 aria-label={name(i)}
                 aria-pressed={index === i}
                 className={
-                  "absolute grid size-9 -translate-x-1/2 -translate-y-1/2 cursor-grab touch-none place-items-center rounded-full focus-visible:ring-2 focus-visible:ring-ring active:cursor-grabbing " +
+                  "absolute grid size-9 -translate-x-1/2 -translate-y-1/2 cursor-grab touch-none place-items-center rounded-full focus-visible:z-20 focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2 active:cursor-grabbing " +
                   (index === i ? "z-10" : "")
                 }
                 style={{ left: x + "%", top: y + "%" }}
-                onFocus={() => select(i)}
                 onClick={() => select(i)}
                 onPointerDown={(e) => {
                   if (e.button !== 0 || !e.isPrimary) return
@@ -102,8 +111,9 @@ export default function CssClipPathGenerator({
                 }}
                 onKeyDown={(e) => {
                   const delta = arrows[e.key]
-                  if (!delta) return
+                  if (!delta || e.altKey || e.ctrlKey || e.metaKey) return
                   e.preventDefault()
+                  select(i)
                   move(i, x + delta[0], y + delta[1])
                 }}
               >
@@ -130,8 +140,8 @@ export default function CssClipPathGenerator({
         <fieldset className="min-w-0">
           <legend className="mb-2 font-medium">{m.shapes}</legend>
           <div className="flex flex-wrap gap-2">
-            {Object.entries(presets).map(([key, shape]) => {
-              const active = path === polygon(shape)
+            {shapes.map(({ key, shape, path: shapePath }) => {
+              const active = path === shapePath
               return (
                 <Button
                   type="button"
@@ -147,9 +157,9 @@ export default function CssClipPathGenerator({
                   <span
                     aria-hidden="true"
                     className="size-4 shrink-0 bg-current"
-                    style={{ clipPath: polygon(shape) }}
+                    style={{ clipPath: shapePath }}
                   />
-                  {m[key as keyof typeof presets]}
+                  {m[key]}
                 </Button>
               )
             })}
