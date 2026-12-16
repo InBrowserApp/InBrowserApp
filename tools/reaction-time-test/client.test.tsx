@@ -17,7 +17,7 @@ function setup() {
 function advance(ms: number) {
   act(() => vi.advanceTimersByTime(ms))
 }
-function pointer(panel: HTMLElement, delay = 0) {
+function down(panel: HTMLElement, delay = 0) {
   const event = new PointerEvent("pointerdown", {
     bubbles: true,
     button: 0,
@@ -27,6 +27,9 @@ function pointer(panel: HTMLElement, delay = 0) {
     value: performance.now() + delay,
   })
   fireEvent(panel, event)
+}
+function pointer(panel: HTMLElement, delay = 0) {
+  down(panel, delay)
   fireEvent.click(panel, { detail: 1 })
 }
 
@@ -43,6 +46,9 @@ test("uses press timestamps and calculates the median and best of five valid tri
   }
   const totals = screen.getByRole("status")
   expect(totals.textContent).toBe("Median235 msFastest210 ms")
+  down(panel)
+  fireEvent.pointerCancel(panel)
+  expect(screen.getByRole("status")).toBe(totals)
   expect(panel.textContent).toContain(m.again)
   pointer(panel)
   expect(screen.queryByRole("status")).toBeNull()
@@ -90,4 +96,25 @@ test("interrupts a trial on focus loss, keeps previous scores and cancels on res
   advance(5000)
   expect(panel.textContent).toContain(m.start)
   expect(screen.getByRole("list").textContent).not.toContain("225 ms")
+})
+
+test("ignores swipes and times a confirmed tap from its original press", () => {
+  const panel = setup()
+  pointer(panel)
+  advance(2900)
+  down(panel)
+  advance(200)
+  fireEvent.click(panel, { detail: 1 })
+  expect(panel.textContent).toContain(m.early)
+  pointer(panel)
+  advance(3000)
+  down(panel)
+  fireEvent.pointerCancel(panel)
+  fireEvent.click(panel, { detail: 1 })
+  expect(panel.textContent).toContain(m.go)
+  advance(215)
+  down(panel)
+  advance(500)
+  fireEvent.click(panel, { detail: 1 })
+  expect(panel.textContent).toContain("215 ms")
 })

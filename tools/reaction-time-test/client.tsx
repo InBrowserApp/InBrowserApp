@@ -3,7 +3,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Hand, Pause, Play, RotateCcw, Timer, Zap } from "@workspace/ui/icons"
 import type English from "./messages/en.json"
 
-type Phase = "start" | "wait" | "go" | "early" | "paused" | "result"
+type Phase = keyof typeof icons
 const icons = {
   start: Play,
   wait: Hand,
@@ -24,6 +24,12 @@ export default function ReactionTimeTest({
   const [phase, setPhase] = useState<Phase>("start")
   const [times, setTimes] = useState<number[]>([])
   const cue = useRef(0)
+  // A swipe starts with pointerdown too. Score only confirmed clicks,
+  // but measure from the original press even if release follows the cue.
+  const pending = useRef<number | null>(null)
+  function cancelPress() {
+    pending.current = null
+  }
   const active = phase === "wait" || phase === "go"
   const finished = times.length === count
 
@@ -44,6 +50,7 @@ export default function ReactionTimeTest({
   useEffect(() => {
     if (!active) return
     function interrupt() {
+      cancelPress()
       setPhase("paused")
     }
     window.addEventListener("blur", interrupt)
@@ -55,6 +62,7 @@ export default function ReactionTimeTest({
   }, [active])
 
   function press(timestamp: number) {
+    cancelPress()
     if (!active) {
       if (finished) setTimes([])
       setPhase("wait")
@@ -68,6 +76,7 @@ export default function ReactionTimeTest({
 
   const Icon = icons[phase]
   const sorted = [...times].sort((a, b) => a - b)
+  const summary = { median: sorted[Math.floor(count / 2)], best: sorted[0] }
   const duration = (value: number) =>
     value.toLocaleString(language) + " " + m.unit
   const title = phase === "result" ? duration(times.at(-1)!) : m[phase]
@@ -92,17 +101,22 @@ export default function ReactionTimeTest({
         type="button"
         className={`flex min-h-64 w-full touch-manipulation flex-col items-center justify-center gap-4 rounded-xl border p-5 text-center outline-none select-none focus-visible:ring-3 focus-visible:ring-ring sm:min-h-72 ${tone}`}
         onPointerDown={(event) => {
-          if (event.isPrimary && event.button === 0) press(event.timeStamp)
+          if (event.isPrimary && event.button === 0)
+            pending.current = event.timeStamp
         }}
+        onPointerCancel={cancelPress}
         onKeyDown={(event) => {
           if (event.key !== " " && event.key !== "Enter") return
           event.preventDefault()
           if (!event.repeat) press(event.timeStamp)
         }}
         onClick={(event) => {
-          if (event.detail === 0) press(event.timeStamp)
+          const timestamp =
+            event.detail === 0 ? event.timeStamp : pending.current
+          if (timestamp !== null) press(timestamp)
         }}
         onBlur={() => {
+          cancelPress()
           if (active) setPhase("paused")
         }}
       >
@@ -131,6 +145,7 @@ export default function ReactionTimeTest({
           className="min-h-10"
           disabled={phase === "start"}
           onClick={() => {
+            cancelPress()
             setTimes([])
             setPhase("start")
           }}
@@ -166,11 +181,11 @@ export default function ReactionTimeTest({
           role="status"
           className="grid grid-cols-2 gap-3 rounded-xl bg-muted p-4 text-center"
         >
-          {(["median", "best"] as const).map((key, i) => (
+          {(["median", "best"] as const).map((key) => (
             <div key={key}>
               <dt className="text-sm text-muted-foreground">{m[key]}</dt>
               <dd className="text-2xl font-semibold tabular-nums">
-                {duration(sorted[i === 0 ? 2 : 0]!)}
+                {duration(summary[key]!)}
               </dd>
             </div>
           ))}
