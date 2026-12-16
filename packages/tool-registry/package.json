@@ -102,6 +102,7 @@
     "@tool/bluetooth-le-explorer": "workspace:*",
     "@tool/borehole-log-generator": "workspace:*",
     "@tool/bpm-detector": "workspace:*",
+    "@tool/bpm-to-ms-calculator": "workspace:*",
     "@tool/bpmn-editor": "workspace:*",
     "@tool/bpmn-to-pdf-converter": "workspace:*",
     "@tool/bpmn-viewer": "workspace:*",

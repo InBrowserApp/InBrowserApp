@@ -126,6 +126,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "bluetooth-le-explorer": () => import("@tool/bluetooth-le-explorer/page"),
   "borehole-log-generator": () => import("@tool/borehole-log-generator/page"),
   "bpm-detector": () => import("@tool/bpm-detector/page"),
+  "bpm-to-ms-calculator": () => import("@tool/bpm-to-ms-calculator/page"),
   "bpmn-editor": () => import("@tool/bpmn-editor/page"),
   "bpmn-to-pdf-converter": () => import("@tool/bpmn-to-pdf-converter/page"),
   "bpmn-viewer": () => import("@tool/bpmn-viewer/page"),

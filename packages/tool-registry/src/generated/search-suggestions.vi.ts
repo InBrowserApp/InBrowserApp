@@ -478,6 +478,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bpm-detector",
   },
   {
+    category: "music",
+    name: "Máy tính BPM sang mili giây",
+    slug: "bpm-to-ms-calculator",
+  },
+  {
     category: "diagram",
     name: "Trình chỉnh sửa BPMN",
     slug: "bpmn-editor",

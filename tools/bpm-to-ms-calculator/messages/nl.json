@@ -1,0 +1,13 @@
+{
+  "tempo": "Tempo (BPM)",
+  "beat": "Kwartnoot",
+  "note": "Noot",
+  "straight": "Recht",
+  "dotted": "Gepunteerd",
+  "triplet": "Triool",
+  "hint": "Selecteer een tijd om het getal in milliseconden te kopiëren.",
+  "invalid": "Voer een tempo van 1 tot 999 BPM in.",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

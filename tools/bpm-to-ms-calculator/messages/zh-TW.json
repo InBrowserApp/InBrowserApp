@@ -1,0 +1,13 @@
+{
+  "tempo": "速度（BPM）",
+  "beat": "四分音符",
+  "note": "音符",
+  "straight": "普通",
+  "dotted": "附點",
+  "triplet": "三連音",
+  "hint": "選擇時間可複製以毫秒為單位的數字。",
+  "invalid": "請輸入 1 到 999 BPM 的速度。",
+  "copy": "複製",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}

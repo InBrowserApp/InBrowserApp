@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de BPM a milisegundos",
+  "description": "Convierte BPM en tiempos de retardo en milisegundos. Consulta notas simples, con puntillo y tresillos desde la redonda hasta 1/64 y copia un valor para tu pedal o complemento de delay."
+}

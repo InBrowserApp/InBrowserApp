@@ -1,0 +1,13 @@
+{
+  "tempo": "Tempo (BPM)",
+  "beat": "Semínima",
+  "note": "Nota",
+  "straight": "Simples",
+  "dotted": "Pontuada",
+  "triplet": "Tercina",
+  "hint": "Selecione um tempo para copiar o número em milissegundos.",
+  "invalid": "Digite um tempo de 1 a 999 BPM.",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

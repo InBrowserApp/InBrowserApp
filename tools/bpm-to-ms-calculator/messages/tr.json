@@ -1,0 +1,13 @@
+{
+  "tempo": "Tempo (BPM)",
+  "beat": "Dörtlük nota",
+  "note": "Nota",
+  "straight": "Düz",
+  "dotted": "Noktalı",
+  "triplet": "Üçleme",
+  "hint": "Milisaniye cinsinden sayıyı kopyalamak için bir süre seçin.",
+  "invalid": "1 ile 999 BPM arasında bir tempo girin.",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}
