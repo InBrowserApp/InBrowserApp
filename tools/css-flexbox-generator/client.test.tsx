@@ -12,12 +12,17 @@ function setup() {
   }
 }
 function change(label: string, value: string) {
-  fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  fireEvent.change(screen.getByLabelText(label, { exact: false }), {
+    target: { value },
+  })
 }
 
 test("exports only applicable container styles, independent of preview count", () => {
   const { preview, code } = setup()
   expect(preview.children).toHaveLength(3)
+  expect(
+    screen.getByRole("combobox", { name: /Main axis\s*justify-content/ })
+  ).toBeTruthy()
   expect(code.textContent).toBe(`.container {
   display: flex;
   flex-direction: row;
@@ -53,8 +58,11 @@ test("syncs presets, reverse order and wrapped line alignment with the CSS", () 
     expect(code.textContent).toContain(name + ": " + value + ";")
   }
   change("flex-wrap", "nowrap")
-  expect(screen.queryByLabelText("align-content")).toBeNull()
+  expect(screen.queryByRole("combobox", { name: /align-content/ })).toBeNull()
   expect(code.textContent).not.toContain("align-content")
+  expect(preview.style.alignContent).toBe("")
+  change("flex-wrap", "wrap")
+  expect(preview.style.alignContent).toBe("space-around")
   fireEvent.click(screen.getByText(m.center))
   expect(preview.style.flexDirection).toBe("row")
 })

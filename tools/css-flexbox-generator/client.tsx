@@ -1,4 +1,4 @@
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import type english from "./messages/en.json"
@@ -50,9 +50,12 @@ export default function CssFlexboxGenerator({
 }: {
   messages: Messages
 }) {
+  const [ready, setReady] = useState(false)
+  useEffect(() => setReady(true), [])
   const [layout, setLayout] = useState(center)
+  const wrapping = layout["flex-wrap"] !== "nowrap"
   const fields = controls.filter(
-    ([name]) => name !== "align-content" || layout["flex-wrap"] !== "nowrap"
+    ([name]) => name !== "align-content" || wrapping
   )
   const css = [
     ".container {",
@@ -63,7 +66,10 @@ export default function CssFlexboxGenerator({
   ].join("\n")
   const column = layout["flex-direction"].startsWith("column")
   return (
-    <div className="group grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] md:grid-cols-2">
+    <fieldset
+      disabled={!ready}
+      className="group grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] md:grid-cols-2"
+    >
       <div className="top-0 z-10 min-w-0 group-has-[:focus-visible]:static md:col-start-2 md:row-start-1 max-md:[@media(min-height:48rem)]:sticky">
         <div className="grid min-w-0 gap-3 rounded-xl border bg-card p-3 sm:p-4">
           <span className="text-sm font-medium">{m.preview}</span>
@@ -77,7 +83,7 @@ export default function CssFlexboxGenerator({
                 flexWrap: layout["flex-wrap"],
                 justifyContent: layout["justify-content"],
                 alignItems: layout["align-items"],
-                alignContent: layout["align-content"],
+                alignContent: wrapping ? layout["align-content"] : undefined,
                 gap: layout.gap + "px",
               } as React.CSSProperties
             }
@@ -140,7 +146,6 @@ export default function CssFlexboxGenerator({
             </span>
             <select
               dir="ltr"
-              aria-label={name}
               value={layout[name]}
               className="h-10 w-full min-w-0 rounded-md border border-input bg-background px-2 font-mono text-sm"
               onChange={(e) =>
@@ -193,6 +198,6 @@ export default function CssFlexboxGenerator({
         </pre>
         <p className="text-sm text-muted-foreground">{m.hint}</p>
       </div>
-    </div>
+    </fieldset>
   )
 }
