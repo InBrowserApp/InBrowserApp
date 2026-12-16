@@ -1,0 +1,4 @@
+{
+  "name": "Extractor de correos electrónicos",
+  "description": "Extrae direcciones de correo de texto pegado, elimina duplicados y copia o descarga una lista limpia. Procesa listas de destinatarios y notas localmente en tu navegador."
+}

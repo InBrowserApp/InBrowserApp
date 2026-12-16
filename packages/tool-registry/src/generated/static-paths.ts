@@ -21806,6 +21806,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "email-extractor",
+    language: "ar",
+  },
+  {
+    slug: "email-extractor",
+    language: "de",
+  },
+  {
+    slug: "email-extractor",
+    language: "en",
+  },
+  {
+    slug: "email-extractor",
+    language: "es",
+  },
+  {
+    slug: "email-extractor",
+    language: "fr",
+  },
+  {
+    slug: "email-extractor",
+    language: "he",
+  },
+  {
+    slug: "email-extractor",
+    language: "hi",
+  },
+  {
+    slug: "email-extractor",
+    language: "id",
+  },
+  {
+    slug: "email-extractor",
+    language: "it",
+  },
+  {
+    slug: "email-extractor",
+    language: "ja",
+  },
+  {
+    slug: "email-extractor",
+    language: "ko",
+  },
+  {
+    slug: "email-extractor",
+    language: "ms",
+  },
+  {
+    slug: "email-extractor",
+    language: "nl",
+  },
+  {
+    slug: "email-extractor",
+    language: "no",
+  },
+  {
+    slug: "email-extractor",
+    language: "pl",
+  },
+  {
+    slug: "email-extractor",
+    language: "pt",
+  },
+  {
+    slug: "email-extractor",
+    language: "ru",
+  },
+  {
+    slug: "email-extractor",
+    language: "sv",
+  },
+  {
+    slug: "email-extractor",
+    language: "th",
+  },
+  {
+    slug: "email-extractor",
+    language: "tr",
+  },
+  {
+    slug: "email-extractor",
+    language: "vi",
+  },
+  {
+    slug: "email-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "email-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "email-header-analyzer",
     language: "ar",
   },

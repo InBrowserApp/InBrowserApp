@@ -1,0 +1,16 @@
+{
+  "input": "Testo originale",
+  "placeholder": "Incolla un elenco di destinatari, note o testo da un foglio di calcolo",
+  "example": "Prova un esempio",
+  "sample": "To: Ana <Ana@example.org>, Sam <sam+team@events.example.com>\nCc: Ana@EXAMPLE.ORG",
+  "clear": "Cancella",
+  "unique": "Rimuovi duplicati",
+  "output": "Indirizzi email",
+  "empty": "Un indirizzo per riga",
+  "none": "Nessun indirizzo email trovato. Cerca indirizzi come name@example.com.",
+  "counts": "Trovati: {total} · Elencati: {count}",
+  "copy": "Copia indirizzi",
+  "copied": "Copiato",
+  "copyFailed": "Copia non riuscita",
+  "download": "Scarica TXT"
+}

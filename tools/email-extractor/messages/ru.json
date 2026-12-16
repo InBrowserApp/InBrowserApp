@@ -1,0 +1,16 @@
+{
+  "input": "Исходный текст",
+  "placeholder": "Вставьте список получателей, заметки или текст из таблицы",
+  "example": "Попробовать пример",
+  "sample": "To: Ana <Ana@example.org>, Sam <sam+team@events.example.com>\nCc: Ana@EXAMPLE.ORG",
+  "clear": "Очистить",
+  "unique": "Удалить дубликаты",
+  "output": "Адреса электронной почты",
+  "empty": "Один адрес в строке",
+  "none": "Адреса электронной почты не найдены. Ищите адреса вида name@example.com.",
+  "counts": "Найдено: {total} · В списке: {count}",
+  "copy": "Копировать адреса",
+  "copied": "Скопировано",
+  "copyFailed": "Не удалось скопировать",
+  "download": "Скачать TXT"
+}

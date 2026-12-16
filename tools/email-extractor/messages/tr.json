@@ -1,0 +1,16 @@
+{
+  "input": "Kaynak metin",
+  "placeholder": "Bir alıcı listesi, not veya hesap tablosundan metin yapıştırın",
+  "example": "Örneği dene",
+  "sample": "To: Ana <Ana@example.org>, Sam <sam+team@events.example.com>\nCc: Ana@EXAMPLE.ORG",
+  "clear": "Temizle",
+  "unique": "Yinelenenleri kaldır",
+  "output": "E-posta adresleri",
+  "empty": "Her satıra bir adres",
+  "none": "E-posta adresi bulunamadı. name@example.com gibi adresler arayın.",
+  "counts": "Bulunan: {total} · Listelenen: {count}",
+  "copy": "Adresleri kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalama başarısız",
+  "download": "TXT indir"
+}

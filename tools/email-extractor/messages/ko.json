@@ -1,0 +1,16 @@
+{
+  "input": "원본 텍스트",
+  "placeholder": "수신자 목록, 메모 또는 스프레드시트 텍스트 붙여 넣기",
+  "example": "예시 사용",
+  "sample": "To: Ana <Ana@example.org>, Sam <sam+team@events.example.com>\nCc: Ana@EXAMPLE.ORG",
+  "clear": "지우기",
+  "unique": "중복 제거",
+  "output": "이메일 주소",
+  "empty": "한 줄에 주소 하나",
+  "none": "이메일 주소를 찾지 못했습니다. name@example.com 같은 주소가 있는지 확인하세요.",
+  "counts": "찾음 {total}개 · 표시 {count}개",
+  "copy": "주소 복사",
+  "copied": "복사됨",
+  "copyFailed": "복사 실패",
+  "download": "TXT 다운로드"
+}

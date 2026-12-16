@@ -1,0 +1,16 @@
+{
+  "input": "Teks sumber",
+  "placeholder": "Tempel daftar penerima, catatan, atau teks dari spreadsheet",
+  "example": "Coba contoh",
+  "sample": "To: Ana <Ana@example.org>, Sam <sam+team@events.example.com>\nCc: Ana@EXAMPLE.ORG",
+  "clear": "Hapus",
+  "unique": "Hapus duplikat",
+  "output": "Alamat email",
+  "empty": "Satu alamat per baris",
+  "none": "Tidak ada alamat email ditemukan. Cari alamat seperti name@example.com.",
+  "counts": "Ditemukan {total} · Ditampilkan {count}",
+  "copy": "Salin alamat",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "download": "Unduh TXT"
+}

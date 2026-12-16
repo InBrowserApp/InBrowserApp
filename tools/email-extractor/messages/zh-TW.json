@@ -1,0 +1,16 @@
+{
+  "input": "原始文字",
+  "placeholder": "貼上收件人清單、筆記或試算表中的文字",
+  "example": "試用範例",
+  "sample": "To: Ana <Ana@example.org>, Sam <sam+team@events.example.com>\nCc: Ana@EXAMPLE.ORG",
+  "clear": "清除",
+  "unique": "移除重複項目",
+  "output": "電子郵件地址",
+  "empty": "每行一個地址",
+  "none": "找不到電子郵件地址。請檢查是否包含類似 name@example.com 的地址。",
+  "counts": "找到 {total} 個 · 列出 {count} 個",
+  "copy": "複製地址",
+  "copied": "已複製",
+  "copyFailed": "複製失敗",
+  "download": "下載 TXT"
+}

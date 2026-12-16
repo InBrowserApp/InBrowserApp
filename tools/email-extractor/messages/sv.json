@@ -1,0 +1,16 @@
+{
+  "input": "Källtext",
+  "placeholder": "Klistra in en mottagarlista, anteckningar eller text från ett kalkylblad",
+  "example": "Prova exempel",
+  "sample": "To: Ana <Ana@example.org>, Sam <sam+team@events.example.com>\nCc: Ana@EXAMPLE.ORG",
+  "clear": "Rensa",
+  "unique": "Ta bort dubbletter",
+  "output": "E-postadresser",
+  "empty": "En adress per rad",
+  "none": "Inga e-postadresser hittades. Leta efter adresser som name@example.com.",
+  "counts": "Hittade: {total} · Listade: {count}",
+  "copy": "Kopiera adresser",
+  "copied": "Kopierat",
+  "copyFailed": "Kopiering misslyckades",
+  "download": "Ladda ned TXT"
+}

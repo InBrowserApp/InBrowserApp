@@ -1,0 +1,16 @@
+{
+  "input": "原始文本",
+  "placeholder": "粘贴收件人列表、笔记或电子表格中的文本",
+  "example": "试用示例",
+  "sample": "To: Ana <Ana@example.org>, Sam <sam+team@events.example.com>\nCc: Ana@EXAMPLE.ORG",
+  "clear": "清除",
+  "unique": "删除重复项",
+  "output": "邮箱地址",
+  "empty": "每行一个地址",
+  "none": "未找到邮箱地址。请检查是否包含类似 name@example.com 的地址。",
+  "counts": "找到 {total} 个 · 列出 {count} 个",
+  "copy": "复制地址",
+  "copied": "已复制",
+  "copyFailed": "复制失败",
+  "download": "下载 TXT"
+}

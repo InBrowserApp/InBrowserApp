@@ -1,0 +1,16 @@
+{
+  "input": "Kildetekst",
+  "placeholder": "Lim inn en mottakerliste, notater eller tekst fra et regneark",
+  "example": "Prøv eksempel",
+  "sample": "To: Ana <Ana@example.org>, Sam <sam+team@events.example.com>\nCc: Ana@EXAMPLE.ORG",
+  "clear": "Tøm",
+  "unique": "Fjern duplikater",
+  "output": "E-postadresser",
+  "empty": "Én adresse per linje",
+  "none": "Ingen e-postadresser funnet. Se etter adresser som name@example.com.",
+  "counts": "Funnet: {total} · Vist: {count}",
+  "copy": "Kopier adresser",
+  "copied": "Kopiert",
+  "copyFailed": "Kopiering mislyktes",
+  "download": "Last ned TXT"
+}

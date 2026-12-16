@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-content-export",
   },
   {
+    category: "text",
+    name: "เครื่องมือดึงที่อยู่อีเมล",
+    slug: "email-extractor",
+  },
+  {
     category: "network",
     name: "เครื่องมือวิเคราะห์ส่วนหัวอีเมล",
     slug: "email-header-analyzer",

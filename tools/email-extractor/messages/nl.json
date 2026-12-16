@@ -1,0 +1,16 @@
+{
+  "input": "Brontekst",
+  "placeholder": "Plak een ontvangerslijst, notities of tekst uit een spreadsheet",
+  "example": "Voorbeeld proberen",
+  "sample": "To: Ana <Ana@example.org>, Sam <sam+team@events.example.com>\nCc: Ana@EXAMPLE.ORG",
+  "clear": "Wissen",
+  "unique": "Duplicaten verwijderen",
+  "output": "E-mailadressen",
+  "empty": "Eén adres per regel",
+  "none": "Geen e-mailadressen gevonden. Zoek naar adressen zoals name@example.com.",
+  "counts": "Gevonden: {total} · In lijst: {count}",
+  "copy": "Adressen kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt",
+  "download": "TXT downloaden"
+}

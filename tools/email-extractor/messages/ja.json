@@ -1,0 +1,16 @@
+{
+  "input": "元のテキスト",
+  "placeholder": "宛先リスト、メモ、スプレッドシートのテキストを貼り付け",
+  "example": "例を試す",
+  "sample": "To: Ana <Ana@example.org>, Sam <sam+team@events.example.com>\nCc: Ana@EXAMPLE.ORG",
+  "clear": "クリア",
+  "unique": "重複を削除",
+  "output": "メールアドレス",
+  "empty": "1行に1アドレス",
+  "none": "メールアドレスが見つかりません。name@example.com のようなアドレスを確認してください。",
+  "counts": "検出 {total} 件 · 表示 {count} 件",
+  "copy": "アドレスをコピー",
+  "copied": "コピーしました",
+  "copyFailed": "コピーできませんでした",
+  "download": "TXTをダウンロード"
+}

@@ -1,0 +1,16 @@
+{
+  "input": "النص المصدر",
+  "placeholder": "الصق قائمة مستلمين أو ملاحظات أو نصًا من جدول بيانات",
+  "example": "جرّب مثالًا",
+  "sample": "To: Ana <Ana@example.org>, Sam <sam+team@events.example.com>\nCc: Ana@EXAMPLE.ORG",
+  "clear": "مسح",
+  "unique": "إزالة التكرارات",
+  "output": "عناوين البريد الإلكتروني",
+  "empty": "عنوان واحد في كل سطر",
+  "none": "لم يُعثر على عناوين بريد إلكتروني. ابحث عن عناوين مثل name@example.com.",
+  "counts": "الموجود {total} · المدرج {count}",
+  "copy": "نسخ العناوين",
+  "copied": "تم النسخ",
+  "copyFailed": "تعذر النسخ",
+  "download": "تنزيل TXT"
+}

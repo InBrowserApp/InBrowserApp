@@ -1,0 +1,16 @@
+{
+  "input": "Teks sumber",
+  "placeholder": "Tampal senarai penerima, nota atau teks daripada hamparan",
+  "example": "Cuba contoh",
+  "sample": "To: Ana <Ana@example.org>, Sam <sam+team@events.example.com>\nCc: Ana@EXAMPLE.ORG",
+  "clear": "Kosongkan",
+  "unique": "Buang pendua",
+  "output": "Alamat e-mel",
+  "empty": "Satu alamat setiap baris",
+  "none": "Tiada alamat e-mel ditemui. Cari alamat seperti name@example.com.",
+  "counts": "Ditemui {total} · Disenaraikan {count}",
+  "copy": "Salin alamat",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "download": "Muat turun TXT"
+}

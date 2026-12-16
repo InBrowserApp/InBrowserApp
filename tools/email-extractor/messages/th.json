@@ -1,0 +1,16 @@
+{
+  "input": "ข้อความต้นฉบับ",
+  "placeholder": "วางรายชื่อผู้รับ บันทึก หรือข้อความจากสเปรดชีต",
+  "example": "ลองตัวอย่าง",
+  "sample": "To: Ana <Ana@example.org>, Sam <sam+team@events.example.com>\nCc: Ana@EXAMPLE.ORG",
+  "clear": "ล้าง",
+  "unique": "ลบรายการซ้ำ",
+  "output": "ที่อยู่อีเมล",
+  "empty": "หนึ่งที่อยู่ต่อบรรทัด",
+  "none": "ไม่พบที่อยู่อีเมล โปรดตรวจหาที่อยู่เช่น name@example.com",
+  "counts": "พบ {total} รายการ · แสดง {count} รายการ",
+  "copy": "คัดลอกที่อยู่",
+  "copied": "คัดลอกแล้ว",
+  "copyFailed": "คัดลอกไม่สำเร็จ",
+  "download": "ดาวน์โหลด TXT"
+}

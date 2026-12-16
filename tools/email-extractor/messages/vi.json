@@ -1,0 +1,16 @@
+{
+  "input": "Văn bản nguồn",
+  "placeholder": "Dán danh sách người nhận, ghi chú hoặc văn bản từ bảng tính",
+  "example": "Thử ví dụ",
+  "sample": "To: Ana <Ana@example.org>, Sam <sam+team@events.example.com>\nCc: Ana@EXAMPLE.ORG",
+  "clear": "Xóa",
+  "unique": "Xóa bản trùng",
+  "output": "Địa chỉ email",
+  "empty": "Mỗi dòng một địa chỉ",
+  "none": "Không tìm thấy địa chỉ email. Hãy tìm địa chỉ như name@example.com.",
+  "counts": "Tìm thấy {total} · Liệt kê {count}",
+  "copy": "Sao chép địa chỉ",
+  "copied": "Đã sao chép",
+  "copyFailed": "Sao chép không thành công",
+  "download": "Tải TXT"
+}
