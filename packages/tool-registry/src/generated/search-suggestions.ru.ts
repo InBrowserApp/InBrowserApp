@@ -3003,6 +3003,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-ruler",
   },
   {
+    category: "games",
+    name: "Табло счёта онлайн",
+    slug: "online-scoreboard",
+  },
+  {
     category: "video",
     name: "Телесуфлёр онлайн",
     slug: "online-teleprompter",

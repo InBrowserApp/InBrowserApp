@@ -1,0 +1,18 @@
+{
+  "board": "Placar",
+  "first": "Equipe A",
+  "second": "Equipe B",
+  "name": "Nome da equipe",
+  "add": "Adicionar um ponto",
+  "subtract": "Subtrair um ponto",
+  "swap": "Trocar lados",
+  "reset": "Zerar placares",
+  "undo": "Desfazer reinício",
+  "copy": "Copiar placar",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "open": "Tela cheia",
+  "close": "Sair da tela cheia",
+  "hint": "Toque em um placar para adicionar um ponto. Use − para corrigir um erro.",
+  "noStorage": "O armazenamento da aba está indisponível. Copie o placar antes de recarregar ou sair."
+}

@@ -1,0 +1,18 @@
+{
+  "board": "Scoreboard",
+  "first": "Team A",
+  "second": "Team B",
+  "name": "Team name",
+  "add": "Add one point",
+  "subtract": "Subtract one point",
+  "swap": "Swap sides",
+  "reset": "Reset scores",
+  "undo": "Undo reset",
+  "copy": "Copy score",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "open": "Full screen",
+  "close": "Exit full screen",
+  "hint": "Tap a score to add a point. Use − to correct a mistake.",
+  "noStorage": "Tab storage is unavailable. Copy the score before reloading or leaving."
+}

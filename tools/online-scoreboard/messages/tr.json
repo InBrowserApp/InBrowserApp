@@ -1,0 +1,18 @@
+{
+  "board": "Skor tablosu",
+  "first": "Takım A",
+  "second": "Takım B",
+  "name": "Takım adı",
+  "add": "Bir puan ekle",
+  "subtract": "Bir puan çıkar",
+  "swap": "Tarafları değiştir",
+  "reset": "Skorları sıfırla",
+  "undo": "Sıfırlamayı geri al",
+  "copy": "Skoru kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "open": "Tam ekran",
+  "close": "Tam ekrandan çık",
+  "hint": "Puan eklemek için skora dokunun. Hatayı düzeltmek için − kullanın.",
+  "noStorage": "Sekme depolaması kullanılamıyor. Yenilemeden veya ayrılmadan önce skoru kopyalayın."
+}

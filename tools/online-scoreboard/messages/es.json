@@ -1,0 +1,18 @@
+{
+  "board": "Marcador",
+  "first": "Equipo A",
+  "second": "Equipo B",
+  "name": "Nombre del equipo",
+  "add": "Sumar un punto",
+  "subtract": "Restar un punto",
+  "swap": "Intercambiar lados",
+  "reset": "Reiniciar puntuaciones",
+  "undo": "Deshacer reinicio",
+  "copy": "Copiar marcador",
+  "copied": "Copiado",
+  "failed": "Error al copiar",
+  "open": "Pantalla completa",
+  "close": "Salir de pantalla completa",
+  "hint": "Toca una puntuación para sumar un punto. Usa − para corregir un error.",
+  "noStorage": "El almacenamiento de la pestaña no está disponible. Copia el marcador antes de recargar o salir."
+}

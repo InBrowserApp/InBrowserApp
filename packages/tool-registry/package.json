@@ -607,6 +607,7 @@
     "@tool/online-piano": "workspace:*",
     "@tool/online-protractor": "workspace:*",
     "@tool/online-ruler": "workspace:*",
+    "@tool/online-scoreboard": "workspace:*",
     "@tool/online-teleprompter": "workspace:*",
     "@tool/op-amp-gain-calculator": "workspace:*",
     "@tool/openapi-diff": "workspace:*",

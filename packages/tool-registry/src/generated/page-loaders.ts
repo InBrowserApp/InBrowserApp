@@ -740,6 +740,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "online-piano": () => import("@tool/online-piano/page"),
   "online-protractor": () => import("@tool/online-protractor/page"),
   "online-ruler": () => import("@tool/online-ruler/page"),
+  "online-scoreboard": () => import("@tool/online-scoreboard/page"),
   "online-teleprompter": () => import("@tool/online-teleprompter/page"),
   "op-amp-gain-calculator": () => import("@tool/op-amp-gain-calculator/page"),
   "openapi-diff": () => import("@tool/openapi-diff/page"),

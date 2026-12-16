@@ -1,0 +1,18 @@
+{
+  "board": "Tableau de score",
+  "first": "Équipe A",
+  "second": "Équipe B",
+  "name": "Nom de l’équipe",
+  "add": "Ajouter un point",
+  "subtract": "Retirer un point",
+  "swap": "Échanger les côtés",
+  "reset": "Réinitialiser les scores",
+  "undo": "Annuler la réinitialisation",
+  "copy": "Copier le score",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "open": "Plein écran",
+  "close": "Quitter le plein écran",
+  "hint": "Touchez un score pour ajouter un point. Utilisez − pour corriger une erreur.",
+  "noStorage": "Le stockage de l’onglet est indisponible. Copiez le score avant d’actualiser ou de quitter."
+}

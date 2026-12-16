@@ -1,0 +1,18 @@
+{
+  "board": "Anzeigetafel",
+  "first": "Team A",
+  "second": "Team B",
+  "name": "Teamname",
+  "add": "Einen Punkt hinzufügen",
+  "subtract": "Einen Punkt abziehen",
+  "swap": "Seiten tauschen",
+  "reset": "Punkte zurücksetzen",
+  "undo": "Zurücksetzen rückgängig",
+  "copy": "Spielstand kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "open": "Vollbild",
+  "close": "Vollbild beenden",
+  "hint": "Tippe auf einen Punktestand, um einen Punkt hinzuzufügen. Korrigiere Fehler mit −.",
+  "noStorage": "Tab-Speicher ist nicht verfügbar. Kopiere den Spielstand vor dem Neuladen oder Verlassen."
+}

@@ -1,0 +1,18 @@
+{
+  "board": "Tablica wyników",
+  "first": "Drużyna A",
+  "second": "Drużyna B",
+  "name": "Nazwa drużyny",
+  "add": "Dodaj punkt",
+  "subtract": "Odejmij punkt",
+  "swap": "Zamień strony",
+  "reset": "Wyzeruj wyniki",
+  "undo": "Cofnij zerowanie",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "open": "Pełny ekran",
+  "close": "Zamknij pełny ekran",
+  "hint": "Dotknij wyniku, aby dodać punkt. Użyj −, aby poprawić błąd.",
+  "noStorage": "Pamięć karty jest niedostępna. Skopiuj wynik przed odświeżeniem lub opuszczeniem strony."
+}

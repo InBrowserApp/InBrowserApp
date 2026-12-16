@@ -3003,6 +3003,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-ruler",
   },
   {
+    category: "games",
+    name: "Çevrimiçi Skor Tablosu",
+    slug: "online-scoreboard",
+  },
+  {
     category: "video",
     name: "Çevrimiçi Teleprompter",
     slug: "online-teleprompter",

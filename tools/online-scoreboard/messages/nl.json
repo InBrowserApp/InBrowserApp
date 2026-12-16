@@ -1,0 +1,18 @@
+{
+  "board": "Scorebord",
+  "first": "Team A",
+  "second": "Team B",
+  "name": "Teamnaam",
+  "add": "Eén punt erbij",
+  "subtract": "Eén punt eraf",
+  "swap": "Van kant wisselen",
+  "reset": "Scores resetten",
+  "undo": "Reset ongedaan maken",
+  "copy": "Score kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "open": "Volledig scherm",
+  "close": "Volledig scherm afsluiten",
+  "hint": "Tik op een score om een punt toe te voegen. Gebruik − om een fout te herstellen.",
+  "noStorage": "Tabbladopslag is niet beschikbaar. Kopieer de score voordat je vernieuwt of vertrekt."
+}
