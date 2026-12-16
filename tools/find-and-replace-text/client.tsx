@@ -38,7 +38,7 @@ export default function FindAndReplaceText({
   const empty = !input.source && !input.find && !input.replace
   const output = preview(input.source, input.find, input.replace, match)
   const error = typeof output === "string" ? m[output] : ""
-  const result = output && typeof output !== "string" ? output : null
+  const result = typeof output === "string" ? null : output
   const Action = empty ? FileText : Eraser
 
   return (

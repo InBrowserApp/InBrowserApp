@@ -8,11 +8,16 @@ export function preview(
 ) {
   if (!source || !find) return null
   if (source.length > limit) return "large"
-  // Limit compiled pattern size only for case-insensitive searches.
-  if (!matchCase && find.length > 4096) return "long"
-  const pattern = matchCase
-    ? find
-    : new RegExp(find.replace(/[.*+?^$()|[\]{}\\]/g, "\\$&"), "giu")
+  const ignoreCase = !matchCase && /\p{Cased}/u.test(find)
+  // Bound both regex compilation and repeated near-matches on the UI thread.
+  if (
+    ignoreCase &&
+    (find.length > 4096 || find.length * source.length > 128_000_000)
+  )
+    return "long"
+  const pattern = ignoreCase
+    ? new RegExp(find.replace(/[.*+?^$()|[\]{}\\]/g, "\\$&"), "giu")
+    : find
   let count = 0
   if (typeof pattern === "string") {
     let start = 0
@@ -23,6 +28,7 @@ export function preview(
   } else {
     while (pattern.test(source)) count++
   }
+  if (!count) return { count, text: source }
   // Check expansion before allocating the output. A callback keeps $ tokens literal.
   if (source.length + count * (replace.length - find.length) > limit)
     return "large"
