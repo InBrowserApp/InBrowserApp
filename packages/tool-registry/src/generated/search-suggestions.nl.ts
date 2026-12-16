@@ -2933,6 +2933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-piano",
   },
   {
+    category: "image",
+    name: "Online gradenboog",
+    slug: "online-protractor",
+  },
+  {
     category: "device",
     name: "Online liniaal",
     slug: "online-ruler",

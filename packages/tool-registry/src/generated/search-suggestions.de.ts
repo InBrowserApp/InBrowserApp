@@ -2933,6 +2933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "online-piano",
   },
   {
+    category: "image",
+    name: "Online-Winkelmesser",
+    slug: "online-protractor",
+  },
+  {
     category: "device",
     name: "Online-Lineal",
     slug: "online-ruler",

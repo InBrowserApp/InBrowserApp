@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Elegir imagen",
+  "changeFile": "Cambiar imagen",
+  "dropHint": "o arrastra aquí una imagen fija",
+  "privacy": "Tu imagen permanece en este navegador.",
+  "loading": "Leyendo imagen…",
+  "failed": "No se pudo leer la imagen. Prueba un archivo PNG, JPEG o WebP sin animación.",
+  "angle": "Ángulo",
+  "vertex": "Vértice O",
+  "first": "Punto A",
+  "second": "Punto B",
+  "hint": "Arrastra los puntos o selecciona uno y toca la imagen para colocarlo.",
+  "overlap": "Aleja A y B del vértice para medir el ángulo.",
+  "reset": "Restablecer puntos",
+  "remove": "Quitar imagen",
+  "copy": "Copiar ángulo",
+  "copied": "Copiado",
+  "copyFailed": "Error al copiar",
+  "save": "Guardar PNG",
+  "saveFailed": "No se pudo guardar el PNG."
+}

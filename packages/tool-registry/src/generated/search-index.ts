@@ -75603,6 +75603,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "online-protractor",
+    category: "image",
+    secondaryCategories: ["math"],
+    icon: "triangle-right",
+    tags: [
+      "online protractor",
+      "angle finder",
+      "measure angle in image",
+      "photo angle",
+      "degrees",
+      "geometry",
+      "angle measurement",
+    ],
+    locales: {
+      ar: {
+        name: "منقلة على الإنترنت",
+        description:
+          "قِس زاوية في صورة أو لقطة شاشة. اسحب ثلاث نقاط لقراءة الزاوية بالدرجات، أو انسخ النتيجة أو احفظ PNG مشروحًا في متصفحك.",
+      },
+      de: {
+        name: "Online-Winkelmesser",
+        description:
+          "Miss einen Winkel in einem Foto oder Screenshot. Ziehe drei Punkte, um den Winkel in Grad abzulesen, das Ergebnis zu kopieren oder ein beschriftetes PNG im Browser zu speichern.",
+      },
+      en: {
+        name: "Online Protractor",
+        description:
+          "Measure an angle in a photo or screenshot. Drag three points to read the angle in degrees, copy the result or save an annotated PNG in your browser.",
+      },
+      es: {
+        name: "Transportador de ángulos online",
+        description:
+          "Mide un ángulo en una foto o captura de pantalla. Arrastra tres puntos para leer el ángulo en grados, copia el resultado o guarda un PNG anotado en tu navegador.",
+      },
+      fr: {
+        name: "Rapporteur en ligne",
+        description:
+          "Mesurez un angle sur une photo ou une capture d’écran. Déplacez trois points pour lire l’angle en degrés, copiez le résultat ou enregistrez un PNG annoté dans votre navigateur.",
+      },
+      he: {
+        name: "מד זווית מקוון",
+        description:
+          "מדדו זווית בתמונה או בצילום מסך. גררו שלוש נקודות לקריאת הזווית במעלות, העתיקו את התוצאה או שמרו PNG מסומן בדפדפן.",
+      },
+      hi: {
+        name: "ऑनलाइन कोणमापक",
+        description:
+          "फ़ोटो या स्क्रीनशॉट में कोण मापें। तीन बिंदु खींचकर डिग्री में कोण पढ़ें, परिणाम कॉपी करें या ब्राउज़र में चिह्नित PNG सहेजें।",
+      },
+      id: {
+        name: "Busur Derajat Online",
+        description:
+          "Ukur sudut pada foto atau tangkapan layar. Seret tiga titik untuk membaca sudut dalam derajat, salin hasil, atau simpan PNG beranotasi di browser.",
+      },
+      it: {
+        name: "Goniometro online",
+        description:
+          "Misura un angolo in una foto o schermata. Trascina tre punti per leggere l’angolo in gradi, copiare il risultato o salvare un PNG annotato nel browser.",
+      },
+      ja: {
+        name: "オンライン分度器",
+        description:
+          "写真やスクリーンショットの角度を測ります。3点をドラッグして角度を読み取り、結果をコピーしたり、注釈付きPNGをブラウザー内に保存したりできます。",
+      },
+      ko: {
+        name: "온라인 각도기",
+        description:
+          "사진이나 스크린샷의 각도를 측정하세요. 세 점을 드래그해 각도를 확인하고 결과를 복사하거나 표시가 포함된 PNG를 브라우저에서 저장합니다.",
+      },
+      ms: {
+        name: "Jangka Sudut Dalam Talian",
+        description:
+          "Ukur sudut dalam foto atau tangkapan skrin. Seret tiga titik untuk membaca sudut dalam darjah, salin hasil atau simpan PNG beranotasi dalam pelayar.",
+      },
+      nl: {
+        name: "Online gradenboog",
+        description:
+          "Meet een hoek in een foto of screenshot. Versleep drie punten om de hoek in graden af te lezen, het resultaat te kopiëren of een PNG met markeringen in je browser op te slaan.",
+      },
+      no: {
+        name: "Gradskive på nett",
+        description:
+          "Mål en vinkel i et bilde eller skjermbilde. Dra tre punkter for å lese vinkelen i grader, kopiere resultatet eller lagre en merket PNG i nettleseren.",
+      },
+      pl: {
+        name: "Kątomierz online",
+        description:
+          "Zmierz kąt na zdjęciu lub zrzucie ekranu. Przeciągnij trzy punkty, aby odczytać kąt w stopniach, skopiować wynik lub zapisać oznaczony PNG w przeglądarce.",
+      },
+      pt: {
+        name: "Transferidor online",
+        description:
+          "Meça um ângulo em uma foto ou captura de tela. Arraste três pontos para ler o ângulo em graus, copie o resultado ou salve um PNG anotado no navegador.",
+      },
+      ru: {
+        name: "Транспортир онлайн",
+        description:
+          "Измерьте угол на фотографии или снимке экрана. Перетащите три точки, чтобы увидеть угол в градусах, скопировать результат или сохранить PNG с разметкой в браузере.",
+      },
+      sv: {
+        name: "Gradskiva online",
+        description:
+          "Mät en vinkel i ett foto eller en skärmbild. Dra tre punkter för att läsa vinkeln i grader, kopiera resultatet eller spara en markerad PNG i webbläsaren.",
+      },
+      th: {
+        name: "ไม้โปรแทรกเตอร์ออนไลน์",
+        description:
+          "วัดมุมในภาพถ่ายหรือภาพหน้าจอ ลากสามจุดเพื่ออ่านมุมเป็นองศา คัดลอกผลหรือบันทึก PNG พร้อมคำกำกับในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Çevrimiçi İletki",
+        description:
+          "Bir fotoğraf veya ekran görüntüsündeki açıyı ölçün. Açıyı derece olarak okumak için üç noktayı sürükleyin, sonucu kopyalayın veya açıklamalı PNG’yi tarayıcınızda kaydedin.",
+      },
+      vi: {
+        name: "Thước đo góc trực tuyến",
+        description:
+          "Đo góc trong ảnh hoặc ảnh chụp màn hình. Kéo ba điểm để đọc góc theo độ, sao chép kết quả hoặc lưu PNG có chú thích trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "在线量角器",
+        description:
+          "测量照片或截图中的角度。拖动三个点读取角度，复制结果或在浏览器中保存带标注的 PNG。",
+      },
+      "zh-TW": {
+        name: "線上量角器",
+        description:
+          "測量照片或截圖中的角度。拖曳三個點讀取角度、複製結果，或在瀏覽器中儲存帶標註的 PNG。",
+      },
+    },
+  },
+  {
     slug: "online-ruler",
     category: "device",
     icon: "ruler",

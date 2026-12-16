@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Bild auswählen",
+  "changeFile": "Bild ändern",
+  "dropHint": "oder ein Einzelbild hier ablegen",
+  "privacy": "Dein Bild bleibt in diesem Browser.",
+  "loading": "Bild wird gelesen …",
+  "failed": "Das Bild konnte nicht gelesen werden. Versuche ein einzelnes PNG-, JPEG- oder WebP-Bild.",
+  "angle": "Winkel",
+  "vertex": "Scheitelpunkt O",
+  "first": "Punkt A",
+  "second": "Punkt B",
+  "hint": "Ziehe die Punkte oder wähle einen aus und tippe auf das Bild, um ihn zu platzieren.",
+  "overlap": "Bewege A und B vom Scheitelpunkt weg, um den Winkel zu messen.",
+  "reset": "Punkte zurücksetzen",
+  "remove": "Bild entfernen",
+  "copy": "Winkel kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "save": "PNG speichern",
+  "saveFailed": "PNG konnte nicht gespeichert werden."
+}

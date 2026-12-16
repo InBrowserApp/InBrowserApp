@@ -725,6 +725,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "online-clock": () => import("@tool/online-clock/page"),
   "online-notepad": () => import("@tool/online-notepad/page"),
   "online-piano": () => import("@tool/online-piano/page"),
+  "online-protractor": () => import("@tool/online-protractor/page"),
   "online-ruler": () => import("@tool/online-ruler/page"),
   "online-teleprompter": () => import("@tool/online-teleprompter/page"),
   "op-amp-gain-calculator": () => import("@tool/op-amp-gain-calculator/page"),

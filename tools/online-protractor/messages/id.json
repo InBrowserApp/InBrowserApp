@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih gambar",
+  "changeFile": "Ganti gambar",
+  "dropHint": "atau letakkan gambar diam di sini",
+  "privacy": "Gambar Anda tetap di browser ini.",
+  "loading": "Membaca gambar…",
+  "failed": "Gambar tidak dapat dibaca. Coba berkas PNG, JPEG, atau WebP diam.",
+  "angle": "Sudut",
+  "vertex": "Titik sudut O",
+  "first": "Titik A",
+  "second": "Titik B",
+  "hint": "Seret titik atau pilih satu lalu ketuk gambar untuk menempatkannya.",
+  "overlap": "Jauhkan A dan B dari titik sudut untuk mengukur sudut.",
+  "reset": "Reset titik",
+  "remove": "Hapus gambar",
+  "copy": "Salin sudut",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "save": "Simpan PNG",
+  "saveFailed": "PNG tidak dapat disimpan."
+}

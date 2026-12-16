@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Chọn ảnh",
+  "changeFile": "Đổi ảnh",
+  "dropHint": "hoặc thả ảnh tĩnh vào đây",
+  "privacy": "Ảnh của bạn ở lại trong trình duyệt này.",
+  "loading": "Đang đọc ảnh…",
+  "failed": "Không thể đọc ảnh. Hãy thử tệp PNG, JPEG hoặc WebP tĩnh.",
+  "angle": "Góc",
+  "vertex": "Đỉnh O",
+  "first": "Điểm A",
+  "second": "Điểm B",
+  "hint": "Kéo các điểm hoặc chọn một điểm rồi chạm vào ảnh để đặt.",
+  "overlap": "Di chuyển A và B ra xa đỉnh để đo góc.",
+  "reset": "Đặt lại các điểm",
+  "remove": "Xóa ảnh",
+  "copy": "Sao chép góc",
+  "copied": "Đã sao chép",
+  "copyFailed": "Sao chép không thành công",
+  "save": "Lưu PNG",
+  "saveFailed": "Không thể lưu PNG."
+}

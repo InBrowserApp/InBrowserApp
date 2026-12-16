@@ -1,0 +1,21 @@
+{
+  "chooseFile": "选择图片",
+  "changeFile": "更换图片",
+  "dropHint": "或将静态图片拖放到此处",
+  "privacy": "图片保留在此浏览器中。",
+  "loading": "正在读取图片……",
+  "failed": "无法读取图片。请尝试静态 PNG、JPEG 或 WebP 文件。",
+  "angle": "角度",
+  "vertex": "顶点 O",
+  "first": "点 A",
+  "second": "点 B",
+  "hint": "拖动点，或选择一个点后点击图片放置。",
+  "overlap": "将 A 和 B 移离顶点以测量角度。",
+  "reset": "重置点",
+  "remove": "移除图片",
+  "copy": "复制角度",
+  "copied": "已复制",
+  "copyFailed": "复制失败",
+  "save": "保存 PNG",
+  "saveFailed": "无法保存 PNG。"
+}
