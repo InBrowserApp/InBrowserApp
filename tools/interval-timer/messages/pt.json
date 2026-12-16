@@ -1,0 +1,23 @@
+{
+  "settings": "Intervalos",
+  "prep": "Preparação",
+  "work": "Exercício",
+  "rest": "Descanso",
+  "done": "Concluído",
+  "round": "Rodada",
+  "total": "Tempo total",
+  "remaining": "Tempo restante",
+  "prepTime": "Preparação (s)",
+  "workTime": "Exercício (s)",
+  "restTime": "Descanso (s)",
+  "rounds": "Rodadas",
+  "start": "Iniciar",
+  "pause": "Pausar",
+  "resume": "Retomar",
+  "again": "Começar novamente",
+  "reset": "Reiniciar",
+  "sound": "Sinais sonoros",
+  "blocked": "Som indisponível. Verifique as configurações do navegador ou tente ativar o som novamente.",
+  "range": "Digite um número inteiro de {min} a {max}.",
+  "note": "Cada rodada inclui descanso, inclusive a última."
+}

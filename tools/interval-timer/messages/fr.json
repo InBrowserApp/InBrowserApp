@@ -1,0 +1,23 @@
+{
+  "settings": "Intervalles",
+  "prep": "Préparation",
+  "work": "Effort",
+  "rest": "Repos",
+  "done": "Terminé",
+  "round": "Cycle",
+  "total": "Durée totale",
+  "remaining": "Temps restant",
+  "prepTime": "Préparation (s)",
+  "workTime": "Effort (s)",
+  "restTime": "Repos (s)",
+  "rounds": "Cycles",
+  "start": "Démarrer",
+  "pause": "Pause",
+  "resume": "Reprendre",
+  "again": "Recommencer",
+  "reset": "Réinitialiser",
+  "sound": "Signaux sonores",
+  "blocked": "Son indisponible. Vérifiez les réglages du navigateur ou réactivez le son.",
+  "range": "Saisissez un entier de {min} à {max}.",
+  "note": "Chaque cycle comprend un repos, même le dernier."
+}

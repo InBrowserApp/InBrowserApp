@@ -1,0 +1,23 @@
+{
+  "settings": "Selang",
+  "prep": "Bersedia",
+  "work": "Kerja",
+  "rest": "Rehat",
+  "done": "Selesai",
+  "round": "Pusingan",
+  "total": "Jumlah masa",
+  "remaining": "Masa berbaki",
+  "prepTime": "Persediaan (saat)",
+  "workTime": "Kerja (saat)",
+  "restTime": "Rehat (saat)",
+  "rounds": "Pusingan",
+  "start": "Mula",
+  "pause": "Jeda",
+  "resume": "Sambung",
+  "again": "Mula semula",
+  "reset": "Set semula",
+  "sound": "Isyarat bunyi",
+  "blocked": "Bunyi tidak tersedia. Semak tetapan pelayar atau cuba hidupkan bunyi semula.",
+  "range": "Masukkan nombor bulat dari {min} hingga {max}.",
+  "note": "Setiap pusingan termasuk rehat, termasuk yang terakhir."
+}

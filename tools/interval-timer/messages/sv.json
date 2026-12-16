@@ -1,0 +1,23 @@
+{
+  "settings": "Intervaller",
+  "prep": "Gör dig redo",
+  "work": "Arbete",
+  "rest": "Vila",
+  "done": "Klart",
+  "round": "Runda",
+  "total": "Total tid",
+  "remaining": "Återstående tid",
+  "prepTime": "Förberedelse (sek)",
+  "workTime": "Arbete (sek)",
+  "restTime": "Vila (sek)",
+  "rounds": "Rundor",
+  "start": "Starta",
+  "pause": "Pausa",
+  "resume": "Fortsätt",
+  "again": "Starta igen",
+  "reset": "Återställ",
+  "sound": "Ljudsignaler",
+  "blocked": "Ljud är inte tillgängligt. Kontrollera webbläsarens inställningar eller försök slå på ljudet igen.",
+  "range": "Ange ett heltal från {min} till {max}.",
+  "note": "Varje runda innehåller vila, även den sista."
+}

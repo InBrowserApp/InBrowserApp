@@ -2023,6 +2023,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "intel-hex-to-bin",
   },
   {
+    category: "time",
+    name: "Pemasa Selang",
+    slug: "interval-timer",
+  },
+  {
     category: "finance",
     name: "Penjana Invois dan Resit",
     slug: "invoice-receipt-generator",

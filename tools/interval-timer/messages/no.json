@@ -1,0 +1,23 @@
+{
+  "settings": "Intervaller",
+  "prep": "Gjør deg klar",
+  "work": "Arbeid",
+  "rest": "Hvile",
+  "done": "Fullført",
+  "round": "Runde",
+  "total": "Totaltid",
+  "remaining": "Tid igjen",
+  "prepTime": "Forberedelse (sek)",
+  "workTime": "Arbeid (sek)",
+  "restTime": "Hvile (sek)",
+  "rounds": "Runder",
+  "start": "Start",
+  "pause": "Pause",
+  "resume": "Fortsett",
+  "again": "Start på nytt",
+  "reset": "Tilbakestill",
+  "sound": "Lydsignaler",
+  "blocked": "Lyd er ikke tilgjengelig. Sjekk nettleserinnstillingene eller prøv å slå på lyd igjen.",
+  "range": "Skriv inn et heltall fra {min} til {max}.",
+  "note": "Hver runde inkluderer hvile, også den siste."
+}

@@ -1,0 +1,23 @@
+{
+  "settings": "Interval",
+  "prep": "Bersiap",
+  "work": "Kerja",
+  "rest": "Istirahat",
+  "done": "Selesai",
+  "round": "Ronde",
+  "total": "Total waktu",
+  "remaining": "Waktu tersisa",
+  "prepTime": "Persiapan (detik)",
+  "workTime": "Kerja (detik)",
+  "restTime": "Istirahat (detik)",
+  "rounds": "Ronde",
+  "start": "Mulai",
+  "pause": "Jeda",
+  "resume": "Lanjutkan",
+  "again": "Mulai lagi",
+  "reset": "Reset",
+  "sound": "Isyarat suara",
+  "blocked": "Suara tidak tersedia. Periksa pengaturan browser atau coba nyalakan suara lagi.",
+  "range": "Masukkan bilangan bulat dari {min} hingga {max}.",
+  "note": "Setiap ronde termasuk istirahat, termasuk ronde terakhir."
+}

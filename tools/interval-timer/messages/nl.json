@@ -1,0 +1,23 @@
+{
+  "settings": "Intervallen",
+  "prep": "Klaarmaken",
+  "work": "Werk",
+  "rest": "Rust",
+  "done": "Voltooid",
+  "round": "Ronde",
+  "total": "Totale tijd",
+  "remaining": "Resterende tijd",
+  "prepTime": "Voorbereiding (sec)",
+  "workTime": "Werk (sec)",
+  "restTime": "Rust (sec)",
+  "rounds": "Rondes",
+  "start": "Start",
+  "pause": "Pauze",
+  "resume": "Hervatten",
+  "again": "Opnieuw starten",
+  "reset": "Resetten",
+  "sound": "Geluidssignalen",
+  "blocked": "Geluid niet beschikbaar. Controleer je browserinstellingen of probeer geluid opnieuw in te schakelen.",
+  "range": "Voer een geheel getal van {min} tot {max} in.",
+  "note": "Elke ronde bevat rust, ook de laatste."
+}

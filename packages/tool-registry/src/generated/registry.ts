@@ -53406,6 +53406,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "interval-timer",
+    category: "time",
+    icon: "timer",
+    tags: [
+      "interval timer",
+      "workout timer",
+      "HIIT",
+      "Tabata",
+      "circuit training",
+      "round timer",
+      "work rest timer",
+      "repeating countdown",
+    ],
+    locales: {
+      ar: {
+        name: "مؤقت الفترات",
+        description:
+          "شغّل مؤقت فترات لتمارين HIIT أو تاباتا أو التدريب الدائري. حدد ثواني التمرين والراحة وكرر الجولات تلقائيًا مع إشارات صوتية اختيارية.",
+      },
+      de: {
+        name: "Intervalltimer",
+        description:
+          "Nutze einen Online-Intervalltimer für HIIT, Tabata oder Zirkeltraining. Stelle Belastungs- und Pausensekunden ein, wiederhole Runden automatisch und höre optionale Signaltöne.",
+      },
+      en: {
+        name: "Interval Timer",
+        description:
+          "Run an online interval timer for HIIT, Tabata or circuit training. Set work and rest seconds, repeat rounds automatically and hear optional sound cues.",
+      },
+      es: {
+        name: "Temporizador de intervalos",
+        description:
+          "Usa un temporizador de intervalos online para HIIT, Tabata o entrenamiento en circuito. Configura los segundos de trabajo y descanso, repite rondas automáticamente y activa señales sonoras opcionales.",
+      },
+      fr: {
+        name: "Minuteur à intervalles",
+        description:
+          "Utilisez un minuteur à intervalles en ligne pour le HIIT, le Tabata ou le circuit training. Réglez les secondes d’effort et de repos, répétez les cycles automatiquement et activez des signaux sonores facultatifs.",
+      },
+      he: {
+        name: "טיימר אינטרוולים",
+        description:
+          "הפעילו טיימר אינטרוולים ל־HIIT, טבטה או אימון תחנות. הגדירו שניות עבודה ומנוחה, חזרו על סבבים אוטומטית והפעילו צלילים לפי הצורך.",
+      },
+      hi: {
+        name: "इंटरवल टाइमर",
+        description:
+          "HIIT, टबाटा या सर्किट प्रशिक्षण के लिए ऑनलाइन इंटरवल टाइमर चलाएँ। काम और आराम के सेकंड तय करें, राउंड दोहराएँ और वैकल्पिक ध्वनि संकेत सुनें।",
+      },
+      id: {
+        name: "Timer Interval",
+        description:
+          "Jalankan timer interval online untuk HIIT, Tabata, atau latihan sirkuit. Atur detik kerja dan istirahat, ulangi ronde otomatis, dan gunakan isyarat suara opsional.",
+      },
+      it: {
+        name: "Timer a intervalli",
+        description:
+          "Usa un timer a intervalli online per HIIT, Tabata o allenamento a circuito. Imposta i secondi di lavoro e riposo, ripeti automaticamente i round e attiva segnali sonori facoltativi.",
+      },
+      ja: {
+        name: "インターバルタイマー",
+        description:
+          "HIIT、タバタ式、サーキットトレーニング用のオンラインタイマーです。運動と休憩の秒数を設定し、自動でラウンドを繰り返します。音声通知も選べます。",
+      },
+      ko: {
+        name: "인터벌 타이머",
+        description:
+          "HIIT, 타바타 또는 서킷 트레이닝을 위한 온라인 타이머입니다. 운동과 휴식 시간을 초 단위로 설정해 라운드를 자동 반복하고 선택적으로 소리 알림을 받으세요.",
+      },
+      ms: {
+        name: "Pemasa Selang",
+        description:
+          "Jalankan pemasa selang dalam talian untuk HIIT, Tabata atau latihan litar. Tetapkan saat kerja dan rehat, ulang pusingan secara automatik dan gunakan isyarat bunyi pilihan.",
+      },
+      nl: {
+        name: "Intervaltimer",
+        description:
+          "Gebruik een online intervaltimer voor HIIT, Tabata of circuittraining. Stel werk- en rustseconden in, herhaal rondes automatisch en gebruik optionele geluidssignalen.",
+      },
+      no: {
+        name: "Intervalltimer",
+        description:
+          "Bruk en intervalltimer på nett til HIIT, Tabata eller sirkeltrening. Still inn arbeids- og hvilesekunder, gjenta runder automatisk og bruk valgfrie lydsignaler.",
+      },
+      pl: {
+        name: "Timer interwałowy",
+        description:
+          "Uruchom timer interwałowy online do HIIT, Tabaty lub treningu obwodowego. Ustaw sekundy pracy i odpoczynku, automatycznie powtarzaj rundy i korzystaj z opcjonalnych sygnałów dźwiękowych.",
+      },
+      pt: {
+        name: "Temporizador de intervalos",
+        description:
+          "Use um temporizador de intervalos online para HIIT, Tabata ou treino em circuito. Defina os segundos de exercício e descanso, repita rodadas automaticamente e ative sinais sonoros opcionais.",
+      },
+      ru: {
+        name: "Интервальный таймер",
+        description:
+          "Используйте онлайн-таймер интервалов для HIIT, табаты или круговой тренировки. Установите секунды работы и отдыха, автоматически повторяйте раунды и включайте звуковые сигналы по желанию.",
+      },
+      sv: {
+        name: "Intervalltimer",
+        description:
+          "Använd en intervalltimer online för HIIT, Tabata eller cirkelträning. Ställ in arbets- och vilosekunder, upprepa rundor automatiskt och använd valfria ljudsignaler.",
+      },
+      th: {
+        name: "ตัวจับเวลาอินเทอร์วัล",
+        description:
+          "ใช้ตัวจับเวลาออนไลน์สำหรับ HIIT, Tabata หรือการฝึกแบบวงจร ตั้งวินาทีทำงานและพัก ทำซ้ำรอบอัตโนมัติและเลือกเปิดเสียงเตือนได้",
+      },
+      tr: {
+        name: "Aralıklı Zamanlayıcı",
+        description:
+          "HIIT, Tabata veya devre antrenmanı için çevrimiçi aralıklı zamanlayıcı kullanın. Çalışma ve dinlenme saniyelerini ayarlayın, turları otomatik tekrarlayın ve isteğe bağlı sesli uyarıları duyun.",
+      },
+      vi: {
+        name: "Đồng hồ hẹn giờ ngắt quãng",
+        description:
+          "Dùng đồng hồ trực tuyến cho HIIT, Tabata hoặc tập theo vòng. Đặt số giây tập và nghỉ, tự động lặp các vòng và tùy chọn bật âm báo.",
+      },
+      "zh-CN": {
+        name: "间歇计时器",
+        description:
+          "在线计时 HIIT、Tabata 或循环训练。设置训练和休息秒数，自动重复多轮，并可开启声音提示。",
+      },
+      "zh-TW": {
+        name: "間歇計時器",
+        description:
+          "在線上計時 HIIT、Tabata 或循環訓練。設定訓練和休息秒數，自動重複多輪，並可開啟聲音提示。",
+      },
+    },
+    relatedGroups: ["timers"],
+    relatedTools: ["timer", "stopwatch", "pomodoro-timer", "metronome"],
+  },
+  {
     slug: "invoice-receipt-generator",
     category: "finance",
     secondaryCategories: ["document"],
@@ -174211,6 +174345,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "binary-file-comparison",
       "file-checksum-verifier",
     ],
+  },
+  "interval-timer": {
+    slug: "interval-timer",
+    category: "time",
+    icon: "timer",
+    tags: [
+      "interval timer",
+      "workout timer",
+      "HIIT",
+      "Tabata",
+      "circuit training",
+      "round timer",
+      "work rest timer",
+      "repeating countdown",
+    ],
+    locales: {
+      ar: {
+        name: "مؤقت الفترات",
+        description:
+          "شغّل مؤقت فترات لتمارين HIIT أو تاباتا أو التدريب الدائري. حدد ثواني التمرين والراحة وكرر الجولات تلقائيًا مع إشارات صوتية اختيارية.",
+      },
+      de: {
+        name: "Intervalltimer",
+        description:
+          "Nutze einen Online-Intervalltimer für HIIT, Tabata oder Zirkeltraining. Stelle Belastungs- und Pausensekunden ein, wiederhole Runden automatisch und höre optionale Signaltöne.",
+      },
+      en: {
+        name: "Interval Timer",
+        description:
+          "Run an online interval timer for HIIT, Tabata or circuit training. Set work and rest seconds, repeat rounds automatically and hear optional sound cues.",
+      },
+      es: {
+        name: "Temporizador de intervalos",
+        description:
+          "Usa un temporizador de intervalos online para HIIT, Tabata o entrenamiento en circuito. Configura los segundos de trabajo y descanso, repite rondas automáticamente y activa señales sonoras opcionales.",
+      },
+      fr: {
+        name: "Minuteur à intervalles",
+        description:
+          "Utilisez un minuteur à intervalles en ligne pour le HIIT, le Tabata ou le circuit training. Réglez les secondes d’effort et de repos, répétez les cycles automatiquement et activez des signaux sonores facultatifs.",
+      },
+      he: {
+        name: "טיימר אינטרוולים",
+        description:
+          "הפעילו טיימר אינטרוולים ל־HIIT, טבטה או אימון תחנות. הגדירו שניות עבודה ומנוחה, חזרו על סבבים אוטומטית והפעילו צלילים לפי הצורך.",
+      },
+      hi: {
+        name: "इंटरवल टाइमर",
+        description:
+          "HIIT, टबाटा या सर्किट प्रशिक्षण के लिए ऑनलाइन इंटरवल टाइमर चलाएँ। काम और आराम के सेकंड तय करें, राउंड दोहराएँ और वैकल्पिक ध्वनि संकेत सुनें।",
+      },
+      id: {
+        name: "Timer Interval",
+        description:
+          "Jalankan timer interval online untuk HIIT, Tabata, atau latihan sirkuit. Atur detik kerja dan istirahat, ulangi ronde otomatis, dan gunakan isyarat suara opsional.",
+      },
+      it: {
+        name: "Timer a intervalli",
+        description:
+          "Usa un timer a intervalli online per HIIT, Tabata o allenamento a circuito. Imposta i secondi di lavoro e riposo, ripeti automaticamente i round e attiva segnali sonori facoltativi.",
+      },
+      ja: {
+        name: "インターバルタイマー",
+        description:
+          "HIIT、タバタ式、サーキットトレーニング用のオンラインタイマーです。運動と休憩の秒数を設定し、自動でラウンドを繰り返します。音声通知も選べます。",
+      },
+      ko: {
+        name: "인터벌 타이머",
+        description:
+          "HIIT, 타바타 또는 서킷 트레이닝을 위한 온라인 타이머입니다. 운동과 휴식 시간을 초 단위로 설정해 라운드를 자동 반복하고 선택적으로 소리 알림을 받으세요.",
+      },
+      ms: {
+        name: "Pemasa Selang",
+        description:
+          "Jalankan pemasa selang dalam talian untuk HIIT, Tabata atau latihan litar. Tetapkan saat kerja dan rehat, ulang pusingan secara automatik dan gunakan isyarat bunyi pilihan.",
+      },
+      nl: {
+        name: "Intervaltimer",
+        description:
+          "Gebruik een online intervaltimer voor HIIT, Tabata of circuittraining. Stel werk- en rustseconden in, herhaal rondes automatisch en gebruik optionele geluidssignalen.",
+      },
+      no: {
+        name: "Intervalltimer",
+        description:
+          "Bruk en intervalltimer på nett til HIIT, Tabata eller sirkeltrening. Still inn arbeids- og hvilesekunder, gjenta runder automatisk og bruk valgfrie lydsignaler.",
+      },
+      pl: {
+        name: "Timer interwałowy",
+        description:
+          "Uruchom timer interwałowy online do HIIT, Tabaty lub treningu obwodowego. Ustaw sekundy pracy i odpoczynku, automatycznie powtarzaj rundy i korzystaj z opcjonalnych sygnałów dźwiękowych.",
+      },
+      pt: {
+        name: "Temporizador de intervalos",
+        description:
+          "Use um temporizador de intervalos online para HIIT, Tabata ou treino em circuito. Defina os segundos de exercício e descanso, repita rodadas automaticamente e ative sinais sonoros opcionais.",
+      },
+      ru: {
+        name: "Интервальный таймер",
+        description:
+          "Используйте онлайн-таймер интервалов для HIIT, табаты или круговой тренировки. Установите секунды работы и отдыха, автоматически повторяйте раунды и включайте звуковые сигналы по желанию.",
+      },
+      sv: {
+        name: "Intervalltimer",
+        description:
+          "Använd en intervalltimer online för HIIT, Tabata eller cirkelträning. Ställ in arbets- och vilosekunder, upprepa rundor automatiskt och använd valfria ljudsignaler.",
+      },
+      th: {
+        name: "ตัวจับเวลาอินเทอร์วัล",
+        description:
+          "ใช้ตัวจับเวลาออนไลน์สำหรับ HIIT, Tabata หรือการฝึกแบบวงจร ตั้งวินาทีทำงานและพัก ทำซ้ำรอบอัตโนมัติและเลือกเปิดเสียงเตือนได้",
+      },
+      tr: {
+        name: "Aralıklı Zamanlayıcı",
+        description:
+          "HIIT, Tabata veya devre antrenmanı için çevrimiçi aralıklı zamanlayıcı kullanın. Çalışma ve dinlenme saniyelerini ayarlayın, turları otomatik tekrarlayın ve isteğe bağlı sesli uyarıları duyun.",
+      },
+      vi: {
+        name: "Đồng hồ hẹn giờ ngắt quãng",
+        description:
+          "Dùng đồng hồ trực tuyến cho HIIT, Tabata hoặc tập theo vòng. Đặt số giây tập và nghỉ, tự động lặp các vòng và tùy chọn bật âm báo.",
+      },
+      "zh-CN": {
+        name: "间歇计时器",
+        description:
+          "在线计时 HIIT、Tabata 或循环训练。设置训练和休息秒数，自动重复多轮，并可开启声音提示。",
+      },
+      "zh-TW": {
+        name: "間歇計時器",
+        description:
+          "在線上計時 HIIT、Tabata 或循環訓練。設定訓練和休息秒數，自動重複多輪，並可開啟聲音提示。",
+      },
+    },
+    relatedGroups: ["timers"],
+    relatedTools: ["timer", "stopwatch", "pomodoro-timer", "metronome"],
   },
   "invoice-receipt-generator": {
     slug: "invoice-receipt-generator",

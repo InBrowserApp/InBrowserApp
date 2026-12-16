@@ -1,0 +1,23 @@
+{
+  "settings": "Intervalle",
+  "prep": "Bereitmachen",
+  "work": "Belastung",
+  "rest": "Pause",
+  "done": "Abgeschlossen",
+  "round": "Runde",
+  "total": "Gesamtzeit",
+  "remaining": "Verbleibende Zeit",
+  "prepTime": "Vorbereitung (Sek.)",
+  "workTime": "Belastung (Sek.)",
+  "restTime": "Pause (Sek.)",
+  "rounds": "Runden",
+  "start": "Start",
+  "pause": "Pause",
+  "resume": "Fortsetzen",
+  "again": "Erneut starten",
+  "reset": "Zurücksetzen",
+  "sound": "Signaltöne",
+  "blocked": "Ton nicht verfügbar. Prüfe die Browsereinstellungen oder versuche, den Ton erneut einzuschalten.",
+  "range": "Gib eine ganze Zahl von {min} bis {max} ein.",
+  "note": "Jede Runde enthält eine Pause, auch die letzte."
+}

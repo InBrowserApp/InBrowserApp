@@ -1,0 +1,23 @@
+{
+  "settings": "Aralıklar",
+  "prep": "Hazırlanın",
+  "work": "Çalışma",
+  "rest": "Dinlenme",
+  "done": "Tamamlandı",
+  "round": "Tur",
+  "total": "Toplam süre",
+  "remaining": "Kalan süre",
+  "prepTime": "Hazırlık (sn)",
+  "workTime": "Çalışma (sn)",
+  "restTime": "Dinlenme (sn)",
+  "rounds": "Tur sayısı",
+  "start": "Başlat",
+  "pause": "Duraklat",
+  "resume": "Devam et",
+  "again": "Yeniden başlat",
+  "reset": "Sıfırla",
+  "sound": "Sesli uyarılar",
+  "blocked": "Ses kullanılamıyor. Tarayıcı ayarlarınızı kontrol edin veya sesi yeniden açmayı deneyin.",
+  "range": "{min} ile {max} arasında bir tam sayı girin.",
+  "note": "Son tur dahil her tur dinlenme içerir."
+}

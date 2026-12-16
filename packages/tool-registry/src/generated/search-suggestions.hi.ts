@@ -2023,6 +2023,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "intel-hex-to-bin",
   },
   {
+    category: "time",
+    name: "इंटरवल टाइमर",
+    slug: "interval-timer",
+  },
+  {
     category: "finance",
     name: "इनवॉइस और रसीद जनरेटर",
     slug: "invoice-receipt-generator",

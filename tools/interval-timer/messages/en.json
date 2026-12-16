@@ -1,0 +1,23 @@
+{
+  "settings": "Intervals",
+  "prep": "Get ready",
+  "work": "Work",
+  "rest": "Rest",
+  "done": "Complete",
+  "round": "Round",
+  "total": "Total time",
+  "remaining": "Time left",
+  "prepTime": "Preparation (sec)",
+  "workTime": "Work (sec)",
+  "restTime": "Rest (sec)",
+  "rounds": "Rounds",
+  "start": "Start",
+  "pause": "Pause",
+  "resume": "Resume",
+  "again": "Start again",
+  "reset": "Reset",
+  "sound": "Sound cues",
+  "blocked": "Sound unavailable. Check your browser settings or try turning sound on again.",
+  "range": "Enter a whole number from {min} to {max}.",
+  "note": "Each round includes rest, even the last one."
+}

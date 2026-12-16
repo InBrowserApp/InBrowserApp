@@ -2023,6 +2023,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "intel-hex-to-bin",
   },
   {
+    category: "time",
+    name: "Temporizador de intervalos",
+    slug: "interval-timer",
+  },
+  {
     category: "finance",
     name: "Gerador de faturas e recibos",
     slug: "invoice-receipt-generator",
