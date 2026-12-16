@@ -1026,6 +1026,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/transparent-image-trimmer/page"),
   "tuck-end-box-dieline-generator": () =>
     import("@tool/tuck-end-box-dieline-generator/page"),
+  "typing-speed-test": () => import("@tool/typing-speed-test/page"),
   "typst-to-pdf-converter": () => import("@tool/typst-to-pdf-converter/page"),
   "typst-viewer": () => import("@tool/typst-viewer/page"),
   "ulid-generator": () => import("@tool/ulid-generator/page"),

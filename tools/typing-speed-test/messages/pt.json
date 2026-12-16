@@ -1,0 +1,18 @@
+{
+  "passages": [
+    "Quando chegamos à estação, a chuva tinha parado. Compramos chá e vimos o trem da manhã passar devagar pela ponte.",
+    "A padaria da esquina abre cedo. Aos sábados compro pão quentinho e volto para casa para tomar café com muita calma.",
+    "Um pequeno barco de madeira passou pelo muro de pedra. Da trilha vimos uma pipa vermelha acima das árvores altas."
+  ],
+  "prompt": "Digite o texto abaixo. O tempo começa quando você começa a digitar.",
+  "label": "Sua digitação",
+  "placeholder": "Comece a digitar aqui…",
+  "blocked": "Digite o texto você mesmo. Colar e arrastar texto estão desativados.",
+  "elapsed": "Tempo",
+  "seconds": "s",
+  "accuracy": "Precisão",
+  "progress": "Caracteres",
+  "finished": "Teste concluído",
+  "retry": "Tentar novamente",
+  "next": "Próximo texto"
+}

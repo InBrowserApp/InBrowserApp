@@ -1,0 +1,18 @@
+{
+  "passages": [
+    "Pagi ini kami berjalan ke taman dekat rumah. Udara masih sejuk dan beberapa burung bernyanyi di atas pohon yang tinggi.",
+    "Toko buku di ujung jalan buka sejak pagi. Saya memilih buku baru lalu duduk di dekat jendela untuk membaca dengan tenang.",
+    "Setelah hujan reda, kami menyusuri jalan di tepi sungai. Langit menjadi cerah dan anak anak mulai bermain di halaman."
+  ],
+  "prompt": "Ketik teks di bawah ini. Waktu dimulai saat Anda mulai mengetik.",
+  "label": "Ketikan Anda",
+  "placeholder": "Mulai mengetik di sini…",
+  "blocked": "Ketik sendiri teksnya. Tempel dan seret dinonaktifkan.",
+  "elapsed": "Waktu",
+  "seconds": "dtk",
+  "accuracy": "Akurasi",
+  "progress": "Karakter",
+  "finished": "Tes selesai",
+  "retry": "Coba lagi",
+  "next": "Teks berikutnya"
+}

@@ -1,0 +1,18 @@
+{
+  "passages": [
+    "Mała piekarnia otwiera się wcześnie rano. Zapach ciepłego chleba płynie ulicą, a pierwsi klienci przychodzą po śniadanie.",
+    "Po deszczu idziemy razem na stację. Na starym moście zatrzymujemy się i patrzymy, jak czerwony ptak leci ponad drzewami.",
+    "W ogrodzie rosną pomidory i świeże zioła. Wieczorem zbieramy kilka liści i wspólnie gotujemy ciepłą zupę w małej kuchni."
+  ],
+  "prompt": "Przepisz poniższy tekst. Czas zaczyna biec, gdy zaczniesz pisać.",
+  "label": "Twój tekst",
+  "placeholder": "Zacznij pisać tutaj…",
+  "blocked": "Wpisz tekst samodzielnie. Wklejanie i upuszczanie są wyłączone.",
+  "elapsed": "Czas",
+  "seconds": "s",
+  "accuracy": "Dokładność",
+  "progress": "Znaki",
+  "finished": "Test zakończony",
+  "retry": "Spróbuj ponownie",
+  "next": "Następny tekst"
+}

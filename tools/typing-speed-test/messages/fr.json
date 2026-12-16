@@ -1,0 +1,18 @@
+{
+  "passages": [
+    "En arrivant à la gare, la pluie avait cessé. Nous avons pris un thé et regardé le train du matin traverser le pont.",
+    "La boulangerie du quartier ouvre tôt. Le samedi, je prends du pain chaud et je rentre à la maison pour déjeuner.",
+    "Un petit bateau en bois longeait le vieux mur. Du chemin, nous avons vu un cerf-volant rouge au-dessus des arbres."
+  ],
+  "prompt": "Tapez le texte ci-dessous. Le chronomètre démarre dès que vous commencez.",
+  "label": "Votre saisie",
+  "placeholder": "Commencez à taper ici…",
+  "blocked": "Tapez le texte vous-même. Le collage et le dépôt de texte sont désactivés.",
+  "elapsed": "Temps",
+  "seconds": "s",
+  "accuracy": "Précision",
+  "progress": "Caractères",
+  "finished": "Test terminé",
+  "retry": "Réessayer",
+  "next": "Texte suivant"
+}

@@ -1,0 +1,18 @@
+{
+  "passages": [
+    "By the time we reached the station, the rain had stopped. We bought two cups of tea and watched the morning train roll slowly across the bridge.",
+    "The bakery on the corner opens early. On Saturday mornings I follow the smell of warm bread down the street and bring home a loaf for breakfast.",
+    "A small wooden boat drifted past the old stone wall. From the path above the river we could see a red kite rising over the trees."
+  ],
+  "prompt": "Type the passage below. The timer starts when you begin typing.",
+  "label": "Your typing",
+  "placeholder": "Start typing here…",
+  "blocked": "Type the text yourself. Pasting and dropping text are disabled.",
+  "elapsed": "Time",
+  "seconds": "s",
+  "accuracy": "Accuracy",
+  "progress": "Characters",
+  "finished": "Test complete",
+  "retry": "Try again",
+  "next": "Next passage"
+}

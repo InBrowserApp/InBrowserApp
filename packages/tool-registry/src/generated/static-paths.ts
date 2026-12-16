@@ -75626,6 +75626,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "typing-speed-test",
+    language: "ar",
+  },
+  {
+    slug: "typing-speed-test",
+    language: "de",
+  },
+  {
+    slug: "typing-speed-test",
+    language: "en",
+  },
+  {
+    slug: "typing-speed-test",
+    language: "es",
+  },
+  {
+    slug: "typing-speed-test",
+    language: "fr",
+  },
+  {
+    slug: "typing-speed-test",
+    language: "he",
+  },
+  {
+    slug: "typing-speed-test",
+    language: "hi",
+  },
+  {
+    slug: "typing-speed-test",
+    language: "id",
+  },
+  {
+    slug: "typing-speed-test",
+    language: "it",
+  },
+  {
+    slug: "typing-speed-test",
+    language: "ja",
+  },
+  {
+    slug: "typing-speed-test",
+    language: "ko",
+  },
+  {
+    slug: "typing-speed-test",
+    language: "ms",
+  },
+  {
+    slug: "typing-speed-test",
+    language: "nl",
+  },
+  {
+    slug: "typing-speed-test",
+    language: "no",
+  },
+  {
+    slug: "typing-speed-test",
+    language: "pl",
+  },
+  {
+    slug: "typing-speed-test",
+    language: "pt",
+  },
+  {
+    slug: "typing-speed-test",
+    language: "ru",
+  },
+  {
+    slug: "typing-speed-test",
+    language: "sv",
+  },
+  {
+    slug: "typing-speed-test",
+    language: "th",
+  },
+  {
+    slug: "typing-speed-test",
+    language: "tr",
+  },
+  {
+    slug: "typing-speed-test",
+    language: "vi",
+  },
+  {
+    slug: "typing-speed-test",
+    language: "zh-CN",
+  },
+  {
+    slug: "typing-speed-test",
+    language: "zh-TW",
+  },
+  {
     slug: "typst-to-pdf-converter",
     language: "ar",
   },

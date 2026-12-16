@@ -108581,6 +108581,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "typing-speed-test",
+    category: "text",
+    secondaryCategories: ["device"],
+    icon: "keyboard",
+    tags: [
+      "typing speed test",
+      "typing practice",
+      "WPM",
+      "CPM",
+      "words per minute",
+      "typing accuracy",
+      "touch typing",
+      "keyboard",
+    ],
+    locales: {
+      ar: {
+        name: "اختبار سرعة الكتابة",
+        description:
+          "اختبر سرعة كتابتك بنص قصير. اعرض الدقة والكلمات في الدقيقة (WPM) والمحارف الصحيحة في الدقيقة (CPM)، ثم جرّب نصًا آخر.",
+      },
+      de: {
+        name: "Tipptest",
+        description:
+          "Teste deine Tippgeschwindigkeit mit kurzen Texten. Prüfe, wie genau du tippst und wie viele Wörter (WPM) und Zeichen (CPM) du pro Minute schaffst.",
+      },
+      en: {
+        name: "Typing Speed Test",
+        description:
+          "Test your typing speed with a short passage. Check accuracy, words per minute (WPM) and correct characters per minute (CPM), then try another text.",
+      },
+      es: {
+        name: "Test de velocidad de escritura",
+        description:
+          "Mide tu velocidad de escritura con un texto breve. Consulta la precisión, las palabras por minuto (WPM) y los caracteres correctos por minuto (CPM), y prueba otro texto.",
+      },
+      fr: {
+        name: "Test de vitesse de frappe",
+        description:
+          "Testez votre vitesse de frappe avec un court texte. Consultez la précision, les mots par minute (WPM) et les caractères corrects par minute (CPM), puis essayez un autre texte.",
+      },
+      he: {
+        name: "מבחן מהירות הקלדה",
+        description:
+          "בדקו את מהירות ההקלדה בטקסט קצר. הציגו דיוק, מילים בדקה (WPM) ותווים נכונים בדקה (CPM), ונסו טקסט נוסף.",
+      },
+      hi: {
+        name: "टाइपिंग स्पीड टेस्ट",
+        description:
+          "छोटे अनुच्छेद से टाइपिंग की गति जाँचें। शुद्धता, शब्द प्रति मिनट (WPM) और सही वर्ण प्रति मिनट (CPM) देखें, फिर दूसरा पाठ आज़माएँ।",
+      },
+      id: {
+        name: "Tes Kecepatan Mengetik",
+        description:
+          "Uji kecepatan mengetik dengan teks pendek. Lihat akurasi, kata per menit (WPM), dan karakter benar per menit (CPM), lalu coba teks lain.",
+      },
+      it: {
+        name: "Test di velocità di battitura",
+        description:
+          "Misura la velocità di battitura con un breve testo. Controlla precisione, parole al minuto (WPM) e caratteri corretti al minuto (CPM), poi prova un altro testo.",
+      },
+      ja: {
+        name: "タイピング速度テスト",
+        description:
+          "短い文章でタイピング速度を測り、正確率、1分あたりの単語数（WPM）、正しく入力した文字数（CPM）を確認します。",
+      },
+      ko: {
+        name: "타자 속도 테스트",
+        description:
+          "짧은 글로 타자 속도를 측정하고 정확도, 분당 단어 수(WPM), 분당 올바른 문자 수(CPM)를 확인한 뒤 다른 글에 도전하세요.",
+      },
+      ms: {
+        name: "Ujian Kelajuan Menaip",
+        description:
+          "Uji kelajuan menaip dengan petikan pendek. Lihat ketepatan, perkataan seminit (WPM) dan aksara betul seminit (CPM), kemudian cuba teks lain.",
+      },
+      nl: {
+        name: "Typsnelheidstest",
+        description:
+          "Test je typsnelheid met een korte tekst. Bekijk nauwkeurigheid, woorden per minuut (WPM) en correcte tekens per minuut (CPM) en probeer een andere tekst.",
+      },
+      no: {
+        name: "Test skrivehastighet",
+        description:
+          "Test skrivehastigheten med en kort tekst. Se nøyaktighet, ord per minutt (WPM) og riktige tegn per minutt (CPM), og prøv en annen tekst.",
+      },
+      pl: {
+        name: "Test szybkości pisania",
+        description:
+          "Sprawdź szybkość pisania na krótkim tekście. Zobacz dokładność, słowa na minutę (WPM) i poprawne znaki na minutę (CPM), a potem wypróbuj inny tekst.",
+      },
+      pt: {
+        name: "Teste de velocidade de digitação",
+        description:
+          "Teste sua velocidade de digitação com um texto curto. Confira a precisão, palavras por minuto (WPM) e caracteres corretos por minuto (CPM), depois tente outro texto.",
+      },
+      ru: {
+        name: "Тест скорости печати",
+        description:
+          "Проверьте скорость печати на коротком тексте. Узнайте точность, число слов в минуту (WPM) и правильных символов в минуту (CPM), затем попробуйте другой текст.",
+      },
+      sv: {
+        name: "Testa skrivhastighet",
+        description:
+          "Testa din skrivhastighet med en kort text. Se noggrannhet, ord per minut (WPM) och korrekta tecken per minut (CPM) och prova en annan text.",
+      },
+      th: {
+        name: "ทดสอบความเร็วในการพิมพ์",
+        description:
+          "ทดสอบความเร็วด้วยข้อความสั้น ดูความแม่นยำ จำนวนคำต่อนาที (WPM) และอักขระที่ถูกต้องต่อนาที (CPM) แล้วลองข้อความอื่น",
+      },
+      tr: {
+        name: "Yazma Hızı Testi",
+        description:
+          "Kısa bir metinle yazma hızınızı ölçün. Doğruluğu, dakikadaki kelimeyi (WPM) ve doğru karakteri (CPM) görün, ardından başka bir metin deneyin.",
+      },
+      vi: {
+        name: "Kiểm tra tốc độ gõ",
+        description:
+          "Kiểm tra tốc độ gõ bằng một đoạn ngắn. Xem độ chính xác, số từ mỗi phút (WPM) và số ký tự đúng mỗi phút (CPM), rồi thử đoạn khác.",
+      },
+      "zh-CN": {
+        name: "打字速度测试",
+        description:
+          "通过一段短文测试打字速度，查看准确率、每分钟字数（WPM）和每分钟正确字符数（CPM），还可以换一段再试。",
+      },
+      "zh-TW": {
+        name: "打字速度測試",
+        description:
+          "透過一段短文測試打字速度，查看準確率、每分鐘字數（WPM）和每分鐘正確字元數（CPM），還可以換一段再試。",
+      },
+    },
+    relatedGroups: ["input-device-tests"],
+    relatedTools: ["keyboard-tester", "reaction-time-test", "text-statistics"],
+  },
+  {
     slug: "typst-to-pdf-converter",
     category: "document",
     secondaryCategories: ["pdf"],
@@ -228842,6 +228977,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "printer-test-page-generator",
       "pdf-viewer",
     ],
+  },
+  "typing-speed-test": {
+    slug: "typing-speed-test",
+    category: "text",
+    secondaryCategories: ["device"],
+    icon: "keyboard",
+    tags: [
+      "typing speed test",
+      "typing practice",
+      "WPM",
+      "CPM",
+      "words per minute",
+      "typing accuracy",
+      "touch typing",
+      "keyboard",
+    ],
+    locales: {
+      ar: {
+        name: "اختبار سرعة الكتابة",
+        description:
+          "اختبر سرعة كتابتك بنص قصير. اعرض الدقة والكلمات في الدقيقة (WPM) والمحارف الصحيحة في الدقيقة (CPM)، ثم جرّب نصًا آخر.",
+      },
+      de: {
+        name: "Tipptest",
+        description:
+          "Teste deine Tippgeschwindigkeit mit kurzen Texten. Prüfe, wie genau du tippst und wie viele Wörter (WPM) und Zeichen (CPM) du pro Minute schaffst.",
+      },
+      en: {
+        name: "Typing Speed Test",
+        description:
+          "Test your typing speed with a short passage. Check accuracy, words per minute (WPM) and correct characters per minute (CPM), then try another text.",
+      },
+      es: {
+        name: "Test de velocidad de escritura",
+        description:
+          "Mide tu velocidad de escritura con un texto breve. Consulta la precisión, las palabras por minuto (WPM) y los caracteres correctos por minuto (CPM), y prueba otro texto.",
+      },
+      fr: {
+        name: "Test de vitesse de frappe",
+        description:
+          "Testez votre vitesse de frappe avec un court texte. Consultez la précision, les mots par minute (WPM) et les caractères corrects par minute (CPM), puis essayez un autre texte.",
+      },
+      he: {
+        name: "מבחן מהירות הקלדה",
+        description:
+          "בדקו את מהירות ההקלדה בטקסט קצר. הציגו דיוק, מילים בדקה (WPM) ותווים נכונים בדקה (CPM), ונסו טקסט נוסף.",
+      },
+      hi: {
+        name: "टाइपिंग स्पीड टेस्ट",
+        description:
+          "छोटे अनुच्छेद से टाइपिंग की गति जाँचें। शुद्धता, शब्द प्रति मिनट (WPM) और सही वर्ण प्रति मिनट (CPM) देखें, फिर दूसरा पाठ आज़माएँ।",
+      },
+      id: {
+        name: "Tes Kecepatan Mengetik",
+        description:
+          "Uji kecepatan mengetik dengan teks pendek. Lihat akurasi, kata per menit (WPM), dan karakter benar per menit (CPM), lalu coba teks lain.",
+      },
+      it: {
+        name: "Test di velocità di battitura",
+        description:
+          "Misura la velocità di battitura con un breve testo. Controlla precisione, parole al minuto (WPM) e caratteri corretti al minuto (CPM), poi prova un altro testo.",
+      },
+      ja: {
+        name: "タイピング速度テスト",
+        description:
+          "短い文章でタイピング速度を測り、正確率、1分あたりの単語数（WPM）、正しく入力した文字数（CPM）を確認します。",
+      },
+      ko: {
+        name: "타자 속도 테스트",
+        description:
+          "짧은 글로 타자 속도를 측정하고 정확도, 분당 단어 수(WPM), 분당 올바른 문자 수(CPM)를 확인한 뒤 다른 글에 도전하세요.",
+      },
+      ms: {
+        name: "Ujian Kelajuan Menaip",
+        description:
+          "Uji kelajuan menaip dengan petikan pendek. Lihat ketepatan, perkataan seminit (WPM) dan aksara betul seminit (CPM), kemudian cuba teks lain.",
+      },
+      nl: {
+        name: "Typsnelheidstest",
+        description:
+          "Test je typsnelheid met een korte tekst. Bekijk nauwkeurigheid, woorden per minuut (WPM) en correcte tekens per minuut (CPM) en probeer een andere tekst.",
+      },
+      no: {
+        name: "Test skrivehastighet",
+        description:
+          "Test skrivehastigheten med en kort tekst. Se nøyaktighet, ord per minutt (WPM) og riktige tegn per minutt (CPM), og prøv en annen tekst.",
+      },
+      pl: {
+        name: "Test szybkości pisania",
+        description:
+          "Sprawdź szybkość pisania na krótkim tekście. Zobacz dokładność, słowa na minutę (WPM) i poprawne znaki na minutę (CPM), a potem wypróbuj inny tekst.",
+      },
+      pt: {
+        name: "Teste de velocidade de digitação",
+        description:
+          "Teste sua velocidade de digitação com um texto curto. Confira a precisão, palavras por minuto (WPM) e caracteres corretos por minuto (CPM), depois tente outro texto.",
+      },
+      ru: {
+        name: "Тест скорости печати",
+        description:
+          "Проверьте скорость печати на коротком тексте. Узнайте точность, число слов в минуту (WPM) и правильных символов в минуту (CPM), затем попробуйте другой текст.",
+      },
+      sv: {
+        name: "Testa skrivhastighet",
+        description:
+          "Testa din skrivhastighet med en kort text. Se noggrannhet, ord per minut (WPM) och korrekta tecken per minut (CPM) och prova en annan text.",
+      },
+      th: {
+        name: "ทดสอบความเร็วในการพิมพ์",
+        description:
+          "ทดสอบความเร็วด้วยข้อความสั้น ดูความแม่นยำ จำนวนคำต่อนาที (WPM) และอักขระที่ถูกต้องต่อนาที (CPM) แล้วลองข้อความอื่น",
+      },
+      tr: {
+        name: "Yazma Hızı Testi",
+        description:
+          "Kısa bir metinle yazma hızınızı ölçün. Doğruluğu, dakikadaki kelimeyi (WPM) ve doğru karakteri (CPM) görün, ardından başka bir metin deneyin.",
+      },
+      vi: {
+        name: "Kiểm tra tốc độ gõ",
+        description:
+          "Kiểm tra tốc độ gõ bằng một đoạn ngắn. Xem độ chính xác, số từ mỗi phút (WPM) và số ký tự đúng mỗi phút (CPM), rồi thử đoạn khác.",
+      },
+      "zh-CN": {
+        name: "打字速度测试",
+        description:
+          "通过一段短文测试打字速度，查看准确率、每分钟字数（WPM）和每分钟正确字符数（CPM），还可以换一段再试。",
+      },
+      "zh-TW": {
+        name: "打字速度測試",
+        description:
+          "透過一段短文測試打字速度，查看準確率、每分鐘字數（WPM）和每分鐘正確字元數（CPM），還可以換一段再試。",
+      },
+    },
+    relatedGroups: ["input-device-tests"],
+    relatedTools: ["keyboard-tester", "reaction-time-test", "text-statistics"],
   },
   "typst-to-pdf-converter": {
     slug: "typst-to-pdf-converter",

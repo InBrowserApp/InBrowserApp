@@ -1,0 +1,18 @@
+{
+  "passages": [
+    "Al llegar a la estación, dejó de llover. Compramos dos tazas de té y vimos pasar el tren de la mañana por el puente.",
+    "La panadería de la esquina abre temprano. Los sábados compro pan recién hecho y vuelvo a casa para desayunar con mi familia.",
+    "Un pequeño barco de madera pasó junto al muro de piedra. Desde el camino vimos una cometa roja sobre los árboles."
+  ],
+  "prompt": "Escribe el texto de abajo. El tiempo empieza cuando comienzas a escribir.",
+  "label": "Tu escritura",
+  "placeholder": "Empieza a escribir aquí…",
+  "blocked": "Escribe el texto tú mismo. No se puede pegar ni arrastrar texto.",
+  "elapsed": "Tiempo",
+  "seconds": "s",
+  "accuracy": "Precisión",
+  "progress": "Caracteres",
+  "finished": "Test completado",
+  "retry": "Intentar de nuevo",
+  "next": "Siguiente texto"
+}

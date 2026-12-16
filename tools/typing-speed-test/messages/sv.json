@@ -1,0 +1,18 @@
+{
+  "passages": [
+    "Det lilla bageriet öppnar tidigt på morgonen. Doften av varmt bröd fyller gatan när de första kunderna kommer in till frukost.",
+    "Efter regnet går vi tillsammans till stationen. På den gamla bron stannar vi och ser en röd fågel flyga högt över träden.",
+    "I trädgården växer tomater och färska örter. På kvällen plockar vi några blad och lagar en varm soppa tillsammans i köket."
+  ],
+  "prompt": "Skriv texten nedan. Tiden startar när du börjar skriva.",
+  "label": "Din text",
+  "placeholder": "Börja skriva här …",
+  "blocked": "Skriv texten själv. Det går inte att klistra in eller släppa text.",
+  "elapsed": "Tid",
+  "seconds": "s",
+  "accuracy": "Noggrannhet",
+  "progress": "Tecken",
+  "finished": "Testet är klart",
+  "retry": "Försök igen",
+  "next": "Nästa text"
+}

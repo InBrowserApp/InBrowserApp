@@ -1,0 +1,18 @@
+{
+  "passages": [
+    "Am Morgen öffnet der kleine Laden an der Ecke. Der Duft von frischem Brot zieht durch die Straße und lockt die ersten Gäste an.",
+    "Nach dem Regen gehen wir zum Bahnhof. Auf dem Weg sehen wir einen roten Vogel und bleiben kurz auf der alten Brücke stehen.",
+    "Im Garten wachsen Tomaten und frische Kräuter. Am Abend ernten wir ein paar Blätter und kochen gemeinsam eine warme Suppe."
+  ],
+  "prompt": "Tippe den Text unten ab. Die Zeit startet mit deiner ersten Eingabe.",
+  "label": "Deine Eingabe",
+  "placeholder": "Hier anfangen zu tippen …",
+  "blocked": "Tippe den Text selbst. Einfügen und Ablegen sind deaktiviert.",
+  "elapsed": "Zeit",
+  "seconds": "s",
+  "accuracy": "Genauigkeit",
+  "progress": "Zeichen",
+  "finished": "Test abgeschlossen",
+  "retry": "Erneut versuchen",
+  "next": "Nächster Text"
+}

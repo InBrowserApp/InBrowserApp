@@ -1,0 +1,18 @@
+{
+  "passages": [
+    "Pagi tadi kami berjalan ke taman berhampiran rumah. Udara masih sejuk dan burung kecil bernyanyi di atas pokok yang tinggi.",
+    "Kedai buku di hujung jalan dibuka awal setiap hari. Saya memilih buku baharu dan membaca dengan tenang di tepi tingkap.",
+    "Selepas hujan berhenti, kami berjalan di tepi sungai. Langit menjadi cerah dan beberapa kanak kanak bermain di halaman."
+  ],
+  "prompt": "Taip petikan di bawah. Masa bermula apabila anda mula menaip.",
+  "label": "Taipan anda",
+  "placeholder": "Mula menaip di sini…",
+  "blocked": "Taip teks sendiri. Tampal dan seret dinyahdayakan.",
+  "elapsed": "Masa",
+  "seconds": "s",
+  "accuracy": "Ketepatan",
+  "progress": "Aksara",
+  "finished": "Ujian selesai",
+  "retry": "Cuba lagi",
+  "next": "Petikan seterusnya"
+}
