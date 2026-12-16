@@ -1,0 +1,15 @@
+{
+  "first": "Tỷ số thứ nhất",
+  "second": "Tỷ số thứ hai",
+  "hint": "Nhập một cặp để rút gọn. Điền ba giá trị để tìm giá trị thứ tư hoặc cả bốn để so sánh.",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "invalid": "Nhập số dương như 3, 0,5 hoặc 1/2, mỗi giá trị tối đa 80 ký tự.",
+  "simplified": "Tỷ số nguyên tối giản",
+  "missing": "Giá trị chưa biết",
+  "equal": "Hai tỷ số bằng nhau",
+  "unequal": "Hai tỷ số khác nhau",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép không thành công"
+}

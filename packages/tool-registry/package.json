@@ -699,6 +699,7 @@
     "@tool/random-upc-generator": "workspace:*",
     "@tool/random-vin-generator": "workspace:*",
     "@tool/rar-to-zip-converter": "workspace:*",
+    "@tool/ratio-calculator": "workspace:*",
     "@tool/ray-optics-simulator": "workspace:*",
     "@tool/rc-rlc-bode-plot": "workspace:*",
     "@tool/reaction-time-test": "workspace:*",

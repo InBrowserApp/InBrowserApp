@@ -63666,6 +63666,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ratio-calculator",
+    language: "ar",
+  },
+  {
+    slug: "ratio-calculator",
+    language: "de",
+  },
+  {
+    slug: "ratio-calculator",
+    language: "en",
+  },
+  {
+    slug: "ratio-calculator",
+    language: "es",
+  },
+  {
+    slug: "ratio-calculator",
+    language: "fr",
+  },
+  {
+    slug: "ratio-calculator",
+    language: "he",
+  },
+  {
+    slug: "ratio-calculator",
+    language: "hi",
+  },
+  {
+    slug: "ratio-calculator",
+    language: "id",
+  },
+  {
+    slug: "ratio-calculator",
+    language: "it",
+  },
+  {
+    slug: "ratio-calculator",
+    language: "ja",
+  },
+  {
+    slug: "ratio-calculator",
+    language: "ko",
+  },
+  {
+    slug: "ratio-calculator",
+    language: "ms",
+  },
+  {
+    slug: "ratio-calculator",
+    language: "nl",
+  },
+  {
+    slug: "ratio-calculator",
+    language: "no",
+  },
+  {
+    slug: "ratio-calculator",
+    language: "pl",
+  },
+  {
+    slug: "ratio-calculator",
+    language: "pt",
+  },
+  {
+    slug: "ratio-calculator",
+    language: "ru",
+  },
+  {
+    slug: "ratio-calculator",
+    language: "sv",
+  },
+  {
+    slug: "ratio-calculator",
+    language: "th",
+  },
+  {
+    slug: "ratio-calculator",
+    language: "tr",
+  },
+  {
+    slug: "ratio-calculator",
+    language: "vi",
+  },
+  {
+    slug: "ratio-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "ratio-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "ray-optics-simulator",
     language: "ar",
   },

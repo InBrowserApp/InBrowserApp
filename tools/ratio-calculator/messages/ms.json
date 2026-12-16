@@ -1,0 +1,15 @@
+{
+  "first": "Nisbah pertama",
+  "second": "Nisbah kedua",
+  "hint": "Masukkan satu pasangan untuk memudahkannya. Isi tiga nilai untuk mencari yang keempat atau keempat-empat untuk perbandingan.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "invalid": "Gunakan nombor positif seperti 3, 0.5 atau 1/2, sehingga 80 aksara setiap satu.",
+  "simplified": "Nisbah paling ringkas",
+  "missing": "Nilai yang hilang",
+  "equal": "Nisbah adalah sama",
+  "unequal": "Nisbah berbeza",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

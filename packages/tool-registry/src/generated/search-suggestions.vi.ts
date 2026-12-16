@@ -3463,6 +3463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "math",
+    name: "Máy tính tỷ số",
+    slug: "ratio-calculator",
+  },
+  {
     category: "science",
     name: "Mô phỏng quang hình học",
     slug: "ray-optics-simulator",

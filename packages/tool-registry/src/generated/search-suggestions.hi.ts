@@ -3463,6 +3463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "math",
+    name: "अनुपात कैलकुलेटर",
+    slug: "ratio-calculator",
+  },
+  {
     category: "science",
     name: "ज्यामितीय प्रकाशिकी सिम्युलेटर",
     slug: "ray-optics-simulator",

@@ -1,0 +1,15 @@
+{
+  "first": "Primo rapporto",
+  "second": "Secondo rapporto",
+  "hint": "Inserisci una coppia per semplificarla. Compila tre valori per trovare il quarto o tutti e quattro per confrontarli.",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "invalid": "Usa numeri positivi come 3, 0,5 o 1/2, fino a 80 caratteri ciascuno.",
+  "simplified": "Rapporto semplificato",
+  "missing": "Valore mancante",
+  "equal": "I rapporti sono uguali",
+  "unequal": "I rapporti sono diversi",
+  "copy": "Copia",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

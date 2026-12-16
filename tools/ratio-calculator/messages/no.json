@@ -1,0 +1,15 @@
+{
+  "first": "Første forhold",
+  "second": "Andre forhold",
+  "hint": "Skriv inn et par for å forkorte det. Fyll inn tre verdier for å finne den fjerde, eller alle fire for å sammenligne.",
+  "example": "Prøv eksempel",
+  "clear": "Tøm",
+  "invalid": "Bruk positive tall som 3, 0,5 eller 1/2, med opptil 80 tegn hver.",
+  "simplified": "Forkortet forhold",
+  "missing": "Manglende verdi",
+  "equal": "Forholdene er like",
+  "unequal": "Forholdene er ulike",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

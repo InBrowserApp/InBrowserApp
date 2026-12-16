@@ -1,0 +1,15 @@
+{
+  "first": "Eerste verhouding",
+  "second": "Tweede verhouding",
+  "hint": "Voer een paar in om te vereenvoudigen. Vul drie waarden in voor de vierde of alle vier om te vergelijken.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "invalid": "Gebruik positieve getallen zoals 3, 0,5 of 1/2, elk maximaal 80 tekens.",
+  "simplified": "Vereenvoudigde verhouding",
+  "missing": "Ontbrekende waarde",
+  "equal": "De verhoudingen zijn gelijk",
+  "unequal": "De verhoudingen zijn verschillend",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

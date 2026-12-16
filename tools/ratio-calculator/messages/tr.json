@@ -1,0 +1,15 @@
+{
+  "first": "Birinci oran",
+  "second": "İkinci oran",
+  "hint": "Sadeleştirmek için bir çift girin. Dördüncüyü bulmak için üç, karşılaştırmak için dört değeri doldurun.",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "invalid": "Her biri en fazla 80 karakterli 3, 0,5 veya 1/2 gibi pozitif sayılar kullanın.",
+  "simplified": "En sade oran",
+  "missing": "Eksik değer",
+  "equal": "Oranlar eşit",
+  "unequal": "Oranlar farklı",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

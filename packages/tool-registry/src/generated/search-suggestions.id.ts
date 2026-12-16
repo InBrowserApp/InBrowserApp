@@ -3463,6 +3463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "math",
+    name: "Kalkulator Rasio",
+    slug: "ratio-calculator",
+  },
+  {
     category: "science",
     name: "Simulator Optika Geometris",
     slug: "ray-optics-simulator",

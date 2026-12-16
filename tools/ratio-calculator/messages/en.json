@@ -1,0 +1,15 @@
+{
+  "first": "First ratio",
+  "second": "Second ratio",
+  "hint": "Enter a pair to simplify it. Fill in three values to find the fourth, or all four to compare.",
+  "example": "Try example",
+  "clear": "Clear",
+  "invalid": "Use positive numbers such as 3, 0.5 or 1/2, up to 80 characters each.",
+  "simplified": "Simplest ratio",
+  "missing": "Missing value",
+  "equal": "The ratios are equal",
+  "unequal": "The ratios are different",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

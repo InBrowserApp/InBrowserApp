@@ -856,6 +856,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "random-upc-generator": () => import("@tool/random-upc-generator/page"),
   "random-vin-generator": () => import("@tool/random-vin-generator/page"),
   "rar-to-zip-converter": () => import("@tool/rar-to-zip-converter/page"),
+  "ratio-calculator": () => import("@tool/ratio-calculator/page"),
   "ray-optics-simulator": () => import("@tool/ray-optics-simulator/page"),
   "rc-rlc-bode-plot": () => import("@tool/rc-rlc-bode-plot/page"),
   "reaction-time-test": () => import("@tool/reaction-time-test/page"),

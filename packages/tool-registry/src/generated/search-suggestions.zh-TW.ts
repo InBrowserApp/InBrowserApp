@@ -3463,6 +3463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "math",
+    name: "比率計算機",
+    slug: "ratio-calculator",
+  },
+  {
     category: "science",
     name: "幾何光學模擬器",
     slug: "ray-optics-simulator",

@@ -3463,6 +3463,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rar-to-zip-converter",
   },
   {
+    category: "math",
+    name: "Calculateur de rapports",
+    slug: "ratio-calculator",
+  },
+  {
     category: "science",
     name: "Simulateur d’optique géométrique",
     slug: "ray-optics-simulator",

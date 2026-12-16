@@ -1,0 +1,15 @@
+{
+  "first": "Premier rapport",
+  "second": "Deuxième rapport",
+  "hint": "Saisissez une paire pour la simplifier. Renseignez trois valeurs pour trouver la quatrième ou les quatre pour comparer.",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "invalid": "Utilisez des nombres positifs comme 3, 0,5 ou 1/2, de 80 caractères maximum chacun.",
+  "simplified": "Rapport simplifié",
+  "missing": "Valeur manquante",
+  "equal": "Les rapports sont égaux",
+  "unequal": "Les rapports sont différents",
+  "copy": "Copier",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}
