@@ -3863,6 +3863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sitemap-xml-generator",
   },
   {
+    category: "math",
+    name: "Calculadora de coeficiente angular",
+    slug: "slope-calculator",
+  },
+  {
     category: "web",
     name: "Gerador de Slug",
     slug: "slug-generator",

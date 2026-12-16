@@ -3863,6 +3863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sitemap-xml-generator",
   },
   {
+    category: "math",
+    name: "Richtingscoëfficiënt berekenen",
+    slug: "slope-calculator",
+  },
+  {
     category: "web",
     name: "Slug-generator",
     slug: "slug-generator",

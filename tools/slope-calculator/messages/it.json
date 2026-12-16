@@ -1,0 +1,17 @@
+{
+  "points": "Due punti",
+  "hint": "Inserisci interi, decimali o frazioni come -3/4.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "invalid": "Usa un numero o una frazione con denominatore diverso da zero, fino a 40 caratteri.",
+  "same": "I punti coincidono. Cambia una coordinata per definire una retta.",
+  "empty": "Inserisci tutte e quattro le coordinate per vedere la retta.",
+  "slope": "Pendenza",
+  "rise": "Variazione verticale (Δy)",
+  "run": "Variazione orizzontale (Δx)",
+  "equation": "Equazione della retta",
+  "vertical": "Non definita",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

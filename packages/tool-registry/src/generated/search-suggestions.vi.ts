@@ -3863,6 +3863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sitemap-xml-generator",
   },
   {
+    category: "math",
+    name: "Máy tính hệ số góc",
+    slug: "slope-calculator",
+  },
+  {
     category: "web",
     name: "Tạo Slug",
     slug: "slug-generator",

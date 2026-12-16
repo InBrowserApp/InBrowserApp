@@ -1,0 +1,17 @@
+{
+  "points": "Hai điểm",
+  "hint": "Nhập số nguyên, số thập phân hoặc phân số như -3/4.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "invalid": "Nhập số hoặc phân số có mẫu khác 0, tối đa 40 ký tự.",
+  "same": "Hai điểm trùng nhau. Hãy đổi một tọa độ để xác định đường thẳng.",
+  "empty": "Nhập cả bốn tọa độ để xem đường thẳng.",
+  "slope": "Hệ số góc",
+  "rise": "Độ thay đổi đứng (Δy)",
+  "run": "Độ thay đổi ngang (Δx)",
+  "equation": "Phương trình đường thẳng",
+  "vertical": "Không xác định",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép không thành công"
+}

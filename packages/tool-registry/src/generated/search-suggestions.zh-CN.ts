@@ -3863,6 +3863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sitemap-xml-generator",
   },
   {
+    category: "math",
+    name: "斜率计算器",
+    slug: "slope-calculator",
+  },
+  {
     category: "web",
     name: "Slug 生成器",
     slug: "slug-generator",

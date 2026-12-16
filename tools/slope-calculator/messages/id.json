@@ -1,0 +1,17 @@
+{
+  "points": "Dua titik",
+  "hint": "Masukkan bilangan bulat, desimal, atau pecahan seperti -3/4.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "invalid": "Gunakan angka atau pecahan dengan penyebut bukan nol, hingga 40 karakter.",
+  "same": "Kedua titik berimpit. Ubah satu koordinat untuk menentukan garis.",
+  "empty": "Masukkan keempat koordinat untuk melihat garis.",
+  "slope": "Gradien",
+  "rise": "Perubahan vertikal (Δy)",
+  "run": "Perubahan horizontal (Δx)",
+  "equation": "Persamaan garis",
+  "vertical": "Tidak terdefinisi",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

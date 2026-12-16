@@ -1,0 +1,17 @@
+{
+  "points": "To punkter",
+  "hint": "Skriv inn heltall, desimaltall eller brøker som -3/4.",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "invalid": "Bruk et tall eller en brøk med nevner ulik null, opptil 40 tegn.",
+  "same": "Punktene sammenfaller. Endre én koordinat for å definere en linje.",
+  "empty": "Skriv inn alle fire koordinatene for å se linjen.",
+  "slope": "Stigningstall",
+  "rise": "Vertikal endring (Δy)",
+  "run": "Horisontal endring (Δx)",
+  "equation": "Linjens ligning",
+  "vertical": "Udefinert",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

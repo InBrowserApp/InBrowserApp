@@ -3863,6 +3863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sitemap-xml-generator",
   },
   {
+    category: "math",
+    name: "Calculadora de pendiente",
+    slug: "slope-calculator",
+  },
+  {
     category: "web",
     name: "Generador de Slug",
     slug: "slug-generator",
