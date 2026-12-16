@@ -3,7 +3,7 @@ import {
   loadStillPhotoSource,
   type LoadedImageSource,
 } from "@workspace/raster-image/browser-canvas"
-import { adjust, type Settings } from "./adjust"
+import { adjust, isNeutral, type Settings } from "./adjust"
 
 function surface(source: LoadedImageSource, scale = 1) {
   const canvas = document.createElement("canvas")
@@ -53,21 +53,28 @@ export async function openImage(file?: File) {
   }
 }
 
-export async function exportPng(source: LoadedImageSource, settings: Settings) {
+export async function exportPng(
+  source: LoadedImageSource,
+  settings: Settings,
+  isActive: () => boolean
+) {
   const ctx = surface(source)
   const { width, height } = source
   try {
-    const rows = Math.max(1, Math.floor(512000 / width))
-    for (let y = 0; y < height; y += rows) {
-      const part = ctx.getImageData(0, y, width, Math.min(height - y, rows))
-      adjust(part.data, settings)
-      ctx.putImageData(part, 0, y)
-      if (y + rows < height)
-        await new Promise((resolve) => setTimeout(resolve, 0))
+    if (!isNeutral(settings)) {
+      const rows = Math.max(1, Math.floor(512000 / width))
+      for (let y = 0; y < height; y += rows) {
+        if (!isActive()) return null
+        const part = ctx.getImageData(0, y, width, Math.min(height - y, rows))
+        adjust(part.data, settings)
+        ctx.putImageData(part, 0, y)
+        if (y + rows < height)
+          await new Promise((resolve) => setTimeout(resolve, 0))
+      }
     }
     const blob = await canvasBlob(ctx.canvas, "image/png", 1)
     if (!blob) throw new Error("PNG unavailable")
-    return blob
+    return isActive() ? blob : null
   } finally {
     ctx.canvas.width = 0
   }

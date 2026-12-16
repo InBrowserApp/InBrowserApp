@@ -16,3 +16,11 @@ export function adjust(data: Uint8ClampedArray, settings: Settings) {
     data[i + 2] = (gray + (b - gray) * saturation) * contrast + offset
   }
 }
+
+export function isNeutral(settings: Settings) {
+  return (
+    settings.brightness === 0 &&
+    settings.contrast === 0 &&
+    settings.saturation === 0
+  )
+}

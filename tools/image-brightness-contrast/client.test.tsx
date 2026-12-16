@@ -1,3 +1,4 @@
+/// <reference lib="es2024.promise" />
 import {
   act,
   cleanup,
@@ -125,39 +126,25 @@ test("handles failed replacement, export errors and cleanup", async () => {
 
 test("discards stale loads and skips downloads after replacement", async () => {
   const pick = setup()
-  let resolve!: (s: LoadedImageSource) => void
-  let reject!: (e: Error) => void
-  load
-    .mockReturnValueOnce(
-      new Promise((done) => {
-        resolve = done
-      })
-    )
-    .mockReturnValueOnce(
-      new Promise((_, fail) => {
-        reject = fail
-      })
-    )
+  const old = Promise.withResolvers<LoadedImageSource>()
+  const failed = Promise.withResolvers<LoadedImageSource>()
+  load.mockReturnValueOnce(old.promise).mockReturnValueOnce(failed.promise)
   pick()
   pick()
   pick()
   await screen.findByText(file.name)
   await act(async () => {
-    resolve(source)
-    reject(new Error())
+    old.resolve(source)
+    failed.reject(new Error())
   })
   expect(source.cleanup).toHaveBeenCalledOnce()
   expect(screen.queryByRole("alert")).toBeNull()
-  let finish!: (blob: Blob) => void
-  encode.mockReturnValueOnce(
-    new Promise((done) => {
-      finish = done
-    })
-  )
+  const pending = Promise.withResolvers<Blob>()
+  encode.mockReturnValueOnce(pending.promise)
   fireEvent.click(screen.getByText(m.download))
   pick()
   await waitFor(() => expect(source.cleanup).toHaveBeenCalledTimes(2))
-  await act(async () => finish(file))
+  await act(async () => pending.resolve(file))
   expect(downloadBlob).not.toHaveBeenCalled()
 })
 
@@ -175,7 +162,24 @@ test("caps decoded size, catches canvas errors and exports in bands", async () =
   await expect(openImage(file)).rejects.toThrow("Canvas size unavailable")
   expect((await openImage(new File(["x"], ".png"))).filename).toBe("image")
   expect(
-    await exportPng({ ...source, width: 1024, height: 1001 }, neutral)
+    await exportPng(
+      { ...source, width: 1024, height: 1001 },
+      { ...neutral, brightness: 10 },
+      () => true
+    )
   ).toBe(file)
   expect(put).toHaveBeenCalledTimes(3)
+})
+
+test("skips pixel work for neutral export and stops stale edits before encoding", async () => {
+  const full = { ...source, width: 1024, height: 1001 }
+  expect(await exportPng(full, neutral, () => true)).toBe(file)
+  expect(put).not.toHaveBeenCalled()
+  encode.mockClear()
+  let active = true
+  const pending = exportPng(full, { ...neutral, contrast: 20 }, () => active)
+  active = false
+  expect(await pending).toBeNull()
+  expect(put).toHaveBeenCalledOnce()
+  expect(encode).not.toHaveBeenCalled()
 })

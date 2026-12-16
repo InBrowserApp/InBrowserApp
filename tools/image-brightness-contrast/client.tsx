@@ -3,7 +3,7 @@ import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Download, ImageIcon, RotateCcw } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { adjust, neutral } from "./core/adjust"
+import { adjust, isNeutral, neutral } from "./core/adjust"
 import { openImage, exportPng } from "./core/image"
 import type english from "./messages/en.json"
 export type Messages = typeof english
@@ -83,13 +83,13 @@ function Editor({
   const { pixels, source } = image
   const canvas = useRef<HTMLCanvasElement>(null)
   const [settings, setSettings] = useState(neutral)
-  const [original, setOriginal] = useState(false)
+  const [view, setView] = useState<"original" | "adjusted">("adjusted")
   const [state, setState] = useState<"saving" | "saveError" | null>(null)
   const format = new Intl.NumberFormat(lang, { signDisplay: "exceptZero" })
   useEffect(() => {
     const frame = requestAnimationFrame(() => {
       const ctx = canvas.current!.getContext("2d")!
-      if (original) {
+      if (view === "original" || isNeutral(settings)) {
         ctx.putImageData(pixels, 0, 0)
         return
       }
@@ -99,13 +99,17 @@ function Editor({
       ctx.putImageData(copy, 0, 0)
     })
     return () => cancelAnimationFrame(frame)
-  }, [pixels, settings, original])
+  }, [pixels, settings, view])
 
   async function save() {
     setState("saving")
     try {
-      const blob = await exportPng(source, settings)
-      if (canvas.current) downloadBlob(blob, image.filename + "-adjusted.png")
+      const blob = await exportPng(
+        source,
+        settings,
+        () => canvas.current !== null
+      )
+      if (blob) downloadBlob(blob, image.filename + "-adjusted.png")
       setState(null)
     } catch {
       setState("saveError")
@@ -119,12 +123,10 @@ function Editor({
             {(["original", "adjusted"] as const).map((mode) => (
               <Button
                 key={mode}
-                aria-pressed={original === (mode === "original")}
-                variant={
-                  original === (mode === "original") ? "outline" : "ghost"
-                }
+                aria-pressed={view === mode}
+                variant={view === mode ? "outline" : "ghost"}
                 className="h-auto min-h-9 min-w-0 shrink whitespace-normal"
-                onClick={() => setOriginal(mode === "original")}
+                onClick={() => setView(mode)}
               >
                 {m[mode]}
               </Button>
@@ -140,7 +142,7 @@ function Editor({
             width={pixels.width}
             height={pixels.height}
             role="img"
-            aria-label={original ? m.original : m.adjusted}
+            aria-label={m[view]}
             className="block h-auto max-h-[36svh] max-w-full object-contain md:max-h-[32rem]"
           />
         </div>
@@ -163,7 +165,7 @@ function Editor({
               aria-label={m[key]}
               value={settings[key]}
               onChange={(e) => {
-                setOriginal(false)
+                setView("adjusted")
                 setSettings({
                   ...settings,
                   [key]: e.currentTarget.valueAsNumber,
@@ -178,7 +180,7 @@ function Editor({
           className="h-auto min-h-10 max-w-full whitespace-normal"
           onClick={() => {
             setSettings(neutral)
-            setOriginal(false)
+            setView("adjusted")
           }}
         >
           <RotateCcw />
