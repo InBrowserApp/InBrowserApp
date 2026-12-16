@@ -2978,6 +2978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ohms-law-calculator",
   },
   {
+    category: "games",
+    name: "オンライン対局時計（チェスクロック）",
+    slug: "online-chess-clock",
+  },
+  {
     category: "time",
     name: "オンライン時計",
     slug: "online-clock",

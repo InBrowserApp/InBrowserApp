@@ -5,10 +5,16 @@ test("awards increment only to the player who moved", () => {
   const first = start(3, 2, 0)
   expect(advance(first, "black", 2000)).toBe(first)
   const second = advance(first, "white", 5000)
-  expect(second).toMatchObject({ white: 177000, black: 180000, active: "black" })
+  expect(second).toMatchObject({
+    white: 177000,
+    black: 180000,
+    active: "black",
+  })
   expect(advance(second, "white", 5001)).toBe(second)
   expect(advance(second, "black", 6000)).toMatchObject({
-    white: 177000, black: 181000, active: "white",
+    white: 177000,
+    black: 181000,
+    active: "white",
   })
 })
 

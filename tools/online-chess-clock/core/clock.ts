@@ -23,7 +23,11 @@ export function remaining(game: Game, now: number) {
 }
 
 // Settle the active player's elapsed time on every action, even between ticks.
-export function advance(game: Game, action: Side | "pause" | "resume" | "tick", now: number): Game {
+export function advance(
+  game: Game,
+  action: Side | "pause" | "resume" | "tick",
+  now: number
+): Game {
   const side = game.active
   const left = remaining(game, now)
   if (!left || action === "pause") {

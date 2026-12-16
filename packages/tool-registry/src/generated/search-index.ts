@@ -76807,6 +76807,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "online-chess-clock",
+    category: "games",
+    secondaryCategories: ["time"],
+    icon: "chess-knight",
+    tags: [
+      "chess clock",
+      "chess timer",
+      "game clock",
+      "two player timer",
+      "Fischer increment",
+      "blitz",
+      "rapid chess",
+    ],
+    locales: {
+      ar: {
+        name: "ساعة شطرنج على الإنترنت",
+        description:
+          "اضبط ساعة شطرنج للاعبين على جهاز واحد. اختر وقت اللعب والزيادة بعد كل نقلة، ثم المس ساعتك لتبديل الدور في وضع ملء الشاشة.",
+      },
+      de: {
+        name: "Online-Schachuhr",
+        description:
+          "Spielt zu zweit auf einem Gerät. Legt die Bedenkzeit und den Zeitbonus pro Zug fest und tippt im Vollbild auf die eigene Schachuhr, um die andere zu starten.",
+      },
+      en: {
+        name: "Online Chess Clock",
+        description:
+          "Run a two-player chess timer on one device. Choose a time control, add seconds per move and tap your clock to switch turns in full screen.",
+      },
+      es: {
+        name: "Reloj de ajedrez online",
+        description:
+          "Juega al ajedrez con dos relojes en un solo dispositivo. Elige los minutos y el incremento por jugada y toca tu reloj para pasar el turno a pantalla completa.",
+      },
+      fr: {
+        name: "Pendule d’échecs en ligne",
+        description:
+          "Jouez à deux sur un même appareil. Choisissez la cadence et l’incrément par coup, puis touchez votre pendule en plein écran pour passer la main.",
+      },
+      he: {
+        name: "שעון שחמט מקוון",
+        description:
+          "שעון שחמט לשני שחקנים במכשיר אחד. בוחרים זמן משחק ותוספת שניות לכל מהלך, ומקישים על השעון כדי להעביר את התור במסך מלא.",
+      },
+      hi: {
+        name: "ऑनलाइन शतरंज घड़ी",
+        description:
+          "एक ही डिवाइस पर दो खिलाड़ियों के लिए शतरंज का टाइमर चलाएँ। समय और हर चाल पर मिलने वाले अतिरिक्त सेकंड तय करें। फ़ुल स्क्रीन में अपनी घड़ी पर टैप करके बारी बदलें।",
+      },
+      id: {
+        name: "Jam Catur Online",
+        description:
+          "Gunakan jam catur untuk dua pemain di satu perangkat. Atur waktu dan tambahan detik per langkah, lalu ketuk jam untuk berganti giliran dalam mode layar penuh.",
+      },
+      it: {
+        name: "Orologio per scacchi online",
+        description:
+          "Gioca in due sullo stesso dispositivo. Scegli la cadenza e l’incremento per mossa, poi tocca il tuo orologio a schermo intero per passare il turno.",
+      },
+      ja: {
+        name: "オンライン対局時計（チェスクロック）",
+        description:
+          "1台の端末を2人で使えるチェス用の対局時計です。持ち時間と1手ごとの加算秒数を設定し、全画面で自分の時計をタップして手番を交代できます。",
+      },
+      ko: {
+        name: "온라인 체스 시계",
+        description:
+          "기기 한 대로 두 사람의 체스 시간을 잴 수 있습니다. 각자의 제한 시간과 한 수당 추가 시간을 설정하고 전체 화면에서 자신의 시계를 눌러 차례를 넘기세요.",
+      },
+      ms: {
+        name: "Jam Catur Dalam Talian",
+        description:
+          "Gunakan jam catur untuk dua pemain pada satu peranti. Tetapkan masa dan tambahan saat bagi setiap langkah, kemudian ketik jam untuk menukar giliran dalam mod skrin penuh.",
+      },
+      nl: {
+        name: "Online schaakklok",
+        description:
+          "Speel met twee spelers op één apparaat. Kies het speeltempo en de extra seconden per zet. Tik op je klok om van beurt te wisselen, ook op volledig scherm.",
+      },
+      no: {
+        name: "Sjakkur på nett",
+        description:
+          "Spill to på én enhet. Velg betenkningstid og tillegg per trekk. Trykk på din egen klokke for å starte motstanderens, også i fullskjerm.",
+      },
+      pl: {
+        name: "Zegar szachowy online",
+        description:
+          "Grajcie we dwoje na jednym urządzeniu. Ustaw tempo gry i czas dodawany po ruchu. Dotknij swojego zegara, aby uruchomić zegar przeciwnika, także na pełnym ekranie.",
+      },
+      pt: {
+        name: "Relógio de xadrez online",
+        description:
+          "Jogue xadrez a dois em um só dispositivo. Escolha o ritmo e o acréscimo por lance e toque no seu relógio em tela cheia para passar a vez.",
+      },
+      ru: {
+        name: "Шахматные часы онлайн",
+        description:
+          "Играйте вдвоём на одном устройстве. Выберите контроль времени и добавку за ход. Нажимайте на свои часы, чтобы передать ход, в том числе в полноэкранном режиме.",
+      },
+      sv: {
+        name: "Schackklocka online",
+        description:
+          "Spela två på samma enhet. Välj betänketid och tidstillägg per drag. Tryck på din klocka för att starta motståndarens, även i helskärmsläge.",
+      },
+      th: {
+        name: "นาฬิกาหมากรุกออนไลน์",
+        description:
+          "จับเวลาหมากรุกสำหรับผู้เล่นสองคนบนอุปกรณ์เดียว ตั้งเวลาของแต่ละฝ่ายและจำนวนวินาทีที่เพิ่มต่อตา เปิดเต็มจอแล้วแตะนาฬิกาของคุณเพื่อเปลี่ยนตา",
+      },
+      tr: {
+        name: "Çevrimiçi Satranç Saati",
+        description:
+          "Tek cihazda iki kişilik satranç saati kullanın. Süreyi ve hamle başına ek süreyi ayarlayın, tam ekranda saatinize dokunarak sırayı rakibinize verin.",
+      },
+      vi: {
+        name: "Đồng hồ cờ vua trực tuyến",
+        description:
+          "Tính giờ cho hai người chơi cờ vua trên cùng một thiết bị. Chọn thời gian mỗi bên, đặt số giây cộng thêm sau mỗi nước và chạm vào đồng hồ để chuyển lượt ở chế độ toàn màn hình.",
+      },
+      "zh-CN": {
+        name: "在线国际象棋棋钟",
+        description:
+          "两人共用一台设备计时。设置每方用时和每步加秒，全屏显示双方剩余时间。走完一步，轻点自己的棋钟即可切换计时。",
+      },
+      "zh-TW": {
+        name: "線上西洋棋棋鐘",
+        description:
+          "兩位棋手共用一台裝置計時。設定雙方的基本時間與每步加秒，全螢幕顯示剩餘時間。走完一步後，輕點自己的棋鐘即可切換計時。",
+      },
+    },
+  },
+  {
     slug: "online-clock",
     category: "time",
     icon: "clock3",
