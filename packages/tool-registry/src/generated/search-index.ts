@@ -77443,6 +77443,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "paint-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "paint-bucket",
+    tags: [
+      "paint calculator",
+      "paint coverage",
+      "wall area",
+      "how much paint",
+      "room",
+      "coats",
+      "gallons",
+      "liters",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الطلاء",
+        description:
+          "قدّر كمية الطلاء لغرفة أو مساحة مقاسة. اطرح مساحة الأبواب والنوافذ، وحدد الطبقات والتغطية، واحسب اللترات والجالونات الأمريكية والعبوات الكاملة.",
+      },
+      de: {
+        name: "Farbenrechner",
+        description:
+          "Schätze den Farbbedarf für einen Raum oder eine gemessene Fläche. Ziehe Türen und Fenster ab, stelle Anstriche und Ergiebigkeit ein und berechne Liter, US-Gallonen und ganze Gebinde.",
+      },
+      en: {
+        name: "Paint Calculator",
+        description:
+          "Estimate how much paint you need for a room or a measured area. Subtract doors and windows, set coats and coverage, and calculate liters, US gallons and whole cans.",
+      },
+      es: {
+        name: "Calculadora de pintura",
+        description:
+          "Estima la pintura necesaria para una habitación o un área medida. Resta puertas y ventanas, define las capas y el rendimiento, y calcula litros, galones estadounidenses y botes enteros.",
+      },
+      fr: {
+        name: "Calculateur de peinture",
+        description:
+          "Estimez la peinture nécessaire pour une pièce ou une surface mesurée. Déduisez portes et fenêtres, réglez les couches et le rendement, puis calculez les litres, gallons américains et pots entiers.",
+      },
+      he: {
+        name: "מחשבון צבע לקירות",
+        description:
+          "העריכו כמה צבע דרוש לחדר או לשטח מדוד. הפחיתו דלתות וחלונות, הגדירו שכבות וכיסוי וחשבו ליטרים, גלונים אמריקאיים ופחיות שלמות.",
+      },
+      hi: {
+        name: "पेंट कैलकुलेटर",
+        description:
+          "कमरे या मापे क्षेत्र के लिए पेंट का अनुमान लगाएँ। दरवाजों और खिड़कियों का क्षेत्र घटाएँ, कोट और कवरेज तय करें और लीटर, अमेरिकी गैलन व पूरे डिब्बे निकालें।",
+      },
+      id: {
+        name: "Kalkulator Cat",
+        description:
+          "Perkirakan kebutuhan cat untuk ruangan atau luas terukur. Kurangi luas pintu dan jendela, atur lapisan dan daya sebar, lalu hitung liter, galon AS, dan kaleng utuh.",
+      },
+      it: {
+        name: "Calcolatore di vernice",
+        description:
+          "Stima la vernice necessaria per una stanza o una superficie misurata. Sottrai porte e finestre, imposta mani e resa e calcola litri, galloni USA e barattoli interi.",
+      },
+      ja: {
+        name: "塗料の必要量計算機",
+        description:
+          "部屋や測定済みの面積に必要な塗料を見積もります。ドアや窓の面積を差し引き、塗り回数と塗布面積を設定してリットル、米ガロン、缶数を計算します。",
+      },
+      ko: {
+        name: "페인트 계산기",
+        description:
+          "방이나 측정한 면적에 필요한 페인트를 추정하세요. 문과 창문 면적을 빼고 도장 횟수와 도포 면적을 설정해 리터, 미국 갤런과 필요한 통 수를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Cat",
+        description:
+          "Anggarkan cat untuk bilik atau kawasan yang diukur. Tolak luas pintu dan tingkap, tetapkan lapisan dan liputan, dan kira liter, gelen AS serta tin penuh.",
+      },
+      nl: {
+        name: "Verfcalculator",
+        description:
+          "Schat hoeveel verf je nodig hebt voor een kamer of gemeten oppervlak. Trek deuren en ramen af, stel lagen en dekking in en bereken liters, Amerikaanse gallons en hele blikken.",
+      },
+      no: {
+        name: "Malingskalkulator",
+        description:
+          "Beregn hvor mye maling du trenger til et rom eller et målt areal. Trekk fra dører og vinduer, angi strøk og dekkevne, og beregn liter, US-gallon og hele spann.",
+      },
+      pl: {
+        name: "Kalkulator farby",
+        description:
+          "Oszacuj ilość farby do pokoju lub zmierzonej powierzchni. Odejmij drzwi i okna, ustaw liczbę warstw i wydajność oraz oblicz litry, galony amerykańskie i pełne puszki.",
+      },
+      pt: {
+        name: "Calculadora de tinta",
+        description:
+          "Estime a tinta necessária para um cômodo ou uma área medida. Desconte portas e janelas, defina demãos e rendimento e calcule litros, galões americanos e latas inteiras.",
+      },
+      ru: {
+        name: "Калькулятор краски",
+        description:
+          "Оцените количество краски для комнаты или измеренной площади. Вычтите двери и окна, задайте слои и укрывистость и рассчитайте литры, американские галлоны и целые банки.",
+      },
+      sv: {
+        name: "Färgkalkylator",
+        description:
+          "Beräkna hur mycket färg du behöver för ett rum eller en uppmätt yta. Dra av dörrar och fönster, ange antal strykningar och täckförmåga och beräkna liter, US-gallon och hela burkar.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณสี",
+        description:
+          "ประมาณปริมาณสีสำหรับห้องหรือพื้นที่ที่วัดแล้ว หักพื้นที่ประตูหน้าต่าง ตั้งจำนวนเที่ยวและพื้นที่ครอบคลุม แล้วคำนวณลิตร แกลลอนสหรัฐ และจำนวนกระป๋องเต็ม",
+      },
+      tr: {
+        name: "Boya Hesaplayıcı",
+        description:
+          "Bir oda veya ölçülmüş alan için gereken boyayı tahmin edin. Kapı ve pencereleri çıkarın, kat ve kaplama miktarını belirleyin; litre, ABD galonu ve tam kutu sayısını hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính lượng sơn",
+        description:
+          "Ước tính lượng sơn cho phòng hoặc diện tích đã đo. Trừ diện tích cửa, đặt số lớp và độ phủ, rồi tính lít, gallon Mỹ và số lon nguyên.",
+      },
+      "zh-CN": {
+        name: "油漆用量计算器",
+        description:
+          "估算房间或已测面积所需的油漆量。扣除门窗面积，设置涂刷遍数和覆盖率，计算升数、美制加仑数及整桶数。",
+      },
+      "zh-TW": {
+        name: "油漆用量計算機",
+        description:
+          "估算房間或已測面積所需的油漆量。扣除門窗面積，設定塗刷遍數和涵蓋率，計算公升數、美制加侖數及整桶數。",
+      },
+    },
+  },
+  {
     slug: "parquet-viewer",
     category: "developer",
     icon: "table-2",
