@@ -2,7 +2,7 @@
 
 Saisissez deux valeurs positives quelconques pour une résistance et laissez les deux autres champs vides. Choisissez les unités correspondant à vos mesures. Modifier l’unité à côté d’un nombre change sa signification. Modifier l’unité d’un champ vide convertit son résultat.
 
-Par exemple, avec **12 V** aux bornes d’une résistance de **1 kΩ**, la résistance vaut 1 000 Ω. Le courant vaut `12 ÷ 1000 = 0.012 A`, soit **12 mA**. La puissance dissipée sous forme de chaleur vaut `12 × 0.012 = 0.144 W`, soit **144 mW**.
+Par exemple, avec **12 V** aux bornes d’une résistance de **1 kΩ**, la résistance vaut 1000 Ω. Le courant vaut `12 ÷ 1000 = 0.012 A`, soit **12 mA**. La puissance dissipée sous forme de chaleur vaut `12 × 0.012 = 0.144 W`, soit **144 mW**.
 
 ## Lien entre la loi d’Ohm et la puissance
 

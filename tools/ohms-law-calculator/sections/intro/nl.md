@@ -2,7 +2,7 @@
 
 Voer twee positieve waarden voor één weerstand in en laat de andere twee velden leeg. Kies de eenheden die bij je metingen passen. Een andere eenheid naast een getal verandert de betekenis van dat getal. Een andere eenheid bij een leeg veld rekent het resultaat om.
 
-Bij **12 V** over een weerstand van **1 kΩ** is de weerstand bijvoorbeeld 1.000 Ω. De stroom is `12 ÷ 1000 = 0.012 A`, oftewel **12 mA**. Het als warmte afgegeven vermogen is `12 × 0.012 = 0.144 W`, oftewel **144 mW**.
+Bij **12 V** over een weerstand van **1 kΩ** is de weerstand bijvoorbeeld 1000 Ω. De stroom is `12 ÷ 1000 = 0.012 A`, oftewel **12 mA**. Het als warmte afgegeven vermogen is `12 × 0.012 = 0.144 W`, oftewel **144 mW**.
 
 ## Hoe hangen de wet van Ohm en vermogen samen?
 

@@ -2,7 +2,7 @@
 
 Wpisz dowolne dwie dodatnie wartości dla jednego rezystora i pozostaw pozostałe pola puste. Wybierz jednostki pasujące do pomiarów. Zmiana jednostki przy liczbie zmienia jej znaczenie. Zmiana jednostki pustego pola przelicza jego wynik.
 
-Na przykład przy **12 V** na rezystorze **1 kΩ** opór wynosi 1 000 Ω. Natężenie to `12 ÷ 1000 = 0.012 A`, czyli **12 mA**. Moc wydzielana w postaci ciepła to `12 × 0.012 = 0.144 W`, czyli **144 mW**.
+Na przykład przy **12 V** na rezystorze **1 kΩ** opór wynosi 1000 Ω. Natężenie to `12 ÷ 1000 = 0.012 A`, czyli **12 mA**. Moc wydzielana w postaci ciepła to `12 × 0.012 = 0.144 W`, czyli **144 mW**.
 
 ## Jak wiążą się prawo Ohma i moc?
 

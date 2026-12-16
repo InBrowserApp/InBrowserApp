@@ -2,7 +2,7 @@
 
 Enter any two positive values for one resistor and leave the other two fields blank. Select the units that match your measurements. Changing a unit beside a number changes what that number means. Changing the unit of a blank field converts its result.
 
-For example, with **12 V** across a **1 kΩ** resistor, the resistance is 1,000 Ω. The current is `12 ÷ 1000 = 0.012 A`, or **12 mA**. The power dissipated as heat is `12 × 0.012 = 0.144 W`, or **144 mW**.
+For example, with **12 V** across a **1 kΩ** resistor, the resistance is 1000 Ω. The current is `12 ÷ 1000 = 0.012 A`, or **12 mA**. The power dissipated as heat is `12 × 0.012 = 0.144 W`, or **144 mW**.
 
 ## How Ohm’s law and power are related
 

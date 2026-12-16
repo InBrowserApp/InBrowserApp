@@ -2,7 +2,7 @@
 
 Inserisci due valori positivi qualsiasi per un resistore e lascia vuoti gli altri due campi. Seleziona le unità corrispondenti alle misure. Cambiare l’unità accanto a un numero ne modifica il significato. Cambiare l’unità di un campo vuoto converte il risultato.
 
-Per esempio, con **12 V** ai capi di un resistore da **1 kΩ**, la resistenza è 1.000 Ω. La corrente è `12 ÷ 1000 = 0.012 A`, cioè **12 mA**. La potenza dissipata in calore è `12 × 0.012 = 0.144 W`, cioè **144 mW**.
+Per esempio, con **12 V** ai capi di un resistore da **1 kΩ**, la resistenza è 1000 Ω. La corrente è `12 ÷ 1000 = 0.012 A`, cioè **12 mA**. La potenza dissipata in calore è `12 × 0.012 = 0.144 W`, cioè **144 mW**.
 
 ## Come sono legate la legge di Ohm e la potenza
 

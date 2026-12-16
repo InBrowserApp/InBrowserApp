@@ -2,7 +2,7 @@
 
 Gib zwei beliebige positive Werte für einen Widerstand ein und lasse die beiden anderen Felder leer. Wähle die zu deinen Messungen passenden Einheiten. Änderst du die Einheit neben einer Zahl, ändert sich deren Bedeutung. Änderst du die Einheit eines leeren Feldes, wird sein Ergebnis umgerechnet.
 
-Bei **12 V** an einem **1 kΩ**-Widerstand beträgt der Widerstand beispielsweise 1.000 Ω. Die Stromstärke ist `12 ÷ 1000 = 0.012 A`, also **12 mA**. Die als Wärme abgegebene Leistung ist `12 × 0.012 = 0.144 W`, also **144 mW**.
+Bei **12 V** an einem **1 kΩ**-Widerstand beträgt der Widerstand beispielsweise 1000 Ω. Die Stromstärke ist `12 ÷ 1000 = 0.012 A`, also **12 mA**. Die als Wärme abgegebene Leistung ist `12 × 0.012 = 0.144 W`, also **144 mW**.
 
 ## Wie hängen das ohmsche Gesetz und die Leistung zusammen?
 

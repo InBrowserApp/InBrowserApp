@@ -109,7 +109,7 @@ export default function OhmsLawCalculator({
           <ToolCopyButton
             key={copy}
             value={copy}
-            disabled={!rows}
+            disabled={!ready}
             copyLabel={m.copy}
             copiedLabel={m.copied}
             failedLabel={m.failed}

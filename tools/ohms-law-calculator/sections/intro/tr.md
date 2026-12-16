@@ -2,7 +2,7 @@
 
 Bir direnç için herhangi iki pozitif değer girin ve diğer iki alanı boş bırakın. Ölçümlerinize uygun birimleri seçin. Bir sayının yanındaki birimi değiştirmek sayının anlamını değiştirir. Boş alanın birimini değiştirmek sonucunu dönüştürür.
 
-Örneğin **1 kΩ** direnç üzerinde **12 V** varsa direnç 1.000 Ω’dur. Akım `12 ÷ 1000 = 0.012 A`, yani **12 mA** olur. Isı olarak harcanan güç `12 × 0.012 = 0.144 W`, yani **144 mW** olur.
+Örneğin **1 kΩ** direnç üzerinde **12 V** varsa direnç 1000 Ω’dur. Akım `12 ÷ 1000 = 0.012 A`, yani **12 mA** olur. Isı olarak harcanan güç `12 × 0.012 = 0.144 W`, yani **144 mW** olur.
 
 ## Ohm kanunu ile güç nasıl ilişkilidir?
 

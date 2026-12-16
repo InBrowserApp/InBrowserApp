@@ -2,7 +2,7 @@
 
 Nhập hai giá trị dương bất kỳ cho một điện trở và để trống hai ô còn lại. Chọn đơn vị phù hợp với số đo. Đổi đơn vị bên cạnh một số sẽ thay đổi ý nghĩa của số đó. Đổi đơn vị của ô trống sẽ chuyển đổi kết quả.
 
-Ví dụ, với **12 V** đặt vào điện trở **1 kΩ**, điện trở là 1.000 Ω. Dòng điện là `12 ÷ 1000 = 0.012 A`, tức **12 mA**. Công suất tỏa nhiệt là `12 × 0.012 = 0.144 W`, tức **144 mW**.
+Ví dụ, với **12 V** đặt vào điện trở **1 kΩ**, điện trở là 1000 Ω. Dòng điện là `12 ÷ 1000 = 0.012 A`, tức **12 mA**. Công suất tỏa nhiệt là `12 × 0.012 = 0.144 W`, tức **144 mW**.
 
 ## Mối liên hệ giữa định luật Ohm và công suất
 

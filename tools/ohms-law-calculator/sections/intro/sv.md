@@ -2,7 +2,7 @@
 
 Ange två positiva värden för ett motstånd och lämna de andra två fälten tomma. Välj enheter som passar dina mätningar. Om du ändrar enheten bredvid ett tal ändras talets betydelse. Ändrar du enheten i ett tomt fält räknas resultatet om.
 
-Med **12 V** över ett **1 kΩ**-motstånd är resistansen till exempel 1 000 Ω. Strömmen är `12 ÷ 1000 = 0.012 A`, eller **12 mA**. Effekten som avges som värme är `12 × 0.012 = 0.144 W`, eller **144 mW**.
+Med **12 V** över ett **1 kΩ**-motstånd är resistansen till exempel 1000 Ω. Strömmen är `12 ÷ 1000 = 0.012 A`, eller **12 mA**. Effekten som avges som värme är `12 × 0.012 = 0.144 W`, eller **144 mW**.
 
 ## Hur hänger Ohms lag och effekt ihop?
 

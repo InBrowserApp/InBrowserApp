@@ -2,7 +2,7 @@
 
 Masukkan mana-mana dua nilai positif untuk satu perintang dan biarkan dua medan lain kosong. Pilih unit yang sepadan dengan ukuran anda. Menukar unit di sebelah nombor mengubah makna nombor itu. Menukar unit medan kosong menukar hasilnya.
 
-Contohnya, dengan **12 V** merentasi perintang **1 kΩ**, rintangannya ialah 1,000 Ω. Arus ialah `12 ÷ 1000 = 0.012 A`, atau **12 mA**. Kuasa yang hilang sebagai haba ialah `12 × 0.012 = 0.144 W`, atau **144 mW**.
+Contohnya, dengan **12 V** merentasi perintang **1 kΩ**, rintangannya ialah 1000 Ω. Arus ialah `12 ÷ 1000 = 0.012 A`, atau **12 mA**. Kuasa yang hilang sebagai haba ialah `12 × 0.012 = 0.144 W`, atau **144 mW**.
 
 ## Hubungan hukum Ohm dengan kuasa
 

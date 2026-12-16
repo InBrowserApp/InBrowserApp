@@ -30,6 +30,17 @@ function solve({ V, I, R, P }: Partial<Record<Field, Decimal>>) {
   return null
 }
 
+function readAmount(text: string, lang: string) {
+  if (text.length > 20 || /e/i.test(text)) return null
+  const options = { allowGrouping: false }
+  const local = parseDecimalText(text, lang, options)
+  if (local.kind === "valid") return new D(local.value)
+  // Accept unambiguous decimal points without reinterpreting a local thousands group.
+  if (/^\+?[1-9]\d{0,2}\.\d{3}$/.test(text)) return null
+  const decimal = parseDecimalText(text, "en", options)
+  return decimal.kind === "valid" ? new D(decimal.value) : null
+}
+
 export function calculate(input: Inputs, selected: Inputs, lang: string) {
   const known: Partial<Record<Field, Decimal>> = {}
   const invalid: Field[] = []
@@ -37,13 +48,7 @@ export function calculate(input: Inputs, selected: Inputs, lang: string) {
   for (const k of fields) {
     const text = input[k].trim()
     if (!text) continue
-    const parsed =
-      text.length > 20 || /e/i.test(text)
-        ? null
-        : parseDecimalText(text, /^[+\d.]+$/.test(text) ? "en" : lang, {
-            allowGrouping: false,
-          })
-    const amount = parsed?.kind === "valid" ? new D(parsed.value) : null
+    const amount = readAmount(text, lang)
     if (!amount || amount.lte(0)) {
       invalid.push(k)
     } else known[k] = amount.mul(factor(k))

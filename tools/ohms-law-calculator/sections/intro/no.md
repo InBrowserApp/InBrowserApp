@@ -2,7 +2,7 @@
 
 Skriv inn to positive verdier for én motstand og la de andre to feltene stå tomme. Velg enhetene som passer målingene. Når du endrer enheten ved et tall, endrer du hva tallet betyr. Endrer du enheten i et tomt felt, omregnes resultatet.
 
-Med **12 V** over en **1 kΩ** motstand er motstanden for eksempel 1 000 Ω. Strømmen er `12 ÷ 1000 = 0.012 A`, eller **12 mA**. Effekten som avgis som varme er `12 × 0.012 = 0.144 W`, eller **144 mW**.
+Med **12 V** over en **1 kΩ** motstand er motstanden for eksempel 1000 Ω. Strømmen er `12 ÷ 1000 = 0.012 A`, eller **12 mA**. Effekten som avgis som varme er `12 × 0.012 = 0.144 W`, eller **144 mW**.
 
 ## Hvordan henger Ohms lov og effekt sammen?
 

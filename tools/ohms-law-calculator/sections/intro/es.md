@@ -2,7 +2,7 @@
 
 Introduce dos valores positivos cualesquiera para una resistencia y deja vacíos los otros dos campos. Selecciona las unidades correspondientes a tus medidas. Cambiar la unidad junto a un número cambia su significado. Cambiar la unidad de un campo vacío convierte su resultado.
 
-Por ejemplo, con **12 V** en una resistencia de **1 kΩ**, la resistencia es 1.000 Ω. La corriente es `12 ÷ 1000 = 0.012 A`, o **12 mA**. La potencia disipada como calor es `12 × 0.012 = 0.144 W`, o **144 mW**.
+Por ejemplo, con **12 V** en una resistencia de **1 kΩ**, la resistencia es 1000 Ω. La corriente es `12 ÷ 1000 = 0.012 A`, o **12 mA**. La potencia disipada como calor es `12 × 0.012 = 0.144 W`, o **144 mW**.
 
 ## Relación entre la ley de Ohm y la potencia
 

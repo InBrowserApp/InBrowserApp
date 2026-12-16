@@ -2,7 +2,7 @@
 
 Masukkan dua nilai positif untuk satu resistor dan biarkan dua kolom lainnya kosong. Pilih satuan yang sesuai dengan pengukuran. Mengubah satuan di samping angka mengubah arti angka tersebut. Mengubah satuan pada kolom kosong mengonversi hasilnya.
 
-Misalnya, dengan **12 V** pada resistor **1 kΩ**, hambatannya 1.000 Ω. Arusnya `12 ÷ 1000 = 0.012 A`, atau **12 mA**. Daya yang terbuang sebagai panas adalah `12 × 0.012 = 0.144 W`, atau **144 mW**.
+Misalnya, dengan **12 V** pada resistor **1 kΩ**, hambatannya 1000 Ω. Arusnya `12 ÷ 1000 = 0.012 A`, atau **12 mA**. Daya yang terbuang sebagai panas adalah `12 × 0.012 = 0.144 W`, atau **144 mW**.
 
 ## Hubungan hukum Ohm dan daya
 

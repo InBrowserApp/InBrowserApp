@@ -2,7 +2,7 @@
 
 Digite dois valores positivos quaisquer para um resistor e deixe os outros dois campos em branco. Selecione as unidades correspondentes às medidas. Alterar a unidade ao lado de um número muda seu significado. Alterar a unidade de um campo vazio converte o resultado.
 
-Por exemplo, com **12 V** em um resistor de **1 kΩ**, a resistência é 1.000 Ω. A corrente é `12 ÷ 1000 = 0.012 A`, ou **12 mA**. A potência dissipada como calor é `12 × 0.012 = 0.144 W`, ou **144 mW**.
+Por exemplo, com **12 V** em um resistor de **1 kΩ**, a resistência é 1000 Ω. A corrente é `12 ÷ 1000 = 0.012 A`, ou **12 mA**. A potência dissipada como calor é `12 × 0.012 = 0.144 W`, ou **144 mW**.
 
 ## Como a lei de Ohm e a potência se relacionam
 

@@ -65,7 +65,18 @@ test("updates result units and clears stale results until a valid pair remains",
   edit("0")
   expect(screen.getByRole("alert").textContent).toBe(m.invalid)
   fireEvent.click(button(m.clear))
+  expect(screen.getAllByRole("combobox")[1]).toHaveProperty("value", "A")
   expect(button(m.copy)).toHaveProperty("disabled", true)
   fireEvent.click(button(m.example))
   expect(screen.getByText("12 mA")).toBeTruthy()
+})
+
+test("distinguishes decimal points from ambiguous local thousands groups", () => {
+  const read = (R: string, lang = "de") =>
+    calculate({ ...empty, V: "12", R }, standard, lang)
+  expect(read("1000").rows?.[1]?.value).toBe("0,012 A")
+  expect(read("1.000").invalid).toEqual(["R"])
+  expect(read("1,000").rows?.[1]?.value).toBe("12 A")
+  expect(read("1.000", "en").rows?.[1]?.value).toBe("12 A")
+  expect(read("0.012").rows?.[1]?.value).toBe("1000 A")
 })
