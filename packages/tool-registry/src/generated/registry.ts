@@ -20321,6 +20321,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "color-mixer",
+    category: "web",
+    icon: "paint-bucket",
+    tags: [
+      "color mixer",
+      "color blender",
+      "mix two colors",
+      "hex color mixer",
+      "rgb blend",
+      "CSS color-mix",
+      "linear sRGB",
+      "tints and shades",
+    ],
+    locales: {
+      ar: {
+        name: "أداة مزج الألوان",
+        description:
+          "امزج لونين بصيغة HEX بأي نسبة. قارن بين المزج العادي والخطي في sRGB، وعاين الدرجات الوسيطة وانسخ قيمة HEX أو RGB أو دالة color-mix() في CSS.",
+      },
+      de: {
+        name: "Farbmischer",
+        description:
+          "Mische zwei HEX-Farben in jedem Verhältnis. Vergleiche sRGB und lineares sRGB, probiere Zwischentöne aus und kopiere HEX, RGB oder color-mix() für CSS.",
+      },
+      en: {
+        name: "Color Mixer",
+        description:
+          "Mix two HEX colors in any proportion. Compare sRGB and linear-light blends, preview intermediate shades and copy HEX, RGB or CSS color-mix() values.",
+      },
+      es: {
+        name: "Mezclador de colores",
+        description:
+          "Mezcla dos colores HEX en la proporción que quieras. Compara sRGB y sRGB lineal, explora tonos intermedios y copia el código HEX, RGB o la función CSS color-mix().",
+      },
+      fr: {
+        name: "Mélangeur de couleurs",
+        description:
+          "Mélangez deux couleurs HEX dans les proportions de votre choix. Comparez le sRGB et le sRGB linéaire, puis copiez le code HEX, RGB ou la fonction CSS color-mix().",
+      },
+      he: {
+        name: "ערבוב צבעים",
+        description:
+          "ערבבו שני צבעי HEX בכל יחס. השוו בין ערבוב ב־sRGB רגיל וליניארי, צפו בגוני הביניים והעתיקו ערכי HEX או RGB או ביטוי color-mix() ל־CSS.",
+      },
+      hi: {
+        name: "कलर मिक्सर",
+        description:
+          "दो HEX रंगों को किसी भी अनुपात में मिलाएँ। sRGB और लीनियर sRGB के नतीजों की तुलना करें, बीच के शेड देखें और HEX, RGB या CSS का color-mix() कोड कॉपी करें।",
+      },
+      id: {
+        name: "Pencampur Warna",
+        description:
+          "Campurkan dua warna HEX dengan rasio pilihan Anda. Bandingkan hasil sRGB dan sRGB linear, lihat warna peralihan, lalu salin HEX, RGB, atau kode CSS color-mix().",
+      },
+      it: {
+        name: "Miscelatore di colori",
+        description:
+          "Mescola due colori HEX in qualsiasi proporzione. Confronta sRGB e sRGB lineare, prova le tonalità intermedie e copia il codice HEX, RGB o la funzione CSS color-mix().",
+      },
+      ja: {
+        name: "カラーミキサー",
+        description:
+          "2色のHEXカラーコードを好きな比率で混ぜ、sRGBとリニアsRGBの仕上がりを比較できます。中間色を確認し、HEX、RGB、CSSのcolor-mix()をコピーできます。",
+      },
+      ko: {
+        name: "색상 혼합기",
+        description:
+          "두 HEX 색상을 원하는 비율로 섞어 중간색을 확인하고 sRGB와 선형 sRGB의 결과를 비교하세요. HEX, RGB 또는 CSS color-mix() 값을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Pencampur Warna",
+        description:
+          "Campurkan dua warna HEX mengikut nisbah pilihan anda. Bandingkan hasil sRGB dan sRGB linear, lihat warna perantaraan dan salin HEX, RGB atau kod CSS color-mix().",
+      },
+      nl: {
+        name: "Kleuren mengen",
+        description:
+          "Meng twee HEX-kleuren in elke verhouding. Vergelijk sRGB met lineair sRGB, bekijk de tussenkleuren en kopieer HEX, RGB of color-mix() voor CSS.",
+      },
+      no: {
+        name: "Fargeblander",
+        description:
+          "Bland to HEX-farger i ønsket forhold. Sammenlign sRGB og lineær sRGB, se mellomtonene og kopier HEX, RGB eller color-mix() til CSS.",
+      },
+      pl: {
+        name: "Mieszanie kolorów online",
+        description:
+          "Połącz dwa kolory HEX w dowolnych proporcjach. Porównaj sRGB z liniowym sRGB, zobacz odcienie pośrednie i skopiuj kod HEX, RGB lub funkcję CSS color-mix().",
+      },
+      pt: {
+        name: "Misturador de cores",
+        description:
+          "Misture duas cores HEX na proporção que quiser. Compare sRGB e sRGB linear, teste tons intermediários e copie o código HEX, RGB ou a função CSS color-mix().",
+      },
+      ru: {
+        name: "Смешивание цветов онлайн",
+        description:
+          "Смешайте два цвета HEX в любой пропорции. Сравните sRGB и линейное sRGB, посмотрите промежуточные оттенки и скопируйте код HEX, RGB или выражение CSS color-mix().",
+      },
+      sv: {
+        name: "Färgblandare",
+        description:
+          "Blanda två HEX-färger i valfria proportioner. Jämför sRGB och linjärt sRGB, se mellannyanser och kopiera HEX, RGB eller color-mix() för CSS.",
+      },
+      th: {
+        name: "เครื่องผสมสีออนไลน์",
+        description:
+          "ผสมสีจากรหัส HEX สองสีในสัดส่วนที่ต้องการ ดูเฉดสีระหว่างสองสี เปรียบเทียบผลแบบ sRGB กับ sRGB เชิงเส้น แล้วคัดลอกค่า HEX, RGB หรือ CSS color-mix()",
+      },
+      tr: {
+        name: "Renk Karıştırıcı",
+        description:
+          "İki HEX rengini istediğiniz oranda karıştırın. sRGB ve doğrusal sRGB sonuçlarını karşılaştırın, ara tonları deneyin ve HEX, RGB veya CSS color-mix() değerini kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ trộn màu",
+        description:
+          "Trộn hai màu theo mã HEX với tỷ lệ tùy chọn. So sánh kết quả giữa sRGB và sRGB tuyến tính, xem các màu trung gian và sao chép mã HEX, RGB hoặc hàm CSS color-mix().",
+      },
+      "zh-CN": {
+        name: "在线混色器",
+        description:
+          "按任意比例混合两种 HEX 颜色，对比 sRGB 与线性 sRGB 的混色效果，预览中间色，并复制 HEX、RGB 色值或 CSS color-mix() 表达式。",
+      },
+      "zh-TW": {
+        name: "線上混色器",
+        description:
+          "按任意比例混合兩種 HEX 色碼，預覽中間色，比較 sRGB 與線性 sRGB 的混色效果。可複製 HEX、RGB 色碼或 CSS color-mix() 表達式。",
+      },
+    },
+    relatedGroups: ["web-colors"],
+    relatedTools: [
+      "color-palette-generator",
+      "color-contrast-checker",
+      "color-picker",
+      "color-converter",
+      "css-gradient-generator",
+    ],
+  },
+  {
     slug: "color-palette-generator",
     category: "web",
     icon: "palette",
@@ -144685,6 +144825,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "color-picker",
       "color-contrast-checker",
       "html-color-names",
+    ],
+  },
+  "color-mixer": {
+    slug: "color-mixer",
+    category: "web",
+    icon: "paint-bucket",
+    tags: [
+      "color mixer",
+      "color blender",
+      "mix two colors",
+      "hex color mixer",
+      "rgb blend",
+      "CSS color-mix",
+      "linear sRGB",
+      "tints and shades",
+    ],
+    locales: {
+      ar: {
+        name: "أداة مزج الألوان",
+        description:
+          "امزج لونين بصيغة HEX بأي نسبة. قارن بين المزج العادي والخطي في sRGB، وعاين الدرجات الوسيطة وانسخ قيمة HEX أو RGB أو دالة color-mix() في CSS.",
+      },
+      de: {
+        name: "Farbmischer",
+        description:
+          "Mische zwei HEX-Farben in jedem Verhältnis. Vergleiche sRGB und lineares sRGB, probiere Zwischentöne aus und kopiere HEX, RGB oder color-mix() für CSS.",
+      },
+      en: {
+        name: "Color Mixer",
+        description:
+          "Mix two HEX colors in any proportion. Compare sRGB and linear-light blends, preview intermediate shades and copy HEX, RGB or CSS color-mix() values.",
+      },
+      es: {
+        name: "Mezclador de colores",
+        description:
+          "Mezcla dos colores HEX en la proporción que quieras. Compara sRGB y sRGB lineal, explora tonos intermedios y copia el código HEX, RGB o la función CSS color-mix().",
+      },
+      fr: {
+        name: "Mélangeur de couleurs",
+        description:
+          "Mélangez deux couleurs HEX dans les proportions de votre choix. Comparez le sRGB et le sRGB linéaire, puis copiez le code HEX, RGB ou la fonction CSS color-mix().",
+      },
+      he: {
+        name: "ערבוב צבעים",
+        description:
+          "ערבבו שני צבעי HEX בכל יחס. השוו בין ערבוב ב־sRGB רגיל וליניארי, צפו בגוני הביניים והעתיקו ערכי HEX או RGB או ביטוי color-mix() ל־CSS.",
+      },
+      hi: {
+        name: "कलर मिक्सर",
+        description:
+          "दो HEX रंगों को किसी भी अनुपात में मिलाएँ। sRGB और लीनियर sRGB के नतीजों की तुलना करें, बीच के शेड देखें और HEX, RGB या CSS का color-mix() कोड कॉपी करें।",
+      },
+      id: {
+        name: "Pencampur Warna",
+        description:
+          "Campurkan dua warna HEX dengan rasio pilihan Anda. Bandingkan hasil sRGB dan sRGB linear, lihat warna peralihan, lalu salin HEX, RGB, atau kode CSS color-mix().",
+      },
+      it: {
+        name: "Miscelatore di colori",
+        description:
+          "Mescola due colori HEX in qualsiasi proporzione. Confronta sRGB e sRGB lineare, prova le tonalità intermedie e copia il codice HEX, RGB o la funzione CSS color-mix().",
+      },
+      ja: {
+        name: "カラーミキサー",
+        description:
+          "2色のHEXカラーコードを好きな比率で混ぜ、sRGBとリニアsRGBの仕上がりを比較できます。中間色を確認し、HEX、RGB、CSSのcolor-mix()をコピーできます。",
+      },
+      ko: {
+        name: "색상 혼합기",
+        description:
+          "두 HEX 색상을 원하는 비율로 섞어 중간색을 확인하고 sRGB와 선형 sRGB의 결과를 비교하세요. HEX, RGB 또는 CSS color-mix() 값을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Pencampur Warna",
+        description:
+          "Campurkan dua warna HEX mengikut nisbah pilihan anda. Bandingkan hasil sRGB dan sRGB linear, lihat warna perantaraan dan salin HEX, RGB atau kod CSS color-mix().",
+      },
+      nl: {
+        name: "Kleuren mengen",
+        description:
+          "Meng twee HEX-kleuren in elke verhouding. Vergelijk sRGB met lineair sRGB, bekijk de tussenkleuren en kopieer HEX, RGB of color-mix() voor CSS.",
+      },
+      no: {
+        name: "Fargeblander",
+        description:
+          "Bland to HEX-farger i ønsket forhold. Sammenlign sRGB og lineær sRGB, se mellomtonene og kopier HEX, RGB eller color-mix() til CSS.",
+      },
+      pl: {
+        name: "Mieszanie kolorów online",
+        description:
+          "Połącz dwa kolory HEX w dowolnych proporcjach. Porównaj sRGB z liniowym sRGB, zobacz odcienie pośrednie i skopiuj kod HEX, RGB lub funkcję CSS color-mix().",
+      },
+      pt: {
+        name: "Misturador de cores",
+        description:
+          "Misture duas cores HEX na proporção que quiser. Compare sRGB e sRGB linear, teste tons intermediários e copie o código HEX, RGB ou a função CSS color-mix().",
+      },
+      ru: {
+        name: "Смешивание цветов онлайн",
+        description:
+          "Смешайте два цвета HEX в любой пропорции. Сравните sRGB и линейное sRGB, посмотрите промежуточные оттенки и скопируйте код HEX, RGB или выражение CSS color-mix().",
+      },
+      sv: {
+        name: "Färgblandare",
+        description:
+          "Blanda två HEX-färger i valfria proportioner. Jämför sRGB och linjärt sRGB, se mellannyanser och kopiera HEX, RGB eller color-mix() för CSS.",
+      },
+      th: {
+        name: "เครื่องผสมสีออนไลน์",
+        description:
+          "ผสมสีจากรหัส HEX สองสีในสัดส่วนที่ต้องการ ดูเฉดสีระหว่างสองสี เปรียบเทียบผลแบบ sRGB กับ sRGB เชิงเส้น แล้วคัดลอกค่า HEX, RGB หรือ CSS color-mix()",
+      },
+      tr: {
+        name: "Renk Karıştırıcı",
+        description:
+          "İki HEX rengini istediğiniz oranda karıştırın. sRGB ve doğrusal sRGB sonuçlarını karşılaştırın, ara tonları deneyin ve HEX, RGB veya CSS color-mix() değerini kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ trộn màu",
+        description:
+          "Trộn hai màu theo mã HEX với tỷ lệ tùy chọn. So sánh kết quả giữa sRGB và sRGB tuyến tính, xem các màu trung gian và sao chép mã HEX, RGB hoặc hàm CSS color-mix().",
+      },
+      "zh-CN": {
+        name: "在线混色器",
+        description:
+          "按任意比例混合两种 HEX 颜色，对比 sRGB 与线性 sRGB 的混色效果，预览中间色，并复制 HEX、RGB 色值或 CSS color-mix() 表达式。",
+      },
+      "zh-TW": {
+        name: "線上混色器",
+        description:
+          "按任意比例混合兩種 HEX 色碼，預覽中間色，比較 sRGB 與線性 sRGB 的混色效果。可複製 HEX、RGB 色碼或 CSS color-mix() 表達式。",
+      },
+    },
+    relatedGroups: ["web-colors"],
+    relatedTools: [
+      "color-palette-generator",
+      "color-contrast-checker",
+      "color-picker",
+      "color-converter",
+      "css-gradient-generator",
     ],
   },
   "color-palette-generator": {

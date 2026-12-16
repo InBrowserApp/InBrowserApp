@@ -769,6 +769,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Kleuren mengen",
+    slug: "color-mixer",
+  },
+  {
+    category: "web",
     name: "Kleurenpaletgenerator",
     slug: "color-palette-generator",
   },

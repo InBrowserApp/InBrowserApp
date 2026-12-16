@@ -1,0 +1,17 @@
+{
+  "first": "First color",
+  "second": "Second color",
+  "pickFirst": "Pick the first color",
+  "pickSecond": "Pick the second color",
+  "invalid": "Enter 3 or 6 HEX digits, like #09F or #0099FF.",
+  "ratio": "Share of second color",
+  "space": "Mixing method",
+  "standard": "sRGB",
+  "linear": "Linear sRGB",
+  "result": "Mixed color",
+  "steps": "Mix ratios",
+  "choose": "Use {percent} of the second color",
+  "copy": "Copy {format}",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

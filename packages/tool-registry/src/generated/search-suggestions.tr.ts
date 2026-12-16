@@ -769,6 +769,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Renk Karıştırıcı",
+    slug: "color-mixer",
+  },
+  {
+    category: "web",
     name: "Renk Paleti Oluşturucu",
     slug: "color-palette-generator",
   },

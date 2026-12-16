@@ -1,0 +1,4 @@
+{
+  "name": "색상 혼합기",
+  "description": "두 HEX 색상을 원하는 비율로 섞어 중간색을 확인하고 sRGB와 선형 sRGB의 결과를 비교하세요. HEX, RGB 또는 CSS color-mix() 값을 복사할 수 있습니다."
+}

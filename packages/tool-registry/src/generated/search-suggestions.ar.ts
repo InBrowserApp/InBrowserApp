@@ -769,6 +769,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "أداة مزج الألوان",
+    slug: "color-mixer",
+  },
+  {
+    category: "web",
     name: "مولّد لوحات الألوان",
     slug: "color-palette-generator",
   },

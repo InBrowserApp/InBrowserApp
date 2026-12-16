@@ -1,0 +1,17 @@
+{
+  "first": "Første farge",
+  "second": "Andre farge",
+  "pickFirst": "Velg den første fargen",
+  "pickSecond": "Velg den andre fargen",
+  "invalid": "Skriv inn 3 eller 6 heksadesimale sifre, som #09F eller #0099FF.",
+  "ratio": "Andel av den andre fargen",
+  "space": "Blandemetode",
+  "standard": "sRGB",
+  "linear": "Lineær sRGB",
+  "result": "Blandet farge",
+  "steps": "Blandingsforhold",
+  "choose": "Bruk {percent} av den andre fargen",
+  "copy": "Kopier {format}",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

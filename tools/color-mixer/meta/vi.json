@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ trộn màu",
+  "description": "Trộn hai màu theo mã HEX với tỷ lệ tùy chọn. So sánh kết quả giữa sRGB và sRGB tuyến tính, xem các màu trung gian và sao chép mã HEX, RGB hoặc hàm CSS color-mix()."
+}

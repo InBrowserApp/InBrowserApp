@@ -1,0 +1,17 @@
+{
+  "first": "Primer color",
+  "second": "Segundo color",
+  "pickFirst": "Elegir el primer color",
+  "pickSecond": "Elegir el segundo color",
+  "invalid": "Introduce 3 o 6 dígitos hexadecimales, como #09F o #0099FF.",
+  "ratio": "Proporción del segundo color",
+  "space": "Método de mezcla",
+  "standard": "sRGB",
+  "linear": "sRGB lineal",
+  "result": "Color resultante",
+  "steps": "Proporciones de mezcla",
+  "choose": "Usar un {percent} del segundo color",
+  "copy": "Copiar {format}",
+  "copied": "Copiado",
+  "failed": "Error al copiar"
+}

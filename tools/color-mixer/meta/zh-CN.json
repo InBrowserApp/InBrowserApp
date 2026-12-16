@@ -1,0 +1,4 @@
+{
+  "name": "在线混色器",
+  "description": "按任意比例混合两种 HEX 颜色，对比 sRGB 与线性 sRGB 的混色效果，预览中间色，并复制 HEX、RGB 色值或 CSS color-mix() 表达式。"
+}

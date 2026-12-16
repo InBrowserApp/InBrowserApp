@@ -769,6 +769,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Pencampur Warna",
+    slug: "color-mixer",
+  },
+  {
+    category: "web",
     name: "Generator Palet Warna",
     slug: "color-palette-generator",
   },

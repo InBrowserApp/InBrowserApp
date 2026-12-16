@@ -1,0 +1,17 @@
+{
+  "first": "Eerste kleur",
+  "second": "Tweede kleur",
+  "pickFirst": "Kies de eerste kleur",
+  "pickSecond": "Kies de tweede kleur",
+  "invalid": "Voer 3 of 6 HEX-cijfers in, zoals #09F of #0099FF.",
+  "ratio": "Aandeel tweede kleur",
+  "space": "Mengmethode",
+  "standard": "sRGB",
+  "linear": "Lineair sRGB",
+  "result": "Mengkleur",
+  "steps": "Mengverhoudingen",
+  "choose": "Gebruik {percent} van de tweede kleur",
+  "copy": "{format} kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

@@ -160,6 +160,7 @@
     "@tool/color-contrast-checker": "workspace:*",
     "@tool/color-contrast-matrix": "workspace:*",
     "@tool/color-converter": "workspace:*",
+    "@tool/color-mixer": "workspace:*",
     "@tool/color-palette-generator": "workspace:*",
     "@tool/color-picker": "workspace:*",
     "@tool/comic-image-extractor": "workspace:*",

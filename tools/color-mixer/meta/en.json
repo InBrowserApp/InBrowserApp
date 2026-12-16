@@ -1,0 +1,4 @@
+{
+  "name": "Color Mixer",
+  "description": "Mix two HEX colors in any proportion. Compare sRGB and linear-light blends, preview intermediate shades and copy HEX, RGB or CSS color-mix() values."
+}

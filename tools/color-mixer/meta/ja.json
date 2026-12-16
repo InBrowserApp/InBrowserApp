@@ -1,0 +1,4 @@
+{
+  "name": "カラーミキサー",
+  "description": "2色のHEXカラーコードを好きな比率で混ぜ、sRGBとリニアsRGBの仕上がりを比較できます。中間色を確認し、HEX、RGB、CSSのcolor-mix()をコピーできます。"
+}

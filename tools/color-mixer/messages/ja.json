@@ -1,0 +1,17 @@
+{
+  "first": "1色目",
+  "second": "2色目",
+  "pickFirst": "1色目を選択",
+  "pickSecond": "2色目を選択",
+  "invalid": "#09F や #0099FF のように、3桁または6桁の16進数で入力してください。",
+  "ratio": "2色目の割合",
+  "space": "混色方法",
+  "standard": "sRGB",
+  "linear": "リニアsRGB",
+  "result": "混ぜた色",
+  "steps": "混色比率",
+  "choose": "2色目の割合を {percent} にする",
+  "copy": "{format} をコピー",
+  "copied": "コピーしました",
+  "failed": "コピーできませんでした"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Färgblandare",
+  "description": "Blanda två HEX-färger i valfria proportioner. Jämför sRGB och linjärt sRGB, se mellannyanser och kopiera HEX, RGB eller color-mix() för CSS."
+}

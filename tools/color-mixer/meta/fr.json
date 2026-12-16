@@ -1,0 +1,4 @@
+{
+  "name": "Mélangeur de couleurs",
+  "description": "Mélangez deux couleurs HEX dans les proportions de votre choix. Comparez le sRGB et le sRGB linéaire, puis copiez le code HEX, RGB ou la fonction CSS color-mix()."
+}

@@ -769,6 +769,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "線上混色器",
+    slug: "color-mixer",
+  },
+  {
+    category: "web",
     name: "配色方案產生器",
     slug: "color-palette-generator",
   },
