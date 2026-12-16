@@ -16378,6 +16378,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "css-filter-generator",
+    language: "ar",
+  },
+  {
+    slug: "css-filter-generator",
+    language: "de",
+  },
+  {
+    slug: "css-filter-generator",
+    language: "en",
+  },
+  {
+    slug: "css-filter-generator",
+    language: "es",
+  },
+  {
+    slug: "css-filter-generator",
+    language: "fr",
+  },
+  {
+    slug: "css-filter-generator",
+    language: "he",
+  },
+  {
+    slug: "css-filter-generator",
+    language: "hi",
+  },
+  {
+    slug: "css-filter-generator",
+    language: "id",
+  },
+  {
+    slug: "css-filter-generator",
+    language: "it",
+  },
+  {
+    slug: "css-filter-generator",
+    language: "ja",
+  },
+  {
+    slug: "css-filter-generator",
+    language: "ko",
+  },
+  {
+    slug: "css-filter-generator",
+    language: "ms",
+  },
+  {
+    slug: "css-filter-generator",
+    language: "nl",
+  },
+  {
+    slug: "css-filter-generator",
+    language: "no",
+  },
+  {
+    slug: "css-filter-generator",
+    language: "pl",
+  },
+  {
+    slug: "css-filter-generator",
+    language: "pt",
+  },
+  {
+    slug: "css-filter-generator",
+    language: "ru",
+  },
+  {
+    slug: "css-filter-generator",
+    language: "sv",
+  },
+  {
+    slug: "css-filter-generator",
+    language: "th",
+  },
+  {
+    slug: "css-filter-generator",
+    language: "tr",
+  },
+  {
+    slug: "css-filter-generator",
+    language: "vi",
+  },
+  {
+    slug: "css-filter-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "css-filter-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "css-flexbox-generator",
     language: "ar",
   },

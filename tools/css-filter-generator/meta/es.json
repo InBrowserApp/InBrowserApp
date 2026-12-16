@@ -1,0 +1,4 @@
+{
+  "name": "Generador de filtros CSS",
+  "description": "Previsualiza filtros CSS en una imagen de ejemplo o propia. Combina desenfoque, brillo, contraste, escala de grises y efectos de color y copia la declaración filter."
+}

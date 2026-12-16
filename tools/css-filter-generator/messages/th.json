@@ -1,0 +1,22 @@
+{
+  "preview": "ตัวอย่าง CSS filter",
+  "choose": "เลือกรูปภาพ",
+  "sample": "ใช้ภาพตัวอย่าง",
+  "original": "แสดงต้นฉบับ",
+  "loading": "กำลังเปิดรูปภาพ…",
+  "error": "เลือกภาพนิ่ง PNG, JPEG หรือ WebP ที่อ่านได้",
+  "controls": "ฟิลเตอร์",
+  "reset": "รีเซ็ต",
+  "brightness": "ความสว่าง",
+  "contrast": "คอนทราสต์",
+  "saturate": "ความอิ่มสี",
+  "hue-rotate": "หมุนเฉดสี",
+  "grayscale": "ระดับสีเทา",
+  "sepia": "ซีเปีย",
+  "invert": "กลับสี",
+  "opacity": "ความทึบ",
+  "blur": "เบลอ",
+  "copy": "คัดลอก CSS",
+  "copied": "คัดลอกแล้ว",
+  "failed": "คัดลอกไม่สำเร็จ"
+}

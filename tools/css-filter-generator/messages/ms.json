@@ -1,0 +1,22 @@
+{
+  "preview": "Pratonton penapis CSS",
+  "choose": "Pilih imej",
+  "sample": "Gunakan sampel",
+  "original": "Tunjukkan asal",
+  "loading": "Membuka imej…",
+  "error": "Pilih imej PNG, JPEG atau WebP pegun yang boleh dibaca.",
+  "controls": "Penapis",
+  "reset": "Set semula",
+  "brightness": "Kecerahan",
+  "contrast": "Kontras",
+  "saturate": "Ketepuan",
+  "hue-rotate": "Putaran rona",
+  "grayscale": "Skala kelabu",
+  "sepia": "Sepia",
+  "invert": "Songsangkan warna",
+  "opacity": "Kelegapan",
+  "blur": "Kabur",
+  "copy": "Salin CSS",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

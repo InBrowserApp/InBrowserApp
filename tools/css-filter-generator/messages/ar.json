@@ -1,0 +1,22 @@
+{
+  "preview": "معاينة مرشح CSS",
+  "choose": "اختر صورة",
+  "sample": "استخدام العينة",
+  "original": "عرض الأصل",
+  "loading": "جارٍ فتح الصورة…",
+  "error": "اختر صورة PNG أو JPEG أو WebP ثابتة وقابلة للقراءة.",
+  "controls": "المرشحات",
+  "reset": "إعادة ضبط",
+  "brightness": "السطوع",
+  "contrast": "التباين",
+  "saturate": "التشبع",
+  "hue-rotate": "تدوير درجة اللون",
+  "grayscale": "تدرج رمادي",
+  "sepia": "بني داكن",
+  "invert": "عكس الألوان",
+  "opacity": "العتامة",
+  "blur": "التمويه",
+  "copy": "نسخ CSS",
+  "copied": "تم النسخ",
+  "failed": "تعذر النسخ"
+}

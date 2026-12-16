@@ -1,0 +1,22 @@
+{
+  "preview": "תצוגת מסנן CSS",
+  "choose": "בחירת תמונה",
+  "sample": "שימוש בדוגמה",
+  "original": "הצגת המקור",
+  "loading": "פותחים תמונה…",
+  "error": "בחרו תמונת PNG, JPEG או WebP סטטית וקריאה.",
+  "controls": "מסננים",
+  "reset": "איפוס",
+  "brightness": "בהירות",
+  "contrast": "ניגודיות",
+  "saturate": "רוויה",
+  "hue-rotate": "סיבוב גוון",
+  "grayscale": "גווני אפור",
+  "sepia": "ספיה",
+  "invert": "היפוך צבעים",
+  "opacity": "אטימות",
+  "blur": "טשטוש",
+  "copy": "העתקת CSS",
+  "copied": "הועתק",
+  "failed": "ההעתקה נכשלה"
+}

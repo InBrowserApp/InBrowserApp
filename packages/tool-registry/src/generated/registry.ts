@@ -23606,6 +23606,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["css-gradient-generator", "css-box-shadow-generator"],
   },
   {
+    slug: "css-filter-generator",
+    category: "web",
+    icon: "palette",
+    tags: [
+      "CSS filter",
+      "image filters",
+      "blur",
+      "grayscale",
+      "hue rotate",
+      "invert",
+      "sepia",
+      "saturate",
+      "opacity",
+      "generator",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد مرشحات CSS",
+        description:
+          "عاين مرشحات CSS على عينة أو صورتك. ادمج التمويه والسطوع والتباين والتدرج الرمادي وتأثيرات الألوان، ثم انسخ تصريح filter.",
+      },
+      de: {
+        name: "CSS-Filter-Generator",
+        description:
+          "Zeige CSS-Filter auf einem Beispiel oder deinem eigenen Bild. Kombiniere Unschärfe, Helligkeit, Kontrast, Graustufen und Farbeffekte und kopiere die Filterdeklaration.",
+      },
+      en: {
+        name: "CSS Filter Generator",
+        description:
+          "Preview CSS filters on a sample or your own image. Combine blur, brightness, contrast, grayscale and color effects, then copy the filter declaration.",
+      },
+      es: {
+        name: "Generador de filtros CSS",
+        description:
+          "Previsualiza filtros CSS en una imagen de ejemplo o propia. Combina desenfoque, brillo, contraste, escala de grises y efectos de color y copia la declaración filter.",
+      },
+      fr: {
+        name: "Générateur de filtres CSS",
+        description:
+          "Prévisualisez des filtres CSS sur un exemple ou votre image. Combinez flou, luminosité, contraste, niveaux de gris et effets de couleur, puis copiez la déclaration filter.",
+      },
+      he: {
+        name: "מחולל מסנני CSS",
+        description:
+          "הציגו מסנני CSS על דוגמה או תמונה משלכם. שלבו טשטוש, בהירות, ניגודיות, גווני אפור ואפקטי צבע והעתיקו את הצהרת filter.",
+      },
+      hi: {
+        name: "CSS फ़िल्टर जनरेटर",
+        description:
+          "नमूने या अपनी इमेज पर CSS फ़िल्टर देखें। ब्लर, चमक, कंट्रास्ट, ग्रेस्केल और रंग प्रभाव मिलाएँ, फिर filter डिक्लेरेशन कॉपी करें।",
+      },
+      id: {
+        name: "Generator Filter CSS",
+        description:
+          "Pratinjau filter CSS pada contoh atau gambar Anda. Gabungkan blur, kecerahan, kontras, skala abu-abu, dan efek warna, lalu salin deklarasi filter.",
+      },
+      it: {
+        name: "Generatore di filtri CSS",
+        description:
+          "Visualizza i filtri CSS su un esempio o sulla tua immagine. Combina sfocatura, luminosità, contrasto, scala di grigi ed effetti di colore, poi copia la dichiarazione filter.",
+      },
+      ja: {
+        name: "CSSフィルタージェネレーター",
+        description:
+          "サンプルや自分の画像でCSSフィルターをプレビューします。ぼかし、明るさ、コントラスト、グレースケール、色効果を組み合わせてfilter宣言をコピーできます。",
+      },
+      ko: {
+        name: "CSS 필터 생성기",
+        description:
+          "샘플이나 내 이미지에서 CSS 필터를 미리 보세요. 흐림, 밝기, 대비, 회색조와 색상 효과를 조합하고 filter 선언을 복사합니다.",
+      },
+      ms: {
+        name: "Penjana Penapis CSS",
+        description:
+          "Pratonton penapis CSS pada sampel atau imej anda. Gabungkan kabur, kecerahan, kontras, skala kelabu dan kesan warna, kemudian salin deklarasi filter.",
+      },
+      nl: {
+        name: "CSS-filtergenerator",
+        description:
+          "Bekijk CSS-filters op een voorbeeld of je eigen afbeelding. Combineer vervaging, helderheid, contrast, grijswaarden en kleureffecten en kopieer de filterdeclaratie.",
+      },
+      no: {
+        name: "CSS-filtergenerator",
+        description:
+          "Forhåndsvis CSS-filtre på et eksempel eller ditt eget bilde. Kombiner uskarphet, lysstyrke, kontrast, gråtoner og fargeeffekter, og kopier filterdeklarasjonen.",
+      },
+      pl: {
+        name: "Generator filtrów CSS",
+        description:
+          "Podejrzyj filtry CSS na przykładzie lub własnym obrazie. Łącz rozmycie, jasność, kontrast, skalę szarości i efekty kolorów, a następnie skopiuj deklarację filtra.",
+      },
+      pt: {
+        name: "Gerador de filtros CSS",
+        description:
+          "Visualize filtros CSS em uma amostra ou na sua imagem. Combine desfoque, brilho, contraste, tons de cinza e efeitos de cor e copie a declaração filter.",
+      },
+      ru: {
+        name: "Генератор CSS-фильтров",
+        description:
+          "Просматривайте CSS-фильтры на примере или своём изображении. Сочетайте размытие, яркость, контраст, оттенки серого и цветовые эффекты и копируйте декларацию фильтра.",
+      },
+      sv: {
+        name: "CSS-filtergenerator",
+        description:
+          "Förhandsvisa CSS-filter på ett exempel eller din egen bild. Kombinera oskärpa, ljusstyrka, kontrast, gråskala och färgeffekter och kopiera filterdeklarationen.",
+      },
+      th: {
+        name: "เครื่องสร้าง CSS filter",
+        description:
+          "ดูตัวอย่าง CSS filter บนภาพตัวอย่างหรือภาพของคุณ ผสมการเบลอ ความสว่าง คอนทราสต์ ระดับสีเทา และเอฟเฟกต์สี แล้วคัดลอกคำประกาศ filter",
+      },
+      tr: {
+        name: "CSS Filtre Oluşturucu",
+        description:
+          "CSS filtrelerini örnek veya kendi görseliniz üzerinde önizleyin. Bulanıklık, parlaklık, kontrast, gri tonlama ve renk efektlerini birleştirip filter bildirimini kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo bộ lọc CSS",
+        description:
+          "Xem trước bộ lọc CSS trên ảnh mẫu hoặc ảnh của bạn. Kết hợp làm mờ, độ sáng, tương phản, thang xám và hiệu ứng màu rồi sao chép khai báo filter.",
+      },
+      "zh-CN": {
+        name: "CSS 滤镜生成器",
+        description:
+          "在示例或自己的图片上预览 CSS 滤镜。组合模糊、亮度、对比度、灰度和色彩效果，然后复制 filter 声明。",
+      },
+      "zh-TW": {
+        name: "CSS 濾鏡產生器",
+        description:
+          "在範例或自己的圖片上預覽 CSS 濾鏡。組合模糊、亮度、對比度、灰階和色彩效果，再複製 filter 宣告。",
+      },
+    },
+    relatedGroups: ["css-effects"],
+    relatedTools: [
+      "css-transform-generator",
+      "css-clip-path-generator",
+      "image-brightness-contrast",
+    ],
+  },
+  {
     slug: "css-flexbox-generator",
     category: "web",
     icon: "columns-2",
@@ -147011,6 +147151,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["css-effects"],
     relatedTools: ["css-gradient-generator", "css-box-shadow-generator"],
+  },
+  "css-filter-generator": {
+    slug: "css-filter-generator",
+    category: "web",
+    icon: "palette",
+    tags: [
+      "CSS filter",
+      "image filters",
+      "blur",
+      "grayscale",
+      "hue rotate",
+      "invert",
+      "sepia",
+      "saturate",
+      "opacity",
+      "generator",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد مرشحات CSS",
+        description:
+          "عاين مرشحات CSS على عينة أو صورتك. ادمج التمويه والسطوع والتباين والتدرج الرمادي وتأثيرات الألوان، ثم انسخ تصريح filter.",
+      },
+      de: {
+        name: "CSS-Filter-Generator",
+        description:
+          "Zeige CSS-Filter auf einem Beispiel oder deinem eigenen Bild. Kombiniere Unschärfe, Helligkeit, Kontrast, Graustufen und Farbeffekte und kopiere die Filterdeklaration.",
+      },
+      en: {
+        name: "CSS Filter Generator",
+        description:
+          "Preview CSS filters on a sample or your own image. Combine blur, brightness, contrast, grayscale and color effects, then copy the filter declaration.",
+      },
+      es: {
+        name: "Generador de filtros CSS",
+        description:
+          "Previsualiza filtros CSS en una imagen de ejemplo o propia. Combina desenfoque, brillo, contraste, escala de grises y efectos de color y copia la declaración filter.",
+      },
+      fr: {
+        name: "Générateur de filtres CSS",
+        description:
+          "Prévisualisez des filtres CSS sur un exemple ou votre image. Combinez flou, luminosité, contraste, niveaux de gris et effets de couleur, puis copiez la déclaration filter.",
+      },
+      he: {
+        name: "מחולל מסנני CSS",
+        description:
+          "הציגו מסנני CSS על דוגמה או תמונה משלכם. שלבו טשטוש, בהירות, ניגודיות, גווני אפור ואפקטי צבע והעתיקו את הצהרת filter.",
+      },
+      hi: {
+        name: "CSS फ़िल्टर जनरेटर",
+        description:
+          "नमूने या अपनी इमेज पर CSS फ़िल्टर देखें। ब्लर, चमक, कंट्रास्ट, ग्रेस्केल और रंग प्रभाव मिलाएँ, फिर filter डिक्लेरेशन कॉपी करें।",
+      },
+      id: {
+        name: "Generator Filter CSS",
+        description:
+          "Pratinjau filter CSS pada contoh atau gambar Anda. Gabungkan blur, kecerahan, kontras, skala abu-abu, dan efek warna, lalu salin deklarasi filter.",
+      },
+      it: {
+        name: "Generatore di filtri CSS",
+        description:
+          "Visualizza i filtri CSS su un esempio o sulla tua immagine. Combina sfocatura, luminosità, contrasto, scala di grigi ed effetti di colore, poi copia la dichiarazione filter.",
+      },
+      ja: {
+        name: "CSSフィルタージェネレーター",
+        description:
+          "サンプルや自分の画像でCSSフィルターをプレビューします。ぼかし、明るさ、コントラスト、グレースケール、色効果を組み合わせてfilter宣言をコピーできます。",
+      },
+      ko: {
+        name: "CSS 필터 생성기",
+        description:
+          "샘플이나 내 이미지에서 CSS 필터를 미리 보세요. 흐림, 밝기, 대비, 회색조와 색상 효과를 조합하고 filter 선언을 복사합니다.",
+      },
+      ms: {
+        name: "Penjana Penapis CSS",
+        description:
+          "Pratonton penapis CSS pada sampel atau imej anda. Gabungkan kabur, kecerahan, kontras, skala kelabu dan kesan warna, kemudian salin deklarasi filter.",
+      },
+      nl: {
+        name: "CSS-filtergenerator",
+        description:
+          "Bekijk CSS-filters op een voorbeeld of je eigen afbeelding. Combineer vervaging, helderheid, contrast, grijswaarden en kleureffecten en kopieer de filterdeclaratie.",
+      },
+      no: {
+        name: "CSS-filtergenerator",
+        description:
+          "Forhåndsvis CSS-filtre på et eksempel eller ditt eget bilde. Kombiner uskarphet, lysstyrke, kontrast, gråtoner og fargeeffekter, og kopier filterdeklarasjonen.",
+      },
+      pl: {
+        name: "Generator filtrów CSS",
+        description:
+          "Podejrzyj filtry CSS na przykładzie lub własnym obrazie. Łącz rozmycie, jasność, kontrast, skalę szarości i efekty kolorów, a następnie skopiuj deklarację filtra.",
+      },
+      pt: {
+        name: "Gerador de filtros CSS",
+        description:
+          "Visualize filtros CSS em uma amostra ou na sua imagem. Combine desfoque, brilho, contraste, tons de cinza e efeitos de cor e copie a declaração filter.",
+      },
+      ru: {
+        name: "Генератор CSS-фильтров",
+        description:
+          "Просматривайте CSS-фильтры на примере или своём изображении. Сочетайте размытие, яркость, контраст, оттенки серого и цветовые эффекты и копируйте декларацию фильтра.",
+      },
+      sv: {
+        name: "CSS-filtergenerator",
+        description:
+          "Förhandsvisa CSS-filter på ett exempel eller din egen bild. Kombinera oskärpa, ljusstyrka, kontrast, gråskala och färgeffekter och kopiera filterdeklarationen.",
+      },
+      th: {
+        name: "เครื่องสร้าง CSS filter",
+        description:
+          "ดูตัวอย่าง CSS filter บนภาพตัวอย่างหรือภาพของคุณ ผสมการเบลอ ความสว่าง คอนทราสต์ ระดับสีเทา และเอฟเฟกต์สี แล้วคัดลอกคำประกาศ filter",
+      },
+      tr: {
+        name: "CSS Filtre Oluşturucu",
+        description:
+          "CSS filtrelerini örnek veya kendi görseliniz üzerinde önizleyin. Bulanıklık, parlaklık, kontrast, gri tonlama ve renk efektlerini birleştirip filter bildirimini kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo bộ lọc CSS",
+        description:
+          "Xem trước bộ lọc CSS trên ảnh mẫu hoặc ảnh của bạn. Kết hợp làm mờ, độ sáng, tương phản, thang xám và hiệu ứng màu rồi sao chép khai báo filter.",
+      },
+      "zh-CN": {
+        name: "CSS 滤镜生成器",
+        description:
+          "在示例或自己的图片上预览 CSS 滤镜。组合模糊、亮度、对比度、灰度和色彩效果，然后复制 filter 声明。",
+      },
+      "zh-TW": {
+        name: "CSS 濾鏡產生器",
+        description:
+          "在範例或自己的圖片上預覽 CSS 濾鏡。組合模糊、亮度、對比度、灰階和色彩效果，再複製 filter 宣告。",
+      },
+    },
+    relatedGroups: ["css-effects"],
+    relatedTools: [
+      "css-transform-generator",
+      "css-clip-path-generator",
+      "image-brightness-contrast",
+    ],
   },
   "css-flexbox-generator": {
     slug: "css-flexbox-generator",

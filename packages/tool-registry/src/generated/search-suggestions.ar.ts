@@ -894,6 +894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "مولّد مرشحات CSS",
+    slug: "css-filter-generator",
+  },
+  {
+    category: "web",
     name: "مولّد CSS Flexbox",
     slug: "css-flexbox-generator",
   },

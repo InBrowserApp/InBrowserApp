@@ -894,6 +894,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "CSS Filtre Oluşturucu",
+    slug: "css-filter-generator",
+  },
+  {
+    category: "web",
     name: "CSS Flexbox Oluşturucu",
     slug: "css-flexbox-generator",
   },

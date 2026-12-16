@@ -1,0 +1,22 @@
+{
+  "preview": "Vista previa de filtros CSS",
+  "choose": "Elegir imagen",
+  "sample": "Usar ejemplo",
+  "original": "Mostrar original",
+  "loading": "Abriendo imagen…",
+  "error": "Elige una imagen PNG, JPEG o WebP legible y sin animación.",
+  "controls": "Filtros",
+  "reset": "Restablecer",
+  "brightness": "Brillo",
+  "contrast": "Contraste",
+  "saturate": "Saturación",
+  "hue-rotate": "Rotación de tono",
+  "grayscale": "Escala de grises",
+  "sepia": "Sepia",
+  "invert": "Invertir colores",
+  "opacity": "Opacidad",
+  "blur": "Desenfoque",
+  "copy": "Copiar CSS",
+  "copied": "Copiado",
+  "failed": "Error al copiar"
+}

@@ -1,0 +1,22 @@
+{
+  "preview": "CSS-filtervoorbeeld",
+  "choose": "Afbeelding kiezen",
+  "sample": "Voorbeeld gebruiken",
+  "original": "Origineel tonen",
+  "loading": "Afbeelding openen…",
+  "error": "Kies een leesbare stilstaande PNG-, JPEG- of WebP-afbeelding.",
+  "controls": "Filters",
+  "reset": "Resetten",
+  "brightness": "Helderheid",
+  "contrast": "Contrast",
+  "saturate": "Verzadiging",
+  "hue-rotate": "Tintrotatie",
+  "grayscale": "Grijswaarden",
+  "sepia": "Sepia",
+  "invert": "Kleuren omkeren",
+  "opacity": "Dekking",
+  "blur": "Vervaging",
+  "copy": "CSS kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}
