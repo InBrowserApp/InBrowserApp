@@ -1,0 +1,4 @@
+{
+  "name": "Permutasjoner og kombinasjoner",
+  "description": "Beregn eksakte permutasjoner (nPr) og kombinasjoner (nCr) med eller uten tilbakelegging. Sammenlign ordnede og uordnede utvalg og kopier hele tallene."
+}

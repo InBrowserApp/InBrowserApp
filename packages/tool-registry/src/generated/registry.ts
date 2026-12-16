@@ -83700,6 +83700,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["molar-mass-calculator"],
   },
   {
+    slug: "permutation-combination-calculator",
+    category: "math",
+    icon: "shuffle",
+    tags: [
+      "permutations",
+      "combinations",
+      "nCr",
+      "nPr",
+      "binomial coefficient",
+      "combinatorics",
+      "with repetition",
+      "factorial",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التباديل والتوافيق",
+        description:
+          "احسب التباديل المرتبة (nPr) والتوافيق (nCr) بدقة مع التكرار أو بدونه. قارن الاختيارات المرتبة وغير المرتبة وانسخ الأعداد كاملة.",
+      },
+      de: {
+        name: "Variationen und Kombinationen berechnen",
+        description:
+          "Berechne exakte Variationen (nPr) und Kombinationen (nCr) mit oder ohne Wiederholung. Vergleiche geordnete und ungeordnete Auswahlen und kopiere die vollständigen Zahlen.",
+      },
+      en: {
+        name: "Permutation and Combination Calculator",
+        description:
+          "Calculate exact permutations (nPr) and combinations (nCr) with or without repetition. Compare ordered and unordered selections and copy the full numbers.",
+      },
+      es: {
+        name: "Calculadora de variaciones y combinaciones",
+        description:
+          "Calcula variaciones ordenadas (nPr) y combinaciones (nCr) exactas con o sin repetición. Compara selecciones ordenadas y no ordenadas y copia los números completos.",
+      },
+      fr: {
+        name: "Calculateur d’arrangements et de combinaisons",
+        description:
+          "Calculez les arrangements (nPr) et combinaisons (nCr) exacts avec ou sans répétition. Comparez les sélections ordonnées et non ordonnées et copiez les nombres complets.",
+      },
+      he: {
+        name: "מחשבון תמורות וצירופים",
+        description:
+          "חשבו בחירות מסודרות (nPr) וצירופים (nCr) בדיוק, עם חזרות או בלעדיהן. השוו בחירות מסודרות ולא מסודרות והעתיקו את המספרים המלאים.",
+      },
+      hi: {
+        name: "क्रमचय और संचय कैलकुलेटर",
+        description:
+          "सटीक क्रमचय (nPr) और संचय (nCr) पुनरावृत्ति सहित या बिना निकालें। क्रमबद्ध और अक्रमबद्ध चयन की तुलना करें और पूरे अंक कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Permutasi dan Kombinasi",
+        description:
+          "Hitung permutasi (nPr) dan kombinasi (nCr) secara tepat, dengan atau tanpa pengulangan. Bandingkan pilihan berurutan dan tak berurutan serta salin angkanya.",
+      },
+      it: {
+        name: "Calcolatore di disposizioni e combinazioni",
+        description:
+          "Calcola disposizioni ordinate (nPr) e combinazioni (nCr) esatte con o senza ripetizione. Confronta selezioni ordinate e non ordinate e copia i numeri completi.",
+      },
+      ja: {
+        name: "順列・組合せ計算機",
+        description:
+          "重複あり・なしの順列（nPr）と組合せ（nCr）を正確に計算します。順序を考慮する選び方としない選び方を比較し、数値を全桁コピーできます。",
+      },
+      ko: {
+        name: "순열과 조합 계산기",
+        description:
+          "중복을 허용하거나 허용하지 않는 순열(nPr)과 조합(nCr)을 정확하게 계산하세요. 순서가 있는 선택과 없는 선택을 비교하고 전체 숫자를 복사합니다.",
+      },
+      ms: {
+        name: "Kalkulator Pilih Atur dan Gabungan",
+        description:
+          "Kira pilih atur (nPr) dan gabungan (nCr) tepat dengan atau tanpa pengulangan. Bandingkan pilihan tersusun dan tidak tersusun serta salin nombor penuh.",
+      },
+      nl: {
+        name: "Variaties en combinaties berekenen",
+        description:
+          "Bereken exacte variaties (nPr) en combinaties (nCr) met of zonder herhaling. Vergelijk geordende en ongeordende keuzes en kopieer de volledige getallen.",
+      },
+      no: {
+        name: "Permutasjoner og kombinasjoner",
+        description:
+          "Beregn eksakte permutasjoner (nPr) og kombinasjoner (nCr) med eller uten tilbakelegging. Sammenlign ordnede og uordnede utvalg og kopier hele tallene.",
+      },
+      pl: {
+        name: "Kalkulator wariacji i kombinacji",
+        description:
+          "Oblicz dokładne wariacje (nPr) i kombinacje (nCr) z powtórzeniami lub bez. Porównaj uporządkowane i nieuporządkowane wybory i skopiuj pełne liczby.",
+      },
+      pt: {
+        name: "Calculadora de arranjos e combinações",
+        description:
+          "Calcule arranjos ordenados (nPr) e combinações (nCr) exatos com ou sem repetição. Compare seleções ordenadas e não ordenadas e copie os números completos.",
+      },
+      ru: {
+        name: "Калькулятор размещений и сочетаний",
+        description:
+          "Вычисляйте точные числа размещений (nPr) и сочетаний (nCr) с повторениями или без них. Сравнивайте упорядоченные и неупорядоченные выборки и копируйте числа целиком.",
+      },
+      sv: {
+        name: "Permutationer och kombinationer",
+        description:
+          "Beräkna exakta permutationer (nPr) och kombinationer (nCr) med eller utan återläggning. Jämför ordnade och oordnade urval och kopiera hela talen.",
+      },
+      th: {
+        name: "เครื่องคำนวณการเรียงสับเปลี่ยนและการจัดหมู่",
+        description:
+          "คำนวณจำนวนการเรียงสับเปลี่ยน (nPr) และการจัดหมู่ (nCr) แบบซ้ำได้หรือไม่ได้อย่างแม่นยำ เปรียบเทียบการเลือกแบบมีและไม่มีลำดับแล้วคัดลอกตัวเลขทั้งหมด",
+      },
+      tr: {
+        name: "Permütasyon ve Kombinasyon Hesaplayıcı",
+        description:
+          "Tekrarlı veya tekrarsız permütasyonları (nPr) ve kombinasyonları (nCr) tam olarak hesaplayın. Sıralı ve sırasız seçimleri karşılaştırın ve sayıların tamamını kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính chỉnh hợp và tổ hợp",
+        description:
+          "Tính chính xác chỉnh hợp (nPr) và tổ hợp (nCr), có hoặc không lặp. So sánh cách chọn có thứ tự và không thứ tự, rồi sao chép toàn bộ số.",
+      },
+      "zh-CN": {
+        name: "排列组合计算器",
+        description:
+          "精确计算允许或不允许重复的排列数（nPr）和组合数（nCr）。比较有序和无序选择，并复制完整数字。",
+      },
+      "zh-TW": {
+        name: "排列組合計算機",
+        description:
+          "精確計算允許或不允許重複的排列數（nPr）和組合數（nCr）。比較有序和無序選取，並複製完整數字。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "probability-distribution-calculator",
+      "fraction-calculator",
+    ],
+  },
+  {
     slug: "pgp-key-generator",
     category: "network",
     secondaryCategories: ["crypto"],
@@ -205043,6 +205180,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["atomic-properties"],
     relatedTools: ["molar-mass-calculator"],
+  },
+  "permutation-combination-calculator": {
+    slug: "permutation-combination-calculator",
+    category: "math",
+    icon: "shuffle",
+    tags: [
+      "permutations",
+      "combinations",
+      "nCr",
+      "nPr",
+      "binomial coefficient",
+      "combinatorics",
+      "with repetition",
+      "factorial",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التباديل والتوافيق",
+        description:
+          "احسب التباديل المرتبة (nPr) والتوافيق (nCr) بدقة مع التكرار أو بدونه. قارن الاختيارات المرتبة وغير المرتبة وانسخ الأعداد كاملة.",
+      },
+      de: {
+        name: "Variationen und Kombinationen berechnen",
+        description:
+          "Berechne exakte Variationen (nPr) und Kombinationen (nCr) mit oder ohne Wiederholung. Vergleiche geordnete und ungeordnete Auswahlen und kopiere die vollständigen Zahlen.",
+      },
+      en: {
+        name: "Permutation and Combination Calculator",
+        description:
+          "Calculate exact permutations (nPr) and combinations (nCr) with or without repetition. Compare ordered and unordered selections and copy the full numbers.",
+      },
+      es: {
+        name: "Calculadora de variaciones y combinaciones",
+        description:
+          "Calcula variaciones ordenadas (nPr) y combinaciones (nCr) exactas con o sin repetición. Compara selecciones ordenadas y no ordenadas y copia los números completos.",
+      },
+      fr: {
+        name: "Calculateur d’arrangements et de combinaisons",
+        description:
+          "Calculez les arrangements (nPr) et combinaisons (nCr) exacts avec ou sans répétition. Comparez les sélections ordonnées et non ordonnées et copiez les nombres complets.",
+      },
+      he: {
+        name: "מחשבון תמורות וצירופים",
+        description:
+          "חשבו בחירות מסודרות (nPr) וצירופים (nCr) בדיוק, עם חזרות או בלעדיהן. השוו בחירות מסודרות ולא מסודרות והעתיקו את המספרים המלאים.",
+      },
+      hi: {
+        name: "क्रमचय और संचय कैलकुलेटर",
+        description:
+          "सटीक क्रमचय (nPr) और संचय (nCr) पुनरावृत्ति सहित या बिना निकालें। क्रमबद्ध और अक्रमबद्ध चयन की तुलना करें और पूरे अंक कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Permutasi dan Kombinasi",
+        description:
+          "Hitung permutasi (nPr) dan kombinasi (nCr) secara tepat, dengan atau tanpa pengulangan. Bandingkan pilihan berurutan dan tak berurutan serta salin angkanya.",
+      },
+      it: {
+        name: "Calcolatore di disposizioni e combinazioni",
+        description:
+          "Calcola disposizioni ordinate (nPr) e combinazioni (nCr) esatte con o senza ripetizione. Confronta selezioni ordinate e non ordinate e copia i numeri completi.",
+      },
+      ja: {
+        name: "順列・組合せ計算機",
+        description:
+          "重複あり・なしの順列（nPr）と組合せ（nCr）を正確に計算します。順序を考慮する選び方としない選び方を比較し、数値を全桁コピーできます。",
+      },
+      ko: {
+        name: "순열과 조합 계산기",
+        description:
+          "중복을 허용하거나 허용하지 않는 순열(nPr)과 조합(nCr)을 정확하게 계산하세요. 순서가 있는 선택과 없는 선택을 비교하고 전체 숫자를 복사합니다.",
+      },
+      ms: {
+        name: "Kalkulator Pilih Atur dan Gabungan",
+        description:
+          "Kira pilih atur (nPr) dan gabungan (nCr) tepat dengan atau tanpa pengulangan. Bandingkan pilihan tersusun dan tidak tersusun serta salin nombor penuh.",
+      },
+      nl: {
+        name: "Variaties en combinaties berekenen",
+        description:
+          "Bereken exacte variaties (nPr) en combinaties (nCr) met of zonder herhaling. Vergelijk geordende en ongeordende keuzes en kopieer de volledige getallen.",
+      },
+      no: {
+        name: "Permutasjoner og kombinasjoner",
+        description:
+          "Beregn eksakte permutasjoner (nPr) og kombinasjoner (nCr) med eller uten tilbakelegging. Sammenlign ordnede og uordnede utvalg og kopier hele tallene.",
+      },
+      pl: {
+        name: "Kalkulator wariacji i kombinacji",
+        description:
+          "Oblicz dokładne wariacje (nPr) i kombinacje (nCr) z powtórzeniami lub bez. Porównaj uporządkowane i nieuporządkowane wybory i skopiuj pełne liczby.",
+      },
+      pt: {
+        name: "Calculadora de arranjos e combinações",
+        description:
+          "Calcule arranjos ordenados (nPr) e combinações (nCr) exatos com ou sem repetição. Compare seleções ordenadas e não ordenadas e copie os números completos.",
+      },
+      ru: {
+        name: "Калькулятор размещений и сочетаний",
+        description:
+          "Вычисляйте точные числа размещений (nPr) и сочетаний (nCr) с повторениями или без них. Сравнивайте упорядоченные и неупорядоченные выборки и копируйте числа целиком.",
+      },
+      sv: {
+        name: "Permutationer och kombinationer",
+        description:
+          "Beräkna exakta permutationer (nPr) och kombinationer (nCr) med eller utan återläggning. Jämför ordnade och oordnade urval och kopiera hela talen.",
+      },
+      th: {
+        name: "เครื่องคำนวณการเรียงสับเปลี่ยนและการจัดหมู่",
+        description:
+          "คำนวณจำนวนการเรียงสับเปลี่ยน (nPr) และการจัดหมู่ (nCr) แบบซ้ำได้หรือไม่ได้อย่างแม่นยำ เปรียบเทียบการเลือกแบบมีและไม่มีลำดับแล้วคัดลอกตัวเลขทั้งหมด",
+      },
+      tr: {
+        name: "Permütasyon ve Kombinasyon Hesaplayıcı",
+        description:
+          "Tekrarlı veya tekrarsız permütasyonları (nPr) ve kombinasyonları (nCr) tam olarak hesaplayın. Sıralı ve sırasız seçimleri karşılaştırın ve sayıların tamamını kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính chỉnh hợp và tổ hợp",
+        description:
+          "Tính chính xác chỉnh hợp (nPr) và tổ hợp (nCr), có hoặc không lặp. So sánh cách chọn có thứ tự và không thứ tự, rồi sao chép toàn bộ số.",
+      },
+      "zh-CN": {
+        name: "排列组合计算器",
+        description:
+          "精确计算允许或不允许重复的排列数（nPr）和组合数（nCr）。比较有序和无序选择，并复制完整数字。",
+      },
+      "zh-TW": {
+        name: "排列組合計算機",
+        description:
+          "精確計算允許或不允許重複的排列數（nPr）和組合數（nCr）。比較有序和無序選取，並複製完整數字。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "probability-distribution-calculator",
+      "fraction-calculator",
+    ],
   },
   "pgp-key-generator": {
     slug: "pgp-key-generator",

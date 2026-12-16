@@ -3173,6 +3173,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "periodic-table",
   },
   {
+    category: "math",
+    name: "순열과 조합 계산기",
+    slug: "permutation-combination-calculator",
+  },
+  {
     category: "network",
     name: "PGP 키 생성기",
     slug: "pgp-key-generator",

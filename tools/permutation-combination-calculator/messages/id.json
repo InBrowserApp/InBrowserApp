@@ -1,0 +1,17 @@
+{
+  "n": "Item tersedia (n)",
+  "r": "Item dipilih (r)",
+  "repeat": "Izinkan pengulangan",
+  "hint": "Masukkan bilangan bulat dari 0 hingga 1000.",
+  "invalid": "Gunakan bilangan bulat dari 0 hingga 1000.",
+  "tooMany": "Pilih paling banyak n item atau izinkan pengulangan.",
+  "empty": "Untuk memilih item, atur n minimal 1.",
+  "combinations": "Kombinasi",
+  "unordered": "Urutan tidak penting",
+  "permutations": "Permutasi",
+  "ordered": "Urutan penting",
+  "copyC": "Salin jumlah kombinasi",
+  "copyP": "Salin jumlah permutasi",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

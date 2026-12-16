@@ -1,0 +1,17 @@
+{
+  "n": "Available items (n)",
+  "r": "Items to select (r)",
+  "repeat": "Allow repetition",
+  "hint": "Enter whole numbers from 0 to 1000.",
+  "invalid": "Use a whole number from 0 to 1000.",
+  "tooMany": "Choose at most n items or allow repetition.",
+  "empty": "To select any items, set n to at least 1.",
+  "combinations": "Combinations",
+  "unordered": "Order does not matter",
+  "permutations": "Permutations",
+  "ordered": "Order matters",
+  "copyC": "Copy number of combinations",
+  "copyP": "Copy number of permutations",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

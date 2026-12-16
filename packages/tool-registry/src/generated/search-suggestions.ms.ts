@@ -3173,6 +3173,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "periodic-table",
   },
   {
+    category: "math",
+    name: "Kalkulator Pilih Atur dan Gabungan",
+    slug: "permutation-combination-calculator",
+  },
+  {
     category: "network",
     name: "Penjana Kunci PGP",
     slug: "pgp-key-generator",

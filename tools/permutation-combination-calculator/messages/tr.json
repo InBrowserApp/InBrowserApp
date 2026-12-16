@@ -1,0 +1,17 @@
+{
+  "n": "Kullanılabilir öğe (n)",
+  "r": "Seçilecek öğe (r)",
+  "repeat": "Tekrara izin ver",
+  "hint": "0 ile 1000 arasında tam sayılar girin.",
+  "invalid": "0 ile 1000 arasında bir tam sayı kullanın.",
+  "tooMany": "En fazla n öğe seçin veya tekrara izin verin.",
+  "empty": "Öğe seçmek için n değerini en az 1 yapın.",
+  "combinations": "Kombinasyonlar",
+  "unordered": "Sıra önemli değil",
+  "permutations": "Permütasyonlar",
+  "ordered": "Sıra önemli",
+  "copyC": "Kombinasyon sayısını kopyala",
+  "copyP": "Permütasyon sayısını kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

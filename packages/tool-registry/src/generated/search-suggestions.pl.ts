@@ -3173,6 +3173,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "periodic-table",
   },
   {
+    category: "math",
+    name: "Kalkulator wariacji i kombinacji",
+    slug: "permutation-combination-calculator",
+  },
+  {
     category: "network",
     name: "Generator kluczy PGP",
     slug: "pgp-key-generator",

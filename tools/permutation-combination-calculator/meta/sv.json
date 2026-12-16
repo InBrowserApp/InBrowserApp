@@ -1,0 +1,4 @@
+{
+  "name": "Permutationer och kombinationer",
+  "description": "Beräkna exakta permutationer (nPr) och kombinationer (nCr) med eller utan återläggning. Jämför ordnade och oordnade urval och kopiera hela talen."
+}

@@ -1,0 +1,17 @@
+{
+  "n": "Itens disponíveis (n)",
+  "r": "Itens a selecionar (r)",
+  "repeat": "Permitir repetição",
+  "hint": "Digite números inteiros de 0 a 1000.",
+  "invalid": "Use um número inteiro de 0 a 1000.",
+  "tooMany": "Escolha no máximo n itens ou permita repetição.",
+  "empty": "Para selecionar itens, defina n como pelo menos 1.",
+  "combinations": "Combinações",
+  "unordered": "A ordem não importa",
+  "permutations": "Arranjos",
+  "ordered": "A ordem importa",
+  "copyC": "Copiar número de combinações",
+  "copyP": "Copiar número de arranjos",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

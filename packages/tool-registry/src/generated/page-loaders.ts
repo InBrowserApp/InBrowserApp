@@ -781,6 +781,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "percentage-change-calculator": () =>
     import("@tool/percentage-change-calculator/page"),
   "periodic-table": () => import("@tool/periodic-table/page"),
+  "permutation-combination-calculator": () =>
+    import("@tool/permutation-combination-calculator/page"),
   "pgp-key-generator": () => import("@tool/pgp-key-generator/page"),
   "photo-contact-sheet-generator": () =>
     import("@tool/photo-contact-sheet-generator/page"),
