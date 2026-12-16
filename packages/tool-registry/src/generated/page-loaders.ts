@@ -870,6 +870,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "remove-line-breaks": () => import("@tool/remove-line-breaks/page"),
   "remove-pdf-owner-password": () =>
     import("@tool/remove-pdf-owner-password/page"),
+  "resistor-color-code-calculator": () =>
+    import("@tool/resistor-color-code-calculator/page"),
   "resize-pdf-pages": () => import("@tool/resize-pdf-pages/page"),
   "reverberation-time-calculator": () =>
     import("@tool/reverberation-time-calculator/page"),

@@ -3523,6 +3523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-pdf-owner-password",
   },
   {
+    category: "science",
+    name: "प्रतिरोधक रंग कोड कैलकुलेटर",
+    slug: "resistor-color-code-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF पेज का आकार बदलें",
     slug: "resize-pdf-pages",

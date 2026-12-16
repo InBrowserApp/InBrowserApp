@@ -3523,6 +3523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-pdf-owner-password",
   },
   {
+    category: "science",
+    name: "Direnç Renk Kodu Hesaplayıcı",
+    slug: "resistor-color-code-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF Sayfa Boyutunu Değiştir",
     slug: "resize-pdf-pages",

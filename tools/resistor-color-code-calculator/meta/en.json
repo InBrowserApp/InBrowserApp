@@ -1,0 +1,4 @@
+{
+  "name": "Resistor Color Code Calculator",
+  "description": "Read 3, 4, 5 or 6 color bands on a resistor. See the resistance in ohms, tolerance, minimum and maximum values, and the sixth band's temperature coefficient."
+}

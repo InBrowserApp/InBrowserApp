@@ -711,6 +711,7 @@
     "@tool/regex-tester-replacer": "workspace:*",
     "@tool/remove-line-breaks": "workspace:*",
     "@tool/remove-pdf-owner-password": "workspace:*",
+    "@tool/resistor-color-code-calculator": "workspace:*",
     "@tool/resize-pdf-pages": "workspace:*",
     "@tool/reverberation-time-calculator": "workspace:*",
     "@tool/reverse-ip-lookup": "workspace:*",

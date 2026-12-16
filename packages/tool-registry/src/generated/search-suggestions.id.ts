@@ -3523,6 +3523,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-pdf-owner-password",
   },
   {
+    category: "science",
+    name: "Kalkulator Kode Warna Resistor",
+    slug: "resistor-color-code-calculator",
+  },
+  {
     category: "pdf",
     name: "Ubah Ukuran Halaman PDF",
     slug: "resize-pdf-pages",

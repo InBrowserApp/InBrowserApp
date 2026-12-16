@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore codice colori resistenze",
+  "description": "Leggi 3, 4, 5 o 6 bande colorate su un resistore. Visualizza resistenza in ohm, tolleranza, valori minimo e massimo e coefficiente di temperatura della sesta banda."
+}

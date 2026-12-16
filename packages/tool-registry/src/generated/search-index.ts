@@ -90895,6 +90895,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "resistor-color-code-calculator",
+    category: "science",
+    secondaryCategories: ["developer"],
+    icon: "barcode",
+    tags: [
+      "resistor color code",
+      "resistor colour code",
+      "resistor bands",
+      "resistance",
+      "ohms",
+      "4 band",
+      "5 band",
+      "6 band",
+      "tolerance",
+      "electronics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ألوان المقاومة",
+        description:
+          "اقرأ 3 أو 4 أو 5 أو 6 حلقات لونية على مقاومة. اعرض المقاومة بالأوم والتفاوت والحدين الأدنى والأقصى ومعامل حرارة الحلقة السادسة.",
+      },
+      de: {
+        name: "Widerstandsfarbcode-Rechner",
+        description:
+          "Lies 3, 4, 5 oder 6 Farbringe eines Widerstands ab. Sieh Widerstand in Ohm, Toleranz, Mindest- und Höchstwert sowie den Temperaturkoeffizienten des sechsten Rings.",
+      },
+      en: {
+        name: "Resistor Color Code Calculator",
+        description:
+          "Read 3, 4, 5 or 6 color bands on a resistor. See the resistance in ohms, tolerance, minimum and maximum values, and the sixth band's temperature coefficient.",
+      },
+      es: {
+        name: "Calculadora de código de colores de resistencias",
+        description:
+          "Lee 3, 4, 5 o 6 bandas de colores de una resistencia. Consulta la resistencia en ohmios, la tolerancia, los valores mínimo y máximo y el coeficiente de temperatura de la sexta banda.",
+      },
+      fr: {
+        name: "Calculateur de code couleur des résistances",
+        description:
+          "Lisez les 3, 4, 5 ou 6 anneaux colorés d’une résistance. Consultez la résistance en ohms, la tolérance, les valeurs minimale et maximale et le coefficient de température du sixième anneau.",
+      },
+      he: {
+        name: "מחשבון קוד צבעים לנגד",
+        description:
+          "קראו 3, 4, 5 או 6 פסי צבע על נגד. הציגו התנגדות באוהם, סבולת, ערכי מינימום ומקסימום ומקדם הטמפרטורה של הפס השישי.",
+      },
+      hi: {
+        name: "प्रतिरोधक रंग कोड कैलकुलेटर",
+        description:
+          "प्रतिरोधक पर 3, 4, 5 या 6 रंग पट्टियाँ पढ़ें। ओम में प्रतिरोध, टॉलरेंस, न्यूनतम और अधिकतम मान तथा छठी पट्टी का तापमान गुणांक देखें।",
+      },
+      id: {
+        name: "Kalkulator Kode Warna Resistor",
+        description:
+          "Baca 3, 4, 5, atau 6 gelang warna pada resistor. Lihat hambatan dalam ohm, toleransi, nilai minimum dan maksimum, serta koefisien suhu gelang keenam.",
+      },
+      it: {
+        name: "Calcolatore codice colori resistenze",
+        description:
+          "Leggi 3, 4, 5 o 6 bande colorate su un resistore. Visualizza resistenza in ohm, tolleranza, valori minimo e massimo e coefficiente di temperatura della sesta banda.",
+      },
+      ja: {
+        name: "抵抗カラーコード計算機",
+        description:
+          "抵抗器の3、4、5、6本のカラーコードを読み取り、抵抗値、許容差、最小値、最大値、6本目の温度係数を確認できます。",
+      },
+      ko: {
+        name: "저항 색띠 계산기",
+        description:
+          "저항기의 3, 4, 5 또는 6개 색띠를 읽어 저항값, 허용 오차, 최소·최대값과 여섯 번째 띠의 온도 계수를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kod Warna Perintang",
+        description:
+          "Baca 3, 4, 5 atau 6 gelang warna pada perintang. Lihat rintangan dalam ohm, toleransi, nilai minimum dan maksimum serta pekali suhu gelang keenam.",
+      },
+      nl: {
+        name: "Weerstandskleurcode calculator",
+        description:
+          "Lees 3, 4, 5 of 6 kleurringen op een weerstand. Bekijk de weerstand in ohm, tolerantie, minimum en maximum en de temperatuurcoëfficiënt van de zesde ring.",
+      },
+      no: {
+        name: "Kalkulator for motstandens fargekode",
+        description:
+          "Les 3, 4, 5 eller 6 fargeringer på en motstand. Se motstand i ohm, toleranse, minste- og størsteverdi og temperaturkoeffisienten fra den sjette ringen.",
+      },
+      pl: {
+        name: "Kalkulator kodu paskowego rezystora",
+        description:
+          "Odczytaj 3, 4, 5 lub 6 pasków na rezystorze. Zobacz rezystancję w omach, tolerancję, wartości graniczne i współczynnik temperaturowy szóstego paska.",
+      },
+      pt: {
+        name: "Calculadora de código de cores de resistores",
+        description:
+          "Leia 3, 4, 5 ou 6 faixas coloridas em um resistor. Veja a resistência em ohms, a tolerância, os valores mínimo e máximo e o coeficiente de temperatura da sexta faixa.",
+      },
+      ru: {
+        name: "Калькулятор цветовой маркировки резисторов",
+        description:
+          "Расшифруйте 3, 4, 5 или 6 цветовых полос резистора. Узнайте сопротивление в омах, допуск, минимальное и максимальное значения и температурный коэффициент шестой полосы.",
+      },
+      sv: {
+        name: "Kalkylator för motståndets färgkod",
+        description:
+          "Läs av 3, 4, 5 eller 6 färgringar på ett motstånd. Se resistans i ohm, tolerans, lägsta och högsta värde samt temperaturkoefficienten från den sjätte ringen.",
+      },
+      th: {
+        name: "เครื่องคำนวณรหัสสีตัวต้านทาน",
+        description:
+          "อ่านแถบสี 3, 4, 5 หรือ 6 แถบบนตัวต้านทาน ดูค่าความต้านทานเป็นโอห์ม ค่าความคลาดเคลื่อน ค่าต่ำสุดและสูงสุด รวมถึงสัมประสิทธิ์อุณหภูมิของแถบที่หก",
+      },
+      tr: {
+        name: "Direnç Renk Kodu Hesaplayıcı",
+        description:
+          "Bir dirençteki 3, 4, 5 veya 6 renk bandını okuyun. Ohm cinsinden direnci, toleransı, en düşük ve en yüksek değerleri ve altıncı bandın sıcaklık katsayısını görün.",
+      },
+      vi: {
+        name: "Máy tính mã màu điện trở",
+        description:
+          "Đọc 3, 4, 5 hoặc 6 vòng màu trên điện trở. Xem điện trở tính bằng ôm, sai số, giá trị nhỏ nhất, lớn nhất và hệ số nhiệt của vòng thứ sáu.",
+      },
+      "zh-CN": {
+        name: "电阻色环计算器",
+        description:
+          "读取电阻上的 3、4、5 或 6 道色环，查看阻值、容差、最小值、最大值及第六环的温度系数。",
+      },
+      "zh-TW": {
+        name: "電阻色碼計算機",
+        description:
+          "讀取電阻上的 3、4、5 或 6 道色環，查看阻值、容差、最小值、最大值及第六環的溫度係數。",
+      },
+    },
+  },
+  {
     slug: "resize-pdf-pages",
     category: "pdf",
     icon: "ruler",

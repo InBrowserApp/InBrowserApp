@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Kode Warna Resistor",
+  "description": "Baca 3, 4, 5, atau 6 gelang warna pada resistor. Lihat hambatan dalam ohm, toleransi, nilai minimum dan maksimum, serta koefisien suhu gelang keenam."
+}
