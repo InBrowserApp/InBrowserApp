@@ -1,0 +1,16 @@
+{
+  "input": "Source text",
+  "placeholder": "Paste a recipient list, notes or text from a spreadsheet",
+  "example": "Try example",
+  "sample": "To: Ana <Ana@example.org>, Sam <sam+team@events.example.com>\nCc: Ana@EXAMPLE.ORG",
+  "clear": "Clear",
+  "unique": "Remove duplicates",
+  "output": "Email addresses",
+  "empty": "One address per line",
+  "none": "No email addresses found. Look for addresses like name@example.com.",
+  "counts": "Found {total} · Listed {count}",
+  "copy": "Copy addresses",
+  "copied": "Copied",
+  "copyFailed": "Copy failed",
+  "download": "Download TXT"
+}

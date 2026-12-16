@@ -1,0 +1,4 @@
+{
+  "name": "Estrattore di indirizzi email",
+  "description": "Estrai indirizzi email dal testo incollato, rimuovi i duplicati e copia o scarica un elenco pulito. Elabora elenchi di destinatari e note localmente nel browser."
+}

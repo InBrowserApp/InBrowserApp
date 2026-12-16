@@ -1,0 +1,16 @@
+{
+  "input": "Quelltext",
+  "placeholder": "Empfängerliste, Notizen oder Text aus einer Tabelle einfügen",
+  "example": "Beispiel ausprobieren",
+  "sample": "To: Ana <Ana@example.org>, Sam <sam+team@events.example.com>\nCc: Ana@EXAMPLE.ORG",
+  "clear": "Löschen",
+  "unique": "Duplikate entfernen",
+  "output": "E-Mail-Adressen",
+  "empty": "Eine Adresse pro Zeile",
+  "none": "Keine E-Mail-Adressen gefunden. Suche nach Adressen wie name@example.com.",
+  "counts": "Gefunden: {total} · Aufgelistet: {count}",
+  "copy": "Adressen kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "download": "TXT herunterladen"
+}

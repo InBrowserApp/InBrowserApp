@@ -1,0 +1,16 @@
+{
+  "input": "Texte source",
+  "placeholder": "Collez une liste de destinataires, des notes ou du texte provenant d’un tableur",
+  "example": "Essayer un exemple",
+  "sample": "To: Ana <Ana@example.org>, Sam <sam+team@events.example.com>\nCc: Ana@EXAMPLE.ORG",
+  "clear": "Effacer",
+  "unique": "Supprimer les doublons",
+  "output": "Adresses e-mail",
+  "empty": "Une adresse par ligne",
+  "none": "Aucune adresse e-mail trouvée. Cherchez des adresses comme name@example.com.",
+  "counts": "Trouvées : {total} · Affichées : {count}",
+  "copy": "Copier les adresses",
+  "copied": "Copié",
+  "copyFailed": "Échec de la copie",
+  "download": "Télécharger en TXT"
+}

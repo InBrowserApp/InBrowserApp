@@ -30690,6 +30690,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "email-extractor",
+    category: "text",
+    icon: "mail",
+    tags: [
+      "email extractor",
+      "extract email addresses from text",
+      "email list",
+      "remove duplicate emails",
+      "recipient list",
+      "email finder",
+    ],
+    locales: {
+      ar: {
+        name: "مستخرج عناوين البريد الإلكتروني",
+        description:
+          "استخرج عناوين البريد الإلكتروني من النص الملصق، واحذف التكرارات وانسخ قائمة نظيفة أو نزّلها. تُعالج قوائم المستلمين والملاحظات محليًا في متصفحك.",
+      },
+      de: {
+        name: "E-Mail-Adressen extrahieren",
+        description:
+          "Extrahiere E-Mail-Adressen aus eingefügtem Text, entferne Duplikate und kopiere oder lade eine bereinigte Liste herunter. Verarbeite Empfängerlisten und Notizen lokal im Browser.",
+      },
+      en: {
+        name: "Email Extractor",
+        description:
+          "Extract email addresses from pasted text, remove duplicates and copy or download a clean list. Process recipient lists and notes locally in your browser.",
+      },
+      es: {
+        name: "Extractor de correos electrónicos",
+        description:
+          "Extrae direcciones de correo de texto pegado, elimina duplicados y copia o descarga una lista limpia. Procesa listas de destinatarios y notas localmente en tu navegador.",
+      },
+      fr: {
+        name: "Extracteur d’adresses e-mail",
+        description:
+          "Extrayez les adresses e-mail d’un texte collé, supprimez les doublons et copiez ou téléchargez une liste propre. Traitez les listes de destinataires et les notes localement dans votre navigateur.",
+      },
+      he: {
+        name: "מחלץ כתובות דוא״ל",
+        description:
+          "חלצו כתובות דוא״ל מטקסט שהודבק, הסירו כפילויות והעתיקו או הורידו רשימה נקייה. רשימות נמענים והערות מעובדות מקומית בדפדפן.",
+      },
+      hi: {
+        name: "ईमेल एक्सट्रैक्टर",
+        description:
+          "चिपकाए गए टेक्स्ट से ईमेल पते निकालें, डुप्लिकेट हटाएँ और साफ़ सूची कॉपी या डाउनलोड करें। सूचियाँ और नोट्स आपके ब्राउज़र में ही संसाधित होते हैं।",
+      },
+      id: {
+        name: "Ekstraktor Email",
+        description:
+          "Ekstrak alamat email dari teks yang ditempel, hapus duplikat, lalu salin atau unduh daftar bersih. Daftar penerima dan catatan diproses secara lokal di browser.",
+      },
+      it: {
+        name: "Estrattore di indirizzi email",
+        description:
+          "Estrai indirizzi email dal testo incollato, rimuovi i duplicati e copia o scarica un elenco pulito. Elabora elenchi di destinatari e note localmente nel browser.",
+      },
+      ja: {
+        name: "メールアドレス抽出ツール",
+        description:
+          "貼り付けたテキストからメールアドレスを抽出し、重複を除いて一覧をコピーまたはダウンロードします。宛先リストやメモはブラウザ内で処理されます。",
+      },
+      ko: {
+        name: "이메일 주소 추출기",
+        description:
+          "붙여 넣은 텍스트에서 이메일 주소를 추출하고 중복을 제거한 뒤 목록을 복사하거나 다운로드하세요. 수신자 목록과 메모는 브라우저에서 처리됩니다.",
+      },
+      ms: {
+        name: "Pengekstrak E-mel",
+        description:
+          "Ekstrak alamat e-mel daripada teks yang ditampal, buang pendua dan salin atau muat turun senarai bersih. Senarai penerima dan nota diproses secara setempat dalam pelayar.",
+      },
+      nl: {
+        name: "E-mailadressen extraheren",
+        description:
+          "Haal e-mailadressen uit geplakte tekst, verwijder duplicaten en kopieer of download een opgeschoonde lijst. Verwerk ontvangerslijsten en notities lokaal in je browser.",
+      },
+      no: {
+        name: "Trekk ut e-postadresser",
+        description:
+          "Trekk ut e-postadresser fra innlimt tekst, fjern duplikater og kopier eller last ned en ryddig liste. Behandle mottakerlister og notater lokalt i nettleseren.",
+      },
+      pl: {
+        name: "Ekstraktor adresów e-mail",
+        description:
+          "Wyodrębnij adresy e-mail z wklejonego tekstu, usuń duplikaty i skopiuj lub pobierz uporządkowaną listę. Przetwarzaj listy odbiorców i notatki lokalnie w przeglądarce.",
+      },
+      pt: {
+        name: "Extrator de e-mails",
+        description:
+          "Extraia endereços de e-mail do texto colado, remova duplicatas e copie ou baixe uma lista limpa. Processe listas de destinatários e notas localmente no navegador.",
+      },
+      ru: {
+        name: "Извлечение адресов электронной почты",
+        description:
+          "Извлекайте адреса электронной почты из вставленного текста, удаляйте дубликаты и копируйте или скачивайте очищенный список. Обрабатывайте списки получателей и заметки локально в браузере.",
+      },
+      sv: {
+        name: "Extrahera e-postadresser",
+        description:
+          "Extrahera e-postadresser ur inklistrad text, ta bort dubbletter och kopiera eller ladda ned en rensad lista. Bearbeta mottagarlistor och anteckningar lokalt i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือดึงที่อยู่อีเมล",
+        description:
+          "ดึงที่อยู่อีเมลจากข้อความที่วาง ลบรายการซ้ำ แล้วคัดลอกหรือดาวน์โหลดรายการที่จัดแล้ว ประมวลผลรายชื่อผู้รับและบันทึกในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "E-posta Adresi Çıkarıcı",
+        description:
+          "Yapıştırılan metinden e-posta adreslerini çıkarın, yinelenenleri kaldırın ve temiz bir listeyi kopyalayın veya indirin. Alıcı listelerini ve notları tarayıcınızda yerel olarak işleyin.",
+      },
+      vi: {
+        name: "Công cụ trích xuất email",
+        description:
+          "Trích xuất địa chỉ email từ văn bản đã dán, xóa bản trùng rồi sao chép hoặc tải danh sách. Danh sách người nhận và ghi chú được xử lý trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "邮箱地址提取器",
+        description:
+          "从粘贴的文本中提取邮箱地址、删除重复项，并复制或下载清理后的列表。收件人列表和笔记在浏览器本地处理。",
+      },
+      "zh-TW": {
+        name: "電子郵件地址擷取工具",
+        description:
+          "從貼上的文字中擷取電子郵件地址、移除重複項目，並複製或下載整理好的清單。收件人清單和筆記在瀏覽器本機處理。",
+      },
+    },
+  },
+  {
     slug: "email-header-analyzer",
     category: "network",
     icon: "route",

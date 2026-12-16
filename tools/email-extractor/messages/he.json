@@ -1,0 +1,16 @@
+{
+  "input": "טקסט מקור",
+  "placeholder": "הדביקו רשימת נמענים, הערות או טקסט מגיליון",
+  "example": "ניסיון עם דוגמה",
+  "sample": "To: Ana <Ana@example.org>, Sam <sam+team@events.example.com>\nCc: Ana@EXAMPLE.ORG",
+  "clear": "ניקוי",
+  "unique": "הסרת כפילויות",
+  "output": "כתובות דוא״ל",
+  "empty": "כתובת אחת בכל שורה",
+  "none": "לא נמצאו כתובות דוא״ל. חפשו כתובות כמו name@example.com.",
+  "counts": "נמצאו {total} · מוצגות {count}",
+  "copy": "העתקת כתובות",
+  "copied": "הועתק",
+  "copyFailed": "ההעתקה נכשלה",
+  "download": "הורדת TXT"
+}

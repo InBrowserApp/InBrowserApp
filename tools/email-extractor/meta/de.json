@@ -1,0 +1,4 @@
+{
+  "name": "E-Mail-Adressen extrahieren",
+  "description": "Extrahiere E-Mail-Adressen aus eingefügtem Text, entferne Duplikate und kopiere oder lade eine bereinigte Liste herunter. Verarbeite Empfängerlisten und Notizen lokal im Browser."
+}

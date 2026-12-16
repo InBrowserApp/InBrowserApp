@@ -1,0 +1,16 @@
+{
+  "input": "Tekst źródłowy",
+  "placeholder": "Wklej listę odbiorców, notatki lub tekst z arkusza",
+  "example": "Wypróbuj przykład",
+  "sample": "To: Ana <Ana@example.org>, Sam <sam+team@events.example.com>\nCc: Ana@EXAMPLE.ORG",
+  "clear": "Wyczyść",
+  "unique": "Usuń duplikaty",
+  "output": "Adresy e-mail",
+  "empty": "Jeden adres w wierszu",
+  "none": "Nie znaleziono adresów e-mail. Szukaj adresów takich jak name@example.com.",
+  "counts": "Znaleziono: {total} · Na liście: {count}",
+  "copy": "Kopiuj adresy",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować",
+  "download": "Pobierz TXT"
+}

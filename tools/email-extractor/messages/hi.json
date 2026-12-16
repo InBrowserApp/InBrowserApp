@@ -1,0 +1,16 @@
+{
+  "input": "स्रोत टेक्स्ट",
+  "placeholder": "प्राप्तकर्ताओं की सूची, नोट्स या स्प्रेडशीट का टेक्स्ट चिपकाएँ",
+  "example": "उदाहरण आज़माएँ",
+  "sample": "To: Ana <Ana@example.org>, Sam <sam+team@events.example.com>\nCc: Ana@EXAMPLE.ORG",
+  "clear": "साफ़ करें",
+  "unique": "डुप्लिकेट हटाएँ",
+  "output": "ईमेल पते",
+  "empty": "हर पंक्ति में एक पता",
+  "none": "कोई ईमेल पता नहीं मिला। name@example.com जैसे पते देखें।",
+  "counts": "मिले {total} · सूची में {count}",
+  "copy": "पते कॉपी करें",
+  "copied": "कॉपी किया गया",
+  "copyFailed": "कॉपी नहीं हो सका",
+  "download": "TXT डाउनलोड करें"
+}

@@ -1,0 +1,16 @@
+{
+  "input": "Texto de origen",
+  "placeholder": "Pega una lista de destinatarios, notas o texto de una hoja de cálculo",
+  "example": "Probar ejemplo",
+  "sample": "To: Ana <Ana@example.org>, Sam <sam+team@events.example.com>\nCc: Ana@EXAMPLE.ORG",
+  "clear": "Borrar",
+  "unique": "Eliminar duplicados",
+  "output": "Direcciones de correo",
+  "empty": "Una dirección por línea",
+  "none": "No se encontraron direcciones de correo. Busca direcciones como name@example.com.",
+  "counts": "Encontradas: {total} · En la lista: {count}",
+  "copy": "Copiar direcciones",
+  "copied": "Copiado",
+  "copyFailed": "Error al copiar",
+  "download": "Descargar TXT"
+}

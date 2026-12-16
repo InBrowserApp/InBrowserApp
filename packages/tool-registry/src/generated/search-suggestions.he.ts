@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "email-content-export",
   },
   {
+    category: "text",
+    name: "מחלץ כתובות דוא״ל",
+    slug: "email-extractor",
+  },
+  {
     category: "network",
     name: "מנתח כותרות דוא״ל",
     slug: "email-header-analyzer",

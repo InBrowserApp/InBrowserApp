@@ -244,6 +244,7 @@
     "@tool/electricity-cost-calculator": "workspace:*",
     "@tool/email-attachment-extractor": "workspace:*",
     "@tool/email-content-export": "workspace:*",
+    "@tool/email-extractor": "workspace:*",
     "@tool/email-header-analyzer": "workspace:*",
     "@tool/email-to-pdf-converter": "workspace:*",
     "@tool/email-validator": "workspace:*",
