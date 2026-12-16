@@ -143,6 +143,7 @@ export {
   Mail,
   Mails,
   MessagesSquare,
+  Superscript,
   MapPin,
   Paperclip,
   MicOff,

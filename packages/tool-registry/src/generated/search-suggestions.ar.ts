@@ -3553,6 +3553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scientific-figure-panel-maker",
   },
   {
+    category: "math",
+    name: "محول الكتابة العلمية",
+    slug: "scientific-notation-converter",
+  },
+  {
     category: "video",
     name: "مسجل الشاشة",
     slug: "screen-recorder",

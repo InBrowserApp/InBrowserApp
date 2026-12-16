@@ -91605,6 +91605,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "scientific-notation-converter",
+    category: "math",
+    icon: "superscript",
+    tags: [
+      "scientific notation converter",
+      "standard form",
+      "decimal notation",
+      "E notation",
+      "engineering notation",
+      "powers of ten",
+      "exponential notation",
+    ],
+    locales: {
+      ar: {
+        name: "محول الكتابة العلمية",
+        description:
+          "حوّل بين الأعداد العشرية والكتابة العلمية وصيغة E والكتابة الهندسية دون تقريب. الصق عددًا أو قوة للعدد عشرة وانسخ أي صيغة.",
+      },
+      de: {
+        name: "Umrechner für wissenschaftliche Schreibweise",
+        description:
+          "Wandle Dezimalzahlen, wissenschaftliche Schreibweise, E-Schreibweise und technische Schreibweise ohne Rundung um. Füge eine Zehnerpotenz oder Zahl ein und kopiere ein beliebiges Format.",
+      },
+      en: {
+        name: "Scientific Notation Converter",
+        description:
+          "Convert between decimals, scientific notation, E notation and engineering notation without rounding. Paste a power of ten or a number and copy any format.",
+      },
+      es: {
+        name: "Conversor de notación científica",
+        description:
+          "Convierte entre notación decimal, científica, E y de ingeniería sin redondear. Pega una potencia de diez o un número y copia cualquier formato.",
+      },
+      fr: {
+        name: "Convertisseur de notation scientifique",
+        description:
+          "Convertissez sans arrondi entre notation décimale, scientifique, notation E et notation ingénieur. Collez une puissance de dix ou un nombre et copiez le format souhaité.",
+      },
+      he: {
+        name: "ממיר כתיב מדעי",
+        description:
+          "המירו בין מספרים עשרוניים, כתיב מדעי, כתיב E וכתיב הנדסי ללא עיגול. הדביקו מספר או חזקה של עשר והעתיקו כל פורמט.",
+      },
+      hi: {
+        name: "वैज्ञानिक संकेतन परिवर्तक",
+        description:
+          "दशमलव, वैज्ञानिक, E और इंजीनियरिंग संकेतन के बीच बिना पूर्णांकन के बदलें। संख्या या दस की घात चिपकाएँ और कोई भी प्रारूप कॉपी करें।",
+      },
+      id: {
+        name: "Konverter Notasi Ilmiah",
+        description:
+          "Konversi desimal, notasi ilmiah, notasi E, dan notasi teknik tanpa pembulatan. Tempel bilangan atau pangkat sepuluh dan salin format mana pun.",
+      },
+      it: {
+        name: "Convertitore di notazione scientifica",
+        description:
+          "Converti tra notazione decimale, scientifica, E e ingegneristica senza arrotondare. Incolla una potenza di dieci o un numero e copia il formato desiderato.",
+      },
+      ja: {
+        name: "指数表記変換ツール",
+        description:
+          "小数表記、科学的記数法、E表記、工学表記を丸めずに変換します。数値や10の累乗を貼り付け、任意の形式をコピーできます。",
+      },
+      ko: {
+        name: "과학적 표기법 변환기",
+        description:
+          "소수 표기, 과학적 표기법, E 표기 및 공학 표기법을 반올림 없이 변환하세요. 숫자나 10의 거듭제곱을 붙여 넣고 원하는 형식을 복사합니다.",
+      },
+      ms: {
+        name: "Penukar Bentuk Piawai",
+        description:
+          "Tukar antara perpuluhan, bentuk piawai, notasi E dan notasi kejuruteraan tanpa pembundaran. Tampal nombor atau kuasa sepuluh dan salin mana-mana format.",
+      },
+      nl: {
+        name: "Wetenschappelijke notatie omrekenen",
+        description:
+          "Zet decimale getallen, wetenschappelijke notatie, E-notatie en technische notatie zonder afronden om. Plak een macht van tien of een getal en kopieer elk formaat.",
+      },
+      no: {
+        name: "Omregner for standardform",
+        description:
+          "Konverter mellom desimaltall, standardform, E-notasjon og teknisk notasjon uten avrunding. Lim inn en tierpotens eller et tall og kopier ønsket format.",
+      },
+      pl: {
+        name: "Konwerter notacji naukowej",
+        description:
+          "Konwertuj liczby dziesiętne, notację naukową, zapis E i notację inżynierską bez zaokrąglania. Wklej potęgę dziesiątki lub liczbę i skopiuj dowolny format.",
+      },
+      pt: {
+        name: "Conversor de notação científica",
+        description:
+          "Converta entre notação decimal, científica, E e de engenharia sem arredondar. Cole uma potência de dez ou um número e copie qualquer formato.",
+      },
+      ru: {
+        name: "Конвертер научной записи",
+        description:
+          "Преобразуйте десятичные числа, научную, E- и инженерную запись без округления. Вставьте степень десяти или число и скопируйте любой формат.",
+      },
+      sv: {
+        name: "Omvandlare för grundpotensform",
+        description:
+          "Omvandla mellan decimaltal, grundpotensform, E-notation och teknisk notation utan avrundning. Klistra in en tiopotens eller ett tal och kopiera valfritt format.",
+      },
+      th: {
+        name: "เครื่องแปลงสัญกรณ์วิทยาศาสตร์",
+        description:
+          "แปลงระหว่างทศนิยม สัญกรณ์วิทยาศาสตร์ สัญกรณ์ E และสัญกรณ์วิศวกรรมโดยไม่ปัดเศษ วางตัวเลขหรือกำลังของสิบแล้วคัดลอกรูปแบบที่ต้องการ",
+      },
+      tr: {
+        name: "Bilimsel Gösterim Dönüştürücü",
+        description:
+          "Ondalık, bilimsel, E ve mühendislik gösterimleri arasında yuvarlama yapmadan dönüştürün. Bir on kuvveti veya sayı yapıştırın ve istediğiniz biçimi kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ chuyển đổi ký pháp khoa học",
+        description:
+          "Chuyển đổi giữa số thập phân, ký pháp khoa học, ký pháp E và ký pháp kỹ thuật mà không làm tròn. Dán số hoặc lũy thừa của mười rồi sao chép định dạng cần dùng.",
+      },
+      "zh-CN": {
+        name: "科学记数法转换器",
+        description:
+          "在十进制、科学记数法、E 记法和工程记数法之间精确转换。粘贴数字或十的幂，复制所需格式。",
+      },
+      "zh-TW": {
+        name: "科學記號轉換器",
+        description:
+          "在十進位、科學記號、E 記法和工程記號之間精確轉換。貼上數字或十的次方，複製所需格式。",
+      },
+    },
+  },
+  {
     slug: "screen-recorder",
     category: "video",
     icon: "video",

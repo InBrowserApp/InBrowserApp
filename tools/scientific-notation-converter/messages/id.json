@@ -1,0 +1,15 @@
+{
+  "input": "Bilangan",
+  "hint": "Gunakan titik desimal atau pemisah desimal lokal. Jangan gunakan pemisah ribuan.",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "decimal": "Notasi desimal",
+  "scientific": "Notasi ilmiah",
+  "engineering": "Notasi teknik",
+  "e": "Notasi E",
+  "invalid": "Masukkan bilangan seperti 0.0000456, 4.56e-5, atau 4.56 × 10⁻⁵.",
+  "limit": "Gunakan maksimal 12.000 karakter dan eksponen ilmiah dari −10.000 hingga 10.000.",
+  "copy": "Salin {format}",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

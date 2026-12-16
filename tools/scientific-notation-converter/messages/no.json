@@ -1,0 +1,15 @@
+{
+  "input": "Tall",
+  "hint": "Bruk desimalpunktum eller lokalt desimalskilletegn. Utelat tusenskilletegn.",
+  "example": "Prøv eksempel",
+  "clear": "Tøm",
+  "decimal": "Desimalnotasjon",
+  "scientific": "Standardform",
+  "engineering": "Teknisk notasjon",
+  "e": "E-notasjon",
+  "invalid": "Skriv inn et tall som 0.0000456, 4.56e-5 eller 4.56 × 10⁻⁵.",
+  "limit": "Bruk høyst 12 000 tegn og en eksponent i standardform fra −10 000 til 10 000.",
+  "copy": "Kopier {format}",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

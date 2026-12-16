@@ -3553,6 +3553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scientific-figure-panel-maker",
   },
   {
+    category: "math",
+    name: "Bilimsel Gösterim Dönüştürücü",
+    slug: "scientific-notation-converter",
+  },
+  {
     category: "video",
     name: "Ekran Kaydedici",
     slug: "screen-recorder",

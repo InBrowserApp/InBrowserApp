@@ -1,0 +1,15 @@
+{
+  "input": "Liczba",
+  "hint": "Użyj kropki dziesiętnej lub lokalnego separatora dziesiętnego. Pomiń separatory tysięcy.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "decimal": "Zapis dziesiętny",
+  "scientific": "Notacja naukowa",
+  "engineering": "Notacja inżynierska",
+  "e": "Zapis E",
+  "invalid": "Wpisz liczbę, np. 0.0000456, 4.56e-5 lub 4.56 × 10⁻⁵.",
+  "limit": "Użyj maksymalnie 12 000 znaków i wykładnika naukowego od −10 000 do 10 000.",
+  "copy": "Kopiuj {format}",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

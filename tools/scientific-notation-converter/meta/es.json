@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de notación científica",
+  "description": "Convierte entre notación decimal, científica, E y de ingeniería sin redondear. Pega una potencia de diez o un número y copia cualquier formato."
+}

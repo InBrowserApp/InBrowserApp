@@ -3553,6 +3553,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scientific-figure-panel-maker",
   },
   {
+    category: "math",
+    name: "Omvandlare för grundpotensform",
+    slug: "scientific-notation-converter",
+  },
+  {
     category: "video",
     name: "Skärminspelare",
     slug: "screen-recorder",
