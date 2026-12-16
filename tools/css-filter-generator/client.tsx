@@ -1,7 +1,8 @@
-import { useState, useRef, useEffect } from "react"
+import { useState, useRef, useEffect, useId } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
-import { ImageIcon, RotateCcw } from "@workspace/ui/icons"
+import { useObjectUrl } from "@workspace/ui/lib/use-object-url"
+import { ImageIcon, RotateCcw, Minus, Plus } from "@workspace/ui/icons"
 import { compose, controls, neutral, thumbnail } from "./core/filter"
 import type english from "./messages/en.json"
 
@@ -17,20 +18,16 @@ export default function CssFilterGenerator({
   const [ready, setReady] = useState(false)
   const [settings, set] = useState({ ...neutral, contrast: 110, saturate: 125 })
   const [original, compare] = useState(false)
-  const [photo, setPhoto] = useState<Blob>()
-  const [src, setSrc] = useState(sample)
+  const [photo, setPhoto] = useState<Blob | null>(null)
+  const src = useObjectUrl(photo) ?? sample
+  const id = useId()
   const [status, setStatus] = useState<"loading" | "error" | null>(null)
   const picker = useRef<HTMLInputElement>(null)
   useEffect(() => setReady(true), [])
-  useEffect(() => {
-    if (!photo) {
-      setSrc(sample)
-      return
-    }
-    const url = URL.createObjectURL(photo)
-    setSrc(url)
-    return () => URL.revokeObjectURL(url)
-  }, [photo, sample])
+  function update(key: keyof typeof neutral, value: number) {
+    set({ ...settings, [key]: value })
+    compare(false)
+  }
   async function choose(file: File) {
     setStatus("loading")
     try {
@@ -45,7 +42,7 @@ export default function CssFilterGenerator({
   return (
     <fieldset
       disabled={!ready}
-      className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] md:grid-cols-2"
+      className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] md:grid-cols-2 md:grid-rows-[auto_1fr]"
     >
       <div className="contents md:col-start-1 md:row-start-1 md:grid md:min-w-0 md:gap-4 md:rounded-xl md:border md:bg-card md:p-5">
         <div className="row-start-1 flex flex-wrap items-center gap-2">
@@ -75,7 +72,7 @@ export default function CssFilterGenerator({
               disabled={status === "loading"}
               className="h-auto min-h-10 max-w-full whitespace-normal"
               onClick={() => {
-                setPhoto(undefined)
+                setPhoto(null)
                 setStatus(null)
               }}
             >
@@ -107,23 +104,8 @@ export default function CssFilterGenerator({
             {m.original}
           </label>
         </div>
-        <code
-          dir="ltr"
-          className="min-w-0 rounded-lg bg-muted p-3 text-sm whitespace-pre-wrap select-all"
-        >
-          {css}
-        </code>
-        <ToolCopyButton
-          key={css}
-          value={css}
-          copyLabel={m.copy}
-          copiedLabel={m.copied}
-          failedLabel={m.failed}
-          variant="default"
-          className="h-auto min-h-10 max-w-full whitespace-normal"
-        />
       </div>
-      <div className="row-start-3 grid min-w-0 gap-1 rounded-xl border bg-card p-4 sm:p-5 md:col-start-2 md:row-start-1">
+      <div className="row-start-3 grid min-w-0 gap-1 rounded-xl border bg-card p-4 sm:p-5 md:col-start-2 md:row-span-2 md:row-start-1">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="font-medium">{m.controls}</h2>
           <Button
@@ -140,30 +122,72 @@ export default function CssFilterGenerator({
           </Button>
         </div>
         {controls.map(([key, max, unit]) => (
-          <label
-            key={key}
-            className="grid min-w-0 grid-cols-[1fr_auto] items-center gap-x-2 text-sm"
-          >
-            {m[key]}
-            <span dir="ltr" className="font-mono text-muted-foreground">
-              {settings[key] + unit}
-            </span>
-            <input
-              type="range"
-              dir="ltr"
-              aria-label={m[key]}
-              aria-valuetext={settings[key] + unit}
-              min={0}
-              max={max}
-              value={settings[key]}
-              className="col-span-2 h-8 w-full min-w-0 cursor-pointer accent-primary max-md:scroll-mt-56"
-              onChange={(e) => {
-                set({ ...settings, [key]: e.currentTarget.valueAsNumber })
-                compare(false)
-              }}
-            />
-          </label>
+          <div key={key} className="grid min-w-0 gap-0.5 text-sm">
+            <label
+              htmlFor={id + key}
+              className="flex items-center justify-between gap-2"
+            >
+              {m[key]}
+              <span dir="ltr" className="font-mono text-muted-foreground">
+                {settings[key] + unit}
+              </span>
+            </label>
+            <div dir="ltr" className="flex items-center gap-2">
+              {max > 200 && (
+                <Button
+                  variant="outline"
+                  size="icon"
+                  className="shrink-0 max-md:scroll-mt-56"
+                  aria-label={m[key] + " −1" + unit}
+                  disabled={settings[key] === 0}
+                  onClick={() => update(key, settings[key] - 1)}
+                >
+                  <Minus />
+                </Button>
+              )}
+              <input
+                id={id + key}
+                type="range"
+                aria-label={m[key]}
+                aria-valuetext={settings[key] + unit}
+                min={0}
+                max={max}
+                value={settings[key]}
+                className="h-8 w-full min-w-0 cursor-pointer accent-primary max-md:scroll-mt-56"
+                onChange={(e) => update(key, e.currentTarget.valueAsNumber)}
+              />
+              {max > 200 && (
+                <Button
+                  variant="outline"
+                  size="icon"
+                  className="shrink-0 max-md:scroll-mt-56"
+                  aria-label={m[key] + " +1" + unit}
+                  disabled={settings[key] === max}
+                  onClick={() => update(key, settings[key] + 1)}
+                >
+                  <Plus />
+                </Button>
+              )}
+            </div>
+          </div>
         ))}
+      </div>
+      <div className="grid min-w-0 gap-3 md:col-start-1 md:row-start-2">
+        <code
+          dir="ltr"
+          className="min-w-0 rounded-lg bg-muted p-3 text-sm whitespace-pre-wrap select-all"
+        >
+          {css}
+        </code>
+        <ToolCopyButton
+          key={css}
+          value={css}
+          copyLabel={m.copy}
+          copiedLabel={m.copied}
+          failedLabel={m.failed}
+          variant="default"
+          className="h-auto min-h-10 max-w-full whitespace-normal"
+        />
       </div>
     </fieldset>
   )

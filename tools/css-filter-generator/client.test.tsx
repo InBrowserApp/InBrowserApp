@@ -51,6 +51,16 @@ test("comparison leaves the code intact and adjusting resumes the preview", asyn
     target: { value: "3" },
   })
   expect(img.style.filter).toBe("contrast(110%) saturate(125%) blur(3px)")
+  fireEvent.click(checkbox)
+  click(m["hue-rotate"] + " +1deg")
+  expect(img.style.filter).toBe(
+    "contrast(110%) saturate(125%) hue-rotate(1deg) blur(3px)"
+  )
+  screen.getByText(
+    "filter: contrast(110%) saturate(125%) hue-rotate(1deg) blur(3px);"
+  )
+  click(m["hue-rotate"] + " −1deg")
+  expect(img.style.filter).toBe("contrast(110%) saturate(125%) blur(3px)")
   click(m.reset)
   screen.getByText("filter: none;")
   expect(img.style.filter).toBe("none")
@@ -91,7 +101,7 @@ test("keeps the previous photo on a bad replacement and restores the sample", as
   })
   const { container } = render(<Generator messages={m} sample="sample.svg" />)
   const src = () => screen.getByRole("img").getAttribute("src")
-  const input = container.querySelector("input")!
+  const input = container.querySelector("input[type=file]")!
   fireEvent.click(screen.getByText(m.choose))
   fireEvent.change(input, { target: { files: [] } })
   const open = () =>
